@@ -393,7 +393,7 @@ Dados publicados pela VIA Rail consultados em 11/12/2026. São médias de rota, 
 | Quebec City → Ottawa | 5h53 | 28 | Viagem longa, mas direta; tratar como dia de deslocamento |
 | Ottawa → Toronto | 4h42 | 51 | Conexão ferroviária razoável para seguir ao oeste |
 | Montreal → Toronto (alternativa) | 5h22 | 47 | Útil se Ottawa for excluída |
-| Toronto → Niagara Falls (VIA) | 2h | 7 | Frequência menor; GO Transit oferece alternativa regional mais flexível |
+| Toronto → Niagara Falls (GO Transit) | Variável por serviço/horário | Serviço durante todo o ano, 7 dias por semana | Melhor opção para testar bate-volta; pode ser trem direto ou combinação trem + ônibus |
 
 **Sequência contínua recomendada para estudo:** Recife (REC) → Montreal (YUL) → Quebec City → Ottawa → Toronto → Toronto Pearson (YYZ) → Recife (REC).
 
@@ -430,6 +430,26 @@ A progressão das cores favorece a rota de leste para oeste:
 
 A viagem não precisa ser organizada exclusivamente para perseguir o pico das folhas: clima, conforto, voos e disponibilidade de atrações também devem pesar. O guia turístico oficial de Quebec City aponta fim de setembro/início de outubro como janela principal; Destination Toronto indica pico em meados/final de outubro; a NCC alerta que Gatineau Park fica muito movimentado no outono. Assim, a ordem Quebec → Ottawa → Toronto e a janela de 4–20 de outubro são o melhor compromisso preliminar, mas não asseguram pico simultâneo. Reconfirmar mapas oficiais de folhagem em setembro de 2027.
 
+### 17H. Sequência diária ilustrativa — cenário ampliado de 16 noites
+
+Esta sequência demonstra como as 16 noites poderiam funcionar. Não é calendário aprovado nem reserva; horários ferroviários e voos ainda precisam ser cotados.
+
+| Dia | Base / deslocamento | Plano de referência |
+|---:|---|---|
+| 1 | Recife → em trânsito | Saída internacional; início da contagem porta a porta |
+| 2–5 | Montreal (4 noites) | Chegada e adaptação; Vieux-Montréal/Old Port; Mount Royal e museu; Jean-Talon, Little Italy, Plateau e Mile End |
+| 6–9 | Quebec City (4 noites) | Trem Montreal–Quebec; Vieux-Québec; Montmorency; dia de Île d’Orléans ou Jacques-Cartier; Wendake como opcional |
+| 10 | Quebec City → Ottawa | Trem direto; dia predominantemente de deslocamento (média publicada 5h53) |
+| 11–12 | Ottawa (3 noites no total, incluindo a noite do dia 10) | Parliament Hill, museu nacional, ByWard Market; reservar um dia para Gatineau Park se shuttle/estradas e condições de folhagem forem adequados |
+| 13 | Ottawa → Toronto | Trem VIA Rail (média publicada 4h42) e check-in |
+| 14–17 | Toronto (5 noites no total, incluindo a noite do dia 13) | ROM/AGO e bairros; CN Tower e waterfront; Distillery District/St. Lawrence Market; um dia inteiro para Niagara Falls; um dia flexível para Toronto Islands ou bairros |
+| 18 | Toronto / YYZ | Voo internacional de retorno, se a passagem multi-city estiver disponível e protegida |
+| 19–21 | Em trânsito / Recife | Conexões e chegada, conforme bilhete; duração total estimada de 19–21 dias |
+
+A tabela de noites é a referência para a contagem: Montreal 4 + Quebec City 4 + Ottawa 3 + Toronto 5 = **16 noites**. Os dias 10 e 13 são deslocamentos ferroviários e não devem ser tratados como dias inteiros de visita. A sequência permite entrada por YUL e saída por YYZ, evitando retornar a Montreal. A última noite em Toronto deve ser preservada antes do voo internacional.
+
+**Ponto de atenção:** a janela de 4–20 de outubro é apenas um cenário para testar a progressão da folhagem. A folhagem de Quebec City tende a atingir o melhor período antes da de Toronto; em 2027 a evolução real só poderá ser avaliada perto da viagem.
+
 ### 17H. Recomendação desta análise
 
 **Recomendação principal para a próxima versão do roteiro:** manter Montreal e Quebec City, acrescentar Ottawa e Toronto como extensão de 16 noites, e incluir Niagara Falls como bate-volta de Toronto. A combinação é logisticamente viável, geograficamente contínua e cabe no limite de 30 dias. O maior custo logístico é o deslocamento Quebec City–Ottawa (média ferroviária próxima de 6 horas), que exige um dia reservado para transporte.
@@ -437,6 +457,13 @@ A viagem não precisa ser organizada exclusivamente para perseguir o pico das fo
 **Ainda não aprovado:** inclusão definitiva de Toronto, Ottawa, Niagara Falls e aumento para 14 noites. Esta seção é um estudo comparativo para decisão; não altera reservas nem confirma a ampliação.
 
 ### Fontes adicionais consultadas em 11/12/2026
+- [VIA Rail — Quebec City–Ottawa: duração média e partidas semanais](https://www.viarail.ca/en/explore-our-destinations/trains/ontario-and-quebec/quebec-ottawa)
+- [VIA Rail — Ottawa–Toronto: duração média e partidas semanais](https://www.viarail.ca/en/explore-our-destinations/trains/ontario-and-quebec/ottawa-toronto)
+- [GO Transit — serviço durante todo o ano entre Toronto e Niagara Falls](https://www.gotransit.com/en/partners-and-promotions/toronto-to-niagara-falls-weekday-trips)
+- [Niagara Parks — transporte local WEGO e shuttle sazonal Niagara-on-the-Lake](https://www.niagaraparks.com/parking-and-transportation/traveling-from-toronto/)
+- [Destination Toronto — clima e folhagem de outono](https://www.destinationtoronto.com/plan-your-trip/seasons/fall/)
+- [Visit Québec City — janela de folhagem no fim de setembro/início de outubro](https://www.quebec-cite.com/en/what-to-do-quebec-city/best-places-see-fall-foliage)
+- [National Capital Commission — Fall Rhapsody, lotação e acesso a Gatineau Park](https://ncc-ccn.gc.ca/events/fall-rhapsody)
 - [Visit Québec City — melhores locais e janela para folhagem](https://www.quebec-cite.com/en/what-to-do-quebec-city/best-places-see-fall-foliage)
 - [Destination Toronto — outono e pico de folhagem em meados/final de outubro](https://www.destinationtoronto.com/plan-your-trip/seasons/fall/)
 - [National Capital Commission — Fall Rhapsody e acesso a Gatineau Park](https://ncc-ccn.gc.ca/events/fall-rhapsody)
