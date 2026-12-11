@@ -130,9 +130,22 @@ Cada viagem possui agora um documento próprio, com roteiro, cidades-base, atra�
 | 11 | Turquia: Istambul, Bursa, Capadócia, Konya, Antalya, Fethiye, Pamukkale, Selçuk/Éfeso e Izmir | 23–27 dias; orçamento isolado pendente; brasileiros isentos de visto por até 90 dias. Istambul fica exclusiva desta viagem. | [Abrir documento](../trips/11_turquia.md) |
 | 6 | América do Sul: Atacama, Peru e Patagônia | 18--25 dias se combinados; preferível | [Abrir documento](../trips/06_america-do-sul.md) |
 | 7 | México: Yucatán, Chichén Itzá e cenotes | 7--10 dias | [Abrir documento](../trips/07_mexico-yucatan.md) |
-| 8 | Canadá: Quebec City e Montreal | 7--12 dias | [Abrir documento](../trips/08_canada.md) |
+| 8 | Canadá: leste do Canadá — Montreal, Quebec City, Ottawa e Toronto | Outono/2027; roteiro-base aprovado para orçamento: 16 noites (4 Montreal, 4 Quebec City, 3 Ottawa, 5 Toronto), Niagara Falls bate-volta; 19–21 dias porta a porta; estimativa preliminar R$ 44,7–66,5 mil para 2 pessoas (meta R$ 55 mil); datas e cotações pendentes | [Abrir documento](../trips/08_canada.md) |
 | 9 | São Petersburgo | 6--9 dias | [Abrir documento](../trips/09_sao-petersburgo.md) |
 | 10 | Marrocos: Marrakech, Saara, Fez, Rabat e Casablanca; bate-volta Fez–Meknes/Volubilis e galeria fotográfica | 16–18 dias; orçamento preliminar de R$ 27,1–35,9 mil (outono/2027) / R$ 27,1–36,5 mil (primavera/2027 alternativa, modelada); visto dispensado até 90 dias para brasileiros; documento individual inclui orientações culturais e de segurança. | [Abrir documento](../trips/10_marrocos.md) |
+
+## Padrão obrigatório de hospedagem do projeto
+
+Usar como premissa configurável **2 viajantes**, em padrão de conforto moderado, sem luxo como padrão. Em todas as opções-base, exigir **quarto privativo e banheiro privativo dentro da própria unidade/quarto**. Excluir dormitórios, quartos compartilhados e banheiros compartilhados.
+
+- Priorizar localização prática e segura, avaliando o percurso real a pé, o acesso ao transporte, as atrações e o trajeto com bagagem.
+- Confirmar expressamente o tipo de quarto e que o banheiro é privativo e fica dentro da unidade.
+- Priorizar limpeza, segurança, avaliações recentes consistentes, conforto essencial e condições claras de cancelamento.
+- Não pagar adicional por amenidades supérfluas. Café da manhã e outras comodidades só contam como diferenciais quando compensam no custo total e na logística.
+- Comparar o preço final para todos os viajantes e noites, incluindo impostos, taxas obrigatórias e regras de cancelamento; nunca selecionar apenas pela menor diária.
+- Verificar climatização adequada à estação, elevador/acessibilidade quando necessários, horário de check-in e guarda de bagagem.
+- Se as opções compatíveis ultrapassarem a estimativa, atualizar o orçamento; não flexibilizar privacidade, localização ou segurança para preservar uma faixa artificial.
+- Exceções culturais ou de experiência (por exemplo, ryokan/onsen) devem ser justificadas e avaliadas separadamente; não são padrão e qualquer exceção à privacidade exige decisão explícita do usuário.
 
 ## Orientações gerais
 

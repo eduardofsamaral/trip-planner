@@ -1,6 +1,6 @@
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.19  
+**Versão:** 1.20  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -251,11 +251,16 @@ Definir as datas-base do orçamento antes de coletar preços: recomendar primeir
 Apresentar faixa baixa/alta quando os preços forem incertos. Explicitar moeda, câmbio de referência, data da consulta, quantidade de viajantes e premissas. Não somar valores incompatíveis (por pessoa versus casal; com versus sem refeições; ida e volta versus trecho único). Incluir margem para variação quando apropriado.
 
 **Padrão obrigatório de hospedagem e orçamento:**
-- Priorizar hospedagens em localização prática para explorar a cidade e a região, reduzindo deslocamentos cotidianos e facilitando o uso da cidade como base.
-- Exigir sempre **quarto privativo e banheiro privativo**. Não incluir dormitório compartilhado, banheiro compartilhado ou hospedagem sem privacidade na seleção-base, mesmo que sejam mais econômicos.
-- Priorizar **conforto e segurança**, com padrão funcional e bem avaliado, sem presumir luxo. Considerar acesso, entorno, avaliações recentes, limpeza, segurança do edifício/bairro, recepção/check-in, transporte próximo e condições de retorno à noite.
-- Como regra geral, tratar a hospedagem como apoio à exploração: investir primeiro em localização, privacidade, conforto essencial e segurança, e não em instalações de lazer que provavelmente serão pouco utilizadas.
-- **Exceções de experiência:** em destinos cuja hospedagem seja parte relevante da experiência — por exemplo, Hakone, ryokan/onsen, resorts, lodges ou propriedades com identidade cultural diferenciada — comparar uma opção característica com a opção funcional padrão. Explicar o valor da experiência, o custo adicional e o impacto no orçamento; não aplicar luxo automaticamente nem transformar a exceção em padrão para toda a viagem.
+- Priorizar hospedagens em **localização prática e segura** para explorar a cidade e a região, reduzindo deslocamentos cotidianos e facilitando o uso da cidade como base. Avaliar o percurso real a pé, o acesso ao transporte e o trajeto com bagagem — não apenas a distância em linha reta.
+- Exigir sempre **quarto privativo e banheiro privativo dentro da própria unidade/quarto**. Não incluir dormitório compartilhado, banheiro compartilhado, banheiro externo de uso comum ou hospedagem sem privacidade na seleção-base, mesmo que sejam mais econômicos. Confirmar explicitamente a configuração na descrição da unidade e, se houver dúvida, junto ao estabelecimento.
+- Priorizar **conforto, limpeza e segurança**, com padrão funcional e bem avaliado, sem presumir luxo. Considerar entorno, avaliações recentes e seu volume, segurança do edifício/bairro, iluminação e retorno à noite, recepção/check-in, transporte próximo e facilidade de acesso.
+- Como regra geral, tratar a hospedagem como apoio à exploração: investir primeiro em localização, privacidade, conforto essencial e segurança, e não em instalações de lazer que provavelmente serão pouco utilizadas. Não pagar adicional por piscina, spa, academia ou serviços supérfluos sem utilidade concreta no roteiro.
+- Café da manhã, restaurante ou outras comodidades só devem ser considerados diferenciais quando compensarem no **custo total e na logística**; não presumir que estejam incluídos na diária.
+- Verificar condições adequadas à estação e ao destino, como aquecimento, ar-condicionado, ventilação, elevador quando necessário, acessibilidade, horário de recepção/check-in e guarda de bagagem.
+- Comparar o **preço final para todos os viajantes e todas as noites**, incluindo impostos, taxas obrigatórias, taxa de limpeza, encargos de resort quando houver, política de cancelamento e condições de pagamento. Não selecionar apenas pela menor diária; registrar o total e o que está incluído.
+- Em cada shortlist, registrar: nome e endereço/bairro; tipo exato de quarto; confirmação de banheiro privativo; capacidade e configuração de camas; tempo a pé até transporte e atrações relevantes; nota e quantidade/recência das avaliações; preço total com taxas; cancelamento; comodidades realmente úteis e pendências de confirmação.
+- Se as opções que atendem aos requisitos custarem mais que a provisão, **revisar o orçamento** e explicar a diferença. Nunca relaxar os requisitos de privacidade, localização prática, conforto ou segurança para preservar artificialmente uma faixa de preço.
+- **Exceções de experiência:** em destinos cuja hospedagem seja parte relevante da experiência — por exemplo, Hakone, ryokan/onsen, resorts, lodges ou propriedades com identidade cultural diferenciada — comparar uma opção característica com a opção funcional padrão. Explicar o valor da experiência, o custo adicional e o impacto no orçamento; não aplicar luxo automaticamente nem transformar a exceção em padrão para toda a viagem. Qualquer exceção a privacidade deve ser claramente identificada e submetida à decisão do usuário, nunca presumida.
 - Ao estimar custos, usar esse padrão em todos os cenários sazonais comparáveis. Informar quando a faixa se refere a quarto por noite, por pessoa ou ao total para o número de viajantes configurado.
 
 **Nova regra obrigatória — estação/período alternativo e comparação sazonal:**
@@ -618,6 +623,7 @@ Estas regras são obrigatórias em todas as conversas e tarefas futuras deste pr
 
 ## Histórico de versões
 
+- **1.20 — 11/12/2026:** detalhados os critérios operacionais de hospedagem: confirmação expressa de quarto e banheiro privativos dentro da unidade, localização avaliada por percurso real, segurança/limpeza e avaliações recentes, comodidades apenas quando úteis, adequação à estação, comparação de preço total com taxas e campos obrigatórios para shortlist. Reforçado que o orçamento deve ser revisto se opções compatíveis excederem a provisão, sem flexibilizar os requisitos do usuário.
 - **1.19 — 11/12/2026:** definidos dois viajantes como padrão configurável para orçamentos e critérios gerais obrigatórios de hospedagem: localização prática, quarto e banheiro privativos, conforto e segurança como prioridades, sem luxo como padrão; previstas exceções justificadas para hospedagens experienciais, como Hakone, ryokan/onsen e resorts.
 - **1.18 — 11/12/2026:** reforçado o GitHub `main` como fonte única da verdade e retirado o uso operacional da Library; estabelecidos consulta obrigatória antes de cada tarefa, branch + Pull Request, proibição de gravação direta na `main`, validação pós-integração e relatório de encerramento.
 - **1.17 — 11/12/2026:** consolidadas na linha principal as seções 9–13 da Skill 1.12 da Library (parâmetros configuráveis, transporte público e classificação A–E, excursões, ordem de atualização, aeroporto de retorno e desmembramento de viagens), preservando as regras exclusivas da 1.16 sobre imagens externas, revisão manual de links e painel via `workflow_dispatch`. Definido o GitHub `main` como fonte oficial e a Library como cópia sincronizada. O aditivo 1.11 deixa de ser fonte operacional paralela por estar incorporado à Skill principal.
