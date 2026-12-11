@@ -220,16 +220,26 @@ As cores variam por ano, altitude e clima; a janela não garante pico de folhage
 
 **Carro:** não recomendado para toda a viagem. Considerar aluguel pontual de um dia para Île d’Orléans, caso excursão guiada/shuttle não se encaixe. No inverno, dirigir exige experiência com neve/gelo e pneus apropriados.
 
-## 10. Hospedagem — padrão de pesquisa
+## 10. Hospedagem — padrão obrigatório de pesquisa
 
-Aplicar o padrão do projeto: **2 viajantes como premissa configurável**, quarto privativo, banheiro privativo, localização prática, conforto e segurança, sem luxo como padrão. A categoria final ainda precisa ser cotada.
+**Premissa de orçamento:** 2 viajantes, 1 quarto para casal, conforto moderado e sem luxo como padrão. O quarto e o banheiro devem ser **exclusivos/privativos**; hospedagem compartilhada, dormitório, banheiro compartilhado ou quarto em área comum ficam excluídos da seleção-base.
 
+**Critérios obrigatórios**
+- Priorizar localização prática e segura, com acesso conveniente às atrações, ao transporte público e à estação/aeroporto relevante. Avaliar o tempo real a pé e o percurso com bagagem, não apenas a distância em linha reta.
+- Quarto privativo e banheiro privativo dentro da própria unidade/quarto; confirmar explicitamente essa configuração na descrição da acomodação.
+- Limpeza, segurança, avaliações recentes consistentes e condições de cancelamento têm prioridade sobre luxo e instalações supérfluas.
+- Não pagar adicional por piscina, spa, academia, restaurante sofisticado ou outros serviços que não tenham utilidade clara para o roteiro. Café da manhã só deve entrar como diferencial se compensar no custo total e na logística.
+- Comparar o preço final para as 2 pessoas e todas as noites, incluindo impostos, taxas obrigatórias, política de cancelamento e forma de pagamento. Não escolher apenas pela menor diária.
+- Verificar climatização adequada à estação, aquecimento, elevador quando necessário, recepção/check-in compatível com o horário de chegada e guarda de bagagem quando relevante.
+- Em cada shortlist, registrar o tipo de quarto, banheiro privativo confirmado, bairro/endereço, tempo a pé até transporte, nota e volume de avaliações recentes, preço total com taxas e regras de cancelamento.
+
+**Aplicação às cidades**
 - Montreal (4 noites): Downtown / Quartier des Spectacles, perto do metrô.
-- Quebec City (4 noites): Vieux-Québec / Saint-Jean, ponderando ladeiras e bagagem.
+- Quebec City (4 noites): Vieux-Québec / Saint-Jean, ponderando ladeiras, escadarias e bagagem.
 - Ottawa (3 noites): Downtown / ByWard Market, com acesso a museus e transporte para Gatineau.
 - Toronto (5 noites): Downtown / Union Station ou perto de linha de metrô, para facilitar o trem, atrações e traslado a YYZ.
-- Comparar cancelamento flexível, nota recente, impostos, café da manhã, elevador, aquecimento no inverno e ar-condicionado no verão.
-- Não incluir quartos ou banheiros compartilhados na seleção-base.
+
+**Orçamento existente:** a faixa de hospedagem de CAD 3.600–4.800 para 16 noites permanece apenas como estimativa preliminar. Antes de tratá-la como suficiente, validar uma shortlist de hotéis/quartos com banheiro privativo confirmado, localização prática e preço total com impostos e taxas. Não reduzir o padrão obrigatório para caber na faixa; se as opções compatíveis custarem mais, revisar o orçamento e explicar a diferença.
 
 ## 11. Orçamento preliminar — outono de 2027
 
