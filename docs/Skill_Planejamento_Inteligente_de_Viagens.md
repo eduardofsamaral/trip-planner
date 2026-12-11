@@ -1,6 +1,6 @@
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.13  
+**Versão:** 1.14  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -384,7 +384,37 @@ O projeto continuará usando imagens hospedadas em suas fontes originais, refere
 8. **Regra absoluta de custo:** nenhuma atividade deste projeto pode gerar cobrança adicional, consumo de créditos pagos ou uso de API faturada. Se uma ferramenta ou tarefa puder consumir créditos do espaço de trabalho, franquia de uso que o usuário não autorizou ou cobrança externa, não executá-la; explicar a limitação e solicitar orientação.
 9. Uma verificação trimestral não autoriza mudanças automáticas no conteúdo: apresentar os links com falha e as substituições propostas; manter decisões e imagens aprovadas até que a atualização seja segura e compatível com as fontes.
 
+
+## Procedimento manual sob demanda — revisão de links de imagens
+
+**Status:** procedimento documentado; não é automação nem tarefa agendada.
+
+**Acionamento:** executar somente quando o usuário solicitar expressamente, por exemplo: “Executar revisão manual de imagens”.
+
+**Objetivo:** verificar os links de imagens presentes nos roteiros individuais e apresentar um relatório de funcionamento, sem modificar os documentos durante a revisão.
+
+### Escopo e sequência
+
+1. Consultar no GitHub a versão mais recente do Atlas e dos arquivos individuais relevantes; não usar cópias locais antigas como fonte principal.
+2. Identificar os roteiros que contêm imagens e registrar os respectivos links e páginas de origem.
+3. Verificar a acessibilidade dos links, distinguindo falha temporária, redirecionamento, remoção do arquivo e bloqueio técnico de acesso.
+4. Para cada falha confirmada, consultar primeiro a página original para procurar uma URL atualizada da mesma imagem.
+5. Se a imagem tiver sido removida ou não puder ser recuperada, apresentar uma possível substituição com origem e licença verificáveis. Não substituir imagens aprovadas automaticamente.
+6. Entregar relatório com data da revisão, arquivo/trecho, URL afetada, resultado, evidência disponível, correção proposta e pendências.
+7. Encerrar sem editar ou commitar arquivos de roteiro. Qualquer correção exige autorização expressa e segue o fluxo normal de atualização e verificação documental.
+
+### Limites de execução e custo
+
+- O procedimento é exclusivamente manual e sob demanda. Não criar agendamento, automação, monitoramento contínuo, notificação ou execução em segundo plano.
+- Não usar APIs faturadas, serviços externos pagos, downloads ou ferramentas que possam gerar cobrança adicional ou consumo de créditos pagos.
+- A documentação do procedimento, por si só, não o executa nem cria uma tarefa ativa.
+- Se a verificação solicitada depender de recurso cujo uso possa gerar custo adicional ou consumir franquia/créditos não autorizados, interromper antes de utilizá-lo e explicar a limitação.
+- A revisão pode ser solicitada a cada três meses como lembrete de planejamento, mas essa periodicidade não cria uma tarefa recorrente.
+
+
 ## Histórico de versões
+
+- **1.14 — 11/12/2026:** documentado procedimento manual sob demanda para revisar links de imagens, com relatório sem alterações automáticas e restrições explícitas contra agendamento, automação e custos adicionais.
 
 - **1.13 — 11/12/2026:** revertida a estratégia de armazenamento local de imagens; mantidos links externos com créditos e miniaturas otimizadas, estabelecida revisão trimestral manual e regra absoluta de não gerar custos, cobranças ou consumo de créditos pagos.
 - **1.12 — 11/12/2026:** proposta de preservação local em `assets/images/`, posteriormente revertida pela decisão do usuário registrada na versão 1.13.
