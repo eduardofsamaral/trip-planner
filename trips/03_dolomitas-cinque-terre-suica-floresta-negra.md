@@ -234,6 +234,61 @@ As rotas publicadas por FlightConnections são um retrato de dezembro de 2026, e
 
 **Recomendação provisória:** manter Freiburg como última base; usar FRA como primeira opção de pesquisa, BSL como alternativa de conveniência terrestre e ZRH como terceira comparação. Não adicionar pernoite técnica ao roteiro-base antes de conhecer os horários dos voos.
 
+## Estimativa preliminar de orçamento — duas pessoas
+
+**Base de cálculo:** duas pessoas, roteiro de setembro de 2027, 18 noites nas seis cidades-base e provisão para até duas noites técnicas. A estimativa considera hospedagem em quarto duplo de padrão intermediário/confortável, sem luxo; alimentação variada com refeições simples e algumas experiências; transporte público como padrão; e passeios prioritários já descritos no roteiro. O nível de hospedagem desta viagem ainda não foi formalmente escolhido, portanto esta faixa é uma hipótese de trabalho, não uma decisão.
+
+### Hospedagem — referência para quarto duplo
+
+| Base | Noites | Faixa estimada por noite | Subtotal estimado |
+|---|---:|---:|---:|
+| Ortisei | 5 | €350–500 | €1.750–2.500 |
+| Florença | 2 | €220–310 | €440–620 |
+| La Spezia | 3 | €140–190 | €420–570 |
+| Zurique | 3 | €220–280 | €660–840 |
+| Lucerna | 2 | €200–260 | €400–520 |
+| Freiburg | 3 | €140–190 | €420–570 |
+| **Total das 18 noites-base** | **18** |  | **€4.090–5.620** |
+
+Para até duas noites técnicas, acrescentar provisoriamente €300–500 ao orçamento de hospedagem. Assim, a provisão total de hospedagem fica em aproximadamente **€4.390–6.120 (cerca de R$27.200–37.900)**, usando apenas como referência cambial €1 = R$6,2003, taxa de referência do BCE de 10/12/2026. O câmbio efetivo, tarifas bancárias e preços de 2027 podem alterar o valor.
+
+As faixas são estimativas para planejamento, não cotações de hotéis específicos. Como referências observadas: Ortisei apresenta valores elevados em setembro; Florença registra mediana mensal de cerca de €250 para duas pessoas; Zurique cerca de €233; Freiburg cerca de €149; e La Spezia apresenta referência geral próxima de R$950 por diária. Lucerna foi estimada a partir de referências de quartos duplos na faixa intermediária.
+
+### Orçamento por categoria — casal
+
+| Categoria | Estimativa para duas pessoas | Premissas |
+|---|---:|---|
+| Voos internacionais open jaw | **R$16.000–22.000** | REC → VCE ou MXP; retorno de BSL, FRA ou ZRH → REC; econômica, no máximo uma conexão. Faixa provisória: ainda não há cotação comparável de bilhete multicidades para as datas exatas. |
+| Hospedagem | **R$27.200–37.900** | 18 noites-base + até 2 noites técnicas, quarto duplo intermediário/confortável. |
+| Alimentação | **R$12.400–16.100** | Aproximadamente €100–130 por dia para o casal, considerando 20 dias de viagem; mistura de refeições simples, cafés e restaurantes. |
+| Transporte interno | **R$5.600–8.100** | Trens e ônibus entre bases, transporte local e deslocamentos de/para aeroportos; prioriza transporte público. |
+| Teleféricos, trilhas pagas, museus e atrações | **R$2.500–4.000** | Inclui provisão para os lifts prioritários em Ortisei, Cinque Terre e atrações culturais; depende das escolhas finais e tarifas de 2027. |
+| Seguro-viagem e despesas diversas | **R$1.800–3.100** | Seguro para duas pessoas, taxas locais, pequenos gastos e itens não previstos. |
+| **Subtotal estimado** | **R$65.500–91.200** |  |
+| Reserva de contingência (10%) | **R$6.600–9.100** | Proteção contra variação cambial, tarifas e imprevistos. |
+| **Total preliminar do casal** | **R$72.000–100.300** |  |
+| **Equivalente por pessoa** | **R$36.000–50.150** |  |
+
+**Referência de planejamento:** para uma viagem confortável sem padrão de luxo, é prudente trabalhar inicialmente com uma meta de **R$80.000–90.000 para o casal**, mantendo a faixa completa de R$72.000–100.300 como intervalo de incerteza. Não é um preço fechado nem uma cotação disponível para compra.
+
+### Como interpretar as tarifas aéreas observadas
+
+As páginas das companhias consultadas exibem tarifas de ida e volta para itinerários de 14 dias, não uma cotação open jaw equivalente ao roteiro. A Lufthansa, por exemplo, mostrou Recife–Veneza em setembro de 2027 a partir de R$8.426 por pessoa em uma consulta de tarifa ida e volta; a página de Veneza–Recife mostrou setembro a partir de €979, também em formato de ida e volta. Esses valores são apenas indicadores de mercado e **não devem ser somados nem tratados como preço do itinerário multicidades**. O orçamento de R$16.000–22.000 para o casal é uma provisão para a futura cotação real, sujeita a confirmação de bagagem, conexão protegida, aeroportos e datas.
+
+### Pontos que mais influenciam o custo
+
+1. **Ortisei:** cinco noites em setembro representam uma parcela relevante do orçamento; vale comparar hotel, pensão e apartamento com boa localização e cancelamento flexível.
+2. **Suíça:** Zurique e Lucerna têm hospedagem e alimentação caras. A escolha entre bilhetes avulsos e passes ferroviários deve ser feita depois de fechar os passeios e os deslocamentos.
+3. **Voos:** a diferença entre VCE/MXP na entrada e BSL/FRA/ZRH na saída pode alterar bastante o preço. A comparação deve ser feita como bilhete multicidades, e não pela soma de tarifas promocionais isoladas.
+4. **Noites técnicas:** as duas noites estão provisionadas no limite superior de hospedagem, mas só serão necessárias se os horários dos voos e as conexões terrestres justificarem.
+
+### Nível de confiança e reconfirmação
+
+- **Estimativa preliminar:** adequada para definir uma meta de poupança e comparar a viabilidade da viagem; não substitui orçamento com datas e hotéis selecionados.
+- **Preços de 2026 usados como referência:** servem como fotografia de mercado, não como garantia de tarifas de setembro de 2027.
+- **Reconfirmar:** tarifas aéreas open jaw; hospedagem nas datas exatas; horários e tarifas de trens; passes suíços; lifts e teleféricos; Cinque Terre Treno Card; seguro e taxas locais.
+- **Câmbio:** a conversão ilustrativa usa €1 = R$6,2003 (BCE, 10/12/2026). Atualizar a taxa e considerar spread/IOF no momento de montar a cotação final.
+
 ## Fontes consultadas e reconfirmação
 
 Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de planejadores/horários disponíveis, não horários confirmados para as datas de setembro de 2027.
@@ -273,9 +328,24 @@ Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de plan
 - [FlightConnections — Recife a Milão](https://www.flightconnections.com/pt/voos-de-rec-para-mxp): alternativas de uma escala, sem voo direto.
 - [FlightConnections — Recife a Frankfurt](https://www.flightconnections.com/pt/voos-de-rec-para-fra): alternativas de uma escala, sem voo direto.
 
+- [Hoteis.com — tendências de preços em Ortisei](https://www.hoteis.com/de1635278/hoteis-em-ortisei-italia/): referência de diária para duas pessoas; setembro de 2026 aparece em torno de R$2.804, sujeita a datas e disponibilidade.
+- [OrtiseiInVacanza — tarifas de hospedagem em meados de setembro de 2026](https://ortiseiinvacanza.it/blog/dove-dormire-a-ortisei-centro-le-migliori-soluzioni-per-ogni-budget): levantamento de mercado local, com grande dispersão de tarifas e mediana elevada; usado como alerta de sazonalidade, não como cotação.
+- [StayVersus — preços mensais de hotéis em Florença](https://stayversus.com/en/italy/florence/prices/): setembro de 2026, mediana aproximada de €250/noite para duas pessoas; hotéis de quatro estrelas com média indicada de €310.
+- [Trivago — hotéis em La Spezia](https://www.trivago.com.br/pt-BR/odr/hot%C3%A9is-la-spezia-it%C3%A1lia?search=200-26309): referências de preço e sazonalidade; valor normal indicado próximo de R$950/noite, sem cotação para datas específicas.
+- [StayVersus — preços mensais de hotéis em Zurique](https://stayversus.com/en/switzerland/zurich/prices/): setembro de 2026, mediana aproximada de €233/noite para duas pessoas; quatro estrelas em torno de €258.
+- [Staybello — hotéis em Lucerna](https://staybello.com/hotels/switzerland/lucerne/): referência de quarto duplo intermediário em torno de €217/noite, preços consultados em novembro de 2026.
+- [StayVersus — preços mensais de hotéis em Freiburg](https://stayversus.com/en/germany/freiburg-im-breisgau/prices/): setembro de 2026, mediana aproximada de €149/noite para duas pessoas.
+- [Lufthansa — Recife–Veneza](https://www.lufthansa.com/lhg/br/pt/o-d/cy-cy/recife-veneza): tarifa de ida e volta de 14 dias exibida para setembro de 2027; indicador de mercado, não cotação multicidades.
+- [Lufthansa — Veneza–Recife](https://www.lufthansa.com/lhg/br/en/o-d/cy-cy/venice-recife): tarifa de ida e volta de 14 dias exibida para setembro de 2027; não somar à tarifa anterior.
+- [Gardena Card — preços de teleféricos em Val Gardena](https://www.gardena-card.com/en/prices.asp): tabela de 2026 consultada para estimar lifts de Ortisei; tarifas e operação de 2027 a confirmar.
+- [Parco Nazionale delle Cinque Terre — tarifas da Treno MS Card](https://parconazionale5terre.it/page.php?id=158): preços oficiais de 2026; setembro é período de operação sazonal e as tarifas de 2027 devem ser reconfirmadas.
+- [Banco Central Europeu — câmbio de referência EUR/BRL](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-brl.en.html): €1 = R$6,2003 em 10/12/2026; usado somente para conversão ilustrativa.
+
 **A reconfirmar antes de reservar:** horários e dias de circulação do EuroCity em setembro/2027; obras e interrupções ferroviárias; conexão Bolzano–Ortisei; operação de teleféricos e ônibus de montanha; abertura de trilhas; passes e tarifas de Cinque Terre; voos REC–VCE/MXP e FRA/ZRH/BSL–REC; regras de visto e trânsito de todos os pontos de conexão; ônibus Freiburg–BSL e trens Freiburg–FRA/ZRH nas datas reais.
 
 ## Histórico de alterações
+
+- **11/12/2026 — estimativa preliminar de orçamento para duas pessoas:** incluída faixa de R$72.000–100.300 para o casal, com meta inicial de planejamento de R$80.000–90.000. A estimativa cobre voos multicidades, 18 noites-base e até duas noites técnicas, alimentação, transporte, atrações, seguro e contingência. Valores de 2026 são referências, não cotações garantidas para setembro de 2027; hospedagem confortável/intermediária é uma hipótese ainda não aprovada.
 
  - **11/12/2026 — comparação dos aeroportos de saída e duração:** comparados BSL, FRA e ZRH a partir de Freiburg e as opções aéreas de uma escala desde Recife. FRA passa a ser primeira opção de pesquisa pela variedade de conexões; BSL mantém vantagem de acesso terrestre por ônibus direto; ZRH fica como terceira alternativa. Não foi adicionada noite técnica fixa: depende dos horários reais. Com duas noites em Florença, o roteiro-base fica em 18 noites e 22–26 dias porta a porta; com até duas noites técnicas, a estimativa sobe para 24–28 dias, sujeita à contagem final por datas.\n\n - **11/12/2026 — validação da sequência interna:** confirmada a coerência logística de Ortisei → Florença → La Spezia com ônibus 350 e trem via Bolzano/Bologna, seguido de trem direto Florença–La Spezia; ligação direta La Spezia–Zurique prevista diariamente no horário 2027. Duas noites em Florença passam a compor a proposta-base para permitir um dia inteiro de visita; ainda não há reservas.\n\n- **11/12/2026 — seleção de trilhas em Ortisei e revisão da entrada:** registrado o perfil de trilha moderado, com descidas naturais aceitas desde que não íngremes/expostas/técnicas; priorizados Seceda, Alpe di Siusi, Resciesa e Vallunga, com Col Raiser–Seceda como alternativa longa. Excluídas do roteiro-base trilhas com ganho ou descida excessivos e trechos técnicos. Comparadas as entradas REC–VCE e REC–MXP; VCE passa a ser a hipótese logística preferencial, sem decisão final até cotação com datas e verificação de conexão protegida. Mantidas cinco noites em Ortisei e o limite de 30 dias. Nenhuma reserva realizada.\n\n- **11/12/2026 — revisão de entrada e saída:** Florença passa a ser avaliada como parada intermediária Ortisei → Florença → La Spezia, e não como ponto de entrada presumido. Incluída comparação preliminar de REC–VCE/MXP e dos aeroportos BSL/FRA/ZRH para o retorno; Freiburg permanece como última base turística, mas não como aeroporto de embarque. A escolha depende de cotações e horários para datas específicas.
 
