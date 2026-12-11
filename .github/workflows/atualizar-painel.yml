@@ -1,0 +1,32 @@
+name: Atualizar painel de viagens
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: painel-viagens-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  atualizar-painel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Obter repositório
+        uses: actions/checkout@v4
+      - name: Gerar SVG
+        run: python3 scripts/generate_dashboard.py
+      - name: Commit somente se houver diferença
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/painel-viagens.svg
+          if git diff --cached --quiet; then
+            echo "Painel já está atualizado; nenhum commit necessário."
+            exit 0
+          fi
+          git commit -m "docs: atualizar painel visual de viagens"
+          git push

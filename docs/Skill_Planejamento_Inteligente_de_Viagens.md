@@ -1,6 +1,6 @@
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.14  
+**Versão:** 1.16  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -380,9 +380,11 @@ O projeto continuará usando imagens hospedadas em suas fontes originais, refere
 4. Não substituir links que ainda funcionam apenas por preferência técnica. Se um link falhar, procurar primeiro a página original e uma URL atualizada da mesma imagem; se ela tiver sido removida ou não puder ser recuperada, selecionar uma alternativa com origem e licença verificáveis.
 5. Preservar a estrutura do roteiro e os créditos. Ao trocar uma imagem, atualizar o texto alternativo, a legenda, o autor, a fonte, a licença e o link de origem, conforme os dados disponíveis.
 6. Fazer uma revisão de funcionamento dos links de imagem a cada três meses, verificando os roteiros que contêm imagens. Registrar data da revisão, links quebrados, correções e itens que não puderam ser resolvidos.
-7. A revisão trimestral deve ser manual enquanto não houver uma opção comprovadamente sem custo. Não criar tarefa agendada, automação, integração, chamada de API paga, serviço externo pago ou uso de créditos adicionais para este projeto.
-8. **Regra absoluta de custo:** nenhuma atividade deste projeto pode gerar cobrança adicional, consumo de créditos pagos ou uso de API faturada. Se uma ferramenta ou tarefa puder consumir créditos do espaço de trabalho, franquia de uso que o usuário não autorizou ou cobrança externa, não executá-la; explicar a limitação e solicitar orientação.
-9. Uma verificação trimestral não autoriza mudanças automáticas no conteúdo: apresentar os links com falha e as substituições propostas; manter decisões e imagens aprovadas até que a atualização seja segura e compatível com as fontes.
+7. A revisão trimestral dos links de imagens permanece manual e sob demanda. Não criar agendamento ou monitoramento recorrente.
+8. **Exceção autorizada para o painel visual do repositório GitHub:** é permitido usar GitHub Actions exclusivamente por acionamento manual do usuário, usando o evento `workflow_dispatch`. O workflow não pode conter gatilhos `push`, `pull_request`, `schedule`, `cron`, `repository_dispatch` ou qualquer execução automática.
+9. A atualização deve ser iniciada pela aba **Actions → Atualizar painel de viagens → Run workflow**. O gerador compara o SVG produzido e cria commit somente quando houver diferença. Não executar o gerador automaticamente em resposta a commits, alterações de arquivos ou passagem do tempo.
+10. **Limite de custo:** não habilitar cobrança, excedentes pagos, serviços externos pagos, APIs faturadas ou créditos adicionais. O acionamento manual evita consumo recorrente em segundo plano, mas cada execução ainda consome minutos de GitHub Actions e depende da franquia e das regras de cobrança do plano. Se houver risco de cobrança não autorizada, não executar o workflow e atualizar o painel manualmente.
+11. A automação manual do painel não autoriza alterar roteiros, reservas, decisões ou conteúdo de viagem. O cadastro de maturidade em `data/trips_status.json` é editorial, constitui a fonte dos estágios e notas exibidos e deve ser atualizado manualmente quando o estágio de uma viagem mudar; o gerador não interpreta automaticamente os arquivos Markdown. A revisão de links de imagens continua independente e manual.
 
 
 ## Procedimento manual sob demanda — revisão de links de imagens
@@ -413,6 +415,9 @@ O projeto continuará usando imagens hospedadas em suas fontes originais, refere
 
 
 ## Histórico de versões
+
+- **1.16 — 11/12/2026:** restringido o painel visual a acionamento manual via `workflow_dispatch`, sem gatilhos por commit ou agendamento; mantida a comparação do SVG antes do commit, cadastro editorial manual e vedação a cobranças adicionais.
+- **1.15 — 11/12/2026:** autorizada exceção restrita para painel visual no GitHub Actions dentro da franquia gratuita, com filtros de caminhos, comparação antes de commitar, sem agendamento ou serviços pagos; mantida a revisão de imagens manual.
 
 - **1.14 — 11/12/2026:** documentado procedimento manual sob demanda para revisar links de imagens, com relatório sem alterações automáticas e restrições explícitas contra agendamento, automação e custos adicionais.
 

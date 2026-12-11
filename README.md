@@ -4,6 +4,16 @@ Repositório de preservação e continuidade do **Atlas Pessoal de Viagens**. Re
 
 > **Ponto de partida:** consulte primeiro o [Atlas Pessoal de Viagens — documento mestre](./docs/Atlas_Pessoal_de_Viagens_mestre.md). As regras completas de trabalho estão em [Skill — Planejamento Inteligente de Viagens](./docs/Skill_Planejamento_Inteligente_de_Viagens.md).
 
+## Painel visual de acompanhamento
+
+![Painel de maturidade do planejamento de viagens](./assets/painel-viagens.svg)
+
+O painel resume o estágio de refinamento dos 12 roteiros. A classificação é editorial e não representa reservas ou confirmação de viagem. Os dados são mantidos em [data/trips_status.json](./data/trips_status.json), com notas e pendências por destino.
+
+A atualização do painel é **exclusivamente manual**: não há execução por commit, agendamento ou outro gatilho automático. Para atualizar, acesse **Actions → Atualizar painel de viagens → Run workflow**. O fluxo compara o SVG produzido e só cria commit se houver diferença.
+
+**Importante:** o cadastro em [data/trips_status.json](./data/trips_status.json) é a fonte editorial dos estágios e das notas exibidas. Ele precisa ser atualizado manualmente quando a classificação de uma viagem mudar; o gerador não interpreta automaticamente o conteúdo dos arquivos Markdown. A execução manual consome minutos de GitHub Actions somente quando acionada e continua sujeita à franquia e às regras de cobrança do plano.
+
 ## Objetivos do repositório
 
 - Preservar o histórico documental e reduzir o risco de perda de arquivos.
@@ -124,7 +134,7 @@ Não usar “reservado” como sinônimo de “planejado”.
 
 As imagens e referências externas incluídas nos roteiros podem ter licenças próprias. Antes de redistribuir imagens ou outros materiais, conferir as páginas de origem e preservar atribuições e condições de licença. Links externos não significam que o conteúdo esteja sob licença aberta.
 
-Manter as imagens nos links externos originais, com créditos, página de origem e licença informada pela fonte. Para o GitHub, preferir miniaturas com largura de até 960 px e abaixo de 5 MB (idealmente abaixo de 1,5 MB). Revisar manualmente os links de imagem a cada três meses e corrigir os que falharem, preservando créditos e verificando a licença de eventuais substitutas. Não criar automações, tarefas agendadas, APIs pagas, serviços externos pagos ou qualquer atividade que gere cobrança adicional ou consumo de créditos pagos; se a única opção automatizada consumir franquia/créditos, a revisão permanece manual. Não embutir imagens em base64 no Markdown.
+Manter as imagens nos links externos originais, com créditos, página de origem e licença informada pela fonte. Para o GitHub, preferir miniaturas com largura de até 960 px e abaixo de 5 MB (idealmente abaixo de 1,5 MB). Revisar manualmente os links de imagem a cada três meses e corrigir os que falharem, preservando créditos e verificando a licença de eventuais substitutas. Essa revisão de imagens permanece manual. Exceção autorizada: o painel visual pode ser regenerado por GitHub Actions apenas em alterações nos caminhos definidos no workflow, dentro da franquia gratuita, sem agendamento ou serviços pagos e com commit somente quando o SVG mudar. Não habilitar cobranças nem excedentes pagos; se a franquia gratuita não estiver disponível, manter a atualização manual. Não embutir imagens em base64 no Markdown.
 
 ---
 
