@@ -1,7 +1,7 @@
 # Viagem 08 — Canadá: Quebec City e Montreal
 
 > Documento individual do Atlas Pessoal de Viagens.  
-> **Status:** Pesquisando / roteiro em estruturação. Outono de 2027 definido como estação de referência; datas, cidades adicionais, noites e rota aérea continuam em avaliação. Nada foi reservado.  
+> **Status:** Roteiro-base aprovado para orçamento: outono/2027, 16 noites no Canadá, Montreal → Quebec City → Ottawa → Toronto e Niagara Falls como bate-volta. Datas e preços ainda são estimativas; nenhuma reserva foi feita.  
 > **Origem e retorno:** Recife (REC). **Limite absoluto:** 30 dias corridos, incluindo voos, conexões e deslocamentos internos.  
 > **Pesquisa refinada:** 11/12/2026.
 
@@ -11,22 +11,23 @@
 
 ## 1. Objetivo e configuração recomendada
 
-Combinar **Quebec City e Montreal** em uma única viagem, preservando duas cidades-base e evitando excursões longas entre elas.
+Combinar **Montreal, Quebec City, Ottawa e Toronto** em uma única viagem de outono, com Niagara Falls como bate-volta desde Toronto. O roteiro-base foi aprovado para orçamento, mantendo as cidades e noites abaixo; datas e reservas permanecem pendentes.
 
-**Configuração de trabalho:** 9 noites no Canadá: 4 noites em Montreal, 4 em Quebec City e 1 noite final em Montreal para proteger o retorno internacional por YUL. A duração porta a porta estimada é de **12–14 dias**, dependendo das conexões e dos horários dos voos. A proposta fica abaixo do limite de 30 dias.
+**Configuração aprovada para orçamento:** 16 noites no Canadá — Montreal (4), Quebec City (4), Ottawa (3) e Toronto (5). Duração porta a porta estimada em **19–21 dias**, incluindo saída e retorno por Recife e conexões internacionais. Mantém margem confortável dentro do limite absoluto de 30 dias.
 
-**Sequência preferencial:** Recife (REC) → Montreal (YUL) → Quebec City (trem) → Montreal (trem) → Recife (REC).
+**Sequência preferencial:** Recife (REC) → Montreal (YUL) → Quebec City → Ottawa → Toronto → Toronto Pearson (YYZ) → Recife (REC). Estudar bilhete multi-city/open jaw, com entrada por YUL e retorno por YYZ, preferencialmente em bilhete único protegido e com no máximo uma conexão.
 
-O retorno a Montreal é uma exceção logística deliberada: YUL oferece mais opções internacionais que YQB, e a noite final evita depender de uma conexão ferroviária no mesmo dia do voo internacional. A alternativa open jaw YUL/YQB só deve ser comparada se houver passagem protegida, com no máximo uma conexão e sem escala que exija visto de trânsito não disponível.
+A última noite deve ser em Toronto, evitando chegar de trem de Ottawa e embarcar no mesmo dia. Não voltar a Montreal, salvo se a diferença de tarifa aérea compensar o deslocamento adicional.
 
 ## 2. Cidades-base e noites
 
 | Ordem | Cidade-base | Noites | Função | Hospedagem sugerida |
 |---:|---|---:|---|---|
-| 1 | Montreal | 4 | Chegada internacional, adaptação e exploração urbana | Downtown, Quartier des Spectacles ou perto de metrô |
-| 2 | Quebec City | 4 | Centro histórico, patrimônio e excursões regionais | Vieux-Québec / Saint-Jean / perto da Gare du Palais |
-| 3 | Montreal | 1 | Pernoite de proteção antes do voo de retorno | Próximo à estação ferroviária ou com acesso simples a YUL |
-| | **Total** | **9** | | |
+| 1 | Montreal | 4 | Chegada internacional e atrações urbanas | Downtown / Quartier des Spectacles, perto do metrô |
+| 2 | Quebec City | 4 | Centro histórico e excursões regionais | Vieux-Québec / Saint-Jean |
+| 3 | Ottawa | 3 | Capital, museus e Gatineau Park | Downtown / ByWard Market |
+| 4 | Toronto | 5 | Metrópole, museus, waterfront e bate-volta a Niagara Falls | Downtown, perto de Union Station ou metrô |
+| | **Total** | **16** | | |
 
 ### Bairros e critérios de hospedagem
 
@@ -110,24 +111,19 @@ Classificação operacional: **A** = autônoma por transporte público; **B** = 
 
 **Critério:** categorias e tempos são preliminares. Antes de reservar, verificar horários, frequência, acessibilidade, último trecho e tempo porta a porta. Excursão organizada não é sinônimo de bate-volta independente nem de reserva confirmada.
 
-## 6. Roteiro diário de referência — 9 noites
+## 6. Roteiro diário de referência — 16 noites
 
-| Dia | Base / deslocamento | Manhã | Tarde / noite |
-|---:|---|---|---|
-| 1 | Recife | Embarque internacional | Início da contagem porta a porta |
-| 2 | Montreal | Chegada a YUL, imigração e traslado | Check-in e descanso; passeio leve perto do hotel |
-| 3 | Montreal | Vieux-Montréal e Place Jacques-Cartier | Basílica / Old Port e jantar na região |
-| 4 | Montreal | Mount Royal e mirante | Museu de Belas Artes ou bairro Plateau |
-| 5 | Montreal | Jean-Talon Market e Little Italy | Mile End / Plateau; noite livre |
-| 6 | Montreal → Quebec City | Trem VIA Rail | Check-in e exploração leve de Vieux-Québec |
-| 7 | Quebec City | Upper Town, Château Frontenac e Terrasse Dufferin | Petit-Champlain e Place Royale |
-| 8 | Quebec City | Cataratas de Montmorency | Retorno à cidade; Plains of Abraham ou museu |
-| 9 | Quebec City | Excursão de dia inteiro à Île d’Orléans | Vilarejos, produtores e mirantes; retorno à base |
-| 10 | Quebec City → Montreal | Trem de retorno | Pernoite em Montreal, preferencialmente com acesso simples a YUL |
-| 11 | Montreal / YUL | Traslado ao aeroporto | Voo internacional de retorno |
-| 12–14 | Em trânsito / Recife | Conexões internacionais, conforme bilhete | Chegada a Recife; encerrar a contagem |
+| Dia | Base / deslocamento | Plano de referência |
+|---:|---|---|
+| 1 | Recife → em trânsito | Saída internacional; início da contagem porta a porta |
+| 2–5 | Montreal (4 noites) | Chegada e adaptação; Vieux-Montréal/Old Port; Mount Royal e museu; Jean-Talon, Little Italy, Plateau e Mile End |
+| 6–9 | Quebec City (4 noites) | Trem Montreal–Quebec; Vieux-Québec; Montmorency; dia de Île d’Orléans ou Jacques-Cartier; Wendake opcional |
+| 10–12 | Ottawa (3 noites) | Trem Quebec–Ottawa no dia 10; Parliament Hill, museu nacional, ByWard Market e um dia para Gatineau Park se o acesso sazonal estiver adequado |
+| 13–17 | Toronto (5 noites) | Trem Ottawa–Toronto no dia 13; ROM/AGO e bairros; CN Tower e waterfront; Distillery District/St. Lawrence Market; um dia inteiro para Niagara Falls; um dia flexível para Toronto Islands ou bairros |
+| 18 | Toronto / YYZ | Voo internacional de retorno, se a passagem multi-city estiver disponível e protegida |
+| 19–21 | Em trânsito / Recife | Conexões e chegada, conforme bilhete; duração total estimada de 19–21 dias |
 
-**Duração:** 9 noites no Canadá e estimativa de 12–14 dias corridos porta a porta. Ajustar o calendário após cotação dos voos reais. Não usar o dia 10 para voltar de trem e embarcar imediatamente em voo internacional: a noite adicional em Montreal é margem de segurança intencional.
+**Duração:** 16 noites no Canadá e aproximadamente 19–21 dias porta a porta. Os dias 10 e 13 são dias de deslocamento ferroviário e não devem ser contados como dias inteiros de visita. A última noite em Toronto protege o voo internacional; não programar a chegada de trem de Ottawa no mesmo dia do voo.
 
 ## 7. Época recomendada e comparativo sazonal
 
@@ -162,8 +158,8 @@ As cores variam por ano, altitude e clima; a janela não garante pico de folhage
 
 **Aeroportos**
 - Entrada preferencial: Montreal–Trudeau (YUL).
-- Saída preferencial: YUL, após retorno de trem desde Quebec City.
-- Alternativa: YQB (Quebec City), somente se aparecer rota protegida e adequada em tempo, conexões e documentação.
+- Saída preferencial: Toronto Pearson (YYZ), após a etapa de Toronto.
+- Estudar passagem multi-city/open jaw REC–YUL e YYZ–REC, comparando com ida e volta por YUL e o custo de voltar a Montreal.
 
 **Pesquisa de malha consultada em 11/12/2026**
 - Não foi identificada opção direta REC–YUL nas rotas consultadas.
@@ -176,19 +172,19 @@ As cores variam por ano, altitude e clima; a janela não garante pico de folhage
 1. Priorizar bilhete único e protegido, com no máximo uma conexão.
 2. Verificar documentação de trânsito em todos os países e aeroportos, inclusive no retorno.
 3. Evitar self-transfer, troca de aeroporto e retirada/re-despacho de bagagem em conexão.
-4. Comparar tempo porta a porta, duração da conexão, bagagem, preço final e risco de perda.
-5. Não fechar passagem antes de definir a documentação canadense aplicável.
+4. Comparar o open jaw YUL/YYZ com REC–YUL–REC; incluir o custo e o tempo de voltar a Montreal na comparação.
+5. Comparar tempo porta a porta, bagagem, preço final e risco de conexão.
+6. Não comprar antes de definir a documentação canadense aplicável.
 
 ## 9. Transporte terrestre e local
 
-### Montreal ↔ Quebec City
+### Trechos intermunicipais — VIA Rail
 
-**Recomendação: VIA Rail.**
-- Distância ferroviária aproximada: 270 km.
-- Duração média publicada: 3h26.
-- A VIA Rail publica cerca de 34 partidas semanais; horários e tarifas variam por dia e antecedência.
-- Estações: Montréal Central Station e Gare du Palais (Quebec City).
-- Comprar bilhete após definir os voos; comparar classe, bagagem e condições de alteração.
+**Recomendação: VIA Rail para os três trechos principais.**
+- Montreal → Quebec City: média publicada de 3h26, cerca de 34 partidas semanais.
+- Quebec City → Ottawa: média publicada de 5h53, cerca de 28 partidas semanais; reservar praticamente um dia para deslocamento.
+- Ottawa → Toronto: média publicada de 4h42, cerca de 51 partidas semanais.
+- Comprar bilhetes após definir os voos; comparar horários, preço final, classe, bagagem e condições de alteração. Tarifas de exemplo consultadas em dezembro de 2026 partem de aproximadamente CAD 55–62 por pessoa por trecho, mas variam bastante por data e antecedência.
 
 **Ônibus:** comparar operadores e horários quando as datas forem definidas. Pode ter tarifa competitiva, mas considerar terminal, duração, bagagem e acesso à hospedagem. Não presumir vantagem sem comparar porta a porta.
 
@@ -204,6 +200,12 @@ As cores variam por ano, altitude e clima; a janela não garante pico de folhage
 - Ônibus RTC 76 conecta o aeroporto à região de Sainte-Foy; a linha 80 segue em direção ao centro via Les Saules.
 - Pode ser necessário conectar com linhas urbanas de maior frequência.
 - Táxi/aplicativo pode ser mais conveniente com bagagem, chegada tarde ou hospedagem no centro histórico.
+
+### Toronto e Niagara Falls
+
+- Toronto → Niagara Falls: para o bate-volta, comparar GO Transit (serviço durante todo o ano, com trem direto ou combinação trem + ônibus conforme horário) e VIA Rail (média próxima de 2h por sentido e frequência menor, cerca de 7 partidas semanais).
+- WEGO facilita a circulação entre atrações de Niagara Falls; conferir tarifa e horários sazonais.
+- Não depender de um único trem da VIA Rail para a ida e volta do bate-volta. GO Transit tende a oferecer maior flexibilidade; confirmar grade e bilhete combinado GO+WEGO.
 
 ### Transporte urbano
 
@@ -222,33 +224,59 @@ As cores variam por ano, altitude e clima; a janela não garante pico de folhage
 
 Aplicar o padrão do projeto: **2 viajantes como premissa configurável**, quarto privativo, banheiro privativo, localização prática, conforto e segurança, sem luxo como padrão. A categoria final ainda precisa ser cotada.
 
-- Montreal: Downtown / Quartier des Spectacles ou Vieux-Montréal, perto do metrô.
-- Quebec City: Vieux-Québec / Saint-Jean ou área próxima à Gare du Palais, ponderando ladeiras e bagagem.
-- Última noite em Montreal: priorizar acesso simples à estação e a YUL.
+- Montreal (4 noites): Downtown / Quartier des Spectacles, perto do metrô.
+- Quebec City (4 noites): Vieux-Québec / Saint-Jean, ponderando ladeiras e bagagem.
+- Ottawa (3 noites): Downtown / ByWard Market, com acesso a museus e transporte para Gatineau.
+- Toronto (5 noites): Downtown / Union Station ou perto de linha de metrô, para facilitar o trem, atrações e traslado a YYZ.
 - Comparar cancelamento flexível, nota recente, impostos, café da manhã, elevador, aquecimento no inverno e ar-condicionado no verão.
 - Não incluir quartos ou banheiros compartilhados na seleção-base.
 
-## 11. Orçamento — pendente de cotação
+## 11. Orçamento preliminar — outono de 2027
 
-Ainda não há total confiável: faltam datas definitivas, categoria de hotel e cotações de transporte e atrações. Para a próxima rodada, usar **2 viajantes** como premissa padrão, editável mediante indicação diferente.
+**Base do cálculo:** 2 adultos compartilhando 1 quarto privativo; 16 noites no Canadá; cerca de 17 dias de despesas locais; padrão confortável sem luxo; saída de Recife em torno de 5/10/2027, chegada ao Canadá por volta de 6/10 e retorno aéreo por Toronto em torno de 22/10. Datas ilustrativas, não reservadas.
 
-| Categoria | Premissa / observação |
-|---|---|
-| Voos REC–YUL–REC | Bilhete com até uma conexão; comparar bagagem e taxas |
-| Hospedagem | 9 noites; quarto e banheiro privativos |
-| Trem VIA Rail | Dois trechos: Montreal–Quebec e Quebec–Montreal |
-| Transporte urbano | STM, RTC e ônibus 747 |
-| Excursões | Montmorency e Île d’Orléans; eventual Wendake |
-| Museus e atrações | Selecionar ingressos pagos após definir interesses |
-| Alimentação | Café, almoço, jantar e lanches |
-| Seguro viagem | Cobertura médica e assistência |
-| Contingência | Incluir margem de 10% no orçamento consolidado |
+**Câmbio de referência:** CAD 1 = R$ 3,994 em 11/12/2026. É uma taxa de mercado de referência, não a taxa final de cartão, banco ou casa de câmbio. Para planejamento, acrescentar margem cambial e IOF conforme meio de pagamento. [Wise — histórico CAD/BRL](https://wise.com/br/currency-converter/cad-to-brl-rate/history).
 
-Valores em CAD devem ser convertidos para BRL com câmbio e data registrados. Não apresentar estimativas como tarifas disponíveis ou reservas.
+### Estimativa por categoria — 2 viajantes
+
+| Categoria | Estimativa em CAD ou BRL | Estimativa em BRL |
+|---|---:|---:|
+| Voos multi-city REC–YUL / YYZ–REC | R$ 9.000–14.000 (2 pessoas) | R$ 9.000–14.000 |
+| Hospedagem — 16 noites, 1 quarto | CAD 3.600–4.800 | R$ 14.400–19.200 |
+| Alimentação — 17 dias | CAD 3.000–4.200 | R$ 12.000–16.800 |
+| Trens intermunicipais, GO/WEGO e transporte urbano | CAD 600–1.000 | R$ 2.400–4.000 |
+| Atrações e excursões pagas | CAD 500–900 | R$ 2.000–3.600 |
+| Seguro viagem para 2 pessoas | R$ 700–1.400 | R$ 700–1.400 |
+| eTA ou visto canadense | CAD 14–370 para 2, conforme elegibilidade | R$ 56–1.480 |
+| **Subtotal estimado** | | **R$ 40.600–60.500** |
+| Contingência de 10% | | **R$ 4.100–6.100** |
+| **Total preliminar para 2 pessoas** | | **R$ 44.700–66.600** |
+| **Referência por pessoa** | | **R$ 22.350–33.300** |
+
+**Como interpretar:** faixa de planejamento, não cotação garantida. O valor de hospedagem usa como referência preços médios publicados para hotéis 3 estrelas em outubro (faixa ampla de CAD 165–435/noite) e médias de cidade observadas para Montreal, Quebec City, Ottawa e Toronto. O orçamento assume quarto privativo compartilhado. Toronto tende a pressionar a média de alimentação e hospedagem. [Trivago — faixa sazonal de hotéis em outubro](https://www.trivago.ca/en-CA); [BudgetYourTrip — alimentação no Canadá](https://www.budgetyourtrip.com/canada/); [BudgetYourTrip — alimentação em Toronto](https://www.budgetyourtrip.com/canada/toronto/).
+
+### Referências de preços observados
+
+- **Voos:** resultados consultados em dezembro de 2026 mostram Recife–Montreal ida e volta a partir de cerca de R$ 3.506 em datas de 2027, e ofertas Recife–Toronto ida e volta na faixa de R$ 3.690 em datas de início de 2027. Não são bilhetes multi-city nas datas do roteiro. Por isso, foi reservado um intervalo de R$ 4.500–7.000 por pessoa para o open jaw, com bagagem e conexões adequadas. [Expedia — REC–YUL](https://www.expedia.com.br/lp/voos/rec/yul/recife-para-montreal); [GOL — Recife–Canadá](https://www.voegol.com.br/br/voos-de-recife-para-canada).
+- **Hotéis:** a referência pública de outubro para hotéis 3 estrelas varia amplamente; os valores reais dependem do bairro, fim de semana, impostos e política de cancelamento. Cotar hotéis específicos quando a janela de datas for definida. [Trivago](https://www.trivago.ca/en-CA).
+- **Trens:** tarifas de exemplo publicadas pela VIA Rail em dezembro de 2026 partem de cerca de CAD 55–62 por pessoa em alguns trechos, sem impostos e sujeitas à data. Para três trechos, reservar CAD 330–600 para duas pessoas antes de eventuais upgrades. [Montreal–Quebec](https://www.viarail.ca/en/explore-our-destinations/trains/ontario-and-quebec/montreal-quebec-city); [Quebec–Ottawa](https://www.viarail.ca/en/explore-our-destinations/trains/ontario-and-quebec/quebec-ottawa); [Ottawa–Toronto](https://www.viarail.ca/en/explore-our-destinations/trains/ontario-and-quebec/ottawa-toronto).
+- **Niagara Falls:** a VIA Rail publica média de cerca de 2h por sentido e 7 partidas semanais; GO Transit oferece serviço regional durante todo o ano e pode ser mais flexível para o bate-volta. [VIA Rail Toronto–Niagara Falls](https://www.viarail.ca/en/explore-our-destinations/trains/ontario-and-quebec/toronto-niagara-falls); [GO Transit](https://www.gotransit.com/en/partners-and-promotions/toronto-to-niagara-falls-weekday-trips).
+- **Alimentação:** a média reportada para o Canadá é aproximadamente CAD 87 por pessoa/dia; Toronto aparece mais cara. A faixa orçada de CAD 90–125 por pessoa/dia considera refeições variadas, cafés e algumas refeições simples, sem restaurantes sofisticados todos os dias. [BudgetYourTrip](https://www.budgetyourtrip.com/canada/).
+- **Atrações:** provisão de CAD 500–900 para duas pessoas, a ser refinada quando forem escolhidos os museus e mirantes. O Toronto CityPASS pode ser comparado se CN Tower, ROM e outras atrações do pacote forem selecionadas; o preço adulto publicado é CAD 134,96 antes de HST. [ROM — ingressos e CityPASS](https://www.rom.on.ca/visit/visitor-information).
+
+### Itens que podem alterar o total
+
+1. **Visto:** eTA custa CAD 7 por pessoa se o viajante for elegível. Se for necessário visto de visitante, a taxa é CAD 100 por pessoa; biometria CAD 85 por indivíduo, ou máximo CAD 170 para familiares elegíveis que solicitem juntos. Para duas pessoas, estimar CAD 14 com eTA ou até CAD 370 com visto e biometria, sem incluir serviços externos. [IRCC — taxas de visto](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/apply-visitor-visa.html); [IRCC — biometria](https://www.canada.ca/en/immigration-refugees-citizenship/services/biometrics.html).
+2. **Bagagem e conexões:** tarifas mais baratas podem excluir bagagem despachada ou exigir conexões longas; não escolher passagem com self-transfer.
+3. **Hospedagem:** eventos, fins de semana e cancelamento flexível podem elevar o custo; confirmar impostos e taxas no checkout.
+4. **Câmbio:** o valor em reais pode mudar até a compra; usar margem de segurança.
+5. **Seguro:** a provisão é preliminar; cotar cobertura médica, repatriação e condições preexistentes aplicáveis.
+
+**Meta de orçamento recomendada para planejamento:** trabalhar inicialmente com **R$ 55.000 para duas pessoas**, sem tratar esse valor como teto definitivo. O intervalo de segurança atual é R$ 44.700–66.600. A próxima etapa é substituir estimativas por cotações de voo multi-city e hotéis com datas exatas.
 
 ## 12. Documentos e entrada no Canadá — brasileiros
 
-Brasileiros precisam de **visto de visitante ou eTA**, conforme a situação individual.
+Brasileiros precisam de **visto de visitante ou eTA**, conforme a situação individual. A eTA custa CAD 7 por pessoa se houver elegibilidade; o visto de visitante custa CAD 100 por pessoa e a biometria CAD 85 por pessoa (ou máximo CAD 170 para familiares elegíveis que solicitem juntos).
 
 Um cidadão brasileiro pode ser elegível à eTA para viajar de avião se:
 1. viajar com passaporte brasileiro válido;
@@ -279,7 +307,10 @@ Documentos de apoio recomendados: passaporte, autorização/visto correspondente
 
 ## 14. Mapas
 
-- [Mapa geral — Montreal → Quebec City → Montreal (trem)](https://www.google.com/maps/dir/?api=1&origin=Montreal%2C%20Quebec%2C%20Canada&destination=Montreal%2C%20Quebec%2C%20Canada&waypoints=Quebec%20City%2C%20Quebec%2C%20Canada&travelmode=transit)
+- [Mapa geral — Montreal → Quebec City → Ottawa → Toronto](https://www.google.com/maps/dir/?api=1&origin=Montreal%2C%20Quebec%2C%20Canada&destination=Toronto%2C%20Ontario%2C%20Canada&waypoints=Quebec%20City%2C%20Quebec%2C%20Canada%7COttawa%2C%20Ontario%2C%20Canada&travelmode=transit)
+- [Mapa do bate-volta — Toronto → Niagara Falls](https://www.google.com/maps/dir/?api=1&origin=Toronto%2C%20Ontario%2C%20Canada&destination=Niagara%20Falls%2C%20Ontario%2C%20Canada&travelmode=transit)
+- [Mapa de atrações em Toronto](https://www.google.com/maps/search/?api=1&query=CN%20Tower%2C%20Royal%20Ontario%20Museum%2C%20Distillery%20District%2C%20St%20Lawrence%20Market%2C%20Toronto)
+- [Mapa de Ottawa e Gatineau Park](https://www.google.com/maps/search/?api=1&query=Parliament%20Hill%2C%20ByWard%20Market%2C%20Gatineau%20Park%2C%20Ottawa)
 - [Mapa de atrações em Montreal](https://www.google.com/maps/search/?api=1&query=Old%20Montreal%2C%20Mount%20Royal%2C%20Pointe-a-Calliere%2C%20Montreal%20Museum%20of%20Fine%20Arts%2C%20Jean-Talon%20Market)
 - [Mapa de Vieux-Québec](https://www.google.com/maps/search/?api=1&query=Vieux-Quebec%2C%20Chateau%20Frontenac%2C%20Petit-Champlain%2C%20Place%20Royale)
 - [Mapa das Cataratas de Montmorency](https://www.google.com/maps/search/?api=1&query=Parc%20de%20la%20Chute-Montmorency%2C%20Quebec)
@@ -309,18 +340,19 @@ Documentos de apoio recomendados: passaporte, autorização/visto correspondente
 
 ## 16. Pendências e decisões futuras
 
-- [x] Estação principal escolhida: outono/2027. Datas exatas ainda pendentes.
-- [ ] Confirmar se a premissa de 2 viajantes se aplica a esta viagem.
-- [ ] Definir categoria de hospedagem e teto de orçamento; elaborar orçamento detalhado em CAD e BRL.
+- [x] Estação principal escolhida: outono/2027.
+- [x] Roteiro-base aprovado para orçamento: Montreal (4 noites), Quebec City (4), Ottawa (3) e Toronto (5); Niagara Falls como bate-volta.
+- [x] Duração estimada: 19–21 dias porta a porta, abaixo do limite de 30 dias.
+- [ ] Confirmar se o orçamento deve permanecer baseado em 2 viajantes.
+- [ ] Definir datas exatas e comparar bilhete multi-city REC–YUL / YYZ–REC com ida e volta por YUL.
+- [ ] Cotar voos com no máximo uma conexão, bilhete protegido e bagagem adequada; verificar vistos de trânsito.
+- [ ] Cotar hotéis de quarto privativo nas quatro cidades e confirmar impostos/cancelamento.
 - [ ] Confirmar elegibilidade individual para eTA ou necessidade de visto canadense.
-- [ ] Cotar REC–YUL–REC com no máximo uma conexão, verificando vistos de trânsito.
-- [ ] Comparar retorno YUL com open jaw por YQB, sem conexão em país que exija visto não disponível.
-- [ ] Validar o calendário porta a porta em aproximadamente 19–21 dias se Toronto e Ottawa forem incluídas; manter o teto de 30 dias.
-- [ ] Selecionar hotel em Montreal e Quebec City com localização e acessibilidade adequadas.
+- [ ] Selecionar museus e atrações pagas; comparar Toronto CityPASS com ingressos avulsos.
+- [ ] Cotar os três trechos VIA Rail e o bate-volta GO Transit/WEGO a Niagara Falls.
 - [ ] Escolher tour/shuttle ou aluguel de carro por um dia para Île d’Orléans.
-- [ ] Confirmar se Wendake entra no dia livre ou permanece opcional.
-- [ ] Decidir se Toronto e Ottawa entram no roteiro-base ou ficam como extensão opcional.
-- [ ] Se aprovadas, confirmar a rota contínua REC–YUL / YYZ–REC e distribuir as datas entre Quebec, Ottawa e Toronto para acompanhar a folhagem.
+- [ ] Reconfirmar folhagem, horários sazonais e acesso a Gatineau Park em setembro de 2027.
+- [ ] Substituir as faixas de orçamento por cotações datadas antes de qualquer compra.
 
 ---
 
@@ -426,11 +458,11 @@ A progressão das cores favorece a rota de leste para oeste:
 2. **Ottawa / Gatineau Park:** Fall Rhapsody ocorre tipicamente do fim de setembro a meados de outubro; parques podem ficar lotados e o acesso/shuttle muda conforme o calendário.
 3. **Toronto:** a Destination Toronto indica que o pico urbano costuma ocorrer em meados ou no fim de outubro, sujeito ao clima.
 
-**Janela de estudo para o percurso ampliado:** aproximadamente 5 a 21 de outubro de 2027. É uma janela de planejamento, não datas confirmadas: coloca Quebec City no início de outubro, Ottawa em meados do mês e Toronto mais perto da segunda metade de outubro. A progressão é uma tentativa de conciliar as temporadas, não uma garantia de pico em todas as cidades.
+**Janela ilustrativa:** saída de Recife em torno de 5 de outubro de 2027, chegada ao Canadá por volta de 6 de outubro, 16 noites no Canadá e voo de retorno em torno de 22 de outubro. A chegada a Recife poderá ocorrer entre 23 e 25 de outubro, conforme conexões. Datas ainda não confirmadas. A progressão é uma tentativa de conciliar as temporadas, não uma garantia de pico em todas as cidades.
 
-A viagem não precisa ser organizada exclusivamente para perseguir o pico das folhas: clima, conforto, voos e disponibilidade de atrações também devem pesar. O guia turístico oficial de Quebec City aponta fim de setembro/início de outubro como janela principal; Destination Toronto indica pico em meados/final de outubro; a NCC alerta que Gatineau Park fica muito movimentado no outono. Assim, a ordem Quebec → Ottawa → Toronto e a janela de 5–21 de outubro são o melhor compromisso preliminar, mas não asseguram pico simultâneo. Reconfirmar mapas oficiais de folhagem em setembro de 2027.
+A viagem não precisa ser organizada exclusivamente para perseguir o pico das folhas: clima, conforto, voos e disponibilidade de atrações também devem pesar. O guia turístico oficial de Quebec City aponta fim de setembro/início de outubro como janela principal; Destination Toronto indica pico em meados/final de outubro; a NCC alerta que Gatineau Park fica muito movimentado no outono. Assim, a ordem Quebec → Ottawa → Toronto e a permanência no Canadá por volta de 6–22 de outubro são o melhor compromisso preliminar, mas não asseguram pico simultâneo. Reconfirmar mapas oficiais de folhagem em setembro de 2027.
 
-### 17H. Sequência diária ilustrativa — cenário ampliado de 16 noites
+### 17I. Sequência diária ilustrativa — cenário ampliado de 16 noites
 
 Esta sequência demonstra como as 16 noites poderiam funcionar. Não é calendário aprovado nem reserva; horários ferroviários e voos ainda precisam ser cotados.
 
@@ -448,13 +480,13 @@ Esta sequência demonstra como as 16 noites poderiam funcionar. Não é calendá
 
 A tabela de noites é a referência para a contagem: Montreal 4 + Quebec City 4 + Ottawa 3 + Toronto 5 = **16 noites**. Os dias 10 e 13 são deslocamentos ferroviários e não devem ser tratados como dias inteiros de visita. A sequência permite entrada por YUL e saída por YYZ, evitando retornar a Montreal. A última noite em Toronto deve ser preservada antes do voo internacional.
 
-**Ponto de atenção:** a janela de 5–21 de outubro é apenas um cenário para testar a progressão da folhagem. A folhagem de Quebec City tende a atingir o melhor período antes da de Toronto; em 2027 a evolução real só poderá ser avaliada perto da viagem.
+**Ponto de atenção:** a permanência de aproximadamente 6–22 de outubro é apenas um cenário para testar a progressão da folhagem. A folhagem de Quebec City tende a atingir o melhor período antes da de Toronto; em 2027 a evolução real só poderá ser avaliada perto da viagem.
 
-### 17H. Recomendação desta análise
+### 17J. Recomendação e estado de aprovação
 
 **Recomendação principal para a próxima versão do roteiro:** manter Montreal e Quebec City, acrescentar Ottawa e Toronto como extensão de 16 noites, e incluir Niagara Falls como bate-volta de Toronto. A combinação é logisticamente viável, geograficamente contínua e cabe no limite de 30 dias. O maior custo logístico é o deslocamento Quebec City–Ottawa (média ferroviária próxima de 6 horas), que exige um dia reservado para transporte.
 
-**Ainda não aprovado:** inclusão definitiva de Toronto, Ottawa, Niagara Falls e aumento para 14 noites. Esta seção é um estudo comparativo para decisão; não altera reservas nem confirma a ampliação.
+**Estado atual:** o usuário aprovou seguir com este roteiro para fins de orçamento. Toronto, Ottawa, Niagara Falls e a distribuição de 16 noites passam a compor o roteiro-base de planejamento. Isso não significa compra ou reserva confirmada.
 
 ### Fontes adicionais consultadas em 11/12/2026
 - [VIA Rail — Quebec City–Ottawa: duração média e partidas semanais](https://www.viarail.ca/en/explore-our-destinations/trains/ontario-and-quebec/quebec-ottawa)
@@ -478,3 +510,6 @@ A tabela de noites é a referência para a contagem: Montreal 4 + Quebec City 4 
 - [Destination Toronto — outono em Toronto](https://www.destinationtoronto.com/plan-your-trip/seasons/fall/)
 - [Bonjour Québec — cores de outono](https://www.bonjourquebec.com/en/explore/seasons/fall)
 
+
+
+**12/12/2026 — decisão e orçamento:** o usuário aprovou seguir com o roteiro ampliado de outono/2027 para Montreal, Quebec City, Ottawa e Toronto, com Niagara Falls como bate-volta. O roteiro-base passa a ter 16 noites (4 + 4 + 3 + 5) e estimativa de 19–21 dias porta a porta. Incluída primeira faixa orçamentária para duas pessoas, com meta de planejamento de R$ 55 mil e intervalo de R$ 44,7–66,6 mil; ainda depende de datas exatas, confirmação do número de viajantes e cotações reais. Nenhuma reserva ou compra foi feita.
