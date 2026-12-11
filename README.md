@@ -124,6 +124,8 @@ Não usar “reservado” como sinônimo de “planejado”.
 
 As imagens e referências externas incluídas nos roteiros podem ter licenças próprias. Antes de redistribuir imagens ou outros materiais, conferir as páginas de origem e preservar atribuições e condições de licença. Links externos não significam que o conteúdo esteja sob licença aberta.
 
+Para imagens exibidas no GitHub, evitar URLs para arquivos originais em resolução integral. Usar miniaturas redimensionadas (preferencialmente até 960 px de largura) e manter cada arquivo abaixo de 5 MB, idealmente abaixo de 1,5 MB, para evitar o limite do proxy de imagens do GitHub. Se a imagem externa ainda falhar, armazenar uma cópia otimizada em `assets/images/` quando a licença permitir e referenciá-la por caminho relativo. Não embutir imagens em base64 no Markdown.
+
 ---
 
 **Idioma principal:** português (Brasil).  

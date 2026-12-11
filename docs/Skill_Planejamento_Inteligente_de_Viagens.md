@@ -228,6 +228,8 @@ Quando imagens ajudarem a compreender o destino ou a tornar o roteiro mais fáci
 - Usar fontes confiáveis e imagens cuja licença permita a reutilização pretendida (por exemplo, domínio público, CC0 ou licenças Creative Commons compatíveis). Não presumir que uma imagem encontrada na internet é livre de direitos.
 - Registrar, para cada imagem, o título/descrição, autor, página de origem e licença aplicável. Cumprir as condições da licença, incluindo atribuição e compartilhamento pela mesma licença quando exigidos.
 - Preferir incorporar uma imagem com endereço estável ou armazenar uma cópia local quando permitido e tecnicamente viável. Se a incorporação não for confiável, incluir um link claro para a página da imagem em vez de exibir uma imagem quebrada.
+- Para imagens externas renderizadas pelo GitHub, usar miniaturas reduzidas (preferencialmente até 960 px de largura), nunca o arquivo original em resolução integral; manter cada imagem abaixo de 5 MB e preferencialmente abaixo de 1,5 MB. No Wikimedia Commons, usar `Special:FilePath/NOME_DO_ARQUIVO?width=960` ou largura menor.
+- Se a miniatura externa continuar falhando, armazenar uma cópia otimizada em `assets/images/` quando a licença permitir e usar caminho relativo. Não inserir imagens em base64 no Markdown.
 - Acrescentar texto alternativo/caption curto e informativo. Identificar imagens sazonais como exemplos ilustrativos: uma fotografia de sakura, koyo, neve ou Fuji não garante que a mesma condição será encontrada nas datas da viagem.
 - Não usar imagens para substituir mapas, horários, instruções de transporte ou informação factual; elas são apoio visual.
 
@@ -373,5 +375,7 @@ Este guia não substitui pesquisa atual, fontes oficiais, instruções permanent
 - **1.5 — 11/12/2026:** adicionada diretriz para ilustrar documentos de viagem com fotografias representativas, acessíveis e licenciadas para reutilização, incluindo texto alternativo, créditos, links de origem e verificação de licenças; imagens sazonais devem ser identificadas como ilustrativas.
 - **1.4 — 11/12/2026:** esclarecido que o transporte aéreo não tem prioridade automática. Avião só deve ser recomendado quando cumprir ao menos um dos critérios objetivos de tempo porta a porta ou custo; em trechos intercontinentais sem alternativa terrestre/aquática prática, é meio necessário. Mantidos voo direto como padrão e no máximo uma conexão como exceção expressamente sinalizada.
 
+
+**Atualização de 11/12/2026 — versão 1.11:** adicionadas regras de otimização de imagens para renderização no GitHub: miniaturas de até 960 px, limite de tamanho recomendado e alternativa de armazenamento local em `assets/images/` quando permitido pela licença.
 
 **Atualização de 11/12/2026 — versão 1.10:** consolidada a regra do horizonte mínimo de três meses para selecionar a próxima ocorrência anual das janelas sazonais. Esta versão substitui a regra anterior de seis meses. Decisões explícitas de ano/datas do usuário continuam prevalecendo.
