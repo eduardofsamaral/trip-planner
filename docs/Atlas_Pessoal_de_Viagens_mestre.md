@@ -134,6 +134,19 @@ Cada viagem possui agora um documento próprio, com roteiro, cidades-base, atra�
 | 9 | São Petersburgo | 6--9 dias | [Abrir documento](../trips/09_sao-petersburgo.md) |
 | 10 | Marrocos: Marrakech, Saara, Fez, Rabat e Casablanca; bate-volta Fez–Meknes/Volubilis e galeria fotográfica | 16–18 dias; orçamento preliminar de R$ 27,1–35,9 mil (outono/2027) / R$ 27,1–36,5 mil (primavera/2027 alternativa, modelada); visto dispensado até 90 dias para brasileiros; documento individual inclui orientações culturais e de segurança. | [Abrir documento](../trips/10_marrocos.md) |
 
+## Padrão obrigatório de hospedagem do projeto
+
+Usar como premissa configurável **2 viajantes**, em padrão de conforto moderado, sem luxo como padrão. Em todas as opções-base, exigir **quarto privativo e banheiro privativo dentro da própria unidade/quarto**. Excluir dormitórios, quartos compartilhados e banheiros compartilhados.
+
+- Priorizar localização prática e segura, avaliando o percurso real a pé, o acesso ao transporte, as atrações e o trajeto com bagagem.
+- Confirmar expressamente o tipo de quarto e que o banheiro é privativo e fica dentro da unidade.
+- Priorizar limpeza, segurança, avaliações recentes consistentes, conforto essencial e condições claras de cancelamento.
+- Não pagar adicional por amenidades supérfluas. Café da manhã e outras comodidades só contam como diferenciais quando compensam no custo total e na logística.
+- Comparar o preço final para todos os viajantes e noites, incluindo impostos, taxas obrigatórias e regras de cancelamento; nunca selecionar apenas pela menor diária.
+- Verificar climatização adequada à estação, elevador/acessibilidade quando necessários, horário de check-in e guarda de bagagem.
+- Se as opções compatíveis ultrapassarem a estimativa, atualizar o orçamento; não flexibilizar privacidade, localização ou segurança para preservar uma faixa artificial.
+- Exceções culturais ou de experiência (por exemplo, ryokan/onsen) devem ser justificadas e avaliadas separadamente; não são padrão e qualquer exceção à privacidade exige decisão explícita do usuário.
+
 ## Orientações gerais
 
 - Use as fichas padrão de cidade-base e atração deste documento mestre para aprofundar cada destino.
