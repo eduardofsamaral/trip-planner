@@ -391,7 +391,7 @@ Dados publicados pela VIA Rail consultados em 11/12/2026. São médias de rota, 
 |---|---:|---:|---|
 | Montreal → Quebec City | 3h26 | 34 | Trecho simples e frequente |
 | Quebec City → Ottawa | 5h53 | 28 | Viagem longa, mas direta; tratar como dia de deslocamento |
-| Ottawa → Toronto | 4h42 | 51 | Conexão ferroviária razoável para seguir ao oeste |
+| Ottawa → Toronto | 4h36 | 50 | Conexão ferroviária razoável para seguir ao oeste; frequência e duração variam conforme o horário |
 | Montreal → Toronto (alternativa) | 5h22 | 47 | Útil se Ottawa for excluída |
 | Toronto → Niagara Falls (GO Transit) | Variável por serviço/horário | Serviço durante todo o ano, 7 dias por semana | Melhor opção para testar bate-volta; pode ser trem direto ou combinação trem + ônibus |
 
