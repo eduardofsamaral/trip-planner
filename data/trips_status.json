@@ -10,7 +10,7 @@
     {
       "key": "parcial",
       "label": "Refinamento parcial",
-      "count": 1
+      "count": 3
     },
     {
       "key": "inicial",
@@ -35,10 +35,10 @@
     },
     {
       "id": "03",
-      "name": "Europa",
-      "file": "trips/03_europa.md",
-      "level": "inicial",
-      "note": "Falta decidir agrupamento, sequência, bases e orçamento."
+      "name": "Dolomitas, Cinque Terre, Suíça e Floresta Negra",
+      "file": "trips/03_dolomitas-cinque-terre-suica-floresta-negra.md",
+      "level": "parcial",
+      "note": "17 noites-base; rota e bases detalhadas; voos, orçamento e atrações específicas ainda pendentes."
     },
     {
       "id": "04",
@@ -102,6 +102,20 @@
       "file": "trips/12_coreia-do-sul.md",
       "level": "avancado",
       "note": "Bases, bate-voltas, transportes, orçamento e janelas sazonais."
+    },
+    {
+      "id": "13",
+      "name": "França — Paris, Normandia e Monte Saint-Michel",
+      "file": "trips/13_franca-normandia-monte-saint-michel.md",
+      "level": "inicial",
+      "note": "Agrupamento independente; bases, noites, sazonalidade, transporte e orçamento ainda em pesquisa."
+    },
+    {
+      "id": "14",
+      "name": "Adriático — Croácia, Montenegro e Albânia",
+      "file": "trips/14_adriatico-croacia-montenegro-albania.md",
+      "level": "parcial",
+      "note": "19 noites preliminares e bases definidas; fronteiras, transportes, voos e orçamento pendentes."
     }
   ]
 }
