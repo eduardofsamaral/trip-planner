@@ -1,6 +1,6 @@
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.17  
+**Versão:** 1.18  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -534,8 +534,81 @@ Quando um agrupamento for dividido:
 
 
 
+## 14. Fonte única da verdade e fluxo GitHub obrigatório
+
+### 14.1 Repositório oficial
+
+O repositório `eduardofsamaral/trip-planner`, branch `main`, é a única fonte oficial e operacional do projeto. Isso inclui esta Skill, o Atlas, os arquivos individuais das viagens, dados estruturados, painel, scripts e histórico.
+
+A Library do ChatGPT não integra mais o fluxo operacional:
+- Não consultar arquivos da Library para planejar, comparar, editar ou validar conteúdo do projeto.
+- Não atualizar, sincronizar ou criar cópias na Library como parte do fluxo normal.
+- Não usar anexos antigos ou cópias locais como substitutos dos arquivos da branch `main`.
+- Se uma cópia da Library ou um anexo for apresentado pelo usuário, tratá-lo apenas como material de referência explicitamente indicado, nunca como fonte oficial. Se houver conflito, apontar a divergência e prevalece a versão vigente no GitHub, salvo instrução explícita do usuário para analisar o material alternativo.
+- Não apagar cópias antigas da Library automaticamente. Sua preservação ou exclusão depende de solicitação específica do usuário.
+
+### 14.2 Consulta obrigatória antes de cada tarefa
+
+Antes de qualquer pesquisa que continue um roteiro, comparação, alteração ou atualização documental:
+1. Consultar na branch `main` o Atlas e os arquivos individuais diretamente relacionados à tarefa.
+2. Consultar também a Skill vigente na `main` quando a tarefa envolver procedimento, estrutura, regras ou edição de documentos.
+3. Confirmar nomes e caminhos atuais dos arquivos; não confiar em numeração, nomes ou conteúdo lembrados de conversas anteriores.
+4. Identificar alterações recentes e possíveis divergências entre Atlas e arquivos individuais.
+5. Recuperar decisões aprovadas e pendências registradas, sem promovê-las a decisões novas.
+6. Se o GitHub estiver indisponível, não editar cópias locais como se fossem atuais. Informar a limitação e aguardar acesso ou autorização explícita para trabalhar em material alternativo.
+
+### 14.3 Fluxo obrigatório de alteração
+
+Toda alteração no repositório deve seguir este fluxo:
+1. Ler a versão vigente de cada arquivo que será alterado na `main`.
+2. Declarar o escopo: listar os arquivos que precisam mudar e a razão de cada alteração.
+3. Criar uma branch de trabalho a partir da `main` atualizada.
+4. Editar somente os arquivos necessários, preservando conteúdo válido, decisões, histórico e convenções existentes.
+5. Não gravar diretamente na branch `main`.
+6. Abrir um Pull Request direcionado à `main`, com resumo das alterações, arquivos afetados, verificações executadas e pendências conhecidas.
+7. Não mesclar automaticamente o Pull Request. A integração depende de autorização explícita do usuário, salvo se ele tiver autorizado expressamente a mesclagem daquela alteração.
+8. Após a integração autorizada, consultar novamente a `main` e verificar os arquivos efetivamente publicados.
+
+Se a plataforma ou ferramenta disponível não permitir branch, Pull Request ou verificação, interromper antes de gravar diretamente na `main`; explicar a limitação e solicitar orientação.
+
+### 14.4 Ordem e validação documental
+
+Quando uma mudança envolver arquivo individual e Atlas, respeitar também a seção 11: atualizar e verificar primeiro os arquivos individuais na branch de trabalho; atualizar o Atlas somente depois; verificar o Atlas por último. O Pull Request deve conter o conjunto coerente.
+
+Antes de considerar uma alteração pronta para integração, verificar:
+- conteúdo e estrutura dos arquivos alterados;
+- nomes, numeração e caminhos;
+- links relativos entre Atlas e viagens;
+- consistência de destinos, cidades-base, noites, duração total e limite de 30 dias;
+- estados do planejamento e distinção entre sugestão, decisão e reserva;
+- mapas, fontes, pendências e histórico quando aplicáveis;
+- dados estruturados e painel, se o escopo os afetar;
+- ausência de alterações não solicitadas.
+
+Após a integração, verificar novamente a versão publicada na `main`. Se alguma verificação não puder ser executada, declarar exatamente o que ficou sem validação; não afirmar conclusão integral.
+
+### 14.5 Relatório de encerramento
+
+Ao concluir cada alteração, informar:
+- branch e Pull Request;
+- estado do Pull Request (aberto, aprovado, mesclado ou fechado);
+- commit de integração, quando houver;
+- lista exata dos arquivos alterados;
+- resumo objetivo do que mudou;
+- verificações realizadas e resultados;
+- pendências, limitações ou itens que precisam de decisão do usuário.
+
+Uma alteração proposta em branch ou Pull Request não deve ser descrita como publicada na `main` antes da confirmação de mesclagem.
+
+### 14.6 Aplicação contínua
+
+Estas regras são obrigatórias em todas as conversas e tarefas futuras deste projeto. A Skill define o procedimento operacional, enquanto as instruções permanentes do projeto e as decisões explícitas mais recentes do usuário continuam prevalecendo na hierarquia da seção 2. Não presumir que a Skill foi aplicada a uma tarefa se os arquivos e o fluxo não tiverem sido efetivamente consultados e seguidos.
+
+---
+
 ## Histórico de versões
 
+- **1.18 — 11/12/2026:** reforçado o GitHub `main` como fonte única da verdade e retirado o uso operacional da Library; estabelecidos consulta obrigatória antes de cada tarefa, branch + Pull Request, proibição de gravação direta na `main`, validação pós-integração e relatório de encerramento.
 - **1.17 — 11/12/2026:** consolidadas na linha principal as seções 9–13 da Skill 1.12 da Library (parâmetros configuráveis, transporte público e classificação A–E, excursões, ordem de atualização, aeroporto de retorno e desmembramento de viagens), preservando as regras exclusivas da 1.16 sobre imagens externas, revisão manual de links e painel via `workflow_dispatch`. Definido o GitHub `main` como fonte oficial e a Library como cópia sincronizada. O aditivo 1.11 deixa de ser fonte operacional paralela por estar incorporado à Skill principal.
 
 
