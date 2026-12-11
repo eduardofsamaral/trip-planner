@@ -121,6 +121,25 @@ Consulta atualizada em **11/12/2026**. Não há voos diretos REC–VCE nem REC�
 
 **Decisão ainda aberta:** não escolher definitivamente VCE ou MXP sem datas representativas de setembro de 2027, comparação de tarifas completas e verificação dos horários reais de chegada e do transporte até Ortisei. Se o voo chegar tarde, avaliar uma noite técnica em Veneza, Mestre, Verona ou outra cidade coerente com a ligação seguinte, somando-a ao limite de 30 dias. Não adicionar essa noite antes de testar o horário efetivo.
 
+## Validação da sequência Ortisei → Florença → La Spezia
+
+A sequência continua **logisticamente coerente e geograficamente contínua**. A pesquisa atual confirma que a saída de Ortisei pode ser feita por ônibus regional até Bolzano e, depois, trem via Bologna até Firenze Santa Maria Novella. A linha 350 de Val Gardena–Ponte Gardena–Bolzano tem horário publicado para o período de 13/12/2026 a 11/12/2027; a referência de viagem completa Ortisei–Florença fica em torno de **5h10–5h30**, variando conforme a conexão ferroviária e a espera em Bolzano/Bologna. É um dia de deslocamento entre bases, não um bate-volta.
+
+| Trecho | Modal e percurso | Duração de referência | Avaliação |
+|---|---|---:|---|
+| Ortisei → Bolzano | Ônibus regional Südtirolmobil, linha 350, direto em serviços selecionados | Aproximadamente 1h; o horário 2027 mostra, por exemplo, 58 min entre Ortisei e Bolzano em uma saída da tarde | Ligação prática; conferir o horário específico e a margem para o trem. |
+| Bolzano → Florença | Trem via Bologna Centrale até Firenze S. M. Novella | Parte ferroviária varia; percurso total desde Ortisei em torno de 5h10–5h30 | Viável como etapa de viagem; preferir bilhete integrado ou conexões com margem confortável. |
+| Florença → La Spezia | Trem direto até La Spezia Centrale | Cerca de 2h27 nos serviços regionais usuais; serviços mais rápidos podem levar menos | Ligação simples, sem troca de trem nos serviços diretos; frequência e horários mudam conforme o dia. |
+| La Spezia → Zurique | EuroCity direto, conforme horário internacional 2027 | Manter cerca de 8h como referência preliminar; confirmar duração e dias de circulação no horário da data | A posição de La Spezia antes da Suíça continua vantajosa por evitar uma sequência com mais transbordos. |
+
+### O que isso significa para a parada em Florença
+
+- **Uma noite** é adequada se Florença funcionar como pausa de deslocamento e permitir um passeio pelo centro histórico no fim da tarde/noite e, conforme o horário do trem seguinte, uma visita curta na manhã seguinte. Não equivale a conhecer com calma os principais museus e atrações.
+- **Duas noites** dão um dia inteiro para Florença e reduzem a sensação de passagem apressada, mas acrescentam uma noite ao roteiro. O total estimado continuaria abaixo de 30 dias, sujeito à conferência dos voos e noites técnicas.
+- **Recomendação provisória:** manter uma noite na versão-base, sem transformar isso em decisão final. Só aumentar para duas noites se a prioridade cultural de Florença justificar dedicar um dia inteiro; essa mudança será contabilizada no total geral antes de ser incorporada como decisão.
+
+**Conclusão:** manter Ortisei → Florença → La Spezia como sequência preferencial. O trecho Ortisei–Florença é relativamente longo, mas quebra o percurso direto mais cansativo até La Spezia; Florença–La Spezia é um trecho ferroviário direto e curto. A sequência não exige retorno geográfico. A ligação La Spezia–Zurique direta no horário 2027 reforça a posição de La Spezia imediatamente antes da Suíça. Horários exatos, obras e conexões devem ser reconfirmados para setembro de 2027.
+
 ## Deslocamentos entre bases — comparação e pontos de atenção
 
 | Trecho | Modal prioritário | Referência de duração | Avaliação prática |
@@ -189,6 +208,10 @@ Consulta atualizada em **11/12/2026**. Não há voos diretos REC–VCE nem REC�
 
 Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de planejadores/horários disponíveis, não horários confirmados para as datas de setembro de 2027.
 
+- [Südtirolmobil — horário 2027, linha 350 Val Gardena–Ponte Gardena–Bolzano](https://www.suedtirolmobil.info/fileadmin/pdf/2027/350_20261213.pdf): tabela vigente de 13/12/2026 a 11/12/2027; confirma serviço regional entre Ortisei, Ponte Gardena e Bolzano.
+- [Rome2Rio — Ortisei a Florença](https://tilesb.r2r.io/s/Ortisei/Florence-Italy): referência de aproximadamente 5h10 via ônibus 350 até Bolzano e trens via Bologna; estimativa, não horário garantido.
+- [TrainConnect — Florença a La Spezia](https://trainconnect.co/routes/florence-to-la-spezia/): consulta de 03/12/2026; indica serviços diretos, com percurso regional típico de cerca de 2h27 e serviços mais rápidos em horários específicos.
+- [SBB — mudanças do horário 2027](https://news.sbb.ch/de/01a18d12-662c-7ede-9038-01740abe96d4/sbb-fahrplan-2027-die-wichtigsten-aenderungen): confirma ligação direta diária de Zurique a La Spezia no horário 2027; obras podem alterar horários e duração.
 - [SBB — alterações do horário 2027](https://news.sbb.ch/en/): informa que a ligação Zurique–Gênova–La Spezia passa a circular diariamente até La Spezia; reconfirmar o horário exato e obras.
 - [Trenitalia — quadro horário internacional](https://www.trenitalia.com/content/dam/trenitalia/allegati/info/orario-digitale/In_Treno_Orario_Internazionale.pdf): quadro consultado informa ligações EuroCity entre La Spezia e Zurique no período de referência; conferir versão vigente.
 - [Rome2Rio — Florença a Ortisei](https://www.rome2rio.com/s/Florence-Italy/Ortisei): referência de aproximadamente 4h47 por trem/ônibus; usada para avaliar Florença como etapa intermediária.
@@ -218,6 +241,6 @@ Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de plan
 
 ## Histórico de alterações
 
-- **11/12/2026 — seleção de trilhas em Ortisei e revisão da entrada:** registrado o perfil de trilha moderado, com descidas naturais aceitas desde que não íngremes/expostas/técnicas; priorizados Seceda, Alpe di Siusi, Resciesa e Vallunga, com Col Raiser–Seceda como alternativa longa. Excluídas do roteiro-base trilhas com ganho ou descida excessivos e trechos técnicos. Comparadas as entradas REC–VCE e REC–MXP; VCE passa a ser a hipótese logística preferencial, sem decisão final até cotação com datas e verificação de conexão protegida. Mantidas cinco noites em Ortisei e o limite de 30 dias. Nenhuma reserva realizada.\n\n- **11/12/2026 — revisão de entrada e saída:** Florença passa a ser avaliada como parada intermediária Ortisei → Florença → La Spezia, e não como ponto de entrada presumido. Incluída comparação preliminar de REC–VCE/MXP e dos aeroportos BSL/FRA/ZRH para o retorno; Freiburg permanece como última base turística, mas não como aeroporto de embarque. A escolha depende de cotações e horários para datas específicas.
+ - **11/12/2026 — validação da sequência interna:** confirmada a coerência logística de Ortisei → Florença → La Spezia com ônibus 350 e trem via Bolzano/Bologna, seguido de trem direto Florença–La Spezia; ligação direta La Spezia–Zurique prevista diariamente no horário 2027. Mantida uma noite em Florença como hipótese-base; duas noites seguem como alternativa cultural, não aprovada.\n\n- **11/12/2026 — seleção de trilhas em Ortisei e revisão da entrada:** registrado o perfil de trilha moderado, com descidas naturais aceitas desde que não íngremes/expostas/técnicas; priorizados Seceda, Alpe di Siusi, Resciesa e Vallunga, com Col Raiser–Seceda como alternativa longa. Excluídas do roteiro-base trilhas com ganho ou descida excessivos e trechos técnicos. Comparadas as entradas REC–VCE e REC–MXP; VCE passa a ser a hipótese logística preferencial, sem decisão final até cotação com datas e verificação de conexão protegida. Mantidas cinco noites em Ortisei e o limite de 30 dias. Nenhuma reserva realizada.\n\n- **11/12/2026 — revisão de entrada e saída:** Florença passa a ser avaliada como parada intermediária Ortisei → Florença → La Spezia, e não como ponto de entrada presumido. Incluída comparação preliminar de REC–VCE/MXP e dos aeroportos BSL/FRA/ZRH para o retorno; Freiburg permanece como última base turística, mas não como aeroporto de embarque. A escolha depende de cotações e horários para datas específicas.
 
 - **11/12/2026 — revisão da ordem e da logística:** Florença foi reposicionada para depois de Ortisei e antes de La Spezia, quebrando o trecho longo das Dolomitas a Cinque Terre. A entrada internacional passou a comparar Veneza (VCE) e Milão (MXP); a saída compara Frankfurt (FRA), Zurique (ZRH) e Basileia (BSL), pois Freiburg não é aeroporto de retorno. Mantidas 17 noites-base, com eventual noite técnica de chegada/saída a decidir conforme os voos. Nenhuma reserva foi feita.
