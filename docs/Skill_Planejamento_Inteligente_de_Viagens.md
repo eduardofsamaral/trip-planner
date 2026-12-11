@@ -414,8 +414,6 @@ O projeto continuará usando imagens hospedadas em suas fontes originais, refere
 - A revisão pode ser solicitada a cada três meses como lembrete de planejamento, mas essa periodicidade não cria uma tarefa recorrente.
 
 
-## Histórico de versões
-
 ## 9. Regras gerais e parâmetros padrão configuráveis
 
 ### 9.1 Regras gerais do método
@@ -536,25 +534,10 @@ Quando um agrupamento for dividido:
 
 
 
-- **1.17 — 11/12/2026:** consolidadas na linha principal as seções 9–13 da Skill 1.12 da Library (parâmetros configuráveis, transporte público e classificação A–E, excursões, ordem de atualização, aeroporto de retorno e desmembramento de viagens), preservando integralmente as regras exclusivas da 1.16 sobre imagens externas, revisão manual de links e painel via `workflow_dispatch`. Definido o GitHub `main` como fonte oficial e a Library como cópia sincronizada. O aditivo 1.11 deixa de ser fonte operacional paralela por estar incorporado à Skill principal.
+## Histórico de versões
+
+- **1.17 — 11/12/2026:** consolidadas na linha principal as seções 9–13 da Skill 1.12 da Library (parâmetros configuráveis, transporte público e classificação A–E, excursões, ordem de atualização, aeroporto de retorno e desmembramento de viagens), preservando as regras exclusivas da 1.16 sobre imagens externas, revisão manual de links e painel via `workflow_dispatch`. Definido o GitHub `main` como fonte oficial e a Library como cópia sincronizada. O aditivo 1.11 deixa de ser fonte operacional paralela por estar incorporado à Skill principal.
 
 
 
-- **1.16 — 11/12/2026:** restringido o painel visual a acionamento manual via `workflow_dispatch`, sem gatilhos por commit ou agendamento; mantida a comparação do SVG antes do commit, cadastro editorial manual e vedação a cobranças adicionais.
-- **1.15 — 11/12/2026:** autorizada exceção restrita para painel visual no GitHub Actions dentro da franquia gratuita, com filtros de caminhos, comparação antes de commitar, sem agendamento ou serviços pagos; mantida a revisão de imagens manual.
-
-- **1.14 — 11/12/2026:** documentado procedimento manual sob demanda para revisar links de imagens, com relatório sem alterações automáticas e restrições explícitas contra agendamento, automação e custos adicionais.
-
-- **1.13 — 11/12/2026:** revertida a estratégia de armazenamento local de imagens; mantidos links externos com créditos e miniaturas otimizadas, estabelecida revisão trimestral manual e regra absoluta de não gerar custos, cobranças ou consumo de créditos pagos.
-- **1.12 — 11/12/2026:** proposta de preservação local em `assets/images/`, posteriormente revertida pela decisão do usuário registrada na versão 1.13.
-
-
-- **1.7 — 11/12/2026:** estabelecido limite de até 3 horas estimadas por sentido para bate-voltas; destinos mais distantes devem ser avaliados como pernoite ou parada de passagem, testando a continuidade da rota e evitando desvios desproporcionais.
-- **1.6 — 11/12/2026:** criada exigência de seção “Bate-voltas por cidade-base” imediatamente após “Cidades-base e noites”, com base, destino, foco, tempo porta a porta por sentido e avaliação; acrescentadas regras para distinguir bate-voltas de paradas de passagem/pernoites e para explicitar conflitos de calendário.
-- **1.5 — 11/12/2026:** adicionada diretriz para ilustrar documentos de viagem com fotografias representativas, acessíveis e licenciadas para reutilização, incluindo texto alternativo, créditos, links de origem e verificação de licenças; imagens sazonais devem ser identificadas como ilustrativas.
-- **1.4 — 11/12/2026:** esclarecido que o transporte aéreo não tem prioridade automática. Avião só deve ser recomendado quando cumprir ao menos um dos critérios objetivos de tempo porta a porta ou custo; em trechos intercontinentais sem alternativa terrestre/aquática prática, é meio necessário. Mantidos voo direto como padrão e no máximo uma conexão como exceção expressamente sinalizada.
-
-
-**Atualização de 11/12/2026 — versão 1.11:** adicionadas regras de otimização de imagens para renderização no GitHub: miniaturas de até 960 px, limite de tamanho recomendado e alternativa de armazenamento local em `assets/images/` quando permitido pela licença.
-
-**Atualização de 11/12/2026 — versão 1.10:** consolidada a regra do horizonte mínimo de três meses para selecionar a próxima ocorrência anual das janelas sazonais. Esta versão substitui a regra anterior de seis meses. Decisões explícitas de ano/datas do usuário continuam prevalecendo.
+.
