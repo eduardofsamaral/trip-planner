@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1227" viewBox="0 0 1200 1227" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1226" viewBox="0 0 1200 1226" role="img" aria-labelledby="title desc">
 <title id="title">Painel de maturidade do planejamento de viagens</title>
 <desc id="desc">14 viagens: 5 avançado, 3 parcial, 6 inicial.</desc>
 <rect width="100%" height="100%" fill="#F8FAFC"/>
@@ -19,89 +19,89 @@
 <text x="58" y="294" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#0F172A">Situação por viagem</text>
 <text x="1140" y="294" text-anchor="end" font-family="Arial,sans-serif" font-size="13" fill="#64748B">Classificação editorial</text>
 <rect x="56" y="310" width="1088" height="48" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
-<text x="74" y="340" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">01</text>
-<text x="116" y="340" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#0F172A">China</text>
-<text x="440" y="339" font-family="Arial,sans-serif" font-size="13" fill="#64748B">Rota, bases, logística, orçamento e comparação sazonal.</text>
-<rect x="1000" y="319" width="126" height="30" rx="15" fill="#287A5B" fill-opacity="0.12"/>
-<text x="1063" y="339" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#287A5B">Avançado</text>
-<rect x="56" y="368" width="1088" height="48" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
-<text x="74" y="398" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">02</text>
-<text x="116" y="398" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#0F172A">Japão</text>
-<text x="440" y="397" font-family="Arial,sans-serif" font-size="13" fill="#64748B">Rota cultural, bases, deslocamentos, orçamento e sazonalidade.</text>
-<rect x="1000" y="377" width="126" height="30" rx="15" fill="#287A5B" fill-opacity="0.12"/>
-<text x="1063" y="397" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#287A5B">Avançado</text>
-<rect x="56" y="426" width="1088" height="48" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
-<text x="74" y="456" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">03</text>
-<text x="116" y="456" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#0F172A">Dolomitas, Cinque Terre, Suíça e Floresta Negra</text>
-<text x="440" y="455" font-family="Arial,sans-serif" font-size="13" fill="#64748B">17 noites-base; rota e bases detalhadas; voos, orçamento e atrações específicas ainda pendentes.</text>
-<rect x="1000" y="435" width="126" height="30" rx="15" fill="#B7791F" fill-opacity="0.12"/>
-<text x="1063" y="455" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#B7791F">Parcial</text>
-<rect x="56" y="484" width="1088" height="48" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
-<text x="74" y="514" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">04</text>
-<text x="116" y="514" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#0F172A">Aurora Boreal</text>
-<text x="440" y="513" font-family="Arial,sans-serif" font-size="13" fill="#64748B">Falta escolher região-base, janela e logística.</text>
-<rect x="1000" y="493" width="126" height="30" rx="15" fill="#64748B" fill-opacity="0.12"/>
-<text x="1063" y="513" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#64748B">Inicial</text>
-<rect x="56" y="542" width="1088" height="48" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
-<text x="74" y="572" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">05</text>
-<text x="116" y="572" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#0F172A">Egito</text>
-<text x="440" y="571" font-family="Arial,sans-serif" font-size="13" fill="#64748B">Roteiro, bases, deslocamentos, orçamento e comparação sazonal.</text>
-<rect x="1000" y="551" width="126" height="30" rx="15" fill="#287A5B" fill-opacity="0.12"/>
-<text x="1063" y="571" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#287A5B">Avançado</text>
-<rect x="56" y="600" width="1088" height="48" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
-<text x="74" y="630" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">06</text>
-<text x="116" y="630" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#0F172A">América do Sul</text>
-<text x="440" y="629" font-family="Arial,sans-serif" font-size="13" fill="#64748B">Falta decidir agrupamento entre Atacama, Peru e Patagônia.</text>
-<rect x="1000" y="609" width="126" height="30" rx="15" fill="#64748B" fill-opacity="0.12"/>
-<text x="1063" y="629" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#64748B">Inicial</text>
-<rect x="56" y="658" width="1088" height="48" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
-<text x="74" y="688" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">07</text>
-<text x="116" y="688" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#0F172A">México — Yucatán</text>
-<text x="440" y="687" font-family="Arial,sans-serif" font-size="13" fill="#64748B">Falta selecionar atrações, bases, transporte e orçamento.</text>
-<rect x="1000" y="667" width="126" height="30" rx="15" fill="#64748B" fill-opacity="0.12"/>
-<text x="1063" y="687" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#64748B">Inicial</text>
-<rect x="56" y="716" width="1088" height="48" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
-<text x="74" y="746" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">08</text>
-<text x="116" y="746" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#0F172A">Canadá</text>
-<text x="440" y="745" font-family="Arial,sans-serif" font-size="13" fill="#64748B">Quebec e Montreal identificadas; falta detalhar época, noites e custos.</text>
-<rect x="1000" y="725" width="126" height="30" rx="15" fill="#64748B" fill-opacity="0.12"/>
-<text x="1063" y="745" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#64748B">Inicial</text>
-<rect x="56" y="774" width="1088" height="48" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
-<text x="74" y="804" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">09</text>
-<text x="116" y="804" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#0F172A">São Petersburgo</text>
-<text x="440" y="803" font-family="Arial,sans-serif" font-size="13" fill="#64748B">Roteiro-base preliminar; logística, entrada e segurança exigem pesquisa.</text>
-<rect x="1000" y="783" width="126" height="30" rx="15" fill="#64748B" fill-opacity="0.12"/>
-<text x="1063" y="803" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#64748B">Inicial</text>
-<rect x="56" y="832" width="1088" height="48" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
-<text x="74" y="862" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">10</text>
-<text x="116" y="862" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#0F172A">Marrocos</text>
-<text x="440" y="861" font-family="Arial,sans-serif" font-size="13" fill="#64748B">Rota contínua, bases, excursão ao Saara, orçamento e comparação sazonal.</text>
-<rect x="1000" y="841" width="126" height="30" rx="15" fill="#287A5B" fill-opacity="0.12"/>
-<text x="1063" y="861" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#287A5B">Avançado</text>
-<rect x="56" y="890" width="1088" height="48" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
-<text x="74" y="920" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">11</text>
-<text x="116" y="920" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#0F172A">Turquia</text>
-<text x="440" y="919" font-family="Arial,sans-serif" font-size="13" fill="#64748B">Rota e transportes detalhados; orçamento isolado e comparação sazonal pendentes.</text>
-<rect x="1000" y="899" width="126" height="30" rx="15" fill="#B7791F" fill-opacity="0.12"/>
-<text x="1063" y="919" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#B7791F">Parcial</text>
-<rect x="56" y="948" width="1088" height="48" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
-<text x="74" y="978" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">12</text>
-<text x="116" y="978" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#0F172A">Coreia do Sul</text>
-<text x="440" y="977" font-family="Arial,sans-serif" font-size="13" fill="#64748B">Bases, bate-voltas, transportes, orçamento e janelas sazonais.</text>
-<rect x="1000" y="957" width="126" height="30" rx="15" fill="#287A5B" fill-opacity="0.12"/>
-<text x="1063" y="977" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#287A5B">Avançado</text>
-<rect x="56" y="1006" width="1088" height="48" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
-<text x="74" y="1036" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">13</text>
-<text x="116" y="1036" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#0F172A">França — Paris, Normandia e Monte Saint-Michel</text>
-<text x="440" y="1035" font-family="Arial,sans-serif" font-size="13" fill="#64748B">Agrupamento independente; bases, noites, sazonalidade, transporte e orçamento ainda em pesquisa.</text>
-<rect x="1000" y="1015" width="126" height="30" rx="15" fill="#64748B" fill-opacity="0.12"/>
-<text x="1063" y="1035" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#64748B">Inicial</text>
-<rect x="56" y="1064" width="1088" height="48" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
-<text x="74" y="1094" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">14</text>
-<text x="116" y="1094" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#0F172A">Adriático — Croácia, Montenegro e Albânia</text>
-<text x="440" y="1093" font-family="Arial,sans-serif" font-size="13" fill="#64748B">19 noites preliminares e bases definidas; fronteiras, transportes, voos e orçamento pendentes.</text>
-<rect x="1000" y="1073" width="126" height="30" rx="15" fill="#B7791F" fill-opacity="0.12"/>
-<text x="1063" y="1093" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#B7791F">Parcial</text>
+<text x="74" y="339.0" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">01</text>
+<text x="116" y="334.0" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A"><tspan x="116" y="334.0">China</tspan></text>
+<text x="440" y="334.0" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#64748B"><tspan x="440" y="334.0">Rota, bases, logística, orçamento e comparação sazonal.</tspan></text>
+<rect x="1000" y="319.0" width="126" height="30" rx="15" fill="#287A5B" fill-opacity="0.12"/>
+<text x="1063" y="339.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#287A5B">Avançado</text>
+<rect x="56" y="366" width="1088" height="48" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="74" y="395.0" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">02</text>
+<text x="116" y="390.0" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A"><tspan x="116" y="390.0">Japão</tspan></text>
+<text x="440" y="390.0" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#64748B"><tspan x="440" y="390.0">Rota cultural, bases, deslocamentos, orçamento e sazonalidade.</tspan></text>
+<rect x="1000" y="375.0" width="126" height="30" rx="15" fill="#287A5B" fill-opacity="0.12"/>
+<text x="1063" y="395.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#287A5B">Avançado</text>
+<rect x="56" y="422" width="1088" height="72" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="74" y="463.0" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">03</text>
+<text x="116" y="448.0" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A"><tspan x="116" y="448.0">Dolomitas, Cinque Terre,</tspan><tspan x="116" y="468.0">Suíça e Floresta Negra</tspan></text>
+<text x="440" y="442.0" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#64748B"><tspan x="440" y="442.0">Rota, bases, trilhas e transportes detalhados; orçamento preliminar para</tspan><tspan x="440" y="458.0">duas pessoas e comparação sazonal incluídos; cotações finais e detalhes</tspan><tspan x="440" y="474.0">operacionais ainda pendentes.</tspan></text>
+<rect x="1000" y="443.0" width="126" height="30" rx="15" fill="#B7791F" fill-opacity="0.12"/>
+<text x="1063" y="463.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#B7791F">Parcial</text>
+<rect x="56" y="502" width="1088" height="48" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="74" y="531.0" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">04</text>
+<text x="116" y="526.0" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A"><tspan x="116" y="526.0">Aurora Boreal</tspan></text>
+<text x="440" y="526.0" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#64748B"><tspan x="440" y="526.0">Falta escolher região-base, janela e logística.</tspan></text>
+<rect x="1000" y="511.0" width="126" height="30" rx="15" fill="#64748B" fill-opacity="0.12"/>
+<text x="1063" y="531.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#64748B">Inicial</text>
+<rect x="56" y="558" width="1088" height="48" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="74" y="587.0" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">05</text>
+<text x="116" y="582.0" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A"><tspan x="116" y="582.0">Egito</tspan></text>
+<text x="440" y="582.0" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#64748B"><tspan x="440" y="582.0">Roteiro, bases, deslocamentos, orçamento e comparação sazonal.</tspan></text>
+<rect x="1000" y="567.0" width="126" height="30" rx="15" fill="#287A5B" fill-opacity="0.12"/>
+<text x="1063" y="587.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#287A5B">Avançado</text>
+<rect x="56" y="614" width="1088" height="48" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="74" y="643.0" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">06</text>
+<text x="116" y="638.0" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A"><tspan x="116" y="638.0">América do Sul</tspan></text>
+<text x="440" y="638.0" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#64748B"><tspan x="440" y="638.0">Falta decidir agrupamento entre Atacama, Peru e Patagônia.</tspan></text>
+<rect x="1000" y="623.0" width="126" height="30" rx="15" fill="#64748B" fill-opacity="0.12"/>
+<text x="1063" y="643.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#64748B">Inicial</text>
+<rect x="56" y="670" width="1088" height="48" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="74" y="699.0" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">07</text>
+<text x="116" y="694.0" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A"><tspan x="116" y="694.0">México — Yucatán</tspan></text>
+<text x="440" y="694.0" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#64748B"><tspan x="440" y="694.0">Falta selecionar atrações, bases, transporte e orçamento.</tspan></text>
+<rect x="1000" y="679.0" width="126" height="30" rx="15" fill="#64748B" fill-opacity="0.12"/>
+<text x="1063" y="699.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#64748B">Inicial</text>
+<rect x="56" y="726" width="1088" height="48" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="74" y="755.0" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">08</text>
+<text x="116" y="750.0" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A"><tspan x="116" y="750.0">Canadá</tspan></text>
+<text x="440" y="750.0" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#64748B"><tspan x="440" y="750.0">Quebec e Montreal identificadas; falta detalhar época, noites e custos.</tspan></text>
+<rect x="1000" y="735.0" width="126" height="30" rx="15" fill="#64748B" fill-opacity="0.12"/>
+<text x="1063" y="755.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#64748B">Inicial</text>
+<rect x="56" y="782" width="1088" height="48" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="74" y="811.0" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">09</text>
+<text x="116" y="806.0" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A"><tspan x="116" y="806.0">São Petersburgo</tspan></text>
+<text x="440" y="806.0" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#64748B"><tspan x="440" y="806.0">Roteiro-base preliminar; logística, entrada e segurança exigem pesquisa.</tspan></text>
+<rect x="1000" y="791.0" width="126" height="30" rx="15" fill="#64748B" fill-opacity="0.12"/>
+<text x="1063" y="811.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#64748B">Inicial</text>
+<rect x="56" y="838" width="1088" height="48" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="74" y="867.0" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">10</text>
+<text x="116" y="862.0" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A"><tspan x="116" y="862.0">Marrocos</tspan></text>
+<text x="440" y="862.0" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#64748B"><tspan x="440" y="862.0">Rota contínua, bases, excursão ao Saara, orçamento e comparação sazonal.</tspan></text>
+<rect x="1000" y="847.0" width="126" height="30" rx="15" fill="#287A5B" fill-opacity="0.12"/>
+<text x="1063" y="867.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#287A5B">Avançado</text>
+<rect x="56" y="894" width="1088" height="54" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="74" y="926.0" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">11</text>
+<text x="116" y="921.0" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A"><tspan x="116" y="921.0">Turquia</tspan></text>
+<text x="440" y="913.0" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#64748B"><tspan x="440" y="913.0">Rota e transportes detalhados; orçamento isolado e comparação sazonal</tspan><tspan x="440" y="929.0">pendentes.</tspan></text>
+<rect x="1000" y="906.0" width="126" height="30" rx="15" fill="#B7791F" fill-opacity="0.12"/>
+<text x="1063" y="926.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#B7791F">Parcial</text>
+<rect x="56" y="956" width="1088" height="48" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="74" y="985.0" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">12</text>
+<text x="116" y="980.0" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A"><tspan x="116" y="980.0">Coreia do Sul</tspan></text>
+<text x="440" y="980.0" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#64748B"><tspan x="440" y="980.0">Bases, bate-voltas, transportes, orçamento e janelas sazonais.</tspan></text>
+<rect x="1000" y="965.0" width="126" height="30" rx="15" fill="#287A5B" fill-opacity="0.12"/>
+<text x="1063" y="985.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#287A5B">Avançado</text>
+<rect x="56" y="1012" width="1088" height="54" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="74" y="1044.0" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">13</text>
+<text x="116" y="1029.0" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A"><tspan x="116" y="1029.0">França — Paris, Normandia e</tspan><tspan x="116" y="1049.0">Monte Saint-Michel</tspan></text>
+<text x="440" y="1031.0" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#64748B"><tspan x="440" y="1031.0">Agrupamento independente; bases, noites, sazonalidade, transporte e</tspan><tspan x="440" y="1047.0">orçamento ainda em pesquisa.</tspan></text>
+<rect x="1000" y="1024.0" width="126" height="30" rx="15" fill="#64748B" fill-opacity="0.12"/>
+<text x="1063" y="1044.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#64748B">Inicial</text>
+<rect x="56" y="1074" width="1088" height="54" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="74" y="1106.0" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">14</text>
+<text x="116" y="1091.0" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0F172A"><tspan x="116" y="1091.0">Adriático — Croácia,</tspan><tspan x="116" y="1111.0">Montenegro e Albânia</tspan></text>
+<text x="440" y="1093.0" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#64748B"><tspan x="440" y="1093.0">19 noites preliminares e bases definidas; fronteiras, transportes, voos</tspan><tspan x="440" y="1109.0">e orçamento pendentes.</tspan></text>
+<rect x="1000" y="1086.0" width="126" height="30" rx="15" fill="#B7791F" fill-opacity="0.12"/>
+<text x="1063" y="1106.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#B7791F">Parcial</text>
 <text x="58" y="1174" font-family="Arial,sans-serif" font-size="13" fill="#475569">Refinamento não significa viagem confirmada, passagem comprada ou hospedagem reservada.</text>
 <text x="58" y="1197" font-family="Arial,sans-serif" font-size="12" fill="#64748B">Fonte: data/trips_status.json · notas resumem pendências e escopo de cada roteiro.</text>
 </svg>
