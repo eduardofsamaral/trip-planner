@@ -315,7 +315,7 @@ Documentos de apoio recomendados: passaporte, autorização/visto correspondente
 - [ ] Confirmar elegibilidade individual para eTA ou necessidade de visto canadense.
 - [ ] Cotar REC–YUL–REC com no máximo uma conexão, verificando vistos de trânsito.
 - [ ] Comparar retorno YUL com open jaw por YQB, sem conexão em país que exija visto não disponível.
-- [ ] Validar o calendário porta a porta em aproximadamente 17–19 dias se Toronto e Ottawa forem incluídas; manter o teto de 30 dias.
+- [ ] Validar o calendário porta a porta em aproximadamente 19–21 dias se Toronto e Ottawa forem incluídas; manter o teto de 30 dias.
 - [ ] Selecionar hotel em Montreal e Quebec City com localização e acessibilidade adequadas.
 - [ ] Escolher tour/shuttle ou aluguel de carro por um dia para Île d’Orléans.
 - [ ] Confirmar se Wendake entra no dia livre ou permanece opcional.
@@ -411,11 +411,11 @@ Se Toronto e Ottawa forem aprovadas, a distribuição inicial mais equilibrada p
 |---|---:|---|
 | Montreal | 4 | Chegada internacional e exploração urbana |
 | Quebec City | 4 | Centro histórico, Montmorency e uma excursão regional |
-| Ottawa | 2 | Centro, museu e/ou Gatineau Park |
-| Toronto | 4 | Cidade e um dia inteiro em Niagara Falls |
-| **Total** | **14 noites** | Sem contar noites em trânsito internacional |
+| Ottawa | 3 | Centro, museus e/ou Gatineau Park, com margem para o deslocamento |
+| Toronto | 5 | Cidade e um dia inteiro em Niagara Falls |
+| **Total** | **16 noites** | Sem contar noites em trânsito internacional |
 
-Estimativa porta a porta: aproximadamente **17–19 dias**, dependendo dos voos e conexões. Continua confortavelmente abaixo do limite de 30 dias, mas representa uma viagem maior do que o esboço original de 9 noites.
+Estimativa porta a porta: aproximadamente **19–21 dias**, dependendo dos voos e conexões. Continua confortavelmente abaixo do limite de 30 dias, mas representa uma viagem maior do que o esboço original de 9 noites.
 
 A noite final em Montreal deixa de ser necessária se o retorno for por YYZ. Recomenda-se manter a última noite em Toronto com margem adequada antes do voo internacional, em vez de chegar de trem de Ottawa e embarcar no mesmo dia.
 
@@ -426,17 +426,20 @@ A progressão das cores favorece a rota de leste para oeste:
 2. **Ottawa / Gatineau Park:** Fall Rhapsody ocorre tipicamente do fim de setembro a meados de outubro; parques podem ficar lotados e o acesso/shuttle muda conforme o calendário.
 3. **Toronto:** a Destination Toronto indica que o pico urbano costuma ocorrer em meados ou no fim de outubro, sujeito ao clima.
 
-**Janela de estudo para o percurso ampliado:** fim de setembro até a segunda metade de outubro de 2027. Isso não fixa datas; apenas evita programar Toronto cedo demais se a folhagem urbana for parte importante da viagem.
+**Janela de estudo para o percurso ampliado:** aproximadamente 4 a 20 de outubro de 2027. É uma janela de planejamento, não datas confirmadas: coloca Quebec City no início de outubro, Ottawa em meados do mês e Toronto mais perto da segunda metade de outubro. A progressão é uma tentativa de conciliar as temporadas, não uma garantia de pico em todas as cidades.
 
-A viagem não precisa ser organizada exclusivamente para perseguir o pico das folhas: clima, conforto, voos e disponibilidade de atrações também devem pesar. Reconfirmar mapas oficiais de folhagem em setembro de 2027.
+A viagem não precisa ser organizada exclusivamente para perseguir o pico das folhas: clima, conforto, voos e disponibilidade de atrações também devem pesar. O guia turístico oficial de Quebec City aponta fim de setembro/início de outubro como janela principal; Destination Toronto indica pico em meados/final de outubro; a NCC alerta que Gatineau Park fica muito movimentado no outono. Assim, a ordem Quebec → Ottawa → Toronto e a janela de 4–20 de outubro são o melhor compromisso preliminar, mas não asseguram pico simultâneo. Reconfirmar mapas oficiais de folhagem em setembro de 2027.
 
 ### 17H. Recomendação desta análise
 
-**Recomendação principal para a próxima versão do roteiro:** manter Montreal e Quebec City, acrescentar Ottawa e Toronto como extensão de 14 noites, e incluir Niagara Falls como bate-volta de Toronto. A combinação é logisticamente viável, geograficamente contínua e cabe no limite de 30 dias. O maior custo logístico é o deslocamento Quebec City–Ottawa (média ferroviária próxima de 6 horas), que exige um dia reservado para transporte.
+**Recomendação principal para a próxima versão do roteiro:** manter Montreal e Quebec City, acrescentar Ottawa e Toronto como extensão de 16 noites, e incluir Niagara Falls como bate-volta de Toronto. A combinação é logisticamente viável, geograficamente contínua e cabe no limite de 30 dias. O maior custo logístico é o deslocamento Quebec City–Ottawa (média ferroviária próxima de 6 horas), que exige um dia reservado para transporte.
 
 **Ainda não aprovado:** inclusão definitiva de Toronto, Ottawa, Niagara Falls e aumento para 14 noites. Esta seção é um estudo comparativo para decisão; não altera reservas nem confirma a ampliação.
 
 ### Fontes adicionais consultadas em 11/12/2026
+- [Visit Québec City — melhores locais e janela para folhagem](https://www.quebec-cite.com/en/what-to-do-quebec-city/best-places-see-fall-foliage)
+- [Destination Toronto — outono e pico de folhagem em meados/final de outubro](https://www.destinationtoronto.com/plan-your-trip/seasons/fall/)
+- [National Capital Commission — Fall Rhapsody e acesso a Gatineau Park](https://ncc-ccn.gc.ca/events/fall-rhapsody)
 - [VIA Rail — Montreal–Toronto](https://www.viarail.ca/en/explore-our-destinations/trains/ontario-and-quebec/montreal-toronto)
 - [VIA Rail — Quebec City–Ottawa](https://www.viarail.ca/en/explore-our-destinations/trains/ontario-and-quebec/quebec-ottawa)
 - [VIA Rail — Ottawa–Toronto](https://www.viarail.ca/en/explore-our-destinations/trains/ontario-and-quebec/ottawa-toronto)
