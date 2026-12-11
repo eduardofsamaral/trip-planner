@@ -31,7 +31,7 @@ def main():
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">',
         '<title id="title">Painel de maturidade do planejamento de viagens</title>',
-        '<desc id="desc">Doze viagens: cinco com refinamento avançado, uma parcial e seis em etapa inicial.</desc>',
+        f'<desc id="desc">{len(trips)} viagens, classificadas por estágio de refinamento.</desc>',
         '<rect width="100%" height="100%" fill="#F8FAFC"/>',
         '<text x="56" y="72" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#0F172A">Painel de planejamento de viagens</text>',
         f'<text x="58" y="112" font-family="Arial,sans-serif" font-size="17" fill="#475569">Visão de maturidade dos roteiros · atualização de referência: {esc(data["updated_at"])}</text>',
