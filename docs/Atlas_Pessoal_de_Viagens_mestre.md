@@ -70,17 +70,20 @@ bate-voltas, museus, atrações e logística.
                                       observação a      
                                       escolher          
 
-  Europa            Alemanha          Black Forest      3
-                                      (Schwarzwald)     
+  Europa            Alemanha          Floresta Negra   3
+                                      (Freiburg)        
 
-  Europa            França            Monte             3
-                                      Saint-Michel      
+  Europa            França            Paris; Normandia; 13
+                                      Monte Saint-Michel (viagem independente)
 
-  Europa            Croácia           Zadar; Mar        3
-                                      Adriático         
+  Europa            Croácia           Zadar; Plitvice; 14
+                                      Adriático         (viagem independente)
 
-  Europa            Itália            Dolomitas; Cinque 3
+  Europa            Itália            Florença;         3
+                                      Dolomitas; Cinque
                                       Terre             
+
+  Europa            Suíça             Zurique; Lucerna  3
 
   África            Egito             Cairo; Gizé; Luxor; Aswan; Abu Simbel   5
 
@@ -119,7 +122,9 @@ Cada viagem possui agora um documento próprio, com roteiro, cidades-base, atra�
 | 1 | China: rota principal via Chongqing (CKG)/Madrid; alternativas por Hong Kong (Macau bate-volta), inversão Hong Kong → Beijing e extensão por Shanghai; bate-voltas avaliados e galeria fotográfica | 24–27 dias; outono/2027; alternativa primavera/2027; orçamento casal R$ 54,8–78,9 mil (principal) / R$ 52,0–76,5 mil (alternativo modelado) | [Abrir documento](../trips/01_china.md) |
 | 2 | Japão: Tóquio, Fuji/Kawaguchiko, Hakone, **Nagoya (única parada adicional com pernoite)** e circuito histórico por Takayama, Shirakawa-go (parada diurna), Kanazawa, Quioto, Nara, Hiroshima/Miyajima e Osaka; orçamento preliminar incluído | 19 noites no Japão; 23 dias no calendário-base, trabalhar com 24–27 dias porta a porta; outono/2027 recomendado (08–27/11), primavera/2027 alternativa; R$60–85 mil (principal) / R$63–95 mil (primavera modelada) | [Abrir documento](../trips/02_japao.md) |
 | 12 | Coreia do Sul: Seul (6 noites, divididas entre chegada e retorno), Jeju (3), Busan (4), Gyeongju (2) e Daegu (1); Jeonju e Gangneung como bate-voltas de Seul; Gwangju fora do roteiro-base | 16 noites; estimativa preliminar 21–24 dias porta a porta; primavera/2028; outono/2028 alternativo; R$42,6–60,7 mil (principal) / R$42,6–62,5 mil (alternativo modelado) | [Abrir documento](../trips/12_coreia-do-sul.md) |
-| 3 | Europa: Alpes, Itália, Alemanha, França e Adriático | 25--30 dias como hipótese de grande viagem; também pode ser dividida em viagens menores | [Abrir documento](../trips/03_europa.md) |
+| 13 | França: Paris, Normandia e Monte Saint-Michel | Agrupamento independente recém-desmembrado; noites, janela sazonal e rota aérea a pesquisar; até 30 dias porta a porta | [Abrir documento](../trips/13_franca-normandia-monte-saint-michel.md) |
+| 14 | Adriático e Bálcãs Ocidentais: Veneza, Croácia, Montenegro e Albânia | 19 noites preliminares; 24–28 dias porta a porta; setembro/2027 principal, maio–junho/2027 alternativa; entrada por Veneza e saída por Tirana ou Dubrovnik em estudo | [Abrir documento](../trips/14_adriatico-croacia-montenegro-albania.md) |
+| 3 | Dolomitas, Cinque Terre, Suíça e Floresta Negra (Florença como etapa intermediária) | 17 noites-base; estimativa 21–25 dias porta a porta; setembro/2027 principal, junho/2027 alternativa; ordem em avaliação: entrada por Veneza ou Milão → Ortisei → Florença → La Spezia → Zurique → Lucerna → Freiburg; retorno por BSL, FRA ou ZRH a comparar | [Abrir documento](../trips/03_dolomitas-cinque-terre-suica-floresta-negra.md) |
 | 4 | Aurora Boreal | 8--12 dias | [Abrir documento](../trips/04_aurora-boreal.md) |
 | 5 | Egito: Cairo/Gizé, Luxor, Aswan e Abu Simbel; bate-voltas Saqqara/Mênfis e Abu Simbel avaliados, Dendera opcional; galeria fotográfica | 16 dias; mar–abr/2027 principal; out–nov/2027 alternativo; orçamento modelado casal R$ 37,2–54,0 mil / R$ 38,1–55,7 mil. | [Abrir documento](../trips/05_egito.md) |
 | 11 | Turquia: Istambul, Bursa, Capadócia, Konya, Antalya, Fethiye, Pamukkale, Selçuk/Éfeso e Izmir | 23–27 dias; orçamento isolado pendente; brasileiros isentos de visto por até 90 dias. Istambul fica exclusiva desta viagem. | [Abrir documento](../trips/11_turquia.md) |
@@ -360,8 +365,11 @@ abaixo como definitivas.
                                   sakura; 16 noites;
                                   R$ 42,6–60,7 mil/2 pessoas
 
-  Europa: Alpes       25--30 dias Trilhas, neve Alta           Desejado
-  e Adriático                     ou verão                     
+  Europa: Itália,     21–25 dias  Trilhas,      Alta           Pesquisando
+  Suíça e Alemanha                Cinque Terre;
+                                  setembro/2027
+                                  principal; junho/2027
+                                  alternativa; 17 noites
 
   Aurora Boreal        8--12 dias Temporada de  Média/alta     Desejado
                                   aurora                       
@@ -477,8 +485,10 @@ informações úteis para futuras visitas.
 -   [ ] Japão (Viagem 02): validar o calendário de 22 dias e a margem de 24–26 dias porta a porta, voos REC–Tóquio / KIX–REC, conexão via Gotemba entre Kawaguchiko e Hakone, Hakone–Odawara–Nagoya–Takayama e demais trechos ferroviários.
 -   [ ] Japão (Viagem 02): reconfirmar os bate-voltas Kyoto–Nara, Kyoto–Uji e Hiroshima–Miyajima; decidir se o dia livre de Osaka será destinado a Himeji, Kobe ou à própria cidade.
 -   [ ] Escolher a região prioritária para observar a Aurora Boreal.
--   [ ] Desenvolver a grande viagem europeia (25--30 dias) e testar a
-    sequência geográfica; decidir quais destinos ficam de fora.
+-   [ ] Viagem 03 (Europa): cotar REC–VCE versus REC–MXP para entrada; comparar Freiburg–BSL/FRA/ZRH e BSL/FRA/ZRH–REC para a saída; Florença permanece etapa intermediária em estudo (meta 21–25 dias, 17 noites-base).
+-   [ ] Viagem 03: confirmar horários 2027 entrada VCE/MXP–Ortisei, Ortisei–Florença, Florença–La Spezia, EuroCity direto La Spezia–Zurique, Zurique–Lucerna, Lucerna–Freiburg e acessos de Freiburg a BSL/FRA/ZRH; conferir obras e margem de conexões.
+-   [ ] Viagem 03: selecionar trilhas/teleféricos de Val Gardena, vilas e trilhas de Cinque Terre e pontos da Floresta Negra; comparar acesso autônomo e excursões apenas quando úteis.
+-   [ ] Refinar os documentos independentes 13 (França/Normandia/Monte Saint-Michel) e 14 (Adriático/Bálcãs), preservando-os fora da Viagem 03.
 -   [x] Separar Egito e Turquia em viagens independentes; manter Istambul
     exclusiva da viagem da Turquia e respeitar o limite absoluto de 30 dias.
 -   [ ] Definir se Aswan e Abu Simbel entram no roteiro final do Egito.
@@ -555,3 +565,9 @@ separada dos roteiros efetivamente reservados.
 
 
 **Correção de regra — 11/12/2026, Skill v1.10:** o horizonte para escolher a próxima ocorrência anual de uma janela sazonal é de **três meses**, não seis. A regra foi aplicada aos arquivos individuais que já possuem orçamento: China, Japão, Egito, Marrocos e Coreia do Sul. As janelas alternativas foram ajustadas para 2027 quando cabível; a primavera/2028 da Coreia do Sul foi preservada por ser uma decisão explícita do usuário. Orçamentos existentes permanecem estimativas modeladas, sem reajustes automáticos nem reservas.
+
+
+**Atualização de 11/12/2026 — Viagem 03 (Europa) e Skill v1.11:** atualizado primeiro o documento individual da Europa e, após sua verificação, refletida a alteração no Atlas mestre. A Viagem 03 passa a focar Florença, Dolomitas (Ortisei), Cinque Terre (La Spezia), Suíça (Zurique/Lucerna) e Floresta Negra (Freiburg), com saída por Frankfurt em estudo. Sequência: Florença (1 noite) → Ortisei (5) → La Spezia (3) → Zurique (3) → Lucerna (2) → Freiburg (3), total de 17 noites e estimativa preliminar de 21–25 dias porta a porta. A ligação direta diária La Spezia–Zurique prevista no horário 2027 foi incorporada; La Spezia permanece antes da Suíça, mas não como primeira cidade da viagem, pois isso tornaria a etapa Freiburg–Ortisei longa e pouco eficiente. França/Monte Saint-Michel e Croácia/Adriático permanecem como agrupamentos independentes. A Skill principal foi consolidada na versão 1.11, incorporando o conteúdo do aditivo e a ordem obrigatória de atualizar/verificar arquivos individuais antes do Atlas. Nenhuma passagem, hospedagem ou excursão foi reservada.
+
+
+**Atualização de 11/12/2026 — desmembramento e renomeação dos agrupamentos europeus:** o arquivo da antiga Viagem 03 foi renomeado para `03_dolomitas-cinque-terre-suica-floresta-negra.md`, mantendo o núcleo Dolomitas–Cinque Terre–Suíça–Floresta Negra e Florença como etapa intermediária em estudo. Foram criados os documentos independentes 13 (França: Paris, Normandia e Monte Saint-Michel) e 14 (Adriático e Bálcãs Ocidentais: Veneza, Croácia, Montenegro e Albânia). O roteiro 03 mantém 17 noites-base e setembro/2027 como janela principal; a saída internacional compara Basileia (BSL), Frankfurt (FRA) e Zurique (ZRH), pois Freiburg é base turística, não aeroporto internacional de retorno. Os novos agrupamentos preservam decisões anteriores e marcam como pendentes os detalhes ainda não aprovados.

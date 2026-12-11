@@ -1,6 +1,6 @@
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.16  
+**Versão:** 1.17  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -36,7 +36,7 @@ Em caso de conflito, seguir esta ordem:
 4. Este guia operacional.
 5. Sugestões e inferências do assistente, sempre identificadas como tais.
 
-O **Atlas Pessoal de Viagens** é o documento mestre e índice central. Cada viagem tem seu próprio arquivo. Os arquivos atuais ficam organizados na pasta `Planejador de Viagens` da Library.
+O **Atlas Pessoal de Viagens** é o documento mestre e índice central. Cada viagem tem seu próprio arquivo. A fonte oficial é o repositório `eduardofsamaral/trip-planner`, branch `main`: em caso de divergência, o GitHub prevalece após a revisão de alterações locais que ainda não tenham sido incorporadas. A Library do ChatGPT é uma cópia de trabalho/consulta e deve ser sincronizada a partir do GitHub, nunca tratada como fonte independente.
 
 Antes de editar:
 - Localizar o arquivo correto na pasta do projeto.
@@ -414,23 +414,130 @@ O projeto continuará usando imagens hospedadas em suas fontes originais, refere
 - A revisão pode ser solicitada a cada três meses como lembrete de planejamento, mas essa periodicidade não cria uma tarefa recorrente.
 
 
+## 9. Regras gerais e parâmetros padrão configuráveis
+
+### 9.1 Regras gerais do método
+
+São princípios reutilizáveis, independentemente do destino:
+- Planejar com ritmo confortável, bases coerentes e rota geográfica contínua.
+- Avaliar deslocamentos porta a porta, incluindo acesso, espera, conexões, transfer e caminhada final.
+- Distinguir fatos confirmados, estimativas, hipóteses, recomendações e pendências.
+- Preservar decisões existentes; não converter sugestão em decisão ou reserva.
+- Pesquisar dados atuais e priorizar fontes oficiais para regras, horários, transportes e segurança.
+- Não excluir uma atração apenas porque seu acesso exige serviço especializado ou excursão.
+- Apresentar alternativas autônomas e organizadas quando ambas forem viáveis, mantendo clara a diferença entre sugestão e reserva.
+
+### 9.2 Parâmetros padrão do projeto
+
+Os valores abaixo são padrões atuais do Planejador de Viagens, não regras universais. Aplicá-los automaticamente quando o usuário não indicar outra coisa.
+
+| Parâmetro | Padrão atual | Regra de substituição |
+|---|---|---|
+| Origem e retorno | Recife (REC) | Pode ser substituído para uma viagem específica quando o usuário indicar; recalcular voos, conexões e duração porta a porta. |
+| Duração máxima | 30 dias corridos | Inclui saída, voos, conexões, deslocamentos internos e retorno à origem configurada; pode ser alterada explicitamente para uma viagem. |
+| Prioridade de transporte | Transporte público primeiro | Priorizar trem, metrô, ônibus, ferry e caminhada; carro, táxi, transfer e excursão continuam elegíveis quando necessários ou claramente vantajosos, com justificativa. |
+| Estilo de exploração | Autônomo quando viável | Preservar liberdade de escolha e uso do tempo, sem excluir excursões necessárias ou úteis. |
+| Teto de bate-volta | Até 3 horas por sentido, porta a porta | Acima disso, avaliar pernoite ou parada de passagem; exceções precisam ser explicitadas e justificadas. |
+| Horizonte sazonal para ano-base/orçamento | 3 meses | Aplicar a regra da seção 1.11, respeitando janelas e datas explicitamente aprovadas. |
+| Viajantes e conforto | Conforme decisões registradas | Não presumir quantidade de viajantes nem padrão de hospedagem quando isso afetar o orçamento. |
+
+**Precedência:** (1) instrução explícita mais recente do usuário para a viagem em andamento; (2) decisão aprovada e registrada naquela viagem; (3) parâmetros padrão desta seção; (4) inferência do assistente, identificada como hipótese. Uma exceção para uma viagem não altera automaticamente o padrão das viagens futuras. Para mudar um parâmetro geral, o usuário deve indicar que deseja mudar o padrão do projeto.
+
+## 10. Transporte público, acesso às atrações e excursões
+
+### 10.1 Prioridade de transporte público
+
+Começar a análise de cada deslocamento por trem, metrô, ônibus, ferry e caminhada. Verificar passes regionais, redes locais e serviços sazonais. A prioridade não proíbe outros modais. Usar carro, táxi, transfer, barco fretado ou excursão quando não houver transporte público viável, quando o último trecho exigir serviço especializado, quando horários/frequências tornarem a exploração autônoma impraticável, ou quando a alternativa organizada trouxer vantagem relevante de segurança, acesso, tempo ou custo.
+
+Separar sempre transporte entre cidades-base do acesso local às atrações. Uma região pode ter boa ferrovia entre cidades e, ao mesmo tempo, atrações específicas que exijam shuttle, barco, 4x4, guia ou excursão. Não recomendar carro como solução automática para região rural ou montanhosa: verificar antes ônibus, trens regionais, teleféricos, shuttles oficiais e passes locais.
+
+### 10.2 Classificação obrigatória das atrações por modalidade de acesso
+
+Para cada atração relevante, atribuir uma ou mais categorias:
+- **A — Autônoma por transporte público:** acesso por trem, metrô, ônibus, ferry regular ou caminhada, sem operador turístico.
+- **B — Autônoma com conexão/transfer local:** transporte público chega perto, mas é necessário shuttle, ônibus sazonal, barco regular, táxi curto ou caminhada adicional. Informar o último trecho e sua frequência.
+- **C — Excursão recomendada, mas não obrigatória:** existe alternativa independente, mas excursão/guia pode reduzir conexões, reunir pontos ou resolver logística complexa. Apresentar as duas opções.
+- **D — Excursão ou serviço especializado necessário/praticamente necessário:** acesso depende de 4x4, barco operado, guia obrigatório, permissão, trilha técnica, estrada restrita, transfer dedicado ou ausência de transporte público viável. Explicar o motivo.
+- **E — Acesso condicionado:** depende de temporada, clima, maré, neve, reserva, lotação, autorização ou calendário operacional. Informar condição, plano alternativo e o que precisa ser reconfirmado.
+
+Uma atração pode receber mais de uma categoria (por exemplo, B+E ou C+E).
+
+### 10.3 Comparação de excursões
+
+Para atrações C e D, apresentar quando houver informação disponível:
+1. Opção autônoma e suas conexões.
+2. Excursão compartilhada, incluindo GetYourGuide ou Viator quando úteis.
+3. Transfer/serviço privado, se relevante.
+4. Duração total, tempo efetivo no local e tamanho do grupo.
+5. O que está incluído e excluído.
+6. Flexibilidade, idioma, política de cancelamento e ponto de encontro.
+7. Faixa de custo, moeda, fonte e data de consulta.
+
+A presença de um passeio em plataforma não prova que ele seja obrigatório, oficial ou confiável. Diferenciar operador local, operador oficial e plataforma intermediária. Nunca converter sugestão de excursão em reserva.
+
+### 10.4 Bate-voltas, excursões e pernoites
+
+Manter distinção explícita entre bate-volta independente por transporte público; bate-volta com transfer/shuttle local; excursão organizada de dia inteiro; passeio local dentro da cidade-base; parada de passagem entre bases; e destino que exige pernoite. Aplicar o teto padrão de 3 horas por sentido aos bate-voltas independentes. Uma excursão organizada que ultrapasse esse limite deve ser apresentada como excursão de dia inteiro, com duração, esforço e trade-offs claros, e não como bate-volta independente recomendado. Acima de 3 horas por sentido, testar primeiro pernoite ou parada de passagem.
+
+### 10.5 Seção obrigatória nos documentos individuais
+
+Após “Bate-voltas por cidade-base”, incluir **“Atrações por modalidade de acesso e excursões específicas”**, com tabela contendo: atração; categoria A–E; acesso autônomo; excursão/serviço específico; duração e tempo útil; custo indicativo; sazonalidade/restrições; recomendação e pendências.
+
+## 11. Ordem de atualização e controle de conflitos documentais
+
+Quando uma alteração envolver Atlas e arquivo individual, seguir obrigatoriamente esta sequência:
+1. Consultar as versões mais recentes dos arquivos envolvidos e identificar divergências.
+2. Atualizar primeiro o(s) documento(s) individual(is) da viagem.
+3. Salvar e verificar o documento individual, conferindo conteúdo, links, numeração, noites, totais e coerência da rota.
+4. Somente depois de validar o individual, atualizar o Atlas mestre para refletir exatamente a versão individual salva.
+5. Verificar novamente o Atlas: índice de destinos, linha da viagem, duração, status, link relativo, pendências e histórico de alterações.
+6. Se a gravação do Atlas falhar, informar que o individual foi atualizado mas o Atlas continua pendente; não declarar o conjunto concluído.
+7. Relatar os arquivos atualizados, as mudanças exatas e qualquer limitação de gravação/verificação.
+
+Nunca atualizar primeiro o Atlas e depois tentar adaptar o arquivo individual. O Atlas é o índice e deve espelhar os documentos individuais já verificados.
+
+### Checklist adicional
+
+- [ ] Parâmetros padrão aplicados ou exceções registradas.
+- [ ] Transporte público analisado primeiro.
+- [ ] Soluções especializadas não foram omitidas quando necessárias para atrações prioritárias.
+- [ ] Atrações relevantes classificadas por modalidade A–E.
+- [ ] Opções autônomas e organizadas comparadas quando ambas forem viáveis.
+- [ ] Excursões não foram confundidas com bate-voltas independentes.
+- [ ] Custos, duração, inclusões, exclusões e fontes das excursões identificados quando disponíveis.
+- [ ] Arquivo individual salvo e verificado antes de atualizar o Atlas.
+- [ ] Atlas atualizado somente depois do individual e conferido contra ele.
+- [ ] Nenhuma sugestão foi tratada como reserva ou decisão confirmada.
+
+
+## 12. Aeroporto de retorno e adequação da última cidade-base
+
+A última cidade turística não precisa ser a cidade de embarque internacional. Antes de aprovar a última base, avaliar separadamente:
+- se a cidade tem aeroporto comercial regular ou apenas aeródromo/aviação geral;
+- aeroportos internacionais alternativos próximos e tempo porta a porta por transporte público;
+- frequência, horário e confiabilidade de trem/ônibus/shuttle até cada aeroporto;
+- conectividade para Recife (REC), número de escalas, bilhete único/proteção, bagagem e regras de visto de trânsito;
+- tarifa total e risco de perder o voo em caso de atraso terrestre;
+- necessidade de uma última pernoite perto do aeroporto.
+
+Comparar ao menos a alternativa de aeroporto mais próximo e um hub internacional relevante, quando aplicável. Não descartar uma cidade-base interessante só porque não tem aeroporto internacional: pode permanecer como última base turística se o acesso ao aeroporto for seguro e previsível. Também não presumir que o aeroporto mais próximo seja a melhor saída intercontinental. A recomendação deve separar explicitamente **última cidade visitada**, **aeroporto de embarque** e **eventual última noite técnica**.
+
+## 13. Desmembramento e renomeação de viagens
+
+Quando um agrupamento for dividido:
+1. Preservar decisões, atrações e pendências do agrupamento original, sem converter hipóteses em decisões aprovadas.
+2. Criar um arquivo individual para cada novo agrupamento, com numeração livre seguinte, links relativos ao Atlas e mapa do conjunto quando útil.
+3. Renomear o arquivo que permanece com o núcleo principal para refletir o escopo atual; atualizar o título interno e todos os links/menções relevantes.
+4. Marcar no novo arquivo o contexto de origem e quais destinos ficaram em outros documentos.
+5. Atualizar e verificar todos os documentos individuais primeiro; só depois atualizar o Atlas mestre, índice, lista de destinos e histórico.
+6. Não apagar o nome antigo do histórico: registrar que o agrupamento foi desmembrado e para quais novos arquivos.
+
+
+
 ## Histórico de versões
 
-- **1.16 — 11/12/2026:** restringido o painel visual a acionamento manual via `workflow_dispatch`, sem gatilhos por commit ou agendamento; mantida a comparação do SVG antes do commit, cadastro editorial manual e vedação a cobranças adicionais.
-- **1.15 — 11/12/2026:** autorizada exceção restrita para painel visual no GitHub Actions dentro da franquia gratuita, com filtros de caminhos, comparação antes de commitar, sem agendamento ou serviços pagos; mantida a revisão de imagens manual.
-
-- **1.14 — 11/12/2026:** documentado procedimento manual sob demanda para revisar links de imagens, com relatório sem alterações automáticas e restrições explícitas contra agendamento, automação e custos adicionais.
-
-- **1.13 — 11/12/2026:** revertida a estratégia de armazenamento local de imagens; mantidos links externos com créditos e miniaturas otimizadas, estabelecida revisão trimestral manual e regra absoluta de não gerar custos, cobranças ou consumo de créditos pagos.
-- **1.12 — 11/12/2026:** proposta de preservação local em `assets/images/`, posteriormente revertida pela decisão do usuário registrada na versão 1.13.
+- **1.17 — 11/12/2026:** consolidadas na linha principal as seções 9–13 da Skill 1.12 da Library (parâmetros configuráveis, transporte público e classificação A–E, excursões, ordem de atualização, aeroporto de retorno e desmembramento de viagens), preservando as regras exclusivas da 1.16 sobre imagens externas, revisão manual de links e painel via `workflow_dispatch`. Definido o GitHub `main` como fonte oficial e a Library como cópia sincronizada. O aditivo 1.11 deixa de ser fonte operacional paralela por estar incorporado à Skill principal.
 
 
-- **1.7 — 11/12/2026:** estabelecido limite de até 3 horas estimadas por sentido para bate-voltas; destinos mais distantes devem ser avaliados como pernoite ou parada de passagem, testando a continuidade da rota e evitando desvios desproporcionais.
-- **1.6 — 11/12/2026:** criada exigência de seção “Bate-voltas por cidade-base” imediatamente após “Cidades-base e noites”, com base, destino, foco, tempo porta a porta por sentido e avaliação; acrescentadas regras para distinguir bate-voltas de paradas de passagem/pernoites e para explicitar conflitos de calendário.
-- **1.5 — 11/12/2026:** adicionada diretriz para ilustrar documentos de viagem com fotografias representativas, acessíveis e licenciadas para reutilização, incluindo texto alternativo, créditos, links de origem e verificação de licenças; imagens sazonais devem ser identificadas como ilustrativas.
-- **1.4 — 11/12/2026:** esclarecido que o transporte aéreo não tem prioridade automática. Avião só deve ser recomendado quando cumprir ao menos um dos critérios objetivos de tempo porta a porta ou custo; em trechos intercontinentais sem alternativa terrestre/aquática prática, é meio necessário. Mantidos voo direto como padrão e no máximo uma conexão como exceção expressamente sinalizada.
 
-
-**Atualização de 11/12/2026 — versão 1.11:** adicionadas regras de otimização de imagens para renderização no GitHub: miniaturas de até 960 px, limite de tamanho recomendado e alternativa de armazenamento local em `assets/images/` quando permitido pela licença.
-
-**Atualização de 11/12/2026 — versão 1.10:** consolidada a regra do horizonte mínimo de três meses para selecionar a próxima ocorrência anual das janelas sazonais. Esta versão substitui a regra anterior de seis meses. Decisões explícitas de ano/datas do usuário continuam prevalecendo.
+.

@@ -3,12 +3,14 @@
 Repositório de preservação e continuidade do **Atlas Pessoal de Viagens**. Reúne o documento mestre, os roteiros individuais e o guia operacional que define como pesquisar, planejar, comparar e atualizar as viagens.
 
 > **Ponto de partida:** consulte primeiro o [Atlas Pessoal de Viagens — documento mestre](./docs/Atlas_Pessoal_de_Viagens_mestre.md). As regras completas de trabalho estão em [Skill — Planejamento Inteligente de Viagens](./docs/Skill_Planejamento_Inteligente_de_Viagens.md).
+>
+> **Fonte da verdade:** este repositório, branch `main`, é a versão oficial. A Library do ChatGPT é cópia de trabalho/consulta e deve ser sincronizada a partir do GitHub.
 
 ## Painel visual de acompanhamento
 
 ![Painel de maturidade do planejamento de viagens](./assets/painel-viagens.svg)
 
-O painel resume o estágio de refinamento dos 12 roteiros. A classificação é editorial e não representa reservas ou confirmação de viagem. Os dados são mantidos em [data/trips_status.json](./data/trips_status.json), com notas e pendências por destino.
+O painel resume o estágio de refinamento dos 14 roteiros. A classificação é editorial e não representa reservas ou confirmação de viagem. Os dados são mantidos em [data/trips_status.json](./data/trips_status.json), com notas e pendências por destino.
 
 A atualização do painel é **exclusivamente manual**: não há execução por commit, agendamento ou outro gatilho automático. Para atualizar, acesse **Actions → Atualizar painel de viagens → Run workflow**. O fluxo compara o SVG produzido e só cria commit se houver diferença.
 
@@ -33,7 +35,7 @@ A atualização do painel é **exclusivamente manual**: não há execução por 
 └── trips/
     ├── 01_china.md
     ├── 02_japao.md
-    ├── 03_europa.md
+    ├── 03_dolomitas-cinque-terre-suica-floresta-negra.md
     ├── 04_aurora-boreal.md
     ├── 05_egito.md
     ├── 06_america-do-sul.md
@@ -42,7 +44,9 @@ A atualização do painel é **exclusivamente manual**: não há execução por 
     ├── 09_sao-petersburgo.md
     ├── 10_marrocos.md
     ├── 11_turquia.md
-    └── 12_coreia-do-sul.md
+    ├── 12_coreia-do-sul.md
+    ├── 13_franca-normandia-monte-saint-michel.md
+    └── 14_adriatico-croacia-montenegro-albania.md
 ```
 
 A organização separa a documentação central dos roteiros: `docs/` contém o Atlas mestre e a Skill operacional; `trips/` contém um arquivo independente para cada viagem. Os links relativos foram ajustados para essa estrutura. Mantenha os nomes e a numeração dos arquivos para preservar a correspondência com o Atlas.
@@ -87,7 +91,7 @@ Estas regras resumem os princípios que devem orientar toda alteração. A Skill
 |---:|---|---|
 | 01 | China | [01_china.md](./trips/01_china.md) |
 | 02 | Japão | [02_japao.md](./trips/02_japao.md) |
-| 03 | Europa | [03_europa.md](./trips/03_europa.md) |
+| 03 | Dolomitas, Cinque Terre, Suíça e Floresta Negra | [03_dolomitas-cinque-terre-suica-floresta-negra.md](./trips/03_dolomitas-cinque-terre-suica-floresta-negra.md) |
 | 04 | Aurora Boreal | [04_aurora-boreal.md](./trips/04_aurora-boreal.md) |
 | 05 | Egito | [05_egito.md](./trips/05_egito.md) |
 | 06 | América do Sul | [06_america-do-sul.md](./trips/06_america-do-sul.md) |
@@ -97,6 +101,8 @@ Estas regras resumem os princípios que devem orientar toda alteração. A Skill
 | 10 | Marrocos | [10_marrocos.md](./trips/10_marrocos.md) |
 | 11 | Turquia | [11_turquia.md](./trips/11_turquia.md) |
 | 12 | Coreia do Sul | [12_coreia-do-sul.md](./trips/12_coreia-do-sul.md) |
+| 13 | França — Paris, Normandia e Monte Saint-Michel | [13_franca-normandia-monte-saint-michel.md](./trips/13_franca-normandia-monte-saint-michel.md) |
+| 14 | Adriático — Croácia, Montenegro e Albânia | [14_adriatico-croacia-montenegro-albania.md](./trips/14_adriatico-croacia-montenegro-albania.md) |
 
 Para status, duração, sazonalidade, orçamentos e decisões mais recentes, consulte sempre o Atlas e o arquivo individual correspondente; esta tabela é apenas um índice de arquivos.
 
