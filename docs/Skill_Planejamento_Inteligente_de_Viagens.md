@@ -1,6 +1,6 @@
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.10  
+**Versão:** 1.12  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -368,7 +368,39 @@ Quando o usuário disser para continuar ou refinar uma viagem:
 Este guia não substitui pesquisa atual, fontes oficiais, instruções permanentes do projeto nem confirmação do usuário. Também não realiza reservas por si só. Disponibilidade, tarifas, horários, regras de entrada, segurança e condições de transporte devem ser reconfirmados antes de qualquer compra ou partida.
 
 
+## Política obrigatória de imagens locais e direitos de uso
+
+Objetivo: preservar as imagens utilizadas nos roteiros dentro do próprio repositório, reduzindo dependência de links externos e risco de indisponibilidade. O armazenamento local **não concede direitos de uso** nem corrige uma licença inadequada.
+
+### Fluxo obrigatório antes de adicionar qualquer imagem
+
+1. **Identificar o arquivo original:** registrar título/nome do arquivo, autor/criador (não apenas o uploader), página original, fonte primária e data da consulta.
+2. **Verificar a licença na página individual do arquivo:** confirmar que a licença cobre cópia, redistribuição e o uso pretendido. Não inferir licença a partir do site, da extensão, do resultado de busca ou de uma imagem semelhante.
+3. **Conferir condições e restrições adicionais:** atribuição, link para licença, indicação de alterações, ShareAlike, restrições de uso comercial, direitos de personalidade/privacidade, marcas, obras retratadas e avisos específicos. A informação de licença em plataformas colaborativas pode conter erros; em caso de dúvida, não copiar até esclarecer.
+4. **Critério de aceitação do projeto:** priorizar domínio público, CC0, CC BY e CC BY-SA, desde que todos os termos sejam compatíveis com a redistribuição pretendida. Não incorporar arquivos com licença ausente, ambígua, incompatível ou cuja autorização não possa ser demonstrada. Licenças ND, NC, GFDL ou outras condições especiais exigem análise individual antes de qualquer inclusão; na dúvida, substituir por imagem com licença mais simples.
+5. **Baixar o arquivo licenciado e preservar evidências:** manter a página de origem e os metadados/linha de crédito no documento da viagem e no manifesto de créditos. A cópia local deve corresponder ao arquivo cuja licença foi verificada.
+6. **Otimizar com cautela:** preferir JPEG/WebP para fotografias, largura aproximada de até 1600 px (ou a resolução realmente necessária), qualidade visual suficiente e tamanho preferencialmente abaixo de 1,5 MB. Registrar qualquer redimensionamento, compressão, conversão, corte ou outra alteração. Quando uma licença ShareAlike se aplicar a uma adaptação, disponibilizar a imagem adaptada sob a mesma licença ou licença compatível e indicar isso claramente. Não remover marcas d'água ou avisos de direitos.
+7. **Armazenar no repositório:** usar `assets/images/<destino>/<nome-descritivo>.<ext>`, nomes estáveis e sem espaços/acentos; nunca incorporar imagens em base64 no Markdown.
+8. **Atribuir junto à imagem:** cada fotografia deve ter texto alternativo e crédito visível com, sempre que aplicável, título, autor, fonte/link para a página original, licença/link para o texto da licença e indicação de alterações. Para CC0/domínio público, manter a fonte e o crédito como boa prática, mesmo quando não forem exigidos.
+9. **Atualizar referências:** só substituir o URL externo por caminho relativo depois que o arquivo local existir no Git e tiver sido verificado. Não deixar referências relativas quebradas nem remover a fonte original.
+10. **Auditar e registrar:** manter `assets/images/README.md` como índice de ativos e evidências, com status `verificado`, `pendente` ou `rejeitado/substituído`. Registrar nome, roteiro de uso, autor, fonte, licença, alterações, data da verificação e caminho local.
+11. **Verificação final:** conferir se o arquivo está no repositório, se abre, se o caminho relativo renderiza no GitHub, se o crédito está visível e se a licença permite a cópia e a forma de redistribuição adotada.
+
+### Regras de segurança jurídica e editorial
+
+- Não afirmar que uma imagem está “livre de direitos”; descrever a licença e suas condições específicas.
+- A presença no Wikimedia Commons ou em outro catálogo não é garantia absoluta de titularidade ou correção da licença. Conferir a página do arquivo e, quando houver dúvida material, substituir ou obter autorização do titular.
+- Atribuição não substitui permissão: imagem sem licença compatível não pode ser usada apenas porque o autor foi creditado.
+- Não presumir que o repositório inteiro precise receber licença ShareAlike quando apenas uma imagem adaptada estiver sujeita a essa condição; identificar e licenciar corretamente o ativo derivado, sem ampliar indevidamente a licença para documentos independentes.
+- Para licenças CC BY-SA, preservar a atribuição, o link da licença, a indicação de alterações e a licença igual ou compatível para a adaptação, quando houver.
+- Se não for possível verificar licença, autor, fonte ou arquivo original, manter a imagem fora do repositório e marcar a pendência. Preferir uma imagem substituta com licença clara.
+- Links externos podem permanecer como fonte de referência, mas não devem ser a única cópia de uma imagem que o projeto decidiu preservar localmente.
+
 ## Histórico de versões
+
+- **1.12 — 11/12/2026:** definida a política obrigatória de preservação local em `assets/images/`, auditoria individual de licenças, atribuição, registro de alterações e verificação antes de substituir URLs externas.
+- **1.11 — 11/12/2026:** adicionadas regras de otimização de imagens para renderização no GitHub: miniaturas de até 960 px, limite de tamanho recomendado e alternativa de armazenamento local em `assets/images/` quando permitido pela licença.
+
 
 - **1.7 — 11/12/2026:** estabelecido limite de até 3 horas estimadas por sentido para bate-voltas; destinos mais distantes devem ser avaliados como pernoite ou parada de passagem, testando a continuidade da rota e evitando desvios desproporcionais.
 - **1.6 — 11/12/2026:** criada exigência de seção “Bate-voltas por cidade-base” imediatamente após “Cidades-base e noites”, com base, destino, foco, tempo porta a porta por sentido e avaliação; acrescentadas regras para distinguir bate-voltas de paradas de passagem/pernoites e para explicitar conflitos de calendário.
