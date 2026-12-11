@@ -17,6 +17,8 @@ jobs:
     steps:
       - name: Obter repositório
         uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Gerar SVG
         run: python3 scripts/generate_dashboard.py
       - name: Commit somente se houver diferença
