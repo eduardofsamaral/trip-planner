@@ -130,7 +130,7 @@ Cada viagem possui agora um documento próprio, com roteiro, cidades-base, atra�
 | 11 | Turquia: Istambul, Bursa, Capadócia, Konya, Antalya, Fethiye, Pamukkale, Selçuk/Éfeso e Izmir | 23–27 dias; orçamento isolado pendente; brasileiros isentos de visto por até 90 dias. Istambul fica exclusiva desta viagem. | [Abrir documento](../trips/11_turquia.md) |
 | 6 | América do Sul: Atacama, Peru e Patagônia | 18--25 dias se combinados; preferível | [Abrir documento](../trips/06_america-do-sul.md) |
 | 7 | México: Yucatán, Chichén Itzá e cenotes | 7--10 dias | [Abrir documento](../trips/07_mexico-yucatan.md) |
-| 8 | Canadá: Quebec City e Montreal | 9 noites; estimativa de 12–14 dias porta a porta; 4 noites em Montreal, 4 em Quebec City e 1 noite final em Montreal; outono/2027 como hipótese principal de estudo, verão/2027 como alternativa; orçamento pendente | [Abrir documento](../trips/08_canada.md) |
+| 8 | Canadá: leste do Canadá — Montreal, Quebec City, Ottawa e Toronto (ampliação em estudo) | Outono/2027 escolhido; proposta ampliada de 14 noites e 17–19 dias porta a porta; Niagara Falls como bate-volta de Toronto; inclusão de Toronto/Ottawa ainda pendente de aprovação; orçamento pendente | [Abrir documento](../trips/08_canada.md) |
 | 9 | São Petersburgo | 6--9 dias | [Abrir documento](../trips/09_sao-petersburgo.md) |
 | 10 | Marrocos: Marrakech, Saara, Fez, Rabat e Casablanca; bate-volta Fez–Meknes/Volubilis e galeria fotográfica | 16–18 dias; orçamento preliminar de R$ 27,1–35,9 mil (outono/2027) / R$ 27,1–36,5 mil (primavera/2027 alternativa, modelada); visto dispensado até 90 dias para brasileiros; documento individual inclui orientações culturais e de segurança. | [Abrir documento](../trips/10_marrocos.md) |
 
