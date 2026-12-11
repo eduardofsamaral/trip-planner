@@ -166,17 +166,17 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 As imagens são referências dos monumentos e paisagens previstos. Não substituem informações de acesso, segurança, horários ou condições de visita.
 
 ### Cairo/Gizé
-![Panorama das Pirâmides de Gizé](https://commons.wikimedia.org/wiki/Special:FilePath/GizaPyramids.jpg)
+![Panorama das Pirâmides de Gizé](https://commons.wikimedia.org/wiki/Special:FilePath/GizaPyramids.jpg?width=960)
 
 ### Luxor e excursão opcional a Dendera
-![Complexo do Templo de Karnak, em Luxor](https://commons.wikimedia.org/wiki/Special:FilePath/Karnak_temple%2C_Luxor%2C_Egypt.JPG)
+![Complexo do Templo de Karnak, em Luxor](https://commons.wikimedia.org/wiki/Special:FilePath/Karnak_temple%2C_Luxor%2C_Egypt.JPG?width=960)
 
-![Complexo do Templo de Hathor, em Dendera](https://commons.wikimedia.org/wiki/Special:FilePath/Dendera_Temple.jpg)
+![Complexo do Templo de Hathor, em Dendera](https://commons.wikimedia.org/wiki/Special:FilePath/Dendera_Temple.jpg?width=960)
 
 ### Aswan e Abu Simbel
-![Templo de Philae, em Aswan](https://commons.wikimedia.org/wiki/Special:FilePath/Aswan_Philae_temple.jpg)
+![Templo de Philae, em Aswan](https://commons.wikimedia.org/wiki/Special:FilePath/Aswan_Philae_temple.jpg?width=960)
 
-![Templo de Abu Simbel, no sul do Egito](https://commons.wikimedia.org/wiki/Special:FilePath/Abu_Simbel.jpg)
+![Templo de Abu Simbel, no sul do Egito](https://commons.wikimedia.org/wiki/Special:FilePath/Abu_Simbel.jpg?width=960)
 
 ### Créditos e licenças
 - **Pirâmides de Gizé:** Abhishek Vijay, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:GizaPyramids.jpg), CC BY-SA 4.0.

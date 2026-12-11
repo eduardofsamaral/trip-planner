@@ -96,21 +96,21 @@ Os mapas abaixo servem para visualizar os agrupamentos; não substituem a valida
 As imagens são referências visuais dos lugares incluídos no roteiro e não representam condições garantidas de clima, folhagem ou lotação nas datas futuras.
 
 ### Beijing e Grande Muralha
-![Cidade Proibida em Beijing, exemplo da arquitetura imperial chinesa](https://commons.wikimedia.org/wiki/Special:FilePath/Forbidden_City_Beijing_China.jpg)
+![Cidade Proibida em Beijing, exemplo da arquitetura imperial chinesa](https://commons.wikimedia.org/wiki/Special:FilePath/Forbidden_City_Beijing_China.jpg?width=960)
 
-![Grande Muralha em Mutianyu, uma das excursões previstas desde Beijing](https://commons.wikimedia.org/wiki/Special:FilePath/67054-The-Great-Wall%2C_Mutianyu.jpg)
+![Grande Muralha em Mutianyu, uma das excursões previstas desde Beijing](https://commons.wikimedia.org/wiki/Special:FilePath/67054-The-Great-Wall%2C_Mutianyu.jpg?width=960)
 
 ### Xi’an e Chengdu
-![Guerreiros de Terracota em Xi’an](https://commons.wikimedia.org/wiki/Special:FilePath/Xi%27an_-_China_-_Terracotta_Army_01.jpg)
+![Guerreiros de Terracota em Xi’an](https://commons.wikimedia.org/wiki/Special:FilePath/Xi'an_-_China_-_Terracotta_Army_01.jpg?width=960)
 
-![Panda-gigante na região de Chengdu](https://commons.wikimedia.org/wiki/Special:FilePath/Chengdu_Giant_panda.jpg)
+![Panda-gigante na região de Chengdu](https://commons.wikimedia.org/wiki/Special:FilePath/Chengdu_Giant_panda.jpg?width=960)
 
 ### Jiuzhaigou, Zhangjiajie e Chongqing
-![Lago na região cênica de Jiuzhaigou](https://commons.wikimedia.org/wiki/Special:FilePath/Lake_in_Jiuzhaigou.jpg)
+![Lago na região cênica de Jiuzhaigou](https://commons.wikimedia.org/wiki/Special:FilePath/Lake_in_Jiuzhaigou.jpg?width=960)
 
-![Pilares de arenito no Parque Nacional de Zhangjiajie](https://commons.wikimedia.org/wiki/Special:FilePath/Zhangjiajie_National_Forest_Park.jpg)
+![Pilares de arenito no Parque Nacional de Zhangjiajie](https://commons.wikimedia.org/wiki/Special:FilePath/Zhangjiajie_National_Forest_Park.jpg?width=960)
 
-![Hongyadong iluminado à noite em Chongqing](https://commons.wikimedia.org/wiki/Special:FilePath/Hongyadong_night_lights_Chongqing.jpg)
+![Hongyadong iluminado à noite em Chongqing](https://commons.wikimedia.org/wiki/Special:FilePath/Hongyadong_night_lights_Chongqing.jpg?width=960)
 
 ### Créditos e licenças
 - **Cidade Proibida, Beijing:** Philip Nalangan, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Forbidden_City_Beijing_China.jpg), CC BY 4.0.

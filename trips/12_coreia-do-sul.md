@@ -121,19 +121,19 @@ A duração estimada é de **21–24 dias porta a porta**, mas só será validad
 As imagens abaixo são referências visuais dos lugares incluídos no roteiro. As fotografias não garantem as mesmas condições de folhagem, floração, clima ou lotação nas datas da viagem.
 
 ### Seul — palácios históricos
-![Palácio Gyeongbokgung, em Seul](https://commons.wikimedia.org/wiki/Special:FilePath/Gyeongbokgung_Palace.jpg)
+![Palácio Gyeongbokgung, em Seul](https://commons.wikimedia.org/wiki/Special:FilePath/Gyeongbokgung_Palace.jpg?width=960)
 
 ### Jeonju — arquitetura hanok
-![Vila tradicional de Jeonju Hanok](https://commons.wikimedia.org/wiki/Special:FilePath/Jeonju_Hanok_Village_South_Korea_01.jpg)
+![Vila tradicional de Jeonju Hanok](https://commons.wikimedia.org/wiki/Special:FilePath/Jeonju_Hanok_Village_South_Korea_01.jpg?width=960)
 
 ### Gangneung — litoral do Mar do Japão / Mar do Leste
-![Paisagem costeira de Gangneung](https://commons.wikimedia.org/wiki/Special:FilePath/Gangneung,_Korea.jpg)
+![Paisagem costeira de Gangneung](https://commons.wikimedia.org/wiki/Special:FilePath/Gangneung%2C_Korea.jpg?width=960)
 
 ### Gyeongju — Bulguksa no outono
-![Templo Bulguksa cercado por cores de outono](https://commons.wikimedia.org/wiki/Special:FilePath/Bulguksa_in_Autumn.jpg)
+![Templo Bulguksa cercado por cores de outono](https://commons.wikimedia.org/wiki/Special:FilePath/Bulguksa_in_Autumn.jpg?width=960)
 
 ### Busan — Gamcheon Culture Village
-![Casas coloridas de Gamcheon Culture Village, Busan](https://commons.wikimedia.org/wiki/Special:FilePath/Gamcheon_Culture_Village_in_Busan,_South_Korea.jpg)
+![Casas coloridas de Gamcheon Culture Village, Busan](https://commons.wikimedia.org/wiki/Special:FilePath/Gamcheon_Culture_Village_in_Busan%2C_South_Korea.jpg?width=960)
 
 ### Créditos e licenças
 - **Gyeongbokgung Palace, Seul:** Janine Dupree, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gyeongbokgung_Palace.jpg), CC BY 2.0.

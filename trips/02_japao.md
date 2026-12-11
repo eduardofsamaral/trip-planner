@@ -22,35 +22,35 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 ### Tóquio e Monte Fuji
 
-![Panorama de Tóquio visto do Tokyo Skytree](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Tokyo_skyline_seen_from_Tokyo_Skytree.jpg/960px-Tokyo_skyline_seen_from_Tokyo_Skytree.jpg)
+![Panorama de Tóquio visto do Tokyo Skytree](https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo_skyline_seen_from_Tokyo_Skytree.jpg?width=960)
 
-![Monte Fuji visto do Arakurayama Sengen Park, em Fujiyoshida](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/View_towards_Mount_Fuji_from_Arakurayama_Sengen_Park_in_Fujiyoshida%2C_Yamanashi%2C_Japan%2C_2024_May_-_2.jpg/960px-View_towards_Mount_Fuji_from_Arakurayama_Sengen_Park_in_Fujiyoshida%2C_Yamanashi%2C_Japan%2C_2024_May_-_2.jpg)
+![Monte Fuji visto do Arakurayama Sengen Park, em Fujiyoshida](https://commons.wikimedia.org/wiki/Special:FilePath/View_towards_Mount_Fuji_from_Arakurayama_Sengen_Park_in_Fujiyoshida%2C_Yamanashi%2C_Japan%2C_2024_May_-_2.jpg?width=960)
 
 ### Nagoya — parada entre Hakone e os Alpes Japoneses
 
-![Castelo de Nagoya](https://commons.wikimedia.org/wiki/Special:FilePath/Nagoya_castle.jpg)
+![Castelo de Nagoya](https://commons.wikimedia.org/wiki/Special:FilePath/Nagoya_castle.jpg?width=960)
 
 ### Hakone e Alpes Japoneses
 
-![Torii junto ao lago Ashi, em Hakone](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Hakone_Ashi_Lake_Torii.jpg/960px-Hakone_Ashi_Lake_Torii.jpg)
+![Torii junto ao lago Ashi, em Hakone](https://commons.wikimedia.org/wiki/Special:FilePath/Hakone_Ashi_Lake_Torii.jpg?width=960)
 
-![Centro histórico de Takayama](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Takayama_Altstadt_01.jpg/960px-Takayama_Altstadt_01.jpg)
+![Centro histórico de Takayama](https://commons.wikimedia.org/wiki/Special:FilePath/Takayama_Altstadt_01.jpg?width=960)
 
-![Vista panorâmica da vila tradicional de Shirakawa-go](https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Shirakawa-go_Full_view.jpg/960px-Shirakawa-go_Full_view.jpg)
+![Vista panorâmica da vila tradicional de Shirakawa-go](https://commons.wikimedia.org/wiki/Special:FilePath/Shirakawa-go_Full_view.jpg?width=960)
 
 ### Hokuriku, Kyoto e Nara
 
-![Jardim Kenrokuen, em Kanazawa](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Kanazawa%2C_Kenroku-en_gardens.jpg/960px-Kanazawa%2C_Kenroku-en_gardens.jpg)
+![Jardim Kenrokuen, em Kanazawa](https://commons.wikimedia.org/wiki/Special:FilePath/Kanazawa%2C_Kenroku-en_gardens.jpg?width=960)
 
-![Templo Kiyomizu-dera em cenário de outono, Kyoto](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Kiyomizudera_autumn.jpg/960px-Kiyomizudera_autumn.jpg)
+![Templo Kiyomizu-dera em cenário de outono, Kyoto](https://commons.wikimedia.org/wiki/Special:FilePath/Kiyomizudera_autumn.jpg?width=960)
 
-![Parque de Nara com folhagem de outono](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Nara_Park%2C_November_2016.jpg/960px-Nara_Park%2C_November_2016.jpg)
+![Parque de Nara com folhagem de outono](https://commons.wikimedia.org/wiki/Special:FilePath/Nara_Park%2C_November_2016.jpg?width=960)
 
 ### Hiroshima e Osaka
 
-![Domo da Paz de Hiroshima](https://upload.wikimedia.org/wikipedia/commons/8/8d/Hiroshima_peace_dome.jpg)
+![Domo da Paz de Hiroshima](https://commons.wikimedia.org/wiki/Special:FilePath/Hiroshima_peace_dome.jpg?width=960)
 
-![Castelo de Osaka](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Osaka_Castle%2C_Osaka%2C_Japan.jpg/960px-Osaka_Castle%2C_Osaka%2C_Japan.jpg)
+![Castelo de Osaka](https://commons.wikimedia.org/wiki/Special:FilePath/Osaka_Castle%2C_Osaka%2C_Japan.jpg?width=960)
 
 ### Créditos e licenças das fotografias
 
