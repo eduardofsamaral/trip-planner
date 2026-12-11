@@ -426,9 +426,9 @@ A progressão das cores favorece a rota de leste para oeste:
 2. **Ottawa / Gatineau Park:** Fall Rhapsody ocorre tipicamente do fim de setembro a meados de outubro; parques podem ficar lotados e o acesso/shuttle muda conforme o calendário.
 3. **Toronto:** a Destination Toronto indica que o pico urbano costuma ocorrer em meados ou no fim de outubro, sujeito ao clima.
 
-**Janela de estudo para o percurso ampliado:** aproximadamente 4 a 20 de outubro de 2027. É uma janela de planejamento, não datas confirmadas: coloca Quebec City no início de outubro, Ottawa em meados do mês e Toronto mais perto da segunda metade de outubro. A progressão é uma tentativa de conciliar as temporadas, não uma garantia de pico em todas as cidades.
+**Janela de estudo para o percurso ampliado:** aproximadamente 5 a 21 de outubro de 2027. É uma janela de planejamento, não datas confirmadas: coloca Quebec City no início de outubro, Ottawa em meados do mês e Toronto mais perto da segunda metade de outubro. A progressão é uma tentativa de conciliar as temporadas, não uma garantia de pico em todas as cidades.
 
-A viagem não precisa ser organizada exclusivamente para perseguir o pico das folhas: clima, conforto, voos e disponibilidade de atrações também devem pesar. O guia turístico oficial de Quebec City aponta fim de setembro/início de outubro como janela principal; Destination Toronto indica pico em meados/final de outubro; a NCC alerta que Gatineau Park fica muito movimentado no outono. Assim, a ordem Quebec → Ottawa → Toronto e a janela de 4–20 de outubro são o melhor compromisso preliminar, mas não asseguram pico simultâneo. Reconfirmar mapas oficiais de folhagem em setembro de 2027.
+A viagem não precisa ser organizada exclusivamente para perseguir o pico das folhas: clima, conforto, voos e disponibilidade de atrações também devem pesar. O guia turístico oficial de Quebec City aponta fim de setembro/início de outubro como janela principal; Destination Toronto indica pico em meados/final de outubro; a NCC alerta que Gatineau Park fica muito movimentado no outono. Assim, a ordem Quebec → Ottawa → Toronto e a janela de 5–21 de outubro são o melhor compromisso preliminar, mas não asseguram pico simultâneo. Reconfirmar mapas oficiais de folhagem em setembro de 2027.
 
 ### 17H. Sequência diária ilustrativa — cenário ampliado de 16 noites
 
@@ -448,7 +448,7 @@ Esta sequência demonstra como as 16 noites poderiam funcionar. Não é calendá
 
 A tabela de noites é a referência para a contagem: Montreal 4 + Quebec City 4 + Ottawa 3 + Toronto 5 = **16 noites**. Os dias 10 e 13 são deslocamentos ferroviários e não devem ser tratados como dias inteiros de visita. A sequência permite entrada por YUL e saída por YYZ, evitando retornar a Montreal. A última noite em Toronto deve ser preservada antes do voo internacional.
 
-**Ponto de atenção:** a janela de 4–20 de outubro é apenas um cenário para testar a progressão da folhagem. A folhagem de Quebec City tende a atingir o melhor período antes da de Toronto; em 2027 a evolução real só poderá ser avaliada perto da viagem.
+**Ponto de atenção:** a janela de 5–21 de outubro é apenas um cenário para testar a progressão da folhagem. A folhagem de Quebec City tende a atingir o melhor período antes da de Toronto; em 2027 a evolução real só poderá ser avaliada perto da viagem.
 
 ### 17H. Recomendação desta análise
 
