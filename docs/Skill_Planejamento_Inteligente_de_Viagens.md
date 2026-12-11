@@ -1,6 +1,6 @@
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.18  
+**Versão:** 1.19  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -250,6 +250,14 @@ Definir as datas-base do orçamento antes de coletar preços: recomendar primeir
 
 Apresentar faixa baixa/alta quando os preços forem incertos. Explicitar moeda, câmbio de referência, data da consulta, quantidade de viajantes e premissas. Não somar valores incompatíveis (por pessoa versus casal; com versus sem refeições; ida e volta versus trecho único). Incluir margem para variação quando apropriado.
 
+**Padrão obrigatório de hospedagem e orçamento:**
+- Priorizar hospedagens em localização prática para explorar a cidade e a região, reduzindo deslocamentos cotidianos e facilitando o uso da cidade como base.
+- Exigir sempre **quarto privativo e banheiro privativo**. Não incluir dormitório compartilhado, banheiro compartilhado ou hospedagem sem privacidade na seleção-base, mesmo que sejam mais econômicos.
+- Priorizar **conforto e segurança**, com padrão funcional e bem avaliado, sem presumir luxo. Considerar acesso, entorno, avaliações recentes, limpeza, segurança do edifício/bairro, recepção/check-in, transporte próximo e condições de retorno à noite.
+- Como regra geral, tratar a hospedagem como apoio à exploração: investir primeiro em localização, privacidade, conforto essencial e segurança, e não em instalações de lazer que provavelmente serão pouco utilizadas.
+- **Exceções de experiência:** em destinos cuja hospedagem seja parte relevante da experiência — por exemplo, Hakone, ryokan/onsen, resorts, lodges ou propriedades com identidade cultural diferenciada — comparar uma opção característica com a opção funcional padrão. Explicar o valor da experiência, o custo adicional e o impacto no orçamento; não aplicar luxo automaticamente nem transformar a exceção em padrão para toda a viagem.
+- Ao estimar custos, usar esse padrão em todos os cenários sazonais comparáveis. Informar quando a faixa se refere a quarto por noite, por pessoa ou ao total para o número de viajantes configurado.
+
 **Nova regra obrigatória — estação/período alternativo e comparação sazonal:**
 - Todo roteiro que já tenha orçamento individual, ou que venha a receber um orçamento, deve apresentar pelo menos dois cenários comparáveis: **período principal** e **período alternativo**. O período principal preserva a decisão sazonal mais recente do usuário; não deve ser substituído automaticamente.
 - Selecionar a alternativa como a segunda janela mais adequada às atrações prioritárias, e não simplesmente como outra estação do calendário. Informar estação, meses/datas representativas, ano-base e duração porta a porta desde/para Recife. Aplicar também à alternativa a regra dos três meses da seção 1, salvo ano/datas expressamente aprovados pelo usuário.
@@ -439,7 +447,9 @@ Os valores abaixo são padrões atuais do Planejador de Viagens, não regras uni
 | Estilo de exploração | Autônomo quando viável | Preservar liberdade de escolha e uso do tempo, sem excluir excursões necessárias ou úteis. |
 | Teto de bate-volta | Até 3 horas por sentido, porta a porta | Acima disso, avaliar pernoite ou parada de passagem; exceções precisam ser explicitadas e justificadas. |
 | Horizonte sazonal para ano-base/orçamento | 3 meses | Aplicar a regra da seção 1.11, respeitando janelas e datas explicitamente aprovadas. |
-| Viajantes e conforto | Conforme decisões registradas | Não presumir quantidade de viajantes nem padrão de hospedagem quando isso afetar o orçamento. |
+| Quantidade de viajantes | 2 pessoas | Usar 2 como padrão em todos os orçamentos; manter o parâmetro editável e recalcular custos por pessoa/casal conforme a quantidade indicada para a viagem. |
+| Hospedagem — requisitos mínimos | Localização prática, quarto privativo e banheiro privativo | Requisitos obrigatórios para a seleção-base; não incluir quartos ou banheiros compartilhados. |
+| Hospedagem — padrão de conforto | Confortável e segura, sem luxo como padrão | Priorizar localização, privacidade, conforto essencial, segurança e avaliações recentes. Exceções experienciais (ex.: Hakone, ryokan/onsen, resorts ou hospedagens culturais singulares) devem ser justificadas e orçadas separadamente. |
 
 **Precedência:** (1) instrução explícita mais recente do usuário para a viagem em andamento; (2) decisão aprovada e registrada naquela viagem; (3) parâmetros padrão desta seção; (4) inferência do assistente, identificada como hipótese. Uma exceção para uma viagem não altera automaticamente o padrão das viagens futuras. Para mudar um parâmetro geral, o usuário deve indicar que deseja mudar o padrão do projeto.
 
@@ -608,6 +618,7 @@ Estas regras são obrigatórias em todas as conversas e tarefas futuras deste pr
 
 ## Histórico de versões
 
+- **1.19 — 11/12/2026:** definidos dois viajantes como padrão configurável para orçamentos e critérios gerais obrigatórios de hospedagem: localização prática, quarto e banheiro privativos, conforto e segurança como prioridades, sem luxo como padrão; previstas exceções justificadas para hospedagens experienciais, como Hakone, ryokan/onsen e resorts.
 - **1.18 — 11/12/2026:** reforçado o GitHub `main` como fonte única da verdade e retirado o uso operacional da Library; estabelecidos consulta obrigatória antes de cada tarefa, branch + Pull Request, proibição de gravação direta na `main`, validação pós-integração e relatório de encerramento.
 - **1.17 — 11/12/2026:** consolidadas na linha principal as seções 9–13 da Skill 1.12 da Library (parâmetros configuráveis, transporte público e classificação A–E, excursões, ordem de atualização, aeroporto de retorno e desmembramento de viagens), preservando as regras exclusivas da 1.16 sobre imagens externas, revisão manual de links e painel via `workflow_dispatch`. Definido o GitHub `main` como fonte oficial e a Library como cópia sincronizada. O aditivo 1.11 deixa de ser fonte operacional paralela por estar incorporado à Skill principal.
 
