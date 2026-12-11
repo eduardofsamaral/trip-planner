@@ -60,6 +60,67 @@ A ligação La Spezia–Zurique é especialmente conveniente: o horário ferrovi
 
 Ortisei será tratada principalmente como base de passeios locais na região de Val Gardena. Não acrescentar cidades distantes como bate-voltas sem testar frequência, tempo útil e acesso final.
 
+## Caminhadas e atrações em Ortisei — seleção conforme o perfil de trilha
+
+**Perfil de terreno definido pelo viajante:** dificuldade moderada. Caminhos naturais, terra batida, pedras firmes e terreno irregular são aceitáveis. Descidas naturais também são aceitáveis quando não forem muito íngremes, expostas, escorregadias ou tecnicamente difíceis. A duração, isoladamente, não é um limite rígido: priorizar inclinação, exposição, tipo de piso, dificuldade técnica e logística de retorno. Não é necessário evitar toda descida nem limitar automaticamente caminhadas a cinco horas.
+
+**Critérios de exclusão:** não adotar como roteiro-base trilhas com trechos expostos ou estreitos junto a precipícios, cascalho solto/instável, descidas longas e acentuadas, passagens técnicas que exijam uso das mãos ou equipamento, ou subidas muito intensas sem justificativa. Usar teleféricos e funiculares estrategicamente para reduzir desníveis quando isso melhorar a experiência, sem tornar todos os passeios dependentes de elevadores.
+
+### Prioridades e alternativas
+
+| Área / trilha | Referência oficial consultada | Adequação ao perfil | Decisão de planejamento |
+|---|---|---|---|
+| **Seceda — mirantes e caminhos panorâmicos** | Acesso por teleférico a partir de Ortisei; trilhas variam conforme o trecho escolhido | Alta, desde que se permaneça nos caminhos sinalizados e se evitem extensões estreitas/expostas da crista | **Prioridade máxima.** Subir e descer de teleférico; escolher caminhada panorâmica conforme clima, lotação e condições do dia. |
+| **Alpe di Siusi — circuito do planalto** | 5,3 km; cerca de 1h34; +208 m / -208 m; fácil | Alta; terreno ondulado, sem grande desnível acumulado | **Prioridade máxima.** Subir pelo teleférico de Ortisei e fazer o circuito sinalizado; possível extensão leve se houver disposição. |
+| **Resciesa — circuito do topo** | 5 km; cerca de 1h29; +197 m / -197 m; fácil | Alta; circuito de montanha com desnível moderado | **Prioridade alta.** Usar o funicular para subida e descida; não descer a pé até Ortisei como parte do plano-base. |
+| **Vallunga (Langental)** | 7,5 km; cerca de 2h; +201 m / -201 m; fácil | Alta; percurso de ida e volta com possibilidade de encurtar | **Prioridade alta.** Fazer o vale em ritmo próprio e retornar pelo mesmo caminho; ônibus local de/para Selva deve ser confirmado para a data. |
+| **Col Raiser → área da crista de Seceda** | 3,5 km; cerca de 1h35; +423 m / -10 m; moderada | Adequada como caminhada mais longa, com subida contínua; exige preparo físico razoável e calçado apropriado | **Alternativa importante / caminhada opcional longa.** Subir de teleférico a Col Raiser, caminhar pela rota oficial em direção a Seceda e descer pelo teleférico de Seceda. Confirmar condições e operação dos dois teleféricos. |
+| **Col Raiser → Seceda via Rifugio Firenze (partindo da estação inferior)** | 7,9 km; cerca de 3h25; +983 m / -15 m; moderada | Mais exigente pelo ganho de elevação; pode ser considerada apenas como alternativa, não como passeio leve | **Opcional condicionado.** Não é necessário para conhecer Seceda; preferir a variante iniciada na estação superior de Col Raiser se a intenção for uma caminhada longa. |
+
+A crista de Seceda oferece vistas muito abertas e trechos visualmente expostos. Permanecer no caminho oficial e manter distância das bordas; não incluir extensões improvisadas junto ao precipício. Neve residual, chuva, vento e visibilidade podem alterar a adequação mesmo em trilhas classificadas como fáceis ou moderadas.
+
+### Trilhas que não entram no roteiro-base
+
+- **Ortisei → Seceda a pé:** cerca de 7,6 km e +1.261 m, classificada como difícil; ganho de elevação excessivo para a proposta principal.
+- **Resciesa → Brogles → Seceda pela Forcella de Mesdì:** percurso longo, com trechos técnicos/expostos e exigência superior ao perfil definido.
+- **Alpe di Siusi → Ortisei pelo vale Jender:** cerca de 15,2 km, +211 m / -1.002 m; embora classificada como moderada, a descida acumulada é longa e não é a opção padrão.
+- **Resciesa → Ortisei a pé:** aproximadamente 15,1 km, +210 m / -1.037 m; descida excessivamente longa para o plano-base.
+- **Sëurasas:** subida acentuada, com cerca de 900 m de ganho em 5,2 km; não priorizar.
+- **Seceda por Forcella de Mesdì ou extensões técnicas:** deixar fora do roteiro-base.
+
+### Distribuição sugerida dos cinco dias/noites em Ortisei
+
+| Dia | Plano principal | Observações |
+|---:|---|---|
+| 1 | Chegada, adaptação e passeio leve em Ortisei | Dia de chegada; não contar como dia completo de trilha. |
+| 2 | Seceda | Teleférico de subida e descida; mirantes e caminhos panorâmicos sinalizados. |
+| 3 | Alpe di Siusi | Teleférico de Ortisei e circuito fácil de aproximadamente 5,3 km; extensão leve opcional. |
+| 4 | Resciesa | Funicular e circuito do topo de aproximadamente 5 km; retorno pelo funicular. |
+| 5 | Vallunga | Percurso de ida e volta de aproximadamente 7,5 km; retorno antes do fim do dia. Col Raiser pode substituir Seceda ou outro dia conforme clima e energia. |
+
+**Col Raiser–Seceda** fica como alternativa de caminhada mais longa, não como obrigação adicional. Se escolhida, pode substituir o dia de Seceda convencional ou ser usada em dia de condições especialmente favoráveis. As cinco noites em Ortisei permanecem inalteradas; o primeiro dia é de chegada, portanto a programação contém quatro dias efetivos de exploração.
+
+**Calendários:** as datas de operação consultadas para 2026 não garantem funcionamento em setembro de 2027. Reconfirmar teleféricos, funicular, ônibus, trilhas abertas, condições meteorológicas e eventuais restrições perto da viagem.
+
+## Revisão da entrada internacional: Recife–Veneza ou Recife–Milão
+
+Consulta atualizada em **11/12/2026**. Não há voos diretos REC–VCE nem REC–MXP; as opções observadas são com uma escala, mas a existência de uma rota publicada não confirma que o bilhete seja protegido, que os trechos sejam vendidos em conjunto ou que a conexão funcione nas datas pretendidas.
+
+| Critério | Veneza Marco Polo (VCE) | Milão Malpensa (MXP) |
+|---|---|---|
+| Opções aéreas observadas desde REC | Uma escala via Lisboa ou Madri; tempo de voo publicado de 10h25–10h30, sem contar a espera da conexão | Uma escala via Ilha do Sal, Lisboa, Madri, Porto ou São Paulo; tempo de voo publicado de 9h40–14h35, sem contar a espera |
+| Companhias/combinações indicadas nas fontes | TAP/Iberia aparecem como operadores de rota completa; a página também mostra combinações de segmentos com companhias diferentes | TAP, Iberia e LATAM aparecem como operadores de rota completa; outras companhias aparecem apenas em segmentos |
+| Transferência pública até Ortisei | Trem via Mestre, Verona e Ponte Gardena: referência de 5h21; alternativas de ônibus podem ser mais longas | Trem via Milão Centrale, Verona e Ponte Gardena: referência de 6h36; ônibus pode levar cerca de 7h24 |
+| Custo de transporte terrestre observado | Aproximadamente €38–187 na opção ferroviária exibida; grande variação por serviço/data | Aproximadamente €45–80 na opção ferroviária exibida |
+| Vantagem principal | Menor deslocamento terrestre até Ortisei e encaixe geográfico melhor para começar pelas Dolomitas | Mais combinações aéreas de uma escala e potencial para tarifas/horários competitivos |
+| Ponto de atenção | Algumas combinações exibidas podem envolver companhias diferentes entre os trechos; confirmar proteção do bilhete e bagagem | Transferência terrestre mais longa; comparar chegada a Malpensa com acesso a Milano Centrale e conexões ferroviárias |
+
+**Leitura preliminar:** VCE é a melhor hipótese logística para a entrada porque reduz em cerca de 1h15 a referência ferroviária até Ortisei e mantém a chegada mais próxima da primeira base. MXP continua competitivo se oferecer uma vantagem real de preço, horário ou robustez do bilhete que compense o deslocamento terrestre adicional.
+
+**Regra para a próxima cotação:** priorizar bilhete único ou conexão protegida, uma única escala, bagagem despachada até o destino final e margem de conexão adequada. Não tratar combinações entre companhias distintas ou low-cost como protegidas sem confirmação explícita da companhia/vendedor. Evitar conexões que exijam visto de trânsito/entrada não disponível ao viajante; Lisboa e Madri são pontos europeus a verificar pelas regras Schengen vigentes no momento da compra, sem presumir que uma combinação específica esteja protegida.
+
+**Decisão ainda aberta:** não escolher definitivamente VCE ou MXP sem datas representativas de setembro de 2027, comparação de tarifas completas e verificação dos horários reais de chegada e do transporte até Ortisei. Se o voo chegar tarde, avaliar uma noite técnica em Veneza, Mestre, Verona ou outra cidade coerente com a ligação seguinte, somando-a ao limite de 30 dias. Não adicionar essa noite antes de testar o horário efetivo.
+
 ## Deslocamentos entre bases — comparação e pontos de atenção
 
 | Trecho | Modal prioritário | Referência de duração | Avaliação prática |
@@ -141,6 +202,10 @@ Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de plan
 - [FlightConnections — REC–ZRH](https://www.flightconnections.com/pt/voos-de-rec-para-zrh): opções observadas com uma escala via Ilha do Sal, Lisboa, Madri ou Porto.
 - [Deutsche Bahn — Freiburg–Frankfurt Airport](https://www.bahn.de/reisen/view/verbindung/freiburg/flughafen-frankfurt.shtml): referências de 2h11–2h13 e serviços diretos em alguns horários.
 - [Messe Freiburg — informações de acesso](https://messe.freiburg.de/en/info-center/visitor-information): EuroAirport, Zurique e Frankfurt como aeroportos de acesso regional.
+- [FlightConnections — Recife a Veneza (REC–VCE)](https://www.flightconnections.com/pt/voos-de-rec-para-vce): consulta de 11/12/2026; sem voo direto, opções publicadas com uma escala via Lisboa ou Madri; tempos de voo excluem a espera da conexão.
+- [FlightConnections — Recife a Milão Malpensa (REC–MXP)](https://www.flightconnections.com/pt/voos-de-rec-para-mxp): consulta de 11/12/2026; sem voo direto, opções publicadas com uma escala via Ilha do Sal, Lisboa, Madri, Porto ou São Paulo; tempos de voo excluem a espera da conexão.
+- [Rome2Rio — Aeroporto de Veneza a Ortisei](https://www.rome2rio.com/pt/s/Aeroporto-Venice-VCE/Ortisei): referência de trem em cerca de 5h21 e €38–187; serviços e preços variam por data.
+- [Rome2Rio — Aeroporto de Milão Malpensa a Ortisei](https://www.rome2rio.com/s/Milan-Malpensa-Airport-MXP/Ortisei): referência de trem via Verona em cerca de 6h36 e €45–80; serviços e preços variam por data.
 - [Rome2Rio — Aeroporto de Veneza a Ortisei](https://www.rome2rio.com/s/Venice-Marco-Polo-Airport/Ortisei): referência de cerca de 5h21 por trem via Mestre/Verona/Ponte Gardena; horários e ônibus local a confirmar.
 - [Rome2Rio — Malpensa a Ortisei](https://www.rome2rio.com/s/Malpensa-Aeroporto-T1/Ortisei): referência de cerca de 6h36 por trem via Milão/Verona/Ponte Gardena.
 - [Deutsche Bahn — Freiburg a Frankfurt Flughafen](https://www.bahn.de/reisen/view/verbindung/freiburg/flughafen-frankfurt.shtml): conexões observadas em dezembro de 2026, com duração próxima de 2h11 e serviços diretos; horários 2027 a confirmar.
@@ -153,6 +218,6 @@ Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de plan
 
 ## Histórico de alterações
 
-- **11/12/2026 — revisão de entrada e saída:** Florença passa a ser avaliada como parada intermediária Ortisei → Florença → La Spezia, e não como ponto de entrada presumido. Incluída comparação preliminar de REC–VCE/MXP e dos aeroportos BSL/FRA/ZRH para o retorno; Freiburg permanece como última base turística, mas não como aeroporto de embarque. A escolha depende de cotações e horários para datas específicas.
+- **11/12/2026 — seleção de trilhas em Ortisei e revisão da entrada:** registrado o perfil de trilha moderado, com descidas naturais aceitas desde que não íngremes/expostas/técnicas; priorizados Seceda, Alpe di Siusi, Resciesa e Vallunga, com Col Raiser–Seceda como alternativa longa. Excluídas do roteiro-base trilhas com ganho ou descida excessivos e trechos técnicos. Comparadas as entradas REC–VCE e REC–MXP; VCE passa a ser a hipótese logística preferencial, sem decisão final até cotação com datas e verificação de conexão protegida. Mantidas cinco noites em Ortisei e o limite de 30 dias. Nenhuma reserva realizada.\n\n- **11/12/2026 — revisão de entrada e saída:** Florença passa a ser avaliada como parada intermediária Ortisei → Florença → La Spezia, e não como ponto de entrada presumido. Incluída comparação preliminar de REC–VCE/MXP e dos aeroportos BSL/FRA/ZRH para o retorno; Freiburg permanece como última base turística, mas não como aeroporto de embarque. A escolha depende de cotações e horários para datas específicas.
 
 - **11/12/2026 — revisão da ordem e da logística:** Florença foi reposicionada para depois de Ortisei e antes de La Spezia, quebrando o trecho longo das Dolomitas a Cinque Terre. A entrada internacional passou a comparar Veneza (VCE) e Milão (MXP); a saída compara Frankfurt (FRA), Zurique (ZRH) e Basileia (BSL), pois Freiburg não é aeroporto de retorno. Mantidas 17 noites-base, com eventual noite técnica de chegada/saída a decidir conforme os voos. Nenhuma reserva foi feita.
