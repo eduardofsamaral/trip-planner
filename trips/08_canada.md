@@ -235,7 +235,7 @@ Aplicar o padrão do projeto: **2 viajantes como premissa configurável**, quart
 
 **Base do cálculo:** 2 adultos compartilhando 1 quarto privativo; 16 noites no Canadá; cerca de 17 dias de despesas locais; padrão confortável sem luxo; saída de Recife em torno de 5/10/2027, chegada ao Canadá por volta de 6/10 e retorno aéreo por Toronto em torno de 22/10. Datas ilustrativas, não reservadas.
 
-**Câmbio de referência:** CAD 1 = R$ 3,994 em 11/12/2026, cotação comercial de referência; usar R$ 4,00 para contas rápidas e reconfirmar a taxa efetiva antes de pagamentos. [Wise — histórico CAD/BRL](https://wise.com/br/currency-converter/cad-to-brl-rate/history). É uma taxa de mercado de referência, não a taxa final de cartão, banco ou casa de câmbio. Para planejamento, acrescentar margem cambial e IOF conforme meio de pagamento. [Wise — histórico CAD/BRL](https://wise.com/br/currency-converter/cad-to-brl-rate/history).
+**Câmbio de referência:** CAD 1 = R$ 3,994 em 11/12/2026, cotação comercial de referência; usar R$ 4,00 para contas rápidas e reconfirmar a taxa efetiva antes de pagamentos. [Wise — histórico CAD/BRL](https://wise.com/br/currency-converter/cad-to-brl-rate/history). É uma taxa de mercado de referência, não a taxa final de cartão, banco ou casa de câmbio. Para planejamento, acrescentar margem cambial e IOF conforme meio de pagamento.
 
 ### Estimativa por categoria — 2 viajantes
 
@@ -249,9 +249,9 @@ Aplicar o padrão do projeto: **2 viajantes como premissa configurável**, quart
 | Seguro viagem para 2 pessoas | R$ 700–1.400 | R$ 700–1.400 |
 | eTA ou visto canadense | CAD 14–370 para 2, conforme elegibilidade | R$ 56–1.480 |
 | **Subtotal estimado** | | **R$ 40.600–60.500** |
-| Contingência de 10% | | **R$ 4.100–6.100** |
-| **Total preliminar para 2 pessoas** | | **R$ 44.700–66.600** |
-| **Referência por pessoa** | | **R$ 22.350–33.300** |
+| Contingência de 10% | | **R$ 4.100–6.000** |
+| **Total preliminar para 2 pessoas** | | **R$ 44.700–66.500** |
+| **Referência por pessoa** | | **R$ 22.350–33.250** |
 
 **Como interpretar:** faixa de planejamento, não cotação garantida. A referência de outubro/2027 consultada em 11/12/2026 aponta médias aproximadas por noite de CAD 289 em Montreal, CAD 204 em Quebec City, CAD 268 em Ottawa e CAD 241 em Toronto. Aplicadas às 4 + 4 + 3 + 5 noites, resultam em cerca de CAD 3.981 antes de impostos e taxas; por isso, a faixa de CAD 3.600–4.800 foi mantida para quarto privativo de casal, com margem para bairro, cancelamento e disponibilidade. [Montreal](https://www.trivago.ca/en-CA/odr/hotels-montr%C3%A9al-canada?search=200-53807); [Quebec City](https://traveldeals.com/prices/quebec-city); [Ottawa](https://www.trivago.ca/en-CA/odr/hotels-ottawa-canada?search=200-37663); [Toronto](https://www.trivago.ca/en-CA/odr/hotels-toronto-canada?search=200-24999).
 
@@ -272,7 +272,7 @@ Aplicar o padrão do projeto: **2 viajantes como premissa configurável**, quart
 4. **Câmbio:** o valor em reais pode mudar até a compra; usar margem de segurança.
 5. **Seguro:** a provisão é preliminar; cotar cobertura médica, repatriação e condições preexistentes aplicáveis.
 
-**Meta de orçamento recomendada para planejamento:** trabalhar inicialmente com **R$ 55.000 para duas pessoas**, sem tratar esse valor como teto definitivo. O intervalo de segurança atual é R$ 44.700–66.600. A próxima etapa é substituir estimativas por cotações de voo multi-city e hotéis com datas exatas.
+**Meta de orçamento recomendada para planejamento:** trabalhar inicialmente com **R$ 55.000 para duas pessoas**, sem tratar esse valor como teto definitivo. O intervalo de segurança atual é R$ 44.700–66.500. A próxima etapa é substituir estimativas por cotações de voo multi-city e hotéis com datas exatas.
 
 ## 12. Documentos e entrada no Canadá — brasileiros
 
@@ -423,7 +423,7 @@ Dados publicados pela VIA Rail consultados em 11/12/2026. São médias de rota, 
 |---|---:|---:|---|
 | Montreal → Quebec City | 3h26 | 34 | Trecho simples e frequente |
 | Quebec City → Ottawa | 5h53 | 28 | Viagem longa, mas direta; tratar como dia de deslocamento |
-| Ottawa → Toronto | 4h36 | 50 | Conexão ferroviária razoável para seguir ao oeste; frequência e duração variam conforme o horário |
+| Ottawa → Toronto | 4h42 | 51 | Conexão ferroviária razoável para seguir ao oeste; frequência e duração variam conforme o horário |
 | Montreal → Toronto (alternativa) | 5h22 | 47 | Útil se Ottawa for excluída |
 | Toronto → Niagara Falls (GO Transit) | Variável por serviço/horário | Serviço durante todo o ano, 7 dias por semana | Melhor opção para testar bate-volta; pode ser trem direto ou combinação trem + ônibus |
 
