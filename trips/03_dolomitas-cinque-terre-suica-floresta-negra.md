@@ -12,7 +12,7 @@
 
 - **Período principal de planejamento:** primeira quinzena de setembro de 2027.
 - **Alternativa:** junho de 2027.
-- **Calendário-base:** 17 noites em solo; estimativa de 21–25 dias porta a porta desde/para Recife, sujeita à combinação aérea.
+- **Calendário-base:** 18 noites em solo; estimativa de 22–26 dias porta a porta desde/para Recife, sujeita à combinação aérea e aos horários dos voos.
 - **Regiões:** Itália (Dolomitas, Florença e Cinque Terre), Suíça e Alemanha (Floresta Negra).
 - **Fora do escopo desta viagem:** França/Monte Saint-Michel e Croácia/Adriático permanecem como agrupamentos independentes, conforme a separação já definida no planejamento. Não foram apagados da lista geral de destinos.
 
@@ -30,11 +30,11 @@ A ordem interna mais coerente neste momento é **Ortisei → Florença → La Sp
 - **Milão Malpensa (MXP):** Recife–Milão também aparece com alternativas de uma escala, inclusive via Lisboa, Madri ou Porto. Do aeroporto a Ortisei, a referência ferroviária via Milão/Verona/Ponte Gardena é de aproximadamente **6h36**, com conexões; alternativas podem chegar a mais de 7h. Milão continua relevante pela conectividade aérea, mas não é automaticamente a melhor entrada porta a porta.
 - **Florença (FLR):** não é a primeira opção de entrada nesta configuração. A conexão desde Recife pode ser longa e, logisticamente, Florença encaixa melhor entre Ortisei e La Spezia.
 
-**Hipóteses para cotação, sem escolha final:** REC–VCE tende a ser geograficamente mais conveniente para seguir às Dolomitas; REC–MXP pode oferecer mais combinações e merece comparação; REC–FLR não deve ser descartado apenas por ser Florença, mas sua posição ao sul pode exigir deslocamento de retorno para Ortisei. FlightConnections mostra, na consulta de dezembro de 2026, opções REC–VCE com uma escala via Lisboa/Madri e REC–MXP com uma escala via Ilha do Sal, Lisboa, Madri ou Porto. A existência de uma rota publicada não garante conexão protegida, frequência em setembro/2027 ou preço. A primeira noite técnica de chegada, se necessária, será adicionada ao total depois de analisar horários e cansaço; não está incluída nas 17 noites-base.
+**Hipóteses para cotação, sem escolha final:** REC–VCE tende a ser geograficamente mais conveniente para seguir às Dolomitas; REC–MXP pode oferecer mais combinações e merece comparação; REC–FLR não deve ser descartado apenas por ser Florença, mas sua posição ao sul pode exigir deslocamento de retorno para Ortisei. FlightConnections mostra, na consulta de dezembro de 2026, opções REC–VCE com uma escala via Lisboa/Madri e REC–MXP com uma escala via Ilha do Sal, Lisboa, Madri ou Porto. A existência de uma rota publicada não garante conexão protegida, frequência em setembro/2027 ou preço. A primeira noite técnica de chegada, se necessária, será adicionada ao total depois de analisar horários e cansaço; não está incluída nas 18 noites-base.
 
 ### Por que Florença entre Ortisei e La Spezia
 
-O trecho Ortisei–La Spezia foi estimado em cerca de 8h37 por trem, com várias conexões. Dividi-lo em **Ortisei–Florença (aprox. 4h47, trem/ônibus)** e **Florença–La Spezia (em torno de 2h, conforme serviço)** reduz o risco de um dia excessivamente longo e transforma Florença em visita real, não apenas em troca de transporte. A noite em Florença permanece uma proposta de trabalho; duas noites podem ser avaliadas se o conteúdo cultural justificar e se a duração total continuar confortável.
+O trecho Ortisei–La Spezia foi estimado em cerca de 8h37 por trem, com várias conexões. Dividi-lo em **Ortisei–Florença (aprox. 4h47, trem/ônibus)** e **Florença–La Spezia (em torno de 2h, conforme serviço)** reduz o risco de um dia excessivamente longo e transforma Florença em visita real, não apenas em troca de transporte. **Duas noites em Florença passam a integrar a proposta-base**, para permitir um dia inteiro de visita cultural e evitar que a cidade seja apenas uma parada de passagem.
 
 A ligação La Spezia–Zurique é especialmente conveniente: o horário ferroviário 2027 consultado prevê serviço EuroCity direto diário. Isso reforça manter La Spezia imediatamente antes da Suíça, mas não exige começar a viagem por La Spezia.
 
@@ -43,12 +43,12 @@ A ligação La Spezia–Zurique é especialmente conveniente: o horário ferrovi
 | Ordem | Cidade-base | Noites | Função e observações |
 |---:|---|---:|---|
 | 1 | **Ortisei** | 5 | Primeira base regional após a chegada à Itália; base principal nas Dolomitas, com ônibus/teleféricos e trilhas sazonais. |
-| 2 | **Florença (Firenze)** | 1 | Parada intermediária entre Ortisei e La Spezia; quebra o deslocamento e permite visita ao centro histórico. |
+| 2 | **Florença (Firenze)** | 2 | Parada intermediária entre Ortisei e La Spezia; permite um dia inteiro para centro histórico e atrações culturais. |
 | 3 | **La Spezia** | 3 | Base para Cinque Terre; facilita chegar de trem às cinco vilas e manter hospedagem estável. |
 | 4 | **Zurique** | 3 | Base urbana na Suíça; manter Vaduz como bate-volta opcional, condicionado à validação dos horários. |
 | 5 | **Lucerna** | 2 | Base para explorar a cidade e o entorno lacustre/montanhoso sem acrescentar outra troca de hotel. |
 | 6 | **Freiburg im Breisgau** | 3 | Base alemã para explorar Freiburg e selecionar pontos da Floresta Negra; vilarejos e deslocamentos ainda serão detalhados. |
-|  | **Total** | **17** | 17 noites em solo; estimativa porta a porta 21–25 dias. |
+|  | **Total** | **18** | 18 noites em solo; estimativa porta a porta 22–26 dias. |
 
 ## Bate-voltas por cidade-base
 
@@ -59,6 +59,86 @@ A ligação La Spezia–Zurique é especialmente conveniente: o horário ferrovi
 | Freiburg | Vilarejos/pontos da Floresta Negra | Paisagem, vilas e trilhas | A definir após selecionar os pontos; não classificar como bate-volta até validar a duração porta a porta | **Em pesquisa**; escolher poucas visitas com transporte público viável. |
 
 Ortisei será tratada principalmente como base de passeios locais na região de Val Gardena. Não acrescentar cidades distantes como bate-voltas sem testar frequência, tempo útil e acesso final.
+
+## Caminhadas e atrações em Ortisei — seleção conforme o perfil de trilha
+
+**Perfil de terreno definido pelo viajante:** dificuldade moderada. Caminhos naturais, terra batida, pedras firmes e terreno irregular são aceitáveis. Descidas naturais também são aceitáveis quando não forem muito íngremes, expostas, escorregadias ou tecnicamente difíceis. A duração, isoladamente, não é um limite rígido: priorizar inclinação, exposição, tipo de piso, dificuldade técnica e logística de retorno. Não é necessário evitar toda descida nem limitar automaticamente caminhadas a cinco horas.
+
+**Critérios de exclusão:** não adotar como roteiro-base trilhas com trechos expostos ou estreitos junto a precipícios, cascalho solto/instável, descidas longas e acentuadas, passagens técnicas que exijam uso das mãos ou equipamento, ou subidas muito intensas sem justificativa. Usar teleféricos e funiculares estrategicamente para reduzir desníveis quando isso melhorar a experiência, sem tornar todos os passeios dependentes de elevadores.
+
+### Prioridades e alternativas
+
+| Área / trilha | Referência oficial consultada | Adequação ao perfil | Decisão de planejamento |
+|---|---|---|---|
+| **Seceda — mirantes e caminhos panorâmicos** | Acesso por teleférico a partir de Ortisei; trilhas variam conforme o trecho escolhido | Alta, desde que se permaneça nos caminhos sinalizados e se evitem extensões estreitas/expostas da crista | **Prioridade máxima.** Subir e descer de teleférico; escolher caminhada panorâmica conforme clima, lotação e condições do dia. |
+| **Alpe di Siusi — circuito do planalto** | 5,3 km; cerca de 1h34; +208 m / -208 m; fácil | Alta; terreno ondulado, sem grande desnível acumulado | **Prioridade máxima.** Subir pelo teleférico de Ortisei e fazer o circuito sinalizado; possível extensão leve se houver disposição. |
+| **Resciesa — circuito do topo** | 5 km; cerca de 1h29; +197 m / -197 m; fácil | Alta; circuito de montanha com desnível moderado | **Prioridade alta.** Usar o funicular para subida e descida; não descer a pé até Ortisei como parte do plano-base. |
+| **Vallunga (Langental)** | 7,5 km; cerca de 2h; +201 m / -201 m; fácil | Alta; percurso de ida e volta com possibilidade de encurtar | **Prioridade alta.** Fazer o vale em ritmo próprio e retornar pelo mesmo caminho; ônibus local de/para Selva deve ser confirmado para a data. |
+| **Col Raiser → área da crista de Seceda** | 3,5 km; cerca de 1h35; +423 m / -10 m; moderada | Adequada como caminhada mais longa, com subida contínua; exige preparo físico razoável e calçado apropriado | **Alternativa importante / caminhada opcional longa.** Subir de teleférico a Col Raiser, caminhar pela rota oficial em direção a Seceda e descer pelo teleférico de Seceda. Confirmar condições e operação dos dois teleféricos. |
+| **Col Raiser → Seceda via Rifugio Firenze (partindo da estação inferior)** | 7,9 km; cerca de 3h25; +983 m / -15 m; moderada | Mais exigente pelo ganho de elevação; pode ser considerada apenas como alternativa, não como passeio leve | **Opcional condicionado.** Não é necessário para conhecer Seceda; preferir a variante iniciada na estação superior de Col Raiser se a intenção for uma caminhada longa. |
+
+A crista de Seceda oferece vistas muito abertas e trechos visualmente expostos. Permanecer no caminho oficial e manter distância das bordas; não incluir extensões improvisadas junto ao precipício. Neve residual, chuva, vento e visibilidade podem alterar a adequação mesmo em trilhas classificadas como fáceis ou moderadas.
+
+### Trilhas que não entram no roteiro-base
+
+- **Ortisei → Seceda a pé:** cerca de 7,6 km e +1.261 m, classificada como difícil; ganho de elevação excessivo para a proposta principal.
+- **Resciesa → Brogles → Seceda pela Forcella de Mesdì:** percurso longo, com trechos técnicos/expostos e exigência superior ao perfil definido.
+- **Alpe di Siusi → Ortisei pelo vale Jender:** cerca de 15,2 km, +211 m / -1.002 m; embora classificada como moderada, a descida acumulada é longa e não é a opção padrão.
+- **Resciesa → Ortisei a pé:** aproximadamente 15,1 km, +210 m / -1.037 m; descida excessivamente longa para o plano-base.
+- **Sëurasas:** subida acentuada, com cerca de 900 m de ganho em 5,2 km; não priorizar.
+- **Seceda por Forcella de Mesdì ou extensões técnicas:** deixar fora do roteiro-base.
+
+### Distribuição sugerida dos cinco dias/noites em Ortisei
+
+| Dia | Plano principal | Observações |
+|---:|---|---|
+| 1 | Chegada, adaptação e passeio leve em Ortisei | Dia de chegada; não contar como dia completo de trilha. |
+| 2 | Seceda | Teleférico de subida e descida; mirantes e caminhos panorâmicos sinalizados. |
+| 3 | Alpe di Siusi | Teleférico de Ortisei e circuito fácil de aproximadamente 5,3 km; extensão leve opcional. |
+| 4 | Resciesa | Funicular e circuito do topo de aproximadamente 5 km; retorno pelo funicular. |
+| 5 | Vallunga | Percurso de ida e volta de aproximadamente 7,5 km; retorno antes do fim do dia. Col Raiser pode substituir Seceda ou outro dia conforme clima e energia. |
+
+**Col Raiser–Seceda** fica como alternativa de caminhada mais longa, não como obrigação adicional. Se escolhida, pode substituir o dia de Seceda convencional ou ser usada em dia de condições especialmente favoráveis. As cinco noites em Ortisei permanecem inalteradas; o primeiro dia é de chegada, portanto a programação contém quatro dias efetivos de exploração.
+
+**Calendários:** as datas de operação consultadas para 2026 não garantem funcionamento em setembro de 2027. Reconfirmar teleféricos, funicular, ônibus, trilhas abertas, condições meteorológicas e eventuais restrições perto da viagem.
+
+## Revisão da entrada internacional: Recife–Veneza ou Recife–Milão
+
+Consulta atualizada em **11/12/2026**. Não há voos diretos REC–VCE nem REC–MXP; as opções observadas são com uma escala, mas a existência de uma rota publicada não confirma que o bilhete seja protegido, que os trechos sejam vendidos em conjunto ou que a conexão funcione nas datas pretendidas.
+
+| Critério | Veneza Marco Polo (VCE) | Milão Malpensa (MXP) |
+|---|---|---|
+| Opções aéreas observadas desde REC | Uma escala via Lisboa ou Madri; tempo de voo publicado de 10h25–10h30, sem contar a espera da conexão | Uma escala via Ilha do Sal, Lisboa, Madri, Porto ou São Paulo; tempo de voo publicado de 9h40–14h35, sem contar a espera |
+| Companhias/combinações indicadas nas fontes | TAP/Iberia aparecem como operadores de rota completa; a página também mostra combinações de segmentos com companhias diferentes | TAP, Iberia e LATAM aparecem como operadores de rota completa; outras companhias aparecem apenas em segmentos |
+| Transferência pública até Ortisei | Trem via Mestre, Verona e Ponte Gardena: referência de 5h21; alternativas de ônibus podem ser mais longas | Trem via Milão Centrale, Verona e Ponte Gardena: referência de 6h36; ônibus pode levar cerca de 7h24 |
+| Custo de transporte terrestre observado | Aproximadamente €38–187 na opção ferroviária exibida; grande variação por serviço/data | Aproximadamente €45–80 na opção ferroviária exibida |
+| Vantagem principal | Menor deslocamento terrestre até Ortisei e encaixe geográfico melhor para começar pelas Dolomitas | Mais combinações aéreas de uma escala e potencial para tarifas/horários competitivos |
+| Ponto de atenção | Algumas combinações exibidas podem envolver companhias diferentes entre os trechos; confirmar proteção do bilhete e bagagem | Transferência terrestre mais longa; comparar chegada a Malpensa com acesso a Milano Centrale e conexões ferroviárias |
+
+**Leitura preliminar:** VCE é a melhor hipótese logística para a entrada porque reduz em cerca de 1h15 a referência ferroviária até Ortisei e mantém a chegada mais próxima da primeira base. MXP continua competitivo se oferecer uma vantagem real de preço, horário ou robustez do bilhete que compense o deslocamento terrestre adicional.
+
+**Regra para a próxima cotação:** priorizar bilhete único ou conexão protegida, uma única escala, bagagem despachada até o destino final e margem de conexão adequada. Não tratar combinações entre companhias distintas ou low-cost como protegidas sem confirmação explícita da companhia/vendedor. Evitar conexões que exijam visto de trânsito/entrada não disponível ao viajante; Lisboa e Madri são pontos europeus a verificar pelas regras Schengen vigentes no momento da compra, sem presumir que uma combinação específica esteja protegida.
+
+**Decisão ainda aberta:** não escolher definitivamente VCE ou MXP sem datas representativas de setembro de 2027, comparação de tarifas completas e verificação dos horários reais de chegada e do transporte até Ortisei. Se o voo chegar tarde, avaliar uma noite técnica em Veneza, Mestre, Verona ou outra cidade coerente com a ligação seguinte, somando-a ao limite de 30 dias. Não adicionar essa noite antes de testar o horário efetivo.
+
+## Validação da sequência Ortisei → Florença → La Spezia
+
+A sequência continua **logisticamente coerente e geograficamente contínua**. A pesquisa atual confirma que a saída de Ortisei pode ser feita por ônibus regional até Bolzano e, depois, trem via Bologna até Firenze Santa Maria Novella. A linha 350 de Val Gardena–Ponte Gardena–Bolzano tem horário publicado para o período de 13/12/2026 a 11/12/2027; a referência de viagem completa Ortisei–Florença fica em torno de **5h10–5h30**, variando conforme a conexão ferroviária e a espera em Bolzano/Bologna. É um dia de deslocamento entre bases, não um bate-volta.
+
+| Trecho | Modal e percurso | Duração de referência | Avaliação |
+|---|---|---:|---|
+| Ortisei → Bolzano | Ônibus regional Südtirolmobil, linha 350, direto em serviços selecionados | Aproximadamente 1h; o horário 2027 mostra, por exemplo, 58 min entre Ortisei e Bolzano em uma saída da tarde | Ligação prática; conferir o horário específico e a margem para o trem. |
+| Bolzano → Florença | Trem via Bologna Centrale até Firenze S. M. Novella | Parte ferroviária varia; percurso total desde Ortisei em torno de 5h10–5h30 | Viável como etapa de viagem; preferir bilhete integrado ou conexões com margem confortável. |
+| Florença → La Spezia | Trem direto até La Spezia Centrale | Cerca de 2h27 nos serviços regionais usuais; serviços mais rápidos podem levar menos | Ligação simples, sem troca de trem nos serviços diretos; frequência e horários mudam conforme o dia. |
+| La Spezia → Zurique | EuroCity direto, conforme horário internacional 2027 | Manter cerca de 8h como referência preliminar; confirmar duração e dias de circulação no horário da data | A posição de La Spezia antes da Suíça continua vantajosa por evitar uma sequência com mais transbordos. |
+
+### O que isso significa para a parada em Florença
+
+- **Uma noite** é adequada se Florença funcionar como pausa de deslocamento e permitir um passeio pelo centro histórico no fim da tarde/noite e, conforme o horário do trem seguinte, uma visita curta na manhã seguinte. Não equivale a conhecer com calma os principais museus e atrações.
+- **Duas noites** dão um dia inteiro para Florença e reduzem a sensação de passagem apressada, mas acrescentam uma noite ao roteiro. O total estimado continuaria abaixo de 30 dias, sujeito à conferência dos voos e noites técnicas.
+- **Recomendação provisória:** manter uma noite na versão-base, sem transformar isso em decisão final. Só aumentar para duas noites se a prioridade cultural de Florença justificar dedicar um dia inteiro; essa mudança será contabilizada no total geral antes de ser incorporada como decisão.
+
+**Conclusão:** manter Ortisei → Florença → La Spezia como sequência preferencial. O trecho Ortisei–Florença é relativamente longo, mas quebra o percurso direto mais cansativo até La Spezia; Florença–La Spezia é um trecho ferroviário direto e curto. A sequência não exige retorno geográfico. A ligação La Spezia–Zurique direta no horário 2027 reforça a posição de La Spezia imediatamente antes da Suíça. Horários exatos, obras e conexões devem ser reconfirmados para setembro de 2027.
 
 ## Deslocamentos entre bases — comparação e pontos de atenção
 
@@ -124,10 +204,116 @@ Ortisei será tratada principalmente como base de passeios locais na região de 
 
 **Conclusão sobre Freiburg:** sim, é uma cidade interessante para encerrar a parte turística da viagem e pode continuar no roteiro. O que não convém é tratá-la como cidade de embarque internacional. O aeroporto de retorno permanece em aberto.
 
+## Comparação da saída internacional: BSL × FRA × ZRH
+
+Freiburg permanece uma boa última base turística, mas não é o aeroporto de embarque internacional. A comparação atual considera o acesso desde Freiburg e as rotas aéreas observadas de Recife para cada aeroporto. Não há voo direto REC–BSL, REC–FRA ou REC–ZRH; as opções publicadas são com uma escala.
+
+| Critério | Basileia (BSL / EuroAirport) | Frankfurt (FRA) | Zurique (ZRH) |
+|---|---|---|---|
+| Freiburg → aeroporto | Ônibus direto do terminal do EuroAirport até a rodoviária central de Freiburg, aproximadamente 60 min; saídas horárias publicadas pelo aeroporto | Trem Freiburg Hbf → Frankfurt Flughafen Fernbahnhof; referência mais rápida de 2h11, normalmente com uma troca; a DB mostra até 8 serviços diretos por dia em parte dos dias | Trem via Basel SBB e Zürich HB, em torno de 2h22–2h33, geralmente com uma ou duas trocas; ônibus direto aparece como alternativa em torno de 2h30 |
+| Voos REC → aeroporto | 3 opções de uma escala observadas: Lisboa, Madri ou Porto; sem voo direto | 8 opções de uma escala observadas: Ilha do Sal, Lisboa, Porto, Madri, Rio de Janeiro ou São Paulo, entre outras; sem voo direto | 5 opções de uma escala observadas: Ilha do Sal, Lisboa, Madri, Porto ou São Paulo; sem voo direto |
+| Vantagem principal | Menor deslocamento e acesso simples por ônibus desde Freiburg | Maior variedade observada de conexões aéreas e ligação ferroviária frequente | Boa oferta de conexões aéreas e aeroporto integrado à rede ferroviária suíça |
+| Limitação principal | Menor variedade de rotas e frequências; confirmar se a conexão aérea é um bilhete protegido | Deslocamento ferroviário mais longo e necessidade de margem para conexão/troca | Acesso terrestre exige mais etapas; a viagem de trem não é direta e pode ter duas trocas |
+
+**Leitura preliminar:**
+1. **FRA é o candidato mais forte para a comparação final**, pela maior variedade de opções aéreas de uma escala e frequência ferroviária elevada desde Freiburg. A ligação até o aeroporto é mais longa, mas há serviços diretos em parte dos horários e alternativas com uma troca.
+2. **BSL é a opção mais cômoda em terra**, com ônibus direto de aproximadamente uma hora. Deve ser preferido se houver voo com horário, preço e proteção de conexão equivalentes aos de FRA; a oferta aérea observada é menor.
+3. **ZRH permanece como terceira alternativa competitiva**, sobretudo se aparecer uma tarifa/horário claramente melhor. A transferência ferroviária desde Freiburg é em geral mais longa que o ônibus para BSL e requer transbordos.
+
+As rotas publicadas por FlightConnections são um retrato de dezembro de 2026, e a página de BSL está menos atualizada que as páginas de FRA/ZRH. Não representam disponibilidade garantida para setembro de 2027. A seleção final deve privilegiar um bilhete único ou conexão protegida, uma escala no máximo, bagagem despachada até REC e conexão sem exigência de visto de trânsito/entrada não disponível ao viajante. Não presumir que segmentos operados por companhias diferentes estejam protegidos.
+
+### Noite técnica e limite de 30 dias
+
+**Não acrescentar ainda uma noite técnica fixa.** Ela depende do horário real de chegada a VCE/MXP e do horário do voo de retorno escolhido:
+
+- **Chegada:** se o voo chegar tarde, se a ligação terrestre até Ortisei não permitir chegar com segurança à hospedagem ou se houver risco de perder a última conexão, prever uma noite técnica em Veneza/Mestre ou em outro ponto coerente da rota. Se houver conexão pública confortável no mesmo dia, a noite pode ser dispensável, embora o dia de chegada seja longo.
+- **Saída:** se o voo internacional partir cedo, dormir perto de BSL/FRA/ZRH na véspera reduz o risco de depender de um primeiro ônibus/trem sujeito a atraso. Se o voo partir mais tarde e houver margem ampla, pode ser possível sair de Freiburg no mesmo dia.
+- A noite técnica deve ser contabilizada no limite de 30 dias e não confundida com noite de turismo.
+
+**Controle de duração:** com duas noites em Florença, o roteiro passa a 18 noites-base e estimativa porta a porta de 22–26 dias. Uma noite técnica acrescentaria aproximadamente um dia; duas noites técnicas, mais dois. O cenário com duas noites técnicas ficaria em cerca de **24–28 dias**, ainda dentro do limite de 30 dias, mas com margem reduzida para atrasos, alterações de voo ou deslocamentos adicionais. O cálculo definitivo será refeito com datas e voos concretos, contando todos os dias desde a saída de REC até o retorno a REC.
+
+**Recomendação provisória:** manter Freiburg como última base; usar FRA como primeira opção de pesquisa, BSL como alternativa de conveniência terrestre e ZRH como terceira comparação. Não adicionar pernoite técnica ao roteiro-base antes de conhecer os horários dos voos.
+
+## Estimativa preliminar de orçamento — duas pessoas
+
+**Base de cálculo:** duas pessoas, roteiro de setembro de 2027, 18 noites nas seis cidades-base e provisão para até duas noites técnicas. A estimativa considera hospedagem em quarto duplo de padrão intermediário/confortável, sem luxo; alimentação variada com refeições simples e algumas experiências; transporte público como padrão; e passeios prioritários já descritos no roteiro. O nível de hospedagem desta viagem ainda não foi formalmente escolhido, portanto esta faixa é uma hipótese de trabalho, não uma decisão.
+
+### Hospedagem — referência para quarto duplo
+
+| Base | Noites | Faixa estimada por noite | Subtotal estimado |
+|---|---:|---:|---:|
+| Ortisei | 5 | €350–500 | €1.750–2.500 |
+| Florença | 2 | €220–310 | €440–620 |
+| La Spezia | 3 | €140–190 | €420–570 |
+| Zurique | 3 | €220–280 | €660–840 |
+| Lucerna | 2 | €200–260 | €400–520 |
+| Freiburg | 3 | €140–190 | €420–570 |
+| **Total das 18 noites-base** | **18** |  | **€4.090–5.620** |
+
+Para até duas noites técnicas, acrescentar provisoriamente €300–500 ao orçamento de hospedagem. Assim, a provisão total de hospedagem fica em aproximadamente **€4.390–6.120 (cerca de R$27.200–37.900)**, usando apenas como referência cambial €1 = R$6,2003, taxa de referência do BCE de 10/12/2026. O câmbio efetivo, tarifas bancárias e preços de 2027 podem alterar o valor.
+
+As faixas são estimativas para planejamento, não cotações de hotéis específicos. Como referências observadas: Ortisei apresenta valores elevados em setembro; Florença registra mediana mensal de cerca de €250 para duas pessoas; Zurique cerca de €233; Freiburg cerca de €149; e La Spezia apresenta referência geral próxima de R$950 por diária. Lucerna foi estimada a partir de referências de quartos duplos na faixa intermediária.
+
+### Orçamento por categoria — casal
+
+| Categoria | Estimativa para duas pessoas | Premissas |
+|---|---:|---|
+| Voos internacionais open jaw | **R$16.000–22.000** | REC → VCE ou MXP; retorno de BSL, FRA ou ZRH → REC; econômica, no máximo uma conexão. Faixa provisória: ainda não há cotação comparável de bilhete multicidades para as datas exatas. |
+| Hospedagem | **R$27.200–37.900** | 18 noites-base + até 2 noites técnicas, quarto duplo intermediário/confortável. |
+| Alimentação | **R$12.400–16.100** | Aproximadamente €100–130 por dia para o casal, considerando 20 dias de viagem; mistura de refeições simples, cafés e restaurantes. |
+| Transporte interno | **R$5.600–8.100** | Trens e ônibus entre bases, transporte local e deslocamentos de/para aeroportos; prioriza transporte público. |
+| Teleféricos, trilhas pagas, museus e atrações | **R$2.500–4.000** | Inclui provisão para os lifts prioritários em Ortisei, Cinque Terre e atrações culturais; depende das escolhas finais e tarifas de 2027. |
+| Seguro-viagem e despesas diversas | **R$1.800–3.100** | Seguro para duas pessoas, taxas locais, pequenos gastos e itens não previstos. |
+| **Subtotal estimado** | **R$65.500–91.200** |  |
+| Reserva de contingência (10%) | **R$6.600–9.100** | Proteção contra variação cambial, tarifas e imprevistos. |
+| **Total preliminar do casal** | **R$72.000–100.300** |  |
+| **Equivalente por pessoa** | **R$36.000–50.150** |  |
+
+**Referência de planejamento:** para uma viagem confortável sem padrão de luxo, é prudente trabalhar inicialmente com uma meta de **R$80.000–90.000 para o casal**, mantendo a faixa completa de R$72.000–100.300 como intervalo de incerteza. Não é um preço fechado nem uma cotação disponível para compra.
+
+### Como interpretar as tarifas aéreas observadas
+
+As páginas das companhias consultadas exibem tarifas de ida e volta para itinerários de 14 dias, não uma cotação open jaw equivalente ao roteiro. A Lufthansa, por exemplo, mostrou Recife–Veneza em setembro de 2027 a partir de R$8.426 por pessoa em uma consulta de tarifa ida e volta; a página de Veneza–Recife mostrou setembro a partir de €979, também em formato de ida e volta. Esses valores são apenas indicadores de mercado e **não devem ser somados nem tratados como preço do itinerário multicidades**. O orçamento de R$16.000–22.000 para o casal é uma provisão para a futura cotação real, sujeita a confirmação de bagagem, conexão protegida, aeroportos e datas.
+
+### Pontos que mais influenciam o custo
+
+1. **Ortisei:** cinco noites em setembro representam uma parcela relevante do orçamento; vale comparar hotel, pensão e apartamento com boa localização e cancelamento flexível.
+2. **Suíça:** Zurique e Lucerna têm hospedagem e alimentação caras. A escolha entre bilhetes avulsos e passes ferroviários deve ser feita depois de fechar os passeios e os deslocamentos.
+3. **Voos:** a diferença entre VCE/MXP na entrada e BSL/FRA/ZRH na saída pode alterar bastante o preço. A comparação deve ser feita como bilhete multicidades, e não pela soma de tarifas promocionais isoladas.
+4. **Noites técnicas:** as duas noites estão provisionadas no limite superior de hospedagem, mas só serão necessárias se os horários dos voos e as conexões terrestres justificarem.
+
+### Nível de confiança e reconfirmação
+
+- **Estimativa preliminar:** adequada para definir uma meta de poupança e comparar a viabilidade da viagem; não substitui orçamento com datas e hotéis selecionados.
+- **Preços de 2026 usados como referência:** servem como fotografia de mercado, não como garantia de tarifas de setembro de 2027.
+- **Reconfirmar:** tarifas aéreas open jaw; hospedagem nas datas exatas; horários e tarifas de trens; passes suíços; lifts e teleféricos; Cinque Terre Treno Card; seguro e taxas locais.
+- **Câmbio:** a conversão ilustrativa usa €1 = R$6,2003 (BCE, 10/12/2026). Atualizar a taxa e considerar spread/IOF no momento de montar a cotação final.
+
+## Comparativo sazonal — período principal x alternativo
+
+**Data da análise:** 11/12/2026. A janela principal permanece a **primeira quinzena de setembro de 2027**, conforme a decisão de planejamento vigente. A alternativa comparada é **a segunda metade de junho de 2027**, para maximizar a probabilidade de funcionamento dos teleféricos e trilhas de verão. Ambas as janelas estão a mais de três meses da data da análise; portanto, o ano-base 2027 é mantido.
+
+| Critério | Principal — primeira quinzena de setembro/2027 | Alternativa — segunda metade de junho/2027 |
+|---|---|---|
+| Dolomitas e teleféricos | Boa aderência à temporada de trilhas; em 2026, Seceda operou até 02/11, Resciesa até 11/10 e Col Raiser até 12/09. O começo de setembro ainda coincide com operação ampla. | Viável se concentrada na segunda metade do mês. Em 2026, Seceda e Resciesa já operavam desde maio, mas alguns lifts regionais começaram apenas em 12–20/06; a segunda metade de junho reduz esse risco. |
+| Condições de trilha | Fim do verão/início do outono; pode haver mudança rápida de tempo e redução gradual de horários de alguns lifts mais tarde no mês. | Início da temporada de verão; maior atenção a neve residual, lama e condições de trilha em altitude, além de calendários que abrem em datas diferentes. |
+| Cinque Terre, cidades e Suíça | Janela coerente com a sequência completa; verificar calor residual e lotação. | Também viável; pode haver temperaturas mais altas e maior demanda de verão em parte dos destinos. |
+| Duração porta a porta | 22–26 dias; até 24–28 dias com duas noites técnicas. | 22–26 dias; até 24–28 dias com duas noites técnicas, mantendo as mesmas bases e noites. |
+| Orçamento do casal | **R$72.000–100.300**, faixa preliminar já calculada. | **Não quantificável separadamente com os dados atuais.** Para planejamento, manter provisoriamente a mesma faixa global como envelope de segurança, sem afirmar que junho custa o mesmo que setembro. |
+| Impacto financeiro entre janelas | Referência principal. | Diferença de preço não quantificável sem tarifas comparáveis para as mesmas datas, hotéis, voos multicidades e condições. Não aplicar desconto ou acréscimo percentual sem evidência. |
+
+**Recomendação:** manter a primeira quinzena de setembro como período principal. Ela preserva a decisão sazonal vigente e oferece uma janela de operação ampla para as caminhadas prioritárias. A segunda metade de junho é uma alternativa realista, mas depende mais da abertura escalonada de lifts e das condições de trilha em altitude. Os calendários consultados são de 2026 e servem apenas como referência operacional; não garantem as datas de 2027.
+
+**Conclusão financeira:** não há base comparável suficiente para declarar junho mais barato ou mais caro. O intervalo de R$72.000–100.300 permanece uma estimativa de planejamento para o roteiro, não uma cotação garantida para nenhuma das duas janelas. Para decidir por preço, será necessário comparar voos multicidades e hospedagens nas mesmas condições, para datas representativas de cada período.
+
 ## Fontes consultadas e reconfirmação
 
 Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de planejadores/horários disponíveis, não horários confirmados para as datas de setembro de 2027.
 
+- [Südtirolmobil — horário 2027, linha 350 Val Gardena–Ponte Gardena–Bolzano](https://www.suedtirolmobil.info/fileadmin/pdf/2027/350_20261213.pdf): tabela vigente de 13/12/2026 a 11/12/2027; confirma serviço regional entre Ortisei, Ponte Gardena e Bolzano.
+- [Rome2Rio — Ortisei a Florença](https://tilesb.r2r.io/s/Ortisei/Florence-Italy): referência de aproximadamente 5h10 via ônibus 350 até Bolzano e trens via Bologna; estimativa, não horário garantido.
+- [TrainConnect — Florença a La Spezia](https://trainconnect.co/routes/florence-to-la-spezia/): consulta de 03/12/2026; indica serviços diretos, com percurso regional típico de cerca de 2h27 e serviços mais rápidos em horários específicos.
+- [SBB — mudanças do horário 2027](https://news.sbb.ch/de/01a18d12-662c-7ede-9038-01740abe96d4/sbb-fahrplan-2027-die-wichtigsten-aenderungen): confirma ligação direta diária de Zurique a La Spezia no horário 2027; obras podem alterar horários e duração.
 - [SBB — alterações do horário 2027](https://news.sbb.ch/en/): informa que a ligação Zurique–Gênova–La Spezia passa a circular diariamente até La Spezia; reconfirmar o horário exato e obras.
 - [Trenitalia — quadro horário internacional](https://www.trenitalia.com/content/dam/trenitalia/allegati/info/orario-digitale/In_Treno_Orario_Internazionale.pdf): quadro consultado informa ligações EuroCity entre La Spezia e Zurique no período de referência; conferir versão vigente.
 - [Rome2Rio — Florença a Ortisei](https://www.rome2rio.com/s/Florence-Italy/Ortisei): referência de aproximadamente 4h47 por trem/ônibus; usada para avaliar Florença como etapa intermediária.
@@ -139,8 +325,18 @@ Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de plan
 - [FlightConnections — REC–BSL](https://www.flightconnections.com/pt/voos-de-rec-para-bsl): opções observadas com uma escala via Lisboa, Madri ou Porto.
 - [FlightConnections — REC–FRA](https://www.flightconnections.com/pt/voos-de-rec-para-fra): opções observadas com uma escala via Ilha do Sal, Lisboa, Porto ou Madri.
 - [FlightConnections — REC–ZRH](https://www.flightconnections.com/pt/voos-de-rec-para-zrh): opções observadas com uma escala via Ilha do Sal, Lisboa, Madri ou Porto.
+- [EuroAirport — transporte público e Freiburg](https://www.euroairport.com/en/transport): ônibus direto entre o terminal do aeroporto e a rodoviária central de Freiburg, aproximadamente 60 minutos, com partidas horárias.
+- [Deutsche Bahn — Freiburg a Frankfurt Airport](https://www.bahn.de/reisen/view/verbindung/freiburg/flughafen-frankfurt.shtml): consulta de 07/12/2026; referência mais rápida de 2h11 e até oito serviços diretos por dia em determinados dias.
+- [Trainline — Freiburg a Zurich Airport](https://www.thetrainline.com/train-times/freiburg-breisgau-to-zurich-airport): referência média de 2h34, sem serviço direto; a duração mínima varia por conexão.
+- [FlightConnections — Recife a Basileia (REC–BSL)](https://www.flightconnections.com/pt/voos-de-rec-para-bsl): consulta disponível com data de atualização 12/10/2026; três opções de uma escala via Lisboa, Madri ou Porto; reconfirmar por estar menos atualizada.
+- [FlightConnections — Recife a Frankfurt (REC–FRA)](https://www.flightconnections.com/pt/voos-de-rec-para-fra): consulta atualizada em 05/12/2026; oito opções de uma escala observadas.
+- [FlightConnections — Recife a Zurique (REC–ZRH)](https://www.flightconnections.com/flights-from-rec-to-zrh): consulta atualizada em 12/11/2026; cinco opções de uma escala observadas.
 - [Deutsche Bahn — Freiburg–Frankfurt Airport](https://www.bahn.de/reisen/view/verbindung/freiburg/flughafen-frankfurt.shtml): referências de 2h11–2h13 e serviços diretos em alguns horários.
 - [Messe Freiburg — informações de acesso](https://messe.freiburg.de/en/info-center/visitor-information): EuroAirport, Zurique e Frankfurt como aeroportos de acesso regional.
+- [FlightConnections — Recife a Veneza (REC–VCE)](https://www.flightconnections.com/pt/voos-de-rec-para-vce): consulta de 11/12/2026; sem voo direto, opções publicadas com uma escala via Lisboa ou Madri; tempos de voo excluem a espera da conexão.
+- [FlightConnections — Recife a Milão Malpensa (REC–MXP)](https://www.flightconnections.com/pt/voos-de-rec-para-mxp): consulta de 11/12/2026; sem voo direto, opções publicadas com uma escala via Ilha do Sal, Lisboa, Madri, Porto ou São Paulo; tempos de voo excluem a espera da conexão.
+- [Rome2Rio — Aeroporto de Veneza a Ortisei](https://www.rome2rio.com/pt/s/Aeroporto-Venice-VCE/Ortisei): referência de trem em cerca de 5h21 e €38–187; serviços e preços variam por data.
+- [Rome2Rio — Aeroporto de Milão Malpensa a Ortisei](https://www.rome2rio.com/s/Milan-Malpensa-Airport-MXP/Ortisei): referência de trem via Verona em cerca de 6h36 e €45–80; serviços e preços variam por data.
 - [Rome2Rio — Aeroporto de Veneza a Ortisei](https://www.rome2rio.com/s/Venice-Marco-Polo-Airport/Ortisei): referência de cerca de 5h21 por trem via Mestre/Verona/Ponte Gardena; horários e ônibus local a confirmar.
 - [Rome2Rio — Malpensa a Ortisei](https://www.rome2rio.com/s/Malpensa-Aeroporto-T1/Ortisei): referência de cerca de 6h36 por trem via Milão/Verona/Ponte Gardena.
 - [Deutsche Bahn — Freiburg a Frankfurt Flughafen](https://www.bahn.de/reisen/view/verbindung/freiburg/flughafen-frankfurt.shtml): conexões observadas em dezembro de 2026, com duração próxima de 2h11 e serviços diretos; horários 2027 a confirmar.
@@ -149,10 +345,28 @@ Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de plan
 - [FlightConnections — Recife a Milão](https://www.flightconnections.com/pt/voos-de-rec-para-mxp): alternativas de uma escala, sem voo direto.
 - [FlightConnections — Recife a Frankfurt](https://www.flightconnections.com/pt/voos-de-rec-para-fra): alternativas de uma escala, sem voo direto.
 
+- [Hoteis.com — tendências de preços em Ortisei](https://www.hoteis.com/de1635278/hoteis-em-ortisei-italia/): referência de diária para duas pessoas; setembro de 2026 aparece em torno de R$2.804, sujeita a datas e disponibilidade.
+- [OrtiseiInVacanza — tarifas de hospedagem em meados de setembro de 2026](https://ortiseiinvacanza.it/blog/dove-dormire-a-ortisei-centro-le-migliori-soluzioni-per-ogni-budget): levantamento de mercado local, com grande dispersão de tarifas e mediana elevada; usado como alerta de sazonalidade, não como cotação.
+- [StayVersus — preços mensais de hotéis em Florença](https://stayversus.com/en/italy/florence/prices/): setembro de 2026, mediana aproximada de €250/noite para duas pessoas; hotéis de quatro estrelas com média indicada de €310.
+- [Trivago — hotéis em La Spezia](https://www.trivago.com.br/pt-BR/odr/hot%C3%A9is-la-spezia-it%C3%A1lia?search=200-26309): referências de preço e sazonalidade; valor normal indicado próximo de R$950/noite, sem cotação para datas específicas.
+- [StayVersus — preços mensais de hotéis em Zurique](https://stayversus.com/en/switzerland/zurich/prices/): setembro de 2026, mediana aproximada de €233/noite para duas pessoas; quatro estrelas em torno de €258.
+- [Staybello — hotéis em Lucerna](https://staybello.com/hotels/switzerland/lucerne/): referência de quarto duplo intermediário em torno de €217/noite, preços consultados em novembro de 2026.
+- [StayVersus — preços mensais de hotéis em Freiburg](https://stayversus.com/en/germany/freiburg-im-breisgau/prices/): setembro de 2026, mediana aproximada de €149/noite para duas pessoas.
+- [Lufthansa — Recife–Veneza](https://www.lufthansa.com/lhg/br/pt/o-d/cy-cy/recife-veneza): tarifa de ida e volta de 14 dias exibida para setembro de 2027; indicador de mercado, não cotação multicidades.
+- [Lufthansa — Veneza–Recife](https://www.lufthansa.com/lhg/br/en/o-d/cy-cy/venice-recife): tarifa de ida e volta de 14 dias exibida para setembro de 2027; não somar à tarifa anterior.
+- [Gardena Card — preços de teleféricos em Val Gardena](https://www.gardena-card.com/en/prices.asp): tabela de 2026 consultada para estimar lifts de Ortisei; tarifas e operação de 2027 a confirmar.
+- [Parco Nazionale delle Cinque Terre — tarifas da Treno MS Card](https://parconazionale5terre.it/page.php?id=158): preços oficiais de 2026; setembro é período de operação sazonal e as tarifas de 2027 devem ser reconfirmadas.
+- [Banco Central Europeu — câmbio de referência EUR/BRL](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-brl.en.html): €1 = R$6,2003 em 10/12/2026; usado somente para conversão ilustrativa.
+
+- [Val Gardena — calendário oficial dos lifts](https://www.valgardena.it/en/summer-holidays-dolomites/lifts/): calendário de operação de 2026 consultado em 11/12/2026; mostra abertura escalonada de teleféricos entre maio e junho e operação de Seceda, Resciesa e Col Raiser em setembro. Não é calendário de 2027.
+
 **A reconfirmar antes de reservar:** horários e dias de circulação do EuroCity em setembro/2027; obras e interrupções ferroviárias; conexão Bolzano–Ortisei; operação de teleféricos e ônibus de montanha; abertura de trilhas; passes e tarifas de Cinque Terre; voos REC–VCE/MXP e FRA/ZRH/BSL–REC; regras de visto e trânsito de todos os pontos de conexão; ônibus Freiburg–BSL e trens Freiburg–FRA/ZRH nas datas reais.
 
 ## Histórico de alterações
 
-- **11/12/2026 — revisão de entrada e saída:** Florença passa a ser avaliada como parada intermediária Ortisei → Florença → La Spezia, e não como ponto de entrada presumido. Incluída comparação preliminar de REC–VCE/MXP e dos aeroportos BSL/FRA/ZRH para o retorno; Freiburg permanece como última base turística, mas não como aeroporto de embarque. A escolha depende de cotações e horários para datas específicas.
+- **11/12/2026 — comparativo sazonal e refinamento do orçamento:** comparadas a primeira quinzena de setembro/2027 (principal) e a segunda metade de junho/2027 (alternativa). Setembro permanece preferencial; junho é viável com atenção à abertura escalonada dos lifts e às condições de trilha. Diferença financeira entre janelas não quantificável sem tarifas comparáveis; mantido o envelope de R$72.000–100.300 apenas como referência global de planejamento.
+- **11/12/2026 — estimativa preliminar de orçamento para duas pessoas:** incluída faixa de R$72.000–100.300 para o casal, com meta inicial de planejamento de R$80.000–90.000. A estimativa cobre voos multicidades, 18 noites-base e até duas noites técnicas, alimentação, transporte, atrações, seguro e contingência. Valores de 2026 são referências, não cotações garantidas para setembro de 2027; hospedagem confortável/intermediária é uma hipótese ainda não aprovada.
+
+ - **11/12/2026 — comparação dos aeroportos de saída e duração:** comparados BSL, FRA e ZRH a partir de Freiburg e as opções aéreas de uma escala desde Recife. FRA passa a ser primeira opção de pesquisa pela variedade de conexões; BSL mantém vantagem de acesso terrestre por ônibus direto; ZRH fica como terceira alternativa. Não foi adicionada noite técnica fixa: depende dos horários reais. Com duas noites em Florença, o roteiro-base fica em 18 noites e 22–26 dias porta a porta; com até duas noites técnicas, a estimativa sobe para 24–28 dias, sujeita à contagem final por datas.\n\n - **11/12/2026 — validação da sequência interna:** confirmada a coerência logística de Ortisei → Florença → La Spezia com ônibus 350 e trem via Bolzano/Bologna, seguido de trem direto Florença–La Spezia; ligação direta La Spezia–Zurique prevista diariamente no horário 2027. Duas noites em Florença passam a compor a proposta-base para permitir um dia inteiro de visita; ainda não há reservas.\n\n- **11/12/2026 — seleção de trilhas em Ortisei e revisão da entrada:** registrado o perfil de trilha moderado, com descidas naturais aceitas desde que não íngremes/expostas/técnicas; priorizados Seceda, Alpe di Siusi, Resciesa e Vallunga, com Col Raiser–Seceda como alternativa longa. Excluídas do roteiro-base trilhas com ganho ou descida excessivos e trechos técnicos. Comparadas as entradas REC–VCE e REC–MXP; VCE passa a ser a hipótese logística preferencial, sem decisão final até cotação com datas e verificação de conexão protegida. Mantidas cinco noites em Ortisei e o limite de 30 dias. Nenhuma reserva realizada.\n\n- **11/12/2026 — revisão de entrada e saída:** Florença passa a ser avaliada como parada intermediária Ortisei → Florença → La Spezia, e não como ponto de entrada presumido. Incluída comparação preliminar de REC–VCE/MXP e dos aeroportos BSL/FRA/ZRH para o retorno; Freiburg permanece como última base turística, mas não como aeroporto de embarque. A escolha depende de cotações e horários para datas específicas.
 
 - **11/12/2026 — revisão da ordem e da logística:** Florença foi reposicionada para depois de Ortisei e antes de La Spezia, quebrando o trecho longo das Dolomitas a Cinque Terre. A entrada internacional passou a comparar Veneza (VCE) e Milão (MXP); a saída compara Frankfurt (FRA), Zurique (ZRH) e Basileia (BSL), pois Freiburg não é aeroporto de retorno. Mantidas 17 noites-base, com eventual noite técnica de chegada/saída a decidir conforme os voos. Nenhuma reserva foi feita.
