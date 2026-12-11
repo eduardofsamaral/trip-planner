@@ -1,7 +1,7 @@
 # Viagem 08 — Canadá: Quebec City e Montreal
 
 > Documento individual do Atlas Pessoal de Viagens.  
-> **Status:** Pesquisando / roteiro em estruturação. Noites, estação e rota aérea são propostas, não reservas nem decisões finais.  
+> **Status:** Pesquisando / roteiro em estruturação. Outono de 2027 definido como estação de referência; datas, cidades adicionais, noites e rota aérea continuam em avaliação. Nada foi reservado.  
 > **Origem e retorno:** Recife (REC). **Limite absoluto:** 30 dias corridos, incluindo voos, conexões e deslocamentos internos.  
 > **Pesquisa refinada:** 11/12/2026.
 
@@ -131,9 +131,9 @@ Classificação operacional: **A** = autônoma por transporte público; **B** = 
 
 ## 7. Época recomendada e comparativo sazonal
 
-### Período principal de estudo: outono de 2027
+### Período principal escolhido: outono de 2027
 
-**Janela indicativa:** final de setembro ao início de outubro de 2027, a ajustar conforme calendário de voos e previsão de cores.
+**Decisão do usuário:** seguir com o outono. A janela exata ainda será ajustada conforme calendário de voos e progressão regional das cores. Para o roteiro ampliado, estudar uma viagem do fim de setembro até a segunda metade de outubro, começando por Quebec e terminando em Toronto.
 
 - Folhagem de outono em parques, áreas verdes e arredores de Quebec City.
 - Temperaturas geralmente mais confortáveis para caminhar do que no inverno.
@@ -156,7 +156,7 @@ As cores variam por ano, altitude e clima; a janela não garante pico de folhage
 - Médias climáticas publicadas para Quebec City indicam mínimas médias próximas de -16 a -18 °C em janeiro e fevereiro; episódios mais frios são possíveis.
 - Algumas excursões rurais e operações podem ter horários reduzidos ou sazonalidade específica.
 
-**Recomendação provisória:** manter outono/2027 como cenário principal de estudo. Verão é a alternativa mais flexível para passeios externos. Inverno só deve assumir prioridade se neve/Carnaval for objetivo central.
+**Decisão atual:** outono/2027 é a estação escolhida. Verão e inverno deixam de ser alternativas principais, mas nenhuma data foi fixada. A ampliação para Ontário favorece um percurso progressivo: Quebec no início do outono, Ottawa em seguida e Toronto mais tarde, pois as janelas de cores não coincidem perfeitamente.
 
 ## 8. Voos internacionais — Recife (REC)
 
@@ -309,19 +309,142 @@ Documentos de apoio recomendados: passaporte, autorização/visto correspondente
 
 ## 16. Pendências e decisões futuras
 
-- [ ] Escolher estação principal: outono/2027 recomendado provisoriamente; verão/2027 como alternativa.
+- [x] Estação principal escolhida: outono/2027. Datas exatas ainda pendentes.
 - [ ] Confirmar se a premissa de 2 viajantes se aplica a esta viagem.
 - [ ] Definir categoria de hospedagem e teto de orçamento; elaborar orçamento detalhado em CAD e BRL.
 - [ ] Confirmar elegibilidade individual para eTA ou necessidade de visto canadense.
 - [ ] Cotar REC–YUL–REC com no máximo uma conexão, verificando vistos de trânsito.
 - [ ] Comparar retorno YUL com open jaw por YQB, sem conexão em país que exija visto não disponível.
-- [ ] Validar o calendário porta a porta em 12–14 dias.
+- [ ] Validar o calendário porta a porta em aproximadamente 17–19 dias se Toronto e Ottawa forem incluídas; manter o teto de 30 dias.
 - [ ] Selecionar hotel em Montreal e Quebec City com localização e acessibilidade adequadas.
 - [ ] Escolher tour/shuttle ou aluguel de carro por um dia para Île d’Orléans.
 - [ ] Confirmar se Wendake entra no dia livre ou permanece opcional.
+- [ ] Decidir se Toronto e Ottawa entram no roteiro-base ou ficam como extensão opcional.
+- [ ] Se aprovadas, confirmar a rota contínua REC–YUL / YYZ–REC e distribuir as datas entre Quebec, Ottawa e Toronto para acompanhar a folhagem.
 
 ---
 
 ## Histórico de alterações
 
 **11/12/2026 — refinamento inicial:** o esboço de 7–12 dias foi desenvolvido em uma proposta de 9 noites no Canadá, com 4 noites em Montreal, 4 em Quebec City e 1 noite final em Montreal para proteger o voo de retorno por YUL. Mantida a decisão anterior de incluir as duas cidades na mesma viagem. Acrescentados bate-voltas viáveis, atrações, classificação de acesso A–E, roteiro diário, comparação sazonal, transporte ferroviário e urbano, análise preliminar de voos, documentação canadense para brasileiros, segurança, contatos de emergência, mapas, fontes e pendências. Outono/2027 foi indicado como hipótese de trabalho, não como decisão confirmada. Nenhuma passagem, hospedagem ou excursão foi reservada.
+
+
+## 17. Estudo de ampliação para Ontário — Toronto, Ottawa e Niagara Falls
+
+**Objetivo:** avaliar cidades adicionais sem assumir sua inclusão definitiva. A estação outono/2027 está escolhida; o agrupamento e as noites adicionais ainda dependem de aprovação.
+
+### 17A. Toronto — candidata forte a cidade-base
+
+Toronto acrescenta uma metrópole culturalmente distinta de Montreal e Quebec City, com museus, arquitetura, bairros multiculturais, waterfront e atrações urbanas. É uma inclusão coerente se houver interesse em uma viagem maior pelo leste do Canadá.
+
+**Atrações para selecionar**
+- CN Tower e waterfront / Harbourfront.
+- Royal Ontario Museum (ROM).
+- Art Gallery of Ontario (AGO).
+- Distillery Historic District.
+- Casa Loma.
+- St. Lawrence Market e bairros como Kensington Market e Chinatown.
+- Toronto Islands, dependendo da operação de ferry e do clima.
+
+**Tempo sugerido:** 4 noites, permitindo chegada, dois dias de cidade e um dia de excursão a Niagara Falls. Menos de 3 noites deixaria a cidade comprimida se Niagara também for prioridade.
+
+### 17B. Niagara Falls — bate-volta a partir de Toronto
+
+**Classificação:** bate-volta recomendado, condicionado à grade de transporte do dia.
+
+- A GO Transit informa serviço para Niagara Falls durante todo o ano, sete dias por semana, com opções de trem direto ou combinação trem + ônibus conforme horário.
+- A conexão WEGO atende atrações e áreas turísticas de Niagara Falls; o bilhete combinado GO+WEGO simplifica a circulação local.
+- A VIA Rail também publica viagem Toronto–Niagara Falls com duração média de cerca de 2 horas, mas com frequência menor (7 partidas semanais na página consultada). Para um bate-volta, GO Transit tende a oferecer mais flexibilidade; conferir a grade real de ida e retorno.
+- Niagara-on-the-Lake pode ser acrescentada apenas se o shuttle sazonal estiver operando ou houver transporte local contratado. Não somar automaticamente as duas localidades ao mesmo dia.
+
+**Recomendação:** reservar um dia inteiro a Niagara Falls a partir de Toronto. Não é necessário trocar de hotel. Evitar depender de uma única partida de trem sem alternativa de retorno.
+
+### 17C. Ottawa — inclusão recomendada se Toronto entrar
+
+Ottawa é a capital federal e acrescenta museus nacionais, Parliament Hill, ByWard Market e acesso à paisagem natural de Gatineau Park. Sua inclusão é especialmente coerente no outono por causa do evento sazonal Fall Rhapsody, que costuma ocorrer do fim de setembro a meados de outubro.
+
+**Atrações para selecionar**
+- Parliament Hill e área central histórica.
+- Canadian Museum of History (em Gatineau, do outro lado do rio).
+- National Gallery of Canada.
+- Canadian Museum of Nature ou Canadian War Museum, conforme interesse.
+- ByWard Market e Major’s Hill Park.
+- Gatineau Park, com trilhas e mirantes de folhagem; acesso, shuttle e capacidade precisam ser conferidos para a data escolhida.
+
+**Tempo sugerido:** 2 noites, com um dia completo para a cidade e/ou Gatineau Park. Se Gatineau Park for prioridade alta, considerar 3 noites ou um dia adicional, conforme o ritmo e a operação do shuttle.
+
+### 17D. Outras cidades e regiões consideradas
+
+| Destino | Papel possível | Logística e avaliação | Recomendação |
+|---|---|---|---|
+| Kingston | Parada intermediária entre Ottawa e Toronto ou excursão própria | Cidade histórica às margens do Lago Ontário; pode quebrar o deslocamento, mas exige bagagem e nova hospedagem. | Opcional; não incluir no roteiro-base nesta fase. |
+| Niagara-on-the-Lake | Extensão do dia de Niagara Falls | Shuttle local sazonal, em geral até outubro; fora da temporada exige transporte alternativo. | Só incluir se a operação coincidir com as datas e houver tempo útil. |
+| Mont-Tremblant | Natureza e vilarejo de montanha | Desvio para noroeste de Montreal; acrescenta deslocamento e hospedagem ou excursão específica. | Não recomendado junto com Quebec, Ottawa e Toronto nesta viagem. |
+| Charlevoix / Baie-Saint-Paul | Paisagens, vilarejos e folhagem | Região a nordeste de Quebec City; melhor com carro ou excursão e pode exigir pernoite. | Manter como alternativa a Île d’Orléans, não somar automaticamente. |
+| Parc national de la Jacques-Cartier | Natureza e trilhas perto de Quebec City | Requer planejamento de acesso e transporte; não é passeio urbano. | Alternativa de natureza a avaliar conforme clima e mobilidade. |
+
+### 17E. Comparação ferroviária e sequência geográfica
+
+Dados publicados pela VIA Rail consultados em 11/12/2026. São médias de rota, não promessa de duração para uma data específica; horários, frequências e tarifas podem mudar.
+
+| Trecho | Duração média publicada | Frequência semanal publicada | Avaliação |
+|---|---:|---:|---|
+| Montreal → Quebec City | 3h26 | 34 | Trecho simples e frequente |
+| Quebec City → Ottawa | 5h53 | 28 | Viagem longa, mas direta; tratar como dia de deslocamento |
+| Ottawa → Toronto | 4h42 | 51 | Conexão ferroviária razoável para seguir ao oeste |
+| Montreal → Toronto (alternativa) | 5h22 | 47 | Útil se Ottawa for excluída |
+| Toronto → Niagara Falls (VIA) | 2h | 7 | Frequência menor; GO Transit oferece alternativa regional mais flexível |
+
+**Sequência contínua recomendada para estudo:** Recife (REC) → Montreal (YUL) → Quebec City → Ottawa → Toronto → Toronto Pearson (YYZ) → Recife (REC).
+
+Essa sequência evita voltar a Montreal e permite estudar passagem aérea multi-city/open jaw: chegada por YUL e retorno por YYZ. A disponibilidade de bilhetes protegidos, o preço final e as conexões desde Recife ainda precisam ser cotados. Não assumir que a passagem multi-city será mais barata.
+
+**Alternativa mais curta:** Recife → Montreal → Quebec City → Montreal → Recife, mantendo o roteiro atual de duas cidades.
+
+**Alternativa intermediária:** Recife → Montreal → Ottawa → Toronto → Recife, excluindo Quebec City apenas se o usuário preferir priorizar Ontário; isso alteraria o foco original e não é a recomendação inicial.
+
+### 17F. Distribuição preliminar de noites e duração total
+
+Se Toronto e Ottawa forem aprovadas, a distribuição inicial mais equilibrada para testar é:
+
+| Cidade-base | Noites | Observação |
+|---|---:|---|
+| Montreal | 4 | Chegada internacional e exploração urbana |
+| Quebec City | 4 | Centro histórico, Montmorency e uma excursão regional |
+| Ottawa | 2 | Centro, museu e/ou Gatineau Park |
+| Toronto | 4 | Cidade e um dia inteiro em Niagara Falls |
+| **Total** | **14 noites** | Sem contar noites em trânsito internacional |
+
+Estimativa porta a porta: aproximadamente **17–19 dias**, dependendo dos voos e conexões. Continua confortavelmente abaixo do limite de 30 dias, mas representa uma viagem maior do que o esboço original de 9 noites.
+
+A noite final em Montreal deixa de ser necessária se o retorno for por YYZ. Recomenda-se manter a última noite em Toronto com margem adequada antes do voo internacional, em vez de chegar de trem de Ottawa e embarcar no mesmo dia.
+
+### 17G. Como o outono altera a ordem e as datas
+
+A progressão das cores favorece a rota de leste para oeste:
+1. **Quebec City:** estudar o começo de outubro; fontes locais indicam que a folhagem costuma atingir a cidade no fim de setembro/início de outubro, com variação anual.
+2. **Ottawa / Gatineau Park:** Fall Rhapsody ocorre tipicamente do fim de setembro a meados de outubro; parques podem ficar lotados e o acesso/shuttle muda conforme o calendário.
+3. **Toronto:** a Destination Toronto indica que o pico urbano costuma ocorrer em meados ou no fim de outubro, sujeito ao clima.
+
+**Janela de estudo para o percurso ampliado:** fim de setembro até a segunda metade de outubro de 2027. Isso não fixa datas; apenas evita programar Toronto cedo demais se a folhagem urbana for parte importante da viagem.
+
+A viagem não precisa ser organizada exclusivamente para perseguir o pico das folhas: clima, conforto, voos e disponibilidade de atrações também devem pesar. Reconfirmar mapas oficiais de folhagem em setembro de 2027.
+
+### 17H. Recomendação desta análise
+
+**Recomendação principal para a próxima versão do roteiro:** manter Montreal e Quebec City, acrescentar Ottawa e Toronto como extensão de 14 noites, e incluir Niagara Falls como bate-volta de Toronto. A combinação é logisticamente viável, geograficamente contínua e cabe no limite de 30 dias. O maior custo logístico é o deslocamento Quebec City–Ottawa (média ferroviária próxima de 6 horas), que exige um dia reservado para transporte.
+
+**Ainda não aprovado:** inclusão definitiva de Toronto, Ottawa, Niagara Falls e aumento para 14 noites. Esta seção é um estudo comparativo para decisão; não altera reservas nem confirma a ampliação.
+
+### Fontes adicionais consultadas em 11/12/2026
+- [VIA Rail — Montreal–Toronto](https://www.viarail.ca/en/explore-our-destinations/trains/ontario-and-quebec/montreal-toronto)
+- [VIA Rail — Quebec City–Ottawa](https://www.viarail.ca/en/explore-our-destinations/trains/ontario-and-quebec/quebec-ottawa)
+- [VIA Rail — Ottawa–Toronto](https://www.viarail.ca/en/explore-our-destinations/trains/ontario-and-quebec/ottawa-toronto)
+- [VIA Rail — Toronto–Niagara Falls](https://www.viarail.ca/en/explore-our-destinations/trains/ontario-and-quebec/toronto-niagara-falls)
+- [GO Transit — Toronto–Niagara Falls](https://www.gotransit.com/en/partners-and-promotions/toronto-to-niagara-falls-weekday-trips)
+- [GO Transit — serviço de fim de semana para Niagara Falls](https://www.gotransit.com/en/partners-and-promotions/go-train-to-niagara-on-weekends)
+- [National Capital Commission — Fall Rhapsody](https://ncc-ccn.gc.ca/events/fall-rhapsody)
+- [Ottawa Tourism — cores de outono](https://ottawatourism.ca/en/ottawa-insider/top-places-to-photograph-in-ottawa-this-fall)
+- [Destination Toronto — outono em Toronto](https://www.destinationtoronto.com/plan-your-trip/seasons/fall/)
+- [Bonjour Québec — cores de outono](https://www.bonjourquebec.com/en/explore/seasons/fall)
+
