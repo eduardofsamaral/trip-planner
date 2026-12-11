@@ -22,15 +22,41 @@ LABELS = {
 def esc(value):
     return html.escape(str(value), quote=True)
 
+def wrap_text(value, limit):
+    """Quebra texto em palavras para caber na coluna SVG."""
+    words = str(value).split()
+    lines, current = [], ""
+    for word in words:
+        candidate = f"{current} {word}".strip()
+        if current and len(candidate) > limit:
+            lines.append(current)
+            current = word
+        else:
+            current = candidate
+    if current:
+        lines.append(current)
+    return lines or [""]
+
+def svg_text_lines(lines, x, center_y, font_size, weight, fill):
+    line_height = font_size + 4
+    first_y = center_y - ((len(lines) - 1) * line_height) / 2
+    tspans = "".join(
+        f'<tspan x="{x}" y="{first_y + i * line_height:.1f}">{esc(line)}</tspan>'
+        for i, line in enumerate(lines)
+    )
+    return (
+        f'<text x="{x}" y="{first_y:.1f}" font-family="Arial,sans-serif" '
+        f'font-size="{font_size}" font-weight="{weight}" fill="{fill}">{tspans}</text>'
+    )
+
 def main():
     data = json.loads(DATA.read_text(encoding="utf-8"))
     trips = data["trips"]
     groups = data["groups"]
-    width, row_h, top = 1200, 58, 310
-    height = top + len(trips) * row_h + 105
+    width, top = 1200, 310
     summary = ", ".join(f"{group['count']} {LABELS[group['key']].lower()}" for group in groups)
     parts = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">',
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="1000" viewBox="0 0 {width} 1000" role="img" aria-labelledby="title desc">',
         '<title id="title">Painel de maturidade do planejamento de viagens</title>',
         f'<desc id="desc">{len(trips)} viagens: {summary}.</desc>',
         '<rect width="100%" height="100%" fill="#F8FAFC"/>',
@@ -51,18 +77,25 @@ def main():
         '<text x="58" y="294" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#0F172A">Situação por viagem</text>',
         '<text x="1140" y="294" text-anchor="end" font-family="Arial,sans-serif" font-size="13" fill="#64748B">Classificação editorial</text>',
     ]
-    for i, trip in enumerate(trips):
-        y = top + i * row_h
+    y = top
+    for trip in trips:
+        name_lines = wrap_text(trip["name"], 29)
+        note_lines = wrap_text(trip["note"], 72)
+        line_count = max(len(name_lines), len(note_lines))
+        row_h = max(48, line_count * 18 + 18)
         color = COLORS[trip["level"]]
         parts += [
-            f'<rect x="56" y="{y}" width="1088" height="48" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>',
-            f'<text x="74" y="{y+30}" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">{esc(trip["id"])}</text>',
-            f'<text x="116" y="{y+30}" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#0F172A">{esc(trip["name"])}</text>',
-            f'<text x="440" y="{y+29}" font-family="Arial,sans-serif" font-size="13" fill="#64748B">{esc(trip["note"])}</text>',
-            f'<rect x="1000" y="{y+9}" width="126" height="30" rx="15" fill="{color}" fill-opacity="0.12"/>',
-            f'<text x="1063" y="{y+29}" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="{color}">{LABELS[trip["level"]]}</text>',
+            f'<rect x="56" y="{y}" width="1088" height="{row_h}" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/>',
+            f'<text x="74" y="{y + row_h/2 + 5:.1f}" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#64748B">{esc(trip["id"])}</text>',
+            svg_text_lines(name_lines, 116, y + row_h/2, 16, 700, "#0F172A"),
+            svg_text_lines(note_lines, 440, y + row_h/2, 12, 400, "#64748B"),
+            f'<rect x="1000" y="{y + (row_h-30)/2:.1f}" width="126" height="30" rx="15" fill="{color}" fill-opacity="0.12"/>',
+            f'<text x="1063" y="{y + row_h/2 + 5:.1f}" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="{color}">{LABELS[trip["level"]]}</text>',
         ]
-    footer_y = top + len(trips) * row_h + 52
+        y += row_h + 8
+    footer_y = y + 38
+    height = footer_y + 52
+    parts[0] = f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">'
     parts += [
         f'<text x="58" y="{footer_y}" font-family="Arial,sans-serif" font-size="13" fill="#475569">Refinamento não significa viagem confirmada, passagem comprada ou hospedagem reservada.</text>',
         f'<text x="58" y="{footer_y+23}" font-family="Arial,sans-serif" font-size="12" fill="#64748B">Fonte: data/trips_status.json · notas resumem pendências e escopo de cada roteiro.</text>',
