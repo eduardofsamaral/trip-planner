@@ -11,6 +11,27 @@ trip_name: "China"
 
 [← Voltar ao documento mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
+## Galeria de abertura — China: história, natureza e paisagens
+
+A seleção percorre a capital imperial, o patrimônio de Xi’an, a paisagem urbana de Chengdu e os lagos de Jiuzhaigou — quatro ambientes que representam a diversidade da rota-base.
+
+![Panorama da Cidade Proibida visto do parque Jingshan, em Beijing](https://commons.wikimedia.org/wiki/Special:FilePath/Forbidden_City_Panorama_1.jpg?width=1200)
+
+*Vista panorâmica da Cidade Proibida — fotografia de Tojan76, [origem](https://commons.wikimedia.org/wiki/File:Forbidden_City_Panorama_1.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
+
+![Muralhas históricas de Xi’an](https://commons.wikimedia.org/wiki/Special:FilePath/City_wall_of_Xi'an.jpg?width=1200)
+
+*As muralhas de Xi’an representam a etapa histórica da antiga capital — fotografia de H2v5o68z, [origem](https://commons.wikimedia.org/wiki/File:City_wall_of_Xi%27an.jpg), licença CC0 1.0. Consulta: 12/12/2026.*
+
+![Panorama urbano de Chengdu junto ao rio Jin](https://commons.wikimedia.org/wiki/Special:FilePath/锦江夜景.jpg?width=1200)
+
+*Chengdu combina paisagem urbana e cultura de Sichuan — fotografia de Prcmise, [origem](https://commons.wikimedia.org/wiki/File:锦江夜景.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
+
+![Lagos e paisagem montanhosa do vale de Jiuzhaigou](https://commons.wikimedia.org/wiki/Special:FilePath/Jiuzhaigou_Valley_landscape.jpg?width=1200)
+
+*Jiuzhaigou representa a etapa de natureza em altitude — fotografia de Emile Kroeger, [origem](https://commons.wikimedia.org/wiki/File:Jiuzhaigou_Valley_landscape.jpg), licença CC BY-SA (versão conforme a página de origem). Consulta: 12/12/2026.*
+
+
 
 ## Visão rápida da viagem
 
