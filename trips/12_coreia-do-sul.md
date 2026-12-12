@@ -9,6 +9,27 @@ trip_name: "Coreia do Sul"
 
 [← Voltar ao documento mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
+## Galeria de abertura — Coreia do Sul: primavera, litoral e patrimônio
+
+A seleção combina a paisagem costeira de Jeju, a escala urbana de Seul e Busan e o patrimônio de Gyeongju, acompanhando a progressão sul–norte do roteiro.
+
+![Costa rochosa e mar na ilha de Jeju](https://commons.wikimedia.org/wiki/Special:FilePath/Jeju_Island_seacoast.jpg?width=1200)
+
+*Jeju representa a etapa insular e costeira da viagem — fotografia de Lyanelyane, [origem](https://commons.wikimedia.org/wiki/File:Jeju_Island_seacoast.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+![Panorama do centro de Seul](https://commons.wikimedia.org/wiki/Special:FilePath/Downtown_Seoul_skyline.jpg?width=1200)
+
+*Seul reúne a escala metropolitana e os bairros históricos do roteiro — fotografia de Minseong Kim, [origem](https://commons.wikimedia.org/wiki/File:Downtown_Seoul_skyline.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+![Ponte tradicional Woljeonggyo, em Gyeongju](https://commons.wikimedia.org/wiki/Special:FilePath/Woljeonggyo_Bridge,_Gyeongju_-_Woljeonggyo2656.jpg?width=1200)
+
+*Woljeonggyo representa o patrimônio histórico de Gyeongju — fotografia de lumoplank, [origem](https://commons.wikimedia.org/wiki/File:Woljeonggyo_Bridge,_Gyeongju_-_Woljeonggyo2656.jpg), licença CC0 1.0. Consulta: 12/12/2026.*
+
+![Vista urbana de Busan, cidade costeira do sul](https://commons.wikimedia.org/wiki/Special:FilePath/Busan._Korea.JPG?width=1200)
+
+*Busan representa a etapa costeira continental e sua paisagem urbana — fotografia de Owlsmcgee, [origem](https://commons.wikimedia.org/wiki/File:Busan._Korea.JPG), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+
 ## Visão rápida da viagem
 
 - **Viagem:** Coreia do Sul.
