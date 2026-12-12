@@ -32,7 +32,7 @@ Museus e passeios.
 ## Transporte
 Trem e ônibus.
 ## Voos internacionais
-REC Recife ida e volta.
+GRU São Paulo ida e volta.
 ## Comparativo sazonal
 Época principal e alternativa.
 ## Orçamento
@@ -46,7 +46,10 @@ Mapa do percurso.
 ## Fontes consultadas
 Referências oficiais.
 """
-        self.assertEqual(sum(dashboard.evaluate_criteria(markdown).values()), 10)
+        checks = dashboard.evaluate_criteria(markdown)
+        self.assertEqual(sum(checks.values()), 10)
+        self.assertTrue(checks["voos_rec"])
+        self.assertTrue(dashboard.flight_section_has_iata_code(markdown))
 
     def test_season_and_safety_need_both_parts(self):
         markdown = """
@@ -103,6 +106,8 @@ class RealRepositoryIntegrationTests(unittest.TestCase):
                 self.assertEqual(set(trip["checks"]), expected_keys)
                 self.assertTrue(all(type(value) is bool for value in trip["checks"].values()))
                 self.assertEqual(trip["score"], sum(trip["checks"].values()))
+                self.assertIs(type(trip["seasonal_eligible"]), bool)
+                self.assertEqual(trip["seasonal_eligible"], sum(value for key, value in trip["checks"].items() if key != "sazonalidade") >= 7)
                 self.assertEqual(trip["level"], dashboard.classify_score(trip["score"]))
                 print(
                     f'\n{trip["id"]} | {trip["name"]} | {trip["score"]}/10 | '
