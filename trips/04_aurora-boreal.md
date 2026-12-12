@@ -82,27 +82,27 @@ As frequências acima são referências do calendário publicado pela Icelandair
 
 ## 3. Decisão de agrupamento
 
-A viagem passa a ser planejada como um único circuito: **Recife → Oslo → Tromsø → Islândia → Lapônia finlandesa → Helsinki → Recife**. Oslo será a porta de entrada europeia e Helsinki o ponto final antes do retorno ao Brasil. A ordem interna ainda depende da confirmação do calendário sazonal TOS–KEF e dos voos para a Lapônia.
+A viagem passa a ser planejada como um único circuito: **Recife → Oslo → Tromsø → Reykjavík (Islândia) → Helsinki (conexão) → Rovaniemi (Lapônia finlandesa) → Helsinki → Recife**. Oslo será a porta de entrada europeia e Helsinki o ponto final antes do retorno ao Brasil. A ordem interna ainda depende da confirmação do calendário sazonal TOS–KEF e dos voos para a Lapônia.
 
 A alternativa de inverter Islândia e Lapônia permanece apenas como contingência caso os dias de operação do voo direto Tromsø–Keflavík não coincidam com as datas desejadas. Não são viagens independentes neste estágio.
 
 ## 4. Sequência integrada em avaliação
 
-**Rota-base proposta:** Recife (REC) → Oslo (OSL) → Tromsø (TOS) → Keflavík (KEF) / Islândia → Helsinki (HEL) → Lapônia finlandesa → Helsinki (HEL) → Recife (REC).
+**Rota-base proposta:** Recife (REC) → Oslo (OSL) → Tromsø (TOS) → Reykjavík (Islândia, via Keflavík/KEF) → Helsinki (HEL, conexão) → Rovaniemi (Lapônia finlandesa) → Helsinki (HEL) → Recife (REC).
 
 | Etapa | Base / deslocamento | Papel no roteiro | Avaliação logística |
 |---|---|---|---|
 | 1 | **Oslo** | Entrada europeia, adaptação ao fuso e visita urbana curta | REC–OSL exige conexão. OSL–TOS tem vários voos diretos por dia, com cerca de 1h50–2h. Considerar 1–2 noites em Oslo, ou apenas pernoite técnico se os voos favorecerem. |
 | 2 | **Tromsø** | Base norueguesa para aurora e experiências árticas | Reservar cerca de 4 noites como hipótese inicial. Não há trem para Tromsø; chegada/saída principal por avião. |
-| 3 | **Islândia** | Segunda grande região de aurora e paisagens | A Icelandair publicou TOS–KEF direto 2 vezes por semana no calendário 2026/27, sazonal de 23/10/2026 a 05/04/2027. A rota é o principal facilitador da sequência, mas as datas precisam coincidir com os dias de operação. Estudar 4–5 noites, inicialmente com Reykjavík como base logística e excursões flexíveis; avaliar uma segunda base somente se o tempo total permitir. |
+| 3 | **Reykjavík (Islândia)** | Segunda grande região de aurora e paisagens | A Icelandair publicou TOS–KEF direto 2 vezes por semana no calendário 2026/27, sazonal de 23/10/2026 a 05/04/2027. A rota é o principal facilitador da sequência, mas as datas precisam coincidir com os dias de operação. Estudar 4–5 noites, inicialmente com Reykjavík como base logística e excursões flexíveis; avaliar uma segunda base somente se o tempo total permitir. |
 | 4 | **Helsinki (conexão)** | Entrada/saída da Lapônia após a Islândia | KEF–HEL tem voo direto publicado durante todo o ano (9 frequências semanais na programação 2026/27). Não precisa virar uma estadia longa nesta passagem; evitar conexão apertada se os bilhetes forem separados. |
-| 5 | **Lapônia finlandesa** | Base de natureza, neve e aurora | Rovaniemi é a opção inicial mais simples para conexão aérea e ferroviária. A Visit Rovaniemi lista HEL–RVN diário e TOS–RVN sazonal no inverno; a alternativa de ônibus Tromsø–Rovaniemi leva cerca de 10,5h e inclui troca em Kilpisjärvi. Estudar 4–5 noites em Rovaniemi ou comparar Saariselkä/Inari se a prioridade for uma base mais ao norte. |
+| 5 | **Rovaniemi (Lapônia finlandesa)** | Base logística inicial de natureza, neve e aurora; Saariselkä/Inari seguem em comparação | Rovaniemi é a opção inicial mais simples para conexão aérea e ferroviária. A Visit Rovaniemi lista HEL–RVN diário e TOS–RVN sazonal no inverno; a alternativa de ônibus Tromsø–Rovaniemi leva cerca de 10,5h e inclui troca em Kilpisjärvi. Estudar 4–5 noites em Rovaniemi ou comparar Saariselkä/Inari se a prioridade for uma base mais ao norte. |
 | 6 | **Helsinki** | Encerramento da viagem e voo de retorno | Voltar de Rovaniemi a Helsinki por voo direto ou trem noturno. O trem noturno permite cabine privativa e evita deslocamento diurno longo; confirmar horários e custo na data. Reservar 1–2 noites conforme horário do voo internacional. |
 
 ### Comparação das duas maneiras de encaixar a Lapônia
 
-- **Ordem principal — Islândia antes da Lapônia:** Tromsø → voo direto TOS–KEF → Islândia → voo KEF–HEL → Rovaniemi/Lapônia → Helsinki. É a sequência mais coerente com a ideia de visitar a Islândia a partir de Tromsø e depois avançar para a Finlândia. Depende de alinhar a partida TOS–KEF (apenas duas vezes por semana na programação 2026/27).
-- **Alternativa — Lapônia antes da Islândia:** Tromsø → Rovaniemi por voo sazonal direto (quando operado) ou ônibus de aproximadamente 10,5h → Helsinki → KEF → Islândia → retorno internacional via hub europeu. Pode funcionar melhor se o voo TOS–KEF não casar com as datas, mas deixa a Islândia para o fim e muda a cidade de saída internacional.
+- **Ordem principal — Islândia antes da Lapônia:** Tromsø → voo direto TOS–KEF → Reykjavík (Islândia) → voo KEF–HEL → Rovaniemi (Lapônia finlandesa) → Helsinki. É a sequência mais coerente com a ideia de visitar a Islândia a partir de Tromsø e depois avançar para a Finlândia. Depende de alinhar a partida TOS–KEF (apenas duas vezes por semana na programação 2026/27).
+- **Alternativa — Lapônia antes da Islândia:** Tromsø → Rovaniemi (Lapônia finlandesa) por voo sazonal direto (quando operado) ou ônibus de aproximadamente 10,5h → Helsinki → Keflavík (KEF) → Reykjavík (Islândia) → retorno internacional via hub europeu. Pode funcionar melhor se o voo TOS–KEF não casar com as datas, mas deixa a Islândia para o fim e muda a cidade de saída internacional.
 - **Ônibus Tromsø–Rovaniemi:** alternativa terrestre real, não um bate-volta. A viagem publicada dura cerca de 10,5h, com troca de veículo em Kilpisjärvi e transferência de bagagens pelos passageiros; não é a primeira escolha se houver voo direto adequado.
 - **Lofoten:** permanece opcional e não está incluída na rota-base. Acrescentá-la exigiria noites e deslocamentos extras desde Tromsø; avaliar somente depois de fechar as três regiões principais.
 
