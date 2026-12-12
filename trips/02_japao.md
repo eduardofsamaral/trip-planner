@@ -390,6 +390,21 @@ A classificação é preliminar e baseada no roteiro e nas fontes já citadas; n
 
 ### 10. Atrações e gastronomia por cidade ou região
 
+#### Índice de cidades e regiões
+
+- [Tóquio](#tóquio)
+- [Kawaguchiko / Cinco Lagos](#kawaguchiko-cinco-lagos)
+- [Hakone](#hakone)
+- [Nagoya](#nagoya)
+- [Takayama](#takayama)
+- [Kanazawa](#kanazawa)
+- [Quioto](#quioto)
+- [Nara — bate-volta desde Quioto](#nara-—-bate-volta-desde-quioto)
+- [Uji — bate-volta de meio dia desde Kyoto](#uji-—-bate-volta-de-meio-dia-desde-kyoto)
+- [Hiroshima e Miyajima](#hiroshima-e-miyajima)
+- [Osaka](#osaka)
+
+
 #### Atrações e passeios por cidade ou região
 
 ### Tóquio
