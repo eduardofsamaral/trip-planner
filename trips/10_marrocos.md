@@ -11,6 +11,27 @@ trip_name: "Marrocos"
 
 [← Voltar ao documento mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
+## Galeria de abertura — Marrocos: medinas, Atlas e Saara
+
+A galeria acompanha a sequência do roteiro: Marrakech, travessia do deserto, patrimônio de Fez e a etapa atlântica/administrativa de Rabat.
+
+![Panorama de Marrakech ao entardecer](https://commons.wikimedia.org/wiki/Special:FilePath/Marrakech.jpg?width=1200)
+
+*Marrakech abre a viagem com sua paisagem urbana ocre — fotografia de المصطفى كحلاوي, [origem](https://commons.wikimedia.org/wiki/File:Marrakech.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+![Paisagem desértica do Saara marroquino](https://commons.wikimedia.org/wiki/Special:FilePath/Moroccan_Sahara_-_Marrakech.jpg?width=1200)
+
+*O Saara é o ponto alto da travessia entre o Atlas e Fez — fotografia de Hafsa Moustamine, [origem](https://commons.wikimedia.org/wiki/File:Moroccan_Sahara_-_Marrakech.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+![Vista elevada da medina de Fez e de seus bairros históricos](https://commons.wikimedia.org/wiki/Special:FilePath/Morocco_-_Fes_-_MedinaView.jpg?width=1200)
+
+*Fez representa o patrimônio urbano e artesanal do norte do país — fotografia de Pawel Ryszawa, [origem](https://commons.wikimedia.org/wiki/File:Morocco_-_Fes_-_MedinaView.jpg), licença CC BY-SA 2.5. Consulta: 12/12/2026.*
+
+![Paisagem da floresta urbana de Rabat](https://commons.wikimedia.org/wiki/Special:FilePath/Landscape_from_the_urban_forest_Rabat.jpg?width=1200)
+
+*Rabat acrescenta uma paisagem verde à etapa final antes de Casablanca — fotografia de RACHID BAYA, [origem](https://commons.wikimedia.org/wiki/File:Landscape_from_the_urban_forest_Rabat.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+
 
 ## Visão rápida da viagem
 
