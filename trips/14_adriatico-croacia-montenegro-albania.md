@@ -426,18 +426,27 @@ O número **112** é indicado para emergências na Itália, Eslovênia, Croácia
 ## 14. Fontes consultadas e itens a reconfirmar
 
 ### Transporte
-- [Slovenske železnice — Ljubljana–Zagreb](https://potniski.sz.si/en/international-travel/croatia-hr/zagreb/): horário ferroviário válido desde 13/12/2026; sujeito a obras e alterações, não é programação de setembro/2027.
-- [Arriva — Zagreb–Plitvice](https://www.arriva.com.hr/en-us/bus-zagreb-plitvicka-jezera): duração publicada em torno de 2h30 e paradas junto ao parque.
-- [Arriva — informações de Plitvice e bagagem](https://www.arriva.com.hr/en-us/plitvice-lakes): ligação rodoviária desde Zagreb/Karlovac e informação de guarda de bagagem nas entradas.
-- [Arriva — Zadar–Split](https://www.arriva.com.hr/en-US/bus-zadar-split) e [Split–Dubrovnik](https://www.arriva.com.hr/en-US/bus-split-dubrovnik): rotas e pesquisa de horários por data.
-- [Kotor–Shkodër — referência de ônibus](https://www.buscroatia.com/bus-kotor-to-shkoder/): duração/preço anteriores; reconfirmar com operador.
-- [Shkodër — transporte](https://visitshkoder.org/transport/): referência local, confirmar horários e terminal.
+- [FlixBus — Veneza/Mestre–Ljubljana](https://www.flixbus.com/): horários variam por data. A consulta agregada de dezembro/2026 mostrou serviços diretos de cerca de 3h05–5h05; a grade consultada ainda não cobria setembro/2027.
+- [Slovenske železnice — Ljubljana–Zagreb](https://potniski.sz.si/en/international-travel/croatia-hr/zagreb/): horário válido desde 13/12/2026, sujeito a obras e alterações; inclui setembro/2027 dentro do período de vigência publicado.
+- [Arriva — Zagreb–Plitvice](https://www.arriva.com.hr/en-us/bus-zagreb-plitvicka-jezera): múltiplas partidas em dias consultados e duração publicada de cerca de 2h30–2h37.
+- [Arriva — Plitvice Lakes](https://www.arriva.com.hr/en-us/plitvice-lakes): informações de acesso e bagagem nas entradas; confirmar procedimento e serviço na data.
+- [Arriva — Zadar–Split](https://www.arriva.com.hr/en-US/bus-zadar-split): partidas múltiplas nos dias consultados e exemplos de cerca de 2h45–3h05.
+- [Ferryhopper — Split–Dubrovnik](https://www.ferryhopper.com/en/ferry-routes/direct/split-dubrovnik): serviço sazonal publicado entre abril e outubro; tempos indicativos de cerca de 4h30–5h25 e frequências variáveis.
+- [Dubrovnik–Kotor — guia de ônibus e fronteira](https://kotorvisit.com/en/guide/kotor-from-dubrovnik-day-trip/): horários e duração publicados como referência atual; confirmar com as empresas e rodoviárias.
+- [Kotor–Shkodër — Balkanviator](https://balkanviator.com/en/timetables/kotor-mne/shkoder-alb/): registro de serviços e duração em datas consultadas; confirmar diretamente com o operador.
+- [Shkodër — transporte](https://visitshkoder.org/transport/): referência local para ligações rodoviárias; horários/terminal de 2027 pendentes.
 
 ### Voos
-- [Wizz Air Malta W45271 — TIA–MAD](https://www.flight.info/W45271): programação publicada para parte de março a outubro de 2027; confirmar com companhia.
-- [Iberia IB139 — MAD–REC](https://www.flight.info/IB139): programação publicada para parte de 2027; confirmar com companhia.
-- [TAP — Recife–Veneza](https://www.flytap.com/pt_br/passagens-de-recife-para-veneza): referência de tarifas, não open-jaw confirmado.
-- [KAYAK — Recife–Veneza](https://www.kayak.com.br/voos/Recife-Guararapes-Intl-REC/Veneza-Marco-Polo-VCE): referência histórica, não cotação para datas fechadas.
+- [FlightConnections — Recife–Veneza](https://www.flightconnections.com/pt/voos-de-rec-para-vce): consulta de 10/12/2026; indica ausência de voo direto e opções de conexão via Lisboa ou Madrid.
+- [TAP TP12 — Recife–Lisboa](https://www.flight.info/TP12): grade publicada por períodos de 2027; confirmar voo exato, horário e disponibilidade.
+- [TAP/Ryanair — Lisboa–Veneza](https://www.directflights.com/LIS-VCE/): voos diretos e frequências atuais; dias/horários variam por período.
+- [TAP TP860 — Lisboa–Veneza](https://www.flight.info/TP860): exemplos de operações em setembro/2027; não constitui disponibilidade ou confirmação para uma data específica.
+- [Wizz Air Malta W45271 — Tirana–Madrid](https://www.flight.info/W45271): programação publicada para parte de março a outubro de 2027; terça, quinta e sábado em períodos indicados; confirmar com a companhia.
+- [Iberia IB139 — Madrid–Recife](https://www.flight.info/IB139): programação publicada para parte de 2027; segunda, quarta e sexta em período de verão/outono consultado; confirmar com a companhia.
+- [TAP — Recife–Veneza](https://www.flytap.com/pt_br/passagens-de-recife-para-veneza): canal oficial para pesquisar tarifas e itinerários, não cotação já emitida.
+- [KAYAK — Recife–Veneza](https://www.kayak.com.br/voos/Recife-Guararapes-Intl-REC/Veneza-Marco-Polo-VCE): referência de pesquisa, não cotação para datas fechadas.
+
+**Nota de confiabilidade:** horários de companhias e operadores são dinâmicos. Algumas referências agregadas refletem calendários de 2026 ou padrões publicados para parte de 2027, não assentos disponíveis. A confirmação final deve ser feita diretamente com companhia/operador quando as datas forem escolhidas.
 
 ### Vistos e fronteiras
 - [Comissão Europeia — ETIAS, quem deve solicitar](https://travel-europe.europa.eu/pt/etias/ltr/about-etias/who-should-apply): situação do sistema e nacionalidades.
@@ -505,7 +514,7 @@ O número **112** é indicado para emergências na Itália, Eslovênia, Croácia
 - **11/12/2026 — orçamento preliminar:** incluída estimativa para duas pessoas, comparando setembro/2027 e maio–junho/2027, com provisões para voos, hospedagem, transporte, atrações, seguro, despesas diversas e contingência de 10%.
 - **11/12/2026 — refinamento sazonal e logístico:** recomendada a primeira quinzena de setembro/2027, com referência de pesquisa 7–20/09; detalhada a visita a Plitvice com uma noite na região e guarda de bagagem a confirmar; Theth incluído como excursão opcional de dia inteiro desde Shkodër, sem pernoite adicional.
 - **11/12/2026 — revisão e complementação documental:** reorganizadas as informações segundo a estrutura de 16 seções da Skill; incluídos roteiro diário de referência, comparativo sazonal, detalhes de transporte e conexões, orientação preliminar de documentos, contatos de emergência com fontes, pendências priorizadas e distinção explícita entre premissas, alternativas e decisões. Atualizados links e referências pesquisadas. A distribuição de 19 noites e as bases foram preservadas; não houve reserva nem aprovação de alternativa.
-- **12/12/2026 — revisão do calendário e dos transportes:** substituída a estimativa genérica de 24–28 dias por calendário-base de 22 dias e envelope de 22–24 dias, com contagem inclusiva REC–VCE / TIA–MAD–REC. Reorganizado o roteiro diário para destacar as 19 noites-base e a noite técnica em Madrid. Cruzados os padrões publicados W45271 e IB139; terça/quarta ou quinta/sexta são as combinações preferenciais, enquanto sábado pode exigir duas noites em Madrid. Atualizadas as durações/referências de ônibus, trem e ferry e destacadas as pendências críticas Plitvice–Zadar, Split–Dubrovnik e Kotor–Shkodër. A rota e as nove bases foram preservadas; nenhuma data, voo ou transporte foi reservado.
+- **11/12/2026 — revisão do calendário e dos transportes:** substituída a estimativa genérica de 24–28 dias por calendário-base de 22 dias e envelope de 22–24 dias, com contagem inclusiva REC–VCE / TIA–MAD–REC. Reorganizado o roteiro diário para destacar as 19 noites-base e a noite técnica em Madrid. Cruzados os padrões publicados W45271 e IB139; terça/quarta ou quinta/sexta são as combinações preferenciais, enquanto sábado pode exigir duas noites em Madrid. Atualizadas as durações/referências de ônibus, trem e ferry e destacadas as pendências críticas Plitvice–Zadar, Split–Dubrovnik e Kotor–Shkodër. A rota e as nove bases foram preservadas; nenhuma data, voo ou transporte foi reservado.
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
