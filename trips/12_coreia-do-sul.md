@@ -277,19 +277,39 @@ Jeonju Hanok Village, Gyeonggijeon e gastronomia; Gangneung, Gyeongpo e Anmok Co
 As imagens abaixo são referências visuais dos lugares incluídos no roteiro. As fotografias não garantem as mesmas condições de folhagem, floração, clima ou lotação nas datas da viagem.
 
 ### Seul — palácios históricos
+#### Palácio Gyeongbokgung — Seul
+
 ![Palácio Gyeongbokgung, em Seul](https://commons.wikimedia.org/wiki/Special:FilePath/Gyeongbokgung_Palace.jpg?width=960)
 
+**Contexto:** Complexo palaciano central da capital; verificar dias de fechamento, horários e regras de visitação.
+
 ### Jeonju — arquitetura hanok
+#### Jeonju Hanok Village
+
 ![Vila tradicional de Jeonju Hanok](https://commons.wikimedia.org/wiki/Special:FilePath/Jeonju_Hanok_Village_South_Korea_01.jpg?width=960)
 
+**Contexto:** Conjunto de casas tradicionais e ruas históricas no bate-volta desde Seul; reservar o dia para o centro histórico e a gastronomia.
+
 ### Gangneung — litoral da costa leste
+#### Litoral de Gangneung
+
 ![Paisagem costeira de Gangneung](https://commons.wikimedia.org/wiki/Special:FilePath/Gangneung%2C_Korea.jpg?width=960)
 
+**Contexto:** Paisagem costeira da costa leste, com Gyeongpo e Anmok; a visita depende do transporte local e do clima.
+
 ### Gyeongju — Bulguksa no outono
+#### Templo Bulguksa — Gyeongju
+
 ![Templo Bulguksa cercado por cores de outono](https://commons.wikimedia.org/wiki/Special:FilePath/Bulguksa_in_Autumn.jpg?width=960)
 
+**Contexto:** Patrimônio budista da antiga Silla; combinar com Seokguram apenas após validar ônibus, intervalos e tempo útil.
+
 ### Busan — Gamcheon Culture Village
+#### Gamcheon Culture Village — Busan
+
 ![Casas coloridas de Gamcheon Culture Village, Busan](https://commons.wikimedia.org/wiki/Special:FilePath/Gamcheon_Culture_Village_in_Busan%2C_South_Korea.jpg?width=960)
+
+**Contexto:** Bairro de encosta com arte e ruas coloridas; considerar subidas, escadarias e respeito às áreas residenciais.
 
 ### Créditos e licenças
 - **Gyeongbokgung Palace, Seul:** Janine Dupree, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gyeongbokgung_Palace.jpg), CC BY 2.0.
@@ -302,11 +322,19 @@ As imagens não foram alteradas. CC BY exige atribuição; CC BY-SA exige atribu
 
 ### 10. Gastronomia e culinária local
 
+#### Bibimbap
+
 ![Bibimbap coreano com vegetais e acompanhamentos](https://commons.wikimedia.org/wiki/Special:FilePath/Korean_Bibimbap.jpg?width=960)
+
+**Contexto:** Prato de arroz com vegetais e acompanhamentos; é uma referência nacional, não uma especialidade exclusiva de Seul.
 
 *Imagem ilustrativa de bibimbap; composição, molhos e acompanhamentos variam conforme a região e o restaurante. Fotografia de Shene81, [origem](https://commons.wikimedia.org/wiki/File:Korean_Bibimbap.jpg), licença CC BY 3.0. Consulta: 12/12/2026.*
 
+#### Churrasco coreano — carne suína
+
 ![Churrasco coreano preparado à mesa](https://commons.wikimedia.org/wiki/Special:FilePath/Korean_BBQ.jpg?width=960)
+
+**Contexto:** A imagem representa carne suína grelhada ao estilo coreano; em Jeju, o heukdwaeji é a especialidade regional a procurar.
 
 *Imagem ilustrativa de churrasco coreano; o corte de carne e os acompanhamentos variam. Fotografia de eommina, [origem](https://commons.wikimedia.org/wiki/File:Korean_BBQ.jpg), licença CC0 1.0. Consulta: 12/12/2026.*
 
