@@ -1,6 +1,6 @@
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.26  
+**Versão:** 1.27  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -223,6 +223,14 @@ Comparar alternativas de forma equivalente, incluindo:
 Não declarar um modal “melhor” só por ser mais rápido no trecho principal. Explicar a escolha e em quais condições a alternativa seria preferível. Diferenciar tarifa observada, estimativa e cotação efetivamente disponível para datas escolhidas.
 
 ### Etapa 6 — Montar o roteiro
+
+**Identificação obrigatória dos trechos por cidade:**
+- Todo trecho, etapa ou entrada do roteiro deve conter explicitamente o nome da cidade correspondente. Não identificar um trecho apenas pelo nome de uma atração, parque, região, aeroporto ou experiência.
+- Quando a cidade for usada principalmente como base para visitar uma atração específica situada fora dela ou que seja o motivo principal daquela parada, é permitido acrescentar o nome da atração entre parênteses após o nome da cidade. Exemplo: **“Cusco (Machu Picchu)”**.
+- Se a própria cidade for um destino/atrativo relevante do roteiro, usar somente o nome da cidade, sem acrescentar uma atração entre parênteses. Exemplo: **“Kyoto”**.
+- Os parênteses são complementares e opcionais; nunca substituem o nome da cidade nem devem ser usados para transformar toda cidade-base em uma etiqueta de atração.
+- Aplicar o padrão de forma consistente em títulos de trechos, tabelas de sequência/transportes e roteiro dia a dia. Em deslocamentos entre cidades, identificar claramente a cidade de origem e a cidade de destino.
+- A regra padroniza a nomenclatura e não altera, por si só, a seleção de destinos, cidades-base, atrações, noites ou a classificação de bate-voltas.
 
 Construir nesta ordem:
 1. Entrada internacional desde a origem configurada na seção 9.2 e chegada à primeira base.
@@ -671,6 +679,7 @@ Estas regras são obrigatórias em todas as conversas e tarefas futuras deste pr
 
 Os registros abaixo documentam decisões e instruções de versões anteriores. Quando uma regra histórica tiver sido substituída, prevalece o texto operacional vigente nas seções atuais desta Skill; o histórico não reativa procedimentos antigos.
 
+- **1.27 — 12/12/2026:** padronizada a identificação dos trechos do roteiro com o nome obrigatório da cidade; atração entre parênteses opcional quando a cidade funcionar como base para visitá-la, sem complemento quando a própria cidade for o atrativo.
 - **1.26 — 11/12/2026:** incluído checklist reutilizável de revisão editorial e de consistência dos roteiros, distinguindo correções de clareza de mudanças que exigem decisão do usuário.
 - **1.25 — 11/12/2026:** definido um local principal de manutenção para cada tipo de informação; delimitados os papéis do README, Atlas, Skill e documentos individuais; simplificado o Atlas para índice, estados, decisões estruturais e pendências prioritárias.\n- **1.24 — 11/12/2026:** alinhados README, Skill, gerador e testes do painel; corrigido o critério de voos para detectar código IATA no contexto da seção de voos sem pressupor Recife; removida a circularidade da elegibilidade sazonal (7/9 critérios não sazonais); corrigida a descrição da fonte de dados do painel e simplificadas as referências redundantes de transporte e backup.
 - **1.23 — 11/12/2026:** consolidadas as instruções de continuidade de trabalho com GitHub e PRs existentes; removidas duplicações editoriais da política de imagens; centralizada a regra de transporte porta a porta e explicitada sua aplicação nas seções de transporte, bate-voltas e excursões; alinhados os checklists e esclarecido que referências históricas descrevem versões anteriores, não regras operacionais atuais.
