@@ -201,9 +201,9 @@ Valores e pendências de ingressos estão na seção 11.
 | 9 | Fez | Medina de Fez el-Bali com guia oficial; madraças, souks e curtumes conforme acesso. |
 | 10 | Fez | Exploração independente da cidade, palácio real (exterior) e bairros históricos. |
 | 11 | Fez / Meknes | Bate-volta a Meknes e Volubilis, se houver interesse em patrimônio romano e cidade imperial. |
-| 12 | Fez / Rabat (alternativa) | Dia flexível em Fez. Para manter o cenário-base de 4 noites, antecipar o trem para Rabat neste dia, conforme horários; se permanecer mais uma noite e partir no Dia 13, o total sobe para 14 noites. |
-| 13 | Rabat | Trem de Fez para Rabat; passeio leve pela região central e avenida Mohammed V. |
-| 14 | Rabat | Kasbah dos Oudaias, Torre Hassan, Mausoléu de Mohammed V e sítio arqueológico de Chellah. |
+| 12 | Rabat | Trem de Fez para Rabat; chegada, check-in e passeio leve pela região central, conforme horário ferroviário. |
+| 13 | Rabat | Kasbah dos Oudaias, Torre Hassan e Mausoléu de Mohammed V. |
+| 14 | Rabat | Sítio arqueológico de Chellah e tempo livre na cidade. |
 | 15 | Casablanca | Trem para Casablanca; visita à Mesquita Hassan II (reservar/confirmar visita guiada), centro Art Déco e/ou Habous. |
 | 16 | Em trânsito | Retorno internacional por Casablanca (CMN), idealmente com conexão protegida. |
 | 17–18 | Margem | Dias de segurança para conexões longas, alteração de voo ou descanso; usar apenas se necessário. |
@@ -375,11 +375,11 @@ O Le Jardin Secret (100 MAD por pessoa) e o Museu Yves Saint Laurent (140 MAD po
 
 **Subtotal de ingressos com preços confirmados:** 1.840 MAD para o casal (aprox. R$ 1.030), incluindo as cinco atrações principais de Marrakech, Batha, Dar Jamai, Volubilis, Chellah e visita guiada à Mesquita Hassan II. Acrescentar uma provisão de 100–200 MAD para as duas madraças de Fez, sujeita à confirmação no local. O orçamento prudente de atrações fica em **R$ 1.100–1.300 para o casal**, sem guias privados.
 
-O cenário-base contempla 3 noites em Marrakech, 3 noites durante a excursão (incluídas no pacote), 4 noites em Fez, 2 noites em Rabat e 1 noite em Casablanca: 13 noites no destino, sendo 10 fora da excursão. O Dia 12 é flexível: se a visita a Fez for estendida até esse dia e a partida ocorrer no Dia 13, haverá uma quinta noite em Fez, elevando o total a 14 noites e as noites fora do pacote a 11. A decisão deve ser fechada junto com os horários dos trens e voos.
+O roteiro definido contempla 3 noites em Marrakech, 3 noites durante a excursão (incluídas no pacote), 4 noites em Fez, 2 noites em Rabat e 1 noite em Casablanca: 13 noites no destino, sendo 10 fora da excursão. A saída de Fez para Rabat ocorre no Dia 12; confirmar o horário do trem para preservar a visita leve de chegada e os dois dias previstos em Rabat.
 
 | Categoria | Provisão para o casal | Premissas |
 |---|---:|---|
-| Hospedagem fora da excursão | R$ 4.800–6.500 | 10–11 noites, riads/hotéis confortáveis, quarto duplo com banheiro privativo |
+| Hospedagem fora da excursão | R$ 4.800–6.500 | 10 noites, riads/hotéis confortáveis, quarto duplo com banheiro privativo; faixa preliminar a reconfirmar |
 | Alimentação | R$ 2.800–4.200 | Almoços/jantares e bebidas; descontar refeições já incluídas no tour |
 | Trens Fez–Rabat–Casablanca e transporte urbano | R$ 800–1.300 | Trens, táxis, traslados e aeroporto; confirmar tarifas ONCF na data |
 | Seguro viagem para duas pessoas | R$ 500–900 | Provisão, cotar conforme idade, cobertura e duração |
@@ -564,7 +564,7 @@ As referências de passagens (KAYAK/Trip.com), excursão, ingressos e câmbio fo
 - Definir datas aproximadas de ida e volta para pesquisar o multi-city REC–RAK / CMN–REC; a sugestão anterior de 1–17 de outubro de 2027 é apenas exemplo, não data aprovada.
 - Validar voo que cumpra as regras de conexão para brasileiros, com duração porta a porta e bilhete protegido.
 - Confirmar operador, tamanho do grupo, itinerário, três hospedagens, banheiro privativo, refeições, bagagem, transfers, seguro e cancelamento do circuito compartilhado.
-- [ ] Confirmar se será usada a quinta noite opcional em Fez: no cenário-base, manter 4 noites e antecipar o trem para Rabat no Dia 12; se a saída ocorrer no Dia 13, atualizar o total para 14 noites e o orçamento para 11 noites fora do pacote.
+- [ ] Confirmar o horário do trem Fez–Rabat para o Dia 12 e a logística de chegada à hospedagem; manter 4 noites em Fez e 13 noites no destino.
 - Pesquisar e comparar hospedagens por base segundo o checklist da seção 4; ainda não há shortlist verificada.
 - Reconfirmar preços de atrações, horários, trens ONCF, vistos, segurança, clima do Atlas e contatos de emergência antes de reservar.
 - Manter Essaouira e Chefchaouen como extensões não incluídas até decisão expressa; qualquer inclusão exige recalcular duração e orçamento.
@@ -572,7 +572,9 @@ As referências de passagens (KAYAK/Trip.com), excursão, ingressos e câmbio fo
 
 ## 16. Histórico de alterações
 
-**12/12/2026 — revisão editorial:** removido o bloco introdutório duplicado; mantida a identificação e o link do Atlas apenas na abertura do arquivo; numerada a sequência de transportes desde voos internacionais até o aeroporto de Casablanca. A contagem-base de 13 noites foi preservada, mas a quinta noite em Fez foi explicitada como opcional: a decisão depende dos horários do trem para Rabat e pode elevar a viagem a 14 noites. As estimativas de hospedagem permanecem em faixa de 10–11 noites fora da excursão. Removido placeholder sem conteúdo na seção de fontes e registrada a limitação de rastreabilidade das cotações. Nenhuma cidade ou reserva foi adicionada.
+**12/12/2026 — decisão de duração em Fez:** fixadas 4 noites em Fez; saída para Rabat no Dia 12. Eliminada a alternativa de quinta noite, mantendo 13 noites no destino e 10 noites de hospedagem fora do pacote. A provisão de hospedagem continua preliminar e deverá ser reconfirmada com opções reais; nenhuma cidade ou atração foi adicionada ou removida.
+
+**12/12/2026 — revisão editorial:** removido o bloco introdutório duplicado; mantida a identificação e o link do Atlas apenas na abertura do arquivo; numerada a sequência de transportes desde voos internacionais até o aeroporto de Casablanca. A contagem-base foi explicitada em 13 noites no destino, com 4 noites em Fez e 10 noites fora da excursão. Removido placeholder sem conteúdo na seção de fontes e registrada a limitação de rastreabilidade das cotações. Nenhuma cidade ou reserva foi adicionada.
 
 **11/12/2026 — padronização estrutural conforme Skill v1.21.** Reorganizadas as informações existentes na sequência universal de 16 seções; incluída classificação A–E; agrupados critérios obrigatórios de hospedagem por cidade-base; separadas regras de entrada, segurança e fontes; movido o comparativo sazonal para a seção de época recomendada. Preservados agrupamento, 13 noites no destino, outono/2027 como período principal, primavera/2027 como alternativa, orçamento e excursão compartilhada superior. Incluídas pendências para datas, voos, hospedagem e contagem de noites. Nenhuma reserva ou mudança de destino foi aprovada.
 
