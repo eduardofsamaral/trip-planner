@@ -62,8 +62,7 @@ def evaluate_criteria(markdown):
         "atracoes": heading(r"atraç|passeios|visitas|prioridades|lugares"),
         "transporte": heading(r"transport|deslocamento|logística"),
         "voos_rec": re.search(r"\bREC\b", markdown) is not None and heading(r"voos|passagens|entrada e saída internacional|saída internacional|retorno internacional|entrada internacional"),
-        "sazonalidade": (heading(r"sazonal|época|estação|comparativo sazonal|janela")
-            and re.search(r"alternativa|comparativo|compara[cç][aã]o|período principal|janela alternativa", markdown, re.I) is not None),
+        "sazonalidade": heading(r"comparativo sazonal|comparação sazonal|comparativo de janelas|comparação das janelas|comparativo de períodos"),
         "orcamento": heading(r"orçamento|custos|estimativa de custos") and re.search(r"R\$|€|US\$|CAD|¥", markdown) is not None,
         "hospedagem": heading(r"hospedagem|acomodaç|hotéis") and re.search(r"quarto|privativo|noite", markdown, re.I) is not None,
         "documentos_seguranca": (heading(r"documentos|visto|passaporte|entrada")
