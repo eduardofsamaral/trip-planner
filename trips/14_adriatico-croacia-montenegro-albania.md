@@ -270,6 +270,18 @@ A Arriva publica ligações entre Zadar e Plitvice e indica duração média em 
 
 ### 10. Atrações e gastronomia por cidade ou região
 
+#### Índice de cidades e regiões
+
+- [Tirana e Krujë](#tirana-e-krujë)
+- [Shkodër e norte da Albânia](#shkodër-e-norte-da-albânia)
+- [Kotor e Baía](#kotor-e-baía)
+- [Dubrovnik](#dubrovnik)
+- [Split](#split)
+- [Zadar e Plitvice](#zadar-e-plitvice)
+- [Ljubljana e Bled](#ljubljana-e-bled)
+- [Veneza — duas noites turísticas no roteiro-base](#veneza-—-duas-noites-turísticas-no-roteiro-base)
+
+
 #### Atrações e passeios por cidade ou região
 
 ### Tirana e Krujë
