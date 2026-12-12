@@ -119,9 +119,13 @@ A alternativa de inverter Islândia e Lapônia permanece apenas como contingênc
 
 O total acima é uma primeira estrutura de ritmo, não orçamento nem calendário confirmado. Com os voos desde/para Recife, conexões e eventuais pernoites técnicos, testar cenário de aproximadamente 18–23 dias porta a porta. Manter margem para atrasos e mau tempo e nunca ultrapassar 30 dias corridos.
 
-## 5. Critérios para a próxima rodada
+## 5. Período recomendado e critérios para a próxima rodada
 
-1. Definir a janela do ano e comparar setembro/outubro, novembro/dezembro e janeiro/março, considerando escuridão, clima, neve, atividades diurnas e custo.
+**Recomendação de período:** priorizar o intervalo entre o fim de fevereiro e o início de março de 2028. Como referência flexível para comparar voos, usar 20/02–10/03/2028, sem tratar essas datas como reserva ou calendário fechado.
+
+A escolha busca um compromisso entre os três destinos: Tromsø mantém temporada de aurora até o início de abril; a Islândia tem temporada até abril; e a Lapônia finlandesa tem boas condições de observação em fevereiro e março, com atividade auroral estatisticamente favorecida perto do equinócio da primavera. Março oferece mais luz para atividades diurnas, mantendo noites escuras. Não há garantia de aurora: nebulosidade, céu aberto e atividade geomagnética continuam determinantes. Fontes oficiais: [Visit Tromsø](https://www.visittromso.no/northern-lights/when-and-where), [Visit Iceland](https://www.visiticeland.com/article/northern-lights-in-iceland/), [Visit Finland](https://www.visitfinland.com/en/articles/the-best-times-to-see-northern-lights/) e [Instituto Meteorológico Finlandês](https://en.ilmatieteenlaitos.fi/northern-lights).
+
+1. Manter fim de fevereiro/início de março de 2028 como janela-base; só reabrir a comparação sazonal se as malhas aéreas ou os custos tornarem o circuito inviável.
 2. Simular REC–HEL, REC–OSL e REC–KEF com datas equivalentes, incluindo opções via LIS, MAD, CPH, AMS, FRA e CDG.
 3. Comparar bilhetes protegidos e multicidades, duração porta a porta, número de escalas, frequência, bagagem, pernoites técnicos e risco de conexão.
 4. Para a Islândia, comparar Reykjavík/Reykjanes, sul/sudeste e norte/Mývatn; para a Noruega, Tromsø versus eventual extensão a Lofoten; para a Finlândia, Rovaniemi versus Saariselkä/Inari.
@@ -131,13 +135,16 @@ O total acima é uma primeira estrutura de ritmo, não orçamento nem calendári
 8. Simular bilhetes multicidades REC–OSL e HEL–REC, além das pernas europeias, incluindo bagagem, conexões protegidas e pernoites técnicos.
 9. Fechar calendário porta a porta com margem operacional, respeitando o máximo de 30 dias desde Recife.
 
-## 5. Fontes consultadas nesta rodada
+## 6. Fontes consultadas nesta rodada
 
 - Keflavík International Airport — destinos com voos diretos e indicação de operação anual/sazonal: https://www.kefairport.com/destinations
 - Icelandair — calendário de rotas 2026/27 e frequências publicadas: https://www.icelandair.com/flights/campaign/destinations-schedule/
 - FlightConnections — rotas de Recife para Lisboa, Madri, Helsinki e Oslo; referências de malha consultadas em dezembro de 2026: https://www.flightconnections.com/flights-from-recife-rec ; https://www.flightconnections.com/flights-from-rec-to-hel ; https://www.flightconnections.com/pt/voos-de-rec-para-osl
 - Visit Finland — acesso à Lapônia e conexões de Helsinki para Rovaniemi: https://www.visitfinland.com/en/articles/guide-to-eastern-lapland-and-rovaniemi-region/
 - Visit Rovaniemi — voos para Rovaniemi, ligações com Helsinki e operação sazonal Tromsø–Rovaniemi: https://www.visitrovaniemi.fi/plan/getting-here/flights-to-rovaniemi/
+- Visit Tromsø — temporada de aurora, condições de observação e recomendação de várias noites: https://www.visittromso.no/northern-lights/when-and-where
+- Visit Finland — meses de maior atividade e condições na Lapônia: https://www.visitfinland.com/en/articles/the-best-times-to-see-northern-lights/
+- Instituto Meteorológico Finlandês — estatísticas e sazonalidade da aurora na Finlândia: https://en.ilmatieteenlaitos.fi/northern-lights
 - Visit Tromsø — ônibus sazonal Tromsø–Rovaniemi e conexões árticas: https://www.visittromso.no/bus-between-tromso-and-rovaniemi ; https://www.visittromso.no/getting-around/arctic-route
 - VR Finland — trens noturnos Helsinki–Rovaniemi e cabines: https://www.vr.fi/en/night-trains
 - Visit Iceland — temporada e condições para observação da aurora: https://www.visiticeland.com/article/northern-lights-in-iceland/ ; https://www.visiticeland.com/the-auroras/
