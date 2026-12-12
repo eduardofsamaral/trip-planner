@@ -83,7 +83,7 @@ A galeria representa o Monte Fuji, a paisagem urbana de Takayama, os templos his
 - [Uji — bate-volta de meio dia desde Kyoto](#uji-—-bate-volta-de-meio-dia-desde-kyoto)
 - [Hiroshima e Miyajima](#hiroshima-e-miyajima)
 - [Osaka](#osaka)
-- [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
+- [12. Roteiro diário de referência](#12-roteiro-diário-de-referência)
 - [Calendário diário de referência — 23 dias porta a porta](#calendário-diário-de-referência-—-23-dias-porta-a-porta)
 - [Como posicionar o calendário em cada estação](#como-posicionar-o-calendário-em-cada-estação)
 - [Atenção especial: Hakone e Kawaguchiko](#atenção-especial-hakone-e-kawaguchiko)
