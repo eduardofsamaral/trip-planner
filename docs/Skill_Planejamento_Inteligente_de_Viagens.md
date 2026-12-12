@@ -158,6 +158,7 @@ Pesquisar informações atuais sempre que afetarem a decisão ou a execução, e
 - Voos, trens, ônibus, balsas, estradas, conexões e horários.
 - Tarifas, ingressos, reservas, permissões e lotação.
 - Horários de atrações, dias de fechamento e sazonalidade.
+- Para cada atração prioritária com sazonalidade relevante, identificar a melhor janela, períodos a evitar e motivo; distinguir experiência ideal, calendário de funcionamento e restrições de acesso.
 - Clima, feriados, eventos, condições de trilhas e acessibilidade.
 - Hospedagem e custos quando houver estimativa orçamentária.
 
@@ -301,9 +302,10 @@ Apresentar faixa baixa/alta quando os preços forem incertos. Explicitar moeda, 
 - Comparar o orçamento com **escopo idêntico**: mesmos viajantes, duração, cidades/noites, padrão de conforto, bagagem, categorias, margem de contingência e origem/retorno configurados na seção 9.2. Abrir ao menos passagens internacionais, hospedagem, transporte interno, alimentação, atrações/excursões, seguro e total. Explicitar câmbio, data e fonte.
 - Não inventar tarifas futuras nem aplicar percentuais como se fossem cotações. Quando não houver preços observáveis para as duas janelas, apresentar uma **estimativa modelada** com a hipótese e o intervalo de variação identificados; separar valores observados de provisões e registrar o que depende de cotação real. Se nem uma faixa defensável puder ser construída, marcar a diferença como “não quantificável com os dados disponíveis” e explicar por quê.
 - Apresentar uma tabela de decisão com vantagens, desvantagens, risco sazonal, impacto financeiro estimado e recomendação. A conclusão deve dizer qual período oferece melhor equilíbrio e em que circunstância a alternativa seria preferível.
-- Quando a comparação sazonal for aplicável (pelo menos 7/9 pontos nos critérios não sazonais), os dois cenários devem respeitar a duração máxima configurada na seção 9.2, ritmo confortável e as demais regras de transporte/vistos. Se a alternativa exigir mudar bases, noites ou rota, identificá-la como variante e não alterar o roteiro principal.
+- A pesquisa da melhor época e dos períodos a evitar para cada atração prioritária aplica-se sempre que houver sazonalidade relevante, independentemente da pontuação 7/9. O limiar de 7/9 restringe apenas a comparação sazonal completa da viagem entre dois períodos, não os alertas ou janelas específicas de atrações.
+- Quando a comparação sazonal completa for aplicável (pelo menos 7/9 pontos nos critérios não sazonais), os dois cenários devem respeitar a duração máxima configurada na seção 9.2, ritmo confortável e as demais regras de transporte/vistos. Se a alternativa exigir mudar bases, noites ou rota, identificá-la como variante e não alterar o roteiro principal.
 - A comparação é planejamento, não reserva nem aprovação de mudança. Preservar a estação principal e as decisões existentes até manifestação explícita do usuário.
-- **Posicionamento no documento individual:** quando a viagem tiver pelo menos 7/9 pontos nos critérios não sazonais, inserir a seção “Comparativo sazonal — período principal x alternativo” logo após o orçamento consolidado (ou, se o orçamento estiver no fim do documento, imediatamente depois dele), com tabelas e fontes. Atualizar o Atlas mestre com as duas janelas e os totais comparativos. Abaixo de 7/9 pontos não sazonais, registrar a pendência de análise sazonal sem criar a seção comparativa.
+- **Posicionamento no documento individual:** apresentar no Bloco A, seção “Época recomendada e comparativo sazonal”, a conclusão resumida e as janelas por atração prioritária. Quando a viagem tiver pelo menos 7/9 pontos nos critérios não sazonais, inserir o comparativo completo (tabelas, orçamento de escopo idêntico e fontes) como subseção da seção “Orçamento detalhado e premissas”, no Bloco C. Abaixo de 7/9 pontos não sazonais, manter apenas as janelas/alertas específicos e registrar a pendência de comparação completa.
 
 ### Etapa 9 — Preparação, segurança e contingência
 
