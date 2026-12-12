@@ -79,7 +79,8 @@ trip_name: "Adriático e Bálcãs Ocidentais — Albânia, Montenegro, Croácia,
 | 5 | Split | Croácia | 2 | Centro histórico e costa central |
 | 6 | Zadar | Croácia | 3 | Centro histórico, costa norte da Dalmácia e bate-volta a Plitvice |
 | 7 | Ljubljana | Eslovênia | 2 | Centro histórico; Bled opcional |
-| 8 | Veneza | Itália | 2 | Visita turística com um dia completo; saída de referência por VCE |\n|  | **Total planejado** |  | **19** | 17 noites centrais + 2 noites em Veneza |
+| 8 | Veneza | Itália | 2 | Visita turística com um dia completo; saída de referência por VCE |
+|  | **Total planejado** |  | **19** | 17 noites centrais + 2 noites em Veneza |
 
 ### Veneza — duas noites turísticas definidas
 - **Duas noites:** cenário-base definido pelo usuário, com um dia inteiro para explorar o centro histórico, canais e bairros.
