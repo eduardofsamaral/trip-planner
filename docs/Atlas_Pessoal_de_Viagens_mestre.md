@@ -76,11 +76,12 @@ bate-voltas, museus, atrações e logística.
   Europa            França            Paris; Normandia; 13
                                       Monte Saint-Michel (viagem independente)
 
-  Europa            Albânia; Montenegro; Tirana; Shkodër; Kotor; 14
-                    Croácia; Eslovênia;  Dubrovnik; Split; Zadar;
-                    Itália (opcional)   Plitvice (bate-volta);
-                                        Ljubljana; Veneza (opcional)
-                                        (viagem independente)
+  Europa            Albânia, Montenegro,  Tirana; Shkodër; 14
+                    Croácia, Eslovênia    Kotor; Dubrovnik;
+                    Itália (opcional)     Split; Zadar; Plitvice
+                                          (bate-volta); Ljubljana;
+                                          Veneza (opcional)
+                                          (viagem independente)
 
   Europa            Itália            Florença;         3
                                       Dolomitas; Cinque
