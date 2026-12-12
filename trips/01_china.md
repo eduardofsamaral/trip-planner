@@ -229,6 +229,15 @@ Classificação preliminar para orientar a pesquisa; não substitui a confirmaç
 
 ## Bloco C — Transformar em roteiro executável
 
+#### Gastronomia local por cidade ou região
+
+- **Beijing:** pato laqueado (北京烤鸭), macarrão zhajiangmian e jianbing no café da manhã; são especialidades da capital e do norte. O pato costuma ser servido para compartilhar. [Beijing Municipal Government — A Taste of Beijing](https://english.beijing.gov.cn/consuminginbeijing/onedayinbeijing/abiteofbeijing/updatesofabiteofbeijing/202612/t20261207_4972731.html).
+- **Xi’an:** yangrou paomo (caldo de cordeiro com pão), roujiamo (pão recheado com carne) e biangbiang mian (macarrão largo); a cozinha local tem influência das tradições Hui e da Rota da Seda. [China Atlas — pratos regionais](https://thechinaatlas.com/en/what-to-eat-in-china).
+- **Chengdu:** mapo tofu, dan dan mian, wontons long chao shou e hotpot Sichuan; perguntar o nível de pimenta e dormência do sichuan pepper. [China Atlas — pratos regionais](https://thechinaatlas.com/en/what-to-eat-in-china).
+- **Chongqing:** hotpot de Chongqing e xiaomian (macarrão local), com versões bastante picantes; pedir caldo menos picante se necessário. [China Atlas — pratos regionais](https://thechinaatlas.com/en/what-to-eat-in-china).
+- **Zhangjiajie/Furong e Pengfeng (Jiuzhaigou):** experimentar pratos de Hunan e Sichuan conforme a oferta local — carnes salteadas, legumes, tofu e macarrões; a seleção específica de restaurantes e especialidades locais fica a pesquisar, sem atribuir um prato exclusivo à vila ou parque.
+- **Nota prática:** confirmar ingredientes e contaminação cruzada em caso de alergia; pratos de hotpot e molhos podem conter pimenta, óleo de gergelim, soja ou amendoim. Não há restaurantes específicos confirmados nesta síntese.
+
 ### 11. Roteiro diário de referência
 
 #### Roteiro diário de referência
