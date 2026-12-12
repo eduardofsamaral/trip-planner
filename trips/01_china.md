@@ -21,7 +21,7 @@ trip_name: "China"
 - **Viajantes considerados no orçamento:** duas pessoas.
 - **Origem e retorno obrigatórios:** Recife (REC).
 - **Limite:** até 30 dias corridos porta a porta, incluindo voos, conexões e deslocamentos.
-- **Rota principal em estudo:** Beijing, Xi’an, Chengdu, Huanglong/Jiuzhaigou, Zhangjiajie/Furong e Chongqing.
+- **Rota principal em estudo:** Beijing, Xi’an, Chengdu (em duas estadias), Jiuzhaigou/Huanglong, Zhangjiajie/Furong e Chongqing.
 - **Extensões não incluídas:** Hong Kong/Macau e Xangai, mantidas como alternativas condicionais.
 
 ## 2. Rota e duração
@@ -34,9 +34,9 @@ trip_name: "China"
 
 A intenção é consolidar os destinos prioritários em uma única viagem, respeitando o limite absoluto de 30 dias. A estimativa de 24–27 dias é uma hipótese de planejamento, a validar com datas, voos internacionais e horários reais dos trens. Se o teste porta a porta ultrapassar 30 dias ou exigir um ritmo excessivo, será necessário reduzir noites/atrações secundárias ou rever o agrupamento antes de confirmar o roteiro.
 
-**Sequência terrestre principal em estudo:** Recife → Beijing → Xi’an → Chengdu → Huanglong/Jiuzhaigou → retorno logístico por Chengdu → Zhangjiajie (Furong em bate-volta) → Chongqing → Recife. O retorno operacional pela região de Chengdu é uma exceção de conectividade, ainda dependente da validação de horários e conexões. Chongqing permanece como cidade final e aeroporto preferencial de saída (CKG), não como reserva.
+**Sequência terrestre principal em estudo:** Recife → Beijing → Xi’an → Chengdu (1 noite de conexão) → Jiuzhaigou/Huanglong (3 noites em Pengfeng) → Chengdu (2 noites de visita) → Zhangjiajie (Furong em bate-volta) → Chongqing → Recife. A divisão de Chengdu em duas estadias é uma solução logística deliberada: cria margem entre os trens de Xi’an e Huanglongjiuzhai, mantém uma única hospedagem durante os parques e evita tentar chegar a Zhangjiajie no mesmo dia do retorno da região de Jiuzhaigou/Huanglong. Chongqing permanece como cidade final e aeroporto preferencial de saída (CKG), não como reserva.
 
-**Duração de referência:** 24–27 dias porta a porta. O calendário diário de referência abaixo usa 25 dias como hipótese de trabalho; datas e horários reais podem exigir ajuste. Se a ligação da região de Jiuzhaigou/Huanglong a Zhangjiajie não permitir a conexão no mesmo dia, será necessário testar uma noite técnica e recalcular o total, sem ultrapassar 30 dias.
+**Duração de referência:** 24–27 dias porta a porta. O calendário diário de referência usa 25 dias como hipótese de trabalho. A distribuição mantém 20 noites no destino; horários reais de trem, transfers e voos ainda precisam ser validados, e o total final deve permanecer em até 30 dias corridos desde Recife.
 
 ## 3. Época recomendada e comparativo sazonal
 
@@ -65,10 +65,11 @@ A intenção é consolidar os destinos prioritários em uma única viagem, respe
 |---:|---|---:|---|
 | 1 | Beijing | 4 | Cidade Proibida, Templo do Céu, Palácio de Verão e Grande Muralha (Mutianyu como opção inicial) |
 | 2 | Xi’an | 3 | Exército de Terracota, muralhas, bairro muçulmano e patrimônio histórico |
-| 3 | Chengdu | 3 | Base urbana, pandas, cultura e gastronomia de Sichuan |
-| 4 | Huanglong / Jiuzhaigou | 3 | Parque Nacional de Jiuzhaigou e área cênica de Huanglong; pernoites na região |
-| 5 | Zhangjiajie | 5 | Zhangjiajie National Forest Park e Tianmen Mountain; Furong em bate-volta, sem troca de hotel |
-| 6 | Chongqing | 2 | Centro urbano, arquitetura, mirantes e gastronomia; cidade final e aeroporto preferencial de saída |
+| 3 | Chengdu — primeira estadia | 1 | Pernoite de conexão após o trem de Xi’an; sem agenda turística obrigatória |
+| 4 | Jiuzhaigou / Pengfeng | 3 | Uma única hospedagem em Pengfeng; um dia inteiro em Jiuzhaigou e bate-volta privativo a Huanglong |
+| 5 | Chengdu — segunda estadia | 2 | Retorno dos parques, pandas, cultura e gastronomia de Sichuan |
+| 6 | Zhangjiajie | 5 | Zhangjiajie National Forest Park e Tianmen Mountain; Furong em bate-volta, sem troca de hotel |
+| 7 | Chongqing | 2 | Centro urbano, arquitetura, mirantes e gastronomia; cidade final e aeroporto preferencial de saída |
 | | **Total preliminar** | **20 noites** | Cerca de 21 dias no destino, mais voos internacionais e margens de deslocamento |
 
 ### Padrão obrigatório de hospedagem
@@ -82,7 +83,9 @@ A tabela de cidades-base define apenas distribuição preliminar de noites; **ne
 - Política de cancelamento, configuração de camas, climatização adequada à estação, recepção/check-in, elevador quando necessário e guarda-bagagem.
 - Não incluir dormitório, banheiro compartilhado ou banheiro externo de uso comum. Se opções compatíveis excederem a provisão, revisar o orçamento; não flexibilizar privacidade ou segurança.
 
-**Áreas candidatas e shortlist:** a pesquisar por cidade-base. Não há nomes de hotéis ou preços de hospedagem confirmados neste estágio.
+**Jiuzhaigou — base de hospedagem em estudo:** Pengfeng Village, perto da entrada do parque, por três noites consecutivas. A intenção é manter a mesma acomodação para Jiuzhaigou e Huanglong, evitando transportar bagagem ou trocar de hotel no dia da visita a Huanglong. Ainda não há hotel selecionado; confirmar localização exata, quarto e banheiro privativos, recepção de hóspedes estrangeiros, guarda-bagagem, política de cancelamento e ponto de embarque do motorista.
+
+**Áreas candidatas e shortlist nas demais cidades:** a pesquisar por cidade-base. Não há nomes de hotéis ou preços de hospedagem confirmados neste estágio.
 
 ## 5. Bate-voltas por cidade-base
 
@@ -94,12 +97,13 @@ Esta seção complementa a distribuição de hospedagens. Os tempos são estimat
 | **Beijing** | Grande Muralha — Mutianyu | Patrimônio, muralhas, torres de vigia e paisagem montanhosa | Ônibus turístico direto: cerca de 1h10–1h30 entre o ponto de embarque e Mutianyu; estimar **1h30–2h porta a porta** desde hotel central, conforme acesso ao terminal | **Recomendado — dia inteiro.** É a seção da Muralha já priorizada no roteiro. Usar ônibus turístico ou transfer identificado; confirmar ponto de embarque, horários de retorno e eventual teleférico/descida. |
 | **Xi’an** | Exército de Terracota (com Huaqing Palace apenas se houver tempo) | Arqueologia Qin, mausoléus e história imperial | Táxi/DiDi: cerca de 1h; metrô + ônibus: 1h30–2h; estimar **1h15–2h porta a porta**, conforme modal e hospedagem | **Essencial — dia inteiro.** Já está previsto no roteiro. Comprar ingresso com passaporte e reservar tempo suficiente no museu. Huaqing Palace é uma extensão opcional próxima à rota, não deve comprometer a visita principal. |
 | **Chengdu** | Leshan — Grande Buda | Patrimônio budista, escultura monumental e paisagem fluvial | Trem rápido: aproximadamente 45–60 min até Leshan + 20–45 min de táxi/ônibus até a área cênica; estimar **1h30–2h porta a porta** | **Opcional, com valor cultural alto — dia inteiro.** Só incluir se substituir um dia urbano de Chengdu ou se a estadia for ampliada sem pressionar o limite de 30 dias. Não está incluído no calendário-base. |
+| **Pengfeng / Jiuzhaigou** | Huanglong Scenic Area | Piscinas naturais de travertino e paisagem de altitude | **Principal em avaliação: MPV privativo**, com referência rodoviária de 1h30–1h35 por sentido entre a região da entrada de Jiuzhaigou e Huanglong; planejar **1h45–2h por sentido**. **Alternativa: ônibus compartilhado/público**, cuja ligação direta continua anunciada em páginas consultadas em dezembro de 2026. Uma referência de turismo lista saída da estação rodoviária de Zhangzha às 07h40, chegada por volta de 10h, cerca de 5h no parque e retorno às 15h30; outra plataforma anuncia saídas de hotéis da região entre 07h e 09h, com permanência de 4–5h e retorno à tarde. Horários, embarque e tarifas variam por operador e precisam ser reconfirmados para outubro de 2027. | **Bate-volta mantido — dia longo.** No MPV, reservar 4h30–5h de visita e aproximadamente 8–9h no total. O ônibus é alternativa viável em princípio: a Ctrip descreve embarque em hotéis da área de Jiuzhaigou ou pontos fixos, mas o ônibus regular não garante coleta na porta. Confirmar com o hotel em Pengfeng o ponto mais próximo, caminhada até ele e elegibilidade para embarque; confirmar também se aceitam passageiros estrangeiros e como comprar. Não fixar a tarifa de ¥47 de 2024 como preço atual. Em qualquer modal, retornar ao mesmo hotel e não levar bagagem. |
 | **Zhangjiajie** | Furong Ancient Town | Arquitetura tradicional Tujia, casas sobre palafitas, cachoeira e núcleo histórico iluminado | Trem direto: 23–30 min + 10–15 min de táxi/transfer da estação à cidade antiga; estimar **1h–1h30 porta a porta** desde hotel central, por sentido | **Recomendado — meio dia longo/tarde e início da noite.** Já faz parte do roteiro. Comprar ida e volta com antecedência e conferir o último trem; sair da cidade antiga 75–90 min antes do embarque de retorno. |
 | **Hong Kong (somente no Modelo A ou B)** | Macau | Centro Histórico, herança luso-chinesa, templos e arquitetura | Ferry: cerca de 60 min entre terminais, mais acesso urbano, imigração e espera; estimar **1h30–2h porta a porta** por sentido | **Recomendado apenas se Hong Kong for escolhida como base.** É uma alternativa de roteiro, não parte da viagem continental principal. Confirmar último ferry, formalidades de fronteira e regras de entrada para brasileiros. |
 
-### Destinos que não devem ser transformados em bate-voltas neste roteiro
+### Destinos que não devem ser visitados como bate-volta desde outras cidades-base
 
-- **Huanglong e Jiuzhaigou:** não fazer desde Chengdu. A distância, os transfers rodoviários e o tempo útil nos parques justificam as pernoites já previstas na região; visitar os dois em dias separados.
+- **Huanglong e Jiuzhaigou:** não fazer desde Chengdu. Manter três noites em Pengfeng, na região de Jiuzhaigou. Jiuzhaigou ocupa um dia inteiro; Huanglong permanece como bate-volta desde Pengfeng, sem troca de hospedagem. MPV privativo é a opção principal em avaliação pela flexibilidade; ônibus compartilhado/público é alternativa operacionalmente viável, mas exige confirmar o ponto de embarque mais próximo de Pengfeng, horários, retorno e atendimento a estrangeiros.
 - **Chongqing:** é cidade-base final, não excursão desde Zhangjiajie.
 - **Leshan:** embora viável desde Chengdu, permanece opcional e não deve ser acrescentado automaticamente aos três dias da base.
 - **Macau:** só entra se a alternativa com Hong Kong for escolhida; não deve ser somada à rota principal continental sem recalcular o total de dias.
@@ -112,12 +116,12 @@ Esta seção complementa a distribuição de hospedagens. Os tempos são estimat
 - **Zhangjiajie:** manter Furong como excursão já considerada, preferencialmente à tarde e início da noite; os outros dias ficam para o parque florestal e Tianmen Mountain.
 - **Hong Kong/Macau:** não incluídos na contagem de 20 noites do roteiro continental.
 
-**Lógica da rota revisada:** Beijing → Xi’an → Chengdu → região de Huanglong/Jiuzhaigou → retorno logístico por Chengdu → Zhangjiajie (Furong em bate-volta) → Chongqing. A passagem pela região de Huanglong/Jiuzhaigou exige retorno logístico a Chengdu para alcançar a próxima perna com conectividade adequada; esta é a exceção justificada à regra de não repetir cidades. Fora esse retorno operacional, a sequência segue em progressão contínua. A alteração mantém Zhangjiajie no roteiro e evita terminar a viagem em um aeroporto com menos opções internacionais. Chongqing passa a ser a cidade final e o aeroporto preferencial de saída (CKG), ainda como recomendação de planejamento, não como reserva.
+**Lógica da rota revisada:** Beijing → Xi’an → Chengdu (1 noite de conexão) → Pengfeng/Jiuzhaigou e Huanglong (3 noites na mesma hospedagem) → Chengdu (2 noites de visita) → Zhangjiajie (Furong em bate-volta) → Chongqing. A repetição de Chengdu é intencional e limitada a duas estadias: a primeira absorve a conexão entre Xi’an e a estação Huanglongjiuzhai; a segunda permite retornar dos parques e visitar a cidade antes de seguir para Zhangjiajie. Essa solução reduz o risco de conexão e evita uma troca de hotel na região dos parques. Chongqing continua como cidade final e aeroporto preferencial de saída (CKG), ainda como recomendação de planejamento, não como reserva.
 
 ### Observações logísticas das bases
 
 - **Chengdu:** pandas e atrações urbanas permanecem como foco principal. Leshan foi avaliada como bate-volta opcional na seção anterior, mas não entra automaticamente no calendário.
-- **Huanglong e Jiuzhaigou:** a estação ferroviária Huanglongjiuzhai reduz parte do percurso, mas ainda exige traslado rodoviário até as áreas cênicas. Manter pernoites e dias separados para os parques.
+- **Jiuzhaigou/Huanglong:** usar Pengfeng como base única por três noites. Fazer Jiuzhaigou em um dia inteiro e Huanglong em bate-volta, sem bagagem. MPV privativo é a opção principal em avaliação; ônibus compartilhado/público permanece como alternativa, com ofertas atuais de saídas matinais e retorno à tarde, sujeitas à confirmação do ponto de embarque e da grade. Para o MPV, planejar 1h45–2h por sentido de carro como margem conservadora. A estação Huanglongjiuzhai fica a cerca de 2h de Pengfeng por estrada; a tarifa preliminar do MPV está detalhada na seção 10.
 - **Zhangjiajie:** separar dias para o parque florestal e Tianmen Mountain; não concentrar tudo em um único dia. Furong está detalhada na tabela de bate-voltas.
 - **Chongqing:** dois dias completos são uma primeira hipótese; além das atrações urbanas, funciona como cidade final para organizar a saída internacional por CKG.
 
@@ -132,7 +136,7 @@ Classificação preliminar para orientar a pesquisa; não substitui a confirmaç
 | Exército de Terracota (Xi’an) | B+C+E | Transporte público com conexão ou táxi/DiDi; validar trajeto porta a porta | Excursão/guia opcional para combinar com Huaqing Palace | Dia inteiro; priorizar o museu e tratar Huaqing como extensão | Ingresso com passaporte, horários e custos de transporte a confirmar |
 | Chengdu Research Base of Giant Panda Breeding | A/B+E | Transporte urbano e eventual trecho local; validar acesso desde a hospedagem | Guia não obrigatório; transfer apenas se trouxer vantagem prática | Reservar período da manhã e confirmar horários de maior atividade | Ingresso/reserva, horários e regras do centro a confirmar |
 | Jiuzhaigou National Park | B+E | Transfer até a entrada e circulação interna pelos ônibus/shuttles autorizados do parque | Transfer organizado pode ser útil entre estação/hotel/parque; não presumir guia obrigatório | Dedicar um dia inteiro; pernoite regional já previsto | Tarifa sazonal, shuttle, reserva, lotação e funcionamento por clima a confirmar |
-| Huanglong Scenic Area | B+C+E | Transfer rodoviário até a entrada; teleférico e caminhada conforme operação e condição física | Transfer/visita organizada pode reduzir a complexidade logística | Dia próprio; altitude elevada exige ritmo moderado e flexibilidade | Acesso, teleférico, clima, altitude, trilhas e tarifas a confirmar |
+| Huanglong Scenic Area | B+C+E | Transfer rodoviário até a entrada; teleférico e caminhada conforme operação e condição física | MPV privativo como principal opção em avaliação; ônibus compartilhado/público como alternativa se horários e embarque em Jiuzhaigou/Pengfeng forem compatíveis | Dia próprio; altitude elevada exige ritmo moderado e flexibilidade | Confirmar ponto de embarque, horários atuais, retorno, tarifa, teleférico, clima, altitude, trilhas e tempo útil no parque |
 | Zhangjiajie National Forest Park | B+E | Ônibus/shuttles internos, entradas e deslocamentos entre setores; mapear circuito oficial | Guia opcional; transfer pode ajudar entre hotel e entrada | Distribuir em mais de um dia, evitando concentrar setores distantes | Ingressos, validade multi-dia, shuttles, teleféricos e restrições a confirmar |
 | Tianmen Mountain (Zhangjiajie) | B+E | Acesso urbano até estação/entrada e teleférico/ônibus conforme bilhete e circuito | Excursão não presumida como necessária | Reservar um dia separado e confirmar circuito de sentido único | Ingresso com horário, teleférico, escadas e operação climática a confirmar |
 | Furong Ancient Town | B+E | Trem até Furongzhen e transfer local curto, conforme referência já registrada | Transfer local pode facilitar o trecho final | Bate-volta de tarde/início da noite; confirmar último trem de retorno | Trem, entrada da cidade antiga e horários noturnos a confirmar |
@@ -164,8 +168,8 @@ Classificação preliminar para orientar a pesquisa; não substitui a confirmaç
 
 ### Huanglong e Jiuzhaigou
 - Parque Nacional de Jiuzhaigou, em dia próprio.
-- Área cênica de Huanglong, em dia separado.
-- Manter pernoites na região; não fazer essas visitas como bate-volta desde Chengdu.
+- Área cênica de Huanglong, em dia separado, como bate-volta desde Pengfeng; MPV privativo em avaliação como opção principal e ônibus compartilhado/público mantido como alternativa a confirmar.
+- Manter três noites consecutivas em uma única hospedagem em Pengfeng; não fazer os parques como bate-volta desde Chengdu.
 
 ### Zhangjiajie e Furong
 - Zhangjiajie National Forest Park, distribuído por vários dias.
@@ -196,13 +200,13 @@ Calendário indicativo de 25 dias porta a porta, compatível em princípio com a
 | 7 | Xi’an | Trem Beijing–Xi’an e passeio leve no centro. |
 | 8 | Xi’an | Exército de Terracota; Huaqing Palace somente se houver tempo e energia. |
 | 9 | Xi’an | Muralhas, Bairro Muçulmano e patrimônio urbano. |
-| 10 | Chengdu | Trem Xi’an–Chengdu e passeio leve. |
-| 11 | Chengdu | Centro de conservação de pandas, preferencialmente no período da manhã. |
-| 12 | Chengdu | Cultura, gastronomia e atrações urbanas; Leshan permanece opcional. |
-| 13 | Região Huanglong/Jiuzhaigou | Trem/transfer desde Chengdu; chegada e descanso. |
-| 14 | Região Huanglong/Jiuzhaigou | Jiuzhaigou National Park. |
-| 15 | Região Huanglong/Jiuzhaigou | Huanglong Scenic Area, sujeito a clima, altitude e condição física. |
-| 16 | Zhangjiajie | Retorno logístico pela região de Chengdu e deslocamento para Zhangjiajie; **validar conexão real**. Se não for viável no mesmo dia, será necessária noite técnica e novo cálculo do limite de 30 dias. |
+| 10 | Chengdu — 1ª estadia | Trem Xi’an North–Chengdu East (preferir chegada durante a tarde); pernoite próximo à estação para facilitar a saída cedo do dia seguinte. |
+| 11 | Pengfeng / Jiuzhaigou | Trem cedo Chengdu East–Huanglongjiuzhai (janela-alvo 6h–7h) e MPV até Pengfeng; deixar as malas no hotel e descansar. |
+| 12 | Pengfeng / Jiuzhaigou | Dia inteiro no Jiuzhaigou National Park; entrada cedo e retorno a pé ao hotel em Pengfeng. |
+| 13 | Pengfeng / Jiuzhaigou | Bate-volta a Huanglong Scenic Area; MPV privativo como opção principal em avaliação (aprox. 8–9h para estrada e visita). Ônibus compartilhado/público é alternativa, condicionada à confirmação de embarque próximo a Pengfeng, aceitação de passageiros estrangeiros, horários e tempo de visita. Retorno ao mesmo hotel, sem bagagem. |
+| 14 | Chengdu — 2ª estadia | Check-out; MPV até Huanglongjiuzhai (cerca de 2h com margem) e trem à tarde para Chengdu East. |
+| 15 | Chengdu — 2ª estadia | Pandas pela manhã e atrações urbanas/gastronomia no restante do dia. |
+| 16 | Zhangjiajie | Deslocamento Chengdu–Zhangjiajie; comparar trem e voo por tempo porta a porta e confirmar horário real. |
 | 17 | Zhangjiajie | Primeiro setor do parque florestal. |
 | 18 | Zhangjiajie | Segundo setor do parque florestal e trilhas/shuttles. |
 | 19 | Zhangjiajie | Terceiro dia flexível para parque, clima e filas. |
@@ -211,7 +215,7 @@ Calendário indicativo de 25 dias porta a porta, compatível em princípio com a
 | 22 | Chongqing | Atrações urbanas, mirantes e gastronomia. |
 | 23–25 | Em trânsito | Saída de Chongqing e retorno a Recife; considerar duração e conexão protegida. |
 
-**Ajustes necessários antes de fixar datas:** confirmar se a visita a Furong cabe no dia 20 sem conflito com Tianmen; se não, redistribuir os cinco dias de Zhangjiajie. Confirmar também se a conexão regional do dia 16 é realizável sem pernoite extra. A referência de 25 dias mantém margem preliminar dentro do limite, mas não substitui a simulação com voos e horários publicados.
+**Ajustes necessários antes de fixar datas:** confirmar os horários dos trens Xi’an North–Chengdu East, Chengdu East–Huanglongjiuzhai e Huanglongjiuzhai–Chengdu East; confirmar o MPV nos três serviços e a janela útil para Huanglong. A malha publicada em dezembro de 2026 oferece várias partidas diretas, mas os horários de outubro de 2027 ainda não estão disponíveis; comprar somente após confirmar a abertura de vendas no 12306. Comparar Chengdu–Zhangjiajie por tempo porta a porta, incluindo acesso ao aeroporto/estação, bagagem e risco de conexão. Confirmar se Furong cabe no dia 20 sem conflito com Tianmen; se não, redistribuir os cinco dias de Zhangjiajie. A referência de 25 dias mantém margem preliminar dentro do limite, mas não substitui a simulação com voos e horários publicados.
 
 ## 9. Mapas e referências visuais
 
@@ -219,7 +223,10 @@ Calendário indicativo de 25 dias porta a porta, compatível em princípio com a
 Os mapas abaixo servem para visualizar os agrupamentos; não substituem a validação de horários e rotas de transporte.
 
 - [Mapa do eixo Beijing – Xi’an](https://www.google.com/maps/dir/?api=1&origin=Beijing%2C%20China&destination=Xi%27an%2C%20Shaanxi%2C%20China)
-- [Mapa do eixo Chengdu – Huanglongjiuzhai – Jiuzhaigou](https://www.google.com/maps/search/?api=1&query=Chengdu%2C%20Huanglongjiuzhai%20Railway%20Station%2C%20Jiuzhaigou%2C%20Huanglong%2C%20China)
+- [Mapa do eixo Chengdu – Huanglongjiuzhai – Pengfeng/Jiuzhaigou](https://www.google.com/maps/search/?api=1&query=Chengdu%2C%20Huanglongjiuzhai%20Railway%20Station%2C%20Pengfeng%20Village%2C%20Jiuzhaigou%2C%20China)
+- [Transfer estação Huanglongjiuzhai → Pengfeng](https://www.google.com/maps/dir/?api=1&origin=Huanglongjiuzhai%20Railway%20Station%2C%20China&destination=Pengfeng%20Village%2C%20Jiuzhaigou%2C%20China)
+- [Bate-volta Pengfeng → Huanglong → Pengfeng](https://www.google.com/maps/dir/?api=1&origin=Pengfeng%20Village%2C%20Jiuzhaigou%2C%20China&destination=Pengfeng%20Village%2C%20Jiuzhaigou%2C%20China&waypoints=Huanglong%20National%20Scenic%20Area%2C%20China)
+- [Transfer Pengfeng → estação Huanglongjiuzhai](https://www.google.com/maps/dir/?api=1&origin=Pengfeng%20Village%2C%20Jiuzhaigou%2C%20China&destination=Huanglongjiuzhai%20Railway%20Station%2C%20China)
 - [Mapa do eixo Zhangjiajie – Furong – Chongqing](https://www.google.com/maps/dir/?api=1&origin=Zhangjiajie%2C%20Hunan%2C%20China&destination=Chongqing%2C%20China&waypoints=Furong%20Town%2C%20Hunan%2C%20China)
 - [Atrações de Beijing](https://www.google.com/maps/search/?api=1&query=Forbidden%20City%2C%20Temple%20of%20Heaven%2C%20Summer%20Palace%2C%20Beijing%2C%20China)
 - [Atrações de Zhangjiajie](https://www.google.com/maps/search/?api=1&query=Tianmen%20Mountain%2C%20Zhangjiajie%20National%20Forest%20Park%2C%20Golden%20Whip%20Stream%2C%20China)
@@ -262,8 +269,11 @@ As imagens não foram alteradas. As licenças CC BY exigem atribuição; CC BY-S
 |---|---|---|
 | Beijing → Xi’an | Trem de alta velocidade em torno de 4h10 no serviço mais rápido consultado | Comparar estação de partida/chegada e tempo até a hospedagem. |
 | Xi’an → Chengdu | Trem de alta velocidade em torno de 3h05 no serviço mais rápido consultado | Boa ligação ferroviária; confirmar serviço e tarifa na data. |
-| Chengdu → Huanglongjiuzhai | Trem de alta velocidade em torno de 1h40 até a estação | A estação não fica dentro dos parques; incluir transfer rodoviário e pernoites. |
-| Região de Jiuzhaigou → Chengdu | A confirmar na data | Retornar por Chengdu após os parques; incluir transfer rodoviário entre Jiuzhaigou/Huanglong e a estação, além da margem para embarque. |
+| Xi’an North → Chengdu East | Trem direto de alta velocidade; referências atuais de cerca de **3h05–4h** nos serviços mais rápidos/usuais consultados | Preferir chegada em Chengdu durante a tarde e pernoite perto da estação Chengdu East, pois o próximo trecho será cedo. Confirmar estação exata, horário e tarifa na data. |
+| Chengdu East → Huanglongjiuzhai | Trem direto; referências atuais de **1h39 no serviço mais rápido**, com vários serviços entre cerca de 1h40 e 2h30 | Sair cedo (janela-alvo de 6h–7h) para chegar à estação regional pela manhã e seguir de MPV até Pengfeng. Os horários citados são amostras de 2026, não horários de outubro de 2027. |
+| Estação Huanglongjiuzhai → Pengfeng | MPV privativo; reservar **cerca de 2h** para o trajeto, sujeito a trânsito e condições rodoviárias | Tarifa preliminar: ¥460 por veículo na tabela pública de 2026; confirmar preço 2027, bagagem, ponto de encontro e extras. |
+| Pengfeng → Huanglong → Pengfeng | **Principal em avaliação: MPV privativo** de ida e volta, com espera durante a visita. **Alternativa: ônibus compartilhado/público** entre a região de Jiuzhaigou e Huanglong. | MPV: tarifa preliminar ¥810 por veículo; referência rodoviária de 1h30–1h35 por sentido, mas planejar 1h45–2h; reservar 4h30–5h para a visita e aproximadamente 8–9h para o dia inteiro. Confirmar espera, pedágios, estacionamento e hora extra. Ônibus: páginas consultadas em dezembro de 2026 continuam anunciando a ligação direta e serviços compartilhados entre hotéis de Jiuzhaigou e Huanglong. A referência direta publicada em 2024 indicava 07h40–10h, cerca de 5h de visita e retorno 15h30; a Ctrip descreve saídas de hotéis entre 07h e 09h e 4–5h no parque, com retorno entre 14h e 17h conforme serviço. A Ctrip alerta que ônibus regulares usam pontos fixos e que passageiros estrangeiros devem contatar o atendimento antes da compra. Confirmar ponto acessível a partir do hotel em Pengfeng, idioma/atendimento, horários e preço de outubro de 2027. |
+| Pengfeng → estação Huanglongjiuzhai → Chengdu East | MPV privativo até a estação + trem para Chengdu | Tarifa preliminar do transfer: ¥460 por veículo; planejar cerca de 2h de estrada e deixar margem para check-out, trânsito, bagagem e antecedência de embarque. Um trem no meio/fim da tarde é preferível a uma conexão apertada. Os horários de retorno publicados em 2026 incluem serviços de tarde, mas devem ser reconfirmados. |
 | Chengdu → Zhangjiajie | A comparar sem preferência automática por avião | Primeiro testar alternativas ferroviárias/rodoviárias e sua duração porta a porta. Recomendar voo direto apenas se economizar mais de 4 horas, se a alternativa terrestre diurna superar 8 horas, se a noturna superar 12 horas ou se os custos totais forem muito próximos. Se só houver voo com uma conexão, sinalizar como exceção e detalhar o risco. |
 | Zhangjiajie → Furong → Zhangjiajie | Trem direto Zhangjiajie West–Furongzhen em cerca de 23–30 min por trecho; táxi/transfer local de 10–15 min | Bate-volta definido como modelo-base. A distância rodoviária é de aproximadamente 80 km; somar acesso às estações, espera e transfer. Confirmar último trem de volta e horários noturnos. |
 | Furong / Zhangjiajie → Chongqing | Trem de alta velocidade direto disponível em horários publicados; exemplos consultados em torno de 2h05–2h46 | Confirmar estação de partida, chegada em Chongqing East, frequência e horários para a data escolhida. Esse deslocamento posiciona Chongqing como última base. |
@@ -297,13 +307,13 @@ Os tempos são referências de horários publicados em 2026, não horários gara
 |---|---:|---:|---:|
 | Beijing | 4 | 600–900 | 2.400–3.600 |
 | Xi’an | 3 | 350–550 | 1.050–1.650 |
-| Chengdu | 3 | 400–650 | 1.200–1.950 |
-| Região Huanglong/Jiuzhaigou | 3 | 500–800 | 1.500–2.400 |
+| Chengdu (duas estadias) | 3 (1 + 2) | 400–650 | 1.200–1.950 |
+| Pengfeng / Jiuzhaigou | 3 | 500–800 | 1.500–2.400 |
 | Zhangjiajie/Wulingyuan | 5 | 400–650 | 2.000–3.250 |
 | Chongqing | 2 | 450–700 | 900–1.400 |
 | **Total estimado** | **20** |  | **9.050–14.250** |
 
-A faixa considera hotéis confortáveis e não luxo. A região de Jiuzhaigou/Huanglong pode ter oferta mais limitada e variação relevante de preço; confirmar localização e transfer do hotel para os parques.
+A faixa considera hotéis confortáveis e não luxo. Para os três pernoites na região, a base de busca passa a ser Pengfeng, com a mesma hospedagem nas três noites. Confirmar tarifa, disponibilidade, localização exata e transfer do hotel para Jiuzhaigou e Huanglong.
 
 ### Custos terrestres e atividades — duas pessoas
 
@@ -311,7 +321,7 @@ A faixa considera hotéis confortáveis e não luxo. A região de Jiuzhaigou/Hua
 |---|---|---:|
 | Hospedagem | 20 noites, quarto duplo | 9.050–14.250 |
 | Alimentação | 25 dias, duas pessoas, refeições locais e algumas refeições melhores | 7.000–10.000 |
-| Trens intermunicipais e transporte regional | Beijing–Xi’an, Xi’an–Chengdu, Chengdu–Huanglong/Jiuzhaigou e retorno, Zhangjiajie–Chongqing, Furong e transfers regionais; Chengdu–Zhangjiajie a definir pelo critério modal | 4.500–6.500 |
+| Trens intermunicipais e transporte regional | Beijing–Xi’an, Xi’an–Chengdu, Chengdu–Huanglongjiuzhai e retorno, Zhangjiajie–Chongqing, Furong e transfers regionais; inclui como referência preliminar ¥1.730 para os três serviços de MPV em Jiuzhaigou/Huanglong; Chengdu–Zhangjiajie a definir pelo critério modal | 4.500–6.500 |
 | Ingressos e atrações | Cidade Proibida, Templo do Céu, Palácio de Verão, Grande Muralha/Mutianyu, Exército de Terracota, pandas, Jiuzhaigou, Huanglong, Zhangjiajie National Forest Park, Tianmen e Furong, com alguns teleféricos/elevadores | 3.800–5.000 |
 | Transporte urbano e transfers locais | Metrô, ônibus, táxis/DiDi, estações, aeroportos e acessos a atrações | 1.500–2.500 |
 | Seguro, internet, lavanderia e despesas diversas | Estimativa para duas pessoas | 2.000–3.500 |
@@ -326,6 +336,8 @@ A faixa considera hotéis confortáveis e não luxo. A região de Jiuzhaigou/Hua
 | **Total preliminar** | **R$ 49.840–71.740** |
 | Reserva de segurança de 10% | **R$ 4.980–7.170** |
 | **Orçamento recomendado para duas pessoas** | **R$ 54.800–78.900** |
+
+**Transfer privativo Jiuzhaigou/Huanglong — estimativa operacional:** tabela pública de 2026 consultada em 12/12/2026: estação Huanglongjiuzhai → Pengfeng ¥460; bate-volta Pengfeng–Huanglong–Pengfeng ¥810; Pengfeng → estação Huanglongjiuzhai ¥460; total **¥1.730 por veículo**. A tabela indica MPV executivo de 7 lugares (Buick GL8 ou similar), capacidade publicada de até 6 passageiros e 4 malas de 24 polegadas. A referência inclui motorista e combustível; pedágios e estacionamento podem ser extras. É uma estimativa indicativa de 2026, não uma cotação formal nem tarifa garantida para outono de 2027. O valor está considerado dentro da provisão atual de transporte regional, sem somá-lo novamente; verificar se a faixa total continua suficiente após a cotação formal.
 
 **Câmbio de referência:** 1 CNY ≈ R$ 0,856, referência consultada em 10/12/2026; taxa indicativa, não taxa garantida para 2027. Com esse câmbio, os gastos estimados em território chinês equivalem a aproximadamente R$ 23.840–35.740. Somados à provisão aérea de R$ 26.000–36.000, o total-base fica em cerca de R$ 49.840–71.740; com 10% de segurança, o orçamento recomendado arredondado é **R$ 54.800–78.900 para duas pessoas**. A provisão de passagens internacionais é uma reserva de planejamento, não uma cotação confirmada para o itinerário open jaw REC–Beijing / Chongqing–REC. As ofertas públicas consultadas não permitem confirmar hoje uma tarifa completa e protegida para essas datas/trechos; cotar novamente quando a janela de venda estiver aberta e verificar cada conexão segundo a regra de vistos.
 
@@ -422,6 +434,11 @@ A faixa considera hotéis confortáveis e não luxo. A região de Jiuzhaigou/Hua
 - Custos diários e orçamento por padrão de viagem: https://thechinaatlas.com/en/china-trip-cost ; https://www.go2chinatours.com/travel-info/china-travel-budget-cost-breakdown-2026/
 - Tarifas ferroviárias Beijing–Xi’an e Xi’an–Chengdu: https://www.travelchinaguide.com/china-trains/beijing-xian-highspeed.htm ; https://www.travelchinaguide.com/china-trains/high-speed/xian-chengdu.htm
 - Chengdu–Zhangjiajie: alternativas de trem com conexão e voo sazonal: https://www.travelchinaguide.com/cityguides/chengdu-to-zhangjiajie.htm
+- SwiftChauffeur China — tabela pública de tarifas para transfers privativos em Jiuzhaigou, consultada em 12/12/2026: https://www.chengduzuche.com/en/cities/jiuzhaigou (referência de ¥460 + ¥810 + ¥460 para MPV; reconfirmar preço, inclusões e disponibilidade para 2027).
+- Trem Chengdu–Huanglongjiuzhai e retorno — horários de referência consultados em dezembro de 2026: https://www.travelchinaguide.com/china-trains/chengdu-jiuzhaigou.htm (serviços e tarifas mudam; consultar 12306 na abertura de vendas).
+- Trem Xi’an–Chengdu — horários e duração de referência, atualização de 3/12/2026: https://www.travelchinaguide.com/china-trains/high-speed/xian-chengdu.htm.
+- Jiuzhaigou–Huanglong — percurso rodoviário de referência: https://www.rome2rio.com/s/Jiuzhaigou-Scenic-Spot/Huanglong-Scenic-and-Historic-Interest-Area; notícia da abertura do serviço direto em 2024: https://cbgc.scol.com.cn/news/4827975; página de transporte atualizada da China Discovery (consulta em 12/12/2026; operador turístico): https://www.chinadiscovery.com/tour-jiuzhaigou/jiuzhaigou-transportation/jiuzhaigou-to-huanglong.html; oferta Ctrip com embarques em hotéis/pontos fixos, permanência de 4–5h e aviso para estrangeiros (consulta em 12/12/2026): https://huodong.ctrip.com/ottd-activity/dest/t110286443.html; listagem de bilhetes e horários na LY.com (consulta em 12/12/2026): https://m.ly.com/scenery_1/detail/?ch=1000%2C1009%2C1013&from=%3Frefid%3D313643637&if=33333333&of=30000000&refid=313643637&sceneryId=8366.
+- China Railway 12306 — FAQ oficial sobre bilhetes nominais e passaporte estrangeiro: https://www.12306.cn/en/faq.html?item=2.
 - Calendário oficial de feriados chineses de 2027 (Golden Week, 1–7 outubro): https://www.danyoungcpa.com/wp-content/uploads/2026/11/notice-of-the-general-office-of-the-state-council-of-china-the-prc-on-the-arrang-495fde47.pdf
 - Ingressos e valores de referência dos parques de Zhangjiajie: https://www.cn-zhangjiajie.com/view-1-4736 ; https://www.zhangjiajieprivateguide.com/plan/tickets-and-prices/
 - Jiuzhaigou — tarifas sazonais de novembro de 2026: https://www.eastchinatrip.com/china-attraction-tickets/aba-prefecture-attraction-tickets/jiuzhaigou-national-park-tickets/
@@ -475,7 +492,7 @@ As opções abaixo são modelos alternativos ao roteiro principal, não acrésci
 **Pendências prioritárias antes de transformar o estudo em roteiro fechado:**
 1. Confirmar a janela sazonal representativa e revalidar o calendário oficial de feriados de 2027.
 2. Simular voos REC–Beijing / Chongqing–REC, preferindo bilhete protegido e conexões compatíveis com as regras de visto para brasileiros.
-3. Validar a ligação Jiuzhaigou/Huanglong–Chengdu–Zhangjiajie e a necessidade de pernoite técnica.
+3. Confirmar os horários dos trens Xi’an–Chengdu, Chengdu–Huanglongjiuzhai e Huanglongjiuzhai–Chengdu; a divisão de Chengdu em 1 + 2 noites reduz o risco de conexão, mas depende dos horários publicados.
 4. Comparar Chengdu–Zhangjiajie por tempo porta a porta, custo, frequência, conforto e risco, aplicando os critérios modais da Skill.
 5. Confirmar horários de Furong e último trem de retorno; decidir a distribuição de Tianmen e parque florestal em Zhangjiajie.
 6. Pesquisar hospedagens que atendam aos requisitos obrigatórios de quarto e banheiro privativos, localização prática e conforto; não há shortlist validada.
@@ -483,9 +500,13 @@ As opções abaixo são modelos alternativos ao roteiro principal, não acrésci
 8. Validar contatos de emergência, representação consular, regras de entrada e cuidados culturais em fontes oficiais.
 9. Decidir somente depois se Hong Kong/Macau ou Xangai merecem avançar como extensão ou viagem independente.
 
+**Validações adicionais desta revisão:** cotação formal do MPV para os três serviços (preço fechado, pedágios, estacionamento, combustível, espera, hora extra, bagagem, modelo do veículo, comunicação do motorista, pagamento e cancelamento); duração porta a porta e tempo útil no bate-volta a Huanglong, incluindo teleférico/shuttle, ingresso, clima, altitude e condições da estrada; hospedagem compatível em Pengfeng; horários de Furong e último trem; comparação Chengdu–Zhangjiajie por tempo porta a porta, custo, frequência, bagagem e risco de conexão.
+
 **Decisões preservadas:** outono/2027 permanece como período principal em estudo; rota continental e 20 noites permanecem como hipótese-base; Chongqing continua como última base e aeroporto preferencial; Furong permanece bate-volta desde Zhangjiajie; Leshan continua opcional; Hong Kong/Macau e Xangai continuam alternativas, sem aprovação ou reserva.
 
 ## 16. Histórico de alterações
+
+- **12/12/2026 — sequência Xi’an → parques e transporte local:** roteiro reorganizado para uma noite de conexão em Chengdu após Xi’an, três noites consecutivas em Pengfeng para Jiuzhaigou/Huanglong e duas noites em Chengdu após os parques. Jiuzhaigou permanece com um dia inteiro; Huanglong passa a ser bate-volta desde Pengfeng, sem troca de hotel. Incluída como estimativa, não reserva, a opção de MPV privativo de 7 lugares para estação–hotel, bate-volta a Huanglong e hotel–estação, total preliminar ¥1.730 por veículo (tabela pública 2026); pedágios, estacionamento e tarifa 2027 pendentes. A alternativa de ônibus compartilhado/público para Jiuzhaigou–Huanglong também fica registrada. A pesquisa de dezembro de 2026 encontrou ofertas atuais e indicação de embarque em hotéis/pontos fixos, mas ainda será necessário confirmar com a hospedagem o ponto acessível desde Pengfeng e consultar o operador sobre atendimento a estrangeiros e horários de outubro de 2027. Distribuição total de 20 noites preservada; hospedagem e cotação formal permanecem a validar.
 
 
 - **10/12/2026:** agrupamento revisto a pedido do usuário. Beijing, Xi’an, Chengdu, Huanglong, Jiuzhaigou, Chongqing, Zhangjiajie e Furong passam a compor a viagem principal em estudo. Shanghai, Guangzhou, Hong Kong e Macau permanecem como opções extras despriorizadas. Estimativa preliminar ajustada para 24–27 dias, ainda sujeita à validação do limite de 30 dias desde Recife.
