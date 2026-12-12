@@ -239,7 +239,7 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 
 ![Porto antigo de Montreal e a capela Notre-Dame-de-Bon-Secours](https://commons.wikimedia.org/wiki/Special:FilePath/Montreal_Old_Port.jpg?width=960)
 
-*O Vieux-Port ajuda a contextualizar a área histórica de Montreal — fotografia de Ab78651-11, [origem](https://commons.wikimedia.org/wiki/File:Montreal_Old_Port.jpg), licença a reconfirmar na página de origem antes da publicação definitiva. Consulta: 12/12/2026.*
+*O Vieux-Port ajuda a contextualizar a área histórica de Montreal — fotografia de Ab78651-11, [origem](https://commons.wikimedia.org/wiki/File:Montreal_Old_Port.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
 
 
 
