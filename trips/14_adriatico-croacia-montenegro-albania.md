@@ -85,8 +85,8 @@ A sequência Tirana → Shkodër → Kotor → Dubrovnik → Split → Zadar →
 
 **Estimativa preliminar recalculada para duas pessoas:**
 
-- **Maio–junho/2027:** **R$ 45.000–67.500** para o casal.
-- **Setembro/2027:** **R$ 46.000–69.000** para o casal.
+- **Maio–junho/2027:** **R$ 42.500–63.500** para o casal.
+- **Setembro/2027:** **R$ 43.500–65.000** para o casal.
 - Valores incluem 19 noites, alimentação, transporte público, atrações previstas, seguro, despesas diversas, voos open-jaw estimados e contingência de 10%. Não são cotações nem reservas.
 
 Setembro permanece a janela principal por maior probabilidade de operação costeira ainda ativa. Maio–junho pode reduzir um pouco hospedagem e ingresso de Plitvice, mas tem maior risco de grade sazonal reduzida em barcos e excursões. A diferença financeira estimada é pequena diante da incerteza das tarifas aéreas; não há razão econômica suficiente para substituir setembro neste momento. A faixa deve ser atualizada quando houver datas e voos concretos.
@@ -393,7 +393,7 @@ O antigo calendário de 22 dias com entrada em Veneza e saída por Tirana está 
 - O padrão de hospedagem permanece quarto e banheiro privativos dentro da unidade, boa localização, limpeza e avaliações recentes. Não reduzir esses requisitos para caber na faixa inferior.
 
 #### Leitura de custo-benefício
-Maio–junho pode ficar cerca de R$1.000–2.000 abaixo de setembro no cenário central, principalmente por hospedagem e ingresso de Plitvice. A vantagem não é robusta: a operação de ferries, passeios e ônibus pode ter menor frequência no início da temporada. Setembro continua sendo o cenário preferencial; não há confirmação de que maio/junho seja melhor no custo total após considerar voos e serviços.
+Maio–junho pode ficar cerca de R$1.000–1.500 abaixo de setembro no cenário central, principalmente por hospedagem e ingresso de Plitvice. A vantagem não é robusta: a operação de ferries, passeios e ônibus pode ter menor frequência no início da temporada. Setembro continua sendo o cenário preferencial; não há confirmação de que maio/junho seja melhor no custo total após considerar voos e serviços.
 
 
 
@@ -466,6 +466,20 @@ O número **112** é indicado para emergências na Itália, Eslovênia, Croácia
 ### 17. Fontes consultadas e itens a reconfirmar
 
 #### Fontes consultadas e itens a reconfirmar
+
+### Fontes usadas no recálculo de custos — consulta em 12/12/2026
+- [Croatia-Hrvatska — preços de hospedagem 2027 por mês e região](https://www.croatia-hrvatska.eu/accommodation-prices/): referência indicativa para apartamentos de duas pessoas na Croácia; média publicada de €70 em maio e €76 em setembro, sem substituir cotação por cidade e propriedade.
+- [Parque Nacional dos Lagos de Plitvice — tabela oficial de preços 2026](https://np-plitvicka-jezera.hr/en/plan-your-visit/istrazite-jezera/price-list/): €23 por adulto na faixa abril–maio e €40 na faixa junho–setembro; usar apenas como referência até publicação da tabela 2027.
+- [AlbaniaTravel — custos e orçamentos diários na Albânia](https://albaniatravel.org/plan-your-trip/how-much-does-albania-cost/): base de custo de hospedagem, alimentação e atividades em faixa intermediária; estimativa de 2026.
+- [Travel to Montenegro — preços e orçamento](https://traveltomontenegro.com/en/blog/montenegro-prices-and-budget): referência de faixa intermediária e diferença sazonal de hospedagem na costa; estimativa de 2026.
+- [BudgetYourTrip — custos médios de Kotor](https://www.budgetyourtrip.com/montenegro/kotor): dados reportados de hospedagem dupla; dispersão alta conforme temporada e propriedade.
+- [Visit Slovenia — orçamento de viagem 2026](https://visitslovenia.com/slovenia/travel-guides/slovenia-faq/is-slovenia-expensive-a-realistic-2026-trip-cost-and-budget-guide): referência para Ljubljana, alimentação e atrações; não é cotação de hotel.
+- [Arriva — Dubrovnik–Split](https://www.arriva.com.hr/en-us/bus-dubrovnik-split): consulta atual exibia €18,90 em tarifa promocional e €32 de tarifa padrão para exemplo próximo; não projetar como preço garantido para setembro/2027.
+- [Intercitypass — Zadar–Ljubljana](https://intercitypass.com/en/bus-schedule/zadar/ljubljana): consulta de dezembro/2026 exibia tarifas desde €21,49 e viagem direta de aproximadamente 6h11–6h15; confirmar a grade de setembro/2027.
+- [Trip.com — Recife–Tirana](https://br.trip.com/flights/recife-to-tirana/airfares-rec-tia/): referência de tarifa só ida desde R$3.738 nos próximos três meses; não corresponde a setembro/2027.
+- [Lufthansa — Veneza–Recife](https://www.lufthansa.com/lhg/br/en/o-d/cy-cy/venice-recife): página de ofertas mostrava setembro/2027 a partir de €979 por viajante; confirmar datas, tipo de tarifa, bagagem e se o itinerário é comparável ao open-jaw.
+- [Expedia — Veneza–Recife](https://www.expedia.com.br/lp/voos/vce/rec/veneza-para-recife): exemplo publicado para maio/2027; tarifas variam e a página pode exibir ida e volta, portanto não foi tratada como preço de trecho simples.
+- [Banco Central Europeu — referência EUR/BRL](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-brl.en.html): €1 = R$6,2078 em 11/12/2026, usado apenas para converter o orçamento indicativo.
 
 ### Transporte terrestre
 - [Arriva — Zadar–Plitvice](https://www.arriva.com.hr/en-us/bus-zadar-plitvicka-jezera): publica serviços entre Zadar e Plitvice e duração média próxima de 2h50; conferir horários de ida e volta na data escolhida.
@@ -549,8 +563,8 @@ O número **112** é indicado para emergências na Itália, Eslovênia, Croácia
 - [ ] Confirmar ferry Split–Dubrovnik e manter ônibus como alternativa.
 - [ ] Cotar hospedagem em todas as bases com quarto/banheiro privativos, preço total e avaliação recente.
 - [ ] Decidir se Bled, Perast, Budva, Krujë e Theth entram de fato no roteiro; são opcionais.
-- [ ] Recalcular alimentação e orçamento total conforme número final de dias, noites, aeroporto e bilhetes.
-- [ ] Recalcular duração porta a porta com todos os voos e noites técnicas; comprovar limite de 30 dias.
+- [x] Recalcular preliminarmente alimentação e orçamento para 19 noites, duas pessoas e cenário REC–TIA / VCE–REC, com contingência de 10%; atualizar quando houver cotações de voos e hospedagens para datas exatas.
+- [ ] Confirmar a duração porta a porta de 22–24 dias com voos reais e incluir eventual noite técnica; comprovar o limite de 30 dias.
 - [ ] Validar documentos, ETIAS, EES, seguro, contatos consulares e emergências.
 - [ ] Adicionar fotografias somente com licença e créditos verificados.
 
