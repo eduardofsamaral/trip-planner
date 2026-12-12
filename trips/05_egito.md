@@ -35,21 +35,39 @@ Os tempos são estimativas por sentido, da hospedagem até a entrada/área de vi
 | Cidade-base | Destino / bate-volta | Foco | Tempo estimado por sentido | Avaliação |
 |---|---|---|---|---|
 | **Cairo/Gizé** | Saqqara + Mênfis | Necrópole de Saqqara, pirâmide de Djoser, sítios funerários e vestígios da antiga capital de Mênfis | Estimar **1h–1h30 porta a porta** por sentido desde hotel central, conforme trânsito e localização da hospedagem | **Recomendado — dia inteiro.** Já está previsto no calendário. Contratar motorista/guia com percurso e preço definidos; a combinação por transporte público tende a consumir muito tempo. |
-| **Aswan** | Abu Simbel | Templos de Ramsés II e Nefertari, Patrimônio Mundial da Núbia | Estrada: cerca de **3–3h30 por sentido** (280–300 km); estimar 3h30–4h porta a porta incluindo saída do hotel e controles | **Recomendado, mas cansativo — dia inteiro longo (10–12 h).** Já está previsto. Excursão/transfer organizado é a opção mais simples; sair muito cedo, levar passaporte e reconfirmar instruções locais. Uma noite em Abu Simbel é alternativa para reduzir o esforço. |
+| **Aswan** | Abu Simbel — somente por avião, se houver voo adequado | Templos de Ramsés II e Nefertari, Patrimônio Mundial da Núbia | Voo de cerca de **45 min** por trecho, mais transfer entre aeroporto e templos; a jornada completa costuma ocupar 5–7 h | **Bate-volta condicional — sazonal (E).** Só manter como visita no mesmo dia se houver voos de ida e volta confirmados para a data, tempo suficiente no sítio e margem operacional. A opção rodoviária não é bate-volta elegível: excede 3 h por sentido. |
 | **Luxor** | Dendera — Templo de Hathor | Templo muito bem preservado, teto pintado, capelas e criptas | Cerca de **1h–1h30 por sentido** por estrada; estimar até 1h30 porta a porta | **Opcional — meio dia longo ou dia leve.** Tem valor arqueológico alto, mas não está incluído no calendário atual de 3 noites em Luxor, que já reserva dias para as margens leste e oeste. Incluir apenas substituindo uma visita local ou acrescentando uma noite. |
 | **Luxor (alternativa longa)** | Abydos + Dendera | Templo de Seti I, relevos e lista real de Abydos, além do Templo de Hathor em Dendera | Abydos: cerca de 2h30–3h por estrada por sentido; circuito combinado exige aproximadamente **10–11 h porta a porta** | **Possível, porém muito cansativo — dia inteiro.** Não recomendado na versão atual de 3 noites em Luxor. Só considerar com interesse arqueológico específico e após validar permissões, pontos de controle, horários e segurança. |
+
+### Atrações por modalidade de acesso e excursões específicas
+
+Classificação aplicada apenas às atrações deste roteiro: **A** — transporte público e caminhada; **B** — transporte público com conexão ou último trecho local; **C** — excursão recomendada, mas não obrigatória; **D** — serviço especializado praticamente necessário; **E** — operação sazonal, clima, reserva ou horário condicionante. A classificação não substitui a validação de horários e segurança.
+
+| Base / atração | Classe | Acesso autônomo | Excursão ou serviço | Tempo útil e observações | Pendências |
+|---|---|---|---|---|---|
+| Cairo — Museu Egípcio/Tahrir, centro histórico e Khan el-Khalili | A/B | Metrô, caminhada em trechos curtos e transporte por aplicativo para ligações menos práticas | Guia opcional para contexto histórico | Meio dia a dia inteiro, conforme combinação; evitar atravessar a cidade repetidamente | Conferir dias/horários e acessos vigentes |
+| Gizé — Pirâmides e Esfinge; Grande Museu Egípcio | B | Transporte urbano até a área, com último trecho por táxi/aplicativo ou transfer | Guia opcional; transfer facilita agrupar os dois locais | Dia inteiro se combinados; trânsito entre Gizé e o museu pode alterar o tempo disponível | Confirmar portões, ingressos com horário e logística de retorno |
+| Saqqara e Mênfis | C | Possível com combinação de transporte, mas pouco eficiente para visitar os sítios no mesmo dia | Motorista/guia ou excursão com preço e inclusões definidos | Dia inteiro; já previsto como excursão desde Cairo | Confirmar roteiro, entradas, espera, preço e cancelamento |
+| Luxor — Karnak e Templo de Luxor | A/B | Táxi/aplicativo e caminhada apenas nos trechos próximos; transporte público local pode exigir adaptação | Guia opcional para interpretação | Meio dia a dia leve; visitar cedo ou no fim da tarde conforme calor e horários | Confirmar horários e bilhetes |
+| Luxor — Vale dos Reis, Hatshepsut e Colossos de Memnon | C | Ferry e táxis podem funcionar, mas exigem coordenação entre sítios na margem oeste | Motorista/guia por meio período ou dia inteiro é a opção prática | Dia inteiro ou manhã longa; começar cedo e agrupar por margem | Confirmar ingressos, tumbas especiais, travessia e preço do veículo |
+| Dendera desde Luxor | C | Transporte público não é a opção mais simples para uma visita com tempo útil | Carro/guia ou excursão com retorno definido | Meio dia longo; estimativa atual de até 1h30 por sentido, sujeita a trânsito e controles | Confirmar permissões, operação, duração e segurança |
+| Abydos + Dendera desde Luxor | D | Não recomendado como deslocamento independente improvisado | Excursão privada/operador especializado | Dia inteiro muito longo; Abydos pode aproximar-se ou ultrapassar 3 h por sentido | Só reavaliar com interesse arqueológico prioritário e confirmação de rota/segurança |
+| Aswan — Philae | B | Transporte até a marina e barco local até a ilha | Barco/transfer local organizado; guia opcional | Meio dia, incluindo embarque e visita | Confirmar ponto de embarque, tarifa e horários |
+| Aswan — passeio pelo Nilo e vilarejos núbios | C | Algumas partes podem ser feitas independentemente, mas dependem de barco e acesso local | Barqueiro/operador local com preço e retorno combinados | Meio dia; evitar aceitar transporte informal sem preço claro | Confirmar operador, duração, inclusões e ponto de retorno |
+| Abu Simbel desde Aswan — voo | E | Não é acesso terrestre autônomo; depende de voo sazonal e transfer local | Bilhete aéreo e transfer aeroporto–templos, reservados separadamente ou em pacote | Pode viabilizar visita no mesmo dia; voos de cerca de 45 min por trecho e permanência de aproximadamente 1h30–2h no sítio | Confirmar operação na data, ida e volta, bagagem, transfer, cancelamento e margem |
+| Abu Simbel desde Aswan — estrada | D | Não tratar como bate-volta independente | Excursão/transfer terrestre organizado; **somente com pernoite no destino** para cumprir a regra do projeto | Cerca de 280–300 km e 3–3h30 por sentido; a jornada de ida e volta no mesmo dia não atende ao limite de 3 h | Confirmar operador, condições da estrada, checkpoints, passaporte, hospedagem e retorno |
 
 ### Destinos que não devem ser bate-voltas neste roteiro
 
 - **Edfu e Kom Ombo:** são mais lógicos como paradas de passagem no deslocamento Luxor–Aswan ou como excursões incluídas em cruzeiro pelo Nilo; não duplicar como ida e volta desde Luxor ou Aswan sem redesenhar o transporte.
-- **Abu Simbel:** permanece como excursão desde Aswan no plano-base; uma noite no local é alternativa logística, não uma nova cidade-base obrigatória.
+- **Abu Simbel:** não classificar o percurso rodoviário Aswan–Abu Simbel como bate-volta, pois excede 3 horas por sentido. A visita aérea no mesmo dia é apenas uma possibilidade condicionada à malha sazonal; a alternativa terrestre deve ser organizada com pernoite em Abu Simbel.
 - **Cairo, Luxor e Aswan:** mantêm hospedagens próprias; não devem ser convertidas em excursões umas das outras.
 
 ### Aplicação ao calendário atual
 
 - **Dia 5 — Cairo/Gizé:** manter Saqqara + Mênfis como bate-volta de dia inteiro.
 - **Dia 9 — Luxor:** manter a margem oeste (Vale dos Reis, Hatshepsut e Colossos) como plano atual; Dendera não está incluída.
-- **Dia 12 — Aswan:** manter Abu Simbel como excursão de dia inteiro, sem combinar com deslocamento longo ou voo.
+- **Dia 12 — Aswan / Abu Simbel:** manter como decisão pendente. A versão rodoviária exige pernoite em Abu Simbel; a versão aérea pode caber no mesmo dia somente se os voos e transfers forem confirmados. Não considerar a excursão rodoviária compartilhada como bate-volta elegível.
 - **Dendera / Abydos:** opções adicionais em pesquisa, não acrescentadas às noites ou ao calendário-base.
 
 
@@ -131,12 +149,12 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 
 ### 6. Aswan → Abu Simbel → Aswan
 
-- Abu Simbel fica a aproximadamente 280–300 km de Aswan. Por estrada, planejar cerca de **3–3,5 h por trecho**, além do tempo de visita, paradas e procedimentos locais; o bate-volta ocupa boa parte do dia.
-- A opção mais simples costuma ser excursão compartilhada ou transfer privado organizado por operador/hotel, com horário de saída, retorno, duração da visita, inclusões e ponto de embarque confirmados por escrito.
-- Ônibus público só deve ser considerado depois de confirmar horários de ida e volta, disponibilidade para visitantes estrangeiros e margem suficiente para não perder o retorno.
-- Voos podem existir em determinados períodos, mas a oferta é limitada e sujeita a mudanças; não estruturar o roteiro contando com voo sem confirmação para a data.
-- Uma noite em Abu Simbel é alternativa para quem deseja evitar o deslocamento de ida e volta no mesmo dia; confirmar hospedagem, transfer e horários de visita.
-- Reconfirmar instruções locais, regras de acesso, horários e eventuais restrições de segurança pouco antes da excursão.
+- Abu Simbel fica a aproximadamente **280–300 km de Aswan**. A viagem rodoviária leva cerca de **3–3,5 h por trecho**, antes de considerar embarque, paradas e procedimentos locais. Portanto, a excursão rodoviária de ida e volta no mesmo dia **não atende ao limite de bate-volta do projeto** e deixa de ser recomendada como tal.
+- **Opção aérea no mesmo dia:** voos sazonais entre Aswan e Abu Simbel duram cerca de 45 minutos por trecho. Fontes de operação consultadas em dezembro de 2026 indicam que alguns horários são organizados para permitir aproximadamente 1h30–2h de visita, com transfers entre aeroporto e templos. A jornada total pode ficar em torno de 5–7 h, mas depende integralmente do horário e da operação na data.
+- A opção aérea só poderá ser classificada como bate-volta condicional se houver voos de ida e volta efetivamente disponíveis, tempo útil suficiente no sítio, transfer confirmado e margem para alterações. Não comprar voos domésticos ou internacionais em conexão apertada com essa visita.
+- **Opção terrestre com pernoite:** contratar transfer ou excursão até Abu Simbel, dormir uma noite no destino e retornar no dia seguinte. Essa alternativa elimina a exigência de fazer seis a sete horas de estrada no mesmo dia e permite considerar o espetáculo noturno e a visita cedo, se estiverem operando.
+- Ônibus público pode ser considerado apenas após confirmar horários de ida e volta, política para visitantes estrangeiros, acesso à hospedagem e tempo disponível no sítio. Não presumir que o retorno seja flexível.
+- Levar passaporte e reconfirmar checkpoints, instruções locais, regras de acesso, horários e condições de segurança pouco antes do deslocamento.
 
 ### 7. Aswan → Cairo e retorno internacional
 
@@ -159,6 +177,29 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 6. Não combinar Abu Simbel, deslocamento longo e voo internacional no mesmo dia. Manter margem para atrasos, calor e alterações operacionais.
 
 **Canais para reconferir antes de reservar:** [Egyptian National Railways](https://enr.gov.eg/), [portal de reservas ENR](https://obs.enr.gov.eg/o-city/obs/enr/railway/en/home), [Abela Trains — sleeper train](https://abelatrains.com/), [Seat 61 — referência sobre trens Cairo–Luxor–Aswan](https://www.seat61.com/cairo-to-luxor-and-aswan-by-sleeper-train.htm). As referências de terceiros servem para planejamento; prevalecem horários, regras e instruções oficiais vigentes.
+
+## Hospedagem e critérios de seleção
+
+O orçamento atual pressupõe quarto duplo confortável, com banheiro privativo e ar-condicionado. As áreas abaixo são **zonas candidatas**, não hotéis escolhidos nem disponibilidade verificada. A seleção final deve comparar o endereço exato, o trajeto com bagagem e o preço total.
+
+| Base | Áreas candidatas | Vantagens e compromissos a avaliar |
+|---|---|---|
+| Cairo/Gizé | Garden City ou centro do Cairo, para museus e centro; Zamalek, para ambiente residencial e restaurantes; Gizé, especialmente entorno do GEM, para reduzir o trajeto às pirâmides e ao museu | O trânsito pode tornar a localização decisiva. Comparar o tempo real até Gizé, GEM, Tahrir e estação/aeroporto; não escolher apenas pela proximidade em linha reta. |
+| Luxor | Margem leste, especialmente entorno da Corniche, estação e Templo de Luxor | Facilita restaurantes, estação e atrações da margem leste. Para a margem oeste, prever motorista, táxi ou travessia do Nilo; verificar ruído e qualidade do entorno à noite. |
+| Aswan | Centro/Corniche e entorno da estação, ou áreas próximas ao Nilo com acesso simples a embarque e transfers | Priorizar facilidade para Philae, estação, aeroporto e saída para Abu Simbel. Ilha Elefantina pode ser agradável, mas exige confirmar barco, horários, bagagem e acesso noturno. |
+| Abu Simbel — somente se aprovada a pernoite | Hospedagem na vila, com transfer previamente combinado para os templos e aeroporto/rodoviária | Oferta menor que nas bases principais; confirmar quarto, banheiro, climatização, recepção, restaurante, transfer e política de cancelamento antes de incorporar a noite ao roteiro. |
+
+**Requisitos obrigatórios para qualquer opção:**
+- Quarto privativo para duas pessoas e **banheiro privativo dentro da própria unidade**; não considerar dormitórios nem banheiros compartilhados.
+- Confirmar ar-condicionado funcional para março–abril, limpeza, segurança do edifício e avaliações recentes em volume suficiente.
+- Avaliar iluminação e segurança do entorno, recepção/check-in, chegada à noite e disponibilidade de transporte confiável.
+- Conferir o percurso real a pé e com malas entre hospedagem, estação/terminal, embarque de barco e pontos de transporte; não presumir que uma travessia de barco seja conveniente em qualquer horário.
+- Comparar o preço final de todas as noites, com impostos e taxas, política de cancelamento e condições de pagamento. Não comparar apenas a diária anunciada.
+- Confirmar configuração das camas, horário de check-in, guarda-bagagem, elevador (quando aplicável), acesso para bagagem e eventuais interrupções de água/energia informadas nas avaliações.
+- Café da manhã só será diferencial se compensar o preço e a logística de saídas cedo. Piscina, spa e outras amenidades não justificam pagar mais se não forem úteis ao roteiro.
+- Se as opções que cumprirem os requisitos excederem a provisão de hospedagem, revisar o orçamento; não reduzir privacidade, segurança ou localização prática para preservar artificialmente a faixa atual.
+
+**Pendência:** ainda não há shortlist de hotéis nem cotação por endereço. Antes de reservar, comparar pelo menos duas opções adequadas em cada base, com total para as noites previstas e avaliações recentes. Se Abu Simbel passar a ter pernoite, orçar essa noite e recalcular o total de hospedagem e alimentação.
 
 ## Mapas
 
@@ -345,7 +386,8 @@ Confirmar números e avisos oficiais antes da partida. Evitar áreas de fronteir
 - [Aviso de segurança — Egito (Governo britânico)](https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security)
 - [Avisos de viagem — Egito (Governo australiano)](https://www.smartraveller.gov.au/destinations/africa/egypt)
 
-- Abu Simbel desde Aswan — distância rodoviária e tempos de excursão consultados em dezembro de 2026: https://egypttravel.com/abu-simbel/getting-there/
+- Abu Simbel desde Aswan — distância, estrada, voo sazonal, transfers e alternativa com pernoite; guia independente atualizado em 02/12/2026: https://egypttravel.com/abu-simbel/getting-there/
+- Abu Simbel — comparação de ônibus, carro e avião; atualização de 19/11/2026: https://thisis-egypt.com/guides/abu-simbel-from-aswan-bus-or-plane
 - Dendera e Abydos desde Luxor — distâncias e duração de excursões consultadas em dezembro de 2026: https://egypttravel.com/abydos-dendera/getting-there/ ; https://www.theluxorguide.com/city/luxor/articles/the-dendera-and-abydos-day-trip-from-luxor-worth-making-time-for
 
 > Valores e regras são referências consultadas em dezembro de 2026, não garantias para a data futura. Reconfirmar preços, vistos, segurança e horários antes de reservar.
@@ -358,3 +400,5 @@ Confirmar números e avisos oficiais antes da partida. Evitar áreas de fronteir
 
 
 - **11/12/2026 — atualização da Skill v1.10 (regra dos três meses):** o período principal março–abril foi reancorado em 2027, com datas representativas de 15–30/03/2027; outubro–novembro/2027 passou a ser a alternativa comparável. As faixas de R$ 37,2–54,0 mil e R$ 38,1–55,7 mil foram mantidas como estimativas modeladas de planejamento, sem ajuste automático por ano, pois não há base tarifária futura suficiente para quantificar uma diferença confiável. Roteiro, 13 noites, categorias e contingência de 10% permanecem idênticos. Nenhuma reserva foi feita.
+
+- **11/12/2026 — adequação inicial à Skill v1.20:** incluída classificação A–E das atrações com acesso e serviços específicos do Egito; corrigida a classificação de Abu Simbel, retirando a excursão rodoviária de 3–3h30 por sentido da categoria de bate-volta. Mantida como possibilidade condicional a visita aérea sazonal no mesmo dia, sujeita a confirmação de horários, transfers e tempo útil; acrescentada a alternativa terrestre com pernoite. Incluída seção de hospedagem com áreas candidatas e critérios práticos de privacidade, segurança, localização, bagagem, preço total e clima. Nenhuma noite, base, orçamento ou decisão principal foi alterada; a escolha entre voo e pernoite permanece pendente de aprovação. Fontes de transporte consultadas em 11/12/2026.
