@@ -1,6 +1,6 @@
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.25  
+**Versão:** 1.26  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -619,6 +619,21 @@ Se a plataforma ou ferramenta disponível não permitir branch, Pull Request ou 
 
 ### 14.4 Ordem e validação documental
 
+A validação documental deve incluir uma **revisão editorial e de consistência**, não apenas a conferência técnica de links e estrutura. O objetivo é tornar o roteiro claro, coerente e fácil de manter, sem alterar decisões aprovadas.
+
+Checklist editorial aplicável durante revisões de roteiros:
+- identificar informações repetidas em mais de uma seção e manter o conteúdo completo apenas no local principal definido na seção 2.1; nos demais pontos, usar resumo ou referência;
+- procurar divergências entre texto introdutório, tabelas, roteiro diário, orçamento e histórico, especialmente em datas, noites por cidade, duração total, número de viajantes e custos;
+- conferir se cada dia do roteiro corresponde à distribuição de noites e aos deslocamentos descritos; explicitar dias de chegada, saída, trânsito e margens;
+- separar claramente cenário-base, alternativa, opção condicional, sugestão e decisão aprovada; retirar alternativas quando o usuário já tiver decidido, atualizando todos os trechos dependentes;
+- corrigir hierarquia de títulos, numeração, referências cruzadas e links internos; evitar títulos de nível principal usados como subtítulos;
+- localizar placeholders, campos vazios, termos residuais ou conteúdo provisório sem explicação (por exemplo, `undefined`, “a definir” sem responsável/condição ou valores sem unidade);
+- consolidar fontes repetidas nos seus locais próprios e verificar se estimativas relevantes têm origem, data de consulta e ressalvas suficientes; não inventar referências ausentes;
+- revisar se mapas, créditos, tabelas e índices apontam para os locais corretos, sem duplicar listas extensas;
+- preservar conteúdo válido e decisões; não “corrigir” uma divergência escolhendo arbitrariamente uma opção. Quando a resolução exigir decisão do usuário ou mudar estrutura, registrar a pendência e pedir confirmação.
+
+A revisão editorial pode resultar apenas em correções de clareza e consistência. Mudanças de rota, cidades, datas, duração, bases, noites, orçamento aprovado ou status da viagem continuam sujeitas às regras de decisão e autorização do projeto.
+
 Quando uma mudança envolver arquivo individual e Atlas, respeitar também a seção 11: atualizar e verificar primeiro os arquivos individuais na branch de trabalho; atualizar o Atlas somente depois; verificar o Atlas por último. O Pull Request deve conter o conjunto coerente.
 
 Antes de considerar uma alteração pronta para integração, verificar:
@@ -656,6 +671,7 @@ Estas regras são obrigatórias em todas as conversas e tarefas futuras deste pr
 
 Os registros abaixo documentam decisões e instruções de versões anteriores. Quando uma regra histórica tiver sido substituída, prevalece o texto operacional vigente nas seções atuais desta Skill; o histórico não reativa procedimentos antigos.
 
+- **1.26 — 11/12/2026:** incluído checklist reutilizável de revisão editorial e de consistência dos roteiros, distinguindo correções de clareza de mudanças que exigem decisão do usuário.
 - **1.25 — 11/12/2026:** definido um local principal de manutenção para cada tipo de informação; delimitados os papéis do README, Atlas, Skill e documentos individuais; simplificado o Atlas para índice, estados, decisões estruturais e pendências prioritárias.\n- **1.24 — 11/12/2026:** alinhados README, Skill, gerador e testes do painel; corrigido o critério de voos para detectar código IATA no contexto da seção de voos sem pressupor Recife; removida a circularidade da elegibilidade sazonal (7/9 critérios não sazonais); corrigida a descrição da fonte de dados do painel e simplificadas as referências redundantes de transporte e backup.
 - **1.23 — 11/12/2026:** consolidadas as instruções de continuidade de trabalho com GitHub e PRs existentes; removidas duplicações editoriais da política de imagens; centralizada a regra de transporte porta a porta e explicitada sua aplicação nas seções de transporte, bate-voltas e excursões; alinhados os checklists e esclarecido que referências históricas descrevem versões anteriores, não regras operacionais atuais.
 - **1.22 — 11/12/2026:** alinhada a Skill à parametrização configurável; encerradas instruções legadas de armazenamento externo de arquivos; definidos os intervalos de bate-volta recomendado (até 2h por sentido) e possível, porém cansativo (mais de 2h até 3h por sentido, com requisitos de tempo útil e logística); revista a comparação modal, com preferência pelo não aéreo quando a diferença porta a porta for de até 2h; condicionada a comparação sazonal completa à nota de completude mínima 7/10; estabelecido fluxo GitHub-only e atualização do painel por Pull Request.
