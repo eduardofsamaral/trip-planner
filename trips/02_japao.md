@@ -11,6 +11,27 @@ trip_name: "Japão"
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
+## Galeria de abertura — Japão: cidades, patrimônio e paisagens
+
+A galeria representa o contraste entre o Monte Fuji, a paisagem urbana de Kyoto, os templos históricos e a vila tradicional de Shirakawa-go.
+
+![Monte Fuji visto de um trem-bala no Japão](https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Fuji,_Japan.JPG?width=1200)
+
+*O Monte Fuji é um dos marcos naturais da rota — fotografia de DoctorJoeE, [origem](https://commons.wikimedia.org/wiki/File:Mount_Fuji,_Japan.JPG), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+![Vista panorâmica da cidade de Kyoto](https://commons.wikimedia.org/wiki/Special:FilePath/Landscape_view_of_Kyoto.jpg?width=1200)
+
+*Kyoto concentra a etapa de maior densidade de patrimônio histórico — fotografia de Mstyslav Chernov/Unframe, [origem](https://commons.wikimedia.org/wiki/File:Landscape_view_of_Kyoto.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
+
+![Salão principal do templo Kiyomizu-dera, em Kyoto](https://commons.wikimedia.org/wiki/Special:FilePath/Kiyomizu_dera_in_Kyoto.JPG?width=1200)
+
+*Kiyomizu-dera representa a arquitetura religiosa tradicional da antiga capital — fotografia de Vinodmp, [origem](https://commons.wikimedia.org/wiki/File:Kiyomizu_dera_in_Kyoto.JPG), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
+
+![Vila tradicional de Shirakawa-go na região montanhosa de Gifu](https://commons.wikimedia.org/wiki/Special:FilePath/2024-10-26_Shirakawa-go_01.jpg?width=1200)
+
+*Shirakawa-go ilustra a parada entre Takayama e Kanazawa — fotografia de Alexkom000, [origem](https://commons.wikimedia.org/wiki/File:2024-10-26_Shirakawa-go_01.jpg), licença CC BY 4.0. Consulta: 12/12/2026.*
+
+
 
 
 ## Visão rápida da viagem
