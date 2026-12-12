@@ -13,8 +13,6 @@ trip_name: "Marrocos"
 
 ## 1. Identificação da viagem
 
----
-
 **Duração recomendada:** 16–18 dias, incluindo ida e volta internacional; limite absoluto de 30 dias.  
 **País:** Marrocos.  
 **Cidades-base:** Marrakech (3 noites), circuito terrestre pelo Atlas e Saara (4 dias/3 noites), Fez (4 noites), Rabat (2 noites) e Casablanca (1 noite).  
@@ -573,6 +571,8 @@ As referências de passagens (KAYAK/Trip.com), excursão, ingressos e câmbio fo
 - Verificar se a margem de 17–18 dias será necessária após a escolha dos voos.
 
 ## 16. Histórico de alterações
+
+**12/12/2026 — revisão editorial:** removido o bloco introdutório duplicado; mantida a identificação e o link do Atlas apenas na abertura do arquivo; numerada a sequência de transportes desde voos internacionais até o aeroporto de Casablanca. A contagem-base de 13 noites foi preservada, mas a quinta noite em Fez foi explicitada como opcional: a decisão depende dos horários do trem para Rabat e pode elevar a viagem a 14 noites. As estimativas de hospedagem permanecem em faixa de 10–11 noites fora da excursão. Removido placeholder sem conteúdo na seção de fontes e registrada a limitação de rastreabilidade das cotações. Nenhuma cidade ou reserva foi adicionada.
 
 **11/12/2026 — padronização estrutural conforme Skill v1.21.** Reorganizadas as informações existentes na sequência universal de 16 seções; incluída classificação A–E; agrupados critérios obrigatórios de hospedagem por cidade-base; separadas regras de entrada, segurança e fontes; movido o comparativo sazonal para a seção de época recomendada. Preservados agrupamento, 13 noites no destino, outono/2027 como período principal, primavera/2027 como alternativa, orçamento e excursão compartilhada superior. Incluídas pendências para datas, voos, hospedagem e contagem de noites. Nenhuma reserva ou mudança de destino foi aprovada.
 
