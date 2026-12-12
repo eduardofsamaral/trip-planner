@@ -33,7 +33,7 @@ Os resumos abaixo servem apenas para localizar o roteiro e recuperar seu estado 
 | 01 | China — história, natureza e paisagens | Em pesquisa. Rota em desenvolvimento; Zhangjiajie/Furong antecedem Chongqing, que é a saída internacional preferencial em estudo. Alternativas por Hong Kong/Macau e Shanghai não integram automaticamente a rota-base. | [China](../trips/01_china.md) |
 | 02 | Japão — história e cultura tradicional | Em pesquisa. Outono/2027 é a janela principal escolhida; 19 noites no Japão como referência, com uma noite em Nagoya. Sakura permanece como material de referência para possível viagem futura. | [Japão](../trips/02_japao.md) |
 | 03 | Dolomitas, Cinque Terre, Suíça e Floresta Negra | Em desenvolvimento. 18 noites-base; setembro/2027 como janela principal. Florença permanece etapa intermediária em estudo. Aeroportos de entrada/saída e duração porta a porta precisam de validação final. | [Europa — Alpes e Floresta Negra](../trips/03_dolomitas-cinque-terre-suica-floresta-negra.md) |
-| 04 | Aurora Boreal — Oslo, Tromsø, Islândia e Lapônia | Em desenvolvimento. Agrupamento definido como uma única viagem: Recife → Oslo → Tromsø → Reykjavík (Islândia) → Helsinki (conexão) → Rovaniemi (base logística inicial na Lapônia finlandesa) → Helsinki → Recife. Saariselkä/Inari seguem em comparação; sequência depende de validar a rota sazonal TOS–KEF, conexões e a base final na Lapônia. Duração final deve respeitar 30 dias porta a porta. | [Aurora Boreal](../trips/04_aurora-boreal.md) |
+| 04 | Aurora Boreal — Oslo, Tromsø, Islândia e Lapônia | Em desenvolvimento. Janela principal recomendada: fim de fevereiro/início de março de 2028 (referência flexível 20/02–10/03, não datas confirmadas). Agrupamento: Recife → Oslo → Tromsø → Reykjavík (Islândia) → Helsinki → Rovaniemi (Lapônia finlandesa) → Helsinki → Recife. Saariselkä/Inari seguem em comparação; validar malha 2027/28 e manter até 30 dias porta a porta. | [Aurora Boreal](../trips/04_aurora-boreal.md) |
 | 05 | Egito — civilização do Nilo | Em pesquisa. Viagem independente da Turquia; Cairo/Gizé, Luxor, Aswan e Abu Simbel estão em avaliação. Extensão ao sul e logística final permanecem pendentes. | [Egito](../trips/05_egito.md) |
 | 06 | América do Sul — Atacama, Peru e Patagônia | Desejado / agrupamento em avaliação. Atacama–Peru e Patagônia podem exigir viagens independentes para manter ritmo confortável e duração adequada. | [América do Sul](../trips/06_america-do-sul.md) |
 | 07 | México — Yucatán | Desejado / pesquisa inicial. Valladolid e Mérida aparecem como cidades-base candidatas; roteiro ainda precisa de desenvolvimento. | [México — Yucatán](../trips/07_mexico-yucatan.md) |
@@ -66,7 +66,7 @@ A lista abaixo contém somente decisões ou verificações que afetam o desenho 
 - [ ] **Egito (05):** decidir a configuração final de Aswan e Abu Simbel e validar os deslocamentos.
 - [ ] **América do Sul (06):** definir se Atacama–Peru e Patagônia serão dois roteiros independentes.
 - [ ] **Turquia (11):** concluir orçamento isolado e validar a sequência logística, mantendo o limite de 30 dias.
-- [ ] **Aurora Boreal (04):** escolher a região prioritária de observação.
+- [ ] **Aurora Boreal (04):** validar voos e conexões para a janela recomendada de fim de fevereiro/início de março de 2028 e escolher a base da Lapônia.
 - [ ] **São Petersburgo (09):** verificar se as condições atuais permitem desenvolver um roteiro viável.
 
 ## Como manter este Atlas
