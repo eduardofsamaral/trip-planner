@@ -1,3 +1,8 @@
+---
+trip_id: "06"
+trip_name: "América do Sul"
+---
+
 # Viagem 6 --- América do Sul: Atacama, Peru e Patagônia
 
 > Documento individual do Atlas Pessoal de Viagens.

@@ -1,3 +1,8 @@
+---
+trip_id: "11"
+trip_name: "Turquia"
+---
+
 # Nova viagem — Turquia: impérios, Anatólia e costa do Egeu e Mediterrâneo
 
 > Documento individual do Atlas Pessoal de Viagens.

@@ -1,0 +1,40 @@
+name: Testes dos roteiros e do painel
+
+on:
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validar-roteiros-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validar:
+    name: Testes e validação documental
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GIT_DEFAULT_HASH: sha256
+    steps:
+      - name: Obter código
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Executar testes automatizados
+        run: python -m unittest discover -s tests -v
+
+      - name: Validar os 14 roteiros e os metadados
+        run: python scripts/generate_dashboard.py --check

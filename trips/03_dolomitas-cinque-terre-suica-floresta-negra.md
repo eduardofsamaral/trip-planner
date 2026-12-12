@@ -1,3 +1,8 @@
+---
+trip_id: "03"
+trip_name: "Dolomitas, Cinque Terre, Suíça e Floresta Negra"
+---
+
 # Viagem 03 — Dolomitas, Cinque Terre, Suíça e Floresta Negra (com Florença como etapa intermediária)
 
 > Documento individual do Atlas Pessoal de Viagens.  

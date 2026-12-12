@@ -1,3 +1,8 @@
+---
+trip_id: "01"
+trip_name: "China"
+---
+
 # Viagem 1 — China: história, natureza e paisagens
 
 > Documento individual do Atlas Pessoal de Viagens.

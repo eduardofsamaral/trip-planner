@@ -1,3 +1,8 @@
+---
+trip_id: "05"
+trip_name: "Egito"
+---
+
 # Viagem 5 — Egito: civilização do Nilo
 
 > Documento individual do Atlas Pessoal de Viagens.

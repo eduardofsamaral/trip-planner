@@ -10,11 +10,30 @@ Repositório de preservação e continuidade do **Atlas Pessoal de Viagens**. Re
 
 ![Painel de maturidade do planejamento de viagens](./assets/painel-viagens.svg)
 
-O painel resume o estágio de refinamento dos 14 roteiros. A classificação é editorial e não representa reservas ou confirmação de viagem. Os dados são mantidos em [data/trips_status.json](./data/trips_status.json), com notas e pendências por destino.
+O painel resume a completude documental dos 14 roteiros por critérios objetivos. Os metadados de identificação ficam no frontmatter YAML no início de cada arquivo em `trips/`; a pontuação e a faixa são calculadas diretamente do conteúdo desses documentos.
 
 A atualização do painel é **exclusivamente manual**: não há execução por commit, agendamento ou outro gatilho automático. Para atualizar, acesse **Actions → Atualizar painel de viagens → Run workflow**. O fluxo compara o SVG produzido e só cria commit se houver diferença.
 
-**Importante:** o cadastro em [data/trips_status.json](./data/trips_status.json) é a fonte editorial dos estágios e das notas exibidas. Ele precisa ser atualizado manualmente quando a classificação de uma viagem mudar; o gerador não interpreta automaticamente o conteúdo dos arquivos Markdown. A execução manual consome minutos de GitHub Actions somente quando acionada e continua sujeita à franquia e às regras de cobrança do plano.
+**Importante:** não existe uma tabela paralela de status. O gerador lê os 14 documentos, valida IDs e metadados e calcula a classificação. A execução manual consome minutos de GitHub Actions somente quando acionada e continua sujeita à franquia e às regras de cobrança do plano.
+
+### Critérios objetivos do painel
+
+Cada roteiro recebe um ponto por dimensão documentada, totalizando dez pontos:
+
+1. Rota e duração: seção de roteiro/rota/sequência/calendário com duração explícita em dias ou noites.
+2. Cidades-base e noites: seção de bases e referência explícita a noites.
+3. Atrações e passeios: seção própria de atrações, passeios, visitas ou prioridades.
+4. Transporte e deslocamentos: seção própria de transporte, deslocamentos ou logística.
+5. Voos desde/para Recife: seção de voos/passagens/entrada/saída internacional e referência a REC.
+6. Época e comparação sazonal: seção dedicada de comparação sazonal, comparação de janelas ou comparação de períodos.
+7. Orçamento com valores: seção de orçamento/custos com valores monetários.
+8. Hospedagem: seção de hospedagem/acomodação/hotéis com referência a quarto, privacidade ou noites.
+9. Documentos e segurança: evidência de seção sobre documentos/visto/passaporte e também de seção sobre segurança/emergência/cuidados/cultura.
+10. Mapas e fontes: presença de seções de mapas e de fontes/referências.
+
+**Faixas:** inicial (0–4), parcial (5–7) e avançado (8–10). Os critérios são verificações estruturais automáticas, não uma avaliação da qualidade, viabilidade, atualidade ou aprovação do roteiro. A classificação pode mudar quando o documento é atualizado; não representa reserva ou confirmação da viagem.
+
+O frontmatter contém somente os campos de identificação `trip_id` e `trip_name`. O nível não é preenchido manualmente. O gerador exige exatamente 14 arquivos Markdown, IDs únicos e contínuos de 01 a 14. Para validar sem alterar o SVG, execute `python3 scripts/generate_dashboard.py --check`. Os testes automatizados podem ser executados com `python3 -m unittest discover -s tests -v`.
 
 ## Objetivos do repositório
 

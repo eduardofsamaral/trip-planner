@@ -1,3 +1,8 @@
+---
+trip_id: "12"
+trip_name: "Coreia do Sul"
+---
+
 # Viagem 12 — Coreia do Sul
 
 > Documento individual do Atlas Pessoal de Viagens. **Status: Pesquisando.** Separada da viagem ao Japão por decisão do usuário em 11/12/2026. As cidades e combinações abaixo continuam como propostas preliminares, não reservas.

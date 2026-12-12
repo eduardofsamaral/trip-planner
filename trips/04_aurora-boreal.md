@@ -1,3 +1,8 @@
+---
+trip_id: "04"
+trip_name: "Aurora Boreal"
+---
+
 # Viagem 4 --- Aurora Boreal
 
 > Documento individual do Atlas Pessoal de Viagens.

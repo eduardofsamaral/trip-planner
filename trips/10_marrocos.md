@@ -1,3 +1,8 @@
+---
+trip_id: "10"
+trip_name: "Marrocos"
+---
+
 # Viagem 10 — Marrocos: cidades imperiais, Atlas e deserto do Saara
 
 > Documento individual do Atlas Pessoal de Viagens.
