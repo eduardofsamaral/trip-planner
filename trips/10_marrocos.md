@@ -766,7 +766,7 @@ As referências de passagens (KAYAK/Trip.com), excursão, ingressos e câmbio fo
 ### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
 #### Histórico de alterações
-- **12/12/2026 — aplicação editorial da Skill 1.33:** separadas as seções de atrações por cidade/região e gastronomia; movida a classificação de acesso/excursões para depois delas; renumeradas as seções seguintes e atualizados os links principais. Rotas, bases, noites e decisões preservadas. Galerias e fichas visuais seguem em revisão nesta rodada.
+- **12/12/2026 — aplicação editorial da Skill 1.33:** separadas as seções de atrações por cidade/região e gastronomia; movida a classificação de acesso/excursões para depois delas; renumeradas as seções seguintes e atualizados os links principais. Rotas, bases, noites e decisões preservadas. Galerias de abertura e imagens de atrações e culinária foram atualizadas; créditos e licenças foram registrados.
 
 **12/12/2026 — decisão de duração em Fez:** fixadas 4 noites em Fez; saída para Rabat no Dia 12. Eliminada a alternativa de quinta noite, mantendo 13 noites no destino e 10 noites de hospedagem fora do pacote. A provisão de hospedagem continua preliminar e deverá ser reconfirmada com opções reais; nenhuma cidade ou atração foi adicionada ou removida.
 
