@@ -21,7 +21,7 @@ A galeria representa o contraste entre o Monte Fuji, a paisagem urbana de Kyoto,
 
 ![Centro histórico de Takayama](https://commons.wikimedia.org/wiki/Special:FilePath/Takayama-01.jpg?width=1200)
 
-*Kyoto concentra a etapa de maior densidade de patrimônio histórico — fotografia de Mstyslav Chernov/Unframe, [origem](https://commons.wikimedia.org/wiki/File:Landscape_view_of_Kyoto.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
+*Takayama representa a etapa de arquitetura tradicional e paisagem urbana da região de Hida — fotografia de Bgag, [origem](https://commons.wikimedia.org/wiki/File:Takayama-01.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
 
 ![Salão principal do templo Kiyomizu-dera, em Kyoto](https://commons.wikimedia.org/wiki/Special:FilePath/Kiyomizu_dera_in_Kyoto.JPG?width=1200)
 
