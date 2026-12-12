@@ -20,6 +20,8 @@ jobs:
     name: Testes e validação documental
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    env:
+      GIT_DEFAULT_HASH: sha256
     steps:
       - name: Obter código
         uses: actions/checkout@v4
