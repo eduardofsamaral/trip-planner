@@ -35,7 +35,15 @@ A prioridade é história japonesa, cidades históricas e cultura tradicional, e
 
 ### 2. Atratividade e experiências prioritárias
 
-Síntese executiva das experiências prioritárias: **a consolidar a partir do catálogo de atrações da seção 10**, preservando as prioridades já registradas. Esta seção não substitui nem duplica as fichas detalhadas. Não foram criadas novas prioridades nesta reorganização.
+A viagem combina cidades históricas e cultura tradicional com natureza e uma experiência de hospedagem especial. As prioridades registradas são:
+
+- **Quioto, Kanazawa e Takayama:** templos, jardins, bairros históricos e arquitetura tradicional.
+- **Nara, Hiroshima e Miyajima:** patrimônio religioso, história moderna e memória histórica.
+- **Kawaguchiko/Monte Fuji e Hakone:** paisagem, possibilidade de observação do Fuji e uma noite de ryokan/onsen.
+- **Tóquio e Osaka:** grandes centros urbanos, museus, bairros e logística de chegada/saída.
+- **Shirakawa-go:** parada diurna de passagem entre Takayama e Kanazawa, sem pernoite nesta versão.
+
+A escolha sazonal vigente é o outono/koyo de novembro de 2027; a primavera/sakura permanece como referência de uma experiência futura, não como substituição aprovada.
 
 ### 3. Época recomendada e comparativo sazonal
 
@@ -118,7 +126,7 @@ A primavera merece atenção própria mesmo com o outono mantido como estação 
 
 ### 4. Viabilidade, rota e duração
 
-A viabilidade porta a porta deve ser confirmada com voos e conexões reais, respeitando Recife (REC) como origem e retorno e o limite de 30 dias corridos. A classificação conclusiva permanece **pendente de validação** quando os dados existentes não comprovarem todos os fatores críticos.
+**Avaliação preliminar: viável em princípio, com duração estimada de 23–27 dias porta a porta**, incluindo 19 noites no Japão e voos desde/para Recife. O modelo permanece abaixo do limite de 30 dias, mas depende de cotação do open jaw REC–Tóquio / Kansai–REC, confirmação de conexões e validação dos horários de trem e ônibus. A rota tem uma noite em Nagoya para quebrar o deslocamento Hakone–Takayama; Shirakawa-go permanece parada diurna e Tsuruga apenas conexão. Kyoto em novembro e a tarifa aérea são os principais riscos de custo/disponibilidade. Não há passagens ou hospedagens reservadas.
 
 
 
@@ -126,7 +134,7 @@ A viabilidade porta a porta deve ser confirmada com voos e conexões reais, resp
 
 ### 5. Orçamento resumido e custo-benefício
 
-Resumo a derivar exclusivamente do orçamento detalhado da seção 14, com as mesmas premissas, data-base e número de viajantes. Não foi criado novo total nem recalculada qualquer estimativa nesta reorganização.
+**Orçamento-base vigente:** **R$ 60.000–84.600 para duas pessoas**, com contingência de 10% (ou R$ 30.000–42.300 por pessoa), para 19 noites no outono de 2027, padrão confortável e uma noite de ryokan em Hakone. Valores convertidos a partir das estimativas em ienes da seção 14; não são cotações. A maior variabilidade está na hospedagem em Kyoto durante o koyo e no bilhete aéreo open jaw. Comparar bilhetes avulsos e passes ferroviários apenas após fechar a rota; não presumir Japan Rail Pass nacional.
 
 ### 6. Rota detalhada e sequência geográfica
 
