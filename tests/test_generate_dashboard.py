@@ -92,5 +92,31 @@ class RepositoryValidationTests(unittest.TestCase):
                 dashboard.load_trips(Path(temp))
 
 
+class RealRepositoryIntegrationTests(unittest.TestCase):
+    def test_all_real_documents_are_loaded_and_each_criterion_is_reported(self):
+        trips = dashboard.load_trips(dashboard.ROOT)
+        self.assertEqual(len(trips), 14)
+        self.assertEqual([trip["id"] for trip in trips], [f"{n:02d}" for n in range(1, 15)])
+        expected_keys = {key for key, _ in dashboard.CRITERIA}
+        for trip in trips:
+            with self.subTest(trip=trip["id"], name=trip["name"]):
+                self.assertEqual(set(trip["checks"]), expected_keys)
+                self.assertTrue(all(type(value) is bool for value in trip["checks"].values()))
+                self.assertEqual(trip["score"], sum(trip["checks"].values()))
+                self.assertEqual(trip["level"], dashboard.classify_score(trip["score"]))
+                print(
+                    f'\n{trip["id"]} | {trip["name"]} | {trip["score"]}/10 | '
+                    f'{trip["level"]} | pendências: '
+                    f'{", ".join(trip["missing"]) if trip["missing"] else "nenhuma"}'
+                )
+
+    def test_real_documents_have_no_duplicate_frontmatter(self):
+        for path in sorted((dashboard.ROOT / "trips").glob("*.md")):
+            with self.subTest(file=path.name):
+                content = path.read_text(encoding="utf-8")
+                _, body = dashboard.parse_frontmatter(content)
+                self.assertFalse(body.startswith("---\n"), "frontmatter duplicado")
+
+
 if __name__ == "__main__":
     unittest.main()
