@@ -11,6 +11,38 @@ trip_name: "Turquia"
 
 [← Voltar ao documento mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
+
+## Visão rápida da viagem
+
+- **Viagem:** Turquia.
+- **Estado:** consultar o estado registrado na ficha de decisão; não há classificação resumida no cabeçalho.
+- **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
+
+## Sumário
+
+- [Perfil e duração](#perfil-e-duração)
+- [Cidades e regiões consideradas](#cidades-e-regiões-consideradas)
+- [Roteiro-base — 25 a 27 dias](#roteiro-base-—-25-a-27-dias)
+- [Versão enxuta — 20 a 22 dias](#versão-enxuta-—-20-a-22-dias)
+- [Extensões e alternativas](#extensões-e-alternativas)
+- [Mapas](#mapas)
+- [Melhor época](#melhor-época)
+- [Transporte detalhado — trecho a trecho](#transporte-detalhado-—-trecho-a-trecho)
+  - [1. Recife (REC) → Istambul (IST ou SAW)](#1-recife-rec-→-istambul-ist-ou-saw)
+  - [2. Istambul — deslocamentos urbanos e bate-volta a Bursa](#2-istambul-—-deslocamentos-urbanos-e-bate-volta-a-bursa)
+  - [3. Istambul → Capadócia (Göreme/Uçhisar)](#3-istambul-→-capadócia-göremeuçhisar)
+  - [4. Capadócia → Konya](#4-capadócia-→-konya)
+  - [5. Konya → Antalya](#5-konya-→-antalya)
+  - [6. Antalya → Fethiye](#6-antalya-→-fethiye)
+  - [7. Fethiye → Pamukkale (via Denizli)](#7-fethiye-→-pamukkale-via-denizli)
+  - [8. Pamukkale → Selçuk/Éfeso](#8-pamukkale-→-selçukéfeso)
+  - [9. Selçuk → Izmir e aeroporto ADB](#9-selçuk-→-izmir-e-aeroporto-adb)
+- [Orçamento](#orçamento)
+- [Ingressos — referências iniciais](#ingressos-—-referências-iniciais)
+- [Entrada, visto e passaporte — brasileiros](#entrada-visto-e-passaporte-—-brasileiros)
+- [Cultura, etiqueta e segurança](#cultura-etiqueta-e-segurança)
+- [Fontes oficiais e de referência](#fontes-oficiais-e-de-referência)
+
 ## Perfil e duração
 
 **Duração recomendada:** 23–27 dias corridos, incluindo voos internacionais.  

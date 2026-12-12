@@ -11,6 +11,136 @@ trip_name: "Japão"
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
+
+
+## Visão rápida da viagem
+
+- **Viagem:** Japão.
+- **Estado:** Documento individual do Atlas Pessoal de Viagens. Status: Pesquisando / roteiro em estruturação. A separação do Japão e da Coreia do Sul foi solicitada; cidades e sequência abaixo são propostas de planejamento, não reservas.
+- **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
+
+## Sumário
+
+- [Visão rápida da viagem](#visão-rápida-da-viagem)
+- [Sumário](#sumário)
+- [Bloco A — Decidir se vale a pena](#bloco-a-—-decidir-se-vale-a-pena)
+  - [1. Resumo executivo e ficha de decisão](#1-resumo-executivo-e-ficha-de-decisão)
+  - [2. Atratividade e experiências prioritárias](#2-atratividade-e-experiências-prioritárias)
+  - [3. Época recomendada e comparativo sazonal](#3-época-recomendada-e-comparativo-sazonal)
+  - [4. Viabilidade, rota e duração](#4-viabilidade-rota-e-duração)
+- [Bloco B — Definir o formato da viagem](#bloco-b-—-definir-o-formato-da-viagem)
+  - [5. Orçamento resumido e custo-benefício](#5-orçamento-resumido-e-custo-benefício)
+  - [6. Rota detalhada e sequência geográfica](#6-rota-detalhada-e-sequência-geográfica)
+  - [7. Cidades-base, noites e hospedagem por região](#7-cidades-base-noites-e-hospedagem-por-região)
+  - [8. Bate-voltas por cidade-base](#8-bate-voltas-por-cidade-base)
+  - [9. Atrações por modalidade de acesso e excursões específicas](#9-atrações-por-modalidade-de-acesso-e-excursões-específicas)
+  - [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+- [Bloco C — Transformar em roteiro executável](#bloco-c-—-transformar-em-roteiro-executável)
+  - [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
+  - [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
+  - [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
+  - [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+- [Bloco D — Preparar e controlar](#bloco-d-—-preparar-e-controlar)
+  - [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
+  - [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
+  - [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
+  - [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
+  - [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+
+### Navegação por cidade/região
+
+- [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+- [Tóquio](#tóquio)
+- [Kawaguchiko / Cinco Lagos](#kawaguchiko-cinco-lagos)
+- [Hakone](#hakone)
+- [Nagoya](#nagoya)
+- [Takayama](#takayama)
+- [Kanazawa](#kanazawa)
+- [Quioto](#quioto)
+- [Nara — bate-volta desde Quioto](#nara-—-bate-volta-desde-quioto)
+- [Uji — bate-volta de meio dia desde Kyoto](#uji-—-bate-volta-de-meio-dia-desde-kyoto)
+- [Hiroshima e Miyajima](#hiroshima-e-miyajima)
+- [Osaka](#osaka)
+- [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
+- [Calendário diário de referência — 23 dias porta a porta](#calendário-diário-de-referência-—-23-dias-porta-a-porta)
+- [Como posicionar o calendário em cada estação](#como-posicionar-o-calendário-em-cada-estação)
+- [Atenção especial: Hakone e Kawaguchiko](#atenção-especial-hakone-e-kawaguchiko)
+- [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
+- [Tóquio e Monte Fuji](#tóquio-e-monte-fuji)
+- [Nagoya — parada entre Hakone e os Alpes Japoneses](#nagoya-—-parada-entre-hakone-e-os-alpes-japoneses)
+- [Hakone e Alpes Japoneses](#hakone-e-alpes-japoneses)
+- [Hokuriku, Kyoto e Nara](#hokuriku-kyoto-e-nara)
+- [Hiroshima e Osaka](#hiroshima-e-osaka)
+- [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
+- [Trecho Takayama — Shirakawa-go — Kanazawa](#trecho-takayama-—-shirakawa-go-—-kanazawa)
+- [Comparação porta a porta preliminar](#comparação-porta-a-porta-preliminar)
+- [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+- [Premissas](#premissas)
+- [Estimativa de custos no Japão](#estimativa-de-custos-no-japão)
+- [Voos internacionais desde Recife](#voos-internacionais-desde-recife)
+- [Total estimado da viagem](#total-estimado-da-viagem)
+- [Decisão sobre pernoites adicionais](#decisão-sobre-pernoites-adicionais)
+- [Sazonalidade e preços](#sazonalidade-e-preços)
+- [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
+- [Entrada, passaporte e conexões](#entrada-passaporte-e-conexões)
+- [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
+- [Segurança, saúde e preparação prática](#segurança-saúde-e-preparação-prática)
+- [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
+- [Índice de fontes já citadas no documento](#índice-de-fontes-já-citadas-no-documento)
+- [Itens que exigem reconfirmação](#itens-que-exigem-reconfirmação)
+- [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
+- [Okinawa — alternativa japonesa para uma viagem futura](#okinawa-—-alternativa-japonesa-para-uma-viagem-futura)
+- [Pendências de pesquisa](#pendências-de-pesquisa)
+- [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+
+## Visão rápida da viagem
+
+- **Viagem:** Japão.
+- **Estado:** Documento individual do Atlas Pessoal de Viagens. Status: Pesquisando / roteiro em estruturação. A separação do Japão e da Coreia do Sul foi solicitada; cidades e sequência abaixo são propostas de planejamento, não reservas.
+- **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
+- **Duração registrada:** **Origem e retorno:** Recife (REC). **Limite absoluto:** 30 dias corridos, incluindo voos, conexões, deslocamentos internos e retorno a Recife.
+
+## Sumário
+
+- [Bloco A — Decidir se vale a pena](#bloco-a-—-decidir-se-vale-a-pena)
+  - [1. Resumo executivo e ficha de decisão](#1-resumo-executivo-e-ficha-de-decisão)
+  - [2. Atratividade e experiências prioritárias](#2-atratividade-e-experiências-prioritárias)
+  - [3. Época recomendada e comparativo sazonal](#3-época-recomendada-e-comparativo-sazonal)
+  - [4. Viabilidade, rota e duração](#4-viabilidade-rota-e-duração)
+- [Bloco B — Definir o formato da viagem](#bloco-b-—-definir-o-formato-da-viagem)
+  - [5. Orçamento resumido e custo-benefício](#5-orçamento-resumido-e-custo-benefício)
+  - [6. Rota detalhada e sequência geográfica](#6-rota-detalhada-e-sequência-geográfica)
+  - [7. Cidades-base, noites e hospedagem por região](#7-cidades-base-noites-e-hospedagem-por-região)
+  - [8. Bate-voltas por cidade-base](#8-bate-voltas-por-cidade-base)
+  - [9. Atrações por modalidade de acesso e excursões específicas](#9-atrações-por-modalidade-de-acesso-e-excursões-específicas)
+  - [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+- [Bloco C — Transformar em roteiro executável](#bloco-c-—-transformar-em-roteiro-executável)
+  - [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
+  - [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
+  - [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
+  - [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+- [Bloco D — Preparar e controlar](#bloco-d-—-preparar-e-controlar)
+  - [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
+  - [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
+  - [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
+  - [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
+  - [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+
+### Navegação por cidade/região
+
+- [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+- [Tóquio](#tóquio)
+- [Kawaguchiko / Cinco Lagos](#kawaguchiko-cinco-lagos)
+- [Hakone](#hakone)
+- [Nagoya](#nagoya)
+- [Takayama](#takayama)
+- [Kanazawa](#kanazawa)
+- [Quioto](#quioto)
+- [Nara — bate-volta desde Quioto](#nara-—-bate-volta-desde-quioto)
+- [Uji — bate-volta de meio dia desde Kyoto](#uji-—-bate-volta-de-meio-dia-desde-kyoto)
+- [Hiroshima e Miyajima](#hiroshima-e-miyajima)
+- [Osaka](#osaka)
+
 > Estrutura revisada conforme a Skill de Planejamento v1.25. Valores, horários, estações e condições de entrada permanecem sujeitos a reconfirmação. Nenhuma proposta abaixo constitui reserva.
 
 ---

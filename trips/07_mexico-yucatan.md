@@ -11,6 +11,18 @@ trip_name: "México — Yucatán"
 
 [← Voltar ao documento mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
+
+## Visão rápida da viagem
+
+- **Viagem:** México — Yucatán.
+- **Estado:** consultar o estado registrado na ficha de decisão; não há classificação resumida no cabeçalho.
+- **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
+
+## Sumário
+
+- [Mapa do grupo](#mapa-do-grupo)
+
+
 ---
 
 **Duração inicial para estudo:** 7--10 dias\

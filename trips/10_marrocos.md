@@ -11,6 +11,83 @@ trip_name: "Marrocos"
 
 [← Voltar ao documento mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
+
+## Visão rápida da viagem
+
+- **Viagem:** Marrocos.
+- **Estado:** consultar o estado registrado na ficha de decisão; não há classificação resumida no cabeçalho.
+- **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
+
+## Sumário
+
+- [Bloco A — Decidir se vale a pena](#bloco-a-—-decidir-se-vale-a-pena)
+  - [1. Resumo executivo e ficha de decisão](#1-resumo-executivo-e-ficha-de-decisão)
+  - [2. Atratividade e experiências prioritárias](#2-atratividade-e-experiências-prioritárias)
+  - [3. Época recomendada e comparativo sazonal](#3-época-recomendada-e-comparativo-sazonal)
+  - [4. Viabilidade, rota e duração](#4-viabilidade-rota-e-duração)
+- [Bloco B — Definir o formato da viagem](#bloco-b-—-definir-o-formato-da-viagem)
+  - [5. Orçamento resumido e custo-benefício](#5-orçamento-resumido-e-custo-benefício)
+  - [6. Rota detalhada e sequência geográfica](#6-rota-detalhada-e-sequência-geográfica)
+  - [7. Cidades-base, noites e hospedagem por região](#7-cidades-base-noites-e-hospedagem-por-região)
+  - [8. Bate-voltas por cidade-base](#8-bate-voltas-por-cidade-base)
+  - [9. Atrações por modalidade de acesso e excursões específicas](#9-atrações-por-modalidade-de-acesso-e-excursões-específicas)
+  - [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+- [Bloco C — Transformar em roteiro executável](#bloco-c-—-transformar-em-roteiro-executável)
+  - [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
+  - [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
+  - [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
+  - [1. Voos internacionais, chegada e conexões](#1-voos-internacionais-chegada-e-conexões)
+  - [2. Marrakech — aeroporto, medina e deslocamentos locais](#2-marrakech-—-aeroporto-medina-e-deslocamentos-locais)
+  - [3. Marrakech → Aït Ben Haddou/Ouarzazate → Vale do Dades](#3-marrakech-→-aït-ben-haddououarzazate-→-vale-do-dades)
+  - [4. Dades → Gargantas de Todra → Merzouga/Erg Chebbi](#4-dades-→-gargantas-de-todra-→-merzougaerg-chebbi)
+  - [5. Merzouga → Vale do Ziz → Midelt/Ifrane → Fez](#5-merzouga-→-vale-do-ziz-→-mideltifrane-→-fez)
+  - [6. Fez e bate-volta a Meknes/Volubilis](#6-fez-e-bate-volta-a-meknesvolubilis)
+  - [7. Fez → Rabat (trem ONCF)](#7-fez-→-rabat-trem-oncf)
+  - [8. Rabat → Casablanca (trem ONCF)](#8-rabat-→-casablanca-trem-oncf)
+  - [9. Casablanca → aeroporto Mohammed V (CMN)](#9-casablanca-→-aeroporto-mohammed-v-cmn)
+  - [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+- [Bloco D — Preparar e controlar](#bloco-d-—-preparar-e-controlar)
+  - [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
+  - [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
+  - [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
+  - [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
+  - [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+
+### Navegação por cidade/região
+
+- [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+- [Marrakech](#marrakech)
+- [Circuito do Atlas e Saara](#circuito-do-atlas-e-saara)
+- [Fez e arredores](#fez-e-arredores)
+- [Rabat](#rabat)
+- [Casablanca](#casablanca)
+- [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
+- [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
+- [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
+- [Transporte detalhado — circuito do Atlas, Saara e cidades imperiais](#transporte-detalhado-—-circuito-do-atlas-saara-e-cidades-imperiais)
+- [1. Voos internacionais, chegada e conexões](#1-voos-internacionais-chegada-e-conexões)
+- [2. Marrakech — aeroporto, medina e deslocamentos locais](#2-marrakech-—-aeroporto-medina-e-deslocamentos-locais)
+- [3. Marrakech → Aït Ben Haddou/Ouarzazate → Vale do Dades](#3-marrakech-→-aït-ben-haddououarzazate-→-vale-do-dades)
+- [4. Dades → Gargantas de Todra → Merzouga/Erg Chebbi](#4-dades-→-gargantas-de-todra-→-merzougaerg-chebbi)
+- [5. Merzouga → Vale do Ziz → Midelt/Ifrane → Fez](#5-merzouga-→-vale-do-ziz-→-mideltifrane-→-fez)
+- [6. Fez e bate-volta a Meknes/Volubilis](#6-fez-e-bate-volta-a-meknesvolubilis)
+- [7. Fez → Rabat (trem ONCF)](#7-fez-→-rabat-trem-oncf)
+- [8. Rabat → Casablanca (trem ONCF)](#8-rabat-→-casablanca-trem-oncf)
+- [9. Casablanca → aeroporto Mohammed V (CMN)](#9-casablanca-→-aeroporto-mohammed-v-cmn)
+- [Como reservar e o que confirmar](#como-reservar-e-o-que-confirmar)
+- [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+- [Orçamento preliminar — duas pessoas, outono de 2027](#orçamento-preliminar-—-duas-pessoas-outono-de-2027)
+- [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
+- [Checklist de documentos e entrada](#checklist-de-documentos-e-entrada)
+- [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
+- [Checklist de segurança e preparação](#checklist-de-segurança-e-preparação)
+- [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
+- [Fontes úteis](#fontes-úteis)
+- [Fontes consultadas e ressalvas do orçamento](#fontes-consultadas-e-ressalvas-do-orçamento)
+- [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
+- [Pendências para a próxima rodada](#pendências-para-a-próxima-rodada)
+- [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+
 ## Bloco A — Decidir se vale a pena
 
 ### 1. Resumo executivo e ficha de decisão

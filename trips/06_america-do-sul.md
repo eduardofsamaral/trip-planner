@@ -11,6 +11,20 @@ trip_name: "América do Sul"
 
 [← Voltar ao documento mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
+
+## Visão rápida da viagem
+
+- **Viagem:** América do Sul.
+- **Estado:** consultar o estado registrado na ficha de decisão; não há classificação resumida no cabeçalho.
+- **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
+
+## Sumário
+
+- [Mapas do grupo](#mapas-do-grupo)
+- [6A. Atacama e Peru](#6a-atacama-e-peru)
+- [6B. Patagônia argentina](#6b-patagônia-argentina)
+
+
 ---
 
 **Duração inicial para estudo:** 18--25 dias se combinados; preferível

@@ -9,6 +9,26 @@ trip_name: "França — Paris, Normandia e Monte Saint-Michel"
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
+
+## Visão rápida da viagem
+
+- **Viagem:** França — Paris, Normandia e Monte Saint-Michel.
+- **Estado:** Documento individual do Atlas Pessoal de Viagens. Origem e retorno padrão: Recife (REC). Limite máximo: 30 dias corridos, incluindo voos, conexões e deslocamentos. Status: Desejado / pesquisando agrupamento. Nenhuma data, cidade-base, noite, passagem ou hospedagem foi confirmada.
+- **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
+
+## Sumário
+
+- [Contexto e decisões preservadas](#contexto-e-decisões-preservadas)
+- [Agrupamento a validar](#agrupamento-a-validar)
+- [Cidades-base, noites e bate-voltas](#cidades-base-noites-e-bate-voltas)
+- [Transporte e acesso — pesquisa necessária](#transporte-e-acesso-—-pesquisa-necessária)
+- [Atrações por modalidade de acesso e excursões específicas](#atrações-por-modalidade-de-acesso-e-excursões-específicas)
+- [Orçamento, documentos e segurança](#orçamento-documentos-e-segurança)
+- [Mapa do agrupamento](#mapa-do-agrupamento)
+- [Pendências prioritárias](#pendências-prioritárias)
+- [Histórico de alterações](#histórico-de-alterações)
+- [Fontes e reconfirmação](#fontes-e-reconfirmação)
+
 ## Contexto e decisões preservadas
 
 Esta viagem foi desmembrada da antiga viagem ampla pela Europa para não misturar o eixo França/Normandia com Dolomitas–Cinque Terre–Suíça–Floresta Negra nem com o Adriático. O destino explicitamente preservado no histórico é **Monte Saint-Michel**; Paris e Normandia aparecem como contexto regional de planejamento a desenvolver. A separação é estrutural; não significa que todas as cidades, noites ou atrações já estejam aprovadas.

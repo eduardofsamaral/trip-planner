@@ -11,6 +11,72 @@ trip_name: "China"
 
 [← Voltar ao documento mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
+
+## Visão rápida da viagem
+
+- **Viagem:** China.
+- **Estado:** Status: destinos e agrupamento em pesquisa. A sequência, as noites e a janela sazonal abaixo são propostas preliminares, não reservas nem decisões finais.
+- **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
+- **Janela registrada:** Status: destinos e agrupamento em pesquisa. A sequência, as noites e a janela sazonal abaixo são propostas preliminares, não reservas nem decisões finais.
+
+## Sumário
+
+- [Bloco A — Decidir se vale a pena](#bloco-a-—-decidir-se-vale-a-pena)
+  - [1. Resumo executivo e ficha de decisão](#1-resumo-executivo-e-ficha-de-decisão)
+  - [2. Atratividade e experiências prioritárias](#2-atratividade-e-experiências-prioritárias)
+  - [3. Época recomendada e comparativo sazonal](#3-época-recomendada-e-comparativo-sazonal)
+  - [4. Viabilidade, rota e duração](#4-viabilidade-rota-e-duração)
+- [Bloco B — Definir o formato da viagem](#bloco-b-—-definir-o-formato-da-viagem)
+  - [5. Orçamento resumido e custo-benefício](#5-orçamento-resumido-e-custo-benefício)
+  - [6. Rota detalhada e sequência geográfica](#6-rota-detalhada-e-sequência-geográfica)
+  - [7. Cidades-base, noites e hospedagem por região](#7-cidades-base-noites-e-hospedagem-por-região)
+  - [8. Bate-voltas por cidade-base](#8-bate-voltas-por-cidade-base)
+  - [9. Atrações por modalidade de acesso e excursões específicas](#9-atrações-por-modalidade-de-acesso-e-excursões-específicas)
+  - [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+- [Bloco C — Transformar em roteiro executável](#bloco-c-—-transformar-em-roteiro-executável)
+  - [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
+  - [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
+  - [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
+  - [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+- [Bloco D — Preparar e controlar](#bloco-d-—-preparar-e-controlar)
+  - [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
+  - [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
+  - [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
+  - [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
+  - [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+- [Visão rápida da viagem](#visão-rápida-da-viagem)
+- [Sumário](#sumário)
+
+### Navegação por cidade/região
+
+- [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+- [Beijing](#beijing)
+- [Xi’an](#xi’an)
+- [Chengdu](#chengdu)
+- [Huanglong e Jiuzhaigou](#huanglong-e-jiuzhaigou)
+- [Zhangjiajie e Furong](#zhangjiajie-e-furong)
+- [Chongqing](#chongqing)
+- [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
+- [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
+- [Beijing e Grande Muralha](#beijing-e-grande-muralha)
+- [Xi’an e Chengdu](#xi’an-e-chengdu)
+- [Jiuzhaigou, Zhangjiajie e Chongqing](#jiuzhaigou-zhangjiajie-e-chongqing)
+- [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
+- [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+- [Hospedagem estimada — 20 noites / quarto duplo](#hospedagem-estimada-—-20-noites-quarto-duplo)
+- [Custos terrestres e atividades — duas pessoas](#custos-terrestres-e-atividades-—-duas-pessoas)
+- [Passagens internacionais e total](#passagens-internacionais-e-total)
+- [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
+- [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
+- [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
+- [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
+- [Modelo A — roteiro continental e saída por Hong Kong](#modelo-a-—-roteiro-continental-e-saída-por-hong-kong)
+- [Modelo B — entrada por Hong Kong e inversão para Beijing](#modelo-b-—-entrada-por-hong-kong-e-inversão-para-beijing)
+- [Macau como bate-volta desde Hong Kong](#macau-como-bate-volta-desde-hong-kong)
+- [Modelo C — incluir Xangai](#modelo-c-—-incluir-xangai)
+- [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+- [Navegação por cidade/região](#navegação-por-cidaderegião)
+
 ---
 
 ## Bloco A — Decidir se vale a pena
@@ -593,3 +659,48 @@ As opções abaixo são modelos alternativos ao roteiro principal, não acrésci
 - **11/12/2026 — padronização estrutural conforme Skill v1.21:** reorganizadas as seções na ordem obrigatória de 16 partes; adicionadas classificação preliminar A–E, critérios de hospedagem, atrações por região, roteiro diário de referência, seções separadas de documentos e segurança/contingências. Movido o comparativo sazonal para a seção de época recomendada, sem alterar a janela principal, bases, noites ou orçamento. Mantidas alternativas como estudos e não como decisões; nenhum serviço foi reservado. Pendências de logística, hospedagem, contatos e operação permanecem explicitamente marcadas para validação.
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
+
+
+## Visão rápida da viagem
+
+- **Viagem:** China.
+- **Estado:** Status: destinos e agrupamento em pesquisa. A sequência, as noites e a janela sazonal abaixo são propostas preliminares, não reservas nem decisões finais.
+- **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
+- **Duração registrada:** Base: Recife (REC). Duração máxima: 30 dias corridos, incluindo ida, deslocamentos e retorno.
+- **Janela registrada:** Status: destinos e agrupamento em pesquisa. A sequência, as noites e a janela sazonal abaixo são propostas preliminares, não reservas nem decisões finais.
+
+## Sumário
+
+- [Bloco A — Decidir se vale a pena](#bloco-a-—-decidir-se-vale-a-pena)
+  - [1. Resumo executivo e ficha de decisão](#1-resumo-executivo-e-ficha-de-decisão)
+  - [2. Atratividade e experiências prioritárias](#2-atratividade-e-experiências-prioritárias)
+  - [3. Época recomendada e comparativo sazonal](#3-época-recomendada-e-comparativo-sazonal)
+  - [4. Viabilidade, rota e duração](#4-viabilidade-rota-e-duração)
+- [Bloco B — Definir o formato da viagem](#bloco-b-—-definir-o-formato-da-viagem)
+  - [5. Orçamento resumido e custo-benefício](#5-orçamento-resumido-e-custo-benefício)
+  - [6. Rota detalhada e sequência geográfica](#6-rota-detalhada-e-sequência-geográfica)
+  - [7. Cidades-base, noites e hospedagem por região](#7-cidades-base-noites-e-hospedagem-por-região)
+  - [8. Bate-voltas por cidade-base](#8-bate-voltas-por-cidade-base)
+  - [9. Atrações por modalidade de acesso e excursões específicas](#9-atrações-por-modalidade-de-acesso-e-excursões-específicas)
+  - [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+- [Bloco C — Transformar em roteiro executável](#bloco-c-—-transformar-em-roteiro-executável)
+  - [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
+  - [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
+  - [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
+  - [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+- [Bloco D — Preparar e controlar](#bloco-d-—-preparar-e-controlar)
+  - [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
+  - [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
+  - [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
+  - [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
+  - [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+
+### Navegação por cidade/região
+
+- [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+- [Beijing](#beijing)
+- [Xi’an](#xi’an)
+- [Chengdu](#chengdu)
+- [Huanglong e Jiuzhaigou](#huanglong-e-jiuzhaigou)
+- [Zhangjiajie e Furong](#zhangjiajie-e-furong)
+- [Chongqing](#chongqing)

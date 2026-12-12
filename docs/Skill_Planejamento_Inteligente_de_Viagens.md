@@ -1,6 +1,6 @@
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.31  
+**Versão:** 1.32  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -429,6 +429,37 @@ Usar a ordem abaixo. Omitir uma seção somente quando ela for realmente inaplic
 - O histórico é sempre a última seção principal. O link para o Atlas pode aparecer também no início para navegação, mas deve permanecer registrado no encerramento da estrutura.
 - Ao padronizar um documento existente, reorganizar blocos completos sem apagar informações, alterar decisões, recalcular valores ou converter sugestões em aprovações. Se uma reorganização exigir mudança substantiva, registrar e solicitar confirmação antes de fazê-la.
 
+### Navegação e sumário dos roteiros
+
+Todo documento individual deve começar, logo após o título, a identificação/status e o link de retorno ao Atlas, com uma **visão rápida da viagem** e um **sumário navegável**. A navegação não substitui, resume nem autoriza remover conteúdo técnico, fichas visuais, fontes, mapas ou decisões.
+
+**Visão rápida da viagem**
+- Identificar viagem e destinos/países conforme o conteúdo existente.
+- Mostrar estado atual do planejamento, sem converter proposta em decisão ou reserva.
+- Indicar origem e retorno configurados, duração porta a porta (ou limite máximo) e janela/ano-base apenas quando já registrados.
+- Apresentar cidades-base e sequência de rota somente quando já houver informação suficiente.
+- Exibir orçamento por pessoa e total do grupo somente quando houver estimativa registrada, com moeda, data-base e premissas; caso contrário, indicar “a pesquisar”.
+- Não inferir nem preencher lacunas. Usar “a confirmar” ou “a pesquisar”.
+
+**Sumário clicável**
+- Criar links internos para os quatro blocos principais e suas seções numeradas, respeitando a hierarquia real do documento.
+- Incluir links para mapas, transportes, orçamento, documentos, segurança, fontes e pendências quando essas seções existirem.
+- Não incluir cada subtítulo operacional ou cada item de checklist no sumário principal; manter a navegação compacta e escaneável.
+- Conferir os identificadores de âncora gerados pelo GitHub, inclusive sufixos de títulos repetidos. Atualizar os links quando títulos ou seções forem renomeados.
+- Em roteiros ainda preliminares ou curtos, criar a mesma estrutura proporcionalmente: não inventar seções nem conteúdo para aparentar completude.
+
+**Índice por cidade-base**
+- Quando uma cidade-base tiver conteúdo extenso, inserir um índice local junto ao início da seção correspondente.
+- O índice local deve apontar para os subtítulos existentes de atrações, gastronomia, passeios locais, bate-voltas, hospedagem e transportes daquela base, conforme aplicável.
+- Não criar um índice vazio nem repetir no índice local informações que já estejam no sumário principal.
+- Em roteiros com muitas bases, agrupar os links por cidade/região e manter a ordem da rota.
+
+**Manutenção**
+- Atualizar visão rápida, sumário principal e índices locais na mesma alteração que criar, remover, mover ou renomear seções relevantes.
+- Validar todos os links internos após a edição; verificar se cada âncora existe e se links relativos continuam corretos.
+- O Atlas mestre continua sendo o índice geral das viagens; não duplicar nele sumários ou conteúdo detalhado dos roteiros.
+- Preservar a estrutura e as decisões existentes. A introdução da navegação é uma camada editorial, não uma reestruturação do roteiro.
+
 ## 6. Padrão de linguagem e apresentação
 
 Aplicar o [Padrão Visual Compartilhado](./Padrao_Visual_Compartilhado.md) em todo documento e resposta produzidos por esta Skill. A diretriz é obrigatória também quando os guias especializados não forem acionados.
@@ -752,6 +783,7 @@ A Skill de planejamento continua responsável pela decisão de incluir atraçõe
 ---
 
 ## Histórico de versões
+- **1.32 — 12/12/2026:** padronizada a navegação dos roteiros com visão rápida, sumário clicável e índice local por cidade-base quando necessário; definidos critérios de atualização e validação de âncoras, sem reduzir conteúdo ou alterar decisões.
 
 Os registros abaixo documentam decisões e instruções de versões anteriores. Quando uma regra histórica tiver sido substituída, prevalece o texto operacional vigente nas seções atuais desta Skill; o histórico não reativa procedimentos antigos.
 
