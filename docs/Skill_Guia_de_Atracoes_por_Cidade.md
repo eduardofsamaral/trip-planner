@@ -43,8 +43,10 @@ Não incluir estabelecimentos comerciais comuns como atrações principais, salv
 4. Cruzar fontes independentes confiáveis para relevância histórica/cultural e dados operacionais importantes.
 5. Identificar atrações significativas por categoria e região; evitar duplicatas e nomes alternativos da mesma atração.
 6. Priorizar com base em relevância cultural/histórica, singularidade, interesse para visitantes, qualidade da experiência e viabilidade de visita.
-7. Verificar preço, horário, dias de fechamento, reserva, localização, acessibilidade e meios de pagamento sempre que disponíveis.
-8. Apresentar as lacunas explicitamente; não preencher lacunas com suposições.
+7. Verificar preço, horário, dias de fechamento, reserva, localização, acessibilidade, meios de pagamento e sazonalidade sempre que disponíveis.
+8. Identificar, para cada atração cuja experiência varie ao longo do ano, a melhor época ou janela de visita, os períodos a evitar e o motivo (clima, fechamento, acesso, lotação, condições naturais, visibilidade, fauna/flora ou operação). Se não houver sazonalidade relevante, registrar “visita possível durante todo o ano”, quando sustentado.
+9. Distinguir sazonalidade da atração (janela em que ela oferece a melhor experiência) de funcionamento (datas em que abre/fecha) e de condições operacionais (acesso sujeito a clima, maré, neve, estrada, trilha, reserva ou transporte).
+10. Apresentar as lacunas explicitamente; não preencher lacunas com suposições.
 
 ### 3.1 Relevância e prioridade
 
@@ -73,6 +75,9 @@ Sempre que possível, incluir:
 | Preço | Valor por perfil de visitante e moeda local |
 | Estado do preço | Confirmado, estimado, não confirmado ou não encontrado |
 | Gratuidade | Gratuita, paga, parcialmente gratuita ou gratuita em dias/horários específicos |
+| Melhor época para visitar | Meses/estação ou janela recomendada, com justificativa e nível de confiança |
+| Período a evitar | Meses/estação ou condições menos favoráveis, com motivo; se não houver, registrar que não foi identificado período a evitar |
+| Sazonalidade e operação | Distinguir melhor experiência, calendário de funcionamento e restrições de acesso/condições naturais |
 | Horários | Dias e horários, incluindo fechamentos e sazonalidade |
 | Reserva | Obrigatória, recomendada, dispensável ou não encontrada |
 | Acessibilidade | Informações confirmadas sobre mobilidade, elevadores, rampas e outras condições |
@@ -82,6 +87,22 @@ Sempre que possível, incluir:
 | Fontes | Links diretos e data de consulta |
 
 Não estimar duração, acessibilidade ou distância com falsa precisão. Identificar claramente estimativas e método.
+
+### 4.1 Melhor época e períodos a evitar
+
+Para cada atração, avaliar se a experiência muda materialmente ao longo do ano. Quando mudar, registrar:
+
+- **Melhor época/janela:** meses, estação ou período aproximado em que as condições tendem a ser mais favoráveis e por quê.
+- **Período a evitar ou de menor qualidade:** meses ou condições em que a visita tende a ser menos satisfatória, difícil, insegura, inacessível ou sujeita a fechamento; explicar o motivo.
+- **O que muda:** clima, chuva, calor/frio, neve, floração, folhagem, fauna, aurora, nível da água, maré, visibilidade, luz do dia, trilhas/estradas, lotação, horários ou calendário operacional.
+- **Grau de certeza:** confirmado por calendário/operador oficial, padrão sazonal sustentado por fontes, estimativa/climatologia ou não confirmado.
+- **Alternativa:** quando a janela ideal não coincidir com a viagem, indicar se existe uma experiência substituta, acesso parcial ou se é melhor retirar a atração do roteiro-base.
+
+Não inventar meses exatos quando o fenômeno varia anualmente. Preferir janelas aproximadas e explicar a variabilidade. Separar “melhor época para visitar” de “aberto ao público”: uma atração pode funcionar o ano inteiro e ainda assim ter uma estação claramente superior. Também pode ter boa época climática, mas fechar por manutenção, neve, maré ou calendário. Verificar as condições específicas do ano da viagem antes de reservar.
+
+Se não houver sazonalidade relevante, registrar “sem sazonalidade significativa identificada” ou “visita possível durante todo o ano”, conforme as fontes. Não criar artificialmente uma época a evitar. Para riscos meteorológicos, ambientais ou de segurança, usar fontes oficiais e não minimizar alertas.
+
+A pesquisa de sazonalidade por atração é obrigatória quando houver indícios de que a experiência, o acesso ou o funcionamento variem ao longo do ano. Isso não elimina a regra da Skill de Planejamento que condiciona a comparação sazonal completa da viagem à nota mínima de 7/9 critérios não sazonais: mesmo abaixo desse limiar, devem ser registrados os alertas específicos que afetem a viabilidade de atrações prioritárias.
 
 ## 5. Proximidade e organização geográfica
 
@@ -145,6 +166,7 @@ Entregar, conforme o volume e a necessidade:
 3. **Catálogo por região/proximidade:** fichas ou tabela comparável, com preço, estado da informação e meios de pagamento.
 4. **Atrações gratuitas e de baixo custo:** quando houver dados suficientes.
 5. **Atrações que exigem planejamento:** reserva, horários restritos, sazonalidade ou compra antecipada.
+6. **Calendário sazonal por atração:** melhores janelas, períodos a evitar, variações anuais e restrições operacionais para as atrações prioritárias.
 6. **Mapa:** incluir mapa com as atrações efetivamente recomendadas quando a distribuição geográfica ajudar a escolher ou agrupar visitas. Não mapear locais não verificados.
 7. **Lacunas e reconfirmações:** listar dados não encontrados, não confirmados e informações a verificar antes da visita.
 8. **Fontes:** referências diretas associadas às afirmações.
@@ -160,6 +182,7 @@ Descrever acessibilidade com precisão: acessibilidade do edifício não garante
 ## 10. Limites e transparência
 
 - A presença de uma atração em lista não garante que esteja aberta na data da visita.
+- A indicação de melhor época é uma orientação baseada em padrões e fontes disponíveis, não uma garantia de clima, floração, neve, fauna, visibilidade ou funcionamento. Reconfirmar calendário e condições para o ano/data específicos.
 - Não afirmar disponibilidade de ingresso sem consulta em tempo real ao canal de venda.
 - Não inventar links, endereços, tarifas ou meios de pagamento.
 - Não inferir aceitação de cartão a partir do país, da cidade ou de estabelecimentos próximos.
