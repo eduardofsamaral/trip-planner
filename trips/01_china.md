@@ -299,6 +299,38 @@ Esta seção complementa a distribuição de hospedagens. Os tempos são estimat
 - Xangai: somente no Modelo C da seção 15.
 - Essas extensões não integram a rota-base nem seu orçamento.
 
+#### Fotografias das atrações por cidade/região
+
+As imagens são referências visuais dos lugares incluídos no roteiro e não representam condições garantidas de clima, folhagem ou lotação nas datas futuras.
+
+### Beijing e Grande Muralha
+![Cidade Proibida em Beijing, exemplo da arquitetura imperial chinesa](https://commons.wikimedia.org/wiki/Special:FilePath/Forbidden_City_Beijing_China.jpg?width=960)
+
+![Grande Muralha em Mutianyu, uma das excursões previstas desde Beijing](https://commons.wikimedia.org/wiki/Special:FilePath/67054-The-Great-Wall%2C_Mutianyu.jpg?width=960)
+
+### Xi’an e Chengdu
+![Guerreiros de Terracota em Xi’an](https://commons.wikimedia.org/wiki/Special:FilePath/Xi'an_-_China_-_Terracotta_Army_01.jpg?width=960)
+
+![Panda-gigante na região de Chengdu](https://commons.wikimedia.org/wiki/Special:FilePath/Chengdu_Giant_panda.jpg?width=960)
+
+### Jiuzhaigou, Zhangjiajie e Chongqing
+![Lago na região cênica de Jiuzhaigou](https://commons.wikimedia.org/wiki/Special:FilePath/Lake_in_Jiuzhaigou.jpg?width=960)
+
+![Pilares de arenito no Parque Nacional de Zhangjiajie](https://commons.wikimedia.org/wiki/Special:FilePath/Zhangjiajie_National_Forest_Park.jpg?width=960)
+
+![Hongyadong iluminado à noite em Chongqing](https://commons.wikimedia.org/wiki/Special:FilePath/Hongyadong_night_lights_Chongqing.jpg?width=960)
+
+### Créditos e licenças
+- **Cidade Proibida, Beijing:** Philip Nalangan, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Forbidden_City_Beijing_China.jpg), CC BY 4.0.
+- **Grande Muralha em Mutianyu:** xiquinhosilva, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:67054-The-Great-Wall,_Mutianyu.jpg), CC BY 2.0.
+- **Exército de Terracota:** Vanvelthem Cédric, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xi%27an_-_China_-_Terracotta_Army_01.jpg), CC BY-SA 4.0.
+- **Panda-gigante em Chengdu:** Pakawut kenta, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chengdu_Giant_panda.jpg), CC BY-SA 4.0.
+- **Lago em Jiuzhaigou:** MSK, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lake_in_Jiuzhaigou.jpg), CC BY-SA 3.0.
+- **Parque Nacional de Zhangjiajie:** Kuruman, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zhangjiajie_National_Forest_Park.jpg), CC BY 2.0.
+- **Hongyadong, Chongqing:** Lianguanlun, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hongyadong_night_lights_Chongqing.jpg), CC BY 4.0.
+
+As imagens não foram alteradas. As licenças CC BY exigem atribuição; CC BY-SA exige também que adaptações sejam compartilhadas sob licença compatível. Conferir as páginas de origem antes de reutilizar as fotografias fora deste documento.
+
 ### 10. Gastronomia e culinária local
 
 ![Pato laqueado de Beijing servido em restaurante local](https://commons.wikimedia.org/wiki/Special:FilePath/Peking_duck_by_Mr_Wabu_in_Beijing.jpg?width=960)
@@ -393,36 +425,6 @@ Os mapas abaixo servem para visualizar os agrupamentos; não substituem a valida
 - [Atrações de Beijing](https://www.google.com/maps/search/?api=1&query=Forbidden%20City%2C%20Temple%20of%20Heaven%2C%20Summer%20Palace%2C%20Beijing%2C%20China)
 - [Atrações de Zhangjiajie](https://www.google.com/maps/search/?api=1&query=Tianmen%20Mountain%2C%20Zhangjiajie%20National%20Forest%20Park%2C%20Golden%20Whip%20Stream%2C%20China)
 
-
-As imagens são referências visuais dos lugares incluídos no roteiro e não representam condições garantidas de clima, folhagem ou lotação nas datas futuras.
-
-### Beijing e Grande Muralha
-![Cidade Proibida em Beijing, exemplo da arquitetura imperial chinesa](https://commons.wikimedia.org/wiki/Special:FilePath/Forbidden_City_Beijing_China.jpg?width=960)
-
-![Grande Muralha em Mutianyu, uma das excursões previstas desde Beijing](https://commons.wikimedia.org/wiki/Special:FilePath/67054-The-Great-Wall%2C_Mutianyu.jpg?width=960)
-
-### Xi’an e Chengdu
-![Guerreiros de Terracota em Xi’an](https://commons.wikimedia.org/wiki/Special:FilePath/Xi'an_-_China_-_Terracotta_Army_01.jpg?width=960)
-
-![Panda-gigante na região de Chengdu](https://commons.wikimedia.org/wiki/Special:FilePath/Chengdu_Giant_panda.jpg?width=960)
-
-### Jiuzhaigou, Zhangjiajie e Chongqing
-![Lago na região cênica de Jiuzhaigou](https://commons.wikimedia.org/wiki/Special:FilePath/Lake_in_Jiuzhaigou.jpg?width=960)
-
-![Pilares de arenito no Parque Nacional de Zhangjiajie](https://commons.wikimedia.org/wiki/Special:FilePath/Zhangjiajie_National_Forest_Park.jpg?width=960)
-
-![Hongyadong iluminado à noite em Chongqing](https://commons.wikimedia.org/wiki/Special:FilePath/Hongyadong_night_lights_Chongqing.jpg?width=960)
-
-### Créditos e licenças
-- **Cidade Proibida, Beijing:** Philip Nalangan, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Forbidden_City_Beijing_China.jpg), CC BY 4.0.
-- **Grande Muralha em Mutianyu:** xiquinhosilva, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:67054-The-Great-Wall,_Mutianyu.jpg), CC BY 2.0.
-- **Exército de Terracota:** Vanvelthem Cédric, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xi%27an_-_China_-_Terracotta_Army_01.jpg), CC BY-SA 4.0.
-- **Panda-gigante em Chengdu:** Pakawut kenta, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chengdu_Giant_panda.jpg), CC BY-SA 4.0.
-- **Lago em Jiuzhaigou:** MSK, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lake_in_Jiuzhaigou.jpg), CC BY-SA 3.0.
-- **Parque Nacional de Zhangjiajie:** Kuruman, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zhangjiajie_National_Forest_Park.jpg), CC BY 2.0.
-- **Hongyadong, Chongqing:** Lianguanlun, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hongyadong_night_lights_Chongqing.jpg), CC BY 4.0.
-
-As imagens não foram alteradas. As licenças CC BY exigem atribuição; CC BY-SA exige também que adaptações sejam compartilhadas sob licença compatível. Conferir as páginas de origem antes de reutilizar as fotografias fora deste documento.
 
 ### 14. Transportes internacionais e internos
 
