@@ -17,7 +17,6 @@ trip_name: "Alpes, Riviera Italiana e Floresta Negra"
 - **Viagem:** Alpes, Riviera Italiana e Floresta Negra.
 - **Estado:** Status: Pesquisando / roteiro em desenvolvimento. Sequência, noites e aeroportos permanecem em avaliação; não são reservas.
 - **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
-- **Duração registrada:** Origem e retorno: Recife (REC). Limite: 30 dias corridos, incluindo voos, conexões e deslocamentos.
 
 ## Sumário
 
