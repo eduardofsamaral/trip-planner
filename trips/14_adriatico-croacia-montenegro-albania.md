@@ -28,7 +28,15 @@ trip_name: "Adriático e Bálcãs Ocidentais — Albânia, Montenegro, Croácia,
 
 ### 2. Atratividade e experiências prioritárias
 
-Síntese executiva das experiências prioritárias: **a consolidar a partir do catálogo de atrações da seção 10**, preservando as prioridades já registradas. Esta seção não substitui nem duplica as fichas detalhadas. Não foram criadas novas prioridades nesta reorganização.
+A atratividade está na combinação de centros históricos, litoral do Adriático e natureza, com uma rota terrestre contínua:
+
+- **Tirana e Shkodër:** cultura urbana e porta de entrada para os Alpes Albaneses/região norte.
+- **Kotor e Dubrovnik:** cidades muradas, baías e patrimônio costeiro.
+- **Split e Zadar:** palácios, centros históricos e litoral; Plitvice permanece como bate-volta desde Zadar.
+- **Ljubljana:** capital compacta e base final na Eslovênia.
+- **Veneza:** duas noites turísticas ao final, parte integrante da configuração atual.
+
+O uso prioritário de ônibus, trem e ferry é uma premissa do roteiro. A sequência e as noites estão em desenvolvimento; não há orçamento vigente após a mudança de rota.
 
 ### 3. Época recomendada e comparativo sazonal
 
@@ -65,7 +73,7 @@ Síntese executiva das experiências prioritárias: **a consolidar a partir do c
 
 ### 4. Viabilidade, rota e duração
 
-A viabilidade porta a porta deve ser confirmada com voos e conexões reais, respeitando Recife (REC) como origem e retorno e o limite de 30 dias corridos. A classificação conclusiva permanece **pendente de validação** quando os dados existentes não comprovarem todos os fatores críticos.
+**Avaliação preliminar: viabilidade ainda não demonstrada.** O plano considera 19 noites (17 nas sete bases centrais e duas noites turísticas em Veneza), mas a duração porta a porta e o orçamento foram suspensos para recalibração após a inversão da rota, retirada de Zagreb e mudança do aeroporto de saída. É necessário comparar REC–Tirana (TIA) e retorno por Veneza (VCE), além de LJU/ZAG/MXP como alternativas, incluindo acesso aos aeroportos e conexões protegidas. Confirmar horários e frequência dos ônibus/ferries, fronteiras, Zadar–Plitvice e Zadar–Ljubljana. Não declarar a viagem viável até provar que a soma completa cabe em 30 dias e que o ritmo de oito bases é confortável.
 
 
 
@@ -73,7 +81,7 @@ A viabilidade porta a porta deve ser confirmada com voos e conexões reais, resp
 
 ### 5. Orçamento resumido e custo-benefício
 
-Resumo a derivar exclusivamente do orçamento detalhado da seção 14, com as mesmas premissas, data-base e número de viajantes. Não foi criado novo total nem recalculada qualquer estimativa nesta reorganização.
+**Orçamento resumido: pendente de recalibração.** A faixa anterior de R$ 52.250–80.135 (setembro/2027) e R$ 50.545–77.605 (maio–junho/2027) corresponde à sequência antiga, com entrada por Veneza, pernoite em Plitvice e retorno por Tirana, e está expressamente suspensa. Não reutilizar esses valores. A nova estimativa deve cobrir duas pessoas, 19 noites, 17 noites nas bases centrais + duas em Veneza, voos REC–TIA e saída a comparar, transporte público, bate-volta a Plitvice, atrações, seguro e contingência.
 
 ### 6. Rota detalhada e sequência geográfica
 
