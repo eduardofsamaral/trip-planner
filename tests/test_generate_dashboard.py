@@ -51,6 +51,15 @@ Referências oficiais.
         self.assertTrue(checks["voos_rec"])
         self.assertTrue(dashboard.flight_section_has_iata_code(markdown))
 
+    def test_iata_code_must_be_inside_flight_section(self):
+        markdown = """
+## Rota
+REC é apenas a origem mencionada no texto geral.
+## Voos internacionais
+A definir.
+"""
+        self.assertFalse(dashboard.flight_section_has_iata_code(markdown))
+
     def test_season_and_safety_need_both_parts(self):
         markdown = """
 ## Melhor época
@@ -73,9 +82,11 @@ Cuidados e contatos.
 
     def test_seasonal_eligibility_excludes_its_own_point(self):
         checks = {key: False for key, _ in dashboard.CRITERIA}
-        checks.update({key: True for key in list(checks) if key != "sazonalidade"}[:6]})
+        nonseasonal = [key for key in checks if key != "sazonalidade"]
+        for key in nonseasonal[:6]:
+            checks[key] = True
         self.assertFalse(dashboard.seasonal_comparison_eligible(checks))
-        checks["voos_rec"] = True
+        checks["hospedagem"] = True
         self.assertTrue(dashboard.seasonal_comparison_eligible(checks))
         checks["sazonalidade"] = True
         self.assertTrue(dashboard.seasonal_comparison_eligible(checks))
