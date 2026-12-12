@@ -182,7 +182,7 @@ Fonte prioritária: Ministério do Turismo e Antiguidades do Egito, tabela ofici
 | 13 | Abu Simbel → Aswan | Visita conforme horário de funcionamento e retorno a Aswan; manter o restante do dia sem excursão adicional |
 | 14 | Cairo ou trânsito | Retorno e conexão |
 | 15 | Em trânsito | Voo de retorno |
-| 16 | Recife / margem | Chegada conforme malha aérea |
+| 16 | Recife | Chegada conforme malha aérea |
 
 ## Mapas
 - [Cairo, Gizé, GEM e Saqqara](https://www.google.com/maps/dir/?api=1&origin=Giza%20Pyramids&destination=Saqqara%2C%20Egypt&waypoints=Grand%20Egyptian%20Museum&travelmode=driving)
@@ -297,7 +297,7 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 ## Orçamento individual — Egito
 <badge>Estimativa modelada — não é cotação</badge>
 
-**Escopo:** duas pessoas, quarto duplo, padrão confortável (hotéis de categoria intermediária/4 estrelas bem avaliados, banheiro privativo e ar-condicionado; sem resorts de luxo), 16 dias porta a porta, 13 noites de hospedagem conforme o calendário detalhado (Cairo/Gizé, incluindo a noite de retorno; Luxor; Aswan), bagagem despachada quando necessária, refeições regulares, atrações principais, excursão compartilhada rodoviária a Abu Simbel e seguro. Origem e retorno Recife (REC).
+**Escopo do orçamento atualmente modelado:** duas pessoas, quarto duplo, padrão confortável (hotéis de categoria intermediária/4 estrelas bem avaliados, banheiro privativo e ar-condicionado; sem resorts de luxo), 16 dias porta a porta, 13 noites de hospedagem no cenário anterior sem pernoite em Abu Simbel (Cairo/Gizé, incluindo a noite de retorno; Luxor; Aswan), bagagem despachada quando necessária, refeições regulares, atrações principais, excursão compartilhada rodoviária a Abu Simbel no mesmo dia e seguro. Origem e retorno Recife (REC). **Este valor não representa o custo da alternativa do calendário com pernoite em Abu Simbel**; se essa alternativa for escolhida, substituir uma noite de Aswan pela noite em Abu Simbel e recalcular hospedagem, alimentação e transporte.
 
 **Ressalva logística:** esta estimativa foi modelada antes da revisão da classificação de Abu Simbel e ainda incorpora uma excursão compartilhada rodoviária no mesmo dia. Não representa o custo de uma pernoite em Abu Simbel. Se a opção terrestre for aprovada e couber no fluxo, recalcular hospedagem (substituição de uma noite de Aswan, sem aumento automático de noites), transporte de ida e volta, alimentação e eventuais voos. Se a opção não couber sem alongar ou prejudicar a sequência, mantê-la como extensão opcional fora do orçamento-base.
 
