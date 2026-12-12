@@ -1,3 +1,8 @@
+---
+trip_id: "14"
+trip_name: "Adriático — Croácia, Montenegro e Albânia"
+---
+
 # Viagem 14 — Adriático e Bálcãs Ocidentais: Croácia, Montenegro e Albânia
 
 > Documento individual do Atlas Pessoal de Viagens. Origem e retorno padrão: Recife (REC). Limite máximo: 30 dias corridos, incluindo voos, conexões, fronteiras e deslocamentos internos. Status: **Pesquisando / roteiro em desenvolvimento**. Nenhuma reserva realizada.
