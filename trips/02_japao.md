@@ -15,7 +15,11 @@ trip_name: "Japão"
 
 ---
 
-## 1. Identificação da viagem
+## Bloco A — Decidir se vale a pena
+
+### 1. Resumo executivo e ficha de decisão
+
+### 1. 1. Identificação da viagem
 
 **Viagem 02 — Japão: história e cultura tradicional.** Status: pesquisando / roteiro em estruturação. A separação do Japão e da Coreia do Sul foi solicitada; cidades e sequência permanecem propostas de planejamento, não reservas.
 
@@ -29,15 +33,13 @@ A prioridade é história japonesa, cidades históricas e cultura tradicional, e
 
 **Origem e retorno:** Recife (REC). **Limite absoluto:** 30 dias corridos, incluindo voos, conexões, deslocamentos internos e retorno a Recife.
 
-## 2. Rota e duração
+### 2. Atratividade e experiências prioritárias
 
-**Rota-base em avaliação:** Recife (REC) → Tóquio (HND/NRT) → Kawaguchiko/Fuji → Hakone → **Nagoya (1 noite)** → Takayama → Shirakawa-go → Kanazawa → Kyoto (com bate-voltas a Nara e Uji) → Hiroshima (com Miyajima) → Osaka/Kansai (KIX) → Recife.
+Síntese executiva das experiências prioritárias: **a consolidar a partir do catálogo de atrações da seção 10**, preservando as prioridades já registradas. Esta seção não substitui nem duplica as fichas detalhadas. Não foram criadas novas prioridades nesta reorganização.
 
-A rota mantém o fluxo oeste após a região do Fuji e termina em Kansai, sem retornar a Tóquio. A entrada por Tóquio e saída por KIX é uma hipótese de open jaw a comparar com passagens de ida e volta pelo mesmo aeroporto. Não é uma reserva nem uma combinação de voos validada. A comparação de voos deverá respeitar a regra da Skill: no máximo uma conexão por trecho como exceção, e nenhuma conexão em país que exija visto de trânsito/entrada de brasileiros sem isenção oficial confirmada.
+### 3. Época recomendada e comparativo sazonal
 
-**Duração de referência:** 19 noites no Japão e aproximadamente 23 dias porta a porta no cenário de conexão eficiente; trabalhar com margem de 24–27 dias e preservar o limite absoluto de 30 dias. A distribuição diária, sazonalidade e transportes detalhados aparecem nas seções seguintes.
-
-## 3. Época recomendada e comparativo sazonal
+### 3. 3. Época recomendada e comparativo sazonal
 
 **Data da análise:** 11/12/2026. A escolha da estação altera a experiência e a ordem mais favorável do roteiro. Sakura e koyo são fenômenos separados; não é possível observar os dois picos na mesma viagem.
 
@@ -114,7 +116,31 @@ A primavera merece atenção própria mesmo com o outono mantido como estação 
 
 - **11/12/2026 — atualização da Skill v1.9 (regra dos três meses):** a janela alternativa de primavera foi antecipada de 2028 para 2027, pois as datas representativas (fim de março a abril) estão além do limite de três meses. O outono/2027 permanece como período principal aprovado; a primavera continua apenas cenário alternativo/modelado, sem alterar o roteiro-base nem constituir reserva.
 
-## 4. Cidades-base, noites e hospedagem por região
+### 4. Viabilidade, rota e duração
+
+A viabilidade porta a porta deve ser confirmada com voos e conexões reais, respeitando Recife (REC) como origem e retorno e o limite de 30 dias corridos. A classificação conclusiva permanece **pendente de validação** quando os dados existentes não comprovarem todos os fatores críticos.
+
+
+
+## Bloco B — Definir o formato da viagem
+
+### 5. Orçamento resumido e custo-benefício
+
+Resumo a derivar exclusivamente do orçamento detalhado da seção 14, com as mesmas premissas, data-base e número de viajantes. Não foi criado novo total nem recalculada qualquer estimativa nesta reorganização.
+
+### 6. Rota detalhada e sequência geográfica
+
+### 6. 2. Rota e duração
+
+**Rota-base em avaliação:** Recife (REC) → Tóquio (HND/NRT) → Kawaguchiko/Fuji → Hakone → **Nagoya (1 noite)** → Takayama → Shirakawa-go → Kanazawa → Kyoto (com bate-voltas a Nara e Uji) → Hiroshima (com Miyajima) → Osaka/Kansai (KIX) → Recife.
+
+A rota mantém o fluxo oeste após a região do Fuji e termina em Kansai, sem retornar a Tóquio. A entrada por Tóquio e saída por KIX é uma hipótese de open jaw a comparar com passagens de ida e volta pelo mesmo aeroporto. Não é uma reserva nem uma combinação de voos validada. A comparação de voos deverá respeitar a regra da Skill: no máximo uma conexão por trecho como exceção, e nenhuma conexão em país que exija visto de trânsito/entrada de brasileiros sem isenção oficial confirmada.
+
+**Duração de referência:** 19 noites no Japão e aproximadamente 23 dias porta a porta no cenário de conexão eficiente; trabalhar com margem de 24–27 dias e preservar o limite absoluto de 30 dias. A distribuição diária, sazonalidade e transportes detalhados aparecem nas seções seguintes.
+
+### 7. Cidades-base, noites e hospedagem por região
+
+### 7. 4. Cidades-base, noites e hospedagem por região
 
 | Base | Noites | Foco | Avaliação |
 |---|---:|---|---|
@@ -159,7 +185,9 @@ Para duas pessoas, priorizar conforto intermediário sem luxo e localização pr
 
 **Estado da pesquisa:** o documento define áreas candidatas e critérios, mas não contém shortlist de estabelecimentos individualmente verificados nem reservas.
 
-## 5. Bate-voltas por cidade-base
+### 8. Bate-voltas por cidade-base
+
+### 8. 5. Bate-voltas por cidade-base
 
 Esta seção fica imediatamente após **Cidades-base e noites** para permitir a leitura conjunta: primeiro a distribuição das hospedagens; em seguida, o que pode ser visitado sem trocar de hotel. Os tempos abaixo são estimativas de planejamento por sentido, combinando o trecho principal de transporte com acessos urbanos e caminhada até as áreas turísticas. Não são horários garantidos nem cotações.
 
@@ -191,7 +219,9 @@ Esta seção fica imediatamente após **Cidades-base e noites** para permitir a 
 
 > Os tempos porta a porta são faixas de planejamento derivadas dos tempos de trem/ônibus/ferry publicados e de margens para acesso e caminhada. Antes da viagem, conferir a hospedagem exata, estações de partida, frequência, obras, horários de atrações e eventuais reservas.
 
-## 6. Atrações por modalidade de acesso e excursões específicas
+### 9. Atrações por modalidade de acesso e excursões específicas
+
+### 9. 6. Atrações por modalidade de acesso e excursões específicas
 
 ### Critérios da classificação
 
@@ -220,7 +250,9 @@ Esta seção fica imediatamente após **Cidades-base e noites** para permitir a 
 
 A classificação é preliminar e baseada no roteiro e nas fontes já citadas; não substitui a confirmação de horários, reservas, clima e operação no ano da viagem.
 
-## 7. Atrações e passeios por cidade ou região
+### 10. Atrações e gastronomia por cidade ou região
+
+### 10. 7. Atrações e passeios por cidade ou região
 
 ### Tóquio
 - Selecionar bairros históricos, museus e arquitetura conforme interesse; evitar transformar a etapa em foco principal.
@@ -269,7 +301,13 @@ A classificação é preliminar e baseada no roteiro e nas fontes já citadas; n
 - Estadia curta para gastronomia, bairros e atrações selecionadas.
 - Não retirar noites de Quioto ou Kanazawa para ampliar Osaka, salvo mudança explícita de prioridade.
 
-## 8. Roteiro diário de referência
+
+
+## Bloco C — Transformar em roteiro executável
+
+### 11. Roteiro diário de referência
+
+### 11. 8. Roteiro diário de referência
 
 ### Calendário diário de referência — 23 dias porta a porta
 
@@ -316,7 +354,9 @@ Hakone permanece **entre Kawaguchiko e Takayama**, sem retorno a Tóquio.
 2. **Kawaguchiko → Hakone:** não presumir ligação ferroviária direta. A opção terrestre a estudar é ônibus via Gotemba, com troca e dependência de horários; a viagem tende a consumir boa parte da manhã/tarde. Reservar margem e reconfirmar a ligação para o bairro/ryokan escolhido. [Tabela Gotemba–Kawaguchiko](https://www.japan-guide.com/bus/gotemba.html); [rota atualizada via Gotemba](https://waysofjapan.com/articles/hakone-and-kawaguchiko-in-one-trip/).
 3. **Hakone → Takayama:** seguir até Odawara, Shinkansen para Nagoya e Limited Express Hida para Takayama. O Hida leva aproximadamente 2h20–2h30; somando o acesso a Odawara, o Shinkansen, a conexão e o trecho final, reservar **4h30–5h30 porta a porta** como estimativa de planejamento. [JR Central — roteiro Nagoya/Takayama](https://global.jr-central.co.jp/en/goldenroute/itineraries/takayama-gero-craftsmanship-onsen/).
 
-## 9. Mapas e referências visuais
+### 12. Mapas e referências visuais
+
+### 12. 9. Mapas e referências visuais
 
 ### Mapas
 
@@ -381,7 +421,9 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 As licenças CC BY exigem atribuição; as licenças CC BY-SA também exigem que adaptações sejam compartilhadas sob licença compatível. Não foram feitas alterações nas fotografias. Conferir novamente as páginas de origem caso as imagens sejam reutilizadas fora deste documento.
 
-## 10. Transportes internacionais e internos
+### 13. Transportes internacionais e internos
+
+### 13. 10. Transportes internacionais e internos
 
 ### Trecho Takayama — Shirakawa-go — Kanazawa
 
@@ -415,7 +457,9 @@ As licenças CC BY exigem atribuição; as licenças CC BY-SA também exigem que
 
 **Regra de escolha modal:** não recomendar voo doméstico para estes trechos. Trem e ônibus são adequados e evitam check-in aeroportuário, bagagem, deslocamento a aeroportos e risco de conexão. Os tempos são referências de planejamento, não horários garantidos; atualizar com os operadores quando as datas estiverem definidas.
 
-## 11. Orçamento detalhado e premissas
+### 14. Orçamento detalhado e premissas
+
+### 14. 11. Orçamento detalhado e premissas
 
 **Orçamento preliminar — outono/2027, 19 noites, cenário confortável sem luxo, com uma noite em Nagoya.** A estimativa abaixo é um modelo de planejamento, não cotação nem reserva. Para tornar o cálculo útil sem presumir o tamanho definitivo do grupo, apresento o cenário de **duas pessoas compartilhando quarto** e o equivalente por pessoa. A hospedagem individual não custa necessariamente metade do quarto duplo.
 
@@ -466,7 +510,13 @@ Novembro é período de procura elevada, especialmente em Kyoto. Dados de 2026 i
 
 **Não incluído:** compras, lembranças, lavanderia, taxas de bagagem extra, táxis fora do previsto, upgrades, refeições especiais, custo de emissão/renovação de passaporte e deslocamentos domésticos no Brasil até Recife. A contingência de 10% cobre oscilações moderadas, não uma alta excepcional de tarifas aéreas ou hospedagem.
 
-## 12. Documentos, vistos e regras de entrada
+
+
+## Bloco D — Preparar e controlar
+
+### 15. Documentos, vistos e regras de entrada
+
+### 15. 12. Documentos, vistos e regras de entrada
 
 ### Entrada, passaporte e conexões
 
@@ -475,7 +525,9 @@ Novembro é período de procura elevada, especialmente em Kyoto. Dados de 2026 i
 
 **Ponto a confirmar:** o texto-fonte ainda não traz uma determinação final de visto/isenção para brasileiros. Antes de comprar, consultar fonte oficial japonesa e confirmar validade do passaporte, condições de entrada e eventuais procedimentos aplicáveis. Para cada escala, verificar país de trânsito, bilhete único ou separado, troca de aeroporto, pernoite, retirada de bagagem e possibilidade de sair da área internacional. Não presumir que conexão airside dispense visto.
 
-## 13. Segurança, saúde, cultura, contatos e contingências
+### 16. Segurança, saúde, cultura, contatos e contingências
+
+### 16. 13. Segurança, saúde, cultura, contatos e contingências
 
 ### Segurança, saúde e preparação prática
 
@@ -485,7 +537,9 @@ Novembro é período de procura elevada, especialmente em Kyoto. Dados de 2026 i
 
 **Itens a desenvolver/confirmar antes da viagem:** procedimentos oficiais para emergências no Japão; contatos consulares brasileiros; cobertura e assistência do seguro; alertas de clima, terremoto, tufão e interrupções de transporte; regras locais de templos, santuários, ryokans e onsens, inclusive vestimenta e tatuagens. Os contatos de emergência e consulares devem ser inseridos somente após validação em fonte oficial próxima à viagem.
 
-## 14. Fontes consultadas e itens a reconfirmar
+### 17. Fontes consultadas e itens a reconfirmar
+
+### 17. 14. Fontes consultadas e itens a reconfirmar
 
 ### Índice de fontes já citadas no documento
 
@@ -539,7 +593,9 @@ As referências abaixo foram mantidas a partir do conteúdo original e agrupadas
 - Entrada no Japão, passaporte, seguro e contatos de emergência/consulares.
 - Tarifas de hospedagem, impostos, política de cancelamento e configuração privativa do quarto/banheiro.
 
-## 15. Pendências, alternativas e decisões
+### 18. Pendências, alternativas e decisões
+
+### 18. 15. Pendências, alternativas e decisões
 
 ### Okinawa — alternativa japonesa para uma viagem futura
 
@@ -575,7 +631,9 @@ Esta seção é uma referência de destino desejado, não uma decisão de datas,
 - [ ] Pesquisar regras oficiais de entrada, segurança, seguro e contatos de emergência.
 - [x] Elaborar orçamento preliminar para 19 noites, incluindo Nagoya, voos, transporte, hospedagem, alimentação, atrações, seguro, internet e contingência; atualizar quando o número de viajantes e voos forem definidos.
 
-## 16. Histórico de alterações
+### 19. Histórico de alterações e link de retorno ao Atlas mestre
+
+### 19. 16. Histórico de alterações
 
 - **12/12/2026 — revisão editorial:** alinhadas as janelas comparativas de primavera e outono a 19 noites (25/03–13/04/2027 e 08–27/11/2027, respectivamente), mantendo a primavera como cenário ilustrativo e o outono como estação principal. O comparativo detalhado passou a subtítulo da seção sazonal; mapas e fotografias foram retirados do índice de fontes, pois já têm seções próprias de mapas e créditos. Nenhuma rota, base ou reserva foi alterada.
 - **11/12/2026 — conexões e orçamento:** após revisão do deslocamento Hakone–Takayama, foi criada uma **variante de planejamento** com 1 noite em Nagoya, dividindo a viagem em Hakone–Odawara–Nagoya e Nagoya–Takayama. A rota passa a 19 noites (08–27/11/2027) e 23 dias porta a porta no cenário-base. Shirakawa-go continua como parada diurna, com uma noite em minshuku avaliada como extensão opcional; Tsuruga permanece conexão ferroviária, sem pernoite recomendado. Nenhuma dessas alterações deve ser tratada como reserva ou decisão final até confirmação do usuário.
@@ -593,3 +651,5 @@ Esta seção é uma referência de destino desejado, não uma decisão de datas,
 - **11/12/2026 — decisão sobre paradas adicionais:** o usuário confirmou incluir somente Nagoya como parada adicional com pernoite. Manter 1 noite em Nagoya entre Hakone e Takayama; Shirakawa-go permanece exclusivamente como parada diurna de passagem no trecho Takayama–Kanazawa, sem hospedagem; Tsuruga permanece somente conexão ferroviária Kanazawa–Kyoto. O roteiro continua com 19 noites e o orçamento-base não recebe noites/custos extras. Não há reservas.
 
 **11/12/2026 — padronização conforme Skill v1.21.** Reorganizadas as informações existentes na sequência universal de 16 seções; incluída classificação preliminar A–E; ampliados critérios de hospedagem por base, mantendo quarto e banheiro privativos como requisitos; reunidos mapas e galeria; separados transportes, orçamento, documentos, segurança, fontes e pendências. Preservados o outono/2027 como estação principal, a variante com uma noite em Nagoya, Shirakawa-go como parada diurna, Tsuruga como conexão, 19 noites no Japão, orçamento existente e Okinawa como viagem futura/alternativa. Nenhuma reserva, nova cidade-base ou mudança de estação foi aprovada.
+
+[← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
