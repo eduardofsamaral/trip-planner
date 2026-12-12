@@ -625,3 +625,48 @@ Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de plan
 - **12/12/2026 — padronização estrutural conforme Skill v1.21:** reorganizadas as informações existentes nas 16 seções obrigatórias; bate-voltas e classificação A–E posicionados em sequência; acrescentados critérios obrigatórios de hospedagem, roteiro diário de referência, seções de documentos e segurança/contatos/contingências. O comparativo sazonal foi mantido junto ao orçamento. Preservadas rota, bases, 18 noites, janela principal, alternativas, orçamento e fontes; a divergência sobre uma ou duas noites em Florença foi explicitamente registrada como pendência, sem alteração silenciosa. Nenhuma reserva ou decisão de aeroporto foi criada.
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
+
+
+## Visão rápida da viagem
+
+- **Viagem:** Alpes, Riviera Italiana e Floresta Negra.
+- **Estado:** Status: Pesquisando / roteiro em desenvolvimento. Sequência, noites e aeroportos permanecem em avaliação; não são reservas.
+- **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
+- **Duração registrada:** Origem e retorno: Recife (REC). Limite: 30 dias corridos, incluindo voos, conexões e deslocamentos.
+
+## Sumário
+
+- [Bloco A — Decidir se vale a pena](#bloco-a-—-decidir-se-vale-a-pena)
+  - [1. Resumo executivo e ficha de decisão](#1-resumo-executivo-e-ficha-de-decisão)
+  - [2. Atratividade e experiências prioritárias](#2-atratividade-e-experiências-prioritárias)
+  - [3. Época recomendada e comparativo sazonal](#3-época-recomendada-e-comparativo-sazonal)
+  - [4. Viabilidade, rota e duração](#4-viabilidade-rota-e-duração)
+- [Bloco B — Definir o formato da viagem](#bloco-b-—-definir-o-formato-da-viagem)
+  - [5. Orçamento resumido e custo-benefício](#5-orçamento-resumido-e-custo-benefício)
+  - [6. Rota detalhada e sequência geográfica](#6-rota-detalhada-e-sequência-geográfica)
+  - [7. Cidades-base, noites e hospedagem por região](#7-cidades-base-noites-e-hospedagem-por-região)
+  - [8. Bate-voltas por cidade-base](#8-bate-voltas-por-cidade-base)
+  - [9. Atrações por modalidade de acesso e excursões específicas](#9-atrações-por-modalidade-de-acesso-e-excursões-específicas)
+  - [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+- [Bloco C — Transformar em roteiro executável](#bloco-c-—-transformar-em-roteiro-executável)
+  - [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
+  - [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
+  - [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
+  - [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+- [Bloco D — Preparar e controlar](#bloco-d-—-preparar-e-controlar)
+  - [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
+  - [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
+  - [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
+  - [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
+  - [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+
+### Navegação por cidade/região
+
+- [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+- [Ortisei e Val Gardena — Dolomitas](#ortisei-e-val-gardena-—-dolomitas)
+- [Trilhas que não entram no roteiro-base](#trilhas-que-não-entram-no-roteiro-base)
+- [Florença](#florença)
+- [La Spezia e Cinque Terre](#la-spezia-e-cinque-terre)
+- [Zurique e arredores](#zurique-e-arredores)
+- [Lucerna](#lucerna)
+- [Freiburg e Floresta Negra](#freiburg-e-floresta-negra)
