@@ -55,38 +55,8 @@ A intenção é consolidar os destinos prioritários em uma única viagem, respe
 
 **Ressalvas:** a janela é recomendação preliminar, não garantia de cores, céu limpo ou funcionamento integral. Huanglong fica em altitude elevada; considerar aclimatação, frio e ritmo moderado. Reconfirmar condições dos parques, horários, ingressos, transporte e calendário de feriados antes de reservar.
 
-### Comparativo sazonal — período principal x alternativo
+**Comparativo completo entre a janela principal e a alternativa:** ver seção 11, após o orçamento, conforme a Skill v1.21.
 
-**Data da comparação:** 11/12/2026. **Escopo comum:** duas pessoas, quarto duplo, padrão confortável, rota principal sem Hong Kong/Macau/Xangai, 20 noites na China e cerca de 25 dias porta a porta desde/para Recife. Nenhuma data ou tarifa foi reservada.
-
-| Critério | Principal — outono/2027 | Alternativo — primavera/2027 |
-|---|---|---|
-| Janela representativa | 14/10–07/11/2027 | 06/04–30/04/2027 (evitar, se possível, feriados locais e ajustar a sequência às datas oficiais) |
-| Jiuzhaigou | Melhor combinação de folhagem, lagos e céu mais estável; pico variável, normalmente meados de outubro ao início de novembro. | Mais verde e flores de pessegueiro no começo da primavera; água em alguns lagos pode estar mais baixa e há mais nebulosidade/chuva. |
-| Huanglong e áreas de altitude | Cores de outono, mas frio e condições de altitude exigem flexibilidade. | Paisagem de transição, ainda pode haver frio/neve residual e condições variáveis. |
-| Cidades históricas e urbanas | Temperaturas geralmente confortáveis para caminhadas. | Também pode oferecer clima ameno; maior variação térmica e possibilidade de chuva. |
-| Lotação e hospedagem | Alta procura em Jiuzhaigou; reservar com antecedência. | Em geral menos concorrida que o pico de outono, embora abril já esteja dentro da temporada operacional/alta do parque. |
-| Orçamento para o casal | **R$ 54.800–78.900** (base atual, com contingência de 10%). | **R$ 52.000–76.500** (estimativa modelada: pequena redução potencial em hospedagem/serviços de Jiuzhaigou; passagens internacionais podem anular a economia). |
-
-
-
-| Categoria | Comparação principal x alternativa |
-|---|---|
-| Passagens internacionais REC–China–REC | **Sem diferença quantificável confiável** sem datas e conexões idênticas; manter a mesma provisão de referência. |
-| Hospedagem | Potencialmente menor na primavera em Jiuzhaigou; a diferença é parcialmente compensada pela temporada de visitação iniciada em abril. |
-| Trens e transfers internos | Sem variação sazonal estrutural prevista; horários e disponibilidade precisam ser cotados. |
-| Alimentação e transporte urbano | Faixa semelhante nos dois cenários. |
-| Ingressos e excursões | Verificar tabela sazonal de parques; Jiuzhaigou pode aplicar tarifa/temporada distinta. |
-| Seguro, internet e contingência | Provisão semelhante; recalcular seguro pela data/duração exatas. |
-
-**Leitura financeira:** a faixa alternativa não é cotação. O desconto modelado é conservador e limitado, porque abril–maio já integra a temporada de visitação do parque e tarifas aéreas REC–China dependem muito das conexões e da antecedência. Não reduzir automaticamente a provisão de voos; reorçar com datas concretas.
-
-**Conclusão:** manter o **outono/2027** como principal, pois a folhagem de Jiuzhaigou e Huanglong é um dos diferenciais centrais da viagem. A primavera/2027 é alternativa válida se a prioridade mudar para menor pressão de visitantes/custo potencial e paisagens verdes, aceitando perder o pico de cores do outono. A janela alternativa mantém a viagem abaixo de 30 dias porta a porta.
-
-**Fontes sazonais:** [China Highlights — clima e sazonalidade de Jiuzhaigou](https://www.chinahighlights.com/jiuzhaigou/weather.htm); [China Highlights — guia de visita e variação de primavera/outono](https://www.chinahighlights.com/jiuzhaigou/). Consultadas em 11/12/2026. Preços de 2027 e feriados oficiais devem ser reconfirmados.
-
-
-- **11/12/2026 — atualização da Skill v1.9 (regra dos três meses):** revalidado o ano-base do cenário alternativo. A janela representativa de primavera foi antecipada de 2028 para 2027, pois começa mais de três meses após a data da análise. O outono/2027 principal e o orçamento correspondente foram preservados; a faixa alternativa permanece modelada, não cotada.
 
 ## 4. Cidades-base, noites e hospedagem por região
 
@@ -368,6 +338,39 @@ A faixa considera hotéis confortáveis e não luxo. A região de Jiuzhaigou/Hua
 - Chengdu–Zhangjiajie não tem trem direto; há alternativas terrestres com uma conexão, em torno de 9 horas ou mais. Voos diretos são sazonais e duram cerca de 1h30 no ar. O avião só será recomendado se a comparação porta a porta confirmar economia superior a 4 horas, se a alternativa terrestre diurna superar 8 horas, se a noturna exceder 12 horas ou se o custo total for muito próximo. Não há preferência automática pelo voo.
 - Ingressos dos parques podem ter preços e regras sazonais diferentes. Jiuzhaigou, por exemplo, apresentou CNY 190 em novembro até dia 15 e CNY 80 a partir do dia 16 em 2026; a mudança de temporada deve ser conferida para 2027. O planejamento favorece outubro/fim de outubro pela paisagem, não pela tarifa mínima.
 - A isenção de visto para brasileiros com passaporte comum, turismo e permanência de até 30 dias foi prorrogada até 31/12/2028, conforme aviso consular chinês de 03/12/2026. Reconfirmar antes da compra e observar que a viagem total em território chinês não deve ultrapassar o limite de permanência aplicável.
+
+### Comparativo sazonal — período principal x alternativo
+
+**Data da comparação:** 11/12/2026. **Escopo comum:** duas pessoas, quarto duplo, padrão confortável, rota principal sem Hong Kong/Macau/Xangai, 20 noites na China e cerca de 25 dias porta a porta desde/para Recife. Nenhuma data ou tarifa foi reservada.
+
+| Critério | Principal — outono/2027 | Alternativo — primavera/2027 |
+|---|---|---|
+| Janela representativa | 14/10–07/11/2027 | 06/04–30/04/2027 (evitar, se possível, feriados locais e ajustar a sequência às datas oficiais) |
+| Jiuzhaigou | Melhor combinação de folhagem, lagos e céu mais estável; pico variável, normalmente meados de outubro ao início de novembro. | Mais verde e flores de pessegueiro no começo da primavera; água em alguns lagos pode estar mais baixa e há mais nebulosidade/chuva. |
+| Huanglong e áreas de altitude | Cores de outono, mas frio e condições de altitude exigem flexibilidade. | Paisagem de transição, ainda pode haver frio/neve residual e condições variáveis. |
+| Cidades históricas e urbanas | Temperaturas geralmente confortáveis para caminhadas. | Também pode oferecer clima ameno; maior variação térmica e possibilidade de chuva. |
+| Lotação e hospedagem | Alta procura em Jiuzhaigou; reservar com antecedência. | Em geral menos concorrida que o pico de outono, embora abril já esteja dentro da temporada operacional/alta do parque. |
+| Orçamento para o casal | **R$ 54.800–78.900** (base atual, com contingência de 10%). | **R$ 52.000–76.500** (estimativa modelada: pequena redução potencial em hospedagem/serviços de Jiuzhaigou; passagens internacionais podem anular a economia). |
+
+
+
+| Categoria | Comparação principal x alternativa |
+|---|---|
+| Passagens internacionais REC–China–REC | **Sem diferença quantificável confiável** sem datas e conexões idênticas; manter a mesma provisão de referência. |
+| Hospedagem | Potencialmente menor na primavera em Jiuzhaigou; a diferença é parcialmente compensada pela temporada de visitação iniciada em abril. |
+| Trens e transfers internos | Sem variação sazonal estrutural prevista; horários e disponibilidade precisam ser cotados. |
+| Alimentação e transporte urbano | Faixa semelhante nos dois cenários. |
+| Ingressos e excursões | Verificar tabela sazonal de parques; Jiuzhaigou pode aplicar tarifa/temporada distinta. |
+| Seguro, internet e contingência | Provisão semelhante; recalcular seguro pela data/duração exatas. |
+
+**Leitura financeira:** a faixa alternativa não é cotação. O desconto modelado é conservador e limitado, porque abril–maio já integra a temporada de visitação do parque e tarifas aéreas REC–China dependem muito das conexões e da antecedência. Não reduzir automaticamente a provisão de voos; reorçar com datas concretas.
+
+**Conclusão:** manter o **outono/2027** como principal, pois a folhagem de Jiuzhaigou e Huanglong é um dos diferenciais centrais da viagem. A primavera/2027 é alternativa válida se a prioridade mudar para menor pressão de visitantes/custo potencial e paisagens verdes, aceitando perder o pico de cores do outono. A janela alternativa mantém a viagem abaixo de 30 dias porta a porta.
+
+**Fontes sazonais:** [China Highlights — clima e sazonalidade de Jiuzhaigou](https://www.chinahighlights.com/jiuzhaigou/weather.htm); [China Highlights — guia de visita e variação de primavera/outono](https://www.chinahighlights.com/jiuzhaigou/). Consultadas em 11/12/2026. Preços de 2027 e feriados oficiais devem ser reconfirmados.
+
+
+- **11/12/2026 — atualização da Skill v1.9 (regra dos três meses):** revalidado o ano-base do cenário alternativo. A janela representativa de primavera foi antecipada de 2028 para 2027, pois começa mais de três meses após a data da análise. O outono/2027 principal e o orçamento correspondente foram preservados; a faixa alternativa permanece modelada, não cotada.
 
 ## 12. Documentos, vistos e regras de entrada
 
