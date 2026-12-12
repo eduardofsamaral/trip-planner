@@ -11,7 +11,7 @@ trip_name: "Japão"
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
-> Estrutura revisada conforme a Skill de Planejamento v1.21. Valores, horários, estações e condições de entrada permanecem sujeitos a reconfirmação. Nenhuma proposta abaixo constitui reserva.
+> Estrutura revisada conforme a Skill de Planejamento v1.25. Valores, horários, estações e condições de entrada permanecem sujeitos a reconfirmação. Nenhuma proposta abaixo constitui reserva.
 
 ---
 
@@ -45,15 +45,15 @@ A rota mantém o fluxo oeste após a região do Fuji e termina em Kansai, sem re
 
 | Critério | Primavera — sakura | Outono — koyo |
 |---|---|---|
-| Janela de estudo | **31/03 a 18/04/2027** (18 noites no Japão; datas representativas) | **08/11 a 26/11/2027** (18 noites no Japão; datas representativas) |
+| Janela de estudo | **25/03 a 13/04/2027** (19 noites no Japão; datas representativas) | **08/11 a 27/11/2027** (19 noites no Japão; datas representativas) |
 | Melhor encaixe | Tóquio no fim de março; Fuji/Kawaguchiko no fim de março/início de abril; Kanazawa e áreas mais frias no início/meio de abril; Kyoto e Kansai no início de abril | Kawaguchiko/Hakone no começo/meio de novembro; Takayama no meio de novembro; Kanazawa no meio/fim de novembro; Kyoto e Hiroshima na segunda metade de novembro |
 | Fuji | Sakura e paisagem de primavera na região dos Cinco Lagos; visibilidade pode ser prejudicada por nuvens e mudanças rápidas do tempo | Folhagem e clima mais fresco; chance de céu mais limpo que na primavera, mas sem garantia. A JNTO observa que dias claros de inverno tendem a oferecer as melhores vistas à distância |
 | Conforto | Temperaturas geralmente agradáveis, mas alta procura, hotéis mais caros e datas de floração incertas | Temperaturas frescas, possibilidade de chuva/frio e maior procura em Kyoto; boa estação para caminhar |
-| Principal compromisso | A sequência de 18 noites não consegue garantir o pico de sakura em todas as cidades; o roteiro busca acompanhar as médias e a floração mais tardia em Hokuriku/Fuji | A folhagem começa nas áreas montanhosas e chega depois às cidades; a janela proposta acompanha essa progressão, mas Tokyo pode estar antes do pico e as datas variam |
+| Principal compromisso | A sequência de 19 noites não consegue garantir o pico de sakura em todas as cidades; o roteiro busca acompanhar as médias e a floração mais tardia em Hokuriku/Fuji | A folhagem começa nas áreas montanhosas e chega depois às cidades; a janela proposta acompanha essa progressão, mas Tokyo pode estar antes do pico e as datas variam |
 
-**Decisão de planejamento: manter o outono de 2027 como estação principal da Viagem 02.** A janela de referência é 08 a 26/11/2027. Ela oferece o melhor compromisso escolhido para Fuji/Kawaguchiko, folhagem de Hakone, Takayama, Kanazawa e Kyoto. A primavera não substitui nem altera esse roteiro: ganha uma sessão especial própria neste documento, para registrar a importância cultural e visual da sakura e servir de referência para uma futura viagem ou eventual mudança de prioridade.
+**Decisão de planejamento: manter o outono de 2027 como estação principal da Viagem 02.** A janela de referência é 08 a 27/11/2027. Ela oferece o melhor compromisso escolhido para Fuji/Kawaguchiko, folhagem de Hakone, Takayama, Kanazawa e Kyoto. A primavera não substitui nem altera esse roteiro: ganha uma sessão especial própria neste documento, para registrar a importância cultural e visual da sakura e servir de referência para uma futura viagem ou eventual mudança de prioridade.
 
-**Regra do ano-base da Skill:** em 11/12/2026, a janela de outono/2027 e a janela de primavera a partir de 31/03/2027 começam a pelo menos três meses da análise e, portanto, usam 2027. A primavera de referência não é previsão de floração nem decisão de substituir o outono principal. As datas de primavera apresentadas adiante são janelas de estudo, não reservas nem previsões de floração.
+**Regra do ano-base da Skill:** em 11/12/2026, a janela de outono/2027 e a janela de primavera a partir de 25/03/2027 começam a pelo menos três meses da análise e, portanto, usam 2027. A primavera de referência não é previsão de floração nem decisão de substituir o outono principal. As datas de primavera apresentadas adiante são janelas de estudo, não reservas nem previsões de floração.
 
 ### Referências sazonais por região
 
@@ -77,11 +77,11 @@ A primavera merece atenção própria mesmo com o outono mantido como estação 
 - **Takayama:** a altitude e o clima mais frio podem atrasar a floração em relação às grandes cidades; é uma possibilidade interessante para prolongar a temporada, mas a data precisa ser confirmada no ano.
 - **Kawaguchiko e Monte Fuji:** a margem norte do lago e o entorno do parque Oishi são referências para combinar flores, lago e Fuji; a região costuma ter janela um pouco mais tardia que Tóquio. A Pagoda Chureito/Arakurayama Sengen Park também é um enquadramento clássico de sakura com Fuji, mas pode ficar muito cheia. **Manter duas noites em Kawaguchiko** seria especialmente valioso na primavera, para ter mais de uma manhã/tarde de observação e alguma flexibilidade meteorológica. A vista do Fuji nunca é garantida; priorizar o começo da manhã e acompanhar nuvens e câmeras locais.
 
-**Como seria uma viagem de primavera de referência:** a janela anteriormente estudada, 31/03 a 18/04/2027, pode ser mantida apenas como hipótese ilustrativa de 18 noites. Não deve ser tratada como uma segunda reserva nem como um calendário fechado. Um roteiro de primavera precisaria escolher entre (a) priorizar Tóquio + Fuji + cidades históricas centrais, aceitando que algumas localidades fiquem fora do pico, ou (b) deslocar o foco para Kanazawa/Takayama/Fuji em abril, aceitando chegar tarde para a floração principal de Tokyo/Kyoto/Osaka/Hiroshima. Não é realista prometer o pico de sakura em todas as cidades numa única sequência de 18 noites.
+**Como seria uma viagem de primavera de referência:** a janela anteriormente estudada, 25/03 a 13/04/2027, pode ser mantida apenas como hipótese ilustrativa de 19 noites. Não deve ser tratada como uma segunda reserva nem como um calendário fechado. Um roteiro de primavera precisaria escolher entre (a) priorizar Tóquio + Fuji + cidades históricas centrais, aceitando que algumas localidades fiquem fora do pico, ou (b) deslocar o foco para Kanazawa/Takayama/Fuji em abril, aceitando chegar tarde para a floração principal de Tokyo/Kyoto/Osaka/Hiroshima. Não é realista prometer o pico de sakura em todas as cidades numa única sequência de 19 noites.
 
 **Estratégia sazonal:** para a viagem principal, seguir com o outono/2027 e koyo. A sessão de primavera fica como referência de uma experiência futura; se um dia a sakura passar a ser o objetivo principal, o roteiro deve ser redesenhado em torno das previsões daquele ano, em vez de apenas reutilizar o itinerário de outono invertido. A previsão de 2027 deverá ser consultada quando publicada e novamente nas semanas anteriores à viagem. A temporada é popular e exige antecedência para hospedagem, mas não comprar passagens com base apenas em médias históricas.
 
-# Comparativo sazonal — período principal x alternativo
+### Comparativo detalhado — sazonalidade, custos e logística
 
 **Data da comparação:** 11/12/2026. **Escopo comum:** duas pessoas compartilhando quarto, padrão confortável, mesma rota de 19 noites no Japão e cerca de 24–27 dias porta a porta desde/para Recife. A variante não altera a rota nem as noites.
 
@@ -304,7 +304,7 @@ A classificação é preliminar e baseada no roteiro e nas fontes já citadas; n
 ### Como posicionar o calendário em cada estação
 
 - **Outono/2027 — hipótese recomendada:** janela de 08 a 27/11/2027, com **19 noites**: Tóquio (08–10/11, 2 noites), Kawaguchiko (10–12/11, 2), Hakone (12–13/11, 1), **Nagoya (13–14/11, 1)**, Takayama (14–16/11, 2), Kanazawa (16–18/11, 2), Kyoto (18–23/11, 5), Hiroshima (23–25/11, 2) e Osaka (25–27/11, 2). As datas são uma janela de trabalho, não disponibilidade confirmada; Kyoto coincide parcialmente com o feriado de 23/11 e pode ter maior procura. A ordem busca acompanhar as cores desde Kawaguchiko e Takayama, passando por Kanazawa, até Kyoto e Hiroshima. Kawaguchiko costuma atingir seu melhor período de folhagem em novembro; Takayama tem pico geralmente no início/meio de novembro, podendo ainda conservar cores até o fim do mês; Kanazawa costuma ter melhor período entre meados e fim de novembro; Kyoto concentra muitos picos entre meados e fim de novembro. Por isso, Takayama pode estar na transição do pico para o fim da folhagem, enquanto Kyoto ganha cinco noites para aproximar a visita do período mais favorável. A janela não garante pico em todos os pontos e Tóquio não é prioridade de folhagem nesta rota. [Fuji Five Lakes — folhagem de outono](https://www.mt-fuji.gr.jp/en/autumn-leaves/); [Takayama — calendário médio de folhagem](https://www.insidekyoto.com/takayama-fall-foliage); [Visit Kanazawa — melhor época](https://visitkanazawa.jp/en/feature/detail_152.html); [Kyoto — calendário oficial de folhagem](https://kyoto.travel/en/seasonal-info/autumnleaves/).
-- **Primavera — sessão sazonal, não roteiro principal:** a referência de 31/03 a 18/04/2027 permanece apenas para comparação. Não aprovar a rota inversa nem alterar os voos de entrada/saída do plano de outono. Caso a primavera seja escolhida futuramente como objetivo de viagem, redesenhar a sequência a partir da previsão de sakura daquele ano e da prioridade entre Tóquio, Fuji, Kansai e Hokuriku.
+- **Primavera — sessão sazonal, não roteiro principal:** a referência de 25/03 a 13/04/2027 permanece apenas para comparação. Não aprovar a rota inversa nem alterar os voos de entrada/saída do plano de outono. Caso a primavera seja escolhida futuramente como objetivo de viagem, redesenhar a sequência a partir da previsão de sakura daquele ano e da prioridade entre Tóquio, Fuji, Kansai e Hokuriku.
 
 **Importante:** os calendários de sakura e koyo são médias e referências de anos recentes. A floração/folhagem pode adiantar ou atrasar por temperatura, altitude e exposição; a rota deve ser revalidada com as previsões oficiais do ano de viagem antes de comprar passagens.
 
@@ -491,28 +491,6 @@ Novembro é período de procura elevada, especialmente em Kyoto. Dados de 2026 i
 
 As referências abaixo foram mantidas a partir do conteúdo original e agrupadas em índice para facilitar a reconferência. Informações temporais (preços, horários, previsão de sakura/koyo, operação de transportes e regras de entrada) devem ser atualizadas antes da compra e novamente antes da viagem.
 
-- [Panorama de Tóquio visto do Tokyo Skytree](https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo_skyline_seen_from_Tokyo_Skytree.jpg?width=960)
-- [Monte Fuji visto do Arakurayama Sengen Park, em Fujiyoshida](https://commons.wikimedia.org/wiki/Special:FilePath/View_towards_Mount_Fuji_from_Arakurayama_Sengen_Park_in_Fujiyoshida%2C_Yamanashi%2C_Japan%2C_2024_May_-_2.jpg?width=960)
-- [Castelo de Nagoya](https://commons.wikimedia.org/wiki/Special:FilePath/Nagoya_castle.jpg?width=960)
-- [Torii junto ao lago Ashi, em Hakone](https://commons.wikimedia.org/wiki/Special:FilePath/Hakone_Ashi_Lake_Torii.jpg?width=960)
-- [Centro histórico de Takayama](https://commons.wikimedia.org/wiki/Special:FilePath/Takayama_Altstadt_01.jpg?width=960)
-- [Vista panorâmica da vila tradicional de Shirakawa-go](https://commons.wikimedia.org/wiki/Special:FilePath/Shirakawa-go_Full_view.jpg?width=960)
-- [Jardim Kenrokuen, em Kanazawa](https://commons.wikimedia.org/wiki/Special:FilePath/Kanazawa%2C_Kenroku-en_gardens.jpg?width=960)
-- [Templo Kiyomizu-dera em cenário de outono, Kyoto](https://commons.wikimedia.org/wiki/Special:FilePath/Kiyomizudera_autumn.jpg?width=960)
-- [Parque de Nara com folhagem de outono](https://commons.wikimedia.org/wiki/Special:FilePath/Nara_Park%2C_November_2016.jpg?width=960)
-- [Domo da Paz de Hiroshima](https://commons.wikimedia.org/wiki/Special:FilePath/Hiroshima_peace_dome.jpg?width=960)
-- [Castelo de Osaka](https://commons.wikimedia.org/wiki/Special:FilePath/Osaka_Castle%2C_Osaka%2C_Japan.jpg?width=960)
-- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tokyo_skyline_seen_from_Tokyo_Skytree.jpg)
-- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:View_towards_Mount_Fuji_from_Arakurayama_Sengen_Park_in_Fujiyoshida,_Yamanashi,_Japan,_2024_May_-_2.jpg)
-- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nagoya_castle.jpg)
-- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hakone_Ashi_Lake_Torii.jpg)
-- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Takayama_Altstadt_01.jpg)
-- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shirakawa-go_Full_view.jpg)
-- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kanazawa,_Kenroku-en_gardens.jpg)
-- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kiyomizudera_autumn.jpg)
-- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nara_Park,_November_2016.jpg)
-- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hiroshima_peace_dome.jpg)
-- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Osaka_Castle,_Osaka,_Japan.jpg)
 - [JNTO — previsão de sakura 2026](https://www.japan.travel/en/see-and-do/cherry-blossom-forecast/)
 - [médias históricas por cidade](https://www.japan-guide.com/e/e2011_when.html)
 - [Kyoto — calendário de sakura](https://kyoto.travel/en/seasonal-info/cherryblossom/)
@@ -543,12 +521,6 @@ As referências abaixo foram mantidas a partir do conteúdo original e agrupadas
 - [JNTO — A Taste of Nagoya](https://faq.japan-travel.jnto.go.jp/en/itineraries/a-taste-of-nagoya/)
 - [Visit Kanazawa — ônibus para Shirakawa-go e Takayama](https://visitkanazawa.jp/en/activities/detail_989.html)
 - [Nohi Bus — Takayama/Shirakawago/Kanazawa](https://www.nouhibus.co.jp/highwaybus/toyama_en/)
-- [Mapa geral: Tóquio → Kawaguchiko → Hakone → Nagoya → Takayama → Kanazawa → Kyoto → Hiroshima → Osaka](https://www.google.com/maps/dir/?api=1&origin=Tokyo%2C%20Japan&destination=Osaka%2C%20Japan&waypoints=Kawaguchiko%2C%20Yamanashi%2C%20Japan%7CHakone%2C%20Kanagawa%2C%20Japan%7CNagoya%2C%20Aichi%2C%20Japan%7CTakayama%2C%20Gifu%2C%20Japan%7CKanazawa%2C%20Ishikawa%2C%20Japan%7CKyoto%2C%20Japan%7CHiroshima%2C%20Japan)
-- [Mapa de Fuji/Kawaguchiko e Hakone](https://www.google.com/maps/dir/?api=1&origin=Kawaguchiko%2C%20Yamanashi%2C%20Japan&destination=Hakone%2C%20Kanagawa%2C%20Japan&waypoints=Gotemba%2C%20Shizuoka%2C%20Japan)
-- [Mapa Takayama — Shirakawa-go — Kanazawa](https://www.google.com/maps/dir/?api=1&origin=Takayama%2C%20Gifu%2C%20Japan&destination=Kanazawa%2C%20Ishikawa%2C%20Japan&waypoints=Shirakawa-go%2C%20Gifu%2C%20Japan)
-- [Mapa de Kyoto — bate-voltas a Nara e Uji](https://www.google.com/maps/dir/?api=1&origin=Kyoto%2C%20Japan&destination=Nara%2C%20Japan&waypoints=Uji%2C%20Kyoto%2C%20Japan)
-- [Mapa Hiroshima e Miyajima](https://www.google.com/maps/dir/?api=1&origin=Hiroshima%2C%20Japan&destination=Miyajima%2C%20Hatsukaichi%2C%20Japan)
-- [Mapa Osaka — opções de bate-volta a Himeji e Kobe](https://www.google.com/maps/dir/?api=1&origin=Osaka%2C%20Japan&destination=Himeji%2C%20Hyogo%2C%20Japan&waypoints=Kobe%2C%20Hyogo%2C%20Japan)
 - [Visit Kanazawa — conexão em Tsuruga](https://visitkanazawa.jp/en/know-before-you-go/detail_416.html)
 - [JR Central — Hida para Takayama](https://global.jr-central.jp/en/goldenroute/itineraries/takayama-gero-craftsmanship-onsen/)
 - [Referência BRL/JPY — 11/12/2026](https://fxfeed.io/currencies/pairs/brl-jpy)
@@ -556,7 +528,6 @@ As referências abaixo foram mantidas a partir do conteúdo original e agrupadas
 - [FlightConnections — REC–NRT](https://www.flightconnections.com/flights-from-rec-to-nrt)
 - [HotelBank — ADR de novembro de 2026](https://en.hotelbank.jp/seasonal-events/november-2026-three-day-weekend-autumn-leaves-demand/)
 - [HotelBank — sazonalidade de hospedagem em Kyoto](https://en.hotelbank.jp/travel-styles/japan-autumn-leaves-2026-peak-dates-kyoto-hotels-1-72x/)
-- [Mapa de referência — Naha e ilha principal de Okinawa](https://www.google.com/maps/search/?api=1&query=Naha%20Okinawa%20Japan)
 - [Wonders of Japan — primavera x outono, clima, lotação e custos](https://wondersofjapan.com/plan-your-trip/spring-vs-autumn-in-japan/)
 - [Japan Travel Guide — estações, sakura e koyo](https://www.travelers-guide.net/en/japan/seasons/)
 - [Small Steps Japan — guia sazonal atualizado em 2026](https://www.smallstepsjapan.com/guides/best-time-to-visit-japan)
@@ -606,13 +577,14 @@ Esta seção é uma referência de destino desejado, não uma decisão de datas,
 
 ## 16. Histórico de alterações
 
+- **12/12/2026 — revisão editorial:** alinhadas as janelas comparativas de primavera e outono a 19 noites (25/03–13/04/2027 e 08–27/11/2027, respectivamente), mantendo a primavera como cenário ilustrativo e o outono como estação principal. O comparativo detalhado passou a subtítulo da seção sazonal; mapas e fotografias foram retirados do índice de fontes, pois já têm seções próprias de mapas e créditos. Nenhuma rota, base ou reserva foi alterada.
 - **11/12/2026 — conexões e orçamento:** após revisão do deslocamento Hakone–Takayama, foi criada uma **variante de planejamento** com 1 noite em Nagoya, dividindo a viagem em Hakone–Odawara–Nagoya e Nagoya–Takayama. A rota passa a 19 noites (08–27/11/2027) e 23 dias porta a porta no cenário-base. Shirakawa-go continua como parada diurna, com uma noite em minshuku avaliada como extensão opcional; Tsuruga permanece conexão ferroviária, sem pernoite recomendado. Nenhuma dessas alterações deve ser tratada como reserva ou decisão final até confirmação do usuário.
 - **11/12/2026 — orçamento:** incluído orçamento preliminar para duas pessoas compartilhando quarto e equivalente por pessoa: R$60–85 mil para duas pessoas com contingência de 10%, incluindo voos estimados desde Recife, 19 noites, transporte, alimentação, atrações, seguro e internet. A tarifa aérea open jaw ainda não foi localizada como cotação exata; foi usada uma referência REC–Tóquio de ida e volta como base de provisão. Compras não incluídas.
 
 
 - **11/12/2026:** usuário decidiu separar Japão e Coreia do Sul em documentos/viagens independentes e considerar as seis cidades adicionais discutidas. Reforçou prioridade a cidades históricas e cultura tradicional. Hakone deve ser posicionada para evitar idas e vindas; a sequência acima é proposta para estudo, ainda não aprovada como roteiro fechado.
 
-- **11/12/2026 — sazonalidade:** usuário confirmou manter o outono/2027 como estação principal. A primavera/sakura recebeu uma sessão especial independente no documento, com referências por região, locais prioritários e limitações de calendário; não é alternativa ativa nem altera o roteiro principal. A janela 31/03–18/04/2027 permanece apenas como referência ilustrativa para eventual planejamento futuro.
+- **11/12/2026 — sazonalidade:** usuário confirmou manter o outono/2027 como estação principal. A primavera/sakura recebeu uma sessão especial independente no documento, com referências por região, locais prioritários e limitações de calendário; não é alternativa ativa nem altera o roteiro principal. A janela 25/03–13/04/2027 permanece apenas como referência ilustrativa para eventual planejamento futuro.
 
 - **11/12/2026 — apresentação visual:** adicionada galeria fotográfica de Tóquio, Fuji, Hakone, Takayama, Shirakawa-go, Kanazawa, Kyoto, Nara, Hiroshima e Osaka, com créditos, links de origem e licenças Creative Commons. A Skill foi atualizada para padronizar o uso responsável de fotografias nos documentos das viagens.
 
