@@ -70,6 +70,8 @@ A seleção reúne as duas cidades históricas do Quebec e a etapa urbana de Ont
 ### Navegação por cidade/região
 
 - [9. Atrações por cidade ou região](#9-atrações-por-cidade-ou-região)
+- [10. Gastronomia e culinária local](#10-gastronomia-e-culinária-local)
+- [11. Atrações por modalidade de acesso e excursões específicas](#11-atrações-por-modalidade-de-acesso-e-excursões-específicas)
 - [4A. Montreal](#4a-montreal)
 - [4B. Quebec City](#4b-quebec-city)
 - [12. Roteiro diário de referência](#12-roteiro-diário-de-referência)
