@@ -30,7 +30,15 @@ trip_name: "Marrocos"
 
 ### 2. Atratividade e experiências prioritárias
 
-Síntese executiva das experiências prioritárias: **a consolidar a partir do catálogo de atrações da seção 10**, preservando as prioridades já registradas. Esta seção não substitui nem duplica as fichas detalhadas. Não foram criadas novas prioridades nesta reorganização.
+A viagem combina cidades imperiais, arquitetura, medinas e uma travessia terrestre do Atlas ao Saara:
+
+- **Marrakech:** medina, palácios, jardins e ponto de partida do circuito.
+- **Atlas e Saara:** excursão compartilhada de 4 dias/3 noites até Merzouga e Fez, com acampamento de categoria superior e banheiro privativo como premissa orçamentária.
+- **Fez:** medina histórica, artesanato e excursão a Meknes/Volubilis em estudo como bate-volta.
+- **Rabat:** capital, patrimônio e visita a Chellah.
+- **Casablanca:** Mesquita Hassan II e saída internacional.
+
+Essa configuração é independente da viagem Egito–Turquia. Essaouira e Chefchaouen continuam extensões opcionais, não incluídas no roteiro-base.
 
 ### 3. Época recomendada e comparativo sazonal
 
@@ -71,7 +79,7 @@ Comparar primavera e outono, especialmente abril–maio e setembro–outubro, ve
 
 ### 4. Viabilidade, rota e duração
 
-A viabilidade porta a porta deve ser confirmada com voos e conexões reais, respeitando Recife (REC) como origem e retorno e o limite de 30 dias corridos. A classificação conclusiva permanece **pendente de validação** quando os dados existentes não comprovarem todos os fatores críticos.
+**Avaliação preliminar: viável em princípio.** A referência atual é de 16–18 dias porta a porta, com 13 noites no destino (incluindo as três noites do circuito do Atlas/Saara) e margem ampla até o limite de 30 dias. A rota REC–Marrakech (RAK) / Casablanca (CMN)–REC é coerente com o percurso contínuo Marrakech → Atlas/Saara → Fez → Rabat → Casablanca. A validação depende de voos multicidades com conexões protegidas, confirmação do operador e inclusões da excursão compartilhada, horários ONCF e hospedagens privativas. Visto, alertas de segurança e recomendações culturais para brasileiros devem ser reconfirmados antes da compra.
 
 
 
@@ -79,7 +87,7 @@ A viabilidade porta a porta deve ser confirmada com voos e conexões reais, resp
 
 ### 5. Orçamento resumido e custo-benefício
 
-Resumo a derivar exclusivamente do orçamento detalhado da seção 14, com as mesmas premissas, data-base e número de viajantes. Não foi criado novo total nem recalculada qualquer estimativa nesta reorganização.
+**Orçamento-base vigente para duas pessoas:** **R$ 27.140–35.900**, com provisões para voos multi-city, excursão compartilhada superior de 4 dias/3 noites, dez noites de hospedagem fora do pacote, alimentação, trens, atrações, seguro e despesas. A meta de planejamento indicada é R$ 32.000, com teto de segurança aproximado de R$ 36.000. Valores são estimativas baseadas em referências de dezembro de 2026, não cotação para datas específicas. Não inclui Essaouira, Chefchaouen, excursões privadas ou compras.
 
 ### 6. Rota detalhada e sequência geográfica
 
