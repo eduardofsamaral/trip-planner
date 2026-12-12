@@ -230,6 +230,15 @@ Valores e pendências de ingressos estão na seção 11.
 
 ## Bloco C — Transformar em roteiro executável
 
+#### Gastronomia local por cidade ou região
+
+- **Marrakech:** tanjia marrakchia (carne cozida lentamente em recipiente de barro), tajine, pastilla, harira e chá de hortelã; tanjia é uma especialidade especialmente associada a Marrakech. [Visit Morocco — Food & Drinks](https://www.visitmorocco.com/en/travel-info/food-drinks).
+- **Atlas e Saara:** tajines de cordeiro/frango e legumes, pão assado localmente, cuscuz e chá; a oferta depende do alojamento e do operador do circuito, devendo ser confirmada no pacote.
+- **Fez:** pastilla, bissara, harira, cuscuz e doces de amêndoa; a medina concentra tradições culinárias variadas, sem que um restaurante específico esteja aprovado.
+- **Rabat:** r’fissa (frango com lentilhas e msemen), tajine de peixe e saladas marroquinas; a r’fissa é uma especialidade tradicional associada a Casablanca e também encontrada em outras cidades. [Visit Morocco — Food & Drinks](https://www.visitmorocco.com/en/travel-info/food-drinks).
+- **Casablanca:** r’fissa, peixe e frutos do mar, tajines e pastelaria marroquina; confirmar no menu de cada estabelecimento.
+- **Nota prática:** perguntar sobre amendoim, frutos secos, gergelim e laticínios em doces e molhos; confirmar água engarrafada e ingredientes com o operador do Saara. Cuscuz é tradicionalmente servido em muitas casas às sextas-feiras, mas a oferta diária varia.
+
 ### 11. Roteiro diário de referência
 
 #### Roteiro diário de referência
