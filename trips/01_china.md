@@ -17,7 +17,7 @@ trip_name: "China"
 
 ### 1. Resumo executivo e ficha de decisão
 
-### 1. 1. Identificação da viagem
+#### Identificação da viagem
 
 - **Viagem:** 01 — China: história, natureza e paisagens.
 - **País:** China.
@@ -34,7 +34,7 @@ Síntese executiva das experiências prioritárias: **a consolidar a partir do c
 
 ### 3. Época recomendada e comparativo sazonal
 
-### 3. 3. Época recomendada e comparativo sazonal
+#### Época recomendada e comparativo sazonal
 
 
 **Prioridade sazonal:** estudar o outono, com foco inicial na segunda metade de outubro. A janela exata depende do ano, da evolução da folhagem e da ordem em que os parques forem visitados.
@@ -67,7 +67,7 @@ Resumo a derivar exclusivamente do orçamento detalhado da seção 14, com as me
 
 ### 6. Rota detalhada e sequência geográfica
 
-### 6. 2. Rota e duração
+#### Rota e duração
 
 
 **Duração preliminar para estudo:** 24–27 dias corridos, incluindo voos internacionais e deslocamentos, no modelo principal sem extensões. As alternativas Hong Kong/Macau e Shanghai precisam ser testadas separadamente e nunca podem elevar a viagem acima de 30 dias.  
@@ -83,7 +83,7 @@ A intenção é consolidar os destinos prioritários em uma única viagem, respe
 
 ### 7. Cidades-base, noites e hospedagem por região
 
-### 7. 4. Cidades-base, noites e hospedagem por região
+#### Cidades-base, noites e hospedagem por região
 
 
 | Ordem | Base/região | Noites preliminares | Principais experiências |
@@ -114,7 +114,7 @@ A tabela de cidades-base define apenas distribuição preliminar de noites; **ne
 
 ### 8. Bate-voltas por cidade-base
 
-### 8. 5. Bate-voltas por cidade-base
+#### Bate-voltas por cidade-base
 
 
 Esta seção complementa a distribuição de hospedagens. Os tempos são estimativas de planejamento por sentido, desde uma hospedagem central até a área da atração, incluindo acessos e transferências usuais; não são horários garantidos.
@@ -154,7 +154,7 @@ Esta seção complementa a distribuição de hospedagens. Os tempos são estimat
 
 ### 9. Atrações por modalidade de acesso e excursões específicas
 
-### 9. 6. Atrações por modalidade de acesso e excursões específicas (A–E)
+#### Atrações por modalidade de acesso e excursões específicas (A–E)
 
 Classificação preliminar para orientar a pesquisa; não substitui a confirmação de serviços, horários, custos e regras oficiais para as datas da viagem. Os custos de excursões/serviços específicos ainda estão **a pesquisar**.
 
@@ -178,7 +178,7 @@ Classificação preliminar para orientar a pesquisa; não substitui a confirmaç
 
 ### 10. Atrações e gastronomia por cidade ou região
 
-### 10. 7. Atrações e passeios por cidade ou região
+#### Atrações e passeios por cidade ou região
 
 ### Beijing
 - Cidade Proibida e eixo imperial.
@@ -223,7 +223,7 @@ Classificação preliminar para orientar a pesquisa; não substitui a confirmaç
 
 ### 11. Roteiro diário de referência
 
-### 11. 8. Roteiro diário de referência
+#### Roteiro diário de referência
 
 Calendário indicativo de 25 dias porta a porta, compatível em princípio com as 20 noites no destino. A distribuição não é uma reserva nem um calendário fechado; voos e horários ferroviários podem exigir redistribuição.
 
@@ -256,7 +256,7 @@ Calendário indicativo de 25 dias porta a porta, compatível em princípio com a
 
 ### 12. Mapas e referências visuais
 
-### 12. 9. Mapas e referências visuais
+#### Mapas e referências visuais
 
 
 Os mapas abaixo servem para visualizar os agrupamentos; não substituem a validação de horários e rotas de transporte.
@@ -303,7 +303,7 @@ As imagens não foram alteradas. As licenças CC BY exigem atribuição; CC BY-S
 
 ### 13. Transportes internacionais e internos
 
-### 13. 10. Transportes internacionais e internos
+#### Transportes internacionais e internos
 
 
 | Trecho | Referência consultada | Observação |
@@ -336,7 +336,7 @@ Os tempos são referências de horários publicados em 2026, não horários gara
 
 ### 14. Orçamento detalhado e premissas
 
-### 14. 11. Orçamento detalhado e premissas
+#### Orçamento detalhado e premissas
 
 
 **Data da análise:** 11/12/2026.  
@@ -433,7 +433,7 @@ A faixa considera hotéis confortáveis e não luxo. Para os três pernoites na 
 
 ### 15. Documentos, vistos e regras de entrada
 
-### 15. 12. Documentos, vistos e regras de entrada
+#### Documentos, vistos e regras de entrada
 
 - Verificar validade do passaporte e reconfirmar a isenção de visto vigente para brasileiros no momento da viagem, usando fonte oficial chinesa e as condições aplicáveis ao passaporte, finalidade e duração da estadia.
 - A informação registrada no documento indica isenção para brasileiros em turismo por até 30 dias, com vigência anunciada até 31/12/2028; **reconfirmar oficialmente antes de comprar** e novamente antes da viagem.
@@ -447,7 +447,7 @@ A faixa considera hotéis confortáveis e não luxo. Para os três pernoites na 
 
 ### 16. Segurança, saúde, cultura, contatos e contingências
 
-### 16. 13. Segurança, saúde, cultura, contatos e contingências
+#### Segurança, saúde, cultura, contatos e contingências
 
 - **Saúde e altitude:** Huanglong fica em altitude elevada; prever ritmo moderado, hidratação, proteção contra frio e avaliação prévia de tolerância/condições pessoais. Reconfirmar alertas de saúde e acesso às trilhas.
 - **Clima e parques:** manter flexibilidade para chuva, frio, neblina, fechamento de trilhas, teleféricos ou estradas; não depender de uma única atração de montanha para cumprir o roteiro.
@@ -461,7 +461,7 @@ A faixa considera hotéis confortáveis e não luxo. Para os três pernoites na 
 
 ### 17. Fontes consultadas e itens a reconfirmar
 
-### 17. 14. Fontes consultadas e itens a reconfirmar
+#### Fontes consultadas e itens a reconfirmar
 
 
 - Rede ferroviária e tempos de referência entre cidades: https://www.atlasofchina.com/maps/china-high-speed-rail-map/
@@ -505,7 +505,7 @@ A faixa considera hotéis confortáveis e não luxo. Para os três pernoites na 
 
 ### 18. Pendências, alternativas e decisões
 
-### 18. 15. Pendências, alternativas e decisões
+#### Pendências, alternativas e decisões
 
 
 As opções abaixo são modelos alternativos ao roteiro principal, não acréscimos automáticos. Cada modelo deve ser recalculado porta a porta desde Recife e permanecer dentro de 30 dias corridos. Não combinar as extensões de Hong Kong/Macau e Xangai na mesma viagem sem reduzir outras bases e demonstrar que o ritmo continua confortável.
@@ -561,7 +561,7 @@ As opções abaixo são modelos alternativos ao roteiro principal, não acrésci
 
 ### 19. Histórico de alterações e link de retorno ao Atlas mestre
 
-### 19. 16. Histórico de alterações
+#### Histórico de alterações
 
 - **12/12/2026 — sequência Xi’an → parques e transporte local:** roteiro reorganizado para uma noite de conexão em Chengdu após Xi’an, três noites consecutivas em Pengfeng para Jiuzhaigou/Huanglong e duas noites em Chengdu após os parques. Jiuzhaigou permanece com um dia inteiro; Huanglong passa a ser bate-volta desde Pengfeng, sem troca de hotel. Incluída como estimativa, não reserva, a opção de MPV privativo de 7 lugares para estação–hotel, bate-volta a Huanglong e hotel–estação, total preliminar ¥1.730 por veículo (tabela pública 2026); pedágios, estacionamento e tarifa 2027 pendentes. A alternativa de ônibus compartilhado/público para Jiuzhaigou–Huanglong também fica registrada. A pesquisa de dezembro de 2026 encontrou ofertas atuais e indicação de embarque em hotéis/pontos fixos, mas ainda será necessário confirmar com a hospedagem o ponto acessível desde Pengfeng e consultar o operador sobre atendimento a estrangeiros e horários de outubro de 2027. Distribuição total de 20 noites preservada; hospedagem e cotação formal permanecem a validar.
 
