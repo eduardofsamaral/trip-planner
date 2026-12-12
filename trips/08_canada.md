@@ -229,6 +229,20 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 
 ### 9. Atrações por cidade ou região
 
+![Château Frontenac visto das muralhas de Quebec City](https://commons.wikimedia.org/wiki/Special:FilePath/Chateau_Frontenac_seen_from_the_ramparts_of_Quebec_City.jpg?width=960)
+
+*O Château Frontenac domina a paisagem histórica de Quebec City — fotografia de Wilfredor, [origem](https://commons.wikimedia.org/wiki/File:Chateau_Frontenac_seen_from_the_ramparts_of_Quebec_City.jpg), licença CC0 1.0. Consulta: 12/12/2026.*
+
+![Parliament Hill, sede do Parlamento canadense em Ottawa](https://commons.wikimedia.org/wiki/Special:FilePath/Parliament_Hill,_Ottawa,_Ontario.jpg?width=960)
+
+*Parliament Hill é o principal conjunto monumental da etapa em Ottawa — fotografia de S Nameirakpam, [origem](https://commons.wikimedia.org/wiki/File:Parliament_Hill,_Ottawa,_Ontario.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
+
+![Porto antigo de Montreal e a capela Notre-Dame-de-Bon-Secours](https://commons.wikimedia.org/wiki/Special:FilePath/Montreal_Old_Port.jpg?width=960)
+
+*O Vieux-Port ajuda a contextualizar a área histórica de Montreal — fotografia de Ab78651-11, [origem](https://commons.wikimedia.org/wiki/File:Montreal_Old_Port.jpg), licença a reconfirmar na página de origem antes da publicação definitiva. Consulta: 12/12/2026.*
+
+
+
 #### Índice de cidades e regiões
 
 - [4A. Montreal](#4a-montreal)
@@ -269,6 +283,16 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 **Atenção:** a Île d’Orléans não tem transporte público contínuo entre seus pontos. Sem carro, reservar excursão guiada de ônibus ou shuttle; não planejar a visita como se fosse possível circular livremente usando apenas ônibus urbanos.
 
 ### 10. Gastronomia e culinária local
+
+![Poutine clássica de Montreal](https://commons.wikimedia.org/wiki/Special:FilePath/MontrealPoutine.jpg?width=960)
+
+*Imagem ilustrativa de poutine fotografada em Montreal; a foto registra o prato no Patati Patata, mas não confirma oferta atual ou recomendação do estabelecimento — fotografia de Mike Schiraldi, [origem](https://commons.wikimedia.org/wiki/File:MontrealPoutine.jpg), licença CC BY-SA 2.5. Consulta: 12/12/2026.*
+
+![Tourtière, torta tradicional franco-canadense](https://commons.wikimedia.org/wiki/Special:FilePath/Tourtiere_meat_pie.jpg?width=960)
+
+*Imagem ilustrativa de torta de carne franco-canadense; a própria página alerta que a fotografia não comprova que seja uma tourtière tradicional específica — fotografia de Oaktree b, [origem](https://commons.wikimedia.org/wiki/File:Tourtiere_meat_pie.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+
 
 - **Montreal:** bagels ao estilo de Montreal, smoked meat, poutine, tourtière e produtos de mercado; bagels locais são menores e tradicionalmente assados em forno a lenha. [Tourisme Montréal — Musts for foodies](https://www.mtl.org/en/experience/musts-for-foodies-visiting-montreal).
 - **Quebec City:** tourtière, soupe aux pois, pouding chômeur e produtos de maple; a cabane à sucre é uma experiência sazonal de primavera, não presumir funcionamento no outono. [Bonjour Québec — Local flavours](https://www.bonjourquebec.com/en-ca/explore/experiences/local-flavours).
