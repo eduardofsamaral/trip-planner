@@ -30,8 +30,10 @@ trip_name: "Coreia do Sul"
   - [11. Atrações por modalidade de acesso e excursões específicas](#11-atrações-por-modalidade-de-acesso-e-excursões-específicas)
   - [9. Atrações por cidade ou região](#9-atrações-por-cidade-ou-região)
   - [10. Gastronomia e culinária local](#10-gastronomia-e-culinária-local)
+  - [11. Atrações por modalidade de acesso e excursões específicas](#11-atrações-por-modalidade-de-acesso-e-excursões-específicas)
+  - [10. Gastronomia e culinária local](#10-gastronomia-e-culinária-local)
 - [Bloco C — Transformar em roteiro executável](#bloco-c-—-transformar-em-roteiro-executável)
-  - [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
+  - [12. Roteiro diário de referência](#12-roteiro-diário-de-referência)
   - [13. Mapas e referências visuais](#13-mapas-e-referências-visuais)
   - [14. Transportes internacionais e internos](#14-transportes-internacionais-e-internos)
   - [15. Orçamento detalhado e premissas](#15-orçamento-detalhado-e-premissas)
@@ -45,7 +47,7 @@ trip_name: "Coreia do Sul"
 ### Navegação por cidade/região
 
 - [9. Atrações por cidade ou região](#9-atrações-por-cidade-ou-região)
-- [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
+- [12. Roteiro diário de referência](#12-roteiro-diário-de-referência)
 - [13. Mapas e referências visuais](#13-mapas-e-referências-visuais)
 - [Seul — palácios históricos](#seul-—-palácios-históricos)
 - [Jeonju — arquitetura hanok](#jeonju-—-arquitetura-hanok)
