@@ -23,7 +23,14 @@ Combinar **Montreal, Quebec City, Ottawa e Toronto** em uma única viagem de out
 
 ### 2. Atratividade e experiências prioritárias
 
-Síntese executiva das experiências prioritárias: **a consolidar a partir do catálogo de atrações da seção 10**, preservando as prioridades já registradas. Esta seção não substitui nem duplica as fichas detalhadas. Não foram criadas novas prioridades nesta reorganização.
+O roteiro aprovado para orçamento reúne quatro cidades canadenses e uma excursão natural:
+
+- **Montreal:** patrimônio, bairros históricos, museus e gastronomia.
+- **Quebec City:** centro histórico, arquitetura e excursões a Montmorency/Île d’Orléans.
+- **Ottawa:** museus nacionais, arquitetura institucional e canais.
+- **Toronto:** bairros, museus, mirantes e base para **Niagara Falls** em bate-volta.
+
+O outono de 2027 é a estação escolhida para combinar folhagem, caminhadas e patrimônio urbano. A progressão Montreal → Quebec City → Ottawa → Toronto acompanha a rota e evita retornar a Montreal.
 
 ### 3. Época recomendada e comparativo sazonal
 
@@ -57,7 +64,7 @@ As cores variam por ano, altitude e clima; a janela não garante pico de folhage
 
 ### 4. Viabilidade, rota e duração
 
-A viabilidade porta a porta deve ser confirmada com voos e conexões reais, respeitando Recife (REC) como origem e retorno e o limite de 30 dias corridos. A classificação conclusiva permanece **pendente de validação** quando os dados existentes não comprovarem todos os fatores críticos.
+**Avaliação preliminar: viável em princípio.** O roteiro-base aprovado para orçamento soma 16 noites e tem duração estimada de 19–21 dias porta a porta desde/para Recife, com entrada por Montreal (YUL) e saída por Toronto (YYZ). Há margem confortável em relação ao limite de 30 dias. A confirmação depende de bilhete multicidades protegido, elegibilidade para eTA ou necessidade de visto, horários VIA Rail/GO Transit e disponibilidade de hospedagem. Niagara Falls está planejada como bate-volta desde Toronto; confirmar percurso porta a porta e horários de retorno antes de fixar o dia. Nenhuma passagem ou hospedagem foi reservada.
 
 
 
@@ -65,7 +72,7 @@ A viabilidade porta a porta deve ser confirmada com voos e conexões reais, resp
 
 ### 5. Orçamento resumido e custo-benefício
 
-Resumo a derivar exclusivamente do orçamento detalhado da seção 14, com as mesmas premissas, data-base e número de viajantes. Não foi criado novo total nem recalculada qualquer estimativa nesta reorganização.
+**Orçamento-base vigente para duas pessoas:** **R$ 44.700–66.500**, incluindo contingência de 10%, para 16 noites no outono de 2027, padrão confortável e quarto privativo. A meta de planejamento atual é aproximadamente R$ 55.000 para o casal. A faixa inclui provisões de voos REC–YUL / YYZ–REC, hospedagem, alimentação, trens/transporte urbano, atrações, seguro e eTA/visto conforme elegibilidade. Não é cotação; voos multicidades, hotéis nas datas exatas e status migratório individual precisam ser confirmados.
 
 ### 6. Rota detalhada e sequência geográfica
 
@@ -195,6 +202,15 @@ Classificação operacional: **A** = autônoma por transporte público; **B** = 
 
 
 ## Bloco C — Transformar em roteiro executável
+
+#### Gastronomia local por cidade ou região
+
+- **Montreal:** bagels ao estilo de Montreal, smoked meat, poutine, tourtière e produtos de mercado; bagels locais são menores e tradicionalmente assados em forno a lenha. [Tourisme Montréal — Musts for foodies](https://www.mtl.org/en/experience/musts-for-foodies-visiting-montreal).
+- **Quebec City:** tourtière, soupe aux pois, pouding chômeur e produtos de maple; a cabane à sucre é uma experiência sazonal de primavera, não presumir funcionamento no outono. [Bonjour Québec — Local flavours](https://www.bonjourquebec.com/en-ca/explore/experiences/local-flavours).
+- **Ottawa:** BeaverTails (massa frita), butter tarts e pratos de influência franco-canadense; são opções da região, mas não exclusivas da cidade.
+- **Toronto:** peameal bacon sandwich, butter tart e patties jamaicanos; poutine e bagels de Montreal são encontrados na cidade, mas não são originalmente torontonianos. [Toronto Tourism — Toronto classic foods](https://www.torontotourism.org/toronto-classic-foods/).
+- **Niagara Falls:** vinhos de Niagara, icewine e pratos com ingredientes locais; a degustação em vinícola é opcional e depende de agenda e transporte, sem estar incluída automaticamente no orçamento.
+- **Nota prática:** identificar alergênicos e ingredientes em menus; verificar se taxas e gorjetas estão incluídas no preço exibido e considerar impostos locais no orçamento.
 
 ### 11. Roteiro diário de referência
 
