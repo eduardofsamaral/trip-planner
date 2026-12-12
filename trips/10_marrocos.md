@@ -25,7 +25,7 @@ A galeria acompanha a sequência do roteiro: Marrakech, travessia do deserto, pa
 
 ![Vista elevada da medina de Fez e de seus bairros históricos](https://commons.wikimedia.org/wiki/Special:FilePath/Morocco_-_Fes_-_MedinaView.jpg?width=1200)
 
-*Fez representa o patrimônio urbano e artesanal do norte do país — fotografia de Pawel Ryszawa, [origem](https://commons.wikimedia.org/wiki/File:Morocco_-_Fes_-_MedinaView.jpg), licença CC BY-SA 2.5. Consulta: 12/12/2026.*
+*Fez representa o patrimônio urbano e artesanal do norte do país — fotografia de Pawel Ryszawa, [origem](https://commons.wikimedia.org/wiki/File:Morocco_-_Fes_-_MedinaView.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
 
 ![Paisagem da floresta urbana de Rabat](https://commons.wikimedia.org/wiki/Special:FilePath/Landscape_from_the_urban_forest_Rabat.jpg?width=1200)
 
