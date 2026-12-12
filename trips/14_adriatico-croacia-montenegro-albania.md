@@ -68,6 +68,8 @@ A galeria percorre a Baía de Kotor, o patrimônio costeiro croata, a paisagem n
 
 - [Plitvice: desenho do bate-volta desde Zadar](#plitvice-desenho-do-bate-volta-desde-zadar)
 - [9. Atrações por cidade ou região](#9-atrações-por-cidade-ou-região)
+- [10. Gastronomia e culinária local](#10-gastronomia-e-culinária-local)
+- [11. Atrações por modalidade de acesso e excursões específicas](#11-atrações-por-modalidade-de-acesso-e-excursões-específicas)
 - [Tirana e Krujë](#tirana-e-krujë)
 - [Shkodër e norte da Albânia](#shkodër-e-norte-da-albânia)
 - [Kotor e Baía](#kotor-e-baía)
