@@ -29,7 +29,7 @@ A seleção percorre a capital imperial, o patrimônio de Xi’an, a paisagem ur
 
 ![Lagos e paisagem montanhosa do vale de Jiuzhaigou](https://commons.wikimedia.org/wiki/Special:FilePath/Jiuzhaigou_Valley_landscape.jpg?width=1200)
 
-*Jiuzhaigou representa a etapa de natureza em altitude — fotografia de Emile Kroeger, [origem](https://commons.wikimedia.org/wiki/File:Jiuzhaigou_Valley_landscape.jpg), licença CC BY-SA (versão conforme a página de origem). Consulta: 12/12/2026.*
+*Jiuzhaigou representa a etapa de natureza em altitude — fotografia de Emile Kroeger, [origem](https://commons.wikimedia.org/wiki/File:Jiuzhaigou_Valley_landscape.jpg), licença CC BY-SA 2.0. Consulta: 12/12/2026.*
 
 
 
