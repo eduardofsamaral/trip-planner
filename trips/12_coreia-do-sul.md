@@ -21,7 +21,7 @@ trip_name: "Coreia do Sul"
 
 **Referência sazonal para a primavera:** na previsão oficial de 2026, a primeira floração foi estimada em Busan por volta de 25 de março, Jeonju e Gyeongju por volta de 28 de março, Gangneung por volta de 1º de abril e Seul por volta de 3 de abril; o pico costuma ocorrer aproximadamente uma semana depois. São referências históricas, não previsão para 2028. A rota foi reorganizada para começar com uma curta adaptação em Seul, seguir ao sul para Jeju e depois avançar por Busan, Gyeongju e Daegu, encerrando em Seul quando a floração tende a chegar mais ao norte.
 
-### Mapa do grupo
+### Mapas do grupo
 
 - [Mapa do circuito de primavera: Seul → Jeju → Busan → Gyeongju → Daegu → Seul](https://www.google.com/maps/dir/?api=1&origin=Seoul%2C%20South%20Korea&destination=Seoul%2C%20South%20Korea&waypoints=Jeju-si%2C%20Jeju-do%7CBusan%2C%20South%20Korea%7CGyeongju%2C%20South%20Korea%7CDaegu%2C%20South%20Korea)
 - [Mapa: Seul e bate-voltas — Jeonju e Gangneung](https://www.google.com/maps/search/?api=1&query=Seoul%20Jeonju%20Gangneung%20South%20Korea)
@@ -63,6 +63,27 @@ Os tempos abaixo são estimativas por sentido e precisam ser reconfirmados com h
 - **Gyeongju:** tarde de chegada no núcleo histórico e um dia para Bulguksa–Seokguram e demais sítios.
 - **Daegu:** parada de uma noite entre Gyeongju e Seul; priorizar centro, mercado e bairros históricos, sem tentar encaixar Palgongsan se isso apertar o deslocamento.
 
+## Atrações por modalidade de acesso e excursões específicas
+
+A classificação abaixo é **preliminar**, baseada na organização atual do roteiro. “Autônoma” significa que a visita pode ser feita sem excursão, mas ainda pode exigir ônibus local, caminhada ou táxi no último trecho. Horários, tarifas, frequência dos ônibus e condições sazonais devem ser reconfirmados para as datas de 2028.
+
+| Atração / conjunto | Acesso | Opção autônoma e último trecho | Excursão ou serviço específico | Tempo útil / observações | Pendência |
+|---|---|---|---|---|---|
+| **Seul — Gyeongbokgung, Changdeokgung, Bukchon e museus centrais** | **A** | Metrô e caminhada; agrupar atrações por área para reduzir travessias da cidade. | Não necessária. Guia cultural é opcional. | Um dia inteiro ou dois blocos, conforme os museus escolhidos. | Confirmar dias de fechamento, horários, ingressos e regras de visitação de Bukchon. |
+| **Jeju — Noksan-ro, Seongsan e costa leste** | **B + E** | Ônibus intermunicipais e locais podem atender parte do percurso; verificar frequência, conexões e caminhada final. Táxi ou carro alugado podem ser úteis para ligar pontos dispersos. | Excursão compartilhada ou motorista por dia é alternativa a comparar, não decisão tomada. | Distribuir os pontos por região; não tentar cruzar a ilha várias vezes no mesmo dia. Floração e condições costeiras dependem do clima. | Comparar custo e tempo porta a porta de ônibus, táxi, carro e excursão; confirmar previsão sazonal de 2028. |
+| **Jeju — Seogwipo e atrações da costa sul** | **B + E** | Ônibus e táxis, com possível caminhada final; a conveniência depende da localização da hospedagem. | Excursão local é opcional se os horários de ônibus não permitirem combinar os pontos. | Reservar um bloco próprio para a costa sul, sem misturá-lo a atrações distantes do leste. | Validar linhas, frequência e acessibilidade de cada atração. |
+| **Busan — Gamcheon e centro histórico/mercados** | **B** | Metrô e ônibus; alguns acessos envolvem subida, escadarias ou caminhada. | Não necessária; transfer/táxi curto pode reduzir esforço em trechos íngremes. | Agrupar Gamcheon, mercados e atrações centrais no mesmo dia, conforme abertura e deslocamentos. | Confirmar horários, eventuais restrições locais e percurso a pé desde os pontos de ônibus. |
+| **Busan — Haedong Yonggungsa, praias e bairros costeiros** | **B** | Metrô/ônibus com trecho final local; avaliar a ordem dos pontos para evitar cruzar a cidade. | Excursão não necessária. Táxi pode ser útil se a conexão estiver pouco frequente. | Um dia inteiro ou dois meios-dias, conforme a seleção de praias e bairros. | Reconfirmar frequência, tempo de conexão e horários do templo. |
+| **Gyeongju — Daereungwon, Cheomseongdae e Donggung & Wolji** | **A** | Caminhada e transporte urbano; atrações do núcleo histórico podem ser agrupadas a pé. | Não necessária. | Uma tarde e uma noite, ou um dia com ritmo tranquilo. | Confirmar horários de iluminação, fechamento e ingressos de cada sítio. |
+| **Gyeongju — Bulguksa e Seokguram** | **B** | Ônibus local até Bulguksa e conexão/trecho adicional para Seokguram; conferir intervalos e retorno antes de sair. | Excursão ou táxi privado pode ser comparado para reduzir espera, mas não deve ser presumido obrigatório. | Reservar boa parte de um dia; evitar encaixar compromissos com horário apertado. | Confirmar linhas, horários, acesso ao último trecho e condições de funcionamento. |
+| **Daegu — Seomun Market, Modern History Alley, Cheongna Hill e Kim Kwang-seok-gil** | **A + B** | Metrô, ônibus e caminhada; agrupar o centro e os bairros próximos. | Não necessária. | Uma tarde/noite e a manhã seguinte podem bastar para o conjunto prioritário; Palgongsan/Donghwasa permanece opcional e exige análise separada. | Confirmar dias de funcionamento do mercado e transporte para atrações fora do centro. |
+| **Jeonju — Hanok Village e centro histórico (bate-volta)** | **A + B** | KTX até Jeonju e deslocamento urbano a pé/ônibus/táxi entre estação e centro histórico. | Não necessária; transfer pode ser comparado apenas por conveniência. | Dia inteiro, com saída cedo; manter separado de Gangneung. | Reconfirmar horários KTX, acesso estação–vila e tempo porta a porta. |
+| **Gangneung — Gyeongpo e Anmok Coffee Street (bate-volta)** | **A + B** | KTX até Gangneung e transporte local para o litoral; não contar apenas o tempo ferroviário. | Excursão não necessária; táxi pode ser útil se os ônibus locais não casarem com o horário. | Dia inteiro e potencialmente cansativo; manter separado de Jeonju. | Reconfirmar horários KTX, linhas locais e tempo de retorno à hospedagem. |
+
+**Leitura das categorias:** A = transporte público e caminhada autônomos; B = transporte público com conexão ou trecho local adicional; C = excursão recomendada, mas não obrigatória; D = serviço especializado praticamente necessário; E = acesso condicionado por temporada, clima, reserva ou operação. Não há, neste estágio, atração classificada como D. A classificação não substitui a verificação dos horários efetivos.
+
+**Critério para contratar excursões:** só avançar para comparação de operadores quando a alternativa autônoma tiver frequência insuficiente, conexões excessivas, tempo útil muito reduzido ou custo total semelhante. Comparar duração total, tempo efetivo em cada local, tamanho do grupo, idioma, inclusões, exclusões, ponto de encontro e cancelamento. Nenhuma excursão está escolhida ou reservada.
+
 ## Sequência preliminar
 
 **Recife (REC) → Seul (ICN, 2 noites) → Jeju (3) → Busan (4) → Gyeongju (2) → Daegu (1) → Seul (4) → Recife (REC).**
@@ -99,6 +120,33 @@ A rota começa com uma curta adaptação em Seul, segue de avião doméstico par
 - Preencher a e-Arrival Card se aplicável ao modo de entrada e à situação do viajante; confirmar no portal oficial vigente. A posse de K-ETA e a exigência de declaração de chegada devem ser verificadas separadamente.
 - Contratar seguro viagem, guardar documentos e reservas offline e consultar avisos oficiais de viagem.
 - Inserir contatos de emergência locais e representação consular brasileira somente após validação em fontes oficiais.
+
+## Hospedagem e critérios de seleção
+
+**Padrão obrigatório para esta viagem:** duas pessoas no mesmo quarto, com **quarto privativo e banheiro privativo dentro da unidade**. Não considerar dormitórios, quartos compartilhados nem banheiro compartilhado. Priorizar hospedagem confortável, segura e de padrão intermediário, sem pagar por luxo ou amenidades que não tragam benefício real ao roteiro.
+
+| Base | Área(s) preliminar(es) a comparar | Motivo logístico | Ponto de atenção |
+|---|---|---|---|
+| **Seul — chegada e retorno** | Jongno/Insadong, Myeongdong/Euljiro ou entorno da Seoul Station | Jongno/Insadong favorece palácios e centro histórico; Myeongdong/Euljiro combina centralidade e metrô; Seoul Station facilita AREX/KTX e deslocamentos com bagagem. | Como Seul aparece em dois blocos, comparar manter a mesma hospedagem/área para evitar troca desnecessária ou usar a estação como critério para a etapa de chegada. |
+| **Jeju — 3 noites** | Jeju City ou Seogwipo; decidir após fechar a ordem dos passeios | Jeju City pode facilitar aeroporto e conexões; Seogwipo pode reduzir deslocamentos para atrações da costa sul. | A ilha não tem metrô ou trem urbano. Sem carro, a frequência dos ônibus e o acesso a cada atração devem pesar mais que a tarifa do quarto. |
+| **Busan — 4 noites** | Seomyeon como opção de mobilidade; Nampo para mercados/centro; Haeundae se a prioridade for litoral | Seomyeon é uma alternativa central para combinar diferentes áreas; Nampo aproxima mercados; Haeundae favorece a costa leste. | Comparar tempo real de metrô/ônibus para Gamcheon, Yonggungsa e praias, além do trajeto com malas desde/para a estação ou aeroporto. |
+| **Gyeongju — 2 noites** | Centro histórico, nas proximidades de Hwangnidan-gil/Daereungwon | Permite explorar o núcleo histórico a pé e reduzir deslocamentos noturnos. | A estação ferroviária fica fora do núcleo histórico; incluir o transfer com bagagem no custo e no tempo. |
+| **Daegu — 1 noite** | Jung-gu/Dongseong-ro ou área próxima a uma estação de metrô conveniente | Facilita visitar o centro, mercado e bairros históricos sem deslocamentos longos. | Como é apenas uma noite, priorizar acesso simples desde Gyeongju e saída ferroviária para Seul. |
+
+As áreas acima são **candidatas para pesquisa**, não hotéis selecionados. A escolha final deve considerar a localização exata do imóvel e a rota real até estação/ônibus, com bagagem e à noite; não basta estar no mesmo bairro ou perto de uma estação no mapa.
+
+**Checklist obrigatório antes de incluir qualquer hospedagem na shortlist:**
+- Confirmar na descrição da tarifa e da unidade que o quarto é privativo e o banheiro é privativo *dentro da unidade*.
+- Conferir ocupação para duas pessoas, configuração das camas e área útil; não presumir que “double”, “twin” ou “private room” garantem banheiro privativo.
+- Verificar avaliações recentes sobre limpeza, ruído, segurança, conforto e correspondência entre fotos e quarto oferecido.
+- Medir o percurso a pé até transporte público e a rota completa até as atrações, considerando escadas, ladeiras, travessias e bagagem.
+- Confirmar aquecimento e/ou ar-condicionado adequados à primavera, janelas/ventilação, elevador quando necessário, horários de check-in e possibilidade/custo de guarda-bagagem.
+- Comparar preço total para as 16 noites, com impostos, taxas, café da manhã, política de cancelamento, pré-pagamento e moeda de cobrança. Café da manhã só entra como vantagem se compensar o preço e a logística.
+- Não selecionar uma opção apenas por tarifa baixa, fotos atraentes ou amenidades supérfluas. Se as opções que atendem aos requisitos excederem a provisão atual, revisar o orçamento em vez de reduzir privacidade, segurança ou conforto essencial.
+
+**Orçamento de hospedagem vigente:** R$ 9.000–13.000 para 16 noites e duas pessoas, como provisão preliminar, ainda sem cotação por cidade e sem seleção de propriedades. A faixa deverá ser testada com datas reais para a primavera de 2028, sobretudo por causa da procura durante a floração. Nenhuma hospedagem foi escolhida ou reservada.
+
+**Referências de localização consultadas em 11/12/2026:** guias comparativos de bairros indicam Jongno/Insadong ou Myeongdong para turismo central em Seul; Seomyeon/Nampo/Haeundae para diferentes prioridades em Busan; centro histórico/Hwangnidan-gil em Gyeongju; e a escolha entre Jeju City e Seogwipo conforme a distribuição das atrações e o uso de carro. São fontes secundárias para orientar a pesquisa, não prova de disponibilidade ou qualidade de hotéis. Revalidar a localização e as condições de cada imóvel antes de reservar.
 
 ## Orçamento preliminar — primavera de 2028
 
