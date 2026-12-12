@@ -32,7 +32,7 @@ Museus e passeios.
 ## Transporte
 Trem e ônibus.
 ## Voos internacionais
-REC Recife ida e volta.
+GRU São Paulo ida e volta.
 ## Comparativo sazonal
 Época principal e alternativa.
 ## Orçamento
@@ -46,7 +46,19 @@ Mapa do percurso.
 ## Fontes consultadas
 Referências oficiais.
 """
-        self.assertEqual(sum(dashboard.evaluate_criteria(markdown).values()), 10)
+        checks = dashboard.evaluate_criteria(markdown)
+        self.assertEqual(sum(checks.values()), 10)
+        self.assertTrue(checks["voos_rec"])
+        self.assertTrue(dashboard.flight_section_has_iata_code(markdown))
+
+    def test_iata_code_must_be_inside_flight_section(self):
+        markdown = """
+## Rota
+REC é apenas a origem mencionada no texto geral.
+## Voos internacionais
+A definir.
+"""
+        self.assertFalse(dashboard.flight_section_has_iata_code(markdown))
 
     def test_season_and_safety_need_both_parts(self):
         markdown = """
@@ -67,6 +79,17 @@ Cuidados e contatos.
         checks = dashboard.evaluate_criteria(markdown)
         self.assertTrue(checks["sazonalidade"])
         self.assertTrue(checks["documentos_seguranca"])
+
+    def test_seasonal_eligibility_excludes_its_own_point(self):
+        checks = {key: False for key, _ in dashboard.CRITERIA}
+        nonseasonal = [key for key in checks if key != "sazonalidade"]
+        for key in nonseasonal[:6]:
+            checks[key] = True
+        self.assertFalse(dashboard.seasonal_comparison_eligible(checks))
+        checks["hospedagem"] = True
+        self.assertTrue(dashboard.seasonal_comparison_eligible(checks))
+        checks["sazonalidade"] = True
+        self.assertTrue(dashboard.seasonal_comparison_eligible(checks))
 
     def test_classification_thresholds(self):
         self.assertEqual(dashboard.classify_score(4), "inicial")
@@ -103,6 +126,8 @@ class RealRepositoryIntegrationTests(unittest.TestCase):
                 self.assertEqual(set(trip["checks"]), expected_keys)
                 self.assertTrue(all(type(value) is bool for value in trip["checks"].values()))
                 self.assertEqual(trip["score"], sum(trip["checks"].values()))
+                self.assertIs(type(trip["seasonal_eligible"]), bool)
+                self.assertEqual(trip["seasonal_eligible"], dashboard.seasonal_comparison_eligible(trip["checks"]))
                 self.assertEqual(trip["level"], dashboard.classify_score(trip["score"]))
                 print(
                     f'\n{trip["id"]} | {trip["name"]} | {trip["score"]}/10 | '
