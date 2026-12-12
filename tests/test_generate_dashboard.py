@@ -48,6 +48,26 @@ Referências oficiais.
 """
         self.assertEqual(sum(dashboard.evaluate_criteria(markdown).values()), 10)
 
+    def test_season_and_safety_need_both_parts(self):
+        markdown = """
+## Melhor época
+A época principal é setembro.
+## Documentos
+Passaporte válido.
+"""
+        checks = dashboard.evaluate_criteria(markdown)
+        self.assertFalse(checks["sazonalidade"])
+        self.assertFalse(checks["documentos_seguranca"])
+        markdown += """
+## Comparativo sazonal
+Alternativa: maio.
+## Segurança e emergência
+Cuidados e contatos.
+"""
+        checks = dashboard.evaluate_criteria(markdown)
+        self.assertTrue(checks["sazonalidade"])
+        self.assertTrue(checks["documentos_seguranca"])
+
     def test_classification_thresholds(self):
         self.assertEqual(dashboard.classify_score(4), "inicial")
         self.assertEqual(dashboard.classify_score(5), "parcial")
