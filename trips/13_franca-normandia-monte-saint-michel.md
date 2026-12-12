@@ -15,7 +15,6 @@ trip_name: "França — Paris, Normandia e Monte Saint-Michel"
 - **Viagem:** França — Paris, Normandia e Monte Saint-Michel.
 - **Estado:** Documento individual do Atlas Pessoal de Viagens. Origem e retorno padrão: Recife (REC). Limite máximo: 30 dias corridos, incluindo voos, conexões e deslocamentos. Status: Desejado / pesquisando agrupamento. Nenhuma data, cidade-base, noite, passagem ou hospedagem foi confirmada.
 - **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
-- **Duração registrada:** Documento individual do Atlas Pessoal de Viagens. Origem e retorno padrão: Recife (REC). Limite máximo: 30 dias corridos, incluindo voos, conexões e deslocamentos. Status: **Desejado / pesquisando agrupamento**. Nenhuma data, cidade-base, noite, passagem ou hospedagem foi confirmada.
 
 ## Sumário
 
