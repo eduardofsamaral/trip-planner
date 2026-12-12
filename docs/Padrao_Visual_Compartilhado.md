@@ -1,6 +1,6 @@
 # Padrão Visual Compartilhado — Planejador de Viagens
 
-**Versão:** 1.0  
+**Versão:** 1.1  
 **Escopo:** obrigatório para Planejamento Inteligente de Viagens, Guia de Atrações por Cidade e Guia de Gastronomia Local, tanto em uso conjunto quanto isolado.
 
 ## 1. Objetivo
@@ -112,6 +112,36 @@ Não usar imagem de um prato para sugerir que determinado restaurante o serve se
 - Separar fichas de pratos das fichas de restaurantes/mercados.
 - Usar imagens específicas do prato e, quando possível, do estabelecimento; não misturar uma foto genérica com a confirmação de oferta.
 - Incluir mapa de estabelecimentos quando a distribuição geográfica ajudar na escolha.
+
+## 8.1 Modelo de apresentação no Planejamento Inteligente
+
+As seções de atrações e gastronomia devem funcionar como catálogos editoriais dentro do roteiro, e não como listas simples. Aplicar o seguinte padrão:
+
+### Seção 9 — Atrações por cidade ou região
+- Abrir a seção com imagem ou pequena galeria que represente o destino.
+- Apresentar cada atração prioritária em ficha visual própria, com fotografia específica, nome, prioridade editorial, bairro/região, descrição da experiência e duração estimada.
+- Manter preço, horário, reserva, acessibilidade e fonte factual próximos da ficha correspondente, identificando valores estimados e dados sujeitos a reconfirmação.
+- Agrupar as fichas por cidade-base, bairro ou proximidade geográfica.
+- Explicar como as atrações se encaixam no roteiro e quais podem ser combinadas no mesmo período, sem presumir que proximidade significa deslocamento fácil.
+
+### Seção 10 — Gastronomia e culinária local
+- Abrir a seção com imagem ou galeria que represente a identidade culinária do destino.
+- Apresentar cada prato prioritário em ficha própria, com fotografia do prato, nome local, tradução aproximada, descrição sensorial, ingredientes tradicionais documentados e contexto cultural/sazonal.
+- Apresentar restaurantes, mercados e outros locais em fichas separadas das fichas dos pratos. Associar um prato a um estabelecimento somente quando houver evidência específica de oferta.
+- Incluir bairro, faixa de preço e estado da confirmação do menu; acrescentar horários, pagamentos e reservas apenas quando pesquisados.
+- Agrupar as sugestões por bairro e explicar como podem ser encaixadas nos dias do roteiro.
+
+### Integração com o roteiro
+- Após os catálogos, sintetizar a seleção no roteiro diário: indicar quais atrações visitar em cada período e quais experiências gastronômicas fazem sentido por localização e horário.
+- Evitar repetir integralmente as fichas nos dias do roteiro; usar referências curtas para manter a leitura fluida.
+- Incluir mapa com as atrações e estabelecimentos efetivamente selecionados quando a geografia ajudar a decidir ou organizar o percurso.
+- Não transformar sugestões em reservas ou decisões confirmadas.
+
+### Créditos visuais visíveis
+- O crédito não pode ficar apenas em metadados internos, notas de pesquisa ou histórico de trabalho: deve aparecer no documento entregue, associado à imagem.
+- Para cada fotografia reproduzida, exibir pelo menos autor/criador (quando identificado), página de origem e licença/condição de uso. Registrar também a data de consulta; ela pode ficar em nota de imagem ou em uma lista de créditos visuais claramente vinculada às imagens.
+- Se a licença não autorizar reprodução ou não puder ser confirmada, não incorporar a imagem ao documento. Preferir outra imagem ou fornecer apenas um link para a página de origem.
+- Imagens de busca ou pré-visualizações usadas durante testes não são automaticamente aprovadas para documentos permanentes.
 
 ## 9. Densidade e equilíbrio
 
