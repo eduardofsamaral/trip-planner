@@ -1,6 +1,6 @@
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 1.0  
+**Versão:** 1.1  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -184,16 +184,18 @@ Para cada afirmação importante, associar fonte direta e data de consulta. Sepa
 
 ## 10. Formato da resposta
 
+Aplicar obrigatoriamente o [Padrão Visual Compartilhado](./Padrao_Visual_Compartilhado.md), inclusive quando esta Skill for usada isoladamente. A gastronomia deve ser apresentada como experiência visual, não como inventário textual: abrir com imagens representativas da cultura alimentar local; ilustrar pratos e bebidas prioritários; usar fichas visuais com nome local, fotografia, descrição sensorial, ingredientes centrais e contexto; e apresentar restaurantes em fichas próprias com imagens do local ou do prato quando disponíveis. Não usar uma fotografia genérica como se comprovasse a composição de uma receita ou a oferta atual de um restaurante.
+
 Entregar, conforme a cidade e a quantidade de informação:
 1. **Panorama gastronômico:** identidade culinária e influências culturais.
 2. **Pratos e bebidas prioritários:** seleção de cinco a dez itens relevantes, quando a oferta local permitir, com justificativa.
-3. **Catálogo por tipo ou momento de consumo:** pratos principais, rua/mercados, doces, bebidas, sazonais etc.
+3. **Catálogo visual por tipo ou momento de consumo:** pratos principais, comida de rua/mercados, doces, bebidas e especialidades sazonais, organizados em fichas ilustradas.
 4. **Fichas detalhadas:** ingredientes, preparo, sabor, refeição, sazonalidade, alergênicos e relação com a cidade.
-5. **Onde experimentar:** estabelecimentos agrupados por bairro, com confirmação de menu, preço, endereço e pagamento.
+5. **Onde experimentar:** estabelecimentos agrupados por bairro, em fichas visuais próprias com imagem pertinente do local ou do prato, confirmação de menu, preço, endereço e pagamento.
 6. **Opções para restrições alimentares:** apenas quando houver evidência suficiente e ressalvas explícitas.
 7. **Mapa:** incluir restaurantes/mercados efetivamente identificados quando a distribuição geográfica ajudar na escolha. Não mapear estabelecimentos sem localização sustentada.
 8. **Lacunas e cuidados:** alergênicos não confirmados, menus sem evidência, preços e pagamentos não encontrados.
-9. **Fontes:** links diretos associados às informações.
+9. **Fontes e créditos visuais:** links diretos associados às informações e às imagens, com autor/fonte, licença ou condição de uso e data de consulta.
 
 Não impor limite artificial ao catálogo. Evitar listas extensas de restaurantes sem ligação comprovada aos pratos pesquisados.
 
