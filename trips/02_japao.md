@@ -1,3 +1,8 @@
+---
+trip_id: "02"
+trip_name: "Japão"
+---
+
 # Viagem 02 — Japão: história e cultura tradicional
 
 > Documento individual do Atlas Pessoal de Viagens. **Status: Pesquisando / roteiro em estruturação.** A separação do Japão e da Coreia do Sul foi solicitada; cidades e sequência abaixo são propostas de planejamento, não reservas.
