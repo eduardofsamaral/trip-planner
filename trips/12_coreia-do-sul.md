@@ -3,6 +3,63 @@ trip_id: "12"
 trip_name: "Coreia do Sul"
 ---
 
+# Viagem 12 — Coreia do Sul: primavera, patrimônio e litoral
+
+> Documento individual do Atlas Pessoal de Viagens. Base: Recife (REC); máximo de 30 dias corridos, incluindo voos e deslocamentos.
+
+[← Voltar ao documento mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
+
+## Visão rápida da viagem
+
+- **Viagem:** Coreia do Sul.
+- **Estado:** consultar o estado registrado na ficha de decisão; não há classificação resumida no cabeçalho.
+- **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
+
+## Sumário
+
+- [Bloco A — Decidir se vale a pena](#bloco-a-—-decidir-se-vale-a-pena)
+  - [1. Resumo executivo e ficha de decisão](#1-resumo-executivo-e-ficha-de-decisão)
+  - [2. Atratividade e experiências prioritárias](#2-atratividade-e-experiências-prioritárias)
+  - [3. Época recomendada e comparativo sazonal](#3-época-recomendada-e-comparativo-sazonal)
+  - [4. Viabilidade, rota e duração](#4-viabilidade-rota-e-duração)
+- [Bloco B — Definir o formato da viagem](#bloco-b-—-definir-o-formato-da-viagem)
+  - [5. Orçamento resumido e custo-benefício](#5-orçamento-resumido-e-custo-benefício)
+  - [6. Rota detalhada e sequência geográfica](#6-rota-detalhada-e-sequência-geográfica)
+  - [7. Cidades-base, noites e hospedagem por região](#7-cidades-base-noites-e-hospedagem-por-região)
+  - [8. Bate-voltas por cidade-base](#8-bate-voltas-por-cidade-base)
+  - [11. Atrações por modalidade de acesso e excursões específicas](#11-atrações-por-modalidade-de-acesso-e-excursões-específicas)
+  - [9. Atrações por cidade ou região](#9-atrações-por-cidade-ou-região)
+  - [10. Gastronomia e culinária local](#10-gastronomia-e-culinária-local)
+- [Bloco C — Transformar em roteiro executável](#bloco-c-—-transformar-em-roteiro-executável)
+  - [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
+  - [13. Mapas e referências visuais](#13-mapas-e-referências-visuais)
+  - [14. Transportes internacionais e internos](#14-transportes-internacionais-e-internos)
+  - [15. Orçamento detalhado e premissas](#15-orçamento-detalhado-e-premissas)
+- [Bloco D — Preparar e controlar](#bloco-d-—-preparar-e-controlar)
+  - [16. Documentos, vistos e regras de entrada](#16-documentos-vistos-e-regras-de-entrada)
+  - [17. Segurança, saúde, cultura, contatos e contingências](#17-segurança-saúde-cultura-contatos-e-contingências)
+  - [18. Fontes consultadas e itens a reconfirmar](#18-fontes-consultadas-e-itens-a-reconfirmar)
+  - [19. Pendências, alternativas e decisões](#19-pendências-alternativas-e-decisões)
+  - [20. Histórico de alterações e link de retorno ao Atlas mestre](#20-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+
+### Navegação por cidade/região
+
+- [9. Atrações por cidade ou região](#9-atrações-por-cidade-ou-região)
+- [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
+- [13. Mapas e referências visuais](#13-mapas-e-referências-visuais)
+- [Seul — palácios históricos](#seul-—-palácios-históricos)
+- [Jeonju — arquitetura hanok](#jeonju-—-arquitetura-hanok)
+- [Gangneung — litoral da costa leste](#gangneung-—-litoral-da-costa-leste)
+- [Gyeongju — Bulguksa no outono](#gyeongju-—-bulguksa-no-outono)
+- [Busan — Gamcheon Culture Village](#busan-—-gamcheon-culture-village)
+- [14. Transportes internacionais e internos](#14-transportes-internacionais-e-internos)
+- [15. Orçamento detalhado e premissas](#15-orçamento-detalhado-e-premissas)
+- [16. Documentos, vistos e regras de entrada](#16-documentos-vistos-e-regras-de-entrada)
+- [17. Segurança, saúde, cultura, contatos e contingências](#17-segurança-saúde-cultura-contatos-e-contingências)
+- [18. Fontes consultadas e itens a reconfirmar](#18-fontes-consultadas-e-itens-a-reconfirmar)
+- [19. Pendências, alternativas e decisões](#19-pendências-alternativas-e-decisões)
+- [20. Histórico de alterações e link de retorno ao Atlas mestre](#20-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+
 ## Bloco A — Decidir se vale a pena
 
 ### 1. Resumo executivo e ficha de decisão
@@ -146,29 +203,8 @@ Os tempos abaixo são estimativas por sentido e precisam ser reconfirmados com h
 | **Seul — retorno (4 noites)** | **Gangneung** — Gyeongpo e Anmok Coffee Street | Costa leste, praia, lago e cafés | KTX desde Cheongnyangni cerca de 1h30–1h50, mais deslocamento local; estimativa porta a porta **1h50–2h15** | **Bate-volta incluído no plano.** Dia inteiro e relativamente cansativo, mas compatível com a estadia final de quatro noites. Organizar transporte local e evitar combinar com outras visitas distantes no mesmo dia. |
 | **Busan (alternativa, caso Gyeongju não tenha hospedagem própria)** | **Gyeongju** — centro histórico e, com mais esforço, Bulguksa/Seokguram | Patrimônio de Silla e templos | Trem cerca de 27–37 min; estação fora do núcleo histórico; estimativa porta a porta **1h15–1h45** | **Alternativa logística, não recomendada para este roteiro.** Manter as duas noites em Gyeongju para visitar o patrimônio com calma. |
 
-### 9. Atrações por modalidade de acesso e excursões específicas
+### 9. Atrações por cidade ou região
 
-#### Atrações por modalidade de acesso e excursões específicas
-A classificação abaixo é **preliminar**, baseada na organização atual do roteiro. “Autônoma” significa que a visita pode ser feita sem excursão, mas ainda pode exigir ônibus local, caminhada ou táxi no último trecho. Horários, tarifas, frequência dos ônibus e condições sazonais devem ser reconfirmados para as datas de 2028.
-
-| Atração / conjunto | Acesso | Opção autônoma e último trecho | Excursão ou serviço específico | Tempo útil / observações | Pendência |
-|---|---|---|---|---|---|
-| **Seul — Gyeongbokgung, Changdeokgung, Bukchon e museus centrais** | **A** | Metrô e caminhada; agrupar atrações por área para reduzir travessias da cidade. | Não necessária. Guia cultural é opcional. | Um dia inteiro ou dois blocos, conforme os museus escolhidos. | Confirmar dias de fechamento, horários, ingressos e regras de visitação de Bukchon. |
-| **Jeju — Noksan-ro, Seongsan e costa leste** | **B + E** | Ônibus intermunicipais e locais podem atender parte do percurso; verificar frequência, conexões e caminhada final. Táxi ou carro alugado podem ser úteis para ligar pontos dispersos. | Excursão compartilhada ou motorista por dia é alternativa a comparar, não decisão tomada. | Distribuir os pontos por região; não tentar cruzar a ilha várias vezes no mesmo dia. Floração e condições costeiras dependem do clima. | Comparar custo e tempo porta a porta de ônibus, táxi, carro e excursão; confirmar previsão sazonal de 2028. |
-| **Jeju — Seogwipo e atrações da costa sul** | **B + E** | Ônibus e táxis, com possível caminhada final; a conveniência depende da localização da hospedagem. | Excursão local é opcional se os horários de ônibus não permitirem combinar os pontos. | Reservar um bloco próprio para a costa sul, sem misturá-lo a atrações distantes do leste. | Validar linhas, frequência e acessibilidade de cada atração. |
-| **Busan — Gamcheon e centro histórico/mercados** | **B** | Metrô e ônibus; alguns acessos envolvem subida, escadarias ou caminhada. | Não necessária; transfer/táxi curto pode reduzir esforço em trechos íngremes. | Agrupar Gamcheon, mercados e atrações centrais no mesmo dia, conforme abertura e deslocamentos. | Confirmar horários, eventuais restrições locais e percurso a pé desde os pontos de ônibus. |
-| **Busan — Haedong Yonggungsa, praias e bairros costeiros** | **B** | Metrô/ônibus com trecho final local; avaliar a ordem dos pontos para evitar cruzar a cidade. | Excursão não necessária. Táxi pode ser útil se a conexão estiver pouco frequente. | Um dia inteiro ou dois meios-dias, conforme a seleção de praias e bairros. | Reconfirmar frequência, tempo de conexão e horários do templo. |
-| **Gyeongju — Daereungwon, Cheomseongdae e Donggung & Wolji** | **A** | Caminhada e transporte urbano; atrações do núcleo histórico podem ser agrupadas a pé. | Não necessária. | Uma tarde e uma noite, ou um dia com ritmo tranquilo. | Confirmar horários de iluminação, fechamento e ingressos de cada sítio. |
-| **Gyeongju — Bulguksa e Seokguram** | **B** | Ônibus local até Bulguksa e conexão/trecho adicional para Seokguram; conferir intervalos e retorno antes de sair. | Excursão ou táxi privado pode ser comparado para reduzir espera, mas não deve ser presumido obrigatório. | Reservar boa parte de um dia; evitar encaixar compromissos com horário apertado. | Confirmar linhas, horários, acesso ao último trecho e condições de funcionamento. |
-| **Daegu — Seomun Market, Modern History Alley, Cheongna Hill e Kim Kwang-seok-gil** | **A + B** | Metrô, ônibus e caminhada; agrupar o centro e os bairros próximos. | Não necessária. | Uma tarde/noite e a manhã seguinte podem bastar para o conjunto prioritário; Palgongsan/Donghwasa permanece opcional e exige análise separada. | Confirmar dias de funcionamento do mercado e transporte para atrações fora do centro. |
-| **Jeonju — Hanok Village e centro histórico (bate-volta)** | **A + B** | KTX até Jeonju e deslocamento urbano a pé/ônibus/táxi entre estação e centro histórico. | Não necessária; transfer pode ser comparado apenas por conveniência. | Dia inteiro, com saída cedo; manter separado de Gangneung. | Reconfirmar horários KTX, acesso estação–vila e tempo porta a porta. |
-| **Gangneung — Gyeongpo e Anmok Coffee Street (bate-volta)** | **A + B** | KTX até Gangneung e transporte local para o litoral; não contar apenas o tempo ferroviário. | Excursão não necessária; táxi pode ser útil se os ônibus locais não casarem com o horário. | Dia inteiro e potencialmente cansativo; manter separado de Jeonju. | Reconfirmar horários KTX, linhas locais e tempo de retorno à hospedagem. |
-
-**Leitura das categorias:** A = transporte público e caminhada autônomos; B = transporte público com conexão ou trecho local adicional; C = excursão recomendada, mas não obrigatória; D = serviço especializado praticamente necessário; E = acesso condicionado por temporada, clima, reserva ou operação. Não há, neste estágio, atração classificada como D. A classificação não substitui a verificação dos horários efetivos.
-
-**Critério para contratar excursões:** só avançar para comparação de operadores quando a alternativa autônoma tiver frequência insuficiente, conexões excessivas, tempo útil muito reduzido ou custo total semelhante. Comparar duração total, tempo efetivo em cada local, tamanho do grupo, idioma, inclusões, exclusões, ponto de encontro e cancelamento. Nenhuma excursão está escolhida ou reservada.
-
-### 10. Atrações e gastronomia por cidade ou região
 #### Índice de cidades e regiões
 
 - [Seul — atrações](#seul)
@@ -212,10 +248,7 @@ Seomun Market, Modern History Alley, Cheongna Hill, Kim Kwang-seok-gil e Dongseo
 
 Jeonju Hanok Village, Gyeonggijeon e gastronomia; Gangneung, Gyeongpo e Anmok Coffee Street.
 
-
-## Bloco C — Transformar em roteiro executável
-
-#### Gastronomia local por cidade ou região
+### 10. Gastronomia e culinária local
 
 ##### Gastronomia — Seul
 
@@ -238,7 +271,31 @@ Hwangnam-ppang (doce recheado de pasta de feijão vermelho), chalborippang e ssa
 makchang gui (intestino grelhado), jjimgalbi (costela bovina apimentada) e napjak mandu (dumplings achatados). [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593853).
 - **Nota prática:** muitos pratos usam soja, gergelim, frutos do mar, pimenta e caldos de peixe/carne; confirmar ingredientes e preparo em caso de alergias ou dieta. A disponibilidade de pratos regionais varia conforme restaurante.
 
-### 11. Roteiro diário de referência
+### 11. Atrações por modalidade de acesso e excursões específicas
+
+#### Atrações por modalidade de acesso e excursões específicas
+A classificação abaixo é **preliminar**, baseada na organização atual do roteiro. “Autônoma” significa que a visita pode ser feita sem excursão, mas ainda pode exigir ônibus local, caminhada ou táxi no último trecho. Horários, tarifas, frequência dos ônibus e condições sazonais devem ser reconfirmados para as datas de 2028.
+
+| Atração / conjunto | Acesso | Opção autônoma e último trecho | Excursão ou serviço específico | Tempo útil / observações | Pendência |
+|---|---|---|---|---|---|
+| **Seul — Gyeongbokgung, Changdeokgung, Bukchon e museus centrais** | **A** | Metrô e caminhada; agrupar atrações por área para reduzir travessias da cidade. | Não necessária. Guia cultural é opcional. | Um dia inteiro ou dois blocos, conforme os museus escolhidos. | Confirmar dias de fechamento, horários, ingressos e regras de visitação de Bukchon. |
+| **Jeju — Noksan-ro, Seongsan e costa leste** | **B + E** | Ônibus intermunicipais e locais podem atender parte do percurso; verificar frequência, conexões e caminhada final. Táxi ou carro alugado podem ser úteis para ligar pontos dispersos. | Excursão compartilhada ou motorista por dia é alternativa a comparar, não decisão tomada. | Distribuir os pontos por região; não tentar cruzar a ilha várias vezes no mesmo dia. Floração e condições costeiras dependem do clima. | Comparar custo e tempo porta a porta de ônibus, táxi, carro e excursão; confirmar previsão sazonal de 2028. |
+| **Jeju — Seogwipo e atrações da costa sul** | **B + E** | Ônibus e táxis, com possível caminhada final; a conveniência depende da localização da hospedagem. | Excursão local é opcional se os horários de ônibus não permitirem combinar os pontos. | Reservar um bloco próprio para a costa sul, sem misturá-lo a atrações distantes do leste. | Validar linhas, frequência e acessibilidade de cada atração. |
+| **Busan — Gamcheon e centro histórico/mercados** | **B** | Metrô e ônibus; alguns acessos envolvem subida, escadarias ou caminhada. | Não necessária; transfer/táxi curto pode reduzir esforço em trechos íngremes. | Agrupar Gamcheon, mercados e atrações centrais no mesmo dia, conforme abertura e deslocamentos. | Confirmar horários, eventuais restrições locais e percurso a pé desde os pontos de ônibus. |
+| **Busan — Haedong Yonggungsa, praias e bairros costeiros** | **B** | Metrô/ônibus com trecho final local; avaliar a ordem dos pontos para evitar cruzar a cidade. | Excursão não necessária. Táxi pode ser útil se a conexão estiver pouco frequente. | Um dia inteiro ou dois meios-dias, conforme a seleção de praias e bairros. | Reconfirmar frequência, tempo de conexão e horários do templo. |
+| **Gyeongju — Daereungwon, Cheomseongdae e Donggung & Wolji** | **A** | Caminhada e transporte urbano; atrações do núcleo histórico podem ser agrupadas a pé. | Não necessária. | Uma tarde e uma noite, ou um dia com ritmo tranquilo. | Confirmar horários de iluminação, fechamento e ingressos de cada sítio. |
+| **Gyeongju — Bulguksa e Seokguram** | **B** | Ônibus local até Bulguksa e conexão/trecho adicional para Seokguram; conferir intervalos e retorno antes de sair. | Excursão ou táxi privado pode ser comparado para reduzir espera, mas não deve ser presumido obrigatório. | Reservar boa parte de um dia; evitar encaixar compromissos com horário apertado. | Confirmar linhas, horários, acesso ao último trecho e condições de funcionamento. |
+| **Daegu — Seomun Market, Modern History Alley, Cheongna Hill e Kim Kwang-seok-gil** | **A + B** | Metrô, ônibus e caminhada; agrupar o centro e os bairros próximos. | Não necessária. | Uma tarde/noite e a manhã seguinte podem bastar para o conjunto prioritário; Palgongsan/Donghwasa permanece opcional e exige análise separada. | Confirmar dias de funcionamento do mercado e transporte para atrações fora do centro. |
+| **Jeonju — Hanok Village e centro histórico (bate-volta)** | **A + B** | KTX até Jeonju e deslocamento urbano a pé/ônibus/táxi entre estação e centro histórico. | Não necessária; transfer pode ser comparado apenas por conveniência. | Dia inteiro, com saída cedo; manter separado de Gangneung. | Reconfirmar horários KTX, acesso estação–vila e tempo porta a porta. |
+| **Gangneung — Gyeongpo e Anmok Coffee Street (bate-volta)** | **A + B** | KTX até Gangneung e transporte local para o litoral; não contar apenas o tempo ferroviário. | Excursão não necessária; táxi pode ser útil se os ônibus locais não casarem com o horário. | Dia inteiro e potencialmente cansativo; manter separado de Jeonju. | Reconfirmar horários KTX, linhas locais e tempo de retorno à hospedagem. |
+
+**Leitura das categorias:** A = transporte público e caminhada autônomos; B = transporte público com conexão ou trecho local adicional; C = excursão recomendada, mas não obrigatória; D = serviço especializado praticamente necessário; E = acesso condicionado por temporada, clima, reserva ou operação. Não há, neste estágio, atração classificada como D. A classificação não substitui a verificação dos horários efetivos.
+
+**Critério para contratar excursões:** só avançar para comparação de operadores quando a alternativa autônoma tiver frequência insuficiente, conexões excessivas, tempo útil muito reduzido ou custo total semelhante. Comparar duração total, tempo efetivo em cada local, tamanho do grupo, idioma, inclusões, exclusões, ponto de encontro e cancelamento. Nenhuma excursão está escolhida ou reservada.
+
+## Bloco C — Transformar em roteiro executável
+
+### 12. Roteiro diário de referência
 
 #### Roteiro diário de referência — proposta para 16 dias
 **Distribuição ilustrativa dos 16 dias no destino:** proposta de organização derivada das bases, noites e atividades já descritas. Não fixa datas, horários ou reservas; ajustar aos voos domésticos, trens e condições de floração.
@@ -259,7 +316,7 @@ makchang gui (intestino grelhado), jjimgalbi (costela bovina apimentada) e napja
 - **Gyeongju:** tarde de chegada no núcleo histórico e um dia para Bulguksa–Seokguram e demais sítios.
 - **Daegu:** parada de uma noite entre Gyeongju e Seul; priorizar centro, mercado e bairros históricos, sem tentar encaixar Palgongsan se isso apertar o deslocamento.
 
-### 12. Mapas e referências visuais
+### 13. Mapas e referências visuais
 
 #### Mapas e referências visuais
 ### Mapas do grupo
@@ -298,7 +355,7 @@ As imagens abaixo são referências visuais dos lugares incluídos no roteiro. A
 
 As imagens não foram alteradas. CC BY exige atribuição; CC BY-SA exige atribuição e que adaptações sejam compartilhadas sob licença compatível. CC0 permite reutilização sem exigência de atribuição, embora o crédito tenha sido mantido. Conferir novamente as páginas de origem antes de qualquer reutilização fora deste documento.
 
-### 13. Transportes internacionais e internos
+### 14. Transportes internacionais e internos
 
 #### Transportes internacionais e internos
 - **REC–ICN / ICN–REC:** comparar ida e volta por Seul com open jaw; a sequência retorna a Seul, então a passagem de ida e volta por ICN pode simplificar a logística. Respeitar no máximo uma conexão como exceção e excluir conexões que exijam visto de trânsito/entrada sem isenção oficial comprovada.
@@ -309,7 +366,7 @@ As imagens não foram alteradas. CC BY exige atribuição; CC BY-SA exige atribu
 - Para deslocamentos internos, comparar trem, ônibus e transporte local por tempo porta a porta, custo, frequência, conforto e risco de conexão.
 - Aplicar integralmente a regra da Skill para vistos de trânsito de brasileiros: excluir conexões em países que exijam visto de trânsito/entrada, salvo isenção oficial comprovada para a situação exata.
 
-### 14. Orçamento detalhado e premissas
+### 15. Orçamento detalhado e premissas
 
 #### Orçamento detalhado e premissas
 **Premissas:** duas pessoas compartilhando quarto, 16 noites, hospedagem confortável de padrão intermediário, refeições variadas, atrações pagas selecionadas, voos internacionais desde/para Recife, dois voos domésticos (Seul–Jeju e Jeju–Busan), transporte terrestre no continente, seguro, internet e contingência. Valores são estimativas de planejamento em reais, não cotações nem reservas.
@@ -335,13 +392,13 @@ A duração estimada é de **21–24 dias porta a porta**, mas só será validad
 
 ## Bloco D — Preparar e controlar
 
-### 15. Documentos, vistos e regras de entrada
+### 16. Documentos, vistos e regras de entrada
 
 #### Documentos, vistos e regras de entrada
 - Para turismo de curta duração, a Embaixada da Coreia no Brasil informa que portadores de passaporte brasileiro comum podem solicitar K-ETA para estadias de até 90 dias; visto consular é necessário para permanência superior a 90 dias ou atividades remuneradas/econômicas. A isenção temporária de K-ETA estendida até 31/12/2027 aplica-se apenas aos países já contemplados; o aviso do Consulado em São Paulo declara expressamente que a isenção não se aplica ao Brasil. **Planejar com K-ETA necessária**, reconfirmando a elegibilidade no portal oficial antes da compra e da viagem.
 - Preencher a e-Arrival Card se aplicável ao modo de entrada e à situação do viajante; confirmar no portal oficial vigente. A posse de K-ETA e a exigência de declaração de chegada devem ser verificadas separadamente.
 
-### 16. Segurança, saúde, cultura, contatos e contingências
+### 17. Segurança, saúde, cultura, contatos e contingências
 
 #### Segurança, saúde, cultura e contatos de emergência
 - Contratar seguro viagem, guardar documentos e reservas offline e consultar avisos oficiais de viagem.
@@ -349,7 +406,7 @@ A duração estimada é de **21–24 dias porta a porta**, mas só será validad
 
 **Pendência:** validar e inserir contatos de emergência locais e da representação consular brasileira em fontes oficiais antes da viagem.
 
-### 17. Fontes consultadas e itens a reconfirmar
+### 18. Fontes consultadas e itens a reconfirmar
 
 #### Fontes consultadas e itens a reconfirmar
 - [Another Korea — Where to Stay in Seoul: Best Neighborhoods for First-Timers](https://anotherkorea.com/places-to-stay/seoul/where-to-stay-in-seoul/) — comparação de Myeongdong, Jongno/Insadong, Hongdae e Seoul Station; consultado em 11/12/2026.
@@ -367,7 +424,7 @@ A duração estimada é de **21–24 dias porta a porta**, mas só será validad
 - [Embaixada da Coreia no Brasil — vistos e K-ETA](https://overseas.mofa.go.kr/br-pt/wpge/m_6088/contents.do) e [orientações K-ETA](https://overseas.mofa.go.kr/br-pt/brd/m_29446/view.do?page=1&seq=1) — regras para passaporte brasileiro.
 - [K-ETA oficial — extensão da isenção temporária até 31/12/2027](https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=EN) — aplica-se apenas às nacionalidades atualmente isentas; o Brasil não está entre as isenções informadas pelo Consulado em São Paulo.
 
-### 18. Pendências, alternativas e decisões
+### 19. Pendências, alternativas e decisões
 
 #### Pendências, alternativas e decisões
 - [ ] Definir datas exatas da primavera de 2028 após publicação da previsão anual de floração; confirmar a progressão em Jeju, Busan, Gyeongju, Daegu e Seul.
@@ -380,9 +437,10 @@ A duração estimada é de **21–24 dias porta a porta**, mas só será validad
 - [x] Orçar preliminarmente para duas pessoas, quarto compartilhado e hospedagem confortável/intermediária; atualizar com tarifas reais para a primavera de 2028.
 - [ ] Montar roteiro dia a dia e validar duração porta a porta com voos reais; estimativa atual 21–24 dias, sempre abaixo do limite de 30.
 
-### 19. Histórico de alterações e link de retorno ao Atlas mestre
+### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
 #### Histórico de alterações
+- **12/12/2026 — aplicação editorial da Skill 1.33:** separadas as seções de atrações por cidade/região e gastronomia; movida a classificação de acesso/excursões para depois delas; renumeradas as seções seguintes e atualizados os links principais. Rotas, bases, noites e decisões preservadas. Galerias e fichas visuais seguem em revisão nesta rodada.
 - **11/12/2026:** usuário decidiu separar a Coreia do Sul do Japão em viagem e documento independentes. O conteúdo coreano do documento combinado foi preservado e transferido para este arquivo; duração e orçamento devem ser recalculados isoladamente.
 
 - **11/12/2026 — primeira aplicação da Skill v1.6 à viagem independente:** recomendação sazonal preliminar de outono de 2027, com comparação de sakuras na primavera; proposta de bases Seul (6 noites), Gyeongju (2) e Busan (4), total de 12 noites; seção “Bate-voltas por cidade-base” posicionada imediatamente após “Cidades-base e noites”. Jeonju foi recomendado desde Seul; Gangneung ficou opcional por ser um dia longo; Gyeongju foi comparada como excursão desde Busan, mas recomendada com hospedagem própria. Daegu permanece opcional e Gwangju fora do roteiro-base. Incluídos mapas, galeria com créditos/licenças e atualização preliminar de entrada/K-ETA para brasileiros. Nenhuma data, hospedagem, passagem ou reserva foi confirmada.
@@ -391,54 +449,3 @@ A duração estimada é de **21–24 dias porta a porta**, mas só será validad
 - **11/12/2026 — atualização de roteiro por decisão do usuário:** Jeju foi incorporada ao roteiro-base e Daegu incluída como parada com uma noite; Gyeongju permanece base própria com duas noites. O roteiro passa a 16 noites: Seul 6 (2 na chegada e 4 no retorno), Jeju 3, Busan 4, Gyeongju 2 e Daegu 1. Primavera de 2028 adotada como estação de planejamento. A sequência foi reorganizada para acompanhar a floração do sul para o norte: Seul → Jeju → Busan → Gyeongju → Daegu → Seul. Gangneung foi incluída como bate-volta de dia inteiro desde o bloco final de Seul, em dia separado de Jeonju. Orçamento preliminar para duas pessoas: R$ 42,6–60,7 mil, incluindo contingência aproximada de 10%. Datas, tarifas, voos, horários e previsão de floração ainda precisam de confirmação; nenhuma reserva foi feita.
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
-
-
-## Visão rápida da viagem
-
-- **Viagem:** Coreia do Sul.
-- **Estado:** consultar o estado registrado na ficha de decisão; não há classificação resumida no cabeçalho.
-- **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
-
-## Sumário
-
-- [Bloco A — Decidir se vale a pena](#bloco-a-—-decidir-se-vale-a-pena)
-  - [1. Resumo executivo e ficha de decisão](#1-resumo-executivo-e-ficha-de-decisão)
-  - [2. Atratividade e experiências prioritárias](#2-atratividade-e-experiências-prioritárias)
-  - [3. Época recomendada e comparativo sazonal](#3-época-recomendada-e-comparativo-sazonal)
-  - [4. Viabilidade, rota e duração](#4-viabilidade-rota-e-duração)
-- [Bloco B — Definir o formato da viagem](#bloco-b-—-definir-o-formato-da-viagem)
-  - [5. Orçamento resumido e custo-benefício](#5-orçamento-resumido-e-custo-benefício)
-  - [6. Rota detalhada e sequência geográfica](#6-rota-detalhada-e-sequência-geográfica)
-  - [7. Cidades-base, noites e hospedagem por região](#7-cidades-base-noites-e-hospedagem-por-região)
-  - [8. Bate-voltas por cidade-base](#8-bate-voltas-por-cidade-base)
-  - [9. Atrações por modalidade de acesso e excursões específicas](#9-atrações-por-modalidade-de-acesso-e-excursões-específicas)
-  - [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
-- [Bloco C — Transformar em roteiro executável](#bloco-c-—-transformar-em-roteiro-executável)
-  - [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
-  - [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
-  - [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
-  - [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
-- [Bloco D — Preparar e controlar](#bloco-d-—-preparar-e-controlar)
-  - [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
-  - [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
-  - [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
-  - [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
-  - [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
-
-### Navegação por cidade/região
-
-- [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
-- [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
-- [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
-- [Seul — palácios históricos](#seul-—-palácios-históricos)
-- [Jeonju — arquitetura hanok](#jeonju-—-arquitetura-hanok)
-- [Gangneung — litoral da costa leste](#gangneung-—-litoral-da-costa-leste)
-- [Gyeongju — Bulguksa no outono](#gyeongju-—-bulguksa-no-outono)
-- [Busan — Gamcheon Culture Village](#busan-—-gamcheon-culture-village)
-- [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
-- [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
-- [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
-- [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
-- [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
-- [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
-- [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
