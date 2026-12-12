@@ -199,6 +199,8 @@ As imagens não foram alteradas. CC BY exige atribuição; CC BY-SA exige atribu
 
 ## Fontes e referências logísticas iniciais
 
+- [Another Korea — Where to Stay in Seoul: Best Neighborhoods for First-Timers](https://anotherkorea.com/places-to-stay/seoul/where-to-stay-in-seoul/) — comparação de Myeongdong, Jongno/Insadong, Hongdae e Seoul Station; consultado em 11/12/2026.
+- [AsiaRoamer — Where to Stay in Korea: Seoul, Busan, Jeju and Gyeongju](https://asiaroamer.com/en/korea/where-to-stay/) — comparação de áreas em Busan, Jeju e Gyeongju e dependência de transporte público/carro; consultado em 11/12/2026.
 - [VisitKorea — Jeonju e acesso desde Seul](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=229053) — KTX Yongsan–Jeonju cerca de 1h40; página atualizada em julho de 2025, reconfirmar.
 - [VisitKorea — rede ferroviária](https://english1.visitkorea.or.kr/enu/TRP/TP_ENG_4.jsp) — estações e linhas; consultar Korail para a data escolhida.
 - [KTX Seul–Jeonju — quadro de horários de referência](https://www.krailtracker.com/en/station/seoul/to/jeonju) — serviço e horários efetivos em 01/11/2026; fonte secundária baseada em Korail.
