@@ -18,7 +18,6 @@ trip_name: "Canadá"
 - **Viagem:** Canadá.
 - **Estado:** Status: Roteiro-base aprovado para orçamento: outono/2027, 16 noites no Canadá, Montreal → Quebec City → Ottawa → Toronto e Niagara Falls como bate-volta. Datas e preços ainda são estimativas; nenhuma reserva foi feita.
 - **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
-- **Duração registrada:** **Status:** Roteiro-base aprovado para orçamento: outono/2027, 16 noites no Canadá, Montreal → Quebec City → Ottawa → Toronto e Niagara Falls como bate-volta. Datas e preços ainda são estimativas; nenhuma reserva foi feita.
 
 ## Sumário
 
