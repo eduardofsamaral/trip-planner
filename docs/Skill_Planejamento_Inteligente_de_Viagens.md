@@ -130,7 +130,7 @@ Regras de montagem:
 8. Aplicar o teto de 3 horas por sentido: acima disso, avaliar pernoite em vez de bate-volta.
 9. Antes de incluir a pernoite, testar a continuidade geográfica da rota e o desvio incremental; não criar idas e vindas ou desvios desproporcionais só para incluir uma cidade interessante.
 
-Evitar decidir apenas por uma duração de trem ou voo isolada: incluir acesso à estação/aeroporto, antecedência, espera, transfer e chegada à hospedagem.
+Aplicar integralmente os critérios porta a porta da Etapa 5. Não criar uma segunda regra modal nesta seção: bate-voltas, excursões e pernoites devem usar os mesmos tempos realistas de acesso, espera, conexão, transfer e chegada.
 
 ### Etapa 4 — Pesquisar e validar informações
 
@@ -232,17 +232,11 @@ Os mapas são apoio visual, não prova de tempo de viagem. Validar deslocamentos
 
 ### Etapa 7A — Fotografias e referências visuais
 
-Quando imagens ajudarem a compreender o destino ou a tornar o roteiro mais fácil de explorar, incluir uma seleção enxuta de fotografias representativas no arquivo individual. Aplicar os seguintes critérios:
-- Priorizar uma imagem de boa qualidade para cada cidade-base ou região de destaque; incluir cidades de bate-volta quando tiverem identidade visual própria e forem relevantes para a decisão.
-- Escolher imagens que representem atrações, paisagens, arquitetura ou experiências efetivamente mencionadas no roteiro. Dar preferência a fotos reais do local, e não a imagens genéricas ou meramente decorativas.
-- Posicionar a imagem junto à seção da cidade/atração correspondente ou em uma galeria inicial curta; evitar uma galeria excessiva que torne o documento pesado ou esconda informações práticas.
-- Usar fontes confiáveis e imagens cuja licença permita a reutilização pretendida (por exemplo, domínio público, CC0 ou licenças Creative Commons compatíveis). Não presumir que uma imagem encontrada na internet é livre de direitos.
-- Registrar, para cada imagem, o título/descrição, autor, página de origem e licença aplicável. Cumprir as condições da licença, incluindo atribuição e compartilhamento pela mesma licença quando exigidos.
-- Usar somente incorporação ou referência externa por URL estável. Não baixar, copiar nem armazenar arquivos de imagem localmente no repositório. Se a incorporação não for confiável, incluir um link claro para a página da imagem em vez de exibir uma imagem quebrada.
-- Para imagens externas renderizadas pelo GitHub, usar miniaturas reduzidas (preferencialmente até 960 px de largura), nunca o arquivo original em resolução integral; manter cada imagem abaixo de 5 MB e preferencialmente abaixo de 1,5 MB. No Wikimedia Commons, usar `Special:FilePath/NOME_DO_ARQUIVO?width=960` ou largura menor.
-- Se a miniatura externa continuar falhando, substituir por outra URL externa verificável ou manter um link para a página de origem. Não inserir imagens em base64 nem criar cópias locais.
-- Acrescentar texto alternativo/caption curto e informativo. Identificar imagens sazonais como exemplos ilustrativos: uma fotografia de sakura, koyo, neve ou Fuji não garante que a mesma condição será encontrada nas datas da viagem.
-- Não usar imagens para substituir mapas, horários, instruções de transporte ou informação factual; elas são apoio visual.
+Quando imagens agregarem valor à compreensão do destino, incluir uma seleção enxuta e representativa no arquivo individual. A política única de origem, licença, créditos, incorporação externa, acessibilidade, manutenção de links e proibição de armazenamento local está na seção **“Política de imagens externas e verificação de links”**. Esta etapa define apenas o uso editorial:
+- Priorizar cidades-base, regiões e atrações que tenham relevância real para o roteiro; evitar galerias extensas ou decorativas.
+- Posicionar cada imagem junto à cidade/atração correspondente ou em uma galeria inicial curta.
+- Acrescentar texto alternativo e legenda informativos; imagens sazonais são ilustrativas e não garantem condições específicas nas datas da viagem.
+- Imagens são apoio visual e nunca substituem mapas, horários, instruções de transporte ou informação factual.
 
 ### Etapa 8 — Custos e orçamento
 
@@ -392,13 +386,14 @@ Usar a ordem abaixo. Omitir uma seção somente quando ela for realmente inaplic
 ## 7. Como continuar uma viagem em uma nova conversa
 
 Quando o usuário disser para continuar ou refinar uma viagem:
-1. Localizar a versão atual do Atlas e do arquivo individual na pasta do projeto.
-2. Ler os trechos necessários antes de propor mudanças.
-3. Recuperar as decisões já tomadas e preservar o que não foi questionado.
+1. Consultar a `main` no repositório GitHub e localizar a versão vigente do Atlas, da Skill e do arquivo individual pertinente.
+2. Se já houver Pull Request aberto para o mesmo trabalho, consultar também sua branch, comparar com a `main` e continuar nela quando o escopo for o mesmo; não sobrescrever trabalho pendente nem criar PR duplicado.
+3. Ler os trechos necessários antes de propor mudanças e recuperar decisões aprovadas, hipóteses e pendências.
 4. Trabalhar apenas a dimensão solicitada, salvo dependências importantes que precisem ser explicadas.
 5. Pesquisar dados atuais se a tarefa envolver fatos mutáveis.
-6. Atualizar arquivo individual e Atlas quando necessário.
-7. Verificar os arquivos após salvar e relatar as alterações.
+6. Atualizar primeiro o arquivo individual e depois o Atlas, quando necessário, sempre na branch de trabalho.
+7. Verificar os arquivos na branch e registrar as alterações no Pull Request; não gravar diretamente na `main` nem mesclar sem autorização explícita.
+8. Se o GitHub estiver indisponível, interromper a tarefa documental; não substituir o repositório por cópias locais ou anexos.
 
 ## 8. Limites deste guia
 
@@ -407,7 +402,7 @@ Este guia não substitui pesquisa atual, fontes oficiais, instruções permanent
 
 ## Política de imagens externas e verificação de links
 
-O projeto continuará usando imagens hospedadas em suas fontes originais, referenciadas por URLs nos roteiros. Não baixar, versionar nem armazenar imagens localmente no repositório. Usar somente referências externas por URL, salvo nova decisão expressa do usuário.
+O projeto usa exclusivamente imagens hospedadas em suas fontes originais e referenciadas por URLs nos roteiros. Não baixar, copiar, versionar, embutir em base64 nem armazenar arquivos de imagem localmente no repositório.
 
 ### Regras para inclusão e manutenção
 
@@ -584,20 +579,21 @@ O repositório `eduardofsamaral/trip-planner`, no GitHub, é a única fonte ofic
 Antes de qualquer pesquisa que continue um roteiro, comparação, alteração ou atualização documental:
 1. Consultar na branch `main` o Atlas e os arquivos individuais diretamente relacionados à tarefa.
 2. Consultar também a Skill vigente na `main` quando a tarefa envolver procedimento, estrutura, regras ou edição de documentos.
-3. Confirmar nomes e caminhos atuais dos arquivos; não confiar em numeração, nomes ou conteúdo lembrados de conversas anteriores.
-4. Identificar alterações recentes e possíveis divergências entre Atlas e arquivos individuais.
-5. Recuperar decisões aprovadas e pendências registradas, sem promovê-las a decisões novas.
-6. Se o GitHub estiver indisponível, interromper a tarefa documental. Não editar cópias locais, anexos ou materiais de outros serviços como substitutos; informar a limitação e aguardar o restabelecimento do acesso ao repositório.
+3. Se houver Pull Request aberto para o mesmo escopo, consultar sua branch e comparar o conteúdo com a `main`; preservar o trabalho pendente e continuar na branch existente quando apropriado.
+4. Confirmar nomes e caminhos atuais dos arquivos; não confiar em numeração, nomes ou conteúdo lembrados de conversas anteriores.
+5. Identificar alterações recentes e possíveis divergências entre Atlas e arquivos individuais.
+6. Recuperar decisões aprovadas e pendências registradas, sem promovê-las a decisões novas.
+7. Se o GitHub estiver indisponível, interromper a tarefa documental. Não editar cópias locais, anexos ou materiais de outros serviços como substitutos; informar a limitação e aguardar o restabelecimento do acesso ao repositório.
 
 ### 14.3 Fluxo obrigatório de alteração
 
 Toda alteração no repositório deve seguir este fluxo:
-1. Ler a versão vigente de cada arquivo que será alterado na `main`.
+1. Ler a versão vigente de cada arquivo que será alterado na `main` e, quando houver PR em andamento para o mesmo escopo, ler também a versão mais recente da branch desse PR.
 2. Declarar o escopo: listar os arquivos que precisam mudar e a razão de cada alteração.
-3. Criar uma branch de trabalho a partir da `main` atualizada.
+3. Criar uma branch de trabalho a partir da `main` atualizada. Exceção: se a alteração for continuação do mesmo escopo de um PR aberto, continuar na branch existente após comparar com a `main`; não abrir PR duplicado.
 4. Editar somente os arquivos necessários, preservando conteúdo válido, decisões, histórico e convenções existentes.
 5. Não gravar diretamente na branch `main`.
-6. Abrir um Pull Request direcionado à `main`, com resumo das alterações, arquivos afetados, verificações executadas e pendências conhecidas.
+6. Abrir um Pull Request direcionado à `main`, ou atualizar o PR existente do mesmo escopo, com resumo das alterações, arquivos afetados, verificações executadas e pendências conhecidas.
 7. Não mesclar automaticamente o Pull Request. A integração depende de autorização explícita do usuário, salvo se ele tiver autorizado expressamente a mesclagem daquela alteração.
 8. Após a integração autorizada, consultar novamente a `main` e verificar os arquivos efetivamente publicados.
 
@@ -640,7 +636,10 @@ Estas regras são obrigatórias em todas as conversas e tarefas futuras deste pr
 
 ## Histórico de versões
 
-- **1.22 — 11/12/2026:** alinhada a Skill à parametrização configurável; removidas referências a bibliotecas externas de arquivos; definidos os intervalos de bate-volta recomendado (até 2h por sentido) e possível, porém cansativo (mais de 2h até 3h por sentido, com requisitos de tempo útil e logística); revista a comparação modal, com preferência pelo não aéreo quando a diferença porta a porta for de até 2h; condicionada a comparação sazonal completa à nota de completude mínima 7/10; estabelecido fluxo GitHub-only e atualização do painel por Pull Request.
+Os registros abaixo documentam decisões e instruções de versões anteriores. Quando uma regra histórica tiver sido substituída, prevalece o texto operacional vigente nas seções atuais desta Skill; o histórico não reativa procedimentos antigos.
+
+- **1.23 — 11/12/2026:** consolidadas as instruções de continuidade de trabalho com GitHub e PRs existentes; removidas duplicações editoriais da política de imagens; centralizada a regra de transporte porta a porta e explicitada sua aplicação nas seções de transporte, bate-voltas e excursões; alinhados os checklists e esclarecido que referências históricas descrevem versões anteriores, não regras operacionais atuais.
+- **1.22 — 11/12/2026:** alinhada a Skill à parametrização configurável; encerradas instruções legadas de armazenamento externo de arquivos; definidos os intervalos de bate-volta recomendado (até 2h por sentido) e possível, porém cansativo (mais de 2h até 3h por sentido, com requisitos de tempo útil e logística); revista a comparação modal, com preferência pelo não aéreo quando a diferença porta a porta for de até 2h; condicionada a comparação sazonal completa à nota de completude mínima 7/10; estabelecido fluxo GitHub-only e atualização do painel por Pull Request.
 - **1.21 — 11/12/2026:** consolidação editorial das regras operacionais vigentes para estrutura dos roteiros, pesquisa, transporte, imagens externas, parâmetros configuráveis e controle documental no GitHub; as alterações desta revisão são discriminadas na versão 1.22.
 - **1.20 — 11/12/2026:** detalhados os critérios operacionais de hospedagem: confirmação expressa de quarto e banheiro privativos dentro da unidade, localização avaliada por percurso real, segurança/limpeza e avaliações recentes, comodidades apenas quando úteis, adequação à estação, comparação de preço total com taxas e campos obrigatórios para shortlist. Reforçado que o orçamento deve ser revisto se opções compatíveis excederem a provisão, sem flexibilizar os requisitos do usuário.
 - **1.19 — 11/12/2026:** definidos dois viajantes como padrão configurável para orçamentos e critérios gerais obrigatórios de hospedagem: localização prática, quarto e banheiro privativos, conforto e segurança como prioridades, sem luxo como padrão; previstas exceções justificadas para hospedagens experienciais, como Hakone, ryokan/onsen e resorts.
