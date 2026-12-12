@@ -100,17 +100,11 @@ As frequências acima são referências do calendário publicado pela Icelandair
 - Em inverno, não montar roteiro que dependa de dirigir longas distâncias à noite sem margem para tempestades, fechamento de estradas e mudanças de previsão. Consultar fontes oficiais de estrada e segurança diariamente.
 - Para aumentar as oportunidades, priorizar várias noites consecutivas na mesma região e passeios guiados flexíveis, em vez de trocar de hotel toda noite perseguindo a aurora.
 
-## 3. Comparação preliminar dos modelos de viagem
+## 3. Decisão de agrupamento
 
-| Modelo | Estrutura possível | Pontos fortes | Pontos de atenção |
-|---|---|---|---|
-| **A — Noruega** | REC → OSL → Tromsø; retorno por OSL ou KEF + hub europeu → REC | Oslo conecta a Noruega setentrional e tem voo direto para KEF, oferecendo flexibilidade de saída. | Não incluir Islândia automaticamente; avaliar se Lofoten cabe sem deslocamentos excessivos. |
-| **B — Finlândia** | REC → HEL → Rovaniemi/Saariselkä; retorno por HEL ou KEF + hub → REC | Helsinki é hub para a Lapônia e também tem voo direto para KEF. | Rovaniemi e Saariselkä não são intercambiáveis: a base precisa ser escolhida conforme experiências, transfer e noites disponíveis. |
-| **C — Islândia** | REC → hub europeu → KEF; Reykjavík/Reykjanes e/ou uma segunda base; retorno KEF → hub → REC | Evita adicionar outro país e concentra a viagem em paisagens, termas, costa e observação da aurora. | Estradas, clima e transfer entre KEF e RKV; escolher norte ou sul/oeste com base em logística e previsão, sem supor superioridade climática de uma região. |
-| **D — Noruega + Islândia** | REC → OSL → Tromsø; OSL–KEF; Islândia; KEF → hub → REC | OSL é uma ligação natural entre Tromsø e KEF, permitindo open jaw. | Mais voos e risco de conexão; dimensionar noites para não reduzir excessivamente as oportunidades de aurora. |
-| **E — Finlândia + Islândia** | REC → HEL → Lapônia; HEL–KEF; Islândia; KEF → hub → REC | HEL permite combinar Lapônia e Islândia com ligações diretas a KEF. | É necessário comparar se a combinação cabe em ritmo confortável e no limite de 30 dias porta a porta. |
+A viagem passa a ser planejada como um único circuito: **Recife → Oslo → Tromsø → Islândia → Lapônia finlandesa → Helsinki → Recife**. Oslo será a porta de entrada europeia e Helsinki o ponto final antes do retorno ao Brasil. A ordem interna ainda depende da confirmação do calendário sazonal TOS–KEF e dos voos para a Lapônia.
 
-**Decisão de agrupamento atualizada:** Noruega (Oslo/Tromsø), Islândia e Lapônia finlandesa integram uma única viagem. A sequência abaixo é a hipótese de trabalho; bases, número de noites e ordem final ainda dependem dos horários sazonais.
+A alternativa de inverter Islândia e Lapônia permanece apenas como contingência caso os dias de operação do voo direto Tromsø–Keflavík não coincidam com as datas desejadas. Não são viagens independentes neste estágio.
 
 ## 4. Sequência integrada em avaliação
 
