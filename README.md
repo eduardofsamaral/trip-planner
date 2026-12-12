@@ -95,6 +95,13 @@ Estas regras resumem os princípios que devem orientar toda alteração. A Skill
 11. Derivar o ano-base do orçamento segundo a regra da Skill: registrar a data da análise, a janela recomendada, o ano-base e a justificativa. Respeitar datas/anos previamente aprovados.
 12. Separar fatos confirmados, estimativas, hipóteses, recomendações e pontos que precisam ser reconfirmados. Preços, horários, transportes, vistos, regras de entrada, segurança e disponibilidade exigem pesquisa atualizada.
 
+### Cálculo de deslocamentos aéreos
+
+- Para todo voo, considerar o tempo entre o centro/hospedagem e o aeroporto de partida, a antecedência necessária para check-in, despacho, segurança, imigração e embarque, o voo/conexões, o desembarque e o trajeto do aeroporto de chegada até o centro/hospedagem.
+- Consultar as recomendações e os horários-limite atuais da companhia aérea e do aeroporto. Se não houver orientação disponível, usar como estimativa provisória 2 horas antes de voos domésticos e 3 horas antes de voos internacionais; aumentar a margem conforme aeroporto, temporada, bagagem, controles e complexidade da viagem.
+- Comparar modais usando o tempo completo porta a porta. Não comparar apenas duração de voo com duração de trem, ônibus ou ferry. Quando a diferença completa for de até 2 horas, preferir o não aéreo se seguro e viável.
+
+
 ### Documentação e preservação
 
 13. O Atlas mestre é o índice central; cada viagem mantém seu próprio documento.
