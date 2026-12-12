@@ -581,7 +581,7 @@ Antes de qualquer pesquisa que continue um roteiro, comparação, alteração ou
 3. Confirmar nomes e caminhos atuais dos arquivos; não confiar em numeração, nomes ou conteúdo lembrados de conversas anteriores.
 4. Identificar alterações recentes e possíveis divergências entre Atlas e arquivos individuais.
 5. Recuperar decisões aprovadas e pendências registradas, sem promovê-las a decisões novas.
-6. Se o GitHub estiver indisponível, não editar cópias locais como se fossem atuais. Informar a limitação e aguardar acesso ou autorização explícita para trabalhar em material alternativo.
+6. Se o GitHub estiver indisponível, interromper a tarefa documental. Não editar cópias locais, anexos ou materiais de outros serviços como substitutos; informar a limitação e aguardar o restabelecimento do acesso ao repositório.
 
 ### 14.3 Fluxo obrigatório de alteração
 
