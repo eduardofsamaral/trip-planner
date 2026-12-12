@@ -71,17 +71,19 @@ O uso prioritário de ônibus, trem e ferry é uma premissa do roteiro. A sequê
 
 **Conclusão sazonal:** preservar setembro como período principal. Maio–junho permanece alternativa, não substituição aprovada. A comparação financeira será refeita depois de definir noites e aeroporto, sem reaproveitar as faixas antigas.
 
-### 4. Viabilidade, rota e duração
+**Avaliação preliminar: viável em duração, mas ainda dependente de confirmação aérea e de dois trechos terrestres críticos.** O calendário terrestre soma 19 noites e prevê chegada a Tirana no Dia 2, saída de Veneza no Dia 21 e chegada a Recife estimada entre os Dias 22 e 24. O envelope de planejamento é, portanto, **22–24 dias porta a porta**, incluindo voos e conexões, abaixo do teto de 30 dias. Não há voos comprados nem itinerário aéreo protegido confirmado.
 
-**Avaliação preliminar: viabilidade ainda não demonstrada.** O plano considera 19 noites (17 nas sete bases centrais e duas noites turísticas em Veneza), mas a duração porta a porta e o orçamento foram suspensos para recalibração após a inversão da rota, retirada de Zagreb e mudança do aeroporto de saída. É necessário comparar REC–Tirana (TIA) e retorno por Veneza (VCE), além de LJU/ZAG/MXP como alternativas, incluindo acesso aos aeroportos e conexões protegidas. Confirmar horários e frequência dos ônibus/ferries, fronteiras, Zadar–Plitvice e Zadar–Ljubljana. Não declarar a viagem viável até provar que a soma completa cabe em 30 dias e que o ritmo de oito bases é confortável.
+A sequência Tirana → Shkodër → Kotor → Dubrovnik → Split → Zadar → Ljubljana → Veneza é geograficamente contínua. O ritmo, porém, contém oito bases e sete trocas de hospedagem. Os principais riscos são: (1) serviço e fronteira Shkodër–Kotor; (2) fila de fronteira Kotor–Dubrovnik; (3) compatibilidade do ônibus de ida e volta Zadar–Plitvice no mesmo dia; (4) horário do ônibus direto Zadar–Ljubljana, que pode chegar tarde ou de madrugada; e (5) acesso a VCE no dia do voo. Manter dias leves após as travessias e não agendar atração importante na chegada.
 
+**Conclusão:** o roteiro cabe no limite temporal em cenário normal de voos, mas a viabilidade executável permanece **condicional** até validar REC–TIA, VCE–REC, conexões protegidas e horários terrestres para as datas escolhidas. Se o voo de retorno exigir saída muito cedo, reservar eventual noite técnica em Veneza/Mestre e recalcular o total e a duração. Não usar LJU, ZAG ou MXP sem comparar o percurso porta a porta completo.
 
+**Estimativa preliminar recalculada para duas pessoas:**
 
-## Bloco B — Definir o formato da viagem
+- **Maio–junho/2027:** **R$ 45.000–67.500** para o casal.
+- **Setembro/2027:** **R$ 46.000–69.000** para o casal.
+- Valores incluem 19 noites, alimentação, transporte público, atrações previstas, seguro, despesas diversas, voos open-jaw estimados e contingência de 10%. Não são cotações nem reservas.
 
-### 5. Orçamento resumido e custo-benefício
-
-**Orçamento resumido: pendente de recalibração.** A faixa anterior de R$ 52.250–80.135 (setembro/2027) e R$ 50.545–77.605 (maio–junho/2027) corresponde à sequência antiga, com entrada por Veneza, pernoite em Plitvice e retorno por Tirana, e está expressamente suspensa. Não reutilizar esses valores. A nova estimativa deve cobrir duas pessoas, 19 noites, 17 noites nas bases centrais + duas em Veneza, voos REC–TIA e saída a comparar, transporte público, bate-volta a Plitvice, atrações, seguro e contingência.
+Setembro permanece a janela principal por maior probabilidade de operação costeira ainda ativa. Maio–junho pode reduzir um pouco hospedagem e ingresso de Plitvice, mas tem maior risco de grade sazonal reduzida em barcos e excursões. A diferença financeira estimada é pequena diante da incerteza das tarifas aéreas; não há razão econômica suficiente para substituir setembro neste momento. A faixa deve ser atualizada quando houver datas e voos concretos.
 
 ### 6. Rota detalhada e sequência geográfica
 
@@ -338,16 +340,56 @@ O antigo calendário de 22 dias com entrada em Veneza e saída por Tirana está 
 
 #### Orçamento detalhado e premissas
 
-**Status do orçamento: suspenso para recalibração.** A estimativa anterior (R$52.250–80.135 em setembro/2027 e R$50.545–77.605 em maio–junho/2027) correspondia à sequência oposta, com Veneza no início, pernoite em Plitvice e retorno por Tirana via Madrid. Ela não deve ser usada como orçamento vigente desta versão.
+**Status:** estimativa de planejamento recalculada em 12/12/2026; não é cotação nem reserva. Valores para **duas pessoas**, padrão confortável/intermediário, quarto e banheiro privativos dentro da unidade, 19 noites (17 nas sete bases centrais + duas noites turísticas em Veneza), sem carro e sem transfer privado como padrão.
 
-### Escopo que precisa ser recalculado
-- Duas pessoas, com quarto e banheiro privativos dentro da unidade.
-- 19 noites planejadas: 17 noites centrais nas sete bases + duas noites turísticas em Veneza.
-- Alimentação calculada pelo número real de dias porta a porta, não pelo antigo intervalo de 24–28 dias.
-- Voos open-jaw REC–TIA e saída por LJU, VCE, ZAG ou MXP.
-- Transporte público entre todas as bases, incluindo bate-volta Zadar–Plitvice e Zadar–Ljubljana; não incluir transfer privado como padrão.
-- Ingressos e passeios, seguro para duas pessoas, despesas diversas e contingência de 10%.
-- Noites técnicas e traslados de aeroporto conforme os voos escolhidos.
+#### Premissas de datas e duração
+- **Cenário principal:** setembro/2027; janela indicativa de 7–26/09/2027 (19 noites no destino, datas ilustrativas para comparar preços, não datas aprovadas).
+- **Cenário alternativo:** maio–junho/2027; janela indicativa de 10–29/05/2027 (mesmo escopo e número de noites).
+- **Duração porta a porta:** aproximadamente 22–24 dias, contando saída de Recife, chegada a Tirana, 19 noites e retorno de Veneza a Recife. Pode aumentar se houver noite técnica por conexão.
+- **Câmbio de referência:** €1 = R$6,2078, referência do BCE de 11/12/2026. Para orçamento futuro, adotar margem cambial e tarifas de cartão/câmbio; não tratar a conversão como taxa garantida.
+- **Voos:** provisão de **R$14.000–20.000 para o casal** para REC–TIA e VCE–REC, econômica, conexões e bagagem compatíveis. É uma provisão de planejamento, não preço observado para um bilhete multicidades específico. As buscas públicas mostram grande variação e resultados não perfeitamente comparáveis: Trip.com exibia REC–TIA desde R$3.738 só ida nos próximos três meses; a Lufthansa indicava VCE–REC em setembro/2027 a partir de €979 por viajante em uma página de ofertas; a Expedia mostrava exemplo VCE–REC ida e volta em maio/2027. Usar apenas como âncoras de mercado, não somar mecanicamente nem assumir disponibilidade para as datas da viagem.
+
+#### Orçamento detalhado — setembro/2027 (principal)
+| Categoria | Premissa | Casal (EUR) | Casal (BRL aprox.) |
+|---|---|---:|---:|
+| Hospedagem | 19 noites; duplo privativo, áreas práticas; média ponderada por base | €1.550–2.400 | R$9.600–14.900 |
+| Alimentação | cerca de 20 dias em terra; cafés, refeições simples e restaurantes | €1.365–1.995 | R$8.500–12.400 |
+| Transporte terrestre e urbano | ônibus/van entre bases, traslados públicos, taxas de estação/bagagem e transporte local; inclui provisão para Plitvice | €450–650 | R$2.800–4.000 |
+| Atrações e passeios | Plitvice, muralhas/museus selecionados, passeio de barco opcional na Baía de Kotor e Veneza; sem excursão privada | €350–550 | R$2.200–3.400 |
+| Seguro-viagem | duas pessoas, cobertura adequada a Europa e duração estimada | €200–350 | R$1.200–2.200 |
+| Dados, taxas e despesas diversas | eSIM/SIM, pequenas taxas, água, lavanderia e margem operacional | €200–300 | R$1.200–1.900 |
+| **Subtotal em terra** |  | **€4.115–6.245** | **R$25.500–38.800** |
+| Voos open-jaw | REC–TIA + VCE–REC, duas pessoas | — | **R$14.000–20.000** |
+| **Subtotal antes da contingência** |  | — | **R$39.500–58.800** |
+| Contingência | 10% sobre o subtotal, inclusive voos | — | **R$4.000–5.900** |
+| **Total estimado** |  | — | **R$43.500–64.700** |
+
+**Faixa de planejamento arredondada para setembro:** **R$46.000–69.000** para absorver variação de hospedagem em Dubrovnik/Veneza, bagagem e câmbio. A faixa arredondada é deliberadamente mais conservadora que a soma central da tabela.
+
+#### Comparação sazonal do orçamento
+| Categoria | Maio–junho/2027 | Setembro/2027 | Observação |
+|---|---:|---:|---|
+| Hospedagem, 19 noites | €1.450–2.250 | €1.550–2.400 | Referências públicas de apartamentos croatas para duas pessoas apontam média de €70 em maio e €76 em setembro; preços específicos por cidade e propriedade variam. |
+| Alimentação | €1.365–1.995 | €1.365–1.995 | Mesmo número de dias e padrão de consumo. |
+| Transporte terrestre/urbano | €450–650 | €450–650 | Frequências e serviços sazonais podem ser mais limitados em maio; tarifa final depende da data. |
+| Atrações e passeios | €315–500 | €350–550 | Plitvice publica tarifa adulta de €23 em abril/maio e €40 de junho a setembro na tabela 2026; 2027 precisa reconfirmar. |
+| Seguro e despesas diversas | €400–650 | €400–650 | Mesma cobertura e premissas. |
+| Voos para o casal | R$14.000–20.000 | R$14.000–20.000 | Provisão idêntica; ainda sem cotação multicidades equivalente para datas fechadas. |
+| Contingência | 10% | 10% | Aplicada ao custo total. |
+| **Total arredondado** | **R$45.000–67.500** | **R$46.000–69.000** | Faixas de planejamento, não cotações. |
+
+#### Notas de custo e exclusões
+- O valor de Plitvice em setembro pode ser sensivelmente maior que em maio; a tabela oficial consultada é a de 2026. Para dois adultos, a referência publicada é €46 em abril/maio e €80 em junho–setembro. Confirmar tabela e horário de entrada de 2027 antes de comprar.
+- O transporte inclui ônibus intermunicipais e urbanos, não aluguel de carro. Ferry Dubrovnik–Split só será usado se a operação e o horário forem adequados; manter ônibus como alternativa.
+- Theth, Budva, Bled, passeio de barco em Kotor e atrações pagas adicionais são opcionais. A provisão cobre uma seleção moderada, não todos os opcionais simultaneamente.
+- Não inclui compras, vida noturna, refeições sofisticadas diárias, transfers privados, classe superior de voo, noites técnicas adicionais ou aumento de bagagem além da premissa econômica.
+- Se for necessária uma noite técnica adicional, acrescentar provisoriamente **€100–180** por quarto/noite, mais alimentação e transporte; isso também pode elevar a duração porta a porta.
+- O padrão de hospedagem permanece quarto e banheiro privativos dentro da unidade, boa localização, limpeza e avaliações recentes. Não reduzir esses requisitos para caber na faixa inferior.
+
+#### Leitura de custo-benefício
+Maio–junho pode ficar cerca de R$1.000–2.000 abaixo de setembro no cenário central, principalmente por hospedagem e ingresso de Plitvice. A vantagem não é robusta: a operação de ferries, passeios e ônibus pode ter menor frequência no início da temporada. Setembro continua sendo o cenário preferencial; não há confirmação de que maio/junho seja melhor no custo total após considerar voos e serviços.
+
+
 
 ### Comparação aérea pendente
 A comparação deve usar datas equivalentes, mesma franquia de bagagem e bilhete protegido sempre que possível. Registrar tarifa total para o casal, número de escalas, tempo porta a porta, necessidade de pernoite técnica e custo/tempo de acesso ao aeroporto desde Ljubljana.
