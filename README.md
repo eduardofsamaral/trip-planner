@@ -25,7 +25,7 @@ Cada roteiro recebe um ponto por dimensão documentada, totalizando dez pontos:
 3. Atrações e passeios: seção própria de atrações, passeios, visitas ou prioridades.
 4. Transporte e deslocamentos: seção própria de transporte, deslocamentos ou logística.
 5. Voos desde/para Recife: seção de voos/passagens/entrada/saída internacional e referência a REC.
-6. Época e comparação sazonal: seção sobre época/sazonalidade e evidência textual de período alternativo, comparação ou período principal.
+6. Época e comparação sazonal: seção dedicada de comparação sazonal, comparação de janelas ou comparação de períodos.
 7. Orçamento com valores: seção de orçamento/custos com valores monetários.
 8. Hospedagem: seção de hospedagem/acomodação/hotéis com referência a quarto, privacidade ou noites.
 9. Documentos e segurança: evidência de seção sobre documentos/visto/passaporte e também de seção sobre segurança/emergência/cuidados/cultura.
