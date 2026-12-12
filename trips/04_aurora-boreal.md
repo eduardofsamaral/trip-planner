@@ -17,7 +17,6 @@ trip_name: "Aurora Boreal"
 - **Viagem:** Aurora Boreal.
 - **Estado:** consultar o estado registrado na ficha de decisão; não há classificação resumida no cabeçalho.
 - **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
-- **Duração registrada:** Base: Recife (REC). Duração máxima: 30 dias corridos, incluindo ida, deslocamentos e retorno.
 - **Janela registrada:** **Janela principal recomendada:** fim de fevereiro ao início de março de 2028 (referência flexível: 20/02 a 10/03/2028; datas exatas ainda não escolhidas).\
 
 ## Sumário
