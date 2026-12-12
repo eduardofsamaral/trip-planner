@@ -14,6 +14,7 @@ trip_name: "Aurora Boreal"
 ---
 
 **Agrupamento definido:** uma única viagem reunindo Oslo, Tromsø, Islândia, Lapônia finlandesa e Helsinki.\
+**Janela principal recomendada:** fim de fevereiro ao início de março de 2028 (referência flexível: 20/02 a 10/03/2028; datas exatas ainda não escolhidas).\\
 **Duração preliminar:** 14–18 noites no destino, mais voos e conexões; máximo absoluto de 30 dias corridos porta a porta desde Recife.
 
 **Nota:** a aurora boreal não é garantida. Planejar várias noites de
