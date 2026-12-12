@@ -447,6 +447,16 @@ Esta seção fica imediatamente após **Cidades-base e noites** para permitir a 
 
 ### 10. Gastronomia e culinária local
 
+![Sushi preparado em um balcão de restaurante no Japão](https://commons.wikimedia.org/wiki/Special:FilePath/SUSHI.jpg?width=960)
+
+*Imagem ilustrativa de sushi, experiência culinária disponível em diferentes regiões do Japão. Fotografia de Takeshi Hiramatsu, [origem](https://commons.wikimedia.org/wiki/File:SUSHI.jpg), licença CC BY 4.0. Consulta: 12/12/2026.*
+
+![Takoyaki, especialidade de rua associada a Osaka](https://commons.wikimedia.org/wiki/Special:FilePath/A_Takoyaki.jpg?width=960)
+
+*Imagem ilustrativa de takoyaki, bolinhos preparados em chapa própria e associados à culinária de Osaka. Fotografia de Matt Biddulph, [origem](https://commons.wikimedia.org/wiki/File:A_Takoyaki.jpg), licença CC BY-SA 2.0. Consulta: 12/12/2026.*
+
+
+
 - **Tóquio:** monjayaki, fukagawa-meshi (arroz com mariscos) e sushi; há ampla oferta nacional, mas esses pratos têm associação local. [JNTO — Regional Specialities](https://www.japan.travel/en/au/experience/cuisine/regional-specialities/).
 - **Kanazawa:** jibuni (ensopado de pato), kaisen-don e frutos do mar sazonais do Mar do Japão; hanton rice e Kanazawa oden são opções casuais locais. [Visit Kanazawa — FAQ e especialidades](https://visitkanazawa.jp/en/faq/).
 - **Takayama e Shirakawa-go:** Hida beef, hoba miso (pasta de soja grelhada em folha de magnólia) e gohei-mochi; especialidades de montanha, com disponibilidade variável por estabelecimento.
