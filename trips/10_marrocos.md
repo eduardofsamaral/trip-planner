@@ -275,6 +275,15 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 
 ### 10. Atrações e gastronomia por cidade ou região
 
+#### Índice de cidades e regiões
+
+- [Marrakech](#marrakech)
+- [Circuito do Atlas e Saara](#circuito-do-atlas-e-saara)
+- [Fez e arredores](#fez-e-arredores)
+- [Rabat](#rabat)
+- [Casablanca](#casablanca)
+
+
 #### Atrações e passeios por cidade ou região
 
 ### Marrakech
