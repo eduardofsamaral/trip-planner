@@ -206,6 +206,14 @@ Fonte prioritária: Ministério do Turismo e Antiguidades do Egito, tabela ofici
 
 ## Bloco C — Transformar em roteiro executável
 
+#### Gastronomia local por cidade ou região
+
+- **Cairo/Gizé:** koshari, ful medames, ta’ameya (falafel de fava), hawawshi e pão aish baladi; doces como om ali e konafa. Koshari e ful são refeições cotidianas, enquanto alguns pratos de carne são mais comuns em refeições completas. [Experience Egypt — Egyptian cuisine](https://www.experienceegypt.eg/files/Nile%20Valley-Eng.pdf).
+- **Luxor:** ful e ta’ameya no café da manhã, molokhia, fatta e peixe do Nilo grelhado; procurar cozinhas de Upper Egypt em vez de presumir que menus turísticos representam a culinária local. [EgyptTravel — regional cooking](https://egypttravel.com/dining/).
+- **Aswan:** cozinha núbia, peixe de água doce/Lago Nasser, gourrasa (pão núbio) e karkadeh (infusão de hibisco); pratos e receitas variam entre famílias e aldeias. [EgyptTravel — regional cooking](https://egypttravel.com/dining/).
+- **Abu Simbel:** a oferta é mais limitada e orientada a visitantes; refeições do hotel/operador podem ser a opção prática. Não há prato exclusivo confirmado para a localidade.
+- **Nota prática:** consumir água engarrafada, preferir alimentos preparados na hora e verificar higiene de gelo e saladas cruas. Ful, ta’ameya e koshari podem ser opções sem carne, mas confirmar caldos, molhos e utensílios; informar alergias diretamente.
+
 ### 11. Roteiro diário de referência
 
 ### 11. Roteiro diário de referência — 16 dias
