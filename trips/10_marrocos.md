@@ -302,6 +302,39 @@ Valores e pendências de ingressos estão na seção 11.
 - Evitar voo internacional no mesmo dia em que o circuito chega a Fez.
 - Se houver sensibilidade a estradas sinuosas ou longos trajetos, escolher a versão de 5 dias ou retirar Essaouira/Chefchaouen.
 
+#### Fotografias das atrações por cidade/região
+
+### Galeria fotográfica — cidades, medinas e Saara
+As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do deserto é representativa de Erg Chebbi e não garante condições de céu, cor da areia ou clima na data da viagem.
+
+#### Marrakech e o circuito do Saara
+![Pátio e arquitetura do Palácio Bahia, em Marrakech](https://commons.wikimedia.org/wiki/Special:FilePath/Bahia_Palace_001.jpg?width=960)
+
+![Dunas de Erg Chebbi, próximas a Merzouga](https://commons.wikimedia.org/wiki/Special:FilePath/Erg_Chebbi.jpg?width=960)
+
+#### Fez, Meknes e Volubilis
+![Vista da medina histórica de Fez](https://commons.wikimedia.org/wiki/Special:FilePath/Medina_of_Fez.jpg?width=960)
+
+![Paisagem urbana de Meknes](https://commons.wikimedia.org/wiki/Special:FilePath/Meknes_City.jpg?width=960)
+
+![Ruínas romanas de Volubilis, destino do bate-volta desde Fez](https://commons.wikimedia.org/wiki/Special:FilePath/Archaeological_site_Volubilis_in_Morocco.jpg?width=960)
+
+#### Rabat e Casablanca
+![Kasbah dos Oudaias, em Rabat](https://commons.wikimedia.org/wiki/Special:FilePath/Morocco_-_Kasbah_of_the_Udayas.jpg?width=960)
+
+![Área externa da Mesquita Hassan II, em Casablanca](https://commons.wikimedia.org/wiki/Special:FilePath/The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg?width=960)
+
+#### Créditos e licenças
+- **Palácio Bahia, Marrakech:** Adam Harangozó, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bahia_Palace_001.jpg), CC BY-SA 4.0.
+- **Erg Chebbi, Merzouga:** ThartmannWiki, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Erg_Chebbi.jpg), CC BY-SA 4.0.
+- **Medina de Fez:** Yuliya Boda, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Medina_of_Fez.jpg), CC BY-SA 4.0.
+- **Meknes:** Cesar.mx22, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Meknes_City.jpg), CC BY-SA 4.0.
+- **Volubilis:** High Contrast, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Archaeological_site_Volubilis_in_Morocco.jpg), CC BY 3.0 DE.
+- **Kasbah dos Oudaias, Rabat:** P. Hughes, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Morocco_-_Kasbah_of_the_Udayas.jpg), CC BY 4.0.
+- **Mesquita Hassan II, Casablanca:** Ayman.mesa25, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg), CC BY-SA 4.0.
+
+As imagens não foram alteradas. CC BY requer atribuição; CC BY-SA também exige licença compatível para adaptações. Conferir a página de origem antes de reutilizar fora deste documento.
+
 ### 10. Gastronomia e culinária local
 
 ![Tajine marroquino servido em recipiente tradicional](https://commons.wikimedia.org/wiki/Special:FilePath/Tajine.JPG?width=960)
@@ -395,37 +428,6 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 - [Fez → Meknes → Volubilis](https://www.google.com/maps/dir/?api=1&origin=Fes%2C%20Morocco&destination=Volubilis%2C%20Morocco&waypoints=Meknes%2C%20Morocco&travelmode=driving)
 - [Fez → Chefchaouen (opcional)](https://www.google.com/maps/dir/?api=1&origin=Fes%2C%20Morocco&destination=Chefchaouen%2C%20Morocco&travelmode=driving)
 - [Marrakech → Essaouira (opcional)](https://www.google.com/maps/dir/?api=1&origin=Marrakech%2C%20Morocco&destination=Essaouira%2C%20Morocco&travelmode=driving)
-
-### Galeria fotográfica — cidades, medinas e Saara
-As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do deserto é representativa de Erg Chebbi e não garante condições de céu, cor da areia ou clima na data da viagem.
-
-#### Marrakech e o circuito do Saara
-![Pátio e arquitetura do Palácio Bahia, em Marrakech](https://commons.wikimedia.org/wiki/Special:FilePath/Bahia_Palace_001.jpg?width=960)
-
-![Dunas de Erg Chebbi, próximas a Merzouga](https://commons.wikimedia.org/wiki/Special:FilePath/Erg_Chebbi.jpg?width=960)
-
-#### Fez, Meknes e Volubilis
-![Vista da medina histórica de Fez](https://commons.wikimedia.org/wiki/Special:FilePath/Medina_of_Fez.jpg?width=960)
-
-![Paisagem urbana de Meknes](https://commons.wikimedia.org/wiki/Special:FilePath/Meknes_City.jpg?width=960)
-
-![Ruínas romanas de Volubilis, destino do bate-volta desde Fez](https://commons.wikimedia.org/wiki/Special:FilePath/Archaeological_site_Volubilis_in_Morocco.jpg?width=960)
-
-#### Rabat e Casablanca
-![Kasbah dos Oudaias, em Rabat](https://commons.wikimedia.org/wiki/Special:FilePath/Morocco_-_Kasbah_of_the_Udayas.jpg?width=960)
-
-![Área externa da Mesquita Hassan II, em Casablanca](https://commons.wikimedia.org/wiki/Special:FilePath/The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg?width=960)
-
-#### Créditos e licenças
-- **Palácio Bahia, Marrakech:** Adam Harangozó, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bahia_Palace_001.jpg), CC BY-SA 4.0.
-- **Erg Chebbi, Merzouga:** ThartmannWiki, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Erg_Chebbi.jpg), CC BY-SA 4.0.
-- **Medina de Fez:** Yuliya Boda, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Medina_of_Fez.jpg), CC BY-SA 4.0.
-- **Meknes:** Cesar.mx22, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Meknes_City.jpg), CC BY-SA 4.0.
-- **Volubilis:** High Contrast, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Archaeological_site_Volubilis_in_Morocco.jpg), CC BY 3.0 DE.
-- **Kasbah dos Oudaias, Rabat:** P. Hughes, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Morocco_-_Kasbah_of_the_Udayas.jpg), CC BY 4.0.
-- **Mesquita Hassan II, Casablanca:** Ayman.mesa25, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg), CC BY-SA 4.0.
-
-As imagens não foram alteradas. CC BY requer atribuição; CC BY-SA também exige licença compatível para adaptações. Conferir a página de origem antes de reutilizar fora deste documento.
 
 ### 14. Transportes internacionais e internos
 
