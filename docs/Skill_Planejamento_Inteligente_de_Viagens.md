@@ -1,6 +1,6 @@
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.24  
+**Versão:** 1.25  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -37,6 +37,23 @@ Em caso de conflito, seguir esta ordem:
 5. Sugestões e inferências do assistente, sempre identificadas como tais.
 
 O **Atlas Pessoal de Viagens** é o documento mestre e índice central. Cada viagem tem seu próprio arquivo. A única fonte oficial e operacional é o repositório `eduardofsamaral/trip-planner`, no GitHub. A parametrização desta Skill deve ser aplicada ao Atlas, aos arquivos individuais, aos cálculos e às recomendações do projeto. Em caso de divergência, consultar a versão vigente no GitHub e propor correção por Pull Request; não escolher silenciosamente uma versão.
+
+### 2.1 Fonte principal de cada informação
+
+Aplicar o princípio de **um único local principal de manutenção por informação**, para reduzir divergências e duplicação:
+
+| Tipo de informação | Local principal | O que os demais documentos podem repetir |
+|---|---|---|
+| Regras, parâmetros gerais, critérios e procedimentos | Esta Skill | Resumo curto ou link, sem reproduzir o texto integral |
+| Índice de viagens, estado geral, agrupamentos e decisões estruturais transversais | Atlas mestre | Referência ou resumo de navegação |
+| Rota, cidades-base, noites, atrações, transportes, hospedagem, custos, vistos, segurança, contatos, mapas, fontes e pendências específicas | Documento individual da viagem | No Atlas, somente o foco, estado e decisões estruturais indispensáveis |
+| Navegação, estrutura do repositório e instruções rápidas | README | Links para os documentos oficiais |
+
+O resumo em outro documento não cria uma segunda fonte: quando houver divergência, prevalece o local principal indicado na tabela. Atualizar primeiro a fonte principal e, depois de verificá-la, ajustar apenas os resumos que dependam dela.
+
+**Escopo do Atlas:** manter índice, estado, decisões estruturais aprovadas e pendências que afetem a viabilidade ou o agrupamento. Não manter fichas genéricas de cidade/atração, modelos completos de roteiro, comparadores paralelos, tabelas operacionais, custos detalhados ou listas extensas de tarefas que já pertencem à Skill ou ao arquivo individual. O histórico de alterações deve registrar decisões estruturais; o histórico detalhado de pesquisa permanece no arquivo individual e no histórico de commits do GitHub.
+
+**Escopo do README:** orientar a navegação, explicar brevemente o painel e indicar o fluxo de alteração. Não duplicar critérios de transporte, hospedagem, sazonalidade, duração ou pesquisa que já estejam definidos nesta Skill.
 
 Antes de editar:
 - Localizar o arquivo correto no repositório GitHub e conferir a branch vigente.
@@ -639,7 +656,7 @@ Estas regras são obrigatórias em todas as conversas e tarefas futuras deste pr
 
 Os registros abaixo documentam decisões e instruções de versões anteriores. Quando uma regra histórica tiver sido substituída, prevalece o texto operacional vigente nas seções atuais desta Skill; o histórico não reativa procedimentos antigos.
 
-- **1.24 — 11/12/2026:** alinhados README, Skill, gerador e testes do painel; corrigido o critério de voos para detectar código IATA no contexto da seção de voos sem pressupor Recife; removida a circularidade da elegibilidade sazonal (7/9 critérios não sazonais); corrigida a descrição da fonte de dados do painel e simplificadas as referências redundantes de transporte e backup.
+- **1.25 — 11/12/2026:** definido um local principal de manutenção para cada tipo de informação; delimitados os papéis do README, Atlas, Skill e documentos individuais; simplificado o Atlas para índice, estados, decisões estruturais e pendências prioritárias.\n- **1.24 — 11/12/2026:** alinhados README, Skill, gerador e testes do painel; corrigido o critério de voos para detectar código IATA no contexto da seção de voos sem pressupor Recife; removida a circularidade da elegibilidade sazonal (7/9 critérios não sazonais); corrigida a descrição da fonte de dados do painel e simplificadas as referências redundantes de transporte e backup.
 - **1.23 — 11/12/2026:** consolidadas as instruções de continuidade de trabalho com GitHub e PRs existentes; removidas duplicações editoriais da política de imagens; centralizada a regra de transporte porta a porta e explicitada sua aplicação nas seções de transporte, bate-voltas e excursões; alinhados os checklists e esclarecido que referências históricas descrevem versões anteriores, não regras operacionais atuais.
 - **1.22 — 11/12/2026:** alinhada a Skill à parametrização configurável; encerradas instruções legadas de armazenamento externo de arquivos; definidos os intervalos de bate-volta recomendado (até 2h por sentido) e possível, porém cansativo (mais de 2h até 3h por sentido, com requisitos de tempo útil e logística); revista a comparação modal, com preferência pelo não aéreo quando a diferença porta a porta for de até 2h; condicionada a comparação sazonal completa à nota de completude mínima 7/10; estabelecido fluxo GitHub-only e atualização do painel por Pull Request.
 - **1.21 — 11/12/2026:** consolidação editorial das regras operacionais vigentes para estrutura dos roteiros, pesquisa, transporte, imagens externas, parâmetros configuráveis e controle documental no GitHub; as alterações desta revisão são discriminadas na versão 1.22.
