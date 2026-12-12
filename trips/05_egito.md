@@ -11,6 +11,101 @@ trip_name: "Egito"
 
 [← Voltar ao documento mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
+
+## Visão rápida da viagem
+
+- **Viagem:** Egito.
+- **Estado:** consultar o estado registrado na ficha de decisão; não há classificação resumida no cabeçalho.
+- **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
+- **Duração registrada:** Base: Recife (REC). Duração máxima: 30 dias corridos, incluindo voos, conexões e deslocamentos.
+
+## Sumário
+
+- [Bloco A — Decidir se vale a pena](#bloco-a-—-decidir-se-vale-a-pena)
+  - [1. Resumo executivo e ficha de decisão](#1-resumo-executivo-e-ficha-de-decisão)
+  - [1. Perfil e duração](#1-perfil-e-duração)
+  - [2. Atratividade e experiências prioritárias](#2-atratividade-e-experiências-prioritárias)
+  - [3. Época recomendada e comparativo sazonal](#3-época-recomendada-e-comparativo-sazonal)
+  - [3. Época principal e ano-base do orçamento](#3-época-principal-e-ano-base-do-orçamento)
+  - [4. Viabilidade, rota e duração](#4-viabilidade-rota-e-duração)
+- [Bloco B — Definir o formato da viagem](#bloco-b-—-definir-o-formato-da-viagem)
+  - [5. Orçamento resumido e custo-benefício](#5-orçamento-resumido-e-custo-benefício)
+  - [6. Rota detalhada e sequência geográfica](#6-rota-detalhada-e-sequência-geográfica)
+  - [6. Rota e duração — configuração recomendada](#6-rota-e-duração-—-configuração-recomendada)
+  - [7. Cidades-base, noites e hospedagem por região](#7-cidades-base-noites-e-hospedagem-por-região)
+  - [7. Cidades-base, noites e hospedagem por região](#7-cidades-base-noites-e-hospedagem-por-região-1)
+  - [8. Bate-voltas por cidade-base](#8-bate-voltas-por-cidade-base)
+  - [8. Bate-voltas por cidade-base](#8-bate-voltas-por-cidade-base-1)
+  - [9. Atrações por modalidade de acesso e excursões específicas](#9-atrações-por-modalidade-de-acesso-e-excursões-específicas)
+  - [9. Atrações por modalidade de acesso e excursões específicas](#9-atrações-por-modalidade-de-acesso-e-excursões-específicas-1)
+  - [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+  - [10. Atrações, ingressos e custos de visita](#10-atrações-ingressos-e-custos-de-visita)
+- [Bloco C — Transformar em roteiro executável](#bloco-c-—-transformar-em-roteiro-executável)
+  - [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
+  - [11. Roteiro diário de referência — 16 dias](#11-roteiro-diário-de-referência-—-16-dias)
+  - [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
+  - [12. Mapas](#12-mapas)
+  - [12. Galeria fotográfica — Egito antigo e Vale do Nilo](#12-galeria-fotográfica-—-egito-antigo-e-vale-do-nilo)
+  - [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
+  - [13. Transporte detalhado — aeroportos, cidades e atrações](#13-transporte-detalhado-—-aeroportos-cidades-e-atrações)
+  - [1. Recife (REC) → Cairo (CAI)](#1-recife-rec-→-cairo-cai)
+  - [2. Cairo/Gizé — deslocamentos locais, Saqqara e Mênfis](#2-cairogizé-—-deslocamentos-locais-saqqara-e-mênfis)
+  - [3. Cairo → Luxor](#3-cairo-→-luxor)
+  - [4. Luxor — margem leste e margem oeste](#4-luxor-—-margem-leste-e-margem-oeste)
+  - [5. Luxor → Aswan](#5-luxor-→-aswan)
+  - [6. Aswan → Abu Simbel → Aswan](#6-aswan-→-abu-simbel-→-aswan)
+  - [7. Aswan → Cairo e retorno internacional](#7-aswan-→-cairo-e-retorno-internacional)
+  - [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+  - [14. Orçamento individual — Egito](#14-orçamento-individual-—-egito)
+- [Bloco D — Preparar e controlar](#bloco-d-—-preparar-e-controlar)
+  - [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
+  - [15. Entrada, visto e passaporte — brasileiros](#15-entrada-visto-e-passaporte-—-brasileiros)
+  - [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
+  - [16. Cultura, etiqueta e segurança](#16-cultura-etiqueta-e-segurança)
+  - [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
+  - [17. Fontes oficiais e de referência](#17-fontes-oficiais-e-de-referência)
+  - [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
+  - [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+  - [19. Histórico de alterações](#19-histórico-de-alterações)
+
+### Navegação por cidade/região
+
+- [9. Atrações por modalidade de acesso e excursões específicas](#9-atrações-por-modalidade-de-acesso-e-excursões-específicas)
+- [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+- [10. Atrações, ingressos e custos de visita](#10-atrações-ingressos-e-custos-de-visita)
+- [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
+- [11. Roteiro diário de referência — 16 dias](#11-roteiro-diário-de-referência-—-16-dias)
+- [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
+- [12. Mapas](#12-mapas)
+- [12. Galeria fotográfica — Egito antigo e Vale do Nilo](#12-galeria-fotográfica-—-egito-antigo-e-vale-do-nilo)
+- [Cairo/Gizé](#cairogizé)
+- [Luxor e excursão opcional a Dendera](#luxor-e-excursão-opcional-a-dendera)
+- [Aswan e Abu Simbel](#aswan-e-abu-simbel)
+- [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
+- [13. Transporte detalhado — aeroportos, cidades e atrações](#13-transporte-detalhado-—-aeroportos-cidades-e-atrações)
+- [1. Recife (REC) → Cairo (CAI)](#1-recife-rec-→-cairo-cai)
+- [2. Cairo/Gizé — deslocamentos locais, Saqqara e Mênfis](#2-cairogizé-—-deslocamentos-locais-saqqara-e-mênfis)
+- [3. Cairo → Luxor](#3-cairo-→-luxor)
+- [4. Luxor — margem leste e margem oeste](#4-luxor-—-margem-leste-e-margem-oeste)
+- [5. Luxor → Aswan](#5-luxor-→-aswan)
+- [6. Aswan → Abu Simbel → Aswan](#6-aswan-→-abu-simbel-→-aswan)
+- [7. Aswan → Cairo e retorno internacional](#7-aswan-→-cairo-e-retorno-internacional)
+- [Ordem de reservas e pontos de atenção](#ordem-de-reservas-e-pontos-de-atenção)
+- [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+- [14. Orçamento individual — Egito](#14-orçamento-individual-—-egito)
+- [Orçamento principal — março–abril de 2027](#orçamento-principal-—-março–abril-de-2027)
+- [Decisão sazonal](#decisão-sazonal)
+- [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
+- [15. Entrada, visto e passaporte — brasileiros](#15-entrada-visto-e-passaporte-—-brasileiros)
+- [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
+- [16. Cultura, etiqueta e segurança](#16-cultura-etiqueta-e-segurança)
+- [Emergências](#emergências)
+- [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
+- [17. Fontes oficiais e de referência](#17-fontes-oficiais-e-de-referência)
+- [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
+- [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+- [19. Histórico de alterações](#19-histórico-de-alterações)
+
 ## Bloco A — Decidir se vale a pena
 
 ### 1. Resumo executivo e ficha de decisão
