@@ -29,8 +29,8 @@ trip_name: "Adriático e Bálcãs Ocidentais — Veneza, Eslovênia, Croácia, M
 - **Saída preferida provisoriamente:** Tirana (TIA).
 - **Saída alternativa:** Dubrovnik (DBV), somente se a vantagem aérea compensar o retorno terrestre desde Tirana.
 - **Noites-base:** 19, distribuídas em nove bases.
-- **Noite técnica:** uma em Madrid é a premissa prudente quando TIA–MAD e MAD–REC forem bilhetes separados; a necessidade e a quantidade dependem dos dias efetivos de operação e da emissão.
-- **Duração porta a porta:** estimativa preliminar de 24–28 dias, ainda não demonstrada por uma combinação de voos para datas concretas. A margem é curta: qualquer versão final deverá apresentar calendário com contagem inclusiva de todos os dias e comprovar que não ultrapassa 30.
+- **Noite técnica:** uma em Madrid é necessária no cenário de bilhetes separados TIA–MAD e MAD–REC; se a saída de Tirana ocorrer no sábado, a programação publicada consultada pode exigir duas noites em Madrid. No outbound, uma noite em Lisboa só entra se não houver conexão segura REC–LIS–VCE no mesmo dia.
+- **Duração porta a porta:** calendário-base de **22 dias corridos**, com 19 noites nas bases e uma noite técnica em Madrid no retorno. O cenário pode chegar a **23–24 dias** se a conexão REC–LIS–VCE exigir pernoite em Lisboa ou se for necessário acrescentar uma margem operacional. A contagem é inclusiva e ainda depende de datas/voos compatíveis; o limite absoluto continua sendo 30 dias.
 - **Ritmo:** intenso, com oito mudanças de hospedagem entre as nove bases. A distribuição atual é mantida como hipótese para análise, não como ritmo confortável já validado.
 
 **Regra de contagem:** o dia de saída de Recife é o Dia 1; conexões, noites em trânsito, deslocamentos terrestres e retorno a Recife entram na contagem. Não somar apenas noites de hotel. Se a combinação aérea exigir mais dias que o previsto, reduzir etapas ou alterar a rota antes de aprovar o roteiro; não ultrapassar 30 dias.
@@ -191,34 +191,41 @@ A Arriva informa que há paradas rodoviárias junto às entradas do parque e que
 
 ## 8. Roteiro diário de referência
 
-O calendário abaixo distribui as 19 noites-base, mas **não confirma voos nem prova ainda a duração porta a porta**. É uma estrutura de trabalho para testar os horários e preservar margem. A data real de cada dia será definida somente após comparar os voos REC–VCE e TIA–MAD–REC.
+**Calendário-base: 22 dias corridos**, contando desde a saída de Recife até a chegada de volta a Recife. Mantém as 19 noites-base e reserva uma noite técnica em Madrid. A data exata de partida não está aprovada: precisa ser escolhida depois de cruzar os dias de operação REC–VCE, TIA–MAD e MAD–REC. A tabela abaixo é um calendário relativo, não uma reserva nem confirmação de disponibilidade.
 
 | Dia | Base/noite | Manhã | Tarde | Noite / deslocamento |
 |---:|---|---|---|---|
-| 1 | Em trânsito | Saída de Recife, conforme voo | Conexões internacionais | Pernoite em voo ou conexão |
-| 2 | Veneza | Chegada e traslado | Check-in e passeio leve | Veneza — noite 1 |
+| 1 | Em trânsito | Saída de Recife (REC) | Conexão internacional, preferencialmente em bilhete protegido | Pernoite em voo |
+| 2 | Veneza | Chegada a VCE e traslado | Check-in e passeio leve, sem atração com horário rígido | Veneza — noite 1 |
 | 3 | Veneza | Centro histórico | Bairros e atrações selecionadas | Veneza — noite 2 |
-| 4 | Ljubljana | Ônibus Veneza–Ljubljana | Check-in e centro histórico | Ljubljana — noite 1 |
-| 5 | Ljubljana | Ljubljana ou Bled | Continuação da visita/retorno | Ljubljana — noite 2 |
-| 6 | Plitvice | Deslocamento Ljubljana–Zagreb | Conexão Zagreb–Plitvice | Plitvice — noite 1 |
-| 7 | Zadar | Visita a Plitvice | Ônibus para Zadar, se compatível | Zadar — noite 1 |
+| 4 | Ljubljana | Ônibus Veneza/Mestre–Ljubljana | Check-in e centro histórico | Ljubljana — noite 1 |
+| 5 | Ljubljana | Ljubljana ou bate-volta a Bled | Retorno e tempo livre | Ljubljana — noite 2 |
+| 6 | Plitvice | Trem ou ônibus Ljubljana–Zagreb | Conexão Zagreb–Plitvice; preferir chegada ainda com luz do dia | Plitvice — noite 1 |
+| 7 | Zadar | Visita a Plitvice após checkout e guarda de bagagem confirmado | Ônibus Plitvice–Zadar somente se houver horário compatível; caso contrário, rever a distribuição antes de fechar | Zadar — noite 1 |
 | 8 | Zadar | Centro histórico | Orla e passeio local | Zadar — noite 2 |
 | 9 | Split | Ônibus Zadar–Split | Check-in e centro | Split — noite 1 |
-| 10 | Split | Palácio de Diocleciano | Orla e atrações locais | Split — noite 2 |
-| 11 | Dubrovnik | Ônibus ou ferry Split–Dubrovnik | Chegada e passeio leve | Dubrovnik — noite 1 |
+| 10 | Split | Palácio de Diocleciano | Riva e atrações locais | Split — noite 2 |
+| 11 | Dubrovnik | Ferry sazonal ou ônibus Split–Dubrovnik | Chegada e passeio leve | Dubrovnik — noite 1 |
 | 12 | Dubrovnik | Cidade antiga | Muralhas/museus | Dubrovnik — noite 2 |
 | 13 | Dubrovnik | Passeio local ou marítimo | Margem para descanso | Dubrovnik — noite 3 |
-| 14 | Kotor | Ônibus/transfer e fronteira | Chegada e check-in | Kotor — noite 1 |
+| 14 | Kotor | Ônibus/transfer Dubrovnik–Kotor e fronteira | Check-in e passeio leve, sem compromisso com hora marcada | Kotor — noite 1 |
 | 15 | Kotor | Centro histórico | Baía/Perast | Kotor — noite 2 |
 | 16 | Kotor | Dia flexível ou Budva opcional | Descanso e passeio local | Kotor — noite 3 |
-| 17 | Shkodër | Deslocamento com fronteira | Chegada e centro | Shkodër — noite 1 |
-| 18 | Shkodër | Theth opcional, dia inteiro | Excursão/retorno | Shkodër — noite 2 |
-| 19 | Tirana | Ônibus/van Shkodër–Tirana | Centro e check-in | Tirana — noite 1 |
-| 20 | Tirana | Tirana ou Krujë | Visita local e preparação | Tirana — noite 2 |
-| 21 | Madrid ou em trânsito | Voo TIA–MAD, se a programação permitir | Conexão/transfer de terminal conforme bilhete | Noite técnica em Madrid, se necessária |
+| 17 | Shkodër | Ônibus direto Kotor–Shkodër, sujeito a confirmação de operação | Check-in e centro | Shkodër — noite 1 |
+| 18 | Shkodër | Theth opcional, excursão organizada de dia inteiro | Retorno e descanso | Shkodër — noite 2 |
+| 19 | Tirana | Ônibus/van Shkodër–Tirana | Check-in e centro | Tirana — noite 1 |
+| 20 | Tirana | Tirana ou Krujë | Visita local e preparação para o voo | Tirana — noite 2 |
+| 21 | Madrid | Deslocamento ao aeroporto e voo TIA–MAD | Chegada a Madrid; retirar bagagem e novo check-in se bilhetes separados | Noite técnica em Madrid |
 | 22 | Em trânsito/Recife | Voo MAD–REC conforme operação | Chegada a Recife | Fim da viagem |
 
-**Ajuste de duração:** o esqueleto acima representa uma sequência compacta. A estimativa de 24–28 dias do documento anterior deve ser reconciliada com os dias efetivos de voos e conexões, acrescentando margem apenas quando necessária e sem ultrapassar 30 dias. Se o calendário final ficar próximo de 30 dias, priorizar conforto e reduzir uma etapa em vez de eliminar margens de fronteira ou de voo. Não inserir noites extras automaticamente.
+### Cenários de duração e margem
+
+- **22 dias:** REC–VCE chega no Dia 2 sem pernoite adicional em cidade de conexão; TIA–MAD ocorre na terça ou quinta e MAD–REC no dia seguinte, quarta ou sexta, conforme programação publicada consultada.
+- **23 dias:** acrescenta-se uma noite técnica em Lisboa caso a chegada REC–LIS não conecte de forma segura com LIS–VCE no mesmo dia; o calendário turístico começa um dia depois.
+- **24 dias:** cenário de planejamento mais protegido, com uma noite técnica adicional ou um dia de margem operacional, desde que as datas dos voos coincidam. A margem não deve ser usada para encaixar mais atrações.
+- **Sábado em TIA–MAD:** a programação consultada para W45271 aponta chegada a Madrid à noite; como IB139 não aparece no domingo no padrão publicado para setembro, pode ser necessária uma segunda noite em Madrid e retorno na segunda-feira. Isso deve ser calculado antes de fixar datas.
+
+**Conclusão:** substituir a antiga estimativa genérica de 24–28 dias por uma faixa de trabalho de **22–24 dias**, sujeita à combinação real dos voos. A rota de 19 noites-base cabe no teto de 30 dias com margem; não há motivo documentado para acrescentar noites turísticas agora. Se a combinação aérea ultrapassar 24 dias, a folga pode ser mantida até o limite de 30, sem presumir que todo o espaço deva ser preenchido.
 
 ## 9. Mapas e referências visuais
 
@@ -236,47 +243,57 @@ O calendário abaixo distribui as 19 noites-base, mas **não confirma voos nem p
 
 ## 10. Transportes internacionais e internos
 
-### Voos internacionais
+### Voos internacionais — calendário e risco de conexão
 
 **Entrada por Veneza (VCE):**
-- Pesquisar REC–VCE com uma conexão, preferencialmente em itinerário protegido.
-- Comparar preço total com bagagem, assentos, duração porta a porta, aeroporto de conexão, horário de chegada e risco de pernoite.
-- A tarifa TAP REC–VCE anteriormente observada era ida e volta e não representa o open-jaw REC–VCE / TIA–REC pretendido.
+- A pesquisa de rotas indica que não há voo direto REC–VCE; as opções com uma escala incluem Lisboa (LIS) e Madrid (MAD). Comparar duração porta a porta, preço total com bagagem, proteção do bilhete e horário de chegada.
+- **Via Lisboa:** TAP publica o trecho REC–LIS (TP12/TP16) em horários noturnos/madrugada em parte de 2027; a chegada a Lisboa pode ocorrer pela manhã. Há voos diretos LIS–VCE da TAP (cerca de 3h) e Ryanair (cerca de 2h55), mas dias/horários variam por data. Não presumir que o voo de conexão do mesmo dia opera nem que uma tarifa low-cost está protegida no bilhete transatlântico.
+- Preferir REC–LIS–VCE em bilhete único protegido. Se houver bilhetes separados, exigir margem ampla, considerar troca de terminal e bagagem, e acrescentar uma noite em Lisboa se a conexão não for segura.
+- **Via Madrid:** manter como alternativa a comparar; não escolher apenas pela duração do voo, mas pelo horário real e proteção de toda a viagem.
 
-**Retorno por Tirana (TIA):**
-- O voo Wizz Air Malta W45271 tem programação publicada para parte de 2027 entre TIA e MAD, com operações indicadas às terças, quintas e sábados em períodos específicos entre março e outubro. A programação pode mudar e não constitui disponibilidade para uma data específica.
-- A programação consultada para Iberia IB139 indica MAD–REC às segundas, quartas e sextas em parte do período de 16/06 a 29/10/2027. É necessário cruzar o dia da chegada a Madrid com a operação do voo seguinte.
-- Se forem bilhetes separados, manter noite técnica em Madrid e considerar bagagem, novo check-in e eventual troca de terminal. Não contar com proteção de conexão.
-- Priorizar bilhete único protegido se a diferença de preço for razoável.
+**Retorno por Tirana (TIA) — cenário-base:**
+- A programação publicada consultada para Wizz Air Malta W45271 indica TIA–MAD às **terças e sábados (17:20–20:55)** e **quintas (18:20–21:55)** em parte do período de março a outubro de 2027. Duração publicada: cerca de 3h35.
+- A programação publicada consultada para Iberia IB139 indica MAD–REC às **segundas, quartas e sextas**, com partida por volta de **12:05** e duração aproximada de 8h35 no período de verão/outono de 2027.
+- **Combinação mais limpa entre os horários consultados:** TIA–MAD na terça e MAD–REC na quarta, ou TIA–MAD na quinta e MAD–REC na sexta, com uma noite técnica em Madrid. A conexão é entre companhias/bilhetes distintos no cenário observado: recolher bagagem, cumprir novo check-in e não contar com proteção em caso de atraso.
+- **Sábado:** pode exigir duas noites em Madrid, pois a operação MAD–REC consultada não inclui domingo. Não adotar essa combinação sem comparar o custo da noite adicional e a duração total.
+- Priorizar bilhete único protegido se surgir alternativa competitiva; caso contrário, manter a noite técnica e margem suficiente.
 
-**Alternativa por Dubrovnik (DBV):**
-- Só comparar se houver voo de retorno e economia suficientes para compensar o retorno terrestre desde Tirana.
-- Tirana–Dubrovnik é deslocamento longo; a referência rodoviária observada varia aproximadamente de 10h30 a 13h15, antes de considerar espera e fronteira.
-- Essa alternativa pode exigir mais uma noite e consumir um dia inteiro. Não aprovar se deixar a viagem acima de 30 dias.
+**Alternativa de saída por Dubrovnik (DBV):**
+- Só comparar com cotação aérea equivalente e calendário porta a porta. Tirana–Dubrovnik por terra consome uma parte significativa do dia e cruza fronteira; não fazer esse deslocamento no mesmo dia de voo internacional.
+- DBV não substitui TIA automaticamente. A comparação deve incluir o custo e a duração de chegar a DBV desde Tirana, eventual pernoite, bagagem e risco de fronteira.
 
 ### Transporte terrestre entre bases
 
-| Trecho | Alternativas a comparar | Referência atual disponível | Avaliação/pendência |
-|---|---|---|---|
-| Veneza–Ljubljana | Ônibus direto | Referência aproximada de 3h30–4h30 | Confirmar terminal, bagagem e frequência para a data |
-| Ljubljana–Bled–Ljubljana | Ônibus | Aproximadamente 1h–1h20 por sentido | Confirmar horários de ida/volta e tempo útil |
-| Ljubljana–Zagreb | Trem ou ônibus | Horário ferroviário da Slovenske železnice válido desde 13/12/2026 mostra vários serviços; exemplos publicados levam cerca de 2h45–3h | Horário é atual, não garantia de setembro/2027 |
-| Zagreb–Plitvice | Ônibus ou transfer privado direto desde Ljubljana | Arriva informa cerca de 2h30–2h37 Zagreb–Plitvice; ônibus parte da rodoviária de Zagreb | Conexão trem/ônibus exige deslocamento entre estações e margem; comparar transfer direto porta a porta |
-| Plitvice–Zadar | Ônibus | Horários e pontos de parada variam; paradas junto às entradas do parque | Confirmar saída depois da visita e local de embarque |
-| Zadar–Split | Ônibus | Referência anterior de 2–3h | Confirmar horários, tarifas e terminal |
-| Split–Dubrovnik | Ônibus ou ferry sazonal | Ônibus é alternativa terrestre; ferry depende da temporada | Comparar duração total, bagagem, frequência e risco de cancelamento marítimo |
-| Dubrovnik–Kotor | Ônibus ou transfer | Tempo programado pode ser curto, mas fronteira é variável | Reservar margem ampla; não marcar atração na chegada |
-| Kotor–Shkodër | Ônibus/transfer | Referência anterior em torno de 3h50–4h10 | Confirmar frequência, operador, fronteira e terminal |
-| Shkodër–Tirana | Ônibus/van | Referência anterior de 2–2h30 | Confirmar local de embarque, frequência e pagamento |
-| Tirana–TIA | Ônibus oficial ou táxi | Depende do horário do voo e ponto de partida | Planejar margem para trânsito e check-in |
+| Trecho | Modal prioritário / alternativa | Duração de veículo publicada ou referência | Avaliação para o calendário |
+|---|---|---:|---|
+| Veneza–Ljubljana | Ônibus direto, normalmente saindo de Mestre | Cerca de 3h05–5h05 nos horários consultados | Viável como dia de transferência; escolher partida diurna e conferir terminal, bagagem e chegada em Ljubljana |
+| Ljubljana–Zagreb | Trem direto ou ônibus | Trem: aproximadamente 2h20–3h nos exemplos do horário válido 13/12/2026–11/12/2027 | Trem é confortável; o horário ferroviário publicado cobre setembro/2027, mas obras/alterações precisam ser verificadas |
+| Zagreb–Plitvice | Ônibus intermunicipal ou transfer privado | Arriva publica cerca de 2h30–2h37, com partidas múltiplas em dias consultados | A ligação trem+ônibus requer trocar estação ferroviária pela rodoviária; ônibus+ônibus pode simplificar o transbordo |
+| Plitvice–Zadar | Ônibus | Horário e duração exatos não confirmados para setembro/2027 | **Ponto crítico do calendário:** só manter visita de Plitvice e saída no mesmo dia se houver ônibus depois do circuito; confirmar ponto de embarque junto à entrada correta |
+| Zadar–Split | Ônibus direto | Cerca de 2h45–3h05 nos exemplos publicados pela Arriva | Boa ligação entre bases; reservar após confirmar horário e política de bagagem |
+| Split–Dubrovnik | Ferry costeiro sazonal ou ônibus | Ferry: cerca de 4h30–5h25; serviço publicado entre abril e outubro, com até três travessias/dia em alguns períodos | Em setembro, ferry é alternativa forte se o horário coincidir; ônibus é plano B. Considerar acesso aos portos, bagagem, mar e cancelamentos |
+| Dubrovnik–Kotor | Ônibus intermunicipal ou transfer | Cerca de 2h–2h30 sem fila de fronteira, conforme rota/serviço consultado | Planejar margem ampla para controle fronteiriço e trânsito; não marcar atração na chegada |
+| Kotor–Shkodër | Ônibus direto quando operado; transfer como alternativa | Cerca de 3h50–4h10 nos horários consultados | Há registros de um a dois serviços em determinados dias; confirmar operador, dia de operação, fronteira e bagagem |
+| Shkodër–Tirana | Ônibus/van | Referência de aproximadamente 2h–2h30 | Há serviços intermunicipais, mas horário/terminal e frequência de 2027 precisam de confirmação |
+| Tirana–TIA | Ônibus do aeroporto ou táxi | A confirmar conforme hotel e horário | Sair com margem para trânsito, check-in e eventual fila; não programar visita na manhã do voo |
+
+**Como interpretar os tempos:** são tempos publicados de veículo ou referências atuais, não ETAs porta a porta garantidos para setembro/2027. Não incluem necessariamente caminhada até o terminal, espera, bagagem, trânsito, fronteira ou atraso. Os trechos internacionais por terra devem ter folga e não devem conectar diretamente a voo.
 
 ### Comparação específica: Ljubljana–Plitvice
 
-1. **Trem Ljubljana–Zagreb + ônibus Zagreb–Plitvice:** a operadora ferroviária eslovena publica vários trens Ljubljana–Zagreb no horário vigente desde 13/12/2026. A Arriva publica ônibus Zagreb–Plitvice em aproximadamente 2h30. A soma dos tempos de veículo não inclui o deslocamento entre a estação ferroviária e a rodoviária de Zagreb, espera, bagagem ou atrasos.
-2. **Ônibus Ljubljana–Zagreb + ônibus Zagreb–Plitvice:** pode reduzir transbordos entre modais, mas depende de horários compatíveis e de margem suficiente na rodoviária.
-3. **Transfer privado direto Ljubljana–Plitvice:** tende a reduzir a complexidade de conexão e facilita bagagem, mas pode ser caro para duas pessoas. Ainda precisa de cotação verificável.
+1. **Trem Ljubljana–Zagreb + ônibus Zagreb–Plitvice:** o horário oficial da Slovenske železnice válido desde 13/12/2026 apresenta várias opções e exemplos de cerca de 2h20–3h. A Arriva publica Zagreb–Plitvice em cerca de 2h30–2h37. A troca de estação ferroviária para rodoviária em Zagreb acrescenta caminhada/transfer e espera; reservar margem generosa.
+2. **Ônibus Ljubljana–Zagreb + ônibus Zagreb–Plitvice:** pode ser a solução mais simples se ambos os trechos chegarem/partirem da rodoviária de Zagreb. Confirmar compatibilidade de horários, operadoras e bilhetes separados; não comprar conexão apertada.
+3. **Transfer privado direto Ljubljana–Plitvice:** reduz a complexidade de conexão e facilita bagagem, mas tende a ter custo maior. Cotar para duas pessoas com preço total, tempo porta a porta, parada, política de cancelamento e autorização para cruzar a fronteira.
 
-**Recomendação provisória:** não escolher ainda. Cotar as três alternativas para o mesmo dia e comparar porta a porta, custo total para duas pessoas, bagagem, conforto, frequência, risco de perda de conexão e chegada próxima à hospedagem. Não reservar o segundo trecho com conexão apertada.
+**Recomendação provisória:** comparar ônibus+ônibus e trem+ônibus para o mesmo dia, mantendo transfer privado como opção de conforto. A decisão depende do tempo real de espera e custo total; não escolher só pelo tempo a bordo.
+
+### Trechos que podem comprometer o roteiro
+
+- **Plitvice–Zadar:** não há ainda horário de setembro/2027 comprovado que permita concluir a visita e chegar a Zadar em horário confortável. Confirmar antes de tratar o Dia 7 como fechado; se não houver serviço adequado, será necessário alterar a ordem/tempo da visita ou contratar transfer.
+- **Split–Dubrovnik:** ferry é sazonal e sujeito ao mar; confirmar operação e plano terrestre de contingência.
+- **Dubrovnik–Kotor e Kotor–Shkodër:** fronteiras podem alongar os trajetos. Manter dias leves após a chegada.
+- **Kotor–Shkodër:** a frequência é menor que nas rotas dentro da Croácia; comprar apenas após confirmar serviço para o dia escolhido.
+- **Voo de retorno:** não reduzir a noite técnica de Madrid para tentar encaixar conexão no mesmo dia em bilhetes separados.
 
 ## 11. Orçamento detalhado e premissas
 
@@ -459,16 +476,16 @@ O número **112** é indicado para emergências na Itália, Eslovênia, Croácia
 - [x] Orçamento preliminar para duas pessoas com quarto e banheiro privativos e contingência de 10%.
 
 ### Pendências prioritárias
-- [ ] Construir calendário aéreo real e contagem inclusiva de dias desde a saída de Recife até o retorno; provar duração final de até 30 dias.
+- [ ] Fixar datas reais REC–VCE e TIA–MAD–REC; o calendário-base agora é de 22 dias e o envelope de planejamento é de 22–24 dias, ainda sujeito a voos e conexão segura.
 - [ ] Testar se nove bases e oito trocas de hospedagem oferecem ritmo aceitável; se não, apresentar redução de etapa como alternativa, sem alterar a sequência por conta própria.
-- [ ] Comparar ônibus Ljubljana–Zagreb + ônibus Zagreb–Plitvice, trem + ônibus e transfer privado direto, porta a porta.
-- [ ] Validar Veneza–Ljubljana, Plitvice–Zadar, Zadar–Split, Split–Dubrovnik, Dubrovnik–Kotor, Kotor–Shkodër e Shkodër–Tirana.
+- [ ] Comparar ônibus Ljubljana–Zagreb + ônibus Zagreb–Plitvice, trem + ônibus e transfer privado direto, incluindo a troca de estação em Zagreb.
+- [ ] Validar horários de setembro/2027 em todos os trechos; prioridade máxima para Plitvice–Zadar, Split–Dubrovnik e Kotor–Shkodër.
 - [ ] Confirmar horários e tempo real de fronteira; não marcar atrações importantes nos dias de travessia.
-- [ ] Confirmar operação TIA–MAD e MAD–REC para datas coincidentes e decidir se uma ou mais noites técnicas serão necessárias.
+- [ ] Cruzar os dias TIA–MAD (terça/quinta preferenciais) com MAD–REC (quarta/sexta, respectivamente); confirmar se o retorno por bilhetes separados exige uma ou duas noites técnicas.
 - [ ] Cotar hospedagem em todas as bases com quarto/banheiro privativos, preço total e avaliação recente.
 - [ ] Escolher circuitos de Plitvice e confirmar ingresso, entrada e guarda de bagagem.
 - [ ] Decidir se Bled, Perast, Budva, Krujë e Theth entram de fato no roteiro; são opcionais.
-- [ ] Recalcular o orçamento com cotações observáveis e incluir Theth se aprovado.
+- [ ] Recalcular alimentação e orçamento total com base no calendário final de 22–24 dias; incluir Theth somente se aprovado.
 - [ ] Validar documentos, ETIAS, EES, seguro, contatos consulares e emergências.
 - [ ] Adicionar fotografias somente com licença e créditos verificados.
 
@@ -488,5 +505,7 @@ O número **112** é indicado para emergências na Itália, Eslovênia, Croácia
 - **11/12/2026 — orçamento preliminar:** incluída estimativa para duas pessoas, comparando setembro/2027 e maio–junho/2027, com provisões para voos, hospedagem, transporte, atrações, seguro, despesas diversas e contingência de 10%.
 - **11/12/2026 — refinamento sazonal e logístico:** recomendada a primeira quinzena de setembro/2027, com referência de pesquisa 7–20/09; detalhada a visita a Plitvice com uma noite na região e guarda de bagagem a confirmar; Theth incluído como excursão opcional de dia inteiro desde Shkodër, sem pernoite adicional.
 - **11/12/2026 — revisão e complementação documental:** reorganizadas as informações segundo a estrutura de 16 seções da Skill; incluídos roteiro diário de referência, comparativo sazonal, detalhes de transporte e conexões, orientação preliminar de documentos, contatos de emergência com fontes, pendências priorizadas e distinção explícita entre premissas, alternativas e decisões. Atualizados links e referências pesquisadas. A distribuição de 19 noites e as bases foram preservadas; não houve reserva nem aprovação de alternativa.
+- **12/12/2026 — revisão do calendário e dos transportes:** substituída a estimativa genérica de 24–28 dias por calendário-base de 22 dias e envelope de 22–24 dias, com contagem inclusiva REC–VCE / TIA–MAD–REC. Reorganizado o roteiro diário para destacar as 19 noites-base e a noite técnica em Madrid. Cruzados os padrões publicados W45271 e IB139; terça/quarta ou quinta/sexta são as combinações preferenciais, enquanto sábado pode exigir duas noites em Madrid. Atualizadas as durações/referências de ônibus, trem e ferry e destacadas as pendências críticas Plitvice–Zadar, Split–Dubrovnik e Kotor–Shkodër. A rota e as nove bases foram preservadas; nenhuma data, voo ou transporte foi reservado.
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
+
