@@ -233,15 +233,27 @@ Ortisei será tratada principalmente como base de passeios locais na região de 
 
 ### 9. Atrações por cidade ou região
 
+#### Ortisei e acesso a Seceda — Dolomitas
+
 ![Teleférico de Ortisei em direção a Seceda, nas Dolomitas](https://commons.wikimedia.org/wiki/Special:FilePath/Ortisei_-_Seceda.jpg?width=960)
+
+**Contexto:** Acesso por teleférico a uma das paisagens mais representativas da região; confirmar operação sazonal, clima e bilhetes.
 
 *Imagem da ligação de Ortisei com a área de Seceda, útil para reconhecer a logística de acesso à montanha — fotografia de Adert, [origem](https://commons.wikimedia.org/wiki/File:Ortisei_-_Seceda.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
+#### Duomo de Florença
+
 ![Catedral de Santa Maria del Fiore, em Florença](https://commons.wikimedia.org/wiki/Special:FilePath/Duomo_-_Florence_-_Italy.jpg?width=960)
+
+**Contexto:** Marco arquitetônico da parada em Florença; verificar regras de entrada, reserva e tempo de visita ao complexo.
 
 *O Duomo é a referência monumental da parada em Florença — fotografia de Adam63, [origem](https://commons.wikimedia.org/wiki/File:Duomo_-_Florence_-_Italy.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
 
+#### Lago de Lucerna
+
 ![Vista do lago de Lucerna e das montanhas ao redor](https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Lucerne_in_Switzerland.jpg?width=960)
+
+**Contexto:** Paisagem lacustre da etapa suíça; a imagem mostra o lago no trajeto entre Lucerna e Engelberg, sem implicar que esse deslocamento esteja incluído no roteiro.
 
 *Paisagem do lago para contextualizar a etapa suíça — fotografia de ASaber91, [origem](https://commons.wikimedia.org/wiki/File:Lake_Lucerne_in_Switzerland.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
@@ -331,11 +343,19 @@ A crista de Seceda oferece vistas muito abertas e trechos visualmente expostos. 
 
 ### 10. Gastronomia e culinária local
 
+#### Trofie al pesto — Ligúria
+
 ![Trofie al pesto, prato típico da Ligúria](https://commons.wikimedia.org/wiki/Special:FilePath/Trofie_al_pesto.jpg?width=960)
+
+**Contexto:** Massa curta servida com pesto genovês, especialidade regional associada à etapa de Cinque Terre.
 
 *Imagem ilustrativa de trofie com pesto genovês, especialidade regional associada à etapa de Cinque Terre — fotografia de Eluinie, [origem](https://commons.wikimedia.org/wiki/File:Trofie_al_pesto.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
+#### Bolo Floresta Negra
+
 ![Bolo Floresta Negra](https://commons.wikimedia.org/wiki/Special:FilePath/Black_Forest_cake.jpg?width=960)
+
+**Contexto:** Doce associado à região alemã; a imagem é ilustrativa e não representa uma confeitaria específica.
 
 *Imagem ilustrativa do bolo Floresta Negra, doce associado à região alemã — fotografia de Burkhard Mücke, [origem](https://commons.wikimedia.org/wiki/File:Black_Forest_cake.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
