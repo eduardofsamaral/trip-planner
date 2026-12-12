@@ -13,28 +13,8 @@ trip_name: "Aurora Boreal"
 
 ---
 
-**Duração inicial para estudo:** 8--12 dias\
-**Regiões candidatas:** norte da Noruega, Islândia ou Lapônia
-(Finlândia).
-
-  -----------------------------------------------------------------------
-  Cidade-base       Lugar /           Categoria         Observações
-  candidata         experiência                         
-  ----------------- ----------------- ----------------- -----------------
-  Tromsø            Observação da     Experiência       Opção a pesquisar
-                    aurora            natural           
-  
-  Ilhas Lofoten     Paisagens e       Natureza          Pode exigir
-                    aurora                              deslocamentos
-                                                        adicionais
-  
-  Reykjavik / norte Aurora e          Natureza          Definir região de
-  da Islândia       paisagens                           hospedagem
-  
-  Lapônia           Aurora e          Natureza /        Avaliar
-                    experiências de   cultura           cidade-base
-                    inverno                             
-  -----------------------------------------------------------------------
+**Agrupamento definido:** uma única viagem reunindo Oslo, Tromsø, Islândia, Lapônia finlandesa e Helsinki.\
+**Duração preliminar:** 14–18 noites no destino, mais voos e conexões; máximo absoluto de 30 dias corridos porta a porta desde Recife.
 
 **Nota:** a aurora boreal não é garantida. Planejar várias noites de
 observação e escolher datas considerando escuridão, clima, orçamento e
