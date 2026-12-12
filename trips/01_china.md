@@ -151,7 +151,7 @@ Esta seção complementa a distribuição de hospedagens. Os tempos são estimat
 - **Zhangjiajie:** manter Furong como excursão já considerada, preferencialmente à tarde e início da noite; os outros dias ficam para o parque florestal e Tianmen Mountain.
 - **Hong Kong/Macau:** não incluídos na contagem de 20 noites do roteiro continental.
 
-**Lógica da rota revisada:** Beijing → Xi’an → Chengdu (1 noite de conexão) → Pengfeng/Jiuzhaigou e Huanglong (3 noites na mesma hospedagem) → Chengdu (2 noites de visita) → Zhangjiajie (Furong em bate-volta) → Chongqing. A repetição de Chengdu é intencional e limitada a duas estadias: a primeira absorve a conexão entre Xi’an e a estação Huanglongjiuzhai; a segunda permite retornar dos parques e visitar a cidade antes de seguir para Zhangjiajie. Essa solução reduz o risco de conexão e evita uma troca de hotel na região dos parques. Chongqing continua como cidade final e aeroporto preferencial de saída (CKG), ainda como recomendação de planejamento, não como reserva.
+**Lógica da rota revisada:** Beijing → Xi’an → Chengdu (1 noite de conexão) → Pengfeng (Jiuzhaigou) e Huanglong (3 noites na mesma hospedagem) → Chengdu (2 noites de visita) → Zhangjiajie (Furong em bate-volta) → Chongqing. A repetição de Chengdu é intencional e limitada a duas estadias: a primeira absorve a conexão entre Xi’an e a estação Huanglongjiuzhai; a segunda permite retornar dos parques e visitar a cidade antes de seguir para Zhangjiajie. Essa solução reduz o risco de conexão e evita uma troca de hotel na região dos parques. Chongqing continua como cidade final e aeroporto preferencial de saída (CKG), ainda como recomendação de planejamento, não como reserva.
 
 ### Observações logísticas das bases
 
@@ -247,8 +247,8 @@ Calendário indicativo de 25 dias porta a porta, compatível em princípio com a
 | 9 | Xi’an | Muralhas, Bairro Muçulmano e patrimônio urbano. |
 | 10 | Chengdu — 1ª estadia | Trem Xi’an North–Chengdu East (preferir chegada durante a tarde); pernoite próximo à estação para facilitar a saída cedo do dia seguinte. |
 | 11 | Pengfeng (Jiuzhaigou) | Trem cedo Chengdu East–Huanglongjiuzhai (janela-alvo 6h–7h) e MPV até Pengfeng; deixar as malas no hotel e descansar. |
-| 12 | Pengfeng / Jiuzhaigou | Dia inteiro no Jiuzhaigou National Park; entrada cedo e retorno a pé ao hotel em Pengfeng. |
-| 13 | Pengfeng / Jiuzhaigou | Bate-volta a Huanglong Scenic Area; MPV privativo como opção principal em avaliação (aprox. 8–9h para estrada e visita). Ônibus compartilhado/público é alternativa, condicionada à confirmação de embarque próximo a Pengfeng, aceitação de passageiros estrangeiros, horários e tempo de visita. Retorno ao mesmo hotel, sem bagagem. |
+| 12 | Pengfeng (Jiuzhaigou) | Dia inteiro no Jiuzhaigou National Park; entrada cedo e retorno a pé ao hotel em Pengfeng. |
+| 13 | Pengfeng (Jiuzhaigou) | Bate-volta a Huanglong Scenic Area; MPV privativo como opção principal em avaliação (aprox. 8–9h para estrada e visita). Ônibus compartilhado/público é alternativa, condicionada à confirmação de embarque próximo a Pengfeng, aceitação de passageiros estrangeiros, horários e tempo de visita. Retorno ao mesmo hotel, sem bagagem. |
 | 14 | Chengdu — 2ª estadia | Check-out; MPV até Huanglongjiuzhai (cerca de 2h com margem) e trem à tarde para Chengdu East. |
 | 15 | Chengdu — 2ª estadia | Pandas pela manhã e atrações urbanas/gastronomia no restante do dia. |
 | 16 | Zhangjiajie | Deslocamento Chengdu–Zhangjiajie; comparar trem e voo por tempo porta a porta e confirmar horário real. |
@@ -270,7 +270,7 @@ Calendário indicativo de 25 dias porta a porta, compatível em princípio com a
 Os mapas abaixo servem para visualizar os agrupamentos; não substituem a validação de horários e rotas de transporte.
 
 - [Mapa do eixo Beijing – Xi’an](https://www.google.com/maps/dir/?api=1&origin=Beijing%2C%20China&destination=Xi%27an%2C%20Shaanxi%2C%20China)
-- [Mapa do eixo Chengdu – Huanglongjiuzhai – Pengfeng/Jiuzhaigou](https://www.google.com/maps/search/?api=1&query=Chengdu%2C%20Huanglongjiuzhai%20Railway%20Station%2C%20Pengfeng%20Village%2C%20Jiuzhaigou%2C%20China)
+- [Mapa do eixo Chengdu – Huanglongjiuzhai – Pengfeng (Jiuzhaigou)](https://www.google.com/maps/search/?api=1&query=Chengdu%2C%20Huanglongjiuzhai%20Railway%20Station%2C%20Pengfeng%20Village%2C%20Jiuzhaigou%2C%20China)
 - [Transfer estação Huanglongjiuzhai → Pengfeng](https://www.google.com/maps/dir/?api=1&origin=Huanglongjiuzhai%20Railway%20Station%2C%20China&destination=Pengfeng%20Village%2C%20Jiuzhaigou%2C%20China)
 - [Bate-volta Pengfeng → Huanglong → Pengfeng](https://www.google.com/maps/dir/?api=1&origin=Pengfeng%20Village%2C%20Jiuzhaigou%2C%20China&destination=Pengfeng%20Village%2C%20Jiuzhaigou%2C%20China&waypoints=Huanglong%20National%20Scenic%20Area%2C%20China)
 - [Transfer Pengfeng → estação Huanglongjiuzhai](https://www.google.com/maps/dir/?api=1&origin=Pengfeng%20Village%2C%20Jiuzhaigou%2C%20China&destination=Huanglongjiuzhai%20Railway%20Station%2C%20China)
@@ -359,7 +359,7 @@ Os tempos são referências de horários publicados em 2026, não horários gara
 | Beijing | 4 | 600–900 | 2.400–3.600 |
 | Xi’an | 3 | 350–550 | 1.050–1.650 |
 | Chengdu (duas estadias) | 3 (1 + 2) | 400–650 | 1.200–1.950 |
-| Pengfeng / Jiuzhaigou | 3 | 500–800 | 1.500–2.400 |
+| Pengfeng (Jiuzhaigou) | 3 | 500–800 | 1.500–2.400 |
 | Zhangjiajie/Wulingyuan | 5 | 400–650 | 2.000–3.250 |
 | Chongqing | 2 | 450–700 | 900–1.400 |
 | **Total estimado** | **20** |  | **9.050–14.250** |
