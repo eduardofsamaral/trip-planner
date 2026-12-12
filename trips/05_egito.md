@@ -21,7 +21,14 @@ trip_name: "Egito"
 
 ### 2. Atratividade e experiências prioritárias
 
-Síntese executiva das experiências prioritárias: **a consolidar a partir do catálogo de atrações da seção 10**, preservando as prioridades já registradas. Esta seção não substitui nem duplica as fichas detalhadas. Não foram criadas novas prioridades nesta reorganização.
+A viagem concentra-se no patrimônio do Egito Antigo e no eixo do Nilo:
+
+- **Cairo/Gizé:** pirâmides, Esfinge, museus e sítios históricos próximos.
+- **Luxor:** templos de Karnak e Luxor, Vale dos Reis e margem oeste.
+- **Aswan:** Philae, paisagem do Nilo e cultura núbia.
+- **Abu Simbel:** experiência prioritária em avaliação; o orçamento vigente considera excursão compartilhada no mesmo dia, enquanto o pernoite aparece como alternativa no calendário e exige recalcular custos.
+
+A escolha de março–início de abril privilegia condições mais suportáveis no sul do país. O roteiro deve começar cedo nas atrações externas e manter margem para calor, vento e poeira.
 
 ### 3. Época recomendada e comparativo sazonal
 
@@ -73,7 +80,7 @@ A diferença estimada é pequena diante da incerteza das tarifas futuras e da so
 
 ### 4. Viabilidade, rota e duração
 
-A viabilidade porta a porta deve ser confirmada com voos e conexões reais, respeitando Recife (REC) como origem e retorno e o limite de 30 dias corridos. A classificação conclusiva permanece **pendente de validação** quando os dados existentes não comprovarem todos os fatores críticos.
+**Avaliação preliminar: viável em duração, com 16 dias porta a porta no modelo orçado**, 13 noites e retorno a Recife. Está confortavelmente abaixo do limite de 30 dias. A viabilidade operacional ainda exige validar voos internacionais, voos domésticos Cairo–Luxor e Aswan–Cairo, trem Luxor–Aswan, excursão a Abu Simbel e logística das visitas. O orçamento atual considera Abu Simbel como excursão compartilhada no mesmo dia; se for escolhido pernoite, substituir uma noite de Aswan e recalcular, sem aumentar automaticamente a duração. Vistos, segurança e horários devem ser reconfirmados em fontes oficiais antes da compra.
 
 
 
@@ -81,7 +88,7 @@ A viabilidade porta a porta deve ser confirmada com voos e conexões reais, resp
 
 ### 5. Orçamento resumido e custo-benefício
 
-Resumo a derivar exclusivamente do orçamento detalhado da seção 14, com as mesmas premissas, data-base e número de viajantes. Não foi criado novo total nem recalculada qualquer estimativa nesta reorganização.
+**Orçamento-base vigente para duas pessoas:** **R$ 37.200–54.000**, com contingência de 10%, para 16 dias porta a porta e 13 noites, no cenário sem pernoite em Abu Simbel. A faixa inclui voos, hospedagem, transporte, atrações/guias, seguro, vistos e despesas diversas, conforme seção 14. A meta intermediária de trabalho indicada é cerca de R$ 45.000 para o casal. Não usar esta faixa para o cenário com pernoite em Abu Simbel sem recalcular.
 
 ### 6. Rota detalhada e sequência geográfica
 
