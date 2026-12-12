@@ -724,7 +724,7 @@ O número **112** é indicado para emergências na Itália, Eslovênia, Croácia
 ### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
 #### Histórico de alterações e link de retorno ao Atlas mestre
-- **12/12/2026 — aplicação editorial da Skill 1.33:** separadas as seções de atrações por cidade/região e gastronomia; movida a classificação de acesso/excursões para depois delas; renumeradas as seções seguintes e atualizados os links principais. Rotas, bases, noites e decisões preservadas. Galerias e fichas visuais seguem em revisão nesta rodada.
+- **12/12/2026 — aplicação editorial da Skill 1.33:** separadas as seções de atrações por cidade/região e gastronomia; movida a classificação de acesso/excursões para depois delas; renumeradas as seções seguintes e atualizados os links principais. Rotas, bases, noites e decisões preservadas. Galerias de abertura e imagens de atrações e culinária foram atualizadas; créditos e licenças foram registrados.
 
 - **11/12/2026 — criação como viagem independente:** desmembrada da antiga viagem Europa. Preservadas Kotor, Shkodër e Tirana como bases, a pernoite em Plitvice e a sequência preliminar de 19 noites. Entrada por Veneza e saída por Tirana/DBV em estudo.
 - **11/12/2026 — alternativa Ljubljana e conexão técnica em Zagreb:** incluídas duas noites em Ljubljana no lugar das duas noites antes previstas em Zagreb; Bled passa a ser avaliada como bate-volta. Zagreb permanece apenas como transferência para Plitvice.
