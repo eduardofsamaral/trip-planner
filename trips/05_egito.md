@@ -92,7 +92,7 @@ Com Cairo/Gizé e Luxor apenas, reservar aproximadamente 10–13 dias incluindo 
 | 9 | Luxor | Vale dos Reis, Hatshepsut e Colossos de Memnon |
 | 10 | Aswan | Deslocamento para Aswan |
 | 11 | Aswan | Philae, passeio pelo Nilo e centro |
-| 12 | Abu Simbel/Aswan | Abu Simbel em excursão ou pernoite conforme logística |
+| 12 | Aswan / Abu Simbel | Visita aérea no mesmo dia, se houver voo adequado, ou deslocamento terrestre com pernoite em Abu Simbel; decisão pendente |
 | 13 | Aswan | Dia flexível / margem de deslocamento |
 | 14 | Cairo ou trânsito | Retorno e conexão |
 | 15 | Em trânsito | Voo de retorno |
@@ -251,7 +251,9 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 
 <badge>Estimativa modelada — não é cotação</badge>
 
-**Escopo:** duas pessoas, quarto duplo, padrão confortável (hotéis de categoria intermediária/4 estrelas bem avaliados, banheiro privativo e ar-condicionado; sem resorts de luxo), 16 dias porta a porta, 13 noites de hospedagem conforme o calendário detalhado (Cairo/Gizé, incluindo a noite de retorno; Luxor; Aswan), bagagem despachada quando necessária, refeições regulares, atrações principais, excursão compartilhada a Abu Simbel e seguro. Origem e retorno Recife (REC).
+**Escopo:** duas pessoas, quarto duplo, padrão confortável (hotéis de categoria intermediária/4 estrelas bem avaliados, banheiro privativo e ar-condicionado; sem resorts de luxo), 16 dias porta a porta, 13 noites de hospedagem conforme o calendário detalhado (Cairo/Gizé, incluindo a noite de retorno; Luxor; Aswan), bagagem despachada quando necessária, refeições regulares, atrações principais, excursão compartilhada rodoviária a Abu Simbel e seguro. Origem e retorno Recife (REC).
+
+**Ressalva logística:** esta estimativa foi modelada antes da revisão da classificação de Abu Simbel e ainda incorpora uma excursão compartilhada por estrada. Não representa o custo de uma visita aérea nem de uma pernoite em Abu Simbel. Recalcular hospedagem, alimentação, transfers, voos domésticos e excursão depois que a alternativa for aprovada.
 
 **Referências de preço consultadas em 11/12/2026:**
 - KAYAK indica voos REC–CAI de ida e volta normalmente entre R$ 7.012 e R$ 8.745 por pessoa para buscas com partida em abril nos últimos 12 meses; uma oferta recente foi inferior, mas sujeita a disponibilidade. Para 2027, a faixa internacional abaixo é uma provisão ampliada, não uma tarifa disponível: https://www.kayak.com.br/voos/Recife-Guararapes-Intl-REC/Cairo-CAI
