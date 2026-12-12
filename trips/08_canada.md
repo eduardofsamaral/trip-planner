@@ -308,7 +308,7 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 
 #### Torta de carne franco-canadense
 
-![Tourtière, torta tradicional franco-canadense](https://commons.wikimedia.org/wiki/Special:FilePath/Tourtiere_meat_pie.jpg?width=960)
+![Torta de carne franco-canadense, imagem de referência](https://commons.wikimedia.org/wiki/Special:FilePath/Tourtiere_meat_pie.jpg?width=960)
 
 **Contexto:** Imagem ilustrativa de torta de carne; a página de origem ressalva que a fotografia não representa uma tourtière tradicional específica.
 
