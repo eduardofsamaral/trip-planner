@@ -5,13 +5,13 @@ trip_name: "Marrocos"
 
 # Viagem 10 — Marrocos: cidades imperiais, Atlas e deserto do Saara
 
-## 1. Identificação da viagem
-
 > Documento individual do Atlas Pessoal de Viagens.
 > Base: Recife (REC). Duração máxima: 30 dias corridos, incluindo ida, deslocamentos e retorno.
 > As durações e combinações são propostas preliminares; confirmar voos, vistos, sazonalidade, segurança e disponibilidade antes de reservar.
 
 [← Voltar ao documento mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
+
+## 1. Identificação da viagem
 
 ---
 
