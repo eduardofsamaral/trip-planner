@@ -1,6 +1,6 @@
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.30  
+**Versão:** 1.31  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -384,23 +384,24 @@ Usar a ordem abaixo. Omitir uma seção somente quando ela for realmente inaplic
 6. **Rota detalhada e sequência geográfica** — percurso recomendado, cidades de entrada/saída, ordem das regiões e alternativas de configuração.
 7. **Cidades-base, noites e hospedagem por região** — sequência das bases, distribuição de noites, bairros/áreas candidatas e critérios práticos de hospedagem.
 8. **Bate-voltas por cidade-base** — imediatamente após cidades-base/noites, sem intercalar outra seção.
-9. **Atrações por modalidade de acesso e excursões específicas** — imediatamente após bate-voltas, com classificação A–E, acesso autônomo, serviço/excursão, tempo útil, custos, sazonalidade/restrições e pendências.
-10. **Atrações e gastronomia por cidade ou região** — seleção resumida de atrações prioritárias e comidas/bebidas locais a experimentar, com indicações práticas e sem reproduzir os catálogos completos das Skills complementares.
+9. **Atrações por cidade ou região** — seleção visual e resumida das atrações prioritárias, organizada por cidade/base e região; não reproduzir o catálogo completo da Skill complementar.
+10. **Gastronomia e culinária local** — seção independente para pratos, bebidas e especialidades, com apresentação visual própria e indicação de onde experimentar quando houver evidência.
+11. **Atrações por modalidade de acesso e excursões específicas** — classificação A–E, acesso autônomo, serviço/excursão, tempo útil, custos, sazonalidade/restrições e pendências.
 
 ### Bloco C — Transformar em roteiro executável
 
-11. **Roteiro diário de referência** — sequência dia a dia, noites, deslocamentos, margens e alternativas.
-12. **Mapas e referências visuais** — mapas por grupo/base e, quando existentes, fotografias com créditos, licenças e links de origem.
-13. **Transportes internacionais e internos** — comparação porta a porta de duração, custo, conforto, frequência, bagagem, terminais e risco de conexão.
-14. **Orçamento detalhado e premissas** — custos por categoria, atrações, hospedagem, transportes, contingência, total, cenários comparáveis e nível de confiança.
+12. **Roteiro diário de referência** — sequência dia a dia, noites, deslocamentos, margens e alternativas.
+13. **Mapas e referências visuais** — mapas por grupo/base e, quando existentes, fotografias com créditos, licenças e links de origem.
+14. **Transportes internacionais e internos** — comparação porta a porta de duração, custo, conforto, frequência, bagagem, terminais e risco de conexão.
+15. **Orçamento detalhado e premissas** — custos por categoria, atrações, hospedagem, transportes, contingência, total, cenários comparáveis e nível de confiança.
 
 ### Bloco D — Preparar e controlar
 
-15. **Documentos, vistos e regras de entrada** — passaporte, vistos, trânsito, alfândega e requisitos específicos.
-16. **Segurança, saúde, cultura, contatos e contingências** — cuidados por contexto, assistência, seguro, emergências e contatos oficiais.
-17. **Fontes consultadas e itens a reconfirmar** — fontes agrupadas por assunto, data de consulta e pendências de validação.
-18. **Pendências, alternativas e decisões** — separar claramente decisões aprovadas, sugestões, hipóteses e questões em aberto.
-19. **Histórico de alterações e link de retorno ao Atlas mestre** — registrar data, escopo, arquivos relacionados e manter o link relativo vigente.
+16. **Documentos, vistos e regras de entrada** — passaporte, vistos, trânsito, alfândega e requisitos específicos.
+17. **Segurança, saúde, cultura, contatos e contingências** — cuidados por contexto, assistência, seguro, emergências e contatos oficiais.
+18. **Fontes consultadas e itens a reconfirmar** — fontes agrupadas por assunto, data de consulta e pendências de validação.
+19. **Pendências, alternativas e decisões** — separar claramente decisões aprovadas, sugestões, hipóteses e questões em aberto.
+20. **Histórico de alterações e link de retorno ao Atlas mestre** — registrar data, escopo, arquivos relacionados e manter o link relativo vigente.
 
 ### Regras de aplicação da ordem
 
@@ -412,11 +413,13 @@ Usar a ordem abaixo. Omitir uma seção somente quando ela for realmente inaplic
 - O orçamento resumido deve ser derivado da seção detalhada, com o mesmo número de viajantes, moeda, data-base e premissas. Se ainda não houver dados suficientes, apresentar faixa preliminar ou “a pesquisar”, sem falsa precisão.
 - A seção de cidades-base deve concentrar a distribuição de noites e as informações de hospedagem por base. Evitar duplicar critérios de hospedagem em seção distante; detalhes extensos podem ser subseções dessa mesma seção.
 - “Bate-voltas por cidade-base” deve vir imediatamente após “Cidades-base, noites e hospedagem por região”.
-- “Atrações por modalidade de acesso e excursões específicas” deve vir imediatamente após “Bate-voltas por cidade-base”.
-- A seção “Atrações e gastronomia por cidade ou região” deve apresentar uma síntese curta para cada cidade/base relevante. Como referência, incluir cerca de 3–5 atrações e 2–4 pratos, bebidas ou especialidades por cidade, ajustando a quantidade à importância do destino, ao tempo disponível e à oferta local; não preencher cotas artificialmente.
-- Para atrações, registrar nome, motivo da escolha, região/localização e uma nota prática relevante. Quando a sazonalidade afetar a experiência, incluir uma indicação curta da melhor época e do período a evitar, remetendo à ficha completa da atração.
-- Para gastronomia, registrar nome local, breve descrição, momento habitual de consumo e, quando possível, um ou dois locais onde experimentar.
-- Não repetir fichas completas de atrações, ingredientes, história culinária, alergênicos, horários, preços detalhados ou listas extensas de restaurantes. Incluir apenas alertas essenciais para a decisão, como sazonalidade, alergênico relevante conhecido, necessidade de reserva ou limitação de acesso.
+- “Atrações por cidade ou região” deve vir imediatamente após “Bate-voltas por cidade-base” e antes das antigas seções de excursões e referências visuais.
+- “Gastronomia e culinária local” deve ser uma seção principal independente, imediatamente após atrações por cidade/região. Não misturar pratos com fichas de atrações nem reduzir gastronomia a uma lista incidental.
+- “Atrações por modalidade de acesso e excursões específicas” passa a ser a seção 11, após a gastronomia; manter nela somente logística de acesso, modalidades, excursões e restrições operacionais.
+- A seção de atrações deve apresentar síntese curta por cidade/base relevante, como referência 3–5 atrações, sem preencher cotas artificialmente. Registrar nome, motivo da escolha, região/localização e nota prática; quando a sazonalidade afetar a experiência, indicar melhor época e período a evitar.
+- A seção gastronômica deve apresentar, como referência, 2–4 pratos, bebidas ou especialidades por cidade, ajustando à oferta e ao tempo disponível. Registrar nome local, breve descrição, contexto/ingredientes essenciais, momento habitual de consumo e, quando possível, um ou dois locais onde experimentar.
+- Ambas as seções devem obedecer ao Padrão Visual Compartilhado (`./Padrao_Visual_Compartilhado.md`): imagens relevantes, composição editorial, hierarquia visual e fichas escaneáveis. Não entregar apenas listas de nomes ou tabelas sem apelo visual quando imagens pertinentes estiverem disponíveis.
+- Não repetir fichas completas de atrações, ingredientes, história culinária, alergênicos, horários, preços detalhados ou listas extensas de restaurantes. Incluir alertas essenciais e remeter aos guias independentes.
 - Para restaurantes, só afirmar que oferecem um prato específico quando houver evidência atual do menu. Se não houver confirmação, identificar como sugestão de estabelecimento/culinária, não como oferta confirmada.
 - Quando o preço for útil e estiver disponível, apresentar apenas uma referência na moeda local e indicar se confirmado ou estimado; caso não haja dado confiável, escrever “não encontrado”.
 - Incluir meios de pagamento somente quando houver confirmação específica do estabelecimento/atração; se não houver informação, indicar “não encontrado” ou “não confirmado”, sem inferir pela prática geral do país.
@@ -428,8 +431,13 @@ Usar a ordem abaixo. Omitir uma seção somente quando ela for realmente inaplic
 
 ## 6. Padrão de linguagem e apresentação
 
+Aplicar o [Padrão Visual Compartilhado](./Padrao_Visual_Compartilhado.md) em todo documento e resposta produzidos por esta Skill. A diretriz é obrigatória também quando os guias especializados não forem acionados.
+
 - Escrever em português claro e direto.
-- Usar tabelas para comparar opções e organizar dados repetitivos.
+- Usar tabelas para comparar opções e organizar dados repetitivos, mas não substituir por tabelas as fichas visuais de atrações, pratos, hospedagens ou experiências quando fotografias ajudarem a decidir.
+- Abrir cada destino ou grupo com uma imagem representativa e usar imagens individuais junto às atrações e experiências gastronômicas prioritárias, sempre que houver imagens pertinentes e utilizáveis.
+- Usar cartões/fichas com título, fotografia, descrição curta, localização, prioridade e dados práticos; evitar blocos monótonos de tópicos e listas extensas sem hierarquia.
+- Manter atrações e gastronomia em seções separadas, com imagens e critérios próprios.
 - Usar listas de verificação para preparação e validação.
 - Identificar estimativas com expressões como “estimativa”, “faixa preliminar” ou “referência consultada em [data]”.
 - Identificar decisões com “definido” somente quando o usuário as tiver aprovado.
@@ -747,6 +755,7 @@ A Skill de planejamento continua responsável pela decisão de incluir atraçõe
 
 Os registros abaixo documentam decisões e instruções de versões anteriores. Quando uma regra histórica tiver sido substituída, prevalece o texto operacional vigente nas seções atuais desta Skill; o histórico não reativa procedimentos antigos.
 
+- **1.31 — 12/12/2026:** adotado padrão visual compartilhado; separadas as seções de atrações e gastronomia, com fichas visuais e imagens como parte da experiência de decisão; seção de excursões deslocada para depois das duas seções independentes.
 - **1.30 — 12/12/2026:** reorganizada a estrutura dos roteiros em quatro blocos — decidir, definir o formato, executar e preparar/controlar — com resumo executivo, avaliação explícita de viabilidade e orçamento resumido antes do roteiro detalhado; reforçada a indicação de melhor época e período a evitar para atrações cuja experiência seja sazonal.
 - **1.29 — 12/12/2026:** acrescentada seção resumida obrigatória de atrações e gastronomia por cidade/região em cada roteiro; definidos limites orientativos de seleção, conteúdo mínimo, confirmação de oferta em cardápios e tratamento conciso de preços e meios de pagamento, remetendo pesquisas extensas às Skills complementares.
 - **1.27 — 12/12/2026:** padronizada a identificação dos trechos do roteiro com o nome obrigatório da cidade; atração entre parênteses opcional quando a cidade funcionar como base para visitá-la, sem complemento quando a própria cidade for o atrativo.

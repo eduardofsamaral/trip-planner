@@ -6,7 +6,9 @@ Repositório oficial do projeto **Atlas Pessoal de Viagens**. Reúne um índice 
 
 1. Consulte o [Atlas Pessoal de Viagens](./docs/Atlas_Pessoal_de_Viagens_mestre.md) para ver as 14 viagens, seus estados, decisões estruturais e pendências prioritárias.
 2. Abra o [documento individual](./trips/) da viagem para consultar rota, cidades-base, noites, atrações, mapas, transportes, hospedagem, custos, documentos, segurança, contatos e fontes.
-3. Consulte a [Skill — Planejamento Inteligente de Viagens](./docs/Skill_Planejamento_Inteligente_de_Viagens.md) para regras, critérios de pesquisa e procedimentos de atualização.\n4. Use o [Guia de Atrações por Cidade](./docs/Skill_Guia_de_Atracoes_por_Cidade.md) para pesquisar atrações e o [Guia de Gastronomia Local](./docs/Skill_Guia_de_Gastronomia_Local.md) para pesquisar pratos e estabelecimentos.
+3. Consulte a [Skill — Planejamento Inteligente de Viagens](./docs/Skill_Planejamento_Inteligente_de_Viagens.md) para regras, critérios de pesquisa e procedimentos de atualização.
+4. Use o [Guia de Atrações por Cidade](./docs/Skill_Guia_de_Atracoes_por_Cidade.md) para pesquisar atrações e o [Guia de Gastronomia Local](./docs/Skill_Guia_de_Gastronomia_Local.md) para pesquisar pratos e estabelecimentos.
+5. Consulte o [Padrão Visual Compartilhado](./docs/Padrao_Visual_Compartilhado.md), obrigatório para as três Skills.
 
 **Fonte oficial:** este repositório no GitHub. Não manter cópias externas como versões operacionais paralelas.
 
@@ -34,7 +36,10 @@ A elegibilidade para comparação sazonal exige pelo menos 7 dos 9 critérios n�
 │   └── painel-viagens.svg
 ├── docs/
 │   ├── Atlas_Pessoal_de_Viagens_mestre.md
-│   └── Skill_Planejamento_Inteligente_de_Viagens.md
+│   ├── Skill_Planejamento_Inteligente_de_Viagens.md
+│   ├── Skill_Guia_de_Atracoes_por_Cidade.md
+│   ├── Skill_Guia_de_Gastronomia_Local.md
+│   └── Padrao_Visual_Compartilhado.md
 ├── scripts/
 │   └── generate_dashboard.py
 ├── tests/
@@ -44,7 +49,9 @@ A elegibilidade para comparação sazonal exige pelo menos 7 dos 9 critérios n�
 
 - **README:** entrada e orientação de navegação.
 - **Atlas:** índice, estados, decisões estruturais e pendências prioritárias.
-- **Skill de Planejamento:** regras gerais e método de trabalho.\n- **Guias de Atrações e Gastronomia:** metodologias independentes de pesquisa por cidade, reutilizáveis fora do projeto.
+- **Skill de Planejamento:** regras gerais, método de trabalho e integração visual.
+- **Guias de Atrações e Gastronomia:** pesquisas independentes, com apresentação visual obrigatória.
+- **Padrão Visual Compartilhado:** identidade editorial e regras comuns de imagens, fichas, mapas, créditos e acessibilidade.
 - **Documento individual:** fonte principal de todas as informações específicas da viagem.
 
 ## Índice dos roteiros
