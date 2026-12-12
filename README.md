@@ -24,8 +24,8 @@ Cada roteiro recebe um ponto por dimensão documentada, totalizando dez pontos:
 2. Cidades-base e noites: seção de bases e referência explícita a noites.
 3. Atrações e passeios: seção própria de atrações, passeios, visitas ou prioridades.
 4. Transporte e deslocamentos: seção própria de transporte, deslocamentos ou logística.
-5. Voos desde/para a origem configurada na Skill: seção de voos/passagens/entrada/saída internacional e referência à origem vigente.
-6. Época e comparação sazonal: seção dedicada de comparação sazonal, comparação de janelas ou comparação de períodos.
+5. Voos de entrada/saída: seção de voos/passagens/entrada/saída internacional com código IATA de aeroporto no próprio contexto. O painel verifica a presença do código; a conferência de que ele corresponde à origem/retorno configurados continua sendo uma validação de conteúdo do roteiro.
+6. Época e comparação sazonal: seção dedicada de comparação sazonal, comparação de janelas ou comparação de períodos. A elegibilidade para produzir essa comparação é calculada separadamente, sem contar este sexto critério.
 7. Orçamento com valores: seção de orçamento/custos com valores monetários.
 8. Hospedagem: seção de hospedagem/acomodação/hotéis com referência a quarto, privacidade ou noites.
 9. Documentos e segurança: evidência de seção sobre documentos/visto/passaporte e também de seção sobre segurança/emergência/cuidados/cultura.
@@ -33,7 +33,7 @@ Cada roteiro recebe um ponto por dimensão documentada, totalizando dez pontos:
 
 **Faixas:** inicial (0–4), parcial (5–7) e avançado (8–10). Os critérios são verificações estruturais automáticas, não uma avaliação da qualidade, viabilidade, atualidade ou aprovação do roteiro. A classificação pode mudar quando o documento é atualizado; não representa reserva ou confirmação da viagem.
 
-O frontmatter contém somente os campos de identificação `trip_id` e `trip_name`. O nível não é preenchido manualmente. O gerador exige exatamente 14 arquivos Markdown, IDs únicos e contínuos de 01 a 14. Para validar sem alterar o SVG, execute `python3 scripts/generate_dashboard.py --check`. Os testes automatizados podem ser executados com `python3 -m unittest discover -s tests -v`.
+O frontmatter contém somente os campos de identificação `trip_id` e `trip_name`. O nível não é preenchido manualmente. A elegibilidade para a comparação sazonal exige pelo menos 7 dos 9 critérios não sazonais; o critério sazonal não pode contar para sua própria elegibilidade. O gerador exige exatamente 14 arquivos Markdown, IDs únicos e contínuos de 01 a 14. Para validar sem alterar o SVG, execute `python3 scripts/generate_dashboard.py --check`. Os testes automatizados podem ser executados com `python3 -m unittest discover -s tests -v`.
 
 ## Objetivos do repositório
 
@@ -91,15 +91,13 @@ Estas regras resumem os princípios que devem orientar toda alteração. A Skill
 ### Sazonalidade e orçamento
 
 9. Escolher a estação principal com base nas atrações prioritárias e na experiência desejada, não apenas por preferência genérica.
-10. A comparação sazonal completa entre período principal e alternativo só é obrigatória para viagens com nota de completude **igual ou superior a 7/10**, conforme a Skill. Abaixo disso, registrar apenas alertas sazonais indispensáveis à viabilidade e deixar a comparação completa pendente. Preservar a estação principal e decisões já aprovadas.
+10. A comparação sazonal completa entre período principal e alternativo só é obrigatória quando a viagem atingir **7/9 pontos nos critérios não sazonais** do painel. O critério sazonal fica fora desse cálculo para evitar circularidade. Abaixo disso, registrar apenas alertas sazonais indispensáveis à viabilidade e deixar a comparação completa pendente. Preservar a estação principal e decisões já aprovadas.
 11. Derivar o ano-base do orçamento segundo a regra da Skill: registrar a data da análise, a janela recomendada, o ano-base e a justificativa. Respeitar datas/anos previamente aprovados.
 12. Separar fatos confirmados, estimativas, hipóteses, recomendações e pontos que precisam ser reconfirmados. Preços, horários, transportes, vistos, regras de entrada, segurança e disponibilidade exigem pesquisa atualizada.
 
 ### Cálculo de deslocamentos aéreos
 
-- Para todo voo, considerar o tempo entre o centro/hospedagem e o aeroporto de partida, a antecedência necessária para check-in, despacho, segurança, imigração e embarque, o voo/conexões, o desembarque e o trajeto do aeroporto de chegada até o centro/hospedagem.
-- Consultar as recomendações e os horários-limite atuais da companhia aérea e do aeroporto. Se não houver orientação disponível, usar como estimativa provisória 2 horas antes de voos domésticos e 3 horas antes de voos internacionais; aumentar a margem conforme aeroporto, temporada, bagagem, controles e complexidade da viagem.
-- Comparar modais usando o tempo completo porta a porta. Para voos, somar hospedagem/centro→aeroporto, antecedência oficial (ou estimativa provisória de 2h doméstico/3h internacional quando não houver orientação), voo/conexões, desembarque/bagagem e aeroporto→hospedagem. Comparar com o percurso completo dos modais não aéreos. Quando a diferença total for de até 2 horas, preferir o não aéreo se seguro, confiável e operacionalmente viável; acima disso, recomendar avião somente se houver vantagem global clara em tempo, custo, frequência, conforto e risco.
+- Aplicar integralmente os critérios porta a porta da **Etapa 5 da Skill**, referência operacional única para essa comparação. Em resumo: incluir acesso ao aeroporto, antecedência oficial (ou estimativa provisória de 2h para voos domésticos e 3h para internacionais quando não houver orientação), voo/conexões, desembarque/bagagem e trajeto final; comparar com o percurso completo dos modais não aéreos. Se a diferença total for de até 2 horas, preferir o não aéreo quando seguro e viável. Consultar a Skill para critérios, exceções e margens detalhadas.
 
 
 ### Documentação e preservação
@@ -156,9 +154,9 @@ Não usar “reservado” como sinônimo de “planejado”.
 
 ## Histórico e cópias de segurança
 
-- Usar commits pequenos e descritivos.
-- Não sobrescrever uma versão relevante sem que o histórico do Git preserve a alteração anterior.
-- Para revisões grandes, abrir branch e pull request para facilitar comparação.
+- Usar commits pequenos e descritivos; o histórico do GitHub preserva versões e permite comparar ou recuperar alterações.
+- Para revisões grandes, trabalhar em branch e Pull Request; não editar diretamente a `main`.
+- Manter periodicamente uma cópia de recuperação independente do repositório em local seguro e com acesso restrito. Essa cópia é apenas contingência: **não é fonte operacional nem deve ser editada para continuar o planejamento**. Qualquer recuperação deve ser comparada com a `main` atual e proposta por Pull Request.
 - Se o repositório for privado, revisar cuidadosamente quem tem acesso. Não incluir dados pessoais sensíveis, números de documentos, localizadores de reserva, senhas ou credenciais.
 
 ## Licenças e conteúdo de terceiros
