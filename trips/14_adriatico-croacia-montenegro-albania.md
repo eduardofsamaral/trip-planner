@@ -1,9 +1,9 @@
 ---
 trip_id: "14"
-trip_name: "Adriático e Bálcãs Ocidentais — Albânia, Montenegro, Croácia e Eslovênia; Veneza opcional"
+trip_name: "Adriático e Bálcãs Ocidentais — Albânia, Montenegro, Croácia, Eslovênia e Veneza"
 ---
 
-# Viagem 14 — Adriático e Bálcãs Ocidentais: Albânia, Montenegro, Croácia e Eslovênia; Veneza opcional
+# Viagem 14 — Adriático e Bálcãs Ocidentais: Albânia, Montenegro, Croácia, Eslovênia e Veneza
 
 > Documento individual do Atlas Pessoal de Viagens. Origem e retorno padrão: Recife (REC). Limite absoluto: 30 dias corridos, incluindo voos, conexões, fronteiras e deslocamentos. Status: **roteiro em desenvolvimento**. Nenhuma passagem, hospedagem ou excursão reservada.
 
@@ -11,29 +11,29 @@ trip_name: "Adriático e Bálcãs Ocidentais — Albânia, Montenegro, Croácia 
 
 ## 1. Identificação da viagem
 
-- **Agrupamento:** Albânia, Montenegro, Croácia e Eslovênia; Veneza permanece como extensão turística e/ou ponto de saída internacional em avaliação.
+- **Agrupamento:** Albânia, Montenegro, Croácia e Eslovênia, com duas noites turísticas em Veneza ao final da rota.
 - **Objetivo:** combinar cidades históricas, paisagens costeiras e patrimônio natural do Adriático e dos Bálcãs Ocidentais, com sequência geográfica contínua e deslocamentos prioritariamente em transporte público.
 - **Viajantes de referência:** 2 adultos, padrão configurável do projeto.
 - **Origem e retorno:** Recife (REC).
 - **Limite:** até 30 dias corridos porta a porta, incluindo voos, conexões, fronteiras e deslocamentos.
 - **Transporte preferencial:** ônibus e trem primeiro; ferry quando houver serviço útil e confiável. Não substituir transporte público por transfer privado apenas por conveniência. Transfer privado só será considerado se não houver alternativa pública viável ou se a diferença de segurança/risco justificar o custo.
 - **Hospedagem:** quarto e banheiro privativos dentro da unidade, localização prática e segura, conforto intermediário, limpeza e avaliações recentes. Não reduzir esses critérios para acomodar o orçamento.
-- **Estado:** roteiro em desenvolvimento; a ordem invertida foi priorizada pelo usuário, mas datas, voos, aeroporto de saída, noites opcionais e reservas continuam pendentes.
-- **Decisões de planejamento já orientadas pelo usuário:** começar por Tirana; seguir Tirana → Shkodër → Kotor → Dubrovnik → Split → Zadar → Ljubljana; manter transporte público como preferência; Zadar passa a três noites com Plitvice como bate-volta; retirar Zagreb da rota-base; reconsiderar Veneza separadamente como turismo e aeroporto de saída.
+- **Estado:** roteiro em desenvolvimento; a ordem invertida e duas noites turísticas em Veneza foram definidas como premissas de planejamento. Datas, voos, aeroporto de saída e reservas continuam pendentes.
+- **Decisões de planejamento já orientadas pelo usuário:** começar por Tirana; seguir Tirana → Shkodër → Kotor → Dubrovnik → Split → Zadar → Ljubljana → Veneza; manter transporte público como preferência; Zadar passa a três noites com Plitvice como bate-volta; retirar Zagreb da rota-base; reservar duas noites turísticas para Veneza.
 - **Alternativa preservada:** a sequência anterior com entrada por Veneza e saída por Tirana fica registrada como alternativa histórica, não como cenário prioritário atual.
 
 ## 2. Rota e duração
 
-**Sequência prioritária em estudo:** Recife → Tirana → Shkodër → Kotor → Dubrovnik → Split → Zadar (bate-volta a Plitvice) → Ljubljana → possível Veneza → Recife.
+**Sequência prioritária em estudo:** Recife → Tirana → Shkodër → Kotor → Dubrovnik → Split → Zadar (bate-volta a Plitvice) → Ljubljana → Veneza (duas noites turísticas) → Recife.
 
 - **Entrada prioritária:** Tirana (TIA), com voo desde Recife e conexão internacional a pesquisar; não há voo direto REC–TIA.
-- **Saída internacional:** ainda não escolhida. Comparar Ljubljana (LJU), Veneza (VCE), Zagreb (ZAG) e Milão Malpensa (MXP), considerando voo completo até Recife e acesso por transporte público.
+- **Saída internacional:** VCE é o aeroporto de referência por coerência com as duas noites turísticas em Veneza. Comparar LJU, ZAG e MXP somente se a vantagem total de voo compensar o deslocamento adicional desde Veneza; considerar o percurso completo até Recife.
 - **Bases centrais:** 17 noites em sete bases: Tirana (2), Shkodër (2), Kotor (3), Dubrovnik (3), Split (2), Zadar (3) e Ljubljana (2).
-- **Veneza:** 0–2 noites opcionais. Uma noite pode funcionar como pernoite técnica antes de um voo por VCE; duas noites permitem uma visita turística com um dia completo. Não está confirmada como cidade-base.
-- **Total de hospedagem em estudo:** 17 noites centrais; até 19 se forem incluídas duas noites em Veneza ou se as noites forem redistribuídas após a comparação final. O antigo total de 19 noites não deve ser tratado como fechado.
+- **Veneza:** duas noites turísticas definidas pelo usuário, com um dia completo para a cidade; não são apenas pernoite técnica. VCE é o aeroporto de saída de referência, sujeito à comparação final de voos.
+- **Total de hospedagem em estudo:** 19 noites planejadas — 17 noites nas sete bases centrais e duas noites turísticas em Veneza. A duração porta a porta depende dos voos reais e não pode ultrapassar 30 dias.
 - **Zagreb:** retirada da sequência e sem visita/pernoite planejados. Só poderá reaparecer como aeroporto alternativo se a comparação de voos justificar.
 - **Duração porta a porta:** precisa ser recalculada depois de escolher aeroporto de saída e combinar os voos reais. O calendário anterior de 22–24 dias correspondia à sequência oposta e está supersedido. O teto absoluto de 30 dias permanece.
-- **Ritmo:** sete bases centrais e seis mudanças de hospedagem, mais eventual deslocamento a Veneza. A distribuição deve ser reavaliada após a confirmação do ônibus Zadar–Ljubljana e da solução aérea final.
+- **Ritmo:** oito bases e sete mudanças de hospedagem, incluindo Veneza ao final. A distribuição deve ser reavaliada após a confirmação do ônibus Zadar–Ljubljana e da solução aérea final.
 
 **Regra de contagem:** o dia de saída de Recife é o Dia 1; conexões, noites técnicas, deslocamentos terrestres, fronteiras e retorno a Recife entram na contagem. Não aprovar datas até comprovar que a viagem completa cabe em 30 dias.
 
@@ -79,17 +79,17 @@ trip_name: "Adriático e Bálcãs Ocidentais — Albânia, Montenegro, Croácia 
 | 5 | Split | Croácia | 2 | Centro histórico e costa central |
 | 6 | Zadar | Croácia | 3 | Centro histórico, costa norte da Dalmácia e bate-volta a Plitvice |
 | 7 | Ljubljana | Eslovênia | 2 | Centro histórico; Bled opcional |
-|  | **Total central** |  | **17** | Veneza não está incluída neste total |
+| 8 | Veneza | Itália | 2 | Visita turística com um dia completo; saída de referência por VCE |\n|  | **Total planejado** |  | **19** | 17 noites centrais + 2 noites em Veneza |
 
-### Veneza — extensão opcional
-- **0 noites:** saída por LJU, ZAG ou outro aeroporto, se a combinação aérea for competitiva.
-- **1 noite:** pernoite técnica em Mestre/Veneza antes de embarcar por VCE; visita breve, sem tratar como dia turístico completo.
-- **2 noites:** inclusão turística com um dia inteiro para Veneza, seguida de voo de retorno por VCE.
-- A escolha deve depender da comparação entre tarifa aérea, tempo e custo do ônibus Ljubljana–VCE, hospedagem e interesse em visitar Veneza.
+### Veneza — duas noites turísticas definidas
+- **Duas noites:** cenário-base definido pelo usuário, com um dia inteiro para explorar o centro histórico, canais e bairros.
+- **Chegada:** deslocamento de Ljubljana a Veneza/Mestre por ônibus, sujeito à confirmação de horários e terminal.
+- **Saída:** VCE é o aeroporto de referência; LJU, ZAG e MXP permanecem como alternativas apenas se apresentarem vantagem total relevante, já descontados deslocamento, tempo e eventual hospedagem adicional.
+- Zero ou uma noite deixam de ser o cenário-base e só poderão voltar como alternativas mediante nova decisão do usuário.
 
 ### Critérios de hospedagem por base
 
-A seleção de propriedades não foi concluída. Não reaproveitar automaticamente os valores da versão anterior: a distribuição de noites e a cidade final mudaram. O orçamento de hospedagem será recalculado depois de decidir se Veneza entra e por quantas noites.
+A seleção de propriedades não foi concluída. Não reaproveitar automaticamente os valores da versão anterior: a distribuição de noites e a cidade final mudaram. O orçamento de hospedagem será recalculado considerando duas noites turísticas em Veneza.
 
 | Base | Área a pesquisar | Observações |
 |---|---|---|
@@ -100,7 +100,7 @@ A seleção de propriedades não foi concluída. Não reaproveitar automaticamen
 | Split | Centro histórico ampliado ou área bem conectada | Avaliar escadas, ruído e distância da rodoviária |
 | Zadar | Centro histórico ou área próxima com acesso simples | Verificar acesso com malas e conexão com a rodoviária |
 | Ljubljana | Centro ou entorno caminhável da estação/centro | Priorizar acesso simples à rodoviária e ao transporte para o aeroporto |
-| Veneza (opcional) | Mestre junto à estação/ônibus ou área bem conectada de Veneza | Comparar custo/tempo até VCE; uma noite técnica não exige hospedagem cara no centro histórico |
+| Veneza | Cannaregio, Santa Croce ou Mestre bem conectada | Duas noites turísticas; comparar custo/tempo até VCE e acesso aos bairros centrais |
 
 Antes de incluir qualquer propriedade na shortlist final, confirmar: quarto e banheiro privativos dentro da unidade; preço total para duas pessoas e todas as noites com impostos/taxas; cancelamento; nota, volume e recência de avaliações; endereço e percurso real até transporte/atrações; check-in; guarda de bagagem; climatização conforme estação. Não tratar nome de estabelecimento como opção aprovada sem essa verificação.
 
@@ -186,16 +186,16 @@ A Arriva publica ligações entre Zadar e Plitvice e indica duração média em 
 - Bled é opcional e deve ser mantido somente se houver tempo útil suficiente no bate-volta.
 - Não acrescentar Bohinj ao mesmo dia sem revisar o esforço e os horários.
 
-### Veneza — visita opcional, não passagem obrigatória
+### Veneza — duas noites turísticas no roteiro-base
 - Centro histórico, canais e bairros de Cannaregio, San Polo e Dorsoduro.
 - Praça e Basílica de São Marcos e Palácio Ducal, conforme interesse e disponibilidade.
 - Grande Canal e pontes; vaporetto como transporte e experiência urbana.
-- Duas noites permitem um dia inteiro de visita; uma noite deve ser tratada principalmente como pernoite técnica para embarque em VCE.
-- A inclusão depende da comparação entre turismo, tarifa aérea e deslocamento público desde Ljubljana.
+- Duas noites foram definidas como duração turística ideal pelo usuário, com um dia inteiro de visita; não são apenas pernoite técnica.
+- A inclusão no roteiro-base está decidida; hospedagem e voo por VCE ainda dependem de cotação e validação logística.
 
 ## 8. Roteiro diário de referência
 
-**Calendário terrestre prioritário — 17 noites centrais**, contando as bases desde a chegada a Tirana. A sequência inversa está priorizada; o calendário aéreo completo e a última cidade ainda dependem da pesquisa de voos. Veneza pode acrescentar zero, uma ou duas noites. A duração porta a porta será recalculada e deverá permanecer abaixo de 30 dias.
+**Calendário terrestre prioritário — 19 noites planejadas**, sendo 17 noites nas sete bases centrais e duas noites turísticas em Veneza. A sequência invertida está priorizada; o calendário aéreo completo e a confirmação do voo de saída ainda dependem de pesquisa. A duração porta a porta será recalculada e deverá permanecer abaixo de 30 dias.
 
 | Dia | Base/noite | Manhã | Tarde | Noite / deslocamento |
 |---:|---|---|---|---|
@@ -217,15 +217,14 @@ A Arriva publica ligações entre Zadar e Plitvice e indica duração média em 
 | 16 | Zadar | Centro histórico, orla e tempo livre | Preparação para transferência longa | Zadar — noite 3 |
 | 17 | Ljubljana | Ônibus Zadar–Ljubljana; serviço direto quando disponível, sem troca de veículo | Chegada e check-in; chegada pode ser tardia conforme grade | Ljubljana — noite 1 |
 | 18 | Ljubljana | Centro histórico ou bate-volta a Bled | Tempo livre | Ljubljana — noite 2 |
-| 19 | A definir | Se VCE: ônibus público Ljubljana–aeroporto de Veneza (cerca de 3h25 nos horários consultados); se LJU/ZAG/MXP: acesso ao aeroporto escolhido | Pernoite técnica ou visita, conforme escolha | Veneza opcional — noite 1, se aplicável |
-| 20 | A definir | Se Veneza turística: dia completo na cidade; se apenas técnica: embarque conforme voo | Retorno internacional ou segunda noite em Veneza | Veneza — noite 2, somente se escolhida |
+| 19 | Veneza | Ônibus público Ljubljana–Veneza/Mestre, sujeito a horário e terminal | Check-in e passeio leve pelo bairro | Veneza — noite 1 |
+| 20 | Veneza | Dia completo: São Marcos, Palácio Ducal ou bairros históricos conforme interesse | Grande Canal, Cannaregio, San Polo ou Dorsoduro | Veneza — noite 2 |
 | 21+ | Em trânsito/Recife | Voo(s) de retorno | Conexão(ões) | Chegada a Recife; dia final a confirmar |
 
-### Cenários de fechamento
-- **Sem Veneza:** 17 noites centrais; comparar saída por LJU e ZAG e verificar se o voo protegido permite retorno sem pernoite técnica adicional.
-- **Veneza técnica:** 17 noites centrais + uma noite em Mestre/Veneza antes de VCE; não contar como dia turístico completo.
-- **Veneza turística:** 17 noites centrais + duas noites em Veneza; acrescenta um dia inteiro de turismo e utiliza VCE como aeroporto de saída.
-- **Limite:** não fixar a duração porta a porta até haver datas e voos completos. Somar todos os dias de conexão, noite técnica e retorno a Recife; nunca ultrapassar 30 dias.
+### Cenário-base e limite
+- **Cenário-base:** 17 noites centrais + duas noites turísticas em Veneza, com um dia inteiro de visita; VCE é o aeroporto de saída de referência.
+- **Alternativas aeroportuárias:** LJU, ZAG e MXP só permanecem na comparação se a vantagem aérea compensar o deslocamento desde Veneza e eventual noite técnica.
+- **Limite:** não fixar a duração porta a porta até haver datas e voos completos. Somar todos os dias de conexão, deslocamentos e retorno a Recife; nunca ultrapassar 30 dias.
 
 O antigo calendário de 22 dias com entrada em Veneza e saída por Tirana está supersedido como cenário prioritário. Ele permanece apenas no histórico da evolução do roteiro.
 
@@ -290,7 +289,7 @@ O antigo calendário de 22 dias com entrada em Veneza e saída por Tirana está 
 
 ### Escopo que precisa ser recalculado
 - Duas pessoas, com quarto e banheiro privativos dentro da unidade.
-- 17 noites centrais nas sete bases, mais 0–2 noites opcionais em Veneza ou redistribuídas após decisão.
+- 19 noites planejadas: 17 noites centrais nas sete bases + duas noites turísticas em Veneza.
 - Alimentação calculada pelo número real de dias porta a porta, não pelo antigo intervalo de 24–28 dias.
 - Voos open-jaw REC–TIA e saída por LJU, VCE, ZAG ou MXP.
 - Transporte público entre todas as bases, incluindo bate-volta Zadar–Plitvice e Zadar–Ljubljana; não incluir transfer privado como padrão.
@@ -300,7 +299,7 @@ O antigo calendário de 22 dias com entrada em Veneza e saída por Tirana está 
 ### Comparação aérea pendente
 A comparação deve usar datas equivalentes, mesma franquia de bagagem e bilhete protegido sempre que possível. Registrar tarifa total para o casal, número de escalas, tempo porta a porta, necessidade de pernoite técnica e custo/tempo de acesso ao aeroporto desde Ljubljana.
 
-**Não transportar automaticamente as faixas anteriores para esta configuração.** Recalcular depois de confirmar se Veneza será turismo, pernoite técnica ou ficará fora da viagem. Nenhuma cotação ou reserva foi feita nesta revisão.
+**Não transportar automaticamente as faixas anteriores para esta configuração.** Recalcular considerando duas noites turísticas em Veneza, os voos REC–TIA e o retorno por VCE (com LJU/ZAG/MXP apenas como comparativos). Nenhuma cotação ou reserva foi feita nesta revisão.
 
 ## 12. Documentos, vistos e regras de entrada
 
@@ -426,7 +425,7 @@ O número **112** é indicado para emergências na Itália, Eslovênia, Croácia
 - [x] Zadar com três noites para acomodar o parque e a cidade.
 - [x] Ljubljana com duas noites centrais.
 - [x] Setembro/2027 mantido como janela principal de pesquisa; maio–junho/2027 como alternativa.
-- [ ] Veneza como turismo e/ou aeroporto de saída — em comparação, ainda não decidido.
+- [x] Duas noites turísticas em Veneza definidas pelo usuário como premissa de planejamento; VCE passa a ser o aeroporto de saída de referência, ainda sujeito à cotação.
 - [ ] Aeroporto final de retorno — em comparação, ainda não decidido.
 
 ### Pendências prioritárias
@@ -434,7 +433,7 @@ O número **112** é indicado para emergências na Itália, Eslovênia, Croácia
 - [ ] Verificar a grade de setembro/2027 do ônibus direto Zadar–Ljubljana e escolher uma partida que não imponha chegada inconveniente.
 - [ ] Validar um dia útil para o bate-volta Zadar–Plitvice, com ônibus de ida e volta no mesmo dia antes de comprar ingresso.
 - [ ] Comparar LJU, VCE, ZAG e MXP para o retorno a Recife, incluindo transporte público até cada aeroporto, duração porta a porta, escalas, bilhete protegido e preço para duas pessoas.
-- [ ] Decidir se Veneza terá zero noites, uma noite técnica ou duas noites turísticas.
+- [ ] Comparar voos de saída por VCE com LJU, ZAG e MXP, incluindo o custo/tempo do deslocamento desde Veneza.
 - [ ] Confirmar horários e tempo real de fronteira em Shkodër–Kotor, Kotor–Dubrovnik e demais trechos internacionais.
 - [ ] Confirmar ferry Split–Dubrovnik e manter ônibus como alternativa.
 - [ ] Cotar hospedagem em todas as bases com quarto/banheiro privativos, preço total e avaliação recente.
@@ -446,12 +445,12 @@ O número **112** é indicado para emergências na Itália, Eslovênia, Croácia
 
 ### Alternativas em comparação, não aprovadas
 - Saída por LJU, VCE, ZAG ou MXP.
-- Veneza como visita turística de duas noites, pernoite técnica de uma noite ou fora do roteiro.
+- Reduzir Veneza para uma noite ou excluí-la somente se a comparação aérea/logística demonstrar incompatibilidade relevante e após nova decisão do usuário.
 - Ajustar uma noite adicional em Ljubljana caso Veneza seja excluída e o ritmo/voo justifique.
 - Ferry Split–Dubrovnik em vez de ônibus.
 - Excursões opcionais e redistribuição final de noites.
 
-**Nenhuma reserva foi feita. A sequência invertida é a prioridade de planejamento, mas o aeroporto de retorno, a inclusão turística de Veneza e as datas continuam pendentes.**
+**Nenhuma reserva foi feita. A sequência invertida e duas noites turísticas em Veneza são premissas definidas pelo usuário; o aeroporto de retorno, as datas, os voos e o calendário porta a porta continuam pendentes.**
 
 ## 16. Histórico de alterações e link de retorno ao Atlas mestre
 
@@ -462,5 +461,6 @@ O número **112** é indicado para emergências na Itália, Eslovênia, Croácia
 - **11/12/2026 — revisão e complementação documental:** reorganizadas as informações segundo a estrutura de 16 seções da Skill; incluídos roteiro diário de referência, comparativo sazonal, detalhes de transporte e conexões, orientação preliminar de documentos, contatos de emergência com fontes, pendências priorizadas e distinção explícita entre premissas, alternativas e decisões. Atualizados links e referências pesquisadas. A distribuição de 19 noites e as bases foram preservadas; não houve reserva nem aprovação de alternativa.
 - **11/12/2026 — revisão do calendário e dos transportes:** substituída a estimativa genérica de 24–28 dias por calendário-base de 22 dias e envelope de 22–24 dias, com contagem inclusiva REC–VCE / TIA–MAD–REC. Reorganizado o roteiro diário para destacar as 19 noites-base e a noite técnica em Madrid. Cruzados os padrões publicados W45271 e IB139; terça/quarta ou quinta/sexta são as combinações preferenciais, enquanto sábado pode exigir duas noites em Madrid. Atualizadas as durações/referências de ônibus, trem e ferry e destacadas as pendências críticas Plitvice–Zadar, Split–Dubrovnik e Kotor–Shkodër. A rota e as nove bases foram preservadas; nenhuma data, voo ou transporte foi reservado.
 - **12/12/2026 — inversão priorizada e revisão da etapa norte:** por orientação do usuário, a sequência prioritária passa a começar em Tirana e seguir Shkodër → Kotor → Dubrovnik → Split → Zadar → Ljubljana. Transporte público permanece prioritário. Plitvice deixa de ter pernoite e passa a ser bate-volta de ônibus desde Zadar; Zadar recebe três noites. Zagreb é retirada da rota-base. Veneza deixa de ser parada obrigatória e passa a ser comparada separadamente como turismo (0–2 noites) e aeroporto de saída. A rota anterior fica preservada como alternativa histórica. O orçamento e o calendário porta a porta anteriores ficam suspensos até recalcular voos, noites e aeroporto. Nenhuma reserva foi feita.
+- **12/12/2026 — decisão sobre Veneza:** o usuário definiu duas noites turísticas como duração ideal para a etapa final da Viagem 14. O roteiro passa a considerar 19 noites planejadas (17 noites centrais + duas em Veneza), com um dia completo de visita e VCE como aeroporto de saída de referência. A comparação com LJU, ZAG e MXP permanece apenas para avaliar eventual vantagem total de voo e logística. Orçamento e calendário porta a porta serão recalculados com essa configuração; nenhuma reserva foi feita.
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
