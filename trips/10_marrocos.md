@@ -78,6 +78,8 @@ A galeria acompanha a sequência do roteiro: Marrakech, travessia do deserto, pa
 ### Navegação por cidade/região
 
 - [9. Atrações por cidade ou região](#9-atrações-por-cidade-ou-região)
+- [10. Gastronomia e culinária local](#10-gastronomia-e-culinária-local)
+- [11. Atrações por modalidade de acesso e excursões específicas](#11-atrações-por-modalidade-de-acesso-e-excursões-específicas)
 - [Marrakech](#marrakech)
 - [Circuito do Atlas e Saara](#circuito-do-atlas-e-saara)
 - [Fez e arredores](#fez-e-arredores)
