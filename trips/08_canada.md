@@ -12,6 +12,27 @@ trip_name: "Canadá"
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
+## Galeria de abertura — Canadá: Quebec e Ontário
+
+A seleção reúne as duas cidades históricas do Quebec e a etapa urbana de Ontário, com uma imagem de apoio para as Cataratas do Niágara.
+
+![Panorama urbano de Montreal, no Quebec](https://commons.wikimedia.org/wiki/Special:FilePath/Montreal,_Quebec_skyline.jpg?width=1200)
+
+*Montreal, principal base cultural francófona do roteiro — fotografia de Quintin Soloviev, [origem](https://commons.wikimedia.org/wiki/File:Montreal,_Quebec_skyline.jpg), licença CC BY 4.0. Consulta: 12/12/2026.*
+
+![Centro histórico e skyline de Quebec City](https://commons.wikimedia.org/wiki/Special:FilePath/Quebec_City_skyline_10.jpg?width=1200)
+
+*Quebec City destaca o patrimônio histórico e a paisagem do rio São Lourenço — fotografia de Hayden Soloviev, [origem](https://commons.wikimedia.org/wiki/File:Quebec_City_skyline_10.jpg), licença CC BY 4.0. Consulta: 12/12/2026.*
+
+![Skyline de Toronto, etapa urbana de Ontário](https://commons.wikimedia.org/wiki/Special:FilePath/Toronto-skyline.jpg?width=1200)
+
+*Toronto representa a extensão de Ontário no agrupamento — fotografia de Daynarama, [origem](https://commons.wikimedia.org/wiki/File:Toronto-skyline.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+![Cataratas do Niágara vistas da área turística](https://commons.wikimedia.org/wiki/Special:FilePath/NiagaraFallsSkylon.jpg?width=1200)
+
+*Niagara Falls ilustra o bate-volta previsto desde Toronto — fotografia de Cimosteve, [origem](https://commons.wikimedia.org/wiki/File:NiagaraFallsSkylon.jpg), licença CC0 1.0. Consulta: 12/12/2026.*
+
+
 
 ## Visão rápida da viagem
 
