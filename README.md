@@ -4,7 +4,7 @@ Repositório de preservação e continuidade do **Atlas Pessoal de Viagens**. Re
 
 > **Ponto de partida:** consulte primeiro o [Atlas Pessoal de Viagens — documento mestre](./docs/Atlas_Pessoal_de_Viagens_mestre.md). As regras completas de trabalho estão em [Skill — Planejamento Inteligente de Viagens](./docs/Skill_Planejamento_Inteligente_de_Viagens.md).
 >
-> **Fonte da verdade:** este repositório, branch `main`, é a versão oficial. A Library do ChatGPT é cópia de trabalho/consulta e deve ser sincronizada a partir do GitHub.
+> **Fonte da verdade:** este repositório no GitHub é a única fonte oficial e operacional. A Skill define os parâmetros configuráveis que orientam o Atlas e todos os roteiros.
 
 ## Painel visual de acompanhamento
 
@@ -12,7 +12,7 @@ Repositório de preservação e continuidade do **Atlas Pessoal de Viagens**. Re
 
 O painel resume a completude documental dos 14 roteiros por critérios objetivos. Os metadados de identificação ficam no frontmatter YAML no início de cada arquivo em `trips/`; a pontuação e a faixa são calculadas diretamente do conteúdo desses documentos.
 
-A atualização do painel é **exclusivamente manual**: não há execução por commit, agendamento ou outro gatilho automático. Para atualizar, acesse **Actions → Atualizar painel de viagens → Run workflow**. O fluxo compara o SVG produzido e só cria commit se houver diferença.
+A atualização do painel é **exclusivamente manual**: não há execução por commit, agendamento ou outro gatilho automático. Para atualizar, acesse **Actions → Atualizar painel de viagens → Run workflow**. O workflow gera o SVG e abre ou atualiza um Pull Request para revisão; não grava diretamente na `main` nem mescla automaticamente.
 
 **Importante:** não existe uma tabela paralela de status. O gerador lê os 14 documentos, valida IDs e metadados e calcula a classificação. A execução manual consome minutos de GitHub Actions somente quando acionada e continua sujeita à franquia e às regras de cobrança do plano.
 
@@ -24,7 +24,7 @@ Cada roteiro recebe um ponto por dimensão documentada, totalizando dez pontos:
 2. Cidades-base e noites: seção de bases e referência explícita a noites.
 3. Atrações e passeios: seção própria de atrações, passeios, visitas ou prioridades.
 4. Transporte e deslocamentos: seção própria de transporte, deslocamentos ou logística.
-5. Voos desde/para Recife: seção de voos/passagens/entrada/saída internacional e referência a REC.
+5. Voos desde/para a origem configurada na Skill: seção de voos/passagens/entrada/saída internacional e referência à origem vigente.
 6. Época e comparação sazonal: seção dedicada de comparação sazonal, comparação de janelas ou comparação de períodos.
 7. Orçamento com valores: seção de orçamento/custos com valores monetários.
 8. Hospedagem: seção de hospedagem/acomodação/hotéis com referência a quarto, privacidade ou noites.
@@ -76,8 +76,8 @@ Estas regras resumem os princípios que devem orientar toda alteração. A Skill
 
 ### Regras de duração e rota
 
-1. **Todas as viagens começam e terminam em Recife (REC).**
-2. **Limite absoluto de 30 dias corridos por viagem**, contando saída de Recife, voos, conexões, deslocamentos internos e retorno a Recife.
+1. **Origem e retorno:** aplicar o parâmetro configurado na Skill; o padrão atual é Recife (REC), mas pode ser substituído explicitamente para uma viagem.
+2. **Duração máxima:** aplicar o limite configurado na Skill; o padrão atual é 30 dias corridos porta a porta, incluindo voos, conexões, deslocamentos internos e retorno à origem configurada.
 3. Priorizar ritmo confortável, bases regionais e rotas geograficamente coerentes; evitar trocas excessivas de hospedagem e retornos desnecessários.
 4. Não agrupar destinos apenas por proximidade no mapa: considerar conexões, fronteiras, tempo porta a porta, sazonalidade e esforço.
 5. Não transformar sugestões em decisões, reservas ou viagens confirmadas sem aprovação explícita.
@@ -85,13 +85,13 @@ Estas regras resumem os princípios que devem orientar toda alteração. A Skill
 ### Cidades-base e bate-voltas
 
 6. Avaliar bate-voltas pelo percurso completo porta a porta, incluindo acesso a terminais, espera, conexões e trecho final até a atração.
-7. **Limite de referência para bate-volta recomendado: até 3 horas por sentido.** Se ultrapassar esse limite em qualquer sentido, avaliar parada com pernoite ou outro agrupamento; não classificar como bate-volta recomendado.
+7. **Bate-volta recomendado:** preferencialmente até 2 horas por sentido. **Possível, porém cansativo:** acima de 2h e até 3h por sentido, apenas com pelo menos 4h úteis no destino, horários confiáveis e poucas conexões. Acima de 3h por sentido, avaliar pernoite ou outro agrupamento.
 8. Antes de adicionar pernoite, avaliar se a cidade está no corredor natural da rota ou exige desvio desproporcional.
 
 ### Sazonalidade e orçamento
 
 9. Escolher a estação principal com base nas atrações prioritárias e na experiência desejada, não apenas por preferência genérica.
-10. **Todo roteiro que tenha ou venha a receber orçamento deve incluir uma estação/período alternativo e compará-lo com o período principal**, considerando clima, atrações, logística e orçamento. Preservar a estação principal e decisões já aprovadas; a alternativa é cenário comparativo, não mudança confirmada.
+10. A comparação sazonal completa entre período principal e alternativo só é obrigatória para viagens com nota de completude **igual ou superior a 7/10**, conforme a Skill. Abaixo disso, registrar apenas alertas sazonais indispensáveis à viabilidade e deixar a comparação completa pendente. Preservar a estação principal e decisões já aprovadas.
 11. Derivar o ano-base do orçamento segundo a regra da Skill: registrar a data da análise, a janela recomendada, o ano-base e a justificativa. Respeitar datas/anos previamente aprovados.
 12. Separar fatos confirmados, estimativas, hipóteses, recomendações e pontos que precisam ser reconfirmados. Preços, horários, transportes, vistos, regras de entrada, segurança e disponibilidade exigem pesquisa atualizada.
 
@@ -135,7 +135,7 @@ Para status, duração, sazonalidade, orçamentos e decisões mais recentes, con
 6. Atualizar o Atlas mestre quando houver impacto no índice, agrupamento, numeração, duração ou status.
 7. Conferir links relativos, datas, totais de dias porta a porta e consistência entre os arquivos.
 8. Registrar no resumo da alteração o que mudou, por quê e quais pontos permanecem pendentes.
-9. Fazer commit com mensagem descritiva; usar branches ou pull requests para mudanças estruturais ou revisões maiores.
+9. Fazer todas as alterações no GitHub por branch e Pull Request direcionado à `main`; não gravar diretamente na `main` nem mesclar sem autorização explícita.
 
 ## Convenções de status
 
@@ -152,14 +152,13 @@ Não usar “reservado” como sinônimo de “planejado”.
 - Usar commits pequenos e descritivos.
 - Não sobrescrever uma versão relevante sem que o histórico do Git preserve a alteração anterior.
 - Para revisões grandes, abrir branch e pull request para facilitar comparação.
-- Manter uma cópia local/exportada periódica do repositório; GitHub complementa, mas não substitui uma estratégia de backup independente.
 - Se o repositório for privado, revisar cuidadosamente quem tem acesso. Não incluir dados pessoais sensíveis, números de documentos, localizadores de reserva, senhas ou credenciais.
 
 ## Licenças e conteúdo de terceiros
 
 As imagens e referências externas incluídas nos roteiros podem ter licenças próprias. Antes de redistribuir imagens ou outros materiais, conferir as páginas de origem e preservar atribuições e condições de licença. Links externos não significam que o conteúdo esteja sob licença aberta.
 
-Manter as imagens nos links externos originais, com créditos, página de origem e licença informada pela fonte. Para o GitHub, preferir miniaturas com largura de até 960 px e abaixo de 5 MB (idealmente abaixo de 1,5 MB). Revisar manualmente os links de imagem a cada três meses e corrigir os que falharem, preservando créditos e verificando a licença de eventuais substitutas. Essa revisão de imagens permanece manual. Exceção autorizada: o painel visual pode ser regenerado por GitHub Actions apenas em alterações nos caminhos definidos no workflow, dentro da franquia gratuita, sem agendamento ou serviços pagos e com commit somente quando o SVG mudar. Não habilitar cobranças nem excedentes pagos; se a franquia gratuita não estiver disponível, manter a atualização manual. Não embutir imagens em base64 no Markdown.
+Manter as imagens nos links externos originais, com créditos, página de origem e licença informada pela fonte. Para o GitHub, preferir miniaturas com largura de até 960 px e abaixo de 5 MB (idealmente abaixo de 1,5 MB). Revisar manualmente os links de imagem a cada três meses e corrigir os que falharem, preservando créditos e verificando a licença de eventuais substitutas. Essa revisão de imagens permanece manual. O painel visual pode ser regenerado por GitHub Actions somente por acionamento manual (`workflow_dispatch`), sem agendamento ou gatilhos automáticos; qualquer SVG alterado deve ser proposto por Pull Request, nunca gravado diretamente na `main`. Não habilitar cobranças nem excedentes pagos; se a franquia gratuita não estiver disponível, manter a atualização manual. Não embutir imagens em base64 no Markdown.
 
 ---
 
