@@ -19,7 +19,7 @@ trip_name: "Japão"
 
 ### 1. Resumo executivo e ficha de decisão
 
-### 1. 1. Identificação da viagem
+#### Identificação da viagem
 
 **Viagem 02 — Japão: história e cultura tradicional.** Status: pesquisando / roteiro em estruturação. A separação do Japão e da Coreia do Sul foi solicitada; cidades e sequência permanecem propostas de planejamento, não reservas.
 
@@ -39,7 +39,7 @@ Síntese executiva das experiências prioritárias: **a consolidar a partir do c
 
 ### 3. Época recomendada e comparativo sazonal
 
-### 3. 3. Época recomendada e comparativo sazonal
+#### Época recomendada e comparativo sazonal
 
 **Data da análise:** 11/12/2026. A escolha da estação altera a experiência e a ordem mais favorável do roteiro. Sakura e koyo são fenômenos separados; não é possível observar os dois picos na mesma viagem.
 
@@ -130,7 +130,7 @@ Resumo a derivar exclusivamente do orçamento detalhado da seção 14, com as me
 
 ### 6. Rota detalhada e sequência geográfica
 
-### 6. 2. Rota e duração
+#### Rota e duração
 
 **Rota-base em avaliação:** Recife (REC) → Tóquio (HND/NRT) → Kawaguchiko/Fuji → Hakone → **Nagoya (1 noite)** → Takayama → Shirakawa-go → Kanazawa → Kyoto (com bate-voltas a Nara e Uji) → Hiroshima (com Miyajima) → Osaka/Kansai (KIX) → Recife.
 
@@ -140,7 +140,7 @@ A rota mantém o fluxo oeste após a região do Fuji e termina em Kansai, sem re
 
 ### 7. Cidades-base, noites e hospedagem por região
 
-### 7. 4. Cidades-base, noites e hospedagem por região
+#### Cidades-base, noites e hospedagem por região
 
 | Base | Noites | Foco | Avaliação |
 |---|---:|---|---|
@@ -187,7 +187,7 @@ Para duas pessoas, priorizar conforto intermediário sem luxo e localização pr
 
 ### 8. Bate-voltas por cidade-base
 
-### 8. 5. Bate-voltas por cidade-base
+#### Bate-voltas por cidade-base
 
 Esta seção fica imediatamente após **Cidades-base e noites** para permitir a leitura conjunta: primeiro a distribuição das hospedagens; em seguida, o que pode ser visitado sem trocar de hotel. Os tempos abaixo são estimativas de planejamento por sentido, combinando o trecho principal de transporte com acessos urbanos e caminhada até as áreas turísticas. Não são horários garantidos nem cotações.
 
@@ -221,7 +221,7 @@ Esta seção fica imediatamente após **Cidades-base e noites** para permitir a 
 
 ### 9. Atrações por modalidade de acesso e excursões específicas
 
-### 9. 6. Atrações por modalidade de acesso e excursões específicas
+#### Atrações por modalidade de acesso e excursões específicas
 
 ### Critérios da classificação
 
@@ -252,7 +252,7 @@ A classificação é preliminar e baseada no roteiro e nas fontes já citadas; n
 
 ### 10. Atrações e gastronomia por cidade ou região
 
-### 10. 7. Atrações e passeios por cidade ou região
+#### Atrações e passeios por cidade ou região
 
 ### Tóquio
 - Selecionar bairros históricos, museus e arquitetura conforme interesse; evitar transformar a etapa em foco principal.
@@ -307,7 +307,7 @@ A classificação é preliminar e baseada no roteiro e nas fontes já citadas; n
 
 ### 11. Roteiro diário de referência
 
-### 11. 8. Roteiro diário de referência
+#### Roteiro diário de referência
 
 ### Calendário diário de referência — 23 dias porta a porta
 
@@ -356,7 +356,7 @@ Hakone permanece **entre Kawaguchiko e Takayama**, sem retorno a Tóquio.
 
 ### 12. Mapas e referências visuais
 
-### 12. 9. Mapas e referências visuais
+#### Mapas e referências visuais
 
 ### Mapas
 
@@ -423,7 +423,7 @@ As licenças CC BY exigem atribuição; as licenças CC BY-SA também exigem que
 
 ### 13. Transportes internacionais e internos
 
-### 13. 10. Transportes internacionais e internos
+#### Transportes internacionais e internos
 
 ### Trecho Takayama — Shirakawa-go — Kanazawa
 
@@ -459,7 +459,7 @@ As licenças CC BY exigem atribuição; as licenças CC BY-SA também exigem que
 
 ### 14. Orçamento detalhado e premissas
 
-### 14. 11. Orçamento detalhado e premissas
+#### Orçamento detalhado e premissas
 
 **Orçamento preliminar — outono/2027, 19 noites, cenário confortável sem luxo, com uma noite em Nagoya.** A estimativa abaixo é um modelo de planejamento, não cotação nem reserva. Para tornar o cálculo útil sem presumir o tamanho definitivo do grupo, apresento o cenário de **duas pessoas compartilhando quarto** e o equivalente por pessoa. A hospedagem individual não custa necessariamente metade do quarto duplo.
 
@@ -516,7 +516,7 @@ Novembro é período de procura elevada, especialmente em Kyoto. Dados de 2026 i
 
 ### 15. Documentos, vistos e regras de entrada
 
-### 15. 12. Documentos, vistos e regras de entrada
+#### Documentos, vistos e regras de entrada
 
 ### Entrada, passaporte e conexões
 
@@ -527,7 +527,7 @@ Novembro é período de procura elevada, especialmente em Kyoto. Dados de 2026 i
 
 ### 16. Segurança, saúde, cultura, contatos e contingências
 
-### 16. 13. Segurança, saúde, cultura, contatos e contingências
+#### Segurança, saúde, cultura, contatos e contingências
 
 ### Segurança, saúde e preparação prática
 
@@ -539,7 +539,7 @@ Novembro é período de procura elevada, especialmente em Kyoto. Dados de 2026 i
 
 ### 17. Fontes consultadas e itens a reconfirmar
 
-### 17. 14. Fontes consultadas e itens a reconfirmar
+#### Fontes consultadas e itens a reconfirmar
 
 ### Índice de fontes já citadas no documento
 
@@ -595,7 +595,7 @@ As referências abaixo foram mantidas a partir do conteúdo original e agrupadas
 
 ### 18. Pendências, alternativas e decisões
 
-### 18. 15. Pendências, alternativas e decisões
+#### Pendências, alternativas e decisões
 
 ### Okinawa — alternativa japonesa para uma viagem futura
 
@@ -633,7 +633,7 @@ Esta seção é uma referência de destino desejado, não uma decisão de datas,
 
 ### 19. Histórico de alterações e link de retorno ao Atlas mestre
 
-### 19. 16. Histórico de alterações
+#### Histórico de alterações
 
 - **12/12/2026 — revisão editorial:** alinhadas as janelas comparativas de primavera e outono a 19 noites (25/03–13/04/2027 e 08–27/11/2027, respectivamente), mantendo a primavera como cenário ilustrativo e o outono como estação principal. O comparativo detalhado passou a subtítulo da seção sazonal; mapas e fotografias foram retirados do índice de fontes, pois já têm seções próprias de mapas e créditos. Nenhuma rota, base ou reserva foi alterada.
 - **11/12/2026 — conexões e orçamento:** após revisão do deslocamento Hakone–Takayama, foi criada uma **variante de planejamento** com 1 noite em Nagoya, dividindo a viagem em Hakone–Odawara–Nagoya e Nagoya–Takayama. A rota passa a 19 noites (08–27/11/2027) e 23 dias porta a porta no cenário-base. Shirakawa-go continua como parada diurna, com uma noite em minshuku avaliada como extensão opcional; Tsuruga permanece conexão ferroviária, sem pernoite recomendado. Nenhuma dessas alterações deve ser tratada como reserva ou decisão final até confirmação do usuário.
