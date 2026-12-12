@@ -13,7 +13,11 @@ trip_name: "China"
 
 ---
 
-## 1. Identificação da viagem
+## Bloco A — Decidir se vale a pena
+
+### 1. Resumo executivo e ficha de decisão
+
+#### Identificação da viagem
 
 - **Viagem:** 01 — China: história, natureza e paisagens.
 - **País:** China.
@@ -24,21 +28,13 @@ trip_name: "China"
 - **Rota principal em estudo:** Beijing, Xi’an, Chengdu (em duas estadias), Jiuzhaigou/Huanglong, Zhangjiajie/Furong e Chongqing.
 - **Extensões não incluídas:** Hong Kong/Macau e Xangai, mantidas como alternativas condicionais.
 
-## 2. Rota e duração
+### 2. Atratividade e experiências prioritárias
 
+Síntese executiva das experiências prioritárias: **a consolidar a partir do catálogo de atrações da seção 10**, preservando as prioridades já registradas. Esta seção não substitui nem duplica as fichas detalhadas. Não foram criadas novas prioridades nesta reorganização.
 
-**Duração preliminar para estudo:** 24–27 dias corridos, incluindo voos internacionais e deslocamentos, no modelo principal sem extensões. As alternativas Hong Kong/Macau e Shanghai precisam ser testadas separadamente e nunca podem elevar a viagem acima de 30 dias.  
-**País:** China.  
-**Cidades/regiões do roteiro principal:** Beijing, Xi’an, Chengdu, Huanglong, Jiuzhaigou, Chongqing, Zhangjiajie e Furong.  
-**Origem e retorno:** Recife (REC).
+### 3. Época recomendada e comparativo sazonal
 
-A intenção é consolidar os destinos prioritários em uma única viagem, respeitando o limite absoluto de 30 dias. A estimativa de 24–27 dias é uma hipótese de planejamento, a validar com datas, voos internacionais e horários reais dos trens. Se o teste porta a porta ultrapassar 30 dias ou exigir um ritmo excessivo, será necessário reduzir noites/atrações secundárias ou rever o agrupamento antes de confirmar o roteiro.
-
-**Sequência terrestre principal em estudo:** Recife → Beijing → Xi’an → Chengdu (1 noite de conexão) → Jiuzhaigou/Huanglong (3 noites em Pengfeng) → Chengdu (2 noites de visita) → Zhangjiajie (Furong em bate-volta) → Chongqing → Recife. A divisão de Chengdu em duas estadias é uma solução logística deliberada: cria margem entre os trens de Xi’an e Huanglongjiuzhai, mantém uma única hospedagem durante os parques e evita tentar chegar a Zhangjiajie no mesmo dia do retorno da região de Jiuzhaigou/Huanglong. Chongqing permanece como cidade final e aeroporto preferencial de saída (CKG), não como reserva.
-
-**Duração de referência:** 24–27 dias porta a porta. O calendário diário de referência usa 25 dias como hipótese de trabalho. A distribuição mantém 20 noites no destino; horários reais de trem, transfers e voos ainda precisam ser validados, e o total final deve permanecer em até 30 dias corridos desde Recife.
-
-## 3. Época recomendada e comparativo sazonal
+#### Época recomendada e comparativo sazonal
 
 
 **Prioridade sazonal:** estudar o outono, com foco inicial na segunda metade de outubro. A janela exata depende do ano, da evolução da folhagem e da ordem em que os parques forem visitados.
@@ -57,8 +53,37 @@ A intenção é consolidar os destinos prioritários em uma única viagem, respe
 
 **Comparativo completo entre a janela principal e a alternativa:** ver seção 11, após o orçamento, conforme a Skill v1.21.
 
+### 4. Viabilidade, rota e duração
 
-## 4. Cidades-base, noites e hospedagem por região
+A viabilidade porta a porta deve ser confirmada com voos e conexões reais, respeitando Recife (REC) como origem e retorno e o limite de 30 dias corridos. A classificação conclusiva permanece **pendente de validação** quando os dados existentes não comprovarem todos os fatores críticos.
+
+
+
+## Bloco B — Definir o formato da viagem
+
+### 5. Orçamento resumido e custo-benefício
+
+Resumo a derivar exclusivamente do orçamento detalhado da seção 14, com as mesmas premissas, data-base e número de viajantes. Não foi criado novo total nem recalculada qualquer estimativa nesta reorganização.
+
+### 6. Rota detalhada e sequência geográfica
+
+#### Rota e duração
+
+
+**Duração preliminar para estudo:** 24–27 dias corridos, incluindo voos internacionais e deslocamentos, no modelo principal sem extensões. As alternativas Hong Kong/Macau e Shanghai precisam ser testadas separadamente e nunca podem elevar a viagem acima de 30 dias.  
+**País:** China.  
+**Cidades/regiões do roteiro principal:** Beijing, Xi’an, Chengdu, Huanglong, Jiuzhaigou, Chongqing, Zhangjiajie e Furong.  
+**Origem e retorno:** Recife (REC).
+
+A intenção é consolidar os destinos prioritários em uma única viagem, respeitando o limite absoluto de 30 dias. A estimativa de 24–27 dias é uma hipótese de planejamento, a validar com datas, voos internacionais e horários reais dos trens. Se o teste porta a porta ultrapassar 30 dias ou exigir um ritmo excessivo, será necessário reduzir noites/atrações secundárias ou rever o agrupamento antes de confirmar o roteiro.
+
+**Sequência terrestre principal em estudo:** Recife → Beijing → Xi’an → Chengdu (1 noite de conexão) → Jiuzhaigou/Huanglong (3 noites em Pengfeng) → Chengdu (2 noites de visita) → Zhangjiajie (Furong em bate-volta) → Chongqing → Recife. A divisão de Chengdu em duas estadias é uma solução logística deliberada: cria margem entre os trens de Xi’an e Huanglongjiuzhai, mantém uma única hospedagem durante os parques e evita tentar chegar a Zhangjiajie no mesmo dia do retorno da região de Jiuzhaigou/Huanglong. Chongqing permanece como cidade final e aeroporto preferencial de saída (CKG), não como reserva.
+
+**Duração de referência:** 24–27 dias porta a porta. O calendário diário de referência usa 25 dias como hipótese de trabalho. A distribuição mantém 20 noites no destino; horários reais de trem, transfers e voos ainda precisam ser validados, e o total final deve permanecer em até 30 dias corridos desde Recife.
+
+### 7. Cidades-base, noites e hospedagem por região
+
+#### Cidades-base, noites e hospedagem por região
 
 
 | Ordem | Base/região | Noites preliminares | Principais experiências |
@@ -87,7 +112,9 @@ A tabela de cidades-base define apenas distribuição preliminar de noites; **ne
 
 **Áreas candidatas e shortlist nas demais cidades:** a pesquisar por cidade-base. Não há nomes de hotéis ou preços de hospedagem confirmados neste estágio.
 
-## 5. Bate-voltas por cidade-base
+### 8. Bate-voltas por cidade-base
+
+#### Bate-voltas por cidade-base
 
 
 Esta seção complementa a distribuição de hospedagens. Os tempos são estimativas de planejamento por sentido, desde uma hospedagem central até a área da atração, incluindo acessos e transferências usuais; não são horários garantidos.
@@ -125,7 +152,9 @@ Esta seção complementa a distribuição de hospedagens. Os tempos são estimat
 - **Zhangjiajie:** separar dias para o parque florestal e Tianmen Mountain; não concentrar tudo em um único dia. Furong está detalhada na tabela de bate-voltas.
 - **Chongqing:** dois dias completos são uma primeira hipótese; além das atrações urbanas, funciona como cidade final para organizar a saída internacional por CKG.
 
-## 6. Atrações por modalidade de acesso e excursões específicas (A–E)
+### 9. Atrações por modalidade de acesso e excursões específicas
+
+#### Atrações por modalidade de acesso e excursões específicas (A–E)
 
 Classificação preliminar para orientar a pesquisa; não substitui a confirmação de serviços, horários, custos e regras oficiais para as datas da viagem. Os custos de excursões/serviços específicos ainda estão **a pesquisar**.
 
@@ -147,7 +176,9 @@ Classificação preliminar para orientar a pesquisa; não substitui a confirmaç
 
 **Pendências da classificação:** validar diretamente com operadores oficiais os circuitos, ingressos, reservas, shuttles, teleféricos, restrições climáticas, tarifas e horários. Nenhuma atração foi excluída por exigir serviço local; a classificação poderá ser refinada após pesquisa específica.
 
-## 7. Atrações e passeios por cidade ou região
+### 10. Atrações e gastronomia por cidade ou região
+
+#### Atrações e passeios por cidade ou região
 
 ### Beijing
 - Cidade Proibida e eixo imperial.
@@ -186,7 +217,13 @@ Classificação preliminar para orientar a pesquisa; não substitui a confirmaç
 - Xangai: somente no Modelo C da seção 15.
 - Essas extensões não integram a rota-base nem seu orçamento.
 
-## 8. Roteiro diário de referência
+
+
+## Bloco C — Transformar em roteiro executável
+
+### 11. Roteiro diário de referência
+
+#### Roteiro diário de referência
 
 Calendário indicativo de 25 dias porta a porta, compatível em princípio com as 20 noites no destino. A distribuição não é uma reserva nem um calendário fechado; voos e horários ferroviários podem exigir redistribuição.
 
@@ -217,7 +254,9 @@ Calendário indicativo de 25 dias porta a porta, compatível em princípio com a
 
 **Ajustes necessários antes de fixar datas:** confirmar os horários dos trens Xi’an North–Chengdu East, Chengdu East–Huanglongjiuzhai e Huanglongjiuzhai–Chengdu East; confirmar o MPV nos três serviços e a janela útil para Huanglong. A malha publicada em dezembro de 2026 oferece várias partidas diretas, mas os horários de outubro de 2027 ainda não estão disponíveis; comprar somente após confirmar a abertura de vendas no 12306. Comparar Chengdu–Zhangjiajie por tempo porta a porta, incluindo acesso ao aeroporto/estação, bagagem e risco de conexão. Confirmar se Furong cabe no dia 20 sem conflito com Tianmen; se não, redistribuir os cinco dias de Zhangjiajie. A referência de 25 dias mantém margem preliminar dentro do limite, mas não substitui a simulação com voos e horários publicados.
 
-## 9. Mapas e referências visuais
+### 12. Mapas e referências visuais
+
+#### Mapas e referências visuais
 
 
 Os mapas abaixo servem para visualizar os agrupamentos; não substituem a validação de horários e rotas de transporte.
@@ -262,7 +301,9 @@ As imagens são referências visuais dos lugares incluídos no roteiro e não re
 
 As imagens não foram alteradas. As licenças CC BY exigem atribuição; CC BY-SA exige também que adaptações sejam compartilhadas sob licença compatível. Conferir as páginas de origem antes de reutilizar as fotografias fora deste documento.
 
-## 10. Transportes internacionais e internos
+### 13. Transportes internacionais e internos
+
+#### Transportes internacionais e internos
 
 
 | Trecho | Referência consultada | Observação |
@@ -293,7 +334,9 @@ Os tempos são referências de horários publicados em 2026, não horários gara
 
 **Regra de trânsito aplicável a este roteiro:** não selecionar conexão em país que exija visto de trânsito ou visto de entrada de brasileiros para a operação planejada, mesmo que o passageiro pretenda permanecer na área internacional do aeroporto. Só considerar exceção se uma fonte oficial confirmar expressamente a dispensa para o passaporte brasileiro, aeroporto, duração e configuração exatos da conexão. Verificar também conexões em bilhetes separados, troca de aeroporto, retirada de bagagem e pernoite.
 
-## 11. Orçamento detalhado e premissas
+### 14. Orçamento detalhado e premissas
+
+#### Orçamento detalhado e premissas
 
 
 **Data da análise:** 11/12/2026.  
@@ -384,7 +427,13 @@ A faixa considera hotéis confortáveis e não luxo. Para os três pernoites na 
 
 - **11/12/2026 — atualização da Skill v1.9 (regra dos três meses):** revalidado o ano-base do cenário alternativo. A janela representativa de primavera foi antecipada de 2028 para 2027, pois começa mais de três meses após a data da análise. O outono/2027 principal e o orçamento correspondente foram preservados; a faixa alternativa permanece modelada, não cotada.
 
-## 12. Documentos, vistos e regras de entrada
+
+
+## Bloco D — Preparar e controlar
+
+### 15. Documentos, vistos e regras de entrada
+
+#### Documentos, vistos e regras de entrada
 
 - Verificar validade do passaporte e reconfirmar a isenção de visto vigente para brasileiros no momento da viagem, usando fonte oficial chinesa e as condições aplicáveis ao passaporte, finalidade e duração da estadia.
 - A informação registrada no documento indica isenção para brasileiros em turismo por até 30 dias, com vigência anunciada até 31/12/2028; **reconfirmar oficialmente antes de comprar** e novamente antes da viagem.
@@ -396,7 +445,9 @@ A faixa considera hotéis confortáveis e não luxo. Para os três pernoites na 
 
 **Status documental:** a regra de isenção e suas condições precisam de reconfirmação oficial na data da compra e da viagem. Este documento não substitui orientação consular.
 
-## 13. Segurança, saúde, cultura, contatos e contingências
+### 16. Segurança, saúde, cultura, contatos e contingências
+
+#### Segurança, saúde, cultura, contatos e contingências
 
 - **Saúde e altitude:** Huanglong fica em altitude elevada; prever ritmo moderado, hidratação, proteção contra frio e avaliação prévia de tolerância/condições pessoais. Reconfirmar alertas de saúde e acesso às trilhas.
 - **Clima e parques:** manter flexibilidade para chuva, frio, neblina, fechamento de trilhas, teleféricos ou estradas; não depender de uma única atração de montanha para cumprir o roteiro.
@@ -408,7 +459,9 @@ A faixa considera hotéis confortáveis e não luxo. Para os três pernoites na 
 - **Contingências:** manter cópias offline de documentos, seguro e endereços; compartilhar o roteiro com contato de confiança; reservar margem para atrasos e mudanças de operação; ter plano alternativo para dias de clima adverso.
 - **Seguro:** comparar cobertura médica, acidentes em trilhas/altitude, evacuação/traslado, bagagem, cancelamento e assistência 24h. Valores e apólice ainda a pesquisar.
 
-## 14. Fontes consultadas e itens a reconfirmar
+### 17. Fontes consultadas e itens a reconfirmar
+
+#### Fontes consultadas e itens a reconfirmar
 
 
 - Rede ferroviária e tempos de referência entre cidades: https://www.atlasofchina.com/maps/china-high-speed-rail-map/
@@ -450,7 +503,9 @@ A faixa considera hotéis confortáveis e não luxo. Para os três pernoites na 
 
 **Pontos pendentes:** confirmar se a janela representativa de 14/10 a 07/11/2027 será mantida; cotar REC–Beijing / Chongqing–REC em open jaw e confirmar bilhete protegido sem conexão que exija visto; comparar Chengdu–Zhangjiajie com critério modal neutro; confirmar horários de Furong e último trem de retorno; escolher se alguma alternativa (Hong Kong/Macau ou Xangai) merece avançar; comparar chegada/saída por HKG e regras de entrada dos três territórios; atualizar câmbio, hospedagens, ingressos e tarifas ferroviárias; validar que o modelo final permaneça abaixo de 30 dias porta a porta.
 
-## 15. Pendências, alternativas e decisões
+### 18. Pendências, alternativas e decisões
+
+#### Pendências, alternativas e decisões
 
 
 As opções abaixo são modelos alternativos ao roteiro principal, não acréscimos automáticos. Cada modelo deve ser recalculado porta a porta desde Recife e permanecer dentro de 30 dias corridos. Não combinar as extensões de Hong Kong/Macau e Xangai na mesma viagem sem reduzir outras bases e demonstrar que o ritmo continua confortável.
@@ -504,7 +559,9 @@ As opções abaixo são modelos alternativos ao roteiro principal, não acrésci
 
 **Decisões preservadas:** outono/2027 permanece como período principal em estudo; rota continental e 20 noites permanecem como hipótese-base; Chongqing continua como última base e aeroporto preferencial; Furong permanece bate-volta desde Zhangjiajie; Leshan continua opcional; Hong Kong/Macau e Xangai continuam alternativas, sem aprovação ou reserva.
 
-## 16. Histórico de alterações
+### 19. Histórico de alterações e link de retorno ao Atlas mestre
+
+#### Histórico de alterações
 
 - **12/12/2026 — sequência Xi’an → parques e transporte local:** roteiro reorganizado para uma noite de conexão em Chengdu após Xi’an, três noites consecutivas em Pengfeng para Jiuzhaigou/Huanglong e duas noites em Chengdu após os parques. Jiuzhaigou permanece com um dia inteiro; Huanglong passa a ser bate-volta desde Pengfeng, sem troca de hotel. Incluída como estimativa, não reserva, a opção de MPV privativo de 7 lugares para estação–hotel, bate-volta a Huanglong e hotel–estação, total preliminar ¥1.730 por veículo (tabela pública 2026); pedágios, estacionamento e tarifa 2027 pendentes. A alternativa de ônibus compartilhado/público para Jiuzhaigou–Huanglong também fica registrada. A pesquisa de dezembro de 2026 encontrou ofertas atuais e indicação de embarque em hotéis/pontos fixos, mas ainda será necessário confirmar com a hospedagem o ponto acessível desde Pengfeng e consultar o operador sobre atendimento a estrangeiros e horários de outubro de 2027. Distribuição total de 20 noites preservada; hospedagem e cotação formal permanecem a validar.
 
@@ -517,3 +574,5 @@ As opções abaixo são modelos alternativos ao roteiro principal, não acrésci
 - **11/12/2026:** aplicada a Skill v1.6: a tabela de roteiro foi formalizada como “Cidades-base e noites”, seguida imediatamente pela seção “Bate-voltas por cidade-base”. Mutianyu, Exército de Terracota, Leshan (opcional), Furong e Macau (somente se Hong Kong for escolhida) foram avaliados com tempos por sentido e impacto no calendário. Incluída galeria fotográfica licenciada com créditos para as cidades/regiões principais. Bases, noites e status de decisão não foram alterados.
 
 - **11/12/2026 — padronização estrutural conforme Skill v1.21:** reorganizadas as seções na ordem obrigatória de 16 partes; adicionadas classificação preliminar A–E, critérios de hospedagem, atrações por região, roteiro diário de referência, seções separadas de documentos e segurança/contingências. Movido o comparativo sazonal para a seção de época recomendada, sem alterar a janela principal, bases, noites ou orçamento. Mantidas alternativas como estudos e não como decisões; nenhum serviço foi reservado. Pendências de logística, hospedagem, contatos e operação permanecem explicitamente marcadas para validação.
+
+[← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)

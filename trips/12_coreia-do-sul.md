@@ -3,19 +3,24 @@ trip_id: "12"
 trip_name: "Coreia do Sul"
 ---
 
-## 1. Identificação da viagem
+## Bloco A — Decidir se vale a pena
+
+### 1. Resumo executivo e ficha de decisão
+
+#### Identificação da viagem
 **Status:** Pesquisando. Viagem independente da Coreia do Sul, separada do Japão por decisão do usuário em 11/12/2026. As cidades e combinações permanecem propostas de planejamento, sem reservas.
 
 **Origem e retorno:** Recife (REC). **Limite absoluto:** 30 dias corridos, incluindo voos, conexões, deslocamentos domésticos e retorno.
 
 **Duração de referência:** 16 noites na Coreia, com estimativa preliminar de 21–24 dias corridos porta a porta desde/para Recife. A duração depende da combinação de voos e deve ser validada antes de qualquer compra.
 
-## 2. Rota e duração
-**Recife (REC) → Seul (ICN, 2 noites) → Jeju (3) → Busan (4) → Gyeongju (2) → Daegu (1) → Seul (4) → Recife (REC).**
+### 2. Atratividade e experiências prioritárias
 
-A rota começa com uma curta adaptação em Seul, segue de avião doméstico para Jeju e depois avança pelo continente de sul para norte. O retorno a Seul concentra os dois bate-voltas (Jeonju e Gangneung) e permite encerrar a viagem com a floração mais tardia da capital. Total de 16 noites.
+Síntese executiva das experiências prioritárias: **a consolidar a partir do catálogo de atrações da seção 10**, preservando as prioridades já registradas. Esta seção não substitui nem duplica as fichas detalhadas. Não foram criadas novas prioridades nesta reorganização.
 
-## 3. Época recomendada e comparativo sazonal
+### 3. Época recomendada e comparativo sazonal
+
+#### Época recomendada e comparativo sazonal
 **Estação escolhida para o planejamento: primavera de 2028**, com janela de estudo entre o fim de março e a primeira metade de abril. A prioridade passa a ser acompanhar a progressão da floração do sul para o norte, combinando canola e cerejeiras em Jeju, sakura em Busan e Gyeongju e, mais tarde, em Seul. A janela exata dependerá da previsão anual de 2028; não tratar datas médias nem a janela de estudo como garantia de floração.
 
 ### Referências de floração e estratégia sul–norte
@@ -50,7 +55,28 @@ A rota começa com uma curta adaptação em Seul, segue de avião doméstico par
 
 **Fontes sazonais:** [Korea Trip Map — clima, épocas e feriados](https://en.koreatripmap.com/guide/best-time-to-visit-by-month); [Korea Tourism/guia climático com normais KMA](https://www.guide-korea.com/essentials/weather-and-seasons/); [HaniSeoul — variação de tarifas hoteleiras em períodos de floração e folhagem](https://www.haniseoul.com/travels/korea/how-far-in-advance-to-book-seoul-hotel). Consultadas em 11/12/2026. Previsões de flores/folhas e calendário de feriados de 2028 devem ser reconfirmados.
 
-## 4. Cidades-base, noites e hospedagem por região
+### 4. Viabilidade, rota e duração
+
+A viabilidade porta a porta deve ser confirmada com voos e conexões reais, respeitando Recife (REC) como origem e retorno e o limite de 30 dias corridos. A classificação conclusiva permanece **pendente de validação** quando os dados existentes não comprovarem todos os fatores críticos.
+
+
+
+## Bloco B — Definir o formato da viagem
+
+### 5. Orçamento resumido e custo-benefício
+
+Resumo a derivar exclusivamente do orçamento detalhado da seção 14, com as mesmas premissas, data-base e número de viajantes. Não foi criado novo total nem recalculada qualquer estimativa nesta reorganização.
+
+### 6. Rota detalhada e sequência geográfica
+
+#### Rota e duração
+**Recife (REC) → Seul (ICN, 2 noites) → Jeju (3) → Busan (4) → Gyeongju (2) → Daegu (1) → Seul (4) → Recife (REC).**
+
+A rota começa com uma curta adaptação em Seul, segue de avião doméstico para Jeju e depois avança pelo continente de sul para norte. O retorno a Seul concentra os dois bate-voltas (Jeonju e Gangneung) e permite encerrar a viagem com a floração mais tardia da capital. Total de 16 noites.
+
+### 7. Cidades-base, noites e hospedagem por região
+
+#### Cidades-base, noites e hospedagem por região
 | Cidade-base | Noites | Foco principal | Avaliação |
 |---|---:|---|---|
 | **Seul — chegada** | **2** | Chegada internacional, recuperação do voo, palácios e primeiro contato com a cidade | **Parada de adaptação recomendada.** Uma noite pode funcionar com voo chegando cedo, mas duas noites reduzem o risco de perder o voo doméstico para Jeju por cansaço ou atraso internacional. |
@@ -101,7 +127,9 @@ As áreas acima são **candidatas para pesquisa**, não hotéis selecionados. A 
 
 **Referências de localização consultadas em 11/12/2026:** guias comparativos de bairros indicam Jongno/Insadong ou Myeongdong para turismo central em Seul; Seomyeon/Nampo/Haeundae para diferentes prioridades em Busan; centro histórico/Hwangnidan-gil em Gyeongju; e a escolha entre Jeju City e Seogwipo conforme a distribuição das atrações e o uso de carro. São fontes secundárias para orientar a pesquisa, não prova de disponibilidade ou qualidade de hotéis. Revalidar a localização e as condições de cada imóvel antes de reservar.
 
-## 5. Bate-voltas por cidade-base
+### 8. Bate-voltas por cidade-base
+
+#### Bate-voltas por cidade-base
 Os tempos abaixo são estimativas por sentido e precisam ser reconfirmados com horários, estação de hospedagem e transporte local. Para respeitar a regra do planejamento, nenhum bate-volta deve superar 3 horas estimadas por sentido em condições normais; se a conexão porta a porta passar desse limite, reavaliar.
 
 | Cidade-base | Destino / bate-volta | Foco | Tempo estimado por sentido | Avaliação |
@@ -110,7 +138,9 @@ Os tempos abaixo são estimativas por sentido e precisam ser reconfirmados com h
 | **Seul — retorno (4 noites)** | **Gangneung** — Gyeongpo e Anmok Coffee Street | Costa leste, praia, lago e cafés | KTX desde Cheongnyangni cerca de 1h30–1h50, mais deslocamento local; estimativa porta a porta **1h50–2h15** | **Bate-volta incluído no plano.** Dia inteiro e relativamente cansativo, mas compatível com a estadia final de quatro noites. Organizar transporte local e evitar combinar com outras visitas distantes no mesmo dia. |
 | **Busan (alternativa, caso Gyeongju não tenha hospedagem própria)** | **Gyeongju** — centro histórico e, com mais esforço, Bulguksa/Seokguram | Patrimônio de Silla e templos | Trem cerca de 27–37 min; estação fora do núcleo histórico; estimativa porta a porta **1h15–1h45** | **Alternativa logística, não recomendada para este roteiro.** Manter as duas noites em Gyeongju para visitar o patrimônio com calma. |
 
-## 6. Atrações por modalidade de acesso e excursões específicas
+### 9. Atrações por modalidade de acesso e excursões específicas
+
+#### Atrações por modalidade de acesso e excursões específicas
 A classificação abaixo é **preliminar**, baseada na organização atual do roteiro. “Autônoma” significa que a visita pode ser feita sem excursão, mas ainda pode exigir ônibus local, caminhada ou táxi no último trecho. Horários, tarifas, frequência dos ônibus e condições sazonais devem ser reconfirmados para as datas de 2028.
 
 | Atração / conjunto | Acesso | Opção autônoma e último trecho | Excursão ou serviço específico | Tempo útil / observações | Pendência |
@@ -130,7 +160,9 @@ A classificação abaixo é **preliminar**, baseada na organização atual do ro
 
 **Critério para contratar excursões:** só avançar para comparação de operadores quando a alternativa autônoma tiver frequência insuficiente, conexões excessivas, tempo útil muito reduzido ou custo total semelhante. Comparar duração total, tempo efetivo em cada local, tamanho do grupo, idioma, inclusões, exclusões, ponto de encontro e cancelamento. Nenhuma excursão está escolhida ou reservada.
 
-## 7. Atrações e passeios por cidade ou região
+### 10. Atrações e gastronomia por cidade ou região
+
+#### Atrações e passeios por cidade ou região
 A lista abaixo organiza por cidade as atrações já contempladas na tabela de acesso A–E; não representa inclusão de novos destinos nem seleção definitiva de ingressos.
 
 - **Seul:** Gyeongbokgung, Changdeokgung, Bukchon e museus centrais.
@@ -140,7 +172,13 @@ A lista abaixo organiza por cidade as atrações já contempladas na tabela de a
 - **Daegu:** Seomun Market, Modern History Alley, Cheongna Hill, Kim Kwang-seok-gil e Dongseong-ro; Palgongsan/Donghwasa permanece alternativa.
 - **Bate-voltas desde Seul:** Jeonju Hanok Village, Gyeonggijeon e gastronomia; Gangneung, Gyeongpo e Anmok Coffee Street.
 
-## 8. Roteiro diário de referência — proposta para 16 dias
+
+
+## Bloco C — Transformar em roteiro executável
+
+### 11. Roteiro diário de referência
+
+#### Roteiro diário de referência — proposta para 16 dias
 **Distribuição ilustrativa dos 16 dias no destino:** proposta de organização derivada das bases, noites e atividades já descritas. Não fixa datas, horários ou reservas; ajustar aos voos domésticos, trens e condições de floração.
 
 | Dia no destino | Base / deslocamento | Plano de referência |
@@ -159,7 +197,9 @@ A lista abaixo organiza por cidade as atrações já contempladas na tabela de a
 - **Gyeongju:** tarde de chegada no núcleo histórico e um dia para Bulguksa–Seokguram e demais sítios.
 - **Daegu:** parada de uma noite entre Gyeongju e Seul; priorizar centro, mercado e bairros históricos, sem tentar encaixar Palgongsan se isso apertar o deslocamento.
 
-## 9. Mapas e referências visuais
+### 12. Mapas e referências visuais
+
+#### Mapas e referências visuais
 ### Mapas do grupo
 - [Mapa do circuito de primavera: Seul → Jeju → Busan → Gyeongju → Daegu → Seul](https://www.google.com/maps/dir/?api=1&origin=Seoul%2C%20South%20Korea&destination=Seoul%2C%20South%20Korea&waypoints=Jeju-si%2C%20Jeju-do%7CBusan%2C%20South%20Korea%7CGyeongju%2C%20South%20Korea%7CDaegu%2C%20South%20Korea)
 - [Mapa: Seul e bate-voltas — Jeonju e Gangneung](https://www.google.com/maps/search/?api=1&query=Seoul%20Jeonju%20Gangneung%20South%20Korea)
@@ -196,7 +236,9 @@ As imagens abaixo são referências visuais dos lugares incluídos no roteiro. A
 
 As imagens não foram alteradas. CC BY exige atribuição; CC BY-SA exige atribuição e que adaptações sejam compartilhadas sob licença compatível. CC0 permite reutilização sem exigência de atribuição, embora o crédito tenha sido mantido. Conferir novamente as páginas de origem antes de qualquer reutilização fora deste documento.
 
-## 10. Transportes internacionais e internos
+### 13. Transportes internacionais e internos
+
+#### Transportes internacionais e internos
 - **REC–ICN / ICN–REC:** comparar ida e volta por Seul com open jaw; a sequência retorna a Seul, então a passagem de ida e volta por ICN pode simplificar a logística. Respeitar no máximo uma conexão como exceção e excluir conexões que exijam visto de trânsito/entrada sem isenção oficial comprovada.
 - **ICN/GMP–CJU:** voo doméstico para Jeju após duas noites de adaptação em Seul. Comparar deslocamento até Gimpo, horários e franquia de bagagem.
 - **CJU–PUS:** voo doméstico Jeju–Busan para entrar no continente pelo sul; comparar tarifa, bagagem e horários.
@@ -205,7 +247,9 @@ As imagens não foram alteradas. CC BY exige atribuição; CC BY-SA exige atribu
 - Para deslocamentos internos, comparar trem, ônibus e transporte local por tempo porta a porta, custo, frequência, conforto e risco de conexão.
 - Aplicar integralmente a regra da Skill para vistos de trânsito de brasileiros: excluir conexões em países que exijam visto de trânsito/entrada, salvo isenção oficial comprovada para a situação exata.
 
-## 11. Orçamento detalhado e premissas
+### 14. Orçamento detalhado e premissas
+
+#### Orçamento detalhado e premissas
 **Premissas:** duas pessoas compartilhando quarto, 16 noites, hospedagem confortável de padrão intermediário, refeições variadas, atrações pagas selecionadas, voos internacionais desde/para Recife, dois voos domésticos (Seul–Jeju e Jeju–Busan), transporte terrestre no continente, seguro, internet e contingência. Valores são estimativas de planejamento em reais, não cotações nem reservas.
 
 | Categoria | Estimativa para duas pessoas |
@@ -225,17 +269,27 @@ As imagens não foram alteradas. CC BY exige atribuição; CC BY-SA exige atribu
 
 A duração estimada é de **21–24 dias porta a porta**, mas só será validada depois de selecionar os voos internacionais e domésticos. Mesmo no limite superior, preservar margem em relação ao máximo de 30 dias.
 
-## 12. Documentos, vistos e regras de entrada
+
+
+## Bloco D — Preparar e controlar
+
+### 15. Documentos, vistos e regras de entrada
+
+#### Documentos, vistos e regras de entrada
 - Para turismo de curta duração, a Embaixada da Coreia no Brasil informa que portadores de passaporte brasileiro comum podem solicitar K-ETA para estadias de até 90 dias; visto consular é necessário para permanência superior a 90 dias ou atividades remuneradas/econômicas. A isenção temporária de K-ETA estendida até 31/12/2027 aplica-se apenas aos países já contemplados; o aviso do Consulado em São Paulo declara expressamente que a isenção não se aplica ao Brasil. **Planejar com K-ETA necessária**, reconfirmando a elegibilidade no portal oficial antes da compra e da viagem.
 - Preencher a e-Arrival Card se aplicável ao modo de entrada e à situação do viajante; confirmar no portal oficial vigente. A posse de K-ETA e a exigência de declaração de chegada devem ser verificadas separadamente.
 
-## 13. Segurança, saúde, cultura e contatos de emergência
+### 16. Segurança, saúde, cultura, contatos e contingências
+
+#### Segurança, saúde, cultura e contatos de emergência
 - Contratar seguro viagem, guardar documentos e reservas offline e consultar avisos oficiais de viagem.
 - Inserir contatos de emergência locais e representação consular brasileira somente após validação em fontes oficiais.
 
 **Pendência:** validar e inserir contatos de emergência locais e da representação consular brasileira em fontes oficiais antes da viagem.
 
-## 14. Fontes consultadas e itens a reconfirmar
+### 17. Fontes consultadas e itens a reconfirmar
+
+#### Fontes consultadas e itens a reconfirmar
 - [Another Korea — Where to Stay in Seoul: Best Neighborhoods for First-Timers](https://anotherkorea.com/places-to-stay/seoul/where-to-stay-in-seoul/) — comparação de Myeongdong, Jongno/Insadong, Hongdae e Seoul Station; consultado em 11/12/2026.
 - [AsiaRoamer — Where to Stay in Korea: Seoul, Busan, Jeju and Gyeongju](https://asiaroamer.com/en/korea/where-to-stay/) — comparação de áreas em Busan, Jeju e Gyeongju e dependência de transporte público/carro; consultado em 11/12/2026.
 - [VisitKorea — Jeonju e acesso desde Seul](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=229053) — KTX Yongsan–Jeonju cerca de 1h40; página atualizada em julho de 2025, reconfirmar.
@@ -251,7 +305,9 @@ A duração estimada é de **21–24 dias porta a porta**, mas só será validad
 - [Embaixada da Coreia no Brasil — vistos e K-ETA](https://overseas.mofa.go.kr/br-pt/wpge/m_6088/contents.do) e [orientações K-ETA](https://overseas.mofa.go.kr/br-pt/brd/m_29446/view.do?page=1&seq=1) — regras para passaporte brasileiro.
 - [K-ETA oficial — extensão da isenção temporária até 31/12/2027](https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=EN) — aplica-se apenas às nacionalidades atualmente isentas; o Brasil não está entre as isenções informadas pelo Consulado em São Paulo.
 
-## 15. Pendências, alternativas e decisões
+### 18. Pendências, alternativas e decisões
+
+#### Pendências, alternativas e decisões
 - [ ] Definir datas exatas da primavera de 2028 após publicação da previsão anual de floração; confirmar a progressão em Jeju, Busan, Gyeongju, Daegu e Seul.
 - [ ] Validar voos REC–ICN–REC e domésticos ICN/GMP–CJU e CJU–PUS, com no máximo uma conexão internacional como exceção e sem países que exijam visto de trânsito/entrada.
 - [ ] Reconfirmar horários e tempo porta a porta de Jeonju e Gangneung desde Seul; manter os dois bate-voltas em dias separados no bloco final de quatro noites.
@@ -262,10 +318,14 @@ A duração estimada é de **21–24 dias porta a porta**, mas só será validad
 - [x] Orçar preliminarmente para duas pessoas, quarto compartilhado e hospedagem confortável/intermediária; atualizar com tarifas reais para a primavera de 2028.
 - [ ] Montar roteiro dia a dia e validar duração porta a porta com voos reais; estimativa atual 21–24 dias, sempre abaixo do limite de 30.
 
-## 16. Histórico de alterações
+### 19. Histórico de alterações e link de retorno ao Atlas mestre
+
+#### Histórico de alterações
 - **11/12/2026:** usuário decidiu separar a Coreia do Sul do Japão em viagem e documento independentes. O conteúdo coreano do documento combinado foi preservado e transferido para este arquivo; duração e orçamento devem ser recalculados isoladamente.
 
 - **11/12/2026 — primeira aplicação da Skill v1.6 à viagem independente:** recomendação sazonal preliminar de outono de 2027, com comparação de sakuras na primavera; proposta de bases Seul (6 noites), Gyeongju (2) e Busan (4), total de 12 noites; seção “Bate-voltas por cidade-base” posicionada imediatamente após “Cidades-base e noites”. Jeonju foi recomendado desde Seul; Gangneung ficou opcional por ser um dia longo; Gyeongju foi comparada como excursão desde Busan, mas recomendada com hospedagem própria. Daegu permanece opcional e Gwangju fora do roteiro-base. Incluídos mapas, galeria com créditos/licenças e atualização preliminar de entrada/K-ETA para brasileiros. Nenhuma data, hospedagem, passagem ou reserva foi confirmada.
 
 
 - **11/12/2026 — atualização de roteiro por decisão do usuário:** Jeju foi incorporada ao roteiro-base e Daegu incluída como parada com uma noite; Gyeongju permanece base própria com duas noites. O roteiro passa a 16 noites: Seul 6 (2 na chegada e 4 no retorno), Jeju 3, Busan 4, Gyeongju 2 e Daegu 1. Primavera de 2028 adotada como estação de planejamento. A sequência foi reorganizada para acompanhar a floração do sul para o norte: Seul → Jeju → Busan → Gyeongju → Daegu → Seul. Gangneung foi incluída como bate-volta de dia inteiro desde o bloco final de Seul, em dia separado de Jeonju. Orçamento preliminar para duas pessoas: R$ 42,6–60,7 mil, incluindo contingência aproximada de 10%. Datas, tarifas, voos, horários e previsão de floração ainda precisam de confirmação; nenhuma reserva foi feita.
+
+[← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)

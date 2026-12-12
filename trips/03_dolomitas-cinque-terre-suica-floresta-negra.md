@@ -13,7 +13,11 @@ trip_name: "Alpes, Riviera Italiana e Floresta Negra"
 
 ---
 
-## 1. Identificação da viagem
+## Bloco A — Decidir se vale a pena
+
+### 1. Resumo executivo e ficha de decisão
+
+#### Identificação da viagem
 
 - **Viagem:** 03 — Alpes, Riviera Italiana e Floresta Negra.
 - **Países:** Itália, Suíça e Alemanha.
@@ -23,7 +27,39 @@ trip_name: "Alpes, Riviera Italiana e Floresta Negra"
 - **Status:** roteiro em desenvolvimento; nenhuma passagem, hospedagem, excursão ou atividade foi reservada.
 - **Fora deste agrupamento:** França/Monte Saint-Michel e Croácia/Adriático permanecem em viagens independentes.
 
-## 2. Rota e duração
+### 2. Atratividade e experiências prioritárias
+
+Síntese executiva das experiências prioritárias: **a consolidar a partir do catálogo de atrações da seção 10**, preservando as prioridades já registradas. Esta seção não substitui nem duplica as fichas detalhadas. Não foram criadas novas prioridades nesta reorganização.
+
+### 3. Época recomendada e comparativo sazonal
+
+#### Época recomendada e comparativo sazonal
+
+- **Período principal de planejamento:** primeira quinzena de setembro de 2027.
+- **Alternativa:** junho de 2027.
+- **Calendário-base:** 18 noites em solo; estimativa de 22–26 dias porta a porta desde/para Recife, sujeita à combinação aérea e aos horários dos voos.
+- **Regiões:** Itália (Dolomitas, Florença e Cinque Terre), Suíça e Alemanha (Floresta Negra).
+- **Fora do escopo desta viagem:** França/Monte Saint-Michel e Croácia/Adriático permanecem como agrupamentos independentes, conforme a separação já definida no planejamento. Não foram apagados da lista geral de destinos.
+
+Setembro permanece a janela principal por combinar a temporada de trilhas e parte da operação de teleféricos nas Dolomitas com condições geralmente mais favoráveis para caminhar em Cinque Terre. Junho continua como alternativa. Os calendários de operação de 2027 ainda precisam ser publicados/reconfirmados; a referência de 2026 não garante funcionamento idêntico em 2027.
+
+A comparação detalhada entre o período principal e o alternativo foi mantida na seção 11, junto ao orçamento, para permitir leitura conjunta de sazonalidade e custos, conforme a Skill.
+
+### 4. Viabilidade, rota e duração
+
+A viabilidade porta a porta deve ser confirmada com voos e conexões reais, respeitando Recife (REC) como origem e retorno e o limite de 30 dias corridos. A classificação conclusiva permanece **pendente de validação** quando os dados existentes não comprovarem todos os fatores críticos.
+
+
+
+## Bloco B — Definir o formato da viagem
+
+### 5. Orçamento resumido e custo-benefício
+
+Resumo a derivar exclusivamente do orçamento detalhado da seção 14, com as mesmas premissas, data-base e número de viajantes. Não foi criado novo total nem recalculada qualquer estimativa nesta reorganização.
+
+### 6. Rota detalhada e sequência geográfica
+
+#### Rota e duração
 
 **Recife → entrada na Itália (Veneza VCE ou Milão MXP, a comparar) → Ortisei (Dolomitas) → Florença → La Spezia (Cinque Terre) → Zurique → Lucerna → Freiburg/Floresta Negra → aeroporto internacional (Basileia BSL, Frankfurt FRA ou Zurique ZRH, a comparar) → Recife.**
 
@@ -47,19 +83,9 @@ A ligação La Spezia–Zurique é especialmente conveniente: o horário ferrovi
 
 A estimativa de 22–26 dias porta a porta depende de voos e conexões ainda não selecionados. Com até duas noites técnicas, a própria estimativa documental aponta 24–28 dias. A contagem final deverá ser refeita com datas, horários, conexões protegidas e deslocamento ao aeroporto de retorno; não ultrapassar 30 dias corridos.
 
-## 3. Época recomendada e comparativo sazonal
+### 7. Cidades-base, noites e hospedagem por região
 
-- **Período principal de planejamento:** primeira quinzena de setembro de 2027.
-- **Alternativa:** junho de 2027.
-- **Calendário-base:** 18 noites em solo; estimativa de 22–26 dias porta a porta desde/para Recife, sujeita à combinação aérea e aos horários dos voos.
-- **Regiões:** Itália (Dolomitas, Florença e Cinque Terre), Suíça e Alemanha (Floresta Negra).
-- **Fora do escopo desta viagem:** França/Monte Saint-Michel e Croácia/Adriático permanecem como agrupamentos independentes, conforme a separação já definida no planejamento. Não foram apagados da lista geral de destinos.
-
-Setembro permanece a janela principal por combinar a temporada de trilhas e parte da operação de teleféricos nas Dolomitas com condições geralmente mais favoráveis para caminhar em Cinque Terre. Junho continua como alternativa. Os calendários de operação de 2027 ainda precisam ser publicados/reconfirmados; a referência de 2026 não garante funcionamento idêntico em 2027.
-
-A comparação detalhada entre o período principal e o alternativo foi mantida na seção 11, junto ao orçamento, para permitir leitura conjunta de sazonalidade e custos, conforme a Skill.
-
-## 4. Cidades-base, noites e hospedagem por região
+#### Cidades-base, noites e hospedagem por região
 
 | Ordem | Cidade-base | Noites | Função e observações |
 |---:|---|---:|---|
@@ -85,7 +111,9 @@ O orçamento existente usa hospedagem intermediária/confortável como hipótese
 
 **Áreas candidatas e shortlist:** ainda a pesquisar por cidade-base. As faixas de preço atuais são referências de mercado e não representam hotéis selecionados ou disponíveis para as datas.
 
-## 5. Bate-voltas por cidade-base
+### 8. Bate-voltas por cidade-base
+
+#### Bate-voltas por cidade-base
 
 | Cidade-base | Destino | Foco | Tempo estimado por sentido | Avaliação |
 |---|---|---|---|---|
@@ -97,7 +125,9 @@ Ortisei será tratada principalmente como base de passeios locais na região de 
 
 **Aplicação do limite:** Vaduz só poderá permanecer como bate-volta possível se a duração porta a porta for confirmada em até três horas por sentido. Os pontos da Floresta Negra ainda não estão definidos e, por isso, não são classificados como bate-volta até que a rota completa e o tempo útil sejam verificados. Cinque Terre é o conjunto de visitas locais a partir de La Spezia, com tempos por vila a discriminar na programação final.
 
-## 6. Atrações por modalidade de acesso e excursões específicas (A–E)
+### 9. Atrações por modalidade de acesso e excursões específicas
+
+#### Atrações por modalidade de acesso e excursões específicas (A–E)
 
 | Região/atração | Categoria inicial | Acesso autônomo | Serviço específico / condição | Pendências |
 |---|---|---|---|---|
@@ -120,7 +150,9 @@ Ortisei será tratada principalmente como base de passeios locais na região de 
 
 **Pendências A–E:** não há atração atualmente classificada como D. Isso não significa que nenhum serviço especializado possa ser necessário; a classificação deverá ser revista quando forem escolhidas trilhas específicas, pontos da Floresta Negra e atividades de barco/trem em Cinque Terre. Tarifas e operação de 2027 ainda não estão confirmadas.
 
-## 7. Atrações e passeios por cidade ou região
+### 10. Atrações e gastronomia por cidade ou região
+
+#### Atrações e passeios por cidade ou região
 
 ### Ortisei e Val Gardena — Dolomitas
 
@@ -192,7 +224,13 @@ A crista de Seceda oferece vistas muito abertas e trechos visualmente expostos. 
 - Selecionar poucos vilarejos/pontos da Floresta Negra após verificar a malha regional de trem/ônibus e o tempo porta a porta.
 - Não acrescentar destinos sem validar frequência, retorno e tempo útil.
 
-## 8. Roteiro diário de referência
+
+
+## Bloco C — Transformar em roteiro executável
+
+### 11. Roteiro diário de referência
+
+#### Roteiro diário de referência
 
 Distribuição de referência compatível com as 18 noites-base atuais. É um esqueleto de planejamento, não um calendário fechado; voos, conexões e a discrepância sobre Florença precisam ser resolvidos antes de numerar datas.
 
@@ -209,7 +247,9 @@ Distribuição de referência compatível com as 18 noites-base atuais. É um es
 
 **Contagem:** as seis bases somam 18 noites. A estimativa é de 22–26 dias porta a porta sem noites técnicas e 24–28 dias com até duas noites técnicas, sujeita à simulação real. O calendário definitivo deverá indicar manhã/tarde/noite, deslocamentos, base e atrações com horário marcado.
 
-## 9. Mapas e referências visuais
+### 12. Mapas e referências visuais
+
+#### Mapas e referências visuais
 
 - **Rota geral:** [Ortisei → Florença → La Spezia → Zurique → Lucerna → Freiburg → Frankfurt](https://www.google.com/maps/dir/?api=1&origin=Ortisei%2C%20Italy&destination=Frankfurt%2C%20Germany&waypoints=Florence%2C%20Italy%7CLa%20Spezia%2C%20Italy%7CZurich%2C%20Switzerland%7CLucerne%2C%20Switzerland%7CFreiburg%20im%20Breisgau%2C%20Germany)
 - **Florença:** [mapa da cidade e estação Firenze Santa Maria Novella](https://www.google.com/maps/search/?api=1&query=Firenze+Santa+Maria+Novella+Florence+Italy)
@@ -220,7 +260,9 @@ Distribuição de referência compatível com as 18 noites-base atuais. É um es
 
 > Os mapas são referências geográficas; não substituem horários ferroviários nem representam rotas confirmadas de transporte público.
 
-## 10. Transportes internacionais e internos
+### 13. Transportes internacionais e internos
+
+#### Transportes internacionais e internos
 
 ### Entrada internacional — VCE × MXP
 
@@ -328,7 +370,9 @@ As rotas publicadas por FlightConnections são um retrato de dezembro de 2026, e
 
 **Recomendação provisória:** manter Freiburg como última base; usar FRA como primeira opção de pesquisa, BSL como alternativa de conveniência terrestre e ZRH como terceira comparação. Não adicionar pernoite técnica ao roteiro-base antes de conhecer os horários dos voos.
 
-## 11. Orçamento detalhado e premissas
+### 14. Orçamento detalhado e premissas
+
+#### Orçamento detalhado e premissas
 
 **Base de cálculo:** duas pessoas, roteiro de setembro de 2027, 18 noites nas seis cidades-base e provisão para até duas noites técnicas. A estimativa considera hospedagem em quarto duplo de padrão intermediário/confortável, sem luxo; alimentação variada com refeições simples e algumas experiências; transporte público como padrão; e passeios prioritários já descritos no roteiro. O nível de hospedagem desta viagem ainda não foi formalmente escolhido, portanto esta faixa é uma hipótese de trabalho, não uma decisão.
 
@@ -400,7 +444,13 @@ As páginas das companhias consultadas exibem tarifas de ida e volta para itiner
 
 **Conclusão financeira:** não há base comparável suficiente para declarar junho mais barato ou mais caro. O intervalo de R$72.000–100.300 permanece uma estimativa de planejamento para o roteiro, não uma cotação garantida para nenhuma das duas janelas. Para decidir por preço, será necessário comparar voos multicidades e hospedagens nas mesmas condições, para datas representativas de cada período.
 
-## 12. Documentos, vistos e regras de entrada
+
+
+## Bloco D — Preparar e controlar
+
+### 15. Documentos, vistos e regras de entrada
+
+#### Documentos, vistos e regras de entrada
 
 - **Passaporte:** verificar validade exigida para cada país e para eventuais conexões antes da compra; prazo mínimo e páginas disponíveis a confirmar em fonte oficial.
 - **Espaço Schengen:** Itália, Suíça e Alemanha integram o espaço Schengen. Confirmar, em fonte oficial, as regras de entrada aplicáveis a brasileiros para turismo, duração permitida, contagem de permanência, passaporte, seguro e eventuais autorizações eletrônicas que estejam vigentes na data da viagem.
@@ -412,7 +462,9 @@ As páginas das companhias consultadas exibem tarifas de ida e volta para itiner
 
 **Status:** nenhuma regra migratória foi validada para as datas futuras neste ciclo estrutural. Reconfirmar em fontes oficiais dos países e da União Europeia antes de comprar e novamente próximo ao embarque.
 
-## 13. Segurança, saúde, cultura, contatos e contingências
+### 16. Segurança, saúde, cultura, contatos e contingências
+
+#### Segurança, saúde, cultura, contatos e contingências
 
 ### Segurança e cuidados práticos
 
@@ -446,7 +498,9 @@ As páginas das companhias consultadas exibem tarifas de ida e volta para itiner
 
 **Pendências:** números de emergência e contatos consulares ainda precisam ser confirmados em fontes oficiais e preenchidos antes da viagem.
 
-## 14. Fontes consultadas e itens a reconfirmar
+### 17. Fontes consultadas e itens a reconfirmar
+
+#### Fontes consultadas e itens a reconfirmar
 
 Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de planejadores/horários disponíveis, não horários confirmados para as datas de setembro de 2027.
 
@@ -502,7 +556,9 @@ Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de plan
 
 **A reconfirmar antes de reservar:** horários e dias de circulação do EuroCity em setembro/2027; obras e interrupções ferroviárias; conexão Bolzano–Ortisei; operação de teleféricos e ônibus de montanha; abertura de trilhas; passes e tarifas de Cinque Terre; voos REC–VCE/MXP e FRA/ZRH/BSL–REC; regras de visto e trânsito de todos os pontos de conexão; ônibus Freiburg–BSL e trens Freiburg–FRA/ZRH nas datas reais.
 
-## 15. Pendências, alternativas e decisões
+### 18. Pendências, alternativas e decisões
+
+#### Pendências, alternativas e decisões
 
 ### Decisões e hipóteses preservadas
 
@@ -538,7 +594,9 @@ Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de plan
 - Vaduz como bate-volta apenas se respeitar o limite de tempo.
 - Passeios de montanha/lago em Lucerna e pontos específicos da Floresta Negra a selecionar depois da validação sazonal e dos transportes.
 
-## 16. Histórico de alterações
+### 19. Histórico de alterações e link de retorno ao Atlas mestre
+
+#### Histórico de alterações
 
 - **11/12/2026 — comparativo sazonal e refinamento do orçamento:** comparadas a primeira quinzena de setembro/2027 (principal) e a segunda metade de junho/2027 (alternativa). Setembro permanece preferencial; junho é viável com atenção à abertura escalonada dos lifts e às condições de trilha. Diferença financeira entre janelas não quantificável sem tarifas comparáveis; mantido o envelope de R$72.000–100.300 apenas como referência global de planejamento.
 - **11/12/2026 — estimativa preliminar de orçamento para duas pessoas:** incluída faixa de R$72.000–100.300 para o casal, com meta inicial de planejamento de R$80.000–90.000. A estimativa cobre voos multicidades, 18 noites-base e até duas noites técnicas, alimentação, transporte, atrações, seguro e contingência. Valores de 2026 são referências, não cotações garantidas para setembro de 2027; hospedagem confortável/intermediária é uma hipótese ainda não aprovada.
@@ -548,3 +606,5 @@ Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de plan
 - **11/12/2026 — revisão da ordem e da logística:** Florença foi reposicionada para depois de Ortisei e antes de La Spezia, quebrando o trecho longo das Dolomitas a Cinque Terre. A entrada internacional passou a comparar Veneza (VCE) e Milão (MXP); a saída compara Frankfurt (FRA), Zurique (ZRH) e Basileia (BSL), pois Freiburg não é aeroporto de retorno. Mantidas 17 noites-base, com eventual noite técnica de chegada/saída a decidir conforme os voos. Nenhuma reserva foi feita.
 
 - **12/12/2026 — padronização estrutural conforme Skill v1.21:** reorganizadas as informações existentes nas 16 seções obrigatórias; bate-voltas e classificação A–E posicionados em sequência; acrescentados critérios obrigatórios de hospedagem, roteiro diário de referência, seções de documentos e segurança/contatos/contingências. O comparativo sazonal foi mantido junto ao orçamento. Preservadas rota, bases, 18 noites, janela principal, alternativas, orçamento e fontes; a divergência sobre uma ou duas noites em Florença foi explicitamente registrada como pendência, sem alteração silenciosa. Nenhuma reserva ou decisão de aeroporto foi criada.
+
+[← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
