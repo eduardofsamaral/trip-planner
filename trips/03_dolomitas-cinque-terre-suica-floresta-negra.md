@@ -1,9 +1,9 @@
 ---
 trip_id: "03"
-trip_name: "Dolomitas, Cinque Terre, Suíça e Floresta Negra"
+trip_name: "Alpes, Riviera Italiana e Floresta Negra"
 ---
 
-# Viagem 03 — Dolomitas, Cinque Terre, Suíça e Floresta Negra (com Florença como etapa intermediária)
+# Viagem 03 — Alpes, Riviera Italiana e Floresta Negra
 
 > Documento individual do Atlas Pessoal de Viagens.  
 > Origem e retorno: Recife (REC). Limite: 30 dias corridos, incluindo voos, conexões e deslocamentos.  
@@ -15,7 +15,7 @@ trip_name: "Dolomitas, Cinque Terre, Suíça e Floresta Negra"
 
 ## 1. Identificação da viagem
 
-- **Viagem:** 03 — Dolomitas, Cinque Terre, Suíça e Floresta Negra.
+- **Viagem:** 03 — Alpes, Riviera Italiana e Floresta Negra.
 - **Países:** Itália, Suíça e Alemanha.
 - **Viajantes considerados no orçamento:** duas pessoas.
 - **Origem e retorno:** Recife (REC).
