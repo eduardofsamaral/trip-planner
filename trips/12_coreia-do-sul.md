@@ -269,6 +269,35 @@ Seomun Market, Modern History Alley, Cheongna Hill, Kim Kwang-seok-gil e Dongseo
 
 Jeonju Hanok Village, Gyeonggijeon e gastronomia; Gangneung, Gyeongpo e Anmok Coffee Street.
 
+#### Fotografias das atrações por cidade/região
+
+### Galeria fotográfica — cidades e patrimônio
+As imagens abaixo são referências visuais dos lugares incluídos no roteiro. As fotografias não garantem as mesmas condições de folhagem, floração, clima ou lotação nas datas da viagem.
+
+### Seul — palácios históricos
+![Palácio Gyeongbokgung, em Seul](https://commons.wikimedia.org/wiki/Special:FilePath/Gyeongbokgung_Palace.jpg?width=960)
+
+### Jeonju — arquitetura hanok
+![Vila tradicional de Jeonju Hanok](https://commons.wikimedia.org/wiki/Special:FilePath/Jeonju_Hanok_Village_South_Korea_01.jpg?width=960)
+
+### Gangneung — litoral da costa leste
+![Paisagem costeira de Gangneung](https://commons.wikimedia.org/wiki/Special:FilePath/Gangneung%2C_Korea.jpg?width=960)
+
+### Gyeongju — Bulguksa no outono
+![Templo Bulguksa cercado por cores de outono](https://commons.wikimedia.org/wiki/Special:FilePath/Bulguksa_in_Autumn.jpg?width=960)
+
+### Busan — Gamcheon Culture Village
+![Casas coloridas de Gamcheon Culture Village, Busan](https://commons.wikimedia.org/wiki/Special:FilePath/Gamcheon_Culture_Village_in_Busan%2C_South_Korea.jpg?width=960)
+
+### Créditos e licenças
+- **Gyeongbokgung Palace, Seul:** Janine Dupree, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gyeongbokgung_Palace.jpg), CC BY 2.0.
+- **Jeonju Hanok Village:** Hankook12, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jeonju_Hanok_Village_South_Korea_01.jpg), CC0 1.0.
+- **Gangneung, Korea:** Bunsik, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gangneung,_Korea.jpg), CC0 1.0.
+- **Bulguksa in Autumn:** Macbest1982, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bulguksa_in_Autumn.jpg), CC BY-SA 4.0.
+- **Gamcheon Culture Village in Busan:** VN.NguyenDucDuy, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gamcheon_Culture_Village_in_Busan,_South_Korea.jpg), CC BY-SA 4.0.
+
+As imagens não foram alteradas. CC BY exige atribuição; CC BY-SA exige atribuição e que adaptações sejam compartilhadas sob licença compatível. CC0 permite reutilização sem exigência de atribuição, embora o crédito tenha sido mantido. Conferir novamente as páginas de origem antes de qualquer reutilização fora deste documento.
+
 ### 10. Gastronomia e culinária local
 
 ![Bibimbap coreano com vegetais e acompanhamentos](https://commons.wikimedia.org/wiki/Special:FilePath/Korean_Bibimbap.jpg?width=960)
@@ -358,33 +387,6 @@ A classificação abaixo é **preliminar**, baseada na organização atual do ro
 - [Mapa: Busan — Gamcheon, Haedong Yonggungsa e praias](https://www.google.com/maps/search/?api=1&query=Gamcheon%20Haedong%20Yonggungsa%20Haeundae%20Busan%20South%20Korea)
 
  > O mapa geral é esquemático: os trechos Seul–Jeju e Jeju–Busan são voos domésticos, não conexões terrestres. Os mapas não substituem a validação de horários, estações, tarifas e disponibilidade na Korail e nas companhias aéreas.
-
-### Galeria fotográfica — cidades e patrimônio
-As imagens abaixo são referências visuais dos lugares incluídos no roteiro. As fotografias não garantem as mesmas condições de folhagem, floração, clima ou lotação nas datas da viagem.
-
-### Seul — palácios históricos
-![Palácio Gyeongbokgung, em Seul](https://commons.wikimedia.org/wiki/Special:FilePath/Gyeongbokgung_Palace.jpg?width=960)
-
-### Jeonju — arquitetura hanok
-![Vila tradicional de Jeonju Hanok](https://commons.wikimedia.org/wiki/Special:FilePath/Jeonju_Hanok_Village_South_Korea_01.jpg?width=960)
-
-### Gangneung — litoral da costa leste
-![Paisagem costeira de Gangneung](https://commons.wikimedia.org/wiki/Special:FilePath/Gangneung%2C_Korea.jpg?width=960)
-
-### Gyeongju — Bulguksa no outono
-![Templo Bulguksa cercado por cores de outono](https://commons.wikimedia.org/wiki/Special:FilePath/Bulguksa_in_Autumn.jpg?width=960)
-
-### Busan — Gamcheon Culture Village
-![Casas coloridas de Gamcheon Culture Village, Busan](https://commons.wikimedia.org/wiki/Special:FilePath/Gamcheon_Culture_Village_in_Busan%2C_South_Korea.jpg?width=960)
-
-### Créditos e licenças
-- **Gyeongbokgung Palace, Seul:** Janine Dupree, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gyeongbokgung_Palace.jpg), CC BY 2.0.
-- **Jeonju Hanok Village:** Hankook12, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jeonju_Hanok_Village_South_Korea_01.jpg), CC0 1.0.
-- **Gangneung, Korea:** Bunsik, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gangneung,_Korea.jpg), CC0 1.0.
-- **Bulguksa in Autumn:** Macbest1982, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bulguksa_in_Autumn.jpg), CC BY-SA 4.0.
-- **Gamcheon Culture Village in Busan:** VN.NguyenDucDuy, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gamcheon_Culture_Village_in_Busan,_South_Korea.jpg), CC BY-SA 4.0.
-
-As imagens não foram alteradas. CC BY exige atribuição; CC BY-SA exige atribuição e que adaptações sejam compartilhadas sob licença compatível. CC0 permite reutilização sem exigência de atribuição, embora o crédito tenha sido mantido. Conferir novamente as páginas de origem antes de qualquer reutilização fora deste documento.
 
 ### 14. Transportes internacionais e internos
 
