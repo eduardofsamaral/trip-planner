@@ -1,3 +1,8 @@
+---
+trip_id: "07"
+trip_name: "México — Yucatán"
+---
+
 # Viagem 7 --- México: Yucatán, Chichén Itzá e cenotes
 
 > Documento individual do Atlas Pessoal de Viagens.
