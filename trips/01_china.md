@@ -30,7 +30,15 @@ trip_name: "China"
 
 ### 2. Atratividade e experiências prioritárias
 
-Síntese executiva das experiências prioritárias: **a consolidar a partir do catálogo de atrações da seção 10**, preservando as prioridades já registradas. Esta seção não substitui nem duplica as fichas detalhadas. Não foram criadas novas prioridades nesta reorganização.
+A atratividade está na combinação de patrimônio imperial e arqueologia com paisagens naturais de grande escala. As experiências que já aparecem como centrais no roteiro são:
+
+- **Beijing:** Cidade Proibida, Templo do Céu, Palácio de Verão e Grande Muralha em Mutianyu.
+- **Xi’an:** Exército de Terracota, muralhas e patrimônio histórico.
+- **Pengfeng (Jiuzhaigou):** um dia completo no parque de Jiuzhaigou e excursão separada a Huanglong, mantendo a mesma hospedagem.
+- **Zhangjiajie:** parque florestal, Tianmen Mountain e Furong como visita de passagem/bate-volta.
+- **Chengdu e Chongqing:** pandas, cultura e gastronomia de Sichuan, arquitetura urbana e mirantes.
+
+A prioridade diferencial é a paisagem de outono em Jiuzhaigou/Huanglong. Shanghai e Hong Kong/Macau continuam extensões opcionais, não incluídas no roteiro-base.
 
 ### 3. Época recomendada e comparativo sazonal
 
@@ -55,7 +63,7 @@ Síntese executiva das experiências prioritárias: **a consolidar a partir do c
 
 ### 4. Viabilidade, rota e duração
 
-A viabilidade porta a porta deve ser confirmada com voos e conexões reais, respeitando Recife (REC) como origem e retorno e o limite de 30 dias corridos. A classificação conclusiva permanece **pendente de validação** quando os dados existentes não comprovarem todos os fatores críticos.
+**Avaliação preliminar: viável em princípio, ainda não validada para compra.** O modelo atual considera 20 noites na China e cerca de 25 dias porta a porta desde/para Recife, com intervalo de planejamento de 24–27 dias. Há margem em relação ao teto de 30 dias, mas a confirmação depende de voos open jaw REC–Beijing / Chongqing–REC, conexões protegidas e horários reais dos trens e transfers. A sequência terrestre tem lógica geográfica e a divisão de Chengdu em duas estadias reduz o risco de conexões apertadas. O trecho Chengdu–Zhangjiajie e o acesso Pengfeng–Huanglong permanecem pontos operacionais a validar. Não incluir Hong Kong/Macau ou Xangai sem novo teste de duração e ritmo.
 
 
 
@@ -63,7 +71,7 @@ A viabilidade porta a porta deve ser confirmada com voos e conexões reais, resp
 
 ### 5. Orçamento resumido e custo-benefício
 
-Resumo a derivar exclusivamente do orçamento detalhado da seção 14, com as mesmas premissas, data-base e número de viajantes. Não foi criado novo total nem recalculada qualquer estimativa nesta reorganização.
+**Orçamento-base vigente para duas pessoas:** **R$ 54.800–78.900**, já incluindo contingência de 10%, para 20 noites, padrão confortável e rota continental sem Hong Kong/Macau/Xangai. O intervalo deriva do orçamento detalhado da seção 14; não é cotação nem reserva. A maior incerteza está nos voos internacionais open jaw e no custo final de Chengdu–Zhangjiajie. Meta de planejamento: usar a faixa completa até haver tarifas aéreas e hospedagens observáveis. Reconfirmar câmbio, ingressos sazonais, tarifas ferroviárias e cotação formal do MPV em Pengfeng antes da compra.
 
 ### 6. Rota detalhada e sequência geográfica
 
@@ -77,7 +85,7 @@ Resumo a derivar exclusivamente do orçamento detalhado da seção 14, com as me
 
 A intenção é consolidar os destinos prioritários em uma única viagem, respeitando o limite absoluto de 30 dias. A estimativa de 24–27 dias é uma hipótese de planejamento, a validar com datas, voos internacionais e horários reais dos trens. Se o teste porta a porta ultrapassar 30 dias ou exigir um ritmo excessivo, será necessário reduzir noites/atrações secundárias ou rever o agrupamento antes de confirmar o roteiro.
 
-**Sequência terrestre principal em estudo:** Recife → Beijing → Xi’an → Chengdu (1 noite de conexão) → Jiuzhaigou/Huanglong (3 noites em Pengfeng) → Chengdu (2 noites de visita) → Zhangjiajie (Furong em bate-volta) → Chongqing → Recife. A divisão de Chengdu em duas estadias é uma solução logística deliberada: cria margem entre os trens de Xi’an e Huanglongjiuzhai, mantém uma única hospedagem durante os parques e evita tentar chegar a Zhangjiajie no mesmo dia do retorno da região de Jiuzhaigou/Huanglong. Chongqing permanece como cidade final e aeroporto preferencial de saída (CKG), não como reserva.
+**Sequência terrestre principal em estudo:** Recife → Beijing → Xi’an → Chengdu (1 noite de conexão) → Pengfeng (Jiuzhaigou; 3 noites, com Huanglong em bate-volta) → Chengdu (2 noites de visita) → Zhangjiajie (Furong em bate-volta) → Chongqing → Recife. A divisão de Chengdu em duas estadias é uma solução logística deliberada: cria margem entre os trens de Xi’an e Huanglongjiuzhai, mantém uma única hospedagem durante os parques e evita tentar chegar a Zhangjiajie no mesmo dia do retorno da região de Jiuzhaigou/Huanglong. Chongqing permanece como cidade final e aeroporto preferencial de saída (CKG), não como reserva.
 
 **Duração de referência:** 24–27 dias porta a porta. O calendário diário de referência usa 25 dias como hipótese de trabalho. A distribuição mantém 20 noites no destino; horários reais de trem, transfers e voos ainda precisam ser validados, e o total final deve permanecer em até 30 dias corridos desde Recife.
 
@@ -91,7 +99,7 @@ A intenção é consolidar os destinos prioritários em uma única viagem, respe
 | 1 | Beijing | 4 | Cidade Proibida, Templo do Céu, Palácio de Verão e Grande Muralha (Mutianyu como opção inicial) |
 | 2 | Xi’an | 3 | Exército de Terracota, muralhas, bairro muçulmano e patrimônio histórico |
 | 3 | Chengdu — primeira estadia | 1 | Pernoite de conexão após o trem de Xi’an; sem agenda turística obrigatória |
-| 4 | Jiuzhaigou / Pengfeng | 3 | Uma única hospedagem em Pengfeng; um dia inteiro em Jiuzhaigou e bate-volta privativo a Huanglong |
+| 4 | Pengfeng (Jiuzhaigou) | 3 | Uma única hospedagem em Pengfeng; um dia inteiro em Jiuzhaigou e bate-volta privativo a Huanglong |
 | 5 | Chengdu — segunda estadia | 2 | Retorno dos parques, pandas, cultura e gastronomia de Sichuan |
 | 6 | Zhangjiajie | 5 | Zhangjiajie National Forest Park e Tianmen Mountain; Furong em bate-volta, sem troca de hotel |
 | 7 | Chongqing | 2 | Centro urbano, arquitetura, mirantes e gastronomia; cidade final e aeroporto preferencial de saída |
@@ -124,7 +132,7 @@ Esta seção complementa a distribuição de hospedagens. Os tempos são estimat
 | **Beijing** | Grande Muralha — Mutianyu | Patrimônio, muralhas, torres de vigia e paisagem montanhosa | Ônibus turístico direto: cerca de 1h10–1h30 entre o ponto de embarque e Mutianyu; estimar **1h30–2h porta a porta** desde hotel central, conforme acesso ao terminal | **Recomendado — dia inteiro.** É a seção da Muralha já priorizada no roteiro. Usar ônibus turístico ou transfer identificado; confirmar ponto de embarque, horários de retorno e eventual teleférico/descida. |
 | **Xi’an** | Exército de Terracota (com Huaqing Palace apenas se houver tempo) | Arqueologia Qin, mausoléus e história imperial | Táxi/DiDi: cerca de 1h; metrô + ônibus: 1h30–2h; estimar **1h15–2h porta a porta**, conforme modal e hospedagem | **Essencial — dia inteiro.** Já está previsto no roteiro. Comprar ingresso com passaporte e reservar tempo suficiente no museu. Huaqing Palace é uma extensão opcional próxima à rota, não deve comprometer a visita principal. |
 | **Chengdu** | Leshan — Grande Buda | Patrimônio budista, escultura monumental e paisagem fluvial | Trem rápido: aproximadamente 45–60 min até Leshan + 20–45 min de táxi/ônibus até a área cênica; estimar **1h30–2h porta a porta** | **Opcional, com valor cultural alto — dia inteiro.** Só incluir se substituir um dia urbano de Chengdu ou se a estadia for ampliada sem pressionar o limite de 30 dias. Não está incluído no calendário-base. |
-| **Pengfeng / Jiuzhaigou** | Huanglong Scenic Area | Piscinas naturais de travertino e paisagem de altitude | **Principal em avaliação: MPV privativo**, com referência rodoviária de 1h30–1h35 por sentido entre a região da entrada de Jiuzhaigou e Huanglong; planejar **1h45–2h por sentido**. **Alternativa: ônibus compartilhado/público**, cuja ligação direta continua anunciada em páginas consultadas em dezembro de 2026. Uma referência de turismo lista saída da estação rodoviária de Zhangzha às 07h40, chegada por volta de 10h, cerca de 5h no parque e retorno às 15h30; outra plataforma anuncia saídas de hotéis da região entre 07h e 09h, com permanência de 4–5h e retorno à tarde. Horários, embarque e tarifas variam por operador e precisam ser reconfirmados para outubro de 2027. | **Bate-volta mantido — dia longo.** No MPV, reservar 4h30–5h de visita e aproximadamente 8–9h no total. O ônibus é alternativa viável em princípio: a Ctrip descreve embarque em hotéis da área de Jiuzhaigou ou pontos fixos, mas o ônibus regular não garante coleta na porta. Confirmar com o hotel em Pengfeng o ponto mais próximo, caminhada até ele e elegibilidade para embarque; confirmar também se aceitam passageiros estrangeiros e como comprar. Não fixar a tarifa de ¥47 de 2024 como preço atual. Em qualquer modal, retornar ao mesmo hotel e não levar bagagem. |
+| **Pengfeng (Jiuzhaigou)** | Huanglong Scenic Area | Piscinas naturais de travertino e paisagem de altitude | **Principal em avaliação: MPV privativo**, com referência rodoviária de 1h30–1h35 por sentido entre a região da entrada de Jiuzhaigou e Huanglong; planejar **1h45–2h por sentido**. **Alternativa: ônibus compartilhado/público**, cuja ligação direta continua anunciada em páginas consultadas em dezembro de 2026. Uma referência de turismo lista saída da estação rodoviária de Zhangzha às 07h40, chegada por volta de 10h, cerca de 5h no parque e retorno às 15h30; outra plataforma anuncia saídas de hotéis da região entre 07h e 09h, com permanência de 4–5h e retorno à tarde. Horários, embarque e tarifas variam por operador e precisam ser reconfirmados para outubro de 2027. | **Bate-volta mantido — dia longo.** No MPV, reservar 4h30–5h de visita e aproximadamente 8–9h no total. O ônibus é alternativa viável em princípio: a Ctrip descreve embarque em hotéis da área de Jiuzhaigou ou pontos fixos, mas o ônibus regular não garante coleta na porta. Confirmar com o hotel em Pengfeng o ponto mais próximo, caminhada até ele e elegibilidade para embarque; confirmar também se aceitam passageiros estrangeiros e como comprar. Não fixar a tarifa de ¥47 de 2024 como preço atual. Em qualquer modal, retornar ao mesmo hotel e não levar bagagem. |
 | **Zhangjiajie** | Furong Ancient Town | Arquitetura tradicional Tujia, casas sobre palafitas, cachoeira e núcleo histórico iluminado | Trem direto: 23–30 min + 10–15 min de táxi/transfer da estação à cidade antiga; estimar **1h–1h30 porta a porta** desde hotel central, por sentido | **Recomendado — meio dia longo/tarde e início da noite.** Já faz parte do roteiro. Comprar ida e volta com antecedência e conferir o último trem; sair da cidade antiga 75–90 min antes do embarque de retorno. |
 | **Hong Kong (somente no Modelo A ou B)** | Macau | Centro Histórico, herança luso-chinesa, templos e arquitetura | Ferry: cerca de 60 min entre terminais, mais acesso urbano, imigração e espera; estimar **1h30–2h porta a porta** por sentido | **Recomendado apenas se Hong Kong for escolhida como base.** É uma alternativa de roteiro, não parte da viagem continental principal. Confirmar último ferry, formalidades de fronteira e regras de entrada para brasileiros. |
 
@@ -238,7 +246,7 @@ Calendário indicativo de 25 dias porta a porta, compatível em princípio com a
 | 8 | Xi’an | Exército de Terracota; Huaqing Palace somente se houver tempo e energia. |
 | 9 | Xi’an | Muralhas, Bairro Muçulmano e patrimônio urbano. |
 | 10 | Chengdu — 1ª estadia | Trem Xi’an North–Chengdu East (preferir chegada durante a tarde); pernoite próximo à estação para facilitar a saída cedo do dia seguinte. |
-| 11 | Pengfeng / Jiuzhaigou | Trem cedo Chengdu East–Huanglongjiuzhai (janela-alvo 6h–7h) e MPV até Pengfeng; deixar as malas no hotel e descansar. |
+| 11 | Pengfeng (Jiuzhaigou) | Trem cedo Chengdu East–Huanglongjiuzhai (janela-alvo 6h–7h) e MPV até Pengfeng; deixar as malas no hotel e descansar. |
 | 12 | Pengfeng / Jiuzhaigou | Dia inteiro no Jiuzhaigou National Park; entrada cedo e retorno a pé ao hotel em Pengfeng. |
 | 13 | Pengfeng / Jiuzhaigou | Bate-volta a Huanglong Scenic Area; MPV privativo como opção principal em avaliação (aprox. 8–9h para estrada e visita). Ônibus compartilhado/público é alternativa, condicionada à confirmação de embarque próximo a Pengfeng, aceitação de passageiros estrangeiros, horários e tempo de visita. Retorno ao mesmo hotel, sem bagagem. |
 | 14 | Chengdu — 2ª estadia | Check-out; MPV até Huanglongjiuzhai (cerca de 2h com margem) e trem à tarde para Chengdu East. |
