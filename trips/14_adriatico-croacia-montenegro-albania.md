@@ -222,7 +222,7 @@ A Arriva informa que há paradas rodoviárias junto às entradas do parque e que
 
 - **22 dias:** REC–VCE chega no Dia 2 sem pernoite adicional em cidade de conexão; TIA–MAD ocorre na terça ou quinta e MAD–REC no dia seguinte, quarta ou sexta, conforme programação publicada consultada.
 - **23 dias:** acrescenta-se uma noite técnica em Lisboa caso a chegada REC–LIS não conecte de forma segura com LIS–VCE no mesmo dia; o calendário turístico começa um dia depois.
-- **24 dias:** cenário de planejamento mais protegido, com uma noite técnica adicional ou um dia de margem operacional, desde que as datas dos voos coincidam. A margem não deve ser usada para encaixar mais atrações.
+- **24 dias:** cenário em que o outbound exige uma noite técnica em Lisboa e o retorno de sábado por TIA–MAD exige duas noites em Madrid. Se apenas uma dessas condições ocorrer, a referência é de 23 dias. Qualquer dia adicional de margem deve ser somado separadamente e permanecer dentro do limite de 30.
 - **Sábado em TIA–MAD:** a programação consultada para W45271 aponta chegada a Madrid à noite; como IB139 não aparece no domingo no padrão publicado para setembro, pode ser necessária uma segunda noite em Madrid e retorno na segunda-feira. Isso deve ser calculado antes de fixar datas.
 
 **Conclusão:** substituir a antiga estimativa genérica de 24–28 dias por uma faixa de trabalho de **22–24 dias**, sujeita à combinação real dos voos. A rota de 19 noites-base cabe no teto de 30 dias com margem; não há motivo documentado para acrescentar noites turísticas agora. Se a combinação aérea ultrapassar 24 dias, a folga pode ser mantida até o limite de 30, sem presumir que todo o espaço deva ser preenchido.
