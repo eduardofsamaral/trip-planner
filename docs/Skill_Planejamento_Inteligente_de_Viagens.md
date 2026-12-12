@@ -1,6 +1,6 @@
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.27  
+**Versão:** 1.30  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -44,7 +44,7 @@ Aplicar o princípio de **um único local principal de manutenção por informa�
 
 | Tipo de informação | Local principal | O que os demais documentos podem repetir |
 |---|---|---|
-| Regras, parâmetros gerais, critérios e procedimentos | Esta Skill | Resumo curto ou link, sem reproduzir o texto integral |
+| Regras, parâmetros gerais, critérios e procedimentos de planejamento | Esta Skill | Resumo curto ou link, sem reproduzir o texto integral |\n| Catálogo de atrações, classificação, preços, acesso e pagamentos por cidade | [Skill — Guia de Atrações por Cidade](./Skill_Guia_de_Atracoes_por_Cidade.md) | Seleção e síntese no roteiro, com fonte e data; não duplicar o catálogo completo |\n| Gastronomia local, pratos, ingredientes, alergênicos, restaurantes, preços e pagamentos | [Skill — Guia de Gastronomia Local](./Skill_Guia_de_Gastronomia_Local.md) | Seleção e síntese no roteiro, com fonte e data; não duplicar o catálogo completo |
 | Índice de viagens, estado geral, agrupamentos e decisões estruturais transversais | Atlas mestre | Referência ou resumo de navegação |
 | Rota, cidades-base, noites, atrações, transportes, hospedagem, custos, vistos, segurança, contatos, mapas, fontes e pendências específicas | Documento individual da viagem | No Atlas, somente o foco, estado e decisões estruturais indispensáveis |
 | Navegação, estrutura do repositório e instruções rápidas | README | Links para os documentos oficiais |
@@ -158,6 +158,7 @@ Pesquisar informações atuais sempre que afetarem a decisão ou a execução, e
 - Voos, trens, ônibus, balsas, estradas, conexões e horários.
 - Tarifas, ingressos, reservas, permissões e lotação.
 - Horários de atrações, dias de fechamento e sazonalidade.
+- Para cada atração prioritária com sazonalidade relevante, identificar a melhor janela, períodos a evitar e motivo; distinguir experiência ideal, calendário de funcionamento e restrições de acesso.
 - Clima, feriados, eventos, condições de trilhas e acessibilidade.
 - Hospedagem e custos quando houver estimativa orçamentária.
 
@@ -301,9 +302,10 @@ Apresentar faixa baixa/alta quando os preços forem incertos. Explicitar moeda, 
 - Comparar o orçamento com **escopo idêntico**: mesmos viajantes, duração, cidades/noites, padrão de conforto, bagagem, categorias, margem de contingência e origem/retorno configurados na seção 9.2. Abrir ao menos passagens internacionais, hospedagem, transporte interno, alimentação, atrações/excursões, seguro e total. Explicitar câmbio, data e fonte.
 - Não inventar tarifas futuras nem aplicar percentuais como se fossem cotações. Quando não houver preços observáveis para as duas janelas, apresentar uma **estimativa modelada** com a hipótese e o intervalo de variação identificados; separar valores observados de provisões e registrar o que depende de cotação real. Se nem uma faixa defensável puder ser construída, marcar a diferença como “não quantificável com os dados disponíveis” e explicar por quê.
 - Apresentar uma tabela de decisão com vantagens, desvantagens, risco sazonal, impacto financeiro estimado e recomendação. A conclusão deve dizer qual período oferece melhor equilíbrio e em que circunstância a alternativa seria preferível.
-- Quando a comparação sazonal for aplicável (pelo menos 7/9 pontos nos critérios não sazonais), os dois cenários devem respeitar a duração máxima configurada na seção 9.2, ritmo confortável e as demais regras de transporte/vistos. Se a alternativa exigir mudar bases, noites ou rota, identificá-la como variante e não alterar o roteiro principal.
+- A pesquisa da melhor época e dos períodos a evitar para cada atração prioritária aplica-se sempre que houver sazonalidade relevante, independentemente da pontuação 7/9. O limiar de 7/9 restringe apenas a comparação sazonal completa da viagem entre dois períodos, não os alertas ou janelas específicas de atrações.
+- Quando a comparação sazonal completa for aplicável (pelo menos 7/9 pontos nos critérios não sazonais), os dois cenários devem respeitar a duração máxima configurada na seção 9.2, ritmo confortável e as demais regras de transporte/vistos. Se a alternativa exigir mudar bases, noites ou rota, identificá-la como variante e não alterar o roteiro principal.
 - A comparação é planejamento, não reserva nem aprovação de mudança. Preservar a estação principal e as decisões existentes até manifestação explícita do usuário.
-- **Posicionamento no documento individual:** quando a viagem tiver pelo menos 7/9 pontos nos critérios não sazonais, inserir a seção “Comparativo sazonal — período principal x alternativo” logo após o orçamento consolidado (ou, se o orçamento estiver no fim do documento, imediatamente depois dele), com tabelas e fontes. Atualizar o Atlas mestre com as duas janelas e os totais comparativos. Abaixo de 7/9 pontos não sazonais, registrar a pendência de análise sazonal sem criar a seção comparativa.
+- **Posicionamento no documento individual:** apresentar no Bloco A, seção “Época recomendada e comparativo sazonal”, a conclusão resumida e as janelas por atração prioritária. Quando a viagem tiver pelo menos 7/9 pontos nos critérios não sazonais, inserir o comparativo completo (tabelas, orçamento de escopo idêntico e fontes) como subseção da seção “Orçamento detalhado e premissas”, no Bloco C. Abaixo de 7/9 pontos não sazonais, manter apenas as janelas/alertas específicos e registrar a pendência de comparação completa.
 
 ### Etapa 9 — Preparação, segurança e contingência
 
@@ -365,34 +367,60 @@ Ao concluir, informar exatamente quais arquivos foram alterados, o que mudou, o 
 
 ## 5. Ordem obrigatória e estrutura dos documentos individuais
 
-**Todos os documentos individuais de viagem, independentemente do estado ou nível de desenvolvimento, devem seguir a mesma sequência principal.** A padronização facilita leitura, comparação entre viagens e localização das informações. Não limitar esta regra aos documentos classificados como avançados.
+**Todos os documentos individuais de viagem, independentemente do estado ou nível de desenvolvimento, devem seguir a mesma sequência principal.** A estrutura segue uma lógica de decisão antes de execução: primeiro avaliar se a viagem vale a pena, quando fazê-la e se é viável; depois definir seu formato; por fim, transformar a escolha em um plano executável e preparar a viagem.
 
 Usar a ordem abaixo. Omitir uma seção somente quando ela for realmente inaplicável ao destino, sem deslocar as demais seções para uma ordem diferente. Não criar conteúdo fictício para preencher lacunas: registrar “a pesquisar” ou “a confirmar” dentro da seção correspondente. Se o documento ainda estiver incompleto, manter os títulos na ordem-padrão e identificar as lacunas.
 
-1. **Identificação da viagem** — título, objetivo, estado do planejamento, viajantes e premissas gerais; origem e retorno configurados na seção 9.2 e limite de duração correspondente.
-2. **Rota e duração** — resumo do percurso, cidades de entrada/saída, duração porta a porta e configuração recomendada.
-3. **Época recomendada e comparativo sazonal (quando pelo menos 7/9 pontos nos critérios não sazonais)** — janela principal, alternativas, clima, lotação, operação e impacto nos custos. Abaixo da nota mínima, registrar somente alertas sazonais indispensáveis e a pendência de comparação.
-4. **Cidades-base, noites e hospedagem por região** — sequência das bases, distribuição de noites, bairros/áreas candidatas e critérios práticos de hospedagem.
-5. **Bate-voltas por cidade-base** — imediatamente após cidades-base/noites, sem intercalar outra seção.
-6. **Atrações por modalidade de acesso e excursões específicas** — imediatamente após bate-voltas, com classificação A–E, acesso autônomo, serviço/excursão, tempo útil, custos/restrições e pendências quando aplicáveis.
-7. **Atrações e passeios por cidade ou região** — museus, patrimônio, natureza, trilhas, experiências especiais, ingressos e reservas.
-8. **Roteiro diário de referência** — sequência dia a dia, noites, deslocamentos e margens.
-9. **Mapas e referências visuais** — mapas por grupo/base e, quando existentes, fotografias com créditos, licenças e links de origem.
-10. **Transportes internacionais e internos** — comparação porta a porta de duração, custo, conforto, frequência, bagagem, terminais e risco de conexão.
-11. **Orçamento detalhado e premissas** — custos por categoria, atrações, hospedagem, transportes, contingência, total e nível de confiança.
-12. **Documentos, vistos e regras de entrada** — passaporte, vistos, trânsito, alfândega e requisitos específicos.
-13. **Segurança, saúde, cultura, contatos e contingências** — cuidados por contexto, assistência, seguro, emergências e contatos oficiais.
-14. **Fontes consultadas e itens a reconfirmar** — fontes agrupadas por assunto, data de consulta e pendências de validação.
-15. **Pendências, alternativas e decisões** — separar claramente decisões aprovadas, sugestões, hipóteses e questões em aberto.
-16. **Histórico de alterações e link de retorno ao Atlas mestre** — registrar data, escopo, arquivos relacionados e manter o link relativo vigente.
+### Bloco A — Decidir se vale a pena
+
+1. **Resumo executivo e ficha de decisão** — objetivo e identidade da viagem; estado do planejamento; viajantes e premissas; experiências que justificam o destino; janela principal e alternativas; duração porta a porta; faixa de orçamento resumido; viabilidade atual; riscos, limitações e decisões pendentes. Distinguir claramente recomendação, hipótese, informação confirmada e decisão aprovada.
+2. **Atratividade e experiências prioritárias** — razões para visitar; experiências distintivas; atrações e regiões que mais justificam a viagem; relevância e prioridade; aspectos que podem não corresponder às expectativas. Não substituir o catálogo detalhado de atrações.
+3. **Época recomendada e comparativo sazonal** — melhor janela para as experiências prioritárias, períodos alternativos e períodos a evitar; clima, lotação, funcionamento, acessibilidade sazonal e impactos nos custos. Aplicar a regra de elegibilidade de 7/9 pontos não sazonais para a comparação sazonal completa; abaixo dela, registrar alertas indispensáveis e lacunas, sem conclusão sazonal definitiva.
+4. **Viabilidade, rota e duração** — origem e retorno configurados na seção 9.2; países/cidades de entrada e saída; agrupamento geográfico; duração porta a porta; conexões, fronteiras, restrições operacionais e cumprimento do limite máximo; conclusão explícita de viabilidade (viável, viável com ressalvas, pendente de validação ou inviável nas condições atuais), sempre justificada.
+5. **Orçamento resumido e custo-benefício** — faixa total estimada para o número de viajantes configurado, por pessoa e total do grupo quando útil; grandes categorias de custo; custo-benefício e fatores de maior impacto; confiança da estimativa; diferenças entre janelas sazonais quando aplicável. É um resumo derivado do orçamento detalhado, não uma segunda estimativa independente nem uma cotação confirmada.
+
+### Bloco B — Definir o formato da viagem
+
+6. **Rota detalhada e sequência geográfica** — percurso recomendado, cidades de entrada/saída, ordem das regiões e alternativas de configuração.
+7. **Cidades-base, noites e hospedagem por região** — sequência das bases, distribuição de noites, bairros/áreas candidatas e critérios práticos de hospedagem.
+8. **Bate-voltas por cidade-base** — imediatamente após cidades-base/noites, sem intercalar outra seção.
+9. **Atrações por modalidade de acesso e excursões específicas** — imediatamente após bate-voltas, com classificação A–E, acesso autônomo, serviço/excursão, tempo útil, custos, sazonalidade/restrições e pendências.
+10. **Atrações e gastronomia por cidade ou região** — seleção resumida de atrações prioritárias e comidas/bebidas locais a experimentar, com indicações práticas e sem reproduzir os catálogos completos das Skills complementares.
+
+### Bloco C — Transformar em roteiro executável
+
+11. **Roteiro diário de referência** — sequência dia a dia, noites, deslocamentos, margens e alternativas.
+12. **Mapas e referências visuais** — mapas por grupo/base e, quando existentes, fotografias com créditos, licenças e links de origem.
+13. **Transportes internacionais e internos** — comparação porta a porta de duração, custo, conforto, frequência, bagagem, terminais e risco de conexão.
+14. **Orçamento detalhado e premissas** — custos por categoria, atrações, hospedagem, transportes, contingência, total, cenários comparáveis e nível de confiança.
+
+### Bloco D — Preparar e controlar
+
+15. **Documentos, vistos e regras de entrada** — passaporte, vistos, trânsito, alfândega e requisitos específicos.
+16. **Segurança, saúde, cultura, contatos e contingências** — cuidados por contexto, assistência, seguro, emergências e contatos oficiais.
+17. **Fontes consultadas e itens a reconfirmar** — fontes agrupadas por assunto, data de consulta e pendências de validação.
+18. **Pendências, alternativas e decisões** — separar claramente decisões aprovadas, sugestões, hipóteses e questões em aberto.
+19. **Histórico de alterações e link de retorno ao Atlas mestre** — registrar data, escopo, arquivos relacionados e manter o link relativo vigente.
 
 ### Regras de aplicação da ordem
 
 - A ordem principal é obrigatória para **todos** os roteiros do projeto, inclusive os ainda em pesquisa ou em desenvolvimento; “avançado” não é condição para padronização.
-- Os títulos podem ser adaptados ao destino, mas sua função e posição devem permanecer reconhecíveis. Seções específicas (por exemplo, trilhas, cruzeiros, fronteiras, travessias ou excursões) devem ficar subordinadas à seção principal correspondente, sem quebrar a sequência.
+- Os quatro blocos devem permanecer visualmente identificados no documento. Os títulos podem ser adaptados ao destino, mas sua função e posição devem continuar reconhecíveis.
+- O resumo executivo deve permitir uma primeira decisão sem exigir a leitura integral do roteiro. Apresentar apenas conclusões sustentadas pelo nível atual da pesquisa; lacunas devem aparecer como pendências, não como fatos.
+- A ficha de decisão não aprova a viagem, a época ou uma reserva. Preservar o estado do planejamento e as decisões expressas pelo usuário.
+- A viabilidade deve considerar origem e retorno, limite de duração, ritmo, transporte, vistos, segurança, sazonalidade e orçamento. Não classificar como viável sem verificar os fatores críticos conhecidos.
+- O orçamento resumido deve ser derivado da seção detalhada, com o mesmo número de viajantes, moeda, data-base e premissas. Se ainda não houver dados suficientes, apresentar faixa preliminar ou “a pesquisar”, sem falsa precisão.
 - A seção de cidades-base deve concentrar a distribuição de noites e as informações de hospedagem por base. Evitar duplicar critérios de hospedagem em seção distante; detalhes extensos podem ser subseções dessa mesma seção.
 - “Bate-voltas por cidade-base” deve vir imediatamente após “Cidades-base, noites e hospedagem por região”.
 - “Atrações por modalidade de acesso e excursões específicas” deve vir imediatamente após “Bate-voltas por cidade-base”.
+- A seção “Atrações e gastronomia por cidade ou região” deve apresentar uma síntese curta para cada cidade/base relevante. Como referência, incluir cerca de 3–5 atrações e 2–4 pratos, bebidas ou especialidades por cidade, ajustando a quantidade à importância do destino, ao tempo disponível e à oferta local; não preencher cotas artificialmente.
+- Para atrações, registrar nome, motivo da escolha, região/localização e uma nota prática relevante. Quando a sazonalidade afetar a experiência, incluir uma indicação curta da melhor época e do período a evitar, remetendo à ficha completa da atração.
+- Para gastronomia, registrar nome local, breve descrição, momento habitual de consumo e, quando possível, um ou dois locais onde experimentar.
+- Não repetir fichas completas de atrações, ingredientes, história culinária, alergênicos, horários, preços detalhados ou listas extensas de restaurantes. Incluir apenas alertas essenciais para a decisão, como sazonalidade, alergênico relevante conhecido, necessidade de reserva ou limitação de acesso.
+- Para restaurantes, só afirmar que oferecem um prato específico quando houver evidência atual do menu. Se não houver confirmação, identificar como sugestão de estabelecimento/culinária, não como oferta confirmada.
+- Quando o preço for útil e estiver disponível, apresentar apenas uma referência na moeda local e indicar se confirmado ou estimado; caso não haja dado confiável, escrever “não encontrado”.
+- Incluir meios de pagamento somente quando houver confirmação específica do estabelecimento/atração; se não houver informação, indicar “não encontrado” ou “não confirmado”, sem inferir pela prática geral do país.
+- Usar as Skills complementares para pesquisa aprofundada quando necessário e registrar links/fontes essenciais no roteiro. A síntese não substitui a seção geral de fontes nem deve tornar o documento excessivamente longo.
 - Mapas e fotografias ficam juntos na seção de referências visuais; créditos e licenças permanecem junto às imagens.
 - Fontes devem ficar agrupadas em uma seção própria, não dispersas como substituto da bibliografia final. Manter referências contextuais junto às tabelas quando forem necessárias para interpretar preços ou regras, além da lista de fontes.
 - O histórico é sempre a última seção principal. O link para o Atlas pode aparecer também no início para navegação, mas deve permanecer registrado no encerramento da estrutura.
@@ -675,10 +703,52 @@ Estas regras são obrigatórias em todas as conversas e tarefas futuras deste pr
 
 ---
 
+## 15. Uso das Skills complementares de cidade
+
+Duas Skills independentes podem apoiar pesquisas de destino, mesmo quando não houver uma viagem em planejamento:
+
+- **[Guia de Atrações por Cidade](./Skill_Guia_de_Atracoes_por_Cidade.md):** pesquisa monumentos, museus, patrimônio, arquitetura, parques, bairros, ruas e experiências; classifica relevância, região, distância do centro, duração, preços, horários, acessibilidade, reservas e meios de pagamento.
+- **[Guia de Gastronomia Local](./Skill_Guia_de_Gastronomia_Local.md):** pesquisa pratos e bebidas representativos, origem, ingredientes, preparo, momento de consumo, sazonalidade, alergênicos, restrições alimentares e estabelecimentos que comprovadamente oferecem cada item; inclui preços e meios de pagamento.
+
+### 15.1 Quando utilizar
+
+1. Acionar a Skill de Atrações quando o usuário solicitar o que visitar, atrações de uma cidade, patrimônio, museus, parques, bairros ou experiências culturais.
+2. Acionar a Skill de Gastronomia quando o usuário solicitar comidas típicas, pratos locais, ingredientes, alergênicos, restaurantes ou onde experimentar especialidades.
+3. As duas podem ser usadas em conjunto quando a pesquisa abranger atrações e gastronomia.
+4. Não exigir essas pesquisas em toda viagem. Aplicá-las quando agregarem valor ao objetivo, ao tempo disponível e aos interesses informados.
+5. Essas Skills podem ser utilizadas isoladamente, sem criar ou alterar uma viagem no Atlas.
+
+### 15.2 Integração com o roteiro
+
+Ao aproveitar seus resultados em um documento individual:
+- selecionar atrações e refeições coerentes com interesses, localização, dias disponíveis e ritmo confortável;
+- agrupar visitas e refeições por região sem transformar proximidade geográfica em promessa de deslocamento fácil;
+- preservar a distinção entre recomendação, opção e decisão aprovada;
+- registrar no roteiro os dados operacionais relevantes, a fonte e a data da consulta, sem copiar catálogos completos;
+- revalidar horários, preços, menus, disponibilidade, reservas e meios de pagamento na etapa de preparação e antes da visita;
+- não considerar um restaurante confirmado para determinado prato sem evidência específica de menu;
+- não assumir que um meio de pagamento é aceito por um estabelecimento com base apenas no costume do país ou na aceitação por outros locais.
+
+### 15.3 Padrão comum de confiabilidade
+
+As três Skills devem usar estados claros:
+- **Confirmado:** sustentado por fonte oficial ou fonte primária atual e específica.
+- **Estimado:** aproximação fundamentada, identificada como tal, com método e data quando aplicável.
+- **Não confirmado:** informação encontrada, mas insuficientemente validada ou com divergência entre fontes.
+- **Não encontrado:** pesquisa não localizou informação confiável; não substituir por suposição.
+
+Para preços, manter sempre a moeda local como referência principal. Para meios de pagamento, pesquisar a atração ou o estabelecimento específico; não inferir bandeiras, cartões, pagamento por aproximação ou carteiras digitais a partir de informações gerais do país. Quando não houver confirmação, indicar “não confirmado” ou “não encontrado” e recomendar contato direto se a informação for decisiva.
+
+A Skill de planejamento continua responsável pela decisão de incluir atrações e refeições, organizar deslocamentos, controlar duração e orçamento e manter os documentos do projeto. As Skills complementares são fontes metodológicas de pesquisa, não substituem essas decisões.
+
+---
+
 ## Histórico de versões
 
 Os registros abaixo documentam decisões e instruções de versões anteriores. Quando uma regra histórica tiver sido substituída, prevalece o texto operacional vigente nas seções atuais desta Skill; o histórico não reativa procedimentos antigos.
 
+- **1.30 — 12/12/2026:** reorganizada a estrutura dos roteiros em quatro blocos — decidir, definir o formato, executar e preparar/controlar — com resumo executivo, avaliação explícita de viabilidade e orçamento resumido antes do roteiro detalhado; reforçada a indicação de melhor época e período a evitar para atrações cuja experiência seja sazonal.
+- **1.29 — 12/12/2026:** acrescentada seção resumida obrigatória de atrações e gastronomia por cidade/região em cada roteiro; definidos limites orientativos de seleção, conteúdo mínimo, confirmação de oferta em cardápios e tratamento conciso de preços e meios de pagamento, remetendo pesquisas extensas às Skills complementares.
 - **1.27 — 12/12/2026:** padronizada a identificação dos trechos do roteiro com o nome obrigatório da cidade; atração entre parênteses opcional quando a cidade funcionar como base para visitá-la, sem complemento quando a própria cidade for o atrativo.
 - **1.26 — 11/12/2026:** incluído checklist reutilizável de revisão editorial e de consistência dos roteiros, distinguindo correções de clareza de mudanças que exigem decisão do usuário.
 - **1.25 — 11/12/2026:** definido um local principal de manutenção para cada tipo de informação; delimitados os papéis do README, Atlas, Skill e documentos individuais; simplificado o Atlas para índice, estados, decisões estruturais e pendências prioritárias.\n- **1.24 — 11/12/2026:** alinhados README, Skill, gerador e testes do painel; corrigido o critério de voos para detectar código IATA no contexto da seção de voos sem pressupor Recife; removida a circularidade da elegibilidade sazonal (7/9 critérios não sazonais); corrigida a descrição da fonte de dados do painel e simplificadas as referências redundantes de transporte e backup.
