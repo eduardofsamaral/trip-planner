@@ -36,7 +36,7 @@ A atratividade está na combinação de centros históricos, litoral do Adriáti
 - **Ljubljana:** capital compacta e base final na Eslovênia.
 - **Veneza:** duas noites turísticas ao final, parte integrante da configuração atual.
 
-O uso prioritário de ônibus, trem e ferry é uma premissa do roteiro. A sequência e as noites estão em desenvolvimento; não há orçamento vigente após a mudança de rota.
+O uso prioritário de ônibus, trem e ferry é uma premissa do roteiro. A configuração atual soma 19 noites e já possui estimativa orçamentária preliminar, ainda sujeita à validação de voos e serviços para 2027.
 
 ### 3. Época recomendada e comparativo sazonal
 
@@ -65,17 +65,23 @@ O uso prioritário de ônibus, trem e ferry é uma premissa do roteiro. A sequê
 | Lotação | Pode continuar elevada em Dubrovnik e destinos costeiros | Pode ser menor em parte da rota, mas feriados/eventos alteram a procura |
 | Natureza/Plitvice | Parque em operação de alta temporada; calor e movimento podem ser maiores | Vegetação primaveril; condições de trilhas e água variam |
 | Transporte | Calendários de verão podem ajudar, mas não garantem serviço diário | Frequência reduzida em algumas rotas é risco maior |
-| Orçamento do casal | Pendente; estimativa anterior suspensa | Pendente; estimativa anterior suspensa |
-| Confiança dos preços | Não aplicável até recalcular | Não aplicável até recalcular |
+| Orçamento do casal | R$46.000–69.000 (estimativa) | R$45.000–67.500 (estimativa) |
+| Confiança dos preços | Média-baixa; sem cotação de voos/hotéis nas datas exatas | Média-baixa; sem cotação de voos/hotéis nas datas exatas |
 | Síntese | **Permanece a recomendação principal**, condicionada à confirmação dos transportes | Alternativa a comparar com a mesma rota, noites e aeroporto |
 
-**Conclusão sazonal:** preservar setembro como período principal. Maio–junho permanece alternativa, não substituição aprovada. A comparação financeira será refeita depois de definir noites e aeroporto, sem reaproveitar as faixas antigas.
+**Conclusão sazonal:** preservar setembro como período principal. Maio–junho permanece alternativa, não substituição aprovada. A estimativa comparativa foi refeita com as mesmas 19 noites, bases e aeroporto de referência; a diferença é pequena e não justifica, por si só, alterar a janela principal.
+
+### 4. Viabilidade, rota e duração
 
 **Avaliação preliminar: viável em duração, mas ainda dependente de confirmação aérea e de dois trechos terrestres críticos.** O calendário terrestre soma 19 noites e prevê chegada a Tirana no Dia 2, saída de Veneza no Dia 21 e chegada a Recife estimada entre os Dias 22 e 24. O envelope de planejamento é, portanto, **22–24 dias porta a porta**, incluindo voos e conexões, abaixo do teto de 30 dias. Não há voos comprados nem itinerário aéreo protegido confirmado.
 
 A sequência Tirana → Shkodër → Kotor → Dubrovnik → Split → Zadar → Ljubljana → Veneza é geograficamente contínua. O ritmo, porém, contém oito bases e sete trocas de hospedagem. Os principais riscos são: (1) serviço e fronteira Shkodër–Kotor; (2) fila de fronteira Kotor–Dubrovnik; (3) compatibilidade do ônibus de ida e volta Zadar–Plitvice no mesmo dia; (4) horário do ônibus direto Zadar–Ljubljana, que pode chegar tarde ou de madrugada; e (5) acesso a VCE no dia do voo. Manter dias leves após as travessias e não agendar atração importante na chegada.
 
 **Conclusão:** o roteiro cabe no limite temporal em cenário normal de voos, mas a viabilidade executável permanece **condicional** até validar REC–TIA, VCE–REC, conexões protegidas e horários terrestres para as datas escolhidas. Se o voo de retorno exigir saída muito cedo, reservar eventual noite técnica em Veneza/Mestre e recalcular o total e a duração. Não usar LJU, ZAG ou MXP sem comparar o percurso porta a porta completo.
+
+## Bloco B — Definir o formato da viagem
+
+### 5. Orçamento resumido e custo-benefício
 
 **Estimativa preliminar recalculada para duas pessoas:**
 
@@ -391,10 +397,8 @@ Maio–junho pode ficar cerca de R$1.000–2.000 abaixo de setembro no cenário 
 
 
 
-### Comparação aérea pendente
-A comparação deve usar datas equivalentes, mesma franquia de bagagem e bilhete protegido sempre que possível. Registrar tarifa total para o casal, número de escalas, tempo porta a porta, necessidade de pernoite técnica e custo/tempo de acesso ao aeroporto desde Ljubljana.
-
-**Não transportar automaticamente as faixas anteriores para esta configuração.** Recalcular considerando duas noites turísticas em Veneza, os voos REC–TIA e o retorno por VCE (com LJU/ZAG/MXP apenas como comparativos). Nenhuma cotação ou reserva foi feita nesta revisão.
+#### Comparação de aeroportos e premissas aéreas
+VCE permanece a referência mais coerente com as duas noites turísticas em Veneza e o acesso direto de ônibus desde Ljubljana. LJU pode reduzir o deslocamento terrestre, mas só deve substituir VCE se surgir voo protegido para Recife com horário e tarifa global melhores. ZAG exige ônibus internacional desde Ljubljana e traslado ao aeroporto; MXP envolve deslocamento terrestre consideravelmente mais longo e só compensa com economia expressiva. A provisão de R$14.000–20.000 para o casal cobre o cenário REC–TIA / VCE–REC; não representa cotação comparável nem reserva. Antes de escolher, comparar bilhete único, franquia de bagagem, escalas, acesso ao aeroporto, antecedência e duração porta a porta. Nenhum aeroporto alternativo está aprovado.
 
 
 
