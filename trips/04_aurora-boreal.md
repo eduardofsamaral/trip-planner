@@ -120,7 +120,66 @@ A alternativa de inverter Islândia e Lapônia permanece apenas como contingênc
 
 O total acima é uma primeira estrutura de ritmo, não orçamento nem calendário confirmado. Com os voos desde/para Recife, conexões e eventuais pernoites técnicos, testar cenário de aproximadamente 18–23 dias porta a porta. Manter margem para atrasos e mau tempo e nunca ultrapassar 30 dias corridos.
 
-## 5. Período recomendado e critérios para a próxima rodada
+
+
+## 5. Bate-voltas e passeios a partir das bases da Lapônia
+
+**Base mantida como referência: Rovaniemi.** Saariselkä e Inari continuam como alternativas comparativas, não como mudanças aprovadas. Para classificar um passeio como bate-volta, considerar o tempo porta a porta no inverno, não apenas a distância em linha reta. O limite de planejamento é até 3 horas por trecho; quando o acesso depende de excursão, isso deve ficar explícito. Horários 2026/27 servem apenas como referência e precisam ser revalidados para fevereiro/março de 2028.
+
+### 5.1 Rovaniemi como base — maior variedade e logística mais simples
+
+| Destino / passeio | Tempo e acesso de referência | Classificação | Recomendação |
+|---|---|---|---|
+| **Vila do Papai Noel e Círculo Polar Ártico** | Cerca de 30 min de ônibus urbano; linha 8 liga a cidade à vila. | Bate-volta fácil, meio dia | **Incluir como passeio local**, sem ocupar um dia inteiro. |
+| **Ranua Wildlife Park** | Cerca de 1h por trecho; excursões de 5–6h30 com transporte de ida e volta. Há ônibus rodoviário, mas conferir horários de retorno e compatibilidade com a visita. | Bate-volta confortável | **Boa opção**, especialmente se houver interesse em fauna ártica. |
+| **Korouoma (cachoeiras congeladas)** | Excursões guiadas de aproximadamente 6–7h, incluindo deslocamento, caminhada e pausa. Não há ônibus público direto até os acessos principais. | Bate-volta organizado | **Prioridade alta para paisagem natural**, desde que condições da trilha e esforço físico sejam adequados. |
+| **Luosto e mina de ametista Lampivaara** | Ônibus Rovaniemi–Luosto/Pyhä disponível na temporada; a visita à mina exige transporte especial de neve e horário marcado. | Bate-volta possível, dia cheio | **Boa opção**, mas sincronizar ônibus regional e horário da mina; não improvisar no mesmo dia. |
+| **Kemi e quebra-gelo** | Excursão de dia inteiro, normalmente 10–11h com traslados; alternativa por trem exige compatibilizar horários e transfer até o porto. | Bate-volta longo | **Opcional**, apenas se a experiência do quebra-gelo for prioridade. |
+| **Levi** | Aproximadamente 170 km por estrada; ônibus disponíveis, mas o deslocamento consome boa parte do dia no inverno. | Não recomendado como bate-volta | Se Levi for importante, considerar pernoite; não encaixar como passeio de rotina. |
+| **Inari e Museu Siida** | Aproximadamente 340 km; ônibus pode levar cerca de 5h por trecho. | Não é bate-volta viável | **Não incluir como bate-volta**; exigiria ao menos uma noite e reorganização da rota. |
+
+**Leitura:** Rovaniemi permite preencher 2–3 dias com passeios diferentes sem trocar de hospedagem. Priorizar Vila do Papai Noel, Ranua e escolher entre Korouoma ou Luosto conforme o interesse. Kemi é uma extensão opcional; Levi e Inari não devem ser forçadas como bate-voltas. Fontes: Visit Rovaniemi (transporte local e Ranua), operadores listados pela Visit Rovaniemi (Korouoma), Luosto (ônibus regional) e referências de transporte regional.
+
+### 5.2 Saariselkä como base — natureza, trilhas e cultura Sámi
+
+| Destino / passeio | Tempo e acesso de referência | Classificação | Recomendação |
+|---|---|---|---|
+| **Kiilopää e Parque Nacional Urho Kekkonen** | Ligação pelo Ski Bus sazonal entre Saariselkä e Kiilopää; conferir paradas e horários do inverno 2027/28. | Bate-volta fácil | **Muito recomendado** para trilhas de neve, paisagem de fell e atividades ao ar livre. |
+| **Ivalo** | Cerca de 25 min de carro desde Saariselkä; Ski Bus conecta Ivalo, Saariselkä e Kiilopää durante a temporada. | Bate-volta simples | Útil para serviços, aeroporto e pequena visita; não é necessariamente uma atração para dedicar um dia. |
+| **Inari, Museu Siida, Sajos e Jäniskoski** | Inari fica a cerca de 75 km de Saariselkä. Excursões organizadas duram aproximadamente 6–8h e podem incluir transporte, museu e caminhada curta. | Bate-volta organizado | **Melhor passeio cultural da base**. Preferir excursão com transporte incluído; o transporte público não deve ser presumido como frequente ou sincronizado com o museu. |
+| **Nellim e Lago Inari** | Região remota a nordeste; requer excursão, táxi/transfer ou carro. Há transporte municipal sob reserva em dias específicos entre Nellim e Ivalo, mas não constitui conexão turística flexível a partir de Saariselkä. | Bate-volta condicionado | Só considerar com excursão confirmada e duração total confortável. |
+| **Kirkenes (Noruega)** | Extensão internacional por estrada, com distância considerável desde Saariselkä e passagem de fronteira. | Não recomendado como bate-volta padrão | Não incluir no roteiro-base; exigiria estudo específico de duração, documentos e condições de estrada. |
+
+**Leitura:** Saariselkä é uma alternativa forte se a prioridade for natureza, atividades na neve e acesso mais próximo à região de Inari. O passeio a Siida é viável em excursão de dia inteiro; Kiilopää é o bate-volta mais simples. O Ski Bus 2026/27 operou diariamente entre Ivalo, Saariselkä e Kiilopää, mas a ligação a partir de Inari ocorreu somente em sábados específicos — não assumir a mesma frequência em 2028.
+
+### 5.3 Inari como base — cultura Sámi e paisagem do Lago Inari
+
+| Destino / passeio | Tempo e acesso de referência | Classificação | Recomendação |
+|---|---|---|---|
+| **Museu Siida e centro de Inari** | O museu fica na própria vila; Sajos também está na localidade. A visita pode ocupar meio dia ou mais, conforme exposições e caminhada. | Passeio local | **Prioridade alta**; é a principal vantagem cultural de escolher Inari como base. Verificar dias e horários de abertura. |
+| **Lago Inari — passeio de inverno, pesca no gelo ou snowmobile** | Experiências saem da própria região, em geral com operador local e duração variável. | Passeio local organizado | **Muito recomendado** para paisagem e vivência ártica; confirmar ponto de encontro, transfer e duração no pacote. |
+| **Nellim** | Vila às margens do Lago Inari; acesso por estrada. Transporte municipal sob reserva liga Nellim a Ivalo às terças, com horários fixos, não sendo um serviço turístico flexível. | Bate-volta condicionado | Fazer apenas com tour ou transfer previamente confirmado; não depender do transporte municipal para montar um dia de passeio. |
+| **Saariselkä e Kiilopää** | Cerca de 75 km até Saariselkä. A ligação sazonal de Ski Bus entre Inari e Saariselkä foi limitada a sábados específicos no calendário 2026/27. | Bate-volta possível, mas pouco flexível | Só encaixar se houver excursão/transfer ou ônibus compatível com o dia. Não é motivo suficiente para escolher Inari e visitar Saariselkä diariamente. |
+| **Parque Nacional Lemmenjoki** | Região de natureza remota; os atrativos de rio e passeios de barco são mais associados às temporadas sem gelo. No inverno, atividades são pontuais e exigem operador/transfer. | Não tratar como bate-volta independente | Manter como passeio especializado, sujeito a oferta de inverno 2028; não presumir barco ou acesso público regular. |
+
+**Leitura:** Inari faz sentido como base se o objetivo principal for cultura Sámi, Lago Inari e uma estadia mais silenciosa. A mobilidade regional é limitada: a própria municipalidade alerta que o transporte público é restrito, embora existam linhas locais e serviços sob reserva. Planejar passeios com operadores ou transfers contratados, em vez de montar dias com conexões de ônibus incertas.
+
+### 5.4 Comparação final das bases
+
+| Critério | Rovaniemi | Saariselkä | Inari |
+|---|---|---|---|
+| Variedade de bate-voltas | **Alta** | Média | Baixa a média |
+| Transporte público e conexões | **Melhor estrutura** | Razoável, sazonal | Limitado |
+| Cultura Sámi | Menor oferta local; Siida fica longe | Siida acessível em excursão | **Melhor acesso direto** |
+| Natureza e atividades de neve | Alta, com excursões variadas | **Muito alta** | Muito alta, mais remota |
+| Facilidade de chegar desde Helsinki | **Maior**, voo ou trem até Rovaniemi | Via Ivalo ou ônibus desde Rovaniemi | Via Ivalo ou ônibus desde Rovaniemi |
+| Melhor função no roteiro | Base logística versátil | Alternativa de natureza e aurora | Alternativa cultural e remota |
+
+**Decisão de trabalho:** manter **Rovaniemi como base principal** e reservar 4–5 noites como hipótese. Incluir passeios locais e escolher no máximo dois bate-voltas mais longos — preferencialmente Ranua e Korouoma ou Luosto. Saariselkä e Inari permanecem como comparação, não como bases adicionais no mesmo trecho. Evitar trocar de hospedagem apenas para acumular passeios; qualquer mudança deve trazer benefício claro para a experiência e caber no limite de 30 dias porta a porta.
+
+**Limitação temporal:** as referências detalhadas de ônibus, Ski Bus, excursões e abertura encontradas são majoritariamente de 2026/27. A viagem está sendo planejada para fevereiro/março de 2028; revalidar horários, dias de operação, preços, duração e disponibilidade quando a temporada 2027/28 for publicada.
+
+## 6. Período recomendado e critérios para a próxima rodada
 
 **Recomendação de período:** priorizar o intervalo entre o fim de fevereiro e o início de março de 2028. Como referência flexível para comparar voos, usar 20/02–10/03/2028, sem tratar essas datas como reserva ou calendário fechado.
 
@@ -136,7 +195,7 @@ A escolha busca um compromisso entre os três destinos: Tromsø mantém temporad
 8. Simular bilhetes multicidades REC–OSL e HEL–REC, além das pernas europeias, incluindo bagagem, conexões protegidas e pernoites técnicos.
 9. Fechar calendário porta a porta com margem operacional, respeitando o máximo de 30 dias desde Recife.
 
-## 6. Fontes consultadas nesta rodada
+## 7. Fontes consultadas nesta rodada
 
 - Keflavík International Airport — destinos com voos diretos e indicação de operação anual/sazonal: https://www.kefairport.com/destinations
 - Icelandair — calendário de rotas 2026/27 e frequências publicadas: https://www.icelandair.com/flights/campaign/destinations-schedule/
@@ -151,5 +210,17 @@ A escolha busca um compromisso entre os três destinos: Tromsø mantém temporad
 - Visit Iceland — temporada e condições para observação da aurora: https://www.visiticeland.com/article/northern-lights-in-iceland/ ; https://www.visiticeland.com/the-auroras/
 - Visit North Iceland — região de Akureyri e acesso ao norte da Islândia: https://www.northiceland.is/en/experiences/winter-magic-in-north-iceland
 - Estudo de cobertura histórica de nuvens na Islândia, atualizado em 19/11/2026 (fonte secundária; usar como comparação climática, não como previsão): https://guidetoiceland.is/the-northern-lights/icelands-clearest-skies-the-best-regions-for-northern-lights
+- Visit Rovaniemi — transporte local, linha 8 e ônibus para Ranua: https://www.visitrovaniemi.fi/plan/getting-around/
+- Visit Rovaniemi — excursão de Ranua com duração de 6h30 e cerca de 1h por trecho: https://www.visitrovaniemi.fi/activity-product/day-trip-to-ranua-wildlife-resort/
+- Visit Rovaniemi — Korouoma, excursões de 6–7h: https://www.visitrovaniemi.fi/activity-product/korouoma-frozen-waterfalls-hiking-experience-rovaniemi-lapland-finland/
+- Luosto — ônibus Rovaniemi–Pyhä–Luosto e frequências de inverno: https://www.luosto.fi/en/bus
+- Amethyst Mine — calendário e transporte de inverno para Lampivaara: https://www.amethystmine.fi/visits/winter/
+- Saariselkä Tourism — bate-voltas a Inari/Siida, duração de 6–8h e distância de 75 km: https://www.saariselkatourism.com/day-trips/
+- Lapland North — Ski Bus entre Ivalo, Saariselkä, Kiilopää e operação sazonal: https://laplandnorth.fi/en/ski-bus/
+- Siida — localização, distância desde Saariselkä e transporte desde Rovaniemi: https://siida.fi/en/visitors/arriving-at-siida/
+- Município de Inari — ônibus locais, transporte municipal sob reserva e limitações regionais: https://www.inari.fi/en/for-travellers-2/how-to-get-here.html
+- Município de Inari — informações sobre mobilidade e transporte público limitado: https://www.inari.fi/en/services/make-inari-your-home/living-in-inari/traffic-and-transportation-in-inari.html
+- Lapland North — Inari, cultura Sámi e atividades no Lago Inari: https://laplandnorth.fi/en/destinations/inari/
+- Lapland North — Lemmenjoki e diferenças sazonais de atividades: https://laplandnorth.fi/en/destinations/lemmenjoki/
 
 > Horários, frequências e sazonalidade acima são referências publicadas em 2026/27. Não constituem disponibilidade para a data da viagem nem cotação. Revalidar voos e condições operacionais antes de qualquer reserva.
