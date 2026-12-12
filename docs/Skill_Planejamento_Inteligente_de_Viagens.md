@@ -712,14 +712,14 @@ Estas regras são obrigatórias em todas as conversas e tarefas futuras deste pr
 
 ---
 
-## 16. Uso das Skills complementares de cidade
+## 15. Uso das Skills complementares de cidade
 
 Duas Skills independentes podem apoiar pesquisas de destino, mesmo quando não houver uma viagem em planejamento:
 
 - **[Guia de Atrações por Cidade](./Skill_Guia_de_Atracoes_por_Cidade.md):** pesquisa monumentos, museus, patrimônio, arquitetura, parques, bairros, ruas e experiências; classifica relevância, região, distância do centro, duração, preços, horários, acessibilidade, reservas e meios de pagamento.
 - **[Guia de Gastronomia Local](./Skill_Guia_de_Gastronomia_Local.md):** pesquisa pratos e bebidas representativos, origem, ingredientes, preparo, momento de consumo, sazonalidade, alergênicos, restrições alimentares e estabelecimentos que comprovadamente oferecem cada item; inclui preços e meios de pagamento.
 
-### 16.1 Quando utilizar
+### 15.1 Quando utilizar
 
 1. Acionar a Skill de Atrações quando o usuário solicitar o que visitar, atrações de uma cidade, patrimônio, museus, parques, bairros ou experiências culturais.
 2. Acionar a Skill de Gastronomia quando o usuário solicitar comidas típicas, pratos locais, ingredientes, alergênicos, restaurantes ou onde experimentar especialidades.
@@ -727,7 +727,7 @@ Duas Skills independentes podem apoiar pesquisas de destino, mesmo quando não h
 4. Não exigir essas pesquisas em toda viagem. Aplicá-las quando agregarem valor ao objetivo, ao tempo disponível e aos interesses informados.
 5. Essas Skills podem ser utilizadas isoladamente, sem criar ou alterar uma viagem no Atlas.
 
-### 16.2 Integração com o roteiro
+### 15.2 Integração com o roteiro
 
 Ao aproveitar seus resultados em um documento individual:
 - selecionar atrações e refeições coerentes com interesses, localização, dias disponíveis e ritmo confortável;
@@ -738,7 +738,7 @@ Ao aproveitar seus resultados em um documento individual:
 - não considerar um restaurante confirmado para determinado prato sem evidência específica de menu;
 - não assumir que um meio de pagamento é aceito por um estabelecimento com base apenas no costume do país ou na aceitação por outros locais.
 
-### 16.3 Padrão comum de confiabilidade
+### 15.3 Padrão comum de confiabilidade
 
 As três Skills devem usar estados claros:
 - **Confirmado:** sustentado por fonte oficial ou fonte primária atual e específica.
