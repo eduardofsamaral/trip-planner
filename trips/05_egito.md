@@ -11,14 +11,21 @@ trip_name: "Egito"
 
 [← Voltar ao documento mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
-## Perfil e duração
+## Bloco A — Decidir se vale a pena
+
+### 1. Resumo executivo e ficha de decisão
+
+### 1. Perfil e duração
 **Duração preliminar:** 12–17 dias, conforme a inclusão de Aswan e Abu Simbel.  
 **Interesses:** arqueologia, história antiga, templos, museus e cultura do Nilo.
 
-## Rota e duração — configuração recomendada
+### 2. Atratividade e experiências prioritárias
 
+Síntese executiva das experiências prioritárias: **a consolidar a partir do catálogo de atrações da seção 10**, preservando as prioridades já registradas. Esta seção não substitui nem duplica as fichas detalhadas. Não foram criadas novas prioridades nesta reorganização.
 
-## Época principal e ano-base do orçamento
+### 3. Época recomendada e comparativo sazonal
+
+### 3. Época principal e ano-base do orçamento
 **Período principal escolhido pelo usuário:** março–abril.  
 **Ano-base aplicado pela Skill v1.10:** 2027. A análise é de 11/12/2026; as datas representativas de 15–30/03/2027 começam mais de três meses depois e, pela regra de três meses da Skill, o orçamento usa essa ocorrência de 2027.  
 **Datas representativas para modelagem:** 15–30/03/2027 (16 dias corridos, incluindo saída e retorno a Recife). São datas de referência, não datas aprovadas nem reservas.  
@@ -64,7 +71,25 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 
 A diferença estimada é pequena diante da incerteza das tarifas futuras e da sobreposição das faixas. O acréscimo da alternativa é uma hipótese conservadora para a pressão de hospedagem em novembro, não um percentual cotado nem uma previsão de preço. O levantamento sazonal de Luxor registrou média de €112 em outubro, €136 em novembro, €113 em março e €112 em abril em uma amostra de dez hotéis; isso sustenta apenas a direção possível do efeito, não o custo exato da viagem: https://stayversus.com/en/egypt/luxor/prices/
 
-## Cidades-base, noites e hospedagem por região
+### 4. Viabilidade, rota e duração
+
+A viabilidade porta a porta deve ser confirmada com voos e conexões reais, respeitando Recife (REC) como origem e retorno e o limite de 30 dias corridos. A classificação conclusiva permanece **pendente de validação** quando os dados existentes não comprovarem todos os fatores críticos.
+
+
+
+## Bloco B — Definir o formato da viagem
+
+### 5. Orçamento resumido e custo-benefício
+
+Resumo a derivar exclusivamente do orçamento detalhado da seção 14, com as mesmas premissas, data-base e número de viajantes. Não foi criado novo total nem recalculada qualquer estimativa nesta reorganização.
+
+### 6. Rota detalhada e sequência geográfica
+
+### 6. Rota e duração — configuração recomendada
+
+### 7. Cidades-base, noites e hospedagem por região
+
+### 7. Cidades-base, noites e hospedagem por região
 | Base | Noites | Prioridades |
 |---|---:|---|
 | Cairo/Gizé | 4–5 | Pirâmides, Esfinge, Grande Museu Egípcio, Saqqara, Mênfis, Cidadela e Khan el-Khalili |
@@ -93,7 +118,9 @@ O orçamento atual pressupõe quarto duplo confortável, com banheiro privativo 
 
 **Pendência:** ainda não há shortlist de hotéis nem cotação por endereço. Antes de reservar, comparar pelo menos duas opções adequadas em cada base, com total para as noites previstas e avaliações recentes. Se Abu Simbel passar a ter pernoite, orçar essa noite e recalcular o total de hospedagem e alimentação.
 
-## Bate-voltas por cidade-base
+### 8. Bate-voltas por cidade-base
+
+### 8. Bate-voltas por cidade-base
 Os tempos são estimativas por sentido, da hospedagem até a entrada/área de visita, e variam com trânsito, pontos de controle, permissões locais e operador contratado. No Egito, confirmar a operação e as instruções de segurança imediatamente antes de cada excursão.
 
 | Cidade-base | Destino / bate-volta | Foco | Tempo estimado por sentido | Avaliação |
@@ -125,7 +152,9 @@ A sequência sugerida é Recife → Cairo/Gizé → Luxor → Aswan → Cairo (o
 
 Com Cairo/Gizé e Luxor apenas, reservar aproximadamente 10–13 dias incluindo voos, conforme a malha aérea. Aswan e Abu Simbel são a extensão prioritária caso se queira aprofundar a experiência egípcia.
 
-## Atrações por modalidade de acesso e excursões específicas
+### 9. Atrações por modalidade de acesso e excursões específicas
+
+### 9. Atrações por modalidade de acesso e excursões específicas
 Classificação aplicada apenas às atrações deste roteiro: **A** — transporte público e caminhada; **B** — transporte público com conexão ou último trecho local; **C** — excursão recomendada, mas não obrigatória; **D** — serviço especializado praticamente necessário; **E** — operação sazonal, clima, reserva ou horário condicionante. A classificação não substitui a validação de horários e segurança.
 
 | Base / atração | Classe | Acesso autônomo | Excursão ou serviço | Tempo útil e observações | Pendências |
@@ -142,7 +171,9 @@ Classificação aplicada apenas às atrações deste roteiro: **A** — transpor
 | Abu Simbel desde Aswan — voo | E | Não é acesso terrestre autônomo; depende de voo sazonal e transfer local | Bilhete aéreo e transfer aeroporto–templos, reservados separadamente ou em pacote | Pode viabilizar visita no mesmo dia; voos de cerca de 45 min por trecho e permanência de aproximadamente 1h30–2h no sítio | Confirmar operação na data, ida e volta, bagagem, transfer, cancelamento e margem |
 | Abu Simbel desde Aswan — estrada | D | Não tratar como bate-volta independente | Excursão/transfer terrestre organizado; **somente com pernoite no destino** para cumprir a regra do projeto | Cerca de 280–300 km e 3–3h30 por sentido; a jornada de ida e volta no mesmo dia não atende ao limite de 3 h | Confirmar operador, condições da estrada, checkpoints, passaporte, hospedagem e retorno |
 
-## Atrações, ingressos e custos de visita
+### 10. Atrações e gastronomia por cidade ou região
+
+### 10. Atrações, ingressos e custos de visita
 Tarifas de referência para visitantes estrangeiros consultadas em dezembro de 2026; sujeitas a reajustes. Confirmar no portal oficial antes da compra.
 
 | Local | Referência por adulto | Observações |
@@ -164,7 +195,13 @@ Tarifas de referência para visitantes estrangeiros consultadas em dezembro de 2
 
 Fonte prioritária: Ministério do Turismo e Antiguidades do Egito, tabela oficial de ingressos: https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf ; portal oficial de venda: https://egymonuments.com/ ; GEM: https://tickets.gem.eg/
 
-## Roteiro diário de referência — 16 dias
+
+
+## Bloco C — Transformar em roteiro executável
+
+### 11. Roteiro diário de referência
+
+### 11. Roteiro diário de referência — 16 dias
 | Dia | Base | Plano |
 |---|---|---|
 | 1 | Em trânsito | Saída de Recife |
@@ -184,12 +221,14 @@ Fonte prioritária: Ministério do Turismo e Antiguidades do Egito, tabela ofici
 | 15 | Em trânsito | Voo de retorno |
 | 16 | Recife | Chegada conforme malha aérea |
 
-## Mapas
+### 12. Mapas e referências visuais
+
+### 12. Mapas
 - [Cairo, Gizé, GEM e Saqqara](https://www.google.com/maps/dir/?api=1&origin=Giza%20Pyramids&destination=Saqqara%2C%20Egypt&waypoints=Grand%20Egyptian%20Museum&travelmode=driving)
 - [Luxor — Karnak, Templo de Luxor e Vale dos Reis](https://www.google.com/maps/dir/?api=1&origin=Karnak%20Temple&destination=Valley%20of%20the%20Kings&waypoints=Luxor%20Temple&travelmode=driving)
 - [Aswan e Abu Simbel](https://www.google.com/maps/dir/?api=1&origin=Aswan%2C%20Egypt&destination=Abu%20Simbel%2C%20Egypt&travelmode=driving)
 
-## Galeria fotográfica — Egito antigo e Vale do Nilo
+### 12. Galeria fotográfica — Egito antigo e Vale do Nilo
 As imagens são referências dos monumentos e paisagens previstos. Não substituem informações de acesso, segurança, horários ou condições de visita.
 
 ### Cairo/Gizé
@@ -214,7 +253,9 @@ As imagens são referências dos monumentos e paisagens previstos. Não substitu
 
 As imagens não foram alteradas. CC BY exige atribuição; CC BY-SA exige também que adaptações sejam compartilhadas sob licença compatível. Conferir as páginas de origem antes de reutilizar fora deste documento.
 
-## Transporte detalhado — aeroportos, cidades e atrações
+### 13. Transportes internacionais e internos
+
+### 13. Transporte detalhado — aeroportos, cidades e atrações
 A combinação mais prática para este roteiro é usar **voo doméstico nos trechos longos Cairo–Luxor e Aswan–Cairo, trem ou transfer rodoviário entre Luxor e Aswan, e excursão/transfer organizado para Abu Simbel**. Os tempos abaixo são estimativas de planejamento, não horários confirmados; verificar operação, preço, segurança e disponibilidade para as datas escolhidas.
 
 ### 1. Recife (REC) → Cairo (CAI)
@@ -294,7 +335,9 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 
 **Canais para reconferir antes de reservar:** [Egyptian National Railways](https://enr.gov.eg/), [portal de reservas ENR](https://obs.enr.gov.eg/o-city/obs/enr/railway/en/home), [Abela Trains — sleeper train](https://abelatrains.com/), [Seat 61 — referência sobre trens Cairo–Luxor–Aswan](https://www.seat61.com/cairo-to-luxor-and-aswan-by-sleeper-train.htm). As referências de terceiros servem para planejamento; prevalecem horários, regras e instruções oficiais vigentes.
 
-## Orçamento individual — Egito
+### 14. Orçamento detalhado e premissas
+
+### 14. Orçamento individual — Egito
 <badge>Estimativa modelada — não é cotação</badge>
 
 **Escopo do orçamento atualmente modelado:** duas pessoas, quarto duplo, padrão confortável (hotéis de categoria intermediária/4 estrelas bem avaliados, banheiro privativo e ar-condicionado; sem resorts de luxo), 16 dias porta a porta, 13 noites de hospedagem no cenário anterior sem pernoite em Abu Simbel (Cairo/Gizé, incluindo a noite de retorno; Luxor; Aswan), bagagem despachada quando necessária, refeições regulares, atrações principais, excursão compartilhada rodoviária a Abu Simbel no mesmo dia e seguro. Origem e retorno Recife (REC). **Este valor não representa o custo da alternativa do calendário com pernoite em Abu Simbel**; se essa alternativa for escolhida, substituir uma noite de Aswan pela noite em Abu Simbel e recalcular hospedagem, alimentação e transporte.
@@ -339,7 +382,13 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 
 > Todos os valores de 2027 são estimativas modeladas com referências observadas em dezembro de 2026; as faixas foram mantidas como provisões de planejamento, sem aplicar desconto automático por antecipação de um ano. Não são cotações, disponibilidade ou reservas. Reconfirmar tarifas, horários, câmbio, regras de entrada, alertas de segurança e operação de transportes antes de qualquer compra.
 
-## Entrada, visto e passaporte — brasileiros
+
+
+## Bloco D — Preparar e controlar
+
+### 15. Documentos, vistos e regras de entrada
+
+### 15. Entrada, visto e passaporte — brasileiros
 - Brasileiros constam entre as nacionalidades elegíveis ao e-Visa oficial do Egito.
 - O portal oficial lista e-Visa turístico de entrada única por US$30 e múltiplas entradas por US$65; brasileiros constam entre as nacionalidades elegíveis. Para o roteiro com uma entrada, a provisão usa US$30 por pessoa. Confirmar modalidade, prazo e eventual alteração de tarifa antes de embarcar.
 - O portal oficial exige passaporte válido por pelo menos 6 meses a partir da chegada. Levar impressão do e-Visa quando aplicável, itinerário e dados de hospedagem.
@@ -347,7 +396,9 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 
 **Checklist:** passaporte com seis meses ou mais de validade; e-Visa aprovado e impresso, se aplicável; passagens de saída; hospedagens; seguro; cópias digitais e impressas dos documentos. Reconfirmar regras com autoridades e companhia aérea antes da viagem.
 
-## Cultura, etiqueta e segurança
+### 16. Segurança, saúde, cultura, contatos e contingências
+
+### 16. Cultura, etiqueta e segurança
 - Em mesquitas e bairros tradicionais, usar roupas discretas que cubram ombros e joelhos; mulheres devem levar lenço para cobrir os cabelos quando exigido. Retirar calçados quando indicado.
 - Demonstrações públicas de afeto devem ser discretas. Respeitar horários de oração e costumes durante o Ramadã.
 - Combinar preços e serviços antes de aceitar transporte, passeio, fotografia ou ajuda; negociar com calma em bazares.
@@ -367,7 +418,9 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 
 Confirmar números e avisos oficiais antes da partida. Evitar áreas de fronteira e locais sob alertas oficiais.
 
-## Fontes oficiais e de referência
+### 17. Fontes consultadas e itens a reconfirmar
+
+### 17. Fontes oficiais e de referência
 - [Egito — portal oficial de e-Visa](https://visa2egypt.gov.eg/)
 - [Ministério egípcio — tabela oficial de ingressos (PDF)](https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf)
 - [Venda oficial de ingressos de monumentos](https://egymonuments.com/)
@@ -383,7 +436,13 @@ Confirmar números e avisos oficiais antes da partida. Evitar áreas de fronteir
 
 > Valores e regras são referências consultadas em dezembro de 2026, não garantias para a data futura. Reconfirmar preços, vistos, segurança e horários antes de reservar.
 
-## Histórico de alterações
+### 18. Pendências, alternativas e decisões
+
+Pendências e decisões: a consolidar. Sugestões e alternativas não constituem decisões aprovadas.
+
+### 19. Histórico de alterações e link de retorno ao Atlas mestre
+
+### 19. Histórico de alterações
 - **11/12/2026:** aplicada a Skill v1.6: criada a tabela “Cidades-base e noites” e, imediatamente em seguida, a seção “Bate-voltas por cidade-base”. Saqqara/Mênfis desde Cairo e Abu Simbel desde Aswan foram formalizados como excursões do plano-base; Dendera e Abydos foram avaliados como opcionais, com tempos e impacto na estadia de Luxor. Edfu e Kom Ombo foram diferenciados como paradas de passagem/cruzeiro. Incluída galeria fotográfica licenciada com créditos. Nenhuma noite foi adicionada e nenhuma reserva foi feita.
 
 
@@ -394,3 +453,5 @@ Confirmar números e avisos oficiais antes da partida. Evitar áreas de fronteir
 
 - **11/12/2026 — adequação inicial à Skill v1.20:** incluída classificação A–E das atrações com acesso e serviços específicos do Egito; corrigida a classificação de Abu Simbel, retirando a excursão rodoviária de 3–3h30 por sentido da categoria de bate-volta. Mantida como possibilidade condicional a visita aérea sazonal no mesmo dia, sujeita a confirmação de horários, transfers e tempo útil; acrescentada a alternativa terrestre com pernoite. Incluída seção de hospedagem com áreas candidatas e critérios práticos de privacidade, segurança, localização, bagagem, preço total e clima. Nenhuma noite, base, orçamento ou decisão principal foi alterada; a escolha entre voo e pernoite permanece pendente de aprovação. Fontes de transporte consultadas em 11/12/2026.
 - **12/12/2026 — ajuste de fluxo de Abu Simbel:** a pernoite terrestre passou a ser a alternativa preferencial para estudo, mas não obrigatória. O calendário foi organizado como Aswan → Abu Simbel (uma noite) → Aswan, substituindo uma noite de Aswan em vez de acrescentar automaticamente uma noite ou dia. O dia de retorno fica sem excursões adicionais e preserva margem antes do voo Aswan–Cairo. A alternativa aérea no mesmo dia permanece condicional; se a logística terrestre não encaixar sem prejudicar o retorno, Abu Simbel continua opcional fora do calendário-base. Orçamento atual não recalculado.
+
+[← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
