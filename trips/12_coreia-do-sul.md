@@ -346,3 +346,54 @@ A duração estimada é de **21–24 dias porta a porta**, mas só será validad
 - **11/12/2026 — atualização de roteiro por decisão do usuário:** Jeju foi incorporada ao roteiro-base e Daegu incluída como parada com uma noite; Gyeongju permanece base própria com duas noites. O roteiro passa a 16 noites: Seul 6 (2 na chegada e 4 no retorno), Jeju 3, Busan 4, Gyeongju 2 e Daegu 1. Primavera de 2028 adotada como estação de planejamento. A sequência foi reorganizada para acompanhar a floração do sul para o norte: Seul → Jeju → Busan → Gyeongju → Daegu → Seul. Gangneung foi incluída como bate-volta de dia inteiro desde o bloco final de Seul, em dia separado de Jeonju. Orçamento preliminar para duas pessoas: R$ 42,6–60,7 mil, incluindo contingência aproximada de 10%. Datas, tarifas, voos, horários e previsão de floração ainda precisam de confirmação; nenhuma reserva foi feita.
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
+
+
+## Visão rápida da viagem
+
+- **Viagem:** Coreia do Sul.
+- **Estado:** consultar o estado registrado na ficha de decisão; não há classificação resumida no cabeçalho.
+- **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
+
+## Sumário
+
+- [Bloco A — Decidir se vale a pena](#bloco-a-—-decidir-se-vale-a-pena)
+  - [1. Resumo executivo e ficha de decisão](#1-resumo-executivo-e-ficha-de-decisão)
+  - [2. Atratividade e experiências prioritárias](#2-atratividade-e-experiências-prioritárias)
+  - [3. Época recomendada e comparativo sazonal](#3-época-recomendada-e-comparativo-sazonal)
+  - [4. Viabilidade, rota e duração](#4-viabilidade-rota-e-duração)
+- [Bloco B — Definir o formato da viagem](#bloco-b-—-definir-o-formato-da-viagem)
+  - [5. Orçamento resumido e custo-benefício](#5-orçamento-resumido-e-custo-benefício)
+  - [6. Rota detalhada e sequência geográfica](#6-rota-detalhada-e-sequência-geográfica)
+  - [7. Cidades-base, noites e hospedagem por região](#7-cidades-base-noites-e-hospedagem-por-região)
+  - [8. Bate-voltas por cidade-base](#8-bate-voltas-por-cidade-base)
+  - [9. Atrações por modalidade de acesso e excursões específicas](#9-atrações-por-modalidade-de-acesso-e-excursões-específicas)
+  - [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+- [Bloco C — Transformar em roteiro executável](#bloco-c-—-transformar-em-roteiro-executável)
+  - [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
+  - [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
+  - [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
+  - [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+- [Bloco D — Preparar e controlar](#bloco-d-—-preparar-e-controlar)
+  - [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
+  - [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
+  - [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
+  - [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
+  - [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+
+### Navegação por cidade/região
+
+- [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+- [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
+- [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
+- [Seul — palácios históricos](#seul-—-palácios-históricos)
+- [Jeonju — arquitetura hanok](#jeonju-—-arquitetura-hanok)
+- [Gangneung — litoral da costa leste](#gangneung-—-litoral-da-costa-leste)
+- [Gyeongju — Bulguksa no outono](#gyeongju-—-bulguksa-no-outono)
+- [Busan — Gamcheon Culture Village](#busan-—-gamcheon-culture-village)
+- [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
+- [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+- [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
+- [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
+- [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
+- [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
+- [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
