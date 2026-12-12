@@ -9,6 +9,81 @@ trip_name: "Adriático e Bálcãs Ocidentais — Albânia, Montenegro, Croácia,
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
+
+## Visão rápida da viagem
+
+- **Viagem:** Adriático e Bálcãs Ocidentais — Albânia, Montenegro, Croácia, Eslovênia e Veneza.
+- **Estado:** Documento individual do Atlas Pessoal de Viagens. Origem e retorno padrão: Recife (REC). Limite absoluto: 30 dias corridos, incluindo voos, conexões, fronteiras e deslocamentos. Status: roteiro em desenvolvimento. Nenhuma passagem, hospedagem ou excursão reservada.
+- **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
+- **Duração registrada:** Documento individual do Atlas Pessoal de Viagens. Origem e retorno padrão: Recife (REC). Limite absoluto: 30 dias corridos, incluindo voos, conexões, fronteiras e deslocamentos. Status: **roteiro em desenvolvimento**. Nenhuma passagem, hospedagem ou excursão reservada.
+
+## Sumário
+
+- [Bloco A — Decidir se vale a pena](#bloco-a-—-decidir-se-vale-a-pena)
+  - [1. Resumo executivo e ficha de decisão](#1-resumo-executivo-e-ficha-de-decisão)
+  - [2. Atratividade e experiências prioritárias](#2-atratividade-e-experiências-prioritárias)
+  - [3. Época recomendada e comparativo sazonal](#3-época-recomendada-e-comparativo-sazonal)
+  - [4. Viabilidade, rota e duração](#4-viabilidade-rota-e-duração)
+- [Bloco B — Definir o formato da viagem](#bloco-b-—-definir-o-formato-da-viagem)
+  - [5. Orçamento resumido e custo-benefício](#5-orçamento-resumido-e-custo-benefício)
+  - [6. Rota detalhada e sequência geográfica](#6-rota-detalhada-e-sequência-geográfica)
+  - [7. Cidades-base, noites e hospedagem por região](#7-cidades-base-noites-e-hospedagem-por-região)
+  - [8. Bate-voltas por cidade-base](#8-bate-voltas-por-cidade-base)
+  - [9. Atrações por modalidade de acesso e excursões específicas](#9-atrações-por-modalidade-de-acesso-e-excursões-específicas)
+  - [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+- [Bloco C — Transformar em roteiro executável](#bloco-c-—-transformar-em-roteiro-executável)
+  - [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
+  - [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
+  - [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
+  - [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+- [Bloco D — Preparar e controlar](#bloco-d-—-preparar-e-controlar)
+  - [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
+  - [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
+  - [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
+  - [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
+  - [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+
+### Navegação por cidade/região
+
+- [Plitvice: desenho do bate-volta desde Zadar](#plitvice-desenho-do-bate-volta-desde-zadar)
+- [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+- [Tirana e Krujë](#tirana-e-krujë)
+- [Shkodër e norte da Albânia](#shkodër-e-norte-da-albânia)
+- [Kotor e Baía](#kotor-e-baía)
+- [Dubrovnik](#dubrovnik)
+- [Split](#split)
+- [Zadar e Plitvice](#zadar-e-plitvice)
+- [Ljubljana e Bled](#ljubljana-e-bled)
+- [Veneza — duas noites turísticas no roteiro-base](#veneza-—-duas-noites-turísticas-no-roteiro-base)
+- [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
+- [Cenário-base e limite](#cenário-base-e-limite)
+- [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
+- [Mapa geral da rota prioritária](#mapa-geral-da-rota-prioritária)
+- [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
+- [Voos internacionais — entrada por Tirana](#voos-internacionais-—-entrada-por-tirana)
+- [Aeroporto de retorno — comparação preliminar desde Ljubljana](#aeroporto-de-retorno-—-comparação-preliminar-desde-ljubljana)
+- [Transporte terrestre entre bases](#transporte-terrestre-entre-bases)
+- [Pontos que podem comprometer o roteiro](#pontos-que-podem-comprometer-o-roteiro)
+- [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+- [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
+- [Sistemas europeus](#sistemas-europeus)
+- [Documentos e providências](#documentos-e-providências)
+- [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
+- [Emergências](#emergências)
+- [Precauções gerais](#precauções-gerais)
+- [Plano de contingência](#plano-de-contingência)
+- [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
+- [Fontes usadas no recálculo de custos — consulta em 12/12/2026](#fontes-usadas-no-recálculo-de-custos-—-consulta-em-12122026)
+- [Transporte terrestre](#transporte-terrestre)
+- [Voos e aeroportos de saída](#voos-e-aeroportos-de-saída)
+- [Vistos e fronteiras](#vistos-e-fronteiras)
+- [Segurança e emergência](#segurança-e-emergência)
+- [Itens a reconfirmar](#itens-a-reconfirmar)
+- [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
+- [Premissas adotadas para a versão prioritária](#premissas-adotadas-para-a-versão-prioritária)
+- [Pendências prioritárias](#pendências-prioritárias)
+- [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+
 ## Bloco A — Decidir se vale a pena
 
 ### 1. Resumo executivo e ficha de decisão
