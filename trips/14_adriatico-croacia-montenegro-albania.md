@@ -13,7 +13,7 @@ trip_name: "Adriático e Bálcãs Ocidentais — Albânia, Montenegro, Croácia,
 
 ### 1. Resumo executivo e ficha de decisão
 
-### 1. 1. Identificação da viagem
+#### Identificação da viagem
 
 - **Agrupamento:** Albânia, Montenegro, Croácia e Eslovênia, com duas noites turísticas em Veneza ao final da rota.
 - **Objetivo:** combinar cidades históricas, paisagens costeiras e patrimônio natural do Adriático e dos Bálcãs Ocidentais, com sequência geográfica contínua e deslocamentos prioritariamente em transporte público.
@@ -32,7 +32,7 @@ Síntese executiva das experiências prioritárias: **a consolidar a partir do c
 
 ### 3. Época recomendada e comparativo sazonal
 
-### 3. 3. Época recomendada e comparativo sazonal
+#### Época recomendada e comparativo sazonal
 
 ### Período principal — setembro de 2027
 
@@ -77,7 +77,7 @@ Resumo a derivar exclusivamente do orçamento detalhado da seção 14, com as me
 
 ### 6. Rota detalhada e sequência geográfica
 
-### 6. 2. Rota e duração
+#### Rota e duração
 
 **Sequência prioritária em estudo:** Recife → Tirana → Shkodër → Kotor → Dubrovnik → Split → Zadar (bate-volta a Plitvice) → Ljubljana → Veneza (duas noites turísticas) → Recife.
 
@@ -94,7 +94,7 @@ Resumo a derivar exclusivamente do orçamento detalhado da seção 14, com as me
 
 ### 7. Cidades-base, noites e hospedagem por região
 
-### 7. 4. Cidades-base, noites e hospedagem por região
+#### Cidades-base, noites e hospedagem por região
 
 | Ordem | Base | País | Noites | Função |
 |---:|---|---|---:|---|
@@ -133,7 +133,7 @@ Antes de incluir qualquer propriedade na shortlist final, confirmar: quarto e ba
 
 ### 8. Bate-voltas por cidade-base
 
-### 8. 5. Bate-voltas por cidade-base
+#### Bate-voltas por cidade-base
 
 | Base | Destino | Foco | Tempo por sentido | Avaliação |
 |---|---|---|---|---|
@@ -155,7 +155,7 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 
 ### 9. Atrações por modalidade de acesso e excursões específicas
 
-### 9. 6. Atrações por modalidade de acesso e excursões específicas
+#### Atrações por modalidade de acesso e excursões específicas
 
 As letras A–E são mantidas como categorias preliminares do planejamento. A classificação não substitui a confirmação de acesso, horários ou necessidade de guia.
 
@@ -180,7 +180,7 @@ A Arriva publica ligações entre Zadar e Plitvice e indica duração média em 
 
 ### 10. Atrações e gastronomia por cidade ou região
 
-### 10. 7. Atrações e passeios por cidade ou região
+#### Atrações e passeios por cidade ou região
 
 ### Tirana e Krujë
 - Centro, Praça Skanderbeg, Bunk’Art ou museus conforme interesse e disponibilidade.
@@ -232,7 +232,7 @@ A Arriva publica ligações entre Zadar e Plitvice e indica duração média em 
 
 ### 11. Roteiro diário de referência
 
-### 11. 8. Roteiro diário de referência
+#### Roteiro diário de referência
 
 **Calendário terrestre prioritário — 19 noites planejadas**, sendo 17 noites nas sete bases centrais e duas noites turísticas em Veneza. A sequência invertida está priorizada; o calendário aéreo completo e a confirmação do voo de saída ainda dependem de pesquisa. A duração porta a porta será recalculada e deverá permanecer abaixo de 30 dias.
 
@@ -269,7 +269,7 @@ O antigo calendário de 22 dias com entrada em Veneza e saída por Tirana está 
 
 ### 12. Mapas e referências visuais
 
-### 12. 9. Mapas e referências visuais
+#### Mapas e referências visuais
 
 ### Mapa geral da rota prioritária
 [Ver rota Tirana–Shkodër–Kotor–Dubrovnik–Split–Zadar–Ljubljana](https://www.google.com/maps/dir/Tirana,+Albania/Shkoder,+Albania/Kotor,+Montenegro/Dubrovnik,+Croatia/Split,+Croatia/Zadar,+Croatia/Ljubljana,+Slovenia/)
@@ -286,7 +286,7 @@ O antigo calendário de 22 dias com entrada em Veneza e saída por Tirana está 
 
 ### 13. Transportes internacionais e internos
 
-### 13. 10. Transportes internacionais e internos
+#### Transportes internacionais e internos
 
 ### Voos internacionais — entrada por Tirana
 - A entrada prioritária passa a ser REC–TIA. Não há voo direto; uma rota via Madrid aparece em pesquisas de itinerário, mas frequência, horário, bilhete protegido e operação em setembro/2027 precisam ser confirmados.
@@ -328,7 +328,7 @@ O antigo calendário de 22 dias com entrada em Veneza e saída por Tirana está 
 
 ### 14. Orçamento detalhado e premissas
 
-### 14. 11. Orçamento detalhado e premissas
+#### Orçamento detalhado e premissas
 
 **Status do orçamento: suspenso para recalibração.** A estimativa anterior (R$52.250–80.135 em setembro/2027 e R$50.545–77.605 em maio–junho/2027) correspondia à sequência oposta, com Veneza no início, pernoite em Plitvice e retorno por Tirana via Madrid. Ela não deve ser usada como orçamento vigente desta versão.
 
@@ -352,7 +352,7 @@ A comparação deve usar datas equivalentes, mesma franquia de bagagem e bilhete
 
 ### 15. Documentos, vistos e regras de entrada
 
-### 15. 12. Documentos, vistos e regras de entrada
+#### Documentos, vistos e regras de entrada
 
 **Passaporte brasileiro comum — orientação preliminar, a reconfirmar antes da compra e da viagem:**
 
@@ -376,7 +376,7 @@ A comparação deve usar datas equivalentes, mesma franquia de bagagem e bilhete
 
 ### 16. Segurança, saúde, cultura, contatos e contingências
 
-### 16. 13. Segurança, saúde, cultura, contatos e contingências
+#### Segurança, saúde, cultura, contatos e contingências
 
 ### Emergências
 O número **112** é indicado para emergências na Itália, Eslovênia, Croácia, Montenegro e Albânia nas fontes consultadas. Na Croácia, o 112 é gratuito e funciona 24h. Na Albânia, a Agência Nacional de Turismo publica também 129 para polícia, 127 para emergência médica e 128 para bombeiros. Reconfirmar números e cobertura de rede antes da viagem.
@@ -411,7 +411,7 @@ O número **112** é indicado para emergências na Itália, Eslovênia, Croácia
 
 ### 17. Fontes consultadas e itens a reconfirmar
 
-### 17. 14. Fontes consultadas e itens a reconfirmar
+#### Fontes consultadas e itens a reconfirmar
 
 ### Transporte terrestre
 - [Arriva — Zadar–Plitvice](https://www.arriva.com.hr/en-us/bus-zadar-plitvicka-jezera): publica serviços entre Zadar e Plitvice e duração média próxima de 2h50; conferir horários de ida e volta na data escolhida.
@@ -470,7 +470,7 @@ O número **112** é indicado para emergências na Itália, Eslovênia, Croácia
 
 ### 18. Pendências, alternativas e decisões
 
-### 18. 15. Pendências, alternativas e decisões
+#### Pendências, alternativas e decisões
 
 ### Premissas adotadas para a versão prioritária
 - [x] Viagem independente, separada dos demais agrupamentos europeus.
@@ -511,7 +511,7 @@ O número **112** é indicado para emergências na Itália, Eslovênia, Croácia
 
 ### 19. Histórico de alterações e link de retorno ao Atlas mestre
 
-### 19. 16. Histórico de alterações e link de retorno ao Atlas mestre
+#### Histórico de alterações e link de retorno ao Atlas mestre
 
 - **11/12/2026 — criação como viagem independente:** desmembrada da antiga viagem Europa. Preservadas Kotor, Shkodër e Tirana como bases, a pernoite em Plitvice e a sequência preliminar de 19 noites. Entrada por Veneza e saída por Tirana/DBV em estudo.
 - **11/12/2026 — alternativa Ljubljana e conexão técnica em Zagreb:** incluídas duas noites em Ljubljana no lugar das duas noites antes previstas em Zagreb; Bled passa a ser avaliada como bate-volta. Zagreb permanece apenas como transferência para Plitvice.
