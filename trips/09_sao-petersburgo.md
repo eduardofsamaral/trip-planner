@@ -20,6 +20,7 @@ trip_name: "São Petersburgo"
 - **Duração registrada:** Base: Recife (REC). Duração máxima: 30 dias corridos, incluindo ida, deslocamentos e retorno.
 
 ## Sumário
+- **Estrutura:** roteiro em fase inicial; o sumário será ampliado à medida que as seções de pesquisa forem desenvolvidas.
 
 
 ---
