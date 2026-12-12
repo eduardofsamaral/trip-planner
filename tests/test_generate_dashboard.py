@@ -71,6 +71,15 @@ Cuidados e contatos.
         self.assertTrue(checks["sazonalidade"])
         self.assertTrue(checks["documentos_seguranca"])
 
+    def test_seasonal_eligibility_excludes_its_own_point(self):
+        checks = {key: False for key, _ in dashboard.CRITERIA}
+        checks.update({key: True for key in list(checks) if key != "sazonalidade"}[:6]})
+        self.assertFalse(dashboard.seasonal_comparison_eligible(checks))
+        checks["voos_rec"] = True
+        self.assertTrue(dashboard.seasonal_comparison_eligible(checks))
+        checks["sazonalidade"] = True
+        self.assertTrue(dashboard.seasonal_comparison_eligible(checks))
+
     def test_classification_thresholds(self):
         self.assertEqual(dashboard.classify_score(4), "inicial")
         self.assertEqual(dashboard.classify_score(5), "parcial")
@@ -107,7 +116,7 @@ class RealRepositoryIntegrationTests(unittest.TestCase):
                 self.assertTrue(all(type(value) is bool for value in trip["checks"].values()))
                 self.assertEqual(trip["score"], sum(trip["checks"].values()))
                 self.assertIs(type(trip["seasonal_eligible"]), bool)
-                self.assertEqual(trip["seasonal_eligible"], sum(value for key, value in trip["checks"].items() if key != "sazonalidade") >= 7)
+                self.assertEqual(trip["seasonal_eligible"], dashboard.seasonal_comparison_eligible(trip["checks"]))
                 self.assertEqual(trip["level"], dashboard.classify_score(trip["score"]))
                 print(
                     f'\n{trip["id"]} | {trip["name"]} | {trip["score"]}/10 | '
