@@ -5,14 +5,6 @@ trip_name: "Marrocos"
 
 # Viagem 10 — Marrocos: cidades imperiais, Atlas e deserto do Saara
 
-> Documento individual do Atlas Pessoal de Viagens.
-> Base: Recife (REC). Duração máxima: 30 dias corridos, incluindo ida, deslocamentos e retorno.
-> As durações e combinações são propostas preliminares; confirmar voos, vistos, sazonalidade, segurança e disponibilidade antes de reservar.
-
-[← Voltar ao documento mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
-
----
-
 ## 1. Identificação da viagem
 
 > Documento individual do Atlas Pessoal de Viagens.
@@ -211,7 +203,7 @@ Valores e pendências de ingressos estão na seção 11.
 | 9 | Fez | Medina de Fez el-Bali com guia oficial; madraças, souks e curtumes conforme acesso. |
 | 10 | Fez | Exploração independente da cidade, palácio real (exterior) e bairros históricos. |
 | 11 | Fez / Meknes | Bate-volta a Meknes e Volubilis, se houver interesse em patrimônio romano e cidade imperial. |
-| 12 | Fez | Dia flexível para aprofundar a medina ou absorver imprevistos. |
+| 12 | Fez / Rabat (alternativa) | Dia flexível em Fez. Para manter o cenário-base de 4 noites, antecipar o trem para Rabat neste dia, conforme horários; se permanecer mais uma noite e partir no Dia 13, o total sobe para 14 noites. |
 | 13 | Rabat | Trem de Fez para Rabat; passeio leve pela região central e avenida Mohammed V. |
 | 14 | Rabat | Kasbah dos Oudaias, Torre Hassan, Mausoléu de Mohammed V e sítio arqueológico de Chellah. |
 | 15 | Casablanca | Trem para Casablanca; visita à Mesquita Hassan II (reservar/confirmar visita guiada), centro Art Déco e/ou Habous. |
@@ -269,6 +261,7 @@ As imagens não foram alteradas. CC BY requer atribuição; CC BY-SA também exi
 ### Transporte detalhado — circuito do Atlas, Saara e cidades imperiais
 A logística ideal combina **transfer/operador com motorista no circuito Marrakech–Saara–Fez e trem ONCF entre Fez, Rabat e Casablanca**. Não vale alugar carro apenas para o circuito se a preferência for não dirigir em estradas montanhosas e longas; o operador deve fazer a travessia em sentido único e terminar em Fez.
 
+### 1. Voos internacionais, chegada e conexões
 - Pesquisar como bilhete multi-city: REC → RAK na ida e CMN → REC na volta. Priorizar bilhete único ou conexões protegidas; as tarifas de ida e volta em aeroportos diferentes citadas no orçamento são apenas referências, não uma cotação multi-city.
 - Confirmar aeroporto e terminal de cada conexão. Evitar bilhetes separados com troca de aeroporto ou conexão curta.
 - Para a chegada em Marrakech, combinar transfer do riad/hotel, especialmente se a hospedagem ficar dentro da medina, onde carros não chegam à porta. Confirmar um ponto de encontro acessível para bagagem.
@@ -384,7 +377,7 @@ O Le Jardin Secret (100 MAD por pessoa) e o Museu Yves Saint Laurent (140 MAD po
 
 **Subtotal de ingressos com preços confirmados:** 1.840 MAD para o casal (aprox. R$ 1.030), incluindo as cinco atrações principais de Marrakech, Batha, Dar Jamai, Volubilis, Chellah e visita guiada à Mesquita Hassan II. Acrescentar uma provisão de 100–200 MAD para as duas madraças de Fez, sujeita à confirmação no local. O orçamento prudente de atrações fica em **R$ 1.100–1.300 para o casal**, sem guias privados.
 
-O roteiro-base contempla 3 noites em Marrakech, 3 noites durante a excursão (incluídas no preço do pacote), 4 noites em Fez, 2 noites em Rabat e 1 noite em Casablanca. A tabela diária original pode gerar uma quinta noite em Fez dependendo do horário de chegada e da partida para Rabat; confirmar ao fechar as datas.
+O cenário-base contempla 3 noites em Marrakech, 3 noites durante a excursão (incluídas no pacote), 4 noites em Fez, 2 noites em Rabat e 1 noite em Casablanca: 13 noites no destino, sendo 10 fora da excursão. O Dia 12 é flexível: se a visita a Fez for estendida até esse dia e a partida ocorrer no Dia 13, haverá uma quinta noite em Fez, elevando o total a 14 noites e as noites fora do pacote a 11. A decisão deve ser fechada junto com os horários dos trens e voos.
 
 | Categoria | Provisão para o casal | Premissas |
 |---|---:|---|
@@ -558,7 +551,7 @@ Em qualquer ocorrência, primeiro procurar segurança e acionar o serviço local
 - [Itamaraty — plantão consular para brasileiros no exterior](https://www.gov.br/mre/pt-br/assuntos/portal-consular)
 
 ### Fontes consultadas e ressalvas do orçamento
-undefined
+As referências de passagens (KAYAK/Trip.com), excursão, ingressos e câmbio foram consultadas em dezembro de 2026, mas os links diretos e as datas exatas de consulta dessas cotações não estão registrados integralmente nesta versão. Até que sejam recuperados e reconferidos, tratar os valores da seção 11 como estimativas preliminares, não como cotações verificáveis. Antes de atualizar o orçamento, registrar a fonte direta, a data da consulta, as condições tarifárias e se o preço é por pessoa ou pelo casal.
 
 ## 15. Pendências, alternativas e decisões
 
@@ -573,7 +566,7 @@ undefined
 - Definir datas aproximadas de ida e volta para pesquisar o multi-city REC–RAK / CMN–REC; a sugestão anterior de 1–17 de outubro de 2027 é apenas exemplo, não data aprovada.
 - Validar voo que cumpra as regras de conexão para brasileiros, com duração porta a porta e bilhete protegido.
 - Confirmar operador, tamanho do grupo, itinerário, três hospedagens, banheiro privativo, refeições, bagagem, transfers, seguro e cancelamento do circuito compartilhado.
-- Fechar a contagem de noites em Fez e o horário de partida para Rabat, evitando divergência entre a tabela diária e a soma das noites.
+- [ ] Confirmar se será usada a quinta noite opcional em Fez: no cenário-base, manter 4 noites e antecipar o trem para Rabat no Dia 12; se a saída ocorrer no Dia 13, atualizar o total para 14 noites e o orçamento para 11 noites fora do pacote.
 - Pesquisar e comparar hospedagens por base segundo o checklist da seção 4; ainda não há shortlist verificada.
 - Reconfirmar preços de atrações, horários, trens ONCF, vistos, segurança, clima do Atlas e contatos de emergência antes de reservar.
 - Manter Essaouira e Chefchaouen como extensões não incluídas até decisão expressa; qualquer inclusão exige recalcular duração e orçamento.
