@@ -17,7 +17,6 @@ trip_name: "Turquia"
 - **Viagem:** Turquia.
 - **Estado:** consultar o estado registrado na ficha de decisão; não há classificação resumida no cabeçalho.
 - **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
-- **Duração registrada:** Base: Recife (REC). Duração máxima: 30 dias corridos, incluindo voos, conexões e deslocamentos.
 
 ## Sumário
 
