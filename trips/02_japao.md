@@ -503,7 +503,7 @@ As licenças CC BY exigem atribuição; as licenças CC BY-SA também exigem que
 
 ![Sushi preparado em um balcão de restaurante no Japão](https://commons.wikimedia.org/wiki/Special:FilePath/SUSHI.jpg?width=960)
 
-*Imagem ilustrativa de sushi, experiência culinária disponível em diferentes regiões do Japão. Fotografia de Takeshi Hiramatsu, [origem](https://commons.wikimedia.org/wiki/File:SUSHI.jpg), licença CC BY 4.0. Consulta: 12/12/2026.*
+*Imagem ilustrativa de sushi, experiência culinária disponível em diferentes regiões do Japão. Fotografia de Conorosully, [origem](https://commons.wikimedia.org/wiki/File:SUSHI.jpg), licença CC BY 4.0. Consulta: 12/12/2026.*
 
 ![Takoyaki, especialidade de rua associada a Osaka](https://commons.wikimedia.org/wiki/Special:FilePath/A_Takoyaki.jpg?width=960)
 
