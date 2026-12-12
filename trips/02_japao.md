@@ -495,7 +495,7 @@ As licenças CC BY exigem atribuição; as licenças CC BY-SA também exigem que
 
 #### Sushi
 
-![Sushi preparado em um balcão de restaurante no Japão](https://commons.wikimedia.org/wiki/Special:FilePath/SUSHI.jpg?width=960)
+![Sushi preparado em um balcão de restaurante no Japão](https://commons.wikimedia.org/wiki/Special:FilePath/Sushi_japan.png?width=960)
 
 **Contexto:** Preparação presente em diferentes regiões do Japão; a seleção do roteiro deve considerar a oferta local e a sazonalidade dos ingredientes.
 
