@@ -236,6 +236,15 @@ A crista de Seceda oferece vistas muito abertas e trechos visualmente expostos. 
 
 ## Bloco C — Transformar em roteiro executável
 
+#### Gastronomia local por cidade ou região
+
+- **Ortisei/Val Gardena e Dolomitas:** canederli/Knödel, speck do Tirol do Sul, schlutzkrapfen e strudel de maçã; cozinha de encontro entre tradições alpinas italianas, alemãs e ladinas. [Dolomiti Superski — South Tyrol](https://www.dolomitisuperski.com/dam/jcr%3A3517f437-3ba0-4f11-af6b-b44b8d11d80b/2026_Fact%20sheet%20South%20Tyrol_ENG.pdf).
+- **Cinque Terre/Ligúria:** trofie al pesto, focaccia ligure, farinata e anchovas; pratos com ervas, azeite e pescado costeiro. [European Tourism — Italian regional food](https://www.europeantourism.org/italian-food-by-region/).
+- **Suíça:** fondue e raclette são referências amplas; a especialidade muda por cantão e vale. Nas regiões alpinas, procurar também rösti e pratos de queijo locais. [Switzerland Tourism — Typical food](https://www.myswitzerland.com/en-us/planning/about-switzerland/custom-and-tradition/typical-food/).
+- **Floresta Negra:** Schwarzwälder Kirschtorte (bolo Floresta Negra), Maultaschen, Spätzle e presunto da Floresta Negra; confirmar a versão regional no menu.
+- **Florença (parada em estudo):** ribollita, pappa al pomodoro, bistecca alla fiorentina e cantucci; manter como sugestões culinárias caso a parada seja confirmada.
+- **Nota prática:** em áreas alpinas, conferir dias de funcionamento de restaurantes fora da alta temporada e opções vegetarianas; menus podem variar por altitude, estação e operação de teleféricos.
+
 ### 11. Roteiro diário de referência
 
 #### Roteiro diário de referência
