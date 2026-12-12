@@ -19,7 +19,7 @@ A galeria representa o contraste entre o Monte Fuji, a paisagem urbana de Kyoto,
 
 *O Monte Fuji é um dos marcos naturais da rota — fotografia de DoctorJoeE, [origem](https://commons.wikimedia.org/wiki/File:Mount_Fuji,_Japan.JPG), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
-![Vista panorâmica da cidade de Kyoto](https://commons.wikimedia.org/wiki/Special:FilePath/Landscape_view_of_Kyoto.jpg?width=1200)
+![Vista panorâmica da cidade de Kyoto](https://commons.wikimedia.org/wiki/Special:FilePath/Takayama-01.jpg?width=1200)
 
 *Kyoto concentra a etapa de maior densidade de patrimônio histórico — fotografia de Mstyslav Chernov/Unframe, [origem](https://commons.wikimedia.org/wiki/File:Landscape_view_of_Kyoto.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
 
