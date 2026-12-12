@@ -271,6 +271,16 @@ Jeonju Hanok Village, Gyeonggijeon e gastronomia; Gangneung, Gyeongpo e Anmok Co
 
 ### 10. Gastronomia e culinária local
 
+![Bibimbap coreano com vegetais e acompanhamentos](https://commons.wikimedia.org/wiki/Special:FilePath/Korean_Bibimbap.jpg?width=960)
+
+*Imagem ilustrativa de bibimbap; composição, molhos e acompanhamentos variam conforme a região e o restaurante. Fotografia de Shene81, [origem](https://commons.wikimedia.org/wiki/File:Korean_Bibimbap.jpg), licença CC BY 3.0. Consulta: 12/12/2026.*
+
+![Churrasco coreano preparado à mesa](https://commons.wikimedia.org/wiki/Special:FilePath/Korean_BBQ.jpg?width=960)
+
+*Imagem ilustrativa de churrasco coreano; o corte de carne e os acompanhamentos variam. Fotografia de eommina, [origem](https://commons.wikimedia.org/wiki/File:Korean_BBQ.jpg), licença CC0 1.0. Consulta: 12/12/2026.*
+
+
+
 ##### Gastronomia — Seul
 
 seolleongtang (caldo de ossos bovinos), bindaetteok (panqueca de feijão-mungo), tteokbokki e barbecue; mercados tradicionais concentram lanches e pratos rápidos.
