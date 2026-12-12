@@ -246,6 +246,18 @@ A Arriva publica ligações entre Zadar e Plitvice e indica duração média em 
 
 ## Bloco C — Transformar em roteiro executável
 
+#### Gastronomia local por cidade ou região
+
+- **Tirana:** fërgesë (pimentão, tomate e queijo gjizë), byrek, tavë kosi e tavë dheu; café e doces como trileçe são comuns. [Albanian Tourism — Food & Drink](https://albaniatourism.org/albanian-food-and-drink/).
+- **Shkodër:** tavë krapi (carpa do Lago Shkodër assada com legumes e ervas), peixe do lago, queijos e pratos de montanha; confirmar oferta e origem do peixe. [Cibo.al — regional Albanian food](https://cibo.al/en/guides/what-to-eat-in-albania/).
+- **Kotor/Baía:** peixe grelhado, brodet (ensopado de peixe), mexilhões, risoto negro e saladas de polvo; Njeguški pršut e queijo são especialidades montenegrinas, embora sua origem seja a região de Njeguši, fora da cidade. [Montenegro Travel — Food & Wine](https://www.montenegro.travel/en/explore-montenegro/food-wine).
+- **Dubrovnik:** crni rižot (risoto negro), peixe grelhado, buzara de mexilhões/camarões, pašticada e fritule. [Croatia.hr — Dalmatian cuisine](https://visitvis.croatia.hr/en-gb/food-and-drink/dalmatia-split).
+- **Split:** pašticada com nhoque, soparnik, presunto dálmata, fritule e peixe com acelga e batatas. [Croatia.hr — Dalmatian cuisine](https://visitvis.croatia.hr/en-gb/food-and-drink/dalmatia-split).
+- **Zadar:** mariscos, peixe grelhado, pašticada e queijos/azeites dálmatas; procurar pratos sazonais e especialidades de konoba, sem presumir oferta de restaurante específico.
+- **Ljubljana:** kranjska klobasa, štruklji, jota e potica; a cidade reúne pratos de diferentes regiões eslovenas. [Visit Ljubljana — Slovenian cuisine](https://www.visitljubljana.com/en/visitors/food-and-drink/slovenian-cuisine).
+- **Veneza:** cicchetti, baccalà mantecato, sarde in saor, risi e bisi e fegato alla veneziana; cicchetti são pequenas porções de balcão em bacari. [Venezia Unica — Venice and its food](https://www.veneziaunica.it/en/sustainable-venice/detourism/venice-and-its-food).
+- **Nota prática:** a cozinha costeira depende de pescado e sazonalidade; perguntar origem e preço por peso antes de pedir peixe/frutos do mar. Verificar alergênicos, especialmente peixe, crustáceos, moluscos, laticínios e frutos secos.
+
 ### 11. Roteiro diário de referência
 
 #### Roteiro diário de referência
