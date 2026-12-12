@@ -445,6 +445,60 @@ Esta seção fica imediatamente após **Cidades-base e noites** para permitir a 
 - Estadia curta para gastronomia, bairros e atrações selecionadas.
 - Não retirar noites de Quioto ou Kanazawa para ampliar Osaka, salvo mudança explícita de prioridade.
 
+#### Fotografias das atrações por cidade/região
+
+### Galeria fotográfica — cidades e paisagens do roteiro
+
+As fotografias abaixo são referências visuais dos lugares e atrações estudados. Não representam previsão de clima, floração ou folhagem para as datas propostas. As imagens estão hospedadas no Wikimedia Commons; os créditos e licenças estão indicados ao final da galeria.
+
+### Tóquio e Monte Fuji
+
+![Panorama de Tóquio visto do Tokyo Skytree](https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo_skyline_seen_from_Tokyo_Skytree.jpg?width=960)
+
+![Monte Fuji visto do Arakurayama Sengen Park, em Fujiyoshida](https://commons.wikimedia.org/wiki/Special:FilePath/View_towards_Mount_Fuji_from_Arakurayama_Sengen_Park_in_Fujiyoshida%2C_Yamanashi%2C_Japan%2C_2024_May_-_2.jpg?width=960)
+
+### Nagoya — parada entre Hakone e os Alpes Japoneses
+
+![Castelo de Nagoya](https://commons.wikimedia.org/wiki/Special:FilePath/Nagoya_castle.jpg?width=960)
+
+### Hakone e Alpes Japoneses
+
+![Torii junto ao lago Ashi, em Hakone](https://commons.wikimedia.org/wiki/Special:FilePath/Hakone_Ashi_Lake_Torii.jpg?width=960)
+
+![Centro histórico de Takayama](https://commons.wikimedia.org/wiki/Special:FilePath/Takayama_Altstadt_01.jpg?width=960)
+
+![Vista panorâmica da vila tradicional de Shirakawa-go](https://commons.wikimedia.org/wiki/Special:FilePath/Shirakawa-go_Full_view.jpg?width=960)
+
+### Hokuriku, Kyoto e Nara
+
+![Jardim Kenrokuen, em Kanazawa](https://commons.wikimedia.org/wiki/Special:FilePath/Kanazawa%2C_Kenroku-en_gardens.jpg?width=960)
+
+![Templo Kiyomizu-dera em cenário de outono, Kyoto](https://commons.wikimedia.org/wiki/Special:FilePath/Kiyomizudera_autumn.jpg?width=960)
+
+![Parque de Nara com folhagem de outono](https://commons.wikimedia.org/wiki/Special:FilePath/Nara_Park%2C_November_2016.jpg?width=960)
+
+### Hiroshima e Osaka
+
+![Domo da Paz de Hiroshima](https://commons.wikimedia.org/wiki/Special:FilePath/Hiroshima_peace_dome.jpg?width=960)
+
+![Castelo de Osaka](https://commons.wikimedia.org/wiki/Special:FilePath/Osaka_Castle%2C_Osaka%2C_Japan.jpg?width=960)
+
+### Créditos e licenças das fotografias
+
+- **Tóquio — skyline visto do Skytree:** Ruthsic, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tokyo_skyline_seen_from_Tokyo_Skytree.jpg), CC BY-SA 4.0.
+- **Monte Fuji — vista do Arakurayama Sengen Park:** Simo Räsänen, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:View_towards_Mount_Fuji_from_Arakurayama_Sengen_Park_in_Fujiyoshida,_Yamanashi,_Japan,_2024_May_-_2.jpg), CC BY-SA 4.0.
+- **Castelo de Nagoya:** Bariston, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nagoya_castle.jpg), CC BY-SA 4.0.
+- **Hakone — torii do lago Ashi:** guiadejapon.es, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hakone_Ashi_Lake_Torii.jpg), CC BY-SA 4.0.
+- **Takayama — centro histórico:** Zairon, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Takayama_Altstadt_01.jpg), CC BY-SA 4.0.
+- **Shirakawa-go — vista panorâmica:** MaedaAkihiko, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shirakawa-go_Full_view.jpg), CC BY-SA 4.0.
+- **Kanazawa — jardim Kenrokuen:** sergejf, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kanazawa,_Kenroku-en_gardens.jpg), CC BY 2.0.
+- **Kyoto — Kiyomizu-dera no outono:** lumoplank, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kiyomizudera_autumn.jpg), CC0 1.0.
+- **Nara — parque no outono:** Martin Falbisoner, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nara_Park,_November_2016.jpg), CC BY-SA 4.0.
+- **Hiroshima — Domo da Paz:** Ian G Shingler, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hiroshima_peace_dome.jpg), CC BY-SA 4.0.
+- **Osaka — castelo:** Joli Rumi, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Osaka_Castle,_Osaka,_Japan.jpg), CC BY-SA 4.0.
+
+As licenças CC BY exigem atribuição; as licenças CC BY-SA também exigem que adaptações sejam compartilhadas sob licença compatível. Não foram feitas alterações nas fotografias. Conferir novamente as páginas de origem caso as imagens sejam reutilizadas fora deste documento.
+
 ### 10. Gastronomia e culinária local
 
 ![Sushi preparado em um balcão de restaurante no Japão](https://commons.wikimedia.org/wiki/Special:FilePath/SUSHI.jpg?width=960)
@@ -562,58 +616,6 @@ Hakone permanece **entre Kawaguchiko e Takayama**, sem retorno a Tóquio.
 - [Mapa Osaka — opções de bate-volta a Himeji e Kobe](https://www.google.com/maps/dir/?api=1&origin=Osaka%2C%20Japan&destination=Himeji%2C%20Hyogo%2C%20Japan&waypoints=Kobe%2C%20Hyogo%2C%20Japan)
 
 > Mapas ilustram a geografia e não validam horários ou rotas de transporte público. Confirmar cada trecho nos operadores oficiais.
-
-### Galeria fotográfica — cidades e paisagens do roteiro
-
-As fotografias abaixo são referências visuais dos lugares e atrações estudados. Não representam previsão de clima, floração ou folhagem para as datas propostas. As imagens estão hospedadas no Wikimedia Commons; os créditos e licenças estão indicados ao final da galeria.
-
-### Tóquio e Monte Fuji
-
-![Panorama de Tóquio visto do Tokyo Skytree](https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo_skyline_seen_from_Tokyo_Skytree.jpg?width=960)
-
-![Monte Fuji visto do Arakurayama Sengen Park, em Fujiyoshida](https://commons.wikimedia.org/wiki/Special:FilePath/View_towards_Mount_Fuji_from_Arakurayama_Sengen_Park_in_Fujiyoshida%2C_Yamanashi%2C_Japan%2C_2024_May_-_2.jpg?width=960)
-
-### Nagoya — parada entre Hakone e os Alpes Japoneses
-
-![Castelo de Nagoya](https://commons.wikimedia.org/wiki/Special:FilePath/Nagoya_castle.jpg?width=960)
-
-### Hakone e Alpes Japoneses
-
-![Torii junto ao lago Ashi, em Hakone](https://commons.wikimedia.org/wiki/Special:FilePath/Hakone_Ashi_Lake_Torii.jpg?width=960)
-
-![Centro histórico de Takayama](https://commons.wikimedia.org/wiki/Special:FilePath/Takayama_Altstadt_01.jpg?width=960)
-
-![Vista panorâmica da vila tradicional de Shirakawa-go](https://commons.wikimedia.org/wiki/Special:FilePath/Shirakawa-go_Full_view.jpg?width=960)
-
-### Hokuriku, Kyoto e Nara
-
-![Jardim Kenrokuen, em Kanazawa](https://commons.wikimedia.org/wiki/Special:FilePath/Kanazawa%2C_Kenroku-en_gardens.jpg?width=960)
-
-![Templo Kiyomizu-dera em cenário de outono, Kyoto](https://commons.wikimedia.org/wiki/Special:FilePath/Kiyomizudera_autumn.jpg?width=960)
-
-![Parque de Nara com folhagem de outono](https://commons.wikimedia.org/wiki/Special:FilePath/Nara_Park%2C_November_2016.jpg?width=960)
-
-### Hiroshima e Osaka
-
-![Domo da Paz de Hiroshima](https://commons.wikimedia.org/wiki/Special:FilePath/Hiroshima_peace_dome.jpg?width=960)
-
-![Castelo de Osaka](https://commons.wikimedia.org/wiki/Special:FilePath/Osaka_Castle%2C_Osaka%2C_Japan.jpg?width=960)
-
-### Créditos e licenças das fotografias
-
-- **Tóquio — skyline visto do Skytree:** Ruthsic, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tokyo_skyline_seen_from_Tokyo_Skytree.jpg), CC BY-SA 4.0.
-- **Monte Fuji — vista do Arakurayama Sengen Park:** Simo Räsänen, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:View_towards_Mount_Fuji_from_Arakurayama_Sengen_Park_in_Fujiyoshida,_Yamanashi,_Japan,_2024_May_-_2.jpg), CC BY-SA 4.0.
-- **Castelo de Nagoya:** Bariston, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nagoya_castle.jpg), CC BY-SA 4.0.
-- **Hakone — torii do lago Ashi:** guiadejapon.es, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hakone_Ashi_Lake_Torii.jpg), CC BY-SA 4.0.
-- **Takayama — centro histórico:** Zairon, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Takayama_Altstadt_01.jpg), CC BY-SA 4.0.
-- **Shirakawa-go — vista panorâmica:** MaedaAkihiko, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shirakawa-go_Full_view.jpg), CC BY-SA 4.0.
-- **Kanazawa — jardim Kenrokuen:** sergejf, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kanazawa,_Kenroku-en_gardens.jpg), CC BY 2.0.
-- **Kyoto — Kiyomizu-dera no outono:** lumoplank, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kiyomizudera_autumn.jpg), CC0 1.0.
-- **Nara — parque no outono:** Martin Falbisoner, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nara_Park,_November_2016.jpg), CC BY-SA 4.0.
-- **Hiroshima — Domo da Paz:** Ian G Shingler, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hiroshima_peace_dome.jpg), CC BY-SA 4.0.
-- **Osaka — castelo:** Joli Rumi, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Osaka_Castle,_Osaka,_Japan.jpg), CC BY-SA 4.0.
-
-As licenças CC BY exigem atribuição; as licenças CC BY-SA também exigem que adaptações sejam compartilhadas sob licença compatível. Não foram feitas alterações nas fotografias. Conferir novamente as páginas de origem caso as imagens sejam reutilizadas fora deste documento.
 
 ### 14. Transportes internacionais e internos
 
