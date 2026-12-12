@@ -510,7 +510,7 @@ A logística ideal combina **transfer/operador com motorista no circuito Marrake
 - Trem frequente e direto; reservar aproximadamente **1 h–1h30**, dependendo do serviço e da estação de chegada.
 - Para hospedagem e visita à Mesquita Hassan II, escolher hotel considerando o deslocamento até a estação e a região da mesquita. Táxi autorizado ou tram/ônibus podem completar o percurso.
 
-### 9. Casablanca → aeroporto Mohammed V (CMN)
+#### Casablanca → aeroporto Mohammed V (CMN)
 - A ligação ferroviária desde Casa Voyageurs até o aeroporto é a opção mais previsível quando coincide com o horário do voo; planejar cerca de **45–60 min**, mais a caminhada e a margem para embarque. Confirmar a primeira/última partida e eventuais alterações.
 - Táxi/transfer pode levar cerca de 45–60 min ou mais conforme trânsito. Para voo internacional, sair com folga e não contar com a duração mínima do aplicativo.
 - Se o voo partir cedo demais para usar o trem, reservar transfer ou dormir em hotel com acesso simples ao aeroporto.
