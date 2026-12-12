@@ -19,7 +19,7 @@ CRITERIA = [
     ("bases_noites", "Cidades-base e noites"),
     ("atracoes", "Atrações e passeios"),
     ("transporte", "Transporte e deslocamentos"),
-    ("voos_rec", "Voos desde/para Recife"),
+    ("voos_rec", "Voos de entrada/saída (código IATA)"),
     ("sazonalidade", "Época e comparação sazonal"),
     ("orcamento", "Orçamento com valores"),
     ("hospedagem", "Hospedagem"),
@@ -55,6 +55,29 @@ def parse_frontmatter(content):
         raise ValueError("bloco de frontmatter duplicado")
     return values, body
 
+
+def flight_section_has_iata_code(markdown):
+    """Confirma que a seção de voos contém ao menos um código de aeroporto IATA."""
+    lines = markdown.splitlines()
+    flight_heading = re.compile(
+        r"^(#{1,4})\s+.*(?:voos|passagens|entrada e saída internacional|saída internacional|retorno internacional|entrada internacional)",
+        re.I,
+    )
+    for index, line in enumerate(lines):
+        match = flight_heading.match(line)
+        if not match:
+            continue
+        level = len(match.group(1))
+        section = []
+        for candidate in lines[index + 1:]:
+            next_heading = re.match(r"^(#{1,4})\s+", candidate)
+            if next_heading and len(next_heading.group(1)) <= level:
+                break
+            section.append(candidate)
+        if re.search(r"\b[A-Z]{3}\b", "\n".join(section)):
+            return True
+    return False
+
 def evaluate_criteria(markdown):
     def heading(pattern):
         return re.search(rf"^#{{1,4}}\s.*(?:{pattern})", markdown, re.I | re.M) is not None
@@ -64,7 +87,7 @@ def evaluate_criteria(markdown):
         "bases_noites": heading(r"cidades-base|cidade-base") and re.search(r"noites", markdown, re.I) is not None,
         "atracoes": heading(r"atraç|passeios|visitas|prioridades|lugares"),
         "transporte": heading(r"transport|deslocamento|logística"),
-        "voos_rec": re.search(r"\bREC\b", markdown) is not None and heading(r"voos|passagens|entrada e saída internacional|saída internacional|retorno internacional|entrada internacional"),
+        "voos_rec": flight_section_has_iata_code(markdown),
         "sazonalidade": heading(r"comparativo sazonal|comparação sazonal|comparativo de janelas|comparação das janelas|comparativo de períodos"),
         "orcamento": heading(r"orçamento|custos|estimativa de custos") and re.search(r"R\$|€|US\$|CAD|¥", markdown) is not None,
         "hospedagem": heading(r"hospedagem|acomodaç|hotéis") and re.search(r"quarto|privativo|noite", markdown, re.I) is not None,
@@ -97,10 +120,12 @@ def load_trips(root=ROOT):
         seen.add(trip_id)
         checks = evaluate_criteria(markdown)
         score = sum(checks.values())
+        seasonal_eligible = sum(value for key, value in checks.items() if key != "sazonalidade") >= 7
         trips.append({
             "id": trip_id, "name": metadata["trip_name"],
             "file": str(path.relative_to(root)), "checks": checks,
             "score": score, "level": classify_score(score),
+            "seasonal_eligible": seasonal_eligible,
             "missing": [label for key, label in CRITERIA if not checks[key]],
         })
     if sorted(seen) != EXPECTED_IDS:
