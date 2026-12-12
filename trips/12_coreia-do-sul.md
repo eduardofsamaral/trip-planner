@@ -16,7 +16,15 @@ trip_name: "Coreia do Sul"
 
 ### 2. Atratividade e experiências prioritárias
 
-Síntese executiva das experiências prioritárias: **a consolidar a partir do catálogo de atrações da seção 10**, preservando as prioridades já registradas. Esta seção não substitui nem duplica as fichas detalhadas. Não foram criadas novas prioridades nesta reorganização.
+A viagem foi separada do Japão e tem como diferencial acompanhar a floração de primavera do sul para o norte:
+
+- **Jeju:** paisagens vulcânicas, costa, canola e cerejeiras.
+- **Busan:** bairros costeiros, templos, mercados e gastronomia.
+- **Gyeongju:** patrimônio do reino de Silla e sítios históricos dispersos.
+- **Daegu:** parada urbana de uma noite no percurso continental.
+- **Seul:** palácios, museus, bairros e base para bate-voltas a Jeonju e Gangneung, ainda sujeitos à validação porta a porta.
+
+A primavera de 2028 permanece a estação principal; o outono de 2028 é alternativa competitiva, mas sem vantagem financeira comprovada. Jeonju e Gangneung não devem ser acrescentadas automaticamente se os tempos porta a porta ultrapassarem os limites da Skill.
 
 ### 3. Época recomendada e comparativo sazonal
 
@@ -57,7 +65,7 @@ Síntese executiva das experiências prioritárias: **a consolidar a partir do c
 
 ### 4. Viabilidade, rota e duração
 
-A viabilidade porta a porta deve ser confirmada com voos e conexões reais, respeitando Recife (REC) como origem e retorno e o limite de 30 dias corridos. A classificação conclusiva permanece **pendente de validação** quando os dados existentes não comprovarem todos os fatores críticos.
+**Avaliação preliminar: viável em princípio.** O roteiro soma 16 noites na Coreia e tem estimativa de 21–24 dias porta a porta desde/para Recife, abaixo do limite de 30 dias. A rota Seul → Jeju → Busan → Gyeongju → Daegu → Seul acompanha a estratégia sazonal sul–norte, mas inclui retorno a Seul por conectividade aérea internacional. Confirmar voos REC–ICN–REC, voos domésticos Seul–Jeju e Jeju–Busan, KTX/ônibus, acesso local em Jeju e tempos reais dos bate-voltas a Jeonju e Gangneung. A decisão de manter Gyeongju como base própria deve ser preservada. Nenhuma reserva foi feita.
 
 
 
@@ -65,7 +73,7 @@ A viabilidade porta a porta deve ser confirmada com voos e conexões reais, resp
 
 ### 5. Orçamento resumido e custo-benefício
 
-Resumo a derivar exclusivamente do orçamento detalhado da seção 14, com as mesmas premissas, data-base e número de viajantes. Não foi criado novo total nem recalculada qualquer estimativa nesta reorganização.
+**Orçamento-base vigente para duas pessoas:** **R$ 42.600–60.700**, com contingência aproximada de 10%, para 16 noites na primavera de 2028, padrão confortável/intermediário. A meta arredondada é R$ 43–61 mil para o casal. O cenário alternativo de outono/2028 está modelado em R$ 42.600–62.500, sem evidência de economia consistente. Valores são estimativas, não cotações; passagens internacionais, hotéis em período de floração e deslocamentos domésticos são os principais fatores de incerteza.
 
 ### 6. Rota detalhada e sequência geográfica
 
