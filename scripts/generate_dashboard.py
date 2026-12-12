@@ -50,7 +50,10 @@ def parse_frontmatter(content):
         raise ValueError("trip_id deve ter exatamente dois dígitos")
     if not values["trip_name"].strip():
         raise ValueError("trip_name não pode ficar vazio")
-    return values, content[closing + 5:]
+    body = content[closing + 5:]
+    if body.startswith("---\n"):
+        raise ValueError("bloco de frontmatter duplicado")
+    return values, body
 
 def evaluate_criteria(markdown):
     def heading(pattern):
@@ -186,6 +189,9 @@ def main(argv=None):
     trips = load_trips()
     counts = Counter(trip["level"] for trip in trips)
     print("Validação concluída: " + ", ".join(f"{counts[key]} {LABELS[key].lower()}" for key in ("avancado", "parcial", "inicial")))
+    for trip in trips:
+        pending = ", ".join(trip["missing"]) if trip["missing"] else "nenhuma"
+        print(f'{trip["id"]} | {trip["name"]} | {trip["score"]}/10 | {LABELS[trip["level"]]} | pendências: {pending}')
     if not args.check:
         OUTPUT.parent.mkdir(parents=True, exist_ok=True)
         OUTPUT.write_text(render_svg(trips), encoding="utf-8")
