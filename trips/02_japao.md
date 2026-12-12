@@ -53,7 +53,7 @@ A rota mantém o fluxo oeste após a região do Fuji e termina em Kansai, sem re
 
 **Decisão de planejamento: manter o outono de 2027 como estação principal da Viagem 02.** A janela de referência é 08 a 27/11/2027. Ela oferece o melhor compromisso escolhido para Fuji/Kawaguchiko, folhagem de Hakone, Takayama, Kanazawa e Kyoto. A primavera não substitui nem altera esse roteiro: ganha uma sessão especial própria neste documento, para registrar a importância cultural e visual da sakura e servir de referência para uma futura viagem ou eventual mudança de prioridade.
 
-**Regra do ano-base da Skill:** em 11/12/2026, a janela de outono/2027 e a janela de primavera a partir de 31/03/2027 começam a pelo menos três meses da análise e, portanto, usam 2027. A primavera de referência não é previsão de floração nem decisão de substituir o outono principal. As datas de primavera apresentadas adiante são janelas de estudo, não reservas nem previsões de floração.
+**Regra do ano-base da Skill:** em 11/12/2026, a janela de outono/2027 e a janela de primavera a partir de 25/03/2027 começam a pelo menos três meses da análise e, portanto, usam 2027. A primavera de referência não é previsão de floração nem decisão de substituir o outono principal. As datas de primavera apresentadas adiante são janelas de estudo, não reservas nem previsões de floração.
 
 ### Referências sazonais por região
 
