@@ -1,6 +1,6 @@
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.22  
+**Versão:** 1.23  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -95,19 +95,20 @@ Para cada destino menor, comparar:
 - Se a visita exige pernoite por causa de horários, distância ou experiência.
 
 **Limite obrigatório para bate-voltas:**
-- O teto absoluto para classificar um deslocamento como bate-volta é **3 horas estimadas por sentido**, calculadas preferencialmente porta a porta (hospedagem → destino e destino → hospedagem), incluindo acesso à estação/terminal, espera razoável, conexões, transfers e trecho final até a atração.
-- **Bate-volta recomendado:** preferencialmente até 2 horas por sentido, com tempo útil suficiente e logística simples.
-- **Bate-volta possível, mas cansativo:** entre 2 e 3 horas por sentido, nunca acima de 3 horas em qualquer direção. Só usar essa classificação se houver, em regra, pelo menos 4 horas úteis no destino, horários confiáveis de ida e volta, poucas conexões e esforço compatível; explicitar que o deslocamento total pode chegar a 6 horas no dia e oferecer a alternativa com pernoite.
-- Se o percurso ultrapassar 3 horas em qualquer sentido, não classificar como bate-volta recomendado nem possível, mesmo que exista excursão comercial: avaliar pernoite, parada de passagem ou exclusão do roteiro-base.
+- O teto absoluto é **3 horas estimadas por sentido**, preferencialmente porta a porta (hospedagem → destino e destino → hospedagem), incluindo acesso à estação/terminal, espera razoável, conexões, transfers e trecho final até a atração.
+- Na faixa superior ao limite preferencial, exigir, em regra, pelo menos 4 horas úteis no destino, horários confiáveis de ida e volta, poucas conexões e esforço compatível; explicitar que o deslocamento pode consumir até 6 horas do dia e apresentar a alternativa com pernoite.
+- Se o percurso ultrapassar 3 horas em qualquer sentido, não classificar como bate-volta, mesmo que exista excursão comercial: avaliar pernoite, parada de passagem ou exclusão do roteiro-base.
 - Se a cidade for muito interessante ou tiver atrações prioritárias, testar primeiro se uma noite (ou mais, conforme o conteúdo) pode ser incorporada à rota contínua. Comparar a sequência com e sem a parada, incluindo tempo adicional, custo, bagagem, troca de hospedagem e acesso ao próximo destino.
 - **Evitar criar desvios de rota:** antes de acrescentar pernoite, verificar se a cidade está no corredor natural entre as bases ou se exige retorno, cruzamento repetido da região, deslocamento lateral significativo ou conexão pouco prática. Quantificar o tempo/distância adicional sempre que possível.
 - Se a cidade exigir um desvio desproporcional, não acrescentar pernoite apenas por ultrapassar o limite. Mantê-la como opcional para outra viagem, ou excluí-la do roteiro-base, explicando o motivo. Só aceitar o desvio quando a atração justificar claramente o custo logístico e a duração total continuar confortável e dentro do limite de duração configurado na seção 9.2.
 - O limite de 3 horas é um teto para bate-voltas, não uma garantia de conforto: trajetos mais curtos ainda podem ser cansativos por baixa frequência, conexões, horários ruins, esforço físico ou pouco tempo útil no destino.
 
 Classificar como:
-- **Bate-volta recomendado:** em regra, até 2 horas por sentido, com deslocamento e tempo útil equilibrados.
-- **Bate-volta possível, mas cansativo:** mais de 2 horas e até 3 horas por sentido, cumpridos os requisitos mínimos de tempo útil, frequência e simplicidade logística.
-- **Melhor com pernoite:** mais de 3 horas por sentido, ou qualquer duração em que a logística/experiência justifique dormir no destino.
+- **Bate-volta recomendado:** até 2 horas por sentido, com deslocamento e tempo útil equilibrados.
+- **Bate-volta possível, mas cansativo:** mais de 2 horas e até 3 horas por sentido, cumpridos os requisitos mínimos acima.
+- **Melhor com pernoite:** acima de 3 horas por sentido ou quando a logística/experiência justificar dormir no destino.
+
+Estas são as únicas definições de classificação; checklists e tabelas devem remeter a elas, sem criar limites alternativos.
 - **Excluir ou deixar opcional:** custo de tempo/esforço não compensa ou prioridade baixa.
 
 **Seção obrigatória no documento individual:** apresentar uma seção própria intitulada **“Bate-voltas por cidade-base”** imediatamente após **“Cidades-base e noites”**, sem intercalar outras seções. As duas tabelas devem ser lidas em conjunto: a primeira mostra onde dormir e por quanto tempo; a segunda mostra o que visitar a partir de cada base sem trocar de hospedagem.
@@ -572,7 +573,7 @@ Quando um agrupamento for dividido:
 
 ### 14.1 Repositório oficial
 
-O repositório `eduardofsamaral/trip-planner`, no GitHub, é a única fonte oficial e operacional do projeto. Isso inclui esta Skill, o Atlas, os arquivos individuais das viagens, dados estruturados, painel, scripts e histórico. Nenhum outro serviço, biblioteca de arquivos, cópia local ou anexo constitui fonte operacional paralela. Material alternativo apresentado pelo usuário só pode ser analisado como referência expressamente indicada; em caso de divergência, apontar a diferença e confirmar qual conteúdo deve orientar a análise, sem substituir a versão oficial silenciosamente.
+O repositório `eduardofsamaral/trip-planner`, no GitHub, é a única fonte oficial e operacional do projeto. Isso inclui esta Skill, o Atlas, os arquivos individuais das viagens, dados estruturados, painel, scripts e histórico. Nenhum outro serviço de armazenamento, cópia local ou anexo constitui fonte operacional paralela. Material alternativo apresentado pelo usuário só pode ser analisado como referência expressamente indicada; em caso de divergência, apontar a diferença e confirmar qual conteúdo deve orientar a análise, sem substituir a versão oficial silenciosamente.
 
 ### 14.2 Consulta obrigatória antes de cada tarefa
 
