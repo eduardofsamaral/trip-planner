@@ -203,6 +203,15 @@ Classificação operacional: **A** = autônoma por transporte público; **B** = 
 
 ## Bloco C — Transformar em roteiro executável
 
+#### Gastronomia local por cidade ou região
+
+- **Montreal:** bagels ao estilo de Montreal, smoked meat, poutine, tourtière e produtos de mercado; bagels locais são menores e tradicionalmente assados em forno a lenha. [Tourisme Montréal — Musts for foodies](https://www.mtl.org/en/experience/musts-for-foodies-visiting-montreal).
+- **Quebec City:** tourtière, soupe aux pois, pouding chômeur e produtos de maple; a cabane à sucre é uma experiência sazonal de primavera, não presumir funcionamento no outono. [Bonjour Québec — Local flavours](https://www.bonjourquebec.com/en-ca/explore/experiences/local-flavours).
+- **Ottawa:** BeaverTails (massa frita), butter tarts e pratos de influência franco-canadense; são opções da região, mas não exclusivas da cidade.
+- **Toronto:** peameal bacon sandwich, butter tart e patties jamaicanos; poutine e bagels de Montreal são encontrados na cidade, mas não são originalmente torontonianos. [Toronto Tourism — Toronto classic foods](https://www.torontotourism.org/toronto-classic-foods/).
+- **Niagara Falls:** vinhos de Niagara, icewine e pratos com ingredientes locais; a degustação em vinícola é opcional e depende de agenda e transporte, sem estar incluída automaticamente no orçamento.
+- **Nota prática:** identificar alergênicos e ingredientes em menus; verificar se taxas e gorjetas estão incluídas no preço exibido e considerar impostos locais no orçamento.
+
 ### 11. Roteiro diário de referência
 
 #### Roteiro diário de referência
