@@ -76,7 +76,7 @@ Para cada agrupamento:
 1. Listar países, regiões, cidades e atrações que justificam a viagem.
 2. Verificar se a combinação é coerente por geografia, transporte, fronteiras, sazonalidade e interesse.
 3. Estimar o tempo total realista, incluindo ida e volta desde Recife.
-4. Se ultrapassar 30 dias, ou ficar excessivamente corrido, dividir em viagens independentes.
+4. Se ultrapassar a duração máxima configurada na seção 9.2, ou ficar excessivamente corrido, dividir em viagens independentes.
 5. Considerar voos de entrada e saída por cidades diferentes (open jaw) quando reduzirem retorno desnecessário e forem operacionalmente razoáveis.
 6. Registrar no Atlas qualquer alteração de agrupamento, numeração, foco ou duração preliminar.
 
@@ -232,16 +232,16 @@ Quando imagens ajudarem a compreender o destino ou a tornar o roteiro mais fáci
 - Posicionar a imagem junto à seção da cidade/atração correspondente ou em uma galeria inicial curta; evitar uma galeria excessiva que torne o documento pesado ou esconda informações práticas.
 - Usar fontes confiáveis e imagens cuja licença permita a reutilização pretendida (por exemplo, domínio público, CC0 ou licenças Creative Commons compatíveis). Não presumir que uma imagem encontrada na internet é livre de direitos.
 - Registrar, para cada imagem, o título/descrição, autor, página de origem e licença aplicável. Cumprir as condições da licença, incluindo atribuição e compartilhamento pela mesma licença quando exigidos.
-- Preferir incorporar uma imagem com endereço estável ou armazenar uma cópia local quando permitido e tecnicamente viável. Se a incorporação não for confiável, incluir um link claro para a página da imagem em vez de exibir uma imagem quebrada.
+- Usar somente incorporação ou referência externa por URL estável. Não baixar, copiar nem armazenar arquivos de imagem localmente no repositório. Se a incorporação não for confiável, incluir um link claro para a página da imagem em vez de exibir uma imagem quebrada.
 - Para imagens externas renderizadas pelo GitHub, usar miniaturas reduzidas (preferencialmente até 960 px de largura), nunca o arquivo original em resolução integral; manter cada imagem abaixo de 5 MB e preferencialmente abaixo de 1,5 MB. No Wikimedia Commons, usar `Special:FilePath/NOME_DO_ARQUIVO?width=960` ou largura menor.
-- Se a miniatura externa continuar falhando, armazenar uma cópia otimizada em `assets/images/` quando a licença permitir e usar caminho relativo. Não inserir imagens em base64 no Markdown.
+- Se a miniatura externa continuar falhando, substituir por outra URL externa verificável ou manter um link para a página de origem. Não inserir imagens em base64 nem criar cópias locais.
 - Acrescentar texto alternativo/caption curto e informativo. Identificar imagens sazonais como exemplos ilustrativos: uma fotografia de sakura, koyo, neve ou Fuji não garante que a mesma condição será encontrada nas datas da viagem.
 - Não usar imagens para substituir mapas, horários, instruções de transporte ou informação factual; elas são apoio visual.
 
 ### Etapa 8 — Custos e orçamento
 
 Separar orçamento por categoria, conforme a viagem:
-- Passagens internacionais (sempre REC–destino e destino–REC).
+- Passagens internacionais (origem configurada–destino e destino–origem configurada).
 - Voos e transportes internos.
 - Hospedagem por cidade e número de noites.
 - Alimentação.
@@ -269,15 +269,15 @@ Apresentar faixa baixa/alta quando os preços forem incertos. Explicitar moeda, 
 - Ao estimar custos, usar esse padrão em todos os cenários sazonais comparáveis. Informar quando a faixa se refere a quarto por noite, por pessoa ou ao total para o número de viajantes configurado.
 
 **Nova regra obrigatória — estação/período alternativo e comparação sazonal:**
-- Todo roteiro que já tenha orçamento individual, ou que venha a receber um orçamento, deve apresentar pelo menos dois cenários comparáveis: **período principal** e **período alternativo**. O período principal preserva a decisão sazonal mais recente do usuário; não deve ser substituído automaticamente.
+- Somente viagens com **nota de completude igual ou superior a 7/10** devem apresentar dois cenários sazonais comparáveis: **período principal** e **período alternativo**. Abaixo de 7/10, não exigir nem produzir essa comparação; registrar apenas alertas sazonais indispensáveis à viabilidade, conforme a Etapa 4. O período principal preserva a decisão sazonal mais recente do usuário; não deve ser substituído automaticamente.
 - Selecionar a alternativa como a segunda janela mais adequada às atrações prioritárias, e não simplesmente como outra estação do calendário. Informar estação, meses/datas representativas, ano-base e duração porta a porta desde/para Recife. Aplicar também à alternativa a regra dos três meses da seção 1, salvo ano/datas expressamente aprovados pelo usuário.
 - Comparar, destino por destino e atração por atração: clima (temperatura, chuva, umidade, neve e condições de trilhas/estradas), fenômenos sazonais (floração, folhagem, aurora, nível de água etc.), luz do dia, lotação, feriados/eventos, frequência e confiabilidade dos transportes, horários/fechamentos e riscos de interrupção. Indicar quais atrações ganham ou perdem valor em cada janela.
 - Comparar o orçamento com **escopo idêntico**: mesmos viajantes, duração, cidades/noites, padrão de conforto, bagagem, categorias, margem de contingência e origem/retorno REC. Abrir ao menos passagens internacionais, hospedagem, transporte interno, alimentação, atrações/excursões, seguro e total. Explicitar câmbio, data e fonte.
 - Não inventar tarifas futuras nem aplicar percentuais como se fossem cotações. Quando não houver preços observáveis para as duas janelas, apresentar uma **estimativa modelada** com a hipótese e o intervalo de variação identificados; separar valores observados de provisões e registrar o que depende de cotação real. Se nem uma faixa defensável puder ser construída, marcar a diferença como “não quantificável com os dados disponíveis” e explicar por quê.
 - Apresentar uma tabela de decisão com vantagens, desvantagens, risco sazonal, impacto financeiro estimado e recomendação. A conclusão deve dizer qual período oferece melhor equilíbrio e em que circunstância a alternativa seria preferível.
-- Os dois cenários devem respeitar o máximo de 30 dias corridos porta a porta, ritmo confortável e as demais regras de transporte/vistos. Se a alternativa exigir mudar bases, noites ou rota, identificá-la como variante e não alterar o roteiro principal.
+- Quando a comparação sazonal for aplicável (completude >= 7/10), os dois cenários devem respeitar a duração máxima configurada na seção 9.2, ritmo confortável e as demais regras de transporte/vistos. Se a alternativa exigir mudar bases, noites ou rota, identificá-la como variante e não alterar o roteiro principal.
 - A comparação é planejamento, não reserva nem aprovação de mudança. Preservar a estação principal e as decisões existentes até manifestação explícita do usuário.
-- **Posicionamento no documento individual:** inserir a seção “Comparativo sazonal — período principal x alternativo” logo após o orçamento consolidado (ou, se o orçamento estiver no fim do documento, imediatamente depois dele), com tabelas e fontes. Atualizar o Atlas mestre com as duas janelas e os totais comparativos.
+- **Posicionamento no documento individual:** quando a viagem tiver completude >= 7/10, inserir a seção “Comparativo sazonal — período principal x alternativo” logo após o orçamento consolidado (ou, se o orçamento estiver no fim do documento, imediatamente depois dele), com tabelas e fontes. Atualizar o Atlas mestre com as duas janelas e os totais comparativos. Abaixo de 7/10, registrar a pendência de análise sazonal sem criar a seção comparativa.
 
 ### Etapa 9 — Preparação, segurança e contingência
 
@@ -309,15 +309,15 @@ Ao criar ou alterar links relativos, conferir nome exato do arquivo e destino. M
 ### Etapa 11 — Verificação final (controle de qualidade)
 
 Antes de considerar uma atualização concluída, verificar:
-- [ ] Ida e volta por Recife (REC).
+- [ ] Origem e retorno conferidos conforme o parâmetro configurado na seção 9.2 ou exceção expressamente aprovada.
 - [ ] Nenhuma conexão em país que exija visto de trânsito/entrada de brasileiros, salvo isenção oficial confirmada para a situação exata.
-- [ ] Duração total de no máximo 30 dias corridos, incluindo todos os deslocamentos.
+- [ ] Duração total dentro do limite configurado na seção 9.2, incluindo todos os deslocamentos.
 - [ ] Ritmo confortável e quantidade de trocas de hospedagem razoável.
 - [ ] Rota contínua, sem repetição desnecessária de cidades; exceções justificadas pela conectividade.
 - [ ] Ano-base do orçamento derivado da janela recomendada e da regra dos três meses.
-- [ ] Comparação entre período principal e pelo menos um período alternativo, com datas/ano-base, clima/atrações, lotação/logística e orçamento de escopo idêntico; incertezas e fontes identificadas.
-- [ ] Alternativa não substitui decisão principal nem é tratada como reserva; ambos os cenários respeitam 30 dias porta a porta.
-- [ ] Transporte aéreo recomendado somente quando cumprir ao menos um dos critérios objetivos; sem preferência automática por avião; no máximo uma conexão como exceção, claramente sinalizada.
+- [ ] Se a completude for >= 7/10, comparação entre período principal e alternativo, com datas/ano-base, clima/atrações, lotação/logística e orçamento de escopo idêntico; abaixo de 7/10, apenas alertas sazonais indispensáveis e pendência de comparação completa.
+- [ ] Alternativa não substitui decisão principal nem é tratada como reserva; quando houver dois cenários, ambos respeitam a duração máxima configurada.
+- [ ] Quando os tempos porta a porta forem próximos (diferença de até 2h), preferir transporte não aéreo se seguro e viável; quando a diferença for maior, comparar custo, frequência, conforto, conexões, terminais e impacto no ritmo. Aplicar a regra de visto e o limite de conexões.
 - [ ] Cidades-base e bate-voltas avaliados por tempo porta a porta.
 - [ ] Nenhum bate-volta excede 3 horas estimadas por sentido; destinos acima desse limite foram avaliados como pernoite/parada de passagem.
 - [ ] Pernoites sugeridos para destinos interessantes acima de 3 horas foram testados contra a rota contínua, com desvios, retornos e tempo incremental explicitados; desvios desproporcionais não foram incluídos automaticamente.
@@ -605,7 +605,7 @@ Antes de considerar uma alteração pronta para integração, verificar:
 - conteúdo e estrutura dos arquivos alterados;
 - nomes, numeração e caminhos;
 - links relativos entre Atlas e viagens;
-- consistência de destinos, cidades-base, noites, duração total e limite de 30 dias;
+- consistência de destinos, cidades-base, noites, duração total e limite configurado na seção 9.2;
 - estados do planejamento e distinção entre sugestão, decisão e reserva;
 - mapas, fontes, pendências e histórico quando aplicáveis;
 - dados estruturados e painel, se o escopo os afetar;
@@ -638,8 +638,8 @@ Estas regras são obrigatórias em todas as conversas e tarefas futuras deste pr
 - **1.21 — 11/12/2026:** consolidação editorial das regras operacionais vigentes para estrutura dos roteiros, pesquisa, transporte, imagens externas, parâmetros configuráveis e controle documental no GitHub; as alterações desta revisão são discriminadas na versão 1.22.
 - **1.20 — 11/12/2026: detalhados os critérios operacionais de hospedagem: confirmação expressa de quarto e banheiro privativos dentro da unidade, localização avaliada por percurso real, segurança/limpeza e avaliações recentes, comodidades apenas quando úteis, adequação à estação, comparação de preço total com taxas e campos obrigatórios para shortlist. Reforçado que o orçamento deve ser revisto se opções compatíveis excederem a provisão, sem flexibilizar os requisitos do usuário.
 - **1.19 — 11/12/2026:** definidos dois viajantes como padrão configurável para orçamentos e critérios gerais obrigatórios de hospedagem: localização prática, quarto e banheiro privativos, conforto e segurança como prioridades, sem luxo como padrão; previstas exceções justificadas para hospedagens experienciais, como Hakone, ryokan/onsen e resorts.
-- **1.18 — 11/12/2026:** reforçado o GitHub `main` como fonte única da verdade e retirado o uso operacional da ; estabelecidos consulta obrigatória antes de cada tarefa, branch + Pull Request, proibição de gravação direta na `main`, validação pós-integração e relatório de encerramento.
-- **1.17 — 11/12/2026:** consolidadas na linha principal as seções 9–13 da Skill 1.12 da  (parâmetros configuráveis, transporte público e classificação A–E, excursões, ordem de atualização, aeroporto de retorno e desmembramento de viagens), preservando as regras exclusivas da 1.16 sobre imagens externas, revisão manual de links e painel via `workflow_dispatch`. Definido o GitHub `main` como fonte oficial e a  como cópia sincronizada. O aditivo 1.11 deixa de ser fonte operacional paralela por estar incorporado à Skill principal.
+- **1.18 — 11/12/2026:** reforçado o GitHub `main` como fonte única da verdade; estabelecidos consulta obrigatória antes de cada tarefa, branch + Pull Request, proibição de gravação direta na `main`, validação pós-integração e relatório de encerramento.
+- **1.17 — 11/12/2026:** consolidadas na linha principal as seções 9–13 da Skill 1.12 (parâmetros configuráveis, transporte público e classificação A–E, excursões, ordem de atualização, aeroporto de retorno e desmembramento de viagens), preservando as regras exclusivas da 1.16 sobre imagens externas, revisão manual de links e painel via `workflow_dispatch`. Definido o GitHub `main` como fonte oficial e operacional. O aditivo 1.11 deixa de ser fonte paralela por estar incorporado à Skill principal.
 
 
 
