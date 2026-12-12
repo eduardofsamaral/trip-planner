@@ -11,6 +11,29 @@ trip_name: "Aurora Boreal"
 
 [← Voltar ao documento mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
+
+## Visão rápida da viagem
+
+- **Viagem:** Aurora Boreal.
+- **Estado:** consultar o estado registrado na ficha de decisão; não há classificação resumida no cabeçalho.
+- **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
+- **Duração registrada:** Base: Recife (REC). Duração máxima: 30 dias corridos, incluindo ida, deslocamentos e retorno.
+- **Janela registrada:** **Janela principal recomendada:** fim de fevereiro ao início de março de 2028 (referência flexível: 20/02 a 10/03/2028; datas exatas ainda não escolhidas).\
+
+## Sumário
+
+- [1. Eixo de refinamento: aeroportos internacionais e cidades de conexão](#1-eixo-de-refinamento-aeroportos-internacionais-e-cidades-de-conexão)
+- [2. Regiões de observação e aeroportos de acesso](#2-regiões-de-observação-e-aeroportos-de-acesso)
+- [3. Decisão de agrupamento](#3-decisão-de-agrupamento)
+- [4. Sequência integrada em avaliação](#4-sequência-integrada-em-avaliação)
+- [5. Bate-voltas e passeios a partir das bases da Lapônia](#5-bate-voltas-e-passeios-a-partir-das-bases-da-lapônia)
+  - [5.1 Rovaniemi como base — maior variedade e logística mais simples](#51-rovaniemi-como-base-—-maior-variedade-e-logística-mais-simples)
+  - [5.2 Saariselkä como base — natureza, trilhas e cultura Sámi](#52-saariselkä-como-base-—-natureza-trilhas-e-cultura-sámi)
+  - [5.3 Inari como base — cultura Sámi e paisagem do Lago Inari](#53-inari-como-base-—-cultura-sámi-e-paisagem-do-lago-inari)
+  - [5.4 Comparação final das bases](#54-comparação-final-das-bases)
+- [6. Período recomendado e critérios para a próxima rodada](#6-período-recomendado-e-critérios-para-a-próxima-rodada)
+- [7. Fontes consultadas nesta rodada](#7-fontes-consultadas-nesta-rodada)
+
 ---
 
 **Agrupamento definido:** uma única viagem reunindo Oslo, Tromsø, Islândia, Lapônia finlandesa e Helsinki.\
