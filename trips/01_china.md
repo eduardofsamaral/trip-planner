@@ -25,7 +25,7 @@ A seleção percorre a capital imperial, o patrimônio de Xi’an, a paisagem ur
 
 ![Panorama urbano de Chengdu junto ao rio Jin](https://commons.wikimedia.org/wiki/Special:FilePath/锦江夜景.jpg?width=1200)
 
-*Chengdu combina paisagem urbana e cultura de Sichuan — fotografia de Prcmise, [origem](https://commons.wikimedia.org/wiki/File:锦江夜景.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
+*Chengdu combina paisagem urbana e cultura de Sichuan — fotografia de Prcmise, [origem](https://commons.wikimedia.org/wiki/File:锦江夜景.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
 ![Lagos e paisagem montanhosa do vale de Jiuzhaigou](https://commons.wikimedia.org/wiki/Special:FilePath/Jiuzhaigou_Valley_landscape.jpg?width=1200)
 
