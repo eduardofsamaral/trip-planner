@@ -277,7 +277,7 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 
 ![Passeio marítimo Riva, em Split, Croácia](https://commons.wikimedia.org/wiki/Special:FilePath/Split_Riva.jpg?width=960)
 
-*A Riva representa a frente marítima e o centro histórico de Split — fotografia de Zvone00, [origem](https://commons.wikimedia.org/wiki/File:Split_Riva.jpg), licença a reconfirmar na página de origem antes da publicação definitiva. Consulta: 12/12/2026.*
+*A Riva representa a frente marítima e o centro histórico de Split — fotografia de Zvone00, [origem](https://commons.wikimedia.org/wiki/File:Split_Riva.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
 
 
