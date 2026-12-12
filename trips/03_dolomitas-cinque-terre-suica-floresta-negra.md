@@ -7,23 +7,23 @@ trip_name: "Dolomitas, Cinque Terre, Suíça e Floresta Negra"
 
 > Documento individual do Atlas Pessoal de Viagens.  
 > Origem e retorno: Recife (REC). Limite: 30 dias corridos, incluindo voos, conexões e deslocamentos.  
-> Status: **Pesquisando / roteiro em desenvolvimento**. A sequência e as noites abaixo são uma proposta de trabalho, não reservas.
+> Status: **Pesquisando / roteiro em desenvolvimento**. Sequência, noites e aeroportos permanecem em avaliação; não são reservas.
 
 [← Voltar ao documento mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
 ---
 
-## Janela sazonal e duração
+## 1. Identificação da viagem
 
-- **Período principal de planejamento:** primeira quinzena de setembro de 2027.
-- **Alternativa:** junho de 2027.
-- **Calendário-base:** 18 noites em solo; estimativa de 22–26 dias porta a porta desde/para Recife, sujeita à combinação aérea e aos horários dos voos.
-- **Regiões:** Itália (Dolomitas, Florença e Cinque Terre), Suíça e Alemanha (Floresta Negra).
-- **Fora do escopo desta viagem:** França/Monte Saint-Michel e Croácia/Adriático permanecem como agrupamentos independentes, conforme a separação já definida no planejamento. Não foram apagados da lista geral de destinos.
+- **Viagem:** 03 — Dolomitas, Cinque Terre, Suíça e Floresta Negra.
+- **Países:** Itália, Suíça e Alemanha.
+- **Viajantes considerados no orçamento:** duas pessoas.
+- **Origem e retorno:** Recife (REC).
+- **Duração de referência:** 18 noites-base e estimativa de 22–26 dias porta a porta; até 24–28 dias com até duas noites técnicas, sempre abaixo do teto de 30 dias se as conexões reais confirmarem essa margem.
+- **Status:** roteiro em desenvolvimento; nenhuma passagem, hospedagem, excursão ou atividade foi reservada.
+- **Fora deste agrupamento:** França/Monte Saint-Michel e Croácia/Adriático permanecem em viagens independentes.
 
-Setembro permanece a janela principal por combinar a temporada de trilhas e parte da operação de teleféricos nas Dolomitas com condições geralmente mais favoráveis para caminhar em Cinque Terre. Junho continua como alternativa. Os calendários de operação de 2027 ainda precisam ser publicados/reconfirmados; a referência de 2026 não garante funcionamento idêntico em 2027.
-
-## Ordem de rota em avaliação — entrada italiana e saída internacional
+## 2. Rota e duração
 
 **Recife → entrada na Itália (Veneza VCE ou Milão MXP, a comparar) → Ortisei (Dolomitas) → Florença → La Spezia (Cinque Terre) → Zurique → Lucerna → Freiburg/Floresta Negra → aeroporto internacional (Basileia BSL, Frankfurt FRA ou Zurique ZRH, a comparar) → Recife.**
 
@@ -43,7 +43,23 @@ O trecho Ortisei–La Spezia foi estimado em cerca de 8h37 por trem, com várias
 
 A ligação La Spezia–Zurique é especialmente conveniente: o horário ferroviário 2027 consultado prevê serviço EuroCity direto diário. Isso reforça manter La Spezia imediatamente antes da Suíça, mas não exige começar a viagem por La Spezia.
 
-## Cidades-base e noites
+**Resumo da rota-base em estudo:** Recife → VCE ou MXP → Ortisei → Florença → La Spezia → Zurique → Lucerna → Freiburg im Breisgau → BSL, FRA ou ZRH → Recife.
+
+A estimativa de 22–26 dias porta a porta depende de voos e conexões ainda não selecionados. Com até duas noites técnicas, a própria estimativa documental aponta 24–28 dias. A contagem final deverá ser refeita com datas, horários, conexões protegidas e deslocamento ao aeroporto de retorno; não ultrapassar 30 dias corridos.
+
+## 3. Época recomendada e comparativo sazonal
+
+- **Período principal de planejamento:** primeira quinzena de setembro de 2027.
+- **Alternativa:** junho de 2027.
+- **Calendário-base:** 18 noites em solo; estimativa de 22–26 dias porta a porta desde/para Recife, sujeita à combinação aérea e aos horários dos voos.
+- **Regiões:** Itália (Dolomitas, Florença e Cinque Terre), Suíça e Alemanha (Floresta Negra).
+- **Fora do escopo desta viagem:** França/Monte Saint-Michel e Croácia/Adriático permanecem como agrupamentos independentes, conforme a separação já definida no planejamento. Não foram apagados da lista geral de destinos.
+
+Setembro permanece a janela principal por combinar a temporada de trilhas e parte da operação de teleféricos nas Dolomitas com condições geralmente mais favoráveis para caminhar em Cinque Terre. Junho continua como alternativa. Os calendários de operação de 2027 ainda precisam ser publicados/reconfirmados; a referência de 2026 não garante funcionamento idêntico em 2027.
+
+A comparação detalhada entre o período principal e o alternativo foi mantida na seção 11, junto ao orçamento, para permitir leitura conjunta de sazonalidade e custos, conforme a Skill.
+
+## 4. Cidades-base, noites e hospedagem por região
 
 | Ordem | Cidade-base | Noites | Função e observações |
 |---:|---|---:|---|
@@ -55,7 +71,21 @@ A ligação La Spezia–Zurique é especialmente conveniente: o horário ferrovi
 | 6 | **Freiburg im Breisgau** | 3 | Base alemã para explorar Freiburg e selecionar pontos da Floresta Negra; vilarejos e deslocamentos ainda serão detalhados. |
 |  | **Total** | **18** | 18 noites em solo; estimativa porta a porta 22–26 dias. |
 
-## Bate-voltas por cidade-base
+### Padrão obrigatório de hospedagem
+
+O orçamento existente usa hospedagem intermediária/confortável como hipótese, ainda sem seleção de estabelecimentos. A pesquisa de hospedagem deverá atender a todos estes requisitos:
+
+- Quarto privativo e banheiro privativo dentro da própria unidade/quarto.
+- Localização prática e segura, considerando percurso real a pé, transporte público e trajeto com bagagem.
+- Conforto funcional, limpeza, segurança do entorno e avaliações recentes em volume suficiente.
+- Preço total para duas pessoas e todas as noites, incluindo impostos e taxas obrigatórias.
+- Política de cancelamento, configuração de camas, aquecimento/ventilação adequados à estação, recepção/check-in, elevador quando necessário e guarda-bagagem.
+- Não considerar dormitórios, banheiros compartilhados ou banheiros externos de uso comum.
+- Se as opções compatíveis excederem a provisão, revisar o orçamento; não reduzir privacidade, localização, conforto ou segurança.
+
+**Áreas candidatas e shortlist:** ainda a pesquisar por cidade-base. As faixas de preço atuais são referências de mercado e não representam hotéis selecionados ou disponíveis para as datas.
+
+## 5. Bate-voltas por cidade-base
 
 | Cidade-base | Destino | Foco | Tempo estimado por sentido | Avaliação |
 |---|---|---|---|---|
@@ -65,7 +95,34 @@ A ligação La Spezia–Zurique é especialmente conveniente: o horário ferrovi
 
 Ortisei será tratada principalmente como base de passeios locais na região de Val Gardena. Não acrescentar cidades distantes como bate-voltas sem testar frequência, tempo útil e acesso final.
 
-## Caminhadas e atrações em Ortisei — seleção conforme o perfil de trilha
+**Aplicação do limite:** Vaduz só poderá permanecer como bate-volta possível se a duração porta a porta for confirmada em até três horas por sentido. Os pontos da Floresta Negra ainda não estão definidos e, por isso, não são classificados como bate-volta até que a rota completa e o tempo útil sejam verificados. Cinque Terre é o conjunto de visitas locais a partir de La Spezia, com tempos por vila a discriminar na programação final.
+
+## 6. Atrações por modalidade de acesso e excursões específicas (A–E)
+
+| Região/atração | Categoria inicial | Acesso autônomo | Serviço específico / condição | Pendências |
+|---|---|---|---|---|
+| Cinque Terre — vilas | A | Trem regional entre La Spezia e as vilas | Passe ferroviário pode ser vantajoso conforme número de viagens; trilhas podem ter restrições | Verificar passe, tarifas, lotação e eventuais fechamentos em 2027. |
+| Trilhas de Cinque Terre | B+E | Acesso a pé a partir das vilas/estações | Algumas trilhas podem fechar por clima, manutenção ou segurança | Confirmar situação oficial das trilhas no dia e alternativa por trem/barco. |
+| Dolomitas / Val Gardena | B+E | Ônibus regionais e rede de teleféricos sazonais | Teleféricos e ônibus de montanha têm calendários específicos; excursão não é obrigatória por princípio | Selecionar trilhas conforme abertura, clima, nível físico e transporte. |
+| Vaduz desde Zurique | A/B | Trem e ônibus regional | Conexão e frequência precisam ser verificadas para o dia escolhido | Confirmar horários e duração porta a porta antes de fechar o bate-volta. |
+| Floresta Negra desde Freiburg | A/B | Trem e ônibus regionais, dependendo do vilarejo | Alguns pontos podem exigir ônibus local sazonal ou caminhada | Definir vilarejos prioritários e comparar acesso independente com excursão, se a malha não for prática. |
+
+**Legenda da classificação:** A — transporte público e caminhada autônomos; B — transporte público com conexão ou trecho local; C — excursão recomendada, mas não obrigatória; D — serviço especializado praticamente necessário; E — sazonalidade, clima, reserva, lotação ou operação condicionante.
+
+| Atração/região | Classe preliminar | Acesso autônomo | Excursão/serviço específico | Tempo útil e observações | Custos, sazonalidade e pendências |
+|---|---|---|---|---|---|
+| Cinque Terre — vilas | A+E | Trem regional entre La Spezia e as vilas | Passe ferroviário conforme número de viagens; excursão não presumida | Selecionar vilas por dia; não tentar cobrir todas com trilhas longas em um único dia | Passe, tarifas, lotação e fechamentos de trilhas a confirmar em 2027 |
+| Trilhas de Cinque Terre | B+E | Caminhada entre vilas/estações conforme trecho aberto | Guia não presumido como necessário; verificar restrições e alternativas por trem/barco | Duração varia por trilha, desnível e interdições; avaliar cada trecho separadamente | Clima, manutenção, segurança, ingressos e restrições a confirmar no dia |
+| Dolomitas / Val Gardena | B+E | Ônibus regionais, teleféricos e funiculares sazonais | Excursão não obrigatória por princípio; transfer pode ser útil conforme trilha/horário | Passeios locais desde Ortisei; usar os circuitos descritos na seção 7 | Calendários de lifts, ônibus, trilhas e condições meteorológicas a confirmar |
+| Vaduz desde Zurique | A/B+E | Trem e ônibus regional | Serviço organizado não presumido como necessário | Só manter como bate-volta se a viagem porta a porta ficar abaixo de 3h por sentido e houver tempo útil | Frequência, conexões e duração real a confirmar |
+| Floresta Negra desde Freiburg | A/B+E | Trem e ônibus regionais, dependendo do vilarejo | Excursão apenas se o transporte público for impraticável para o ponto escolhido | Definir poucos pontos prioritários e medir acesso final | Vilarejos, ônibus sazonais, horários e custos ainda a pesquisar |
+| Mirantes e trilhas de montanha em Val Gardena | B+E | Teleféricos/funiculares e caminhos sinalizados | Guia/serviço especializado não presumido; avaliar apenas para trilhas específicas | Respeitar o perfil moderado e evitar trechos técnicos/expostos | Operação dos lifts, clima e estado dos caminhos a reconfirmar |
+
+**Pendências A–E:** não há atração atualmente classificada como D. Isso não significa que nenhum serviço especializado possa ser necessário; a classificação deverá ser revista quando forem escolhidas trilhas específicas, pontos da Floresta Negra e atividades de barco/trem em Cinque Terre. Tarifas e operação de 2027 ainda não estão confirmadas.
+
+## 7. Atrações e passeios por cidade ou região
+
+### Ortisei e Val Gardena — Dolomitas
 
 **Perfil de terreno definido pelo viajante:** dificuldade moderada. Caminhos naturais, terra batida, pedras firmes e terreno irregular são aceitáveis. Descidas naturais também são aceitáveis quando não forem muito íngremes, expostas, escorregadias ou tecnicamente difíceis. A duração, isoladamente, não é um limite rígido: priorizar inclinação, exposição, tipo de piso, dificuldade técnica e logística de retorno. Não é necessário evitar toda descida nem limitar automaticamente caminhadas a cinco horas.
 
@@ -107,7 +164,65 @@ A crista de Seceda oferece vistas muito abertas e trechos visualmente expostos. 
 
 **Calendários:** as datas de operação consultadas para 2026 não garantem funcionamento em setembro de 2027. Reconfirmar teleféricos, funicular, ônibus, trilhas abertas, condições meteorológicas e eventuais restrições perto da viagem.
 
-## Revisão da entrada internacional: Recife–Veneza ou Recife–Milão
+### Florença
+
+- Centro histórico e principais áreas culturais, com foco em um dia inteiro caso sejam mantidas duas noites.
+- Museus e atrações com ingresso/horário específico deverão ser escolhidos e agrupados depois de confirmar dias de abertura e disponibilidade.
+- A parada funciona também como quebra do deslocamento Ortisei–La Spezia; a profundidade da visita depende da decisão entre uma ou duas noites.
+
+### La Spezia e Cinque Terre
+
+- Vilas costeiras, mirantes, trilhas e gastronomia das cinco vilas, selecionadas conforme tempo útil, lotação e condição das trilhas.
+- Priorizar deslocamentos ferroviários entre vilas quando trilhas estiverem fechadas ou o terreno/clima não for adequado.
+- A seleção diária das vilas e trilhas permanece a definir.
+
+### Zurique e arredores
+
+- Passeios urbanos em Zurique.
+- Vaduz, Liechtenstein, permanece como opção de bate-volta condicionada à validação de tempo e frequência.
+
+### Lucerna
+
+- Cidade histórica e entorno lacustre/montanhoso.
+- Passeios de montanha ou barco só serão adicionados depois de comparar operação sazonal, tempo, custo e condições meteorológicas.
+
+### Freiburg e Floresta Negra
+
+- Freiburg como base urbana e última base turística.
+- Selecionar poucos vilarejos/pontos da Floresta Negra após verificar a malha regional de trem/ônibus e o tempo porta a porta.
+- Não acrescentar destinos sem validar frequência, retorno e tempo útil.
+
+## 8. Roteiro diário de referência
+
+Distribuição de referência compatível com as 18 noites-base atuais. É um esqueleto de planejamento, não um calendário fechado; voos, conexões e a discrepância sobre Florença precisam ser resolvidos antes de numerar datas.
+
+| Bloco/dias de referência | Base e noites | Plano |
+|---|---|---|
+| Ida internacional | Em trânsito | Recife → VCE ou MXP, com uma escala observada; chegada e traslado a Ortisei. Considerar noite técnica se a chegada e o transporte público não permitirem conexão confortável. |
+| Dias locais 1–4 | Ortisei — 5 noites no total, incluindo chegada | Seceda, Alpe di Siusi, Resciesa e Vallunga, com um dia de chegada/adaptação. Col Raiser–Seceda substitui um dos passeios, não se soma automaticamente. |
+| Deslocamento + visita | Florença — 2 noites na tabela-base | Ortisei → Bolzano → Bologna → Florença; um dia inteiro de visita cultural, se forem mantidas duas noites. |
+| Dias locais | La Spezia — 3 noites | Cinque Terre por trem e trilhas abertas; escolher as vilas e trechos conforme clima, lotação e energia. |
+| Deslocamento + dias locais | Zurique — 3 noites | La Spezia → Zurique pelo EuroCity direto previsto no horário 2027; passeios urbanos e Vaduz apenas se confirmado como bate-volta dentro do limite. |
+| Deslocamento + dias locais | Lucerna — 2 noites | Zurique → Lucerna de trem; cidade e entorno lacustre/montanhoso, conforme operação e clima. |
+| Deslocamento + dias locais | Freiburg — 3 noites | Lucerna → Freiburg por trem com conexão; Freiburg e pontos escolhidos da Floresta Negra. |
+| Retorno internacional | Em trânsito | Freiburg → BSL, FRA ou ZRH; voo para Recife. Considerar pernoite técnica próxima ao aeroporto se o horário exigir. |
+
+**Contagem:** as seis bases somam 18 noites. A estimativa é de 22–26 dias porta a porta sem noites técnicas e 24–28 dias com até duas noites técnicas, sujeita à simulação real. O calendário definitivo deverá indicar manhã/tarde/noite, deslocamentos, base e atrações com horário marcado.
+
+## 9. Mapas e referências visuais
+
+- **Rota geral:** [Ortisei → Florença → La Spezia → Zurique → Lucerna → Freiburg → Frankfurt](https://www.google.com/maps/dir/?api=1&origin=Ortisei%2C%20Italy&destination=Frankfurt%2C%20Germany&waypoints=Florence%2C%20Italy%7CLa%20Spezia%2C%20Italy%7CZurich%2C%20Switzerland%7CLucerne%2C%20Switzerland%7CFreiburg%20im%20Breisgau%2C%20Germany)
+- **Florença:** [mapa da cidade e estação Firenze Santa Maria Novella](https://www.google.com/maps/search/?api=1&query=Firenze+Santa+Maria+Novella+Florence+Italy)
+- **Dolomitas / Val Gardena:** [mapa de Ortisei e Val Gardena](https://www.google.com/maps/search/?api=1&query=Ortisei+Val+Gardena+Dolomites+Italy)
+- **Cinque Terre:** [mapa de La Spezia e das cinco vilas](https://www.google.com/maps/search/?api=1&query=La+Spezia+Cinque+Terre+Italy)
+- **Suíça:** [mapa de Zurique, Lucerna e Vaduz](https://www.google.com/maps/dir/?api=1&origin=Zurich%2C%20Switzerland&destination=Vaduz%2C%20Liechtenstein&waypoints=Lucerne%2C%20Switzerland)
+- **Floresta Negra:** [mapa de Freiburg e região](https://www.google.com/maps/search/?api=1&query=Freiburg+im+Breisgau+Black+Forest+Germany)
+
+> Os mapas são referências geográficas; não substituem horários ferroviários nem representam rotas confirmadas de transporte público.
+
+## 10. Transportes internacionais e internos
+
+### Entrada internacional — VCE × MXP
 
 Consulta atualizada em **11/12/2026**. Não há voos diretos REC–VCE nem REC–MXP; as opções observadas são com uma escala, mas a existência de uma rota publicada não confirma que o bilhete seja protegido, que os trechos sejam vendidos em conjunto ou que a conexão funcione nas datas pretendidas.
 
@@ -126,7 +241,7 @@ Consulta atualizada em **11/12/2026**. Não há voos diretos REC–VCE nem REC�
 
 **Decisão ainda aberta:** não escolher definitivamente VCE ou MXP sem datas representativas de setembro de 2027, comparação de tarifas completas e verificação dos horários reais de chegada e do transporte até Ortisei. Se o voo chegar tarde, avaliar uma noite técnica em Veneza, Mestre, Verona ou outra cidade coerente com a ligação seguinte, somando-a ao limite de 30 dias. Não adicionar essa noite antes de testar o horário efetivo.
 
-## Validação da sequência Ortisei → Florença → La Spezia
+### Sequência Ortisei → Florença → La Spezia
 
 A sequência continua **logisticamente coerente e geograficamente contínua**. A pesquisa atual confirma que a saída de Ortisei pode ser feita por ônibus regional até Bolzano e, depois, trem via Bologna até Firenze Santa Maria Novella. A linha 350 de Val Gardena–Ponte Gardena–Bolzano tem horário publicado para o período de 13/12/2026 a 11/12/2027; a referência de viagem completa Ortisei–Florença fica em torno de **5h10–5h30**, variando conforme a conexão ferroviária e a espera em Bolzano/Bologna. É um dia de deslocamento entre bases, não um bate-volta.
 
@@ -145,7 +260,7 @@ A sequência continua **logisticamente coerente e geograficamente contínua**. A
 
 **Conclusão:** manter Ortisei → Florença → La Spezia como sequência preferencial. O trecho Ortisei–Florença é relativamente longo, mas quebra o percurso direto mais cansativo até La Spezia; Florença–La Spezia é um trecho ferroviário direto e curto. A sequência não exige retorno geográfico. A ligação La Spezia–Zurique direta no horário 2027 reforça a posição de La Spezia imediatamente antes da Suíça. Horários exatos, obras e conexões devem ser reconfirmados para setembro de 2027.
 
-## Deslocamentos entre bases — comparação e pontos de atenção
+### Deslocamentos entre as bases
 
 | Trecho | Modal prioritário | Referência de duração | Avaliação prática |
 |---|---|---:|---|
@@ -165,37 +280,13 @@ A sequência continua **logisticamente coerente e geograficamente contínua**. A
 
 **Conclusão logística provisória:** manter Ortisei → Florença → La Spezia → Zurique → Lucerna → Freiburg como sequência interna preferencial. A ordem aproveita La Spezia–Zurique e insere Florença no corredor entre as Dolomitas e a Ligúria. Ainda falta comparar, em datas reais, REC–VCE/MXP/FLR e a saída por BSL/FRA/ZRH antes de fixar o primeiro e o último pernoite.
 
-## Atrações por modalidade de acesso e excursões específicas
-
-| Região/atração | Categoria inicial | Acesso autônomo | Serviço específico / condição | Pendências |
-|---|---|---|---|---|
-| Cinque Terre — vilas | A | Trem regional entre La Spezia e as vilas | Passe ferroviário pode ser vantajoso conforme número de viagens; trilhas podem ter restrições | Verificar passe, tarifas, lotação e eventuais fechamentos em 2027. |
-| Trilhas de Cinque Terre | B+E | Acesso a pé a partir das vilas/estações | Algumas trilhas podem fechar por clima, manutenção ou segurança | Confirmar situação oficial das trilhas no dia e alternativa por trem/barco. |
-| Dolomitas / Val Gardena | B+E | Ônibus regionais e rede de teleféricos sazonais | Teleféricos e ônibus de montanha têm calendários específicos; excursão não é obrigatória por princípio | Selecionar trilhas conforme abertura, clima, nível físico e transporte. |
-| Vaduz desde Zurique | A/B | Trem e ônibus regional | Conexão e frequência precisam ser verificadas para o dia escolhido | Confirmar horários e duração porta a porta antes de fechar o bate-volta. |
-| Floresta Negra desde Freiburg | A/B | Trem e ônibus regionais, dependendo do vilarejo | Alguns pontos podem exigir ônibus local sazonal ou caminhada | Definir vilarejos prioritários e comparar acesso independente com excursão, se a malha não for prática. |
-
-## Mapas por grupo
-
-- **Rota geral:** [Ortisei → Florença → La Spezia → Zurique → Lucerna → Freiburg → Frankfurt](https://www.google.com/maps/dir/?api=1&origin=Ortisei%2C%20Italy&destination=Frankfurt%2C%20Germany&waypoints=Florence%2C%20Italy%7CLa%20Spezia%2C%20Italy%7CZurich%2C%20Switzerland%7CLucerne%2C%20Switzerland%7CFreiburg%20im%20Breisgau%2C%20Germany)
-- **Florença:** [mapa da cidade e estação Firenze Santa Maria Novella](https://www.google.com/maps/search/?api=1&query=Firenze+Santa+Maria+Novella+Florence+Italy)
-- **Dolomitas / Val Gardena:** [mapa de Ortisei e Val Gardena](https://www.google.com/maps/search/?api=1&query=Ortisei+Val+Gardena+Dolomites+Italy)
-- **Cinque Terre:** [mapa de La Spezia e das cinco vilas](https://www.google.com/maps/search/?api=1&query=La+Spezia+Cinque+Terre+Italy)
-- **Suíça:** [mapa de Zurique, Lucerna e Vaduz](https://www.google.com/maps/dir/?api=1&origin=Zurich%2C%20Switzerland&destination=Vaduz%2C%20Liechtenstein&waypoints=Lucerne%2C%20Switzerland)
-- **Floresta Negra:** [mapa de Freiburg e região](https://www.google.com/maps/search/?api=1&query=Freiburg+im+Breisgau+Black+Forest+Germany)
-
-> Os mapas são referências geográficas; não substituem horários ferroviários nem representam rotas confirmadas de transporte público.
-
-## Voos internacionais e entrada/saída
+### Retorno internacional — Freiburg e aeroportos BSL × FRA × ZRH
 
 - **Origem e retorno:** Recife (REC).
 - **Entrada em estudo:** comparar REC–Veneza (VCE) com uma escala versus REC–Milão (MXP). VCE tem transferência pública estimada em 5h21 até Ortisei; MXP, aproximadamente 6h36 ou mais. Florença (FLR) fica como alternativa secundária, pois se encaixa melhor entre Ortisei e La Spezia.
 - **Saída em estudo:** Freiburg não tem aeroporto comercial internacional de grande porte. FRA é a primeira opção de pesquisa, com trem direto em cerca de 2h11–2h13; ZRH é alternativa com ligação ferroviária em torno de 2h; BSL é o mais próximo, com ônibus direto de cerca de 60 min, mas menor oferta intercontinental. Comparar FRA/ZRH/BSL–REC porta a porta. Se o voo for cedo, considerar pernoite perto do aeroporto de saída.
 - **Vistos e trânsito:** verificar requisitos de entrada e de todas as conexões aéreas para passaporte brasileiro comum antes de selecionar tarifas.
 - **Status:** nenhuma passagem, hospedagem ou excursão reservada.
-
-
-## Estratégia de retorno internacional: Freiburg é uma boa cidade de saída?
 
 **Freiburg é uma boa última base turística, mas não é um aeroporto internacional de longa distância.** A cidade não tem aeroporto comercial de linha regular adequado ao retorno intercontinental; é preciso deslocar-se a outro aeroporto. Portanto, manter Freiburg no fim do roteiro é viável, mas o último trecho deve ser planejado como parte da viagem.
 
@@ -208,8 +299,6 @@ A sequência continua **logisticamente coerente e geograficamente contínua**. A
 **Recomendação de trabalho:** manter Freiburg como última cidade de visita, mas não presumir que o retorno será por Frankfurt. Comparar BSL, FRA e ZRH em bilhetes REC–aeroporto, duração porta a porta, preço total com bagagem, horário do voo, número e proteção das conexões, e custo de chegar ao aeroporto. Se a saída for cedo, considerar uma noite final próxima ao aeroporto escolhido; se for BSL, testar o ônibus direto; se for FRA, avaliar trem no mesmo dia apenas com margem confortável. Não comprar bilhetes ferroviários não reembolsáveis antes de confirmar o voo.
 
 **Conclusão sobre Freiburg:** sim, é uma cidade interessante para encerrar a parte turística da viagem e pode continuar no roteiro. O que não convém é tratá-la como cidade de embarque internacional. O aeroporto de retorno permanece em aberto.
-
-## Comparação da saída internacional: BSL × FRA × ZRH
 
 Freiburg permanece uma boa última base turística, mas não é o aeroporto de embarque internacional. A comparação atual considera o acesso desde Freiburg e as rotas aéreas observadas de Recife para cada aeroporto. Não há voo direto REC–BSL, REC–FRA ou REC–ZRH; as opções publicadas são com uma escala.
 
@@ -239,7 +328,7 @@ As rotas publicadas por FlightConnections são um retrato de dezembro de 2026, e
 
 **Recomendação provisória:** manter Freiburg como última base; usar FRA como primeira opção de pesquisa, BSL como alternativa de conveniência terrestre e ZRH como terceira comparação. Não adicionar pernoite técnica ao roteiro-base antes de conhecer os horários dos voos.
 
-## Estimativa preliminar de orçamento — duas pessoas
+## 11. Orçamento detalhado e premissas
 
 **Base de cálculo:** duas pessoas, roteiro de setembro de 2027, 18 noites nas seis cidades-base e provisão para até duas noites técnicas. A estimativa considera hospedagem em quarto duplo de padrão intermediário/confortável, sem luxo; alimentação variada com refeições simples e algumas experiências; transporte público como padrão; e passeios prioritários já descritos no roteiro. O nível de hospedagem desta viagem ainda não foi formalmente escolhido, portanto esta faixa é uma hipótese de trabalho, não uma decisão.
 
@@ -294,7 +383,7 @@ As páginas das companhias consultadas exibem tarifas de ida e volta para itiner
 - **Reconfirmar:** tarifas aéreas open jaw; hospedagem nas datas exatas; horários e tarifas de trens; passes suíços; lifts e teleféricos; Cinque Terre Treno Card; seguro e taxas locais.
 - **Câmbio:** a conversão ilustrativa usa €1 = R$6,2003 (BCE, 10/12/2026). Atualizar a taxa e considerar spread/IOF no momento de montar a cotação final.
 
-## Comparativo sazonal — período principal x alternativo
+### Comparativo sazonal — período principal x alternativo
 
 **Data da análise:** 11/12/2026. A janela principal permanece a **primeira quinzena de setembro de 2027**, conforme a decisão de planejamento vigente. A alternativa comparada é **a segunda metade de junho de 2027**, para maximizar a probabilidade de funcionamento dos teleféricos e trilhas de verão. Ambas as janelas estão a mais de três meses da data da análise; portanto, o ano-base 2027 é mantido.
 
@@ -311,7 +400,53 @@ As páginas das companhias consultadas exibem tarifas de ida e volta para itiner
 
 **Conclusão financeira:** não há base comparável suficiente para declarar junho mais barato ou mais caro. O intervalo de R$72.000–100.300 permanece uma estimativa de planejamento para o roteiro, não uma cotação garantida para nenhuma das duas janelas. Para decidir por preço, será necessário comparar voos multicidades e hospedagens nas mesmas condições, para datas representativas de cada período.
 
-## Fontes consultadas e reconfirmação
+## 12. Documentos, vistos e regras de entrada
+
+- **Passaporte:** verificar validade exigida para cada país e para eventuais conexões antes da compra; prazo mínimo e páginas disponíveis a confirmar em fonte oficial.
+- **Espaço Schengen:** Itália, Suíça e Alemanha integram o espaço Schengen. Confirmar, em fonte oficial, as regras de entrada aplicáveis a brasileiros para turismo, duração permitida, contagem de permanência, passaporte, seguro e eventuais autorizações eletrônicas que estejam vigentes na data da viagem.
+- **ETIAS/EES:** verificar situação de implantação, data de início e aplicabilidade ao passaporte brasileiro antes da viagem. Não assumir que sistemas anunciados já estarão operacionais ou que regras futuras permanecerão inalteradas.
+- **Trânsito aéreo:** verificar requisitos de trânsito de todos os países de conexão, inclusive se houver troca de aeroporto, bilhetes separados, pernoite, retirada/re-despacho de bagagem ou passagem pelo controle migratório. Priorizar bilhete único/conexão protegida e evitar conexão que exija visto não disponível.
+- **Suíça:** confirmar regras de entrada e permanência, embora participe do espaço Schengen; verificar também exigências específicas de fronteira e alfândega.
+- **Seguro viagem:** confirmar cobertura exigida para entrada Schengen e comparar cobertura médica, acidentes em trilhas, evacuação/traslado, bagagem, cancelamento e assistência 24h.
+- **Documentos de apoio:** manter passagens de ida/volta, comprovantes de hospedagem, meios financeiros, seguro e roteiro acessíveis em formato digital e offline, conforme exigências vigentes.
+
+**Status:** nenhuma regra migratória foi validada para as datas futuras neste ciclo estrutural. Reconfirmar em fontes oficiais dos países e da União Europeia antes de comprar e novamente próximo ao embarque.
+
+## 13. Segurança, saúde, cultura, contatos e contingências
+
+### Segurança e cuidados práticos
+
+- Em estações, aeroportos, áreas turísticas e transportes cheios, manter documentos e objetos de valor protegidos e evitar deixar bagagem sem vigilância.
+- Confirmar bilhetes, plataformas, bagagem e conexões nos canais oficiais dos operadores; evitar conexões ferroviárias apertadas com bilhetes separados.
+- Em áreas de montanha, acompanhar previsão, avisos locais, visibilidade, vento, chuva e condição das trilhas; não prosseguir em trechos expostos ou fechados.
+- Em Cinque Terre, respeitar interdições, sinalização, exigência de passe e avisos de segurança; usar trem/barco como alternativa quando a trilha não estiver adequada.
+- Em cidades, utilizar táxis/serviços licenciados e atenção habitual em áreas movimentadas; confirmar transporte noturno e retorno à hospedagem.
+
+### Saúde, trilhas e clima
+
+- Manter o perfil de trilha moderado registrado na seção 7: evitar cristas estreitas/expostas, cascalho instável, descidas longas e íngremes e trechos técnicos.
+- Usar calçado adequado, água, proteção solar/frio e camadas de roupa; condições podem mudar rapidamente em altitude.
+- Não tratar classificações “fácil” ou “moderada” como garantia de segurança em chuva, vento, neve residual ou baixa visibilidade.
+- Confirmar seguro que cubra caminhadas e eventual resgate/evacuação nas atividades planejadas; conferir exclusões e limites da apólice.
+
+### Cultura e etiqueta
+
+- Respeitar regras locais em igrejas, museus, áreas históricas e espaços religiosos; confirmar restrições de fotografia, vestimenta e acesso.
+- Em trilhas e vilarejos, seguir sinalização, regras de conservação e normas de convivência; evitar sair dos caminhos marcados.
+- Idiomas e horários comerciais variam por região; manter endereços e nomes de hospedagens/estações salvos no idioma local quando possível.
+
+### Contatos e contingências
+
+- **Emergência:** inserir números oficiais de polícia, ambulância e bombeiros para Itália, Suíça e Alemanha após validação em fontes governamentais; não publicar números não verificados.
+- **Consulados/representações brasileiras:** identificar as repartições competentes para Itália, Suíça e Alemanha e registrar endereços, telefones e plantões consulares oficiais antes da viagem.
+- **Seguro:** registrar telefone de assistência 24h, número da apólice e procedimento para atendimento/resgate.
+- **Contingência de transporte:** manter alternativas ferroviárias/rodoviárias e margem para obras, greves, interrupções e perda de conexão; guardar comprovantes e contatos dos operadores.
+- **Contingência de trilhas:** preparar alternativa por teleférico, transporte público, passeio urbano ou descanso para cada dia de montanha, conforme operação e clima.
+- **Documentos:** manter cópias offline do passaporte, seguro, bilhetes e reservas; compartilhar itinerário com contato de confiança.
+
+**Pendências:** números de emergência e contatos consulares ainda precisam ser confirmados em fontes oficiais e preenchidos antes da viagem.
+
+## 14. Fontes consultadas e itens a reconfirmar
 
 Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de planejadores/horários disponíveis, não horários confirmados para as datas de setembro de 2027.
 
@@ -367,7 +502,43 @@ Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de plan
 
 **A reconfirmar antes de reservar:** horários e dias de circulação do EuroCity em setembro/2027; obras e interrupções ferroviárias; conexão Bolzano–Ortisei; operação de teleféricos e ônibus de montanha; abertura de trilhas; passes e tarifas de Cinque Terre; voos REC–VCE/MXP e FRA/ZRH/BSL–REC; regras de visto e trânsito de todos os pontos de conexão; ônibus Freiburg–BSL e trens Freiburg–FRA/ZRH nas datas reais.
 
-## Histórico de alterações
+## 15. Pendências, alternativas e decisões
+
+### Decisões e hipóteses preservadas
+
+- Setembro/2027 permanece como janela principal; segunda metade de junho/2027 é alternativa.
+- Rota interna preferencial: Ortisei → Florença → La Spezia → Zurique → Lucerna → Freiburg.
+- Entrada internacional continua comparando VCE e MXP; saída continua comparando BSL, FRA e ZRH.
+- Freiburg permanece como última base turística, não como aeroporto internacional de embarque.
+- 18 noites-base permanecem na tabela atual.
+- O perfil de trilha moderado e as prioridades Seceda, Alpe di Siusi, Resciesa e Vallunga foram preservados.
+- França/Monte Saint-Michel e Croácia/Adriático permanecem em viagens separadas.
+- Nenhuma reserva ou decisão definitiva de aeroporto foi feita.
+
+### Pendências prioritárias
+
+1. **Resolver a divergência sobre Florença:** a tabela de bases e a rota introdutória contabilizam duas noites; a seção de validação recomenda provisoriamente uma noite na versão-base e duas apenas se houver prioridade cultural. Não alterar a tabela nem o total de 18 noites até confirmar qual cenário prevalece.
+2. Cotar REC–VCE versus REC–MXP como itinerários completos, com bilhete único/conexão protegida, bagagem e tempo porta a porta até Ortisei.
+3. Comparar BSL/FRA/ZRH–REC com custo total, frequência, proteção das conexões e transporte desde Freiburg.
+4. Validar horários e dias do EuroCity La Spezia–Zurique, obras ferroviárias e conexões em setembro/2027.
+5. Confirmar a sequência Lucerna–Freiburg e a margem de chegada ao aeroporto internacional.
+6. Definir vilas/trilhas de Cinque Terre e verificar restrições, passe e tempos de deslocamento.
+7. Selecionar pontos da Floresta Negra e confirmar se cabem em bate-voltas de até três horas por sentido.
+8. Validar Vaduz como bate-volta porta a porta; se exceder três horas por sentido, retirar da classificação de bate-volta e avaliar se merece pernoite ou exclusão.
+9. Pesquisar hospedagens compatíveis com privacidade, localização prática, conforto e segurança; atualizar orçamento se necessário.
+10. Atualizar preços de teleféricos, passes, trens, barcos, atrações, seguro e câmbio para datas representativas de cada janela sazonal.
+11. Confirmar regras Schengen, ETIAS/EES, trânsito aéreo e contatos consulares/emergência em fontes oficiais.
+12. Recalcular a duração total com voos e eventuais noites técnicas, garantindo máximo de 30 dias porta a porta.
+
+### Alternativas ainda não aprovadas
+
+- Entrada por VCE, preferível em logística terrestre, ou MXP se a vantagem aérea compensar o trajeto mais longo.
+- Saída por FRA, potencialmente mais conectada; BSL, mais próximo de Freiburg; ou ZRH, alternativa competitiva conforme tarifa e horário.
+- Uma ou duas noites em Florença, com impacto de uma noite no total.
+- Vaduz como bate-volta apenas se respeitar o limite de tempo.
+- Passeios de montanha/lago em Lucerna e pontos específicos da Floresta Negra a selecionar depois da validação sazonal e dos transportes.
+
+## 16. Histórico de alterações
 
 - **11/12/2026 — comparativo sazonal e refinamento do orçamento:** comparadas a primeira quinzena de setembro/2027 (principal) e a segunda metade de junho/2027 (alternativa). Setembro permanece preferencial; junho é viável com atenção à abertura escalonada dos lifts e às condições de trilha. Diferença financeira entre janelas não quantificável sem tarifas comparáveis; mantido o envelope de R$72.000–100.300 apenas como referência global de planejamento.
 - **11/12/2026 — estimativa preliminar de orçamento para duas pessoas:** incluída faixa de R$72.000–100.300 para o casal, com meta inicial de planejamento de R$80.000–90.000. A estimativa cobre voos multicidades, 18 noites-base e até duas noites técnicas, alimentação, transporte, atrações, seguro e contingência. Valores de 2026 são referências, não cotações garantidas para setembro de 2027; hospedagem confortável/intermediária é uma hipótese ainda não aprovada.
@@ -375,3 +546,5 @@ Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de plan
  - **11/12/2026 — comparação dos aeroportos de saída e duração:** comparados BSL, FRA e ZRH a partir de Freiburg e as opções aéreas de uma escala desde Recife. FRA passa a ser primeira opção de pesquisa pela variedade de conexões; BSL mantém vantagem de acesso terrestre por ônibus direto; ZRH fica como terceira alternativa. Não foi adicionada noite técnica fixa: depende dos horários reais. Com duas noites em Florença, o roteiro-base fica em 18 noites e 22–26 dias porta a porta; com até duas noites técnicas, a estimativa sobe para 24–28 dias, sujeita à contagem final por datas.\n\n - **11/12/2026 — validação da sequência interna:** confirmada a coerência logística de Ortisei → Florença → La Spezia com ônibus 350 e trem via Bolzano/Bologna, seguido de trem direto Florença–La Spezia; ligação direta La Spezia–Zurique prevista diariamente no horário 2027. Duas noites em Florença passam a compor a proposta-base para permitir um dia inteiro de visita; ainda não há reservas.\n\n- **11/12/2026 — seleção de trilhas em Ortisei e revisão da entrada:** registrado o perfil de trilha moderado, com descidas naturais aceitas desde que não íngremes/expostas/técnicas; priorizados Seceda, Alpe di Siusi, Resciesa e Vallunga, com Col Raiser–Seceda como alternativa longa. Excluídas do roteiro-base trilhas com ganho ou descida excessivos e trechos técnicos. Comparadas as entradas REC–VCE e REC–MXP; VCE passa a ser a hipótese logística preferencial, sem decisão final até cotação com datas e verificação de conexão protegida. Mantidas cinco noites em Ortisei e o limite de 30 dias. Nenhuma reserva realizada.\n\n- **11/12/2026 — revisão de entrada e saída:** Florença passa a ser avaliada como parada intermediária Ortisei → Florença → La Spezia, e não como ponto de entrada presumido. Incluída comparação preliminar de REC–VCE/MXP e dos aeroportos BSL/FRA/ZRH para o retorno; Freiburg permanece como última base turística, mas não como aeroporto de embarque. A escolha depende de cotações e horários para datas específicas.
 
 - **11/12/2026 — revisão da ordem e da logística:** Florença foi reposicionada para depois de Ortisei e antes de La Spezia, quebrando o trecho longo das Dolomitas a Cinque Terre. A entrada internacional passou a comparar Veneza (VCE) e Milão (MXP); a saída compara Frankfurt (FRA), Zurique (ZRH) e Basileia (BSL), pois Freiburg não é aeroporto de retorno. Mantidas 17 noites-base, com eventual noite técnica de chegada/saída a decidir conforme os voos. Nenhuma reserva foi feita.
+
+- **12/12/2026 — padronização estrutural conforme Skill v1.21:** reorganizadas as informações existentes nas 16 seções obrigatórias; bate-voltas e classificação A–E posicionados em sequência; acrescentados critérios obrigatórios de hospedagem, roteiro diário de referência, seções de documentos e segurança/contatos/contingências. O comparativo sazonal foi mantido junto ao orçamento. Preservadas rota, bases, 18 noites, janela principal, alternativas, orçamento e fontes; a divergência sobre uma ou duas noites em Florença foi explicitamente registrada como pendência, sem alteração silenciosa. Nenhuma reserva ou decisão de aeroporto foi criada.
