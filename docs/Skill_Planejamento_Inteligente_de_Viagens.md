@@ -1,6 +1,6 @@
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.20  
+**Versão:** 1.21  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -332,27 +332,40 @@ Ao concluir, informar exatamente quais arquivos foram alterados, o que mudou, o 
 
 ---
 
-## 5. Estrutura recomendada do arquivo individual de viagem
+## 5. Ordem obrigatória e estrutura dos documentos individuais
 
-Adaptar ao destino; não forçar seções irrelevantes. Manter, sempre que aplicável:
+**Todos os documentos individuais de viagem, independentemente do estado ou nível de desenvolvimento, devem seguir a mesma sequência principal.** A padronização facilita leitura, comparação entre viagens e localização das informações. Não limitar esta regra aos documentos classificados como avançados.
 
-1. Título, objetivo e status da viagem.
-2. Premissas: Recife (REC), duração máxima, viajantes e janela sazonal.
-3. Resumo da rota e duração preliminar.
-4. Mapa geral e mapas por grupo/cidade.
-4A. Fotografias ilustrativas das cidades/atrações, com créditos e licenças.
-5. Cidades-base, noites e bairros de hospedagem.
-6. Bate-voltas por cidade-base, imediatamente após a seção de cidades-base/noites.
-7. Passeios locais, museus, natureza e atrações especiais.
-8. Roteiro dia a dia.
-9. Transportes internacionais e internos comparados.
-10. Hospedagem e critérios de escolha.
-11. Orçamento detalhado e premissas.
-12. Documentos, vistos e regras de entrada.
-13. Segurança, saúde, contatos e contingências.
-14. Fontes consultadas, datas e itens a reconfirmar.
-15. Pendências, decisões tomadas e histórico de alterações.
-16. Link de retorno ao Atlas mestre, usando o nome de arquivo vigente.
+Usar a ordem abaixo. Omitir uma seção somente quando ela for realmente inaplicável ao destino, sem deslocar as demais seções para uma ordem diferente. Não criar conteúdo fictício para preencher lacunas: registrar “a pesquisar” ou “a confirmar” dentro da seção correspondente. Se o documento ainda estiver incompleto, manter os títulos na ordem-padrão e identificar as lacunas.
+
+1. **Identificação da viagem** — título, objetivo, estado do planejamento, viajantes e premissas gerais; Recife (REC) como origem e retorno e limite de 30 dias.
+2. **Rota e duração** — resumo do percurso, cidades de entrada/saída, duração porta a porta e configuração recomendada.
+3. **Época recomendada e comparativo sazonal** — janela principal, alternativas, clima, lotação, operação e impacto nos custos.
+4. **Cidades-base, noites e hospedagem por região** — sequência das bases, distribuição de noites, bairros/áreas candidatas e critérios práticos de hospedagem.
+5. **Bate-voltas por cidade-base** — imediatamente após cidades-base/noites, sem intercalar outra seção.
+6. **Atrações por modalidade de acesso e excursões específicas** — imediatamente após bate-voltas, com classificação A–E, acesso autônomo, serviço/excursão, tempo útil, custos/restrições e pendências quando aplicáveis.
+7. **Atrações e passeios por cidade ou região** — museus, patrimônio, natureza, trilhas, experiências especiais, ingressos e reservas.
+8. **Roteiro diário de referência** — sequência dia a dia, noites, deslocamentos e margens.
+9. **Mapas e referências visuais** — mapas por grupo/base e, quando existentes, fotografias com créditos, licenças e links de origem.
+10. **Transportes internacionais e internos** — comparação porta a porta de duração, custo, conforto, frequência, bagagem, terminais e risco de conexão.
+11. **Orçamento detalhado e premissas** — custos por categoria, atrações, hospedagem, transportes, contingência, total e nível de confiança.
+12. **Documentos, vistos e regras de entrada** — passaporte, vistos, trânsito, alfândega e requisitos específicos.
+13. **Segurança, saúde, cultura, contatos e contingências** — cuidados por contexto, assistência, seguro, emergências e contatos oficiais.
+14. **Fontes consultadas e itens a reconfirmar** — fontes agrupadas por assunto, data de consulta e pendências de validação.
+15. **Pendências, alternativas e decisões** — separar claramente decisões aprovadas, sugestões, hipóteses e questões em aberto.
+16. **Histórico de alterações e link de retorno ao Atlas mestre** — registrar data, escopo, arquivos relacionados e manter o link relativo vigente.
+
+### Regras de aplicação da ordem
+
+- A ordem principal é obrigatória para **todos** os roteiros do projeto, inclusive os ainda em pesquisa ou em desenvolvimento; “avançado” não é condição para padronização.
+- Os títulos podem ser adaptados ao destino, mas sua função e posição devem permanecer reconhecíveis. Seções específicas (por exemplo, trilhas, cruzeiros, fronteiras, travessias ou excursões) devem ficar subordinadas à seção principal correspondente, sem quebrar a sequência.
+- A seção de cidades-base deve concentrar a distribuição de noites e as informações de hospedagem por base. Evitar duplicar critérios de hospedagem em seção distante; detalhes extensos podem ser subseções dessa mesma seção.
+- “Bate-voltas por cidade-base” deve vir imediatamente após “Cidades-base, noites e hospedagem por região”.
+- “Atrações por modalidade de acesso e excursões específicas” deve vir imediatamente após “Bate-voltas por cidade-base”.
+- Mapas e fotografias ficam juntos na seção de referências visuais; créditos e licenças permanecem junto às imagens.
+- Fontes devem ficar agrupadas em uma seção própria, não dispersas como substituto da bibliografia final. Manter referências contextuais junto às tabelas quando forem necessárias para interpretar preços ou regras, além da lista de fontes.
+- O histórico é sempre a última seção principal. O link para o Atlas pode aparecer também no início para navegação, mas deve permanecer registrado no encerramento da estrutura.
+- Ao padronizar um documento existente, reorganizar blocos completos sem apagar informações, alterar decisões, recalcular valores ou converter sugestões em aprovações. Se uma reorganização exigir mudança substantiva, registrar e solicitar confirmação antes de fazê-la.
 
 ## 6. Padrão de linguagem e apresentação
 
