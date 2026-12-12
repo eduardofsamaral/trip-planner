@@ -11,7 +11,7 @@ trip_name: "Japão"
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
-> Estrutura revisada conforme a Skill de Planejamento v1.21. Valores, horários, estações e condições de entrada permanecem sujeitos a reconfirmação. Nenhuma proposta abaixo constitui reserva.
+> Estrutura revisada conforme a Skill de Planejamento v1.25. Valores, horários, estações e condições de entrada permanecem sujeitos a reconfirmação. Nenhuma proposta abaixo constitui reserva.
 
 ---
 
@@ -577,6 +577,7 @@ Esta seção é uma referência de destino desejado, não uma decisão de datas,
 
 ## 16. Histórico de alterações
 
+- **12/12/2026 — revisão editorial:** alinhadas as janelas comparativas de primavera e outono a 19 noites (25/03–13/04/2027 e 08–27/11/2027, respectivamente), mantendo a primavera como cenário ilustrativo e o outono como estação principal. O comparativo detalhado passou a subtítulo da seção sazonal; mapas e fotografias foram retirados do índice de fontes, pois já têm seções próprias de mapas e créditos. Nenhuma rota, base ou reserva foi alterada.
 - **11/12/2026 — conexões e orçamento:** após revisão do deslocamento Hakone–Takayama, foi criada uma **variante de planejamento** com 1 noite em Nagoya, dividindo a viagem em Hakone–Odawara–Nagoya e Nagoya–Takayama. A rota passa a 19 noites (08–27/11/2027) e 23 dias porta a porta no cenário-base. Shirakawa-go continua como parada diurna, com uma noite em minshuku avaliada como extensão opcional; Tsuruga permanece conexão ferroviária, sem pernoite recomendado. Nenhuma dessas alterações deve ser tratada como reserva ou decisão final até confirmação do usuário.
 - **11/12/2026 — orçamento:** incluído orçamento preliminar para duas pessoas compartilhando quarto e equivalente por pessoa: R$60–85 mil para duas pessoas com contingência de 10%, incluindo voos estimados desde Recife, 19 noites, transporte, alimentação, atrações, seguro e internet. A tarifa aérea open jaw ainda não foi localizada como cotação exata; foi usada uma referência REC–Tóquio de ida e volta como base de provisão. Compras não incluídas.
 
