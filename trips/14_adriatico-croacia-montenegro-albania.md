@@ -269,15 +269,27 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 
 ### 9. Atrações por cidade ou região
 
+#### Praça Skanderbeg — Tirana
+
 ![Praça Skanderbeg, centro cívico de Tirana](https://commons.wikimedia.org/wiki/Special:FilePath/Tirana_Skanderbeg_Square.png?width=960)
+
+**Contexto:** Centro cívico e ponto de orientação para o núcleo histórico da capital albanesa.
 
 *A praça principal de Tirana organiza a etapa urbana inicial da rota — fotografia de Albnext, [origem](https://commons.wikimedia.org/wiki/File:Tirana_Skanderbeg_Square.png), licença CC0 1.0. Consulta: 12/12/2026.*
 
+#### Ponte do Dragão — Ljubljana
+
 ![Ponte do Dragão sobre o rio Ljubljanica, em Ljubljana](https://commons.wikimedia.org/wiki/Special:FilePath/Ljubljana_Dragon_Bridge.jpg?width=960)
+
+**Contexto:** Marco arquitetônico sobre o rio Ljubljanica, integrado ao passeio pelo centro histórico.
 
 *A Ponte do Dragão é um marco arquitetônico do centro de Ljubljana — fotografia de JRodSilva, [origem](https://commons.wikimedia.org/wiki/File:Ljubljana_Dragon_Bridge.jpg), licença CC BY-SA 4.0 para a fotografia; a escultura representada é indicada como domínio público. Consulta: 12/12/2026.*
 
+#### Riva de Split
+
 ![Passeio marítimo Riva, em Split, Croácia](https://commons.wikimedia.org/wiki/Special:FilePath/Split_Riva.jpg?width=960)
+
+**Contexto:** Passeio marítimo e eixo de ligação entre o porto e o centro histórico; visita urbana a pé.
 
 *A Riva representa a frente marítima e o centro histórico de Split — fotografia de Zvone00, [origem](https://commons.wikimedia.org/wiki/File:Split_Riva.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
@@ -343,11 +355,19 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 
 ### 10. Gastronomia e culinária local
 
+#### Ćevapi — Bálcãs
+
 ![Ćevapi, grelhados de carne populares nos Bálcãs](https://commons.wikimedia.org/wiki/Special:FilePath/Ćevapi.jpg?width=960)
+
+**Contexto:** Grelhado de carne encontrado em diferentes países balcânicos; a receita e os acompanhamentos variam por região.
 
 *Imagem ilustrativa de ćevapi, encontrados em diferentes países dos Bálcãs — fotografia de Misalalic, [origem](https://commons.wikimedia.org/wiki/File:Ćevapi.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
+#### Risoto negro — Croácia
+
 ![Risoto negro croata preparado com tinta de lula](https://commons.wikimedia.org/wiki/Special:FilePath/Black_Risotto.jpg?width=960)
+
+**Contexto:** Arroz preparado com tinta de lula, associado à cozinha costeira croata.
 
 *Imagem ilustrativa de risoto negro com tinta de lula, associado à cozinha costeira croata — fotografia de Sumit Surai, [origem](https://commons.wikimedia.org/wiki/File:Black_Risotto.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
