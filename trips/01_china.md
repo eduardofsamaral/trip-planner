@@ -26,7 +26,6 @@ trip_name: "China"
 
 ## 2. Rota e duração
 
-## Escopo da viagem
 
 **Duração preliminar para estudo:** 24–27 dias corridos, incluindo voos internacionais e deslocamentos, no modelo principal sem extensões. As alternativas Hong Kong/Macau e Shanghai precisam ser testadas separadamente e nunca podem elevar a viagem acima de 30 dias.  
 **País:** China.  
@@ -41,7 +40,6 @@ A intenção é consolidar os destinos prioritários em uma única viagem, respe
 
 ## 3. Época recomendada e comparativo sazonal
 
-## Época recomendada — hipótese orientada pelas atrações
 
 **Prioridade sazonal:** estudar o outono, com foco inicial na segunda metade de outubro. A janela exata depende do ano, da evolução da folhagem e da ordem em que os parques forem visitados.
 
@@ -92,7 +90,6 @@ A intenção é consolidar os destinos prioritários em uma única viagem, respe
 
 ## 4. Cidades-base, noites e hospedagem por região
 
-## Cidades-base e noites — roteiro principal
 
 | Ordem | Base/região | Noites preliminares | Principais experiências |
 |---:|---|---:|---|
@@ -119,7 +116,6 @@ A tabela de cidades-base define apenas distribuição preliminar de noites; **ne
 
 ## 5. Bate-voltas por cidade-base
 
-## Bate-voltas por cidade-base
 
 Esta seção complementa a distribuição de hospedagens. Os tempos são estimativas de planejamento por sentido, desde uma hospedagem central até a área da atração, incluindo acessos e transferências usuais; não são horários garantidos.
 
@@ -249,7 +245,6 @@ Calendário indicativo de 25 dias porta a porta, compatível em princípio com a
 
 ## 9. Mapas e referências visuais
 
-## Mapas de referência
 
 Os mapas abaixo servem para visualizar os agrupamentos; não substituem a validação de horários e rotas de transporte.
 
@@ -259,7 +254,6 @@ Os mapas abaixo servem para visualizar os agrupamentos; não substituem a valida
 - [Atrações de Beijing](https://www.google.com/maps/search/?api=1&query=Forbidden%20City%2C%20Temple%20of%20Heaven%2C%20Summer%20Palace%2C%20Beijing%2C%20China)
 - [Atrações de Zhangjiajie](https://www.google.com/maps/search/?api=1&query=Tianmen%20Mountain%2C%20Zhangjiajie%20National%20Forest%20Park%2C%20Golden%20Whip%20Stream%2C%20China)
 
-## Galeria fotográfica — cidades e paisagens da China
 
 As imagens são referências visuais dos lugares incluídos no roteiro e não representam condições garantidas de clima, folhagem ou lotação nas datas futuras.
 
@@ -293,7 +287,6 @@ As imagens não foram alteradas. As licenças CC BY exigem atribuição; CC BY-S
 
 ## 10. Transportes internacionais e internos
 
-## Transporte — hipóteses para validar
 
 | Trecho | Referência consultada | Observação |
 |---|---|---|
@@ -307,7 +300,6 @@ As imagens não foram alteradas. As licenças CC BY exigem atribuição; CC BY-S
 
 Os tempos são referências de horários publicados em 2026, não horários garantidos para a viagem. A comparação definitiva deverá considerar tempo porta a porta, frequência, preço total, conforto, bagagem, estações e risco de conexão.
 
-## Saída internacional — recomendação preliminar
 
 **Cidade preferencial de saída:** Chongqing (CKG), após a estadia em Zhangjiajie/Furong.
 
@@ -323,7 +315,6 @@ Os tempos são referências de horários publicados em 2026, não horários gara
 
 ## 11. Orçamento detalhado e premissas
 
-## Orçamento preliminar — rota principal no outono de 2027
 
 **Data da análise:** 11/12/2026.  
 **Janela sazonal recomendada:** aproximadamente 14 de outubro a 7 de novembro de 2027 (25 dias corridos porta a porta, datas representativas e flexíveis). A janela busca capturar a folhagem de outono em Jiuzhaigou e Huanglong, mantendo Beijing, Xi’an, Chengdu e Zhangjiajie em condições geralmente favoráveis para passeios. Evitar a Golden Week chinesa (início de outubro), que pressiona preços e lotação. A folhagem varia com clima e altitude; não há garantia de pico em datas exatas.  
@@ -378,40 +369,8 @@ A faixa considera hotéis confortáveis e não luxo. A região de Jiuzhaigou/Hua
 - Ingressos dos parques podem ter preços e regras sazonais diferentes. Jiuzhaigou, por exemplo, apresentou CNY 190 em novembro até dia 15 e CNY 80 a partir do dia 16 em 2026; a mudança de temporada deve ser conferida para 2027. O planejamento favorece outubro/fim de outubro pela paisagem, não pela tarifa mínima.
 - A isenção de visto para brasileiros com passaporte comum, turismo e permanência de até 30 dias foi prorrogada até 31/12/2028, conforme aviso consular chinês de 03/12/2026. Reconfirmar antes da compra e observar que a viagem total em território chinês não deve ultrapassar o limite de permanência aplicável.
 
-### Documentos, segurança e próximos passos
-
-- Verificar validade do passaporte e reconfirmar a isenção de visto vigente para brasileiros no momento da viagem.
-- Confirmar separadamente as regras de entrada para China continental, Hong Kong e Macau caso uma alternativa seja escolhida; a isenção em Macau não implica isenção automática nos outros territórios.
-- Incluir contatos de emergência e representação consular brasileira após confirmar fontes oficiais.
-- Preparar meios de pagamento e aplicativos necessários, testando compatibilidade antes da viagem.
-- Recalcular o orçamento quando a alternativa de Chengdu–Zhangjiajie e a tarifa internacional open jaw estiverem verificáveis para datas de 2027.
-
-## 12. Documentos, vistos e regras de entrada
-
-- Verificar validade do passaporte e reconfirmar a isenção de visto vigente para brasileiros no momento da viagem, usando fonte oficial chinesa e as condições aplicáveis ao passaporte, finalidade e duração da estadia.
-- A informação registrada no documento indica isenção para brasileiros em turismo por até 30 dias, com vigência anunciada até 31/12/2028; **reconfirmar oficialmente antes de comprar** e novamente antes da viagem.
-- Confirmar separadamente as regras de entrada para China continental, Hong Kong e Macau caso uma das alternativas seja escolhida. A isenção em Macau não implica isenção automática nos outros territórios.
-- Para qualquer conexão aérea, verificar todos os países de trânsito, inclusive no retorno, troca de aeroporto, pernoite, bilhetes separados, self-transfer, retirada/re-despacho de bagagem e passagem por controle migratório. Excluir rotas que exijam visto de trânsito/entrada não possuído, salvo dispensa oficial expressa para a configuração exata.
-- Confirmar exigências de registro, formulários, alfândega, medicamentos e itens restritos em fontes oficiais antes do embarque.
-- Guardar cópias digitais e offline do passaporte, seguro, passagens, hospedagens, ingressos e contatos úteis.
-
-**Status documental:** a regra de isenção e suas condições precisam de reconfirmação oficial na data da compra e da viagem. Este documento não substitui orientação consular.
-
-## 13. Segurança, saúde, cultura, contatos e contingências
-
-- **Saúde e altitude:** Huanglong fica em altitude elevada; prever ritmo moderado, hidratação, proteção contra frio e avaliação prévia de tolerância/condições pessoais. Reconfirmar alertas de saúde e acesso às trilhas.
-- **Clima e parques:** manter flexibilidade para chuva, frio, neblina, fechamento de trilhas, teleféricos ou estradas; não depender de uma única atração de montanha para cumprir o roteiro.
-- **Segurança urbana:** adotar precauções usuais em áreas movimentadas, proteger passaporte/telefone, confirmar transporte por aplicativos ou canais oficiais e evitar aceitar serviços não identificados em terminais.
-- **Cultura e comunicação:** pesquisar etiqueta em templos, regras de fotografia, comportamento em filas e locais religiosos, bem como aplicativos e meios de pagamento aceitos; não presumir que cartões/aplicativos brasileiros funcionarão sem preparação.
-- **Internet e acesso digital:** testar antes da viagem compatibilidade de roaming/eSIM, aplicativos essenciais, mapas offline e meios de comunicação. Verificar as restrições locais de acesso a serviços digitais e preparar alternativas legais.
-- **Contatos de emergência:** inserir somente após validação em fonte oficial chinesa (polícia, ambulância, bombeiros) e confirmar como acionar assistência em cada região.
-- **Representação brasileira:** identificar a representação consular competente para as cidades visitadas e registrar endereço, telefone e plantão consular a partir de fonte oficial do Itamaraty. **Números e endereços ainda a validar; não usar contatos não confirmados.**
-- **Contingências:** manter cópias offline de documentos, seguro e endereços; compartilhar o roteiro com contato de confiança; reservar margem para atrasos e mudanças de operação; ter plano alternativo para dias de clima adverso.
-- **Seguro:** comparar cobertura médica, acidentes em trilhas/altitude, evacuação/traslado, bagagem, cancelamento e assistência 24h. Valores e apólice ainda a pesquisar.
-
 ## 14. Fontes consultadas e itens a reconfirmar
 
-## Fontes e referências consultadas em 10–12/12/2026
 
 - Rede ferroviária e tempos de referência entre cidades: https://www.atlasofchina.com/maps/china-high-speed-rail-map/
 - Rotas e tempos ferroviários, incluindo Chengdu–Chongqing e Chongqing–Zhangjiajie: https://time4china.com/en/china-trains/
@@ -449,7 +408,6 @@ A faixa considera hotéis confortáveis e não luxo. A região de Jiuzhaigou/Hua
 
 ## 15. Pendências, alternativas e decisões
 
-## Alternativas de configuração — Hong Kong, Macau e Xangai
 
 As opções abaixo são modelos alternativos ao roteiro principal, não acréscimos automáticos. Cada modelo deve ser recalculado porta a porta desde Recife e permanecer dentro de 30 dias corridos. Não combinar as extensões de Hong Kong/Macau e Xangai na mesma viagem sem reduzir outras bases e demonstrar que o ritmo continua confortável.
 
@@ -502,7 +460,6 @@ As opções abaixo são modelos alternativos ao roteiro principal, não acrésci
 
 ## 16. Histórico de alterações
 
-## Histórico de alterações
 
 - **10/12/2026:** agrupamento revisto a pedido do usuário. Beijing, Xi’an, Chengdu, Huanglong, Jiuzhaigou, Chongqing, Zhangjiajie e Furong passam a compor a viagem principal em estudo. Shanghai, Guangzhou, Hong Kong e Macau permanecem como opções extras despriorizadas. Estimativa preliminar ajustada para 24–27 dias, ainda sujeita à validação do limite de 30 dias desde Recife.
 - **10/12/2026:** sequência reorganizada com Zhangjiajie/Furong antes de Chongqing; Chongqing passa a ser a cidade final e o aeroporto preferencial de saída (CKG). Incluída a alternativa CKG–MAD–REC e a regra de excluir conexões que exijam visto de brasileiros. A sequência e a saída são recomendações de planejamento, não reservas.
