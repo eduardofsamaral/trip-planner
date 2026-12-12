@@ -234,6 +234,16 @@ Ortisei será tratada principalmente como base de passeios locais na região de 
 
 ### 10. Atrações e gastronomia por cidade ou região
 
+#### Índice de cidades e regiões
+
+- [Ortisei e Val Gardena — Dolomitas](#ortisei-e-val-gardena-—-dolomitas)
+- [Florença](#florença)
+- [La Spezia e Cinque Terre](#la-spezia-e-cinque-terre)
+- [Zurique e arredores](#zurique-e-arredores)
+- [Lucerna](#lucerna)
+- [Freiburg e Floresta Negra](#freiburg-e-floresta-negra)
+
+
 #### Atrações e passeios por cidade ou região
 
 ### Ortisei e Val Gardena — Dolomitas

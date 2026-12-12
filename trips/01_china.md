@@ -252,6 +252,16 @@ Classificação preliminar para orientar a pesquisa; não substitui a confirmaç
 
 ### 10. Atrações e gastronomia por cidade ou região
 
+#### Índice de cidades e regiões
+
+- [Beijing](#beijing)
+- [Xi’an](#xi’an)
+- [Chengdu](#chengdu)
+- [Huanglong e Jiuzhaigou](#huanglong-e-jiuzhaigou)
+- [Zhangjiajie e Furong](#zhangjiajie-e-furong)
+- [Chongqing](#chongqing)
+
+
 #### Atrações e passeios por cidade ou região
 
 ### Beijing
