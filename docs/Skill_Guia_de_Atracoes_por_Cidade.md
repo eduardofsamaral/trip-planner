@@ -169,9 +169,9 @@ Entregar, conforme o volume e a necessidade:
 4. **Atrações gratuitas e de baixo custo:** quando houver dados suficientes.
 5. **Atrações que exigem planejamento:** reserva, horários restritos, sazonalidade ou compra antecipada.
 6. **Calendário sazonal por atração:** melhores janelas, períodos a evitar, variações anuais e restrições operacionais para as atrações prioritárias.
-6. **Mapa:** incluir mapa com as atrações efetivamente recomendadas quando a distribuição geográfica ajudar a escolher ou agrupar visitas. Não mapear locais não verificados.
-7. **Lacunas e reconfirmações:** listar dados não encontrados, não confirmados e informações a verificar antes da visita.
-8. **Fontes e créditos visuais:** referências diretas associadas às afirmações e, para cada imagem, autor/fonte, licença ou condição de uso e link de origem, conforme o padrão compartilhado.
+7. **Mapa:** incluir mapa com as atrações efetivamente recomendadas quando a distribuição geográfica ajudar a escolher ou agrupar visitas. Não mapear locais não verificados.
+8. **Lacunas e reconfirmações:** listar dados não encontrados, não confirmados e informações a verificar antes da visita.
+9. **Fontes e créditos visuais:** referências diretas associadas às afirmações e, para cada imagem, autor/fonte, licença ou condição de uso e link de origem, conforme o padrão compartilhado.
 
 Não impor limite artificial ao catálogo; priorizar relevância e clareza. Se a lista for muito extensa, agrupar por região e categoria.
 
