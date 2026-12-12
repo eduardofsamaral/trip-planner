@@ -267,6 +267,20 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 
 ### 9. Atrações por cidade ou região
 
+![Praça Skanderbeg, centro cívico de Tirana](https://commons.wikimedia.org/wiki/Special:FilePath/Tirana_Skanderbeg_Square.png?width=960)
+
+*A praça principal de Tirana organiza a etapa urbana inicial da rota — fotografia de Albnext, [origem](https://commons.wikimedia.org/wiki/File:Tirana_Skanderbeg_Square.png), licença CC0 1.0. Consulta: 12/12/2026.*
+
+![Ponte do Dragão sobre o rio Ljubljanica, em Ljubljana](https://commons.wikimedia.org/wiki/Special:FilePath/Ljubljana_Dragon_Bridge.jpg?width=960)
+
+*A Ponte do Dragão é um marco arquitetônico do centro de Ljubljana — fotografia de JRodSilva, [origem](https://commons.wikimedia.org/wiki/File:Ljubljana_Dragon_Bridge.jpg), licença CC BY-SA 4.0 para a fotografia; a escultura representada é indicada como domínio público. Consulta: 12/12/2026.*
+
+![Passeio marítimo Riva, em Split, Croácia](https://commons.wikimedia.org/wiki/Special:FilePath/Split_Riva.jpg?width=960)
+
+*A Riva representa a frente marítima e o centro histórico de Split — fotografia de Zvone00, [origem](https://commons.wikimedia.org/wiki/File:Split_Riva.jpg), licença a reconfirmar na página de origem antes da publicação definitiva. Consulta: 12/12/2026.*
+
+
+
 #### Índice de cidades e regiões
 
 - [Tirana e Krujë](#tirana-e-krujë)
@@ -326,6 +340,16 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 - A inclusão no roteiro-base está decidida; hospedagem e voo por VCE ainda dependem de cotação e validação logística.
 
 ### 10. Gastronomia e culinária local
+
+![Ćevapi, grelhados de carne populares nos Bálcãs](https://commons.wikimedia.org/wiki/Special:FilePath/Ćevapi.jpg?width=960)
+
+*Imagem ilustrativa de ćevapi, encontrados em diferentes países dos Bálcãs — fotografia de Misalalic, [origem](https://commons.wikimedia.org/wiki/File:Ćevapi.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+![Risoto negro croata preparado com tinta de lula](https://commons.wikimedia.org/wiki/Special:FilePath/Black_Risotto.jpg?width=960)
+
+*Imagem ilustrativa de risoto negro com tinta de lula, associado à cozinha costeira croata — fotografia de Sumit Surai, [origem](https://commons.wikimedia.org/wiki/File:Black_Risotto.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+
 
 - **Tirana:** fërgesë (pimentão, tomate e queijo gjizë), byrek, tavë kosi e tavë dheu; café e doces como trileçe são comuns. [Albanian Tourism — Food & Drink](https://albaniatourism.org/albanian-food-and-drink/).
 - **Shkodër:** tavë krapi (carpa do Lago Shkodër assada com legumes e ervas), peixe do lago, queijos e pratos de montanha; confirmar oferta e origem do peixe. [Cibo.al — regional Albanian food](https://cibo.al/en/guides/what-to-eat-in-albania/).
