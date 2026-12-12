@@ -225,6 +225,12 @@ Classificação operacional: **A** = autônoma por transporte público; **B** = 
 
 ### 10. Atrações e gastronomia por cidade ou região
 
+#### Índice de cidades e regiões
+
+- [4A. Montreal](#4a-montreal)
+- [4B. Quebec City](#4b-quebec-city)
+
+
 #### Atrações e passeios por cidade ou região
 ### 4A. Montreal
 
