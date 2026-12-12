@@ -24,7 +24,7 @@ jobs:
       - name: Obter código
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          ref: ${{ github.head_ref || github.ref_name }}
 
       - name: Configurar Python
         uses: actions/setup-python@v5
