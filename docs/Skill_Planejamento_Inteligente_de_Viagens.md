@@ -1,6 +1,6 @@
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.32  
+**Versão:** 1.33  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -257,14 +257,6 @@ Usar mapas distintos quando os grupos forem geograficamente separados ou quando 
 
 Os mapas são apoio visual, não prova de tempo de viagem. Validar deslocamentos em fontes de transporte e registrar a rota realista no texto. Manter links funcionais e descritivos; não criar links de mapa para locais não identificados com segurança.
 
-### Etapa 7A — Fotografias e referências visuais
-
-Quando imagens agregarem valor à compreensão do destino, incluir uma seleção enxuta e representativa no arquivo individual. A política única de origem, licença, créditos, incorporação externa, acessibilidade, manutenção de links e proibição de armazenamento local está na seção **“Política de imagens externas e verificação de links”**. Esta etapa define apenas o uso editorial:
-- Priorizar cidades-base, regiões e atrações que tenham relevância real para o roteiro; evitar galerias extensas ou decorativas.
-- Posicionar cada imagem junto à cidade/atração correspondente ou em uma galeria inicial curta.
-- Acrescentar texto alternativo e legenda informativos; imagens sazonais são ilustrativas e não garantem condições específicas nas datas da viagem.
-- Imagens são apoio visual e nunca substituem mapas, horários, instruções de transporte ou informação factual.
-
 ### Etapa 8 — Custos e orçamento
 
 Separar orçamento por categoria, conforme a viagem:
@@ -354,7 +346,7 @@ Antes de considerar uma atualização concluída, verificar:
 - [ ] Horários, tarifas e regras críticas acompanhados de fontes e data.
 - [ ] Estimativas não apresentadas como reservas ou cotações confirmadas.
 - [ ] Mapas coerentes com os grupos e a sequência descrita.
-- [ ] Fotografias relevantes incluídas quando agregarem valor, com texto alternativo, fonte, autor e licença verificados.
+- [ ] Galeria de abertura com 3–4 fotografias representativas da viagem, com texto alternativo, legenda, fonte, autor e licença verificados; evitar seção de fotos separada.
 - [ ] Custos somados corretamente e premissas explícitas.
 - [ ] Documentos, segurança e contatos tratados quando relevantes.
 - [ ] Links internos e externos conferidos.
@@ -391,7 +383,7 @@ Usar a ordem abaixo. Omitir uma seção somente quando ela for realmente inaplic
 ### Bloco C — Transformar em roteiro executável
 
 12. **Roteiro diário de referência** — sequência dia a dia, noites, deslocamentos, margens e alternativas.
-13. **Mapas e referências visuais** — mapas por grupo/base e, quando existentes, fotografias com créditos, licenças e links de origem.
+13. **Mapas** — mapas por grupo/base e mapas locais quando ajudarem a compreender a rota, a proximidade entre atrações ou a logística.
 14. **Transportes internacionais e internos** — comparação porta a porta de duração, custo, conforto, frequência, bagagem, terminais e risco de conexão.
 15. **Orçamento detalhado e premissas** — custos por categoria, atrações, hospedagem, transportes, contingência, total, cenários comparáveis e nível de confiança.
 
@@ -413,7 +405,7 @@ Usar a ordem abaixo. Omitir uma seção somente quando ela for realmente inaplic
 - O orçamento resumido deve ser derivado da seção detalhada, com o mesmo número de viajantes, moeda, data-base e premissas. Se ainda não houver dados suficientes, apresentar faixa preliminar ou “a pesquisar”, sem falsa precisão.
 - A seção de cidades-base deve concentrar a distribuição de noites e as informações de hospedagem por base. Evitar duplicar critérios de hospedagem em seção distante; detalhes extensos podem ser subseções dessa mesma seção.
 - “Bate-voltas por cidade-base” deve vir imediatamente após “Cidades-base, noites e hospedagem por região”.
-- “Atrações por cidade ou região” deve vir imediatamente após “Bate-voltas por cidade-base” e antes das antigas seções de excursões e referências visuais.
+- “Atrações por cidade ou região” deve vir imediatamente após “Bate-voltas por cidade-base” e antes da gastronomia; a galeria de abertura integra a apresentação da viagem e não cria uma seção independente.
 - “Gastronomia e culinária local” deve ser uma seção principal independente, imediatamente após atrações por cidade/região. Não misturar pratos com fichas de atrações nem reduzir gastronomia a uma lista incidental.
 - “Atrações por modalidade de acesso e excursões específicas” passa a ser a seção 11, após a gastronomia; manter nela somente logística de acesso, modalidades, excursões e restrições operacionais.
 - A seção de atrações deve apresentar síntese curta por cidade/base relevante, como referência 3–5 atrações, sem preencher cotas artificialmente. Registrar nome, motivo da escolha, região/localização e nota prática; quando a sazonalidade afetar a experiência, indicar melhor época e período a evitar.
@@ -424,7 +416,7 @@ Usar a ordem abaixo. Omitir uma seção somente quando ela for realmente inaplic
 - Quando o preço for útil e estiver disponível, apresentar apenas uma referência na moeda local e indicar se confirmado ou estimado; caso não haja dado confiável, escrever “não encontrado”.
 - Incluir meios de pagamento somente quando houver confirmação específica do estabelecimento/atração; se não houver informação, indicar “não encontrado” ou “não confirmado”, sem inferir pela prática geral do país.
 - Usar as Skills complementares para pesquisa aprofundada quando necessário e registrar links/fontes essenciais no roteiro. A síntese não substitui a seção geral de fontes nem deve tornar o documento excessivamente longo.
-- Mapas e fotografias ficam juntos na seção de referências visuais; créditos e licenças permanecem junto às imagens.
+- A galeria fotográfica fica na apresentação inicial da viagem; mapas permanecem na seção própria. Créditos e licenças devem acompanhar cada imagem, inclusive as da galeria.
 - Fontes devem ficar agrupadas em uma seção própria, não dispersas como substituto da bibliografia final. Manter referências contextuais junto às tabelas quando forem necessárias para interpretar preços ou regras, além da lista de fontes.
 - O histórico é sempre a última seção principal. O link para o Atlas pode aparecer também no início para navegação, mas deve permanecer registrado no encerramento da estrutura.
 - Ao padronizar um documento existente, reorganizar blocos completos sem apagar informações, alterar decisões, recalcular valores ou converter sugestões em aprovações. Se uma reorganização exigir mudança substantiva, registrar e solicitar confirmação antes de fazê-la.
@@ -466,9 +458,10 @@ Aplicar o [Padrão Visual Compartilhado](./Padrao_Visual_Compartilhado.md) em to
 
 - Escrever em português claro e direto.
 - Usar tabelas para comparar opções e organizar dados repetitivos, mas não substituir por tabelas as fichas visuais de atrações, pratos, hospedagens ou experiências quando fotografias ajudarem a decidir.
-- Abrir cada destino ou grupo com uma imagem representativa e usar imagens individuais junto às atrações e experiências gastronômicas prioritárias, sempre que houver imagens pertinentes e utilizáveis.
+- Na apresentação inicial da viagem, incluir uma galeria curta de 3–4 fotografias que represente o conjunto do percurso. Selecionar cidades-base, paisagens ou atrações emblemáticas de diferentes trechos, sem repetir imagens que já aparecem nas fichas detalhadas. Manter imagens individuais junto às atrações e experiências gastronômicas prioritárias.
+- Compor a galeria inicial como mosaico editorial: preferir uma fotografia principal em destaque e duas ou três imagens complementares alinhadas ao lado ou abaixo. Quando a plataforma permitir, usar grade responsiva; em telas estreitas, reorganizar as imagens em sequência. Se esse arranjo não for suportado, usar uma grade simples de duas colunas ou uma galeria horizontal compacta. Cada imagem deve ter texto alternativo e legenda curta identificando o local ou a experiência. Não usar carrossel automático nem transformar a abertura em álbum extenso.
 - Usar cartões/fichas com título, fotografia, descrição curta, localização, prioridade e dados práticos; evitar blocos monótonos de tópicos e listas extensas sem hierarquia.
-- Manter atrações e gastronomia em seções separadas, com imagens e critérios próprios.
+- Manter atrações e gastronomia em seções separadas, com imagens e critérios próprios. A galeria inicial é apenas uma síntese visual do destino; não substitui nem repete as fichas dessas seções.
 - Usar listas de verificação para preparação e validação.
 - Identificar estimativas com expressões como “estimativa”, “faixa preliminar” ou “referência consultada em [data]”.
 - Identificar decisões com “definido” somente quando o usuário as tiver aprovado.
@@ -783,6 +776,7 @@ A Skill de planejamento continua responsável pela decisão de incluir atraçõe
 ---
 
 ## Histórico de versões
+- **1.33 — 12/12/2026:** removida a etapa/seção independente de fotografias; criada galeria editorial de abertura com 3–4 imagens representativas na apresentação da viagem; separada a função da galeria das fichas fotográficas de atrações e gastronomia; mantida a política de origem, créditos, licenças e manutenção de imagens.
 - **1.32 — 12/12/2026:** padronizada a navegação dos roteiros com visão rápida, sumário clicável e índice local por cidade-base quando necessário; definidos critérios de atualização e validação de âncoras, sem reduzir conteúdo ou alterar decisões.
 
 Os registros abaixo documentam decisões e instruções de versões anteriores. Quando uma regra histórica tiver sido substituída, prevalece o texto operacional vigente nas seções atuais desta Skill; o histórico não reativa procedimentos antigos.
