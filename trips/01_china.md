@@ -17,7 +17,6 @@ trip_name: "China"
 - **Viagem:** China.
 - **Estado:** Status: destinos e agrupamento em pesquisa. A sequência, as noites e a janela sazonal abaixo são propostas preliminares, não reservas nem decisões finais.
 - **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
-- **Duração registrada:** Base: Recife (REC). Duração máxima: 30 dias corridos, incluindo ida, deslocamentos e retorno.
 - **Janela registrada:** Status: destinos e agrupamento em pesquisa. A sequência, as noites e a janela sazonal abaixo são propostas preliminares, não reservas nem decisões finais.
 
 ## Sumário
