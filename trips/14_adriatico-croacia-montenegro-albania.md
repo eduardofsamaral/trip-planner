@@ -15,7 +15,6 @@ trip_name: "Adriático e Bálcãs Ocidentais — Albânia, Montenegro, Croácia,
 - **Viagem:** Adriático e Bálcãs Ocidentais — Albânia, Montenegro, Croácia, Eslovênia e Veneza.
 - **Estado:** Documento individual do Atlas Pessoal de Viagens. Origem e retorno padrão: Recife (REC). Limite absoluto: 30 dias corridos, incluindo voos, conexões, fronteiras e deslocamentos. Status: roteiro em desenvolvimento. Nenhuma passagem, hospedagem ou excursão reservada.
 - **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
-- **Duração registrada:** Documento individual do Atlas Pessoal de Viagens. Origem e retorno padrão: Recife (REC). Limite absoluto: 30 dias corridos, incluindo voos, conexões, fronteiras e deslocamentos. Status: **roteiro em desenvolvimento**. Nenhuma passagem, hospedagem ou excursão reservada.
 
 ## Sumário
 
