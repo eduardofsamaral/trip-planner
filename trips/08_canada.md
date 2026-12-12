@@ -695,7 +695,7 @@ A tabela de noites é a referência para a contagem: Montreal 4 + Quebec City 4 
 ### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
 #### Histórico de alterações
-- **12/12/2026 — aplicação editorial da Skill 1.33:** separadas as seções de atrações por cidade/região e gastronomia; movida a classificação de acesso/excursões para depois delas; renumeradas as seções seguintes e atualizados os links principais. Rotas, bases, noites e decisões preservadas. Galerias e fichas visuais seguem em revisão nesta rodada.
+- **12/12/2026 — aplicação editorial da Skill 1.33:** separadas as seções de atrações por cidade/região e gastronomia; movida a classificação de acesso/excursões para depois delas; renumeradas as seções seguintes e atualizados os links principais. Rotas, bases, noites e decisões preservadas. Galerias de abertura e imagens de atrações e culinária foram atualizadas; créditos e licenças foram registrados.
 **11/12/2026 — refinamento inicial:** o esboço de 7–12 dias foi desenvolvido em uma proposta de 9 noites no Canadá, com 4 noites em Montreal, 4 em Quebec City e 1 noite final em Montreal para proteger o voo de retorno por YUL. Mantida a decisão anterior de incluir as duas cidades na mesma viagem. Acrescentados bate-voltas viáveis, atrações, classificação de acesso A–E, roteiro diário, comparação sazonal, transporte ferroviário e urbano, análise preliminar de voos, documentação canadense para brasileiros, segurança, contatos de emergência, mapas, fontes e pendências. Outono/2027 foi indicado como hipótese de trabalho, não como decisão confirmada. Nenhuma passagem, hospedagem ou excursão foi reservada.
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
