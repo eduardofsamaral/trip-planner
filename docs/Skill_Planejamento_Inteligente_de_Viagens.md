@@ -75,7 +75,7 @@ Se faltar um dado essencial que impeça avançar, fazer uma pergunta objetiva po
 Para cada agrupamento:
 1. Listar países, regiões, cidades e atrações que justificam a viagem.
 2. Verificar se a combinação é coerente por geografia, transporte, fronteiras, sazonalidade e interesse.
-3. Estimar o tempo total realista, incluindo ida e volta desde Recife.
+3. Estimar o tempo total realista, incluindo ida e volta desde a origem configurada na seção 9.2.
 4. Se ultrapassar a duração máxima configurada na seção 9.2, ou ficar excessivamente corrido, dividir em viagens independentes.
 5. Considerar voos de entrada e saída por cidades diferentes (open jaw) quando reduzirem retorno desnecessário e forem operacionalmente razoáveis.
 6. Registrar no Atlas qualquer alteração de agrupamento, numeração, foco ou duração preliminar.
@@ -201,14 +201,14 @@ Não declarar um modal “melhor” só por ser mais rápido no trecho principal
 ### Etapa 6 — Montar o roteiro
 
 Construir nesta ordem:
-1. Entrada internacional desde Recife e chegada à primeira base.
+1. Entrada internacional desde a origem configurada na seção 9.2 e chegada à primeira base.
 2. Sequência geográfica contínua de cidades e noites, evitando repetir bases e cruzar a mesma região várias vezes. Antes de aceitar um retorno, testar open jaw, ligações ferroviárias/aéreas e cidades alternativas de entrada/saída.
 2a. **Exceção de conectividade:** se a região não tiver ligações frequentes/viáveis para o próximo destino ou se o aeroporto internacional relevante estiver concentrado numa cidade principal, permitir retorno estratégico. Dividir a estadia da cidade principal em bloco inicial e bloco final (ex.: Cairo → sul do Egito → Cairo), explicar a limitação de malha e evitar retornos intermediários adicionais.
 3. Passeios locais agrupados por região para reduzir deslocamentos repetidos.
 4. Museus e atrações com dias/horários específicos.
 5. Bate-voltas e excursões.
 6. Deslocamentos entre bases, com margem realista.
-7. Saída internacional e retorno a Recife.
+7. Saída internacional e retorno à origem configurada na seção 9.2.
 8. Dias de descanso, contingência e atividades opcionais.
 
 O roteiro dia a dia deve indicar manhã, tarde, noite, base/hospedagem e deslocamentos relevantes. Não sobrecarregar dias com atrações incompatíveis em distância, horário ou duração.
@@ -270,9 +270,9 @@ Apresentar faixa baixa/alta quando os preços forem incertos. Explicitar moeda, 
 
 **Nova regra obrigatória — estação/período alternativo e comparação sazonal:**
 - Somente viagens com **nota de completude igual ou superior a 7/10** devem apresentar dois cenários sazonais comparáveis: **período principal** e **período alternativo**. Abaixo de 7/10, não exigir nem produzir essa comparação; registrar apenas alertas sazonais indispensáveis à viabilidade, conforme a Etapa 4. O período principal preserva a decisão sazonal mais recente do usuário; não deve ser substituído automaticamente.
-- Selecionar a alternativa como a segunda janela mais adequada às atrações prioritárias, e não simplesmente como outra estação do calendário. Informar estação, meses/datas representativas, ano-base e duração porta a porta desde/para Recife. Aplicar também à alternativa a regra dos três meses da seção 1, salvo ano/datas expressamente aprovados pelo usuário.
+- Selecionar a alternativa como a segunda janela mais adequada às atrações prioritárias, e não simplesmente como outra estação do calendário. Informar estação, meses/datas representativas, ano-base e duração porta a porta desde/para a origem configurada na seção 9.2. Aplicar também à alternativa a regra dos três meses da seção 1, salvo ano/datas expressamente aprovados pelo usuário.
 - Comparar, destino por destino e atração por atração: clima (temperatura, chuva, umidade, neve e condições de trilhas/estradas), fenômenos sazonais (floração, folhagem, aurora, nível de água etc.), luz do dia, lotação, feriados/eventos, frequência e confiabilidade dos transportes, horários/fechamentos e riscos de interrupção. Indicar quais atrações ganham ou perdem valor em cada janela.
-- Comparar o orçamento com **escopo idêntico**: mesmos viajantes, duração, cidades/noites, padrão de conforto, bagagem, categorias, margem de contingência e origem/retorno REC. Abrir ao menos passagens internacionais, hospedagem, transporte interno, alimentação, atrações/excursões, seguro e total. Explicitar câmbio, data e fonte.
+- Comparar o orçamento com **escopo idêntico**: mesmos viajantes, duração, cidades/noites, padrão de conforto, bagagem, categorias, margem de contingência e origem/retorno configurados na seção 9.2. Abrir ao menos passagens internacionais, hospedagem, transporte interno, alimentação, atrações/excursões, seguro e total. Explicitar câmbio, data e fonte.
 - Não inventar tarifas futuras nem aplicar percentuais como se fossem cotações. Quando não houver preços observáveis para as duas janelas, apresentar uma **estimativa modelada** com a hipótese e o intervalo de variação identificados; separar valores observados de provisões e registrar o que depende de cotação real. Se nem uma faixa defensável puder ser construída, marcar a diferença como “não quantificável com os dados disponíveis” e explicar por quê.
 - Apresentar uma tabela de decisão com vantagens, desvantagens, risco sazonal, impacto financeiro estimado e recomendação. A conclusão deve dizer qual período oferece melhor equilíbrio e em que circunstância a alternativa seria preferível.
 - Quando a comparação sazonal for aplicável (completude >= 7/10), os dois cenários devem respeitar a duração máxima configurada na seção 9.2, ritmo confortável e as demais regras de transporte/vistos. Se a alternativa exigir mudar bases, noites ou rota, identificá-la como variante e não alterar o roteiro principal.
@@ -343,7 +343,7 @@ Ao concluir, informar exatamente quais arquivos foram alterados, o que mudou, o 
 
 Usar a ordem abaixo. Omitir uma seção somente quando ela for realmente inaplicável ao destino, sem deslocar as demais seções para uma ordem diferente. Não criar conteúdo fictício para preencher lacunas: registrar “a pesquisar” ou “a confirmar” dentro da seção correspondente. Se o documento ainda estiver incompleto, manter os títulos na ordem-padrão e identificar as lacunas.
 
-1. **Identificação da viagem** — título, objetivo, estado do planejamento, viajantes e premissas gerais; Recife (REC) como origem e retorno e limite de duração configurado na seção 9.2.
+1. **Identificação da viagem** — título, objetivo, estado do planejamento, viajantes e premissas gerais; origem e retorno configurados na seção 9.2 e limite de duração correspondente.
 2. **Rota e duração** — resumo do percurso, cidades de entrada/saída, duração porta a porta e configuração recomendada.
 3. **Época recomendada e comparativo sazonal** — janela principal, alternativas, clima, lotação, operação e impacto nos custos.
 4. **Cidades-base, noites e hospedagem por região** — sequência das bases, distribuição de noites, bairros/áreas candidatas e critérios práticos de hospedagem.
@@ -464,8 +464,8 @@ Os valores abaixo são padrões atuais do Planejador de Viagens, não regras uni
 
 | Parâmetro | Padrão atual | Regra de substituição |
 |---|---|---|
-| Origem e retorno | Recife (REC) | Pode ser substituído para uma viagem específica quando o usuário indicar; recalcular voos, conexões e duração porta a porta. |
-| Duração máxima | 30 dias corridos | Inclui saída, voos, conexões, deslocamentos internos e retorno à origem configurada; pode ser alterada explicitamente para uma viagem. |
+| Origem e retorno | Recife (REC) | Parâmetro editável por viagem; pode ser substituído mediante indicação explícita do usuário. Recalcular voos, conexões e duração porta a porta. |
+| Duração máxima | 30 dias corridos | Parâmetro editável por viagem; inclui saída, voos, conexões, deslocamentos internos e retorno à origem configurada. Pode ser alterado explicitamente pelo usuário. |
 | Prioridade de transporte | Transporte público primeiro | Priorizar trem, metrô, ônibus, ferry e caminhada; carro, táxi, transfer e excursão continuam elegíveis quando necessários ou claramente vantajosos, com justificativa. |
 | Estilo de exploração | Autônomo quando viável | Preservar liberdade de escolha e uso do tempo, sem excluir excursões necessárias ou úteis. |
 | Teto de bate-volta | Até 3 horas por sentido, porta a porta | Até 2h por sentido é a faixa preferencial; acima de 2h e até 3h é possível, porém cansativo, somente com tempo útil e logística adequados. Acima de 3h, avaliar pernoite ou parada de passagem. |
@@ -549,7 +549,7 @@ A última cidade turística não precisa ser a cidade de embarque internacional.
 - se a cidade tem aeroporto comercial regular ou apenas aeródromo/aviação geral;
 - aeroportos internacionais alternativos próximos e tempo porta a porta por transporte público;
 - frequência, horário e confiabilidade de trem/ônibus/shuttle até cada aeroporto;
-- conectividade para Recife (REC), número de escalas, bilhete único/proteção, bagagem e regras de visto de trânsito;
+- conectividade para a origem de retorno configurada, número de escalas, bilhete único/proteção, bagagem e regras de visto de trânsito;
 - tarifa total e risco de perder o voo em caso de atraso terrestre;
 - necessidade de uma última pernoite perto do aeroporto.
 
@@ -628,7 +628,7 @@ Uma alteração proposta em branch ou Pull Request não deve ser descrita como p
 
 ### 14.6 Aplicação contínua
 
-Estas regras são obrigatórias em todas as conversas e tarefas futuras deste projeto. A Skill define o procedimento operacional, enquanto as instruções permanentes do projeto e as decisões explícitas mais recentes do usuário continuam prevalecendo na hierarquia da seção 2. Não presumir que a Skill foi aplicada a uma tarefa se os arquivos e o fluxo não tiverem sido efetivamente consultados e seguidos.
+Estas regras são obrigatórias em todas as conversas e tarefas futuras deste projeto. A Skill e, especialmente, seus parâmetros configurados na seção 9.2 são a referência operacional que o projeto deve respeitar; alterações de parâmetros gerais ou exceções por viagem dependem de instrução explícita do usuário, conforme a hierarquia da seção 2. Não presumir que a Skill foi aplicada a uma tarefa se os arquivos e o fluxo não tiverem sido efetivamente consultados e seguidos.
 
 ---
 
@@ -636,7 +636,7 @@ Estas regras são obrigatórias em todas as conversas e tarefas futuras deste pr
 
 - **1.22 — 11/12/2026:** alinhada a Skill à parametrização configurável; removidas referências a bibliotecas externas de arquivos; definidos os intervalos de bate-volta recomendado (até 2h por sentido) e possível, porém cansativo (mais de 2h até 3h por sentido, com requisitos de tempo útil e logística); revista a comparação modal, com preferência pelo não aéreo quando a diferença porta a porta for de até 2h; condicionada a comparação sazonal completa à nota de completude mínima 7/10; estabelecido fluxo GitHub-only e atualização do painel por Pull Request.
 - **1.21 — 11/12/2026:** consolidação editorial das regras operacionais vigentes para estrutura dos roteiros, pesquisa, transporte, imagens externas, parâmetros configuráveis e controle documental no GitHub; as alterações desta revisão são discriminadas na versão 1.22.
-- **1.20 — 11/12/2026: detalhados os critérios operacionais de hospedagem: confirmação expressa de quarto e banheiro privativos dentro da unidade, localização avaliada por percurso real, segurança/limpeza e avaliações recentes, comodidades apenas quando úteis, adequação à estação, comparação de preço total com taxas e campos obrigatórios para shortlist. Reforçado que o orçamento deve ser revisto se opções compatíveis excederem a provisão, sem flexibilizar os requisitos do usuário.
+- **1.20 — 11/12/2026:** detalhados os critérios operacionais de hospedagem: confirmação expressa de quarto e banheiro privativos dentro da unidade, localização avaliada por percurso real, segurança/limpeza e avaliações recentes, comodidades apenas quando úteis, adequação à estação, comparação de preço total com taxas e campos obrigatórios para shortlist. Reforçado que o orçamento deve ser revisto se opções compatíveis excederem a provisão, sem flexibilizar os requisitos do usuário.
 - **1.19 — 11/12/2026:** definidos dois viajantes como padrão configurável para orçamentos e critérios gerais obrigatórios de hospedagem: localização prática, quarto e banheiro privativos, conforto e segurança como prioridades, sem luxo como padrão; previstas exceções justificadas para hospedagens experienciais, como Hakone, ryokan/onsen e resorts.
 - **1.18 — 11/12/2026:** reforçado o GitHub `main` como fonte única da verdade; estabelecidos consulta obrigatória antes de cada tarefa, branch + Pull Request, proibição de gravação direta na `main`, validação pós-integração e relatório de encerramento.
 - **1.17 — 11/12/2026:** consolidadas na linha principal as seções 9–13 da Skill 1.12 (parâmetros configuráveis, transporte público e classificação A–E, excursões, ordem de atualização, aeroporto de retorno e desmembramento de viagens), preservando as regras exclusivas da 1.16 sobre imagens externas, revisão manual de links e painel via `workflow_dispatch`. Definido o GitHub `main` como fonte oficial e operacional. O aditivo 1.11 deixa de ser fonte paralela por estar incorporado à Skill principal.
