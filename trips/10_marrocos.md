@@ -312,19 +312,41 @@ As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do d
 #### Marrakech e o circuito do Saara
 ![Pátio e arquitetura do Palácio Bahia, em Marrakech](https://commons.wikimedia.org/wiki/Special:FilePath/Bahia_Palace_001.jpg?width=960)
 
+**Contexto:** Conjunto palaciano de pátios e arquitetura marroquina, uma das visitas centrais da cidade; conferir horários e eventuais restrições.
+
+#### Dunas de Erg Chebbi — Saara
+
 ![Dunas de Erg Chebbi, próximas a Merzouga](https://commons.wikimedia.org/wiki/Special:FilePath/Erg_Chebbi.jpg?width=960)
+
+**Contexto:** Paisagem desértica da etapa compartilhada do Saara; a experiência depende do operador, do clima e do itinerário final do circuito.
 
 #### Fez, Meknes e Volubilis
 ![Vista da medina histórica de Fez](https://commons.wikimedia.org/wiki/Special:FilePath/Medina_of_Fez.jpg?width=960)
 
+**Contexto:** Centro histórico de grande densidade cultural e artesanal; explorar com orientação e atenção à navegação pelas ruas estreitas.
+
+#### Centro histórico de Meknes
+
 ![Paisagem urbana de Meknes](https://commons.wikimedia.org/wiki/Special:FilePath/Meknes_City.jpg?width=960)
 
+**Contexto:** Etapa patrimonial que pode complementar a visita a Fez, conforme o tempo e o transporte disponível.
+
+#### Sítio arqueológico de Volubilis
+
 ![Ruínas romanas de Volubilis, destino do bate-volta desde Fez](https://commons.wikimedia.org/wiki/Special:FilePath/Archaeological_site_Volubilis_in_Morocco.jpg?width=960)
+
+**Contexto:** Ruínas romanas previstas como bate-volta desde Fez; confirmar transporte, tempo de visita e condições de exposição ao sol.
 
 #### Rabat e Casablanca
 ![Kasbah dos Oudaias, em Rabat](https://commons.wikimedia.org/wiki/Special:FilePath/Morocco_-_Kasbah_of_the_Udayas.jpg?width=960)
 
+**Contexto:** Bairro histórico fortificado com vistas para o Atlântico; visita de ritmo tranquilo integrada ao centro de Rabat.
+
+#### Mesquita Hassan II — Casablanca
+
 ![Área externa da Mesquita Hassan II, em Casablanca](https://commons.wikimedia.org/wiki/Special:FilePath/The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg?width=960)
+
+**Contexto:** Principal visita monumental de Casablanca; verificar antecipadamente horários e condições para visitas guiadas ao interior.
 
 #### Créditos e licenças
 - **Palácio Bahia, Marrakech:** Adam Harangozó, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bahia_Palace_001.jpg), CC BY-SA 4.0.
@@ -339,11 +361,19 @@ As imagens não foram alteradas. CC BY requer atribuição; CC BY-SA também exi
 
 ### 10. Gastronomia e culinária local
 
+#### Tajine
+
 ![Tajine marroquino servido em recipiente tradicional](https://commons.wikimedia.org/wiki/Special:FilePath/Tajine.JPG?width=960)
+
+**Contexto:** Preparação cozida lentamente em recipiente tradicional; ingredientes e acompanhamentos variam por região e estabelecimento.
 
 *Imagem ilustrativa de tajine; ingredientes, acompanhamentos e temperos variam por região e estabelecimento. Fotografia de Anvar11, [origem](https://commons.wikimedia.org/wiki/File:Tajine.JPG), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
 
+#### Chá marroquino de hortelã
+
 ![Chá marroquino de hortelã servido em copo](https://commons.wikimedia.org/wiki/Special:FilePath/Moroccan_Mint_Tea.jpg?width=960)
+
+**Contexto:** Bebida associada à hospitalidade e ao convívio; a doçura e a forma de servir variam.
 
 *Imagem ilustrativa do chá de hortelã, associado à hospitalidade e ao convívio no Marrocos. Fotografia de Tola Akindipe, [origem](https://commons.wikimedia.org/wiki/File:Moroccan_Mint_Tea.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
