@@ -21,6 +21,8 @@ trip_name: "México — Yucatán"
 
 ## Sumário
 
+- [Mapa do grupo](#mapa-do-grupo)
+
 
 ---
 
