@@ -301,6 +301,16 @@ Esta seção complementa a distribuição de hospedagens. Os tempos são estimat
 
 ### 10. Gastronomia e culinária local
 
+![Pato laqueado de Beijing servido em restaurante local](https://commons.wikimedia.org/wiki/Special:FilePath/Peking_duck_by_Mr_Wabu_in_Beijing.jpg?width=960)
+
+*Imagem ilustrativa do pato laqueado, especialidade associada a Beijing; não identifica restaurante específico. Fotografia de Mr Wabu, [origem](https://commons.wikimedia.org/wiki/File:Peking_duck_by_Mr_Wabu_in_Beijing.jpg), licença CC BY-SA 2.0. Consulta: 12/12/2026.*
+
+![Mapo tofu, prato tradicional de Sichuan](https://commons.wikimedia.org/wiki/Special:FilePath/MapoTofu.jpg?width=960)
+
+*Imagem ilustrativa do mapo tofu, prato representativo da cozinha de Sichuan; ingredientes e nível de pimenta variam conforme a receita. Fotografia de Kevliuliu, [origem](https://commons.wikimedia.org/wiki/File:MapoTofu.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+
+
 - **Beijing:** pato laqueado (北京烤鸭), macarrão zhajiangmian e jianbing no café da manhã; são especialidades da capital e do norte. O pato costuma ser servido para compartilhar. [Beijing Municipal Government — A Taste of Beijing](https://english.beijing.gov.cn/consuminginbeijing/onedayinbeijing/abiteofbeijing/updatesofabiteofbeijing/202612/t20261207_4972731.html).
 - **Xi’an:** yangrou paomo (caldo de cordeiro com pão), roujiamo (pão recheado com carne) e biangbiang mian (macarrão largo); a cozinha local tem influência das tradições Hui e da Rota da Seda. [China Atlas — pratos regionais](https://thechinaatlas.com/en/what-to-eat-in-china).
 - **Chengdu:** mapo tofu, dan dan mian, wontons long chao shou e hotpot Sichuan; perguntar o nível de pimenta e dormência do sichuan pepper. [China Atlas — pratos regionais](https://thechinaatlas.com/en/what-to-eat-in-china).
