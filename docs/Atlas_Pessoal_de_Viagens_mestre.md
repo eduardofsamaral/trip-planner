@@ -2,7 +2,7 @@
 
 ## Catálogo de destinos e planejador de viagens futuras
 
-**Base de todas as viagens:** Recife -- Pernambuco, Brasil (REC)\
+**Origem padrão configurada na Skill:** Recife -- Pernambuco, Brasil (REC); parâmetro editável por viagem.\
 **Objetivo:** reunir destinos desejados, agrupar regiões que façam
 sentido na mesma viagem e organizar cidades-base, hospedagens, passeios,
 bate-voltas, museus, atrações e logística.
@@ -12,10 +12,7 @@ bate-voltas, museus, atrações e logística.
 > voos, vistos, condições de entrada, segurança, sazonalidade, horários
 > e disponibilidade antes de reservar.
 >
-> **Limite de duração:** nenhuma viagem deve ultrapassar 30 dias corridos,
-> contando saída de Recife, conexões, deslocamentos internos e retorno a
-> Recife. Quando um agrupamento não couber nesse limite com ritmo confortável,
-> dividi-lo em viagens independentes.
+> **Limite de duração:** aplicar o parâmetro configurado na Skill. O padrão atual é 30 dias corridos, contando saída, voos, conexões, deslocamentos internos e retorno à origem configurada. O valor pode ser alterado explicitamente para uma viagem. Se o agrupamento ultrapassar o limite vigente ou ficar excessivamente corrido, dividi-lo em viagens independentes.
 
 ------------------------------------------------------------------------
 
@@ -117,7 +114,7 @@ bate-voltas, museus, atrações e logística.
 
 # 01. Agrupamentos de viagens sugeridos
 
-Cada viagem possui agora um documento próprio, com roteiro, cidades-base, atrações, mapas, logística, extensões e fontes. Abra o documento individual pelo link correspondente. Todos os roteiros começam e terminam em Recife (REC), salvo revisão futura, e respeitam o limite máximo de 30 dias corridos.
+Cada viagem possui um documento próprio, com roteiro, cidades-base, atrações, mapas, logística, extensões e fontes. Abra o documento individual pelo link correspondente. Aplicar a cada roteiro os parâmetros vigentes na Skill: origem/retorno e duração máxima são configuráveis por viagem; os padrões atuais são Recife (REC) e 30 dias corridos porta a porta.
 
 ## Índice de documentos de viagem
 
@@ -154,7 +151,7 @@ Usar como premissa configurável **2 viajantes**, em padrão de conforto moderad
 ## Orientações gerais
 
 - Use as fichas padrão de cidade-base e atração deste documento mestre para aprofundar cada destino.
-- O transporte aéreo não tem prioridade automática: só recomendar avião quando cumprir os limiares objetivos de tempo porta a porta ou custo definidos na Skill de Planejamento Inteligente; comparar sempre com trem, ônibus e ferry.
+- Comparar os modais por duração porta a porta, custo, frequência, conforto, conexões e risco. Quando a diferença porta a porta for de até 2 horas, preferir transporte não aéreo se seguro e viável; quando superar 2 horas, avaliar a vantagem global do voo conforme a Skill.
 - Atualize o status da viagem no painel geral e o comparador de viagens neste documento.
 - Os documentos individuais apontam de volta para este mestre. Mantenha os arquivos na mesma pasta para que os links relativos funcionem.
 
@@ -296,12 +293,12 @@ Use uma ficha por atração que mereça planejamento individual.
 -   Estilo de viagem:
 -   Estação / clima desejado:
 
-### Voos internacionais --- sempre considerando Recife (REC)
+### Voos internacionais --- considerando a origem configurada na Skill (padrão atual: Recife/REC)
 
   Trecho                     Companhia   Data   Horário   Conexões   Preço   Status
   -------------------------- ----------- ------ --------- ---------- ------- --------
-  REC → destino de entrada                                                   
-  Destino final → REC                                                        
+  Origem configurada → destino de entrada                                                   
+  Destino final → origem configurada                                                        
 
 ### Sequência de cidades e hospedagens
 
@@ -368,7 +365,7 @@ abaixo como definitivas.
   China               24--27 dias Outono/2027;  Alta           Pesquisando
                                   folhagem; orçamento
                                   R$ 54,8–78,9 mil/2 pessoas;
-                                  máximo 30 dias desde REC
+                                  limite de duração configurado na Skill, desde a origem configurada
                                   Alternativas: Hong Kong/Macau
                                   ou Shanghai; testar cada
                                   modelo separadamente              
@@ -425,7 +422,7 @@ Atribua uma nota de 1 a 5 para cada critério:
 
   ------------------------------------------------------------------------------
   Viagem             Vontade        Custo   Facilidade Melhor época   Prioridade
-                                 estimado desde Recife      próxima        final
+                                 estimado desde a origem configurada      próxima        final
   ------------- ------------ ------------ ------------ ------------ ------------
   China                                                             
 
