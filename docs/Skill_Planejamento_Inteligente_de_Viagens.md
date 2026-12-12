@@ -345,7 +345,7 @@ Usar a ordem abaixo. Omitir uma seção somente quando ela for realmente inaplic
 
 1. **Identificação da viagem** — título, objetivo, estado do planejamento, viajantes e premissas gerais; origem e retorno configurados na seção 9.2 e limite de duração correspondente.
 2. **Rota e duração** — resumo do percurso, cidades de entrada/saída, duração porta a porta e configuração recomendada.
-3. **Época recomendada e comparativo sazonal** — janela principal, alternativas, clima, lotação, operação e impacto nos custos.
+3. **Época recomendada e comparativo sazonal (quando completude >= 7/10)** — janela principal, alternativas, clima, lotação, operação e impacto nos custos. Abaixo da nota mínima, registrar somente alertas sazonais indispensáveis e a pendência de comparação.
 4. **Cidades-base, noites e hospedagem por região** — sequência das bases, distribuição de noites, bairros/áreas candidatas e critérios práticos de hospedagem.
 5. **Bate-voltas por cidade-base** — imediatamente após cidades-base/noites, sem intercalar outra seção.
 6. **Atrações por modalidade de acesso e excursões específicas** — imediatamente após bate-voltas, com classificação A–E, acesso autônomo, serviço/excursão, tempo útil, custos/restrições e pendências quando aplicáveis.
