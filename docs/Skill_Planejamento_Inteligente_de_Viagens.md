@@ -316,7 +316,7 @@ Antes de considerar uma atualização concluída, verificar:
 - [ ] Ritmo confortável e quantidade de trocas de hospedagem razoável.
 - [ ] Rota contínua, sem repetição desnecessária de cidades; exceções justificadas pela conectividade.
 - [ ] Ano-base do orçamento derivado da janela recomendada e da regra dos três meses.
-- [ ] Se a a viagem atingir pelo menos 7/9 pontos nos critérios não sazonais, comparação entre período principal e alternativo, com datas/ano-base, clima/atrações, lotação/logística e orçamento de escopo idêntico; abaixo de 7/10, apenas alertas sazonais indispensáveis e pendência de comparação completa.
+- [ ] Se a viagem atingir pelo menos 7/9 pontos nos critérios não sazonais, comparar período principal e alternativo, com datas/ano-base, clima/atrações, lotação/logística e orçamento de escopo idêntico; abaixo desse limiar, registrar apenas alertas sazonais indispensáveis e a pendência da comparação completa.
 - [ ] Alternativa não substitui decisão principal nem é tratada como reserva; quando houver dois cenários, ambos respeitam a duração máxima configurada.
 - [ ] Quando os tempos porta a porta forem próximos (diferença de até 2h), preferir transporte não aéreo se seguro e viável; quando a diferença for maior, comparar custo, frequência, conforto, conexões, terminais e impacto no ritmo. Aplicar a regra de visto e o limite de conexões.
 - [ ] Cidades-base e bate-voltas avaliados por tempo porta a porta.
