@@ -313,6 +313,17 @@ A classificação é preliminar e baseada no roteiro e nas fontes já citadas; n
 
 ## Bloco C — Transformar em roteiro executável
 
+#### Gastronomia local por cidade ou região
+
+- **Tóquio:** monjayaki, fukagawa-meshi (arroz com mariscos) e sushi; há ampla oferta nacional, mas esses pratos têm associação local. [JNTO — Regional Specialities](https://www.japan.travel/en/au/experience/cuisine/regional-specialities/).
+- **Kanazawa:** jibuni (ensopado de pato), kaisen-don e frutos do mar sazonais do Mar do Japão; hanton rice e Kanazawa oden são opções casuais locais. [Visit Kanazawa — FAQ e especialidades](https://visitkanazawa.jp/en/faq/).
+- **Takayama e Shirakawa-go:** Hida beef, hoba miso (pasta de soja grelhada em folha de magnólia) e gohei-mochi; especialidades de montanha, com disponibilidade variável por estabelecimento.
+- **Kyoto:** yudofu, obanzai (pequenos pratos caseiros sazonais), yuba e wagashi; priorizar refeições sazonais e menus de tofu. [JNTO — Regional Specialities](https://www.japan.travel/en/au/experience/cuisine/regional-specialities/).
+- **Osaka:** takoyaki e okonomiyaki; pratos de rua e refeições informais associados à cidade. [JNTO — Local Cuisine in Western Japan](https://faq.japan-travel.jnto.go.jp/en/gastronomy/local-cuisine-western-japan/).
+- **Nagoya:** miso-katsu, miso-nikomi udon e kishimen; o hatcho miso é elemento marcante da cozinha regional. [JNTO — Local Cuisine in Western Japan](https://faq.japan-travel.jnto.go.jp/en/gastronomy/local-cuisine-western-japan/).
+- **Nara, Hiroshima/Miyajima e Hakone/Kawaguchiko:** buscar kakinoha-zushi e persimmon leaf sushi em Nara; okonomiyaki estilo Hiroshima e ostras na região de Hiroshima/Miyajima; soba, tofu e pratos de ryokan na região de Hakone/Fuji. A oferta específica deve ser confirmada no menu do estabelecimento escolhido.
+- **Nota prática:** verificar ingredientes de caldos dashi, molho de soja, missô e frutos do mar quando houver alergias ou restrições; a presença de um prato regional não garante que todos os restaurantes o sirvam.
+
 ### 11. Roteiro diário de referência
 
 #### Roteiro diário de referência
