@@ -110,16 +110,52 @@ As frequências acima são referências do calendário publicado pela Icelandair
 | **D — Noruega + Islândia** | REC → OSL → Tromsø; OSL–KEF; Islândia; KEF → hub → REC | OSL é uma ligação natural entre Tromsø e KEF, permitindo open jaw. | Mais voos e risco de conexão; dimensionar noites para não reduzir excessivamente as oportunidades de aurora. |
 | **E — Finlândia + Islândia** | REC → HEL → Lapônia; HEL–KEF; Islândia; KEF → hub → REC | HEL permite combinar Lapônia e Islândia com ligações diretas a KEF. | É necessário comparar se a combinação cabe em ritmo confortável e no limite de 30 dias porta a porta. |
 
-**Não há decisão de agrupamento neste momento.** Os modelos A, B e C devem ser comparados primeiro como viagens independentes. D e E são cenários de combinação, não recomendações fechadas.
+**Decisão de agrupamento atualizada:** Noruega (Oslo/Tromsø), Islândia e Lapônia finlandesa integram uma única viagem. A sequência abaixo é a hipótese de trabalho; bases, número de noites e ordem final ainda dependem dos horários sazonais.
 
-## 4. Critérios para a próxima rodada
+## 4. Sequência integrada em avaliação
+
+**Rota-base proposta:** Recife (REC) → Oslo (OSL) → Tromsø (TOS) → Keflavík (KEF) / Islândia → Helsinki (HEL) → Lapônia finlandesa → Helsinki (HEL) → Recife (REC).
+
+| Etapa | Base / deslocamento | Papel no roteiro | Avaliação logística |
+|---|---|---|---|
+| 1 | **Oslo** | Entrada europeia, adaptação ao fuso e visita urbana curta | REC–OSL exige conexão. OSL–TOS tem vários voos diretos por dia, com cerca de 1h50–2h. Considerar 1–2 noites em Oslo, ou apenas pernoite técnico se os voos favorecerem. |
+| 2 | **Tromsø** | Base norueguesa para aurora e experiências árticas | Reservar cerca de 4 noites como hipótese inicial. Não há trem para Tromsø; chegada/saída principal por avião. |
+| 3 | **Islândia** | Segunda grande região de aurora e paisagens | A Icelandair publicou TOS–KEF direto 2 vezes por semana no calendário 2026/27, sazonal de 23/10/2026 a 05/04/2027. A rota é o principal facilitador da sequência, mas as datas precisam coincidir com os dias de operação. Estudar 4–5 noites, inicialmente com Reykjavík como base logística e excursões flexíveis; avaliar uma segunda base somente se o tempo total permitir. |
+| 4 | **Helsinki (conexão)** | Entrada/saída da Lapônia após a Islândia | KEF–HEL tem voo direto publicado durante todo o ano (9 frequências semanais na programação 2026/27). Não precisa virar uma estadia longa nesta passagem; evitar conexão apertada se os bilhetes forem separados. |
+| 5 | **Lapônia finlandesa** | Base de natureza, neve e aurora | Rovaniemi é a opção inicial mais simples para conexão aérea e ferroviária. A Visit Rovaniemi lista HEL–RVN diário e TOS–RVN sazonal no inverno; a alternativa de ônibus Tromsø–Rovaniemi leva cerca de 10,5h e inclui troca em Kilpisjärvi. Estudar 4–5 noites em Rovaniemi ou comparar Saariselkä/Inari se a prioridade for uma base mais ao norte. |
+| 6 | **Helsinki** | Encerramento da viagem e voo de retorno | Voltar de Rovaniemi a Helsinki por voo direto ou trem noturno. O trem noturno permite cabine privativa e evita deslocamento diurno longo; confirmar horários e custo na data. Reservar 1–2 noites conforme horário do voo internacional. |
+
+### Comparação das duas maneiras de encaixar a Lapônia
+
+- **Ordem principal — Islândia antes da Lapônia:** Tromsø → voo direto TOS–KEF → Islândia → voo KEF–HEL → Rovaniemi/Lapônia → Helsinki. É a sequência mais coerente com a ideia de visitar a Islândia a partir de Tromsø e depois avançar para a Finlândia. Depende de alinhar a partida TOS–KEF (apenas duas vezes por semana na programação 2026/27).
+- **Alternativa — Lapônia antes da Islândia:** Tromsø → Rovaniemi por voo sazonal direto (quando operado) ou ônibus de aproximadamente 10,5h → Helsinki → KEF → Islândia → retorno internacional via hub europeu. Pode funcionar melhor se o voo TOS–KEF não casar com as datas, mas deixa a Islândia para o fim e muda a cidade de saída internacional.
+- **Ônibus Tromsø–Rovaniemi:** alternativa terrestre real, não um bate-volta. A viagem publicada dura cerca de 10,5h, com troca de veículo em Kilpisjärvi e transferência de bagagens pelos passageiros; não é a primeira escolha se houver voo direto adequado.
+- **Lofoten:** permanece opcional e não está incluída na rota-base. Acrescentá-la exigiria noites e deslocamentos extras desde Tromsø; avaliar somente depois de fechar as três regiões principais.
+
+### Distribuição inicial de noites — cenário para testar, não decisão
+
+| Região | Noites preliminares |
+|---|---:|
+| Oslo | 1–2 |
+| Tromsø | 4 |
+| Islândia | 4–5 |
+| Lapônia finlandesa | 4–5 |
+| Helsinki | 1–2 |
+| **Total no destino** | **14–18** |
+
+O total acima é uma primeira estrutura de ritmo, não orçamento nem calendário confirmado. Com os voos desde/para Recife, conexões e eventuais pernoites técnicos, testar cenário de aproximadamente 18–23 dias porta a porta. Manter margem para atrasos e mau tempo e nunca ultrapassar 30 dias corridos.
+
+## 5. Critérios para a próxima rodada
 
 1. Definir a janela do ano e comparar setembro/outubro, novembro/dezembro e janeiro/março, considerando escuridão, clima, neve, atividades diurnas e custo.
 2. Simular REC–HEL, REC–OSL e REC–KEF com datas equivalentes, incluindo opções via LIS, MAD, CPH, AMS, FRA e CDG.
 3. Comparar bilhetes protegidos e multicidades, duração porta a porta, número de escalas, frequência, bagagem, pernoites técnicos e risco de conexão.
 4. Para a Islândia, comparar Reykjavík/Reykjanes, sul/sudeste e norte/Mývatn; para a Noruega, Tromsø versus eventual extensão a Lofoten; para a Finlândia, Rovaniemi versus Saariselkä/Inari.
-5. Montar roteiros independentes e, em seguida, testar se Noruega–Islândia ou Finlândia–Islândia melhora a logística sem comprometer o ritmo.
-6. Manter a estimativa inicial de 8–12 dias apenas como referência provisória. Qualquer combinação será recalculada para respeitar o limite absoluto de 30 dias desde Recife.
+5. Validar se o voo direto TOS–KEF opera nas datas pretendidas e alinhar os dias de permanência em Tromsø.
+6. Comparar a rota principal com a alternativa Tromsø–Rovaniemi por voo ou ônibus antes da Islândia.
+7. Definir se a Lapônia será Rovaniemi ou uma base mais ao norte (Saariselkä/Inari), e calcular transfer terrestre.
+8. Simular bilhetes multicidades REC–OSL e HEL–REC, além das pernas europeias, incluindo bagagem, conexões protegidas e pernoites técnicos.
+9. Fechar calendário porta a porta com margem operacional, respeitando o máximo de 30 dias desde Recife.
 
 ## 5. Fontes consultadas nesta rodada
 
@@ -127,7 +163,9 @@ As frequências acima são referências do calendário publicado pela Icelandair
 - Icelandair — calendário de rotas 2026/27 e frequências publicadas: https://www.icelandair.com/flights/campaign/destinations-schedule/
 - FlightConnections — rotas de Recife para Lisboa, Madri, Helsinki e Oslo; referências de malha consultadas em dezembro de 2026: https://www.flightconnections.com/flights-from-recife-rec ; https://www.flightconnections.com/flights-from-rec-to-hel ; https://www.flightconnections.com/pt/voos-de-rec-para-osl
 - Visit Finland — acesso à Lapônia e conexões de Helsinki para Rovaniemi: https://www.visitfinland.com/en/articles/guide-to-eastern-lapland-and-rovaniemi-region/
-- Visit Rovaniemi — voos para Rovaniemi e ligações com Helsinki: https://www.visitrovaniemi.fi/plan/getting-here/flights-to-rovaniemi/
+- Visit Rovaniemi — voos para Rovaniemi, ligações com Helsinki e operação sazonal Tromsø–Rovaniemi: https://www.visitrovaniemi.fi/plan/getting-here/flights-to-rovaniemi/
+- Visit Tromsø — ônibus sazonal Tromsø–Rovaniemi e conexões árticas: https://www.visittromso.no/bus-between-tromso-and-rovaniemi ; https://www.visittromso.no/getting-around/arctic-route
+- VR Finland — trens noturnos Helsinki–Rovaniemi e cabines: https://www.vr.fi/en/night-trains
 - Visit Iceland — temporada e condições para observação da aurora: https://www.visiticeland.com/article/northern-lights-in-iceland/ ; https://www.visiticeland.com/the-auroras/
 - Visit North Iceland — região de Akureyri e acesso ao norte da Islândia: https://www.northiceland.is/en/experiences/winter-magic-in-north-iceland
 - Estudo de cobertura histórica de nuvens na Islândia, atualizado em 19/11/2026 (fonte secundária; usar como comparação climática, não como previsão): https://guidetoiceland.is/the-northern-lights/icelands-clearest-skies-the-best-regions-for-northern-lights
