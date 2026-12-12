@@ -1,6 +1,6 @@
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.27  
+**Versão:** 1.28  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -44,7 +44,7 @@ Aplicar o princípio de **um único local principal de manutenção por informa�
 
 | Tipo de informação | Local principal | O que os demais documentos podem repetir |
 |---|---|---|
-| Regras, parâmetros gerais, critérios e procedimentos | Esta Skill | Resumo curto ou link, sem reproduzir o texto integral |
+| Regras, parâmetros gerais, critérios e procedimentos de planejamento | Esta Skill | Resumo curto ou link, sem reproduzir o texto integral |\n| Catálogo de atrações, classificação, preços, acesso e pagamentos por cidade | [Skill — Guia de Atrações por Cidade](./Skill_Guia_de_Atracoes_por_Cidade.md) | Seleção e síntese no roteiro, com fonte e data; não duplicar o catálogo completo |\n| Gastronomia local, pratos, ingredientes, alergênicos, restaurantes, preços e pagamentos | [Skill — Guia de Gastronomia Local](./Skill_Guia_de_Gastronomia_Local.md) | Seleção e síntese no roteiro, com fonte e data; não duplicar o catálogo completo |
 | Índice de viagens, estado geral, agrupamentos e decisões estruturais transversais | Atlas mestre | Referência ou resumo de navegação |
 | Rota, cidades-base, noites, atrações, transportes, hospedagem, custos, vistos, segurança, contatos, mapas, fontes e pendências específicas | Documento individual da viagem | No Atlas, somente o foco, estado e decisões estruturais indispensáveis |
 | Navegação, estrutura do repositório e instruções rápidas | README | Links para os documentos oficiais |
@@ -672,6 +672,46 @@ Uma alteração proposta em branch ou Pull Request não deve ser descrita como p
 ### 14.6 Aplicação contínua
 
 Estas regras são obrigatórias em todas as conversas e tarefas futuras deste projeto. A Skill e, especialmente, seus parâmetros configurados na seção 9.2 são a referência operacional que o projeto deve respeitar; alterações de parâmetros gerais ou exceções por viagem dependem de instrução explícita do usuário, conforme a hierarquia da seção 2. Não presumir que a Skill foi aplicada a uma tarefa se os arquivos e o fluxo não tiverem sido efetivamente consultados e seguidos.
+
+---
+
+## 15. Uso das Skills complementares de cidade
+
+Duas Skills independentes podem apoiar pesquisas de destino, mesmo quando não houver uma viagem em planejamento:
+
+- **[Guia de Atrações por Cidade](./Skill_Guia_de_Atracoes_por_Cidade.md):** pesquisa monumentos, museus, patrimônio, arquitetura, parques, bairros, ruas e experiências; classifica relevância, região, distância do centro, duração, preços, horários, acessibilidade, reservas e meios de pagamento.
+- **[Guia de Gastronomia Local](./Skill_Guia_de_Gastronomia_Local.md):** pesquisa pratos e bebidas representativos, origem, ingredientes, preparo, momento de consumo, sazonalidade, alergênicos, restrições alimentares e estabelecimentos que comprovadamente oferecem cada item; inclui preços e meios de pagamento.
+
+### 15.1 Quando utilizar
+
+1. Acionar a Skill de Atrações quando o usuário solicitar o que visitar, atrações de uma cidade, patrimônio, museus, parques, bairros ou experiências culturais.
+2. Acionar a Skill de Gastronomia quando o usuário solicitar comidas típicas, pratos locais, ingredientes, alergênicos, restaurantes ou onde experimentar especialidades.
+3. As duas podem ser usadas em conjunto quando a pesquisa abranger atrações e gastronomia.
+4. Não exigir essas pesquisas em toda viagem. Aplicá-las quando agregarem valor ao objetivo, ao tempo disponível e aos interesses informados.
+5. Essas Skills podem ser utilizadas isoladamente, sem criar ou alterar uma viagem no Atlas.
+
+### 15.2 Integração com o roteiro
+
+Ao aproveitar seus resultados em um documento individual:
+- selecionar atrações e refeições coerentes com interesses, localização, dias disponíveis e ritmo confortável;
+- agrupar visitas e refeições por região sem transformar proximidade geográfica em promessa de deslocamento fácil;
+- preservar a distinção entre recomendação, opção e decisão aprovada;
+- registrar no roteiro os dados operacionais relevantes, a fonte e a data da consulta, sem copiar catálogos completos;
+- revalidar horários, preços, menus, disponibilidade, reservas e meios de pagamento na etapa de preparação e antes da visita;
+- não considerar um restaurante confirmado para determinado prato sem evidência específica de menu;
+- não assumir que um meio de pagamento é aceito por um estabelecimento com base apenas no costume do país ou na aceitação por outros locais.
+
+### 15.3 Padrão comum de confiabilidade
+
+As três Skills devem usar estados claros:
+- **Confirmado:** sustentado por fonte oficial ou fonte primária atual e específica.
+- **Estimado:** aproximação fundamentada, identificada como tal, com método e data quando aplicável.
+- **Não confirmado:** informação encontrada, mas insuficientemente validada ou com divergência entre fontes.
+- **Não encontrado:** pesquisa não localizou informação confiável; não substituir por suposição.
+
+Para preços, manter sempre a moeda local como referência principal. Para meios de pagamento, pesquisar a atração ou o estabelecimento específico; não inferir bandeiras, cartões, pagamento por aproximação ou carteiras digitais a partir de informações gerais do país. Quando não houver confirmação, indicar “não confirmado” ou “não encontrado” e recomendar contato direto se a informação for decisiva.
+
+A Skill de planejamento continua responsável pela decisão de incluir atrações e refeições, organizar deslocamentos, controlar duração e orçamento e manter os documentos do projeto. As Skills complementares são fontes metodológicas de pesquisa, não substituem essas decisões.
 
 ---
 
