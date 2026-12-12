@@ -101,7 +101,7 @@ Esta seção complementa a distribuição de hospedagens. Os tempos são estimat
 | **Zhangjiajie** | Furong Ancient Town | Arquitetura tradicional Tujia, casas sobre palafitas, cachoeira e núcleo histórico iluminado | Trem direto: 23–30 min + 10–15 min de táxi/transfer da estação à cidade antiga; estimar **1h–1h30 porta a porta** desde hotel central, por sentido | **Recomendado — meio dia longo/tarde e início da noite.** Já faz parte do roteiro. Comprar ida e volta com antecedência e conferir o último trem; sair da cidade antiga 75–90 min antes do embarque de retorno. |
 | **Hong Kong (somente no Modelo A ou B)** | Macau | Centro Histórico, herança luso-chinesa, templos e arquitetura | Ferry: cerca de 60 min entre terminais, mais acesso urbano, imigração e espera; estimar **1h30–2h porta a porta** por sentido | **Recomendado apenas se Hong Kong for escolhida como base.** É uma alternativa de roteiro, não parte da viagem continental principal. Confirmar último ferry, formalidades de fronteira e regras de entrada para brasileiros. |
 
-### Destinos que não devem ser transformados em bate-voltas neste roteiro
+### Destinos que não devem ser visitados como bate-volta desde outras cidades-base
 
 - **Huanglong e Jiuzhaigou:** não fazer desde Chengdu. Manter três noites em Pengfeng, na região de Jiuzhaigou. Jiuzhaigou ocupa um dia inteiro; Huanglong será um bate-volta possível, porém cansativo, com MPV privativo desde Pengfeng. As duas visitas ficam em dias separados e sem troca de hospedagem.
 - **Chongqing:** é cidade-base final, não excursão desde Zhangjiajie.
