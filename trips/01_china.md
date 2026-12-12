@@ -306,21 +306,49 @@ Esta seção complementa a distribuição de hospedagens. Os tempos são estimat
 As imagens são referências visuais dos lugares incluídos no roteiro e não representam condições garantidas de clima, folhagem ou lotação nas datas futuras.
 
 ### Beijing e Grande Muralha
+#### Cidade Proibida — Beijing
+
 ![Cidade Proibida em Beijing, exemplo da arquitetura imperial chinesa](https://commons.wikimedia.org/wiki/Special:FilePath/Forbidden_City_Beijing_China.jpg?width=960)
+
+**Contexto:** O eixo imperial é uma das visitas centrais da capital; combinar a área palaciana com o entorno histórico e conferir previamente a reserva e as regras de entrada.
+
+#### Grande Muralha — Mutianyu
 
 ![Grande Muralha em Mutianyu, uma das excursões previstas desde Beijing](https://commons.wikimedia.org/wiki/Special:FilePath/67054-The-Great-Wall%2C_Mutianyu.jpg?width=960)
 
+**Contexto:** Bate-volta de dia inteiro desde Beijing. O trecho escolhido permite organizar a visita com transporte de acesso e serviços locais, sujeitos à confirmação.
+
 ### Xi’an e Chengdu
+#### Exército de Terracota — Xi’an
+
 ![Guerreiros de Terracota em Xi’an](https://commons.wikimedia.org/wiki/Special:FilePath/Xi'an_-_China_-_Terracotta_Army_01.jpg?width=960)
+
+**Contexto:** Atração principal da etapa de Xi’an; reservar tempo para o complexo arqueológico e validar ingresso e transporte até o sítio.
+
+#### Centro de conservação de pandas — Chengdu
 
 ![Panda-gigante na região de Chengdu](https://commons.wikimedia.org/wiki/Special:FilePath/Chengdu_Giant_panda.jpg?width=960)
 
+**Contexto:** Experiência de natureza e conservação prevista para Chengdu; a visita costuma ser mais produtiva no período da manhã, com horários a reconfirmar.
+
 ### Jiuzhaigou, Zhangjiajie e Chongqing
+#### Parque Nacional de Jiuzhaigou
+
 ![Lago na região cênica de Jiuzhaigou](https://commons.wikimedia.org/wiki/Special:FilePath/Lake_in_Jiuzhaigou.jpg?width=960)
+
+**Contexto:** Dia inteiro dedicado aos lagos e trilhas do parque, com circulação interna nos ônibus autorizados e condições sujeitas ao clima.
+
+#### Parque Nacional de Zhangjiajie
 
 ![Pilares de arenito no Parque Nacional de Zhangjiajie](https://commons.wikimedia.org/wiki/Special:FilePath/Zhangjiajie_National_Forest_Park.jpg?width=960)
 
+**Contexto:** Paisagens de pilares de arenito e circuitos internos; distribuir os setores em mais de um dia, sem concentrar tudo em uma única visita.
+
+#### Hongyadong — Chongqing
+
 ![Hongyadong iluminado à noite em Chongqing](https://commons.wikimedia.org/wiki/Special:FilePath/Hongyadong_night_lights_Chongqing.jpg?width=960)
+
+**Contexto:** Marco urbano e visual da etapa final; encaixar com mirantes e bairros próximos, considerando o relevo e os deslocamentos na cidade.
 
 ### Créditos e licenças
 - **Cidade Proibida, Beijing:** Philip Nalangan, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Forbidden_City_Beijing_China.jpg), CC BY 4.0.
@@ -335,11 +363,19 @@ As imagens não foram alteradas. As licenças CC BY exigem atribuição; CC BY-S
 
 ### 10. Gastronomia e culinária local
 
+#### Pato laqueado de Beijing
+
 ![Pato laqueado de Beijing servido em restaurante local](https://commons.wikimedia.org/wiki/Special:FilePath/Peking_duck_by_Mr_Wabu_in_Beijing.jpg?width=960)
+
+**Contexto:** Especialidade associada à capital, geralmente servida para compartilhar. A fotografia ilustra o prato, não um restaurante recomendado.
 
 *Imagem ilustrativa do pato laqueado, especialidade associada a Beijing; não identifica restaurante específico. Fotografia de Mr Wabu, [origem](https://commons.wikimedia.org/wiki/File:Peking_duck_by_Mr_Wabu_in_Beijing.jpg), licença CC BY-SA 2.0. Consulta: 12/12/2026.*
 
+#### Mapo tofu — Sichuan
+
 ![Mapo tofu, prato tradicional de Sichuan](https://commons.wikimedia.org/wiki/Special:FilePath/MapoTofu.jpg?width=960)
+
+**Contexto:** Prato de tofu com molho condimentado, representativo da cozinha de Sichuan; perguntar sobre pimenta e dormência do sichuan pepper.
 
 *Imagem ilustrativa do mapo tofu, prato representativo da cozinha de Sichuan; ingredientes e nível de pimenta variam conforme a receita. Fotografia de Kevliuliu, [origem](https://commons.wikimedia.org/wiki/File:MapoTofu.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
