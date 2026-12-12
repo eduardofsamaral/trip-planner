@@ -78,6 +78,11 @@ def flight_section_has_iata_code(markdown):
             return True
     return False
 
+def seasonal_comparison_eligible(checks):
+    """Elegibilidade sazonal: pelo menos 7 dos 9 critérios não sazonais."""
+    return sum(value for key, value in checks.items() if key != "sazonalidade") >= 7
+
+
 def evaluate_criteria(markdown):
     def heading(pattern):
         return re.search(rf"^#{{1,4}}\s.*(?:{pattern})", markdown, re.I | re.M) is not None
@@ -120,7 +125,7 @@ def load_trips(root=ROOT):
         seen.add(trip_id)
         checks = evaluate_criteria(markdown)
         score = sum(checks.values())
-        seasonal_eligible = sum(value for key, value in checks.items() if key != "sazonalidade") >= 7
+        seasonal_eligible = seasonal_comparison_eligible(checks)
         trips.append({
             "id": trip_id, "name": metadata["trip_name"],
             "file": str(path.relative_to(root)), "checks": checks,
@@ -183,7 +188,8 @@ def render_svg(trips, generated_on=None):
     ]
     for trip in trips:
         name_lines = wrap_text(trip["name"], 28)
-        missing = "Pendências: " + (", ".join(trip["missing"]) if trip["missing"] else "nenhuma")
+        seasonal_note = "comparativo sazonal elegível" if trip["seasonal_eligible"] else "comparativo sazonal pendente (<7/9 critérios não sazonais)"
+        missing = "Pendências: " + (", ".join(trip["missing"]) if trip["missing"] else "nenhuma") + " · " + seasonal_note
         missing_lines = wrap_text(missing, 75)
         row_h = max(50, max(len(name_lines), len(missing_lines)) * 17 + 18)
         color = COLORS[trip["level"]]
