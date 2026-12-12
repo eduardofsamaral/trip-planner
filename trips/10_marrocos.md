@@ -304,6 +304,16 @@ Valores e pendências de ingressos estão na seção 11.
 
 ### 10. Gastronomia e culinária local
 
+![Tajine marroquino servido em recipiente tradicional](https://commons.wikimedia.org/wiki/Special:FilePath/Tajine.JPG?width=960)
+
+*Imagem ilustrativa de tajine; ingredientes, acompanhamentos e temperos variam por região e estabelecimento. Fotografia de Anvar11, [origem](https://commons.wikimedia.org/wiki/File:Tajine.JPG), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
+
+![Chá marroquino de hortelã servido em copo](https://commons.wikimedia.org/wiki/Special:FilePath/Moroccan_Mint_Tea.jpg?width=960)
+
+*Imagem ilustrativa do chá de hortelã, associado à hospitalidade e ao convívio no Marrocos. Fotografia de Tola Akindipe, [origem](https://commons.wikimedia.org/wiki/File:Moroccan_Mint_Tea.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+
+
 - **Marrakech:** tanjia marrakchia (carne cozida lentamente em recipiente de barro), tajine, pastilla, harira e chá de hortelã; tanjia é uma especialidade especialmente associada a Marrakech. [Visit Morocco — Food & Drinks](https://www.visitmorocco.com/en/travel-info/food-drinks).
 - **Atlas e Saara:** tajines de cordeiro/frango e legumes, pão assado localmente, cuscuz e chá; a oferta depende do alojamento e do operador do circuito, devendo ser confirmada no pacote.
 - **Fez:** pastilla, bissara, harira, cuscuz e doces de amêndoa; a medina concentra tradições culinárias variadas, sem que um restaurante específico esteja aprovado.
