@@ -18,7 +18,6 @@ trip_name: "Japão"
 - **Viagem:** Japão.
 - **Estado:** Documento individual do Atlas Pessoal de Viagens. Status: Pesquisando / roteiro em estruturação. A separação do Japão e da Coreia do Sul foi solicitada; cidades e sequência abaixo são propostas de planejamento, não reservas.
 - **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
-- **Duração registrada:** **Origem e retorno:** Recife (REC). **Limite absoluto:** 30 dias corridos, incluindo voos, conexões, deslocamentos internos e retorno a Recife.
 
 ## Sumário
 
