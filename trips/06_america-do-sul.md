@@ -21,6 +21,10 @@ trip_name: "América do Sul"
 
 ## Sumário
 
+- [Mapas do grupo](#mapas-do-grupo)
+- [6A. Atacama e Peru](#6a-atacama-e-peru)
+- [6B. Patagônia argentina](#6b-patagônia-argentina)
+
 
 ---
 
