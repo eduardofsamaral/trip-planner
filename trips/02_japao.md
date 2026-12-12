@@ -401,35 +401,79 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 ### Tóquio e Monte Fuji
 
+#### Panorama de Tóquio — Tokyo Skytree
+
 ![Panorama de Tóquio visto do Tokyo Skytree](https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo_skyline_seen_from_Tokyo_Skytree.jpg?width=960)
+
+**Contexto:** Mirante urbano para compreender a escala da metrópole; a visita depende de ingresso, visibilidade e condições de operação.
+
+#### Monte Fuji — Arakurayama Sengen Park
 
 ![Monte Fuji visto do Arakurayama Sengen Park, em Fujiyoshida](https://commons.wikimedia.org/wiki/Special:FilePath/View_towards_Mount_Fuji_from_Arakurayama_Sengen_Park_in_Fujiyoshida%2C_Yamanashi%2C_Japan%2C_2024_May_-_2.jpg?width=960)
 
+**Contexto:** Ponto panorâmico em Fujiyoshida, condicionado à visibilidade do Fuji e ao esforço de subida; tratar como experiência sazonal e climática.
+
 ### Nagoya — parada entre Hakone e os Alpes Japoneses
+
+#### Castelo de Nagoya
 
 ![Castelo de Nagoya](https://commons.wikimedia.org/wiki/Special:FilePath/Nagoya_castle.jpg?width=960)
 
+**Contexto:** Parada cultural entre as etapas do roteiro; confirmar áreas abertas ao público, horários e eventuais obras antes da visita.
+
 ### Hakone e Alpes Japoneses
+
+#### Lago Ashi e torii de Hakone
 
 ![Torii junto ao lago Ashi, em Hakone](https://commons.wikimedia.org/wiki/Special:FilePath/Hakone_Ashi_Lake_Torii.jpg?width=960)
 
+**Contexto:** Paisagem lacustre e santuário, integrada ao circuito de Hakone; a ordem da visita depende de barcos, clima e transporte local.
+
+#### Centro histórico de Takayama
+
 ![Centro histórico de Takayama](https://commons.wikimedia.org/wiki/Special:FilePath/Takayama_Altstadt_01.jpg?width=960)
+
+**Contexto:** Ruas tradicionais e arquitetura de madeira no núcleo antigo; explorar a pé e ajustar o tempo conforme mercados e museus abertos.
+
+#### Vila tradicional de Shirakawa-go
 
 ![Vista panorâmica da vila tradicional de Shirakawa-go](https://commons.wikimedia.org/wiki/Special:FilePath/Shirakawa-go_Full_view.jpg?width=960)
 
+**Contexto:** Paisagem de casas gassho-zukuri; encaixar como parada entre Takayama e Kanazawa, com horários de ônibus e bagagem confirmados.
+
 ### Hokuriku, Kyoto e Nara
+
+#### Jardim Kenrokuen — Kanazawa
 
 ![Jardim Kenrokuen, em Kanazawa](https://commons.wikimedia.org/wiki/Special:FilePath/Kanazawa%2C_Kenroku-en_gardens.jpg?width=960)
 
+**Contexto:** Jardim histórico prioritário em Kanazawa; a experiência varia com a estação e com o estado dos jardins.
+
+#### Templo Kiyomizu-dera — Kyoto
+
 ![Templo Kiyomizu-dera em cenário de outono, Kyoto](https://commons.wikimedia.org/wiki/Special:FilePath/Kiyomizudera_autumn.jpg?width=960)
+
+**Contexto:** Templo emblemático da cidade, com mirante e conjunto histórico; conferir lotação, horários e condições de acesso.
+
+#### Parque de Nara
 
 ![Parque de Nara com folhagem de outono](https://commons.wikimedia.org/wiki/Special:FilePath/Nara_Park%2C_November_2016.jpg?width=960)
 
+**Contexto:** Área verde e cultural do bate-volta desde Kyoto; combinar com o patrimônio do entorno e respeitar as regras de interação com os animais.
+
 ### Hiroshima e Osaka
+
+#### Domo da Paz — Hiroshima
 
 ![Domo da Paz de Hiroshima](https://commons.wikimedia.org/wiki/Special:FilePath/Hiroshima_peace_dome.jpg?width=960)
 
+**Contexto:** Memorial central da visita a Hiroshima; reservar tempo para o parque e o museu, conforme interesse e ritmo.
+
+#### Castelo de Osaka
+
 ![Castelo de Osaka](https://commons.wikimedia.org/wiki/Special:FilePath/Osaka_Castle%2C_Osaka%2C_Japan.jpg?width=960)
+
+**Contexto:** Marco histórico e parque urbano; confirmar a programação do interior e combinar com outros pontos da cidade por proximidade.
 
 ### Créditos e licenças das fotografias
 
@@ -449,11 +493,19 @@ As licenças CC BY exigem atribuição; as licenças CC BY-SA também exigem que
 
 ### 10. Gastronomia e culinária local
 
+#### Sushi
+
 ![Sushi preparado em um balcão de restaurante no Japão](https://commons.wikimedia.org/wiki/Special:FilePath/SUSHI.jpg?width=960)
+
+**Contexto:** Preparação presente em diferentes regiões do Japão; a seleção do roteiro deve considerar a oferta local e a sazonalidade dos ingredientes.
 
 *Imagem ilustrativa de sushi, experiência culinária disponível em diferentes regiões do Japão. Fotografia de Conorosully, [origem](https://commons.wikimedia.org/wiki/File:Sushi_japan.png), licença CC BY 4.0. Consulta: 12/12/2026.*
 
+#### Takoyaki — Osaka
+
 ![Takoyaki, especialidade de rua associada a Osaka](https://commons.wikimedia.org/wiki/Special:FilePath/A_Takoyaki.jpg?width=960)
+
+**Contexto:** Bolinhos de massa preparados em chapa própria, associados à comida de rua de Osaka.
 
 *Imagem ilustrativa de takoyaki, bolinhos preparados em chapa própria e associados à culinária de Osaka. Fotografia de Matt Biddulph, [origem](https://commons.wikimedia.org/wiki/File:A_Takoyaki.jpg), licença CC BY-SA 2.0. Consulta: 12/12/2026.*
 
