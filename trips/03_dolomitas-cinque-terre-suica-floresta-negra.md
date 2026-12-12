@@ -17,7 +17,7 @@ trip_name: "Alpes, Riviera Italiana e Floresta Negra"
 
 ### 1. Resumo executivo e ficha de decisão
 
-### 1. 1. Identificação da viagem
+#### Identificação da viagem
 
 - **Viagem:** 03 — Alpes, Riviera Italiana e Floresta Negra.
 - **Países:** Itália, Suíça e Alemanha.
@@ -33,7 +33,7 @@ Síntese executiva das experiências prioritárias: **a consolidar a partir do c
 
 ### 3. Época recomendada e comparativo sazonal
 
-### 3. 3. Época recomendada e comparativo sazonal
+#### Época recomendada e comparativo sazonal
 
 - **Período principal de planejamento:** primeira quinzena de setembro de 2027.
 - **Alternativa:** junho de 2027.
@@ -59,7 +59,7 @@ Resumo a derivar exclusivamente do orçamento detalhado da seção 14, com as me
 
 ### 6. Rota detalhada e sequência geográfica
 
-### 6. 2. Rota e duração
+#### Rota e duração
 
 **Recife → entrada na Itália (Veneza VCE ou Milão MXP, a comparar) → Ortisei (Dolomitas) → Florença → La Spezia (Cinque Terre) → Zurique → Lucerna → Freiburg/Floresta Negra → aeroporto internacional (Basileia BSL, Frankfurt FRA ou Zurique ZRH, a comparar) → Recife.**
 
@@ -85,7 +85,7 @@ A estimativa de 22–26 dias porta a porta depende de voos e conexões ainda nã
 
 ### 7. Cidades-base, noites e hospedagem por região
 
-### 7. 4. Cidades-base, noites e hospedagem por região
+#### Cidades-base, noites e hospedagem por região
 
 | Ordem | Cidade-base | Noites | Função e observações |
 |---:|---|---:|---|
@@ -113,7 +113,7 @@ O orçamento existente usa hospedagem intermediária/confortável como hipótese
 
 ### 8. Bate-voltas por cidade-base
 
-### 8. 5. Bate-voltas por cidade-base
+#### Bate-voltas por cidade-base
 
 | Cidade-base | Destino | Foco | Tempo estimado por sentido | Avaliação |
 |---|---|---|---|---|
@@ -127,7 +127,7 @@ Ortisei será tratada principalmente como base de passeios locais na região de 
 
 ### 9. Atrações por modalidade de acesso e excursões específicas
 
-### 9. 6. Atrações por modalidade de acesso e excursões específicas (A–E)
+#### Atrações por modalidade de acesso e excursões específicas (A–E)
 
 | Região/atração | Categoria inicial | Acesso autônomo | Serviço específico / condição | Pendências |
 |---|---|---|---|---|
@@ -152,7 +152,7 @@ Ortisei será tratada principalmente como base de passeios locais na região de 
 
 ### 10. Atrações e gastronomia por cidade ou região
 
-### 10. 7. Atrações e passeios por cidade ou região
+#### Atrações e passeios por cidade ou região
 
 ### Ortisei e Val Gardena — Dolomitas
 
@@ -230,7 +230,7 @@ A crista de Seceda oferece vistas muito abertas e trechos visualmente expostos. 
 
 ### 11. Roteiro diário de referência
 
-### 11. 8. Roteiro diário de referência
+#### Roteiro diário de referência
 
 Distribuição de referência compatível com as 18 noites-base atuais. É um esqueleto de planejamento, não um calendário fechado; voos, conexões e a discrepância sobre Florença precisam ser resolvidos antes de numerar datas.
 
@@ -249,7 +249,7 @@ Distribuição de referência compatível com as 18 noites-base atuais. É um es
 
 ### 12. Mapas e referências visuais
 
-### 12. 9. Mapas e referências visuais
+#### Mapas e referências visuais
 
 - **Rota geral:** [Ortisei → Florença → La Spezia → Zurique → Lucerna → Freiburg → Frankfurt](https://www.google.com/maps/dir/?api=1&origin=Ortisei%2C%20Italy&destination=Frankfurt%2C%20Germany&waypoints=Florence%2C%20Italy%7CLa%20Spezia%2C%20Italy%7CZurich%2C%20Switzerland%7CLucerne%2C%20Switzerland%7CFreiburg%20im%20Breisgau%2C%20Germany)
 - **Florença:** [mapa da cidade e estação Firenze Santa Maria Novella](https://www.google.com/maps/search/?api=1&query=Firenze+Santa+Maria+Novella+Florence+Italy)
@@ -262,7 +262,7 @@ Distribuição de referência compatível com as 18 noites-base atuais. É um es
 
 ### 13. Transportes internacionais e internos
 
-### 13. 10. Transportes internacionais e internos
+#### Transportes internacionais e internos
 
 ### Entrada internacional — VCE × MXP
 
@@ -372,7 +372,7 @@ As rotas publicadas por FlightConnections são um retrato de dezembro de 2026, e
 
 ### 14. Orçamento detalhado e premissas
 
-### 14. 11. Orçamento detalhado e premissas
+#### Orçamento detalhado e premissas
 
 **Base de cálculo:** duas pessoas, roteiro de setembro de 2027, 18 noites nas seis cidades-base e provisão para até duas noites técnicas. A estimativa considera hospedagem em quarto duplo de padrão intermediário/confortável, sem luxo; alimentação variada com refeições simples e algumas experiências; transporte público como padrão; e passeios prioritários já descritos no roteiro. O nível de hospedagem desta viagem ainda não foi formalmente escolhido, portanto esta faixa é uma hipótese de trabalho, não uma decisão.
 
@@ -450,7 +450,7 @@ As páginas das companhias consultadas exibem tarifas de ida e volta para itiner
 
 ### 15. Documentos, vistos e regras de entrada
 
-### 15. 12. Documentos, vistos e regras de entrada
+#### Documentos, vistos e regras de entrada
 
 - **Passaporte:** verificar validade exigida para cada país e para eventuais conexões antes da compra; prazo mínimo e páginas disponíveis a confirmar em fonte oficial.
 - **Espaço Schengen:** Itália, Suíça e Alemanha integram o espaço Schengen. Confirmar, em fonte oficial, as regras de entrada aplicáveis a brasileiros para turismo, duração permitida, contagem de permanência, passaporte, seguro e eventuais autorizações eletrônicas que estejam vigentes na data da viagem.
@@ -464,7 +464,7 @@ As páginas das companhias consultadas exibem tarifas de ida e volta para itiner
 
 ### 16. Segurança, saúde, cultura, contatos e contingências
 
-### 16. 13. Segurança, saúde, cultura, contatos e contingências
+#### Segurança, saúde, cultura, contatos e contingências
 
 ### Segurança e cuidados práticos
 
@@ -500,7 +500,7 @@ As páginas das companhias consultadas exibem tarifas de ida e volta para itiner
 
 ### 17. Fontes consultadas e itens a reconfirmar
 
-### 17. 14. Fontes consultadas e itens a reconfirmar
+#### Fontes consultadas e itens a reconfirmar
 
 Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de planejadores/horários disponíveis, não horários confirmados para as datas de setembro de 2027.
 
@@ -558,7 +558,7 @@ Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de plan
 
 ### 18. Pendências, alternativas e decisões
 
-### 18. 15. Pendências, alternativas e decisões
+#### Pendências, alternativas e decisões
 
 ### Decisões e hipóteses preservadas
 
@@ -596,7 +596,7 @@ Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de plan
 
 ### 19. Histórico de alterações e link de retorno ao Atlas mestre
 
-### 19. 16. Histórico de alterações
+#### Histórico de alterações
 
 - **11/12/2026 — comparativo sazonal e refinamento do orçamento:** comparadas a primeira quinzena de setembro/2027 (principal) e a segunda metade de junho/2027 (alternativa). Setembro permanece preferencial; junho é viável com atenção à abertura escalonada dos lifts e às condições de trilha. Diferença financeira entre janelas não quantificável sem tarifas comparáveis; mantido o envelope de R$72.000–100.300 apenas como referência global de planejamento.
 - **11/12/2026 — estimativa preliminar de orçamento para duas pessoas:** incluída faixa de R$72.000–100.300 para o casal, com meta inicial de planejamento de R$80.000–90.000. A estimativa cobre voos multicidades, 18 noites-base e até duas noites técnicas, alimentação, transporte, atrações, seguro e contingência. Valores de 2026 são referências, não cotações garantidas para setembro de 2027; hospedagem confortável/intermediária é uma hipótese ainda não aprovada.
