@@ -178,7 +178,7 @@ As imagens abaixo são referências visuais dos lugares incluídos no roteiro. A
 ### Jeonju — arquitetura hanok
 ![Vila tradicional de Jeonju Hanok](https://commons.wikimedia.org/wiki/Special:FilePath/Jeonju_Hanok_Village_South_Korea_01.jpg?width=960)
 
-### Gangneung — litoral do Mar do Japão / Mar do Leste
+### Gangneung — litoral da costa leste
 ![Paisagem costeira de Gangneung](https://commons.wikimedia.org/wiki/Special:FilePath/Gangneung%2C_Korea.jpg?width=960)
 
 ### Gyeongju — Bulguksa no outono
@@ -191,7 +191,7 @@ As imagens abaixo são referências visuais dos lugares incluídos no roteiro. A
 - **Gyeongbokgung Palace, Seul:** Janine Dupree, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gyeongbokgung_Palace.jpg), CC BY 2.0.
 - **Jeonju Hanok Village:** Hankook12, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jeonju_Hanok_Village_South_Korea_01.jpg), CC0 1.0.
 - **Gangneung, Korea:** Bunsik, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gangneung,_Korea.jpg), CC0 1.0.
-- **Seongsan Ilchulbong, Jeju:** referência fotográfica via Wikimedia Commons; confirmar autoria/licença na página do arquivo antes de reutilização externa.\n- **Kim Kwang-seok Street, Daegu:** referência fotográfica via Wikimedia Commons; confirmar autoria/licença na página do arquivo antes de reutilização externa.\n- **Bulguksa in Autumn:** Macbest1982, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bulguksa_in_Autumn.jpg), CC BY-SA 4.0.
+- **Bulguksa in Autumn:** Macbest1982, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bulguksa_in_Autumn.jpg), CC BY-SA 4.0.
 - **Gamcheon Culture Village in Busan:** VN.NguyenDucDuy, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gamcheon_Culture_Village_in_Busan,_South_Korea.jpg), CC BY-SA 4.0.
 
 As imagens não foram alteradas. CC BY exige atribuição; CC BY-SA exige atribuição e que adaptações sejam compartilhadas sob licença compatível. CC0 permite reutilização sem exigência de atribuição, embora o crédito tenha sido mantido. Conferir novamente as páginas de origem antes de qualquer reutilização fora deste documento.
@@ -244,7 +244,9 @@ A duração estimada é de **21–24 dias porta a porta**, mas só será validad
 - [KTX Seul–Gangneung — tempos e tarifa de referência](https://www.railpass.asia/en/korea/routes/seoul-to-gangneung/) — consulta publicada em novembro de 2026; confirmar no Korail.
 - [KTX Busan–Gyeongju — horários de referência](https://trainconnect.co/routes/busan-to-gyeongju/) — dados de operação consultados em dezembro de 2026; confirmar no Korail.
 - [Seokguram — transporte público entre Gyeongju, Bulguksa e Seokguram](https://eng.seokguram.org/bbs/content.php?co_id=map) — instruções oficiais do sítio.
-- [VisitKorea — Jeju e transporte na ilha](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=186448) — consultar opções de ônibus, táxi, carro e passeios; reconfirmar em 2028.\n- [VisitKorea — Daegu](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=102655) — referências de mercados, centro histórico e atrações; confirmar acessos e horários.\n- [VisitKorea — previsão de folhagem de outono de 2026](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593230) — referência sazonal, não previsão para 2027.
+- [VisitKorea — Jeju e transporte na ilha](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=186448) — consultar opções de ônibus, táxi, carro e passeios; reconfirmar em 2028.
+- [VisitKorea — Daegu](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=102655) — referências de mercados, centro histórico e atrações; confirmar acessos e horários.
+- [VisitKorea — previsão de folhagem de outono de 2026](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593230) — referência sazonal, não previsão para 2027.
 - [VisitKorea — previsão de sakuras de 2026](https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=177&vcontsId=1570512) — referência sazonal, não previsão para 2027.
 - [Embaixada da Coreia no Brasil — vistos e K-ETA](https://overseas.mofa.go.kr/br-pt/wpge/m_6088/contents.do) e [orientações K-ETA](https://overseas.mofa.go.kr/br-pt/brd/m_29446/view.do?page=1&seq=1) — regras para passaporte brasileiro.
 - [K-ETA oficial — extensão da isenção temporária até 31/12/2027](https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=EN) — aplica-se apenas às nacionalidades atualmente isentas; o Brasil não está entre as isenções informadas pelo Consulado em São Paulo.
