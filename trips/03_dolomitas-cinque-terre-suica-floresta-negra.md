@@ -30,25 +30,26 @@ trip_name: "Alpes, Riviera Italiana e Floresta Negra"
   - [6. Rota detalhada e sequência geográfica](#6-rota-detalhada-e-sequência-geográfica)
   - [7. Cidades-base, noites e hospedagem por região](#7-cidades-base-noites-e-hospedagem-por-região)
   - [8. Bate-voltas por cidade-base](#8-bate-voltas-por-cidade-base)
-  - [9. Atrações por modalidade de acesso e excursões específicas](#9-atrações-por-modalidade-de-acesso-e-excursões-específicas)
-  - [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+  - [9. Atrações por cidade ou região](#9-atrações-por-cidade-ou-região)
+  - [10. Gastronomia e culinária local](#10-gastronomia-e-culinária-local)
+  - [11. Atrações por modalidade de acesso e excursões específicas](#11-atrações-por-modalidade-de-acesso-e-excursões-específicas)
 - [Bloco C — Transformar em roteiro executável](#bloco-c-—-transformar-em-roteiro-executável)
-  - [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
-  - [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
-  - [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
-  - [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+  - [12. Roteiro diário de referência](#12-roteiro-diário-de-referência)
+  - [13. Mapas e referências visuais](#13-mapas-e-referências-visuais)
+  - [14. Transportes internacionais e internos](#14-transportes-internacionais-e-internos)
+  - [15. Orçamento detalhado e premissas](#15-orçamento-detalhado-e-premissas)
 - [Bloco D — Preparar e controlar](#bloco-d-—-preparar-e-controlar)
-  - [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
-  - [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
-  - [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
-  - [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
-  - [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+  - [16. Documentos, vistos e regras de entrada](#16-documentos-vistos-e-regras-de-entrada)
+  - [17. Segurança, saúde, cultura, contatos e contingências](#17-segurança-saúde-cultura-contatos-e-contingências)
+  - [18. Fontes consultadas e itens a reconfirmar](#18-fontes-consultadas-e-itens-a-reconfirmar)
+  - [19. Pendências, alternativas e decisões](#19-pendências-alternativas-e-decisões)
+  - [20. Histórico de alterações e link de retorno ao Atlas mestre](#20-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
 - [Visão rápida da viagem](#visão-rápida-da-viagem)
 - [Sumário](#sumário)
 
 ### Navegação por cidade/região
 
-- [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+- [9. Atrações por cidade ou região](#9-atrações-por-cidade-ou-região)
 - [Ortisei e Val Gardena — Dolomitas](#ortisei-e-val-gardena-—-dolomitas)
 - [Trilhas que não entram no roteiro-base](#trilhas-que-não-entram-no-roteiro-base)
 - [Florença](#florença)
@@ -56,9 +57,9 @@ trip_name: "Alpes, Riviera Italiana e Floresta Negra"
 - [Zurique e arredores](#zurique-e-arredores)
 - [Lucerna](#lucerna)
 - [Freiburg e Floresta Negra](#freiburg-e-floresta-negra)
-- [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
-- [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
-- [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
+- [12. Roteiro diário de referência](#12-roteiro-diário-de-referência)
+- [13. Mapas e referências visuais](#13-mapas-e-referências-visuais)
+- [14. Transportes internacionais e internos](#14-transportes-internacionais-e-internos)
 - [Entrada internacional — VCE × MXP](#entrada-internacional-—-vce-×-mxp)
 - [Sequência Ortisei → Florença → La Spezia](#sequência-ortisei-→-florença-→-la-spezia)
 - [O que isso significa para a parada em Florença](#o-que-isso-significa-para-a-parada-em-florença)
@@ -66,23 +67,23 @@ trip_name: "Alpes, Riviera Italiana e Floresta Negra"
 - [Comparação de conectividade: ordem interna e entrada internacional](#comparação-de-conectividade-ordem-interna-e-entrada-internacional)
 - [Retorno internacional — Freiburg e aeroportos BSL × FRA × ZRH](#retorno-internacional-—-freiburg-e-aeroportos-bsl-×-fra-×-zrh)
 - [Noite técnica e limite de 30 dias](#noite-técnica-e-limite-de-30-dias)
-- [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+- [15. Orçamento detalhado e premissas](#15-orçamento-detalhado-e-premissas)
 - [Hospedagem — referência para quarto duplo](#hospedagem-—-referência-para-quarto-duplo)
 - [Orçamento por categoria — casal](#orçamento-por-categoria-—-casal)
 - [Como interpretar as tarifas aéreas observadas](#como-interpretar-as-tarifas-aéreas-observadas)
 - [Pontos que mais influenciam o custo](#pontos-que-mais-influenciam-o-custo)
 - [Nível de confiança e reconfirmação](#nível-de-confiança-e-reconfirmação)
-- [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
-- [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
+- [16. Documentos, vistos e regras de entrada](#16-documentos-vistos-e-regras-de-entrada)
+- [17. Segurança, saúde, cultura, contatos e contingências](#17-segurança-saúde-cultura-contatos-e-contingências)
 - [Segurança e cuidados práticos](#segurança-e-cuidados-práticos)
 - [Saúde, trilhas e clima](#saúde-trilhas-e-clima)
 - [Cultura e etiqueta](#cultura-e-etiqueta)
 - [Contatos e contingências](#contatos-e-contingências)
-- [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
-- [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
+- [18. Fontes consultadas e itens a reconfirmar](#18-fontes-consultadas-e-itens-a-reconfirmar)
+- [19. Pendências, alternativas e decisões](#19-pendências-alternativas-e-decisões)
 - [Decisões e hipóteses preservadas](#decisões-e-hipóteses-preservadas)
 - [Pendências prioritárias](#pendências-prioritárias)
-- [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+- [20. Histórico de alterações e link de retorno ao Atlas mestre](#20-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
 - [Navegação por cidade/região](#navegação-por-cidaderegião)
 
 ---
@@ -207,32 +208,7 @@ Ortisei será tratada principalmente como base de passeios locais na região de 
 
 **Aplicação do limite:** Vaduz só poderá permanecer como bate-volta possível se a duração porta a porta for confirmada em até três horas por sentido. Os pontos da Floresta Negra ainda não estão definidos e, por isso, não são classificados como bate-volta até que a rota completa e o tempo útil sejam verificados. Cinque Terre é o conjunto de visitas locais a partir de La Spezia, com tempos por vila a discriminar na programação final.
 
-### 9. Atrações por modalidade de acesso e excursões específicas
-
-#### Atrações por modalidade de acesso e excursões específicas (A–E)
-
-| Região/atração | Categoria inicial | Acesso autônomo | Serviço específico / condição | Pendências |
-|---|---|---|---|---|
-| Cinque Terre — vilas | A | Trem regional entre La Spezia e as vilas | Passe ferroviário pode ser vantajoso conforme número de viagens; trilhas podem ter restrições | Verificar passe, tarifas, lotação e eventuais fechamentos em 2027. |
-| Trilhas de Cinque Terre | B+E | Acesso a pé a partir das vilas/estações | Algumas trilhas podem fechar por clima, manutenção ou segurança | Confirmar situação oficial das trilhas no dia e alternativa por trem/barco. |
-| Dolomitas / Val Gardena | B+E | Ônibus regionais e rede de teleféricos sazonais | Teleféricos e ônibus de montanha têm calendários específicos; excursão não é obrigatória por princípio | Selecionar trilhas conforme abertura, clima, nível físico e transporte. |
-| Vaduz desde Zurique | A/B | Trem e ônibus regional | Conexão e frequência precisam ser verificadas para o dia escolhido | Confirmar horários e duração porta a porta antes de fechar o bate-volta. |
-| Floresta Negra desde Freiburg | A/B | Trem e ônibus regionais, dependendo do vilarejo | Alguns pontos podem exigir ônibus local sazonal ou caminhada | Definir vilarejos prioritários e comparar acesso independente com excursão, se a malha não for prática. |
-
-**Legenda da classificação:** A — transporte público e caminhada autônomos; B — transporte público com conexão ou trecho local; C — excursão recomendada, mas não obrigatória; D — serviço especializado praticamente necessário; E — sazonalidade, clima, reserva, lotação ou operação condicionante.
-
-| Atração/região | Classe preliminar | Acesso autônomo | Excursão/serviço específico | Tempo útil e observações | Custos, sazonalidade e pendências |
-|---|---|---|---|---|---|
-| Cinque Terre — vilas | A+E | Trem regional entre La Spezia e as vilas | Passe ferroviário conforme número de viagens; excursão não presumida | Selecionar vilas por dia; não tentar cobrir todas com trilhas longas em um único dia | Passe, tarifas, lotação e fechamentos de trilhas a confirmar em 2027 |
-| Trilhas de Cinque Terre | B+E | Caminhada entre vilas/estações conforme trecho aberto | Guia não presumido como necessário; verificar restrições e alternativas por trem/barco | Duração varia por trilha, desnível e interdições; avaliar cada trecho separadamente | Clima, manutenção, segurança, ingressos e restrições a confirmar no dia |
-| Dolomitas / Val Gardena | B+E | Ônibus regionais, teleféricos e funiculares sazonais | Excursão não obrigatória por princípio; transfer pode ser útil conforme trilha/horário | Passeios locais desde Ortisei; usar os circuitos descritos na seção 7 | Calendários de lifts, ônibus, trilhas e condições meteorológicas a confirmar |
-| Vaduz desde Zurique | A/B+E | Trem e ônibus regional | Serviço organizado não presumido como necessário | Só manter como bate-volta se a viagem porta a porta ficar abaixo de 3h por sentido e houver tempo útil | Frequência, conexões e duração real a confirmar |
-| Floresta Negra desde Freiburg | A/B+E | Trem e ônibus regionais, dependendo do vilarejo | Excursão apenas se o transporte público for impraticável para o ponto escolhido | Definir poucos pontos prioritários e medir acesso final | Vilarejos, ônibus sazonais, horários e custos ainda a pesquisar |
-| Mirantes e trilhas de montanha em Val Gardena | B+E | Teleféricos/funiculares e caminhos sinalizados | Guia/serviço especializado não presumido; avaliar apenas para trilhas específicas | Respeitar o perfil moderado e evitar trechos técnicos/expostos | Operação dos lifts, clima e estado dos caminhos a reconfirmar |
-
-**Pendências A–E:** não há atração atualmente classificada como D. Isso não significa que nenhum serviço especializado possa ser necessário; a classificação deverá ser revista quando forem escolhidas trilhas específicas, pontos da Floresta Negra e atividades de barco/trem em Cinque Terre. Tarifas e operação de 2027 ainda não estão confirmadas.
-
-### 10. Atrações e gastronomia por cidade ou região
+### 9. Atrações por cidade ou região
 
 #### Índice de cidades e regiões
 
@@ -316,11 +292,7 @@ A crista de Seceda oferece vistas muito abertas e trechos visualmente expostos. 
 - Selecionar poucos vilarejos/pontos da Floresta Negra após verificar a malha regional de trem/ônibus e o tempo porta a porta.
 - Não acrescentar destinos sem validar frequência, retorno e tempo útil.
 
-
-
-## Bloco C — Transformar em roteiro executável
-
-#### Gastronomia local por cidade ou região
+### 10. Gastronomia e culinária local
 
 - **Ortisei/Val Gardena e Dolomitas:** canederli/Knödel, speck do Tirol do Sul, schlutzkrapfen e strudel de maçã; cozinha de encontro entre tradições alpinas italianas, alemãs e ladinas. [Dolomiti Superski — South Tyrol](https://www.dolomitisuperski.com/dam/jcr%3A3517f437-3ba0-4f11-af6b-b44b8d11d80b/2026_Fact%20sheet%20South%20Tyrol_ENG.pdf).
 - **Cinque Terre/Ligúria:** trofie al pesto, focaccia ligure, farinata e anchovas; pratos com ervas, azeite e pescado costeiro. [European Tourism — Italian regional food](https://www.europeantourism.org/italian-food-by-region/).
@@ -329,7 +301,34 @@ A crista de Seceda oferece vistas muito abertas e trechos visualmente expostos. 
 - **Florença (parada em estudo):** ribollita, pappa al pomodoro, bistecca alla fiorentina e cantucci; manter como sugestões culinárias caso a parada seja confirmada.
 - **Nota prática:** em áreas alpinas, conferir dias de funcionamento de restaurantes fora da alta temporada e opções vegetarianas; menus podem variar por altitude, estação e operação de teleféricos.
 
-### 11. Roteiro diário de referência
+### 11. Atrações por modalidade de acesso e excursões específicas
+
+#### Atrações por modalidade de acesso e excursões específicas (A–E)
+
+| Região/atração | Categoria inicial | Acesso autônomo | Serviço específico / condição | Pendências |
+|---|---|---|---|---|
+| Cinque Terre — vilas | A | Trem regional entre La Spezia e as vilas | Passe ferroviário pode ser vantajoso conforme número de viagens; trilhas podem ter restrições | Verificar passe, tarifas, lotação e eventuais fechamentos em 2027. |
+| Trilhas de Cinque Terre | B+E | Acesso a pé a partir das vilas/estações | Algumas trilhas podem fechar por clima, manutenção ou segurança | Confirmar situação oficial das trilhas no dia e alternativa por trem/barco. |
+| Dolomitas / Val Gardena | B+E | Ônibus regionais e rede de teleféricos sazonais | Teleféricos e ônibus de montanha têm calendários específicos; excursão não é obrigatória por princípio | Selecionar trilhas conforme abertura, clima, nível físico e transporte. |
+| Vaduz desde Zurique | A/B | Trem e ônibus regional | Conexão e frequência precisam ser verificadas para o dia escolhido | Confirmar horários e duração porta a porta antes de fechar o bate-volta. |
+| Floresta Negra desde Freiburg | A/B | Trem e ônibus regionais, dependendo do vilarejo | Alguns pontos podem exigir ônibus local sazonal ou caminhada | Definir vilarejos prioritários e comparar acesso independente com excursão, se a malha não for prática. |
+
+**Legenda da classificação:** A — transporte público e caminhada autônomos; B — transporte público com conexão ou trecho local; C — excursão recomendada, mas não obrigatória; D — serviço especializado praticamente necessário; E — sazonalidade, clima, reserva, lotação ou operação condicionante.
+
+| Atração/região | Classe preliminar | Acesso autônomo | Excursão/serviço específico | Tempo útil e observações | Custos, sazonalidade e pendências |
+|---|---|---|---|---|---|
+| Cinque Terre — vilas | A+E | Trem regional entre La Spezia e as vilas | Passe ferroviário conforme número de viagens; excursão não presumida | Selecionar vilas por dia; não tentar cobrir todas com trilhas longas em um único dia | Passe, tarifas, lotação e fechamentos de trilhas a confirmar em 2027 |
+| Trilhas de Cinque Terre | B+E | Caminhada entre vilas/estações conforme trecho aberto | Guia não presumido como necessário; verificar restrições e alternativas por trem/barco | Duração varia por trilha, desnível e interdições; avaliar cada trecho separadamente | Clima, manutenção, segurança, ingressos e restrições a confirmar no dia |
+| Dolomitas / Val Gardena | B+E | Ônibus regionais, teleféricos e funiculares sazonais | Excursão não obrigatória por princípio; transfer pode ser útil conforme trilha/horário | Passeios locais desde Ortisei; usar os circuitos descritos na seção 7 | Calendários de lifts, ônibus, trilhas e condições meteorológicas a confirmar |
+| Vaduz desde Zurique | A/B+E | Trem e ônibus regional | Serviço organizado não presumido como necessário | Só manter como bate-volta se a viagem porta a porta ficar abaixo de 3h por sentido e houver tempo útil | Frequência, conexões e duração real a confirmar |
+| Floresta Negra desde Freiburg | A/B+E | Trem e ônibus regionais, dependendo do vilarejo | Excursão apenas se o transporte público for impraticável para o ponto escolhido | Definir poucos pontos prioritários e medir acesso final | Vilarejos, ônibus sazonais, horários e custos ainda a pesquisar |
+| Mirantes e trilhas de montanha em Val Gardena | B+E | Teleféricos/funiculares e caminhos sinalizados | Guia/serviço especializado não presumido; avaliar apenas para trilhas específicas | Respeitar o perfil moderado e evitar trechos técnicos/expostos | Operação dos lifts, clima e estado dos caminhos a reconfirmar |
+
+**Pendências A–E:** não há atração atualmente classificada como D. Isso não significa que nenhum serviço especializado possa ser necessário; a classificação deverá ser revista quando forem escolhidas trilhas específicas, pontos da Floresta Negra e atividades de barco/trem em Cinque Terre. Tarifas e operação de 2027 ainda não estão confirmadas.
+
+## Bloco C — Transformar em roteiro executável
+
+### 12. Roteiro diário de referência
 
 #### Roteiro diário de referência
 
@@ -348,7 +347,7 @@ Distribuição de referência compatível com as 18 noites-base atuais. É um es
 
 **Contagem:** as seis bases somam 18 noites. A estimativa é de 22–26 dias porta a porta sem noites técnicas e 24–28 dias com até duas noites técnicas, sujeita à simulação real. O calendário definitivo deverá indicar manhã/tarde/noite, deslocamentos, base e atrações com horário marcado.
 
-### 12. Mapas e referências visuais
+### 13. Mapas e referências visuais
 
 #### Mapas e referências visuais
 
@@ -361,7 +360,7 @@ Distribuição de referência compatível com as 18 noites-base atuais. É um es
 
 > Os mapas são referências geográficas; não substituem horários ferroviários nem representam rotas confirmadas de transporte público.
 
-### 13. Transportes internacionais e internos
+### 14. Transportes internacionais e internos
 
 #### Transportes internacionais e internos
 
@@ -471,7 +470,7 @@ As rotas publicadas por FlightConnections são um retrato de dezembro de 2026, e
 
 **Recomendação provisória:** manter Freiburg como última base; usar FRA como primeira opção de pesquisa, BSL como alternativa de conveniência terrestre e ZRH como terceira comparação. Não adicionar pernoite técnica ao roteiro-base antes de conhecer os horários dos voos.
 
-### 14. Orçamento detalhado e premissas
+### 15. Orçamento detalhado e premissas
 
 #### Orçamento detalhado e premissas
 
@@ -549,7 +548,7 @@ As páginas das companhias consultadas exibem tarifas de ida e volta para itiner
 
 ## Bloco D — Preparar e controlar
 
-### 15. Documentos, vistos e regras de entrada
+### 16. Documentos, vistos e regras de entrada
 
 #### Documentos, vistos e regras de entrada
 
@@ -563,7 +562,7 @@ As páginas das companhias consultadas exibem tarifas de ida e volta para itiner
 
 **Status:** nenhuma regra migratória foi validada para as datas futuras neste ciclo estrutural. Reconfirmar em fontes oficiais dos países e da União Europeia antes de comprar e novamente próximo ao embarque.
 
-### 16. Segurança, saúde, cultura, contatos e contingências
+### 17. Segurança, saúde, cultura, contatos e contingências
 
 #### Segurança, saúde, cultura, contatos e contingências
 
@@ -599,7 +598,7 @@ As páginas das companhias consultadas exibem tarifas de ida e volta para itiner
 
 **Pendências:** números de emergência e contatos consulares ainda precisam ser confirmados em fontes oficiais e preenchidos antes da viagem.
 
-### 17. Fontes consultadas e itens a reconfirmar
+### 18. Fontes consultadas e itens a reconfirmar
 
 #### Fontes consultadas e itens a reconfirmar
 
@@ -657,7 +656,7 @@ Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de plan
 
 **A reconfirmar antes de reservar:** horários e dias de circulação do EuroCity em setembro/2027; obras e interrupções ferroviárias; conexão Bolzano–Ortisei; operação de teleféricos e ônibus de montanha; abertura de trilhas; passes e tarifas de Cinque Terre; voos REC–VCE/MXP e FRA/ZRH/BSL–REC; regras de visto e trânsito de todos os pontos de conexão; ônibus Freiburg–BSL e trens Freiburg–FRA/ZRH nas datas reais.
 
-### 18. Pendências, alternativas e decisões
+### 19. Pendências, alternativas e decisões
 
 #### Pendências, alternativas e decisões
 
@@ -695,9 +694,10 @@ Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de plan
 - Vaduz como bate-volta apenas se respeitar o limite de tempo.
 - Passeios de montanha/lago em Lucerna e pontos específicos da Floresta Negra a selecionar depois da validação sazonal e dos transportes.
 
-### 19. Histórico de alterações e link de retorno ao Atlas mestre
+### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
 #### Histórico de alterações
+- **12/12/2026 — aplicação editorial da Skill 1.33:** separadas as seções de atrações por cidade/região e gastronomia; movida a classificação de acesso/excursões para depois delas; renumeradas as seções seguintes e atualizados os links principais. Rotas, bases, noites e decisões preservadas. Galerias e fichas visuais seguem em revisão nesta rodada.
 
 - **11/12/2026 — comparativo sazonal e refinamento do orçamento:** comparadas a primeira quinzena de setembro/2027 (principal) e a segunda metade de junho/2027 (alternativa). Setembro permanece preferencial; junho é viável com atenção à abertura escalonada dos lifts e às condições de trilha. Diferença financeira entre janelas não quantificável sem tarifas comparáveis; mantido o envelope de R$72.000–100.300 apenas como referência global de planejamento.
 - **11/12/2026 — estimativa preliminar de orçamento para duas pessoas:** incluída faixa de R$72.000–100.300 para o casal, com meta inicial de planejamento de R$80.000–90.000. A estimativa cobre voos multicidades, 18 noites-base e até duas noites técnicas, alimentação, transporte, atrações, seguro e contingência. Valores de 2026 são referências, não cotações garantidas para setembro de 2027; hospedagem confortável/intermediária é uma hipótese ainda não aprovada.
@@ -730,23 +730,23 @@ Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de plan
   - [6. Rota detalhada e sequência geográfica](#6-rota-detalhada-e-sequência-geográfica)
   - [7. Cidades-base, noites e hospedagem por região](#7-cidades-base-noites-e-hospedagem-por-região)
   - [8. Bate-voltas por cidade-base](#8-bate-voltas-por-cidade-base)
-  - [9. Atrações por modalidade de acesso e excursões específicas](#9-atrações-por-modalidade-de-acesso-e-excursões-específicas)
-  - [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+  - [9. Atrações por modalidade de acesso e excursões específicas](#11-atrações-por-modalidade-de-acesso-e-excursões-específicas)
+  - [9. Atrações por cidade ou região](#9-atrações-por-cidade-ou-região)
 - [Bloco C — Transformar em roteiro executável](#bloco-c-—-transformar-em-roteiro-executável)
-  - [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
-  - [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
-  - [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
-  - [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+  - [12. Roteiro diário de referência](#12-roteiro-diário-de-referência)
+  - [13. Mapas e referências visuais](#13-mapas-e-referências-visuais)
+  - [14. Transportes internacionais e internos](#14-transportes-internacionais-e-internos)
+  - [15. Orçamento detalhado e premissas](#15-orçamento-detalhado-e-premissas)
 - [Bloco D — Preparar e controlar](#bloco-d-—-preparar-e-controlar)
-  - [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
-  - [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
-  - [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
-  - [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
-  - [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+  - [16. Documentos, vistos e regras de entrada](#16-documentos-vistos-e-regras-de-entrada)
+  - [17. Segurança, saúde, cultura, contatos e contingências](#17-segurança-saúde-cultura-contatos-e-contingências)
+  - [18. Fontes consultadas e itens a reconfirmar](#18-fontes-consultadas-e-itens-a-reconfirmar)
+  - [19. Pendências, alternativas e decisões](#19-pendências-alternativas-e-decisões)
+  - [20. Histórico de alterações e link de retorno ao Atlas mestre](#20-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
 
 ### Navegação por cidade/região
 
-- [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+- [9. Atrações por cidade ou região](#9-atrações-por-cidade-ou-região)
 - [Ortisei e Val Gardena — Dolomitas](#ortisei-e-val-gardena-—-dolomitas)
 - [Trilhas que não entram no roteiro-base](#trilhas-que-não-entram-no-roteiro-base)
 - [Florença](#florença)
