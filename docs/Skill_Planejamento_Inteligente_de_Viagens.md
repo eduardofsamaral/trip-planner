@@ -1,6 +1,6 @@
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.23  
+**Versão:** 1.24  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -155,9 +155,9 @@ Pesquisar informações atuais sempre que afetarem a decisão ou a execução, e
 Para cada informação relevante, registrar fonte, data de consulta e o que precisa ser reconfirmado. Uma página oficial pode estar desatualizada; conferir a data e, quando necessário, buscar confirmação adicional.
 
 **Análise sazonal orientada pelas atrações (condicionada à completude):**
-- A comparação sazonal estruturada entre estações só deve ser feita quando a viagem alcançar nota de completude igual ou superior a **7/10** no método de avaliação do projeto/painel.
-- Abaixo de 7/10, não produzir comparação sazonal completa nem recomendar uma estação como conclusão definitiva. Registrar apenas alertas sazonais indispensáveis à viabilidade (por exemplo, atração fechada, monção, neve que bloqueia acesso ou temporada curta) e indicar que a comparação ficará pendente até a viagem atingir a nota mínima.
-- Quando a viagem atingir 7/10 ou mais, identificar as atrações prioritárias e os fenômenos sazonais que realmente alteram a experiência (floração, folhagem, neve, nível de água, migração de fauna, aurora, temporada de trilhas, visibilidade ou funcionamento).
+- A comparação sazonal estruturada entre estações só deve ser feita quando a viagem alcançar pelo menos **7/9 pontos nos critérios não sazonais** no método de avaliação do projeto/painel.
+- Abaixo de 7/9 pontos não sazonais, não produzir comparação sazonal completa nem recomendar uma estação como conclusão definitiva. Registrar apenas alertas sazonais indispensáveis à viabilidade (por exemplo, atração fechada, monção, neve que bloqueia acesso ou temporada curta) e indicar que a comparação ficará pendente até a viagem atingir a nota mínima.
+- Quando a viagem atingir pelo menos 7/9 pontos nos critérios não sazonais, identificar as atrações prioritárias e os fenômenos sazonais que realmente alteram a experiência (floração, folhagem, neve, nível de água, migração de fauna, aurora, temporada de trilhas, visibilidade ou funcionamento).
 - Comparar as estações por destino, sem presumir que a estação preferida do viajante seja a melhor para aquele roteiro.
 - Considerar diferenças de altitude e microclima; cidades e parques da mesma região podem ter janelas distintas.
 - Cruzar a janela ideal das atrações com feriados, férias, lotação, tarifas, chuvas, calor, frio e risco de interrupção.
@@ -270,15 +270,15 @@ Apresentar faixa baixa/alta quando os preços forem incertos. Explicitar moeda, 
 - Ao estimar custos, usar esse padrão em todos os cenários sazonais comparáveis. Informar quando a faixa se refere a quarto por noite, por pessoa ou ao total para o número de viajantes configurado.
 
 **Nova regra obrigatória — estação/período alternativo e comparação sazonal:**
-- Somente viagens com **nota de completude igual ou superior a 7/10** devem apresentar dois cenários sazonais comparáveis: **período principal** e **período alternativo**. Abaixo de 7/10, não exigir nem produzir essa comparação; registrar apenas alertas sazonais indispensáveis à viabilidade, conforme a Etapa 4. O período principal preserva a decisão sazonal mais recente do usuário; não deve ser substituído automaticamente.
+- Somente viagens com **pelo menos 7/9 pontos nos critérios não sazonais** devem apresentar dois cenários sazonais comparáveis: **período principal** e **período alternativo**. Abaixo de 7/9 pontos não sazonais, não exigir nem produzir essa comparação; registrar apenas alertas sazonais indispensáveis à viabilidade, conforme a Etapa 4. O período principal preserva a decisão sazonal mais recente do usuário; não deve ser substituído automaticamente.
 - Selecionar a alternativa como a segunda janela mais adequada às atrações prioritárias, e não simplesmente como outra estação do calendário. Informar estação, meses/datas representativas, ano-base e duração porta a porta desde/para a origem configurada na seção 9.2. Aplicar também à alternativa a regra dos três meses da seção 1, salvo ano/datas expressamente aprovados pelo usuário.
 - Comparar, destino por destino e atração por atração: clima (temperatura, chuva, umidade, neve e condições de trilhas/estradas), fenômenos sazonais (floração, folhagem, aurora, nível de água etc.), luz do dia, lotação, feriados/eventos, frequência e confiabilidade dos transportes, horários/fechamentos e riscos de interrupção. Indicar quais atrações ganham ou perdem valor em cada janela.
 - Comparar o orçamento com **escopo idêntico**: mesmos viajantes, duração, cidades/noites, padrão de conforto, bagagem, categorias, margem de contingência e origem/retorno configurados na seção 9.2. Abrir ao menos passagens internacionais, hospedagem, transporte interno, alimentação, atrações/excursões, seguro e total. Explicitar câmbio, data e fonte.
 - Não inventar tarifas futuras nem aplicar percentuais como se fossem cotações. Quando não houver preços observáveis para as duas janelas, apresentar uma **estimativa modelada** com a hipótese e o intervalo de variação identificados; separar valores observados de provisões e registrar o que depende de cotação real. Se nem uma faixa defensável puder ser construída, marcar a diferença como “não quantificável com os dados disponíveis” e explicar por quê.
 - Apresentar uma tabela de decisão com vantagens, desvantagens, risco sazonal, impacto financeiro estimado e recomendação. A conclusão deve dizer qual período oferece melhor equilíbrio e em que circunstância a alternativa seria preferível.
-- Quando a comparação sazonal for aplicável (completude >= 7/10), os dois cenários devem respeitar a duração máxima configurada na seção 9.2, ritmo confortável e as demais regras de transporte/vistos. Se a alternativa exigir mudar bases, noites ou rota, identificá-la como variante e não alterar o roteiro principal.
+- Quando a comparação sazonal for aplicável (pelo menos 7/9 pontos nos critérios não sazonais), os dois cenários devem respeitar a duração máxima configurada na seção 9.2, ritmo confortável e as demais regras de transporte/vistos. Se a alternativa exigir mudar bases, noites ou rota, identificá-la como variante e não alterar o roteiro principal.
 - A comparação é planejamento, não reserva nem aprovação de mudança. Preservar a estação principal e as decisões existentes até manifestação explícita do usuário.
-- **Posicionamento no documento individual:** quando a viagem tiver completude >= 7/10, inserir a seção “Comparativo sazonal — período principal x alternativo” logo após o orçamento consolidado (ou, se o orçamento estiver no fim do documento, imediatamente depois dele), com tabelas e fontes. Atualizar o Atlas mestre com as duas janelas e os totais comparativos. Abaixo de 7/10, registrar a pendência de análise sazonal sem criar a seção comparativa.
+- **Posicionamento no documento individual:** quando a viagem tiver pelo menos 7/9 pontos nos critérios não sazonais, inserir a seção “Comparativo sazonal — período principal x alternativo” logo após o orçamento consolidado (ou, se o orçamento estiver no fim do documento, imediatamente depois dele), com tabelas e fontes. Atualizar o Atlas mestre com as duas janelas e os totais comparativos. Abaixo de 7/9 pontos não sazonais, registrar a pendência de análise sazonal sem criar a seção comparativa.
 
 ### Etapa 9 — Preparação, segurança e contingência
 
@@ -316,7 +316,7 @@ Antes de considerar uma atualização concluída, verificar:
 - [ ] Ritmo confortável e quantidade de trocas de hospedagem razoável.
 - [ ] Rota contínua, sem repetição desnecessária de cidades; exceções justificadas pela conectividade.
 - [ ] Ano-base do orçamento derivado da janela recomendada e da regra dos três meses.
-- [ ] Se a completude for >= 7/10, comparação entre período principal e alternativo, com datas/ano-base, clima/atrações, lotação/logística e orçamento de escopo idêntico; abaixo de 7/10, apenas alertas sazonais indispensáveis e pendência de comparação completa.
+- [ ] Se a a viagem atingir pelo menos 7/9 pontos nos critérios não sazonais, comparação entre período principal e alternativo, com datas/ano-base, clima/atrações, lotação/logística e orçamento de escopo idêntico; abaixo de 7/10, apenas alertas sazonais indispensáveis e pendência de comparação completa.
 - [ ] Alternativa não substitui decisão principal nem é tratada como reserva; quando houver dois cenários, ambos respeitam a duração máxima configurada.
 - [ ] Quando os tempos porta a porta forem próximos (diferença de até 2h), preferir transporte não aéreo se seguro e viável; quando a diferença for maior, comparar custo, frequência, conforto, conexões, terminais e impacto no ritmo. Aplicar a regra de visto e o limite de conexões.
 - [ ] Cidades-base e bate-voltas avaliados por tempo porta a porta.
@@ -346,7 +346,7 @@ Usar a ordem abaixo. Omitir uma seção somente quando ela for realmente inaplic
 
 1. **Identificação da viagem** — título, objetivo, estado do planejamento, viajantes e premissas gerais; origem e retorno configurados na seção 9.2 e limite de duração correspondente.
 2. **Rota e duração** — resumo do percurso, cidades de entrada/saída, duração porta a porta e configuração recomendada.
-3. **Época recomendada e comparativo sazonal (quando completude >= 7/10)** — janela principal, alternativas, clima, lotação, operação e impacto nos custos. Abaixo da nota mínima, registrar somente alertas sazonais indispensáveis e a pendência de comparação.
+3. **Época recomendada e comparativo sazonal (quando pelo menos 7/9 pontos nos critérios não sazonais)** — janela principal, alternativas, clima, lotação, operação e impacto nos custos. Abaixo da nota mínima, registrar somente alertas sazonais indispensáveis e a pendência de comparação.
 4. **Cidades-base, noites e hospedagem por região** — sequência das bases, distribuição de noites, bairros/áreas candidatas e critérios práticos de hospedagem.
 5. **Bate-voltas por cidade-base** — imediatamente após cidades-base/noites, sem intercalar outra seção.
 6. **Atrações por modalidade de acesso e excursões específicas** — imediatamente após bate-voltas, com classificação A–E, acesso autônomo, serviço/excursão, tempo útil, custos/restrições e pendências quando aplicáveis.
@@ -417,7 +417,7 @@ O projeto usa exclusivamente imagens hospedadas em suas fontes originais e refer
 8. **Atualização manual do painel visual:** é permitido usar GitHub Actions exclusivamente por acionamento manual do usuário, usando o evento `workflow_dispatch`. O workflow não pode conter gatilhos `push`, `pull_request`, `schedule`, `cron`, `repository_dispatch` ou qualquer execução automática.
 9. A atualização deve ser iniciada pela aba **Actions → Atualizar painel de viagens → Run workflow**. O workflow deve gerar o SVG em branch própria e abrir ou atualizar um Pull Request direcionado à `main`; nunca deve gravar diretamente na `main`, mesclar o PR automaticamente ou alterar roteiros, reservas ou decisões. Se não houver diferença no SVG, não abrir PR desnecessário.
 10. **Limite de custo:** não habilitar cobrança, excedentes pagos, serviços externos pagos, APIs faturadas ou créditos adicionais. O acionamento manual evita consumo recorrente em segundo plano, mas cada execução ainda consome minutos de GitHub Actions e depende da franquia e das regras de cobrança do plano. Se houver risco de cobrança não autorizada, não executar o workflow e atualizar o painel manualmente.
-11. A automação manual do painel não autoriza alterar roteiros, reservas, decisões ou conteúdo de viagem. O cadastro de maturidade em `data/trips_status.json` é editorial, constitui a fonte dos estágios e notas exibidos e deve ser atualizado manualmente quando o estágio de uma viagem mudar; o gerador não interpreta automaticamente os arquivos Markdown. A revisão de links de imagens continua independente e manual.
+11. A automação manual do painel não autoriza alterar roteiros, reservas, decisões ou conteúdo de viagem. O gerador lê os metadados de identificação e o conteúdo dos 14 arquivos Markdown em `trips/`; pontuação e faixa são calculadas automaticamente a partir dos critérios estruturais documentados no README. Não existe cadastro paralelo de status ou notas. A elegibilidade sazonal é calculada à parte, com base nos nove critérios não sazonais, e exige pelo menos 7 pontos. A revisão de links de imagens continua independente e manual.
 
 
 ## Procedimento manual sob demanda — revisão de links de imagens
@@ -639,6 +639,7 @@ Estas regras são obrigatórias em todas as conversas e tarefas futuras deste pr
 
 Os registros abaixo documentam decisões e instruções de versões anteriores. Quando uma regra histórica tiver sido substituída, prevalece o texto operacional vigente nas seções atuais desta Skill; o histórico não reativa procedimentos antigos.
 
+- **1.24 — 11/12/2026:** alinhados README, Skill, gerador e testes do painel; corrigido o critério de voos para detectar código IATA no contexto da seção de voos sem pressupor Recife; removida a circularidade da elegibilidade sazonal (7/9 critérios não sazonais); corrigida a descrição da fonte de dados do painel e simplificadas as referências redundantes de transporte e backup.
 - **1.23 — 11/12/2026:** consolidadas as instruções de continuidade de trabalho com GitHub e PRs existentes; removidas duplicações editoriais da política de imagens; centralizada a regra de transporte porta a porta e explicitada sua aplicação nas seções de transporte, bate-voltas e excursões; alinhados os checklists e esclarecido que referências históricas descrevem versões anteriores, não regras operacionais atuais.
 - **1.22 — 11/12/2026:** alinhada a Skill à parametrização configurável; encerradas instruções legadas de armazenamento externo de arquivos; definidos os intervalos de bate-volta recomendado (até 2h por sentido) e possível, porém cansativo (mais de 2h até 3h por sentido, com requisitos de tempo útil e logística); revista a comparação modal, com preferência pelo não aéreo quando a diferença porta a porta for de até 2h; condicionada a comparação sazonal completa à nota de completude mínima 7/10; estabelecido fluxo GitHub-only e atualização do painel por Pull Request.
 - **1.21 — 11/12/2026:** consolidação editorial das regras operacionais vigentes para estrutura dos roteiros, pesquisa, transporte, imagens externas, parâmetros configuráveis e controle documental no GitHub; as alterações desta revisão são discriminadas na versão 1.22.
