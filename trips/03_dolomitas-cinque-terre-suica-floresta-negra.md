@@ -231,6 +231,20 @@ Ortisei será tratada principalmente como base de passeios locais na região de 
 
 ### 9. Atrações por cidade ou região
 
+![Teleférico de Ortisei em direção a Seceda, nas Dolomitas](https://commons.wikimedia.org/wiki/Special:FilePath/Ortisei_-_Seceda.jpg?width=960)
+
+*Imagem da ligação de Ortisei com a área de Seceda, útil para reconhecer a logística de acesso à montanha — fotografia de Adert, [origem](https://commons.wikimedia.org/wiki/File:Ortisei_-_Seceda.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+![Catedral de Santa Maria del Fiore, em Florença](https://commons.wikimedia.org/wiki/Special:FilePath/Duomo_-_Florence_-_Italy.jpg?width=960)
+
+*O Duomo é a referência monumental da parada em Florença — fotografia de Adam63, [origem](https://commons.wikimedia.org/wiki/File:Duomo_-_Florence_-_Italy.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
+
+![Vista do lago de Lucerna e das montanhas ao redor](https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Lucerne_in_Switzerland.jpg?width=960)
+
+*Paisagem do lago para contextualizar a etapa suíça — fotografia de ASaber91, [origem](https://commons.wikimedia.org/wiki/File:Lake_Lucerne_in_Switzerland.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+
+
 #### Índice de cidades e regiões
 
 - [Ortisei e Val Gardena — Dolomitas](#ortisei-e-val-gardena-—-dolomitas)
@@ -314,6 +328,16 @@ A crista de Seceda oferece vistas muito abertas e trechos visualmente expostos. 
 - Não acrescentar destinos sem validar frequência, retorno e tempo útil.
 
 ### 10. Gastronomia e culinária local
+
+![Trofie al pesto, prato típico da Ligúria](https://commons.wikimedia.org/wiki/Special:FilePath/Trofie_al_pesto.jpg?width=960)
+
+*Imagem ilustrativa de trofie com pesto genovês, especialidade regional associada à etapa de Cinque Terre — fotografia de Eluinie, [origem](https://commons.wikimedia.org/wiki/File:Trofie_al_pesto.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+![Bolo Floresta Negra](https://commons.wikimedia.org/wiki/Special:FilePath/Black_Forest_cake.jpg?width=960)
+
+*Imagem ilustrativa do bolo Floresta Negra, doce associado à região alemã — fotografia de Burkhard Mücke, [origem](https://commons.wikimedia.org/wiki/File:Black_Forest_cake.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+
 
 - **Ortisei/Val Gardena e Dolomitas:** canederli/Knödel, speck do Tirol do Sul, schlutzkrapfen e strudel de maçã; cozinha de encontro entre tradições alpinas italianas, alemãs e ladinas. [Dolomiti Superski — South Tyrol](https://www.dolomitisuperski.com/dam/jcr%3A3517f437-3ba0-4f11-af6b-b44b8d11d80b/2026_Fact%20sheet%20South%20Tyrol_ENG.pdf).
 - **Cinque Terre/Ligúria:** trofie al pesto, focaccia ligure, farinata e anchovas; pratos com ervas, azeite e pescado costeiro. [European Tourism — Italian regional food](https://www.europeantourism.org/italian-food-by-region/).
