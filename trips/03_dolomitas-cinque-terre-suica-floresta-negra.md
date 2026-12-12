@@ -29,7 +29,15 @@ trip_name: "Alpes, Riviera Italiana e Floresta Negra"
 
 ### 2. Atratividade e experiências prioritárias
 
-Síntese executiva das experiências prioritárias: **a consolidar a partir do catálogo de atrações da seção 10**, preservando as prioridades já registradas. Esta seção não substitui nem duplica as fichas detalhadas. Não foram criadas novas prioridades nesta reorganização.
+O principal atrativo é a variedade de paisagens alpinas e costeiras, combinada com cidades e vilas históricas. As experiências prioritárias já contempladas são:
+
+- **Dolomitas (base em Ortisei):** trilhas panorâmicas, vales e teleféricos, com destaque para Seceda e Alpe di Siusi.
+- **Cinque Terre:** vilas costeiras, trilhas e deslocamentos ferroviários locais.
+- **Suíça:** paisagens alpinas, lagos, cidades e deslocamentos cênicos por trem.
+- **Floresta Negra:** vilas, paisagens florestais e complemento cultural no trecho alemão.
+- **Florença:** parada em estudo, com duas noites usadas no cenário orçamentário atual; uma noite permanece alternativa não decidida.
+
+A atratividade depende da operação sazonal de teleféricos/trilhas e da sequência contínua entre regiões. Não converter a alternativa de Florença em decisão sem revisão do usuário.
 
 ### 3. Época recomendada e comparativo sazonal
 
@@ -47,7 +55,7 @@ A comparação detalhada entre o período principal e o alternativo foi mantida 
 
 ### 4. Viabilidade, rota e duração
 
-A viabilidade porta a porta deve ser confirmada com voos e conexões reais, respeitando Recife (REC) como origem e retorno e o limite de 30 dias corridos. A classificação conclusiva permanece **pendente de validação** quando os dados existentes não comprovarem todos os fatores críticos.
+**Avaliação preliminar: viável em princípio, mas a duração porta a porta ainda depende dos voos.** O cenário considera 18 noites-base e aproximadamente 22–26 dias desde/para Recife; com até duas noites técnicas, o envelope estimado sobe para 24–28 dias, ainda dentro do limite de 30. A janela principal permanece a primeira quinzena de setembro de 2027, escolhida pela operação ampla de trilhas e teleféricos nas Dolomitas. Confirmar voos open jaw, bases e sequência, horários ferroviários, passes suíços, calendários de lifts e condições de trilha. A alternativa de uma noite em Florença não foi aprovada nem recalculada.
 
 
 
@@ -55,7 +63,7 @@ A viabilidade porta a porta deve ser confirmada com voos e conexões reais, resp
 
 ### 5. Orçamento resumido e custo-benefício
 
-Resumo a derivar exclusivamente do orçamento detalhado da seção 14, com as mesmas premissas, data-base e número de viajantes. Não foi criado novo total nem recalculada qualquer estimativa nesta reorganização.
+**Orçamento-base vigente:** **R$ 72.000–100.300 para duas pessoas**, incluindo contingência de 10%, para o cenário confortável de 18 noites-base e até duas noites técnicas conforme os voos. A meta de trabalho indicada no documento é R$ 80.000–90.000 para o casal, sem substituir a faixa completa. Valores são estimativas, não cotações; a passagem multicidades, hospedagem em Ortisei e Suíça e os passes/teleféricos são os principais fatores de variação. A comparação financeira com junho permanece não quantificável com os dados atuais.
 
 ### 6. Rota detalhada e sequência geográfica
 
