@@ -231,15 +231,27 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 
 ### 9. Atrações por cidade ou região
 
+#### Château Frontenac — Quebec City
+
 ![Château Frontenac visto das muralhas de Quebec City](https://commons.wikimedia.org/wiki/Special:FilePath/Chateau_Frontenac_seen_from_the_ramparts_of_Quebec_City.jpg?width=960)
+
+**Contexto:** Referência visual do centro histórico e do entorno das muralhas; integrar ao passeio a pé pela cidade alta e baixa.
 
 *O Château Frontenac domina a paisagem histórica de Quebec City — fotografia de Wilfredor, [origem](https://commons.wikimedia.org/wiki/File:Chateau_Frontenac_seen_from_the_ramparts_of_Quebec_City.jpg), licença CC0 1.0. Consulta: 12/12/2026.*
 
+#### Parliament Hill — Ottawa
+
 ![Parliament Hill, sede do Parlamento canadense em Ottawa](https://commons.wikimedia.org/wiki/Special:FilePath/Parliament_Hill,_Ottawa,_Ontario.jpg?width=960)
+
+**Contexto:** Conjunto institucional e arquitetônico da capital; confirmar disponibilidade de visitas e eventuais restrições de segurança.
 
 *Parliament Hill é o principal conjunto monumental da etapa em Ottawa — fotografia de S Nameirakpam, [origem](https://commons.wikimedia.org/wiki/File:Parliament_Hill,_Ottawa,_Ontario.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
 
+#### Vieux-Port de Montreal
+
 ![Porto antigo de Montreal e a capela Notre-Dame-de-Bon-Secours](https://commons.wikimedia.org/wiki/Special:FilePath/Montreal_Old_Port.jpg?width=960)
+
+**Contexto:** Área histórica junto ao rio São Lourenço, com patrimônio e passeio urbano; combinar com a região antiga de Montreal.
 
 *O Vieux-Port ajuda a contextualizar a área histórica de Montreal — fotografia de Ab78651-11, [origem](https://commons.wikimedia.org/wiki/File:Montreal_Old_Port.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
 
@@ -286,11 +298,19 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 
 ### 10. Gastronomia e culinária local
 
+#### Poutine — Quebec
+
 ![Poutine clássica de Montreal](https://commons.wikimedia.org/wiki/Special:FilePath/MontrealPoutine.jpg?width=960)
+
+**Contexto:** Batatas fritas com queijo em grãos e molho; a foto registra um prato servido em Montreal, sem confirmar oferta atual do estabelecimento.
 
 *Imagem ilustrativa de poutine fotografada em Montreal; a foto registra o prato no Patati Patata, mas não confirma oferta atual ou recomendação do estabelecimento — fotografia de Mike Schiraldi, [origem](https://commons.wikimedia.org/wiki/File:MontrealPoutine.jpg), licença CC BY-SA 2.5. Consulta: 12/12/2026.*
 
+#### Torta de carne franco-canadense
+
 ![Tourtière, torta tradicional franco-canadense](https://commons.wikimedia.org/wiki/Special:FilePath/Tourtiere_meat_pie.jpg?width=960)
+
+**Contexto:** Imagem ilustrativa de torta de carne; a página de origem ressalva que a fotografia não representa uma tourtière tradicional específica.
 
 *Imagem ilustrativa de torta de carne franco-canadense; a própria página alerta que a fotografia não comprova que seja uma tourtière tradicional específica — fotografia de Oaktree b, [origem](https://commons.wikimedia.org/wiki/File:Tourtiere_meat_pie.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
