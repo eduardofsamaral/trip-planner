@@ -11,6 +11,27 @@ trip_name: "Alpes, Riviera Italiana e Floresta Negra"
 
 [← Voltar ao documento mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
+## Galeria de abertura — Alpes, Riviera Italiana e Floresta Negra
+
+Uma visão dos quatro ambientes que dão identidade à viagem: montanhas das Dolomitas, vilas costeiras da Ligúria, cidades lacustres suíças e arquitetura histórica da Floresta Negra.
+
+![Picos das Dolomitas vistos de Seceda, em Val Gardena](https://commons.wikimedia.org/wiki/Special:FilePath/The_Dolomites_from_Seceda.jpg?width=1200)
+
+*Seceda e os perfis rochosos das Dolomitas — fotografia de BobTanGo, [origem](https://commons.wikimedia.org/wiki/File:The_Dolomites_from_Seceda.jpg), licença CC BY 4.0. Consulta: 12/12/2026.*
+
+![Porto e casas coloridas de Vernazza, em Cinque Terre](https://commons.wikimedia.org/wiki/Special:FilePath/Vernazza_harbour_panorama,_Cinque_Terre,_Liguria,_Italy,_April_2026.jpg?width=1200)
+
+*Vernazza representa a etapa costeira da Ligúria — fotografia de Mathieu Chollet, [origem](https://commons.wikimedia.org/wiki/File:Vernazza_harbour_panorama,_Cinque_Terre,_Liguria,_Italy,_April_2026.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+![Kapellbrücke e o centro histórico de Lucerna, na Suíça](https://commons.wikimedia.org/wiki/Special:FilePath/Chapel_Bridge,_Lucerne,_Switzerland_5_July_2026.jpg?width=1200)
+
+*Lucerna sintetiza a etapa suíça entre lago, arquitetura e montanhas — fotografia de Danny William Wilson, [origem](https://commons.wikimedia.org/wiki/File:Chapel_Bridge,_Lucerne,_Switzerland_5_July_2026.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+![Centro histórico de Freiburg, porta de entrada para a Floresta Negra](https://commons.wikimedia.org/wiki/Special:FilePath/Freiburg_-_Altstadt.jpg?width=1200)
+
+*Freiburg representa a etapa urbana da Floresta Negra — fotografia de Michael Schmalenstroer, [origem](https://commons.wikimedia.org/wiki/File:Freiburg_-_Altstadt.jpg), licença CC BY-SA 2.5. Consulta: 12/12/2026.*
+
+
 
 ## Visão rápida da viagem
 
