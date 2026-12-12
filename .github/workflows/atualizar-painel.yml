@@ -5,6 +5,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
 
 concurrency:
   group: painel-viagens-${{ github.ref }}
@@ -27,14 +28,19 @@ jobs:
           python3 scripts/generate_dashboard.py --check
       - name: Gerar SVG
         run: python3 scripts/generate_dashboard.py
-      - name: Commit somente se houver diferença
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/painel-viagens.svg
-          if git diff --cached --quiet; then
-            echo "Painel já está atualizado; nenhum commit necessário."
-            exit 0
-          fi
-          git commit -m "docs: atualizar painel visual de viagens"
-          git push
+      - name: Abrir ou atualizar Pull Request do painel
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: automation/atualizar-painel-viagens
+          delete-branch: false
+          commit-message: "docs: atualizar painel visual de viagens"
+          title: "Atualizar painel visual de viagens"
+          body: |
+            Atualização gerada manualmente pelo workflow `workflow_dispatch`.
+
+            - O SVG foi regenerado e validado pelos testes.
+            - Este PR não altera roteiros, reservas ou decisões de viagem.
+            - Revise a diferença visual antes de mesclar.
+          add-paths: assets/painel-viagens.svg
+          base: main
