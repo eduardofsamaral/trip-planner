@@ -9,6 +9,27 @@ trip_name: "Adriático e Bálcãs Ocidentais — Albânia, Montenegro, Croácia,
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
+## Galeria de abertura — Adriático e Bálcãs Ocidentais
+
+A galeria percorre a Baía de Kotor, o patrimônio costeiro croata, a paisagem natural de Plitvice e a chegada final a Veneza.
+
+![Baía de Kotor e a cidade histórica de Kotor, em Montenegro](https://commons.wikimedia.org/wiki/Special:FilePath/Bay_of_Kotor_-_Kotor.jpg?width=1200)
+
+*A Baía de Kotor representa a etapa montenegrina — fotografia de Ingo Mehling, [origem](https://commons.wikimedia.org/wiki/File:Bay_of_Kotor_-_Kotor.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+![Telhados e muralhas da cidade antiga de Dubrovnik, na Croácia](https://commons.wikimedia.org/wiki/Special:FilePath/Dubrovnik_Old_Town_1.jpg?width=1200)
+
+*Dubrovnik sintetiza a etapa histórica da costa dálmata — fotografia de kallerna, [origem](https://commons.wikimedia.org/wiki/File:Dubrovnik_Old_Town_1.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+![Lagos e cascatas do Parque Nacional dos Lagos de Plitvice](https://commons.wikimedia.org/wiki/Special:FilePath/Plitvice_Lakes_National_Park,_Croatia.jpg?width=1200)
+
+*Plitvice representa a experiência natural prevista como excursão — fotografia de Epistola8, [origem](https://commons.wikimedia.org/wiki/File:Plitvice_Lakes_National_Park,_Croatia.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+![Grande Canal e palácios históricos de Veneza](https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Canal,_Venice,_Italy.jpg?width=1200)
+
+*Veneza encerra a rota com as duas noites turísticas já previstas — fotografia de Mgimelfarb, [origem](https://commons.wikimedia.org/wiki/File:Grand_Canal,_Venice,_Italy.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+
 
 ## Visão rápida da viagem
 
