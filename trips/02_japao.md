@@ -116,3 +116,10 @@ A galeria representa o contraste entre o Monte Fuji, a paisagem urbana de Kyoto,
 - [Okinawa — alternativa japonesa para uma viagem futura](#okinawa-—-alternativa-japonesa-para-uma-viagem-futura)
 - [Pendências de pesquisa](#pendências-de-pesquisa)
 - [20. Histórico de alterações e link de retorno ao Atlas mestre](#20-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+
+### 20. Histórico de alterações e link de retorno ao Atlas mestre
+
+#### Histórico de alterações
+- **12/12/2026 — aplicação editorial da Skill 1.33:** atrações e gastronomia separadas; classificação de acesso/excursões reposicionada; galeria de abertura e imagens culinárias atualizadas; fotografias de atrações transferidas para a seção de atrações; créditos e licenças revisados. Rotas, bases, noites e decisões preservadas.
+
+[← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
