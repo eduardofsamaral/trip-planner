@@ -1,6 +1,6 @@
 # Skill — Guia de Atrações por Cidade
 
-**Versão:** 1.0  
+**Versão:** 1.1  
 **Finalidade:** pesquisar, selecionar, classificar e documentar atrações culturais, históricas, arquitetônicas, naturais e de lazer de qualquer cidade, com informação prática verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma Skill de planejamento de viagens. Não pressupõe que exista uma viagem, roteiro ou reserva.
@@ -160,16 +160,18 @@ Incluir links diretos e data de acesso. Se fontes divergirem, descrever a diverg
 
 ## 8. Formato da resposta
 
+Aplicar obrigatoriamente o [Padrão Visual Compartilhado](./Padrao_Visual_Compartilhado.md), inclusive quando esta Skill for usada isoladamente. A resposta deve ter apelo editorial e visual: apresentar uma imagem de abertura da cidade ou região; usar imagens pertinentes junto às atrações prioritárias; agrupar fichas por região; e evitar uma relação simples de nomes ou uma tabela extensa como única forma de apresentação. Cada ficha visual deve permitir entender rapidamente o que é a atração, por que vale a visita e o que é necessário saber antes de decidir.
+
 Entregar, conforme o volume e a necessidade:
 1. **Visão geral da cidade:** identidade cultural, regiões de interesse e critério de centro adotado.
 2. **Resumo prioritário:** cinco a dez atrações mais relevantes, com justificativas.
-3. **Catálogo por região/proximidade:** fichas ou tabela comparável, com preço, estado da informação e meios de pagamento.
+3. **Catálogo visual por região/proximidade:** cartões ou fichas ilustradas, com fotografia, nome, categoria, prioridade, descrição, localização, duração e dados práticos; usar tabela apenas como índice comparativo complementar.
 4. **Atrações gratuitas e de baixo custo:** quando houver dados suficientes.
 5. **Atrações que exigem planejamento:** reserva, horários restritos, sazonalidade ou compra antecipada.
 6. **Calendário sazonal por atração:** melhores janelas, períodos a evitar, variações anuais e restrições operacionais para as atrações prioritárias.
 6. **Mapa:** incluir mapa com as atrações efetivamente recomendadas quando a distribuição geográfica ajudar a escolher ou agrupar visitas. Não mapear locais não verificados.
 7. **Lacunas e reconfirmações:** listar dados não encontrados, não confirmados e informações a verificar antes da visita.
-8. **Fontes:** referências diretas associadas às afirmações.
+8. **Fontes e créditos visuais:** referências diretas associadas às afirmações e, para cada imagem, autor/fonte, licença ou condição de uso e link de origem, conforme o padrão compartilhado.
 
 Não impor limite artificial ao catálogo; priorizar relevância e clareza. Se a lista for muito extensa, agrupar por região e categoria.
 
