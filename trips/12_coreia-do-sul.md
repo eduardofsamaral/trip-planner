@@ -66,6 +66,8 @@ A seleção combina a paisagem costeira de Jeju, a escala urbana de Seul e Busan
 ### Navegação por cidade/região
 
 - [9. Atrações por cidade ou região](#9-atrações-por-cidade-ou-região)
+- [10. Gastronomia e culinária local](#10-gastronomia-e-culinária-local)
+- [11. Atrações por modalidade de acesso e excursões específicas](#11-atrações-por-modalidade-de-acesso-e-excursões-específicas)
 - [12. Roteiro diário de referência](#12-roteiro-diário-de-referência)
 - [13. Mapas e referências visuais](#13-mapas-e-referências-visuais)
 - [Seul — palácios históricos](#seul-—-palácios-históricos)
