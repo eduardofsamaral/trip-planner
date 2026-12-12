@@ -11,7 +11,13 @@ trip_name: "Japão"
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
-## 1. Objetivo e prioridades
+> Estrutura revisada conforme a Skill de Planejamento v1.21. Valores, horários, estações e condições de entrada permanecem sujeitos a reconfirmação. Nenhuma proposta abaixo constitui reserva.
+
+---
+
+## 1. Identificação da viagem
+
+**Viagem 02 — Japão: história e cultura tradicional.** Status: pesquisando / roteiro em estruturação. A separação do Japão e da Coreia do Sul foi solicitada; cidades e sequência permanecem propostas de planejamento, não reservas.
 
 A prioridade é história japonesa, cidades históricas e cultura tradicional, em vez de concentrar muitos dias em grandes centros. Considerar as seis inclusões discutidas: **Quioto, Kanazawa, Takayama, Nara, Hiroshima e Osaka**. Tóquio, região dos Cinco Lagos/Kawaguchiko e Hakone permanecem do planejamento anterior.
 
@@ -21,7 +27,309 @@ A prioridade é história japonesa, cidades históricas e cultura tradicional, e
 - **Natureza e experiência especial:** Kawaguchiko/Monte Fuji e Hakone (ryokan/onsen).
 - **Tóquio:** chegada, adaptação e seleção de bairros/museus; estadia sem competir com o tempo das cidades históricas.
 
-## Galeria fotográfica — cidades e paisagens do roteiro
+**Origem e retorno:** Recife (REC). **Limite absoluto:** 30 dias corridos, incluindo voos, conexões, deslocamentos internos e retorno a Recife.
+
+## 2. Rota e duração
+
+**Rota-base em avaliação:** Recife (REC) → Tóquio (HND/NRT) → Kawaguchiko/Fuji → Hakone → **Nagoya (1 noite)** → Takayama → Shirakawa-go → Kanazawa → Kyoto (com bate-voltas a Nara e Uji) → Hiroshima (com Miyajima) → Osaka/Kansai (KIX) → Recife.
+
+A rota mantém o fluxo oeste após a região do Fuji e termina em Kansai, sem retornar a Tóquio. A entrada por Tóquio e saída por KIX é uma hipótese de open jaw a comparar com passagens de ida e volta pelo mesmo aeroporto. Não é uma reserva nem uma combinação de voos validada. A comparação de voos deverá respeitar a regra da Skill: no máximo uma conexão por trecho como exceção, e nenhuma conexão em país que exija visto de trânsito/entrada de brasileiros sem isenção oficial confirmada.
+
+**Duração de referência:** 19 noites no Japão e aproximadamente 23 dias porta a porta no cenário de conexão eficiente; trabalhar com margem de 24–27 dias e preservar o limite absoluto de 30 dias. A distribuição diária, sazonalidade e transportes detalhados aparecem nas seções seguintes.
+
+## 3. Época recomendada e comparativo sazonal
+
+**Data da análise:** 11/12/2026. A escolha da estação altera a experiência e a ordem mais favorável do roteiro. Sakura e koyo são fenômenos separados; não é possível observar os dois picos na mesma viagem.
+
+### Comparação das janelas
+
+| Critério | Primavera — sakura | Outono — koyo |
+|---|---|---|
+| Janela de estudo | **31/03 a 18/04/2027** (18 noites no Japão; datas representativas) | **08/11 a 26/11/2027** (18 noites no Japão; datas representativas) |
+| Melhor encaixe | Tóquio no fim de março; Fuji/Kawaguchiko no fim de março/início de abril; Kanazawa e áreas mais frias no início/meio de abril; Kyoto e Kansai no início de abril | Kawaguchiko/Hakone no começo/meio de novembro; Takayama no meio de novembro; Kanazawa no meio/fim de novembro; Kyoto e Hiroshima na segunda metade de novembro |
+| Fuji | Sakura e paisagem de primavera na região dos Cinco Lagos; visibilidade pode ser prejudicada por nuvens e mudanças rápidas do tempo | Folhagem e clima mais fresco; chance de céu mais limpo que na primavera, mas sem garantia. A JNTO observa que dias claros de inverno tendem a oferecer as melhores vistas à distância |
+| Conforto | Temperaturas geralmente agradáveis, mas alta procura, hotéis mais caros e datas de floração incertas | Temperaturas frescas, possibilidade de chuva/frio e maior procura em Kyoto; boa estação para caminhar |
+| Principal compromisso | A sequência de 18 noites não consegue garantir o pico de sakura em todas as cidades; o roteiro busca acompanhar as médias e a floração mais tardia em Hokuriku/Fuji | A folhagem começa nas áreas montanhosas e chega depois às cidades; a janela proposta acompanha essa progressão, mas Tokyo pode estar antes do pico e as datas variam |
+
+**Decisão de planejamento: manter o outono de 2027 como estação principal da Viagem 02.** A janela de referência é 08 a 26/11/2027. Ela oferece o melhor compromisso escolhido para Fuji/Kawaguchiko, folhagem de Hakone, Takayama, Kanazawa e Kyoto. A primavera não substitui nem altera esse roteiro: ganha uma sessão especial própria neste documento, para registrar a importância cultural e visual da sakura e servir de referência para uma futura viagem ou eventual mudança de prioridade.
+
+**Regra do ano-base da Skill:** em 11/12/2026, a janela de outono/2027 e a janela de primavera a partir de 31/03/2027 começam a pelo menos três meses da análise e, portanto, usam 2027. A primavera de referência não é previsão de floração nem decisão de substituir o outono principal. As datas de primavera apresentadas adiante são janelas de estudo, não reservas nem previsões de floração.
+
+### Referências sazonais por região
+
+- **Sakura:** as médias históricas de floração plena são aproximadamente 31/03 em Tóquio, 04/04 em Kyoto e Osaka, 03/04 em Hiroshima e 08/04 em Kanazawa. A variação anual pode ser de vários dias ou mais; a previsão oficial de 2027 ainda não estava publicada nas fontes consultadas em 11/12/2026. A região de Kawaguchiko teve festival de sakura de 28/03 a 15/04 em 2026; isso serve apenas como referência recente, não como calendário de 2027/2028. [JNTO — previsão de sakura 2026](https://www.japan.travel/en/see-and-do/cherry-blossom-forecast/); [médias históricas por cidade](https://www.japan-guide.com/e/e2011_when.html); [Kyoto — calendário de sakura](https://kyoto.travel/en/seasonal-info/cherryblossom/); [Fuji-Kawaguchiko — festival 2026](https://fujisan.ne.jp/event/5812/).
+- **Koyo:** o período geral no Japão vai do fim de setembro ao início de dezembro, dependendo de latitude, altitude e temperatura. Kanazawa indica normalmente meados/fim de novembro; Kyoto tem muitos pontos com pico entre meados e fim de novembro; Hakone apresenta cores de outubro a novembro. Takayama costuma atingir o melhor período nas primeiras semanas de novembro, mas precisa de confirmação mais próxima da viagem. [JNTO — folhagem de outono](https://www.japan.travel/en/see-and-do/autumn-leaves-forecast/); [Kyoto — calendário de outono](https://kyoto.travel/en/seasonal-info/autumnleaves/); [Visit Kanazawa — melhores períodos](https://visitkanazawa.jp/en/feature/detail_152.html); [JNTO — folhagem em Hakone](https://www.japan.travel/en/spot/1574/).
+- **Fuji:** a JNTO aponta o início da manhã ou o fim da tarde para vistas próximas e dias claros de inverno para vistas à distância; o Fuji costuma ficar encoberto durante a estação chuvosa de junho a meados de julho. A hospedagem de duas noites em Kawaguchiko cria mais de uma oportunidade, mas não garante visibilidade. [JNTO — pontos de observação do Fuji](https://www.japan.travel/en/fuji-guide/views-of-fuji/).
+
+### Sessão especial — primavera japonesa e sakura
+
+A primavera merece atenção própria mesmo com o outono mantido como estação principal. A sakura não é apenas uma paisagem: o **hanami** (contemplação das flores) é uma tradição social e cultural, vivida em parques, margens de rios, jardins e áreas de templos. A floração é breve: a janela de melhor observação de uma variedade pode durar poucos dias, e chuva ou vento podem acelerar a queda das pétalas. A JNTO descreve uma temporada nacional que se estende aproximadamente da segunda metade de março ao início de maio, avançando das regiões mais quentes para as mais frias. [JNTO — Sakura no Japão](https://business.jnto.go.jp/en/see-and-do/cherry-blossom-forecast/); [GO TOKYO — guia de sakura e hanami, atualizado em 11/11/2026](https://www.gotokyo.org/en/story/guide/ja/cherry-blossom-trees/index.html).
+
+**Referência de calendário — não é previsão para 2027:** dados e guias de 2026 apontaram janelas de melhor observação aproximadas de 28/03–04/04 em Tóquio, 29/03–05/04 em Kyoto, 01–07/04 em Osaka, 29/03–04/04 em Hiroshima, 02–09/04 em Kanazawa, 08–13/04 em Takayama e 06–12/04 na região dos Cinco Lagos do Fuji. Essas datas ilustram a diferença regional e não devem ser copiadas como calendário de 2027. [Japan-Guide — janelas de observação 2026 e médias](https://www.japan-guide.com/sakura/); [JNTO — progressão regional da sakura](https://www.japan.travel/en/us/press-release/japans-cherry-blossom-season-moves-north-as-spring-unfolds/).
+
+**Locais que merecem prioridade numa futura primavera:**
+
+- **Tóquio:** Chidorigafuchi e o fosso do Palácio Imperial, Ueno Park, Shinjuku Gyoen e margens do Meguro. Combina hanami urbano, jardins e iluminação noturna em alguns locais; priorizar manhãs de dias úteis para reduzir multidões. A janela típica é fim de março/início de abril, mas muda anualmente. [GO TOKYO — sakura em Tóquio](https://www.gotokyo.org/en/story/guide/guide-to-cherry-blossom-trees/index.html).
+- **Kyoto e Nara:** parques, margens do Kamo, Philosopher's Path, Maruyama Park, templos e jardins históricos; em Nara, o parque e os recintos históricos criam um contexto cultural distinto. A janela típica das variedades mais comuns concentra-se no fim de março/início de abril. Não tentar visitar todos os pontos famosos no mesmo dia.
+- **Osaka:** Osaka Castle Park e áreas ribeirinhas; boa combinação com Kyoto, mas os picos costumam coincidir, exigindo escolha de dias e bairros.
+- **Hiroshima e Miyajima:** parques e áreas junto à água oferecem uma experiência diferente do ambiente urbano de Kansai; em geral a janela é próxima à de Kyoto/Osaka.
+- **Kanazawa:** Kenrokuen e os arredores do castelo são a principal combinação de jardim histórico e sakura; tende a florescer alguns dias depois de Kyoto/Tóquio.
+- **Takayama:** a altitude e o clima mais frio podem atrasar a floração em relação às grandes cidades; é uma possibilidade interessante para prolongar a temporada, mas a data precisa ser confirmada no ano.
+- **Kawaguchiko e Monte Fuji:** a margem norte do lago e o entorno do parque Oishi são referências para combinar flores, lago e Fuji; a região costuma ter janela um pouco mais tardia que Tóquio. A Pagoda Chureito/Arakurayama Sengen Park também é um enquadramento clássico de sakura com Fuji, mas pode ficar muito cheia. **Manter duas noites em Kawaguchiko** seria especialmente valioso na primavera, para ter mais de uma manhã/tarde de observação e alguma flexibilidade meteorológica. A vista do Fuji nunca é garantida; priorizar o começo da manhã e acompanhar nuvens e câmeras locais.
+
+**Como seria uma viagem de primavera de referência:** a janela anteriormente estudada, 31/03 a 18/04/2027, pode ser mantida apenas como hipótese ilustrativa de 18 noites. Não deve ser tratada como uma segunda reserva nem como um calendário fechado. Um roteiro de primavera precisaria escolher entre (a) priorizar Tóquio + Fuji + cidades históricas centrais, aceitando que algumas localidades fiquem fora do pico, ou (b) deslocar o foco para Kanazawa/Takayama/Fuji em abril, aceitando chegar tarde para a floração principal de Tokyo/Kyoto/Osaka/Hiroshima. Não é realista prometer o pico de sakura em todas as cidades numa única sequência de 18 noites.
+
+**Estratégia sazonal:** para a viagem principal, seguir com o outono/2027 e koyo. A sessão de primavera fica como referência de uma experiência futura; se um dia a sakura passar a ser o objetivo principal, o roteiro deve ser redesenhado em torno das previsões daquele ano, em vez de apenas reutilizar o itinerário de outono invertido. A previsão de 2027 deverá ser consultada quando publicada e novamente nas semanas anteriores à viagem. A temporada é popular e exige antecedência para hospedagem, mas não comprar passagens com base apenas em médias históricas.
+
+# Comparativo sazonal — período principal x alternativo
+
+**Data da comparação:** 11/12/2026. **Escopo comum:** duas pessoas compartilhando quarto, padrão confortável, mesma rota de 19 noites no Japão e cerca de 24–27 dias porta a porta desde/para Recife. A variante não altera a rota nem as noites.
+
+| Critério | Principal — outono/2027 | Alternativo — primavera/2027 |
+|---|---|---|
+| Janela representativa | 08–27/11/2027, conforme planejamento atual | Aproximadamente 25/03–13/04/2027 |
+| Fenômeno sazonal | Koyo em montanhas e cidades históricas; folhas em diferentes altitudes prolongam a janela. | Sakura em Tóquio, Kyoto e Osaka, com janela curta e deslocamento da floração do sul para o norte; Fuji/Kawaguchiko pode florescer mais tarde. |
+| Clima | Dias amenos a frescos, em geral mais secos; noites frias em Takayama e regiões montanhosas. | Temperaturas amenas, mas maior variabilidade e possibilidade de chuva/frio; floração depende do ano. |
+| Lotação | Kyoto fica muito concorrida na segunda metade de novembro; demais regiões variam. | Semana de plena floração é um dos períodos mais concorridos e caros; hotéis e trens devem ser reservados cedo. |
+| Adequação ao roteiro | Muito boa para Kyoto, Takayama, Kanazawa e paisagens montanhosas; Fuji pode ter boa visibilidade em dias claros. | Muito boa para parques e templos em flor, mas a curta janela aumenta o risco de chegar antes/depois do pico; Shirakawa-go ainda pode ter frio residual. |
+| Orçamento para o casal | **R$ 60.000–85.000** (estimativa principal vigente, contingência incluída). | **R$ 63.000–95.000** (estimativa modelada, acréscimo potencial de 5–12% por demanda de sakura e maior pressão sobre hospedagem; tarifas aéreas precisam de cotação). |
+
+
+
+| Categoria | Comparação principal x alternativa |
+|---|---|
+| Passagens internacionais REC–Japão–REC | Pode subir na primavera por demanda de sakura; diferença depende da rota open jaw e das conexões, ainda sem cotação. |
+| Hospedagem | Maior risco de alta na primavera durante a floração; outono também é caro em Kyoto na segunda metade de novembro. |
+| Trens e transporte interno | Em geral semelhantes; reservar assentos concorridos e conferir eventuais períodos de feriado. |
+| Alimentação e transporte urbano | Sem diferença sazonal relevante prevista. |
+| Atrações e experiências | Ingressos urbanos tendem a ser semelhantes; experiências sazonais e jardins podem ter eventos/tarifas específicas. |
+| Seguro, internet e contingência | Provisão semelhante; contingência deve absorver maior volatilidade de hospedagem/voos na primavera. |
+
+**Leitura financeira:** a faixa da primavera é uma provisão comparativa, não cotação. O aumento modelado concentra-se em hospedagem nas cidades de alta demanda e em passagens internacionais; transporte interno e atrações tendem a variar menos. A faixa pode se aproximar da principal se as datas evitarem o pico de floração ou se houver reserva antecipada flexível.
+
+**Conclusão:** manter o **outono/2027** como principal, pois oferece uma janela mais longa e distribuída para koyo ao longo da rota e tende a facilitar o encaixe das cidades montanhosas. A primavera/2027 passa a ser preferível apenas se a experiência de sakura for prioridade maior que a flexibilidade de calendário e o possível aumento de custo. Ambos os cenários ficam abaixo de 30 dias porta a porta.
+
+**Fontes sazonais:** [Wonders of Japan — primavera x outono, clima, lotação e custos](https://wondersofjapan.com/plan-your-trip/spring-vs-autumn-in-japan/); [Japan Travel Guide — estações, sakura e koyo](https://www.travelers-guide.net/en/japan/seasons/); [Small Steps Japan — guia sazonal atualizado em 2026](https://www.smallstepsjapan.com/guides/best-time-to-visit-japan). Consultadas em 11/12/2026. Calendário de floração e tarifas de 2027 devem ser reconfirmados.
+
+
+- **11/12/2026 — atualização da Skill v1.9 (regra dos três meses):** a janela alternativa de primavera foi antecipada de 2028 para 2027, pois as datas representativas (fim de março a abril) estão além do limite de três meses. O outono/2027 permanece como período principal aprovado; a primavera continua apenas cenário alternativo/modelado, sem alterar o roteiro-base nem constituir reserva.
+
+## 4. Cidades-base, noites e hospedagem por região
+
+| Base | Noites | Foco | Avaliação |
+|---|---:|---|---|
+| Tóquio | 2 | adaptação, bairros históricos, museus e jardins | Manter compacta; não concorrer com o circuito histórico. |
+| Kawaguchiko | 2 | Monte Fuji, lagos e mirantes | Duas noites são importantes para ter duas janelas meteorológicas. |
+| Hakone | 1 | ryokan, onsen e paisagem | Uma noite; manter como transição, não como retorno a Tóquio. |
+| **Nagoya** | **1** | Castelo, patrimônio da cidade-castelo, jardins/museus e gastronomia regional | **Pernoite de conexão recomendado.** Divide o deslocamento Hakone–Takayama em duas etapas confortáveis; a noite permite passeio de fim de tarde e jantar, mas não uma visita completa a todas as atrações. |
+| Takayama | 2 | centro histórico, casas tradicionais e mercados | Pernoite recomendado. |
+| Kanazawa | 2 | Kenrokuen, Nagamachi, Higashi Chaya | Base histórica importante. |
+| Kyoto | 5 | templos, santuários, jardins e cultura tradicional | Principal base cultural; Nara (dia inteiro) e Uji (meio dia) como bate-voltas. |
+| Hiroshima | 2 | Parque/Museu da Paz e Miyajima | Um dia para Hiroshima e um dia para Miyajima, em bate-volta de trem + ferry. |
+| Osaka | 2 | gastronomia, castelo e bairros urbanos | Complementar; Himeji ou Kobe são opções de bate-volta, mas disputarão o único dia livre com Osaka. |
+
+**Total da opção de outono em avaliação:** 19 noites no Japão, com Nagoya incluída. A opção de primavera usa outra distribuição de noites e inverte o sentido da rota. O calendário diário prevê 23 dias corridos no cenário de conexão eficiente; trabalhar com 24–27 dias para margem e não ultrapassar 30.
+
+### Áreas candidatas para pesquisa — não são hotéis selecionados
+
+| Base | Áreas a comparar | Pontos logísticos |
+|---|---|---|
+| Tóquio | Ueno/Asakusa, Tokyo Station/Marunouchi ou Shinjuku | Comparar acesso às linhas usadas, transfer do aeroporto, ruído e deslocamento com malas. |
+| Kawaguchiko | Próximo à estação Kawaguchiko ou margem norte do lago | Verificar distância real a pé, transfer da hospedagem, vista sem pagar prémio excessivo e acesso cedo aos mirantes. |
+| Hakone | Hakone-Yumoto ou Gora, conforme ryokan e circuito escolhido | Conferir acesso com bagagem, inclinação/escadas, refeições incluídas, horário de check-in e regras do onsen. |
+| Nagoya | Entorno da estação Nagoya | Priorizar conexão simples para o Limited Express Hida e chegada/saída com malas. |
+| Takayama | Entre estação e centro histórico | Evitar trajeto longo com bagagem; conferir acesso a ônibus para Shirakawa-go. |
+| Kanazawa | Estação Kanazawa ou Korinbo/centro | Comparar conexão ferroviária, ônibus urbano e distância a Kenrokuen/Nagamachi. |
+| Kyoto | Kyoto Station, Sanjo/Kawaramachi ou outra área com acesso simples às linhas do roteiro | Ponderar acesso a Nara/Uji, atrações por setor, lotação sazonal e deslocamento noturno. |
+| Hiroshima | Entre estação Hiroshima e Hondori/Parque da Paz | Considerar chegada de shinkansen, visita ao Parque da Paz e partida para Miyajima. |
+| Osaka | Namba ou Umeda/Osaka Station | Escolher conforme aeroporto KIX, bairros pretendidos e eventual bate-volta a Himeji/Kobe. |
+
+### Critérios obrigatórios de hospedagem
+
+Para duas pessoas, priorizar conforto intermediário sem luxo e localização prática/segura. **Quarto privativo e banheiro privativo dentro da própria unidade são requisitos obrigatórios**; não considerar dormitórios nem banheiros compartilhados. Se o orçamento não comportar as opções adequadas, revisar o orçamento, sem reduzir esses requisitos.
+
+- Confirmar por escrito o tipo de quarto, uso exclusivo e banheiro privativo interno, camas e capacidade para duas pessoas.
+- Conferir endereço completo, bairro e rota real a pé/transporte até estação, atrações e ponto de embarque, incluindo o percurso com bagagem.
+- Avaliar limpeza, ruído, segurança, atendimento e avaliações recentes, não apenas nota média.
+- Comparar preço total de todas as noites com impostos, taxas e encargos, política de cancelamento, pré-pagamento e moeda de cobrança.
+- Verificar climatização/aquecimento, ventilação, roupa de cama e controle térmico para as condições de cada estação.
+- Confirmar check-in tardio, recepção, guarda-bagagem, elevador/escadas, instruções de chegada e transfer quando necessário.
+- Para ryokan em Hakone, confirmar se banheiro é privativo dentro da unidade ou compartilhado, refeições incluídas, regras do onsen e eventual suplemento por quarto/banho privativo.
+- Para Kawaguchiko, não pagar por vista presumida sem verificar orientação, obstruções e política para dias nublados.
+
+**Estado da pesquisa:** o documento define áreas candidatas e critérios, mas não contém shortlist de estabelecimentos individualmente verificados nem reservas.
+
+## 5. Bate-voltas por cidade-base
+
+Esta seção fica imediatamente após **Cidades-base e noites** para permitir a leitura conjunta: primeiro a distribuição das hospedagens; em seguida, o que pode ser visitado sem trocar de hotel. Os tempos abaixo são estimativas de planejamento por sentido, combinando o trecho principal de transporte com acessos urbanos e caminhada até as áreas turísticas. Não são horários garantidos nem cotações.
+
+| Cidade-base | Bate-volta / destino | Foco | Tempo estimado por sentido | Avaliação |
+|---|---|---|---|---|
+| Kyoto | **Nara** | Parque de Nara, Todai-ji, Kasuga Taisha e Naramachi; patrimônio da antiga capital | Trem: cerca de 34–41 min entre estações principais; estimar **1h–1h20 porta a porta** desde hospedagem central | **Recomendado — dia inteiro.** Combina muito bem com a base de Kyoto, sem bagagem nem troca de hotel. Começar cedo e agrupar Parque/Todai-ji/Kasuga; não tentar incluir muitas áreas distantes no mesmo dia. |
+| Kyoto | **Uji** | Byodo-in, Ujigami-jinja, rio Uji, história do período Heian e cultura do chá/matcha | JR Kyoto–Uji: cerca de 17 min; estimar **40–60 min porta a porta** | **Recomendado — meio dia a dia leve.** A área central é caminhável e o foco cultural complementa Kyoto. Reservar a manhã ou tarde; não é necessário pernoite. Pode ocupar o dia 14 do calendário, deixando o restante para Kyoto. |
+| Hiroshima | **Miyajima** | Santuário Itsukushima, torii, vila histórica e paisagem insular | JR Hiroshima–Miyajimaguchi: cerca de 27 min + caminhada curta + ferry de cerca de 10 min; estimar **1h–1h20 porta a porta** | **Recomendado — dia inteiro.** Já está previsto no calendário e justifica a segunda noite em Hiroshima. Verificar horários do ferry, maré e tempo disponível na ilha. |
+| Osaka | **Himeji** | Castelo de Himeji (Patrimônio Mundial), jardim Koko-en e, se houver tempo, Monte Shosha/Engyo-ji | Shinkansen: cerca de 50 min; trem local: aproximadamente 1h30; estimar **1h15–1h45 porta a porta** usando Shinkansen | **Possível, com prioridade cultural alta — dia inteiro.** Vale se o castelo for uma prioridade forte; porém ocupa praticamente o único dia completo de Osaka. Tratar como alternativa ao dia urbano de Osaka, não como acréscimo automático. |
+| Osaka | **Kobe** | Bairro histórico Kitano/Ijinkan, porto, Chinatown e jardins/teleférico de Nunobiki | JR Osaka–Sannomiya: cerca de 25 min; estimar **45–75 min porta a porta** | **Opcional — meio dia a dia inteiro.** Acesso fácil e bom contraste portuário/arquitetônico, mas, dado o foco em história tradicional, fica atrás de Himeji. Escolher Kobe ou Himeji, não presumir que ambos cabem no mesmo dia livre. |
+| Takayama | **Shirakawa-go** | Vila histórica de casas gassho-zukuri e paisagem rural | Ônibus: cerca de 50 min por trecho entre terminais; estimar **1h–1h15 porta a porta** | **Não fazer como bate-volta neste roteiro.** A melhor solução é a parada de sentido único Takayama → Shirakawa-go → Kanazawa, já prevista na rota, evitando repetir o trajeto e carregar bagagem sem planejamento. |
+
+### Destinos que não devem virar bate-volta neste roteiro
+
+- **Kawaguchiko / Monte Fuji:** manter duas noites. A pernoite cria mais de uma janela de observação e reduz a dependência de um único período de céu limpo; não substituir por excursão de ida e volta desde Tóquio.
+- **Hakone:** manter uma noite entre Kawaguchiko e Takayama, como transição e experiência de ryokan/onsen; não voltar a Tóquio para visitá-la.
+- **Tóquio:** com apenas duas noites e chegada internacional, não acrescentar Kamakura ou Nikko nesta versão. Priorizar adaptação e atrações selecionadas da própria cidade.
+- **Shirakawa-go:** já foi posicionada como parada de passagem. Fazer também a ida e volta desde Takayama ou Kanazawa duplicaria deslocamento.
+- **Osaka:** o calendário oferece apenas um dia completo antes da margem para KIX. Himeji tem maior prioridade histórica; Kobe é uma alternativa mais curta. A escolha deve ser feita depois de decidir o que se deseja ver em Osaka, sem comprimir os três destinos.
+
+### Aplicação ao calendário atual
+
+- **Dia 14 — Kyoto / Uji (opcional recomendado):** reservar meio dia para Uji e o restante para Kyoto, ou manter o dia inteiro em Kyoto se o ritmo estiver cheio.
+- **Dia 15 — Kyoto / Nara:** manter Nara como bate-volta de dia inteiro.
+- **Dia 17 — Hiroshima / Miyajima:** manter Miyajima como excursão de dia inteiro.
+- **Dia 19 — Osaka:** manter o dia urbano como plano-base; Himeji pode substituí-lo se o castelo for prioridade maior. Kobe é uma alternativa mais leve, não um segundo bate-volta adicional.
+
+**Fontes e bases de tempo consultadas em 11/12/2026:** [Nara — acesso oficial às principais cidades](https://www.visitnara.jp/travel-to-nara/); [JNTO — Uji, acesso e atrações](https://www.japan.travel/en/spot/2017/); [Byodo-in — acesso ferroviário](https://www.byodoin.or.jp/common/pdf/en/access-train.pdf); [Miyajima Official — acesso, trem e ferry](https://visit-miyajima-japan.com/en/prepare-your-stay/comment-venir.html); [JNTO — bate-voltas de Osaka, incluindo Himeji](https://www.japan.travel/en/ca/inspiration/10-unforgettable-day-trips-from-osaka/); [JNTO — Kobe em um dia](https://www.japan.travel/pt/itineraries/exploring-kobe-a-city-where-the-tradition-and-modernity-meet/); [Nohi Bus — Takayama/Shirakawa-go/Kanazawa](https://www.nouhibus.co.jp/route_bus/shirakawago_en/).
+
+> Os tempos porta a porta são faixas de planejamento derivadas dos tempos de trem/ônibus/ferry publicados e de margens para acesso e caminhada. Antes da viagem, conferir a hospedagem exata, estações de partida, frequência, obras, horários de atrações e eventuais reservas.
+
+## 6. Atrações por modalidade de acesso e excursões específicas
+
+### Critérios da classificação
+
+- **A — Autônomo:** transporte público e caminhada, sem necessidade de excursão.
+- **B — Conexão/trecho local:** transporte público com conexão ou complemento local.
+- **C — Excursão recomendada:** operador/guia facilita, mas não é obrigatório.
+- **D — Serviço especializado praticamente necessário:** motorista, transfer ou operador é a solução prática para a visita na configuração proposta.
+- **E — Condição especial:** clima, sazonalidade, reserva, lotação ou operação exige confirmação específica.
+
+| Atração / trecho | Classe | Acesso autônomo | Serviço/guia | Tempo útil e observações | Pendências |
+|---|---|---|---|---|---|
+| Tóquio — bairros, museus, jardins e áreas históricas | A | Metrô/JR e caminhada | Guia opcional | Agrupar bairros por setor; manter ritmo leve após chegada | Definir museus e dias de funcionamento. |
+| Kawaguchiko / Cinco Lagos e mirantes do Fuji | B/E | Trem/ônibus e linhas locais | Ônibus local, táxi ou excursão podem ajudar em mirantes mais afastados | Duas noites oferecem janelas meteorológicas adicionais, não garantia de vista | Conferir previsão, câmeras, frequência dos ônibus e clima. |
+| Hakone — circuito, lago, teleférico e ryokan/onsen | B/E | Transporte público regional e passes, com trocas entre modos | Guia não necessário; transfer pode ajudar com bagagem | Circuito sujeito a operação, clima e fechamento de trechos | Confirmar passe, horários, funcionamento do teleférico/barco e regras do onsen. |
+| Nagoya — castelo e áreas centrais | A | Metrô/ônibus e caminhada | Guia opcional | Uma noite de conexão; não ampliar sem decisão | Verificar horários do castelo e museus. |
+| Takayama — centro histórico e mercados | A | Caminhada a partir de base central | Guia opcional | Agrupar Sanmachi Suji, Jinya e mercados | Confirmar dias/horários de mercados e atrações. |
+| Takayama → Shirakawa-go → Kanazawa | B/E | Ônibus rodoviário direto com reserva/horário | Serviço de ônibus necessário para a ligação proposta; não requer excursão guiada | Parada de algumas horas; atenção a bagagem e conexão | Confirmar reserva, horários, tarifas, bagagem e guarda-volumes. |
+| Kanazawa — Kenrokuen, castelo e Nagamachi | A | Ônibus urbano e caminhada | Guia opcional | Agrupar jardim/castelo e distrito samurai por setor | Confirmar horários e tarifas dos jardins/museus. |
+| Kyoto — templos, jardins e bairros históricos | A | Trem, metrô, ônibus e caminhada | Guia opcional | Planejar por zonas; prever multidões em novembro | Conferir reservas e horários de atrações populares. |
+| Nara — parque e patrimônio histórico | A/B | Trem desde Kyoto e caminhada; transporte local conforme ponto | Guia opcional | Bate-volta de dia inteiro, já contemplado na base Kyoto | Conferir horários ferroviários e regras de convivência com cervos. |
+| Uji — Byodo-in, rio e cultura do chá | B | Trem desde Kyoto e caminhada | Guia opcional | Bate-volta de meio dia, opcional | Confirmar horário de Byodo-in e atividades de chá. |
+| Hiroshima — Parque e Museu Memorial da Paz | A | Tram/ônibus e caminhada | Guia opcional | Reservar tempo respeitoso para o museu | Conferir dias/horários e eventual necessidade de reserva. |
+| Miyajima — santuário Itsukushima e área histórica | B/E | Trem local + ferry + caminhada | Excursão não necessária | Dia inteiro; marés e horários influenciam a experiência | Conferir ferry, marés, obras, acesso e horários do santuário. |
+| Osaka — castelo, gastronomia e bairros | A | Metrô/JR e caminhada | Guia opcional | Não sacrificar noites de Kyoto para ampliar Osaka sem revisão | Escolher entre cidade, Himeji ou Kobe no dia livre. |
+| Himeji ou Kobe desde Osaka (alternativas) | B | Trem e caminhada/transporte local | Guia opcional | Alternativas concorrentes; não assumir ambas no mesmo dia | Comparar duração porta a porta e horários na data. |
+
+A classificação é preliminar e baseada no roteiro e nas fontes já citadas; não substitui a confirmação de horários, reservas, clima e operação no ano da viagem.
+
+## 7. Atrações e passeios por cidade ou região
+
+### Tóquio
+- Selecionar bairros históricos, museus e arquitetura conforme interesse; evitar transformar a etapa em foco principal.
+- Reservar tempo para chegada, fuso e adaptação.
+
+### Kawaguchiko / Cinco Lagos
+- Paisagens do Monte Fuji, lagos e mirantes; escolher atividades conforme clima e visibilidade.
+- Não prometer vista do Fuji em datas específicas; incluir plano alternativo para céu encoberto.
+
+### Hakone
+- Ryokan tradicional e banho termal (onsen) como experiência principal.
+- Avaliar circuito local de transporte, museus e paisagens apenas se couber sem sobrecarregar a noite de hospedagem.
+
+### Nagoya
+- Usar a parada como pausa entre Hakone e Takayama, sem tentar cobrir a cidade inteira.
+- Priorizar o **Castelo de Nagoya** e, se o horário de chegada permitir, o Tokugawa Art Museum/Tokugawaen ou o Atsuta Jingu.
+- A JNTO sugere um dia para Nagoya, com foco no castelo, museu industrial Toyota e gastronomia regional; com apenas uma noite, escolher uma ou duas atrações, não todas. [JNTO — A Taste of Nagoya](https://faq.japan-travel.jnto.go.jp/en/itineraries/a-taste-of-nagoya/).
+
+### Takayama
+- Sanmachi Suji/centro histórico, casas de madeira, mercados e cultura regional.
+- Considerar Shirakawa-go como parada de passagem entre Takayama e Kanazawa, em vez de excursão de ida e volta.
+
+### Kanazawa
+- Jardim Kenrokuen, distrito samurai Nagamachi, Higashi Chaya e patrimônio cultural.
+- Dois dias permitem explorar a cidade sem comprimir os deslocamentos.
+
+### Quioto
+- Templos e santuários, jardins, bairros históricos de Higashiyama/Gion e experiências culturais tradicionais.
+- Distribuir atrações por áreas para evitar cruzar a cidade repetidamente.
+
+### Nara — bate-volta desde Quioto
+- Parque de Nara, Todai-ji, Kasuga Taisha e área histórica.
+- Manter como bate-volta sem troca de hotel; confirmar tempos completos entre hospedagem, estação, trem e atrações.
+
+### Uji — bate-volta de meio dia desde Kyoto
+- Byodo-in, Ujigami-jinja, rio Uji, lojas tradicionais de chá e referências literárias do período Heian.
+- Priorizar a área central, que pode ser percorrida a pé a partir das estações; manter como passeio opcional de meio dia, sem pernoite.
+- Fonte de acesso e contexto: [JNTO — Uji](https://www.japan.travel/en/spot/2017/).
+
+### Hiroshima e Miyajima
+- Hiroshima: Parque Memorial da Paz e museu, com tempo para visita respeitosa e sem pressa.
+- Miyajima: santuário Itsukushima e área histórica; excursão de dia inteiro, considerando trem local e ferry.
+- Um ou dois pernoites em Hiroshima, conforme a inclusão de Miyajima e horários.
+
+### Osaka
+- Estadia curta para gastronomia, bairros e atrações selecionadas.
+- Não retirar noites de Quioto ou Kanazawa para ampliar Osaka, salvo mudança explícita de prioridade.
+
+## 8. Roteiro diário de referência
+
+### Calendário diário de referência — 23 dias porta a porta
+
+| Dia | Base / deslocamento | Plano principal |
+|---:|---|---|
+| 1 | Recife | Embarque internacional; início da contagem dos 30 dias. |
+| 2 | Tóquio | Chegada prevista, imigração, traslado e descanso. |
+| 3 | Tóquio | Um dia completo para bairros históricos, museu ou jardim; ritmo leve. |
+| 4 | Kawaguchiko | Ônibus/trem desde Tóquio; primeiro mirante do Fuji se o tempo permitir. |
+| 5 | Kawaguchiko | Dia-reserva meteorológica para Fuji, lagos e mirantes; alternativa indoor se encoberto. |
+| 6 | Hakone | Ônibus via Gotemba; chegada, ryokan/onsen e passeio local leve. |
+| 7 | Nagoya | Hakone → Odawara → Nagoya; deslocamento mais curto, check-in e passeio leve no fim da tarde/noite. |
+| 8 | Takayama | Nagoya → Takayama pelo Limited Express Hida; chegada e tarde no centro histórico. |
+| 9 | Takayama | Takayama Jinya, Sanmachi Suji, mercados e patrimônio local. |
+| 10 | Kanazawa | Ônibus Takayama → Shirakawa-go; visita de algumas horas; continuação a Kanazawa. |
+| 11 | Kanazawa | Kenrokuen, castelo e distrito samurai Nagamachi. |
+| 12 | Kyoto | Trem Kanazawa → Tsuruga → Kyoto; tarde livre e passeio próximo à hospedagem. |
+| 13 | Kyoto | Higashiyama, Kiyomizu-dera e Gion, agrupados por área. |
+| 14 | Kyoto | Arashiyama ou norte/oeste da cidade, sem misturar áreas distantes no mesmo dia. |
+| 15 | Kyoto / Uji (opcional) | Bate-volta de meio dia a Uji (Byodo-in, rio e cultura do chá); restante do dia livre para Kyoto. Se o ritmo estiver cheio, manter o dia integral em Kyoto. |
+| 16 | Kyoto / Nara | Bate-volta a Nara; retorno à mesma hospedagem. |
+| 17 | Hiroshima | Shinkansen desde Kyoto; Parque e Museu Memorial da Paz. |
+| 18 | Hiroshima / Miyajima | Excursão de dia inteiro a Miyajima; retorno a Hiroshima. |
+| 19 | Osaka | Trem-bala até Osaka; check-in e passeio noturno próximo. |
+| 20 | Osaka | Dia completo para castelo, bairros e gastronomia. |
+| 21 | Osaka / KIX | Margem para aeroporto e voo internacional de retorno. |
+| 22 | Em trânsito | Conexão/voo de retorno. |
+| 23 | Recife | Chegada prevista a Recife; fim da contagem. |
+
+**Duração de referência:** 23 dias corridos no cenário com uma noite em Nagoya, com possibilidade de chegar a **24–27 dias** conforme horários e conexões internacionais. Manter pelo menos 3–4 dias de margem até o limite absoluto de 30 dias. A duração final só será confirmada depois de validar voos reais desde/para REC e o tempo de conexão.
+
+### Como posicionar o calendário em cada estação
+
+- **Outono/2027 — hipótese recomendada:** janela de 08 a 27/11/2027, com **19 noites**: Tóquio (08–10/11, 2 noites), Kawaguchiko (10–12/11, 2), Hakone (12–13/11, 1), **Nagoya (13–14/11, 1)**, Takayama (14–16/11, 2), Kanazawa (16–18/11, 2), Kyoto (18–23/11, 5), Hiroshima (23–25/11, 2) e Osaka (25–27/11, 2). As datas são uma janela de trabalho, não disponibilidade confirmada; Kyoto coincide parcialmente com o feriado de 23/11 e pode ter maior procura. A ordem busca acompanhar as cores desde Kawaguchiko e Takayama, passando por Kanazawa, até Kyoto e Hiroshima. Kawaguchiko costuma atingir seu melhor período de folhagem em novembro; Takayama tem pico geralmente no início/meio de novembro, podendo ainda conservar cores até o fim do mês; Kanazawa costuma ter melhor período entre meados e fim de novembro; Kyoto concentra muitos picos entre meados e fim de novembro. Por isso, Takayama pode estar na transição do pico para o fim da folhagem, enquanto Kyoto ganha cinco noites para aproximar a visita do período mais favorável. A janela não garante pico em todos os pontos e Tóquio não é prioridade de folhagem nesta rota. [Fuji Five Lakes — folhagem de outono](https://www.mt-fuji.gr.jp/en/autumn-leaves/); [Takayama — calendário médio de folhagem](https://www.insidekyoto.com/takayama-fall-foliage); [Visit Kanazawa — melhor época](https://visitkanazawa.jp/en/feature/detail_152.html); [Kyoto — calendário oficial de folhagem](https://kyoto.travel/en/seasonal-info/autumnleaves/).
+- **Primavera — sessão sazonal, não roteiro principal:** a referência de 31/03 a 18/04/2027 permanece apenas para comparação. Não aprovar a rota inversa nem alterar os voos de entrada/saída do plano de outono. Caso a primavera seja escolhida futuramente como objetivo de viagem, redesenhar a sequência a partir da previsão de sakura daquele ano e da prioridade entre Tóquio, Fuji, Kansai e Hokuriku.
+
+**Importante:** os calendários de sakura e koyo são médias e referências de anos recentes. A floração/folhagem pode adiantar ou atrasar por temperatura, altitude e exposição; a rota deve ser revalidada com as previsões oficiais do ano de viagem antes de comprar passagens.
+
+### Atenção especial: Hakone e Kawaguchiko
+
+Hakone permanece **entre Kawaguchiko e Takayama**, sem retorno a Tóquio.
+
+1. **Tóquio → Kawaguchiko:** ônibus direto desde Shinjuku ou trem, conforme hotel e horários. O portal oficial Japan National Parks informa cerca de 2h20 de ônibus e serviços ferroviários diretos limitados em torno de 2h; somar acesso ao terminal, espera e traslado final. [Japan National Parks — acesso ao Fuji-Hakone-Izu](https://www.japan.travel/national-parks/parks/fuji-hakone-izu/how-to-get-there/).
+2. **Kawaguchiko → Hakone:** não presumir ligação ferroviária direta. A opção terrestre a estudar é ônibus via Gotemba, com troca e dependência de horários; a viagem tende a consumir boa parte da manhã/tarde. Reservar margem e reconfirmar a ligação para o bairro/ryokan escolhido. [Tabela Gotemba–Kawaguchiko](https://www.japan-guide.com/bus/gotemba.html); [rota atualizada via Gotemba](https://waysofjapan.com/articles/hakone-and-kawaguchiko-in-one-trip/).
+3. **Hakone → Takayama:** seguir até Odawara, Shinkansen para Nagoya e Limited Express Hida para Takayama. O Hida leva aproximadamente 2h20–2h30; somando o acesso a Odawara, o Shinkansen, a conexão e o trecho final, reservar **4h30–5h30 porta a porta** como estimativa de planejamento. [JR Central — roteiro Nagoya/Takayama](https://global.jr-central.co.jp/en/goldenroute/itineraries/takayama-gero-craftsmanship-onsen/).
+
+## 9. Mapas e referências visuais
+
+### Mapas
+
+- [Mapa geral: Tóquio → Kawaguchiko → Hakone → Nagoya → Takayama → Kanazawa → Kyoto → Hiroshima → Osaka](https://www.google.com/maps/dir/?api=1&origin=Tokyo%2C%20Japan&destination=Osaka%2C%20Japan&waypoints=Kawaguchiko%2C%20Yamanashi%2C%20Japan%7CHakone%2C%20Kanagawa%2C%20Japan%7CNagoya%2C%20Aichi%2C%20Japan%7CTakayama%2C%20Gifu%2C%20Japan%7CKanazawa%2C%20Ishikawa%2C%20Japan%7CKyoto%2C%20Japan%7CHiroshima%2C%20Japan)
+- [Mapa de Fuji/Kawaguchiko e Hakone](https://www.google.com/maps/dir/?api=1&origin=Kawaguchiko%2C%20Yamanashi%2C%20Japan&destination=Hakone%2C%20Kanagawa%2C%20Japan&waypoints=Gotemba%2C%20Shizuoka%2C%20Japan)
+- [Mapa Takayama — Shirakawa-go — Kanazawa](https://www.google.com/maps/dir/?api=1&origin=Takayama%2C%20Gifu%2C%20Japan&destination=Kanazawa%2C%20Ishikawa%2C%20Japan&waypoints=Shirakawa-go%2C%20Gifu%2C%20Japan)
+- [Mapa de Kyoto — bate-voltas a Nara e Uji](https://www.google.com/maps/dir/?api=1&origin=Kyoto%2C%20Japan&destination=Nara%2C%20Japan&waypoints=Uji%2C%20Kyoto%2C%20Japan)
+- [Mapa Hiroshima e Miyajima](https://www.google.com/maps/dir/?api=1&origin=Hiroshima%2C%20Japan&destination=Miyajima%2C%20Hatsukaichi%2C%20Japan)
+- [Mapa Osaka — opções de bate-volta a Himeji e Kobe](https://www.google.com/maps/dir/?api=1&origin=Osaka%2C%20Japan&destination=Himeji%2C%20Hyogo%2C%20Japan&waypoints=Kobe%2C%20Hyogo%2C%20Japan)
+
+> Mapas ilustram a geografia e não validam horários ou rotas de transporte público. Confirmar cada trecho nos operadores oficiais.
+
+### Galeria fotográfica — cidades e paisagens do roteiro
 
 As fotografias abaixo são referências visuais dos lugares e atrações estudados. Não representam previsão de clima, floração ou folhagem para as datas propostas. As imagens estão hospedadas no Wikimedia Commons; os créditos e licenças estão indicados ao final da galeria.
 
@@ -73,199 +381,9 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 As licenças CC BY exigem atribuição; as licenças CC BY-SA também exigem que adaptações sejam compartilhadas sob licença compatível. Não foram feitas alterações nas fotografias. Conferir novamente as páginas de origem caso as imagens sejam reutilizadas fora deste documento.
 
-## 2. Sazonalidade: sakura, koyo e Monte Fuji
+## 10. Transportes internacionais e internos
 
-**Data da análise:** 11/12/2026. A escolha da estação altera a experiência e a ordem mais favorável do roteiro. Sakura e koyo são fenômenos separados; não é possível observar os dois picos na mesma viagem.
-
-### Comparação das janelas
-
-| Critério | Primavera — sakura | Outono — koyo |
-|---|---|---|
-| Janela de estudo | **31/03 a 18/04/2027** (18 noites no Japão; datas representativas) | **08/11 a 26/11/2027** (18 noites no Japão; datas representativas) |
-| Melhor encaixe | Tóquio no fim de março; Fuji/Kawaguchiko no fim de março/início de abril; Kanazawa e áreas mais frias no início/meio de abril; Kyoto e Kansai no início de abril | Kawaguchiko/Hakone no começo/meio de novembro; Takayama no meio de novembro; Kanazawa no meio/fim de novembro; Kyoto e Hiroshima na segunda metade de novembro |
-| Fuji | Sakura e paisagem de primavera na região dos Cinco Lagos; visibilidade pode ser prejudicada por nuvens e mudanças rápidas do tempo | Folhagem e clima mais fresco; chance de céu mais limpo que na primavera, mas sem garantia. A JNTO observa que dias claros de inverno tendem a oferecer as melhores vistas à distância |
-| Conforto | Temperaturas geralmente agradáveis, mas alta procura, hotéis mais caros e datas de floração incertas | Temperaturas frescas, possibilidade de chuva/frio e maior procura em Kyoto; boa estação para caminhar |
-| Principal compromisso | A sequência de 18 noites não consegue garantir o pico de sakura em todas as cidades; o roteiro busca acompanhar as médias e a floração mais tardia em Hokuriku/Fuji | A folhagem começa nas áreas montanhosas e chega depois às cidades; a janela proposta acompanha essa progressão, mas Tokyo pode estar antes do pico e as datas variam |
-
-**Decisão de planejamento: manter o outono de 2027 como estação principal da Viagem 02.** A janela de referência é 08 a 26/11/2027. Ela oferece o melhor compromisso escolhido para Fuji/Kawaguchiko, folhagem de Hakone, Takayama, Kanazawa e Kyoto. A primavera não substitui nem altera esse roteiro: ganha uma sessão especial própria neste documento, para registrar a importância cultural e visual da sakura e servir de referência para uma futura viagem ou eventual mudança de prioridade.
-
-**Regra do ano-base da Skill:** em 11/12/2026, a janela de outono/2027 e a janela de primavera a partir de 31/03/2027 começam a pelo menos três meses da análise e, portanto, usam 2027. A primavera de referência não é previsão de floração nem decisão de substituir o outono principal. As datas de primavera apresentadas adiante são janelas de estudo, não reservas nem previsões de floração.
-
-### Referências sazonais por região
-
-- **Sakura:** as médias históricas de floração plena são aproximadamente 31/03 em Tóquio, 04/04 em Kyoto e Osaka, 03/04 em Hiroshima e 08/04 em Kanazawa. A variação anual pode ser de vários dias ou mais; a previsão oficial de 2027 ainda não estava publicada nas fontes consultadas em 11/12/2026. A região de Kawaguchiko teve festival de sakura de 28/03 a 15/04 em 2026; isso serve apenas como referência recente, não como calendário de 2027/2028. [JNTO — previsão de sakura 2026](https://www.japan.travel/en/see-and-do/cherry-blossom-forecast/); [médias históricas por cidade](https://www.japan-guide.com/e/e2011_when.html); [Kyoto — calendário de sakura](https://kyoto.travel/en/seasonal-info/cherryblossom/); [Fuji-Kawaguchiko — festival 2026](https://fujisan.ne.jp/event/5812/).
-- **Koyo:** o período geral no Japão vai do fim de setembro ao início de dezembro, dependendo de latitude, altitude e temperatura. Kanazawa indica normalmente meados/fim de novembro; Kyoto tem muitos pontos com pico entre meados e fim de novembro; Hakone apresenta cores de outubro a novembro. Takayama costuma atingir o melhor período nas primeiras semanas de novembro, mas precisa de confirmação mais próxima da viagem. [JNTO — folhagem de outono](https://www.japan.travel/en/see-and-do/autumn-leaves-forecast/); [Kyoto — calendário de outono](https://kyoto.travel/en/seasonal-info/autumnleaves/); [Visit Kanazawa — melhores períodos](https://visitkanazawa.jp/en/feature/detail_152.html); [JNTO — folhagem em Hakone](https://www.japan.travel/en/spot/1574/).
-- **Fuji:** a JNTO aponta o início da manhã ou o fim da tarde para vistas próximas e dias claros de inverno para vistas à distância; o Fuji costuma ficar encoberto durante a estação chuvosa de junho a meados de julho. A hospedagem de duas noites em Kawaguchiko cria mais de uma oportunidade, mas não garante visibilidade. [JNTO — pontos de observação do Fuji](https://www.japan.travel/en/fuji-guide/views-of-fuji/).
-
-### Sessão especial — primavera japonesa e sakura
-
-A primavera merece atenção própria mesmo com o outono mantido como estação principal. A sakura não é apenas uma paisagem: o **hanami** (contemplação das flores) é uma tradição social e cultural, vivida em parques, margens de rios, jardins e áreas de templos. A floração é breve: a janela de melhor observação de uma variedade pode durar poucos dias, e chuva ou vento podem acelerar a queda das pétalas. A JNTO descreve uma temporada nacional que se estende aproximadamente da segunda metade de março ao início de maio, avançando das regiões mais quentes para as mais frias. [JNTO — Sakura no Japão](https://business.jnto.go.jp/en/see-and-do/cherry-blossom-forecast/); [GO TOKYO — guia de sakura e hanami, atualizado em 11/11/2026](https://www.gotokyo.org/en/story/guide/ja/cherry-blossom-trees/index.html).
-
-**Referência de calendário — não é previsão para 2027:** dados e guias de 2026 apontaram janelas de melhor observação aproximadas de 28/03–04/04 em Tóquio, 29/03–05/04 em Kyoto, 01–07/04 em Osaka, 29/03–04/04 em Hiroshima, 02–09/04 em Kanazawa, 08–13/04 em Takayama e 06–12/04 na região dos Cinco Lagos do Fuji. Essas datas ilustram a diferença regional e não devem ser copiadas como calendário de 2027. [Japan-Guide — janelas de observação 2026 e médias](https://www.japan-guide.com/sakura/); [JNTO — progressão regional da sakura](https://www.japan.travel/en/us/press-release/japans-cherry-blossom-season-moves-north-as-spring-unfolds/).
-
-**Locais que merecem prioridade numa futura primavera:**
-
-- **Tóquio:** Chidorigafuchi e o fosso do Palácio Imperial, Ueno Park, Shinjuku Gyoen e margens do Meguro. Combina hanami urbano, jardins e iluminação noturna em alguns locais; priorizar manhãs de dias úteis para reduzir multidões. A janela típica é fim de março/início de abril, mas muda anualmente. [GO TOKYO — sakura em Tóquio](https://www.gotokyo.org/en/story/guide/guide-to-cherry-blossom-trees/index.html).
-- **Kyoto e Nara:** parques, margens do Kamo, Philosopher's Path, Maruyama Park, templos e jardins históricos; em Nara, o parque e os recintos históricos criam um contexto cultural distinto. A janela típica das variedades mais comuns concentra-se no fim de março/início de abril. Não tentar visitar todos os pontos famosos no mesmo dia.
-- **Osaka:** Osaka Castle Park e áreas ribeirinhas; boa combinação com Kyoto, mas os picos costumam coincidir, exigindo escolha de dias e bairros.
-- **Hiroshima e Miyajima:** parques e áreas junto à água oferecem uma experiência diferente do ambiente urbano de Kansai; em geral a janela é próxima à de Kyoto/Osaka.
-- **Kanazawa:** Kenrokuen e os arredores do castelo são a principal combinação de jardim histórico e sakura; tende a florescer alguns dias depois de Kyoto/Tóquio.
-- **Takayama:** a altitude e o clima mais frio podem atrasar a floração em relação às grandes cidades; é uma possibilidade interessante para prolongar a temporada, mas a data precisa ser confirmada no ano.
-- **Kawaguchiko e Monte Fuji:** a margem norte do lago e o entorno do parque Oishi são referências para combinar flores, lago e Fuji; a região costuma ter janela um pouco mais tardia que Tóquio. A Pagoda Chureito/Arakurayama Sengen Park também é um enquadramento clássico de sakura com Fuji, mas pode ficar muito cheia. **Manter duas noites em Kawaguchiko** seria especialmente valioso na primavera, para ter mais de uma manhã/tarde de observação e alguma flexibilidade meteorológica. A vista do Fuji nunca é garantida; priorizar o começo da manhã e acompanhar nuvens e câmeras locais.
-
-**Como seria uma viagem de primavera de referência:** a janela anteriormente estudada, 31/03 a 18/04/2027, pode ser mantida apenas como hipótese ilustrativa de 18 noites. Não deve ser tratada como uma segunda reserva nem como um calendário fechado. Um roteiro de primavera precisaria escolher entre (a) priorizar Tóquio + Fuji + cidades históricas centrais, aceitando que algumas localidades fiquem fora do pico, ou (b) deslocar o foco para Kanazawa/Takayama/Fuji em abril, aceitando chegar tarde para a floração principal de Tokyo/Kyoto/Osaka/Hiroshima. Não é realista prometer o pico de sakura em todas as cidades numa única sequência de 18 noites.
-
-**Estratégia sazonal:** para a viagem principal, seguir com o outono/2027 e koyo. A sessão de primavera fica como referência de uma experiência futura; se um dia a sakura passar a ser o objetivo principal, o roteiro deve ser redesenhado em torno das previsões daquele ano, em vez de apenas reutilizar o itinerário de outono invertido. A previsão de 2027 deverá ser consultada quando publicada e novamente nas semanas anteriores à viagem. A temporada é popular e exige antecedência para hospedagem, mas não comprar passagens com base apenas em médias históricas.
-
-## 3. Rota e duração — proposta contínua
-
-**Rota-base em avaliação:** Recife (REC) → Tóquio (HND/NRT) → Kawaguchiko/Fuji → Hakone → **Nagoya (1 noite)** → Takayama → Shirakawa-go → Kanazawa → Kyoto (com bate-voltas a Nara e Uji) → Hiroshima (com Miyajima) → Osaka/Kansai (KIX) → Recife.
-
-A rota mantém o fluxo oeste após a região do Fuji e termina em Kansai, sem retornar a Tóquio. A entrada por Tóquio e saída por KIX é uma hipótese de open jaw a comparar com passagens de ida e volta pelo mesmo aeroporto. Não é uma reserva nem uma combinação de voos validada. A comparação de voos deverá respeitar a regra da Skill: no máximo uma conexão por trecho como exceção, e nenhuma conexão em país que exija visto de trânsito/entrada de brasileiros sem isenção oficial confirmada.
-
-### Calendário diário de referência — 23 dias porta a porta
-
-| Dia | Base / deslocamento | Plano principal |
-|---:|---|---|
-| 1 | Recife | Embarque internacional; início da contagem dos 30 dias. |
-| 2 | Tóquio | Chegada prevista, imigração, traslado e descanso. |
-| 3 | Tóquio | Um dia completo para bairros históricos, museu ou jardim; ritmo leve. |
-| 4 | Kawaguchiko | Ônibus/trem desde Tóquio; primeiro mirante do Fuji se o tempo permitir. |
-| 5 | Kawaguchiko | Dia-reserva meteorológica para Fuji, lagos e mirantes; alternativa indoor se encoberto. |
-| 6 | Hakone | Ônibus via Gotemba; chegada, ryokan/onsen e passeio local leve. |
-| 7 | Nagoya | Hakone → Odawara → Nagoya; deslocamento mais curto, check-in e passeio leve no fim da tarde/noite. |
-| 8 | Takayama | Nagoya → Takayama pelo Limited Express Hida; chegada e tarde no centro histórico. |
-| 9 | Takayama | Takayama Jinya, Sanmachi Suji, mercados e patrimônio local. |
-| 10 | Kanazawa | Ônibus Takayama → Shirakawa-go; visita de algumas horas; continuação a Kanazawa. |
-| 11 | Kanazawa | Kenrokuen, castelo e distrito samurai Nagamachi. |
-| 12 | Kyoto | Trem Kanazawa → Tsuruga → Kyoto; tarde livre e passeio próximo à hospedagem. |
-| 13 | Kyoto | Higashiyama, Kiyomizu-dera e Gion, agrupados por área. |
-| 14 | Kyoto | Arashiyama ou norte/oeste da cidade, sem misturar áreas distantes no mesmo dia. |
-| 15 | Kyoto / Uji (opcional) | Bate-volta de meio dia a Uji (Byodo-in, rio e cultura do chá); restante do dia livre para Kyoto. Se o ritmo estiver cheio, manter o dia integral em Kyoto. |
-| 16 | Kyoto / Nara | Bate-volta a Nara; retorno à mesma hospedagem. |
-| 17 | Hiroshima | Shinkansen desde Kyoto; Parque e Museu Memorial da Paz. |
-| 18 | Hiroshima / Miyajima | Excursão de dia inteiro a Miyajima; retorno a Hiroshima. |
-| 19 | Osaka | Trem-bala até Osaka; check-in e passeio noturno próximo. |
-| 20 | Osaka | Dia completo para castelo, bairros e gastronomia. |
-| 21 | Osaka / KIX | Margem para aeroporto e voo internacional de retorno. |
-| 22 | Em trânsito | Conexão/voo de retorno. |
-| 23 | Recife | Chegada prevista a Recife; fim da contagem. |
-
-**Duração de referência:** 23 dias corridos no cenário com uma noite em Nagoya, com possibilidade de chegar a **24–27 dias** conforme horários e conexões internacionais. Manter pelo menos 3–4 dias de margem até o limite absoluto de 30 dias. A duração final só será confirmada depois de validar voos reais desde/para REC e o tempo de conexão.
-
-### Como posicionar o calendário em cada estação
-
-- **Outono/2027 — hipótese recomendada:** janela de 08 a 27/11/2027, com **19 noites**: Tóquio (08–10/11, 2 noites), Kawaguchiko (10–12/11, 2), Hakone (12–13/11, 1), **Nagoya (13–14/11, 1)**, Takayama (14–16/11, 2), Kanazawa (16–18/11, 2), Kyoto (18–23/11, 5), Hiroshima (23–25/11, 2) e Osaka (25–27/11, 2). As datas são uma janela de trabalho, não disponibilidade confirmada; Kyoto coincide parcialmente com o feriado de 23/11 e pode ter maior procura. A ordem busca acompanhar as cores desde Kawaguchiko e Takayama, passando por Kanazawa, até Kyoto e Hiroshima. Kawaguchiko costuma atingir seu melhor período de folhagem em novembro; Takayama tem pico geralmente no início/meio de novembro, podendo ainda conservar cores até o fim do mês; Kanazawa costuma ter melhor período entre meados e fim de novembro; Kyoto concentra muitos picos entre meados e fim de novembro. Por isso, Takayama pode estar na transição do pico para o fim da folhagem, enquanto Kyoto ganha cinco noites para aproximar a visita do período mais favorável. A janela não garante pico em todos os pontos e Tóquio não é prioridade de folhagem nesta rota. [Fuji Five Lakes — folhagem de outono](https://www.mt-fuji.gr.jp/en/autumn-leaves/); [Takayama — calendário médio de folhagem](https://www.insidekyoto.com/takayama-fall-foliage); [Visit Kanazawa — melhor época](https://visitkanazawa.jp/en/feature/detail_152.html); [Kyoto — calendário oficial de folhagem](https://kyoto.travel/en/seasonal-info/autumnleaves/).
-- **Primavera — sessão sazonal, não roteiro principal:** a referência de 31/03 a 18/04/2027 permanece apenas para comparação. Não aprovar a rota inversa nem alterar os voos de entrada/saída do plano de outono. Caso a primavera seja escolhida futuramente como objetivo de viagem, redesenhar a sequência a partir da previsão de sakura daquele ano e da prioridade entre Tóquio, Fuji, Kansai e Hokuriku.
-
-**Importante:** os calendários de sakura e koyo são médias e referências de anos recentes. A floração/folhagem pode adiantar ou atrasar por temperatura, altitude e exposição; a rota deve ser revalidada com as previsões oficiais do ano de viagem antes de comprar passagens.
-
-### Atenção especial: Hakone e Kawaguchiko
-
-Hakone permanece **entre Kawaguchiko e Takayama**, sem retorno a Tóquio.
-
-1. **Tóquio → Kawaguchiko:** ônibus direto desde Shinjuku ou trem, conforme hotel e horários. O portal oficial Japan National Parks informa cerca de 2h20 de ônibus e serviços ferroviários diretos limitados em torno de 2h; somar acesso ao terminal, espera e traslado final. [Japan National Parks — acesso ao Fuji-Hakone-Izu](https://www.japan.travel/national-parks/parks/fuji-hakone-izu/how-to-get-there/).
-2. **Kawaguchiko → Hakone:** não presumir ligação ferroviária direta. A opção terrestre a estudar é ônibus via Gotemba, com troca e dependência de horários; a viagem tende a consumir boa parte da manhã/tarde. Reservar margem e reconfirmar a ligação para o bairro/ryokan escolhido. [Tabela Gotemba–Kawaguchiko](https://www.japan-guide.com/bus/gotemba.html); [rota atualizada via Gotemba](https://waysofjapan.com/articles/hakone-and-kawaguchiko-in-one-trip/).
-3. **Hakone → Takayama:** seguir até Odawara, Shinkansen para Nagoya e Limited Express Hida para Takayama. O Hida leva aproximadamente 2h20–2h30; somando o acesso a Odawara, o Shinkansen, a conexão e o trecho final, reservar **4h30–5h30 porta a porta** como estimativa de planejamento. [JR Central — roteiro Nagoya/Takayama](https://global.jr-central.co.jp/en/goldenroute/itineraries/takayama-gero-craftsmanship-onsen/).
-
-## 4. Cidades-base e noites
-
-| Base | Noites | Foco | Avaliação |
-|---|---:|---|---|
-| Tóquio | 2 | adaptação, bairros históricos, museus e jardins | Manter compacta; não concorrer com o circuito histórico. |
-| Kawaguchiko | 2 | Monte Fuji, lagos e mirantes | Duas noites são importantes para ter duas janelas meteorológicas. |
-| Hakone | 1 | ryokan, onsen e paisagem | Uma noite; manter como transição, não como retorno a Tóquio. |
-| **Nagoya** | **1** | Castelo, patrimônio da cidade-castelo, jardins/museus e gastronomia regional | **Pernoite de conexão recomendado.** Divide o deslocamento Hakone–Takayama em duas etapas confortáveis; a noite permite passeio de fim de tarde e jantar, mas não uma visita completa a todas as atrações. |
-| Takayama | 2 | centro histórico, casas tradicionais e mercados | Pernoite recomendado. |
-| Kanazawa | 2 | Kenrokuen, Nagamachi, Higashi Chaya | Base histórica importante. |
-| Kyoto | 5 | templos, santuários, jardins e cultura tradicional | Principal base cultural; Nara (dia inteiro) e Uji (meio dia) como bate-voltas. |
-| Hiroshima | 2 | Parque/Museu da Paz e Miyajima | Um dia para Hiroshima e um dia para Miyajima, em bate-volta de trem + ferry. |
-| Osaka | 2 | gastronomia, castelo e bairros urbanos | Complementar; Himeji ou Kobe são opções de bate-volta, mas disputarão o único dia livre com Osaka. |
-
-**Total da opção de outono em avaliação:** 19 noites no Japão, com Nagoya incluída. A opção de primavera usa outra distribuição de noites e inverte o sentido da rota. O calendário diário prevê 23 dias corridos no cenário de conexão eficiente; trabalhar com 24–27 dias para margem e não ultrapassar 30.
-
-## 5. Bate-voltas por cidade-base
-
-Esta seção fica imediatamente após **Cidades-base e noites** para permitir a leitura conjunta: primeiro a distribuição das hospedagens; em seguida, o que pode ser visitado sem trocar de hotel. Os tempos abaixo são estimativas de planejamento por sentido, combinando o trecho principal de transporte com acessos urbanos e caminhada até as áreas turísticas. Não são horários garantidos nem cotações.
-
-| Cidade-base | Bate-volta / destino | Foco | Tempo estimado por sentido | Avaliação |
-|---|---|---|---|---|
-| Kyoto | **Nara** | Parque de Nara, Todai-ji, Kasuga Taisha e Naramachi; patrimônio da antiga capital | Trem: cerca de 34–41 min entre estações principais; estimar **1h–1h20 porta a porta** desde hospedagem central | **Recomendado — dia inteiro.** Combina muito bem com a base de Kyoto, sem bagagem nem troca de hotel. Começar cedo e agrupar Parque/Todai-ji/Kasuga; não tentar incluir muitas áreas distantes no mesmo dia. |
-| Kyoto | **Uji** | Byodo-in, Ujigami-jinja, rio Uji, história do período Heian e cultura do chá/matcha | JR Kyoto–Uji: cerca de 17 min; estimar **40–60 min porta a porta** | **Recomendado — meio dia a dia leve.** A área central é caminhável e o foco cultural complementa Kyoto. Reservar a manhã ou tarde; não é necessário pernoite. Pode ocupar o dia 14 do calendário, deixando o restante para Kyoto. |
-| Hiroshima | **Miyajima** | Santuário Itsukushima, torii, vila histórica e paisagem insular | JR Hiroshima–Miyajimaguchi: cerca de 27 min + caminhada curta + ferry de cerca de 10 min; estimar **1h–1h20 porta a porta** | **Recomendado — dia inteiro.** Já está previsto no calendário e justifica a segunda noite em Hiroshima. Verificar horários do ferry, maré e tempo disponível na ilha. |
-| Osaka | **Himeji** | Castelo de Himeji (Patrimônio Mundial), jardim Koko-en e, se houver tempo, Monte Shosha/Engyo-ji | Shinkansen: cerca de 50 min; trem local: aproximadamente 1h30; estimar **1h15–1h45 porta a porta** usando Shinkansen | **Possível, com prioridade cultural alta — dia inteiro.** Vale se o castelo for uma prioridade forte; porém ocupa praticamente o único dia completo de Osaka. Tratar como alternativa ao dia urbano de Osaka, não como acréscimo automático. |
-| Osaka | **Kobe** | Bairro histórico Kitano/Ijinkan, porto, Chinatown e jardins/teleférico de Nunobiki | JR Osaka–Sannomiya: cerca de 25 min; estimar **45–75 min porta a porta** | **Opcional — meio dia a dia inteiro.** Acesso fácil e bom contraste portuário/arquitetônico, mas, dado o foco em história tradicional, fica atrás de Himeji. Escolher Kobe ou Himeji, não presumir que ambos cabem no mesmo dia livre. |
-| Takayama | **Shirakawa-go** | Vila histórica de casas gassho-zukuri e paisagem rural | Ônibus: cerca de 50 min por trecho entre terminais; estimar **1h–1h15 porta a porta** | **Não fazer como bate-volta neste roteiro.** A melhor solução é a parada de sentido único Takayama → Shirakawa-go → Kanazawa, já prevista na rota, evitando repetir o trajeto e carregar bagagem sem planejamento. |
-
-### Destinos que não devem virar bate-volta neste roteiro
-
-- **Kawaguchiko / Monte Fuji:** manter duas noites. A pernoite cria mais de uma janela de observação e reduz a dependência de um único período de céu limpo; não substituir por excursão de ida e volta desde Tóquio.
-- **Hakone:** manter uma noite entre Kawaguchiko e Takayama, como transição e experiência de ryokan/onsen; não voltar a Tóquio para visitá-la.
-- **Tóquio:** com apenas duas noites e chegada internacional, não acrescentar Kamakura ou Nikko nesta versão. Priorizar adaptação e atrações selecionadas da própria cidade.
-- **Shirakawa-go:** já foi posicionada como parada de passagem. Fazer também a ida e volta desde Takayama ou Kanazawa duplicaria deslocamento.
-- **Osaka:** o calendário oferece apenas um dia completo antes da margem para KIX. Himeji tem maior prioridade histórica; Kobe é uma alternativa mais curta. A escolha deve ser feita depois de decidir o que se deseja ver em Osaka, sem comprimir os três destinos.
-
-### Aplicação ao calendário atual
-
-- **Dia 14 — Kyoto / Uji (opcional recomendado):** reservar meio dia para Uji e o restante para Kyoto, ou manter o dia inteiro em Kyoto se o ritmo estiver cheio.
-- **Dia 15 — Kyoto / Nara:** manter Nara como bate-volta de dia inteiro.
-- **Dia 17 — Hiroshima / Miyajima:** manter Miyajima como excursão de dia inteiro.
-- **Dia 19 — Osaka:** manter o dia urbano como plano-base; Himeji pode substituí-lo se o castelo for prioridade maior. Kobe é uma alternativa mais leve, não um segundo bate-volta adicional.
-
-**Fontes e bases de tempo consultadas em 11/12/2026:** [Nara — acesso oficial às principais cidades](https://www.visitnara.jp/travel-to-nara/); [JNTO — Uji, acesso e atrações](https://www.japan.travel/en/spot/2017/); [Byodo-in — acesso ferroviário](https://www.byodoin.or.jp/common/pdf/en/access-train.pdf); [Miyajima Official — acesso, trem e ferry](https://visit-miyajima-japan.com/en/prepare-your-stay/comment-venir.html); [JNTO — bate-voltas de Osaka, incluindo Himeji](https://www.japan.travel/en/ca/inspiration/10-unforgettable-day-trips-from-osaka/); [JNTO — Kobe em um dia](https://www.japan.travel/pt/itineraries/exploring-kobe-a-city-where-the-tradition-and-modernity-meet/); [Nohi Bus — Takayama/Shirakawa-go/Kanazawa](https://www.nouhibus.co.jp/route_bus/shirakawago_en/).
-
-> Os tempos porta a porta são faixas de planejamento derivadas dos tempos de trem/ônibus/ferry publicados e de margens para acesso e caminhada. Antes da viagem, conferir a hospedagem exata, estações de partida, frequência, obras, horários de atrações e eventuais reservas.
-
-## 6. Atrações por cidade
-
-### Tóquio
-- Selecionar bairros históricos, museus e arquitetura conforme interesse; evitar transformar a etapa em foco principal.
-- Reservar tempo para chegada, fuso e adaptação.
-
-### Kawaguchiko / Cinco Lagos
-- Paisagens do Monte Fuji, lagos e mirantes; escolher atividades conforme clima e visibilidade.
-- Não prometer vista do Fuji em datas específicas; incluir plano alternativo para céu encoberto.
-
-### Hakone
-- Ryokan tradicional e banho termal (onsen) como experiência principal.
-- Avaliar circuito local de transporte, museus e paisagens apenas se couber sem sobrecarregar a noite de hospedagem.
-
-### Nagoya
-- Usar a parada como pausa entre Hakone e Takayama, sem tentar cobrir a cidade inteira.
-- Priorizar o **Castelo de Nagoya** e, se o horário de chegada permitir, o Tokugawa Art Museum/Tokugawaen ou o Atsuta Jingu.
-- A JNTO sugere um dia para Nagoya, com foco no castelo, museu industrial Toyota e gastronomia regional; com apenas uma noite, escolher uma ou duas atrações, não todas. [JNTO — A Taste of Nagoya](https://faq.japan-travel.jnto.go.jp/en/itineraries/a-taste-of-nagoya/).
-
-### Takayama
-- Sanmachi Suji/centro histórico, casas de madeira, mercados e cultura regional.
-- Considerar Shirakawa-go como parada de passagem entre Takayama e Kanazawa, em vez de excursão de ida e volta.
-
-### Kanazawa
-- Jardim Kenrokuen, distrito samurai Nagamachi, Higashi Chaya e patrimônio cultural.
-- Dois dias permitem explorar a cidade sem comprimir os deslocamentos.
-
-### Quioto
-- Templos e santuários, jardins, bairros históricos de Higashiyama/Gion e experiências culturais tradicionais.
-- Distribuir atrações por áreas para evitar cruzar a cidade repetidamente.
-
-### Nara — bate-volta desde Quioto
-- Parque de Nara, Todai-ji, Kasuga Taisha e área histórica.
-- Manter como bate-volta sem troca de hotel; confirmar tempos completos entre hospedagem, estação, trem e atrações.
-
-### Uji — bate-volta de meio dia desde Kyoto
-- Byodo-in, Ujigami-jinja, rio Uji, lojas tradicionais de chá e referências literárias do período Heian.
-- Priorizar a área central, que pode ser percorrida a pé a partir das estações; manter como passeio opcional de meio dia, sem pernoite.
-- Fonte de acesso e contexto: [JNTO — Uji](https://www.japan.travel/en/spot/2017/).
-
-### Hiroshima e Miyajima
-- Hiroshima: Parque Memorial da Paz e museu, com tempo para visita respeitosa e sem pressa.
-- Miyajima: santuário Itsukushima e área histórica; excursão de dia inteiro, considerando trem local e ferry.
-- Um ou dois pernoites em Hiroshima, conforme a inclusão de Miyajima e horários.
-
-### Osaka
-- Estadia curta para gastronomia, bairros e atrações selecionadas.
-- Não retirar noites de Quioto ou Kanazawa para ampliar Osaka, salvo mudança explícita de prioridade.
-
-## 7. Trecho Takayama — Shirakawa-go — Kanazawa
+### Trecho Takayama — Shirakawa-go — Kanazawa
 
 **Decisão para esta versão:** manter ônibus rodoviário em sentido único, com parada de algumas horas em Shirakawa-go, evitando voltar pelo mesmo caminho. Não incluir hospedagem na vila: Nagoya é a única parada adicional com pernoite aprovada. O guia oficial de Kanazawa apresenta serviços Kanazawa–Shirakawa-go–Takayama, horários de exemplo, tarifas indicativas e informa que muitos serviços exigem reserva: [Visit Kanazawa — ônibus para Shirakawa-go e Takayama](https://visitkanazawa.jp/en/activities/detail_989.html). A Nohi Bus também descreve o acesso de Takayama a Shirakawa-go e conexões para Kanazawa/Toyama: [Nohi Bus — Takayama/Shirakawago/Kanazawa](https://www.nouhibus.co.jp/highwaybus/toyama_en/).
 
@@ -273,18 +391,7 @@ Esta seção fica imediatamente após **Cidades-base e noites** para permitir a 
 - Verificar reserva obrigatória, limite de bagagem e guarda/envio de malas.
 - Se a parada em Shirakawa-go tornar o dia excessivo com malas, avaliar envio de bagagem entre hotéis ou serviço de guarda-volumes; não acrescentar pernoite na vila nesta versão.
 
-## 8. Mapas
-
-- [Mapa geral: Tóquio → Kawaguchiko → Hakone → Nagoya → Takayama → Kanazawa → Kyoto → Hiroshima → Osaka](https://www.google.com/maps/dir/?api=1&origin=Tokyo%2C%20Japan&destination=Osaka%2C%20Japan&waypoints=Kawaguchiko%2C%20Yamanashi%2C%20Japan%7CHakone%2C%20Kanagawa%2C%20Japan%7CNagoya%2C%20Aichi%2C%20Japan%7CTakayama%2C%20Gifu%2C%20Japan%7CKanazawa%2C%20Ishikawa%2C%20Japan%7CKyoto%2C%20Japan%7CHiroshima%2C%20Japan)
-- [Mapa de Fuji/Kawaguchiko e Hakone](https://www.google.com/maps/dir/?api=1&origin=Kawaguchiko%2C%20Yamanashi%2C%20Japan&destination=Hakone%2C%20Kanagawa%2C%20Japan&waypoints=Gotemba%2C%20Shizuoka%2C%20Japan)
-- [Mapa Takayama — Shirakawa-go — Kanazawa](https://www.google.com/maps/dir/?api=1&origin=Takayama%2C%20Gifu%2C%20Japan&destination=Kanazawa%2C%20Ishikawa%2C%20Japan&waypoints=Shirakawa-go%2C%20Gifu%2C%20Japan)
-- [Mapa de Kyoto — bate-voltas a Nara e Uji](https://www.google.com/maps/dir/?api=1&origin=Kyoto%2C%20Japan&destination=Nara%2C%20Japan&waypoints=Uji%2C%20Kyoto%2C%20Japan)
-- [Mapa Hiroshima e Miyajima](https://www.google.com/maps/dir/?api=1&origin=Hiroshima%2C%20Japan&destination=Miyajima%2C%20Hatsukaichi%2C%20Japan)
-- [Mapa Osaka — opções de bate-volta a Himeji e Kobe](https://www.google.com/maps/dir/?api=1&origin=Osaka%2C%20Japan&destination=Himeji%2C%20Hyogo%2C%20Japan&waypoints=Kobe%2C%20Hyogo%2C%20Japan)
-
-> Mapas ilustram a geografia e não validam horários ou rotas de transporte público. Confirmar cada trecho nos operadores oficiais.
-
-## 9. Transportes — comparação porta a porta preliminar
+### Comparação porta a porta preliminar
 
 | Trecho | Opção recomendada para estudar | Tempo de planejamento | Custo/conforto/frequência e riscos |
 |---|---|---:|---|
@@ -308,15 +415,7 @@ Esta seção fica imediatamente após **Cidades-base e noites** para permitir a 
 
 **Regra de escolha modal:** não recomendar voo doméstico para estes trechos. Trem e ônibus são adequados e evitam check-in aeroportuário, bagagem, deslocamento a aeroportos e risco de conexão. Os tempos são referências de planejamento, não horários garantidos; atualizar com os operadores quando as datas estiverem definidas.
 
-## 10. Documentos, segurança e preparação
-
-- Confirmar regras de entrada para brasileiros em fontes oficiais japonesas e validade do passaporte antes da compra.
-- Verificar eventuais requisitos de trânsito de cada país de conexão, inclusive em conexão airside, bilhetes separados, troca de aeroporto, pernoite e retirada de bagagem.
-- Contratar seguro viagem adequado; guardar apólice, passaporte, reservas e endereços offline.
-- Observar regras locais em templos, santuários, ryokans e onsens; confirmar etiqueta, vestimenta, tatuagens e regras específicas de cada estabelecimento.
-- Contatos de emergência e representação consular brasileira: inserir somente após validação em fontes oficiais para o período da viagem.
-
-## 11. Orçamento e sazonalidade
+## 11. Orçamento detalhado e premissas
 
 **Orçamento preliminar — outono/2027, 19 noites, cenário confortável sem luxo, com uma noite em Nagoya.** A estimativa abaixo é um modelo de planejamento, não cotação nem reserva. Para tornar o cálculo útil sem presumir o tamanho definitivo do grupo, apresento o cenário de **duas pessoas compartilhando quarto** e o equivalente por pessoa. A hospedagem individual não custa necessariamente metade do quarto duplo.
 
@@ -367,7 +466,111 @@ Novembro é período de procura elevada, especialmente em Kyoto. Dados de 2026 i
 
 **Não incluído:** compras, lembranças, lavanderia, taxas de bagagem extra, táxis fora do previsto, upgrades, refeições especiais, custo de emissão/renovação de passaporte e deslocamentos domésticos no Brasil até Recife. A contingência de 10% cobre oscilações moderadas, não uma alta excepcional de tarifas aéreas ou hospedagem.
 
-## Okinawa — alternativa japonesa para uma viagem futura
+## 12. Documentos, vistos e regras de entrada
+
+### Entrada, passaporte e conexões
+
+- Confirmar regras de entrada para brasileiros em fontes oficiais japonesas e validade do passaporte antes da compra.
+- Verificar eventuais requisitos de trânsito de cada país de conexão, inclusive em conexão airside, bilhetes separados, troca de aeroporto, pernoite e retirada de bagagem.
+
+**Ponto a confirmar:** o texto-fonte ainda não traz uma determinação final de visto/isenção para brasileiros. Antes de comprar, consultar fonte oficial japonesa e confirmar validade do passaporte, condições de entrada e eventuais procedimentos aplicáveis. Para cada escala, verificar país de trânsito, bilhete único ou separado, troca de aeroporto, pernoite, retirada de bagagem e possibilidade de sair da área internacional. Não presumir que conexão airside dispense visto.
+
+## 13. Segurança, saúde, cultura, contatos e contingências
+
+### Segurança, saúde e preparação prática
+
+- Contratar seguro viagem adequado; guardar apólice, passaporte, reservas e endereços offline.
+- Observar regras locais em templos, santuários, ryokans e onsens; confirmar etiqueta, vestimenta, tatuagens e regras específicas de cada estabelecimento.
+- Contatos de emergência e representação consular brasileira: inserir somente após validação em fontes oficiais para o período da viagem.
+
+**Itens a desenvolver/confirmar antes da viagem:** procedimentos oficiais para emergências no Japão; contatos consulares brasileiros; cobertura e assistência do seguro; alertas de clima, terremoto, tufão e interrupções de transporte; regras locais de templos, santuários, ryokans e onsens, inclusive vestimenta e tatuagens. Os contatos de emergência e consulares devem ser inseridos somente após validação em fonte oficial próxima à viagem.
+
+## 14. Fontes consultadas e itens a reconfirmar
+
+### Índice de fontes já citadas no documento
+
+As referências abaixo foram mantidas a partir do conteúdo original e agrupadas em índice para facilitar a reconferência. Informações temporais (preços, horários, previsão de sakura/koyo, operação de transportes e regras de entrada) devem ser atualizadas antes da compra e novamente antes da viagem.
+
+- [Panorama de Tóquio visto do Tokyo Skytree](https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo_skyline_seen_from_Tokyo_Skytree.jpg?width=960)
+- [Monte Fuji visto do Arakurayama Sengen Park, em Fujiyoshida](https://commons.wikimedia.org/wiki/Special:FilePath/View_towards_Mount_Fuji_from_Arakurayama_Sengen_Park_in_Fujiyoshida%2C_Yamanashi%2C_Japan%2C_2024_May_-_2.jpg?width=960)
+- [Castelo de Nagoya](https://commons.wikimedia.org/wiki/Special:FilePath/Nagoya_castle.jpg?width=960)
+- [Torii junto ao lago Ashi, em Hakone](https://commons.wikimedia.org/wiki/Special:FilePath/Hakone_Ashi_Lake_Torii.jpg?width=960)
+- [Centro histórico de Takayama](https://commons.wikimedia.org/wiki/Special:FilePath/Takayama_Altstadt_01.jpg?width=960)
+- [Vista panorâmica da vila tradicional de Shirakawa-go](https://commons.wikimedia.org/wiki/Special:FilePath/Shirakawa-go_Full_view.jpg?width=960)
+- [Jardim Kenrokuen, em Kanazawa](https://commons.wikimedia.org/wiki/Special:FilePath/Kanazawa%2C_Kenroku-en_gardens.jpg?width=960)
+- [Templo Kiyomizu-dera em cenário de outono, Kyoto](https://commons.wikimedia.org/wiki/Special:FilePath/Kiyomizudera_autumn.jpg?width=960)
+- [Parque de Nara com folhagem de outono](https://commons.wikimedia.org/wiki/Special:FilePath/Nara_Park%2C_November_2016.jpg?width=960)
+- [Domo da Paz de Hiroshima](https://commons.wikimedia.org/wiki/Special:FilePath/Hiroshima_peace_dome.jpg?width=960)
+- [Castelo de Osaka](https://commons.wikimedia.org/wiki/Special:FilePath/Osaka_Castle%2C_Osaka%2C_Japan.jpg?width=960)
+- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tokyo_skyline_seen_from_Tokyo_Skytree.jpg)
+- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:View_towards_Mount_Fuji_from_Arakurayama_Sengen_Park_in_Fujiyoshida,_Yamanashi,_Japan,_2024_May_-_2.jpg)
+- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nagoya_castle.jpg)
+- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hakone_Ashi_Lake_Torii.jpg)
+- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Takayama_Altstadt_01.jpg)
+- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shirakawa-go_Full_view.jpg)
+- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kanazawa,_Kenroku-en_gardens.jpg)
+- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kiyomizudera_autumn.jpg)
+- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nara_Park,_November_2016.jpg)
+- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hiroshima_peace_dome.jpg)
+- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Osaka_Castle,_Osaka,_Japan.jpg)
+- [JNTO — previsão de sakura 2026](https://www.japan.travel/en/see-and-do/cherry-blossom-forecast/)
+- [médias históricas por cidade](https://www.japan-guide.com/e/e2011_when.html)
+- [Kyoto — calendário de sakura](https://kyoto.travel/en/seasonal-info/cherryblossom/)
+- [Fuji-Kawaguchiko — festival 2026](https://fujisan.ne.jp/event/5812/)
+- [JNTO — folhagem de outono](https://www.japan.travel/en/see-and-do/autumn-leaves-forecast/)
+- [Kyoto — calendário de outono](https://kyoto.travel/en/seasonal-info/autumnleaves/)
+- [Visit Kanazawa — melhores períodos](https://visitkanazawa.jp/en/feature/detail_152.html)
+- [JNTO — folhagem em Hakone](https://www.japan.travel/en/spot/1574/)
+- [JNTO — pontos de observação do Fuji](https://www.japan.travel/en/fuji-guide/views-of-fuji/)
+- [JNTO — Sakura no Japão](https://business.jnto.go.jp/en/see-and-do/cherry-blossom-forecast/)
+- [GO TOKYO — guia de sakura e hanami, atualizado em 11/11/2026](https://www.gotokyo.org/en/story/guide/ja/cherry-blossom-trees/index.html)
+- [Japan-Guide — janelas de observação 2026 e médias](https://www.japan-guide.com/sakura/)
+- [JNTO — progressão regional da sakura](https://www.japan.travel/en/us/press-release/japans-cherry-blossom-season-moves-north-as-spring-unfolds/)
+- [GO TOKYO — sakura em Tóquio](https://www.gotokyo.org/en/story/guide/guide-to-cherry-blossom-trees/index.html)
+- [Fuji Five Lakes — folhagem de outono](https://www.mt-fuji.gr.jp/en/autumn-leaves/)
+- [Takayama — calendário médio de folhagem](https://www.insidekyoto.com/takayama-fall-foliage)
+- [Japan National Parks — acesso ao Fuji-Hakone-Izu](https://www.japan.travel/national-parks/parks/fuji-hakone-izu/how-to-get-there/)
+- [Tabela Gotemba–Kawaguchiko](https://www.japan-guide.com/bus/gotemba.html)
+- [rota atualizada via Gotemba](https://waysofjapan.com/articles/hakone-and-kawaguchiko-in-one-trip/)
+- [JR Central — roteiro Nagoya/Takayama](https://global.jr-central.co.jp/en/goldenroute/itineraries/takayama-gero-craftsmanship-onsen/)
+- [Nara — acesso oficial às principais cidades](https://www.visitnara.jp/travel-to-nara/)
+- [JNTO — Uji, acesso e atrações](https://www.japan.travel/en/spot/2017/)
+- [Byodo-in — acesso ferroviário](https://www.byodoin.or.jp/common/pdf/en/access-train.pdf)
+- [Miyajima Official — acesso, trem e ferry](https://visit-miyajima-japan.com/en/prepare-your-stay/comment-venir.html)
+- [JNTO — bate-voltas de Osaka, incluindo Himeji](https://www.japan.travel/en/ca/inspiration/10-unforgettable-day-trips-from-osaka/)
+- [JNTO — Kobe em um dia](https://www.japan.travel/pt/itineraries/exploring-kobe-a-city-where-the-tradition-and-modernity-meet/)
+- [Nohi Bus — Takayama/Shirakawa-go/Kanazawa](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)
+- [JNTO — A Taste of Nagoya](https://faq.japan-travel.jnto.go.jp/en/itineraries/a-taste-of-nagoya/)
+- [Visit Kanazawa — ônibus para Shirakawa-go e Takayama](https://visitkanazawa.jp/en/activities/detail_989.html)
+- [Nohi Bus — Takayama/Shirakawago/Kanazawa](https://www.nouhibus.co.jp/highwaybus/toyama_en/)
+- [Mapa geral: Tóquio → Kawaguchiko → Hakone → Nagoya → Takayama → Kanazawa → Kyoto → Hiroshima → Osaka](https://www.google.com/maps/dir/?api=1&origin=Tokyo%2C%20Japan&destination=Osaka%2C%20Japan&waypoints=Kawaguchiko%2C%20Yamanashi%2C%20Japan%7CHakone%2C%20Kanagawa%2C%20Japan%7CNagoya%2C%20Aichi%2C%20Japan%7CTakayama%2C%20Gifu%2C%20Japan%7CKanazawa%2C%20Ishikawa%2C%20Japan%7CKyoto%2C%20Japan%7CHiroshima%2C%20Japan)
+- [Mapa de Fuji/Kawaguchiko e Hakone](https://www.google.com/maps/dir/?api=1&origin=Kawaguchiko%2C%20Yamanashi%2C%20Japan&destination=Hakone%2C%20Kanagawa%2C%20Japan&waypoints=Gotemba%2C%20Shizuoka%2C%20Japan)
+- [Mapa Takayama — Shirakawa-go — Kanazawa](https://www.google.com/maps/dir/?api=1&origin=Takayama%2C%20Gifu%2C%20Japan&destination=Kanazawa%2C%20Ishikawa%2C%20Japan&waypoints=Shirakawa-go%2C%20Gifu%2C%20Japan)
+- [Mapa de Kyoto — bate-voltas a Nara e Uji](https://www.google.com/maps/dir/?api=1&origin=Kyoto%2C%20Japan&destination=Nara%2C%20Japan&waypoints=Uji%2C%20Kyoto%2C%20Japan)
+- [Mapa Hiroshima e Miyajima](https://www.google.com/maps/dir/?api=1&origin=Hiroshima%2C%20Japan&destination=Miyajima%2C%20Hatsukaichi%2C%20Japan)
+- [Mapa Osaka — opções de bate-volta a Himeji e Kobe](https://www.google.com/maps/dir/?api=1&origin=Osaka%2C%20Japan&destination=Himeji%2C%20Hyogo%2C%20Japan&waypoints=Kobe%2C%20Hyogo%2C%20Japan)
+- [Visit Kanazawa — conexão em Tsuruga](https://visitkanazawa.jp/en/know-before-you-go/detail_416.html)
+- [JR Central — Hida para Takayama](https://global.jr-central.jp/en/goldenroute/itineraries/takayama-gero-craftsmanship-onsen/)
+- [Referência BRL/JPY — 11/12/2026](https://fxfeed.io/currencies/pairs/brl-jpy)
+- [Decolar — REC/TYO, novembro de 2027](https://www.decolar.com/passagens-aereas/rec/tyo/passagens-aereas-para-toquio-saindo-de-recife)
+- [FlightConnections — REC–NRT](https://www.flightconnections.com/flights-from-rec-to-nrt)
+- [HotelBank — ADR de novembro de 2026](https://en.hotelbank.jp/seasonal-events/november-2026-three-day-weekend-autumn-leaves-demand/)
+- [HotelBank — sazonalidade de hospedagem em Kyoto](https://en.hotelbank.jp/travel-styles/japan-autumn-leaves-2026-peak-dates-kyoto-hotels-1-72x/)
+- [Mapa de referência — Naha e ilha principal de Okinawa](https://www.google.com/maps/search/?api=1&query=Naha%20Okinawa%20Japan)
+- [Wonders of Japan — primavera x outono, clima, lotação e custos](https://wondersofjapan.com/plan-your-trip/spring-vs-autumn-in-japan/)
+- [Japan Travel Guide — estações, sakura e koyo](https://www.travelers-guide.net/en/japan/seasons/)
+- [Small Steps Japan — guia sazonal atualizado em 2026](https://www.smallstepsjapan.com/guides/best-time-to-visit-japan)
+
+### Itens que exigem reconfirmação
+- Previsão oficial de koyo e sakura para o ano efetivo, sem tratar médias históricas como previsão.
+- Horários, tarifas, reservas e operação de trens, ônibus, ferry, passes e atrações.
+- Voos REC–Tóquio e KIX–REC, conexões e requisitos de trânsito para brasileiros.
+- Entrada no Japão, passaporte, seguro e contatos de emergência/consulares.
+- Tarifas de hospedagem, impostos, política de cancelamento e configuração privativa do quarto/banheiro.
+
+## 15. Pendências, alternativas e decisões
+
+### Okinawa — alternativa japonesa para uma viagem futura
 
 Okinawa deve ser registrada no planejamento do **Japão**, não no roteiro da Coreia do Sul. É uma alternativa de viagem japonesa com identidade própria, ligada à história do antigo Reino de Ryukyu, paisagens subtropicais, praias e ilhas.
 
@@ -384,7 +587,7 @@ Okinawa deve ser registrada no planejamento do **Japão**, não no roteiro da Co
 
 Esta seção é uma referência de destino desejado, não uma decisão de datas, rota ou reserva. O roteiro atual do Japão permanece inalterado.
 
-## 12. Pendências de pesquisa
+### Pendências de pesquisa
 
 - [ ] Revalidar a janela principal de outono/2027 e os calendários de koyo por região antes de comprar passagens.
 - [ ] Manter a sessão de primavera como referência; se a sakura virar objetivo de uma viagem futura, consultar a previsão específica do ano e redesenhar a rota antes de orçar.
@@ -401,7 +604,7 @@ Esta seção é uma referência de destino desejado, não uma decisão de datas,
 - [ ] Pesquisar regras oficiais de entrada, segurança, seguro e contatos de emergência.
 - [x] Elaborar orçamento preliminar para 19 noites, incluindo Nagoya, voos, transporte, hospedagem, alimentação, atrações, seguro, internet e contingência; atualizar quando o número de viajantes e voos forem definidos.
 
-## 13. Histórico de decisões
+## 16. Histórico de alterações
 
 - **11/12/2026 — conexões e orçamento:** após revisão do deslocamento Hakone–Takayama, foi criada uma **variante de planejamento** com 1 noite em Nagoya, dividindo a viagem em Hakone–Odawara–Nagoya e Nagoya–Takayama. A rota passa a 19 noites (08–27/11/2027) e 23 dias porta a porta no cenário-base. Shirakawa-go continua como parada diurna, com uma noite em minshuku avaliada como extensão opcional; Tsuruga permanece conexão ferroviária, sem pernoite recomendado. Nenhuma dessas alterações deve ser tratada como reserva ou decisão final até confirmação do usuário.
 - **11/12/2026 — orçamento:** incluído orçamento preliminar para duas pessoas compartilhando quarto e equivalente por pessoa: R$60–85 mil para duas pessoas com contingência de 10%, incluindo voos estimados desde Recife, 19 noites, transporte, alimentação, atrações, seguro e internet. A tarifa aérea open jaw ainda não foi localizada como cotação exata; foi usada uma referência REC–Tóquio de ida e volta como base de provisão. Compras não incluídas.
@@ -417,35 +620,4 @@ Esta seção é uma referência de destino desejado, não uma decisão de datas,
 
 - **11/12/2026 — decisão sobre paradas adicionais:** o usuário confirmou incluir somente Nagoya como parada adicional com pernoite. Manter 1 noite em Nagoya entre Hakone e Takayama; Shirakawa-go permanece exclusivamente como parada diurna de passagem no trecho Takayama–Kanazawa, sem hospedagem; Tsuruga permanece somente conexão ferroviária Kanazawa–Kyoto. O roteiro continua com 19 noites e o orçamento-base não recebe noites/custos extras. Não há reservas.
 
-# Comparativo sazonal — período principal x alternativo
-
-**Data da comparação:** 11/12/2026. **Escopo comum:** duas pessoas compartilhando quarto, padrão confortável, mesma rota de 19 noites no Japão e cerca de 24–27 dias porta a porta desde/para Recife. A variante não altera a rota nem as noites.
-
-| Critério | Principal — outono/2027 | Alternativo — primavera/2027 |
-|---|---|---|
-| Janela representativa | 08–27/11/2027, conforme planejamento atual | Aproximadamente 25/03–13/04/2027 |
-| Fenômeno sazonal | Koyo em montanhas e cidades históricas; folhas em diferentes altitudes prolongam a janela. | Sakura em Tóquio, Kyoto e Osaka, com janela curta e deslocamento da floração do sul para o norte; Fuji/Kawaguchiko pode florescer mais tarde. |
-| Clima | Dias amenos a frescos, em geral mais secos; noites frias em Takayama e regiões montanhosas. | Temperaturas amenas, mas maior variabilidade e possibilidade de chuva/frio; floração depende do ano. |
-| Lotação | Kyoto fica muito concorrida na segunda metade de novembro; demais regiões variam. | Semana de plena floração é um dos períodos mais concorridos e caros; hotéis e trens devem ser reservados cedo. |
-| Adequação ao roteiro | Muito boa para Kyoto, Takayama, Kanazawa e paisagens montanhosas; Fuji pode ter boa visibilidade em dias claros. | Muito boa para parques e templos em flor, mas a curta janela aumenta o risco de chegar antes/depois do pico; Shirakawa-go ainda pode ter frio residual. |
-| Orçamento para o casal | **R$ 60.000–85.000** (estimativa principal vigente, contingência incluída). | **R$ 63.000–95.000** (estimativa modelada, acréscimo potencial de 5–12% por demanda de sakura e maior pressão sobre hospedagem; tarifas aéreas precisam de cotação). |
-
-
-
-| Categoria | Comparação principal x alternativa |
-|---|---|
-| Passagens internacionais REC–Japão–REC | Pode subir na primavera por demanda de sakura; diferença depende da rota open jaw e das conexões, ainda sem cotação. |
-| Hospedagem | Maior risco de alta na primavera durante a floração; outono também é caro em Kyoto na segunda metade de novembro. |
-| Trens e transporte interno | Em geral semelhantes; reservar assentos concorridos e conferir eventuais períodos de feriado. |
-| Alimentação e transporte urbano | Sem diferença sazonal relevante prevista. |
-| Atrações e experiências | Ingressos urbanos tendem a ser semelhantes; experiências sazonais e jardins podem ter eventos/tarifas específicas. |
-| Seguro, internet e contingência | Provisão semelhante; contingência deve absorver maior volatilidade de hospedagem/voos na primavera. |
-
-**Leitura financeira:** a faixa da primavera é uma provisão comparativa, não cotação. O aumento modelado concentra-se em hospedagem nas cidades de alta demanda e em passagens internacionais; transporte interno e atrações tendem a variar menos. A faixa pode se aproximar da principal se as datas evitarem o pico de floração ou se houver reserva antecipada flexível.
-
-**Conclusão:** manter o **outono/2027** como principal, pois oferece uma janela mais longa e distribuída para koyo ao longo da rota e tende a facilitar o encaixe das cidades montanhosas. A primavera/2027 passa a ser preferível apenas se a experiência de sakura for prioridade maior que a flexibilidade de calendário e o possível aumento de custo. Ambos os cenários ficam abaixo de 30 dias porta a porta.
-
-**Fontes sazonais:** [Wonders of Japan — primavera x outono, clima, lotação e custos](https://wondersofjapan.com/plan-your-trip/spring-vs-autumn-in-japan/); [Japan Travel Guide — estações, sakura e koyo](https://www.travelers-guide.net/en/japan/seasons/); [Small Steps Japan — guia sazonal atualizado em 2026](https://www.smallstepsjapan.com/guides/best-time-to-visit-japan). Consultadas em 11/12/2026. Calendário de floração e tarifas de 2027 devem ser reconfirmados.
-
-
-- **11/12/2026 — atualização da Skill v1.9 (regra dos três meses):** a janela alternativa de primavera foi antecipada de 2028 para 2027, pois as datas representativas (fim de março a abril) estão além do limite de três meses. O outono/2027 permanece como período principal aprovado; a primavera continua apenas cenário alternativo/modelado, sem alterar o roteiro-base nem constituir reserva.
+**11/12/2026 — padronização conforme Skill v1.21.** Reorganizadas as informações existentes na sequência universal de 16 seções; incluída classificação preliminar A–E; ampliados critérios de hospedagem por base, mantendo quarto e banheiro privativos como requisitos; reunidos mapas e galeria; separados transportes, orçamento, documentos, segurança, fontes e pendências. Preservados o outono/2027 como estação principal, a variante com uma noite em Nagoya, Shirakawa-go como parada diurna, Tsuruga como conexão, 19 noites no Japão, orçamento existente e Okinawa como viagem futura/alternativa. Nenhuma reserva, nova cidade-base ou mudança de estação foi aprovada.
