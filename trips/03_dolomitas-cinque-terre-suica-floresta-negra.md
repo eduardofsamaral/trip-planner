@@ -517,7 +517,7 @@ Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de plan
 
 ### Pendências prioritárias
 
-1. **Resolver a divergência sobre Florença:** a tabela de bases e a rota introdutória contabilizam duas noites; a seção de validação recomenda provisoriamente uma noite na versão-base e duas apenas se houver prioridade cultural. Não alterar a tabela nem o total de 18 noites até confirmar qual cenário prevalece.
+1. **Resolver a duração de Florença:** o cenário de cálculo atualmente apresentado na tabela de bases, no roteiro e no orçamento usa duas noites (18 noites-base no total). Uma noite permanece como alternativa possível, mas ainda não foi escolhida nem teve o impacto no roteiro e no orçamento recalculado. Não tratar as duas noites como decisão definitiva.
 2. Cotar REC–VCE versus REC–MXP como itinerários completos, com bilhete único/conexão protegida, bagagem e tempo porta a porta até Ortisei.
 3. Comparar BSL/FRA/ZRH–REC com custo total, frequência, proteção das conexões e transporte desde Freiburg.
 4. Validar horários e dias do EuroCity La Spezia–Zurique, obras ferroviárias e conexões em setembro/2027.
