@@ -11,6 +11,27 @@ trip_name: "China"
 
 [← Voltar ao documento mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
+## Galeria de abertura — China: história, natureza e paisagens
+
+A seleção percorre a capital imperial, o patrimônio de Xi’an, a paisagem urbana de Chengdu e os lagos de Jiuzhaigou — quatro ambientes que representam a diversidade da rota-base.
+
+![Panorama da Cidade Proibida visto do parque Jingshan, em Beijing](https://commons.wikimedia.org/wiki/Special:FilePath/Forbidden_City_Panorama_1.jpg?width=1200)
+
+*Vista panorâmica da Cidade Proibida — fotografia de Tojan76, [origem](https://commons.wikimedia.org/wiki/File:Forbidden_City_Panorama_1.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
+
+![Muralhas históricas de Xi’an](https://commons.wikimedia.org/wiki/Special:FilePath/City_wall_of_Xi'an.jpg?width=1200)
+
+*As muralhas de Xi’an representam a etapa histórica da antiga capital — fotografia de H2v5o68z, [origem](https://commons.wikimedia.org/wiki/File:City_wall_of_Xi%27an.jpg), licença CC0 1.0. Consulta: 12/12/2026.*
+
+![Panorama urbano de Chengdu junto ao rio Jin](https://commons.wikimedia.org/wiki/Special:FilePath/锦江夜景.jpg?width=1200)
+
+*Chengdu combina paisagem urbana e cultura de Sichuan — fotografia de Prcmise, [origem](https://commons.wikimedia.org/wiki/File:锦江夜景.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+![Lagos e paisagem montanhosa do vale de Jiuzhaigou](https://commons.wikimedia.org/wiki/Special:FilePath/Jiuzhaigou_Valley_landscape.jpg?width=1200)
+
+*Jiuzhaigou representa a etapa de natureza em altitude — fotografia de Emile Kroeger, [origem](https://commons.wikimedia.org/wiki/File:Jiuzhaigou_Valley_landscape.jpg), licença CC BY-SA 2.0. Consulta: 12/12/2026.*
+
+
 
 ## Visão rápida da viagem
 
@@ -31,50 +52,53 @@ trip_name: "China"
   - [6. Rota detalhada e sequência geográfica](#6-rota-detalhada-e-sequência-geográfica)
   - [7. Cidades-base, noites e hospedagem por região](#7-cidades-base-noites-e-hospedagem-por-região)
   - [8. Bate-voltas por cidade-base](#8-bate-voltas-por-cidade-base)
-  - [9. Atrações por modalidade de acesso e excursões específicas](#9-atrações-por-modalidade-de-acesso-e-excursões-específicas)
-  - [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+  - [9. Atrações por cidade ou região](#9-atrações-por-cidade-ou-região)
+  - [10. Gastronomia e culinária local](#10-gastronomia-e-culinária-local)
+  - [11. Atrações por modalidade de acesso e excursões específicas](#11-atrações-por-modalidade-de-acesso-e-excursões-específicas)
 - [Bloco C — Transformar em roteiro executável](#bloco-c-—-transformar-em-roteiro-executável)
-  - [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
-  - [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
-  - [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
-  - [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+  - [12. Roteiro diário de referência](#12-roteiro-diário-de-referência)
+  - [13. Mapas e referências visuais](#13-mapas-e-referências-visuais)
+  - [14. Transportes internacionais e internos](#14-transportes-internacionais-e-internos)
+  - [15. Orçamento detalhado e premissas](#15-orçamento-detalhado-e-premissas)
 - [Bloco D — Preparar e controlar](#bloco-d-—-preparar-e-controlar)
-  - [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
-  - [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
-  - [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
-  - [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
-  - [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+  - [16. Documentos, vistos e regras de entrada](#16-documentos-vistos-e-regras-de-entrada)
+  - [17. Segurança, saúde, cultura, contatos e contingências](#17-segurança-saúde-cultura-contatos-e-contingências)
+  - [18. Fontes consultadas e itens a reconfirmar](#18-fontes-consultadas-e-itens-a-reconfirmar)
+  - [19. Pendências, alternativas e decisões](#19-pendências-alternativas-e-decisões)
+  - [20. Histórico de alterações e link de retorno ao Atlas mestre](#20-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
 - [Visão rápida da viagem](#visão-rápida-da-viagem)
 - [Sumário](#sumário)
 
 ### Navegação por cidade/região
 
-- [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+- [9. Atrações por cidade ou região](#9-atrações-por-cidade-ou-região)
+- [10. Gastronomia e culinária local](#10-gastronomia-e-culinária-local)
+- [11. Atrações por modalidade de acesso e excursões específicas](#11-atrações-por-modalidade-de-acesso-e-excursões-específicas)
 - [Beijing](#beijing)
 - [Xi’an](#xi’an)
 - [Chengdu](#chengdu)
 - [Huanglong e Jiuzhaigou](#huanglong-e-jiuzhaigou)
 - [Zhangjiajie e Furong](#zhangjiajie-e-furong)
 - [Chongqing](#chongqing)
-- [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
-- [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
+- [12. Roteiro diário de referência](#12-roteiro-diário-de-referência)
+- [13. Mapas e referências visuais](#13-mapas-e-referências-visuais)
 - [Beijing e Grande Muralha](#beijing-e-grande-muralha)
 - [Xi’an e Chengdu](#xi’an-e-chengdu)
 - [Jiuzhaigou, Zhangjiajie e Chongqing](#jiuzhaigou-zhangjiajie-e-chongqing)
-- [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
-- [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+- [14. Transportes internacionais e internos](#14-transportes-internacionais-e-internos)
+- [15. Orçamento detalhado e premissas](#15-orçamento-detalhado-e-premissas)
 - [Hospedagem estimada — 20 noites / quarto duplo](#hospedagem-estimada-—-20-noites-quarto-duplo)
 - [Custos terrestres e atividades — duas pessoas](#custos-terrestres-e-atividades-—-duas-pessoas)
 - [Passagens internacionais e total](#passagens-internacionais-e-total)
-- [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
-- [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
-- [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
-- [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
+- [16. Documentos, vistos e regras de entrada](#16-documentos-vistos-e-regras-de-entrada)
+- [17. Segurança, saúde, cultura, contatos e contingências](#17-segurança-saúde-cultura-contatos-e-contingências)
+- [18. Fontes consultadas e itens a reconfirmar](#18-fontes-consultadas-e-itens-a-reconfirmar)
+- [19. Pendências, alternativas e decisões](#19-pendências-alternativas-e-decisões)
 - [Modelo A — roteiro continental e saída por Hong Kong](#modelo-a-—-roteiro-continental-e-saída-por-hong-kong)
 - [Modelo B — entrada por Hong Kong e inversão para Beijing](#modelo-b-—-entrada-por-hong-kong-e-inversão-para-beijing)
 - [Macau como bate-volta desde Hong Kong](#macau-como-bate-volta-desde-hong-kong)
 - [Modelo C — incluir Xangai](#modelo-c-—-incluir-xangai)
-- [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+- [20. Histórico de alterações e link de retorno ao Atlas mestre](#20-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
 - [Navegação por cidade/região](#navegação-por-cidaderegião)
 
 ---
@@ -226,31 +250,7 @@ Esta seção complementa a distribuição de hospedagens. Os tempos são estimat
 - **Zhangjiajie:** separar dias para o parque florestal e Tianmen Mountain; não concentrar tudo em um único dia. Furong está detalhada na tabela de bate-voltas.
 - **Chongqing:** dois dias completos são uma primeira hipótese; além das atrações urbanas, funciona como cidade final para organizar a saída internacional por CKG.
 
-### 9. Atrações por modalidade de acesso e excursões específicas
-
-#### Atrações por modalidade de acesso e excursões específicas (A–E)
-
-Classificação preliminar para orientar a pesquisa; não substitui a confirmação de serviços, horários, custos e regras oficiais para as datas da viagem. Os custos de excursões/serviços específicos ainda estão **a pesquisar**.
-
-| Atração/região | Categoria | Acesso autônomo e serviço local | Excursão/serviço específico | Tempo útil e observações | Custos, sazonalidade e pendências |
-|---|---|---|---|---|---|
-| Cidade Proibida, Templo do Céu e Palácio de Verão (Beijing) | A+E | Metrô/ônibus e caminhada; conferir entradas, reservas e dias de fechamento | Guia opcional, não obrigatório | Agrupar por região e reservar tempo adequado para museus e jardins | Ingressos e horários oficiais a confirmar; fechamento semanal/feriados a reconfirmar |
-| Grande Muralha — Mutianyu | B+C+E | Ônibus turístico/transfer até a área; acessos finais e teleférico conforme operação | Excursão compartilhada ou transfer pode simplificar o acesso; comparar com ônibus turístico | Dia inteiro; já considerada como bate-volta desde Beijing | Tarifa, shuttle, teleférico, horários e operação sazonal a confirmar |
-| Exército de Terracota (Xi’an) | B+C+E | Transporte público com conexão ou táxi/DiDi; validar trajeto porta a porta | Excursão/guia opcional para combinar com Huaqing Palace | Dia inteiro; priorizar o museu e tratar Huaqing como extensão | Ingresso com passaporte, horários e custos de transporte a confirmar |
-| Chengdu Research Base of Giant Panda Breeding | A/B+E | Transporte urbano e eventual trecho local; validar acesso desde a hospedagem | Guia não obrigatório; transfer apenas se trouxer vantagem prática | Reservar período da manhã e confirmar horários de maior atividade | Ingresso/reserva, horários e regras do centro a confirmar |
-| Jiuzhaigou National Park | B+E | Transfer até a entrada e circulação interna pelos ônibus/shuttles autorizados do parque | Transfer organizado pode ser útil entre estação/hotel/parque; não presumir guia obrigatório | Dedicar um dia inteiro; pernoite regional já previsto | Tarifa sazonal, shuttle, reserva, lotação e funcionamento por clima a confirmar |
-| Huanglong Scenic Area | B+C+E | Transfer rodoviário até a entrada; teleférico e caminhada conforme operação e condição física | MPV privativo como principal opção em avaliação; ônibus compartilhado/público como alternativa se horários e embarque em Pengfeng (Jiuzhaigou) forem compatíveis | Dia próprio; altitude elevada exige ritmo moderado e flexibilidade | Confirmar ponto de embarque, horários atuais, retorno, tarifa, teleférico, clima, altitude, trilhas e tempo útil no parque |
-| Zhangjiajie National Forest Park | B+E | Ônibus/shuttles internos, entradas e deslocamentos entre setores; mapear circuito oficial | Guia opcional; transfer pode ajudar entre hotel e entrada | Distribuir em mais de um dia, evitando concentrar setores distantes | Ingressos, validade multi-dia, shuttles, teleféricos e restrições a confirmar |
-| Tianmen Mountain (Zhangjiajie) | B+E | Acesso urbano até estação/entrada e teleférico/ônibus conforme bilhete e circuito | Excursão não presumida como necessária | Reservar um dia separado e confirmar circuito de sentido único | Ingresso com horário, teleférico, escadas e operação climática a confirmar |
-| Furong Ancient Town | B+E | Trem até Furongzhen e transfer local curto, conforme referência já registrada | Transfer local pode facilitar o trecho final | Bate-volta de tarde/início da noite; confirmar último trem de retorno | Trem, entrada da cidade antiga e horários noturnos a confirmar |
-| Atrações urbanas de Chongqing | A/B | Metrô, ônibus, caminhada e táxi conforme relevo e localização | Guia opcional | Agrupar por bairros; considerar relevo, escadarias e tempo de deslocamento | Horários de atrações e custos locais a confirmar |
-| Macau (somente se Hong Kong for escolhida) | B+E | Ferry ou ônibus/ponte, com imigração e controles de fronteira | Excursão não necessária em princípio; comparar travessia autônoma | Dia inteiro; não integra o roteiro continental principal | Último ferry, fronteiras e requisitos de entrada a reconfirmar |
-
-**Legenda:** A — transporte público/caminhada autônomos; B — transporte público com conexão ou trecho local; C — excursão recomendada, mas não obrigatória; D — serviço especializado praticamente necessário; E — acesso condicionado por sazonalidade, clima, reserva, lotação ou operação.
-
-**Pendências da classificação:** validar diretamente com operadores oficiais os circuitos, ingressos, reservas, shuttles, teleféricos, restrições climáticas, tarifas e horários. Nenhuma atração foi excluída por exigir serviço local; a classificação poderá ser refinada após pesquisa específica.
-
-### 10. Atrações e gastronomia por cidade ou região
+### 9. Atrações por cidade ou região
 
 #### Índice de cidades e regiões
 
@@ -301,11 +301,85 @@ Classificação preliminar para orientar a pesquisa; não substitui a confirmaç
 - Xangai: somente no Modelo C da seção 15.
 - Essas extensões não integram a rota-base nem seu orçamento.
 
+#### Fotografias das atrações por cidade/região
+
+As imagens são referências visuais dos lugares incluídos no roteiro e não representam condições garantidas de clima, folhagem ou lotação nas datas futuras.
+
+### Beijing e Grande Muralha
+#### Cidade Proibida — Beijing
+
+![Cidade Proibida em Beijing, exemplo da arquitetura imperial chinesa](https://commons.wikimedia.org/wiki/Special:FilePath/Forbidden_City_Beijing_China.jpg?width=960)
+
+**Contexto:** O eixo imperial é uma das visitas centrais da capital; combinar a área palaciana com o entorno histórico e conferir previamente a reserva e as regras de entrada.
+
+#### Grande Muralha — Mutianyu
+
+![Grande Muralha em Mutianyu, uma das excursões previstas desde Beijing](https://commons.wikimedia.org/wiki/Special:FilePath/67054-The-Great-Wall%2C_Mutianyu.jpg?width=960)
+
+**Contexto:** Bate-volta de dia inteiro desde Beijing. O trecho escolhido permite organizar a visita com transporte de acesso e serviços locais, sujeitos à confirmação.
+
+### Xi’an e Chengdu
+#### Exército de Terracota — Xi’an
+
+![Guerreiros de Terracota em Xi’an](https://commons.wikimedia.org/wiki/Special:FilePath/Xi'an_-_China_-_Terracotta_Army_01.jpg?width=960)
+
+**Contexto:** Atração principal da etapa de Xi’an; reservar tempo para o complexo arqueológico e validar ingresso e transporte até o sítio.
+
+#### Centro de conservação de pandas — Chengdu
+
+![Panda-gigante na região de Chengdu](https://commons.wikimedia.org/wiki/Special:FilePath/Chengdu_Giant_panda.jpg?width=960)
+
+**Contexto:** Experiência de natureza e conservação prevista para Chengdu; a visita costuma ser mais produtiva no período da manhã, com horários a reconfirmar.
+
+### Jiuzhaigou, Zhangjiajie e Chongqing
+#### Parque Nacional de Jiuzhaigou
+
+![Lago na região cênica de Jiuzhaigou](https://commons.wikimedia.org/wiki/Special:FilePath/Lake_in_Jiuzhaigou.jpg?width=960)
+
+**Contexto:** Dia inteiro dedicado aos lagos e trilhas do parque, com circulação interna nos ônibus autorizados e condições sujeitas ao clima.
+
+#### Parque Nacional de Zhangjiajie
+
+![Pilares de arenito no Parque Nacional de Zhangjiajie](https://commons.wikimedia.org/wiki/Special:FilePath/Zhangjiajie_National_Forest_Park.jpg?width=960)
+
+**Contexto:** Paisagens de pilares de arenito e circuitos internos; distribuir os setores em mais de um dia, sem concentrar tudo em uma única visita.
+
+#### Hongyadong — Chongqing
+
+![Hongyadong iluminado à noite em Chongqing](https://commons.wikimedia.org/wiki/Special:FilePath/Hongyadong_night_lights_Chongqing.jpg?width=960)
+
+**Contexto:** Marco urbano e visual da etapa final; encaixar com mirantes e bairros próximos, considerando o relevo e os deslocamentos na cidade.
+
+### Créditos e licenças
+- **Cidade Proibida, Beijing:** Philip Nalangan, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Forbidden_City_Beijing_China.jpg), CC BY 4.0.
+- **Grande Muralha em Mutianyu:** xiquinhosilva, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:67054-The-Great-Wall,_Mutianyu.jpg), CC BY 2.0.
+- **Exército de Terracota:** Vanvelthem Cédric, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xi%27an_-_China_-_Terracotta_Army_01.jpg), CC BY-SA 4.0.
+- **Panda-gigante em Chengdu:** Pakawut kenta, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chengdu_Giant_panda.jpg), CC BY-SA 4.0.
+- **Lago em Jiuzhaigou:** MSK, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lake_in_Jiuzhaigou.jpg), CC BY-SA 3.0.
+- **Parque Nacional de Zhangjiajie:** Kuruman, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zhangjiajie_National_Forest_Park.jpg), CC BY 2.0.
+- **Hongyadong, Chongqing:** Lianguanlun, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hongyadong_night_lights_Chongqing.jpg), CC BY 4.0.
+
+As imagens não foram alteradas. As licenças CC BY exigem atribuição; CC BY-SA exige também que adaptações sejam compartilhadas sob licença compatível. Conferir as páginas de origem antes de reutilizar as fotografias fora deste documento.
+
+### 10. Gastronomia e culinária local
+
+#### Pato laqueado de Beijing
+
+![Pato laqueado de Beijing servido em restaurante local](https://commons.wikimedia.org/wiki/Special:FilePath/Peking_duck_by_Mr_Wabu_in_Beijing.jpg?width=960)
+
+**Contexto:** Especialidade associada à capital, geralmente servida para compartilhar. A fotografia ilustra o prato, não um restaurante recomendado.
+
+*Imagem ilustrativa do pato laqueado, especialidade associada a Beijing; não identifica restaurante específico. Fotografia de Mr Wabu, [origem](https://commons.wikimedia.org/wiki/File:Peking_duck_by_Mr_Wabu_in_Beijing.jpg), licença CC BY-SA 2.0. Consulta: 12/12/2026.*
+
+#### Mapo tofu — Sichuan
+
+![Mapo tofu, prato tradicional de Sichuan](https://commons.wikimedia.org/wiki/Special:FilePath/MapoTofu.jpg?width=960)
+
+**Contexto:** Prato de tofu com molho condimentado, representativo da cozinha de Sichuan; perguntar sobre pimenta e dormência do sichuan pepper.
+
+*Imagem ilustrativa do mapo tofu, prato representativo da cozinha de Sichuan; ingredientes e nível de pimenta variam conforme a receita. Fotografia de Kevliuliu, [origem](https://commons.wikimedia.org/wiki/File:MapoTofu.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
 
-## Bloco C — Transformar em roteiro executável
-
-#### Gastronomia local por cidade ou região
 
 - **Beijing:** pato laqueado (北京烤鸭), macarrão zhajiangmian e jianbing no café da manhã; são especialidades da capital e do norte. O pato costuma ser servido para compartilhar. [Beijing Municipal Government — A Taste of Beijing](https://english.beijing.gov.cn/consuminginbeijing/onedayinbeijing/abiteofbeijing/updatesofabiteofbeijing/202612/t20261207_4972731.html).
 - **Xi’an:** yangrou paomo (caldo de cordeiro com pão), roujiamo (pão recheado com carne) e biangbiang mian (macarrão largo); a cozinha local tem influência das tradições Hui e da Rota da Seda. [China Atlas — pratos regionais](https://thechinaatlas.com/en/what-to-eat-in-china).
@@ -314,7 +388,33 @@ Classificação preliminar para orientar a pesquisa; não substitui a confirmaç
 - **Zhangjiajie/Furong e Pengfeng (Jiuzhaigou):** experimentar pratos de Hunan e Sichuan conforme a oferta local — carnes salteadas, legumes, tofu e macarrões; a seleção específica de restaurantes e especialidades locais fica a pesquisar, sem atribuir um prato exclusivo à vila ou parque.
 - **Nota prática:** confirmar ingredientes e contaminação cruzada em caso de alergia; pratos de hotpot e molhos podem conter pimenta, óleo de gergelim, soja ou amendoim. Não há restaurantes específicos confirmados nesta síntese.
 
-### 11. Roteiro diário de referência
+### 11. Atrações por modalidade de acesso e excursões específicas
+
+#### Atrações por modalidade de acesso e excursões específicas (A–E)
+
+Classificação preliminar para orientar a pesquisa; não substitui a confirmação de serviços, horários, custos e regras oficiais para as datas da viagem. Os custos de excursões/serviços específicos ainda estão **a pesquisar**.
+
+| Atração/região | Categoria | Acesso autônomo e serviço local | Excursão/serviço específico | Tempo útil e observações | Custos, sazonalidade e pendências |
+|---|---|---|---|---|---|
+| Cidade Proibida, Templo do Céu e Palácio de Verão (Beijing) | A+E | Metrô/ônibus e caminhada; conferir entradas, reservas e dias de fechamento | Guia opcional, não obrigatório | Agrupar por região e reservar tempo adequado para museus e jardins | Ingressos e horários oficiais a confirmar; fechamento semanal/feriados a reconfirmar |
+| Grande Muralha — Mutianyu | B+C+E | Ônibus turístico/transfer até a área; acessos finais e teleférico conforme operação | Excursão compartilhada ou transfer pode simplificar o acesso; comparar com ônibus turístico | Dia inteiro; já considerada como bate-volta desde Beijing | Tarifa, shuttle, teleférico, horários e operação sazonal a confirmar |
+| Exército de Terracota (Xi’an) | B+C+E | Transporte público com conexão ou táxi/DiDi; validar trajeto porta a porta | Excursão/guia opcional para combinar com Huaqing Palace | Dia inteiro; priorizar o museu e tratar Huaqing como extensão | Ingresso com passaporte, horários e custos de transporte a confirmar |
+| Chengdu Research Base of Giant Panda Breeding | A/B+E | Transporte urbano e eventual trecho local; validar acesso desde a hospedagem | Guia não obrigatório; transfer apenas se trouxer vantagem prática | Reservar período da manhã e confirmar horários de maior atividade | Ingresso/reserva, horários e regras do centro a confirmar |
+| Jiuzhaigou National Park | B+E | Transfer até a entrada e circulação interna pelos ônibus/shuttles autorizados do parque | Transfer organizado pode ser útil entre estação/hotel/parque; não presumir guia obrigatório | Dedicar um dia inteiro; pernoite regional já previsto | Tarifa sazonal, shuttle, reserva, lotação e funcionamento por clima a confirmar |
+| Huanglong Scenic Area | B+C+E | Transfer rodoviário até a entrada; teleférico e caminhada conforme operação e condição física | MPV privativo como principal opção em avaliação; ônibus compartilhado/público como alternativa se horários e embarque em Pengfeng (Jiuzhaigou) forem compatíveis | Dia próprio; altitude elevada exige ritmo moderado e flexibilidade | Confirmar ponto de embarque, horários atuais, retorno, tarifa, teleférico, clima, altitude, trilhas e tempo útil no parque |
+| Zhangjiajie National Forest Park | B+E | Ônibus/shuttles internos, entradas e deslocamentos entre setores; mapear circuito oficial | Guia opcional; transfer pode ajudar entre hotel e entrada | Distribuir em mais de um dia, evitando concentrar setores distantes | Ingressos, validade multi-dia, shuttles, teleféricos e restrições a confirmar |
+| Tianmen Mountain (Zhangjiajie) | B+E | Acesso urbano até estação/entrada e teleférico/ônibus conforme bilhete e circuito | Excursão não presumida como necessária | Reservar um dia separado e confirmar circuito de sentido único | Ingresso com horário, teleférico, escadas e operação climática a confirmar |
+| Furong Ancient Town | B+E | Trem até Furongzhen e transfer local curto, conforme referência já registrada | Transfer local pode facilitar o trecho final | Bate-volta de tarde/início da noite; confirmar último trem de retorno | Trem, entrada da cidade antiga e horários noturnos a confirmar |
+| Atrações urbanas de Chongqing | A/B | Metrô, ônibus, caminhada e táxi conforme relevo e localização | Guia opcional | Agrupar por bairros; considerar relevo, escadarias e tempo de deslocamento | Horários de atrações e custos locais a confirmar |
+| Macau (somente se Hong Kong for escolhida) | B+E | Ferry ou ônibus/ponte, com imigração e controles de fronteira | Excursão não necessária em princípio; comparar travessia autônoma | Dia inteiro; não integra o roteiro continental principal | Último ferry, fronteiras e requisitos de entrada a reconfirmar |
+
+**Legenda:** A — transporte público/caminhada autônomos; B — transporte público com conexão ou trecho local; C — excursão recomendada, mas não obrigatória; D — serviço especializado praticamente necessário; E — acesso condicionado por sazonalidade, clima, reserva, lotação ou operação.
+
+**Pendências da classificação:** validar diretamente com operadores oficiais os circuitos, ingressos, reservas, shuttles, teleféricos, restrições climáticas, tarifas e horários. Nenhuma atração foi excluída por exigir serviço local; a classificação poderá ser refinada após pesquisa específica.
+
+## Bloco C — Transformar em roteiro executável
+
+### 12. Roteiro diário de referência
 
 #### Roteiro diário de referência
 
@@ -347,7 +447,7 @@ Calendário indicativo de 25 dias porta a porta, compatível em princípio com a
 
 **Ajustes necessários antes de fixar datas:** confirmar os horários dos trens Xi’an North–Chengdu East, Chengdu East–Huanglongjiuzhai e Huanglongjiuzhai–Chengdu East; confirmar o MPV nos três serviços e a janela útil para Huanglong. A malha publicada em dezembro de 2026 oferece várias partidas diretas, mas os horários de outubro de 2027 ainda não estão disponíveis; comprar somente após confirmar a abertura de vendas no 12306. Comparar Chengdu–Zhangjiajie por tempo porta a porta, incluindo acesso ao aeroporto/estação, bagagem e risco de conexão. Confirmar se Furong cabe no dia 20 sem conflito com Tianmen; se não, redistribuir os cinco dias de Zhangjiajie. A referência de 25 dias mantém margem preliminar dentro do limite, mas não substitui a simulação com voos e horários publicados.
 
-### 12. Mapas e referências visuais
+### 13. Mapas e referências visuais
 
 #### Mapas e referências visuais
 
@@ -364,37 +464,7 @@ Os mapas abaixo servem para visualizar os agrupamentos; não substituem a valida
 - [Atrações de Zhangjiajie](https://www.google.com/maps/search/?api=1&query=Tianmen%20Mountain%2C%20Zhangjiajie%20National%20Forest%20Park%2C%20Golden%20Whip%20Stream%2C%20China)
 
 
-As imagens são referências visuais dos lugares incluídos no roteiro e não representam condições garantidas de clima, folhagem ou lotação nas datas futuras.
-
-### Beijing e Grande Muralha
-![Cidade Proibida em Beijing, exemplo da arquitetura imperial chinesa](https://commons.wikimedia.org/wiki/Special:FilePath/Forbidden_City_Beijing_China.jpg?width=960)
-
-![Grande Muralha em Mutianyu, uma das excursões previstas desde Beijing](https://commons.wikimedia.org/wiki/Special:FilePath/67054-The-Great-Wall%2C_Mutianyu.jpg?width=960)
-
-### Xi’an e Chengdu
-![Guerreiros de Terracota em Xi’an](https://commons.wikimedia.org/wiki/Special:FilePath/Xi'an_-_China_-_Terracotta_Army_01.jpg?width=960)
-
-![Panda-gigante na região de Chengdu](https://commons.wikimedia.org/wiki/Special:FilePath/Chengdu_Giant_panda.jpg?width=960)
-
-### Jiuzhaigou, Zhangjiajie e Chongqing
-![Lago na região cênica de Jiuzhaigou](https://commons.wikimedia.org/wiki/Special:FilePath/Lake_in_Jiuzhaigou.jpg?width=960)
-
-![Pilares de arenito no Parque Nacional de Zhangjiajie](https://commons.wikimedia.org/wiki/Special:FilePath/Zhangjiajie_National_Forest_Park.jpg?width=960)
-
-![Hongyadong iluminado à noite em Chongqing](https://commons.wikimedia.org/wiki/Special:FilePath/Hongyadong_night_lights_Chongqing.jpg?width=960)
-
-### Créditos e licenças
-- **Cidade Proibida, Beijing:** Philip Nalangan, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Forbidden_City_Beijing_China.jpg), CC BY 4.0.
-- **Grande Muralha em Mutianyu:** xiquinhosilva, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:67054-The-Great-Wall,_Mutianyu.jpg), CC BY 2.0.
-- **Exército de Terracota:** Vanvelthem Cédric, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xi%27an_-_China_-_Terracotta_Army_01.jpg), CC BY-SA 4.0.
-- **Panda-gigante em Chengdu:** Pakawut kenta, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chengdu_Giant_panda.jpg), CC BY-SA 4.0.
-- **Lago em Jiuzhaigou:** MSK, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lake_in_Jiuzhaigou.jpg), CC BY-SA 3.0.
-- **Parque Nacional de Zhangjiajie:** Kuruman, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zhangjiajie_National_Forest_Park.jpg), CC BY 2.0.
-- **Hongyadong, Chongqing:** Lianguanlun, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hongyadong_night_lights_Chongqing.jpg), CC BY 4.0.
-
-As imagens não foram alteradas. As licenças CC BY exigem atribuição; CC BY-SA exige também que adaptações sejam compartilhadas sob licença compatível. Conferir as páginas de origem antes de reutilizar as fotografias fora deste documento.
-
-### 13. Transportes internacionais e internos
+### 14. Transportes internacionais e internos
 
 #### Transportes internacionais e internos
 
@@ -427,7 +497,7 @@ Os tempos são referências de horários publicados em 2026, não horários gara
 
 **Regra de trânsito aplicável a este roteiro:** não selecionar conexão em país que exija visto de trânsito ou visto de entrada de brasileiros para a operação planejada, mesmo que o passageiro pretenda permanecer na área internacional do aeroporto. Só considerar exceção se uma fonte oficial confirmar expressamente a dispensa para o passaporte brasileiro, aeroporto, duração e configuração exatos da conexão. Verificar também conexões em bilhetes separados, troca de aeroporto, retirada de bagagem e pernoite.
 
-### 14. Orçamento detalhado e premissas
+### 15. Orçamento detalhado e premissas
 
 #### Orçamento detalhado e premissas
 
@@ -524,7 +594,7 @@ A faixa considera hotéis confortáveis e não luxo. Para os três pernoites na 
 
 ## Bloco D — Preparar e controlar
 
-### 15. Documentos, vistos e regras de entrada
+### 16. Documentos, vistos e regras de entrada
 
 #### Documentos, vistos e regras de entrada
 
@@ -538,7 +608,7 @@ A faixa considera hotéis confortáveis e não luxo. Para os três pernoites na 
 
 **Status documental:** a regra de isenção e suas condições precisam de reconfirmação oficial na data da compra e da viagem. Este documento não substitui orientação consular.
 
-### 16. Segurança, saúde, cultura, contatos e contingências
+### 17. Segurança, saúde, cultura, contatos e contingências
 
 #### Segurança, saúde, cultura, contatos e contingências
 
@@ -552,7 +622,7 @@ A faixa considera hotéis confortáveis e não luxo. Para os três pernoites na 
 - **Contingências:** manter cópias offline de documentos, seguro e endereços; compartilhar o roteiro com contato de confiança; reservar margem para atrasos e mudanças de operação; ter plano alternativo para dias de clima adverso.
 - **Seguro:** comparar cobertura médica, acidentes em trilhas/altitude, evacuação/traslado, bagagem, cancelamento e assistência 24h. Valores e apólice ainda a pesquisar.
 
-### 17. Fontes consultadas e itens a reconfirmar
+### 18. Fontes consultadas e itens a reconfirmar
 
 #### Fontes consultadas e itens a reconfirmar
 
@@ -596,7 +666,7 @@ A faixa considera hotéis confortáveis e não luxo. Para os três pernoites na 
 
 **Pontos pendentes:** confirmar se a janela representativa de 14/10 a 07/11/2027 será mantida; cotar REC–Beijing / Chongqing–REC em open jaw e confirmar bilhete protegido sem conexão que exija visto; comparar Chengdu–Zhangjiajie com critério modal neutro; confirmar horários de Furong e último trem de retorno; escolher se alguma alternativa (Hong Kong/Macau ou Xangai) merece avançar; comparar chegada/saída por HKG e regras de entrada dos três territórios; atualizar câmbio, hospedagens, ingressos e tarifas ferroviárias; validar que o modelo final permaneça abaixo de 30 dias porta a porta.
 
-### 18. Pendências, alternativas e decisões
+### 19. Pendências, alternativas e decisões
 
 #### Pendências, alternativas e decisões
 
@@ -652,9 +722,10 @@ As opções abaixo são modelos alternativos ao roteiro principal, não acrésci
 
 **Decisões preservadas:** outono/2027 permanece como período principal em estudo; rota continental e 20 noites permanecem como hipótese-base; Chongqing continua como última base e aeroporto preferencial; Furong permanece bate-volta desde Zhangjiajie; Leshan continua opcional; Hong Kong/Macau e Xangai continuam alternativas, sem aprovação ou reserva.
 
-### 19. Histórico de alterações e link de retorno ao Atlas mestre
+### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
 #### Histórico de alterações
+- **12/12/2026 — aplicação editorial da Skill 1.33:** separadas as seções de atrações por cidade/região e gastronomia; movida a classificação de acesso/excursões para depois delas; renumeradas as seções seguintes e atualizados os links principais. Rotas, bases, noites e decisões preservadas. Galerias de abertura e imagens de atrações e culinária foram atualizadas; créditos e licenças foram registrados.
 
 - **12/12/2026 — sequência Xi’an → parques e transporte local:** roteiro reorganizado para uma noite de conexão em Chengdu após Xi’an, três noites consecutivas em Pengfeng para Jiuzhaigou/Huanglong e duas noites em Chengdu após os parques. Jiuzhaigou permanece com um dia inteiro; Huanglong passa a ser bate-volta desde Pengfeng, sem troca de hotel. Incluída como estimativa, não reserva, a opção de MPV privativo de 7 lugares para estação–hotel, bate-volta a Huanglong e hotel–estação, total preliminar ¥1.730 por veículo (tabela pública 2026); pedágios, estacionamento e tarifa 2027 pendentes. A alternativa de ônibus compartilhado/público para Jiuzhaigou–Huanglong também fica registrada. A pesquisa de dezembro de 2026 encontrou ofertas atuais e indicação de embarque em hotéis/pontos fixos, mas ainda será necessário confirmar com a hospedagem o ponto acessível desde Pengfeng e consultar o operador sobre atendimento a estrangeiros e horários de outubro de 2027. Distribuição total de 20 noites preservada; hospedagem e cotação formal permanecem a validar.
 
@@ -670,47 +741,3 @@ As opções abaixo são modelos alternativos ao roteiro principal, não acrésci
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
-
-## Visão rápida da viagem
-
-- **Viagem:** China.
-- **Estado:** Status: destinos e agrupamento em pesquisa. A sequência, as noites e a janela sazonal abaixo são propostas preliminares, não reservas nem decisões finais.
-- **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
-- **Duração registrada:** Base: Recife (REC). Duração máxima: 30 dias corridos, incluindo ida, deslocamentos e retorno.
-- **Janela registrada:** Status: destinos e agrupamento em pesquisa. A sequência, as noites e a janela sazonal abaixo são propostas preliminares, não reservas nem decisões finais.
-
-## Sumário
-
-- [Bloco A — Decidir se vale a pena](#bloco-a-—-decidir-se-vale-a-pena)
-  - [1. Resumo executivo e ficha de decisão](#1-resumo-executivo-e-ficha-de-decisão)
-  - [2. Atratividade e experiências prioritárias](#2-atratividade-e-experiências-prioritárias)
-  - [3. Época recomendada e comparativo sazonal](#3-época-recomendada-e-comparativo-sazonal)
-  - [4. Viabilidade, rota e duração](#4-viabilidade-rota-e-duração)
-- [Bloco B — Definir o formato da viagem](#bloco-b-—-definir-o-formato-da-viagem)
-  - [5. Orçamento resumido e custo-benefício](#5-orçamento-resumido-e-custo-benefício)
-  - [6. Rota detalhada e sequência geográfica](#6-rota-detalhada-e-sequência-geográfica)
-  - [7. Cidades-base, noites e hospedagem por região](#7-cidades-base-noites-e-hospedagem-por-região)
-  - [8. Bate-voltas por cidade-base](#8-bate-voltas-por-cidade-base)
-  - [9. Atrações por modalidade de acesso e excursões específicas](#9-atrações-por-modalidade-de-acesso-e-excursões-específicas)
-  - [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
-- [Bloco C — Transformar em roteiro executável](#bloco-c-—-transformar-em-roteiro-executável)
-  - [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
-  - [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
-  - [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
-  - [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
-- [Bloco D — Preparar e controlar](#bloco-d-—-preparar-e-controlar)
-  - [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
-  - [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
-  - [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
-  - [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
-  - [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
-
-### Navegação por cidade/região
-
-- [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
-- [Beijing](#beijing)
-- [Xi’an](#xi’an)
-- [Chengdu](#chengdu)
-- [Huanglong e Jiuzhaigou](#huanglong-e-jiuzhaigou)
-- [Zhangjiajie e Furong](#zhangjiajie-e-furong)
-- [Chongqing](#chongqing)

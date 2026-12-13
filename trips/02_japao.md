@@ -11,6 +11,27 @@ trip_name: "Japão"
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
+## Galeria de abertura — Japão: cidades, patrimônio e paisagens
+
+A galeria representa o Monte Fuji, a paisagem urbana de Takayama, os templos históricos de Kyoto e a vila tradicional de Shirakawa-go.
+
+![Monte Fuji visto de um trem-bala no Japão](https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Fuji,_Japan.JPG?width=1200)
+
+*O Monte Fuji é um dos marcos naturais da rota — fotografia de DoctorJoeE, [origem](https://commons.wikimedia.org/wiki/File:Mount_Fuji,_Japan.JPG), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+![Centro histórico de Takayama](https://commons.wikimedia.org/wiki/Special:FilePath/Takayama-01.jpg?width=1200)
+
+*Takayama representa a etapa de arquitetura tradicional e paisagem urbana da região de Hida — fotografia de Bernard Gagnon, usuário Bgag, [origem](https://commons.wikimedia.org/wiki/File:Takayama-01.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
+
+![Salão principal do templo Kiyomizu-dera, em Kyoto](https://commons.wikimedia.org/wiki/Special:FilePath/Kiyomizu_dera_in_Kyoto.JPG?width=1200)
+
+*Kiyomizu-dera representa a arquitetura religiosa tradicional da antiga capital — fotografia de Vinodmp, [origem](https://commons.wikimedia.org/wiki/File:Kiyomizu_dera_in_Kyoto.JPG), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
+
+![Vila tradicional de Shirakawa-go na região montanhosa de Gifu](https://commons.wikimedia.org/wiki/Special:FilePath/2024-10-26_Shirakawa-go_01.jpg?width=1200)
+
+*Shirakawa-go ilustra a parada entre Takayama e Kanazawa — fotografia de Alexkom000, [origem](https://commons.wikimedia.org/wiki/File:2024-10-26_Shirakawa-go_01.jpg), licença CC BY 4.0. Consulta: 12/12/2026.*
+
+
 
 
 ## Visão rápida da viagem
@@ -33,23 +54,24 @@ trip_name: "Japão"
   - [6. Rota detalhada e sequência geográfica](#6-rota-detalhada-e-sequência-geográfica)
   - [7. Cidades-base, noites e hospedagem por região](#7-cidades-base-noites-e-hospedagem-por-região)
   - [8. Bate-voltas por cidade-base](#8-bate-voltas-por-cidade-base)
-  - [9. Atrações por modalidade de acesso e excursões específicas](#9-atrações-por-modalidade-de-acesso-e-excursões-específicas)
-  - [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+  - [9. Atrações por cidade ou região](#9-atrações-por-cidade-ou-região)
+  - [10. Gastronomia e culinária local](#10-gastronomia-e-culinária-local)
+  - [11. Atrações por modalidade de acesso e excursões específicas](#11-atrações-por-modalidade-de-acesso-e-excursões-específicas)
 - [Bloco C — Transformar em roteiro executável](#bloco-c-—-transformar-em-roteiro-executável)
-  - [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
-  - [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
-  - [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
-  - [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+  - [12. Roteiro diário de referência](#12-roteiro-diário-de-referência)
+  - [13. Mapas e referências visuais](#13-mapas-e-referências-visuais)
+  - [14. Transportes internacionais e internos](#14-transportes-internacionais-e-internos)
+  - [15. Orçamento detalhado e premissas](#15-orçamento-detalhado-e-premissas)
 - [Bloco D — Preparar e controlar](#bloco-d-—-preparar-e-controlar)
-  - [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
-  - [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
-  - [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
-  - [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
-  - [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+  - [16. Documentos, vistos e regras de entrada](#16-documentos-vistos-e-regras-de-entrada)
+  - [17. Segurança, saúde, cultura, contatos e contingências](#17-segurança-saúde-cultura-contatos-e-contingências)
+  - [18. Fontes consultadas e itens a reconfirmar](#18-fontes-consultadas-e-itens-a-reconfirmar)
+  - [19. Pendências, alternativas e decisões](#19-pendências-alternativas-e-decisões)
+  - [20. Histórico de alterações e link de retorno ao Atlas mestre](#20-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
 
 ### Navegação por cidade/região
 
-- [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+- [10. Atrações e gastronomia por cidade ou região](#9-atrações-por-cidade-ou-região)
 - [Tóquio](#tóquio)
 - [Kawaguchiko / Cinco Lagos](#kawaguchiko-cinco-lagos)
 - [Hakone](#hakone)
@@ -61,89 +83,37 @@ trip_name: "Japão"
 - [Uji — bate-volta de meio dia desde Kyoto](#uji-—-bate-volta-de-meio-dia-desde-kyoto)
 - [Hiroshima e Miyajima](#hiroshima-e-miyajima)
 - [Osaka](#osaka)
-- [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
+- [12. Roteiro diário de referência](#12-roteiro-diário-de-referência)
 - [Calendário diário de referência — 23 dias porta a porta](#calendário-diário-de-referência-—-23-dias-porta-a-porta)
 - [Como posicionar o calendário em cada estação](#como-posicionar-o-calendário-em-cada-estação)
 - [Atenção especial: Hakone e Kawaguchiko](#atenção-especial-hakone-e-kawaguchiko)
-- [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
+- [13. Mapas e referências visuais](#13-mapas-e-referências-visuais)
 - [Tóquio e Monte Fuji](#tóquio-e-monte-fuji)
 - [Nagoya — parada entre Hakone e os Alpes Japoneses](#nagoya-—-parada-entre-hakone-e-os-alpes-japoneses)
 - [Hakone e Alpes Japoneses](#hakone-e-alpes-japoneses)
 - [Hokuriku, Kyoto e Nara](#hokuriku-kyoto-e-nara)
 - [Hiroshima e Osaka](#hiroshima-e-osaka)
-- [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
+- [14. Transportes internacionais e internos](#14-transportes-internacionais-e-internos)
 - [Trecho Takayama — Shirakawa-go — Kanazawa](#trecho-takayama-—-shirakawa-go-—-kanazawa)
 - [Comparação porta a porta preliminar](#comparação-porta-a-porta-preliminar)
-- [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+- [15. Orçamento detalhado e premissas](#15-orçamento-detalhado-e-premissas)
 - [Premissas](#premissas)
 - [Estimativa de custos no Japão](#estimativa-de-custos-no-japão)
 - [Voos internacionais desde Recife](#voos-internacionais-desde-recife)
 - [Total estimado da viagem](#total-estimado-da-viagem)
 - [Decisão sobre pernoites adicionais](#decisão-sobre-pernoites-adicionais)
 - [Sazonalidade e preços](#sazonalidade-e-preços)
-- [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
+- [16. Documentos, vistos e regras de entrada](#16-documentos-vistos-e-regras-de-entrada)
 - [Entrada, passaporte e conexões](#entrada-passaporte-e-conexões)
-- [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
+- [17. Segurança, saúde, cultura, contatos e contingências](#17-segurança-saúde-cultura-contatos-e-contingências)
 - [Segurança, saúde e preparação prática](#segurança-saúde-e-preparação-prática)
-- [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
+- [18. Fontes consultadas e itens a reconfirmar](#18-fontes-consultadas-e-itens-a-reconfirmar)
 - [Índice de fontes já citadas no documento](#índice-de-fontes-já-citadas-no-documento)
 - [Itens que exigem reconfirmação](#itens-que-exigem-reconfirmação)
-- [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
+- [19. Pendências, alternativas e decisões](#19-pendências-alternativas-e-decisões)
 - [Okinawa — alternativa japonesa para uma viagem futura](#okinawa-—-alternativa-japonesa-para-uma-viagem-futura)
 - [Pendências de pesquisa](#pendências-de-pesquisa)
-- [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
-
-## Visão rápida da viagem
-
-- **Viagem:** Japão.
-- **Estado:** Documento individual do Atlas Pessoal de Viagens. Status: Pesquisando / roteiro em estruturação. A separação do Japão e da Coreia do Sul foi solicitada; cidades e sequência abaixo são propostas de planejamento, não reservas.
-- **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
-- **Duração registrada:** **Origem e retorno:** Recife (REC). **Limite absoluto:** 30 dias corridos, incluindo voos, conexões, deslocamentos internos e retorno a Recife.
-
-## Sumário
-
-- [Bloco A — Decidir se vale a pena](#bloco-a-—-decidir-se-vale-a-pena)
-  - [1. Resumo executivo e ficha de decisão](#1-resumo-executivo-e-ficha-de-decisão)
-  - [2. Atratividade e experiências prioritárias](#2-atratividade-e-experiências-prioritárias)
-  - [3. Época recomendada e comparativo sazonal](#3-época-recomendada-e-comparativo-sazonal)
-  - [4. Viabilidade, rota e duração](#4-viabilidade-rota-e-duração)
-- [Bloco B — Definir o formato da viagem](#bloco-b-—-definir-o-formato-da-viagem)
-  - [5. Orçamento resumido e custo-benefício](#5-orçamento-resumido-e-custo-benefício)
-  - [6. Rota detalhada e sequência geográfica](#6-rota-detalhada-e-sequência-geográfica)
-  - [7. Cidades-base, noites e hospedagem por região](#7-cidades-base-noites-e-hospedagem-por-região)
-  - [8. Bate-voltas por cidade-base](#8-bate-voltas-por-cidade-base)
-  - [9. Atrações por modalidade de acesso e excursões específicas](#9-atrações-por-modalidade-de-acesso-e-excursões-específicas)
-  - [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
-- [Bloco C — Transformar em roteiro executável](#bloco-c-—-transformar-em-roteiro-executável)
-  - [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
-  - [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
-  - [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
-  - [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
-- [Bloco D — Preparar e controlar](#bloco-d-—-preparar-e-controlar)
-  - [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
-  - [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
-  - [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
-  - [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
-  - [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
-
-### Navegação por cidade/região
-
-- [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
-- [Tóquio](#tóquio)
-- [Kawaguchiko / Cinco Lagos](#kawaguchiko-cinco-lagos)
-- [Hakone](#hakone)
-- [Nagoya](#nagoya)
-- [Takayama](#takayama)
-- [Kanazawa](#kanazawa)
-- [Quioto](#quioto)
-- [Nara — bate-volta desde Quioto](#nara-—-bate-volta-desde-quioto)
-- [Uji — bate-volta de meio dia desde Kyoto](#uji-—-bate-volta-de-meio-dia-desde-kyoto)
-- [Hiroshima e Miyajima](#hiroshima-e-miyajima)
-- [Osaka](#osaka)
-
-> Estrutura revisada conforme a Skill de Planejamento v1.25. Valores, horários, estações e condições de entrada permanecem sujeitos a reconfirmação. Nenhuma proposta abaixo constitui reserva.
-
----
+- [20. Histórico de alterações e link de retorno ao Atlas mestre](#20-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
 
 ## Bloco A — Decidir se vale a pena
 
@@ -357,38 +327,7 @@ Esta seção fica imediatamente após **Cidades-base e noites** para permitir a 
 
 > Os tempos porta a porta são faixas de planejamento derivadas dos tempos de trem/ônibus/ferry publicados e de margens para acesso e caminhada. Antes da viagem, conferir a hospedagem exata, estações de partida, frequência, obras, horários de atrações e eventuais reservas.
 
-### 9. Atrações por modalidade de acesso e excursões específicas
-
-#### Atrações por modalidade de acesso e excursões específicas
-
-### Critérios da classificação
-
-- **A — Autônomo:** transporte público e caminhada, sem necessidade de excursão.
-- **B — Conexão/trecho local:** transporte público com conexão ou complemento local.
-- **C — Excursão recomendada:** operador/guia facilita, mas não é obrigatório.
-- **D — Serviço especializado praticamente necessário:** motorista, transfer ou operador é a solução prática para a visita na configuração proposta.
-- **E — Condição especial:** clima, sazonalidade, reserva, lotação ou operação exige confirmação específica.
-
-| Atração / trecho | Classe | Acesso autônomo | Serviço/guia | Tempo útil e observações | Pendências |
-|---|---|---|---|---|---|
-| Tóquio — bairros, museus, jardins e áreas históricas | A | Metrô/JR e caminhada | Guia opcional | Agrupar bairros por setor; manter ritmo leve após chegada | Definir museus e dias de funcionamento. |
-| Kawaguchiko / Cinco Lagos e mirantes do Fuji | B/E | Trem/ônibus e linhas locais | Ônibus local, táxi ou excursão podem ajudar em mirantes mais afastados | Duas noites oferecem janelas meteorológicas adicionais, não garantia de vista | Conferir previsão, câmeras, frequência dos ônibus e clima. |
-| Hakone — circuito, lago, teleférico e ryokan/onsen | B/E | Transporte público regional e passes, com trocas entre modos | Guia não necessário; transfer pode ajudar com bagagem | Circuito sujeito a operação, clima e fechamento de trechos | Confirmar passe, horários, funcionamento do teleférico/barco e regras do onsen. |
-| Nagoya — castelo e áreas centrais | A | Metrô/ônibus e caminhada | Guia opcional | Uma noite de conexão; não ampliar sem decisão | Verificar horários do castelo e museus. |
-| Takayama — centro histórico e mercados | A | Caminhada a partir de base central | Guia opcional | Agrupar Sanmachi Suji, Jinya e mercados | Confirmar dias/horários de mercados e atrações. |
-| Takayama → Shirakawa-go → Kanazawa | B/E | Ônibus rodoviário direto com reserva/horário | Serviço de ônibus necessário para a ligação proposta; não requer excursão guiada | Parada de algumas horas; atenção a bagagem e conexão | Confirmar reserva, horários, tarifas, bagagem e guarda-volumes. |
-| Kanazawa — Kenrokuen, castelo e Nagamachi | A | Ônibus urbano e caminhada | Guia opcional | Agrupar jardim/castelo e distrito samurai por setor | Confirmar horários e tarifas dos jardins/museus. |
-| Kyoto — templos, jardins e bairros históricos | A | Trem, metrô, ônibus e caminhada | Guia opcional | Planejar por zonas; prever multidões em novembro | Conferir reservas e horários de atrações populares. |
-| Nara — parque e patrimônio histórico | A/B | Trem desde Kyoto e caminhada; transporte local conforme ponto | Guia opcional | Bate-volta de dia inteiro, já contemplado na base Kyoto | Conferir horários ferroviários e regras de convivência com cervos. |
-| Uji — Byodo-in, rio e cultura do chá | B | Trem desde Kyoto e caminhada | Guia opcional | Bate-volta de meio dia, opcional | Confirmar horário de Byodo-in e atividades de chá. |
-| Hiroshima — Parque e Museu Memorial da Paz | A | Tram/ônibus e caminhada | Guia opcional | Reservar tempo respeitoso para o museu | Conferir dias/horários e eventual necessidade de reserva. |
-| Miyajima — santuário Itsukushima e área histórica | B/E | Trem local + ferry + caminhada | Excursão não necessária | Dia inteiro; marés e horários influenciam a experiência | Conferir ferry, marés, obras, acesso e horários do santuário. |
-| Osaka — castelo, gastronomia e bairros | A | Metrô/JR e caminhada | Guia opcional | Não sacrificar noites de Kyoto para ampliar Osaka sem revisão | Escolher entre cidade, Himeji ou Kobe no dia livre. |
-| Himeji ou Kobe desde Osaka (alternativas) | B | Trem e caminhada/transporte local | Guia opcional | Alternativas concorrentes; não assumir ambas no mesmo dia | Comparar duração porta a porta e horários na data. |
-
-A classificação é preliminar e baseada no roteiro e nas fontes já citadas; não substitui a confirmação de horários, reservas, clima e operação no ano da viagem.
-
-### 10. Atrações e gastronomia por cidade ou região
+### 9. Atrações por cidade ou região
 
 #### Índice de cidades e regiões
 
@@ -454,11 +393,123 @@ A classificação é preliminar e baseada no roteiro e nas fontes já citadas; n
 - Estadia curta para gastronomia, bairros e atrações selecionadas.
 - Não retirar noites de Quioto ou Kanazawa para ampliar Osaka, salvo mudança explícita de prioridade.
 
+#### Fotografias das atrações por cidade/região
+
+### Galeria fotográfica — cidades e paisagens do roteiro
+
+As fotografias abaixo são referências visuais dos lugares e atrações estudados. Não representam previsão de clima, floração ou folhagem para as datas propostas. As imagens estão hospedadas no Wikimedia Commons; os créditos e licenças estão indicados ao final da galeria.
+
+### Tóquio e Monte Fuji
+
+#### Panorama de Tóquio — Tokyo Skytree
+
+![Panorama de Tóquio visto do Tokyo Skytree](https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo_skyline_seen_from_Tokyo_Skytree.jpg?width=960)
+
+**Contexto:** Mirante urbano para compreender a escala da metrópole; a visita depende de ingresso, visibilidade e condições de operação.
+
+#### Monte Fuji — Arakurayama Sengen Park
+
+![Monte Fuji visto do Arakurayama Sengen Park, em Fujiyoshida](https://commons.wikimedia.org/wiki/Special:FilePath/View_towards_Mount_Fuji_from_Arakurayama_Sengen_Park_in_Fujiyoshida%2C_Yamanashi%2C_Japan%2C_2024_May_-_2.jpg?width=960)
+
+**Contexto:** Ponto panorâmico em Fujiyoshida, condicionado à visibilidade do Fuji e ao esforço de subida; tratar como experiência sazonal e climática.
+
+### Nagoya — parada entre Hakone e os Alpes Japoneses
+
+#### Castelo de Nagoya
+
+![Castelo de Nagoya](https://commons.wikimedia.org/wiki/Special:FilePath/Nagoya_castle.jpg?width=960)
+
+**Contexto:** Parada cultural entre as etapas do roteiro; confirmar áreas abertas ao público, horários e eventuais obras antes da visita.
+
+### Hakone e Alpes Japoneses
+
+#### Lago Ashi e torii de Hakone
+
+![Torii junto ao lago Ashi, em Hakone](https://commons.wikimedia.org/wiki/Special:FilePath/Hakone_Ashi_Lake_Torii.jpg?width=960)
+
+**Contexto:** Paisagem lacustre e santuário, integrada ao circuito de Hakone; a ordem da visita depende de barcos, clima e transporte local.
+
+#### Centro histórico de Takayama
+
+![Centro histórico de Takayama](https://commons.wikimedia.org/wiki/Special:FilePath/Takayama_Altstadt_01.jpg?width=960)
+
+**Contexto:** Ruas tradicionais e arquitetura de madeira no núcleo antigo; explorar a pé e ajustar o tempo conforme mercados e museus abertos.
+
+#### Vila tradicional de Shirakawa-go
+
+![Vista panorâmica da vila tradicional de Shirakawa-go](https://commons.wikimedia.org/wiki/Special:FilePath/Shirakawa-go_Full_view.jpg?width=960)
+
+**Contexto:** Paisagem de casas gassho-zukuri; encaixar como parada entre Takayama e Kanazawa, com horários de ônibus e bagagem confirmados.
+
+### Hokuriku, Kyoto e Nara
+
+#### Jardim Kenrokuen — Kanazawa
+
+![Jardim Kenrokuen, em Kanazawa](https://commons.wikimedia.org/wiki/Special:FilePath/Kanazawa%2C_Kenroku-en_gardens.jpg?width=960)
+
+**Contexto:** Jardim histórico prioritário em Kanazawa; a experiência varia com a estação e com o estado dos jardins.
+
+#### Templo Kiyomizu-dera — Kyoto
+
+![Templo Kiyomizu-dera em cenário de outono, Kyoto](https://commons.wikimedia.org/wiki/Special:FilePath/Kiyomizudera_autumn.jpg?width=960)
+
+**Contexto:** Templo emblemático da cidade, com mirante e conjunto histórico; conferir lotação, horários e condições de acesso.
+
+#### Parque de Nara
+
+![Parque de Nara com folhagem de outono](https://commons.wikimedia.org/wiki/Special:FilePath/Nara_Park%2C_November_2016.jpg?width=960)
+
+**Contexto:** Área verde e cultural do bate-volta desde Kyoto; combinar com o patrimônio do entorno e respeitar as regras de interação com os animais.
+
+### Hiroshima e Osaka
+
+#### Domo da Paz — Hiroshima
+
+![Domo da Paz de Hiroshima](https://commons.wikimedia.org/wiki/Special:FilePath/Hiroshima_peace_dome.jpg?width=960)
+
+**Contexto:** Memorial central da visita a Hiroshima; reservar tempo para o parque e o museu, conforme interesse e ritmo.
+
+#### Castelo de Osaka
+
+![Castelo de Osaka](https://commons.wikimedia.org/wiki/Special:FilePath/Osaka_Castle%2C_Osaka%2C_Japan.jpg?width=960)
+
+**Contexto:** Marco histórico e parque urbano; confirmar a programação do interior e combinar com outros pontos da cidade por proximidade.
+
+### Créditos e licenças das fotografias
+
+- **Tóquio — skyline visto do Skytree:** Ruthsic, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tokyo_skyline_seen_from_Tokyo_Skytree.jpg), CC BY-SA 4.0.
+- **Monte Fuji — vista do Arakurayama Sengen Park:** Simo Räsänen, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:View_towards_Mount_Fuji_from_Arakurayama_Sengen_Park_in_Fujiyoshida,_Yamanashi,_Japan,_2024_May_-_2.jpg), CC BY-SA 4.0.
+- **Castelo de Nagoya:** Bariston, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nagoya_castle.jpg), CC BY-SA 4.0.
+- **Hakone — torii do lago Ashi:** guiadejapon.es, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hakone_Ashi_Lake_Torii.jpg), CC BY-SA 4.0.
+- **Takayama — centro histórico:** Zairon, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Takayama_Altstadt_01.jpg), CC BY-SA 4.0.
+- **Shirakawa-go — vista panorâmica:** MaedaAkihiko, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shirakawa-go_Full_view.jpg), CC BY-SA 4.0.
+- **Kanazawa — jardim Kenrokuen:** sergejf, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kanazawa,_Kenroku-en_gardens.jpg), CC BY 2.0.
+- **Kyoto — Kiyomizu-dera no outono:** lumoplank, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kiyomizudera_autumn.jpg), CC0 1.0.
+- **Nara — parque no outono:** Martin Falbisoner, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nara_Park,_November_2016.jpg), CC BY-SA 4.0.
+- **Hiroshima — Domo da Paz:** Ian G Shingler, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hiroshima_peace_dome.jpg), CC BY-SA 4.0.
+- **Osaka — castelo:** Joli Rumi, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Osaka_Castle,_Osaka,_Japan.jpg), CC BY-SA 4.0.
+
+As licenças CC BY exigem atribuição; as licenças CC BY-SA também exigem que adaptações sejam compartilhadas sob licença compatível. Não foram feitas alterações nas fotografias. Conferir novamente as páginas de origem caso as imagens sejam reutilizadas fora deste documento.
+
+### 10. Gastronomia e culinária local
+
+#### Sushi
+
+![Sushi preparado em um balcão de restaurante no Japão](https://commons.wikimedia.org/wiki/Special:FilePath/Sushi_japan.png?width=960)
+
+**Contexto:** Preparação presente em diferentes regiões do Japão; a seleção do roteiro deve considerar a oferta local e a sazonalidade dos ingredientes.
+
+*Imagem ilustrativa de sushi, experiência culinária disponível em diferentes regiões do Japão. Fotografia de Conorosully, [origem](https://commons.wikimedia.org/wiki/File:Sushi_japan.png), licença CC BY 4.0. Consulta: 12/12/2026.*
+
+#### Takoyaki — Osaka
+
+![Takoyaki, especialidade de rua associada a Osaka](https://commons.wikimedia.org/wiki/Special:FilePath/A_Takoyaki.jpg?width=960)
+
+**Contexto:** Bolinhos de massa preparados em chapa própria, associados à comida de rua de Osaka.
+
+*Imagem ilustrativa de takoyaki, bolinhos preparados em chapa própria e associados à culinária de Osaka. Fotografia de Matt Biddulph, [origem](https://commons.wikimedia.org/wiki/File:A_Takoyaki.jpg), licença CC BY-SA 2.0. Consulta: 12/12/2026.*
 
 
-## Bloco C — Transformar em roteiro executável
-
-#### Gastronomia local por cidade ou região
 
 - **Tóquio:** monjayaki, fukagawa-meshi (arroz com mariscos) e sushi; há ampla oferta nacional, mas esses pratos têm associação local. [JNTO — Regional Specialities](https://www.japan.travel/en/au/experience/cuisine/regional-specialities/).
 - **Kanazawa:** jibuni (ensopado de pato), kaisen-don e frutos do mar sazonais do Mar do Japão; hanton rice e Kanazawa oden são opções casuais locais. [Visit Kanazawa — FAQ e especialidades](https://visitkanazawa.jp/en/faq/).
@@ -469,7 +520,40 @@ A classificação é preliminar e baseada no roteiro e nas fontes já citadas; n
 - **Nara, Hiroshima/Miyajima e Hakone/Kawaguchiko:** buscar kakinoha-zushi e persimmon leaf sushi em Nara; okonomiyaki estilo Hiroshima e ostras na região de Hiroshima/Miyajima; soba, tofu e pratos de ryokan na região de Hakone/Fuji. A oferta específica deve ser confirmada no menu do estabelecimento escolhido.
 - **Nota prática:** verificar ingredientes de caldos dashi, molho de soja, missô e frutos do mar quando houver alergias ou restrições; a presença de um prato regional não garante que todos os restaurantes o sirvam.
 
-### 11. Roteiro diário de referência
+### 11. Atrações por modalidade de acesso e excursões específicas
+
+#### Atrações por modalidade de acesso e excursões específicas
+
+### Critérios da classificação
+
+- **A — Autônomo:** transporte público e caminhada, sem necessidade de excursão.
+- **B — Conexão/trecho local:** transporte público com conexão ou complemento local.
+- **C — Excursão recomendada:** operador/guia facilita, mas não é obrigatório.
+- **D — Serviço especializado praticamente necessário:** motorista, transfer ou operador é a solução prática para a visita na configuração proposta.
+- **E — Condição especial:** clima, sazonalidade, reserva, lotação ou operação exige confirmação específica.
+
+| Atração / trecho | Classe | Acesso autônomo | Serviço/guia | Tempo útil e observações | Pendências |
+|---|---|---|---|---|---|
+| Tóquio — bairros, museus, jardins e áreas históricas | A | Metrô/JR e caminhada | Guia opcional | Agrupar bairros por setor; manter ritmo leve após chegada | Definir museus e dias de funcionamento. |
+| Kawaguchiko / Cinco Lagos e mirantes do Fuji | B/E | Trem/ônibus e linhas locais | Ônibus local, táxi ou excursão podem ajudar em mirantes mais afastados | Duas noites oferecem janelas meteorológicas adicionais, não garantia de vista | Conferir previsão, câmeras, frequência dos ônibus e clima. |
+| Hakone — circuito, lago, teleférico e ryokan/onsen | B/E | Transporte público regional e passes, com trocas entre modos | Guia não necessário; transfer pode ajudar com bagagem | Circuito sujeito a operação, clima e fechamento de trechos | Confirmar passe, horários, funcionamento do teleférico/barco e regras do onsen. |
+| Nagoya — castelo e áreas centrais | A | Metrô/ônibus e caminhada | Guia opcional | Uma noite de conexão; não ampliar sem decisão | Verificar horários do castelo e museus. |
+| Takayama — centro histórico e mercados | A | Caminhada a partir de base central | Guia opcional | Agrupar Sanmachi Suji, Jinya e mercados | Confirmar dias/horários de mercados e atrações. |
+| Takayama → Shirakawa-go → Kanazawa | B/E | Ônibus rodoviário direto com reserva/horário | Serviço de ônibus necessário para a ligação proposta; não requer excursão guiada | Parada de algumas horas; atenção a bagagem e conexão | Confirmar reserva, horários, tarifas, bagagem e guarda-volumes. |
+| Kanazawa — Kenrokuen, castelo e Nagamachi | A | Ônibus urbano e caminhada | Guia opcional | Agrupar jardim/castelo e distrito samurai por setor | Confirmar horários e tarifas dos jardins/museus. |
+| Kyoto — templos, jardins e bairros históricos | A | Trem, metrô, ônibus e caminhada | Guia opcional | Planejar por zonas; prever multidões em novembro | Conferir reservas e horários de atrações populares. |
+| Nara — parque e patrimônio histórico | A/B | Trem desde Kyoto e caminhada; transporte local conforme ponto | Guia opcional | Bate-volta de dia inteiro, já contemplado na base Kyoto | Conferir horários ferroviários e regras de convivência com cervos. |
+| Uji — Byodo-in, rio e cultura do chá | B | Trem desde Kyoto e caminhada | Guia opcional | Bate-volta de meio dia, opcional | Confirmar horário de Byodo-in e atividades de chá. |
+| Hiroshima — Parque e Museu Memorial da Paz | A | Tram/ônibus e caminhada | Guia opcional | Reservar tempo respeitoso para o museu | Conferir dias/horários e eventual necessidade de reserva. |
+| Miyajima — santuário Itsukushima e área histórica | B/E | Trem local + ferry + caminhada | Excursão não necessária | Dia inteiro; marés e horários influenciam a experiência | Conferir ferry, marés, obras, acesso e horários do santuário. |
+| Osaka — castelo, gastronomia e bairros | A | Metrô/JR e caminhada | Guia opcional | Não sacrificar noites de Kyoto para ampliar Osaka sem revisão | Escolher entre cidade, Himeji ou Kobe no dia livre. |
+| Himeji ou Kobe desde Osaka (alternativas) | B | Trem e caminhada/transporte local | Guia opcional | Alternativas concorrentes; não assumir ambas no mesmo dia | Comparar duração porta a porta e horários na data. |
+
+A classificação é preliminar e baseada no roteiro e nas fontes já citadas; não substitui a confirmação de horários, reservas, clima e operação no ano da viagem.
+
+## Bloco C — Transformar em roteiro executável
+
+### 12. Roteiro diário de referência
 
 #### Roteiro diário de referência
 
@@ -518,7 +602,7 @@ Hakone permanece **entre Kawaguchiko e Takayama**, sem retorno a Tóquio.
 2. **Kawaguchiko → Hakone:** não presumir ligação ferroviária direta. A opção terrestre a estudar é ônibus via Gotemba, com troca e dependência de horários; a viagem tende a consumir boa parte da manhã/tarde. Reservar margem e reconfirmar a ligação para o bairro/ryokan escolhido. [Tabela Gotemba–Kawaguchiko](https://www.japan-guide.com/bus/gotemba.html); [rota atualizada via Gotemba](https://waysofjapan.com/articles/hakone-and-kawaguchiko-in-one-trip/).
 3. **Hakone → Takayama:** seguir até Odawara, Shinkansen para Nagoya e Limited Express Hida para Takayama. O Hida leva aproximadamente 2h20–2h30; somando o acesso a Odawara, o Shinkansen, a conexão e o trecho final, reservar **4h30–5h30 porta a porta** como estimativa de planejamento. [JR Central — roteiro Nagoya/Takayama](https://global.jr-central.co.jp/en/goldenroute/itineraries/takayama-gero-craftsmanship-onsen/).
 
-### 12. Mapas e referências visuais
+### 13. Mapas e referências visuais
 
 #### Mapas e referências visuais
 
@@ -533,59 +617,7 @@ Hakone permanece **entre Kawaguchiko e Takayama**, sem retorno a Tóquio.
 
 > Mapas ilustram a geografia e não validam horários ou rotas de transporte público. Confirmar cada trecho nos operadores oficiais.
 
-### Galeria fotográfica — cidades e paisagens do roteiro
-
-As fotografias abaixo são referências visuais dos lugares e atrações estudados. Não representam previsão de clima, floração ou folhagem para as datas propostas. As imagens estão hospedadas no Wikimedia Commons; os créditos e licenças estão indicados ao final da galeria.
-
-### Tóquio e Monte Fuji
-
-![Panorama de Tóquio visto do Tokyo Skytree](https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo_skyline_seen_from_Tokyo_Skytree.jpg?width=960)
-
-![Monte Fuji visto do Arakurayama Sengen Park, em Fujiyoshida](https://commons.wikimedia.org/wiki/Special:FilePath/View_towards_Mount_Fuji_from_Arakurayama_Sengen_Park_in_Fujiyoshida%2C_Yamanashi%2C_Japan%2C_2024_May_-_2.jpg?width=960)
-
-### Nagoya — parada entre Hakone e os Alpes Japoneses
-
-![Castelo de Nagoya](https://commons.wikimedia.org/wiki/Special:FilePath/Nagoya_castle.jpg?width=960)
-
-### Hakone e Alpes Japoneses
-
-![Torii junto ao lago Ashi, em Hakone](https://commons.wikimedia.org/wiki/Special:FilePath/Hakone_Ashi_Lake_Torii.jpg?width=960)
-
-![Centro histórico de Takayama](https://commons.wikimedia.org/wiki/Special:FilePath/Takayama_Altstadt_01.jpg?width=960)
-
-![Vista panorâmica da vila tradicional de Shirakawa-go](https://commons.wikimedia.org/wiki/Special:FilePath/Shirakawa-go_Full_view.jpg?width=960)
-
-### Hokuriku, Kyoto e Nara
-
-![Jardim Kenrokuen, em Kanazawa](https://commons.wikimedia.org/wiki/Special:FilePath/Kanazawa%2C_Kenroku-en_gardens.jpg?width=960)
-
-![Templo Kiyomizu-dera em cenário de outono, Kyoto](https://commons.wikimedia.org/wiki/Special:FilePath/Kiyomizudera_autumn.jpg?width=960)
-
-![Parque de Nara com folhagem de outono](https://commons.wikimedia.org/wiki/Special:FilePath/Nara_Park%2C_November_2016.jpg?width=960)
-
-### Hiroshima e Osaka
-
-![Domo da Paz de Hiroshima](https://commons.wikimedia.org/wiki/Special:FilePath/Hiroshima_peace_dome.jpg?width=960)
-
-![Castelo de Osaka](https://commons.wikimedia.org/wiki/Special:FilePath/Osaka_Castle%2C_Osaka%2C_Japan.jpg?width=960)
-
-### Créditos e licenças das fotografias
-
-- **Tóquio — skyline visto do Skytree:** Ruthsic, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tokyo_skyline_seen_from_Tokyo_Skytree.jpg), CC BY-SA 4.0.
-- **Monte Fuji — vista do Arakurayama Sengen Park:** Simo Räsänen, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:View_towards_Mount_Fuji_from_Arakurayama_Sengen_Park_in_Fujiyoshida,_Yamanashi,_Japan,_2024_May_-_2.jpg), CC BY-SA 4.0.
-- **Castelo de Nagoya:** Bariston, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nagoya_castle.jpg), CC BY-SA 4.0.
-- **Hakone — torii do lago Ashi:** guiadejapon.es, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hakone_Ashi_Lake_Torii.jpg), CC BY-SA 4.0.
-- **Takayama — centro histórico:** Zairon, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Takayama_Altstadt_01.jpg), CC BY-SA 4.0.
-- **Shirakawa-go — vista panorâmica:** MaedaAkihiko, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shirakawa-go_Full_view.jpg), CC BY-SA 4.0.
-- **Kanazawa — jardim Kenrokuen:** sergejf, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kanazawa,_Kenroku-en_gardens.jpg), CC BY 2.0.
-- **Kyoto — Kiyomizu-dera no outono:** lumoplank, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kiyomizudera_autumn.jpg), CC0 1.0.
-- **Nara — parque no outono:** Martin Falbisoner, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nara_Park,_November_2016.jpg), CC BY-SA 4.0.
-- **Hiroshima — Domo da Paz:** Ian G Shingler, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hiroshima_peace_dome.jpg), CC BY-SA 4.0.
-- **Osaka — castelo:** Joli Rumi, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Osaka_Castle,_Osaka,_Japan.jpg), CC BY-SA 4.0.
-
-As licenças CC BY exigem atribuição; as licenças CC BY-SA também exigem que adaptações sejam compartilhadas sob licença compatível. Não foram feitas alterações nas fotografias. Conferir novamente as páginas de origem caso as imagens sejam reutilizadas fora deste documento.
-
-### 13. Transportes internacionais e internos
+### 14. Transportes internacionais e internos
 
 #### Transportes internacionais e internos
 
@@ -621,7 +653,7 @@ As licenças CC BY exigem atribuição; as licenças CC BY-SA também exigem que
 
 **Regra de escolha modal:** não recomendar voo doméstico para estes trechos. Trem e ônibus são adequados e evitam check-in aeroportuário, bagagem, deslocamento a aeroportos e risco de conexão. Os tempos são referências de planejamento, não horários garantidos; atualizar com os operadores quando as datas estiverem definidas.
 
-### 14. Orçamento detalhado e premissas
+### 15. Orçamento detalhado e premissas
 
 #### Orçamento detalhado e premissas
 
@@ -678,7 +710,7 @@ Novembro é período de procura elevada, especialmente em Kyoto. Dados de 2026 i
 
 ## Bloco D — Preparar e controlar
 
-### 15. Documentos, vistos e regras de entrada
+### 16. Documentos, vistos e regras de entrada
 
 #### Documentos, vistos e regras de entrada
 
@@ -689,7 +721,7 @@ Novembro é período de procura elevada, especialmente em Kyoto. Dados de 2026 i
 
 **Ponto a confirmar:** o texto-fonte ainda não traz uma determinação final de visto/isenção para brasileiros. Antes de comprar, consultar fonte oficial japonesa e confirmar validade do passaporte, condições de entrada e eventuais procedimentos aplicáveis. Para cada escala, verificar país de trânsito, bilhete único ou separado, troca de aeroporto, pernoite, retirada de bagagem e possibilidade de sair da área internacional. Não presumir que conexão airside dispense visto.
 
-### 16. Segurança, saúde, cultura, contatos e contingências
+### 17. Segurança, saúde, cultura, contatos e contingências
 
 #### Segurança, saúde, cultura, contatos e contingências
 
@@ -701,7 +733,7 @@ Novembro é período de procura elevada, especialmente em Kyoto. Dados de 2026 i
 
 **Itens a desenvolver/confirmar antes da viagem:** procedimentos oficiais para emergências no Japão; contatos consulares brasileiros; cobertura e assistência do seguro; alertas de clima, terremoto, tufão e interrupções de transporte; regras locais de templos, santuários, ryokans e onsens, inclusive vestimenta e tatuagens. Os contatos de emergência e consulares devem ser inseridos somente após validação em fonte oficial próxima à viagem.
 
-### 17. Fontes consultadas e itens a reconfirmar
+### 18. Fontes consultadas e itens a reconfirmar
 
 #### Fontes consultadas e itens a reconfirmar
 
@@ -757,7 +789,7 @@ As referências abaixo foram mantidas a partir do conteúdo original e agrupadas
 - Entrada no Japão, passaporte, seguro e contatos de emergência/consulares.
 - Tarifas de hospedagem, impostos, política de cancelamento e configuração privativa do quarto/banheiro.
 
-### 18. Pendências, alternativas e decisões
+### 19. Pendências, alternativas e decisões
 
 #### Pendências, alternativas e decisões
 
@@ -795,9 +827,10 @@ Esta seção é uma referência de destino desejado, não uma decisão de datas,
 - [ ] Pesquisar regras oficiais de entrada, segurança, seguro e contatos de emergência.
 - [x] Elaborar orçamento preliminar para 19 noites, incluindo Nagoya, voos, transporte, hospedagem, alimentação, atrações, seguro, internet e contingência; atualizar quando o número de viajantes e voos forem definidos.
 
-### 19. Histórico de alterações e link de retorno ao Atlas mestre
+### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
 #### Histórico de alterações
+- **12/12/2026 — aplicação editorial da Skill 1.33:** atrações e gastronomia separadas; classificação de acesso/excursões reposicionada; galeria de abertura e imagens culinárias atualizadas; fotografias de atrações transferidas para a seção de atrações; créditos e licenças revisados. Rotas, bases, noites e decisões preservadas.
 
 - **12/12/2026 — revisão editorial:** alinhadas as janelas comparativas de primavera e outono a 19 noites (25/03–13/04/2027 e 08–27/11/2027, respectivamente), mantendo a primavera como cenário ilustrativo e o outono como estação principal. O comparativo detalhado passou a subtítulo da seção sazonal; mapas e fotografias foram retirados do índice de fontes, pois já têm seções próprias de mapas e créditos. Nenhuma rota, base ou reserva foi alterada.
 - **11/12/2026 — conexões e orçamento:** após revisão do deslocamento Hakone–Takayama, foi criada uma **variante de planejamento** com 1 noite em Nagoya, dividindo a viagem em Hakone–Odawara–Nagoya e Nagoya–Takayama. A rota passa a 19 noites (08–27/11/2027) e 23 dias porta a porta no cenário-base. Shirakawa-go continua como parada diurna, com uma noite em minshuku avaliada como extensão opcional; Tsuruga permanece conexão ferroviária, sem pernoite recomendado. Nenhuma dessas alterações deve ser tratada como reserva ou decisão final até confirmação do usuário.

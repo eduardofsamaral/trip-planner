@@ -9,6 +9,27 @@ trip_name: "Adriático e Bálcãs Ocidentais — Albânia, Montenegro, Croácia,
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
+## Galeria de abertura — Adriático e Bálcãs Ocidentais
+
+A galeria percorre a Baía de Kotor, o patrimônio costeiro croata, a paisagem natural de Plitvice e a chegada final a Veneza.
+
+![Baía de Kotor e a cidade histórica de Kotor, em Montenegro](https://commons.wikimedia.org/wiki/Special:FilePath/Bay_of_Kotor_-_Kotor.jpg?width=1200)
+
+*A Baía de Kotor representa a etapa montenegrina — fotografia de Ingo Mehling, [origem](https://commons.wikimedia.org/wiki/File:Bay_of_Kotor_-_Kotor.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+![Telhados e muralhas da cidade antiga de Dubrovnik, na Croácia](https://commons.wikimedia.org/wiki/Special:FilePath/Dubrovnik_Old_Town_1.jpg?width=1200)
+
+*Dubrovnik sintetiza a etapa histórica da costa dálmata — fotografia de kallerna, [origem](https://commons.wikimedia.org/wiki/File:Dubrovnik_Old_Town_1.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+![Lagos e cascatas do Parque Nacional dos Lagos de Plitvice](https://commons.wikimedia.org/wiki/Special:FilePath/Plitvice_Lakes_National_Park,_Croatia.jpg?width=1200)
+
+*Plitvice representa a experiência natural prevista como excursão — fotografia de Epistola8, [origem](https://commons.wikimedia.org/wiki/File:Plitvice_Lakes_National_Park,_Croatia.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+![Grande Canal e palácios históricos de Veneza](https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Canal,_Venice,_Italy.jpg?width=1200)
+
+*Veneza encerra a rota com as duas noites turísticas já previstas — fotografia de Mgimelfarb, [origem](https://commons.wikimedia.org/wiki/File:Grand_Canal,_Venice,_Italy.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+
 
 ## Visão rápida da viagem
 
@@ -28,24 +49,27 @@ trip_name: "Adriático e Bálcãs Ocidentais — Albânia, Montenegro, Croácia,
   - [6. Rota detalhada e sequência geográfica](#6-rota-detalhada-e-sequência-geográfica)
   - [7. Cidades-base, noites e hospedagem por região](#7-cidades-base-noites-e-hospedagem-por-região)
   - [8. Bate-voltas por cidade-base](#8-bate-voltas-por-cidade-base)
-  - [9. Atrações por modalidade de acesso e excursões específicas](#9-atrações-por-modalidade-de-acesso-e-excursões-específicas)
-  - [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+  - [9. Atrações por cidade ou região](#9-atrações-por-cidade-ou-região)
+  - [10. Gastronomia e culinária local](#10-gastronomia-e-culinária-local)
+  - [11. Atrações por modalidade de acesso e excursões específicas](#11-atrações-por-modalidade-de-acesso-e-excursões-específicas)
 - [Bloco C — Transformar em roteiro executável](#bloco-c-—-transformar-em-roteiro-executável)
-  - [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
-  - [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
-  - [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
-  - [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+  - [12. Roteiro diário de referência](#12-roteiro-diário-de-referência)
+  - [13. Mapas e referências visuais](#13-mapas-e-referências-visuais)
+  - [14. Transportes internacionais e internos](#14-transportes-internacionais-e-internos)
+  - [15. Orçamento detalhado e premissas](#15-orçamento-detalhado-e-premissas)
 - [Bloco D — Preparar e controlar](#bloco-d-—-preparar-e-controlar)
-  - [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
-  - [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
-  - [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
-  - [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
-  - [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+  - [16. Documentos, vistos e regras de entrada](#16-documentos-vistos-e-regras-de-entrada)
+  - [17. Segurança, saúde, cultura, contatos e contingências](#17-segurança-saúde-cultura-contatos-e-contingências)
+  - [18. Fontes consultadas e itens a reconfirmar](#18-fontes-consultadas-e-itens-a-reconfirmar)
+  - [19. Pendências, alternativas e decisões](#19-pendências-alternativas-e-decisões)
+  - [20. Histórico de alterações e link de retorno ao Atlas mestre](#20-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
 
 ### Navegação por cidade/região
 
 - [Plitvice: desenho do bate-volta desde Zadar](#plitvice-desenho-do-bate-volta-desde-zadar)
-- [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+- [9. Atrações por cidade ou região](#9-atrações-por-cidade-ou-região)
+- [10. Gastronomia e culinária local](#10-gastronomia-e-culinária-local)
+- [11. Atrações por modalidade de acesso e excursões específicas](#11-atrações-por-modalidade-de-acesso-e-excursões-específicas)
 - [Tirana e Krujë](#tirana-e-krujë)
 - [Shkodër e norte da Albânia](#shkodër-e-norte-da-albânia)
 - [Kotor e Baía](#kotor-e-baía)
@@ -54,34 +78,34 @@ trip_name: "Adriático e Bálcãs Ocidentais — Albânia, Montenegro, Croácia,
 - [Zadar e Plitvice](#zadar-e-plitvice)
 - [Ljubljana e Bled](#ljubljana-e-bled)
 - [Veneza — duas noites turísticas no roteiro-base](#veneza-—-duas-noites-turísticas-no-roteiro-base)
-- [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
+- [12. Roteiro diário de referência](#12-roteiro-diário-de-referência)
 - [Cenário-base e limite](#cenário-base-e-limite)
-- [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
+- [13. Mapas e referências visuais](#13-mapas-e-referências-visuais)
 - [Mapa geral da rota prioritária](#mapa-geral-da-rota-prioritária)
-- [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
+- [14. Transportes internacionais e internos](#14-transportes-internacionais-e-internos)
 - [Voos internacionais — entrada por Tirana](#voos-internacionais-—-entrada-por-tirana)
 - [Aeroporto de retorno — comparação preliminar desde Ljubljana](#aeroporto-de-retorno-—-comparação-preliminar-desde-ljubljana)
 - [Transporte terrestre entre bases](#transporte-terrestre-entre-bases)
 - [Pontos que podem comprometer o roteiro](#pontos-que-podem-comprometer-o-roteiro)
-- [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
-- [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
+- [15. Orçamento detalhado e premissas](#15-orçamento-detalhado-e-premissas)
+- [16. Documentos, vistos e regras de entrada](#16-documentos-vistos-e-regras-de-entrada)
 - [Sistemas europeus](#sistemas-europeus)
 - [Documentos e providências](#documentos-e-providências)
-- [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
+- [17. Segurança, saúde, cultura, contatos e contingências](#17-segurança-saúde-cultura-contatos-e-contingências)
 - [Emergências](#emergências)
 - [Precauções gerais](#precauções-gerais)
 - [Plano de contingência](#plano-de-contingência)
-- [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
+- [18. Fontes consultadas e itens a reconfirmar](#18-fontes-consultadas-e-itens-a-reconfirmar)
 - [Fontes usadas no recálculo de custos — consulta em 12/12/2026](#fontes-usadas-no-recálculo-de-custos-—-consulta-em-12122026)
 - [Transporte terrestre](#transporte-terrestre)
 - [Voos e aeroportos de saída](#voos-e-aeroportos-de-saída)
 - [Vistos e fronteiras](#vistos-e-fronteiras)
 - [Segurança e emergência](#segurança-e-emergência)
 - [Itens a reconfirmar](#itens-a-reconfirmar)
-- [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
+- [19. Pendências, alternativas e decisões](#19-pendências-alternativas-e-decisões)
 - [Premissas adotadas para a versão prioritária](#premissas-adotadas-para-a-versão-prioritária)
 - [Pendências prioritárias](#pendências-prioritárias)
-- [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+- [20. Histórico de alterações e link de retorno ao Atlas mestre](#20-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
 
 ## Bloco A — Decidir se vale a pena
 
@@ -243,32 +267,33 @@ Antes de incluir qualquer propriedade na shortlist final, confirmar: quarto e ba
 
 Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A estimativa antiga de €55–65 por pessoa precisa ser reconfirmada e não está incluída no orçamento-base.
 
-### 9. Atrações por modalidade de acesso e excursões específicas
+### 9. Atrações por cidade ou região
 
-#### Atrações por modalidade de acesso e excursões específicas
+#### Praça Skanderbeg — Tirana
 
-As letras A–E são mantidas como categorias preliminares do planejamento. A classificação não substitui a confirmação de acesso, horários ou necessidade de guia.
+![Praça Skanderbeg, centro cívico de Tirana](https://commons.wikimedia.org/wiki/Special:FilePath/Tirana_Skanderbeg_Square.png?width=960)
 
-| Região/experiência | Categoria registrada | Acesso autônomo | Serviço/excursão | Pendência |
-|---|---|---|---|---|
-| **Parque Nacional dos Lagos de Plitvice desde Zadar** | B+E | Ônibus intermunicipal de ida e volta; caminhada e transporte interno conforme circuito | Excursão compartilhada apenas como plano alternativo se não houver ônibus compatível | Escolher dia útil, confirmar os dois ônibus, paradas/portões, ingresso e circuito que caiba no tempo útil |
-| Bled desde Ljubljana | A/B+E | Ônibus regular | Barco para a ilha e visita ao castelo são serviços pagos opcionais | Definir prioridade e verificar horários |
-| Baía de Kotor / Perast | A/B+E | Caminhada, ônibus ou barco regular quando disponível | Barco compartilhado pode simplificar o passeio | Comparar custo, clima, frequência e tempo livre |
-| Theth | C/D+E | Transporte público limitado e sazonal | Excursão compartilhada de dia inteiro desde Shkodër | Confirmar estrada, caminhadas, inclusões, seguro e cancelamento |
-| Krujë | A/B | Ônibus/van desde Tirana | Excursão curta opcional | Confirmar terminal e frequência |
-| Dubrovnik–Kotor | B+E | Ônibus intermunicipal com fronteira | Transfer privado somente se houver razão objetiva | Não agendar visita importante na chegada |
+**Contexto:** Centro cívico e ponto de orientação para o núcleo histórico da capital albanesa.
 
-### Plitvice: desenho do bate-volta desde Zadar
-1. Escolher primeiro o dia da semana e consultar o ônibus de ida e o de volta para a mesma data.
-2. Priorizar saída matinal de Zadar e retorno no fim da tarde; o exemplo consultado de terça-feira deixou cerca de 6h35 entre chegada e partida.
-3. Confirmar em qual entrada/parada o ônibus deixa os passageiros. O nome genérico “Plitvička Jezera” não garante que o ponto fique junto ao portão escolhido.
-4. Só depois de confirmar os dois ônibus, comprar ingresso com horário e entrada compatíveis.
-5. Escolher um circuito curto/intermediário que caiba no tempo útil real, já descontadas as caminhadas e a margem de atraso.
-6. Voltar a Zadar no mesmo dia; não há pernoite em Plitvice no cenário prioritário.
+*A praça principal de Tirana organiza a etapa urbana inicial da rota — fotografia de Albnext, [origem](https://commons.wikimedia.org/wiki/File:Tirana_Skanderbeg_Square.png), licença CC0 1.0. Consulta: 12/12/2026.*
 
-A Arriva publica ligações entre Zadar e Plitvice e indica duração média em torno de 2h50, mas a disponibilidade de cada partida varia por data. Um exemplo de junho/2027 mostra que o bate-volta é possível em determinados dias úteis, não em todos os sábados. Reconfirmar setembro/2027 antes de comprar ingresso.
+#### Ponte do Dragão — Ljubljana
 
-### 10. Atrações e gastronomia por cidade ou região
+![Ponte do Dragão sobre o rio Ljubljanica, em Ljubljana](https://commons.wikimedia.org/wiki/Special:FilePath/Ljubljana_Dragon_Bridge.jpg?width=960)
+
+**Contexto:** Marco arquitetônico sobre o rio Ljubljanica, integrado ao passeio pelo centro histórico.
+
+*A Ponte do Dragão é um marco arquitetônico do centro de Ljubljana — fotografia de JRodSilva, [origem](https://commons.wikimedia.org/wiki/File:Ljubljana_Dragon_Bridge.jpg), licença CC BY-SA 4.0 para a fotografia; a escultura representada é indicada como domínio público. Consulta: 12/12/2026.*
+
+#### Riva de Split
+
+![Passeio marítimo Riva, em Split, Croácia](https://commons.wikimedia.org/wiki/Special:FilePath/Split_Riva.jpg?width=960)
+
+**Contexto:** Passeio marítimo e eixo de ligação entre o porto e o centro histórico; visita urbana a pé.
+
+*A Riva representa a frente marítima e o centro histórico de Split — fotografia de Zvone00, [origem](https://commons.wikimedia.org/wiki/File:Split_Riva.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+
 
 #### Índice de cidades e regiões
 
@@ -328,11 +353,25 @@ A Arriva publica ligações entre Zadar e Plitvice e indica duração média em 
 - Duas noites foram definidas como duração turística ideal pelo usuário, com um dia inteiro de visita; não são apenas pernoite técnica.
 - A inclusão no roteiro-base está decidida; hospedagem e voo por VCE ainda dependem de cotação e validação logística.
 
+### 10. Gastronomia e culinária local
+
+#### Ćevapi — Bálcãs
+
+![Ćevapi, grelhados de carne populares nos Bálcãs](https://commons.wikimedia.org/wiki/Special:FilePath/Ćevapi.jpg?width=960)
+
+**Contexto:** Grelhado de carne encontrado em diferentes países balcânicos; a receita e os acompanhamentos variam por região.
+
+*Imagem ilustrativa de ćevapi, encontrados em diferentes países dos Bálcãs — fotografia de Misalalic, [origem](https://commons.wikimedia.org/wiki/File:Ćevapi.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+#### Risoto negro — Croácia
+
+![Risoto negro croata preparado com tinta de lula](https://commons.wikimedia.org/wiki/Special:FilePath/Black_Risotto.jpg?width=960)
+
+**Contexto:** Arroz preparado com tinta de lula, associado à cozinha costeira croata.
+
+*Imagem ilustrativa de risoto negro com tinta de lula, associado à cozinha costeira croata — fotografia de Sumit Surai, [origem](https://commons.wikimedia.org/wiki/File:Black_Risotto.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
 
-## Bloco C — Transformar em roteiro executável
-
-#### Gastronomia local por cidade ou região
 
 - **Tirana:** fërgesë (pimentão, tomate e queijo gjizë), byrek, tavë kosi e tavë dheu; café e doces como trileçe são comuns. [Albanian Tourism — Food & Drink](https://albaniatourism.org/albanian-food-and-drink/).
 - **Shkodër:** tavë krapi (carpa do Lago Shkodër assada com legumes e ervas), peixe do lago, queijos e pratos de montanha; confirmar oferta e origem do peixe. [Cibo.al — regional Albanian food](https://cibo.al/en/guides/what-to-eat-in-albania/).
@@ -344,7 +383,34 @@ A Arriva publica ligações entre Zadar e Plitvice e indica duração média em 
 - **Veneza:** cicchetti, baccalà mantecato, sarde in saor, risi e bisi e fegato alla veneziana; cicchetti são pequenas porções de balcão em bacari. [Venezia Unica — Venice and its food](https://www.veneziaunica.it/en/sustainable-venice/detourism/venice-and-its-food).
 - **Nota prática:** a cozinha costeira depende de pescado e sazonalidade; perguntar origem e preço por peso antes de pedir peixe/frutos do mar. Verificar alergênicos, especialmente peixe, crustáceos, moluscos, laticínios e frutos secos.
 
-### 11. Roteiro diário de referência
+### 11. Atrações por modalidade de acesso e excursões específicas
+
+#### Atrações por modalidade de acesso e excursões específicas
+
+As letras A–E são mantidas como categorias preliminares do planejamento. A classificação não substitui a confirmação de acesso, horários ou necessidade de guia.
+
+| Região/experiência | Categoria registrada | Acesso autônomo | Serviço/excursão | Pendência |
+|---|---|---|---|---|
+| **Parque Nacional dos Lagos de Plitvice desde Zadar** | B+E | Ônibus intermunicipal de ida e volta; caminhada e transporte interno conforme circuito | Excursão compartilhada apenas como plano alternativo se não houver ônibus compatível | Escolher dia útil, confirmar os dois ônibus, paradas/portões, ingresso e circuito que caiba no tempo útil |
+| Bled desde Ljubljana | A/B+E | Ônibus regular | Barco para a ilha e visita ao castelo são serviços pagos opcionais | Definir prioridade e verificar horários |
+| Baía de Kotor / Perast | A/B+E | Caminhada, ônibus ou barco regular quando disponível | Barco compartilhado pode simplificar o passeio | Comparar custo, clima, frequência e tempo livre |
+| Theth | C/D+E | Transporte público limitado e sazonal | Excursão compartilhada de dia inteiro desde Shkodër | Confirmar estrada, caminhadas, inclusões, seguro e cancelamento |
+| Krujë | A/B | Ônibus/van desde Tirana | Excursão curta opcional | Confirmar terminal e frequência |
+| Dubrovnik–Kotor | B+E | Ônibus intermunicipal com fronteira | Transfer privado somente se houver razão objetiva | Não agendar visita importante na chegada |
+
+### Plitvice: desenho do bate-volta desde Zadar
+1. Escolher primeiro o dia da semana e consultar o ônibus de ida e o de volta para a mesma data.
+2. Priorizar saída matinal de Zadar e retorno no fim da tarde; o exemplo consultado de terça-feira deixou cerca de 6h35 entre chegada e partida.
+3. Confirmar em qual entrada/parada o ônibus deixa os passageiros. O nome genérico “Plitvička Jezera” não garante que o ponto fique junto ao portão escolhido.
+4. Só depois de confirmar os dois ônibus, comprar ingresso com horário e entrada compatíveis.
+5. Escolher um circuito curto/intermediário que caiba no tempo útil real, já descontadas as caminhadas e a margem de atraso.
+6. Voltar a Zadar no mesmo dia; não há pernoite em Plitvice no cenário prioritário.
+
+A Arriva publica ligações entre Zadar e Plitvice e indica duração média em torno de 2h50, mas a disponibilidade de cada partida varia por data. Um exemplo de junho/2027 mostra que o bate-volta é possível em determinados dias úteis, não em todos os sábados. Reconfirmar setembro/2027 antes de comprar ingresso.
+
+## Bloco C — Transformar em roteiro executável
+
+### 12. Roteiro diário de referência
 
 #### Roteiro diário de referência
 
@@ -381,7 +447,7 @@ A Arriva publica ligações entre Zadar e Plitvice e indica duração média em 
 
 O antigo calendário de 22 dias com entrada em Veneza e saída por Tirana está supersedido como cenário prioritário. Ele permanece apenas no histórico da evolução do roteiro.
 
-### 12. Mapas e referências visuais
+### 13. Mapas e referências visuais
 
 #### Mapas e referências visuais
 
@@ -398,7 +464,7 @@ O antigo calendário de 22 dias com entrada em Veneza e saída por Tirana está 
 
 **Referências visuais:** fotografias não foram adicionadas nesta revisão porque não houve validação de licença, autoria e origem. Poderão ser incluídas quando houver imagens reutilizáveis e créditos completos. Mapas são apoio geográfico, não prova de duração ou frequência de transporte.
 
-### 13. Transportes internacionais e internos
+### 14. Transportes internacionais e internos
 
 #### Transportes internacionais e internos
 
@@ -440,7 +506,7 @@ O antigo calendário de 22 dias com entrada em Veneza e saída por Tirana está 
 - **Dubrovnik–Kotor e Kotor–Shkodër:** fronteiras podem alongar os trajetos. Manter dias leves após a chegada.
 - **Aeroporto de saída:** não fazer deslocamento intermunicipal longo no mesmo dia de voo internacional, salvo bilhete e margem muito seguros.
 
-### 14. Orçamento detalhado e premissas
+### 15. Orçamento detalhado e premissas
 
 #### Orçamento detalhado e premissas
 
@@ -502,7 +568,7 @@ VCE permanece a referência mais coerente com as duas noites turísticas em Vene
 
 ## Bloco D — Preparar e controlar
 
-### 15. Documentos, vistos e regras de entrada
+### 16. Documentos, vistos e regras de entrada
 
 #### Documentos, vistos e regras de entrada
 
@@ -526,7 +592,7 @@ VCE permanece a referência mais coerente com as duas noites turísticas em Vene
 - Não presumir que a isenção Schengen substitui documentos exigidos por Montenegro ou Albânia.
 - Reconfirmar as regras em fontes oficiais 30–60 dias antes da partida e novamente antes do embarque.
 
-### 16. Segurança, saúde, cultura, contatos e contingências
+### 17. Segurança, saúde, cultura, contatos e contingências
 
 #### Segurança, saúde, cultura, contatos e contingências
 
@@ -561,7 +627,7 @@ O número **112** é indicado para emergências na Itália, Eslovênia, Croácia
 5. Manter cópias digitais offline de passaporte, seguro, bilhetes, endereços e contatos; guardar cópias separadas dos originais.
 6. Compartilhar com pessoa de confiança o itinerário e as mudanças relevantes.
 
-### 17. Fontes consultadas e itens a reconfirmar
+### 18. Fontes consultadas e itens a reconfirmar
 
 #### Fontes consultadas e itens a reconfirmar
 
@@ -634,7 +700,7 @@ O número **112** é indicado para emergências na Itália, Eslovênia, Croácia
 - Seguro, roaming/eSIM, clima e condições de trilhas/estradas.
 - Reconfirmar informações críticas antes da compra e novamente antes da partida.
 
-### 18. Pendências, alternativas e decisões
+### 19. Pendências, alternativas e decisões
 
 #### Pendências, alternativas e decisões
 
@@ -675,9 +741,10 @@ O número **112** é indicado para emergências na Itália, Eslovênia, Croácia
 
 **Nenhuma reserva foi feita. A sequência invertida e duas noites turísticas em Veneza são premissas definidas pelo usuário; o aeroporto de retorno, as datas, os voos e o calendário porta a porta continuam pendentes.**
 
-### 19. Histórico de alterações e link de retorno ao Atlas mestre
+### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
 #### Histórico de alterações e link de retorno ao Atlas mestre
+- **12/12/2026 — aplicação editorial da Skill 1.33:** separadas as seções de atrações por cidade/região e gastronomia; movida a classificação de acesso/excursões para depois delas; renumeradas as seções seguintes e atualizados os links principais. Rotas, bases, noites e decisões preservadas. Galerias de abertura e imagens de atrações e culinária foram atualizadas; créditos e licenças foram registrados.
 
 - **11/12/2026 — criação como viagem independente:** desmembrada da antiga viagem Europa. Preservadas Kotor, Shkodër e Tirana como bases, a pernoite em Plitvice e a sequência preliminar de 19 noites. Entrada por Veneza e saída por Tirana/DBV em estudo.
 - **11/12/2026 — alternativa Ljubljana e conexão técnica em Zagreb:** incluídas duas noites em Ljubljana no lugar das duas noites antes previstas em Zagreb; Bled passa a ser avaliada como bate-volta. Zagreb permanece apenas como transferência para Plitvice.

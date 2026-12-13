@@ -12,6 +12,27 @@ trip_name: "Canadá"
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
+## Galeria de abertura — Canadá: Quebec e Ontário
+
+A seleção reúne as duas cidades históricas do Quebec e a etapa urbana de Ontário, com uma imagem de apoio para as Cataratas do Niágara.
+
+![Panorama urbano de Montreal, no Quebec](https://commons.wikimedia.org/wiki/Special:FilePath/Montreal,_Quebec_skyline.jpg?width=1200)
+
+*Montreal, principal base cultural francófona do roteiro — fotografia de Quintin Soloviev, [origem](https://commons.wikimedia.org/wiki/File:Montreal,_Quebec_skyline.jpg), licença CC BY 4.0. Consulta: 12/12/2026.*
+
+![Centro histórico e skyline de Quebec City](https://commons.wikimedia.org/wiki/Special:FilePath/Quebec_City_skyline_10.jpg?width=1200)
+
+*Quebec City destaca o patrimônio histórico e a paisagem do rio São Lourenço — fotografia de Hayden Soloviev, [origem](https://commons.wikimedia.org/wiki/File:Quebec_City_skyline_10.jpg), licença CC BY 4.0. Consulta: 12/12/2026.*
+
+![Skyline de Toronto, etapa urbana de Ontário](https://commons.wikimedia.org/wiki/Special:FilePath/Toronto-skyline.jpg?width=1200)
+
+*Toronto representa a extensão de Ontário no agrupamento — fotografia de Daynarama, [origem](https://commons.wikimedia.org/wiki/File:Toronto-skyline.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+![Cataratas do Niágara vistas da área turística](https://commons.wikimedia.org/wiki/Special:FilePath/NiagaraFallsSkylon.jpg?width=1200)
+
+*Niagara Falls ilustra o bate-volta previsto desde Toronto — fotografia de Cimosteve, [origem](https://commons.wikimedia.org/wiki/File:NiagaraFallsSkylon.jpg), licença CC0 1.0. Consulta: 12/12/2026.*
+
+
 
 ## Visão rápida da viagem
 
@@ -31,45 +52,48 @@ trip_name: "Canadá"
   - [6. Rota detalhada e sequência geográfica](#6-rota-detalhada-e-sequência-geográfica)
   - [7. Cidades-base, noites e hospedagem por região](#7-cidades-base-noites-e-hospedagem-por-região)
   - [8. Bate-voltas por cidade-base](#8-bate-voltas-por-cidade-base)
-  - [9. Atrações por modalidade de acesso e excursões específicas](#9-atrações-por-modalidade-de-acesso-e-excursões-específicas)
-  - [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+  - [9. Atrações por cidade ou região](#9-atrações-por-cidade-ou-região)
+  - [10. Gastronomia e culinária local](#10-gastronomia-e-culinária-local)
+  - [11. Atrações por modalidade de acesso e excursões específicas](#11-atrações-por-modalidade-de-acesso-e-excursões-específicas)
 - [Bloco C — Transformar em roteiro executável](#bloco-c-—-transformar-em-roteiro-executável)
-  - [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
-  - [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
-  - [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
-  - [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+  - [12. Roteiro diário de referência](#12-roteiro-diário-de-referência)
+  - [13. Mapas e referências visuais](#13-mapas-e-referências-visuais)
+  - [14. Transportes internacionais e internos](#14-transportes-internacionais-e-internos)
+  - [15. Orçamento detalhado e premissas](#15-orçamento-detalhado-e-premissas)
 - [Bloco D — Preparar e controlar](#bloco-d-—-preparar-e-controlar)
-  - [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
-  - [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
-  - [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
-  - [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
-  - [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+  - [16. Documentos, vistos e regras de entrada](#16-documentos-vistos-e-regras-de-entrada)
+  - [17. Segurança, saúde, cultura, contatos e contingências](#17-segurança-saúde-cultura-contatos-e-contingências)
+  - [18. Fontes consultadas e itens a reconfirmar](#18-fontes-consultadas-e-itens-a-reconfirmar)
+  - [19. Pendências, alternativas e decisões](#19-pendências-alternativas-e-decisões)
+  - [20. Histórico de alterações e link de retorno ao Atlas mestre](#20-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
 
 ### Navegação por cidade/região
 
-- [10. Atrações e gastronomia por cidade ou região](#10-atrações-e-gastronomia-por-cidade-ou-região)
+- [9. Atrações por cidade ou região](#9-atrações-por-cidade-ou-região)
+- [10. Gastronomia e culinária local](#10-gastronomia-e-culinária-local)
+- [11. Atrações por modalidade de acesso e excursões específicas](#11-atrações-por-modalidade-de-acesso-e-excursões-específicas)
 - [4A. Montreal](#4a-montreal)
 - [4B. Quebec City](#4b-quebec-city)
-- [11. Roteiro diário de referência](#11-roteiro-diário-de-referência)
-- [12. Mapas e referências visuais](#12-mapas-e-referências-visuais)
-- [13. Transportes internacionais e internos](#13-transportes-internacionais-e-internos)
+- [12. Roteiro diário de referência](#12-roteiro-diário-de-referência)
+- [13. Mapas e referências visuais](#13-mapas-e-referências-visuais)
+- [14. Transportes internacionais e internos](#14-transportes-internacionais-e-internos)
 - [Voos internacionais — Recife (REC)](#voos-internacionais-—-recife-rec)
 - [Transporte terrestre e local](#transporte-terrestre-e-local)
 - [Trechos intermunicipais — VIA Rail](#trechos-intermunicipais-—-via-rail)
 - [Aeroportos](#aeroportos)
 - [Toronto e Niagara Falls](#toronto-e-niagara-falls)
 - [Transporte urbano](#transporte-urbano)
-- [14. Orçamento detalhado e premissas](#14-orçamento-detalhado-e-premissas)
+- [15. Orçamento detalhado e premissas](#15-orçamento-detalhado-e-premissas)
 - [Estimativa por categoria — 2 viajantes](#estimativa-por-categoria-—-2-viajantes)
 - [Referências de preços observados](#referências-de-preços-observados)
 - [Itens que podem alterar o total](#itens-que-podem-alterar-o-total)
-- [15. Documentos, vistos e regras de entrada](#15-documentos-vistos-e-regras-de-entrada)
-- [16. Segurança, saúde, cultura, contatos e contingências](#16-segurança-saúde-cultura-contatos-e-contingências)
+- [16. Documentos, vistos e regras de entrada](#16-documentos-vistos-e-regras-de-entrada)
+- [17. Segurança, saúde, cultura, contatos e contingências](#17-segurança-saúde-cultura-contatos-e-contingências)
 - [Emergência e assistência consular](#emergência-e-assistência-consular)
-- [17. Fontes consultadas e itens a reconfirmar](#17-fontes-consultadas-e-itens-a-reconfirmar)
-- [18. Pendências, alternativas e decisões](#18-pendências-alternativas-e-decisões)
+- [18. Fontes consultadas e itens a reconfirmar](#18-fontes-consultadas-e-itens-a-reconfirmar)
+- [19. Pendências, alternativas e decisões](#19-pendências-alternativas-e-decisões)
 - [Estudo complementar preservado — ampliação para Ontário e justificativas do agrupamento](#estudo-complementar-preservado-—-ampliação-para-ontário-e-justificativas-do-agrupamento)
-- [19. Histórico de alterações e link de retorno ao Atlas mestre](#19-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
+- [20. Histórico de alterações e link de retorno ao Atlas mestre](#20-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
 
 ---
 
@@ -205,25 +229,33 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 - **Mont-Tremblant:** manter como extensão futura; não é necessário na primeira viagem a Quebec.
 - **Charlevoix / Baie-Saint-Paul:** região interessante, mas merece pernoite ou excursão específica; não comprimir no roteiro atual.
 
-### 9. Atrações por modalidade de acesso e excursões específicas
+### 9. Atrações por cidade ou região
 
-#### Atrações por modalidade de acesso e excursões específicas
-Classificação operacional: **A** = autônoma por transporte público; **B** = autônoma com conexão/transfer local; **C** = excursão recomendada, mas não obrigatória; **D** = serviço especializado praticamente necessário; **E** = acesso condicionado por temporada, clima, reserva ou operação.
+#### Château Frontenac — Quebec City
 
-| Atração | Categoria | Acesso autônomo | Serviço/excursão | Duração e tempo útil | Recomendação / pendência |
-|---|---|---|---|---|---|
-| Vieux-Montréal / Old Port | A | Metrô e caminhada | Não necessário | Meio dia ou mais | Agrupar atrações próximas; confirmar ingresso da Basílica. |
-| Mount Royal / Kondiaronk | B+E | Metrô/ônibus e caminhada; trecho final pode exigir subida | Táxi em caso de mobilidade reduzida ou clima adverso | 2–4 h | Conferir acesso, clima e condições das trilhas. |
-| Museus de Montreal | A+E | Metrô e caminhada | Não necessário | 2–4 h por museu | Verificar exposições, dias de fechamento e ingressos. |
-| Vieux-Québec | A | Caminhada; RTC para trechos externos | Não necessário | Meio dia ou mais | Calçado adequado; ladeiras e escadarias. |
-| Cataratas de Montmorency | B+E | RTC/conexão ou táxi; confirmar parada e último trecho | Tour/transfer pode simplificar | Meio dia | Confirmar operação de teleférico, ponte e trilhas por estação. |
-| Île d’Orléans | C+E | Carro alugado; transporte público não conecta continuamente os vilarejos | Tour compartilhado, shuttle ou carro por um dia | Dia inteiro | Comparar excursão e aluguel; confirmar produtores e horários sazonais. |
-| Wendake | B+C | Transporte urbano/transfer conforme ponto de partida | Visita cultural guiada pode agregar contexto | Meio dia | Confirmar programação e horários com instituição local. |
-| Ferry Quebec–Lévis | A+E | Ferry regular, sujeito a horários e condições | Não necessário | 1–2 h com travessia e passeio | Confirmar operação e clima no dia. |
+![Château Frontenac visto das muralhas de Quebec City](https://commons.wikimedia.org/wiki/Special:FilePath/Chateau_Frontenac_seen_from_the_ramparts_of_Quebec_City.jpg?width=960)
 
-**Critério:** categorias e tempos são preliminares. Antes de reservar, verificar horários, frequência, acessibilidade, último trecho e tempo porta a porta. Excursão organizada não é sinônimo de bate-volta independente nem de reserva confirmada.
+**Contexto:** Referência visual do centro histórico e do entorno das muralhas; integrar ao passeio a pé pela cidade alta e baixa.
 
-### 10. Atrações e gastronomia por cidade ou região
+*O Château Frontenac domina a paisagem histórica de Quebec City — fotografia de Wilfredor, [origem](https://commons.wikimedia.org/wiki/File:Chateau_Frontenac_seen_from_the_ramparts_of_Quebec_City.jpg), licença CC0 1.0. Consulta: 12/12/2026.*
+
+#### Parliament Hill — Ottawa
+
+![Parliament Hill, sede do Parlamento canadense em Ottawa](https://commons.wikimedia.org/wiki/Special:FilePath/Parliament_Hill,_Ottawa,_Ontario.jpg?width=960)
+
+**Contexto:** Conjunto institucional e arquitetônico da capital; confirmar disponibilidade de visitas e eventuais restrições de segurança.
+
+*Parliament Hill é o principal conjunto monumental da etapa em Ottawa — fotografia de S Nameirakpam, [origem](https://commons.wikimedia.org/wiki/File:Parliament_Hill,_Ottawa,_Ontario.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
+
+#### Vieux-Port de Montreal
+
+![Porto antigo de Montreal e a capela Notre-Dame-de-Bon-Secours](https://commons.wikimedia.org/wiki/Special:FilePath/Montreal_Old_Port.jpg?width=960)
+
+**Contexto:** Área histórica junto ao rio São Lourenço, com patrimônio e passeio urbano; combinar com a região antiga de Montreal.
+
+*O Vieux-Port ajuda a contextualizar a área histórica de Montreal — fotografia de Ab78651-11, [origem](https://commons.wikimedia.org/wiki/File:Montreal_Old_Port.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
+
+
 
 #### Índice de cidades e regiões
 
@@ -264,11 +296,25 @@ Classificação operacional: **A** = autônoma por transporte público; **B** = 
 
 **Atenção:** a Île d’Orléans não tem transporte público contínuo entre seus pontos. Sem carro, reservar excursão guiada de ônibus ou shuttle; não planejar a visita como se fosse possível circular livremente usando apenas ônibus urbanos.
 
+### 10. Gastronomia e culinária local
+
+#### Poutine — Quebec
+
+![Poutine clássica de Montreal](https://commons.wikimedia.org/wiki/Special:FilePath/MontrealPoutine.jpg?width=960)
+
+**Contexto:** Batatas fritas com queijo em grãos e molho; a foto registra um prato servido em Montreal, sem confirmar oferta atual do estabelecimento.
+
+*Imagem ilustrativa de poutine fotografada em Montreal; a foto registra o prato no Patati Patata, mas não confirma oferta atual ou recomendação do estabelecimento — fotografia de Mike Schiraldi, [origem](https://commons.wikimedia.org/wiki/File:MontrealPoutine.jpg), licença CC BY-SA 2.5. Consulta: 12/12/2026.*
+
+#### Torta de carne franco-canadense
+
+![Torta de carne franco-canadense, imagem de referência](https://commons.wikimedia.org/wiki/Special:FilePath/Tourtiere_meat_pie.jpg?width=960)
+
+**Contexto:** Imagem ilustrativa de torta de carne; a página de origem ressalva que a fotografia não representa uma tourtière tradicional específica.
+
+*Imagem ilustrativa de torta de carne franco-canadense; a própria página alerta que a fotografia não comprova que seja uma tourtière tradicional específica — fotografia de Oaktree b, [origem](https://commons.wikimedia.org/wiki/File:Tourtiere_meat_pie.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
 
-## Bloco C — Transformar em roteiro executável
-
-#### Gastronomia local por cidade ou região
 
 - **Montreal:** bagels ao estilo de Montreal, smoked meat, poutine, tourtière e produtos de mercado; bagels locais são menores e tradicionalmente assados em forno a lenha. [Tourisme Montréal — Musts for foodies](https://www.mtl.org/en/experience/musts-for-foodies-visiting-montreal).
 - **Quebec City:** tourtière, soupe aux pois, pouding chômeur e produtos de maple; a cabane à sucre é uma experiência sazonal de primavera, não presumir funcionamento no outono. [Bonjour Québec — Local flavours](https://www.bonjourquebec.com/en-ca/explore/experiences/local-flavours).
@@ -277,7 +323,27 @@ Classificação operacional: **A** = autônoma por transporte público; **B** = 
 - **Niagara Falls:** vinhos de Niagara, icewine e pratos com ingredientes locais; a degustação em vinícola é opcional e depende de agenda e transporte, sem estar incluída automaticamente no orçamento.
 - **Nota prática:** identificar alergênicos e ingredientes em menus; verificar se taxas e gorjetas estão incluídas no preço exibido e considerar impostos locais no orçamento.
 
-### 11. Roteiro diário de referência
+### 11. Atrações por modalidade de acesso e excursões específicas
+
+#### Atrações por modalidade de acesso e excursões específicas
+Classificação operacional: **A** = autônoma por transporte público; **B** = autônoma com conexão/transfer local; **C** = excursão recomendada, mas não obrigatória; **D** = serviço especializado praticamente necessário; **E** = acesso condicionado por temporada, clima, reserva ou operação.
+
+| Atração | Categoria | Acesso autônomo | Serviço/excursão | Duração e tempo útil | Recomendação / pendência |
+|---|---|---|---|---|---|
+| Vieux-Montréal / Old Port | A | Metrô e caminhada | Não necessário | Meio dia ou mais | Agrupar atrações próximas; confirmar ingresso da Basílica. |
+| Mount Royal / Kondiaronk | B+E | Metrô/ônibus e caminhada; trecho final pode exigir subida | Táxi em caso de mobilidade reduzida ou clima adverso | 2–4 h | Conferir acesso, clima e condições das trilhas. |
+| Museus de Montreal | A+E | Metrô e caminhada | Não necessário | 2–4 h por museu | Verificar exposições, dias de fechamento e ingressos. |
+| Vieux-Québec | A | Caminhada; RTC para trechos externos | Não necessário | Meio dia ou mais | Calçado adequado; ladeiras e escadarias. |
+| Cataratas de Montmorency | B+E | RTC/conexão ou táxi; confirmar parada e último trecho | Tour/transfer pode simplificar | Meio dia | Confirmar operação de teleférico, ponte e trilhas por estação. |
+| Île d’Orléans | C+E | Carro alugado; transporte público não conecta continuamente os vilarejos | Tour compartilhado, shuttle ou carro por um dia | Dia inteiro | Comparar excursão e aluguel; confirmar produtores e horários sazonais. |
+| Wendake | B+C | Transporte urbano/transfer conforme ponto de partida | Visita cultural guiada pode agregar contexto | Meio dia | Confirmar programação e horários com instituição local. |
+| Ferry Quebec–Lévis | A+E | Ferry regular, sujeito a horários e condições | Não necessário | 1–2 h com travessia e passeio | Confirmar operação e clima no dia. |
+
+**Critério:** categorias e tempos são preliminares. Antes de reservar, verificar horários, frequência, acessibilidade, último trecho e tempo porta a porta. Excursão organizada não é sinônimo de bate-volta independente nem de reserva confirmada.
+
+## Bloco C — Transformar em roteiro executável
+
+### 12. Roteiro diário de referência
 
 #### Roteiro diário de referência
 | Dia | Base / deslocamento | Plano de referência |
@@ -292,7 +358,7 @@ Classificação operacional: **A** = autônoma por transporte público; **B** = 
 
 **Duração:** 16 noites no Canadá e aproximadamente 19–21 dias porta a porta. Os dias 10 e 13 são dias de deslocamento ferroviário e não devem ser contados como dias inteiros de visita. A última noite em Toronto protege o voo internacional; não programar a chegada de trem de Ottawa no mesmo dia do voo.
 
-### 12. Mapas e referências visuais
+### 13. Mapas e referências visuais
 
 #### Mapas e referências visuais
 - [Mapa geral — Montreal → Quebec City → Ottawa → Toronto](https://www.google.com/maps/dir/?api=1&origin=Montreal%2C%20Quebec%2C%20Canada&destination=Toronto%2C%20Ontario%2C%20Canada&waypoints=Quebec%20City%2C%20Quebec%2C%20Canada%7COttawa%2C%20Ontario%2C%20Canada&travelmode=transit)
@@ -305,7 +371,7 @@ Classificação operacional: **A** = autônoma por transporte público; **B** = 
 - [Mapa de Île d’Orléans](https://www.google.com/maps/search/?api=1&query=Ile%20d%27Orleans%2C%20Quebec)
 - [Mapa de Wendake](https://www.google.com/maps/search/?api=1&query=Wendake%2C%20Quebec)
 
-### 13. Transportes internacionais e internos
+### 14. Transportes internacionais e internos
 
 #### Transportes internacionais e internos
 ### Voos internacionais — Recife (REC)
@@ -372,7 +438,7 @@ Classificação operacional: **A** = autônoma por transporte público; **B** = 
 
 **Carro:** não recomendado para toda a viagem. Considerar aluguel pontual de um dia para Île d’Orléans, caso excursão guiada/shuttle não se encaixe. No inverno, dirigir exige experiência com neve/gelo e pneus apropriados.
 
-### 14. Orçamento detalhado e premissas
+### 15. Orçamento detalhado e premissas
 
 #### Orçamento detalhado e premissas
 **Base do cálculo:** 2 adultos compartilhando 1 quarto privativo; 16 noites no Canadá; cerca de 17 dias de despesas locais; padrão confortável sem luxo; saída de Recife em torno de 5/10/2027, chegada ao Canadá por volta de 6/10 e retorno aéreo por Toronto em torno de 22/10. Datas ilustrativas, não reservadas.
@@ -420,7 +486,7 @@ Classificação operacional: **A** = autônoma por transporte público; **B** = 
 
 ## Bloco D — Preparar e controlar
 
-### 15. Documentos, vistos e regras de entrada
+### 16. Documentos, vistos e regras de entrada
 
 #### Documentos, vistos e regras de entrada
 Brasileiros precisam de **visto de visitante ou eTA**, conforme a situação individual. A eTA custa CAD 7 por pessoa se houver elegibilidade; o visto de visitante custa CAD 100 por pessoa e a biometria CAD 85 por pessoa (ou máximo CAD 170 para familiares elegíveis que solicitem juntos).
@@ -436,7 +502,7 @@ Se não cumprir os critérios, será necessário solicitar visto canadense de vi
 
 Documentos de apoio recomendados: passaporte, autorização/visto correspondente, passagem de volta, reservas, comprovantes financeiros e documentação que demonstre o propósito temporário da visita.
 
-### 16. Segurança, saúde, cultura, contatos e contingências
+### 17. Segurança, saúde, cultura, contatos e contingências
 
 #### Segurança, saúde, cultura e contatos de emergência
 - Manter atenção habitual a pertences em áreas movimentadas, estações e transporte público.
@@ -453,7 +519,7 @@ Documentos de apoio recomendados: passaporte, autorização/visto correspondente
 - **Consulado-Geral do Brasil em Montreal:** 1 Westmount Square, Suite 1700, Montréal, QC H3Z 2P9. Telefone publicado: +1 514 499-0968. E-mail: cg.montreal@itamaraty.gov.br.
 - Confirmar telefone, plantão e orientações na página oficial do Consulado antes da partida; o número consular não substitui o 911 em emergência imediata.
 
-### 17. Fontes consultadas e itens a reconfirmar
+### 18. Fontes consultadas e itens a reconfirmar
 
 #### Fontes consultadas e itens a reconfirmar
 **Fontes oficiais / institucionais consultadas em 11/12/2026**
@@ -475,7 +541,7 @@ Documentos de apoio recomendados: passaporte, autorização/visto correspondente
 
 **Reconfirmar antes de reservar:** horários e tarifas do trem; operação do 747 e linhas RTC; funcionamento sazonal de atrações e tours; previsão de folhagem; condições de neve; documentação canadense e de trânsito; horários e contatos consulares.
 
-### 18. Pendências, alternativas e decisões
+### 19. Pendências, alternativas e decisões
 
 #### Pendências, alternativas e decisões
 - [x] Estação principal escolhida: outono/2027.
@@ -646,9 +712,10 @@ A tabela de noites é a referência para a contagem: Montreal 4 + Quebec City 4 
 
 **11/12/2026 — decisão e orçamento:** o usuário aprovou seguir com o roteiro ampliado de outono/2027 para Montreal, Quebec City, Ottawa e Toronto, com Niagara Falls como bate-volta. O roteiro-base passa a ter 16 noites (4 + 4 + 3 + 5) e estimativa de 19–21 dias porta a porta. Incluída primeira faixa orçamentária para duas pessoas, com meta de planejamento de R$ 55 mil e intervalo de R$ 44,7–66,6 mil; ainda depende de datas exatas, confirmação do número de viajantes e cotações reais. Nenhuma reserva ou compra foi feita.
 
-### 19. Histórico de alterações e link de retorno ao Atlas mestre
+### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
 #### Histórico de alterações
+- **12/12/2026 — aplicação editorial da Skill 1.33:** separadas as seções de atrações por cidade/região e gastronomia; movida a classificação de acesso/excursões para depois delas; renumeradas as seções seguintes e atualizados os links principais. Rotas, bases, noites e decisões preservadas. Galerias de abertura e imagens de atrações e culinária foram atualizadas; créditos e licenças foram registrados.
 **11/12/2026 — refinamento inicial:** o esboço de 7–12 dias foi desenvolvido em uma proposta de 9 noites no Canadá, com 4 noites em Montreal, 4 em Quebec City e 1 noite final em Montreal para proteger o voo de retorno por YUL. Mantida a decisão anterior de incluir as duas cidades na mesma viagem. Acrescentados bate-voltas viáveis, atrações, classificação de acesso A–E, roteiro diário, comparação sazonal, transporte ferroviário e urbano, análise preliminar de voos, documentação canadense para brasileiros, segurança, contatos de emergência, mapas, fontes e pendências. Outono/2027 foi indicado como hipótese de trabalho, não como decisão confirmada. Nenhuma passagem, hospedagem ou excursão foi reservada.
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
