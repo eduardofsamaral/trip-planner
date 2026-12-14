@@ -624,6 +624,7 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 | Ônibus | em geral 9–10 h ou mais | Pode ser econômico, mas tende a ser menos confortável e sujeito a variação de tempo. |
 
 - Se optar por trem, consultar a Egyptian National Railways e confirmar a regra de compra para passaporte estrangeiro. O serviço sleeper também pode ser consultado diretamente com a Abela Trains.
+- **Atenção a estrangeiros:** no portal oficial consultado, a reserva online é indicada como disponível apenas para cidadãos egípcios, com reserva para outras nacionalidades ainda em desenvolvimento. Não presumir que o bilhete poderá ser comprado online com passaporte brasileiro; solicitar confirmação ao operador/agente e ter alternativa de transporte.
 - **Limitação para estrangeiros:** o portal da Egyptian National Railways informa que a reserva online está disponível apenas para cidadãos egípcios e que a reserva para outras nacionalidades está “em construção”. Não contar com compra online direta pelo portal com passaporte brasileiro; confirmar canal autorizado e disponibilidade antes de fixar o trem no calendário.
 - Não marcar visita ou conexão apertada logo após uma viagem noturna; prever descanso e traslado da estação/hotel.
 
@@ -828,6 +829,14 @@ Confirmar números e avisos oficiais antes da partida. Evitar áreas de fronteir
 - Horários publicados de voos Abu Simbel–Aswan e disponibilidade de ligação via Aswan; consultar novamente para as datas escolhidas: https://www.flightsfrom.com/ABS-ASW ; não há voo direto Abu Simbel–Cairo listado na consulta atual: https://www.directflights.com/ABS-CAI
 - Operador de transfers que descreve opção com retorno no dia seguinte e possibilidade de transfer até o aeroporto de Aswan, sujeito a confirmação: https://www.a2brides.com/aswan-transfers-private-transport
 - Dendera e Abydos desde Luxor — distâncias e duração de excursões consultadas em dezembro de 2026: https://egypttravel.com/abydos-dendera/getting-there/ ; https://www.theluxorguide.com/city/luxor/articles/the-dendera-and-abydos-day-trip-from-luxor-worth-making-time-for
+
+
+- [Egyptian National Railways — reserva online](https://obs.enr.gov.eg/o-city/obs/enr/railway/en/home): a página consultada informa que a reserva online é exclusiva para cidadãos egípcios e que a reserva para outras nacionalidades está em desenvolvimento; confirmar canal alternativo para brasileiros antes de planejar o trem.
+- [Experience Egypt — informações práticas e fotografia](https://www.experienceegypt.eg/en/UsefulInfo): orientação oficial sobre vestimenta, fotografia pessoal, restrições a imagens de crianças/cidadãos egípcios, drones e uso de dinheiro.
+- [Experience Egypt — FAQ](https://www.experienceegypt.eg/en/home/faq): roupa em locais religiosos, canais de reclamação e Polícia Turística (126).
+- [Governo dos Estados Unidos — aviso de viagem ao Egito](https://travel.state.gov/en/international-travel/travel-advisories/egypt.html): números locais 122 (polícia), 123 (ambulância), 126 (Polícia Turística) e 19654 (reclamações turísticas), além de riscos de assédio, golpes e limitações de atendimento médico em áreas remotas.
+- [Governo do Reino Unido — segurança no Egito](https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security): assédio, cautela com deslocamentos noturnos, golpes em áreas turísticas e restrições regionais.
+- [Embaixada do Brasil no Cairo — e-Consular](https://ec-cairo.itamaraty.gov.br/): canal oficial de serviços consulares; confirmar contatos de emergência antes da viagem.
 
 > Valores e regras são referências consultadas em dezembro de 2026, não garantias para a data futura. Reconfirmar preços, vistos, segurança e horários antes de reservar.
 
