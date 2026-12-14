@@ -17,14 +17,14 @@ class FrontmatterTests(unittest.TestCase):
 
     def test_normalize_legacy_trip_metadata(self):
         metadata, _ = dashboard.parse_frontmatter(
-            '---\ntrip_number: "03"\ntrip_title: "Alpes"\n---\n'
+            '---\ntrip_id: "03"\ntrip_name: "Alpes"\n---\n'
         )
         self.assertEqual(metadata, {"number": "03", "title": "Alpes"})
 
     def test_reject_mixed_legacy_and_new_identifiers(self):
         with self.assertRaisesRegex(ValueError, "não misturar"):
             dashboard.parse_frontmatter(
-                '---\nnumber: "03"\ntrip_number: "03"\ntitle: "Alpes"\n---\n'
+                '---\nnumber: "03"\ntrip_id: "03"\ntitle: "Alpes"\n---\n'
             )
 
     def test_reject_missing_frontmatter(self):
