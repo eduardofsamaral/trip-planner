@@ -14,10 +14,10 @@ O [Atlas Pessoal de Viagens]({{ '/atlas/' | relative_url }}) apresenta o estado 
 
 ## Roteiros individuais
 
-{% assign trip_pages = site.pages | where_exp: "page", "page.number != nil or page.trip_id != nil or page.id != nil" | sort: "path" %}
+{% assign trip_pages = site.pages | where_exp: "page", "page.number != nil or page.trip_id != nil" | sort: "path" %}
 {% for trip in trip_pages %}
-{% assign item_id = trip.number | default: trip.trip_id | default: trip.id %}
-{% assign item_name = trip.title | default: trip.trip_name %}
+{% assign item_number = trip.number | default: trip.trip_id %}
+{% assign item_title = trip.title | default: trip.trip_name %}
 - [Viagem {{ item_id }} — {{ item_name }}]({{ trip.url | relative_url }})
 {% endfor %}
 
