@@ -1,3 +1,9 @@
+---
+layout: page
+title: "Sobre o projeto"
+permalink: /sobre/
+---
+
 # Planejador de Viagens
 
 Repositório oficial do projeto **Atlas Pessoal de Viagens**. Reúne um índice central, uma metodologia operacional e um arquivo independente para cada viagem.
