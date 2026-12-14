@@ -447,7 +447,6 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 **Auditoria atualizada:** abaixo estão separados os estabelecimentos com menu comprovado. As fotografias incorporadas são de estabelecimentos identificados e têm licença aberta; quando a imagem oficial não possui licença de reutilização clara, o documento oferece o link para a página original, sem copiar a imagem.
 
-#
 
 #### Estabelecimentos com menu identificado
 
@@ -461,7 +460,7 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 - **Fontes:** [VISITKOREA — Donsadon Main Store](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=53559), consulta em 13/12/2026.
 - **Imagem do estabelecimento:** a ficha turística oficial contém fotografias do local e da experiência de preparo. Os termos do VisitJeju reservam os direitos de imagens e exigem autorização adicional; por isso, não reproduzir a fotografia no documento. [Abrir a ficha visual oficial do Donsadon](https://www.visitjeju.net/en/detail/view?contentsid=CNTS_000000000020104&menuId=DOM_000001818000000003).
 
-## 11. Atrações por modalidade de acesso e excursões específicas
+### 11. Atrações por modalidade de acesso e excursões específicas
 
 #### Atrações por modalidade de acesso e excursões específicas
 A classificação abaixo é **preliminar**, baseada na organização atual do roteiro. “Autônoma” significa que a visita pode ser feita sem excursão, mas ainda pode exigir ônibus local, caminhada ou táxi no último trecho. Horários, tarifas, frequência dos ônibus e condições sazonais devem ser reconfirmados para as datas de 2028.
