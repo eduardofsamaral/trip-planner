@@ -452,7 +452,7 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 #### Estabelecimentos com menu identificado
 
 ##### Donsadon Main Store — Jeju
-<text-placeholder />
+**Fotografia do estabelecimento:** não incorporada. A página oficial contém imagens, mas não informa licença aberta de reutilização; o link oficial abaixo permite consultar a fotografia na fonte original.
 
 - **Especialidade confirmada:** Jeju heukdwaeji gui (porco preto de Jeju grelhado); kimchi jjigae também consta como opção.
 - **Endereço:** 19 Upyeong-ro, Jeju-si, Jeju-do.
