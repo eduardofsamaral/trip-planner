@@ -655,7 +655,6 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 **Auditoria atualizada:** abaixo estão separados os estabelecimentos com menu comprovado. As fotografias incorporadas são de estabelecimentos identificados e têm licença aberta; quando a imagem oficial não possui licença de reutilização clara, o documento oferece o link para a página original, sem copiar a imagem.
 
-#
 
 #### Estabelecimentos com menu identificado
 
@@ -678,7 +677,7 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 - **Preço e pagamento:** não consolidados nesta ficha.
 - **Crédito da fotografia:** Miyuki Meinaka, 02/03/2020, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Takoyaki_Wanaka_Dotonbori_Shop.jpg), CC BY-SA 4.0.
 
-## 11. Atrações por modalidade de acesso e excursões específicas
+### 11. Atrações por modalidade de acesso e excursões específicas
 
 #### Atrações por modalidade de acesso e excursões específicas
 
