@@ -17,15 +17,15 @@ permalink: /
   <div class="home-hero__mosaic" aria-label="Paisagens de destinos presentes no planejamento">
     <figure>
       <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bay_of_Kotor_-_Kotor.jpg?width=1000" alt="Baía de Kotor e a cidade histórica de Kotor, em Montenegro" fetchpriority="high">
-      <figcaption>Baía de Kotor · Ingo Mehling · CC BY-SA 4.0</figcaption>
+      <figcaption>Baía de Kotor · <a href="https://commons.wikimedia.org/wiki/File:Bay_of_Kotor_-_Kotor.jpg" target="_blank" rel="noopener noreferrer">Ingo Mehling</a> · CC BY-SA 4.0</figcaption>
     </figure>
     <figure>
       <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Marrakech.jpg?width=700" alt="Panorama de Marrakech ao entardecer" loading="lazy">
-      <figcaption>Marrakech · المصطفى كحلاوي · CC BY-SA 4.0</figcaption>
+      <figcaption>Marrakech · <a href="https://commons.wikimedia.org/wiki/File:Marrakech.jpg" target="_blank" rel="noopener noreferrer">المصطفى كحلاوي</a> · CC BY-SA 4.0</figcaption>
     </figure>
     <figure>
       <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Montreal,_Quebec_skyline.jpg?width=700" alt="Panorama urbano de Montreal, no Quebec" loading="lazy">
-      <figcaption>Montreal · Quintin Soloviev · CC BY 4.0</figcaption>
+      <figcaption>Montreal · <a href="https://commons.wikimedia.org/wiki/File:Montreal,_Quebec_skyline.jpg" target="_blank" rel="noopener noreferrer">Quintin Soloviev</a> · CC BY 4.0</figcaption>
     </figure>
   </div>
 </section>
