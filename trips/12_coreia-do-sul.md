@@ -260,17 +260,29 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 
 #### Atrações e passeios por cidade ou região
 #### Atrações e passeios por cidade ou região
-A lista abaixo organiza por cidade as atrações já contempladas na tabela de acesso A–E; não representa inclusão de novos destinos nem seleção definitiva de ingressos.#### Seul
+A lista abaixo organiza por cidade as atrações já contempladas na tabela de acesso A–E; não representa inclusão de novos destinos nem seleção definitiva de ingressos.
 
-Gyeongbokgung, Changdeokgung, Bukchon e museus centrais.#### Jeju
+#### Seul
 
-Noksan-ro, Seongsan, costa leste, Seogwipo e atrações da costa sul.#### Busan
+Gyeongbokgung, Changdeokgung, Bukchon e museus centrais.
 
-Gamcheon, centro histórico e mercados, Haedong Yonggungsa, praias e bairros costeiros.#### Gyeongju
+#### Jeju
 
-Daereungwon, Cheomseongdae, Donggung & Wolji, Bulguksa e Seokguram.#### Daegu
+Noksan-ro, Seongsan, costa leste, Seogwipo e atrações da costa sul.
 
-Seomun Market, Modern History Alley, Cheongna Hill, Kim Kwang-seok-gil e Dongseong-ro; Palgongsan/Donghwasa permanece alternativa.#### Bate-voltas desde Seul
+#### Busan
+
+Gamcheon, centro histórico e mercados, Haedong Yonggungsa, praias e bairros costeiros.
+
+#### Gyeongju
+
+Daereungwon, Cheomseongdae, Donggung & Wolji, Bulguksa e Seokguram.
+
+#### Daegu
+
+Seomun Market, Modern History Alley, Cheongna Hill, Kim Kwang-seok-gil e Dongseong-ro; Palgongsan/Donghwasa permanece alternativa.
+
+#### Bate-voltas desde Seul
 
 Jeonju Hanok Village, Gyeonggijeon e gastronomia; Gangneung, Gyeongpo e Anmok Coffee Street.
 #### Fotografias das atrações por cidade/região
@@ -408,8 +420,8 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 **Onde provar:** restaurantes coreanos em várias cidades; nenhum menu de estabelecimento específico confirmado nesta ficha. **Preço/pagamento/reserva:** não pesquisados.
 
 **Fonte culinária:** [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=221205).
+<article class="experience-card" markdown="1">
 
-</article>
 #### Churrasco coreano — carne suína
 
 ![Churrasco coreano preparado à mesa](https://commons.wikimedia.org/wiki/Special:FilePath/Korean_BBQ.jpg?width=960)
@@ -434,22 +446,38 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 
 
 
-<article class="experience-card" markdown="1">
+#
 
-##### Gastronomia — Seul
 
-seolleongtang (caldo de ossos bovinos), bindaetteok (panqueca de feijão-mungo), tteokbokki e barbecue; mercados tradicionais concentram lanches e pratos rápidos.##### Gastronomia — Jeju
+</article>
+#### Gastronomia — Seul
 
-heukdwaeji (porco preto grelhado), abalonejuk (mingau de abalone), peixe galchi e gogi-guksu (macarrão com caldo de porco). [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=221205).##### Gastronomia — Busan
+seolleongtang (caldo de ossos bovinos), bindaetteok (panqueca de feijão-mungo), tteokbokki e barbecue; mercados tradicionais concentram lanches e pratos rápidos.
 
-dwaeji-gukbap (sopa de arroz e porco), milmyeon (macarrão frio de trigo), eomuk (bolinho de peixe) e frutos do mar no mercado. [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=221205).##### Gastronomia — Gyeongju
+#
 
-Hwangnam-ppang (doce recheado de pasta de feijão vermelho), chalborippang e ssambap; especialidades locais para lanche e refeição. [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593853).##### Gastronomia — Daegu
+#### Gastronomia — Jeju
+
+heukdwaeji (porco preto grelhado), abalonejuk (mingau de abalone), peixe galchi e gogi-guksu (macarrão com caldo de porco). [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=221205).
+
+#
+
+#### Gastronomia — Busan
+
+dwaeji-gukbap (sopa de arroz e porco), milmyeon (macarrão frio de trigo), eomuk (bolinho de peixe) e frutos do mar no mercado. [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=221205).
+
+#
+
+#### Gastronomia — Gyeongju
+
+Hwangnam-ppang (doce recheado de pasta de feijão vermelho), chalborippang e ssambap; especialidades locais para lanche e refeição. [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593853).
+
+#
+
+#### Gastronomia — Daegu
 
 makchang gui (intestino grelhado), jjimgalbi (costela bovina apimentada) e napjak mandu (dumplings achatados). [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593853).
 - **Nota prática:** muitos pratos usam soja, gergelim, frutos do mar, pimenta e caldos de peixe/carne; confirmar ingredientes e preparo em caso de alergias ou dieta. A disponibilidade de pratos regionais varia conforme restaurante.
-
-</article>
 #### Auditoria das imagens de restaurantes e gastronomia
 
 As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou bebidas**, não fotografias de fachadas, interiores ou ambientes de restaurantes. Portanto, não devem ser usadas como imagem de um estabelecimento nem como prova de que ele serve o prato hoje. A avaliação por imagem é:
@@ -464,9 +492,9 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 #### Estabelecimentos com menu identificado
 
-<article class="experience-card" markdown="1">
+#
 
-##### Donsadon Main Store — Jeju
+#### Donsadon Main Store — Jeju
 **Fotografia do estabelecimento:** não incorporada. A página oficial contém imagens, mas não informa licença aberta de reutilização; o link oficial abaixo permite consultar a fotografia na fonte original.
 
 - **Especialidade confirmada:** Jeju heukdwaeji gui (porco preto de Jeju grelhado); kimchi jjigae também consta como opção.
@@ -475,8 +503,6 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 - **Contato:** +82 64 746 8989.
 - **Fontes:** [VISITKOREA — Donsadon Main Store](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=53559), consulta em 13/12/2026.
 - **Imagem do estabelecimento:** a ficha turística oficial contém fotografias do local e da experiência de preparo. Os termos do VisitJeju reservam os direitos de imagens e exigem autorização adicional; por isso, não reproduzir a fotografia no documento. [Abrir a ficha visual oficial do Donsadon](https://www.visitjeju.net/en/detail/view?contentsid=CNTS_000000000020104&menuId=DOM_000001818000000003).
-
-</article>
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
 #### Atrações por modalidade de acesso e excursões específicas
