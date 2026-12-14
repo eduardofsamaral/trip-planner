@@ -284,6 +284,9 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 - **Logística:** 2–3 h na Cidadela; combinar com o centro histórico somente se o trânsito permitir.
 - **Preço de referência:** EGP 550 adulto estrangeiro na tabela consultada em dezembro de 2026.
 
+
+</article>
+
 #### Luxor — atrações
 
 
@@ -327,6 +330,9 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 - **Duração/esforço:** 4–5 h de visita, normalmente dia inteiro com transfers; terreno irregular, rampas e exposição solar.
 - **Preço de referência:** Vale dos Reis EGP 750 (três tumbas padrão) e Hatshepsut EGP 440; tumbas especiais à parte.
 - **Época:** outubro–março, saída cedo; abril avançado e verão são menos confortáveis.
+
+
+</article>
 
 #### Aswan e Abu Simbel — atrações
 
@@ -419,6 +425,9 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 - **Composição:** favas cozidas lentamente e bolinhos fritos de fava e ervas, servidos com pão baladi.
 - **Onde procurar:** lojas e carrinhos movimentados no centro; Felfela ou Gad são pistas de pesquisa, mas a unidade e o menu atual precisam ser confirmados antes do deslocamento.
 
+
+</article>
+
 #### Luxor — gastronomia e onde experimentar
 
 
@@ -444,6 +453,9 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 - **Relação:** preparação tradicional/festiva.
 - **Composição:** pombo recheado com arroz ou freekeh, conforme a receita da casa.
 - **Onde procurar:** Al-Sahaby Lane aparece em guia recente como pista; prato, preço e menu atual não confirmados. Não tratar como oferta garantida.
+
+
+</article>
 
 #### Aswan — gastronomia e onde experimentar
 
