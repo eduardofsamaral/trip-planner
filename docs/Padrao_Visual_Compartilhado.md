@@ -6,7 +6,7 @@ permalink: /metodo/padrao-visual/
 
 # Padrão Visual Compartilhado — Planejador de Viagens
 
-**Versão:** 1.1  
+**Versão:** 1.2  
 **Escopo:** obrigatório para Planejamento Inteligente de Viagens, Guia de Atrações por Cidade e Guia de Gastronomia Local, tanto em uso conjunto quanto isolado.
 
 ## 1. Objetivo
@@ -149,6 +149,16 @@ As seções de atrações e gastronomia devem funcionar como catálogos editoria
 - Se a licença não autorizar reprodução ou não puder ser confirmada, não incorporar a imagem ao documento. Preferir outra imagem ou fornecer apenas um link para a página de origem.
 - Imagens de busca ou pré-visualizações usadas durante testes não são automaticamente aprovadas para documentos permanentes.
 
+## 8.2 Implementação compartilhada no site
+
+A apresentação web dos catálogos de atrações e gastronomia utiliza a folha de estilos global `assets/main.scss`, que preserva o tema Minima e acrescenta os componentes editoriais do projeto.
+
+- Cada ficha ilustrada ou textual pode ser envolvida por `<article class="experience-card" markdown="1">`; o atributo `markdown="1"` mantém a interpretação do conteúdo Markdown dentro do componente.
+- A classe `experience-card` aplica hierarquia, espaçamento, borda e tratamento responsivo da imagem. Em telas estreitas, a fotografia passa a ocupar a largura disponível.
+- Fichas sem fotografia validada continuam com o mesmo componente e conteúdo textual; não inserir imagens genéricas para preencher o espaço.
+- Os créditos e as fontes permanecem no próprio documento, associados à imagem. A folha de estilos não substitui nem oculta esses dados.
+- A regra é compartilhada: não criar CSS específico por viagem quando o componente global resolver o mesmo problema.
+
 ## 9. Densidade e equilíbrio
 
 - Priorizar imagens grandes o suficiente para serem reconhecidas, sem deixar que ocupem mais espaço que o conteúdo útil.
@@ -180,5 +190,7 @@ Antes de entregar, verificar:
 - [ ] A resposta continua útil e compreensível sem as imagens.
 
 ---
+
+- **1.2 — 14/12/2026:** documentada a implementação web compartilhada das fichas editoriais em `assets/main.scss`, com o componente responsivo `experience-card` e fallback textual para itens sem imagem validada.
 
 **Princípio central:** cada Skill deve produzir uma entrega visualmente completa e editorialmente atraente mesmo quando executada de forma independente. A identidade é compartilhada; a composição é específica para cada assunto.
