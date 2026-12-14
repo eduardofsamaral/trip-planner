@@ -314,12 +314,14 @@ As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do d
 #### Marrakech e o circuito do Saara
 ![Pátio e arquitetura do Palácio Bahia, em Marrakech](https://commons.wikimedia.org/wiki/Special:FilePath/Bahia_Palace_001.jpg?width=960)
 
-> **Categoria:** Patrimônio histórico e arquitetura.
-> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
-> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+> **Categoria:** Patrimônio histórico, arquitetura e jardins.
+> **Prioridade:** **Imperdível** — conjunto palaciano de grande relevância para compreender a arquitetura residencial marroquina do século XIX.
+> **Localização:** Riad Zitoun el Jdid, Medina de Marrakech.
+> **Duração e esforço:** estimar 1–1h30; percurso por pátios, salas e jardins, com caminhada leve e algumas áreas irregulares.
+> **Preço e estado:** tarifa oficial para adulto estrangeiro publicada em 100 MAD; valor sujeito a alteração.
+> **Horário e reserva:** bilheteria oficial informa 9h–17h; ingresso adquirido pelo portal oficial do Ministério da Cultura. Reconfirmar funcionamento antes da visita.
+> **Acessibilidade:** o portal informa gratuidade para pessoas com mobilidade reduzida, mas não descreve o percurso; confirmar condições diretamente.
+> **Fonte factual:** [Ministério da Cultura de Marrocos — Bahia Palace](https://e-services.minculture.gov.ma/en/tickets/palais-bahia); consulta em 13/12/2026.
 
 **Contexto:** Conjunto palaciano de pátios e arquitetura marroquina, uma das visitas centrais da cidade; conferir horários e eventuais restrições.
 
@@ -327,24 +329,28 @@ As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do d
 
 ![Dunas de Erg Chebbi, próximas a Merzouga](https://commons.wikimedia.org/wiki/Special:FilePath/Erg_Chebbi.jpg?width=960)
 
-> **Categoria:** Paisagem natural / área ao ar livre.
-> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
-> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+> **Categoria:** Paisagem desértica, natureza e experiência cultural.
+> **Prioridade:** **Imperdível** — principal experiência de dunas do Saara nesta rota, distinta da paisagem árida de Agafay.
+> **Localização:** Erg Chebbi, junto a Merzouga, região de Drâa-Tafilalet.
+> **Duração e esforço:** visita integrada ao circuito compartilhado de quatro dias; deslocamento em veículo e atividade opcional em dromedário ou a pé. Caminhada sobre areia fofa e exposição ao sol exigem esforço moderado.
+> **Preço e estado:** não há tarifa única de entrada para as dunas; o custo depende do operador, acampamento, transporte e atividades incluídas.
+> **Época e operação:** evitar calor extremo do verão; primavera e outono são janelas geralmente mais confortáveis. Vento, tempestades de areia e temperaturas noturnas podem alterar a experiência.
+> **Reserva e segurança:** contratar operador com itinerário, tipo de veículo, alojamento, refeições, banheiro e política de clima claramente descritos. Não realizar deslocamentos isolados nas dunas.
+> **Fonte factual:** informações operacionais e logística devem ser confirmadas com o operador selecionado; não existe bilhete único oficial para a área de dunas.
 
 **Contexto:** Paisagem desértica da etapa compartilhada do Saara; a experiência depende do operador, do clima e do itinerário final do circuito.
 
 #### Fez, Meknes e Volubilis
 ![Vista da medina histórica de Fez](https://commons.wikimedia.org/wiki/Special:FilePath/Medina_of_Fez.jpg?width=960)
 
-> **Categoria:** Paisagem urbana / patrimônio.
-> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
-> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+> **Categoria:** Patrimônio urbano, medina histórica e cultura artesanal.
+> **Prioridade:** **Imperdível** — núcleo histórico de Fez, com grande densidade de arquitetura, comércio tradicional e ofícios.
+> **Localização:** Fez el-Bali, cidade antiga de Fez; acesso por portões históricos e entradas de bairros, não por uma única bilheteria.
+> **Duração e esforço:** estimar 2–4h para um percurso orientado; ruas estreitas, piso irregular, aclives e grande densidade de pedestres tornam o esforço moderado.
+> **Preço e estado:** circulação nas ruas públicas sem ingresso geral; madraças, museus e monumentos específicos podem cobrar entrada.
+> **Horário e reserva:** a medina é área urbana habitada, sem horário único; horários dos monumentos são independentes. Guia local é recomendável para navegação, mas não obrigatório para caminhar.
+> **Acessibilidade:** acesso limitado em trechos estreitos, escadarias e piso irregular; não presumir percurso acessível para cadeira de rodas.
+> **Fonte factual:** [UNESCO — Medina of Fez](https://whc.unesco.org/en/list/170/); consulta em 13/12/2026.
 
 **Contexto:** Centro histórico de grande densidade cultural e artesanal; explorar com orientação e atenção à navegação pelas ruas estreitas.
 
@@ -352,12 +358,14 @@ As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do d
 
 ![Paisagem urbana de Meknes](https://commons.wikimedia.org/wiki/Special:FilePath/Meknes_City.jpg?width=960)
 
-> **Categoria:** Paisagem natural / área ao ar livre.
-> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
-> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+> **Categoria:** Patrimônio urbano e arquitetura histórica.
+> **Prioridade:** **Recomendada** — complemento relevante à visita de Fez, com Bab Mansour, Place el-Hedim e legado imperial.
+> **Localização:** centro histórico de Meknes, em torno da Place el-Hedim e da Bab Mansour.
+> **Duração e esforço:** estimar 1h30–2h30 para a praça, portões e ruas centrais; caminhada urbana leve a moderada.
+> **Preço e estado:** circulação no centro histórico e na praça sem ingresso geral; monumentos e museus específicos podem ter tarifa própria.
+> **Horário e reserva:** área urbana aberta; confirmar individualmente horários de monumentos e eventuais obras.
+> **Acessibilidade:** pavimentação histórica e áreas de pedestres podem ser irregulares; acessibilidade detalhada não confirmada.
+> **Fonte factual:** [Visit Meknes — informação turística regional](https://visit-meknes.com/en/); consulta em 13/12/2026.
 
 **Contexto:** Etapa patrimonial que pode complementar a visita a Fez, conforme o tempo e o transporte disponível.
 
@@ -365,24 +373,28 @@ As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do d
 
 ![Ruínas romanas de Volubilis, destino do bate-volta desde Fez](https://commons.wikimedia.org/wiki/Special:FilePath/Archaeological_site_Volubilis_in_Morocco.jpg?width=960)
 
-> **Categoria:** Atração cultural ou paisagística.
-> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
-> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+> **Categoria:** Patrimônio arqueológico romano e sítio UNESCO.
+> **Prioridade:** **Imperdível** — um dos principais sítios arqueológicos do país e bate-volta prioritário desde Fez.
+> **Localização:** próximo a Moulay Idriss Zerhoun, cerca de 28 km de Meknes; acesso rodoviário, sem estação ferroviária junto à entrada.
+> **Duração e esforço:** estimar 1h30–2h30 para o circuito principal; área ampla ao ar livre, com pouca sombra e terreno irregular.
+> **Preço e estado:** tarifa oficial para adulto estrangeiro publicada em 100 MAD; preço sujeito a atualização.
+> **Horário e reserva:** portal do Ministério da Cultura informa 9h–17h. Bilhete pode ser comprado no canal oficial; reconfirmar regras e horário para a data.
+> **Acessibilidade:** a informação oficial não detalha o percurso; fontes operacionais indicam acessibilidade parcial. Não presumir acesso a todas as ruínas.
+> **Fonte factual:** [Ministério da Cultura — Volubilis](https://e-services.minculture.gov.ma/en/tickets/site-archeologique-de-volubilis); [MoroccoMuseum — informação prática e acessibilidade](https://www.moroccomuseum.com/en/guides-inspirations/volubilis-acces-horaires-tarifs); consulta em 13/12/2026.
 
 **Contexto:** Ruínas romanas previstas como bate-volta desde Fez; confirmar transporte, tempo de visita e condições de exposição ao sol.
 
 #### Rabat e Casablanca
 ![Kasbah dos Oudaias, em Rabat](https://commons.wikimedia.org/wiki/Special:FilePath/Morocco_-_Kasbah_of_the_Udayas.jpg?width=960)
 
-> **Categoria:** Atração cultural ou paisagística.
-> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
-> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+> **Categoria:** Patrimônio histórico, arquitetura defensiva e mirantes.
+> **Prioridade:** **Recomendada** — conjunto fortificado com ruas brancas e azuis, jardim andaluz e vistas para o estuário do Bouregreg.
+> **Localização:** margem esquerda do rio Bouregreg, Rabat; aproximadamente 15 min a pé do centro segundo o turismo local.
+> **Duração e esforço:** estimar 1–1h30 para ruas e mirantes; piso irregular e pequenas ladeiras, esforço baixo a moderado.
+> **Preço e estado:** a circulação pela kasbah não tem tarifa geral identificada; o Museu Nacional da Joalheria dentro do conjunto cobra ingresso próprio (adulto estrangeiro 60 MAD, conforme a Fundação Nacional dos Museus).
+> **Horário e operação:** Visit Rabat informa 9h–20h diariamente; o museu tem horário próprio e fecha às terças.
+> **Acessibilidade:** ruas estreitas e pavimento irregular; acessibilidade integral não confirmada.
+> **Fontes factuais:** [Visit Rabat — Kasbah of the Oudaias](https://www.visitrabat.com/en/lieux/the-kasbah-of-the-oudaias/); [Fondation Nationale des Musées — Oudayas](https://www.fnm.ma/museums/39); consulta em 13/12/2026.
 
 **Contexto:** Bairro histórico fortificado com vistas para o Atlântico; visita de ritmo tranquilo integrada ao centro de Rabat.
 
@@ -390,12 +402,14 @@ As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do d
 
 ![Área externa da Mesquita Hassan II, em Casablanca](https://commons.wikimedia.org/wiki/Special:FilePath/The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg?width=960)
 
-> **Categoria:** Atração cultural ou paisagística.
-> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
-> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+> **Categoria:** Patrimônio religioso, arquitetura monumental e visita guiada.
+> **Prioridade:** **Imperdível** — marco arquitetônico de Casablanca e uma das maiores mesquitas do mundo.
+> **Localização:** Boulevard de la Corniche, área de Sidi Belyout, Casablanca.
+> **Duração e esforço:** estimar 1h–1h30 para a visita guiada; percurso em grupo por salas e áreas internas.
+> **Preço e estado:** bilhete adulto estrangeiro publicado em 140 MAD; valores sujeitos a alteração.
+> **Horário e reserva:** visitas guiadas em horários fixos; a Fundação publica sessões matinais e vespertinas que variam conforme estação e sexta-feira. Comprar/confirmar no canal oficial antes de ir.
+> **Acessibilidade e vestimenta:** usar roupa que cubra ombros, peito e joelhos; seguir as instruções da equipe e retirar os sapatos quando solicitado. Acessibilidade do percurso completo não foi confirmada.
+> **Fonte factual:** [Fundação da Mesquita Hassan II — visitas guiadas, horários e preços](https://www.fmh2.ma/en/mosque/visits/paid-guided-tour); consulta em 13/12/2026.
 
 **Contexto:** Principal visita monumental de Casablanca; verificar antecipadamente horários e condições para visitas guiadas ao interior.
 
