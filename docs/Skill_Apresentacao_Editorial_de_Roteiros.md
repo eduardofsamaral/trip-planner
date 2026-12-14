@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 1.4  
+**Versão:** 1.5  
 **Projeto:** Planejador de Viagens  
 **Escopo:** arquitetura da informação, hierarquia editorial, componentes de apresentação, navegação e experiência de leitura dos roteiros e da página inicial.
 
@@ -568,16 +568,21 @@ Mudanças estruturais de agrupamento, estados ou organização documental devem 
 
 ### 11.3 Separação entre fonte de planejamento e página pública
 
-O arquivo Markdown individual é a fonte única e conserva o planejamento completo. A página do GitHub Pages pode publicar apenas partes explicitamente delimitadas por `<!-- PUBLIC:START -->` e `<!-- PUBLIC:END -->` quando o front matter define `publication: "marked"`.
+O arquivo Markdown individual é a fonte única e conserva o planejamento completo. A página do GitHub Pages publica somente os trechos explicitamente delimitados por `<!-- PUBLIC:START -->` e `<!-- PUBLIC:END -->` quando o front matter define `publication: "marked"`. O padrão é **não publicar**: conteúdo fora desses delimitadores permanece apenas na fonte do roteiro e não é enviado ao Jekyll.
 
 - O script `scripts/prepare_public_content.py` roda no workflow antes do Jekyll e filtra o conteúdo no workspace efêmero do build; não altera nem grava a versão-fonte no Git.
 - O conteúdo fora dos blocos públicos não entra no Markdown que o Jekyll recebe e, portanto, não aparece no HTML gerado.
-- Arquivos sem `publication: "marked"` permanecem inalterados durante a migração gradual.
+- Arquivos sem `publication: "marked"` permanecem inalterados durante a migração gradual; portanto, continuam sujeitos ao comportamento de publicação anterior e precisam ser avaliados antes de ativar a filtragem neles.
+- O front matter é preservado para manter título, permalink, layout e metadados do Jekyll; somente o corpo é reconstruído com os blocos públicos, na ordem em que aparecem.
+- Os marcadores devem ocupar uma linha própria. O bloco pode conter Markdown, HTML e componentes de apresentação, mas não pode conter outro marcador nem ser aninhado.
+- Cada página publicada deve ser autossuficiente: incluir título/contexto necessários, fontes e créditos visíveis, sem depender de notas internas removidas.
+- Sumário, âncoras e links devem ser conferidos depois da filtragem; não criar links para seções que ficaram fora dos blocos públicos.
+- A revisão do artefato deve procurar termos internos conhecidos e confirmar que eles não aparecem no HTML publicado. O sucesso do build, sozinho, não comprova a seleção editorial correta.
 - Arquivos marcados devem conter ao menos um bloco público, delimitadores balanceados e sem aninhamento; falhas interrompem o build (fail closed).
 - O script não é idempotente: ele opera sobre checkout limpo do workflow e não deve ser executado duas vezes no mesmo workspace já filtrado.
-- **Limite de privacidade:** em repositório público, o Markdown-fonte completo continua acessível pelo GitHub e pelo histórico. Essa técnica controla o conteúdo do site Pages, não protege segredos nem torna arquivos privados. Dados pessoais, documentos, localizadores e credenciais nunca devem ser armazenados no repositório público.
+- **Limite de privacidade:** em repositório público, o Markdown-fonte completo continua acessível pelo GitHub, por clones, branches e histórico. Essa técnica controla somente o conteúdo do site Pages; não protege segredos, não torna arquivos privados e não remove versões anteriores. Dados pessoais, documentos, dados de saúde, localizadores de reservas, informações de contato privadas e credenciais nunca devem ser armazenados no repositório público. Para conteúdo que precise ser realmente confidencial, usar armazenamento privado apropriado, fora deste repositório.
 
-O piloto inicial é `trips/05_egito.md`. A ampliação para outros roteiros exige marcar seus blocos e revisar a seleção pública individualmente; não aplicar uma regra genérica que oculte ou publique seções sem avaliação editorial.
+O piloto de **separação durante o build** é `trips/05_egito.md`. Isso é distinto do piloto de identidade visual anteriormente definido para Adriático e Bálcãs Ocidentais. A ampliação para outros roteiros exige marcar seus blocos e revisar a seleção pública individualmente; não aplicar uma regra genérica que oculte ou publique seções sem avaliação editorial.
 
 ## 12. Controle de qualidade
 
@@ -608,7 +613,9 @@ Antes de considerar uma página ou roteiro pronto, verificar:
 - [ ] Não há excesso de elementos decorativos ou repetição de conteúdo.
 
 ### Segurança e manutenção
-- [ ] Nenhum dado pessoal ou de reserva foi exposto em página pública.
+- [ ] A seleção pública foi revisada no HTML gerado; conteúdo interno conhecido não aparece no artefato.
+- [ ] Sumário, âncoras e links não apontam para seções excluídas.
+- [ ] Nenhum dado pessoal ou de reserva foi exposto na fonte pública do GitHub nem na página publicada.
 - [ ] A implementação funciona com o `baseurl` do GitHub Pages.
 - [ ] A alteração foi feita em branch e submetida por Pull Request.
 - [ ] O resultado foi conferido após a gravação.
@@ -617,9 +624,11 @@ Antes de considerar uma página ou roteiro pronto, verificar:
 
 A aplicação desta Skill deve ocorrer de forma gradual.
 
-### 13.1 Piloto
+### 13.1 Piloto visual
 
-O roteiro **Adriático e Bálcãs Ocidentais** será o primeiro piloto por reunir múltiplos países, cidades-base, deslocamentos, mapas, atrações, gastronomia e conteúdo em estágio avançado.
+O roteiro **Adriático e Bálcãs Ocidentais** permanece como piloto de identidade visual e arquitetura editorial por reunir múltiplos países, cidades-base, deslocamentos, mapas, atrações, gastronomia e conteúdo em estágio avançado.
+
+O roteiro **Egito** é o piloto técnico separado para publicação seletiva durante o build. A validação desse mecanismo não substitui a revisão visual do piloto Adriático.
 
 O piloto deve validar:
 - capa editorial sem destaque para o ID;
@@ -649,8 +658,9 @@ Não aplicar uma migração em massa de metadados antes de validar o contrato de
 - **1.0 — 14/12/2026:** criação da Skill; definida a direção híbrida editorial com navegação funcional; estabelecida a hierarquia visual com nome da viagem como protagonista e ID como identificador técnico; definidos arquitetura da home, componentes editoriais, apresentação por estágio, metadados conceituais, responsividade, acessibilidade, processo de manutenção e piloto Adriático e Bálcãs Ocidentais.
 - **1.1 — 14/12/2026:** definida a alternativa B, com metadados individuais como fonte oficial dos estados e da apresentação; revisada a função da home como principal interface de descoberta; estabelecida nova taxonomia de estados; separadas apresentação editorial e metodologia de planejamento; preservados os quatro blocos dos roteiros; incluídos `start_city`, `end_city`, `duration_days` e metadados de crédito/licença de capa; definido o índice de completude como indicador independente do estado; acrescentados requisitos de contagem, estado vazio e limpeza de filtros.
 - **1.2 — 14/12/2026:** validado o contrato de metadados com o roteiro 14; definidos vocabulário de macrorregiões, tipos e semântica dos campos; estabelecida compatibilidade gradual com roteiros ainda sem metadados; ajustado o parser e acrescentados testes de validação; confirmada a reutilização do gerador atual de completude, sem campo manual duplicado.
-- **1.4 — 14/12/2026:** implementada a home editorial com indicadores derivados, cartões, busca por conteúdo/cidade, filtros combináveis e ordenação; documentados os componentes SCSS compartilhados e o fallback sem JavaScript.
 - **1.3 — 14/12/2026:** simplificados os campos oficiais de identificação para `number`/`title`, evitando colisão com variáveis nativas do Jekyll; alinhados parser, testes, roteiro-piloto e índices; incluída compatibilidade temporária com os nomes antigos durante a migração.
+- **1.4 — 14/12/2026:** implementada a home editorial com indicadores derivados, cartões, busca por conteúdo/cidade, filtros combináveis e ordenação; documentados os componentes SCSS compartilhados e o fallback sem JavaScript.
+- **1.5 — 14/12/2026:** formalizada a publicação seletiva durante o build, com conteúdo interno como padrão, delimitadores públicos explícitos, preservação da fonte Markdown, migração gradual, validação do HTML gerado e limites de privacidade do repositório público; diferenciados o piloto visual Adriático e o piloto técnico Egito.
 
 ---
 
