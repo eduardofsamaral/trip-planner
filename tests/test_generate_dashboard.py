@@ -15,6 +15,18 @@ class FrontmatterTests(unittest.TestCase):
         self.assertEqual(metadata, {"id": "01", "name": "China"})
         self.assertIn("# Roteiro", body)
 
+    def test_normalize_legacy_trip_metadata(self):
+        metadata, _ = dashboard.parse_frontmatter(
+            '---\ntrip_id: "03"\ntrip_name: "Alpes"\n---\n'
+        )
+        self.assertEqual(metadata, {"id": "03", "name": "Alpes"})
+
+    def test_reject_mixed_legacy_and_new_identifiers(self):
+        with self.assertRaisesRegex(ValueError, "não misturar"):
+            dashboard.parse_frontmatter(
+                '---\nid: "03"\ntrip_id: "03"\nname: "Alpes"\n---\n'
+            )
+
     def test_reject_missing_frontmatter(self):
         with self.assertRaises(ValueError):
             dashboard.parse_frontmatter("# China\n")
