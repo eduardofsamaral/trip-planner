@@ -6,6 +6,12 @@ countries: ["Itália", "Suíça", "Alemanha"]
 status: "em_planejamento"
 season: "Setembro de 2027"
 start_city: "Recife"
+cover_image: "https://commons.wikimedia.org/wiki/Special:FilePath/The_Dolomites_from_Seceda.jpg?width=1200"
+cover_alt: "Picos das Dolomitas vistos de Seceda, em Val Gardena"
+cover_credit: "BobTanGo"
+cover_source: "https://commons.wikimedia.org/wiki/File:The_Dolomites_from_Seceda.jpg"
+cover_license: "CC BY 4.0"
+summary: "Dolomitas, Riviera Italiana, Suíça e Floresta Negra, com bases, noites e conexões ainda em avaliação."
 end_city: "Recife"
 ---
 
@@ -241,6 +247,8 @@ Ortisei será tratada principalmente como base de passeios locais na região de 
 
 O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atrações destacadas. A prioridade é editorial e não equivale a reserva. Campos operacionais não presentes nas fontes atuais ficam identificados como pendentes; a fotografia não comprova horários, tarifas, acessibilidade ou condições de acesso.
 
+<article class="experience-card" markdown="1">
+
 #### Ortisei e acesso a Seceda — Dolomitas
 
 ![Teleférico de Ortisei em direção a Seceda, nas Dolomitas](https://commons.wikimedia.org/wiki/Special:FilePath/Ortisei_-_Seceda.jpg?width=960)
@@ -258,6 +266,9 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 > **Acessibilidade/reserva/pagamento:** não há confirmação de acessibilidade integral das trilhas; compra online com seleção de período é oferecida para 2026. Confirmar regras de 2027.
 > **Fontes factuais:** [Seceda — horários e operação](https://www.seceda.it/en/summer.php); [loja oficial — bilhete ida e volta](https://seceda.axess.shop/en/Products/Tickets/Date/1161/851/4370); consulta em 13/12/2026.
 
+
+</article><article class="experience-card" markdown="1">
+
 #### Duomo de Florença
 
 ![Catedral de Santa Maria del Fiore, em Florença](https://commons.wikimedia.org/wiki/Special:FilePath/Duomo_-_Florence_-_Italy.jpg?width=960)
@@ -274,6 +285,9 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 > **Horário e reserva:** a catedral abre de segunda a sábado, 10h15–15h45; fecha aos domingos e feriados religiosos. A subida à cúpula exige horário reservado e ingresso nominal.
 > **Acessibilidade e vestimenta:** cúpula e campanário não são acessíveis a pessoas com mobilidade reduzida por causa das escadas; exige-se cobrir ombros e joelhos nos espaços religiosos.
 > **Fontes factuais:** [Opera del Duomo — visita, horários e custos](https://duomo.firenze.it/en/visit/plan-your-visit); [ingressos oficiais](https://duomo.firenze.it/en/713/tickets); consulta em 13/12/2026.
+
+
+</article><article class="experience-card" markdown="1">
 
 #### Lago de Lucerna
 
@@ -294,6 +308,8 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 
 
 
+
+</article>
 #### Índice de cidades e regiões
 
 - [Ortisei e Val Gardena — Dolomitas](#ortisei-e-val-gardena-—-dolomitas)
@@ -380,6 +396,8 @@ A crista de Seceda oferece vistas muito abertas e trechos visualmente expostos. 
 
 As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurante será separada e só será criada quando houver prova recente do item no menu e imagem pertinente com direitos de uso identificados.
 
+<article class="experience-card" markdown="1">
+
 #### Trofie al pesto — Ligúria
 
 ![Trofie al pesto, prato típico da Ligúria](https://commons.wikimedia.org/wiki/Special:FilePath/Trofie_al_pesto.jpg?width=960)
@@ -401,6 +419,9 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 **Onde provar:** restaurantes e trattorie da Ligúria/Cinque Terre; nenhum menu de estabelecimento específico confirmado. **Preço/pagamento/reserva:** não pesquisados.
 
 **Fonte culinária:** [Italia.it — Typical dishes in Liguria](https://www.italia.it/en/liguria/things-to-do/typical-food-and-dishes-in-liguria-italy).
+
+
+</article><article class="experience-card" markdown="1">
 
 #### Bolo Floresta Negra
 
@@ -432,6 +453,8 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 - **Floresta Negra:** Schwarzwälder Kirschtorte (bolo Floresta Negra), Maultaschen, Spätzle e presunto da Floresta Negra; confirmar a versão regional no menu.
 - **Florença (parada em estudo):** ribollita, pappa al pomodoro, bistecca alla fiorentina e cantucci; manter como sugestões culinárias caso a parada seja confirmada.
 - **Nota prática:** em áreas alpinas, conferir dias de funcionamento de restaurantes fora da alta temporada e opções vegetarianas; menus podem variar por altitude, estação e operação de teleféricos.
+
+</article>
 #### Auditoria das imagens de restaurantes e gastronomia
 
 As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou bebidas**, não fotografias de fachadas, interiores ou ambientes de restaurantes. Portanto, não devem ser usadas como imagem de um estabelecimento nem como prova de que ele serve o prato hoje. A avaliação por imagem é:
@@ -446,6 +469,8 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 #### Estabelecimentos com menu identificado
 
+<article class="experience-card" markdown="1">
+
 ##### Ristorante da Luca — Vernazza, Cinque Terre
 **Fotografia do estabelecimento:** não incorporada. A página oficial contém imagens, mas não informa licença aberta de reutilização; o link oficial abaixo permite consultar a fotografia na fonte original.
 
@@ -454,6 +479,9 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 - **Horários publicados:** almoço e jantar, segunda a quinta e sábado/domingo, 12h–22h; fechado às sextas. A página informa reabertura em 01/03/2025; reconfirmar a operação para a data da viagem.
 - **Menu e fontes:** [menu oficial](https://ristorantelucavernazza.it/menu.php) e [contato/localização](https://ristorantelucavernazza.it/contatti.php), consulta em 13/12/2026.
 - **Imagem do estabelecimento:** a página oficial contém fotografias do restaurante, mas não foi localizada licença aberta para reprodução. Por isso, **não incorporar a imagem**; usar o link oficial para visualizar as fotografias.
+
+
+</article><article class="experience-card" markdown="1">
 
 ##### Café Schmidt — Freiburg im Breisgau
 ![Fachada do Café Schmidt na Bertoldstraße, Freiburg](https://commons.wikimedia.org/wiki/Special:FilePath/Café_Schmidt_in_der_Freiburger_Bertoldstraße_19a-21.jpg?width=960)
@@ -464,6 +492,8 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 - **Fonte do menu e dados do estabelecimento:** [Café Schmidt — site oficial](https://www.cafeschmidt.de/), consulta em 13/12/2026.
 - **Crédito da fotografia:** Andreas Schwarzkopf, 02/02/2020, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Café_Schmidt_in_der_Freiburger_Bertoldstraße_19a-21.jpg), CC BY-SA 4.0.
 
+
+</article>
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
 #### Atrações por modalidade de acesso e excursões específicas (A–E)
