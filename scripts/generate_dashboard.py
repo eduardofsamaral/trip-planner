@@ -20,7 +20,7 @@ LEGACY_METADATA_FIELDS = {"trip_id", "trip_name"}
 OPTIONAL_METADATA_FIELDS = {
     "region", "countries", "status", "season", "duration_nights", "duration_days",
     "start_city", "end_city", "cover_image", "cover_alt", "cover_credit",
-    "cover_source", "cover_license", "summary", "publication", "publication",
+    "cover_source", "cover_license", "summary", "publication",
 }
 VALID_REGIONS = {
     "África", "América Central e Caribe", "América do Norte",
