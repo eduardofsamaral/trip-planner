@@ -347,8 +347,6 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 
 #### Torta de carne franco-canadense
 
-![Torta de carne franco-canadense, imagem de referência](https://commons.wikimedia.org/wiki/Special:FilePath/Tourtiere_meat_pie.jpg?width=960)
-
 **Contexto:** Imagem ilustrativa de torta de carne; a página de origem ressalva que a fotografia não representa uma tourtière tradicional específica.
 
 **Nome e tipo:** tourtière — torta de carne tradicional de Quebec, com receitas familiares e regionais variadas.
@@ -365,7 +363,7 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 
 **Fonte culinária:** [Bonjour Québec — Local flavours](https://www.bonjourquebec.com/en-ca/explore/experiences/local-flavours).
 
-*Imagem ilustrativa de torta de carne franco-canadense; a própria página alerta que a fotografia não comprova que seja uma tourtière tradicional específica — fotografia de Oaktree b, [origem](https://commons.wikimedia.org/wiki/File:Tourtiere_meat_pie.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+**Imagem:** não utilizada — a fotografia anteriormente associada não comprovava representar uma tourtière tradicional específica. A ficha permanece textual até localizar imagem adequada com licença verificável.
 
 **Nome e tipo:** tourtière — torta de carne tradicional de Quebec, com receitas familiares e regionais variadas.
 
