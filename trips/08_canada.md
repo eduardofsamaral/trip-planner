@@ -403,7 +403,6 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 **Auditoria atualizada:** abaixo estão separados os estabelecimentos com menu comprovado. As fotografias incorporadas são de estabelecimentos identificados e têm licença aberta; quando a imagem oficial não possui licença de reutilização clara, o documento oferece o link para a página original, sem copiar a imagem.
 
-#
 
 #### Estabelecimentos com menu identificado
 
@@ -426,7 +425,7 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 - **Fontes:** [menu oficial](https://auxancienscanadiens.qc.ca/menu-formule.htm) e [ficha turística de Québec City](https://www.quebec-cite.com/en/businesses/aux-anciens-canadiens), consulta em 13/12/2026.
 - **Crédito da fotografia:** Canmenwalker, 2026, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aux_Anciens_Canadiens_interior_2026.jpg), CC BY 4.0.
 
-## 11. Atrações por modalidade de acesso e excursões específicas
+### 11. Atrações por modalidade de acesso e excursões específicas
 
 #### Atrações por modalidade de acesso e excursões específicas
 Classificação operacional: **A** = autônoma por transporte público; **B** = autônoma com conexão/transfer local; **C** = excursão recomendada, mas não obrigatória; **D** = serviço especializado praticamente necessário; **E** = acesso condicionado por temporada, clima, reserva ou operação.
