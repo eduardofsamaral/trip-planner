@@ -291,7 +291,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
     <h6>Conforto e cuidados</h6>
     <p>Chegar na abertura, levar água, proteção solar, chapéu e calçado fechado ou firme para areia e piso irregular. Combinar previamente o portão de saída e o transfer de retorno. Evitar aceitar ajuda, transporte ou passeio não solicitado; confirmar preço total, duração, rota e ponto de retorno antes de contratar qualquer serviço.</p>
   </section>
-  <section class="experience-card__detail experience-card__detail--tip">
+  <section class="experience-card__detail">
     <h6>Como encaixar no roteiro</h6>
     <p>Tratar Gizé como um bloco próprio de meio dia prolongado. O Grande Museu Egípcio fica próximo e pode ser combinado no mesmo dia apenas se a visita ao planalto terminar sem atrasos e houver energia para mais algumas horas de museu; para uma experiência menos corrida, reservar o GEM em outro período. O trânsito entre hospedagem, sítio e museu deve entrar no cálculo.</p>
   </section>
