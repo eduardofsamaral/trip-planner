@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 1.7  
+**Versão:** 1.8  
 **Projeto:** Planejador de Viagens  
 **Escopo:** arquitetura da informação, hierarquia editorial, componentes de apresentação, navegação e experiência de leitura dos roteiros e da página inicial.
 
@@ -263,7 +263,7 @@ Não transformar destinos visitados em bate-volta em cidades-base, nem o contrá
 
 ### 6.4 Ficha de experiência ou atração
 
-Usar a ficha definida no Padrão Visual Compartilhado e na Skill de Atrações. Esta Skill cuida apenas de sua posição, hierarquia e integração ao roteiro.
+Usar a ficha definida no Padrão Visual Compartilhado e na Skill de Atrações. A composição deve ter cabeçalho com nome e prioridade, fotografia protagonista com crédito, indicadores rápidos (duração, esforço e melhor período) e blocos separados para experiência/contexto, o que observar e planejamento prático. Evitar imagem flutuante seguida de lista longa. Em desktop, permitir composição em colunas; em telas pequenas, empilhar os blocos e preservar a ordem natural de leitura. Não omitir qualificações, fontes ou detalhes relevantes.
 
 ### 6.5 Ficha gastronômica e de estabelecimento
 
@@ -668,6 +668,8 @@ Após revisão e aprovação do piloto:
 5. verificar consistência entre home e arquivos individuais; revisar separadamente a função residual do Atlas.
 
 Não aplicar uma migração em massa de metadados antes de validar o contrato de dados, o gerador da home e os estados atuais dos roteiros.
+
+- **1.8 — 14/12/2026:** detalhada a composição editorial das fichas de atrações, com fotografia protagonista, indicadores rápidos e blocos escaneáveis de conteúdo e planejamento.
 
 ## 14. Histórico de versões
 
