@@ -452,7 +452,6 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 **Auditoria atualizada:** abaixo estão separados os estabelecimentos com menu comprovado. As fotografias incorporadas são de estabelecimentos identificados e têm licença aberta; quando a imagem oficial não possui licença de reutilização clara, o documento oferece o link para a página original, sem copiar a imagem.
 
-#
 
 #### Estabelecimentos com menu identificado
 
@@ -466,7 +465,7 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 - **Fontes:** [menu oficial em PDF](https://siasplithotel.hr/wp-content/uploads/2025/08/SIANA-LUNCH-and-DINNER-English-and-Croatian-MENU.pdf) e [página oficial do restaurante](https://siasplithotel.hr/restaurant/), consulta em 13/12/2026.
 - **Imagem do estabelecimento:** a página oficial apresenta fotografias do restaurante, mas não informa licença aberta de reprodução. Não copiar a imagem; [abrir a página oficial com fotografias](https://siasplithotel.hr/restaurant/).
 
-## 11. Atrações por modalidade de acesso e excursões específicas
+### 11. Atrações por modalidade de acesso e excursões específicas
 
 #### Atrações por modalidade de acesso e excursões específicas
 
