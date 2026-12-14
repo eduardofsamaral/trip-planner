@@ -87,6 +87,9 @@ end_city: "Recife"
     <figcaption><strong>Philae</strong><small>Foto: Mohamed abdelzaher · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:The_Philae_temple.jpg">Origem</a></small></figcaption>
   </figure>
 </section>
+
+<!-- PUBLIC:END -->
+
 ## Bloco A — Decidir se vale a pena
 
 ### 1. Resumo executivo e ficha de decisão
