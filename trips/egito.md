@@ -265,10 +265,10 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 </div>
 
 <div class="experience-card__stats" aria-label="Resumo da visita">
-  <div class="experience-card__stat"><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"><span>Duração estimada</span><strong>3–5 h</strong><small>Sem contar trânsito e transfer</small></div>
-  <div class="experience-card__stat"><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"><span>Esforço físico</span><strong>Exigente</strong><small>Areia, desníveis, sol e caminhadas</small></div>
-  <div class="experience-card__stat"><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><span>Quando visitar</span><strong>Na abertura</strong><small>Preferir manhã cedo; março–início de abril tende a ser mais ameno que o verão</small></div>
-  <div class="experience-card__stat"><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"><span>Preço de entrada</span><strong>EGP 700</strong><small>Adulto estrangeiro; acesso geral ao planalto. Quéops: + EGP 1.000 (opcional)</small></div>
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>3–5 h</strong><small>Sem contar trânsito e transfer</small></div>
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Exigente</strong><small>Areia, desníveis, sol e caminhadas</small></div>
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Na abertura</strong><small>Preferir manhã cedo; março–início de abril tende a ser mais ameno que o verão</small></div>
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Preço de entrada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 700</strong><small>Adulto estrangeiro; acesso geral ao planalto. Quéops: + EGP 1.000 (opcional)</small></div>
 </div>
 
 <div class="experience-card__details">
