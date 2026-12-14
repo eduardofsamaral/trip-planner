@@ -343,7 +343,9 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 - **Onde experimentar:** **Koshary Abou Tarek**, 16 Maarouf St., esquina com Champollion, Downtown Cairo. Koshari é a especialidade associada ao restaurante; menu completo e preços atuais não encontrados. [Endereço e perfil](https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304) · [história do restaurante](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/).
 
 **Ful medames e ta’ameya (فول مدمس / طعمية)**
-- **Imagem:** não incorporada nesta revisão; não foi confirmada licença aberta para uma fotografia representativa das duas preparações.
+![Café da manhã egípcio com ful e falafel](https://commons.wikimedia.org/wiki/Special:FilePath/Fool_and_falafel.jpg?width=960)
+
+<small>Foto: Hosary, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Fool_and_falafel.jpg).</small>
 - **Relação:** especialidades nacionais de café da manhã; ta’ameya egípcia costuma ser feita com fava.
 - **Composição:** favas cozidas lentamente e bolinhos fritos de fava e ervas, servidos com pão baladi.
 - **Onde procurar:** lojas e carrinhos movimentados no centro; Felfela ou Gad são pistas de pesquisa, mas a unidade e o menu atual precisam ser confirmados antes do deslocamento.
@@ -365,7 +367,9 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 #### Aswan — gastronomia e onde experimentar
 
 **Culinária núbia, guisados e pão gourrasa**
-- **Imagem:** não incorporada nesta revisão; as imagens encontradas de pratos/mesas não tinham licença de reutilização aberta confirmada.
+![Café da manhã servido em restaurante da vila núbia de Gharb Soheil](https://commons.wikimedia.org/wiki/Special:FilePath/Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil%2C_Arti_ka_Hotel_%26_Restaurant%2C_Aswan_at_7_September_2021.jpg?width=960)
+
+<small>Foto: Same7.sabry, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil,_Arti_ka_Hotel_%26_Restaurant,_Aswan_at_7_September_2021.jpg). Registro feito no Arti ka Hotel & Restaurant, Gharb Soheil, em 2021; é referência de culinária regional, não fotografia do Nubian Dreams nem prova de seu menu.</small>
 - **Relação:** especialidade regional do sul do Egito e da região núbia.
 - **Composição:** receitas familiares variam e podem incluir ensopados, arroz, legumes, carnes e pães locais; não há uma receita única.
 - **Onde experimentar:** **Nubian Dreams Restaurant & Café**, na Ilha Elefantina, próximo à balsa pública, ou **Kush Nubian Restaurant**, também na ilha. A culinária núbia/egípcia é indicada por listagens; pratos individuais e menu atual não confirmados.
@@ -379,10 +383,13 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 #### Fichas dos estabelecimentos — imagem, menu e dados práticos
 
 **Koshary Abou Tarek — Cairo**
+![Fachada do Koshary Abou Tarek, registro de 2007](https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_Gaspa_-_Cairo%2C_Abou_Tarek_restourant.jpg?width=960)
+
+<small>Foto de arquivo: Francesco Gasparetti, Wikimedia Commons, CC BY 2.0 — [origem](https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Cairo,_Abou_Tarek_restourant.jpg). Imagem de 2007; não representa necessariamente a fachada atual.</small>
 - **Tipo/endereço:** restaurante especializado em koshari; 16 Maarouf St., esquina com Champollion St., Downtown Cairo.
 - **Menu:** koshari associado diretamente ao restaurante por fontes recentes; menu completo, preço atual e horários não confirmados em fonte primária.
 - **Pagamento/reserva/acessibilidade:** não encontrados em fonte primária confiável; confirmar diretamente.
-- **Imagem:** [consultar fotografia da fachada](https://viajar.elperiodico.com/planes/mejores-restaurantes-egipto-vistas-guiza-114259163). Não incorporada por licença de reutilização não identificada.
+- **Imagem adicional:** [consultar fotografia editorial mais recente da fachada](https://viajar.elperiodico.com/planes/mejores-restaurantes-egipto-vistas-guiza-114259163); não incorporada porque a licença de reutilização não está identificada.
 
 **Sofra Restaurant & Café — Luxor**
 - **Tipo/localização:** restaurante de cozinha egípcia em casa tradicional no centro de Luxor; endereço exato a confirmar no mapa.
@@ -396,7 +403,7 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 - **Pagamento/horários:** não encontrados em fonte primária; confirmar última balsa e retorno antes de atravessar.
 - **Imagem:** [consultar galeria de fotos](https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html). Não incorporada por direitos de reutilização não identificados.
 
-**Política visual e factual:** fotografias de restaurantes obtidas em diretórios, redes sociais e plataformas de avaliação não foram reproduzidas porque a licença não estava claramente aberta. Links de consulta não equivalem a autorização de reprodução. Fotografias de pratos não são usadas como prova de que um restaurante específico oferece aquele item.
+**Política visual e factual:** foi possível incorporar uma fotografia de arquivo licenciada do Abou Tarek (2007), identificada como histórica e não como fachada atual. Para Sofra e Nubian Dreams, as fotografias encontradas em diretórios, redes sociais e plataformas de avaliação não foram reproduzidas porque a licença não estava claramente aberta; links de consulta não equivalem a autorização. Fotografias de pratos não são usadas como prova de que um restaurante específico oferece aquele item.
 
 **Preços e meios de pagamento:** não foram encontrados preços atuais em menus oficiais nem dados específicos de pagamento para os estabelecimentos acima. Confirmar preço, taxa de serviço, cartões, dinheiro, alergênicos e preparação diretamente; não inferir pela prática geral do país.
 
@@ -675,6 +682,7 @@ Confirmar números e avisos oficiais antes da partida. Evitar áreas de fronteir
 - [Tabela oficial de ingressos do Ministério do Turismo e Antiguidades](https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf): valores e horários publicados para sítios arqueológicos; confirmar novamente perto da visita.
 - [Ingressos oficiais do Grande Museu Egípcio](https://tickets.gem.eg/) e [notícia sobre reajuste em 01/11/2026](https://english.ahram.org.eg/NewsContent/1/1238/581222/Egypt/Tourism/-GEM-to-raise-ticket-prices-by-EGP--for-Egyptians%2C.aspx).
 - [Abou Tarek — endereço e perfil do estabelecimento](https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304) e [história da casa e do koshari](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/).
+- Imagens gastronômicas: [ful e falafel — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Fool_and_falafel.jpg); [café da manhã núbio em Gharb Soheil — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil,_Arti_ka_Hotel_%26_Restaurant,_Aswan_at_7_September_2021.jpg); [fachada de arquivo do Abou Tarek — CC BY 2.0](https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Cairo,_Abou_Tarek_restourant.jpg).
 - Licenças das imagens da galeria e atrações: [Giza — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Giza-Pyramids.jpg); [GEM — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_Facade.jpg); [Karnak — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Karnak_Temple_%2C_Luxor_%2C_Egypt.jpg); [Philae — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:The_Philae_temple.jpg); [Koshari — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg).
 
 ### 19. Pendências, alternativas e decisões
