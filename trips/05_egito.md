@@ -231,7 +231,9 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 #### Cairo/Gizé — atrações
 
-**Planalto de Gizé e Esfinge**  
+<article class="experience-card" markdown="1">
+
+#### Planalto de Gizé e Esfinge  
 ![Pirâmides de Gizé](https://commons.wikimedia.org/wiki/Special:FilePath/GizaPyramids.jpg?width=960)
 
 <small>Foto: Abhishek Vijay, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:GizaPyramids.jpg).</small>
@@ -242,7 +244,13 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 - **Preço de referência:** EGP 700 adulto estrangeiro para a área; interior de Quéops EGP 1.000 adicional.
 - **Época:** outubro–março e começo da manhã; abril avançado é menos confortável pelo calor e poeira.
 
-**Grande Museu Egípcio (GEM)**  
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Grande Museu Egípcio (GEM)  
 ![Salão do Grande Museu Egípcio](https://commons.wikimedia.org/wiki/Special:FilePath/Hall_Grand_Egyptian_museum.jpg?width=960)
 
 <small>Foto: Mohamed abdelzaher, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Hall_Grand_Egyptian_museum.jpg).</small>
@@ -252,13 +260,25 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 - **Preço de referência:** EGP 1.830 adulto estrangeiro desde 01/11/2026; ingresso com horário.
 - **Operação:** comprar no [portal oficial](https://tickets.gem.eg/) e confirmar regras antes da visita.
 
-**Saqqara e Mênfis**
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Saqqara e Mênfis
 - **Imagem:** não incorporada nesta revisão; não foi validada uma fotografia específica com licença aberta adequada para reutilização.
 - **Prioridade:** recomendada — pirâmide escalonada de Djoser e vestígios da antiga capital.
 - **Logística:** excursão de dia inteiro desde Cairo; estimar 1h–1h30 por sentido porta a porta desde hotel central, mais 3–4 h de visita.
 - **Preço:** ingresso all-inclusive de Saqqara foi listado em EGP 1.400 para estrangeiro na tabela oficial consultada em dezembro de 2026; confirmar áreas incluídas e bilhete de Mênfis.
 
-**Cidadela de Saladino e Cairo histórico**
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Cidadela de Saladino e Cairo histórico
 - **Imagem:** não incorporada nesta revisão; não foi validada uma fotografia específica com licença aberta adequada para reutilização.
 - **Prioridade:** recomendada — arquitetura islâmica, Mesquita de Muhammad Ali e panorama urbano.
 - **Logística:** 2–3 h na Cidadela; combinar com o centro histórico somente se o trânsito permitir.
@@ -266,7 +286,13 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 #### Luxor — atrações
 
-**Karnak**  
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Karnak  
 ![Templo de Karnak](https://commons.wikimedia.org/wiki/Special:FilePath/Karnak_temple%2C_Luxor%2C_Egypt.JPG?width=960)
 
 <small>Foto: May Hachem93, Wikimedia Commons, CC BY-SA 3.0 — [origem](https://commons.wikimedia.org/wiki/File:Karnak_temple,_Luxor,_Egypt.JPG).</small>
@@ -276,14 +302,26 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 - **Preço de referência:** EGP 600 adulto estrangeiro.
 - **Época:** outubro–março, início da manhã; tardes de abril a setembro são menos favoráveis.
 
-**Templo de Luxor**
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Templo de Luxor
 - **Imagem:** não incorporada; a fotografia encontrada não teve licença de reutilização confirmada nesta revisão.
 - **Prioridade:** imperdível — templo central da cidade, especialmente expressivo no fim da tarde/noite.
 - **Localização/duração:** margem leste, centro; 1–2 h.
 - **Preço de referência:** EGP 500 adulto estrangeiro.
 - **Operação:** horários noturnos e bilhete a reconfirmar.
 
-**Vale dos Reis e Templo de Hatshepsut**
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Vale dos Reis e Templo de Hatshepsut
 - **Imagem:** não incorporada; a licença da fotografia selecionada não foi confirmada para reutilização.
 - **Prioridade:** imperdível — necrópole real e templo funerário na margem oeste.
 - **Duração/esforço:** 4–5 h de visita, normalmente dia inteiro com transfers; terreno irregular, rampas e exposição solar.
@@ -292,7 +330,13 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 #### Aswan e Abu Simbel — atrações
 
-**Templo de Philae**  
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Templo de Philae  
 ![Templo de Philae](https://commons.wikimedia.org/wiki/Special:FilePath/Aswan_Philae_temple.jpg?width=960)
 
 <small>Foto: Mmelouk, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Aswan_Philae_temple.jpg).</small>
@@ -302,7 +346,13 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 - **Preço de referência:** EGP 550 adulto estrangeiro; não presumir que o barco esteja incluído.
 - **Época:** outubro–março; manhã ou fim da tarde.
 
-**Abu Simbel — templos de Ramsés II e Nefertari**  
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Abu Simbel — templos de Ramsés II e Nefertari  
 ![Templos de Abu Simbel](https://commons.wikimedia.org/wiki/Special:FilePath/Abu_Simbel.jpg?width=960)
 
 <small>Foto: David Mateos García, Wikimedia Commons, CC BY 2.0 — [origem](https://commons.wikimedia.org/wiki/File:Abu_Simbel.jpg).</small>
@@ -311,6 +361,10 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 - **Duração/esforço:** 1h30–2h no sítio; estrada de 3–3h30 por sentido desde Aswan, logo não é bate-volta rodoviário elegível.
 - **Preço de referência:** EGP 822 na estimativa anterior; reconfirmar, pois listas secundárias recentes divergem.
 - **Formato:** pernoite terrestre opcional e preferencial para estudo, substituindo uma noite de Aswan; voo de ida e volta no mesmo dia apenas se confirmado.
+
+
+
+</article>
 
 #### Ingressos e custos de referência
 Tarifas de referência para visitantes estrangeiros consultadas em dezembro de 2026; sujeitas a reajustes. Confirmar no portal oficial antes da compra.
@@ -340,7 +394,9 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 
 #### Cairo/Gizé — gastronomia e onde experimentar
 
-**Koshari (كشري)**  
+<article class="experience-card" markdown="1">
+
+#### Koshari (كشري)  
 ![Koshari egípcio](https://commons.wikimedia.org/wiki/Special:FilePath/Egyptian_Koshari.jpg?width=960)
 
 <small>Foto: Basma, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg).</small>
@@ -349,7 +405,13 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 - **Composição:** arroz, lentilhas, massa, grão-de-bico, molho de tomate, cebola frita e tempero de alho/vinagre; receitas variam.
 - **Onde experimentar:** **Koshary Abou Tarek**, 16 Maarouf St., esquina com Champollion, Downtown Cairo. Koshari é a especialidade associada ao restaurante; menu completo e preços atuais não encontrados. [Endereço e perfil](https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304) · [história do restaurante](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/).
 
-**Ful medames e ta’ameya (فول مدمس / طعمية)**
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Ful medames e ta’ameya (فول مدمس / طعمية)
 ![Café da manhã egípcio com ful e falafel](https://commons.wikimedia.org/wiki/Special:FilePath/Fool_and_falafel.jpg?width=960)
 
 <small>Foto: Hosary, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Fool_and_falafel.jpg).</small>
@@ -359,13 +421,25 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 
 #### Luxor — gastronomia e onde experimentar
 
-**Molokhia e fatta**
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Molokhia e fatta
 - **Imagem:** não incorporada nesta revisão; não foi confirmada licença aberta para fotografia específica dos pratos.
 - **Relação:** pratos nacionais de cozinha caseira, com variações regionais.
 - **Composição:** molokhia é um ensopado de folhas de jute com alho/coentro, frequentemente servido com carne; fatta combina pão, arroz e molho de alho/vinagre.
 - **Onde experimentar:** **Sofra Restaurant & Café** e **El-Kababgy**, listados como opções de culinária egípcia em Luxor. Não há menu primário atual anexado que confirme os pratos específicos; consultar o restaurante antes de ir.
 
-**Hamam mahshi (pombo recheado)**
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Hamam mahshi (pombo recheado)
 - **Imagem:** não incorporada nesta revisão; não foi confirmada licença aberta para fotografia específica do prato.
 - **Relação:** preparação tradicional/festiva.
 - **Composição:** pombo recheado com arroz ou freekeh, conforme a receita da casa.
@@ -373,7 +447,13 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 
 #### Aswan — gastronomia e onde experimentar
 
-**Culinária núbia, guisados e pão gourrasa**
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Culinária núbia, guisados e pão gourrasa
 ![Café da manhã servido em restaurante da vila núbia de Gharb Soheil](https://commons.wikimedia.org/wiki/Special:FilePath/Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil%2C_Arti_ka_Hotel_%26_Restaurant%2C_Aswan_at_7_September_2021.jpg?width=960)
 
 <small>Foto: Same7.sabry, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil,_Arti_ka_Hotel_%26_Restaurant,_Aswan_at_7_September_2021.jpg). Registro feito no Arti ka Hotel & Restaurant, Gharb Soheil, em 2021; é referência de culinária regional, não fotografia do Nubian Dreams nem prova de seu menu.</small>
@@ -381,7 +461,13 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 - **Composição:** receitas familiares variam e podem incluir ensopados, arroz, legumes, carnes e pães locais; não há uma receita única.
 - **Onde experimentar:** **Nubian Dreams Restaurant & Café**, na Ilha Elefantina, próximo à balsa pública, ou **Kush Nubian Restaurant**, também na ilha. A culinária núbia/egípcia é indicada por listagens; pratos individuais e menu atual não confirmados.
 
-**Karkadeh (كركديه)**
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Karkadeh (كركديه)
 - **Imagem:** não incorporada nesta revisão; não foi localizada fotografia com licença aberta confirmada.
 - **Relação:** bebida popular, servida quente ou fria.
 - **Composição:** infusão de hibisco, às vezes adoçada.
@@ -389,7 +475,13 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 
 #### Fichas dos estabelecimentos — imagem, menu e dados práticos
 
-**Koshary Abou Tarek — Cairo**
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Koshary Abou Tarek — Cairo
 ![Fachada do Koshary Abou Tarek, registro de 2007](https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_Gaspa_-_Cairo%2C_Abou_Tarek_restourant.jpg?width=960)
 
 <small>Foto de arquivo: Francesco Gasparetti, Wikimedia Commons, CC BY 2.0 — [origem](https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Cairo,_Abou_Tarek_restourant.jpg). Imagem de 2007; não representa necessariamente a fachada atual.</small>
@@ -398,17 +490,33 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 - **Pagamento/reserva/acessibilidade:** não encontrados em fonte primária confiável; confirmar diretamente.
 - **Imagem adicional:** [consultar fotografia editorial mais recente da fachada](https://viajar.elperiodico.com/planes/mejores-restaurantes-egipto-vistas-guiza-114259163); não incorporada porque a licença de reutilização não está identificada.
 
-**Sofra Restaurant & Café — Luxor**
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Sofra Restaurant & Café — Luxor
 - **Tipo/localização:** restaurante de cozinha egípcia em casa tradicional no centro de Luxor; endereço exato a confirmar no mapa.
 - **Menu:** perfil de cozinha egípcia indicado em listagens; pratos específicos e preços atuais não confirmados.
 - **Pagamento/reserva/horários:** confirmar diretamente.
 - **Imagem:** [consultar imagem da entrada](https://www.instahop.com/hops/sofra/). Não incorporada porque a licença não está clara.
 
-**Nubian Dreams Restaurant & Café — Aswan**
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Nubian Dreams Restaurant & Café — Aswan
 - **Tipo/localização:** restaurante/café egípcio-núbio na Ilha Elefantina, perto da balsa pública.
 - **Menu:** perfil núbio/egípcio indicado por listagens e relatos; pratos individuais e preços não confirmados.
 - **Pagamento/horários:** não encontrados em fonte primária; confirmar última balsa e retorno antes de atravessar.
 - **Imagem:** [consultar galeria de fotos](https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html). Não incorporada por direitos de reutilização não identificados.
+
+
+
+</article>
 
 **Política visual e factual:** foi possível incorporar uma fotografia de arquivo licenciada do Abou Tarek (2007), identificada como histórica e não como fachada atual. Para Sofra e Nubian Dreams, as fotografias encontradas em diretórios, redes sociais e plataformas de avaliação não foram reproduzidas porque a licença não estava claramente aberta; links de consulta não equivalem a autorização. Fotografias de pratos não são usadas como prova de que um restaurante específico oferece aquele item.
 
