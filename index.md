@@ -14,9 +14,9 @@ O [Atlas Pessoal de Viagens]({{ '/atlas/' | relative_url }}) apresenta o estado 
 
 ## Roteiros individuais
 
-{% assign trip_pages = site.pages | where_exp: "page", "page.trip_id != nil" | sort: "trip_id" %}
+{% assign trip_pages = site.pages | where_exp: "page", "page.id != nil" | sort: "id" %}
 {% for trip in trip_pages %}
-- [Viagem {{ trip.trip_id }} — {{ trip.trip_name }}]({{ trip.url | relative_url }})
+- [Viagem {{ trip.id }} — {{ trip.name }}]({{ trip.url | relative_url }})
 {% endfor %}
 
 ## Como interpretar o planejamento
