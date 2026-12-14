@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 1.2  
+**Versão:** 1.3  
 **Projeto:** Planejador de Viagens  
 **Escopo:** arquitetura da informação, hierarquia editorial, componentes de apresentação, navegação e experiência de leitura dos roteiros e da página inicial.
 
@@ -407,8 +407,8 @@ O conjunto de campos a seguir é uma proposta de contrato de dados para a implem
 
 | Campo | Finalidade | Regra |
 |---|---|---|
-| `trip_id` | Identificador interno | Não destacar visualmente |
-| `trip_name` | Nome editorial | Obrigatório |
+| `id` | Identificador interno | Não destacar visualmente |
+| `name` | Nome editorial | Obrigatório |
 | `region` | Macrorregião geográfica principal | Usar vocabulário controlado definido nesta seção |
 | `countries` | Países do roteiro | Lista de nomes de países efetivamente incluídos, na ordem geográfica do percurso |
 | `status` | Estado da viagem | Fonte oficial no próprio arquivo; usar vocabulário normalizado |
@@ -435,7 +435,7 @@ O conjunto de campos a seguir é uma proposta de contrato de dados para a implem
 - `season` representa a janela principal recomendada. Períodos alternativos e suas ressalvas continuam no conteúdo do roteiro.
 - Campos opcionais sem valor devem ser omitidos, não preenchidos com estimativas ou textos provisórios.
 
-O parser do repositório mantém `trip_id` e `trip_name` como obrigatórios, aceita os demais campos de forma gradual e valida tipos, valores conhecidos, estado e limite de duração. O front matter usa strings entre aspas duplas, inteiros e listas inline; os arquivos antigos com apenas os dois campos obrigatórios continuam válidos durante a migração.
+O parser do repositório mantém `id` e `name` como obrigatórios, aceita os demais campos de forma gradual e valida tipos, valores conhecidos, estado e limite de duração. O front matter usa strings entre aspas duplas, inteiros e listas inline; os arquivos antigos com apenas os dois campos obrigatórios continuam válidos durante a migração.
 
 Os campos não devem ser preenchidos em massa antes de validar a fonte de cada valor e o comportamento do gerador da home.
 
@@ -622,6 +622,7 @@ Não aplicar uma migração em massa de metadados antes de validar o contrato de
 - **1.0 — 14/12/2026:** criação da Skill; definida a direção híbrida editorial com navegação funcional; estabelecida a hierarquia visual com nome da viagem como protagonista e ID como identificador técnico; definidos arquitetura da home, componentes editoriais, apresentação por estágio, metadados conceituais, responsividade, acessibilidade, processo de manutenção e piloto Adriático e Bálcãs Ocidentais.
 - **1.1 — 14/12/2026:** definida a alternativa B, com metadados individuais como fonte oficial dos estados e da apresentação; revisada a função da home como principal interface de descoberta; estabelecida nova taxonomia de estados; separadas apresentação editorial e metodologia de planejamento; preservados os quatro blocos dos roteiros; incluídos `start_city`, `end_city`, `duration_days` e metadados de crédito/licença de capa; definido o índice de completude como indicador independente do estado; acrescentados requisitos de contagem, estado vazio e limpeza de filtros.
 - **1.2 — 14/12/2026:** validado o contrato de metadados com o roteiro 14; definidos vocabulário de macrorregiões, tipos e semântica dos campos; estabelecida compatibilidade gradual com roteiros ainda sem metadados; ajustado o parser e acrescentados testes de validação; confirmada a reutilização do gerador atual de completude, sem campo manual duplicado.
+- **1.3 — 14/12/2026:** simplificados os campos de identificação de `trip_id`/`trip_name` para `id`/`name`; alinhados parser, testes, roteiro-piloto e índices Jekyll.
 
 ---
 
