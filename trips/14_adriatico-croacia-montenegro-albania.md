@@ -269,6 +269,8 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 
 ### 9. Atrações por cidade ou região
 
+O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atrações destacadas. A prioridade é editorial e não equivale a reserva. Campos operacionais não presentes nas fontes atuais ficam identificados como pendentes; a fotografia não comprova horários, tarifas, acessibilidade ou condições de acesso.
+
 #### Praça Skanderbeg — Tirana
 
 ![Praça Skanderbeg, centro cívico de Tirana](https://commons.wikimedia.org/wiki/Special:FilePath/Tirana_Skanderbeg_Square.png?width=960)
@@ -276,6 +278,13 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 **Contexto:** Centro cívico e ponto de orientação para o núcleo histórico da capital albanesa.
 
 *A praça principal de Tirana organiza a etapa urbana inicial da rota — fotografia de Albnext, [origem](https://commons.wikimedia.org/wiki/File:Tirana_Skanderbeg_Square.png), licença CC0 1.0. Consulta: 12/12/2026.*
+
+> **Categoria:** Paisagem urbana / patrimônio.
+> **Prioridade editorial:** destaque visual do roteiro; a classificação final deve considerar a relevância para a cidade e o tempo disponível, sem transformar a galeria em reserva.
+> **Localização:** região indicada no título e na descrição existente; endereço e percurso porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar a distribuição diária e a seção de transportes; não estimados a partir da fotografia.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não consolidados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** manter as referências contextuais já citadas no roteiro; os créditos fotográficos não substituem fontes operacionais.
 
 #### Ponte do Dragão — Ljubljana
 
@@ -285,6 +294,13 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 
 *A Ponte do Dragão é um marco arquitetônico do centro de Ljubljana — fotografia de JRodSilva, [origem](https://commons.wikimedia.org/wiki/File:Ljubljana_Dragon_Bridge.jpg), licença CC BY-SA 4.0 para a fotografia; a escultura representada é indicada como domínio público. Consulta: 12/12/2026.*
 
+> **Categoria:** Paisagem urbana / patrimônio.
+> **Prioridade editorial:** destaque visual do roteiro; a classificação final deve considerar a relevância para a cidade e o tempo disponível, sem transformar a galeria em reserva.
+> **Localização:** região indicada no título e na descrição existente; endereço e percurso porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar a distribuição diária e a seção de transportes; não estimados a partir da fotografia.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não consolidados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** manter as referências contextuais já citadas no roteiro; os créditos fotográficos não substituem fontes operacionais.
+
 #### Riva de Split
 
 ![Passeio marítimo Riva, em Split, Croácia](https://commons.wikimedia.org/wiki/Special:FilePath/Split_Riva.jpg?width=960)
@@ -292,6 +308,13 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 **Contexto:** Passeio marítimo e eixo de ligação entre o porto e o centro histórico; visita urbana a pé.
 
 *A Riva representa a frente marítima e o centro histórico de Split — fotografia de Zvone00, [origem](https://commons.wikimedia.org/wiki/File:Split_Riva.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+> **Categoria:** Paisagem urbana / patrimônio.
+> **Prioridade editorial:** destaque visual do roteiro; a classificação final deve considerar a relevância para a cidade e o tempo disponível, sem transformar a galeria em reserva.
+> **Localização:** região indicada no título e na descrição existente; endereço e percurso porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar a distribuição diária e a seção de transportes; não estimados a partir da fotografia.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não consolidados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** manter as referências contextuais já citadas no roteiro; os créditos fotográficos não substituem fontes operacionais.
 
 
 
@@ -355,6 +378,8 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 
 ### 10. Gastronomia e culinária local
 
+As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurante será separada e só será criada quando houver prova recente do item no menu e imagem pertinente com direitos de uso identificados.
+
 #### Ćevapi — Bálcãs
 
 ![Ćevapi, grelhados de carne populares nos Bálcãs](https://commons.wikimedia.org/wiki/Special:FilePath/Ćevapi.jpg?width=960)
@@ -363,6 +388,20 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 
 *Imagem ilustrativa de ćevapi, encontrados em diferentes países dos Bálcãs — fotografia de Misalalic, [origem](https://commons.wikimedia.org/wiki/File:Ćevapi.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
+**Nome e tipo:** ćevapi / ćevapčići — pequenos rolos de carne moída grelhada, populares em vários países dos Bálcãs; especialidade regional compartilhada, não exclusiva de um país.
+
+**Ingredientes tradicionais:** carne bovina e/ou ovina, sal e temperos; servidos com pão (somun/lepinja), cebola e, em algumas regiões, kajmak ou ajvar. A composição varia.
+
+**Preparo/sabor/textura:** grelhados em fogo alto, com exterior tostado e interior suculento; sabor de carne e especiarias.
+
+**Momento/sazonalidade:** refeição informal, almoço ou jantar, durante o ano.
+
+**Alergênicos/cuidados:** pão contém glúten; acompanhamentos podem conter leite. Confirmar composição e grelha compartilhada.
+
+**Onde provar:** casas de grelhados e restaurantes balcânicos nas cidades da rota; nenhum menu de estabelecimento específico confirmado. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** a ficha atual não possui fonte única comparativa para todos os países; consultar as fontes nacionais listadas abaixo e confirmar a variante local.
+
 #### Risoto negro — Croácia
 
 ![Risoto negro croata preparado com tinta de lula](https://commons.wikimedia.org/wiki/Special:FilePath/Black_Risotto.jpg?width=960)
@@ -370,6 +409,20 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 **Contexto:** Arroz preparado com tinta de lula, associado à cozinha costeira croata.
 
 *Imagem ilustrativa de risoto negro com tinta de lula, associado à cozinha costeira croata — fotografia de Sumit Surai, [origem](https://commons.wikimedia.org/wiki/File:Black_Risotto.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+**Nome e tipo:** crni rižot — risoto escuro com tinta de lula ou sépia, associado à cozinha costeira croata e do Adriático.
+
+**Ingredientes tradicionais:** arroz, tinta de lula/sépia, frutos do mar, cebola, alho, azeite e caldo; algumas versões usam vinho e queijo, outras não.
+
+**Preparo/sabor/textura:** arroz cozido lentamente no caldo com tinta, textura cremosa e sabor marinho intenso.
+
+**Momento/sazonalidade:** almoço ou jantar, especialmente em áreas costeiras; disponibilidade depende de pesca e oferta do restaurante.
+
+**Alergênicos/cuidados:** moluscos e, conforme a receita, crustáceos, peixe e sulfitos; confirmar caldo e contaminação cruzada.
+
+**Onde provar:** restaurantes costeiros na Croácia; nenhum menu de estabelecimento específico confirmado. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** [Croatia — Dalmatian cuisine](https://visitvis.croatia.hr/en-gb/food-and-drink/dalmatia-split).
 
 
 
@@ -382,6 +435,16 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 - **Ljubljana:** kranjska klobasa, štruklji, jota e potica; a cidade reúne pratos de diferentes regiões eslovenas. [Visit Ljubljana — Slovenian cuisine](https://www.visitljubljana.com/en/visitors/food-and-drink/slovenian-cuisine).
 - **Veneza:** cicchetti, baccalà mantecato, sarde in saor, risi e bisi e fegato alla veneziana; cicchetti são pequenas porções de balcão em bacari. [Venezia Unica — Venice and its food](https://www.veneziaunica.it/en/sustainable-venice/detourism/venice-and-its-food).
 - **Nota prática:** a cozinha costeira depende de pescado e sazonalidade; perguntar origem e preço por peso antes de pedir peixe/frutos do mar. Verificar alergênicos, especialmente peixe, crustáceos, moluscos, laticínios e frutos secos.
+#### Auditoria das imagens de restaurantes e gastronomia
+
+As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou bebidas**, não fotografias de fachadas, interiores ou ambientes de restaurantes. Portanto, não devem ser usadas como imagem de um estabelecimento nem como prova de que ele serve o prato hoje. A avaliação por imagem é:
+
+| Imagem atual | O que representa | Decisão editorial |
+|---|---|---|
+| Ćevapi | Fotografia de prato balcânico; não identifica cidade ou restaurante específico | Manter como imagem regional, sem atribuição exclusiva |
+| Risoto negro | Fotografia do prato; não identifica restaurante nem confirma receita de um estabelecimento | Manter como imagem culinária |
+
+**Estabelecimentos:** esta versão não inclui fotografias de restaurantes porque ainda não há, para os locais citados, uma combinação validada de estabelecimento específico, evidência recente do prato no menu e imagem com licença/condição de uso clara. Quando a fonte oficial tiver fotografia, mas os direitos de reprodução não estiverem claros, manteremos link para a página e não copiaremos a imagem. Nenhuma sugestão equivale a reserva.
 
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
