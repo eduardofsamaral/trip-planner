@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 1.6  
+**Versão:** 1.7  
 **Projeto:** Planejador de Viagens  
 **Escopo:** arquitetura da informação, hierarquia editorial, componentes de apresentação, navegação e experiência de leitura dos roteiros e da página inicial.
 
@@ -217,9 +217,11 @@ Não criar links para seções inexistentes. Ao renomear títulos ou reorganizar
 
 ### 5.3 Capa e apresentação
 
+A apresentação visual é o conjunto de elementos que introduz a viagem: nome editorial, contexto geográfico, resumo, estado, informações rápidas e composição visual. A galeria de abertura é um componente específico desse conjunto — não é sinônimo da apresentação inteira. As fichas de atrações, gastronomia e estabelecimentos pertencem ao conteúdo editorial posterior, não à capa.
+
 A capa deve conter:
 - nome editorial da viagem;
-- imagem ou galeria representativa;
+- composição visual representativa, com galeria quando houver imagens suficientes e validadas;
 - região e países confirmados;
 - resumo conciso;
 - estado do planejamento;
@@ -332,13 +334,17 @@ A implementação atual usa componentes simples em Jekyll/Minima, Markdown, HTML
 - `assets/js/trip-catalog.js` aprimora a interação sem esconder os cartões estáticos: se JavaScript estiver indisponível, os links para todos os roteiros continuam acessíveis.
 - Os indicadores da home são derivados dos metadados vigentes. Não manter contagens manuais nem duplicar os estados no Atlas.
 
-### 6.1 Galeria de abertura dos roteiros
+### 6.12 Galeria de abertura dos roteiros
 
-Quando o roteiro tiver três ou quatro imagens representativas e licenciadas, apresentá-las como uma galeria editorial em mosaico, não como imagens Markdown soltas em sequência. Cada imagem deve permanecer em elemento próprio, com texto alternativo, legenda curta, crédito do autor, licença e link para a página de origem. A primeira imagem pode receber maior área visual; as demais complementam o conjunto. A composição deve se reorganizar em telas pequenas sem cortes que eliminem o assunto principal.
+Quando o roteiro tiver três ou quatro imagens representativas e licenciadas, apresentá-las como uma galeria editorial em mosaico usando o componente compartilhado `.trip-gallery`. A estrutura e o comportamento responsivo devem ser os mesmos em todos os roteiros; variam apenas as imagens, legendas e a identidade do destino. Não criar uma composição diferente por roteiro sem justificativa funcional aprovada.
+
+Cada imagem deve permanecer em elemento próprio (`figure`), com texto alternativo descritivo, legenda curta, crédito do autor, licença e link para a página de origem. A primeira imagem pode receber maior área visual; as demais complementam o conjunto. A composição deve se reorganizar em telas pequenas sem cortes que eliminem o assunto principal. Usar `loading="eager"` na imagem principal quando estiver no primeiro bloco visível e carregamento tardio nas imagens secundárias.
+
+Se houver apenas uma ou duas imagens válidas, não fabricar quantidade: usar uma composição compacta coerente e registrar a ausência das demais. Se não houver imagens validadas, aplicar o fallback neutro definido no Padrão Visual Compartilhado.
 
 As imagens continuam no documento-fonte: a mudança é de estrutura e apresentação, não de descarte de conteúdo. Não substituir a galeria por uma imagem única genérica nem remover créditos para simplificar a marcação.
 
-### 6.2 Hierarquia de títulos em catálogos
+### 6.13 Hierarquia de títulos em catálogos
 
 Nas seções de atrações e gastronomia, o título principal da seção já informa a categoria. As subdivisões devem usar somente o nome da cidade ou região, sem sufixos repetitivos como “— atrações” ou “— gastronomia e onde experimentar”. O título da cidade/região deve ter destaque próprio; cada atração, prato, bebida ou estabelecimento deve aparecer em nível tipográfico inferior, dentro de sua ficha visual. Manter uma seção separada para restaurantes e estabelecimentos, sem misturar suas fichas às fichas dos pratos.
 
