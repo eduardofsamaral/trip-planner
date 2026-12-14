@@ -22,16 +22,16 @@ class FrontmatterTests(unittest.TestCase):
 
     def test_parse_extended_trip_metadata_with_typed_values(self):
         metadata, _ = dashboard.parse_frontmatter(
-            '---\\n'
-            'trip_id: "14"\\n'
-            'trip_name: "Adriático e Bálcãs"\\n'
-            'region: "Europa"\\n'
-            'countries: ["Albânia", "Montenegro", "Croácia"]\\n'
-            'status: "em_planejamento"\\n'
-            'duration_nights: 19\\n'
-            'start_city: "Recife"\\n'
-            'end_city: "Recife"\\n'
-            '---\\n# Roteiro\\n'
+            '---\n'
+            'trip_id: "14"\n'
+            'trip_name: "Adriático e Bálcãs"\n'
+            'region: "Europa"\n'
+            'countries: ["Albânia", "Montenegro", "Croácia"]\n'
+            'status: "em_planejamento"\n'
+            'duration_nights: 19\n'
+            'start_city: "Recife"\n'
+            'end_city: "Recife"\n'
+            '---\n# Roteiro\n'
         )
         self.assertEqual(metadata["region"], "Europa")
         self.assertEqual(metadata["countries"], ["Albânia", "Montenegro", "Croácia"])
@@ -43,24 +43,24 @@ class FrontmatterTests(unittest.TestCase):
     def test_reject_unknown_metadata_field(self):
         with self.assertRaisesRegex(ValueError, "não reconhecido"):
             dashboard.parse_frontmatter(
-                '---\\ntrip_id: "01"\\ntrip_name: "China"\\nunknown: "x"\\n---\\n'
+                '---\ntrip_id: "01"\ntrip_name: "China"\nunknown: "x"\n---\n'
             )
 
     def test_reject_unknown_status_and_over_limit_duration(self):
         with self.assertRaisesRegex(ValueError, "status não reconhecido"):
             dashboard.parse_frontmatter(
-                '---\\ntrip_id: "01"\\ntrip_name: "China"\\nstatus: "desejado"\\n---\\n'
+                '---\ntrip_id: "01"\ntrip_name: "China"\nstatus: "desejado"\n---\n'
             )
         with self.assertRaisesRegex(ValueError, "30 dias"):
             dashboard.parse_frontmatter(
-                '---\\ntrip_id: "01"\\ntrip_name: "China"\\nduration_days: 31\\n---\\n'
+                '---\ntrip_id: "01"\ntrip_name: "China"\nduration_days: 31\n---\n'
             )
 
     def test_cover_image_requires_visible_credit_and_license_metadata(self):
         with self.assertRaisesRegex(ValueError, "cover_alt é obrigatório"):
             dashboard.parse_frontmatter(
-                '---\\ntrip_id: "01"\\ntrip_name: "China"\\n'
-                'cover_image: "https://example.com/image.jpg"\\n---\\n'
+                '---\ntrip_id: "01"\ntrip_name: "China"\n'
+                'cover_image: "https://example.com/image.jpg"\n---\n'
             )
 
 
