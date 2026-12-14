@@ -429,9 +429,31 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 | Trofie al pesto | Fotografia de prato; não identifica restaurante da Ligúria | Manter como imagem culinária |
 | Bolo Floresta Negra | Fotografia de sobremesa; não identifica confeitaria | Manter como imagem culinária |
 
-**Estabelecimentos:** esta versão não inclui fotografias de restaurantes porque ainda não há, para os locais citados, uma combinação validada de estabelecimento específico, evidência recente do prato no menu e imagem com licença/condição de uso clara. Quando a fonte oficial tiver fotografia, mas os direitos de reprodução não estiverem claros, manteremos link para a página e não copiaremos a imagem. Nenhuma sugestão equivale a reserva.
+**Auditoria atualizada:** abaixo estão separados os estabelecimentos com menu comprovado. As fotografias incorporadas são de estabelecimentos identificados e têm licença aberta; quando a imagem oficial não possui licença de reutilização clara, o documento oferece o link para a página original, sem copiar a imagem.
 
-### 11. Atrações por modalidade de acesso e excursões específicas
+#
+
+#### Estabelecimentos com menu identificado
+
+##### Ristorante da Luca — Vernazza, Cinque Terre
+<text-placeholder />
+
+- **Especialidade confirmada:** trofie de massa fresca com pesto feito em casa; o menu oficial também lista pratos de peixe locais.
+- **Endereço:** Piazza Guglielmo Marconi, 16, Vernazza (SP).
+- **Horários publicados:** almoço e jantar, segunda a quinta e sábado/domingo, 12h–22h; fechado às sextas. A página informa reabertura em 01/03/2025; reconfirmar a operação para a data da viagem.
+- **Menu e fontes:** [menu oficial](https://ristorantelucavernazza.it/menu.php) e [contato/localização](https://ristorantelucavernazza.it/contatti.php), consulta em 13/12/2026.
+- **Imagem do estabelecimento:** a página oficial contém fotografias do restaurante, mas não foi localizada licença aberta para reprodução. Por isso, **não incorporar a imagem**; usar o link oficial para visualizar as fotografias.
+
+##### Café Schmidt — Freiburg im Breisgau
+![Fachada do Café Schmidt na Bertoldstraße, Freiburg](https://commons.wikimedia.org/wiki/Special:FilePath/Café_Schmidt_in_der_Freiburger_Bertoldstraße_19a-21.jpg?width=960)
+
+- **Especialidade confirmada:** Schwarzwälder Kirschtorte (bolo Floresta Negra); o próprio café apresenta a torta como destaque da casa.
+- **Endereço:** Bertoldstraße 19a, Freiburg im Breisgau.
+- **Horários publicados:** segunda a sábado, 9h–18h; confirmar antes da visita.
+- **Fonte do menu e dados do estabelecimento:** [Café Schmidt — site oficial](https://www.cafeschmidt.de/), consulta em 13/12/2026.
+- **Crédito da fotografia:** Andreas Schwarzkopf, 02/02/2020, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Café_Schmidt_in_der_Freiburger_Bertoldstraße_19a-21.jpg), CC BY-SA 4.0.
+
+## 11. Atrações por modalidade de acesso e excursões específicas
 
 #### Atrações por modalidade de acesso e excursões específicas (A–E)
 
