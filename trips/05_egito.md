@@ -1,6 +1,7 @@
 ---
 number: "05"
 title: "Egito"
+publication: "marked"
 region: "África"
 countries: ["Egito"]
 status: "em_planejamento"
@@ -9,6 +10,8 @@ duration_nights: 13
 start_city: "Recife"
 end_city: "Recife"
 ---
+
+<!-- PUBLIC:START -->
 
 # Viagem 5 — Egito: civilização do Nilo
 
@@ -75,6 +78,8 @@ end_city: "Recife"
 ![Templo de Philae em Aswan](https://commons.wikimedia.org/wiki/Special:FilePath/The_Philae_temple.jpg?width=960)
 
 **Créditos da galeria:** Giza — Ahmedalbadawy, CC BY-SA 4.0 ([origem](https://commons.wikimedia.org/wiki/File:Giza-Pyramids.jpg)); GEM — Slyronit, CC BY-SA 4.0 ([origem](https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_Facade.jpg)); Karnak — Ashrafkhfagh, CC BY-SA 4.0 ([origem](https://commons.wikimedia.org/wiki/File:Karnak_Temple_%2C_Luxor_%2C_Egypt.jpg)); Philae — Mohamed abdelzaher, CC BY-SA 4.0 ([origem](https://commons.wikimedia.org/wiki/File:The_Philae_temple.jpg)). Consultadas em 13/12/2026.
+
+<!-- PUBLIC:END -->
 
 ## Bloco A — Decidir se vale a pena
 
@@ -224,6 +229,8 @@ A sequência sugerida é Recife → Cairo/Gizé → Luxor → Aswan → Cairo (o
 ### Versão mais curta
 
 Com Cairo/Gizé e Luxor apenas, reservar aproximadamente 10–13 dias incluindo voos, conforme a malha aérea. Aswan e Abu Simbel são a extensão prioritária caso se queira aprofundar a experiência egípcia.
+
+<!-- PUBLIC:START -->
 
 ### 9. Atrações por cidade ou região
 
@@ -545,6 +552,8 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 
 **Fontes de contexto:** [Experience Egypt — culinária egípcia](https://www.experienceegypt.eg/files/Nile%20Valley-Eng.pdf); [EgyptTravel — pratos e cozinhas regionais](https://egypttravel.com/dining/); [Egyptian Streets — história do Abou Tarek](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/). Consulta: 13/12/2026.
 
+<!-- PUBLIC:END -->
+
 ### 11. Atrações por modalidade de acesso e excursões específicas
 Classificação aplicada apenas às atrações deste roteiro: **A** — transporte público e caminhada; **B** — transporte público com conexão ou último trecho local; **C** — excursão recomendada, mas não obrigatória; **D** — serviço especializado praticamente necessário; **E** — operação sazonal, clima, reserva ou horário condicionante. A classificação não substitui a validação de horários e segurança.
 
@@ -561,6 +570,8 @@ Classificação aplicada apenas às atrações deste roteiro: **A** — transpor
 | Aswan — passeio pelo Nilo e vilarejos núbios | C | Algumas partes podem ser feitas independentemente, mas dependem de barco e acesso local | Barqueiro/operador local com preço e retorno combinados | Meio dia; evitar aceitar transporte informal sem preço claro | Confirmar operador, duração, inclusões e ponto de retorno |
 | Abu Simbel desde Aswan — voo | E | Não é acesso terrestre autônomo; depende de voo sazonal e transfer local | Bilhete aéreo e transfer aeroporto–templos, reservados separadamente ou em pacote | Pode viabilizar visita no mesmo dia; voos de cerca de 45 min por trecho e permanência de aproximadamente 1h30–2h no sítio | Confirmar operação na data, ida e volta, bagagem, transfer, cancelamento e margem |
 | Abu Simbel desde Aswan — estrada | D | Não tratar como bate-volta independente | Excursão/transfer terrestre organizado; **somente com pernoite no destino** para cumprir a regra do projeto | Cerca de 280–300 km e 3–3h30 por sentido; a jornada de ida e volta no mesmo dia não atende ao limite de 3 h | Confirmar operador, condições da estrada, checkpoints, passaporte, hospedagem e retorno |
+
+<!-- PUBLIC:START -->
 
 ## Bloco C — Transformar em roteiro executável
 
@@ -679,6 +690,8 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 
 **Canais para reconferir antes de reservar:** [Egyptian National Railways](https://enr.gov.eg/), [portal de reservas ENR](https://obs.enr.gov.eg/o-city/obs/enr/railway/en/home), [Abela Trains — sleeper train](https://abelatrains.com/), [Seat 61 — referência sobre trens Cairo–Luxor–Aswan](https://www.seat61.com/cairo-to-luxor-and-aswan-by-sleeper-train.htm). As referências de terceiros servem para planejamento; prevalecem horários, regras e instruções oficiais vigentes.
 
+<!-- PUBLIC:END -->
+
 ### 15. Orçamento detalhado e premissas
 
 #### Orçamento individual — Egito
@@ -760,6 +773,8 @@ A diferença estimada é pequena diante da incerteza das tarifas futuras e da so
 - **Recomendação:** conservar março–abril/2027 como base orçamentária e reavaliar a janela antes da compra, quando horários e tarifas aplicáveis estiverem publicados. Não há evidência suficiente para afirmar que uma janela será substancialmente mais barata.
 
 > Todos os valores de 2027 são estimativas modeladas com referências observadas em dezembro de 2026; as faixas foram mantidas como provisões de planejamento, sem aplicar desconto automático por antecipação de um ano. Não são cotações, disponibilidade ou reservas. Reconfirmar tarifas, horários, câmbio, regras de entrada, alertas de segurança e operação de transportes antes de qualquer compra.
+
+<!-- PUBLIC:START -->
 
 ## Bloco D — Preparar e controlar
 
@@ -849,6 +864,8 @@ Confirmar números e avisos oficiais antes da partida. Evitar áreas de fronteir
 - [Abou Tarek — endereço e perfil do estabelecimento](https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304) e [história da casa e do koshari](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/).
 - Imagens gastronômicas: [ful e falafel — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Fool_and_falafel.jpg); [café da manhã núbio em Gharb Soheil — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil,_Arti_ka_Hotel_%26_Restaurant,_Aswan_at_7_September_2021.jpg); [fachada de arquivo do Abou Tarek — CC BY 2.0](https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Cairo,_Abou_Tarek_restourant.jpg).
 - Licenças das imagens da galeria e atrações: [Giza — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Giza-Pyramids.jpg); [GEM — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_Facade.jpg); [Karnak — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Karnak_Temple_%2C_Luxor_%2C_Egypt.jpg); [Philae — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:The_Philae_temple.jpg); [Koshari — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg).
+
+<!-- PUBLIC:END -->
 
 ### 19. Pendências, alternativas e decisões
 
