@@ -941,7 +941,7 @@ Controle interno de cobertura fotográfica. “Imagem individual” significa qu
 | Atração | Cidadela de Saladino e Cairo histórico | Imagem individual da Mesquita de Muhammad Ali; CC BY-SA 3.0 | Manter; a imagem representa a mesquita, não todo o Cairo histórico |
 | Atração | Karnak | Imagem individual; crédito e CC BY-SA 3.0 registrados | Manter; conferir acesso ao arquivo |
 | Atração | Templo de Luxor | Imagem individual; CC BY-SA 4.0 | Manter |
-| Atração | Vale dos Reis e Templo de Hatshepsut | Sem imagem individual | Preferir imagem que represente o Vale ou a composição conjunta; uma foto só de Hatshepsut não representa as tumbas do Vale |
+| Atração | Vale dos Reis e Templo de Hatshepsut | Duas imagens individuais: panorama do Vale (Gary Todd, CC0 1.0) e templo de Hatshepsut (David Berkowitz, CC BY 2.0) | Manter; as imagens distinguem a paisagem da necrópole e o templo; não mostram interiores de tumbas |
 | Atração | Templo de Philae | Imagem individual; crédito e CC BY-SA 4.0 registrados | Manter; conferir acesso ao arquivo |
 | Atração | Abu Simbel | Imagem individual; crédito e CC BY 2.0 registrados | Manter; conferir se mostra os dois templos ou identificar precisamente o enquadramento |
 | Gastronomia | Koshari | Imagem individual; CC BY-SA 4.0 | Manter |
@@ -949,12 +949,12 @@ Controle interno de cobertura fotográfica. “Imagem individual” significa qu
 | Gastronomia | Molokhia e fatta | Imagem individual de molokhia; CC0 | Manter com legenda explícita: não representa a fatta |
 | Gastronomia | Hamam mahshi | Imagem individual; CC BY 2.0 | Manter |
 | Gastronomia | Culinária núbia e pão gourrasa | Imagem regional de café da manhã em Gharb Soheil; CC BY-SA 4.0 | Manter com ressalva já registrada: não representa restaurante específico nem prato único |
-| Gastronomia | Karkadeh | Sem imagem individual | Pesquisar imagem de bebida de hibisco; validar licença e se é karkadeh |
+| Gastronomia | Karkadeh | Imagem individual; Steven Sun, CC BY-SA 4.0 | Manter; imagem identificada como chá de karkadeh/hibisco |
 | Restaurante | Koshary Abou Tarek | Imagem individual de arquivo, 2007; CC BY 2.0 | Manter apenas como registro histórico, não como fachada atual |
-| Restaurante | Sofra Restaurant & Café | Sem imagem individual | Candidato encontrado em página editorial, mas licença não identificada; não incorporar |
-| Restaurante | Nubian Dreams Restaurant & Café | Sem imagem individual | Candidato de fotografia na página Tripadvisor; licença de reutilização não identificada; não incorporar |
+| Restaurante | Sofra Restaurant & Café | Sem imagem individual; encontrada foto da fachada em blog de viagem, sem licença de reutilização declarada | Não incorporar sem autorização; imagem serve apenas como referência de identificação |
+| Restaurante | Nubian Dreams Restaurant & Café | Sem imagem individual; encontrados registros de ambiente e mesa no Tripadvisor e em blog de viagem, sem licença de reutilização declarada | Não incorporar sem autorização; imagens servem apenas como referência de identificação |
 
-**Pendências prioritárias:** uma atração sem foto (Vale dos Reis e Hatshepsut), uma ficha gastronômica sem foto (Karkadeh) e dois restaurantes sem fotografia reutilizável. A fotografia de restaurante deve mostrar o próprio estabelecimento; imagem de comida ou de ambiente genérico não substitui essa evidência.
+**Pendências prioritárias:** nenhuma atração ou ficha gastronômica sem imagem individual nesta rodada; dois restaurantes continuam sem fotografia reutilizável validada. A fotografia de restaurante deve mostrar o próprio estabelecimento; imagem de comida ou de ambiente genérico não substitui essa evidência.
 
 **Candidatos pesquisados, ainda não incorporados:** Saqqara — [Richard Mortel, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Step_Pyramid_of_Djoser,_ca._2700_BCE;_Saqqara.jpg); Cidadela — [imagem na Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A-_%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A.jpg) — confirmar licença na página antes de uso. Não incorporar imagens de resultados editoriais, Pinterest ou Tripadvisor sem licença explícita.
 
