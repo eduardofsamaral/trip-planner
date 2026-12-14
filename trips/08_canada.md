@@ -7,6 +7,12 @@ status: "planejada"
 season: "Outono de 2027"
 duration_nights: 16
 start_city: "Recife"
+cover_image: "https://commons.wikimedia.org/wiki/Special:FilePath/Montreal,_Quebec_skyline.jpg?width=1200"
+cover_alt: "Panorama urbano de Montreal, no Quebec"
+cover_credit: "Quintin Soloviev"
+cover_source: "https://commons.wikimedia.org/wiki/File:Montreal,_Quebec_skyline.jpg"
+cover_license: "CC BY 4.0"
+summary: "Montreal, Quebec City, Ottawa e Toronto, com Niagara Falls como bate-volta desde Toronto."
 end_city: "Recife"
 ---
 
@@ -240,6 +246,8 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 
 O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atrações destacadas. A prioridade é editorial e não equivale a reserva. Campos operacionais não presentes nas fontes atuais ficam identificados como pendentes; a fotografia não comprova horários, tarifas, acessibilidade ou condições de acesso.
 
+<article class="experience-card" markdown="1">
+
 #### Château Frontenac — Quebec City
 
 ![Château Frontenac visto das muralhas de Quebec City](https://commons.wikimedia.org/wiki/Special:FilePath/Chateau_Frontenac_seen_from_the_ramparts_of_Quebec_City.jpg?width=960)
@@ -255,6 +263,9 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 > **Preço e estado:** exterior e mirantes públicos não exigem ingresso; acesso ao interior depende das áreas abertas ao público, consumo em restaurante/bar ou visita guiada contratada.
 > **Reserva e acesso:** para conhecer espaços internos, reservar restaurante ou experiência apropriada; não presumir circulação livre pelo hotel.
 > **Fonte factual:** [Fairmont — localização](https://www.fairmont.com/en/hotels/quebec-city/fairmont-le-chateau-frontenac/location-contact.html); [Visit Québec City — como visitar](https://www.quebec-cite.com/en/what-to-do-quebec-city/tour-chateau-frontenac); consulta em 13/12/2026.
+
+
+</article><article class="experience-card" markdown="1">
 
 #### Parliament Hill — Ottawa
 
@@ -272,6 +283,9 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 > **Horário e operação:** visitas dependem da atividade parlamentar. O Centre Block permanece em obras/fechado ao público; tours ocorrem no West Block, Senate of Canada Building e East Block, conforme programação.
 > **Acessibilidade e segurança:** o West Block foi reabilitado como espaço acessível; todos os visitantes passam por triagem de segurança.
 > **Fonte factual:** [Ottawa Tourism — tours gratuitos e programação](https://ottawatourism.ca/en/ottawa-insider/parliament-hill-free-tours-and-programming); consulta em 13/12/2026.
+
+
+</article><article class="experience-card" markdown="1">
 
 #### Vieux-Port de Montreal
 
@@ -292,6 +306,8 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 
 
 
+
+</article>
 #### Índice de cidades e regiões
 
 - [4A. Montreal](#4a-montreal)
@@ -335,6 +351,8 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 
 As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurante será separada e só será criada quando houver prova recente do item no menu e imagem pertinente com direitos de uso identificados.
 
+<article class="experience-card" markdown="1">
+
 #### Poutine — Quebec
 
 ![Poutine clássica de Montreal](https://commons.wikimedia.org/wiki/Special:FilePath/MontrealPoutine.jpg?width=960)
@@ -356,6 +374,9 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 **Onde provar:** Montreal e outras cidades de Quebec; a foto foi feita no Patati Patata, mas isso não confirma menu atual nem constitui recomendação do local. **Preço/pagamento/reserva:** não pesquisados.
 
 **Fonte culinária:** [Tourisme Montréal — Musts for foodies](https://www.mtl.org/en/experience/musts-for-foodies-visiting-montreal).
+
+
+</article><article class="experience-card" markdown="1">
 
 #### Torta de carne franco-canadense
 
@@ -399,6 +420,8 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 - **Toronto:** peameal bacon sandwich, butter tart e patties jamaicanos; poutine e bagels de Montreal são encontrados na cidade, mas não são originalmente torontonianos. [Toronto Tourism — Toronto classic foods](https://www.torontotourism.org/toronto-classic-foods/).
 - **Niagara Falls:** vinhos de Niagara, icewine e pratos com ingredientes locais; a degustação em vinícola é opcional e depende de agenda e transporte, sem estar incluída automaticamente no orçamento.
 - **Nota prática:** identificar alergênicos e ingredientes em menus; verificar se taxas e gorjetas estão incluídas no preço exibido e considerar impostos locais no orçamento.
+
+</article>
 #### Auditoria das imagens de restaurantes e gastronomia
 
 As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou bebidas**, não fotografias de fachadas, interiores ou ambientes de restaurantes. Portanto, não devem ser usadas como imagem de um estabelecimento nem como prova de que ele serve o prato hoje. A avaliação por imagem é:
@@ -413,6 +436,8 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 #### Estabelecimentos com menu identificado
 
+<article class="experience-card" markdown="1">
+
 ##### La Banquise — Montreal
 ![Fachada do restaurante La Banquise, Montreal](https://commons.wikimedia.org/wiki/Special:FilePath/LaBanquise.jpg?width=960)
 
@@ -423,6 +448,9 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 - **Fonte:** [Tourisme Montréal — La Banquise](https://www.mtl.org/en/what-to-do/food/la-banquise), consulta em 13/12/2026.
 - **Crédito da fotografia:** Andy Liang, 30/08/2008, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LaBanquise.jpg), CC BY-SA 2.0. Fotografia histórica do estabelecimento.
 
+
+</article><article class="experience-card" markdown="1">
+
 ##### Aux Anciens Canadiens — Quebec City
 ![Interior do restaurante Aux Anciens Canadiens, Quebec City](https://commons.wikimedia.org/wiki/Special:FilePath/Aux_Anciens_Canadiens_interior_2026.jpg?width=960)
 
@@ -432,6 +460,8 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 - **Fontes:** [menu oficial](https://auxancienscanadiens.qc.ca/menu-formule.htm) e [ficha turística de Québec City](https://www.quebec-cite.com/en/businesses/aux-anciens-canadiens), consulta em 13/12/2026.
 - **Crédito da fotografia:** Canmenwalker, 2026, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aux_Anciens_Canadiens_interior_2026.jpg), CC BY 4.0.
 
+
+</article>
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
 #### Atrações por modalidade de acesso e excursões específicas
