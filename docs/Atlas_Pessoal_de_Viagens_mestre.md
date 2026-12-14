@@ -10,7 +10,7 @@ permalink: /atlas/
 
 O Atlas é a visão geral do projeto. Deve permitir identificar rapidamente **quais viagens existem, em que estado estão, quais decisões estruturais estão vigentes e onde consultar os detalhes**.
 
-> **Não é um segundo roteiro nem um manual de planejamento.** Regras gerais ficam na [Skill de Planejamento](./Skill_Planejamento_Inteligente_de_Viagens.md); detalhes de cada destino ficam exclusivamente no respectivo [documento individual](../trips/). O Atlas mantém apenas resumos para navegação e continuidade.
+> **Não é um segundo roteiro nem um manual de planejamento.** Regras gerais ficam na [Skill de Planejamento](./Skill_Planejamento_Inteligente_de_Viagens.md); detalhes de cada destino ficam exclusivamente no respectivo [documento individual](../roteiros.md). O Atlas mantém apenas resumos para navegação e continuidade.
 
 ## Parâmetros gerais vigentes
 
@@ -36,20 +36,20 @@ Os resumos abaixo servem apenas para localizar o roteiro e recuperar seu estado 
 
 | Nº | Viagem / foco | Estado atual e decisões de referência | Documento |
 |---:|---|---|---|
-| 01 | China — história, natureza e paisagens | Em pesquisa. Rota em desenvolvimento; Zhangjiajie/Furong antecedem Chongqing, que é a saída internacional preferencial em estudo. Alternativas por Hong Kong/Macau e Shanghai não integram automaticamente a rota-base. | [China](../trips/01_china.md) |
-| 02 | Japão — história e cultura tradicional | Em pesquisa. Outono/2027 é a janela principal escolhida; 19 noites no Japão como referência, com uma noite em Nagoya. Sakura permanece como material de referência para possível viagem futura. | [Japão](../trips/02_japao.md) |
-| 03 | Dolomitas, Cinque Terre, Suíça e Floresta Negra | Em desenvolvimento. 18 noites-base; setembro/2027 como janela principal. Florença permanece etapa intermediária em estudo. Aeroportos de entrada/saída e duração porta a porta precisam de validação final. | [Europa — Alpes e Floresta Negra](../trips/03_dolomitas-cinque-terre-suica-floresta-negra.md) |
-| 04 | Aurora Boreal — Oslo, Tromsø, Islândia e Lapônia | Em desenvolvimento. Janela principal recomendada: fim de fevereiro/início de março de 2028 (referência flexível 20/02–10/03, não datas confirmadas). Agrupamento: Recife → Oslo → Tromsø → Reykjavík (Islândia) → Helsinki → Rovaniemi (Lapônia finlandesa) → Helsinki → Recife. Saariselkä/Inari seguem em comparação; validar malha 2027/28 e manter até 30 dias porta a porta. | [Aurora Boreal](../trips/04_aurora-boreal.md) |
-| 05 | Egito — civilização do Nilo | Em pesquisa. Viagem independente da Turquia; Cairo/Gizé, Luxor, Aswan e Abu Simbel estão em avaliação. Extensão ao sul e logística final permanecem pendentes. | [Egito](../trips/05_egito.md) |
-| 06 | América do Sul — Atacama, Peru e Patagônia | Desejado / agrupamento em avaliação. Atacama–Peru e Patagônia podem exigir viagens independentes para manter ritmo confortável e duração adequada. | [América do Sul](../trips/06_america-do-sul.md) |
-| 07 | México — Yucatán | Desejado / pesquisa inicial. Valladolid e Mérida aparecem como cidades-base candidatas; roteiro ainda precisa de desenvolvimento. | [México — Yucatán](../trips/07_mexico-yucatan.md) |
-| 08 | Canadá — Montreal, Quebec City, Ottawa e Toronto | Roteiro-base aprovado para orçamento: outono/2027, 16 noites e Niagara Falls como bate-volta desde Toronto. Datas e cotações ainda pendentes. | [Canadá](../trips/08_canada.md) |
-| 09 | São Petersburgo | Desejado / viabilidade pendente. Reavaliar condições atuais de segurança, acesso, pagamentos e entrada antes de desenvolver o roteiro. | [São Petersburgo](../trips/09_sao-petersburgo.md) |
-| 10 | Marrocos — Marrakech, Saara, Fez, Rabat e Casablanca | Em desenvolvimento. Agrupamento independente; Rabat e Casablanca foram incluídas após Fez. Essaouira e Chefchaouen continuam como possibilidades, não decisões. | [Marrocos](../trips/10_marrocos.md) |
-| 11 | Turquia — Istambul, Anatólia e litoral | Em pesquisa. Istambul fica exclusiva desta viagem. Rota com várias regiões; orçamento isolado e validação dos deslocamentos permanecem pendentes. | [Turquia](../trips/11_turquia.md) |
-| 12 | Coreia do Sul | Em pesquisa. Primavera/2028 escolhida como janela de planejamento; 16 noites como referência. Seul, Jeju, Busan, Gyeongju e Daegu; Jeonju e Gangneung como bate-voltas em avaliação. | [Coreia do Sul](../trips/12_coreia-do-sul.md) |
-| 13 | França — Paris, Normandia e Monte Saint-Michel | Desejado / agrupamento independente em pesquisa inicial. Separado da viagem 03 e do Adriático; cidades-base, noites e logística ainda precisam ser desenvolvidas. | [França — Normandia e Monte Saint-Michel](../trips/13_franca-normandia-monte-saint-michel.md) |
-| 14 | Adriático e Bálcãs Ocidentais — Albânia, Montenegro, Croácia, Eslovênia e Veneza | Em desenvolvimento. Sequência prioritária: Tirana → Shkodër → Kotor → Dubrovnik → Split → Zadar → Ljubljana → Veneza. 19 noites planejadas; duração porta a porta e orçamento precisam ser recalculados com os voos reais. | [Adriático e Bálcãs](../trips/14_adriatico-croacia-montenegro-albania.md) |
+| 01 | China — história, natureza e paisagens | Em pesquisa. Rota em desenvolvimento; Zhangjiajie/Furong antecedem Chongqing, que é a saída internacional preferencial em estudo. Alternativas por Hong Kong/Macau e Shanghai não integram automaticamente a rota-base. | [China](../roteiros.md01_china.md) |
+| 02 | Japão — história e cultura tradicional | Em pesquisa. Outono/2027 é a janela principal escolhida; 19 noites no Japão como referência, com uma noite em Nagoya. Sakura permanece como material de referência para possível viagem futura. | [Japão](../roteiros.md02_japao.md) |
+| 03 | Dolomitas, Cinque Terre, Suíça e Floresta Negra | Em desenvolvimento. 18 noites-base; setembro/2027 como janela principal. Florença permanece etapa intermediária em estudo. Aeroportos de entrada/saída e duração porta a porta precisam de validação final. | [Europa — Alpes e Floresta Negra](../roteiros.md03_dolomitas-cinque-terre-suica-floresta-negra.md) |
+| 04 | Aurora Boreal — Oslo, Tromsø, Islândia e Lapônia | Em desenvolvimento. Janela principal recomendada: fim de fevereiro/início de março de 2028 (referência flexível 20/02–10/03, não datas confirmadas). Agrupamento: Recife → Oslo → Tromsø → Reykjavík (Islândia) → Helsinki → Rovaniemi (Lapônia finlandesa) → Helsinki → Recife. Saariselkä/Inari seguem em comparação; validar malha 2027/28 e manter até 30 dias porta a porta. | [Aurora Boreal](../roteiros.md04_aurora-boreal.md) |
+| 05 | Egito — civilização do Nilo | Em pesquisa. Viagem independente da Turquia; Cairo/Gizé, Luxor, Aswan e Abu Simbel estão em avaliação. Extensão ao sul e logística final permanecem pendentes. | [Egito](../roteiros.md05_egito.md) |
+| 06 | América do Sul — Atacama, Peru e Patagônia | Desejado / agrupamento em avaliação. Atacama–Peru e Patagônia podem exigir viagens independentes para manter ritmo confortável e duração adequada. | [América do Sul](../roteiros.md06_america-do-sul.md) |
+| 07 | México — Yucatán | Desejado / pesquisa inicial. Valladolid e Mérida aparecem como cidades-base candidatas; roteiro ainda precisa de desenvolvimento. | [México — Yucatán](../roteiros.md07_mexico-yucatan.md) |
+| 08 | Canadá — Montreal, Quebec City, Ottawa e Toronto | Roteiro-base aprovado para orçamento: outono/2027, 16 noites e Niagara Falls como bate-volta desde Toronto. Datas e cotações ainda pendentes. | [Canadá](../roteiros.md08_canada.md) |
+| 09 | São Petersburgo | Desejado / viabilidade pendente. Reavaliar condições atuais de segurança, acesso, pagamentos e entrada antes de desenvolver o roteiro. | [São Petersburgo](../roteiros.md09_sao-petersburgo.md) |
+| 10 | Marrocos — Marrakech, Saara, Fez, Rabat e Casablanca | Em desenvolvimento. Agrupamento independente; Rabat e Casablanca foram incluídas após Fez. Essaouira e Chefchaouen continuam como possibilidades, não decisões. | [Marrocos](../roteiros.md10_marrocos.md) |
+| 11 | Turquia — Istambul, Anatólia e litoral | Em pesquisa. Istambul fica exclusiva desta viagem. Rota com várias regiões; orçamento isolado e validação dos deslocamentos permanecem pendentes. | [Turquia](../roteiros.md11_turquia.md) |
+| 12 | Coreia do Sul | Em pesquisa. Primavera/2028 escolhida como janela de planejamento; 16 noites como referência. Seul, Jeju, Busan, Gyeongju e Daegu; Jeonju e Gangneung como bate-voltas em avaliação. | [Coreia do Sul](../roteiros.md12_coreia-do-sul.md) |
+| 13 | França — Paris, Normandia e Monte Saint-Michel | Desejado / agrupamento independente em pesquisa inicial. Separado da viagem 03 e do Adriático; cidades-base, noites e logística ainda precisam ser desenvolvidas. | [França — Normandia e Monte Saint-Michel](../roteiros.md13_franca-normandia-monte-saint-michel.md) |
+| 14 | Adriático e Bálcãs Ocidentais — Albânia, Montenegro, Croácia, Eslovênia e Veneza | Em desenvolvimento. Sequência prioritária: Tirana → Shkodër → Kotor → Dubrovnik → Split → Zadar → Ljubljana → Veneza. 19 noites planejadas; duração porta a porta e orçamento precisam ser recalculados com os voos reais. | [Adriático e Bálcãs](../roteiros.md14_adriatico-croacia-montenegro-albania.md) |
 
 ## Decisões estruturais preservadas
 
@@ -94,4 +94,4 @@ Não copiar para cá tabelas de atrações, horários, custos detalhados, hotéi
 
 ---
 
-**Documento operacional de navegação.** Para metodologia, critérios e fluxo GitHub, consulte a [Skill](./Skill_Planejamento_Inteligente_de_Viagens.md). Para qualquer informação específica de destino, abra o [documento individual](../trips/).
+**Documento operacional de navegação.** Para metodologia, critérios e fluxo GitHub, consulte a [Skill](./Skill_Planejamento_Inteligente_de_Viagens.md). Para qualquer informação específica de destino, abra o [documento individual](../roteiros.md).
