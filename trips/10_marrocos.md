@@ -267,6 +267,8 @@ Os tempos abaixo são estimativas por sentido desde a hospedagem, incluindo aces
 
 ### 9. Atrações por cidade ou região
 
+> **Leitura visual:** comece pelas fotografias e fichas das atrações prioritárias; em seguida, use o catálogo por cidade para entender o encaixe no roteiro. As imagens ilustram os lugares, mas não confirmam funcionamento, acesso ou condições na data da viagem.
+
 #### Índice de cidades e regiões
 
 - [Marrakech](#marrakech)
@@ -275,34 +277,6 @@ Os tempos abaixo são estimativas por sentido desde a hospedagem, incluindo aces
 - [Rabat](#rabat)
 - [Casablanca](#casablanca)
 
-
-#### Atrações e passeios por cidade ou região
-
-### Marrakech
-- Medina, souks, Jemaa el-Fna e exterior da Koutoubia.
-- Palácio Bahia, Palácio El Badi, Túmulos Saadianos e Madraça Ben Youssef.
-- Jardim Majorelle; Le Jardin Secret e Museu Yves Saint Laurent como opcionais.
-
-### Circuito do Atlas e Saara
-- Tizi n'Tichka, Aït Ben Haddou/Ouarzazate, Vale do Dades, Gargantas de Todra, Merzouga/Erg Chebbi e Vale do Ziz.
-- Visitas integradas ao circuito itinerante de quatro dias, não bate-voltas desde Marrakech ou Fez.
-
-### Fez e arredores
-- Medina de Fez el-Bali, Museu Batha, madraças Bou Inania e Al-Attarine e curtumes Chouara.
-- Meknes e Volubilis como bate-volta de dia inteiro.
-
-### Rabat
-- Kasbah dos Oudaias, Torre Hassan, Mausoléu de Mohammed V e Chellah.
-
-### Casablanca
-- Mesquita Hassan II, centro Art Déco, bairro Habous e Corniche.
-
-Valores e pendências de ingressos estão na seção 11.
-
-- Merzouga/Erg Chebbi é a opção de dunas mais associada à experiência clássica do Saara nesta rota. Não confundir com Agafay, que é uma região árida próxima de Marrakech e não oferece o mesmo cenário de dunas do Saara.
-- Confirmar duração real dos trechos, tempo de paradas, tipo de veículo, tamanho do grupo, bagagem permitida, refeições, padrão do acampamento, banheiro privativo ou compartilhado e política para clima adverso.
-- Evitar voo internacional no mesmo dia em que o circuito chega a Fez.
-- Se houver sensibilidade a estradas sinuosas ou longos trajetos, escolher a versão de 5 dias ou retirar Essaouira/Chefchaouen.
 
 #### Fotografias das atrações por cidade/região
 
@@ -359,7 +333,45 @@ As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do d
 
 As imagens não foram alteradas. CC BY requer atribuição; CC BY-SA também exige licença compatível para adaptações. Conferir a página de origem antes de reutilizar fora deste documento.
 
-### 10. Gastronomia e culinária local
+#
+
+#### Atrações e passeios por cidade ou região
+
+### Marrakech
+- Medina, souks, Jemaa el-Fna e exterior da Koutoubia.
+- Palácio Bahia, Palácio El Badi, Túmulos Saadianos e Madraça Ben Youssef.
+- Jardim Majorelle; Le Jardin Secret e Museu Yves Saint Laurent como opcionais.
+
+### Circuito do Atlas e Saara
+- Tizi n'Tichka, Aït Ben Haddou/Ouarzazate, Vale do Dades, Gargantas de Todra, Merzouga/Erg Chebbi e Vale do Ziz.
+- Visitas integradas ao circuito itinerante de quatro dias, não bate-voltas desde Marrakech ou Fez.
+
+### Fez e arredores
+- Medina de Fez el-Bali, Museu Batha, madraças Bou Inania e Al-Attarine e curtumes Chouara.
+- Meknes e Volubilis como bate-volta de dia inteiro.
+
+### Rabat
+- Kasbah dos Oudaias, Torre Hassan, Mausoléu de Mohammed V e Chellah.
+
+### Casablanca
+- Mesquita Hassan II, centro Art Déco, bairro Habous e Corniche.
+
+Valores e pendências de ingressos estão na seção 11.
+
+- Merzouga/Erg Chebbi é a opção de dunas mais associada à experiência clássica do Saara nesta rota. Não confundir com Agafay, que é uma região árida próxima de Marrakech e não oferece o mesmo cenário de dunas do Saara.
+- Confirmar duração real dos trechos, tempo de paradas, tipo de veículo, tamanho do grupo, bagagem permitida, refeições, padrão do acampamento, banheiro privativo ou compartilhado e política para clima adverso.
+- Evitar voo internacional no mesmo dia em que o circuito chega a Fez.
+- Se houver sensibilidade a estradas sinuosas ou longos trajetos, escolher a versão de 5 dias ou retirar Essaouira/Chefchaouen.
+
+
+## 10. Gastronomia e culinária local
+
+> **Fichas gastronômicas:** as fotografias junto aos pratos são referências visuais da preparação, não prova de ingredientes, alergênicos ou oferta atual em um restaurante. As especialidades por cidade estão separadas abaixo para facilitar a leitura e a seleção por base.
+
+### Restaurantes e mercados — auditoria visual e confirmação
+**Resultado da revisão:** as fotografias atualmente incorporadas nesta seção representam pratos ou bebidas; nenhuma é uma fotografia identificada de fachada, salão ou ambiente de um restaurante recomendado. Algumas imagens mostram comida servida em contexto de restaurante, mas isso não identifica nem valida o estabelecimento.
+
+**Decisão editorial:** manter essas imagens somente como ilustrações dos pratos, com os créditos correspondentes. Não reutilizá-las como fotografia de restaurante e não acrescentar imagens genéricas de interiores/fachadas. Nesta versão, não há fichas individuais de estabelecimentos com menu atual confirmado; por isso, não há fotografias de restaurantes aprovadas. Uma futura ficha de estabelecimento deverá reunir, separadamente, evidência atual do menu, endereço, bairro, faixa de preço, estado de confirmação e imagem específica com origem, autor e licença verificáveis.
 
 #### Tajine
 
@@ -379,12 +391,24 @@ As imagens não foram alteradas. CC BY requer atribuição; CC BY-SA também exi
 
 
 
-- **Marrakech:** tanjia marrakchia (carne cozida lentamente em recipiente de barro), tajine, pastilla, harira e chá de hortelã; tanjia é uma especialidade especialmente associada a Marrakech. [Visit Morocco — Food & Drinks](https://www.visitmorocco.com/en/travel-info/food-drinks).
-- **Atlas e Saara:** tajines de cordeiro/frango e legumes, pão assado localmente, cuscuz e chá; a oferta depende do alojamento e do operador do circuito, devendo ser confirmada no pacote.
-- **Fez:** pastilla, bissara, harira, cuscuz e doces de amêndoa; a medina concentra tradições culinárias variadas, sem que um restaurante específico esteja aprovado.
-- **Rabat:** r’fissa (frango com lentilhas e msemen), tajine de peixe e saladas marroquinas; a r’fissa é uma especialidade tradicional associada a Casablanca e também encontrada em outras cidades. [Visit Morocco — Food & Drinks](https://www.visitmorocco.com/en/travel-info/food-drinks).
-- **Casablanca:** r’fissa, peixe e frutos do mar, tajines e pastelaria marroquina; confirmar no menu de cada estabelecimento.
-- **Nota prática:** perguntar sobre amendoim, frutos secos, gergelim e laticínios em doces e molhos; confirmar água engarrafada e ingredientes com o operador do Saara. Cuscuz é tradicionalmente servido em muitas casas às sextas-feiras, mas a oferta diária varia.
+#### Marrakech
+
+**Especialidades e contexto local:** tanjia marrakchia (carne cozida lentamente em recipiente de barro), tajine, pastilla, harira e chá de hortelã; tanjia é uma especialidade especialmente associada a Marrakech. [Visit Morocco — Food & Drinks](https://www.visitmorocco.com/en/travel-info/food-drinks).
+#### Atlas e Saara
+
+**Especialidades e contexto local:** tajines de cordeiro/frango e legumes, pão assado localmente, cuscuz e chá; a oferta depende do alojamento e do operador do circuito, devendo ser confirmada no pacote.
+#### Fez
+
+**Especialidades e contexto local:** pastilla, bissara, harira, cuscuz e doces de amêndoa; a medina concentra tradições culinárias variadas, sem que um restaurante específico esteja aprovado.
+#### Rabat
+
+**Especialidades e contexto local:** r’fissa (frango com lentilhas e msemen), tajine de peixe e saladas marroquinas; a r’fissa é uma especialidade tradicional associada a Casablanca e também encontrada em outras cidades. [Visit Morocco — Food & Drinks](https://www.visitmorocco.com/en/travel-info/food-drinks).
+#### Casablanca
+
+**Especialidades e contexto local:** r’fissa, peixe e frutos do mar, tajines e pastelaria marroquina; confirmar no menu de cada estabelecimento.
+#### Nota prática
+
+**Especialidades e contexto local:** perguntar sobre amendoim, frutos secos, gergelim e laticínios em doces e molhos; confirmar água engarrafada e ingredientes com o operador do Saara. Cuscuz é tradicionalmente servido em muitas casas às sextas-feiras, mas a oferta diária varia.
 
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
