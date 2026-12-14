@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 1.0  
+**Versão:** 1.1  
 **Projeto:** Planejador de Viagens  
 **Escopo:** arquitetura da informação, hierarquia editorial, componentes de apresentação, navegação e experiência de leitura dos roteiros e da página inicial.
 
@@ -40,15 +40,16 @@ Esta Skill cuida de **como a informação é organizada e apresentada**, não de
 | Skill — Guia de Gastronomia Local | Pesquisa culinária, pratos, ingredientes, estabelecimentos e condições |
 | Padrão Visual Compartilhado | Política de imagens, fichas visuais de atrações e gastronomia, créditos, mapas e acessibilidade visual |
 | Esta Skill — Apresentação Editorial | Arquitetura editorial, hierarquia, componentes, navegação, apresentação por estágio e experiência de leitura |
-| Atlas Pessoal de Viagens | Índice central, estados gerais, agrupamentos e decisões estruturais |
+| Atlas Pessoal de Viagens | Índice complementar em revisão; não é fonte oficial dos estados nem dos metadados de apresentação |
 | Arquivo individual da viagem | Fonte principal do conteúdo específico e operacional da viagem |
 | README e página inicial | Orientação e navegação para os recursos do projeto |
 
 ### 2.1 Regra de não duplicação
 
 - O arquivo individual da viagem é a fonte principal para rota, cidades-base, noites, atrações selecionadas, gastronomia, transporte, hospedagem, custos, documentos, segurança, contatos, mapas, fontes e pendências específicas.
-- O Atlas mantém o índice, o estado geral, os agrupamentos e as decisões estruturais; não deve se tornar uma cópia dos roteiros.
-- A página inicial consome metadados dos arquivos individuais e informações gerais do Atlas. Não deve manter manualmente uma segunda versão dos dados de cada viagem.
+- Cada arquivo individual é a fonte oficial dos metadados de apresentação e do estado da respectiva viagem.
+- A home é a principal interface de descoberta e consulta do projeto; consome os metadados individuais e não mantém listas paralelas.
+- O Atlas deixa de ser autoridade dos estados. Sua função será reavaliada: poderá permanecer como índice editorial enxuto para decisões estruturais e histórico, ou ser gradualmente absorvido pela home. Não o excluir nem reestruturar nesta etapa.
 - As Skills especializadas continuam sendo responsáveis pela metodologia e pesquisa de seu domínio. Esta Skill não redefine critérios de pesquisa, prioridade, preço, acesso, transporte ou segurança.
 - Quando a apresentação exigir uma informação que ainda não existe, registrar a ausência ou solicitar sua validação. Não inferir nem preencher silenciosamente.
 
@@ -105,16 +106,16 @@ O Padrão Visual Compartilhado prevalece para regras específicas de imagens, fi
 
 ## 4. Arquitetura da página inicial
 
-A home é a porta de entrada do projeto e deve funcionar como um **atlas visual navegável**, não como substituto do Atlas mestre.
+A home é a porta de entrada e a principal interface de descoberta do projeto: um **atlas visual navegável**, com catálogo, busca, filtros e acesso direto aos resultados dos roteiros. Não deve depender do Atlas para exibir estados ou metadados.
 
 ### 4.1 Seções da home
 
 Ordem recomendada:
 
-1. **Abertura editorial:** imagem representativa, nome do projeto, breve apresentação e acesso ao Atlas.
-2. **Visão geral:** indicadores derivados dos dados disponíveis, sem números mantidos manualmente.
-3. **Explorar roteiros:** catálogo visual de viagens, com busca, filtros e ordenação.
-4. **Navegação do projeto:** acesso ao Atlas, método de planejamento, atrações, gastronomia, padrão visual e outras referências relevantes.
+1. **Abertura editorial:** imagem representativa, nome do projeto e breve apresentação.
+2. **Visão geral:** indicadores derivados dos metadados individuais, incluindo quantidade de roteiros e distribuição por estado ou região.
+3. **Explorar roteiros:** catálogo visual de viagens, com busca, filtros, ordenação e índice de completude.
+4. **Navegação do projeto:** acesso ao método de planejamento, guias de atrações e gastronomia, padrão visual e demais referências. O Atlas pode ser linkado enquanto mantiver utilidade própria.
 5. **Nota operacional:** origem e retorno em Recife (REC) e limite máximo de 30 dias por viagem, conforme as regras gerais do projeto.
 
 A home pode adaptar a ordem em telas pequenas, mas deve preservar a hierarquia e a facilidade de acesso.
@@ -144,9 +145,10 @@ O catálogo deve permitir explorar os roteiros por:
 - região geográfica;
 - estado do planejamento;
 - ordenação alfabética ou outra ordenação simples e previsível;
-- visualização de todos os roteiros.
+- visualização de todos os roteiros;
+- índice de completude documental, quando disponível.
 
-Os filtros devem poder ser combinados. A busca deve considerar, quando disponíveis, nome da viagem, países e cidades. Os controles devem ser acessíveis por teclado e utilizáveis em telas pequenas.
+Os filtros devem poder ser combinados. A busca deve considerar, quando disponíveis, nome da viagem, países e cidades. Exibir a quantidade de resultados, oferecer ação clara para limpar filtros e apresentar estado vazio útil quando nenhum roteiro corresponder à busca. Os controles devem ser acessíveis por teclado e utilizáveis em telas pequenas.
 
 O catálogo deve continuar apresentando conteúdo básico e links quando o JavaScript estiver indisponível. JavaScript pode aprimorar filtros e busca, mas não deve ser requisito para descobrir os documentos.
 
@@ -186,29 +188,18 @@ A seleção, licença, origem e crédito de imagens seguem o Padrão Visual Comp
 
 A apresentação de cada roteiro deve permitir que o leitor compreenda primeiro a viagem como um todo e depois consulte detalhes por destino e por dia.
 
-### 5.1 Estrutura recomendada
+### 5.1 Estrutura editorial preservando os blocos do planejamento
 
-A estrutura-base é:
+Os roteiros mantêm os quatro blocos de conteúdo definidos pela Skill de Planejamento. A apresentação editorial não os substitui por uma estrutura paralela nem altera o peso das decisões.
 
-1. Capa editorial e apresentação.
-2. Visão geral da viagem.
-3. Mapa geral e percurso.
-4. Cidades-base e noites.
-5. Bate-voltas por cidade-base.
-6. Atrações por cidade ou região.
-7. Gastronomia e culinária local.
-8. Excursões e experiências especiais, quando aplicável.
-9. Roteiro dia a dia.
-10. Transportes e deslocamentos.
-11. Hospedagem.
-12. Custos e orçamento.
-13. Documentos e regras de entrada.
-14. Segurança e cuidados culturais.
-15. Preparação e checklist.
-16. Contatos de emergência.
-17. Fontes, pendências e histórico de decisões.
+- **Bloco A — Decidir se vale a pena:** apresentar contexto, atratividade, viabilidade e conclusões de forma sintética, distinguindo fatos, hipóteses e questões ainda abertas.
+- **Bloco B — Definir formato da viagem:** apresentar o desenho escolhido ou em avaliação, agrupamentos, cidades-base, noites, período e alternativas relevantes.
+- **Bloco C — Transformar em roteiro executável:** apresentar percurso, mapas, atrações, gastronomia, roteiro dia a dia, transportes, hospedagem e orçamento.
+- **Bloco D — Preparar e controlar a viagem:** apresentar documentos, regras de entrada, segurança, cuidados culturais, checklist, reservas, contatos de emergência e pendências operacionais.
 
-A ordem poderá ser ajustada quando a natureza da viagem justificar, desde que a navegação permaneça previsível e as seções operacionais essenciais continuem fáceis de localizar.
+Dentro de cada bloco, usar hierarquia editorial, sumários, fichas, mapas, tabelas e componentes reutilizáveis. A ordem interna pode variar conforme a viagem, mas os quatro blocos e sua finalidade devem permanecer reconhecíveis.
+
+A apresentação tem como objetivo principal **comunicar os resultados do planejamento** de forma clara e atraente. Não deve reproduzir todo o processo de deliberação nem atribuir destaque visual desproporcional a decisões em aberto. Decisões aprovadas, alternativas e pendências devem continuar identificáveis, mas a metodologia, os critérios e o peso de cada decisão pertencem à Skill de Planejamento.
 
 A Skill de Planejamento e o Padrão Visual Compartilhado podem definir requisitos adicionais de conteúdo e posição de seções. Esta Skill não deve removê-los ou contradizê-los.
 
@@ -332,9 +323,9 @@ Não usar o mesmo marcador para estados diferentes. Não marcar uma tarefa como 
 
 A apresentação deve acompanhar o estado real da viagem. Não exigir que todos os roteiros tenham todas as seções preenchidas.
 
-### 7.1 Destino desejado
+### 7.1 Ideia de viagem
 
-Objetivo editorial: despertar interesse e apoiar a decisão de pesquisar.
+Objetivo editorial: apresentar o destino ou agrupamento que despertou interesse, sem pressupor compromisso ou aprovação.
 
 Priorizar:
 - apresentação do destino;
@@ -346,7 +337,7 @@ Priorizar:
 
 Não apresentar calendário diário, orçamento detalhado ou logística como se estivessem definidos quando ainda não foram pesquisados.
 
-### 7.2 Em pesquisa
+### 7.2 Em avaliação
 
 Objetivo editorial: comparar alternativas e tornar visíveis as incertezas.
 
@@ -359,7 +350,7 @@ Priorizar:
 
 Identificar hipóteses e estimativas. Não escolher visualmente uma alternativa como definitiva sem decisão registrada.
 
-### 7.3 Em desenvolvimento ou planejado
+### 7.3 Em planejamento ou planejada
 
 Objetivo editorial: comunicar uma estrutura de viagem coerente e consultável.
 
@@ -376,7 +367,7 @@ Priorizar:
 
 O estado planejado não significa que os serviços estejam reservados.
 
-### 7.4 Reservado
+### 7.4 Reservada
 
 Objetivo editorial: facilitar a execução da viagem.
 
@@ -392,7 +383,7 @@ Não publicar dados pessoais, números de documentos, localizadores, códigos de
 
 Uma viagem pode ter reservas parciais. Distinguir claramente o que está reservado e o que continua pendente.
 
-### 7.5 Realizado
+### 7.5 Concluída
 
 Objetivo editorial: preservar memória e permitir aprendizado.
 
@@ -418,33 +409,54 @@ O conjunto de campos a seguir é uma proposta de contrato de dados para a implem
 |---|---|---|
 | `trip_id` | Identificador interno | Não destacar visualmente |
 | `trip_name` | Nome editorial | Obrigatório |
-| `region` | Região geográfica | Usar vocabulário consistente |
+| `region` | Região geográfica | Usar vocabulário controlado |
 | `countries` | Países do roteiro | Listar apenas países efetivamente incluídos |
-| `status` | Estado do planejamento | Usar vocabulário normalizado |
+| `status` | Estado da viagem | Fonte oficial no próprio arquivo; usar vocabulário normalizado |
 | `season` | Época ou janela | Omitir ou deixar nulo quando indefinida |
-| `duration_nights` | Total de noites | Informar apenas após cálculo coerente |
+| `duration_nights` | Total de noites de hospedagem | Não confundir com duração porta a porta |
+| `duration_days` | Duração total porta a porta | Contar dias corridos desde a saída até o retorno, incluindo voos e deslocamentos |
+| `start_city` | Cidade de início da viagem | Metadado operacional; não exibir inicialmente na home ou nos cartões |
+| `end_city` | Cidade de término da viagem | Metadado operacional; não exibir inicialmente na home ou nos cartões |
 | `cover_image` | Imagem de capa | Somente caminho/URL validado |
 | `cover_alt` | Texto alternativo | Descrever a imagem |
+| `cover_credit` | Crédito da imagem | Identificar autor ou titular quando conhecido |
+| `cover_source` | Origem da imagem | URL ou referência verificável |
+| `cover_license` | Licença/condição de uso | Registrar a licença ou condição conhecida; não presumir autorização |
 | `summary` | Resumo editorial | Curto, factual e atualizado |
 
 Os campos não devem ser preenchidos em massa antes de validar a fonte de cada valor e o comportamento do gerador da home.
 
-### 8.2 Vocabulário de estado
+### 8.2 Vocabulário oficial de estado
 
-Para a apresentação, usar rótulos legíveis e consistentes:
+O campo `status` de cada arquivo individual é a fonte oficial do estado da viagem. A home lê esse valor e apresenta o rótulo correspondente; o Atlas não mantém uma segunda classificação manual.
 
-| Estado conceitual | Rótulo apresentado |
-|---|---|
-| `desejado` | Destino desejado |
-| `em_pesquisa` | Em pesquisa |
-| `em_desenvolvimento` | Em desenvolvimento |
-| `planejado` | Planejado |
-| `reservado` | Reservado |
-| `realizado` | Realizado |
+| Valor técnico (`status`) | Rótulo apresentado | Significado |
+|---|---|---|
+| `ideia` | Ideia de viagem | Interesse inicial, sem avaliação estruturada concluída |
+| `em_avaliacao` | Em avaliação | Viabilidade, agrupamento, duração e alternativas em análise |
+| `em_planejamento` | Em planejamento | Formato principal encaminhado e roteiro em construção |
+| `planejada` | Planejada | Estrutura do roteiro definida; não implica contratação de serviços |
+| `reservada` | Reservada | Existem serviços efetivamente contratados; reservas parciais devem ser discriminadas |
+| `em_andamento` | Em andamento | A viagem foi iniciada e ainda não foi concluída |
+| `concluida` | Concluída | A viagem foi realizada |
 
-A Skill de Planejamento já distingue destino desejado, pesquisa, roteiro montado/planejado, reservado e realizado. A adoção dos valores técnicos acima deve ser alinhada com o vocabulário operacional existente antes da migração de metadados. Não criar dois estados equivalentes ou converter automaticamente valores antigos sem revisar seu significado.
+`cancelada` poderá ser usado como estado excepcional se o projeto passar a acompanhar viagens canceladas. Não confundir cancelamento com conclusão.
 
-### 8.3 Campos ausentes e inconsistências
+A taxonomia é deliberadamente voltada ao ciclo da viagem, não à qualidade ou completude do documento. Uma viagem pode estar `em_planejamento` e ter documentação muito completa; outra pode estar `planejada` e ainda ter lacunas operacionais. O estado não pode ser calculado a partir da pontuação de completude.
+
+A transição dos estados existentes no Atlas para os metadados individuais deve ser gradual. Antes de migrar cada arquivo, interpretar seu estado atual e convertê-lo para o valor mais próximo sem elevar automaticamente o estágio. Em particular, “Em desenvolvimento” deve ser avaliado como `em_planejamento`, enquanto “Em pesquisa” pode corresponder a `em_avaliacao`; casos ambíguos precisam de revisão, não de conversão automática.
+
+### 8.3 Índice de completude documental
+
+A completude documental é um indicador independente do estado da viagem. Pode ser exibida na home como apoio à leitura do catálogo, desde que sua metodologia seja explícita e calculada automaticamente a partir de critérios documentais consistentes.
+
+- O indicador mede presença e organização de conteúdo, não qualidade, viabilidade, aprovação, reserva ou prontidão real para viajar.
+- Não usar a completude para determinar ou alterar `status`.
+- Exibir escala, legenda ou explicação acessível; não apresentar uma pontuação sem contexto.
+- Se a pontuação não estiver disponível ou validada, omitir o indicador em vez de estimar.
+- Preservar a metodologia técnica no gerador e nos testes do projeto.
+
+### 8.4 Campos ausentes e inconsistências
 
 - Campo ausente não deve ser substituído por inferência.
 - Campo opcional vazio não deve gerar rótulo vazio, espaço reservado ou texto artificial.
@@ -452,7 +464,9 @@ A Skill de Planejamento já distingue destino desejado, pesquisa, roteiro montad
 - Se o estado não for reconhecido, apresentar aviso de validação e não atribuir silenciosamente um estado.
 - Se a imagem não estiver validada, usar fallback neutro.
 - Se países, resumo, duração ou época divergirem do documento, corrigir a fonte principal antes de atualizar a apresentação.
-- Não armazenar no Atlas uma segunda cópia de metadados operacionais que pertencem ao arquivo individual.
+- Não armazenar no Atlas uma segunda cópia de metadados operacionais ou do estado que pertencem ao arquivo individual.
+- `start_city` e `end_city` são inicialmente campos internos para consistência e validação. Não os exibir nos cartões, na capa ou na home até decisão explícita em contrário.
+- `duration_nights` representa noites de hospedagem; `duration_days` representa duração porta a porta. Não derivar um campo do outro.
 
 ## 9. Mapas, imagens e integração visual
 
@@ -540,7 +554,9 @@ Antes de considerar uma página ou roteiro pronto, verificar:
 - [ ] Home e documentos individuais utilizam a fonte principal correta.
 - [ ] Busca e filtros combinam corretamente.
 - [ ] Todos os links internos e âncoras funcionam.
-- [ ] Indicadores são derivados de dados atuais.
+- [ ] Indicadores e estados são derivados dos metadados dos arquivos individuais.
+- [ ] A completude documental aparece separada do estado da viagem, com metodologia explicada.
+- [ ] Busca e filtros mostram quantidade de resultados, estado vazio e ação para limpar filtros.
 - [ ] O conteúdo essencial continua disponível sem JavaScript.
 
 ### Apresentação e acessibilidade
@@ -583,13 +599,14 @@ Após revisão e aprovação do piloto:
 2. estabilizar os componentes reutilizáveis;
 3. aplicar o padrão aos demais roteiros por etapas;
 4. tratar documentos conforme sua maturidade, sem exigir conteúdo que ainda não foi pesquisado;
-5. verificar consistência entre home, Atlas e arquivos individuais.
+5. verificar consistência entre home e arquivos individuais; revisar separadamente a função residual do Atlas.
 
 Não aplicar uma migração em massa de metadados antes de validar o contrato de dados, o gerador da home e os estados atuais dos roteiros.
 
 ## 14. Histórico de versões
 
 - **1.0 — 14/12/2026:** criação da Skill; definida a direção híbrida editorial com navegação funcional; estabelecida a hierarquia visual com nome da viagem como protagonista e ID como identificador técnico; definidos arquitetura da home, componentes editoriais, apresentação por estágio, metadados conceituais, responsividade, acessibilidade, processo de manutenção e piloto Adriático e Bálcãs Ocidentais.
+- **1.1 — 14/12/2026:** definida a alternativa B, com metadados individuais como fonte oficial dos estados e da apresentação; revisada a função da home como principal interface de descoberta; estabelecida nova taxonomia de estados; separadas apresentação editorial e metodologia de planejamento; preservados os quatro blocos dos roteiros; incluídos `start_city`, `end_city`, `duration_days` e metadados de crédito/licença de capa; definido o índice de completude como indicador independente do estado; acrescentados requisitos de contagem, estado vazio e limpeza de filtros.
 
 ---
 
