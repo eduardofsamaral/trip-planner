@@ -1,3 +1,9 @@
+---
+layout: page
+title: "Guia de Atrações por Cidade"
+permalink: /metodo/atracoes/
+---
+
 # Skill — Guia de Atrações por Cidade
 
 **Versão:** 1.1  
