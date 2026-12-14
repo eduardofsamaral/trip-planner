@@ -434,9 +434,8 @@ As fichas usam um padrão comum para facilitar a comparação entre cidades. Qua
 > **Fontes:** [Jiuzhai Valley National Park — Visitor Information](https://en.jiuzhai.com/about/visitor-information); [aviso oficial de operação de alta temporada 2026](https://www.jiuzhai.com/news/notice/11001-2026-03-23-01-36-44). Consulta: 13/12/2026.
 >
 > *Fotografia: MSK, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lake_in_Jiuzhaigou.jpg), CC BY-SA 3.0. A imagem é ilustrativa; conferir os metadados da origem antes de reutilização.*
+<article class="experience-card" markdown="1">
 
-
-</article>
 #### Huanglong Scenic Area (黄龙风景名胜区)
 > **Categoria:** Paisagem natural, formações de travertino e trilhas de montanha.
 >
@@ -457,6 +456,8 @@ As fichas usam um padrão comum para facilitar a comparação entre cidades. Qua
 > **Acessibilidade:** terreno de montanha e passarelas podem limitar mobilidade; não presumir acessibilidade integral. Confirmar percurso e teleférico com o operador.
 >
 > **Pagamento e fontes:** meios de pagamento e canal de ingresso de 2027 a confirmar. Referências de planejamento já registradas no roteiro: [Huanglong — orientação sazonal](https://www.chinahighlights.com/huanglong/) e [Jiuzhaigou–Huanglong — referência de deslocamento](https://www.rome2rio.com/s/Jiuzhaigou-Scenic-Spot/Huanglong-Scenic-and-Historic-Interest-Area). Estas são fontes secundárias; confirmar condições e tarifas diretamente com a administração da área cênica.
+
+</article>
 ### Zhangjiajie e Furong
 
 <article class="experience-card" markdown="1">
@@ -485,9 +486,8 @@ As fichas usam um padrão comum para facilitar a comparação entre cidades. Qua
 > **Pagamento e fontes:** meios de pagamento e condições de compra internacional não confirmados nesta revisão. Referência sazonal já registrada: [Discover Zhangjiajie — Best Time to Visit](https://www.discoverzhangjiajie.org/en/travel-guide/best-time-to-visit/index.html). Tarifas e operação devem ser confirmadas diretamente com a administração do parque.
 >
 > *Fotografia: Kuruman, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zhangjiajie_National_Forest_Park.jpg), CC BY 2.0. A imagem é ilustrativa; conferir os metadados da origem antes de reutilização.*
+<article class="experience-card" markdown="1">
 
-
-</article>
 #### Tianmen Mountain e Furong Ancient Town
 > **Categoria:** Montanha cênica, teleférico, arquitetura histórica e paisagem urbana.
 >
@@ -508,6 +508,8 @@ As fichas usam um padrão comum para facilitar a comparação entre cidades. Qua
 > **Acessibilidade:** Tianmen tem escadas e desníveis; Furong tem ruas históricas, pavimento irregular e inclinações. Acessibilidade integral não confirmada.
 >
 > **Fontes:** [Zhangjiajie — guia sazonal](https://www.discoverzhangjiajie.org/en/travel-guide/best-time-to-visit/index.html); [Furong — acesso e transporte](https://zhangjiajie.guide/en/guides/zhangjiajie-to-furong/) e [Furong Ancient Town](https://zhangjiajiehunan.com/furong-ancient-town/). Fontes secundárias; reconfirmar horários, tarifas e operação nos canais oficiais.
+
+</article>
 ### Chongqing
 
 <article class="experience-card" markdown="1">
@@ -586,9 +588,8 @@ A gastronomia foi organizada por cidade e região, distinguindo especialidades l
 > **Fontes:** [Beijing Municipal Government — Must-Try Heritage Dishes (2026)](https://english.beijing.gov.cn/consuminginbeijing/onedayinbeijing/abiteofbeijing/updatesofabiteofbeijing/202612/t20261204_4967817.html); [Beijing Cuisine — pato e técnicas tradicionais](https://english.beijing.gov.cn/beijinginfo/culture/202005/t20200525_1908295.html). Consulta: 13/12/2026.
 >
 > *Fotografia: Mr Wabu, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Peking_duck_by_Mr_Wabu_in_Beijing.jpg), CC BY-SA 2.0. Imagem do prato, sem associação comercial com os restaurantes citados.*
+<article class="experience-card" markdown="1">
 
-
-</article>
 #### Beijing — zhajiangmian (炸酱面)
 > **Tipo e associação:** Especialidade de Beijing e do norte da China; refeição cotidiana à base de macarrão de trigo.
 >
@@ -607,6 +608,8 @@ A gastronomia foi organizada por cidade e região, distinguindo especialidades l
 > **Preço, horário e reserva:** não pesquisados; consultar menu local.
 >
 > **Fontes:** [Beijing Municipal Government — Beijing Cuisine](https://english.beijing.gov.cn/beijinginfo/culture/202005/t20200525_1908295.html); [China Atlas — pratos por região](https://thechinaatlas.com/en/what-to-eat-in-china). Consulta: 13/12/2026.
+
+<article class="experience-card" markdown="1">
 
 #### Xi’an — yangrou paomo (羊肉泡馍)
 > **Tipo e associação:** Especialidade regional de Shaanxi, fortemente associada a Xi’an.
@@ -651,9 +654,8 @@ A gastronomia foi organizada por cidade e região, distinguindo especialidades l
 > **Fontes:** [China Atlas — pratos por região](https://thechinaatlas.com/en/what-to-eat-in-china); [guia de culinária regional](https://mandarinroute.com/blog/eating-across-china-regional-food-guide/). Consulta: 13/12/2026.
 >
 > *Fotografia: Kevliuliu, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MapoTofu.jpg), CC BY-SA 4.0. Imagem ilustrativa; ingredientes e nível de pimenta variam conforme a receita.*
+<article class="experience-card" markdown="1">
 
-
-</article>
 #### Chongqing — hotpot de Chongqing (重庆火锅)
 > **Tipo e associação:** Especialidade regional de Chongqing; refeição coletiva e experiência gastronômica central da cidade.
 >
@@ -672,6 +674,8 @@ A gastronomia foi organizada por cidade e região, distinguindo especialidades l
 > **Preço, horário e reserva:** não pesquisados; confirmar preço por ingrediente, taxa de caldo e política de reserva.
 >
 > **Fontes:** [China Atlas — pratos por região](https://thechinaatlas.com/en/what-to-eat-in-china); [guia de culinária regional](https://mandarinroute.com/blog/eating-across-china-regional-food-guide/). Consulta: 13/12/2026.
+
+</article>
 #### Pratos complementares a experimentar nas demais bases
 - **Xi’an:** roujiamo (肉夹馍), pão achatado recheado com carne; biangbiang mian (裤带面), macarrão largo; liangpi (凉皮), macarrão frio de amido. São preparações regionais de Shaanxi, não pratos exclusivos de um único bairro.
 - **Chengdu:** dan dan mian (担担面) e wontons long chao shou (龙抄手), além do mapo tofu; perguntar sobre pimenta, Sichuan pepper e ingredientes do molho.
