@@ -1,6 +1,6 @@
 ---
-id: "14"
-name: "Adriático e Bálcãs Ocidentais — Albânia, Montenegro, Croácia, Eslovênia e Veneza"
+number: "14"
+title: "Adriático e Bálcãs Ocidentais — Albânia, Montenegro, Croácia, Eslovênia e Veneza"
 region: "Europa"
 countries: ["Albânia", "Montenegro", "Croácia", "Eslovênia", "Itália"]
 status: "em_planejamento"
