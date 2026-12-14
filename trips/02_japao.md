@@ -706,6 +706,8 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 #
 
+<article class="experience-card" markdown="1">
+
 #### Sushitsune Sōhonten — Otsuka, Tóquio
 **Fotografia do estabelecimento:** não incorporada. O site oficial contém imagens da unidade, mas não apresenta licença aberta de reutilização; consultar [a ficha oficial da unidade de Otsuka](https://www.sushitsune.co.jp/otsuka_honten/info/) para visualizar a fotografia original.
 
