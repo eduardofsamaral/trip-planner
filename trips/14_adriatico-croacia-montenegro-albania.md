@@ -457,7 +457,7 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 #### Estabelecimentos com menu identificado
 
 ##### Siana Restaurant — SIA Split Hotel, Split
-<text-placeholder />
+**Fotografia do estabelecimento:** não incorporada. A página oficial contém imagens, mas não informa licença aberta de reutilização; o link oficial abaixo permite consultar a fotografia na fonte original.
 
 - **Prato confirmado:** black risotto com Pecorino Romano e tentáculos de polvo; o menu publicado em 2025 lista o prato por €21.
 - **Endereço:** Poljička cesta 26E, Split, Croácia.
