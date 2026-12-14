@@ -2,6 +2,7 @@
 """Gera o painel SVG a partir dos metadados e do conteúdo dos roteiros."""
 import argparse
 import html
+import json
 import re
 from collections import Counter
 from datetime import date
@@ -14,6 +15,25 @@ EXPECTED_IDS = [f"{number:02d}" for number in range(1, 15)]
 COLORS = {"avancado": "#287A5B", "parcial": "#B7791F", "inicial": "#64748B"}
 LABELS = {"avancado": "Avançado", "parcial": "Parcial", "inicial": "Inicial"}
 GROUP_LABELS = {"avancado": "Refinamento avançado", "parcial": "Refinamento parcial", "inicial": "Etapa inicial"}
+REQUIRED_METADATA_FIELDS = {"trip_id", "trip_name"}
+OPTIONAL_METADATA_FIELDS = {
+    "region", "countries", "status", "season", "duration_nights", "duration_days",
+    "start_city", "end_city", "cover_image", "cover_alt", "cover_credit",
+    "cover_source", "cover_license", "summary",
+}
+VALID_REGIONS = {
+    "África", "América Central e Caribe", "América do Norte",
+    "América do Sul", "Ásia", "Europa", "Oceania", "Multirregional",
+}
+VALID_STATUSES = {
+    "ideia", "em_avaliacao", "em_planejamento", "planejada",
+    "reservada", "em_andamento", "concluida", "cancelada",
+}
+TEXT_METADATA_FIELDS = {
+    "trip_name", "region", "status", "season", "start_city", "end_city",
+    "cover_image", "cover_alt", "cover_credit", "cover_source",
+    "cover_license", "summary",
+}
 CRITERIA = [
     ("rota_duracao", "Rota e duração"),
     ("bases_noites", "Cidades-base e noites"),
@@ -28,30 +48,86 @@ CRITERIA = [
 ]
 
 def parse_frontmatter(content):
-    if not content.startswith("---\n"):
+    """Lê o subconjunto YAML usado no front matter dos roteiros.
+
+    Aceita strings JSON entre aspas duplas, inteiros, null e listas inline
+    compatíveis com JSON. Isso mantém o parser pequeno e previsível, sem
+    depender de uma biblioteca YAML externa.
+    """
+    if not content.startswith("---\\n"):
         raise ValueError("frontmatter YAML ausente no início do arquivo")
-    closing = content.find("\n---\n", 4)
+    closing = content.find("\\n---\\n", 4)
     if closing < 0:
         raise ValueError("frontmatter YAML sem delimitador de fechamento")
     values = {}
     for line in content[4:closing].splitlines():
         if not line.strip():
             continue
-        match = re.fullmatch(r'([a-z_]+):\s*"([^"]*)"', line.strip())
+        match = re.fullmatch(r"([a-z_]+):\\s*(.*)", line.strip())
         if not match:
             raise ValueError(f"campo de frontmatter inválido: {line!r}")
-        key, value = match.groups()
+        key, raw_value = match.groups()
         if key in values:
             raise ValueError(f"campo duplicado no frontmatter: {key}")
+        if key not in REQUIRED_METADATA_FIELDS | OPTIONAL_METADATA_FIELDS:
+            raise ValueError(f"campo de metadados não reconhecido: {key}")
+        try:
+            if raw_value == "null":
+                value = None
+            elif raw_value.startswith('"') or raw_value.startswith("["):
+                value = json.loads(raw_value)
+            elif re.fullmatch(r"-?\\d+", raw_value):
+                value = int(raw_value)
+            else:
+                raise ValueError("use string entre aspas duplas, inteiro, null ou lista inline")
+        except (json.JSONDecodeError, ValueError) as exc:
+            raise ValueError(f"valor inválido para {key}: {raw_value!r}") from exc
         values[key] = value
-    if set(values) != {"trip_id", "trip_name"}:
-        raise ValueError("frontmatter deve conter exatamente trip_id e trip_name")
-    if not re.fullmatch(r"\d{2}", values["trip_id"]):
-        raise ValueError("trip_id deve ter exatamente dois dígitos")
-    if not values["trip_name"].strip():
+
+    missing = REQUIRED_METADATA_FIELDS - values.keys()
+    if missing:
+        raise ValueError("campos obrigatórios ausentes: " + ", ".join(sorted(missing)))
+    if not isinstance(values["trip_id"], str) or not re.fullmatch(r"\\d{2}", values["trip_id"]):
+        raise ValueError("trip_id deve ser uma string com exatamente dois dígitos")
+    if not isinstance(values["trip_name"], str) or not values["trip_name"].strip():
         raise ValueError("trip_name não pode ficar vazio")
+
+    for key in TEXT_METADATA_FIELDS & values.keys():
+        value = values[key]
+        if value is not None and (not isinstance(value, str) or not value.strip()):
+            raise ValueError(f"{key} deve ser uma string não vazia ou null")
+    if values.get("region") is not None and values["region"] not in VALID_REGIONS:
+        raise ValueError("region deve usar o vocabulário geográfico controlado")
+    if values.get("status") is not None and values["status"] not in VALID_STATUSES:
+        raise ValueError("status não reconhecido")
+    if "countries" in values:
+        countries = values["countries"]
+        if countries is not None and (
+            not isinstance(countries, list)
+            or not countries
+            or any(not isinstance(country, str) or not country.strip() for country in countries)
+        ):
+            raise ValueError("countries deve ser uma lista não vazia de strings")
+    for key in ("duration_nights", "duration_days"):
+        if key in values:
+            value = values[key]
+            if value is not None and (type(value) is not int or value < 1):
+                raise ValueError(f"{key} deve ser um inteiro positivo ou null")
+    if values.get("duration_days") is not None and values["duration_days"] > 30:
+        raise ValueError("duration_days não pode ultrapassar o limite de 30 dias")
+    if ("start_city" in values) != ("end_city" in values):
+        raise ValueError("start_city e end_city devem ser informados em conjunto")
+    if "cover_image" in values and values["cover_image"] is not None:
+        for key in ("cover_alt", "cover_credit", "cover_source", "cover_license"):
+            if not values.get(key):
+                raise ValueError(f"{key} é obrigatório quando cover_image é informado")
+        if not re.match(r"^https?://", values["cover_image"]):
+            raise ValueError("cover_image deve ser uma URL HTTP(S) ou caminho validado")
+        if not re.match(r"^https?://", values["cover_source"]):
+            raise ValueError("cover_source deve ser uma URL HTTP(S) verificável")
+
     body = content[closing + 5:]
-    if body.startswith("---\n"):
+    if body.startswith("---\\n"):
         raise ValueError("bloco de frontmatter duplicado")
     return values, body
 
@@ -128,7 +204,7 @@ def load_trips(root=ROOT):
         seasonal_eligible = seasonal_comparison_eligible(checks)
         trips.append({
             "id": trip_id, "name": metadata["trip_name"],
-            "file": str(path.relative_to(root)), "checks": checks,
+            "file": str(path.relative_to(root)), "metadata": metadata, "checks": checks,
             "score": score, "level": classify_score(score),
             "seasonal_eligible": seasonal_eligible,
             "missing": [label for key, label in CRITERIA if not checks[key]],
