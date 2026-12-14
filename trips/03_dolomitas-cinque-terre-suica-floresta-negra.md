@@ -233,6 +233,8 @@ Ortisei será tratada principalmente como base de passeios locais na região de 
 
 ### 9. Atrações por cidade ou região
 
+> **Leitura visual:** comece pelas fotografias e fichas das atrações prioritárias; em seguida, use o catálogo por cidade para entender o encaixe no roteiro. As imagens ilustram os lugares, mas não confirmam funcionamento, acesso ou condições na data da viagem.
+
 #### Ortisei e acesso a Seceda — Dolomitas
 
 ![Teleférico de Ortisei em direção a Seceda, nas Dolomitas](https://commons.wikimedia.org/wiki/Special:FilePath/Ortisei_-_Seceda.jpg?width=960)
@@ -341,7 +343,28 @@ A crista de Seceda oferece vistas muito abertas e trechos visualmente expostos. 
 - Selecionar poucos vilarejos/pontos da Floresta Negra após verificar a malha regional de trem/ônibus e o tempo porta a porta.
 - Não acrescentar destinos sem validar frequência, retorno e tempo útil.
 
-### 10. Gastronomia e culinária local
+#
+
+### Créditos visuais das fotografias de abertura e atrações
+- **Dolomitas vistas de Seceda:** BobTanGo, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Dolomites_from_Seceda.jpg), CC BY 4.0.
+- **Vernazza, Cinque Terre:** Mathieu Chollet (MChollet), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vernazza_harbour_panorama,_Cinque_Terre,_Liguria,_Italy,_April_2026.jpg), CC BY-SA 4.0.
+- **Kapellbrücke, Lucerna:** Danny William Wilson, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chapel_Bridge,_Lucerne,_Switzerland_5_July_2026.jpg), CC BY-SA 4.0.
+- **Freiburg Altstadt:** Michael Schmalenstroer, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Freiburg_-_Altstadt.jpg), CC BY-SA 3.0 (a página também indica GFDL).
+- **Teleférico Ortisei–Seceda:** Adert, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ortisei_-_Seceda.jpg), CC BY-SA 4.0.
+- **Duomo de Florença:** Adam63, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duomo_-_Florence_-_Italy.jpg), CC BY-SA 3.0.
+- **Lago de Lucerna:** ASaber91, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lake_Lucerne_in_Switzerland.jpg), CC BY-SA 4.0.
+
+*Consulta dos créditos: 13/12/2026. As imagens são fotografias documentais dos lugares indicados; não representam condições garantidas para as datas futuras.*
+
+
+## 10. Gastronomia e culinária local
+
+> **Fichas gastronômicas:** as fotografias junto aos pratos são referências visuais da preparação, não prova de ingredientes, alergênicos ou oferta atual em um restaurante. As especialidades por cidade estão separadas abaixo para facilitar a leitura e a seleção por base.
+
+### Restaurantes e mercados — auditoria visual e confirmação
+**Resultado da revisão:** as fotografias atualmente incorporadas nesta seção representam pratos ou bebidas; nenhuma é uma fotografia identificada de fachada, salão ou ambiente de um restaurante recomendado. Algumas imagens mostram comida servida em contexto de restaurante, mas isso não identifica nem valida o estabelecimento.
+
+**Decisão editorial:** manter essas imagens somente como ilustrações dos pratos, com os créditos correspondentes. Não reutilizá-las como fotografia de restaurante e não acrescentar imagens genéricas de interiores/fachadas. Nesta versão, não há fichas individuais de estabelecimentos com menu atual confirmado; por isso, não há fotografias de restaurantes aprovadas. Uma futura ficha de estabelecimento deverá reunir, separadamente, evidência atual do menu, endereço, bairro, faixa de preço, estado de confirmação e imagem específica com origem, autor e licença verificáveis.
 
 #### Trofie al pesto — Ligúria
 
@@ -361,12 +384,24 @@ A crista de Seceda oferece vistas muito abertas e trechos visualmente expostos. 
 
 
 
-- **Ortisei/Val Gardena e Dolomitas:** canederli/Knödel, speck do Tirol do Sul, schlutzkrapfen e strudel de maçã; cozinha de encontro entre tradições alpinas italianas, alemãs e ladinas. [Dolomiti Superski — South Tyrol](https://www.dolomitisuperski.com/dam/jcr%3A3517f437-3ba0-4f11-af6b-b44b8d11d80b/2026_Fact%20sheet%20South%20Tyrol_ENG.pdf).
-- **Cinque Terre/Ligúria:** trofie al pesto, focaccia ligure, farinata e anchovas; pratos com ervas, azeite e pescado costeiro. [European Tourism — Italian regional food](https://www.europeantourism.org/italian-food-by-region/).
-- **Suíça:** fondue e raclette são referências amplas; a especialidade muda por cantão e vale. Nas regiões alpinas, procurar também rösti e pratos de queijo locais. [Switzerland Tourism — Typical food](https://www.myswitzerland.com/en-us/planning/about-switzerland/custom-and-tradition/typical-food/).
-- **Floresta Negra:** Schwarzwälder Kirschtorte (bolo Floresta Negra), Maultaschen, Spätzle e presunto da Floresta Negra; confirmar a versão regional no menu.
-- **Florença (parada em estudo):** ribollita, pappa al pomodoro, bistecca alla fiorentina e cantucci; manter como sugestões culinárias caso a parada seja confirmada.
-- **Nota prática:** em áreas alpinas, conferir dias de funcionamento de restaurantes fora da alta temporada e opções vegetarianas; menus podem variar por altitude, estação e operação de teleféricos.
+#### Ortisei/Val Gardena e Dolomitas
+
+**Especialidades e contexto local:** canederli/Knödel, speck do Tirol do Sul, schlutzkrapfen e strudel de maçã; cozinha de encontro entre tradições alpinas italianas, alemãs e ladinas. [Dolomiti Superski — South Tyrol](https://www.dolomitisuperski.com/dam/jcr%3A3517f437-3ba0-4f11-af6b-b44b8d11d80b/2026_Fact%20sheet%20South%20Tyrol_ENG.pdf).
+#### Cinque Terre/Ligúria
+
+**Especialidades e contexto local:** trofie al pesto, focaccia ligure, farinata e anchovas; pratos com ervas, azeite e pescado costeiro. [European Tourism — Italian regional food](https://www.europeantourism.org/italian-food-by-region/).
+#### Suíça
+
+**Especialidades e contexto local:** fondue e raclette são referências amplas; a especialidade muda por cantão e vale. Nas regiões alpinas, procurar também rösti e pratos de queijo locais. [Switzerland Tourism — Typical food](https://www.myswitzerland.com/en-us/planning/about-switzerland/custom-and-tradition/typical-food/).
+#### Floresta Negra
+
+**Especialidades e contexto local:** Schwarzwälder Kirschtorte (bolo Floresta Negra), Maultaschen, Spätzle e presunto da Floresta Negra; confirmar a versão regional no menu.
+#### Florença (parada em estudo)
+
+**Especialidades e contexto local:** ribollita, pappa al pomodoro, bistecca alla fiorentina e cantucci; manter como sugestões culinárias caso a parada seja confirmada.
+#### Nota prática
+
+**Especialidades e contexto local:** em áreas alpinas, conferir dias de funcionamento de restaurantes fora da alta temporada e opções vegetarianas; menus podem variar por altitude, estação e operação de teleféricos.
 
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
