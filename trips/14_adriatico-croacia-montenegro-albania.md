@@ -279,12 +279,14 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 
 *A praça principal de Tirana organiza a etapa urbana inicial da rota — fotografia de Albnext, [origem](https://commons.wikimedia.org/wiki/File:Tirana_Skanderbeg_Square.png), licença CC0 1.0. Consulta: 12/12/2026.*
 
-> **Categoria:** Paisagem urbana / patrimônio.
-> **Prioridade editorial:** destaque visual do roteiro; a classificação final deve considerar a relevância para a cidade e o tempo disponível, sem transformar a galeria em reserva.
-> **Localização:** região indicada no título e na descrição existente; endereço e percurso porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar a distribuição diária e a seção de transportes; não estimados a partir da fotografia.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não consolidados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** manter as referências contextuais já citadas no roteiro; os créditos fotográficos não substituem fontes operacionais.
+> **Categoria:** Praça pública, patrimônio cívico e espaço de eventos.
+> **Prioridade:** **Recomendada** — ponto de orientação do centro de Tirana e núcleo de instituições culturais e cívicas.
+> **Localização:** centro de Tirana, em frente ao Museu Histórico Nacional e rodeada por instituições públicas.
+> **Duração e esforço:** estimar 30–60 min para percorrer a praça e os edifícios do entorno; caminhada fácil em área pedonal ampla, com leve inclinação na pavimentação central.
+> **Preço e estado:** acesso público gratuito; eventos e exposições nos edifícios adjacentes podem ter ingresso próprio.
+> **Horário e reserva:** praça pública, sem horário de ingresso ou reserva. Eventos podem alterar circulação e acesso.
+> **Acessibilidade:** espaço aberto e acessível, mas a pavimentação tem formato levemente inclinado; avaliar o percurso no local.
+> **Fonte factual:** [Agência Nacional de Turismo da Albânia — Skanderbeg Square](https://akt.gov.al/en/atraksionet/sheshi-skenderbej/); consulta em 13/12/2026.
 
 #### Ponte do Dragão — Ljubljana
 
@@ -294,12 +296,14 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 
 *A Ponte do Dragão é um marco arquitetônico do centro de Ljubljana — fotografia de JRodSilva, [origem](https://commons.wikimedia.org/wiki/File:Ljubljana_Dragon_Bridge.jpg), licença CC BY-SA 4.0 para a fotografia; a escultura representada é indicada como domínio público. Consulta: 12/12/2026.*
 
-> **Categoria:** Paisagem urbana / patrimônio.
-> **Prioridade editorial:** destaque visual do roteiro; a classificação final deve considerar a relevância para a cidade e o tempo disponível, sem transformar a galeria em reserva.
-> **Localização:** região indicada no título e na descrição existente; endereço e percurso porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar a distribuição diária e a seção de transportes; não estimados a partir da fotografia.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não consolidados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** manter as referências contextuais já citadas no roteiro; os créditos fotográficos não substituem fontes operacionais.
+> **Categoria:** Patrimônio arquitetônico, engenharia e espaço público urbano.
+> **Prioridade:** **Recomendada** — ponte emblemática de Art Nouveau e marco fotográfico do centro de Ljubljana.
+> **Localização:** Resljeva cesta 2, 1000 Ljubljana, sobre o rio Ljubljanica, junto ao mercado central e à área histórica.
+> **Duração e esforço:** estimar 10–20 min para atravessar e observar a estrutura; esforço baixo, passeio urbano plano.
+> **Preço e estado:** acesso público gratuito, sem ingresso.
+> **Horário e reserva:** ponte urbana de circulação pública, sem reserva; obras ou eventos podem alterar o acesso.
+> **Acessibilidade:** travessia em nível de rua; verificar condições temporárias e fluxo de tráfego no local.
+> **Fonte factual:** [Visit Ljubljana — Dragon Bridge](https://www.visitljubljana.com/en/poi/dragon-bridge); consulta em 13/12/2026.
 
 #### Riva de Split
 
@@ -309,12 +313,14 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 
 *A Riva representa a frente marítima e o centro histórico de Split — fotografia de Zvone00, [origem](https://commons.wikimedia.org/wiki/File:Split_Riva.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
-> **Categoria:** Paisagem urbana / patrimônio.
-> **Prioridade editorial:** destaque visual do roteiro; a classificação final deve considerar a relevância para a cidade e o tempo disponível, sem transformar a galeria em reserva.
-> **Localização:** região indicada no título e na descrição existente; endereço e percurso porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar a distribuição diária e a seção de transportes; não estimados a partir da fotografia.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não consolidados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** manter as referências contextuais já citadas no roteiro; os créditos fotográficos não substituem fontes operacionais.
+> **Categoria:** Passeio marítimo, espaço público e vida urbana.
+> **Prioridade:** **Recomendada** — eixo de ligação entre o Palácio de Diocleciano, o porto e a orla oeste de Split.
+> **Localização:** frente marítima do centro histórico de Split, junto à fachada sul do Palácio de Diocleciano e ao porto.
+> **Duração e esforço:** estimar 30–60 min para caminhar de ponta a ponta e fazer pausas; percurso pedonal predominantemente plano.
+> **Preço e estado:** acesso público gratuito; cafés, restaurantes e eventos têm custos próprios.
+> **Horário e reserva:** espaço público aberto, sem ingresso ou reserva. Eventos e festividades locais podem alterar o uso do passeio.
+> **Acessibilidade:** passeio amplo e plano em grande parte do percurso; confirmar obras e obstáculos temporários.
+> **Fonte factual:** [Visit Split — Riva Promenade](https://visit-split.com/things-to-do/riva/); [Turismo de Split — The Riva](https://visitsplit.com/index.php/en/512/riva); consulta em 13/12/2026.
 
 
 
