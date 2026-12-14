@@ -633,9 +633,32 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 | Sushi | Fotografia de prato/preparação; não identifica balcão ou restaurante | Manter na ficha de sushi; não usar como foto de estabelecimento |
 | Takoyaki | Fotografia do prato; não identifica barraca específica | Manter na ficha de takoyaki; não usar como prova de menu |
 
-**Estabelecimentos:** esta versão não inclui fotografias de restaurantes porque ainda não há, para os locais citados, uma combinação validada de estabelecimento específico, evidência recente do prato no menu e imagem com licença/condição de uso clara. Quando a fonte oficial tiver fotografia, mas os direitos de reprodução não estiverem claros, manteremos link para a página e não copiaremos a imagem. Nenhuma sugestão equivale a reserva.
+**Auditoria atualizada:** abaixo estão separados os estabelecimentos com menu comprovado. As fotografias incorporadas são de estabelecimentos identificados e têm licença aberta; quando a imagem oficial não possui licença de reutilização clara, o documento oferece o link para a página original, sem copiar a imagem.
 
-### 11. Atrações por modalidade de acesso e excursões específicas
+#
+
+#### Estabelecimentos com menu identificado
+
+##### Sushitsune Sōhonten — Otsuka, Tóquio
+![Fachada da unidade principal Sushitsune em Otsuka, Tóquio](https://commons.wikimedia.org/wiki/Special:FilePath/Sushitsune_main_store_2026-04-19.jpg?width=960)
+
+- **Especialidade confirmada:** sushi Edomae; o menu oficial lista nigiri, sashimi e conjuntos de sushi.
+- **Endereço:** 2-6-10 Kita-Otsuka, Toshima-ku, Tokyo.
+- **Horários publicados:** dias úteis, almoço 11h–15h e jantar 17h–22h30; fins de semana/feriados 11h30–22h. Confirmar antes da visita.
+- **Pagamento publicado:** cartões Visa, Mastercard, JCB, Amex, Diners, Discover e UnionPay; pagamentos por aproximação e carteiras eletrônicas indicadas no site.
+- **Fontes:** [menu oficial](https://www.sushitsune.co.jp/shopmenu/) e [informações da unidade](https://www.sushitsune.co.jp/otsuka_honten/info/), consulta em 13/12/2026.
+- **Crédito da fotografia:** Asanagi, 19/04/2026, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sushitsune_main_store_2026-04-19.jpg), CC0 1.0.
+
+##### Takoyaki Doraku Wanaka — Dotonbori, Osaka
+![Fachada da unidade Wanaka em Dotonbori, Osaka](https://commons.wikimedia.org/wiki/Special:FilePath/Takoyaki_Wanaka_Dotonbori_Shop.jpg?width=960)
+
+- **Especialidade confirmada:** takoyaki; o site oficial apresenta o produto e as unidades de Osaka.
+- **Localização:** Dotonbori, Chuo-ku, Osaka. Confirmar endereço exato da unidade e horário antes da visita.
+- **Menu e funcionamento:** [site oficial Takoyaki Doraku Wanaka](https://www.takoyaki-wanaka.com/en/), consulta em 13/12/2026.
+- **Preço e pagamento:** não consolidados nesta ficha.
+- **Crédito da fotografia:** Miyuki Meinaka, 02/03/2020, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Takoyaki_Wanaka_Dotonbori_Shop.jpg), CC BY-SA 4.0.
+
+## 11. Atrações por modalidade de acesso e excursões específicas
 
 #### Atrações por modalidade de acesso e excursões específicas
 
