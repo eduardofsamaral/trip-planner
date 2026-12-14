@@ -6,7 +6,7 @@ permalink: /metodo/padrao-visual/
 
 # Padrão Visual Compartilhado — Planejador de Viagens
 
-**Versão:** 1.5  
+**Versão:** 1.6  
 **Escopo:** obrigatório para Planejamento Inteligente de Viagens, Guia de Atrações por Cidade e Guia de Gastronomia Local, tanto em uso conjunto quanto isolado.
 
 ## 1. Objetivo
@@ -37,6 +37,8 @@ Sempre que houver imagens pertinentes e tecnicamente utilizáveis:
 Se a plataforma não suportar galerias, cartões ou mapas, usar Markdown organizado com imagens incorporadas por URL direta validada, texto alternativo e legenda. Se não houver imagem utilizável, não inventar nem usar imagem enganosa: registrar a limitação e manter uma ficha textual bem diagramada.
 
 ## 4. Ficha visual de atração
+
+A ficha deve ter hierarquia visual de guia editorial: cabeçalho com nome e prioridade, fotografia protagonista e crédito, indicadores rápidos (duração, esforço, melhor período) e blocos separados para contexto/experiência, o que observar e planejamento prático. Evitar imagem flutuante ao lado de uma lista longa. Em desktop, permitir composição em colunas; em telas pequenas, empilhar com leitura natural. Não omitir qualificações, fontes ou detalhes relevantes para produzir um cartão mais curto.
 
 Cada atração prioritária deve ter, quando aplicável:
 
