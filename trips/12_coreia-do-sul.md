@@ -436,9 +436,23 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 | Bibimbap | Fotografia do prato; não identifica restaurante | Manter como imagem culinária |
 | Churrasco coreano | Fotografia de carne grelhada à mesa; não identifica estabelecimento nem comprova a versão Jeju heukdwaeji | Manter como referência geral; não usar como foto de restaurante ou prova de especialidade de Jeju |
 
-**Estabelecimentos:** esta versão não inclui fotografias de restaurantes porque ainda não há, para os locais citados, uma combinação validada de estabelecimento específico, evidência recente do prato no menu e imagem com licença/condição de uso clara. Quando a fonte oficial tiver fotografia, mas os direitos de reprodução não estiverem claros, manteremos link para a página e não copiaremos a imagem. Nenhuma sugestão equivale a reserva.
+**Auditoria atualizada:** abaixo estão separados os estabelecimentos com menu comprovado. As fotografias incorporadas são de estabelecimentos identificados e têm licença aberta; quando a imagem oficial não possui licença de reutilização clara, o documento oferece o link para a página original, sem copiar a imagem.
 
-### 11. Atrações por modalidade de acesso e excursões específicas
+#
+
+#### Estabelecimentos com menu identificado
+
+##### Donsadon Main Store — Jeju
+<text-placeholder />
+
+- **Especialidade confirmada:** Jeju heukdwaeji gui (porco preto de Jeju grelhado); kimchi jjigae também consta como opção.
+- **Endereço:** 19 Upyeong-ro, Jeju-si, Jeju-do.
+- **Horários publicados:** 12h–22h; fechado às terças-feiras. Aguardas podem ocorrer em períodos movimentados; confirmar disponibilidade de reserva por telefone.
+- **Contato:** +82 64 746 8989.
+- **Fontes:** [VISITKOREA — Donsadon Main Store](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=53559), consulta em 13/12/2026.
+- **Imagem do estabelecimento:** a ficha turística oficial contém fotografias do local e da experiência de preparo. Os termos do VisitJeju reservam os direitos de imagens e exigem autorização adicional; por isso, não reproduzir a fotografia no documento. [Abrir a ficha visual oficial do Donsadon](https://www.visitjeju.net/en/detail/view?contentsid=CNTS_000000000020104&menuId=DOM_000001818000000003).
+
+## 11. Atrações por modalidade de acesso e excursões específicas
 
 #### Atrações por modalidade de acesso e excursões específicas
 A classificação abaixo é **preliminar**, baseada na organização atual do roteiro. “Autônoma” significa que a visita pode ser feita sem excursão, mas ainda pode exigir ônibus local, caminhada ou táxi no último trecho. Horários, tarifas, frequência dos ônibus e condições sazonais devem ser reconfirmados para as datas de 2028.
