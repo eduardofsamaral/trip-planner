@@ -71,7 +71,7 @@ end_city: "Recife"
 
 <section class="trip-gallery" aria-label="Galeria de abertura do roteiro do Egito">
   <figure class="trip-gallery__item trip-gallery__item--lead">
-    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Giza-Pyramids.jpg?width=1200" alt="Panorama das Pirâmides de Gizé no deserto" loading="lazy">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Giza-Pyramids.jpg?width=1200" alt="Panorama das Pirâmides de Gizé no deserto" loading="eager" fetchpriority="high">
     <figcaption><strong>Gizé</strong><small>Foto: Ahmedalbadawy · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Giza-Pyramids.jpg">Origem</a></small></figcaption>
   </figure>
   <figure class="trip-gallery__item">
