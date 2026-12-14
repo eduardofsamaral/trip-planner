@@ -481,6 +481,8 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 #
 
+<article class="experience-card" markdown="1">
+
 #### Siana Restaurant — SIA Split Hotel, Split
 **Fotografia do estabelecimento:** não incorporada. Na consulta de 13/12/2026, o site oficial estava temporariamente indisponível durante atualização; não foi localizada imagem atual do restaurante com licença aberta. Não substituir por foto genérica do hotel ou de outro restaurante.
 
@@ -490,6 +492,8 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 - **Reserva/contato:** +385 99 227 9567; info@siasplithotel.hr.
 - **Fontes:** [menu em PDF publicado em agosto de 2025](https://siasplithotel.hr/wp-content/uploads/2025/08/SIANA-LUNCH-and-DINNER-English-and-Croatian-MENU.pdf); [site oficial — aviso de atualização temporária](https://siasplithotel.hr/), consulta em 13/12/2026. O menu não foi atualizado em 2026 e deve ser reconfirmado diretamente.
 - **Imagem do estabelecimento:** não disponível em fonte acessível com licença de reutilização identificada. Solicitar fotografia atual ao hotel/restaurante antes de inserir no documento.
+
+</article>
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
 #### Atrações por modalidade de acesso e excursões específicas
