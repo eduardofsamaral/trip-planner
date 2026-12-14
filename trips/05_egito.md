@@ -365,24 +365,24 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 </article>
 
 #### Ingressos e custos de referência
-Tarifas de referência para visitantes estrangeiros consultadas em dezembro de 2026; sujeitas a reajustes. Confirmar no portal oficial antes da compra.
+Tarifas publicadas pelo Ministério do Turismo e Antiguidades para visitantes estrangeiros, consultadas em dezembro de 2026; sujeitas a reajustes e diferenças entre temporada de inverno/verão. A tabela oficial distingue ingresso de sítio, serviços especiais e horários. Confirmar preço e inclusões na data da visita.
 
 | Local | Referência por adulto | Observações |
 |---|---:|---|
-| Planalto de Gizé | EGP 700 | Entrada na área arqueológica |
-| Grande Pirâmide de Quéops | EGP 1.000 | Opcional, além do ingresso do planalto |
-| Grande Museu Egípcio (GEM) | EGP 1.830 | Ingresso com horário; confirmar no portal |
-| Museu Egípcio da Praça Tahrir | EGP 550 | Alternativa/complemento |
-| Cidadela de Saladino | EGP 550 | Cairo |
-| Karnak | EGP 600 | Complexo de templos |
-| Templo de Luxor | EGP 500 | Conferir horário vigente |
-| Vale dos Reis | EGP 750 | Três tumbas padrão; tumbas especiais à parte |
-| Templo de Hatshepsut | EGP 440 | Margem oeste de Luxor |
-| Saqqara | EGP 600 | Bilhete geral; áreas/tumbas especiais à parte |
-| Templo de Philae | EGP 550 | Aswan |
-| Abu Simbel | EGP 822 | Confirmar bilhete e eventual taxa/serviço adicional |
+| Necrópole de Gizé | EGP 700 | Tarifa estrangeiro publicada; não inclui entrada interna nas pirâmides |
+| Pirâmide de Quéops | EGP 1.000 | Adicional; tabela indica horário 7h–17h e pausa ao meio-dia |
+| Grande Museu Egípcio (GEM) | EGP 1.830 | Referência registrada desde 01/11/2026; confirmar no checkout |
+| Museu Nacional da Civilização Egípcia (NMEC) | EGP 550 | Referência oficial; Galeria das Múmias Reais |
+| Cidadela de Saladino | EGP 550 | Tarifa estrangeiro publicada; horário de inverno 8h–17h |
+| Saqqara — bilhete all-inclusive | EGP 1.400 | Inclui complexo de Djoser, tumbas listadas e Museu Imhotep; 8h–16h |
+| Karnak | A reconfirmar | Não manter EGP 600 como tarifa atual sem validação |
+| Templo de Luxor | A reconfirmar | Não manter EGP 500 como tarifa atual sem validação |
+| Vale dos Reis | A reconfirmar | Bilhete padrão e tumbas especiais podem ser cobrados separadamente |
+| Templo de Hatshepsut | A reconfirmar | Margem oeste de Luxor |
+| Templo de Philae | A reconfirmar | Barco da marina pode ser custo separado |
+| Abu Simbel | A reconfirmar | Confirmar tarifa e se o bilhete cobre os dois templos |
 
-**Cesta indicativa do roteiro-base:** somando Gizé, GEM, Saqqara, Cidadela, Karnak, Templo de Luxor, Vale dos Reis, Hatshepsut, Philae e Abu Simbel, a referência é aproximadamente **EGP 7.342 por adulto** ou **EGP 14.684 para duas pessoas** (cerca de R$ 1.560 ao câmbio de referência de 11/12/2026). Não inclui entrada na Grande Pirâmide, museu de Tahrir, tumbas especiais, guias, transporte ou eventuais taxas. Os valores são os publicados/consultados em dezembro de 2026 e podem mudar antes de 2027.
+**Cesta de ingressos — precisa de recálculo:** não manter o total anterior de EGP 7.342 por adulto como confirmado: a tabela oficial consultada traz Saqqara all-inclusive por EGP 1.400 (não EGP 600), e tarifas de Luxor/Aswan precisam ser reconferidas. Fechar a cesta somente quando todos os valores estrangeiros da mesma versão da tabela estiverem verificados. Não inclui guias, barco de Philae, transporte, taxas de operador ou extras de tumbas.
 
 Fonte prioritária: Ministério do Turismo e Antiguidades do Egito, tabela oficial de ingressos: https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf ; portal oficial de venda: https://egymonuments.com/ ; GEM: https://tickets.gem.eg/
 
@@ -399,8 +399,9 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 
 <small>Foto: Basma, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg).</small>
 
-- **Relação:** prato nacional e comida cotidiana urbana.
-- **Composição:** arroz, lentilhas, massa, grão-de-bico, molho de tomate, cebola frita e tempero de alho/vinagre; receitas variam.
+- **Relação e contexto:** comida urbana popular, associada à cozinha cotidiana e à combinação de ingredientes acessíveis; tornou-se um dos pratos mais reconhecíveis do Egito moderno.
+- **Composição:** arroz, lentilhas, massa, grão-de-bico, molho de tomate, cebola frita e tempero de alho/vinagre; receitas variam. O molho picante pode ser servido à parte.
+- **Como pedir:** perguntar o tamanho da porção e se o molho picante vem separado; é uma refeição substancial.
 - **Onde experimentar:** **Koshary Abou Tarek**, 16 Maarouf St., esquina com Champollion, Downtown Cairo. Koshari é a especialidade associada ao restaurante; menu completo e preços atuais não encontrados. [Endereço e perfil](https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304) · [história do restaurante](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/).
 
 
@@ -413,8 +414,9 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 ![Café da manhã egípcio com ful e falafel](https://commons.wikimedia.org/wiki/Special:FilePath/Fool_and_falafel.jpg?width=960)
 
 <small>Foto: Hosary, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Fool_and_falafel.jpg).</small>
-- **Relação:** especialidades nacionais de café da manhã; ta’ameya egípcia costuma ser feita com fava.
-- **Composição:** favas cozidas lentamente e bolinhos fritos de fava e ervas, servidos com pão baladi.
+- **Relação e contexto:** combinação comum no café da manhã e em refeições rápidas. A ta’ameya egípcia costuma usar fava, diferentemente de versões de falafel feitas com grão-de-bico.
+- **Composição:** favas cozidas lentamente e bolinhos fritos de fava e ervas, servidos com pão baladi, saladas e conservas.
+- **Como pedir:** verificar se acompanhamentos e picles estão incluídos; a oferta pode variar ao longo do dia.
 - **Onde procurar:** lojas e carrinhos movimentados no centro; Felfela ou Gad são pistas de pesquisa, mas a unidade e o menu atual precisam ser confirmados antes do deslocamento.
 
 
@@ -426,8 +428,9 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 
 #### Molokhia e fatta
 - **Imagem:** não incorporada nesta revisão; não foi confirmada licença aberta para fotografia específica dos pratos.
-- **Relação:** pratos nacionais de cozinha caseira, com variações regionais.
-- **Composição:** molokhia é um ensopado de folhas de jute com alho/coentro, frequentemente servido com carne; fatta combina pão, arroz e molho de alho/vinagre.
+- **Relação e contexto:** preparações de cozinha doméstica presentes em ocasiões familiares e menus tradicionais, com variações regionais.
+- **Composição:** molokhia é um ensopado de folhas de jute com alho e coentro, frequentemente servido com arroz e carne; fatta combina pão, arroz e molho de alho/vinagre, podendo levar carne.
+- **Como pedir:** perguntar se a molokhia é servida com coelho, frango ou carne bovina e se a fatta é porção individual ou para compartilhar.
 - **Onde experimentar:** **Sofra Restaurant & Café** e **El-Kababgy**, listados como opções de culinária egípcia em Luxor. Não há menu primário atual anexado que confirme os pratos específicos; consultar o restaurante antes de ir.
 
 
@@ -438,8 +441,9 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 
 #### Hamam mahshi (pombo recheado)
 - **Imagem:** não incorporada nesta revisão; não foi confirmada licença aberta para fotografia específica do prato.
-- **Relação:** preparação tradicional/festiva.
-- **Composição:** pombo recheado com arroz ou freekeh, conforme a receita da casa.
+- **Relação e contexto:** prato tradicional de ocasiões especiais, também encontrado em restaurantes de culinária egípcia.
+- **Composição:** pombo recheado com arroz ou freekeh (trigo verde), conforme a receita da casa; normalmente assado ou grelhado após o recheio.
+- **Como pedir:** confirmar preço por unidade, tamanho e acompanhamentos antes de pedir.
 - **Onde procurar:** Al-Sahaby Lane aparece em guia recente como pista; prato, preço e menu atual não confirmados. Não tratar como oferta garantida.
 
 
@@ -453,8 +457,9 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 ![Café da manhã servido em restaurante da vila núbia de Gharb Soheil](https://commons.wikimedia.org/wiki/Special:FilePath/Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil%2C_Arti_ka_Hotel_%26_Restaurant%2C_Aswan_at_7_September_2021.jpg?width=960)
 
 <small>Foto: Same7.sabry, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil,_Arti_ka_Hotel_%26_Restaurant,_Aswan_at_7_September_2021.jpg). Registro feito no Arti ka Hotel & Restaurant, Gharb Soheil, em 2021; é referência de culinária regional, não fotografia do Nubian Dreams nem prova de seu menu.</small>
-- **Relação:** especialidade regional do sul do Egito e da região núbia.
-- **Composição:** receitas familiares variam e podem incluir ensopados, arroz, legumes, carnes e pães locais; não há uma receita única.
+- **Relação e contexto:** a culinária núbia reflete tradições comunitárias do sul do Egito e do vale do Nilo, com receitas familiares e ingredientes locais. Não há um prato único que represente toda a região.
+- **Composição:** receitas variam e podem incluir ensopados, arroz, legumes, carnes, molhos e pães locais como gourrasa.
+- **Experiência:** combinar a refeição com visita respeitosa à vila, contratada com anfitriões locais; não fotografar moradores sem consentimento.
 - **Onde experimentar:** **Nubian Dreams Restaurant & Café**, na Ilha Elefantina, próximo à balsa pública, ou **Kush Nubian Restaurant**, também na ilha. A culinária núbia/egípcia é indicada por listagens; pratos individuais e menu atual não confirmados.
 
 
@@ -465,8 +470,8 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 
 #### Karkadeh (كركديه)
 - **Imagem:** não incorporada nesta revisão; não foi localizada fotografia com licença aberta confirmada.
-- **Relação:** bebida popular, servida quente ou fria.
-- **Composição:** infusão de hibisco, às vezes adoçada.
+- **Relação e contexto:** infusão muito difundida no Egito, frequentemente associada à hospitalidade e servida quente ou fria.
+- **Composição:** hibisco seco em infusão; pode vir adoçado. Perguntar se é preparado na hora e se contém açúcar.
 - **Onde procurar:** cafés e restaurantes núbios em Aswan; oferta específica a confirmar.
 
 #### Fichas dos estabelecimentos — imagem, menu e dados práticos
@@ -599,6 +604,7 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 | Ônibus | em geral 9–10 h ou mais | Pode ser econômico, mas tende a ser menos confortável e sujeito a variação de tempo. |
 
 - Se optar por trem, consultar a Egyptian National Railways e confirmar a regra de compra para passaporte estrangeiro. O serviço sleeper também pode ser consultado diretamente com a Abela Trains.
+- **Limitação para estrangeiros:** o portal da Egyptian National Railways informa que a reserva online está disponível apenas para cidadãos egípcios e que a reserva para outras nacionalidades está “em construção”. Não contar com compra online direta pelo portal com passaporte brasileiro; confirmar canal autorizado e disponibilidade antes de fixar o trem no calendário.
 - Não marcar visita ou conexão apertada logo após uma viagem noturna; prever descanso e traslado da estação/hotel.
 
 ##### Luxor — margem leste e margem oeste
@@ -740,7 +746,7 @@ A diferença estimada é pequena diante da incerteza das tarifas futuras e da so
 
 #### Entrada, visto e passaporte — brasileiros
 - Brasileiros constam entre as nacionalidades elegíveis ao e-Visa oficial do Egito.
-- O portal oficial lista e-Visa turístico de entrada única por US$30 e múltiplas entradas por US$65; brasileiros constam entre as nacionalidades elegíveis. Para o roteiro com uma entrada, a provisão usa US$30 por pessoa. Confirmar modalidade, prazo e eventual alteração de tarifa antes de embarcar.
+- O portal oficial lista e-Visa turístico de entrada única por US$30 e múltiplas entradas por US$65; brasileiros constam entre as nacionalidades elegíveis. Para o roteiro com uma entrada, a provisão de trabalho é US$30 por pessoa. Isso não equivale a visto aprovado nem garante admissão: solicitar apenas pelo portal oficial, com antecedência, e confirmar se o tipo de entrada corresponde ao itinerário.
 - O portal oficial exige passaporte válido por pelo menos 6 meses a partir da chegada. Levar impressão do e-Visa quando aplicável, itinerário e dados de hospedagem.
 - Solicitar somente pelo portal oficial: https://visa2egypt.gov.eg/.
 
@@ -752,14 +758,33 @@ A diferença estimada é pequena diante da incerteza das tarifas futuras e da so
 - Em mesquitas e bairros tradicionais, usar roupas discretas que cubram ombros e joelhos; mulheres devem levar lenço para cobrir os cabelos quando exigido. Retirar calçados quando indicado.
 - Demonstrações públicas de afeto devem ser discretas. Respeitar horários de oração e costumes durante o Ramadã.
 - Combinar preços e serviços antes de aceitar transporte, passeio, fotografia ou ajuda; negociar com calma em bazares.
-- Pedir autorização antes de fotografar pessoas. Não fotografar instalações militares ou de segurança.
+- Pedir autorização antes de fotografar pessoas. O turismo oficial informa que não se deve fotografar crianças e que fotografar cidadãos egípcios exige consentimento por escrito. Não fotografar instalações militares, policiais, aeroportos ou estruturas de segurança.
+- O turismo oficial informa que fotografia pessoal não comercial é geralmente permitida em áreas públicas, sítios e museus sem flash em ambientes internos; equipamentos profissionais, iluminação e uso comercial podem exigir autorização. Seguir sinalização e instruções locais.
 - Gorjetas (baksheesh) são comuns; ter notas pequenas e não se sentir obrigado a pagar por abordagens não solicitadas.
 
 **Para mulheres:** avisos oficiais relatam assédio verbal e físico, inclusive contra estrangeiras. Preferir aplicativos de transporte ou transfers confiáveis, evitar caminhar sozinha à noite e áreas arqueológicas isoladas. Se houver assédio, procurar funcionários do sítio ou polícia turística. Vestimenta discreta pode facilitar visitas religiosas, mas não transfere à viajante a responsabilidade por assédio.
 
 **Para homens:** evitar confrontos com vendedores insistentes, falsos guias e motoristas; esclarecer preços antes de aceitar serviços. Manter postura respeitosa em locais religiosos e evitar convites de desconhecidos para locais sem reputação ou preços claros.
 
-**Para ambos:** separar passaportes e dinheiro reserva; usar operadores com avaliações verificáveis; contratar seguro com cobertura médica, evacuação e repatriação; confirmar previamente documentos exigidos pelo hotel.
+**Para ambos:** separar passaportes e dinheiro reserva; usar operadores com avaliações verificáveis; contratar seguro com cobertura médica, evacuação e repatriação; confirmar previamente documentos exigidos pelo hotel. Não levar drones sem autorização prévia; evitar manifestações e áreas com alertas oficiais.
+
+#### Saúde, prevenção e acessibilidade
+- Consultar clínica de medicina do viajante antes da partida para avaliar vacinas de rotina, hepatite A, febre tifoide e outras recomendações conforme histórico e itinerário. Levar medicamentos regulares na embalagem original e receita, se possível.
+- Beber água engarrafada lacrada, evitar gelo de origem desconhecida e preferir alimentos preparados na hora e bem cozidos. Higienizar as mãos e levar sais de reidratação oral.
+- Usar protetor solar, chapéu, óculos, calçado confortável e roupas leves. Levar uma camada para ambientes com ar-condicionado e noites mais frescas.
+- A assistência médica e a acessibilidade podem ser limitadas fora dos grandes centros. O seguro deve cobrir atendimento, hospitalização, evacuação e repatriação; confirmar exclusões e contato 24h.
+- Sítios arqueológicos podem ter areia, pedra, degraus, rampas íngremes e pouca sombra. Consultar cada atração sobre acessibilidade antes de fechar o dia.
+
+#### Contatos úteis e emergência
+| Serviço | Número / canal | Uso |
+|---|---|---|
+| Polícia | **122** | Emergência policial local |
+| Ambulância | **123** | Emergência médica |
+| Polícia turística | **126** | Ocorrências e apoio a visitantes |
+| Ministério do Turismo e Antiguidades | **19654** | Reclamações sobre serviços e locais turísticos |
+| Embaixada do Brasil no Cairo | [Portal consular oficial](https://ec-cairo.itamaraty.gov.br/) | Agendamento e orientações; confirmar contato de plantão antes da viagem |
+
+Guardar os números offline e nos telefones dos dois viajantes. Em emergência, acionar primeiro o serviço local adequado, depois o seguro e a Embaixada quando houver necessidade consular. Reconfirmar números e canais antes do embarque.
 
 ### Emergências
 - Polícia: 122
