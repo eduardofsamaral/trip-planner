@@ -252,6 +252,8 @@ Esta seção complementa a distribuição de hospedagens. Os tempos são estimat
 
 ### 9. Atrações por cidade ou região
 
+> **Leitura visual:** comece pelas fotografias e fichas das atrações prioritárias; em seguida, use o catálogo por cidade para entender o encaixe no roteiro. As imagens ilustram os lugares, mas não confirmam funcionamento, acesso ou condições na data da viagem.
+
 #### Índice de cidades e regiões
 
 - [Beijing](#beijing)
@@ -261,45 +263,6 @@ Esta seção complementa a distribuição de hospedagens. Os tempos são estimat
 - [Zhangjiajie e Furong](#zhangjiajie-e-furong)
 - [Chongqing](#chongqing)
 
-
-#### Atrações e passeios por cidade ou região
-
-### Beijing
-- Cidade Proibida e eixo imperial.
-- Templo do Céu.
-- Palácio de Verão.
-- Grande Muralha em Mutianyu (bate-volta de dia inteiro).
-
-### Xi’an
-- Exército de Terracota.
-- Muralhas históricas.
-- Bairro Muçulmano e áreas históricas centrais.
-- Huaqing Palace apenas como extensão opcional, sem comprometer a visita principal.
-
-### Chengdu
-- Centro de conservação de pandas.
-- Passeios urbanos, cultura e gastronomia de Sichuan.
-- Leshan e o Grande Buda permanecem opcionais; só incluir se substituir um dia urbano ou se houver ampliação aprovada da estadia.
-
-### Huanglong e Jiuzhaigou
-- Parque Nacional de Jiuzhaigou, em dia próprio.
-- Área cênica de Huanglong, em dia separado, como bate-volta desde Pengfeng; MPV privativo em avaliação como opção principal e ônibus compartilhado/público mantido como alternativa a confirmar.
-- Manter três noites consecutivas em uma única hospedagem em Pengfeng; não fazer os parques como bate-volta desde Chengdu.
-
-### Zhangjiajie e Furong
-- Zhangjiajie National Forest Park, distribuído por vários dias.
-- Tianmen Mountain em dia separado.
-- Furong Ancient Town como bate-volta desde Zhangjiajie, preferencialmente à tarde e início da noite.
-
-### Chongqing
-- Hongyadong e áreas urbanas/mirantes.
-- Arquitetura, bairros, paisagem urbana e gastronomia local.
-- Manter dois dias completos como hipótese preliminar.
-
-### Extensões condicionais
-- Hong Kong e Macau: somente nos Modelos A ou B da seção 15.
-- Xangai: somente no Modelo C da seção 15.
-- Essas extensões não integram a rota-base nem seu orçamento.
 
 #### Fotografias das atrações por cidade/região
 
@@ -361,7 +324,56 @@ As imagens são referências visuais dos lugares incluídos no roteiro e não re
 
 As imagens não foram alteradas. As licenças CC BY exigem atribuição; CC BY-SA exige também que adaptações sejam compartilhadas sob licença compatível. Conferir as páginas de origem antes de reutilizar as fotografias fora deste documento.
 
-### 10. Gastronomia e culinária local
+#
+
+#### Atrações e passeios por cidade ou região
+
+### Beijing
+- Cidade Proibida e eixo imperial.
+- Templo do Céu.
+- Palácio de Verão.
+- Grande Muralha em Mutianyu (bate-volta de dia inteiro).
+
+### Xi’an
+- Exército de Terracota.
+- Muralhas históricas.
+- Bairro Muçulmano e áreas históricas centrais.
+- Huaqing Palace apenas como extensão opcional, sem comprometer a visita principal.
+
+### Chengdu
+- Centro de conservação de pandas.
+- Passeios urbanos, cultura e gastronomia de Sichuan.
+- Leshan e o Grande Buda permanecem opcionais; só incluir se substituir um dia urbano ou se houver ampliação aprovada da estadia.
+
+### Huanglong e Jiuzhaigou
+- Parque Nacional de Jiuzhaigou, em dia próprio.
+- Área cênica de Huanglong, em dia separado, como bate-volta desde Pengfeng; MPV privativo em avaliação como opção principal e ônibus compartilhado/público mantido como alternativa a confirmar.
+- Manter três noites consecutivas em uma única hospedagem em Pengfeng; não fazer os parques como bate-volta desde Chengdu.
+
+### Zhangjiajie e Furong
+- Zhangjiajie National Forest Park, distribuído por vários dias.
+- Tianmen Mountain em dia separado.
+- Furong Ancient Town como bate-volta desde Zhangjiajie, preferencialmente à tarde e início da noite.
+
+### Chongqing
+- Hongyadong e áreas urbanas/mirantes.
+- Arquitetura, bairros, paisagem urbana e gastronomia local.
+- Manter dois dias completos como hipótese preliminar.
+
+### Extensões condicionais
+- Hong Kong e Macau: somente nos Modelos A ou B da seção 15.
+- Xangai: somente no Modelo C da seção 15.
+- Essas extensões não integram a rota-base nem seu orçamento.
+
+
+## 10. Gastronomia e culinária local
+
+> **Fichas gastronômicas:** as fotografias junto aos pratos são referências visuais da preparação, não prova de ingredientes, alergênicos ou oferta atual em um restaurante. As especialidades por cidade estão separadas abaixo para facilitar a leitura e a seleção por base.
+
+### Restaurantes e mercados — auditoria visual e confirmação
+**Resultado da revisão:** as fotografias atualmente incorporadas nesta seção representam pratos ou bebidas; nenhuma é uma fotografia identificada de fachada, salão ou ambiente de um restaurante recomendado. Algumas imagens mostram comida servida em contexto de restaurante, mas isso não identifica nem valida o estabelecimento.
+
+**Decisão editorial:** manter essas imagens somente como ilustrações dos pratos, com os créditos correspondentes. Não reutilizá-las como fotografia de restaurante e não acrescentar imagens genéricas de interiores/fachadas. Nesta versão, não há fichas individuais de estabelecimentos com menu atual confirmado; por isso, não há fotografias de restaurantes aprovadas. Uma futura ficha de estabelecimento deverá reunir, separadamente, evidência atual do menu, endereço, bairro, faixa de preço, estado de confirmação e imagem específica com origem, autor e licença verificáveis.
 
 #### Pato laqueado de Beijing
 
@@ -381,12 +393,24 @@ As imagens não foram alteradas. As licenças CC BY exigem atribuição; CC BY-S
 
 
 
-- **Beijing:** pato laqueado (北京烤鸭), macarrão zhajiangmian e jianbing no café da manhã; são especialidades da capital e do norte. O pato costuma ser servido para compartilhar. [Beijing Municipal Government — A Taste of Beijing](https://english.beijing.gov.cn/consuminginbeijing/onedayinbeijing/abiteofbeijing/updatesofabiteofbeijing/202612/t20261207_4972731.html).
-- **Xi’an:** yangrou paomo (caldo de cordeiro com pão), roujiamo (pão recheado com carne) e biangbiang mian (macarrão largo); a cozinha local tem influência das tradições Hui e da Rota da Seda. [China Atlas — pratos regionais](https://thechinaatlas.com/en/what-to-eat-in-china).
-- **Chengdu:** mapo tofu, dan dan mian, wontons long chao shou e hotpot Sichuan; perguntar o nível de pimenta e dormência do sichuan pepper. [China Atlas — pratos regionais](https://thechinaatlas.com/en/what-to-eat-in-china).
-- **Chongqing:** hotpot de Chongqing e xiaomian (macarrão local), com versões bastante picantes; pedir caldo menos picante se necessário. [China Atlas — pratos regionais](https://thechinaatlas.com/en/what-to-eat-in-china).
-- **Zhangjiajie/Furong e Pengfeng (Jiuzhaigou):** experimentar pratos de Hunan e Sichuan conforme a oferta local — carnes salteadas, legumes, tofu e macarrões; a seleção específica de restaurantes e especialidades locais fica a pesquisar, sem atribuir um prato exclusivo à vila ou parque.
-- **Nota prática:** confirmar ingredientes e contaminação cruzada em caso de alergia; pratos de hotpot e molhos podem conter pimenta, óleo de gergelim, soja ou amendoim. Não há restaurantes específicos confirmados nesta síntese.
+#### Beijing
+
+**Especialidades e contexto local:** pato laqueado (北京烤鸭), macarrão zhajiangmian e jianbing no café da manhã; são especialidades da capital e do norte. O pato costuma ser servido para compartilhar. [Beijing Municipal Government — A Taste of Beijing](https://english.beijing.gov.cn/consuminginbeijing/onedayinbeijing/abiteofbeijing/updatesofabiteofbeijing/202612/t20261207_4972731.html).
+#### Xi’an
+
+**Especialidades e contexto local:** yangrou paomo (caldo de cordeiro com pão), roujiamo (pão recheado com carne) e biangbiang mian (macarrão largo); a cozinha local tem influência das tradições Hui e da Rota da Seda. [China Atlas — pratos regionais](https://thechinaatlas.com/en/what-to-eat-in-china).
+#### Chengdu
+
+**Especialidades e contexto local:** mapo tofu, dan dan mian, wontons long chao shou e hotpot Sichuan; perguntar o nível de pimenta e dormência do sichuan pepper. [China Atlas — pratos regionais](https://thechinaatlas.com/en/what-to-eat-in-china).
+#### Chongqing
+
+**Especialidades e contexto local:** hotpot de Chongqing e xiaomian (macarrão local), com versões bastante picantes; pedir caldo menos picante se necessário. [China Atlas — pratos regionais](https://thechinaatlas.com/en/what-to-eat-in-china).
+#### Zhangjiajie/Furong e Pengfeng (Jiuzhaigou)
+
+**Especialidades e contexto local:** experimentar pratos de Hunan e Sichuan conforme a oferta local — carnes salteadas, legumes, tofu e macarrões; a seleção específica de restaurantes e especialidades locais fica a pesquisar, sem atribuir um prato exclusivo à vila ou parque.
+#### Nota prática
+
+**Especialidades e contexto local:** confirmar ingredientes e contaminação cruzada em caso de alergia; pratos de hotpot e molhos podem conter pimenta, óleo de gergelim, soja ou amendoim. Não há restaurantes específicos confirmados nesta síntese.
 
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
