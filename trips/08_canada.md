@@ -241,12 +241,13 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 
 *O Château Frontenac domina a paisagem histórica de Quebec City — fotografia de Wilfredor, [origem](https://commons.wikimedia.org/wiki/File:Chateau_Frontenac_seen_from_the_ramparts_of_Quebec_City.jpg), licença CC0 1.0. Consulta: 12/12/2026.*
 
-> **Categoria:** Atração cultural ou paisagística.
-> **Prioridade editorial:** destaque visual do roteiro; a classificação final deve considerar a relevância para a cidade e o tempo disponível, sem transformar a galeria em reserva.
-> **Localização:** região indicada no título e na descrição existente; endereço e percurso porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar a distribuição diária e a seção de transportes; não estimados a partir da fotografia.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não consolidados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** manter as referências contextuais já citadas no roteiro; os créditos fotográficos não substituem fontes operacionais.
+> **Categoria:** Patrimônio arquitetônico, hotel histórico e marco urbano.
+> **Prioridade:** **Imperdível** — ícone visual de Quebec City e referência para explorar a cidade alta.
+> **Localização:** 1 Rue des Carrières, dentro das muralhas de Vieux-Québec, junto à Terrasse Dufferin.
+> **Duração e esforço:** 30–60 min para observar o exterior e a Terrasse Dufferin, integrados ao passeio pela cidade alta; calçamento e ladeiras podem exigir esforço moderado.
+> **Preço e estado:** exterior e mirantes públicos não exigem ingresso; acesso ao interior depende das áreas abertas ao público, consumo em restaurante/bar ou visita guiada contratada.
+> **Reserva e acesso:** para conhecer espaços internos, reservar restaurante ou experiência apropriada; não presumir circulação livre pelo hotel.
+> **Fonte factual:** [Fairmont — localização](https://www.fairmont.com/en/hotels/quebec-city/fairmont-le-chateau-frontenac/location-contact.html); [Visit Québec City — como visitar](https://www.quebec-cite.com/en/what-to-do-quebec-city/tour-chateau-frontenac); consulta em 13/12/2026.
 
 #### Parliament Hill — Ottawa
 
@@ -256,12 +257,14 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 
 *Parliament Hill é o principal conjunto monumental da etapa em Ottawa — fotografia de S Nameirakpam, [origem](https://commons.wikimedia.org/wiki/File:Parliament_Hill,_Ottawa,_Ontario.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
 
-> **Categoria:** Atração cultural ou paisagística.
-> **Prioridade editorial:** destaque visual do roteiro; a classificação final deve considerar a relevância para a cidade e o tempo disponível, sem transformar a galeria em reserva.
-> **Localização:** região indicada no título e na descrição existente; endereço e percurso porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar a distribuição diária e a seção de transportes; não estimados a partir da fotografia.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não consolidados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** manter as referências contextuais já citadas no roteiro; os créditos fotográficos não substituem fontes operacionais.
+> **Categoria:** Patrimônio cívico, arquitetura e instituições democráticas.
+> **Prioridade:** **Recomendada** — conjunto monumental da capital, com visitas guiadas gratuitas e valor histórico.
+> **Localização:** 111 Wellington Street, Parliament Hill, centro de Ottawa; o acesso de visitantes ocorre pelo Visitor Welcome Centre e entradas específicas de cada edifício.
+> **Duração e esforço:** 45–90 min para visita guiada, conforme edifício e exposição; reservar tempo adicional para controle de segurança.
+> **Preço e estado:** visitas guiadas publicadas como gratuitas; reserva online mostra disponibilidade em tempo real e também pode haver distribuição presencial por ordem de chegada.
+> **Horário e operação:** visitas dependem da atividade parlamentar. O Centre Block permanece em obras/fechado ao público; tours ocorrem no West Block, Senate of Canada Building e East Block, conforme programação.
+> **Acessibilidade e segurança:** o West Block foi reabilitado como espaço acessível; todos os visitantes passam por triagem de segurança.
+> **Fonte factual:** [Ottawa Tourism — tours gratuitos e programação](https://ottawatourism.ca/en/ottawa-insider/parliament-hill-free-tours-and-programming); consulta em 13/12/2026.
 
 #### Vieux-Port de Montreal
 
@@ -271,12 +274,14 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 
 *O Vieux-Port ajuda a contextualizar a área histórica de Montreal — fotografia de Ab78651-11, [origem](https://commons.wikimedia.org/wiki/File:Montreal_Old_Port.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
 
-> **Categoria:** Atração cultural ou paisagística.
-> **Prioridade editorial:** destaque visual do roteiro; a classificação final deve considerar a relevância para a cidade e o tempo disponível, sem transformar a galeria em reserva.
-> **Localização:** região indicada no título e na descrição existente; endereço e percurso porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar a distribuição diária e a seção de transportes; não estimados a partir da fotografia.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não consolidados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** manter as referências contextuais já citadas no roteiro; os créditos fotográficos não substituem fontes operacionais.
+> **Categoria:** Espaço público histórico, lazer e cultura urbana.
+> **Prioridade:** **Recomendada** — conecta Vieux-Montréal ao rio São Lourenço e reúne atividades sazonais.
+> **Localização:** ao longo da Rue de la Commune, entre o rio São Lourenço e Old Montréal; acesso próximo às estações de metrô Champ-de-Mars e Place-d'Armes.
+> **Duração e esforço:** 1–2h para caminhar por um trecho e observar o porto; terreno predominantemente plano, com opções de bancos e áreas de descanso.
+> **Preço e estado:** entrada no espaço público gratuita; atrações específicas, cruzeiros, aluguel de bicicletas e atividades sazonais podem ser pagos.
+> **Horário e operação:** o local informa funcionamento das 6h à meia-noite; atividades variam conforme estação e clima.
+> **Acessibilidade/pagamento:** a circulação externa é ampla; regras e acessibilidade de cada atração devem ser verificadas separadamente. Não há pagamento para a caminhada pública.
+> **Fontes factuais:** [Old Port of Montréal — regras e horários](https://www.oldportofmontreal.com/qa-and-site-regulations); [Tourisme Montréal — Old Port](https://www.mtl.org/en/what-to-do/activities/quays-of-the-old-port-of-montreal); consulta em 13/12/2026.
 
 
 
