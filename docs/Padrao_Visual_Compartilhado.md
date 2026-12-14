@@ -6,7 +6,7 @@ permalink: /metodo/padrao-visual/
 
 # Padrão Visual Compartilhado — Planejador de Viagens
 
-**Versão:** 1.2  
+**Versão:** 1.3  
 **Escopo:** obrigatório para Planejamento Inteligente de Viagens, Guia de Atrações por Cidade e Guia de Gastronomia Local, tanto em uso conjunto quanto isolado.
 
 ## 1. Objetivo
@@ -159,6 +159,50 @@ A apresentação web dos catálogos de atrações e gastronomia utiliza a folha 
 - Os créditos e as fontes permanecem no próprio documento, associados à imagem. A folha de estilos não substitui nem oculta esses dados.
 - A regra é compartilhada: não criar CSS específico por viagem quando o componente global resolver o mesmo problema.
 
+## 8.3 Separação entre fonte integral e página publicada
+
+O roteiro individual é a fonte única de planejamento e pode conter pesquisa, alternativas, decisões em aberto, histórico e roteiro selecionado. A página pública não deve reproduzir automaticamente todo esse conteúdo.
+
+### Regra de publicação
+
+- O padrão para novos roteiros é **conteúdo não publicado até seleção explícita**.
+- A publicação seletiva é ativada no front matter com `publication: "marked"`.
+- Somente o conteúdo entre `<!-- PUBLIC:START -->` e `<!-- PUBLIC:END -->` será entregue ao Jekyll.
+- O conteúdo fora dos blocos públicos permanece no Markdown-fonte, mas é descartado no workspace de build antes da geração do HTML.
+- O front matter é preservado; a ordem dos blocos públicos no arquivo é mantida.
+- Roteiros sem o metadado `publication: "marked"` mantêm temporariamente o comportamento anterior. Não presumir que já estejam protegidos pelo filtro.
+
+### Conteúdo adequado à página pública
+
+Selecionar apenas o que forma um guia útil e coerente para o viajante:
+- apresentação e resumo do destino;
+- roteiro escolhido e logística relevante;
+- atrações, gastronomia e estabelecimentos efetivamente selecionados;
+- mapas que apoiem a compreensão geográfica;
+- custos e horários com estado da informação explícito;
+- documentos, segurança, saúde, acessibilidade e contatos públicos úteis;
+- fontes e créditos necessários para validar o conteúdo publicado.
+
+Manter fora dos blocos públicos, salvo síntese editorial deliberada:
+- alternativas descartadas e comparações internas extensas;
+- deliberações, justificativas de trabalho e decisões ainda não tomadas;
+- histórico de alterações e notas de revisão;
+- pesquisas brutas, hipóteses e pendências de trabalho;
+- conteúdo redundante que não ajude o viajante a usar o roteiro.
+
+### Regras dos marcadores e validação
+
+- Cada marcador ocupa uma linha própria; blocos não podem ser aninhados nem sobrepostos.
+- Todo bloco aberto precisa ser fechado; deve existir pelo menos um bloco público em roteiro marcado.
+- O build deve falhar quando os marcadores forem inválidos, em vez de publicar silenciosamente conteúdo incompleto.
+- Sumário, âncoras, links relativos, mapas, imagens, créditos e fontes devem ser revisados após a filtragem.
+- O HTML/artefato gerado deve ser inspecionado para confirmar que seções internas e marcadores não foram publicados.
+- A filtragem acontece antes do Jekyll e não altera o arquivo-fonte versionado.
+
+### Limite de segurança
+
+O filtro controla apenas o site gerado. Em um repositório público, o Markdown original e seu histórico continuam públicos. Não colocar dados pessoais, documentos, informações de saúde, dados privados de contato, localizadores de reservas ou credenciais no repositório, mesmo fora dos blocos publicados. Conteúdo confidencial deve ficar em armazenamento privado apropriado.
+
 ## 9. Densidade e equilíbrio
 
 - Priorizar imagens grandes o suficiente para serem reconhecidas, sem deixar que ocupem mais espaço que o conteúdo útil.
@@ -192,5 +236,6 @@ Antes de entregar, verificar:
 ---
 
 - **1.2 — 14/12/2026:** documentada a implementação web compartilhada das fichas editoriais em `assets/main.scss`, com o componente responsivo `experience-card` e fallback textual para itens sem imagem validada.
+- **1.3 — 14/12/2026:** incorporada a regra de publicação seletiva: fonte Markdown integral, blocos públicos explícitos processados antes do Jekyll, conteúdo interno excluído do site, migração gradual e ressalva de que o repositório público não oferece confidencialidade.
 
 **Princípio central:** cada Skill deve produzir uma entrega visualmente completa e editorialmente atraente mesmo quando executada de forma independente. A identidade é compartilhada; a composição é específica para cada assunto.
