@@ -247,22 +247,45 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <h4 class="experience-region" id="cairo-gize">Cairo/Gizé</h4>
 
-<article class="experience-card" markdown="1">
+<article class="experience-card experience-card--feature" markdown="1">
 
-##### Planalto de Gizé e Esfinge  
-![Pirâmides de Gizé](https://commons.wikimedia.org/wiki/Special:FilePath/GizaPyramids.jpg?width=960)
+<header class="experience-card__header">
+  <h5>Planalto de Gizé e Esfinge</h5>
+  <span class="experience-card__priority">Imperdível</span>
+</header>
 
-<small>Foto: Abhishek Vijay, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:GizaPyramids.jpg).</small>
+<div class="experience-card__hero">
+  <figure class="experience-card__photo">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/GizaPyramids.jpg?width=1200" alt="Pirâmides de Gizé vistas a partir do planalto, com a paisagem desértica em primeiro plano" loading="lazy">
+    <figcaption>Foto: Abhishek Vijay, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:GizaPyramids.jpg">origem</a>.</figcaption>
+  </figure>
+  <div class="experience-card__intro">
+    <p>A necrópole reúne as pirâmides da IV Dinastia, construídas como complexos funerários reais. A Esfinge integra a paisagem monumental e sua interpretação está ligada ao poder régio e à proteção simbólica do planalto.</p>
+    <p class="experience-card__lead"><strong>O essencial:</strong> um conjunto arqueológico central para compreender a paisagem funerária do Egito Antigo.</p>
+  </div>
+</div>
 
-- **Prioridade:** imperdível — conjunto arqueológico central para a viagem.
-- **Contexto histórico:** a necrópole reúne as pirâmides da IV Dinastia, construídas como complexos funerários reais. A Esfinge integra a paisagem monumental e sua interpretação está ligada ao poder régio e à proteção simbólica do planalto.
-- **O que observar:** escala e orientação das pirâmides, templos funerários, mastabas e a relação visual entre a Esfinge e o planalto. A visita externa já oferece leitura importante; entrar na Grande Pirâmide é opcional e envolve passagem estreita, inclinada e pouco confortável para claustrofobia ou mobilidade reduzida.
-- **Duração/esforço:** 3–5 h no sítio, além do transporte; caminhada sob sol e areia, terreno irregular e pouca sombra.
-- **Acesso e custo:** a tabela ministerial consultada indica EGP 700 para a necrópole e EGP 1.000 adicionais para a Pirâmide de Quéops, por adulto estrangeiro. A Esfinge consta no quadro de visita privada fora do horário regular; não presumir acesso independente incluído.
-- **Estratégia de visita:** chegar na abertura, combinar portão e transfer de retorno, levar água e proteção solar. Rejeitar ofertas de “ajuda” ou passeio não solicitado; confirmar inclusões e preço antes de aceitar serviço.
-- **Época:** outubro–março e começo da manhã; abril avançado é menos confortável pelo calor e poeira.
+<div class="experience-card__stats" aria-label="Resumo da visita">
+  <div class="experience-card__stat"><span>Duração no sítio</span><strong>3–5 h</strong><small>Além do transporte</small></div>
+  <div class="experience-card__stat"><span>Esforço</span><strong>Exigente</strong><small>Areia, sol e terreno irregular</small></div>
+  <div class="experience-card__stat"><span>Melhor período</span><strong>Manhã</strong><small>Outubro a março</small></div>
+</div>
 
-
+<div class="experience-card__details">
+  <section class="experience-card__detail">
+    <h6>O que observar</h6>
+    <p>Escala e orientação das pirâmides, templos funerários, mastabas e a relação visual entre a Esfinge e o planalto. A visita externa já oferece leitura importante.</p>
+    <p>Entrar na Grande Pirâmide é opcional e envolve passagem estreita, inclinada e pouco confortável para pessoas com claustrofobia ou mobilidade reduzida.</p>
+  </section>
+  <section class="experience-card__detail">
+    <h6>Acesso e custo</h6>
+    <p>A tabela ministerial consultada indica EGP 700 para a necrópole e EGP 1.000 adicionais para a Pirâmide de Quéops, por adulto estrangeiro. A Esfinge consta no quadro de visita privada fora do horário regular; não presumir acesso independente incluído.</p>
+  </section>
+  <section class="experience-card__detail experience-card__detail--tip">
+    <h6>Estratégia de visita</h6>
+    <p>Chegar na abertura, combinar portão e transfer de retorno, levar água e proteção solar. Rejeitar ofertas de “ajuda” ou passeio não solicitado; confirmar inclusões e preço antes de aceitar serviço.</p>
+  </section>
+</div>
 
 </article>
 
