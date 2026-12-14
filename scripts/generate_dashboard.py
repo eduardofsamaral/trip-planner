@@ -20,7 +20,7 @@ LEGACY_METADATA_FIELDS = {"trip_id", "trip_name"}
 OPTIONAL_METADATA_FIELDS = {
     "region", "countries", "status", "season", "duration_nights", "duration_days",
     "start_city", "end_city", "cover_image", "cover_alt", "cover_credit",
-    "cover_source", "cover_license", "summary",
+    "cover_source", "cover_license", "summary", "publication",
 }
 VALID_REGIONS = {
     "África", "América Central e Caribe", "América do Norte",
@@ -109,6 +109,8 @@ def parse_frontmatter(content):
         value = values[key]
         if value is not None and (not isinstance(value, str) or not value.strip()):
             raise ValueError(f"{key} deve ser uma string não vazia ou null")
+    if values.get("publication") not in (None, "marked"):
+        raise ValueError("publication deve ser marked quando informado")
     if values.get("region") is not None and values["region"] not in VALID_REGIONS:
         raise ValueError("region deve usar o vocabulário geográfico controlado")
     if values.get("status") is not None and values["status"] not in VALID_STATUSES:

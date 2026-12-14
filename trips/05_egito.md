@@ -1,6 +1,7 @@
 ---
 number: "05"
 title: "Egito"
+publication: "marked"
 region: "África"
 countries: ["Egito"]
 status: "em_planejamento"
@@ -9,6 +10,8 @@ duration_nights: 13
 start_city: "Recife"
 end_city: "Recife"
 ---
+
+<!-- PUBLIC:START -->
 
 # Viagem 5 — Egito: civilização do Nilo
 
@@ -75,6 +78,8 @@ end_city: "Recife"
 ![Templo de Philae em Aswan](https://commons.wikimedia.org/wiki/Special:FilePath/The_Philae_temple.jpg?width=960)
 
 **Créditos da galeria:** Giza — Ahmedalbadawy, CC BY-SA 4.0 ([origem](https://commons.wikimedia.org/wiki/File:Giza-Pyramids.jpg)); GEM — Slyronit, CC BY-SA 4.0 ([origem](https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_Facade.jpg)); Karnak — Ashrafkhfagh, CC BY-SA 4.0 ([origem](https://commons.wikimedia.org/wiki/File:Karnak_Temple_%2C_Luxor_%2C_Egypt.jpg)); Philae — Mohamed abdelzaher, CC BY-SA 4.0 ([origem](https://commons.wikimedia.org/wiki/File:The_Philae_temple.jpg)). Consultadas em 13/12/2026.
+
+<!-- PUBLIC:END -->
 
 ## Bloco A — Decidir se vale a pena
 
@@ -225,112 +230,186 @@ A sequência sugerida é Recife → Cairo/Gizé → Luxor → Aswan → Cairo (o
 
 Com Cairo/Gizé e Luxor apenas, reservar aproximadamente 10–13 dias incluindo voos, conforme a malha aérea. Aswan e Abu Simbel são a extensão prioritária caso se queira aprofundar a experiência egípcia.
 
+<!-- PUBLIC:START -->
+
 ### 9. Atrações por cidade ou região
 
 Seleção editorial resumida das atrações prioritárias. As fichas de acesso e excursões ficam na seção 11; preços são referências, não tarifas garantidas.
 
 #### Cairo/Gizé — atrações
 
-**Planalto de Gizé e Esfinge**  
+<article class="experience-card" markdown="1">
+
+#### Planalto de Gizé e Esfinge  
 ![Pirâmides de Gizé](https://commons.wikimedia.org/wiki/Special:FilePath/GizaPyramids.jpg?width=960)
 
 <small>Foto: Abhishek Vijay, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:GizaPyramids.jpg).</small>
 
 - **Prioridade:** imperdível — conjunto arqueológico central para a viagem.
-- **Experiência/localização:** pirâmides, Esfinge e mirantes no planalto de Gizé.
-- **Duração/esforço:** 3–5 h no sítio, além do transporte; caminhada sob sol e areia.
-- **Preço de referência:** EGP 700 adulto estrangeiro para a área; interior de Quéops EGP 1.000 adicional.
+- **Contexto histórico:** a necrópole reúne as pirâmides da IV Dinastia, construídas como complexos funerários reais. A Esfinge integra a paisagem monumental e sua interpretação está ligada ao poder régio e à proteção simbólica do planalto.
+- **O que observar:** escala e orientação das pirâmides, templos funerários, mastabas e a relação visual entre a Esfinge e o planalto. A visita externa já oferece leitura importante; entrar na Grande Pirâmide é opcional e envolve passagem estreita, inclinada e pouco confortável para claustrofobia ou mobilidade reduzida.
+- **Duração/esforço:** 3–5 h no sítio, além do transporte; caminhada sob sol e areia, terreno irregular e pouca sombra.
+- **Acesso e custo:** a tabela ministerial consultada indica EGP 700 para a necrópole e EGP 1.000 adicionais para a Pirâmide de Quéops, por adulto estrangeiro. A Esfinge consta no quadro de visita privada fora do horário regular; não presumir acesso independente incluído.
+- **Estratégia de visita:** chegar na abertura, combinar portão e transfer de retorno, levar água e proteção solar. Rejeitar ofertas de “ajuda” ou passeio não solicitado; confirmar inclusões e preço antes de aceitar serviço.
 - **Época:** outubro–março e começo da manhã; abril avançado é menos confortável pelo calor e poeira.
 
-**Grande Museu Egípcio (GEM)**  
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Grande Museu Egípcio (GEM)  
 ![Salão do Grande Museu Egípcio](https://commons.wikimedia.org/wiki/Special:FilePath/Hall_Grand_Egyptian_museum.jpg?width=960)
 
 <small>Foto: Mohamed abdelzaher, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Hall_Grand_Egyptian_museum.jpg).</small>
 
 - **Prioridade:** imperdível — coleção de grande escala dedicada à civilização egípcia.
-- **Localização/duração:** Gizé, próximo ao planalto; reservar pelo menos 3–4 h.
-- **Preço de referência:** EGP 1.830 adulto estrangeiro desde 01/11/2026; ingresso com horário.
-- **Operação:** comprar no [portal oficial](https://tickets.gem.eg/) e confirmar regras antes da visita.
+- **Contexto:** o museu organiza objetos e narrativas de longa duração e ajuda a contextualizar necrópoles e templos. Complementa, mas não substitui, o Museu Nacional da Civilização Egípcia (NMEC), que abriga a Galeria das Múmias Reais.
+- **O que priorizar:** galerias principais, escadaria monumental, objetos de Tutancâmon conforme a configuração expositiva vigente e vistas para o planalto. Selecionar núcleos e fazer pausas em vez de tentar ver tudo rapidamente.
+- **Localização/duração:** Gizé, próximo ao planalto; reservar pelo menos 3–4 h, podendo ocupar meio dia ou mais.
+- **Preço de referência:** EGP 1.830 adulto estrangeiro desde 01/11/2026, conforme registro anterior; reconfirmar no checkout oficial, pois tarifas podem mudar.
+- **Operação:** comprar no [portal oficial](https://tickets.gem.eg/) e confirmar horário, itens permitidos e política de fotografia.
+- **Conforto:** boa alternativa para o período mais quente do dia; prever tempo para controles de segurança.
 
-**Saqqara e Mênfis**
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Saqqara e Mênfis
 - **Imagem:** não incorporada nesta revisão; não foi validada uma fotografia específica com licença aberta adequada para reutilização.
 - **Prioridade:** recomendada — pirâmide escalonada de Djoser e vestígios da antiga capital.
-- **Logística:** excursão de dia inteiro desde Cairo; estimar 1h–1h30 por sentido porta a porta desde hotel central, mais 3–4 h de visita.
-- **Preço:** ingresso all-inclusive de Saqqara foi listado em EGP 1.400 para estrangeiro na tabela oficial consultada em dezembro de 2026; confirmar áreas incluídas e bilhete de Mênfis.
+- **Contexto histórico:** a pirâmide escalonada de Djoser, associada ao arquiteto Imhotep, marca etapa decisiva na evolução das construções monumentais em pedra. A necrópole reúne túmulos de diferentes períodos; Mênfis foi centro político e religioso fundamental.
+- **O que observar:** complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.
+- **Logística:** excursão de dia inteiro desde Cairo; estimar 1h–1h30 por sentido porta a porta desde hotel central, mais 3–4 h de visita. O sítio é disperso; motorista/guia facilita a sequência e reduz espera sob o sol.
+- **Preço:** o bilhete all-inclusive de Saqqara aparece por EGP 1.400 para estrangeiro na tabela oficial consultada; inclui complexo de Djoser, várias tumbas e Museu Imhotep. Mênfis pode exigir bilhete separado; confirmar o escopo.
+- **Estratégia:** combinar Saqqara e Mênfis no mesmo dia com transporte reservado e sequência definida. Dahshur seria extensão adicional, não incluída nesta visita-base.
 
-**Cidadela de Saladino e Cairo histórico**
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Cidadela de Saladino e Cairo histórico
 - **Imagem:** não incorporada nesta revisão; não foi validada uma fotografia específica com licença aberta adequada para reutilização.
 - **Prioridade:** recomendada — arquitetura islâmica, Mesquita de Muhammad Ali e panorama urbano.
-- **Logística:** 2–3 h na Cidadela; combinar com o centro histórico somente se o trânsito permitir.
-- **Preço de referência:** EGP 550 adulto estrangeiro na tabela consultada em dezembro de 2026.
+- **Contexto:** a Cidadela foi núcleo de poder e defesa do Cairo por séculos; a Mesquita de Muhammad Ali, com cúpulas e minaretes de influência otomana, domina o horizonte. O Cairo histórico reúne camadas fatímidas, mamelucas e otomanas.
+- **O que observar:** pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a cidade antiga. Na mesquita, seguir regras locais de vestimenta, calçados e comportamento.
+- **Logística:** 2–3 h na Cidadela; combinar com o centro histórico somente se o trânsito permitir. Escolher um trecho delimitado para o passeio a pé, em vez de tentar cobrir toda a área em uma tarde.
+- **Preço de referência:** EGP 550 adulto estrangeiro na tabela ministerial consultada; conferir se os edifícios visitados estão incluídos.
+
+
+</article>
 
 #### Luxor — atrações
 
-**Karnak**  
+<article class="experience-card" markdown="1">
+
+#### Karnak  
 ![Templo de Karnak](https://commons.wikimedia.org/wiki/Special:FilePath/Karnak_temple%2C_Luxor%2C_Egypt.JPG?width=960)
 
 <small>Foto: May Hachem93, Wikimedia Commons, CC BY-SA 3.0 — [origem](https://commons.wikimedia.org/wiki/File:Karnak_temple,_Luxor,_Egypt.JPG).</small>
 
 - **Prioridade:** imperdível — vasto complexo religioso e salão hipostilo.
-- **Localização/duração:** margem leste; 2–3 h, com caminhada extensa em área aberta.
-- **Preço de referência:** EGP 600 adulto estrangeiro.
+- **Contexto histórico:** Karnak foi grande centro de culto de Amon e recebeu ampliações sucessivas ao longo de muitos séculos. É um conjunto de recintos, eixos processionais, obeliscos e espaços cerimoniais, não um templo isolado.
+- **O que observar:** avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições. Um guia de egiptologia ajuda a distinguir fases construtivas, mas não é obrigatório.
+- **Localização/duração:** margem leste; 2–3 h, com caminhada extensa em área aberta e piso irregular.
+- **Preço de referência:** confirmar tarifa atual no portal oficial; o valor antigo de EGP 600 precisa ser reconferido.
 - **Época:** outubro–março, início da manhã; tardes de abril a setembro são menos favoráveis.
 
-**Templo de Luxor**
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Templo de Luxor
 - **Imagem:** não incorporada; a fotografia encontrada não teve licença de reutilização confirmada nesta revisão.
 - **Prioridade:** imperdível — templo central da cidade, especialmente expressivo no fim da tarde/noite.
+- **Contexto histórico:** dedicado principalmente à tríade tebana, foi ligado a cerimônias régias e à renovação simbólica do poder do faraó. A avenida de esfinges conecta a área ao complexo de Karnak.
+- **O que observar:** pátios, colunatas, relevos e iluminação noturna, quando disponível. A visita noturna é possibilidade, não garantia de funcionamento.
 - **Localização/duração:** margem leste, centro; 1–2 h.
-- **Preço de referência:** EGP 500 adulto estrangeiro.
-- **Operação:** horários noturnos e bilhete a reconfirmar.
+- **Preço de referência:** confirmar tarifa atual na tabela oficial; EGP 500 é valor antigo a reconferir.
+- **Operação:** consultar horário do dia, última entrada e disponibilidade noturna antes de organizar jantar ou transporte.
 
-**Vale dos Reis e Templo de Hatshepsut**
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Vale dos Reis e Templo de Hatshepsut
 - **Imagem:** não incorporada; a licença da fotografia selecionada não foi confirmada para reutilização.
 - **Prioridade:** imperdível — necrópole real e templo funerário na margem oeste.
-- **Duração/esforço:** 4–5 h de visita, normalmente dia inteiro com transfers; terreno irregular, rampas e exposição solar.
-- **Preço de referência:** Vale dos Reis EGP 750 (três tumbas padrão) e Hatshepsut EGP 440; tumbas especiais à parte.
+- **Contexto histórico:** o Vale dos Reis foi necrópole de faraós do Novo Reino; tumbas escavadas na rocha preservam corredores decorados com textos e imagens funerárias. Hatshepsut construiu um templo em terraços junto aos penhascos de Deir el-Bahari, associado à legitimação de seu reinado.
+- **O que observar:** comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e respeitar limites de lotação e fotografia. No templo, observar a composição em terraços e o cenário natural.
+- **Duração/esforço:** 4–5 h de visita, normalmente dia inteiro com transfers; terreno irregular, rampas, escadas e exposição solar. A visita pode ser cansativa em sequência com Karnak no mesmo dia.
+- **Preço de referência:** EGP 750 para três tumbas e EGP 440 para Hatshepsut são valores anteriores que precisam ser reconferidos na tabela vigente; tumbas especiais podem exigir bilhete adicional.
 - **Época:** outubro–março, saída cedo; abril avançado e verão são menos confortáveis.
+
+
+</article>
 
 #### Aswan e Abu Simbel — atrações
 
-**Templo de Philae**  
+<article class="experience-card" markdown="1">
+
+#### Templo de Philae  
 ![Templo de Philae](https://commons.wikimedia.org/wiki/Special:FilePath/Aswan_Philae_temple.jpg?width=960)
 
 <small>Foto: Mmelouk, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Aswan_Philae_temple.jpg).</small>
 
-- **Prioridade:** imperdível — complexo dedicado a Ísis, transferido para a Ilha Agilkia.
-- **Duração/esforço:** 2–3 h incluindo embarque e visita; barco obrigatório desde a marina.
-- **Preço de referência:** EGP 550 adulto estrangeiro; não presumir que o barco esteja incluído.
+- **Prioridade:** imperdível — complexo dedicado a Ísis, transferido para a Ilha Agilkia durante a campanha internacional de salvamento dos monumentos da Núbia, após a construção da barragem de Aswan.
+- **Contexto:** além do valor religioso do culto de Ísis, Philae é exemplo importante de cooperação internacional para preservar patrimônio ameaçado pela elevação das águas do Nilo.
+- **O que observar:** pavilhões, colunatas, relevos e paisagem da ilha. A travessia de barco faz parte da experiência; combinar preço e espera antes de embarcar.
+- **Duração/esforço:** 2–3 h incluindo embarque e visita; barco obrigatório desde a marina. Há escadas, embarcadouro e piso irregular.
+- **Preço de referência:** confirmar ingresso no portal oficial e perguntar separadamente pelo barco; não presumir que o transfer aquático esteja incluído.
 - **Época:** outubro–março; manhã ou fim da tarde.
 
-**Abu Simbel — templos de Ramsés II e Nefertari**  
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Abu Simbel — templos de Ramsés II e Nefertari  
 ![Templos de Abu Simbel](https://commons.wikimedia.org/wiki/Special:FilePath/Abu_Simbel.jpg?width=960)
 
 <small>Foto: David Mateos García, Wikimedia Commons, CC BY 2.0 — [origem](https://commons.wikimedia.org/wiki/File:Abu_Simbel.jpg).</small>
 
 - **Prioridade:** imperdível em valor arqueológico, mas logística condiciona a inclusão.
+- **Contexto histórico:** os templos foram construídos no reinado de Ramsés II e dedicados a divindades e à imagem régia. Foram desmontados e reconstruídos em terreno mais alto para evitar a inundação do reservatório de Aswan; a operação tornou-se símbolo da campanha internacional de salvamento da Núbia.
+- **O que observar:** fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor. A iluminação interior e o alinhamento solar são temas de interpretação, não espetáculo garantido na visita comum.
 - **Duração/esforço:** 1h30–2h no sítio; estrada de 3–3h30 por sentido desde Aswan, logo não é bate-volta rodoviário elegível.
-- **Preço de referência:** EGP 822 na estimativa anterior; reconfirmar, pois listas secundárias recentes divergem.
+- **Preço de referência:** não usar EGP 822 sem confirmação; consultar a tabela oficial vigente e verificar se o ingresso cobre os dois templos.
 - **Formato:** pernoite terrestre opcional e preferencial para estudo, substituindo uma noite de Aswan; voo de ida e volta no mesmo dia apenas se confirmado.
 
+
+
+</article>
+
 #### Ingressos e custos de referência
-Tarifas de referência para visitantes estrangeiros consultadas em dezembro de 2026; sujeitas a reajustes. Confirmar no portal oficial antes da compra.
+Tarifas publicadas pelo Ministério do Turismo e Antiguidades para visitantes estrangeiros, consultadas em dezembro de 2026; sujeitas a reajustes e diferenças entre temporada de inverno/verão. A tabela oficial distingue ingresso de sítio, serviços especiais e horários. Confirmar preço e inclusões na data da visita.
 
 | Local | Referência por adulto | Observações |
 |---|---:|---|
-| Planalto de Gizé | EGP 700 | Entrada na área arqueológica |
-| Grande Pirâmide de Quéops | EGP 1.000 | Opcional, além do ingresso do planalto |
-| Grande Museu Egípcio (GEM) | EGP 1.830 | Ingresso com horário; confirmar no portal |
-| Museu Egípcio da Praça Tahrir | EGP 550 | Alternativa/complemento |
-| Cidadela de Saladino | EGP 550 | Cairo |
-| Karnak | EGP 600 | Complexo de templos |
-| Templo de Luxor | EGP 500 | Conferir horário vigente |
-| Vale dos Reis | EGP 750 | Três tumbas padrão; tumbas especiais à parte |
-| Templo de Hatshepsut | EGP 440 | Margem oeste de Luxor |
-| Saqqara | EGP 600 | Bilhete geral; áreas/tumbas especiais à parte |
-| Templo de Philae | EGP 550 | Aswan |
-| Abu Simbel | EGP 822 | Confirmar bilhete e eventual taxa/serviço adicional |
+| Necrópole de Gizé | EGP 700 | Tarifa estrangeiro publicada; não inclui entrada interna nas pirâmides |
+| Pirâmide de Quéops | EGP 1.000 | Adicional; tabela indica horário 7h–17h e pausa ao meio-dia |
+| Grande Museu Egípcio (GEM) | EGP 1.830 | Referência registrada desde 01/11/2026; confirmar no checkout |
+| Museu Nacional da Civilização Egípcia (NMEC) | EGP 550 | Referência oficial; Galeria das Múmias Reais |
+| Cidadela de Saladino | EGP 550 | Tarifa estrangeiro publicada; horário de inverno 8h–17h |
+| Saqqara — bilhete all-inclusive | EGP 1.400 | Inclui complexo de Djoser, tumbas listadas e Museu Imhotep; 8h–16h |
+| Karnak | A reconfirmar | Não manter EGP 600 como tarifa atual sem validação |
+| Templo de Luxor | A reconfirmar | Não manter EGP 500 como tarifa atual sem validação |
+| Vale dos Reis | A reconfirmar | Bilhete padrão e tumbas especiais podem ser cobrados separadamente |
+| Templo de Hatshepsut | A reconfirmar | Margem oeste de Luxor |
+| Templo de Philae | A reconfirmar | Barco da marina pode ser custo separado |
+| Abu Simbel | A reconfirmar | Confirmar tarifa e se o bilhete cobre os dois templos |
 
-**Cesta indicativa do roteiro-base:** somando Gizé, GEM, Saqqara, Cidadela, Karnak, Templo de Luxor, Vale dos Reis, Hatshepsut, Philae e Abu Simbel, a referência é aproximadamente **EGP 7.342 por adulto** ou **EGP 14.684 para duas pessoas** (cerca de R$ 1.560 ao câmbio de referência de 11/12/2026). Não inclui entrada na Grande Pirâmide, museu de Tahrir, tumbas especiais, guias, transporte ou eventuais taxas. Os valores são os publicados/consultados em dezembro de 2026 e podem mudar antes de 2027.
+**Cesta de ingressos — precisa de recálculo:** não manter o total anterior de EGP 7.342 por adulto como confirmado: a tabela oficial consultada traz Saqqara all-inclusive por EGP 1.400 (não EGP 600), e tarifas de Luxor/Aswan precisam ser reconferidas. Fechar a cesta somente quando todos os valores estrangeiros da mesma versão da tabela estiverem verificados. Não inclui guias, barco de Philae, transporte, taxas de operador ou extras de tumbas.
 
 Fonte prioritária: Ministério do Turismo e Antiguidades do Egito, tabela oficial de ingressos: https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf ; portal oficial de venda: https://egymonuments.com/ ; GEM: https://tickets.gem.eg/
 
@@ -340,56 +419,97 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 
 #### Cairo/Gizé — gastronomia e onde experimentar
 
-**Koshari (كشري)**  
+<article class="experience-card" markdown="1">
+
+#### Koshari (كشري)  
 ![Koshari egípcio](https://commons.wikimedia.org/wiki/Special:FilePath/Egyptian_Koshari.jpg?width=960)
 
 <small>Foto: Basma, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg).</small>
 
-- **Relação:** prato nacional e comida cotidiana urbana.
-- **Composição:** arroz, lentilhas, massa, grão-de-bico, molho de tomate, cebola frita e tempero de alho/vinagre; receitas variam.
+- **Relação e contexto:** comida urbana popular, associada à cozinha cotidiana e à combinação de ingredientes acessíveis; tornou-se um dos pratos mais reconhecíveis do Egito moderno.
+- **Composição:** arroz, lentilhas, massa, grão-de-bico, molho de tomate, cebola frita e tempero de alho/vinagre; receitas variam. O molho picante pode ser servido à parte.
+- **Como pedir:** perguntar o tamanho da porção e se o molho picante vem separado; é uma refeição substancial.
 - **Onde experimentar:** **Koshary Abou Tarek**, 16 Maarouf St., esquina com Champollion, Downtown Cairo. Koshari é a especialidade associada ao restaurante; menu completo e preços atuais não encontrados. [Endereço e perfil](https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304) · [história do restaurante](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/).
 
-**Ful medames e ta’ameya (فول مدمس / طعمية)**
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Ful medames e ta’ameya (فول مدمس / طعمية)
 ![Café da manhã egípcio com ful e falafel](https://commons.wikimedia.org/wiki/Special:FilePath/Fool_and_falafel.jpg?width=960)
 
 <small>Foto: Hosary, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Fool_and_falafel.jpg).</small>
-- **Relação:** especialidades nacionais de café da manhã; ta’ameya egípcia costuma ser feita com fava.
-- **Composição:** favas cozidas lentamente e bolinhos fritos de fava e ervas, servidos com pão baladi.
+- **Relação e contexto:** combinação comum no café da manhã e em refeições rápidas. A ta’ameya egípcia costuma usar fava, diferentemente de versões de falafel feitas com grão-de-bico.
+- **Composição:** favas cozidas lentamente e bolinhos fritos de fava e ervas, servidos com pão baladi, saladas e conservas.
+- **Como pedir:** verificar se acompanhamentos e picles estão incluídos; a oferta pode variar ao longo do dia.
 - **Onde procurar:** lojas e carrinhos movimentados no centro; Felfela ou Gad são pistas de pesquisa, mas a unidade e o menu atual precisam ser confirmados antes do deslocamento.
+
+
+</article>
 
 #### Luxor — gastronomia e onde experimentar
 
-**Molokhia e fatta**
+<article class="experience-card" markdown="1">
+
+#### Molokhia e fatta
 - **Imagem:** não incorporada nesta revisão; não foi confirmada licença aberta para fotografia específica dos pratos.
-- **Relação:** pratos nacionais de cozinha caseira, com variações regionais.
-- **Composição:** molokhia é um ensopado de folhas de jute com alho/coentro, frequentemente servido com carne; fatta combina pão, arroz e molho de alho/vinagre.
+- **Relação e contexto:** preparações de cozinha doméstica presentes em ocasiões familiares e menus tradicionais, com variações regionais.
+- **Composição:** molokhia é um ensopado de folhas de jute com alho e coentro, frequentemente servido com arroz e carne; fatta combina pão, arroz e molho de alho/vinagre, podendo levar carne.
+- **Como pedir:** perguntar se a molokhia é servida com coelho, frango ou carne bovina e se a fatta é porção individual ou para compartilhar.
 - **Onde experimentar:** **Sofra Restaurant & Café** e **El-Kababgy**, listados como opções de culinária egípcia em Luxor. Não há menu primário atual anexado que confirme os pratos específicos; consultar o restaurante antes de ir.
 
-**Hamam mahshi (pombo recheado)**
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Hamam mahshi (pombo recheado)
 - **Imagem:** não incorporada nesta revisão; não foi confirmada licença aberta para fotografia específica do prato.
-- **Relação:** preparação tradicional/festiva.
-- **Composição:** pombo recheado com arroz ou freekeh, conforme a receita da casa.
+- **Relação e contexto:** prato tradicional de ocasiões especiais, também encontrado em restaurantes de culinária egípcia.
+- **Composição:** pombo recheado com arroz ou freekeh (trigo verde), conforme a receita da casa; normalmente assado ou grelhado após o recheio.
+- **Como pedir:** confirmar preço por unidade, tamanho e acompanhamentos antes de pedir.
 - **Onde procurar:** Al-Sahaby Lane aparece em guia recente como pista; prato, preço e menu atual não confirmados. Não tratar como oferta garantida.
+
+
+</article>
 
 #### Aswan — gastronomia e onde experimentar
 
-**Culinária núbia, guisados e pão gourrasa**
+<article class="experience-card" markdown="1">
+
+#### Culinária núbia, guisados e pão gourrasa
 ![Café da manhã servido em restaurante da vila núbia de Gharb Soheil](https://commons.wikimedia.org/wiki/Special:FilePath/Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil%2C_Arti_ka_Hotel_%26_Restaurant%2C_Aswan_at_7_September_2021.jpg?width=960)
 
 <small>Foto: Same7.sabry, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil,_Arti_ka_Hotel_%26_Restaurant,_Aswan_at_7_September_2021.jpg). Registro feito no Arti ka Hotel & Restaurant, Gharb Soheil, em 2021; é referência de culinária regional, não fotografia do Nubian Dreams nem prova de seu menu.</small>
-- **Relação:** especialidade regional do sul do Egito e da região núbia.
-- **Composição:** receitas familiares variam e podem incluir ensopados, arroz, legumes, carnes e pães locais; não há uma receita única.
+- **Relação e contexto:** a culinária núbia reflete tradições comunitárias do sul do Egito e do vale do Nilo, com receitas familiares e ingredientes locais. Não há um prato único que represente toda a região.
+- **Composição:** receitas variam e podem incluir ensopados, arroz, legumes, carnes, molhos e pães locais como gourrasa.
+- **Experiência:** combinar a refeição com visita respeitosa à vila, contratada com anfitriões locais; não fotografar moradores sem consentimento.
 - **Onde experimentar:** **Nubian Dreams Restaurant & Café**, na Ilha Elefantina, próximo à balsa pública, ou **Kush Nubian Restaurant**, também na ilha. A culinária núbia/egípcia é indicada por listagens; pratos individuais e menu atual não confirmados.
 
-**Karkadeh (كركديه)**
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Karkadeh (كركديه)
 - **Imagem:** não incorporada nesta revisão; não foi localizada fotografia com licença aberta confirmada.
-- **Relação:** bebida popular, servida quente ou fria.
-- **Composição:** infusão de hibisco, às vezes adoçada.
+- **Relação e contexto:** infusão muito difundida no Egito, frequentemente associada à hospitalidade e servida quente ou fria.
+- **Composição:** hibisco seco em infusão; pode vir adoçado. Perguntar se é preparado na hora e se contém açúcar.
 - **Onde procurar:** cafés e restaurantes núbios em Aswan; oferta específica a confirmar.
 
 #### Fichas dos estabelecimentos — imagem, menu e dados práticos
 
-**Koshary Abou Tarek — Cairo**
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Koshary Abou Tarek — Cairo
 ![Fachada do Koshary Abou Tarek, registro de 2007](https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_Gaspa_-_Cairo%2C_Abou_Tarek_restourant.jpg?width=960)
 
 <small>Foto de arquivo: Francesco Gasparetti, Wikimedia Commons, CC BY 2.0 — [origem](https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Cairo,_Abou_Tarek_restourant.jpg). Imagem de 2007; não representa necessariamente a fachada atual.</small>
@@ -398,23 +518,41 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 - **Pagamento/reserva/acessibilidade:** não encontrados em fonte primária confiável; confirmar diretamente.
 - **Imagem adicional:** [consultar fotografia editorial mais recente da fachada](https://viajar.elperiodico.com/planes/mejores-restaurantes-egipto-vistas-guiza-114259163); não incorporada porque a licença de reutilização não está identificada.
 
-**Sofra Restaurant & Café — Luxor**
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Sofra Restaurant & Café — Luxor
 - **Tipo/localização:** restaurante de cozinha egípcia em casa tradicional no centro de Luxor; endereço exato a confirmar no mapa.
 - **Menu:** perfil de cozinha egípcia indicado em listagens; pratos específicos e preços atuais não confirmados.
 - **Pagamento/reserva/horários:** confirmar diretamente.
 - **Imagem:** [consultar imagem da entrada](https://www.instahop.com/hops/sofra/). Não incorporada porque a licença não está clara.
 
-**Nubian Dreams Restaurant & Café — Aswan**
+
+
+</article>
+
+<article class="experience-card" markdown="1">
+
+#### Nubian Dreams Restaurant & Café — Aswan
 - **Tipo/localização:** restaurante/café egípcio-núbio na Ilha Elefantina, perto da balsa pública.
 - **Menu:** perfil núbio/egípcio indicado por listagens e relatos; pratos individuais e preços não confirmados.
 - **Pagamento/horários:** não encontrados em fonte primária; confirmar última balsa e retorno antes de atravessar.
 - **Imagem:** [consultar galeria de fotos](https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html). Não incorporada por direitos de reutilização não identificados.
+
+
+
+</article>
 
 **Política visual e factual:** foi possível incorporar uma fotografia de arquivo licenciada do Abou Tarek (2007), identificada como histórica e não como fachada atual. Para Sofra e Nubian Dreams, as fotografias encontradas em diretórios, redes sociais e plataformas de avaliação não foram reproduzidas porque a licença não estava claramente aberta; links de consulta não equivalem a autorização. Fotografias de pratos não são usadas como prova de que um restaurante específico oferece aquele item.
 
 **Preços e meios de pagamento:** não foram encontrados preços atuais em menus oficiais nem dados específicos de pagamento para os estabelecimentos acima. Confirmar preço, taxa de serviço, cartões, dinheiro, alergênicos e preparação diretamente; não inferir pela prática geral do país.
 
 **Fontes de contexto:** [Experience Egypt — culinária egípcia](https://www.experienceegypt.eg/files/Nile%20Valley-Eng.pdf); [EgyptTravel — pratos e cozinhas regionais](https://egypttravel.com/dining/); [Egyptian Streets — história do Abou Tarek](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/). Consulta: 13/12/2026.
+
+<!-- PUBLIC:END -->
 
 ### 11. Atrações por modalidade de acesso e excursões específicas
 Classificação aplicada apenas às atrações deste roteiro: **A** — transporte público e caminhada; **B** — transporte público com conexão ou último trecho local; **C** — excursão recomendada, mas não obrigatória; **D** — serviço especializado praticamente necessário; **E** — operação sazonal, clima, reserva ou horário condicionante. A classificação não substitui a validação de horários e segurança.
@@ -432,6 +570,8 @@ Classificação aplicada apenas às atrações deste roteiro: **A** — transpor
 | Aswan — passeio pelo Nilo e vilarejos núbios | C | Algumas partes podem ser feitas independentemente, mas dependem de barco e acesso local | Barqueiro/operador local com preço e retorno combinados | Meio dia; evitar aceitar transporte informal sem preço claro | Confirmar operador, duração, inclusões e ponto de retorno |
 | Abu Simbel desde Aswan — voo | E | Não é acesso terrestre autônomo; depende de voo sazonal e transfer local | Bilhete aéreo e transfer aeroporto–templos, reservados separadamente ou em pacote | Pode viabilizar visita no mesmo dia; voos de cerca de 45 min por trecho e permanência de aproximadamente 1h30–2h no sítio | Confirmar operação na data, ida e volta, bagagem, transfer, cancelamento e margem |
 | Abu Simbel desde Aswan — estrada | D | Não tratar como bate-volta independente | Excursão/transfer terrestre organizado; **somente com pernoite no destino** para cumprir a regra do projeto | Cerca de 280–300 km e 3–3h30 por sentido; a jornada de ida e volta no mesmo dia não atende ao limite de 3 h | Confirmar operador, condições da estrada, checkpoints, passaporte, hospedagem e retorno |
+
+<!-- PUBLIC:START -->
 
 ## Bloco C — Transformar em roteiro executável
 
@@ -495,6 +635,8 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 | Ônibus | em geral 9–10 h ou mais | Pode ser econômico, mas tende a ser menos confortável e sujeito a variação de tempo. |
 
 - Se optar por trem, consultar a Egyptian National Railways e confirmar a regra de compra para passaporte estrangeiro. O serviço sleeper também pode ser consultado diretamente com a Abela Trains.
+- **Atenção a estrangeiros:** no portal oficial consultado, a reserva online é indicada como disponível apenas para cidadãos egípcios, com reserva para outras nacionalidades ainda em desenvolvimento. Não presumir que o bilhete poderá ser comprado online com passaporte brasileiro; solicitar confirmação ao operador/agente e ter alternativa de transporte.
+- **Limitação para estrangeiros:** o portal da Egyptian National Railways informa que a reserva online está disponível apenas para cidadãos egípcios e que a reserva para outras nacionalidades está “em construção”. Não contar com compra online direta pelo portal com passaporte brasileiro; confirmar canal autorizado e disponibilidade antes de fixar o trem no calendário.
 - Não marcar visita ou conexão apertada logo após uma viagem noturna; prever descanso e traslado da estação/hotel.
 
 ##### Luxor — margem leste e margem oeste
@@ -547,6 +689,8 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 6. Não combinar Abu Simbel, deslocamento longo e voo internacional no mesmo dia. Manter margem para atrasos, calor e alterações operacionais.
 
 **Canais para reconferir antes de reservar:** [Egyptian National Railways](https://enr.gov.eg/), [portal de reservas ENR](https://obs.enr.gov.eg/o-city/obs/enr/railway/en/home), [Abela Trains — sleeper train](https://abelatrains.com/), [Seat 61 — referência sobre trens Cairo–Luxor–Aswan](https://www.seat61.com/cairo-to-luxor-and-aswan-by-sleeper-train.htm). As referências de terceiros servem para planejamento; prevalecem horários, regras e instruções oficiais vigentes.
+
+<!-- PUBLIC:END -->
 
 ### 15. Orçamento detalhado e premissas
 
@@ -630,13 +774,15 @@ A diferença estimada é pequena diante da incerteza das tarifas futuras e da so
 
 > Todos os valores de 2027 são estimativas modeladas com referências observadas em dezembro de 2026; as faixas foram mantidas como provisões de planejamento, sem aplicar desconto automático por antecipação de um ano. Não são cotações, disponibilidade ou reservas. Reconfirmar tarifas, horários, câmbio, regras de entrada, alertas de segurança e operação de transportes antes de qualquer compra.
 
+<!-- PUBLIC:START -->
+
 ## Bloco D — Preparar e controlar
 
 ### 16. Documentos, vistos e regras de entrada
 
 #### Entrada, visto e passaporte — brasileiros
 - Brasileiros constam entre as nacionalidades elegíveis ao e-Visa oficial do Egito.
-- O portal oficial lista e-Visa turístico de entrada única por US$30 e múltiplas entradas por US$65; brasileiros constam entre as nacionalidades elegíveis. Para o roteiro com uma entrada, a provisão usa US$30 por pessoa. Confirmar modalidade, prazo e eventual alteração de tarifa antes de embarcar.
+- O portal oficial lista e-Visa turístico de entrada única por US$30 e múltiplas entradas por US$65; brasileiros constam entre as nacionalidades elegíveis. Para o roteiro com uma entrada, a provisão de trabalho é US$30 por pessoa. Isso não equivale a visto aprovado nem garante admissão: solicitar apenas pelo portal oficial, com antecedência, e confirmar se o tipo de entrada corresponde ao itinerário.
 - O portal oficial exige passaporte válido por pelo menos 6 meses a partir da chegada. Levar impressão do e-Visa quando aplicável, itinerário e dados de hospedagem.
 - Solicitar somente pelo portal oficial: https://visa2egypt.gov.eg/.
 
@@ -648,14 +794,33 @@ A diferença estimada é pequena diante da incerteza das tarifas futuras e da so
 - Em mesquitas e bairros tradicionais, usar roupas discretas que cubram ombros e joelhos; mulheres devem levar lenço para cobrir os cabelos quando exigido. Retirar calçados quando indicado.
 - Demonstrações públicas de afeto devem ser discretas. Respeitar horários de oração e costumes durante o Ramadã.
 - Combinar preços e serviços antes de aceitar transporte, passeio, fotografia ou ajuda; negociar com calma em bazares.
-- Pedir autorização antes de fotografar pessoas. Não fotografar instalações militares ou de segurança.
+- Pedir autorização antes de fotografar pessoas. O turismo oficial informa que não se deve fotografar crianças e que fotografar cidadãos egípcios exige consentimento por escrito. Não fotografar instalações militares, policiais, aeroportos ou estruturas de segurança.
+- O turismo oficial informa que fotografia pessoal não comercial é geralmente permitida em áreas públicas, sítios e museus sem flash em ambientes internos; equipamentos profissionais, iluminação e uso comercial podem exigir autorização. Seguir sinalização e instruções locais.
 - Gorjetas (baksheesh) são comuns; ter notas pequenas e não se sentir obrigado a pagar por abordagens não solicitadas.
 
 **Para mulheres:** avisos oficiais relatam assédio verbal e físico, inclusive contra estrangeiras. Preferir aplicativos de transporte ou transfers confiáveis, evitar caminhar sozinha à noite e áreas arqueológicas isoladas. Se houver assédio, procurar funcionários do sítio ou polícia turística. Vestimenta discreta pode facilitar visitas religiosas, mas não transfere à viajante a responsabilidade por assédio.
 
 **Para homens:** evitar confrontos com vendedores insistentes, falsos guias e motoristas; esclarecer preços antes de aceitar serviços. Manter postura respeitosa em locais religiosos e evitar convites de desconhecidos para locais sem reputação ou preços claros.
 
-**Para ambos:** separar passaportes e dinheiro reserva; usar operadores com avaliações verificáveis; contratar seguro com cobertura médica, evacuação e repatriação; confirmar previamente documentos exigidos pelo hotel.
+**Para ambos:** separar passaportes e dinheiro reserva; usar operadores com avaliações verificáveis; contratar seguro com cobertura médica, evacuação e repatriação; confirmar previamente documentos exigidos pelo hotel. Não levar drones sem autorização prévia; evitar manifestações e áreas com alertas oficiais.
+
+#### Saúde, prevenção e acessibilidade
+- Consultar clínica de medicina do viajante antes da partida para avaliar vacinas de rotina, hepatite A, febre tifoide e outras recomendações conforme histórico e itinerário. Levar medicamentos regulares na embalagem original e receita, se possível.
+- Beber água engarrafada lacrada, evitar gelo de origem desconhecida e preferir alimentos preparados na hora e bem cozidos. Higienizar as mãos e levar sais de reidratação oral.
+- Usar protetor solar, chapéu, óculos, calçado confortável e roupas leves. Levar uma camada para ambientes com ar-condicionado e noites mais frescas.
+- A assistência médica e a acessibilidade podem ser limitadas fora dos grandes centros. O seguro deve cobrir atendimento, hospitalização, evacuação e repatriação; confirmar exclusões e contato 24h.
+- Sítios arqueológicos podem ter areia, pedra, degraus, rampas íngremes e pouca sombra. Consultar cada atração sobre acessibilidade antes de fechar o dia.
+
+#### Contatos úteis e emergência
+| Serviço | Número / canal | Uso |
+|---|---|---|
+| Polícia | **122** | Emergência policial local |
+| Ambulância | **123** | Emergência médica |
+| Polícia turística | **126** | Ocorrências e apoio a visitantes |
+| Ministério do Turismo e Antiguidades | **19654** | Reclamações sobre serviços e locais turísticos |
+| Embaixada do Brasil no Cairo | [Portal consular oficial](https://ec-cairo.itamaraty.gov.br/) | Agendamento e orientações; confirmar contato de plantão antes da viagem |
+
+Guardar os números offline e nos telefones dos dois viajantes. Em emergência, acionar primeiro o serviço local adequado, depois o seguro e a Embaixada quando houver necessidade consular. Reconfirmar números e canais antes do embarque.
 
 ### Emergências
 - Polícia: 122
@@ -680,6 +845,14 @@ Confirmar números e avisos oficiais antes da partida. Evitar áreas de fronteir
 - Operador de transfers que descreve opção com retorno no dia seguinte e possibilidade de transfer até o aeroporto de Aswan, sujeito a confirmação: https://www.a2brides.com/aswan-transfers-private-transport
 - Dendera e Abydos desde Luxor — distâncias e duração de excursões consultadas em dezembro de 2026: https://egypttravel.com/abydos-dendera/getting-there/ ; https://www.theluxorguide.com/city/luxor/articles/the-dendera-and-abydos-day-trip-from-luxor-worth-making-time-for
 
+
+- [Egyptian National Railways — reserva online](https://obs.enr.gov.eg/o-city/obs/enr/railway/en/home): a página consultada informa que a reserva online é exclusiva para cidadãos egípcios e que a reserva para outras nacionalidades está em desenvolvimento; confirmar canal alternativo para brasileiros antes de planejar o trem.
+- [Experience Egypt — informações práticas e fotografia](https://www.experienceegypt.eg/en/UsefulInfo): orientação oficial sobre vestimenta, fotografia pessoal, restrições a imagens de crianças/cidadãos egípcios, drones e uso de dinheiro.
+- [Experience Egypt — FAQ](https://www.experienceegypt.eg/en/home/faq): roupa em locais religiosos, canais de reclamação e Polícia Turística (126).
+- [Governo dos Estados Unidos — aviso de viagem ao Egito](https://travel.state.gov/en/international-travel/travel-advisories/egypt.html): números locais 122 (polícia), 123 (ambulância), 126 (Polícia Turística) e 19654 (reclamações turísticas), além de riscos de assédio, golpes e limitações de atendimento médico em áreas remotas.
+- [Governo do Reino Unido — segurança no Egito](https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security): assédio, cautela com deslocamentos noturnos, golpes em áreas turísticas e restrições regionais.
+- [Embaixada do Brasil no Cairo — e-Consular](https://ec-cairo.itamaraty.gov.br/): canal oficial de serviços consulares; confirmar contatos de emergência antes da viagem.
+
 > Valores e regras são referências consultadas em dezembro de 2026, não garantias para a data futura. Reconfirmar preços, vistos, segurança e horários antes de reservar.
 
 
@@ -691,6 +864,8 @@ Confirmar números e avisos oficiais antes da partida. Evitar áreas de fronteir
 - [Abou Tarek — endereço e perfil do estabelecimento](https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304) e [história da casa e do koshari](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/).
 - Imagens gastronômicas: [ful e falafel — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Fool_and_falafel.jpg); [café da manhã núbio em Gharb Soheil — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil,_Arti_ka_Hotel_%26_Restaurant,_Aswan_at_7_September_2021.jpg); [fachada de arquivo do Abou Tarek — CC BY 2.0](https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Cairo,_Abou_Tarek_restourant.jpg).
 - Licenças das imagens da galeria e atrações: [Giza — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Giza-Pyramids.jpg); [GEM — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_Facade.jpg); [Karnak — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Karnak_Temple_%2C_Luxor_%2C_Egypt.jpg); [Philae — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:The_Philae_temple.jpg); [Koshari — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg).
+
+<!-- PUBLIC:END -->
 
 ### 19. Pendências, alternativas e decisões
 
