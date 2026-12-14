@@ -329,6 +329,8 @@ Esta seção fica imediatamente após **Cidades-base e noites** para permitir a 
 
 ### 9. Atrações por cidade ou região
 
+O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atrações destacadas. A prioridade é editorial e não equivale a reserva. Campos operacionais não presentes nas fontes atuais ficam identificados como pendentes; a fotografia não comprova horários, tarifas, acessibilidade ou condições de acesso.
+
 #### Índice de cidades e regiões
 
 - [Tóquio](#tóquio)
@@ -493,6 +495,8 @@ As licenças CC BY exigem atribuição; as licenças CC BY-SA também exigem que
 
 ### 10. Gastronomia e culinária local
 
+As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurante será separada e só será criada quando houver prova recente do item no menu e imagem pertinente com direitos de uso identificados.
+
 #### Sushi
 
 ![Sushi preparado em um balcão de restaurante no Japão](https://commons.wikimedia.org/wiki/Special:FilePath/Sushi_japan.png?width=960)
@@ -501,6 +505,18 @@ As licenças CC BY exigem atribuição; as licenças CC BY-SA também exigem que
 
 *Imagem ilustrativa de sushi, experiência culinária disponível em diferentes regiões do Japão. Fotografia de Conorosully, [origem](https://commons.wikimedia.org/wiki/File:Sushi_japan.png), licença CC BY 4.0. Consulta: 12/12/2026.*
 
+**Nome e tipo:** sushi — arroz temperado combinado com peixe, frutos do mar, vegetais ou omelete; preparação nacional com variações regionais.
+
+**Ingredientes e preparo:** arroz avinagrado e coberturas/recheios variáveis; nigiri, maki e outras formas não são equivalentes. **Sabor/textura:** equilíbrio de arroz temperado, umami e textura do ingrediente principal.
+
+**Momento/sazonalidade:** consumido em diferentes refeições; a seleção de peixe depende da estação e da região.
+
+**Alergênicos/cuidados:** peixe, crustáceos, moluscos, soja (shoyu), gergelim e possíveis traços de glúten; confirmar cada peça e contaminação cruzada.
+
+**Onde provar:** nenhum estabelecimento ou menu específico confirmado nesta ficha. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** [JNTO — Gastronomy](https://www.japan.travel/en/gastronomy/).
+
 #### Takoyaki — Osaka
 
 ![Takoyaki, especialidade de rua associada a Osaka](https://commons.wikimedia.org/wiki/Special:FilePath/A_Takoyaki.jpg?width=960)
@@ -508,6 +524,18 @@ As licenças CC BY exigem atribuição; as licenças CC BY-SA também exigem que
 **Contexto:** Bolinhos de massa preparados em chapa própria, associados à comida de rua de Osaka.
 
 *Imagem ilustrativa de takoyaki, bolinhos preparados em chapa própria e associados à culinária de Osaka. Fotografia de Matt Biddulph, [origem](https://commons.wikimedia.org/wiki/File:A_Takoyaki.jpg), licença CC BY-SA 2.0. Consulta: 12/12/2026.*
+
+**Nome e tipo:** takoyaki — bolinhos salgados de massa com pedaços de polvo, associados à comida de rua de Osaka.
+
+**Ingredientes e preparo:** massa à base de trigo, polvo, caldo/temperos, cebolinha e gengibre; assados em chapa com cavidades e normalmente servidos com molho, maionese e flocos de bonito. **Sabor/textura:** exterior dourado, interior macio e úmido.
+
+**Momento/sazonalidade:** lanche ou comida de rua, disponível ao longo do ano.
+
+**Alergênicos/cuidados:** trigo/glúten, moluscos (polvo), ovo, soja e peixe no caldo/molhos; confirmar ingredientes.
+
+**Onde provar:** barracas e casas especializadas em Osaka; nenhum menu de estabelecimento específico foi confirmado. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** [JNTO — Regional Specialities](https://www.japan.travel/en/au/experience/cuisine/regional-specialities/).
 
 
 
@@ -519,6 +547,16 @@ As licenças CC BY exigem atribuição; as licenças CC BY-SA também exigem que
 - **Nagoya:** miso-katsu, miso-nikomi udon e kishimen; o hatcho miso é elemento marcante da cozinha regional. [JNTO — Local Cuisine in Western Japan](https://faq.japan-travel.jnto.go.jp/en/gastronomy/local-cuisine-western-japan/).
 - **Nara, Hiroshima/Miyajima e Hakone/Kawaguchiko:** buscar kakinoha-zushi e persimmon leaf sushi em Nara; okonomiyaki estilo Hiroshima e ostras na região de Hiroshima/Miyajima; soba, tofu e pratos de ryokan na região de Hakone/Fuji. A oferta específica deve ser confirmada no menu do estabelecimento escolhido.
 - **Nota prática:** verificar ingredientes de caldos dashi, molho de soja, missô e frutos do mar quando houver alergias ou restrições; a presença de um prato regional não garante que todos os restaurantes o sirvam.
+#### Auditoria das imagens de restaurantes e gastronomia
+
+As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou bebidas**, não fotografias de fachadas, interiores ou ambientes de restaurantes. Portanto, não devem ser usadas como imagem de um estabelecimento nem como prova de que ele serve o prato hoje. A avaliação por imagem é:
+
+| Imagem atual | O que representa | Decisão editorial |
+|---|---|---|
+| Sushi | Fotografia de prato/preparação; não identifica balcão ou restaurante | Manter na ficha de sushi; não usar como foto de estabelecimento |
+| Takoyaki | Fotografia do prato; não identifica barraca específica | Manter na ficha de takoyaki; não usar como prova de menu |
+
+**Estabelecimentos:** esta versão não inclui fotografias de restaurantes porque ainda não há, para os locais citados, uma combinação validada de estabelecimento específico, evidência recente do prato no menu e imagem com licença/condição de uso clara. Quando a fonte oficial tiver fotografia, mas os direitos de reprodução não estiverem claros, manteremos link para a página e não copiaremos a imagem. Nenhuma sugestão equivale a reserva.
 
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
@@ -830,6 +868,7 @@ Esta seção é uma referência de destino desejado, não uma decisão de datas,
 ### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
 #### Histórico de alterações
+- **13/12/2026 — padronização visual das seções 9 e 10:** acrescentadas fichas editoriais às atrações ilustradas, fichas gastronômicas para os pratos fotografados e auditoria das imagens de estabelecimentos. Fotos de pratos foram explicitamente separadas de fotos de restaurantes; a imagem de tourtière foi retirada por não representar de forma comprovada o prato tradicional. Dados operacionais e menus não confirmados foram marcados como pendentes. Rotas, bases, noites e decisões preservadas.
 - **12/12/2026 — aplicação editorial da Skill 1.33:** atrações e gastronomia separadas; classificação de acesso/excursões reposicionada; galeria de abertura e imagens culinárias atualizadas; fotografias de atrações transferidas para a seção de atrações; créditos e licenças revisados. Rotas, bases, noites e decisões preservadas.
 
 - **12/12/2026 — revisão editorial:** alinhadas as janelas comparativas de primavera e outono a 19 noites (25/03–13/04/2027 e 08–27/11/2027, respectivamente), mantendo a primavera como cenário ilustrativo e o outono como estação principal. O comparativo detalhado passou a subtítulo da seção sazonal; mapas e fotografias foram retirados do índice de fontes, pois já têm seções próprias de mapas e créditos. Nenhuma rota, base ou reserva foi alterada.
