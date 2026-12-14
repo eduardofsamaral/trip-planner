@@ -491,7 +491,6 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 **Auditoria atualizada:** abaixo estão separados os estabelecimentos com menu comprovado. As fotografias incorporadas são de estabelecimentos identificados e têm licença aberta; quando a imagem oficial não possui licença de reutilização clara, o documento oferece o link para a página original, sem copiar a imagem.
 
-#
 
 #### Estabelecimentos com menu identificado
 
@@ -505,7 +504,7 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 - **Fontes:** [menu oficial](https://www.restaurantargana.com/menu.html) e [informações do restaurante](https://www.restaurantargana.com/), consulta em 13/12/2026.
 - **Crédito da fotografia:** Manuel Heinemann, 13/03/2010, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marrakech_Restaurant_Argana.jpg), CC BY-SA 3.0 (também publicada sob GFDL 1.2+). Imagem de arquivo; não garante que a fachada permaneça igual.
 
-## 11. Atrações por modalidade de acesso e excursões específicas
+### 11. Atrações por modalidade de acesso e excursões específicas
 
 #### Atrações por modalidade de acesso e excursões específicas
 
