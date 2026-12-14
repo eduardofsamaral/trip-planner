@@ -43,7 +43,7 @@ jobs:
 
   deploy:
     name: Publicar site
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && github.repository_visibility == 'public' && vars.PAGES_ENABLED == 'true'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && github.repository_visibility == 'public'
     needs: build
     runs-on: ubuntu-latest
     permissions:
