@@ -283,12 +283,14 @@ As imagens abaixo são referências visuais dos lugares incluídos no roteiro. A
 
 ![Palácio Gyeongbokgung, em Seul](https://commons.wikimedia.org/wiki/Special:FilePath/Gyeongbokgung_Palace.jpg?width=960)
 
-> **Categoria:** Patrimônio histórico e arquitetura.
-> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
-> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+> **Categoria:** Patrimônio histórico, arquitetura palaciana e museu ao ar livre.
+> **Prioridade:** **Imperdível** — um dos principais conjuntos da dinastia Joseon e visita central em Seul.
+> **Localização:** 161 Sajik-ro, Jongno-gu, Seul; estações Gyeongbokgung (linha 3) e Gwanghwamun (linha 5) nas proximidades.
+> **Duração e esforço:** estimar 1h30–2h30 para os pátios e edifícios principais; caminhada em áreas abertas e alguns desníveis, esforço baixo a moderado.
+> **Preço e estado:** ingresso adulto para estrangeiros publicado em KRW 3.000; uso de hanbok completo conforme regras oficiais pode permitir entrada gratuita.
+> **Horário e reserva:** horários variam por mês; fecha às terças-feiras, com exceções em feriados. Visitas guiadas regulares para grupos pequenos não exigem reserva; grupos de 10 ou mais precisam reservar.
+> **Acessibilidade:** a página oficial indica banheiros acessíveis, estacionamento acessível e apoio para mobilidade; confirmar necessidades específicas.
+> **Fonte factual:** [Visit Seoul — Gyeongbokgung Palace](https://english.visitseoul.net/attractions/Gyeongbokgung/ENP000072/1000); consulta em 13/12/2026.
 
 **Contexto:** Complexo palaciano central da capital; verificar dias de fechamento, horários e regras de visitação.
 
@@ -297,12 +299,13 @@ As imagens abaixo são referências visuais dos lugares incluídos no roteiro. A
 
 ![Vila tradicional de Jeonju Hanok](https://commons.wikimedia.org/wiki/Special:FilePath/Jeonju_Hanok_Village_South_Korea_01.jpg?width=960)
 
-> **Categoria:** Paisagem urbana / patrimônio.
-> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
-> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+> **Categoria:** Patrimônio urbano, arquitetura tradicional e cultura local.
+> **Prioridade:** **Recomendada** — conjunto de aproximadamente 700 casas hanok, relevante para compreender a arquitetura e a vida tradicional coreana.
+> **Localização:** 99 Girin-daero, Wansan-gu, Jeonju-si; área histórica em torno de Gyeonggijeon, Omokdae e Jeonjuhyanggyo.
+> **Duração e esforço:** estimar 2–3h para caminhar pela vila e combinar com um ou dois pontos patrimoniais; esforço baixo a moderado, com ruas e calçadas irregulares em alguns trechos.
+> **Preço e estado:** acesso à vila é gratuito; experiências, museus, aluguel de hanbok e atrações individuais podem cobrar separadamente.
+> **Horário e reserva:** área urbana aberta durante todo o ano; horários e ingressos de cada edifício/experiência são independentes.
+> **Fonte factual:** [VISITKOREA — Jeonju Hanok Village](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=110848); consulta em 13/12/2026.
 
 **Contexto:** Conjunto de casas tradicionais e ruas históricas no bate-volta desde Seul; reservar o dia para o centro histórico e a gastronomia.
 
@@ -311,12 +314,14 @@ As imagens abaixo são referências visuais dos lugares incluídos no roteiro. A
 
 ![Paisagem costeira de Gangneung](https://commons.wikimedia.org/wiki/Special:FilePath/Gangneung%2C_Korea.jpg?width=960)
 
-> **Categoria:** Paisagem natural / área ao ar livre.
-> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
-> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+> **Categoria:** Paisagem costeira, praia e parque regional.
+> **Prioridade:** **Recomendada** — representa a costa leste e permite combinar praia, lago e ciclovia em Gangneung.
+> **Localização:** Gyeongpo Beach, 514 Changhae-ro, Gangneung-si, Gangwon-do; cerca de 6 km do centro de Gangneung.
+> **Duração e esforço:** estimar 1–2h para caminhar pela praia e pelo pinhal; percurso plano e esforço baixo, com extensão opcional junto ao lago.
+> **Preço e estado:** acesso à praia e ao parque indicado como gratuito; serviços sazonais e atividades podem ter custos próprios.
+> **Horário e operação:** praia aberta 24h segundo VISITKOREA; condições meteorológicas podem causar fechamento súbito de áreas ou atividades. Banho de mar depende da temporada oficial de praia.
+> **Acessibilidade:** terreno de praia é arenoso; a promenade e áreas de apoio podem facilitar parte da visita, mas acessibilidade integral não foi confirmada.
+> **Fonte factual:** [VISITKOREA — Gyeongpo Beach](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=111055); [Gyeongpo Provincial Park](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=91009); consulta em 13/12/2026.
 
 **Contexto:** Paisagem costeira da costa leste, com Gyeongpo e Anmok; a visita depende do transporte local e do clima.
 
@@ -325,12 +330,14 @@ As imagens abaixo são referências visuais dos lugares incluídos no roteiro. A
 
 ![Templo Bulguksa cercado por cores de outono](https://commons.wikimedia.org/wiki/Special:FilePath/Bulguksa_in_Autumn.jpg?width=960)
 
-> **Categoria:** Patrimônio histórico e arquitetura.
-> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
-> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+> **Categoria:** Patrimônio budista, arquitetura religiosa e sítio UNESCO.
+> **Prioridade:** **Imperdível** — conjunto representativo da cultura budista de Silla, com sete tesouros nacionais.
+> **Localização:** 385 Bulguk-ro, Gyeongju-si, Gyeongsangbuk-do; acesso por transporte local desde o centro de Gyeongju.
+> **Duração e esforço:** estimar 1h30–2h30; caminhada por pátios, escadarias e caminhos de pedra, esforço moderado.
+> **Preço e estado:** entrada informada como gratuita na ficha atual de VISITKOREA; estacionamento é pago conforme categoria de veículo.
+> **Horário e operação:** 9h–18h, saída até 19h; aberto durante todo o ano, sujeito a avisos do templo.
+> **Acessibilidade:** escadarias e pisos históricos limitam a circulação em algumas partes; acessibilidade integral não confirmada.
+> **Fonte factual:** [VISITKOREA — Bulguksa Temple](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=94395); consulta em 13/12/2026.
 
 **Contexto:** Patrimônio budista da antiga Silla; combinar com Seokguram apenas após validar ônibus, intervalos e tempo útil.
 
@@ -339,12 +346,14 @@ As imagens abaixo são referências visuais dos lugares incluídos no roteiro. A
 
 ![Casas coloridas de Gamcheon Culture Village, Busan](https://commons.wikimedia.org/wiki/Special:FilePath/Gamcheon_Culture_Village_in_Busan%2C_South_Korea.jpg?width=960)
 
-> **Categoria:** Atração cultural ou paisagística.
-> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
-> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+> **Categoria:** Patrimônio urbano, arte comunitária e paisagem cultural residencial.
+> **Prioridade:** **Recomendada** — bairro de encosta com casas coloridas, murais e arte, mas ainda é uma comunidade residencial.
+> **Localização:** 203 Gamnae 2-ro, Saha-gu, Busan.
+> **Duração e esforço:** estimar 1h30–2h30; esforço moderado a alto devido a ladeiras, escadarias e becos estreitos.
+> **Preço e estado:** entrada na vila gratuita; museus, oficinas e experiências individuais podem ser pagos.
+> **Horário e operação:** embora a ficha turística indique acesso geral 24h, a visitação nas áreas residenciais está restrita a 9h–18h para proteger o descanso dos moradores. Respeitar sinalização e áreas privadas.
+> **Acessibilidade:** escadas e encostas tornam a circulação difícil para mobilidade reduzida; não tratar a vila como passeio plano.
+> **Fonte factual:** [VISITKOREA — Gamcheon Culture Village](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=72894); [orientações oficiais de visita, 21/08/2026](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1592902); consulta em 13/12/2026.
 
 **Contexto:** Bairro de encosta com arte e ruas coloridas; considerar subidas, escadarias e respeito às áreas residenciais.
 
