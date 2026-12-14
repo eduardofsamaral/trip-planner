@@ -18,11 +18,11 @@ class FrontmatterTests(unittest.TestCase):
     def test_reject_malformed_number_and_blank_title(self):
         with self.assertRaisesRegex(ValueError, "number deve ser uma string"):
             dashboard.parse_frontmatter(
-                '---\\nnumber: "1"\\ntitle: "China"\\n---\\n'
+                '---\nnumber: "1"\ntitle: "China"\n---\n'
             )
         with self.assertRaisesRegex(ValueError, "title não pode ficar vazio"):
             dashboard.parse_frontmatter(
-                '---\\nnumber: "01"\\ntitle: ""\\n---\\n'
+                '---\nnumber: "01"\ntitle: ""\n---\n'
             )
 
     def test_normalize_legacy_trip_metadata(self):
