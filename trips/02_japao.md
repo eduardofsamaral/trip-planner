@@ -407,11 +407,25 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 ![Panorama de Tóquio visto do Tokyo Skytree](https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo_skyline_seen_from_Tokyo_Skytree.jpg?width=960)
 
+> **Categoria:** Paisagem urbana / patrimônio.
+> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
+> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+
 **Contexto:** Mirante urbano para compreender a escala da metrópole; a visita depende de ingresso, visibilidade e condições de operação.
 
 #### Monte Fuji — Arakurayama Sengen Park
 
 ![Monte Fuji visto do Arakurayama Sengen Park, em Fujiyoshida](https://commons.wikimedia.org/wiki/Special:FilePath/View_towards_Mount_Fuji_from_Arakurayama_Sengen_Park_in_Fujiyoshida%2C_Yamanashi%2C_Japan%2C_2024_May_-_2.jpg?width=960)
+
+> **Categoria:** Paisagem natural / área ao ar livre.
+> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
+> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
 
 **Contexto:** Ponto panorâmico em Fujiyoshida, condicionado à visibilidade do Fuji e ao esforço de subida; tratar como experiência sazonal e climática.
 
@@ -421,6 +435,13 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 ![Castelo de Nagoya](https://commons.wikimedia.org/wiki/Special:FilePath/Nagoya_castle.jpg?width=960)
 
+> **Categoria:** Patrimônio histórico e arquitetura.
+> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
+> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+
 **Contexto:** Parada cultural entre as etapas do roteiro; confirmar áreas abertas ao público, horários e eventuais obras antes da visita.
 
 ### Hakone e Alpes Japoneses
@@ -429,17 +450,38 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 ![Torii junto ao lago Ashi, em Hakone](https://commons.wikimedia.org/wiki/Special:FilePath/Hakone_Ashi_Lake_Torii.jpg?width=960)
 
+> **Categoria:** Paisagem natural / área ao ar livre.
+> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
+> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+
 **Contexto:** Paisagem lacustre e santuário, integrada ao circuito de Hakone; a ordem da visita depende de barcos, clima e transporte local.
 
 #### Centro histórico de Takayama
 
 ![Centro histórico de Takayama](https://commons.wikimedia.org/wiki/Special:FilePath/Takayama_Altstadt_01.jpg?width=960)
 
+> **Categoria:** Paisagem urbana / patrimônio.
+> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
+> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+
 **Contexto:** Ruas tradicionais e arquitetura de madeira no núcleo antigo; explorar a pé e ajustar o tempo conforme mercados e museus abertos.
 
 #### Vila tradicional de Shirakawa-go
 
 ![Vista panorâmica da vila tradicional de Shirakawa-go](https://commons.wikimedia.org/wiki/Special:FilePath/Shirakawa-go_Full_view.jpg?width=960)
+
+> **Categoria:** Paisagem urbana / patrimônio.
+> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
+> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
 
 **Contexto:** Paisagem de casas gassho-zukuri; encaixar como parada entre Takayama e Kanazawa, com horários de ônibus e bagagem confirmados.
 
@@ -449,17 +491,38 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 ![Jardim Kenrokuen, em Kanazawa](https://commons.wikimedia.org/wiki/Special:FilePath/Kanazawa%2C_Kenroku-en_gardens.jpg?width=960)
 
+> **Categoria:** Paisagem natural / área ao ar livre.
+> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
+> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+
 **Contexto:** Jardim histórico prioritário em Kanazawa; a experiência varia com a estação e com o estado dos jardins.
 
 #### Templo Kiyomizu-dera — Kyoto
 
 ![Templo Kiyomizu-dera em cenário de outono, Kyoto](https://commons.wikimedia.org/wiki/Special:FilePath/Kiyomizudera_autumn.jpg?width=960)
 
+> **Categoria:** Patrimônio histórico e arquitetura.
+> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
+> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+
 **Contexto:** Templo emblemático da cidade, com mirante e conjunto histórico; conferir lotação, horários e condições de acesso.
 
 #### Parque de Nara
 
 ![Parque de Nara com folhagem de outono](https://commons.wikimedia.org/wiki/Special:FilePath/Nara_Park%2C_November_2016.jpg?width=960)
+
+> **Categoria:** Paisagem natural / área ao ar livre.
+> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
+> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
 
 **Contexto:** Área verde e cultural do bate-volta desde Kyoto; combinar com o patrimônio do entorno e respeitar as regras de interação com os animais.
 
@@ -469,11 +532,25 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 ![Domo da Paz de Hiroshima](https://commons.wikimedia.org/wiki/Special:FilePath/Hiroshima_peace_dome.jpg?width=960)
 
+> **Categoria:** Atração cultural ou paisagística.
+> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
+> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+
 **Contexto:** Memorial central da visita a Hiroshima; reservar tempo para o parque e o museu, conforme interesse e ritmo.
 
 #### Castelo de Osaka
 
 ![Castelo de Osaka](https://commons.wikimedia.org/wiki/Special:FilePath/Osaka_Castle%2C_Osaka%2C_Japan.jpg?width=960)
+
+> **Categoria:** Patrimônio histórico e arquitetura.
+> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
+> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
 
 **Contexto:** Marco histórico e parque urbano; confirmar a programação do interior e combinar com outros pontos da cidade por proximidade.
 
