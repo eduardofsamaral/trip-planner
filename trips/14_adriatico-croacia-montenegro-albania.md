@@ -285,7 +285,6 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atrações destacadas. A prioridade é editorial e não equivale a reserva. Campos operacionais não presentes nas fontes atuais ficam identificados como pendentes; a fotografia não comprova horários, tarifas, acessibilidade ou condições de acesso.
 
 <article class="experience-card" markdown="1">
-
 #### Praça Skanderbeg — Tirana
 
 ![Praça Skanderbeg, centro cívico de Tirana](https://commons.wikimedia.org/wiki/Special:FilePath/Tirana_Skanderbeg_Square.png?width=960)
@@ -303,8 +302,8 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 > **Acessibilidade:** espaço aberto e acessível, mas a pavimentação tem formato levemente inclinado; avaliar o percurso no local.
 > **Fonte factual:** [Agência Nacional de Turismo da Albânia — Skanderbeg Square](https://akt.gov.al/en/atraksionet/sheshi-skenderbej/); consulta em 13/12/2026.
 
+</article>
 <article class="experience-card" markdown="1">
-
 #### Ponte do Dragão — Ljubljana
 
 ![Ponte do Dragão sobre o rio Ljubljanica, em Ljubljana](https://commons.wikimedia.org/wiki/Special:FilePath/Ljubljana_Dragon_Bridge.jpg?width=960)
@@ -322,8 +321,8 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 > **Acessibilidade:** travessia em nível de rua; verificar condições temporárias e fluxo de tráfego no local.
 > **Fonte factual:** [Visit Ljubljana — Dragon Bridge](https://www.visitljubljana.com/en/poi/dragon-bridge); consulta em 13/12/2026.
 
+</article>
 <article class="experience-card" markdown="1">
-
 #### Riva de Split
 
 ![Passeio marítimo Riva, em Split, Croácia](https://commons.wikimedia.org/wiki/Special:FilePath/Split_Riva.jpg?width=960)
@@ -340,7 +339,6 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 > **Horário e reserva:** espaço público aberto, sem ingresso ou reserva. Eventos e festividades locais podem alterar o uso do passeio.
 > **Acessibilidade:** passeio amplo e plano em grande parte do percurso; confirmar obras e obstáculos temporários.
 > **Fonte factual:** [Visit Split — Riva Promenade](https://visit-split.com/things-to-do/riva/); [Turismo de Split — The Riva](https://visitsplit.com/index.php/en/512/riva); consulta em 13/12/2026.
-
 </article>
 #### Índice de cidades e regiões
 
@@ -405,7 +403,6 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurante será separada e só será criada quando houver prova recente do item no menu e imagem pertinente com direitos de uso identificados.
 
 <article class="experience-card" markdown="1">
-
 #### Ćevapi — Bálcãs
 
 ![Ćevapi, grelhados de carne populares nos Bálcãs](https://commons.wikimedia.org/wiki/Special:FilePath/Ćevapi.jpg?width=960)
@@ -428,8 +425,8 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 
 **Fonte culinária:** a ficha atual não possui fonte única comparativa para todos os países; consultar as fontes nacionais listadas abaixo e confirmar a variante local.
 
+</article>
 <article class="experience-card" markdown="1">
-
 #### Risoto negro — Croácia
 
 ![Risoto negro croata preparado com tinta de lula](https://commons.wikimedia.org/wiki/Special:FilePath/Black_Risotto.jpg?width=960)
@@ -463,7 +460,6 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 - **Ljubljana:** kranjska klobasa, štruklji, jota e potica; a cidade reúne pratos de diferentes regiões eslovenas. [Visit Ljubljana — Slovenian cuisine](https://www.visitljubljana.com/en/visitors/food-and-drink/slovenian-cuisine).
 - **Veneza:** cicchetti, baccalà mantecato, sarde in saor, risi e bisi e fegato alla veneziana; cicchetti são pequenas porções de balcão em bacari. [Venezia Unica — Venice and its food](https://www.veneziaunica.it/en/sustainable-venice/detourism/venice-and-its-food).
 - **Nota prática:** a cozinha costeira depende de pescado e sazonalidade; perguntar origem e preço por peso antes de pedir peixe/frutos do mar. Verificar alergênicos, especialmente peixe, crustáceos, moluscos, laticínios e frutos secos.
-
 </article>
 #### Auditoria das imagens de restaurantes e gastronomia
 
@@ -479,10 +475,9 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 #### Estabelecimentos com menu identificado
 
-#
+
 
 <article class="experience-card" markdown="1">
-
 #### Siana Restaurant — SIA Split Hotel, Split
 **Fotografia do estabelecimento:** não incorporada. Na consulta de 13/12/2026, o site oficial estava temporariamente indisponível durante atualização; não foi localizada imagem atual do restaurante com licença aberta. Não substituir por foto genérica do hotel ou de outro restaurante.
 
@@ -492,7 +487,6 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 - **Reserva/contato:** +385 99 227 9567; info@siasplithotel.hr.
 - **Fontes:** [menu em PDF publicado em agosto de 2025](https://siasplithotel.hr/wp-content/uploads/2025/08/SIANA-LUNCH-and-DINNER-English-and-Croatian-MENU.pdf); [site oficial — aviso de atualização temporária](https://siasplithotel.hr/), consulta em 13/12/2026. O menu não foi atualizado em 2026 e deve ser reconfirmado diretamente.
 - **Imagem do estabelecimento:** não disponível em fonte acessível com licença de reutilização identificada. Solicitar fotografia atual ao hotel/restaurante antes de inserir no documento.
-
 </article>
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
