@@ -3,7 +3,7 @@
     <a class="site-title" rel="author" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
     <nav class="site-nav__links" aria-label="Navegação principal">
       <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Início</a>
-      <a href="{{ '/viagens/' | relative_url }}"{% if page.url contains '/viagens/' %} aria-current="page"{% endif %}>Roteiros</a>
+      <a href="{{ '/' | relative_url }}#explorar-roteiros"{% if page.url == '/' %} aria-current="location"{% endif %}>Roteiros</a>
       <a href="{{ '/atlas/' | relative_url }}"{% if page.url contains '/atlas/' %} aria-current="page"{% endif %}>Atlas</a>
       <a href="{{ '/metodo/planejamento/' | relative_url }}"{% if page.url contains '/metodo/' %} aria-current="page"{% endif %}>Método</a>
     </nav>
