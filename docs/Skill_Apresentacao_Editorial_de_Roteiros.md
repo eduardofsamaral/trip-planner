@@ -565,6 +565,20 @@ Antes de implementar ou alterar:
 
 Mudanças estruturais de agrupamento, estados ou organização documental devem seguir as regras de aprovação da Skill de Planejamento. Esta Skill não autoriza alterações de conteúdo por conveniência visual.
 
+
+### 11.3 Separação entre fonte de planejamento e página pública
+
+O arquivo Markdown individual é a fonte única e conserva o planejamento completo. A página do GitHub Pages pode publicar apenas partes explicitamente delimitadas por `<!-- PUBLIC:START -->` e `<!-- PUBLIC:END -->` quando o front matter define `publication: "marked"`.
+
+- O script `scripts/prepare_public_content.py` roda no workflow antes do Jekyll e filtra o conteúdo no workspace efêmero do build; não altera nem grava a versão-fonte no Git.
+- O conteúdo fora dos blocos públicos não entra no Markdown que o Jekyll recebe e, portanto, não aparece no HTML gerado.
+- Arquivos sem `publication: "marked"` permanecem inalterados durante a migração gradual.
+- Arquivos marcados devem conter ao menos um bloco público, delimitadores balanceados e sem aninhamento; falhas interrompem o build (fail closed).
+- O script deve ser idempotente? Não: ele opera sobre checkout limpo do workflow; não executar duas vezes sobre o mesmo workspace já filtrado.
+- **Limite de privacidade:** em repositório público, o Markdown-fonte completo continua acessível pelo GitHub e pelo histórico. Essa técnica controla o conteúdo do site Pages, não protege segredos nem torna arquivos privados. Dados pessoais, documentos, localizadores e credenciais nunca devem ser armazenados no repositório público.
+
+O piloto inicial é `trips/05_egito.md`. A ampliação para outros roteiros exige marcar seus blocos e revisar a seleção pública individualmente; não aplicar uma regra genérica que oculte ou publique seções sem avaliação editorial.
+
 ## 12. Controle de qualidade
 
 Antes de considerar uma página ou roteiro pronto, verificar:
