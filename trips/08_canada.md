@@ -231,6 +231,8 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 
 ### 9. Atrações por cidade ou região
 
+O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atrações destacadas. A prioridade é editorial e não equivale a reserva. Campos operacionais não presentes nas fontes atuais ficam identificados como pendentes; a fotografia não comprova horários, tarifas, acessibilidade ou condições de acesso.
+
 #### Château Frontenac — Quebec City
 
 ![Château Frontenac visto das muralhas de Quebec City](https://commons.wikimedia.org/wiki/Special:FilePath/Chateau_Frontenac_seen_from_the_ramparts_of_Quebec_City.jpg?width=960)
@@ -238,6 +240,13 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 **Contexto:** Referência visual do centro histórico e do entorno das muralhas; integrar ao passeio a pé pela cidade alta e baixa.
 
 *O Château Frontenac domina a paisagem histórica de Quebec City — fotografia de Wilfredor, [origem](https://commons.wikimedia.org/wiki/File:Chateau_Frontenac_seen_from_the_ramparts_of_Quebec_City.jpg), licença CC0 1.0. Consulta: 12/12/2026.*
+
+> **Categoria:** Atração cultural ou paisagística.
+> **Prioridade editorial:** destaque visual do roteiro; a classificação final deve considerar a relevância para a cidade e o tempo disponível, sem transformar a galeria em reserva.
+> **Localização:** região indicada no título e na descrição existente; endereço e percurso porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar a distribuição diária e a seção de transportes; não estimados a partir da fotografia.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não consolidados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** manter as referências contextuais já citadas no roteiro; os créditos fotográficos não substituem fontes operacionais.
 
 #### Parliament Hill — Ottawa
 
@@ -247,6 +256,13 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 
 *Parliament Hill é o principal conjunto monumental da etapa em Ottawa — fotografia de S Nameirakpam, [origem](https://commons.wikimedia.org/wiki/File:Parliament_Hill,_Ottawa,_Ontario.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
 
+> **Categoria:** Atração cultural ou paisagística.
+> **Prioridade editorial:** destaque visual do roteiro; a classificação final deve considerar a relevância para a cidade e o tempo disponível, sem transformar a galeria em reserva.
+> **Localização:** região indicada no título e na descrição existente; endereço e percurso porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar a distribuição diária e a seção de transportes; não estimados a partir da fotografia.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não consolidados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** manter as referências contextuais já citadas no roteiro; os créditos fotográficos não substituem fontes operacionais.
+
 #### Vieux-Port de Montreal
 
 ![Porto antigo de Montreal e a capela Notre-Dame-de-Bon-Secours](https://commons.wikimedia.org/wiki/Special:FilePath/Montreal_Old_Port.jpg?width=960)
@@ -254,6 +270,13 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 **Contexto:** Área histórica junto ao rio São Lourenço, com patrimônio e passeio urbano; combinar com a região antiga de Montreal.
 
 *O Vieux-Port ajuda a contextualizar a área histórica de Montreal — fotografia de Ab78651-11, [origem](https://commons.wikimedia.org/wiki/File:Montreal_Old_Port.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
+
+> **Categoria:** Atração cultural ou paisagística.
+> **Prioridade editorial:** destaque visual do roteiro; a classificação final deve considerar a relevância para a cidade e o tempo disponível, sem transformar a galeria em reserva.
+> **Localização:** região indicada no título e na descrição existente; endereço e percurso porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar a distribuição diária e a seção de transportes; não estimados a partir da fotografia.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não consolidados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** manter as referências contextuais já citadas no roteiro; os créditos fotográficos não substituem fontes operacionais.
 
 
 
@@ -298,6 +321,8 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 
 ### 10. Gastronomia e culinária local
 
+As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurante será separada e só será criada quando houver prova recente do item no menu e imagem pertinente com direitos de uso identificados.
+
 #### Poutine — Quebec
 
 ![Poutine clássica de Montreal](https://commons.wikimedia.org/wiki/Special:FilePath/MontrealPoutine.jpg?width=960)
@@ -306,13 +331,55 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 
 *Imagem ilustrativa de poutine fotografada em Montreal; a foto registra o prato no Patati Patata, mas não confirma oferta atual ou recomendação do estabelecimento — fotografia de Mike Schiraldi, [origem](https://commons.wikimedia.org/wiki/File:MontrealPoutine.jpg), licença CC BY-SA 2.5. Consulta: 12/12/2026.*
 
+**Nome e tipo:** poutine — batatas fritas cobertas com queijo em grãos e molho quente; especialidade associada a Quebec.
+
+**Ingredientes tradicionais:** batata, queijo em grãos (cheese curds) e molho gravy; variações acrescentam carne, cogumelos ou outros ingredientes.
+
+**Preparo/sabor/textura:** batatas crocantes parcialmente amolecidas pelo molho, queijo que mantém textura elástica e molho salgado/saboroso.
+
+**Momento/sazonalidade:** refeição informal ou lanche, disponível durante o ano.
+
+**Alergênicos/cuidados:** leite; molho pode conter trigo/glúten e ingredientes de carne. Confirmar se o gravy é vegetariano e os alergênicos.
+
+**Onde provar:** Montreal e outras cidades de Quebec; a foto foi feita no Patati Patata, mas isso não confirma menu atual nem constitui recomendação do local. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** [Tourisme Montréal — Musts for foodies](https://www.mtl.org/en/experience/musts-for-foodies-visiting-montreal).
+
 #### Torta de carne franco-canadense
 
 ![Torta de carne franco-canadense, imagem de referência](https://commons.wikimedia.org/wiki/Special:FilePath/Tourtiere_meat_pie.jpg?width=960)
 
 **Contexto:** Imagem ilustrativa de torta de carne; a página de origem ressalva que a fotografia não representa uma tourtière tradicional específica.
 
+**Nome e tipo:** tourtière — torta de carne tradicional de Quebec, com receitas familiares e regionais variadas.
+
+**Ingredientes tradicionais:** massa de trigo e recheio de carne (frequentemente porco, boi ou caça), cebola e especiarias; proporções e temperos variam conforme a região.
+
+**Preparo/sabor/textura:** recheio cozido e temperado dentro de massa assada; sabor salgado e aromático, textura de crosta firme e recheio macio.
+
+**Momento/sazonalidade:** associada a refeições familiares e festas de fim de ano, mas pode aparecer em restaurantes e padarias durante o ano.
+
+**Alergênicos/cuidados:** trigo/glúten; pode conter leite, ovos e diferentes carnes. Confirmar a receita.
+
+**Onde provar:** padarias e restaurantes de Quebec; nenhum estabelecimento/menu específico confirmado. A imagem atual foi retirada por não comprovar uma tourtière tradicional. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** [Bonjour Québec — Local flavours](https://www.bonjourquebec.com/en-ca/explore/experiences/local-flavours).
+
 *Imagem ilustrativa de torta de carne franco-canadense; a própria página alerta que a fotografia não comprova que seja uma tourtière tradicional específica — fotografia de Oaktree b, [origem](https://commons.wikimedia.org/wiki/File:Tourtiere_meat_pie.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+**Nome e tipo:** tourtière — torta de carne tradicional de Quebec, com receitas familiares e regionais variadas.
+
+**Ingredientes tradicionais:** massa de trigo e recheio de carne (frequentemente porco, boi ou caça), cebola e especiarias; proporções e temperos variam conforme a região.
+
+**Preparo/sabor/textura:** recheio cozido e temperado dentro de massa assada; sabor salgado e aromático, textura de crosta firme e recheio macio.
+
+**Momento/sazonalidade:** associada a refeições familiares e festas de fim de ano, mas pode aparecer em restaurantes e padarias durante o ano.
+
+**Alergênicos/cuidados:** trigo/glúten; pode conter leite, ovos e diferentes carnes. Confirmar a receita.
+
+**Onde provar:** padarias e restaurantes de Quebec; nenhum estabelecimento/menu específico confirmado. A imagem atual foi retirada por não comprovar uma tourtière tradicional. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** [Bonjour Québec — Local flavours](https://www.bonjourquebec.com/en-ca/explore/experiences/local-flavours).
 
 
 
@@ -322,6 +389,16 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 - **Toronto:** peameal bacon sandwich, butter tart e patties jamaicanos; poutine e bagels de Montreal são encontrados na cidade, mas não são originalmente torontonianos. [Toronto Tourism — Toronto classic foods](https://www.torontotourism.org/toronto-classic-foods/).
 - **Niagara Falls:** vinhos de Niagara, icewine e pratos com ingredientes locais; a degustação em vinícola é opcional e depende de agenda e transporte, sem estar incluída automaticamente no orçamento.
 - **Nota prática:** identificar alergênicos e ingredientes em menus; verificar se taxas e gorjetas estão incluídas no preço exibido e considerar impostos locais no orçamento.
+#### Auditoria das imagens de restaurantes e gastronomia
+
+As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou bebidas**, não fotografias de fachadas, interiores ou ambientes de restaurantes. Portanto, não devem ser usadas como imagem de um estabelecimento nem como prova de que ele serve o prato hoje. A avaliação por imagem é:
+
+| Imagem atual | O que representa | Decisão editorial |
+|---|---|---|
+| Poutine | Fotografia de um prato feita no Patati Patata, em Montreal; não mostra o estabelecimento nem confirma menu atual | Manter apenas como fotografia do prato; retirar qualquer leitura de recomendação ou confirmação atual do restaurante |
+| Tourtière | A própria descrição da origem alerta que a foto não representa necessariamente uma tourtière tradicional | Retirar a foto desta ficha específica; manter a ficha textual até localizar imagem adequada |
+
+**Estabelecimentos:** esta versão não inclui fotografias de restaurantes porque ainda não há, para os locais citados, uma combinação validada de estabelecimento específico, evidência recente do prato no menu e imagem com licença/condição de uso clara. Quando a fonte oficial tiver fotografia, mas os direitos de reprodução não estiverem claros, manteremos link para a página e não copiaremos a imagem. Nenhuma sugestão equivale a reserva.
 
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
@@ -715,6 +792,7 @@ A tabela de noites é a referência para a contagem: Montreal 4 + Quebec City 4 
 ### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
 #### Histórico de alterações
+- **13/12/2026 — padronização visual das seções 9 e 10:** acrescentadas fichas editoriais às atrações ilustradas, fichas gastronômicas para os pratos fotografados e auditoria das imagens de estabelecimentos. Fotos de pratos foram explicitamente separadas de fotos de restaurantes; a imagem de tourtière foi retirada por não representar de forma comprovada o prato tradicional. Dados operacionais e menus não confirmados foram marcados como pendentes. Rotas, bases, noites e decisões preservadas.
 - **12/12/2026 — aplicação editorial da Skill 1.33:** separadas as seções de atrações por cidade/região e gastronomia; movida a classificação de acesso/excursões para depois delas; renumeradas as seções seguintes e atualizados os links principais. Rotas, bases, noites e decisões preservadas. Galerias de abertura e imagens de atrações e culinária foram atualizadas; créditos e licenças foram registrados.
 **11/12/2026 — refinamento inicial:** o esboço de 7–12 dias foi desenvolvido em uma proposta de 9 noites no Canadá, com 4 noites em Montreal, 4 em Quebec City e 1 noite final em Montreal para proteger o voo de retorno por YUL. Mantida a decisão anterior de incluir as duas cidades na mesma viagem. Acrescentados bate-voltas viáveis, atrações, classificação de acesso A–E, roteiro diário, comparação sazonal, transporte ferroviário e urbano, análise preliminar de voos, documentação canadense para brasileiros, segurança, contatos de emergência, mapas, fontes e pendências. Outono/2027 foi indicado como hipótese de trabalho, não como decisão confirmada. Nenhuma passagem, hospedagem ou excursão foi reservada.
 
