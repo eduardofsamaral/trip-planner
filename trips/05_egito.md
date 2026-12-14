@@ -239,9 +239,11 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <small>Foto: Abhishek Vijay, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:GizaPyramids.jpg).</small>
 
 - **Prioridade:** imperdível — conjunto arqueológico central para a viagem.
-- **Experiência/localização:** pirâmides, Esfinge e mirantes no planalto de Gizé.
-- **Duração/esforço:** 3–5 h no sítio, além do transporte; caminhada sob sol e areia.
-- **Preço de referência:** EGP 700 adulto estrangeiro para a área; interior de Quéops EGP 1.000 adicional.
+- **Contexto histórico:** a necrópole reúne as pirâmides da IV Dinastia, construídas como complexos funerários reais. A Esfinge integra a paisagem monumental e sua interpretação está ligada ao poder régio e à proteção simbólica do planalto.
+- **O que observar:** escala e orientação das pirâmides, templos funerários, mastabas e a relação visual entre a Esfinge e o planalto. A visita externa já oferece leitura importante; entrar na Grande Pirâmide é opcional e envolve passagem estreita, inclinada e pouco confortável para claustrofobia ou mobilidade reduzida.
+- **Duração/esforço:** 3–5 h no sítio, além do transporte; caminhada sob sol e areia, terreno irregular e pouca sombra.
+- **Acesso e custo:** a tabela ministerial consultada indica EGP 700 para a necrópole e EGP 1.000 adicionais para a Pirâmide de Quéops, por adulto estrangeiro. A Esfinge consta no quadro de visita privada fora do horário regular; não presumir acesso independente incluído.
+- **Estratégia de visita:** chegar na abertura, combinar portão e transfer de retorno, levar água e proteção solar. Rejeitar ofertas de “ajuda” ou passeio não solicitado; confirmar inclusões e preço antes de aceitar serviço.
 - **Época:** outubro–março e começo da manhã; abril avançado é menos confortável pelo calor e poeira.
 
 
@@ -256,9 +258,12 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <small>Foto: Mohamed abdelzaher, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Hall_Grand_Egyptian_museum.jpg).</small>
 
 - **Prioridade:** imperdível — coleção de grande escala dedicada à civilização egípcia.
-- **Localização/duração:** Gizé, próximo ao planalto; reservar pelo menos 3–4 h.
-- **Preço de referência:** EGP 1.830 adulto estrangeiro desde 01/11/2026; ingresso com horário.
-- **Operação:** comprar no [portal oficial](https://tickets.gem.eg/) e confirmar regras antes da visita.
+- **Contexto:** o museu organiza objetos e narrativas de longa duração e ajuda a contextualizar necrópoles e templos. Complementa, mas não substitui, o Museu Nacional da Civilização Egípcia (NMEC), que abriga a Galeria das Múmias Reais.
+- **O que priorizar:** galerias principais, escadaria monumental, objetos de Tutancâmon conforme a configuração expositiva vigente e vistas para o planalto. Selecionar núcleos e fazer pausas em vez de tentar ver tudo rapidamente.
+- **Localização/duração:** Gizé, próximo ao planalto; reservar pelo menos 3–4 h, podendo ocupar meio dia ou mais.
+- **Preço de referência:** EGP 1.830 adulto estrangeiro desde 01/11/2026, conforme registro anterior; reconfirmar no checkout oficial, pois tarifas podem mudar.
+- **Operação:** comprar no [portal oficial](https://tickets.gem.eg/) e confirmar horário, itens permitidos e política de fotografia.
+- **Conforto:** boa alternativa para o período mais quente do dia; prever tempo para controles de segurança.
 
 
 
@@ -269,8 +274,11 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 #### Saqqara e Mênfis
 - **Imagem:** não incorporada nesta revisão; não foi validada uma fotografia específica com licença aberta adequada para reutilização.
 - **Prioridade:** recomendada — pirâmide escalonada de Djoser e vestígios da antiga capital.
-- **Logística:** excursão de dia inteiro desde Cairo; estimar 1h–1h30 por sentido porta a porta desde hotel central, mais 3–4 h de visita.
-- **Preço:** ingresso all-inclusive de Saqqara foi listado em EGP 1.400 para estrangeiro na tabela oficial consultada em dezembro de 2026; confirmar áreas incluídas e bilhete de Mênfis.
+- **Contexto histórico:** a pirâmide escalonada de Djoser, associada ao arquiteto Imhotep, marca etapa decisiva na evolução das construções monumentais em pedra. A necrópole reúne túmulos de diferentes períodos; Mênfis foi centro político e religioso fundamental.
+- **O que observar:** complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.
+- **Logística:** excursão de dia inteiro desde Cairo; estimar 1h–1h30 por sentido porta a porta desde hotel central, mais 3–4 h de visita. O sítio é disperso; motorista/guia facilita a sequência e reduz espera sob o sol.
+- **Preço:** o bilhete all-inclusive de Saqqara aparece por EGP 1.400 para estrangeiro na tabela oficial consultada; inclui complexo de Djoser, várias tumbas e Museu Imhotep. Mênfis pode exigir bilhete separado; confirmar o escopo.
+- **Estratégia:** combinar Saqqara e Mênfis no mesmo dia com transporte reservado e sequência definida. Dahshur seria extensão adicional, não incluída nesta visita-base.
 
 
 
@@ -281,8 +289,10 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 #### Cidadela de Saladino e Cairo histórico
 - **Imagem:** não incorporada nesta revisão; não foi validada uma fotografia específica com licença aberta adequada para reutilização.
 - **Prioridade:** recomendada — arquitetura islâmica, Mesquita de Muhammad Ali e panorama urbano.
-- **Logística:** 2–3 h na Cidadela; combinar com o centro histórico somente se o trânsito permitir.
-- **Preço de referência:** EGP 550 adulto estrangeiro na tabela consultada em dezembro de 2026.
+- **Contexto:** a Cidadela foi núcleo de poder e defesa do Cairo por séculos; a Mesquita de Muhammad Ali, com cúpulas e minaretes de influência otomana, domina o horizonte. O Cairo histórico reúne camadas fatímidas, mamelucas e otomanas.
+- **O que observar:** pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a cidade antiga. Na mesquita, seguir regras locais de vestimenta, calçados e comportamento.
+- **Logística:** 2–3 h na Cidadela; combinar com o centro histórico somente se o trânsito permitir. Escolher um trecho delimitado para o passeio a pé, em vez de tentar cobrir toda a área em uma tarde.
+- **Preço de referência:** EGP 550 adulto estrangeiro na tabela ministerial consultada; conferir se os edifícios visitados estão incluídos.
 
 
 </article>
@@ -297,8 +307,10 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <small>Foto: May Hachem93, Wikimedia Commons, CC BY-SA 3.0 — [origem](https://commons.wikimedia.org/wiki/File:Karnak_temple,_Luxor,_Egypt.JPG).</small>
 
 - **Prioridade:** imperdível — vasto complexo religioso e salão hipostilo.
-- **Localização/duração:** margem leste; 2–3 h, com caminhada extensa em área aberta.
-- **Preço de referência:** EGP 600 adulto estrangeiro.
+- **Contexto histórico:** Karnak foi grande centro de culto de Amon e recebeu ampliações sucessivas ao longo de muitos séculos. É um conjunto de recintos, eixos processionais, obeliscos e espaços cerimoniais, não um templo isolado.
+- **O que observar:** avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições. Um guia de egiptologia ajuda a distinguir fases construtivas, mas não é obrigatório.
+- **Localização/duração:** margem leste; 2–3 h, com caminhada extensa em área aberta e piso irregular.
+- **Preço de referência:** confirmar tarifa atual no portal oficial; o valor antigo de EGP 600 precisa ser reconferido.
 - **Época:** outubro–março, início da manhã; tardes de abril a setembro são menos favoráveis.
 
 
@@ -310,9 +322,11 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 #### Templo de Luxor
 - **Imagem:** não incorporada; a fotografia encontrada não teve licença de reutilização confirmada nesta revisão.
 - **Prioridade:** imperdível — templo central da cidade, especialmente expressivo no fim da tarde/noite.
+- **Contexto histórico:** dedicado principalmente à tríade tebana, foi ligado a cerimônias régias e à renovação simbólica do poder do faraó. A avenida de esfinges conecta a área ao complexo de Karnak.
+- **O que observar:** pátios, colunatas, relevos e iluminação noturna, quando disponível. A visita noturna é possibilidade, não garantia de funcionamento.
 - **Localização/duração:** margem leste, centro; 1–2 h.
-- **Preço de referência:** EGP 500 adulto estrangeiro.
-- **Operação:** horários noturnos e bilhete a reconfirmar.
+- **Preço de referência:** confirmar tarifa atual na tabela oficial; EGP 500 é valor antigo a reconferir.
+- **Operação:** consultar horário do dia, última entrada e disponibilidade noturna antes de organizar jantar ou transporte.
 
 
 
@@ -323,8 +337,10 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 #### Vale dos Reis e Templo de Hatshepsut
 - **Imagem:** não incorporada; a licença da fotografia selecionada não foi confirmada para reutilização.
 - **Prioridade:** imperdível — necrópole real e templo funerário na margem oeste.
-- **Duração/esforço:** 4–5 h de visita, normalmente dia inteiro com transfers; terreno irregular, rampas e exposição solar.
-- **Preço de referência:** Vale dos Reis EGP 750 (três tumbas padrão) e Hatshepsut EGP 440; tumbas especiais à parte.
+- **Contexto histórico:** o Vale dos Reis foi necrópole de faraós do Novo Reino; tumbas escavadas na rocha preservam corredores decorados com textos e imagens funerárias. Hatshepsut construiu um templo em terraços junto aos penhascos de Deir el-Bahari, associado à legitimação de seu reinado.
+- **O que observar:** comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e respeitar limites de lotação e fotografia. No templo, observar a composição em terraços e o cenário natural.
+- **Duração/esforço:** 4–5 h de visita, normalmente dia inteiro com transfers; terreno irregular, rampas, escadas e exposição solar. A visita pode ser cansativa em sequência com Karnak no mesmo dia.
+- **Preço de referência:** EGP 750 para três tumbas e EGP 440 para Hatshepsut são valores anteriores que precisam ser reconferidos na tabela vigente; tumbas especiais podem exigir bilhete adicional.
 - **Época:** outubro–março, saída cedo; abril avançado e verão são menos confortáveis.
 
 
@@ -339,9 +355,11 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <small>Foto: Mmelouk, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Aswan_Philae_temple.jpg).</small>
 
-- **Prioridade:** imperdível — complexo dedicado a Ísis, transferido para a Ilha Agilkia.
-- **Duração/esforço:** 2–3 h incluindo embarque e visita; barco obrigatório desde a marina.
-- **Preço de referência:** EGP 550 adulto estrangeiro; não presumir que o barco esteja incluído.
+- **Prioridade:** imperdível — complexo dedicado a Ísis, transferido para a Ilha Agilkia durante a campanha internacional de salvamento dos monumentos da Núbia, após a construção da barragem de Aswan.
+- **Contexto:** além do valor religioso do culto de Ísis, Philae é exemplo importante de cooperação internacional para preservar patrimônio ameaçado pela elevação das águas do Nilo.
+- **O que observar:** pavilhões, colunatas, relevos e paisagem da ilha. A travessia de barco faz parte da experiência; combinar preço e espera antes de embarcar.
+- **Duração/esforço:** 2–3 h incluindo embarque e visita; barco obrigatório desde a marina. Há escadas, embarcadouro e piso irregular.
+- **Preço de referência:** confirmar ingresso no portal oficial e perguntar separadamente pelo barco; não presumir que o transfer aquático esteja incluído.
 - **Época:** outubro–março; manhã ou fim da tarde.
 
 
@@ -356,8 +374,10 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <small>Foto: David Mateos García, Wikimedia Commons, CC BY 2.0 — [origem](https://commons.wikimedia.org/wiki/File:Abu_Simbel.jpg).</small>
 
 - **Prioridade:** imperdível em valor arqueológico, mas logística condiciona a inclusão.
+- **Contexto histórico:** os templos foram construídos no reinado de Ramsés II e dedicados a divindades e à imagem régia. Foram desmontados e reconstruídos em terreno mais alto para evitar a inundação do reservatório de Aswan; a operação tornou-se símbolo da campanha internacional de salvamento da Núbia.
+- **O que observar:** fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor. A iluminação interior e o alinhamento solar são temas de interpretação, não espetáculo garantido na visita comum.
 - **Duração/esforço:** 1h30–2h no sítio; estrada de 3–3h30 por sentido desde Aswan, logo não é bate-volta rodoviário elegível.
-- **Preço de referência:** EGP 822 na estimativa anterior; reconfirmar, pois listas secundárias recentes divergem.
+- **Preço de referência:** não usar EGP 822 sem confirmação; consultar a tabela oficial vigente e verificar se o ingresso cobre os dois templos.
 - **Formato:** pernoite terrestre opcional e preferencial para estudo, substituindo uma noite de Aswan; voo de ida e volta no mesmo dia apenas se confirmado.
 
 
