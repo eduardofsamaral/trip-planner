@@ -243,12 +243,14 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 
 *Imagem da ligação de Ortisei com a área de Seceda, útil para reconhecer a logística de acesso à montanha — fotografia de Adert, [origem](https://commons.wikimedia.org/wiki/File:Ortisei_-_Seceda.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
-> **Categoria:** Paisagem natural / área ao ar livre.
-> **Prioridade editorial:** destaque visual do roteiro; a classificação final deve considerar a relevância para a cidade e o tempo disponível, sem transformar a galeria em reserva.
-> **Localização:** região indicada no título e na descrição existente; endereço e percurso porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar a distribuição diária e a seção de transportes; não estimados a partir da fotografia.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não consolidados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** manter as referências contextuais já citadas no roteiro; os créditos fotográficos não substituem fontes operacionais.
+> **Categoria:** Paisagem natural e acesso a mirantes alpinos.
+> **Prioridade:** **Imperdível** — principal experiência panorâmica da base de Ortisei e eixo dos dias de montanha.
+> **Localização:** estação inferior em Ortisei, Str. Val d'Anna 2; subida por Ortisei–Furnes e Furnes–Seceda.
+> **Duração e esforço:** estimar 2–4h no topo, além das filas/teleféricos; caminhada moderada nos caminhos panorâmicos, com altitude e exposição visual. Evitar bordas e extensões técnicas.
+> **Preço e estado:** referência publicada para 2026: €74 ida e volta; tarifa 2027 ainda não publicada. O passe Dolomiti Supersummer não cobre os dois teleféricos Ortisei–Furnes e Furnes–Seceda.
+> **Época e operação:** temporada de verão 2026 indicada de 22/05 a 02/11; operação e datas 2027 precisam ser reconfirmadas. Vento, tempestades, neve e visibilidade podem interromper o serviço.
+> **Acessibilidade/reserva/pagamento:** não há confirmação de acessibilidade integral das trilhas; compra online com seleção de período é oferecida para 2026. Confirmar regras de 2027.
+> **Fontes factuais:** [Seceda — horários e operação](https://www.seceda.it/en/summer.php); [loja oficial — bilhete ida e volta](https://seceda.axess.shop/en/Products/Tickets/Date/1161/851/4370); consulta em 13/12/2026.
 
 #### Duomo de Florença
 
@@ -258,12 +260,14 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 
 *O Duomo é a referência monumental da parada em Florença — fotografia de Adam63, [origem](https://commons.wikimedia.org/wiki/File:Duomo_-_Florence_-_Italy.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
 
-> **Categoria:** Patrimônio histórico e arquitetura.
-> **Prioridade editorial:** destaque visual do roteiro; a classificação final deve considerar a relevância para a cidade e o tempo disponível, sem transformar a galeria em reserva.
-> **Localização:** região indicada no título e na descrição existente; endereço e percurso porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar a distribuição diária e a seção de transportes; não estimados a partir da fotografia.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não consolidados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** manter as referências contextuais já citadas no roteiro; os créditos fotográficos não substituem fontes operacionais.
+> **Categoria:** Patrimônio religioso, arquitetura e museu.
+> **Prioridade:** **Imperdível** — principal marco monumental da parada em Florença.
+> **Localização:** Piazza del Duomo, centro histórico de Firenze.
+> **Duração e esforço:** estimar 45–75 min para a catedral; 2–4h para o complexo com museu, batistério, campanário ou cúpula. A subida à cúpula e ao campanário exige escadas.
+> **Preço e estado:** entrada na catedral é gratuita; passes para os demais monumentos, na tabela oficial consultada, custam €15 (Ghiberti), €20 (Giotto) ou €30 (Brunelleschi). Valores sujeitos a atualização.
+> **Horário e reserva:** a catedral abre de segunda a sábado, 10h15–15h45; fecha aos domingos e feriados religiosos. A subida à cúpula exige horário reservado e ingresso nominal.
+> **Acessibilidade e vestimenta:** cúpula e campanário não são acessíveis a pessoas com mobilidade reduzida por causa das escadas; exige-se cobrir ombros e joelhos nos espaços religiosos.
+> **Fontes factuais:** [Opera del Duomo — visita, horários e custos](https://duomo.firenze.it/en/visit/plan-your-visit); [ingressos oficiais](https://duomo.firenze.it/en/713/tickets); consulta em 13/12/2026.
 
 #### Lago de Lucerna
 
@@ -273,12 +277,14 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 
 *Paisagem do lago para contextualizar a etapa suíça — fotografia de ASaber91, [origem](https://commons.wikimedia.org/wiki/File:Lake_Lucerne_in_Switzerland.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
-> **Categoria:** Paisagem natural / área ao ar livre.
-> **Prioridade editorial:** destaque visual do roteiro; a classificação final deve considerar a relevância para a cidade e o tempo disponível, sem transformar a galeria em reserva.
-> **Localização:** região indicada no título e na descrição existente; endereço e percurso porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar a distribuição diária e a seção de transportes; não estimados a partir da fotografia.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não consolidados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** manter as referências contextuais já citadas no roteiro; os créditos fotográficos não substituem fontes operacionais.
+> **Categoria:** Paisagem natural, passeio urbano e orla lacustre.
+> **Prioridade:** **Recomendada** — oferece uma pausa cênica e fácil entre as visitas urbanas da etapa suíça.
+> **Localização:** promenade à beira do Lago de Lucerna; trechos centrais incluem Schweizerhofquai, Nationalquai e Kurplatz.
+> **Duração e esforço:** 45–60 min para o trecho estação–Hotel Seeburg, ou mais se houver paradas; percurso essencialmente plano e classificado como acessível para cadeira de rodas pela organização turística.
+> **Preço e estado:** acesso à promenade pública sem ingresso; barcos, museus, piscinas e outras atividades têm tarifas próprias.
+> **Época e operação:** passeio possível durante todo o ano; clima, vento e condições de inverno afetam o conforto. Concertos no pavilhão são sazonais e sujeitos ao tempo.
+> **Reserva/pagamento:** não necessários para caminhar na orla; cruzeiros e atrações associadas exigem consulta própria.
+> **Fonte factual:** [Luzern Tourismus — Lakeside Promenade](https://www.luzern.com/en/poi/lucerne-lakeside-promenade); consulta em 13/12/2026.
 
 
 
