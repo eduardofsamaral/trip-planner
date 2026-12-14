@@ -30,6 +30,9 @@ jobs:
         with:
           ref: ${{ github.head_ref || github.ref_name }}
 
+      - name: Preparar conteúdo destinado à publicação
+        run: python3 scripts/prepare_public_content.py
+
       - name: Construir site
         uses: actions/jekyll-build-pages@v1
         with:
