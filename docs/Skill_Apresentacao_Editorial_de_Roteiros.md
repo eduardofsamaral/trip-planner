@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 1.5  
+**Versão:** 1.6  
 **Projeto:** Planejador de Viagens  
 **Escopo:** arquitetura da informação, hierarquia editorial, componentes de apresentação, navegação e experiência de leitura dos roteiros e da página inicial.
 
@@ -331,6 +331,16 @@ A implementação atual usa componentes simples em Jekyll/Minima, Markdown, HTML
 - A busca considera o texto do roteiro, incluindo cidades mencionadas no conteúdo; região e estado são filtros combináveis. A ordenação oferece nome e número de noites.
 - `assets/js/trip-catalog.js` aprimora a interação sem esconder os cartões estáticos: se JavaScript estiver indisponível, os links para todos os roteiros continuam acessíveis.
 - Os indicadores da home são derivados dos metadados vigentes. Não manter contagens manuais nem duplicar os estados no Atlas.
+
+### 6.1 Galeria de abertura dos roteiros
+
+Quando o roteiro tiver três ou quatro imagens representativas e licenciadas, apresentá-las como uma galeria editorial em mosaico, não como imagens Markdown soltas em sequência. Cada imagem deve permanecer em elemento próprio, com texto alternativo, legenda curta, crédito do autor, licença e link para a página de origem. A primeira imagem pode receber maior área visual; as demais complementam o conjunto. A composição deve se reorganizar em telas pequenas sem cortes que eliminem o assunto principal.
+
+As imagens continuam no documento-fonte: a mudança é de estrutura e apresentação, não de descarte de conteúdo. Não substituir a galeria por uma imagem única genérica nem remover créditos para simplificar a marcação.
+
+### 6.2 Hierarquia de títulos em catálogos
+
+Nas seções de atrações e gastronomia, o título principal da seção já informa a categoria. As subdivisões devem usar somente o nome da cidade ou região, sem sufixos repetitivos como “— atrações” ou “— gastronomia e onde experimentar”. O título da cidade/região deve ter destaque próprio; cada atração, prato, bebida ou estabelecimento deve aparecer em nível tipográfico inferior, dentro de sua ficha visual. Manter uma seção separada para restaurantes e estabelecimentos, sem misturar suas fichas às fichas dos pratos.
 
 ## 7. Apresentação conforme o estágio do planejamento
 
