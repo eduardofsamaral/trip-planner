@@ -352,23 +352,23 @@ Jeonju Hanok Village, Gyeonggijeon e gastronomia; Gangneung, Gyeongpo e Anmok Co
 
 
 
-##### Gastronomia — Seul
+#### Seul
 
 seolleongtang (caldo de ossos bovinos), bindaetteok (panqueca de feijão-mungo), tteokbokki e barbecue; mercados tradicionais concentram lanches e pratos rápidos.
 
-##### Gastronomia — Jeju
+#### Jeju
 
 heukdwaeji (porco preto grelhado), abalonejuk (mingau de abalone), peixe galchi e gogi-guksu (macarrão com caldo de porco). [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=221205).
 
-##### Gastronomia — Busan
+#### Busan
 
 dwaeji-gukbap (sopa de arroz e porco), milmyeon (macarrão frio de trigo), eomuk (bolinho de peixe) e frutos do mar no mercado. [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=221205).
 
-##### Gastronomia — Gyeongju
+#### Gyeongju
 
 Hwangnam-ppang (doce recheado de pasta de feijão vermelho), chalborippang e ssambap; especialidades locais para lanche e refeição. [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593853).
 
-##### Gastronomia — Daegu
+#### Daegu
 
 makchang gui (intestino grelhado), jjimgalbi (costela bovina apimentada) e napjak mandu (dumplings achatados). [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593853).
 #### Nota prática
