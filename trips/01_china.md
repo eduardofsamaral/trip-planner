@@ -7,6 +7,12 @@ status: "em_planejamento"
 season: "Outono de 2027"
 duration_nights: 20
 start_city: "Recife"
+cover_image: "https://commons.wikimedia.org/wiki/Special:FilePath/Forbidden_City_Panorama_1.jpg?width=1200"
+cover_alt: "Panorama da Cidade Proibida visto do parque Jingshan, em Beijing"
+cover_credit: "Tojan76"
+cover_source: "https://commons.wikimedia.org/wiki/File:Forbidden_City_Panorama_1.jpg"
+cover_license: "CC BY-SA 3.0"
+summary: "Uma rota por Beijing, Xi’an, Chengdu, Jiuzhaigou, Huanglong, Zhangjiajie, Furong e Chongqing."
 end_city: "Recife"
 ---
 
@@ -270,11 +276,17 @@ A seleção abaixo destaca as experiências que já fazem parte da rota-base ou 
 - [Zhangjiajie e Furong](#zhangjiajie-e-furong)
 - [Chongqing](#chongqing)
 
+<article class="experience-card" markdown="1">
+
 #### Fichas visuais de atrações prioritárias
 
 As fichas usam um padrão comum para facilitar a comparação entre cidades. Quando um dado operacional não foi localizado em fonte confiável, ele aparece como “a confirmar” ou “não encontrado”, em vez de ser estimado sem base.
 
+
+</article>
 ### Beijing
+
+<article class="experience-card" markdown="1">
 
 #### Cidade Proibida (故宫博物院) — Beijing
 ![Vista da Cidade Proibida em Beijing](https://commons.wikimedia.org/wiki/Special:FilePath/Forbidden_City_Beijing_China.jpg?width=960)
@@ -303,6 +315,9 @@ As fichas usam um padrão comum para facilitar a comparação entre cidades. Qua
 >
 > *Fotografia: Philip Nalangan, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Forbidden_City_Beijing_China.jpg), CC BY 4.0. A imagem é ilustrativa; confirmar a licença e os metadados na origem antes de reutilização fora deste documento.*
 
+
+</article><article class="experience-card" markdown="1">
+
 #### Grande Muralha — Mutianyu (慕田峪长城)
 ![Grande Muralha no setor de Mutianyu](https://commons.wikimedia.org/wiki/Special:FilePath/67054-The-Great-Wall%2C_Mutianyu.jpg?width=960)
 
@@ -330,7 +345,11 @@ As fichas usam um padrão comum para facilitar a comparação entre cidades. Qua
 >
 > *Fotografia: xiquinhosilva, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:67054-The-Great-Wall,_Mutianyu.jpg), CC BY 2.0. A imagem é ilustrativa; conferir os metadados da origem antes de reutilização.*
 
+
+</article>
 ### Xi’an
+
+<article class="experience-card" markdown="1">
 
 #### Museu do Mausoléu do Primeiro Imperador Qin — Exército de Terracota (兵马俑)
 ![Guerreiros de Terracota no museu de Xi’an](https://commons.wikimedia.org/wiki/Special:FilePath/Xi'an_-_China_-_Terracotta_Army_01.jpg?width=960)
@@ -359,7 +378,11 @@ As fichas usam um padrão comum para facilitar a comparação entre cidades. Qua
 >
 > *Fotografia: Vanvelthem Cédric, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xi%27an_-_China_-_Terracotta_Army_01.jpg), CC BY-SA 4.0. A imagem é ilustrativa; conferir os metadados da origem antes de reutilização.*
 
+
+</article>
 ### Chengdu
+
+<article class="experience-card" markdown="1">
 
 #### Chengdu Research Base of Giant Panda Breeding — Centro de Conservação de Pandas
 ![Panda-gigante na região de Chengdu](https://commons.wikimedia.org/wiki/Special:FilePath/Chengdu_Giant_panda.jpg?width=960)
@@ -388,7 +411,11 @@ As fichas usam um padrão comum para facilitar a comparação entre cidades. Qua
 >
 > *Fotografia: Pakawut kenta, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chengdu_Giant_panda.jpg), CC BY-SA 4.0. A imagem é ilustrativa; conferir os metadados da origem antes de reutilização.*
 
+
+</article>
 ### Pengfeng (Jiuzhaigou) e Huanglong
+
+<article class="experience-card" markdown="1">
 
 #### Parque Nacional do Vale de Jiuzhai (九寨沟)
 ![Lago de águas coloridas em Jiuzhaigou](https://commons.wikimedia.org/wiki/Special:FilePath/Lake_in_Jiuzhaigou.jpg?width=960)
@@ -417,6 +444,9 @@ As fichas usam um padrão comum para facilitar a comparação entre cidades. Qua
 >
 > *Fotografia: MSK, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lake_in_Jiuzhaigou.jpg), CC BY-SA 3.0. A imagem é ilustrativa; conferir os metadados da origem antes de reutilização.*
 
+
+</article><article class="experience-card" markdown="1">
+
 #### Huanglong Scenic Area (黄龙风景名胜区)
 > **Categoria:** Paisagem natural, formações de travertino e trilhas de montanha.
 >
@@ -438,7 +468,11 @@ As fichas usam um padrão comum para facilitar a comparação entre cidades. Qua
 >
 > **Pagamento e fontes:** meios de pagamento e canal de ingresso de 2027 a confirmar. Referências de planejamento já registradas no roteiro: [Huanglong — orientação sazonal](https://www.chinahighlights.com/huanglong/) e [Jiuzhaigou–Huanglong — referência de deslocamento](https://www.rome2rio.com/s/Jiuzhaigou-Scenic-Spot/Huanglong-Scenic-and-Historic-Interest-Area). Estas são fontes secundárias; confirmar condições e tarifas diretamente com a administração da área cênica.
 
+
+</article>
 ### Zhangjiajie e Furong
+
+<article class="experience-card" markdown="1">
 
 #### Zhangjiajie National Forest Park (张家界国家森林公园)
 ![Pilares de arenito no parque florestal de Zhangjiajie](https://commons.wikimedia.org/wiki/Special:FilePath/Zhangjiajie_National_Forest_Park.jpg?width=960)
@@ -465,6 +499,9 @@ As fichas usam um padrão comum para facilitar a comparação entre cidades. Qua
 >
 > *Fotografia: Kuruman, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zhangjiajie_National_Forest_Park.jpg), CC BY 2.0. A imagem é ilustrativa; conferir os metadados da origem antes de reutilização.*
 
+
+</article><article class="experience-card" markdown="1">
+
 #### Tianmen Mountain e Furong Ancient Town
 > **Categoria:** Montanha cênica, teleférico, arquitetura histórica e paisagem urbana.
 >
@@ -486,7 +523,11 @@ As fichas usam um padrão comum para facilitar a comparação entre cidades. Qua
 >
 > **Fontes:** [Zhangjiajie — guia sazonal](https://www.discoverzhangjiajie.org/en/travel-guide/best-time-to-visit/index.html); [Furong — acesso e transporte](https://zhangjiajie.guide/en/guides/zhangjiajie-to-furong/) e [Furong Ancient Town](https://zhangjiajiehunan.com/furong-ancient-town/). Fontes secundárias; reconfirmar horários, tarifas e operação nos canais oficiais.
 
+
+</article>
 ### Chongqing
+
+<article class="experience-card" markdown="1">
 
 #### Hongyadong (洪崖洞) — Chongqing
 ![Hongyadong iluminado à noite em Chongqing](https://commons.wikimedia.org/wiki/Special:FilePath/Hongyadong_night_lights_Chongqing.jpg?width=960)
@@ -513,6 +554,8 @@ As fichas usam um padrão comum para facilitar a comparação entre cidades. Qua
 >
 > *Fotografia: Lianguanlun, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hongyadong_night_lights_Chongqing.jpg), CC BY 4.0. A imagem é ilustrativa; conferir os metadados da origem antes de reutilização.*
 
+
+</article>
 #### Atrações complementares por cidade-base
 - **Beijing:** Templo do Céu e Palácio de Verão — recomendados; distribuir por região e conferir dias de fechamento, ingressos e reserva.
 - **Xi’an:** muralhas históricas e Bairro Muçulmano — complementares ao dia do Exército de Terracota; não comprimir tudo no mesmo período.
@@ -537,6 +580,8 @@ As imagens são ilustrativas e não garantem condições de clima, lotação ou 
 
 A gastronomia foi organizada por cidade e região, distinguindo especialidades locais de pratos regionais ou nacionais populares. As fichas abaixo descrevem os pratos, não estabelecimentos específicos. Nenhum restaurante ou reserva é considerado confirmado. Ingredientes e receitas variam por casa e região; em caso de alergia ou restrição alimentar, confirmar diretamente com quem prepara o prato e perguntar sobre contaminação cruzada.
 
+<article class="experience-card" markdown="1">
+
 #### Beijing — pato laqueado (北京烤鸭)
 ![Pato laqueado de Beijing servido em restaurante](https://commons.wikimedia.org/wiki/Special:FilePath/Peking_duck_by_Mr_Wabu_in_Beijing.jpg?width=960)
 
@@ -560,6 +605,9 @@ A gastronomia foi organizada por cidade e região, distinguindo especialidades l
 >
 > *Fotografia: Mr Wabu, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Peking_duck_by_Mr_Wabu_in_Beijing.jpg), CC BY-SA 2.0. Imagem do prato, sem associação comercial com os restaurantes citados.*
 
+
+</article><article class="experience-card" markdown="1">
+
 #### Beijing — zhajiangmian (炸酱面)
 > **Tipo e associação:** Especialidade de Beijing e do norte da China; refeição cotidiana à base de macarrão de trigo.
 >
@@ -579,6 +627,9 @@ A gastronomia foi organizada por cidade e região, distinguindo especialidades l
 >
 > **Fontes:** [Beijing Municipal Government — Beijing Cuisine](https://english.beijing.gov.cn/beijinginfo/culture/202005/t20200525_1908295.html); [China Atlas — pratos por região](https://thechinaatlas.com/en/what-to-eat-in-china). Consulta: 13/12/2026.
 
+
+</article><article class="experience-card" markdown="1">
+
 #### Xi’an — yangrou paomo (羊肉泡馍)
 > **Tipo e associação:** Especialidade regional de Shaanxi, fortemente associada a Xi’an.
 >
@@ -597,6 +648,9 @@ A gastronomia foi organizada por cidade e região, distinguindo especialidades l
 > **Preço, horário e reserva:** não pesquisados.
 >
 > **Fontes:** [China Atlas — pratos por região](https://thechinaatlas.com/en/what-to-eat-in-china); [guia de culinária regional](https://mandarinroute.com/blog/eating-across-china-regional-food-guide/). Consulta: 13/12/2026.
+
+
+</article><article class="experience-card" markdown="1">
 
 #### Chengdu — mapo tofu (麻婆豆腐)
 ![Mapo tofu, prato representativo da cozinha de Sichuan](https://commons.wikimedia.org/wiki/Special:FilePath/MapoTofu.jpg?width=960)
@@ -621,6 +675,9 @@ A gastronomia foi organizada por cidade e região, distinguindo especialidades l
 >
 > *Fotografia: Kevliuliu, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MapoTofu.jpg), CC BY-SA 4.0. Imagem ilustrativa; ingredientes e nível de pimenta variam conforme a receita.*
 
+
+</article><article class="experience-card" markdown="1">
+
 #### Chongqing — hotpot de Chongqing (重庆火锅)
 > **Tipo e associação:** Especialidade regional de Chongqing; refeição coletiva e experiência gastronômica central da cidade.
 >
@@ -640,6 +697,8 @@ A gastronomia foi organizada por cidade e região, distinguindo especialidades l
 >
 > **Fontes:** [China Atlas — pratos por região](https://thechinaatlas.com/en/what-to-eat-in-china); [guia de culinária regional](https://mandarinroute.com/blog/eating-across-china-regional-food-guide/). Consulta: 13/12/2026.
 
+
+</article>
 #### Pratos complementares a experimentar nas demais bases
 - **Xi’an:** roujiamo (肉夹馍), pão achatado recheado com carne; biangbiang mian (裤带面), macarrão largo; liangpi (凉皮), macarrão frio de amido. São preparações regionais de Shaanxi, não pratos exclusivos de um único bairro.
 - **Chengdu:** dan dan mian (担担面) e wontons long chao shou (龙抄手), além do mapo tofu; perguntar sobre pimenta, Sichuan pepper e ingredientes do molho.
@@ -670,6 +729,8 @@ As duas fotografias da seção gastronômica representam **pratos** (pato laquea
 
 #### Estabelecimentos com menu identificado
 
+<article class="experience-card" markdown="1">
+
 ##### Quanjude — filial Qianmen, Beijing
 ![Fachada do restaurante Quanjude na rua Qianmen, Beijing](https://commons.wikimedia.org/wiki/Special:FilePath/Quanjude_Duck_Restaurant_on_Qianmen_Street.jpg?width=960)
 
@@ -678,6 +739,9 @@ As duas fotografias da seção gastronômica representam **pratos** (pato laquea
 - **Evidência do menu e da filial:** o portal oficial da cidade identifica a filial Qianmen, o endereço e o pato assado como prato emblemático. [Beijing Municipal Government — A Taste of Beijing](https://english.beijing.gov.cn/consuminginbeijing/onedayinbeijing/abiteofbeijing/updatesofabiteofbeijing/202612/t20261204_4967817.html), consulta em 13/12/2026.
 - **Preço, pagamento e reserva:** não confirmados nesta ficha; reconfirmar diretamente antes da visita.
 - **Crédito da fotografia:** そらみみ (Soramimi), 2015, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quanjude_Duck_Restaurant_on_Qianmen_Street.jpg), CC BY-SA 4.0. Fotografia documental da filial Qianmen; não representa garantia de aparência atual.
+
+
+</article><article class="experience-card" markdown="1">
 
 ##### Bianyifang — filial Xianyukou, Beijing
 ![Restaurante Bianyifang em Beijing — fotografia de arquivo da marca](https://commons.wikimedia.org/wiki/Special:FilePath/Bianyifang.jpg?width=960)
@@ -689,6 +753,8 @@ As duas fotografias da seção gastronômica representam **pratos** (pato laquea
 - **Preço, pagamento e reserva:** não confirmados nesta ficha.
 - **Crédito da fotografia:** vixyao, 2008, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bianyifang.jpg), CC BY-SA 2.0.
 
+
+</article>
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
 #### Atrações por modalidade de acesso e excursões específicas (A–E)
