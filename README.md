@@ -68,7 +68,7 @@ A elegibilidade para comparação sazonal exige pelo menos 7 dos 9 critérios n�
 | 02 | Japão | [Abrir](./trips/02_japao.md) |
 | 03 | Dolomitas, Cinque Terre, Suíça e Floresta Negra | [Abrir](./trips/03_dolomitas-cinque-terre-suica-floresta-negra.md) |
 | 04 | Aurora Boreal | [Abrir](./trips/04_aurora-boreal.md) |
-| 05 | Egito | [Abrir](./trips/05_egito.md) |
+| 05 | Egito | [Abrir](./trips/egito.md) |
 | 06 | América do Sul | [Abrir](./trips/06_america-do-sul.md) |
 | 07 | México — Yucatán | [Abrir](./trips/07_mexico-yucatan.md) |
 | 08 | Canadá | [Abrir](./trips/08_canada.md) |
