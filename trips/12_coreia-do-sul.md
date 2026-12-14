@@ -228,6 +228,8 @@ Os tempos abaixo são estimativas por sentido e precisam ser reconfirmados com h
 
 ### 9. Atrações por cidade ou região
 
+O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atrações destacadas. A prioridade é editorial e não equivale a reserva. Campos operacionais não presentes nas fontes atuais ficam identificados como pendentes; a fotografia não comprova horários, tarifas, acessibilidade ou condições de acesso.
+
 #### Índice de cidades e regiões
 
 - [Seul — atrações](#seul)
@@ -281,12 +283,29 @@ As imagens abaixo são referências visuais dos lugares incluídos no roteiro. A
 
 ![Palácio Gyeongbokgung, em Seul](https://commons.wikimedia.org/wiki/Special:FilePath/Gyeongbokgung_Palace.jpg?width=960)
 
+> **Categoria:** Patrimônio histórico, arquitetura palaciana e museu ao ar livre.
+> **Prioridade:** **Imperdível** — um dos principais conjuntos da dinastia Joseon e visita central em Seul.
+> **Localização:** 161 Sajik-ro, Jongno-gu, Seul; estações Gyeongbokgung (linha 3) e Gwanghwamun (linha 5) nas proximidades.
+> **Duração e esforço:** estimar 1h30–2h30 para os pátios e edifícios principais; caminhada em áreas abertas e alguns desníveis, esforço baixo a moderado.
+> **Preço e estado:** ingresso adulto para estrangeiros publicado em KRW 3.000; uso de hanbok completo conforme regras oficiais pode permitir entrada gratuita.
+> **Horário e reserva:** horários variam por mês; fecha às terças-feiras, com exceções em feriados. Visitas guiadas regulares para grupos pequenos não exigem reserva; grupos de 10 ou mais precisam reservar.
+> **Acessibilidade:** a página oficial indica banheiros acessíveis, estacionamento acessível e apoio para mobilidade; confirmar necessidades específicas.
+> **Fonte factual:** [Visit Seoul — Gyeongbokgung Palace](https://english.visitseoul.net/attractions/Gyeongbokgung/ENP000072/1000); consulta em 13/12/2026.
+
 **Contexto:** Complexo palaciano central da capital; verificar dias de fechamento, horários e regras de visitação.
 
 ### Jeonju — arquitetura hanok
 #### Jeonju Hanok Village
 
 ![Vila tradicional de Jeonju Hanok](https://commons.wikimedia.org/wiki/Special:FilePath/Jeonju_Hanok_Village_South_Korea_01.jpg?width=960)
+
+> **Categoria:** Patrimônio urbano, arquitetura tradicional e cultura local.
+> **Prioridade:** **Recomendada** — conjunto de aproximadamente 700 casas hanok, relevante para compreender a arquitetura e a vida tradicional coreana.
+> **Localização:** 99 Girin-daero, Wansan-gu, Jeonju-si; área histórica em torno de Gyeonggijeon, Omokdae e Jeonjuhyanggyo.
+> **Duração e esforço:** estimar 2–3h para caminhar pela vila e combinar com um ou dois pontos patrimoniais; esforço baixo a moderado, com ruas e calçadas irregulares em alguns trechos.
+> **Preço e estado:** acesso à vila é gratuito; experiências, museus, aluguel de hanbok e atrações individuais podem cobrar separadamente.
+> **Horário e reserva:** área urbana aberta durante todo o ano; horários e ingressos de cada edifício/experiência são independentes.
+> **Fonte factual:** [VISITKOREA — Jeonju Hanok Village](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=110848); consulta em 13/12/2026.
 
 **Contexto:** Conjunto de casas tradicionais e ruas históricas no bate-volta desde Seul; reservar o dia para o centro histórico e a gastronomia.
 
@@ -295,6 +314,15 @@ As imagens abaixo são referências visuais dos lugares incluídos no roteiro. A
 
 ![Paisagem costeira de Gangneung](https://commons.wikimedia.org/wiki/Special:FilePath/Gangneung%2C_Korea.jpg?width=960)
 
+> **Categoria:** Paisagem costeira, praia e parque regional.
+> **Prioridade:** **Recomendada** — representa a costa leste e permite combinar praia, lago e ciclovia em Gangneung.
+> **Localização:** Gyeongpo Beach, 514 Changhae-ro, Gangneung-si, Gangwon-do; cerca de 6 km do centro de Gangneung.
+> **Duração e esforço:** estimar 1–2h para caminhar pela praia e pelo pinhal; percurso plano e esforço baixo, com extensão opcional junto ao lago.
+> **Preço e estado:** acesso à praia e ao parque indicado como gratuito; serviços sazonais e atividades podem ter custos próprios.
+> **Horário e operação:** praia aberta 24h segundo VISITKOREA; condições meteorológicas podem causar fechamento súbito de áreas ou atividades. Banho de mar depende da temporada oficial de praia.
+> **Acessibilidade:** terreno de praia é arenoso; a promenade e áreas de apoio podem facilitar parte da visita, mas acessibilidade integral não foi confirmada.
+> **Fonte factual:** [VISITKOREA — Gyeongpo Beach](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=111055); [Gyeongpo Provincial Park](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=91009); consulta em 13/12/2026.
+
 **Contexto:** Paisagem costeira da costa leste, com Gyeongpo e Anmok; a visita depende do transporte local e do clima.
 
 ### Gyeongju — Bulguksa no outono
@@ -302,12 +330,30 @@ As imagens abaixo são referências visuais dos lugares incluídos no roteiro. A
 
 ![Templo Bulguksa cercado por cores de outono](https://commons.wikimedia.org/wiki/Special:FilePath/Bulguksa_in_Autumn.jpg?width=960)
 
+> **Categoria:** Patrimônio budista, arquitetura religiosa e sítio UNESCO.
+> **Prioridade:** **Imperdível** — conjunto representativo da cultura budista de Silla, com sete tesouros nacionais.
+> **Localização:** 385 Bulguk-ro, Gyeongju-si, Gyeongsangbuk-do; acesso por transporte local desde o centro de Gyeongju.
+> **Duração e esforço:** estimar 1h30–2h30; caminhada por pátios, escadarias e caminhos de pedra, esforço moderado.
+> **Preço e estado:** entrada informada como gratuita na ficha atual de VISITKOREA; estacionamento é pago conforme categoria de veículo.
+> **Horário e operação:** 9h–18h, saída até 19h; aberto durante todo o ano, sujeito a avisos do templo.
+> **Acessibilidade:** escadarias e pisos históricos limitam a circulação em algumas partes; acessibilidade integral não confirmada.
+> **Fonte factual:** [VISITKOREA — Bulguksa Temple](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=94395); consulta em 13/12/2026.
+
 **Contexto:** Patrimônio budista da antiga Silla; combinar com Seokguram apenas após validar ônibus, intervalos e tempo útil.
 
 ### Busan — Gamcheon Culture Village
 #### Gamcheon Culture Village — Busan
 
 ![Casas coloridas de Gamcheon Culture Village, Busan](https://commons.wikimedia.org/wiki/Special:FilePath/Gamcheon_Culture_Village_in_Busan%2C_South_Korea.jpg?width=960)
+
+> **Categoria:** Patrimônio urbano, arte comunitária e paisagem cultural residencial.
+> **Prioridade:** **Recomendada** — bairro de encosta com casas coloridas, murais e arte, mas ainda é uma comunidade residencial.
+> **Localização:** 203 Gamnae 2-ro, Saha-gu, Busan.
+> **Duração e esforço:** estimar 1h30–2h30; esforço moderado a alto devido a ladeiras, escadarias e becos estreitos.
+> **Preço e estado:** entrada na vila gratuita; museus, oficinas e experiências individuais podem ser pagos.
+> **Horário e operação:** embora a ficha turística indique acesso geral 24h, a visitação nas áreas residenciais está restrita a 9h–18h para proteger o descanso dos moradores. Respeitar sinalização e áreas privadas.
+> **Acessibilidade:** escadas e encostas tornam a circulação difícil para mobilidade reduzida; não tratar a vila como passeio plano.
+> **Fonte factual:** [VISITKOREA — Gamcheon Culture Village](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=72894); [orientações oficiais de visita, 21/08/2026](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1592902); consulta em 13/12/2026.
 
 **Contexto:** Bairro de encosta com arte e ruas coloridas; considerar subidas, escadarias e respeito às áreas residenciais.
 
@@ -322,6 +368,8 @@ As imagens não foram alteradas. CC BY exige atribuição; CC BY-SA exige atribu
 
 ### 10. Gastronomia e culinária local
 
+As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurante será separada e só será criada quando houver prova recente do item no menu e imagem pertinente com direitos de uso identificados.
+
 #### Bibimbap
 
 ![Bibimbap coreano com vegetais e acompanhamentos](https://commons.wikimedia.org/wiki/Special:FilePath/Korean_Bibimbap.jpg?width=960)
@@ -330,6 +378,20 @@ As imagens não foram alteradas. CC BY exige atribuição; CC BY-SA exige atribu
 
 *Imagem ilustrativa de bibimbap; composição, molhos e acompanhamentos variam conforme a região e o restaurante. Fotografia de Shene81, [origem](https://commons.wikimedia.org/wiki/File:Korean_Bibimbap.jpg), licença CC BY 3.0. Consulta: 12/12/2026.*
 
+**Nome e tipo:** bibimbap (비빔밥) — arroz misturado com vegetais, acompanhamentos e, frequentemente, ovo e carne; prato coreano nacional, com versões regionais.
+
+**Ingredientes tradicionais:** arroz, vegetais preparados separadamente, gochujang, óleo de gergelim e, conforme a versão, carne bovina e ovo.
+
+**Preparo/sabor/textura:** componentes dispostos sobre o arroz e misturados antes de comer; combina sabores vegetais, picância e aroma tostado do gergelim.
+
+**Momento/sazonalidade:** almoço ou jantar; ingredientes variam com estação e região.
+
+**Alergênicos/cuidados:** soja, gergelim, ovo; gochujang e molhos podem conter trigo e soja. Confirmar caldo, carne e contaminação cruzada.
+
+**Onde provar:** restaurantes coreanos em várias cidades; nenhum menu de estabelecimento específico confirmado nesta ficha. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=221205).
+
 #### Churrasco coreano — carne suína
 
 ![Churrasco coreano preparado à mesa](https://commons.wikimedia.org/wiki/Special:FilePath/Korean_BBQ.jpg?width=960)
@@ -337,6 +399,20 @@ As imagens não foram alteradas. CC BY exige atribuição; CC BY-SA exige atribu
 **Contexto:** A imagem representa carne suína grelhada ao estilo coreano; em Jeju, o heukdwaeji é a especialidade regional a procurar.
 
 *Imagem ilustrativa de churrasco coreano; o corte de carne e os acompanhamentos variam. Fotografia de eommina, [origem](https://commons.wikimedia.org/wiki/File:Korean_BBQ.jpg), licença CC0 1.0. Consulta: 12/12/2026.*
+
+**Nome e tipo:** samgyeopsal / churrasco coreano de porco — fatias de barriga suína grelhadas à mesa; preparação popular nacional. Em Jeju, procurar especificamente heukdwaeji (porco preto), sem confundir a foto genérica com essa especialidade.
+
+**Ingredientes tradicionais:** barriga suína; acompanhamentos podem incluir folhas, alho, pimentas, kimchi, ssamjang e óleo de gergelim com sal.
+
+**Preparo/sabor/textura:** carne grelhada na mesa, com exterior tostado e interior suculento; servida em folhas e acompanhamentos.
+
+**Momento/sazonalidade:** refeição social, sobretudo almoço ou jantar; disponível durante o ano.
+
+**Alergênicos/cuidados:** soja, gergelim, peixe/frutos do mar em molhos e kimchi, possíveis sulfitos; confirmar ingredientes e grelha compartilhada.
+
+**Onde provar:** restaurantes de barbecue coreano; para Jeju, confirmar no menu que se trata de heukdwaeji. Nenhum estabelecimento/menu específico confirmado. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=221205).
 
 
 
@@ -360,6 +436,29 @@ Hwangnam-ppang (doce recheado de pasta de feijão vermelho), chalborippang e ssa
 
 makchang gui (intestino grelhado), jjimgalbi (costela bovina apimentada) e napjak mandu (dumplings achatados). [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593853).
 - **Nota prática:** muitos pratos usam soja, gergelim, frutos do mar, pimenta e caldos de peixe/carne; confirmar ingredientes e preparo em caso de alergias ou dieta. A disponibilidade de pratos regionais varia conforme restaurante.
+#### Auditoria das imagens de restaurantes e gastronomia
+
+As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou bebidas**, não fotografias de fachadas, interiores ou ambientes de restaurantes. Portanto, não devem ser usadas como imagem de um estabelecimento nem como prova de que ele serve o prato hoje. A avaliação por imagem é:
+
+| Imagem atual | O que representa | Decisão editorial |
+|---|---|---|
+| Bibimbap | Fotografia do prato; não identifica restaurante | Manter como imagem culinária |
+| Churrasco coreano | Fotografia de carne grelhada à mesa; não identifica estabelecimento nem comprova a versão Jeju heukdwaeji | Manter como referência geral; não usar como foto de restaurante ou prova de especialidade de Jeju |
+
+**Auditoria atualizada:** abaixo estão separados os estabelecimentos com menu comprovado. As fotografias incorporadas são de estabelecimentos identificados e têm licença aberta; quando a imagem oficial não possui licença de reutilização clara, o documento oferece o link para a página original, sem copiar a imagem.
+
+
+#### Estabelecimentos com menu identificado
+
+##### Donsadon Main Store — Jeju
+**Fotografia do estabelecimento:** não incorporada. A página oficial contém imagens, mas não informa licença aberta de reutilização; o link oficial abaixo permite consultar a fotografia na fonte original.
+
+- **Especialidade confirmada:** Jeju heukdwaeji gui (porco preto de Jeju grelhado); kimchi jjigae também consta como opção.
+- **Endereço:** 19 Upyeong-ro, Jeju-si, Jeju-do.
+- **Horários publicados:** 12h–22h; fechado às terças-feiras. Aguardas podem ocorrer em períodos movimentados; confirmar disponibilidade de reserva por telefone.
+- **Contato:** +82 64 746 8989.
+- **Fontes:** [VISITKOREA — Donsadon Main Store](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=53559), consulta em 13/12/2026.
+- **Imagem do estabelecimento:** a ficha turística oficial contém fotografias do local e da experiência de preparo. Os termos do VisitJeju reservam os direitos de imagens e exigem autorização adicional; por isso, não reproduzir a fotografia no documento. [Abrir a ficha visual oficial do Donsadon](https://www.visitjeju.net/en/detail/view?contentsid=CNTS_000000000020104&menuId=DOM_000001818000000003).
 
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
@@ -503,6 +602,7 @@ A duração estimada é de **21–24 dias porta a porta**, mas só será validad
 ### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
 #### Histórico de alterações
+- **13/12/2026 — padronização visual das seções 9 e 10:** acrescentadas fichas editoriais às atrações ilustradas, fichas gastronômicas para os pratos fotografados e auditoria das imagens de estabelecimentos. Fotos de pratos foram explicitamente separadas de fotos de restaurantes; a imagem de tourtière foi retirada por não representar de forma comprovada o prato tradicional. Dados operacionais e menus não confirmados foram marcados como pendentes. Rotas, bases, noites e decisões preservadas.
 - **12/12/2026 — aplicação editorial da Skill 1.33:** separadas as seções de atrações por cidade/região e gastronomia; movida a classificação de acesso/excursões para depois delas; renumeradas as seções seguintes e atualizados os links principais. Rotas, bases, noites e decisões preservadas. Galerias de abertura e imagens de atrações e culinária foram atualizadas; créditos e licenças foram registrados.
 - **11/12/2026:** usuário decidiu separar a Coreia do Sul do Japão em viagem e documento independentes. O conteúdo coreano do documento combinado foi preservado e transferido para este arquivo; duração e orçamento devem ser recalculados isoladamente.
 

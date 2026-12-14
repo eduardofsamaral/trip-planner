@@ -269,6 +269,8 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 
 ### 9. Atrações por cidade ou região
 
+O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atrações destacadas. A prioridade é editorial e não equivale a reserva. Campos operacionais não presentes nas fontes atuais ficam identificados como pendentes; a fotografia não comprova horários, tarifas, acessibilidade ou condições de acesso.
+
 #### Praça Skanderbeg — Tirana
 
 ![Praça Skanderbeg, centro cívico de Tirana](https://commons.wikimedia.org/wiki/Special:FilePath/Tirana_Skanderbeg_Square.png?width=960)
@@ -276,6 +278,15 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 **Contexto:** Centro cívico e ponto de orientação para o núcleo histórico da capital albanesa.
 
 *A praça principal de Tirana organiza a etapa urbana inicial da rota — fotografia de Albnext, [origem](https://commons.wikimedia.org/wiki/File:Tirana_Skanderbeg_Square.png), licença CC0 1.0. Consulta: 12/12/2026.*
+
+> **Categoria:** Praça pública, patrimônio cívico e espaço de eventos.
+> **Prioridade:** **Recomendada** — ponto de orientação do centro de Tirana e núcleo de instituições culturais e cívicas.
+> **Localização:** centro de Tirana, em frente ao Museu Histórico Nacional e rodeada por instituições públicas.
+> **Duração e esforço:** estimar 30–60 min para percorrer a praça e os edifícios do entorno; caminhada fácil em área pedonal ampla, com leve inclinação na pavimentação central.
+> **Preço e estado:** acesso público gratuito; eventos e exposições nos edifícios adjacentes podem ter ingresso próprio.
+> **Horário e reserva:** praça pública, sem horário de ingresso ou reserva. Eventos podem alterar circulação e acesso.
+> **Acessibilidade:** espaço aberto e acessível, mas a pavimentação tem formato levemente inclinado; avaliar o percurso no local.
+> **Fonte factual:** [Agência Nacional de Turismo da Albânia — Skanderbeg Square](https://akt.gov.al/en/atraksionet/sheshi-skenderbej/); consulta em 13/12/2026.
 
 #### Ponte do Dragão — Ljubljana
 
@@ -285,6 +296,15 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 
 *A Ponte do Dragão é um marco arquitetônico do centro de Ljubljana — fotografia de JRodSilva, [origem](https://commons.wikimedia.org/wiki/File:Ljubljana_Dragon_Bridge.jpg), licença CC BY-SA 4.0 para a fotografia; a escultura representada é indicada como domínio público. Consulta: 12/12/2026.*
 
+> **Categoria:** Patrimônio arquitetônico, engenharia e espaço público urbano.
+> **Prioridade:** **Recomendada** — ponte emblemática de Art Nouveau e marco fotográfico do centro de Ljubljana.
+> **Localização:** Resljeva cesta 2, 1000 Ljubljana, sobre o rio Ljubljanica, junto ao mercado central e à área histórica.
+> **Duração e esforço:** estimar 10–20 min para atravessar e observar a estrutura; esforço baixo, passeio urbano plano.
+> **Preço e estado:** acesso público gratuito, sem ingresso.
+> **Horário e reserva:** ponte urbana de circulação pública, sem reserva; obras ou eventos podem alterar o acesso.
+> **Acessibilidade:** travessia em nível de rua; verificar condições temporárias e fluxo de tráfego no local.
+> **Fonte factual:** [Visit Ljubljana — Dragon Bridge](https://www.visitljubljana.com/en/poi/dragon-bridge); consulta em 13/12/2026.
+
 #### Riva de Split
 
 ![Passeio marítimo Riva, em Split, Croácia](https://commons.wikimedia.org/wiki/Special:FilePath/Split_Riva.jpg?width=960)
@@ -292,6 +312,15 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 **Contexto:** Passeio marítimo e eixo de ligação entre o porto e o centro histórico; visita urbana a pé.
 
 *A Riva representa a frente marítima e o centro histórico de Split — fotografia de Zvone00, [origem](https://commons.wikimedia.org/wiki/File:Split_Riva.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+> **Categoria:** Passeio marítimo, espaço público e vida urbana.
+> **Prioridade:** **Recomendada** — eixo de ligação entre o Palácio de Diocleciano, o porto e a orla oeste de Split.
+> **Localização:** frente marítima do centro histórico de Split, junto à fachada sul do Palácio de Diocleciano e ao porto.
+> **Duração e esforço:** estimar 30–60 min para caminhar de ponta a ponta e fazer pausas; percurso pedonal predominantemente plano.
+> **Preço e estado:** acesso público gratuito; cafés, restaurantes e eventos têm custos próprios.
+> **Horário e reserva:** espaço público aberto, sem ingresso ou reserva. Eventos e festividades locais podem alterar o uso do passeio.
+> **Acessibilidade:** passeio amplo e plano em grande parte do percurso; confirmar obras e obstáculos temporários.
+> **Fonte factual:** [Visit Split — Riva Promenade](https://visit-split.com/things-to-do/riva/); [Turismo de Split — The Riva](https://visitsplit.com/index.php/en/512/riva); consulta em 13/12/2026.
 
 
 
@@ -355,6 +384,8 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 
 ### 10. Gastronomia e culinária local
 
+As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurante será separada e só será criada quando houver prova recente do item no menu e imagem pertinente com direitos de uso identificados.
+
 #### Ćevapi — Bálcãs
 
 ![Ćevapi, grelhados de carne populares nos Bálcãs](https://commons.wikimedia.org/wiki/Special:FilePath/Ćevapi.jpg?width=960)
@@ -363,6 +394,20 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 
 *Imagem ilustrativa de ćevapi, encontrados em diferentes países dos Bálcãs — fotografia de Misalalic, [origem](https://commons.wikimedia.org/wiki/File:Ćevapi.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
+**Nome e tipo:** ćevapi / ćevapčići — pequenos rolos de carne moída grelhada, populares em vários países dos Bálcãs; especialidade regional compartilhada, não exclusiva de um país.
+
+**Ingredientes tradicionais:** carne bovina e/ou ovina, sal e temperos; servidos com pão (somun/lepinja), cebola e, em algumas regiões, kajmak ou ajvar. A composição varia.
+
+**Preparo/sabor/textura:** grelhados em fogo alto, com exterior tostado e interior suculento; sabor de carne e especiarias.
+
+**Momento/sazonalidade:** refeição informal, almoço ou jantar, durante o ano.
+
+**Alergênicos/cuidados:** pão contém glúten; acompanhamentos podem conter leite. Confirmar composição e grelha compartilhada.
+
+**Onde provar:** casas de grelhados e restaurantes balcânicos nas cidades da rota; nenhum menu de estabelecimento específico confirmado. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** a ficha atual não possui fonte única comparativa para todos os países; consultar as fontes nacionais listadas abaixo e confirmar a variante local.
+
 #### Risoto negro — Croácia
 
 ![Risoto negro croata preparado com tinta de lula](https://commons.wikimedia.org/wiki/Special:FilePath/Black_Risotto.jpg?width=960)
@@ -370,6 +415,20 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 **Contexto:** Arroz preparado com tinta de lula, associado à cozinha costeira croata.
 
 *Imagem ilustrativa de risoto negro com tinta de lula, associado à cozinha costeira croata — fotografia de Sumit Surai, [origem](https://commons.wikimedia.org/wiki/File:Black_Risotto.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+**Nome e tipo:** crni rižot — risoto escuro com tinta de lula ou sépia, associado à cozinha costeira croata e do Adriático.
+
+**Ingredientes tradicionais:** arroz, tinta de lula/sépia, frutos do mar, cebola, alho, azeite e caldo; algumas versões usam vinho e queijo, outras não.
+
+**Preparo/sabor/textura:** arroz cozido lentamente no caldo com tinta, textura cremosa e sabor marinho intenso.
+
+**Momento/sazonalidade:** almoço ou jantar, especialmente em áreas costeiras; disponibilidade depende de pesca e oferta do restaurante.
+
+**Alergênicos/cuidados:** moluscos e, conforme a receita, crustáceos, peixe e sulfitos; confirmar caldo e contaminação cruzada.
+
+**Onde provar:** restaurantes costeiros na Croácia; nenhum menu de estabelecimento específico confirmado. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** [Croatia — Dalmatian cuisine](https://visitvis.croatia.hr/en-gb/food-and-drink/dalmatia-split).
 
 
 
@@ -382,6 +441,29 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 - **Ljubljana:** kranjska klobasa, štruklji, jota e potica; a cidade reúne pratos de diferentes regiões eslovenas. [Visit Ljubljana — Slovenian cuisine](https://www.visitljubljana.com/en/visitors/food-and-drink/slovenian-cuisine).
 - **Veneza:** cicchetti, baccalà mantecato, sarde in saor, risi e bisi e fegato alla veneziana; cicchetti são pequenas porções de balcão em bacari. [Venezia Unica — Venice and its food](https://www.veneziaunica.it/en/sustainable-venice/detourism/venice-and-its-food).
 - **Nota prática:** a cozinha costeira depende de pescado e sazonalidade; perguntar origem e preço por peso antes de pedir peixe/frutos do mar. Verificar alergênicos, especialmente peixe, crustáceos, moluscos, laticínios e frutos secos.
+#### Auditoria das imagens de restaurantes e gastronomia
+
+As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou bebidas**, não fotografias de fachadas, interiores ou ambientes de restaurantes. Portanto, não devem ser usadas como imagem de um estabelecimento nem como prova de que ele serve o prato hoje. A avaliação por imagem é:
+
+| Imagem atual | O que representa | Decisão editorial |
+|---|---|---|
+| Ćevapi | Fotografia de prato balcânico; não identifica cidade ou restaurante específico | Manter como imagem regional, sem atribuição exclusiva |
+| Risoto negro | Fotografia do prato; não identifica restaurante nem confirma receita de um estabelecimento | Manter como imagem culinária |
+
+**Auditoria atualizada:** abaixo estão separados os estabelecimentos com menu comprovado. As fotografias incorporadas são de estabelecimentos identificados e têm licença aberta; quando a imagem oficial não possui licença de reutilização clara, o documento oferece o link para a página original, sem copiar a imagem.
+
+
+#### Estabelecimentos com menu identificado
+
+##### Siana Restaurant — SIA Split Hotel, Split
+**Fotografia do estabelecimento:** não incorporada. Na consulta de 13/12/2026, o site oficial estava temporariamente indisponível durante atualização; não foi localizada imagem atual do restaurante com licença aberta. Não substituir por foto genérica do hotel ou de outro restaurante.
+
+- **Prato confirmado:** black risotto com Pecorino Romano e tentáculos de polvo; o menu publicado em 2025 lista o prato por €21.
+- **Endereço:** Poljička cesta 26E, Split, Croácia.
+- **Horários publicados:** café da manhã/brunch 7h–13h; brunch/almoço 13h–15h; jantar às sextas até 22h. O horário de jantar nos demais dias não está claramente publicado na página consultada.
+- **Reserva/contato:** +385 99 227 9567; info@siasplithotel.hr.
+- **Fontes:** [menu em PDF publicado em agosto de 2025](https://siasplithotel.hr/wp-content/uploads/2025/08/SIANA-LUNCH-and-DINNER-English-and-Croatian-MENU.pdf); [site oficial — aviso de atualização temporária](https://siasplithotel.hr/), consulta em 13/12/2026. O menu não foi atualizado em 2026 e deve ser reconfirmado diretamente.
+- **Imagem do estabelecimento:** não disponível em fonte acessível com licença de reutilização identificada. Solicitar fotografia atual ao hotel/restaurante antes de inserir no documento.
 
 ### 11. Atrações por modalidade de acesso e excursões específicas
 

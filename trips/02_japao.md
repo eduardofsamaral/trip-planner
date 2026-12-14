@@ -329,6 +329,8 @@ Esta seção fica imediatamente após **Cidades-base e noites** para permitir a 
 
 ### 9. Atrações por cidade ou região
 
+O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atrações destacadas. A prioridade é editorial e não equivale a reserva. Campos operacionais não presentes nas fontes atuais ficam identificados como pendentes; a fotografia não comprova horários, tarifas, acessibilidade ou condições de acesso.
+
 #### Índice de cidades e regiões
 
 - [Tóquio](#tóquio)
@@ -405,11 +407,29 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 ![Panorama de Tóquio visto do Tokyo Skytree](https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo_skyline_seen_from_Tokyo_Skytree.jpg?width=960)
 
+> **Categoria:** Mirante urbano e arquitetura contemporânea.
+> **Prioridade:** **Recomendada** — panorama de grande escala para compreender a dimensão de Tóquio; a experiência depende da visibilidade.
+> **Localização:** 1-1-2 Oshiage, Sumida-ku, Tóquio; estações Tokyo Skytree e Oshiage a cerca de 1 min a pé.
+> **Duração e esforço:** estimar 1h30–2h para bilhetes, elevadores e observatórios; esforço baixo.
+> **Preço e estado:** bilhete oficial para o Tembo Deck a partir de ¥1.800 adulto; a tarifa varia por data e pelo observatório selecionado.
+> **Horário e reserva:** horários variam por dia/estação; a referência oficial consultada indica 10h–22h em dias úteis e 9h–22h em fins de semana/feriados, última entrada 21h. Recomenda-se compra online antecipada para o horário desejado.
+> **Acessibilidade:** elevadores e instalações acessíveis; confirmar necessidade específica no site oficial.
+> **Fontes factuais:** [TOKYO SKYTREE — ingressos](https://www.tokyo-skytree.jp/ticket/); [GO TOKYO — acesso e horários](https://www.gotokyo.org/en/spot/6/index.html); consulta em 13/12/2026.
+
 **Contexto:** Mirante urbano para compreender a escala da metrópole; a visita depende de ingresso, visibilidade e condições de operação.
 
 #### Monte Fuji — Arakurayama Sengen Park
 
 ![Monte Fuji visto do Arakurayama Sengen Park, em Fujiyoshida](https://commons.wikimedia.org/wiki/Special:FilePath/View_towards_Mount_Fuji_from_Arakurayama_Sengen_Park_in_Fujiyoshida%2C_Yamanashi%2C_Japan%2C_2024_May_-_2.jpg?width=960)
+
+> **Categoria:** Parque urbano, mirante e paisagem natural.
+> **Prioridade:** **Recomendada** — vista clássica do Monte Fuji e do pagode Chureito, condicionada à visibilidade.
+> **Localização:** 2-3353 Asama, Fujiyoshida, Yamanashi; caminhada de cerca de 25 min desde Shimoyoshida Station até a área do pagode.
+> **Duração e esforço:** estimar 1–1h30; a subida inclui aproximadamente 398 degraus até o mirante, esforço moderado.
+> **Preço e estado:** acesso gratuito; estacionamento normalmente gratuito, mas pode ser cobrado durante a temporada de sakura.
+> **Horário e reserva:** parque aberto 24h, sem reserva de acesso; visitar com luz do dia e conferir avisos de lotação.
+> **Melhor época/período a evitar:** primavera para cerejeiras e outono para folhagem, ambos com alta lotação; vista do Fuji não é garantida e depende do céu.
+> **Fonte factual:** [Fujisan Prefecture — Arakurayama Sengen Park](https://fujisan-pref.jp/en/article/110/); consulta em 13/12/2026.
 
 **Contexto:** Ponto panorâmico em Fujiyoshida, condicionado à visibilidade do Fuji e ao esforço de subida; tratar como experiência sazonal e climática.
 
@@ -419,6 +439,15 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 ![Castelo de Nagoya](https://commons.wikimedia.org/wiki/Special:FilePath/Nagoya_castle.jpg?width=960)
 
+> **Categoria:** Patrimônio histórico, arquitetura de castelo e museu.
+> **Prioridade:** **Recomendada** — parada cultural principal de Nagoya nesta rota curta entre Hakone e os Alpes Japoneses.
+> **Localização:** 1-1 Hommaru, Naka-ku, Nagoya; estação Nagoyajo (linha Meijo) a cerca de 5 min a pé da saída 7.
+> **Duração e esforço:** estimar 1h30–2h para o recinto e o Palácio Hommaru; caminhada em área ampla e alguns pisos irregulares.
+> **Preço e estado:** tarifa adulta oficial de ¥1.000 desde 01/10/2026; estudantes do ensino fundamental II e crianças mais novas entram gratuitamente.
+> **Horário e reserva:** 9h–16h30, última entrada no castelo às 16h; fechado de 29/12 a 01/01. Não é necessário presumir reserva para a visita regular.
+> **Operação:** a torre principal e algumas estruturas não podem ser visitadas internamente enquanto seguem obras/restaurações; verificar aviso do dia.
+> **Fonte factual:** [Nagoya Castle — Visitor Information](https://www.nagoyajo.city.nagoya.jp/en/information/); consulta em 13/12/2026.
+
 **Contexto:** Parada cultural entre as etapas do roteiro; confirmar áreas abertas ao público, horários e eventuais obras antes da visita.
 
 ### Hakone e Alpes Japoneses
@@ -427,17 +456,42 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 ![Torii junto ao lago Ashi, em Hakone](https://commons.wikimedia.org/wiki/Special:FilePath/Hakone_Ashi_Lake_Torii.jpg?width=960)
 
+> **Categoria:** Santuário xintoísta, paisagem lacustre e patrimônio religioso.
+> **Prioridade:** **Recomendada** — integra o circuito de Hakone e oferece a imagem emblemática do torii no Lago Ashi.
+> **Localização:** Moto-Hakone 80-1, Hakone Town, Kanagawa Prefecture.
+> **Duração e esforço:** estimar 45–90 min para o santuário e o caminho até a margem; escadarias e trilhas curtas, esforço baixo a moderado. A fila para fotografar o torii pode aumentar o tempo.
+> **Preço e estado:** acesso ao santuário e ao torii gratuito; Treasure House tem tarifa separada (¥500 adultos e ¥300 crianças do ensino fundamental, conforme JNTO).
+> **Horário e reserva:** santuário aberto durante todo o ano; não exige reserva para visita comum. Barcos e transportes do Lago Ashi têm bilhetes próprios.
+> **Fonte factual:** [Japan National Parks — Hakone-jinja Shrine](https://www.japan.travel/national-parks/parks/fuji-hakone-izu/see-and-do/hakone-jinja-shrine/); consulta em 13/12/2026.
+
 **Contexto:** Paisagem lacustre e santuário, integrada ao circuito de Hakone; a ordem da visita depende de barcos, clima e transporte local.
 
 #### Centro histórico de Takayama
 
 ![Centro histórico de Takayama](https://commons.wikimedia.org/wiki/Special:FilePath/Takayama_Altstadt_01.jpg?width=960)
 
+> **Categoria:** Patrimônio urbano, arquitetura tradicional e conservação histórica.
+> **Prioridade:** **Recomendada** — núcleo preservado de ruas comerciais e casas do período Edo, essencial para a etapa de Takayama.
+> **Localização:** Sanmachi Historic District, Kamiichino-machi, Takayama; cerca de 15 min a pé a leste da estação JR Takayama.
+> **Duração e esforço:** estimar 1–2h para caminhar pelas ruas e observar fachadas; esforço baixo, com pavimentação e fluxo de pedestres.
+> **Preço e estado:** ruas públicas gratuitas; museus, casas históricas, lojas e experiências específicas podem cobrar entrada ou consumo.
+> **Horário e operação:** circulação pública durante todo o dia; comércio e museus têm horários próprios, geralmente diurnos. Visitar cedo ou no fim da tarde para uma experiência mais tranquila.
+> **Fonte factual:** [JNTO — Sanmachi Historic District](https://faq.japan-travel.jnto.go.jp/en/spot/152/); consulta em 13/12/2026.
+
 **Contexto:** Ruas tradicionais e arquitetura de madeira no núcleo antigo; explorar a pé e ajustar o tempo conforme mercados e museus abertos.
 
 #### Vila tradicional de Shirakawa-go
 
 ![Vista panorâmica da vila tradicional de Shirakawa-go](https://commons.wikimedia.org/wiki/Special:FilePath/Shirakawa-go_Full_view.jpg?width=960)
+
+> **Categoria:** Patrimônio rural, paisagem cultural e arquitetura gassho-zukuri.
+> **Prioridade:** **Recomendada** — conjunto de casas tradicionais reconhecido como Patrimônio Mundial; nesta rota funciona como parada entre Takayama e Kanazawa.
+> **Localização:** Ogimachi, Shirakawa Village, Gifu; terminal rodoviário em 1086 Ogimachi.
+> **Duração e esforço:** estimar 1h30–2h30 para caminhar pela vila e mirantes; terreno com pequenas ladeiras e piso irregular.
+> **Preço e estado:** circulação pela vila sem ingresso geral; casas-museu e atrações individuais podem cobrar entrada.
+> **Horário e reserva:** terminal de ônibus funciona 8h30–17h30. Ônibus expressos exigem reserva em vários serviços; veículos particulares têm restrições e estacionamento público designado. Operadores de excursões em ônibus devem reservar estacionamento antecipadamente.
+> **Sazonalidade:** neve e gelo no inverno; congestionamento na Golden Week e no festival Doboroku (14–19 de outubro). Confirmar horários e reserva de ônibus para a data.
+> **Fontes factuais:** [Shirakawa Village — Bus Terminal](https://www.vill.shirakawa.lg.jp/1469.htm); [Shirakawa-go — Access](https://shirakawa-go.gr.jp/en/access/); [aviso de estacionamento de ônibus, 07/12/2026](https://parking.shirakawa-going.jp/en/topics/detail_606.html); consulta em 13/12/2026.
 
 **Contexto:** Paisagem de casas gassho-zukuri; encaixar como parada entre Takayama e Kanazawa, com horários de ônibus e bagagem confirmados.
 
@@ -447,17 +501,44 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 ![Jardim Kenrokuen, em Kanazawa](https://commons.wikimedia.org/wiki/Special:FilePath/Kanazawa%2C_Kenroku-en_gardens.jpg?width=960)
 
+> **Categoria:** Jardim paisagístico histórico.
+> **Prioridade:** **Imperdível** — um dos três jardins paisagísticos mais celebrados do Japão e principal atração de Kanazawa.
+> **Localização:** 1 Kenroku-machi, Kanazawa, Ishikawa; cerca de 3 min a pé do ponto de ônibus Kenrokuen Garden–Kanazawa Castle Park.
+> **Duração e esforço:** estimar 1h–1h30; caminhos de jardim com desníveis e inclinações, esforço baixo a moderado.
+> **Preço e estado:** adultos ¥320; crianças de 6–17 anos ¥100. A bilheteria oficial informa pagamento em dinheiro; cadeira de rodas disponível gratuitamente em pontos designados.
+> **Horário e reserva:** 7h–18h de 1/3 a 15/10; 8h–17h de 16/10 até o fim de fevereiro. Aberto 365 dias; não exige reserva para visita regular.
+> **Melhor época:** primavera, início do verão, outono e inverno oferecem paisagens distintas; o inverno destaca a proteção tradicional yukitsuri. O jardim tem inclinações, inclusive para cadeiras de rodas.
+> **Fonte factual:** [Kenrokuen — informação oficial](https://shiro-niwa.pref.ishikawa.lg.jp/kenrokuen-garden/e/info.html); [VISIT KANAZAWA](https://visitkanazawa.jp/en/spot/detail_10106.html); consulta em 13/12/2026.
+
 **Contexto:** Jardim histórico prioritário em Kanazawa; a experiência varia com a estação e com o estado dos jardins.
 
 #### Templo Kiyomizu-dera — Kyoto
 
 ![Templo Kiyomizu-dera em cenário de outono, Kyoto](https://commons.wikimedia.org/wiki/Special:FilePath/Kiyomizudera_autumn.jpg?width=960)
 
+> **Categoria:** Patrimônio religioso, arquitetura e mirante histórico.
+> **Prioridade:** **Imperdível** — templo emblemático de Higashiyama, conhecido pelo salão principal e pelo palco de madeira sobre a encosta.
+> **Localização:** 1-294 Kiyomizu, Higashiyama-ku, Kyoto.
+> **Duração e esforço:** estimar 1h30–2h; acesso por ruas em subida e circulação em encosta, esforço moderado. O terreno possui degraus e áreas inclinadas.
+> **Preço e estado:** ingresso adulto de ¥500 e estudantes do ensino fundamental/médio de ¥200, conforme valores de 2026; reconfirmar tarifa de 2027.
+> **Horário e reserva:** abre às 6h; o fechamento varia por estação e eventos especiais. Visita regular não exige reserva, compra na bilheteria.
+> **Acessibilidade:** o templo disponibiliza mapa de rotas para cadeira de rodas; o entorno de Sannenzaka/Ninenzaka possui escadarias e piso irregular.
+> **Fontes factuais:** [Kiyomizu-dera — localização e horários oficiais](https://www.kiyomizudera.or.jp/en/location/); [FAQ oficial](https://www.kiyomizudera.or.jp/en/faq/); consulta em 13/12/2026.
+
 **Contexto:** Templo emblemático da cidade, com mirante e conjunto histórico; conferir lotação, horários e condições de acesso.
 
 #### Parque de Nara
 
 ![Parque de Nara com folhagem de outono](https://commons.wikimedia.org/wiki/Special:FilePath/Nara_Park%2C_November_2016.jpg?width=960)
+
+> **Categoria:** Parque urbano, natureza e patrimônio religioso.
+> **Prioridade:** **Recomendada** — grande área verde que integra templos, santuários e os cervos de Nara.
+> **Localização:** Kasuga-cho, Nara; cerca de 8 min a pé da estação Kintetsu Nara ou 20 min da JR Nara.
+> **Duração e esforço:** estimar 1–2h para a área central; parque muito amplo, com extensão opcional para Todai-ji e Kasuga Taisha.
+> **Preço e estado:** parque de acesso gratuito; templos, museus e atrações dentro da área cobram tarifas próprias.
+> **Horário e reserva:** parque aberto o ano inteiro; os cervos são mais ativos durante o dia e as instituições internas têm horários independentes.
+> **Cuidados:** os cervos são animais selvagens; seguir sinalização e orientações locais, comprar apenas os biscoitos próprios vendidos para alimentação e não provocar ou perseguir os animais.
+> **Fonte factual:** [Nara Travelers Guide — Nara Park](https://narashikanko.or.jp/en/spot/detail_10089.html); [horários do parque](https://narapark.org/hours/); consulta em 13/12/2026.
 
 **Contexto:** Área verde e cultural do bate-volta desde Kyoto; combinar com o patrimônio do entorno e respeitar as regras de interação com os animais.
 
@@ -467,11 +548,29 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 ![Domo da Paz de Hiroshima](https://commons.wikimedia.org/wiki/Special:FilePath/Hiroshima_peace_dome.jpg?width=960)
 
+> **Categoria:** Memorial histórico, patrimônio do século XX e espaço de reflexão.
+> **Prioridade:** **Imperdível** — marco central da memória do bombardeio atômico e da preservação da paz.
+> **Localização:** 1-10 Otemachi, Naka-ku, Hiroshima; parada Genbaku Dome-mae do bonde, cerca de 20 min desde a estação JR Hiroshima.
+> **Duração e esforço:** estimar 30–45 min para observar o exterior e percorrer o entorno; esforço baixo, terreno urbano plano.
+> **Preço e estado:** visita exterior gratuita; o público não pode entrar na estrutura nem ultrapassar a cerca de proteção.
+> **Horário e reserva:** área externa acessível durante todo o dia; sem reserva. O Museu Memorial da Paz é uma atração separada, com horário e ingresso próprios.
+> **Conduta:** manter respeito e silêncio apropriado ao caráter memorial do local.
+> **Fontes factuais:** [Cidade de Hiroshima — Visiting the Atomic Bomb Dome](https://www.city.hiroshima.lg.jp/atomicbomb-peace/1036658/1021107/1035902/1018350.html); [Official Guide to Hiroshima](https://dive-hiroshima.com/en/explore/2687/); consulta em 13/12/2026.
+
 **Contexto:** Memorial central da visita a Hiroshima; reservar tempo para o parque e o museu, conforme interesse e ritmo.
 
 #### Castelo de Osaka
 
 ![Castelo de Osaka](https://commons.wikimedia.org/wiki/Special:FilePath/Osaka_Castle%2C_Osaka%2C_Japan.jpg?width=960)
+
+> **Categoria:** Patrimônio histórico, arquitetura de castelo e museu.
+> **Prioridade:** **Recomendada** — marco de Osaka e museu dedicado à história do castelo e de Toyotomi Hideyoshi.
+> **Localização:** 1-1 Osakajo, Chuo-ku, Osaka; dentro do Osaka Castle Park.
+> **Duração e esforço:** estimar 1h30–2h para museu e observatório, além do parque; caminhada moderada no recinto, com possibilidade de filas.
+> **Preço e estado:** adulto ¥1.200; estudantes universitários e do ensino médio ¥600 com identificação; até 15 anos gratuito com comprovante.
+> **Horário e reserva:** 9h–18h, última entrada 17h30; fechado de 28/12 a 01/01. Exposições e manutenção podem causar fechamentos extraordinários.
+> **Acessibilidade/pagamento:** o guia oficial informa elevador e percurso acessível, mas há rampas íngremes e regras de uso do elevador; confirmar assistência. Meios publicados incluem dinheiro, cartões, IC e QR.
+> **Fonte factual:** [Osaka Castle Museum — informação oficial](https://www.osakacastle.net/); [Osaka Info — horários e tarifas](https://www.osaka-info.jp/en/spot/osaka-castle-main-keep/); consulta em 13/12/2026.
 
 **Contexto:** Marco histórico e parque urbano; confirmar a programação do interior e combinar com outros pontos da cidade por proximidade.
 
@@ -493,6 +592,8 @@ As licenças CC BY exigem atribuição; as licenças CC BY-SA também exigem que
 
 ### 10. Gastronomia e culinária local
 
+As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurante será separada e só será criada quando houver prova recente do item no menu e imagem pertinente com direitos de uso identificados.
+
 #### Sushi
 
 ![Sushi preparado em um balcão de restaurante no Japão](https://commons.wikimedia.org/wiki/Special:FilePath/Sushi_japan.png?width=960)
@@ -501,6 +602,18 @@ As licenças CC BY exigem atribuição; as licenças CC BY-SA também exigem que
 
 *Imagem ilustrativa de sushi, experiência culinária disponível em diferentes regiões do Japão. Fotografia de Conorosully, [origem](https://commons.wikimedia.org/wiki/File:Sushi_japan.png), licença CC BY 4.0. Consulta: 12/12/2026.*
 
+**Nome e tipo:** sushi — arroz temperado combinado com peixe, frutos do mar, vegetais ou omelete; preparação nacional com variações regionais.
+
+**Ingredientes e preparo:** arroz avinagrado e coberturas/recheios variáveis; nigiri, maki e outras formas não são equivalentes. **Sabor/textura:** equilíbrio de arroz temperado, umami e textura do ingrediente principal.
+
+**Momento/sazonalidade:** consumido em diferentes refeições; a seleção de peixe depende da estação e da região.
+
+**Alergênicos/cuidados:** peixe, crustáceos, moluscos, soja (shoyu), gergelim e possíveis traços de glúten; confirmar cada peça e contaminação cruzada.
+
+**Onde provar:** nenhum estabelecimento ou menu específico confirmado nesta ficha. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** [JNTO — Gastronomy](https://www.japan.travel/en/gastronomy/).
+
 #### Takoyaki — Osaka
 
 ![Takoyaki, especialidade de rua associada a Osaka](https://commons.wikimedia.org/wiki/Special:FilePath/A_Takoyaki.jpg?width=960)
@@ -508,6 +621,18 @@ As licenças CC BY exigem atribuição; as licenças CC BY-SA também exigem que
 **Contexto:** Bolinhos de massa preparados em chapa própria, associados à comida de rua de Osaka.
 
 *Imagem ilustrativa de takoyaki, bolinhos preparados em chapa própria e associados à culinária de Osaka. Fotografia de Matt Biddulph, [origem](https://commons.wikimedia.org/wiki/File:A_Takoyaki.jpg), licença CC BY-SA 2.0. Consulta: 12/12/2026.*
+
+**Nome e tipo:** takoyaki — bolinhos salgados de massa com pedaços de polvo, associados à comida de rua de Osaka.
+
+**Ingredientes e preparo:** massa à base de trigo, polvo, caldo/temperos, cebolinha e gengibre; assados em chapa com cavidades e normalmente servidos com molho, maionese e flocos de bonito. **Sabor/textura:** exterior dourado, interior macio e úmido.
+
+**Momento/sazonalidade:** lanche ou comida de rua, disponível ao longo do ano.
+
+**Alergênicos/cuidados:** trigo/glúten, moluscos (polvo), ovo, soja e peixe no caldo/molhos; confirmar ingredientes.
+
+**Onde provar:** barracas e casas especializadas em Osaka; nenhum menu de estabelecimento específico foi confirmado. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** [JNTO — Regional Specialities](https://www.japan.travel/en/au/experience/cuisine/regional-specialities/).
 
 
 
@@ -519,6 +644,38 @@ As licenças CC BY exigem atribuição; as licenças CC BY-SA também exigem que
 - **Nagoya:** miso-katsu, miso-nikomi udon e kishimen; o hatcho miso é elemento marcante da cozinha regional. [JNTO — Local Cuisine in Western Japan](https://faq.japan-travel.jnto.go.jp/en/gastronomy/local-cuisine-western-japan/).
 - **Nara, Hiroshima/Miyajima e Hakone/Kawaguchiko:** buscar kakinoha-zushi e persimmon leaf sushi em Nara; okonomiyaki estilo Hiroshima e ostras na região de Hiroshima/Miyajima; soba, tofu e pratos de ryokan na região de Hakone/Fuji. A oferta específica deve ser confirmada no menu do estabelecimento escolhido.
 - **Nota prática:** verificar ingredientes de caldos dashi, molho de soja, missô e frutos do mar quando houver alergias ou restrições; a presença de um prato regional não garante que todos os restaurantes o sirvam.
+#### Auditoria das imagens de restaurantes e gastronomia
+
+As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou bebidas**, não fotografias de fachadas, interiores ou ambientes de restaurantes. Portanto, não devem ser usadas como imagem de um estabelecimento nem como prova de que ele serve o prato hoje. A avaliação por imagem é:
+
+| Imagem atual | O que representa | Decisão editorial |
+|---|---|---|
+| Sushi | Fotografia de prato/preparação; não identifica balcão ou restaurante | Manter na ficha de sushi; não usar como foto de estabelecimento |
+| Takoyaki | Fotografia do prato; não identifica barraca específica | Manter na ficha de takoyaki; não usar como prova de menu |
+
+**Auditoria atualizada:** abaixo estão separados os estabelecimentos com menu comprovado. As fotografias incorporadas são de estabelecimentos identificados e têm licença aberta; quando a imagem oficial não possui licença de reutilização clara, o documento oferece o link para a página original, sem copiar a imagem.
+
+
+#### Estabelecimentos com menu identificado
+
+##### Sushitsune Sōhonten — Otsuka, Tóquio
+**Fotografia do estabelecimento:** não incorporada. O site oficial contém imagens da unidade, mas não apresenta licença aberta de reutilização; consultar [a ficha oficial da unidade de Otsuka](https://www.sushitsune.co.jp/otsuka_honten/info/) para visualizar a fotografia original.
+
+- **Especialidade confirmada:** sushi Edomae; o menu oficial lista nigiri, sashimi e conjuntos de sushi.
+- **Endereço:** 2-6-10 Kita-Otsuka, Toshima-ku, Tokyo.
+- **Horários publicados:** dias úteis, almoço 11h–15h e jantar 17h–22h30; fins de semana/feriados 11h30–22h. Confirmar antes da visita.
+- **Pagamento publicado:** cartões Visa, Mastercard, JCB, Amex, Diners, Discover e UnionPay; pagamentos por aproximação e carteiras eletrônicas indicadas no site.
+- **Fontes:** [menu oficial](https://www.sushitsune.co.jp/shopmenu/) e [informações da unidade](https://www.sushitsune.co.jp/otsuka_honten/info/), consulta em 13/12/2026.
+- **Crédito da fotografia:** Asanagi, 19/04/2026, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sushitsune_main_store_2026-04-19.jpg), CC0 1.0.
+
+##### Takoyaki Doraku Wanaka — Dotonbori, Osaka
+![Fachada da unidade Wanaka em Dotonbori, Osaka](https://commons.wikimedia.org/wiki/Special:FilePath/Takoyaki_Wanaka_Dotonbori_Shop.jpg?width=960)
+
+- **Especialidade confirmada:** takoyaki; o site oficial apresenta o produto e as unidades de Osaka.
+- **Localização:** Dotonbori, Chuo-ku, Osaka. Confirmar endereço exato da unidade e horário antes da visita.
+- **Menu e funcionamento:** [site oficial Takoyaki Doraku Wanaka](https://www.takoyaki-wanaka.com/en/), consulta em 13/12/2026.
+- **Preço e pagamento:** não consolidados nesta ficha.
+- **Crédito da fotografia:** Miyuki Meinaka, 02/03/2020, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Takoyaki_Wanaka_Dotonbori_Shop.jpg), CC BY-SA 4.0.
 
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
@@ -830,6 +987,7 @@ Esta seção é uma referência de destino desejado, não uma decisão de datas,
 ### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
 #### Histórico de alterações
+- **13/12/2026 — padronização visual das seções 9 e 10:** acrescentadas fichas editoriais às atrações ilustradas, fichas gastronômicas para os pratos fotografados e auditoria das imagens de estabelecimentos. Fotos de pratos foram explicitamente separadas de fotos de restaurantes; a imagem de tourtière foi retirada por não representar de forma comprovada o prato tradicional. Dados operacionais e menus não confirmados foram marcados como pendentes. Rotas, bases, noites e decisões preservadas.
 - **12/12/2026 — aplicação editorial da Skill 1.33:** atrações e gastronomia separadas; classificação de acesso/excursões reposicionada; galeria de abertura e imagens culinárias atualizadas; fotografias de atrações transferidas para a seção de atrações; créditos e licenças revisados. Rotas, bases, noites e decisões preservadas.
 
 - **12/12/2026 — revisão editorial:** alinhadas as janelas comparativas de primavera e outono a 19 noites (25/03–13/04/2027 e 08–27/11/2027, respectivamente), mantendo a primavera como cenário ilustrativo e o outono como estação principal. O comparativo detalhado passou a subtítulo da seção sazonal; mapas e fotografias foram retirados do índice de fontes, pois já têm seções próprias de mapas e créditos. Nenhuma rota, base ou reserva foi alterada.

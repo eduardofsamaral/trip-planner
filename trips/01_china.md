@@ -252,6 +252,8 @@ Esta seção complementa a distribuição de hospedagens. Os tempos são estimat
 
 ### 9. Atrações por cidade ou região
 
+A seleção abaixo destaca as experiências que já fazem parte da rota-base ou são essenciais para compreender cada cidade. A prioridade é editorial e considera relevância patrimonial, singularidade e centralidade para esta viagem; não representa classificação oficial nem reserva. Os tempos de visita são estimativas de planejamento. Horários, preços e regras operacionais devem ser reconfirmados para outubro/novembro de 2027.
+
 #### Índice de cidades e regiões
 
 - [Beijing](#beijing)
@@ -261,96 +263,259 @@ Esta seção complementa a distribuição de hospedagens. Os tempos são estimat
 - [Zhangjiajie e Furong](#zhangjiajie-e-furong)
 - [Chongqing](#chongqing)
 
+#### Fichas visuais de atrações prioritárias
 
-#### Atrações e passeios por cidade ou região
+As fichas usam um padrão comum para facilitar a comparação entre cidades. Quando um dado operacional não foi localizado em fonte confiável, ele aparece como “a confirmar” ou “não encontrado”, em vez de ser estimado sem base.
 
 ### Beijing
-- Cidade Proibida e eixo imperial.
-- Templo do Céu.
-- Palácio de Verão.
-- Grande Muralha em Mutianyu (bate-volta de dia inteiro).
+
+#### Cidade Proibida (故宫博物院) — Beijing
+![Vista da Cidade Proibida em Beijing](https://commons.wikimedia.org/wiki/Special:FilePath/Forbidden_City_Beijing_China.jpg?width=960)
+
+> **Categoria:** Patrimônio histórico, arquitetura imperial e museu.
+>
+> **Prioridade:** **Imperdível** — antigo centro político e cerimonial das dinastias Ming e Qing; uma das experiências centrais para compreender a história imperial chinesa.
+>
+> **Descrição:** Complexo palaciano monumental, convertido em museu em 1925, com edifícios cerimoniais, pátios, coleções de arte e arquitetura tradicional. A visita permite percorrer o eixo imperial de sul a norte.
+>
+> **Região/localização:** Dongcheng, nº 4 Jingshanqian Street, Beijing. Entrada de visitantes pelo Portão Meridiano (Wumen); saída pelo Portão da Divina Proeza (Shenwumen).
+>
+> **Como chegar:** Metrô e caminhada pelo eixo central; o acesso exato deve ser planejado a partir da hospedagem e das regras de entrada.
+>
+> **Duração e esforço:** Reservar aproximadamente 3–5 horas como estimativa de planejamento para o conjunto principal; caminhada extensa em áreas abertas, com pouca sombra em alguns pátios. Esforço moderado.
+>
+> **Horário e reserva — informação oficial consultada em dezembro de 2026:** terça a domingo; fecha às segundas-feiras, salvo feriados nacionais. Em 1º de abril–31 de outubro, 8h30–17h (última entrada às 16h); em 1º de novembro–31 de março, 8h30–16h30 (última entrada às 15h30). Não vende ingresso no próprio dia: reserva antecipada obrigatória pelo canal oficial. A página internacional informa ingresso geral de CNY 60 na alta temporada e CNY 40 na baixa temporada; galerias especiais têm cobrança adicional.
+>
+> **Melhor época/período a evitar:** outono tende a oferecer temperaturas mais amenas; evitar feriados nacionais e a Golden Week pela lotação. A viagem prevista começa depois da Golden Week, mas datas e funcionamento de 2027 devem ser reconfirmados.
+>
+> **Acessibilidade:** há longos percursos em pátios e áreas históricas; condições de acessibilidade de cada setor não foram confirmadas nesta pesquisa. Consultar o museu antes da visita se houver necessidade específica.
+>
+> **Pagamento:** compra online oficial necessária; meios de pagamento aceitos para passaporte estrangeiro não foram confirmados nesta ficha.
+>
+> **Fontes:** [Palace Museum — Visit (horários, tarifas e reserva)](https://intl.dpm.org.cn/visit.html); [Beijing Municipal Government — The Forbidden City](https://english.beijing.gov.cn/specials/strollthroughbeijing/ajourneyalongthecentralaxis/202611/t20261109_4938430.html). Consulta: 13/12/2026.
+>
+> *Fotografia: Philip Nalangan, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Forbidden_City_Beijing_China.jpg), CC BY 4.0. A imagem é ilustrativa; confirmar a licença e os metadados na origem antes de reutilização fora deste documento.*
+
+#### Grande Muralha — Mutianyu (慕田峪长城)
+![Grande Muralha no setor de Mutianyu](https://commons.wikimedia.org/wiki/Special:FilePath/67054-The-Great-Wall%2C_Mutianyu.jpg?width=960)
+
+> **Categoria:** Patrimônio histórico, engenharia militar e paisagem.
+>
+> **Prioridade:** **Imperdível** — visita de grande valor histórico e paisagístico, já prevista como bate-volta de dia inteiro desde Beijing.
+>
+> **Descrição:** Trecho bem preservado da Grande Muralha, em área montanhosa ao norte da capital, com torres de vigia e percursos sobre cristas. É uma opção adequada para conhecer a muralha fora do centro urbano.
+>
+> **Região/localização:** Mutianyu Village, Bohai Town, distrito de Huairou, Beijing.
+>
+> **Como chegar:** Ônibus turístico ou transfer desde Beijing até a área cênica; teleférico, cadeira/serviços de subida e descida dependem do bilhete e da operação do dia. O percurso final deve ser confirmado com o operador.
+>
+> **Duração e esforço:** Planejar dia inteiro, incluindo deslocamento. Caminhada sobre escadas, rampas e piso irregular; esforço moderado a alto conforme o trecho percorrido e uso de teleférico.
+>
+> **Horário e ingresso — referência oficial consultada em dezembro de 2026:** para março, abril, maio, setembro e outubro, o portal Visit Beijing informa 8h30–17h de segunda a quinta e 8h–17h30 de sexta a domingo/feriados. A página apresenta tarifa adulta de CNY 45 para a entrada básica; teleféricos e outros serviços podem ter cobrança separada. Confirmar qual tarifa corresponde ao bilhete pretendido e consultar a operação para a data exata.
+>
+> **Melhor época/período a evitar:** primavera e outono oferecem condições geralmente mais amenas; a própria página operacional diferencia horários por mês. Chuva, vento, gelo e calor podem alterar conforto e operação. Não há calendário climático específico confirmado para o dia da visita em 2027.
+>
+> **Acessibilidade:** teleférico pode reduzir parte da subida, mas não torna toda a muralha acessível; escadas e desníveis permanecem. Confirmar acessibilidade do circuito escolhido.
+>
+> **Pagamento/reserva:** a fonte municipal informa compra no local para a entrada básica; disponibilidade, compra antecipada e pagamento digital para serviços adicionais devem ser confirmados.
+>
+> **Fontes:** [Visit Beijing — ticketing and visitor information](https://english.beijing.gov.cn/specials/ticketing/index.html). Consulta: 13/12/2026.
+>
+> *Fotografia: xiquinhosilva, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:67054-The-Great-Wall,_Mutianyu.jpg), CC BY 2.0. A imagem é ilustrativa; conferir os metadados da origem antes de reutilização.*
 
 ### Xi’an
-- Exército de Terracota.
-- Muralhas históricas.
-- Bairro Muçulmano e áreas históricas centrais.
-- Huaqing Palace apenas como extensão opcional, sem comprometer a visita principal.
+
+#### Museu do Mausoléu do Primeiro Imperador Qin — Exército de Terracota (兵马俑)
+![Guerreiros de Terracota no museu de Xi’an](https://commons.wikimedia.org/wiki/Special:FilePath/Xi'an_-_China_-_Terracotta_Army_01.jpg?width=960)
+
+> **Categoria:** Arqueologia, história antiga e patrimônio.
+>
+> **Prioridade:** **Imperdível** — conjunto arqueológico excepcional e principal razão para a visita a Xi’an nesta viagem.
+>
+> **Descrição:** Complexo ligado ao mausoléu do primeiro imperador Qin, com fossos arqueológicos que abrigam milhares de figuras de guerreiros e cavalos em formação. O museu inclui também o parque arqueológico de Lishan.
+>
+> **Região/localização:** distrito de Lintong, Xi’an, Shaanxi; endereço institucional: Qinling North Road.
+>
+> **Como chegar:** Transporte rodoviário desde o centro de Xi’an, por ônibus, táxi/aplicativo ou excursão. O tempo porta a porta varia com trânsito e ponto de partida; a estimativa já registrada no roteiro é de cerca de 1h15–2h por sentido.
+>
+> **Duração e esforço:** A instituição estima cerca de 1h30 para cada uma das duas áreas (museu dos guerreiros e parque do mausoléu), com ônibus de ligação gratuito entre elas. Reservar 3–4 horas no complexo, além dos deslocamentos. Caminhada moderada em pavilhões e áreas externas.
+>
+> **Horário e ingresso — informação oficial consultada em dezembro de 2026:** 16 de março–15 de novembro, entrada 8h30–17h; 16 de novembro–15 de março, 8h30–16h30. A última verificação de ingresso ocorre às 17h. A página oficial informa ingresso adulto de CNY 120 e reserva nominal antecipada obrigatória; passaporte é aceito como documento de identificação.
+>
+> **Melhor época/período a evitar:** visita possível durante todo o ano, mas primavera e outono tendem a ser mais confortáveis. Evitar feriados nacionais e períodos de grande excursão doméstica; a lotação diária é limitada.
+>
+> **Acessibilidade:** a instituição informa aluguel de cadeira de rodas e serviços de apoio; confirmar disponibilidade e percurso acessível diretamente com o museu.
+>
+> **Pagamento:** reserva online por canal oficial; formas aceitas no checkout para passaporte estrangeiro não foram detalhadas na página consultada.
+>
+> **Fontes:** [Museu do Mausoléu do Primeiro Imperador Qin — guia oficial](https://www.bmy.com.cn/guide/); [informações oficiais de ingressos](https://www.bmy.com.cn/jingtai/bmyweb/ticketing.html). Consulta: 13/12/2026.
+>
+> *Fotografia: Vanvelthem Cédric, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xi%27an_-_China_-_Terracotta_Army_01.jpg), CC BY-SA 4.0. A imagem é ilustrativa; conferir os metadados da origem antes de reutilização.*
 
 ### Chengdu
-- Centro de conservação de pandas.
-- Passeios urbanos, cultura e gastronomia de Sichuan.
-- Leshan e o Grande Buda permanecem opcionais; só incluir se substituir um dia urbano ou se houver ampliação aprovada da estadia.
 
-### Huanglong e Jiuzhaigou
-- Parque Nacional de Jiuzhaigou, em dia próprio.
-- Área cênica de Huanglong, em dia separado, como bate-volta desde Pengfeng; MPV privativo em avaliação como opção principal e ônibus compartilhado/público mantido como alternativa a confirmar.
-- Manter três noites consecutivas em uma única hospedagem em Pengfeng; não fazer os parques como bate-volta desde Chengdu.
-
-### Zhangjiajie e Furong
-- Zhangjiajie National Forest Park, distribuído por vários dias.
-- Tianmen Mountain em dia separado.
-- Furong Ancient Town como bate-volta desde Zhangjiajie, preferencialmente à tarde e início da noite.
-
-### Chongqing
-- Hongyadong e áreas urbanas/mirantes.
-- Arquitetura, bairros, paisagem urbana e gastronomia local.
-- Manter dois dias completos como hipótese preliminar.
-
-### Extensões condicionais
-- Hong Kong e Macau: somente nos Modelos A ou B da seção 15.
-- Xangai: somente no Modelo C da seção 15.
-- Essas extensões não integram a rota-base nem seu orçamento.
-
-#### Fotografias das atrações por cidade/região
-
-As imagens são referências visuais dos lugares incluídos no roteiro e não representam condições garantidas de clima, folhagem ou lotação nas datas futuras.
-
-### Beijing e Grande Muralha
-#### Cidade Proibida — Beijing
-
-![Cidade Proibida em Beijing, exemplo da arquitetura imperial chinesa](https://commons.wikimedia.org/wiki/Special:FilePath/Forbidden_City_Beijing_China.jpg?width=960)
-
-**Contexto:** O eixo imperial é uma das visitas centrais da capital; combinar a área palaciana com o entorno histórico e conferir previamente a reserva e as regras de entrada.
-
-#### Grande Muralha — Mutianyu
-
-![Grande Muralha em Mutianyu, uma das excursões previstas desde Beijing](https://commons.wikimedia.org/wiki/Special:FilePath/67054-The-Great-Wall%2C_Mutianyu.jpg?width=960)
-
-**Contexto:** Bate-volta de dia inteiro desde Beijing. O trecho escolhido permite organizar a visita com transporte de acesso e serviços locais, sujeitos à confirmação.
-
-### Xi’an e Chengdu
-#### Exército de Terracota — Xi’an
-
-![Guerreiros de Terracota em Xi’an](https://commons.wikimedia.org/wiki/Special:FilePath/Xi'an_-_China_-_Terracotta_Army_01.jpg?width=960)
-
-**Contexto:** Atração principal da etapa de Xi’an; reservar tempo para o complexo arqueológico e validar ingresso e transporte até o sítio.
-
-#### Centro de conservação de pandas — Chengdu
-
+#### Chengdu Research Base of Giant Panda Breeding — Centro de Conservação de Pandas
 ![Panda-gigante na região de Chengdu](https://commons.wikimedia.org/wiki/Special:FilePath/Chengdu_Giant_panda.jpg?width=960)
 
-**Contexto:** Experiência de natureza e conservação prevista para Chengdu; a visita costuma ser mais produtiva no período da manhã, com horários a reconfirmar.
+> **Categoria:** Conservação da fauna, educação ambiental e visita familiar.
+>
+> **Prioridade:** **Imperdível** — experiência emblemática de Chengdu e uma das atividades centrais da etapa urbana.
+>
+> **Descrição:** Centro de pesquisa, reprodução e conservação do panda-gigante, com recintos e espaços interpretativos. A visita deve priorizar observação respeitosa dos animais e seguir as orientações da equipe.
+>
+> **Região/localização:** Chenghua District, nº 1375 Panda Avenue, Chengdu.
+>
+> **Como chegar:** Transporte urbano, táxi/aplicativo ou ônibus turístico; estimar o tempo desde a hospedagem escolhida após definir o bairro-base.
+>
+> **Duração e esforço:** Reservar aproximadamente 3–4 horas como estimativa de planejamento. Caminhada em parque amplo, com percursos entre recintos; esforço baixo a moderado.
+>
+> **Horário e ingresso — informação oficial consultada em dezembro de 2026:** de março a outubro, entrada da manhã 7h30–12h e da tarde 12h–17h; de novembro a fevereiro, manhã 8h–12h e tarde 12h–16h30. Limpeza/saída do parque começa às 18h ou 17h30, conforme a estação. Ingresso adulto oficial: CNY 55. Reserva online nominal obrigatória, disponível até 14 dias antes; estrangeiros devem usar o passaporte/documento original cadastrado.
+>
+> **Melhor época/período a evitar:** a visita pela manhã é recomendada como estratégia de observação, pois os animais tendem a estar mais ativos em períodos frescos; não é garantia de comportamento. No outono, acompanhar temperatura e lotação.
+>
+> **Acessibilidade:** o centro informa empréstimo gratuito de cadeiras de rodas, bengalas e outros itens de apoio; confirmar disponibilidade e percurso adequado.
+>
+> **Pagamento:** reserva online por canais oficiais ou plataformas autorizadas. A página oficial não detalha todas as bandeiras/meios internacionais aceitos.
+>
+> **Fontes:** [Chengdu Research Base — ingressos e reserva](https://m.panda.org.cn/en/service/ticket/); [horários oficiais](https://www.panda.org.cn/en/service/). Consulta: 13/12/2026.
+>
+> *Fotografia: Pakawut kenta, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chengdu_Giant_panda.jpg), CC BY-SA 4.0. A imagem é ilustrativa; conferir os metadados da origem antes de reutilização.*
 
-### Jiuzhaigou, Zhangjiajie e Chongqing
-#### Parque Nacional de Jiuzhaigou
+### Pengfeng (Jiuzhaigou) e Huanglong
 
-![Lago na região cênica de Jiuzhaigou](https://commons.wikimedia.org/wiki/Special:FilePath/Lake_in_Jiuzhaigou.jpg?width=960)
+#### Parque Nacional do Vale de Jiuzhai (九寨沟)
+![Lago de águas coloridas em Jiuzhaigou](https://commons.wikimedia.org/wiki/Special:FilePath/Lake_in_Jiuzhaigou.jpg?width=960)
 
-**Contexto:** Dia inteiro dedicado aos lagos e trilhas do parque, com circulação interna nos ônibus autorizados e condições sujeitas ao clima.
+> **Categoria:** Parque nacional, paisagem natural e trilhas.
+>
+> **Prioridade:** **Imperdível** — principal experiência natural da viagem e motivo central para escolher o outono como janela preliminar.
+>
+> **Descrição:** Vale protegido conhecido por lagos de diferentes tonalidades, cachoeiras, florestas e paisagens montanhosas. A visita combina ônibus internos oficiais e caminhadas em passarelas e trilhas.
+>
+> **Região/localização:** Jiuzhai Valley National Park, condado de Jiuzhaigou, província de Sichuan. **Cidade-base de hospedagem prevista: Pengfeng**, próxima à entrada; não confundir a vila-base com a área administrativa/condado de Jiuzhaigou.
+>
+> **Como chegar:** Trem até Huanglongjiuzhai e transfer rodoviário até Pengfeng; no dia da visita, deslocamento curto da hospedagem até a entrada do parque. O transporte entre estação, Pengfeng e parque permanece sujeito à confirmação operacional.
+>
+> **Duração e esforço:** Dedicar um dia inteiro. O parque é extenso; ônibus internos ajudam a cobrir os principais setores, mas há caminhadas e escadas em alguns trechos. Esforço moderado, variável conforme o circuito e a altitude.
+>
+> **Horário e ingresso — informação oficial consultada em dezembro de 2026:** alta temporada, 1º de abril–15 de novembro, 7h30–18h; baixa temporada, 16 de novembro–31 de março, 8h30–18h. A página oficial informa, na alta temporada, CNY 190 de entrada + CNY 90 pelo ônibus turístico interno; seguro opcional de CNY 10. Tarifas e horários podem ser alterados por avisos operacionais.
+>
+> **Melhor época/período a evitar:** outono é a janela prioritária do roteiro para a combinação de lagos e folhagem, mas o pico de cores varia a cada ano. Neve, chuva, frio e fechamentos sazonais podem alterar setores abertos. Reconfirmar o calendário de 2027; não há garantia de folhagem em uma data específica.
+>
+> **Acessibilidade:** ônibus internos facilitam deslocamentos longos, mas não tornam todas as passarelas e trilhas acessíveis. Acessibilidade detalhada por setor não foi confirmada.
+>
+> **Pagamento/reserva:** verificar reserva nominal, quota diária e canal oficial próximo à viagem; os meios de pagamento aceitos para visitantes estrangeiros não foram especificados na página consultada.
+>
+> **Fontes:** [Jiuzhai Valley National Park — Visitor Information](https://en.jiuzhai.com/about/visitor-information); [aviso oficial de operação de alta temporada 2026](https://www.jiuzhai.com/news/notice/11001-2026-03-23-01-36-44). Consulta: 13/12/2026.
+>
+> *Fotografia: MSK, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lake_in_Jiuzhaigou.jpg), CC BY-SA 3.0. A imagem é ilustrativa; conferir os metadados da origem antes de reutilização.*
 
-#### Parque Nacional de Zhangjiajie
+#### Huanglong Scenic Area (黄龙风景名胜区)
+> **Categoria:** Paisagem natural, formações de travertino e trilhas de montanha.
+>
+> **Prioridade:** **Imperdível** — complemento natural de Jiuzhaigou, com piscinas calcárias e cenário de altitude; já previsto como bate-volta desde Pengfeng.
+>
+> **Descrição:** Área cênica de alta montanha conhecida por piscinas naturais em terraços de travertino, cursos d’água, florestas e paisagens alpinas.
+>
+> **Região/localização:** distrito de Songpan, província de Sichuan.
+>
+> **Como chegar:** Transfer rodoviário desde Pengfeng; a alternativa principal em avaliação é MPV privativo. Ônibus compartilhado/público permanece como alternativa somente se embarque, horário, duração da visita e retorno forem compatíveis.
+>
+> **Duração e esforço:** Dia inteiro, incluindo aproximadamente 1h45–2h por sentido de estrada como margem de planejamento já registrada. A visita envolve altitude elevada, subida e caminhada; esforço moderado a alto. Teleférico pode reduzir parte da subida, mas não elimina a caminhada.
+>
+> **Horários, ingresso e reserva:** tarifa e horário vigentes para 2027 não confirmados nesta revisão. Verificar no canal oficial da área cênica, incluindo operação do teleférico e eventuais restrições climáticas.
+>
+> **Melhor época/período a evitar:** outono é uma janela de interesse, mas altitude pode trazer frio, vento e neve antecipada. Não programar o bate-volta sem margem meteorológica e sem confirmar a operação rodoviária.
+>
+> **Acessibilidade:** terreno de montanha e passarelas podem limitar mobilidade; não presumir acessibilidade integral. Confirmar percurso e teleférico com o operador.
+>
+> **Pagamento e fontes:** meios de pagamento e canal de ingresso de 2027 a confirmar. Referências de planejamento já registradas no roteiro: [Huanglong — orientação sazonal](https://www.chinahighlights.com/huanglong/) e [Jiuzhaigou–Huanglong — referência de deslocamento](https://www.rome2rio.com/s/Jiuzhaigou-Scenic-Spot/Huanglong-Scenic-and-Historic-Interest-Area). Estas são fontes secundárias; confirmar condições e tarifas diretamente com a administração da área cênica.
 
-![Pilares de arenito no Parque Nacional de Zhangjiajie](https://commons.wikimedia.org/wiki/Special:FilePath/Zhangjiajie_National_Forest_Park.jpg?width=960)
+### Zhangjiajie e Furong
 
-**Contexto:** Paisagens de pilares de arenito e circuitos internos; distribuir os setores em mais de um dia, sem concentrar tudo em uma única visita.
+#### Zhangjiajie National Forest Park (张家界国家森林公园)
+![Pilares de arenito no parque florestal de Zhangjiajie](https://commons.wikimedia.org/wiki/Special:FilePath/Zhangjiajie_National_Forest_Park.jpg?width=960)
 
-#### Hongyadong — Chongqing
+> **Categoria:** Parque nacional, geologia, paisagem e trilhas.
+>
+> **Prioridade:** **Imperdível** — paisagem de pilares de arenito altamente singular e uma das experiências naturais mais marcantes da rota.
+>
+> **Descrição:** Parque com formações rochosas verticais, mirantes, trilhas e transporte interno entre setores. A visita exige organização por áreas para evitar deslocamentos repetidos.
+>
+> **Região/localização:** Wulingyuan District, Zhangjiajie, Hunan.
+>
+> **Como chegar:** A partir da hospedagem em Zhangjiajie/Wulingyuan, usar transporte local até a entrada escolhida e ônibus internos oficiais; confirmar qual portão atende melhor ao circuito de cada dia.
+>
+> **Duração e esforço:** Distribuir por pelo menos dois dias, como já previsto na viagem. Caminhadas, escadarias, passarelas e filas; esforço moderado a alto conforme setor e teleféricos/elevadores escolhidos.
+>
+> **Horários, ingressos e reserva:** tarifas, validade do passe, horários dos shuttles e regras de reserva para 2027 devem ser reconfirmados. As fontes de tarifas já registradas no roteiro são referências secundárias e não substituem o canal oficial.
+>
+> **Melhor época/período a evitar:** primavera e outono podem oferecer temperaturas mais amenas; neblina e chuva podem reduzir a visibilidade, enquanto feriados e fins de semana aumentam filas. A paisagem com névoa é possível, mas não garantida.
+>
+> **Acessibilidade:** teleféricos, elevadores e ônibus reduzem parte do esforço, porém não eliminam escadas, rampas e caminhadas. Confirmar o circuito acessível com a administração.
+>
+> **Pagamento e fontes:** meios de pagamento e condições de compra internacional não confirmados nesta revisão. Referência sazonal já registrada: [Discover Zhangjiajie — Best Time to Visit](https://www.discoverzhangjiajie.org/en/travel-guide/best-time-to-visit/index.html). Tarifas e operação devem ser confirmadas diretamente com a administração do parque.
+>
+> *Fotografia: Kuruman, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zhangjiajie_National_Forest_Park.jpg), CC BY 2.0. A imagem é ilustrativa; conferir os metadados da origem antes de reutilização.*
 
+#### Tianmen Mountain e Furong Ancient Town
+> **Categoria:** Montanha cênica, teleférico, arquitetura histórica e paisagem urbana.
+>
+> **Prioridade:** **Recomendada** — Tianmen complementa o parque florestal; Furong acrescenta uma povoação histórica e permanece como bate-volta desde Zhangjiajie, sem troca de hotel.
+>
+> **Descrição:** Tianmen é uma montanha cênica com circuitos de teleférico, escadarias e passarelas. Furong é uma antiga cidade da região de Xiangxi, conhecida pelo casario tradicional e pela cachoeira junto ao núcleo histórico.
+>
+> **Região/localização:** Tianmen Mountain, área urbana de Zhangjiajie; Furong Ancient Town, município de Furongzhen, província de Hunan.
+>
+> **Como chegar:** Tianmen por transporte urbano até a estação/entrada definida pelo bilhete. Furong por trem até Furongzhen e transfer local, com retorno no último serviço compatível; confirmar horários e tempo de fronteira/estação.
+>
+> **Duração e esforço:** Tianmen requer um dia ou grande parte dele, com escadas e passarelas. Furong pode ocupar uma tarde e início da noite, mas o bate-volta depende do horário do último trem.
+>
+> **Horários, ingressos, reserva e pagamento:** circuitos, horários de teleférico, entrada de Furong e último trem de retorno não confirmados para 2027. Consultar os canais oficiais antes de fixar o dia.
+>
+> **Melhor época/período a evitar:** clima nublado, chuva, vento ou gelo pode afetar teleféricos, passarelas e visibilidade em Tianmen. Para Furong, confirmar iluminação noturna e horário de retorno.
+>
+> **Acessibilidade:** Tianmen tem escadas e desníveis; Furong tem ruas históricas, pavimento irregular e inclinações. Acessibilidade integral não confirmada.
+>
+> **Fontes:** [Zhangjiajie — guia sazonal](https://www.discoverzhangjiajie.org/en/travel-guide/best-time-to-visit/index.html); [Furong — acesso e transporte](https://zhangjiajie.guide/en/guides/zhangjiajie-to-furong/) e [Furong Ancient Town](https://zhangjiajiehunan.com/furong-ancient-town/). Fontes secundárias; reconfirmar horários, tarifas e operação nos canais oficiais.
+
+### Chongqing
+
+#### Hongyadong (洪崖洞) — Chongqing
 ![Hongyadong iluminado à noite em Chongqing](https://commons.wikimedia.org/wiki/Special:FilePath/Hongyadong_night_lights_Chongqing.jpg?width=960)
 
-**Contexto:** Marco urbano e visual da etapa final; encaixar com mirantes e bairros próximos, considerando o relevo e os deslocamentos na cidade.
+> **Categoria:** Arquitetura urbana, paisagem noturna e cultura local.
+>
+> **Prioridade:** **Recomendada** — marco visual da cidade e visita compatível com o período noturno, sem exigir deslocamento para fora da base.
+>
+> **Descrição:** Conjunto urbano em encosta, com edifícios em diferentes níveis e vista para a confluência dos rios e a paisagem noturna de Chongqing. O valor está tanto na arquitetura quanto na relação com o relevo da cidade.
+>
+> **Região/localização:** margem do rio Jialing, distrito de Yuzhong, Chongqing.
+>
+> **Como chegar:** Metrô, ônibus, caminhada ou táxi/aplicativo. O relevo, as escadas e a diferença entre níveis tornam importante conferir o acesso exato a partir da hospedagem.
+>
+> **Duração e esforço:** 1–2 horas como estimativa para observação e circulação externa; acrescentar tempo se houver visita a lojas ou restaurantes. Esforço baixo a moderado, com escadas e desníveis.
+>
+> **Horário, ingresso e reserva:** não foi localizada nesta revisão uma página oficial atual que confirme horário integral de funcionamento, cobrança ou reserva para 2027. Confirmar antes da visita.
+>
+> **Melhor época/período a evitar:** visita noturna é a experiência visual mais característica; chuva pode tornar escadas e calçadas escorregadias. Evitar horários de pico se a prioridade for circular com conforto.
+>
+> **Acessibilidade:** o relevo em vários níveis e as escadas podem limitar a circulação; acessibilidade integral não confirmada.
+>
+> **Pagamento e fontes:** não há ingresso geral ou forma de pagamento confirmados nesta ficha. Consultar a administração local e informações turísticas municipais antes da visita.
+>
+> *Fotografia: Lianguanlun, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hongyadong_night_lights_Chongqing.jpg), CC BY 4.0. A imagem é ilustrativa; conferir os metadados da origem antes de reutilização.*
 
-### Créditos e licenças
+#### Atrações complementares por cidade-base
+- **Beijing:** Templo do Céu e Palácio de Verão — recomendados; distribuir por região e conferir dias de fechamento, ingressos e reserva.
+- **Xi’an:** muralhas históricas e Bairro Muçulmano — complementares ao dia do Exército de Terracota; não comprimir tudo no mesmo período.
+- **Chengdu:** passeios urbanos e cultura de Sichuan; Leshan e o Grande Buda continuam opcionais, apenas se substituírem um dia urbano ou houver ampliação aprovada.
+- **Pengfeng/Jiuzhaigou:** manter um dia completo para Jiuzhaigou e um dia separado para Huanglong; não converter os parques em bate-voltas desde Chengdu.
+- **Zhangjiajie:** organizar os setores do parque florestal em dias distintos; Tianmen permanece em dia separado.
+- **Chongqing:** combinar bairros, arquitetura, mirantes e gastronomia por proximidade, considerando o relevo.
+- **Extensões condicionais:** Hong Kong/Macau e Xangai continuam fora da rota-base; só entram mediante nova avaliação de duração e ritmo.
+
+#### Créditos e licenças das fotografias de atrações
 - **Cidade Proibida, Beijing:** Philip Nalangan, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Forbidden_City_Beijing_China.jpg), CC BY 4.0.
 - **Grande Muralha em Mutianyu:** xiquinhosilva, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:67054-The-Great-Wall,_Mutianyu.jpg), CC BY 2.0.
 - **Exército de Terracota:** Vanvelthem Cédric, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xi%27an_-_China_-_Terracotta_Army_01.jpg), CC BY-SA 4.0.
@@ -359,34 +524,163 @@ As imagens são referências visuais dos lugares incluídos no roteiro e não re
 - **Parque Nacional de Zhangjiajie:** Kuruman, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zhangjiajie_National_Forest_Park.jpg), CC BY 2.0.
 - **Hongyadong, Chongqing:** Lianguanlun, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hongyadong_night_lights_Chongqing.jpg), CC BY 4.0.
 
-As imagens não foram alteradas. As licenças CC BY exigem atribuição; CC BY-SA exige também que adaptações sejam compartilhadas sob licença compatível. Conferir as páginas de origem antes de reutilizar as fotografias fora deste documento.
+As imagens são ilustrativas e não garantem condições de clima, lotação ou operação. Não foram alteradas. As licenças CC BY exigem atribuição; CC BY-SA exige também compatibilidade de licença para adaptações. Conferir sempre a página original antes de reutilizar.
 
 ### 10. Gastronomia e culinária local
 
-#### Pato laqueado de Beijing
+A gastronomia foi organizada por cidade e região, distinguindo especialidades locais de pratos regionais ou nacionais populares. As fichas abaixo descrevem os pratos, não estabelecimentos específicos. Nenhum restaurante ou reserva é considerado confirmado. Ingredientes e receitas variam por casa e região; em caso de alergia ou restrição alimentar, confirmar diretamente com quem prepara o prato e perguntar sobre contaminação cruzada.
 
-![Pato laqueado de Beijing servido em restaurante local](https://commons.wikimedia.org/wiki/Special:FilePath/Peking_duck_by_Mr_Wabu_in_Beijing.jpg?width=960)
+#### Beijing — pato laqueado (北京烤鸭)
+![Pato laqueado de Beijing servido em restaurante](https://commons.wikimedia.org/wiki/Special:FilePath/Peking_duck_by_Mr_Wabu_in_Beijing.jpg?width=960)
 
-**Contexto:** Especialidade associada à capital, geralmente servida para compartilhar. A fotografia ilustra o prato, não um restaurante recomendado.
+> **Tipo e associação:** Especialidade fortemente associada a Beijing; prato tradicional de celebração e refeição compartilhada.
+>
+> **Identidade:** Pato assado com pele dourada e crocante, tradicionalmente servido em fatias e acompanhado de panquecas finas, molho e vegetais.
+>
+> **Ingredientes tradicionais documentados:** Pato, sal e temperos de preparação; acompanhamento comum inclui panquecas de trigo, molho adocicado, pepino e cebolinha. A composição exata varia conforme a técnica e o restaurante.
+>
+> **Preparo, sabor e textura:** Aves preparadas e assadas em forno específico; pele crocante e carne macia, com contraste entre gordura, molho e vegetais frescos.
+>
+> **Contexto cultural:** A tradição de pato assado está ligada à culinária imperial e a casas históricas de Beijing. Técnicas de preparo de restaurantes tradicionais são reconhecidas como patrimônio cultural imaterial na China.
+>
+> **Alergênicos/cuidados:** trigo/glúten nas panquecas; soja e outros ingredientes podem aparecer nos molhos. Confirmar composição e utensílios com o estabelecimento.
+>
+> **Onde provar:** procurar casas tradicionais de pato assado em Beijing. O governo municipal lista Quanjude (Qianmen, nº 30 Qianmen Street) e Bianyifang (Xianyukou, nº 65–77 Xianyukou Street) como referências históricas; isso não equivale a recomendação de reserva nem confirma disponibilidade de menu/preço para 2027.
+>
+> **Preço e reserva:** não pesquisados nesta revisão; solicitar menu e preço atualizados diretamente ao restaurante.
+>
+> **Fontes:** [Beijing Municipal Government — Must-Try Heritage Dishes (2026)](https://english.beijing.gov.cn/consuminginbeijing/onedayinbeijing/abiteofbeijing/updatesofabiteofbeijing/202612/t20261204_4967817.html); [Beijing Cuisine — pato e técnicas tradicionais](https://english.beijing.gov.cn/beijinginfo/culture/202005/t20200525_1908295.html). Consulta: 13/12/2026.
+>
+> *Fotografia: Mr Wabu, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Peking_duck_by_Mr_Wabu_in_Beijing.jpg), CC BY-SA 2.0. Imagem do prato, sem associação comercial com os restaurantes citados.*
 
-*Imagem ilustrativa do pato laqueado, especialidade associada a Beijing; não identifica restaurante específico. Fotografia de Mr Wabu, [origem](https://commons.wikimedia.org/wiki/File:Peking_duck_by_Mr_Wabu_in_Beijing.jpg), licença CC BY-SA 2.0. Consulta: 12/12/2026.*
+#### Beijing — zhajiangmian (炸酱面)
+> **Tipo e associação:** Especialidade de Beijing e do norte da China; refeição cotidiana à base de macarrão de trigo.
+>
+> **Identidade:** Macarrão servido com molho espesso de pasta de soja fermentada e carne, acompanhado de vegetais cortados.
+>
+> **Ingredientes tradicionais documentados:** Macarrão de trigo, pasta de soja amarela, molho doce de soja, carne suína em cubos e vegetais como pepino, broto de soja e rabanete; combinações variam.
+>
+> **Preparo, sabor e textura:** O molho é refogado e reduzido; sabor salgado, fermentado e um pouco adocicado, contrastando com vegetais crocantes e macarrão firme.
+>
+> **Contexto cultural:** Prato popular da culinária do norte, também encontrado em Hebei e Tianjin; não deve ser apresentado como exclusivo de Beijing.
+>
+> **Alergênicos/cuidados:** trigo/glúten e soja; algumas versões podem incluir outros condimentos. Confirmar a receita.
+>
+> **Onde provar:** restaurantes de macarrão e casas de culinária de Beijing; nenhum estabelecimento específico validado.
+>
+> **Preço, horário e reserva:** não pesquisados; consultar menu local.
+>
+> **Fontes:** [Beijing Municipal Government — Beijing Cuisine](https://english.beijing.gov.cn/beijinginfo/culture/202005/t20200525_1908295.html); [China Atlas — pratos por região](https://thechinaatlas.com/en/what-to-eat-in-china). Consulta: 13/12/2026.
 
-#### Mapo tofu — Sichuan
+#### Xi’an — yangrou paomo (羊肉泡馍)
+> **Tipo e associação:** Especialidade regional de Shaanxi, fortemente associada a Xi’an.
+>
+> **Identidade:** Caldo quente de cordeiro servido com pão achatado quebrado em pedaços pequenos, que absorvem o caldo.
+>
+> **Ingredientes tradicionais documentados:** Cordeiro, pão de trigo, caldo e temperos; acompanhamentos podem incluir coentro, cebolinha, picles e molho de pimenta, conforme a casa.
+>
+> **Preparo, sabor e textura:** O pão é fragmentado e incorporado ao caldo; textura substanciosa, caldo aromático e sabor de carne e especiarias.
+>
+> **Contexto cultural:** Preparação tradicional da região de Xi’an, relacionada à cultura alimentar Hui e às tradições culinárias do noroeste chinês.
+>
+> **Alergênicos/cuidados:** trigo/glúten; pode conter caldo de carne e condimentos cuja composição varia. Confirmar se o caldo é exclusivamente de cordeiro e se há outros ingredientes.
+>
+> **Onde provar:** casas especializadas em paomo em Xi’an, incluindo a região central e áreas próximas ao Bairro Muçulmano; nenhum restaurante específico foi validado nesta revisão.
+>
+> **Preço, horário e reserva:** não pesquisados.
+>
+> **Fontes:** [China Atlas — pratos por região](https://thechinaatlas.com/en/what-to-eat-in-china); [guia de culinária regional](https://mandarinroute.com/blog/eating-across-china-regional-food-guide/). Consulta: 13/12/2026.
 
-![Mapo tofu, prato tradicional de Sichuan](https://commons.wikimedia.org/wiki/Special:FilePath/MapoTofu.jpg?width=960)
+#### Chengdu — mapo tofu (麻婆豆腐)
+![Mapo tofu, prato representativo da cozinha de Sichuan](https://commons.wikimedia.org/wiki/Special:FilePath/MapoTofu.jpg?width=960)
 
-**Contexto:** Prato de tofu com molho condimentado, representativo da cozinha de Sichuan; perguntar sobre pimenta e dormência do sichuan pepper.
+> **Tipo e associação:** Especialidade de Sichuan, especialmente associada a Chengdu.
+>
+> **Identidade:** Tofu macio em molho condimentado, tradicionalmente com carne moída, pasta de feijão fermentado e pimenta de Sichuan.
+>
+> **Ingredientes tradicionais documentados:** Tofu, carne moída (frequentemente bovina ou suína, conforme a versão), doubanjiang, alho, gengibre, cebolinha, pimenta e óleo de pimenta de Sichuan.
+>
+> **Preparo, sabor e textura:** Tofu cozido delicadamente em molho intenso; combinação característica de picância e sensação de dormência/aroma do Sichuan pepper, conhecida como mala.
+>
+> **Contexto cultural:** Prato emblemático da culinária de Sichuan e presença comum em restaurantes de Chengdu; as versões variam em intensidade de pimenta e proporção de carne.
+>
+> **Alergênicos/cuidados:** soja (tofu e pastas), possível trigo em molhos industrializados e risco de contaminação cruzada; confirmar se a versão contém carne e o nível de pimenta.
+>
+> **Onde provar:** restaurantes de culinária de Sichuan em Chengdu. Nenhum estabelecimento ou menu específico validado.
+>
+> **Preço, horário e reserva:** não pesquisados.
+>
+> **Fontes:** [China Atlas — pratos por região](https://thechinaatlas.com/en/what-to-eat-in-china); [guia de culinária regional](https://mandarinroute.com/blog/eating-across-china-regional-food-guide/). Consulta: 13/12/2026.
+>
+> *Fotografia: Kevliuliu, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MapoTofu.jpg), CC BY-SA 4.0. Imagem ilustrativa; ingredientes e nível de pimenta variam conforme a receita.*
 
-*Imagem ilustrativa do mapo tofu, prato representativo da cozinha de Sichuan; ingredientes e nível de pimenta variam conforme a receita. Fotografia de Kevliuliu, [origem](https://commons.wikimedia.org/wiki/File:MapoTofu.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+#### Chongqing — hotpot de Chongqing (重庆火锅)
+> **Tipo e associação:** Especialidade regional de Chongqing; refeição coletiva e experiência gastronômica central da cidade.
+>
+> **Identidade:** Panela compartilhada com caldo intensamente temperado, geralmente com óleo de pimenta e pimenta de Sichuan, na qual cada pessoa cozinha carnes, vegetais, tofu e outros acompanhamentos.
+>
+> **Ingredientes tradicionais documentados:** Base de caldo com pimenta, Sichuan pepper, óleo, pasta de feijão e especiarias; ingredientes para cozinhar variam por menu.
+>
+> **Preparo, sabor e textura:** O caldo permanece aquecido no centro da mesa; sabor intenso, picante e aromático. Há casas com opções menos picantes ou panelas divididas, mas isso deve ser confirmado.
+>
+> **Contexto cultural:** Parte marcante da cultura alimentar de Chongqing, associada a refeições longas e compartilhadas.
+>
+> **Alergênicos/cuidados:** soja e gergelim podem aparecer em molhos; caldos e pastas podem conter ingredientes adicionais. Perguntar sobre amendoim, frutos do mar, glúten, origem do caldo e contaminação cruzada. A versão tradicional pode ser muito picante.
+>
+> **Onde provar:** casas especializadas em hotpot de Chongqing; não há estabelecimento específico validado nem menu/preço pesquisado nesta revisão.
+>
+> **Preço, horário e reserva:** não pesquisados; confirmar preço por ingrediente, taxa de caldo e política de reserva.
+>
+> **Fontes:** [China Atlas — pratos por região](https://thechinaatlas.com/en/what-to-eat-in-china); [guia de culinária regional](https://mandarinroute.com/blog/eating-across-china-regional-food-guide/). Consulta: 13/12/2026.
+
+#### Pratos complementares a experimentar nas demais bases
+- **Xi’an:** roujiamo (肉夹馍), pão achatado recheado com carne; biangbiang mian (裤带面), macarrão largo; liangpi (凉皮), macarrão frio de amido. São preparações regionais de Shaanxi, não pratos exclusivos de um único bairro.
+- **Chengdu:** dan dan mian (担担面) e wontons long chao shou (龙抄手), além do mapo tofu; perguntar sobre pimenta, Sichuan pepper e ingredientes do molho.
+- **Zhangjiajie/Furong:** explorar culinária de Hunan, que pode ter perfil picante e preparações salteadas; pratos específicos e estabelecimentos permanecem a pesquisar, sem atribuir especialidades exclusivas sem fonte.
+- **Pengfeng/Jiuzhaigou:** escolher pratos regionais de Sichuan e preparações locais disponíveis na vila; a oferta concreta deve ser conferida nos menus da hospedagem e restaurantes próximos.
+- **Nota prática:** em refeições de hotpot, perguntar sobre caldo, molhos e utensílios compartilhados. Em qualquer cidade, confirmar ingredientes e contaminação cruzada se houver alergia ou restrição alimentar.
+
+#### Créditos e licenças das fotografias gastronômicas
+- **Pato laqueado de Beijing:** Mr Wabu, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Peking_duck_by_Mr_Wabu_in_Beijing.jpg), CC BY-SA 2.0.
+- **Mapo tofu:** Kevliuliu, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MapoTofu.jpg), CC BY-SA 4.0.
+
+As fotografias identificam pratos, não restaurantes nem receitas padronizadas. As demais fichas permanecem sem imagem própria nesta versão-piloto; as imagens deverão ser acrescentadas após seleção e conferência de autoria/licença, sem reutilizar a mesma fotografia em outra seção.
+
+---
+
+#### Auditoria das imagens de restaurantes e gastronomia
+
+As duas fotografias da seção gastronômica representam **pratos** (pato laqueado e mapo tofu), não restaurantes. Elas não identificam fachada, interior, balcão ou ambiente e não comprovam a oferta atual de um estabelecimento.
+
+| Referência | Evidência disponível | Decisão editorial |
+|---|---|---|
+| Pato laqueado — Quanjude (Qianmen) | O portal oficial de Beijing lista a unidade histórica, endereço e especialidade; a fotografia atual da ficha é do prato, não da unidade | Manter foto do prato. Não associar a foto a Quanjude como se fosse foto do local. |
+| Pato laqueado — Bianyifang (Xianyukou) | O portal oficial de Beijing lista a unidade, endereço e estilo de pato assado; não foi validada licença aberta para reproduzir imagem do restaurante | Manter foto do prato. Usar apenas link para a fonte institucional até confirmar direitos de imagem. |
+| Mapo tofu | A fotografia é do prato e não identifica uma casa específica em Chengdu | Manter como imagem culinária; nenhum restaurante deve ser inferido. |
+
+**Fonte de estabelecimentos:** [Beijing Municipal Government — A Taste of Beijing / Must-Try Heritage Dishes](https://english.beijing.gov.cn/consuminginbeijing/onedayinbeijing/abiteofbeijing/updatesofabiteofbeijing/202612/t20261204_4967817.html), consultada em 13/12/2026. A página lista Quanjude e Bianyifang com endereços e pratos, mas a presença de fotografia na página não concede automaticamente licença de reprodução. Nenhuma imagem de restaurante foi incorporada sem licença clara.
 
 
+#### Estabelecimentos com menu identificado
 
-- **Beijing:** pato laqueado (北京烤鸭), macarrão zhajiangmian e jianbing no café da manhã; são especialidades da capital e do norte. O pato costuma ser servido para compartilhar. [Beijing Municipal Government — A Taste of Beijing](https://english.beijing.gov.cn/consuminginbeijing/onedayinbeijing/abiteofbeijing/updatesofabiteofbeijing/202612/t20261207_4972731.html).
-- **Xi’an:** yangrou paomo (caldo de cordeiro com pão), roujiamo (pão recheado com carne) e biangbiang mian (macarrão largo); a cozinha local tem influência das tradições Hui e da Rota da Seda. [China Atlas — pratos regionais](https://thechinaatlas.com/en/what-to-eat-in-china).
-- **Chengdu:** mapo tofu, dan dan mian, wontons long chao shou e hotpot Sichuan; perguntar o nível de pimenta e dormência do sichuan pepper. [China Atlas — pratos regionais](https://thechinaatlas.com/en/what-to-eat-in-china).
-- **Chongqing:** hotpot de Chongqing e xiaomian (macarrão local), com versões bastante picantes; pedir caldo menos picante se necessário. [China Atlas — pratos regionais](https://thechinaatlas.com/en/what-to-eat-in-china).
-- **Zhangjiajie/Furong e Pengfeng (Jiuzhaigou):** experimentar pratos de Hunan e Sichuan conforme a oferta local — carnes salteadas, legumes, tofu e macarrões; a seleção específica de restaurantes e especialidades locais fica a pesquisar, sem atribuir um prato exclusivo à vila ou parque.
-- **Nota prática:** confirmar ingredientes e contaminação cruzada em caso de alergia; pratos de hotpot e molhos podem conter pimenta, óleo de gergelim, soja ou amendoim. Não há restaurantes específicos confirmados nesta síntese.
+##### Quanjude — filial Qianmen, Beijing
+![Fachada do restaurante Quanjude na rua Qianmen, Beijing](https://commons.wikimedia.org/wiki/Special:FilePath/Quanjude_Duck_Restaurant_on_Qianmen_Street.jpg?width=960)
+
+- **Especialidade confirmada:** pato assado de Beijing (Peking duck).
+- **Endereço:** 30 Qianmen Street, Dongcheng District, Beijing.
+- **Evidência do menu e da filial:** o portal oficial da cidade identifica a filial Qianmen, o endereço e o pato assado como prato emblemático. [Beijing Municipal Government — A Taste of Beijing](https://english.beijing.gov.cn/consuminginbeijing/onedayinbeijing/abiteofbeijing/updatesofabiteofbeijing/202612/t20261204_4967817.html), consulta em 13/12/2026.
+- **Preço, pagamento e reserva:** não confirmados nesta ficha; reconfirmar diretamente antes da visita.
+- **Crédito da fotografia:** そらみみ (Soramimi), 2015, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quanjude_Duck_Restaurant_on_Qianmen_Street.jpg), CC BY-SA 4.0. Fotografia documental da filial Qianmen; não representa garantia de aparência atual.
+
+##### Bianyifang — filial Xianyukou, Beijing
+![Restaurante Bianyifang em Beijing — fotografia de arquivo da marca](https://commons.wikimedia.org/wiki/Special:FilePath/Bianyifang.jpg?width=960)
+
+- **Especialidade confirmada:** pato assado em forno fechado, estilo característico da casa.
+- **Endereço:** 65–77 Xianyukou Street, Dongcheng District, Beijing.
+- **Evidência do menu e da filial:** [Beijing Municipal Government — A Taste of Beijing](https://english.beijing.gov.cn/consuminginbeijing/onedayinbeijing/abiteofbeijing/updatesofabiteofbeijing/202612/t20261204_4967817.html), consulta em 13/12/2026.
+- **Ressalva visual:** a fotografia é de uma unidade Bianyifang em Beijing, datada de 2008; a fonte não confirma que seja a filial Xianyukou. É identificada como imagem de arquivo da marca, não como registro da filial específica.
+- **Preço, pagamento e reserva:** não confirmados nesta ficha.
+- **Crédito da fotografia:** vixyao, 2008, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bianyifang.jpg), CC BY-SA 2.0.
 
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
@@ -725,6 +1019,9 @@ As opções abaixo são modelos alternativos ao roteiro principal, não acrésci
 ### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
 #### Histórico de alterações
+- **13/12/2026 — padronização visual das seções 9 e 10:** acrescentadas fichas editoriais às atrações ilustradas, fichas gastronômicas aos pratos fotografados e auditoria das imagens de estabelecimentos. Fotografias de pratos foram separadas de imagens de restaurantes; dados operacionais e menus não confirmados foram marcados como pendentes. Rotas e decisões preservadas.
+- **13/12/2026 — teste de aplicação do padrão visual nas seções 9 e 10 (China):** substituídas listas e parágrafos genéricos por fichas estruturadas de atrações e pratos, com categoria, prioridade justificada, descrição, localização, acesso, duração/esforço, sazonalidade, dados operacionais, acessibilidade, pagamento, fontes e créditos de imagem. Dados não confirmados foram marcados como pendentes; estabelecimentos não foram tratados como reservas. Rota, bases, noites, janela sazonal, orçamento e alternativas foram preservados.
+
 - **12/12/2026 — aplicação editorial da Skill 1.33:** separadas as seções de atrações por cidade/região e gastronomia; movida a classificação de acesso/excursões para depois delas; renumeradas as seções seguintes e atualizados os links principais. Rotas, bases, noites e decisões preservadas. Galerias de abertura e imagens de atrações e culinária foram atualizadas; créditos e licenças foram registrados.
 
 - **12/12/2026 — sequência Xi’an → parques e transporte local:** roteiro reorganizado para uma noite de conexão em Chengdu após Xi’an, três noites consecutivas em Pengfeng para Jiuzhaigou/Huanglong e duas noites em Chengdu após os parques. Jiuzhaigou permanece com um dia inteiro; Huanglong passa a ser bate-volta desde Pengfeng, sem troca de hotel. Incluída como estimativa, não reserva, a opção de MPV privativo de 7 lugares para estação–hotel, bate-volta a Huanglong e hotel–estação, total preliminar ¥1.730 por veículo (tabela pública 2026); pedágios, estacionamento e tarifa 2027 pendentes. A alternativa de ônibus compartilhado/público para Jiuzhaigou–Huanglong também fica registrada. A pesquisa de dezembro de 2026 encontrou ofertas atuais e indicação de embarque em hotéis/pontos fixos, mas ainda será necessário confirmar com a hospedagem o ponto acessível desde Pengfeng e consultar o operador sobre atendimento a estrangeiros e horários de outubro de 2027. Distribuição total de 20 noites preservada; hospedagem e cotação formal permanecem a validar.

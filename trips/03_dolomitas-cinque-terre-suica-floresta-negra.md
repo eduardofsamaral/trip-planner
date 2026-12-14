@@ -233,6 +233,8 @@ Ortisei será tratada principalmente como base de passeios locais na região de 
 
 ### 9. Atrações por cidade ou região
 
+O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atrações destacadas. A prioridade é editorial e não equivale a reserva. Campos operacionais não presentes nas fontes atuais ficam identificados como pendentes; a fotografia não comprova horários, tarifas, acessibilidade ou condições de acesso.
+
 #### Ortisei e acesso a Seceda — Dolomitas
 
 ![Teleférico de Ortisei em direção a Seceda, nas Dolomitas](https://commons.wikimedia.org/wiki/Special:FilePath/Ortisei_-_Seceda.jpg?width=960)
@@ -240,6 +242,15 @@ Ortisei será tratada principalmente como base de passeios locais na região de 
 **Contexto:** Acesso por teleférico a uma das paisagens mais representativas da região; confirmar operação sazonal, clima e bilhetes.
 
 *Imagem da ligação de Ortisei com a área de Seceda, útil para reconhecer a logística de acesso à montanha — fotografia de Adert, [origem](https://commons.wikimedia.org/wiki/File:Ortisei_-_Seceda.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+> **Categoria:** Paisagem natural e acesso a mirantes alpinos.
+> **Prioridade:** **Imperdível** — principal experiência panorâmica da base de Ortisei e eixo dos dias de montanha.
+> **Localização:** estação inferior em Ortisei, Str. Val d'Anna 2; subida por Ortisei–Furnes e Furnes–Seceda.
+> **Duração e esforço:** estimar 2–4h no topo, além das filas/teleféricos; caminhada moderada nos caminhos panorâmicos, com altitude e exposição visual. Evitar bordas e extensões técnicas.
+> **Preço e estado:** referência publicada para 2026: €74 ida e volta; tarifa 2027 ainda não publicada. O passe Dolomiti Supersummer não cobre os dois teleféricos Ortisei–Furnes e Furnes–Seceda.
+> **Época e operação:** temporada de verão 2026 indicada de 22/05 a 02/11; operação e datas 2027 precisam ser reconfirmadas. Vento, tempestades, neve e visibilidade podem interromper o serviço.
+> **Acessibilidade/reserva/pagamento:** não há confirmação de acessibilidade integral das trilhas; compra online com seleção de período é oferecida para 2026. Confirmar regras de 2027.
+> **Fontes factuais:** [Seceda — horários e operação](https://www.seceda.it/en/summer.php); [loja oficial — bilhete ida e volta](https://seceda.axess.shop/en/Products/Tickets/Date/1161/851/4370); consulta em 13/12/2026.
 
 #### Duomo de Florença
 
@@ -249,6 +260,15 @@ Ortisei será tratada principalmente como base de passeios locais na região de 
 
 *O Duomo é a referência monumental da parada em Florença — fotografia de Adam63, [origem](https://commons.wikimedia.org/wiki/File:Duomo_-_Florence_-_Italy.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
 
+> **Categoria:** Patrimônio religioso, arquitetura e museu.
+> **Prioridade:** **Imperdível** — principal marco monumental da parada em Florença.
+> **Localização:** Piazza del Duomo, centro histórico de Firenze.
+> **Duração e esforço:** estimar 45–75 min para a catedral; 2–4h para o complexo com museu, batistério, campanário ou cúpula. A subida à cúpula e ao campanário exige escadas.
+> **Preço e estado:** entrada na catedral é gratuita; passes para os demais monumentos, na tabela oficial consultada, custam €15 (Ghiberti), €20 (Giotto) ou €30 (Brunelleschi). Valores sujeitos a atualização.
+> **Horário e reserva:** a catedral abre de segunda a sábado, 10h15–15h45; fecha aos domingos e feriados religiosos. A subida à cúpula exige horário reservado e ingresso nominal.
+> **Acessibilidade e vestimenta:** cúpula e campanário não são acessíveis a pessoas com mobilidade reduzida por causa das escadas; exige-se cobrir ombros e joelhos nos espaços religiosos.
+> **Fontes factuais:** [Opera del Duomo — visita, horários e custos](https://duomo.firenze.it/en/visit/plan-your-visit); [ingressos oficiais](https://duomo.firenze.it/en/713/tickets); consulta em 13/12/2026.
+
 #### Lago de Lucerna
 
 ![Vista do lago de Lucerna e das montanhas ao redor](https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Lucerne_in_Switzerland.jpg?width=960)
@@ -256,6 +276,15 @@ Ortisei será tratada principalmente como base de passeios locais na região de 
 **Contexto:** Paisagem lacustre da etapa suíça; a imagem mostra o lago no trajeto entre Lucerna e Engelberg, sem implicar que esse deslocamento esteja incluído no roteiro.
 
 *Paisagem do lago para contextualizar a etapa suíça — fotografia de ASaber91, [origem](https://commons.wikimedia.org/wiki/File:Lake_Lucerne_in_Switzerland.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+> **Categoria:** Paisagem natural, passeio urbano e orla lacustre.
+> **Prioridade:** **Recomendada** — oferece uma pausa cênica e fácil entre as visitas urbanas da etapa suíça.
+> **Localização:** promenade à beira do Lago de Lucerna; trechos centrais incluem Schweizerhofquai, Nationalquai e Kurplatz.
+> **Duração e esforço:** 45–60 min para o trecho estação–Hotel Seeburg, ou mais se houver paradas; percurso essencialmente plano e classificado como acessível para cadeira de rodas pela organização turística.
+> **Preço e estado:** acesso à promenade pública sem ingresso; barcos, museus, piscinas e outras atividades têm tarifas próprias.
+> **Época e operação:** passeio possível durante todo o ano; clima, vento e condições de inverno afetam o conforto. Concertos no pavilhão são sazonais e sujeitos ao tempo.
+> **Reserva/pagamento:** não necessários para caminhar na orla; cruzeiros e atrações associadas exigem consulta própria.
+> **Fonte factual:** [Luzern Tourismus — Lakeside Promenade](https://www.luzern.com/en/poi/lucerne-lakeside-promenade); consulta em 13/12/2026.
 
 
 
@@ -343,6 +372,8 @@ A crista de Seceda oferece vistas muito abertas e trechos visualmente expostos. 
 
 ### 10. Gastronomia e culinária local
 
+As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurante será separada e só será criada quando houver prova recente do item no menu e imagem pertinente com direitos de uso identificados.
+
 #### Trofie al pesto — Ligúria
 
 ![Trofie al pesto, prato típico da Ligúria](https://commons.wikimedia.org/wiki/Special:FilePath/Trofie_al_pesto.jpg?width=960)
@@ -350,6 +381,20 @@ A crista de Seceda oferece vistas muito abertas e trechos visualmente expostos. 
 **Contexto:** Massa curta servida com pesto genovês, especialidade regional associada à etapa de Cinque Terre.
 
 *Imagem ilustrativa de trofie com pesto genovês, especialidade regional associada à etapa de Cinque Terre — fotografia de Eluinie, [origem](https://commons.wikimedia.org/wiki/File:Trofie_al_pesto.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+**Nome e tipo:** trofie al pesto — massa curta e torcida com pesto genovês; especialidade regional da Ligúria.
+
+**Ingredientes tradicionais:** trofie de trigo, manjericão genovês, pinoli, alho, queijo (parmigiano e/ou pecorino) e azeite extravirgem; algumas versões incluem batata e vagem.
+
+**Preparo/sabor/textura:** pesto triturado em pilão, de aroma fresco e herbal; massa firme, molho cremoso e intenso.
+
+**Momento/sazonalidade:** almoço ou jantar; manjericão e produtos locais variam sazonalmente.
+
+**Alergênicos/cuidados:** glúten, pinoli/frutos secos e laticínios; confirmar receita e contaminação cruzada.
+
+**Onde provar:** restaurantes e trattorie da Ligúria/Cinque Terre; nenhum menu de estabelecimento específico confirmado. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** [Italia.it — Typical dishes in Liguria](https://www.italia.it/en/liguria/things-to-do/typical-food-and-dishes-in-liguria-italy).
 
 #### Bolo Floresta Negra
 
@@ -359,6 +404,20 @@ A crista de Seceda oferece vistas muito abertas e trechos visualmente expostos. 
 
 *Imagem ilustrativa do bolo Floresta Negra, doce associado à região alemã — fotografia de Burkhard Mücke, [origem](https://commons.wikimedia.org/wiki/File:Black_Forest_cake.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
+**Nome e tipo:** Schwarzwälder Kirschtorte — bolo Floresta Negra; sobremesa tradicional associada à região alemã de Schwarzwald.
+
+**Ingredientes tradicionais:** camadas de pão de ló de chocolate, cerejas, chantilly e Kirsch (destilado de cereja), com raspas de chocolate; receitas variam.
+
+**Preparo/sabor/textura:** camadas úmidas de chocolate e cereja com creme leve; perfil doce, frutado e levemente ácido.
+
+**Momento/sazonalidade:** sobremesa de confeitaria, disponível em diferentes épocas; cerejas frescas são sazonais, mas a receita pode usar conserva.
+
+**Alergênicos/cuidados:** glúten, leite, ovos; pode conter álcool e traços de frutos secos. Confirmar a receita.
+
+**Onde provar:** confeitarias da região da Floresta Negra; nenhum estabelecimento/menu específico confirmado. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** [Tourism Baden-Württemberg](https://www.tourism-bw.com/).
+
 
 
 - **Ortisei/Val Gardena e Dolomitas:** canederli/Knödel, speck do Tirol do Sul, schlutzkrapfen e strudel de maçã; cozinha de encontro entre tradições alpinas italianas, alemãs e ladinas. [Dolomiti Superski — South Tyrol](https://www.dolomitisuperski.com/dam/jcr%3A3517f437-3ba0-4f11-af6b-b44b8d11d80b/2026_Fact%20sheet%20South%20Tyrol_ENG.pdf).
@@ -367,6 +426,37 @@ A crista de Seceda oferece vistas muito abertas e trechos visualmente expostos. 
 - **Floresta Negra:** Schwarzwälder Kirschtorte (bolo Floresta Negra), Maultaschen, Spätzle e presunto da Floresta Negra; confirmar a versão regional no menu.
 - **Florença (parada em estudo):** ribollita, pappa al pomodoro, bistecca alla fiorentina e cantucci; manter como sugestões culinárias caso a parada seja confirmada.
 - **Nota prática:** em áreas alpinas, conferir dias de funcionamento de restaurantes fora da alta temporada e opções vegetarianas; menus podem variar por altitude, estação e operação de teleféricos.
+#### Auditoria das imagens de restaurantes e gastronomia
+
+As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou bebidas**, não fotografias de fachadas, interiores ou ambientes de restaurantes. Portanto, não devem ser usadas como imagem de um estabelecimento nem como prova de que ele serve o prato hoje. A avaliação por imagem é:
+
+| Imagem atual | O que representa | Decisão editorial |
+|---|---|---|
+| Trofie al pesto | Fotografia de prato; não identifica restaurante da Ligúria | Manter como imagem culinária |
+| Bolo Floresta Negra | Fotografia de sobremesa; não identifica confeitaria | Manter como imagem culinária |
+
+**Auditoria atualizada:** abaixo estão separados os estabelecimentos com menu comprovado. As fotografias incorporadas são de estabelecimentos identificados e têm licença aberta; quando a imagem oficial não possui licença de reutilização clara, o documento oferece o link para a página original, sem copiar a imagem.
+
+
+#### Estabelecimentos com menu identificado
+
+##### Ristorante da Luca — Vernazza, Cinque Terre
+**Fotografia do estabelecimento:** não incorporada. A página oficial contém imagens, mas não informa licença aberta de reutilização; o link oficial abaixo permite consultar a fotografia na fonte original.
+
+- **Especialidade confirmada:** trofie de massa fresca com pesto feito em casa; o menu oficial também lista pratos de peixe locais.
+- **Endereço:** Piazza Guglielmo Marconi, 16, Vernazza (SP).
+- **Horários publicados:** almoço e jantar, segunda a quinta e sábado/domingo, 12h–22h; fechado às sextas. A página informa reabertura em 01/03/2025; reconfirmar a operação para a data da viagem.
+- **Menu e fontes:** [menu oficial](https://ristorantelucavernazza.it/menu.php) e [contato/localização](https://ristorantelucavernazza.it/contatti.php), consulta em 13/12/2026.
+- **Imagem do estabelecimento:** a página oficial contém fotografias do restaurante, mas não foi localizada licença aberta para reprodução. Por isso, **não incorporar a imagem**; usar o link oficial para visualizar as fotografias.
+
+##### Café Schmidt — Freiburg im Breisgau
+![Fachada do Café Schmidt na Bertoldstraße, Freiburg](https://commons.wikimedia.org/wiki/Special:FilePath/Café_Schmidt_in_der_Freiburger_Bertoldstraße_19a-21.jpg?width=960)
+
+- **Especialidade confirmada:** Schwarzwälder Kirschtorte (bolo Floresta Negra); o próprio café apresenta a torta como destaque da casa.
+- **Endereço:** Bertoldstraße 19a, Freiburg im Breisgau.
+- **Horários publicados:** segunda a sábado, 9h–18h; confirmar antes da visita.
+- **Fonte do menu e dados do estabelecimento:** [Café Schmidt — site oficial](https://www.cafeschmidt.de/), consulta em 13/12/2026.
+- **Crédito da fotografia:** Andreas Schwarzkopf, 02/02/2020, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Café_Schmidt_in_der_Freiburger_Bertoldstraße_19a-21.jpg), CC BY-SA 4.0.
 
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
@@ -764,6 +854,7 @@ Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de plan
 ### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
 #### Histórico de alterações
+- **13/12/2026 — padronização visual das seções 9 e 10:** acrescentadas fichas editoriais às atrações ilustradas, fichas gastronômicas para os pratos fotografados e auditoria das imagens de estabelecimentos. Fotos de pratos foram explicitamente separadas de fotos de restaurantes; a imagem de tourtière foi retirada por não representar de forma comprovada o prato tradicional. Dados operacionais e menus não confirmados foram marcados como pendentes. Rotas, bases, noites e decisões preservadas.
 - **12/12/2026 — aplicação editorial da Skill 1.33:** separadas as seções de atrações por cidade/região e gastronomia; movida a classificação de acesso/excursões para depois delas; renumeradas as seções seguintes e atualizados os links principais. Rotas, bases, noites e decisões preservadas. Galerias de abertura e imagens de atrações e culinária foram atualizadas; créditos e licenças foram registrados.
 
 - **11/12/2026 — comparativo sazonal e refinamento do orçamento:** comparadas a primeira quinzena de setembro/2027 (principal) e a segunda metade de junho/2027 (alternativa). Setembro permanece preferencial; junho é viável com atenção à abertura escalonada dos lifts e às condições de trilha. Diferença financeira entre janelas não quantificável sem tarifas comparáveis; mantido o envelope de R$72.000–100.300 apenas como referência global de planejamento.

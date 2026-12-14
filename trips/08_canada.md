@@ -231,6 +231,8 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 
 ### 9. Atrações por cidade ou região
 
+O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atrações destacadas. A prioridade é editorial e não equivale a reserva. Campos operacionais não presentes nas fontes atuais ficam identificados como pendentes; a fotografia não comprova horários, tarifas, acessibilidade ou condições de acesso.
+
 #### Château Frontenac — Quebec City
 
 ![Château Frontenac visto das muralhas de Quebec City](https://commons.wikimedia.org/wiki/Special:FilePath/Chateau_Frontenac_seen_from_the_ramparts_of_Quebec_City.jpg?width=960)
@@ -238,6 +240,14 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 **Contexto:** Referência visual do centro histórico e do entorno das muralhas; integrar ao passeio a pé pela cidade alta e baixa.
 
 *O Château Frontenac domina a paisagem histórica de Quebec City — fotografia de Wilfredor, [origem](https://commons.wikimedia.org/wiki/File:Chateau_Frontenac_seen_from_the_ramparts_of_Quebec_City.jpg), licença CC0 1.0. Consulta: 12/12/2026.*
+
+> **Categoria:** Patrimônio arquitetônico, hotel histórico e marco urbano.
+> **Prioridade:** **Imperdível** — ícone visual de Quebec City e referência para explorar a cidade alta.
+> **Localização:** 1 Rue des Carrières, dentro das muralhas de Vieux-Québec, junto à Terrasse Dufferin.
+> **Duração e esforço:** 30–60 min para observar o exterior e a Terrasse Dufferin, integrados ao passeio pela cidade alta; calçamento e ladeiras podem exigir esforço moderado.
+> **Preço e estado:** exterior e mirantes públicos não exigem ingresso; acesso ao interior depende das áreas abertas ao público, consumo em restaurante/bar ou visita guiada contratada.
+> **Reserva e acesso:** para conhecer espaços internos, reservar restaurante ou experiência apropriada; não presumir circulação livre pelo hotel.
+> **Fonte factual:** [Fairmont — localização](https://www.fairmont.com/en/hotels/quebec-city/fairmont-le-chateau-frontenac/location-contact.html); [Visit Québec City — como visitar](https://www.quebec-cite.com/en/what-to-do-quebec-city/tour-chateau-frontenac); consulta em 13/12/2026.
 
 #### Parliament Hill — Ottawa
 
@@ -247,6 +257,15 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 
 *Parliament Hill é o principal conjunto monumental da etapa em Ottawa — fotografia de S Nameirakpam, [origem](https://commons.wikimedia.org/wiki/File:Parliament_Hill,_Ottawa,_Ontario.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
 
+> **Categoria:** Patrimônio cívico, arquitetura e instituições democráticas.
+> **Prioridade:** **Recomendada** — conjunto monumental da capital, com visitas guiadas gratuitas e valor histórico.
+> **Localização:** 111 Wellington Street, Parliament Hill, centro de Ottawa; o acesso de visitantes ocorre pelo Visitor Welcome Centre e entradas específicas de cada edifício.
+> **Duração e esforço:** 45–90 min para visita guiada, conforme edifício e exposição; reservar tempo adicional para controle de segurança.
+> **Preço e estado:** visitas guiadas publicadas como gratuitas; reserva online mostra disponibilidade em tempo real e também pode haver distribuição presencial por ordem de chegada.
+> **Horário e operação:** visitas dependem da atividade parlamentar. O Centre Block permanece em obras/fechado ao público; tours ocorrem no West Block, Senate of Canada Building e East Block, conforme programação.
+> **Acessibilidade e segurança:** o West Block foi reabilitado como espaço acessível; todos os visitantes passam por triagem de segurança.
+> **Fonte factual:** [Ottawa Tourism — tours gratuitos e programação](https://ottawatourism.ca/en/ottawa-insider/parliament-hill-free-tours-and-programming); consulta em 13/12/2026.
+
 #### Vieux-Port de Montreal
 
 ![Porto antigo de Montreal e a capela Notre-Dame-de-Bon-Secours](https://commons.wikimedia.org/wiki/Special:FilePath/Montreal_Old_Port.jpg?width=960)
@@ -254,6 +273,15 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 **Contexto:** Área histórica junto ao rio São Lourenço, com patrimônio e passeio urbano; combinar com a região antiga de Montreal.
 
 *O Vieux-Port ajuda a contextualizar a área histórica de Montreal — fotografia de Ab78651-11, [origem](https://commons.wikimedia.org/wiki/File:Montreal_Old_Port.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
+
+> **Categoria:** Espaço público histórico, lazer e cultura urbana.
+> **Prioridade:** **Recomendada** — conecta Vieux-Montréal ao rio São Lourenço e reúne atividades sazonais.
+> **Localização:** ao longo da Rue de la Commune, entre o rio São Lourenço e Old Montréal; acesso próximo às estações de metrô Champ-de-Mars e Place-d'Armes.
+> **Duração e esforço:** 1–2h para caminhar por um trecho e observar o porto; terreno predominantemente plano, com opções de bancos e áreas de descanso.
+> **Preço e estado:** entrada no espaço público gratuita; atrações específicas, cruzeiros, aluguel de bicicletas e atividades sazonais podem ser pagos.
+> **Horário e operação:** o local informa funcionamento das 6h à meia-noite; atividades variam conforme estação e clima.
+> **Acessibilidade/pagamento:** a circulação externa é ampla; regras e acessibilidade de cada atração devem ser verificadas separadamente. Não há pagamento para a caminhada pública.
+> **Fontes factuais:** [Old Port of Montréal — regras e horários](https://www.oldportofmontreal.com/qa-and-site-regulations); [Tourisme Montréal — Old Port](https://www.mtl.org/en/what-to-do/activities/quays-of-the-old-port-of-montreal); consulta em 13/12/2026.
 
 
 
@@ -298,6 +326,8 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 
 ### 10. Gastronomia e culinária local
 
+As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurante será separada e só será criada quando houver prova recente do item no menu e imagem pertinente com direitos de uso identificados.
+
 #### Poutine — Quebec
 
 ![Poutine clássica de Montreal](https://commons.wikimedia.org/wiki/Special:FilePath/MontrealPoutine.jpg?width=960)
@@ -306,13 +336,53 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 
 *Imagem ilustrativa de poutine fotografada em Montreal; a foto registra o prato no Patati Patata, mas não confirma oferta atual ou recomendação do estabelecimento — fotografia de Mike Schiraldi, [origem](https://commons.wikimedia.org/wiki/File:MontrealPoutine.jpg), licença CC BY-SA 2.5. Consulta: 12/12/2026.*
 
-#### Torta de carne franco-canadense
+**Nome e tipo:** poutine — batatas fritas cobertas com queijo em grãos e molho quente; especialidade associada a Quebec.
 
-![Torta de carne franco-canadense, imagem de referência](https://commons.wikimedia.org/wiki/Special:FilePath/Tourtiere_meat_pie.jpg?width=960)
+**Ingredientes tradicionais:** batata, queijo em grãos (cheese curds) e molho gravy; variações acrescentam carne, cogumelos ou outros ingredientes.
+
+**Preparo/sabor/textura:** batatas crocantes parcialmente amolecidas pelo molho, queijo que mantém textura elástica e molho salgado/saboroso.
+
+**Momento/sazonalidade:** refeição informal ou lanche, disponível durante o ano.
+
+**Alergênicos/cuidados:** leite; molho pode conter trigo/glúten e ingredientes de carne. Confirmar se o gravy é vegetariano e os alergênicos.
+
+**Onde provar:** Montreal e outras cidades de Quebec; a foto foi feita no Patati Patata, mas isso não confirma menu atual nem constitui recomendação do local. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** [Tourisme Montréal — Musts for foodies](https://www.mtl.org/en/experience/musts-for-foodies-visiting-montreal).
+
+#### Torta de carne franco-canadense
 
 **Contexto:** Imagem ilustrativa de torta de carne; a página de origem ressalva que a fotografia não representa uma tourtière tradicional específica.
 
-*Imagem ilustrativa de torta de carne franco-canadense; a própria página alerta que a fotografia não comprova que seja uma tourtière tradicional específica — fotografia de Oaktree b, [origem](https://commons.wikimedia.org/wiki/File:Tourtiere_meat_pie.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+**Nome e tipo:** tourtière — torta de carne tradicional de Quebec, com receitas familiares e regionais variadas.
+
+**Ingredientes tradicionais:** massa de trigo e recheio de carne (frequentemente porco, boi ou caça), cebola e especiarias; proporções e temperos variam conforme a região.
+
+**Preparo/sabor/textura:** recheio cozido e temperado dentro de massa assada; sabor salgado e aromático, textura de crosta firme e recheio macio.
+
+**Momento/sazonalidade:** associada a refeições familiares e festas de fim de ano, mas pode aparecer em restaurantes e padarias durante o ano.
+
+**Alergênicos/cuidados:** trigo/glúten; pode conter leite, ovos e diferentes carnes. Confirmar a receita.
+
+**Onde provar:** padarias e restaurantes de Quebec; nenhum estabelecimento/menu específico confirmado. A imagem atual foi retirada por não comprovar uma tourtière tradicional. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** [Bonjour Québec — Local flavours](https://www.bonjourquebec.com/en-ca/explore/experiences/local-flavours).
+
+**Imagem:** não utilizada — a fotografia anteriormente associada não comprovava representar uma tourtière tradicional específica. A ficha permanece textual até localizar imagem adequada com licença verificável.
+
+**Nome e tipo:** tourtière — torta de carne tradicional de Quebec, com receitas familiares e regionais variadas.
+
+**Ingredientes tradicionais:** massa de trigo e recheio de carne (frequentemente porco, boi ou caça), cebola e especiarias; proporções e temperos variam conforme a região.
+
+**Preparo/sabor/textura:** recheio cozido e temperado dentro de massa assada; sabor salgado e aromático, textura de crosta firme e recheio macio.
+
+**Momento/sazonalidade:** associada a refeições familiares e festas de fim de ano, mas pode aparecer em restaurantes e padarias durante o ano.
+
+**Alergênicos/cuidados:** trigo/glúten; pode conter leite, ovos e diferentes carnes. Confirmar a receita.
+
+**Onde provar:** padarias e restaurantes de Quebec; nenhum estabelecimento/menu específico confirmado. A imagem atual foi retirada por não comprovar uma tourtière tradicional. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** [Bonjour Québec — Local flavours](https://www.bonjourquebec.com/en-ca/explore/experiences/local-flavours).
 
 
 
@@ -322,6 +392,38 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 - **Toronto:** peameal bacon sandwich, butter tart e patties jamaicanos; poutine e bagels de Montreal são encontrados na cidade, mas não são originalmente torontonianos. [Toronto Tourism — Toronto classic foods](https://www.torontotourism.org/toronto-classic-foods/).
 - **Niagara Falls:** vinhos de Niagara, icewine e pratos com ingredientes locais; a degustação em vinícola é opcional e depende de agenda e transporte, sem estar incluída automaticamente no orçamento.
 - **Nota prática:** identificar alergênicos e ingredientes em menus; verificar se taxas e gorjetas estão incluídas no preço exibido e considerar impostos locais no orçamento.
+#### Auditoria das imagens de restaurantes e gastronomia
+
+As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou bebidas**, não fotografias de fachadas, interiores ou ambientes de restaurantes. Portanto, não devem ser usadas como imagem de um estabelecimento nem como prova de que ele serve o prato hoje. A avaliação por imagem é:
+
+| Imagem atual | O que representa | Decisão editorial |
+|---|---|---|
+| Poutine | Fotografia de um prato feita no Patati Patata, em Montreal; não mostra o estabelecimento nem confirma menu atual | Manter apenas como fotografia do prato; retirar qualquer leitura de recomendação ou confirmação atual do restaurante |
+| Tourtière | A própria descrição da origem alerta que a foto não representa necessariamente uma tourtière tradicional | Retirar a foto desta ficha específica; manter a ficha textual até localizar imagem adequada |
+
+**Auditoria atualizada:** abaixo estão separados os estabelecimentos com menu comprovado. As fotografias incorporadas são de estabelecimentos identificados e têm licença aberta; quando a imagem oficial não possui licença de reutilização clara, o documento oferece o link para a página original, sem copiar a imagem.
+
+
+#### Estabelecimentos com menu identificado
+
+##### La Banquise — Montreal
+![Fachada do restaurante La Banquise, Montreal](https://commons.wikimedia.org/wiki/Special:FilePath/LaBanquise.jpg?width=960)
+
+- **Especialidade confirmada:** poutine; Tourisme Montréal informa que o restaurante oferece diversas variações do prato.
+- **Endereço:** 994 Rachel Street East, Montréal, Québec.
+- **Horário publicado:** funcionamento 24 horas, todos os dias, segundo Tourisme Montréal; reconfirmar antes da viagem.
+- **Faixa de preço:** $ (classificação geral publicada pelo órgão de turismo; não é preço de um prato específico).
+- **Fonte:** [Tourisme Montréal — La Banquise](https://www.mtl.org/en/what-to-do/food/la-banquise), consulta em 13/12/2026.
+- **Crédito da fotografia:** Andy Liang, 30/08/2008, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LaBanquise.jpg), CC BY-SA 2.0. Fotografia histórica do estabelecimento.
+
+##### Aux Anciens Canadiens — Quebec City
+![Interior do restaurante Aux Anciens Canadiens, Quebec City](https://commons.wikimedia.org/wiki/Special:FilePath/Aux_Anciens_Canadiens_interior_2026.jpg?width=960)
+
+- **Prato confirmado:** tourtière du Lac-Saint-Jean com carnes de caça; a oferta aparece no menu oficial de especiais.
+- **Endereço:** 34 Rue Saint-Louis, Québec, QC.
+- **Horário publicado:** diariamente, 12h–21h.
+- **Fontes:** [menu oficial](https://auxancienscanadiens.qc.ca/menu-formule.htm) e [ficha turística de Québec City](https://www.quebec-cite.com/en/businesses/aux-anciens-canadiens), consulta em 13/12/2026.
+- **Crédito da fotografia:** Canmenwalker, 2026, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aux_Anciens_Canadiens_interior_2026.jpg), CC BY 4.0.
 
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
@@ -715,6 +817,7 @@ A tabela de noites é a referência para a contagem: Montreal 4 + Quebec City 4 
 ### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
 #### Histórico de alterações
+- **13/12/2026 — padronização visual das seções 9 e 10:** acrescentadas fichas editoriais às atrações ilustradas, fichas gastronômicas para os pratos fotografados e auditoria das imagens de estabelecimentos. Fotos de pratos foram explicitamente separadas de fotos de restaurantes; a imagem de tourtière foi retirada por não representar de forma comprovada o prato tradicional. Dados operacionais e menus não confirmados foram marcados como pendentes. Rotas, bases, noites e decisões preservadas.
 - **12/12/2026 — aplicação editorial da Skill 1.33:** separadas as seções de atrações por cidade/região e gastronomia; movida a classificação de acesso/excursões para depois delas; renumeradas as seções seguintes e atualizados os links principais. Rotas, bases, noites e decisões preservadas. Galerias de abertura e imagens de atrações e culinária foram atualizadas; créditos e licenças foram registrados.
 **11/12/2026 — refinamento inicial:** o esboço de 7–12 dias foi desenvolvido em uma proposta de 9 noites no Canadá, com 4 noites em Montreal, 4 em Quebec City e 1 noite final em Montreal para proteger o voo de retorno por YUL. Mantida a decisão anterior de incluir as duas cidades na mesma viagem. Acrescentados bate-voltas viáveis, atrações, classificação de acesso A–E, roteiro diário, comparação sazonal, transporte ferroviário e urbano, análise preliminar de voos, documentação canadense para brasileiros, segurança, contatos de emergência, mapas, fontes e pendências. Outono/2027 foi indicado como hipótese de trabalho, não como decisão confirmada. Nenhuma passagem, hospedagem ou excursão foi reservada.
 

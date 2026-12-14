@@ -267,6 +267,8 @@ Os tempos abaixo são estimativas por sentido desde a hospedagem, incluindo aces
 
 ### 9. Atrações por cidade ou região
 
+O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atrações destacadas. A prioridade é editorial e não equivale a reserva. Campos operacionais não presentes nas fontes atuais ficam identificados como pendentes; a fotografia não comprova horários, tarifas, acessibilidade ou condições de acesso.
+
 #### Índice de cidades e regiões
 
 - [Marrakech](#marrakech)
@@ -312,16 +314,43 @@ As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do d
 #### Marrakech e o circuito do Saara
 ![Pátio e arquitetura do Palácio Bahia, em Marrakech](https://commons.wikimedia.org/wiki/Special:FilePath/Bahia_Palace_001.jpg?width=960)
 
+> **Categoria:** Patrimônio histórico, arquitetura e jardins.
+> **Prioridade:** **Imperdível** — conjunto palaciano de grande relevância para compreender a arquitetura residencial marroquina do século XIX.
+> **Localização:** Riad Zitoun el Jdid, Medina de Marrakech.
+> **Duração e esforço:** estimar 1–1h30; percurso por pátios, salas e jardins, com caminhada leve e algumas áreas irregulares.
+> **Preço e estado:** tarifa oficial para adulto estrangeiro publicada em 100 MAD; valor sujeito a alteração.
+> **Horário e reserva:** bilheteria oficial informa 9h–17h; ingresso adquirido pelo portal oficial do Ministério da Cultura. Reconfirmar funcionamento antes da visita.
+> **Acessibilidade:** o portal informa gratuidade para pessoas com mobilidade reduzida, mas não descreve o percurso; confirmar condições diretamente.
+> **Fonte factual:** [Ministério da Cultura de Marrocos — Bahia Palace](https://e-services.minculture.gov.ma/en/tickets/palais-bahia); consulta em 13/12/2026.
+
 **Contexto:** Conjunto palaciano de pátios e arquitetura marroquina, uma das visitas centrais da cidade; conferir horários e eventuais restrições.
 
 #### Dunas de Erg Chebbi — Saara
 
 ![Dunas de Erg Chebbi, próximas a Merzouga](https://commons.wikimedia.org/wiki/Special:FilePath/Erg_Chebbi.jpg?width=960)
 
+> **Categoria:** Paisagem desértica, natureza e experiência cultural.
+> **Prioridade:** **Imperdível** — principal experiência de dunas do Saara nesta rota, distinta da paisagem árida de Agafay.
+> **Localização:** Erg Chebbi, junto a Merzouga, região de Drâa-Tafilalet.
+> **Duração e esforço:** visita integrada ao circuito compartilhado de quatro dias; deslocamento em veículo e atividade opcional em dromedário ou a pé. Caminhada sobre areia fofa e exposição ao sol exigem esforço moderado.
+> **Preço e estado:** não há tarifa única de entrada para as dunas; o custo depende do operador, acampamento, transporte e atividades incluídas.
+> **Época e operação:** evitar calor extremo do verão; primavera e outono são janelas geralmente mais confortáveis. Vento, tempestades de areia e temperaturas noturnas podem alterar a experiência.
+> **Reserva e segurança:** contratar operador com itinerário, tipo de veículo, alojamento, refeições, banheiro e política de clima claramente descritos. Não realizar deslocamentos isolados nas dunas.
+> **Fonte factual:** informações operacionais e logística devem ser confirmadas com o operador selecionado; não existe bilhete único oficial para a área de dunas.
+
 **Contexto:** Paisagem desértica da etapa compartilhada do Saara; a experiência depende do operador, do clima e do itinerário final do circuito.
 
 #### Fez, Meknes e Volubilis
 ![Vista da medina histórica de Fez](https://commons.wikimedia.org/wiki/Special:FilePath/Medina_of_Fez.jpg?width=960)
+
+> **Categoria:** Patrimônio urbano, medina histórica e cultura artesanal.
+> **Prioridade:** **Imperdível** — núcleo histórico de Fez, com grande densidade de arquitetura, comércio tradicional e ofícios.
+> **Localização:** Fez el-Bali, cidade antiga de Fez; acesso por portões históricos e entradas de bairros, não por uma única bilheteria.
+> **Duração e esforço:** estimar 2–4h para um percurso orientado; ruas estreitas, piso irregular, aclives e grande densidade de pedestres tornam o esforço moderado.
+> **Preço e estado:** circulação nas ruas públicas sem ingresso geral; madraças, museus e monumentos específicos podem cobrar entrada.
+> **Horário e reserva:** a medina é área urbana habitada, sem horário único; horários dos monumentos são independentes. Guia local é recomendável para navegação, mas não obrigatório para caminhar.
+> **Acessibilidade:** acesso limitado em trechos estreitos, escadarias e piso irregular; não presumir percurso acessível para cadeira de rodas.
+> **Fonte factual:** [UNESCO — Medina of Fez](https://whc.unesco.org/en/list/170/); consulta em 13/12/2026.
 
 **Contexto:** Centro histórico de grande densidade cultural e artesanal; explorar com orientação e atenção à navegação pelas ruas estreitas.
 
@@ -329,22 +358,58 @@ As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do d
 
 ![Paisagem urbana de Meknes](https://commons.wikimedia.org/wiki/Special:FilePath/Meknes_City.jpg?width=960)
 
+> **Categoria:** Patrimônio urbano e arquitetura histórica.
+> **Prioridade:** **Recomendada** — complemento relevante à visita de Fez, com Bab Mansour, Place el-Hedim e legado imperial.
+> **Localização:** centro histórico de Meknes, em torno da Place el-Hedim e da Bab Mansour.
+> **Duração e esforço:** estimar 1h30–2h30 para a praça, portões e ruas centrais; caminhada urbana leve a moderada.
+> **Preço e estado:** circulação no centro histórico e na praça sem ingresso geral; monumentos e museus específicos podem ter tarifa própria.
+> **Horário e reserva:** área urbana aberta; confirmar individualmente horários de monumentos e eventuais obras.
+> **Acessibilidade:** pavimentação histórica e áreas de pedestres podem ser irregulares; acessibilidade detalhada não confirmada.
+> **Fonte factual:** [Visit Meknes — informação turística regional](https://visit-meknes.com/en/); consulta em 13/12/2026.
+
 **Contexto:** Etapa patrimonial que pode complementar a visita a Fez, conforme o tempo e o transporte disponível.
 
 #### Sítio arqueológico de Volubilis
 
 ![Ruínas romanas de Volubilis, destino do bate-volta desde Fez](https://commons.wikimedia.org/wiki/Special:FilePath/Archaeological_site_Volubilis_in_Morocco.jpg?width=960)
 
+> **Categoria:** Patrimônio arqueológico romano e sítio UNESCO.
+> **Prioridade:** **Imperdível** — um dos principais sítios arqueológicos do país e bate-volta prioritário desde Fez.
+> **Localização:** próximo a Moulay Idriss Zerhoun, cerca de 28 km de Meknes; acesso rodoviário, sem estação ferroviária junto à entrada.
+> **Duração e esforço:** estimar 1h30–2h30 para o circuito principal; área ampla ao ar livre, com pouca sombra e terreno irregular.
+> **Preço e estado:** tarifa oficial para adulto estrangeiro publicada em 100 MAD; preço sujeito a atualização.
+> **Horário e reserva:** portal do Ministério da Cultura informa 9h–17h. Bilhete pode ser comprado no canal oficial; reconfirmar regras e horário para a data.
+> **Acessibilidade:** a informação oficial não detalha o percurso; fontes operacionais indicam acessibilidade parcial. Não presumir acesso a todas as ruínas.
+> **Fonte factual:** [Ministério da Cultura — Volubilis](https://e-services.minculture.gov.ma/en/tickets/site-archeologique-de-volubilis); [MoroccoMuseum — informação prática e acessibilidade](https://www.moroccomuseum.com/en/guides-inspirations/volubilis-acces-horaires-tarifs); consulta em 13/12/2026.
+
 **Contexto:** Ruínas romanas previstas como bate-volta desde Fez; confirmar transporte, tempo de visita e condições de exposição ao sol.
 
 #### Rabat e Casablanca
 ![Kasbah dos Oudaias, em Rabat](https://commons.wikimedia.org/wiki/Special:FilePath/Morocco_-_Kasbah_of_the_Udayas.jpg?width=960)
+
+> **Categoria:** Patrimônio histórico, arquitetura defensiva e mirantes.
+> **Prioridade:** **Recomendada** — conjunto fortificado com ruas brancas e azuis, jardim andaluz e vistas para o estuário do Bouregreg.
+> **Localização:** margem esquerda do rio Bouregreg, Rabat; aproximadamente 15 min a pé do centro segundo o turismo local.
+> **Duração e esforço:** estimar 1–1h30 para ruas e mirantes; piso irregular e pequenas ladeiras, esforço baixo a moderado.
+> **Preço e estado:** a circulação pela kasbah não tem tarifa geral identificada; o Museu Nacional da Joalheria dentro do conjunto cobra ingresso próprio (adulto estrangeiro 60 MAD, conforme a Fundação Nacional dos Museus).
+> **Horário e operação:** Visit Rabat informa 9h–20h diariamente; o museu tem horário próprio e fecha às terças.
+> **Acessibilidade:** ruas estreitas e pavimento irregular; acessibilidade integral não confirmada.
+> **Fontes factuais:** [Visit Rabat — Kasbah of the Oudaias](https://www.visitrabat.com/en/lieux/the-kasbah-of-the-oudaias/); [Fondation Nationale des Musées — Oudayas](https://www.fnm.ma/museums/39); consulta em 13/12/2026.
 
 **Contexto:** Bairro histórico fortificado com vistas para o Atlântico; visita de ritmo tranquilo integrada ao centro de Rabat.
 
 #### Mesquita Hassan II — Casablanca
 
 ![Área externa da Mesquita Hassan II, em Casablanca](https://commons.wikimedia.org/wiki/Special:FilePath/The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg?width=960)
+
+> **Categoria:** Patrimônio religioso, arquitetura monumental e visita guiada.
+> **Prioridade:** **Imperdível** — marco arquitetônico de Casablanca e uma das maiores mesquitas do mundo.
+> **Localização:** Boulevard de la Corniche, área de Sidi Belyout, Casablanca.
+> **Duração e esforço:** estimar 1h–1h30 para a visita guiada; percurso em grupo por salas e áreas internas.
+> **Preço e estado:** bilhete adulto estrangeiro publicado em 140 MAD; valores sujeitos a alteração.
+> **Horário e reserva:** visitas guiadas em horários fixos; a Fundação publica sessões matinais e vespertinas que variam conforme estação e sexta-feira. Comprar/confirmar no canal oficial antes de ir.
+> **Acessibilidade e vestimenta:** usar roupa que cubra ombros, peito e joelhos; seguir as instruções da equipe e retirar os sapatos quando solicitado. Acessibilidade do percurso completo não foi confirmada.
+> **Fonte factual:** [Fundação da Mesquita Hassan II — visitas guiadas, horários e preços](https://www.fmh2.ma/en/mosque/visits/paid-guided-tour); consulta em 13/12/2026.
 
 **Contexto:** Principal visita monumental de Casablanca; verificar antecipadamente horários e condições para visitas guiadas ao interior.
 
@@ -361,6 +426,8 @@ As imagens não foram alteradas. CC BY requer atribuição; CC BY-SA também exi
 
 ### 10. Gastronomia e culinária local
 
+As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurante será separada e só será criada quando houver prova recente do item no menu e imagem pertinente com direitos de uso identificados.
+
 #### Tajine
 
 ![Tajine marroquino servido em recipiente tradicional](https://commons.wikimedia.org/wiki/Special:FilePath/Tajine.JPG?width=960)
@@ -368,6 +435,20 @@ As imagens não foram alteradas. CC BY requer atribuição; CC BY-SA também exi
 **Contexto:** Preparação cozida lentamente em recipiente tradicional; ingredientes e acompanhamentos variam por região e estabelecimento.
 
 *Imagem ilustrativa de tajine; ingredientes, acompanhamentos e temperos variam por região e estabelecimento. Fotografia de Anvar11, [origem](https://commons.wikimedia.org/wiki/File:Tajine.JPG), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
+
+**Nome e tipo:** tajine — nome do recipiente de barro com tampa cônica e, por extensão, das preparações cozidas nele; especialidade marroquina com variações regionais.
+
+**Ingredientes tradicionais:** cordeiro, frango ou peixe, vegetais, azeitonas, limão em conserva, ameixas ou damascos e especiarias, conforme a receita.
+
+**Preparo/sabor/textura:** cozimento lento em recipiente fechado, que concentra os sucos; textura macia e molho aromático. Não existe uma única receita de tajine.
+
+**Momento/sazonalidade:** almoço ou jantar, ao longo do ano; ingredientes acompanham a estação.
+
+**Alergênicos/cuidados:** possíveis frutos secos, gergelim, laticínios ou glúten em acompanhamentos; confirmar composição.
+
+**Onde provar:** restaurantes marroquinos e casas tradicionais; nenhum menu de estabelecimento específico confirmado. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** [Visit Morocco — Food & Drinks](https://www.visitmorocco.com/en/travel-info/food-drinks).
 
 #### Chá marroquino de hortelã
 
@@ -377,6 +458,20 @@ As imagens não foram alteradas. CC BY requer atribuição; CC BY-SA também exi
 
 *Imagem ilustrativa do chá de hortelã, associado à hospitalidade e ao convívio no Marrocos. Fotografia de Tola Akindipe, [origem](https://commons.wikimedia.org/wiki/File:Moroccan_Mint_Tea.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
+**Nome e tipo:** atay b’nana — chá verde com hortelã, bebida de hospitalidade e convívio no Marrocos.
+
+**Ingredientes tradicionais:** chá verde (frequentemente gunpowder), folhas de hortelã, água e açúcar; proporções variam por casa e região.
+
+**Preparo/sabor/textura:** infusão servida quente, frequentemente vertida de certa altura para formar espuma; sabor herbal, adstringente e muitas vezes doce.
+
+**Momento/sazonalidade:** consumido ao longo do dia e oferecido a visitantes; não depende de estação específica.
+
+**Alergênicos/cuidados:** a receita simples não costuma incluir alergênicos prioritários, mas confirmar misturas, ervas adicionais e utensílios em caso de sensibilidade.
+
+**Onde provar:** cafés, restaurantes, riads e casas de chá; nenhum estabelecimento/menu específico confirmado. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** [Visit Morocco — Food & Drinks](https://www.visitmorocco.com/en/travel-info/food-drinks).
+
 
 
 - **Marrakech:** tanjia marrakchia (carne cozida lentamente em recipiente de barro), tajine, pastilla, harira e chá de hortelã; tanjia é uma especialidade especialmente associada a Marrakech. [Visit Morocco — Food & Drinks](https://www.visitmorocco.com/en/travel-info/food-drinks).
@@ -385,6 +480,29 @@ As imagens não foram alteradas. CC BY requer atribuição; CC BY-SA também exi
 - **Rabat:** r’fissa (frango com lentilhas e msemen), tajine de peixe e saladas marroquinas; a r’fissa é uma especialidade tradicional associada a Casablanca e também encontrada em outras cidades. [Visit Morocco — Food & Drinks](https://www.visitmorocco.com/en/travel-info/food-drinks).
 - **Casablanca:** r’fissa, peixe e frutos do mar, tajines e pastelaria marroquina; confirmar no menu de cada estabelecimento.
 - **Nota prática:** perguntar sobre amendoim, frutos secos, gergelim e laticínios em doces e molhos; confirmar água engarrafada e ingredientes com o operador do Saara. Cuscuz é tradicionalmente servido em muitas casas às sextas-feiras, mas a oferta diária varia.
+#### Auditoria das imagens de restaurantes e gastronomia
+
+As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou bebidas**, não fotografias de fachadas, interiores ou ambientes de restaurantes. Portanto, não devem ser usadas como imagem de um estabelecimento nem como prova de que ele serve o prato hoje. A avaliação por imagem é:
+
+| Imagem atual | O que representa | Decisão editorial |
+|---|---|---|
+| Tajine | Fotografia de preparação/prato em recipiente tradicional; não identifica restaurante | Manter como imagem do prato |
+| Chá de hortelã | Fotografia da bebida; não identifica café ou restaurante | Manter como imagem da bebida |
+
+**Auditoria atualizada:** abaixo estão separados os estabelecimentos com menu comprovado. As fotografias incorporadas são de estabelecimentos identificados e têm licença aberta; quando a imagem oficial não possui licença de reutilização clara, o documento oferece o link para a página original, sem copiar a imagem.
+
+
+#### Estabelecimentos com menu identificado
+
+##### Restaurant Argana — Jemaa el-Fna, Marrakech
+![Restaurante Argana na praça Jemaa el-Fna, Marrakech](https://commons.wikimedia.org/wiki/Special:FilePath/Marrakech_Restaurant_Argana.jpg?width=960)
+
+- **Pratos confirmados no menu:** tajines de frango, kefta, cordeiro e carne bovina; também tanjia marrakchia.
+- **Endereço:** Place Jamaa El Fna, Marrakech.
+- **Horários publicados:** diariamente, 8h–23h.
+- **Preços publicados no menu online:** tajines de 70 a 110 MAD conforme a versão; tanjia marrakchia 150 MAD. Valores sujeitos a alteração e confirmação presencial.
+- **Fontes:** [menu oficial](https://www.restaurantargana.com/menu.html) e [informações do restaurante](https://www.restaurantargana.com/), consulta em 13/12/2026.
+- **Crédito da fotografia:** Manuel Heinemann, 13/03/2010, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marrakech_Restaurant_Argana.jpg), CC BY-SA 3.0 (também publicada sob GFDL 1.2+). Imagem de arquivo; não garante que a fachada permaneça igual.
 
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
@@ -796,6 +914,7 @@ As referências de passagens (KAYAK/Trip.com), excursão, ingressos e câmbio fo
 ### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
 #### Histórico de alterações
+- **13/12/2026 — padronização visual das seções 9 e 10:** acrescentadas fichas editoriais às atrações ilustradas, fichas gastronômicas para os pratos fotografados e auditoria das imagens de estabelecimentos. Fotos de pratos foram explicitamente separadas de fotos de restaurantes; a imagem de tourtière foi retirada por não representar de forma comprovada o prato tradicional. Dados operacionais e menus não confirmados foram marcados como pendentes. Rotas, bases, noites e decisões preservadas.
 - **12/12/2026 — aplicação editorial da Skill 1.33:** separadas as seções de atrações por cidade/região e gastronomia; movida a classificação de acesso/excursões para depois delas; renumeradas as seções seguintes e atualizados os links principais. Rotas, bases, noites e decisões preservadas. Galerias de abertura e imagens de atrações e culinária foram atualizadas; créditos e licenças foram registrados.
 
 **12/12/2026 — decisão de duração em Fez:** fixadas 4 noites em Fez; saída para Rabat no Dia 12. Eliminada a alternativa de quinta noite, mantendo 13 noites no destino e 10 noites de hospedagem fora do pacote. A provisão de hospedagem continua preliminar e deverá ser reconfirmada com opções reais; nenhuma cidade ou atração foi adicionada ou removida.
