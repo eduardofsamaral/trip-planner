@@ -392,7 +392,13 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <article class="experience-card" markdown="1">
 
 ##### Vale dos Reis e Templo de Hatshepsut
-- **Imagem:** não incorporada; a licença da fotografia selecionada não foi confirmada para reutilização.
+![Panorama do Vale dos Reis, em Luxor](https://commons.wikimedia.org/wiki/Special:FilePath/Valley_of_the_Kings_%289794989453%29.jpg?width=960)
+
+<small>Foto: Gary Todd, Wikimedia Commons, CC0 1.0 — [origem](https://commons.wikimedia.org/wiki/File:Valley_of_the_Kings_(9794989453).jpg). A imagem mostra a paisagem da necrópole; não substitui uma fotografia do interior das tumbas.</small>
+
+![Templo funerário de Hatshepsut em Deir el-Bahari](https://commons.wikimedia.org/wiki/Special:FilePath/Hatshepsut%27s_Temple_at_Deir-el-Bahri%2C_Egypt_%284058027679%29.jpg?width=960)
+
+<small>Foto: David Berkowitz, Wikimedia Commons, CC BY 2.0 — [origem](https://commons.wikimedia.org/wiki/File:Hatshepsut%27s_Temple_at_Deir-el-Bahri,_Egypt_(4058027679).jpg).</small>
 - **Prioridade:** imperdível — necrópole real e templo funerário na margem oeste.
 - **Contexto histórico:** o Vale dos Reis foi necrópole de faraós do Novo Reino; tumbas escavadas na rocha preservam corredores decorados com textos e imagens funerárias. Hatshepsut construiu um templo em terraços junto aos penhascos de Deir el-Bahari, associado à legitimação de seu reinado.
 - **O que observar:** comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e respeitar limites de lotação e fotografia. No templo, observar a composição em terraços e o cenário natural.
@@ -550,7 +556,9 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 <article class="experience-card" markdown="1">
 
 ##### Karkadeh (كركديه)
-- **Imagem:** não incorporada nesta revisão; não foi localizada fotografia com licença aberta confirmada.
+![Chá de karkadeh (hibisco)](https://commons.wikimedia.org/wiki/Special:FilePath/Karkade_tea_202406.jpg?width=960)
+
+<small>Foto: Steven Sun, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Karkade_tea_202406.jpg).</small>
 - **Relação e contexto:** infusão muito difundida no Egito, frequentemente associada à hospitalidade e servida quente ou fria.
 - **Composição:** hibisco seco em infusão; pode vir adoçado. Perguntar se é preparado na hora e se contém açúcar.
 - **Onde procurar:** cafés e restaurantes núbios em Aswan; oferta específica a confirmar.
