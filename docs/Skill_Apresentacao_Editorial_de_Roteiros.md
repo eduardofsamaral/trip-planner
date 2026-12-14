@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 1.1  
+**Versão:** 1.2  
 **Projeto:** Planejador de Viagens  
 **Escopo:** arquitetura da informação, hierarquia editorial, componentes de apresentação, navegação e experiência de leitura dos roteiros e da página inicial.
 
@@ -409,20 +409,33 @@ O conjunto de campos a seguir é uma proposta de contrato de dados para a implem
 |---|---|---|
 | `trip_id` | Identificador interno | Não destacar visualmente |
 | `trip_name` | Nome editorial | Obrigatório |
-| `region` | Região geográfica | Usar vocabulário controlado |
-| `countries` | Países do roteiro | Listar apenas países efetivamente incluídos |
+| `region` | Macrorregião geográfica principal | Usar vocabulário controlado definido nesta seção |
+| `countries` | Países do roteiro | Lista de nomes de países efetivamente incluídos, na ordem geográfica do percurso |
 | `status` | Estado da viagem | Fonte oficial no próprio arquivo; usar vocabulário normalizado |
-| `season` | Época ou janela | Omitir ou deixar nulo quando indefinida |
+| `season` | Janela principal recomendada | Registrar apenas a janela principal; alternativas permanecem descritas no conteúdo. Omitir quando indefinida |
 | `duration_nights` | Total de noites de hospedagem | Não confundir com duração porta a porta |
-| `duration_days` | Duração total porta a porta | Contar dias corridos desde a saída até o retorno, incluindo voos e deslocamentos |
-| `start_city` | Cidade de início da viagem | Metadado operacional; não exibir inicialmente na home ou nos cartões |
-| `end_city` | Cidade de término da viagem | Metadado operacional; não exibir inicialmente na home ou nos cartões |
+| `duration_days` | Duração total porta a porta | Inteiro de dias corridos desde a saída até o retorno, incluindo voos e deslocamentos; nunca pode exceder 30 |
+| `start_city` | Cidade de início da viagem completa | Considerar o início porta a porta; no padrão atual, Recife. Metadado interno, não exibir inicialmente |
+| `end_city` | Cidade de término da viagem completa | Considerar o retorno porta a porta; no padrão atual, Recife. Metadado interno, não exibir inicialmente |
 | `cover_image` | Imagem de capa | Somente caminho/URL validado |
 | `cover_alt` | Texto alternativo | Descrever a imagem |
 | `cover_credit` | Crédito da imagem | Identificar autor ou titular quando conhecido |
 | `cover_source` | Origem da imagem | URL ou referência verificável |
 | `cover_license` | Licença/condição de uso | Registrar a licença ou condição conhecida; não presumir autorização |
 | `summary` | Resumo editorial | Curto, factual e atualizado |
+
+#### Vocabulário e tipos
+
+- `region` usa uma macrorregião principal: `África`, `América Central e Caribe`, `América do Norte`, `América do Sul`, `Ásia`, `Europa`, `Oceania` ou `Multirregional`. A região deve representar a geografia predominante; `countries` identifica os países concretos.
+- `countries` é uma lista estruturada de strings, não uma frase separada por vírgulas.
+- `status` é uma das chaves definidas na seção 8.2.
+- `duration_nights` e `duration_days` são inteiros positivos. O primeiro conta noites de hospedagem; o segundo conta dias corridos porta a porta.
+- `start_city` e `end_city` devem ser informados em conjunto e representam os extremos da viagem completa, não a primeira e a última cidade turística. No padrão atual, ambos são Recife.
+- `cover_image` exige `cover_alt`, `cover_credit`, `cover_source` e `cover_license`. A URL da imagem e a página de origem devem ser verificáveis.
+- `season` representa a janela principal recomendada. Períodos alternativos e suas ressalvas continuam no conteúdo do roteiro.
+- Campos opcionais sem valor devem ser omitidos, não preenchidos com estimativas ou textos provisórios.
+
+O parser do repositório mantém `trip_id` e `trip_name` como obrigatórios, aceita os demais campos de forma gradual e valida tipos, valores conhecidos, estado e limite de duração. O front matter usa strings entre aspas duplas, inteiros e listas inline; os arquivos antigos com apenas os dois campos obrigatórios continuam válidos durante a migração.
 
 Os campos não devem ser preenchidos em massa antes de validar a fonte de cada valor e o comportamento do gerador da home.
 
@@ -448,13 +461,14 @@ A transição dos estados existentes no Atlas para os metadados individuais deve
 
 ### 8.3 Índice de completude documental
 
-A completude documental é um indicador independente do estado da viagem. Pode ser exibida na home como apoio à leitura do catálogo, desde que sua metodologia seja explícita e calculada automaticamente a partir de critérios documentais consistentes.
+A completude documental é um indicador independente do estado da viagem. O repositório já possui um gerador que avalia dez critérios estruturais nos arquivos individuais, atribui um ponto por critério e classifica as faixas como inicial (0–4), parcial (5–7) e avançado (8–10). A home pode reutilizar esse resultado, sem criar uma segunda pontuação ou duplicar a metodologia.
 
 - O indicador mede presença e organização de conteúdo, não qualidade, viabilidade, aprovação, reserva ou prontidão real para viajar.
 - Não usar a completude para determinar ou alterar `status`.
 - Exibir escala, legenda ou explicação acessível; não apresentar uma pontuação sem contexto.
 - Se a pontuação não estiver disponível ou validada, omitir o indicador em vez de estimar.
 - Preservar a metodologia técnica no gerador e nos testes do projeto.
+- Não criar um campo manual `completeness` no front matter: a pontuação é derivada do conteúdo e deve continuar sendo calculada pelo gerador.
 
 ### 8.4 Campos ausentes e inconsistências
 
@@ -607,6 +621,7 @@ Não aplicar uma migração em massa de metadados antes de validar o contrato de
 
 - **1.0 — 14/12/2026:** criação da Skill; definida a direção híbrida editorial com navegação funcional; estabelecida a hierarquia visual com nome da viagem como protagonista e ID como identificador técnico; definidos arquitetura da home, componentes editoriais, apresentação por estágio, metadados conceituais, responsividade, acessibilidade, processo de manutenção e piloto Adriático e Bálcãs Ocidentais.
 - **1.1 — 14/12/2026:** definida a alternativa B, com metadados individuais como fonte oficial dos estados e da apresentação; revisada a função da home como principal interface de descoberta; estabelecida nova taxonomia de estados; separadas apresentação editorial e metodologia de planejamento; preservados os quatro blocos dos roteiros; incluídos `start_city`, `end_city`, `duration_days` e metadados de crédito/licença de capa; definido o índice de completude como indicador independente do estado; acrescentados requisitos de contagem, estado vazio e limpeza de filtros.
+- **1.2 — 14/12/2026:** validado o contrato de metadados com o roteiro 14; definidos vocabulário de macrorregiões, tipos e semântica dos campos; estabelecida compatibilidade gradual com roteiros ainda sem metadados; ajustado o parser e acrescentados testes de validação; confirmada a reutilização do gerador atual de completude, sem campo manual duplicado.
 
 ---
 
