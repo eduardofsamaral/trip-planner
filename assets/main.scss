@@ -176,25 +176,33 @@ img { border-radius: 12px; }
 .experience-card__intro p:first-child { margin-bottom: .65rem; }
 .experience-card__lead { padding: .7rem 1rem; border-left: 4px solid var(--atlas-accent); border-radius: 0 9px 9px 0; background: var(--atlas-soft, rgba(120,120,100,.07)); font-weight: 600; }
 .experience-card__stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .7rem; margin: 1.25rem 0; }
-.experience-card__stat { position: relative; display: grid; align-content: start; gap: .24rem; min-width: 0; min-height: 108px; padding: .9rem 3.2rem .9rem 1rem; border: 1px solid var(--atlas-accent); border-radius: 12px; background: var(--atlas-card); }
-.experience-card__stat > img.experience-card__stat-icon {
-  position: absolute;
-  top: .9rem;
-  right: .9rem;
+.experience-card__stat { display: grid; align-content: start; gap: .24rem; min-width: 0; min-height: 108px; padding: .9rem 1rem; border: 1px solid var(--atlas-accent); border-radius: 12px; background: var(--atlas-card); }
+.experience-card__stat-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  min-width: 0;
+}
+.experience-card__stat-heading > span {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+.experience-card__stat img.experience-card__stat-icon {
+  position: static;
   display: block;
+  flex: 0 0 24px;
   width: 24px !important;
   height: 24px !important;
   max-width: 24px !important;
   max-height: 24px !important;
   margin: 0 !important;
   padding: 0;
-  float: none !important;
   object-fit: contain;
-  object-position: right center;
   border: 0;
   border-radius: 0;
 }
-.experience-card__stat span { color: var(--atlas-muted); font-size: .7rem; font-weight: 750; text-transform: uppercase; letter-spacing: .065em; }
+.experience-card__stat-heading > span { color: var(--atlas-muted); font-size: .7rem; font-weight: 750; text-transform: uppercase; letter-spacing: .065em; }
 .experience-card__stat strong { font-family: Georgia, "Times New Roman", serif; font-size: 1.22rem; line-height: 1.25; }
 .experience-card__stat small { color: var(--atlas-muted); font-size: .74rem; line-height: 1.4; }
 .experience-card__stat strong { color: var(--atlas-accent-dark, var(--atlas-accent)); }
