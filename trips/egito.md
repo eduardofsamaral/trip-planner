@@ -254,21 +254,21 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
   <span class="experience-card__priority">Imperdível</span>
 </header>
 
-<div class="experience-card__hero">
-  <figure class="experience-card__photo">
-    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/GizaPyramids.jpg?width=1200" alt="As pirâmides de Quéops, Quéfren e Miquerinos no planalto de Gizé" loading="lazy">
-    <figcaption>Foto: Abhishek Vijay, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:GizaPyramids.jpg">origem</a>.</figcaption>
-  </figure>
-  <div class="experience-card__intro">
-    <p>Gizé é a grande necrópole real da IV Dinastia. O conjunto reúne as pirâmides de Quéops, Quéfren e Miquerinos, templos associados aos complexos funerários, mastabas de integrantes da elite e a Grande Esfinge. Não é apenas um conjunto de monumentos isolados: a implantação no planalto revela a organização de uma paisagem funerária ligada à realeza.</p>
-    <p class="experience-card__lead"><strong>O essencial:</strong> observar como as três pirâmides, os templos e a Esfinge formam um mesmo território cerimonial e funerário — uma leitura que a visita externa já permite fazer muito bem.</p>
-  </div>
+<div class="experience-card__intro">
+  <p>Gizé é a grande necrópole real da IV Dinastia. O conjunto reúne as pirâmides de Quéops, Quéfren e Miquerinos, templos associados aos complexos funerários, mastabas de integrantes da elite e a Grande Esfinge. Não é apenas um conjunto de monumentos isolados: a implantação no planalto revela a organização de uma paisagem funerária ligada à realeza.</p>
+  <p class="experience-card__lead"><strong>O essencial:</strong> observar como as três pirâmides, os templos e a Esfinge formam um mesmo território cerimonial e funerário — uma leitura que a visita externa já permite fazer muito bem.</p>
 </div>
 
+<figure class="experience-card__photo experience-card__photo--wide">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/GizaPyramids.jpg?width=1600" alt="As pirâmides de Quéops, Quéfren e Miquerinos no planalto de Gizé" loading="lazy">
+  <figcaption>Foto: Abhishek Vijay, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:GizaPyramids.jpg">origem</a>.</figcaption>
+</figure>
+
 <div class="experience-card__stats" aria-label="Resumo da visita">
-  <div class="experience-card__stat"><span>Tempo no sítio</span><strong>3–5 h</strong><small>Sem contar trânsito e transfer</small></div>
+  <div class="experience-card__stat"><span>Duração estimada</span><strong>3–5 h</strong><small>Sem contar trânsito e transfer</small></div>
   <div class="experience-card__stat"><span>Esforço físico</span><strong>Exigente</strong><small>Areia, desníveis, sol e caminhadas</small></div>
-  <div class="experience-card__stat"><span>Melhor janela</span><strong>Na abertura</strong><small>Março–início de abril; evitar o calor do meio do dia</small></div>
+  <div class="experience-card__stat"><span>Quando visitar</span><strong>Na abertura</strong><small>Preferir manhã cedo; março–início de abril tende a ser mais ameno que o verão</small></div>
+  <div class="experience-card__stat experience-card__stat--price"><span>Preço de entrada</span><strong>EGP 700</strong><small>Adulto estrangeiro; acesso geral ao planalto. Quéops: + EGP 1.000 (opcional)</small></div>
 </div>
 
 <div class="experience-card__details">
@@ -284,14 +284,14 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
   </section>
   <section class="experience-card__detail">
     <h6>Acesso, ingressos e custo</h6>
-    <p>A referência consultada na tabela ministerial é EGP 700 por adulto estrangeiro para a necrópole e EGP 1.000 adicionais para entrar na Pirâmide de Quéops. Valores sujeitos a alteração: confirmar tarifa, portão, horário e inclusões na tabela oficial e no canal de venda antes da visita. Não presumir que transporte, guia, passeio de camelo/cavalo ou serviços de terceiros estejam incluídos.</p>
+    <p>Para visitantes estrangeiros, a tabela oficial consultada indica EGP 700 para a entrada geral na necrópole e EGP 1.000 adicionais para entrar na Pirâmide de Quéops. O bilhete geral não cobre a entrada no interior das pirâmides. Tarifas e regras podem mudar; confirmar novamente no portal oficial antes da viagem. Não presumir que transporte, guia, passeio de camelo/cavalo ou serviços de terceiros estejam incluídos.</p>
     <p>A visita à Esfinge deve ser planejada dentro do acesso regular ao sítio e das regras vigentes; não interpretar referências a visitas privadas fora do horário como autorização de acesso independente.</p>
   </section>
   <section class="experience-card__detail">
     <h6>Conforto e cuidados</h6>
     <p>Chegar na abertura, levar água, proteção solar, chapéu e calçado fechado ou firme para areia e piso irregular. Combinar previamente o portão de saída e o transfer de retorno. Evitar aceitar ajuda, transporte ou passeio não solicitado; confirmar preço total, duração, rota e ponto de retorno antes de contratar qualquer serviço.</p>
   </section>
-  <section class="experience-card__detail experience-card__detail--tip">
+  <section class="experience-card__detail">
     <h6>Como encaixar no roteiro</h6>
     <p>Tratar Gizé como um bloco próprio de meio dia prolongado. O Grande Museu Egípcio fica próximo e pode ser combinado no mesmo dia apenas se a visita ao planalto terminar sem atrasos e houver energia para mais algumas horas de museu; para uma experiência menos corrida, reservar o GEM em outro período. O trânsito entre hospedagem, sítio e museu deve entrar no cálculo.</p>
   </section>
