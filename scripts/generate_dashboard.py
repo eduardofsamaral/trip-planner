@@ -15,7 +15,7 @@ EXPECTED_IDS = [f"{number:02d}" for number in range(1, 15)]
 COLORS = {"avancado": "#287A5B", "parcial": "#B7791F", "inicial": "#64748B"}
 LABELS = {"avancado": "Avançado", "parcial": "Parcial", "inicial": "Inicial"}
 GROUP_LABELS = {"avancado": "Refinamento avançado", "parcial": "Refinamento parcial", "inicial": "Etapa inicial"}
-REQUIRED_METADATA_FIELDS = {"trip_id", "trip_name"}
+REQUIRED_METADATA_FIELDS = {"id", "name"}
 OPTIONAL_METADATA_FIELDS = {
     "region", "countries", "status", "season", "duration_nights", "duration_days",
     "start_city", "end_city", "cover_image", "cover_alt", "cover_credit",
@@ -30,7 +30,7 @@ VALID_STATUSES = {
     "reservada", "em_andamento", "concluida", "cancelada",
 }
 TEXT_METADATA_FIELDS = {
-    "trip_name", "region", "status", "season", "start_city", "end_city",
+    "name", "region", "status", "season", "start_city", "end_city",
     "cover_image", "cover_alt", "cover_credit", "cover_source",
     "cover_license", "summary",
 }
@@ -87,9 +87,9 @@ def parse_frontmatter(content):
     missing = REQUIRED_METADATA_FIELDS - values.keys()
     if missing:
         raise ValueError("campos obrigatórios ausentes: " + ", ".join(sorted(missing)))
-    if not isinstance(values["trip_id"], str) or not re.fullmatch(r"\d{2}", values["trip_id"]):
-        raise ValueError("trip_id deve ser uma string com exatamente dois dígitos")
-    if not isinstance(values["trip_name"], str) or not values["trip_name"].strip():
+    if not isinstance(values["id"], str) or not re.fullmatch(r"\d{2}", values["id"]):
+        raise ValueError("id deve ser uma string com exatamente dois dígitos")
+    if not isinstance(values["name"], str) or not values["name"].strip():
         raise ValueError("trip_name não pode ficar vazio")
 
     for key in TEXT_METADATA_FIELDS & values.keys():
@@ -199,15 +199,15 @@ def load_trips(root=ROOT):
             metadata, markdown = parse_frontmatter(path.read_text(encoding="utf-8"))
         except ValueError as exc:
             raise ValueError(f"{path.relative_to(root)}: {exc}") from exc
-        trip_id = metadata["trip_id"]
+        trip_id = metadata["id"]
         if trip_id in seen:
-            raise ValueError(f"trip_id duplicado: {trip_id}")
+            raise ValueError(f"id duplicado: {trip_id}")
         seen.add(trip_id)
         checks = evaluate_criteria(markdown)
         score = sum(checks.values())
         seasonal_eligible = seasonal_comparison_eligible(checks)
         trips.append({
-            "id": trip_id, "name": metadata["trip_name"],
+            "id": trip_id, "name": metadata["name"],
             "file": str(path.relative_to(root)), "metadata": metadata, "checks": checks,
             "score": score, "level": classify_score(score),
             "seasonal_eligible": seasonal_eligible,
