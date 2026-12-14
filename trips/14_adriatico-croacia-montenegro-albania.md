@@ -444,9 +444,23 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 | Ćevapi | Fotografia de prato balcânico; não identifica cidade ou restaurante específico | Manter como imagem regional, sem atribuição exclusiva |
 | Risoto negro | Fotografia do prato; não identifica restaurante nem confirma receita de um estabelecimento | Manter como imagem culinária |
 
-**Estabelecimentos:** esta versão não inclui fotografias de restaurantes porque ainda não há, para os locais citados, uma combinação validada de estabelecimento específico, evidência recente do prato no menu e imagem com licença/condição de uso clara. Quando a fonte oficial tiver fotografia, mas os direitos de reprodução não estiverem claros, manteremos link para a página e não copiaremos a imagem. Nenhuma sugestão equivale a reserva.
+**Auditoria atualizada:** abaixo estão separados os estabelecimentos com menu comprovado. As fotografias incorporadas são de estabelecimentos identificados e têm licença aberta; quando a imagem oficial não possui licença de reutilização clara, o documento oferece o link para a página original, sem copiar a imagem.
 
-### 11. Atrações por modalidade de acesso e excursões específicas
+#
+
+#### Estabelecimentos com menu identificado
+
+##### Siana Restaurant — SIA Split Hotel, Split
+<text-placeholder />
+
+- **Prato confirmado:** black risotto com Pecorino Romano e tentáculos de polvo; o menu publicado em 2025 lista o prato por €21.
+- **Endereço:** Poljička cesta 26E, Split, Croácia.
+- **Horários publicados:** café da manhã/brunch 7h–13h; brunch/almoço 13h–15h; jantar às sextas até 22h. O horário de jantar nos demais dias não está claramente publicado na página consultada.
+- **Reserva/contato:** +385 99 227 9567; info@siasplithotel.hr.
+- **Fontes:** [menu oficial em PDF](https://siasplithotel.hr/wp-content/uploads/2025/08/SIANA-LUNCH-and-DINNER-English-and-Croatian-MENU.pdf) e [página oficial do restaurante](https://siasplithotel.hr/restaurant/), consulta em 13/12/2026.
+- **Imagem do estabelecimento:** a página oficial apresenta fotografias do restaurante, mas não informa licença aberta de reprodução. Não copiar a imagem; [abrir a página oficial com fotografias](https://siasplithotel.hr/restaurant/).
+
+## 11. Atrações por modalidade de acesso e excursões específicas
 
 #### Atrações por modalidade de acesso e excursões específicas
 
