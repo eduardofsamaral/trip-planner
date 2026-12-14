@@ -946,7 +946,7 @@ Controle interno de cobertura fotográfica. “Imagem individual” significa qu
 | Restaurante | Sofra Restaurant & Café | Sem imagem individual | Candidato encontrado em página editorial, mas licença não identificada; não incorporar |
 | Restaurante | Nubian Dreams Restaurant & Café | Sem imagem individual | Candidato de fotografia na página Tripadvisor; licença de reutilização não identificada; não incorporar |
 
-**Pendências prioritárias:** uma atração sem foto (Vale dos Reis e Hatshepsut), duas fichas gastronômicas sem foto (culinária núbia já tem imagem regional, Karkadeh) e dois restaurantes sem fotografia reutilizável. A fotografia de restaurante deve mostrar o próprio estabelecimento; imagem de comida ou de ambiente genérico não substitui essa evidência.
+**Pendências prioritárias:** uma atração sem foto (Vale dos Reis e Hatshepsut), uma ficha gastronômica sem foto (Karkadeh) e dois restaurantes sem fotografia reutilizável. A fotografia de restaurante deve mostrar o próprio estabelecimento; imagem de comida ou de ambiente genérico não substitui essa evidência.
 
 **Candidatos pesquisados, ainda não incorporados:** Saqqara — [Richard Mortel, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Step_Pyramid_of_Djoser,_ca._2700_BCE;_Saqqara.jpg); Cidadela — [imagem na Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A-_%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A.jpg) — confirmar licença na página antes de uso. Não incorporar imagens de resultados editoriais, Pinterest ou Tripadvisor sem licença explícita.
 
