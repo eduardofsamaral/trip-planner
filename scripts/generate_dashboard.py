@@ -100,9 +100,9 @@ def parse_frontmatter(content):
     missing = REQUIRED_METADATA_FIELDS - values.keys()
     if missing:
         raise ValueError("campos obrigatórios ausentes: " + ", ".join(sorted(missing)))
-    if not isinstance(values["number"], str) or not re.fullmatch(r"\d{2}", values["id"]):
+    if not isinstance(values["number"], str) or not re.fullmatch(r"\d{2}", values["number"]):
         raise ValueError("number deve ser uma string com exatamente dois dígitos")
-    if not isinstance(values["title"], str) or not values["name"].strip():
+    if not isinstance(values["title"], str) or not values["title"].strip():
         raise ValueError("title não pode ficar vazio")
 
     for key in TEXT_METADATA_FIELDS & values.keys():
