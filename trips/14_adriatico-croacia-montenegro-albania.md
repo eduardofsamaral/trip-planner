@@ -1,6 +1,6 @@
 ---
-trip_id: "14"
-trip_name: "Adriático e Bálcãs Ocidentais — Albânia, Montenegro, Croácia, Eslovênia e Veneza"
+id: "14"
+name: "Adriático e Bálcãs Ocidentais — Albânia, Montenegro, Croácia, Eslovênia e Veneza"
 region: "Europa"
 countries: ["Albânia", "Montenegro", "Croácia", "Eslovênia", "Itália"]
 status: "em_planejamento"
