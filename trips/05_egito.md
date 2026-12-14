@@ -19,7 +19,7 @@ trip_name: "Egito"
 - **Janela principal:** março–abril de 2027; datas representativas 15–30/03/2027, não datas finais aprovadas.
 - **Duração de referência:** 16 dias porta a porta e 13 noites.
 - **Bases:** Cairo/Gizé → Luxor → Aswan → Cairo; Abu Simbel pode substituir uma noite de Aswan por pernoite opcional.
-- **Orçamento vigente:** R$ 37.200–54.000 para duas pessoas, estimativa para cenário sem pernoite em Abu Simbel; a variante com pernoite exige recálculo.
+- **Orçamento de referência:** R$ 37.200–54.000 para duas pessoas, estimativa preservada do cenário anterior sem pernoite em Abu Simbel; a logística-base precisa ser reconciliada e a variante com pernoite exige recálculo.
 - **Decisões preservadas:** Egito independente da Turquia e de Marrocos; nenhuma reserva ou alteração estrutural de rota aprovada.
 
 ## Sumário
@@ -83,7 +83,7 @@ trip_name: "Egito"
 
 **Janela principal:** março–abril de 2027; datas representativas de 15–30/03/2027, não aprovadas como datas finais.
 
-**Duração e custo:** 16 dias porta a porta, 13 noites; R$ 37.200–54.000 para duas pessoas no cenário orçamentário sem pernoite em Abu Simbel. A variante com pernoite ainda não foi orçada.
+**Duração e custo:** 16 dias porta a porta, 13 noites; referência de R$ 37.200–54.000 para duas pessoas, ainda não validada para a logística final. A variante com pernoite não foi orçada.
 
 **Viabilidade preliminar:** viável em duração; operação pendente de confirmar voos internacionais/domésticos, trem Luxor–Aswan, bilhetes ferroviários, excursões e logística de Abu Simbel.
 
@@ -114,6 +114,20 @@ A janela principal será tratada como março até o início de abril, privilegia
 
 **Recomendação sazonal:** manter março–abril como principal, mas, se houver flexibilidade dentro da janela, preferir a segunda metade de março e evitar concentrar muitos sítios ao ar livre no sul durante a segunda metade de abril. Não é uma garantia de clima; médias históricas não são previsão para 2027.
 
+
+
+#### Janelas sazonais das atrações prioritárias
+
+| Região/atração | Janela geralmente mais confortável | Período menos favorável / cuidado |
+|---|---|---|
+| Cairo/Gizé e Saqqara | Outubro–março; visitas externas cedo | Abril avançado e verão, sobretudo ao meio-dia, por calor e poeira |
+| GEM e museus do Cairo | Visita possível durante todo o ano; boa alternativa nas horas mais quentes | Confirmar sessões, horários e feriados; não há período climático de fechamento identificado |
+| Karnak, Luxor e margem oeste | Novembro–março; início da manhã | Abril avançado a setembro, pelo calor intenso em áreas abertas |
+| Philae, Aswan | Novembro–março; manhã ou fim da tarde | Abril avançado e verão, pela exposição solar |
+| Abu Simbel | Novembro–março; chegada cedo | Abril avançado a setembro, pelo calor e longa exposição no percurso |
+
+As janelas são orientações climáticas baseadas em normais e não garantem condições no dia. Funcionamento, acessos e horários precisam ser confirmados para 2027. O comparativo completo entre março–abril e outubro–novembro, incluindo orçamento de escopo idêntico, está na seção 15.
+
 Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2010, compiladas e atualizadas em 02/12/2026: https://egypttravel.com/weather/ ; comparação de normais 1991–2020: https://www.vaderetravel.com/journal/best-time-to-visit-egypt-cairo-luxor
 
 ### 4. Viabilidade, rota e duração
@@ -124,7 +138,7 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 
 ### 5. Orçamento resumido e custo-benefício
 
-**Orçamento-base vigente para duas pessoas:** **R$ 37.200–54.000**, com contingência de 10%, para 16 dias porta a porta e 13 noites, no cenário sem pernoite em Abu Simbel. A faixa inclui voos, hospedagem, transporte, atrações/guias, seguro, vistos e despesas diversas, conforme seção 14. A meta intermediária de trabalho indicada é cerca de R$ 45.000 para o casal. Não usar esta faixa para o cenário com pernoite em Abu Simbel sem recalcular.
+**Orçamento de referência preservado para duas pessoas (ainda não validado para a logística final):** **R$ 37.200–54.000**, com contingência de 10%, para 16 dias porta a porta e 13 noites, no cenário orçamentário anterior sem pernoite em Abu Simbel. A faixa inclui voos, hospedagem, transporte, atrações/guias, seguro, vistos e despesas diversas, conforme seção 15. A meta intermediária de trabalho indicada é cerca de R$ 45.000 para o casal. Não usar esta faixa para o cenário com pernoite em Abu Simbel sem recalcular.
 
 ### 6. Rota detalhada e sequência geográfica
 
@@ -171,8 +185,6 @@ O orçamento atual pressupõe quarto duplo confortável, com banheiro privativo 
 - Se as opções que cumprirem os requisitos excederem a provisão de hospedagem, revisar o orçamento; não reduzir privacidade, segurança ou localização prática para preservar artificialmente a faixa atual.
 
 **Pendência:** ainda não há shortlist de hotéis nem cotação por endereço. Antes de reservar, comparar pelo menos duas opções adequadas em cada base, com total para as noites previstas e avaliações recentes. Se Abu Simbel passar a ter pernoite, orçar essa noite e recalcular o total de hospedagem e alimentação.
-
-### 8. Bate-voltas por cidade-base
 
 ### 8. Bate-voltas por cidade-base
 Os tempos são estimativas por sentido, da hospedagem até a entrada/área de visita, e variam com trânsito, pontos de controle, permissões locais e operador contratado. No Egito, confirmar a operação e as instruções de segurança imediatamente antes de cada excursão.
@@ -382,8 +394,6 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 **Fontes de contexto:** [Experience Egypt — culinária egípcia](https://www.experienceegypt.eg/files/Nile%20Valley-Eng.pdf); [EgyptTravel — pratos e cozinhas regionais](https://egypttravel.com/dining/); [Egyptian Streets — história do Abou Tarek](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/). Consulta: 13/12/2026.
 
 ### 11. Atrações por modalidade de acesso e excursões específicas
-
-### 9. Atrações por modalidade de acesso e excursões específicas
 Classificação aplicada apenas às atrações deste roteiro: **A** — transporte público e caminhada; **B** — transporte público com conexão ou último trecho local; **C** — excursão recomendada, mas não obrigatória; **D** — serviço especializado praticamente necessário; **E** — operação sazonal, clima, reserva ou horário condicionante. A classificação não substitui a validação de horários e segurança.
 
 | Base / atração | Classe | Acesso autônomo | Excursão ou serviço | Tempo útil e observações | Pendências |
@@ -402,9 +412,9 @@ Classificação aplicada apenas às atrações deste roteiro: **A** — transpor
 
 ## Bloco C — Transformar em roteiro executável
 
-### 11. Roteiro diário de referência
+### 12. Roteiro diário de referência
 
-### 12. Roteiro diário de referência — 16 dias
+#### Distribuição diária — 16 dias
 | Dia | Base | Plano |
 |---|---|---|
 | 1 | Em trânsito | Saída de Recife |
@@ -418,8 +428,8 @@ Classificação aplicada apenas às atrações deste roteiro: **A** — transpor
 | 9 | Luxor | Vale dos Reis, Hatshepsut e Colossos de Memnon |
 | 10 | Aswan | Deslocamento para Aswan |
 | 11 | Aswan | Philae, passeio pelo Nilo e centro |
-| 12 | Aswan → Abu Simbel | Opção terrestre com pernoite, preferencial se o transporte e a visita couberem no fluxo; alternativa aérea condicional |
-| 13 | Abu Simbel → Aswan | Visita conforme horário de funcionamento e retorno a Aswan; manter o restante do dia sem excursão adicional |
+| 12 | Aswan | Cenário-base: visita aérea de ida e volta a Abu Simbel apenas se houver operação confirmada; caso contrário, dia livre em Aswan. Variante opcional: deslocamento terrestre e pernoite em Abu Simbel, substituindo uma noite de Aswan |
+| 13 | Aswan / Abu Simbel → Aswan | No cenário-base, dia livre em Aswan. Na variante com pernoite, retorno de Abu Simbel a Aswan; não programar excursão adicional |
 | 14 | Cairo ou trânsito | Retorno e conexão |
 | 15 | Em trânsito | Voo de retorno |
 | 16 | Recife | Chegada conforme malha aérea |
@@ -435,8 +445,6 @@ Os mapas representam os grupos efetivamente considerados. São referências visu
 
 
 ### 14. Transportes internacionais e internos
-
-### 13. Transportes internacionais e internos
 
 #### Transporte detalhado — aeroportos, cidades e atrações
 A combinação mais prática para este roteiro é usar **voo doméstico nos trechos longos Cairo–Luxor e Aswan–Cairo, trem ou transfer rodoviário entre Luxor e Aswan, e excursão/transfer organizado para Abu Simbel**. Os tempos abaixo são estimativas de planejamento, não horários confirmados; verificar operação, preço, segurança e disponibilidade para as datas escolhidas.
@@ -518,14 +526,14 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 
 **Canais para reconferir antes de reservar:** [Egyptian National Railways](https://enr.gov.eg/), [portal de reservas ENR](https://obs.enr.gov.eg/o-city/obs/enr/railway/en/home), [Abela Trains — sleeper train](https://abelatrains.com/), [Seat 61 — referência sobre trens Cairo–Luxor–Aswan](https://www.seat61.com/cairo-to-luxor-and-aswan-by-sleeper-train.htm). As referências de terceiros servem para planejamento; prevalecem horários, regras e instruções oficiais vigentes.
 
-### 14. Orçamento detalhado e premissas
+### 15. Orçamento detalhado e premissas
 
-### 15. Orçamento individual — Egito
+#### Orçamento individual — Egito
 <badge>Estimativa modelada — não é cotação</badge>
 
-**Escopo do orçamento atualmente modelado:** duas pessoas, quarto duplo, padrão confortável (hotéis de categoria intermediária/4 estrelas bem avaliados, banheiro privativo e ar-condicionado; sem resorts de luxo), 16 dias porta a porta, 13 noites de hospedagem no cenário anterior sem pernoite em Abu Simbel (Cairo/Gizé, incluindo a noite de retorno; Luxor; Aswan), bagagem despachada quando necessária, refeições regulares, atrações principais, excursão compartilhada rodoviária a Abu Simbel no mesmo dia e seguro. Origem e retorno Recife (REC). **Este valor não representa o custo da alternativa do calendário com pernoite em Abu Simbel**; se essa alternativa for escolhida, substituir uma noite de Aswan pela noite em Abu Simbel e recalcular hospedagem, alimentação e transporte.
+**Escopo do orçamento atualmente modelado:** duas pessoas, quarto duplo, padrão confortável (hotéis de categoria intermediária/4 estrelas bem avaliados, banheiro privativo e ar-condicionado; sem resorts de luxo), 16 dias porta a porta, 13 noites de hospedagem no cenário anterior sem pernoite em Abu Simbel (Cairo/Gizé, incluindo a noite de retorno; Luxor; Aswan), bagagem despachada quando necessária, refeições regulares, atrações principais, visita a Abu Simbel modelada no cenário anterior sem pernoite e seguro. **A premissa rodoviária de ida e volta no mesmo dia foi posteriormente considerada incompatível com o limite de bate-volta; portanto, o orçamento deve ser tratado como referência histórica, não como custo validado do roteiro executável.** Origem e retorno Recife (REC). **Este valor não representa o custo da alternativa do calendário com pernoite em Abu Simbel**; se essa alternativa for escolhida, substituir uma noite de Aswan pela noite em Abu Simbel e recalcular hospedagem, alimentação e transporte.
 
-**Ressalva logística:** esta estimativa foi modelada antes da revisão da classificação de Abu Simbel e ainda incorpora uma excursão compartilhada rodoviária no mesmo dia. Não representa o custo de uma pernoite em Abu Simbel. Se a opção terrestre for aprovada e couber no fluxo, recalcular hospedagem (substituição de uma noite de Aswan, sem aumento automático de noites), transporte de ida e volta, alimentação e eventuais voos. Se a opção não couber sem alongar ou prejudicar a sequência, mantê-la como extensão opcional fora do orçamento-base.
+**Ressalva logística:** esta estimativa foi modelada antes da revisão da classificação de Abu Simbel e ainda incorpora uma excursão compartilhada rodoviária no mesmo dia, modalidade que não atende ao limite de até 3 horas por sentido. Não representa o custo de uma pernoite em Abu Simbel nem deve ser usada como custo final da logística executável. Se a opção terrestre for aprovada e couber no fluxo, recalcular hospedagem (substituição de uma noite de Aswan, sem aumento automático de noites), transporte de ida e volta, alimentação e eventuais voos. Se a opção não couber sem alongar ou prejudicar a sequência, mantê-la como extensão opcional fora do orçamento-base.
 
 **Referências de preço consultadas em 11/12/2026:**
 - KAYAK indica voos REC–CAI de ida e volta normalmente entre R$ 7.012 e R$ 8.745 por pessoa para buscas com partida em abril nos últimos 12 meses; uma oferta recente foi inferior, mas sujeita a disponibilidade. Para 2027, a faixa internacional abaixo é uma provisão ampliada, não uma tarifa disponível: https://www.kayak.com.br/voos/Recife-Guararapes-Intl-REC/Cairo-CAI
@@ -554,6 +562,39 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 | **Equivalente por pessoa** | **R$ 18.600–27.000** | Compartilhando quarto e despesas previstas. |
 
 **Meta de planejamento sugerida:** reservar mentalmente cerca de R$ 45 mil para o casal como ponto médio de trabalho, sem tratá-lo como orçamento aprovado ou limite de gasto. O valor real dependerá principalmente das passagens internacionais, da categoria/localização dos hotéis e dos voos domésticos.
+
+#### Comparativo sazonal — período principal x alternativo
+
+**Alternativa comparada:** outubro–novembro de 2027, com datas representativas de 01–16/11/2027 (16 dias porta a porta). O escopo é idêntico ao cenário principal: duas pessoas, 13 noites, mesmas cidades, atrações, conforto, bagagem, categorias e contingência. A alternativa não altera a escolha principal.
+
+| Fator | Principal — março–abril/2027 | Alternativo — outubro–novembro/2027 |
+|---|---|---|
+| Cairo | Março em torno de 23/12 °C; abril 28/15 °C. Boa janela para cidade, museus e Gizé; abril já é quente à tarde. | Outubro 30/19 °C; novembro 25/15 °C. Novembro é mais ameno; outubro ainda quente. |
+| Luxor | Março perto de 30/12 °C; abril 35/17 °C. Março é mais confortável; abril exige visitas muito cedo. | Outubro perto de 35/18 °C; novembro 29/12 °C. Novembro favorece os templos e a margem oeste; outubro continua quente. |
+| Aswan e Abu Simbel | Março perto de 29/15 °C; abril 35/20 °C. Melhor concentrar Abu Simbel e passeios externos em março/início de abril. | Outubro perto de 36/21 °C; novembro 29/16 °C. Novembro oferece condições mais confortáveis; outubro é a parte mais quente da alternativa. |
+| Chuva, poeira e vento | Chuva muito rara no sul; episódios de Khamsin/poeira podem ocorrer em março–abril e afetar conforto/visibilidade. | Chuva também muito rara no sul; menor preocupação com Khamsin que na primavera, mas poeira e vento continuam possíveis. |
+| Luz do dia | Dias em crescimento; boa janela para visitas cedo e fim de tarde. | Dias encurtando, mas ainda há tempo adequado para visitas; organizar a margem oeste e Abu Simbel com saídas cedo. |
+| Lotação e preços | Período turístico ativo, com demanda internacional; não é baixa temporada. | A temporada turística de inverno começa a ganhar força. Novembro tende a ter maior procura e hospedagem mais cara do que outubro. |
+| Transportes e funcionamento | Voos domésticos, trens e excursões operam ao longo do ano, mas horários de 2027 ainda não foram publicados. Poeira/vento pode exigir flexibilidade. | Mesma estrutura de transportes; clima de novembro costuma favorecer passeios longos. Não há base para prometer maior frequência ou confiabilidade. |
+| Risco principal | Calor crescente em abril e episódios de Khamsin. | Calor ainda elevado em outubro; maior procura e custo em novembro. |
+
+**Orçamento comparável modelado para o casal:**
+
+| Categoria | Principal — mar/abr 2027 | Alternativo — out/nov 2027 |
+|---|---:|---:|
+| Passagens internacionais | R$ 14.000–18.000 | R$ 14.500–19.000 |
+| Hospedagem (13 noites) | R$ 5.900–8.900 | R$ 6.200–9.400 |
+| Transporte interno | R$ 4.500–7.500 | R$ 4.500–7.500 |
+| Alimentação | R$ 4.100–5.900 | R$ 4.100–5.900 |
+| Atrações, guias e excursões | R$ 3.800–6.200 | R$ 3.800–6.200 |
+| Seguro-viagem | R$ 600–1.100 | R$ 600–1.100 |
+| Vistos | R$ 350–500 | R$ 350–500 |
+| Internet e despesas diversas | R$ 600–1.000 | R$ 600–1.000 |
+| **Subtotal** | **R$ 33.850–49.100** | **R$ 34.650–50.600** |
+| **Contingência (10%)** | **R$ 3.385–4.910** | **R$ 3.465–5.060** |
+| **Total do casal** | **R$ 37.200–54.000** | **R$ 38.100–55.700** |
+
+A diferença estimada é pequena diante da incerteza das tarifas futuras e da sobreposição das faixas. O acréscimo da alternativa é uma hipótese conservadora para a pressão de hospedagem em novembro, não um percentual cotado nem uma previsão de preço. O levantamento sazonal de Luxor registrou média de €112 em outubro, €136 em novembro, €113 em março e €112 em abril em uma amostra de dez hotéis; isso sustenta apenas a direção possível do efeito, não o custo exato da viagem: https://stayversus.com/en/egypt/luxor/prices/
 
 #### Decisão sazonal
 
