@@ -660,7 +660,30 @@ As duas fotografias da seção gastronômica representam **pratos** (pato laquea
 
 **Fonte de estabelecimentos:** [Beijing Municipal Government — A Taste of Beijing / Must-Try Heritage Dishes](https://english.beijing.gov.cn/consuminginbeijing/onedayinbeijing/abiteofbeijing/updatesofabiteofbeijing/202612/t20261204_4967817.html), consultada em 13/12/2026. A página lista Quanjude e Bianyifang com endereços e pratos, mas a presença de fotografia na página não concede automaticamente licença de reprodução. Nenhuma imagem de restaurante foi incorporada sem licença clara.
 
-### 11. Atrações por modalidade de acesso e excursões específicas
+#
+
+#### Estabelecimentos com menu identificado
+
+##### Quanjude — filial Qianmen, Beijing
+![Fachada do restaurante Quanjude na rua Qianmen, Beijing](https://commons.wikimedia.org/wiki/Special:FilePath/Quanjude_Duck_Restaurant_on_Qianmen_Street.jpg?width=960)
+
+- **Especialidade confirmada:** pato assado de Beijing (Peking duck).
+- **Endereço:** 30 Qianmen Street, Dongcheng District, Beijing.
+- **Evidência do menu e da filial:** o portal oficial da cidade identifica a filial Qianmen, o endereço e o pato assado como prato emblemático. [Beijing Municipal Government — A Taste of Beijing](https://english.beijing.gov.cn/consuminginbeijing/onedayinbeijing/abiteofbeijing/updatesofabiteofbeijing/202612/t20261204_4967817.html), consulta em 13/12/2026.
+- **Preço, pagamento e reserva:** não confirmados nesta ficha; reconfirmar diretamente antes da visita.
+- **Crédito da fotografia:** そらみみ (Soramimi), 2015, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quanjude_Duck_Restaurant_on_Qianmen_Street.jpg), CC BY-SA 4.0. Fotografia documental da filial Qianmen; não representa garantia de aparência atual.
+
+##### Bianyifang — filial Xianyukou, Beijing
+![Restaurante Bianyifang em Beijing — fotografia de arquivo da marca](https://commons.wikimedia.org/wiki/Special:FilePath/Bianyifang.jpg?width=960)
+
+- **Especialidade confirmada:** pato assado em forno fechado, estilo característico da casa.
+- **Endereço:** 65–77 Xianyukou Street, Dongcheng District, Beijing.
+- **Evidência do menu e da filial:** [Beijing Municipal Government — A Taste of Beijing](https://english.beijing.gov.cn/consuminginbeijing/onedayinbeijing/abiteofbeijing/updatesofabiteofbeijing/202612/t20261204_4967817.html), consulta em 13/12/2026.
+- **Ressalva visual:** a fotografia é de uma unidade Bianyifang em Beijing, datada de 2008; a fonte não confirma que seja a filial Xianyukou. É identificada como imagem de arquivo da marca, não como registro da filial específica.
+- **Preço, pagamento e reserva:** não confirmados nesta ficha.
+- **Crédito da fotografia:** vixyao, 2008, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bianyifang.jpg), CC BY-SA 2.0.
+
+## 11. Atrações por modalidade de acesso e excursões específicas
 
 #### Atrações por modalidade de acesso e excursões específicas (A–E)
 
