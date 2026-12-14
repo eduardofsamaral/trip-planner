@@ -407,8 +407,8 @@ O conjunto de campos a seguir é uma proposta de contrato de dados para a implem
 
 | Campo | Finalidade | Regra |
 |---|---|---|
-| `id` | Identificador interno | Não destacar visualmente |
-| `name` | Nome editorial | Obrigatório |
+| `number` | Número técnico da viagem | String com dois dígitos, preservando zeros à esquerda; não destacar visualmente |
+| `title` | Nome editorial da viagem | Obrigatório; também alimenta o título nativo da página Jekyll |
 | `region` | Macrorregião geográfica principal | Usar vocabulário controlado definido nesta seção |
 | `countries` | Países do roteiro | Lista de nomes de países efetivamente incluídos, na ordem geográfica do percurso |
 | `status` | Estado da viagem | Fonte oficial no próprio arquivo; usar vocabulário normalizado |
@@ -435,7 +435,7 @@ O conjunto de campos a seguir é uma proposta de contrato de dados para a implem
 - `season` representa a janela principal recomendada. Períodos alternativos e suas ressalvas continuam no conteúdo do roteiro.
 - Campos opcionais sem valor devem ser omitidos, não preenchidos com estimativas ou textos provisórios.
 
-O parser do repositório mantém `id` e `name` como campos oficiais obrigatórios, aceita os demais campos de forma gradual e valida tipos, valores conhecidos, estado e limite de duração. Durante a migração, normaliza temporariamente `trip_id` e `trip_name` para `id` e `name`; não aceita os dois formatos simultaneamente no mesmo arquivo. Os índices Jekyll também leem ambos os formatos até a migração dos roteiros antigos. O front matter usa strings entre aspas duplas, inteiros e listas inline.
+O parser do repositório mantém `number` e `title` como campos oficiais obrigatórios, aceita os demais campos de forma gradual e valida tipos, valores conhecidos, estado e limite de duração. Durante a migração, normaliza temporariamente `trip_id`/`trip_name` e os aliases intermediários `id`/`name` para `number`/`title`; não aceita formatos misturados ou aliases duplicados no mesmo arquivo. Os índices Jekyll leem o formato oficial e o legado até a migração dos roteiros antigos. A escolha evita colisão com `page.name`, que o Jekyll usa para o nome do arquivo, e aproveita `page.title` como título nativo da página. O front matter usa strings entre aspas duplas, inteiros e listas inline.
 
 Os campos não devem ser preenchidos em massa antes de validar a fonte de cada valor e o comportamento do gerador da home.
 
@@ -474,7 +474,7 @@ A completude documental é um indicador independente do estado da viagem. O repo
 
 - Campo ausente não deve ser substituído por inferência.
 - Campo opcional vazio não deve gerar rótulo vazio, espaço reservado ou texto artificial.
-- Se o nome estiver ausente, interromper a publicação do cartão e sinalizar erro de metadados.
+- Se `title` estiver ausente, interromper a publicação do cartão e sinalizar erro de metadados.
 - Se o estado não for reconhecido, apresentar aviso de validação e não atribuir silenciosamente um estado.
 - Se a imagem não estiver validada, usar fallback neutro.
 - Se países, resumo, duração ou época divergirem do documento, corrigir a fonte principal antes de atualizar a apresentação.
@@ -622,7 +622,7 @@ Não aplicar uma migração em massa de metadados antes de validar o contrato de
 - **1.0 — 14/12/2026:** criação da Skill; definida a direção híbrida editorial com navegação funcional; estabelecida a hierarquia visual com nome da viagem como protagonista e ID como identificador técnico; definidos arquitetura da home, componentes editoriais, apresentação por estágio, metadados conceituais, responsividade, acessibilidade, processo de manutenção e piloto Adriático e Bálcãs Ocidentais.
 - **1.1 — 14/12/2026:** definida a alternativa B, com metadados individuais como fonte oficial dos estados e da apresentação; revisada a função da home como principal interface de descoberta; estabelecida nova taxonomia de estados; separadas apresentação editorial e metodologia de planejamento; preservados os quatro blocos dos roteiros; incluídos `start_city`, `end_city`, `duration_days` e metadados de crédito/licença de capa; definido o índice de completude como indicador independente do estado; acrescentados requisitos de contagem, estado vazio e limpeza de filtros.
 - **1.2 — 14/12/2026:** validado o contrato de metadados com o roteiro 14; definidos vocabulário de macrorregiões, tipos e semântica dos campos; estabelecida compatibilidade gradual com roteiros ainda sem metadados; ajustado o parser e acrescentados testes de validação; confirmada a reutilização do gerador atual de completude, sem campo manual duplicado.
-- **1.3 — 14/12/2026:** simplificados os campos oficiais de identificação de `trip_id`/`trip_name` para `id`/`name`; alinhados parser, testes, roteiro-piloto e índices Jekyll; incluída compatibilidade temporária com os nomes antigos durante a migração.
+- **1.3 — 14/12/2026:** simplificados os campos oficiais de identificação para `number`/`title`, evitando colisão com variáveis nativas do Jekyll; alinhados parser, testes, roteiro-piloto e índices; incluída compatibilidade temporária com os nomes antigos durante a migração.
 
 ---
 
