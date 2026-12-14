@@ -648,6 +648,18 @@ As fotografias identificam pratos, não restaurantes nem receitas padronizadas. 
 
 ---
 
+#### Auditoria das imagens de restaurantes e gastronomia
+
+As duas fotografias da seção gastronômica representam **pratos** (pato laqueado e mapo tofu), não restaurantes. Elas não identificam fachada, interior, balcão ou ambiente e não comprovam a oferta atual de um estabelecimento.
+
+| Referência | Evidência disponível | Decisão editorial |
+|---|---|---|
+| Pato laqueado — Quanjude (Qianmen) | O portal oficial de Beijing lista a unidade histórica, endereço e especialidade; a fotografia atual da ficha é do prato, não da unidade | Manter foto do prato. Não associar a foto a Quanjude como se fosse foto do local. |
+| Pato laqueado — Bianyifang (Xianyukou) | O portal oficial de Beijing lista a unidade, endereço e estilo de pato assado; não foi validada licença aberta para reproduzir imagem do restaurante | Manter foto do prato. Usar apenas link para a fonte institucional até confirmar direitos de imagem. |
+| Mapo tofu | A fotografia é do prato e não identifica uma casa específica em Chengdu | Manter como imagem culinária; nenhum restaurante deve ser inferido. |
+
+**Fonte de estabelecimentos:** [Beijing Municipal Government — A Taste of Beijing / Must-Try Heritage Dishes](https://english.beijing.gov.cn/consuminginbeijing/onedayinbeijing/abiteofbeijing/updatesofabiteofbeijing/202612/t20261204_4967817.html), consultada em 13/12/2026. A página lista Quanjude e Bianyifang com endereços e pratos, mas a presença de fotografia na página não concede automaticamente licença de reprodução. Nenhuma imagem de restaurante foi incorporada sem licença clara.
+
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
 #### Atrações por modalidade de acesso e excursões específicas (A–E)
