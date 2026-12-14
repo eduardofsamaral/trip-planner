@@ -6,7 +6,7 @@ permalink: /metodo/padrao-visual/
 
 # Padrão Visual Compartilhado — Planejador de Viagens
 
-**Versão:** 1.3  
+**Versão:** 1.4  
 **Escopo:** obrigatório para Planejamento Inteligente de Viagens, Guia de Atrações por Cidade e Guia de Gastronomia Local, tanto em uso conjunto quanto isolado.
 
 ## 1. Objetivo
@@ -202,6 +202,14 @@ Manter fora dos blocos públicos, salvo síntese editorial deliberada:
 ### Limite de segurança
 
 O filtro controla apenas o site gerado. Em um repositório público, o Markdown original e seu histórico continuam públicos. Não colocar dados pessoais, documentos, informações de saúde, dados privados de contato, localizadores de reservas ou credenciais no repositório, mesmo fora dos blocos publicados. Conteúdo confidencial deve ficar em armazenamento privado apropriado.
+
+### 8.2 Galeria de abertura e hierarquia dos títulos
+
+- As imagens da abertura devem ser organizadas em galeria/mosaico responsivo, com cada fotografia acompanhada de texto alternativo, legenda, autor, licença e link de origem. Não deixar uma sequência de imagens Markdown soltas quando o site oferecer componente de galeria.
+- As imagens permanecem no Markdown/HTML-fonte do roteiro; o importante é agrupá-las em estrutura semântica e estilizada. Não apagar imagens válidas apenas para corrigir a apresentação.
+- Nas seções de atrações e gastronomia, usar o nome da cidade/região como título da subdivisão. Não repetir “atrações”, “gastronomia” ou “onde experimentar” quando a seção superior já informa o assunto.
+- Os títulos de cada atração, prato, bebida e estabelecimento devem ser visualmente subordinados ao título da cidade/região e apresentados dentro de fichas individuais.
+- Manter fichas de pratos separadas das fichas de restaurantes/mercados. Uma imagem de prato não comprova sua oferta por um estabelecimento.
 
 ## 9. Densidade e equilíbrio
 
