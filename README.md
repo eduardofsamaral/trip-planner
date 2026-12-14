@@ -11,7 +11,7 @@ Repositório oficial do projeto **Atlas Pessoal de Viagens**. Reúne um índice 
 ## Comece por aqui
 
 1. Consulte o [Atlas Pessoal de Viagens](./docs/Atlas_Pessoal_de_Viagens_mestre.md) para ver as 14 viagens, seus estados, decisões estruturais e pendências prioritárias.
-2. Abra o [documento individual](./trips/) da viagem para consultar rota, cidades-base, noites, atrações, mapas, transportes, hospedagem, custos, documentos, segurança, contatos e fontes.
+2. Abra o [documento individual](./roteiros.md) da viagem para consultar rota, cidades-base, noites, atrações, mapas, transportes, hospedagem, custos, documentos, segurança, contatos e fontes.
 3. Consulte a [Skill — Planejamento Inteligente de Viagens](./docs/Skill_Planejamento_Inteligente_de_Viagens.md) para regras, critérios de pesquisa e procedimentos de atualização.
 4. Use o [Guia de Atrações por Cidade](./docs/Skill_Guia_de_Atracoes_por_Cidade.md) para pesquisar atrações e o [Guia de Gastronomia Local](./docs/Skill_Guia_de_Gastronomia_Local.md) para pesquisar pratos e estabelecimentos.
 5. Consulte o [Padrão Visual Compartilhado](./docs/Padrao_Visual_Compartilhado.md), obrigatório para as três Skills.
@@ -64,20 +64,20 @@ A elegibilidade para comparação sazonal exige pelo menos 7 dos 9 critérios n�
 
 | Nº | Viagem | Documento |
 |---:|---|---|
-| 01 | China | [Abrir](./trips/01_china.md) |
-| 02 | Japão | [Abrir](./trips/02_japao.md) |
-| 03 | Dolomitas, Cinque Terre, Suíça e Floresta Negra | [Abrir](./trips/03_dolomitas-cinque-terre-suica-floresta-negra.md) |
-| 04 | Aurora Boreal | [Abrir](./trips/04_aurora-boreal.md) |
-| 05 | Egito | [Abrir](./trips/05_egito.md) |
-| 06 | América do Sul | [Abrir](./trips/06_america-do-sul.md) |
-| 07 | México — Yucatán | [Abrir](./trips/07_mexico-yucatan.md) |
-| 08 | Canadá | [Abrir](./trips/08_canada.md) |
-| 09 | São Petersburgo | [Abrir](./trips/09_sao-petersburgo.md) |
-| 10 | Marrocos | [Abrir](./trips/10_marrocos.md) |
-| 11 | Turquia | [Abrir](./trips/11_turquia.md) |
-| 12 | Coreia do Sul | [Abrir](./trips/12_coreia-do-sul.md) |
-| 13 | França — Paris, Normandia e Monte Saint-Michel | [Abrir](./trips/13_franca-normandia-monte-saint-michel.md) |
-| 14 | Adriático e Bálcãs Ocidentais | [Abrir](./trips/14_adriatico-croacia-montenegro-albania.md) |
+| 01 | China | [Abrir](./roteiros.md01_china.md) |
+| 02 | Japão | [Abrir](./roteiros.md02_japao.md) |
+| 03 | Dolomitas, Cinque Terre, Suíça e Floresta Negra | [Abrir](./roteiros.md03_dolomitas-cinque-terre-suica-floresta-negra.md) |
+| 04 | Aurora Boreal | [Abrir](./roteiros.md04_aurora-boreal.md) |
+| 05 | Egito | [Abrir](./roteiros.md05_egito.md) |
+| 06 | América do Sul | [Abrir](./roteiros.md06_america-do-sul.md) |
+| 07 | México — Yucatán | [Abrir](./roteiros.md07_mexico-yucatan.md) |
+| 08 | Canadá | [Abrir](./roteiros.md08_canada.md) |
+| 09 | São Petersburgo | [Abrir](./roteiros.md09_sao-petersburgo.md) |
+| 10 | Marrocos | [Abrir](./roteiros.md10_marrocos.md) |
+| 11 | Turquia | [Abrir](./roteiros.md11_turquia.md) |
+| 12 | Coreia do Sul | [Abrir](./roteiros.md12_coreia-do-sul.md) |
+| 13 | França — Paris, Normandia e Monte Saint-Michel | [Abrir](./roteiros.md13_franca-normandia-monte-saint-michel.md) |
+| 14 | Adriático e Bálcãs Ocidentais | [Abrir](./roteiros.md14_adriatico-croacia-montenegro-albania.md) |
 
 ## Estados do planejamento
 
