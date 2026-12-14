@@ -496,14 +496,14 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 #### Estabelecimentos com menu identificado
 
 ##### Restaurant Argana — Jemaa el-Fna, Marrakech
-![Restaurante Argana na praça Jemaa el-Fna, Marrakech](https://commons.wikimedia.org/wiki/Special:FilePath/Marrakech_-_Restaurant_Argana_2006.jpg?width=960)
+![Restaurante Argana na praça Jemaa el-Fna, Marrakech](https://commons.wikimedia.org/wiki/Special:FilePath/Marrakech_Restaurant_Argana.jpg?width=960)
 
 - **Pratos confirmados no menu:** tajines de frango, kefta, cordeiro e carne bovina; também tanjia marrakchia.
 - **Endereço:** Place Jamaa El Fna, Marrakech.
 - **Horários publicados:** diariamente, 8h–23h.
 - **Preços publicados no menu online:** tajines de 70 a 110 MAD conforme a versão; tanjia marrakchia 150 MAD. Valores sujeitos a alteração e confirmação presencial.
 - **Fontes:** [menu oficial](https://www.restaurantargana.com/menu.html) e [informações do restaurante](https://www.restaurantargana.com/), consulta em 13/12/2026.
-- **Crédito da fotografia:** Symac (Sylvain Machefert), fotografia de 26/08/2004, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marrakech_-_Restaurant_Argana_2006.jpg), CC BY-SA 3.0. Imagem de arquivo; não garante que a fachada permaneça igual.
+- **Crédito da fotografia:** Manuel Heinemann, 13/03/2010, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marrakech_Restaurant_Argana.jpg), CC BY-SA 3.0 (também publicada sob GFDL 1.2+). Imagem de arquivo; não garante que a fachada permaneça igual.
 
 ## 11. Atrações por modalidade de acesso e excursões específicas
 
