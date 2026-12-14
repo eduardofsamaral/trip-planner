@@ -246,11 +246,13 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 - **Operação:** comprar no [portal oficial](https://tickets.gem.eg/) e confirmar regras antes da visita.
 
 **Saqqara e Mênfis**
+- **Imagem:** não incorporada nesta revisão; não foi validada uma fotografia específica com licença aberta adequada para reutilização.
 - **Prioridade:** recomendada — pirâmide escalonada de Djoser e vestígios da antiga capital.
 - **Logística:** excursão de dia inteiro desde Cairo; estimar 1h–1h30 por sentido porta a porta desde hotel central, mais 3–4 h de visita.
 - **Preço:** ingresso all-inclusive de Saqqara foi listado em EGP 1.400 para estrangeiro na tabela oficial consultada em dezembro de 2026; confirmar áreas incluídas e bilhete de Mênfis.
 
 **Cidadela de Saladino e Cairo histórico**
+- **Imagem:** não incorporada nesta revisão; não foi validada uma fotografia específica com licença aberta adequada para reutilização.
 - **Prioridade:** recomendada — arquitetura islâmica, Mesquita de Muhammad Ali e panorama urbano.
 - **Logística:** 2–3 h na Cidadela; combinar com o centro histórico somente se o trânsito permitir.
 - **Preço de referência:** EGP 550 adulto estrangeiro na tabela consultada em dezembro de 2026.
@@ -268,12 +270,14 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 - **Época:** outubro–março, início da manhã; tardes de abril a setembro são menos favoráveis.
 
 **Templo de Luxor**
+- **Imagem:** não incorporada; a fotografia encontrada não teve licença de reutilização confirmada nesta revisão.
 - **Prioridade:** imperdível — templo central da cidade, especialmente expressivo no fim da tarde/noite.
 - **Localização/duração:** margem leste, centro; 1–2 h.
 - **Preço de referência:** EGP 500 adulto estrangeiro.
 - **Operação:** horários noturnos e bilhete a reconfirmar.
 
 **Vale dos Reis e Templo de Hatshepsut**
+- **Imagem:** não incorporada; a licença da fotografia selecionada não foi confirmada para reutilização.
 - **Prioridade:** imperdível — necrópole real e templo funerário na margem oeste.
 - **Duração/esforço:** 4–5 h de visita, normalmente dia inteiro com transfers; terreno irregular, rampas e exposição solar.
 - **Preço de referência:** Vale dos Reis EGP 750 (três tumbas padrão) e Hatshepsut EGP 440; tumbas especiais à parte.
@@ -339,6 +343,7 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 - **Onde experimentar:** **Koshary Abou Tarek**, 16 Maarouf St., esquina com Champollion, Downtown Cairo. Koshari é a especialidade associada ao restaurante; menu completo e preços atuais não encontrados. [Endereço e perfil](https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304) · [história do restaurante](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/).
 
 **Ful medames e ta’ameya (فول مدمس / طعمية)**
+- **Imagem:** não incorporada nesta revisão; não foi confirmada licença aberta para uma fotografia representativa das duas preparações.
 - **Relação:** especialidades nacionais de café da manhã; ta’ameya egípcia costuma ser feita com fava.
 - **Composição:** favas cozidas lentamente e bolinhos fritos de fava e ervas, servidos com pão baladi.
 - **Onde procurar:** lojas e carrinhos movimentados no centro; Felfela ou Gad são pistas de pesquisa, mas a unidade e o menu atual precisam ser confirmados antes do deslocamento.
@@ -346,11 +351,13 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 #### Luxor — gastronomia e onde experimentar
 
 **Molokhia e fatta**
+- **Imagem:** não incorporada nesta revisão; não foi confirmada licença aberta para fotografia específica dos pratos.
 - **Relação:** pratos nacionais de cozinha caseira, com variações regionais.
 - **Composição:** molokhia é um ensopado de folhas de jute com alho/coentro, frequentemente servido com carne; fatta combina pão, arroz e molho de alho/vinagre.
 - **Onde experimentar:** **Sofra Restaurant & Café** e **El-Kababgy**, listados como opções de culinária egípcia em Luxor. Não há menu primário atual anexado que confirme os pratos específicos; consultar o restaurante antes de ir.
 
 **Hamam mahshi (pombo recheado)**
+- **Imagem:** não incorporada nesta revisão; não foi confirmada licença aberta para fotografia específica do prato.
 - **Relação:** preparação tradicional/festiva.
 - **Composição:** pombo recheado com arroz ou freekeh, conforme a receita da casa.
 - **Onde procurar:** Al-Sahaby Lane aparece em guia recente como pista; prato, preço e menu atual não confirmados. Não tratar como oferta garantida.
@@ -358,11 +365,13 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 #### Aswan — gastronomia e onde experimentar
 
 **Culinária núbia, guisados e pão gourrasa**
+- **Imagem:** não incorporada nesta revisão; as imagens encontradas de pratos/mesas não tinham licença de reutilização aberta confirmada.
 - **Relação:** especialidade regional do sul do Egito e da região núbia.
 - **Composição:** receitas familiares variam e podem incluir ensopados, arroz, legumes, carnes e pães locais; não há uma receita única.
 - **Onde experimentar:** **Nubian Dreams Restaurant & Café**, na Ilha Elefantina, próximo à balsa pública, ou **Kush Nubian Restaurant**, também na ilha. A culinária núbia/egípcia é indicada por listagens; pratos individuais e menu atual não confirmados.
 
 **Karkadeh (كركديه)**
+- **Imagem:** não incorporada nesta revisão; não foi localizada fotografia com licença aberta confirmada.
 - **Relação:** bebida popular, servida quente ou fria.
 - **Composição:** infusão de hibisco, às vezes adoçada.
 - **Onde procurar:** cafés e restaurantes núbios em Aswan; oferta específica a confirmar.
@@ -438,7 +447,6 @@ Classificação aplicada apenas às atrações deste roteiro: **A** — transpor
 
 Os mapas representam os grupos efetivamente considerados. São referências visuais; tempos, condições rodoviárias, pontos de controle e acessos devem ser confirmados antes de contratar transporte.
 
-### 13. Mapas
 - [Cairo, Gizé, GEM e Saqqara](https://www.google.com/maps/dir/?api=1&origin=Giza%20Pyramids&destination=Saqqara%2C%20Egypt&waypoints=Grand%20Egyptian%20Museum&travelmode=driving)
 - [Luxor — Karnak, Templo de Luxor e Vale dos Reis](https://www.google.com/maps/dir/?api=1&origin=Karnak%20Temple&destination=Valley%20of%20the%20Kings&waypoints=Luxor%20Temple&travelmode=driving)
 - [Aswan e Abu Simbel](https://www.google.com/maps/dir/?api=1&origin=Aswan%2C%20Egypt&destination=Abu%20Simbel%2C%20Egypt&travelmode=driving)
@@ -565,6 +573,8 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 
 #### Comparativo sazonal — período principal x alternativo
 
+**Limite desta comparação:** as faixas de orçamento preservam o modelo anterior, que incluía excursão rodoviária de ida e volta a Abu Simbel no mesmo dia. Essa premissa não atende ao limite de deslocamento do projeto e não é uma opção executável recomendada. As duas faixas são mantidas apenas para comparação sazonal histórica; o transporte e o custo de Abu Simbel precisam ser recalculados para uma alternativa válida (voo com operação comprovada ou pernoite terrestre), antes de usar o total como orçamento final.
+
 **Alternativa comparada:** outubro–novembro de 2027, com datas representativas de 01–16/11/2027 (16 dias porta a porta). O escopo é idêntico ao cenário principal: duas pessoas, 13 noites, mesmas cidades, atrações, conforto, bagagem, categorias e contingência. A alternativa não altera a escolha principal.
 
 | Fator | Principal — março–abril/2027 | Alternativo — outubro–novembro/2027 |
@@ -658,6 +668,15 @@ Confirmar números e avisos oficiais antes da partida. Evitar áreas de fronteir
 
 > Valores e regras são referências consultadas em dezembro de 2026, não garantias para a data futura. Reconfirmar preços, vistos, segurança e horários antes de reservar.
 
+
+
+**Fontes verificadas nesta revisão (13/12/2026):**
+- [FAQ oficial do e-Visa egípcio](https://www.visa2egypt.gov.eg/eVisa/FAQ): elegibilidade de brasileiros, taxas de US$30/US$65 e validade mínima de passaporte de seis meses; reconfirmar antes da viagem.
+- [Tabela oficial de ingressos do Ministério do Turismo e Antiguidades](https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf): valores e horários publicados para sítios arqueológicos; confirmar novamente perto da visita.
+- [Ingressos oficiais do Grande Museu Egípcio](https://tickets.gem.eg/) e [notícia sobre reajuste em 01/11/2026](https://english.ahram.org.eg/NewsContent/1/1238/581222/Egypt/Tourism/-GEM-to-raise-ticket-prices-by-EGP--for-Egyptians%2C.aspx).
+- [Abou Tarek — endereço e perfil do estabelecimento](https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304) e [história da casa e do koshari](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/).
+- Licenças das imagens da galeria e atrações: [Giza — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Giza-Pyramids.jpg); [GEM — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_Facade.jpg); [Karnak — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Karnak_Temple_%2C_Luxor_%2C_Egypt.jpg); [Philae — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:The_Philae_temple.jpg); [Koshari — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg).
+
 ### 19. Pendências, alternativas e decisões
 
 Pendências e decisões: a consolidar. Sugestões e alternativas não constituem decisões aprovadas.
@@ -665,6 +684,8 @@ Pendências e decisões: a consolidar. Sugestões e alternativas não constituem
 ### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
 #### Histórico de alterações
+
+- **13/12/2026 — adequação à Skill v1.33:** reorganizadas as seções na sequência obrigatória de 20 tópicos e quatro blocos; criada visão rápida, sumário e índice local; adicionada galeria inicial de quatro fotografias com licenças CC verificadas; separadas as atrações por cidade/região da classificação de acesso A–E; criada seção independente de gastronomia, pratos regionais e fichas de restaurantes; fotos de restaurantes não foram reproduzidas quando a licença era incerta, mantendo links de consulta e justificativa. O comparativo sazonal completo foi movido para o orçamento detalhado (viagem elegível pelo painel: 9/10 critérios); adicionadas janelas sazonais por atração. Corrigida a apresentação de Abu Simbel: excursão rodoviária de ida e volta no mesmo dia não é recomendada por exceder o limite de 3 horas por sentido; pernoite continua opcional e não aprovada. O orçamento anterior foi preservado como referência histórica, mas explicitamente marcado como não validado para a logística final. Recife (REC), 16 dias, 13 noites, março–abril/2027 e separação da Turquia/Marrocos foram preservados. Nenhuma reserva ou alteração estrutural de rota foi realizada. Atlas mestre não alterado.
 - **11/12/2026:** aplicada a Skill v1.6: criada a tabela “Cidades-base e noites” e, imediatamente em seguida, a seção “Bate-voltas por cidade-base”. Saqqara/Mênfis desde Cairo e Abu Simbel desde Aswan foram formalizados como excursões do plano-base; Dendera e Abydos foram avaliados como opcionais, com tempos e impacto na estadia de Luxor. Edfu e Kom Ombo foram diferenciados como paradas de passagem/cruzeiro. Incluída galeria fotográfica licenciada com créditos. Nenhuma noite foi adicionada e nenhuma reserva foi feita.
 
 
