@@ -231,6 +231,8 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 
 ### 9. Atrações por cidade ou região
 
+> **Leitura visual:** comece pelas fotografias e fichas das atrações prioritárias; em seguida, use o catálogo por cidade para entender o encaixe no roteiro. As imagens ilustram os lugares, mas não confirmam funcionamento, acesso ou condições na data da viagem.
+
 #### Château Frontenac — Quebec City
 
 ![Château Frontenac visto das muralhas de Quebec City](https://commons.wikimedia.org/wiki/Special:FilePath/Chateau_Frontenac_seen_from_the_ramparts_of_Quebec_City.jpg?width=960)
@@ -296,7 +298,28 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 
 **Atenção:** a Île d’Orléans não tem transporte público contínuo entre seus pontos. Sem carro, reservar excursão guiada de ônibus ou shuttle; não planejar a visita como se fosse possível circular livremente usando apenas ônibus urbanos.
 
-### 10. Gastronomia e culinária local
+#
+
+### Créditos visuais das fotografias de abertura e atrações
+- **Montreal — skyline:** Quintin Soloviev, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Montreal,_Quebec_skyline.jpg), CC BY 4.0.
+- **Quebec City — skyline:** Hayden Soloviev, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quebec_City_skyline_10.jpg), CC BY 4.0.
+- **Toronto — skyline:** Daynarama, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Toronto-skyline.jpg), CC BY-SA 4.0.
+- **Cataratas do Niágara:** Cimosteve, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:NiagaraFallsSkylon.jpg), CC0 1.0.
+- **Château Frontenac:** Wilfredor, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chateau_Frontenac_seen_from_the_ramparts_of_Quebec_City.jpg), CC0 1.0.
+- **Parliament Hill, Ottawa:** S Nameirakpam, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Parliament_Hill,_Ottawa,_Ontario.jpg), CC BY-SA 3.0.
+- **Vieux-Port de Montreal:** Ab78651-11, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Montreal_Old_Port.jpg), CC BY-SA 3.0.
+
+*Consulta dos créditos: 13/12/2026. As imagens são fotografias documentais dos lugares indicados; não representam condições garantidas para as datas futuras.*
+
+
+## 10. Gastronomia e culinária local
+
+> **Fichas gastronômicas:** as fotografias junto aos pratos são referências visuais da preparação, não prova de ingredientes, alergênicos ou oferta atual em um restaurante. As especialidades por cidade estão separadas abaixo para facilitar a leitura e a seleção por base.
+
+### Restaurantes e mercados — auditoria visual e confirmação
+**Resultado da revisão:** as fotografias atualmente incorporadas nesta seção representam pratos ou bebidas; nenhuma é uma fotografia identificada de fachada, salão ou ambiente de um restaurante recomendado. Algumas imagens mostram comida servida em contexto de restaurante, mas isso não identifica nem valida o estabelecimento.
+
+**Decisão editorial:** manter essas imagens somente como ilustrações dos pratos, com os créditos correspondentes. Não reutilizá-las como fotografia de restaurante e não acrescentar imagens genéricas de interiores/fachadas. Nesta versão, não há fichas individuais de estabelecimentos com menu atual confirmado; por isso, não há fotografias de restaurantes aprovadas. Uma futura ficha de estabelecimento deverá reunir, separadamente, evidência atual do menu, endereço, bairro, faixa de preço, estado de confirmação e imagem específica com origem, autor e licença verificáveis.
 
 #### Poutine — Quebec
 
@@ -316,12 +339,24 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 
 
 
-- **Montreal:** bagels ao estilo de Montreal, smoked meat, poutine, tourtière e produtos de mercado; bagels locais são menores e tradicionalmente assados em forno a lenha. [Tourisme Montréal — Musts for foodies](https://www.mtl.org/en/experience/musts-for-foodies-visiting-montreal).
-- **Quebec City:** tourtière, soupe aux pois, pouding chômeur e produtos de maple; a cabane à sucre é uma experiência sazonal de primavera, não presumir funcionamento no outono. [Bonjour Québec — Local flavours](https://www.bonjourquebec.com/en-ca/explore/experiences/local-flavours).
-- **Ottawa:** BeaverTails (massa frita), butter tarts e pratos de influência franco-canadense; são opções da região, mas não exclusivas da cidade.
-- **Toronto:** peameal bacon sandwich, butter tart e patties jamaicanos; poutine e bagels de Montreal são encontrados na cidade, mas não são originalmente torontonianos. [Toronto Tourism — Toronto classic foods](https://www.torontotourism.org/toronto-classic-foods/).
-- **Niagara Falls:** vinhos de Niagara, icewine e pratos com ingredientes locais; a degustação em vinícola é opcional e depende de agenda e transporte, sem estar incluída automaticamente no orçamento.
-- **Nota prática:** identificar alergênicos e ingredientes em menus; verificar se taxas e gorjetas estão incluídas no preço exibido e considerar impostos locais no orçamento.
+#### Montreal
+
+**Especialidades e contexto local:** bagels ao estilo de Montreal, smoked meat, poutine, tourtière e produtos de mercado; bagels locais são menores e tradicionalmente assados em forno a lenha. [Tourisme Montréal — Musts for foodies](https://www.mtl.org/en/experience/musts-for-foodies-visiting-montreal).
+#### Quebec City
+
+**Especialidades e contexto local:** tourtière, soupe aux pois, pouding chômeur e produtos de maple; a cabane à sucre é uma experiência sazonal de primavera, não presumir funcionamento no outono. [Bonjour Québec — Local flavours](https://www.bonjourquebec.com/en-ca/explore/experiences/local-flavours).
+#### Ottawa
+
+**Especialidades e contexto local:** BeaverTails (massa frita), butter tarts e pratos de influência franco-canadense; são opções da região, mas não exclusivas da cidade.
+#### Toronto
+
+**Especialidades e contexto local:** peameal bacon sandwich, butter tart e patties jamaicanos; poutine e bagels de Montreal são encontrados na cidade, mas não são originalmente torontonianos. [Toronto Tourism — Toronto classic foods](https://www.torontotourism.org/toronto-classic-foods/).
+#### Niagara Falls
+
+**Especialidades e contexto local:** vinhos de Niagara, icewine e pratos com ingredientes locais; a degustação em vinícola é opcional e depende de agenda e transporte, sem estar incluída automaticamente no orçamento.
+#### Nota prática
+
+**Especialidades e contexto local:** identificar alergênicos e ingredientes em menus; verificar se taxas e gorjetas estão incluídas no preço exibido e considerar impostos locais no orçamento.
 
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
