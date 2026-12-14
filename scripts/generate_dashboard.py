@@ -54,16 +54,16 @@ def parse_frontmatter(content):
     compatíveis com JSON. Isso mantém o parser pequeno e previsível, sem
     depender de uma biblioteca YAML externa.
     """
-    if not content.startswith("---\\n"):
+    if not content.startswith("---\n"):
         raise ValueError("frontmatter YAML ausente no início do arquivo")
-    closing = content.find("\\n---\\n", 4)
+    closing = content.find("\n---\n", 4)
     if closing < 0:
         raise ValueError("frontmatter YAML sem delimitador de fechamento")
     values = {}
     for line in content[4:closing].splitlines():
         if not line.strip():
             continue
-        match = re.fullmatch(r"([a-z_]+):\\s*(.*)", line.strip())
+        match = re.fullmatch(r"([a-z_]+):\s*(.*)", line.strip())
         if not match:
             raise ValueError(f"campo de frontmatter inválido: {line!r}")
         key, raw_value = match.groups()
@@ -76,7 +76,7 @@ def parse_frontmatter(content):
                 value = None
             elif raw_value.startswith('"') or raw_value.startswith("["):
                 value = json.loads(raw_value)
-            elif re.fullmatch(r"-?\\d+", raw_value):
+            elif re.fullmatch(r"-?\d+", raw_value):
                 value = int(raw_value)
             else:
                 raise ValueError("use string entre aspas duplas, inteiro, null ou lista inline")
@@ -87,7 +87,7 @@ def parse_frontmatter(content):
     missing = REQUIRED_METADATA_FIELDS - values.keys()
     if missing:
         raise ValueError("campos obrigatórios ausentes: " + ", ".join(sorted(missing)))
-    if not isinstance(values["trip_id"], str) or not re.fullmatch(r"\\d{2}", values["trip_id"]):
+    if not isinstance(values["trip_id"], str) or not re.fullmatch(r"\d{2}", values["trip_id"]):
         raise ValueError("trip_id deve ser uma string com exatamente dois dígitos")
     if not isinstance(values["trip_name"], str) or not values["trip_name"].strip():
         raise ValueError("trip_name não pode ficar vazio")
@@ -127,7 +127,7 @@ def parse_frontmatter(content):
             raise ValueError("cover_source deve ser uma URL HTTP(S) verificável")
 
     body = content[closing + 5:]
-    if body.startswith("---\\n"):
+    if body.startswith("---\n"):
         raise ValueError("bloco de frontmatter duplicado")
     return values, body
 
