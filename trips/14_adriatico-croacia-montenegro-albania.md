@@ -301,7 +301,11 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 > **Preço e estado:** acesso público gratuito; eventos e exposições nos edifícios adjacentes podem ter ingresso próprio.
 > **Horário e reserva:** praça pública, sem horário de ingresso ou reserva. Eventos podem alterar circulação e acesso.
 > **Acessibilidade:** espaço aberto e acessível, mas a pavimentação tem formato levemente inclinado; avaliar o percurso no local.
-> **Fonte factual:** [Agência Nacional de Turismo da Albânia — Skanderbeg Square](https://akt.gov.al/en/atraksionet/sheshi-skenderbej/); consulta em 13/12/2026.#### Ponte do Dragão — Ljubljana
+> **Fonte factual:** [Agência Nacional de Turismo da Albânia — Skanderbeg Square](https://akt.gov.al/en/atraksionet/sheshi-skenderbej/); consulta em 13/12/2026.
+
+<article class="experience-card" markdown="1">
+
+#### Ponte do Dragão — Ljubljana
 
 ![Ponte do Dragão sobre o rio Ljubljanica, em Ljubljana](https://commons.wikimedia.org/wiki/Special:FilePath/Ljubljana_Dragon_Bridge.jpg?width=960)
 
@@ -316,7 +320,11 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 > **Preço e estado:** acesso público gratuito, sem ingresso.
 > **Horário e reserva:** ponte urbana de circulação pública, sem reserva; obras ou eventos podem alterar o acesso.
 > **Acessibilidade:** travessia em nível de rua; verificar condições temporárias e fluxo de tráfego no local.
-> **Fonte factual:** [Visit Ljubljana — Dragon Bridge](https://www.visitljubljana.com/en/poi/dragon-bridge); consulta em 13/12/2026.#### Riva de Split
+> **Fonte factual:** [Visit Ljubljana — Dragon Bridge](https://www.visitljubljana.com/en/poi/dragon-bridge); consulta em 13/12/2026.
+
+<article class="experience-card" markdown="1">
+
+#### Riva de Split
 
 ![Passeio marítimo Riva, em Split, Croácia](https://commons.wikimedia.org/wiki/Special:FilePath/Split_Riva.jpg?width=960)
 
@@ -418,7 +426,11 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 
 **Onde provar:** casas de grelhados e restaurantes balcânicos nas cidades da rota; nenhum menu de estabelecimento específico confirmado. **Preço/pagamento/reserva:** não pesquisados.
 
-**Fonte culinária:** a ficha atual não possui fonte única comparativa para todos os países; consultar as fontes nacionais listadas abaixo e confirmar a variante local.#### Risoto negro — Croácia
+**Fonte culinária:** a ficha atual não possui fonte única comparativa para todos os países; consultar as fontes nacionais listadas abaixo e confirmar a variante local.
+
+<article class="experience-card" markdown="1">
+
+#### Risoto negro — Croácia
 
 ![Risoto negro croata preparado com tinta de lula](https://commons.wikimedia.org/wiki/Special:FilePath/Black_Risotto.jpg?width=960)
 
@@ -467,9 +479,9 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 #### Estabelecimentos com menu identificado
 
-<article class="experience-card" markdown="1">
+#
 
-##### Siana Restaurant — SIA Split Hotel, Split
+#### Siana Restaurant — SIA Split Hotel, Split
 **Fotografia do estabelecimento:** não incorporada. Na consulta de 13/12/2026, o site oficial estava temporariamente indisponível durante atualização; não foi localizada imagem atual do restaurante com licença aberta. Não substituir por foto genérica do hotel ou de outro restaurante.
 
 - **Prato confirmado:** black risotto com Pecorino Romano e tentáculos de polvo; o menu publicado em 2025 lista o prato por €21.
@@ -478,8 +490,6 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 - **Reserva/contato:** +385 99 227 9567; info@siasplithotel.hr.
 - **Fontes:** [menu em PDF publicado em agosto de 2025](https://siasplithotel.hr/wp-content/uploads/2025/08/SIANA-LUNCH-and-DINNER-English-and-Croatian-MENU.pdf); [site oficial — aviso de atualização temporária](https://siasplithotel.hr/), consulta em 13/12/2026. O menu não foi atualizado em 2026 e deve ser reconfirmado diretamente.
 - **Imagem do estabelecimento:** não disponível em fonte acessível com licença de reutilização identificada. Solicitar fotografia atual ao hotel/restaurante antes de inserir no documento.
-
-</article>
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
 #### Atrações por modalidade de acesso e excursões específicas
