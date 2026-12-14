@@ -14,7 +14,7 @@ trip_name: "Egito"
 ## Visão rápida da viagem
 
 - **Viagem:** Egito — Cairo/Gizé, Luxor, Aswan e Abu Simbel (opcional).
-- **Estado:** roteiro montado / em revisão; nenhuma reserva realizada.
+- **Estado:** em pesquisa; roteiro em revisão; nenhuma reserva realizada.
 - **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos.
 - **Janela principal:** março–abril de 2027; datas representativas 15–30/03/2027, não datas finais aprovadas.
 - **Duração de referência:** 16 dias porta a porta e 13 noites.
@@ -75,7 +75,7 @@ trip_name: "Egito"
 
 **Objetivo:** viagem cultural e arqueológica pelo Egito Antigo e pelo Vale do Nilo, com bases no Cairo/Gizé, Luxor e Aswan.
 
-**Estado:** roteiro montado / em revisão; período principal preservado; nenhuma passagem, hospedagem, ingresso ou excursão reservada.
+**Estado:** em pesquisa; roteiro em revisão; período principal preservado; nenhuma passagem, hospedagem, ingresso ou excursão reservada.
 
 **Viajantes e premissas:** duas pessoas; quarto duplo confortável, banheiro privativo e ar-condicionado; transporte público quando prático, com serviços organizados onde a logística exigir.
 
@@ -138,7 +138,7 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 
 ### 5. Orçamento resumido e custo-benefício
 
-**Orçamento de referência preservado para duas pessoas (ainda não validado para a logística final):** **R$ 37.200–54.000**, com contingência de 10%, para 16 dias porta a porta e 13 noites, no cenário orçamentário anterior sem pernoite em Abu Simbel. A faixa inclui voos, hospedagem, transporte, atrações/guias, seguro, vistos e despesas diversas, conforme seção 15. A meta intermediária de trabalho indicada é cerca de R$ 45.000 para o casal. Não usar esta faixa para o cenário com pernoite em Abu Simbel sem recalcular.
+**Orçamento de referência histórico para duas pessoas (ainda não validado para a logística final):** **R$ 37.200–54.000**, com contingência de 10%, para 16 dias porta a porta e 13 noites, no cenário orçamentário anterior sem pernoite em Abu Simbel. A faixa inclui voos, hospedagem, transporte, atrações/guias, seguro, vistos e despesas diversas, conforme seção 15. A meta intermediária de trabalho indicada é cerca de R$ 45.000 para o casal. Não usar esta faixa para o cenário com pernoite em Abu Simbel sem recalcular.
 
 ### 6. Rota detalhada e sequência geográfica
 
@@ -161,11 +161,11 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 | Luxor | 3 | Margens leste e oeste |
 | Aswan — cenário sem pernoite em Abu Simbel | 4 | Inclui a noite após a visita aérea/retorno no mesmo dia |
 | Cairo — noite de conexão/retorno | 1 | Margem antes do voo internacional |
-| **Total do cenário-base sem pernoite em Abu Simbel** | **13** | **Orçamento vigente: duas pessoas, 16 dias porta a porta** |
+| **Total do cenário de referência sem pernoite em Abu Simbel** | **13** | **Modelo histórico para duas pessoas, 16 dias porta a porta** |
 
 **Variante com pernoite em Abu Simbel (não aprovada):** substituir uma das quatro noites de Aswan por uma noite em Abu Simbel, mantendo 13 noites: Cairo/Gizé 5 + Cairo de retorno 1; Luxor 3; Aswan 3; Abu Simbel 1. O orçamento atual não cobre essa distribuição e não foi recalculado.
 
-O orçamento atual pressupõe quarto duplo confortável, com banheiro privativo e ar-condicionado. As áreas abaixo são **zonas candidatas**, não hotéis escolhidos nem disponibilidade verificada. A seleção final deve comparar o endereço exato, o trajeto com bagagem e o preço total.
+O orçamento de referência pressupõe quarto duplo confortável, com banheiro privativo e ar-condicionado. As áreas abaixo são **zonas candidatas**, não hotéis escolhidos nem disponibilidade verificada. A seleção final deve comparar o endereço exato, o trajeto com bagagem e o preço total.
 
 | Base | Áreas candidatas | Vantagens e compromissos a avaliar |
 |---|---|---|
@@ -560,7 +560,7 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 | Hospedagem | R$ 5.900–8.900 | 13 noites em quarto duplo confortável; Cairo/Gizé (incluindo retorno), Luxor e Aswan; impostos e variação de localização considerados em faixa. |
 | Transporte interno | R$ 4.500–7.500 | Dois voos domésticos (Cairo–Luxor e Aswan–Cairo), trem diurno Luxor–Aswan, traslados aeroportuários, deslocamentos urbanos e transfers necessários. |
 | Alimentação | R$ 4.100–5.900 | Duas pessoas; cafés da manhã conforme hotel e refeições simples/intermediárias, água e bebidas não alcoólicas. |
-| Atrações, guias e excursões | R$ 3.800–6.200 | Ingressos principais, Saqqara/Mênfis com transporte/guia, margem leste/oeste de Luxor, Philae e Abu Simbel compartilhado. Não inclui tumbas especiais nem Quéops por dentro. |
+| Atrações, guias e excursões | R$ 3.800–6.200 | Modelo anterior: ingressos principais, Saqqara/Mênfis, Luxor, Philae e excursão rodoviária compartilhada a Abu Simbel. Esta última premissa é incompatível com o limite de bate-volta; recalcular para voo comprovado ou pernoite. Não inclui tumbas especiais nem Quéops por dentro. |
 | Seguro-viagem | R$ 600–1.100 | Duas pessoas, 16 dias, cobertura médica e assistência; cotação individual futura necessária. |
 | Vistos | R$ 350–500 | Provisão para dois e-Visa de entrada única, atualmente US$ 30 cada, mais variação cambial/taxas. |
 | Internet, gorjetas e despesas diversas | R$ 600–1.000 | eSIM/chip, gorjetas, taxas pequenas e margem de gastos locais. |
@@ -695,7 +695,7 @@ Pendências e decisões: a consolidar. Sugestões e alternativas não constituem
 - **11/12/2026 — atualização da Skill v1.10 (regra dos três meses):** o período principal março–abril foi reancorado em 2027, com datas representativas de 15–30/03/2027; outubro–novembro/2027 passou a ser a alternativa comparável. As faixas de R$ 37,2–54,0 mil e R$ 38,1–55,7 mil foram mantidas como estimativas modeladas de planejamento, sem ajuste automático por ano, pois não há base tarifária futura suficiente para quantificar uma diferença confiável. Roteiro, 13 noites, categorias e contingência de 10% permanecem idênticos. Nenhuma reserva foi feita.
 
 - **11/12/2026 — adequação inicial à Skill v1.20:** incluída classificação A–E das atrações com acesso e serviços específicos do Egito; corrigida a classificação de Abu Simbel, retirando a excursão rodoviária de 3–3h30 por sentido da categoria de bate-volta. Mantida como possibilidade condicional a visita aérea sazonal no mesmo dia, sujeita a confirmação de horários, transfers e tempo útil; acrescentada a alternativa terrestre com pernoite. Incluída seção de hospedagem com áreas candidatas e critérios práticos de privacidade, segurança, localização, bagagem, preço total e clima. Nenhuma noite, base, orçamento ou decisão principal foi alterada; a escolha entre voo e pernoite permanece pendente de aprovação. Fontes de transporte consultadas em 11/12/2026.
-- **12/12/2026 — ajuste de fluxo de Abu Simbel:** a pernoite terrestre passou a ser a alternativa preferencial para estudo, mas não obrigatória. O calendário foi organizado como Aswan → Abu Simbel (uma noite) → Aswan, substituindo uma noite de Aswan em vez de acrescentar automaticamente uma noite ou dia. O dia de retorno fica sem excursões adicionais e preserva margem antes do voo Aswan–Cairo. A alternativa aérea no mesmo dia permanece condicional; se a logística terrestre não encaixar sem prejudicar o retorno, Abu Simbel continua opcional fora do calendário-base. Orçamento atual não recalculado.
+- **12/12/2026 — ajuste de fluxo de Abu Simbel:** a pernoite terrestre passou a ser a alternativa preferencial para estudo, mas não obrigatória. O calendário foi organizado como Aswan → Abu Simbel (uma noite) → Aswan, substituindo uma noite de Aswan em vez de acrescentar automaticamente uma noite ou dia. O dia de retorno fica sem excursões adicionais e preserva margem antes do voo Aswan–Cairo. A alternativa aérea no mesmo dia permanece condicional; se a logística terrestre não encaixar sem prejudicar o retorno, Abu Simbel continua opcional fora do calendário-base. Orçamento de referência não recalculado.
 
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
