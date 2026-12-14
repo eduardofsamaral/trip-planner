@@ -267,6 +267,8 @@ Os tempos abaixo são estimativas por sentido desde a hospedagem, incluindo aces
 
 ### 9. Atrações por cidade ou região
 
+O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atrações destacadas. A prioridade é editorial e não equivale a reserva. Campos operacionais não presentes nas fontes atuais ficam identificados como pendentes; a fotografia não comprova horários, tarifas, acessibilidade ou condições de acesso.
+
 #### Índice de cidades e regiões
 
 - [Marrakech](#marrakech)
@@ -361,6 +363,8 @@ As imagens não foram alteradas. CC BY requer atribuição; CC BY-SA também exi
 
 ### 10. Gastronomia e culinária local
 
+As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurante será separada e só será criada quando houver prova recente do item no menu e imagem pertinente com direitos de uso identificados.
+
 #### Tajine
 
 ![Tajine marroquino servido em recipiente tradicional](https://commons.wikimedia.org/wiki/Special:FilePath/Tajine.JPG?width=960)
@@ -368,6 +372,20 @@ As imagens não foram alteradas. CC BY requer atribuição; CC BY-SA também exi
 **Contexto:** Preparação cozida lentamente em recipiente tradicional; ingredientes e acompanhamentos variam por região e estabelecimento.
 
 *Imagem ilustrativa de tajine; ingredientes, acompanhamentos e temperos variam por região e estabelecimento. Fotografia de Anvar11, [origem](https://commons.wikimedia.org/wiki/File:Tajine.JPG), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
+
+**Nome e tipo:** tajine — nome do recipiente de barro com tampa cônica e, por extensão, das preparações cozidas nele; especialidade marroquina com variações regionais.
+
+**Ingredientes tradicionais:** cordeiro, frango ou peixe, vegetais, azeitonas, limão em conserva, ameixas ou damascos e especiarias, conforme a receita.
+
+**Preparo/sabor/textura:** cozimento lento em recipiente fechado, que concentra os sucos; textura macia e molho aromático. Não existe uma única receita de tajine.
+
+**Momento/sazonalidade:** almoço ou jantar, ao longo do ano; ingredientes acompanham a estação.
+
+**Alergênicos/cuidados:** possíveis frutos secos, gergelim, laticínios ou glúten em acompanhamentos; confirmar composição.
+
+**Onde provar:** restaurantes marroquinos e casas tradicionais; nenhum menu de estabelecimento específico confirmado. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** [Visit Morocco — Food & Drinks](https://www.visitmorocco.com/en/travel-info/food-drinks).
 
 #### Chá marroquino de hortelã
 
@@ -377,6 +395,20 @@ As imagens não foram alteradas. CC BY requer atribuição; CC BY-SA também exi
 
 *Imagem ilustrativa do chá de hortelã, associado à hospitalidade e ao convívio no Marrocos. Fotografia de Tola Akindipe, [origem](https://commons.wikimedia.org/wiki/File:Moroccan_Mint_Tea.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
+**Nome e tipo:** atay b’nana — chá verde com hortelã, bebida de hospitalidade e convívio no Marrocos.
+
+**Ingredientes tradicionais:** chá verde (frequentemente gunpowder), folhas de hortelã, água e açúcar; proporções variam por casa e região.
+
+**Preparo/sabor/textura:** infusão servida quente, frequentemente vertida de certa altura para formar espuma; sabor herbal, adstringente e muitas vezes doce.
+
+**Momento/sazonalidade:** consumido ao longo do dia e oferecido a visitantes; não depende de estação específica.
+
+**Alergênicos/cuidados:** a receita simples não costuma incluir alergênicos prioritários, mas confirmar misturas, ervas adicionais e utensílios em caso de sensibilidade.
+
+**Onde provar:** cafés, restaurantes, riads e casas de chá; nenhum estabelecimento/menu específico confirmado. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** [Visit Morocco — Food & Drinks](https://www.visitmorocco.com/en/travel-info/food-drinks).
+
 
 
 - **Marrakech:** tanjia marrakchia (carne cozida lentamente em recipiente de barro), tajine, pastilla, harira e chá de hortelã; tanjia é uma especialidade especialmente associada a Marrakech. [Visit Morocco — Food & Drinks](https://www.visitmorocco.com/en/travel-info/food-drinks).
@@ -385,6 +417,16 @@ As imagens não foram alteradas. CC BY requer atribuição; CC BY-SA também exi
 - **Rabat:** r’fissa (frango com lentilhas e msemen), tajine de peixe e saladas marroquinas; a r’fissa é uma especialidade tradicional associada a Casablanca e também encontrada em outras cidades. [Visit Morocco — Food & Drinks](https://www.visitmorocco.com/en/travel-info/food-drinks).
 - **Casablanca:** r’fissa, peixe e frutos do mar, tajines e pastelaria marroquina; confirmar no menu de cada estabelecimento.
 - **Nota prática:** perguntar sobre amendoim, frutos secos, gergelim e laticínios em doces e molhos; confirmar água engarrafada e ingredientes com o operador do Saara. Cuscuz é tradicionalmente servido em muitas casas às sextas-feiras, mas a oferta diária varia.
+#### Auditoria das imagens de restaurantes e gastronomia
+
+As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou bebidas**, não fotografias de fachadas, interiores ou ambientes de restaurantes. Portanto, não devem ser usadas como imagem de um estabelecimento nem como prova de que ele serve o prato hoje. A avaliação por imagem é:
+
+| Imagem atual | O que representa | Decisão editorial |
+|---|---|---|
+| Tajine | Fotografia de preparação/prato em recipiente tradicional; não identifica restaurante | Manter como imagem do prato |
+| Chá de hortelã | Fotografia da bebida; não identifica café ou restaurante | Manter como imagem da bebida |
+
+**Estabelecimentos:** esta versão não inclui fotografias de restaurantes porque ainda não há, para os locais citados, uma combinação validada de estabelecimento específico, evidência recente do prato no menu e imagem com licença/condição de uso clara. Quando a fonte oficial tiver fotografia, mas os direitos de reprodução não estiverem claros, manteremos link para a página e não copiaremos a imagem. Nenhuma sugestão equivale a reserva.
 
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
@@ -796,6 +838,7 @@ As referências de passagens (KAYAK/Trip.com), excursão, ingressos e câmbio fo
 ### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
 #### Histórico de alterações
+- **13/12/2026 — padronização visual das seções 9 e 10:** acrescentadas fichas editoriais às atrações ilustradas, fichas gastronômicas para os pratos fotografados e auditoria das imagens de estabelecimentos. Fotos de pratos foram explicitamente separadas de fotos de restaurantes; a imagem de tourtière foi retirada por não representar de forma comprovada o prato tradicional. Dados operacionais e menus não confirmados foram marcados como pendentes. Rotas, bases, noites e decisões preservadas.
 - **12/12/2026 — aplicação editorial da Skill 1.33:** separadas as seções de atrações por cidade/região e gastronomia; movida a classificação de acesso/excursões para depois delas; renumeradas as seções seguintes e atualizados os links principais. Rotas, bases, noites e decisões preservadas. Galerias de abertura e imagens de atrações e culinária foram atualizadas; créditos e licenças foram registrados.
 
 **12/12/2026 — decisão de duração em Fez:** fixadas 4 noites em Fez; saída para Rabat no Dia 12. Eliminada a alternativa de quinta noite, mantendo 13 noites no destino e 10 noites de hospedagem fora do pacote. A provisão de hospedagem continua preliminar e deverá ser reconfirmada com opções reais; nenhuma cidade ou atração foi adicionada ou removida.
