@@ -329,6 +329,8 @@ Esta seção fica imediatamente após **Cidades-base e noites** para permitir a 
 
 ### 9. Atrações por cidade ou região
 
+> **Leitura visual:** comece pelas fotografias e fichas das atrações prioritárias; em seguida, use o catálogo por cidade para entender o encaixe no roteiro. As imagens ilustram os lugares, mas não confirmam funcionamento, acesso ou condições na data da viagem.
+
 #### Índice de cidades e regiões
 
 - [Tóquio](#tóquio)
@@ -343,55 +345,6 @@ Esta seção fica imediatamente após **Cidades-base e noites** para permitir a 
 - [Hiroshima e Miyajima](#hiroshima-e-miyajima)
 - [Osaka](#osaka)
 
-
-#### Atrações e passeios por cidade ou região
-
-### Tóquio
-- Selecionar bairros históricos, museus e arquitetura conforme interesse; evitar transformar a etapa em foco principal.
-- Reservar tempo para chegada, fuso e adaptação.
-
-### Kawaguchiko / Cinco Lagos
-- Paisagens do Monte Fuji, lagos e mirantes; escolher atividades conforme clima e visibilidade.
-- Não prometer vista do Fuji em datas específicas; incluir plano alternativo para céu encoberto.
-
-### Hakone
-- Ryokan tradicional e banho termal (onsen) como experiência principal.
-- Avaliar circuito local de transporte, museus e paisagens apenas se couber sem sobrecarregar a noite de hospedagem.
-
-### Nagoya
-- Usar a parada como pausa entre Hakone e Takayama, sem tentar cobrir a cidade inteira.
-- Priorizar o **Castelo de Nagoya** e, se o horário de chegada permitir, o Tokugawa Art Museum/Tokugawaen ou o Atsuta Jingu.
-- A JNTO sugere um dia para Nagoya, com foco no castelo, museu industrial Toyota e gastronomia regional; com apenas uma noite, escolher uma ou duas atrações, não todas. [JNTO — A Taste of Nagoya](https://faq.japan-travel.jnto.go.jp/en/itineraries/a-taste-of-nagoya/).
-
-### Takayama
-- Sanmachi Suji/centro histórico, casas de madeira, mercados e cultura regional.
-- Considerar Shirakawa-go como parada de passagem entre Takayama e Kanazawa, em vez de excursão de ida e volta.
-
-### Kanazawa
-- Jardim Kenrokuen, distrito samurai Nagamachi, Higashi Chaya e patrimônio cultural.
-- Dois dias permitem explorar a cidade sem comprimir os deslocamentos.
-
-### Quioto
-- Templos e santuários, jardins, bairros históricos de Higashiyama/Gion e experiências culturais tradicionais.
-- Distribuir atrações por áreas para evitar cruzar a cidade repetidamente.
-
-### Nara — bate-volta desde Quioto
-- Parque de Nara, Todai-ji, Kasuga Taisha e área histórica.
-- Manter como bate-volta sem troca de hotel; confirmar tempos completos entre hospedagem, estação, trem e atrações.
-
-### Uji — bate-volta de meio dia desde Kyoto
-- Byodo-in, Ujigami-jinja, rio Uji, lojas tradicionais de chá e referências literárias do período Heian.
-- Priorizar a área central, que pode ser percorrida a pé a partir das estações; manter como passeio opcional de meio dia, sem pernoite.
-- Fonte de acesso e contexto: [JNTO — Uji](https://www.japan.travel/en/spot/2017/).
-
-### Hiroshima e Miyajima
-- Hiroshima: Parque Memorial da Paz e museu, com tempo para visita respeitosa e sem pressa.
-- Miyajima: santuário Itsukushima e área histórica; excursão de dia inteiro, considerando trem local e ferry.
-- Um ou dois pernoites em Hiroshima, conforme a inclusão de Miyajima e horários.
-
-### Osaka
-- Estadia curta para gastronomia, bairros e atrações selecionadas.
-- Não retirar noites de Quioto ou Kanazawa para ampliar Osaka, salvo mudança explícita de prioridade.
 
 #### Fotografias das atrações por cidade/região
 
@@ -491,7 +444,66 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 As licenças CC BY exigem atribuição; as licenças CC BY-SA também exigem que adaptações sejam compartilhadas sob licença compatível. Não foram feitas alterações nas fotografias. Conferir novamente as páginas de origem caso as imagens sejam reutilizadas fora deste documento.
 
-### 10. Gastronomia e culinária local
+#
+
+#### Atrações e passeios por cidade ou região
+
+### Tóquio
+- Selecionar bairros históricos, museus e arquitetura conforme interesse; evitar transformar a etapa em foco principal.
+- Reservar tempo para chegada, fuso e adaptação.
+
+### Kawaguchiko / Cinco Lagos
+- Paisagens do Monte Fuji, lagos e mirantes; escolher atividades conforme clima e visibilidade.
+- Não prometer vista do Fuji em datas específicas; incluir plano alternativo para céu encoberto.
+
+### Hakone
+- Ryokan tradicional e banho termal (onsen) como experiência principal.
+- Avaliar circuito local de transporte, museus e paisagens apenas se couber sem sobrecarregar a noite de hospedagem.
+
+### Nagoya
+- Usar a parada como pausa entre Hakone e Takayama, sem tentar cobrir a cidade inteira.
+- Priorizar o **Castelo de Nagoya** e, se o horário de chegada permitir, o Tokugawa Art Museum/Tokugawaen ou o Atsuta Jingu.
+- A JNTO sugere um dia para Nagoya, com foco no castelo, museu industrial Toyota e gastronomia regional; com apenas uma noite, escolher uma ou duas atrações, não todas. [JNTO — A Taste of Nagoya](https://faq.japan-travel.jnto.go.jp/en/itineraries/a-taste-of-nagoya/).
+
+### Takayama
+- Sanmachi Suji/centro histórico, casas de madeira, mercados e cultura regional.
+- Considerar Shirakawa-go como parada de passagem entre Takayama e Kanazawa, em vez de excursão de ida e volta.
+
+### Kanazawa
+- Jardim Kenrokuen, distrito samurai Nagamachi, Higashi Chaya e patrimônio cultural.
+- Dois dias permitem explorar a cidade sem comprimir os deslocamentos.
+
+### Quioto
+- Templos e santuários, jardins, bairros históricos de Higashiyama/Gion e experiências culturais tradicionais.
+- Distribuir atrações por áreas para evitar cruzar a cidade repetidamente.
+
+### Nara — bate-volta desde Quioto
+- Parque de Nara, Todai-ji, Kasuga Taisha e área histórica.
+- Manter como bate-volta sem troca de hotel; confirmar tempos completos entre hospedagem, estação, trem e atrações.
+
+### Uji — bate-volta de meio dia desde Kyoto
+- Byodo-in, Ujigami-jinja, rio Uji, lojas tradicionais de chá e referências literárias do período Heian.
+- Priorizar a área central, que pode ser percorrida a pé a partir das estações; manter como passeio opcional de meio dia, sem pernoite.
+- Fonte de acesso e contexto: [JNTO — Uji](https://www.japan.travel/en/spot/2017/).
+
+### Hiroshima e Miyajima
+- Hiroshima: Parque Memorial da Paz e museu, com tempo para visita respeitosa e sem pressa.
+- Miyajima: santuário Itsukushima e área histórica; excursão de dia inteiro, considerando trem local e ferry.
+- Um ou dois pernoites em Hiroshima, conforme a inclusão de Miyajima e horários.
+
+### Osaka
+- Estadia curta para gastronomia, bairros e atrações selecionadas.
+- Não retirar noites de Quioto ou Kanazawa para ampliar Osaka, salvo mudança explícita de prioridade.
+
+
+## 10. Gastronomia e culinária local
+
+> **Fichas gastronômicas:** as fotografias junto aos pratos são referências visuais da preparação, não prova de ingredientes, alergênicos ou oferta atual em um restaurante. As especialidades por cidade estão separadas abaixo para facilitar a leitura e a seleção por base.
+
+### Restaurantes e mercados — auditoria visual e confirmação
+**Resultado da revisão:** as fotografias atualmente incorporadas nesta seção representam pratos ou bebidas; nenhuma é uma fotografia identificada de fachada, salão ou ambiente de um restaurante recomendado. Algumas imagens mostram comida servida em contexto de restaurante, mas isso não identifica nem valida o estabelecimento.
+
+**Decisão editorial:** manter essas imagens somente como ilustrações dos pratos, com os créditos correspondentes. Não reutilizá-las como fotografia de restaurante e não acrescentar imagens genéricas de interiores/fachadas. Nesta versão, não há fichas individuais de estabelecimentos com menu atual confirmado; por isso, não há fotografias de restaurantes aprovadas. Uma futura ficha de estabelecimento deverá reunir, separadamente, evidência atual do menu, endereço, bairro, faixa de preço, estado de confirmação e imagem específica com origem, autor e licença verificáveis.
 
 #### Sushi
 
@@ -511,14 +523,30 @@ As licenças CC BY exigem atribuição; as licenças CC BY-SA também exigem que
 
 
 
-- **Tóquio:** monjayaki, fukagawa-meshi (arroz com mariscos) e sushi; há ampla oferta nacional, mas esses pratos têm associação local. [JNTO — Regional Specialities](https://www.japan.travel/en/au/experience/cuisine/regional-specialities/).
-- **Kanazawa:** jibuni (ensopado de pato), kaisen-don e frutos do mar sazonais do Mar do Japão; hanton rice e Kanazawa oden são opções casuais locais. [Visit Kanazawa — FAQ e especialidades](https://visitkanazawa.jp/en/faq/).
-- **Takayama e Shirakawa-go:** Hida beef, hoba miso (pasta de soja grelhada em folha de magnólia) e gohei-mochi; especialidades de montanha, com disponibilidade variável por estabelecimento.
-- **Kyoto:** yudofu, obanzai (pequenos pratos caseiros sazonais), yuba e wagashi; priorizar refeições sazonais e menus de tofu. [JNTO — Regional Specialities](https://www.japan.travel/en/au/experience/cuisine/regional-specialities/).
-- **Osaka:** takoyaki e okonomiyaki; pratos de rua e refeições informais associados à cidade. [JNTO — Local Cuisine in Western Japan](https://faq.japan-travel.jnto.go.jp/en/gastronomy/local-cuisine-western-japan/).
-- **Nagoya:** miso-katsu, miso-nikomi udon e kishimen; o hatcho miso é elemento marcante da cozinha regional. [JNTO — Local Cuisine in Western Japan](https://faq.japan-travel.jnto.go.jp/en/gastronomy/local-cuisine-western-japan/).
-- **Nara, Hiroshima/Miyajima e Hakone/Kawaguchiko:** buscar kakinoha-zushi e persimmon leaf sushi em Nara; okonomiyaki estilo Hiroshima e ostras na região de Hiroshima/Miyajima; soba, tofu e pratos de ryokan na região de Hakone/Fuji. A oferta específica deve ser confirmada no menu do estabelecimento escolhido.
-- **Nota prática:** verificar ingredientes de caldos dashi, molho de soja, missô e frutos do mar quando houver alergias ou restrições; a presença de um prato regional não garante que todos os restaurantes o sirvam.
+#### Tóquio
+
+**Especialidades e contexto local:** monjayaki, fukagawa-meshi (arroz com mariscos) e sushi; há ampla oferta nacional, mas esses pratos têm associação local. [JNTO — Regional Specialities](https://www.japan.travel/en/au/experience/cuisine/regional-specialities/).
+#### Kanazawa
+
+**Especialidades e contexto local:** jibuni (ensopado de pato), kaisen-don e frutos do mar sazonais do Mar do Japão; hanton rice e Kanazawa oden são opções casuais locais. [Visit Kanazawa — FAQ e especialidades](https://visitkanazawa.jp/en/faq/).
+#### Takayama e Shirakawa-go
+
+**Especialidades e contexto local:** Hida beef, hoba miso (pasta de soja grelhada em folha de magnólia) e gohei-mochi; especialidades de montanha, com disponibilidade variável por estabelecimento.
+#### Kyoto
+
+**Especialidades e contexto local:** yudofu, obanzai (pequenos pratos caseiros sazonais), yuba e wagashi; priorizar refeições sazonais e menus de tofu. [JNTO — Regional Specialities](https://www.japan.travel/en/au/experience/cuisine/regional-specialities/).
+#### Osaka
+
+**Especialidades e contexto local:** takoyaki e okonomiyaki; pratos de rua e refeições informais associados à cidade. [JNTO — Local Cuisine in Western Japan](https://faq.japan-travel.jnto.go.jp/en/gastronomy/local-cuisine-western-japan/).
+#### Nagoya
+
+**Especialidades e contexto local:** miso-katsu, miso-nikomi udon e kishimen; o hatcho miso é elemento marcante da cozinha regional. [JNTO — Local Cuisine in Western Japan](https://faq.japan-travel.jnto.go.jp/en/gastronomy/local-cuisine-western-japan/).
+#### Nara, Hiroshima/Miyajima e Hakone/Kawaguchiko
+
+**Especialidades e contexto local:** buscar kakinoha-zushi e persimmon leaf sushi em Nara; okonomiyaki estilo Hiroshima e ostras na região de Hiroshima/Miyajima; soba, tofu e pratos de ryokan na região de Hakone/Fuji. A oferta específica deve ser confirmada no menu do estabelecimento escolhido.
+#### Nota prática
+
+**Especialidades e contexto local:** verificar ingredientes de caldos dashi, molho de soja, missô e frutos do mar quando houver alergias ou restrições; a presença de um prato regional não garante que todos os restaurantes o sirvam.
 
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
