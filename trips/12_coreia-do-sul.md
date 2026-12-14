@@ -228,6 +228,8 @@ Os tempos abaixo são estimativas por sentido e precisam ser reconfirmados com h
 
 ### 9. Atrações por cidade ou região
 
+> **Leitura visual:** comece pelas fotografias e fichas das atrações prioritárias; em seguida, use o catálogo por cidade para entender o encaixe no roteiro. As imagens ilustram os lugares, mas não confirmam funcionamento, acesso ou condições na data da viagem.
+
 #### Índice de cidades e regiões
 
 - [Seul — atrações](#seul)
@@ -242,34 +244,6 @@ Os tempos abaixo são estimativas por sentido e precisam ser reconfirmados com h
 - [Gyeongju — gastronomia](#gastronomia-—-gyeongju)
 - [Daegu — gastronomia](#gastronomia-—-daegu)
 
-
-#### Atrações e passeios por cidade ou região
-#### Atrações e passeios por cidade ou região
-A lista abaixo organiza por cidade as atrações já contempladas na tabela de acesso A–E; não representa inclusão de novos destinos nem seleção definitiva de ingressos.
-
-#### Seul
-
-Gyeongbokgung, Changdeokgung, Bukchon e museus centrais.
-
-#### Jeju
-
-Noksan-ro, Seongsan, costa leste, Seogwipo e atrações da costa sul.
-
-#### Busan
-
-Gamcheon, centro histórico e mercados, Haedong Yonggungsa, praias e bairros costeiros.
-
-#### Gyeongju
-
-Daereungwon, Cheomseongdae, Donggung & Wolji, Bulguksa e Seokguram.
-
-#### Daegu
-
-Seomun Market, Modern History Alley, Cheongna Hill, Kim Kwang-seok-gil e Dongseong-ro; Palgongsan/Donghwasa permanece alternativa.
-
-#### Bate-voltas desde Seul
-
-Jeonju Hanok Village, Gyeonggijeon e gastronomia; Gangneung, Gyeongpo e Anmok Coffee Street.
 
 #### Fotografias das atrações por cidade/região
 
@@ -320,7 +294,45 @@ As imagens abaixo são referências visuais dos lugares incluídos no roteiro. A
 
 As imagens não foram alteradas. CC BY exige atribuição; CC BY-SA exige atribuição e que adaptações sejam compartilhadas sob licença compatível. CC0 permite reutilização sem exigência de atribuição, embora o crédito tenha sido mantido. Conferir novamente as páginas de origem antes de qualquer reutilização fora deste documento.
 
-### 10. Gastronomia e culinária local
+#
+
+#### Atrações e passeios por cidade ou região
+#### Atrações e passeios por cidade ou região
+A lista abaixo organiza por cidade as atrações já contempladas na tabela de acesso A–E; não representa inclusão de novos destinos nem seleção definitiva de ingressos.
+
+#### Seul
+
+Gyeongbokgung, Changdeokgung, Bukchon e museus centrais.
+
+#### Jeju
+
+Noksan-ro, Seongsan, costa leste, Seogwipo e atrações da costa sul.
+
+#### Busan
+
+Gamcheon, centro histórico e mercados, Haedong Yonggungsa, praias e bairros costeiros.
+
+#### Gyeongju
+
+Daereungwon, Cheomseongdae, Donggung & Wolji, Bulguksa e Seokguram.
+
+#### Daegu
+
+Seomun Market, Modern History Alley, Cheongna Hill, Kim Kwang-seok-gil e Dongseong-ro; Palgongsan/Donghwasa permanece alternativa.
+
+#### Bate-voltas desde Seul
+
+Jeonju Hanok Village, Gyeonggijeon e gastronomia; Gangneung, Gyeongpo e Anmok Coffee Street.
+
+
+## 10. Gastronomia e culinária local
+
+> **Fichas gastronômicas:** as fotografias junto aos pratos são referências visuais da preparação, não prova de ingredientes, alergênicos ou oferta atual em um restaurante. As especialidades por cidade estão separadas abaixo para facilitar a leitura e a seleção por base.
+
+### Restaurantes e mercados — auditoria visual e confirmação
+**Resultado da revisão:** as fotografias atualmente incorporadas nesta seção representam pratos ou bebidas; nenhuma é uma fotografia identificada de fachada, salão ou ambiente de um restaurante recomendado. Algumas imagens mostram comida servida em contexto de restaurante, mas isso não identifica nem valida o estabelecimento.
+
+**Decisão editorial:** manter essas imagens somente como ilustrações dos pratos, com os créditos correspondentes. Não reutilizá-las como fotografia de restaurante e não acrescentar imagens genéricas de interiores/fachadas. Nesta versão, não há fichas individuais de estabelecimentos com menu atual confirmado; por isso, não há fotografias de restaurantes aprovadas. Uma futura ficha de estabelecimento deverá reunir, separadamente, evidência atual do menu, endereço, bairro, faixa de preço, estado de confirmação e imagem específica com origem, autor e licença verificáveis.
 
 #### Bibimbap
 
@@ -359,7 +371,9 @@ Hwangnam-ppang (doce recheado de pasta de feijão vermelho), chalborippang e ssa
 ##### Gastronomia — Daegu
 
 makchang gui (intestino grelhado), jjimgalbi (costela bovina apimentada) e napjak mandu (dumplings achatados). [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593853).
-- **Nota prática:** muitos pratos usam soja, gergelim, frutos do mar, pimenta e caldos de peixe/carne; confirmar ingredientes e preparo em caso de alergias ou dieta. A disponibilidade de pratos regionais varia conforme restaurante.
+#### Nota prática
+
+**Especialidades e contexto local:** muitos pratos usam soja, gergelim, frutos do mar, pimenta e caldos de peixe/carne; confirmar ingredientes e preparo em caso de alergias ou dieta. A disponibilidade de pratos regionais varia conforme restaurante.
 
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
