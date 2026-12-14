@@ -448,7 +448,6 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 
 #
 
-
 </article>
 #### Gastronomia — Seul
 
@@ -494,6 +493,8 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 #
 
+<article class="experience-card" markdown="1">
+
 #### Donsadon Main Store — Jeju
 **Fotografia do estabelecimento:** não incorporada. A página oficial contém imagens, mas não informa licença aberta de reutilização; o link oficial abaixo permite consultar a fotografia na fonte original.
 
@@ -503,6 +504,8 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 - **Contato:** +82 64 746 8989.
 - **Fontes:** [VISITKOREA — Donsadon Main Store](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=53559), consulta em 13/12/2026.
 - **Imagem do estabelecimento:** a ficha turística oficial contém fotografias do local e da experiência de preparo. Os termos do VisitJeju reservam os direitos de imagens e exigem autorização adicional; por isso, não reproduzir a fotografia no documento. [Abrir a ficha visual oficial do Donsadon](https://www.visitjeju.net/en/detail/view?contentsid=CNTS_000000000020104&menuId=DOM_000001818000000003).
+
+</article>
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
 #### Atrações por modalidade de acesso e excursões específicas
