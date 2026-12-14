@@ -180,6 +180,9 @@ img { border-radius: 12px; }
 .experience-card__detail p:last-child { margin-bottom: 0; }
 .experience-card__detail--tip { border-left: 3px solid var(--atlas-accent); }
 .experience-card--feature { overflow: hidden; }
+@media (max-width: 900px) {
+  .experience-card__stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 720px) {
   .experience-card__hero { grid-template-columns: 1fr; }
   .experience-card__stats { gap: .45rem; }
