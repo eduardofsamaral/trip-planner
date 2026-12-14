@@ -283,12 +283,26 @@ As imagens abaixo são referências visuais dos lugares incluídos no roteiro. A
 
 ![Palácio Gyeongbokgung, em Seul](https://commons.wikimedia.org/wiki/Special:FilePath/Gyeongbokgung_Palace.jpg?width=960)
 
+> **Categoria:** Patrimônio histórico e arquitetura.
+> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
+> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+
 **Contexto:** Complexo palaciano central da capital; verificar dias de fechamento, horários e regras de visitação.
 
 ### Jeonju — arquitetura hanok
 #### Jeonju Hanok Village
 
 ![Vila tradicional de Jeonju Hanok](https://commons.wikimedia.org/wiki/Special:FilePath/Jeonju_Hanok_Village_South_Korea_01.jpg?width=960)
+
+> **Categoria:** Paisagem urbana / patrimônio.
+> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
+> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
 
 **Contexto:** Conjunto de casas tradicionais e ruas históricas no bate-volta desde Seul; reservar o dia para o centro histórico e a gastronomia.
 
@@ -297,6 +311,13 @@ As imagens abaixo são referências visuais dos lugares incluídos no roteiro. A
 
 ![Paisagem costeira de Gangneung](https://commons.wikimedia.org/wiki/Special:FilePath/Gangneung%2C_Korea.jpg?width=960)
 
+> **Categoria:** Paisagem natural / área ao ar livre.
+> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
+> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+
 **Contexto:** Paisagem costeira da costa leste, com Gyeongpo e Anmok; a visita depende do transporte local e do clima.
 
 ### Gyeongju — Bulguksa no outono
@@ -304,12 +325,26 @@ As imagens abaixo são referências visuais dos lugares incluídos no roteiro. A
 
 ![Templo Bulguksa cercado por cores de outono](https://commons.wikimedia.org/wiki/Special:FilePath/Bulguksa_in_Autumn.jpg?width=960)
 
+> **Categoria:** Patrimônio histórico e arquitetura.
+> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
+> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+
 **Contexto:** Patrimônio budista da antiga Silla; combinar com Seokguram apenas após validar ônibus, intervalos e tempo útil.
 
 ### Busan — Gamcheon Culture Village
 #### Gamcheon Culture Village — Busan
 
 ![Casas coloridas de Gamcheon Culture Village, Busan](https://commons.wikimedia.org/wiki/Special:FilePath/Gamcheon_Culture_Village_in_Busan%2C_South_Korea.jpg?width=960)
+
+> **Categoria:** Atração cultural ou paisagística.
+> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
+> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
 
 **Contexto:** Bairro de encosta com arte e ruas coloridas; considerar subidas, escadarias e respeito às áreas residenciais.
 
