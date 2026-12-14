@@ -1,5 +1,6 @@
 ---
 number: "05"
+permalink: /trips/egito/
 title: "Egito"
 region: "África"
 countries: ["Egito"]
