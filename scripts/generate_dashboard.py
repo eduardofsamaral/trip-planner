@@ -16,6 +16,7 @@ COLORS = {"avancado": "#287A5B", "parcial": "#B7791F", "inicial": "#64748B"}
 LABELS = {"avancado": "Avançado", "parcial": "Parcial", "inicial": "Inicial"}
 GROUP_LABELS = {"avancado": "Refinamento avançado", "parcial": "Refinamento parcial", "inicial": "Etapa inicial"}
 REQUIRED_METADATA_FIELDS = {"id", "name"}
+LEGACY_METADATA_FIELDS = {"trip_id", "trip_name"}
 OPTIONAL_METADATA_FIELDS = {
     "region", "countries", "status", "season", "duration_nights", "duration_days",
     "start_city", "end_city", "cover_image", "cover_alt", "cover_credit",
@@ -69,7 +70,7 @@ def parse_frontmatter(content):
         key, raw_value = match.groups()
         if key in values:
             raise ValueError(f"campo duplicado no frontmatter: {key}")
-        if key not in REQUIRED_METADATA_FIELDS | OPTIONAL_METADATA_FIELDS:
+        if key not in REQUIRED_METADATA_FIELDS | OPTIONAL_METADATA_FIELDS | LEGACY_METADATA_FIELDS:
             raise ValueError(f"campo de metadados não reconhecido: {key}")
         try:
             if raw_value == "null":
@@ -84,13 +85,19 @@ def parse_frontmatter(content):
             raise ValueError(f"valor inválido para {key}: {raw_value!r}") from exc
         values[key] = value
 
+    for old_key, new_key in (("trip_id", "id"), ("trip_name", "name")):
+        if old_key in values:
+            if new_key in values:
+                raise ValueError(f"não misturar campos antigos e novos: {old_key} e {new_key}")
+            values[new_key] = values.pop(old_key)
+
     missing = REQUIRED_METADATA_FIELDS - values.keys()
     if missing:
         raise ValueError("campos obrigatórios ausentes: " + ", ".join(sorted(missing)))
     if not isinstance(values["id"], str) or not re.fullmatch(r"\d{2}", values["id"]):
         raise ValueError("id deve ser uma string com exatamente dois dígitos")
     if not isinstance(values["name"], str) or not values["name"].strip():
-        raise ValueError("trip_name não pode ficar vazio")
+        raise ValueError("name não pode ficar vazio")
 
     for key in TEXT_METADATA_FIELDS & values.keys():
         value = values[key]
