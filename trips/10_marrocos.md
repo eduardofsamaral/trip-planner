@@ -7,6 +7,12 @@ status: "em_planejamento"
 season: "Outono de 2027"
 duration_nights: 13
 start_city: "Recife"
+cover_image: "https://commons.wikimedia.org/wiki/Special:FilePath/Marrakech.jpg?width=1200"
+cover_alt: "Panorama de Marrakech ao entardecer"
+cover_credit: "المصطفى كحلاوي"
+cover_source: "https://commons.wikimedia.org/wiki/File:Marrakech.jpg"
+cover_license: "CC BY-SA 4.0"
+summary: "Marrakech, travessia do Atlas e Saara, Fez, Rabat e Casablanca em uma viagem independente."
 end_city: "Recife"
 ---
 
@@ -318,6 +324,7 @@ Valores e pendências de ingressos estão na seção 11.
 ### Galeria fotográfica — cidades, medinas e Saara
 As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do deserto é representativa de Erg Chebbi e não garante condições de céu, cor da areia ou clima na data da viagem.
 
+<article class="experience-card" markdown="1">
 #### Marrakech e o circuito do Saara
 ![Pátio e arquitetura do Palácio Bahia, em Marrakech](https://commons.wikimedia.org/wiki/Special:FilePath/Bahia_Palace_001.jpg?width=960)
 
@@ -332,6 +339,8 @@ As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do d
 
 **Contexto:** Conjunto palaciano de pátios e arquitetura marroquina, uma das visitas centrais da cidade; conferir horários e eventuais restrições.
 
+</article>
+<article class="experience-card" markdown="1">
 #### Dunas de Erg Chebbi — Saara
 
 ![Dunas de Erg Chebbi, próximas a Merzouga](https://commons.wikimedia.org/wiki/Special:FilePath/Erg_Chebbi.jpg?width=960)
@@ -347,6 +356,8 @@ As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do d
 
 **Contexto:** Paisagem desértica da etapa compartilhada do Saara; a experiência depende do operador, do clima e do itinerário final do circuito.
 
+</article>
+<article class="experience-card" markdown="1">
 #### Fez, Meknes e Volubilis
 ![Vista da medina histórica de Fez](https://commons.wikimedia.org/wiki/Special:FilePath/Medina_of_Fez.jpg?width=960)
 
@@ -361,6 +372,8 @@ As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do d
 
 **Contexto:** Centro histórico de grande densidade cultural e artesanal; explorar com orientação e atenção à navegação pelas ruas estreitas.
 
+</article>
+<article class="experience-card" markdown="1">
 #### Centro histórico de Meknes
 
 ![Paisagem urbana de Meknes](https://commons.wikimedia.org/wiki/Special:FilePath/Meknes_City.jpg?width=960)
@@ -376,6 +389,8 @@ As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do d
 
 **Contexto:** Etapa patrimonial que pode complementar a visita a Fez, conforme o tempo e o transporte disponível.
 
+</article>
+<article class="experience-card" markdown="1">
 #### Sítio arqueológico de Volubilis
 
 ![Ruínas romanas de Volubilis, destino do bate-volta desde Fez](https://commons.wikimedia.org/wiki/Special:FilePath/Archaeological_site_Volubilis_in_Morocco.jpg?width=960)
@@ -391,6 +406,8 @@ As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do d
 
 **Contexto:** Ruínas romanas previstas como bate-volta desde Fez; confirmar transporte, tempo de visita e condições de exposição ao sol.
 
+</article>
+<article class="experience-card" markdown="1">
 #### Rabat e Casablanca
 ![Kasbah dos Oudaias, em Rabat](https://commons.wikimedia.org/wiki/Special:FilePath/Morocco_-_Kasbah_of_the_Udayas.jpg?width=960)
 
@@ -405,6 +422,8 @@ As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do d
 
 **Contexto:** Bairro histórico fortificado com vistas para o Atlântico; visita de ritmo tranquilo integrada ao centro de Rabat.
 
+</article>
+<article class="experience-card" markdown="1">
 #### Mesquita Hassan II — Casablanca
 
 ![Área externa da Mesquita Hassan II, em Casablanca](https://commons.wikimedia.org/wiki/Special:FilePath/The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg?width=960)
@@ -419,7 +438,7 @@ As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do d
 > **Fonte factual:** [Fundação da Mesquita Hassan II — visitas guiadas, horários e preços](https://www.fmh2.ma/en/mosque/visits/paid-guided-tour); consulta em 13/12/2026.
 
 **Contexto:** Principal visita monumental de Casablanca; verificar antecipadamente horários e condições para visitas guiadas ao interior.
-
+</article>
 #### Créditos e licenças
 - **Palácio Bahia, Marrakech:** Adam Harangozó, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bahia_Palace_001.jpg), CC BY-SA 4.0.
 - **Erg Chebbi, Merzouga:** ThartmannWiki, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Erg_Chebbi.jpg), CC BY-SA 4.0.
@@ -435,6 +454,7 @@ As imagens não foram alteradas. CC BY requer atribuição; CC BY-SA também exi
 
 As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurante será separada e só será criada quando houver prova recente do item no menu e imagem pertinente com direitos de uso identificados.
 
+<article class="experience-card" markdown="1">
 #### Tajine
 
 ![Tajine marroquino servido em recipiente tradicional](https://commons.wikimedia.org/wiki/Special:FilePath/Tajine.JPG?width=960)
@@ -457,6 +477,8 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 
 **Fonte culinária:** [Visit Morocco — Food & Drinks](https://www.visitmorocco.com/en/travel-info/food-drinks).
 
+</article>
+<article class="experience-card" markdown="1">
 #### Chá marroquino de hortelã
 
 ![Chá marroquino de hortelã servido em copo](https://commons.wikimedia.org/wiki/Special:FilePath/Moroccan_Mint_Tea.jpg?width=960)
@@ -487,6 +509,7 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 - **Rabat:** r’fissa (frango com lentilhas e msemen), tajine de peixe e saladas marroquinas; a r’fissa é uma especialidade tradicional associada a Casablanca e também encontrada em outras cidades. [Visit Morocco — Food & Drinks](https://www.visitmorocco.com/en/travel-info/food-drinks).
 - **Casablanca:** r’fissa, peixe e frutos do mar, tajines e pastelaria marroquina; confirmar no menu de cada estabelecimento.
 - **Nota prática:** perguntar sobre amendoim, frutos secos, gergelim e laticínios em doces e molhos; confirmar água engarrafada e ingredientes com o operador do Saara. Cuscuz é tradicionalmente servido em muitas casas às sextas-feiras, mas a oferta diária varia.
+</article>
 #### Auditoria das imagens de restaurantes e gastronomia
 
 As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou bebidas**, não fotografias de fachadas, interiores ou ambientes de restaurantes. Portanto, não devem ser usadas como imagem de um estabelecimento nem como prova de que ele serve o prato hoje. A avaliação por imagem é:
@@ -501,7 +524,10 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 #### Estabelecimentos com menu identificado
 
-##### Restaurant Argana — Jemaa el-Fna, Marrakech
+
+
+<article class="experience-card" markdown="1">
+#### Restaurant Argana — Jemaa el-Fna, Marrakech
 ![Restaurante Argana na praça Jemaa el-Fna, Marrakech](https://commons.wikimedia.org/wiki/Special:FilePath/Marrakech_Restaurant_Argana.jpg?width=960)
 
 - **Pratos confirmados no menu:** tajines de frango, kefta, cordeiro e carne bovina; também tanjia marrakchia.
@@ -510,7 +536,7 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 - **Preços publicados no menu online:** tajines de 70 a 110 MAD conforme a versão; tanjia marrakchia 150 MAD. Valores sujeitos a alteração e confirmação presencial.
 - **Fontes:** [menu oficial](https://www.restaurantargana.com/menu.html) e [informações do restaurante](https://www.restaurantargana.com/), consulta em 13/12/2026.
 - **Crédito da fotografia:** Manuel Heinemann, 13/03/2010, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marrakech_Restaurant_Argana.jpg), CC BY-SA 3.0 (também publicada sob GFDL 1.2+). Imagem de arquivo; não garante que a fachada permaneça igual.
-
+</article>
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
 #### Atrações por modalidade de acesso e excursões específicas

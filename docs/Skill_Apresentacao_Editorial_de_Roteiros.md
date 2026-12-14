@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 1.3  
+**Versão:** 1.4  
 **Projeto:** Planejador de Viagens  
 **Escopo:** arquitetura da informação, hierarquia editorial, componentes de apresentação, navegação e experiência de leitura dos roteiros e da página inicial.
 
@@ -319,6 +319,19 @@ Separar visualmente:
 
 Não usar o mesmo marcador para estados diferentes. Não marcar uma tarefa como concluída apenas porque foi discutida.
 
+### 6.11 Implementação compartilhada no site
+
+A implementação atual usa componentes simples em Jekyll/Minima, Markdown, HTML, SCSS e JavaScript leve, sem introduzir framework de interface.
+
+- `assets/main.scss` é o ponto de entrada global: importa o tema Minima e concentra identidade, tipografia, espaçamento, fichas, cartões, estados e regras responsivas.
+- `experience-card` é a classe compartilhada para fichas de atrações, pratos e estabelecimentos nos roteiros. O conteúdo interno continua em Markdown e os dados práticos/créditos permanecem visíveis.
+- A home consome os metadados dos arquivos individuais: `title`, `region`, `countries`, `status`, `season`, `duration_nights`, `cover_image`, `cover_alt`, `cover_credit`, `cover_source`, `cover_license` e `summary`, quando disponíveis.
+- A ausência de capa validada produz um fallback neutro; não escolher imagens aleatórias nem completar campos por inferência.
+- O número técnico do roteiro não aparece como destaque editorial. Noites de hospedagem são identificadas como noites, nunca como duração porta a porta.
+- A busca considera o texto do roteiro, incluindo cidades mencionadas no conteúdo; região e estado são filtros combináveis. A ordenação oferece nome e número de noites.
+- `assets/js/trip-catalog.js` aprimora a interação sem esconder os cartões estáticos: se JavaScript estiver indisponível, os links para todos os roteiros continuam acessíveis.
+- Os indicadores da home são derivados dos metadados vigentes. Não manter contagens manuais nem duplicar os estados no Atlas.
+
 ## 7. Apresentação conforme o estágio do planejamento
 
 A apresentação deve acompanhar o estado real da viagem. Não exigir que todos os roteiros tenham todas as seções preenchidas.
@@ -622,6 +635,7 @@ Não aplicar uma migração em massa de metadados antes de validar o contrato de
 - **1.0 — 14/12/2026:** criação da Skill; definida a direção híbrida editorial com navegação funcional; estabelecida a hierarquia visual com nome da viagem como protagonista e ID como identificador técnico; definidos arquitetura da home, componentes editoriais, apresentação por estágio, metadados conceituais, responsividade, acessibilidade, processo de manutenção e piloto Adriático e Bálcãs Ocidentais.
 - **1.1 — 14/12/2026:** definida a alternativa B, com metadados individuais como fonte oficial dos estados e da apresentação; revisada a função da home como principal interface de descoberta; estabelecida nova taxonomia de estados; separadas apresentação editorial e metodologia de planejamento; preservados os quatro blocos dos roteiros; incluídos `start_city`, `end_city`, `duration_days` e metadados de crédito/licença de capa; definido o índice de completude como indicador independente do estado; acrescentados requisitos de contagem, estado vazio e limpeza de filtros.
 - **1.2 — 14/12/2026:** validado o contrato de metadados com o roteiro 14; definidos vocabulário de macrorregiões, tipos e semântica dos campos; estabelecida compatibilidade gradual com roteiros ainda sem metadados; ajustado o parser e acrescentados testes de validação; confirmada a reutilização do gerador atual de completude, sem campo manual duplicado.
+- **1.4 — 14/12/2026:** implementada a home editorial com indicadores derivados, cartões, busca por conteúdo/cidade, filtros combináveis e ordenação; documentados os componentes SCSS compartilhados e o fallback sem JavaScript.
 - **1.3 — 14/12/2026:** simplificados os campos oficiais de identificação para `number`/`title`, evitando colisão com variáveis nativas do Jekyll; alinhados parser, testes, roteiro-piloto e índices; incluída compatibilidade temporária com os nomes antigos durante a migração.
 
 ---
