@@ -248,7 +248,6 @@ Ortisei será tratada principalmente como base de passeios locais na região de 
 O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atrações destacadas. A prioridade é editorial e não equivale a reserva. Campos operacionais não presentes nas fontes atuais ficam identificados como pendentes; a fotografia não comprova horários, tarifas, acessibilidade ou condições de acesso.
 
 <article class="experience-card" markdown="1">
-
 #### Ortisei e acesso a Seceda — Dolomitas
 
 ![Teleférico de Ortisei em direção a Seceda, nas Dolomitas](https://commons.wikimedia.org/wiki/Special:FilePath/Ortisei_-_Seceda.jpg?width=960)
@@ -266,8 +265,8 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 > **Acessibilidade/reserva/pagamento:** não há confirmação de acessibilidade integral das trilhas; compra online com seleção de período é oferecida para 2026. Confirmar regras de 2027.
 > **Fontes factuais:** [Seceda — horários e operação](https://www.seceda.it/en/summer.php); [loja oficial — bilhete ida e volta](https://seceda.axess.shop/en/Products/Tickets/Date/1161/851/4370); consulta em 13/12/2026.
 
+</article>
 <article class="experience-card" markdown="1">
-
 #### Duomo de Florença
 
 ![Catedral de Santa Maria del Fiore, em Florença](https://commons.wikimedia.org/wiki/Special:FilePath/Duomo_-_Florence_-_Italy.jpg?width=960)
@@ -285,8 +284,8 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 > **Acessibilidade e vestimenta:** cúpula e campanário não são acessíveis a pessoas com mobilidade reduzida por causa das escadas; exige-se cobrir ombros e joelhos nos espaços religiosos.
 > **Fontes factuais:** [Opera del Duomo — visita, horários e custos](https://duomo.firenze.it/en/visit/plan-your-visit); [ingressos oficiais](https://duomo.firenze.it/en/713/tickets); consulta em 13/12/2026.
 
+</article>
 <article class="experience-card" markdown="1">
-
 #### Lago de Lucerna
 
 ![Vista do lago de Lucerna e das montanhas ao redor](https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Lucerne_in_Switzerland.jpg?width=960)
@@ -303,7 +302,6 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 > **Época e operação:** passeio possível durante todo o ano; clima, vento e condições de inverno afetam o conforto. Concertos no pavilhão são sazonais e sujeitos ao tempo.
 > **Reserva/pagamento:** não necessários para caminhar na orla; cruzeiros e atrações associadas exigem consulta própria.
 > **Fonte factual:** [Luzern Tourismus — Lakeside Promenade](https://www.luzern.com/en/poi/lucerne-lakeside-promenade); consulta em 13/12/2026.
-
 </article>
 #### Índice de cidades e regiões
 
@@ -392,7 +390,6 @@ A crista de Seceda oferece vistas muito abertas e trechos visualmente expostos. 
 As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurante será separada e só será criada quando houver prova recente do item no menu e imagem pertinente com direitos de uso identificados.
 
 <article class="experience-card" markdown="1">
-
 #### Trofie al pesto — Ligúria
 
 ![Trofie al pesto, prato típico da Ligúria](https://commons.wikimedia.org/wiki/Special:FilePath/Trofie_al_pesto.jpg?width=960)
@@ -415,8 +412,8 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 
 **Fonte culinária:** [Italia.it — Typical dishes in Liguria](https://www.italia.it/en/liguria/things-to-do/typical-food-and-dishes-in-liguria-italy).
 
+</article>
 <article class="experience-card" markdown="1">
-
 #### Bolo Floresta Negra
 
 ![Bolo Floresta Negra](https://commons.wikimedia.org/wiki/Special:FilePath/Black_Forest_cake.jpg?width=960)
@@ -447,7 +444,6 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 - **Floresta Negra:** Schwarzwälder Kirschtorte (bolo Floresta Negra), Maultaschen, Spätzle e presunto da Floresta Negra; confirmar a versão regional no menu.
 - **Florença (parada em estudo):** ribollita, pappa al pomodoro, bistecca alla fiorentina e cantucci; manter como sugestões culinárias caso a parada seja confirmada.
 - **Nota prática:** em áreas alpinas, conferir dias de funcionamento de restaurantes fora da alta temporada e opções vegetarianas; menus podem variar por altitude, estação e operação de teleféricos.
-
 </article>
 #### Auditoria das imagens de restaurantes e gastronomia
 
@@ -463,10 +459,9 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 #### Estabelecimentos com menu identificado
 
-#
+
 
 <article class="experience-card" markdown="1">
-
 #### Ristorante da Luca — Vernazza, Cinque Terre
 **Fotografia do estabelecimento:** não incorporada. A página oficial contém imagens, mas não informa licença aberta de reutilização; o link oficial abaixo permite consultar a fotografia na fonte original.
 
@@ -476,10 +471,10 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 - **Menu e fontes:** [menu oficial](https://ristorantelucavernazza.it/menu.php) e [contato/localização](https://ristorantelucavernazza.it/contatti.php), consulta em 13/12/2026.
 - **Imagem do estabelecimento:** a página oficial contém fotografias do restaurante, mas não foi localizada licença aberta para reprodução. Por isso, **não incorporar a imagem**; usar o link oficial para visualizar as fotografias.
 
-#
 
+
+</article>
 <article class="experience-card" markdown="1">
-
 #### Café Schmidt — Freiburg im Breisgau
 ![Fachada do Café Schmidt na Bertoldstraße, Freiburg](https://commons.wikimedia.org/wiki/Special:FilePath/Café_Schmidt_in_der_Freiburger_Bertoldstraße_19a-21.jpg?width=960)
 
@@ -488,7 +483,6 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 - **Horários publicados:** segunda a sábado, 9h–18h; confirmar antes da visita.
 - **Fonte do menu e dados do estabelecimento:** [Café Schmidt — site oficial](https://www.cafeschmidt.de/), consulta em 13/12/2026.
 - **Crédito da fotografia:** Andreas Schwarzkopf, 02/02/2020, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Café_Schmidt_in_der_Freiburger_Bertoldstraße_19a-21.jpg), CC BY-SA 4.0.
-
 </article>
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
