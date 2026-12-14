@@ -338,12 +338,7 @@ As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do d
 > **Acessibilidade:** o portal informa gratuidade para pessoas com mobilidade reduzida, mas não descreve o percurso; confirmar condições diretamente.
 > **Fonte factual:** [Ministério da Cultura de Marrocos — Bahia Palace](https://e-services.minculture.gov.ma/en/tickets/palais-bahia); consulta em 13/12/2026.
 
-**Contexto:** Conjunto palaciano de pátios e arquitetura marroquina, uma das visitas centrais da cidade; conferir horários e eventuais restrições.
-
-
-</article><article class="experience-card" markdown="1">
-
-#### Dunas de Erg Chebbi — Saara
+**Contexto:** Conjunto palaciano de pátios e arquitetura marroquina, uma das visitas centrais da cidade; conferir horários e eventuais restrições.#### Dunas de Erg Chebbi — Saara
 
 ![Dunas de Erg Chebbi, próximas a Merzouga](https://commons.wikimedia.org/wiki/Special:FilePath/Erg_Chebbi.jpg?width=960)
 
@@ -356,12 +351,7 @@ As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do d
 > **Reserva e segurança:** contratar operador com itinerário, tipo de veículo, alojamento, refeições, banheiro e política de clima claramente descritos. Não realizar deslocamentos isolados nas dunas.
 > **Fonte factual:** informações operacionais e logística devem ser confirmadas com o operador selecionado; não existe bilhete único oficial para a área de dunas.
 
-**Contexto:** Paisagem desértica da etapa compartilhada do Saara; a experiência depende do operador, do clima e do itinerário final do circuito.
-
-
-</article><article class="experience-card" markdown="1">
-
-#### Fez, Meknes e Volubilis
+**Contexto:** Paisagem desértica da etapa compartilhada do Saara; a experiência depende do operador, do clima e do itinerário final do circuito.#### Fez, Meknes e Volubilis
 ![Vista da medina histórica de Fez](https://commons.wikimedia.org/wiki/Special:FilePath/Medina_of_Fez.jpg?width=960)
 
 > **Categoria:** Patrimônio urbano, medina histórica e cultura artesanal.
@@ -373,12 +363,7 @@ As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do d
 > **Acessibilidade:** acesso limitado em trechos estreitos, escadarias e piso irregular; não presumir percurso acessível para cadeira de rodas.
 > **Fonte factual:** [UNESCO — Medina of Fez](https://whc.unesco.org/en/list/170/); consulta em 13/12/2026.
 
-**Contexto:** Centro histórico de grande densidade cultural e artesanal; explorar com orientação e atenção à navegação pelas ruas estreitas.
-
-
-</article><article class="experience-card" markdown="1">
-
-#### Centro histórico de Meknes
+**Contexto:** Centro histórico de grande densidade cultural e artesanal; explorar com orientação e atenção à navegação pelas ruas estreitas.#### Centro histórico de Meknes
 
 ![Paisagem urbana de Meknes](https://commons.wikimedia.org/wiki/Special:FilePath/Meknes_City.jpg?width=960)
 
@@ -391,12 +376,7 @@ As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do d
 > **Acessibilidade:** pavimentação histórica e áreas de pedestres podem ser irregulares; acessibilidade detalhada não confirmada.
 > **Fonte factual:** [Visit Meknes — informação turística regional](https://visit-meknes.com/en/); consulta em 13/12/2026.
 
-**Contexto:** Etapa patrimonial que pode complementar a visita a Fez, conforme o tempo e o transporte disponível.
-
-
-</article><article class="experience-card" markdown="1">
-
-#### Sítio arqueológico de Volubilis
+**Contexto:** Etapa patrimonial que pode complementar a visita a Fez, conforme o tempo e o transporte disponível.#### Sítio arqueológico de Volubilis
 
 ![Ruínas romanas de Volubilis, destino do bate-volta desde Fez](https://commons.wikimedia.org/wiki/Special:FilePath/Archaeological_site_Volubilis_in_Morocco.jpg?width=960)
 
@@ -409,12 +389,7 @@ As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do d
 > **Acessibilidade:** a informação oficial não detalha o percurso; fontes operacionais indicam acessibilidade parcial. Não presumir acesso a todas as ruínas.
 > **Fonte factual:** [Ministério da Cultura — Volubilis](https://e-services.minculture.gov.ma/en/tickets/site-archeologique-de-volubilis); [MoroccoMuseum — informação prática e acessibilidade](https://www.moroccomuseum.com/en/guides-inspirations/volubilis-acces-horaires-tarifs); consulta em 13/12/2026.
 
-**Contexto:** Ruínas romanas previstas como bate-volta desde Fez; confirmar transporte, tempo de visita e condições de exposição ao sol.
-
-
-</article><article class="experience-card" markdown="1">
-
-#### Rabat e Casablanca
+**Contexto:** Ruínas romanas previstas como bate-volta desde Fez; confirmar transporte, tempo de visita e condições de exposição ao sol.#### Rabat e Casablanca
 ![Kasbah dos Oudaias, em Rabat](https://commons.wikimedia.org/wiki/Special:FilePath/Morocco_-_Kasbah_of_the_Udayas.jpg?width=960)
 
 > **Categoria:** Patrimônio histórico, arquitetura defensiva e mirantes.
@@ -426,12 +401,7 @@ As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do d
 > **Acessibilidade:** ruas estreitas e pavimento irregular; acessibilidade integral não confirmada.
 > **Fontes factuais:** [Visit Rabat — Kasbah of the Oudaias](https://www.visitrabat.com/en/lieux/the-kasbah-of-the-oudaias/); [Fondation Nationale des Musées — Oudayas](https://www.fnm.ma/museums/39); consulta em 13/12/2026.
 
-**Contexto:** Bairro histórico fortificado com vistas para o Atlântico; visita de ritmo tranquilo integrada ao centro de Rabat.
-
-
-</article><article class="experience-card" markdown="1">
-
-#### Mesquita Hassan II — Casablanca
+**Contexto:** Bairro histórico fortificado com vistas para o Atlântico; visita de ritmo tranquilo integrada ao centro de Rabat.#### Mesquita Hassan II — Casablanca
 
 ![Área externa da Mesquita Hassan II, em Casablanca](https://commons.wikimedia.org/wiki/Special:FilePath/The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg?width=960)
 
@@ -445,7 +415,6 @@ As fotografias ilustram lugares efetivamente previstos no roteiro. A imagem do d
 > **Fonte factual:** [Fundação da Mesquita Hassan II — visitas guiadas, horários e preços](https://www.fmh2.ma/en/mosque/visits/paid-guided-tour); consulta em 13/12/2026.
 
 **Contexto:** Principal visita monumental de Casablanca; verificar antecipadamente horários e condições para visitas guiadas ao interior.
-
 
 </article>
 #### Créditos e licenças
@@ -485,12 +454,7 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 
 **Onde provar:** restaurantes marroquinos e casas tradicionais; nenhum menu de estabelecimento específico confirmado. **Preço/pagamento/reserva:** não pesquisados.
 
-**Fonte culinária:** [Visit Morocco — Food & Drinks](https://www.visitmorocco.com/en/travel-info/food-drinks).
-
-
-</article><article class="experience-card" markdown="1">
-
-#### Chá marroquino de hortelã
+**Fonte culinária:** [Visit Morocco — Food & Drinks](https://www.visitmorocco.com/en/travel-info/food-drinks).#### Chá marroquino de hortelã
 
 ![Chá marroquino de hortelã servido em copo](https://commons.wikimedia.org/wiki/Special:FilePath/Moroccan_Mint_Tea.jpg?width=960)
 
@@ -547,7 +511,6 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 - **Preços publicados no menu online:** tajines de 70 a 110 MAD conforme a versão; tanjia marrakchia 150 MAD. Valores sujeitos a alteração e confirmação presencial.
 - **Fontes:** [menu oficial](https://www.restaurantargana.com/menu.html) e [informações do restaurante](https://www.restaurantargana.com/), consulta em 13/12/2026.
 - **Crédito da fotografia:** Manuel Heinemann, 13/03/2010, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marrakech_Restaurant_Argana.jpg), CC BY-SA 3.0 (também publicada sob GFDL 1.2+). Imagem de arquivo; não garante que a fachada permaneça igual.
-
 
 </article>
 ### 11. Atrações por modalidade de acesso e excursões específicas
