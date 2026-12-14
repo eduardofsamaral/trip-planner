@@ -660,7 +660,6 @@ As duas fotografias da seção gastronômica representam **pratos** (pato laquea
 
 **Fonte de estabelecimentos:** [Beijing Municipal Government — A Taste of Beijing / Must-Try Heritage Dishes](https://english.beijing.gov.cn/consuminginbeijing/onedayinbeijing/abiteofbeijing/updatesofabiteofbeijing/202612/t20261204_4967817.html), consultada em 13/12/2026. A página lista Quanjude e Bianyifang com endereços e pratos, mas a presença de fotografia na página não concede automaticamente licença de reprodução. Nenhuma imagem de restaurante foi incorporada sem licença clara.
 
-#
 
 #### Estabelecimentos com menu identificado
 
@@ -683,7 +682,7 @@ As duas fotografias da seção gastronômica representam **pratos** (pato laquea
 - **Preço, pagamento e reserva:** não confirmados nesta ficha.
 - **Crédito da fotografia:** vixyao, 2008, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bianyifang.jpg), CC BY-SA 2.0.
 
-## 11. Atrações por modalidade de acesso e excursões específicas
+### 11. Atrações por modalidade de acesso e excursões específicas
 
 #### Atrações por modalidade de acesso e excursões específicas (A–E)
 
