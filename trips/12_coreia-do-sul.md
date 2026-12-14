@@ -259,55 +259,20 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 
 
 #### Atrações e passeios por cidade ou região
-<article class="experience-card" markdown="1">
-
 #### Atrações e passeios por cidade ou região
-A lista abaixo organiza por cidade as atrações já contempladas na tabela de acesso A–E; não representa inclusão de novos destinos nem seleção definitiva de ingressos.
+A lista abaixo organiza por cidade as atrações já contempladas na tabela de acesso A–E; não representa inclusão de novos destinos nem seleção definitiva de ingressos.#### Seul
 
+Gyeongbokgung, Changdeokgung, Bukchon e museus centrais.#### Jeju
 
-</article><article class="experience-card" markdown="1">
+Noksan-ro, Seongsan, costa leste, Seogwipo e atrações da costa sul.#### Busan
 
-#### Seul
+Gamcheon, centro histórico e mercados, Haedong Yonggungsa, praias e bairros costeiros.#### Gyeongju
 
-Gyeongbokgung, Changdeokgung, Bukchon e museus centrais.
+Daereungwon, Cheomseongdae, Donggung & Wolji, Bulguksa e Seokguram.#### Daegu
 
-
-</article><article class="experience-card" markdown="1">
-
-#### Jeju
-
-Noksan-ro, Seongsan, costa leste, Seogwipo e atrações da costa sul.
-
-
-</article><article class="experience-card" markdown="1">
-
-#### Busan
-
-Gamcheon, centro histórico e mercados, Haedong Yonggungsa, praias e bairros costeiros.
-
-
-</article><article class="experience-card" markdown="1">
-
-#### Gyeongju
-
-Daereungwon, Cheomseongdae, Donggung & Wolji, Bulguksa e Seokguram.
-
-
-</article><article class="experience-card" markdown="1">
-
-#### Daegu
-
-Seomun Market, Modern History Alley, Cheongna Hill, Kim Kwang-seok-gil e Dongseong-ro; Palgongsan/Donghwasa permanece alternativa.
-
-
-</article><article class="experience-card" markdown="1">
-
-#### Bate-voltas desde Seul
+Seomun Market, Modern History Alley, Cheongna Hill, Kim Kwang-seok-gil e Dongseong-ro; Palgongsan/Donghwasa permanece alternativa.#### Bate-voltas desde Seul
 
 Jeonju Hanok Village, Gyeonggijeon e gastronomia; Gangneung, Gyeongpo e Anmok Coffee Street.
-
-
-</article>
 #### Fotografias das atrações por cidade/região
 
 ### Galeria fotográfica — cidades e patrimônio
@@ -331,7 +296,6 @@ As imagens abaixo são referências visuais dos lugares incluídos no roteiro. A
 
 **Contexto:** Complexo palaciano central da capital; verificar dias de fechamento, horários e regras de visitação.
 
-
 </article>
 ### Jeonju — arquitetura hanok
 <article class="experience-card" markdown="1">
@@ -349,7 +313,6 @@ As imagens abaixo são referências visuais dos lugares incluídos no roteiro. A
 > **Fonte factual:** [VISITKOREA — Jeonju Hanok Village](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=110848); consulta em 13/12/2026.
 
 **Contexto:** Conjunto de casas tradicionais e ruas históricas no bate-volta desde Seul; reservar o dia para o centro histórico e a gastronomia.
-
 
 </article>
 ### Gangneung — litoral da costa leste
@@ -370,7 +333,6 @@ As imagens abaixo são referências visuais dos lugares incluídos no roteiro. A
 
 **Contexto:** Paisagem costeira da costa leste, com Gyeongpo e Anmok; a visita depende do transporte local e do clima.
 
-
 </article>
 ### Gyeongju — Bulguksa no outono
 <article class="experience-card" markdown="1">
@@ -390,7 +352,6 @@ As imagens abaixo são referências visuais dos lugares incluídos no roteiro. A
 
 **Contexto:** Patrimônio budista da antiga Silla; combinar com Seokguram apenas após validar ônibus, intervalos e tempo útil.
 
-
 </article>
 ### Busan — Gamcheon Culture Village
 <article class="experience-card" markdown="1">
@@ -409,7 +370,6 @@ As imagens abaixo são referências visuais dos lugares incluídos no roteiro. A
 > **Fonte factual:** [VISITKOREA — Gamcheon Culture Village](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=72894); [orientações oficiais de visita, 21/08/2026](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1592902); consulta em 13/12/2026.
 
 **Contexto:** Bairro de encosta com arte e ruas coloridas; considerar subidas, escadarias e respeito às áreas residenciais.
-
 
 </article>
 ### Créditos e licenças
@@ -449,7 +409,6 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 
 **Fonte culinária:** [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=221205).
 
-
 </article>
 #### Churrasco coreano — carne suína
 
@@ -479,33 +438,13 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 
 ##### Gastronomia — Seul
 
-seolleongtang (caldo de ossos bovinos), bindaetteok (panqueca de feijão-mungo), tteokbokki e barbecue; mercados tradicionais concentram lanches e pratos rápidos.
+seolleongtang (caldo de ossos bovinos), bindaetteok (panqueca de feijão-mungo), tteokbokki e barbecue; mercados tradicionais concentram lanches e pratos rápidos.##### Gastronomia — Jeju
 
+heukdwaeji (porco preto grelhado), abalonejuk (mingau de abalone), peixe galchi e gogi-guksu (macarrão com caldo de porco). [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=221205).##### Gastronomia — Busan
 
-</article><article class="experience-card" markdown="1">
+dwaeji-gukbap (sopa de arroz e porco), milmyeon (macarrão frio de trigo), eomuk (bolinho de peixe) e frutos do mar no mercado. [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=221205).##### Gastronomia — Gyeongju
 
-##### Gastronomia — Jeju
-
-heukdwaeji (porco preto grelhado), abalonejuk (mingau de abalone), peixe galchi e gogi-guksu (macarrão com caldo de porco). [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=221205).
-
-
-</article><article class="experience-card" markdown="1">
-
-##### Gastronomia — Busan
-
-dwaeji-gukbap (sopa de arroz e porco), milmyeon (macarrão frio de trigo), eomuk (bolinho de peixe) e frutos do mar no mercado. [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=221205).
-
-
-</article><article class="experience-card" markdown="1">
-
-##### Gastronomia — Gyeongju
-
-Hwangnam-ppang (doce recheado de pasta de feijão vermelho), chalborippang e ssambap; especialidades locais para lanche e refeição. [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593853).
-
-
-</article><article class="experience-card" markdown="1">
-
-##### Gastronomia — Daegu
+Hwangnam-ppang (doce recheado de pasta de feijão vermelho), chalborippang e ssambap; especialidades locais para lanche e refeição. [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593853).##### Gastronomia — Daegu
 
 makchang gui (intestino grelhado), jjimgalbi (costela bovina apimentada) e napjak mandu (dumplings achatados). [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593853).
 - **Nota prática:** muitos pratos usam soja, gergelim, frutos do mar, pimenta e caldos de peixe/carne; confirmar ingredientes e preparo em caso de alergias ou dieta. A disponibilidade de pratos regionais varia conforme restaurante.
@@ -536,7 +475,6 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 - **Contato:** +82 64 746 8989.
 - **Fontes:** [VISITKOREA — Donsadon Main Store](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=53559), consulta em 13/12/2026.
 - **Imagem do estabelecimento:** a ficha turística oficial contém fotografias do local e da experiência de preparo. Os termos do VisitJeju reservam os direitos de imagens e exigem autorização adicional; por isso, não reproduzir a fotografia no documento. [Abrir a ficha visual oficial do Donsadon](https://www.visitjeju.net/en/detail/view?contentsid=CNTS_000000000020104&menuId=DOM_000001818000000003).
-
 
 </article>
 ### 11. Atrações por modalidade de acesso e excursões específicas
