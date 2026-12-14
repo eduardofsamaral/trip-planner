@@ -121,8 +121,12 @@ def parse_frontmatter(content):
         for key in ("cover_alt", "cover_credit", "cover_source", "cover_license"):
             if not values.get(key):
                 raise ValueError(f"{key} é obrigatório quando cover_image é informado")
-        if not re.match(r"^https?://", values["cover_image"]):
-            raise ValueError("cover_image deve ser uma URL HTTP(S) ou caminho validado")
+        if not (
+            re.match(r"^https?://", values["cover_image"])
+            or values["cover_image"].startswith("/")
+            or values["cover_image"].startswith("assets/")
+        ):
+            raise ValueError("cover_image deve ser uma URL HTTP(S) ou caminho relativo validado")
         if not re.match(r"^https?://", values["cover_source"]):
             raise ValueError("cover_source deve ser uma URL HTTP(S) verificável")
 
