@@ -15,6 +15,16 @@ class FrontmatterTests(unittest.TestCase):
         self.assertEqual(metadata, {"number": "01", "title": "China"})
         self.assertIn("# Roteiro", body)
 
+    def test_reject_malformed_number_and_blank_title(self):
+        with self.assertRaisesRegex(ValueError, "number deve ser uma string"):
+            dashboard.parse_frontmatter(
+                '---\\nnumber: "1"\\ntitle: "China"\\n---\\n'
+            )
+        with self.assertRaisesRegex(ValueError, "title não pode ficar vazio"):
+            dashboard.parse_frontmatter(
+                '---\\nnumber: "01"\\ntitle: ""\\n---\\n'
+            )
+
     def test_normalize_legacy_trip_metadata(self):
         metadata, _ = dashboard.parse_frontmatter(
             '---\ntrip_id: "03"\ntrip_name: "Alpes"\n---\n'
