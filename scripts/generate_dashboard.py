@@ -16,7 +16,7 @@ COLORS = {"avancado": "#287A5B", "parcial": "#B7791F", "inicial": "#64748B"}
 LABELS = {"avancado": "Avançado", "parcial": "Parcial", "inicial": "Inicial"}
 GROUP_LABELS = {"avancado": "Refinamento avançado", "parcial": "Refinamento parcial", "inicial": "Etapa inicial"}
 REQUIRED_METADATA_FIELDS = {"number", "title"}
-LEGACY_METADATA_FIELDS = {"trip_id", "trip_name", "id", "name"}
+LEGACY_METADATA_FIELDS = {"trip_id", "trip_name"}
 OPTIONAL_METADATA_FIELDS = {
     "region", "countries", "status", "season", "duration_nights", "duration_days",
     "start_city", "end_city", "cover_image", "cover_alt", "cover_credit",
@@ -86,8 +86,8 @@ def parse_frontmatter(content):
         values[key] = value
 
     for new_key, aliases in (
-        ("number", ("trip_id", "id")),
-        ("title", ("trip_name", "name")),
+        ("number", ("trip_id",)),
+        ("title", ("trip_name",)),
     ):
         present_aliases = [alias for alias in aliases if alias in values]
         if new_key in values and present_aliases:
