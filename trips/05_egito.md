@@ -289,10 +289,6 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 #### Luxor — atrações
 
-
-
-</article>
-
 <article class="experience-card" markdown="1">
 
 #### Karnak  
@@ -335,10 +331,6 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 </article>
 
 #### Aswan e Abu Simbel — atrações
-
-
-
-</article>
 
 <article class="experience-card" markdown="1">
 
@@ -430,10 +422,6 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 
 #### Luxor — gastronomia e onde experimentar
 
-
-
-</article>
-
 <article class="experience-card" markdown="1">
 
 #### Molokhia e fatta
@@ -458,10 +446,6 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 </article>
 
 #### Aswan — gastronomia e onde experimentar
-
-
-
-</article>
 
 <article class="experience-card" markdown="1">
 
