@@ -1,10 +1,16 @@
+---
+layout: page
+title: "Atlas Pessoal de Viagens"
+permalink: /atlas/
+---
+
 # Atlas Pessoal de Viagens
 
 ## Índice central e painel de decisões
 
 O Atlas é a visão geral do projeto. Deve permitir identificar rapidamente **quais viagens existem, em que estado estão, quais decisões estruturais estão vigentes e onde consultar os detalhes**.
 
-> **Não é um segundo roteiro nem um manual de planejamento.** Regras gerais ficam na [Skill de Planejamento](./Skill_Planejamento_Inteligente_de_Viagens.md); detalhes de cada destino ficam exclusivamente no respectivo [documento individual](../trips/). O Atlas mantém apenas resumos para navegação e continuidade.
+> **Não é um segundo roteiro nem um manual de planejamento.** Regras gerais ficam na [Skill de Planejamento](./Skill_Planejamento_Inteligente_de_Viagens.md); detalhes de cada destino ficam exclusivamente no respectivo [documento individual](../roteiros.md). O Atlas mantém apenas resumos para navegação e continuidade.
 
 ## Parâmetros gerais vigentes
 
@@ -88,4 +94,4 @@ Não copiar para cá tabelas de atrações, horários, custos detalhados, hotéi
 
 ---
 
-**Documento operacional de navegação.** Para metodologia, critérios e fluxo GitHub, consulte a [Skill](./Skill_Planejamento_Inteligente_de_Viagens.md). Para qualquer informação específica de destino, abra o [documento individual](../trips/).
+**Documento operacional de navegação.** Para metodologia, critérios e fluxo GitHub, consulte a [Skill](./Skill_Planejamento_Inteligente_de_Viagens.md). Para qualquer informação específica de destino, abra o [documento individual](../roteiros.md).

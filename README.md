@@ -1,3 +1,9 @@
+---
+layout: page
+title: "Sobre o projeto"
+permalink: /sobre/
+---
+
 # Planejador de Viagens
 
 Repositório oficial do projeto **Atlas Pessoal de Viagens**. Reúne um índice central, uma metodologia operacional e um arquivo independente para cada viagem.
@@ -5,7 +11,7 @@ Repositório oficial do projeto **Atlas Pessoal de Viagens**. Reúne um índice 
 ## Comece por aqui
 
 1. Consulte o [Atlas Pessoal de Viagens](./docs/Atlas_Pessoal_de_Viagens_mestre.md) para ver as 14 viagens, seus estados, decisões estruturais e pendências prioritárias.
-2. Abra o [documento individual](./trips/) da viagem para consultar rota, cidades-base, noites, atrações, mapas, transportes, hospedagem, custos, documentos, segurança, contatos e fontes.
+2. Abra o [documento individual](./roteiros.md) da viagem para consultar rota, cidades-base, noites, atrações, mapas, transportes, hospedagem, custos, documentos, segurança, contatos e fontes.
 3. Consulte a [Skill — Planejamento Inteligente de Viagens](./docs/Skill_Planejamento_Inteligente_de_Viagens.md) para regras, critérios de pesquisa e procedimentos de atualização.
 4. Use o [Guia de Atrações por Cidade](./docs/Skill_Guia_de_Atracoes_por_Cidade.md) para pesquisar atrações e o [Guia de Gastronomia Local](./docs/Skill_Guia_de_Gastronomia_Local.md) para pesquisar pratos e estabelecimentos.
 5. Consulte o [Padrão Visual Compartilhado](./docs/Padrao_Visual_Compartilhado.md), obrigatório para as três Skills.

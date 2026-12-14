@@ -1,3 +1,9 @@
+---
+layout: page
+title: "Skill — Planejamento Inteligente de Viagens"
+permalink: /metodo/planejamento/
+---
+
 # Skill — Planejamento Inteligente de Viagens
 
 **Versão:** 1.33  

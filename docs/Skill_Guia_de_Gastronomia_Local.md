@@ -1,3 +1,9 @@
+---
+layout: page
+title: "Guia de Gastronomia Local"
+permalink: /metodo/gastronomia/
+---
+
 # Skill — Guia de Gastronomia Local
 
 **Versão:** 1.1  
