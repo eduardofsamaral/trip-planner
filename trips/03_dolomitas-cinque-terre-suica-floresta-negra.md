@@ -442,7 +442,7 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 #### Estabelecimentos com menu identificado
 
 ##### Ristorante da Luca — Vernazza, Cinque Terre
-<text-placeholder />
+**Fotografia do estabelecimento:** não incorporada. A página oficial contém imagens, mas não informa licença aberta de reutilização; o link oficial abaixo permite consultar a fotografia na fonte original.
 
 - **Especialidade confirmada:** trofie de massa fresca com pesto feito em casa; o menu oficial também lista pratos de peixe locais.
 - **Endereço:** Piazza Guglielmo Marconi, 16, Vernazza (SP).
