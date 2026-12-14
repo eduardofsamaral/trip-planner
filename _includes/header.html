@@ -1,16 +1,11 @@
 <header class="site-header" role="banner">
   <div class="wrapper">
     <a class="site-title" rel="author" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
-    <nav aria-label="Navegação principal">
-      <details class="site-nav">
-        <summary class="site-nav__toggle"><span>Menu</span></summary>
-        <div class="site-nav__links">
-          <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Início</a>
-          <a href="{{ '/viagens/' | relative_url }}"{% if page.url contains '/viagens/' %} aria-current="page"{% endif %}>Roteiros</a>
-          <a href="{{ '/atlas/' | relative_url }}"{% if page.url contains '/atlas/' %} aria-current="page"{% endif %}>Atlas</a>
-          <a href="{{ '/metodo/planejamento/' | relative_url }}"{% if page.url contains '/metodo/' %} aria-current="page"{% endif %}>Método</a>
-        </div>
-      </details>
+    <nav class="site-nav__links" aria-label="Navegação principal">
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Início</a>
+      <a href="{{ '/viagens/' | relative_url }}"{% if page.url contains '/viagens/' %} aria-current="page"{% endif %}>Roteiros</a>
+      <a href="{{ '/atlas/' | relative_url }}"{% if page.url contains '/atlas/' %} aria-current="page"{% endif %}>Atlas</a>
+      <a href="{{ '/metodo/planejamento/' | relative_url }}"{% if page.url contains '/metodo/' %} aria-current="page"{% endif %}>Método</a>
     </nav>
   </div>
 </header>
