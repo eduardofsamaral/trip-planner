@@ -1,6 +1,13 @@
 ---
-trip_id: "10"
-trip_name: "Marrocos"
+number: "10"
+title: "Marrocos"
+region: "África"
+countries: ["Marrocos"]
+status: "em_planejamento"
+season: "Outono de 2027"
+duration_nights: 13
+start_city: "Recife"
+end_city: "Recife"
 ---
 
 # Viagem 10 — Marrocos: cidades imperiais, Atlas e deserto do Saara

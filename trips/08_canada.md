@@ -1,6 +1,13 @@
 ---
-trip_id: "08"
-trip_name: "Canadá"
+number: "08"
+title: "Canadá"
+region: "América do Norte"
+countries: ["Canadá"]
+status: "planejada"
+season: "Outono de 2027"
+duration_nights: 16
+start_city: "Recife"
+end_city: "Recife"
 ---
 
 # Viagem 08 — Canadá: Montreal, Quebec City, Ottawa e Toronto

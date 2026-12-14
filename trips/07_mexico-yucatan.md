@@ -1,6 +1,11 @@
 ---
-trip_id: "07"
-trip_name: "México — Yucatán"
+number: "07"
+title: "México — Yucatán"
+region: "América do Norte"
+countries: ["México"]
+status: "em_avaliacao"
+start_city: "Recife"
+end_city: "Recife"
 ---
 
 # Viagem 7 --- México: Yucatán, Chichén Itzá e cenotes

@@ -1,6 +1,13 @@
 ---
-trip_id: "12"
-trip_name: "Coreia do Sul"
+number: "12"
+title: "Coreia do Sul"
+region: "Ásia"
+countries: ["Coreia do Sul"]
+status: "em_planejamento"
+season: "Primavera de 2028"
+duration_nights: 16
+start_city: "Recife"
+end_city: "Recife"
 ---
 
 # Viagem 12 — Coreia do Sul: primavera, patrimônio e litoral

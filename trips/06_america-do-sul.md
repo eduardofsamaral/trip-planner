@@ -1,6 +1,11 @@
 ---
-trip_id: "06"
-trip_name: "América do Sul"
+number: "06"
+title: "América do Sul"
+region: "América do Sul"
+countries: ["Chile", "Peru", "Argentina"]
+status: "ideia"
+start_city: "Recife"
+end_city: "Recife"
 ---
 
 # Viagem 6 --- América do Sul: Atacama, Peru e Patagônia

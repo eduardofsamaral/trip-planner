@@ -1,6 +1,13 @@
 ---
-trip_id: "05"
-trip_name: "Egito"
+number: "05"
+title: "Egito"
+region: "África"
+countries: ["Egito"]
+status: "em_planejamento"
+season: "Março–abril de 2027"
+duration_nights: 13
+start_city: "Recife"
+end_city: "Recife"
 ---
 
 # Viagem 5 — Egito: civilização do Nilo

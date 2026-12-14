@@ -1,6 +1,12 @@
 ---
-trip_id: "03"
-trip_name: "Alpes, Riviera Italiana e Floresta Negra"
+number: "03"
+title: "Alpes, Riviera Italiana e Floresta Negra"
+region: "Europa"
+countries: ["Itália", "Suíça", "Alemanha"]
+status: "em_planejamento"
+season: "Setembro de 2027"
+start_city: "Recife"
+end_city: "Recife"
 ---
 
 # Viagem 03 — Alpes, Riviera Italiana e Floresta Negra

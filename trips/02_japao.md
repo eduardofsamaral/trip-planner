@@ -1,6 +1,13 @@
 ---
-trip_id: "02"
-trip_name: "Japão"
+number: "02"
+title: "Japão"
+region: "Ásia"
+countries: ["Japão"]
+status: "em_planejamento"
+season: "Outono de 2027"
+duration_nights: 19
+start_city: "Recife"
+end_city: "Recife"
 ---
 
 # Viagem 02 — Japão: história e cultura tradicional

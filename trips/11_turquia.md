@@ -1,6 +1,11 @@
 ---
-trip_id: "11"
-trip_name: "Turquia"
+number: "11"
+title: "Turquia"
+region: "Multirregional"
+countries: ["Turquia"]
+status: "em_planejamento"
+start_city: "Recife"
+end_city: "Recife"
 ---
 
 # Nova viagem — Turquia: impérios, Anatólia e costa do Egeu e Mediterrâneo
