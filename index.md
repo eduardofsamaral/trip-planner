@@ -10,7 +10,7 @@ O **Atlas Pessoal de Viagens** reúne o índice central e os roteiros individuai
 
 ## Comece pelo Atlas
 
-O [Atlas Pessoal de Viagens]({{ '/docs/Atlas_Pessoal_de_Viagens_mestre.md' | relative_url }}) apresenta o estado de cada viagem, decisões estruturais, agrupamentos e pendências prioritárias.
+O [Atlas Pessoal de Viagens]({{ '/atlas/' | relative_url }}) apresenta o estado de cada viagem, decisões estruturais, agrupamentos e pendências prioritárias.
 
 ## Roteiros individuais
 
