@@ -407,12 +407,14 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 ![Panorama de Tóquio visto do Tokyo Skytree](https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo_skyline_seen_from_Tokyo_Skytree.jpg?width=960)
 
-> **Categoria:** Paisagem urbana / patrimônio.
-> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
-> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+> **Categoria:** Mirante urbano e arquitetura contemporânea.
+> **Prioridade:** **Recomendada** — panorama de grande escala para compreender a dimensão de Tóquio; a experiência depende da visibilidade.
+> **Localização:** 1-1-2 Oshiage, Sumida-ku, Tóquio; estações Tokyo Skytree e Oshiage a cerca de 1 min a pé.
+> **Duração e esforço:** estimar 1h30–2h para bilhetes, elevadores e observatórios; esforço baixo.
+> **Preço e estado:** bilhete oficial para o Tembo Deck a partir de ¥1.800 adulto; a tarifa varia por data e pelo observatório selecionado.
+> **Horário e reserva:** horários variam por dia/estação; a referência oficial consultada indica 10h–22h em dias úteis e 9h–22h em fins de semana/feriados, última entrada 21h. Recomenda-se compra online antecipada para o horário desejado.
+> **Acessibilidade:** elevadores e instalações acessíveis; confirmar necessidade específica no site oficial.
+> **Fontes factuais:** [TOKYO SKYTREE — ingressos](https://www.tokyo-skytree.jp/ticket/); [GO TOKYO — acesso e horários](https://www.gotokyo.org/en/spot/6/index.html); consulta em 13/12/2026.
 
 **Contexto:** Mirante urbano para compreender a escala da metrópole; a visita depende de ingresso, visibilidade e condições de operação.
 
@@ -420,12 +422,14 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 ![Monte Fuji visto do Arakurayama Sengen Park, em Fujiyoshida](https://commons.wikimedia.org/wiki/Special:FilePath/View_towards_Mount_Fuji_from_Arakurayama_Sengen_Park_in_Fujiyoshida%2C_Yamanashi%2C_Japan%2C_2024_May_-_2.jpg?width=960)
 
-> **Categoria:** Paisagem natural / área ao ar livre.
-> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
-> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+> **Categoria:** Parque urbano, mirante e paisagem natural.
+> **Prioridade:** **Recomendada** — vista clássica do Monte Fuji e do pagode Chureito, condicionada à visibilidade.
+> **Localização:** 2-3353 Asama, Fujiyoshida, Yamanashi; caminhada de cerca de 25 min desde Shimoyoshida Station até a área do pagode.
+> **Duração e esforço:** estimar 1–1h30; a subida inclui aproximadamente 398 degraus até o mirante, esforço moderado.
+> **Preço e estado:** acesso gratuito; estacionamento normalmente gratuito, mas pode ser cobrado durante a temporada de sakura.
+> **Horário e reserva:** parque aberto 24h, sem reserva de acesso; visitar com luz do dia e conferir avisos de lotação.
+> **Melhor época/período a evitar:** primavera para cerejeiras e outono para folhagem, ambos com alta lotação; vista do Fuji não é garantida e depende do céu.
+> **Fonte factual:** [Fujisan Prefecture — Arakurayama Sengen Park](https://fujisan-pref.jp/en/article/110/); consulta em 13/12/2026.
 
 **Contexto:** Ponto panorâmico em Fujiyoshida, condicionado à visibilidade do Fuji e ao esforço de subida; tratar como experiência sazonal e climática.
 
@@ -435,12 +439,14 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 ![Castelo de Nagoya](https://commons.wikimedia.org/wiki/Special:FilePath/Nagoya_castle.jpg?width=960)
 
-> **Categoria:** Patrimônio histórico e arquitetura.
-> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
-> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+> **Categoria:** Patrimônio histórico, arquitetura de castelo e museu.
+> **Prioridade:** **Recomendada** — parada cultural principal de Nagoya nesta rota curta entre Hakone e os Alpes Japoneses.
+> **Localização:** 1-1 Hommaru, Naka-ku, Nagoya; estação Nagoyajo (linha Meijo) a cerca de 5 min a pé da saída 7.
+> **Duração e esforço:** estimar 1h30–2h para o recinto e o Palácio Hommaru; caminhada em área ampla e alguns pisos irregulares.
+> **Preço e estado:** tarifa adulta oficial de ¥1.000 desde 01/10/2026; estudantes do ensino fundamental II e crianças mais novas entram gratuitamente.
+> **Horário e reserva:** 9h–16h30, última entrada no castelo às 16h; fechado de 29/12 a 01/01. Não é necessário presumir reserva para a visita regular.
+> **Operação:** a torre principal e algumas estruturas não podem ser visitadas internamente enquanto seguem obras/restaurações; verificar aviso do dia.
+> **Fonte factual:** [Nagoya Castle — Visitor Information](https://www.nagoyajo.city.nagoya.jp/en/information/); consulta em 13/12/2026.
 
 **Contexto:** Parada cultural entre as etapas do roteiro; confirmar áreas abertas ao público, horários e eventuais obras antes da visita.
 
@@ -450,12 +456,13 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 ![Torii junto ao lago Ashi, em Hakone](https://commons.wikimedia.org/wiki/Special:FilePath/Hakone_Ashi_Lake_Torii.jpg?width=960)
 
-> **Categoria:** Paisagem natural / área ao ar livre.
-> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
-> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+> **Categoria:** Santuário xintoísta, paisagem lacustre e patrimônio religioso.
+> **Prioridade:** **Recomendada** — integra o circuito de Hakone e oferece a imagem emblemática do torii no Lago Ashi.
+> **Localização:** Moto-Hakone 80-1, Hakone Town, Kanagawa Prefecture.
+> **Duração e esforço:** estimar 45–90 min para o santuário e o caminho até a margem; escadarias e trilhas curtas, esforço baixo a moderado. A fila para fotografar o torii pode aumentar o tempo.
+> **Preço e estado:** acesso ao santuário e ao torii gratuito; Treasure House tem tarifa separada (¥500 adultos e ¥300 crianças do ensino fundamental, conforme JNTO).
+> **Horário e reserva:** santuário aberto durante todo o ano; não exige reserva para visita comum. Barcos e transportes do Lago Ashi têm bilhetes próprios.
+> **Fonte factual:** [Japan National Parks — Hakone-jinja Shrine](https://www.japan.travel/national-parks/parks/fuji-hakone-izu/see-and-do/hakone-jinja-shrine/); consulta em 13/12/2026.
 
 **Contexto:** Paisagem lacustre e santuário, integrada ao circuito de Hakone; a ordem da visita depende de barcos, clima e transporte local.
 
@@ -463,12 +470,13 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 ![Centro histórico de Takayama](https://commons.wikimedia.org/wiki/Special:FilePath/Takayama_Altstadt_01.jpg?width=960)
 
-> **Categoria:** Paisagem urbana / patrimônio.
-> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
-> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+> **Categoria:** Patrimônio urbano, arquitetura tradicional e conservação histórica.
+> **Prioridade:** **Recomendada** — núcleo preservado de ruas comerciais e casas do período Edo, essencial para a etapa de Takayama.
+> **Localização:** Sanmachi Historic District, Kamiichino-machi, Takayama; cerca de 15 min a pé a leste da estação JR Takayama.
+> **Duração e esforço:** estimar 1–2h para caminhar pelas ruas e observar fachadas; esforço baixo, com pavimentação e fluxo de pedestres.
+> **Preço e estado:** ruas públicas gratuitas; museus, casas históricas, lojas e experiências específicas podem cobrar entrada ou consumo.
+> **Horário e operação:** circulação pública durante todo o dia; comércio e museus têm horários próprios, geralmente diurnos. Visitar cedo ou no fim da tarde para uma experiência mais tranquila.
+> **Fonte factual:** [JNTO — Sanmachi Historic District](https://faq.japan-travel.jnto.go.jp/en/spot/152/); consulta em 13/12/2026.
 
 **Contexto:** Ruas tradicionais e arquitetura de madeira no núcleo antigo; explorar a pé e ajustar o tempo conforme mercados e museus abertos.
 
@@ -476,12 +484,14 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 ![Vista panorâmica da vila tradicional de Shirakawa-go](https://commons.wikimedia.org/wiki/Special:FilePath/Shirakawa-go_Full_view.jpg?width=960)
 
-> **Categoria:** Paisagem urbana / patrimônio.
-> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
-> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+> **Categoria:** Patrimônio rural, paisagem cultural e arquitetura gassho-zukuri.
+> **Prioridade:** **Recomendada** — conjunto de casas tradicionais reconhecido como Patrimônio Mundial; nesta rota funciona como parada entre Takayama e Kanazawa.
+> **Localização:** Ogimachi, Shirakawa Village, Gifu; terminal rodoviário em 1086 Ogimachi.
+> **Duração e esforço:** estimar 1h30–2h30 para caminhar pela vila e mirantes; terreno com pequenas ladeiras e piso irregular.
+> **Preço e estado:** circulação pela vila sem ingresso geral; casas-museu e atrações individuais podem cobrar entrada.
+> **Horário e reserva:** terminal de ônibus funciona 8h30–17h30. Ônibus expressos exigem reserva em vários serviços; veículos particulares têm restrições e estacionamento público designado. Operadores de excursões em ônibus devem reservar estacionamento antecipadamente.
+> **Sazonalidade:** neve e gelo no inverno; congestionamento na Golden Week e no festival Doboroku (14–19 de outubro). Confirmar horários e reserva de ônibus para a data.
+> **Fontes factuais:** [Shirakawa Village — Bus Terminal](https://www.vill.shirakawa.lg.jp/1469.htm); [Shirakawa-go — Access](https://shirakawa-go.gr.jp/en/access/); [aviso de estacionamento de ônibus, 07/12/2026](https://parking.shirakawa-going.jp/en/topics/detail_606.html); consulta em 13/12/2026.
 
 **Contexto:** Paisagem de casas gassho-zukuri; encaixar como parada entre Takayama e Kanazawa, com horários de ônibus e bagagem confirmados.
 
@@ -491,12 +501,14 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 ![Jardim Kenrokuen, em Kanazawa](https://commons.wikimedia.org/wiki/Special:FilePath/Kanazawa%2C_Kenroku-en_gardens.jpg?width=960)
 
-> **Categoria:** Paisagem natural / área ao ar livre.
-> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
-> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+> **Categoria:** Jardim paisagístico histórico.
+> **Prioridade:** **Imperdível** — um dos três jardins paisagísticos mais celebrados do Japão e principal atração de Kanazawa.
+> **Localização:** 1 Kenroku-machi, Kanazawa, Ishikawa; cerca de 3 min a pé do ponto de ônibus Kenrokuen Garden–Kanazawa Castle Park.
+> **Duração e esforço:** estimar 1h–1h30; caminhos de jardim com desníveis e inclinações, esforço baixo a moderado.
+> **Preço e estado:** adultos ¥320; crianças de 6–17 anos ¥100. A bilheteria oficial informa pagamento em dinheiro; cadeira de rodas disponível gratuitamente em pontos designados.
+> **Horário e reserva:** 7h–18h de 1/3 a 15/10; 8h–17h de 16/10 até o fim de fevereiro. Aberto 365 dias; não exige reserva para visita regular.
+> **Melhor época:** primavera, início do verão, outono e inverno oferecem paisagens distintas; o inverno destaca a proteção tradicional yukitsuri. O jardim tem inclinações, inclusive para cadeiras de rodas.
+> **Fonte factual:** [Kenrokuen — informação oficial](https://shiro-niwa.pref.ishikawa.lg.jp/kenrokuen-garden/e/info.html); [VISIT KANAZAWA](https://visitkanazawa.jp/en/spot/detail_10106.html); consulta em 13/12/2026.
 
 **Contexto:** Jardim histórico prioritário em Kanazawa; a experiência varia com a estação e com o estado dos jardins.
 
@@ -504,12 +516,14 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 ![Templo Kiyomizu-dera em cenário de outono, Kyoto](https://commons.wikimedia.org/wiki/Special:FilePath/Kiyomizudera_autumn.jpg?width=960)
 
-> **Categoria:** Patrimônio histórico e arquitetura.
-> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
-> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+> **Categoria:** Patrimônio religioso, arquitetura e mirante histórico.
+> **Prioridade:** **Imperdível** — templo emblemático de Higashiyama, conhecido pelo salão principal e pelo palco de madeira sobre a encosta.
+> **Localização:** 1-294 Kiyomizu, Higashiyama-ku, Kyoto.
+> **Duração e esforço:** estimar 1h30–2h; acesso por ruas em subida e circulação em encosta, esforço moderado. O terreno possui degraus e áreas inclinadas.
+> **Preço e estado:** ingresso adulto de ¥500 e estudantes do ensino fundamental/médio de ¥200, conforme valores de 2026; reconfirmar tarifa de 2027.
+> **Horário e reserva:** abre às 6h; o fechamento varia por estação e eventos especiais. Visita regular não exige reserva, compra na bilheteria.
+> **Acessibilidade:** o templo disponibiliza mapa de rotas para cadeira de rodas; o entorno de Sannenzaka/Ninenzaka possui escadarias e piso irregular.
+> **Fontes factuais:** [Kiyomizu-dera — localização e horários oficiais](https://www.kiyomizudera.or.jp/en/location/); [FAQ oficial](https://www.kiyomizudera.or.jp/en/faq/); consulta em 13/12/2026.
 
 **Contexto:** Templo emblemático da cidade, com mirante e conjunto histórico; conferir lotação, horários e condições de acesso.
 
@@ -517,12 +531,14 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 ![Parque de Nara com folhagem de outono](https://commons.wikimedia.org/wiki/Special:FilePath/Nara_Park%2C_November_2016.jpg?width=960)
 
-> **Categoria:** Paisagem natural / área ao ar livre.
-> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
-> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+> **Categoria:** Parque urbano, natureza e patrimônio religioso.
+> **Prioridade:** **Recomendada** — grande área verde que integra templos, santuários e os cervos de Nara.
+> **Localização:** Kasuga-cho, Nara; cerca de 8 min a pé da estação Kintetsu Nara ou 20 min da JR Nara.
+> **Duração e esforço:** estimar 1–2h para a área central; parque muito amplo, com extensão opcional para Todai-ji e Kasuga Taisha.
+> **Preço e estado:** parque de acesso gratuito; templos, museus e atrações dentro da área cobram tarifas próprias.
+> **Horário e reserva:** parque aberto o ano inteiro; os cervos são mais ativos durante o dia e as instituições internas têm horários independentes.
+> **Cuidados:** os cervos são animais selvagens; seguir sinalização e orientações locais, comprar apenas os biscoitos próprios vendidos para alimentação e não provocar ou perseguir os animais.
+> **Fonte factual:** [Nara Travelers Guide — Nara Park](https://narashikanko.or.jp/en/spot/detail_10089.html); [horários do parque](https://narapark.org/hours/); consulta em 13/12/2026.
 
 **Contexto:** Área verde e cultural do bate-volta desde Kyoto; combinar com o patrimônio do entorno e respeitar as regras de interação com os animais.
 
@@ -532,12 +548,14 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 ![Domo da Paz de Hiroshima](https://commons.wikimedia.org/wiki/Special:FilePath/Hiroshima_peace_dome.jpg?width=960)
 
-> **Categoria:** Atração cultural ou paisagística.
-> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
-> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+> **Categoria:** Memorial histórico, patrimônio do século XX e espaço de reflexão.
+> **Prioridade:** **Imperdível** — marco central da memória do bombardeio atômico e da preservação da paz.
+> **Localização:** 1-10 Otemachi, Naka-ku, Hiroshima; parada Genbaku Dome-mae do bonde, cerca de 20 min desde a estação JR Hiroshima.
+> **Duração e esforço:** estimar 30–45 min para observar o exterior e percorrer o entorno; esforço baixo, terreno urbano plano.
+> **Preço e estado:** visita exterior gratuita; o público não pode entrar na estrutura nem ultrapassar a cerca de proteção.
+> **Horário e reserva:** área externa acessível durante todo o dia; sem reserva. O Museu Memorial da Paz é uma atração separada, com horário e ingresso próprios.
+> **Conduta:** manter respeito e silêncio apropriado ao caráter memorial do local.
+> **Fontes factuais:** [Cidade de Hiroshima — Visiting the Atomic Bomb Dome](https://www.city.hiroshima.lg.jp/atomicbomb-peace/1036658/1021107/1035902/1018350.html); [Official Guide to Hiroshima](https://dive-hiroshima.com/en/explore/2687/); consulta em 13/12/2026.
 
 **Contexto:** Memorial central da visita a Hiroshima; reservar tempo para o parque e o museu, conforme interesse e ritmo.
 
@@ -545,12 +563,14 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 ![Castelo de Osaka](https://commons.wikimedia.org/wiki/Special:FilePath/Osaka_Castle%2C_Osaka%2C_Japan.jpg?width=960)
 
-> **Categoria:** Patrimônio histórico e arquitetura.
-> **Prioridade editorial:** destaque visual do catálogo; validar a prioridade final conforme a relevância e o tempo disponível no destino.
-> **Localização:** indicada pelo título/legenda e pela cidade-base associada; endereço e deslocamento porta a porta não consolidados nesta ficha.
-> **Duração e esforço:** consultar o roteiro diário e a seção de transportes; não estimar a partir da imagem.
-> **Horário, ingresso, reserva, acessibilidade e pagamento:** não confirmados nesta ficha; verificar em fonte oficial antes da viagem.
-> **Fonte factual:** usar as referências contextuais já presentes no roteiro; crédito fotográfico não substitui fonte operacional.
+> **Categoria:** Patrimônio histórico, arquitetura de castelo e museu.
+> **Prioridade:** **Recomendada** — marco de Osaka e museu dedicado à história do castelo e de Toyotomi Hideyoshi.
+> **Localização:** 1-1 Osakajo, Chuo-ku, Osaka; dentro do Osaka Castle Park.
+> **Duração e esforço:** estimar 1h30–2h para museu e observatório, além do parque; caminhada moderada no recinto, com possibilidade de filas.
+> **Preço e estado:** adulto ¥1.200; estudantes universitários e do ensino médio ¥600 com identificação; até 15 anos gratuito com comprovante.
+> **Horário e reserva:** 9h–18h, última entrada 17h30; fechado de 28/12 a 01/01. Exposições e manutenção podem causar fechamentos extraordinários.
+> **Acessibilidade/pagamento:** o guia oficial informa elevador e percurso acessível, mas há rampas íngremes e regras de uso do elevador; confirmar assistência. Meios publicados incluem dinheiro, cartões, IC e QR.
+> **Fonte factual:** [Osaka Castle Museum — informação oficial](https://www.osakacastle.net/); [Osaka Info — horários e tarifas](https://www.osaka-info.jp/en/spot/osaka-castle-main-keep/); consulta em 13/12/2026.
 
 **Contexto:** Marco histórico e parque urbano; confirmar a programação do interior e combinar com outros pontos da cidade por proximidade.
 
