@@ -417,7 +417,6 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 ### Tóquio e Monte Fuji
 
 <article class="experience-card" markdown="1">
-
 #### Panorama de Tóquio — Tokyo Skytree
 
 ![Panorama de Tóquio visto do Tokyo Skytree](https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo_skyline_seen_from_Tokyo_Skytree.jpg?width=960)
@@ -433,8 +432,8 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 **Contexto:** Mirante urbano para compreender a escala da metrópole; a visita depende de ingresso, visibilidade e condições de operação.
 
+</article>
 <article class="experience-card" markdown="1">
-
 #### Monte Fuji — Arakurayama Sengen Park
 
 ![Monte Fuji visto do Arakurayama Sengen Park, em Fujiyoshida](https://commons.wikimedia.org/wiki/Special:FilePath/View_towards_Mount_Fuji_from_Arakurayama_Sengen_Park_in_Fujiyoshida%2C_Yamanashi%2C_Japan%2C_2024_May_-_2.jpg?width=960)
@@ -449,12 +448,10 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 > **Fonte factual:** [Fujisan Prefecture — Arakurayama Sengen Park](https://fujisan-pref.jp/en/article/110/); consulta em 13/12/2026.
 
 **Contexto:** Ponto panorâmico em Fujiyoshida, condicionado à visibilidade do Fuji e ao esforço de subida; tratar como experiência sazonal e climática.
-
 </article>
 ### Nagoya — parada entre Hakone e os Alpes Japoneses
 
 <article class="experience-card" markdown="1">
-
 #### Castelo de Nagoya
 
 ![Castelo de Nagoya](https://commons.wikimedia.org/wiki/Special:FilePath/Nagoya_castle.jpg?width=960)
@@ -469,12 +466,10 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 > **Fonte factual:** [Nagoya Castle — Visitor Information](https://www.nagoyajo.city.nagoya.jp/en/information/); consulta em 13/12/2026.
 
 **Contexto:** Parada cultural entre as etapas do roteiro; confirmar áreas abertas ao público, horários e eventuais obras antes da visita.
-
 </article>
 ### Hakone e Alpes Japoneses
 
 <article class="experience-card" markdown="1">
-
 #### Lago Ashi e torii de Hakone
 
 ![Torii junto ao lago Ashi, em Hakone](https://commons.wikimedia.org/wiki/Special:FilePath/Hakone_Ashi_Lake_Torii.jpg?width=960)
@@ -489,8 +484,8 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 **Contexto:** Paisagem lacustre e santuário, integrada ao circuito de Hakone; a ordem da visita depende de barcos, clima e transporte local.
 
+</article>
 <article class="experience-card" markdown="1">
-
 #### Centro histórico de Takayama
 
 ![Centro histórico de Takayama](https://commons.wikimedia.org/wiki/Special:FilePath/Takayama_Altstadt_01.jpg?width=960)
@@ -505,8 +500,8 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 **Contexto:** Ruas tradicionais e arquitetura de madeira no núcleo antigo; explorar a pé e ajustar o tempo conforme mercados e museus abertos.
 
+</article>
 <article class="experience-card" markdown="1">
-
 #### Vila tradicional de Shirakawa-go
 
 ![Vista panorâmica da vila tradicional de Shirakawa-go](https://commons.wikimedia.org/wiki/Special:FilePath/Shirakawa-go_Full_view.jpg?width=960)
@@ -521,12 +516,10 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 > **Fontes factuais:** [Shirakawa Village — Bus Terminal](https://www.vill.shirakawa.lg.jp/1469.htm); [Shirakawa-go — Access](https://shirakawa-go.gr.jp/en/access/); [aviso de estacionamento de ônibus, 07/12/2026](https://parking.shirakawa-going.jp/en/topics/detail_606.html); consulta em 13/12/2026.
 
 **Contexto:** Paisagem de casas gassho-zukuri; encaixar como parada entre Takayama e Kanazawa, com horários de ônibus e bagagem confirmados.
-
 </article>
 ### Hokuriku, Kyoto e Nara
 
 <article class="experience-card" markdown="1">
-
 #### Jardim Kenrokuen — Kanazawa
 
 ![Jardim Kenrokuen, em Kanazawa](https://commons.wikimedia.org/wiki/Special:FilePath/Kanazawa%2C_Kenroku-en_gardens.jpg?width=960)
@@ -542,8 +535,8 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 **Contexto:** Jardim histórico prioritário em Kanazawa; a experiência varia com a estação e com o estado dos jardins.
 
+</article>
 <article class="experience-card" markdown="1">
-
 #### Templo Kiyomizu-dera — Kyoto
 
 ![Templo Kiyomizu-dera em cenário de outono, Kyoto](https://commons.wikimedia.org/wiki/Special:FilePath/Kiyomizudera_autumn.jpg?width=960)
@@ -559,8 +552,8 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 **Contexto:** Templo emblemático da cidade, com mirante e conjunto histórico; conferir lotação, horários e condições de acesso.
 
+</article>
 <article class="experience-card" markdown="1">
-
 #### Parque de Nara
 
 ![Parque de Nara com folhagem de outono](https://commons.wikimedia.org/wiki/Special:FilePath/Nara_Park%2C_November_2016.jpg?width=960)
@@ -575,12 +568,10 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 > **Fonte factual:** [Nara Travelers Guide — Nara Park](https://narashikanko.or.jp/en/spot/detail_10089.html); [horários do parque](https://narapark.org/hours/); consulta em 13/12/2026.
 
 **Contexto:** Área verde e cultural do bate-volta desde Kyoto; combinar com o patrimônio do entorno e respeitar as regras de interação com os animais.
-
 </article>
 ### Hiroshima e Osaka
 
 <article class="experience-card" markdown="1">
-
 #### Domo da Paz — Hiroshima
 
 ![Domo da Paz de Hiroshima](https://commons.wikimedia.org/wiki/Special:FilePath/Hiroshima_peace_dome.jpg?width=960)
@@ -596,8 +587,8 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 
 **Contexto:** Memorial central da visita a Hiroshima; reservar tempo para o parque e o museu, conforme interesse e ritmo.
 
+</article>
 <article class="experience-card" markdown="1">
-
 #### Castelo de Osaka
 
 ![Castelo de Osaka](https://commons.wikimedia.org/wiki/Special:FilePath/Osaka_Castle%2C_Osaka%2C_Japan.jpg?width=960)
@@ -612,7 +603,6 @@ As fotografias abaixo são referências visuais dos lugares e atrações estudad
 > **Fonte factual:** [Osaka Castle Museum — informação oficial](https://www.osakacastle.net/); [Osaka Info — horários e tarifas](https://www.osaka-info.jp/en/spot/osaka-castle-main-keep/); consulta em 13/12/2026.
 
 **Contexto:** Marco histórico e parque urbano; confirmar a programação do interior e combinar com outros pontos da cidade por proximidade.
-
 </article>
 ### Créditos e licenças das fotografias
 
@@ -635,7 +625,6 @@ As licenças CC BY exigem atribuição; as licenças CC BY-SA também exigem que
 As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurante será separada e só será criada quando houver prova recente do item no menu e imagem pertinente com direitos de uso identificados.
 
 <article class="experience-card" markdown="1">
-
 #### Sushi
 
 ![Sushi preparado em um balcão de restaurante no Japão](https://commons.wikimedia.org/wiki/Special:FilePath/Sushi_japan.png?width=960)
@@ -656,8 +645,8 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 
 **Fonte culinária:** [JNTO — Gastronomy](https://www.japan.travel/en/gastronomy/).
 
+</article>
 <article class="experience-card" markdown="1">
-
 #### Takoyaki — Osaka
 
 ![Takoyaki, especialidade de rua associada a Osaka](https://commons.wikimedia.org/wiki/Special:FilePath/A_Takoyaki.jpg?width=960)
@@ -688,7 +677,6 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 - **Nagoya:** miso-katsu, miso-nikomi udon e kishimen; o hatcho miso é elemento marcante da cozinha regional. [JNTO — Local Cuisine in Western Japan](https://faq.japan-travel.jnto.go.jp/en/gastronomy/local-cuisine-western-japan/).
 - **Nara, Hiroshima/Miyajima e Hakone/Kawaguchiko:** buscar kakinoha-zushi e persimmon leaf sushi em Nara; okonomiyaki estilo Hiroshima e ostras na região de Hiroshima/Miyajima; soba, tofu e pratos de ryokan na região de Hakone/Fuji. A oferta específica deve ser confirmada no menu do estabelecimento escolhido.
 - **Nota prática:** verificar ingredientes de caldos dashi, molho de soja, missô e frutos do mar quando houver alergias ou restrições; a presença de um prato regional não garante que todos os restaurantes o sirvam.
-
 </article>
 #### Auditoria das imagens de restaurantes e gastronomia
 
@@ -704,10 +692,9 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 #### Estabelecimentos com menu identificado
 
-#
+
 
 <article class="experience-card" markdown="1">
-
 #### Sushitsune Sōhonten — Otsuka, Tóquio
 **Fotografia do estabelecimento:** não incorporada. O site oficial contém imagens da unidade, mas não apresenta licença aberta de reutilização; consultar [a ficha oficial da unidade de Otsuka](https://www.sushitsune.co.jp/otsuka_honten/info/) para visualizar a fotografia original.
 
@@ -718,10 +705,10 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 - **Fontes:** [menu oficial](https://www.sushitsune.co.jp/shopmenu/) e [informações da unidade](https://www.sushitsune.co.jp/otsuka_honten/info/), consulta em 13/12/2026.
 - **Crédito da fotografia:** Asanagi, 19/04/2026, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sushitsune_main_store_2026-04-19.jpg), CC0 1.0.
 
-#
 
+
+</article>
 <article class="experience-card" markdown="1">
-
 #### Takoyaki Doraku Wanaka — Dotonbori, Osaka
 ![Fachada da unidade Wanaka em Dotonbori, Osaka](https://commons.wikimedia.org/wiki/Special:FilePath/Takoyaki_Wanaka_Dotonbori_Shop.jpg?width=960)
 
@@ -730,7 +717,6 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 - **Menu e funcionamento:** [site oficial Takoyaki Doraku Wanaka](https://www.takoyaki-wanaka.com/en/), consulta em 13/12/2026.
 - **Preço e pagamento:** não consolidados nesta ficha.
 - **Crédito da fotografia:** Miyuki Meinaka, 02/03/2020, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Takoyaki_Wanaka_Dotonbori_Shop.jpg), CC BY-SA 4.0.
-
 </article>
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
