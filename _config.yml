@@ -1,0 +1,28 @@
+title: "Atlas Pessoal de Viagens"
+description: "Planejamento de viagens, roteiros independentes e decisões de viagem."
+url: "https://eduardofsamaral.github.io"
+baseurl: "/trip-planner"
+
+theme: minima
+markdown: kramdown
+permalink: pretty
+
+plugins:
+  - jekyll-relative-links
+  - jekyll-seo-tag
+
+relative_links:
+  enabled: true
+  collections: false
+
+exclude:
+  - scripts
+  - tests
+  - vendor
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - .git
+  - .github
+
+show_excerpts: true
