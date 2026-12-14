@@ -182,14 +182,15 @@ img { border-radius: 12px; }
   top: .9rem;
   right: .9rem;
   display: block;
-  width: 1.6rem !important;
-  height: 1.6rem !important;
-  max-width: none !important;
-  max-height: none !important;
+  width: 24px !important;
+  height: 24px !important;
+  max-width: 24px !important;
+  max-height: 24px !important;
   margin: 0 !important;
   padding: 0;
   float: none !important;
   object-fit: contain;
+  object-position: right center;
   border: 0;
   border-radius: 0;
 }
