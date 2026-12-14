@@ -10,14 +10,70 @@ import generate_dashboard as dashboard
 class FrontmatterTests(unittest.TestCase):
     def test_parse_valid_frontmatter(self):
         metadata, body = dashboard.parse_frontmatter(
-            '---\ntrip_id: "01"\ntrip_name: "China"\n---\n# Roteiro\n'
+            '---\nnumber: "01"\ntitle: "China"\n---\n# Roteiro\n'
         )
-        self.assertEqual(metadata, {"trip_id": "01", "trip_name": "China"})
+        self.assertEqual(metadata, {"number": "01", "title": "China"})
         self.assertIn("# Roteiro", body)
+
+    def test_normalize_legacy_trip_metadata(self):
+        metadata, _ = dashboard.parse_frontmatter(
+            '---\ntrip_id: "03"\ntrip_name: "Alpes"\n---\n'
+        )
+        self.assertEqual(metadata, {"number": "03", "title": "Alpes"})
+
+    def test_reject_mixed_legacy_and_new_identifiers(self):
+        with self.assertRaisesRegex(ValueError, "não misturar"):
+            dashboard.parse_frontmatter(
+                '---\nnumber: "03"\ntrip_id: "03"\ntitle: "Alpes"\n---\n'
+            )
 
     def test_reject_missing_frontmatter(self):
         with self.assertRaises(ValueError):
             dashboard.parse_frontmatter("# China\n")
+
+
+    def test_parse_extended_trip_metadata_with_typed_values(self):
+        metadata, _ = dashboard.parse_frontmatter(
+            '---\n'
+            'number: "14"\n'
+            'title: "Adriático e Bálcãs"\n'
+            'region: "Europa"\n'
+            'countries: ["Albânia", "Montenegro", "Croácia"]\n'
+            'status: "em_planejamento"\n'
+            'duration_nights: 19\n'
+            'start_city: "Recife"\n'
+            'end_city: "Recife"\n'
+            '---\n# Roteiro\n'
+        )
+        self.assertEqual(metadata["region"], "Europa")
+        self.assertEqual(metadata["countries"], ["Albânia", "Montenegro", "Croácia"])
+        self.assertEqual(metadata["status"], "em_planejamento")
+        self.assertEqual(metadata["duration_nights"], 19)
+        self.assertEqual(metadata["start_city"], "Recife")
+        self.assertEqual(metadata["end_city"], "Recife")
+
+    def test_reject_unknown_metadata_field(self):
+        with self.assertRaisesRegex(ValueError, "não reconhecido"):
+            dashboard.parse_frontmatter(
+                '---\nnumber: "01"\ntitle: "China"\nunknown: "x"\n---\n'
+            )
+
+    def test_reject_unknown_status_and_over_limit_duration(self):
+        with self.assertRaisesRegex(ValueError, "status não reconhecido"):
+            dashboard.parse_frontmatter(
+                '---\nnumber: "01"\ntitle: "China"\nstatus: "desejado"\n---\n'
+            )
+        with self.assertRaisesRegex(ValueError, "30 dias"):
+            dashboard.parse_frontmatter(
+                '---\nnumber: "01"\ntitle: "China"\nduration_days: 31\n---\n'
+            )
+
+    def test_cover_image_requires_visible_credit_and_license_metadata(self):
+        with self.assertRaisesRegex(ValueError, "cover_alt é obrigatório"):
+            dashboard.parse_frontmatter(
+                '---\nnumber: "01"\ntitle: "China"\n'
+                'cover_image: "https://example.com/image.jpg"\n---\n'
+            )
 
 
 class ClassificationTests(unittest.TestCase):
@@ -106,7 +162,7 @@ class RepositoryValidationTests(unittest.TestCase):
             trips.mkdir()
             for number in range(1, 15):
                 (trips / f"{number:02d}_trip.md").write_text(
-                    f'---\ntrip_id: "{number:02d}"\ntrip_name: "Trip {number}"\n---\n',
+                    f'---\nnumber: "{number:02d}"\ntitle: "Trip {number}"\n---\n',
                     encoding="utf-8",
                 )
             self.assertEqual(len(dashboard.load_trips(Path(temp))), 14)

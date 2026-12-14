@@ -1,6 +1,12 @@
 ---
-trip_id: "04"
-trip_name: "Aurora Boreal"
+number: "04"
+title: "Aurora Boreal"
+region: "Europa"
+countries: ["Noruega", "Islândia", "Finlândia"]
+status: "em_avaliacao"
+season: "Fevereiro–março de 2028"
+start_city: "Recife"
+end_city: "Recife"
 ---
 
 # Viagem 4 --- Aurora Boreal

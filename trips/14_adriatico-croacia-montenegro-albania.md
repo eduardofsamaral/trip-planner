@@ -1,11 +1,24 @@
 ---
-trip_id: "14"
-trip_name: "Adriático e Bálcãs Ocidentais — Albânia, Montenegro, Croácia, Eslovênia e Veneza"
+number: "14"
+title: "Adriático e Bálcãs Ocidentais — Albânia, Montenegro, Croácia, Eslovênia e Veneza"
+region: "Europa"
+countries: ["Albânia", "Montenegro", "Croácia", "Eslovênia", "Itália"]
+status: "em_planejamento"
+season: "Setembro de 2027"
+duration_nights: 19
+start_city: "Recife"
+end_city: "Recife"
+cover_image: "https://commons.wikimedia.org/wiki/Special:FilePath/Bay_of_Kotor_-_Kotor.jpg?width=1200"
+cover_alt: "Baía de Kotor e a cidade histórica de Kotor, em Montenegro"
+cover_credit: "Ingo Mehling"
+cover_source: "https://commons.wikimedia.org/wiki/File:Bay_of_Kotor_-_Kotor.jpg"
+cover_license: "CC BY-SA 4.0"
+summary: "Rota pelo Adriático e pelos Bálcãs Ocidentais, de Tirana a Veneza, com oito bases, preferência por transporte público e bate-volta a Plitvice desde Zadar."
 ---
 
 # Viagem 14 — Adriático e Bálcãs Ocidentais: Albânia, Montenegro, Croácia, Eslovênia e Veneza
 
-> Documento individual do Atlas Pessoal de Viagens. Origem e retorno padrão: Recife (REC). Limite absoluto: 30 dias corridos, incluindo voos, conexões, fronteiras e deslocamentos. Status: **roteiro em desenvolvimento**. Nenhuma passagem, hospedagem ou excursão reservada.
+> Documento individual do Atlas Pessoal de Viagens. Origem e retorno padrão: Recife (REC). Limite absoluto: 30 dias corridos, incluindo voos, conexões, fronteiras e deslocamentos. Status: **em planejamento**. Nenhuma passagem, hospedagem ou excursão reservada.
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
@@ -34,7 +47,7 @@ A galeria percorre a Baía de Kotor, o patrimônio costeiro croata, a paisagem n
 ## Visão rápida da viagem
 
 - **Viagem:** Adriático e Bálcãs Ocidentais — Albânia, Montenegro, Croácia, Eslovênia e Veneza.
-- **Estado:** Documento individual do Atlas Pessoal de Viagens. Origem e retorno padrão: Recife (REC). Limite absoluto: 30 dias corridos, incluindo voos, conexões, fronteiras e deslocamentos. Status: roteiro em desenvolvimento. Nenhuma passagem, hospedagem ou excursão reservada.
+- **Estado:** Documento individual do Atlas Pessoal de Viagens. Origem e retorno padrão: Recife (REC). Limite absoluto: 30 dias corridos, incluindo voos, conexões, fronteiras e deslocamentos. Status: em planejamento. Nenhuma passagem, hospedagem ou excursão reservada.
 - **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
 
 ## Sumário
@@ -120,7 +133,7 @@ A galeria percorre a Baía de Kotor, o patrimônio costeiro croata, a paisagem n
 - **Limite:** até 30 dias corridos porta a porta, incluindo voos, conexões, fronteiras e deslocamentos.
 - **Transporte preferencial:** ônibus e trem primeiro; ferry quando houver serviço útil e confiável. Não substituir transporte público por transfer privado apenas por conveniência. Transfer privado só será considerado se não houver alternativa pública viável ou se a diferença de segurança/risco justificar o custo.
 - **Hospedagem:** quarto e banheiro privativos dentro da unidade, localização prática e segura, conforto intermediário, limpeza e avaliações recentes. Não reduzir esses critérios para acomodar o orçamento.
-- **Estado:** roteiro em desenvolvimento; a ordem invertida e duas noites turísticas em Veneza foram definidas como premissas de planejamento. Datas, voos, aeroporto de saída e reservas continuam pendentes.
+- **Estado:** em planejamento; a ordem invertida e duas noites turísticas em Veneza foram definidas como premissas de planejamento. Datas, voos, aeroporto de saída e reservas continuam pendentes.
 - **Decisões de planejamento já orientadas pelo usuário:** começar por Tirana; seguir Tirana → Shkodër → Kotor → Dubrovnik → Split → Zadar → Ljubljana → Veneza; manter transporte público como preferência; Zadar passa a três noites com Plitvice como bate-volta; retirar Zagreb da rota-base; reservar duas noites turísticas para Veneza.
 - **Alternativa preservada:** a sequência anterior com entrada por Veneza e saída por Tirana fica registrada como alternativa histórica, não como cenário prioritário atual.
 

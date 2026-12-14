@@ -1,6 +1,13 @@
 ---
-trip_id: "01"
-trip_name: "China"
+number: "01"
+title: "China"
+region: "Ásia"
+countries: ["China"]
+status: "em_planejamento"
+season: "Outono de 2027"
+duration_nights: 20
+start_city: "Recife"
+end_city: "Recife"
 ---
 
 # Viagem 1 — China: história, natureza e paisagens

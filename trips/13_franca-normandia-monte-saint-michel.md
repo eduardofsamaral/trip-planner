@@ -1,6 +1,11 @@
 ---
-trip_id: "13"
-trip_name: "França — Paris, Normandia e Monte Saint-Michel"
+number: "13"
+title: "França — Paris, Normandia e Monte Saint-Michel"
+region: "Europa"
+countries: ["França"]
+status: "ideia"
+start_city: "Recife"
+end_city: "Recife"
 ---
 
 # Viagem 13 — França: Paris, Normandia e Monte Saint-Michel

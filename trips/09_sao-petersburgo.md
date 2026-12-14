@@ -1,6 +1,11 @@
 ---
-trip_id: "09"
-trip_name: "São Petersburgo"
+number: "09"
+title: "São Petersburgo"
+region: "Europa"
+countries: ["Rússia"]
+status: "ideia"
+start_city: "Recife"
+end_city: "Recife"
 ---
 
 # Viagem 9 --- São Petersburgo
