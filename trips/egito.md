@@ -615,21 +615,21 @@ Os mapas representam os grupos efetivamente considerados. São referências visu
 #### Transporte detalhado — aeroportos, cidades e atrações
 A combinação mais prática para este roteiro é usar **voo doméstico nos trechos longos Cairo–Luxor e Aswan–Cairo, trem ou transfer rodoviário entre Luxor e Aswan, e excursão/transfer organizado para Abu Simbel**. Os tempos abaixo são estimativas de planejamento, não horários confirmados; verificar operação, preço, segurança e disponibilidade para as datas escolhidas.
 
-##### Recife (REC) → Cairo (CAI)
+#### Recife (REC) → Cairo (CAI)
 
 - Pesquisar REC–CAI em bilhete único, com conexões protegidas. Comparar chegada em Cairo (CAI) e, se houver opção conveniente, no Aeroporto Internacional Sphinx (SPX), considerando a distância até a hospedagem e o roteiro inicial.
 - Evitar bilhetes separados com conexão curta, troca de aeroporto ou retirada/re despacho de bagagem sem margem suficiente.
 - Combinar transfer oficial do hotel ou transporte por aplicativo/táxi identificado. Confirmar previamente o nome do motorista, ponto de encontro, valor e forma de pagamento.
 - Escolher hospedagem considerando o acesso a Gizé, ao Grande Museu Egípcio e ao centro do Cairo; o trânsito pode tornar deslocamentos rodoviários demorados.
 
-##### Cairo/Gizé — deslocamentos locais, Saqqara e Mênfis
+#### Cairo/Gizé — deslocamentos locais, Saqqara e Mênfis
 
 - Para deslocamentos urbanos, combinar caminhada em áreas adequadas, metrô e aplicativos/táxis identificados. Não depender de caminhar entre atrações distantes nem alugar carro para dirigir no Cairo.
 - Para o Planalto de Gizé e o Grande Museu Egípcio, usar táxi/app ou transfer; confirmar previamente o portão de entrada e o ponto de retorno.
 - Para Saqqara e Mênfis, contratar motorista/guia por período ou excursão com roteiro, inclusões e preço fechados. São visitas fora do centro e a combinação por transporte público pode consumir muito tempo.
 - Em todos os trajetos, combinar preço/uso do taxímetro antes de iniciar e evitar ofertas espontâneas de transporte ou guia.
 
-##### Cairo → Luxor
+#### Cairo → Luxor
 
 | Modal | Tempo indicativo | Observações |
 |---|---:|---|
@@ -643,14 +643,14 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 - **Limitação para estrangeiros:** o portal da Egyptian National Railways informa que a reserva online está disponível apenas para cidadãos egípcios e que a reserva para outras nacionalidades está “em construção”. Não contar com compra online direta pelo portal com passaporte brasileiro; confirmar canal autorizado e disponibilidade antes de fixar o trem no calendário.
 - Não marcar visita ou conexão apertada logo após uma viagem noturna; prever descanso e traslado da estação/hotel.
 
-##### Luxor — margem leste e margem oeste
+#### Luxor — margem leste e margem oeste
 
 - **Margem leste:** Karnak e Templo de Luxor podem ser combinados por táxi/app ou transfer; avaliar caminhada apenas para trechos curtos e em horários amenos.
 - **Margem oeste:** Vale dos Reis, Templo de Hatshepsut e Colossos de Memnon ficam em áreas separadas. O mais prático é contratar motorista/guia por meio período ou dia inteiro, com retorno ao hotel incluído.
 - A travessia do Nilo pode ser feita por ferry local em determinados pontos, mas a disponibilidade e a localização do embarque devem ser confirmadas. Para visitar vários sítios no mesmo dia, transfer rodoviário costuma ser mais simples.
 - Confirmar por escrito duração, pontos de parada, ingressos incluídos ou não, tempo de espera e preço de retorno. Começar cedo por causa do calor.
 
-##### Luxor → Aswan
+#### Luxor → Aswan
 
 | Modal | Tempo indicativo | Observações |
 |---|---:|---|
@@ -662,7 +662,7 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 - Para uma viagem independente, o trem diurno costuma ser o equilíbrio mais simples. Se desejar visitar Edfu e Kom Ombo no caminho, contratar transfer com paradas e duração definidas ou escolher cruzeiro que inclua os templos.
 - Não presumir que o cruzeiro opere todos os dias ou em ambas as direções na data desejada; confirmar calendário e porto de embarque.
 
-##### Aswan → Abu Simbel → Aswan
+#### Aswan → Abu Simbel → Aswan
 
 - Abu Simbel fica a aproximadamente **280–300 km de Aswan**. A viagem rodoviária leva cerca de **3–3,5 h por trecho**, antes de considerar embarque, paradas e procedimentos locais. Portanto, a excursão rodoviária de ida e volta no mesmo dia **não atende ao limite de bate-volta do projeto** e deixa de ser recomendada como tal.
 - **Opção terrestre com pernoite — preferencial, mas opcional:** contratar transporte organizado de Aswan a Abu Simbel, visitar os templos conforme o horário de chegada e de última entrada, dormir uma noite e retornar a Aswan no dia seguinte. Essa alternativa evita seis a sete horas de estrada no mesmo dia e pode permitir uma visita cedo ou o espetáculo noturno, se estiverem operando. A pernoite deve substituir uma noite de Aswan; não acrescentar dia à viagem.
@@ -672,7 +672,7 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 - Ônibus público pode ser considerado apenas após confirmar horários de ida e volta, política para visitantes estrangeiros, acesso à hospedagem e tempo disponível no sítio. Não presumir que o retorno seja flexível.
 - Levar passaporte e reconfirmar checkpoints, instruções locais, regras de acesso, horários e condições de segurança pouco antes do deslocamento.
 
-##### Aswan → Cairo e retorno internacional
+#### Aswan → Cairo e retorno internacional
 
 | Modal | Tempo indicativo | Observações |
 |---|---:|---|
