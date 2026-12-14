@@ -475,9 +475,23 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 | Tajine | Fotografia de preparação/prato em recipiente tradicional; não identifica restaurante | Manter como imagem do prato |
 | Chá de hortelã | Fotografia da bebida; não identifica café ou restaurante | Manter como imagem da bebida |
 
-**Estabelecimentos:** esta versão não inclui fotografias de restaurantes porque ainda não há, para os locais citados, uma combinação validada de estabelecimento específico, evidência recente do prato no menu e imagem com licença/condição de uso clara. Quando a fonte oficial tiver fotografia, mas os direitos de reprodução não estiverem claros, manteremos link para a página e não copiaremos a imagem. Nenhuma sugestão equivale a reserva.
+**Auditoria atualizada:** abaixo estão separados os estabelecimentos com menu comprovado. As fotografias incorporadas são de estabelecimentos identificados e têm licença aberta; quando a imagem oficial não possui licença de reutilização clara, o documento oferece o link para a página original, sem copiar a imagem.
 
-### 11. Atrações por modalidade de acesso e excursões específicas
+#
+
+#### Estabelecimentos com menu identificado
+
+##### Restaurant Argana — Jemaa el-Fna, Marrakech
+![Restaurante Argana na praça Jemaa el-Fna, Marrakech](https://commons.wikimedia.org/wiki/Special:FilePath/Marrakech_-_Restaurant_Argana_2006.jpg?width=960)
+
+- **Pratos confirmados no menu:** tajines de frango, kefta, cordeiro e carne bovina; também tanjia marrakchia.
+- **Endereço:** Place Jamaa El Fna, Marrakech.
+- **Horários publicados:** diariamente, 8h–23h.
+- **Preços publicados no menu online:** tajines de 70 a 110 MAD conforme a versão; tanjia marrakchia 150 MAD. Valores sujeitos a alteração e confirmação presencial.
+- **Fontes:** [menu oficial](https://www.restaurantargana.com/menu.html) e [informações do restaurante](https://www.restaurantargana.com/), consulta em 13/12/2026.
+- **Crédito da fotografia:** Symac (Sylvain Machefert), fotografia de 26/08/2004, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marrakech_-_Restaurant_Argana_2006.jpg), CC BY-SA 3.0. Imagem de arquivo; não garante que a fachada permaneça igual.
+
+## 11. Atrações por modalidade de acesso e excursões específicas
 
 #### Atrações por modalidade de acesso e excursões específicas
 
