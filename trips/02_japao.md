@@ -660,7 +660,7 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 #### Estabelecimentos com menu identificado
 
 ##### Sushitsune Sōhonten — Otsuka, Tóquio
-![Fachada da unidade principal Sushitsune em Otsuka, Tóquio](https://commons.wikimedia.org/wiki/Special:FilePath/Sushitsune_main_store_2026-04-19.jpg?width=960)
+**Fotografia do estabelecimento:** não incorporada. O site oficial contém imagens da unidade, mas não apresenta licença aberta de reutilização; consultar [a ficha oficial da unidade de Otsuka](https://www.sushitsune.co.jp/otsuka_honten/info/) para visualizar a fotografia original.
 
 - **Especialidade confirmada:** sushi Edomae; o menu oficial lista nigiri, sashimi e conjuntos de sushi.
 - **Endereço:** 2-6-10 Kita-Otsuka, Toshima-ku, Tokyo.
