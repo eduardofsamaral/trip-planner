@@ -269,6 +269,8 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 
 ### 9. Atrações por cidade ou região
 
+> **Leitura visual:** comece pelas fotografias e fichas das atrações prioritárias; em seguida, use o catálogo por cidade para entender o encaixe no roteiro. As imagens ilustram os lugares, mas não confirmam funcionamento, acesso ou condições na data da viagem.
+
 #### Praça Skanderbeg — Tirana
 
 ![Praça Skanderbeg, centro cívico de Tirana](https://commons.wikimedia.org/wiki/Special:FilePath/Tirana_Skanderbeg_Square.png?width=960)
@@ -353,7 +355,28 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 - Duas noites foram definidas como duração turística ideal pelo usuário, com um dia inteiro de visita; não são apenas pernoite técnica.
 - A inclusão no roteiro-base está decidida; hospedagem e voo por VCE ainda dependem de cotação e validação logística.
 
-### 10. Gastronomia e culinária local
+#
+
+### Créditos visuais das fotografias de abertura e atrações
+- **Baía de Kotor:** Ingo Mehling, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bay_of_Kotor_-_Kotor.jpg), CC BY-SA 4.0.
+- **Dubrovnik — cidade antiga:** Kallerna, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubrovnik_Old_Town_1.jpg), CC BY-SA 4.0.
+- **Parque Nacional dos Lagos de Plitvice:** Epistola8, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Plitvice_Lakes_National_Park,_Croatia.jpg), CC BY-SA 4.0.
+- **Grande Canal, Veneza:** Mgimelfarb, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grand_Canal,_Venice,_Italy.jpg), CC BY-SA 4.0.
+- **Praça Skanderbeg, Tirana:** Albnext, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tirana_Skanderbeg_Square.png), CC0 1.0.
+- **Ponte do Dragão, Ljubljana:** JRodSilva, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ljubljana_Dragon_Bridge.jpg), CC BY-SA 4.0 (a obra escultórica é indicada como domínio público).
+- **Riva, Split:** Zvone00, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Split_Riva.jpg), CC BY-SA 4.0.
+
+*Consulta dos créditos: 13/12/2026. As imagens são fotografias documentais dos lugares indicados; não representam condições garantidas para as datas futuras.*
+
+
+## 10. Gastronomia e culinária local
+
+> **Fichas gastronômicas:** as fotografias junto aos pratos são referências visuais da preparação, não prova de ingredientes, alergênicos ou oferta atual em um restaurante. As especialidades por cidade estão separadas abaixo para facilitar a leitura e a seleção por base.
+
+### Restaurantes e mercados — auditoria visual e confirmação
+**Resultado da revisão:** as fotografias atualmente incorporadas nesta seção representam pratos ou bebidas; nenhuma é uma fotografia identificada de fachada, salão ou ambiente de um restaurante recomendado. Algumas imagens mostram comida servida em contexto de restaurante, mas isso não identifica nem valida o estabelecimento.
+
+**Decisão editorial:** manter essas imagens somente como ilustrações dos pratos, com os créditos correspondentes. Não reutilizá-las como fotografia de restaurante e não acrescentar imagens genéricas de interiores/fachadas. Nesta versão, não há fichas individuais de estabelecimentos com menu atual confirmado; por isso, não há fotografias de restaurantes aprovadas. Uma futura ficha de estabelecimento deverá reunir, separadamente, evidência atual do menu, endereço, bairro, faixa de preço, estado de confirmação e imagem específica com origem, autor e licença verificáveis.
 
 #### Ćevapi — Bálcãs
 
@@ -373,15 +396,33 @@ Theth continua sendo excursão especial de dia inteiro, não bate-volta leve. A 
 
 
 
-- **Tirana:** fërgesë (pimentão, tomate e queijo gjizë), byrek, tavë kosi e tavë dheu; café e doces como trileçe são comuns. [Albanian Tourism — Food & Drink](https://albaniatourism.org/albanian-food-and-drink/).
-- **Shkodër:** tavë krapi (carpa do Lago Shkodër assada com legumes e ervas), peixe do lago, queijos e pratos de montanha; confirmar oferta e origem do peixe. [Cibo.al — regional Albanian food](https://cibo.al/en/guides/what-to-eat-in-albania/).
-- **Kotor/Baía:** peixe grelhado, brodet (ensopado de peixe), mexilhões, risoto negro e saladas de polvo; Njeguški pršut e queijo são especialidades montenegrinas, embora sua origem seja a região de Njeguši, fora da cidade. [Montenegro Travel — Food & Wine](https://www.montenegro.travel/en/explore-montenegro/food-wine).
-- **Dubrovnik:** crni rižot (risoto negro), peixe grelhado, buzara de mexilhões/camarões, pašticada e fritule. [Croatia.hr — Dalmatian cuisine](https://visitvis.croatia.hr/en-gb/food-and-drink/dalmatia-split).
-- **Split:** pašticada com nhoque, soparnik, presunto dálmata, fritule e peixe com acelga e batatas. [Croatia.hr — Dalmatian cuisine](https://visitvis.croatia.hr/en-gb/food-and-drink/dalmatia-split).
-- **Zadar:** mariscos, peixe grelhado, pašticada e queijos/azeites dálmatas; procurar pratos sazonais e especialidades de konoba, sem presumir oferta de restaurante específico.
-- **Ljubljana:** kranjska klobasa, štruklji, jota e potica; a cidade reúne pratos de diferentes regiões eslovenas. [Visit Ljubljana — Slovenian cuisine](https://www.visitljubljana.com/en/visitors/food-and-drink/slovenian-cuisine).
-- **Veneza:** cicchetti, baccalà mantecato, sarde in saor, risi e bisi e fegato alla veneziana; cicchetti são pequenas porções de balcão em bacari. [Venezia Unica — Venice and its food](https://www.veneziaunica.it/en/sustainable-venice/detourism/venice-and-its-food).
-- **Nota prática:** a cozinha costeira depende de pescado e sazonalidade; perguntar origem e preço por peso antes de pedir peixe/frutos do mar. Verificar alergênicos, especialmente peixe, crustáceos, moluscos, laticínios e frutos secos.
+#### Tirana
+
+**Especialidades e contexto local:** fërgesë (pimentão, tomate e queijo gjizë), byrek, tavë kosi e tavë dheu; café e doces como trileçe são comuns. [Albanian Tourism — Food & Drink](https://albaniatourism.org/albanian-food-and-drink/).
+#### Shkodër
+
+**Especialidades e contexto local:** tavë krapi (carpa do Lago Shkodër assada com legumes e ervas), peixe do lago, queijos e pratos de montanha; confirmar oferta e origem do peixe. [Cibo.al — regional Albanian food](https://cibo.al/en/guides/what-to-eat-in-albania/).
+#### Kotor/Baía
+
+**Especialidades e contexto local:** peixe grelhado, brodet (ensopado de peixe), mexilhões, risoto negro e saladas de polvo; Njeguški pršut e queijo são especialidades montenegrinas, embora sua origem seja a região de Njeguši, fora da cidade. [Montenegro Travel — Food & Wine](https://www.montenegro.travel/en/explore-montenegro/food-wine).
+#### Dubrovnik
+
+**Especialidades e contexto local:** crni rižot (risoto negro), peixe grelhado, buzara de mexilhões/camarões, pašticada e fritule. [Croatia.hr — Dalmatian cuisine](https://visitvis.croatia.hr/en-gb/food-and-drink/dalmatia-split).
+#### Split
+
+**Especialidades e contexto local:** pašticada com nhoque, soparnik, presunto dálmata, fritule e peixe com acelga e batatas. [Croatia.hr — Dalmatian cuisine](https://visitvis.croatia.hr/en-gb/food-and-drink/dalmatia-split).
+#### Zadar
+
+**Especialidades e contexto local:** mariscos, peixe grelhado, pašticada e queijos/azeites dálmatas; procurar pratos sazonais e especialidades de konoba, sem presumir oferta de restaurante específico.
+#### Ljubljana
+
+**Especialidades e contexto local:** kranjska klobasa, štruklji, jota e potica; a cidade reúne pratos de diferentes regiões eslovenas. [Visit Ljubljana — Slovenian cuisine](https://www.visitljubljana.com/en/visitors/food-and-drink/slovenian-cuisine).
+#### Veneza
+
+**Especialidades e contexto local:** cicchetti, baccalà mantecato, sarde in saor, risi e bisi e fegato alla veneziana; cicchetti são pequenas porções de balcão em bacari. [Venezia Unica — Venice and its food](https://www.veneziaunica.it/en/sustainable-venice/detourism/venice-and-its-food).
+#### Nota prática
+
+**Especialidades e contexto local:** a cozinha costeira depende de pescado e sazonalidade; perguntar origem e preço por peso antes de pedir peixe/frutos do mar. Verificar alergênicos, especialmente peixe, crustáceos, moluscos, laticínios e frutos secos.
 
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
