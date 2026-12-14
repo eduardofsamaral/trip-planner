@@ -1,3 +1,9 @@
+---
+layout: page
+title: "Padrão Visual Compartilhado"
+permalink: /metodo/padrao-visual/
+---
+
 # Padrão Visual Compartilhado — Planejador de Viagens
 
 **Versão:** 1.1  
