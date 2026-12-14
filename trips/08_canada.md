@@ -262,7 +262,11 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 > **Duração e esforço:** 30–60 min para observar o exterior e a Terrasse Dufferin, integrados ao passeio pela cidade alta; calçamento e ladeiras podem exigir esforço moderado.
 > **Preço e estado:** exterior e mirantes públicos não exigem ingresso; acesso ao interior depende das áreas abertas ao público, consumo em restaurante/bar ou visita guiada contratada.
 > **Reserva e acesso:** para conhecer espaços internos, reservar restaurante ou experiência apropriada; não presumir circulação livre pelo hotel.
-> **Fonte factual:** [Fairmont — localização](https://www.fairmont.com/en/hotels/quebec-city/fairmont-le-chateau-frontenac/location-contact.html); [Visit Québec City — como visitar](https://www.quebec-cite.com/en/what-to-do-quebec-city/tour-chateau-frontenac); consulta em 13/12/2026.#### Parliament Hill — Ottawa
+> **Fonte factual:** [Fairmont — localização](https://www.fairmont.com/en/hotels/quebec-city/fairmont-le-chateau-frontenac/location-contact.html); [Visit Québec City — como visitar](https://www.quebec-cite.com/en/what-to-do-quebec-city/tour-chateau-frontenac); consulta em 13/12/2026.
+
+<article class="experience-card" markdown="1">
+
+#### Parliament Hill — Ottawa
 
 ![Parliament Hill, sede do Parlamento canadense em Ottawa](https://commons.wikimedia.org/wiki/Special:FilePath/Parliament_Hill,_Ottawa,_Ontario.jpg?width=960)
 
@@ -277,7 +281,11 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 > **Preço e estado:** visitas guiadas publicadas como gratuitas; reserva online mostra disponibilidade em tempo real e também pode haver distribuição presencial por ordem de chegada.
 > **Horário e operação:** visitas dependem da atividade parlamentar. O Centre Block permanece em obras/fechado ao público; tours ocorrem no West Block, Senate of Canada Building e East Block, conforme programação.
 > **Acessibilidade e segurança:** o West Block foi reabilitado como espaço acessível; todos os visitantes passam por triagem de segurança.
-> **Fonte factual:** [Ottawa Tourism — tours gratuitos e programação](https://ottawatourism.ca/en/ottawa-insider/parliament-hill-free-tours-and-programming); consulta em 13/12/2026.#### Vieux-Port de Montreal
+> **Fonte factual:** [Ottawa Tourism — tours gratuitos e programação](https://ottawatourism.ca/en/ottawa-insider/parliament-hill-free-tours-and-programming); consulta em 13/12/2026.
+
+<article class="experience-card" markdown="1">
+
+#### Vieux-Port de Montreal
 
 ![Porto antigo de Montreal e a capela Notre-Dame-de-Bon-Secours](https://commons.wikimedia.org/wiki/Special:FilePath/Montreal_Old_Port.jpg?width=960)
 
@@ -360,7 +368,11 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 
 **Onde provar:** Montreal e outras cidades de Quebec; a foto foi feita no Patati Patata, mas isso não confirma menu atual nem constitui recomendação do local. **Preço/pagamento/reserva:** não pesquisados.
 
-**Fonte culinária:** [Tourisme Montréal — Musts for foodies](https://www.mtl.org/en/experience/musts-for-foodies-visiting-montreal).#### Torta de carne franco-canadense
+**Fonte culinária:** [Tourisme Montréal — Musts for foodies](https://www.mtl.org/en/experience/musts-for-foodies-visiting-montreal).
+
+
+</article>
+#### Torta de carne franco-canadense
 
 **Contexto:** Imagem ilustrativa de torta de carne; a página de origem ressalva que a fotografia não representa uma tourtière tradicional específica.
 
@@ -402,8 +414,6 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 - **Toronto:** peameal bacon sandwich, butter tart e patties jamaicanos; poutine e bagels de Montreal são encontrados na cidade, mas não são originalmente torontonianos. [Toronto Tourism — Toronto classic foods](https://www.torontotourism.org/toronto-classic-foods/).
 - **Niagara Falls:** vinhos de Niagara, icewine e pratos com ingredientes locais; a degustação em vinícola é opcional e depende de agenda e transporte, sem estar incluída automaticamente no orçamento.
 - **Nota prática:** identificar alergênicos e ingredientes em menus; verificar se taxas e gorjetas estão incluídas no preço exibido e considerar impostos locais no orçamento.
-
-</article>
 #### Auditoria das imagens de restaurantes e gastronomia
 
 As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou bebidas**, não fotografias de fachadas, interiores ou ambientes de restaurantes. Portanto, não devem ser usadas como imagem de um estabelecimento nem como prova de que ele serve o prato hoje. A avaliação por imagem é:
@@ -418,9 +428,11 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 #### Estabelecimentos com menu identificado
 
+#
+
 <article class="experience-card" markdown="1">
 
-##### La Banquise — Montreal
+#### La Banquise — Montreal
 ![Fachada do restaurante La Banquise, Montreal](https://commons.wikimedia.org/wiki/Special:FilePath/LaBanquise.jpg?width=960)
 
 - **Especialidade confirmada:** poutine; Tourisme Montréal informa que o restaurante oferece diversas variações do prato.
@@ -428,7 +440,13 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 - **Horário publicado:** funcionamento 24 horas, todos os dias, segundo Tourisme Montréal; reconfirmar antes da viagem.
 - **Faixa de preço:** $ (classificação geral publicada pelo órgão de turismo; não é preço de um prato específico).
 - **Fonte:** [Tourisme Montréal — La Banquise](https://www.mtl.org/en/what-to-do/food/la-banquise), consulta em 13/12/2026.
-- **Crédito da fotografia:** Andy Liang, 30/08/2008, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LaBanquise.jpg), CC BY-SA 2.0. Fotografia histórica do estabelecimento.##### Aux Anciens Canadiens — Quebec City
+- **Crédito da fotografia:** Andy Liang, 30/08/2008, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LaBanquise.jpg), CC BY-SA 2.0. Fotografia histórica do estabelecimento.
+
+#
+
+<article class="experience-card" markdown="1">
+
+#### Aux Anciens Canadiens — Quebec City
 ![Interior do restaurante Aux Anciens Canadiens, Quebec City](https://commons.wikimedia.org/wiki/Special:FilePath/Aux_Anciens_Canadiens_interior_2026.jpg?width=960)
 
 - **Prato confirmado:** tourtière du Lac-Saint-Jean com carnes de caça; a oferta aparece no menu oficial de especiais.
