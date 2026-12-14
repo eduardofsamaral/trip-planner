@@ -129,7 +129,7 @@ permalink: /
         <div class="trip-card__media">
           {% if trip.cover_image %}
             <a href="{{ trip.url | relative_url }}" aria-label="Abrir roteiro: {{ item_title | escape }}">
-              <img src="{{ trip.cover_image | relative_url }}" alt="{{ trip.cover_alt | default: item_title | escape }}" loading="lazy">
+              <img src="{{ trip.cover_image }}" alt="{{ trip.cover_alt | default: item_title | escape }}" loading="lazy">
             </a>
             <p class="trip-card__credit">
               {% if trip.cover_source %}<a href="{{ trip.cover_source }}" target="_blank" rel="noopener noreferrer">Foto: {{ trip.cover_credit | escape }}</a>{% else %}Foto: {{ trip.cover_credit | escape }}{% endif %}
