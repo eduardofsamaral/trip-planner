@@ -997,6 +997,7 @@ As opções abaixo são modelos alternativos ao roteiro principal, não acrésci
 ### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
 #### Histórico de alterações
+- **13/12/2026 — padronização visual das seções 9 e 10:** acrescentadas fichas editoriais às atrações ilustradas, fichas gastronômicas aos pratos fotografados e auditoria das imagens de estabelecimentos. Fotografias de pratos foram separadas de imagens de restaurantes; dados operacionais e menus não confirmados foram marcados como pendentes. Rotas e decisões preservadas.
 - **13/12/2026 — teste de aplicação do padrão visual nas seções 9 e 10 (China):** substituídas listas e parágrafos genéricos por fichas estruturadas de atrações e pratos, com categoria, prioridade justificada, descrição, localização, acesso, duração/esforço, sazonalidade, dados operacionais, acessibilidade, pagamento, fontes e créditos de imagem. Dados não confirmados foram marcados como pendentes; estabelecimentos não foram tratados como reservas. Rota, bases, noites, janela sazonal, orçamento e alternativas foram preservados.
 
 - **12/12/2026 — aplicação editorial da Skill 1.33:** separadas as seções de atrações por cidade/região e gastronomia; movida a classificação de acesso/excursões para depois delas; renumeradas as seções seguintes e atualizados os links principais. Rotas, bases, noites e decisões preservadas. Galerias de abertura e imagens de atrações e culinária foram atualizadas; créditos e licenças foram registrados.
