@@ -256,34 +256,44 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <div class="experience-card__hero">
   <figure class="experience-card__photo">
-    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/GizaPyramids.jpg?width=1200" alt="Pirâmides de Gizé vistas a partir do planalto, com a paisagem desértica em primeiro plano" loading="lazy">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/GizaPyramids.jpg?width=1200" alt="As pirâmides de Quéops, Quéfren e Miquerinos no planalto de Gizé" loading="lazy">
     <figcaption>Foto: Abhishek Vijay, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:GizaPyramids.jpg">origem</a>.</figcaption>
   </figure>
   <div class="experience-card__intro">
-    <p>A necrópole reúne as pirâmides da IV Dinastia, construídas como complexos funerários reais. A Esfinge integra a paisagem monumental e sua interpretação está ligada ao poder régio e à proteção simbólica do planalto.</p>
-    <p class="experience-card__lead"><strong>O essencial:</strong> um conjunto arqueológico central para compreender a paisagem funerária do Egito Antigo.</p>
+    <p>Gizé é a grande necrópole real da IV Dinastia. O conjunto reúne as pirâmides de Quéops, Quéfren e Miquerinos, templos associados aos complexos funerários, mastabas de integrantes da elite e a Grande Esfinge. Não é apenas um conjunto de monumentos isolados: a implantação no planalto revela a organização de uma paisagem funerária ligada à realeza.</p>
+    <p class="experience-card__lead"><strong>O essencial:</strong> observar como as três pirâmides, os templos e a Esfinge formam um mesmo território cerimonial e funerário — uma leitura que a visita externa já permite fazer muito bem.</p>
   </div>
 </div>
 
 <div class="experience-card__stats" aria-label="Resumo da visita">
-  <div class="experience-card__stat"><span>Duração no sítio</span><strong>3–5 h</strong><small>Além do transporte</small></div>
-  <div class="experience-card__stat"><span>Esforço</span><strong>Exigente</strong><small>Areia, sol e terreno irregular</small></div>
-  <div class="experience-card__stat"><span>Melhor período</span><strong>Manhã</strong><small>Outubro a março</small></div>
+  <div class="experience-card__stat"><span>Tempo no sítio</span><strong>3–5 h</strong><small>Sem contar trânsito e transfer</small></div>
+  <div class="experience-card__stat"><span>Esforço físico</span><strong>Exigente</strong><small>Areia, desníveis, sol e caminhadas</small></div>
+  <div class="experience-card__stat"><span>Melhor janela</span><strong>Na abertura</strong><small>Março–início de abril; evitar o calor do meio do dia</small></div>
 </div>
 
 <div class="experience-card__details">
   <section class="experience-card__detail">
     <h6>O que observar</h6>
-    <p>Escala e orientação das pirâmides, templos funerários, mastabas e a relação visual entre a Esfinge e o planalto. A visita externa já oferece leitura importante.</p>
-    <p>Entrar na Grande Pirâmide é opcional e envolve passagem estreita, inclinada e pouco confortável para pessoas com claustrofobia ou mobilidade reduzida.</p>
+    <p><strong>Quéops:</strong> a maior das três pirâmides e o principal marco da necrópole. <strong>Quéfren:</strong> frequentemente parece mais alta por ocupar terreno elevado e conserva parte do revestimento no topo. <strong>Miquerinos:</strong> menor, mas essencial para compreender a composição do conjunto. Na Esfinge, observe a escala da escultura e sua relação com o templo do vale e a pirâmide de Quéfren.</p>
+    <p>Reserve atenção também aos templos funerários, mastabas e perspectivas entre os monumentos. O mirante panorâmico permite compreender melhor a implantação das três pirâmides; confirme com o motorista/guia o ponto de parada e o tempo de permanência.</p>
   </section>
   <section class="experience-card__detail">
-    <h6>Acesso e custo</h6>
-    <p>A tabela ministerial consultada indica EGP 700 para a necrópole e EGP 1.000 adicionais para a Pirâmide de Quéops, por adulto estrangeiro. A Esfinge consta no quadro de visita privada fora do horário regular; não presumir acesso independente incluído.</p>
+    <h6>Percurso e experiências</h6>
+    <p>Uma sequência prática é começar pela área de acesso e pela Grande Pirâmide, seguir para os pontos panorâmicos e a região das pirâmides de Quéfren e Miquerinos e concluir junto à Esfinge e ao templo do vale, conforme o portão e o transporte disponíveis no dia. Não tratar essa ordem como percurso oficial obrigatório: distâncias, acessos e circulação podem mudar.</p>
+    <p>A entrada no interior da Grande Pirâmide é opcional e tem bilhete adicional. O corredor é estreito, inclinado e pouco confortável para quem tem claustrofobia, limitações de mobilidade ou dificuldade com calor e espaços confinados. A experiência externa já justifica a visita.</p>
+  </section>
+  <section class="experience-card__detail">
+    <h6>Acesso, ingressos e custo</h6>
+    <p>A referência consultada na tabela ministerial é EGP 700 por adulto estrangeiro para a necrópole e EGP 1.000 adicionais para entrar na Pirâmide de Quéops. Valores sujeitos a alteração: confirmar tarifa, portão, horário e inclusões na tabela oficial e no canal de venda antes da visita. Não presumir que transporte, guia, passeio de camelo/cavalo ou serviços de terceiros estejam incluídos.</p>
+    <p>A visita à Esfinge deve ser planejada dentro do acesso regular ao sítio e das regras vigentes; não interpretar referências a visitas privadas fora do horário como autorização de acesso independente.</p>
+  </section>
+  <section class="experience-card__detail">
+    <h6>Conforto e cuidados</h6>
+    <p>Chegar na abertura, levar água, proteção solar, chapéu e calçado fechado ou firme para areia e piso irregular. Combinar previamente o portão de saída e o transfer de retorno. Evitar aceitar ajuda, transporte ou passeio não solicitado; confirmar preço total, duração, rota e ponto de retorno antes de contratar qualquer serviço.</p>
   </section>
   <section class="experience-card__detail experience-card__detail--tip">
-    <h6>Estratégia de visita</h6>
-    <p>Chegar na abertura, combinar portão e transfer de retorno, levar água e proteção solar. Rejeitar ofertas de “ajuda” ou passeio não solicitado; confirmar inclusões e preço antes de aceitar serviço.</p>
+    <h6>Como encaixar no roteiro</h6>
+    <p>Tratar Gizé como um bloco próprio de meio dia prolongado. O Grande Museu Egípcio fica próximo e pode ser combinado no mesmo dia apenas se a visita ao planalto terminar sem atrasos e houver energia para mais algumas horas de museu; para uma experiência menos corrida, reservar o GEM em outro período. O trânsito entre hospedagem, sítio e museu deve entrar no cálculo.</p>
   </section>
 </div>
 
@@ -311,7 +321,10 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <article class="experience-card" markdown="1">
 
 ##### Saqqara e Mênfis
-- **Imagem:** não incorporada nesta revisão; não foi validada uma fotografia específica com licença aberta adequada para reutilização.
+![Pirâmide escalonada de Djoser em Saqqara](https://commons.wikimedia.org/wiki/Special:FilePath/Step_Pyramid_of_Djoser%2C_ca._2700_BCE%3B_Saqqara.jpg?width=960)
+
+<small>Foto: Richard Mortel, Wikimedia Commons, CC BY 2.0 — [origem](https://commons.wikimedia.org/wiki/File:Step_Pyramid_of_Djoser,_ca._2700_BCE;_Saqqara.jpg).</small>
+
 - **Prioridade:** recomendada — pirâmide escalonada de Djoser e vestígios da antiga capital.
 - **Contexto histórico:** a pirâmide escalonada de Djoser, associada ao arquiteto Imhotep, marca etapa decisiva na evolução das construções monumentais em pedra. A necrópole reúne túmulos de diferentes períodos; Mênfis foi centro político e religioso fundamental.
 - **O que observar:** complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.
@@ -326,7 +339,10 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <article class="experience-card" markdown="1">
 
 ##### Cidadela de Saladino e Cairo histórico
-- **Imagem:** não incorporada nesta revisão; não foi validada uma fotografia específica com licença aberta adequada para reutilização.
+![Mesquita de Muhammad Ali na Cidadela de Saladino](https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%B3%D8%AC%D8%AF_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A-_%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A.jpg?width=960)
+
+<small>Foto: Mahmoud Mostafa Ashour, Wikimedia Commons, CC BY-SA 3.0 — [origem](https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A-_%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A.jpg).</small>
+
 - **Prioridade:** recomendada — arquitetura islâmica, Mesquita de Muhammad Ali e panorama urbano.
 - **Contexto:** a Cidadela foi núcleo de poder e defesa do Cairo por séculos; a Mesquita de Muhammad Ali, com cúpulas e minaretes de influência otomana, domina o horizonte. O Cairo histórico reúne camadas fatímidas, mamelucas e otomanas.
 - **O que observar:** pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a cidade antiga. Na mesquita, seguir regras locais de vestimenta, calçados e comportamento.
@@ -359,7 +375,9 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <article class="experience-card" markdown="1">
 
 ##### Templo de Luxor
-- **Imagem:** não incorporada; a fotografia encontrada não teve licença de reutilização confirmada nesta revisão.
+![Templo de Luxor](https://commons.wikimedia.org/wiki/Special:FilePath/Luxor-temple.jpg?width=960)
+
+<small>Foto: Ghada abd Elmohsen, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Luxor-temple.jpg).</small>
 - **Prioridade:** imperdível — templo central da cidade, especialmente expressivo no fim da tarde/noite.
 - **Contexto histórico:** dedicado principalmente à tríade tebana, foi ligado a cerimônias régias e à renovação simbólica do poder do faraó. A avenida de esfinges conecta a área ao complexo de Karnak.
 - **O que observar:** pátios, colunatas, relevos e iluminação noturna, quando disponível. A visita noturna é possibilidade, não garantia de funcionamento.
@@ -374,7 +392,13 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <article class="experience-card" markdown="1">
 
 ##### Vale dos Reis e Templo de Hatshepsut
-- **Imagem:** não incorporada; a licença da fotografia selecionada não foi confirmada para reutilização.
+![Panorama do Vale dos Reis, em Luxor](https://commons.wikimedia.org/wiki/Special:FilePath/Valley_of_the_Kings_%289794989453%29.jpg?width=960)
+
+<small>Foto: Gary Todd, Wikimedia Commons, CC0 1.0 — [origem](https://commons.wikimedia.org/wiki/File:Valley_of_the_Kings_(9794989453).jpg). A imagem mostra a paisagem da necrópole; não substitui uma fotografia do interior das tumbas.</small>
+
+![Templo funerário de Hatshepsut em Deir el-Bahari](https://commons.wikimedia.org/wiki/Special:FilePath/Hatshepsut%27s_Temple_at_Deir-el-Bahri%2C_Egypt_%284058027679%29.jpg?width=960)
+
+<small>Foto: David Berkowitz, Wikimedia Commons, CC BY 2.0 — [origem](https://commons.wikimedia.org/wiki/File:Hatshepsut%27s_Temple_at_Deir-el-Bahri,_Egypt_(4058027679).jpg).</small>
 - **Prioridade:** imperdível — necrópole real e templo funerário na margem oeste.
 - **Contexto histórico:** o Vale dos Reis foi necrópole de faraós do Novo Reino; tumbas escavadas na rocha preservam corredores decorados com textos e imagens funerárias. Hatshepsut construiu um templo em terraços junto aos penhascos de Deir el-Bahari, associado à legitimação de seu reinado.
 - **O que observar:** comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e respeitar limites de lotação e fotografia. No templo, observar a composição em terraços e o cenário natural.
@@ -486,7 +510,9 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 <article class="experience-card" markdown="1">
 
 ##### Molokhia e fatta
-- **Imagem:** não incorporada nesta revisão; não foi confirmada licença aberta para fotografia específica dos pratos.
+![Molokhia egípcia](https://commons.wikimedia.org/wiki/Special:FilePath/EgyptianMolokheya.jpg?width=960)
+
+<small>Foto: Rakkalrast, Wikimedia Commons, CC0 — [origem](https://commons.wikimedia.org/wiki/File:EgyptianMolokheya.jpg). A imagem representa a molokhia, não a fatta; a ficha reúne dois pratos e a fotografia ilustra apenas o primeiro.</small>
 - **Relação e contexto:** preparações de cozinha doméstica presentes em ocasiões familiares e menus tradicionais, com variações regionais.
 - **Composição:** molokhia é um ensopado de folhas de jute com alho e coentro, frequentemente servido com arroz e carne; fatta combina pão, arroz e molho de alho/vinagre, podendo levar carne.
 - **Como pedir:** perguntar se a molokhia é servida com coelho, frango ou carne bovina e se a fatta é porção individual ou para compartilhar.
@@ -499,7 +525,9 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 <article class="experience-card" markdown="1">
 
 ##### Hamam mahshi (pombo recheado)
-- **Imagem:** não incorporada nesta revisão; não foi confirmada licença aberta para fotografia específica do prato.
+![Hamam mahshi, pombo recheado](https://commons.wikimedia.org/wiki/Special:FilePath/Hamam_mahshi.jpg?width=960)
+
+<small>Foto: medea_material, Wikimedia Commons, CC BY 2.0 — [origem](https://commons.wikimedia.org/wiki/File:Hamam_mahshi.jpg).</small>
 - **Relação e contexto:** prato tradicional de ocasiões especiais, também encontrado em restaurantes de culinária egípcia.
 - **Composição:** pombo recheado com arroz ou freekeh (trigo verde), conforme a receita da casa; normalmente assado ou grelhado após o recheio.
 - **Como pedir:** confirmar preço por unidade, tamanho e acompanhamentos antes de pedir.
@@ -528,7 +556,9 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 <article class="experience-card" markdown="1">
 
 ##### Karkadeh (كركديه)
-- **Imagem:** não incorporada nesta revisão; não foi localizada fotografia com licença aberta confirmada.
+![Chá de karkadeh (hibisco)](https://commons.wikimedia.org/wiki/Special:FilePath/Karkade_tea_202406.jpg?width=960)
+
+<small>Foto: Steven Sun, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Karkade_tea_202406.jpg).</small>
 - **Relação e contexto:** infusão muito difundida no Egito, frequentemente associada à hospitalidade e servida quente ou fria.
 - **Composição:** hibisco seco em infusão; pode vir adoçado. Perguntar se é preparado na hora e se contém açúcar.
 - **Onde procurar:** cafés e restaurantes núbios em Aswan; oferta específica a confirmar.
@@ -898,6 +928,36 @@ Confirmar números e avisos oficiais antes da partida. Evitar áreas de fronteir
 <!-- PUBLIC:END -->
 
 ### 19. Pendências, alternativas e decisões
+
+#### Inventário editorial de imagens — Egito
+
+Controle interno de cobertura fotográfica. “Imagem individual” significa que a ficha contém uma imagem própria; não basta a galeria de abertura. A validação considera correspondência temática, autoria, licença e crédito no próprio arquivo. Imagens de referência encontradas na pesquisa ainda não são consideradas aprovadas até conferência da página de origem e da licença.
+
+| Categoria | Item | Situação na ficha | Ação |
+|---|---|---|---|
+| Atração | Planalto de Gizé e Esfinge | Imagem individual; crédito e CC BY-SA 4.0 registrados | Manter; conferir se o arquivo continua acessível |
+| Atração | Grande Museu Egípcio | Imagem individual; crédito e CC BY-SA 4.0 registrados | Manter; conferir correspondência com o salão mostrado |
+| Atração | Saqqara e Mênfis | Imagem individual da Pirâmide de Djoser; CC BY 2.0 | Manter; a imagem ilustra Saqqara, não Mênfis |
+| Atração | Cidadela de Saladino e Cairo histórico | Imagem individual da Mesquita de Muhammad Ali; CC BY-SA 3.0 | Manter; a imagem representa a mesquita, não todo o Cairo histórico |
+| Atração | Karnak | Imagem individual; crédito e CC BY-SA 3.0 registrados | Manter; conferir acesso ao arquivo |
+| Atração | Templo de Luxor | Imagem individual; CC BY-SA 4.0 | Manter |
+| Atração | Vale dos Reis e Templo de Hatshepsut | Duas imagens individuais: panorama do Vale (Gary Todd, CC0 1.0) e templo de Hatshepsut (David Berkowitz, CC BY 2.0) | Manter; as imagens distinguem a paisagem da necrópole e o templo; não mostram interiores de tumbas |
+| Atração | Templo de Philae | Imagem individual; crédito e CC BY-SA 4.0 registrados | Manter; conferir acesso ao arquivo |
+| Atração | Abu Simbel | Imagem individual; crédito e CC BY 2.0 registrados | Manter; conferir se mostra os dois templos ou identificar precisamente o enquadramento |
+| Gastronomia | Koshari | Imagem individual; CC BY-SA 4.0 | Manter |
+| Gastronomia | Ful medames e ta’ameya | Imagem individual; CC BY-SA 4.0 | Manter; imagem representa a combinação |
+| Gastronomia | Molokhia e fatta | Imagem individual de molokhia; CC0 | Manter com legenda explícita: não representa a fatta |
+| Gastronomia | Hamam mahshi | Imagem individual; CC BY 2.0 | Manter |
+| Gastronomia | Culinária núbia e pão gourrasa | Imagem regional de café da manhã em Gharb Soheil; CC BY-SA 4.0 | Manter com ressalva já registrada: não representa restaurante específico nem prato único |
+| Gastronomia | Karkadeh | Imagem individual; Steven Sun, CC BY-SA 4.0 | Manter; imagem identificada como chá de karkadeh/hibisco |
+| Restaurante | Koshary Abou Tarek | Imagem individual de arquivo, 2007; CC BY 2.0 | Manter apenas como registro histórico, não como fachada atual |
+| Restaurante | Sofra Restaurant & Café | Sem imagem individual; encontrada foto da fachada em blog de viagem, sem licença de reutilização declarada | Não incorporar sem autorização; imagem serve apenas como referência de identificação |
+| Restaurante | Nubian Dreams Restaurant & Café | Sem imagem individual; encontrados registros de ambiente e mesa no Tripadvisor e em blog de viagem, sem licença de reutilização declarada | Não incorporar sem autorização; imagens servem apenas como referência de identificação |
+
+**Pendências prioritárias:** nenhuma atração ou ficha gastronômica sem imagem individual nesta rodada; dois restaurantes continuam sem fotografia reutilizável validada. A fotografia de restaurante deve mostrar o próprio estabelecimento; imagem de comida ou de ambiente genérico não substitui essa evidência.
+
+**Candidatos pesquisados, ainda não incorporados:** Saqqara — [Richard Mortel, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Step_Pyramid_of_Djoser,_ca._2700_BCE;_Saqqara.jpg); Cidadela — [imagem na Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A-_%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A.jpg) — confirmar licença na página antes de uso. Não incorporar imagens de resultados editoriais, Pinterest ou Tripadvisor sem licença explícita.
+
 
 Pendências e decisões: a consolidar. Sugestões e alternativas não constituem decisões aprovadas.
 
