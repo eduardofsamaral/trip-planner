@@ -465,6 +465,8 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 #
 
+<article class="experience-card" markdown="1">
+
 #### Ristorante da Luca — Vernazza, Cinque Terre
 **Fotografia do estabelecimento:** não incorporada. A página oficial contém imagens, mas não informa licença aberta de reutilização; o link oficial abaixo permite consultar a fotografia na fonte original.
 
