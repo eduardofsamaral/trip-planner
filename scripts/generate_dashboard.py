@@ -15,8 +15,8 @@ EXPECTED_IDS = [f"{number:02d}" for number in range(1, 15)]
 COLORS = {"avancado": "#287A5B", "parcial": "#B7791F", "inicial": "#64748B"}
 LABELS = {"avancado": "Avançado", "parcial": "Parcial", "inicial": "Inicial"}
 GROUP_LABELS = {"avancado": "Refinamento avançado", "parcial": "Refinamento parcial", "inicial": "Etapa inicial"}
-REQUIRED_METADATA_FIELDS = {"id", "name"}
-LEGACY_METADATA_FIELDS = {"trip_id", "trip_name"}
+REQUIRED_METADATA_FIELDS = {"number", "title"}
+LEGACY_METADATA_FIELDS = {"trip_id", "trip_name", "id", "name"}
 OPTIONAL_METADATA_FIELDS = {
     "region", "countries", "status", "season", "duration_nights", "duration_days",
     "start_city", "end_city", "cover_image", "cover_alt", "cover_credit",
@@ -31,7 +31,7 @@ VALID_STATUSES = {
     "reservada", "em_andamento", "concluida", "cancelada",
 }
 TEXT_METADATA_FIELDS = {
-    "name", "region", "status", "season", "start_city", "end_city",
+    "title", "region", "status", "season", "start_city", "end_city",
     "cover_image", "cover_alt", "cover_credit", "cover_source",
     "cover_license", "summary",
 }
@@ -85,19 +85,25 @@ def parse_frontmatter(content):
             raise ValueError(f"valor inválido para {key}: {raw_value!r}") from exc
         values[key] = value
 
-    for old_key, new_key in (("trip_id", "id"), ("trip_name", "name")):
-        if old_key in values:
-            if new_key in values:
-                raise ValueError(f"não misturar campos antigos e novos: {old_key} e {new_key}")
-            values[new_key] = values.pop(old_key)
+    for new_key, aliases in (
+        ("number", ("trip_id", "id")),
+        ("title", ("trip_name", "name")),
+    ):
+        present_aliases = [alias for alias in aliases if alias in values]
+        if new_key in values and present_aliases:
+            raise ValueError(f"não misturar campos antigos e novos para {new_key}")
+        if len(present_aliases) > 1:
+            raise ValueError(f"múltiplos aliases antigos para {new_key}")
+        if present_aliases:
+            values[new_key] = values.pop(present_aliases[0])
 
     missing = REQUIRED_METADATA_FIELDS - values.keys()
     if missing:
         raise ValueError("campos obrigatórios ausentes: " + ", ".join(sorted(missing)))
-    if not isinstance(values["id"], str) or not re.fullmatch(r"\d{2}", values["id"]):
-        raise ValueError("id deve ser uma string com exatamente dois dígitos")
-    if not isinstance(values["name"], str) or not values["name"].strip():
-        raise ValueError("name não pode ficar vazio")
+    if not isinstance(values["number"], str) or not re.fullmatch(r"\d{2}", values["id"]):
+        raise ValueError("number deve ser uma string com exatamente dois dígitos")
+    if not isinstance(values["title"], str) or not values["name"].strip():
+        raise ValueError("title não pode ficar vazio")
 
     for key in TEXT_METADATA_FIELDS & values.keys():
         value = values[key]
@@ -206,15 +212,15 @@ def load_trips(root=ROOT):
             metadata, markdown = parse_frontmatter(path.read_text(encoding="utf-8"))
         except ValueError as exc:
             raise ValueError(f"{path.relative_to(root)}: {exc}") from exc
-        trip_id = metadata["id"]
+        trip_id = metadata["number"]
         if trip_id in seen:
-            raise ValueError(f"id duplicado: {trip_id}")
+            raise ValueError(f"number duplicado: {trip_id}")
         seen.add(trip_id)
         checks = evaluate_criteria(markdown)
         score = sum(checks.values())
         seasonal_eligible = seasonal_comparison_eligible(checks)
         trips.append({
-            "id": trip_id, "name": metadata["name"],
+            "id": trip_id, "name": metadata["title"],
             "file": str(path.relative_to(root)), "metadata": metadata, "checks": checks,
             "score": score, "level": classify_score(score),
             "seasonal_eligible": seasonal_eligible,
