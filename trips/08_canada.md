@@ -396,9 +396,32 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 | Poutine | Fotografia de um prato feita no Patati Patata, em Montreal; não mostra o estabelecimento nem confirma menu atual | Manter apenas como fotografia do prato; retirar qualquer leitura de recomendação ou confirmação atual do restaurante |
 | Tourtière | A própria descrição da origem alerta que a foto não representa necessariamente uma tourtière tradicional | Retirar a foto desta ficha específica; manter a ficha textual até localizar imagem adequada |
 
-**Estabelecimentos:** esta versão não inclui fotografias de restaurantes porque ainda não há, para os locais citados, uma combinação validada de estabelecimento específico, evidência recente do prato no menu e imagem com licença/condição de uso clara. Quando a fonte oficial tiver fotografia, mas os direitos de reprodução não estiverem claros, manteremos link para a página e não copiaremos a imagem. Nenhuma sugestão equivale a reserva.
+**Auditoria atualizada:** abaixo estão separados os estabelecimentos com menu comprovado. As fotografias incorporadas são de estabelecimentos identificados e têm licença aberta; quando a imagem oficial não possui licença de reutilização clara, o documento oferece o link para a página original, sem copiar a imagem.
 
-### 11. Atrações por modalidade de acesso e excursões específicas
+#
+
+#### Estabelecimentos com menu identificado
+
+##### La Banquise — Montreal
+![Fachada do restaurante La Banquise, Montreal](https://commons.wikimedia.org/wiki/Special:FilePath/LaBanquise.jpg?width=960)
+
+- **Especialidade confirmada:** poutine; Tourisme Montréal informa que o restaurante oferece diversas variações do prato.
+- **Endereço:** 994 Rachel Street East, Montréal, Québec.
+- **Horário publicado:** funcionamento 24 horas, todos os dias, segundo Tourisme Montréal; reconfirmar antes da viagem.
+- **Faixa de preço:** $ (classificação geral publicada pelo órgão de turismo; não é preço de um prato específico).
+- **Fonte:** [Tourisme Montréal — La Banquise](https://www.mtl.org/en/what-to-do/food/la-banquise), consulta em 13/12/2026.
+- **Crédito da fotografia:** Andy Liang, 30/08/2008, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LaBanquise.jpg), CC BY-SA 2.0. Fotografia histórica do estabelecimento.
+
+##### Aux Anciens Canadiens — Quebec City
+![Interior do restaurante Aux Anciens Canadiens, Quebec City](https://commons.wikimedia.org/wiki/Special:FilePath/Aux_Anciens_Canadiens_interior_2026.jpg?width=960)
+
+- **Prato confirmado:** tourtière du Lac-Saint-Jean com carnes de caça; a oferta aparece no menu oficial de especiais.
+- **Endereço:** 34 Rue Saint-Louis, Québec, QC.
+- **Horário publicado:** diariamente, 12h–21h.
+- **Fontes:** [menu oficial](https://auxancienscanadiens.qc.ca/menu-formule.htm) e [ficha turística de Québec City](https://www.quebec-cite.com/en/businesses/aux-anciens-canadiens), consulta em 13/12/2026.
+- **Crédito da fotografia:** Canmenwalker, 2026, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aux_Anciens_Canadiens_interior_2026.jpg), CC BY 4.0.
+
+## 11. Atrações por modalidade de acesso e excursões específicas
 
 #### Atrações por modalidade de acesso e excursões específicas
 Classificação operacional: **A** = autônoma por transporte público; **B** = autônoma com conexão/transfer local; **C** = excursão recomendada, mas não obrigatória; **D** = serviço especializado praticamente necessário; **E** = acesso condicionado por temporada, clima, reserva ou operação.
