@@ -1,3 +1,9 @@
+---
+layout: page
+title: "Atlas Pessoal de Viagens"
+permalink: /atlas/
+---
+
 # Atlas Pessoal de Viagens
 
 ## Índice central e painel de decisões
