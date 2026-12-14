@@ -60,24 +60,33 @@ end_city: "Recife"
   - [20. Histórico de alterações e link de retorno ao Atlas mestre](#20-histórico-de-alterações-e-link-de-retorno-ao-atlas-mestre)
 
 ### Índice local — cidades-base
-- [Cairo/Gizé — atrações](#cairogizé--atrações)
-- [Cairo/Gizé — gastronomia](#cairogizé--gastronomia-e-onde-experimentar)
-- [Luxor — atrações](#luxor--atrações)
-- [Luxor — gastronomia](#luxor--gastronomia-e-onde-experimentar)
-- [Aswan/Abu Simbel — atrações](#aswan-e-abu-simbel--atrações)
-- [Aswan — gastronomia](#aswan--gastronomia-e-onde-experimentar)
+- [Atrações — Cairo/Gizé](#cairo-gize)
+- [Gastronomia — Cairo/Gizé](#gastronomia-cairo-gize)
+- [Atrações — Luxor](#luxor)
+- [Gastronomia — Luxor](#gastronomia-luxor)
+- [Atrações — Aswan e Abu Simbel](#aswan-abu-simbel)
+- [Gastronomia — Aswan](#gastronomia-aswan)
 
 ## Apresentação visual — Egito e Vale do Nilo
 
-![Panorama das Pirâmides de Gizé](https://commons.wikimedia.org/wiki/Special:FilePath/Giza-Pyramids.jpg?width=960)
-
-![Fachada do Grande Museu Egípcio](https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Egyptian_Museum_Facade.jpg?width=960)
-
-![Complexo de Karnak em Luxor](https://commons.wikimedia.org/wiki/Special:FilePath/Karnak_Temple_%2C_Luxor_%2C_Egypt.jpg?width=960)
-
-![Templo de Philae em Aswan](https://commons.wikimedia.org/wiki/Special:FilePath/The_Philae_temple.jpg?width=960)
-
-**Créditos da galeria:** Giza — Ahmedalbadawy, CC BY-SA 4.0 ([origem](https://commons.wikimedia.org/wiki/File:Giza-Pyramids.jpg)); GEM — Slyronit, CC BY-SA 4.0 ([origem](https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_Facade.jpg)); Karnak — Ashrafkhfagh, CC BY-SA 4.0 ([origem](https://commons.wikimedia.org/wiki/File:Karnak_Temple_%2C_Luxor_%2C_Egypt.jpg)); Philae — Mohamed abdelzaher, CC BY-SA 4.0 ([origem](https://commons.wikimedia.org/wiki/File:The_Philae_temple.jpg)). Consultadas em 13/12/2026.
+<section class="trip-gallery" aria-label="Galeria de abertura do roteiro do Egito">
+  <figure class="trip-gallery__item trip-gallery__item--lead">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Giza-Pyramids.jpg?width=1200" alt="Panorama das Pirâmides de Gizé no deserto" loading="eager" fetchpriority="high">
+    <figcaption><strong>Gizé</strong><small>Foto: Ahmedalbadawy · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Giza-Pyramids.jpg">Origem</a></small></figcaption>
+  </figure>
+  <figure class="trip-gallery__item">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Egyptian_Museum_Facade.jpg?width=960" alt="Fachada do Grande Museu Egípcio" loading="lazy">
+    <figcaption><strong>Grande Museu Egípcio</strong><small>Foto: Slyronit · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_Facade.jpg">Origem</a></small></figcaption>
+  </figure>
+  <figure class="trip-gallery__item">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Karnak_Temple_%2C_Luxor%2C_Egypt.jpg?width=960" alt="Colunas e arquitetura do complexo de Karnak em Luxor" loading="lazy">
+    <figcaption><strong>Karnak</strong><small>Foto: Ashrafkhfagh · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Karnak_Temple_%2C_Luxor%2C_Egypt.jpg">Origem</a></small></figcaption>
+  </figure>
+  <figure class="trip-gallery__item">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Philae_temple.jpg?width=960" alt="Templo de Philae na ilha de Agilkia, em Aswan" loading="lazy">
+    <figcaption><strong>Philae</strong><small>Foto: Mohamed abdelzaher · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:The_Philae_temple.jpg">Origem</a></small></figcaption>
+  </figure>
+</section>
 
 <!-- PUBLIC:END -->
 
@@ -236,30 +245,53 @@ Com Cairo/Gizé e Luxor apenas, reservar aproximadamente 10–13 dias incluindo 
 
 Seleção editorial resumida das atrações prioritárias. As fichas de acesso e excursões ficam na seção 11; preços são referências, não tarifas garantidas.
 
-#### Cairo/Gizé — atrações
+<h4 class="experience-region" id="cairo-gize">Cairo/Gizé</h4>
 
-<article class="experience-card" markdown="1">
+<article class="experience-card experience-card--feature" markdown="1">
 
-#### Planalto de Gizé e Esfinge  
-![Pirâmides de Gizé](https://commons.wikimedia.org/wiki/Special:FilePath/GizaPyramids.jpg?width=960)
+<header class="experience-card__header">
+  <h5>Planalto de Gizé e Esfinge</h5>
+  <span class="experience-card__priority">Imperdível</span>
+</header>
 
-<small>Foto: Abhishek Vijay, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:GizaPyramids.jpg).</small>
+<div class="experience-card__hero">
+  <figure class="experience-card__photo">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/GizaPyramids.jpg?width=1200" alt="Pirâmides de Gizé vistas a partir do planalto, com a paisagem desértica em primeiro plano" loading="lazy">
+    <figcaption>Foto: Abhishek Vijay, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:GizaPyramids.jpg">origem</a>.</figcaption>
+  </figure>
+  <div class="experience-card__intro">
+    <p>A necrópole reúne as pirâmides da IV Dinastia, construídas como complexos funerários reais. A Esfinge integra a paisagem monumental e sua interpretação está ligada ao poder régio e à proteção simbólica do planalto.</p>
+    <p class="experience-card__lead"><strong>O essencial:</strong> um conjunto arqueológico central para compreender a paisagem funerária do Egito Antigo.</p>
+  </div>
+</div>
 
-- **Prioridade:** imperdível — conjunto arqueológico central para a viagem.
-- **Contexto histórico:** a necrópole reúne as pirâmides da IV Dinastia, construídas como complexos funerários reais. A Esfinge integra a paisagem monumental e sua interpretação está ligada ao poder régio e à proteção simbólica do planalto.
-- **O que observar:** escala e orientação das pirâmides, templos funerários, mastabas e a relação visual entre a Esfinge e o planalto. A visita externa já oferece leitura importante; entrar na Grande Pirâmide é opcional e envolve passagem estreita, inclinada e pouco confortável para claustrofobia ou mobilidade reduzida.
-- **Duração/esforço:** 3–5 h no sítio, além do transporte; caminhada sob sol e areia, terreno irregular e pouca sombra.
-- **Acesso e custo:** a tabela ministerial consultada indica EGP 700 para a necrópole e EGP 1.000 adicionais para a Pirâmide de Quéops, por adulto estrangeiro. A Esfinge consta no quadro de visita privada fora do horário regular; não presumir acesso independente incluído.
-- **Estratégia de visita:** chegar na abertura, combinar portão e transfer de retorno, levar água e proteção solar. Rejeitar ofertas de “ajuda” ou passeio não solicitado; confirmar inclusões e preço antes de aceitar serviço.
-- **Época:** outubro–março e começo da manhã; abril avançado é menos confortável pelo calor e poeira.
+<div class="experience-card__stats" aria-label="Resumo da visita">
+  <div class="experience-card__stat"><span>Duração no sítio</span><strong>3–5 h</strong><small>Além do transporte</small></div>
+  <div class="experience-card__stat"><span>Esforço</span><strong>Exigente</strong><small>Areia, sol e terreno irregular</small></div>
+  <div class="experience-card__stat"><span>Melhor período</span><strong>Manhã</strong><small>Outubro a março</small></div>
+</div>
 
-
+<div class="experience-card__details">
+  <section class="experience-card__detail">
+    <h6>O que observar</h6>
+    <p>Escala e orientação das pirâmides, templos funerários, mastabas e a relação visual entre a Esfinge e o planalto. A visita externa já oferece leitura importante.</p>
+    <p>Entrar na Grande Pirâmide é opcional e envolve passagem estreita, inclinada e pouco confortável para pessoas com claustrofobia ou mobilidade reduzida.</p>
+  </section>
+  <section class="experience-card__detail">
+    <h6>Acesso e custo</h6>
+    <p>A tabela ministerial consultada indica EGP 700 para a necrópole e EGP 1.000 adicionais para a Pirâmide de Quéops, por adulto estrangeiro. A Esfinge consta no quadro de visita privada fora do horário regular; não presumir acesso independente incluído.</p>
+  </section>
+  <section class="experience-card__detail experience-card__detail--tip">
+    <h6>Estratégia de visita</h6>
+    <p>Chegar na abertura, combinar portão e transfer de retorno, levar água e proteção solar. Rejeitar ofertas de “ajuda” ou passeio não solicitado; confirmar inclusões e preço antes de aceitar serviço.</p>
+  </section>
+</div>
 
 </article>
 
 <article class="experience-card" markdown="1">
 
-#### Grande Museu Egípcio (GEM)  
+##### Grande Museu Egípcio (GEM)  
 ![Salão do Grande Museu Egípcio](https://commons.wikimedia.org/wiki/Special:FilePath/Hall_Grand_Egyptian_museum.jpg?width=960)
 
 <small>Foto: Mohamed abdelzaher, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Hall_Grand_Egyptian_museum.jpg).</small>
@@ -278,7 +310,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <article class="experience-card" markdown="1">
 
-#### Saqqara e Mênfis
+##### Saqqara e Mênfis
 - **Imagem:** não incorporada nesta revisão; não foi validada uma fotografia específica com licença aberta adequada para reutilização.
 - **Prioridade:** recomendada — pirâmide escalonada de Djoser e vestígios da antiga capital.
 - **Contexto histórico:** a pirâmide escalonada de Djoser, associada ao arquiteto Imhotep, marca etapa decisiva na evolução das construções monumentais em pedra. A necrópole reúne túmulos de diferentes períodos; Mênfis foi centro político e religioso fundamental.
@@ -293,7 +325,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <article class="experience-card" markdown="1">
 
-#### Cidadela de Saladino e Cairo histórico
+##### Cidadela de Saladino e Cairo histórico
 - **Imagem:** não incorporada nesta revisão; não foi validada uma fotografia específica com licença aberta adequada para reutilização.
 - **Prioridade:** recomendada — arquitetura islâmica, Mesquita de Muhammad Ali e panorama urbano.
 - **Contexto:** a Cidadela foi núcleo de poder e defesa do Cairo por séculos; a Mesquita de Muhammad Ali, com cúpulas e minaretes de influência otomana, domina o horizonte. O Cairo histórico reúne camadas fatímidas, mamelucas e otomanas.
@@ -304,11 +336,11 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 </article>
 
-#### Luxor — atrações
+<h4 class="experience-region" id="luxor">Luxor</h4>
 
 <article class="experience-card" markdown="1">
 
-#### Karnak  
+##### Karnak  
 ![Templo de Karnak](https://commons.wikimedia.org/wiki/Special:FilePath/Karnak_temple%2C_Luxor%2C_Egypt.JPG?width=960)
 
 <small>Foto: May Hachem93, Wikimedia Commons, CC BY-SA 3.0 — [origem](https://commons.wikimedia.org/wiki/File:Karnak_temple,_Luxor,_Egypt.JPG).</small>
@@ -326,7 +358,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <article class="experience-card" markdown="1">
 
-#### Templo de Luxor
+##### Templo de Luxor
 - **Imagem:** não incorporada; a fotografia encontrada não teve licença de reutilização confirmada nesta revisão.
 - **Prioridade:** imperdível — templo central da cidade, especialmente expressivo no fim da tarde/noite.
 - **Contexto histórico:** dedicado principalmente à tríade tebana, foi ligado a cerimônias régias e à renovação simbólica do poder do faraó. A avenida de esfinges conecta a área ao complexo de Karnak.
@@ -341,7 +373,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <article class="experience-card" markdown="1">
 
-#### Vale dos Reis e Templo de Hatshepsut
+##### Vale dos Reis e Templo de Hatshepsut
 - **Imagem:** não incorporada; a licença da fotografia selecionada não foi confirmada para reutilização.
 - **Prioridade:** imperdível — necrópole real e templo funerário na margem oeste.
 - **Contexto histórico:** o Vale dos Reis foi necrópole de faraós do Novo Reino; tumbas escavadas na rocha preservam corredores decorados com textos e imagens funerárias. Hatshepsut construiu um templo em terraços junto aos penhascos de Deir el-Bahari, associado à legitimação de seu reinado.
@@ -353,11 +385,11 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 </article>
 
-#### Aswan e Abu Simbel — atrações
+<h4 class="experience-region" id="aswan-abu-simbel">Aswan e Abu Simbel</h4>
 
 <article class="experience-card" markdown="1">
 
-#### Templo de Philae  
+##### Templo de Philae  
 ![Templo de Philae](https://commons.wikimedia.org/wiki/Special:FilePath/Aswan_Philae_temple.jpg?width=960)
 
 <small>Foto: Mmelouk, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Aswan_Philae_temple.jpg).</small>
@@ -375,7 +407,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <article class="experience-card" markdown="1">
 
-#### Abu Simbel — templos de Ramsés II e Nefertari  
+##### Abu Simbel — templos de Ramsés II e Nefertari  
 ![Templos de Abu Simbel](https://commons.wikimedia.org/wiki/Special:FilePath/Abu_Simbel.jpg?width=960)
 
 <small>Foto: David Mateos García, Wikimedia Commons, CC BY 2.0 — [origem](https://commons.wikimedia.org/wiki/File:Abu_Simbel.jpg).</small>
@@ -417,11 +449,11 @@ Fonte prioritária: Ministério do Turismo e Antiguidades do Egito, tabela ofici
 
 A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Não é um catálogo completo; a oferta em cada restaurante precisa ser confirmada separadamente.
 
-#### Cairo/Gizé — gastronomia e onde experimentar
+<h4 class="experience-region" id="gastronomia-cairo-gize">Cairo/Gizé</h4>
 
 <article class="experience-card" markdown="1">
 
-#### Koshari (كشري)  
+##### Koshari (كشري)  
 ![Koshari egípcio](https://commons.wikimedia.org/wiki/Special:FilePath/Egyptian_Koshari.jpg?width=960)
 
 <small>Foto: Basma, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg).</small>
@@ -437,7 +469,7 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 
 <article class="experience-card" markdown="1">
 
-#### Ful medames e ta’ameya (فول مدمس / طعمية)
+##### Ful medames e ta’ameya (فول مدمس / طعمية)
 ![Café da manhã egípcio com ful e falafel](https://commons.wikimedia.org/wiki/Special:FilePath/Fool_and_falafel.jpg?width=960)
 
 <small>Foto: Hosary, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Fool_and_falafel.jpg).</small>
@@ -449,11 +481,11 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 
 </article>
 
-#### Luxor — gastronomia e onde experimentar
+<h4 class="experience-region" id="gastronomia-luxor">Luxor</h4>
 
 <article class="experience-card" markdown="1">
 
-#### Molokhia e fatta
+##### Molokhia e fatta
 - **Imagem:** não incorporada nesta revisão; não foi confirmada licença aberta para fotografia específica dos pratos.
 - **Relação e contexto:** preparações de cozinha doméstica presentes em ocasiões familiares e menus tradicionais, com variações regionais.
 - **Composição:** molokhia é um ensopado de folhas de jute com alho e coentro, frequentemente servido com arroz e carne; fatta combina pão, arroz e molho de alho/vinagre, podendo levar carne.
@@ -466,7 +498,7 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 
 <article class="experience-card" markdown="1">
 
-#### Hamam mahshi (pombo recheado)
+##### Hamam mahshi (pombo recheado)
 - **Imagem:** não incorporada nesta revisão; não foi confirmada licença aberta para fotografia específica do prato.
 - **Relação e contexto:** prato tradicional de ocasiões especiais, também encontrado em restaurantes de culinária egípcia.
 - **Composição:** pombo recheado com arroz ou freekeh (trigo verde), conforme a receita da casa; normalmente assado ou grelhado após o recheio.
@@ -476,11 +508,11 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 
 </article>
 
-#### Aswan — gastronomia e onde experimentar
+<h4 class="experience-region" id="gastronomia-aswan">Aswan</h4>
 
 <article class="experience-card" markdown="1">
 
-#### Culinária núbia, guisados e pão gourrasa
+##### Culinária núbia, guisados e pão gourrasa
 ![Café da manhã servido em restaurante da vila núbia de Gharb Soheil](https://commons.wikimedia.org/wiki/Special:FilePath/Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil%2C_Arti_ka_Hotel_%26_Restaurant%2C_Aswan_at_7_September_2021.jpg?width=960)
 
 <small>Foto: Same7.sabry, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil,_Arti_ka_Hotel_%26_Restaurant,_Aswan_at_7_September_2021.jpg). Registro feito no Arti ka Hotel & Restaurant, Gharb Soheil, em 2021; é referência de culinária regional, não fotografia do Nubian Dreams nem prova de seu menu.</small>
@@ -495,21 +527,19 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 
 <article class="experience-card" markdown="1">
 
-#### Karkadeh (كركديه)
+##### Karkadeh (كركديه)
 - **Imagem:** não incorporada nesta revisão; não foi localizada fotografia com licença aberta confirmada.
 - **Relação e contexto:** infusão muito difundida no Egito, frequentemente associada à hospitalidade e servida quente ou fria.
 - **Composição:** hibisco seco em infusão; pode vir adoçado. Perguntar se é preparado na hora e se contém açúcar.
 - **Onde procurar:** cafés e restaurantes núbios em Aswan; oferta específica a confirmar.
 
-#### Fichas dos estabelecimentos — imagem, menu e dados práticos
-
-
-
 </article>
+
+<h4 class="experience-region" id="restaurantes">Restaurantes para conhecer</h4>
 
 <article class="experience-card" markdown="1">
 
-#### Koshary Abou Tarek — Cairo
+##### Koshary Abou Tarek — Cairo
 ![Fachada do Koshary Abou Tarek, registro de 2007](https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_Gaspa_-_Cairo%2C_Abou_Tarek_restourant.jpg?width=960)
 
 <small>Foto de arquivo: Francesco Gasparetti, Wikimedia Commons, CC BY 2.0 — [origem](https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Cairo,_Abou_Tarek_restourant.jpg). Imagem de 2007; não representa necessariamente a fachada atual.</small>
@@ -524,7 +554,7 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 
 <article class="experience-card" markdown="1">
 
-#### Sofra Restaurant & Café — Luxor
+##### Sofra Restaurant & Café — Luxor
 - **Tipo/localização:** restaurante de cozinha egípcia em casa tradicional no centro de Luxor; endereço exato a confirmar no mapa.
 - **Menu:** perfil de cozinha egípcia indicado em listagens; pratos específicos e preços atuais não confirmados.
 - **Pagamento/reserva/horários:** confirmar diretamente.
@@ -536,7 +566,7 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 
 <article class="experience-card" markdown="1">
 
-#### Nubian Dreams Restaurant & Café — Aswan
+##### Nubian Dreams Restaurant & Café — Aswan
 - **Tipo/localização:** restaurante/café egípcio-núbio na Ilha Elefantina, perto da balsa pública.
 - **Menu:** perfil núbio/egípcio indicado por listagens e relatos; pratos individuais e preços não confirmados.
 - **Pagamento/horários:** não encontrados em fonte primária; confirmar última balsa e retorno antes de atravessar.
@@ -611,21 +641,21 @@ Os mapas representam os grupos efetivamente considerados. São referências visu
 #### Transporte detalhado — aeroportos, cidades e atrações
 A combinação mais prática para este roteiro é usar **voo doméstico nos trechos longos Cairo–Luxor e Aswan–Cairo, trem ou transfer rodoviário entre Luxor e Aswan, e excursão/transfer organizado para Abu Simbel**. Os tempos abaixo são estimativas de planejamento, não horários confirmados; verificar operação, preço, segurança e disponibilidade para as datas escolhidas.
 
-##### Recife (REC) → Cairo (CAI)
+#### Recife (REC) → Cairo (CAI)
 
 - Pesquisar REC–CAI em bilhete único, com conexões protegidas. Comparar chegada em Cairo (CAI) e, se houver opção conveniente, no Aeroporto Internacional Sphinx (SPX), considerando a distância até a hospedagem e o roteiro inicial.
 - Evitar bilhetes separados com conexão curta, troca de aeroporto ou retirada/re despacho de bagagem sem margem suficiente.
 - Combinar transfer oficial do hotel ou transporte por aplicativo/táxi identificado. Confirmar previamente o nome do motorista, ponto de encontro, valor e forma de pagamento.
 - Escolher hospedagem considerando o acesso a Gizé, ao Grande Museu Egípcio e ao centro do Cairo; o trânsito pode tornar deslocamentos rodoviários demorados.
 
-##### Cairo/Gizé — deslocamentos locais, Saqqara e Mênfis
+#### Cairo/Gizé — deslocamentos locais, Saqqara e Mênfis
 
 - Para deslocamentos urbanos, combinar caminhada em áreas adequadas, metrô e aplicativos/táxis identificados. Não depender de caminhar entre atrações distantes nem alugar carro para dirigir no Cairo.
 - Para o Planalto de Gizé e o Grande Museu Egípcio, usar táxi/app ou transfer; confirmar previamente o portão de entrada e o ponto de retorno.
 - Para Saqqara e Mênfis, contratar motorista/guia por período ou excursão com roteiro, inclusões e preço fechados. São visitas fora do centro e a combinação por transporte público pode consumir muito tempo.
 - Em todos os trajetos, combinar preço/uso do taxímetro antes de iniciar e evitar ofertas espontâneas de transporte ou guia.
 
-##### Cairo → Luxor
+#### Cairo → Luxor
 
 | Modal | Tempo indicativo | Observações |
 |---|---:|---|
@@ -639,14 +669,14 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 - **Limitação para estrangeiros:** o portal da Egyptian National Railways informa que a reserva online está disponível apenas para cidadãos egípcios e que a reserva para outras nacionalidades está “em construção”. Não contar com compra online direta pelo portal com passaporte brasileiro; confirmar canal autorizado e disponibilidade antes de fixar o trem no calendário.
 - Não marcar visita ou conexão apertada logo após uma viagem noturna; prever descanso e traslado da estação/hotel.
 
-##### Luxor — margem leste e margem oeste
+#### Luxor — margem leste e margem oeste
 
 - **Margem leste:** Karnak e Templo de Luxor podem ser combinados por táxi/app ou transfer; avaliar caminhada apenas para trechos curtos e em horários amenos.
 - **Margem oeste:** Vale dos Reis, Templo de Hatshepsut e Colossos de Memnon ficam em áreas separadas. O mais prático é contratar motorista/guia por meio período ou dia inteiro, com retorno ao hotel incluído.
 - A travessia do Nilo pode ser feita por ferry local em determinados pontos, mas a disponibilidade e a localização do embarque devem ser confirmadas. Para visitar vários sítios no mesmo dia, transfer rodoviário costuma ser mais simples.
 - Confirmar por escrito duração, pontos de parada, ingressos incluídos ou não, tempo de espera e preço de retorno. Começar cedo por causa do calor.
 
-##### Luxor → Aswan
+#### Luxor → Aswan
 
 | Modal | Tempo indicativo | Observações |
 |---|---:|---|
@@ -658,7 +688,7 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 - Para uma viagem independente, o trem diurno costuma ser o equilíbrio mais simples. Se desejar visitar Edfu e Kom Ombo no caminho, contratar transfer com paradas e duração definidas ou escolher cruzeiro que inclua os templos.
 - Não presumir que o cruzeiro opere todos os dias ou em ambas as direções na data desejada; confirmar calendário e porto de embarque.
 
-##### Aswan → Abu Simbel → Aswan
+#### Aswan → Abu Simbel → Aswan
 
 - Abu Simbel fica a aproximadamente **280–300 km de Aswan**. A viagem rodoviária leva cerca de **3–3,5 h por trecho**, antes de considerar embarque, paradas e procedimentos locais. Portanto, a excursão rodoviária de ida e volta no mesmo dia **não atende ao limite de bate-volta do projeto** e deixa de ser recomendada como tal.
 - **Opção terrestre com pernoite — preferencial, mas opcional:** contratar transporte organizado de Aswan a Abu Simbel, visitar os templos conforme o horário de chegada e de última entrada, dormir uma noite e retornar a Aswan no dia seguinte. Essa alternativa evita seis a sete horas de estrada no mesmo dia e pode permitir uma visita cedo ou o espetáculo noturno, se estiverem operando. A pernoite deve substituir uma noite de Aswan; não acrescentar dia à viagem.
@@ -668,7 +698,7 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 - Ônibus público pode ser considerado apenas após confirmar horários de ida e volta, política para visitantes estrangeiros, acesso à hospedagem e tempo disponível no sítio. Não presumir que o retorno seja flexível.
 - Levar passaporte e reconfirmar checkpoints, instruções locais, regras de acesso, horários e condições de segurança pouco antes do deslocamento.
 
-##### Aswan → Cairo e retorno internacional
+#### Aswan → Cairo e retorno internacional
 
 | Modal | Tempo indicativo | Observações |
 |---|---:|---|

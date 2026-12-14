@@ -6,7 +6,7 @@ permalink: /metodo/padrao-visual/
 
 # Padrão Visual Compartilhado — Planejador de Viagens
 
-**Versão:** 1.3  
+**Versão:** 1.6  
 **Escopo:** obrigatório para Planejamento Inteligente de Viagens, Guia de Atrações por Cidade e Guia de Gastronomia Local, tanto em uso conjunto quanto isolado.
 
 ## 1. Objetivo
@@ -37,6 +37,8 @@ Sempre que houver imagens pertinentes e tecnicamente utilizáveis:
 Se a plataforma não suportar galerias, cartões ou mapas, usar Markdown organizado com imagens incorporadas por URL direta validada, texto alternativo e legenda. Se não houver imagem utilizável, não inventar nem usar imagem enganosa: registrar a limitação e manter uma ficha textual bem diagramada.
 
 ## 4. Ficha visual de atração
+
+A ficha deve ter hierarquia visual de guia editorial: cabeçalho com nome e prioridade, fotografia protagonista e crédito, indicadores rápidos (duração, esforço, melhor período) e blocos separados para contexto/experiência, o que observar e planejamento prático. Evitar imagem flutuante ao lado de uma lista longa. Em desktop, permitir composição em colunas; em telas pequenas, empilhar com leitura natural. Não omitir qualificações, fontes ou detalhes relevantes para produzir um cartão mais curto.
 
 Cada atração prioritária deve ter, quando aplicável:
 
@@ -202,6 +204,14 @@ Manter fora dos blocos públicos, salvo síntese editorial deliberada:
 ### Limite de segurança
 
 O filtro controla apenas o site gerado. Em um repositório público, o Markdown original e seu histórico continuam públicos. Não colocar dados pessoais, documentos, informações de saúde, dados privados de contato, localizadores de reservas ou credenciais no repositório, mesmo fora dos blocos publicados. Conteúdo confidencial deve ficar em armazenamento privado apropriado.
+
+### 8.2 Galeria de abertura e hierarquia dos títulos
+
+- Para roteiros com três ou quatro imagens representativas e licenciadas, usar o componente compartilhado `.trip-gallery` em mosaico responsivo. A estrutura, a hierarquia visual e os breakpoints devem ser iguais entre roteiros; personalizar apenas as imagens e seus textos. Não deixar uma sequência de imagens Markdown soltas quando o site oferecer o componente.
+- As imagens permanecem no Markdown/HTML-fonte do roteiro; o importante é agrupá-las em estrutura semântica e estilizada. Não apagar imagens válidas apenas para corrigir a apresentação.
+- Nas seções de atrações e gastronomia, usar o nome da cidade/região como título da subdivisão. Não repetir “atrações”, “gastronomia” ou “onde experimentar” quando a seção superior já informa o assunto.
+- Os títulos de cada atração, prato, bebida e estabelecimento devem ser visualmente subordinados ao título da cidade/região e apresentados dentro de fichas individuais.
+- Manter fichas de pratos separadas das fichas de restaurantes/mercados. Uma imagem de prato não comprova sua oferta por um estabelecimento.
 
 ## 9. Densidade e equilíbrio
 

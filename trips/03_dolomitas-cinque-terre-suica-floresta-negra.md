@@ -23,25 +23,28 @@ end_city: "Recife"
 
 [← Voltar ao documento mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
-## Galeria de abertura — Alpes, Riviera Italiana e Floresta Negra
+## Apresentação visual — Alpes, Riviera Italiana e Floresta Negra
 
 Uma visão dos quatro ambientes que dão identidade à viagem: montanhas das Dolomitas, vilas costeiras da Ligúria, cidades lacustres suíças e arquitetura histórica da Floresta Negra.
 
-![Picos das Dolomitas vistos de Seceda, em Val Gardena](https://commons.wikimedia.org/wiki/Special:FilePath/The_Dolomites_from_Seceda.jpg?width=1200)
-
-*Seceda e os perfis rochosos das Dolomitas — fotografia de BobTanGo, [origem](https://commons.wikimedia.org/wiki/File:The_Dolomites_from_Seceda.jpg), licença CC BY 4.0. Consulta: 12/12/2026.*
-
-![Porto e casas coloridas de Vernazza, em Cinque Terre](https://commons.wikimedia.org/wiki/Special:FilePath/Vernazza_harbour_panorama,_Cinque_Terre,_Liguria,_Italy,_April_2026.jpg?width=1200)
-
-*Vernazza representa a etapa costeira da Ligúria — fotografia de Mathieu Chollet, [origem](https://commons.wikimedia.org/wiki/File:Vernazza_harbour_panorama,_Cinque_Terre,_Liguria,_Italy,_April_2026.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
-
-![Kapellbrücke e o centro histórico de Lucerna, na Suíça](https://commons.wikimedia.org/wiki/Special:FilePath/Chapel_Bridge,_Lucerne,_Switzerland_5_July_2026.jpg?width=1200)
-
-*Lucerna sintetiza a etapa suíça entre lago, arquitetura e montanhas — fotografia de Danny William Wilson, [origem](https://commons.wikimedia.org/wiki/File:Chapel_Bridge,_Lucerne,_Switzerland_5_July_2026.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
-
-![Centro histórico de Freiburg, porta de entrada para a Floresta Negra](https://commons.wikimedia.org/wiki/Special:FilePath/Freiburg_-_Altstadt.jpg?width=1200)
-
-*Freiburg representa a etapa urbana da Floresta Negra — fotografia de Michael Schmalenstroer, [origem](https://commons.wikimedia.org/wiki/File:Freiburg_-_Altstadt.jpg), licença CC BY-SA 2.5. Consulta: 12/12/2026.*
+<section class="trip-gallery" aria-label="Galeria de abertura dos Alpes, Riviera Italiana e Floresta Negra">
+  <figure class="trip-gallery__item trip-gallery__item--lead">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/The_Dolomites_from_Seceda.jpg?width=1200" alt="Picos e perfis rochosos das Dolomitas vistos de Seceda, em Val Gardena" loading="eager" fetchpriority="high">
+    <figcaption><strong>Dolomitas</strong><small>Foto: BobTanGo · CC BY 4.0 · <a href="https://commons.wikimedia.org/wiki/File:The_Dolomites_from_Seceda.jpg">Origem</a></small></figcaption>
+  </figure>
+  <figure class="trip-gallery__item">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Vernazza_harbour_panorama,_Cinque_Terre,_Liguria,_Italy,_April_2026.jpg?width=1200" alt="Porto e casas coloridas de Vernazza, em Cinque Terre, na costa da Ligúria" loading="lazy">
+    <figcaption><strong>Cinque Terre</strong><small>Foto: Mathieu Chollet · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Vernazza_harbour_panorama,_Cinque_Terre,_Liguria,_Italy,_April_2026.jpg">Origem</a></small></figcaption>
+  </figure>
+  <figure class="trip-gallery__item">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Chapel_Bridge,_Lucerne,_Switzerland_5_July_2026.jpg?width=1200" alt="Ponte da Capela e centro histórico de Lucerna, junto ao rio Reuss, na Suíça" loading="lazy">
+    <figcaption><strong>Lucerna</strong><small>Foto: Danny William Wilson · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Chapel_Bridge,_Lucerne,_Switzerland_5_July_2026.jpg">Origem</a></small></figcaption>
+  </figure>
+  <figure class="trip-gallery__item">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Freiburg_-_Altstadt.jpg?width=1200" alt="Centro histórico de Freiburg, com edifícios tradicionais da Floresta Negra" loading="lazy">
+    <figcaption><strong>Floresta Negra</strong><small>Foto: Michael Schmalenstroer · CC BY-SA 2.5 · <a href="https://commons.wikimedia.org/wiki/File:Freiburg_-_Altstadt.jpg">Origem</a></small></figcaption>
+  </figure>
+</section>
 
 
 
