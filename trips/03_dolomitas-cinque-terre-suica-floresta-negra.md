@@ -437,7 +437,6 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 **Auditoria atualizada:** abaixo estão separados os estabelecimentos com menu comprovado. As fotografias incorporadas são de estabelecimentos identificados e têm licença aberta; quando a imagem oficial não possui licença de reutilização clara, o documento oferece o link para a página original, sem copiar a imagem.
 
-#
 
 #### Estabelecimentos com menu identificado
 
@@ -459,7 +458,7 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 - **Fonte do menu e dados do estabelecimento:** [Café Schmidt — site oficial](https://www.cafeschmidt.de/), consulta em 13/12/2026.
 - **Crédito da fotografia:** Andreas Schwarzkopf, 02/02/2020, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Café_Schmidt_in_der_Freiburger_Bertoldstraße_19a-21.jpg), CC BY-SA 4.0.
 
-## 11. Atrações por modalidade de acesso e excursões específicas
+### 11. Atrações por modalidade de acesso e excursões específicas
 
 #### Atrações por modalidade de acesso e excursões específicas (A–E)
 
