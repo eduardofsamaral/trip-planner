@@ -233,6 +233,8 @@ Ortisei será tratada principalmente como base de passeios locais na região de 
 
 ### 9. Atrações por cidade ou região
 
+O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atrações destacadas. A prioridade é editorial e não equivale a reserva. Campos operacionais não presentes nas fontes atuais ficam identificados como pendentes; a fotografia não comprova horários, tarifas, acessibilidade ou condições de acesso.
+
 #### Ortisei e acesso a Seceda — Dolomitas
 
 ![Teleférico de Ortisei em direção a Seceda, nas Dolomitas](https://commons.wikimedia.org/wiki/Special:FilePath/Ortisei_-_Seceda.jpg?width=960)
@@ -240,6 +242,13 @@ Ortisei será tratada principalmente como base de passeios locais na região de 
 **Contexto:** Acesso por teleférico a uma das paisagens mais representativas da região; confirmar operação sazonal, clima e bilhetes.
 
 *Imagem da ligação de Ortisei com a área de Seceda, útil para reconhecer a logística de acesso à montanha — fotografia de Adert, [origem](https://commons.wikimedia.org/wiki/File:Ortisei_-_Seceda.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+> **Categoria:** Paisagem natural / área ao ar livre.
+> **Prioridade editorial:** destaque visual do roteiro; a classificação final deve considerar a relevância para a cidade e o tempo disponível, sem transformar a galeria em reserva.
+> **Localização:** região indicada no título e na descrição existente; endereço e percurso porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar a distribuição diária e a seção de transportes; não estimados a partir da fotografia.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não consolidados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** manter as referências contextuais já citadas no roteiro; os créditos fotográficos não substituem fontes operacionais.
 
 #### Duomo de Florença
 
@@ -249,6 +258,13 @@ Ortisei será tratada principalmente como base de passeios locais na região de 
 
 *O Duomo é a referência monumental da parada em Florença — fotografia de Adam63, [origem](https://commons.wikimedia.org/wiki/File:Duomo_-_Florence_-_Italy.jpg), licença CC BY-SA 3.0. Consulta: 12/12/2026.*
 
+> **Categoria:** Patrimônio histórico e arquitetura.
+> **Prioridade editorial:** destaque visual do roteiro; a classificação final deve considerar a relevância para a cidade e o tempo disponível, sem transformar a galeria em reserva.
+> **Localização:** região indicada no título e na descrição existente; endereço e percurso porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar a distribuição diária e a seção de transportes; não estimados a partir da fotografia.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não consolidados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** manter as referências contextuais já citadas no roteiro; os créditos fotográficos não substituem fontes operacionais.
+
 #### Lago de Lucerna
 
 ![Vista do lago de Lucerna e das montanhas ao redor](https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Lucerne_in_Switzerland.jpg?width=960)
@@ -256,6 +272,13 @@ Ortisei será tratada principalmente como base de passeios locais na região de 
 **Contexto:** Paisagem lacustre da etapa suíça; a imagem mostra o lago no trajeto entre Lucerna e Engelberg, sem implicar que esse deslocamento esteja incluído no roteiro.
 
 *Paisagem do lago para contextualizar a etapa suíça — fotografia de ASaber91, [origem](https://commons.wikimedia.org/wiki/File:Lake_Lucerne_in_Switzerland.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+> **Categoria:** Paisagem natural / área ao ar livre.
+> **Prioridade editorial:** destaque visual do roteiro; a classificação final deve considerar a relevância para a cidade e o tempo disponível, sem transformar a galeria em reserva.
+> **Localização:** região indicada no título e na descrição existente; endereço e percurso porta a porta não consolidados nesta ficha.
+> **Duração e esforço:** consultar a distribuição diária e a seção de transportes; não estimados a partir da fotografia.
+> **Horário, ingresso, reserva, acessibilidade e pagamento:** não consolidados nesta ficha; verificar em fonte oficial antes da viagem.
+> **Fonte factual:** manter as referências contextuais já citadas no roteiro; os créditos fotográficos não substituem fontes operacionais.
 
 
 
@@ -343,6 +366,8 @@ A crista de Seceda oferece vistas muito abertas e trechos visualmente expostos. 
 
 ### 10. Gastronomia e culinária local
 
+As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurante será separada e só será criada quando houver prova recente do item no menu e imagem pertinente com direitos de uso identificados.
+
 #### Trofie al pesto — Ligúria
 
 ![Trofie al pesto, prato típico da Ligúria](https://commons.wikimedia.org/wiki/Special:FilePath/Trofie_al_pesto.jpg?width=960)
@@ -350,6 +375,20 @@ A crista de Seceda oferece vistas muito abertas e trechos visualmente expostos. 
 **Contexto:** Massa curta servida com pesto genovês, especialidade regional associada à etapa de Cinque Terre.
 
 *Imagem ilustrativa de trofie com pesto genovês, especialidade regional associada à etapa de Cinque Terre — fotografia de Eluinie, [origem](https://commons.wikimedia.org/wiki/File:Trofie_al_pesto.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
+
+**Nome e tipo:** trofie al pesto — massa curta e torcida com pesto genovês; especialidade regional da Ligúria.
+
+**Ingredientes tradicionais:** trofie de trigo, manjericão genovês, pinoli, alho, queijo (parmigiano e/ou pecorino) e azeite extravirgem; algumas versões incluem batata e vagem.
+
+**Preparo/sabor/textura:** pesto triturado em pilão, de aroma fresco e herbal; massa firme, molho cremoso e intenso.
+
+**Momento/sazonalidade:** almoço ou jantar; manjericão e produtos locais variam sazonalmente.
+
+**Alergênicos/cuidados:** glúten, pinoli/frutos secos e laticínios; confirmar receita e contaminação cruzada.
+
+**Onde provar:** restaurantes e trattorie da Ligúria/Cinque Terre; nenhum menu de estabelecimento específico confirmado. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** [Italia.it — Typical dishes in Liguria](https://www.italia.it/en/liguria/things-to-do/typical-food-and-dishes-in-liguria-italy).
 
 #### Bolo Floresta Negra
 
@@ -359,6 +398,20 @@ A crista de Seceda oferece vistas muito abertas e trechos visualmente expostos. 
 
 *Imagem ilustrativa do bolo Floresta Negra, doce associado à região alemã — fotografia de Burkhard Mücke, [origem](https://commons.wikimedia.org/wiki/File:Black_Forest_cake.jpg), licença CC BY-SA 4.0. Consulta: 12/12/2026.*
 
+**Nome e tipo:** Schwarzwälder Kirschtorte — bolo Floresta Negra; sobremesa tradicional associada à região alemã de Schwarzwald.
+
+**Ingredientes tradicionais:** camadas de pão de ló de chocolate, cerejas, chantilly e Kirsch (destilado de cereja), com raspas de chocolate; receitas variam.
+
+**Preparo/sabor/textura:** camadas úmidas de chocolate e cereja com creme leve; perfil doce, frutado e levemente ácido.
+
+**Momento/sazonalidade:** sobremesa de confeitaria, disponível em diferentes épocas; cerejas frescas são sazonais, mas a receita pode usar conserva.
+
+**Alergênicos/cuidados:** glúten, leite, ovos; pode conter álcool e traços de frutos secos. Confirmar a receita.
+
+**Onde provar:** confeitarias da região da Floresta Negra; nenhum estabelecimento/menu específico confirmado. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** [Tourism Baden-Württemberg](https://www.tourism-bw.com/).
+
 
 
 - **Ortisei/Val Gardena e Dolomitas:** canederli/Knödel, speck do Tirol do Sul, schlutzkrapfen e strudel de maçã; cozinha de encontro entre tradições alpinas italianas, alemãs e ladinas. [Dolomiti Superski — South Tyrol](https://www.dolomitisuperski.com/dam/jcr%3A3517f437-3ba0-4f11-af6b-b44b8d11d80b/2026_Fact%20sheet%20South%20Tyrol_ENG.pdf).
@@ -367,6 +420,16 @@ A crista de Seceda oferece vistas muito abertas e trechos visualmente expostos. 
 - **Floresta Negra:** Schwarzwälder Kirschtorte (bolo Floresta Negra), Maultaschen, Spätzle e presunto da Floresta Negra; confirmar a versão regional no menu.
 - **Florença (parada em estudo):** ribollita, pappa al pomodoro, bistecca alla fiorentina e cantucci; manter como sugestões culinárias caso a parada seja confirmada.
 - **Nota prática:** em áreas alpinas, conferir dias de funcionamento de restaurantes fora da alta temporada e opções vegetarianas; menus podem variar por altitude, estação e operação de teleféricos.
+#### Auditoria das imagens de restaurantes e gastronomia
+
+As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou bebidas**, não fotografias de fachadas, interiores ou ambientes de restaurantes. Portanto, não devem ser usadas como imagem de um estabelecimento nem como prova de que ele serve o prato hoje. A avaliação por imagem é:
+
+| Imagem atual | O que representa | Decisão editorial |
+|---|---|---|
+| Trofie al pesto | Fotografia de prato; não identifica restaurante da Ligúria | Manter como imagem culinária |
+| Bolo Floresta Negra | Fotografia de sobremesa; não identifica confeitaria | Manter como imagem culinária |
+
+**Estabelecimentos:** esta versão não inclui fotografias de restaurantes porque ainda não há, para os locais citados, uma combinação validada de estabelecimento específico, evidência recente do prato no menu e imagem com licença/condição de uso clara. Quando a fonte oficial tiver fotografia, mas os direitos de reprodução não estiverem claros, manteremos link para a página e não copiaremos a imagem. Nenhuma sugestão equivale a reserva.
 
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
@@ -764,6 +827,7 @@ Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de plan
 ### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
 #### Histórico de alterações
+- **13/12/2026 — padronização visual das seções 9 e 10:** acrescentadas fichas editoriais às atrações ilustradas, fichas gastronômicas para os pratos fotografados e auditoria das imagens de estabelecimentos. Fotos de pratos foram explicitamente separadas de fotos de restaurantes; a imagem de tourtière foi retirada por não representar de forma comprovada o prato tradicional. Dados operacionais e menus não confirmados foram marcados como pendentes. Rotas, bases, noites e decisões preservadas.
 - **12/12/2026 — aplicação editorial da Skill 1.33:** separadas as seções de atrações por cidade/região e gastronomia; movida a classificação de acesso/excursões para depois delas; renumeradas as seções seguintes e atualizados os links principais. Rotas, bases, noites e decisões preservadas. Galerias de abertura e imagens de atrações e culinária foram atualizadas; créditos e licenças foram registrados.
 
 - **11/12/2026 — comparativo sazonal e refinamento do orçamento:** comparadas a primeira quinzena de setembro/2027 (principal) e a segunda metade de junho/2027 (alternativa). Setembro permanece preferencial; junho é viável com atenção à abertura escalonada dos lifts e às condições de trilha. Diferença financeira entre janelas não quantificável sem tarifas comparáveis; mantido o envelope de R$72.000–100.300 apenas como referência global de planejamento.
