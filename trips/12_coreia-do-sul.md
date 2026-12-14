@@ -228,6 +228,8 @@ Os tempos abaixo são estimativas por sentido e precisam ser reconfirmados com h
 
 ### 9. Atrações por cidade ou região
 
+O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atrações destacadas. A prioridade é editorial e não equivale a reserva. Campos operacionais não presentes nas fontes atuais ficam identificados como pendentes; a fotografia não comprova horários, tarifas, acessibilidade ou condições de acesso.
+
 #### Índice de cidades e regiões
 
 - [Seul — atrações](#seul)
@@ -322,6 +324,8 @@ As imagens não foram alteradas. CC BY exige atribuição; CC BY-SA exige atribu
 
 ### 10. Gastronomia e culinária local
 
+As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurante será separada e só será criada quando houver prova recente do item no menu e imagem pertinente com direitos de uso identificados.
+
 #### Bibimbap
 
 ![Bibimbap coreano com vegetais e acompanhamentos](https://commons.wikimedia.org/wiki/Special:FilePath/Korean_Bibimbap.jpg?width=960)
@@ -330,6 +334,20 @@ As imagens não foram alteradas. CC BY exige atribuição; CC BY-SA exige atribu
 
 *Imagem ilustrativa de bibimbap; composição, molhos e acompanhamentos variam conforme a região e o restaurante. Fotografia de Shene81, [origem](https://commons.wikimedia.org/wiki/File:Korean_Bibimbap.jpg), licença CC BY 3.0. Consulta: 12/12/2026.*
 
+**Nome e tipo:** bibimbap (비빔밥) — arroz misturado com vegetais, acompanhamentos e, frequentemente, ovo e carne; prato coreano nacional, com versões regionais.
+
+**Ingredientes tradicionais:** arroz, vegetais preparados separadamente, gochujang, óleo de gergelim e, conforme a versão, carne bovina e ovo.
+
+**Preparo/sabor/textura:** componentes dispostos sobre o arroz e misturados antes de comer; combina sabores vegetais, picância e aroma tostado do gergelim.
+
+**Momento/sazonalidade:** almoço ou jantar; ingredientes variam com estação e região.
+
+**Alergênicos/cuidados:** soja, gergelim, ovo; gochujang e molhos podem conter trigo e soja. Confirmar caldo, carne e contaminação cruzada.
+
+**Onde provar:** restaurantes coreanos em várias cidades; nenhum menu de estabelecimento específico confirmado nesta ficha. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=221205).
+
 #### Churrasco coreano — carne suína
 
 ![Churrasco coreano preparado à mesa](https://commons.wikimedia.org/wiki/Special:FilePath/Korean_BBQ.jpg?width=960)
@@ -337,6 +355,20 @@ As imagens não foram alteradas. CC BY exige atribuição; CC BY-SA exige atribu
 **Contexto:** A imagem representa carne suína grelhada ao estilo coreano; em Jeju, o heukdwaeji é a especialidade regional a procurar.
 
 *Imagem ilustrativa de churrasco coreano; o corte de carne e os acompanhamentos variam. Fotografia de eommina, [origem](https://commons.wikimedia.org/wiki/File:Korean_BBQ.jpg), licença CC0 1.0. Consulta: 12/12/2026.*
+
+**Nome e tipo:** samgyeopsal / churrasco coreano de porco — fatias de barriga suína grelhadas à mesa; preparação popular nacional. Em Jeju, procurar especificamente heukdwaeji (porco preto), sem confundir a foto genérica com essa especialidade.
+
+**Ingredientes tradicionais:** barriga suína; acompanhamentos podem incluir folhas, alho, pimentas, kimchi, ssamjang e óleo de gergelim com sal.
+
+**Preparo/sabor/textura:** carne grelhada na mesa, com exterior tostado e interior suculento; servida em folhas e acompanhamentos.
+
+**Momento/sazonalidade:** refeição social, sobretudo almoço ou jantar; disponível durante o ano.
+
+**Alergênicos/cuidados:** soja, gergelim, peixe/frutos do mar em molhos e kimchi, possíveis sulfitos; confirmar ingredientes e grelha compartilhada.
+
+**Onde provar:** restaurantes de barbecue coreano; para Jeju, confirmar no menu que se trata de heukdwaeji. Nenhum estabelecimento/menu específico confirmado. **Preço/pagamento/reserva:** não pesquisados.
+
+**Fonte culinária:** [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=221205).
 
 
 
@@ -360,6 +392,16 @@ Hwangnam-ppang (doce recheado de pasta de feijão vermelho), chalborippang e ssa
 
 makchang gui (intestino grelhado), jjimgalbi (costela bovina apimentada) e napjak mandu (dumplings achatados). [VISITKOREA — Regional food](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593853).
 - **Nota prática:** muitos pratos usam soja, gergelim, frutos do mar, pimenta e caldos de peixe/carne; confirmar ingredientes e preparo em caso de alergias ou dieta. A disponibilidade de pratos regionais varia conforme restaurante.
+#### Auditoria das imagens de restaurantes e gastronomia
+
+As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou bebidas**, não fotografias de fachadas, interiores ou ambientes de restaurantes. Portanto, não devem ser usadas como imagem de um estabelecimento nem como prova de que ele serve o prato hoje. A avaliação por imagem é:
+
+| Imagem atual | O que representa | Decisão editorial |
+|---|---|---|
+| Bibimbap | Fotografia do prato; não identifica restaurante | Manter como imagem culinária |
+| Churrasco coreano | Fotografia de carne grelhada à mesa; não identifica estabelecimento nem comprova a versão Jeju heukdwaeji | Manter como referência geral; não usar como foto de restaurante ou prova de especialidade de Jeju |
+
+**Estabelecimentos:** esta versão não inclui fotografias de restaurantes porque ainda não há, para os locais citados, uma combinação validada de estabelecimento específico, evidência recente do prato no menu e imagem com licença/condição de uso clara. Quando a fonte oficial tiver fotografia, mas os direitos de reprodução não estiverem claros, manteremos link para a página e não copiaremos a imagem. Nenhuma sugestão equivale a reserva.
 
 ### 11. Atrações por modalidade de acesso e excursões específicas
 
@@ -503,6 +545,7 @@ A duração estimada é de **21–24 dias porta a porta**, mas só será validad
 ### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
 #### Histórico de alterações
+- **13/12/2026 — padronização visual das seções 9 e 10:** acrescentadas fichas editoriais às atrações ilustradas, fichas gastronômicas para os pratos fotografados e auditoria das imagens de estabelecimentos. Fotos de pratos foram explicitamente separadas de fotos de restaurantes; a imagem de tourtière foi retirada por não representar de forma comprovada o prato tradicional. Dados operacionais e menus não confirmados foram marcados como pendentes. Rotas, bases, noites e decisões preservadas.
 - **12/12/2026 — aplicação editorial da Skill 1.33:** separadas as seções de atrações por cidade/região e gastronomia; movida a classificação de acesso/excursões para depois delas; renumeradas as seções seguintes e atualizados os links principais. Rotas, bases, noites e decisões preservadas. Galerias de abertura e imagens de atrações e culinária foram atualizadas; créditos e licenças foram registrados.
 - **11/12/2026:** usuário decidiu separar a Coreia do Sul do Japão em viagem e documento independentes. O conteúdo coreano do documento combinado foi preservado e transferido para este arquivo; duração e orçamento devem ser recalculados isoladamente.
 
