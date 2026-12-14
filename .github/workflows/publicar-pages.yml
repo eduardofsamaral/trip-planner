@@ -24,6 +24,8 @@ jobs:
     steps:
       - name: Obter código
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
 
       - name: Construir site
         uses: actions/jekyll-build-pages@v1
