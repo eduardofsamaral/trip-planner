@@ -341,6 +341,21 @@ Manter o conteúdo diretamente em Markdown quando:
 
 A tabela é uma arquitetura de referência, não uma autorização para criar todos os componentes de uma vez. A necessidade de cada candidato será validada no ciclo correspondente.
 
+**Inventário inicial do repositório**
+
+| Recurso | Situação atual | Diretriz para esta rodada |
+|---|---|---|
+| Layout trip | `_layouts/trip.html` concentra abertura, indicadores, mapa geral, cidades-base, conectores e conteúdo | Manter como composição da página; avaliar extração somente quando um bloco tiver contrato próprio e uso independente |
+| Card de atração | `_includes/trip/experience-card.html` | Preservar como família especializada; revisar nível semântico do título e slots HTML na etapa de atrações |
+| Card gastronômico | `_includes/trip/food-card.html` | Preservar como família especializada; revisar escaping, links e conteúdo rico na etapa de gastronomia |
+| Linha do tempo | `_includes/trip/daily-timeline.html` | Manter como componente de coleção; não duplicar calendário em outra marcação |
+| Mapa | `_includes/trip/map.html` | Manter como componente espacial; avaliar posição e redundância no ciclo de mapas |
+| Hospedagem | Conteúdo já integrado ao roteiro, ainda sem família de card dedicada identificada neste inventário | Avaliar card especializado somente após mapear campos reais da Skill de Hospedagem v1.4 |
+| Visto e preparação | Conteúdo atualmente organizado no roteiro, sem componente específico identificado | Avaliar bloco informativo de visto e componentes menores para documentos/alertas, sem criar um card universal |
+| Fontes | Apresentadas em estruturas locais e seção de fontes do roteiro | Avaliar padrão de referência contextual e eventual include de fontes quando houver repetição estrutural comprovada |
+
+Este inventário descreve o estado observado no início do Ciclo 1. A existência de um candidato não significa que sua extração já esteja aprovada. Cada componente novo deverá ser justificado por repetição, complexidade, consistência ou necessidade de acessibilidade e terá seu contrato validado no ciclo correspondente.
+
 **Contrato mínimo de cada componente**
 
 Antes de implementar ou refatorar um include, documentar:
