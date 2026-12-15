@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 1.5  
+**Versão:** 1.6  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -370,4 +370,4 @@ Para disponibilidade, usar exclusivamente os estados da seção 7.1; para preço
 
 - **1.5 — 15/12/2026:** definido contrato do componente reutilizável `trip/stay-card.html` para propriedades de hospedagem, com estados explícitos, região, adequação ao roteiro, preço, privacidade, condições e fonte. Cards não equivalem a shortlist elegível nem a reserva.
 
-- **1.5 — 15/12/2026:** explicitada a condição de conclusão: a revisão territorial dos bairros e a pesquisa comparativa de propriedades são entregas independentes e obrigatórias. Cards e ajustes visuais não substituem pesquisa, validação de endereço, privacidade, avaliações, preços e condições.
+- **1.6 — 15/12/2026:** explicitada a condição de conclusão: a revisão territorial dos bairros e a pesquisa comparativa de propriedades são entregas independentes e obrigatórias. Cards e ajustes visuais não substituem pesquisa, validação de endereço, privacidade, avaliações, preços e condições.
