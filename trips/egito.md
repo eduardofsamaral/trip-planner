@@ -1378,12 +1378,7 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
 
 <div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h4>Cairo → Aswan</h4><span class="transport-card__subtitle">Deslocamento para o Alto Egito</span></div><span class="transport-card__status">Preferencial: voo</span></div>
-  | Modalidade | Tempo indicativo | Avaliação prática |
-  |---|---:|---|
-  | Voo doméstico direto | 1h20–1h30 de voo, além dos traslados e procedimentos | Preferencial. Comparar horários, bagagem, aeroportos e tempo porta a porta. |
-  | Trem noturno / sleeper | 9,5–10,5 h | Pode poupar uma noite de hotel; considerar cabine, conforto, estação e política de venda. |
-  | Trem diurno | 9–11 h | Alternativa para quem prefere viajar durante o dia; conferir serviço e classe. |
-  | Ônibus | Em geral 9–10 h ou mais | Pode ser econômico, mas tende a ser menos confortável e sujeito a variações. |
+undefined
 
   **Pontos de atenção**
   - Para o trem, consultar a Egyptian National Railways (ENR) e confirmar a regra de compra para passaporte estrangeiro. O serviço sleeper também pode ser consultado com a Abela Trains.
