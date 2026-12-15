@@ -6,7 +6,7 @@ permalink: /metodo/atracoes/
 
 # Skill — Guia de Atrações por Cidade
 
-**Versão:** 1.5  
+**Versão:** 1.6  
 **Finalidade:** pesquisar, selecionar, classificar e documentar atrações culturais, históricas, arquitetônicas, naturais e de lazer de qualquer cidade, com informação prática verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma Skill de planejamento de viagens. Não pressupõe que exista uma viagem, roteiro ou reserva.
@@ -118,7 +118,18 @@ Se a atração tiver duas ou mais imagens relevantes, usar uma galeria compacta 
 
 <badge>MODELO OBRIGATÓRIO — CONTEÚDO CONDICIONAL À RELEVÂNCIA</badge>
 
-A ficha **“Planalto de Gizé e Esfinge”** é a referência estrutural para os cards de atrações. Todas as atrações devem manter a mesma linguagem visual, hierarquia e classes compartilhadas. O modelo não exige exibir seções vazias, redundantes ou sem informação relevante: **cada seção só aparece quando acrescenta informação útil e sustentada pela pesquisa**.
+A ficha **“Planalto de Gizé e Esfinge”** é o modelo editorial e de profundidade para os cards de atrações. Todas as atrações devem manter a mesma linguagem visual, hierarquia, proporção entre imagem e texto e classes compartilhadas. O modelo não exige copiar mecanicamente o conteúdo nem exibir seções vazias: **cada seção só aparece quando acrescenta informação útil e sustentada pela pesquisa**. A ficha deve permitir que o leitor compreenda o significado do local, saiba o que observar, antecipe a experiência real e entenda como visitá-lo e encaixá-lo no roteiro.
+
+**Padrão de conteúdo derivado do card-modelo**
+- **Descrição contextual:** explicar o que é a atração, sua importância histórica/cultural/natural e como seus elementos se relacionam; evitar texto promocional ou mera enumeração.
+- **O essencial:** síntese interpretativa opcional, distinta da descrição, que indique a leitura ou experiência que mais justifica a visita.
+- **O que observar:** identificar elementos concretos, obras, espaços, perspectivas, detalhes ou diferenças que merecem atenção. Não repetir a descrição.
+- **Percurso e experiências:** sugerir uma sequência prática apenas quando sustentada pela configuração do local; distinguir percurso sugerido de percurso oficial e indicar experiências opcionais, restrições ou partes que podem não estar abertas.
+- **Acesso, ingressos e custo:** explicar o que o ingresso cobre e não cobre, categorias e adicionais relevantes, canal oficial, necessidade de reserva, transporte/serviços cobrados à parte e o que precisa ser reconfirmado. Não repetir uma tarifa em mais de um lugar sem acrescentar contexto.
+- **Conforto e cuidados:** registrar esforço, terreno, escadas, exposição climática, vestimenta, água, segurança, acessibilidade e cuidados específicos que alterem a experiência. Incluir somente o que for pertinente e apoiado por fonte.
+- **Como encaixar no roteiro:** indicar duração útil, proximidade e combinação possível com outras atrações, tempo de deslocamento, fadiga e alternativas. Distinguir combinação recomendada de possibilidade condicional; não transformar sugestão em decisão confirmada.
+
+As seções acima são um repertório editorial, não uma lista de campos obrigatórios. Cada card deve conter as seções aplicáveis, com títulos claros e conteúdo substancial. Não criar seções artificiais para atingir uma quantidade fixa. Quando houver informação insuficiente, pesquisar; se ainda assim não houver fonte, omitir o detalhe em vez de preencher com generalidades.
 
 **Estrutura e ordem do card:**
 
@@ -289,6 +300,7 @@ Descrever acessibilidade com precisão: acessibilidade do edifício não garante
 
 ---
 
+- **1.6 — 15/12/2026:** adotado o card Planalto de Gizé como modelo de profundidade editorial, com orientação para contexto, observação, percurso, acesso/custos, cuidados e integração ao roteiro; aplicação condicional, sem seções artificiais.
 - **1.5 — 15/12/2026:** seções e indicadores passam a ser condicionais à relevância, sem placeholders; prioridade limitada a Imperdível, Recomendada e Complementar, com selos diferenciados por cor e texto.
 - **1.4 — 15/12/2026:** tornado obrigatório e exclusivo o modelo de card exemplificado por “Planalto de Gizé e Esfinge”, com esqueleto, ordem, quatro indicadores fixos, detalhamentos em coluna única e gate de validação que impede entregas incompletas.
 - **1.3 — 14/12/2026:** adicionada regra de galeria protagonista + miniaturas clicáveis para atrações com duas ou mais imagens, com crédito/licença individual e comportamento responsivo.
