@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.1
+**Versão:** 5.2
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -410,3 +410,22 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - Em desktop e celular, preservar a ordem cronológica, alinhamento dos marcadores, leitura confortável, contraste e ausência de rolagem horizontal. Em telas estreitas, empilhar períodos e permitir que o cabeçalho se reorganize.
 - Não adicionar imagens a todos os dias por padrão. Reservar fotografias para casos em que agreguem valor e não repitam a galeria ou os cards de atrações.
 - O piloto é o Egito. Validar todos os 16 dias, a contagem das 13 noites, os dias sem pernoite e os dias de deslocamento antes de replicar o componente em outros roteiros.
+
+
+## 2.8 Seção de transportes
+
+- O título editorial da seção é **“Transportes”**. Não separar o título principal em “internacionais e internos”; a organização interna deve distinguir voos internacionais, deslocamentos entre cidades-base, transporte local e excursões/deslocamentos especiais.
+- Abrir a seção com um **resumo compacto do percurso**, antes das fichas. O resumo deve mostrar apenas a sequência principal de deslocamentos entre origem, cidades-base e retorno, com ícones de modalidade, origem/destino e situação curta. Excursões opcionais não entram na linha principal; podem ser identificadas à parte.
+- O resumo é uma síntese de leitura rápida, não substitui os conectores entre cidades-base nem as informações detalhadas. Evitar repetir descrições, tempos e alertas no resumo.
+- Em seguida, apresentar **fichas de transporte** agrupadas por função: voos internacionais; deslocamentos entre bases; transporte local por cidade-base; excursões e deslocamentos especiais; prioridades de contratação/reconfirmação.
+- Cada ficha deve identificar claramente o trecho ou área, modalidade, situação e recomendação quando sustentada. Incluir duração e custo somente quando pesquisados; distinguir tempo embarcado de tempo porta a porta.
+- Comparar alternativas em tabela compacta apenas quando houver opções reais e relevantes. Usar critérios pertinentes ao trecho: duração total, custo, conforto, frequência, bagagem, terminais, flexibilidade e risco de conexão. Não criar comparações artificiais.
+- Transporte local deve ser organizado por cidade-base e indicar modalidades úteis, acesso às atrações, quando transfer/motorista/guia é mais prático e quais condições precisam ser confirmadas.
+- Excursões longas e deslocamentos especiais devem ter ficha própria quando afetarem o calendário, o descanso, a contratação ou a segurança. Explicitar duração, ponto de partida/retorno, inclusões e dependências operacionais.
+- Alertas e recomendações devem ficar junto ao trecho a que se referem. Evitar repetir a mesma advertência em parágrafos consecutivos ou em blocos diferentes; preservar a informação mais completa uma única vez.
+- Distinguir visualmente “Preferencial”, “Alternativa”, “Em avaliação” e “A confirmar” por rótulos textuais discretos. Não sugerir compra, reserva ou operação confirmada sem evidência.
+- Fichas usam o sistema visual compartilhado: fundo de card, borda discreta, cantos arredondados, espaçamento consistente, ícones contidos e tags suaves. Não usar sombras, fundos saturados, botões falsos ou cards de altura fixa.
+- Em desktop e celular, fichas devem manter altura natural, leitura confortável e ausência de rolagem horizontal. Tabelas devem ser compactas; em telas estreitas, permitir leitura sem cortar conteúdo.
+- A seção deve preservar links e fontes operacionais, com indicação de que horários, preços, regras e disponibilidade precisam ser reconfirmados antes da reserva.
+- O piloto é o Egito. Validar resumo, fichas, tabelas, alertas e responsividade antes de replicar a apresentação nos demais roteiros.
+
