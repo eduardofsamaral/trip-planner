@@ -160,6 +160,54 @@ img { border-radius: 12px; }
 .experience-card__header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: .55rem; padding-bottom: .85rem; border-bottom: 1px solid var(--atlas-line); }
 .experience-card__header h5 { margin: 0; font-size: clamp(1.65rem, 3vw, 2.2rem); letter-spacing: -.025em; }
 .experience-card__priority { flex: 0 0 auto; padding: .48rem .9rem; border: 1px solid var(--atlas-accent); border-radius: 999px; color: #fff; background: var(--atlas-accent-dark, #354b3d); box-shadow: 0 3px 10px rgba(25,35,30,.16); font-size: .78rem; font-weight: 800; letter-spacing: .055em; text-transform: uppercase; }
+
+/* Galeria de imagens das fichas de atração */
+.experience-card__gallery {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(220px, .75fr);
+  gap: .75rem;
+  align-items: stretch;
+  margin: 1rem 0 0;
+}
+.experience-card__gallery figure {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--atlas-line);
+  border-radius: 12px;
+  background: var(--atlas-card);
+}
+.experience-card__gallery a {
+  display: block;
+  overflow: hidden;
+}
+.experience-card__gallery img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: cover;
+  border-radius: 0;
+  transition: transform .25s ease;
+}
+.experience-card__gallery a:hover img { transform: scale(1.025); }
+.experience-card__gallery-lead img { min-height: 290px; }
+.experience-card__gallery-thumbs { display: grid; grid-template-columns: 1fr; gap: .75rem; }
+.experience-card__gallery-thumb img { min-height: 220px; }
+.experience-card__gallery figcaption {
+  padding: .55rem .7rem .65rem;
+  color: var(--atlas-muted);
+  font-size: .73rem;
+  line-height: 1.4;
+}
+.experience-card__gallery figcaption a { display: inline; color: inherit; text-decoration: underline; }
+@media (max-width: 720px) {
+  .experience-card__gallery { grid-template-columns: 1fr; }
+  .experience-card__gallery-lead img { min-height: 220px; max-height: 300px; }
+  .experience-card__gallery-thumbs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .experience-card__gallery-thumb img { min-height: 130px; max-height: 190px; }
+}
+
 .experience-card__photo { min-width: 0; margin: 1rem 0 0; }
 .experience-card__photo--wide img { max-height: 430px; }
 .experience-card__photo figcaption { margin-top: .55rem; color: var(--atlas-muted); font-size: .76rem; line-height: 1.45; }
