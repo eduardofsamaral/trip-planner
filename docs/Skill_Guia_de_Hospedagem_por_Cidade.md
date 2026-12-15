@@ -64,11 +64,9 @@ Considerar, conforme a cidade:
 - **Perfil:** histórico, comercial, residencial, cultural, noturno, litorâneo, empresarial, periférico ou misto.
 - **Posição no roteiro:** proximidade das atrações prioritárias e adequação à sequência das bases.
 - **Transporte:** estações, linhas, frequência e horários; distância real até acessos; baldeações; acesso a aeroportos e terminais.
-- **Caminhabilidade:** calçadas, travessias, relevo, iluminação, acessibilidade e condições para caminhar com bagagem.
+- **Caminhabilidade e circulação a pé:** calçadas, travessias, relevo, iluminação, acessibilidade, condições para caminhar com bagagem e facilidade de retorno à hospedagem à noite.
 - **Segurança prática:** diferenças entre ruas e horários, movimentação, iluminação, alertas oficiais e cuidados concretos. Não declarar uma região “segura” de forma absoluta.
 - **Conveniência cotidiana:** variedade e horários de restaurantes/alimentação; mercados, farmácias, lojas de conveniência e comércio; lavanderias, caixas eletrônicos, clínicas e outros serviços relevantes; acesso real a estações, ônibus, táxis e aplicativos; facilidade de resolver necessidades comuns sem organizar um deslocamento específico.
-- **Circulação a pé:** qualidade de calçadas, travessias, iluminação, movimento e facilidade de retorno à hospedagem à noite, considerando o contexto local e os horários do roteiro.
-- **Serviços:** restaurantes, mercados, farmácias e serviços úteis.
 - **Ambiente:** ruído, vida noturna, trânsito, obras, eventos e turismo intenso.
 - **Sazonalidade:** clima, enchentes, calor/frio, eventos, alta temporada e alterações de acesso.
 - **Custo:** nível relativo de hospedagem, taxas e relação entre preço e economia de deslocamento.
@@ -86,7 +84,7 @@ Considerar, conforme a cidade:
 | Percursos | Tempos porta a porta estimados até atrações e terminais |
 | Caminhabilidade | Condições para circular a pé e com bagagem |
 | Segurança prática | Evidências, horários/áreas de atenção e cuidados |
-| Serviços | Alimentação, mercados, farmácias e conveniências |
+| Conveniência cotidiana | Alimentação, comércio, mercados, farmácias e serviços próximos; variedade, horários e acesso prático |
 | Ruído e ambiente | Vida noturna, tráfego, obras e sazonalidade |
 | Custo relativo | Econômico, intermediário ou elevado, se sustentado por comparação |
 | Vantagens/desvantagens | Benefícios e compromissos concretos |
@@ -294,7 +292,10 @@ Distinguir o que a propriedade declara do que hóspedes relatam. Se houver confl
 
 - [ ] Datas de hospedagem correspondem às noites reais do calendário, incluindo chegada, saída e deslocamentos.
 - [ ] Bairros avaliados antes das propriedades.
-- [ ] Região compatível com roteiro e transportes.
+- [ ] Região compatível com o roteiro, os transportes e os horários reais.
+- [ ] Conveniência cotidiana verificada: alimentação, comércio, mercados, farmácias, estações e serviços relevantes.
+- [ ] Proximidade em linha reta diferenciada de acesso real porta a porta e conveniência cotidiana.
+- [ ] Caminhabilidade, iluminação e retorno à hospedagem avaliados para os horários prováveis.
 - [ ] Quarto e banheiro privativos confirmados.
 - [ ] Tipo de unidade e capacidade conferidos.
 - [ ] Avaliações recentes e críticas recorrentes verificadas.
@@ -318,6 +319,7 @@ Para disponibilidade, usar exclusivamente os estados da seção 7.1; para preço
 ---
 
 - **1.3 — 15/12/2026:** elevado o acesso cotidiano a restaurantes, comércio, estações e serviços a critério de destaque na avaliação territorial e na seleção de hospedagens; explicitada a distinção entre proximidade geográfica, acesso real e conveniência cotidiana, com indicadores de caminhabilidade e serviços próximos.
-- **1.2 — 15/12/2026:** acrescentada a regra de hospedagem única por bloco contínuo de noites na mesma cidade-base; a análise territorial deve explicitar os polos cobertos e os deslocamentos exigidos pelos polos mais distantes, evitando trocas de hotel sem benefício líquido excepcional e aprovação do usuário.\n- **1.1 — 15/12/2026:** refinados os estados de disponibilidade, a ordem de seleção, a correspondência das datas com o calendário real e a reconciliação do orçamento por cidade-base.
+- **1.2 — 15/12/2026:** acrescentada a regra de hospedagem única por bloco contínuo de noites na mesma cidade-base; a análise territorial deve explicitar os polos cobertos e os deslocamentos exigidos pelos polos mais distantes, evitando trocas de hotel sem benefício líquido excepcional e aprovação do usuário.
+- **1.1 — 15/12/2026:** refinados os estados de disponibilidade, a ordem de seleção, a correspondência das datas com o calendário real e a reconciliação do orçamento por cidade-base.
 
 **Fim da Skill — Guia de Hospedagem por Cidade.**
