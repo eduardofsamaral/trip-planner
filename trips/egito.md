@@ -1506,27 +1506,65 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
 
 #### 3. Transporte local por cidade-base
 
+A escolha do transporte local deve considerar distância real, calor, horário, localização da hospedagem e número de atrações no mesmo percurso. Para trajetos com múltiplas paradas ou áreas afastadas, combinar previamente veículo, espera e retorno.
+
 <div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚕</span><div><h4>Cairo e Gizé</h4><span class="transport-card__subtitle">Deslocamentos urbanos e sítios arqueológicos</span></div></div>
-  - Combinar caminhada em áreas adequadas, metrô e aplicativos ou táxis identificados. Não depender de caminhar entre atrações distantes nem alugar carro para dirigir no Cairo.
-  - Para o Planalto de Gizé e o Grande Museu Egípcio, usar táxi, aplicativo ou transfer; confirmar portão de entrada e ponto de retorno.
-  - Para Saqqara e Mênfis, contratar motorista/guia por período ou excursão com roteiro, inclusões e preço fechados. São visitas fora do centro, e a combinação por transporte público pode consumir muito tempo.
-  - Antes de iniciar uma corrida, combinar preço ou confirmar o uso do taxímetro. Evitar ofertas espontâneas de transporte ou guia.
+
+  <div class="transport-options" role="list" aria-label="Modalidades de transporte local no Cairo e em Gizé">
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Metrô e caminhada em trechos adequados</strong></div>
+      <p>Úteis em deslocamentos urbanos compatíveis com a rede, a localização da hospedagem e as condições do dia. Não depender de caminhar entre atrações distantes.</p>
+    </article>
+    <article class="transport-option transport-option--preferred" role="listitem">
+      <div class="transport-option__top"><strong>Aplicativo, táxi identificado ou transfer</strong><span class="transport-option__tag">Mais prático para atrações afastadas</span></div>
+      <p>Usar para o Planalto de Gizé e o Grande Museu Egípcio. Confirmar portão de entrada, ponto de retorno, motorista e preço/forma de pagamento.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Motorista/guia por período ou excursão</strong></div>
+      <p>Mais adequado para combinar Saqqara e Mênfis no mesmo percurso. Definir roteiro, duração, inclusões, preço e retorno antes da contratação; o transporte público combinado pode consumir muito tempo.</p>
+    </article>
+  </div>
+  <p class="transport-card__note">Antes de iniciar uma corrida, combinar o preço ou confirmar o uso do taxímetro. Evitar ofertas espontâneas de transporte ou guia. Não alugar carro para dirigir no Cairo.</p>
 </div>
 
 <div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">⛵</span><div><h4>Aswan</h4><span class="transport-card__subtitle">Cidade, margem do Nilo e acesso a Philae</span></div></div>
-  - Usar táxi, aplicativo ou transfer para os deslocamentos urbanos, confirmando previamente preço e ponto de retorno.
-  - A visita a Philae exige combinar o transporte terrestre até o embarcadouro e o barco até a ilha/complexo. Confirmar local de embarque, espera e retorno.
-  - Para passeios pelo Nilo, combinar duração, percurso, preço e condições de retorno antes do embarque.
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">⛵</span><div><h4>Aswan</h4><span class="transport-card__subtitle">Centro urbano, margem do Nilo e acesso a Philae</span></div></div>
+
+  <div class="transport-options" role="list" aria-label="Modalidades de transporte local em Aswan">
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Táxi, aplicativo ou transfer</strong></div>
+      <p>Para deslocamentos urbanos e ligações com a hospedagem. Confirmar previamente preço, ponto de embarque e retorno.</p>
+    </article>
+    <article class="transport-option transport-option--preferred" role="listitem">
+      <div class="transport-option__top"><strong>Carro até o embarcadouro + barco para Philae</strong><span class="transport-option__tag">Necessário para a visita à ilha</span></div>
+      <p>Planejar as duas etapas: transporte terrestre até o embarcadouro e barco até a ilha/complexo. Confirmar local de embarque, espera, ingresso e retorno.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Barco para passeios pelo Nilo</strong></div>
+      <p>Combinar duração, percurso, preço e condições de retorno antes do embarque.</p>
+    </article>
+  </div>
 </div>
 
 <div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚐</span><div><h4>Luxor</h4><span class="transport-card__subtitle">Margem leste e margem oeste</span></div></div>
-  - **Margem leste:** Karnak e Templo de Luxor podem ser combinados por táxi, aplicativo ou transfer. Caminhar apenas em trechos curtos e em horários amenos.
-  - **Margem oeste:** Vale dos Reis, Templo de Hatshepsut e Colossos de Memnon ficam em áreas separadas. Recomenda-se motorista/guia por meio período ou dia inteiro, com retorno ao hotel incluído.
-  - A travessia do Nilo pode ser feita por ferry local em determinados pontos; confirmar disponibilidade e localização do embarque. Para visitar vários sítios no mesmo dia, transfer rodoviário tende a ser mais simples.
-  - Confirmar por escrito duração, paradas, ingressos incluídos ou não, tempo de espera e preço de retorno. Começar cedo por causa do calor.
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚐</span><div><h4>Luxor</h4><span class="transport-card__subtitle">Margem leste, margem oeste e travessia do Nilo</span></div></div>
+
+  <div class="transport-options" role="list" aria-label="Modalidades de transporte local em Luxor">
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Margem leste — táxi, aplicativo ou transfer</strong></div>
+      <p>Karnak e Templo de Luxor podem ser combinados por transporte rodoviário. Caminhar apenas em trechos curtos e em horários amenos.</p>
+    </article>
+    <article class="transport-option transport-option--preferred" role="listitem">
+      <div class="transport-option__top"><strong>Margem oeste — motorista/guia contratado</strong><span class="transport-option__tag">Mais prático para múltiplos sítios</span></div>
+      <p>Vale dos Reis, Templo de Hatshepsut e Colossos de Memnon ficam em áreas separadas. Contratar por meio período ou dia inteiro, com paradas e retorno ao hotel definidos.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Ferry local — travessia do Nilo</strong></div>
+      <p>Pode servir para travessias pontuais, conforme disponibilidade e localização do embarque. Para visitar vários sítios no mesmo dia, transfer rodoviário tende a ser mais simples.</p>
+    </article>
+  </div>
+  <p class="transport-card__note">Confirmar por escrito duração, paradas, ingressos incluídos ou não, tempo de espera e preço de retorno. Começar cedo por causa do calor.</p>
 </div>
 
 #### 4. Excursão e deslocamento especial
