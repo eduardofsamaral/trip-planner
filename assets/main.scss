@@ -874,3 +874,24 @@ img { border-radius: 12px; }
 @media (max-width: 680px) {
   .transport-option { padding: .7rem .75rem; }
 }
+
+
+/* Correções responsivas identificadas na revisão visual do roteiro do Egito */
+@media (max-width: 640px) {
+  .trip-content > table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  .food-card__fact-heading span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .trip-content p,
+  .trip-content li {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+}
