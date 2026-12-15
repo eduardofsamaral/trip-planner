@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 3.0  
+**Versão:** 3.1  
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -34,6 +34,55 @@ O HTML/CSS não deve determinar como o planejamento é escrito. Da mesma forma, 
 - O processamento de publicação pode transformar títulos, remover identificadores técnicos e reorganizar a apresentação sem modificar o arquivo Markdown original.
 - Não manter arquivos HTML completos e independentes por viagem quando um layout e componentes compartilhados puderem produzir o mesmo resultado.
 - Não duplicar manualmente no HTML textos, valores, noites ou decisões já registrados no Markdown. Quando a duplicação temporária for inevitável, documentar a origem e eliminar a duplicação na etapa seguinte da migração.
+- O front matter editorial não é uma segunda fonte de verdade: deve conter apenas metadados de publicação, referências a conteúdo existente ou dados cuja manutenção editorial esteja explicitamente atribuída a ele.
+- Campos que repetem fatos do roteiro (duração, noites, bases, orçamento, período e sequência) são dívida de sincronização enquanto não forem derivados ou validados automaticamente contra a fonte de planejamento. Não os tratar como confirmados apenas porque aparecem no front matter.
+
+## 1.2 Contrato de entrada da publicação
+
+O layout recebe três grupos de informação, que não devem ser confundidos:
+
+| Grupo | Origem | Regra |
+|---|---|---|
+| Conteúdo narrativo publicado | Blocos delimitados por `PUBLIC:START` e `PUBLIC:END` no corpo do Markdown | É o conteúdo editorial selecionado. Deve preservar ressalvas, fontes e informações necessárias à execução. |
+| Metadados de apresentação | Front matter editorial | Configuram título visível, resumo, estado exibido, galeria e textos de apoio. Não podem contradizer o corpo do roteiro. |
+| Dados operacionais resumidos | Planejamento estruturado e/ou front matter legado | Duração, noites, bases, rota e orçamento precisam ter origem rastreável. Até existir derivação automática, devem ser tratados como campos duplicados sujeitos a conferência. |
+
+### Campos editoriais e critérios
+
+- `editorial_title`: título público, sem numeração interna.
+- `trip_summary`: resumo fiel ao percurso e às decisões vigentes; não introduz destinos nem transforma opções em decisões.
+- `trip_status_label` e `status`: estado explícito do planejamento. O rótulo visível deve corresponder ao estado real; nunca usar linguagem que sugira reserva sem confirmação.
+- `trip_gallery`: lista de imagens com `src`, `alt`, `caption`, `credit` e `source`. A origem deve permitir conferir autoria e licença; imagem sem validação não entra na galeria publicada.
+- `trip_facts`: indicadores curtos com `label`, `value` e, quando necessário, `note`. Cada valor deve ter correspondência identificável no planejamento e data/base de referência quando for variável.
+- `trip_budget_note`: ressalva obrigatória quando o orçamento for estimado, histórico, incompleto ou ainda não reconciliado.
+- `trip_map`: descrição, sequência e geometria da rota. A sequência deve refletir somente o percurso representado; extensões opcionais devem ser diferenciadas e não incorporadas silenciosamente à rota principal.
+- `trip_bases`: cidades efetivamente usadas como base, com noites e função. Bate-voltas, paradas de passagem e excursões não são bases.
+
+A ausência de um campo opcional deve resultar na omissão do componente correspondente, não em conteúdo inventado ou preenchimento genérico. Campos essenciais ausentes devem produzir fallback claro ou apontamento de validação, nunca inferência silenciosa.
+
+### Limites de transformação
+
+A camada de publicação pode:
+- reorganizar seções e conteúdo selecionado para melhorar a leitura;
+- transformar títulos numerados em títulos editoriais;
+- ocultar deliberações internas que não pertençam aos blocos públicos;
+- compor componentes visuais a partir de metadados estruturados;
+- apresentar mapas, galeria, indicadores e navegação sem duplicar o texto-fonte.
+
+A camada de publicação não pode:
+- alterar fatos, custos, duração, noites, destinos ou decisões;
+- converter alternativas, hipóteses ou extensões opcionais em percurso aprovado;
+- remover alertas, ressalvas, condições de transporte, segurança ou documentos necessários;
+- corrigir contradições por conta própria. Deve sinalizar a inconsistência para revisão do planejamento;
+- usar valores antigos como atuais ou converter estimativas em preços confirmados.
+
+### Responsabilidades de manutenção
+
+- O autor do planejamento mantém fatos, decisões, custos e logística no documento-fonte.
+- A camada editorial mantém a composição visual e os componentes.
+- Quando um fato for repetido no front matter por limitação técnica, a alteração deve atualizar as duas ocorrências na mesma revisão e incluir conferência de consistência.
+- A evolução desejada é reduzir duplicações: derivar indicadores e bases de dados estruturados do planejamento, em vez de manter cópias manuais independentes.
+- Alterações de schema devem ser documentadas nesta Skill e aplicadas de modo compatível aos roteiros existentes antes de remover campos antigos.
 
 ## 2. Hierarquia editorial da página individual
 
@@ -190,10 +239,16 @@ A validação deve confirmar:
 
 ## 6. Relação com as demais referências
 
-- A Skill de Planejamento Inteligente de Viagens define pesquisa, decisões, conteúdo e regras operacionais.
-- A Skill de Atrações define pesquisa e informação factual das atrações.
-- A Skill de Gastronomia define pesquisa culinária e estabelecimentos.
-- O Padrão Visual Compartilhado define critérios especializados de imagens, fichas e créditos.
-- Esta Skill define exclusivamente como a publicação dos roteiros apresenta esse conteúdo.
+- A Skill de Planejamento Inteligente de Viagens é autoridade sobre decisões, logística, custos, duração, transporte, hospedagem e conteúdo operacional do roteiro.
+- A Skill de Atrações é autoridade sobre pesquisa, seleção e dados factuais das atrações.
+- A Skill de Gastronomia é autoridade sobre pesquisa culinária, pratos e estabelecimentos.
+- O Padrão Visual Compartilhado define princípios transversais de qualidade visual, fotografia, acessibilidade, créditos e consistência, sem prescrever a arquitetura das páginas.
+- Esta Skill é autoridade sobre a publicação web: hierarquia, composição, componentes, navegação, mapas, transformação editorial e experiência responsiva.
 
-Em caso de conflito sobre a apresentação da página pública, prevalece esta Skill. Em caso de conflito sobre fatos, pesquisa ou decisões da viagem, prevalece a fonte de planejamento e a Skill especializada correspondente.
+Precedência:
+1. Fatos de atrações e estabelecimentos: Skills especializadas e fontes verificáveis.
+2. Decisões, logística e demais fatos da viagem: Skill de Planejamento e documento-fonte.
+3. Princípios visuais transversais: Padrão Visual Compartilhado.
+4. Composição da página pública: esta Skill.
+
+A camada editorial pode decidir como apresentar o conteúdo, mas não pode modificar o que foi decidido ou pesquisado. Em caso de contradição factual, interromper a transformação daquele dado e encaminhar para correção na fonte competente.
