@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 3.8  
+**Versão:** 3.9  
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -108,6 +108,19 @@ A camada de publicação não pode:
 - Se não houver imagem com origem, autoria e licença verificáveis, não substituir por fotografia sem autorização: manter o card sem imagem ou sinalizar a pendência para pesquisa.
 - Esta regra se aplica às fichas de atrações no corpo de `trips/*.md`. **Não altera a galeria de abertura da página da viagem**, que continua sujeita às regras da seção 2.2.
 - Ao migrar ou revisar cards existentes, preservar integralmente o conteúdo textual, prioridade, indicadores, seções temáticas e decisões do roteiro. A alteração de imagem não autoriza mudanças factuais.
+
+### 1.5 Tabelas editoriais de ingressos e custos de visita
+
+- Seções de ingressos devem funcionar como instrumentos de consulta e comparação, não como fichas de atração. Manter uma tabela única quando os itens puderem ser comparados diretamente.
+- A tabela deve distinguir visualmente valores com referência publicada daqueles que ainda precisam ser reconfirmados. Não usar cor como único indicador: manter os rótulos textuais “Publicado” e “A reconfirmar”.
+- Dar hierarquia clara ao preço por adulto, mantendo observações, condições, inclusões e cobranças adicionais legíveis e associadas à linha correta.
+- Em telas estreitas, permitir rolagem horizontal contida na própria tabela, sem alargar a página inteira nem cortar silenciosamente colunas.
+- Agrupar os avisos de orçamento em um bloco destacado, preservando o texto completo, a razão da pendência, os itens não incluídos e a condição necessária para fechar a cesta.
+- Apresentar fontes oficiais em links descritivos, identificando a entidade ou o serviço responsável. Não remover URLs nem substituir fontes prioritárias por páginas agregadoras.
+- A apresentação visual não valida tarifas. Preservar valores, datas de consulta, moeda, público tarifário, condições e ressalvas exatamente como registrados na fonte de planejamento.
+- Não somar automaticamente valores publicados e pendentes, nem apresentar uma cesta parcial como total confirmado.
+- A tabela e o aviso devem permanecer acessíveis sem depender de cor, ícones, hover ou JavaScript. Em desktop, priorizar leitura tabular; em celular, preservar todas as colunas por rolagem local.
+- Aplicar classes específicas da seção, sem reutilizar classes de fichas de atrações nem alterar a galeria de abertura da viagem.
 
 ## 2. Hierarquia editorial da página individual
 
