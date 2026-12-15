@@ -601,7 +601,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 
 
-<p><strong>Formato:</strong> pernoite terrestre opcional e preferencial para estudo, substituindo uma noite de Aswan; voo de ida e volta no mesmo dia apenas se confirmado.</p>
+<p><strong>Formato de referência:</strong> excursão compartilhada organizada de um dia desde Aswan, com saída cedo e retorno no mesmo dia. A pernoite terrestre é alternativa opcional, não aprovada; voo no mesmo dia é apenas alternativa sujeita à operação.</p>
 </section>
   <section class="experience-card__detail"><h6>Ingresso</h6><p>Não utilizar a antiga referência de EGP 822 sem validação oficial. Consultar a tabela oficial vigente e confirmar o perfil de visitante e as inclusões antes da viagem.</p></section>
 </div>
@@ -883,7 +883,7 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 
 - Abu Simbel fica a aproximadamente **280–300 km de Aswan**. A viagem rodoviária leva cerca de **3–3,5 h por trecho**, antes de considerar embarque, paradas e procedimentos locais. Portanto, a excursão rodoviária de ida e volta no mesmo dia **não atende ao limite de bate-volta do projeto** e deixa de ser recomendada como tal.
 - **Excursão compartilhada de um dia — formato de referência:** contratar operador com pickup no hotel, transporte de ida e volta, horário de saída e retorno definidos e confirmação explícita sobre ingresso e guia. O produto pesquisado anuncia aproximadamente 10 horas; reservar o dia inteiro e não combinar com outra atração.\n- **Pernoite terrestre — alternativa opcional:** se a excursão de um dia se mostrar excessivamente cansativa ou se o usuário preferir uma visita mais tranquila, estudar uma noite em Abu Simbel, substituindo uma noite de Aswan. Não acrescentar dia automaticamente; validar hospedagem e retorno antes de mudar o calendário.
-- Antes de incorporá-la ao calendário, confirmar por escrito o transporte de ida e volta (ou a combinação estrada/voo), bagagem, ponto de embarque, duração da visita, horário de check-in, disponibilidade de hospedagem e margem para o deslocamento Aswan–Luxor. A rota aérea Abu Simbel–Cairo não deve ser presumida como direta; planejar o retorno via Aswan.
+- Para a excursão de um dia, confirmar por escrito o transporte de ida e volta, bagagem, ponto de embarque, duração real, ingresso, guia, horário de retorno e política de cancelamento. Se a pernoite alternativa for considerada, confirmar também hospedagem e margem para o deslocamento Aswan–Luxor. A rota aérea Abu Simbel–Cairo não deve ser presumida como direta; planejar qualquer retorno via Aswan.
 - **Opção aérea:** permanece uma alternativa de comparação, não a premissa principal. Só considerar se houver ida e volta na data, transfers entre aeroporto e templos e tempo útil suficiente no sítio; comparar o custo total com a excursão compartilhada.
 - Se a excursão compartilhada não operar na data ou não oferecer condições aceitáveis, não presumir que a alternativa aérea ou a pernoite estará disponível; manter Abu Simbel opcional até validar um plano executável. Não comprar conexões apertadas em bilhetes separados.
 - Ônibus público pode ser considerado apenas após confirmar horários de ida e volta, política para visitantes estrangeiros, acesso à hospedagem e tempo disponível no sítio. Não presumir que o retorno seja flexível.
