@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 4.0
+**Versão:** 4.1
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -316,3 +316,13 @@ Precedência:
 4. Composição da página pública: esta Skill.
 
 A camada editorial pode decidir como apresentar o conteúdo, mas não pode modificar o que foi decidido ou pesquisado. Em caso de contradição factual, interromper a transformação daquele dado e encaminhar para correção na fonte competente.
+
+
+## 1.4 Fichas gastronômicas — consistência com atrações
+
+- As fichas gastronômicas mantêm composição arejada e painéis próprios, mas compartilham com as atrações a linguagem dos indicadores e a escala semântica de prioridade.
+- Indicadores de perfil, momento de consumo e relação com o destino devem exibir ícones SVG discretos ao lado do rótulo. Cada indicador mantém seu texto; o ícone nunca substitui o rótulo.
+- O selo de prioridade segue a mesma escala cromática das atrações: **Imperdível** em terracota (`#8f4937`), **Recomendada** em azul-petróleo (`#286477`) e **Complementar** em cinza (`#626d70`). Manter contraste, tamanho legível e presença visual semelhante ao selo das atrações.
+- Etiquetas de estado operacional de restaurantes não usam a paleta de prioridade; permanecem neutras/verde-acinzentadas para não confundir confirmação de oferta com relevância editorial.
+- Preservar o desenho clean aprovado: fundo claro, bordas suaves, imagem em destaque e blocos de informação. Não copiar toda a densidade ou a estrutura extensa das fichas de atrações.
+- A aprovação visual exige conferir desktop e mobile, incluindo alinhamento dos ícones, quebra dos selos e legibilidade dos indicadores.
