@@ -569,15 +569,23 @@ img { border-radius: 12px; }
 .trip-map { min-height: 390px; overflow: hidden; border: 1px solid var(--atlas-line); border-radius: 18px; background: #e9e7df; z-index: 0; }
 .trip-map__fallback { padding: 1.25rem; color: var(--atlas-muted); }
 .trip-bases {
-  display: grid;
-  gap: .65rem;
+  display: flex;
+  flex-direction: column;
   align-items: center;
+  gap: .35rem;
   margin-top: .85rem;
 }
-.trip-base { grid-column: span 2; min-width: 0; padding: 1rem; border: 1px solid var(--atlas-line); border-radius: 13px; background: var(--atlas-card); }
+.trip-base {
+  width: min(100%, 480px);
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid var(--atlas-line);
+  border-radius: 13px;
+  background: var(--atlas-card);
+}
 .trip-transfer {
   display: flex;
-  grid-column: span 1;
+  width: min(100%, 480px);
   min-width: 0;
   flex-direction: column;
   align-items: center;
@@ -589,9 +597,6 @@ img { border-radius: 12px; }
   line-height: 1.35;
 }
 .trip-transfer--pending { opacity: .8; }
-.trip-bases--many { grid-template-columns: minmax(0, 1fr); }
-.trip-bases--many .trip-base,
-.trip-bases--many .trip-transfer { grid-column: 1; }
 .trip-transfer__icon { font-size: 1.35rem; line-height: 1; }
 .trip-transfer__label { color: var(--atlas-ink); font-size: .72rem; font-weight: 750; }
 .trip-transfer__route { font-size: .65rem; }
@@ -631,9 +636,9 @@ img { border-radius: 12px; }
   .trip-gallery__item--lead { grid-row: auto; }
   .trip-gallery__item { min-height: 150px; }
   .trip-facts__grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
-  .trip-bases { grid-template-columns: minmax(0, 1fr) !important; gap: .35rem; }
-  .trip-transfer { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; gap: .35rem .55rem; padding: .45rem .6rem; border-left: 2px solid var(--atlas-line); text-align: left; }
-  .trip-transfer__detail { max-width: none; }
+  .trip-bases { gap: .35rem; }
+  .trip-base, .trip-transfer { width: min(100%, 480px); }
+  .trip-transfer__detail { max-width: 20ch; }
 }
 @media (max-width: 520px) {
   .trip-gallery { grid-template-columns: 1fr 1fr; }
@@ -645,9 +650,9 @@ img { border-radius: 12px; }
   .trip-facts { padding: .65rem; }
   .trip-facts__grid { gap: .5rem; }
   .trip-fact { padding: .75rem; }
-  .trip-bases { grid-template-columns: minmax(0, 1fr); gap: .35rem; }
+  .trip-bases { gap: .35rem; }
   .trip-base { padding: .8rem; }
-  .trip-transfer { grid-column: 1; justify-content: flex-start; padding: .5rem .75rem; }
+  .trip-transfer { justify-content: center; padding: .5rem .75rem; }
   .trip-map { min-height: 330px; }
 }
 
