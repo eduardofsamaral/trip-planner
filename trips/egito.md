@@ -796,7 +796,7 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   detail2_title="Como pedir"
   detail2_text="Pergunte o tamanho da porção e se o molho picante é servido separadamente. É uma refeição substancial."
   where_title="Onde experimentar"
-  where_text="<strong>Koshary Abou Tarek</strong>, 16 Maarouf St., esquina com Champollion, Downtown Cairo. O koshari é a especialidade associada ao restaurante; menu completo e preços atuais não encontrados. <a href='https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304'>Endereço e perfil</a> · <a href='https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/'>História do restaurante</a>."
+  where_text="<strong>Koshary Abou Tarek</strong>, 16 Maarouf St., esquina com Champollion, Downtown Cairo. O diretório Menuwy registrava em 07/12/2026 koshari pequeno/médio/grande/extra grande por EGP 55/75/85/110; valores de agregador, não cardápio oficial, sujeitos a mudança. <a href='https://menuwy.com/en/eg/cairo/koshary-abou-tarek'>Menuwy — preços listados</a>. O horário diverge entre diretórios (07h–01h e 09h–00h); confirmar antes de ir. Telefone listado: +20 2 2577 5935. Pagamento por cartão aparece em diretório, mas não foi confirmado pelo restaurante. <a href='https://restaurantguru.com/Abou-Tarek-Cairo'>Restaurant Guru — contato/horário</a> · <a href='https://holiplo.com/pt/cairo/p/abou-tarek'>Holiplo — horário e relato de gasto</a>."
   caution_label="Atenção alimentar"
   caution="Contém trigo/glúten na massa; ingredientes e preparo podem variar. Confirmar composição, molhos e risco de contaminação cruzada diretamente com o estabelecimento."
 %}
@@ -823,7 +823,7 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   detail2_title="Como pedir"
   detail2_text="Verificar se acompanhamentos e picles estão incluídos; a oferta pode variar ao longo do dia."
   where_title="Onde procurar"
-  where_text="Lojas e carrinhos movimentados no centro. Felfela ou Gad são pistas de pesquisa, mas a unidade e o menu atual precisam ser confirmados antes do deslocamento."
+  where_text="Lojas e carrinhos de café da manhã no centro são pistas adequadas; não foi encontrada confirmação recente e específica de ful/ta’ameya em uma unidade de Felfela ou Gad. A descrição tradicional de ful e ta’ameya como itens comuns do café da manhã é apoiada por <a href='https://www.egyptarch.gov.eg/sites/default/files/pdf/Books/Culture%20Shock_Egypt.pdf'>CultureShock! Egypt</a> (capítulo Breakfast) e pela ficha institucional do <a href='https://prod.lsa.umich.edu/content/dam/kelsey-assets/kelsey-images/education/educational-resources/recipes/recipe_egypt_ful-medames.pdf'>Kelsey Museum, University of Michigan</a>. Oferta por estabelecimento: não confirmada."
 %}
 
 <h4 class="experience-region" id="gastronomia-luxor">Luxor</h4>
@@ -850,7 +850,7 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   detail2_title="Como pedir"
   detail2_text="Perguntar se a molokhia é servida com coelho, frango ou carne bovina e se a fatta é porção individual ou para compartilhar."
   where_title="Onde experimentar"
-  where_text="Sofra Restaurant & Café e El-Kababgy são listados como opções de culinária egípcia em Luxor. Não há menu primário atual anexado que confirme os pratos específicos; consultar antes de ir."
+  where_text="O <strong>Sofra Restaurant & Café</strong> é associado a pratos caseiros egípcios; guia local atualizado em 2026 menciona molokhia, tagines e mahshi, mas não é menu primário. <a href='https://www.theluxorguide.com/city/luxor/articles/the-sugar-and-spice-trail-through-luxor-s-home-kitchens'>The Luxor Guide — cozinhas de Luxor</a>. Confirmar o prato do dia diretamente. O <strong>El-Kababgy</strong> também é citado para fatta e hamam mahshi no mesmo guia; não há confirmação de menu oficial atual."
 %}
 
 {% include trip/food-card.html
@@ -875,7 +875,7 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   detail2_title="Como pedir"
   detail2_text="Confirmar preço por unidade, tamanho e acompanhamentos antes de pedir."
   where_title="Onde procurar"
-  where_text="Al-Sahaby Lane aparece em guia recente como pista; prato, preço e menu atual não confirmados. Não tratar como oferta garantida."
+  where_text="<strong>Al-Sahaby Lane</strong> e <strong>El-Kababgy Luxor</strong> são citados por guia local de 2026 como locais que servem hamam mahshi; isso é evidência secundária, não menu oficial consultado. <a href='https://www.theluxorguide.com/city/luxor/articles/the-sugar-and-spice-trail-through-luxor-s-home-kitchens'>The Luxor Guide — especialidades de Luxor</a>. Confirmar disponibilidade, preço por unidade e acompanhamentos antes de pedir."
 %}
 
 <h4 class="experience-region" id="gastronomia-aswan">Aswan</h4>
@@ -927,7 +927,7 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   detail2_title="Como pedir"
   detail2_text="Perguntar se é preparado na hora e se contém açúcar."
   where_title="Onde procurar"
-  where_text="Cafés e restaurantes núbios em Aswan; oferta específica a confirmar."
+  where_text="Cafés e restaurantes em Aswan; não foi localizada confirmação de karkadeh no menu de um estabelecimento específico. A UNIDO identifica o karkade como infusão consumida quente ou fria e destaca Aswan e Qena como áreas produtoras de hibisco no Alto Egito. <a href='https://www.unido.org/sites/default/files/files/2020-08/Inventorying_of_Egypian_Terroir_Food_Products.pdf'>UNIDO — Inventorying Egyptian Terroir Food Products</a> (seção Hibiscus)."
 %}
 
 <h4 class="experience-region" id="restaurantes">Restaurantes para conhecer</h4>
@@ -967,11 +967,11 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   fact1_value="Culinária egípcia"
   fact2_icon="/assets/icons/map-pin.svg"
   fact2_label="Localização"
-  fact2_value="Centro de Luxor · endereço exato a confirmar"
+  fact2_value="90 Mohamed Farid Street, El Manshiya · Luxor"
   detail1_title="Oferta e menu"
-  detail1_text="Listagens indicam perfil de cozinha egípcia; pratos específicos, menu e preços atuais não confirmados."
+  detail1_text="Diretórios e guia local associam a casa à cozinha egípcia; guia de 2026 cita mezze, molokhia, hamam mahshi e tagine de cordeiro como opções, mas não foi localizado menu oficial atual. Tratar como oferta indicada, não confirmada. <a href='https://www.theluxorguide.com/city/luxor/articles/the-sugar-and-spice-trail-through-luxor-s-home-kitchens'>The Luxor Guide</a> · <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru</a>."
   detail2_title="Antes de ir"
-  detail2_text="Confirmar endereço, horário, preço, pagamento, reserva e acessibilidade diretamente com o restaurante."
+  detail2_text="Endereço listado: 90 Mohamed Farid Street, El Manshiya, Luxor. Telefone: +20 95 235 9752. Diretórios indicam funcionamento diário a partir de 11h, com encerramento entre 23h e 00h; Restaurant Guru lista faixa geral de EGP 200–600 por pessoa. Outra fonte estima EGP 300–600, portanto usar apenas como referência secundária, não orçamento confirmado. Pagamento e acessibilidade precisam de confirmação direta. <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — endereço, telefone e horário</a> · <a href='https://www.bookingmentor.com/sofra-restaurant-cafe'>BookingMentor — relato de menu e preços</a>."
   links="<a href='https://www.instahop.com/hops/sofra/'>Consultar imagem externa da entrada</a> — não incorporada por licença não identificada."
 %}
 
@@ -989,9 +989,9 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   fact2_label="Localização"
   fact2_value="Ilha Elefantina, perto da balsa pública · Aswan"
   detail1_title="Oferta e menu"
-  detail1_text="Listagens e relatos indicam culinária núbia/egípcia; pratos individuais, menu e preços não confirmados."
+  detail1_text="Fontes secundárias citam tagine núbio, tagine de frango, café da manhã núbio servido em cerâmica e sobremesa núbia com chá. Um diretório também mostra menu enviado por usuários, mas não é possível confirmar se está atualizado. <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide — pratos e dados práticos</a> · <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan/menu'>Restaurant Guru — menu enviado por usuários</a>. Oferta indicada, não confirmada em menu oficial."
   detail2_title="Antes de ir"
-  detail2_text="Confirmar horário da última balsa, retorno, preço, formas de pagamento e condições atuais diretamente."
+  detail2_text="Telefone listado: +20 11 1554 3346. Diretórios divergem: um indica funcionamento 24 horas e outro informa horários não publicados, com possível fechamento próximo da meia-noite aos fins de semana. Preços secundários variam de EGP 180–320 a EGP 200–400 por pessoa; tratar como faixa indicativa, não confirmada. Um diretório informa cartões aceitos, mas confirmar diretamente. Verificar a última balsa pública antes de jantar na ilha. <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide</a> · <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan'>Restaurant Guru — horário, faixa e contato</a> · <a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Tripadvisor — endereço e telefone listados</a>."
   links="<a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Consultar galeria externa</a> — não incorporada por direitos de reutilização não identificados."
 %}
 
