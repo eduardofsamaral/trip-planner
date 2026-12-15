@@ -10,13 +10,16 @@ layout: default
     <div class="trip-hero__copy">
       <p class="trip-hero__eyebrow">{{ page.region | escape }}{% if page.countries %} · {{ page.countries | join: ", " | escape }}{% endif %}</p>
       <h1>{{ page.editorial_title | default: page.title | escape }}</h1>
+      {% if page.editorial_subtitle %}
+        <p class="trip-hero__subtitle">{{ page.editorial_subtitle | escape }}</p>
+      {% endif %}
       {% if page.trip_summary %}
         <p class="trip-hero__summary">{{ page.trip_summary | escape }}</p>
       {% endif %}
     </div>
     {% if page.trip_status_label %}
       <p class="trip-hero__status">
-        <span class="status-pill status--{{ page.status | escape }}" aria-label="Status do roteiro: {{ page.trip_status_label | escape }}">Status do roteiro · {{ page.trip_status_label | escape }}</span>
+        <span class="trip-status-tag" aria-label="Status do roteiro: {{ page.trip_status_label | escape }}">Status do roteiro · {{ page.trip_status_label | escape }}</span>
       </p>
     {% endif %}
 

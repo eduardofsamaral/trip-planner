@@ -2,7 +2,8 @@
 number: "05"
 title: "Egito"
 layout: trip
-editorial_title: "Egito — Das pirâmides ao Vale do Nilo"
+editorial_title: "Egito"
+editorial_subtitle: "Entre as pirâmides e o Vale do Nilo"
 trip_summary: >-
   Das pirâmides de Gizé aos templos de Aswan e Luxor, uma jornada pela história do Egito Antigo. A rota segue Cairo/Gizé → Aswan → Luxor, com Abu Simbel como excursão opcional desde Aswan.
 trip_status_label: "Em pesquisa · roteiro em revisão"

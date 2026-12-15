@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 3.2  
+**Versão:** 3.3  
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -100,12 +100,13 @@ Não exibir o identificador numérico da viagem como parte do título ou da aber
 
 ### 2.1 Título e resumo
 
-- O título visível deve identificar o destino ou a experiência, sem prefixos como “Viagem 5”.
-- O título deve ser editorial, específico e conciso; evitar construções vagas, redundâncias e títulos excessivamente longos. Preferir uma formulação que comunique o eixo principal da viagem.
-- O subtítulo/resumo deve funcionar como complemento do título, não repeti-lo. Em poucas frases, deve explicar o caráter da viagem, a sequência principal e uma experiência diferenciadora quando pertinente.
+- O título visível deve identificar o destino de forma direta, sem prefixos como “Viagem 5”. Quando o destino for suficiente, usar apenas seu nome como título principal (por exemplo, “Egito”).
+- O subtítulo deve aparecer em linha própria, com hierarquia tipográfica editorial e destaque claro, complementando o título com uma frase curta que comunique o eixo/experiência da viagem (por exemplo, “Entre as pirâmides e o Vale do Nilo”).
+- Não fundir título e subtítulo em uma única frase ou campo visual. O título identifica o destino; o subtítulo apresenta o conceito da viagem.
+- O resumo descritivo, quando necessário, permanece como um terceiro nível, em corpo menor, explicando percurso e caráter da viagem sem repetir literalmente o subtítulo.
 - O resumo deve refletir a rota vigente e distinguir claramente extensões opcionais de etapas principais. Não inventar decisões, destinos, atrações ou experiências.
 - Região, países e estado podem aparecer como metadados discretos, sem competir com o título.
-- O estado deve ser explícito e visualmente contido, apresentado em um único selo independente. Não colocar um selo dentro de um contêiner que também pareça selo, nem duplicar o rótulo “Status do roteiro” em dois elementos visuais. Pesquisa ou planejamento não pode parecer reserva confirmada.
+- O estado deve ser explícito em um único selo independente. Aplicar ao próprio selo o tratamento visual destacado do antigo contêiner “Status do roteiro” (fundo azul-claro, borda fina, borda esquerda de destaque e cantos arredondados). O texto “Status do roteiro” e o valor devem ficar juntos no mesmo elemento; não aninhar uma tag em outro contêiner nem duplicar o rótulo. Pesquisa ou planejamento não pode parecer reserva confirmada.
 
 ### 2.2 Galeria de abertura
 
