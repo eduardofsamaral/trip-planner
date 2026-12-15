@@ -6,7 +6,7 @@ permalink: /metodo/planejamento/
 
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.33  
+**Versão:** 1.34  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -352,7 +352,6 @@ Antes de considerar uma atualização concluída, verificar:
 - [ ] Horários, tarifas e regras críticas acompanhados de fontes e data.
 - [ ] Estimativas não apresentadas como reservas ou cotações confirmadas.
 - [ ] Mapas coerentes com os grupos e a sequência descrita.
-- [ ] Galeria de abertura com 3–4 fotografias representativas da viagem, com texto alternativo, legenda, fonte, autor e licença verificados; evitar seção de fotos separada.
 - [ ] Custos somados corretamente e premissas explícitas.
 - [ ] Documentos, segurança e contatos tratados quando relevantes.
 - [ ] Links internos e externos conferidos.
@@ -382,8 +381,8 @@ Usar a ordem abaixo. Omitir uma seção somente quando ela for realmente inaplic
 6. **Rota detalhada e sequência geográfica** — percurso recomendado, cidades de entrada/saída, ordem das regiões e alternativas de configuração.
 7. **Cidades-base, noites e hospedagem por região** — sequência das bases, distribuição de noites, bairros/áreas candidatas e critérios práticos de hospedagem.
 8. **Bate-voltas por cidade-base** — imediatamente após cidades-base/noites, sem intercalar outra seção.
-9. **Atrações por cidade ou região** — seleção visual e resumida das atrações prioritárias, organizada por cidade/base e região; não reproduzir o catálogo completo da Skill complementar.
-10. **Gastronomia e culinária local** — seção independente para pratos, bebidas e especialidades, com apresentação visual própria e indicação de onde experimentar quando houver evidência.
+9. **Atrações por cidade ou região** — seleção resumida das atrações prioritárias, organizada por cidade/base e região; não reproduzir o catálogo completo da Skill complementar.
+10. **Gastronomia e culinária local** — seção independente para pratos, bebidas e especialidades, com conteúdo e critérios próprios e indicação de onde experimentar quando houver evidência.
 11. **Atrações por modalidade de acesso e excursões específicas** — classificação A–E, acesso autônomo, serviço/excursão, tempo útil, custos, sazonalidade/restrições e pendências.
 
 ### Bloco C — Transformar em roteiro executável
@@ -416,64 +415,42 @@ Usar a ordem abaixo. Omitir uma seção somente quando ela for realmente inaplic
 - “Atrações por modalidade de acesso e excursões específicas” passa a ser a seção 11, após a gastronomia; manter nela somente logística de acesso, modalidades, excursões e restrições operacionais.
 - A seção de atrações deve apresentar síntese curta por cidade/base relevante, como referência 3–5 atrações, sem preencher cotas artificialmente. Registrar nome, motivo da escolha, região/localização e nota prática; quando a sazonalidade afetar a experiência, indicar melhor época e período a evitar.
 - A seção gastronômica deve apresentar, como referência, 2–4 pratos, bebidas ou especialidades por cidade, ajustando à oferta e ao tempo disponível. Registrar nome local, breve descrição, contexto/ingredientes essenciais, momento habitual de consumo e, quando possível, um ou dois locais onde experimentar.
-- Ambas as seções devem obedecer ao Padrão Visual Compartilhado (`./Padrao_Visual_Compartilhado.md`): imagens relevantes, composição editorial, hierarquia visual e fichas escaneáveis. Não entregar apenas listas de nomes ou tabelas sem apelo visual quando imagens pertinentes estiverem disponíveis.
+- A forma de publicação dessas seções é definida pela Skill Editorial e pelos princípios transversais do Padrão Visual Compartilhado. Esta Skill não prescreve fichas, imagens ou componentes.
 - Não repetir fichas completas de atrações, ingredientes, história culinária, alergênicos, horários, preços detalhados ou listas extensas de restaurantes. Incluir alertas essenciais e remeter aos guias independentes.
 - Para restaurantes, só afirmar que oferecem um prato específico quando houver evidência atual do menu. Se não houver confirmação, identificar como sugestão de estabelecimento/culinária, não como oferta confirmada.
 - Quando o preço for útil e estiver disponível, apresentar apenas uma referência na moeda local e indicar se confirmado ou estimado; caso não haja dado confiável, escrever “não encontrado”.
 - Incluir meios de pagamento somente quando houver confirmação específica do estabelecimento/atração; se não houver informação, indicar “não encontrado” ou “não confirmado”, sem inferir pela prática geral do país.
 - Usar as Skills complementares para pesquisa aprofundada quando necessário e registrar links/fontes essenciais no roteiro. A síntese não substitui a seção geral de fontes nem deve tornar o documento excessivamente longo.
-- A galeria fotográfica fica na apresentação inicial da viagem; mapas permanecem na seção própria. Créditos e licenças devem acompanhar cada imagem, inclusive as da galeria.
+- A apresentação e a localização das imagens são definidas pela Skill Editorial e pelo Padrão Visual Compartilhado; os mapas permanecem como conteúdo de planejamento na seção própria.
 - Fontes devem ficar agrupadas em uma seção própria, não dispersas como substituto da bibliografia final. Manter referências contextuais junto às tabelas quando forem necessárias para interpretar preços ou regras, além da lista de fontes.
 - O histórico é sempre a última seção principal. O link para o Atlas pode aparecer também no início para navegação, mas deve permanecer registrado no encerramento da estrutura.
 - Ao padronizar um documento existente, reorganizar blocos completos sem apagar informações, alterar decisões, recalcular valores ou converter sugestões em aprovações. Se uma reorganização exigir mudança substantiva, registrar e solicitar confirmação antes de fazê-la.
 
-### Navegação e sumário dos roteiros
+### Estrutura de conteúdo e publicação
 
-Todo documento individual deve começar, logo após o título, a identificação/status e o link de retorno ao Atlas, com uma **visão rápida da viagem** e um **sumário navegável**. A navegação não substitui, resume nem autoriza remover conteúdo técnico, fichas visuais, fontes, mapas ou decisões.
+A sequência dos quatro blocos e das seções numeradas define a **organização da informação na fonte de planejamento**. Ela ajuda a localizar decisões, dados operacionais e pendências, mas não determina a hierarquia, a ordem visual ou a navegação da página publicada.
 
-**Visão rápida da viagem**
-- Identificar viagem e destinos/países conforme o conteúdo existente.
-- Mostrar estado atual do planejamento, sem converter proposta em decisão ou reserva.
-- Indicar origem e retorno configurados, duração porta a porta (ou limite máximo) e janela/ano-base apenas quando já registrados.
-- Apresentar cidades-base e sequência de rota somente quando já houver informação suficiente.
-- Exibir orçamento por pessoa e total do grupo somente quando houver estimativa registrada, com moeda, data-base e premissas; caso contrário, indicar “a pesquisar”.
-- Não inferir nem preencher lacunas. Usar “a confirmar” ou “a pesquisar”.
+- Manter os conteúdos e suas responsabilidades nos blocos definidos nesta seção, sem exigir que a página web reproduza literalmente a sequência do Markdown.
+- A camada editorial pode reorganizar, agrupar, resumir visualmente e apresentar os conteúdos por componentes, desde que preserve os fatos, as decisões, as ressalvas, as fontes e as distinções entre confirmado, estimado, sugerido e pendente.
+- A criação de títulos editoriais, abertura, galeria, indicadores, navegação, sumário, âncoras, índices locais e demais elementos de interface pertence à **Skill de Apresentação Editorial de Roteiros**.
+- Metadados de publicação e campos do front matter são definidos e mantidos conforme o contrato da Skill Editorial; não criar instruções paralelas nesta Skill nem tratar metadados editoriais como segunda fonte de verdade para fatos do planejamento.
+- Uma alteração na apresentação web não autoriza modificar a rota, as noites, os custos, os destinos ou o estado de aprovação. Alterações substantivas continuam sujeitas às regras de decisão e autorização do projeto.
+- A ordem da fonte Markdown pode ser preservada durante a migração editorial, mas não deve ser usada como justificativa para duplicar conteúdo ou impedir uma composição mais clara na publicação.
 
-**Sumário clicável**
-- Criar links internos para os quatro blocos principais e suas seções numeradas, respeitando a hierarquia real do documento.
-- Incluir links para mapas, transportes, orçamento, documentos, segurança, fontes e pendências quando essas seções existirem.
-- Não incluir cada subtítulo operacional ou cada item de checklist no sumário principal; manter a navegação compacta e escaneável.
-- Conferir os identificadores de âncora gerados pelo GitHub, inclusive sufixos de títulos repetidos. Atualizar os links quando títulos ou seções forem renomeados.
-- Em roteiros ainda preliminares ou curtos, criar a mesma estrutura proporcionalmente: não inventar seções nem conteúdo para aparentar completude.
+## 6. Linguagem, clareza e integridade da informação
 
-**Índice por cidade-base**
-- Quando uma cidade-base tiver conteúdo extenso, inserir um índice local junto ao início da seção correspondente.
-- O índice local deve apontar para os subtítulos existentes de atrações, gastronomia, passeios locais, bate-voltas, hospedagem e transportes daquela base, conforme aplicável.
-- Não criar um índice vazio nem repetir no índice local informações que já estejam no sumário principal.
-- Em roteiros com muitas bases, agrupar os links por cidade/região e manter a ordem da rota.
+Aplicar o [Padrão Visual Compartilhado](./Padrao_Visual_Compartilhado.md) aos princípios transversais de legibilidade, acessibilidade, qualidade de imagens, créditos e consistência visual. A composição e a publicação das páginas pertencem à Skill Editorial.
 
-**Manutenção**
-- Atualizar visão rápida, sumário principal e índices locais na mesma alteração que criar, remover, mover ou renomear seções relevantes.
-- Validar todos os links internos após a edição; verificar se cada âncora existe e se links relativos continuam corretos.
-- O Atlas mestre continua sendo o índice geral das viagens; não duplicar nele sumários ou conteúdo detalhado dos roteiros.
-- Preservar a estrutura e as decisões existentes. A introdução da navegação é uma camada editorial, não uma reestruturação do roteiro.
-
-## 6. Padrão de linguagem e apresentação
-
-Aplicar o [Padrão Visual Compartilhado](./Padrao_Visual_Compartilhado.md) em todo documento e resposta produzidos por esta Skill. A diretriz é obrigatória também quando os guias especializados não forem acionados.
-
-- Escrever em português claro e direto.
-- Usar tabelas para comparar opções e organizar dados repetitivos, mas não substituir por tabelas as fichas visuais de atrações, pratos, hospedagens ou experiências quando fotografias ajudarem a decidir.
-- Na apresentação inicial da viagem, incluir uma galeria curta de 3–4 fotografias que represente o conjunto do percurso. Selecionar cidades-base, paisagens ou atrações emblemáticas de diferentes trechos, sem repetir imagens que já aparecem nas fichas detalhadas. Manter imagens individuais junto às atrações e experiências gastronômicas prioritárias.
-- Compor a galeria inicial como mosaico editorial: preferir uma fotografia principal em destaque e duas ou três imagens complementares alinhadas ao lado ou abaixo. Quando a plataforma permitir, usar grade responsiva; em telas estreitas, reorganizar as imagens em sequência. Se esse arranjo não for suportado, usar uma grade simples de duas colunas ou uma galeria horizontal compacta. Cada imagem deve ter texto alternativo e legenda curta identificando o local ou a experiência. Não usar carrossel automático nem transformar a abertura em álbum extenso.
-- Usar cartões/fichas com título, fotografia, descrição curta, localização, prioridade e dados práticos; evitar blocos monótonos de tópicos e listas extensas sem hierarquia.
-- Manter atrações e gastronomia em seções separadas, com imagens e critérios próprios. A galeria inicial é apenas uma síntese visual do destino; não substitui nem repete as fichas dessas seções.
-- Usar listas de verificação para preparação e validação.
+- Escrever em português claro, direto e adequado ao nível de certeza da informação.
+- Usar tabelas quando facilitarem comparações ou dados repetitivos; escolher a forma de registro pela utilidade para análise e manutenção, não por exigência estética.
+- Usar listas de verificação para preparação, decisões e validação.
 - Identificar estimativas com expressões como “estimativa”, “faixa preliminar” ou “referência consultada em [data]”.
 - Identificar decisões com “definido” somente quando o usuário as tiver aprovado.
 - Identificar recomendações com “sugestão” ou “recomendação”, explicando o motivo.
 - Indicar “a confirmar antes da reserva/viagem” para dados sujeitos a mudança.
 - Evitar excesso de atrações por dia, descrições promocionais e conclusões sem fonte.
+- Não impor HTML, CSS, classes, cartões, fichas, mosaicos, carrosséis, galerias ou componentes de interface no Markdown. A escolha da apresentação não altera os requisitos de conteúdo e confiabilidade.
+- A pesquisa de atrações e gastronomia continua subordinada às Skills especializadas; esta Skill decide sua inclusão, prioridade e compatibilidade com o roteiro, sem definir a aparência das fichas.
 
 ## 7. Como continuar uma viagem em uma nova conversa
 
@@ -492,7 +469,7 @@ Quando o usuário disser para continuar ou refinar uma viagem:
 Este guia não substitui pesquisa atual, fontes oficiais, instruções permanentes do projeto nem confirmação do usuário. Também não realiza reservas por si só. Disponibilidade, tarifas, horários, regras de entrada, segurança e condições de transporte devem ser reconfirmados antes de qualquer compra ou partida.
 
 
-## Política de imagens externas e verificação de links
+## Governança operacional de imagens e painel
 
 O projeto usa exclusivamente imagens hospedadas em suas fontes originais e referenciadas por URLs nos roteiros. Não baixar, copiar, versionar, embutir em base64 nem armazenar arquivos de imagem localmente no repositório.
 
@@ -536,6 +513,7 @@ O projeto usa exclusivamente imagens hospedadas em suas fontes originais e refer
 - A documentação do procedimento, por si só, não o executa nem cria uma tarefa ativa.
 - Se a verificação solicitada depender de recurso cujo uso possa gerar custo adicional ou consumir franquia/créditos não autorizados, interromper antes de utilizá-lo e explicar a limitação.
 - A revisão pode ser solicitada a cada três meses como lembrete de planejamento, mas essa periodicidade não cria uma tarefa recorrente.
+
 
 
 ## 9. Regras gerais e parâmetros padrão configuráveis
@@ -782,6 +760,7 @@ A Skill de planejamento continua responsável pela decisão de incluir atraçõe
 ---
 
 ## Histórico de versões
+- **1.34 — 14/12/2026:** separadas as responsabilidades de planejamento e publicação; a sequência dos blocos passa a organizar a fonte Markdown, enquanto hierarquia, navegação, abertura, galeria e componentes ficam sob a Skill Editorial. Removidas desta Skill as especificações de apresentação visual e a política operacional de imagens/links, preservando pesquisa, logística, conteúdo, integridade factual e validação dos roteiros.
 - **1.33 — 12/12/2026:** removida a etapa/seção independente de fotografias; criada galeria editorial de abertura com 3–4 imagens representativas na apresentação da viagem; separada a função da galeria das fichas fotográficas de atrações e gastronomia; mantida a política de origem, créditos, licenças e manutenção de imagens.
 - **1.32 — 12/12/2026:** padronizada a navegação dos roteiros com visão rápida, sumário clicável e índice local por cidade-base quando necessário; definidos critérios de atualização e validação de âncoras, sem reduzir conteúdo ou alterar decisões.
 
