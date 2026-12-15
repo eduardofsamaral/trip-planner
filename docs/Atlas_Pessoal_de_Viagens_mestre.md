@@ -88,7 +88,9 @@ Não copiar para cá tabelas de atrações, horários, custos detalhados, hotéi
 
 ## Histórico de decisões estruturais
 
-- **15/12/2026:** para o Egito (05), aprovada a janela flexível de fevereiro–março/2027. Calendário operacional de referência: saída de Recife em 23/02, hospedagem no Egito de 24/02 a 09/03 e chegada a Recife em 10/03 (16 dias, 13 noites). Mantidas as bases e a sequência Cairo/Gizé → Aswan → Luxor → Cairo; Abu Simbel segue como excursão desde Aswan. A viagem coincide com o Ramadã esperado; retorno antecipado para reduzir sobreposição com o Eid al-Fitr. Tarifas, horários e logística ainda em validação.\n\n- **14/12/2026:** para o Egito (05), adotada a sequência Cairo/Gizé → Aswan → Luxor → Cairo, preservando 16 dias e 13 noites. Abu Simbel permanece opcional e a logística da excursão desde Aswan segue em validação.
+- **15/12/2026:** para o Egito (05), aprovada a janela flexível de fevereiro–março/2027. Calendário operacional de referência: saída de Recife em 23/02, hospedagem no Egito de 24/02 a 09/03 e chegada a Recife em 10/03 (16 dias, 13 noites). Mantidas as bases e a sequência Cairo/Gizé → Aswan → Luxor → Cairo; Abu Simbel segue como excursão desde Aswan. A estadia coincide majoritariamente com o Ramadã esperado; o retorno em 09/03 pode coincidir com o Eid al-Fitr e exige reconfirmação operacional. Tarifas, horários e logística ainda em validação.
+
+- **14/12/2026:** para o Egito (05), adotada a sequência Cairo/Gizé → Aswan → Luxor → Cairo, preservando 16 dias e 13 noites. Abu Simbel permanece opcional e a logística da excursão desde Aswan segue em validação.
 
 - **10–11/12/2026:** consolidados os agrupamentos independentes e os documentos individuais 01–14; Japão/Coreia, Egito/Turquia/Marrocos e os três eixos europeus foram separados conforme decisões do usuário.
 - **11/12/2026:** Canadá manteve Montreal e Quebec City na mesma viagem; outono/2027 e 16 noites foram aprovados como base de orçamento.
