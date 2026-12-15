@@ -360,4 +360,4 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - O valor do indicador deve ser compacto: dias de operação + faixa de horário. Usar “varia por dia” quando houver grades diferentes e “não confirmado” quando não houver dado confiável.
 - Abaixo do valor, usar nota curta para última entrada, divergência relevante ou necessidade de reconfirmação. Não tentar colocar fontes extensas no indicador; mantê-las no painel de detalhamento.
 - O indicador-resumo não substitui o bloco “Horário de funcionamento”, que mantém fontes, data da consulta, última entrada, exceções e divergências.
-- No layout com cinco indicadores, os quatro indicadores tradicionais mantêm a grade normal e o indicador Funcionamento ocupa uma linha inteira, garantindo leitura e largura suficientes sem comprimir os cartões.
+- O indicador Funcionamento deve ocupar uma célula comum da mesma grade responsiva dos demais indicadores, sem linha exclusiva ou largura total. A grade distribui os cinco cartões conforme o espaço disponível; manter largura e hierarquia visual equivalentes, sem comprimir o conteúdo.
