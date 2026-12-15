@@ -2,9 +2,9 @@
 number: "05"
 title: "Egito"
 layout: trip
-editorial_title: "Egito — Entre as pirâmides e o Vale do Nilo"
+editorial_title: "Egito — Das pirâmides ao Vale do Nilo"
 trip_summary: >-
-  Uma jornada pela história do Egito Antigo, das pirâmides de Gizé aos grandes templos de Luxor e Aswan. O percurso segue Cairo/Gizé → Aswan → Luxor, combinando sítios arqueológicos monumentais, museus e paisagens ribeirinhas, com excursão organizada a Abu Simbel desde Aswan.
+  Das pirâmides de Gizé aos templos de Aswan e Luxor, uma jornada pela história do Egito Antigo. A rota segue Cairo/Gizé → Aswan → Luxor, com Abu Simbel como excursão opcional desde Aswan.
 trip_status_label: "Em pesquisa · roteiro em revisão"
 trip_budget_note: "Estimativa de R$ 37.200–54.000 para duas pessoas, com excursão compartilhada a Abu Simbel desde Aswan; provisão, não cotação."
 trip_facts:
