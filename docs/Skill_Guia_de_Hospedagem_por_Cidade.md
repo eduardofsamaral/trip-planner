@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 1.3  
+**Versão:** 1.4  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -97,6 +97,13 @@ Não classificar bairros apenas por reputação. Se segurança ou qualidade vari
 Apresentar, em regra, uma recomendação principal e até duas alternativas realmente distintas. Explicar por que cada uma se encaixa no roteiro, quais deslocamentos facilita ou dificulta, o que se ganha/perde e quais áreas/condições exigem atenção.
 
 A região mais central não é automaticamente a melhor. Uma área mais distante pode ser superior quando oferece conexão direta, melhor ambiente, preço total menor ou acesso mais prático aos pontos de interesse. **O acesso cotidiano a restaurantes, comércio, estações e serviços é um critério de destaque**, não um detalhe secundário: uma base que permite alimentar-se, comprar itens básicos, usar transporte e resolver necessidades comuns com facilidade pode ser preferível a outra mais próxima de uma atração isolada.
+
+**Separar a avaliação territorial da avaliação tarifária das propriedades.** A recomendação ou inclusão de um bairro/região não depende de ter sido encontrada hospedagem dentro do orçamento naquele momento. Manter bairros relevantes na análise quando sua localização, logística, conveniência ou perfil forem adequados, mesmo que as propriedades identificadas estejam um pouco acima do teto definido. Nesse caso:
+- explicar por que o bairro continua pertinente independentemente dos anúncios encontrados;
+- identificar as propriedades acima do limite como referências territoriais/de mercado, não como opções compatíveis com o orçamento;
+- registrar a diferença entre preço observado e teto, sem excluir o bairro nem apresentar a propriedade como elegível;
+- pesquisar alternativas na mesma região, ruas adjacentes ou modalidades diferentes antes de propor mudança de bairro;
+- só recomendar flexibilização do teto mediante autorização explícita do usuário.
 
 Na comparação, diferenciar explicitamente:
 - **Proximidade geográfica:** distância em linha reta, útil apenas como referência inicial.
@@ -320,6 +327,7 @@ Para disponibilidade, usar exclusivamente os estados da seção 7.1; para preço
 
 - **1.3 — 15/12/2026:** elevado o acesso cotidiano a restaurantes, comércio, estações e serviços a critério de destaque na avaliação territorial e na seleção de hospedagens; explicitada a distinção entre proximidade geográfica, acesso real e conveniência cotidiana, com indicadores de caminhabilidade e serviços próximos.
 - **1.2 — 15/12/2026:** acrescentada a regra de hospedagem única por bloco contínuo de noites na mesma cidade-base; a análise territorial deve explicitar os polos cobertos e os deslocamentos exigidos pelos polos mais distantes, evitando trocas de hotel sem benefício líquido excepcional e aprovação do usuário.
-- **1.1 — 15/12/2026:** refinados os estados de disponibilidade, a ordem de seleção, a correspondência das datas com o calendário real e a reconciliação do orçamento por cidade-base.
+- **1.4 — 15/12/2026:** formalizada a separação entre recomendação territorial e adequação tarifária: bairros relevantes permanecem na análise mesmo quando as propriedades encontradas excedem o orçamento; estabelecimentos acima do limite são referências, não opções elegíveis, e a pesquisa deve buscar alternativas antes de propor mudança de região.
+- **1.3 — 15/12/2026:** refinados os estados de disponibilidade, a ordem de seleção, a correspondência das datas com o calendário real e a reconciliação do orçamento por cidade-base.
 
 **Fim da Skill — Guia de Hospedagem por Cidade.**
