@@ -6,7 +6,7 @@ permalink: /metodo/planejamento/
 
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.38  
+**Versão:** 1.42  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -51,7 +51,10 @@ Aplicar o princípio de **um único local principal de manutenção por informa�
 
 | Tipo de informação | Local principal | O que os demais documentos podem repetir |
 |---|---|---|
-| Regras, parâmetros gerais, critérios e procedimentos de planejamento | Esta Skill | Resumo curto ou link, sem reproduzir o texto integral |\n| Catálogo de atrações, classificação, preços, acesso e pagamentos por cidade | [Skill — Guia de Atrações por Cidade](./Skill_Guia_de_Atracoes_por_Cidade.md) | Seleção e síntese no roteiro, com fonte e data; não duplicar o catálogo completo |\n| Gastronomia local, pratos, ingredientes, alergênicos, restaurantes, preços e pagamentos | [Skill — Guia de Gastronomia Local](./Skill_Guia_de_Gastronomia_Local.md) | Seleção e síntese no roteiro, com fonte e data; não duplicar o catálogo completo |
+| Regras, parâmetros gerais, critérios e procedimentos de planejamento | Esta Skill | Resumo curto ou link, sem reproduzir o texto integral |
+| Catálogo de atrações, classificação, preços, acesso e pagamentos por cidade | [Skill — Guia de Atrações por Cidade](./Skill_Guia_de_Atracoes_por_Cidade.md) | Seleção e síntese no roteiro, com fonte e data; não duplicar o catálogo completo |
+| Gastronomia local, pratos, ingredientes, alergênicos, restaurantes, preços e pagamentos | [Skill — Guia de Gastronomia Local](./Skill_Guia_de_Gastronomia_Local.md) | Seleção e síntese no roteiro, com fonte e data; não duplicar o catálogo completo |
+| Bairros, regiões, modalidades, propriedades, preços, condições e disponibilidade de hospedagem | [Skill — Guia de Hospedagem por Cidade](./Skill_Guia_de_Hospedagem_por_Cidade.md) | Região recomendada e shortlist pertinente no roteiro, com fonte, data e estado da disponibilidade; não duplicar a pesquisa completa |
 | Índice de viagens, estado geral, agrupamentos e decisões estruturais transversais | Atlas mestre | Referência ou resumo de navegação |
 | Rota, cidades-base, noites, atrações, transportes, hospedagem, custos, vistos, segurança, contatos, mapas, fontes e pendências específicas | Documento individual da viagem | No Atlas, somente o foco, estado e decisões estruturais indispensáveis |
 | Navegação, estrutura do repositório e instruções rápidas | README | Links para os documentos oficiais |
@@ -508,6 +511,7 @@ Usar a ordem abaixo. Omitir uma seção somente quando ela for realmente inaplic
 - “Atrações por modalidade de acesso e excursões específicas” passa a ser a seção 11, após a gastronomia; manter nela somente logística de acesso, modalidades, excursões e restrições operacionais.
 - A seção de atrações deve apresentar síntese curta por cidade/base relevante, como referência 3–5 atrações, sem preencher cotas artificialmente. Registrar nome, motivo da escolha, região/localização e nota prática; quando a sazonalidade afetar a experiência, indicar melhor época e período a evitar.
 - A seção gastronômica deve apresentar, como referência, 2–4 pratos, bebidas ou especialidades por cidade, ajustando à oferta e ao tempo disponível. Registrar nome local, breve descrição, contexto/ingredientes essenciais, momento habitual de consumo e, quando possível, um ou dois locais onde experimentar.
+- A seção de cidades-base deve sintetizar a estratégia de hospedagem: bairro/região recomendado, justificativa logística, alternativas consideradas e, quando pesquisado, shortlist enxuta de propriedades. A pesquisa detalhada pertence à Skill de Hospedagem; não apresentar disponibilidade ou preço como confirmado sem consulta específica às datas.
 - A forma de publicação dessas seções é definida pela Skill Editorial e pelos princípios transversais do Padrão Visual Compartilhado. Esta Skill não prescreve fichas, imagens ou componentes.
 - Não repetir fichas completas de atrações, ingredientes, história culinária, alergênicos, horários, preços detalhados ou listas extensas de restaurantes. Incluir alertas essenciais e remeter aos guias independentes.
 - Para restaurantes, só afirmar que oferecem um prato específico quando houver evidência atual do menu. Se não houver confirmação, identificar como sugestão de estabelecimento/culinária, não como oferta confirmada.
@@ -815,23 +819,27 @@ Estas regras são obrigatórias em todas as conversas e tarefas futuras deste pr
 
 ## 15. Uso das Skills complementares de cidade
 
-Duas Skills independentes podem apoiar pesquisas de destino, mesmo quando não houver uma viagem em planejamento:
+Três Skills independentes podem apoiar pesquisas de destino, mesmo quando não houver uma viagem em planejamento:
 
 - **[Guia de Atrações por Cidade](./Skill_Guia_de_Atracoes_por_Cidade.md):** pesquisa monumentos, museus, patrimônio, arquitetura, parques, bairros, ruas e experiências; classifica relevância, região, distância do centro, duração, preços, horários, acessibilidade, reservas e meios de pagamento.
 - **[Guia de Gastronomia Local](./Skill_Guia_de_Gastronomia_Local.md):** pesquisa pratos e bebidas representativos, origem, ingredientes, preparo, momento de consumo, sazonalidade, alergênicos, restrições alimentares e estabelecimentos que comprovadamente oferecem cada item; inclui preços e meios de pagamento.
+- **[Guia de Hospedagem por Cidade](./Skill_Guia_de_Hospedagem_por_Cidade.md):** pesquisa bairros e regiões, compara modalidades e propriedades e verifica preço total, condições e disponibilidade para datas específicas.
 
 ### 15.1 Quando utilizar
 
 1. Acionar a Skill de Atrações quando o usuário solicitar o que visitar, atrações de uma cidade, patrimônio, museus, parques, bairros ou experiências culturais.
 2. Acionar a Skill de Gastronomia quando o usuário solicitar comidas típicas, pratos locais, ingredientes, alergênicos, restaurantes ou onde experimentar especialidades.
-3. As duas podem ser usadas em conjunto quando a pesquisa abranger atrações e gastronomia.
-4. Não exigir essas pesquisas em toda viagem. Aplicá-las quando agregarem valor ao objetivo, ao tempo disponível e aos interesses informados.
-5. Essas Skills podem ser utilizadas isoladamente, sem criar ou alterar uma viagem no Atlas.
+3. Acionar a Skill de Hospedagem quando o usuário solicitar bairros para se hospedar, hotéis, apartamentos, Airbnb ou similares, comparação de regiões, pesquisa de propriedades ou disponibilidade para datas específicas.
+4. As Skills podem ser usadas isoladamente ou em conjunto quando a pesquisa abranger atrações, gastronomia e hospedagem.
+5. Não exigir essas pesquisas em toda viagem. Aplicá-las quando agregarem valor ao objetivo, ao tempo disponível e aos interesses informados.
+6. Essas Skills podem ser utilizadas isoladamente, sem criar ou alterar uma viagem no Atlas.
 
 ### 15.2 Integração com o roteiro
 
 Ao aproveitar seus resultados em um documento individual:
 - selecionar atrações e refeições coerentes com interesses, localização, dias disponíveis e ritmo confortável;
+- selecionar bairros e propriedades compatíveis com as noites e o calendário real, incluindo horários prováveis de chegada/saída, bagagem e trocas de base; aplicar a hierarquia de seleção da Skill de Hospedagem, distinguindo requisitos eliminatórios, conveniência cotidiana e logística do roteiro; dar peso elevado ao acesso real a restaurantes/alimentação, comércio, mercados, farmácias, estações/terminais e serviços úteis, além da caminhabilidade e da facilidade de retorno à noite; diferenciar proximidade em linha reta de tempo e esforço porta a porta e da possibilidade de resolver necessidades comuns sem deslocamento planejado; distinguir disponibilidade apresentada de disponibilidade confirmada no fluxo de reserva e validar unidade, privacidade, preço total e condições; manter uma única hospedagem por bloco contínuo de noites na mesma cidade-base, explicitar os polos turísticos considerados e os deslocamentos até os polos mais distantes, evitando dividir a estadia entre hotéis salvo exceção operacional justificada e aprovada pelo usuário;
+- reconciliar a hospedagem por cidade-base: comparar a provisão local com o custo total observado, explicitar a diferença e seu impacto no orçamento global e por viajante quando útil; não flexibilizar requisitos para caber na provisão sem autorização;
 - agrupar visitas e refeições por região sem transformar proximidade geográfica em promessa de deslocamento fácil;
 - preservar a distinção entre recomendação, opção e decisão aprovada;
 - registrar no roteiro os dados operacionais relevantes, a fonte e a data da consulta, sem copiar catálogos completos;
@@ -853,8 +861,12 @@ A Skill de planejamento continua responsável pela decisão de incluir atraçõe
 
 ---
 
-- **1.37 — 15/12/2026:** consolidada a divisão de responsabilidades para a apresentação dos transportes: esta Skill define conteúdo factual, comparação e recomendação; a Skill Editorial define os blocos visuais e evita repetição de status; o Padrão Visual Compartilhado estabelece o princípio transversal de não redundância.
 ## Histórico de versões
+- **1.42 — 15/12/2026:** integrada à seleção de bairros e hospedagens a conveniência cotidiana — restaurantes, comércio, estações e serviços — com peso elevado; diferenciadas proximidade geográfica, acesso real e conveniência prática, incluindo caminhabilidade e retorno à noite.
+- **1.41 — 15/12/2026:** integrada a regra de hospedagem única por bloco contínuo de noites na mesma cidade-base, com explicitação dos polos turísticos cobertos e dos deslocamentos necessários até os polos mais distantes.
+- **1.40 — 15/12/2026:** detalhada a reconciliação de orçamento de hospedagem por cidade-base, a correspondência das datas com o calendário real e a distinção entre disponibilidade apresentada e confirmada no fluxo de reserva.
+- **1.39 — 15/12/2026:** criada a Skill independente de Hospedagem por Cidade e integrada à arquitetura de Skills complementares e à síntese de hospedagem por cidade-base, preservando os critérios gerais já existentes.
+- **1.37 — 15/12/2026:** consolidada a divisão de responsabilidades para a apresentação dos transportes: esta Skill define conteúdo factual, comparação e recomendação; a Skill Editorial define os blocos visuais e evita repetição de status; o Padrão Visual Compartilhado estabelece o princípio transversal de não redundância.
 - **1.35 — 14/12/2026:** criada avaliação obrigatória de visitabilidade para estrangeiros em dois níveis — país e cidade — com categorias qualitativas de autonomia, critérios práticos, tratamento de diferenças culturais/gênero, fontes e atualização; integrada à seção de segurança e à avaliação de viabilidade de todos os roteiros.
 - **1.34 — 14/12/2026:** separadas as responsabilidades de planejamento e publicação; a sequência dos blocos passa a organizar a fonte Markdown, enquanto hierarquia, navegação, abertura, galeria e componentes ficam sob a Skill Editorial. Removidas desta Skill as especificações de apresentação visual e a política operacional de imagens/links, preservando pesquisa, logística, conteúdo, integridade factual e validação dos roteiros.
 - **1.33 — 12/12/2026:** removida a etapa/seção independente de fotografias; criada galeria editorial de abertura com 3–4 imagens representativas na apresentação da viagem; separada a função da galeria das fichas fotográficas de atrações e gastronomia; mantida a política de origem, créditos, licenças e manutenção de imagens.
@@ -867,7 +879,8 @@ Os registros abaixo documentam decisões e instruções de versões anteriores. 
 - **1.29 — 12/12/2026:** acrescentada seção resumida obrigatória de atrações e gastronomia por cidade/região em cada roteiro; definidos limites orientativos de seleção, conteúdo mínimo, confirmação de oferta em cardápios e tratamento conciso de preços e meios de pagamento, remetendo pesquisas extensas às Skills complementares.
 - **1.27 — 12/12/2026:** padronizada a identificação dos trechos do roteiro com o nome obrigatório da cidade; atração entre parênteses opcional quando a cidade funcionar como base para visitá-la, sem complemento quando a própria cidade for o atrativo.
 - **1.26 — 11/12/2026:** incluído checklist reutilizável de revisão editorial e de consistência dos roteiros, distinguindo correções de clareza de mudanças que exigem decisão do usuário.
-- **1.25 — 11/12/2026:** definido um local principal de manutenção para cada tipo de informação; delimitados os papéis do README, Atlas, Skill e documentos individuais; simplificado o Atlas para índice, estados, decisões estruturais e pendências prioritárias.\n- **1.24 — 11/12/2026:** alinhados README, Skill, gerador e testes do painel; corrigido o critério de voos para detectar código IATA no contexto da seção de voos sem pressupor Recife; removida a circularidade da elegibilidade sazonal (7/9 critérios não sazonais); corrigida a descrição da fonte de dados do painel e simplificadas as referências redundantes de transporte e backup.
+- **1.25 — 11/12/2026:** definido um local principal de manutenção para cada tipo de informação; delimitados os papéis do README, Atlas, Skill e documentos individuais; simplificado o Atlas para índice, estados, decisões estruturais e pendências prioritárias.
+- **1.24 — 11/12/2026:** alinhados README, Skill, gerador e testes do painel; corrigido o critério de voos para detectar código IATA no contexto da seção de voos sem pressupor Recife; removida a circularidade da elegibilidade sazonal (7/9 critérios não sazonais); corrigida a descrição da fonte de dados do painel e simplificadas as referências redundantes de transporte e backup.
 - **1.23 — 11/12/2026:** consolidadas as instruções de continuidade de trabalho com GitHub e PRs existentes; removidas duplicações editoriais da política de imagens; centralizada a regra de transporte porta a porta e explicitada sua aplicação nas seções de transporte, bate-voltas e excursões; alinhados os checklists e esclarecido que referências históricas descrevem versões anteriores, não regras operacionais atuais.
 - **1.22 — 11/12/2026:** alinhada a Skill à parametrização configurável; encerradas instruções legadas de armazenamento externo de arquivos; definidos os intervalos de bate-volta recomendado (até 2h por sentido) e possível, porém cansativo (mais de 2h até 3h por sentido, com requisitos de tempo útil e logística); revista a comparação modal, com preferência pelo não aéreo quando a diferença porta a porta for de até 2h; condicionada a comparação sazonal completa à nota de completude mínima 7/10; estabelecido fluxo GitHub-only e atualização do painel por Pull Request.
 - **1.21 — 11/12/2026:** consolidação editorial das regras operacionais vigentes para estrutura dos roteiros, pesquisa, transporte, imagens externas, parâmetros configuráveis e controle documental no GitHub; as alterações desta revisão são discriminadas na versão 1.22.
