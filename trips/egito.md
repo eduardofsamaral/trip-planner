@@ -312,7 +312,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <figcaption>Foto: Mohamed abdelzaher, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Hall_Grand_Egyptian_museum.jpg">origem</a>.</figcaption></figure>
 
 <div class="experience-card__intro">
-  <p>o museu organiza objetos e narrativas de longa duração e ajuda a contextualizar necrópoles e templos. Complementa, mas não substitui, o Museu Nacional da Civilização Egípcia (NMEC), que abriga a Galeria das Múmias Reais.</p>
+  <p>O museu organiza objetos e narrativas de longa duração e ajuda a contextualizar necrópoles e templos. Complementa, mas não substitui, o Museu Nacional da Civilização Egípcia (NMEC), que abriga a Galeria das Múmias Reais.</p>
   <p class="experience-card__lead"><strong>O essencial:</strong> galerias principais, escadaria monumental, objetos de Tutancâmon conforme a configuração expositiva vigente e vistas para o planalto.</p>
 </div>
 
@@ -350,7 +350,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <figcaption>Foto: Richard Mortel, Wikimedia Commons, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Step_Pyramid_of_Djoser,_ca._2700_BCE;_Saqqara.jpg">origem</a>.</figcaption></figure>
 
 <div class="experience-card__intro">
-  <p>a pirâmide escalonada de Djoser, associada ao arquiteto Imhotep, marca etapa decisiva na evolução das construções monumentais em pedra. A necrópole reúne túmulos de diferentes períodos; Mênfis foi centro político e religioso fundamental.</p>
+  <p>A pirâmide escalonada de Djoser, associada ao arquiteto Imhotep, marca etapa decisiva na evolução das construções monumentais em pedra. A necrópole reúne túmulos de diferentes períodos; Mênfis foi centro político e religioso fundamental.</p>
   <p class="experience-card__lead"><strong>O essencial:</strong> complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.</p>
 </div>
 
@@ -387,7 +387,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <figcaption>Foto: Mahmoud Mostafa Ashour, Wikimedia Commons, CC BY-SA 3.0 — <a href="https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A-_%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A.jpg">origem</a>.</figcaption></figure>
 
 <div class="experience-card__intro">
-  <p>a Cidadela foi núcleo de poder e defesa do Cairo por séculos; a Mesquita de Muhammad Ali, com cúpulas e minaretes de influência otomana, domina o horizonte. O Cairo histórico reúne camadas fatímidas, mamelucas e otomanas.</p>
+  <p>A Cidadela foi núcleo de poder e defesa do Cairo por séculos; a Mesquita de Muhammad Ali, com cúpulas e minaretes de influência otomana, domina o horizonte. O Cairo histórico reúne camadas fatímidas, mamelucas e otomanas.</p>
   <p class="experience-card__lead"><strong>O essencial:</strong> pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a cidade antiga.</p>
 </div>
 
@@ -461,7 +461,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <figcaption>Foto: Ghada abd Elmohsen, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Luxor-temple.jpg">origem</a>.</figcaption></figure>
 
 <div class="experience-card__intro">
-  <p>dedicado principalmente à tríade tebana, foi ligado a cerimônias régias e à renovação simbólica do poder do faraó. A avenida de esfinges conecta a área ao complexo de Karnak.</p>
+  <p>Dedicado principalmente à tríade tebana, foi ligado a cerimônias régias e à renovação simbólica do poder do faraó. A avenida de esfinges conecta a área ao complexo de Karnak.</p>
   <p class="experience-card__lead"><strong>O essencial:</strong> pátios, colunatas, relevos e iluminação noturna, quando disponível.</p>
 </div>
 
@@ -498,7 +498,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <figcaption>Foto: Gary Todd, Wikimedia Commons, CC0 1.0 — <a href="https://commons.wikimedia.org/wiki/File:Valley_of_the_Kings_(9794989453">origem</a>.jpg). A imagem mostra a paisagem da necrópole; não substitui uma fotografia do interior das tumbas.</figcaption></figure>
 
 <div class="experience-card__intro">
-  <p>o Vale dos Reis foi necrópole de faraós do Novo Reino; tumbas escavadas na rocha preservam corredores decorados com textos e imagens funerárias. Hatshepsut construiu um templo em terraços junto aos penhascos de Deir el-Bahari, associado à legitimação de seu reinado.</p>
+  <p>O Vale dos Reis foi necrópole de faraós do Novo Reino; tumbas escavadas na rocha preservam corredores decorados com textos e imagens funerárias. Hatshepsut construiu um templo em terraços junto aos penhascos de Deir el-Bahari, associado à legitimação de seu reinado.</p>
   <p class="experience-card__lead"><strong>O essencial:</strong> comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e respeitar limites de lotação e fotografia.</p>
 </div>
 
@@ -536,7 +536,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <figcaption>Foto: Mmelouk, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Aswan_Philae_temple.jpg">origem</a>.</figcaption></figure>
 
 <div class="experience-card__intro">
-  <p>além do valor religioso do culto de Ísis, Philae é exemplo importante de cooperação internacional para preservar patrimônio ameaçado pela elevação das águas do Nilo.</p>
+  <p>Além do valor religioso do culto de Ísis, Philae é exemplo importante de cooperação internacional para preservar patrimônio ameaçado pela elevação das águas do Nilo.</p>
   <p class="experience-card__lead"><strong>O essencial:</strong> pavilhões, colunatas, relevos e paisagem da ilha.</p>
 </div>
 
@@ -573,7 +573,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <figcaption>Foto: David Mateos García, Wikimedia Commons, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Abu_Simbel.jpg">origem</a>.</figcaption></figure>
 
 <div class="experience-card__intro">
-  <p>os templos foram construídos no reinado de Ramsés II e dedicados a divindades e à imagem régia. Foram desmontados e reconstruídos em terreno mais alto para evitar a inundação do reservatório de Aswan; a operação tornou-se símbolo da campanha internacional de salvamento da Núbia.</p>
+  <p>Os templos foram construídos no reinado de Ramsés II e dedicados a divindades e à imagem régia. Foram desmontados e reconstruídos em terreno mais alto para evitar a inundação do reservatório de Aswan; a operação tornou-se símbolo da campanha internacional de salvamento da Núbia.</p>
   <p class="experience-card__lead"><strong>O essencial:</strong> fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor.</p>
 </div>
 
