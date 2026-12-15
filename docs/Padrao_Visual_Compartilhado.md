@@ -6,7 +6,7 @@ permalink: /metodo/padrao-visual/
 
 # Padrão Visual Compartilhado — Planejador de Viagens
 
-**Versão:** 1.6  
+**Versão:** 1.7  
 **Escopo:** obrigatório para Planejamento Inteligente de Viagens, Guia de Atrações por Cidade e Guia de Gastronomia Local, tanto em uso conjunto quanto isolado.
 
 ## 1. Objetivo
@@ -54,6 +54,38 @@ Cada atração prioritária deve ter, quando aplicável:
 - Fonte factual e crédito/link da imagem.
 
 A imagem não comprova preço, horário, acesso, funcionamento ou disponibilidade.
+
+### 4.1 Padrão obrigatório dos cards de atração
+
+Todos os cards de atração devem usar a mesma sequência visual, tanto em roteiros quanto no Guia de Atrações:
+
+1. **Cabeçalho:** nome da atração à esquerda e selo de prioridade à direita.
+2. **Imagem protagonista:** fotografia específica da atração imediatamente abaixo do cabeçalho, com crédito/licença visível. Se houver mais de uma imagem relevante, a principal abre o card e as demais aparecem em bloco próprio, sem omitir créditos.
+3. **Descrição integral:** texto introdutório e chamada “O essencial” abaixo da imagem, cada qual ocupando 100% da largura interna do card. Não aplicar limites estreitos, colunas ou floats a esses parágrafos.
+4. **Indicadores rápidos:** quatro cartões equivalentes, nesta ordem: **Duração estimada**, **Esforço físico**, **Quando visitar** e **Ingresso**. Todos usam o mesmo fundo, borda, tipografia e hierarquia; nenhum indicador recebe tratamento visual privilegiado.
+5. **Detalhamento:** cada assunto em seu próprio card, em sequência vertical e ocupando 100% da largura disponível. Não usar duas colunas para esses cards, mesmo em desktop.
+
+#### Indicadores e ícones
+
+- Cada indicador possui rótulo, valor principal e nota curta explicativa.
+- O ícone fica na extremidade direita da linha do rótulo, alinhado verticalmente ao texto, com **24 × 24 px** fixos. O texto mantém sua própria área flexível; ícone e texto não podem se sobrepor nem disputar a mesma área.
+- Usar ícones semânticos de uma biblioteca consistente, preferencialmente Lucide: relógio para duração; montanha/terreno ou pegadas para esforço; sol/nascer do sol para janela de visita; ingresso/ticket para entrada.
+- Não desenhar símbolos improvisados, usar glifos tipográficos ambíguos ou reaproveitar um ícone sem relação clara com o indicador. Se a biblioteca não estiver disponível no ambiente, adicionar arquivos SVG vetoriais próprios, coerentes com o vocabulário Lucide e com o mesmo traço visual.
+- Ícones decorativos devem ter texto alternativo vazio e ser ocultados de leitores de tela; o significado deve permanecer expresso em texto.
+- Não ampliar os ícones pelas regras gerais de imagens. Reservar espaço próprio com layout flexível e dimensões fixas.
+- Se duração, esforço, sazonalidade ou tarifa não estiverem sustentados pela pesquisa, exibir “A confirmar” ou “Não encontrado”, acompanhado de nota explicativa. Não preencher lacunas com estimativas não identificadas.
+- Para tarifas antigas ou que a fonte manda reconfirmar, não destacar o valor antigo como se fosse atual: usar “A reconfirmar” no valor principal e explicar a referência histórica na nota.
+
+#### Detalhamento em cards de largura integral
+
+Os blocos devem ser criados conforme a informação disponível, sem conteúdo artificial, preferencialmente com estes assuntos: contexto e experiência; o que observar; percurso e planejamento; ingresso/acesso/custo; conforto e cuidados; encaixe no roteiro. Cada bloco é um card independente, um por linha, com título próprio. A ordem deve seguir a lógica da visita. Não repetir a descrição introdutória integral nos detalhes.
+
+#### Responsividade e implementação
+
+- Em telas largas, os quatro indicadores podem aparecer em quatro colunas; em tablet, duas; em celular, uma ou duas conforme a legibilidade. O detalhamento continua sempre em uma coluna.
+- A imagem protagonista vem antes da descrição em todos os breakpoints.
+- Na implementação web, usar o componente compartilhado experience-card e os modificadores de ficha de atração em assets/main.scss. Evitar CSS por roteiro; se uma regra comum não estiver funcionando, corrigir o componente compartilhado e verificar o HTML/CSS publicado.
+- A ordem do DOM deve corresponder à ordem de leitura: cabeçalho, imagem, descrição, indicadores e detalhamento.
 
 ## 5. Ficha visual gastronômica
 
@@ -246,6 +278,7 @@ Antes de entregar, verificar:
 ---
 
 - **1.2 — 14/12/2026:** documentada a implementação web compartilhada das fichas editoriais em `assets/main.scss`, com o componente responsivo `experience-card` e fallback textual para itens sem imagem validada.
+- **1.7 — 14/12/2026:** padronizada a ficha de atração com imagem antes da descrição em largura integral, quatro indicadores equivalentes com ícones semânticos de 24 px alinhados à direita e cards de detalhamento em coluna única; definidas regras de fallback para dados não confirmados e implementação compartilhada.
 - **1.3 — 14/12/2026:** incorporada a regra de publicação seletiva: fonte Markdown integral, blocos públicos explícitos processados antes do Jekyll, conteúdo interno excluído do site, migração gradual e ressalva de que o repositório público não oferece confidencialidade.
 
 **Princípio central:** cada Skill deve produzir uma entrega visualmente completa e editorialmente atraente mesmo quando executada de forma independente. A identidade é compartilhada; a composição é específica para cada assunto.
