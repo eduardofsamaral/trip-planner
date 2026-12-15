@@ -334,7 +334,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 </div>
 
 <div class="experience-card__details">
-    <section class="experience-card__detail"><h6>O que observar</h6><p>galerias principais, escadaria monumental, objetos de Tutancâmon conforme a configuração expositiva vigente e vistas para o planalto. Selecionar núcleos e fazer pausas em vez de tentar ver tudo rapidamente.</p></section>
+    <section class="experience-card__detail"><h6>O que observar</h6><p>Galerias principais, escadaria monumental, objetos de Tutancâmon conforme a configuração expositiva vigente e vistas para o planalto. Selecionar núcleos e fazer pausas em vez de tentar ver tudo rapidamente.</p></section>
   <section class="experience-card__detail"><h6>Percurso e experiências</h6><p><strong>Localização/duração:</strong> Gizé, próximo ao planalto; reservar pelo menos 3–4 h, podendo ocupar meio dia ou mais.</p>
 
 
@@ -342,7 +342,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 </section>
   <section class="experience-card__detail"><h6>Acesso, ingressos e custo</h6><p>EGP 1.830 adulto estrangeiro desde 01/11/2026, conforme registro anterior; reconfirmar no checkout oficial, pois tarifas podem mudar.</p></section>
-  <section class="experience-card__detail"><h6>Conforto e cuidados</h6><p>boa alternativa para o período mais quente do dia; prever tempo para controles de segurança.</p></section>
+  <section class="experience-card__detail"><h6>Conforto e cuidados</h6><p>Boa alternativa para o período mais quente do dia; prever tempo para controles de segurança.</p></section>
   <section class="experience-card__detail"><h6>Como encaixar no roteiro</h6><p>O GEM pode ser combinado com o Planalto de Gizé pela proximidade, mas a combinação transforma o dia em uma jornada longa. Para preservar tempo e atenção nas galerias, manter as visitas separadas é a alternativa mais confortável; combinar no mesmo dia somente se o ritmo no planalto e o trânsito permitirem.</p></section>
 
 </div>
@@ -373,14 +373,14 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 </div>
 
 <div class="experience-card__details">
-    <section class="experience-card__detail"><h6>O que observar</h6><p>complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.</p></section>
+    <section class="experience-card__detail"><h6>O que observar</h6><p>Complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.</p></section>
   <section class="experience-card__detail"><h6>Percurso e experiências</h6>
 <p><strong>Logística:</strong> excursão de dia inteiro desde Cairo; estimar 1h–1h30 por sentido porta a porta desde hotel central, mais 3–4 h de visita. O sítio é disperso; motorista/guia facilita a sequência e reduz espera sob o sol.</p>
 <p><strong>Estratégia:</strong> combinar Saqqara e Mênfis no mesmo dia com transporte reservado e sequência definida. Dahshur seria extensão adicional, não incluída nesta visita-base.</p>
 
 
 </section>
-  <section class="experience-card__detail"><h6>Acesso, ingressos e custo</h6><p>o bilhete all-inclusive de Saqqara aparece por EGP 1.400 para estrangeiro na tabela oficial consultada; inclui complexo de Djoser, várias tumbas e Museu Imhotep. Mênfis pode exigir bilhete separado; confirmar o escopo.</p></section>
+  <section class="experience-card__detail"><h6>Acesso, ingressos e custo</h6><p>O bilhete all-inclusive de Saqqara aparece por EGP 1.400 para estrangeiro na tabela oficial consultada; inclui complexo de Djoser, várias tumbas e Museu Imhotep. Mênfis pode exigir bilhete separado; confirmar o escopo.</p></section>
   <section class="experience-card__detail"><h6>Conforto e cuidados</h6><p>Os sítios são dispersos e expostos ao sol. Levar água, proteção solar e calçado firme; organizar transporte entre as áreas antes de sair do Cairo. O esforço e o tempo de deslocamento devem ser considerados em conjunto, não apenas a duração dentro dos monumentos.</p></section><section class="experience-card__detail"><h6>Como encaixar no roteiro</h6><p>Reservar um dia próprio desde Cairo/Gizé, como previsto no roteiro de referência. Não acrescentar Dahshur automaticamente: é uma extensão adicional e exigiria mais tempo e transporte.</p></section>
 
 </div>
@@ -411,7 +411,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 </div>
 
 <div class="experience-card__details">
-    <section class="experience-card__detail"><h6>O que observar</h6><p>pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a cidade antiga. Na mesquita, seguir regras locais de vestimenta, calçados e comportamento.</p></section>
+    <section class="experience-card__detail"><h6>O que observar</h6><p>Pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a cidade antiga. Na mesquita, seguir regras locais de vestimenta, calçados e comportamento.</p></section>
   <section class="experience-card__detail"><h6>Percurso e experiências</h6>
 <p><strong>Logística:</strong> 2–3 h na Cidadela; combinar com o centro histórico somente se o trânsito permitir. Escolher um trecho delimitado para o passeio a pé, em vez de tentar cobrir toda a área em uma tarde.</p>
 
@@ -449,7 +449,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 </div>
 
 <div class="experience-card__details">
-    <section class="experience-card__detail"><h6>O que observar</h6><p>avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições. Um guia de egiptologia ajuda a distinguir fases construtivas, mas não é obrigatório.</p></section>
+    <section class="experience-card__detail"><h6>O que observar</h6><p>Avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições. Um guia de egiptologia ajuda a distinguir fases construtivas, mas não é obrigatório.</p></section>
   <section class="experience-card__detail"><h6>Percurso e experiências</h6><p><strong>Localização/duração:</strong> margem leste; 2–3 h, com caminhada extensa em área aberta e piso irregular.</p>
 
 
@@ -486,7 +486,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 </div>
 
 <div class="experience-card__details">
-    <section class="experience-card__detail"><h6>O que observar</h6><p>pátios, colunatas, relevos e iluminação noturna, quando disponível. A visita noturna é possibilidade, não garantia de funcionamento.</p></section>
+    <section class="experience-card__detail"><h6>O que observar</h6><p>Pátios, colunatas, relevos e iluminação noturna, quando disponível. A visita noturna é possibilidade, não garantia de funcionamento.</p></section>
   <section class="experience-card__detail"><h6>Percurso e experiências</h6><p><strong>Localização/duração:</strong> margem leste, centro; 1–2 h.</p>
 
 
@@ -535,7 +535,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 </div>
 
 <div class="experience-card__details">
-    <section class="experience-card__detail"><h6>O que observar</h6><p>comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e respeitar limites de lotação e fotografia. No templo, observar a composição em terraços e o cenário natural.</p></section>
+    <section class="experience-card__detail"><h6>O que observar</h6><p>Comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e respeitar limites de lotação e fotografia. No templo, observar a composição em terraços e o cenário natural.</p></section>
 
   <section class="experience-card__detail"><h6>Percurso e experiências</h6>
 
@@ -574,7 +574,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 </div>
 
 <div class="experience-card__details">
-    <section class="experience-card__detail"><h6>O que observar</h6><p>pavilhões, colunatas, relevos e paisagem da ilha. A travessia de barco faz parte da experiência; combinar preço e espera antes de embarcar.</p></section>
+    <section class="experience-card__detail"><h6>O que observar</h6><p>Pavilhões, colunatas, relevos e paisagem da ilha. A travessia de barco faz parte da experiência; combinar preço e espera antes de embarcar.</p></section>
   <section class="experience-card__detail"><h6>Percurso e experiências</h6>
 
 
@@ -611,7 +611,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 </div>
 
 <div class="experience-card__details">
-    <section class="experience-card__detail"><h6>O que observar</h6><p>fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor. A iluminação interior e o alinhamento solar são temas de interpretação, não espetáculo garantido na visita comum.</p></section>
+    <section class="experience-card__detail"><h6>O que observar</h6><p>Fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor. A iluminação interior e o alinhamento solar são temas de interpretação, não espetáculo garantido na visita comum.</p></section>
   <section class="experience-card__detail"><h6>Percurso e experiências</h6>
 
 
