@@ -5,7 +5,7 @@
       {% if include.eyebrow %}<p class="food-card__eyebrow">{{ include.eyebrow | escape }}</p>{% endif %}
       <h5>{{ include.title | escape }}</h5>
     </div>
-    {% if include.tag %}<span class="food-card__tag{% if include.tag_style == 'status' %} food-card__tag--status{% endif %}">{{ include.tag | escape }}</span>{% endif %}
+    {% if include.tag %}<span class="food-card__tag{% if include.tag_style == 'status' %} food-card__tag--status{% elsif include.tag_style == 'priority' %} food-card__tag--{{ include.priority | default: 'must-see' }}{% endif %}">{{ include.tag | escape }}</span>{% endif %}
   </header>
 
   {% if include.image %}
@@ -18,9 +18,9 @@
   {% if include.lead %}<p class="food-card__lead">{{ include.lead | escape }}</p>{% endif %}
 
   <div class="food-card__facts">
-    {% if include.fact1_label and include.fact1_value %}<div><span>{{ include.fact1_label | escape }}</span><strong>{{ include.fact1_value | escape }}</strong></div>{% endif %}
-    {% if include.fact2_label and include.fact2_value %}<div><span>{{ include.fact2_label | escape }}</span><strong>{{ include.fact2_value | escape }}</strong></div>{% endif %}
-    {% if include.fact3_label and include.fact3_value %}<div><span>{{ include.fact3_label | escape }}</span><strong>{{ include.fact3_value | escape }}</strong></div>{% endif %}
+    {% if include.fact1_label and include.fact1_value %}<div><div class="food-card__fact-heading">{% if include.fact1_icon %}<img src="{{ include.fact1_icon | relative_url }}" alt="" aria-hidden="true">{% endif %}<span>{{ include.fact1_label | escape }}</span></div><strong>{{ include.fact1_value | escape }}</strong></div>{% endif %}
+    {% if include.fact2_label and include.fact2_value %}<div><div class="food-card__fact-heading">{% if include.fact2_icon %}<img src="{{ include.fact2_icon | relative_url }}" alt="" aria-hidden="true">{% endif %}<span>{{ include.fact2_label | escape }}</span></div><strong>{{ include.fact2_value | escape }}</strong></div>{% endif %}
+    {% if include.fact3_label and include.fact3_value %}<div><div class="food-card__fact-heading">{% if include.fact3_icon %}<img src="{{ include.fact3_icon | relative_url }}" alt="" aria-hidden="true">{% endif %}<span>{{ include.fact3_label | escape }}</span></div><strong>{{ include.fact3_value | escape }}</strong></div>{% endif %}
   </div>
 
   <div class="food-card__details">
