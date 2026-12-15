@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 4.1
+**Versão:** 4.2
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -318,24 +318,26 @@ Precedência:
 A camada editorial pode decidir como apresentar o conteúdo, mas não pode modificar o que foi decidido ou pesquisado. Em caso de contradição factual, interromper a transformação daquele dado e encaminhar para correção na fonte competente.
 
 
-## 1.4 Fichas gastronômicas — consistência com atrações
+## 1.4 Regras consolidadas para indicadores e detalhamentos
 
-- As fichas gastronômicas mantêm composição arejada e painéis próprios, mas compartilham com as atrações a linguagem dos indicadores e a escala semântica de prioridade.
-- Indicadores de perfil, momento de consumo e relação com o destino devem exibir ícones SVG discretos ao lado do rótulo. Cada indicador mantém seu texto; o ícone nunca substitui o rótulo.
-- O selo de prioridade segue a mesma escala cromática das atrações: **Imperdível** em terracota (`#8f4937`), **Recomendada** em azul-petróleo (`#286477`) e **Complementar** em cinza (`#626d70`). Manter contraste, tamanho legível e presença visual semelhante ao selo das atrações.
-- Etiquetas de estado operacional de restaurantes não usam a paleta de prioridade; permanecem neutras/verde-acinzentadas para não confundir confirmação de oferta com relevância editorial.
-- Preservar o desenho clean aprovado: fundo claro, bordas suaves, imagem em destaque e blocos de informação. Não copiar toda a densidade ou a estrutura extensa das fichas de atrações.
-- A aprovação visual exige conferir desktop e mobile, incluindo alinhamento dos ícones, quebra dos selos e legibilidade dos indicadores.
+As fichas de atrações (`experience-card`) e gastronômicas (`food-card`) compartilham o mesmo padrão visual para indicadores e títulos de detalhamento. A composição geral e a densidade de conteúdo continuam específicas de cada tipo de ficha.
 
+### Indicadores
+- Usar o mesmo fundo (`var(--atlas-card)`), borda (`var(--atlas-accent)`), raio de 12px e padding vertical de `.65rem` nas duas famílias de cards.
+- Não definir altura mínima nos painéis de indicadores. A altura deve acompanhar o conteúdo; não usar altura artificial para alinhar cartões.
+- Manter ícone à direita do rótulo, com dimensão visual de 24px. O rótulo permanece textual e legível; o ícone é complementar.
+- Manter valores e descrições abaixo do rótulo conforme a hierarquia própria de cada ficha. A tipografia dos valores pode diferir quando isso reforçar a identidade editorial do conteúdo, sem alterar o padrão estrutural do painel.
+- Em telas estreitas, preservar a ordem de leitura e evitar que ícones ou rótulos sejam comprimidos ou sobrepostos.
 
-### Indicadores gastronômicos — alinhamento com atrações
+### Títulos dos painéis de detalhamento
+- Usar o mesmo tratamento nas duas famílias: fonte sem serifa herdada, caixa alta, peso semibold, corpo aproximado de `.7rem`, espaçamento entre letras e cor secundária (`var(--atlas-muted)`).
+- Aplicar divisor inferior discreto (`1px solid var(--atlas-line)`) e espaçamento inferior consistente.
+- Não usar títulos serifados grandes, cor de destaque forte ou linhas espessas nesses painéis. A hierarquia deve vir da organização e do conteúdo, não de estilos concorrentes.
 
-- Posicionar o ícone à direita do rótulo, seguindo exatamente a orientação dos indicadores das fichas de atrações.
-- Usar nos painéis dos indicadores gastronômicos o mesmo fundo de cartão (`var(--atlas-card)`), borda de destaque (`var(--atlas-accent)`), raio e espaçamento adotados em `.experience-card__stat`; manter a tipografia gastronômica própria.
+### Diferenças preservadas
+- Atrações podem manter descrições de visita e painéis de observação/experiência mais extensos.
+- Gastronomia mantém sua composição clean, blocos compactos, alertas alimentares e fichas separadas para pratos e estabelecimentos.
+- Não impor alturas iguais nem densidade textual igual entre os dois tipos. Compartilhar o padrão de indicadores e títulos não significa tornar as fichas idênticas.
+- A escala cromática dos selos de prioridade gastronômica permanece compartilhada com as atrações; etiquetas operacionais de restaurantes continuam distintas.
 
-
-### Densidade dos indicadores e títulos de detalhamento das atrações
-
-- Os painéis de indicadores das fichas de atrações não devem impor altura mínima artificial; sua altura deve acompanhar o conteúdo, com padding vertical compacto e consistente.
-- Os títulos dos painéis de detalhamento das atrações (por exemplo, “O que observar” e “Percurso e experiências”) devem usar a mesma linguagem visual dos rótulos dos indicadores: caixa alta, peso semibold, espaçamento entre letras e cor secundária. Evitar títulos serifados grandes e linhas de destaque espessas nesses painéis.
-- Essas regras se aplicam às fichas de atrações (`experience-card`), não às fichas gastronômicas (`food-card`).
+Essas regras substituem orientações anteriores conflitantes sobre altura mínima, padding e estilo dos títulos.
