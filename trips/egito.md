@@ -801,73 +801,134 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   caution="Contém trigo/glúten na massa; ingredientes e preparo podem variar. Confirmar composição, molhos e risco de contaminação cruzada diretamente com o estabelecimento."
 %}
 
-<article class="experience-card" markdown="1">
-
-##### Ful medames e ta’ameya (فول مدمس / طعمية)
-![Café da manhã egípcio com ful e falafel](https://commons.wikimedia.org/wiki/Special:FilePath/Fool_and_falafel.jpg?width=960)
-
-<small>Foto: Hosary, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Fool_and_falafel.jpg).</small>
-- **Relação e contexto:** combinação comum no café da manhã e em refeições rápidas. A ta’ameya egípcia costuma usar fava, diferentemente de versões de falafel feitas com grão-de-bico.
-- **Composição:** favas cozidas lentamente e bolinhos fritos de fava e ervas, servidos com pão baladi, saladas e conservas.
-- **Como pedir:** verificar se acompanhamentos e picles estão incluídos; a oferta pode variar ao longo do dia.
-- **Onde procurar:** lojas e carrinhos movimentados no centro; Felfela ou Gad são pistas de pesquisa, mas a unidade e o menu atual precisam ser confirmados antes do deslocamento.
-
-</article>
+{% include trip/food-card.html
+  type="dish"
+  title="Ful medames e ta’ameya (فول مدمس / طعمية)"
+  eyebrow="Culinária nacional · café da manhã"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Fool_and_falafel.jpg?width=960"
+  image_alt="Café da manhã egípcio com ful e falafel"
+  image_caption="Foto: Hosary, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Fool_and_falafel.jpg'>origem e licença</a>."
+  lead="Combinação comum no café da manhã e em refeições rápidas; a ta’ameya egípcia costuma usar fava, não grão-de-bico."
+  fact1_icon="/assets/icons/utensils.svg"
+  fact1_label="Perfil"
+  fact1_value="Favas e bolinhos de fava"
+  fact2_icon="/assets/icons/clock.svg"
+  fact2_label="Quando comer"
+  fact2_value="Café da manhã ou refeição rápida"
+  fact3_icon="/assets/icons/map-pin.svg"
+  fact3_label="Relação com o destino"
+  fact3_value="Culinária nacional"
+  detail1_title="Composição"
+  detail1_text="Favas cozidas lentamente e bolinhos fritos de fava e ervas, servidos com pão baladi, saladas e conservas."
+  detail2_title="Como pedir"
+  detail2_text="Verificar se acompanhamentos e picles estão incluídos; a oferta pode variar ao longo do dia."
+  where_title="Onde procurar"
+  where_text="Lojas e carrinhos movimentados no centro. Felfela ou Gad são pistas de pesquisa, mas a unidade e o menu atual precisam ser confirmados antes do deslocamento."
+%}
 
 <h4 class="experience-region" id="gastronomia-luxor">Luxor</h4>
 
-<article class="experience-card" markdown="1">
+{% include trip/food-card.html
+  type="dish"
+  title="Molokhia e fatta"
+  eyebrow="Culinária egípcia · pratos tradicionais"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/EgyptianMolokheya.jpg?width=960"
+  image_alt="Molokhia egípcia"
+  image_caption="Foto: Rakkalrast, Wikimedia Commons, CC0 — <a href='https://commons.wikimedia.org/wiki/File:EgyptianMolokheya.jpg'>origem</a>. A imagem representa a molokhia, não a fatta."
+  lead="Preparações de cozinha doméstica presentes em ocasiões familiares e menus tradicionais, com variações regionais."
+  fact1_icon="/assets/icons/utensils.svg"
+  fact1_label="Perfil"
+  fact1_value="Ensopado e prato de arroz/pão"
+  fact2_icon="/assets/icons/clock.svg"
+  fact2_label="Quando comer"
+  fact2_value="Refeição principal"
+  fact3_icon="/assets/icons/map-pin.svg"
+  fact3_label="Relação com o destino"
+  fact3_value="Culinária egípcia"
+  detail1_title="Composição"
+  detail1_text="Molokhia: folhas de jute com alho e coentro, frequentemente servidas com arroz e carne. Fatta: pão, arroz e molho de alho/vinagre, podendo levar carne."
+  detail2_title="Como pedir"
+  detail2_text="Perguntar se a molokhia é servida com coelho, frango ou carne bovina e se a fatta é porção individual ou para compartilhar."
+  where_title="Onde experimentar"
+  where_text="Sofra Restaurant & Café e El-Kababgy são listados como opções de culinária egípcia em Luxor. Não há menu primário atual anexado que confirme os pratos específicos; consultar antes de ir."
+%}
 
-##### Molokhia e fatta
-![Molokhia egípcia](https://commons.wikimedia.org/wiki/Special:FilePath/EgyptianMolokheya.jpg?width=960)
-
-<small>Foto: Rakkalrast, Wikimedia Commons, CC0 — [origem](https://commons.wikimedia.org/wiki/File:EgyptianMolokheya.jpg). A imagem representa a molokhia, não a fatta; a ficha reúne dois pratos e a fotografia ilustra apenas o primeiro.</small>
-- **Relação e contexto:** preparações de cozinha doméstica presentes em ocasiões familiares e menus tradicionais, com variações regionais.
-- **Composição:** molokhia é um ensopado de folhas de jute com alho e coentro, frequentemente servido com arroz e carne; fatta combina pão, arroz e molho de alho/vinagre, podendo levar carne.
-- **Como pedir:** perguntar se a molokhia é servida com coelho, frango ou carne bovina e se a fatta é porção individual ou para compartilhar.
-- **Onde experimentar:** **Sofra Restaurant & Café** e **El-Kababgy**, listados como opções de culinária egípcia em Luxor. Não há menu primário atual anexado que confirme os pratos específicos; consultar o restaurante antes de ir.
-
-</article>
-
-<article class="experience-card" markdown="1">
-
-##### Hamam mahshi (pombo recheado)
-![Hamam mahshi, pombo recheado](https://commons.wikimedia.org/wiki/Special:FilePath/Hamam_mahshi.jpg?width=960)
-
-<small>Foto: medea_material, Wikimedia Commons, CC BY 2.0 — [origem](https://commons.wikimedia.org/wiki/File:Hamam_mahshi.jpg).</small>
-- **Relação e contexto:** prato tradicional de ocasiões especiais, também encontrado em restaurantes de culinária egípcia.
-- **Composição:** pombo recheado com arroz ou freekeh (trigo verde), conforme a receita da casa; normalmente assado ou grelhado após o recheio.
-- **Como pedir:** confirmar preço por unidade, tamanho e acompanhamentos antes de pedir.
-- **Onde procurar:** Al-Sahaby Lane aparece em guia recente como pista; prato, preço e menu atual não confirmados. Não tratar como oferta garantida.
-
-</article>
+{% include trip/food-card.html
+  type="dish"
+  title="Hamam mahshi (pombo recheado)"
+  eyebrow="Culinária egípcia · ocasiões especiais"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Hamam_mahshi.jpg?width=960"
+  image_alt="Hamam mahshi, pombo recheado"
+  image_caption="Foto: medea_material, Wikimedia Commons, CC BY 2.0 — <a href='https://commons.wikimedia.org/wiki/File:Hamam_mahshi.jpg'>origem e licença</a>."
+  lead="Prato tradicional de ocasiões especiais, também encontrado em restaurantes de culinária egípcia."
+  fact1_icon="/assets/icons/utensils.svg"
+  fact1_label="Perfil"
+  fact1_value="Pombo recheado"
+  fact2_icon="/assets/icons/clock.svg"
+  fact2_label="Quando comer"
+  fact2_value="Refeição principal · ocasião especial"
+  fact3_icon="/assets/icons/map-pin.svg"
+  fact3_label="Relação com o destino"
+  fact3_value="Culinária egípcia"
+  detail1_title="Composição"
+  detail1_text="Pombo recheado com arroz ou freekeh (trigo verde), conforme a receita da casa; normalmente assado ou grelhado após o recheio."
+  detail2_title="Como pedir"
+  detail2_text="Confirmar preço por unidade, tamanho e acompanhamentos antes de pedir."
+  where_title="Onde procurar"
+  where_text="Al-Sahaby Lane aparece em guia recente como pista; prato, preço e menu atual não confirmados. Não tratar como oferta garantida."
+%}
 
 <h4 class="experience-region" id="gastronomia-aswan">Aswan</h4>
 
-<article class="experience-card" markdown="1">
+{% include trip/food-card.html
+  type="dish"
+  title="Culinária núbia, guisados e pão gourrasa"
+  eyebrow="Culinária regional · Aswan"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil%2C_Arti_ka_Hotel_%26_Restaurant%2C_Aswan_at_7_September_2021.jpg?width=960"
+  image_alt="Café da manhã servido em restaurante da vila núbia de Gharb Soheil"
+  image_caption="Foto: Same7.sabry, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil,_Arti_ka_Hotel_%26_Restaurant,_Aswan_at_7_September_2021.jpg'>origem e licença</a>. Registro feito no Arti ka Hotel & Restaurant em 2021; não é fotografia do Nubian Dreams nem prova de seu menu."
+  lead="A culinária núbia reflete tradições comunitárias do sul do Egito e do vale do Nilo; não há um prato único que represente toda a região."
+  fact1_icon="/assets/icons/utensils.svg"
+  fact1_label="Perfil"
+  fact1_value="Guisados, arroz, legumes e pães"
+  fact2_icon="/assets/icons/clock.svg"
+  fact2_label="Experiência"
+  fact2_value="Refeição durante visita à vila"
+  fact3_icon="/assets/icons/map-pin.svg"
+  fact3_label="Relação com o destino"
+  fact3_value="Culinária núbia · Aswan"
+  detail1_title="Composição"
+  detail1_text="Receitas variam e podem incluir ensopados, arroz, legumes, carnes, molhos e pães locais como gourrasa."
+  detail2_title="Experiência respeitosa"
+  detail2_text="Combinar a refeição com visita contratada com anfitriões locais; não fotografar moradores sem consentimento."
+  where_title="Onde experimentar"
+  where_text="Nubian Dreams Restaurant & Café, na Ilha Elefantina, ou Kush Nubian Restaurant, também na ilha. A culinária núbia/egípcia é indicada por listagens; pratos individuais e menu atual não confirmados."
+%}
 
-##### Culinária núbia, guisados e pão gourrasa
-![Café da manhã servido em restaurante da vila núbia de Gharb Soheil](https://commons.wikimedia.org/wiki/Special:FilePath/Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil%2C_Arti_ka_Hotel_%26_Restaurant%2C_Aswan_at_7_September_2021.jpg?width=960)
-
-<small>Foto: Same7.sabry, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil,_Arti_ka_Hotel_%26_Restaurant,_Aswan_at_7_September_2021.jpg). Registro feito no Arti ka Hotel & Restaurant, Gharb Soheil, em 2021; é referência de culinária regional, não fotografia do Nubian Dreams nem prova de seu menu.</small>
-- **Relação e contexto:** a culinária núbia reflete tradições comunitárias do sul do Egito e do vale do Nilo, com receitas familiares e ingredientes locais. Não há um prato único que represente toda a região.
-- **Composição:** receitas variam e podem incluir ensopados, arroz, legumes, carnes, molhos e pães locais como gourrasa.
-- **Experiência:** combinar a refeição com visita respeitosa à vila, contratada com anfitriões locais; não fotografar moradores sem consentimento.
-- **Onde experimentar:** **Nubian Dreams Restaurant & Café**, na Ilha Elefantina, próximo à balsa pública, ou **Kush Nubian Restaurant**, também na ilha. A culinária núbia/egípcia é indicada por listagens; pratos individuais e menu atual não confirmados.
-
-</article>
-
-<article class="experience-card" markdown="1">
-
-##### Karkadeh (كركديه)
-![Chá de karkadeh (hibisco)](https://commons.wikimedia.org/wiki/Special:FilePath/Karkade_tea_202406.jpg?width=960)
-
-<small>Foto: Steven Sun, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Karkade_tea_202406.jpg).</small>
-- **Relação e contexto:** infusão muito difundida no Egito, frequentemente associada à hospitalidade e servida quente ou fria.
-- **Composição:** hibisco seco em infusão; pode vir adoçado. Perguntar se é preparado na hora e se contém açúcar.
-- **Onde procurar:** cafés e restaurantes núbios em Aswan; oferta específica a confirmar.
-
-</article>
+{% include trip/food-card.html
+  type="dish"
+  title="Karkadeh (كركديه)"
+  eyebrow="Bebida tradicional · Aswan e Egito"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Karkade_tea_202406.jpg?width=960"
+  image_alt="Chá de karkadeh (hibisco)"
+  image_caption="Foto: Steven Sun, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Karkade_tea_202406.jpg'>origem e licença</a>."
+  lead="Infusão muito difundida no Egito, frequentemente associada à hospitalidade e servida quente ou fria."
+  fact1_icon="/assets/icons/utensils.svg"
+  fact1_label="Perfil"
+  fact1_value="Infusão de hibisco"
+  fact2_icon="/assets/icons/clock.svg"
+  fact2_label="Quando consumir"
+  fact2_value="Quente ou fria · qualquer horário"
+  fact3_icon="/assets/icons/map-pin.svg"
+  fact3_label="Relação com o destino"
+  fact3_value="Bebida tradicional egípcia"
+  detail1_title="Composição"
+  detail1_text="Hibisco seco em infusão; pode vir adoçado."
+  detail2_title="Como pedir"
+  detail2_text="Perguntar se é preparado na hora e se contém açúcar."
+  where_title="Onde procurar"
+  where_text="Cafés e restaurantes núbios em Aswan; oferta específica a confirmar."
+%}
 
 <h4 class="experience-region" id="restaurantes">Restaurantes para conhecer</h4>
 
