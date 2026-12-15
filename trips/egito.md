@@ -778,7 +778,7 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   tag="Imperdível"
   image="https://commons.wikimedia.org/wiki/Special:FilePath/Egyptian_Koshari.jpg?width=1200"
   image_alt="Koshari egípcio"
-  image_caption="Foto: Basma, Wikimedia Commons, CC BY-SA 4.0 — <a href=\"https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">origem e licença</a>."
+  image_caption="Foto: Basma, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg' target='_blank' rel='noopener noreferrer'>origem e licença</a>."
   lead="Uma refeição urbana substancial que combina grãos, massa, molho de tomate e cebola crocante — um dos pratos mais reconhecíveis do Egito moderno."
   fact1_label="Perfil"
   fact1_value="Prato principal"
@@ -791,7 +791,7 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   detail2_title="Como pedir"
   detail2_text="Pergunte o tamanho da porção e se o molho picante é servido separadamente. É uma refeição substancial."
   where_title="Onde experimentar"
-  where_text="<strong>Koshary Abou Tarek</strong>, 16 Maarouf St., esquina com Champollion, Downtown Cairo. O koshari é a especialidade associada ao restaurante; menu completo e preços atuais não encontrados. <a href=\"https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304\">Endereço e perfil</a> · <a href=\"https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/\">História do restaurante</a>."
+  where_text="<strong>Koshary Abou Tarek</strong>, 16 Maarouf St., esquina com Champollion, Downtown Cairo. O koshari é a especialidade associada ao restaurante; menu completo e preços atuais não encontrados. <a href='https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304'>Endereço e perfil</a> · <a href='https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/'>História do restaurante</a>."
   caution_label="Atenção alimentar"
   caution="Contém trigo/glúten na massa; ingredientes e preparo podem variar. Confirmar composição, molhos e risco de contaminação cruzada diretamente com o estabelecimento."
 %}
@@ -874,7 +874,7 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   tag_style="status"
   image="https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_Gaspa_-_Cairo%2C_Abou_Tarek_restourant.jpg?width=1200"
   image_alt="Fachada do Koshary Abou Tarek, registro de 2007"
-  image_caption="Foto de arquivo: Francesco Gasparetti, Wikimedia Commons, CC BY 2.0 — <a href=\"https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Cairo,_Abou_Tarek_restourant.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">origem e licença</a>. Registro de 2007; não representa necessariamente a fachada atual."
+  image_caption="Foto de arquivo: Francesco Gasparetti, Wikimedia Commons, CC BY 2.0 — <a href='https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Cairo,_Abou_Tarek_restourant.jpg' target='_blank' rel='noopener noreferrer'>origem e licença</a>. Registro de 2007; não representa necessariamente a fachada atual."
   lead="Casa conhecida pelo koshari, no centro do Cairo. A imagem é histórica e serve apenas como referência documental do estabelecimento."
   fact1_label="Especialidade associada"
   fact1_value="Koshari"
@@ -886,7 +886,7 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   detail1_text="O koshari é associado diretamente ao restaurante por fontes recentes. Menu completo, preço atual e horários não confirmados em fonte primária."
   detail2_title="Antes de ir"
   detail2_text="Confirmar horário, preço, formas de pagamento, acessibilidade e condições atuais diretamente com o estabelecimento."
-  links="<a href=\"https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304\">Endereço e perfil comercial</a> · <a href=\"https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/\">História do restaurante</a> · <a href=\"https://viajar.elperiodico.com/planes/mejores-restaurantes-egipto-vistas-guiza\">Fotografia editorial mais recente para consulta</a> — não incorporada por licença não identificada."
+  links="<a href='https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304'>Endereço e perfil comercial</a> · <a href='https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/'>História do restaurante</a> · <a href='https://viajar.elperiodico.com/planes/mejores-restaurantes-egipto-vistas-guiza'>Fotografia editorial mais recente para consulta</a> — não incorporada por licença não identificada."
 %}
 
 <article class="experience-card" markdown="1">
