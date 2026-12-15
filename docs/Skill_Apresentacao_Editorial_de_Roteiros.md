@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 4.4
+**Versão:** 4.5
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -361,3 +361,16 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - Abaixo do valor, usar nota curta para última entrada, divergência relevante ou necessidade de reconfirmação. Não tentar colocar fontes extensas no indicador; mantê-las no painel de detalhamento.
 - O indicador-resumo não substitui o bloco “Horário de funcionamento”, que mantém fontes, data da consulta, última entrada, exceções e divergências.
 - O indicador Funcionamento deve ocupar uma célula comum da mesma grade responsiva dos demais indicadores, sem linha exclusiva ou largura total. A grade distribui os cinco cartões conforme o espaço disponível; manter largura e hierarquia visual equivalentes, sem comprimir o conteúdo.
+
+
+## 2.5 Cards de cidades-base: noites e perfil da cidade
+
+- Cada card de cidade-base deve apresentar a quantidade de noites no canto superior esquerdo e um ícone representativo no canto superior direito.
+- O ícone representa a **função predominante da base dentro daquele roteiro**, não o meio de transporte usado para chegar ou sair dela. Exemplos: patrimônio histórico/arqueológico, natureza e rio, praia, metrópole ou conexão.
+- O perfil deve ser definido no front matter de cada roteiro, junto ao item correspondente de `trip_bases`, por meio de `icon` e, quando necessário, `icon_label`. Não inferir o perfil apenas pelo nome da cidade.
+- Usar um conjunto pequeno e consistente de símbolos, com significado claro e sem repetir ícones diferentes para a mesma função sem necessidade. Se uma cidade tiver vários atributos, escolher o que melhor explica sua função como base naquele roteiro.
+- A cidade repetida por motivo operacional pode receber ícone diferente quando sua função no percurso mudar (por exemplo, base turística na chegada e pernoite de conexão no retorno).
+- O ícone deve ter dimensão contida, fundo discreto e alinhamento no topo à direita. Não competir com o nome da cidade nem com a quantidade de noites.
+- Manter o nome da cidade como título principal e a descrição da função como texto de apoio. Não substituir texto por ícone e não depender apenas da cor ou do símbolo para comunicar significado.
+- O meio de transporte e a duração dos deslocamentos pertencem à representação do percurso entre as bases, não ao ícone do card. Não inserir meio de transporte no card sem que o dado esteja ligado a um deslocamento específico e validado.
+- O piloto inicial é o roteiro do Egito. Validar legibilidade, consistência e responsividade em desktop e celular antes de aplicar o padrão aos demais roteiros.
