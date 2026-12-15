@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 1.3  
+**Versão:** 1.4  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -213,7 +213,7 @@ O catálogo deve permitir reconhecer rapidamente o prato ou estabelecimento e de
 - Cabeçalho com nome local, tradução/transliteração quando útil, classificação de relevância e etiqueta curta de tipo/relação com o destino.
 - Uma única fotografia representativa, com texto alternativo, autoria, licença e link da origem. A imagem deve representar o prato descrito; não usar foto genérica como prova de receita ou oferta.
 - Uma frase de apresentação sensorial/cultural, sem repetir o histórico completo.
-- Indicadores compactos para tipo, momento de consumo e relação com a cidade/região, somente quando sustentados. Cada indicador deve incluir ícone SVG discreto e rótulo textual; usar a mesma linguagem visual das atrações. O selo de relevância deve seguir a escala cromática compartilhada: Imperdível em terracota, Recomendada em azul-petróleo e Complementar em cinza. Etiquetas de estado de confirmação de restaurantes permanecem distintas da prioridade editorial.
+- Indicadores compactos para tipo, momento de consumo e relação com a cidade/região, somente quando sustentados. Cada indicador deve incluir rótulo textual e ícone SVG de 24px à direita. Aplicar o padrão compartilhado com atrações: fundo `var(--atlas-card)`, borda `var(--atlas-accent)`, raio de 12px e padding vertical de `.65rem`, sem altura mínima artificial. Os títulos dos blocos de detalhamento usam fonte sem serifa, caixa alta, peso semibold, cor secundária e divisor inferior discreto, seguindo o mesmo padrão das atrações. O selo de relevância segue a escala cromática compartilhada: Imperdível em terracota, Recomendada em azul-petróleo e Complementar em cinza. Etiquetas de estado de confirmação de restaurantes permanecem distintas da prioridade editorial.
 - Dois ou três blocos curtos: composição central e variações; como pedir/consumir; onde experimentar.
 - Alertas alimentares visíveis e proporcionais à evidência. Ingredientes tradicionais não substituem a confirmação da receita servida.
 - Origem, preparo, ocasião, sazonalidade, alergênicos, restrições, preço e fontes permanecem acessíveis, mas não devem ser despejados todos no primeiro nível visual.
@@ -252,3 +252,8 @@ O catálogo deve permitir reconhecer rapidamente o prato ou estabelecimento e de
 
 - Posicionar os ícones SVG à direita dos rótulos, como nas fichas de atrações; manter os rótulos à esquerda e os valores abaixo.
 - Reutilizar o mesmo tratamento visual dos painéis de indicadores das atrações: fundo `var(--atlas-card)`, borda `var(--atlas-accent)`, raio de 12px e espaçamento equivalente. Preservar a composição clean da ficha gastronômica.
+
+
+### Consistência dos componentes visuais
+
+As regras comuns de indicadores e títulos de detalhamento são definidas pela [Skill de Apresentação Editorial de Roteiros](./Skill_Apresentacao_Editorial_de_Roteiros.md), seção 1.4. Esta Skill mantém a autoridade sobre conteúdo e pesquisa gastronômica; a Skill editorial define o tratamento visual compartilhado. Não introduzir altura mínima nos indicadores nem restaurar títulos verdes/serifados nos blocos de detalhamento.
