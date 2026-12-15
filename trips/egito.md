@@ -771,17 +771,46 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 
 <h4 class="experience-region" id="gastronomia-cairo-gize">Cairo/Gizé</h4>
 
-<article class="experience-card" markdown="1">
+<article class="food-card food-card--dish" markdown="1">
 
-##### Koshari (كشري)
-![Koshari egípcio](https://commons.wikimedia.org/wiki/Special:FilePath/Egyptian_Koshari.jpg?width=960)
+<header class="food-card__header">
+  <div>
+    <p class="food-card__eyebrow">Culinária nacional · comida urbana</p>
+    ##### Koshari (كشري)
+  </div>
+  <span class="food-card__tag">Imperdível</span>
+</header>
 
-<small>Foto: Basma, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg).</small>
+<figure class="food-card__photo">
+  ![Koshari egípcio](https://commons.wikimedia.org/wiki/Special:FilePath/Egyptian_Koshari.jpg?width=1200)
+  <figcaption>Foto: Basma, Wikimedia Commons, CC BY-SA 4.0 — [origem e licença](https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg).</figcaption>
+</figure>
 
-- **Relação e contexto:** comida urbana popular, associada à cozinha cotidiana e à combinação de ingredientes acessíveis; tornou-se um dos pratos mais reconhecíveis do Egito moderno.
-- **Composição:** arroz, lentilhas, massa, grão-de-bico, molho de tomate, cebola frita e tempero de alho/vinagre; receitas variam. O molho picante pode ser servido à parte.
-- **Como pedir:** perguntar o tamanho da porção e se o molho picante vem separado; é uma refeição substancial.
-- **Onde experimentar:** **Koshary Abou Tarek**, 16 Maarouf St., esquina com Champollion, Downtown Cairo. Koshari é a especialidade associada ao restaurante; menu completo e preços atuais não encontrados. [Endereço e perfil](https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304) · [história do restaurante](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/).
+<p class="food-card__lead">Uma refeição urbana substancial que combina grãos, massa, molho de tomate e cebola crocante — um dos pratos mais reconhecíveis do Egito moderno.</p>
+
+<div class="food-card__facts">
+  <div><span>Perfil</span><strong>Prato principal</strong></div>
+  <div><span>Quando comer</span><strong>Almoço ou jantar</strong></div>
+  <div><span>Relação com o destino</span><strong>Culinária nacional</strong></div>
+</div>
+
+<div class="food-card__details">
+  <section>
+    <h6>O que leva</h6>
+    Arroz, lentilhas, massa, grão-de-bico, molho de tomate, cebola frita e tempero de alho e vinagre. As receitas variam; o molho picante pode vir à parte.
+  </section>
+  <section>
+    <h6>Como pedir</h6>
+    Pergunte o tamanho da porção e se o molho picante é servido separadamente. É uma refeição substancial.
+  </section>
+</div>
+
+<div class="food-card__where">
+  <strong>Onde experimentar</strong>
+  **Koshary Abou Tarek**, 16 Maarouf St., esquina com Champollion, Downtown Cairo. O koshari é a especialidade associada ao restaurante; menu completo e preços atuais não encontrados. [Endereço e perfil](https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304) · [História do restaurante](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/).
+</div>
+
+<p class="food-card__caution"><strong>Atenção alimentar:</strong> contém trigo/glúten na massa; ingredientes e preparo podem variar. Confirmar composição, molhos e risco de contaminação cruzada diretamente com o estabelecimento.</p>
 
 </article>
 
@@ -855,16 +884,43 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
 
 <h4 class="experience-region" id="restaurantes">Restaurantes para conhecer</h4>
 
-<article class="experience-card" markdown="1">
+<article class="food-card food-card--restaurant" markdown="1">
 
-##### Koshary Abou Tarek — Cairo
-![Fachada do Koshary Abou Tarek, registro de 2007](https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_Gaspa_-_Cairo%2C_Abou_Tarek_restourant.jpg?width=960)
+<header class="food-card__header">
+  <div>
+    <p class="food-card__eyebrow">Restaurante · Downtown Cairo</p>
+    ##### Koshary Abou Tarek
+  </div>
+  <span class="food-card__tag food-card__tag--status">Oferta associada</span>
+</header>
 
-<small>Foto de arquivo: Francesco Gasparetti, Wikimedia Commons, CC BY 2.0 — [origem](https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Cairo,_Abou_Tarek_restourant.jpg). Imagem de 2007; não representa necessariamente a fachada atual.</small>
-- **Tipo/endereço:** restaurante especializado em koshari; 16 Maarouf St., esquina com Champollion St., Downtown Cairo.
-- **Menu:** koshari associado diretamente ao restaurante por fontes recentes; menu completo, preço atual e horários não confirmados em fonte primária.
-- **Pagamento/reserva/acessibilidade:** não encontrados em fonte primária confiável; confirmar diretamente.
-- **Imagem adicional:** [consultar fotografia editorial mais recente da fachada](https://viajar.elperiodico.com/planes/mejores-restaurantes-egipto-vistas-guiza-114259163); não incorporada porque a licença de reutilização não está identificada.
+<figure class="food-card__photo">
+  ![Fachada do Koshary Abou Tarek, registro de 2007](https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_Gaspa_-_Cairo%2C_Abou_Tarek_restourant.jpg?width=1200)
+  <figcaption>Foto de arquivo: Francesco Gasparetti, Wikimedia Commons, CC BY 2.0 — [origem e licença](https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Cairo,_Abou_Tarek_restourant.jpg). Registro de 2007; não representa necessariamente a fachada atual.</figcaption>
+</figure>
+
+<p class="food-card__lead">Casa conhecida pelo koshari, no centro do Cairo. A imagem é histórica e serve apenas como referência documental do estabelecimento.</p>
+
+<div class="food-card__facts">
+  <div><span>Especialidade associada</span><strong>Koshari</strong></div>
+  <div><span>Endereço</span><strong>16 Maarouf St., esquina com Champollion St.</strong></div>
+  <div><span>Área</span><strong>Downtown Cairo</strong></div>
+</div>
+
+<div class="food-card__details">
+  <section>
+    <h6>Oferta e menu</h6>
+    O koshari é associado diretamente ao restaurante por fontes recentes. Menu completo, preço atual e horários não confirmados em fonte primária.
+  </section>
+  <section>
+    <h6>Antes de ir</h6>
+    Confirmar horário, preço, formas de pagamento, acessibilidade e condições atuais diretamente com o estabelecimento.
+  </section>
+</div>
+
+<div class="food-card__links">
+  [Endereço e perfil comercial](https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304) · [História do restaurante](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/) · [Fotografia editorial mais recente para consulta](https://viajar.elperiodico.com/planes/mejores-restaurantes-egipto-vistas-guiza) — não incorporada por licença não identificada.
+</div>
 
 </article>
 
