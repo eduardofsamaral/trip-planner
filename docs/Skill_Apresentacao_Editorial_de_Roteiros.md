@@ -374,3 +374,14 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - Manter o nome da cidade como título principal e a descrição da função como texto de apoio. Não substituir texto por ícone e não depender apenas da cor ou do símbolo para comunicar significado.
 - O meio de transporte e a duração dos deslocamentos pertencem à representação do percurso entre as bases, não ao ícone do card. Não inserir meio de transporte no card sem que o dado esteja ligado a um deslocamento específico e validado.
 - O piloto inicial é o roteiro do Egito. Validar legibilidade, consistência e responsividade em desktop e celular antes de aplicar o padrão aos demais roteiros.
+
+## 2.6 Conectores de transporte entre cidades-base
+
+- Quando houver deslocamentos entre cidades-base, apresentá-los como conectores visuais **entre** os cards, nunca como atributo da cidade de origem ou destino.
+- Os conectores devem seguir a ordem real de `trip_bases`. Cada item de `trip_transfers` representa exclusivamente o trecho entre uma base e a próxima; não criar conector após a última base.
+- Definir os dados no front matter do roteiro: `icon`, `icon_label`, `label`, `detail` e, quando pertinente, `status`. O ícone deve ter rótulo acessível e nunca ser a única forma de identificar o transporte.
+- O texto deve identificar origem e destino e distinguir o meio previsto, alternativas em avaliação e operação ainda não confirmada. Usar estados claros como “Previsto · a confirmar” ou “Em avaliação”; não apresentar estimativa de duração, frequência ou custo sem pesquisa verificável.
+- Um meio de transporte previsto no desenho da rota não equivale a passagem comprada ou operação confirmada. Não usar linguagem de reserva ou confirmação sem evidência.
+- Em desktop, alinhar os conectores entre os cards em uma sequência horizontal, com hierarquia visual menor que a das cidades-base. Em telas estreitas, reorganizar cada conector abaixo da respectiva cidade de origem, sem comprimir textos ou perder a ordem.
+- Se um roteiro não tiver dados estruturados de transporte, manter a apresentação atual dos cards sem conectores vazios.
+- O piloto inicial é o roteiro do Egito. Validar a sequência, os estados de confirmação, a leitura em desktop e a disposição mobile antes de aplicar o padrão aos demais roteiros.
