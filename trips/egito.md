@@ -881,10 +881,10 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   image_alt="Fachada do Koshary Abou Tarek, registro de 2007"
   image_caption="Foto de arquivo: Francesco Gasparetti, Wikimedia Commons, CC BY 2.0 — <a href='https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Cairo,_Abou_Tarek_restourant.jpg' target='_blank' rel='noopener noreferrer'>origem e licença</a>. Registro de 2007; não representa necessariamente a fachada atual."
   lead="Casa conhecida pelo koshari, no centro do Cairo. A imagem é histórica e serve apenas como referência documental do estabelecimento."
-  fact1_icon="utensils.svg"
+  fact1_icon="/assets/icons/utensils.svg"
   fact1_label="Especialidade associada"
   fact1_value="Koshari"
-  fact2_icon="map-pin.svg"
+  fact2_icon="/assets/icons/map-pin.svg"
   fact2_label="Localização"
   fact2_value="16 Maarouf St., esquina com Champollion St. · Downtown Cairo"
   detail1_title="Oferta e menu"
@@ -894,25 +894,45 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   links="<a href='https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304'>Endereço e perfil comercial</a> · <a href='https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/'>História do restaurante</a> · <a href='https://viajar.elperiodico.com/planes/mejores-restaurantes-egipto-vistas-guiza'>Fotografia editorial mais recente para consulta</a> — não incorporada por licença não identificada."
 %}
 
-<article class="experience-card" markdown="1">
+{% include trip/food-card.html
+  type="restaurant"
+  title="Sofra Restaurant & Café"
+  eyebrow="Restaurante · centro de Luxor"
+  tag="Culinária egípcia indicada"
+  tag_style="status"
+  lead="Casa tradicional no centro de Luxor, indicada como opção de culinária egípcia. Pratos específicos ainda precisam de confirmação."
+  fact1_icon="/assets/icons/utensils.svg"
+  fact1_label="Especialidade associada"
+  fact1_value="Culinária egípcia"
+  fact2_icon="/assets/icons/map-pin.svg"
+  fact2_label="Localização"
+  fact2_value="Centro de Luxor · endereço exato a confirmar"
+  detail1_title="Oferta e menu"
+  detail1_text="Listagens indicam perfil de cozinha egípcia; pratos específicos, menu e preços atuais não confirmados."
+  detail2_title="Antes de ir"
+  detail2_text="Confirmar endereço, horário, preço, pagamento, reserva e acessibilidade diretamente com o restaurante."
+  links="<a href='https://www.instahop.com/hops/sofra/'>Consultar imagem externa da entrada</a> — não incorporada por licença não identificada."
+%}
 
-##### Sofra Restaurant & Café — Luxor
-- **Tipo/localização:** restaurante de cozinha egípcia em casa tradicional no centro de Luxor; endereço exato a confirmar no mapa.
-- **Menu:** perfil de cozinha egípcia indicado em listagens; pratos específicos e preços atuais não confirmados.
-- **Pagamento/reserva/horários:** confirmar diretamente.
-- **Imagem:** [consultar imagem da entrada](https://www.instahop.com/hops/sofra/). Não incorporada porque a licença não está clara.
-
-</article>
-
-<article class="experience-card" markdown="1">
-
-##### Nubian Dreams Restaurant & Café — Aswan
-- **Tipo/localização:** restaurante/café egípcio-núbio na Ilha Elefantina, perto da balsa pública.
-- **Menu:** perfil núbio/egípcio indicado por listagens e relatos; pratos individuais e preços não confirmados.
-- **Pagamento/horários:** não encontrados em fonte primária; confirmar última balsa e retorno antes de atravessar.
-- **Imagem:** [consultar galeria de fotos](https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html). Não incorporada por direitos de reutilização não identificados.
-
-</article>
+{% include trip/food-card.html
+  type="restaurant"
+  title="Nubian Dreams Restaurant & Café"
+  eyebrow="Restaurante · Ilha Elefantina, Aswan"
+  tag="Culinária núbia indicada"
+  tag_style="status"
+  lead="Restaurante/café de perfil egípcio-núbio na Ilha Elefantina, próximo à balsa pública."
+  fact1_icon="/assets/icons/utensils.svg"
+  fact1_label="Especialidade associada"
+  fact1_value="Culinária núbia/egípcia"
+  fact2_icon="/assets/icons/map-pin.svg"
+  fact2_label="Localização"
+  fact2_value="Ilha Elefantina, perto da balsa pública · Aswan"
+  detail1_title="Oferta e menu"
+  detail1_text="Listagens e relatos indicam culinária núbia/egípcia; pratos individuais, menu e preços não confirmados."
+  detail2_title="Antes de ir"
+  detail2_text="Confirmar horário da última balsa, retorno, preço, formas de pagamento e condições atuais diretamente."
+  links="<a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Consultar galeria externa</a> — não incorporada por direitos de reutilização não identificados."
+%}
 
 **Política visual e factual:** foi possível incorporar uma fotografia de arquivo licenciada do Abou Tarek (2007), identificada como histórica e não como fachada atual. Para Sofra e Nubian Dreams, as fotografias encontradas em diretórios, redes sociais e plataformas de avaliação não foram reproduzidas porque a licença não estava claramente aberta; links de consulta não equivalem a autorização. Fotografias de pratos não são usadas como prova de que um restaurante específico oferece aquele item.
 
