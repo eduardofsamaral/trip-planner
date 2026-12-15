@@ -1050,12 +1050,6 @@ A diferença estimada é pequena diante da incerteza das tarifas futuras e da so
 
 Guardar os números offline e nos telefones dos dois viajantes. Em emergência, acionar primeiro o serviço local adequado, depois o seguro e a Embaixada quando houver necessidade consular. Reconfirmar números e canais antes do embarque.
 
-### Emergências
-- Polícia: 122
-- Ambulância: 123
-- Polícia turística: 126
-
-Confirmar números e avisos oficiais antes da partida. Evitar áreas de fronteira e locais sob alertas oficiais.
 
 ### 18. Fontes consultadas e itens a reconfirmar
 
