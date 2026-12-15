@@ -264,7 +264,9 @@ season: "Março–abril de 2027"
 duration_nights: 13
 start_city: "Recife"
 end_city: "Recife"
----## Visão geral da viagem
+---
+
+## Visão geral da viagem
 
 ## Bloco A — Decidir se vale a pena
 
@@ -363,9 +365,7 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 
 **Variante com pernoite em Abu Simbel (não aprovada):** substituir uma das quatro noites de Aswan por uma noite em Abu Simbel, mantendo 13 noites. Essa variante exige pesquisa própria de unidade, transfer, alimentação, disponibilidade e custo, e não integra o roteiro nem o orçamento-base.
 
-### Comparação global e estratégia de hospedagem
-
-#### 7.5 Comparação final e estratégia de hospedagem
+### 7.5 Comparação final e estratégia de hospedagem
 
 ##### 7.5.1 Comparação global e distribuição do orçamento
 
@@ -403,8 +403,6 @@ Antes de classificar qualquer propriedade como recomendada, registrar para a mes
 
 **Pendências:** cotar propriedades com datas finais; comparar unidades equivalentes; calcular percursos porta a porta a partir dos endereços exatos; confirmar transfer e pick-up de Abu Simbel; reconciliar custos por base. Nenhuma hospedagem foi aprovada ou reservada.
 
-### Bate-voltas e excursões — visão consolidada
-
 ### 8. Bate-voltas por cidade-base
 Os tempos são estimativas por sentido, da hospedagem até a entrada/área de visita, e variam com trânsito, pontos de controle, permissões locais e operador contratado. No Egito, confirmar a operação e as instruções de segurança imediatamente antes de cada excursão.
 
@@ -435,13 +433,11 @@ Os tempos são estimativas por sentido, da hospedagem até a entrada/área de vi
 
 Com Cairo/Gizé e Luxor apenas, reservar aproximadamente 10–13 dias incluindo voos, conforme a malha aérea. Aswan e Abu Simbel são a extensão prioritária caso se queira aprofundar a experiência egípcia.
 
-<!-- PUBLIC:START -->
-
 ### Ingressos e custos de referência
 
 <section class="ticket-reference" markdown="1">
 
-#### Ingressos e custos de referência
+#### Tarifas por local
 
 <p class="ticket-reference__intro">Tarifas publicadas pelo Ministério do Turismo e Antiguidades para visitantes estrangeiros, consultadas em dezembro de 2026; sujeitas a reajustes e diferenças entre temporada de inverno/verão. A tabela oficial distingue ingresso de sítio, serviços especiais e horários. Confirmar preço e inclusões na data da visita.</p>
 
@@ -482,8 +478,6 @@ Com Cairo/Gizé e Luxor apenas, reservar aproximadamente 10–13 dias incluindo 
 </section>
 
 
-
-### Acesso e modalidades de excursão — visão comparativa
 
 ### 11. Atrações por modalidade de acesso e excursões específicas
 Classificação aplicada apenas às atrações deste roteiro: **A** — transporte público e caminhada; **B** — transporte público com conexão ou último trecho local; **C** — excursão recomendada, mas não obrigatória; **D** — serviço especializado praticamente necessário; **E** — operação sazonal, clima, reserva ou horário condicionante. A classificação não substitui a validação de horários e segurança.
