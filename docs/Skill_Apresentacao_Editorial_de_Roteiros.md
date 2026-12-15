@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 3.3  
+**Versão:** 3.4  
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -101,8 +101,9 @@ Não exibir o identificador numérico da viagem como parte do título ou da aber
 ### 2.1 Título e resumo
 
 - O título visível deve identificar o destino de forma direta, sem prefixos como “Viagem 5”. Quando o destino for suficiente, usar apenas seu nome como título principal (por exemplo, “Egito”).
-- O subtítulo deve aparecer em linha própria, com hierarquia tipográfica editorial e destaque claro, complementando o título com uma frase curta que comunique o eixo/experiência da viagem (por exemplo, “Entre as pirâmides e o Vale do Nilo”).
-- Não fundir título e subtítulo em uma única frase ou campo visual. O título identifica o destino; o subtítulo apresenta o conceito da viagem.
+- O subtítulo deve aparecer em linha própria e complementar o título com uma frase curta que comunique o eixo/experiência da viagem (por exemplo, “Entre as pirâmides e o Vale do Nilo”).
+- Título e subtítulo devem ter estilos tipográficos claramente diferentes para estabelecer hierarquia sem competição: o título é o foco dominante, em fonte serifada e corpo significativamente maior; o subtítulo usa fonte sem serifa, corpo menor, peso médio e cor mais suave. O subtítulo não deve se aproximar do título em tamanho, peso ou contraste.
+- Não fundir título e subtítulo em uma única frase ou campo visual. O título identifica o destino; o subtítulo apresenta o conceito da viagem. O resumo descritivo, quando houver, fica em terceiro nível, menor e mais discreto que o subtítulo.
 - O resumo descritivo, quando necessário, permanece como um terceiro nível, em corpo menor, explicando percurso e caráter da viagem sem repetir literalmente o subtítulo.
 - O resumo deve refletir a rota vigente e distinguir claramente extensões opcionais de etapas principais. Não inventar decisões, destinos, atrações ou experiências.
 - Região, países e estado podem aparecer como metadados discretos, sem competir com o título.
