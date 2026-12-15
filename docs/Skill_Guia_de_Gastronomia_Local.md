@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 1.9  
+**Versão:** 2.0  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -300,3 +300,12 @@ O padrão compartilhado de indicadores e títulos de detalhamento aplica-se igua
 - Para restaurantes em ilhas ou áreas com transporte limitado, relacionar o horário ao último barco/balsa ou transporte de retorno, sem presumir que o serviço funcione até o fechamento do restaurante.
 - Reconfirmar por contato direto no dia anterior ou no próprio dia, especialmente em feriados, Ramadan e períodos de baixa temporada.
 - Não publicar ficha de restaurante sem campo de funcionamento: se desconhecido, o campo deve registrar “não publicado/não confirmado” e a ação concreta para verificar.
+
+
+## Apresentação dos horários nos indicadores
+
+- Toda ficha de restaurante deve exibir **Funcionamento** como indicador na mesma faixa visual de especialidade e localização, com ícone de relógio.
+- Usar resumo compacto com dias e horário; quando houver divergência, acrescentar asterisco ou nota curta (“horário divergente — confirmar”). Quando não houver grade confiável, exibir “Não confirmado”.
+- Manter as fontes, telefones, divergências e recomendações de confirmação no painel de detalhes “Antes de ir”; o indicador não substitui essa explicação.
+- Os três indicadores (especialidade, localização e funcionamento) devem ocupar três colunas iguais em telas largas e reorganizar-se sem sobreposição em telas menores.
+- Não adicionar horário de funcionamento aos cards de pratos/bebidas: essa informação pertence à ficha do estabelecimento, não ao alimento em abstrato.
