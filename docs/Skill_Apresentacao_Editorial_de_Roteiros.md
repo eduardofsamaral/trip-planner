@@ -47,6 +47,7 @@ O layout recebe três grupos de informação, que não devem ser confundidos:
 | Conteúdo narrativo publicado | Blocos delimitados por `PUBLIC:START` e `PUBLIC:END` no corpo do Markdown | É o conteúdo editorial selecionado. Deve preservar ressalvas, fontes e informações necessárias à execução. |
 | Metadados de apresentação | Front matter editorial | Configuram título visível, resumo, estado exibido, galeria e textos de apoio. Não podem contradizer o corpo do roteiro. |
 | Dados operacionais resumidos | Planejamento estruturado e/ou front matter legado | Duração, noites, bases, rota e orçamento precisam ter origem rastreável. Até existir derivação automática, devem ser tratados como campos duplicados sujeitos a conferência. |
+| Dados de componentes editoriais | `experience_cards` no front matter do próprio roteiro | Conteúdo-fonte das fichas de atrações; renderizado por includes compartilhados, sem HTML de apresentação no corpo Markdown. |
 
 ### Campos editoriais e critérios
 
@@ -57,6 +58,7 @@ O layout recebe três grupos de informação, que não devem ser confundidos:
 - `trip_facts`: indicadores curtos com `label`, `value` e, quando necessário, `note`. Cada valor deve ter correspondência identificável no planejamento e data/base de referência quando for variável.
 - `trip_budget_note`: ressalva obrigatória quando o orçamento for estimado, histórico, incompleto ou ainda não reconciliado.
 - `trip_map`: descrição, sequência e geometria da rota. A sequência deve refletir somente o percurso representado; extensões opcionais devem ser diferenciadas e não incorporadas silenciosamente à rota principal.
+- `experience_cards`: dados estruturados das fichas de atrações, mantidos no front matter do próprio roteiro e renderizados pelo include compartilhado. Não duplicar esses dados em `_data` nem inserir HTML de card no corpo Markdown.
 - `trip_bases`: cidades efetivamente usadas como base, com noites e função. Bate-voltas, paradas de passagem e excursões não são bases.
 
 A ausência de um campo opcional deve resultar na omissão do componente correspondente, não em conteúdo inventado ou preenchimento genérico. Campos essenciais ausentes devem produzir fallback claro ou apontamento de validação, nunca inferência silenciosa.
