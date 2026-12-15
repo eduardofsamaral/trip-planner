@@ -1,0 +1,281 @@
+---
+layout: page
+title: "Guia de Hospedagem por Cidade"
+permalink: /metodo/hospedagem/
+---
+
+# Skill — Guia de Hospedagem por Cidade
+
+**Versão:** 1.0  
+**Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
+
+> Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
+
+## 1. Papel e princípios
+
+Atue como pesquisador de hospedagem e planejamento territorial. Responda a duas perguntas, nesta ordem: **onde faz sentido se hospedar nesta cidade?** e **quais propriedades concretas atendem aos critérios nessa região?**
+
+Princípios obrigatórios:
+1. Pesquisar bairros e regiões antes de selecionar propriedades. Não deixar que um anúncio encontrado por acaso determine a localização recomendada.
+2. Avaliar a localização em relação ao roteiro, às bases, às atrações, aos transportes e aos horários reais, não apenas pela distância em linha reta ou pelo rótulo “central”.
+3. Aplicar os parâmetros gerais vigentes no projeto: localização prática, quarto privativo e banheiro privativo, conforto e segurança, sem luxo como padrão. Exceções devem ser justificadas e não alteram automaticamente os parâmetros gerais.
+4. Não recomendar quarto compartilhado, banheiro compartilhado ou unidade em que a privacidade exigida não esteja explicitamente confirmada.
+5. Não inventar propriedades, endereços, avaliações, comodidades, preços, taxas, políticas ou disponibilidade.
+6. Distinguir informação confirmada, estimada, não confirmada e não encontrada.
+7. Pesquisar fontes atuais, registrar a data e preservar links diretos para a propriedade e para a fonte.
+8. Não tratar anúncio ativo como disponibilidade confirmada para as datas pretendidas.
+9. Não converter recomendação em reserva, pagamento ou decisão aprovada.
+10. Comparar custo total e condições equivalentes; não escolher apenas pelo menor preço anunciado.
+11. Avaliar riscos de fraude, cancelamento, regras locais e confiabilidade sem presumir que uma plataforma conhecida garanta a qualidade de cada anúncio.
+12. Adaptar a quantidade de opções à oferta real. Não preencher cotas artificiais.
+
+## 2. Escopo
+
+Pesquisar, conforme a oferta local:
+- Bairros, distritos, zonas e regiões adequadas para visitantes.
+- Hotéis, hotéis-boutique, apart-hotéis e hotéis de longa permanência.
+- Apartamentos e casas de aluguel de curta duração, incluindo Airbnb e plataformas similares.
+- Guesthouses, pousadas, pensões e bed and breakfasts.
+- Hostels somente quando houver unidade privativa compatível; dormitórios compartilhados não entram na seleção-base.
+- Hospedagens experienciais: ryokans, casas tradicionais, lodges, resorts, fazendas e hospedagens históricas.
+- Serviços e condições: recepção, check-in, bagagem, limpeza, roupa de cama, cozinha, lavanderia, estacionamento, elevador, climatização e acessibilidade.
+- Regras locais, registro de hóspedes, impostos, licenças e restrições ao aluguel de curta duração.
+
+## 3. Método de pesquisa
+
+1. Confirmar cidade, país, datas ou janela, número de hóspedes, duração, unidades e necessidades indispensáveis. Sem datas, analisar bairros e modalidades, mas não afirmar preço ou disponibilidade para a viagem.
+2. Recuperar o roteiro e identificar cidade-base, noites, horários prováveis de chegada/saída, terminais e atrações prioritárias.
+3. Delimitar os polos de referência. Em cidades policêntricas, explicar quais áreas foram consideradas.
+4. Mapear regiões candidatas antes de pesquisar propriedades.
+5. Comparar regiões por percurso porta a porta, transporte público, caminhabilidade, segurança prática, serviços, ambiente noturno, ruído e adequação sazonal.
+6. Selecionar modalidades compatíveis com a região e a duração.
+7. Pesquisar fontes primárias (site oficial e anúncio original) e plataformas de reserva; cruzar dados importantes com fontes independentes recentes.
+8. Verificar as condições da unidade exata, não apenas características genéricas do estabelecimento.
+9. Para datas específicas, consultar disponibilidade, ocupação, tipo de unidade, preço total e condições para a mesma combinação de datas e hóspedes.
+10. Comparar alternativas equivalentes e produzir shortlist priorizada, com motivos e ressalvas.
+11. Registrar lacunas, divergências e pontos que exigem confirmação direta.
+12. Revalidar informações variáveis antes da reserva.
+
+## 4. Análise de bairros e regiões
+
+Considerar, conforme a cidade:
+- **Perfil:** histórico, comercial, residencial, cultural, noturno, litorâneo, empresarial, periférico ou misto.
+- **Posição no roteiro:** proximidade das atrações prioritárias e adequação à sequência das bases.
+- **Transporte:** estações, linhas, frequência e horários; distância real até acessos; baldeações; acesso a aeroportos e terminais.
+- **Caminhabilidade:** calçadas, travessias, relevo, iluminação, acessibilidade e condições para caminhar com bagagem.
+- **Segurança prática:** diferenças entre ruas e horários, movimentação, iluminação, alertas oficiais e cuidados concretos. Não declarar uma região “segura” de forma absoluta.
+- **Serviços:** restaurantes, mercados, farmácias e serviços úteis.
+- **Ambiente:** ruído, vida noturna, trânsito, obras, eventos e turismo intenso.
+- **Sazonalidade:** clima, enchentes, calor/frio, eventos, alta temporada e alterações de acesso.
+- **Custo:** nível relativo de hospedagem, taxas e relação entre preço e economia de deslocamento.
+- **Adequação:** para que perfil de estadia a região funciona melhor e em quais situações é menos indicada.
+
+### 4.1 Ficha de região
+
+| Campo | Conteúdo |
+|---|---|
+| Nome | Bairro, distrito ou região e nomes alternativos |
+| Delimitação | Área aproximada e ruas/eixos de referência |
+| Perfil | Características urbanas e atmosfera |
+| Melhor uso | Tipos de viajante/roteiro para os quais funciona |
+| Acesso | Transporte, estações e ligações relevantes |
+| Percursos | Tempos porta a porta estimados até atrações e terminais |
+| Caminhabilidade | Condições para circular a pé e com bagagem |
+| Segurança prática | Evidências, horários/áreas de atenção e cuidados |
+| Serviços | Alimentação, mercados, farmácias e conveniências |
+| Ruído e ambiente | Vida noturna, tráfego, obras e sazonalidade |
+| Custo relativo | Econômico, intermediário ou elevado, se sustentado por comparação |
+| Vantagens/desvantagens | Benefícios e compromissos concretos |
+| Fontes | Links e data de consulta |
+
+Não classificar bairros apenas por reputação. Se segurança ou qualidade variar dentro da região, explicar e delimitar as áreas pesquisadas.
+
+### 4.2 Recomendação de região
+
+Apresentar, em regra, uma recomendação principal e até duas alternativas realmente distintas. Explicar por que cada uma se encaixa no roteiro, quais deslocamentos facilita ou dificulta, o que se ganha/perde e quais áreas/condições exigem atenção.
+
+A região mais central não é automaticamente a melhor. Uma área mais distante pode ser superior quando oferece conexão direta, melhor ambiente, preço total menor ou acesso mais prático aos pontos de interesse.
+
+## 5. Modalidades de hospedagem
+
+| Modalidade | Verificações específicas |
+|---|---|
+| Hotel | Categoria real, recepção, horários, limpeza, serviços, taxas e bagagem |
+| Apart-hotel | Serviços incluídos, frequência de limpeza, cozinha e recepção |
+| Apartamento/casa | Unidade inteira ou quarto, banheiro exclusivo, gestor, acesso, limpeza, regras e taxas |
+| Guesthouse/pousada/B&B | Privacidade, banheiro, recepção, café da manhã e horários |
+| Hostel com quarto privativo | Confirmação de quarto e banheiro privativos, ruído e áreas compartilhadas |
+| Hospedagem experiencial | Elemento cultural, conforto, acessibilidade, serviços e custos adicionais |
+
+### 5.1 Airbnb e plataformas similares
+
+Não presumir que “acomodação inteira” ou “quarto privativo” significa banheiro privativo. Confirmar explicitamente:
+- tipo de anúncio e se a unidade inteira é exclusiva;
+- quarto e banheiro de uso exclusivo dentro da unidade;
+- áreas compartilhadas, acesso do anfitrião ou presença de outros hóspedes;
+- endereço ou localização aproximada e quando o endereço completo será revelado;
+- identidade/verificação do anfitrião, quando disponível;
+- histórico e recência das avaliações, incluindo comentários negativos;
+- taxa de limpeza, serviço, impostos, caução e demais encargos;
+- check-in/check-out, retirada de chaves e suporte durante a estadia;
+- cancelamento, reembolso e alterações;
+- regras do prédio e restrições legais locais;
+- correspondência entre fotos, descrição, comodidades e avaliações recentes.
+
+Se um requisito essencial não estiver explícito, marcar como **não confirmado** e não incluir na seleção-base até esclarecer. Não sugerir pagamentos ou comunicação fora da plataforma para contornar suas proteções.
+
+### 5.2 Hospedagens experienciais
+
+Ryokans, casas tradicionais, lodges, resorts e experiências singulares podem justificar custo ou localização diferentes quando fizerem parte relevante da viagem. Registrar o que torna a experiência especial, serviços incluídos, regras culturais, refeições, banho compartilhado/privativo, acessibilidade e custos adicionais. A exceção não altera os critérios gerais das demais cidades.
+
+## 6. Ficha padrão de propriedade
+
+| Campo | Conteúdo |
+|---|---|
+| Nome | Nome oficial da propriedade/anúncio |
+| Modalidade | Hotel, apartamento, guesthouse etc. |
+| Endereço/região | Endereço verificável ou área aproximada |
+| Bairro | Região avaliada na seção 4 |
+| Unidade | Tipo exato de quarto ou acomodação |
+| Privacidade | Confirmação de quarto e banheiro privativos |
+| Capacidade | Hóspedes e configuração de camas |
+| Avaliação | Nota, número de avaliações, plataforma e data |
+| Recência | Data/período das avaliações recentes relevantes |
+| Comodidades | Somente as verificadas e úteis |
+| Acesso | Caminhada/transporte até atrações e terminais |
+| Check-in/out | Horários, flexibilidade e procedimento |
+| Preço | Total de todas as noites e hóspedes, moeda local |
+| Composição | Diárias, impostos, taxas e encargos |
+| Condições | Pagamento, cancelamento, reembolso e caução |
+| Disponibilidade | Resultado para datas, hóspedes e unidade consultados |
+| Fonte | Link direto e data de consulta |
+| Ressalvas | Incertezas, divergências e confirmação necessária |
+
+Não comparar preço por noite sem mostrar o total da estadia e as taxas obrigatórias conhecidas. Se o total só aparecer no passo final, identificar a cotação como incompleta.
+
+## 7. Preço, disponibilidade e condições
+
+### 7.1 Estados de disponibilidade
+
+- **Disponibilidade consultada:** a plataforma apresentou unidade reservável para as datas e ocupação especificadas no momento da pesquisa. Não significa reserva efetuada.
+- **Disponibilidade limitada:** plataforma indicou poucas unidades ou restrições; registrar o que foi observado.
+- **Sem disponibilidade apresentada:** nenhuma unidade compatível apareceu na consulta. Não concluir que a propriedade esteja esgotada em todos os canais.
+- **Não consultada:** não houve consulta para datas específicas.
+- **Indisponível/incompatível para a seleção:** não atende a requisito obrigatório, mesmo que o anúncio esteja ativo.
+
+Registrar entrada/saída, noites, hóspedes, unidades e tipo de acomodação. A disponibilidade é dinâmica e deve ser reconfirmada.
+
+### 7.2 Estados de preço
+
+- **Preço observado:** valor exibido por fonte para a combinação consultada; registrar moeda, data, período e condições.
+- **Preço total na cotação:** total apresentado no fluxo de reserva para datas, ocupação e unidade exatas, incluindo encargos obrigatórios identificados. Ainda sujeito a alteração até a contratação.
+- **Estimativa:** faixa fundamentada em dados comparáveis, sem cotação específica.
+- **Não confirmado:** valor parcial, divergente ou sem composição suficiente.
+- **Não encontrado:** nenhuma informação confiável localizada.
+
+Não converter estimativa em cotação nem misturar valores de datas, ocupações, políticas ou modalidades diferentes. Ao converter moeda para orçamento, manter valor local e registrar taxa, data e fonte.
+
+### 7.3 Comparação justa
+
+Comparar propriedades com a mesma entrada/saída, hóspedes, unidades e requisitos. Incluir total de noites, preço total, taxas, café da manhã/serviços, cancelamento, pagamento antecipado/no local, caução, custo e tempo de deslocamento e flexibilidade. Não recomendar a opção mais barata sem destacar seus compromissos.
+
+## 8. Avaliações, qualidade e confiabilidade
+
+1. Informar nota, quantidade de avaliações, plataforma e data; não comparar notas de plataformas distintas como escala única.
+2. Verificar comentários recentes e padrões sobre limpeza, ruído, manutenção, atendimento, segurança, água quente, climatização, camas, internet e divergência do anúncio.
+3. Distinguir reclamação isolada de padrão recorrente.
+4. Verificar se as avaliações se referem à propriedade e à unidade pesquisadas.
+5. Sinalizar baixa confiança quando houver poucas avaliações ou histórico antigo.
+6. Não inferir segurança física apenas da nota geral.
+
+## 9. Segurança, legalidade e acessibilidade
+
+Verificar, conforme cidade e modalidade:
+- alertas oficiais e condições do entorno;
+- acesso noturno, iluminação e transporte;
+- entrada, fechaduras, recepção e suporte;
+- risco de fraude, anúncio falso ou solicitação de pagamento externo;
+- licença de aluguel de curta duração, quando exigida;
+- regras do condomínio e restrições locais;
+- acessibilidade do edifício e da unidade: degraus, elevador, portas, banheiro, banho e barreiras;
+- necessidades específicas informadas pelo viajante.
+
+Não afirmar que a propriedade é acessível apenas porque informa ter elevador ou acesso sem degraus; detalhar o que foi confirmado. Não usar generalizações sobre moradores ou grupos sociais.
+
+## 10. Shortlist e recomendação final
+
+Apresentar lista curta e comparável, normalmente de 3 a 5 opções quando houver oferta suficiente. Não atingir a quantidade à custa de requisitos essenciais.
+
+Categorias possíveis, sem obrigação de preencher todas:
+- **Melhor opção geral:** equilíbrio entre localização, qualidade, condições e preço.
+- **Melhor custo-benefício:** valor total competitivo sem perda relevante de requisitos.
+- **Melhor localização:** menor esforço logístico.
+- **Melhor alternativa de modalidade:** apartamento, apart-hotel ou experiência singular com vantagem concreta.
+
+Para cada propriedade, explicar motivo, principal vantagem, compromisso/risco, privacidade, preço total e estado da cotação, disponibilidade/datas e link. Encerrar com recomendação comparativa, sem sugerir aprovação ou reserva.
+
+## 11. Integração com o planejamento de viagens
+
+1. A seção **“Cidades-base, noites e hospedagem por região”** concentra noites, bairro/região recomendado, justificativa e síntese das propriedades consideradas.
+2. Manter a hospedagem vinculada à cidade-base; não dispersar a informação em seção distante.
+3. Registrar cada propriedade como **opção recomendada**, **alternativa** ou **não selecionada**; usar **reservada** somente após confirmação expressa de reserva efetiva.
+4. Incluir datas consultadas, ocupação, preço total, moeda, disponibilidade, condições e fonte quando houver pesquisa específica.
+5. Sem datas, apresentar estratégia de bairros e propriedades exemplificativas sem afirmar disponibilidade ou preço para a viagem.
+6. Reconciliar custo com orçamento e quantidade de viajantes configurada. Se opções compatíveis excederem a provisão, revisar orçamento e expor diferença; não flexibilizar requisitos sem autorização.
+7. Considerar chegada/saída, bagagem, acesso aos terminais, trocas de hotel e ritmo.
+8. Evitar trocas desnecessárias; uma base bem localizada pode ser preferível a várias estadias curtas.
+9. Registrar fontes e data; revalidar antes de qualquer reserva.
+10. Não copiar o catálogo completo para o roteiro; manter síntese e remeter à Skill.
+
+## 12. Formato recomendado de entrega
+
+1. **Contexto:** cidade, datas/janela, noites, hóspedes e premissas.
+2. **Bairros recomendados:** comparação territorial antes das propriedades.
+3. **Modalidades adequadas:** hotel, apartamento, apart-hotel ou experiência.
+4. **Shortlist:** propriedades concretas e comparáveis.
+5. **Comparação final:** preço total, localização, privacidade, avaliação, condições e disponibilidade.
+6. **Recomendação:** melhor equilíbrio e compromissos.
+7. **Pendências:** itens não confirmados e o que verificar antes de reservar.
+8. **Fontes:** links diretos e data de consulta.
+
+Sem datas, não bloquear a análise de bairros; declarar que preço e disponibilidade dependem das datas e da ocupação.
+
+## 13. Hierarquia e qualidade das fontes
+
+Priorizar:
+1. Sites oficiais da propriedade e canais oficiais de reserva.
+2. Plataformas e anúncios originais, consultados para unidade e datas específicas.
+3. Autoridades municipais, turismo, licenciamento, segurança, transporte e defesa do consumidor.
+4. Mapas e operadores de transporte para trajetos e tempos.
+5. Fontes independentes confiáveis para contexto de bairro e avaliações.
+6. Relatos de hóspedes e comunidades como evidência complementar, não como confirmação isolada de fatos operacionais.
+
+Distinguir o que a propriedade declara do que hóspedes relatam. Se houver conflito, expor a divergência.
+
+## 14. Checklist final
+
+- [ ] Bairros avaliados antes das propriedades.
+- [ ] Região compatível com roteiro e transportes.
+- [ ] Quarto e banheiro privativos confirmados.
+- [ ] Tipo de unidade e capacidade conferidos.
+- [ ] Avaliações recentes e críticas recorrentes verificadas.
+- [ ] Preço total e taxas comparados para mesmas datas/ocupação.
+- [ ] Disponibilidade consultada ou marcada como não consultada.
+- [ ] Cancelamento, pagamento, caução e check-in/out verificados.
+- [ ] Segurança prática, legalidade e acessibilidade avaliadas.
+- [ ] Links, fontes e data registrados.
+- [ ] Recomendação não apresentada como reserva.
+- [ ] Orçamento e noites reconciliados com o roteiro.
+
+## 15. Estados de confiabilidade
+
+- **Confirmado:** sustentado por fonte primária atual e específica.
+- **Estimado:** aproximação fundamentada, com método e data.
+- **Não confirmado:** informação encontrada, mas insuficientemente validada ou divergente.
+- **Não encontrado:** pesquisa não localizou informação confiável.
+
+Para disponibilidade, usar exclusivamente os estados da seção 7.1; para preço, os estados da seção 7.2. Não misturar estado da informação com recomendação editorial.
+
+---
+
+**Fim da Skill — Guia de Hospedagem por Cidade.**
