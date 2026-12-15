@@ -6,7 +6,7 @@ permalink: /metodo/atracoes/
 
 # Skill — Guia de Atrações por Cidade
 
-**Versão:** 2.1  
+**Versão:** 2.2  
 **Finalidade:** pesquisar, selecionar, classificar e documentar atrações culturais, históricas, arquitetônicas, naturais e de lazer de qualquer cidade, com informação prática verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma Skill de planejamento de viagens. Não pressupõe que exista uma viagem, roteiro ou reserva.
@@ -125,13 +125,21 @@ A ficha **“Planalto de Gizé e Esfinge”** é o modelo editorial e de profund
 - **O essencial:** síntese interpretativa opcional, distinta da descrição, que indique a leitura ou experiência que mais justifica a visita.
 - **O que observar:** identificar elementos concretos, obras, espaços, perspectivas, detalhes ou diferenças que merecem atenção. Não repetir a descrição.
 - **Início dos textos:** todo parágrafo que inaugure uma seção independente do card deve começar com letra maiúscula. Isso vale especialmente para o primeiro texto após cada título `h6`; não iniciar com substantivo ou fragmento em minúscula. Usar minúscula apenas quando a frase for continuação gramatical deliberada de um texto anterior, nunca por descuido editorial.
-- **Conteúdo e apresentação dos cards:** manter a ficha completa no corpo Markdown do próprio roteiro, editorialmente legível. Markdown é preferencial para parágrafos, listas, tabelas e ênfases; HTML semântico é permitido e necessário quando define a estrutura visual específica do card. Preservar cabeçalho com título e selo de prioridade, figura com imagem/legenda/crédito, indicadores em blocos, contêineres das seções temáticas e classes CSS especializadas. Não achatar esses elementos em títulos, blockquotes ou tabelas Markdown genéricas se isso alterar a composição. Não transferir o conteúdo-fonte da ficha para front matter ou arquivos `_data`. Reutilizar CSS e includes somente quando mantiverem a estrutura e a identidade visual. HTML deve ter semântica, atributos acessíveis e conteúdo alternativo; não usar tags apenas para espaçamento ou formatação que Markdown já resolva.
+- **Conteúdo e apresentação dos cards:** usar o componente reutilizável `trip/experience-card.html`, seguindo o modelo de chamadas Liquid adotado em gastronomia (`trip/food-card.html`). O documento da viagem mantém os dados e textos editoriais no corpo Markdown, passados ao include por parâmetros e blocos `capture` quando o conteúdo for longo; o include centraliza a estrutura HTML, cabeçalho, selo, fotografia/galeria, indicadores e seções de detalhamento. Não repetir a estrutura `<article>` nem os contêineres internos nos roteiros. Não transferir o conteúdo-fonte da ficha para front matter ou arquivos `_data`. O componente deve aceitar campos opcionais e omitir blocos sem conteúdo, preservando acessibilidade, texto alternativo, créditos e links de origem.
 - **Percurso e experiências:** sugerir uma sequência prática apenas quando sustentada pela configuração do local; distinguir percurso sugerido de percurso oficial e indicar experiências opcionais, restrições ou partes que podem não estar abertas.
 - **Acesso, ingressos e custo:** explicar o que o ingresso cobre e não cobre, categorias e adicionais relevantes, canal oficial, necessidade de reserva, transporte/serviços cobrados à parte e o que precisa ser reconfirmado. Não repetir uma tarifa em mais de um lugar sem acrescentar contexto.
 - **Conforto e cuidados:** registrar esforço, terreno, escadas, exposição climática, vestimenta, água, segurança, acessibilidade e cuidados específicos que alterem a experiência. Incluir somente o que for pertinente e apoiado por fonte.
 - **Como encaixar no roteiro:** indicar duração útil, proximidade e combinação possível com outras atrações, tempo de deslocamento, fadiga e alternativas. Distinguir combinação recomendada de possibilidade condicional; não transformar sugestão em decisão confirmada.
 
 As seções acima são um repertório editorial, não uma lista de campos obrigatórios. Cada card deve conter as seções aplicáveis, com títulos claros e conteúdo substancial. Não criar seções artificiais para atingir uma quantidade fixa. Quando houver informação insuficiente, pesquisar; se ainda assim não houver fonte, omitir o detalhe em vez de preencher com generalidades.
+
+**Componente reutilizável:**
+
+- O include `trip/experience-card.html` é a única fonte da estrutura HTML dos cards de atrações. Cada chamada no roteiro informa título, prioridade, imagem/crédito, descrição, síntese opcional, indicadores disponíveis e seções de detalhamento aplicáveis.
+- O componente aceita até cinco indicadores e até oito seções de detalhamento, sem exigir o preenchimento de todos os slots. Não renderizar contêineres vazios.
+- Textos longos podem ser preparados em variáveis `capture` no próprio documento da viagem e enviados como parâmetros; manter ali a autoria editorial e as fontes específicas da atração.
+- A galeria é um slot opcional de conteúdo estruturado; quando ausente, o componente apresenta a fotografia simples, se fornecida.
+- O componente deve continuar compatível com a classe `experience-card` e com o CSS aprovado; refatorar estrutura não é autorização para redesenhar o card.
 
 **Estrutura e ordem do card:**
 
