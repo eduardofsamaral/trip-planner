@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 3.5  
+**Versão:** 3.6  
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -87,17 +87,17 @@ A camada de publicação não pode:
 - A evolução desejada é reduzir duplicações: derivar indicadores e bases de dados estruturados do planejamento, em vez de manter cópias manuais independentes.
 - Alterações de schema devem ser documentadas nesta Skill e aplicadas de modo compatível aos roteiros existentes antes de remover campos antigos.
 
-### 1.3 Componentes de atrações sem HTML no roteiro
+### 1.3 Componentes de atrações com conteúdo Markdown no roteiro
 
-- O conteúdo de uma ficha de atração deve ser armazenado como dados estruturados no front matter do próprio arquivo `trips/*.md`, sob `experience_cards`, mantendo o roteiro como unidade documental.
-- O corpo Markdown deve chamar o componente compartilhado com Liquid, por exemplo: `{% include trip/experience-card.html card=page.experience_cards.gize %}`. Não inserir marcação HTML do card no corpo do roteiro.
-- O include `_includes/trip/experience-card.html` é responsável por produzir a estrutura HTML e aplicar as classes CSS já aprovadas.
-- Descrições e parágrafos permanecem texto/Markdown nos dados estruturados e são convertidos pelo filtro `markdownify` no componente. Não aplicar `markdown="1"` a elementos HTML aninhados.
-- Imagens, créditos, prioridade, indicadores e seções são campos de dados; o componente não pode inventar valores nem omitir ressalvas presentes no conteúdo-fonte.
-- A migração é gradual: converter uma atração por vez, comparar o HTML gerado e a apresentação com o card de referência, validar conteúdo, links, imagens, ícones e responsividade. Não migrar os demais cards antes da aprovação visual do piloto.
-- O componente deve manter classes e hierarquia semântica compatíveis com `assets/main.scss`. Mudanças de apresentação devem ser feitas no include/CSS, nunca por alterações improvisadas no conteúdo.
-- A estrutura YAML deve usar campos previsíveis: `title`, `priority`, `priority_class`, `photo`, `description`, `essential`, `stats` e `details`. Campos opcionais ausentes devem omitir o elemento correspondente.
-
+- O texto completo de cada ficha de atração permanece no corpo Markdown do próprio arquivo `trips/*.md`; não transferir descrições, prioridades, indicadores, créditos ou detalhes para o front matter.
+- O front matter é reservado aos metadados gerais da viagem e aos dados necessários à composição global da página (título, galeria de abertura, mapa, bases e indicadores gerais).
+- Para aplicar a apresentação compartilhada, envolver o trecho Markdown em `capture` Liquid e passá-lo ao include `_includes/trip/experience-card.html` por `content`. O include usa `markdownify` para converter o texto capturado e cria apenas o contêiner visual.
+- O corpo da ficha deve continuar editorialmente legível: título, prioridade, imagem com texto alternativo e crédito, descrição, destaque “O essencial”, tabela de resumo da visita e subseções temáticas.
+- Não inserir HTML de apresentação no Markdown. A hierarquia visual dos elementos internos é controlada por seletores CSS aplicados ao HTML produzido pelo Markdown.
+- O componente compartilhado não pode alterar, resumir ou omitir fatos, ressalvas, estimativas, fontes ou condições presentes na ficha.
+- A migração é gradual: converter uma atração por vez, comparar o HTML gerado e a apresentação com o card de referência, validar conteúdo, links, imagens, créditos e responsividade. Não migrar os demais cards antes da aprovação visual do piloto.
+- Mudanças de apresentação devem ser feitas no include/CSS; mudanças factuais e editoriais devem ser feitas no Markdown da viagem. Não duplicar o mesmo dado em front matter e corpo do roteiro.
+- O padrão de conteúdo não depende de um schema YAML de atrações. A ficha é a fonte única e pode usar tabelas e subseções Markdown conforme a natureza da experiência.
 ## 2. Hierarquia editorial da página individual
 
 A página publicada deve apresentar primeiro a viagem como experiência e depois as informações práticas. A ordem visual não precisa reproduzir a sequência metodológica do planejamento.
