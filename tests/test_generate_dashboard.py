@@ -64,19 +64,19 @@ class FrontmatterTests(unittest.TestCase):
 
     def test_parse_editorial_metadata_blocks_without_treating_them_as_operational_fields(self):
         metadata, body = dashboard.parse_frontmatter(
-            '---\\n'
-            'number: "05"\\n'
-            'title: "Egito"\\n'
-            'editorial_title: "Egito"\\n'
-            'editorial_subtitle: "Entre as pirâmides e o Vale do Nilo"\\n'
-            'experience_cards:\\n'
-            '  gize:\\n'
-            '    title: "Planalto de Gizé"\\n'
-            '    details:\\n'
-            '      - title: "O que observar"\\n'
-            '        paragraphs: ["Descrição"]\\n'
-            '---\\n'
-            '# Roteiro\\n'
+            '---\n'
+            'number: "05"\n'
+            'title: "Egito"\n'
+            'editorial_title: "Egito"\n'
+            'editorial_subtitle: "Entre as pirâmides e o Vale do Nilo"\n'
+            'experience_cards:\n'
+            '  gize:\n'
+            '    title: "Planalto de Gizé"\n'
+            '    details:\n'
+            '      - title: "O que observar"\n'
+            '        paragraphs: ["Descrição"]\n'
+            '---\n'
+            '# Roteiro\n'
         )
         self.assertEqual(metadata, {"number": "05", "title": "Egito"})
         self.assertIn("# Roteiro", body)
