@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 1.8  
+**Versão:** 1.9  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -235,6 +235,34 @@ Não converter estimativa em cotação nem misturar valores de datas, ocupaçõe
 
 Comparar propriedades com a mesma entrada/saída, hóspedes, unidades e requisitos. Incluir total de noites, preço total, taxas, café da manhã/serviços, cancelamento, pagamento antecipado/no local, caução, custo e tempo de deslocamento e flexibilidade. Não recomendar a opção mais barata sem destacar seus compromissos.
 
+### 7.3.1 Protocolo de cotação rastreável
+
+Toda cotação deve ser reproduzível e comparável. Registrar, na mesma ficha:
+
+- **Consulta:** data e, quando possível, horário/fuso da consulta; URL exata; fornecedor/canal; moeda exibida.
+- **Estadia:** check-in, check-out, número de noites, hóspedes, quartos e ocupação.
+- **Unidade:** nome exato da categoria, tipo de cama, capacidade, banheiro privativo e climatização. Se a tarifa não estiver vinculada a uma unidade identificada, registrar essa lacuna.
+- **Preço:** total da estadia e preço médio/noite apenas como informação derivada; discriminar tarifa-base, impostos, taxas obrigatórias, taxa de resort, limpeza, serviço e encargos pagos no local.
+- **Condições:** cancelamento e prazo, reembolso, pré-pagamento, pagamento no local, caução, café da manhã e restrições da tarifa.
+- **Disponibilidade:** estado observado e etapa do fluxo (resultado de busca, seleção de quarto ou revisão final antes do pagamento).
+- **Evidência:** guardar o link direto e, quando permitido, captura ou transcrição dos dados essenciais. Distinguir o que foi exibido pelo fornecedor do que foi confirmado diretamente pela propriedade.
+
+**Regras de integridade:**
+1. Uma tarifa só é comparável quando datas, hóspedes, quartos e categoria são equivalentes. Não combinar valores de canais diferentes como se fossem uma única oferta.
+2. Não extrapolar preço parcial para noites ausentes, não multiplicar uma diária de outra data e não estimar a quarta noite a partir de um bloco de três noites.
+3. Se a fonte mostrar preço por datas exatas, mas não revelar categoria, banheiro privativo ou taxas, classificar como **preço observado — unidade/encargos por validar**, nunca como cotação final elegível.
+4. Se a fonte mostrar somente preço por noite, preço “a partir de”, calendário indicativo ou pacote com voos/transfers, classificar como **referência de mercado**, não como total de hospedagem cotado.
+5. Não interpretar “impostos incluídos” sem identificar a fonte e o escopo. Taxas locais pagas no hotel devem permanecer destacadas.
+6. Se houver divergência entre o preço da página e a atualização/rechecagem do fornecedor, registrar ambos com datas e explicar qual valor corresponde exatamente à estadia solicitada. Não escolher silenciosamente o menor.
+7. Ao atualizar uma cotação, preservar o valor anterior no histórico quando ele explicar uma decisão ou divergência; no quadro atual, deixar apenas o valor mais recente e a data de consulta.
+8. Revalidar o total e as condições na etapa final antes de qualquer decisão. A pesquisa não deve avançar para pagamento ou reserva sem autorização expressa do usuário.
+
+### 7.3.2 Cesta comparável e reconciliação
+
+Para uma viagem com vários blocos de hospedagem, criar uma matriz por cidade-base com datas, noites, teto do bloco, preço observado, canal, estado de validação e pendências. Somar valores apenas como **cenário ilustrativo** quando forem provenientes de canais, tarifas ou níveis de validação diferentes. A soma não pode ser apresentada como orçamento fechado nem como cesta reservável.
+
+Um bloco só conta como **coberto por cotação elegível** quando o total contempla todas as noites, a ocupação correta, uma unidade que cumpre os requisitos eliminatórios e os encargos obrigatórios conhecidos. Se qualquer condição essencial faltar, manter o bloco como pendente, mesmo que o total observado esteja abaixo do teto.
+
 ### 7.4 Ordem de seleção e desempate
 
 Aplicar esta hierarquia, sem criar pontuação artificial:
@@ -385,3 +413,5 @@ Para disponibilidade, usar exclusivamente os estados da seção 7.1; para preço
 - **1.6 — 15/12/2026:** explicitada a condição de conclusão: a revisão territorial dos bairros e a pesquisa comparativa de propriedades são entregas independentes e obrigatórias. Cards e ajustes visuais não substituem pesquisa, validação de endereço, privacidade, avaliações, preços e condições.
 - **1.7 — 15/12/2026:** incluído procedimento para exigências documentais de hospedagem: distinguir lei, política da propriedade e informação de intermediário; exigir confirmação escrita quando aplicável; manter a análise territorial independente de entraves de hotéis.
 - **1.8 — 15/12/2026:** corrigida a orientação documental para o Egito: a exigência de certidão associada a casais egípcios/situações com hóspede egípcio não deve ser generalizada para dois turistas estrangeiros; separadas regras de check-in e tarifas restritas a residentes/cidadãos; confirmação direta passa a ser exigida apenas diante de política específica ou ambígua.
+
+- **1.9 — 15/12/2026:** criado protocolo de cotação rastreável, com registro de consulta, datas, ocupação, unidade, privacidade, impostos/taxas, condições e etapa de disponibilidade; proibida extrapolação de noites parciais e soma de canais distintos como cesta reservável; formalizada matriz por cidade-base e reconciliação do teto.
