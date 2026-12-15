@@ -6,7 +6,7 @@ permalink: /metodo/atracoes/
 
 # Skill — Guia de Atrações por Cidade
 
-**Versão:** 1.2  
+**Versão:** 1.3  
 **Finalidade:** pesquisar, selecionar, classificar e documentar atrações culturais, históricas, arquitetônicas, naturais e de lazer de qualquer cidade, com informação prática verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma Skill de planejamento de viagens. Não pressupõe que exista uma viagem, roteiro ou reserva.
@@ -109,6 +109,10 @@ Não inventar meses exatos quando o fenômeno varia anualmente. Preferir janelas
 Se não houver sazonalidade relevante, registrar “sem sazonalidade significativa identificada” ou “visita possível durante todo o ano”, conforme as fontes. Não criar artificialmente uma época a evitar. Para riscos meteorológicos, ambientais ou de segurança, usar fontes oficiais e não minimizar alertas.
 
 A pesquisa de sazonalidade por atração é obrigatória quando houver indícios de que a experiência, o acesso ou o funcionamento variem ao longo do ano. Isso não elimina a regra da Skill de Planejamento que condiciona a comparação sazonal completa da viagem à nota mínima de 7/9 critérios não sazonais: mesmo abaixo desse limiar, devem ser registrados os alertas específicos que afetem a viabilidade de atrações prioritárias.
+
+#### Quando houver mais de uma fotografia
+
+Se a atração tiver duas ou mais imagens relevantes, usar uma galeria compacta com uma fotografia protagonista e miniaturas complementares clicáveis. Priorizar 2–4 imagens que mostrem perspectivas ou partes diferentes da visita. A protagonista fica em destaque; as miniaturas ficam em coluna lateral no desktop e abaixo dela em telas estreitas. Cada fotografia precisa de legenda, autoria, origem e licença próprias. Os links devem permitir abrir a imagem em resolução maior ou acessar sua página original. A galeria fica entre o cabeçalho e a descrição; não mover imagens para dentro dos cards de detalhamento. Com uma única fotografia, manter o formato simples, sem galeria vazia.
 
 ### 4.2 Composição visual obrigatória do card de atração
 
@@ -216,6 +220,7 @@ Descrever acessibilidade com precisão: acessibilidade do edifício não garante
 
 ---
 
+- **1.3 — 14/12/2026:** adicionada regra de galeria protagonista + miniaturas clicáveis para atrações com duas ou mais imagens, com crédito/licença individual e comportamento responsivo.
 - **1.2 — 14/12/2026:** estabelecido padrão visual obrigatório dos cards de atração, com fotografia antes da descrição integral, quatro indicadores com ícones contextuais de 24 px e detalhamento em cards de largura total em coluna única; incluídos fallbacks explícitos para esforço, sazonalidade e tarifa não confirmados.
 
 **Uso:** informe a cidade e, se desejar, o país, o recorte geográfico ou os interesses prioritários. A Skill pode ser utilizada sem qualquer planejamento de viagem associado.
