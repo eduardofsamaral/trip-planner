@@ -39,6 +39,9 @@ jobs:
           source: ./
           destination: ./_site
 
+      - name: Validar DOM e capítulos do Egito
+        run: python3 scripts/validate_trip_dom.py
+
       - name: Preparar artefato do Pages
         uses: actions/upload-pages-artifact@v3
         with:
