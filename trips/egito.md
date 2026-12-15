@@ -1604,6 +1604,8 @@ Os mapas representam os grupos efetivamente considerados. São referências visu
 
 ### 14. Transportes
 
+**Escopo transversal:** esta seção reúne voos internacionais, deslocamentos entre cidades-base, conexões e excursões/deslocamentos especiais. A mobilidade urbana de Cairo/Gizé, Aswan e Luxor está descrita dentro de cada cidade-base e não é repetida aqui.
+
 Esta seção reúne os deslocamentos da viagem, do voo internacional ao transporte local. Os tempos e as modalidades abaixo são referências de planejamento, não horários ou serviços confirmados. Custos específicos por trecho ainda precisam ser cotados para as datas escolhidas.
 
 <div class="transport-summary" role="group" aria-label="Resumo dos deslocamentos principais">
@@ -1766,10 +1768,6 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
   - Se os bilhetes forem separados, preservar a pernoite final no Cairo; não depender de conexão curta após excursão ou trem longo.
   - Confirmar aeroportos, franquia de bagagem e tempo de deslocamento até a hospedagem ou terminal internacional.
 </div>
-
-#### Transporte local por cidade-base
-
-Os detalhes de mobilidade estão junto às respectivas cidades-base.
 
 #### 4. Excursão e deslocamento especial
 
