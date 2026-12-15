@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 4.8
+**Versão:** 4.9
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -384,10 +384,10 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - A situação deve ser curta e inequívoca, por exemplo “A confirmar” ou “Em avaliação”. Não usar o selo para sugerir compra, reserva ou operação confirmada sem evidência.
 - Informações complementares — duração, frequência, custo, horários, justificativa da alternativa ou condições operacionais — permanecem no documento de planejamento e nas seções detalhadas pertinentes. Não as duplicar no conector visual.
 - Um meio de transporte previsto no desenho da rota não equivale a passagem comprada ou operação confirmada. Não usar linguagem de reserva ou confirmação sem evidência.
-- Em desktop, alinhar os conectores entre os cards em uma sequência horizontal, com hierarquia visual menor que a das cidades-base. Em telas estreitas, reorganizar cada conector abaixo da respectiva cidade de origem, sem comprimir textos ou perder a ordem.
-- A grade horizontal deve ser dimensionada a partir da quantidade real de cidades-base: cada cidade ocupa uma coluna visual mais larga e cada trecho intermediário uma coluna mais estreita. Não fixar o layout em quatro cidades nem em uma quantidade predeterminada de colunas.
-- Para roteiros com até cinco cidades-base, manter a sequência horizontal em desktop. Acima de cinco bases, usar uma coluna vertical para preservar a largura mínima de leitura dos cards e conectores; não reduzir tipografia nem comprimir textos para forçar a sequência horizontal.
-- Abaixo do breakpoint mobile/tablet definido no CSS compartilhado, empilhar cidades e conectores verticalmente, mantendo a ordem da rota.
+- Em desktop e telas estreitas, apresentar cidades e conectores em uma única sequência vertical, centralizada e na ordem real do percurso. Cada conector fica imediatamente entre a cidade de origem e a próxima cidade.
+- Todos os cards de cidades-base devem ter exatamente a mesma largura dentro da página, independentemente da quantidade de noites, extensão do texto, posição na sequência ou quantidade total de bases. Usar largura responsiva com limite máximo compartilhado (620px no padrão atual), sem variar a largura por card.
+- Os conectores devem ocupar a mesma largura máxima dos cards, mas manter conteúdo compacto e centralizado; não devem formar colunas laterais nem deslocar os cards.
+- Em telas estreitas, cards e conectores usam a largura disponível do contêiner, preservando a igualdade entre cards e a sequência vertical. Não converter conectores em faixas horizontais laterais.
 - Para N cidades-base consecutivas, existem N−1 posições de conectores. O último card nunca recebe conector de saída.
 - Quando uma posição intermediária não tiver item correspondente em `trip_transfers`, apresentar um conector textual neutro “Deslocamento a definir”, com origem e destino. Não inferir ícone, modalidade, duração, custo ou estado.
 - Se houver apenas uma cidade-base, apresentar somente o card, sem gerar colunas ou conectores adicionais.
