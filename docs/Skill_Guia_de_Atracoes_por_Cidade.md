@@ -110,6 +110,22 @@ Se não houver sazonalidade relevante, registrar “sem sazonalidade significati
 
 A pesquisa de sazonalidade por atração é obrigatória quando houver indícios de que a experiência, o acesso ou o funcionamento variem ao longo do ano. Isso não elimina a regra da Skill de Planejamento que condiciona a comparação sazonal completa da viagem à nota mínima de 7/9 critérios não sazonais: mesmo abaixo desse limiar, devem ser registrados os alertas específicos que afetem a viabilidade de atrações prioritárias.
 
+### 4.2 Composição visual obrigatória do card de atração
+
+Cada atração deve seguir o contrato visual do Padrão Visual Compartilhado:
+
+- Cabeçalho com nome e prioridade.
+- Fotografia protagonista logo abaixo do cabeçalho, seguida de crédito/licença visível.
+- Descrição e chamada “O essencial” abaixo da imagem, ambas em largura integral.
+- Quatro indicadores equivalentes: duração estimada, esforço físico, quando visitar e ingresso.
+- Ícones contextuais da biblioteca Lucide, 24 × 24 px, alinhados à direita na mesma linha do rótulo, mas em espaço próprio; não podem sobrepor ou comprimir o texto.
+- Os quatro indicadores usam o mesmo estilo de cartão, sem dar ao preço uma aparência diferente.
+- Cada bloco de detalhamento é um card próprio em largura integral e aparece em uma única coluna, inclusive em desktop. Usar apenas os blocos aplicáveis à atração.
+- Dados ausentes ou antigos são marcados como “A confirmar”, “A reconfirmar” ou “Não encontrado”; não transformar valores históricos em preços atuais.
+- Ícones devem representar claramente o conceito: relógio/duração, montanha ou pegadas/esforço, sol ou nascer do sol/janela de visita e ticket/ingresso. Não usar desenhos improvisados nem símbolos ambíguos.
+
+O campo de esforço deve descrever o que torna a visita leve ou exigente (distância, escadas, desníveis, piso, exposição ao clima, barco, altitude ou duração em pé). Se a pesquisa não sustentar uma classificação, usar “A confirmar”. A janela sazonal deve distinguir melhor período climático, funcionamento e restrições operacionais. A tarifa principal deve refletir a fonte vigente ou assumir explicitamente o estado de reconfirmação.
+
 ## 5. Proximidade e organização geográfica
 
 Usar distância real por percurso pedonal ou viário quando relevante; distância em linha reta pode ser informada apenas se identificada como tal.
