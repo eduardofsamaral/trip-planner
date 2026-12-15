@@ -64,7 +64,8 @@ layout: default
       </div>
       {% include trip/map.html %}
       {% if page.trip_bases %}
-        <div class="trip-bases" aria-label="Sequência das cidades-base e meios de transporte">
+        {% assign transfer_columns = page.trip_bases.size | minus: 1 %}
+        <div class="trip-bases{% if page.trip_bases.size > 5 %} trip-bases--many{% endif %}" aria-label="Sequência das cidades-base e meios de transporte"{% if page.trip_bases.size <= 5 %} style="grid-template-columns:{% if transfer_columns > 0 %}{% for i in (1..transfer_columns) %} minmax(0, 2fr) minmax(4.5rem, 1fr){% endfor %} minmax(0, 2fr){% else %} minmax(0, 1fr){% endif %};"{% endif %}>
           {% for base in page.trip_bases %}
             <article class="trip-base">
               <div class="trip-base__topline">
@@ -78,14 +79,20 @@ layout: default
             {% assign next_base_index = forloop.index %}
             {% assign next_base = page.trip_bases[next_base_index] %}
             {% assign transfer = page.trip_transfers[transfer_index] %}
-            {% if next_base and transfer %}
-              <div class="trip-transfer" aria-label="Deslocamento de {{ base.name | escape }} para {{ next_base.name | escape }}">
-                <span class="trip-transfer__icon" role="img" aria-label="{{ transfer.icon_label | escape }}">{{ transfer.icon | escape }}</span>
-                <span class="trip-transfer__label">{{ transfer.label | escape }}</span>
-                <span class="trip-transfer__route">{{ base.name | escape }} → {{ next_base.name | escape }}</span>
-                {% if transfer.status %}<span class="trip-transfer__status">{{ transfer.status | escape }}</span>{% endif %}
-                {% if transfer.detail %}<span class="trip-transfer__detail">{{ transfer.detail | escape }}</span>{% endif %}
-              </div>
+            {% if next_base %}
+              {% if transfer %}
+                <div class="trip-transfer" aria-label="Deslocamento de {{ base.name | escape }} para {{ next_base.name | escape }}">
+                  {% if transfer.icon %}<span class="trip-transfer__icon" role="img" aria-label="{{ transfer.icon_label | default: 'Meio de transporte' | escape }}">{{ transfer.icon | escape }}</span>{% endif %}
+                  <span class="trip-transfer__label">{{ transfer.label | default: 'Deslocamento' | escape }}</span>
+                  <span class="trip-transfer__route">{{ base.name | escape }} → {{ next_base.name | escape }}</span>
+                  {% if transfer.status %}<span class="trip-transfer__status">{{ transfer.status | escape }}</span>{% endif %}
+                </div>
+              {% else %}
+                <div class="trip-transfer trip-transfer--pending" aria-label="Deslocamento entre {{ base.name | escape }} e {{ next_base.name | escape }} ainda não documentado">
+                  <span class="trip-transfer__label">Deslocamento a definir</span>
+                  <span class="trip-transfer__route">{{ base.name | escape }} → {{ next_base.name | escape }}</span>
+                </div>
+              {% endif %}
             {% endif %}
           {% endfor %}
         </div>

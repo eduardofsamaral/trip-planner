@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 2.1  
+**Versão:** 2.2  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -311,10 +311,12 @@ O padrão compartilhado de indicadores e títulos de detalhamento aplica-se igua
 - Não adicionar horário de funcionamento aos cards de pratos/bebidas: essa informação pertence à ficha do estabelecimento, não ao alimento em abstrato.
 
 
-### Tags de estabelecimentos: identidade visual compartilhada
+### Tags de estabelecimentos: família visual de evidência
 
-- As tags dos cards de restaurantes devem pertencer à mesma família visual das tags de pratos e atrações: formato de cápsula (border-radius de 999px), padding, tipografia, peso, espaçamento entre letras, altura de linha e sombra equivalentes.
-- A tag de restaurante comunica a natureza da evidência sobre a oferta (por exemplo, “Oferta associada” ou “Culinária egípcia indicada”), não prioridade editorial nem funcionamento. Não reutilizar as cores de prioridade “Imperdível”, “Recomendada” e “Complementar” para sugerir uma classificação que não foi atribuída.
-- Usar a variante semântica `tag_style="evidence"`, com paleta própria discreta e contraste legível, mantendo a mesma geometria e presença visual das demais tags. A variante antiga `status` pode permanecer por compatibilidade, mas novos cards devem usar `evidence` para a indicação de oferta.
-- A redação da tag deve refletir a evidência disponível. “Oferta associada” e “Culinária indicada” não significam que o menu atual foi confirmado; essa ressalva permanece detalhada no corpo da ficha.
-- Aplicar a regra de forma consistente em todos os estabelecimentos, sem alterar o conteúdo factual, as fontes ou o estado de confirmação do menu.
+- As tags dos cards de restaurantes formam uma família semântica própria: comunicam a natureza da evidência sobre a oferta (por exemplo, “Oferta associada” ou “Culinária egípcia indicada”), não prioridade editorial nem funcionamento.
+- Manter coerência com a linguagem visual do site por meio da mesma geometria de cápsula, escala tipográfica, peso, espaçamento e alinhamento das demais tags. A identidade, porém, deve ser distinta das tags de prioridade de atrações e pratos.
+- Para `tag_style="evidence"`, usar paleta discreta em tons de verde/sálvia, alinhada aos contornos e acentos dos cards gastronômicos: fundo suave, texto verde-escuro e borda fina. Não usar azul-petróleo, fundo saturado ou sombra de botão.
+- Não reutilizar as cores de prioridade “Imperdível”, “Recomendada” e “Complementar” para sugerir uma classificação que não foi atribuída. A variante antiga `status` pode permanecer por compatibilidade, mas novos cards de estabelecimentos devem usar `evidence`.
+- A tag deve permanecer secundária ao nome do restaurante, no canto superior direito do cabeçalho. Não competir com título, fotografia ou indicadores.
+- A redação deve refletir a evidência disponível. “Oferta associada” e “Culinária indicada” não significam que o menu atual foi confirmado; essa ressalva permanece detalhada no corpo da ficha.
+- Aplicar a regra de forma consistente em todos os estabelecimentos, sem alterar conteúdo factual, fontes ou estado de confirmação do menu.

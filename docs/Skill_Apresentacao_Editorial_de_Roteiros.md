@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 4.6
+**Versão:** 4.7
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -379,9 +379,16 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 
 - Quando houver deslocamentos entre cidades-base, apresentá-los como conectores visuais **entre** os cards, nunca como atributo da cidade de origem ou destino.
 - Os conectores devem seguir a ordem real de `trip_bases`. Cada item de `trip_transfers` representa exclusivamente o trecho entre uma base e a próxima; não criar conector após a última base.
-- Definir os dados no front matter do roteiro: `icon`, `icon_label`, `label`, `detail` e, quando pertinente, `status`. O ícone deve ter rótulo acessível e nunca ser a única forma de identificar o transporte.
-- O texto deve identificar origem e destino e distinguir o meio previsto, alternativas em avaliação e operação ainda não confirmada. Usar estados claros como “Previsto · a confirmar” ou “Em avaliação”; não apresentar estimativa de duração, frequência ou custo sem pesquisa verificável.
+- Definir os dados no front matter do roteiro: `icon`, `icon_label`, `label` e, quando pertinente, `status`. O campo `detail` pode ser mantido como anotação complementar da fonte de planejamento, mas não deve ser exibido no conector visual.
+- O conector publicado deve conter somente quatro elementos, nesta ordem: ícone do meio de transporte, rótulo da modalidade (`label`), origem → destino e situação (`status`). O percurso já é identificado pelo par de cidades; não repetir rota ou explicações em texto auxiliar.
+- A situação deve ser curta e inequívoca, por exemplo “A confirmar” ou “Em avaliação”. Não usar o selo para sugerir compra, reserva ou operação confirmada sem evidência.
+- Informações complementares — duração, frequência, custo, horários, justificativa da alternativa ou condições operacionais — permanecem no documento de planejamento e nas seções detalhadas pertinentes. Não as duplicar no conector visual.
 - Um meio de transporte previsto no desenho da rota não equivale a passagem comprada ou operação confirmada. Não usar linguagem de reserva ou confirmação sem evidência.
 - Em desktop, alinhar os conectores entre os cards em uma sequência horizontal, com hierarquia visual menor que a das cidades-base. Em telas estreitas, reorganizar cada conector abaixo da respectiva cidade de origem, sem comprimir textos ou perder a ordem.
-- Se um roteiro não tiver dados estruturados de transporte, manter a apresentação atual dos cards sem conectores vazios.
-- O piloto inicial é o roteiro do Egito. Validar a sequência, os estados de confirmação, a leitura em desktop e a disposição mobile antes de aplicar o padrão aos demais roteiros.
+- A grade horizontal deve ser dimensionada a partir da quantidade real de cidades-base: cada cidade ocupa uma coluna visual mais larga e cada trecho intermediário uma coluna mais estreita. Não fixar o layout em quatro cidades nem em uma quantidade predeterminada de colunas.
+- Para roteiros com até cinco cidades-base, manter a sequência horizontal em desktop. Acima de cinco bases, usar uma coluna vertical para preservar a largura mínima de leitura dos cards e conectores; não reduzir tipografia nem comprimir textos para forçar a sequência horizontal.
+- Abaixo do breakpoint mobile/tablet definido no CSS compartilhado, empilhar cidades e conectores verticalmente, mantendo a ordem da rota.
+- Para N cidades-base consecutivas, existem N−1 posições de conectores. O último card nunca recebe conector de saída.
+- Quando uma posição intermediária não tiver item correspondente em `trip_transfers`, apresentar um conector textual neutro “Deslocamento a definir”, com origem e destino. Não inferir ícone, modalidade, duração, custo ou estado.
+- Se houver apenas uma cidade-base, apresentar somente o card, sem gerar colunas ou conectores adicionais.
+- O piloto inicial é o roteiro do Egito. Validar sequências com duas, três, quatro, cinco e mais de cinco bases, além de trecho sem dados de transporte, em desktop e celular antes de aplicar o padrão aos demais roteiros.
