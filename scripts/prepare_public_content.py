@@ -59,6 +59,76 @@ def filter_public_blocks(text):
     return filtered, count
 
 
+def prepare_editorial_headings(text):
+    """Remove numbering from published headings; keep source Markdown unchanged."""
+    text = re.sub(
+        r'^(#{1,6})[ \\t]+(?:\\d+(?:\\.\\d+)*[.)]?)[ \\t]+',
+        r'\\1 ',
+        text,
+        flags=re.M,
+    )
+    text = re.sub(
+        r'^##[ \\t]+Bloco C[ \\t]*[—–-][ \\t]*Transformar em roteiro executável[ \\t]*    changed = []
+    for path in sorted(TRIPS_DIR.glob("*.md")):
+        original = path.read_text(encoding="utf-8")
+        _, metadata = extract_frontmatter(original)
+        if not is_marked(metadata):
+            continue
+        filtered, count = filter_public_blocks(original)
+        filtered = prepare_editorial_headings(filtered)
+        path.write_text(filtered, encoding="utf-8")
+        changed.append((path.relative_to(ROOT), count, len(original), len(filtered)))
+    if not changed:
+        print("Nenhum roteiro marcado para publicação seletiva.")
+        return
+    for path, count, before, after in changed:
+        print(f"{path}: {count} blocos públicos; {before} → {after} caracteres no build")
+    print("Conteúdo fora dos blocos públicos excluído antes do Jekyll.")
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except Exception as exc:
+        print(f"ERRO ao preparar conteúdo público: {exc}", file=sys.stderr)
+        raise SystemExit(1)
+,
+        '## Roteiro e logística',
+        text,
+        flags=re.M | re.I,
+    )
+    text = re.sub(
+        r'^##[ \\t]+Bloco D[ \\t]*[—–-][ \\t]*Preparar e controlar[ \\t]*    changed = []
+    for path in sorted(TRIPS_DIR.glob("*.md")):
+        original = path.read_text(encoding="utf-8")
+        _, metadata = extract_frontmatter(original)
+        if not is_marked(metadata):
+            continue
+        filtered, count = filter_public_blocks(original)
+        path.write_text(filtered, encoding="utf-8")
+        changed.append((path.relative_to(ROOT), count, len(original), len(filtered)))
+    if not changed:
+        print("Nenhum roteiro marcado para publicação seletiva.")
+        return
+    for path, count, before, after in changed:
+        print(f"{path}: {count} blocos públicos; {before} → {after} caracteres no build")
+    print("Conteúdo fora dos blocos públicos excluído antes do Jekyll.")
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except Exception as exc:
+        print(f"ERRO ao preparar conteúdo público: {exc}", file=sys.stderr)
+        raise SystemExit(1)
+,
+        '## Preparação e informações práticas',
+        text,
+        flags=re.M | re.I,
+    )
+    return text
+
+
 def main():
     changed = []
     for path in sorted(TRIPS_DIR.glob("*.md")):
