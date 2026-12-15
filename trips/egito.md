@@ -916,10 +916,6 @@ fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
 %}
 
 
-<section class="ticket-reference" markdown="1">
-
-
-
 <h4 class="experience-region" id="luxor">Luxor</h4>
 
 
@@ -1121,6 +1117,8 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 
 
 
+<section class="ticket-reference" markdown="1">
+
 #### Ingressos e custos de referência
 
 <p class="ticket-reference__intro">Tarifas publicadas pelo Ministério do Turismo e Antiguidades para visitantes estrangeiros, consultadas em dezembro de 2026; sujeitas a reajustes e diferenças entre temporada de inverno/verão. A tabela oficial distingue ingresso de sítio, serviços especiais e horários. Confirmar preço e inclusões na data da visita.</p>
@@ -1224,58 +1222,6 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   where_content="Lojas e carrinhos de café da manhã no centro são pistas adequadas; não foi encontrada confirmação recente e específica de ful/ta’ameya em uma unidade de Felfela ou Gad. A descrição tradicional de ful e ta’ameya como itens comuns do café da manhã é apoiada por <a href='https://www.egyptarch.gov.eg/sites/default/files/pdf/Books/Culture%20Shock_Egypt.pdf'>CultureShock! Egypt</a> (capítulo Breakfast) e pela ficha institucional do <a href='https://prod.lsa.umich.edu/content/dam/kelsey-assets/kelsey-images/education/educational-resources/recipes/recipe_egypt_ful-medames.pdf'>Kelsey Museum, University of Michigan</a>. Oferta por estabelecimento: não confirmada."
 %}
 
-<h4 class="experience-region" id="gastronomia-luxor">Luxor</h4>
-
-{% include trip/food-card.html
-  type="dish"
-  title="Molokhia e fatta"
-  eyebrow="Culinária egípcia · pratos tradicionais"
-  image="https://commons.wikimedia.org/wiki/Special:FilePath/EgyptianMolokheya.jpg?width=960"
-  image_alt="Molokhia egípcia"
-  image_caption_html="Foto: Rakkalrast, Wikimedia Commons, CC0 — <a href='https://commons.wikimedia.org/wiki/File:EgyptianMolokheya.jpg'>origem</a>. A imagem representa a molokhia, não a fatta."
-  lead="Preparações de cozinha doméstica presentes em ocasiões familiares e menus tradicionais, com variações regionais."
-  fact1_icon="/assets/icons/utensils.svg"
-  fact1_label="Perfil"
-  fact1_value="Ensopado e prato de arroz/pão"
-  fact2_icon="/assets/icons/clock.svg"
-  fact2_label="Quando comer"
-  fact2_value="Refeição principal"
-  fact3_icon="/assets/icons/map-pin.svg"
-  fact3_label="Relação com o destino"
-  fact3_value="Culinária egípcia"
-  detail1_title="Composição"
-  detail1_content="Molokhia: folhas de jute com alho e coentro, frequentemente servidas com arroz e carne. Fatta: pão, arroz e molho de alho/vinagre, podendo levar carne."
-  detail2_title="Como pedir"
-  detail2_content="Perguntar se a molokhia é servida com coelho, frango ou carne bovina e se a fatta é porção individual ou para compartilhar."
-  where_title="Onde experimentar"
-  where_content="O <strong>Sofra Restaurant & Café</strong> é associado a pratos caseiros egípcios; guia local atualizado em 2026 menciona molokhia, tagines e mahshi, mas não é menu primário. <a href='https://www.theluxorguide.com/city/luxor/articles/the-sugar-and-spice-trail-through-luxor-s-home-kitchens'>The Luxor Guide — cozinhas de Luxor</a>. Confirmar o prato do dia diretamente. O <strong>El-Kababgy</strong> também é citado para fatta e hamam mahshi no mesmo guia; não há confirmação de menu oficial atual."
-%}
-
-{% include trip/food-card.html
-  type="dish"
-  title="Hamam mahshi (pombo recheado)"
-  eyebrow="Culinária egípcia · ocasiões especiais"
-  image="https://commons.wikimedia.org/wiki/Special:FilePath/Hamam_mahshi.jpg?width=960"
-  image_alt="Hamam mahshi, pombo recheado"
-  image_caption_html="Foto: medea_material, Wikimedia Commons, CC BY 2.0 — <a href='https://commons.wikimedia.org/wiki/File:Hamam_mahshi.jpg'>origem e licença</a>."
-  lead="Prato tradicional de ocasiões especiais, também encontrado em restaurantes de culinária egípcia."
-  fact1_icon="/assets/icons/utensils.svg"
-  fact1_label="Perfil"
-  fact1_value="Pombo recheado"
-  fact2_icon="/assets/icons/clock.svg"
-  fact2_label="Quando comer"
-  fact2_value="Refeição principal · ocasião especial"
-  fact3_icon="/assets/icons/map-pin.svg"
-  fact3_label="Relação com o destino"
-  fact3_value="Culinária egípcia"
-  detail1_title="Composição"
-  detail1_content="Pombo recheado com arroz ou freekeh (trigo verde), conforme a receita da casa; normalmente assado ou grelhado após o recheio."
-  detail2_title="Como pedir"
-  detail2_content="Confirmar preço por unidade, tamanho e acompanhamentos antes de pedir."
-  where_title="Onde procurar"
-  where_content="<strong>Al-Sahaby Lane</strong> e <strong>El-Kababgy Luxor</strong> são citados por guia local de 2026 como locais que servem hamam mahshi; isso é evidência secundária, não menu oficial consultado. <a href='https://www.theluxorguide.com/city/luxor/articles/the-sugar-and-spice-trail-through-luxor-s-home-kitchens'>The Luxor Guide — especialidades de Luxor</a>. Confirmar disponibilidade, preço por unidade e acompanhamentos antes de pedir."
-%}
-
 <h4 class="experience-region" id="gastronomia-aswan">Aswan</h4>
 
 {% include trip/food-card.html
@@ -1326,6 +1272,59 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   detail2_content="Perguntar se é preparado na hora e se contém açúcar."
   where_title="Onde procurar"
   where_content="Cafés e restaurantes em Aswan; não foi localizada confirmação de karkadeh no menu de um estabelecimento específico. A UNIDO identifica o karkade como infusão consumida quente ou fria e destaca Aswan e Qena como áreas produtoras de hibisco no Alto Egito. <a href='https://www.unido.org/sites/default/files/files/2020-08/Inventorying_of_Egypian_Terroir_Food_Products.pdf'>UNIDO — Inventorying Egyptian Terroir Food Products</a> (seção Hibiscus)."
+%}
+
+
+<h4 class="experience-region" id="gastronomia-luxor">Luxor</h4>
+
+{% include trip/food-card.html
+  type="dish"
+  title="Molokhia e fatta"
+  eyebrow="Culinária egípcia · pratos tradicionais"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/EgyptianMolokheya.jpg?width=960"
+  image_alt="Molokhia egípcia"
+  image_caption_html="Foto: Rakkalrast, Wikimedia Commons, CC0 — <a href='https://commons.wikimedia.org/wiki/File:EgyptianMolokheya.jpg'>origem</a>. A imagem representa a molokhia, não a fatta."
+  lead="Preparações de cozinha doméstica presentes em ocasiões familiares e menus tradicionais, com variações regionais."
+  fact1_icon="/assets/icons/utensils.svg"
+  fact1_label="Perfil"
+  fact1_value="Ensopado e prato de arroz/pão"
+  fact2_icon="/assets/icons/clock.svg"
+  fact2_label="Quando comer"
+  fact2_value="Refeição principal"
+  fact3_icon="/assets/icons/map-pin.svg"
+  fact3_label="Relação com o destino"
+  fact3_value="Culinária egípcia"
+  detail1_title="Composição"
+  detail1_content="Molokhia: folhas de jute com alho e coentro, frequentemente servidas com arroz e carne. Fatta: pão, arroz e molho de alho/vinagre, podendo levar carne."
+  detail2_title="Como pedir"
+  detail2_content="Perguntar se a molokhia é servida com coelho, frango ou carne bovina e se a fatta é porção individual ou para compartilhar."
+  where_title="Onde experimentar"
+  where_content="O <strong>Sofra Restaurant & Café</strong> é associado a pratos caseiros egípcios; guia local atualizado em 2026 menciona molokhia, tagines e mahshi, mas não é menu primário. <a href='https://www.theluxorguide.com/city/luxor/articles/the-sugar-and-spice-trail-through-luxor-s-home-kitchens'>The Luxor Guide — cozinhas de Luxor</a>. Confirmar o prato do dia diretamente. O <strong>El-Kababgy</strong> também é citado para fatta e hamam mahshi no mesmo guia; não há confirmação de menu oficial atual."
+%}
+
+{% include trip/food-card.html
+  type="dish"
+  title="Hamam mahshi (pombo recheado)"
+  eyebrow="Culinária egípcia · ocasiões especiais"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Hamam_mahshi.jpg?width=960"
+  image_alt="Hamam mahshi, pombo recheado"
+  image_caption_html="Foto: medea_material, Wikimedia Commons, CC BY 2.0 — <a href='https://commons.wikimedia.org/wiki/File:Hamam_mahshi.jpg'>origem e licença</a>."
+  lead="Prato tradicional de ocasiões especiais, também encontrado em restaurantes de culinária egípcia."
+  fact1_icon="/assets/icons/utensils.svg"
+  fact1_label="Perfil"
+  fact1_value="Pombo recheado"
+  fact2_icon="/assets/icons/clock.svg"
+  fact2_label="Quando comer"
+  fact2_value="Refeição principal · ocasião especial"
+  fact3_icon="/assets/icons/map-pin.svg"
+  fact3_label="Relação com o destino"
+  fact3_value="Culinária egípcia"
+  detail1_title="Composição"
+  detail1_content="Pombo recheado com arroz ou freekeh (trigo verde), conforme a receita da casa; normalmente assado ou grelhado após o recheio."
+  detail2_title="Como pedir"
+  detail2_content="Confirmar preço por unidade, tamanho e acompanhamentos antes de pedir."
+  where_title="Onde procurar"
+  where_content="<strong>Al-Sahaby Lane</strong> e <strong>El-Kababgy Luxor</strong> são citados por guia local de 2026 como locais que servem hamam mahshi; isso é evidência secundária, não menu oficial consultado. <a href='https://www.theluxorguide.com/city/luxor/articles/the-sugar-and-spice-trail-through-luxor-s-home-kitchens'>The Luxor Guide — especialidades de Luxor</a>. Confirmar disponibilidade, preço por unidade e acompanhamentos antes de pedir."
 %}
 
 <h4 class="experience-region" id="restaurantes">Restaurantes para conhecer</h4>
