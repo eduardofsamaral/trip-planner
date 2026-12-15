@@ -290,9 +290,9 @@ end_city: "Recife"
 
 ## Visão geral da viagem
 
-## Bloco A — Decidir se vale a pena
+### Decidir se vale a pena
 
-### 1. Resumo executivo e ficha de decisão
+#### Resumo executivo e ficha de decisão
 
 **Objetivo:** viagem cultural e arqueológica pelo Egito Antigo e pelo Vale do Nilo, com bases no Cairo/Gizé, Aswan e Luxor.
 
@@ -312,7 +312,7 @@ end_city: "Recife"
 
 **Decisões preservadas:** Egito independente da Turquia; Marrocos separado; fevereiro–março como janela principal; sequência Cairo/Gizé → Aswan → Luxor → Cairo; 16 dias e 13 noites. Abu Simbel será avaliado como excursão organizada desde Aswan; pernoite não aprovada.
 
-### 2. Atratividade e experiências prioritárias
+#### Atratividade e experiências prioritárias
 
 A viagem concentra-se no patrimônio do Egito Antigo e no eixo do Nilo:
 
@@ -323,7 +323,7 @@ A viagem concentra-se no patrimônio do Egito Antigo e no eixo do Nilo:
 
 A escolha de fevereiro–março privilegia condições mais suportáveis no sul do país. O roteiro deve começar cedo nas atrações externas e manter margem para calor, vento e poeira.
 
-### 3. Época recomendada e comparativo sazonal
+#### Época recomendada e comparativo sazonal
 
 #### Janela principal e ano-base do orçamento
 **Período principal escolhido pelo usuário:** fevereiro–março de 2027.
@@ -351,17 +351,17 @@ As janelas são orientações climáticas baseadas em normais e não garantem co
 
 Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2010, compiladas e atualizadas em 02/12/2026: https://egypttravel.com/weather/ ; comparação de normais 1991–2020: https://www.vaderetravel.com/journal/best-time-to-visit-egypt-cairo-luxor
 
-### 4. Viabilidade, rota e duração
+#### Viabilidade, rota e duração
 
 **Avaliação preliminar: viável em duração, com 16 dias porta a porta e 13 noites**, abaixo do limite de 30 dias. A operação depende de confirmar voos internacionais, voos domésticos Cairo–Aswan e Luxor–Cairo, trem/transfer Aswan–Luxor e excursão compartilhada a Abu Simbel. O passeio compartilhado consultado dura cerca de 10 horas; será um dia longo, sem outra atividade programada. A pernoite permanece alternativa opcional e não aprovada.
 
-## Bloco B — Definir o formato da viagem
+### Formato, noites e orçamento
 
-### 5. Orçamento resumido e custo-benefício
+#### Orçamento resumido e custo-benefício
 
 **Estimativa atualizada de planejamento para duas pessoas:** **R$ 37.200–54.000**, com contingência de 10%, para 16 dias e 13 noites na sequência Cairo/Gizé → Aswan → Luxor → Cairo, incluindo excursão compartilhada organizada a Abu Simbel desde Aswan. A mudança de ordem mantém dois voos domésticos e um deslocamento terrestre/ferroviário entre as bases; a faixa global permanece como provisão, não cotação. A variante com pernoite em Abu Simbel não está incluída.
 
-### 6. Rota detalhada e sequência geográfica
+#### Rota detalhada e sequência geográfica
 
 **Sequência de referência adotada:** Recife (REC) → Cairo/Gizé → Aswan → Luxor → Cairo (conexão/retorno) → Recife (REC).
 
@@ -370,14 +370,14 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 - **Abu Simbel:** não é parada obrigatória da rota-base. A excursão compartilhada organizada desde Aswan é o formato de referência; a chegada a Aswan em 01/03 ocorre após o Festival Solar de Abu Simbel (22/02), evitando concentrar a estadia na data do evento; a pernoite terrestre é alternativa opcional e a opção aérea depende de operação e custo comprovados.
 - Alexandria, Mar Vermelho, Sinai e outros destinos não fazem parte desta versão e não devem ser acrescentados sem reavaliar duração e escopo.
 
-#### Configuração de duração
+##### Configuração de duração
 - **Cenário de referência:** 16 dias porta a porta e 13 noites, com excursão organizada de um dia a Abu Simbel desde Aswan, sem pernoite no destino.
 - **Variante opcional não aprovada:** 16 dias e 13 noites, com uma noite em Abu Simbel substituindo uma noite de Aswan; depende de validação de transporte, hospedagem e retorno e não integra a estimativa principal.
 - **Alternativa curta:** Cairo/Gizé + Luxor, aproximadamente 10–13 dias incluindo voos; Aswan/Abu Simbel ficariam fora dessa configuração.
 
-### Distribuição de noites e estratégia de permanência
+#### Distribuição de noites e estratégia de permanência
 
-#### 7.1 Distribuição de noites e estratégia de permanência
+##### Distribuição de noites e estratégia de permanência
 
 | Base / bloco | Datas de hospedagem | Noites | Estratégia |
 |---|---|---:|---|
@@ -389,160 +389,45 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 
 **Variante com pernoite em Abu Simbel (não aprovada):** substituir uma das quatro noites de Aswan por uma noite em Abu Simbel, mantendo 13 noites. Essa variante exige pesquisa própria de unidade, transfer, alimentação, disponibilidade e custo, e não integra o roteiro nem o orçamento-base.
 
-### 7.5 Comparação final e estratégia de hospedagem
-
-**Snapshot de cotações preliminares — 15/12/2026:** valores para 2 adultos e 1 quarto nas datas de referência; não constituem reserva nem shortlist elegível até confirmar unidade, banheiro privativo e condições finais.
-
-| Bloco | Propriedade | Total observado | Teto do bloco | Estado |
-|---|---|---:|---:|---|
-| Cairo inicial · 5 noites | Steigenberger El Tahrir | US$ 676 | US$ 1.000 | Abaixo do teto; tarifa reembolsável, categoria/banheiro e taxas finais por validar |
-| Aswan · 4 noites | Hapi Hotel | US$ 223 | US$ 800 | Total-base abaixo do teto; padrão simples, política documental, unidade e taxas finais por validar |
-| Aswan · 4 noites | Basma Hotel | US$ 680 | US$ 800 | Total-base abaixo do teto; unidade, taxas e micro-localização menos caminhável por validar |
-| Luxor · 3 noites | Aracan Eatabe | US$ 262 Axel (referência atual) · Booking anterior: US$ 297,08 base / US$ 335,57 reembolsável | US$ 600 | Abaixo do teto; cancelamento grátis até 23/02 na tarifa reembolsável; unidade por validar |
-| Luxor · 3 noites | Iberotel Luxor | US$ 393 reembolsável | US$ 600 | Total-base abaixo do teto; cancelamento grátis até 25/02; unidade, banheiro e taxas finais por validar |
-| Cairo final · 1 noite | Steigenberger El Tahrir | US$ 162 | US$ 200 | Abaixo do teto; categoria/banheiro da tarifa por validar |
-
-Os totais de cada cidade não devem ser somados como se formassem uma única proposta de reserva: são referências de fornecedores/canais distintos, com políticas e condições ainda não uniformizadas. A tarifa do Cairo inicial (US$ 676) foi publicada com impostos e taxas incluídos; para as demais cotações, o valor total final com todos os encargos obrigatórios precisa ser reaberto e conferido antes de comparar com o teto. A soma ilustrativa de uma combinação (Steigenberger + Hapi + Aracan + Steigenberger) seria US$ 1.352,08 para 13 noites; usando Basma no lugar de Hapi, US$ 1.805,08. São referências de canais distintos, não orçamento contratável nem confirmação de disponibilidade simultânea. O teto global de hospedagem continua US$ 2.600.
-
-
-
-##### 7.5.1 Comparação global e distribuição do orçamento
-
-Os nomes acima formam uma **lista de triagem econômica**, não uma shortlist final. A prioridade aprovada nesta revisão é limitar a hospedagem a **US$ 200 por noite por quarto para duas pessoas, já incluindo impostos e taxas**, sem flexibilizar os requisitos eliminatórios. Para as 13 noites, o teto agregado é **US$ 2.600**: Cairo inicial (5 noites) até US$ 1.000; Aswan (4) até US$ 800; Luxor (3) até US$ 600; Cairo final (1) até US$ 200. Buscar tarifas-base preferencialmente até US$ 170–175/noite para absorver impostos e taxas, mas comparar sempre o total final. Nenhuma disponibilidade ou tarifa contínua para todos os blocos foi confirmada nesta atualização.
-
-##### 7.5.2 Requisitos eliminatórios e validação das propriedades
-
-Premissas eliminatórias: quarto duplo de uso exclusivo, banheiro privativo dentro da unidade, climatização adequada ao período, configuração de camas confirmada e condições compatíveis com uma estadia confortável. Dormitórios e banheiros compartilhados ficam excluídos. Nenhuma propriedade está selecionada ou reservada.
-
-**Nota documental — hospedagem no Egito:** a exigência de certidão de casamento encontrada em algumas fontes é associada principalmente a casais egípcios ou a situações em que um dos hóspedes é cidadão egípcio; não deve ser generalizada como requisito para dois turistas estrangeiros. Para este roteiro, considerar os dois hóspedes como portadores de passaportes brasileiros. Não solicitar nem presumir certidão de casamento como requisito geral, e não excluir propriedades ou bairros por avisos genéricos que aparentem se referir a residentes ou cidadãos egípcios. Distinguir essa questão de tarifas promocionais exclusivas para egípcios ou residentes, que podem exigir comprovação de elegibilidade. Se uma propriedade apresentar uma política específica que contradiga essa orientação ou não esclareça a condição para estrangeiros, registrar a pendência e confirmar diretamente antes da reserva.
-
-**Prioridade desta etapa:** a análise territorial dos bairros vem primeiro e permanece válida independentemente da conclusão sobre hotéis. Manter como foco principal os dados de localização, conveniência cotidiana, caminhabilidade, serviços, acesso às atrações e logística porta a porta. A pesquisa de propriedades fica em segundo plano e não deve alterar a recomendação de bairro apenas porque uma ou mais propriedades apresentaram entraves documentais.
-
-Antes de classificar qualquer propriedade como recomendada, registrar para a mesma combinação de datas e ocupação:
-- entrada e saída reais por bloco: Cairo inicial (5 noites), Aswan (4), Luxor (3) e Cairo final (1); duas pessoas, uma unidade;
-- tipo de quarto, configuração de camas e confirmação explícita de banheiro privativo dentro da unidade;
-- ar-condicionado, água quente, limpeza, ruído, elevador/acesso com malas, recepção e check-in tardio;
-- total de todas as noites, impostos, taxas, café da manhã, caução, moeda, pagamento e cancelamento;
-- nota, volume e recência das avaliações, além de padrões negativos;
-- distância em linha reta separada do tempo real porta a porta até atrações, estação/aeroporto, restaurantes, mercados e farmácias;
-- caminhabilidade, iluminação, travessias, retorno à noite e funcionamento dos serviços nos horários prováveis;
-- disponibilidade apresentada ou confirmada no fluxo de reserva, sem concluir reserva.
-
-##### 7.5.3 Prioridade territorial, reconciliação orçamentária e pendências
-
-**Reconciliação orçamentária:** o teto de hospedagem de US$ 2.600 é uma provisão máxima de planejamento, não cotação confirmada. A faixa global de R$ 37.200–54.000 permanece provisória e ainda não foi recalculada com essa nova provisão; revisar o orçamento completo após fechar tarifas reais e câmbio. Se não houver opções adequadas dentro do limite, ampliar a pesquisa por propriedades na mesma região e áreas adjacentes antes de propor mudança de bairro ou exceção. Não reduzir privacidade, banheiro privativo, climatização, segurança prática ou conveniência cotidiana para encaixar artificialmente a faixa.
-
-**Triagem tarifária econômica consultada em 15/12/2026 — referências indicativas, não cotações confirmadas para as datas do roteiro:**
-- Cairo/Downtown: [Booking.com — hotéis econômicos em Downtown](https://www.booking.com/budget/district/eg/cairo/downtown.html), com referências a partir de US$ 48,66–87,98 para algumas propriedades; [hotéis 3 estrelas perto de Tahrir](https://www.booking.com/threestars/landmark/eg/tahrir-square.html), com Grand City Palace, City Stars, Karma Cairo e Royal Town em faixas publicadas inferiores a US$ 80 em parte da oferta; [rotas e hotéis econômicos próximos à AUC/Tahrir](https://www.booking.com/budget/landmark/eg/auc-tahrir-square.html). Valores variam por data e tipo de quarto.
-- Cairo/Gizé: [Stay Inn Hotel Cairo — calendário de preços de março/2027](https://helloaxel.com/en/hotels/giza/stay-inn-hotel-cairo-hotel-1451464), que mostrava US$ 525 para 16–21/03 (média de US$ 105/noite, antes da validação de impostos e condições); essa referência fica abaixo do novo teto nominal, mas não confirma o total final nem torna a localização automaticamente preferível a Downtown/Tahrir.
-- Aswan: [Bed&Market — preços por propriedade, dezembro/2026–março/2027](https://bedandmarket.com/en/market/aswan/prices-by-place), com referências agregadas de US$ 43 para Keylany, US$ 63 para Hapi, US$ 45 para Aswan Nile Plaza, US$ 143 para Aswan Plaza e US$ 147 para Obelisk; não são tarifas das datas exatas nem confirmação de banheiro privativo.
-- Luxor: [Booking.com — hotéis econômicos na margem leste](https://www.booking.com/budget/district/eg/luxor/eastbank.html), [hotéis econômicos em Luxor](https://www.booking.com/budget/city/eg/luxor.html) e [Vio — filtro de banheiro privativo na margem leste](https://www.vio.com/p/831649/en/egypt/luxor/east-bank/f/private-bathroom). Referências publicadas incluem Lotus Luxor, Gaddis, Rezeiky, Oasis/City Hotel e Aracan Eatabe; confirmar categoria e total com impostos.
-- [Signature House Luxor — exemplo de tarifa publicada](https://www.booking.com/hotel/eg/signature-house-luxor.html), com quarto/apartamento para duas pessoas e banheiro privativo, mas tarifa promocional e impostos excluídos; não confirma disponibilidade para as datas do roteiro.
-
-**Fontes territoriais consultadas em 15/12/2026:**
-- Cairo: [EgyptTravel — comparação Downtown, Garden City, Zamalek e Gizé](https://egypttravel.com/cairo/where-to-stay/); [Holiday in Egypt — guia por bairros](https://holidayinegypt.net/en/where-to-stay/where-to-stay-in-cairo); [Kempinski — localização oficial em Garden City](https://www.kempinski.com/en/nile-hotel/overview/hotel-information/location).
-- Aswan: [Obelisk Hotels — site oficial e localização na Corniche](https://obeliskhotels.com/); [Obelisk — contato e endereços das unidades](https://obeliskhotels.com/contact/); [Booking.com — Aswan Plaza Hotel, endereço e avaliações](https://www.booking.com/hotel/eg/citymax-aswan-plaza.pt-br.html).
-- Luxor: [EgyptTravel — East Bank e West Bank](https://egypttravel.com/luxor/where-to-stay/); [Noble Travel — comparação das margens](https://www.nobletravel.com.au/egypt-travel-guide/where-to-stay-in-luxor/); [Steigenberger — localização e acesso à estação](https://hrewards.com/en/steigenberger-nile-palace-luxor/location-direction); [Aracan Eatabe — ficha e localização](https://www.karnak-group.com/en/destinations/luxor/hotels/aracan-eatabe-luxor-hotel).
-
-**Prioridade atual:** consolidar primeiro a leitura dos bairros e micro-regiões já comparados em Cairo, Aswan e Luxor. Os dados de propriedades permanecem como referências secundárias, não como shortlist; a pesquisa tarifária e a validação documental serão retomadas depois, sem reabrir automaticamente as decisões territoriais. **Pendências posteriores:** cotar propriedades com datas finais; comparar unidades equivalentes; calcular percursos porta a porta a partir dos endereços exatos; confirmar transfer e pick-up de Abu Simbel; reconciliar custos por base. Nenhuma hospedagem foi aprovada ou reservada.
-
-### 8. Bate-voltas por cidade-base
-Os tempos são estimativas por sentido, da hospedagem até a entrada/área de visita, e variam com trânsito, pontos de controle, permissões locais e operador contratado. No Egito, confirmar a operação e as instruções de segurança imediatamente antes de cada excursão.
-
-| Cidade-base | Destino / bate-volta | Foco | Tempo estimado por sentido | Avaliação |
-|---|---|---|---|---|
-| **Cairo/Gizé** | Saqqara + Mênfis | Necrópole de Saqqara, pirâmide de Djoser, sítios funerários e vestígios da antiga capital de Mênfis | Estimar **1h–1h30 porta a porta** por sentido desde hotel central, conforme trânsito e localização da hospedagem | **Recomendado — dia inteiro.** Já está previsto no calendário. Contratar motorista/guia com percurso e preço definidos; a combinação por transporte público tende a consumir muito tempo. |
-| **Aswan** | Abu Simbel — opção aérea ou terrestre com pernoite | Templos de Ramsés II e Nefertari, Patrimônio Mundial da Núbia | Estrada: cerca de **3–3h30 por sentido**; voo: cerca de 40–45 min por trecho, além dos transfers | **Excursão compartilhada organizada de dia inteiro — formato de referência.** Saída muito cedo desde Aswan e retorno no mesmo dia; jornada publicada em torno de 10 horas. É cansativa e não deve ser confundida com bate-volta independente ou passeio leve. Confirmar duração, ingresso, guia, alimentação, checkpoints e política de cancelamento. A pernoite terrestre continua como alternativa opcional, não aprovada. |
-| **Luxor** | Dendera — Templo de Hathor | Templo muito bem preservado, teto pintado, capelas e criptas | Cerca de **1h–1h30 por sentido** por estrada; estimar até 1h30 porta a porta | **Opcional — meio dia longo ou dia leve.** Tem valor arqueológico alto, mas não está incluído no calendário atual de 3 noites em Luxor, que já reserva dias para as margens leste e oeste. Incluir apenas substituindo uma visita local ou acrescentando uma noite. |
-| **Luxor (alternativa longa)** | Abydos + Dendera | Templo de Seti I, relevos e lista real de Abydos, além do Templo de Hathor em Dendera | Abydos: cerca de 2h30–3h por estrada por sentido; circuito combinado exige aproximadamente **10–11 h porta a porta** | **Possível, porém muito cansativo — dia inteiro.** Não recomendado na versão atual de 3 noites em Luxor. Só considerar com interesse arqueológico específico e após validar permissões, pontos de controle, horários e segurança. |
-
-### Destinos que não devem ser bate-voltas neste roteiro
-
-- **Edfu e Kom Ombo:** são mais lógicos como paradas de passagem no deslocamento Aswan–Luxor ou como excursões incluídas em cruzeiro pelo Nilo; não duplicar como ida e volta desde Luxor ou Aswan sem redesenhar o transporte.
-- **Abu Simbel:** não recomendar o percurso rodoviário como bate-volta independente. A decisão atual, porém, considera uma **excursão compartilhada organizada**, com logística de grupo, saída muito cedo e jornada total anunciada em torno de 10 horas. Ela permanece no calendário de referência como dia excepcionalmente longo, seguido por um dia livre/margem em Aswan. Se a operação, o conforto ou os horários não forem satisfatórios, reavaliar a pernoite terrestre (opcional, não aprovada) ou retirar a visita; não converter automaticamente em voo.
-- **Cairo, Luxor e Aswan:** mantêm hospedagens próprias; não devem ser convertidas em excursões umas das outras.
-
-### Aplicação ao calendário atual
-
-- **Cairo/Gizé (primeira base):** manter Saqqara + Mênfis como bate-volta de dia inteiro, além das atrações do Cairo e de Gizé.
-- **Aswan (segunda base):** concentrar Philae, visitas locais e a avaliação da excursão organizada a Abu Simbel. A excursão compartilhada desde Aswan é a alternativa de interesse do usuário, mas duração, horário de saída, tempo no complexo e retorno precisam ser confirmados; a longa jornada rodoviária não deve ser tratada como passeio leve.
-- **Abu Simbel:** a pernoite terrestre permanece alternativa opcional, não aprovada. Se escolhida futuramente, substituir uma noite de Aswan e manter o retorno a essa base antes de seguir para Luxor. A opção aérea no mesmo dia depende de operação, transfers e tempo útil suficientes.
-- **Luxor (terceira base):** manter um dia para a margem leste (Karnak e Templo de Luxor) e outro para a margem oeste (Vale dos Reis, Hatshepsut e Colossos), com o terceiro dia como margem/visita complementar. Dendera não está incluída.
-- **Transfer Aswan → Luxor:** programar trem diurno ou transfer organizado, sem atração com horário rígido no dia de chegada. Edfu e Kom Ombo permanecem paradas opcionais de passagem, não visitas automaticamente incluídas.
-- **Retorno:** voar de Luxor para Cairo e manter a noite final de conexão antes do voo internacional.
-- **Dendera / Abydos:** opções adicionais em pesquisa, não acrescentadas às noites ou ao calendário-base.
-
-### Versão mais curta
+### Alternativa de viagem mais curta
 
 Com Cairo/Gizé e Luxor apenas, reservar aproximadamente 10–13 dias incluindo voos, conforme a malha aérea. Aswan e Abu Simbel são a extensão prioritária caso se queira aprofundar a experiência egípcia.
 
-### Ingressos e custos de referência
-
-<section class="ticket-reference" markdown="1">
-
-#### Tarifas por local
-
-<p class="ticket-reference__intro">Tarifas publicadas pelo Ministério do Turismo e Antiguidades para visitantes estrangeiros, consultadas em dezembro de 2026; sujeitas a reajustes e diferenças entre temporada de inverno/verão. A tabela oficial distingue ingresso de sítio, serviços especiais e horários. Confirmar preço e inclusões na data da visita.</p>
-
-<div class="ticket-reference__table-wrap" markdown="1">
-
-| Local | Referência por adulto | Observações |
-|---|---:|---|
-| Necrópole de Gizé | <strong>EGP 700</strong><span class="ticket-status ticket-status--published">Publicado</span> | Tarifa estrangeiro publicada; não inclui entrada interna nas pirâmides |
-| Pirâmide de Quéops | <strong>EGP 1.000</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adicional; tabela indica horário 7h–17h e pausa ao meio-dia |
-| Grande Museu Egípcio (GEM) | <strong>EGP 1.830</strong><span class="ticket-status ticket-status--published">Publicado</span> | Referência registrada desde 01/11/2026; confirmar no checkout |
-| Museu Nacional da Civilização Egípcia (NMEC) | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | Referência oficial; Galeria das Múmias Reais |
-| Cidadela de Saladino | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | Tarifa estrangeiro publicada; horário de inverno 8h–17h |
-| Saqqara — bilhete all-inclusive | <strong>EGP 1.400</strong><span class="ticket-status ticket-status--published">Publicado</span> | Inclui complexo de Djoser, tumbas listadas e Museu Imhotep; 8h–16h |
-| Karnak | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Não manter EGP 600 como tarifa atual sem validação |
-| Templo de Luxor | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Não manter EGP 500 como tarifa atual sem validação |
-| Vale dos Reis | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Bilhete padrão e tumbas especiais podem ser cobrados separadamente |
-| Templo de Hatshepsut | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Margem oeste de Luxor |
-| Templo de Philae | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Barco da marina pode ser custo separado |
-| Abu Simbel | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Confirmar tarifa e se o bilhete cobre os dois templos |
-
-</div>
-
-<aside class="ticket-reference__warning" aria-label="Aviso sobre o orçamento de ingressos">
-  <p class="ticket-reference__warning-title">Cesta de ingressos — precisa de recálculo</p>
-  <p>Não manter o total anterior de EGP 7.342 por adulto como confirmado: a tabela oficial consultada traz Saqqara all-inclusive por EGP 1.400 (não EGP 600), e tarifas de Luxor/Aswan precisam ser reconferidas. Fechar a cesta somente quando todos os valores estrangeiros da mesma versão da tabela estiverem verificados.</p>
-  <p class="ticket-reference__warning-note">Não inclui guias, barco de Philae, transporte, taxas de operador ou extras de tumbas.</p>
-</aside>
-
-<div class="ticket-reference__sources">
-  <p><strong>Fontes oficiais</strong></p>
-  <ul>
-    <li><a href="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf">Ministério do Turismo e Antiguidades do Egito — tabela oficial de ingressos</a></li>
-    <li><a href="https://egymonuments.com/">Egymonuments — portal oficial de venda</a></li>
-    <li><a href="https://tickets.gem.eg/">Grande Museu Egípcio — bilheteria oficial</a></li>
-  </ul>
-</div>
-
-</section>
-
-
-
-### 11. Atrações por modalidade de acesso e excursões específicas
-Classificação aplicada apenas às atrações deste roteiro: **A** — transporte público e caminhada; **B** — transporte público com conexão ou último trecho local; **C** — excursão recomendada, mas não obrigatória; **D** — serviço especializado praticamente necessário; **E** — operação sazonal, clima, reserva ou horário condicionante. A classificação não substitui a validação de horários e segurança.
-
-| Base / atração | Classe | Acesso autônomo | Excursão ou serviço | Tempo útil e observações | Pendências |
-|---|---|---|---|---|---|
-| Cairo — Museu Egípcio/Tahrir, centro histórico e Khan el-Khalili | A/B | Metrô, caminhada em trechos curtos e transporte por aplicativo para ligações menos práticas | Guia opcional para contexto histórico | Meio dia a dia inteiro, conforme combinação; evitar atravessar a cidade repetidamente | Conferir dias/horários e acessos vigentes |
-| Gizé — Pirâmides e Esfinge; Grande Museu Egípcio | B | Transporte urbano até a área, com último trecho por táxi/aplicativo ou transfer | Guia opcional; transfer facilita agrupar os dois locais | Dia inteiro se combinados; trânsito entre Gizé e o museu pode alterar o tempo disponível | Confirmar portões, ingressos com horário e logística de retorno |
-| Saqqara e Mênfis | C | Possível com combinação de transporte, mas pouco eficiente para visitar os sítios no mesmo dia | Motorista/guia ou excursão com preço e inclusões definidos | Dia inteiro; já previsto como excursão desde Cairo | Confirmar roteiro, entradas, espera, preço e cancelamento |
-| Luxor — Karnak e Templo de Luxor | A/B | Táxi/aplicativo e caminhada apenas nos trechos próximos; transporte público local pode exigir adaptação | Guia opcional para interpretação | Meio dia a dia leve; visitar cedo ou no fim da tarde conforme calor e horários | Confirmar horários e bilhetes |
-| Luxor — Vale dos Reis, Hatshepsut e Colossos de Memnon | C | Ferry e táxis podem funcionar, mas exigem coordenação entre sítios na margem oeste | Motorista/guia por meio período ou dia inteiro é a opção prática | Dia inteiro ou manhã longa; começar cedo e agrupar por margem | Confirmar ingressos, tumbas especiais, travessia e preço do veículo |
-| Dendera desde Luxor | C | Transporte público não é a opção mais simples para uma visita com tempo útil | Carro/guia ou excursão com retorno definido | Meio dia longo; estimativa atual de até 1h30 por sentido, sujeita a trânsito e controles | Confirmar permissões, operação, duração e segurança |
-| Abydos + Dendera desde Luxor | D | Não recomendado como deslocamento independente improvisado | Excursão privada/operador especializado | Dia inteiro muito longo; Abydos pode aproximar-se ou ultrapassar 3 h por sentido | Só reavaliar com interesse arqueológico prioritário e confirmação de rota/segurança |
-| Aswan — Philae | B | Transporte até a marina e barco local até a ilha | Barco/transfer local organizado; guia opcional | Meio dia, incluindo embarque e visita | Confirmar ponto de embarque, tarifa e horários |
-| Aswan — passeio pelo Nilo e vilarejos núbios | C | Algumas partes podem ser feitas independentemente, mas dependem de barco e acesso local | Barqueiro/operador local com preço e retorno combinados | Meio dia; evitar aceitar transporte informal sem preço claro | Confirmar operador, duração, inclusões e ponto de retorno |
-| Abu Simbel desde Aswan — voo | E | Não é acesso terrestre autônomo; depende de voo sazonal e transfer local | Bilhete aéreo e transfer aeroporto–templos, reservados separadamente ou em pacote | Pode viabilizar visita no mesmo dia; voos de cerca de 45 min por trecho e permanência de aproximadamente 1h30–2h no sítio | Confirmar operação na data, ida e volta, bagagem, transfer, cancelamento e margem |
-| Abu Simbel desde Aswan — excursão rodoviária compartilhada | D | Não é adequada como deslocamento independente; exige operador organizado | Excursão compartilhada de dia inteiro com pickup e retorno a Aswan | Produto consultado anuncia cerca de 10 h totais; estrada de aproximadamente 3–3h30 por sentido | Confirmar se ingresso e guia estão incluídos, hora de saída/retorno, checkpoints, alimentação, conforto do veículo e cancelamento. Dia seguinte reservado para descanso/margem. |
+## Roteiro por cidade-base
 
 <!-- PUBLIC:START -->
 
+<section class="trip-city-section" aria-labelledby="cairo-gize-title" markdown="1">
+
 {% include trip/city-chapter.html name="Cairo/Gizé" id="cairo-gize" %}
 
+#### Perfil e logística
+
+**Perfil:** cinco noites em uma única hospedagem para combinar Cairo central, museus, Gizé e Saqqara. Esta é a base turística principal do roteiro; a pernoite final no Cairo é tratada separadamente como conexão internacional, sem programação turística.
+
+**Recomendação territorial revisada: Downtown/Qasr el-Nil, no entorno caminhável de Tahrir e da estação Sadat.** Para os cinco dias iniciais, a concentração de alimentação, comércio, farmácias e transporte torna essa região o compromisso mais funcional para o conjunto do roteiro. Zamalek é a alternativa de conforto cotidiano; Garden City permanece condicional ao endereço e à oferta de serviços a pé.
+
+#### Transporte local
+
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚕</span><div><h5>Cairo e Gizé</h5><span class="transport-card__subtitle">Deslocamentos urbanos e sítios arqueológicos</span></div></div>
+
+  <div class="transport-options" role="list" aria-label="Modalidades de transporte local no Cairo e em Gizé">
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Metrô e caminhada em trechos adequados</strong></div>
+      <p>Úteis em deslocamentos urbanos compatíveis com a rede, a localização da hospedagem e as condições do dia. Não depender de caminhar entre atrações distantes.</p>
+    </article>
+    <article class="transport-option transport-option--preferred" role="listitem">
+      <div class="transport-option__top"><strong>Aplicativo, táxi identificado ou transfer</strong><span class="transport-option__tag">Mais prático para atrações afastadas</span></div>
+      <p>Usar para o Planalto de Gizé e o Grande Museu Egípcio. Confirmar portão de entrada, ponto de retorno, motorista e preço/forma de pagamento.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Motorista/guia por período ou excursão</strong></div>
+      <p>Mais adequado para combinar Saqqara e Mênfis no mesmo percurso. Definir roteiro, duração, inclusões, preço e retorno antes da contratação; o transporte público combinado pode consumir muito tempo.</p>
+    </article>
+  </div>
+  <p class="transport-card__note">Antes de iniciar uma corrida, combinar o preço ou confirmar o uso do taxímetro. Evitar ofertas espontâneas de transporte ou guia. Não alugar carro para dirigir no Cairo.</p>
+</div>
 
 #### Atrações
 
@@ -820,12 +705,6 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
   detail6_content=attraction_4_detail_6
 %}
 
-
-#### Bate-voltas e excursões desde Cairo/Gizé
-
-Saqqara + Mênfis é o bate-volta previsto desde esta base; Dendera e Abydos não pertencem a esta etapa.
-
-
 #### Gastronomia
 
 {% include trip/food-card.html
@@ -883,9 +762,6 @@ Saqqara + Mênfis é o bate-volta previsto desde esta base; Dendera e Abydos nã
   where_content="Lojas e carrinhos de café da manhã no centro são pistas adequadas; não foi encontrada confirmação recente e específica de ful/ta’ameya em uma unidade de Felfela ou Gad. A descrição tradicional de ful e ta’ameya como itens comuns do café da manhã é apoiada por <a href='https://www.egyptarch.gov.eg/sites/default/files/pdf/Books/Culture%20Shock_Egypt.pdf'>CultureShock! Egypt</a> (capítulo Breakfast) e pela ficha institucional do <a href='https://prod.lsa.umich.edu/content/dam/kelsey-assets/kelsey-images/education/educational-resources/recipes/recipe_egypt_ful-medames.pdf'>Kelsey Museum, University of Michigan</a>. Oferta por estabelecimento: não confirmada."
 %}
 
-
-
-
 ##### Restaurantes
 
 {% include trip/food-card.html
@@ -914,18 +790,9 @@ Saqqara + Mênfis é o bate-volta previsto desde esta base; Dendera e Abydos nã
   fact3_label="Funcionamento"
   fact3_value="Diariamente · 07h–01h* — *Horários divergentes entre diretórios; confirmar"%}
 
-
 #### Bairros e hospedagem
 
-##### 7.2 Cairo/Gizé — cinco noites iniciais e uma noite final
-
-###### 7.2.1 Perfil da base e logística
-
-**Perfil:** seis noites distribuídas em dois blocos (cinco no início e uma no retorno), para combinar Cairo central, museus e deslocamentos a Gizé/Saqqara. Manter uma única hospedagem durante o bloco inicial; a noite final é uma conexão independente e só deve repetir a propriedade se preço, guarda-bagagem e acesso ao aeroporto forem convenientes.
-
-**Recomendação territorial revisada: Downtown/Qasr el-Nil, no entorno caminhável de Tahrir e da estação Sadat.** Para os cinco dias iniciais, a concentração de alimentação, comércio, farmácias e transporte torna essa região o compromisso mais funcional para o conjunto do roteiro. Zamalek é a alternativa de conforto cotidiano; Garden City permanece condicional ao endereço e à oferta de serviços a pé.
-
-###### 7.2.2 Bairros e regiões
+##### Bairros e regiões
 
 A comparação foi refeita considerando os cinco dias de visitas, com um único hotel no bloco inicial. Os polos são: Gizé/GEM a oeste; Tahrir e museus centrais; Cairo histórico/Cidadela e Khan el-Khalili a leste/sudeste; Saqqara/Mênfis ao sul. Nenhum bairro elimina os deslocamentos longos para todos esses polos.
 
@@ -941,9 +808,6 @@ A comparação foi refeita considerando os cinco dias de visitas, com um único 
 
 Fontes consultadas em 15/12/2026: [Lonely Planet — bairros de Cairo](https://www.lonelyplanet.com/articles/best-neighborhoods-in-cairo) · [EgyptTravel — Downtown, Garden City, Zamalek e Gizé](https://egypttravel.com/cairo/where-to-stay/) · [Holiday in Egypt — comparação de bairros](https://holidayinegypt.net/en/where-to-stay/where-to-stay-in-cairo) · [Booking.com — hotéis em Downtown Cairo](https://www.booking.com/district/eg/cairo/downtown.html). Fontes editoriais ajudam a comparar perfis; o percurso final depende do endereço e do trânsito no horário.
 
-
-###### 7.2.4 Propriedades candidatas
-
 **Pesquisa comparativa — sem seleção ou reserva.** O teto permanece US$ 200/noite/quarto para duas pessoas, com impostos e taxas incluídos. Datas consultadas: Cairo inicial 24/02–01/03/2027 (5 noites) e Cairo final 08–09/03/2027 (1 noite), 2 adultos e 1 quarto. Há preços observados para as datas, mas as tarifas ainda não estão vinculadas a uma categoria de quarto confirmada com banheiro privativo; portanto, são cotações preliminares, não opções elegíveis.
 
 | Propriedade | Região/endereço | Evidência atual localizada | Adequação e pendências |
@@ -956,42 +820,49 @@ Fontes consultadas em 15/12/2026: [Lonely Planet — bairros de Cairo](https://w
 | **Kempinski Nile Hotel Garden City** | 12 Ahmed Ragheb, Garden City | Perfil local: 4,8/5 em 7.136 avaliações. [Site oficial](https://www.kempinski.com/en/nile-hotel) | Mantido como referência territorial/de padrão, não como opção presumidamente compatível com o teto. Garden City só vence se endereço e serviços próximos funcionarem a pé. |
 
 {% include trip/stay-card.html name="Steigenberger Hotel El Tahrir Cairo" status="Cotação observada — unidade por validar" area="Downtown / Qasr el-Nil / Tahrir" fit="Localização alinhada à região principal recomendada. É a referência de padrão para comparar com hotéis menores do entorno." price="US$ 676 total / 5 noites (24/02–01/03/2027), 2 adultos, somente hospedagem; impostos e taxas incluídos na tarifa publicada. Preço observado na publicação; revalidar no checkout antes de qualquer decisão." privacy="O hotel anuncia quartos duplos com banheiro privativo e ar-condicionado; a categoria anunciada não foi vinculada à tarifa observada de 5 noites." conditions="Categoria e cama exatas, disponibilidade atual, cancelamento e política de pagamento precisam ser reabertos no checkout. Tarifa de referência, não reserva." url="https://traveldeals.com/deals/steigenberger-hotel-el-tahrir-cairo-2027-02-24-7n-nr" %}
-{% include trip/stay-card.html name="Steigenberger Hotel El Tahrir Cairo — noite final" status="Cotação observada — unidade por validar" area="Downtown / Qasr el-Nil / Tahrir" fit="Permite testar a repetição da mesma propriedade no retorno, evitando uma segunda mudança de hotel no Cairo." price="US$ 162 total / 1 noite (08–09/03/2027), 2 adultos; tarifa indicada como reembolsável na consulta." privacy="O hotel dispõe de quartos duplos com banheiro privativo; confirmar que a tarifa específica corresponde a essa categoria." conditions="Confirmar preço final com taxas, prazo de cancelamento, categoria/cama e operação de transfer no período próximo ao Eid al-Fitr." url="https://traveldeals.com/stays/cairo/steigenberger-hotel-el-tahrir-cairo" %}
+
 
 {% include trip/stay-card.html name="Tahrir Plaza Suites" status="Categoria dupla documentada — sem cotação para as datas" area="Downtown / Tahrir — 19 Meret Basha Street" fit="Localização muito aderente ao eixo Tahrir e ao Museu Egípcio; mantém a base caminhável recomendada." price="Sem total confirmado para 24/02–01/03/2027 (5 noites), 2 adultos e 1 quarto. O calendário público consultado não apresentou essas datas." privacy="As categorias Hathor Deluxe Double (18 m²), Queen (20–22 m²) e King têm banheiro privativo e ar-condicionado descritos no canal de reservas." conditions="Escolher categoria dupla específica; confirmar disponibilidade, tarifa total com impostos/taxas, cancelamento, cama, ruído e condição atual da unidade. Nenhuma reserva." url="https://app.inn-connect.com/book/properties/Tahrir%20Plaza%20Suites" %}
 {% include trip/stay-card.html name="Grand City Palace Hotel" status="Categoria dupla documentada — sem cotação para as datas" area="Downtown / entorno de Tahrir — Al Amir Kedadar" fit="Localização central e potencialmente econômica; boa alternativa para cotação paralela ao Steigenberger." price="Sem tarifa confirmada para 24/02–01/03/2027 (5 noites), 2 adultos e 1 quarto. Preços de outras datas não foram usados como cotação." privacy="Booking.com descreve quartos Deluxe Double ou Twin para 2 hóspedes, com banheiro privativo e ar-condicionado." conditions="Nota publicada 8,3/10 em 160 avaliações. Confirmar configuração de cama, manutenção, ruído, total com impostos/taxas, cancelamento e disponibilidade." url="https://www.booking.com/hotel/eg/grand-city-palace-abdeen.html" %}
 
 **Leitura comparativa:** Tahrir Plaza Suites e Grand City Palace são os primeiros a cotar pela localização e possibilidade de caber no teto; Steigenberger é a comparação de padrão em Downtown. Novotel e Hilton Zamalek testam se a conveniência e o conforto de Zamalek compensam o deslocamento e o preço. Kempinski permanece apenas como referência de Garden City. O Steigenberger apresentou US$ 676 para o bloco inicial e US$ 162 para a noite final, ambos abaixo dos tetos parciais do Cairo; ainda falta vincular cada tarifa a uma unidade com banheiro privativo e revalidar taxas/condições. Tahrir Plaza Suites e Grand City Palace continuam como alternativas de localização; as categorias duplas com banheiro privativo e climatização estão documentadas, mas sem cotação para as datas.
 
-Para a noite final de conexão (08–09/03/2027), cotar separadamente 1 noite e comparar o mesmo hotel com uma opção próxima do aeroporto. Como o voo internacional de retorno está previsto para 09/03, data que pode coincidir com o Eid al-Fitr, confirmar a operação do hotel, transfer e aeroporto; não assumir que repetir a hospedagem inicial seja automaticamente melhor.
+#### Bate-voltas e excursões desde Cairo/Gizé
 
+Saqqara + Mênfis é o bate-volta previsto desde esta base; Dendera e Abydos não pertencem a esta etapa.
+
+</section>
+
+<section class="trip-city-section" aria-labelledby="aswan-title" markdown="1">
+
+{% include trip/city-chapter.html name="Aswan" id="aswan" %}
+
+#### Perfil e logística
+
+**Perfil:** quatro noites em uma única base para organizar a visita a Philae e a excursão compartilhada a Abu Simbel, além de embarques, transfers e deslocamentos ferroviários/aéreos. A logística de saída cedo torna importante a confirmação do pick-up e do acesso do hotel.
+
+**Recomendação territorial: centro de Aswan e Corniche, preferencialmente no trecho com acesso caminhável ao mercado/ruas comerciais e conexão simples com estação, embarques e transfers.** A prioridade é combinar conveniência diária com a logística da excursão a Abu Simbel e das visitas a Philae.
 
 #### Transporte local
 
 <div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚕</span><div><h5>Cairo e Gizé</h5><span class="transport-card__subtitle">Deslocamentos urbanos e sítios arqueológicos</span></div></div>
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">⛵</span><div><h5>Aswan</h5><span class="transport-card__subtitle">Centro urbano, margem do Nilo e acesso a Philae</span></div></div>
 
-  <div class="transport-options" role="list" aria-label="Modalidades de transporte local no Cairo e em Gizé">
+  <div class="transport-options" role="list" aria-label="Modalidades de transporte local em Aswan">
     <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Metrô e caminhada em trechos adequados</strong></div>
-      <p>Úteis em deslocamentos urbanos compatíveis com a rede, a localização da hospedagem e as condições do dia. Não depender de caminhar entre atrações distantes.</p>
+      <div class="transport-option__top"><strong>Táxi, aplicativo ou transfer</strong></div>
+      <p>Para deslocamentos urbanos e ligações com a hospedagem. Confirmar previamente preço, ponto de embarque e retorno.</p>
     </article>
     <article class="transport-option transport-option--preferred" role="listitem">
-      <div class="transport-option__top"><strong>Aplicativo, táxi identificado ou transfer</strong><span class="transport-option__tag">Mais prático para atrações afastadas</span></div>
-      <p>Usar para o Planalto de Gizé e o Grande Museu Egípcio. Confirmar portão de entrada, ponto de retorno, motorista e preço/forma de pagamento.</p>
+      <div class="transport-option__top"><strong>Carro até o embarcadouro + barco para Philae</strong><span class="transport-option__tag">Necessário para a visita à ilha</span></div>
+      <p>Planejar as duas etapas: transporte terrestre até o embarcadouro e barco até a ilha/complexo. Confirmar local de embarque, espera, ingresso e retorno.</p>
     </article>
     <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Motorista/guia por período ou excursão</strong></div>
-      <p>Mais adequado para combinar Saqqara e Mênfis no mesmo percurso. Definir roteiro, duração, inclusões, preço e retorno antes da contratação; o transporte público combinado pode consumir muito tempo.</p>
+      <div class="transport-option__top"><strong>Barco para passeios pelo Nilo</strong></div>
+      <p>Combinar duração, percurso, preço e condições de retorno antes do embarque.</p>
     </article>
   </div>
-  <p class="transport-card__note">Antes de iniciar uma corrida, combinar o preço ou confirmar o uso do taxímetro. Evitar ofertas espontâneas de transporte ou guia. Não alugar carro para dirigir no Cairo.</p>
 </div>
-
-
-
-{% include trip/city-chapter.html name="Aswan" id="aswan" %}
-
 
 #### Atrações
 
@@ -1121,12 +992,6 @@ fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
   detail6_content=attraction_9_detail_6
 %}
 
-
-#### Bate-voltas e excursões desde Aswan
-
-Abu Simbel permanece como excursão compartilhada organizada em avaliação, com retorno no mesmo dia. A pernoite não está aprovada.
-
-
 #### Gastronomia
 
 {% include trip/food-card.html
@@ -1179,9 +1044,6 @@ Abu Simbel permanece como excursão compartilhada organizada em avaliação, com
   where_content="Cafés e restaurantes em Aswan; não foi localizada confirmação de karkadeh no menu de um estabelecimento específico. A UNIDO identifica o karkade como infusão consumida quente ou fria e destaca Aswan e Qena como áreas produtoras de hibisco no Alto Egito. <a href='https://www.unido.org/sites/default/files/files/2020-08/Inventorying_of_Egypian_Terroir_Food_Products.pdf'>UNIDO — Inventorying Egyptian Terroir Food Products</a> (seção Hibiscus)."
 %}
 
-
-
-
 ##### Restaurantes
 
 {% include trip/food-card.html
@@ -1207,18 +1069,9 @@ Abu Simbel permanece como excursão compartilhada organizada em avaliação, com
   fact3_label="Funcionamento"
   fact3_value="Não confirmado — Fontes divergem; confirmar antes de atravessar à ilha"%}
 
-
 #### Bairros e hospedagem
 
-##### 7.3 Aswan — quatro noites
-
-###### 7.3.1 Perfil da base e logística
-
-**Perfil:** quatro noites em uma única base para organizar a visita a Philae e a excursão compartilhada a Abu Simbel, além de embarques, transfers e deslocamentos ferroviários/aéreos. A logística de saída cedo torna importante a confirmação do pick-up e do acesso do hotel.
-
-**Recomendação territorial: centro de Aswan e Corniche, preferencialmente no trecho com acesso caminhável ao mercado/ruas comerciais e conexão simples com estação, embarques e transfers.** A prioridade é combinar conveniência diária com a logística da excursão a Abu Simbel e das visitas a Philae.
-
-###### 7.3.2 Bairros e regiões
+##### Bairros e regiões
 
 | Região | Adequação ao roteiro e acesso | Conveniência cotidiana | Compromissos e decisão |
 |---|---|---|---|
@@ -1230,9 +1083,6 @@ Abu Simbel permanece como excursão compartilhada organizada em avaliação, com
 **Conclusão territorial revisada:** manter centro/Corniche leste, mas delimitar a busca ao trecho caminhável do souk e da estação. Não tratar qualquer endereço “na Corniche” como conveniente. Ilha Elefantina e Gharb Soheil ficam como experiências de visita, não como base preferencial para quatro noites com saída muito cedo a Abu Simbel e conexão ferroviária.
 
 Fontes consultadas em 15/12/2026: [Holiday in Egypt — áreas de hospedagem em Aswan](https://holidayinegypt.net/en/where-to-stay/where-to-stay-in-aswan) · [Avygeo — quatro áreas de Aswan](https://www.avygeo.com/en/guide/africa/egypt/148-aswan/where-to-stay). A disponibilidade de barcos e a conveniência de cada rua devem ser reconfirmadas localmente.
-
-
-###### 7.3.3 Propriedades candidatas
 
 **Pesquisa comparativa — sem seleção ou reserva.** Datas consultadas: 01–05/03/2027 (4 noites), 2 adultos e 1 quarto; teto de US$ 800 para o bloco. Foram localizados totais publicados para Hapi Hotel e Basma Hotel, mas a categoria exata, o tratamento final de impostos/taxas e a disponibilidade no momento do checkout ainda precisam ser validados. Banheiro privativo permanece eliminatório.
 
@@ -1253,33 +1103,49 @@ Fontes consultadas em 15/12/2026: [Holiday in Egypt — áreas de hospedagem em 
 
 **Leitura comparativa:** Obelisk e Aswan Plaza são os comparadores mais aderentes à base central; TOLIP amplia a comparação para hotel de maior porte na Corniche. Keylany só permanece após validação básica da unidade e do endereço. Basma é referência de conforto, não substituto automaticamente mais prático. Hapi apresenta o menor total observado (US$ 223 na consulta mais recente), mas é um hotel simples e requer validar a política documental e a categoria com banheiro privativo. Basma apresentou US$ 680 total exibido, cabe no teto e representa a alternativa de conforto, porém fica fora da micro-região mais caminhável. Obelisk continua sendo a primeira opção territorial a cotar diretamente; a página oficial exibe preços por categoria, mas não tarifa para as quatro noites. Aswan Plaza apresenta apenas US$ 399 para três noites (01–04/03), sem total do bloco completo. Nenhuma propriedade está elegível até a confirmação da unidade e das condições finais.
 
+#### Bate-voltas e excursões desde Aswan
 
+Abu Simbel permanece como excursão compartilhada organizada em avaliação, com retorno no mesmo dia. A pernoite não está aprovada.
+
+</section>
+
+<section class="trip-city-section" aria-labelledby="luxor-title" markdown="1">
+
+{% include trip/city-chapter.html name="Luxor" id="luxor" %}
+
+#### Perfil e logística
+
+**Perfil:** três noites em uma única base, com visitas distribuídas entre as margens leste e oeste e deslocamento posterior para a próxima etapa. A margem oeste deve ser tratada como excursão/transfer, não como extensão caminhável da margem leste.
+
+**Recomendação territorial: margem leste central, no eixo entre a Corniche, o Templo de Luxor e a estação ferroviária.** Para uma permanência curta que combina os templos da margem leste, um dia inteiro na margem oeste e saída posterior, essa região oferece o melhor equilíbrio entre alimentação, comércio, serviços, estação e acesso ao transporte.
 
 #### Transporte local
 
 <div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">⛵</span><div><h5>Aswan</h5><span class="transport-card__subtitle">Centro urbano, margem do Nilo e acesso a Philae</span></div></div>
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚐</span><div><h5>Luxor</h5><span class="transport-card__subtitle">Margem leste, margem oeste e travessia do Nilo</span></div></div>
 
-  <div class="transport-options" role="list" aria-label="Modalidades de transporte local em Aswan">
+  <div class="transport-options" role="list" aria-label="Modalidades de transporte local em Luxor">
     <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Táxi, aplicativo ou transfer</strong></div>
-      <p>Para deslocamentos urbanos e ligações com a hospedagem. Confirmar previamente preço, ponto de embarque e retorno.</p>
+      <div class="transport-option__top"><strong>Margem leste — táxi, aplicativo ou transfer</strong></div>
+      <p>Karnak e Templo de Luxor podem ser combinados por transporte rodoviário. Caminhar apenas em trechos curtos e em horários amenos.</p>
     </article>
     <article class="transport-option transport-option--preferred" role="listitem">
-      <div class="transport-option__top"><strong>Carro até o embarcadouro + barco para Philae</strong><span class="transport-option__tag">Necessário para a visita à ilha</span></div>
-      <p>Planejar as duas etapas: transporte terrestre até o embarcadouro e barco até a ilha/complexo. Confirmar local de embarque, espera, ingresso e retorno.</p>
+      <div class="transport-option__top"><strong>Margem oeste — motorista/guia contratado</strong><span class="transport-option__tag">Mais prático para múltiplos sítios</span></div>
+      <p>Vale dos Reis, Templo de Hatshepsut e Colossos de Memnon ficam em áreas separadas. Contratar por meio período ou dia inteiro, com paradas e retorno ao hotel definidos.</p>
     </article>
     <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Barco para passeios pelo Nilo</strong></div>
-      <p>Combinar duração, percurso, preço e condições de retorno antes do embarque.</p>
+      <div class="transport-option__top"><strong>Ferry local — travessia do Nilo</strong></div>
+      <p>Pode servir para travessias pontuais, conforme disponibilidade e localização do embarque. Para visitar vários sítios no mesmo dia, transfer rodoviário tende a ser mais simples.</p>
     </article>
   </div>
+  <p class="transport-card__note">Confirmar por escrito duração, paradas, ingressos incluídos ou não, tempo de espera e preço de retorno. Começar cedo por causa do calor.</p>
 </div>
 
+**Política visual e factual:** foi possível incorporar uma fotografia de arquivo licenciada do Abou Tarek (2007), identificada como histórica e não como fachada atual. Para Sofra e Nubian Dreams, as fotografias encontradas em diretórios, redes sociais e plataformas de avaliação não foram reproduzidas porque a licença não estava claramente aberta; links de consulta não equivalem a autorização. Fotografias de pratos não são usadas como prova de que um restaurante específico oferece aquele item.
 
+**Preços e meios de pagamento:** não foram encontrados preços atuais em menus oficiais nem dados específicos de pagamento para os estabelecimentos acima. Confirmar preço, taxa de serviço, cartões, dinheiro, alergênicos e preparação diretamente; não inferir pela prática geral do país.
 
-{% include trip/city-chapter.html name="Luxor" id="luxor" %}
-
+**Fontes de contexto:** [Experience Egypt — culinária egípcia](https://www.experienceegypt.eg/files/Nile%20Valley-Eng.pdf); [EgyptTravel — pratos e cozinhas regionais](https://egypttravel.com/dining/); [Egyptian Streets — história do Abou Tarek](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/). Consulta: 13/12/2026.
 
 #### Atrações
 
@@ -1522,12 +1388,6 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 
 </section>
 
-
-#### Bate-voltas e excursões desde Luxor
-
-Dendera e Abydos são alternativas em pesquisa, não incluídas no calendário-base.
-
-
 #### Gastronomia
 
 {% include trip/food-card.html
@@ -1580,9 +1440,6 @@ Dendera e Abydos são alternativas em pesquisa, não incluídas no calendário-b
   where_content="<strong>Al-Sahaby Lane</strong> e <strong>El-Kababgy Luxor</strong> são citados por guia local de 2026 como locais que servem hamam mahshi; isso é evidência secundária, não menu oficial consultado. <a href='https://www.theluxorguide.com/city/luxor/articles/the-sugar-and-spice-trail-through-luxor-s-home-kitchens'>The Luxor Guide — especialidades de Luxor</a>. Confirmar disponibilidade, preço por unidade e acompanhamentos antes de pedir."
 %}
 
-
-
-
 ##### Restaurantes
 
 {% include trip/food-card.html
@@ -1608,18 +1465,9 @@ Dendera e Abydos são alternativas em pesquisa, não incluídas no calendário-b
   fact3_label="Funcionamento"
   fact3_value="Diariamente · 11h–00h* — *Fechamento indicado varia entre 23h e 00h"%}
 
-
 #### Bairros e hospedagem
 
-##### 7.4 Luxor — três noites
-
-###### 7.4.1 Perfil da base e logística
-
-**Perfil:** três noites em uma única base, com visitas distribuídas entre as margens leste e oeste e deslocamento posterior para a próxima etapa. A margem oeste deve ser tratada como excursão/transfer, não como extensão caminhável da margem leste.
-
-**Recomendação territorial: margem leste central, no eixo entre a Corniche, o Templo de Luxor e a estação ferroviária.** Para uma permanência curta que combina os templos da margem leste, um dia inteiro na margem oeste e saída posterior, essa região oferece o melhor equilíbrio entre alimentação, comércio, serviços, estação e acesso ao transporte.
-
-###### 7.4.2 Bairros e regiões
+##### Bairros e regiões
 
 | Região | Adequação ao roteiro e acesso | Conveniência cotidiana | Compromissos e decisão |
 |---|---|---|---|
@@ -1631,9 +1479,6 @@ Dendera e Abydos são alternativas em pesquisa, não incluídas no calendário-b
 **Conclusão territorial revisada:** a recomendação permanece no centro da margem leste, mas deve ser estreitada ao entorno entre Templo de Luxor, souk e estação. A Corniche sul é uma alternativa de hotelaria/conforto, não equivalente em conveniência a pé. A margem oeste permanece uma experiência possível, mas não uma base racional para este bloco de três noites.
 
 Fontes consultadas em 15/12/2026: [EgyptTravel — East Bank e West Bank](https://egypttravel.com/luxor/where-to-stay/) · [Holiday in Egypt — áreas de hospedagem em Luxor](https://holidayinegypt.net/en/where-to-stay/where-to-stay-in-luxor) · [Visit Luxor — comparação entre margens](https://visitluxor.org/where-to-stay/). Tempos dependem do endereço e do transporte disponível; confirmar ferry e horários antes da viagem.
-
-
-###### 7.4.3 Propriedades candidatas
 
 **Pesquisa comparativa — sem seleção ou reserva.** Datas consultadas: 05–08/03/2027 (3 noites), 2 adultos e 1 quarto; teto de US$ 600 para o bloco. Foram localizados totais publicados para Aracan Eatabe e Iberotel Luxor nas datas exatas. A categoria, a configuração de cama e o detalhamento final de impostos/taxas e cancelamento ainda precisam ser conferidos no checkout; banheiro privativo é eliminatório.
 
@@ -1650,37 +1495,157 @@ Fontes consultadas em 15/12/2026: [EgyptTravel — East Bank e West Bank](https:
 
 **Leitura comparativa:** Aracan é o candidato de localização mais central; Steigenberger Nile Palace compara maior conforto sem sair da margem leste, mas exige medir o custo de deslocamento. Lotus só permanece como candidato até confirmar a propriedade e a qualidade atual. Hilton Luxor é referência superior de conforto, mas não representa a base mais prática nem necessariamente cabe no teto. Aracan e Iberotel apresentam totais observados abaixo do teto do bloco. Aracan tem a vantagem territorial mais forte; a referência Axel mais recente é US$ 262 para três noites, enquanto as referências anteriores de Booking.com eram US$ 297,08 base e US$ 335,57 reembolsável. São canais e condições distintos; categoria, banheiro privativo e taxas finais continuam pendentes. Iberotel custa US$ 393 e também aparece como reembolsável. Em ambos, categoria tarifada, banheiro privativo e taxas finais precisam ser confirmados. Nenhuma propriedade está aprovada ou reservada.
 
+#### Bate-voltas e excursões desde Luxor
+
+Dendera e Abydos são alternativas em pesquisa, não incluídas no calendário-base.
+
+</section>
+
+<section class="trip-city-section trip-city-section--connection" aria-labelledby="cairo-connection-title" markdown="1">
+
+{% include trip/city-chapter.html name="Cairo" id="cairo-connection" eyebrow="Conexão internacional" title="Cairo — conexão final" %}
+
+#### Função e logística
+
+A noite de 08–09/03/2027 protege a conexão do voo internacional de retorno a Recife. Não é uma nova base turística: evitar programar atrações e priorizar previsibilidade do transfer, acesso ao aeroporto e margem para imprevistos. A data pode coincidir com o Eid al-Fitr; reconfirmar operação do hotel, transfer e aeroporto.
+
+#### Hospedagem
+
+{% include trip/stay-card.html name="Steigenberger Hotel El Tahrir Cairo — noite final" status="Cotação observada — unidade por validar" area="Downtown / Qasr el-Nil / Tahrir" fit="Permite testar a repetição da mesma propriedade no retorno, evitando uma segunda mudança de hotel no Cairo." price="US$ 162 total / 1 noite (08–09/03/2027), 2 adultos; tarifa indicada como reembolsável na consulta." privacy="O hotel dispõe de quartos duplos com banheiro privativo; confirmar que a tarifa específica corresponde a essa categoria." conditions="Confirmar preço final com taxas, prazo de cancelamento, categoria/cama e operação de transfer no período próximo ao Eid al-Fitr." url="https://traveldeals.com/stays/cairo/steigenberger-hotel-el-tahrir-cairo" %}
+
+</section>
+
+<!-- PUBLIC:END -->
 
 
-#### Transporte local
 
-<div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚐</span><div><h5>Luxor</h5><span class="transport-card__subtitle">Margem leste, margem oeste e travessia do Nilo</span></div></div>
+## Planejamento transversal — hospedagem e ingressos
 
-  <div class="transport-options" role="list" aria-label="Modalidades de transporte local em Luxor">
-    <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Margem leste — táxi, aplicativo ou transfer</strong></div>
-      <p>Karnak e Templo de Luxor podem ser combinados por transporte rodoviário. Caminhar apenas em trechos curtos e em horários amenos.</p>
-    </article>
-    <article class="transport-option transport-option--preferred" role="listitem">
-      <div class="transport-option__top"><strong>Margem oeste — motorista/guia contratado</strong><span class="transport-option__tag">Mais prático para múltiplos sítios</span></div>
-      <p>Vale dos Reis, Templo de Hatshepsut e Colossos de Memnon ficam em áreas separadas. Contratar por meio período ou dia inteiro, com paradas e retorno ao hotel definidos.</p>
-    </article>
-    <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Ferry local — travessia do Nilo</strong></div>
-      <p>Pode servir para travessias pontuais, conforme disponibilidade e localização do embarque. Para visitar vários sítios no mesmo dia, transfer rodoviário tende a ser mais simples.</p>
-    </article>
-  </div>
-  <p class="transport-card__note">Confirmar por escrito duração, paradas, ingressos incluídos ou não, tempo de espera e preço de retorno. Começar cedo por causa do calor.</p>
+### Comparação global de hospedagem
+
+**Snapshot de cotações preliminares — 15/12/2026:** valores para 2 adultos e 1 quarto nas datas de referência; não constituem reserva nem shortlist elegível até confirmar unidade, banheiro privativo e condições finais.
+
+| Bloco | Propriedade | Total observado | Teto do bloco | Estado |
+|---|---|---:|---:|---|
+| Cairo inicial · 5 noites | Steigenberger El Tahrir | US$ 676 | US$ 1.000 | Abaixo do teto; tarifa reembolsável, categoria/banheiro e taxas finais por validar |
+| Aswan · 4 noites | Hapi Hotel | US$ 223 | US$ 800 | Total-base abaixo do teto; padrão simples, política documental, unidade e taxas finais por validar |
+| Aswan · 4 noites | Basma Hotel | US$ 680 | US$ 800 | Total-base abaixo do teto; unidade, taxas e micro-localização menos caminhável por validar |
+| Luxor · 3 noites | Aracan Eatabe | US$ 262 Axel (referência atual) · Booking anterior: US$ 297,08 base / US$ 335,57 reembolsável | US$ 600 | Abaixo do teto; cancelamento grátis até 23/02 na tarifa reembolsável; unidade por validar |
+| Luxor · 3 noites | Iberotel Luxor | US$ 393 reembolsável | US$ 600 | Total-base abaixo do teto; cancelamento grátis até 25/02; unidade, banheiro e taxas finais por validar |
+| Cairo final · 1 noite | Steigenberger El Tahrir | US$ 162 | US$ 200 | Abaixo do teto; categoria/banheiro da tarifa por validar |
+
+Os totais de cada cidade não devem ser somados como se formassem uma única proposta de reserva: são referências de fornecedores/canais distintos, com políticas e condições ainda não uniformizadas. A tarifa do Cairo inicial (US$ 676) foi publicada com impostos e taxas incluídos; para as demais cotações, o valor total final com todos os encargos obrigatórios precisa ser reaberto e conferido antes de comparar com o teto. A soma ilustrativa de uma combinação (Steigenberger + Hapi + Aracan + Steigenberger) seria US$ 1.352,08 para 13 noites; usando Basma no lugar de Hapi, US$ 1.805,08. São referências de canais distintos, não orçamento contratável nem confirmação de disponibilidade simultânea. O teto global de hospedagem continua US$ 2.600.
+
+
+
+#### Comparação global e distribuição do orçamento
+
+Os nomes acima formam uma **lista de triagem econômica**, não uma shortlist final. A prioridade aprovada nesta revisão é limitar a hospedagem a **US$ 200 por noite por quarto para duas pessoas, já incluindo impostos e taxas**, sem flexibilizar os requisitos eliminatórios. Para as 13 noites, o teto agregado é **US$ 2.600**: Cairo inicial (5 noites) até US$ 1.000; Aswan (4) até US$ 800; Luxor (3) até US$ 600; Cairo final (1) até US$ 200. Buscar tarifas-base preferencialmente até US$ 170–175/noite para absorver impostos e taxas, mas comparar sempre o total final. Nenhuma disponibilidade ou tarifa contínua para todos os blocos foi confirmada nesta atualização.
+
+#### Requisitos eliminatórios e validação das propriedades
+
+Premissas eliminatórias: quarto duplo de uso exclusivo, banheiro privativo dentro da unidade, climatização adequada ao período, configuração de camas confirmada e condições compatíveis com uma estadia confortável. Dormitórios e banheiros compartilhados ficam excluídos. Nenhuma propriedade está selecionada ou reservada.
+
+**Nota documental — hospedagem no Egito:** a exigência de certidão de casamento encontrada em algumas fontes é associada principalmente a casais egípcios ou a situações em que um dos hóspedes é cidadão egípcio; não deve ser generalizada como requisito para dois turistas estrangeiros. Para este roteiro, considerar os dois hóspedes como portadores de passaportes brasileiros. Não solicitar nem presumir certidão de casamento como requisito geral, e não excluir propriedades ou bairros por avisos genéricos que aparentem se referir a residentes ou cidadãos egípcios. Distinguir essa questão de tarifas promocionais exclusivas para egípcios ou residentes, que podem exigir comprovação de elegibilidade. Se uma propriedade apresentar uma política específica que contradiga essa orientação ou não esclareça a condição para estrangeiros, registrar a pendência e confirmar diretamente antes da reserva.
+
+**Prioridade desta etapa:** a análise territorial dos bairros vem primeiro e permanece válida independentemente da conclusão sobre hotéis. Manter como foco principal os dados de localização, conveniência cotidiana, caminhabilidade, serviços, acesso às atrações e logística porta a porta. A pesquisa de propriedades fica em segundo plano e não deve alterar a recomendação de bairro apenas porque uma ou mais propriedades apresentaram entraves documentais.
+
+Antes de classificar qualquer propriedade como recomendada, registrar para a mesma combinação de datas e ocupação:
+- entrada e saída reais por bloco: Cairo inicial (5 noites), Aswan (4), Luxor (3) e Cairo final (1); duas pessoas, uma unidade;
+- tipo de quarto, configuração de camas e confirmação explícita de banheiro privativo dentro da unidade;
+- ar-condicionado, água quente, limpeza, ruído, elevador/acesso com malas, recepção e check-in tardio;
+- total de todas as noites, impostos, taxas, café da manhã, caução, moeda, pagamento e cancelamento;
+- nota, volume e recência das avaliações, além de padrões negativos;
+- distância em linha reta separada do tempo real porta a porta até atrações, estação/aeroporto, restaurantes, mercados e farmácias;
+- caminhabilidade, iluminação, travessias, retorno à noite e funcionamento dos serviços nos horários prováveis;
+- disponibilidade apresentada ou confirmada no fluxo de reserva, sem concluir reserva.
+
+#### Prioridade territorial, reconciliação orçamentária e pendências
+
+**Reconciliação orçamentária:** o teto de hospedagem de US$ 2.600 é uma provisão máxima de planejamento, não cotação confirmada. A faixa global de R$ 37.200–54.000 permanece provisória e ainda não foi recalculada com essa nova provisão; revisar o orçamento completo após fechar tarifas reais e câmbio. Se não houver opções adequadas dentro do limite, ampliar a pesquisa por propriedades na mesma região e áreas adjacentes antes de propor mudança de bairro ou exceção. Não reduzir privacidade, banheiro privativo, climatização, segurança prática ou conveniência cotidiana para encaixar artificialmente a faixa.
+
+**Triagem tarifária econômica consultada em 15/12/2026 — referências indicativas, não cotações confirmadas para as datas do roteiro:**
+- Cairo/Downtown: [Booking.com — hotéis econômicos em Downtown](https://www.booking.com/budget/district/eg/cairo/downtown.html), com referências a partir de US$ 48,66–87,98 para algumas propriedades; [hotéis 3 estrelas perto de Tahrir](https://www.booking.com/threestars/landmark/eg/tahrir-square.html), com Grand City Palace, City Stars, Karma Cairo e Royal Town em faixas publicadas inferiores a US$ 80 em parte da oferta; [rotas e hotéis econômicos próximos à AUC/Tahrir](https://www.booking.com/budget/landmark/eg/auc-tahrir-square.html). Valores variam por data e tipo de quarto.
+- Cairo/Gizé: [Stay Inn Hotel Cairo — calendário de preços de março/2027](https://helloaxel.com/en/hotels/giza/stay-inn-hotel-cairo-hotel-1451464), que mostrava US$ 525 para 16–21/03 (média de US$ 105/noite, antes da validação de impostos e condições); essa referência fica abaixo do novo teto nominal, mas não confirma o total final nem torna a localização automaticamente preferível a Downtown/Tahrir.
+- Aswan: [Bed&Market — preços por propriedade, dezembro/2026–março/2027](https://bedandmarket.com/en/market/aswan/prices-by-place), com referências agregadas de US$ 43 para Keylany, US$ 63 para Hapi, US$ 45 para Aswan Nile Plaza, US$ 143 para Aswan Plaza e US$ 147 para Obelisk; não são tarifas das datas exatas nem confirmação de banheiro privativo.
+- Luxor: [Booking.com — hotéis econômicos na margem leste](https://www.booking.com/budget/district/eg/luxor/eastbank.html), [hotéis econômicos em Luxor](https://www.booking.com/budget/city/eg/luxor.html) e [Vio — filtro de banheiro privativo na margem leste](https://www.vio.com/p/831649/en/egypt/luxor/east-bank/f/private-bathroom). Referências publicadas incluem Lotus Luxor, Gaddis, Rezeiky, Oasis/City Hotel e Aracan Eatabe; confirmar categoria e total com impostos.
+- [Signature House Luxor — exemplo de tarifa publicada](https://www.booking.com/hotel/eg/signature-house-luxor.html), com quarto/apartamento para duas pessoas e banheiro privativo, mas tarifa promocional e impostos excluídos; não confirma disponibilidade para as datas do roteiro.
+
+**Fontes territoriais consultadas em 15/12/2026:**
+- Cairo: [EgyptTravel — comparação Downtown, Garden City, Zamalek e Gizé](https://egypttravel.com/cairo/where-to-stay/); [Holiday in Egypt — guia por bairros](https://holidayinegypt.net/en/where-to-stay/where-to-stay-in-cairo); [Kempinski — localização oficial em Garden City](https://www.kempinski.com/en/nile-hotel/overview/hotel-information/location).
+- Aswan: [Obelisk Hotels — site oficial e localização na Corniche](https://obeliskhotels.com/); [Obelisk — contato e endereços das unidades](https://obeliskhotels.com/contact/); [Booking.com — Aswan Plaza Hotel, endereço e avaliações](https://www.booking.com/hotel/eg/citymax-aswan-plaza.pt-br.html).
+- Luxor: [EgyptTravel — East Bank e West Bank](https://egypttravel.com/luxor/where-to-stay/); [Noble Travel — comparação das margens](https://www.nobletravel.com.au/egypt-travel-guide/where-to-stay-in-luxor/); [Steigenberger — localização e acesso à estação](https://hrewards.com/en/steigenberger-nile-palace-luxor/location-direction); [Aracan Eatabe — ficha e localização](https://www.karnak-group.com/en/destinations/luxor/hotels/aracan-eatabe-luxor-hotel).
+
+**Prioridade atual:** consolidar primeiro a leitura dos bairros e micro-regiões já comparados em Cairo, Aswan e Luxor. Os dados de propriedades permanecem como referências secundárias, não como shortlist; a pesquisa tarifária e a validação documental serão retomadas depois, sem reabrir automaticamente as decisões territoriais. **Pendências posteriores:** cotar propriedades com datas finais; comparar unidades equivalentes; calcular percursos porta a porta a partir dos endereços exatos; confirmar transfer e pick-up de Abu Simbel; reconciliar custos por base. Nenhuma hospedagem foi aprovada ou reservada.
+
+### Ingressos e custos de referência
+
+<section class="ticket-reference" markdown="1">
+
+#### Tarifas por local
+
+<p class="ticket-reference__intro">Tarifas publicadas pelo Ministério do Turismo e Antiguidades para visitantes estrangeiros, consultadas em dezembro de 2026; sujeitas a reajustes e diferenças entre temporada de inverno/verão. A tabela oficial distingue ingresso de sítio, serviços especiais e horários. Confirmar preço e inclusões na data da visita.</p>
+
+<div class="ticket-reference__table-wrap" markdown="1">
+
+| Local | Referência por adulto | Observações |
+|---|---:|---|
+| Necrópole de Gizé | <strong>EGP 700</strong><span class="ticket-status ticket-status--published">Publicado</span> | Tarifa estrangeiro publicada; não inclui entrada interna nas pirâmides |
+| Pirâmide de Quéops | <strong>EGP 1.000</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adicional; tabela indica horário 7h–17h e pausa ao meio-dia |
+| Grande Museu Egípcio (GEM) | <strong>EGP 1.830</strong><span class="ticket-status ticket-status--published">Publicado</span> | Referência registrada desde 01/11/2026; confirmar no checkout |
+| Museu Nacional da Civilização Egípcia (NMEC) | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | Referência oficial; Galeria das Múmias Reais |
+| Cidadela de Saladino | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | Tarifa estrangeiro publicada; horário de inverno 8h–17h |
+| Saqqara — bilhete all-inclusive | <strong>EGP 1.400</strong><span class="ticket-status ticket-status--published">Publicado</span> | Inclui complexo de Djoser, tumbas listadas e Museu Imhotep; 8h–16h |
+| Karnak | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Não manter EGP 600 como tarifa atual sem validação |
+| Templo de Luxor | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Não manter EGP 500 como tarifa atual sem validação |
+| Vale dos Reis | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Bilhete padrão e tumbas especiais podem ser cobrados separadamente |
+| Templo de Hatshepsut | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Margem oeste de Luxor |
+| Templo de Philae | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Barco da marina pode ser custo separado |
+| Abu Simbel | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Confirmar tarifa e se o bilhete cobre os dois templos |
+
 </div>
 
-**Política visual e factual:** foi possível incorporar uma fotografia de arquivo licenciada do Abou Tarek (2007), identificada como histórica e não como fachada atual. Para Sofra e Nubian Dreams, as fotografias encontradas em diretórios, redes sociais e plataformas de avaliação não foram reproduzidas porque a licença não estava claramente aberta; links de consulta não equivalem a autorização. Fotografias de pratos não são usadas como prova de que um restaurante específico oferece aquele item.
+<aside class="ticket-reference__warning" aria-label="Aviso sobre o orçamento de ingressos">
+  <p class="ticket-reference__warning-title">Cesta de ingressos — precisa de recálculo</p>
+  <p>Não manter o total anterior de EGP 7.342 por adulto como confirmado: a tabela oficial consultada traz Saqqara all-inclusive por EGP 1.400 (não EGP 600), e tarifas de Luxor/Aswan precisam ser reconferidas. Fechar a cesta somente quando todos os valores estrangeiros da mesma versão da tabela estiverem verificados.</p>
+  <p class="ticket-reference__warning-note">Não inclui guias, barco de Philae, transporte, taxas de operador ou extras de tumbas.</p>
+</aside>
 
-**Preços e meios de pagamento:** não foram encontrados preços atuais em menus oficiais nem dados específicos de pagamento para os estabelecimentos acima. Confirmar preço, taxa de serviço, cartões, dinheiro, alergênicos e preparação diretamente; não inferir pela prática geral do país.
+<div class="ticket-reference__sources">
+  <p><strong>Fontes oficiais</strong></p>
+  <ul>
+    <li><a href="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf">Ministério do Turismo e Antiguidades do Egito — tabela oficial de ingressos</a></li>
+    <li><a href="https://egymonuments.com/">Egymonuments — portal oficial de venda</a></li>
+    <li><a href="https://tickets.gem.eg/">Grande Museu Egípcio — bilheteria oficial</a></li>
+  </ul>
+</div>
 
-**Fontes de contexto:** [Experience Egypt — culinária egípcia](https://www.experienceegypt.eg/files/Nile%20Valley-Eng.pdf); [EgyptTravel — pratos e cozinhas regionais](https://egypttravel.com/dining/); [Egyptian Streets — história do Abou Tarek](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/). Consulta: 13/12/2026.
+</section>
 
-## Bloco C — Transformar em roteiro executável
+<!-- PUBLIC:START -->
+
+### Matriz transversal de acesso e modalidades de visita
+Classificação aplicada apenas às atrações deste roteiro: **A** — transporte público e caminhada; **B** — transporte público com conexão ou último trecho local; **C** — excursão recomendada, mas não obrigatória; **D** — serviço especializado praticamente necessário; **E** — operação sazonal, clima, reserva ou horário condicionante. A classificação não substitui a validação de horários e segurança.
+
+| Base / atração | Classe | Acesso autônomo | Excursão ou serviço | Tempo útil e observações | Pendências |
+|---|---|---|---|---|---|
+| Cairo — Museu Egípcio/Tahrir, centro histórico e Khan el-Khalili | A/B | Metrô, caminhada em trechos curtos e transporte por aplicativo para ligações menos práticas | Guia opcional para contexto histórico | Meio dia a dia inteiro, conforme combinação; evitar atravessar a cidade repetidamente | Conferir dias/horários e acessos vigentes |
+| Gizé — Pirâmides e Esfinge; Grande Museu Egípcio | B | Transporte urbano até a área, com último trecho por táxi/aplicativo ou transfer | Guia opcional; transfer facilita agrupar os dois locais | Dia inteiro se combinados; trânsito entre Gizé e o museu pode alterar o tempo disponível | Confirmar portões, ingressos com horário e logística de retorno |
+| Saqqara e Mênfis | C | Possível com combinação de transporte, mas pouco eficiente para visitar os sítios no mesmo dia | Motorista/guia ou excursão com preço e inclusões definidos | Dia inteiro; já previsto como excursão desde Cairo | Confirmar roteiro, entradas, espera, preço e cancelamento |
+| Luxor — Karnak e Templo de Luxor | A/B | Táxi/aplicativo e caminhada apenas nos trechos próximos; transporte público local pode exigir adaptação | Guia opcional para interpretação | Meio dia a dia leve; visitar cedo ou no fim da tarde conforme calor e horários | Confirmar horários e bilhetes |
+| Luxor — Vale dos Reis, Hatshepsut e Colossos de Memnon | C | Ferry e táxis podem funcionar, mas exigem coordenação entre sítios na margem oeste | Motorista/guia por meio período ou dia inteiro é a opção prática | Dia inteiro ou manhã longa; começar cedo e agrupar por margem | Confirmar ingressos, tumbas especiais, travessia e preço do veículo |
+| Dendera desde Luxor | C | Transporte público não é a opção mais simples para uma visita com tempo útil | Carro/guia ou excursão com retorno definido | Meio dia longo; estimativa atual de até 1h30 por sentido, sujeita a trânsito e controles | Confirmar permissões, operação, duração e segurança |
+| Abydos + Dendera desde Luxor | D | Não recomendado como deslocamento independente improvisado | Excursão privada/operador especializado | Dia inteiro muito longo; Abydos pode aproximar-se ou ultrapassar 3 h por sentido | Só reavaliar com interesse arqueológico prioritário e confirmação de rota/segurança |
+| Aswan — Philae | B | Transporte até a marina e barco local até a ilha | Barco/transfer local organizado; guia opcional | Meio dia, incluindo embarque e visita | Confirmar ponto de embarque, tarifa e horários |
+| Aswan — passeio pelo Nilo e vilarejos núbios | C | Algumas partes podem ser feitas independentemente, mas dependem de barco e acesso local | Barqueiro/operador local com preço e retorno combinados | Meio dia; evitar aceitar transporte informal sem preço claro | Confirmar operador, duração, inclusões e ponto de retorno |
+| Abu Simbel desde Aswan — voo | E | Não é acesso terrestre autônomo; depende de voo sazonal e transfer local | Bilhete aéreo e transfer aeroporto–templos, reservados separadamente ou em pacote | Pode viabilizar visita no mesmo dia; voos de cerca de 45 min por trecho e permanência de aproximadamente 1h30–2h no sítio | Confirmar operação na data, ida e volta, bagagem, transfer, cancelamento e margem |
+| Abu Simbel desde Aswan — excursão rodoviária compartilhada | D | Não é adequada como deslocamento independente; exige operador organizado | Excursão compartilhada de dia inteiro com pickup e retorno a Aswan | Produto consultado anuncia cerca de 10 h totais; estrada de aproximadamente 3–3h30 por sentido | Confirmar se ingresso e guia estão incluídos, hora de saída/retorno, checkpoints, alimentação, conforto do veículo e cancelamento. Dia seguinte reservado para descanso/margem. |
+
+<!-- PUBLIC:END -->
+
+<!-- PUBLIC:START -->
+
+## Planejamento transversal — calendário, mapas e transportes
 
 ### 12. Roteiro diário de referência
 
@@ -1918,7 +1883,6 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
 
 <!-- PUBLIC:END -->
 
-
 ### 15. Orçamento detalhado e premissas
 
 #### Orçamento individual — Egito
@@ -2003,7 +1967,7 @@ A comparação financeira abaixo ainda reproduz a modelagem anterior de março�
 
 <!-- PUBLIC:START -->
 
-## Bloco D — Preparar e controlar
+## Preparação e controle
 
 ### 16. Documentos, vistos e regras de entrada
 
