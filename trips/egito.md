@@ -1365,7 +1365,7 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
 
 #### 1. Voos internacionais
 
-<div class="transport-card">
+<div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h4>Recife (REC) → Cairo (CAI)</h4><span class="transport-card__subtitle">Chegada internacional</span></div><span class="transport-card__status">A pesquisar</span></div>
   - Priorizar bilhete único, com conexões protegidas. Comparar chegada em Cairo (CAI) e, se houver opção conveniente, no Aeroporto Internacional Sphinx (SPX), considerando distância até a hospedagem e o roteiro inicial.
   - Evitar bilhetes separados com conexão curta, troca de aeroporto ou retirada e novo despacho de bagagem sem margem suficiente.
@@ -1376,7 +1376,7 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
 
 #### 2. Deslocamentos entre cidades-base
 
-<div class="transport-card">
+<div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h4>Cairo → Aswan</h4><span class="transport-card__subtitle">Deslocamento para o Alto Egito</span></div><span class="transport-card__status">Preferencial: voo</span></div>
   | Modalidade | Tempo indicativo | Avaliação prática |
   |---|---:|---|
@@ -1391,7 +1391,7 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
   - Evitar programar visita ou conexão apertada logo após uma viagem noturna; prever descanso e traslado da estação.
 </div>
 
-<div class="transport-card">
+<div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚆</span><div><h4>Aswan → Luxor</h4><span class="transport-card__subtitle">Deslocamento entre bases do Alto Egito</span></div><span class="transport-card__status transport-card__status--review">Em avaliação</span></div>
   | Modalidade | Tempo indicativo | Avaliação prática |
   |---|---:|---|
@@ -1403,7 +1403,7 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
   **Recomendação de planejamento:** para uma viagem independente, o trem diurno tende a ser a alternativa mais simples. Se Edfu e Kom Ombo forem incluídos no caminho, avaliar transfer com paradas contratadas ou cruzeiro que contemple os templos. Não presumir operação diária do cruzeiro nem disponibilidade nas duas direções.
 </div>
 
-<div class="transport-card">
+<div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h4>Luxor → Cairo</h4><span class="transport-card__subtitle">Retorno e conexão internacional</span></div><span class="transport-card__status">Preferencial: voo</span></div>
   | Modalidade | Tempo indicativo | Avaliação prática |
   |---|---:|---|
@@ -1418,7 +1418,7 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
 
 #### 3. Transporte local por cidade-base
 
-<div class="transport-card">
+<div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚕</span><div><h4>Cairo e Gizé</h4><span class="transport-card__subtitle">Deslocamentos urbanos e sítios arqueológicos</span></div></div>
   - Combinar caminhada em áreas adequadas, metrô e aplicativos ou táxis identificados. Não depender de caminhar entre atrações distantes nem alugar carro para dirigir no Cairo.
   - Para o Planalto de Gizé e o Grande Museu Egípcio, usar táxi, aplicativo ou transfer; confirmar portão de entrada e ponto de retorno.
@@ -1426,14 +1426,14 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
   - Antes de iniciar uma corrida, combinar preço ou confirmar o uso do taxímetro. Evitar ofertas espontâneas de transporte ou guia.
 </div>
 
-<div class="transport-card">
+<div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">⛵</span><div><h4>Aswan</h4><span class="transport-card__subtitle">Cidade, margem do Nilo e acesso a Philae</span></div></div>
   - Usar táxi, aplicativo ou transfer para os deslocamentos urbanos, confirmando previamente preço e ponto de retorno.
   - A visita a Philae exige combinar o transporte terrestre até o embarcadouro e o barco até a ilha/complexo. Confirmar local de embarque, espera e retorno.
   - Para passeios pelo Nilo, combinar duração, percurso, preço e condições de retorno antes do embarque.
 </div>
 
-<div class="transport-card">
+<div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚐</span><div><h4>Luxor</h4><span class="transport-card__subtitle">Margem leste e margem oeste</span></div></div>
   - **Margem leste:** Karnak e Templo de Luxor podem ser combinados por táxi, aplicativo ou transfer. Caminhar apenas em trechos curtos e em horários amenos.
   - **Margem oeste:** Vale dos Reis, Templo de Hatshepsut e Colossos de Memnon ficam em áreas separadas. Recomenda-se motorista/guia por meio período ou dia inteiro, com retorno ao hotel incluído.
@@ -1443,7 +1443,7 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
 
 #### 4. Excursão e deslocamento especial
 
-<div class="transport-card">
+<div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚌</span><div><h4>Aswan → Abu Simbel → Aswan</h4><span class="transport-card__subtitle">Excursão opcional de dia inteiro</span></div><span class="transport-card__status transport-card__status--review">Operação a confirmar</span></div>
   - Abu Simbel fica a aproximadamente **280–300 km de Aswan**. A viagem rodoviária leva cerca de **3–3,5 h por trecho**; a excursão compartilhada pesquisada anuncia aproximadamente 10 horas no total. É uma jornada longa, com saída muito cedo: reservar o dia inteiro e não combinar outra atração.
   - Contratar operador com pickup no hotel, transporte de ida e volta, horários definidos e confirmação explícita sobre ingresso e guia.
