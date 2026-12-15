@@ -954,3 +954,22 @@ img { border-radius: 12px; }
   .trip-content > h4 { margin-top: 1.9rem; font-size: 1.4rem; }
   .trip-content > h5 { margin-top: 1.35rem; font-size: 1.08rem; }
 }
+
+/* Accommodation comparison cards — Cycle 3 */
+.stay-card {
+  margin: 1rem 0;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--atlas-line);
+  border-radius: 12px;
+  background: var(--atlas-card);
+}
+.stay-card__header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5rem 1rem; }
+.stay-card__title { margin: 0; font-size: 1rem; }
+.stay-card__status { color: var(--atlas-muted); font-size: .75rem; font-weight: 600; }
+.stay-card__area { margin: .25rem 0 .65rem; color: var(--atlas-muted); font-size: .85rem; }
+.stay-card__facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .65rem; margin: .75rem 0; }
+.stay-card__facts div { min-width: 0; }
+.stay-card__facts dt { color: var(--atlas-muted); font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+.stay-card__facts dd { margin: .15rem 0 0; }
+.stay-card__source { margin: .5rem 0 0; font-size: .85rem; }
+@media (max-width: 36rem) { .stay-card { padding: .85rem; } }
