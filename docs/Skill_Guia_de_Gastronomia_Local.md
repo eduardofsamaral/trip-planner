@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 1.2  
+**Versão:** 1.3  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -213,7 +213,7 @@ O catálogo deve permitir reconhecer rapidamente o prato ou estabelecimento e de
 - Cabeçalho com nome local, tradução/transliteração quando útil, classificação de relevância e etiqueta curta de tipo/relação com o destino.
 - Uma única fotografia representativa, com texto alternativo, autoria, licença e link da origem. A imagem deve representar o prato descrito; não usar foto genérica como prova de receita ou oferta.
 - Uma frase de apresentação sensorial/cultural, sem repetir o histórico completo.
-- Indicadores compactos para tipo, momento de consumo e relação com a cidade/região, somente quando sustentados.
+- Indicadores compactos para tipo, momento de consumo e relação com a cidade/região, somente quando sustentados. Cada indicador deve incluir ícone SVG discreto e rótulo textual; usar a mesma linguagem visual das atrações. O selo de relevância deve seguir a escala cromática compartilhada: Imperdível em terracota, Recomendada em azul-petróleo e Complementar em cinza. Etiquetas de estado de confirmação de restaurantes permanecem distintas da prioridade editorial.
 - Dois ou três blocos curtos: composição central e variações; como pedir/consumir; onde experimentar.
 - Alertas alimentares visíveis e proporcionais à evidência. Ingredientes tradicionais não substituem a confirmação da receita servida.
 - Origem, preparo, ocasião, sazonalidade, alergênicos, restrições, preço e fontes permanecem acessíveis, mas não devem ser despejados todos no primeiro nível visual.
@@ -230,7 +230,7 @@ O catálogo deve permitir reconhecer rapidamente o prato ou estabelecimento e de
 - Preferir cartões arejados, imagem em destaque e informação agrupada em blocos; evitar longas listas corridas dentro do cartão.
 - Usar linguagem concisa, sem eliminar ressalvas, incertezas, contexto cultural ou informação importante de segurança alimentar.
 - No celular, empilhar imagem, indicadores e conteúdo em uma coluna; não reduzir texto a ponto de prejudicar leitura.
-- O piloto deve ser validado em desktop e mobile antes de migrar os demais itens. Usar o include reutilizável `trip/food-card.html`; no Markdown do roteiro, registrar somente os parâmetros e dados editoriais da ficha. A estrutura HTML e a lógica de variação entre prato e estabelecimento ficam no include.
+- O piloto deve ser validado em desktop e mobile antes de migrar os demais itens. Usar o include reutilizável `trip/food-card.html`; no Markdown do roteiro, registrar somente os parâmetros e dados editoriais da ficha. Os indicadores recebem parâmetros de ícone específicos (`fact1_icon`, `fact2_icon`, `fact3_icon`) e rótulos textuais; o selo de prioridade recebe `tag_style="priority"` e a classe semântica correspondente (`must-see`, `recommended` ou `complementary`). A estrutura HTML e a lógica de variação entre prato e estabelecimento ficam no include.
 
 ## 11. Segurança alimentar e transparência
 
