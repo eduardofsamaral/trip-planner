@@ -309,6 +309,7 @@ Gizé é a grande necrópole real da IV Dinastia. O conjunto reúne as pirâmide
 
 <p>Tratar Gizé como um bloco próprio de meio dia prolongado. O Grande Museu Egípcio fica próximo e pode ser combinado no mesmo dia apenas se a visita ao planalto terminar sem atrasos e houver energia para mais algumas horas de museu; para uma experiência menos corrida, reservar o GEM em outro período. O trânsito entre hospedagem, sítio e museu deve entrar no cálculo.</p>
 </section>
+<section class="experience-card__detail"><h6>Horário de funcionamento</h6><p>O portal oficial do Ministério publica <strong>08h–16h, diariamente</strong>. A tabela oficial de ingressos consultada também registra <strong>07h–17h</strong>, portanto há divergência entre duas páginas oficiais. Para planejamento conservador, considerar a janela menor (08h–16h) e reconfirmar no portal de ingressos antes da visita. <strong>Última entrada:</strong> não informada de forma inequívoca na página oficial. <a href="https://egymonuments.gov.eg/archaeological-sites/giza-plateau/">Ministério — Planalto de Gizé</a> · <a href="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf">Tabela oficial de ingressos e horários (PDF)</a>.</p></section>
 </div>
 
 </article>
@@ -362,6 +363,7 @@ O museu organiza objetos e narrativas de longa duração e ajuda a contextualiza
 <p>O GEM pode ser combinado com o Planalto de Gizé pela proximidade, mas a combinação transforma o dia em uma jornada longa. Para preservar tempo e atenção nas galerias, manter as visitas separadas é a alternativa mais confortável; combinar no mesmo dia somente se o ritmo no planalto e o trânsito permitirem.</p>
 </section>
 
+<section class="experience-card__detail"><h6>Horário de funcionamento</h6><p><strong>Complexo:</strong> 08h30–19h aos domingos, segundas, terças, quintas e sextas; 08h30–22h às quartas e sábados. <strong>Galerias:</strong> 09h–18h nos mesmos cinco dias; 09h–21h às quartas e sábados. <strong>Última entrada nas galerias:</strong> uma hora antes do fechamento (17h ou 20h, conforme o dia). Horários locais do Cairo. Conferir a data e o horário selecionado na bilheteria oficial. <a href="https://gem.eg/en/visit/plan-your-visit/opening-hours/">GEM — horários oficiais</a> · <a href="https://tickets.gem.eg/">Bilheteria oficial</a>.</p></section>
 </div>
 
 </article>
@@ -414,6 +416,7 @@ A pirâmide escalonada de Djoser, associada ao arquiteto Imhotep, marca etapa de
 <p>Reservar um dia próprio desde Cairo/Gizé, como previsto no roteiro de referência. Não acrescentar Dahshur automaticamente: é uma extensão adicional e exigiria mais tempo e transporte.</p>
 </section>
 
+<section class="experience-card__detail"><h6>Horário de funcionamento</h6><p><strong>Saqqara:</strong> 08h–16h, diariamente, conforme o Ministério do Turismo e Antiguidades. A página oficial consultada não informa separadamente a última entrada. <strong>Mênfis/Mit Rahina:</strong> não foi localizada uma página oficial atual com horário específico verificável nesta consulta; confirmar com o operador ou autoridade local antes de definir a ordem do dia. Não presumir que os dois sítios tenham o mesmo horário. <a href="https://egymonuments.gov.eg/archaeological-sites/saqqara">Ministério — Saqqara</a> · <a href="https://egymonuments.gov.eg/en/world-heritage/memphis-and-its-necropolis/">Ministério — Memphis e sua necrópole</a>.</p></section>
 </div>
 
 </article>
@@ -464,6 +467,7 @@ A Cidadela foi núcleo de poder e defesa do Cairo por séculos; a Mesquita de Mu
 <p>Combinar a Cidadela com um trecho delimitado do Cairo histórico, sem tentar atravessar toda a cidade na mesma tarde. O trânsito pode tornar mais eficiente separar bairros ou usar transporte por aplicativo entre áreas.</p>
 </section>
 
+<section class="experience-card__detail"><h6>Horário de funcionamento</h6><p><strong>Cidadela:</strong> 08h–17h, diariamente, conforme o Ministério do Turismo e Antiguidades. A última entrada não é informada separadamente. Mesquitas, museus e edifícios internos podem ter horários ou acessos próprios; confirmar quais estarão abertos no dia. “Cairo histórico” não é um único recinto com horário uniforme: verificar individualmente cada monumento incluído no passeio. <a href="https://egymonuments.gov.eg/archaeological-sites/cairo-citadel/">Ministério — Cidadela do Cairo</a>.</p></section>
 </div>
 
 </article>
@@ -516,6 +520,7 @@ Karnak foi grande centro de culto de Amon e recebeu ampliações sucessivas ao l
 <p>Reservar um bloco próprio na margem leste de Luxor. Pode ser combinado com o Templo de Luxor em um dia, mas a distância, o calor e o ritmo da visita devem orientar a decisão; não tratar a combinação como obrigatória.</p>
 </section>
 
+<section class="experience-card__detail"><h6>Horário de funcionamento</h6><p><strong>06h–17h, diariamente</strong>, conforme o Ministério do Turismo e Antiguidades. A página não publica uma última entrada separada; não planejar chegada no horário de fechamento. Confirmar eventuais alterações sazonais e acessos a áreas específicas. <a href="https://egymonuments.gov.eg/en/archaeological-sites/karnak/">Ministério — Karnak</a>.</p></section>
 </div>
 
 </article>
@@ -567,6 +572,7 @@ Dedicado principalmente à tríade tebana, foi ligado a cerimônias régias e à
 <p>Por sua localização central na margem leste, pode ser visitado em bloco separado ou combinado com Karnak, desde que haja tempo e energia. A visita noturna é uma possibilidade, não uma operação garantida.</p>
 </section>
 
+<section class="experience-card__detail"><h6>Horário de funcionamento</h6><p><strong>07h–20h, diariamente</strong>, conforme o Ministério do Turismo e Antiguidades. A última entrada não aparece separada do horário de fechamento. Confirmar no dia, sobretudo para visitas noturnas ou durante feriados e Ramadan. <a href="https://egymonuments.gov.eg/en/monuments/luxor-temple">Ministério — Templo de Luxor</a>.</p></section>
 </div>
 
 </article>
@@ -619,6 +625,7 @@ O Vale dos Reis foi necrópole de faraós do Novo Reino; tumbas escavadas na roc
 <p>Reservar uma manhã longa ou dia de visita à margem oeste, com transporte coordenado entre Vale dos Reis e Deir el-Bahari. Colossos de Memnon podem ser uma parada adicional se a logística permitir; não comprimir as visitas para cumprir uma lista.</p>
 </section>
 
+<section class="experience-card__detail"><h6>Horário de funcionamento</h6><p><strong>Vale dos Reis:</strong> 06h–17h, diariamente, conforme a página oficial consultada. <strong>Templo de Hatshepsut:</strong> 06h–17h, diariamente. A última entrada não é publicada separadamente nas páginas consultadas. Bilhetes especiais e tumbas individuais podem ter disponibilidade e regras próprias. <a href="https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings/">Ministério — Vale dos Reis</a> · <a href="https://egymonuments.gov.eg/monuments/hatshepsut-temple">Ministério — Templo de Hatshepsut</a>.</p></section>
 </div>
 
 </article>
@@ -669,6 +676,7 @@ Além do valor religioso do culto de Ísis, Philae é exemplo importante de coop
 <p>Reservar meio período em Aswan, considerando deslocamento até a marina, embarque, visita e retorno. Pode ser combinado com outra atividade leve na cidade, mas não presumir que a espera do barco seja fixa.</p>
 </section>
 
+<section class="experience-card__detail"><h6>Horário de funcionamento</h6><p><strong>07h–16h, diariamente</strong>, conforme o Ministério do Turismo e Antiguidades. Esse é o horário do sítio; a travessia de barco até a ilha depende dos operadores e das condições locais. A última entrada não é publicada separadamente. Confirmar horário do barco de ida e, principalmente, o último retorno à margem antes de embarcar. <a href="https://egymonuments.gov.eg/en/archaeological-sites/philae">Ministério — Philae</a>.</p></section>
 </div>
 
 </article>
@@ -718,6 +726,7 @@ Os templos foram construídos no reinado de Ramsés II e dedicados a divindades 
 <p>Tratar como excursão organizada de dia inteiro desde Aswan, no formato de referência do roteiro. A pernoite em Abu Simbel permanece alternativa não aprovada; não alterar noites nem sequência-base sem nova decisão e recálculo.</p>
 </section>
 
+<section class="experience-card__detail"><h6>Horário de funcionamento</h6><p><strong>06h–17h, diariamente</strong>, conforme o Ministério do Turismo e Antiguidades. A última entrada não é informada separadamente. O deslocamento desde Aswan exige saída antecipada e margem para controles/estrada; confirmar o horário de acesso e condições operacionais com o operador antes de contratar. <a href="https://egymonuments.gov.eg/archaeological-sites/abu-simbel/">Ministério — Abu Simbel</a>.</p></section>
 </div>
 
 </article>
@@ -796,7 +805,7 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   detail2_title="Como pedir"
   detail2_text="Pergunte o tamanho da porção e se o molho picante é servido separadamente. É uma refeição substancial."
   where_title="Onde experimentar"
-  where_text="<strong>Koshary Abou Tarek</strong>, 16 Maarouf St., esquina com Champollion, Downtown Cairo. O diretório Menuwy registrava em 07/12/2026 koshari pequeno/médio/grande/extra grande por EGP 55/75/85/110; valores de agregador, não cardápio oficial, sujeitos a mudança. <a href='https://menuwy.com/en/eg/cairo/koshary-abou-tarek'>Menuwy — preços listados</a>. O horário diverge entre diretórios (07h–01h e 09h–00h); confirmar antes de ir. Telefone listado: +20 2 2577 5935. Pagamento por cartão aparece em diretório, mas não foi confirmado pelo restaurante. <a href='https://restaurantguru.com/Abou-Tarek-Cairo'>Restaurant Guru — contato/horário</a> · <a href='https://holiplo.com/pt/cairo/p/abou-tarek'>Holiplo — horário e relato de gasto</a>."
+  where_text="<strong>Koshary Abou Tarek</strong>, 16 Maarouf St., esquina com Champollion, Downtown Cairo. O diretório Menuwy registrava em 07/12/2026 koshari pequeno/médio/grande/extra grande por EGP 55/75/85/110; valores de agregador, não cardápio oficial, sujeitos a mudança. <a href='https://menuwy.com/en/eg/cairo/koshary-abou-tarek'>Menuwy — preços listados</a>. <strong>Funcionamento:</strong> diretórios consultados divergem: dois listam diariamente 07h–01h, enquanto outra fonte informa 09h–00h. Não foi localizada confirmação em canal oficial do restaurante. Tratar 07h–01h como indicação secundária, não garantia; confirmar no dia pelo telefone listado +20 2 2577 5935.  Pagamento por cartão aparece em diretório, mas não foi confirmado pelo restaurante. <a href='https://restaurantguru.com/Abou-Tarek-Cairo'>Restaurant Guru — contato/horário</a> · <a href='https://holiplo.com/pt/cairo/p/abou-tarek'>Holiplo — horário e relato de gasto</a>."
   caution_label="Atenção alimentar"
   caution="Contém trigo/glúten na massa; ingredientes e preparo podem variar. Confirmar composição, molhos e risco de contaminação cruzada diretamente com o estabelecimento."
 %}
@@ -971,7 +980,7 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   detail1_title="Oferta e menu"
   detail1_text="Diretórios e guia local associam a casa à cozinha egípcia; guia de 2026 cita mezze, molokhia, hamam mahshi e tagine de cordeiro como opções, mas não foi localizado menu oficial atual. Tratar como oferta indicada, não confirmada. <a href='https://www.theluxorguide.com/city/luxor/articles/the-sugar-and-spice-trail-through-luxor-s-home-kitchens'>The Luxor Guide</a> · <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru</a>."
   detail2_title="Antes de ir"
-  detail2_text="Endereço listado: 90 Mohamed Farid Street, El Manshiya, Luxor. Telefone: +20 95 235 9752. Diretórios indicam funcionamento diário a partir de 11h, com encerramento entre 23h e 00h; Restaurant Guru lista faixa geral de EGP 200–600 por pessoa. Outra fonte estima EGP 300–600, portanto usar apenas como referência secundária, não orçamento confirmado. Pagamento e acessibilidade precisam de confirmação direta. <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — endereço, telefone e horário</a> · <a href='https://www.bookingmentor.com/sofra-restaurant-cafe'>BookingMentor — relato de menu e preços</a>."
+  detail2_text="Endereço listado: 90 Mohamed Farid Street, El Manshiya, Luxor. Telefone: +20 95 235 9752. <strong>Funcionamento:</strong> diariamente 11h–00h segundo Tripadvisor e Waze; um guia local indica fechamento às 23h em outra listagem. Considerar 11h como abertura indicada e 23h–00h como fechamento variável, sem confirmação direta; ligar antes de ir. <a href='https://www.tripadvisor.com/Restaurant_Review-g294205-d1223558-Reviews-Sofra_Restaurant_Cafe-Luxor_Nile_River_Valley.html'>Tripadvisor — horários listados</a> · <a href='https://www.waze.com/live-map/directions/eg/luxor-governorate/sofra-restaurant-and-cafe?to=place.ChIJWWnJ58wVSRQRCeDEsneqVas'>Waze — horário e telefone</a>. Restaurant Guru lista faixa geral de EGP 200–600 por pessoa. Outra fonte estima EGP 300–600, portanto usar apenas como referência secundária, não orçamento confirmado. Pagamento e acessibilidade precisam de confirmação direta. <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — endereço, telefone e horário</a> · <a href='https://www.bookingmentor.com/sofra-restaurant-cafe'>BookingMentor — relato de menu e preços</a>."
   links="<a href='https://www.instahop.com/hops/sofra/'>Consultar imagem externa da entrada</a> — não incorporada por licença não identificada."
 %}
 
@@ -991,7 +1000,7 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   detail1_title="Oferta e menu"
   detail1_text="Fontes secundárias citam tagine núbio, tagine de frango, café da manhã núbio servido em cerâmica e sobremesa núbia com chá. Um diretório também mostra menu enviado por usuários, mas não é possível confirmar se está atualizado. <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide — pratos e dados práticos</a> · <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan/menu'>Restaurant Guru — menu enviado por usuários</a>. Oferta indicada, não confirmada em menu oficial."
   detail2_title="Antes de ir"
-  detail2_text="Telefone listado: +20 11 1554 3346. Diretórios divergem: um indica funcionamento 24 horas e outro informa horários não publicados, com possível fechamento próximo da meia-noite aos fins de semana. Preços secundários variam de EGP 180–320 a EGP 200–400 por pessoa; tratar como faixa indicativa, não confirmada. Um diretório informa cartões aceitos, mas confirmar diretamente. Verificar a última balsa pública antes de jantar na ilha. <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide</a> · <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan'>Restaurant Guru — horário, faixa e contato</a> · <a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Tripadvisor — endereço e telefone listados</a>."
+  detail2_text="Telefone listado: +20 11 1554 3346. <strong>Funcionamento:</strong> não há horário semanal confiável confirmado. As fontes consultadas divergem: Restaurant Guru lista 24 horas todos os dias; Open Travel Guide diz que os horários não são publicados, com funcionamento diário e fechamento por volta da meia-noite nos fins de semana; Tripadvisor exibe informação semanal inconsistente. Não tratar 24 horas como garantido: ligar ou consultar a página oficial/social antes de atravessar para a ilha. <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan'>Restaurant Guru — horários listados</a> · <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide — horário não publicado</a> · <a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Tripadvisor — listagem divergente</a>. Preços secundários variam de EGP 180–320 a EGP 200–400 por pessoa; tratar como faixa indicativa, não confirmada. Um diretório informa cartões aceitos, mas confirmar diretamente. Verificar a última balsa pública antes de jantar na ilha. <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide</a> · <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan'>Restaurant Guru — horário, faixa e contato</a> · <a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Tripadvisor — endereço e telefone listados</a>."
   links="<a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Consultar galeria externa</a> — não incorporada por direitos de reutilização não identificados."
 %}
 
