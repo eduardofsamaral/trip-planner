@@ -303,13 +303,13 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Grande Museu Egípcio (GEM)</h5>
-  <span class="experience-card__priority">imperdível</span>
+  <span class="experience-card__priority">Imperdível</span>
 </header>
 
 <figure class="experience-card__photo experience-card__photo--wide">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hall_Grand_Egyptian_museum.jpg?width=960" alt="Salão do Grande Museu Egípcio" loading="lazy">
   
-</figure>
+<figcaption>Foto: Mohamed abdelzaher, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Hall_Grand_Egyptian_museum.jpg).</figcaption></figure>
 
 <div class="experience-card__intro">
   <p>o museu organiza objetos e narrativas de longa duração e ajuda a contextualizar necrópoles e templos. Complementa, mas não substitui, o Museu Nacional da Civilização Egípcia (NMEC), que abriga a Galeria das Múmias Reais.</p>
@@ -324,8 +324,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 </div>
 
 <div class="experience-card__details">
-  <section class="experience-card__detail"><h6>Contexto e experiência</h6><p>o museu organiza objetos e narrativas de longa duração e ajuda a contextualizar necrópoles e templos. Complementa, mas não substitui, o Museu Nacional da Civilização Egípcia (NMEC), que abriga a Galeria das Múmias Reais.</p></section>
-  <section class="experience-card__detail"><h6>O que observar</h6><p>galerias principais, escadaria monumental, objetos de Tutancâmon conforme a configuração expositiva vigente e vistas para o planalto. Selecionar núcleos e fazer pausas em vez de tentar ver tudo rapidamente.</p></section>
+    <section class="experience-card__detail"><h6>O que observar</h6><p>galerias principais, escadaria monumental, objetos de Tutancâmon conforme a configuração expositiva vigente e vistas para o planalto. Selecionar núcleos e fazer pausas em vez de tentar ver tudo rapidamente.</p></section>
   <section class="experience-card__detail"><h6>Percurso e planejamento</h6><p><strong>Localização/duração:</strong> Gizé, próximo ao planalto; reservar pelo menos 3–4 h, podendo ocupar meio dia ou mais.</p>
 
 
@@ -342,13 +341,13 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Saqqara e Mênfis</h5>
-  <span class="experience-card__priority">recomendada</span>
+  <span class="experience-card__priority">Recomendada</span>
 </header>
 
 <figure class="experience-card__photo experience-card__photo--wide">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Step_Pyramid_of_Djoser%2C_ca._2700_BCE%3B_Saqqara.jpg?width=960" alt="Pirâmide escalonada de Djoser em Saqqara" loading="lazy">
   
-</figure>
+<figcaption>Foto: Richard Mortel, Wikimedia Commons, CC BY 2.0 — [origem](https://commons.wikimedia.org/wiki/File:Step_Pyramid_of_Djoser,_ca._2700_BCE;_Saqqara.jpg).</figcaption></figure>
 
 <div class="experience-card__intro">
   <p>a pirâmide escalonada de Djoser, associada ao arquiteto Imhotep, marca etapa decisiva na evolução das construções monumentais em pedra. A necrópole reúne túmulos de diferentes períodos; Mênfis foi centro político e religioso fundamental.</p>
@@ -363,8 +362,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 </div>
 
 <div class="experience-card__details">
-  <section class="experience-card__detail"><h6>Contexto e experiência</h6><p>a pirâmide escalonada de Djoser, associada ao arquiteto Imhotep, marca etapa decisiva na evolução das construções monumentais em pedra. A necrópole reúne túmulos de diferentes períodos; Mênfis foi centro político e religioso fundamental.</p></section>
-  <section class="experience-card__detail"><h6>O que observar</h6><p>complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.</p></section>
+    <section class="experience-card__detail"><h6>O que observar</h6><p>complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.</p></section>
   <section class="experience-card__detail"><h6>Percurso e planejamento</h6>
 <p><strong>Logística:</strong> excursão de dia inteiro desde Cairo; estimar 1h–1h30 por sentido porta a porta desde hotel central, mais 3–4 h de visita. O sítio é disperso; motorista/guia facilita a sequência e reduz espera sob o sol.</p>
 <p><strong>Estratégia:</strong> combinar Saqqara e Mênfis no mesmo dia com transporte reservado e sequência definida. Dahshur seria extensão adicional, não incluída nesta visita-base.</p>
@@ -380,13 +378,13 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Cidadela de Saladino e Cairo histórico</h5>
-  <span class="experience-card__priority">recomendada</span>
+  <span class="experience-card__priority">Recomendada</span>
 </header>
 
 <figure class="experience-card__photo experience-card__photo--wide">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%B3%D8%AC%D8%AF_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A-_%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A.jpg?width=960" alt="Mesquita de Muhammad Ali na Cidadela de Saladino" loading="lazy">
   
-</figure>
+<figcaption>Foto: Mahmoud Mostafa Ashour, Wikimedia Commons, CC BY-SA 3.0 — [origem](https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A-_%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A.jpg).</figcaption></figure>
 
 <div class="experience-card__intro">
   <p>a Cidadela foi núcleo de poder e defesa do Cairo por séculos; a Mesquita de Muhammad Ali, com cúpulas e minaretes de influência otomana, domina o horizonte. O Cairo histórico reúne camadas fatímidas, mamelucas e otomanas.</p>
@@ -401,8 +399,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 </div>
 
 <div class="experience-card__details">
-  <section class="experience-card__detail"><h6>Contexto e experiência</h6><p>a Cidadela foi núcleo de poder e defesa do Cairo por séculos; a Mesquita de Muhammad Ali, com cúpulas e minaretes de influência otomana, domina o horizonte. O Cairo histórico reúne camadas fatímidas, mamelucas e otomanas.</p></section>
-  <section class="experience-card__detail"><h6>O que observar</h6><p>pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a cidade antiga. Na mesquita, seguir regras locais de vestimenta, calçados e comportamento.</p></section>
+    <section class="experience-card__detail"><h6>O que observar</h6><p>pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a cidade antiga. Na mesquita, seguir regras locais de vestimenta, calçados e comportamento.</p></section>
   <section class="experience-card__detail"><h6>Percurso e planejamento</h6>
 <p><strong>Logística:</strong> 2–3 h na Cidadela; combinar com o centro histórico somente se o trânsito permitir. Escolher um trecho delimitado para o passeio a pé, em vez de tentar cobrir toda a área em uma tarde.</p>
 
@@ -418,13 +415,13 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Karnak</h5>
-  <span class="experience-card__priority">imperdível</span>
+  <span class="experience-card__priority">Imperdível</span>
 </header>
 
 <figure class="experience-card__photo experience-card__photo--wide">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Karnak_temple%2C_Luxor%2C_Egypt.JPG?width=960" alt="Templo de Karnak" loading="lazy">
   
-</figure>
+<figcaption>Foto: May Hachem93, Wikimedia Commons, CC BY-SA 3.0 — [origem](https://commons.wikimedia.org/wiki/File:Karnak_temple,_Luxor,_Egypt.JPG).</figcaption></figure>
 
 <div class="experience-card__intro">
   <p>Karnak foi grande centro de culto de Amon e recebeu ampliações sucessivas ao longo de muitos séculos. É um conjunto de recintos, eixos processionais, obeliscos e espaços cerimoniais, não um templo isolado.</p>
@@ -439,8 +436,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 </div>
 
 <div class="experience-card__details">
-  <section class="experience-card__detail"><h6>Contexto e experiência</h6><p>Karnak foi grande centro de culto de Amon e recebeu ampliações sucessivas ao longo de muitos séculos. É um conjunto de recintos, eixos processionais, obeliscos e espaços cerimoniais, não um templo isolado.</p></section>
-  <section class="experience-card__detail"><h6>O que observar</h6><p>avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições. Um guia de egiptologia ajuda a distinguir fases construtivas, mas não é obrigatório.</p></section>
+    <section class="experience-card__detail"><h6>O que observar</h6><p>avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições. Um guia de egiptologia ajuda a distinguir fases construtivas, mas não é obrigatório.</p></section>
   <section class="experience-card__detail"><h6>Percurso e planejamento</h6><p><strong>Localização/duração:</strong> margem leste; 2–3 h, com caminhada extensa em área aberta e piso irregular.</p>
 
 
@@ -456,13 +452,13 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Templo de Luxor</h5>
-  <span class="experience-card__priority">imperdível</span>
+  <span class="experience-card__priority">Imperdível</span>
 </header>
 
 <figure class="experience-card__photo experience-card__photo--wide">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Luxor-temple.jpg?width=960" alt="Templo de Luxor" loading="lazy">
   
-</figure>
+<figcaption>Foto: Ghada abd Elmohsen, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Luxor-temple.jpg).</figcaption></figure>
 
 <div class="experience-card__intro">
   <p>dedicado principalmente à tríade tebana, foi ligado a cerimônias régias e à renovação simbólica do poder do faraó. A avenida de esfinges conecta a área ao complexo de Karnak.</p>
@@ -477,8 +473,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 </div>
 
 <div class="experience-card__details">
-  <section class="experience-card__detail"><h6>Contexto e experiência</h6><p>dedicado principalmente à tríade tebana, foi ligado a cerimônias régias e à renovação simbólica do poder do faraó. A avenida de esfinges conecta a área ao complexo de Karnak.</p></section>
-  <section class="experience-card__detail"><h6>O que observar</h6><p>pátios, colunatas, relevos e iluminação noturna, quando disponível. A visita noturna é possibilidade, não garantia de funcionamento.</p></section>
+    <section class="experience-card__detail"><h6>O que observar</h6><p>pátios, colunatas, relevos e iluminação noturna, quando disponível. A visita noturna é possibilidade, não garantia de funcionamento.</p></section>
   <section class="experience-card__detail"><h6>Percurso e planejamento</h6><p><strong>Localização/duração:</strong> margem leste, centro; 1–2 h.</p>
 
 
@@ -494,13 +489,13 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Vale dos Reis e Templo de Hatshepsut</h5>
-  <span class="experience-card__priority">imperdível</span>
+  <span class="experience-card__priority">Imperdível</span>
 </header>
 
 <figure class="experience-card__photo experience-card__photo--wide">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Valley_of_the_Kings_%289794989453%29.jpg?width=960" alt="Panorama do Vale dos Reis, em Luxor" loading="lazy">
   
-</figure>
+<figcaption>Foto: Gary Todd, Wikimedia Commons, CC0 1.0 — [origem](https://commons.wikimedia.org/wiki/File:Valley_of_the_Kings_(9794989453).jpg). A imagem mostra a paisagem da necrópole; não substitui uma fotografia do interior das tumbas.</figcaption></figure>
 
 <div class="experience-card__intro">
   <p>o Vale dos Reis foi necrópole de faraós do Novo Reino; tumbas escavadas na rocha preservam corredores decorados com textos e imagens funerárias. Hatshepsut construiu um templo em terraços junto aos penhascos de Deir el-Bahari, associado à legitimação de seu reinado.</p>
@@ -515,9 +510,8 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 </div>
 
 <div class="experience-card__details">
-  <section class="experience-card__detail"><h6>Contexto e experiência</h6><p>o Vale dos Reis foi necrópole de faraós do Novo Reino; tumbas escavadas na rocha preservam corredores decorados com textos e imagens funerárias. Hatshepsut construiu um templo em terraços junto aos penhascos de Deir el-Bahari, associado à legitimação de seu reinado.</p></section>
-  <section class="experience-card__detail"><h6>O que observar</h6><p>comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e respeitar limites de lotação e fotografia. No templo, observar a composição em terraços e o cenário natural.</p></section>
-  <section class="experience-card__detail"><h6>Outros ângulos da visita</h6><figure class="experience-card__photo experience-card__photo--wide"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hatshepsut%27s_Temple_at_Deir-el-Bahri%2C_Egypt_%284058027679%29.jpg?width=960" alt="Templo funerário de Hatshepsut em Deir el-Bahari" loading="lazy"></figure></section>
+    <section class="experience-card__detail"><h6>O que observar</h6><p>comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e respeitar limites de lotação e fotografia. No templo, observar a composição em terraços e o cenário natural.</p></section>
+  <section class="experience-card__detail"><h6>Outros ângulos da visita</h6><figure class="experience-card__photo experience-card__photo--wide"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hatshepsut%27s_Temple_at_Deir-el-Bahri%2C_Egypt_%284058027679%29.jpg?width=960" alt="Templo funerário de Hatshepsut em Deir el-Bahari" loading="lazy"><figcaption>Foto: David Berkowitz, Wikimedia Commons, CC BY 2.0 — [origem](https://commons.wikimedia.org/wiki/File:Hatshepsut%27s_Temple_at_Deir-el-Bahri,_Egypt_(4058027679).jpg).</figcaption></figure></section>
   <section class="experience-card__detail"><h6>Percurso e planejamento</h6>
 
 
@@ -533,13 +527,13 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Templo de Philae</h5>
-  <span class="experience-card__priority">imperdível</span>
+  <span class="experience-card__priority">Imperdível</span>
 </header>
 
 <figure class="experience-card__photo experience-card__photo--wide">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Aswan_Philae_temple.jpg?width=960" alt="Templo de Philae" loading="lazy">
   
-</figure>
+<figcaption>Foto: Mmelouk, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Aswan_Philae_temple.jpg).</figcaption></figure>
 
 <div class="experience-card__intro">
   <p>além do valor religioso do culto de Ísis, Philae é exemplo importante de cooperação internacional para preservar patrimônio ameaçado pela elevação das águas do Nilo.</p>
@@ -554,8 +548,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 </div>
 
 <div class="experience-card__details">
-  <section class="experience-card__detail"><h6>Contexto e experiência</h6><p>além do valor religioso do culto de Ísis, Philae é exemplo importante de cooperação internacional para preservar patrimônio ameaçado pela elevação das águas do Nilo.</p></section>
-  <section class="experience-card__detail"><h6>O que observar</h6><p>pavilhões, colunatas, relevos e paisagem da ilha. A travessia de barco faz parte da experiência; combinar preço e espera antes de embarcar.</p></section>
+    <section class="experience-card__detail"><h6>O que observar</h6><p>pavilhões, colunatas, relevos e paisagem da ilha. A travessia de barco faz parte da experiência; combinar preço e espera antes de embarcar.</p></section>
   <section class="experience-card__detail"><h6>Percurso e planejamento</h6>
 
 
@@ -577,7 +570,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <figure class="experience-card__photo experience-card__photo--wide">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Abu_Simbel.jpg?width=960" alt="Templos de Abu Simbel" loading="lazy">
   
-</figure>
+<figcaption>Foto: David Mateos García, Wikimedia Commons, CC BY 2.0 — [origem](https://commons.wikimedia.org/wiki/File:Abu_Simbel.jpg).</figcaption></figure>
 
 <div class="experience-card__intro">
   <p>os templos foram construídos no reinado de Ramsés II e dedicados a divindades e à imagem régia. Foram desmontados e reconstruídos em terreno mais alto para evitar a inundação do reservatório de Aswan; a operação tornou-se símbolo da campanha internacional de salvamento da Núbia.</p>
@@ -592,8 +585,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 </div>
 
 <div class="experience-card__details">
-  <section class="experience-card__detail"><h6>Contexto e experiência</h6><p>os templos foram construídos no reinado de Ramsés II e dedicados a divindades e à imagem régia. Foram desmontados e reconstruídos em terreno mais alto para evitar a inundação do reservatório de Aswan; a operação tornou-se símbolo da campanha internacional de salvamento da Núbia.</p></section>
-  <section class="experience-card__detail"><h6>O que observar</h6><p>fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor. A iluminação interior e o alinhamento solar são temas de interpretação, não espetáculo garantido na visita comum.</p></section>
+    <section class="experience-card__detail"><h6>O que observar</h6><p>fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor. A iluminação interior e o alinhamento solar são temas de interpretação, não espetáculo garantido na visita comum.</p></section>
   <section class="experience-card__detail"><h6>Percurso e planejamento</h6>
 
 
