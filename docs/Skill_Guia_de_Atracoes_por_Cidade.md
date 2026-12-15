@@ -6,7 +6,7 @@ permalink: /metodo/atracoes/
 
 # Skill — Guia de Atrações por Cidade
 
-**Versão:** 1.1  
+**Versão:** 1.3  
 **Finalidade:** pesquisar, selecionar, classificar e documentar atrações culturais, históricas, arquitetônicas, naturais e de lazer de qualquer cidade, com informação prática verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma Skill de planejamento de viagens. Não pressupõe que exista uma viagem, roteiro ou reserva.
@@ -110,6 +110,26 @@ Se não houver sazonalidade relevante, registrar “sem sazonalidade significati
 
 A pesquisa de sazonalidade por atração é obrigatória quando houver indícios de que a experiência, o acesso ou o funcionamento variem ao longo do ano. Isso não elimina a regra da Skill de Planejamento que condiciona a comparação sazonal completa da viagem à nota mínima de 7/9 critérios não sazonais: mesmo abaixo desse limiar, devem ser registrados os alertas específicos que afetem a viabilidade de atrações prioritárias.
 
+#### Quando houver mais de uma fotografia
+
+Se a atração tiver duas ou mais imagens relevantes, usar uma galeria compacta com uma fotografia protagonista e miniaturas complementares clicáveis. Priorizar 2–4 imagens que mostrem perspectivas ou partes diferentes da visita. A protagonista fica em destaque; as miniaturas ficam em coluna lateral no desktop e abaixo dela em telas estreitas. Cada fotografia precisa de legenda, autoria, origem e licença próprias. Os links devem permitir abrir a imagem em resolução maior ou acessar sua página original. A galeria fica entre o cabeçalho e a descrição; não mover imagens para dentro dos cards de detalhamento. Com uma única fotografia, manter o formato simples, sem galeria vazia.
+
+### 4.2 Composição visual obrigatória do card de atração
+
+Cada atração deve seguir o contrato visual do Padrão Visual Compartilhado:
+
+- Cabeçalho com nome e prioridade.
+- Fotografia protagonista logo abaixo do cabeçalho, seguida de crédito/licença visível.
+- Descrição e chamada “O essencial” abaixo da imagem, ambas em largura integral.
+- Quatro indicadores equivalentes: duração estimada, esforço físico, quando visitar e ingresso.
+- Ícones contextuais da biblioteca Lucide, 24 × 24 px, alinhados à direita na mesma linha do rótulo, mas em espaço próprio; não podem sobrepor ou comprimir o texto.
+- Os quatro indicadores usam o mesmo estilo de cartão, sem dar ao preço uma aparência diferente.
+- Cada bloco de detalhamento é um card próprio em largura integral e aparece em uma única coluna, inclusive em desktop. Usar apenas os blocos aplicáveis à atração.
+- Dados ausentes ou antigos são marcados como “A confirmar”, “A reconfirmar” ou “Não encontrado”; não transformar valores históricos em preços atuais.
+- Ícones devem representar claramente o conceito: relógio/duração, montanha ou pegadas/esforço, sol ou nascer do sol/janela de visita e ticket/ingresso. Não usar desenhos improvisados nem símbolos ambíguos.
+
+O campo de esforço deve descrever o que torna a visita leve ou exigente (distância, escadas, desníveis, piso, exposição ao clima, barco, altitude ou duração em pé). Se a pesquisa não sustentar uma classificação, usar “A confirmar”. A janela sazonal deve distinguir melhor período climático, funcionamento e restrições operacionais. A tarifa principal deve refletir a fonte vigente ou assumir explicitamente o estado de reconfirmação.
+
 ## 5. Proximidade e organização geográfica
 
 Usar distância real por percurso pedonal ou viário quando relevante; distância em linha reta pode ser informada apenas se identificada como tal.
@@ -199,5 +219,8 @@ Descrever acessibilidade com precisão: acessibilidade do edifício não garante
 - Se a pesquisa for limitada por falta de fontes, declarar o limite e entregar o que estiver sustentado.
 
 ---
+
+- **1.3 — 14/12/2026:** adicionada regra de galeria protagonista + miniaturas clicáveis para atrações com duas ou mais imagens, com crédito/licença individual e comportamento responsivo.
+- **1.2 — 14/12/2026:** estabelecido padrão visual obrigatório dos cards de atração, com fotografia antes da descrição integral, quatro indicadores com ícones contextuais de 24 px e detalhamento em cards de largura total em coluna única; incluídos fallbacks explícitos para esforço, sazonalidade e tarifa não confirmados.
 
 **Uso:** informe a cidade e, se desejar, o país, o recorte geográfico ou os interesses prioritários. A Skill pode ser utilizada sem qualquer planejamento de viagem associado.

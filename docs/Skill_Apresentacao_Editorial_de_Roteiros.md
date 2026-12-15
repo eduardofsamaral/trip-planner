@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 1.8  
+**Versão:** 2.0  
 **Projeto:** Planejador de Viagens  
 **Escopo:** arquitetura da informação, hierarquia editorial, componentes de apresentação, navegação e experiência de leitura dos roteiros e da página inicial.
 
@@ -263,7 +263,7 @@ Não transformar destinos visitados em bate-volta em cidades-base, nem o contrá
 
 ### 6.4 Ficha de experiência ou atração
 
-Usar a ficha definida no Padrão Visual Compartilhado e na Skill de Atrações. A composição deve ter cabeçalho com nome e prioridade, fotografia protagonista com crédito, indicadores rápidos (duração, esforço e melhor período) e blocos separados para experiência/contexto, o que observar e planejamento prático. Evitar imagem flutuante seguida de lista longa. Em desktop, permitir composição em colunas; em telas pequenas, empilhar os blocos e preservar a ordem natural de leitura. Não omitir qualificações, fontes ou detalhes relevantes.
+Usar a ficha definida no Padrão Visual Compartilhado e na Skill de Atrações. A ordem é fixa: cabeçalho com nome e prioridade; fotografia protagonista e crédito; descrição e chamada “O essencial” em largura integral; quatro indicadores equivalentes (duração estimada, esforço físico, quando visitar e ingresso); detalhamento em cards próprios, cada um ocupando 100% da largura e uma linha inteira também em desktop. Os indicadores usam ícones contextuais Lucide de 24 × 24 px alinhados à direita na linha do rótulo, em espaço separado do texto. Os quatro indicadores compartilham o mesmo tratamento visual. Não usar ícones improvisados ou ambíguos. Se dados não estiverem confirmados, exibir “A confirmar”/“A reconfirmar” com nota, sem preencher lacunas por inferência não identificada. A imagem sempre vem antes da descrição; não usar floats nem limitar a largura do texto introdutório. Quando houver duas ou mais fotografias, apresentar uma imagem protagonista e miniaturas complementares clicáveis (preferencialmente 2–4 no total), com crédito e licença próprios para cada arquivo. Posicionar a galeria entre cabeçalho e descrição; miniaturas ficam ao lado da protagonista em desktop e abaixo em telas estreitas. Uma única imagem permanece sem galeria.
 
 ### 6.5 Ficha gastronômica e de estabelecimento
 
@@ -678,6 +678,8 @@ Não aplicar uma migração em massa de metadados antes de validar o contrato de
 - **1.2 — 14/12/2026:** validado o contrato de metadados com o roteiro 14; definidos vocabulário de macrorregiões, tipos e semântica dos campos; estabelecida compatibilidade gradual com roteiros ainda sem metadados; ajustado o parser e acrescentados testes de validação; confirmada a reutilização do gerador atual de completude, sem campo manual duplicado.
 - **1.3 — 14/12/2026:** simplificados os campos oficiais de identificação para `number`/`title`, evitando colisão com variáveis nativas do Jekyll; alinhados parser, testes, roteiro-piloto e índices; incluída compatibilidade temporária com os nomes antigos durante a migração.
 - **1.4 — 14/12/2026:** implementada a home editorial com indicadores derivados, cartões, busca por conteúdo/cidade, filtros combináveis e ordenação; documentados os componentes SCSS compartilhados e o fallback sem JavaScript.
+- **2.0 — 14/12/2026:** incorporada a regra editorial de galeria protagonista + miniaturas clicáveis, com créditos individuais e adaptação responsiva.
+- **1.9 — 14/12/2026:** alinhada a ficha de atração ao novo padrão compartilhado: imagem antes da descrição integral, indicadores uniformes com ícones Lucide contextuais de 24 px e cards de detalhamento em largura total/coluna única; definidos estados explícitos para dados não confirmados.
 - **1.5 — 14/12/2026:** formalizada a publicação seletiva durante o build, com conteúdo interno como padrão, delimitadores públicos explícitos, preservação da fonte Markdown, migração gradual, validação do HTML gerado e limites de privacidade do repositório público; diferenciados o piloto visual Adriático e o piloto técnico Egito.
 
 ---
