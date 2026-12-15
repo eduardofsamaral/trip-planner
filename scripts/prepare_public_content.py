@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""Filtra o Markdown das páginas marcadas antes da geração do GitHub Pages.
-
-O arquivo-fonte no Git não é alterado: somente o checkout efêmero do workflow
-é transformado. O filtro é deliberadamente fail-closed.
-"""
+"""Filtra o Markdown destinado à publicação antes da geração do GitHub Pages."""
 from pathlib import Path
 import re
 import sys
@@ -27,7 +23,7 @@ def is_marked(metadata):
 
 
 def filter_public_blocks(text):
-    frontmatter, metadata = extract_frontmatter(text)
+    frontmatter, _ = extract_frontmatter(text)
     body = text[len(frontmatter):]
     lines = body.splitlines(keepends=True)
     output, block, inside, count = [], [], False, 0
@@ -59,6 +55,29 @@ def filter_public_blocks(text):
     return filtered, count
 
 
+def prepare_editorial_headings(text):
+    """Aplica títulos editoriais apenas no artefato publicado, sem alterar a fonte."""
+    text = re.sub(
+        r'^(#{1,6})[ \t]+(?:\d+(?:\.\d+)*[.)]?)[ \t]+',
+        r'\1 ',
+        text,
+        flags=re.M,
+    )
+    text = re.sub(
+        r'^##[ \t]+Bloco C[ \t]*[—–-][ \t]*Transformar em roteiro executável[ \t]*$',
+        '## Roteiro e logística',
+        text,
+        flags=re.M | re.I,
+    )
+    text = re.sub(
+        r'^##[ \t]+Bloco D[ \t]*[—–-][ \t]*Preparar e controlar[ \t]*$',
+        '## Preparação e informações práticas',
+        text,
+        flags=re.M | re.I,
+    )
+    return text
+
+
 def main():
     changed = []
     for path in sorted(TRIPS_DIR.glob("*.md")):
@@ -67,6 +86,7 @@ def main():
         if not is_marked(metadata):
             continue
         filtered, count = filter_public_blocks(original)
+        filtered = prepare_editorial_headings(filtered)
         path.write_text(filtered, encoding="utf-8")
         changed.append((path.relative_to(ROOT), count, len(original), len(filtered)))
     if not changed:
