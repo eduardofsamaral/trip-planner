@@ -381,6 +381,10 @@ Os nomes acima formam uma **lista de triagem econômica**, não uma shortlist fi
 
 Premissas eliminatórias: quarto duplo de uso exclusivo, banheiro privativo dentro da unidade, climatização adequada ao período, configuração de camas confirmada e condições compatíveis com uma estadia confortável. Dormitórios e banheiros compartilhados ficam excluídos. Nenhuma propriedade está selecionada ou reservada.
 
+**Nota documental — hospedagem no Egito:** em consultas anteriores, algumas plataformas e propriedades apresentaram exigência de certidão de casamento para casais que compartilham quarto. As informações encontradas não são uniformes e não permitem concluir que a exigência seja uma regra geral aplicável a dois turistas estrangeiros. Para esta viagem, considerar os dois hóspedes como portadores de passaportes brasileiros; antes de avaliar uma propriedade como apta, solicitar confirmação escrita do próprio estabelecimento de que aceita dois hóspedes brasileiros no mesmo quarto e esclarecer quais documentos serão exigidos no check-in. Não presumir estado civil, não tratar a política de uma plataforma como lei e não descartar bairros ou regiões por causa dessa pendência. Até a confirmação, registrar a propriedade como **pendente de validação documental**.
+
+**Prioridade desta etapa:** a análise territorial dos bairros vem primeiro e permanece válida independentemente da conclusão sobre hotéis. Manter como foco principal os dados de localização, conveniência cotidiana, caminhabilidade, serviços, acesso às atrações e logística porta a porta. A pesquisa de propriedades fica em segundo plano e não deve alterar a recomendação de bairro apenas porque uma ou mais propriedades apresentaram entraves documentais.
+
 Antes de classificar qualquer propriedade como recomendada, registrar para a mesma combinação de datas e ocupação:
 - entrada e saída reais por bloco: Cairo inicial (5 noites), Aswan (4), Luxor (3) e Cairo final (1); duas pessoas, uma unidade;
 - tipo de quarto, configuração de camas e confirmação explícita de banheiro privativo dentro da unidade;
@@ -391,7 +395,7 @@ Antes de classificar qualquer propriedade como recomendada, registrar para a mes
 - caminhabilidade, iluminação, travessias, retorno à noite e funcionamento dos serviços nos horários prováveis;
 - disponibilidade apresentada ou confirmada no fluxo de reserva, sem concluir reserva.
 
-##### 7.5.3 Reconciliação orçamentária e pendências
+##### 7.5.3 Prioridade territorial, reconciliação orçamentária e pendências
 
 **Reconciliação orçamentária:** o teto de hospedagem de US$ 2.600 é uma provisão máxima de planejamento, não cotação confirmada. A faixa global de R$ 37.200–54.000 permanece provisória e ainda não foi recalculada com essa nova provisão; revisar o orçamento completo após fechar tarifas reais e câmbio. Se não houver opções adequadas dentro do limite, ampliar a pesquisa por propriedades na mesma região e áreas adjacentes antes de propor mudança de bairro ou exceção. Não reduzir privacidade, banheiro privativo, climatização, segurança prática ou conveniência cotidiana para encaixar artificialmente a faixa.
 
@@ -407,7 +411,7 @@ Antes de classificar qualquer propriedade como recomendada, registrar para a mes
 - Aswan: [Obelisk Hotels — site oficial e localização na Corniche](https://obeliskhotels.com/); [Obelisk — contato e endereços das unidades](https://obeliskhotels.com/contact/); [Booking.com — Aswan Plaza Hotel, endereço e avaliações](https://www.booking.com/hotel/eg/citymax-aswan-plaza.pt-br.html).
 - Luxor: [EgyptTravel — East Bank e West Bank](https://egypttravel.com/luxor/where-to-stay/); [Noble Travel — comparação das margens](https://www.nobletravel.com.au/egypt-travel-guide/where-to-stay-in-luxor/); [Steigenberger — localização e acesso à estação](https://hrewards.com/en/steigenberger-nile-palace-luxor/location-direction); [Aracan Eatabe — ficha e localização](https://www.karnak-group.com/en/destinations/luxor/hotels/aracan-eatabe-luxor-hotel).
 
-**Pendências:** cotar propriedades com datas finais; comparar unidades equivalentes; calcular percursos porta a porta a partir dos endereços exatos; confirmar transfer e pick-up de Abu Simbel; reconciliar custos por base. Nenhuma hospedagem foi aprovada ou reservada.
+**Prioridade atual:** consolidar primeiro a leitura dos bairros e micro-regiões já comparados em Cairo, Aswan e Luxor. Os dados de propriedades permanecem como referências secundárias, não como shortlist; a pesquisa tarifária e a validação documental serão retomadas depois, sem reabrir automaticamente as decisões territoriais. **Pendências posteriores:** cotar propriedades com datas finais; comparar unidades equivalentes; calcular percursos porta a porta a partir dos endereços exatos; confirmar transfer e pick-up de Abu Simbel; reconciliar custos por base. Nenhuma hospedagem foi aprovada ou reservada.
 
 ### 8. Bate-voltas por cidade-base
 Os tempos são estimativas por sentido, da hospedagem até a entrada/área de visita, e variam com trânsito, pontos de controle, permissões locais e operador contratado. No Egito, confirmar a operação e as instruções de segurança imediatamente antes de cada excursão.
