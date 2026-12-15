@@ -275,11 +275,11 @@ Gizé é a grande necrópole real da IV Dinastia. O conjunto reúne as pirâmide
   <p class="experience-card__lead"><strong>O essencial:</strong> observar como as três pirâmides, os templos e a Esfinge formam um mesmo território cerimonial e funerário — uma leitura que a visita externa já permite fazer muito bem.</p>
 </div>
 
-<div class="experience-card__stats" aria-label="Resumo da visita" markdown="1">
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>3–5 h</strong><small>Sem contar trânsito e transfer</small></div>
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Exigente</strong><small>Areia, desníveis, sol e caminhadas</small></div>
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Na abertura</strong><small>Preferir manhã cedo; março–início de abril tende a ser mais ameno que o verão</small></div>
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 700</strong><small>Adulto estrangeiro; acesso geral ao planalto. Quéops: + EGP 1.000 (opcional)</small></div>
+<div class="experience-card__stats" aria-label="Resumo da visita">
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>3–5 h</strong><small>Sem contar trânsito e transfer</small></div>
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Exigente</strong><small>Areia, desníveis, sol e caminhadas</small></div>
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Na abertura</strong><small>Preferir manhã cedo; março–início de abril tende a ser mais ameno que o verão</small></div>
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 700</strong><small>Adulto estrangeiro; acesso geral ao planalto. Quéops: + EGP 1.000 (opcional)</small></div>
 </div>
 
 <div class="experience-card__details" markdown="1">
@@ -342,10 +342,10 @@ O museu organiza objetos e narrativas de longa duração e ajuda a contextualiza
   <p class="experience-card__lead"><strong>O essencial:</strong> galerias principais, escadaria monumental, objetos de Tutancâmon conforme a configuração expositiva vigente e vistas para o planalto.</p>
 </div>
 
-<div class="experience-card__stats" aria-label="Resumo da visita" markdown="1">
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>3–4 h</strong><small>Visita ao museu; reservar meio dia ou mais</small></div>
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Caminhada extensa</strong><small>Galerias e escadaria monumental; pausas ajudam a dosar o percurso</small></div>
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 1.830</strong><small>Referência registrada desde 01/11/2026; reconfirmar no checkout oficial</small></div>
+<div class="experience-card__stats" aria-label="Resumo da visita">
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>3–4 h</strong><small>Visita ao museu; reservar meio dia ou mais</small></div>
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Caminhada extensa</strong><small>Galerias e escadaria monumental; pausas ajudam a dosar o percurso</small></div>
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 1.830</strong><small>Referência registrada desde 01/11/2026; reconfirmar no checkout oficial</small></div>
 </div>
 
 <div class="experience-card__details" markdown="1">
@@ -400,10 +400,10 @@ A pirâmide escalonada de Djoser, associada ao arquiteto Imhotep, marca etapa de
   <p class="experience-card__lead"><strong>O essencial:</strong> complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.</p>
 </div>
 
-<div class="experience-card__stats" aria-label="Resumo da visita" markdown="1">
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Dia inteiro</strong><small>Inclui deslocamentos desde Cairo e visitas aos dois sítios</small></div>
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Exigente</strong><small>Sítios dispersos e exposição ao sol; motorista/guia facilita a sequência</small></div>
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 1.400</strong><small>Bilhete all-inclusive de Saqqara; Mênfis pode exigir bilhete separado</small></div>
+<div class="experience-card__stats" aria-label="Resumo da visita">
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Dia inteiro</strong><small>Inclui deslocamentos desde Cairo e visitas aos dois sítios</small></div>
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Exigente</strong><small>Sítios dispersos e exposição ao sol; motorista/guia facilita a sequência</small></div>
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 1.400</strong><small>Bilhete all-inclusive de Saqqara; Mênfis pode exigir bilhete separado</small></div>
 </div>
 
 <div class="experience-card__details" markdown="1">
@@ -457,10 +457,10 @@ A Cidadela foi núcleo de poder e defesa do Cairo por séculos; a Mesquita de Mu
   <p class="experience-card__lead"><strong>O essencial:</strong> pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a cidade antiga.</p>
 </div>
 
-<div class="experience-card__stats" aria-label="Resumo da visita" markdown="1">
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>2–3 h</strong><small>Tempo na Cidadela; deslocamento e passeio pelo Cairo histórico à parte</small></div>
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado (estimativa)</strong><small>Pátios, edifícios e circulação a pé; confirmar acessos internos</small></div>
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 550</strong><small>Tarifa estrangeiro na tabela ministerial consultada; conferir inclusões</small></div>
+<div class="experience-card__stats" aria-label="Resumo da visita">
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>2–3 h</strong><small>Tempo na Cidadela; deslocamento e passeio pelo Cairo histórico à parte</small></div>
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado (estimativa)</strong><small>Pátios, edifícios e circulação a pé; confirmar acessos internos</small></div>
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 550</strong><small>Tarifa estrangeiro na tabela ministerial consultada; conferir inclusões</small></div>
 </div>
 
 <div class="experience-card__details" markdown="1">
@@ -512,10 +512,10 @@ Karnak foi grande centro de culto de Amon e recebeu ampliações sucessivas ao l
   <p class="experience-card__lead"><strong>O essencial:</strong> avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições.</p>
 </div>
 
-<div class="experience-card__stats" aria-label="Resumo da visita" markdown="1">
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>2–3 h</strong><small>Visita ao complexo</small></div>
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Exigente</strong><small>Caminhada extensa em área aberta e piso irregular</small></div>
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Outubro–março</strong><small>Preferir início da manhã; tardes de abril a setembro são menos favoráveis</small></div>
+<div class="experience-card__stats" aria-label="Resumo da visita">
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>2–3 h</strong><small>Visita ao complexo</small></div>
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Exigente</strong><small>Caminhada extensa em área aberta e piso irregular</small></div>
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Outubro–março</strong><small>Preferir início da manhã; tardes de abril a setembro são menos favoráveis</small></div>
 </div>
 
 <div class="experience-card__details" markdown="1">
@@ -569,9 +569,9 @@ Dedicado principalmente à tríade tebana, foi ligado a cerimônias régias e à
   <p class="experience-card__lead"><strong>O essencial:</strong> pátios, colunatas, relevos e iluminação noturna, quando disponível.</p>
 </div>
 
-<div class="experience-card__stats" aria-label="Resumo da visita" markdown="1">
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>1–2 h</strong><small>Visita ao templo; operação noturna depende do dia</small></div>
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado (estimativa)</strong><small>Percurso a pé por pátios e colunatas</small></div>
+<div class="experience-card__stats" aria-label="Resumo da visita">
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>1–2 h</strong><small>Visita ao templo; operação noturna depende do dia</small></div>
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado (estimativa)</strong><small>Percurso a pé por pátios e colunatas</small></div>
 </div>
 
 <div class="experience-card__details" markdown="1">
@@ -613,14 +613,14 @@ Por sua localização central na margem leste, pode ser visitado em bloco separa
   <span class="experience-card__priority experience-card__priority--must-see">Imperdível</span>
 </header>
 
-<div class="experience-card__gallery" aria-label="Galeria de imagens: Vale dos Reis e Templo de Hatshepsut" markdown="1">
+<div class="experience-card__gallery" aria-label="Galeria de imagens: Vale dos Reis e Templo de Hatshepsut">
   <figure class="experience-card__gallery-lead">
     <a href="https://commons.wikimedia.org/wiki/File:Valley_of_the_Kings_(9794989453).jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar fotografia do Vale dos Reis">
       <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Valley_of_the_Kings_%289794989453%29.jpg?width=1600" alt="Panorama do Vale dos Reis, em Luxor" loading="lazy">
     </a>
     <figcaption>Vale dos Reis — Foto: Gary Todd, Wikimedia Commons, CC0 1.0. <a href="https://commons.wikimedia.org/wiki/File:Valley_of_the_Kings_(9794989453).jpg" target="_blank" rel="noopener noreferrer">Origem e licença</a>.</figcaption>
   </figure>
-  <div class="experience-card__gallery-thumbs" markdown="1">
+  <div class="experience-card__gallery-thumbs">
     <figure class="experience-card__gallery-thumb">
       <a href="https://commons.wikimedia.org/wiki/File:Hatshepsut%27s_Temple_at_Deir-el-Bahri,_Egypt_(4058027679).jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar fotografia do templo de Hatshepsut">
         <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hatshepsut%27s_Temple_at_Deir-el-Bahri%2C_Egypt_%284058027679%29.jpg?width=960" alt="Templo funerário de Hatshepsut em Deir el-Bahari" loading="lazy">
@@ -636,10 +636,10 @@ O Vale dos Reis foi necrópole de faraós do Novo Reino; tumbas escavadas na roc
   <p class="experience-card__lead"><strong>O essencial:</strong> comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e respeitar limites de lotação e fotografia.</p>
 </div>
 
-<div class="experience-card__stats" aria-label="Resumo da visita" markdown="1">
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>4–5 h</strong><small>Visita aos sítios; transfers podem ampliar para dia inteiro</small></div>
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Exigente</strong><small>Terreno irregular, rampas, escadas e exposição solar</small></div>
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Outubro–março</strong><small>Saída cedo; abril avançado e verão são menos confortáveis</small></div>
+<div class="experience-card__stats" aria-label="Resumo da visita">
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>4–5 h</strong><small>Visita aos sítios; transfers podem ampliar para dia inteiro</small></div>
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Exigente</strong><small>Terreno irregular, rampas, escadas e exposição solar</small></div>
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Outubro–março</strong><small>Saída cedo; abril avançado e verão são menos confortáveis</small></div>
 </div>
 
 <div class="experience-card__details" markdown="1">
@@ -692,10 +692,10 @@ Além do valor religioso do culto de Ísis, Philae é exemplo importante de coop
   <p class="experience-card__lead"><strong>O essencial:</strong> pavilhões, colunatas, relevos e paisagem da ilha.</p>
 </div>
 
-<div class="experience-card__stats" aria-label="Resumo da visita" markdown="1">
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>2–3 h</strong><small>Inclui embarque e visita; espera do barco pode variar</small></div>
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado</strong><small>Barco obrigatório, escadas, embarcadouro e piso irregular</small></div>
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Outubro–março</strong><small>Preferir manhã ou fim da tarde</small></div>
+<div class="experience-card__stats" aria-label="Resumo da visita">
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>2–3 h</strong><small>Inclui embarque e visita; espera do barco pode variar</small></div>
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado</strong><small>Barco obrigatório, escadas, embarcadouro e piso irregular</small></div>
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Outubro–março</strong><small>Preferir manhã ou fim da tarde</small></div>
 </div>
 
 <div class="experience-card__details" markdown="1">
@@ -747,9 +747,9 @@ Os templos foram construídos no reinado de Ramsés II e dedicados a divindades 
   <p class="experience-card__lead"><strong>O essencial:</strong> fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor.</p>
 </div>
 
-<div class="experience-card__stats" aria-label="Resumo da visita" markdown="1">
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>1h30–2 h</strong><small>Tempo no sítio; não inclui o deslocamento desde Aswan</small></div>
-  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado (estimativa)</strong><small>Percurso no complexo; estrada longa não incluída neste indicador</small></div>
+<div class="experience-card__stats" aria-label="Resumo da visita">
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>1h30–2 h</strong><small>Tempo no sítio; não inclui o deslocamento desde Aswan</small></div>
+  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado (estimativa)</strong><small>Percurso no complexo; estrada longa não incluída neste indicador</small></div>
 </div>
 
 <div class="experience-card__details" markdown="1">
