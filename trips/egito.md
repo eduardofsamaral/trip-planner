@@ -50,6 +50,11 @@ trip_gallery:
 trip_map:
   description: "O percurso principal acompanha o Vale do Nilo de norte a sul. Cairo aparece novamente no retorno para conexão internacional."
   sequence: ["Cairo/Gizé", "Luxor", "Aswan", "Cairo"]
+  route:
+    - [29.9792, 31.1342]
+    - [25.6872, 32.6396]
+    - [24.0889, 32.8998]
+    - [29.9792, 31.1342]
   note: "Abu Simbel está indicado separadamente como experiência opcional; não integra a linha principal da rota."
   points:
     - name: "Cairo/Gizé"
