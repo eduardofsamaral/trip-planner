@@ -657,6 +657,80 @@ img { border-radius: 12px; }
 }
 
 
+
+/* Linha do tempo diária dos roteiros */
+.trip-timeline {
+  position: relative; display: grid; gap: 1rem; max-width: 900px;
+  margin: 1.25rem auto 2rem; padding: 0;
+}
+.trip-timeline::before {
+  content: ""; position: absolute; top: 1.1rem; bottom: 1.1rem; left: 1.05rem;
+  width: 2px; background: var(--atlas-line);
+}
+.trip-timeline__item {
+  position: relative; display: grid; grid-template-columns: 2.1rem minmax(0, 1fr);
+  gap: .85rem; align-items: start;
+}
+.trip-timeline__marker {
+  position: relative; z-index: 1; display: grid; place-items: center;
+  width: 2.1rem; height: 2.1rem; border: 1px solid var(--atlas-accent);
+  border-radius: 50%; background: var(--atlas-card); color: var(--atlas-accent);
+  font-size: .76rem; font-weight: 800; font-variant-numeric: tabular-nums;
+}
+.trip-timeline__card {
+  min-width: 0; padding: 1rem 1.1rem; border: 1px solid var(--atlas-line);
+  border-radius: 14px; background: var(--atlas-card);
+}
+.trip-timeline__header {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  gap: .75rem; margin-bottom: .55rem;
+}
+.trip-timeline__eyebrow {
+  margin: 0 0 .25rem; color: var(--atlas-muted); font-size: .68rem;
+  font-weight: 750; letter-spacing: .055em; text-transform: uppercase;
+}
+.trip-timeline__header h3 {
+  margin: 0; color: var(--atlas-ink); font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.12rem, 2.2vw, 1.4rem); line-height: 1.22;
+  letter-spacing: 0; text-transform: none;
+}
+.trip-timeline__night, .trip-timeline__day-label {
+  flex: 0 0 auto; padding: .28rem .55rem; border: 1px solid var(--atlas-line);
+  border-radius: 999px; background: #f4f2eb; color: var(--atlas-muted);
+  font-size: .68rem; font-weight: 750; white-space: nowrap;
+}
+.trip-timeline__summary { margin: 0; color: var(--atlas-ink); font-size: .88rem; line-height: 1.58; }
+.trip-timeline__periods {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: .65rem; margin-top: .85rem;
+}
+.trip-timeline__period { padding: .65rem .75rem; border-radius: 9px; background: #f5f3ed; }
+.trip-timeline__period-label {
+  display: block; margin-bottom: .2rem; color: var(--atlas-accent); font-size: .66rem;
+  font-weight: 800; letter-spacing: .06em; text-transform: uppercase;
+}
+.trip-timeline__period p { margin: 0; color: var(--atlas-muted); font-size: .8rem; line-height: 1.48; }
+.trip-timeline__transport {
+  display: flex; align-items: center; gap: .45rem; margin-top: .8rem; padding-top: .65rem;
+  border-top: 1px solid var(--atlas-line); color: var(--atlas-muted); font-size: .76rem; font-weight: 650;
+}
+.trip-timeline__transport span:first-child { font-size: 1rem; }
+.trip-timeline__note {
+  margin: .65rem 0 0; padding: .55rem .7rem; border-left: 3px solid var(--atlas-accent);
+  border-radius: 0 7px 7px 0; background: #f5f0e9; color: var(--atlas-muted);
+  font-size: .76rem; line-height: 1.45;
+}
+@media (max-width: 520px) {
+  .trip-timeline { gap: .75rem; }
+  .trip-timeline__item { grid-template-columns: 2rem minmax(0, 1fr); gap: .6rem; }
+  .trip-timeline::before { left: 1rem; }
+  .trip-timeline__marker { width: 2rem; height: 2rem; font-size: .7rem; }
+  .trip-timeline__card { padding: .8rem; }
+  .trip-timeline__header { flex-direction: column; gap: .4rem; }
+  .trip-timeline__night, .trip-timeline__day-label { align-self: flex-start; }
+  .trip-timeline__periods { grid-template-columns: 1fr; }
+}
+
 /* Fichas gastronômicas: identidade própria para pratos e estabelecimentos */
 .food-card {
   margin: 1.25rem 0 1.6rem; padding: clamp(1rem, 2.2vw, 1.45rem); overflow: hidden;
