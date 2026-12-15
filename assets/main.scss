@@ -159,7 +159,14 @@ img { border-radius: 12px; }
 .experience-card ul, .experience-card ol { margin-bottom: .8rem; }
 .experience-card__header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: .55rem; padding-bottom: .85rem; border-bottom: 1px solid var(--atlas-line); }
 .experience-card__header h5 { margin: 0; font-size: clamp(1.65rem, 3vw, 2.2rem); letter-spacing: -.025em; }
-.experience-card__priority { flex: 0 0 auto; padding: .48rem .9rem; border: 1px solid var(--atlas-accent); border-radius: 999px; color: #fff; background: var(--atlas-accent-dark, #354b3d); box-shadow: 0 3px 10px rgba(25,35,30,.16); font-size: .78rem; font-weight: 800; letter-spacing: .055em; text-transform: uppercase; }
+.experience-card__priority {
+  flex: 0 0 auto; padding: .48rem .9rem; border: 1px solid transparent;
+  border-radius: 999px; color: #fff; box-shadow: 0 3px 10px rgba(25,35,30,.12);
+  font-size: .78rem; font-weight: 800; letter-spacing: .045em;
+}
+.experience-card__priority--must-see { background: #8f4937; border-color: #713727; }
+.experience-card__priority--recommended { background: #286477; border-color: #1d4d5c; }
+.experience-card__priority--complementary { background: #626d70; border-color: #4d585b; }
 
 /* Galeria de imagens das fichas de atração */
 .experience-card__gallery {
@@ -223,7 +230,7 @@ img { border-radius: 12px; }
 .experience-card--feature > .experience-card__intro { margin: .85rem 0 1rem; font-size: 1.04rem; line-height: 1.72; }
 .experience-card__intro p:first-child { margin-bottom: .65rem; }
 .experience-card__lead { padding: .7rem 1rem; border-left: 4px solid var(--atlas-accent); border-radius: 0 9px 9px 0; background: var(--atlas-soft, rgba(120,120,100,.07)); font-weight: 600; }
-.experience-card__stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .7rem; margin: 1.25rem 0; }
+.experience-card__stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr)); gap: .7rem; margin: 1.25rem 0; }
 .experience-card__stat { display: grid; align-content: start; gap: .24rem; min-width: 0; min-height: 108px; padding: .9rem 1rem; border: 1px solid var(--atlas-accent); border-radius: 12px; background: var(--atlas-card); }
 .experience-card__stat-heading {
   display: flex;
