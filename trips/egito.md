@@ -578,22 +578,12 @@ Dedicado principalmente à tríade tebana, foi ligado a cerimônias régias e à
   <span class="experience-card__priority experience-card__priority--must-see">Imperdível</span>
 </header>
 
-<div class="experience-card__gallery" aria-label="Galeria de imagens: Vale dos Reis e Templo de Hatshepsut">
-  <figure class="experience-card__gallery-lead">
-    <a href="https://commons.wikimedia.org/wiki/File:Valley_of_the_Kings_(9794989453).jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar fotografia do Vale dos Reis">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Valley_of_the_Kings_%289794989453%29.jpg?width=1600" alt="Panorama do Vale dos Reis, em Luxor" loading="lazy">
-    </a>
-    <figcaption>Vale dos Reis — Foto: Gary Todd, Wikimedia Commons, CC0 1.0. <a href="https://commons.wikimedia.org/wiki/File:Valley_of_the_Kings_(9794989453).jpg" target="_blank" rel="noopener noreferrer">Origem e licença</a>.</figcaption>
-  </figure>
-  <div class="experience-card__gallery-thumbs">
-    <figure class="experience-card__gallery-thumb">
-      <a href="https://commons.wikimedia.org/wiki/File:Hatshepsut%27s_Temple_at_Deir-el-Bahri,_Egypt_(4058027679).jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar fotografia do templo de Hatshepsut">
-        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hatshepsut%27s_Temple_at_Deir-el-Bahri%2C_Egypt_%284058027679%29.jpg?width=960" alt="Templo funerário de Hatshepsut em Deir el-Bahari" loading="lazy">
-      </a>
-      <figcaption>Templo de Hatshepsut — Foto: David Berkowitz, Wikimedia Commons, CC BY 2.0. <a href="https://commons.wikimedia.org/wiki/File:Hatshepsut%27s_Temple_at_Deir-el-Bahri,_Egypt_(4058027679).jpg" target="_blank" rel="noopener noreferrer">Origem e licença</a>.</figcaption>
-    </figure>
-  </div>
-</div>
+<figure class="experience-card__photo experience-card__photo--wide">
+  <a href="https://commons.wikimedia.org/wiki/File:Valley_of_the_Kings_(9794989453).jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar fotografia do Vale dos Reis">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Valley_of_the_Kings_%289794989453%29.jpg?width=1600" alt="Panorama do Vale dos Reis, em Luxor" loading="lazy">
+  </a>
+  <figcaption>Vale dos Reis — Foto: Gary Todd, Wikimedia Commons, CC0 1.0. <a href="https://commons.wikimedia.org/wiki/File:Valley_of_the_Kings_(9794989453).jpg" target="_blank" rel="noopener noreferrer">Origem e licença</a>.</figcaption>
+</figure>
 <div class="experience-card__intro" markdown="1">
 
 O Vale dos Reis foi necrópole de faraós do Novo Reino; tumbas escavadas na rocha preservam corredores decorados com textos e imagens funerárias. Hatshepsut construiu um templo em terraços junto aos penhascos de Deir el-Bahari, associado à legitimação de seu reinado.
@@ -732,29 +722,48 @@ Os templos foram construídos no reinado de Ramsés II e dedicados a divindades 
 
 </article>
 
-**Aplicação do modelo editorial — Egito:** os oito cards posteriores ao Planalto de Gizé seguem a mesma hierarquia visual e passam a organizar o conteúdo por observação, percurso/experiência, acesso e custo, cuidados e integração ao roteiro, conforme a pertinência de cada atração. Os textos acrescentados usam apenas condições já registradas no roteiro (exposição solar, terreno, deslocamentos, travessia de barco, excursão rodoviária e sequência das bases); não alteram a duração, as noites, a rota nem decisões de inclusão.
+
+<section class="ticket-reference" markdown="1">
 
 #### Ingressos e custos de referência
-Tarifas publicadas pelo Ministério do Turismo e Antiguidades para visitantes estrangeiros, consultadas em dezembro de 2026; sujeitas a reajustes e diferenças entre temporada de inverno/verão. A tabela oficial distingue ingresso de sítio, serviços especiais e horários. Confirmar preço e inclusões na data da visita.
+
+<p class="ticket-reference__intro">Tarifas publicadas pelo Ministério do Turismo e Antiguidades para visitantes estrangeiros, consultadas em dezembro de 2026; sujeitas a reajustes e diferenças entre temporada de inverno/verão. A tabela oficial distingue ingresso de sítio, serviços especiais e horários. Confirmar preço e inclusões na data da visita.</p>
+
+<div class="ticket-reference__table-wrap" markdown="1">
 
 | Local | Referência por adulto | Observações |
 |---|---:|---|
-| Necrópole de Gizé | EGP 700 | Tarifa estrangeiro publicada; não inclui entrada interna nas pirâmides |
-| Pirâmide de Quéops | EGP 1.000 | Adicional; tabela indica horário 7h–17h e pausa ao meio-dia |
-| Grande Museu Egípcio (GEM) | EGP 1.830 | Referência registrada desde 01/11/2026; confirmar no checkout |
-| Museu Nacional da Civilização Egípcia (NMEC) | EGP 550 | Referência oficial; Galeria das Múmias Reais |
-| Cidadela de Saladino | EGP 550 | Tarifa estrangeiro publicada; horário de inverno 8h–17h |
-| Saqqara — bilhete all-inclusive | EGP 1.400 | Inclui complexo de Djoser, tumbas listadas e Museu Imhotep; 8h–16h |
-| Karnak | A reconfirmar | Não manter EGP 600 como tarifa atual sem validação |
-| Templo de Luxor | A reconfirmar | Não manter EGP 500 como tarifa atual sem validação |
-| Vale dos Reis | A reconfirmar | Bilhete padrão e tumbas especiais podem ser cobrados separadamente |
-| Templo de Hatshepsut | A reconfirmar | Margem oeste de Luxor |
-| Templo de Philae | A reconfirmar | Barco da marina pode ser custo separado |
-| Abu Simbel | A reconfirmar | Confirmar tarifa e se o bilhete cobre os dois templos |
+| Necrópole de Gizé | <strong>EGP 700</strong><span class="ticket-status ticket-status--published">Publicado</span> | Tarifa estrangeiro publicada; não inclui entrada interna nas pirâmides |
+| Pirâmide de Quéops | <strong>EGP 1.000</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adicional; tabela indica horário 7h–17h e pausa ao meio-dia |
+| Grande Museu Egípcio (GEM) | <strong>EGP 1.830</strong><span class="ticket-status ticket-status--published">Publicado</span> | Referência registrada desde 01/11/2026; confirmar no checkout |
+| Museu Nacional da Civilização Egípcia (NMEC) | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | Referência oficial; Galeria das Múmias Reais |
+| Cidadela de Saladino | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | Tarifa estrangeiro publicada; horário de inverno 8h–17h |
+| Saqqara — bilhete all-inclusive | <strong>EGP 1.400</strong><span class="ticket-status ticket-status--published">Publicado</span> | Inclui complexo de Djoser, tumbas listadas e Museu Imhotep; 8h–16h |
+| Karnak | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Não manter EGP 600 como tarifa atual sem validação |
+| Templo de Luxor | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Não manter EGP 500 como tarifa atual sem validação |
+| Vale dos Reis | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Bilhete padrão e tumbas especiais podem ser cobrados separadamente |
+| Templo de Hatshepsut | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Margem oeste de Luxor |
+| Templo de Philae | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Barco da marina pode ser custo separado |
+| Abu Simbel | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Confirmar tarifa e se o bilhete cobre os dois templos |
 
-**Cesta de ingressos — precisa de recálculo:** não manter o total anterior de EGP 7.342 por adulto como confirmado: a tabela oficial consultada traz Saqqara all-inclusive por EGP 1.400 (não EGP 600), e tarifas de Luxor/Aswan precisam ser reconferidas. Fechar a cesta somente quando todos os valores estrangeiros da mesma versão da tabela estiverem verificados. Não inclui guias, barco de Philae, transporte, taxas de operador ou extras de tumbas.
+</div>
 
-Fonte prioritária: Ministério do Turismo e Antiguidades do Egito, tabela oficial de ingressos: https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf ; portal oficial de venda: https://egymonuments.com/ ; GEM: https://tickets.gem.eg/
+<aside class="ticket-reference__warning" aria-label="Aviso sobre o orçamento de ingressos">
+  <p class="ticket-reference__warning-title">Cesta de ingressos — precisa de recálculo</p>
+  <p>Não manter o total anterior de EGP 7.342 por adulto como confirmado: a tabela oficial consultada traz Saqqara all-inclusive por EGP 1.400 (não EGP 600), e tarifas de Luxor/Aswan precisam ser reconferidas. Fechar a cesta somente quando todos os valores estrangeiros da mesma versão da tabela estiverem verificados.</p>
+  <p class="ticket-reference__warning-note">Não inclui guias, barco de Philae, transporte, taxas de operador ou extras de tumbas.</p>
+</aside>
+
+<div class="ticket-reference__sources">
+  <p><strong>Fontes oficiais</strong></p>
+  <ul>
+    <li><a href="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf">Ministério do Turismo e Antiguidades do Egito — tabela oficial de ingressos</a></li>
+    <li><a href="https://egymonuments.com/">Egymonuments — portal oficial de venda</a></li>
+    <li><a href="https://tickets.gem.eg/">Grande Museu Egípcio — bilheteria oficial</a></li>
+  </ul>
+</div>
+
+</section>
 
 ### 10. Gastronomia e culinária local
 
