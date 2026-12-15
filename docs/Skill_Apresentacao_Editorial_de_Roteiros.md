@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.6
+**Versão:** 5.7
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -184,6 +184,76 @@ Evitar listas longas em que todos os dados recebem o mesmo peso. Indicadores nã
 - Não desenhar uma rota como confirmada quando o transporte ou o trecho ainda estiver em avaliação.
 
 ## 3. Organização do conteúdo publicado
+
+### 3.0 Arquitetura editorial centrada nas cidades-base
+
+A unidade principal de organização do conteúdo de uma viagem é a **cidade-base**, e não o tipo de conteúdo. A página deve permitir que o leitor compreenda e consulte cada etapa da viagem sem precisar alternar repetidamente entre blocos globais de atrações, gastronomia, hospedagem e excursões.
+
+#### Regra estrutural
+
+- Cada cidade com pernoite e função efetiva de base recebe uma seção principal própria.
+- Reunir dentro dessa seção o conteúdo específico daquela cidade, sem duplicá-lo em seções temáticas globais.
+- A sequência padrão, ajustável quando a lógica local justificar, é:
+  1. **Resumo da cidade e papel no roteiro:** contexto, função logística, noites e características relevantes.
+  2. **Atrações:** bloco de maior destaque editorial, com fichas completas, prioridades, duração, acesso, custos, cuidados e fontes.
+  3. **Gastronomia:** pratos, ingredientes e experiências culinárias em apresentação mais compacta que as atrações.
+  4. **Restaurantes:** estabelecimentos específicos e informações práticas para consulta rápida, como localização, horário, faixa de preço, pagamento e fontes.
+  5. **Bairros e hospedagem:** leitura territorial, áreas candidatas, critérios de seleção e propriedades pesquisadas. Distinguir claramente referências, opções dentro dos critérios, pendências, escolhas e reservas.
+  6. **Bate-voltas e excursões:** destinos vinculados à base, com logística porta a porta, duração, transporte, esforço, custos e impacto no calendário.
+- O resumo da cidade não deve repetir integralmente o painel global da viagem. Deve explicar o papel daquela etapa e oferecer contexto local.
+- A ordem das subseções pode mudar quando isso melhorar a compreensão (por exemplo, uma excursão que determine a logística da base), mas a mudança deve ser intencional e consistente.
+
+#### Cidade-base, pernoite e excursão
+
+- **Cidade-base:** localidade com pernoite e função de apoio a visitas locais ou deslocamentos próximos. Tem seção principal própria.
+- **Destino com pernoite independente:** recebe seção principal própria mesmo quando tiver apenas uma noite ou função de conexão relevante.
+- **Bate-volta:** destino visitado sem pernoite, apresentado dentro da seção da cidade-base de origem. Deve identificar claramente a base e os tempos de ida e volta.
+- **Excursão longa ou especial:** permanece subordinada à cidade-base quando a operação parte e retorna a ela, mas recebe destaque/ficha própria quando afetar descanso, segurança, contratação ou calendário.
+- **Parada de passagem:** localidade visitada como parte de um deslocamento entre bases não deve ser promovida artificialmente a cidade-base. Apresentar junto ao trecho de transporte correspondente.
+- **Cruzeiros e percursos com múltiplas paradas:** organizar pelo encadeamento real do deslocamento, sem forçar a estrutura de cidade-base quando ela não representar a experiência.
+- Aplicar o limite de planejamento do projeto para bate-voltas: até 3 horas de deslocamento por sentido. Acima disso, avaliar pernoite, mudança de base ou alternativa; não classificar automaticamente como bate-volta confortável.
+- Agrupamentos regionais podem ser usados dentro da cidade quando forem geograficamente úteis, mas nunca devem ocultar a localidade a que uma atração pertence. O nome da cidade/região deve ser inequívoco.
+
+#### Conteúdo transversal da viagem
+
+Manter fora das seções de cidade o conteúdo que se aplica ao percurso inteiro ou a várias bases:
+- visão geral da rota, mapa geral e sequência das cidades-base;
+- transportes intermunicipais/internacionais e conexões entre bases;
+- calendário consolidado e orçamento geral;
+- comparação consolidada de ingressos e custos quando os itens forem comparáveis entre cidades;
+- vistos, documentos, seguro, saúde, segurança geral e preparação;
+- contatos de emergência gerais e fontes transversais.
+
+Informações operacionais específicas — por exemplo, transporte urbano, cuidados locais, custos de uma atração ou restaurantes de uma cidade — pertencem à seção da cidade correspondente. Evitar cópias integrais: quando uma informação global precisar ser contextualizada localmente, usar referência ou resumo sem criar fontes de verdade concorrentes.
+
+#### Hierarquia visual e semântica
+
+- A cidade-base é o nível principal de navegação abaixo do título da viagem.
+- Atrações devem receber o maior destaque dentro de cada cidade.
+- Gastronomia deve ser visualmente mais compacta; restaurantes devem priorizar consulta rápida.
+- Bairros/hospedagem devem facilitar comparação territorial e logística, sem aparência de seleção ou reserva quando ainda forem apenas candidatos.
+- Bate-voltas devem indicar visualmente a cidade de origem e não competir com as atrações principais da própria base.
+- A hierarquia dos títulos HTML deve refletir a estrutura: página/viagem → cidade-base → subseções locais → títulos de fichas e detalhamentos. Não fixar níveis de heading dentro de componentes sem considerar o contexto em que são usados.
+- Usar `<section>` para grupos temáticos com título próprio. Não criar seções para parágrafos isolados, nem usar `<article>` apenas por conveniência visual. A escolha entre `article` e `div` depende de a unidade ser editorialmente autônoma.
+- A navegação/índice deve refletir as cidades-base e, quando útil, suas subseções; não deve continuar apresentando apenas uma lista de categorias globais que fragmenta a consulta.
+
+#### Lacunas e estados de pesquisa
+
+- A estrutura pode indicar subseções relevantes ainda não desenvolvidas com rótulos explícitos como “A pesquisar” ou “Pendente”, desde que isso ajude a compreender o escopo. Não preencher lacunas com conteúdo genérico.
+- Não inventar bairros, hotéis, restaurantes, preços, horários, avaliações, fontes ou recomendações.
+- Diferenciar “não pesquisado”, “em pesquisa”, “referência”, “opção avaliada”, “recomendado”, “selecionado” e “reservado”, conforme o estado real do planejamento.
+- Não converter sugestão em decisão, nem opção em reserva.
+- A ausência de dados pode justificar a omissão temporária de uma subseção quando sua exibição não acrescentar clareza; a decisão deve ser consistente e não esconder uma pendência importante.
+
+#### Preservação na migração
+
+- A reorganização é editorial: não altera rota, duração, noites, transporte, orçamento ou decisão de viagem.
+- Preservar conteúdo textual, IDs/âncoras úteis, links, fontes, datas de consulta, créditos, licenças, alertas, estimativas e estados de confirmação.
+- Antes de mover conteúdo, mapear cada bloco para cidade-base, bate-volta, deslocamento ou conteúdo transversal. Não descartar conteúdo apenas porque não se encaixa na sequência padrão.
+- Atualizar sumário, âncoras, mapas e referências cruzadas quando a mudança de posição exigir; verificar links internos após a migração.
+- O Egito é o piloto inicial desta arquitetura. Não replicar nos demais roteiros até revisão e aprovação do piloto.
+- A validação semântica deve ser feita no HTML efetivamente gerado pelo Jekyll, incluindo a árvore DOM após o processamento de Markdown/Liquid. A inspeção do arquivo Markdown, isoladamente, não comprova a estrutura final.
+
 
 A publicação deve ser objetiva, editorial e navegável. O leitor não deve precisar compreender a metodologia interna para aproveitar o roteiro.
 
@@ -584,3 +654,5 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 
 
 - **5.6 — 15/12/2026:** definido contrato semântico de títulos H1–H6, papéis tipográficos e padrão de atribuição de fontes factuais; formalizada a arquitetura de componentes reutilizáveis, com critérios de extração, responsabilidades, contrato mínimo, acessibilidade e evolução gradual usando o Egito como piloto. Mantidos componentes específicos em vez de um card universal.
+
+- **5.7 — 15/12/2026:** definida a arquitetura editorial centrada nas cidades-base: conteúdo local reunido por base, regras para pernoites/bate-voltas/paradas, conteúdo transversal, hierarquia visual e semântica, estados de pesquisa e preservação durante migração. O Egito permanece como piloto; replicação depende de revisão e aprovação.
