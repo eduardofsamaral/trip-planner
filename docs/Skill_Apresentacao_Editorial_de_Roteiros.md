@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 4.3
+**Versão:** 4.4
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -352,3 +352,12 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - Inserir um bloco explícito “Horário de funcionamento” em cada card de atração, próximo a acesso/ingressos, com fonte clicável. Não deixar o horário apenas em nota geral ou no texto de transporte.
 - Planejar chegada com margem antes do fechamento; a margem sugerida é recomendação logística, não horário oficial.
 - Reconfirmar horários e eventuais fechamentos extraordinários 24–72 horas antes da visita e novamente no dia quando houver deslocamento longo ou ingresso com horário marcado.
+
+
+## Apresentação dos horários nos indicadores
+
+- Além do detalhamento com fonte, toda ficha de atração deve trazer um indicador-resumo **Funcionamento** na faixa de indicadores, com ícone de relógio.
+- O valor do indicador deve ser compacto: dias de operação + faixa de horário. Usar “varia por dia” quando houver grades diferentes e “não confirmado” quando não houver dado confiável.
+- Abaixo do valor, usar nota curta para última entrada, divergência relevante ou necessidade de reconfirmação. Não tentar colocar fontes extensas no indicador; mantê-las no painel de detalhamento.
+- O indicador-resumo não substitui o bloco “Horário de funcionamento”, que mantém fontes, data da consulta, última entrada, exceções e divergências.
+- No layout com cinco indicadores, os quatro indicadores tradicionais mantêm a grade normal e o indicador Funcionamento ocupa uma linha inteira, garantindo leitura e largura suficientes sem comprimir os cartões.
