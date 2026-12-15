@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 1.7  
+**Versão:** 1.8  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -279,3 +279,12 @@ O padrão compartilhado de indicadores e títulos de detalhamento aplica-se igua
 - Em cards de restaurante, dois indicadores (especialidade e localização) devem ocupar igualmente toda a largura da linha, em duas colunas. Não deixar uma terceira coluna vazia nem criar um terceiro indicador artificial.
 - Em cards de pratos, manter até três indicadores em três colunas quando houver três informações distintas e sustentadas.
 - Se um indicador não tiver ícone disponível, não referenciar arquivo inexistente; manter o rótulo textual e ajustar a distribuição para preencher o espaço disponível.
+
+
+### Tratamento de lacunas com pesquisa complementar
+
+- Ao tentar preencher lacunas, consultar primeiro canais oficiais do estabelecimento e cardápios atuais. Se não existirem, usar fontes secundárias recentes apenas como **indicação** ou **estimativa**, nunca como confirmação primária.
+- Registrar a data da fonte e a natureza da evidência (menu oficial, diretório, plataforma de avaliações, relato individual ou guia editorial).
+- Quando horários, preços ou meios de pagamento divergirem entre fontes, apresentar a divergência e evitar escolher um valor como definitivo. Não calcular orçamento com valores conflitantes sem identificá-los como estimativa.
+- Não transferir pratos de um restaurante para outro por semelhança de culinária. A presença de uma receita na tradição local não prova que uma casa específica a ofereça.
+- Para campos sem evidência suficiente, manter “não encontrado” ou “confirmar diretamente”; uma lacuna explícita é preferível a uma afirmação plausível sem fonte.
