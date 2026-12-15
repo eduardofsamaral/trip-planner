@@ -118,7 +118,7 @@ days:
     base: "Em trânsito"
     kind: "Deslocamento internacional"
     title: "Recife → Cairo"
-    summary: "Saída de Recife (REC), com conexão(ões) internacional(is). Data operacional de referência: 22/02/2027."
+    summary: "Saída de Recife (REC), com conexão(ões) internacional(is). Data operacional de referência: 23/02/2027."
     transport: "Voo internacional"
     transport_icon: "✈️"
   - day: 2
@@ -253,7 +253,7 @@ days:
     base: "Em trânsito"
     kind: "Retorno internacional"
     title: "Cairo → Recife"
-    summary: "Voo internacional de retorno, conforme bilhete e conexões. A data de referência (08/03) antecede o Eid al-Fitr esperado para 09–10/03; reconfirmar calendário oficial, operação aeroportuária e transfer."
+    summary: "Voo internacional de retorno, conforme bilhete e conexões. A data de referência (09/03) pode coincidir com o Eid al-Fitr esperado para 09–10/03; confirmar calendário oficial, operação aeroportuária, transfer e horários com antecedência."
     transport: "Voo internacional"
     transport_icon: "✈️"
   - day: 16
@@ -302,7 +302,7 @@ end_city: "Recife"
 
 **Experiências centrais:** Pirâmides e Esfinge; Grande Museu Egípcio; Saqqara; Philae e paisagem do Nilo; excursão organizada a Abu Simbel desde Aswan; Karnak, Templo de Luxor e Vale dos Reis.
 
-**Janela principal:** fevereiro–março de 2027; datas representativas de 23/02–10/03/2027, não aprovadas como datas finais.
+**Janela principal:** fevereiro–março de 2027; datas representativas de 23/02–10/03/2027, aprovadas como referência de planejamento, não como passagens ou reservas.
 
 **Duração e custo:** 16 dias porta a porta, 13 noites; estimativa de R$ 37.200–54.000 para duas pessoas, reavaliada para a sequência atual e excursão compartilhada a Abu Simbel desde Aswan. Pernoite não incluída.
 
@@ -327,13 +327,13 @@ A escolha de fevereiro–março privilegia condições mais suportáveis no sul 
 
 #### Janela principal e ano-base do orçamento
 **Período principal escolhido pelo usuário:** fevereiro–março de 2027.
-**Janela de hospedagem aprovada para planejamento:** 24/02–09/03/2027, com flexibilidade de até 30 dias dentro da temporada recomendada. Para reduzir a coincidência do retorno com o feriado esperado de Eid al-Fitr, a distribuição operacional abaixo foi antecipada em um dia: hospedagem de 24/02 a 09/03/2027.
-**Datas representativas do roteiro porta a porta:** 23/02–10/03/2027 (16 dias corridos). Saída de Recife em 22/02, chegada ao Cairo em 23/02, 13 noites no Egito e chegada de volta a Recife em 10/03. Datas de planejamento, não passagens emitidas nem reservas.
+**Janela de hospedagem aprovada para planejamento:** 24/02–09/03/2027, com flexibilidade de até 30 dias dentro da temporada recomendada. A distribuição mantém as 13 noites e as quatro bases previstas; a data de retorno fica próxima ao Eid al-Fitr esperado e exige reconfirmação operacional.
+**Datas representativas do roteiro porta a porta:** 23/02–10/03/2027 (16 dias corridos). Saída de Recife em 23/02, chegada ao Cairo em 24/02, 13 noites no Egito e chegada de volta a Recife em 10/03. Datas de planejamento, não passagens emitidas nem reservas.
 **Duração:** 16 dias porta a porta e 13 noites, abaixo do limite de 30 dias.
 
 A escolha de fevereiro–início de março oferece condições climáticas mais confortáveis para Cairo, Gizé, Aswan e Luxor do que abril avançado. As normais climatológicas indicam máximas/mínimas aproximadas de 20/10 °C no Cairo, 25/8 °C em Luxor e 25/11 °C em Aswan em fevereiro; em março, cerca de 23/12 °C, 30/12 °C e 29/15 °C, respectivamente. São médias históricas, não previsão para as datas de 2027. Manhãs e noites no sul podem ser frias; prever uma camada leve e iniciar visitas externas cedo. [Referência climática baseada em normais WMO/EMA](https://egypttravel.com/weather/).
 
-**Ramadã e Eid al-Fitr:** a viagem ocorrerá durante o Ramadã, esperado aproximadamente de 08/02 a 08/03/2027, com variação de um dia conforme observação lunar. O Eid al-Fitr é esperado por volta de 09–10/03. O retorno em 09/03 pode coincidir com o Eid al-Fitr esperado; manter a data aprovada e tratar a operação aeroportuária e o transfer como risco a reconfirmar. Ainda assim, a viagem inteira ocorrerá durante o Ramadã; horários de atrações, refeições, lojas, serviços e transportes devem ser reconfirmados, especialmente no fim do período. [Datas e funcionamento no Ramadã](https://egypttravel.com/ramadan) · [Calendário esperado de 2027](https://www.theegyptguides.com/events/ramadan-2027/).
+**Ramadã e Eid al-Fitr:** a viagem ocorrerá durante o Ramadã, esperado aproximadamente de 08/02 a 08/03/2027, com variação de um dia conforme observação lunar. O Eid al-Fitr é esperado por volta de 09–10/03. O retorno em 09/03 pode coincidir com o Eid al-Fitr esperado; manter a data aprovada e tratar a operação aeroportuária e o transfer como risco a reconfirmar. A viagem ocorrerá durante o Ramadã; horários de atrações, refeições, lojas, serviços e transportes devem ser reconfirmados, especialmente no fim do período. [Datas e funcionamento no Ramadã](https://egypttravel.com/ramadan) · [Calendário esperado de 2027](https://www.theegyptguides.com/events/ramadan-2027/).
 
 **Recomendação sazonal:** manter a viagem entre a segunda metade de fevereiro e o início de março. Esta janela favorece as visitas arqueológicas no sul e evita o calor mais intenso de abril. Não é garantia de clima; vento, poeira e variações diárias continuam possíveis.
 
