@@ -101,6 +101,140 @@ trip_bases:
     icon_label: "Conexão internacional"
     nights: 1
     role: "Noite de conexão antes do retorno internacional a Recife."
+trip_days:
+  - day: 1
+    base: "Em trânsito"
+    kind: "Deslocamento internacional"
+    title: "Recife → Cairo"
+    summary: "Saída de Recife (REC), com conexão(ões) internacional(is)."
+    transport: "Voo internacional"
+    transport_icon: "✈️"
+  - day: 2
+    base: "Cairo/Gizé"
+    kind: "Chegada e adaptação"
+    title: "Chegada ao Egito"
+    summary: "Imigração, retirada de bagagem, transfer para a hospedagem e descanso. Manter o restante do dia livre."
+    transport: "Aeroporto → hospedagem"
+    transport_icon: "🚗"
+    overnight: "Cairo/Gizé"
+    night: "1/5"
+  - day: 3
+    base: "Cairo/Gizé"
+    kind: "Visita principal"
+    title: "Planalto de Gizé e Esfinge"
+    summary: "Visita às pirâmides, à Esfinge e aos mirantes do planalto."
+    periods:
+      - label: "Manhã"
+        text: "Chegada na abertura e visita ao conjunto principal."
+      - label: "Tarde"
+        text: "Continuação da visita, mirantes e retorno à hospedagem."
+    overnight: "Cairo/Gizé"
+    night: "2/5"
+  - day: 4
+    base: "Cairo/Gizé"
+    kind: "Museu"
+    title: "Grande Museu Egípcio"
+    summary: "Dedicar o dia ao museu, respeitando o tempo necessário para as coleções e pausas. Evitar acrescentar outra atração distante."
+    overnight: "Cairo/Gizé"
+    night: "3/5"
+  - day: 5
+    base: "Cairo/Gizé"
+    kind: "Excursão de dia inteiro"
+    title: "Saqqara e Mênfis"
+    summary: "Excursão de dia inteiro com transporte organizado entre os sítios. Não acrescentar Dahshur automaticamente."
+    transport: "Motorista/guia ou excursão"
+    transport_icon: "🚐"
+    overnight: "Cairo/Gizé"
+    night: "4/5"
+  - day: 6
+    base: "Cairo/Gizé"
+    kind: "História e cidade"
+    title: "Cidadela, Mesquita de Muhammad Ali e Khan el-Khalili"
+    summary: "Combinar a Cidadela e a mesquita com um trecho delimitado do Cairo histórico e Khan el-Khalili, conforme ritmo, trânsito e condições locais."
+    overnight: "Cairo/Gizé"
+    night: "5/5"
+  - day: 7
+    base: "Aswan"
+    kind: "Mudança de base"
+    title: "Cairo → Aswan"
+    summary: "Voo doméstico, transfer e check-in. Passeio leve somente se o horário de chegada e a disposição permitirem."
+    transport: "Voo doméstico"
+    transport_icon: "✈️"
+    overnight: "Aswan"
+    night: "1/4"
+  - day: 8
+    base: "Aswan"
+    kind: "Visita e experiência local"
+    title: "Philae, Nilo e centro de Aswan"
+    summary: "Visita ao Templo de Philae, passeio pelo Nilo e tempo no centro de Aswan. Ajustar a ordem aos barcos e à disponibilidade local."
+    transport: "Transfer local e barco para Philae"
+    transport_icon: "⛵"
+    overnight: "Aswan"
+    night: "2/4"
+  - day: 9
+    base: "Aswan"
+    kind: "Excursão longa"
+    title: "Abu Simbel"
+    summary: "Excursão compartilhada organizada, com saída muito cedo, visita aos dois templos conforme ingresso e tempo contratado e retorno a Aswan. Jornada estimada em cerca de 10 horas; não marcar outra atividade."
+    transport: "Excursão rodoviária compartilhada"
+    transport_icon: "🚌"
+    overnight: "Aswan"
+    night: "3/4"
+    note: "Dia longo. Confirmar operador, duração, inclusões e retorno antes de considerar a visita definida."
+  - day: 10
+    base: "Aswan"
+    kind: "Recuperação e margem"
+    title: "Dia flexível em Aswan"
+    summary: "Dia de recuperação após Abu Simbel e margem para alterações da excursão ou descanso. Visitas locais apenas se houver disposição."
+    overnight: "Aswan"
+    night: "4/4"
+  - day: 11
+    base: "Luxor"
+    kind: "Deslocamento entre bases"
+    title: "Aswan → Luxor"
+    summary: "Trem diurno ou transfer organizado. Não programar atração com horário rígido na chegada. Edfu e Kom Ombo somente como paradas de passagem contratadas previamente."
+    transport: "Trem ou transfer"
+    transport_icon: "🚆"
+    overnight: "Luxor"
+    night: "1/3"
+    note: "Alternativas de transporte ainda em avaliação."
+  - day: 12
+    base: "Luxor"
+    kind: "Visita arqueológica"
+    title: "Margem leste: Karnak e Templo de Luxor"
+    summary: "Dedicar o dia aos dois grandes complexos da margem leste, ajustando a ordem ao calor, aos horários e ao ritmo da visita."
+    overnight: "Luxor"
+    night: "2/3"
+  - day: 13
+    base: "Luxor"
+    kind: "Visita arqueológica"
+    title: "Margem oeste: Vale dos Reis e Hatshepsut"
+    summary: "Visitar o Vale dos Reis, o Templo de Hatshepsut e os Colossos de Memnon com transporte coordenado entre os sítios. Começar cedo."
+    transport: "Motorista/guia recomendado"
+    transport_icon: "🚐"
+    overnight: "Luxor"
+    night: "3/3"
+  - day: 14
+    base: "Cairo"
+    kind: "Retorno e conexão protegida"
+    title: "Luxor → Cairo"
+    summary: "Voo doméstico, transfer e pernoite de proteção antes do voo internacional. Preservar esta margem."
+    transport: "Voo doméstico"
+    transport_icon: "✈️"
+    overnight: "Cairo"
+    night: "1/1"
+  - day: 15
+    base: "Em trânsito"
+    kind: "Retorno internacional"
+    title: "Cairo → Recife"
+    summary: "Voo internacional de retorno, conforme bilhete e conexões."
+    transport: "Voo internacional"
+    transport_icon: "✈️"
+  - day: 16
+    base: "Recife"
+    kind: "Chegada"
+    title: "Chegada a Recife"
+    summary: "Chegada a Recife (REC). Fim da viagem."
 trip_transfers:
   - icon: "✈️"
     icon_label: "Avião"
@@ -1188,25 +1322,9 @@ Classificação aplicada apenas às atrações deste roteiro: **A** — transpor
 
 ### 12. Roteiro diário de referência
 
-#### Distribuição diária — 16 dias
-| Dia | Base | Plano |
-|---|---|---|
-| 1 | Em trânsito | Saída de Recife (REC), com conexão(ões) internacional(is). |
-| 2 | Cairo/Gizé | Chegada ao Cairo, imigração, transfer e descanso. **Noite 1/5.** |
-| 3 | Cairo/Gizé | Planalto de Gizé: pirâmides, Esfinge e mirantes. **Noite 2/5.** |
-| 4 | Cairo/Gizé | Grande Museu Egípcio. **Noite 3/5.** |
-| 5 | Cairo/Gizé | Saqqara e Mênfis em excursão de dia inteiro. **Noite 4/5.** |
-| 6 | Cairo/Gizé | Cidadela, Mesquita de Muhammad Ali e Khan el-Khalili, conforme ritmo e condições locais. **Noite 5/5.** |
-| 7 | Aswan | Voo doméstico Cairo–Aswan; check-in e passeio leve apenas se o horário permitir. **Noite 1/4.** |
-| 8 | Aswan | Philae, passeio pelo Nilo e centro de Aswan. **Noite 2/4.** |
-| 9 | Aswan | **Excursão compartilhada organizada a Abu Simbel**, com saída muito cedo, visita aos dois templos conforme ingresso/tempo contratado e retorno a Aswan. Jornada estimada em cerca de 10 horas; não marcar outra atividade neste dia. **Noite 3/4.** |
-| 10 | Aswan | Dia de recuperação e visitas locais flexíveis; manter como margem para alterações da excursão ou descanso. **Noite 4/4.** |
-| 11 | Luxor | Trem diurno ou transfer organizado Aswan–Luxor. Sem atração com horário rígido na chegada. Edfu e Kom Ombo somente se forem contratados como paradas de passagem. **Noite 1/3.** |
-| 12 | Luxor | Margem leste: Karnak e Templo de Luxor. **Noite 2/3.** |
-| 13 | Luxor | Margem oeste: Vale dos Reis, Templo de Hatshepsut e Colossos de Memnon. **Noite 3/3.** |
-| 14 | Cairo | Voo doméstico Luxor–Cairo; transfer e pernoite de proteção para o voo internacional. **Noite final 1/1.** |
-| 15 | Em trânsito | Voo internacional Cairo–Recife, conforme bilhete e conexões. |
-| 16 | Recife | Chegada a Recife (REC). Fim da viagem. |
+#### Linha do tempo diária — 16 dias
+
+{% include trip/daily-timeline.html days=page.trip_days %}
 
 ### 13. Mapas
 

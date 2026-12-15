@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.0
+**Versão:** 5.1
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -393,3 +393,20 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - Quando uma posição intermediária não tiver item correspondente em `trip_transfers`, apresentar um conector textual neutro “Deslocamento a definir”, com origem e destino. Não inferir ícone, modalidade, duração, custo ou estado.
 - Se houver apenas uma cidade-base, apresentar somente o card, sem gerar colunas ou conectores adicionais.
 - O piloto inicial é o roteiro do Egito. Validar sequências com duas, três, quatro, cinco e mais de cinco bases, além de trecho sem dados de transporte, em desktop e celular antes de aplicar o padrão aos demais roteiros.
+
+
+## 2.7 Linha do tempo do roteiro diário
+
+- Apresentar o calendário diário como uma linha do tempo vertical, cronológica, com um marcador numerado por dia e um card de conteúdo associado.
+- Usar dados estruturados no front matter do roteiro (trip_days) e o include compartilhado trip/daily-timeline.html. Não manter uma tabela paralela com os mesmos dias na publicação.
+- Cada dia deve identificar claramente: número, cidade/base ou situação de trânsito, tipo de jornada e atividade principal.
+- O título do card deve resumir a atividade ou deslocamento; a descrição deve preservar as decisões e ressalvas existentes no documento-fonte.
+- Quando a divisão por períodos estiver definida, apresentar manhã/tarde/noite em blocos compactos. Não inventar horários exatos nem dividir todos os dias artificialmente.
+- Exibir a noite associada ao dia em selo discreto, com cidade e contagem (por exemplo, “Noite 2/5”). Dias sem pernoite no destino — voos, trânsito ou chegada final — recebem identificação de dia, sem inventar hospedagem.
+- Apresentar modalidade de transporte com ícone e texto somente quando houver um deslocamento definido no planejamento. O ícone é complementar e não substitui a descrição textual.
+- Destacar notas operacionais relevantes, como excursões longas, margem de recuperação, dependência de horário ou transporte ainda em avaliação, sem transformar sugestões em decisões confirmadas.
+- Distinguir visualmente dias de chegada, visitas, excursões, deslocamentos e recuperação por meio de rótulos textuais; não depender apenas de cor.
+- A linha vertical deve conectar os marcadores, permanecer atrás deles e não atravessar os cards. Os cards devem ter altura natural conforme o conteúdo.
+- Em desktop e celular, preservar a ordem cronológica, alinhamento dos marcadores, leitura confortável, contraste e ausência de rolagem horizontal. Em telas estreitas, empilhar períodos e permitir que o cabeçalho se reorganize.
+- Não adicionar imagens a todos os dias por padrão. Reservar fotografias para casos em que agreguem valor e não repitam a galeria ou os cards de atrações.
+- O piloto é o Egito. Validar todos os 16 dias, a contagem das 13 noites, os dias sem pernoite e os dias de deslocamento antes de replicar o componente em outros roteiros.
