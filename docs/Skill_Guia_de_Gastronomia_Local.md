@@ -246,3 +246,9 @@ O catálogo deve permitir reconhecer rapidamente o prato ou estabelecimento e de
 ---
 
 **Uso:** informe a cidade e o país. Se desejar, acrescente restrições alimentares ou interesses gastronômicos. A Skill pode ser utilizada sem planejamento de viagem associado.
+
+
+### Alinhamento dos indicadores com atrações
+
+- Posicionar os ícones SVG à direita dos rótulos, como nas fichas de atrações; manter os rótulos à esquerda e os valores abaixo.
+- Reutilizar o mesmo tratamento visual dos painéis de indicadores das atrações: fundo `var(--atlas-card)`, borda `var(--atlas-accent)`, raio de 12px e espaçamento equivalente. Preservar a composição clean da ficha gastronômica.
