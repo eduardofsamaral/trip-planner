@@ -1,0 +1,50 @@
+{% assign card = include.card %}
+<article class="experience-card experience-card--feature">
+  <header class="experience-card__header">
+    <h5>{{ card.title | escape }}</h5>
+    <span class="experience-card__priority experience-card__priority--{{ card.priority_class | escape }}">{{ card.priority | escape }}</span>
+  </header>
+
+  {% if card.photo %}
+    <figure class="experience-card__photo experience-card__photo--{{ card.photo.class | default: 'wide' | escape }}">
+      <img src="{{ card.photo.src | escape }}" alt="{{ card.photo.alt | escape }}" loading="lazy">
+      <figcaption>Foto: {{ card.photo.credit | escape }} — <a href="{{ card.photo.source | escape }}">origem</a>.</figcaption>
+    </figure>
+  {% endif %}
+
+  <div class="experience-card__intro">
+    {{ card.description | markdownify }}
+    {% if card.essential %}
+      {% capture essential_html %}{{ card.essential | markdownify }}{% endcapture %}
+      <p class="experience-card__lead"><strong>O essencial:</strong> {{ essential_html | remove: '<p>' | remove: '</p>' | strip }}</p>
+    {% endif %}
+  </div>
+
+  {% if card.stats %}
+    <div class="experience-card__stats" aria-label="Resumo da visita">
+      {% for stat in card.stats %}
+        <div class="experience-card__stat">
+          <div class="experience-card__stat-heading">
+            <span>{{ stat.label | escape }}</span>
+            <img class="experience-card__stat-icon" src="{{ '/assets/icons/' | append: stat.icon | relative_url }}" alt="" aria-hidden="true">
+          </div>
+          <strong>{{ stat.value | escape }}</strong>
+          <small>{{ stat.note | escape }}</small>
+        </div>
+      {% endfor %}
+    </div>
+  {% endif %}
+
+  {% if card.details %}
+    <div class="experience-card__details">
+      {% for section in card.details %}
+        <section class="experience-card__detail">
+          <h6>{{ section.title | escape }}</h6>
+          {% for paragraph in section.paragraphs %}
+            {{ paragraph | markdownify }}
+          {% endfor %}
+        </section>
+      {% endfor %}
+    </div>
+  {% endif %}
+</article>
