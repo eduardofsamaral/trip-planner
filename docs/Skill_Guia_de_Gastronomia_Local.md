@@ -230,7 +230,7 @@ O catálogo deve permitir reconhecer rapidamente o prato ou estabelecimento e de
 - Preferir cartões arejados, imagem em destaque e informação agrupada em blocos; evitar longas listas corridas dentro do cartão.
 - Usar linguagem concisa, sem eliminar ressalvas, incertezas, contexto cultural ou informação importante de segurança alimentar.
 - No celular, empilhar imagem, indicadores e conteúdo em uma coluna; não reduzir texto a ponto de prejudicar leitura.
-- O piloto deve ser validado em desktop e mobile antes de migrar os demais itens. Preservar Markdown como formato principal do conteúdo e usar HTML estrutural apenas para a composição visual necessária.
+- O piloto deve ser validado em desktop e mobile antes de migrar os demais itens. Usar o include reutilizável `trip/food-card.html`; no Markdown do roteiro, registrar somente os parâmetros e dados editoriais da ficha. A estrutura HTML e a lógica de variação entre prato e estabelecimento ficam no include.
 
 ## 11. Segurança alimentar e transparência
 
