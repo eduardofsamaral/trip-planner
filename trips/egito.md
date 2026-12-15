@@ -309,7 +309,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <figure class="experience-card__photo experience-card__photo--wide">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hall_Grand_Egyptian_museum.jpg?width=960" alt="Salão do Grande Museu Egípcio" loading="lazy">
   
-<figcaption>Foto: Mohamed abdelzaher, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Hall_Grand_Egyptian_museum.jpg).</figcaption></figure>
+<figcaption>Foto: Mohamed abdelzaher, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Hall_Grand_Egyptian_museum.jpg">origem</a>.</figcaption></figure>
 
 <div class="experience-card__intro">
   <p>o museu organiza objetos e narrativas de longa duração e ajuda a contextualizar necrópoles e templos. Complementa, mas não substitui, o Museu Nacional da Civilização Egípcia (NMEC), que abriga a Galeria das Múmias Reais.</p>
@@ -347,7 +347,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <figure class="experience-card__photo experience-card__photo--wide">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Step_Pyramid_of_Djoser%2C_ca._2700_BCE%3B_Saqqara.jpg?width=960" alt="Pirâmide escalonada de Djoser em Saqqara" loading="lazy">
   
-<figcaption>Foto: Richard Mortel, Wikimedia Commons, CC BY 2.0 — [origem](https://commons.wikimedia.org/wiki/File:Step_Pyramid_of_Djoser,_ca._2700_BCE;_Saqqara.jpg).</figcaption></figure>
+<figcaption>Foto: Richard Mortel, Wikimedia Commons, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Step_Pyramid_of_Djoser,_ca._2700_BCE;_Saqqara.jpg">origem</a>.</figcaption></figure>
 
 <div class="experience-card__intro">
   <p>a pirâmide escalonada de Djoser, associada ao arquiteto Imhotep, marca etapa decisiva na evolução das construções monumentais em pedra. A necrópole reúne túmulos de diferentes períodos; Mênfis foi centro político e religioso fundamental.</p>
@@ -384,7 +384,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <figure class="experience-card__photo experience-card__photo--wide">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%B3%D8%AC%D8%AF_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A-_%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A.jpg?width=960" alt="Mesquita de Muhammad Ali na Cidadela de Saladino" loading="lazy">
   
-<figcaption>Foto: Mahmoud Mostafa Ashour, Wikimedia Commons, CC BY-SA 3.0 — [origem](https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A-_%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A.jpg).</figcaption></figure>
+<figcaption>Foto: Mahmoud Mostafa Ashour, Wikimedia Commons, CC BY-SA 3.0 — <a href="https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A-_%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A.jpg">origem</a>.</figcaption></figure>
 
 <div class="experience-card__intro">
   <p>a Cidadela foi núcleo de poder e defesa do Cairo por séculos; a Mesquita de Muhammad Ali, com cúpulas e minaretes de influência otomana, domina o horizonte. O Cairo histórico reúne camadas fatímidas, mamelucas e otomanas.</p>
@@ -421,7 +421,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <figure class="experience-card__photo experience-card__photo--wide">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Karnak_temple%2C_Luxor%2C_Egypt.JPG?width=960" alt="Templo de Karnak" loading="lazy">
   
-<figcaption>Foto: May Hachem93, Wikimedia Commons, CC BY-SA 3.0 — [origem](https://commons.wikimedia.org/wiki/File:Karnak_temple,_Luxor,_Egypt.JPG).</figcaption></figure>
+<figcaption>Foto: May Hachem93, Wikimedia Commons, CC BY-SA 3.0 — <a href="https://commons.wikimedia.org/wiki/File:Karnak_temple,_Luxor,_Egypt.JPG">origem</a>.</figcaption></figure>
 
 <div class="experience-card__intro">
   <p>Karnak foi grande centro de culto de Amon e recebeu ampliações sucessivas ao longo de muitos séculos. É um conjunto de recintos, eixos processionais, obeliscos e espaços cerimoniais, não um templo isolado.</p>
@@ -443,7 +443,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 
 <p><strong>Época:</strong> outubro–março, início da manhã; tardes de abril a setembro são menos favoráveis.</p></section>
-  <section class="experience-card__detail"><h6>Ingresso</h6><p>confirmar tarifa atual no portal oficial; o valor antigo de EGP 600 precisa ser reconferido.</p></section>
+  <section class="experience-card__detail"><h6>Ingresso</h6><p>EGP 600 é valor antigo e não deve ser tratado como tarifa vigente. Consultar a tabela oficial vigente e confirmar o perfil de visitante e as inclusões antes da viagem.</p></section>
 </div>
 
 </article>
@@ -458,7 +458,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <figure class="experience-card__photo experience-card__photo--wide">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Luxor-temple.jpg?width=960" alt="Templo de Luxor" loading="lazy">
   
-<figcaption>Foto: Ghada abd Elmohsen, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Luxor-temple.jpg).</figcaption></figure>
+<figcaption>Foto: Ghada abd Elmohsen, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Luxor-temple.jpg">origem</a>.</figcaption></figure>
 
 <div class="experience-card__intro">
   <p>dedicado principalmente à tríade tebana, foi ligado a cerimônias régias e à renovação simbólica do poder do faraó. A avenida de esfinges conecta a área ao complexo de Karnak.</p>
@@ -480,7 +480,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <p><strong>Operação:</strong> consultar horário do dia, última entrada e disponibilidade noturna antes de organizar jantar ou transporte.</p>
 
 </section>
-  <section class="experience-card__detail"><h6>Ingresso</h6><p>confirmar tarifa atual na tabela oficial; EGP 500 é valor antigo a reconferir.</p></section>
+  <section class="experience-card__detail"><h6>Ingresso</h6><p>EGP 500 é valor antigo e não deve ser tratado como tarifa vigente. Consultar a tabela oficial vigente e confirmar o perfil de visitante e as inclusões antes da viagem.</p></section>
 </div>
 
 </article>
@@ -495,7 +495,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <figure class="experience-card__photo experience-card__photo--wide">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Valley_of_the_Kings_%289794989453%29.jpg?width=960" alt="Panorama do Vale dos Reis, em Luxor" loading="lazy">
   
-<figcaption>Foto: Gary Todd, Wikimedia Commons, CC0 1.0 — [origem](https://commons.wikimedia.org/wiki/File:Valley_of_the_Kings_(9794989453).jpg). A imagem mostra a paisagem da necrópole; não substitui uma fotografia do interior das tumbas.</figcaption></figure>
+<figcaption>Foto: Gary Todd, Wikimedia Commons, CC0 1.0 — <a href="https://commons.wikimedia.org/wiki/File:Valley_of_the_Kings_(9794989453">origem</a>.jpg). A imagem mostra a paisagem da necrópole; não substitui uma fotografia do interior das tumbas.</figcaption></figure>
 
 <div class="experience-card__intro">
   <p>o Vale dos Reis foi necrópole de faraós do Novo Reino; tumbas escavadas na rocha preservam corredores decorados com textos e imagens funerárias. Hatshepsut construiu um templo em terraços junto aos penhascos de Deir el-Bahari, associado à legitimação de seu reinado.</p>
@@ -511,14 +511,14 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <div class="experience-card__details">
     <section class="experience-card__detail"><h6>O que observar</h6><p>comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e respeitar limites de lotação e fotografia. No templo, observar a composição em terraços e o cenário natural.</p></section>
-  <section class="experience-card__detail"><h6>Outros ângulos da visita</h6><figure class="experience-card__photo experience-card__photo--wide"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hatshepsut%27s_Temple_at_Deir-el-Bahri%2C_Egypt_%284058027679%29.jpg?width=960" alt="Templo funerário de Hatshepsut em Deir el-Bahari" loading="lazy"><figcaption>Foto: David Berkowitz, Wikimedia Commons, CC BY 2.0 — [origem](https://commons.wikimedia.org/wiki/File:Hatshepsut%27s_Temple_at_Deir-el-Bahri,_Egypt_(4058027679).jpg).</figcaption></figure></section>
+  <section class="experience-card__detail"><h6>Outros ângulos da visita</h6><figure class="experience-card__photo experience-card__photo--wide"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hatshepsut%27s_Temple_at_Deir-el-Bahri%2C_Egypt_%284058027679%29.jpg?width=960" alt="Templo funerário de Hatshepsut em Deir el-Bahari" loading="lazy"><figcaption>Foto: David Berkowitz, Wikimedia Commons, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Hatshepsut%27s_Temple_at_Deir-el-Bahri,_Egypt_(4058027679">origem</a>.jpg).</figcaption></figure></section>
   <section class="experience-card__detail"><h6>Percurso e planejamento</h6>
 
 
 
 
 <p><strong>Época:</strong> outubro–março, saída cedo; abril avançado e verão são menos confortáveis.</p></section>
-  <section class="experience-card__detail"><h6>Ingresso</h6><p>EGP 750 para três tumbas e EGP 440 para Hatshepsut são valores anteriores que precisam ser reconferidos na tabela vigente; tumbas especiais podem exigir bilhete adicional.</p></section>
+  <section class="experience-card__detail"><h6>Ingresso</h6><p>Valores anteriores de EGP 750 e EGP 440 precisam de reconfirmação; tumbas especiais podem ser adicionais. Consultar a tabela oficial vigente e confirmar o perfil de visitante e as inclusões antes da viagem.</p></section>
 </div>
 
 </article>
@@ -533,7 +533,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <figure class="experience-card__photo experience-card__photo--wide">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Aswan_Philae_temple.jpg?width=960" alt="Templo de Philae" loading="lazy">
   
-<figcaption>Foto: Mmelouk, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:Aswan_Philae_temple.jpg).</figcaption></figure>
+<figcaption>Foto: Mmelouk, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Aswan_Philae_temple.jpg">origem</a>.</figcaption></figure>
 
 <div class="experience-card__intro">
   <p>além do valor religioso do culto de Ísis, Philae é exemplo importante de cooperação internacional para preservar patrimônio ameaçado pela elevação das águas do Nilo.</p>
@@ -555,7 +555,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 
 <p><strong>Época:</strong> outubro–março; manhã ou fim da tarde.</p></section>
-  <section class="experience-card__detail"><h6>Ingresso</h6><p>confirmar ingresso no portal oficial e perguntar separadamente pelo barco; não presumir que o transfer aquático esteja incluído.</p></section>
+  <section class="experience-card__detail"><h6>Ingresso</h6><p>Confirmar ingresso e perguntar separadamente pelo barco. Consultar a tabela oficial vigente e confirmar o perfil de visitante e as inclusões antes da viagem.</p></section>
 </div>
 
 </article>
@@ -570,7 +570,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <figure class="experience-card__photo experience-card__photo--wide">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Abu_Simbel.jpg?width=960" alt="Templos de Abu Simbel" loading="lazy">
   
-<figcaption>Foto: David Mateos García, Wikimedia Commons, CC BY 2.0 — [origem](https://commons.wikimedia.org/wiki/File:Abu_Simbel.jpg).</figcaption></figure>
+<figcaption>Foto: David Mateos García, Wikimedia Commons, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Abu_Simbel.jpg">origem</a>.</figcaption></figure>
 
 <div class="experience-card__intro">
   <p>os templos foram construídos no reinado de Ramsés II e dedicados a divindades e à imagem régia. Foram desmontados e reconstruídos em terreno mais alto para evitar a inundação do reservatório de Aswan; a operação tornou-se símbolo da campanha internacional de salvamento da Núbia.</p>
@@ -592,7 +592,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <p><strong>Formato:</strong> pernoite terrestre opcional e preferencial para estudo, substituindo uma noite de Aswan; voo de ida e volta no mesmo dia apenas se confirmado.</p>
 </section>
-  <section class="experience-card__detail"><h6>Ingresso</h6><p>não usar EGP 822 sem confirmação; consultar a tabela oficial vigente e verificar se o ingresso cobre os dois templos.</p></section>
+  <section class="experience-card__detail"><h6>Ingresso</h6><p>Não utilizar a antiga referência de EGP 822 sem validação oficial. Consultar a tabela oficial vigente e confirmar o perfil de visitante e as inclusões antes da viagem.</p></section>
 </div>
 
 </article>
