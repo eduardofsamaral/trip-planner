@@ -383,5 +383,10 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - O texto deve identificar origem e destino e distinguir o meio previsto, alternativas em avaliação e operação ainda não confirmada. Usar estados claros como “Previsto · a confirmar” ou “Em avaliação”; não apresentar estimativa de duração, frequência ou custo sem pesquisa verificável.
 - Um meio de transporte previsto no desenho da rota não equivale a passagem comprada ou operação confirmada. Não usar linguagem de reserva ou confirmação sem evidência.
 - Em desktop, alinhar os conectores entre os cards em uma sequência horizontal, com hierarquia visual menor que a das cidades-base. Em telas estreitas, reorganizar cada conector abaixo da respectiva cidade de origem, sem comprimir textos ou perder a ordem.
-- Se um roteiro não tiver dados estruturados de transporte, manter a apresentação atual dos cards sem conectores vazios.
-- O piloto inicial é o roteiro do Egito. Validar a sequência, os estados de confirmação, a leitura em desktop e a disposição mobile antes de aplicar o padrão aos demais roteiros.
+- A grade horizontal deve ser dimensionada a partir da quantidade real de cidades-base: cada cidade ocupa uma coluna visual mais larga e cada trecho intermediário uma coluna mais estreita. Não fixar o layout em quatro cidades nem em uma quantidade predeterminada de colunas.
+- Para roteiros com até cinco cidades-base, manter a sequência horizontal em desktop. Acima de cinco bases, usar uma coluna vertical para preservar a largura mínima de leitura dos cards e conectores; não reduzir tipografia nem comprimir textos para forçar a sequência horizontal.
+- Abaixo do breakpoint mobile/tablet definido no CSS compartilhado, empilhar cidades e conectores verticalmente, mantendo a ordem da rota.
+- Para N cidades-base consecutivas, existem N−1 posições de conectores. O último card nunca recebe conector de saída.
+- Quando uma posição intermediária não tiver item correspondente em `trip_transfers`, apresentar um conector textual neutro “Deslocamento a definir”, com origem e destino. Não inferir ícone, modalidade, duração, custo ou estado.
+- Se houver apenas uma cidade-base, apresentar somente o card, sem gerar colunas ou conectores adicionais.
+- O piloto inicial é o roteiro do Egito. Validar sequências com duas, três, quatro, cinco e mais de cinco bases, além de trecho sem dados de transporte, em desktop e celular antes de aplicar o padrão aos demais roteiros.
