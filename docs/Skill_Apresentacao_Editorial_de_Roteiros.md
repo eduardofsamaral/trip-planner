@@ -255,7 +255,7 @@ As fichas gastronômicas têm identidade própria e não devem ser cópias reduz
 - Uma única imagem por ficha. Preservar alt, legenda, autoria, licença e link de origem. Não incorporar imagem sem licença reutilizável clara; link externo de consulta não é autorização.
 - Não tratar fotografia de prato como prova de que um restaurante o serve, nem fotografia antiga como retrato atual da fachada.
 - Priorizar leitura rápida e hierarquia informacional; não converter a ficha em longa lista de campos. A informação completa e as ressalvas relevantes devem continuar acessíveis.
-- Usar classes específicas de gastronomia em vez de alterar globalmente os cards de atração. Preservar o HTML estrutural e o Markdown interno conforme a Skill de Gastronomia.
+- Usar o include reutilizável `trip/food-card.html` para compor pratos e estabelecimentos. No Markdown da viagem, manter apenas chamadas Liquid com os dados editoriais; a estrutura HTML fica centralizada no include. Não duplicar a estrutura do card nem usar HTML extenso nas páginas de roteiro.
 - Validar o piloto em desktop e mobile, incluindo imagem, legenda, indicadores, links, ordem de leitura e acessibilidade, antes de aplicar aos demais itens.
 
 ### 4.3 Acessibilidade e responsividade
