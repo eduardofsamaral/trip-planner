@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 1.1  
+**Versão:** 1.2  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -97,6 +97,19 @@ Não classificar bairros apenas por reputação. Se segurança ou qualidade vari
 Apresentar, em regra, uma recomendação principal e até duas alternativas realmente distintas. Explicar por que cada uma se encaixa no roteiro, quais deslocamentos facilita ou dificulta, o que se ganha/perde e quais áreas/condições exigem atenção.
 
 A região mais central não é automaticamente a melhor. Uma área mais distante pode ser superior quando oferece conexão direta, melhor ambiente, preço total menor ou acesso mais prático aos pontos de interesse.
+
+### 4.3 Uma única hospedagem por permanência na cidade-base
+
+Quando o roteiro prevê um bloco contínuo de noites em uma mesma cidade-base, a recomendação padrão é manter **uma única hospedagem durante todo esse bloco**. Não dividir a estadia entre bairros ou hotéis apenas para aproximar o viajante de polos turísticos diferentes: a troca acrescenta check-in/check-out, arrumação e transporte de bagagem, reduz tempo útil e aumenta o risco operacional.
+
+Para cidades policêntricas ou com atrações muito dispersas:
+1. Explicitar quais polos turísticos e terminais foram considerados na análise territorial e quais ficaram fora da área de cobertura prática da região recomendada.
+2. Escolher uma região de compromisso que ofereça o melhor equilíbrio para o conjunto do roteiro, considerando percursos porta a porta, conexões, horários e custo total — não apenas proximidade de uma atração isolada.
+3. Atender polos mais distantes por deslocamentos planejados, excursões ou bate-voltas quando o tempo e o esforço forem razoáveis; deixar claro quando um deslocamento será longo ou cansativo.
+4. Não propor mudança de hotel no meio do mesmo bloco contínuo de noites como solução padrão. Só considerar uma divisão quando houver motivo operacional excepcional e benefício líquido claro, quantificando o custo da troca e obtendo aprovação expressa do usuário.
+5. Se o próprio roteiro já prevê deslocamento com pernoite em outra cidade-base, tratar cada permanência como bloco independente; isso não é uma divisão artificial da hospedagem na mesma base.
+
+A análise deve tornar visível o compromisso territorial: indicar quais atrações ficam convenientes, quais exigem deslocamentos maiores e por que a base única continua sendo preferível (ou, excepcionalmente, por que não seria).
 
 ## 5. Modalidades de hospedagem
 
@@ -294,6 +307,6 @@ Para disponibilidade, usar exclusivamente os estados da seção 7.1; para preço
 
 ---
 
-- **1.1 — 15/12/2026:** refinados os estados de disponibilidade, a ordem de seleção, a correspondência das datas com o calendário real e a reconciliação do orçamento por cidade-base.
+- **1.2 — 15/12/2026:** acrescentada a regra de hospedagem única por bloco contínuo de noites na mesma cidade-base; a análise territorial deve explicitar os polos cobertos e os deslocamentos exigidos pelos polos mais distantes, evitando trocas de hotel sem benefício líquido excepcional e aprovação do usuário.\n- **1.1 — 15/12/2026:** refinados os estados de disponibilidade, a ordem de seleção, a correspondência das datas com o calendário real e a reconciliação do orçamento por cidade-base.
 
 **Fim da Skill — Guia de Hospedagem por Cidade.**
