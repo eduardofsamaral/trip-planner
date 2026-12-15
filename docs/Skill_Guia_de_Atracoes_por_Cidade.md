@@ -6,7 +6,7 @@ permalink: /metodo/atracoes/
 
 # Skill — Guia de Atrações por Cidade
 
-**Versão:** 1.1  
+**Versão:** 1.2  
 **Finalidade:** pesquisar, selecionar, classificar e documentar atrações culturais, históricas, arquitetônicas, naturais e de lazer de qualquer cidade, com informação prática verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma Skill de planejamento de viagens. Não pressupõe que exista uma viagem, roteiro ou reserva.
@@ -199,5 +199,7 @@ Descrever acessibilidade com precisão: acessibilidade do edifício não garante
 - Se a pesquisa for limitada por falta de fontes, declarar o limite e entregar o que estiver sustentado.
 
 ---
+
+- **1.2 — 14/12/2026:** estabelecido padrão visual obrigatório dos cards de atração, com fotografia antes da descrição integral, quatro indicadores com ícones contextuais de 24 px e detalhamento em cards de largura total em coluna única; incluídos fallbacks explícitos para esforço, sazonalidade e tarifa não confirmados.
 
 **Uso:** informe a cidade e, se desejar, o país, o recorte geográfico ou os interesses prioritários. A Skill pode ser utilizada sem qualquer planejamento de viagem associado.
