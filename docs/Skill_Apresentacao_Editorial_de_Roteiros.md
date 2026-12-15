@@ -245,6 +245,19 @@ O Markdown é o formato principal do conteúdo editorial, mas não é uma proibi
 - Preservar atributos `alt`, `loading`, rótulos ARIA, créditos, links e semântica. A saída deve continuar acessível e responsiva.
 - Qualquer refatoração deve comparar DOM/HTML gerado, conteúdo, links, imagens, créditos e aparência em desktop e mobile antes de ser considerada concluída.
 
+### 4.2.1 Fichas de gastronomia
+
+As fichas gastronômicas têm identidade própria e não devem ser cópias reduzidas dos cards de atração.
+
+- Separar visualmente **pratos/bebidas** de **restaurantes/mercados**. O prato comunica cultura, composição e experiência; o estabelecimento comunica localização, oferta e condições práticas.
+- Para pratos e bebidas, usar cabeçalho com nome e classificação, uma fotografia protagonista, frase curta de contexto, indicadores compactos e blocos de composição/como pedir/onde experimentar.
+- Para estabelecimentos, usar cabeçalho com nome e localização, estado da evidência de menu, fotografia do próprio local quando licenciada, endereço, oferta associada e pendências operacionais.
+- Uma única imagem por ficha. Preservar alt, legenda, autoria, licença e link de origem. Não incorporar imagem sem licença reutilizável clara; link externo de consulta não é autorização.
+- Não tratar fotografia de prato como prova de que um restaurante o serve, nem fotografia antiga como retrato atual da fachada.
+- Priorizar leitura rápida e hierarquia informacional; não converter a ficha em longa lista de campos. A informação completa e as ressalvas relevantes devem continuar acessíveis.
+- Usar o include reutilizável `trip/food-card.html` para compor pratos e estabelecimentos. No Markdown da viagem, manter apenas chamadas Liquid com os dados editoriais; a estrutura HTML fica centralizada no include. Não duplicar a estrutura do card nem usar HTML extenso nas páginas de roteiro.
+- Validar o piloto em desktop e mobile, incluindo imagem, legenda, indicadores, links, ordem de leitura e acessibilidade, antes de aplicar aos demais itens.
+
 ### 4.3 Acessibilidade e responsividade
 
 - Garantir hierarquia correta de títulos e ordem de leitura do DOM.
