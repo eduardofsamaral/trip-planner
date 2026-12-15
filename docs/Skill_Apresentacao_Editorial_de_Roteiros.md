@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 3.9  
+**Versão:** 4.0
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -188,6 +188,12 @@ Evitar listas longas em que todos os dados recebem o mesmo peso. Indicadores nã
 A publicação deve ser objetiva, editorial e navegável. O leitor não deve precisar compreender a metodologia interna para aproveitar o roteiro.
 
 ### 3.1 Títulos
+
+- Os títulos principais de seção no conteúdo da viagem (elementos `h3` diretamente dentro de `.trip-content`, normalmente originados de `###` no Markdown) devem usar o mesmo tratamento visual do rótulo “O percurso” do mapa: caixa alta, corpo pequeno, peso forte, espaçamento ampliado entre letras e cor de destaque definida por `--atlas-accent`.
+- Preservar o nível semântico `h3`; a transformação é exclusivamente visual, feita no CSS compartilhado. Não converter o título em texto decorativo nem inserir rótulos duplicados.
+- O texto explicativo que vier imediatamente depois do título permanece em tipografia normal, com contraste e corpo de leitura. Subtítulos internos (`h4` e níveis inferiores), títulos de cards e títulos de cidades-base não recebem esse tratamento automaticamente.
+- Manter espaçamento superior suficiente para separar as seções e aproximação visual entre o título e o parágrafo introdutório.
+
 
 - Títulos visíveis não devem incluir numeração sequencial como “9. Atrações por cidade ou região”.
 - O identificador e a numeração podem permanecer no Markdown-fonte quando forem úteis à organização do planejamento.
