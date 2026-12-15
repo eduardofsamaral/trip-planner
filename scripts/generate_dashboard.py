@@ -17,6 +17,10 @@ LABELS = {"avancado": "Avançado", "parcial": "Parcial", "inicial": "Inicial"}
 GROUP_LABELS = {"avancado": "Refinamento avançado", "parcial": "Refinamento parcial", "inicial": "Etapa inicial"}
 REQUIRED_METADATA_FIELDS = {"number", "title"}
 LEGACY_METADATA_FIELDS = {"trip_id", "trip_name"}
+EDITORIAL_METADATA_FIELDS = {
+    "layout", "editorial_title", "trip_summary", "trip_status_label",
+    "trip_budget_note", "trip_facts", "trip_gallery", "trip_map", "trip_bases",
+}
 EDITORIAL_METADATA_FIELDS = {\n    "layout", "editorial_title", "trip_summary", "trip_status_label",\n    "trip_budget_note", "trip_facts", "trip_gallery", "trip_map", "trip_bases",\n}\nOPTIONAL_METADATA_FIELDS = {
     "region", "countries", "status", "season", "duration_nights", "duration_days",
     "start_city", "end_city", "cover_image", "cover_alt", "cover_credit",
@@ -49,25 +53,27 @@ CRITERIA = [
 ]
 
 def parse_frontmatter(content):
-    """Lê o subconjunto YAML usado no front matter dos roteiros.
-
-    Aceita strings JSON entre aspas duplas, inteiros, null e listas inline
-    compatíveis com JSON. Isso mantém o parser pequeno e previsível, sem
-    depender de uma biblioteca YAML externa.
-    """
+    """Lê metadados operacionais e ignora blocos editoriais estruturados."""
     if not content.startswith("---\n"):
         raise ValueError("frontmatter YAML ausente no início do arquivo")
     closing = content.find("\n---\n", 4)
     if closing < 0:
         raise ValueError("frontmatter YAML sem delimitador de fechamento")
     values = {}
+    skipping_editorial_block = False
     for line in content[4:closing].splitlines():
         if not line.strip():
             continue
+        if line[:1].isspace() and skipping_editorial_block:
+            continue
+        skipping_editorial_block = False
         match = re.fullmatch(r"([a-z_]+):\s*(.*)", line.strip())
         if not match:
             raise ValueError(f"campo de frontmatter inválido: {line!r}")
         key, raw_value = match.groups()
+        if key in EDITORIAL_METADATA_FIELDS:
+            skipping_editorial_block = True
+            continue
         if key in values:
             raise ValueError(f"campo duplicado no frontmatter: {key}")
         if key not in REQUIRED_METADATA_FIELDS | OPTIONAL_METADATA_FIELDS | LEGACY_METADATA_FIELDS:
