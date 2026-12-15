@@ -82,15 +82,23 @@ trip_map:
       optional: true
 trip_bases:
   - name: "Cairo/Gizé"
+    icon: "🏛️"
+    icon_label: "Patrimônio histórico e arqueológico"
     nights: 5
     role: "Estadia inicial para pirâmides, museus e sítios arqueológicos."
   - name: "Aswan"
+    icon: "⛵"
+    icon_label: "Rio Nilo e paisagem fluvial"
     nights: 4
     role: "Primeira base no Alto Egito, para Philae, Nilo e avaliação da excursão a Abu Simbel."
   - name: "Luxor"
+    icon: "🏺"
+    icon_label: "Patrimônio arqueológico"
     nights: 3
     role: "Última base arqueológica, para os templos da margem leste e o patrimônio da margem oeste."
   - name: "Cairo"
+    icon: "✈️"
+    icon_label: "Conexão internacional"
     nights: 1
     role: "Noite de conexão antes do retorno internacional a Recife."
 publication: "marked"

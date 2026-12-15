@@ -570,7 +570,9 @@ img { border-radius: 12px; }
 .trip-map__fallback { padding: 1.25rem; color: var(--atlas-muted); }
 .trip-bases { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: .75rem; margin-top: .85rem; }
 .trip-base { padding: 1rem; border: 1px solid var(--atlas-line); border-radius: 13px; background: var(--atlas-card); }
-.trip-base__nights { color: var(--atlas-accent); font-size: .73rem; font-weight: 750; }
+.trip-base__topline { display: flex; align-items: center; justify-content: space-between; gap: .75rem; min-height: 2rem; }
+.trip-base__nights { color: var(--atlas-accent); font-size: .73rem; font-weight: 750; letter-spacing: .04em; text-transform: uppercase; }
+.trip-base__icon { display: grid; place-items: center; flex: 0 0 2.25rem; width: 2.25rem; height: 2.25rem; border: 1px solid var(--atlas-line); border-radius: 50%; background: #f4f2eb; color: var(--atlas-accent); font-size: 1.15rem; line-height: 1; }
 .trip-base h3 { margin: .25rem 0 .35rem; font-family: Georgia, "Times New Roman", serif; font-size: 1.2rem; }
 .trip-base p, .trip-route__note { margin: 0; color: var(--atlas-muted); font-size: .82rem; line-height: 1.5; }
 .trip-route__note { margin-top: .8rem; }
