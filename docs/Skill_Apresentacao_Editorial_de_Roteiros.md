@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 4.9
+**Versão:** 5.0
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -385,7 +385,8 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - Informações complementares — duração, frequência, custo, horários, justificativa da alternativa ou condições operacionais — permanecem no documento de planejamento e nas seções detalhadas pertinentes. Não as duplicar no conector visual.
 - Um meio de transporte previsto no desenho da rota não equivale a passagem comprada ou operação confirmada. Não usar linguagem de reserva ou confirmação sem evidência.
 - Em desktop e telas estreitas, apresentar cidades e conectores em uma única sequência vertical, centralizada e na ordem real do percurso. Cada conector fica imediatamente entre a cidade de origem e a próxima cidade.
-- Todos os cards de cidades-base devem ter exatamente a mesma largura dentro da página, independentemente da quantidade de noites, extensão do texto, posição na sequência ou quantidade total de bases. Usar largura responsiva com limite máximo compartilhado (620px no padrão atual), sem variar a largura por card.
+- Todos os cards de cidades-base devem ter exatamente a mesma largura dentro da página, independentemente da quantidade de noites, extensão do texto, posição na sequência ou quantidade total de bases. Usar largura responsiva com limite máximo compartilhado de **480px**, sem variar a largura por card.
+- A altura dos cards deve ser automática, determinada pelo conteúdo de cada cidade. Descrições mais longas podem fazer o card crescer verticalmente; cards com pouco texto permanecem naturalmente mais baixos. Não impor altura fixa, altura mínima artificial ou preenchimento para igualar a altura entre cards.
 - Os conectores devem ocupar a mesma largura máxima dos cards, mas manter conteúdo compacto e centralizado; não devem formar colunas laterais nem deslocar os cards.
 - Em telas estreitas, cards e conectores usam a largura disponível do contêiner, preservando a igualdade entre cards e a sequência vertical. Não converter conectores em faixas horizontais laterais.
 - Para N cidades-base consecutivas, existem N−1 posições de conectores. O último card nunca recebe conector de saída.
