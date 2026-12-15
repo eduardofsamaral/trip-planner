@@ -266,6 +266,8 @@ start_city: "Recife"
 end_city: "Recife"
 ---
 
+## Visão geral da viagem
+
 ## Bloco A — Decidir se vale a pena
 
 ### 1. Resumo executivo e ficha de decisão
@@ -349,7 +351,7 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 - **Variante opcional não aprovada:** 16 dias e 13 noites, com uma noite em Abu Simbel substituindo uma noite de Aswan; depende de validação de transporte, hospedagem e retorno e não integra a estimativa principal.
 - **Alternativa curta:** Cairo/Gizé + Luxor, aproximadamente 10–13 dias incluindo voos; Aswan/Abu Simbel ficariam fora dessa configuração.
 
-### 7. Cidades-base, noites e hospedagem por região
+### Distribuição de noites e estratégia de permanência
 
 #### 7.1 Distribuição de noites e estratégia de permanência
 
@@ -363,78 +365,7 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 
 **Variante com pernoite em Abu Simbel (não aprovada):** substituir uma das quatro noites de Aswan por uma noite em Abu Simbel, mantendo 13 noites. Essa variante exige pesquisa própria de unidade, transfer, alimentação, disponibilidade e custo, e não integra o roteiro nem o orçamento-base.
 
-#### 7.2 Cairo/Gizé — cinco noites iniciais e uma noite final
-
-##### 7.2.1 Perfil da base e logística
-
-**Perfil:** seis noites distribuídas em dois blocos (cinco no início e uma no retorno), para combinar Cairo central, museus e deslocamentos a Gizé/Saqqara. Manter uma única hospedagem durante o bloco inicial; a noite final é uma conexão independente e só deve repetir a propriedade se preço, guarda-bagagem e acesso ao aeroporto forem convenientes.
-
-**Recomendação territorial para pesquisa: Garden City, no eixo entre a Corniche e a borda sul de Tahrir, com endereço próximo a restaurantes, mercados, farmácias e transporte.** É a região de compromisso mais coerente com cinco noites que combinam Cairo central, museus e deslocamentos para Gizé/Saqqara. A escolha não deve recair automaticamente sobre um hotel isolado na Corniche: conferir se há alimentação e serviços cotidianos acessíveis a pé nas ruas imediatamente próximas.
-
-##### 7.2.2 Bairros e regiões
-
-| Região | Adequação ao roteiro | Conveniência cotidiana e acesso | Compromissos |
-|---|---|---|---|
-| **Garden City / Corniche junto a Tahrir — principal** | Boa base de compromisso para Tahrir, museus centrais, Cairo histórico por carro e deslocamentos organizados a Gizé/Saqqara. | Hotéis e serviços de padrão variado; priorizar micro-localização com restaurantes, minimercados/farmácias e acesso prático a Tahrir/Sadat. | Alguns trechos da Corniche e ruas diplomáticas são menos ativos no comércio cotidiano; a conveniência varia bastante de uma quadra para outra. O trânsito continua relevante para Gizé e Saqqara. |
-| **Downtown / Tahrir — alternativa funcional** | Forte para Museu Egípcio, centro e acesso ao metrô; pode reduzir deslocamentos urbanos em dias de atrações centrais. | Maior densidade de cafés, restaurantes, lojas, farmácias e serviços; melhor possibilidade de resolver necessidades diárias a pé. | Ruído, tráfego, calçadas irregulares e qualidade muito variável entre edifícios e ruas. Exigir avaliações recentes sobre limpeza, manutenção, elevador e isolamento acústico. |
-| **Zamalek — alternativa de conforto cotidiano** | Boa para restaurantes e noites mais tranquilas; acesso ao centro por pontes e carro, com variação por horário. | Boa oferta de cafés, restaurantes, mercados e comércio de bairro; caminhabilidade relativamente melhor em trechos residenciais. | Pontes e congestionamento podem alongar deslocamentos para Tahrir, Cairo histórico, Gizé e Saqqara. Selecionar endereço com saída prática da ilha, não apenas vista do Nilo. |
-| **Gizé / entorno do GEM — não recomendada como base única nesta versão** | Muito conveniente para Planalto de Gizé e GEM. | Serviços próximos dependem do quarteirão e do tipo de hotel; alguns estabelecimentos funcionam como destinos isolados. | Aumenta os deslocamentos para Cairo histórico, Tahrir e museus centrais. A proximidade das pirâmides não compensa automaticamente a perda de conveniência para o conjunto dos cinco dias. |
-
-##### 7.2.3 Síntese territorial
-
-A decisão entre Garden City e Downtown deve ser feita pelo endereço exato. Se uma hospedagem em Garden City ficar isolada de restaurantes e comércio, um endereço bem localizado em Downtown pode cumprir melhor a regra de conveniência cotidiana. Zamalek permanece alternativa real, especialmente se a qualidade do entorno e a oferta de refeições forem superiores, mas o custo de cruzar as pontes precisa entrar na comparação.
-
-##### 7.2.4 Propriedades candidatas
-
-**Candidatos econômicos para triagem — não selecionados:** Museum Plaza, Up Town Hotel, Grand City Palace Hotel, Rotana Palace Suites e hotéis equivalentes no eixo Downtown/Tahrir. As listagens consultadas exibiam referências a partir de aproximadamente US$ 34–78/noite, mas não são cotações para 16–21/03/2027 e ainda exigem validar quarto duplo, banheiro privativo, ar-condicionado, impostos e avaliações recentes. Kempinski, Hilton Cairo Grand Nile Tower, Hilton Zamalek e Steigenberger El Tahrir podem permanecer como referências de localização e padrão de mercado, sem presunção de elegibilidade: só entram na shortlist compatível se a tarifa final do quarto, com impostos e taxas, ficar até US$ 200/noite. Sua eventual incompatibilidade de preço não altera a avaliação dos bairros onde estão. Garden City deixa de ser a região preferencial automática: Downtown/Tahrir passa à frente quando oferecer melhor conveniência cotidiana e custo total.
-
-Para a noite final, manter como primeira hipótese o mesmo hotel da estadia inicial, desde que a tarifa de uma noite, o deslocamento ao aeroporto e a guarda de bagagem não tornem outra opção mais racional. Não criar uma troca de hotel no bloco inicial.
-
-#### 7.3 Aswan — quatro noites
-
-##### 7.3.1 Perfil da base e logística
-
-**Perfil:** quatro noites em uma única base para organizar a visita a Philae e a excursão compartilhada a Abu Simbel, além de embarques, transfers e deslocamentos ferroviários/aéreos. A logística de saída cedo torna importante a confirmação do pick-up e do acesso do hotel.
-
-**Recomendação territorial: centro de Aswan e Corniche, preferencialmente no trecho com acesso caminhável ao mercado/ruas comerciais e conexão simples com estação, embarques e transfers.** A prioridade é combinar conveniência diária com a logística da excursão a Abu Simbel e das visitas a Philae.
-
-##### 7.3.2 Bairros e regiões
-
-| Região | Adequação ao roteiro | Conveniência cotidiana e acesso | Compromissos |
-|---|---|---|---|
-| **Centro / Corniche — principal** | Melhor compromisso para estação ferroviária, centro, embarques e organização de transfers; permite resolver alimentação e necessidades básicas sem depender sempre de carro. | Restaurantes, mercado, comércio e serviços concentram-se no centro e em eixos próximos à Corniche. Conferir o percurso a pé entre o hotel e esses serviços, não apenas a distância ao Nilo. | A Corniche é extensa; um hotel afastado do centro pode parecer central no mapa, mas exigir táxi para refeições e compras. Verificar ruído de tráfego e atividade fluvial. |
-| **Entorno do mercado e centro comercial — alternativa preferencial dentro da mesma zona** | Boa para refeições, compras e deslocamentos cotidianos; pode ser mais funcional que uma propriedade isolada na margem. | Maior proximidade de lojas, farmácias, restaurantes e serviços do dia a dia. | Ruas movimentadas, ruído e calçadas/ circulação com bagagem podem ser menos confortáveis; avaliar a rua exata e o acesso do veículo. |
-| **Ilha Elefantina — alternativa experiencial, não base principal** | Interessante para atmosfera núbia e paisagem do Nilo; pode funcionar para visita ou refeição, sem exigir hospedagem na ilha. | Serviços mais limitados e dependência de barco para chegar à margem principal. | Horários de travessia, bagagem, retorno noturno, saída cedo para Abu Simbel e conexão com estação/aeroporto reduzem a praticidade para quatro noites. |
-
-##### 7.3.3 Propriedades candidatas
-
-**Candidatos econômicos para triagem:** Keylany Hotel, Hapi Hotel, Aswan Nile Plaza/Aswan Nile Palace e outras propriedades centrais no eixo da Corniche/centro. Uma base de preços de mercado para dezembro/2026–março/2027 mostrava medianas aproximadas entre US$ 43 e US$ 63/noite para alguns desses nomes; são referências agregadas, não tarifas para 21–25/03/2027, e não comprovam categoria de quarto nem banheiro privativo. Obelisk Nile Hotel e Aswan Plaza (referências agregadas de cerca de US$ 147 e US$ 143/noite) passam a ficar abaixo do teto nominal de US$ 200, mas ainda exigem cotação para as datas exatas e validação de quarto, banheiro privativo, impostos e taxas. Guesthouses na Ilha Elefantina podem ser mais baratas, mas só entram se banheiro privativo, ar-condicionado e logística de barcos/saídas cedo forem comprovados.
-
-Para Abu Simbel, pedir ao hotel confirmação por escrito do horário de pick-up, ponto de encontro, duração estimada, bagagem permitida e retorno. A conveniência do bairro não substitui a confirmação do operador.
-
-#### 7.4 Luxor — três noites
-
-##### 7.4.1 Perfil da base e logística
-
-**Perfil:** três noites em uma única base, com visitas distribuídas entre as margens leste e oeste e deslocamento posterior para a próxima etapa. A margem oeste deve ser tratada como excursão/transfer, não como extensão caminhável da margem leste.
-
-**Recomendação territorial: margem leste central, no eixo entre a Corniche, o Templo de Luxor e a estação ferroviária.** Para uma permanência curta que combina os templos da margem leste, um dia inteiro na margem oeste e saída posterior, essa região oferece o melhor equilíbrio entre alimentação, comércio, serviços, estação e acesso ao transporte.
-
-##### 7.4.2 Bairros e regiões
-
-| Região | Adequação ao roteiro | Conveniência cotidiana e acesso | Compromissos |
-|---|---|---|---|
-| **Centro / Corniche da margem leste — principal** | Adequada para Templo de Luxor, Museu de Luxor, Karnak por transporte e estação; permite organizar a margem oeste como excursão de dia inteiro. | Maior concentração de restaurantes, lojas, farmácias, mercado, serviços e hotéis; facilita jantar e retorno a pé, conforme a rua e o horário. | Ruas junto à Corniche e áreas turísticas podem ter trânsito, vendedores insistentes e ruído; verificar avaliações recentes e acesso da entrada do hotel. |
-| **Área de Karnak na margem leste — alternativa** | Reduz o percurso ao complexo de Karnak e pode facilitar saída cedo para o norte da cidade. | Hotéis maiores e serviços próprios podem compensar a distância do centro, mas isso precisa ser verificado propriedade por propriedade. | Menor conveniência a pé para estação, Templo de Luxor, mercado e restaurantes do centro; maior dependência de táxi/transfer para noites e refeições. |
-| **Margem oeste — alternativa secundária, não preferencial nesta estadia** | Próxima ao Vale dos Reis, Hatshepsut e outros sítios da necrópole; favorece saída cedo e ambiente mais rural. | Comércio e restaurantes existem, mas são mais dispersos e a oferta cotidiana é menor que no centro da margem leste. | Exige travessia do Nilo ou percurso rodoviário para Templo de Luxor, estação, restaurantes e serviços do centro. Para três noites e roteiro misto, o ganho de proximidade dos túmulos não compensa a perda de conveniência geral. |
-
-##### 7.4.3 Propriedades candidatas
-
-**Candidatos econômicos para triagem:** Lotus Luxor Hotel, Gaddis Hotel, Rezeiky Hotel & Camp, Oasis Hotel/City Hotel e Signature House Luxor, priorizando a margem leste central e o acesso a pé a restaurantes, estação e Templo de Luxor. Listagens recentes indicavam referências a partir de cerca de US$ 29–50/noite para algumas opções, mas sem comprovar tarifa para 25–28/03/2027 nem todos os requisitos. Aracan Eatabe e Steigenberger Nile Palace podem ser mantidos como referências comparativas; só serão opções elegíveis se o total final por noite, incluindo impostos e taxas, ficar até US$ 200. Hospedagens na margem oeste podem ser econômicas, mas não devem vencer apenas pelo preço se aumentarem a dependência de barcos/táxis e dificultarem o retorno noturno.
-
-O deslocamento para a margem oeste deve ser planejado como excursão/transfer, com motorista ou operador definido, sem trocar de hospedagem. A margem oeste não deve ser tratada como caminhada simples desde a margem leste; incluir travessia, espera e retorno no cálculo.
-
-#### 7.5 Comparação final e estratégia de hospedagem
+### 7.5 Comparação final e estratégia de hospedagem
 
 ##### 7.5.1 Comparação global e distribuição do orçamento
 
@@ -471,6 +402,7 @@ Antes de classificar qualquer propriedade como recomendada, registrar para a mes
 - Luxor: [EgyptTravel — East Bank e West Bank](https://egypttravel.com/luxor/where-to-stay/); [Noble Travel — comparação das margens](https://www.nobletravel.com.au/egypt-travel-guide/where-to-stay-in-luxor/); [Steigenberger — localização e acesso à estação](https://hrewards.com/en/steigenberger-nile-palace-luxor/location-direction); [Aracan Eatabe — ficha e localização](https://www.karnak-group.com/en/destinations/luxor/hotels/aracan-eatabe-luxor-hotel).
 
 **Pendências:** cotar propriedades com datas finais; comparar unidades equivalentes; calcular percursos porta a porta a partir dos endereços exatos; confirmar transfer e pick-up de Abu Simbel; reconciliar custos por base. Nenhuma hospedagem foi aprovada ou reservada.
+
 ### 8. Bate-voltas por cidade-base
 Os tempos são estimativas por sentido, da hospedagem até a entrada/área de visita, e variam com trânsito, pontos de controle, permissões locais e operador contratado. No Egito, confirmar a operação e as instruções de segurança imediatamente antes de cada excursão.
 
@@ -501,13 +433,80 @@ Os tempos são estimativas por sentido, da hospedagem até a entrada/área de vi
 
 Com Cairo/Gizé e Luxor apenas, reservar aproximadamente 10–13 dias incluindo voos, conforme a malha aérea. Aswan e Abu Simbel são a extensão prioritária caso se queira aprofundar a experiência egípcia.
 
+### Ingressos e custos de referência
+
+<section class="ticket-reference" markdown="1">
+
+#### Tarifas por local
+
+<p class="ticket-reference__intro">Tarifas publicadas pelo Ministério do Turismo e Antiguidades para visitantes estrangeiros, consultadas em dezembro de 2026; sujeitas a reajustes e diferenças entre temporada de inverno/verão. A tabela oficial distingue ingresso de sítio, serviços especiais e horários. Confirmar preço e inclusões na data da visita.</p>
+
+<div class="ticket-reference__table-wrap" markdown="1">
+
+| Local | Referência por adulto | Observações |
+|---|---:|---|
+| Necrópole de Gizé | <strong>EGP 700</strong><span class="ticket-status ticket-status--published">Publicado</span> | Tarifa estrangeiro publicada; não inclui entrada interna nas pirâmides |
+| Pirâmide de Quéops | <strong>EGP 1.000</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adicional; tabela indica horário 7h–17h e pausa ao meio-dia |
+| Grande Museu Egípcio (GEM) | <strong>EGP 1.830</strong><span class="ticket-status ticket-status--published">Publicado</span> | Referência registrada desde 01/11/2026; confirmar no checkout |
+| Museu Nacional da Civilização Egípcia (NMEC) | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | Referência oficial; Galeria das Múmias Reais |
+| Cidadela de Saladino | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | Tarifa estrangeiro publicada; horário de inverno 8h–17h |
+| Saqqara — bilhete all-inclusive | <strong>EGP 1.400</strong><span class="ticket-status ticket-status--published">Publicado</span> | Inclui complexo de Djoser, tumbas listadas e Museu Imhotep; 8h–16h |
+| Karnak | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Não manter EGP 600 como tarifa atual sem validação |
+| Templo de Luxor | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Não manter EGP 500 como tarifa atual sem validação |
+| Vale dos Reis | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Bilhete padrão e tumbas especiais podem ser cobrados separadamente |
+| Templo de Hatshepsut | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Margem oeste de Luxor |
+| Templo de Philae | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Barco da marina pode ser custo separado |
+| Abu Simbel | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Confirmar tarifa e se o bilhete cobre os dois templos |
+
+</div>
+
+<aside class="ticket-reference__warning" aria-label="Aviso sobre o orçamento de ingressos">
+  <p class="ticket-reference__warning-title">Cesta de ingressos — precisa de recálculo</p>
+  <p>Não manter o total anterior de EGP 7.342 por adulto como confirmado: a tabela oficial consultada traz Saqqara all-inclusive por EGP 1.400 (não EGP 600), e tarifas de Luxor/Aswan precisam ser reconferidas. Fechar a cesta somente quando todos os valores estrangeiros da mesma versão da tabela estiverem verificados.</p>
+  <p class="ticket-reference__warning-note">Não inclui guias, barco de Philae, transporte, taxas de operador ou extras de tumbas.</p>
+</aside>
+
+<div class="ticket-reference__sources">
+  <p><strong>Fontes oficiais</strong></p>
+  <ul>
+    <li><a href="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf">Ministério do Turismo e Antiguidades do Egito — tabela oficial de ingressos</a></li>
+    <li><a href="https://egymonuments.com/">Egymonuments — portal oficial de venda</a></li>
+    <li><a href="https://tickets.gem.eg/">Grande Museu Egípcio — bilheteria oficial</a></li>
+  </ul>
+</div>
+
+</section>
+
+
+
+### 11. Atrações por modalidade de acesso e excursões específicas
+Classificação aplicada apenas às atrações deste roteiro: **A** — transporte público e caminhada; **B** — transporte público com conexão ou último trecho local; **C** — excursão recomendada, mas não obrigatória; **D** — serviço especializado praticamente necessário; **E** — operação sazonal, clima, reserva ou horário condicionante. A classificação não substitui a validação de horários e segurança.
+
+| Base / atração | Classe | Acesso autônomo | Excursão ou serviço | Tempo útil e observações | Pendências |
+|---|---|---|---|---|---|
+| Cairo — Museu Egípcio/Tahrir, centro histórico e Khan el-Khalili | A/B | Metrô, caminhada em trechos curtos e transporte por aplicativo para ligações menos práticas | Guia opcional para contexto histórico | Meio dia a dia inteiro, conforme combinação; evitar atravessar a cidade repetidamente | Conferir dias/horários e acessos vigentes |
+| Gizé — Pirâmides e Esfinge; Grande Museu Egípcio | B | Transporte urbano até a área, com último trecho por táxi/aplicativo ou transfer | Guia opcional; transfer facilita agrupar os dois locais | Dia inteiro se combinados; trânsito entre Gizé e o museu pode alterar o tempo disponível | Confirmar portões, ingressos com horário e logística de retorno |
+| Saqqara e Mênfis | C | Possível com combinação de transporte, mas pouco eficiente para visitar os sítios no mesmo dia | Motorista/guia ou excursão com preço e inclusões definidos | Dia inteiro; já previsto como excursão desde Cairo | Confirmar roteiro, entradas, espera, preço e cancelamento |
+| Luxor — Karnak e Templo de Luxor | A/B | Táxi/aplicativo e caminhada apenas nos trechos próximos; transporte público local pode exigir adaptação | Guia opcional para interpretação | Meio dia a dia leve; visitar cedo ou no fim da tarde conforme calor e horários | Confirmar horários e bilhetes |
+| Luxor — Vale dos Reis, Hatshepsut e Colossos de Memnon | C | Ferry e táxis podem funcionar, mas exigem coordenação entre sítios na margem oeste | Motorista/guia por meio período ou dia inteiro é a opção prática | Dia inteiro ou manhã longa; começar cedo e agrupar por margem | Confirmar ingressos, tumbas especiais, travessia e preço do veículo |
+| Dendera desde Luxor | C | Transporte público não é a opção mais simples para uma visita com tempo útil | Carro/guia ou excursão com retorno definido | Meio dia longo; estimativa atual de até 1h30 por sentido, sujeita a trânsito e controles | Confirmar permissões, operação, duração e segurança |
+| Abydos + Dendera desde Luxor | D | Não recomendado como deslocamento independente improvisado | Excursão privada/operador especializado | Dia inteiro muito longo; Abydos pode aproximar-se ou ultrapassar 3 h por sentido | Só reavaliar com interesse arqueológico prioritário e confirmação de rota/segurança |
+| Aswan — Philae | B | Transporte até a marina e barco local até a ilha | Barco/transfer local organizado; guia opcional | Meio dia, incluindo embarque e visita | Confirmar ponto de embarque, tarifa e horários |
+| Aswan — passeio pelo Nilo e vilarejos núbios | C | Algumas partes podem ser feitas independentemente, mas dependem de barco e acesso local | Barqueiro/operador local com preço e retorno combinados | Meio dia; evitar aceitar transporte informal sem preço claro | Confirmar operador, duração, inclusões e ponto de retorno |
+| Abu Simbel desde Aswan — voo | E | Não é acesso terrestre autônomo; depende de voo sazonal e transfer local | Bilhete aéreo e transfer aeroporto–templos, reservados separadamente ou em pacote | Pode viabilizar visita no mesmo dia; voos de cerca de 45 min por trecho e permanência de aproximadamente 1h30–2h no sítio | Confirmar operação na data, ida e volta, bagagem, transfer, cancelamento e margem |
+| Abu Simbel desde Aswan — excursão rodoviária compartilhada | D | Não é adequada como deslocamento independente; exige operador organizado | Excursão compartilhada de dia inteiro com pickup e retorno a Aswan | Produto consultado anuncia cerca de 10 h totais; estrada de aproximadamente 3–3h30 por sentido | Confirmar se ingresso e guia estão incluídos, hora de saída/retorno, checkpoints, alimentação, conforto do veículo e cancelamento. Dia seguinte reservado para descanso/margem. |
+
 <!-- PUBLIC:START -->
 
-### 9. Atrações por cidade ou região
+<span id="cairo-gize"></span>
 
-Seleção editorial resumida das atrações prioritárias. As fichas de acesso e excursões ficam na seção 11; preços são referências, não tarifas garantidas.
+### Cairo/Gizé
 
-<h4 class="experience-region" id="cairo-gize">Cairo/Gizé</h4>
+#### Papel da cidade-base e permanência
+
+**Cinco noites iniciais.** Base principal para Gizé/GEM, Saqqara e Cairo histórico. A noite final de conexão permanece separada no planejamento transversal e não transforma o retorno em uma segunda etapa turística.
+
+#### Atrações
 
 {% capture attraction_1_caption %}
 Foto: Abhishek Vijay, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:GizaPyramids.jpg">origem</a>.
@@ -783,11 +782,157 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
   detail6_content=attraction_4_detail_6
 %}
 
+#### Gastronomia
+
+{% include trip/food-card.html
+  type="dish"
+  title="Koshari (كشري)"
+  eyebrow="Culinária nacional · comida urbana"
+  tag="Imperdível"
+  tag_style="priority"
+  priority="must-see"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Egyptian_Koshari.jpg?width=1200"
+  image_alt="Koshari egípcio"
+  image_caption_html="Foto: Basma, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg' target='_blank' rel='noopener noreferrer'>origem e licença</a>."
+  lead="Uma refeição urbana substancial que combina grãos, massa, molho de tomate e cebola crocante — um dos pratos mais reconhecíveis do Egito moderno."
+  fact1_icon="/assets/icons/utensils.svg"
+  fact1_label="Perfil"
+  fact1_value="Prato principal"
+  fact2_icon="/assets/icons/clock.svg"
+  fact2_label="Quando comer"
+  fact2_value="Almoço ou jantar"
+  fact3_icon="/assets/icons/map-pin.svg"
+  fact3_label="Relação com o destino"
+  fact3_value="Culinária nacional"
+  detail1_title="O que leva"
+  detail1_content="Arroz, lentilhas, massa, grão-de-bico, molho de tomate, cebola frita e tempero de alho e vinagre. As receitas variam; o molho picante pode vir à parte."
+  detail2_title="Como pedir"
+  detail2_content="Pergunte o tamanho da porção e se o molho picante é servido separadamente. É uma refeição substancial."
+  where_title="Onde experimentar"
+  where_content="<strong>Koshary Abou Tarek</strong>, 16 Maarouf St., esquina com Champollion, Downtown Cairo. O diretório Menuwy registrava em 07/12/2026 koshari pequeno/médio/grande/extra grande por EGP 55/75/85/110; valores de agregador, não cardápio oficial, sujeitos a mudança. <a href='https://menuwy.com/en/eg/cairo/koshary-abou-tarek'>Menuwy — preços listados</a>. <strong>Funcionamento:</strong> diretórios consultados divergem: dois listam diariamente 07h–01h, enquanto outra fonte informa 09h–00h. Não foi localizada confirmação em canal oficial do restaurante. Tratar 07h–01h como indicação secundária, não garantia; confirmar no dia pelo telefone listado +20 2 2577 5935.  Pagamento por cartão aparece em diretório, mas não foi confirmado pelo restaurante. <a href='https://restaurantguru.com/Abou-Tarek-Cairo'>Restaurant Guru — contato/horário</a> · <a href='https://holiplo.com/pt/cairo/p/abou-tarek'>Holiplo — horário e relato de gasto</a>."
+  caution_label="Atenção alimentar"
+  caution="Contém trigo/glúten na massa; ingredientes e preparo podem variar. Confirmar composição, molhos e risco de contaminação cruzada diretamente com o estabelecimento."
+%}
+
+{% include trip/food-card.html
+  type="dish"
+  title="Ful medames e ta’ameya (فول مدمس / طعمية)"
+  eyebrow="Culinária nacional · café da manhã"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Fool_and_falafel.jpg?width=960"
+  image_alt="Café da manhã egípcio com ful e falafel"
+  image_caption_html="Foto: Hosary, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Fool_and_falafel.jpg'>origem e licença</a>."
+  lead="Combinação comum no café da manhã e em refeições rápidas; a ta’ameya egípcia costuma usar fava, não grão-de-bico."
+  fact1_icon="/assets/icons/utensils.svg"
+  fact1_label="Perfil"
+  fact1_value="Favas e bolinhos de fava"
+  fact2_icon="/assets/icons/clock.svg"
+  fact2_label="Quando comer"
+  fact2_value="Café da manhã ou refeição rápida"
+  fact3_icon="/assets/icons/map-pin.svg"
+  fact3_label="Relação com o destino"
+  fact3_value="Culinária nacional"
+  detail1_title="Composição"
+  detail1_content="Favas cozidas lentamente e bolinhos fritos de fava e ervas, servidos com pão baladi, saladas e conservas."
+  detail2_title="Como pedir"
+  detail2_content="Verificar se acompanhamentos e picles estão incluídos; a oferta pode variar ao longo do dia."
+  where_title="Onde procurar"
+  where_content="Lojas e carrinhos de café da manhã no centro são pistas adequadas; não foi encontrada confirmação recente e específica de ful/ta’ameya em uma unidade de Felfela ou Gad. A descrição tradicional de ful e ta’ameya como itens comuns do café da manhã é apoiada por <a href='https://www.egyptarch.gov.eg/sites/default/files/pdf/Books/Culture%20Shock_Egypt.pdf'>CultureShock! Egypt</a> (capítulo Breakfast) e pela ficha institucional do <a href='https://prod.lsa.umich.edu/content/dam/kelsey-assets/kelsey-images/education/educational-resources/recipes/recipe_egypt_ful-medames.pdf'>Kelsey Museum, University of Michigan</a>. Oferta por estabelecimento: não confirmada."
+%}
 
 
-<h4 class="experience-region" id="aswan">Aswan</h4>
+
+#### Restaurantes
+
+{% include trip/food-card.html
+  type="restaurant"
+  title="Koshary Abou Tarek"
+  eyebrow="Restaurante · Downtown Cairo"
+  tag="Oferta associada"
+  tag_style="evidence"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_Gaspa_-_Cairo%2C_Abou_Tarek_restourant.jpg?width=1200"
+  image_alt="Fachada do Koshary Abou Tarek, registro de 2007"
+  image_caption_html="Foto de arquivo: Francesco Gasparetti, Wikimedia Commons, CC BY 2.0 — <a href='https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Cairo,_Abou_Tarek_restourant.jpg' target='_blank' rel='noopener noreferrer'>origem e licença</a>. Registro de 2007; não representa necessariamente a fachada atual."
+  lead="Casa conhecida pelo koshari, no centro do Cairo. A imagem é histórica e serve apenas como referência documental do estabelecimento."
+  fact1_icon="/assets/icons/utensils.svg"
+  fact1_label="Especialidade associada"
+  fact1_value="Koshari"
+  fact2_icon="/assets/icons/map-pin.svg"
+  fact2_label="Localização"
+  fact2_value="16 Maarouf St., esquina com Champollion St. · Downtown Cairo"
+  detail1_title="Oferta e menu"
+  detail1_content="O koshari é a especialidade associada. Agregador de cardápios consultado em 07/12/2026 lista quatro tamanhos por EGP 55–110; são valores secundários, não um menu oficial confirmado. <a href='https://menuwy.com/en/eg/cairo/koshary-abou-tarek'>Menuwy — preços listados</a>."
+  detail2_title="Antes de ir"
+  detail2_content="Telefone listado: +20 2 2577 5935. Horários divergem entre diretórios (07h–01h e 09h–00h); pagamento por cartão aparece em uma listagem, mas não foi confirmado pelo restaurante. Confirmar horário, preço, forma de pagamento e acessibilidade diretamente. <a href='https://restaurantguru.com/Abou-Tarek-Cairo'>Restaurant Guru</a> · <a href='https://holiplo.com/pt/cairo/p/abou-tarek'>Holiplo</a>."
+  links_html="<a href='https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304'>Endereço e perfil comercial</a> · <a href='https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/'>História do restaurante</a> · <a href='https://viajar.elperiodico.com/planes/mejores-restaurantes-egipto-vistas-guiza'>Fotografia editorial mais recente para consulta</a> — não incorporada por licença não identificada."
+
+  fact3_icon="/assets/icons/clock.svg"
+  fact3_label="Funcionamento"
+  fact3_value="Diariamente · 07h–01h* — *Horários divergentes entre diretórios; confirmar"%}
+
+#### Bairros e hospedagem
+
+##### 7.2 Cairo/Gizé — cinco noites iniciais e uma noite final
+
+###### 7.2.1 Perfil da base e logística
+
+**Perfil:** seis noites distribuídas em dois blocos (cinco no início e uma no retorno), para combinar Cairo central, museus e deslocamentos a Gizé/Saqqara. Manter uma única hospedagem durante o bloco inicial; a noite final é uma conexão independente e só deve repetir a propriedade se preço, guarda-bagagem e acesso ao aeroporto forem convenientes.
+
+**Recomendação territorial para pesquisa: Garden City, no eixo entre a Corniche e a borda sul de Tahrir, com endereço próximo a restaurantes, mercados, farmácias e transporte.** É a região de compromisso mais coerente com cinco noites que combinam Cairo central, museus e deslocamentos para Gizé/Saqqara. A escolha não deve recair automaticamente sobre um hotel isolado na Corniche: conferir se há alimentação e serviços cotidianos acessíveis a pé nas ruas imediatamente próximas.
+
+###### 7.2.2 Bairros e regiões
+
+| Região | Adequação ao roteiro | Conveniência cotidiana e acesso | Compromissos |
+|---|---|---|---|
+| **Garden City / Corniche junto a Tahrir — principal** | Boa base de compromisso para Tahrir, museus centrais, Cairo histórico por carro e deslocamentos organizados a Gizé/Saqqara. | Hotéis e serviços de padrão variado; priorizar micro-localização com restaurantes, minimercados/farmácias e acesso prático a Tahrir/Sadat. | Alguns trechos da Corniche e ruas diplomáticas são menos ativos no comércio cotidiano; a conveniência varia bastante de uma quadra para outra. O trânsito continua relevante para Gizé e Saqqara. |
+| **Downtown / Tahrir — alternativa funcional** | Forte para Museu Egípcio, centro e acesso ao metrô; pode reduzir deslocamentos urbanos em dias de atrações centrais. | Maior densidade de cafés, restaurantes, lojas, farmácias e serviços; melhor possibilidade de resolver necessidades diárias a pé. | Ruído, tráfego, calçadas irregulares e qualidade muito variável entre edifícios e ruas. Exigir avaliações recentes sobre limpeza, manutenção, elevador e isolamento acústico. |
+| **Zamalek — alternativa de conforto cotidiano** | Boa para restaurantes e noites mais tranquilas; acesso ao centro por pontes e carro, com variação por horário. | Boa oferta de cafés, restaurantes, mercados e comércio de bairro; caminhabilidade relativamente melhor em trechos residenciais. | Pontes e congestionamento podem alongar deslocamentos para Tahrir, Cairo histórico, Gizé e Saqqara. Selecionar endereço com saída prática da ilha, não apenas vista do Nilo. |
+| **Gizé / entorno do GEM — não recomendada como base única nesta versão** | Muito conveniente para Planalto de Gizé e GEM. | Serviços próximos dependem do quarteirão e do tipo de hotel; alguns estabelecimentos funcionam como destinos isolados. | Aumenta os deslocamentos para Cairo histórico, Tahrir e museus centrais. A proximidade das pirâmides não compensa automaticamente a perda de conveniência para o conjunto dos cinco dias. |
+
+###### 7.2.3 Síntese territorial
+
+A decisão entre Garden City e Downtown deve ser feita pelo endereço exato. Se uma hospedagem em Garden City ficar isolada de restaurantes e comércio, um endereço bem localizado em Downtown pode cumprir melhor a regra de conveniência cotidiana. Zamalek permanece alternativa real, especialmente se a qualidade do entorno e a oferta de refeições forem superiores, mas o custo de cruzar as pontes precisa entrar na comparação.
+
+###### 7.2.4 Propriedades candidatas
+
+**Candidatos econômicos para triagem — não selecionados:** Museum Plaza, Up Town Hotel, Grand City Palace Hotel, Rotana Palace Suites e hotéis equivalentes no eixo Downtown/Tahrir. As listagens consultadas exibiam referências a partir de aproximadamente US$ 34–78/noite, mas não são cotações para 16–21/03/2027 e ainda exigem validar quarto duplo, banheiro privativo, ar-condicionado, impostos e avaliações recentes. Kempinski, Hilton Cairo Grand Nile Tower, Hilton Zamalek e Steigenberger El Tahrir podem permanecer como referências de localização e padrão de mercado, sem presunção de elegibilidade: só entram na shortlist compatível se a tarifa final do quarto, com impostos e taxas, ficar até US$ 200/noite. Sua eventual incompatibilidade de preço não altera a avaliação dos bairros onde estão. Garden City deixa de ser a região preferencial automática: Downtown/Tahrir passa à frente quando oferecer melhor conveniência cotidiana e custo total.
+
+Para a noite final, manter como primeira hipótese o mesmo hotel da estadia inicial, desde que a tarifa de uma noite, o deslocamento ao aeroporto e a guarda de bagagem não tornem outra opção mais racional. Não criar uma troca de hotel no bloco inicial.
 
 
+#### Bate-voltas e excursões desde Cairo/Gizé
+
+Saqqara + Mênfis é o bate-volta previsto desde esta base; Dendera e Abydos não pertencem a esta etapa.
+
+#### Transporte local
+
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚕</span><div><h5>Cairo e Gizé</h5><span class="transport-card__subtitle">Deslocamentos urbanos e sítios arqueológicos</span></div></div>
+
+  <div class="transport-options" role="list" aria-label="Modalidades de transporte local no Cairo e em Gizé">
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Metrô e caminhada em trechos adequados</strong></div>
+      <p>Úteis em deslocamentos urbanos compatíveis com a rede, a localização da hospedagem e as condições do dia. Não depender de caminhar entre atrações distantes.</p>
+    </article>
+    <article class="transport-option transport-option--preferred" role="listitem">
+      <div class="transport-option__top"><strong>Aplicativo, táxi identificado ou transfer</strong><span class="transport-option__tag">Mais prático para atrações afastadas</span></div>
+      <p>Usar para o Planalto de Gizé e o Grande Museu Egípcio. Confirmar portão de entrada, ponto de retorno, motorista e preço/forma de pagamento.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Motorista/guia por período ou excursão</strong></div>
+      <p>Mais adequado para combinar Saqqara e Mênfis no mesmo percurso. Definir roteiro, duração, inclusões, preço e retorno antes da contratação; o transporte público combinado pode consumir muito tempo.</p>
+    </article>
+  </div>
+  <p class="transport-card__note">Antes de iniciar uma corrida, combinar o preço ou confirmar o uso do taxímetro. Evitar ofertas espontâneas de transporte ou guia. Não alugar carro para dirigir no Cairo.</p>
+</div>
+
+
+### Aswan
+
+#### Papel da cidade-base e permanência
+
+**Quatro noites.** Base para Philae, visitas locais e a excursão compartilhada a Abu Simbel, ainda em avaliação e sem pernoite aprovada.
+
+#### Atrações
 
 {% capture attraction_8_caption %}
 Foto: Mmelouk, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Aswan_Philae_temple.jpg">origem</a>.
@@ -915,10 +1060,143 @@ fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
   detail6_content=attraction_9_detail_6
 %}
 
+#### Gastronomia
 
-<h4 class="experience-region" id="luxor">Luxor</h4>
+{% include trip/food-card.html
+  type="dish"
+  title="Culinária núbia, guisados e pão gourrasa"
+  eyebrow="Culinária regional · Aswan"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil%2C_Arti_ka_Hotel_%26_Restaurant%2C_Aswan_at_7_September_2021.jpg?width=960"
+  image_alt="Café da manhã servido em restaurante da vila núbia de Gharb Soheil"
+  image_caption_html="Foto: Same7.sabry, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil,_Arti_ka_Hotel_%26_Restaurant,_Aswan_at_7_September_2021.jpg'>origem e licença</a>. Registro feito no Arti ka Hotel & Restaurant em 2021; não é fotografia do Nubian Dreams nem prova de seu menu."
+  lead="A culinária núbia reflete tradições comunitárias do sul do Egito e do vale do Nilo; não há um prato único que represente toda a região."
+  fact1_icon="/assets/icons/utensils.svg"
+  fact1_label="Perfil"
+  fact1_value="Guisados, arroz, legumes e pães"
+  fact2_icon="/assets/icons/clock.svg"
+  fact2_label="Experiência"
+  fact2_value="Refeição durante visita à vila"
+  fact3_icon="/assets/icons/map-pin.svg"
+  fact3_label="Relação com o destino"
+  fact3_value="Culinária núbia · Aswan"
+  detail1_title="Composição"
+  detail1_content="Receitas variam e podem incluir ensopados, arroz, legumes, carnes, molhos e pães locais como gourrasa."
+  detail2_title="Experiência respeitosa"
+  detail2_content="Combinar a refeição com visita contratada com anfitriões locais; não fotografar moradores sem consentimento."
+  where_title="Onde experimentar"
+  where_content="Nubian Dreams Restaurant & Café, na Ilha Elefantina, ou Kush Nubian Restaurant, também na ilha. A culinária núbia/egípcia é indicada por listagens; pratos individuais e menu atual não confirmados."
+%}
+
+{% include trip/food-card.html
+  type="dish"
+  title="Karkadeh (كركديه)"
+  eyebrow="Bebida tradicional · Aswan e Egito"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Karkade_tea_202406.jpg?width=960"
+  image_alt="Chá de karkadeh (hibisco)"
+  image_caption_html="Foto: Steven Sun, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Karkade_tea_202406.jpg'>origem e licença</a>."
+  lead="Infusão muito difundida no Egito, frequentemente associada à hospitalidade e servida quente ou fria."
+  fact1_icon="/assets/icons/utensils.svg"
+  fact1_label="Perfil"
+  fact1_value="Infusão de hibisco"
+  fact2_icon="/assets/icons/clock.svg"
+  fact2_label="Quando consumir"
+  fact2_value="Quente ou fria · qualquer horário"
+  fact3_icon="/assets/icons/map-pin.svg"
+  fact3_label="Relação com o destino"
+  fact3_value="Bebida tradicional egípcia"
+  detail1_title="Composição"
+  detail1_content="Hibisco seco em infusão; pode vir adoçado."
+  detail2_title="Como pedir"
+  detail2_content="Perguntar se é preparado na hora e se contém açúcar."
+  where_title="Onde procurar"
+  where_content="Cafés e restaurantes em Aswan; não foi localizada confirmação de karkadeh no menu de um estabelecimento específico. A UNIDO identifica o karkade como infusão consumida quente ou fria e destaca Aswan e Qena como áreas produtoras de hibisco no Alto Egito. <a href='https://www.unido.org/sites/default/files/files/2020-08/Inventorying_of_Egypian_Terroir_Food_Products.pdf'>UNIDO — Inventorying Egyptian Terroir Food Products</a> (seção Hibiscus)."
+%}
 
 
+
+#### Restaurantes
+
+{% include trip/food-card.html
+  type="restaurant"
+  title="Nubian Dreams Restaurant & Café"
+  eyebrow="Restaurante · Ilha Elefantina, Aswan"
+  tag="Culinária núbia indicada"
+  tag_style="evidence"
+  lead="Restaurante/café de perfil egípcio-núbio na Ilha Elefantina, próximo à balsa pública."
+  fact1_icon="/assets/icons/utensils.svg"
+  fact1_label="Especialidade associada"
+  fact1_value="Culinária núbia/egípcia"
+  fact2_icon="/assets/icons/map-pin.svg"
+  fact2_label="Localização"
+  fact2_value="Ilha Elefantina, perto da balsa pública · Aswan"
+  detail1_title="Oferta e menu"
+  detail1_content="Fontes secundárias citam tagine núbio, tagine de frango, café da manhã núbio servido em cerâmica e sobremesa núbia com chá. Um diretório também mostra menu enviado por usuários, mas não é possível confirmar se está atualizado. <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide — pratos e dados práticos</a> · <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan/menu'>Restaurant Guru — menu enviado por usuários</a>. Oferta indicada, não confirmada em menu oficial."
+  detail2_title="Antes de ir"
+  detail2_content="Telefone listado: +20 11 1554 3346. <strong>Funcionamento:</strong> não há horário semanal confiável confirmado. As fontes consultadas divergem: Restaurant Guru lista 24 horas todos os dias; Open Travel Guide diz que os horários não são publicados, com funcionamento diário e fechamento por volta da meia-noite nos fins de semana; Tripadvisor exibe informação semanal inconsistente. Não tratar 24 horas como garantido: ligar ou consultar a página oficial/social antes de atravessar para a ilha. <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan'>Restaurant Guru — horários listados</a> · <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide — horário não publicado</a> · <a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Tripadvisor — listagem divergente</a>. Preços secundários variam de EGP 180–320 a EGP 200–400 por pessoa; tratar como faixa indicativa, não confirmada. Um diretório informa cartões aceitos, mas confirmar diretamente. Verificar a última balsa pública antes de jantar na ilha. <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide</a> · <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan'>Restaurant Guru — horário, faixa e contato</a> · <a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Tripadvisor — endereço e telefone listados</a>."
+  links_html="<a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Consultar galeria externa</a> — não incorporada por direitos de reutilização não identificados."
+
+  fact3_icon="/assets/icons/clock.svg"
+  fact3_label="Funcionamento"
+  fact3_value="Não confirmado — Fontes divergem; confirmar antes de atravessar à ilha"%}
+
+#### Bairros e hospedagem
+
+##### 7.3 Aswan — quatro noites
+
+###### 7.3.1 Perfil da base e logística
+
+**Perfil:** quatro noites em uma única base para organizar a visita a Philae e a excursão compartilhada a Abu Simbel, além de embarques, transfers e deslocamentos ferroviários/aéreos. A logística de saída cedo torna importante a confirmação do pick-up e do acesso do hotel.
+
+**Recomendação territorial: centro de Aswan e Corniche, preferencialmente no trecho com acesso caminhável ao mercado/ruas comerciais e conexão simples com estação, embarques e transfers.** A prioridade é combinar conveniência diária com a logística da excursão a Abu Simbel e das visitas a Philae.
+
+###### 7.3.2 Bairros e regiões
+
+| Região | Adequação ao roteiro | Conveniência cotidiana e acesso | Compromissos |
+|---|---|---|---|
+| **Centro / Corniche — principal** | Melhor compromisso para estação ferroviária, centro, embarques e organização de transfers; permite resolver alimentação e necessidades básicas sem depender sempre de carro. | Restaurantes, mercado, comércio e serviços concentram-se no centro e em eixos próximos à Corniche. Conferir o percurso a pé entre o hotel e esses serviços, não apenas a distância ao Nilo. | A Corniche é extensa; um hotel afastado do centro pode parecer central no mapa, mas exigir táxi para refeições e compras. Verificar ruído de tráfego e atividade fluvial. |
+| **Entorno do mercado e centro comercial — alternativa preferencial dentro da mesma zona** | Boa para refeições, compras e deslocamentos cotidianos; pode ser mais funcional que uma propriedade isolada na margem. | Maior proximidade de lojas, farmácias, restaurantes e serviços do dia a dia. | Ruas movimentadas, ruído e calçadas/ circulação com bagagem podem ser menos confortáveis; avaliar a rua exata e o acesso do veículo. |
+| **Ilha Elefantina — alternativa experiencial, não base principal** | Interessante para atmosfera núbia e paisagem do Nilo; pode funcionar para visita ou refeição, sem exigir hospedagem na ilha. | Serviços mais limitados e dependência de barco para chegar à margem principal. | Horários de travessia, bagagem, retorno noturno, saída cedo para Abu Simbel e conexão com estação/aeroporto reduzem a praticidade para quatro noites. |
+
+###### 7.3.3 Propriedades candidatas
+
+**Candidatos econômicos para triagem:** Keylany Hotel, Hapi Hotel, Aswan Nile Plaza/Aswan Nile Palace e outras propriedades centrais no eixo da Corniche/centro. Uma base de preços de mercado para dezembro/2026–março/2027 mostrava medianas aproximadas entre US$ 43 e US$ 63/noite para alguns desses nomes; são referências agregadas, não tarifas para 21–25/03/2027, e não comprovam categoria de quarto nem banheiro privativo. Obelisk Nile Hotel e Aswan Plaza (referências agregadas de cerca de US$ 147 e US$ 143/noite) passam a ficar abaixo do teto nominal de US$ 200, mas ainda exigem cotação para as datas exatas e validação de quarto, banheiro privativo, impostos e taxas. Guesthouses na Ilha Elefantina podem ser mais baratas, mas só entram se banheiro privativo, ar-condicionado e logística de barcos/saídas cedo forem comprovados.
+
+Para Abu Simbel, pedir ao hotel confirmação por escrito do horário de pick-up, ponto de encontro, duração estimada, bagagem permitida e retorno. A conveniência do bairro não substitui a confirmação do operador.
+
+
+#### Bate-voltas e excursões desde Aswan
+
+Abu Simbel permanece como excursão compartilhada organizada em avaliação, com retorno no mesmo dia. A pernoite não está aprovada.
+
+#### Transporte local
+
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">⛵</span><div><h5>Aswan</h5><span class="transport-card__subtitle">Centro urbano, margem do Nilo e acesso a Philae</span></div></div>
+
+  <div class="transport-options" role="list" aria-label="Modalidades de transporte local em Aswan">
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Táxi, aplicativo ou transfer</strong></div>
+      <p>Para deslocamentos urbanos e ligações com a hospedagem. Confirmar previamente preço, ponto de embarque e retorno.</p>
+    </article>
+    <article class="transport-option transport-option--preferred" role="listitem">
+      <div class="transport-option__top"><strong>Carro até o embarcadouro + barco para Philae</strong><span class="transport-option__tag">Necessário para a visita à ilha</span></div>
+      <p>Planejar as duas etapas: transporte terrestre até o embarcadouro e barco até a ilha/complexo. Confirmar local de embarque, espera, ingresso e retorno.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Barco para passeios pelo Nilo</strong></div>
+      <p>Combinar duração, percurso, preço e condições de retorno antes do embarque.</p>
+    </article>
+  </div>
+</div>
+
+
+### Luxor
+
+#### Papel da cidade-base e permanência
+
+**Três noites.** Base para as margens leste e oeste de Luxor; a saída seguinte é o voo doméstico para Cairo.
+
+#### Atrações
 
 {% capture attraction_5_caption %}
 Foto: May Hachem93, Wikimedia Commons, CC BY-SA 3.0 — <a href="https://commons.wikimedia.org/wiki/File:Karnak_temple,_Luxor,_Egypt.JPG">origem</a>.
@@ -1119,7 +1397,7 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 
 <section class="ticket-reference" markdown="1">
 
-#### Ingressos e custos de referência
+##### Ingressos e custos de referência
 
 <p class="ticket-reference__intro">Tarifas publicadas pelo Ministério do Turismo e Antiguidades para visitantes estrangeiros, consultadas em dezembro de 2026; sujeitas a reajustes e diferenças entre temporada de inverno/verão. A tabela oficial distingue ingresso de sítio, serviços especiais e horários. Confirmar preço e inclusões na data da visita.</p>
 
@@ -1159,123 +1437,7 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 
 </section>
 
-
-
-### 10. Gastronomia e culinária local
-
-A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Não é um catálogo completo; a oferta em cada restaurante precisa ser confirmada separadamente.
-
-<h4 class="experience-region" id="gastronomia-cairo-gize">Cairo/Gizé</h4>
-
-{% include trip/food-card.html
-  type="dish"
-  title="Koshari (كشري)"
-  eyebrow="Culinária nacional · comida urbana"
-  tag="Imperdível"
-  tag_style="priority"
-  priority="must-see"
-  image="https://commons.wikimedia.org/wiki/Special:FilePath/Egyptian_Koshari.jpg?width=1200"
-  image_alt="Koshari egípcio"
-  image_caption_html="Foto: Basma, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg' target='_blank' rel='noopener noreferrer'>origem e licença</a>."
-  lead="Uma refeição urbana substancial que combina grãos, massa, molho de tomate e cebola crocante — um dos pratos mais reconhecíveis do Egito moderno."
-  fact1_icon="/assets/icons/utensils.svg"
-  fact1_label="Perfil"
-  fact1_value="Prato principal"
-  fact2_icon="/assets/icons/clock.svg"
-  fact2_label="Quando comer"
-  fact2_value="Almoço ou jantar"
-  fact3_icon="/assets/icons/map-pin.svg"
-  fact3_label="Relação com o destino"
-  fact3_value="Culinária nacional"
-  detail1_title="O que leva"
-  detail1_content="Arroz, lentilhas, massa, grão-de-bico, molho de tomate, cebola frita e tempero de alho e vinagre. As receitas variam; o molho picante pode vir à parte."
-  detail2_title="Como pedir"
-  detail2_content="Pergunte o tamanho da porção e se o molho picante é servido separadamente. É uma refeição substancial."
-  where_title="Onde experimentar"
-  where_content="<strong>Koshary Abou Tarek</strong>, 16 Maarouf St., esquina com Champollion, Downtown Cairo. O diretório Menuwy registrava em 07/12/2026 koshari pequeno/médio/grande/extra grande por EGP 55/75/85/110; valores de agregador, não cardápio oficial, sujeitos a mudança. <a href='https://menuwy.com/en/eg/cairo/koshary-abou-tarek'>Menuwy — preços listados</a>. <strong>Funcionamento:</strong> diretórios consultados divergem: dois listam diariamente 07h–01h, enquanto outra fonte informa 09h–00h. Não foi localizada confirmação em canal oficial do restaurante. Tratar 07h–01h como indicação secundária, não garantia; confirmar no dia pelo telefone listado +20 2 2577 5935.  Pagamento por cartão aparece em diretório, mas não foi confirmado pelo restaurante. <a href='https://restaurantguru.com/Abou-Tarek-Cairo'>Restaurant Guru — contato/horário</a> · <a href='https://holiplo.com/pt/cairo/p/abou-tarek'>Holiplo — horário e relato de gasto</a>."
-  caution_label="Atenção alimentar"
-  caution="Contém trigo/glúten na massa; ingredientes e preparo podem variar. Confirmar composição, molhos e risco de contaminação cruzada diretamente com o estabelecimento."
-%}
-
-{% include trip/food-card.html
-  type="dish"
-  title="Ful medames e ta’ameya (فول مدمس / طعمية)"
-  eyebrow="Culinária nacional · café da manhã"
-  image="https://commons.wikimedia.org/wiki/Special:FilePath/Fool_and_falafel.jpg?width=960"
-  image_alt="Café da manhã egípcio com ful e falafel"
-  image_caption_html="Foto: Hosary, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Fool_and_falafel.jpg'>origem e licença</a>."
-  lead="Combinação comum no café da manhã e em refeições rápidas; a ta’ameya egípcia costuma usar fava, não grão-de-bico."
-  fact1_icon="/assets/icons/utensils.svg"
-  fact1_label="Perfil"
-  fact1_value="Favas e bolinhos de fava"
-  fact2_icon="/assets/icons/clock.svg"
-  fact2_label="Quando comer"
-  fact2_value="Café da manhã ou refeição rápida"
-  fact3_icon="/assets/icons/map-pin.svg"
-  fact3_label="Relação com o destino"
-  fact3_value="Culinária nacional"
-  detail1_title="Composição"
-  detail1_content="Favas cozidas lentamente e bolinhos fritos de fava e ervas, servidos com pão baladi, saladas e conservas."
-  detail2_title="Como pedir"
-  detail2_content="Verificar se acompanhamentos e picles estão incluídos; a oferta pode variar ao longo do dia."
-  where_title="Onde procurar"
-  where_content="Lojas e carrinhos de café da manhã no centro são pistas adequadas; não foi encontrada confirmação recente e específica de ful/ta’ameya em uma unidade de Felfela ou Gad. A descrição tradicional de ful e ta’ameya como itens comuns do café da manhã é apoiada por <a href='https://www.egyptarch.gov.eg/sites/default/files/pdf/Books/Culture%20Shock_Egypt.pdf'>CultureShock! Egypt</a> (capítulo Breakfast) e pela ficha institucional do <a href='https://prod.lsa.umich.edu/content/dam/kelsey-assets/kelsey-images/education/educational-resources/recipes/recipe_egypt_ful-medames.pdf'>Kelsey Museum, University of Michigan</a>. Oferta por estabelecimento: não confirmada."
-%}
-
-<h4 class="experience-region" id="gastronomia-aswan">Aswan</h4>
-
-{% include trip/food-card.html
-  type="dish"
-  title="Culinária núbia, guisados e pão gourrasa"
-  eyebrow="Culinária regional · Aswan"
-  image="https://commons.wikimedia.org/wiki/Special:FilePath/Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil%2C_Arti_ka_Hotel_%26_Restaurant%2C_Aswan_at_7_September_2021.jpg?width=960"
-  image_alt="Café da manhã servido em restaurante da vila núbia de Gharb Soheil"
-  image_caption_html="Foto: Same7.sabry, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil,_Arti_ka_Hotel_%26_Restaurant,_Aswan_at_7_September_2021.jpg'>origem e licença</a>. Registro feito no Arti ka Hotel & Restaurant em 2021; não é fotografia do Nubian Dreams nem prova de seu menu."
-  lead="A culinária núbia reflete tradições comunitárias do sul do Egito e do vale do Nilo; não há um prato único que represente toda a região."
-  fact1_icon="/assets/icons/utensils.svg"
-  fact1_label="Perfil"
-  fact1_value="Guisados, arroz, legumes e pães"
-  fact2_icon="/assets/icons/clock.svg"
-  fact2_label="Experiência"
-  fact2_value="Refeição durante visita à vila"
-  fact3_icon="/assets/icons/map-pin.svg"
-  fact3_label="Relação com o destino"
-  fact3_value="Culinária núbia · Aswan"
-  detail1_title="Composição"
-  detail1_content="Receitas variam e podem incluir ensopados, arroz, legumes, carnes, molhos e pães locais como gourrasa."
-  detail2_title="Experiência respeitosa"
-  detail2_content="Combinar a refeição com visita contratada com anfitriões locais; não fotografar moradores sem consentimento."
-  where_title="Onde experimentar"
-  where_content="Nubian Dreams Restaurant & Café, na Ilha Elefantina, ou Kush Nubian Restaurant, também na ilha. A culinária núbia/egípcia é indicada por listagens; pratos individuais e menu atual não confirmados."
-%}
-
-{% include trip/food-card.html
-  type="dish"
-  title="Karkadeh (كركديه)"
-  eyebrow="Bebida tradicional · Aswan e Egito"
-  image="https://commons.wikimedia.org/wiki/Special:FilePath/Karkade_tea_202406.jpg?width=960"
-  image_alt="Chá de karkadeh (hibisco)"
-  image_caption_html="Foto: Steven Sun, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Karkade_tea_202406.jpg'>origem e licença</a>."
-  lead="Infusão muito difundida no Egito, frequentemente associada à hospitalidade e servida quente ou fria."
-  fact1_icon="/assets/icons/utensils.svg"
-  fact1_label="Perfil"
-  fact1_value="Infusão de hibisco"
-  fact2_icon="/assets/icons/clock.svg"
-  fact2_label="Quando consumir"
-  fact2_value="Quente ou fria · qualquer horário"
-  fact3_icon="/assets/icons/map-pin.svg"
-  fact3_label="Relação com o destino"
-  fact3_value="Bebida tradicional egípcia"
-  detail1_title="Composição"
-  detail1_content="Hibisco seco em infusão; pode vir adoçado."
-  detail2_title="Como pedir"
-  detail2_content="Perguntar se é preparado na hora e se contém açúcar."
-  where_title="Onde procurar"
-  where_content="Cafés e restaurantes em Aswan; não foi localizada confirmação de karkadeh no menu de um estabelecimento específico. A UNIDO identifica o karkade como infusão consumida quente ou fria e destaca Aswan e Qena como áreas produtoras de hibisco no Alto Egito. <a href='https://www.unido.org/sites/default/files/files/2020-08/Inventorying_of_Egypian_Terroir_Food_Products.pdf'>UNIDO — Inventorying Egyptian Terroir Food Products</a> (seção Hibiscus)."
-%}
-
-
-<h4 class="experience-region" id="gastronomia-luxor">Luxor</h4>
+#### Gastronomia
 
 {% include trip/food-card.html
   type="dish"
@@ -1327,33 +1489,9 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   where_content="<strong>Al-Sahaby Lane</strong> e <strong>El-Kababgy Luxor</strong> são citados por guia local de 2026 como locais que servem hamam mahshi; isso é evidência secundária, não menu oficial consultado. <a href='https://www.theluxorguide.com/city/luxor/articles/the-sugar-and-spice-trail-through-luxor-s-home-kitchens'>The Luxor Guide — especialidades de Luxor</a>. Confirmar disponibilidade, preço por unidade e acompanhamentos antes de pedir."
 %}
 
-<h4 class="experience-region" id="restaurantes">Restaurantes para conhecer</h4>
 
-{% include trip/food-card.html
-  type="restaurant"
-  title="Koshary Abou Tarek"
-  eyebrow="Restaurante · Downtown Cairo"
-  tag="Oferta associada"
-  tag_style="evidence"
-  image="https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_Gaspa_-_Cairo%2C_Abou_Tarek_restourant.jpg?width=1200"
-  image_alt="Fachada do Koshary Abou Tarek, registro de 2007"
-  image_caption_html="Foto de arquivo: Francesco Gasparetti, Wikimedia Commons, CC BY 2.0 — <a href='https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Cairo,_Abou_Tarek_restourant.jpg' target='_blank' rel='noopener noreferrer'>origem e licença</a>. Registro de 2007; não representa necessariamente a fachada atual."
-  lead="Casa conhecida pelo koshari, no centro do Cairo. A imagem é histórica e serve apenas como referência documental do estabelecimento."
-  fact1_icon="/assets/icons/utensils.svg"
-  fact1_label="Especialidade associada"
-  fact1_value="Koshari"
-  fact2_icon="/assets/icons/map-pin.svg"
-  fact2_label="Localização"
-  fact2_value="16 Maarouf St., esquina com Champollion St. · Downtown Cairo"
-  detail1_title="Oferta e menu"
-  detail1_content="O koshari é a especialidade associada. Agregador de cardápios consultado em 07/12/2026 lista quatro tamanhos por EGP 55–110; são valores secundários, não um menu oficial confirmado. <a href='https://menuwy.com/en/eg/cairo/koshary-abou-tarek'>Menuwy — preços listados</a>."
-  detail2_title="Antes de ir"
-  detail2_content="Telefone listado: +20 2 2577 5935. Horários divergem entre diretórios (07h–01h e 09h–00h); pagamento por cartão aparece em uma listagem, mas não foi confirmado pelo restaurante. Confirmar horário, preço, forma de pagamento e acessibilidade diretamente. <a href='https://restaurantguru.com/Abou-Tarek-Cairo'>Restaurant Guru</a> · <a href='https://holiplo.com/pt/cairo/p/abou-tarek'>Holiplo</a>."
-  links_html="<a href='https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304'>Endereço e perfil comercial</a> · <a href='https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/'>História do restaurante</a> · <a href='https://viajar.elperiodico.com/planes/mejores-restaurantes-egipto-vistas-guiza'>Fotografia editorial mais recente para consulta</a> — não incorporada por licença não identificada."
 
-  fact3_icon="/assets/icons/clock.svg"
-  fact3_label="Funcionamento"
-  fact3_value="Diariamente · 07h–01h* — *Horários divergentes entre diretórios; confirmar"%}
+#### Restaurantes
 
 {% include trip/food-card.html
   type="restaurant"
@@ -1378,55 +1516,62 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   fact3_label="Funcionamento"
   fact3_value="Diariamente · 11h–00h* — *Fechamento indicado varia entre 23h e 00h"%}
 
-{% include trip/food-card.html
-  type="restaurant"
-  title="Nubian Dreams Restaurant & Café"
-  eyebrow="Restaurante · Ilha Elefantina, Aswan"
-  tag="Culinária núbia indicada"
-  tag_style="evidence"
-  lead="Restaurante/café de perfil egípcio-núbio na Ilha Elefantina, próximo à balsa pública."
-  fact1_icon="/assets/icons/utensils.svg"
-  fact1_label="Especialidade associada"
-  fact1_value="Culinária núbia/egípcia"
-  fact2_icon="/assets/icons/map-pin.svg"
-  fact2_label="Localização"
-  fact2_value="Ilha Elefantina, perto da balsa pública · Aswan"
-  detail1_title="Oferta e menu"
-  detail1_content="Fontes secundárias citam tagine núbio, tagine de frango, café da manhã núbio servido em cerâmica e sobremesa núbia com chá. Um diretório também mostra menu enviado por usuários, mas não é possível confirmar se está atualizado. <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide — pratos e dados práticos</a> · <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan/menu'>Restaurant Guru — menu enviado por usuários</a>. Oferta indicada, não confirmada em menu oficial."
-  detail2_title="Antes de ir"
-  detail2_content="Telefone listado: +20 11 1554 3346. <strong>Funcionamento:</strong> não há horário semanal confiável confirmado. As fontes consultadas divergem: Restaurant Guru lista 24 horas todos os dias; Open Travel Guide diz que os horários não são publicados, com funcionamento diário e fechamento por volta da meia-noite nos fins de semana; Tripadvisor exibe informação semanal inconsistente. Não tratar 24 horas como garantido: ligar ou consultar a página oficial/social antes de atravessar para a ilha. <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan'>Restaurant Guru — horários listados</a> · <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide — horário não publicado</a> · <a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Tripadvisor — listagem divergente</a>. Preços secundários variam de EGP 180–320 a EGP 200–400 por pessoa; tratar como faixa indicativa, não confirmada. Um diretório informa cartões aceitos, mas confirmar diretamente. Verificar a última balsa pública antes de jantar na ilha. <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide</a> · <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan'>Restaurant Guru — horário, faixa e contato</a> · <a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Tripadvisor — endereço e telefone listados</a>."
-  links_html="<a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Consultar galeria externa</a> — não incorporada por direitos de reutilização não identificados."
+#### Bairros e hospedagem
 
-  fact3_icon="/assets/icons/clock.svg"
-  fact3_label="Funcionamento"
-  fact3_value="Não confirmado — Fontes divergem; confirmar antes de atravessar à ilha"%}
+##### 7.4 Luxor — três noites
+
+###### 7.4.1 Perfil da base e logística
+
+**Perfil:** três noites em uma única base, com visitas distribuídas entre as margens leste e oeste e deslocamento posterior para a próxima etapa. A margem oeste deve ser tratada como excursão/transfer, não como extensão caminhável da margem leste.
+
+**Recomendação territorial: margem leste central, no eixo entre a Corniche, o Templo de Luxor e a estação ferroviária.** Para uma permanência curta que combina os templos da margem leste, um dia inteiro na margem oeste e saída posterior, essa região oferece o melhor equilíbrio entre alimentação, comércio, serviços, estação e acesso ao transporte.
+
+###### 7.4.2 Bairros e regiões
+
+| Região | Adequação ao roteiro | Conveniência cotidiana e acesso | Compromissos |
+|---|---|---|---|
+| **Centro / Corniche da margem leste — principal** | Adequada para Templo de Luxor, Museu de Luxor, Karnak por transporte e estação; permite organizar a margem oeste como excursão de dia inteiro. | Maior concentração de restaurantes, lojas, farmácias, mercado, serviços e hotéis; facilita jantar e retorno a pé, conforme a rua e o horário. | Ruas junto à Corniche e áreas turísticas podem ter trânsito, vendedores insistentes e ruído; verificar avaliações recentes e acesso da entrada do hotel. |
+| **Área de Karnak na margem leste — alternativa** | Reduz o percurso ao complexo de Karnak e pode facilitar saída cedo para o norte da cidade. | Hotéis maiores e serviços próprios podem compensar a distância do centro, mas isso precisa ser verificado propriedade por propriedade. | Menor conveniência a pé para estação, Templo de Luxor, mercado e restaurantes do centro; maior dependência de táxi/transfer para noites e refeições. |
+| **Margem oeste — alternativa secundária, não preferencial nesta estadia** | Próxima ao Vale dos Reis, Hatshepsut e outros sítios da necrópole; favorece saída cedo e ambiente mais rural. | Comércio e restaurantes existem, mas são mais dispersos e a oferta cotidiana é menor que no centro da margem leste. | Exige travessia do Nilo ou percurso rodoviário para Templo de Luxor, estação, restaurantes e serviços do centro. Para três noites e roteiro misto, o ganho de proximidade dos túmulos não compensa a perda de conveniência geral. |
+
+###### 7.4.3 Propriedades candidatas
+
+**Candidatos econômicos para triagem:** Lotus Luxor Hotel, Gaddis Hotel, Rezeiky Hotel & Camp, Oasis Hotel/City Hotel e Signature House Luxor, priorizando a margem leste central e o acesso a pé a restaurantes, estação e Templo de Luxor. Listagens recentes indicavam referências a partir de cerca de US$ 29–50/noite para algumas opções, mas sem comprovar tarifa para 25–28/03/2027 nem todos os requisitos. Aracan Eatabe e Steigenberger Nile Palace podem ser mantidos como referências comparativas; só serão opções elegíveis se o total final por noite, incluindo impostos e taxas, ficar até US$ 200. Hospedagens na margem oeste podem ser econômicas, mas não devem vencer apenas pelo preço se aumentarem a dependência de barcos/táxis e dificultarem o retorno noturno.
+
+O deslocamento para a margem oeste deve ser planejado como excursão/transfer, com motorista ou operador definido, sem trocar de hospedagem. A margem oeste não deve ser tratada como caminhada simples desde a margem leste; incluir travessia, espera e retorno no cálculo.
+
+
+#### Bate-voltas e excursões desde Luxor
+
+Dendera e Abydos são alternativas em pesquisa, não incluídas no calendário-base.
+
+#### Transporte local
+
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚐</span><div><h5>Luxor</h5><span class="transport-card__subtitle">Margem leste, margem oeste e travessia do Nilo</span></div></div>
+
+  <div class="transport-options" role="list" aria-label="Modalidades de transporte local em Luxor">
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Margem leste — táxi, aplicativo ou transfer</strong></div>
+      <p>Karnak e Templo de Luxor podem ser combinados por transporte rodoviário. Caminhar apenas em trechos curtos e em horários amenos.</p>
+    </article>
+    <article class="transport-option transport-option--preferred" role="listitem">
+      <div class="transport-option__top"><strong>Margem oeste — motorista/guia contratado</strong><span class="transport-option__tag">Mais prático para múltiplos sítios</span></div>
+      <p>Vale dos Reis, Templo de Hatshepsut e Colossos de Memnon ficam em áreas separadas. Contratar por meio período ou dia inteiro, com paradas e retorno ao hotel definidos.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Ferry local — travessia do Nilo</strong></div>
+      <p>Pode servir para travessias pontuais, conforme disponibilidade e localização do embarque. Para visitar vários sítios no mesmo dia, transfer rodoviário tende a ser mais simples.</p>
+    </article>
+  </div>
+  <p class="transport-card__note">Confirmar por escrito duração, paradas, ingressos incluídos ou não, tempo de espera e preço de retorno. Começar cedo por causa do calor.</p>
+</div>
 
 **Política visual e factual:** foi possível incorporar uma fotografia de arquivo licenciada do Abou Tarek (2007), identificada como histórica e não como fachada atual. Para Sofra e Nubian Dreams, as fotografias encontradas em diretórios, redes sociais e plataformas de avaliação não foram reproduzidas porque a licença não estava claramente aberta; links de consulta não equivalem a autorização. Fotografias de pratos não são usadas como prova de que um restaurante específico oferece aquele item.
 
 **Preços e meios de pagamento:** não foram encontrados preços atuais em menus oficiais nem dados específicos de pagamento para os estabelecimentos acima. Confirmar preço, taxa de serviço, cartões, dinheiro, alergênicos e preparação diretamente; não inferir pela prática geral do país.
 
 **Fontes de contexto:** [Experience Egypt — culinária egípcia](https://www.experienceegypt.eg/files/Nile%20Valley-Eng.pdf); [EgyptTravel — pratos e cozinhas regionais](https://egypttravel.com/dining/); [Egyptian Streets — história do Abou Tarek](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/). Consulta: 13/12/2026.
-
-<!-- PUBLIC:END -->
-
-### 11. Atrações por modalidade de acesso e excursões específicas
-Classificação aplicada apenas às atrações deste roteiro: **A** — transporte público e caminhada; **B** — transporte público com conexão ou último trecho local; **C** — excursão recomendada, mas não obrigatória; **D** — serviço especializado praticamente necessário; **E** — operação sazonal, clima, reserva ou horário condicionante. A classificação não substitui a validação de horários e segurança.
-
-| Base / atração | Classe | Acesso autônomo | Excursão ou serviço | Tempo útil e observações | Pendências |
-|---|---|---|---|---|---|
-| Cairo — Museu Egípcio/Tahrir, centro histórico e Khan el-Khalili | A/B | Metrô, caminhada em trechos curtos e transporte por aplicativo para ligações menos práticas | Guia opcional para contexto histórico | Meio dia a dia inteiro, conforme combinação; evitar atravessar a cidade repetidamente | Conferir dias/horários e acessos vigentes |
-| Gizé — Pirâmides e Esfinge; Grande Museu Egípcio | B | Transporte urbano até a área, com último trecho por táxi/aplicativo ou transfer | Guia opcional; transfer facilita agrupar os dois locais | Dia inteiro se combinados; trânsito entre Gizé e o museu pode alterar o tempo disponível | Confirmar portões, ingressos com horário e logística de retorno |
-| Saqqara e Mênfis | C | Possível com combinação de transporte, mas pouco eficiente para visitar os sítios no mesmo dia | Motorista/guia ou excursão com preço e inclusões definidos | Dia inteiro; já previsto como excursão desde Cairo | Confirmar roteiro, entradas, espera, preço e cancelamento |
-| Luxor — Karnak e Templo de Luxor | A/B | Táxi/aplicativo e caminhada apenas nos trechos próximos; transporte público local pode exigir adaptação | Guia opcional para interpretação | Meio dia a dia leve; visitar cedo ou no fim da tarde conforme calor e horários | Confirmar horários e bilhetes |
-| Luxor — Vale dos Reis, Hatshepsut e Colossos de Memnon | C | Ferry e táxis podem funcionar, mas exigem coordenação entre sítios na margem oeste | Motorista/guia por meio período ou dia inteiro é a opção prática | Dia inteiro ou manhã longa; começar cedo e agrupar por margem | Confirmar ingressos, tumbas especiais, travessia e preço do veículo |
-| Dendera desde Luxor | C | Transporte público não é a opção mais simples para uma visita com tempo útil | Carro/guia ou excursão com retorno definido | Meio dia longo; estimativa atual de até 1h30 por sentido, sujeita a trânsito e controles | Confirmar permissões, operação, duração e segurança |
-| Abydos + Dendera desde Luxor | D | Não recomendado como deslocamento independente improvisado | Excursão privada/operador especializado | Dia inteiro muito longo; Abydos pode aproximar-se ou ultrapassar 3 h por sentido | Só reavaliar com interesse arqueológico prioritário e confirmação de rota/segurança |
-| Aswan — Philae | B | Transporte até a marina e barco local até a ilha | Barco/transfer local organizado; guia opcional | Meio dia, incluindo embarque e visita | Confirmar ponto de embarque, tarifa e horários |
-| Aswan — passeio pelo Nilo e vilarejos núbios | C | Algumas partes podem ser feitas independentemente, mas dependem de barco e acesso local | Barqueiro/operador local com preço e retorno combinados | Meio dia; evitar aceitar transporte informal sem preço claro | Confirmar operador, duração, inclusões e ponto de retorno |
-| Abu Simbel desde Aswan — voo | E | Não é acesso terrestre autônomo; depende de voo sazonal e transfer local | Bilhete aéreo e transfer aeroporto–templos, reservados separadamente ou em pacote | Pode viabilizar visita no mesmo dia; voos de cerca de 45 min por trecho e permanência de aproximadamente 1h30–2h no sítio | Confirmar operação na data, ida e volta, bagagem, transfer, cancelamento e margem |
-| Abu Simbel desde Aswan — excursão rodoviária compartilhada | D | Não é adequada como deslocamento independente; exige operador organizado | Excursão compartilhada de dia inteiro com pickup e retorno a Aswan | Produto consultado anuncia cerca de 10 h totais; estrada de aproximadamente 3–3h30 por sentido | Confirmar se ingresso e guia estão incluídos, hora de saída/retorno, checkpoints, alimentação, conforto do veículo e cancelamento. Dia seguinte reservado para descanso/margem. |
-
-<!-- PUBLIC:START -->
 
 ## Bloco C — Transformar em roteiro executável
 
@@ -1609,68 +1754,9 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
   - Confirmar aeroportos, franquia de bagagem e tempo de deslocamento até a hospedagem ou terminal internacional.
 </div>
 
-#### 3. Transporte local por cidade-base
+#### Transporte local por cidade-base
 
-A escolha do transporte local deve considerar distância real, calor, horário, localização da hospedagem e número de atrações no mesmo percurso. Para trajetos com múltiplas paradas ou áreas afastadas, combinar previamente veículo, espera e retorno.
-
-<div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚕</span><div><h4>Cairo e Gizé</h4><span class="transport-card__subtitle">Deslocamentos urbanos e sítios arqueológicos</span></div></div>
-
-  <div class="transport-options" role="list" aria-label="Modalidades de transporte local no Cairo e em Gizé">
-    <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Metrô e caminhada em trechos adequados</strong></div>
-      <p>Úteis em deslocamentos urbanos compatíveis com a rede, a localização da hospedagem e as condições do dia. Não depender de caminhar entre atrações distantes.</p>
-    </article>
-    <article class="transport-option transport-option--preferred" role="listitem">
-      <div class="transport-option__top"><strong>Aplicativo, táxi identificado ou transfer</strong><span class="transport-option__tag">Mais prático para atrações afastadas</span></div>
-      <p>Usar para o Planalto de Gizé e o Grande Museu Egípcio. Confirmar portão de entrada, ponto de retorno, motorista e preço/forma de pagamento.</p>
-    </article>
-    <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Motorista/guia por período ou excursão</strong></div>
-      <p>Mais adequado para combinar Saqqara e Mênfis no mesmo percurso. Definir roteiro, duração, inclusões, preço e retorno antes da contratação; o transporte público combinado pode consumir muito tempo.</p>
-    </article>
-  </div>
-  <p class="transport-card__note">Antes de iniciar uma corrida, combinar o preço ou confirmar o uso do taxímetro. Evitar ofertas espontâneas de transporte ou guia. Não alugar carro para dirigir no Cairo.</p>
-</div>
-
-<div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">⛵</span><div><h4>Aswan</h4><span class="transport-card__subtitle">Centro urbano, margem do Nilo e acesso a Philae</span></div></div>
-
-  <div class="transport-options" role="list" aria-label="Modalidades de transporte local em Aswan">
-    <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Táxi, aplicativo ou transfer</strong></div>
-      <p>Para deslocamentos urbanos e ligações com a hospedagem. Confirmar previamente preço, ponto de embarque e retorno.</p>
-    </article>
-    <article class="transport-option transport-option--preferred" role="listitem">
-      <div class="transport-option__top"><strong>Carro até o embarcadouro + barco para Philae</strong><span class="transport-option__tag">Necessário para a visita à ilha</span></div>
-      <p>Planejar as duas etapas: transporte terrestre até o embarcadouro e barco até a ilha/complexo. Confirmar local de embarque, espera, ingresso e retorno.</p>
-    </article>
-    <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Barco para passeios pelo Nilo</strong></div>
-      <p>Combinar duração, percurso, preço e condições de retorno antes do embarque.</p>
-    </article>
-  </div>
-</div>
-
-<div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚐</span><div><h4>Luxor</h4><span class="transport-card__subtitle">Margem leste, margem oeste e travessia do Nilo</span></div></div>
-
-  <div class="transport-options" role="list" aria-label="Modalidades de transporte local em Luxor">
-    <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Margem leste — táxi, aplicativo ou transfer</strong></div>
-      <p>Karnak e Templo de Luxor podem ser combinados por transporte rodoviário. Caminhar apenas em trechos curtos e em horários amenos.</p>
-    </article>
-    <article class="transport-option transport-option--preferred" role="listitem">
-      <div class="transport-option__top"><strong>Margem oeste — motorista/guia contratado</strong><span class="transport-option__tag">Mais prático para múltiplos sítios</span></div>
-      <p>Vale dos Reis, Templo de Hatshepsut e Colossos de Memnon ficam em áreas separadas. Contratar por meio período ou dia inteiro, com paradas e retorno ao hotel definidos.</p>
-    </article>
-    <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Ferry local — travessia do Nilo</strong></div>
-      <p>Pode servir para travessias pontuais, conforme disponibilidade e localização do embarque. Para visitar vários sítios no mesmo dia, transfer rodoviário tende a ser mais simples.</p>
-    </article>
-  </div>
-  <p class="transport-card__note">Confirmar por escrito duração, paradas, ingressos incluídos ou não, tempo de espera e preço de retorno. Começar cedo por causa do calor.</p>
-</div>
+Os detalhes de mobilidade estão junto às respectivas cidades-base.
 
 #### 4. Excursão e deslocamento especial
 
@@ -1929,6 +2015,7 @@ Pendências e decisões: a consolidar. Sugestões e alternativas não constituem
 
 #### Histórico de alterações
 
+- **15/12/2026 — limpeza de redundância editorial:** removidos os cabeçalhos vazios “Planejamento transversal e execução” e “Preparação, controle e referências”; mantidos os títulos dos blocos C e D e todo o conteúdo subordinado, sem alteração do roteiro ou dos dados da viagem.
 - **15/12/2026 — correção do teto e distinção territorial:** elevado o limite de hospedagem para US$ 200/noite por quarto para duas pessoas, incluindo impostos e taxas, com teto agregado de US$ 2.600 para 13 noites. Formalizado que bairros adequados continuam na análise mesmo quando as propriedades encontradas excedem o teto; hotéis acima do limite permanecem apenas como referências, não como opções elegíveis.
 - **15/12/2026 — reorganização editorial da seção de hospedagem:** estruturada cada cidade-base na sequência perfil/logística, bairros/regiões e propriedades candidatas; criada subseção final de comparação global, requisitos eliminatórios e reconciliação orçamentária. Preservados rota, 13 noites e estado não selecionado/não reservado.
 - **15/12/2026 — prioridade econômica inicial de hospedagem (substituída):** havia sido adotado teto de US$ 100/noite e provisão de US$ 1.300; decisão substituída em 15/12/2026 pelo teto de US$ 200/noite e provisão de US$ 2.600. A pesquisa inicial havia priorizado opções econômicas, mas propriedades e bairros permanecem sujeitos à nova comparação. Nenhuma hospedagem foi escolhida ou reservada.
