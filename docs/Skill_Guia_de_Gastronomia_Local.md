@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 2.2  
+**Versão:** 2.3  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -213,7 +213,7 @@ O catálogo deve permitir reconhecer rapidamente o prato ou estabelecimento e de
 - Cabeçalho com nome local, tradução/transliteração quando útil, classificação de relevância e etiqueta curta de tipo/relação com o destino.
 - Uma única fotografia representativa, com texto alternativo, autoria, licença e link da origem. A imagem deve representar o prato descrito; não usar foto genérica como prova de receita ou oferta.
 - Uma frase de apresentação sensorial/cultural, sem repetir o histórico completo.
-- Indicadores compactos para tipo, momento de consumo e relação com a cidade/região, somente quando sustentados. Cada indicador deve incluir rótulo textual e ícone SVG de 24px à direita. Aplicar o padrão compartilhado com atrações: fundo `var(--atlas-card)`, borda `var(--atlas-accent)`, raio de 12px e padding vertical de `.65rem`, sem altura mínima artificial. Os títulos dos blocos de detalhamento usam fonte sem serifa, caixa alta, peso semibold, cor secundária e divisor inferior discreto, seguindo o mesmo padrão das atrações. O selo de relevância segue a escala cromática compartilhada: Imperdível em terracota, Recomendada em azul-petróleo e Complementar em cinza. Etiquetas de estado de confirmação de restaurantes permanecem distintas da prioridade editorial.
+- Indicadores compactos para tipo, momento de consumo e relação com a cidade/região, somente quando sustentados. Cada indicador deve incluir rótulo textual e ícone SVG de 24px à direita. Aplicar o padrão compartilhado com atrações: fundo `var(--atlas-card)`, borda `var(--atlas-accent)`, raio de 12px e padding vertical de `.65rem`, sem altura mínima artificial. Os títulos dos blocos de detalhamento usam fonte sem serifa, caixa alta, peso semibold, cor secundária e divisor inferior discreto, seguindo o mesmo padrão das atrações. O selo de relevância segue a escala cromática compartilhada em cápsulas suaves, com texto escuro colorido e borda fina: Imperdível usa fundo terracota claro (`#F3E8E2`), texto `#8F4937` e borda `#E4C9BD`; Recomendada usa fundo azul-petróleo claro (`#E8F0EF`), texto `#286477` e borda `#C8D9D7`; Complementar usa fundo cinza ardósia claro (`#EFEEE9`), texto `#626D70` e borda `#D8D7CF`. Não usar fundos sólidos/saturados, texto branco, sombras ou aparência de botão. Etiquetas de estado de confirmação de restaurantes permanecem distintas da prioridade editorial.
 - Dois ou três blocos curtos: composição central e variações; como pedir/consumir; onde experimentar.
 - Alertas alimentares visíveis e proporcionais à evidência. Ingredientes tradicionais não substituem a confirmação da receita servida.
 - Origem, preparo, ocasião, sazonalidade, alergênicos, restrições, preço e fontes permanecem acessíveis, mas não devem ser despejados todos no primeiro nível visual.
@@ -315,7 +315,8 @@ O padrão compartilhado de indicadores e títulos de detalhamento aplica-se igua
 
 - As tags dos cards de restaurantes formam uma família semântica própria: comunicam a natureza da evidência sobre a oferta (por exemplo, “Oferta associada” ou “Culinária egípcia indicada”), não prioridade editorial nem funcionamento.
 - Manter coerência com a linguagem visual do site por meio da mesma geometria de cápsula, escala tipográfica, peso, espaçamento e alinhamento das demais tags. A identidade, porém, deve ser distinta das tags de prioridade de atrações e pratos.
-- Para `tag_style="evidence"`, usar paleta discreta em tons de verde/sálvia, alinhada aos contornos e acentos dos cards gastronômicos: fundo suave, texto verde-escuro e borda fina. Não usar azul-petróleo, fundo saturado ou sombra de botão.
+- Para `tag_style="evidence"`, manter a paleta discreta em tons de verde/sálvia, alinhada aos contornos e acentos dos cards gastronômicos: fundo suave, texto verde-escuro e borda fina. Não usar azul-petróleo, fundo saturado ou sombra de botão.
+- Todas as tags, inclusive as de evidência, devem seguir a linguagem de cápsulas leves: fundo suave, texto escuro colorido e borda fina; sem preenchimento sólido/saturado, texto branco, sombra ou aparência de botão.
 - Não reutilizar as cores de prioridade “Imperdível”, “Recomendada” e “Complementar” para sugerir uma classificação que não foi atribuída. A variante antiga `status` pode permanecer por compatibilidade, mas novos cards de estabelecimentos devem usar `evidence`.
 - A tag deve permanecer secundária ao nome do restaurante, no canto superior direito do cabeçalho. Não competir com título, fotografia ou indicadores.
 - A redação deve refletir a evidência disponível. “Oferta associada” e “Culinária indicada” não significam que o menu atual foi confirmado; essa ressalva permanece detalhada no corpo da ficha.
