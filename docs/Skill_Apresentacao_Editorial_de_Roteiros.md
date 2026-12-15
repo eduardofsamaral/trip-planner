@@ -199,7 +199,7 @@ A unidade principal de organização do conteúdo de uma viagem é a **cidade-ba
   2. **Bate-voltas e excursões:** destinos vinculados à base, com logística porta a porta, duração, transporte, esforço, custos e impacto no calendário.
   3. **Gastronomia:** pratos, ingredientes e experiências culinárias em apresentação mais compacta que as atrações. **Restaurantes** fica como subseção de Gastronomia, com estabelecimentos específicos e informações práticas para consulta rápida, como localização, horário, faixa de preço, pagamento e fontes.
   4. **Bairros e hospedagem:** leitura territorial, áreas candidatas, critérios de seleção e propriedades pesquisadas. Distinguir claramente referências, opções dentro dos critérios, pendências, escolhas e reservas.
-  5. **Transporte local:** circulação dentro da cidade e conexões locais/urbanas. Não duplicar aqui o transporte entre cidades, que permanece no conteúdo transversal.
+  5. **Transporte local (condicional):** circulação dentro da cidade e conexões locais/urbanas. Incluir somente quando houver informação operacional relevante; se não houver conteúdo útil, omitir a subseção inteira, sem título vazio ou placeholder. Não duplicar aqui o transporte entre cidades, que permanece no conteúdo transversal.
 - A função da cidade e a permanência devem ser comunicadas no cabeçalho de capítulo, sem repetir integralmente o painel global da viagem. Informações adicionais só permanecem quando acrescentam contexto ou decisão operacional.
 - A ordem padrão pode ser ajustada quando uma particularidade logística justificar, mas qualquer exceção deve ser intencional, explicada e consistente.
 
@@ -224,7 +224,7 @@ Manter fora das seções de cidade o conteúdo que se aplica ao percurso inteiro
 - vistos, documentos, seguro, saúde, segurança geral e preparação;
 - contatos de emergência gerais e fontes transversais.
 
-Informações operacionais específicas — por exemplo, transporte urbano, cuidados locais, custos de uma atração ou restaurantes de uma cidade — pertencem à seção da cidade correspondente. Evitar cópias integrais: quando uma informação global precisar ser contextualizada localmente, usar referência ou resumo sem criar fontes de verdade concorrentes.
+Informações operacionais específicas — por exemplo, transporte urbano, cuidados locais, custos de uma atração ou restaurantes de uma cidade — pertencem à seção da cidade correspondente. A subseção Transporte local é condicional: sua ausência é preferível a uma seção vazia ou a conteúdo genérico. Evitar cópias integrais: quando uma informação global precisar ser contextualizada localmente, usar referência ou resumo sem criar fontes de verdade concorrentes.
 
 #### Hierarquia visual e semântica
 
@@ -233,7 +233,7 @@ Informações operacionais específicas — por exemplo, transporte urbano, cuid
 - Bate-voltas aparecem logo após Atrações, com identificação clara da base de origem, e não competem visualmente com as atrações locais.
 - Gastronomia deve ser visualmente mais compacta; Restaurantes é uma subseção de Gastronomia e prioriza consulta rápida.
 - Bairros/hospedagem devem facilitar comparação territorial e logística, sem aparência de seleção ou reserva quando ainda forem apenas candidatos.
-- Transporte local encerra o conteúdo específico da cidade; deslocamentos entre cidades permanecem na seção transversal de transportes.
+- Transporte local encerra o conteúdo específico da cidade somente quando houver conteúdo relevante; cidades sem informação útil não exibem essa subseção. Deslocamentos entre cidades permanecem na seção transversal de transportes.
 - A hierarquia dos títulos HTML deve refletir a estrutura: página/viagem → cidade-base → subseções locais → títulos de fichas e detalhamentos. Não fixar níveis de heading dentro de componentes sem considerar o contexto em que são usados.
 - Usar `<section>` para grupos temáticos com título próprio. Não criar seções para parágrafos isolados, nem usar `<article>` apenas por conveniência visual. A escolha entre `article` e `div` depende de a unidade ser editorialmente autônoma.
 - A navegação/índice deve refletir as cidades-base e, quando útil, suas subseções; não deve continuar apresentando apenas uma lista de categorias globais que fragmenta a consulta.
@@ -644,14 +644,14 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - O título editorial da seção é **“Transportes”**. Não separar o título principal em “internacionais e internos”; a organização interna deve distinguir voos internacionais, deslocamentos entre cidades-base, transporte local e excursões/deslocamentos especiais.
 - Abrir a seção com um **resumo compacto do percurso**, antes das fichas. O resumo deve mostrar apenas a sequência principal de deslocamentos entre origem, cidades-base e retorno, com ícones de modalidade, origem/destino e situação curta. Excursões opcionais não entram na linha principal; podem ser identificadas à parte.
 - O resumo é uma síntese de leitura rápida, não substitui os conectores entre cidades-base nem as informações detalhadas. Evitar repetir descrições, tempos e alertas no resumo.
-- Em seguida, apresentar **fichas de transporte** agrupadas por função: voos internacionais; deslocamentos entre bases; transporte local por cidade-base; excursões e deslocamentos especiais; prioridades de contratação/reconfirmação.
+- Em seguida, apresentar **fichas de transporte** agrupadas por função: voos internacionais; deslocamentos entre bases; excursões e deslocamentos especiais; prioridades de contratação/reconfirmação. Não repetir transporte local nesta seção transversal: ele pertence à cidade-base correspondente.
 - Cada ficha deve identificar claramente o trecho ou área, modalidade, situação e recomendação quando sustentada. Incluir duração e custo somente quando pesquisados; distinguir tempo embarcado de tempo porta a porta.
 - Comparar alternativas em tabela compacta apenas quando houver opções reais e relevantes. Usar critérios pertinentes ao trecho: duração total, custo, conforto, frequência, bagagem, terminais, flexibilidade e risco de conexão. Não criar comparações artificiais.
 - Para trechos com várias modalidades, usar blocos comparativos empilhados: modalidade em destaque, duração em evidência tipográfica, avaliação curta e tag discreta apenas na alternativa preferencial. A recomendação deve ser justificada no próprio bloco ou em nota imediatamente abaixo.
 - No cabeçalho da ficha de deslocamento, manter ícone, rota e subtítulo funcional. Não repetir ali o status da modalidade quando a preferência já estiver marcada no bloco comparativo; em especial, não usar tags como “Preferencial: voo” no cabeçalho e “Preferencial” novamente na alternativa.
 - Manter alternativas em blocos visualmente neutros; reservar o tratamento suave de destaque para a opção recomendada. Não transformar os blocos em botões nem depender apenas da cor para indicar preferência.
 - Não inserir tabelas Markdown dentro de `<div class="transport-card" markdown="1">` quando o conversor não as processar corretamente. Se a tabela aparecer como texto literal (por exemplo, barras verticais), substituir por estrutura HTML semântica ou componente compartilhado; não contornar o problema com caracteres ou parágrafos corridos.
-- Transporte local deve ser organizado por cidade-base e indicar modalidades úteis, acesso às atrações, quando transfer/motorista/guia é mais prático e quais condições precisam ser confirmadas.
+- Transporte local deve ser organizado dentro da cidade-base correspondente e indicar modalidades úteis, acesso às atrações, quando transfer/motorista/guia é mais prático e quais condições precisam ser confirmadas. Só criar a subseção quando houver conteúdo relevante; não manter uma lista global de transporte urbano nem cabeçalho sem conteúdo.
 - Excursões longas e deslocamentos especiais devem ter ficha própria quando afetarem o calendário, o descanso, a contratação ou a segurança. Explicitar duração, ponto de partida/retorno, inclusões e dependências operacionais.
 - Alertas e recomendações devem ficar junto ao trecho a que se referem. Evitar repetir a mesma advertência em parágrafos consecutivos ou em blocos diferentes; preservar a informação mais completa uma única vez.
 - Distinguir visualmente “Preferencial”, “Alternativa”, “Em avaliação” e “A confirmar” por rótulos textuais discretos. Não sugerir compra, reserva ou operação confirmada sem evidência.
@@ -667,3 +667,6 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - **5.7 — 15/12/2026:** definida a arquitetura editorial centrada nas cidades-base: conteúdo local reunido por base, regras para pernoites/bate-voltas/paradas, conteúdo transversal, hierarquia visual e semântica, estados de pesquisa e preservação durante migração. O Egito permanece como piloto; replicação depende de revisão e aprovação.
 
 - **5.8 — 15/12/2026:** corrigido e detalhado o contrato semântico H1–H6 para refletir a arquitetura por cidade-base: H3 para bases/agrupamentos, H4 para subseções, H5 para fichas e H6 para detalhamentos reais. Incluídas regras para agrupamentos transversais, bate-voltas, excursões, paradas de passagem e validação no DOM.
+
+
+- **5.9 — 15/12/2026:** transporte local consolidado dentro de cada cidade-base e removido da seção transversal de Transportes. A subseção local passa a ser condicional: omitir integralmente quando não houver orientação operacional relevante; manter no transversal apenas deslocamentos internacionais/intermunicipais, conexões e excursões especiais.
