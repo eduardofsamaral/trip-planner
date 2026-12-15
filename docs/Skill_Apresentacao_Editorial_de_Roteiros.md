@@ -332,3 +332,9 @@ A camada editorial pode decidir como apresentar o conteúdo, mas não pode modif
 
 - Posicionar o ícone à direita do rótulo, seguindo exatamente a orientação dos indicadores das fichas de atrações.
 - Usar nos painéis dos indicadores gastronômicos o mesmo fundo de cartão (`var(--atlas-card)`), borda de destaque (`var(--atlas-accent)`), raio e espaçamento adotados em `.experience-card__stat`; manter a tipografia gastronômica própria.
+
+
+### Densidade dos indicadores e títulos de detalhamento gastronômico
+
+- Os painéis de indicadores gastronômicos não devem impor altura mínima artificial; sua altura deve acompanhar o conteúdo, com padding vertical compacto e consistente.
+- Os títulos dos painéis de detalhamento (por exemplo, “O que leva” e “Como pedir”) devem usar a mesma linguagem dos rótulos dos indicadores: caixa alta, peso semibold, espaçamento entre letras e cor de texto secundária. Evitar títulos verdes maiores ou serifados nesses painéis.
