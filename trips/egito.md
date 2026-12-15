@@ -722,7 +722,6 @@ Os templos foram construídos no reinado de Ramsés II e dedicados a divindades 
 
 </article>
 
-**Aplicação do modelo editorial — Egito:** os oito cards posteriores ao Planalto de Gizé seguem a mesma hierarquia visual e organizam o conteúdo por observação, percurso/experiência, acesso e custo, cuidados e integração ao roteiro, conforme a pertinência de cada atração. Todas as nove fichas de atrações utilizam uma única imagem em largura integral, conforme a Skill editorial v3.8. A imagem do card “Vale dos Reis e Templo de Hatshepsut” representa especificamente o Vale dos Reis; o templo de Hatshepsut continua descrito no texto, mas deixa de ter uma fotografia secundária. Nenhuma duração, noite, rota, prioridade ou decisão de inclusão foi alterada.
 
 #### Ingressos e custos de referência
 Tarifas publicadas pelo Ministério do Turismo e Antiguidades para visitantes estrangeiros, consultadas em dezembro de 2026; sujeitas a reajustes e diferenças entre temporada de inverno/verão. A tabela oficial distingue ingresso de sítio, serviços especiais e horários. Confirmar preço e inclusões na data da visita.
