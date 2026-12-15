@@ -22,6 +22,15 @@ class PublicContentTests(unittest.TestCase):
         self.assertNotIn("SEGREDO DE PLANEJAMENTO", result)
         self.assertNotIn("PUBLIC:START", result)
 
+    def test_publication_headings_are_editorial_and_source_is_unchanged(self):
+        source = "### 9. Atrações por cidade ou região\\n## Bloco C — Transformar em roteiro executável\\n"
+        rendered = publishing.prepare_editorial_headings(source)
+        self.assertEqual(
+            rendered,
+            "### Atrações por cidade ou região\\n## Roteiro e logística\\n",
+        )
+        self.assertIn("### 9.", source)
+
     def test_rejects_unclosed_or_unmatched_markers(self):
         with self.assertRaisesRegex(ValueError, "sem fechamento"):
             publishing.filter_public_blocks('---\ntitle: "x"\n---\n<!-- PUBLIC:START -->\ntexto')
