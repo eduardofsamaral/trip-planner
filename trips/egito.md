@@ -107,7 +107,7 @@ experience_cards:
     description: >
       Gizé é a grande necrópole real da IV Dinastia. O conjunto reúne as pirâmides de Quéops, Quéfren e Miquerinos, templos associados aos complexos funerários, mastabas de integrantes da elite e a Grande Esfinge. Não é apenas um conjunto de monumentos isolados: a implantação no planalto revela a organização de uma paisagem funerária ligada à realeza.
     essential: >
-      Observar como as três pirâmides, os templos e a Esfinge formam um mesmo território cerimonial e funerário — uma leitura que a visita externa já permite fazer muito bem.
+      observar como as três pirâmides, os templos e a Esfinge formam um mesmo território cerimonial e funerário — uma leitura que a visita externa já permite fazer muito bem.
     stats:
       - label: "Duração estimada"
         icon: "clock-3.svg"
