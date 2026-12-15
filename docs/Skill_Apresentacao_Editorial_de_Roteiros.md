@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.7
+**Versão:** 5.8
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -279,21 +279,29 @@ A hierarquia deve representar a estrutura real do conteúdo, não ser escolhida 
 | Nível | Função na página de viagem | Exemplos |
 |---|---|---|
 | H1 | Identificação única da viagem | Egito |
-| H2 | Seção principal da página ou do conteúdo da viagem | O percurso; Atrações; Gastronomia; Preparação |
-| H3 | Agrupamento dentro de uma seção principal | Cairo/Gizé; Aswan; Luxor; Documentos |
-| H4 | Título de card ou unidade editorial independente dentro do agrupamento | Planalto de Gizé; Restaurante X; Hospedagem X |
-| H5 | Painel ou subdivisão interna de um card | Horários; Como visitar; Localização; Cuidados |
-| H6 | Nível excepcional para subdivisão real de H5 | Usar somente quando a estrutura exigir; não usar como rótulo visual |
+| H2 | Seção principal da página ou do conteúdo da viagem | Visão geral; Roteiro e logística; Preparação e informações práticas |
+| H3 | Cidade-base ou agrupamento transversal dentro de uma seção H2 | Cairo/Gizé; Aswan; Luxor; Documentos; Contatos de emergência |
+| H4 | Subseção temática/local dentro de uma cidade-base ou subdivisão de um agrupamento transversal | Atrações; Gastronomia; Restaurantes; Bairros e hospedagem; Bate-voltas e excursões; Transporte local |
+| H5 | Unidade editorial independente dentro da subseção: ficha, card ou item consultável | Planalto de Gizé; Museu Egípcio; Koshari; Restaurante X; Excursão a Abu Simbel |
+| H6 | Painel ou subdivisão interna de uma unidade H5, somente quando houver conteúdo subordinado real | O que observar; Percurso e experiência; Acesso e custos; Horário de funcionamento; Cuidados |
+
+A hierarquia de referência para roteiros organizados por cidade-base é, portanto: **H2 (seção da página) → H3 (cidade-base) → H4 (subseção local) → H5 (ficha/card) → H6 (detalhamento da ficha)**. O agrupamento transversal segue a mesma lógica semântica: H3 identifica o agrupamento, H4 organiza suas subdivisões e H5 identifica unidades consultáveis, quando existirem.
 
 Regras de aplicação:
 
-- Não saltar níveis para obter um tamanho de fonte específico. Não usar H4 diretamente após H2 se a estrutura intermediária H3 estiver ausente.
-- O mapa, os indicadores e os demais blocos estruturais do layout devem respeitar a mesma árvore de títulos do conteúdo.
+- Não saltar níveis para obter um tamanho de fonte específico. Não usar H4 diretamente após H2 quando a estrutura intermediária H3 for necessária, nem usar H5 diretamente após H3 quando houver uma subseção H4.
+- Em páginas organizadas por cidade-base, as cidades com função efetiva de base são H3. As categorias de conteúdo local — como Atrações, Gastronomia, Restaurantes, Bairros e hospedagem, Bate-voltas e excursões e Transporte local — são H4 dentro da cidade correspondente.
+- Cada atração, prato, restaurante, hospedagem ou excursão que tenha ficha própria é H5 dentro da subseção pertinente. Não elevar fichas ao mesmo nível da cidade-base nem transformar cada item em seção principal da página.
+- Os detalhamentos internos de uma ficha são H6 apenas quando introduzem conteúdo subordinado identificável. Rótulos de indicadores, legendas, campos curtos e textos de apoio não devem virar títulos apenas para receber estilo.
+- Em seções transversais, aplicar os mesmos princípios sem forçar a existência de cidades-base: H3 identifica um agrupamento real; H4, suas subdivisões; H5, unidades editoriais independentes; H6, detalhamentos internos.
+- Uma cidade de passagem, destino de bate-volta ou excursão não se torna H3 apenas por ser um lugar geográfico. Sua posição na hierarquia depende da função que exerce no roteiro: bate-voltas e excursões permanecem subordinados à cidade-base de origem; paradas de passagem permanecem associadas ao trecho pertinente.
+- O mapa, os indicadores e os demais blocos estruturais do layout devem respeitar a mesma árvore de títulos do conteúdo, sem criar níveis fictícios para elementos que não são seções.
 - Rótulos curtos que não introduzem conteúdo subordinado devem ser parágrafos ou elementos span com classe apropriada, não títulos HTML.
-- O nível do título do card deve ser contextual e consistente. Quando o mesmo include for usado em diferentes profundidades, aceitar um parâmetro explícito de nível validado ou separar a composição em componentes semanticamente adequados; não fixar H5/H6 por conveniência.
+- O nível do título de um componente reutilizável deve ser contextual e consistente. Quando o mesmo include for usado em diferentes profundidades, aceitar um parâmetro explícito de nível validado ou separar a composição em componentes semanticamente adequados; não fixar H5/H6 por conveniência.
 - CSS define escala, família tipográfica, peso, cor e espaçamento; HTML define a hierarquia.
 - Não aplicar caixa alta, serifas ou cor de destaque a todos os títulos de mesmo nível automaticamente. A função editorial e o contexto determinam o tratamento visual.
-- A migração da hierarquia existente será gradual, começando pelo Egito. Não alterar o conteúdo-fonte apenas para ajustar a aparência; corrigir a transformação ou o componente responsável.
+- A hierarquia semântica deve ser validada no HTML/DOM gerado, não apenas pela aparência do Markdown ou pelo tamanho visual dos títulos.
+- A migração da hierarquia existente será gradual, começando pelo Egito. Não alterar fatos nem conteúdo-fonte apenas para ajustar a aparência; corrigir a transformação ou o componente responsável.
 
 ### 3.1.2 Sistema tipográfico e consistência visual
 
@@ -656,3 +664,5 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - **5.6 — 15/12/2026:** definido contrato semântico de títulos H1–H6, papéis tipográficos e padrão de atribuição de fontes factuais; formalizada a arquitetura de componentes reutilizáveis, com critérios de extração, responsabilidades, contrato mínimo, acessibilidade e evolução gradual usando o Egito como piloto. Mantidos componentes específicos em vez de um card universal.
 
 - **5.7 — 15/12/2026:** definida a arquitetura editorial centrada nas cidades-base: conteúdo local reunido por base, regras para pernoites/bate-voltas/paradas, conteúdo transversal, hierarquia visual e semântica, estados de pesquisa e preservação durante migração. O Egito permanece como piloto; replicação depende de revisão e aprovação.
+
+- **5.8 — 15/12/2026:** corrigido e detalhado o contrato semântico H1–H6 para refletir a arquitetura por cidade-base: H3 para bases/agrupamentos, H4 para subseções, H5 para fichas e H6 para detalhamentos reais. Incluídas regras para agrupamentos transversais, bate-voltas, excursões, paradas de passagem e validação no DOM.
