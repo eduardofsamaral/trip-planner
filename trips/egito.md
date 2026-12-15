@@ -263,7 +263,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Planalto de Gizé e Esfinge</h5>
-  <span class="experience-card__priority">Imperdível</span>
+  <span class="experience-card__priority experience-card__priority--must-see">Imperdível</span>
 </header>
 
 <figure class="experience-card__photo experience-card__photo--wide">
@@ -315,7 +315,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Grande Museu Egípcio (GEM)</h5>
-  <span class="experience-card__priority">Imperdível</span>
+  <span class="experience-card__priority experience-card__priority--must-see">Imperdível</span>
 </header>
 
 <figure class="experience-card__photo experience-card__photo--wide">
@@ -353,7 +353,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Saqqara e Mênfis</h5>
-  <span class="experience-card__priority">Recomendada</span>
+  <span class="experience-card__priority experience-card__priority--recommended">Recomendada</span>
 </header>
 
 <figure class="experience-card__photo experience-card__photo--wide">
@@ -390,7 +390,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Cidadela de Saladino e Cairo histórico</h5>
-  <span class="experience-card__priority">Recomendada</span>
+  <span class="experience-card__priority experience-card__priority--recommended">Recomendada</span>
 </header>
 
 <figure class="experience-card__photo experience-card__photo--wide">
@@ -427,7 +427,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Karnak</h5>
-  <span class="experience-card__priority">Imperdível</span>
+  <span class="experience-card__priority experience-card__priority--must-see">Imperdível</span>
 </header>
 
 <figure class="experience-card__photo experience-card__photo--wide">
@@ -464,7 +464,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Templo de Luxor</h5>
-  <span class="experience-card__priority">Imperdível</span>
+  <span class="experience-card__priority experience-card__priority--must-see">Imperdível</span>
 </header>
 
 <figure class="experience-card__photo experience-card__photo--wide">
@@ -501,7 +501,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Vale dos Reis e Templo de Hatshepsut</h5>
-  <span class="experience-card__priority">Imperdível</span>
+  <span class="experience-card__priority experience-card__priority--must-see">Imperdível</span>
 </header>
 
 <div class="experience-card__gallery" aria-label="Galeria de imagens: Vale dos Reis e Templo de Hatshepsut">
@@ -550,7 +550,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Templo de Philae</h5>
-  <span class="experience-card__priority">Imperdível</span>
+  <span class="experience-card__priority experience-card__priority--must-see">Imperdível</span>
 </header>
 
 <figure class="experience-card__photo experience-card__photo--wide">
@@ -587,7 +587,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Abu Simbel — templos de Ramsés II e Nefertari</h5>
-  <span class="experience-card__priority">Complementar</span>
+  <span class="experience-card__priority experience-card__priority--complementary">Complementar</span>
 </header>
 
 <figure class="experience-card__photo experience-card__photo--wide">
