@@ -500,13 +500,13 @@ Classificação aplicada apenas às atrações deste roteiro: **A** — transpor
 
 <span id="cairo-gize"></span>
 
-## Cairo/Gizé
+### Cairo/Gizé
 
-### Papel da cidade-base e permanência
+#### Papel da cidade-base e permanência
 
 **Cinco noites iniciais.** Base principal para Gizé/GEM, Saqqara e Cairo histórico. A noite final de conexão permanece separada no planejamento transversal e não transforma o retorno em uma segunda etapa turística.
 
-### Atrações
+#### Atrações
 
 {% capture attraction_1_caption %}
 Foto: Abhishek Vijay, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:GizaPyramids.jpg">origem</a>.
@@ -782,7 +782,7 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
   detail6_content=attraction_4_detail_6
 %}
 
-### Gastronomia
+#### Gastronomia
 
 {% include trip/food-card.html
   type="dish"
@@ -841,7 +841,7 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
 
 
 
-### Restaurantes
+#### Restaurantes
 
 {% include trip/food-card.html
   type="restaurant"
@@ -869,17 +869,17 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
   fact3_label="Funcionamento"
   fact3_value="Diariamente · 07h–01h* — *Horários divergentes entre diretórios; confirmar"%}
 
-### Bairros e hospedagem
+#### Bairros e hospedagem
 
-#### 7.2 Cairo/Gizé — cinco noites iniciais e uma noite final
+##### 7.2 Cairo/Gizé — cinco noites iniciais e uma noite final
 
-##### 7.2.1 Perfil da base e logística
+###### 7.2.1 Perfil da base e logística
 
 **Perfil:** seis noites distribuídas em dois blocos (cinco no início e uma no retorno), para combinar Cairo central, museus e deslocamentos a Gizé/Saqqara. Manter uma única hospedagem durante o bloco inicial; a noite final é uma conexão independente e só deve repetir a propriedade se preço, guarda-bagagem e acesso ao aeroporto forem convenientes.
 
 **Recomendação territorial para pesquisa: Garden City, no eixo entre a Corniche e a borda sul de Tahrir, com endereço próximo a restaurantes, mercados, farmácias e transporte.** É a região de compromisso mais coerente com cinco noites que combinam Cairo central, museus e deslocamentos para Gizé/Saqqara. A escolha não deve recair automaticamente sobre um hotel isolado na Corniche: conferir se há alimentação e serviços cotidianos acessíveis a pé nas ruas imediatamente próximas.
 
-##### 7.2.2 Bairros e regiões
+###### 7.2.2 Bairros e regiões
 
 | Região | Adequação ao roteiro | Conveniência cotidiana e acesso | Compromissos |
 |---|---|---|---|
@@ -888,25 +888,25 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
 | **Zamalek — alternativa de conforto cotidiano** | Boa para restaurantes e noites mais tranquilas; acesso ao centro por pontes e carro, com variação por horário. | Boa oferta de cafés, restaurantes, mercados e comércio de bairro; caminhabilidade relativamente melhor em trechos residenciais. | Pontes e congestionamento podem alongar deslocamentos para Tahrir, Cairo histórico, Gizé e Saqqara. Selecionar endereço com saída prática da ilha, não apenas vista do Nilo. |
 | **Gizé / entorno do GEM — não recomendada como base única nesta versão** | Muito conveniente para Planalto de Gizé e GEM. | Serviços próximos dependem do quarteirão e do tipo de hotel; alguns estabelecimentos funcionam como destinos isolados. | Aumenta os deslocamentos para Cairo histórico, Tahrir e museus centrais. A proximidade das pirâmides não compensa automaticamente a perda de conveniência para o conjunto dos cinco dias. |
 
-##### 7.2.3 Síntese territorial
+###### 7.2.3 Síntese territorial
 
 A decisão entre Garden City e Downtown deve ser feita pelo endereço exato. Se uma hospedagem em Garden City ficar isolada de restaurantes e comércio, um endereço bem localizado em Downtown pode cumprir melhor a regra de conveniência cotidiana. Zamalek permanece alternativa real, especialmente se a qualidade do entorno e a oferta de refeições forem superiores, mas o custo de cruzar as pontes precisa entrar na comparação.
 
-##### 7.2.4 Propriedades candidatas
+###### 7.2.4 Propriedades candidatas
 
 **Candidatos econômicos para triagem — não selecionados:** Museum Plaza, Up Town Hotel, Grand City Palace Hotel, Rotana Palace Suites e hotéis equivalentes no eixo Downtown/Tahrir. As listagens consultadas exibiam referências a partir de aproximadamente US$ 34–78/noite, mas não são cotações para 16–21/03/2027 e ainda exigem validar quarto duplo, banheiro privativo, ar-condicionado, impostos e avaliações recentes. Kempinski, Hilton Cairo Grand Nile Tower, Hilton Zamalek e Steigenberger El Tahrir podem permanecer como referências de localização e padrão de mercado, sem presunção de elegibilidade: só entram na shortlist compatível se a tarifa final do quarto, com impostos e taxas, ficar até US$ 200/noite. Sua eventual incompatibilidade de preço não altera a avaliação dos bairros onde estão. Garden City deixa de ser a região preferencial automática: Downtown/Tahrir passa à frente quando oferecer melhor conveniência cotidiana e custo total.
 
 Para a noite final, manter como primeira hipótese o mesmo hotel da estadia inicial, desde que a tarifa de uma noite, o deslocamento ao aeroporto e a guarda de bagagem não tornem outra opção mais racional. Não criar uma troca de hotel no bloco inicial.
 
 
-### Bate-voltas e excursões desde Cairo/Gizé
+#### Bate-voltas e excursões desde Cairo/Gizé
 
 Saqqara + Mênfis é o bate-volta previsto desde esta base; Dendera e Abydos não pertencem a esta etapa.
 
-### Transporte local
+#### Transporte local
 
 <div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚕</span><div><h4>Cairo e Gizé</h4><span class="transport-card__subtitle">Deslocamentos urbanos e sítios arqueológicos</span></div></div>
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚕</span><div><h5>Cairo e Gizé</h5><span class="transport-card__subtitle">Deslocamentos urbanos e sítios arqueológicos</span></div></div>
 
   <div class="transport-options" role="list" aria-label="Modalidades de transporte local no Cairo e em Gizé">
     <article class="transport-option" role="listitem">
@@ -925,15 +925,14 @@ Saqqara + Mênfis é o bate-volta previsto desde esta base; Dendera e Abydos nã
   <p class="transport-card__note">Antes de iniciar uma corrida, combinar o preço ou confirmar o uso do taxímetro. Evitar ofertas espontâneas de transporte ou guia. Não alugar carro para dirigir no Cairo.</p>
 </div>
 
-<span id="aswan"></span>
 
-## Aswan
+### Aswan
 
-### Papel da cidade-base e permanência
+#### Papel da cidade-base e permanência
 
 **Quatro noites.** Base para Philae, visitas locais e a excursão compartilhada a Abu Simbel, ainda em avaliação e sem pernoite aprovada.
 
-### Atrações
+#### Atrações
 
 {% capture attraction_8_caption %}
 Foto: Mmelouk, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Aswan_Philae_temple.jpg">origem</a>.
@@ -1061,7 +1060,7 @@ fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
   detail6_content=attraction_9_detail_6
 %}
 
-### Gastronomia
+#### Gastronomia
 
 {% include trip/food-card.html
   type="dish"
@@ -1115,7 +1114,7 @@ fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
 
 
 
-### Restaurantes
+#### Restaurantes
 
 {% include trip/food-card.html
   type="restaurant"
@@ -1140,17 +1139,17 @@ fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
   fact3_label="Funcionamento"
   fact3_value="Não confirmado — Fontes divergem; confirmar antes de atravessar à ilha"%}
 
-### Bairros e hospedagem
+#### Bairros e hospedagem
 
-#### 7.3 Aswan — quatro noites
+##### 7.3 Aswan — quatro noites
 
-##### 7.3.1 Perfil da base e logística
+###### 7.3.1 Perfil da base e logística
 
 **Perfil:** quatro noites em uma única base para organizar a visita a Philae e a excursão compartilhada a Abu Simbel, além de embarques, transfers e deslocamentos ferroviários/aéreos. A logística de saída cedo torna importante a confirmação do pick-up e do acesso do hotel.
 
 **Recomendação territorial: centro de Aswan e Corniche, preferencialmente no trecho com acesso caminhável ao mercado/ruas comerciais e conexão simples com estação, embarques e transfers.** A prioridade é combinar conveniência diária com a logística da excursão a Abu Simbel e das visitas a Philae.
 
-##### 7.3.2 Bairros e regiões
+###### 7.3.2 Bairros e regiões
 
 | Região | Adequação ao roteiro | Conveniência cotidiana e acesso | Compromissos |
 |---|---|---|---|
@@ -1158,21 +1157,21 @@ fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
 | **Entorno do mercado e centro comercial — alternativa preferencial dentro da mesma zona** | Boa para refeições, compras e deslocamentos cotidianos; pode ser mais funcional que uma propriedade isolada na margem. | Maior proximidade de lojas, farmácias, restaurantes e serviços do dia a dia. | Ruas movimentadas, ruído e calçadas/ circulação com bagagem podem ser menos confortáveis; avaliar a rua exata e o acesso do veículo. |
 | **Ilha Elefantina — alternativa experiencial, não base principal** | Interessante para atmosfera núbia e paisagem do Nilo; pode funcionar para visita ou refeição, sem exigir hospedagem na ilha. | Serviços mais limitados e dependência de barco para chegar à margem principal. | Horários de travessia, bagagem, retorno noturno, saída cedo para Abu Simbel e conexão com estação/aeroporto reduzem a praticidade para quatro noites. |
 
-##### 7.3.3 Propriedades candidatas
+###### 7.3.3 Propriedades candidatas
 
 **Candidatos econômicos para triagem:** Keylany Hotel, Hapi Hotel, Aswan Nile Plaza/Aswan Nile Palace e outras propriedades centrais no eixo da Corniche/centro. Uma base de preços de mercado para dezembro/2026–março/2027 mostrava medianas aproximadas entre US$ 43 e US$ 63/noite para alguns desses nomes; são referências agregadas, não tarifas para 21–25/03/2027, e não comprovam categoria de quarto nem banheiro privativo. Obelisk Nile Hotel e Aswan Plaza (referências agregadas de cerca de US$ 147 e US$ 143/noite) passam a ficar abaixo do teto nominal de US$ 200, mas ainda exigem cotação para as datas exatas e validação de quarto, banheiro privativo, impostos e taxas. Guesthouses na Ilha Elefantina podem ser mais baratas, mas só entram se banheiro privativo, ar-condicionado e logística de barcos/saídas cedo forem comprovados.
 
 Para Abu Simbel, pedir ao hotel confirmação por escrito do horário de pick-up, ponto de encontro, duração estimada, bagagem permitida e retorno. A conveniência do bairro não substitui a confirmação do operador.
 
 
-### Bate-voltas e excursões desde Aswan
+#### Bate-voltas e excursões desde Aswan
 
 Abu Simbel permanece como excursão compartilhada organizada em avaliação, com retorno no mesmo dia. A pernoite não está aprovada.
 
-### Transporte local
+#### Transporte local
 
 <div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">⛵</span><div><h4>Aswan</h4><span class="transport-card__subtitle">Centro urbano, margem do Nilo e acesso a Philae</span></div></div>
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">⛵</span><div><h5>Aswan</h5><span class="transport-card__subtitle">Centro urbano, margem do Nilo e acesso a Philae</span></div></div>
 
   <div class="transport-options" role="list" aria-label="Modalidades de transporte local em Aswan">
     <article class="transport-option" role="listitem">
@@ -1190,15 +1189,14 @@ Abu Simbel permanece como excursão compartilhada organizada em avaliação, com
   </div>
 </div>
 
-<span id="luxor"></span>
 
-## Luxor
+### Luxor
 
-### Papel da cidade-base e permanência
+#### Papel da cidade-base e permanência
 
 **Três noites.** Base para as margens leste e oeste de Luxor; a saída seguinte é o voo doméstico para Cairo.
 
-### Atrações
+#### Atrações
 
 {% capture attraction_5_caption %}
 Foto: May Hachem93, Wikimedia Commons, CC BY-SA 3.0 — <a href="https://commons.wikimedia.org/wiki/File:Karnak_temple,_Luxor,_Egypt.JPG">origem</a>.
@@ -1399,7 +1397,7 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 
 <section class="ticket-reference" markdown="1">
 
-#### Ingressos e custos de referência
+##### Ingressos e custos de referência
 
 <p class="ticket-reference__intro">Tarifas publicadas pelo Ministério do Turismo e Antiguidades para visitantes estrangeiros, consultadas em dezembro de 2026; sujeitas a reajustes e diferenças entre temporada de inverno/verão. A tabela oficial distingue ingresso de sítio, serviços especiais e horários. Confirmar preço e inclusões na data da visita.</p>
 
@@ -1439,7 +1437,7 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 
 </section>
 
-### Gastronomia
+#### Gastronomia
 
 {% include trip/food-card.html
   type="dish"
@@ -1493,7 +1491,7 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 
 
 
-### Restaurantes
+#### Restaurantes
 
 {% include trip/food-card.html
   type="restaurant"
@@ -1518,17 +1516,17 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
   fact3_label="Funcionamento"
   fact3_value="Diariamente · 11h–00h* — *Fechamento indicado varia entre 23h e 00h"%}
 
-### Bairros e hospedagem
+#### Bairros e hospedagem
 
-#### 7.4 Luxor — três noites
+##### 7.4 Luxor — três noites
 
-##### 7.4.1 Perfil da base e logística
+###### 7.4.1 Perfil da base e logística
 
 **Perfil:** três noites em uma única base, com visitas distribuídas entre as margens leste e oeste e deslocamento posterior para a próxima etapa. A margem oeste deve ser tratada como excursão/transfer, não como extensão caminhável da margem leste.
 
 **Recomendação territorial: margem leste central, no eixo entre a Corniche, o Templo de Luxor e a estação ferroviária.** Para uma permanência curta que combina os templos da margem leste, um dia inteiro na margem oeste e saída posterior, essa região oferece o melhor equilíbrio entre alimentação, comércio, serviços, estação e acesso ao transporte.
 
-##### 7.4.2 Bairros e regiões
+###### 7.4.2 Bairros e regiões
 
 | Região | Adequação ao roteiro | Conveniência cotidiana e acesso | Compromissos |
 |---|---|---|---|
@@ -1536,21 +1534,21 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 | **Área de Karnak na margem leste — alternativa** | Reduz o percurso ao complexo de Karnak e pode facilitar saída cedo para o norte da cidade. | Hotéis maiores e serviços próprios podem compensar a distância do centro, mas isso precisa ser verificado propriedade por propriedade. | Menor conveniência a pé para estação, Templo de Luxor, mercado e restaurantes do centro; maior dependência de táxi/transfer para noites e refeições. |
 | **Margem oeste — alternativa secundária, não preferencial nesta estadia** | Próxima ao Vale dos Reis, Hatshepsut e outros sítios da necrópole; favorece saída cedo e ambiente mais rural. | Comércio e restaurantes existem, mas são mais dispersos e a oferta cotidiana é menor que no centro da margem leste. | Exige travessia do Nilo ou percurso rodoviário para Templo de Luxor, estação, restaurantes e serviços do centro. Para três noites e roteiro misto, o ganho de proximidade dos túmulos não compensa a perda de conveniência geral. |
 
-##### 7.4.3 Propriedades candidatas
+###### 7.4.3 Propriedades candidatas
 
 **Candidatos econômicos para triagem:** Lotus Luxor Hotel, Gaddis Hotel, Rezeiky Hotel & Camp, Oasis Hotel/City Hotel e Signature House Luxor, priorizando a margem leste central e o acesso a pé a restaurantes, estação e Templo de Luxor. Listagens recentes indicavam referências a partir de cerca de US$ 29–50/noite para algumas opções, mas sem comprovar tarifa para 25–28/03/2027 nem todos os requisitos. Aracan Eatabe e Steigenberger Nile Palace podem ser mantidos como referências comparativas; só serão opções elegíveis se o total final por noite, incluindo impostos e taxas, ficar até US$ 200. Hospedagens na margem oeste podem ser econômicas, mas não devem vencer apenas pelo preço se aumentarem a dependência de barcos/táxis e dificultarem o retorno noturno.
 
 O deslocamento para a margem oeste deve ser planejado como excursão/transfer, com motorista ou operador definido, sem trocar de hospedagem. A margem oeste não deve ser tratada como caminhada simples desde a margem leste; incluir travessia, espera e retorno no cálculo.
 
 
-### Bate-voltas e excursões desde Luxor
+#### Bate-voltas e excursões desde Luxor
 
 Dendera e Abydos são alternativas em pesquisa, não incluídas no calendário-base.
 
-### Transporte local
+#### Transporte local
 
 <div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚐</span><div><h4>Luxor</h4><span class="transport-card__subtitle">Margem leste, margem oeste e travessia do Nilo</span></div></div>
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚐</span><div><h5>Luxor</h5><span class="transport-card__subtitle">Margem leste, margem oeste e travessia do Nilo</span></div></div>
 
   <div class="transport-options" role="list" aria-label="Modalidades de transporte local em Luxor">
     <article class="transport-option" role="listitem">
