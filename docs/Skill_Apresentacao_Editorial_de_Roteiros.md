@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 3.4  
+**Versão:** 3.5  
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -35,6 +35,7 @@ O HTML/CSS não deve determinar como o planejamento é escrito. Da mesma forma, 
 - Não manter arquivos HTML completos e independentes por viagem quando um layout e componentes compartilhados puderem produzir o mesmo resultado.
 - Não duplicar manualmente no HTML textos, valores, noites ou decisões já registrados no Markdown. Quando a duplicação temporária for inevitável, documentar a origem e eliminar a duplicação na etapa seguinte da migração.
 - O front matter editorial não é uma segunda fonte de verdade: deve conter apenas metadados de publicação, referências a conteúdo existente ou dados cuja manutenção editorial esteja explicitamente atribuída a ele.
+- Dados estruturados de componentes editoriais (por exemplo, fichas de atrações) podem residir no front matter do próprio roteiro quando forem o conteúdo-fonte dessas fichas. Não criar arquivos `_data` separados para duplicar conteúdo que pertence ao roteiro. O componente Liquid deve apenas apresentar esses dados, sem reescrever fatos ou decisões.
 - Campos que repetem fatos do roteiro (duração, noites, bases, orçamento, período e sequência) são dívida de sincronização enquanto não forem derivados ou validados automaticamente contra a fonte de planejamento. Não os tratar como confirmados apenas porque aparecem no front matter.
 
 ## 1.2 Contrato de entrada da publicação
@@ -83,6 +84,17 @@ A camada de publicação não pode:
 - Quando um fato for repetido no front matter por limitação técnica, a alteração deve atualizar as duas ocorrências na mesma revisão e incluir conferência de consistência.
 - A evolução desejada é reduzir duplicações: derivar indicadores e bases de dados estruturados do planejamento, em vez de manter cópias manuais independentes.
 - Alterações de schema devem ser documentadas nesta Skill e aplicadas de modo compatível aos roteiros existentes antes de remover campos antigos.
+
+### 1.3 Componentes de atrações sem HTML no roteiro
+
+- O conteúdo de uma ficha de atração deve ser armazenado como dados estruturados no front matter do próprio arquivo `trips/*.md`, sob `experience_cards`, mantendo o roteiro como unidade documental.
+- O corpo Markdown deve chamar o componente compartilhado com Liquid, por exemplo: `{% include trip/experience-card.html card=page.experience_cards.gize %}`. Não inserir marcação HTML do card no corpo do roteiro.
+- O include `_includes/trip/experience-card.html` é responsável por produzir a estrutura HTML e aplicar as classes CSS já aprovadas.
+- Descrições e parágrafos permanecem texto/Markdown nos dados estruturados e são convertidos pelo filtro `markdownify` no componente. Não aplicar `markdown="1"` a elementos HTML aninhados.
+- Imagens, créditos, prioridade, indicadores e seções são campos de dados; o componente não pode inventar valores nem omitir ressalvas presentes no conteúdo-fonte.
+- A migração é gradual: converter uma atração por vez, comparar o HTML gerado e a apresentação com o card de referência, validar conteúdo, links, imagens, ícones e responsividade. Não migrar os demais cards antes da aprovação visual do piloto.
+- O componente deve manter classes e hierarquia semântica compatíveis com `assets/main.scss`. Mudanças de apresentação devem ser feitas no include/CSS, nunca por alterações improvisadas no conteúdo.
+- A estrutura YAML deve usar campos previsíveis: `title`, `priority`, `priority_class`, `photo`, `description`, `essential`, `stats` e `details`. Campos opcionais ausentes devem omitir o elemento correspondente.
 
 ## 2. Hierarquia editorial da página individual
 
