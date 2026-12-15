@@ -114,7 +114,7 @@ bases:
     role: "Noite de conexão antes do retorno internacional a Recife."
 days:
   - day: 1
-    date: "22/02/2027"
+    date: "23/02/2027"
     base: "Em trânsito"
     kind: "Deslocamento internacional"
     title: "Recife → Cairo"
@@ -122,7 +122,7 @@ days:
     transport: "Voo internacional"
     transport_icon: "✈️"
   - day: 2
-    date: "23/02/2027"
+    date: "24/02/2027"
     base: "Cairo/Gizé"
     kind: "Chegada e adaptação"
     title: "Chegada ao Egito"
@@ -132,7 +132,7 @@ days:
     overnight: "Cairo/Gizé"
     night: "1/5"
   - day: 3
-    date: "24/02/2027"
+    date: "25/02/2027"
     base: "Cairo/Gizé"
     kind: "Visita principal"
     title: "Planalto de Gizé e Esfinge"
@@ -145,7 +145,7 @@ days:
     overnight: "Cairo/Gizé"
     night: "2/5"
   - day: 4
-    date: "25/02/2027"
+    date: "26/02/2027"
     base: "Cairo/Gizé"
     kind: "Museu"
     title: "Grande Museu Egípcio"
@@ -153,7 +153,7 @@ days:
     overnight: "Cairo/Gizé"
     night: "3/5"
   - day: 5
-    date: "26/02/2027"
+    date: "27/02/2027"
     base: "Cairo/Gizé"
     kind: "Excursão de dia inteiro"
     title: "Saqqara e Mênfis"
@@ -163,7 +163,7 @@ days:
     overnight: "Cairo/Gizé"
     night: "4/5"
   - day: 6
-    date: "27/02/2027"
+    date: "28/02/2027"
     base: "Cairo/Gizé"
     kind: "História e cidade"
     title: "Cidadela, Mesquita de Muhammad Ali e Khan el-Khalili"
@@ -171,7 +171,7 @@ days:
     overnight: "Cairo/Gizé"
     night: "5/5"
   - day: 7
-    date: "28/02/2027"
+    date: "01/03/2027"
     base: "Aswan"
     kind: "Mudança de base"
     title: "Cairo → Aswan"
@@ -181,7 +181,7 @@ days:
     overnight: "Aswan"
     night: "1/4"
   - day: 8
-    date: "01/03/2027"
+    date: "02/03/2027"
     base: "Aswan"
     kind: "Visita e experiência local"
     title: "Philae, Nilo e centro de Aswan"
@@ -191,7 +191,7 @@ days:
     overnight: "Aswan"
     night: "2/4"
   - day: 9
-    date: "02/03/2027"
+    date: "03/03/2027"
     base: "Aswan"
     kind: "Excursão longa"
     title: "Abu Simbel"
@@ -202,7 +202,7 @@ days:
     night: "3/4"
     note: "Dia longo. Confirmar operador, duração, inclusões e retorno antes de considerar a visita definida."
   - day: 10
-    date: "03/03/2027"
+    date: "04/03/2027"
     base: "Aswan"
     kind: "Recuperação e margem"
     title: "Dia flexível em Aswan"
@@ -210,7 +210,7 @@ days:
     overnight: "Aswan"
     night: "4/4"
   - day: 11
-    date: "04/03/2027"
+    date: "05/03/2027"
     base: "Luxor"
     kind: "Deslocamento entre bases"
     title: "Aswan → Luxor"
@@ -221,7 +221,7 @@ days:
     night: "1/3"
     note: "Alternativas de transporte ainda em avaliação."
   - day: 12
-    date: "05/03/2027"
+    date: "06/03/2027"
     base: "Luxor"
     kind: "Visita arqueológica"
     title: "Margem leste: Karnak e Templo de Luxor"
@@ -229,7 +229,7 @@ days:
     overnight: "Luxor"
     night: "2/3"
   - day: 13
-    date: "06/03/2027"
+    date: "07/03/2027"
     base: "Luxor"
     kind: "Visita arqueológica"
     title: "Margem oeste: Vale dos Reis e Hatshepsut"
@@ -239,7 +239,7 @@ days:
     overnight: "Luxor"
     night: "3/3"
   - day: 14
-    date: "07/03/2027"
+    date: "08/03/2027"
     base: "Cairo"
     kind: "Retorno e conexão protegida"
     title: "Luxor → Cairo"
@@ -249,7 +249,7 @@ days:
     overnight: "Cairo"
     night: "1/1"
   - day: 15
-    date: "08/03/2027"
+    date: "09/03/2027"
     base: "Em trânsito"
     kind: "Retorno internacional"
     title: "Cairo → Recife"
@@ -257,7 +257,7 @@ days:
     transport: "Voo internacional"
     transport_icon: "✈️"
   - day: 16
-    date: "09/03/2027"
+    date: "10/03/2027"
     base: "Recife"
     kind: "Chegada"
     title: "Chegada a Recife"
@@ -302,7 +302,7 @@ end_city: "Recife"
 
 **Experiências centrais:** Pirâmides e Esfinge; Grande Museu Egípcio; Saqqara; Philae e paisagem do Nilo; excursão organizada a Abu Simbel desde Aswan; Karnak, Templo de Luxor e Vale dos Reis.
 
-**Janela principal:** fevereiro–março de 2027; datas representativas de 22/02–09/03/2027, não aprovadas como datas finais.
+**Janela principal:** fevereiro–março de 2027; datas representativas de 23/02–10/03/2027, não aprovadas como datas finais.
 
 **Duração e custo:** 16 dias porta a porta, 13 noites; estimativa de R$ 37.200–54.000 para duas pessoas, reavaliada para a sequência atual e excursão compartilhada a Abu Simbel desde Aswan. Pernoite não incluída.
 
@@ -327,13 +327,13 @@ A escolha de fevereiro–março privilegia condições mais suportáveis no sul 
 
 #### Janela principal e ano-base do orçamento
 **Período principal escolhido pelo usuário:** fevereiro–março de 2027.
-**Janela de hospedagem aprovada para planejamento:** 24/02–09/03/2027, com flexibilidade de até 30 dias dentro da temporada recomendada. Para reduzir a coincidência do retorno com o feriado esperado de Eid al-Fitr, a distribuição operacional abaixo foi antecipada em um dia: hospedagem de 23/02 a 08/03/2027.
-**Datas representativas do roteiro porta a porta:** 22/02–09/03/2027 (16 dias corridos). Saída de Recife em 22/02, chegada ao Cairo em 23/02, 13 noites no Egito e chegada de volta a Recife em 09/03. Datas de planejamento, não passagens emitidas nem reservas.
+**Janela de hospedagem aprovada para planejamento:** 24/02–09/03/2027, com flexibilidade de até 30 dias dentro da temporada recomendada. Para reduzir a coincidência do retorno com o feriado esperado de Eid al-Fitr, a distribuição operacional abaixo foi antecipada em um dia: hospedagem de 24/02 a 09/03/2027.
+**Datas representativas do roteiro porta a porta:** 23/02–10/03/2027 (16 dias corridos). Saída de Recife em 22/02, chegada ao Cairo em 23/02, 13 noites no Egito e chegada de volta a Recife em 10/03. Datas de planejamento, não passagens emitidas nem reservas.
 **Duração:** 16 dias porta a porta e 13 noites, abaixo do limite de 30 dias.
 
 A escolha de fevereiro–início de março oferece condições climáticas mais confortáveis para Cairo, Gizé, Aswan e Luxor do que abril avançado. As normais climatológicas indicam máximas/mínimas aproximadas de 20/10 °C no Cairo, 25/8 °C em Luxor e 25/11 °C em Aswan em fevereiro; em março, cerca de 23/12 °C, 30/12 °C e 29/15 °C, respectivamente. São médias históricas, não previsão para as datas de 2027. Manhãs e noites no sul podem ser frias; prever uma camada leve e iniciar visitas externas cedo. [Referência climática baseada em normais WMO/EMA](https://egypttravel.com/weather/).
 
-**Ramadã e Eid al-Fitr:** a viagem ocorrerá durante o Ramadã, esperado aproximadamente de 08/02 a 08/03/2027, com variação de um dia conforme observação lunar. O Eid al-Fitr é esperado por volta de 09–10/03. A antecipação de um dia da hospedagem (23/02–08/03) busca evitar que o deslocamento ao aeroporto e o voo internacional de retorno coincidam com o início provável do feriado. Ainda assim, a viagem inteira ocorrerá durante o Ramadã; horários de atrações, refeições, lojas, serviços e transportes devem ser reconfirmados, especialmente no fim do período. [Datas e funcionamento no Ramadã](https://egypttravel.com/ramadan) · [Calendário esperado de 2027](https://www.theegyptguides.com/events/ramadan-2027/).
+**Ramadã e Eid al-Fitr:** a viagem ocorrerá durante o Ramadã, esperado aproximadamente de 08/02 a 08/03/2027, com variação de um dia conforme observação lunar. O Eid al-Fitr é esperado por volta de 09–10/03. O retorno em 09/03 pode coincidir com o Eid al-Fitr esperado; manter a data aprovada e tratar a operação aeroportuária e o transfer como risco a reconfirmar. Ainda assim, a viagem inteira ocorrerá durante o Ramadã; horários de atrações, refeições, lojas, serviços e transportes devem ser reconfirmados, especialmente no fim do período. [Datas e funcionamento no Ramadã](https://egypttravel.com/ramadan) · [Calendário esperado de 2027](https://www.theegyptguides.com/events/ramadan-2027/).
 
 **Recomendação sazonal:** manter a viagem entre a segunda metade de fevereiro e o início de março. Esta janela favorece as visitas arqueológicas no sul e evita o calor mais intenso de abril. Não é garantia de clima; vento, poeira e variações diárias continuam possíveis.
 
@@ -929,7 +929,7 @@ Fontes consultadas em 15/12/2026: [Lonely Planet — bairros de Cairo](https://w
 
 ###### 7.2.4 Propriedades candidatas
 
-**Pesquisa comparativa — sem seleção ou reserva.** O teto permanece US$ 200/noite/quarto para duas pessoas, com impostos e taxas incluídos. As datas de referência do bloco inicial são 23–28/02/2027 (5 noites); os valores abaixo são preços exibidos em buscas públicas para outras datas ou referências de mercado, não cotações para esse bloco.
+**Pesquisa comparativa — sem seleção ou reserva.** O teto permanece US$ 200/noite/quarto para duas pessoas, com impostos e taxas incluídos. As datas de referência do bloco inicial são 24/02–01/03/2027 (5 noites); os valores abaixo são preços exibidos em buscas públicas para outras datas ou referências de mercado, não cotações para esse bloco.
 
 | Propriedade | Região/endereço | Evidência atual localizada | Adequação e pendências |
 |---|---|---|---|
@@ -1213,7 +1213,7 @@ Fontes consultadas em 15/12/2026: [Holiday in Egypt — áreas de hospedagem em 
 
 ###### 7.3.3 Propriedades candidatas
 
-**Pesquisa comparativa — sem seleção ou reserva.** Datas de referência: 28/02–04/03/2027 (4 noites), duas pessoas, teto de US$ 200/noite com taxas. Nenhum valor abaixo é cotação confirmada para essas datas.
+**Pesquisa comparativa — sem seleção ou reserva.** Datas de referência: 01–05/03/2027 (4 noites), duas pessoas, teto de US$ 200/noite com taxas. Nenhum valor abaixo é cotação confirmada para essas datas.
 
 | Propriedade | Região/endereço | Evidência atual localizada | Adequação e pendências |
 |---|---|---|---|
@@ -1607,7 +1607,7 @@ Fontes consultadas em 15/12/2026: [EgyptTravel — East Bank e West Bank](https:
 
 ###### 7.4.3 Propriedades candidatas
 
-**Pesquisa comparativa — sem seleção ou reserva.** Datas de referência: 04–07/03/2027 (3 noites), duas pessoas, teto de US$ 200/noite com taxas. Nenhum valor abaixo é cotação confirmada para essas datas.
+**Pesquisa comparativa — sem seleção ou reserva.** Datas de referência: 05–08/03/2027 (3 noites), duas pessoas, teto de US$ 200/noite com taxas. Nenhum valor abaixo é cotação confirmada para essas datas.
 
 | Propriedade | Região/endereço | Evidência atual localizada | Adequação e pendências |
 |---|---|---|---|
@@ -1894,7 +1894,7 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
 
 **Escopo atualizado:** duas pessoas, quarto duplo confortável (categoria intermediária/4 estrelas bem avaliada, banheiro privativo e ar-condicionado), 16 dias porta a porta, 13 noites distribuídas em Cairo/Gizé (5), Aswan (4), Luxor (3) e Cairo final (1), voos internacionais desde/para Recife, dois voos domésticos (Cairo–Aswan e Luxor–Cairo), trem diurno ou transfer organizado Aswan–Luxor, deslocamentos locais, excursão compartilhada organizada de um dia a Abu Simbel desde Aswan, atrações principais, refeições regulares, seguro e vistos. A excursão compartilhada é estimada em aproximadamente 10 horas e exige saída muito cedo; o dia seguinte em Aswan fica livre para recuperação/margem. A estimativa não inclui pernoite em Abu Simbel, cruzeiro pelo Nilo, tumbas especiais nem entrada no interior de Quéops.
 
-**Revisão da estimativa:** a ordem das bases mudou, mas a estrutura mantém dois voos domésticos e um deslocamento entre Aswan e Luxor. Abu Simbel foi modelado como excursão organizada compartilhada desde Aswan, em vez de presumir pernoite ou voo doméstico. A faixa total de R$ 37.200–54.000 foi originalmente modelada para março–abril e ainda não foi recalculada para fevereiro–março, para o calendário de 23/02–08/03 ou para os efeitos operacionais do Ramadã/Eid. Mantê-la apenas como provisão histórica provisória, não como orçamento validado. Recalcular passagens, hospedagem, transportes, alimentação e atrações após obter cotações equivalentes. A variante com pernoite em Abu Simbel exige orçamento separado.
+**Revisão da estimativa:** a ordem das bases mudou, mas a estrutura mantém dois voos domésticos e um deslocamento entre Aswan e Luxor. Abu Simbel foi modelado como excursão organizada compartilhada desde Aswan, em vez de presumir pernoite ou voo doméstico. A faixa total de R$ 37.200–54.000 foi originalmente modelada para março–abril e ainda não foi recalculada para fevereiro–março, para o calendário de 24/02–09/03 ou para os efeitos operacionais do Ramadã/Eid. Mantê-la apenas como provisão histórica provisória, não como orçamento validado. Recalcular passagens, hospedagem, transportes, alimentação e atrações após obter cotações equivalentes. A variante com pernoite em Abu Simbel exige orçamento separado.
 
 **Referências de preço consultadas em 14/12/2026:**
 - KAYAK indica voos REC–CAI de ida e volta normalmente entre R$ 7.012 e R$ 8.745 por pessoa para buscas com partida em abril nos últimos 12 meses; uma oferta recente foi inferior, mas sujeita a disponibilidade. Para 2027, a faixa internacional abaixo é uma provisão ampliada, não uma tarifa disponível: https://www.kayak.com.br/voos/Recife-Guararapes-Intl-REC/Cairo-CAI
@@ -2102,7 +2102,7 @@ Pendências e decisões: a consolidar. Sugestões e alternativas não constituem
 
 - **11/12/2026 — Skill v1.10 aplicada ao orçamento do Egito:** período principal escolhido pelo usuário: fevereiro–março; pela regra vigente à época, o ano-base foi 2027 após a revisão posterior para três meses. Mantido o roteiro de referência de 16 dias e as bases Cairo/Gizé, Luxor e Aswan, incluindo Abu Simbel. Elaborado orçamento individual modelado para duas pessoas, com 13 noites, padrão confortável e contingência de 10%: R$ 37,2–54,0 mil. Incluída comparação sazonal com outubro–novembro/2027, estimada em R$ 38,1–55,7 mil, com escopo idêntico. Atualizadas referências de ingressos e visto usando fontes consultadas em dezembro de 2026. Nenhuma reserva foi feita; tarifas, horários, segurança e câmbio precisam ser reconfirmados.
 
-- **11/12/2026 — atualização da Skill v1.10 (regra dos três meses):** o período principal fevereiro–março foi reancorado em 2027, com datas representativas de 22/02–09/03/2027; outubro–novembro/2027 passou a ser a alternativa comparável. As faixas de R$ 37,2–54,0 mil e R$ 38,1–55,7 mil foram mantidas como estimativas modeladas de planejamento, sem ajuste automático por ano, pois não há base tarifária futura suficiente para quantificar uma diferença confiável. Roteiro, 13 noites, categorias e contingência de 10% permanecem idênticos. Nenhuma reserva foi feita.
+- **11/12/2026 — atualização da Skill v1.10 (regra dos três meses):** o período principal fevereiro–março foi reancorado em 2027, com datas representativas de 23/02–10/03/2027; outubro–novembro/2027 passou a ser a alternativa comparável. As faixas de R$ 37,2–54,0 mil e R$ 38,1–55,7 mil foram mantidas como estimativas modeladas de planejamento, sem ajuste automático por ano, pois não há base tarifária futura suficiente para quantificar uma diferença confiável. Roteiro, 13 noites, categorias e contingência de 10% permanecem idênticos. Nenhuma reserva foi feita.
 
 - **11/12/2026 — adequação inicial à Skill v1.20:** incluída classificação A–E das atrações com acesso e serviços específicos do Egito; corrigida a classificação de Abu Simbel, retirando a excursão rodoviária de 3–3h30 por sentido da categoria de bate-volta. Mantida como possibilidade condicional a visita aérea sazonal no mesmo dia, sujeita a confirmação de horários, transfers e tempo útil; acrescentada a alternativa terrestre com pernoite. Incluída seção de hospedagem com áreas candidatas e critérios práticos de privacidade, segurança, localização, bagagem, preço total e clima. Nenhuma noite, base, orçamento ou decisão principal foi alterada; a escolha entre voo e pernoite permanece pendente de aprovação. Fontes de transporte consultadas em 11/12/2026.
 - **12/12/2026 — ajuste de fluxo de Abu Simbel:** a pernoite terrestre passou a ser a alternativa preferencial para estudo, mas não obrigatória. O calendário foi organizado como Aswan → Abu Simbel (uma noite) → Aswan, substituindo uma noite de Aswan em vez de acrescentar automaticamente uma noite ou dia. O dia de retorno fica sem excursões adicionais e preserva margem antes do voo Aswan–Cairo. A alternativa aérea no mesmo dia permanece condicional; se a logística terrestre não encaixar sem prejudicar o retorno, Abu Simbel continua opcional fora do calendário-base. Orçamento de referência não recalculado.
