@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 1.1  
+**Versão:** 1.2  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -204,6 +204,33 @@ Entregar, conforme a cidade e a quantidade de informação:
 9. **Fontes e créditos visuais:** links diretos associados às informações e às imagens, com autor/fonte, licença ou condição de uso e data de consulta.
 
 Não impor limite artificial ao catálogo. Evitar listas extensas de restaurantes sem ligação comprovada aos pratos pesquisados.
+
+### 10.1 Apresentação editorial das fichas
+
+O catálogo deve permitir reconhecer rapidamente o prato ou estabelecimento e decidir se vale a pena aprofundar a leitura. A ficha visual resume; a pesquisa completa continua registrada no conteúdo e nas fontes.
+
+**Ficha de prato ou bebida**
+- Cabeçalho com nome local, tradução/transliteração quando útil, classificação de relevância e etiqueta curta de tipo/relação com o destino.
+- Uma única fotografia representativa, com texto alternativo, autoria, licença e link da origem. A imagem deve representar o prato descrito; não usar foto genérica como prova de receita ou oferta.
+- Uma frase de apresentação sensorial/cultural, sem repetir o histórico completo.
+- Indicadores compactos para tipo, momento de consumo e relação com a cidade/região, somente quando sustentados.
+- Dois ou três blocos curtos: composição central e variações; como pedir/consumir; onde experimentar.
+- Alertas alimentares visíveis e proporcionais à evidência. Ingredientes tradicionais não substituem a confirmação da receita servida.
+- Origem, preparo, ocasião, sazonalidade, alergênicos, restrições, preço e fontes permanecem acessíveis, mas não devem ser despejados todos no primeiro nível visual.
+
+**Ficha de restaurante ou mercado**
+- Componente separado da ficha do prato; não reutilizar a mesma hierarquia nem confundir imagem de comida com imagem do estabelecimento.
+- Cabeçalho com nome, cidade/bairro e estado da evidência de oferta (menu confirmado, oferta indicada/não confirmada ou especialista sem prato confirmado).
+- Uma fotografia do próprio local quando houver imagem reutilizável, com crédito/licença. Se não houver licença clara, não incorporar; manter link de consulta identificado como referência externa.
+- Indicadores compactos para especialidade associada, endereço/área e confirmação de menu, quando houver dados.
+- Blocos curtos para oferta/menu e “antes de ir”, com preço, horários, pagamento, reserva e acessibilidade explicitamente marcados como não confirmados/não encontrados quando for o caso.
+- Não inventar avaliações, preço, horário, disponibilidade, pagamento ou acessibilidade.
+
+**Composição e densidade**
+- Preferir cartões arejados, imagem em destaque e informação agrupada em blocos; evitar longas listas corridas dentro do cartão.
+- Usar linguagem concisa, sem eliminar ressalvas, incertezas, contexto cultural ou informação importante de segurança alimentar.
+- No celular, empilhar imagem, indicadores e conteúdo em uma coluna; não reduzir texto a ponto de prejudicar leitura.
+- O piloto deve ser validado em desktop e mobile antes de migrar os demais itens. Preservar Markdown como formato principal do conteúdo e usar HTML estrutural apenas para a composição visual necessária.
 
 ## 11. Segurança alimentar e transparência
 
