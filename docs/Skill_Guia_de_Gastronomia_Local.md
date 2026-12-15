@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 1.6  
+**Versão:** 1.7  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -271,3 +271,11 @@ O padrão compartilhado de indicadores e títulos de detalhamento aplica-se igua
 - Para especialidade associada ou tipo de culinária, usar um ícone semântico como `utensils.svg`, quando o dado estiver sustentado.
 - Manter o terceiro indicador opcional para uma informação independente e útil (por exemplo, faixa de preço confirmada). Não preencher o espaço apenas para completar três indicadores.
 - Se o endereço ou a área não estiverem confirmados, identificar a lacuna no próprio valor ou omitir o indicador conforme a evidência; não apresentar localização aproximada como endereço exato.
+
+
+### Ícones e ocupação dos indicadores
+
+- Os caminhos dos ícones SVG nos parâmetros `fact1_icon`, `fact2_icon` e `fact3_icon` devem ser absolutos a partir da raiz do site e incluir a barra inicial, por exemplo `/assets/icons/map-pin.svg`. O include aplica `relative_url`; caminhos sem a barra inicial podem resolver relativamente à página do roteiro e resultar em imagem quebrada.
+- Em cards de restaurante, dois indicadores (especialidade e localização) devem ocupar igualmente toda a largura da linha, em duas colunas. Não deixar uma terceira coluna vazia nem criar um terceiro indicador artificial.
+- Em cards de pratos, manter até três indicadores em três colunas quando houver três informações distintas e sustentadas.
+- Se um indicador não tiver ícone disponível, não referenciar arquivo inexistente; manter o rótulo textual e ajustar a distribuição para preencher o espaço disponível.
