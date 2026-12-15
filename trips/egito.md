@@ -101,6 +101,22 @@ trip_bases:
     icon_label: "Conexão internacional"
     nights: 1
     role: "Noite de conexão antes do retorno internacional a Recife."
+trip_transfers:
+  - icon: "✈️"
+    icon_label: "Avião"
+    label: "Voo doméstico"
+    detail: "Cairo → Aswan · previsto no planejamento; operação e horários a confirmar."
+    status: "A confirmar"
+  - icon: "🚆"
+    icon_label: "Trem ou transporte rodoviário"
+    label: "Trem ou transfer"
+    detail: "Aswan → Luxor · alternativas em avaliação; comparar duração porta a porta, custo e conforto."
+    status: "Em avaliação"
+  - icon: "✈️"
+    icon_label: "Avião"
+    label: "Voo doméstico"
+    detail: "Luxor → Cairo · previsto no planejamento; operação e horários a confirmar."
+    status: "A confirmar"
 publication: "marked"
 region: "África"
 countries: ["Egito"]
