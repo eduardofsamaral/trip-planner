@@ -1,0 +1,15 @@
+{%- assign stay = include -%}
+<article class="stay-card">
+  <header class="stay-card__header">
+    <h5 class="stay-card__title">{{ stay.name | escape }}</h5>
+    <span class="stay-card__status">{{ stay.status | default: "Referência para triagem" | escape }}</span>
+  </header>
+  {%- if stay.area -%}<p class="stay-card__area">{{ stay.area | escape }}</p>{%- endif -%}
+  {%- if stay.fit -%}<p>{{ stay.fit | escape }}</p>{%- endif -%}
+  <dl class="stay-card__facts">
+    {%- if stay.price -%}<div><dt>Preço</dt><dd>{{ stay.price | escape }}</dd></div>{%- endif -%}
+    {%- if stay.privacy -%}<div><dt>Privacidade</dt><dd>{{ stay.privacy | escape }}</dd></div>{%- endif -%}
+    {%- if stay.conditions -%}<div><dt>Condições</dt><dd>{{ stay.conditions | escape }}</dd></div>{%- endif -%}
+  </dl>
+  {%- if stay.url -%}<p class="stay-card__source"><a href="{{ stay.url | escape }}" target="_blank" rel="noopener noreferrer">Consultar propriedade / fonte</a></p>{%- endif -%}
+</article>
