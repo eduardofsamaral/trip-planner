@@ -903,7 +903,15 @@ A decisão entre Garden City e Downtown deve ser feita pelo endereço exato. Se 
 
 ###### 7.2.4 Propriedades candidatas
 
-**Candidatos econômicos para triagem — não selecionados:** Museum Plaza, Up Town Hotel, Grand City Palace Hotel, Rotana Palace Suites e hotéis equivalentes no eixo Downtown/Tahrir. As listagens consultadas exibiam referências a partir de aproximadamente US$ 34–78/noite, mas não são cotações para 16–21/03/2027 e ainda exigem validar quarto duplo, banheiro privativo, ar-condicionado, impostos e avaliações recentes. Kempinski, Hilton Cairo Grand Nile Tower, Hilton Zamalek e Steigenberger El Tahrir podem permanecer como referências de localização e padrão de mercado, sem presunção de elegibilidade: só entram na shortlist compatível se a tarifa final do quarto, com impostos e taxas, ficar até US$ 200/noite. Sua eventual incompatibilidade de preço não altera a avaliação dos bairros onde estão. Garden City deixa de ser a região preferencial automática: Downtown/Tahrir passa à frente quando oferecer melhor conveniência cotidiana e custo total.
+**Triagem de propriedades — nenhuma selecionada.** Os cartões abaixo registram referências para investigação, não opções elegíveis nem disponibilidade para as datas do roteiro. A tarifa final precisa respeitar o teto de US$ 200/noite, com impostos e taxas, e os requisitos de quarto e banheiro privativos.
+
+{% include trip/stay-card.html name="Stay Inn Hotel Cairo" status="Referência para triagem" area="Gizé — fora da região principal" fit="Exemplo de tarifa publicada para março de 2027; comparar a localização com os deslocamentos frequentes ao Cairo central." price="US$ 525 / 5 noites em 16–21/03/2027 (referência publicada; total e taxas não validados)" privacy="Quarto e banheiro privativos a confirmar na unidade escolhida" conditions="Disponibilidade, impostos, ar-condicionado e avaliações recentes a confirmar" url="https://helloaxel.com/en/hotels/giza/stay-inn-hotel-cairo-hotel-1451464" %}
+
+{% include trip/stay-card.html name="Grand City Palace Hotel" status="Referência de mercado — não selecionada" area="Downtown / Tahrir" fit="Candidato a comparar pela localização central e acesso a serviços; conferir ruído, estado do edifício e micro-localização." price="Anúncios abaixo de US$ 80/noite em algumas datas; sem cotação para o bloco" privacy="Não confirmada para unidade/datas específicas" conditions="Total com taxas, climatização, cama e avaliações recentes pendentes" url="https://www.booking.com/threestars/landmark/eg/tahrir-square.html" %}
+
+{% include trip/stay-card.html name="Kempinski Nile Hotel Garden City" status="Referência territorial — não presumir elegibilidade" area="Garden City / Corniche" fit="Referência de padrão e localização; manter para comparação caso o preço final se enquadre no teto." price="Não cotado para as datas" privacy="A confirmar na categoria de quarto" conditions="Preço total, disponibilidade e requisitos eliminatórios pendentes" url="https://www.kempinski.com/en/nile-hotel/overview/hotel-information/location" %}
+
+Garden City, Downtown/Tahrir e Zamalek permanecem na comparação territorial. A escolha deve considerar o endereço exato, conveniência cotidiana e custo real de atravessar a cidade; não trocar de hotel entre os cinco dias iniciais.
 
 Para a noite final, manter como primeira hipótese o mesmo hotel da estadia inicial, desde que a tarifa de uma noite, o deslocamento ao aeroporto e a guarda de bagagem não tornem outra opção mais racional. Não criar uma troca de hotel no bloco inicial.
 
@@ -1171,7 +1179,15 @@ Abu Simbel permanece como excursão compartilhada organizada em avaliação, com
 
 ###### 7.3.3 Propriedades candidatas
 
-**Candidatos econômicos para triagem:** Keylany Hotel, Hapi Hotel, Aswan Nile Plaza/Aswan Nile Palace e outras propriedades centrais no eixo da Corniche/centro. Uma base de preços de mercado para dezembro/2026–março/2027 mostrava medianas aproximadas entre US$ 43 e US$ 63/noite para alguns desses nomes; são referências agregadas, não tarifas para 21–25/03/2027, e não comprovam categoria de quarto nem banheiro privativo. Obelisk Nile Hotel e Aswan Plaza (referências agregadas de cerca de US$ 147 e US$ 143/noite) passam a ficar abaixo do teto nominal de US$ 200, mas ainda exigem cotação para as datas exatas e validação de quarto, banheiro privativo, impostos e taxas. Guesthouses na Ilha Elefantina podem ser mais baratas, mas só entram se banheiro privativo, ar-condicionado e logística de barcos/saídas cedo forem comprovados.
+**Triagem de propriedades — nenhuma selecionada.** A região principal continua sendo a Corniche/centro da margem leste. As referências abaixo não confirmam disponibilidade para 21–25/03/2027 nem atendimento aos requisitos eliminatórios.
+
+{% include trip/stay-card.html name="Keylany Hotel" status="Referência econômica — não selecionada" area="Centro de Aswan" fit="Candidato para comparação por preço e posição urbana; validar percurso real até estação, souk e embarques." price="Referência agregada de mercado: cerca de US$ 43–63/noite para opções da faixa; não é tarifa individual confirmada" privacy="Banheiro privativo e categoria de quarto a confirmar" conditions="Ar-condicionado, cama, impostos, taxas e avaliações recentes pendentes" url="https://bedandmarket.com/en/market/aswan/prices-by-place" %}
+
+{% include trip/stay-card.html name="Obelisk Nile Hotel" status="Referência intermediária — não selecionada" area="Corniche / margem leste" fit="Referência de hotel na Corniche; comparar acesso a serviços e saída cedo para Abu Simbel." price="Referência agregada próxima de US$ 147/noite; sem cotação para as datas" privacy="A confirmar para a categoria e ocupação escolhidas" conditions="Impostos, taxas, disponibilidade e requisitos de conforto pendentes" url="https://obeliskhotels.com/" %}
+
+{% include trip/stay-card.html name="Basma Hotel Aswan" status="Referência territorial e de conforto — não presumir elegibilidade" area="Elevação ao sul do centro, perto do Museu Núbio" fit="Alternativa com vista do Nilo; avaliar dependência de táxi e conveniência cotidiana em comparação com a Corniche." price="Não cotado para as datas" privacy="A confirmar na categoria de quarto" conditions="Percurso porta a porta, total com taxas e logística de pick-up pendentes" url="https://egypttravel.com/aswan/where-to-stay/" %}
+
+Ilha Elefantina e aldeias núbias permanecem alternativas experienciais, mas não são a base preferencial para quatro noites devido à dependência de barco, bagagem e saídas muito cedo.
 
 Para Abu Simbel, pedir ao hotel confirmação por escrito do horário de pick-up, ponto de encontro, duração estimada, bagagem permitida e retorno. A conveniência do bairro não substitui a confirmação do operador.
 
@@ -1551,7 +1567,15 @@ Dendera e Abydos são alternativas em pesquisa, não incluídas no calendário-b
 
 ###### 7.4.3 Propriedades candidatas
 
-**Candidatos econômicos para triagem:** Lotus Luxor Hotel, Gaddis Hotel, Rezeiky Hotel & Camp, Oasis Hotel/City Hotel e Signature House Luxor, priorizando a margem leste central e o acesso a pé a restaurantes, estação e Templo de Luxor. Listagens recentes indicavam referências a partir de cerca de US$ 29–50/noite para algumas opções, mas sem comprovar tarifa para 25–28/03/2027 nem todos os requisitos. Aracan Eatabe e Steigenberger Nile Palace podem ser mantidos como referências comparativas; só serão opções elegíveis se o total final por noite, incluindo impostos e taxas, ficar até US$ 200. Hospedagens na margem oeste podem ser econômicas, mas não devem vencer apenas pelo preço se aumentarem a dependência de barcos/táxis e dificultarem o retorno noturno.
+**Triagem de propriedades — nenhuma selecionada.** Priorizar a margem leste central. As opções abaixo são referências para cotação, não tarifas ou disponibilidades confirmadas para 25–28/03/2027.
+
+{% include trip/stay-card.html name="Lotus Luxor Hotel" status="Referência econômica — não selecionada" area="Margem leste / Corniche" fit="Candidato para comparar pela localização central e proximidade de restaurantes e serviços." price="Listagens indicativas a partir de cerca de US$ 29–50/noite para algumas opções; sem cotação das datas" privacy="Categoria e banheiro privativo a confirmar" conditions="Total com impostos, ar-condicionado, cama, ruído e avaliações recentes pendentes" url="https://www.booking.com/budget/district/eg/luxor/eastbank.html" %}
+
+{% include trip/stay-card.html name="Signature House Luxor" status="Referência de unidade privativa — não selecionada" area="Luxor — endereço e percurso a validar" fit="Exemplo de quarto/apartamento anunciado para duas pessoas; comparar acesso real ao centro e estação." price="Tarifa promocional publicada, impostos excluídos; sem cotação para as datas" privacy="Anúncio indica banheiro privativo; confirmar na unidade reservada" conditions="Preço total, disponibilidade e cancelamento pendentes" url="https://www.booking.com/hotel/eg/signature-house-luxor.html" %}
+
+{% include trip/stay-card.html name="Aracan Eatabe Luxor" status="Referência de localização e padrão — não presumir elegibilidade" area="Margem leste / Corniche" fit="Referência para comparação de localização; só entra na shortlist se atender ao teto e aos requisitos." price="Não cotado para as datas; limite máximo US$ 200/noite com taxas" privacy="A confirmar na categoria de quarto" conditions="Total final, disponibilidade e avaliações recentes pendentes" url="https://www.karnak-group.com/en/destinations/luxor/hotels/aracan-eatabe-luxor-hotel" %}
+
+Steigenberger Nile Palace e demais propriedades na margem leste permanecem referências adicionais. A margem oeste continua alternativa secundária, pois exige travessia ou deslocamento rodoviário para templos, estação, restaurantes e serviços do centro.
 
 O deslocamento para a margem oeste deve ser planejado como excursão/transfer, com motorista ou operador definido, sem trocar de hospedagem. A margem oeste não deve ser tratada como caminhada simples desde a margem leste; incluir travessia, espera e retorno no cálculo.
 
@@ -1603,6 +1627,8 @@ Os mapas representam os grupos efetivamente considerados. São referências visu
 - [Aswan e Abu Simbel](https://www.google.com/maps/dir/?api=1&origin=Aswan%2C%20Egypt&destination=Abu%20Simbel%2C%20Egypt&travelmode=driving)
 
 ### 14. Transportes
+
+**Escopo transversal:** esta seção reúne voos internacionais, deslocamentos entre cidades-base, conexões e excursões/deslocamentos especiais. A mobilidade urbana de Cairo/Gizé, Aswan e Luxor está descrita dentro de cada cidade-base e não é repetida aqui.
 
 Esta seção reúne os deslocamentos da viagem, do voo internacional ao transporte local. Os tempos e as modalidades abaixo são referências de planejamento, não horários ou serviços confirmados. Custos específicos por trecho ainda precisam ser cotados para as datas escolhidas.
 
@@ -1766,10 +1792,6 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
   - Se os bilhetes forem separados, preservar a pernoite final no Cairo; não depender de conexão curta após excursão ou trem longo.
   - Confirmar aeroportos, franquia de bagagem e tempo de deslocamento até a hospedagem ou terminal internacional.
 </div>
-
-#### Transporte local por cidade-base
-
-Os detalhes de mobilidade estão junto às respectivas cidades-base.
 
 #### 4. Excursão e deslocamento especial
 

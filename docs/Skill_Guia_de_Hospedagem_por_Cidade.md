@@ -245,6 +245,28 @@ Verificar, conforme cidade e modalidade:
 
 Não afirmar que a propriedade é acessível apenas porque informa ter elevador ou acesso sem degraus; detalhar o que foi confirmado. Não usar generalizações sobre moradores ou grupos sociais.
 
+## 9.1 Apresentação em cards especializados
+
+Quando houver propriedades concretas suficientes para comparação, usar o componente reutilizável `trip/stay-card.html`. O card é próprio para hospedagem e não deve reutilizar artificialmente as fichas de atrações ou gastronomia.
+
+Contrato do componente:
+- **Nome da propriedade:** nome publicado, sem apelidos inventados.
+- **Estado:** referência para triagem, opção avaliada, recomendada, não selecionada ou reservada (somente após confirmação expressa).
+- **Região:** bairro/área em que a propriedade está localizada; não usar apenas o nome amplo da cidade.
+- **Adequação ao roteiro:** razão objetiva para considerar a localização e principal compromisso logístico.
+- **Preço:** total e período, quando cotados; se não houver datas, declarar “não cotado”. Não exibir preço de referência como tarifa garantida.
+- **Privacidade:** informar apenas o que a fonte confirma; caso contrário, “a confirmar”.
+- **Condições:** lacunas relevantes como impostos, taxas, ar-condicionado, cama, cancelamento, disponibilidade e avaliações.
+- **Fonte:** link direto para a propriedade ou fonte específica usada.
+
+Regras:
+1. Não criar card para preencher quantidade; incluir somente candidatos com alguma evidência útil.
+2. Não classificar como elegível enquanto preço total, unidade, quarto duplo, banheiro privativo e condições eliminatórias não forem validados.
+3. Diferenciar referência territorial/de mercado de opção compatível com orçamento.
+4. Não usar selo visual que sugira seleção, reserva ou confirmação sem evidência.
+5. Cards devem ter altura natural, ser responsivos, acessíveis e manter conteúdo legível sem depender apenas da cor.
+6. O card resume a comparação; não substitui a análise territorial, a fonte, as pendências ou a reconciliação orçamentária.
+
 ## 10. Shortlist e recomendação final
 
 Apresentar lista curta e comparável, normalmente de 3 a 5 opções quando houver oferta suficiente. Não atingir a quantidade à custa de requisitos essenciais.
@@ -331,3 +353,5 @@ Para disponibilidade, usar exclusivamente os estados da seção 7.1; para preço
 - **1.3 — 15/12/2026:** refinados os estados de disponibilidade, a ordem de seleção, a correspondência das datas com o calendário real e a reconciliação do orçamento por cidade-base.
 
 **Fim da Skill — Guia de Hospedagem por Cidade.**
+
+- **1.5 — 15/12/2026:** definido contrato do componente reutilizável `trip/stay-card.html` para propriedades de hospedagem, com estados explícitos, região, adequação ao roteiro, preço, privacidade, condições e fonte. Cards não equivalem a shortlist elegível nem a reserva.
