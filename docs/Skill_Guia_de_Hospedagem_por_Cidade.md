@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 1.6  
+**Versão:** 1.7  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -71,6 +71,17 @@ A etapa de hospedagem só pode ser considerada concluída quando houver **duas e
 - Não preencher campos ausentes com suposições. “Não confirmado” é preferível a inferir.
 - Cards são a camada de apresentação. A evidência e a comparação devem existir no conteúdo-fonte, com links específicos; o card não pode ocultar lacunas essenciais.
 - A conclusão deve separar: região recomendada, propriedades que passam nos requisitos eliminatórios, propriedades pendentes de confirmação e referências acima do teto. Se nenhuma passar, declarar que não há shortlist validada.
+
+## 3.2 Pendências documentais de hospedagem
+
+Uma exigência documental publicada por uma plataforma ou propriedade não deve ser generalizada automaticamente como lei ou regra aplicável a todos os hóspedes estrangeiros.
+
+- Separar explicitamente: exigência legal oficial, política declarada pela propriedade, condição informada por intermediário/plataforma e relato de hóspede. Identificar a fonte e a data.
+- Quando a exigência puder depender da nacionalidade ou da composição dos hóspedes, considerar apenas as nacionalidades/passaportes efetivamente informados pelo viajante; não presumir estado civil, relação entre hóspedes ou capacidade de apresentar documentos.
+- Solicitar confirmação escrita diretamente à propriedade sobre a aceitação dos hóspedes no mesmo quarto e os documentos exigidos no check-in. Uma informação genérica de plataforma não substitui essa confirmação.
+- Até a resposta, classificar a propriedade como **pendente de validação documental**, não como elegível nem como automaticamente proibida.
+- A pendência documental de uma propriedade não invalida a análise territorial. Prosseguir com bairros, micro-localização, serviços, caminhabilidade e logística sem alterar a região recomendada por causa de um hotel específico.
+- Se não houver confirmação suficiente, manter a propriedade fora da shortlist validada e registrar a pendência de forma visível, sem transformar sugestão em seleção ou reserva.
 
 ## 4. Análise de bairros e regiões
 
@@ -371,3 +382,4 @@ Para disponibilidade, usar exclusivamente os estados da seção 7.1; para preço
 - **1.5 — 15/12/2026:** definido contrato do componente reutilizável `trip/stay-card.html` para propriedades de hospedagem, com estados explícitos, região, adequação ao roteiro, preço, privacidade, condições e fonte. Cards não equivalem a shortlist elegível nem a reserva.
 
 - **1.6 — 15/12/2026:** explicitada a condição de conclusão: a revisão territorial dos bairros e a pesquisa comparativa de propriedades são entregas independentes e obrigatórias. Cards e ajustes visuais não substituem pesquisa, validação de endereço, privacidade, avaliações, preços e condições.
+- **1.7 — 15/12/2026:** incluído procedimento para exigências documentais de hospedagem: distinguir lei, política da propriedade e informação de intermediário; exigir confirmação escrita quando aplicável; manter a análise territorial independente de entraves de hotéis.
