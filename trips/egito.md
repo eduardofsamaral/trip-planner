@@ -53,12 +53,12 @@ trip_gallery:
     credit: "Mohamed abdelzaher · CC BY-SA 4.0"
     source: "https://commons.wikimedia.org/wiki/File:The_Philae_temple.jpg"
 trip_map:
-  description: "O percurso principal acompanha o Vale do Nilo de norte a sul. Cairo aparece novamente no retorno para conexão internacional."
-  sequence: ["Cairo/Gizé", "Luxor", "Aswan", "Cairo"]
+  description: "O percurso começa no Cairo, segue ao sul até Aswan e retorna ao norte por Luxor. Cairo aparece novamente no retorno para conexão internacional."
+  sequence: ["Cairo/Gizé", "Aswan", "Luxor", "Cairo"]
   route:
     - [29.9792, 31.1342]
-    - [25.6872, 32.6396]
     - [24.0889, 32.8998]
+    - [25.6872, 32.6396]
     - [29.9792, 31.1342]
   note: "Abu Simbel está indicado separadamente como experiência opcional; não integra a linha principal da rota."
   points:
@@ -237,15 +237,13 @@ Os tempos são estimativas por sentido, da hospedagem até a entrada/área de vi
 
 ### Aplicação ao calendário atual
 
-- **Dia 5 — Cairo/Gizé:** manter Saqqara + Mênfis como bate-volta de dia inteiro.
-- **Dia 9 — Luxor:** manter a margem oeste (Vale dos Reis, Hatshepsut e Colossos) como plano atual; Dendera não está incluída.
-- **Dia 12 — Aswan → Abu Simbel:** estudar deslocamento terrestre com pernoite em Abu Simbel como opção preferencial, desde que a saída, visita e hospedagem sejam compatíveis com o horário de entrada. A noite substitui uma noite de Aswan; não aumenta a duração total.
-- **Dia 13 — Abu Simbel → Aswan:** realizar a visita na janela mais adequada e retornar a Aswan por estrada ou voo confirmado. Não programar outra excursão neste dia; preservar margem para atrasos e para o voo Aswan–Cairo do dia seguinte.
-- **Alternativa sem pernoite:** voo de ida e volta no mesmo dia, somente se horários e transfers oferecerem tempo útil suficiente. Se nenhuma das opções preservar o fluxo, retirar Abu Simbel do calendário-base e mantê-lo como extensão opcional, sem comprometer o retorno a Cairo.
+- **Cairo/Gizé (primeira base):** manter Saqqara + Mênfis como bate-volta de dia inteiro, além das atrações do Cairo e de Gizé.
+- **Aswan (segunda base):** concentrar Philae, visitas locais e a avaliação da excursão organizada a Abu Simbel. A excursão compartilhada desde Aswan é a alternativa de interesse do usuário, mas duração, horário de saída, tempo no complexo e retorno precisam ser confirmados; a longa jornada rodoviária não deve ser tratada como passeio leve.
+- **Abu Simbel:** a pernoite terrestre permanece alternativa opcional, não aprovada. Se escolhida futuramente, substituir uma noite de Aswan e manter o retorno a essa base antes de seguir para Luxor. A opção aérea no mesmo dia depende de operação, transfers e tempo útil suficientes.
+- **Luxor (terceira base):** manter um dia para a margem leste (Karnak e Templo de Luxor) e outro para a margem oeste (Vale dos Reis, Hatshepsut e Colossos), com o terceiro dia como margem/visita complementar. Dendera não está incluída.
+- **Transfer Aswan → Luxor:** programar trem diurno ou transfer organizado, sem atração com horário rígido no dia de chegada. Edfu e Kom Ombo permanecem paradas opcionais de passagem, não visitas automaticamente incluídas.
+- **Retorno:** voar de Luxor para Cairo e manter a noite final de conexão antes do voo internacional.
 - **Dendera / Abydos:** opções adicionais em pesquisa, não acrescentadas às noites ou ao calendário-base.
-
-
-A sequência sugerida é Recife → Cairo/Gizé → Aswan → Luxor → Cairo (ou conexão internacional alternativa) → Recife. Comparar voo e trem entre Cairo e Luxor, e transporte aéreo/rodoviário entre Luxor e Aswan. Para Abu Simbel, considerar excursão organizada ou voo, verificando horários e condições locais. Não comprar conexões apertadas em bilhetes separados.
 
 ### Versão mais curta
 
@@ -832,7 +830,7 @@ Os mapas representam os grupos efetivamente considerados. São referências visu
 ### 14. Transportes internacionais e internos
 
 #### Transporte detalhado — aeroportos, cidades e atrações
-A combinação mais prática para este roteiro é usar **voo doméstico nos trechos longos Cairo–Aswan e Aswan–Cairo, trem ou transfer rodoviário entre Luxor e Aswan, e excursão/transfer organizado para Abu Simbel**. Os tempos abaixo são estimativas de planejamento, não horários confirmados; verificar operação, preço, segurança e disponibilidade para as datas escolhidas.
+A combinação mais prática para este roteiro é usar **voo doméstico nos trechos longos Cairo–Aswan e Luxor–Cairo, trem ou transfer rodoviário entre Aswan e Luxor, e excursão/transfer organizado para Abu Simbel**. Os tempos abaixo são estimativas de planejamento, não horários confirmados; verificar operação, preço, segurança e disponibilidade para as datas escolhidas.
 
 #### Recife (REC) → Cairo (CAI)
 
@@ -852,7 +850,7 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 
 | Modal | Tempo indicativo | Observações |
 |---|---:|---|
-| Voo doméstico | cerca de 1 h de voo, além de traslados e procedimentos aeroportuários | **Opção recomendada** para preservar tempo de visita. Comparar horários, bagagem e aeroportos. |
+| Voo doméstico direto | cerca de 1 h 20 min–1 h 30 min de voo, além de traslados e procedimentos aeroportuários | **Opção recomendada** para chegar a Aswan e organizar a excursão ao sul. Comparar horários, bagagem e aeroportos. |
 | Trem noturno / sleeper | aproximadamente 9,5–10,5 h | Pode poupar uma noite de hotel; confirmar cabine, operador, estação e política de venda para estrangeiros. |
 | Trem diurno | aproximadamente 9–11 h | Alternativa para quem prefere viajar de dia; conferir classe e duração do serviço específico. |
 | Ônibus | em geral 9–10 h ou mais | Pode ser econômico, mas tende a ser menos confortável e sujeito a variação de tempo. |
@@ -895,7 +893,7 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 
 | Modal | Tempo indicativo | Observações |
 |---|---:|---|
-| Voo doméstico | cerca de 1 h 20 min de voo, além de traslados e procedimentos | **Opção recomendada** para retornar ao Cairo e conectar com o voo internacional. |
+| Voo doméstico direto | cerca de 1 h–1 h 45 min de voo, além de traslados e procedimentos | **Opção recomendada** para retornar ao Cairo e conectar com o voo internacional. |
 | Trem noturno / sleeper | aproximadamente 12–13 h | Alternativa longa; considerar conforto e chegada após uma noite de viagem. |
 | Trem diurno ou ônibus | muitas horas | Usar apenas se o preço/experiência justificar o tempo adicional. |
 
