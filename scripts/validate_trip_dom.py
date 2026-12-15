@@ -9,15 +9,15 @@ SITE = ROOT / "_site"
 EXPECTED = {
     "cairo-gize-title": [
         "Perfil e logística", "Transporte local", "Atrações",
-        "Gastronomia", "Bairros e hospedagem", "Bate-voltas e excursões",
+        "Gastronomia", "Bairros e hospedagem", "Bate-voltas e excursões desde Cairo/Gizé",
     ],
     "aswan-title": [
         "Perfil e logística", "Transporte local", "Atrações",
-        "Gastronomia", "Bairros e hospedagem", "Bate-voltas e excursões",
+        "Gastronomia", "Bairros e hospedagem", "Bate-voltas e excursões desde Aswan",
     ],
     "luxor-title": [
         "Perfil e logística", "Transporte local", "Atrações",
-        "Gastronomia", "Bairros e hospedagem", "Bate-voltas e excursões",
+        "Gastronomia", "Bairros e hospedagem", "Bate-voltas e excursões desde Luxor",
     ],
     "cairo-connection-title": ["Função e logística", "Hospedagem"],
 }
