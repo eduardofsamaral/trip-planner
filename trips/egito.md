@@ -281,6 +281,7 @@ Gizé é a grande necrópole real da IV Dinastia. O conjunto reúne as pirâmide
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Na abertura</strong><small>Preferir manhã cedo; março–início de abril tende a ser mais ameno que o verão</small></div>
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 700</strong><small>Adulto estrangeiro; acesso geral ao planalto. Quéops: + EGP 1.000 (opcional)</small></div>
 </div>
+  <div class="experience-card__stat experience-card__stat--hours"><div class="experience-card__stat-heading"><span>Funcionamento</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Diariamente · 08h–16h*</strong><small>*Divergência oficial; última entrada não informada</small></div>
 
 <div class="experience-card__details">
   <section class="experience-card__detail"><h6>O que observar</h6>
@@ -338,6 +339,7 @@ O museu organiza objetos e narrativas de longa duração e ajuda a contextualiza
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Caminhada extensa</strong><small>Galerias e escadaria monumental; pausas ajudam a dosar o percurso</small></div>
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 1.830</strong><small>Referência registrada desde 01/11/2026; reconfirmar no checkout oficial</small></div>
 </div>
+  <div class="experience-card__stat experience-card__stat--hours"><div class="experience-card__stat-heading"><span>Funcionamento</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Varia por dia · 08h30–22h</strong><small>Galerias fecham às 18h ou 21h; última entrada 1h antes</small></div>
 
 <div class="experience-card__details">
     <section class="experience-card__detail"><h6>O que observar</h6>
@@ -392,6 +394,7 @@ A pirâmide escalonada de Djoser, associada ao arquiteto Imhotep, marca etapa de
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Exigente</strong><small>Sítios dispersos e exposição ao sol; motorista/guia facilita a sequência</small></div>
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 1.400</strong><small>Bilhete all-inclusive de Saqqara; Mênfis pode exigir bilhete separado</small></div>
 </div>
+  <div class="experience-card__stat experience-card__stat--hours"><div class="experience-card__stat-heading"><span>Funcionamento</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Saqqara · diariamente 08h–16h</strong><small>Mênfis: horário específico não confirmado</small></div>
 
 <div class="experience-card__details">
     <section class="experience-card__detail"><h6>O que observar</h6>
@@ -445,6 +448,7 @@ A Cidadela foi núcleo de poder e defesa do Cairo por séculos; a Mesquita de Mu
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado (estimativa)</strong><small>Pátios, edifícios e circulação a pé; confirmar acessos internos</small></div>
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 550</strong><small>Tarifa estrangeiro na tabela ministerial consultada; conferir inclusões</small></div>
 </div>
+  <div class="experience-card__stat experience-card__stat--hours"><div class="experience-card__stat-heading"><span>Funcionamento</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Cidadela · diariamente 08h–17h</strong><small>Monumentos do Cairo histórico têm horários próprios</small></div>
 
 <div class="experience-card__details">
     <section class="experience-card__detail"><h6>O que observar</h6>
@@ -496,6 +500,7 @@ Karnak foi grande centro de culto de Amon e recebeu ampliações sucessivas ao l
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Exigente</strong><small>Caminhada extensa em área aberta e piso irregular</small></div>
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Outubro–março</strong><small>Preferir início da manhã; tardes de abril a setembro são menos favoráveis</small></div>
 </div>
+  <div class="experience-card__stat experience-card__stat--hours"><div class="experience-card__stat-heading"><span>Funcionamento</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Diariamente · 06h–17h</strong><small>Última entrada não informada</small></div>
 
 <div class="experience-card__details">
     <section class="experience-card__detail"><h6>O que observar</h6>
@@ -548,6 +553,7 @@ Dedicado principalmente à tríade tebana, foi ligado a cerimônias régias e à
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>1–2 h</strong><small>Visita ao templo; operação noturna depende do dia</small></div>
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado (estimativa)</strong><small>Percurso a pé por pátios e colunatas</small></div>
 </div>
+  <div class="experience-card__stat experience-card__stat--hours"><div class="experience-card__stat-heading"><span>Funcionamento</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Diariamente · 07h–20h</strong><small>Última entrada não informada</small></div>
 
 <div class="experience-card__details">
     <section class="experience-card__detail"><h6>O que observar</h6>
@@ -602,6 +608,7 @@ O Vale dos Reis foi necrópole de faraós do Novo Reino; tumbas escavadas na roc
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Exigente</strong><small>Terreno irregular, rampas, escadas e exposição solar</small></div>
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Outubro–março</strong><small>Saída cedo; abril avançado e verão são menos confortáveis</small></div>
 </div>
+  <div class="experience-card__stat experience-card__stat--hours"><div class="experience-card__stat-heading"><span>Funcionamento</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Diariamente · 06h–17h</strong><small>Última entrada não informada</small></div>
 
 <div class="experience-card__details">
     <section class="experience-card__detail"><h6>O que observar</h6>
@@ -654,6 +661,7 @@ Além do valor religioso do culto de Ísis, Philae é exemplo importante de coop
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado</strong><small>Barco obrigatório, escadas, embarcadouro e piso irregular</small></div>
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Outubro–março</strong><small>Preferir manhã ou fim da tarde</small></div>
 </div>
+  <div class="experience-card__stat experience-card__stat--hours"><div class="experience-card__stat-heading"><span>Funcionamento</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Diariamente · 07h–16h</strong><small>Barco tem operação e retorno próprios</small></div>
 
 <div class="experience-card__details">
     <section class="experience-card__detail"><h6>O que observar</h6>
@@ -704,6 +712,7 @@ Os templos foram construídos no reinado de Ramsés II e dedicados a divindades 
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>1h30–2 h</strong><small>Tempo no sítio; não inclui o deslocamento desde Aswan</small></div>
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado (estimativa)</strong><small>Percurso no complexo; estrada longa não incluída neste indicador</small></div>
 </div>
+  <div class="experience-card__stat experience-card__stat--hours"><div class="experience-card__stat-heading"><span>Funcionamento</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Diariamente · 06h–17h</strong><small>Última entrada não informada</small></div>
 
 <div class="experience-card__details">
     <section class="experience-card__detail"><h6>O que observar</h6>
@@ -962,7 +971,10 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   detail2_title="Antes de ir"
   detail2_text="Telefone listado: +20 2 2577 5935. Horários divergem entre diretórios (07h–01h e 09h–00h); pagamento por cartão aparece em uma listagem, mas não foi confirmado pelo restaurante. Confirmar horário, preço, forma de pagamento e acessibilidade diretamente. <a href='https://restaurantguru.com/Abou-Tarek-Cairo'>Restaurant Guru</a> · <a href='https://holiplo.com/pt/cairo/p/abou-tarek'>Holiplo</a>."
   links="<a href='https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304'>Endereço e perfil comercial</a> · <a href='https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/'>História do restaurante</a> · <a href='https://viajar.elperiodico.com/planes/mejores-restaurantes-egipto-vistas-guiza'>Fotografia editorial mais recente para consulta</a> — não incorporada por licença não identificada."
-%}
+
+  fact3_icon="/assets/icons/clock.svg"
+  fact3_label="Funcionamento"
+  fact3_value="Diariamente · 07h–01h* — *Horários divergentes entre diretórios; confirmar"%}
 
 {% include trip/food-card.html
   type="restaurant"
@@ -982,7 +994,10 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   detail2_title="Antes de ir"
   detail2_text="Endereço listado: 90 Mohamed Farid Street, El Manshiya, Luxor. Telefone: +20 95 235 9752. <strong>Funcionamento:</strong> diariamente 11h–00h segundo Tripadvisor e Waze; um guia local indica fechamento às 23h em outra listagem. Considerar 11h como abertura indicada e 23h–00h como fechamento variável, sem confirmação direta; ligar antes de ir. <a href='https://www.tripadvisor.com/Restaurant_Review-g294205-d1223558-Reviews-Sofra_Restaurant_Cafe-Luxor_Nile_River_Valley.html'>Tripadvisor — horários listados</a> · <a href='https://www.waze.com/live-map/directions/eg/luxor-governorate/sofra-restaurant-and-cafe?to=place.ChIJWWnJ58wVSRQRCeDEsneqVas'>Waze — horário e telefone</a>. Restaurant Guru lista faixa geral de EGP 200–600 por pessoa. Outra fonte estima EGP 300–600, portanto usar apenas como referência secundária, não orçamento confirmado. Pagamento e acessibilidade precisam de confirmação direta. <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — endereço, telefone e horário</a> · <a href='https://www.bookingmentor.com/sofra-restaurant-cafe'>BookingMentor — relato de menu e preços</a>."
   links="<a href='https://www.instahop.com/hops/sofra/'>Consultar imagem externa da entrada</a> — não incorporada por licença não identificada."
-%}
+
+  fact3_icon="/assets/icons/clock.svg"
+  fact3_label="Funcionamento"
+  fact3_value="Diariamente · 11h–00h* — *Fechamento indicado varia entre 23h e 00h"%}
 
 {% include trip/food-card.html
   type="restaurant"
@@ -1002,7 +1017,10 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   detail2_title="Antes de ir"
   detail2_text="Telefone listado: +20 11 1554 3346. <strong>Funcionamento:</strong> não há horário semanal confiável confirmado. As fontes consultadas divergem: Restaurant Guru lista 24 horas todos os dias; Open Travel Guide diz que os horários não são publicados, com funcionamento diário e fechamento por volta da meia-noite nos fins de semana; Tripadvisor exibe informação semanal inconsistente. Não tratar 24 horas como garantido: ligar ou consultar a página oficial/social antes de atravessar para a ilha. <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan'>Restaurant Guru — horários listados</a> · <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide — horário não publicado</a> · <a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Tripadvisor — listagem divergente</a>. Preços secundários variam de EGP 180–320 a EGP 200–400 por pessoa; tratar como faixa indicativa, não confirmada. Um diretório informa cartões aceitos, mas confirmar diretamente. Verificar a última balsa pública antes de jantar na ilha. <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide</a> · <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan'>Restaurant Guru — horário, faixa e contato</a> · <a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Tripadvisor — endereço e telefone listados</a>."
   links="<a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Consultar galeria externa</a> — não incorporada por direitos de reutilização não identificados."
-%}
+
+  fact3_icon="/assets/icons/clock.svg"
+  fact3_label="Funcionamento"
+  fact3_value="Não confirmado — Fontes divergem; confirmar antes de atravessar à ilha"%}
 
 **Política visual e factual:** foi possível incorporar uma fotografia de arquivo licenciada do Abou Tarek (2007), identificada como histórica e não como fachada atual. Para Sofra e Nubian Dreams, as fotografias encontradas em diretórios, redes sociais e plataformas de avaliação não foram reproduzidas porque a licença não estava claramente aberta; links de consulta não equivalem a autorização. Fotografias de pratos não são usadas como prova de que um restaurante específico oferece aquele item.
 
