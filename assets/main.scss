@@ -576,7 +576,7 @@ img { border-radius: 12px; }
   margin-top: .85rem;
 }
 .trip-base {
-  width: min(100%, 620px);
+  width: min(100%, 480px);
   min-width: 0;
   padding: 1rem;
   border: 1px solid var(--atlas-line);
@@ -585,7 +585,7 @@ img { border-radius: 12px; }
 }
 .trip-transfer {
   display: flex;
-  width: min(100%, 620px);
+  width: min(100%, 480px);
   min-width: 0;
   flex-direction: column;
   align-items: center;
@@ -637,7 +637,7 @@ img { border-radius: 12px; }
   .trip-gallery__item { min-height: 150px; }
   .trip-facts__grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
   .trip-bases { gap: .35rem; }
-  .trip-base, .trip-transfer { width: min(100%, 620px); }
+  .trip-base, .trip-transfer { width: min(100%, 480px); }
   .trip-transfer__detail { max-width: 20ch; }
 }
 @media (max-width: 520px) {
