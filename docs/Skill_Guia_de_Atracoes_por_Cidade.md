@@ -6,7 +6,7 @@ permalink: /metodo/atracoes/
 
 # Skill — Guia de Atrações por Cidade
 
-**Versão:** 1.3  
+**Versão:** 1.4  
 **Finalidade:** pesquisar, selecionar, classificar e documentar atrações culturais, históricas, arquitetônicas, naturais e de lazer de qualquer cidade, com informação prática verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma Skill de planejamento de viagens. Não pressupõe que exista uma viagem, roteiro ou reserva.
@@ -116,6 +116,69 @@ Se a atração tiver duas ou mais imagens relevantes, usar uma galeria compacta 
 
 ### 4.2 Composição visual obrigatória do card de atração
 
+<badge>CONTRATO OBRIGATÓRIO — SEM EXCEÇÕES EDITORIAIS</badge>
+
+A ficha descrita nesta seção é o único modelo permitido para cards de atrações em roteiros, guias e publicações. O exemplo de referência é a ficha **“Planalto de Gizé e Esfinge”**: toda atração deve reproduzir sua hierarquia, sequência e componentes. Não basta usar cores, bordas ou classes CSS semelhantes. Não entregar fichas simplificadas, listas estilizadas, cards de restaurante ou blocos de texto como substitutos.
+
+**Estrutura obrigatória, nesta ordem:**
+
+1. `article.experience-card.experience-card--feature` como contêiner único da atração.
+2. `header.experience-card__header` com título da atração e `experience-card__priority` com uma classificação curta e padronizada: **Imperdível**, **Recomendada** ou **Complementar**. Se a inclusão no roteiro for condicional, registrar a condição em texto próprio no corpo do card, nunca dentro do rótulo de prioridade.
+3. Uma fotografia protagonista em `figure.experience-card__photo.experience-card__photo--wide`, com `img` e `figcaption` contendo crédito, licença e link para a origem. Quando houver duas ou mais imagens realmente úteis, substituir apenas esse bloco por `experience-card__gallery` no padrão protagonista + miniaturas clicáveis definido nesta Skill; não omitir imagem nem crédito.
+4. `div.experience-card__intro` com descrição em largura integral e chamada `experience-card__lead` iniciada por **O essencial**.
+5. `div.experience-card__stats` com exatamente quatro indicadores, sempre nesta ordem e com estes rótulos: **Duração estimada**, **Esforço físico**, **Quando visitar**, **Ingresso**. Cada indicador deve usar `experience-card__stat`, cabeçalho `experience-card__stat-heading`, ícone contextual de 24 × 24 px, valor em destaque e nota explicativa. Não remover, fundir, trocar ou reordenar indicadores. Quando não houver dado confiável, usar “A confirmar”, “A reconfirmar” ou “Não encontrado” e explicar na nota.
+6. `div.experience-card__details` com os detalhamentos pertinentes, cada um em `section.experience-card__detail`, com título `h6` e conteúdo completo. Os blocos devem ocupar a largura integral e permanecer em coluna única, inclusive em desktop. Usar os blocos adequados à atração, sem omitir dados relevantes.
+
+**Regras de conformidade:**
+- Todas as atrações selecionadas devem usar o mesmo esqueleto e as mesmas classes estruturais do modelo de referência. Variações são permitidas apenas no conteúdo, na quantidade de blocos de detalhamento e no uso da galeria quando houver múltiplas fotografias.
+- A prioridade do card não é o estado da viagem. Não usar frases, justificativas ou condições longas dentro do selo de prioridade.
+- A falta de informação nunca autoriza remover um indicador ou bloco estrutural; preencher com o fallback explícito.
+- Não substituir a ficha por tabela, lista, acordeão, cartão resumido ou HTML ad hoc. Tabelas podem existir apenas como complemento comparativo.
+- Não colocar indicadores em uma grade com estilos diferentes, nem destacar preço com cor ou aparência exclusiva.
+- A galeria de múltiplas imagens é a única variação autorizada no bloco fotográfico; deve respeitar o padrão protagonista + miniaturas e os créditos individuais.
+- Não criar uma classe nova ou estrutura paralela sem atualizar esta Skill e validar a implementação compartilhada.
+
+**Modelo mínimo de referência (estrutura, não conteúdo factual):**
+
+```html
+<article class="experience-card experience-card--feature" markdown="1">
+  <header class="experience-card__header">
+    <h5>Nome da atração</h5>
+    <span class="experience-card__priority">Imperdível</span>
+  </header>
+  <figure class="experience-card__photo experience-card__photo--wide">
+    <img src="URL_VALIDADA" alt="Descrição objetiva da imagem" loading="lazy">
+    <figcaption>Foto: autor · licença — <a href="URL_ORIGEM">origem</a>.</figcaption>
+  </figure>
+  <div class="experience-card__intro">
+    <p>Descrição factual da atração.</p>
+    <p class="experience-card__lead"><strong>O essencial:</strong> principal razão para visitar.</p>
+  </div>
+  <div class="experience-card__stats" aria-label="Resumo da visita">
+    <!-- Exatamente quatro .experience-card__stat, na ordem obrigatória. -->
+  </div>
+  <div class="experience-card__details">
+    <section class="experience-card__detail">
+      <h6>O que observar</h6>
+      <p>Detalhes úteis e verificados.</p>
+    </section>
+  </div>
+</article>
+```
+
+**Gate de validação — obrigatório antes de concluir qualquer roteiro:**
+- [ ] Cada atração tem exatamente um `article.experience-card.experience-card--feature`.
+- [ ] Cabeçalho, prioridade curta, fotografia/galeria, introdução e chamada “O essencial” estão presentes e na ordem correta.
+- [ ] Existem exatamente quatro indicadores, com os quatro rótulos e ícones previstos, na ordem obrigatória.
+- [ ] Cada indicador tem valor e nota; lacunas usam fallback explícito.
+- [ ] Detalhamentos estão dentro de `experience-card__details`, em cards de largura integral e coluna única.
+- [ ] Créditos, licenças, links de origem e textos alternativos das imagens estão presentes.
+- [ ] Não há modelo visual alternativo ou card simplificado.
+- [ ] A página publicada foi conferida visualmente; o código-fonte sozinho não comprova conformidade.
+
+Se qualquer item falhar, a entrega está **incompleta**. Corrigir a ficha e repetir a validação; não registrar como concluída nem aplicar o padrão a outros roteiros até resolver as falhas.
+
+
 Cada atração deve seguir o contrato visual do Padrão Visual Compartilhado:
 
 - Cabeçalho com nome e prioridade.
@@ -220,6 +283,7 @@ Descrever acessibilidade com precisão: acessibilidade do edifício não garante
 
 ---
 
+- **1.4 — 15/12/2026:** tornado obrigatório e exclusivo o modelo de card exemplificado por “Planalto de Gizé e Esfinge”, com esqueleto, ordem, quatro indicadores fixos, detalhamentos em coluna única e gate de validação que impede entregas incompletas.
 - **1.3 — 14/12/2026:** adicionada regra de galeria protagonista + miniaturas clicáveis para atrações com duas ou mais imagens, com crédito/licença individual e comportamento responsivo.
 - **1.2 — 14/12/2026:** estabelecido padrão visual obrigatório dos cards de atração, com fotografia antes da descrição integral, quatro indicadores com ícones contextuais de 24 px e detalhamento em cards de largura total em coluna única; incluídos fallbacks explícitos para esforço, sazonalidade e tarifa não confirmados.
 
