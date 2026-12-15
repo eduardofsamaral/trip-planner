@@ -6,7 +6,7 @@ permalink: /metodo/atracoes/
 
 # Skill — Guia de Atrações por Cidade
 
-**Versão:** 2.2  
+**Versão:** 2.3  
 **Finalidade:** pesquisar, selecionar, classificar e documentar atrações culturais, históricas, arquitetônicas, naturais e de lazer de qualquer cidade, com informação prática verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma Skill de planejamento de viagens. Não pressupõe que exista uma viagem, roteiro ou reserva.
@@ -166,12 +166,12 @@ Não criar níveis adicionais por padrão. “Opcional”, “condicional”, �
 
 **Diferenciação visual dos selos**
 
-Os três rótulos devem ser visualmente distinguíveis por cor, mantendo o mesmo formato, tamanho, tipografia e posição:
-- **Imperdível:** terracota/argila escura, com texto claro — destaque mais forte.
-- **Recomendada:** azul-petróleo, com texto claro — destaque intermediário.
-- **Complementar:** cinza ardósia, com texto claro — destaque discreto.
+Os três rótulos devem ser visualmente distinguíveis por cor, mas integrados à linguagem clara e discreta da página. Manter o mesmo formato, tamanho, tipografia e posição, usando cápsulas com fundo suave, texto escuro colorido e borda fina:
+- **Imperdível:** fundo terracota muito claro (`#F3E8E2`), texto terracota escuro (`#8F4937`) e borda discreta (`#E4C9BD`) — destaque mais forte, sem fundo saturado.
+- **Recomendada:** fundo azul-petróleo muito claro (`#E8F0EF`), texto azul-petróleo escuro (`#286477`) e borda discreta (`#C8D9D7`) — destaque intermediário.
+- **Complementar:** fundo cinza ardósia claro (`#EFEEE9`), texto ardósia escuro (`#626D70`) e borda discreta (`#D8D7CF`) — destaque discreto.
 
-A cor nunca deve ser o único meio de comunicar a classificação: o texto do selo permanece sempre visível. Garantir contraste acessível, inclusive em modo de alto contraste. Não usar vermelho/verde como código de aprovação ou risco.
+Não usar fundos sólidos/saturados nem texto branco nesses selos. Não aplicar sombra, relevo ou aparência de botão. A cápsula deve permanecer secundária ao título e à imagem, com contraste suficiente para leitura. A cor nunca deve ser o único meio de comunicar a classificação: o texto do selo permanece sempre visível. Garantir contraste acessível, inclusive em modo de alto contraste. Não usar vermelho/verde como código de aprovação ou risco.
 
 **Regras de conteúdo e apresentação**
 - Não exibir seções sem conteúdo relevante, vazias, com placeholders ou criadas apenas para preencher o card.
