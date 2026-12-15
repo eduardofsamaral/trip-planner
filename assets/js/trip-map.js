@@ -18,9 +18,9 @@
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
   }).addTo(map);
 
-  const route = points.filter(point => !point.optional);
+  const route = config.route || points.filter(point => !point.optional).map(point => [point.lat, point.lon]);
   if (route.length > 1) {
-    L.polyline(route.map(point => [point.lat, point.lon]), {
+    L.polyline(route, {
       color: "#37685b",
       weight: 4,
       opacity: 0.82
