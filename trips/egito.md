@@ -367,7 +367,7 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 
 - A rota começa no Cairo, segue diretamente a Aswan para a etapa sul e retorna pelo Vale do Nilo até Luxor; o voo Luxor–Cairo encerra o circuito doméstico. A ordem posiciona Aswan e a excursão compartilhada a Abu Simbel antes da etapa arqueológica de Luxor. O retorno a Cairo continua justificado pela conectividade internacional.
 - Evitar idas e vindas intermediárias; concentrar Cairo na estadia inicial e na noite final de conexão.
-- **Abu Simbel:** não é parada obrigatória da rota-base. A excursão compartilhada organizada desde Aswan é o formato de referência; a pernoite terrestre é alternativa opcional e a opção aérea depende de operação e custo comprovados.
+- **Abu Simbel:** não é parada obrigatória da rota-base. A excursão compartilhada organizada desde Aswan é o formato de referência; a chegada a Aswan em 01/03 ocorre após o Festival Solar de Abu Simbel (22/02), evitando concentrar a estadia na data do evento; a pernoite terrestre é alternativa opcional e a opção aérea depende de operação e custo comprovados.
 - Alexandria, Mar Vermelho, Sinai e outros destinos não fazem parte desta versão e não devem ser acrescentados sem reavaliar duração e escopo.
 
 #### Configuração de duração
@@ -379,13 +379,13 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 
 #### 7.1 Distribuição de noites e estratégia de permanência
 
-| Base / bloco | Noites | Estratégia |
-|---|---:|---|
-| Cairo/Gizé — estadia inicial | 5 | Uma única hospedagem para o conjunto de Gizé/GEM, Saqqara e Cairo histórico; escolher uma região de compromisso, não trocar de hotel entre polos. |
-| Aswan | 4 | Uma única hospedagem no centro/Corniche, prática para embarques, estação, serviços e excursão compartilhada a Abu Simbel. |
-| Luxor | 3 | Uma única hospedagem na margem leste central; visitar a margem oeste em excursão/transfer organizado, sem mudar de hotel. |
-| Cairo — noite final de conexão | 1 | Bloco independente. Preferir a mesma propriedade da estadia inicial se logística, preço e guarda-bagagem forem convenientes; caso contrário, escolher hospedagem compatível com o voo internacional. |
-| **Total do cenário de referência** | **13** | **16 dias porta a porta; duas pessoas.** |
+| Base / bloco | Datas de hospedagem | Noites | Estratégia |
+|---|---|---:|---|
+| Cairo/Gizé — estadia inicial | 24/02–01/03 | 5 | Uma única hospedagem para o conjunto de Gizé/GEM, Saqqara e Cairo histórico; escolher uma região de compromisso, não trocar de hotel entre polos. |
+| Aswan | 01–05/03 | 4 | Uma única hospedagem no centro/Corniche, prática para embarques, estação, serviços e excursão compartilhada a Abu Simbel. |
+| Luxor | 05–08/03 | 3 | Uma única hospedagem na margem leste central; visitar a margem oeste em excursão/transfer organizado, sem mudar de hotel. |
+| Cairo — noite final de conexão | 08–09/03 | 1 | Bloco independente. Preferir a mesma propriedade da estadia inicial se logística, preço e guarda-bagagem forem convenientes; caso contrário, escolher hospedagem compatível com o voo internacional. |
+| **Total do cenário de referência** | **24/02–09/03** | **13** | **16 dias porta a porta; duas pessoas.** |
 
 **Variante com pernoite em Abu Simbel (não aprovada):** substituir uma das quatro noites de Aswan por uma noite em Abu Simbel, mantendo 13 noites. Essa variante exige pesquisa própria de unidade, transfer, alimentação, disponibilidade e custo, e não integra o roteiro nem o orçamento-base.
 
@@ -942,7 +942,7 @@ Fontes consultadas em 15/12/2026: [Lonely Planet — bairros de Cairo](https://w
 
 **Leitura comparativa:** Tahrir Plaza Suites e Grand City Palace são os primeiros a cotar pela localização e possibilidade de caber no teto; Steigenberger é a comparação de padrão em Downtown. Novotel e Hilton Zamalek testam se a conveniência e o conforto de Zamalek compensam o deslocamento e o preço. Kempinski permanece apenas como referência de Garden City. Nenhum passou ainda por validação da unidade/datas e preço total; portanto, não há shortlist elegível confirmada.
 
-Para a noite final de conexão, cotar separadamente 1 noite e comparar o mesmo hotel com uma opção próxima do aeroporto. Não assumir que repetir a hospedagem inicial seja automaticamente melhor.
+Para a noite final de conexão (08–09/03/2027), cotar separadamente 1 noite e comparar o mesmo hotel com uma opção próxima do aeroporto. Como o voo internacional de retorno está previsto para 09/03, data que pode coincidir com o Eid al-Fitr, confirmar a operação do hotel, transfer e aeroporto; não assumir que repetir a hospedagem inicial seja automaticamente melhor.
 
 
 #### Transporte local
