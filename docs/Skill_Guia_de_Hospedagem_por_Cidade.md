@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 1.4  
+**Versão:** 1.5  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -57,6 +57,20 @@ Pesquisar, conforme a oferta local:
 12. Comparar alternativas equivalentes e produzir shortlist priorizada, com motivos e ressalvas.
 13. Registrar lacunas, divergências e pontos que exigem confirmação direta.
 14. Revalidar informações variáveis antes da reserva.
+
+## 3.1 Entrega obrigatória: revisão territorial e shortlist verificável
+
+A etapa de hospedagem só pode ser considerada concluída quando houver **duas entregas distintas e completas**: (a) comparação territorial dos bairros/regiões à luz do roteiro; (b) pesquisa e comparação de propriedades concretas dentro das regiões avaliadas. Criar cards, atualizar CSS, trocar nomes ou inserir links não substitui nenhuma dessas entregas.
+
+- Reavaliar explicitamente a recomendação territorial anterior; não presumir que ela continua correta apenas porque já consta no documento.
+- Comparar pelo menos a região principal e alternativas relevantes, identificando polos do roteiro, serviços cotidianos, caminhabilidade, deslocamentos porta a porta e compromissos.
+- Pesquisar propriedades em mais de uma região quando houver alternativas territoriais distintas. Não concentrar toda a pesquisa no primeiro bairro recomendado.
+- Para cada propriedade, registrar endereço/localização suficientemente precisa, modalidade, avaliação e volume de avaliações com plataforma/data, tipo de unidade, privacidade, camas, climatização, preço e condições quando encontrados, acesso e ressalvas.
+- Se datas futuras ainda não permitirem cotação confiável, apresentar referências de mercado identificadas como tais e não como shortlist elegível; pesquisar ao menos a propriedade e a região em fontes independentes.
+- Não substituir uma lista anterior de propriedades por uma seleção menor sem explicar quais foram retiradas, por quê e se continuam relevantes como referências territoriais.
+- Não preencher campos ausentes com suposições. “Não confirmado” é preferível a inferir.
+- Cards são a camada de apresentação. A evidência e a comparação devem existir no conteúdo-fonte, com links específicos; o card não pode ocultar lacunas essenciais.
+- A conclusão deve separar: região recomendada, propriedades que passam nos requisitos eliminatórios, propriedades pendentes de confirmação e referências acima do teto. Se nenhuma passar, declarar que não há shortlist validada.
 
 ## 4. Análise de bairros e regiões
 
@@ -355,3 +369,5 @@ Para disponibilidade, usar exclusivamente os estados da seção 7.1; para preço
 **Fim da Skill — Guia de Hospedagem por Cidade.**
 
 - **1.5 — 15/12/2026:** definido contrato do componente reutilizável `trip/stay-card.html` para propriedades de hospedagem, com estados explícitos, região, adequação ao roteiro, preço, privacidade, condições e fonte. Cards não equivalem a shortlist elegível nem a reserva.
+
+- **1.5 — 15/12/2026:** explicitada a condição de conclusão: a revisão territorial dos bairros e a pesquisa comparativa de propriedades são entregas independentes e obrigatórias. Cards e ajustes visuais não substituem pesquisa, validação de endereço, privacidade, avaliações, preços e condições.
