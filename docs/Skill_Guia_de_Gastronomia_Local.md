@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 2.0  
+**Versão:** 2.1  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -309,3 +309,12 @@ O padrão compartilhado de indicadores e títulos de detalhamento aplica-se igua
 - Manter as fontes, telefones, divergências e recomendações de confirmação no painel de detalhes “Antes de ir”; o indicador não substitui essa explicação.
 - Os três indicadores (especialidade, localização e funcionamento) devem ocupar três colunas iguais em telas largas e reorganizar-se sem sobreposição em telas menores.
 - Não adicionar horário de funcionamento aos cards de pratos/bebidas: essa informação pertence à ficha do estabelecimento, não ao alimento em abstrato.
+
+
+### Tags de estabelecimentos: identidade visual compartilhada
+
+- As tags dos cards de restaurantes devem pertencer à mesma família visual das tags de pratos e atrações: formato de cápsula (border-radius de 999px), padding, tipografia, peso, espaçamento entre letras, altura de linha e sombra equivalentes.
+- A tag de restaurante comunica a natureza da evidência sobre a oferta (por exemplo, “Oferta associada” ou “Culinária egípcia indicada”), não prioridade editorial nem funcionamento. Não reutilizar as cores de prioridade “Imperdível”, “Recomendada” e “Complementar” para sugerir uma classificação que não foi atribuída.
+- Usar a variante semântica `tag_style="evidence"`, com paleta própria discreta e contraste legível, mantendo a mesma geometria e presença visual das demais tags. A variante antiga `status` pode permanecer por compatibilidade, mas novos cards devem usar `evidence` para a indicação de oferta.
+- A redação da tag deve refletir a evidência disponível. “Oferta associada” e “Culinária indicada” não significam que o menu atual foi confirmado; essa ressalva permanece detalhada no corpo da ficha.
+- Aplicar a regra de forma consistente em todos os estabelecimentos, sem alterar o conteúdo factual, as fontes ou o estado de confirmação do menu.
