@@ -1378,7 +1378,28 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
 
 <div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h4>Cairo → Aswan</h4><span class="transport-card__subtitle">Deslocamento para o Alto Egito</span></div><span class="transport-card__status">Preferencial: voo</span></div>
-undefined
+  <div class="transport-options" role="list" aria-label="Alternativas de transporte entre Cairo e Aswan">
+    <article class="transport-option transport-option--preferred" role="listitem">
+      <div class="transport-option__top"><strong>Voo doméstico direto</strong><span class="transport-option__tag">Preferencial</span></div>
+      <div class="transport-option__duration">1h20–1h30 de voo</div>
+      <p>Comparar horários, bagagem, aeroportos e tempo porta a porta, incluindo traslados e procedimentos.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Trem noturno / sleeper</strong></div>
+      <div class="transport-option__duration">9,5–10,5 h</div>
+      <p>Pode poupar uma noite de hotel; considerar cabine, conforto, estação e política de venda.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Trem diurno</strong></div>
+      <div class="transport-option__duration">9–11 h</div>
+      <p>Alternativa para quem prefere viajar durante o dia; conferir serviço e classe.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Ônibus</strong></div>
+      <div class="transport-option__duration">Em geral 9–10 h ou mais</div>
+      <p>Pode ser econômico, mas tende a ser menos confortável e sujeito a variações.</p>
+    </article>
+  </div>
 
   **Pontos de atenção**
   - Para o trem, consultar a Egyptian National Railways (ENR) e confirmar a regra de compra para passaporte estrangeiro. O serviço sleeper também pode ser consultado com a Abela Trains.
@@ -1388,23 +1409,51 @@ undefined
 
 <div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚆</span><div><h4>Aswan → Luxor</h4><span class="transport-card__subtitle">Deslocamento entre bases do Alto Egito</span></div><span class="transport-card__status transport-card__status--review">Em avaliação</span></div>
-  | Modalidade | Tempo indicativo | Avaliação prática |
-  |---|---:|---|
-  | Trem diurno | 3–4 h | Boa opção independente; verificar horário, classe, estação e política de venda. |
-  | Transfer privado | 3–4 h de estrada, sem paradas longas | Flexível; pode incluir Edfu e Kom Ombo se contratados previamente. |
-  | Cruzeiro pelo Nilo | Normalmente 3–4 noites | Experiência de viagem, não apenas transporte; confirmar embarque, itinerário, noites, refeições, excursões e taxas. |
-  | Voo | Disponibilidade limitada e variável | Considerar apenas se houver voo direto conveniente; comparar tempo total porta a porta. |
+  <div class="transport-options" role="list" aria-label="Alternativas de transporte entre Aswan e Luxor">
+    <article class="transport-option transport-option--preferred" role="listitem">
+      <div class="transport-option__top"><strong>Trem diurno</strong><span class="transport-option__tag">Preferencial</span></div>
+      <div class="transport-option__duration">3–4 h</div>
+      <p>Boa opção independente; verificar horário, classe, estação e política de venda.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Transfer privado</strong></div>
+      <div class="transport-option__duration">3–4 h de estrada, sem paradas longas</div>
+      <p>Flexível; pode incluir Edfu e Kom Ombo se contratados previamente.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Cruzeiro pelo Nilo</strong></div>
+      <div class="transport-option__duration">Normalmente 3–4 noites</div>
+      <p>Experiência de viagem, não apenas transporte; confirmar embarque, itinerário, noites, refeições, excursões e taxas.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Voo</strong></div>
+      <div class="transport-option__duration">Disponibilidade limitada e variável</div>
+      <p>Considerar apenas se houver voo direto conveniente; comparar tempo total porta a porta.</p>
+    </article>
+  </div>
 
   **Recomendação de planejamento:** para uma viagem independente, o trem diurno tende a ser a alternativa mais simples. Se Edfu e Kom Ombo forem incluídos no caminho, avaliar transfer com paradas contratadas ou cruzeiro que contemple os templos. Não presumir operação diária do cruzeiro nem disponibilidade nas duas direções.
 </div>
 
 <div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h4>Luxor → Cairo</h4><span class="transport-card__subtitle">Retorno e conexão internacional</span></div><span class="transport-card__status">Preferencial: voo</span></div>
-  | Modalidade | Tempo indicativo | Avaliação prática |
-  |---|---:|---|
-  | Voo doméstico direto | 1–1h45 de voo, além dos traslados e procedimentos | Preferencial para retornar ao Cairo e preservar a margem antes do voo internacional. |
-  | Trem noturno / sleeper | 12–13 h | Alternativa longa; considerar conforto e chegada após uma noite de viagem. |
-  | Trem diurno ou ônibus | Muitas horas | Considerar apenas se preço ou experiência justificar o tempo adicional. |
+  <div class="transport-options" role="list" aria-label="Alternativas de transporte entre Luxor e Cairo">
+    <article class="transport-option transport-option--preferred" role="listitem">
+      <div class="transport-option__top"><strong>Voo doméstico direto</strong><span class="transport-option__tag">Preferencial</span></div>
+      <div class="transport-option__duration">1–1h45 de voo</div>
+      <p>Preferencial para retornar ao Cairo e preservar a margem antes do voo internacional; considerar também traslados e procedimentos.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Trem noturno / sleeper</strong></div>
+      <div class="transport-option__duration">12–13 h</div>
+      <p>Alternativa longa; considerar conforto e chegada após uma noite de viagem.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Trem diurno ou ônibus</strong></div>
+      <div class="transport-option__duration">Muitas horas</div>
+      <p>Considerar apenas se preço ou experiência justificar o tempo adicional.</p>
+    </article>
+  </div>
 
   - Priorizar voo com margem confortável antes do voo internacional.
   - Se os bilhetes forem separados, preservar a pernoite final no Cairo; não depender de conexão curta após excursão ou trem longo.
