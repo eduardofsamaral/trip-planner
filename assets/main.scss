@@ -160,13 +160,13 @@ img { border-radius: 12px; }
 .experience-card__header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: .55rem; padding-bottom: .85rem; border-bottom: 1px solid var(--atlas-line); }
 .experience-card__header h5 { margin: 0; font-size: clamp(1.65rem, 3vw, 2.2rem); letter-spacing: -.025em; }
 .experience-card__priority {
-  flex: 0 0 auto; padding: .48rem .9rem; border: 1px solid transparent;
-  border-radius: 999px; color: #fff; box-shadow: 0 3px 10px rgba(25,35,30,.12);
-  font-size: .78rem; font-weight: 800; letter-spacing: .045em;
+  flex: 0 0 auto; padding: .42rem .78rem; border: 1px solid;
+  border-radius: 999px; color: #626d70; background: #efeee9; border-color: #d8d7cf;
+  box-shadow: none; font-size: .76rem; font-weight: 700; letter-spacing: .025em;
 }
-.experience-card__priority--must-see { background: #8f4937; border-color: #713727; }
-.experience-card__priority--recommended { background: #286477; border-color: #1d4d5c; }
-.experience-card__priority--complementary { background: #626d70; border-color: #4d585b; }
+.experience-card__priority--must-see { color: #8f4937; background: #f3e8e2; border-color: #e4c9bd; }
+.experience-card__priority--recommended { color: #286477; background: #e8f0ef; border-color: #c8d9d7; }
+.experience-card__priority--complementary { color: #626d70; background: #efeee9; border-color: #d8d7cf; }
 
 /* Galeria de imagens das fichas de atração */
 .experience-card__gallery {
@@ -666,12 +666,12 @@ img { border-radius: 12px; }
 .food-card__header { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-bottom: .85rem; }
 .food-card__header h5 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.35rem, 2.4vw, 1.75rem); line-height: 1.2; }
 .food-card__eyebrow { margin: 0 0 .35rem; color: var(--atlas-muted); font-size: .68rem; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
-.food-card__tag { flex: 0 0 auto; padding: .48rem .9rem; border: 1px solid transparent; border-radius: 999px; color: #fff; box-shadow: 0 3px 10px rgba(25,35,30,.12); font-size: .78rem; font-weight: 800; letter-spacing: .045em; line-height: 1.35; }
-.food-card__tag--must-see { background: #8f4937; border-color: #713727; }
-.food-card__tag--recommended { background: #286477; border-color: #1d4d5c; }
-.food-card__tag--complementary { background: #626d70; border-color: #4d585b; }
+.food-card__tag { flex: 0 0 auto; padding: .42rem .78rem; border: 1px solid; border-radius: 999px; color: #626d70; background: #efeee9; border-color: #d8d7cf; box-shadow: none; font-size: .76rem; font-weight: 700; letter-spacing: .025em; line-height: 1.35; }
+.food-card__tag--must-see { color: #8f4937; background: #f3e8e2; border-color: #e4c9bd; }
+.food-card__tag--recommended { color: #286477; background: #e8f0ef; border-color: #c8d9d7; }
+.food-card__tag--complementary { color: #626d70; background: #efeee9; border-color: #d8d7cf; }
 .food-card__tag--evidence { border-color: #cbd8cb; background: #eef3ed; color: #426252; box-shadow: none; }
-.food-card__tag--status { padding: .48rem .9rem; border-color: #cbdcda; background: #edf4f2; color: #42645d; box-shadow: 0 3px 10px rgba(25,35,30,.12); font-size: .78rem; }
+.food-card__tag--status { padding: .42rem .78rem; border-color: #cbdcda; background: #edf4f2; color: #42645d; box-shadow: none; font-size: .76rem; }
 .food-card__photo { margin: 0 0 1rem; overflow: hidden; border-radius: 12px; background: var(--atlas-soft); }
 .food-card__photo img { display: block; width: 100%; max-height: 390px; object-fit: cover; border-radius: 0; }
 .food-card__photo figcaption { padding: .55rem .75rem .65rem; color: var(--atlas-muted); font-size: .72rem; line-height: 1.45; }
