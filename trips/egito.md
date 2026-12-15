@@ -363,11 +363,15 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 
 **Variante com pernoite em Abu Simbel (não aprovada):** substituir uma das quatro noites de Aswan por uma noite em Abu Simbel, mantendo 13 noites. Essa variante exige pesquisa própria de unidade, transfer, alimentação, disponibilidade e custo, e não integra o roteiro nem o orçamento-base.
 
-Premissas eliminatórias: quarto duplo de uso exclusivo, banheiro privativo dentro da unidade, climatização adequada ao período, configuração de camas confirmada e condições compatíveis com uma estadia confortável. Dormitórios e banheiros compartilhados ficam excluídos. Nenhuma propriedade está selecionada ou reservada.
-
 #### 7.2 Cairo/Gizé — cinco noites iniciais e uma noite final
 
+##### 7.2.1 Perfil da base e logística
+
+**Perfil:** seis noites distribuídas em dois blocos (cinco no início e uma no retorno), para combinar Cairo central, museus e deslocamentos a Gizé/Saqqara. Manter uma única hospedagem durante o bloco inicial; a noite final é uma conexão independente e só deve repetir a propriedade se preço, guarda-bagagem e acesso ao aeroporto forem convenientes.
+
 **Recomendação territorial para pesquisa: Garden City, no eixo entre a Corniche e a borda sul de Tahrir, com endereço próximo a restaurantes, mercados, farmácias e transporte.** É a região de compromisso mais coerente com cinco noites que combinam Cairo central, museus e deslocamentos para Gizé/Saqqara. A escolha não deve recair automaticamente sobre um hotel isolado na Corniche: conferir se há alimentação e serviços cotidianos acessíveis a pé nas ruas imediatamente próximas.
+
+##### 7.2.2 Bairros e regiões
 
 | Região | Adequação ao roteiro | Conveniência cotidiana e acesso | Compromissos |
 |---|---|---|---|
@@ -376,15 +380,25 @@ Premissas eliminatórias: quarto duplo de uso exclusivo, banheiro privativo dent
 | **Zamalek — alternativa de conforto cotidiano** | Boa para restaurantes e noites mais tranquilas; acesso ao centro por pontes e carro, com variação por horário. | Boa oferta de cafés, restaurantes, mercados e comércio de bairro; caminhabilidade relativamente melhor em trechos residenciais. | Pontes e congestionamento podem alongar deslocamentos para Tahrir, Cairo histórico, Gizé e Saqqara. Selecionar endereço com saída prática da ilha, não apenas vista do Nilo. |
 | **Gizé / entorno do GEM — não recomendada como base única nesta versão** | Muito conveniente para Planalto de Gizé e GEM. | Serviços próximos dependem do quarteirão e do tipo de hotel; alguns estabelecimentos funcionam como destinos isolados. | Aumenta os deslocamentos para Cairo histórico, Tahrir e museus centrais. A proximidade das pirâmides não compensa automaticamente a perda de conveniência para o conjunto dos cinco dias. |
 
+##### 7.2.3 Síntese territorial
+
 A decisão entre Garden City e Downtown deve ser feita pelo endereço exato. Se uma hospedagem em Garden City ficar isolada de restaurantes e comércio, um endereço bem localizado em Downtown pode cumprir melhor a regra de conveniência cotidiana. Zamalek permanece alternativa real, especialmente se a qualidade do entorno e a oferta de refeições forem superiores, mas o custo de cruzar as pontes precisa entrar na comparação.
 
-**Candidatos econômicos para triagem — não selecionados:** Museum Plaza, Up Town Hotel, Grand City Palace Hotel, Rotana Palace Suites e hotéis equivalentes no eixo Downtown/Tahrir. As listagens consultadas exibiam referências a partir de aproximadamente US$ 34–78/noite, mas não são cotações para 16–21/03/2027 e ainda exigem validar quarto duplo, banheiro privativo, ar-condicionado, impostos e avaliações recentes. O Kempinski, Hilton Cairo Grand Nile Tower e Hilton Zamalek deixam de ser prioridades por provável incompatibilidade com o teto econômico; Steigenberger El Tahrir permanece apenas como comparação se aparecer tarifa final dentro do limite. Garden City deixa de ser a região preferencial automática: Downtown/Tahrir passa à frente quando oferecer melhor conveniência cotidiana e custo total.
+##### 7.2.4 Propriedades candidatas
+
+**Candidatos econômicos para triagem — não selecionados:** Museum Plaza, Up Town Hotel, Grand City Palace Hotel, Rotana Palace Suites e hotéis equivalentes no eixo Downtown/Tahrir. As listagens consultadas exibiam referências a partir de aproximadamente US$ 34–78/noite, mas não são cotações para 16–21/03/2027 e ainda exigem validar quarto duplo, banheiro privativo, ar-condicionado, impostos e avaliações recentes. Kempinski, Hilton Cairo Grand Nile Tower, Hilton Zamalek e Steigenberger El Tahrir podem permanecer como referências de localização e padrão de mercado, sem presunção de elegibilidade: só entram na shortlist compatível se a tarifa final do quarto, com impostos e taxas, ficar até US$ 200/noite. Sua eventual incompatibilidade de preço não altera a avaliação dos bairros onde estão. Garden City deixa de ser a região preferencial automática: Downtown/Tahrir passa à frente quando oferecer melhor conveniência cotidiana e custo total.
 
 Para a noite final, manter como primeira hipótese o mesmo hotel da estadia inicial, desde que a tarifa de uma noite, o deslocamento ao aeroporto e a guarda de bagagem não tornem outra opção mais racional. Não criar uma troca de hotel no bloco inicial.
 
 #### 7.3 Aswan — quatro noites
 
+##### 7.3.1 Perfil da base e logística
+
+**Perfil:** quatro noites em uma única base para organizar a visita a Philae e a excursão compartilhada a Abu Simbel, além de embarques, transfers e deslocamentos ferroviários/aéreos. A logística de saída cedo torna importante a confirmação do pick-up e do acesso do hotel.
+
 **Recomendação territorial: centro de Aswan e Corniche, preferencialmente no trecho com acesso caminhável ao mercado/ruas comerciais e conexão simples com estação, embarques e transfers.** A prioridade é combinar conveniência diária com a logística da excursão a Abu Simbel e das visitas a Philae.
+
+##### 7.3.2 Bairros e regiões
 
 | Região | Adequação ao roteiro | Conveniência cotidiana e acesso | Compromissos |
 |---|---|---|---|
@@ -392,13 +406,21 @@ Para a noite final, manter como primeira hipótese o mesmo hotel da estadia inic
 | **Entorno do mercado e centro comercial — alternativa preferencial dentro da mesma zona** | Boa para refeições, compras e deslocamentos cotidianos; pode ser mais funcional que uma propriedade isolada na margem. | Maior proximidade de lojas, farmácias, restaurantes e serviços do dia a dia. | Ruas movimentadas, ruído e calçadas/ circulação com bagagem podem ser menos confortáveis; avaliar a rua exata e o acesso do veículo. |
 | **Ilha Elefantina — alternativa experiencial, não base principal** | Interessante para atmosfera núbia e paisagem do Nilo; pode funcionar para visita ou refeição, sem exigir hospedagem na ilha. | Serviços mais limitados e dependência de barco para chegar à margem principal. | Horários de travessia, bagagem, retorno noturno, saída cedo para Abu Simbel e conexão com estação/aeroporto reduzem a praticidade para quatro noites. |
 
-**Candidatos econômicos para triagem:** Keylany Hotel, Hapi Hotel, Aswan Nile Plaza/Aswan Nile Palace e outras propriedades centrais no eixo da Corniche/centro. Uma base de preços de mercado para dezembro/2026–março/2027 mostrava medianas aproximadas entre US$ 43 e US$ 63/noite para alguns desses nomes; são referências agregadas, não tarifas para 21–25/03/2027, e não comprovam categoria de quarto nem banheiro privativo. Obelisk Nile Hotel e Aswan Plaza deixam de ser prioridades porque as referências agregadas encontradas (cerca de US$ 147 e US$ 143/noite, respectivamente) ultrapassam o teto; só reconsiderar se houver promoção ou quarto final dentro do limite. Guesthouses na Ilha Elefantina podem ser mais baratas, mas só entram se banheiro privativo, ar-condicionado e logística de barcos/saídas cedo forem comprovados.
+##### 7.3.3 Propriedades candidatas
+
+**Candidatos econômicos para triagem:** Keylany Hotel, Hapi Hotel, Aswan Nile Plaza/Aswan Nile Palace e outras propriedades centrais no eixo da Corniche/centro. Uma base de preços de mercado para dezembro/2026–março/2027 mostrava medianas aproximadas entre US$ 43 e US$ 63/noite para alguns desses nomes; são referências agregadas, não tarifas para 21–25/03/2027, e não comprovam categoria de quarto nem banheiro privativo. Obelisk Nile Hotel e Aswan Plaza (referências agregadas de cerca de US$ 147 e US$ 143/noite) passam a ficar abaixo do teto nominal de US$ 200, mas ainda exigem cotação para as datas exatas e validação de quarto, banheiro privativo, impostos e taxas. Guesthouses na Ilha Elefantina podem ser mais baratas, mas só entram se banheiro privativo, ar-condicionado e logística de barcos/saídas cedo forem comprovados.
 
 Para Abu Simbel, pedir ao hotel confirmação por escrito do horário de pick-up, ponto de encontro, duração estimada, bagagem permitida e retorno. A conveniência do bairro não substitui a confirmação do operador.
 
 #### 7.4 Luxor — três noites
 
+##### 7.4.1 Perfil da base e logística
+
+**Perfil:** três noites em uma única base, com visitas distribuídas entre as margens leste e oeste e deslocamento posterior para a próxima etapa. A margem oeste deve ser tratada como excursão/transfer, não como extensão caminhável da margem leste.
+
 **Recomendação territorial: margem leste central, no eixo entre a Corniche, o Templo de Luxor e a estação ferroviária.** Para uma permanência curta que combina os templos da margem leste, um dia inteiro na margem oeste e saída posterior, essa região oferece o melhor equilíbrio entre alimentação, comércio, serviços, estação e acesso ao transporte.
+
+##### 7.4.2 Bairros e regiões
 
 | Região | Adequação ao roteiro | Conveniência cotidiana e acesso | Compromissos |
 |---|---|---|---|
@@ -406,13 +428,21 @@ Para Abu Simbel, pedir ao hotel confirmação por escrito do horário de pick-up
 | **Área de Karnak na margem leste — alternativa** | Reduz o percurso ao complexo de Karnak e pode facilitar saída cedo para o norte da cidade. | Hotéis maiores e serviços próprios podem compensar a distância do centro, mas isso precisa ser verificado propriedade por propriedade. | Menor conveniência a pé para estação, Templo de Luxor, mercado e restaurantes do centro; maior dependência de táxi/transfer para noites e refeições. |
 | **Margem oeste — alternativa secundária, não preferencial nesta estadia** | Próxima ao Vale dos Reis, Hatshepsut e outros sítios da necrópole; favorece saída cedo e ambiente mais rural. | Comércio e restaurantes existem, mas são mais dispersos e a oferta cotidiana é menor que no centro da margem leste. | Exige travessia do Nilo ou percurso rodoviário para Templo de Luxor, estação, restaurantes e serviços do centro. Para três noites e roteiro misto, o ganho de proximidade dos túmulos não compensa a perda de conveniência geral. |
 
-**Candidatos econômicos para triagem:** Lotus Luxor Hotel, Gaddis Hotel, Rezeiky Hotel & Camp, Oasis Hotel/City Hotel e Signature House Luxor, priorizando a margem leste central e o acesso a pé a restaurantes, estação e Templo de Luxor. Listagens recentes indicavam referências a partir de cerca de US$ 29–50/noite para algumas opções, mas sem comprovar tarifa para 25–28/03/2027 nem todos os requisitos. Aracan Eatabe só permanece se a tarifa final ficar abaixo do teto; Steigenberger Nile Palace deixa de ser prioridade. Hospedagens na margem oeste podem ser econômicas, mas não devem vencer apenas pelo preço se aumentarem a dependência de barcos/táxis e dificultarem o retorno noturno.
+##### 7.4.3 Propriedades candidatas
+
+**Candidatos econômicos para triagem:** Lotus Luxor Hotel, Gaddis Hotel, Rezeiky Hotel & Camp, Oasis Hotel/City Hotel e Signature House Luxor, priorizando a margem leste central e o acesso a pé a restaurantes, estação e Templo de Luxor. Listagens recentes indicavam referências a partir de cerca de US$ 29–50/noite para algumas opções, mas sem comprovar tarifa para 25–28/03/2027 nem todos os requisitos. Aracan Eatabe e Steigenberger Nile Palace podem ser mantidos como referências comparativas; só serão opções elegíveis se o total final por noite, incluindo impostos e taxas, ficar até US$ 200. Hospedagens na margem oeste podem ser econômicas, mas não devem vencer apenas pelo preço se aumentarem a dependência de barcos/táxis e dificultarem o retorno noturno.
 
 O deslocamento para a margem oeste deve ser planejado como excursão/transfer, com motorista ou operador definido, sem trocar de hospedagem. A margem oeste não deve ser tratada como caminhada simples desde a margem leste; incluir travessia, espera e retorno no cálculo.
 
-#### 7.5 Comparação de propriedades e requisitos de cotação
+#### 7.5 Comparação final e estratégia de hospedagem
 
-Os nomes acima formam uma **lista de triagem econômica**, não uma shortlist final. A prioridade aprovada nesta revisão é limitar a hospedagem a **US$ 100 por noite por quarto para duas pessoas, já incluindo impostos e taxas**, sem flexibilizar os requisitos eliminatórios. Para as 13 noites, o teto agregado é **US$ 1.300**: Cairo inicial (5 noites) até US$ 500; Aswan (4) até US$ 400; Luxor (3) até US$ 300; Cairo final (1) até US$ 100. Buscar tarifas-base preferencialmente até US$ 85–87/noite para absorver impostos e taxas, mas comparar sempre o total final. Nenhuma disponibilidade ou tarifa contínua para todos os blocos foi confirmada nesta atualização.
+##### 7.5.1 Comparação global e distribuição do orçamento
+
+Os nomes acima formam uma **lista de triagem econômica**, não uma shortlist final. A prioridade aprovada nesta revisão é limitar a hospedagem a **US$ 200 por noite por quarto para duas pessoas, já incluindo impostos e taxas**, sem flexibilizar os requisitos eliminatórios. Para as 13 noites, o teto agregado é **US$ 2.600**: Cairo inicial (5 noites) até US$ 1.000; Aswan (4) até US$ 800; Luxor (3) até US$ 600; Cairo final (1) até US$ 200. Buscar tarifas-base preferencialmente até US$ 170–175/noite para absorver impostos e taxas, mas comparar sempre o total final. Nenhuma disponibilidade ou tarifa contínua para todos os blocos foi confirmada nesta atualização.
+
+##### 7.5.2 Requisitos eliminatórios e validação das propriedades
+
+Premissas eliminatórias: quarto duplo de uso exclusivo, banheiro privativo dentro da unidade, climatização adequada ao período, configuração de camas confirmada e condições compatíveis com uma estadia confortável. Dormitórios e banheiros compartilhados ficam excluídos. Nenhuma propriedade está selecionada ou reservada.
 
 Antes de classificar qualquer propriedade como recomendada, registrar para a mesma combinação de datas e ocupação:
 - entrada e saída reais por bloco: Cairo inicial (5 noites), Aswan (4), Luxor (3) e Cairo final (1); duas pessoas, uma unidade;
@@ -424,11 +454,13 @@ Antes de classificar qualquer propriedade como recomendada, registrar para a mes
 - caminhabilidade, iluminação, travessias, retorno à noite e funcionamento dos serviços nos horários prováveis;
 - disponibilidade apresentada ou confirmada no fluxo de reserva, sem concluir reserva.
 
-**Reconciliação orçamentária:** o novo teto de hospedagem é uma meta de planejamento, não cotação confirmada. A faixa global de R$ 37.200–54.000 permanece provisória e ainda não foi recalculada com o teto de US$ 1.300; revisar o orçamento completo após fechar tarifas reais e câmbio. Se não houver opções adequadas dentro do limite, ampliar a pesquisa por bairros e propriedades antes de propor exceção. Não reduzir privacidade, banheiro privativo, climatização, segurança prática ou conveniência cotidiana para encaixar artificialmente a faixa.
+##### 7.5.3 Reconciliação orçamentária e pendências
+
+**Reconciliação orçamentária:** o teto de hospedagem de US$ 2.600 é uma provisão máxima de planejamento, não cotação confirmada. A faixa global de R$ 37.200–54.000 permanece provisória e ainda não foi recalculada com essa nova provisão; revisar o orçamento completo após fechar tarifas reais e câmbio. Se não houver opções adequadas dentro do limite, ampliar a pesquisa por propriedades na mesma região e áreas adjacentes antes de propor mudança de bairro ou exceção. Não reduzir privacidade, banheiro privativo, climatização, segurança prática ou conveniência cotidiana para encaixar artificialmente a faixa.
 
 **Triagem tarifária econômica consultada em 15/12/2026 — referências indicativas, não cotações confirmadas para as datas do roteiro:**
 - Cairo/Downtown: [Booking.com — hotéis econômicos em Downtown](https://www.booking.com/budget/district/eg/cairo/downtown.html), com referências a partir de US$ 48,66–87,98 para algumas propriedades; [hotéis 3 estrelas perto de Tahrir](https://www.booking.com/threestars/landmark/eg/tahrir-square.html), com Grand City Palace, City Stars, Karma Cairo e Royal Town em faixas publicadas inferiores a US$ 80 em parte da oferta; [rotas e hotéis econômicos próximos à AUC/Tahrir](https://www.booking.com/budget/landmark/eg/auc-tahrir-square.html). Valores variam por data e tipo de quarto.
-- Cairo/Gizé: [Stay Inn Hotel Cairo — calendário de preços de março/2027](https://helloaxel.com/en/hotels/giza/stay-inn-hotel-cairo-hotel-1451464), que mostrava US$ 525 para 16–21/03 (média de US$ 105/noite), acima do teto e em localização que não substitui automaticamente Downtown/Tahrir.
+- Cairo/Gizé: [Stay Inn Hotel Cairo — calendário de preços de março/2027](https://helloaxel.com/en/hotels/giza/stay-inn-hotel-cairo-hotel-1451464), que mostrava US$ 525 para 16–21/03 (média de US$ 105/noite, antes da validação de impostos e condições); essa referência fica abaixo do novo teto nominal, mas não confirma o total final nem torna a localização automaticamente preferível a Downtown/Tahrir.
 - Aswan: [Bed&Market — preços por propriedade, dezembro/2026–março/2027](https://bedandmarket.com/en/market/aswan/prices-by-place), com referências agregadas de US$ 43 para Keylany, US$ 63 para Hapi, US$ 45 para Aswan Nile Plaza, US$ 143 para Aswan Plaza e US$ 147 para Obelisk; não são tarifas das datas exatas nem confirmação de banheiro privativo.
 - Luxor: [Booking.com — hotéis econômicos na margem leste](https://www.booking.com/budget/district/eg/luxor/eastbank.html), [hotéis econômicos em Luxor](https://www.booking.com/budget/city/eg/luxor.html) e [Vio — filtro de banheiro privativo na margem leste](https://www.vio.com/p/831649/en/egypt/luxor/east-bank/f/private-bathroom). Referências publicadas incluem Lotus Luxor, Gaddis, Rezeiky, Oasis/City Hotel e Aracan Eatabe; confirmar categoria e total com impostos.
 - [Signature House Luxor — exemplo de tarifa publicada](https://www.booking.com/hotel/eg/signature-house-luxor.html), com quarto/apartamento para duas pessoas e banheiro privativo, mas tarifa promocional e impostos excluídos; não confirma disponibilidade para as datas do roteiro.
@@ -1882,7 +1914,9 @@ Pendências e decisões: a consolidar. Sugestões e alternativas não constituem
 
 #### Histórico de alterações
 
-- **15/12/2026 — prioridade econômica de hospedagem:** adotado teto de US$ 100/noite por quarto para duas pessoas, incluindo impostos e taxas, com teto agregado de US$ 1.300 para as 13 noites (Cairo inicial US$ 500; Aswan US$ 400; Luxor US$ 300; Cairo final US$ 100). A pesquisa passa a priorizar Downtown/Tahrir em Cairo e opções econômicas centrais em Aswan e na margem leste de Luxor. Kempinski, Hilton e demais opções de padrão superior deixam de ser prioridades; nomes econômicos são apenas candidatos para triagem, não seleções. Foram adicionadas referências tarifárias públicas consultadas em 15/12/2026, explicitamente não tratadas como cotações confirmadas para todas as datas. Requisitos de quarto duplo exclusivo, banheiro privativo, climatização, segurança prática e conveniência cotidiana permanecem eliminatórios. Rota, noites e orçamento global de R$ 37.200–54.000 não foram alterados; o orçamento global deverá ser recalculado após confirmação das tarifas. Nenhuma hospedagem foi escolhida ou reservada.
+- **15/12/2026 — correção do teto e distinção territorial:** elevado o limite de hospedagem para US$ 200/noite por quarto para duas pessoas, incluindo impostos e taxas, com teto agregado de US$ 2.600 para 13 noites. Formalizado que bairros adequados continuam na análise mesmo quando as propriedades encontradas excedem o teto; hotéis acima do limite permanecem apenas como referências, não como opções elegíveis.
+- **15/12/2026 — reorganização editorial da seção de hospedagem:** estruturada cada cidade-base na sequência perfil/logística, bairros/regiões e propriedades candidatas; criada subseção final de comparação global, requisitos eliminatórios e reconciliação orçamentária. Preservados rota, 13 noites e estado não selecionado/não reservado.
+- **15/12/2026 — prioridade econômica inicial de hospedagem (substituída):** havia sido adotado teto de US$ 100/noite e provisão de US$ 1.300; decisão substituída em 15/12/2026 pelo teto de US$ 200/noite e provisão de US$ 2.600. A pesquisa inicial havia priorizado opções econômicas, mas propriedades e bairros permanecem sujeitos à nova comparação. Nenhuma hospedagem foi escolhida ou reservada.
 
 - **14/12/2026 — reorganização da rota, calendário e orçamento:** adotada a sequência Recife (REC) → Cairo/Gizé → Aswan → Luxor → Cairo → Recife (REC). Distribuição de 16 dias e 13 noites: Cairo/Gizé 5, Aswan 4, Luxor 3 e Cairo final 1. Abu Simbel aparece no calendário como excursão compartilhada organizada desde Aswan, seguida por um dia livre/margem. A estimativa de R$ 37.200–54.000 foi reavaliada para essa logística e inclui provisão para o passeio; pernoite permanece opcional e não aprovada.
 - **13/12/2026 — adequação à Skill v1.33:** reorganizadas as seções na sequência obrigatória de 20 tópicos e quatro blocos; criada visão rápida, sumário e índice local; adicionada galeria inicial de quatro fotografias com licenças CC verificadas; separadas as atrações por cidade/região da classificação de acesso A–E; criada seção independente de gastronomia, pratos regionais e fichas de restaurantes; fotos de restaurantes não foram reproduzidas quando a licença era incerta, mantendo links de consulta e justificativa. O comparativo sazonal completo foi movido para o orçamento detalhado (viagem elegível pelo painel: 9/10 critérios); adicionadas janelas sazonais por atração. Corrigida a apresentação de Abu Simbel: excursão rodoviária de ida e volta no mesmo dia não é recomendada por exceder o limite de 3 horas por sentido; pernoite continua opcional e não aprovada. O orçamento anterior foi preservado como referência histórica, mas explicitamente marcado como não validado para a logística final. Recife (REC), 16 dias, 13 noites, março–abril/2027 e separação da Turquia/Marrocos foram preservados. Nenhuma reserva ou alteração estrutural de rota foi realizada. Atlas mestre não alterado.

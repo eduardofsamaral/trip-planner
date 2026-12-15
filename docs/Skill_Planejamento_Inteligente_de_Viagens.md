@@ -6,7 +6,7 @@ permalink: /metodo/planejamento/
 
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.42  
+**Versão:** 1.44  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -473,7 +473,15 @@ Usar a ordem abaixo. Omitir uma seção somente quando ela for realmente inaplic
 ### Bloco B — Definir o formato da viagem
 
 6. **Rota detalhada e sequência geográfica** — percurso recomendado, cidades de entrada/saída, ordem das regiões e alternativas de configuração.
-7. **Cidades-base, noites e hospedagem por região** — sequência das bases, distribuição de noites, bairros/áreas candidatas e critérios práticos de hospedagem.
+7. **Cidades-base, noites e hospedagem por região** — sequência das bases, distribuição de noites e, para cada cidade-base, um bloco completo nesta ordem:
+   - **Perfil da base e logística:** função da cidade no roteiro, duração da estadia, horários de chegada/saída, polos de visita, deslocamentos principais e razão para manter uma única hospedagem.
+   - **Bairros e regiões:** região recomendada primeiro, alternativas viáveis e áreas descartadas ou secundárias; comparar adequação ao roteiro, conveniência cotidiana, caminhabilidade, acesso a alimentação/comércio/farmácia/transporte, retorno à noite e compromissos logísticos.
+   - **Propriedades candidatas:** shortlist enxuta de estabelecimentos localizados nas regiões consideradas adequadas, com faixa/preço observado, requisitos eliminatórios, vantagens, limitações e estado da disponibilidade. Não comparar hotéis isoladamente do bairro em que estão.
+   - **Separação entre território e preço:** não descartar nem omitir um bairro pertinente apenas porque as propriedades encontradas estão acima do teto. Explicar a adequação territorial separadamente; classificar hotéis acima do limite como referências, não como opções elegíveis, e procurar alternativas na mesma região antes de sugerir mudança de bairro.
+   - **Síntese da cidade-base:** recomendação territorial provisória, condições que poderiam alterar a escolha e pendências de validação.
+   - **Comparação final e estratégia de hospedagem:** após os blocos de todas as cidades, consolidar orçamento por base e total, distribuição das noites, requisitos eliminatórios, consistência entre regiões e propriedades e pendências. Não repetir fichas de bairros ou hotéis; remeter aos blocos de cada cidade.
+   
+   Usar a sequência editorial **cidade-base → bairros/regiões → propriedades candidatas** em cada bloco. A seção 7.1 apresenta a visão geral das bases e noites; as subseções seguintes seguem a ordem geográfica da rota; a última subseção consolida a comparação global. Critérios gerais e metodologia detalhada pertencem à Skill de Hospedagem; o roteiro registra apenas a aplicação específica, a shortlist pertinente e as decisões/pendências.
 8. **Bate-voltas por cidade-base** — imediatamente após cidades-base/noites, sem intercalar outra seção.
 9. **Atrações por cidade ou região** — seleção resumida das atrações prioritárias, organizada por cidade/base e região; não reproduzir o catálogo completo da Skill complementar.
 10. **Gastronomia e culinária local** — seção independente para pratos, bebidas e especialidades, com conteúdo e critérios próprios e indicação de onde experimentar quando houver evidência.
@@ -862,6 +870,8 @@ A Skill de planejamento continua responsável pela decisão de incluir atraçõe
 ---
 
 ## Histórico de versões
+- **1.44 — 15/12/2026:** esclarecida a distinção entre adequação territorial e compatibilidade de preço: bairros podem permanecer recomendados mesmo sem propriedades dentro do teto; propriedades acima dele ficam identificadas como referências, sem serem tratadas como opções elegíveis.
+- **1.43 — 15/12/2026:** detalhada a estrutura interna da seção de cidades-base: perfil/logística, bairros e regiões, propriedades candidatas e síntese por cidade, seguidos de comparação global e estratégia de hospedagem; preservada a separação entre critérios gerais da Skill de Hospedagem e aplicação específica no roteiro.
 - **1.42 — 15/12/2026:** integrada à seleção de bairros e hospedagens a conveniência cotidiana — restaurantes, comércio, estações e serviços — com peso elevado; diferenciadas proximidade geográfica, acesso real e conveniência prática, incluindo caminhabilidade e retorno à noite.
 - **1.41 — 15/12/2026:** integrada a regra de hospedagem única por bloco contínuo de noites na mesma cidade-base, com explicitação dos polos turísticos cobertos e dos deslocamentos necessários até os polos mais distantes.
 - **1.40 — 15/12/2026:** detalhada a reconciliação de orçamento de hospedagem por cidade-base, a correspondência das datas com o calendário real e a distinção entre disponibilidade apresentada e confirmada no fluxo de reserva.
