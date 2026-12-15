@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 4.7
+**Versão:** 4.8
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -320,7 +320,7 @@ A camada editorial pode decidir como apresentar o conteúdo, mas não pode modif
 
 ## 1.4 Regras consolidadas para indicadores e detalhamentos
 
-As fichas de atrações (`experience-card`) e gastronômicas (`food-card`) compartilham o mesmo padrão visual para indicadores e títulos de detalhamento. A composição geral e a densidade de conteúdo continuam específicas de cada tipo de ficha.
+As fichas de atrações (`experience-card`) e gastronômicas (`food-card`) usam componentes reutilizáveis próprios (`trip/experience-card.html` e `trip/food-card.html`). Cada include centraliza a estrutura de sua família; os documentos de viagem fornecem os dados e textos editoriais. As duas famílias compartilham o padrão visual de indicadores e títulos de detalhamento, mas preservam composição, campos opcionais e densidade de conteúdo específicos.
 
 ### Indicadores
 - Usar o mesmo fundo (`var(--atlas-card)`), borda (`var(--atlas-accent)`), raio de 12px e padding vertical de `.65rem` nas duas famílias de cards.
