@@ -1,6 +1,11 @@
 ---
 number: "05"
 title: "Egito"
+cover_image: "https://commons.wikimedia.org/wiki/Special:FilePath/Giza-Pyramids.jpg?width=1200"
+cover_alt: "Panorama das Pirâmides de Gizé no deserto"
+cover_credit: "Ahmedalbadawy"
+cover_source: "https://commons.wikimedia.org/wiki/File:Giza-Pyramids.jpg"
+cover_license: "CC BY-SA 4.0"
 layout: trip
 editorial_title: "Egito"
 editorial_subtitle: "Entre as pirâmides e o Vale do Nilo"
