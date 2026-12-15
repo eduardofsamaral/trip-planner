@@ -437,37 +437,6 @@ A sequência dos quatro blocos e das seções numeradas define a **organização
 - Uma alteração na apresentação web não autoriza modificar a rota, as noites, os custos, os destinos ou o estado de aprovação. Alterações substantivas continuam sujeitas às regras de decisão e autorização do projeto.
 - A ordem da fonte Markdown pode ser preservada durante a migração editorial, mas não deve ser usada como justificativa para duplicar conteúdo ou impedir uma composição mais clara na publicação.
 
-## 6. Padrão de linguagem e apresentação
-
-Todo documento individual deve começar, logo após o título, a identificação/status e o link de retorno ao Atlas, com uma **visão rápida da viagem** e um **sumário navegável**. A navegação não substitui, resume nem autoriza remover conteúdo técnico, fichas visuais, fontes, mapas ou decisões.
-
-**Visão rápida da viagem**
-- Identificar viagem e destinos/países conforme o conteúdo existente.
-- Mostrar estado atual do planejamento, sem converter proposta em decisão ou reserva.
-- Indicar origem e retorno configurados, duração porta a porta (ou limite máximo) e janela/ano-base apenas quando já registrados.
-- Apresentar cidades-base e sequência de rota somente quando já houver informação suficiente.
-- Exibir orçamento por pessoa e total do grupo somente quando houver estimativa registrada, com moeda, data-base e premissas; caso contrário, indicar “a pesquisar”.
-- Não inferir nem preencher lacunas. Usar “a confirmar” ou “a pesquisar”.
-
-**Sumário clicável**
-- Criar links internos para os quatro blocos principais e suas seções numeradas, respeitando a hierarquia real do documento.
-- Incluir links para mapas, transportes, orçamento, documentos, segurança, fontes e pendências quando essas seções existirem.
-- Não incluir cada subtítulo operacional ou cada item de checklist no sumário principal; manter a navegação compacta e escaneável.
-- Conferir os identificadores de âncora gerados pelo GitHub, inclusive sufixos de títulos repetidos. Atualizar os links quando títulos ou seções forem renomeados.
-- Em roteiros ainda preliminares ou curtos, criar a mesma estrutura proporcionalmente: não inventar seções nem conteúdo para aparentar completude.
-
-**Índice por cidade-base**
-- Quando uma cidade-base tiver conteúdo extenso, inserir um índice local junto ao início da seção correspondente.
-- O índice local deve apontar para os subtítulos existentes de atrações, gastronomia, passeios locais, bate-voltas, hospedagem e transportes daquela base, conforme aplicável.
-- Não criar um índice vazio nem repetir no índice local informações que já estejam no sumário principal.
-- Em roteiros com muitas bases, agrupar os links por cidade/região e manter a ordem da rota.
-
-**Manutenção**
-- Atualizar visão rápida, sumário principal e índices locais na mesma alteração que criar, remover, mover ou renomear seções relevantes.
-- Validar todos os links internos após a edição; verificar se cada âncora existe e se links relativos continuam corretos.
-- O Atlas mestre continua sendo o índice geral das viagens; não duplicar nele sumários ou conteúdo detalhado dos roteiros.
-- Preservar a estrutura e as decisões existentes. A introdução da navegação é uma camada editorial, não uma reestruturação do roteiro.
-
 ## 6. Linguagem, clareza e integridade da informação
 
 Aplicar o [Padrão Visual Compartilhado](./Padrao_Visual_Compartilhado.md) aos princípios transversais de legibilidade, acessibilidade, qualidade de imagens, créditos e consistência visual. A composição e a publicação das páginas pertencem à Skill Editorial.
@@ -498,52 +467,6 @@ Quando o usuário disser para continuar ou refinar uma viagem:
 ## 8. Limites deste guia
 
 Este guia não substitui pesquisa atual, fontes oficiais, instruções permanentes do projeto nem confirmação do usuário. Também não realiza reservas por si só. Disponibilidade, tarifas, horários, regras de entrada, segurança e condições de transporte devem ser reconfirmados antes de qualquer compra ou partida.
-
-
-## 9. Regras gerais e parâmetros padrão configuráveis
-
-O projeto usa exclusivamente imagens hospedadas em suas fontes originais e referenciadas por URLs nos roteiros. Não baixar, copiar, versionar, embutir em base64 nem armazenar arquivos de imagem localmente no repositório.
-
-### Regras para inclusão e manutenção
-
-1. Manter o link da imagem e, sempre que possível, o link da página original do arquivo, além do título, autor/criador e licença informada pela fonte.
-2. Não presumir que uma imagem é reutilizável apenas por estar disponível na internet ou em um catálogo. Preservar os créditos e as informações de licença já registradas; quando houver dúvida sobre direitos de uso, sinalizar a pendência em vez de afirmar que a licença foi validada.
-3. Para renderização no GitHub, preferir miniaturas externas com largura de até 960 px e tamanho abaixo de 5 MB (idealmente abaixo de 1,5 MB), sem embutir imagens em base64 no Markdown.
-4. Não substituir links que ainda funcionam apenas por preferência técnica. Se um link falhar, procurar primeiro a página original e uma URL atualizada da mesma imagem; se ela tiver sido removida ou não puder ser recuperada, selecionar uma alternativa com origem e licença verificáveis.
-5. Preservar a estrutura do roteiro e os créditos. Ao trocar uma imagem, atualizar o texto alternativo, a legenda, o autor, a fonte, a licença e o link de origem, conforme os dados disponíveis.
-6. Fazer uma revisão de funcionamento dos links de imagem a cada três meses, verificando os roteiros que contêm imagens. Registrar data da revisão, links quebrados, correções e itens que não puderam ser resolvidos.
-7. A revisão trimestral dos links de imagens permanece manual e sob demanda. Não criar agendamento ou monitoramento recorrente.
-8. **Atualização manual do painel visual:** é permitido usar GitHub Actions exclusivamente por acionamento manual do usuário, usando o evento `workflow_dispatch`. O workflow não pode conter gatilhos `push`, `pull_request`, `schedule`, `cron`, `repository_dispatch` ou qualquer execução automática.
-9. A atualização deve ser iniciada pela aba **Actions → Atualizar painel de viagens → Run workflow**. O workflow deve gerar o SVG em branch própria e abrir ou atualizar um Pull Request direcionado à `main`; nunca deve gravar diretamente na `main`, mesclar o PR automaticamente ou alterar roteiros, reservas ou decisões. Se não houver diferença no SVG, não abrir PR desnecessário.
-10. **Limite de custo:** não habilitar cobrança, excedentes pagos, serviços externos pagos, APIs faturadas ou créditos adicionais. O acionamento manual evita consumo recorrente em segundo plano, mas cada execução ainda consome minutos de GitHub Actions e depende da franquia e das regras de cobrança do plano. Se houver risco de cobrança não autorizada, não executar o workflow e atualizar o painel manualmente.
-11. A automação manual do painel não autoriza alterar roteiros, reservas, decisões ou conteúdo de viagem. O gerador lê os metadados de identificação e o conteúdo dos 14 arquivos Markdown em `trips/`; pontuação e faixa são calculadas automaticamente a partir dos critérios estruturais documentados no README. Não existe cadastro paralelo de status ou notas. A elegibilidade sazonal é calculada à parte, com base nos nove critérios não sazonais, e exige pelo menos 7 pontos. A revisão de links de imagens continua independente e manual.
-
-
-## Procedimento manual sob demanda — revisão de links de imagens
-
-**Status:** procedimento documentado; não é automação nem tarefa agendada.
-
-**Acionamento:** executar somente quando o usuário solicitar expressamente, por exemplo: “Executar revisão manual de imagens”.
-
-**Objetivo:** verificar os links de imagens presentes nos roteiros individuais e apresentar um relatório de funcionamento, sem modificar os documentos durante a revisão.
-
-### Escopo e sequência
-
-1. Consultar no GitHub a versão mais recente do Atlas e dos arquivos individuais relevantes; não usar cópias locais antigas como fonte principal.
-2. Identificar os roteiros que contêm imagens e registrar os respectivos links e páginas de origem.
-3. Verificar a acessibilidade dos links, distinguindo falha temporária, redirecionamento, remoção do arquivo e bloqueio técnico de acesso.
-4. Para cada falha confirmada, consultar primeiro a página original para procurar uma URL atualizada da mesma imagem.
-5. Se a imagem tiver sido removida ou não puder ser recuperada, apresentar uma possível substituição com origem e licença verificáveis. Não substituir imagens aprovadas automaticamente.
-6. Entregar relatório com data da revisão, arquivo/trecho, URL afetada, resultado, evidência disponível, correção proposta e pendências.
-7. Encerrar sem editar ou commitar arquivos de roteiro. Qualquer correção exige autorização expressa e segue o fluxo normal de atualização e verificação documental.
-
-### Limites de execução e custo
-
-- O procedimento é exclusivamente manual e sob demanda. Não criar agendamento, automação, monitoramento contínuo, notificação ou execução em segundo plano.
-- Não usar APIs faturadas, serviços externos pagos, downloads ou ferramentas que possam gerar cobrança adicional ou consumo de créditos pagos.
-- A documentação do procedimento, por si só, não o executa nem cria uma tarefa ativa.
-- Se a verificação solicitada depender de recurso cujo uso possa gerar custo adicional ou consumir franquia/créditos não autorizados, interromper antes de utilizá-lo e explicar a limitação.
-- A revisão pode ser solicitada a cada três meses como lembrete de planejamento, mas essa periodicidade não cria uma tarefa recorrente.
 
 
 ## 9. Regras gerais e parâmetros padrão configuráveis
