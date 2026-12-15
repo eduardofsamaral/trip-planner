@@ -232,7 +232,6 @@ img { border-radius: 12px; }
 .experience-card__lead { padding: .7rem 1rem; border-left: 4px solid var(--atlas-accent); border-radius: 0 9px 9px 0; background: var(--atlas-soft, rgba(120,120,100,.07)); font-weight: 600; }
 .experience-card__stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr)); gap: .7rem; margin: 1.25rem 0; }
 .experience-card__stat { display: grid; align-content: start; gap: .24rem; min-width: 0; padding: .65rem 1rem; border: 1px solid var(--atlas-accent); border-radius: 12px; background: var(--atlas-card); }
-.experience-card__stat--hours { grid-column: 1 / -1; }
 .experience-card__stat-heading {
   display: flex;
   align-items: center;
