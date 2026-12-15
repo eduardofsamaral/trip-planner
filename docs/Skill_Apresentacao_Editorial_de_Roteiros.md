@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 3.7  
+**Versão:** 3.8  
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -96,6 +96,18 @@ A camada de publicação não pode:
 - A migração é gradual: comparar a estrutura HTML gerada e a aparência com o card de referência, em desktop e mobile. Não migrar outros cards até a aprovação visual do piloto.
 - Mudanças de apresentação devem preservar os elementos estruturais necessários; mudanças factuais e editoriais devem ser feitas no próprio roteiro. Não duplicar o mesmo dado em front matter e corpo do roteiro.
 - O padrão é híbrido, não HTML para tudo nem Markdown puro obrigatório. A escolha deve preservar legibilidade da fonte, semântica, acessibilidade e fidelidade visual.
+
+
+### 1.4 Imagem única nas fichas de atrações
+
+- Cada ficha de atração deve apresentar **uma única imagem**. Não usar galerias, miniaturas, mosaicos ou imagens secundárias dentro do card.
+- A imagem deve ser representativa do principal elemento descrito e ocupar a largura do card, seguindo o padrão visual validado no card do Planalto de Gizé.
+- Quando a ficha abranger mais de um monumento ou área, escolher a imagem que melhor represente o eixo principal da visita. A legenda deve identificar com precisão o elemento efetivamente fotografado, sem sugerir que a fotografia mostra todo o conjunto.
+- Manter a imagem em um único elemento semântico `figure`, com texto alternativo descritivo, legenda, autoria, licença e link para a página de origem.
+- Não adicionar imagens apenas para representar todos os componentes do conjunto. A seleção editorial privilegia uma fotografia forte e informativa, não cobertura exaustiva.
+- Se não houver imagem com origem, autoria e licença verificáveis, não substituir por fotografia sem autorização: manter o card sem imagem ou sinalizar a pendência para pesquisa.
+- Esta regra se aplica às fichas de atrações no corpo de `trips/*.md`. **Não altera a galeria de abertura da página da viagem**, que continua sujeita às regras da seção 2.2.
+- Ao migrar ou revisar cards existentes, preservar integralmente o conteúdo textual, prioridade, indicadores, seções temáticas e decisões do roteiro. A alteração de imagem não autoriza mudanças factuais.
 
 ## 2. Hierarquia editorial da página individual
 
