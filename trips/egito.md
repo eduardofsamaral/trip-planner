@@ -949,9 +949,9 @@ A seleção abaixo apresenta pratos nacionais e regionais ligados às bases. Nã
   fact2_label="Localização"
   fact2_value="16 Maarouf St., esquina com Champollion St. · Downtown Cairo"
   detail1_title="Oferta e menu"
-  detail1_text="O koshari é associado diretamente ao restaurante por fontes recentes. Menu completo, preço atual e horários não confirmados em fonte primária."
+  detail1_text="O koshari é a especialidade associada. Agregador de cardápios consultado em 07/12/2026 lista quatro tamanhos por EGP 55–110; são valores secundários, não um menu oficial confirmado. <a href='https://menuwy.com/en/eg/cairo/koshary-abou-tarek'>Menuwy — preços listados</a>."
   detail2_title="Antes de ir"
-  detail2_text="Confirmar horário, preço, formas de pagamento, acessibilidade e condições atuais diretamente com o estabelecimento."
+  detail2_text="Telefone listado: +20 2 2577 5935. Horários divergem entre diretórios (07h–01h e 09h–00h); pagamento por cartão aparece em uma listagem, mas não foi confirmado pelo restaurante. Confirmar horário, preço, forma de pagamento e acessibilidade diretamente. <a href='https://restaurantguru.com/Abou-Tarek-Cairo'>Restaurant Guru</a> · <a href='https://holiplo.com/pt/cairo/p/abou-tarek'>Holiplo</a>."
   links="<a href='https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304'>Endereço e perfil comercial</a> · <a href='https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/'>História do restaurante</a> · <a href='https://viajar.elperiodico.com/planes/mejores-restaurantes-egipto-vistas-guiza'>Fotografia editorial mais recente para consulta</a> — não incorporada por licença não identificada."
 %}
 
