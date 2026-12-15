@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 1.8  
+**Versão:** 2.0  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -288,3 +288,24 @@ O padrão compartilhado de indicadores e títulos de detalhamento aplica-se igua
 - Quando horários, preços ou meios de pagamento divergirem entre fontes, apresentar a divergência e evitar escolher um valor como definitivo. Não calcular orçamento com valores conflitantes sem identificá-los como estimativa.
 - Não transferir pratos de um restaurante para outro por semelhança de culinária. A presença de uma receita na tradição local não prova que uma casa específica a ofereça.
 - Para campos sem evidência suficiente, manter “não encontrado” ou “confirmar diretamente”; uma lacuna explícita é preferível a uma afirmação plausível sem fonte.
+
+
+## Regra operacional obrigatória — horários de restaurantes
+
+- Toda ficha de restaurante deve conter um campo explícito **Funcionamento**, com horários por dia da semana quando disponíveis, dias de fechamento e eventuais diferenças entre almoço/jantar.
+- Priorizar site, perfil oficial verificado, telefone ou canal de reserva do próprio estabelecimento. Diretórios e plataformas de avaliação são fontes secundárias; identificá-las como tais e, sempre que possível, cruzar duas fontes recentes.
+- Registrar data da consulta, fuso local e divergências. Não converter “aberto agora”, “24 horas” ou horário isolado de um dia em rotina semanal.
+- Se os horários forem contraditórios ou não publicados, escrever isso claramente e fornecer telefone/canal de contato para confirmação. Não inventar horário padrão.
+- Distinguir horário de funcionamento do salão, cozinha, último pedido e horário de entrega quando a fonte trouxer essa separação. Não presumir que a cozinha encerre junto com o salão.
+- Para restaurantes em ilhas ou áreas com transporte limitado, relacionar o horário ao último barco/balsa ou transporte de retorno, sem presumir que o serviço funcione até o fechamento do restaurante.
+- Reconfirmar por contato direto no dia anterior ou no próprio dia, especialmente em feriados, Ramadan e períodos de baixa temporada.
+- Não publicar ficha de restaurante sem campo de funcionamento: se desconhecido, o campo deve registrar “não publicado/não confirmado” e a ação concreta para verificar.
+
+
+## Apresentação dos horários nos indicadores
+
+- Toda ficha de restaurante deve exibir **Funcionamento** como indicador na mesma faixa visual de especialidade e localização, com ícone de relógio.
+- Usar resumo compacto com dias e horário; quando houver divergência, acrescentar asterisco ou nota curta (“horário divergente — confirmar”). Quando não houver grade confiável, exibir “Não confirmado”.
+- Manter as fontes, telefones, divergências e recomendações de confirmação no painel de detalhes “Antes de ir”; o indicador não substitui essa explicação.
+- Os três indicadores (especialidade, localização e funcionamento) devem ocupar três colunas iguais em telas largas e reorganizar-se sem sobreposição em telas menores.
+- Não adicionar horário de funcionamento aos cards de pratos/bebidas: essa informação pertence à ficha do estabelecimento, não ao alimento em abstrato.

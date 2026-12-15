@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 4.2
+**Versão:** 4.4
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -341,3 +341,23 @@ As fichas de atrações (`experience-card`) e gastronômicas (`food-card`) compa
 - A escala cromática dos selos de prioridade gastronômica permanece compartilhada com as atrações; etiquetas operacionais de restaurantes continuam distintas.
 
 Essas regras substituem orientações anteriores conflitantes sobre altura mínima, padding e estilo dos títulos.
+
+## Regra operacional obrigatória — horários das atrações
+
+- Toda ficha de atração aberta ao público deve informar **horário de funcionamento por dia da semana**, quando publicado, e **última entrada/fechamento da bilheteria** separadamente, quando a fonte os distinguir.
+- Registrar fuso local do destino e data da consulta. Em destinos com horários sazonais, Ramadan, feriados ou dias especiais, indicar a variação e não generalizar um horário único.
+- Priorizar páginas oficiais da atração, do órgão gestor ou bilheteria oficial. Se a página oficial estiver incompleta, usar fonte secundária identificada como tal e procurar confirmação cruzada.
+- Se fontes oficiais divergirem, apresentar a divergência e não escolher silenciosamente um horário. Se não houver horário confiável, escrever “não confirmado — consultar antes da visita”.
+- Nunca confundir horário de abertura/fechamento com última entrada. Se a fonte não publicar última entrada, declarar “última entrada não informada”.
+- Inserir um bloco explícito “Horário de funcionamento” em cada card de atração, próximo a acesso/ingressos, com fonte clicável. Não deixar o horário apenas em nota geral ou no texto de transporte.
+- Planejar chegada com margem antes do fechamento; a margem sugerida é recomendação logística, não horário oficial.
+- Reconfirmar horários e eventuais fechamentos extraordinários 24–72 horas antes da visita e novamente no dia quando houver deslocamento longo ou ingresso com horário marcado.
+
+
+## Apresentação dos horários nos indicadores
+
+- Além do detalhamento com fonte, toda ficha de atração deve trazer um indicador-resumo **Funcionamento** na faixa de indicadores, com ícone de relógio.
+- O valor do indicador deve ser compacto: dias de operação + faixa de horário. Usar “varia por dia” quando houver grades diferentes e “não confirmado” quando não houver dado confiável.
+- Abaixo do valor, usar nota curta para última entrada, divergência relevante ou necessidade de reconfirmação. Não tentar colocar fontes extensas no indicador; mantê-las no painel de detalhamento.
+- O indicador-resumo não substitui o bloco “Horário de funcionamento”, que mantém fontes, data da consulta, última entrada, exceções e divergências.
+- O indicador Funcionamento deve ocupar uma célula comum da mesma grade responsiva dos demais indicadores, sem linha exclusiva ou largura total. A grade distribui os cinco cartões conforme o espaço disponível; manter largura e hierarquia visual equivalentes, sem comprimir o conteúdo.
