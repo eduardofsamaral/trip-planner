@@ -492,11 +492,6 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
   <span class="experience-card__priority">Imperdível</span>
 </header>
 
-<figure class="experience-card__photo experience-card__photo--wide">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Valley_of_the_Kings_%289794989453%29.jpg?width=960" alt="Panorama do Vale dos Reis, em Luxor" loading="lazy">
-  
-<figcaption>Foto: Gary Todd, Wikimedia Commons, CC0 1.0 — <a href="https://commons.wikimedia.org/wiki/File:Valley_of_the_Kings_(9794989453">origem</a>.jpg). A imagem mostra a paisagem da necrópole; não substitui uma fotografia do interior das tumbas.</figcaption></figure>
-
 <div class="experience-card__gallery" aria-label="Galeria de imagens: Vale dos Reis e Templo de Hatshepsut">
   <figure class="experience-card__gallery-lead">
     <a href="https://commons.wikimedia.org/wiki/File:Valley_of_the_Kings_(9794989453).jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar fotografia do Vale dos Reis">
@@ -513,7 +508,6 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
     </figure>
   </div>
 </div>
-
 <div class="experience-card__intro">
   <p>O Vale dos Reis foi necrópole de faraós do Novo Reino; tumbas escavadas na rocha preservam corredores decorados com textos e imagens funerárias. Hatshepsut construiu um templo em terraços junto aos penhascos de Deir el-Bahari, associado à legitimação de seu reinado.</p>
   <p class="experience-card__lead"><strong>O essencial:</strong> comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e respeitar limites de lotação e fotografia.</p>
