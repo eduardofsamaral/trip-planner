@@ -69,7 +69,7 @@ class FrontmatterTests(unittest.TestCase):
             'title: "Egito"\n'
             'editorial_title: "Egito"\n'
             'editorial_subtitle: "Entre as pirâmides e o Vale do Nilo"\n'
-            'trip_transfers:\n'
+            'transfers:\n'
             '  - icon: "✈️"\n'
             '    icon_label: "Avião"\n'
             '    label: "Voo doméstico"\n'

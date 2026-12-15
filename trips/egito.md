@@ -4,11 +4,11 @@ title: "Egito"
 layout: trip
 editorial_title: "Egito"
 editorial_subtitle: "Entre as pirâmides e o Vale do Nilo"
-trip_summary: >-
+editorial_summary: >-
   Das pirâmides de Gizé aos templos de Aswan e Luxor, uma jornada pela história do Egito Antigo. A rota segue Cairo/Gizé → Aswan → Luxor, com Abu Simbel como excursão opcional desde Aswan.
-trip_status_label: "Em pesquisa · roteiro em revisão"
-trip_budget_note: "Estimativa de R$ 37.200–54.000 para duas pessoas, com excursão compartilhada a Abu Simbel desde Aswan; provisão, não cotação."
-trip_facts:
+status_label: "Em pesquisa · roteiro em revisão"
+budget_note: "Estimativa de R$ 37.200–54.000 para duas pessoas, com excursão compartilhada a Abu Simbel desde Aswan; provisão, não cotação."
+facts:
   - label: "Duração total"
     value: "16 dias"
     note: "Porta a porta, incluindo voos"
@@ -27,7 +27,7 @@ trip_facts:
   - label: "Orçamento · 2 pessoas"
     value: "R$ 37.200–54.000"
     note: "Estimativa atualizada · não é cotação"
-trip_gallery:
+gallery:
   - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Giza-Pyramids.jpg?width=1200"
     alt: "Panorama das Pirâmides de Gizé no deserto"
     caption: "Pirâmides de Gizé"
@@ -53,7 +53,7 @@ trip_gallery:
     caption: "Templo de Philae"
     credit: "Mohamed abdelzaher · CC BY-SA 4.0"
     source: "https://commons.wikimedia.org/wiki/File:The_Philae_temple.jpg"
-trip_map:
+map:
   description: "O percurso começa no Cairo, segue ao sul até Aswan e retorna ao norte por Luxor. Cairo aparece novamente no retorno para conexão internacional."
   sequence: ["Cairo/Gizé", "Aswan", "Luxor", "Cairo"]
   route:
@@ -80,7 +80,7 @@ trip_map:
       lon: 31.6258
       note: "Extensão opcional, logística ainda em avaliação"
       optional: true
-trip_bases:
+bases:
   - name: "Cairo/Gizé"
     icon: "🏛️"
     icon_label: "Patrimônio histórico e arqueológico"
@@ -101,7 +101,7 @@ trip_bases:
     icon_label: "Conexão internacional"
     nights: 1
     role: "Noite de conexão antes do retorno internacional a Recife."
-trip_days:
+days:
   - day: 1
     base: "Em trânsito"
     kind: "Deslocamento internacional"
@@ -235,7 +235,7 @@ trip_days:
     kind: "Chegada"
     title: "Chegada a Recife"
     summary: "Chegada a Recife (REC). Fim da viagem."
-trip_transfers:
+transfers:
   - icon: "✈️"
     icon_label: "Avião"
     label: "Voo doméstico"
@@ -1324,7 +1324,7 @@ Classificação aplicada apenas às atrações deste roteiro: **A** — transpor
 
 #### Linha do tempo diária — 16 dias
 
-{% include trip/daily-timeline.html days=page.trip_days %}
+{% include trip/daily-timeline.html days=page.days %}
 
 ### 13. Mapas
 

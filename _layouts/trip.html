@@ -13,19 +13,19 @@ layout: default
       {% if page.editorial_subtitle %}
         <p class="trip-hero__subtitle">{{ page.editorial_subtitle | escape }}</p>
       {% endif %}
-      {% if page.trip_summary %}
-        <p class="trip-hero__summary">{{ page.trip_summary | escape }}</p>
+      {% if page.editorial_summary %}
+        <p class="trip-hero__summary">{{ page.editorial_summary | escape }}</p>
       {% endif %}
     </div>
-    {% if page.trip_status_label %}
+    {% if page.status_label %}
       <p class="trip-hero__status">
-        <span class="trip-status-tag" aria-label="Status do roteiro: {{ page.trip_status_label | escape }}">Status do roteiro · {{ page.trip_status_label | escape }}</span>
+        <span class="trip-status-tag" aria-label="Status do roteiro: {{ page.status_label | escape }}">Status do roteiro · {{ page.status_label | escape }}</span>
       </p>
     {% endif %}
 
-    {% if page.trip_gallery %}
+    {% if page.gallery %}
       <div class="trip-gallery" aria-label="Imagens da viagem">
-        {% for photo in page.trip_gallery %}
+        {% for photo in page.gallery %}
           <figure class="trip-gallery__item{% if forloop.first %} trip-gallery__item--lead{% endif %}">
             <img src="{{ photo.src | escape }}" alt="{{ photo.alt | escape }}" {% if forloop.first %}loading="eager" fetchpriority="high"{% else %}loading="lazy"{% endif %}>
             <figcaption>
@@ -38,10 +38,10 @@ layout: default
     {% endif %}
   </header>
 
-  {% if page.trip_facts %}
+  {% if page.facts %}
     <section class="trip-facts" aria-label="Informações essenciais da viagem">
       <div class="trip-facts__grid">
-        {% for fact in page.trip_facts %}
+        {% for fact in page.facts %}
           <div class="trip-fact">
             <span class="trip-fact__label">{{ fact.label | escape }}</span>
             <strong>{{ fact.value | escape }}</strong>
@@ -49,23 +49,23 @@ layout: default
           </div>
         {% endfor %}
       </div>
-      {% if page.trip_budget_note %}<p class="trip-facts__note">{{ page.trip_budget_note | escape }}</p>{% endif %}
+      {% if page.budget_note %}<p class="trip-facts__note">{{ page.budget_note | escape }}</p>{% endif %}
     </section>
   {% endif %}
 
-  {% if page.trip_map %}
+  {% if page.map %}
     <section class="trip-route" aria-labelledby="trip-route-title">
       <div class="trip-route__heading">
         <div>
           <p class="section-eyebrow">O percurso</p>
           <h2 id="trip-route-title">As cidades-base no mapa</h2>
-          <p>{{ page.trip_map.description | escape }}</p>
+          <p>{{ page.map.description | escape }}</p>
         </div>
       </div>
       {% include trip/map.html %}
-      {% if page.trip_bases %}
+      {% if page.bases %}
         <div class="trip-bases" aria-label="Sequência das cidades-base e meios de transporte">
-          {% for base in page.trip_bases %}
+          {% for base in page.bases %}
             <article class="trip-base">
               <div class="trip-base__topline">
                 <span class="trip-base__nights">{{ base.nights }} {% if base.nights == 1 %}noite{% else %}noites{% endif %}</span>
@@ -76,8 +76,8 @@ layout: default
             </article>
             {% assign transfer_index = forloop.index0 %}
             {% assign next_base_index = forloop.index %}
-            {% assign next_base = page.trip_bases[next_base_index] %}
-            {% assign transfer = page.trip_transfers[transfer_index] %}
+            {% assign next_base = page.bases[next_base_index] %}
+            {% assign transfer = page.transfers[transfer_index] %}
             {% if next_base %}
               {% if transfer %}
                 <div class="trip-transfer" aria-label="Deslocamento de {{ base.name | escape }} para {{ next_base.name | escape }}">
@@ -96,7 +96,7 @@ layout: default
           {% endfor %}
         </div>
       {% endif %}
-      {% if page.trip_map.note %}<p class="trip-route__note">{{ page.trip_map.note | escape }}</p>{% endif %}
+      {% if page.map.note %}<p class="trip-route__note">{{ page.map.note | escape }}</p>{% endif %}
     </section>
   {% endif %}
 
