@@ -1,6 +1,87 @@
 ---
 number: "05"
-title: "Egito"\nlayout: trip\neditorial_title: "Egito — Entre as pirâmides e o Vale do Nilo"\ntrip_summary: >-\n  Uma jornada pela história do Egito Antigo, das pirâmides de Gizé aos grandes templos de Luxor e Aswan. O percurso acompanha o Nilo, combinando sítios arqueológicos monumentais, museus e paisagens ribeirinhas, com Abu Simbel como experiência opcional.\ntrip_status_label: "Em pesquisa · roteiro em revisão"\ntrip_budget_note: "Estimativa histórica para duas pessoas, ainda não reconciliada com a logística final. A variante com pernoite em Abu Simbel exige recálculo."\ntrip_facts:\n  - label: "Duração total"\n    value: "16 dias"\n    note: "Porta a porta, incluindo voos"\n  - label: "Hospedagem"\n    value: "13 noites"\n    note: "Distribuição de referência"\n  - label: "Cidades-base"\n    value: "3 principais"\n    note: "Cairo/Gizé, Luxor e Aswan"\n  - label: "Período"\n    value: "Março–abril 2027"\n    note: "Janela em pesquisa"\n  - label: "Origem e retorno"\n    value: "Recife (REC)"\n    note: "Limite do projeto: 30 dias"\n  - label: "Orçamento · 2 pessoas"\n    value: "R$ 37.200–54.000"\n    note: "Estimativa a reconciliar"\ntrip_gallery:\n  - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Giza-Pyramids.jpg?width=1200"\n    alt: "Panorama das Pirâmides de Gizé no deserto"\n    caption: "Pirâmides de Gizé"\n    credit: "Ahmedalbadawy · CC BY-SA 4.0"\n    source: "https://commons.wikimedia.org/wiki/File:Giza-Pyramids.jpg"\n  - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Egyptian_Museum_Facade.jpg?width=960"\n    alt: "Fachada do Grande Museu Egípcio"\n    caption: "Grande Museu Egípcio"\n    credit: "Slyronit · CC BY-SA 4.0"\n    source: "https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_Facade.jpg"\n  - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Karnak_Temple_%2C_Luxor%2C_Egypt.jpg?width=960"\n    alt: "Colunas e arquitetura do complexo de Karnak em Luxor"\n    caption: "Templo de Karnak"\n    credit: "Ashrafkhfagh · CC BY-SA 4.0"\n    source: "https://commons.wikimedia.org/wiki/File:Karnak_Temple_%2C_Luxor%2C_Egypt.jpg"\n  - src: "https://commons.wikimedia.org/wiki/Special:FilePath/The_Philae_temple.jpg?width=960"\n    alt: "Templo de Philae na ilha de Agilkia, em Aswan"\n    caption: "Templo de Philae"\n    credit: "Mohamed abdelzaher · CC BY-SA 4.0"\n    source: "https://commons.wikimedia.org/wiki/File:The_Philae_temple.jpg"\ntrip_map:\n  description: "O percurso principal acompanha o Vale do Nilo de norte a sul. Cairo aparece novamente no retorno para conexão internacional."\n  sequence: ["Cairo/Gizé", "Luxor", "Aswan", "Cairo"]\n  note: "Abu Simbel está indicado separadamente como experiência opcional; não integra a linha principal da rota."\n  points:\n    - name: "Cairo/Gizé"\n      lat: 29.9792\n      lon: 31.1342\n      note: "Base inicial e retorno para conexão internacional"\n    - name: "Luxor"\n      lat: 25.6872\n      lon: 32.6396\n      note: "Templos e margem oeste"\n    - name: "Aswan"\n      lat: 24.0889\n      lon: 32.8998\n      note: "Philae e paisagem do Nilo"\n    - name: "Abu Simbel"\n      lat: 22.3372\n      lon: 31.6258\n      note: "Extensão opcional, logística ainda em avaliação"\n      optional: true\ntrip_bases:\n  - name: "Cairo/Gizé"\n    nights: 5\n    role: "Estadia inicial para pirâmides, museus e sítios arqueológicos."\n  - name: "Luxor"\n    nights: 3\n    role: "Base para os templos da margem leste e o patrimônio da margem oeste."\n  - name: "Aswan"\n    nights: 4\n    role: "Base para Philae, Nilo e avaliação da visita a Abu Simbel."\n  - name: "Cairo"\n    nights: 1\n    role: "Noite de conexão antes do retorno internacional a Recife."
+title: "Egito"
+layout: trip
+editorial_title: "Egito — Entre as pirâmides e o Vale do Nilo"
+trip_summary: >-
+  Uma jornada pela história do Egito Antigo, das pirâmides de Gizé aos grandes templos de Luxor e Aswan. O percurso acompanha o Nilo, combinando sítios arqueológicos monumentais, museus e paisagens ribeirinhas, com Abu Simbel como experiência opcional.
+trip_status_label: "Em pesquisa · roteiro em revisão"
+trip_budget_note: "Estimativa histórica para duas pessoas, ainda não reconciliada com a logística final. A variante com pernoite em Abu Simbel exige recálculo."
+trip_facts:
+  - label: "Duração total"
+    value: "16 dias"
+    note: "Porta a porta, incluindo voos"
+  - label: "Hospedagem"
+    value: "13 noites"
+    note: "Distribuição de referência"
+  - label: "Cidades-base"
+    value: "3 principais"
+    note: "Cairo/Gizé, Luxor e Aswan"
+  - label: "Período"
+    value: "Março–abril 2027"
+    note: "Janela em pesquisa"
+  - label: "Origem e retorno"
+    value: "Recife (REC)"
+    note: "Limite do projeto: 30 dias"
+  - label: "Orçamento · 2 pessoas"
+    value: "R$ 37.200–54.000"
+    note: "Estimativa a reconciliar"
+trip_gallery:
+  - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Giza-Pyramids.jpg?width=1200"
+    alt: "Panorama das Pirâmides de Gizé no deserto"
+    caption: "Pirâmides de Gizé"
+    credit: "Ahmedalbadawy · CC BY-SA 4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Giza-Pyramids.jpg"
+  - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Egyptian_Museum_Facade.jpg?width=960"
+    alt: "Fachada do Grande Museu Egípcio"
+    caption: "Grande Museu Egípcio"
+    credit: "Slyronit · CC BY-SA 4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_Facade.jpg"
+  - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Karnak_Temple_%2C_Luxor%2C_Egypt.jpg?width=960"
+    alt: "Colunas e arquitetura do complexo de Karnak em Luxor"
+    caption: "Templo de Karnak"
+    credit: "Ashrafkhfagh · CC BY-SA 4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Karnak_Temple_%2C_Luxor%2C_Egypt.jpg"
+  - src: "https://commons.wikimedia.org/wiki/Special:FilePath/The_Philae_temple.jpg?width=960"
+    alt: "Templo de Philae na ilha de Agilkia, em Aswan"
+    caption: "Templo de Philae"
+    credit: "Mohamed abdelzaher · CC BY-SA 4.0"
+    source: "https://commons.wikimedia.org/wiki/File:The_Philae_temple.jpg"
+trip_map:
+  description: "O percurso principal acompanha o Vale do Nilo de norte a sul. Cairo aparece novamente no retorno para conexão internacional."
+  sequence: ["Cairo/Gizé", "Luxor", "Aswan", "Cairo"]
+  note: "Abu Simbel está indicado separadamente como experiência opcional; não integra a linha principal da rota."
+  points:
+    - name: "Cairo/Gizé"
+      lat: 29.9792
+      lon: 31.1342
+      note: "Base inicial e retorno para conexão internacional"
+    - name: "Luxor"
+      lat: 25.6872
+      lon: 32.6396
+      note: "Templos e margem oeste"
+    - name: "Aswan"
+      lat: 24.0889
+      lon: 32.8998
+      note: "Philae e paisagem do Nilo"
+    - name: "Abu Simbel"
+      lat: 22.3372
+      lon: 31.6258
+      note: "Extensão opcional, logística ainda em avaliação"
+      optional: true
+trip_bases:
+  - name: "Cairo/Gizé"
+    nights: 5
+    role: "Estadia inicial para pirâmides, museus e sítios arqueológicos."
+  - name: "Luxor"
+    nights: 3
+    role: "Base para os templos da margem leste e o patrimônio da margem oeste."
+  - name: "Aswan"
+    nights: 4
+    role: "Base para Philae, Nilo e avaliação da visita a Abu Simbel."
+  - name: "Cairo"
+    nights: 1
+    role: "Noite de conexão antes do retorno internacional a Recife."
 publication: "marked"
 region: "África"
 countries: ["Egito"]
