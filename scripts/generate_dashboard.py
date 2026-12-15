@@ -21,7 +21,7 @@ EDITORIAL_METADATA_FIELDS = {
     "layout", "editorial_title", "trip_summary", "trip_status_label",
     "trip_budget_note", "trip_facts", "trip_gallery", "trip_map", "trip_bases",
 }
-EDITORIAL_METADATA_FIELDS = {\n    "layout", "editorial_title", "trip_summary", "trip_status_label",\n    "trip_budget_note", "trip_facts", "trip_gallery", "trip_map", "trip_bases",\n}\nOPTIONAL_METADATA_FIELDS = {
+OPTIONAL_METADATA_FIELDS = {
     "region", "countries", "status", "season", "duration_nights", "duration_days",
     "start_city", "end_city", "cover_image", "cover_alt", "cover_credit",
     "cover_source", "cover_license", "summary", "publication",
