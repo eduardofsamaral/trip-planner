@@ -587,7 +587,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Abu Simbel — templos de Ramsés II e Nefertari</h5>
-  <span class="experience-card__priority">imperdível em valor arqueológico, mas logística condiciona a inclusão.</span>
+  <span class="experience-card__priority">Complementar</span>
 </header>
 
 <figure class="experience-card__photo experience-card__photo--wide">
