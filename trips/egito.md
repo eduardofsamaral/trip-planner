@@ -338,7 +338,7 @@ O museu organiza objetos e narrativas de longa duração e ajuda a contextualiza
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 1.830</strong><small>Referência registrada desde 01/11/2026; reconfirmar no checkout oficial</small></div>
 </div>
 
-<div class="experience-card__details" markdown="1">
+<div class="experience-card__details">
     <section class="experience-card__detail"><h6>O que observar</h6>
 
 <p>Galerias principais, escadaria monumental, objetos de Tutancâmon conforme a configuração expositiva vigente e vistas para o planalto. Selecionar núcleos e fazer pausas em vez de tentar ver tudo rapidamente.</p>
@@ -391,7 +391,7 @@ A pirâmide escalonada de Djoser, associada ao arquiteto Imhotep, marca etapa de
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 1.400</strong><small>Bilhete all-inclusive de Saqqara; Mênfis pode exigir bilhete separado</small></div>
 </div>
 
-<div class="experience-card__details" markdown="1">
+<div class="experience-card__details">
     <section class="experience-card__detail"><h6>O que observar</h6>
 
 <p>Complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.</p>
@@ -443,7 +443,7 @@ A Cidadela foi núcleo de poder e defesa do Cairo por séculos; a Mesquita de Mu
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 550</strong><small>Tarifa estrangeiro na tabela ministerial consultada; conferir inclusões</small></div>
 </div>
 
-<div class="experience-card__details" markdown="1">
+<div class="experience-card__details">
     <section class="experience-card__detail"><h6>O que observar</h6>
 
 <p>Pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a cidade antiga. Na mesquita, seguir regras locais de vestimenta, calçados e comportamento.</p>
@@ -493,7 +493,7 @@ Karnak foi grande centro de culto de Amon e recebeu ampliações sucessivas ao l
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Outubro–março</strong><small>Preferir início da manhã; tardes de abril a setembro são menos favoráveis</small></div>
 </div>
 
-<div class="experience-card__details" markdown="1">
+<div class="experience-card__details">
     <section class="experience-card__detail"><h6>O que observar</h6>
 
 <p>Avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições. Um guia de egiptologia ajuda a distinguir fases construtivas, mas não é obrigatório.</p>
@@ -544,7 +544,7 @@ Dedicado principalmente à tríade tebana, foi ligado a cerimônias régias e à
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado (estimativa)</strong><small>Percurso a pé por pátios e colunatas</small></div>
 </div>
 
-<div class="experience-card__details" markdown="1">
+<div class="experience-card__details">
     <section class="experience-card__detail"><h6>O que observar</h6>
 
 <p>Pátios, colunatas, relevos e iluminação noturna, quando disponível. A visita noturna é possibilidade, não garantia de funcionamento.</p>
@@ -607,7 +607,7 @@ O Vale dos Reis foi necrópole de faraós do Novo Reino; tumbas escavadas na roc
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Outubro–março</strong><small>Saída cedo; abril avançado e verão são menos confortáveis</small></div>
 </div>
 
-<div class="experience-card__details" markdown="1">
+<div class="experience-card__details">
     <section class="experience-card__detail"><h6>O que observar</h6>
 
 <p>Comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e respeitar limites de lotação e fotografia. No templo, observar a composição em terraços e o cenário natural.</p>
@@ -658,7 +658,7 @@ Além do valor religioso do culto de Ísis, Philae é exemplo importante de coop
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Outubro–março</strong><small>Preferir manhã ou fim da tarde</small></div>
 </div>
 
-<div class="experience-card__details" markdown="1">
+<div class="experience-card__details">
     <section class="experience-card__detail"><h6>O que observar</h6>
 
 <p>Pavilhões, colunatas, relevos e paisagem da ilha. A travessia de barco faz parte da experiência; combinar preço e espera antes de embarcar.</p>
@@ -707,7 +707,7 @@ Os templos foram construídos no reinado de Ramsés II e dedicados a divindades 
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado (estimativa)</strong><small>Percurso no complexo; estrada longa não incluída neste indicador</small></div>
 </div>
 
-<div class="experience-card__details" markdown="1">
+<div class="experience-card__details">
     <section class="experience-card__detail"><h6>O que observar</h6>
 
 <p>Fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor. A iluminação interior e o alinhamento solar são temas de interpretação, não espetáculo garantido na visita comum.</p>
