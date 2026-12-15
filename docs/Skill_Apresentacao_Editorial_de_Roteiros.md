@@ -334,7 +334,8 @@ A camada editorial pode decidir como apresentar o conteúdo, mas não pode modif
 - Usar nos painéis dos indicadores gastronômicos o mesmo fundo de cartão (`var(--atlas-card)`), borda de destaque (`var(--atlas-accent)`), raio e espaçamento adotados em `.experience-card__stat`; manter a tipografia gastronômica própria.
 
 
-### Densidade dos indicadores e títulos de detalhamento gastronômico
+### Densidade dos indicadores e títulos de detalhamento das atrações
 
-- Os painéis de indicadores gastronômicos não devem impor altura mínima artificial; sua altura deve acompanhar o conteúdo, com padding vertical compacto e consistente.
-- Os títulos dos painéis de detalhamento (por exemplo, “O que leva” e “Como pedir”) devem usar a mesma linguagem dos rótulos dos indicadores: caixa alta, peso semibold, espaçamento entre letras e cor de texto secundária. Evitar títulos verdes maiores ou serifados nesses painéis.
+- Os painéis de indicadores das fichas de atrações não devem impor altura mínima artificial; sua altura deve acompanhar o conteúdo, com padding vertical compacto e consistente.
+- Os títulos dos painéis de detalhamento das atrações (por exemplo, “O que observar” e “Percurso e experiências”) devem usar a mesma linguagem visual dos rótulos dos indicadores: caixa alta, peso semibold, espaçamento entre letras e cor secundária. Evitar títulos serifados grandes e linhas de destaque espessas nesses painéis.
+- Essas regras se aplicam às fichas de atrações (`experience-card`), não às fichas gastronômicas (`food-card`).
