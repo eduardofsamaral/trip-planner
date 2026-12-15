@@ -170,6 +170,7 @@ permalink: /
   <a href="{{ '/metodo/apresentacao-editorial/' | relative_url }}">Apresentação editorial</a>
   <a href="{{ '/metodo/atracoes/' | relative_url }}">Guia de atrações</a>
   <a href="{{ '/metodo/gastronomia/' | relative_url }}">Guia de gastronomia</a>
+  <a href="{{ '/metodo/hospedagem/' | relative_url }}">Guia de hospedagem</a>
 </nav>
 
 <p class="catalog-note">Todas as viagens consideram Recife (REC) como origem e retorno, com limite de 30 dias corridos porta a porta. A publicação do site não significa que passagens, hospedagens ou passeios estejam reservados.</p>
