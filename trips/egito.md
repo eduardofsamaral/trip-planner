@@ -4,9 +4,9 @@ title: "Egito"
 layout: trip
 editorial_title: "Egito — Entre as pirâmides e o Vale do Nilo"
 trip_summary: >-
-  Uma jornada pela história do Egito Antigo, das pirâmides de Gizé aos grandes templos de Luxor e Aswan. O percurso acompanha o Nilo, combinando sítios arqueológicos monumentais, museus e paisagens ribeirinhas, com Abu Simbel como experiência opcional.
+  Uma jornada pela história do Egito Antigo, das pirâmides de Gizé aos grandes templos de Luxor e Aswan. O percurso segue Cairo/Gizé → Aswan → Luxor, combinando sítios arqueológicos monumentais, museus e paisagens ribeirinhas, com excursão organizada a Abu Simbel desde Aswan.
 trip_status_label: "Em pesquisa · roteiro em revisão"
-trip_budget_note: "Estimativa histórica para duas pessoas, ainda não reconciliada com a logística final. A variante com pernoite em Abu Simbel exige recálculo."
+trip_budget_note: "Estimativa de R$ 37.200–54.000 para duas pessoas, com excursão compartilhada a Abu Simbel desde Aswan; provisão, não cotação."
 trip_facts:
   - label: "Duração total"
     value: "16 dias"
@@ -16,7 +16,7 @@ trip_facts:
     note: "Distribuição de referência"
   - label: "Cidades-base"
     value: "3 principais"
-    note: "Cairo/Gizé, Luxor e Aswan"
+    note: "Cairo/Gizé, Aswan e Luxor"
   - label: "Período"
     value: "Março–abril 2027"
     note: "Janela em pesquisa"
@@ -25,7 +25,7 @@ trip_facts:
     note: "Limite do projeto: 30 dias"
   - label: "Orçamento · 2 pessoas"
     value: "R$ 37.200–54.000"
-    note: "Estimativa a reconciliar"
+    note: "Estimativa atualizada · não é cotação"
 trip_gallery:
   - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Giza-Pyramids.jpg?width=1200"
     alt: "Panorama das Pirâmides de Gizé no deserto"
@@ -53,12 +53,12 @@ trip_gallery:
     credit: "Mohamed abdelzaher · CC BY-SA 4.0"
     source: "https://commons.wikimedia.org/wiki/File:The_Philae_temple.jpg"
 trip_map:
-  description: "O percurso principal acompanha o Vale do Nilo de norte a sul. Cairo aparece novamente no retorno para conexão internacional."
-  sequence: ["Cairo/Gizé", "Luxor", "Aswan", "Cairo"]
+  description: "O percurso começa no Cairo, segue ao sul até Aswan e retorna ao norte por Luxor. Cairo aparece novamente no retorno para conexão internacional."
+  sequence: ["Cairo/Gizé", "Aswan", "Luxor", "Cairo"]
   route:
     - [29.9792, 31.1342]
-    - [25.6872, 32.6396]
     - [24.0889, 32.8998]
+    - [25.6872, 32.6396]
     - [29.9792, 31.1342]
   note: "Abu Simbel está indicado separadamente como experiência opcional; não integra a linha principal da rota."
   points:
@@ -66,14 +66,14 @@ trip_map:
       lat: 29.9792
       lon: 31.1342
       note: "Base inicial e retorno para conexão internacional"
-    - name: "Luxor"
-      lat: 25.6872
-      lon: 32.6396
-      note: "Templos e margem oeste"
     - name: "Aswan"
       lat: 24.0889
       lon: 32.8998
-      note: "Philae e paisagem do Nilo"
+      note: "Base para Philae e excursão opcional a Abu Simbel"
+    - name: "Luxor"
+      lat: 25.6872
+      lon: 32.6396
+      note: "Templos e margem oeste; etapa de retorno ao norte"
     - name: "Abu Simbel"
       lat: 22.3372
       lon: 31.6258
@@ -83,12 +83,12 @@ trip_bases:
   - name: "Cairo/Gizé"
     nights: 5
     role: "Estadia inicial para pirâmides, museus e sítios arqueológicos."
-  - name: "Luxor"
-    nights: 3
-    role: "Base para os templos da margem leste e o patrimônio da margem oeste."
   - name: "Aswan"
     nights: 4
-    role: "Base para Philae, Nilo e avaliação da visita a Abu Simbel."
+    role: "Primeira base no Alto Egito, para Philae, Nilo e avaliação da excursão a Abu Simbel."
+  - name: "Luxor"
+    nights: 3
+    role: "Última base arqueológica, para os templos da margem leste e o patrimônio da margem oeste."
   - name: "Cairo"
     nights: 1
     role: "Noite de conexão antes do retorno internacional a Recife."
@@ -106,23 +106,23 @@ end_city: "Recife"
 
 ### 1. Resumo executivo e ficha de decisão
 
-**Objetivo:** viagem cultural e arqueológica pelo Egito Antigo e pelo Vale do Nilo, com bases no Cairo/Gizé, Luxor e Aswan.
+**Objetivo:** viagem cultural e arqueológica pelo Egito Antigo e pelo Vale do Nilo, com bases no Cairo/Gizé, Aswan e Luxor.
 
 **Estado:** em pesquisa; roteiro em revisão; período principal preservado; nenhuma passagem, hospedagem, ingresso ou excursão reservada.
 
 **Viajantes e premissas:** duas pessoas; quarto duplo confortável, banheiro privativo e ar-condicionado; transporte público quando prático, com serviços organizados onde a logística exigir.
 
-**Experiências centrais:** Pirâmides e Esfinge; Grande Museu Egípcio; Saqqara; Karnak e templos de Luxor; Vale dos Reis; Philae; Abu Simbel como experiência prioritária, mas condicionada à logística.
+**Experiências centrais:** Pirâmides e Esfinge; Grande Museu Egípcio; Saqqara; Philae e paisagem do Nilo; excursão organizada a Abu Simbel desde Aswan; Karnak, Templo de Luxor e Vale dos Reis.
 
 **Janela principal:** março–abril de 2027; datas representativas de 15–30/03/2027, não aprovadas como datas finais.
 
-**Duração e custo:** 16 dias porta a porta, 13 noites; referência de R$ 37.200–54.000 para duas pessoas, ainda não validada para a logística final. A variante com pernoite não foi orçada.
+**Duração e custo:** 16 dias porta a porta, 13 noites; estimativa de R$ 37.200–54.000 para duas pessoas, reavaliada para a sequência atual e excursão compartilhada a Abu Simbel desde Aswan. Pernoite não incluída.
 
-**Viabilidade preliminar:** viável em duração; operação pendente de confirmar voos internacionais/domésticos, trem Luxor–Aswan, bilhetes ferroviários, excursões e logística de Abu Simbel.
+**Viabilidade preliminar:** viável em duração; operação pendente de confirmar voos internacionais/domésticos, trem Aswan–Luxor, bilhetes ferroviários, excursões e logística de Abu Simbel.
 
 **Riscos principais:** calor e poeira no sul; deslocamentos rodoviários longos; mudanças de horários; assédio e golpes turísticos; diferença entre orçamento-base e variante de pernoite em Abu Simbel.
 
-**Decisões preservadas:** Egito independente da Turquia; Marrocos separado; março–abril como janela principal; bases e roteiro de 16 dias mantidos. Abu Simbel permanece opcional, com pernoite terrestre preferencial para estudo, não aprovada.
+**Decisões preservadas:** Egito independente da Turquia; Marrocos separado; março–abril como janela principal; sequência Cairo/Gizé → Aswan → Luxor → Cairo; 16 dias e 13 noites. Abu Simbel será avaliado como excursão organizada desde Aswan; pernoite não aprovada.
 
 ### 2. Atratividade e experiências prioritárias
 
@@ -165,40 +165,40 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 
 ### 4. Viabilidade, rota e duração
 
-**Avaliação preliminar: viável em duração, com 16 dias porta a porta no modelo orçado**, 13 noites e retorno a Recife. Está confortavelmente abaixo do limite de 30 dias. A viabilidade operacional ainda exige validar voos internacionais, voos domésticos Cairo–Luxor e Aswan–Cairo, trem Luxor–Aswan, excursão a Abu Simbel e logística das visitas. O orçamento atual considera Abu Simbel como excursão compartilhada no mesmo dia; se for escolhido pernoite, substituir uma noite de Aswan e recalcular, sem aumentar automaticamente a duração. Vistos, segurança e horários devem ser reconfirmados em fontes oficiais antes da compra.
+**Avaliação preliminar: viável em duração, com 16 dias porta a porta e 13 noites**, abaixo do limite de 30 dias. A operação depende de confirmar voos internacionais, voos domésticos Cairo–Aswan e Luxor–Cairo, trem/transfer Aswan–Luxor e excursão compartilhada a Abu Simbel. O passeio compartilhado consultado dura cerca de 10 horas; será um dia longo, sem outra atividade programada. A pernoite permanece alternativa opcional e não aprovada.
 
 ## Bloco B — Definir o formato da viagem
 
 ### 5. Orçamento resumido e custo-benefício
 
-**Orçamento de referência histórico para duas pessoas (ainda não validado para a logística final):** **R$ 37.200–54.000**, com contingência de 10%, para 16 dias porta a porta e 13 noites, no cenário orçamentário anterior sem pernoite em Abu Simbel. A faixa inclui voos, hospedagem, transporte, atrações/guias, seguro, vistos e despesas diversas, conforme seção 15. A meta intermediária de trabalho indicada é cerca de R$ 45.000 para o casal. Não usar esta faixa para o cenário com pernoite em Abu Simbel sem recalcular.
+**Estimativa atualizada de planejamento para duas pessoas:** **R$ 37.200–54.000**, com contingência de 10%, para 16 dias e 13 noites na sequência Cairo/Gizé → Aswan → Luxor → Cairo, incluindo excursão compartilhada organizada a Abu Simbel desde Aswan. A mudança de ordem mantém dois voos domésticos e um deslocamento terrestre/ferroviário entre as bases; a faixa global permanece como provisão, não cotação. A variante com pernoite em Abu Simbel não está incluída.
 
 ### 6. Rota detalhada e sequência geográfica
 
-**Sequência de referência:** Recife (REC) → Cairo/Gizé → Luxor → Aswan → Cairo (conexão/retorno) → Recife (REC).
+**Sequência de referência adotada:** Recife (REC) → Cairo/Gizé → Aswan → Luxor → Cairo (conexão/retorno) → Recife (REC).
 
-- A rota acompanha o eixo norte–sul do Nilo. O retorno a Cairo no fim é uma exceção operacional justificada pela conectividade internacional e por reduzir o risco de conexão internacional a partir de Aswan.
+- A rota começa no Cairo, segue diretamente a Aswan para a etapa sul e retorna pelo Vale do Nilo até Luxor; o voo Luxor–Cairo encerra o circuito doméstico. A ordem posiciona Aswan e a excursão compartilhada a Abu Simbel antes da etapa arqueológica de Luxor. O retorno a Cairo continua justificado pela conectividade internacional.
 - Evitar idas e vindas intermediárias; concentrar Cairo na estadia inicial e na noite final de conexão.
-- **Abu Simbel:** não é parada obrigatória da rota-base. A pernoite terrestre é uma variante opcional que substitui uma noite de Aswan; a alternativa aérea no mesmo dia só entra se houver ida e volta, transfers e tempo útil suficientes.
+- **Abu Simbel:** não é parada obrigatória da rota-base. A excursão compartilhada organizada desde Aswan é o formato de referência; a pernoite terrestre é alternativa opcional e a opção aérea depende de operação e custo comprovados.
 - Alexandria, Mar Vermelho, Sinai e outros destinos não fazem parte desta versão e não devem ser acrescentados sem reavaliar duração e escopo.
 
 #### Configuração de duração
-- **Cenário orçamentário vigente:** 16 dias porta a porta e 13 noites, sem pernoite em Abu Simbel.
-- **Variante em estudo:** 16 dias e 13 noites, com uma noite em Abu Simbel substituindo uma noite de Aswan; depende de validação de transporte, hospedagem e retorno.
+- **Cenário de referência:** 16 dias porta a porta e 13 noites, com excursão organizada de um dia a Abu Simbel desde Aswan, sem pernoite no destino.
+- **Variante opcional não aprovada:** 16 dias e 13 noites, com uma noite em Abu Simbel substituindo uma noite de Aswan; depende de validação de transporte, hospedagem e retorno e não integra a estimativa principal.
 - **Alternativa curta:** Cairo/Gizé + Luxor, aproximadamente 10–13 dias incluindo voos; Aswan/Abu Simbel ficariam fora dessa configuração.
 
 ### 7. Cidades-base, noites e hospedagem por região
 | Base / cenário | Noites | Como a contagem é formada |
 |---|---:|---|
-| Cairo/Gizé — estadia inicial | 5 | Chegada e dias de visita antes de seguir para Luxor |
-| Luxor | 3 | Margens leste e oeste |
-| Aswan — cenário sem pernoite em Abu Simbel | 4 | Inclui a noite após a visita aérea/retorno no mesmo dia |
+| Cairo/Gizé — estadia inicial | 5 | Chegada e dias de visita antes de seguir para Aswan |
+| Aswan — cenário sem pernoite em Abu Simbel | 4 | Philae, Nilo e excursão opcional a Abu Simbel |
+| Luxor | 3 | Margens leste e oeste, após o deslocamento Aswan–Luxor |
 | Cairo — noite de conexão/retorno | 1 | Margem antes do voo internacional |
 | **Total do cenário de referência sem pernoite em Abu Simbel** | **13** | **Modelo histórico para duas pessoas, 16 dias porta a porta** |
 
-**Variante com pernoite em Abu Simbel (não aprovada):** substituir uma das quatro noites de Aswan por uma noite em Abu Simbel, mantendo 13 noites: Cairo/Gizé 5 + Cairo de retorno 1; Luxor 3; Aswan 3; Abu Simbel 1. O orçamento atual não cobre essa distribuição e não foi recalculado.
+**Variante com pernoite em Abu Simbel (não aprovada):** substituir uma das quatro noites de Aswan por uma noite em Abu Simbel, mantendo 13 noites: Cairo/Gizé 5 + Aswan 3 + Abu Simbel 1 + Luxor 3 + Cairo final 1. Exige orçamento próprio e não integra a estimativa principal.
 
-O orçamento de referência pressupõe quarto duplo confortável, com banheiro privativo e ar-condicionado. As áreas abaixo são **zonas candidatas**, não hotéis escolhidos nem disponibilidade verificada. A seleção final deve comparar o endereço exato, o trajeto com bagagem e o preço total.
+O orçamento de referência pressupõe quarto duplo confortável, com banheiro privativo e ar-condicionado. A visita a Abu Simbel considerada no cenário principal é uma excursão compartilhada desde Aswan, não pernoite no destino. As áreas abaixo são **zonas candidatas**, não hotéis escolhidos nem disponibilidade verificada. A seleção final deve comparar o endereço exato, o trajeto com bagagem e o preço total.
 
 | Base | Áreas candidatas | Vantagens e compromissos a avaliar |
 |---|---|---|
@@ -225,27 +225,25 @@ Os tempos são estimativas por sentido, da hospedagem até a entrada/área de vi
 | Cidade-base | Destino / bate-volta | Foco | Tempo estimado por sentido | Avaliação |
 |---|---|---|---|---|
 | **Cairo/Gizé** | Saqqara + Mênfis | Necrópole de Saqqara, pirâmide de Djoser, sítios funerários e vestígios da antiga capital de Mênfis | Estimar **1h–1h30 porta a porta** por sentido desde hotel central, conforme trânsito e localização da hospedagem | **Recomendado — dia inteiro.** Já está previsto no calendário. Contratar motorista/guia com percurso e preço definidos; a combinação por transporte público tende a consumir muito tempo. |
-| **Aswan** | Abu Simbel — opção aérea ou terrestre com pernoite | Templos de Ramsés II e Nefertari, Patrimônio Mundial da Núbia | Estrada: cerca de **3–3h30 por sentido**; voo: cerca de 40–45 min por trecho, além dos transfers | **Pernoite terrestre opcional e preferencial se encaixar no fluxo (D/E).** Sair de Aswan, visitar conforme horário de entrada, dormir em Abu Simbel e retornar a Aswan no dia seguinte. Substituir uma noite de Aswan, sem acrescentar dia à viagem. Se a sequência não encaixar, manter apenas como alternativa aérea condicional; não fazer bate-volta rodoviário. |
+| **Aswan** | Abu Simbel — opção aérea ou terrestre com pernoite | Templos de Ramsés II e Nefertari, Patrimônio Mundial da Núbia | Estrada: cerca de **3–3h30 por sentido**; voo: cerca de 40–45 min por trecho, além dos transfers | **Excursão compartilhada organizada de dia inteiro — formato de referência.** Saída muito cedo desde Aswan e retorno no mesmo dia; jornada publicada em torno de 10 horas. É cansativa e não deve ser confundida com bate-volta independente ou passeio leve. Confirmar duração, ingresso, guia, alimentação, checkpoints e política de cancelamento. A pernoite terrestre continua como alternativa opcional, não aprovada. |
 | **Luxor** | Dendera — Templo de Hathor | Templo muito bem preservado, teto pintado, capelas e criptas | Cerca de **1h–1h30 por sentido** por estrada; estimar até 1h30 porta a porta | **Opcional — meio dia longo ou dia leve.** Tem valor arqueológico alto, mas não está incluído no calendário atual de 3 noites em Luxor, que já reserva dias para as margens leste e oeste. Incluir apenas substituindo uma visita local ou acrescentando uma noite. |
 | **Luxor (alternativa longa)** | Abydos + Dendera | Templo de Seti I, relevos e lista real de Abydos, além do Templo de Hathor em Dendera | Abydos: cerca de 2h30–3h por estrada por sentido; circuito combinado exige aproximadamente **10–11 h porta a porta** | **Possível, porém muito cansativo — dia inteiro.** Não recomendado na versão atual de 3 noites em Luxor. Só considerar com interesse arqueológico específico e após validar permissões, pontos de controle, horários e segurança. |
 
 ### Destinos que não devem ser bate-voltas neste roteiro
 
-- **Edfu e Kom Ombo:** são mais lógicos como paradas de passagem no deslocamento Luxor–Aswan ou como excursões incluídas em cruzeiro pelo Nilo; não duplicar como ida e volta desde Luxor ou Aswan sem redesenhar o transporte.
-- **Abu Simbel:** não classificar o percurso rodoviário Aswan–Abu Simbel como bate-volta, pois excede 3 horas por sentido. A alternativa terrestre com uma noite em Abu Simbel é a opção preferencial para estudo, mas permanece **opcional**: deve substituir uma noite de Aswan, com retorno a essa cidade no dia seguinte, sem acrescentar dias ou prejudicar o voo Aswan–Cairo. Se o transporte de ida/volta e o horário de visita não se encaixarem, manter Abu Simbel fora do calendário-base e considerar apenas a opção aérea condicional.
+- **Edfu e Kom Ombo:** são mais lógicos como paradas de passagem no deslocamento Aswan–Luxor ou como excursões incluídas em cruzeiro pelo Nilo; não duplicar como ida e volta desde Luxor ou Aswan sem redesenhar o transporte.
+- **Abu Simbel:** não recomendar o percurso rodoviário como bate-volta independente. A decisão atual, porém, considera uma **excursão compartilhada organizada**, com logística de grupo, saída muito cedo e jornada total anunciada em torno de 10 horas. Ela permanece no calendário de referência como dia excepcionalmente longo, seguido por um dia livre/margem em Aswan. Se a operação, o conforto ou os horários não forem satisfatórios, reavaliar a pernoite terrestre (opcional, não aprovada) ou retirar a visita; não converter automaticamente em voo.
 - **Cairo, Luxor e Aswan:** mantêm hospedagens próprias; não devem ser convertidas em excursões umas das outras.
 
 ### Aplicação ao calendário atual
 
-- **Dia 5 — Cairo/Gizé:** manter Saqqara + Mênfis como bate-volta de dia inteiro.
-- **Dia 9 — Luxor:** manter a margem oeste (Vale dos Reis, Hatshepsut e Colossos) como plano atual; Dendera não está incluída.
-- **Dia 12 — Aswan → Abu Simbel:** estudar deslocamento terrestre com pernoite em Abu Simbel como opção preferencial, desde que a saída, visita e hospedagem sejam compatíveis com o horário de entrada. A noite substitui uma noite de Aswan; não aumenta a duração total.
-- **Dia 13 — Abu Simbel → Aswan:** realizar a visita na janela mais adequada e retornar a Aswan por estrada ou voo confirmado. Não programar outra excursão neste dia; preservar margem para atrasos e para o voo Aswan–Cairo do dia seguinte.
-- **Alternativa sem pernoite:** voo de ida e volta no mesmo dia, somente se horários e transfers oferecerem tempo útil suficiente. Se nenhuma das opções preservar o fluxo, retirar Abu Simbel do calendário-base e mantê-lo como extensão opcional, sem comprometer o retorno a Cairo.
+- **Cairo/Gizé (primeira base):** manter Saqqara + Mênfis como bate-volta de dia inteiro, além das atrações do Cairo e de Gizé.
+- **Aswan (segunda base):** concentrar Philae, visitas locais e a avaliação da excursão organizada a Abu Simbel. A excursão compartilhada desde Aswan é a alternativa de interesse do usuário, mas duração, horário de saída, tempo no complexo e retorno precisam ser confirmados; a longa jornada rodoviária não deve ser tratada como passeio leve.
+- **Abu Simbel:** a pernoite terrestre permanece alternativa opcional, não aprovada. Se escolhida futuramente, substituir uma noite de Aswan e manter o retorno a essa base antes de seguir para Luxor. A opção aérea no mesmo dia depende de operação, transfers e tempo útil suficientes.
+- **Luxor (terceira base):** manter um dia para a margem leste (Karnak e Templo de Luxor) e outro para a margem oeste (Vale dos Reis, Hatshepsut e Colossos), com o terceiro dia como margem/visita complementar. Dendera não está incluída.
+- **Transfer Aswan → Luxor:** programar trem diurno ou transfer organizado, sem atração com horário rígido no dia de chegada. Edfu e Kom Ombo permanecem paradas opcionais de passagem, não visitas automaticamente incluídas.
+- **Retorno:** voar de Luxor para Cairo e manter a noite final de conexão antes do voo internacional.
 - **Dendera / Abydos:** opções adicionais em pesquisa, não acrescentadas às noites ou ao calendário-base.
-
-
-A sequência sugerida é Recife → Cairo/Gizé → Luxor → Aswan → Cairo (ou conexão internacional alternativa) → Recife. Comparar voo e trem entre Cairo e Luxor, e transporte aéreo/rodoviário entre Luxor e Aswan. Para Abu Simbel, considerar excursão organizada ou voo, verificando horários e condições locais. Não comprar conexões apertadas em bilhetes separados.
 
 ### Versão mais curta
 
@@ -603,7 +601,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 
 
-<p><strong>Formato:</strong> pernoite terrestre opcional e preferencial para estudo, substituindo uma noite de Aswan; voo de ida e volta no mesmo dia apenas se confirmado.</p>
+<p><strong>Formato de referência:</strong> excursão compartilhada organizada de um dia desde Aswan, com saída cedo e retorno no mesmo dia. A pernoite terrestre é alternativa opcional, não aprovada; voo no mesmo dia é apenas alternativa sujeita à operação.</p>
 </section>
   <section class="experience-card__detail"><h6>Ingresso</h6><p>Não utilizar a antiga referência de EGP 822 sem validação oficial. Consultar a tabela oficial vigente e confirmar o perfil de visitante e as inclusões antes da viagem.</p></section>
 </div>
@@ -792,7 +790,7 @@ Classificação aplicada apenas às atrações deste roteiro: **A** — transpor
 | Aswan — Philae | B | Transporte até a marina e barco local até a ilha | Barco/transfer local organizado; guia opcional | Meio dia, incluindo embarque e visita | Confirmar ponto de embarque, tarifa e horários |
 | Aswan — passeio pelo Nilo e vilarejos núbios | C | Algumas partes podem ser feitas independentemente, mas dependem de barco e acesso local | Barqueiro/operador local com preço e retorno combinados | Meio dia; evitar aceitar transporte informal sem preço claro | Confirmar operador, duração, inclusões e ponto de retorno |
 | Abu Simbel desde Aswan — voo | E | Não é acesso terrestre autônomo; depende de voo sazonal e transfer local | Bilhete aéreo e transfer aeroporto–templos, reservados separadamente ou em pacote | Pode viabilizar visita no mesmo dia; voos de cerca de 45 min por trecho e permanência de aproximadamente 1h30–2h no sítio | Confirmar operação na data, ida e volta, bagagem, transfer, cancelamento e margem |
-| Abu Simbel desde Aswan — estrada | D | Não tratar como bate-volta independente | Excursão/transfer terrestre organizado; **somente com pernoite no destino** para cumprir a regra do projeto | Cerca de 280–300 km e 3–3h30 por sentido; a jornada de ida e volta no mesmo dia não atende ao limite de 3 h | Confirmar operador, condições da estrada, checkpoints, passaporte, hospedagem e retorno |
+| Abu Simbel desde Aswan — excursão rodoviária compartilhada | D | Não é adequada como deslocamento independente; exige operador organizado | Excursão compartilhada de dia inteiro com pickup e retorno a Aswan | Produto consultado anuncia cerca de 10 h totais; estrada de aproximadamente 3–3h30 por sentido | Confirmar se ingresso e guia estão incluídos, hora de saída/retorno, checkpoints, alimentação, conforto do veículo e cancelamento. Dia seguinte reservado para descanso/margem. |
 
 <!-- PUBLIC:START -->
 
@@ -803,22 +801,22 @@ Classificação aplicada apenas às atrações deste roteiro: **A** — transpor
 #### Distribuição diária — 16 dias
 | Dia | Base | Plano |
 |---|---|---|
-| 1 | Em trânsito | Saída de Recife |
-| 2 | Cairo/Gizé | Chegada e descanso |
-| 3 | Cairo/Gizé | Planalto de Gizé: pirâmides, Esfinge e mirantes |
-| 4 | Cairo | Grande Museu Egípcio |
-| 5 | Cairo | Saqqara e, se houver disposição, Mênfis |
-| 6 | Cairo | Cidadela, Mesquita de Muhammad Ali e Khan el-Khalili |
-| 7 | Luxor | Deslocamento para Luxor e passeio leve |
-| 8 | Luxor | Karnak e Templo de Luxor |
-| 9 | Luxor | Vale dos Reis, Hatshepsut e Colossos de Memnon |
-| 10 | Aswan | Deslocamento para Aswan |
-| 11 | Aswan | Philae, passeio pelo Nilo e centro |
-| 12 | Aswan | Cenário-base: visita aérea de ida e volta a Abu Simbel apenas se houver operação confirmada; caso contrário, dia livre em Aswan. Variante opcional: deslocamento terrestre e pernoite em Abu Simbel, substituindo uma noite de Aswan |
-| 13 | Aswan / Abu Simbel → Aswan | No cenário-base, dia livre em Aswan. Na variante com pernoite, retorno de Abu Simbel a Aswan; não programar excursão adicional |
-| 14 | Cairo ou trânsito | Retorno e conexão |
-| 15 | Em trânsito | Voo de retorno |
-| 16 | Recife | Chegada conforme malha aérea |
+| 1 | Em trânsito | Saída de Recife (REC), com conexão(ões) internacional(is). |
+| 2 | Cairo/Gizé | Chegada ao Cairo, imigração, transfer e descanso. **Noite 1/5.** |
+| 3 | Cairo/Gizé | Planalto de Gizé: pirâmides, Esfinge e mirantes. **Noite 2/5.** |
+| 4 | Cairo/Gizé | Grande Museu Egípcio. **Noite 3/5.** |
+| 5 | Cairo/Gizé | Saqqara e Mênfis em excursão de dia inteiro. **Noite 4/5.** |
+| 6 | Cairo/Gizé | Cidadela, Mesquita de Muhammad Ali e Khan el-Khalili, conforme ritmo e condições locais. **Noite 5/5.** |
+| 7 | Aswan | Voo doméstico Cairo–Aswan; check-in e passeio leve apenas se o horário permitir. **Noite 1/4.** |
+| 8 | Aswan | Philae, passeio pelo Nilo e centro de Aswan. **Noite 2/4.** |
+| 9 | Aswan | **Excursão compartilhada organizada a Abu Simbel**, com saída muito cedo, visita aos dois templos conforme ingresso/tempo contratado e retorno a Aswan. Jornada estimada em cerca de 10 horas; não marcar outra atividade neste dia. **Noite 3/4.** |
+| 10 | Aswan | Dia de recuperação e visitas locais flexíveis; manter como margem para alterações da excursão ou descanso. **Noite 4/4.** |
+| 11 | Luxor | Trem diurno ou transfer organizado Aswan–Luxor. Sem atração com horário rígido na chegada. Edfu e Kom Ombo somente se forem contratados como paradas de passagem. **Noite 1/3.** |
+| 12 | Luxor | Margem leste: Karnak e Templo de Luxor. **Noite 2/3.** |
+| 13 | Luxor | Margem oeste: Vale dos Reis, Templo de Hatshepsut e Colossos de Memnon. **Noite 3/3.** |
+| 14 | Cairo | Voo doméstico Luxor–Cairo; transfer e pernoite de proteção para o voo internacional. **Noite final 1/1.** |
+| 15 | Em trânsito | Voo internacional Cairo–Recife, conforme bilhete e conexões. |
+| 16 | Recife | Chegada a Recife (REC). Fim da viagem. |
 
 ### 13. Mapas
 
@@ -832,7 +830,7 @@ Os mapas representam os grupos efetivamente considerados. São referências visu
 ### 14. Transportes internacionais e internos
 
 #### Transporte detalhado — aeroportos, cidades e atrações
-A combinação mais prática para este roteiro é usar **voo doméstico nos trechos longos Cairo–Luxor e Aswan–Cairo, trem ou transfer rodoviário entre Luxor e Aswan, e excursão/transfer organizado para Abu Simbel**. Os tempos abaixo são estimativas de planejamento, não horários confirmados; verificar operação, preço, segurança e disponibilidade para as datas escolhidas.
+A combinação mais prática para este roteiro é usar **voo doméstico nos trechos longos Cairo–Aswan e Luxor–Cairo, trem ou transfer rodoviário entre Aswan e Luxor, e excursão/transfer organizado para Abu Simbel**. Os tempos abaixo são estimativas de planejamento, não horários confirmados; verificar operação, preço, segurança e disponibilidade para as datas escolhidas.
 
 #### Recife (REC) → Cairo (CAI)
 
@@ -848,11 +846,11 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 - Para Saqqara e Mênfis, contratar motorista/guia por período ou excursão com roteiro, inclusões e preço fechados. São visitas fora do centro e a combinação por transporte público pode consumir muito tempo.
 - Em todos os trajetos, combinar preço/uso do taxímetro antes de iniciar e evitar ofertas espontâneas de transporte ou guia.
 
-#### Cairo → Luxor
+#### Cairo → Aswan
 
 | Modal | Tempo indicativo | Observações |
 |---|---:|---|
-| Voo doméstico | cerca de 1 h de voo, além de traslados e procedimentos aeroportuários | **Opção recomendada** para preservar tempo de visita. Comparar horários, bagagem e aeroportos. |
+| Voo doméstico direto | cerca de 1 h 20 min–1 h 30 min de voo, além de traslados e procedimentos aeroportuários | **Opção recomendada** para chegar a Aswan e organizar a excursão ao sul. Comparar horários, bagagem e aeroportos. |
 | Trem noturno / sleeper | aproximadamente 9,5–10,5 h | Pode poupar uma noite de hotel; confirmar cabine, operador, estação e política de venda para estrangeiros. |
 | Trem diurno | aproximadamente 9–11 h | Alternativa para quem prefere viajar de dia; conferir classe e duração do serviço específico. |
 | Ônibus | em geral 9–10 h ou mais | Pode ser econômico, mas tende a ser menos confortável e sujeito a variação de tempo. |
@@ -869,7 +867,7 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 - A travessia do Nilo pode ser feita por ferry local em determinados pontos, mas a disponibilidade e a localização do embarque devem ser confirmadas. Para visitar vários sítios no mesmo dia, transfer rodoviário costuma ser mais simples.
 - Confirmar por escrito duração, pontos de parada, ingressos incluídos ou não, tempo de espera e preço de retorno. Começar cedo por causa do calor.
 
-#### Luxor → Aswan
+#### Aswan → Luxor
 
 | Modal | Tempo indicativo | Observações |
 |---|---:|---|
@@ -884,29 +882,29 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 #### Aswan → Abu Simbel → Aswan
 
 - Abu Simbel fica a aproximadamente **280–300 km de Aswan**. A viagem rodoviária leva cerca de **3–3,5 h por trecho**, antes de considerar embarque, paradas e procedimentos locais. Portanto, a excursão rodoviária de ida e volta no mesmo dia **não atende ao limite de bate-volta do projeto** e deixa de ser recomendada como tal.
-- **Opção terrestre com pernoite — preferencial, mas opcional:** contratar transporte organizado de Aswan a Abu Simbel, visitar os templos conforme o horário de chegada e de última entrada, dormir uma noite e retornar a Aswan no dia seguinte. Essa alternativa evita seis a sete horas de estrada no mesmo dia e pode permitir uma visita cedo ou o espetáculo noturno, se estiverem operando. A pernoite deve substituir uma noite de Aswan; não acrescentar dia à viagem.
-- Antes de incorporá-la ao calendário, confirmar por escrito o transporte de ida e volta (ou a combinação estrada/voo), bagagem, ponto de embarque, duração da visita, horário de check-in, disponibilidade de hospedagem e margem para o voo Aswan–Cairo do dia seguinte. A rota aérea Abu Simbel–Cairo não deve ser presumida como direta; planejar o retorno via Aswan.
-- **Opção aérea no mesmo dia:** voos Aswan–Abu Simbel duram cerca de 40–45 minutos por trecho, mas horários e frequências variam. Só manter essa opção se houver ida e volta na data, transfers entre aeroporto e templos e tempo útil suficiente no sítio.
-- Se a pernoite exigir uma noite adicional, deslocamento de retorno incompatível ou conexão apertada com Cairo, não a tornar obrigatória: manter Abu Simbel como extensão opcional ou retirar do calendário-base. Não comprar conexões apertadas em bilhetes separados.
+- **Excursão compartilhada de um dia — formato de referência:** contratar operador com pickup no hotel, transporte de ida e volta, horário de saída e retorno definidos e confirmação explícita sobre ingresso e guia. O produto pesquisado anuncia aproximadamente 10 horas; reservar o dia inteiro e não combinar com outra atração.\n- **Pernoite terrestre — alternativa opcional:** se a excursão de um dia se mostrar excessivamente cansativa ou se o usuário preferir uma visita mais tranquila, estudar uma noite em Abu Simbel, substituindo uma noite de Aswan. Não acrescentar dia automaticamente; validar hospedagem e retorno antes de mudar o calendário.
+- Para a excursão de um dia, confirmar por escrito o transporte de ida e volta, bagagem, ponto de embarque, duração real, ingresso, guia, horário de retorno e política de cancelamento. Se a pernoite alternativa for considerada, confirmar também hospedagem e margem para o deslocamento Aswan–Luxor. A rota aérea Abu Simbel–Cairo não deve ser presumida como direta; planejar qualquer retorno via Aswan.
+- **Opção aérea:** permanece uma alternativa de comparação, não a premissa principal. Só considerar se houver ida e volta na data, transfers entre aeroporto e templos e tempo útil suficiente no sítio; comparar o custo total com a excursão compartilhada.
+- Se a excursão compartilhada não operar na data ou não oferecer condições aceitáveis, não presumir que a alternativa aérea ou a pernoite estará disponível; manter Abu Simbel opcional até validar um plano executável. Não comprar conexões apertadas em bilhetes separados.
 - Ônibus público pode ser considerado apenas após confirmar horários de ida e volta, política para visitantes estrangeiros, acesso à hospedagem e tempo disponível no sítio. Não presumir que o retorno seja flexível.
 - Levar passaporte e reconfirmar checkpoints, instruções locais, regras de acesso, horários e condições de segurança pouco antes do deslocamento.
 
-#### Aswan → Cairo e retorno internacional
+#### Luxor → Cairo e retorno internacional
 
 | Modal | Tempo indicativo | Observações |
 |---|---:|---|
-| Voo doméstico | cerca de 1 h 20 min de voo, além de traslados e procedimentos | **Opção recomendada** para retornar ao Cairo e conectar com o voo internacional. |
+| Voo doméstico direto | cerca de 1 h–1 h 45 min de voo, além de traslados e procedimentos | **Opção recomendada** para retornar ao Cairo e conectar com o voo internacional. |
 | Trem noturno / sleeper | aproximadamente 12–13 h | Alternativa longa; considerar conforto e chegada após uma noite de viagem. |
 | Trem diurno ou ônibus | muitas horas | Usar apenas se o preço/experiência justificar o tempo adicional. |
 
-- Priorizar voo Aswan–Cairo com margem confortável antes do voo internacional. Se forem bilhetes separados, considerar pernoite no Cairo; não depender de conexão curta após excursão ou trem longo.
+- Priorizar voo Luxor–Cairo com margem confortável antes do voo internacional. Se forem bilhetes separados, considerar pernoite no Cairo; não depender de conexão curta após excursão ou trem longo.
 - Confirmar aeroporto de chegada e partida, franquia de bagagem e tempo de deslocamento até a hospedagem ou terminal internacional.
 
 ### Ordem de reservas e pontos de atenção
 
 1. Definir primeiro os voos internacionais REC–CAI e CAI–REC (ou alternativa multi-city), com conexões protegidas.
-2. Confirmar em seguida o trecho Aswan–Cairo, pois ele condiciona o retorno internacional; acrescentar uma noite de margem no Cairo se os bilhetes forem separados.
-3. Comparar e reservar Cairo–Luxor e Luxor–Aswan conforme horários reais, priorizando voo no trecho longo e trem diurno no trecho entre as cidades do Alto Egito, se a opção for independente.
+2. Confirmar em seguida o trecho Luxor–Cairo, pois ele condiciona o retorno internacional; manter a noite final de margem no Cairo.
+3. Comparar e reservar Cairo–Aswan e Aswan–Luxor conforme horários reais, priorizando voo direto no trecho Cairo–Aswan e trem diurno ou transfer organizado no trecho entre as cidades do Alto Egito.
 4. Contratar com antecedência os traslados/guias para Saqqara/Mênfis, margem oeste de Luxor e Abu Simbel; obter por escrito itinerário, inclusões, preço e política de cancelamento.
 5. Conferir a política atual de venda de bilhetes ferroviários para estrangeiros nos canais da ENR; não depender de informação antiga sobre compra online.
 6. Não combinar Abu Simbel, deslocamento longo e voo internacional no mesmo dia. Manter margem para atrasos, calor e alterações operacionais.
@@ -920,16 +918,16 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 #### Orçamento individual — Egito
 <badge>Estimativa modelada — não é cotação</badge>
 
-**Escopo do orçamento atualmente modelado:** duas pessoas, quarto duplo, padrão confortável (hotéis de categoria intermediária/4 estrelas bem avaliados, banheiro privativo e ar-condicionado; sem resorts de luxo), 16 dias porta a porta, 13 noites de hospedagem no cenário anterior sem pernoite em Abu Simbel (Cairo/Gizé, incluindo a noite de retorno; Luxor; Aswan), bagagem despachada quando necessária, refeições regulares, atrações principais, visita a Abu Simbel modelada no cenário anterior sem pernoite e seguro. **A premissa rodoviária de ida e volta no mesmo dia foi posteriormente considerada incompatível com o limite de bate-volta; portanto, o orçamento deve ser tratado como referência histórica, não como custo validado do roteiro executável.** Origem e retorno Recife (REC). **Este valor não representa o custo da alternativa do calendário com pernoite em Abu Simbel**; se essa alternativa for escolhida, substituir uma noite de Aswan pela noite em Abu Simbel e recalcular hospedagem, alimentação e transporte.
+**Escopo atualizado:** duas pessoas, quarto duplo confortável (categoria intermediária/4 estrelas bem avaliada, banheiro privativo e ar-condicionado), 16 dias porta a porta, 13 noites distribuídas em Cairo/Gizé (5), Aswan (4), Luxor (3) e Cairo final (1), voos internacionais desde/para Recife, dois voos domésticos (Cairo–Aswan e Luxor–Cairo), trem diurno ou transfer organizado Aswan–Luxor, deslocamentos locais, excursão compartilhada organizada de um dia a Abu Simbel desde Aswan, atrações principais, refeições regulares, seguro e vistos. A excursão compartilhada é estimada em aproximadamente 10 horas e exige saída muito cedo; o dia seguinte em Aswan fica livre para recuperação/margem. A estimativa não inclui pernoite em Abu Simbel, cruzeiro pelo Nilo, tumbas especiais nem entrada no interior de Quéops.
 
-**Ressalva logística:** esta estimativa foi modelada antes da revisão da classificação de Abu Simbel e ainda incorpora uma excursão compartilhada rodoviária no mesmo dia, modalidade que não atende ao limite de até 3 horas por sentido. Não representa o custo de uma pernoite em Abu Simbel nem deve ser usada como custo final da logística executável. Se a opção terrestre for aprovada e couber no fluxo, recalcular hospedagem (substituição de uma noite de Aswan, sem aumento automático de noites), transporte de ida e volta, alimentação e eventuais voos. Se a opção não couber sem alongar ou prejudicar a sequência, mantê-la como extensão opcional fora do orçamento-base.
+**Revisão da estimativa:** a ordem das bases mudou, mas a estrutura mantém dois voos domésticos e um deslocamento entre Aswan e Luxor. Abu Simbel foi modelado como excursão organizada compartilhada desde Aswan, em vez de presumir pernoite ou voo doméstico. A faixa total permanece como provisão de planejamento alinhada às premissas atuais; não é tarifa contratável nem orçamento fechado. A variante com pernoite em Abu Simbel exige orçamento separado.
 
-**Referências de preço consultadas em 11/12/2026:**
+**Referências de preço consultadas em 14/12/2026:**
 - KAYAK indica voos REC–CAI de ida e volta normalmente entre R$ 7.012 e R$ 8.745 por pessoa para buscas com partida em abril nos últimos 12 meses; uma oferta recente foi inferior, mas sujeita a disponibilidade. Para 2027, a faixa internacional abaixo é uma provisão ampliada, não uma tarifa disponível: https://www.kayak.com.br/voos/Recife-Guararapes-Intl-REC/Cairo-CAI
 - Como referência de hospedagem, páginas de reserva indicam médias atuais de aproximadamente US$ 66/noite para hotel 4 estrelas no Cairo e US$ 108 em Aswan; em Luxor, uma amostra de hotéis acompanhados apresentou média de €97 para abril e €141 para hotel 4 estrelas em novembro. A amostra é pequena e não representa garantia para 2027: https://www.booking.com/city/eg/cairo.html ; https://www.booking.com/city/eg/aswan.html ; https://stayversus.com/en/egypt/luxor/prices/
-- Voos domésticos Cairo–Luxor aparecem com frequência diária e tarifas observadas a partir de US$ 113, variando conforme companhia, bagagem e data: https://www.google.com/travel/flights/flights-from-cairo-to-luxor.html
-- O trem Luxor–Aswan tem duração indicativa de cerca de 3–3h15 e tarifas de estrangeiro variáveis; a referência independente lista opções desde US$ 10 por trecho em serviços específicos, enquanto classes superiores custam mais: https://www.seat61.com/Egypt.htm
-- Excursões compartilhadas a Abu Simbel aparecem em torno de US$ 40–70 por pessoa; opção compartilhada com ingresso incluído em torno de US$ 65 por pessoa, sujeita ao produto/data: https://www.theegyptguides.com/things-to-do/abu-simbel-day-trip-from-aswan/
+- Como referência indicativa, uma busca para março/2027 encontrou tarifas CAI–ASW de ida e volta desde cerca de EGP 10.404 em combinações específicas; não equivale a uma cotação do trecho de ida necessário ao roteiro nem garante franquia de bagagem: https://flycheapclub.com/en/from-cairo/explore/route-months/asw-2027/
+- O trem Aswan–Luxor tem duração indicativa de cerca de 3–4 h; preços variam por classe e serviço, e a compra para estrangeiros deve ser confirmada diretamente com o operador/agente: https://www.seat61.com/Egypt.htm
+- Excursão compartilhada a Abu Simbel desde Aswan: referência publicada em dezembro/2026 de US$ 40–70 por pessoa para transporte compartilhado (ingresso pode ser extra) e cerca de US$ 65 por pessoa para produto guiado com ingresso incluído; duração anunciada em torno de 10 horas. Para duas pessoas, provisionar aproximadamente US$ 130 (cerca de R$ 741 ao câmbio de modelagem de R$ 5,70/US$), antes de gorjetas/extras e sujeito a data e inclusões: https://www.theegyptguides.com/things-to-do/abu-simbel-day-trip-from-aswan/; opção all-inclusive para dois adultos aparece a US$ 260: https://www.haqqitours.com/en/egypt/aswan/tours/abu-simbel-temple-day-trip-from-aswan/
 
 **Câmbio de referência da modelagem (11/12/2026):** US$ 1 ≈ R$ 5,70 e EGP 1 ≈ R$ 0,1065. São taxas indicativas de mercado, não taxas garantidas de cartão, banco ou câmbio. Fontes: https://www.waverate.app/rates/usd-to-brl ; https://tollbit.forbes.com/advisor/money-transfer/currency-converter/egp-brl/
 
@@ -938,10 +936,10 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 | Categoria | Casal — faixa estimada | Premissas |
 |---|---:|---|
 | Passagens internacionais REC–CAI–REC | R$ 14.000–18.000 | Duas passagens econômicas; faixa modelada a partir das referências atuais e incerteza até 2027. Evitar conexões que exijam visto de trânsito não disponível. |
-| Hospedagem | R$ 5.900–8.900 | 13 noites em quarto duplo confortável; Cairo/Gizé (incluindo retorno), Luxor e Aswan; impostos e variação de localização considerados em faixa. |
-| Transporte interno | R$ 4.500–7.500 | Dois voos domésticos (Cairo–Luxor e Aswan–Cairo), trem diurno Luxor–Aswan, traslados aeroportuários, deslocamentos urbanos e transfers necessários. |
+| Hospedagem | R$ 5.900–8.900 | 13 noites em quarto duplo confortável: Cairo/Gizé 5, Aswan 4, Luxor 3 e Cairo final 1; impostos e variação de localização considerados em faixa. |
+| Transporte interno | R$ 4.500–7.500 | Voo Cairo–Aswan, voo Luxor–Cairo, trem diurno ou transfer organizado Aswan–Luxor, traslados aeroportuários e deslocamentos urbanos; margem para bagagem e variação tarifária. |
 | Alimentação | R$ 4.100–5.900 | Duas pessoas; cafés da manhã conforme hotel e refeições simples/intermediárias, água e bebidas não alcoólicas. |
-| Atrações, guias e excursões | R$ 3.800–6.200 | Modelo anterior: ingressos principais, Saqqara/Mênfis, Luxor, Philae e excursão rodoviária compartilhada a Abu Simbel. Esta última premissa é incompatível com o limite de bate-volta; recalcular para voo comprovado ou pernoite. Não inclui tumbas especiais nem Quéops por dentro. |
+| Atrações, guias e excursões | R$ 3.800–6.200 | Ingressos principais, Saqqara/Mênfis, atrações de Luxor, Philae, guias/transfers locais e excursão compartilhada de um dia a Abu Simbel desde Aswan (provisão de cerca de US$ 130 para o casal com ingresso incluído, a reconfirmar). Não inclui tumbas especiais nem Quéops por dentro. |
 | Seguro-viagem | R$ 600–1.100 | Duas pessoas, 16 dias, cobertura médica e assistência; cotação individual futura necessária. |
 | Vistos | R$ 350–500 | Provisão para dois e-Visa de entrada única, atualmente US$ 30 cada, mais variação cambial/taxas. |
 | Internet, gorjetas e despesas diversas | R$ 600–1.000 | eSIM/chip, gorjetas, taxas pequenas e margem de gastos locais. |
@@ -954,7 +952,7 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 
 #### Comparativo sazonal — período principal x alternativo
 
-**Limite desta comparação:** as faixas de orçamento preservam o modelo anterior, que incluía excursão rodoviária de ida e volta a Abu Simbel no mesmo dia. Essa premissa não atende ao limite de deslocamento do projeto e não é uma opção executável recomendada. As duas faixas são mantidas apenas para comparação sazonal histórica; o transporte e o custo de Abu Simbel precisam ser recalculados para uma alternativa válida (voo com operação comprovada ou pernoite terrestre), antes de usar o total como orçamento final.
+**Limite desta comparação:** as faixas sazonais consideram a excursão compartilhada organizada de um dia a Abu Simbel desde Aswan, com jornada longa estimada em cerca de 10 horas e provisão de aproximadamente US$ 130 para duas pessoas com ingresso incluído. Não incluem pernoite no destino; confirmar duração, inclusões e operação para as datas.
 
 **Alternativa comparada:** outubro–novembro de 2027, com datas representativas de 01–16/11/2027 (16 dias porta a porta). O escopo é idêntico ao cenário principal: duas pessoas, 13 noites, mesmas cidades, atrações, conforto, bagagem, categorias e contingência. A alternativa não altera a escolha principal.
 
@@ -1122,6 +1120,7 @@ Pendências e decisões: a consolidar. Sugestões e alternativas não constituem
 
 #### Histórico de alterações
 
+- **14/12/2026 — reorganização da rota, calendário e orçamento:** adotada a sequência Recife (REC) → Cairo/Gizé → Aswan → Luxor → Cairo → Recife (REC). Distribuição de 16 dias e 13 noites: Cairo/Gizé 5, Aswan 4, Luxor 3 e Cairo final 1. Abu Simbel aparece no calendário como excursão compartilhada organizada desde Aswan, seguida por um dia livre/margem. A estimativa de R$ 37.200–54.000 foi reavaliada para essa logística e inclui provisão para o passeio; pernoite permanece opcional e não aprovada.
 - **13/12/2026 — adequação à Skill v1.33:** reorganizadas as seções na sequência obrigatória de 20 tópicos e quatro blocos; criada visão rápida, sumário e índice local; adicionada galeria inicial de quatro fotografias com licenças CC verificadas; separadas as atrações por cidade/região da classificação de acesso A–E; criada seção independente de gastronomia, pratos regionais e fichas de restaurantes; fotos de restaurantes não foram reproduzidas quando a licença era incerta, mantendo links de consulta e justificativa. O comparativo sazonal completo foi movido para o orçamento detalhado (viagem elegível pelo painel: 9/10 critérios); adicionadas janelas sazonais por atração. Corrigida a apresentação de Abu Simbel: excursão rodoviária de ida e volta no mesmo dia não é recomendada por exceder o limite de 3 horas por sentido; pernoite continua opcional e não aprovada. O orçamento anterior foi preservado como referência histórica, mas explicitamente marcado como não validado para a logística final. Recife (REC), 16 dias, 13 noites, março–abril/2027 e separação da Turquia/Marrocos foram preservados. Nenhuma reserva ou alteração estrutural de rota foi realizada. Atlas mestre não alterado.
 - **11/12/2026:** aplicada a Skill v1.6: criada a tabela “Cidades-base e noites” e, imediatamente em seguida, a seção “Bate-voltas por cidade-base”. Saqqara/Mênfis desde Cairo e Abu Simbel desde Aswan foram formalizados como excursões do plano-base; Dendera e Abydos foram avaliados como opcionais, com tempos e impacto na estadia de Luxor. Edfu e Kom Ombo foram diferenciados como paradas de passagem/cruzeiro. Incluída galeria fotográfica licenciada com créditos. Nenhuma noite foi adicionada e nenhuma reserva foi feita.
 

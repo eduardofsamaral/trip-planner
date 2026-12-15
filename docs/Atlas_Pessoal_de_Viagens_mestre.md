@@ -40,7 +40,7 @@ Os resumos abaixo servem apenas para localizar o roteiro e recuperar seu estado 
 | 02 | Japão — história e cultura tradicional | Em pesquisa. Outono/2027 é a janela principal escolhida; 19 noites no Japão como referência, com uma noite em Nagoya. Sakura permanece como material de referência para possível viagem futura. | [Japão](../trips/02_japao.md) |
 | 03 | Dolomitas, Cinque Terre, Suíça e Floresta Negra | Em desenvolvimento. 18 noites-base; setembro/2027 como janela principal. Florença permanece etapa intermediária em estudo. Aeroportos de entrada/saída e duração porta a porta precisam de validação final. | [Europa — Alpes e Floresta Negra](../trips/03_dolomitas-cinque-terre-suica-floresta-negra.md) |
 | 04 | Aurora Boreal — Oslo, Tromsø, Islândia e Lapônia | Em desenvolvimento. Janela principal recomendada: fim de fevereiro/início de março de 2028 (referência flexível 20/02–10/03, não datas confirmadas). Agrupamento: Recife → Oslo → Tromsø → Reykjavík (Islândia) → Helsinki → Rovaniemi (Lapônia finlandesa) → Helsinki → Recife. Saariselkä/Inari seguem em comparação; validar malha 2027/28 e manter até 30 dias porta a porta. | [Aurora Boreal](../trips/04_aurora-boreal.md) |
-| 05 | Egito — civilização do Nilo | Em pesquisa. Viagem independente da Turquia; Cairo/Gizé, Luxor, Aswan e Abu Simbel estão em avaliação. Extensão ao sul e logística final permanecem pendentes. | [Egito](../trips/egito.md) |
+| 05 | Egito — civilização do Nilo | Em pesquisa. Viagem independente da Turquia; sequência de referência adotada: Cairo/Gizé → Aswan → Luxor → Cairo. 16 dias e 13 noites como referência; excursão a Abu Simbel desde Aswan e logística final ainda em avaliação. | [Egito](../trips/egito.md) |
 | 06 | América do Sul — Atacama, Peru e Patagônia | Desejado / agrupamento em avaliação. Atacama–Peru e Patagônia podem exigir viagens independentes para manter ritmo confortável e duração adequada. | [América do Sul](../trips/06_america-do-sul.md) |
 | 07 | México — Yucatán | Desejado / pesquisa inicial. Valladolid e Mérida aparecem como cidades-base candidatas; roteiro ainda precisa de desenvolvimento. | [México — Yucatán](../trips/07_mexico-yucatan.md) |
 | 08 | Canadá — Montreal, Quebec City, Ottawa e Toronto | Roteiro-base aprovado para orçamento: outono/2027, 16 noites e Niagara Falls como bate-volta desde Toronto. Datas e cotações ainda pendentes. | [Canadá](../trips/08_canada.md) |
@@ -69,7 +69,7 @@ A lista abaixo contém somente decisões ou verificações que afetam o desenho 
 - [ ] **China (01):** validar duração porta a porta, voos e conexões internacionais sem exigência de visto de trânsito não atendida.
 - [ ] **Japão (02):** confirmar horários e conexões internas e validar a margem total de dias com os voos reais.
 - [ ] **Europa (03):** comparar aeroportos de entrada e saída e confirmar a duração porta a porta dentro do limite.
-- [ ] **Egito (05):** decidir a configuração final de Aswan e Abu Simbel e validar os deslocamentos.
+- [ ] **Egito (05):** validar a logística da excursão a Abu Simbel desde Aswan e os deslocamentos Cairo–Aswan, Aswan–Luxor e Luxor–Cairo.
 - [ ] **América do Sul (06):** definir se Atacama–Peru e Patagônia serão dois roteiros independentes.
 - [ ] **Turquia (11):** concluir orçamento isolado e validar a sequência logística, mantendo o limite de 30 dias.
 - [ ] **Aurora Boreal (04):** validar voos e conexões para a janela recomendada de fim de fevereiro/início de março de 2028 e escolher a base da Lapônia.
@@ -87,6 +87,8 @@ Atualizar este documento somente quando houver mudança em:
 Não copiar para cá tabelas de atrações, horários, custos detalhados, hotéis, transportes por trecho, vistos, contatos, mapas ou listas extensas de tarefas. Esses conteúdos pertencem ao documento individual correspondente. Quando uma informação mudar, atualizar primeiro o arquivo individual e, depois de verificá-lo, refletir aqui apenas o resumo necessário.
 
 ## Histórico de decisões estruturais
+
+- **14/12/2026:** para o Egito (05), adotada a sequência Cairo/Gizé → Aswan → Luxor → Cairo, preservando 16 dias e 13 noites. Abu Simbel permanece opcional e a logística da excursão desde Aswan segue em validação.
 
 - **10–11/12/2026:** consolidados os agrupamentos independentes e os documentos individuais 01–14; Japão/Coreia, Egito/Turquia/Marrocos e os três eixos europeus foram separados conforme decisões do usuário.
 - **11/12/2026:** Canadá manteve Montreal e Quebec City na mesma viagem; outono/2027 e 16 noites foram aprovados como base de orçamento.
