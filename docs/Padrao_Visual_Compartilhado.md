@@ -156,6 +156,7 @@ Antes de entregar um documento, resposta ou página, verificar:
 
 - **1.9 — 15/12/2026:** revisão de escopo para separar princípios visuais transversais das regras de apresentação web e das estruturas específicas de atrações e gastronomia. Removidas instruções de HTML/CSS, classes de componentes, marcadores de publicação e galeria de abertura como obrigações deste documento. Preservados os critérios de qualidade fotográfica, atribuição, acessibilidade, legibilidade, mapas e equilíbrio visual. Definida a precedência entre as Skills.
 
+- **1.2 — 14/12/2026:** documentada a implementação web compartilhada das fichas editoriais em `assets/main.scss`, com o componente responsivo `experience-card` e fallback textual para itens sem imagem validada.
 - **1.8 — 14/12/2026:** incluída regra de galeria para duas ou mais imagens: protagonista, miniaturas clicáveis, 2–4 imagens preferenciais e crédito/licença individual.
 - **1.7 — 14/12/2026:** padronizada a ficha de atração com imagem antes da descrição em largura integral, quatro indicadores equivalentes com ícones semânticos de 24 px alinhados à direita e cards de detalhamento em coluna única; definidas regras de fallback para dados não confirmados e implementação compartilhada.
 - **1.3 — 14/12/2026:** incorporada a regra de publicação seletiva: fonte Markdown integral, blocos públicos explícitos processados antes do Jekyll, conteúdo interno excluído do site, migração gradual e ressalva de que o repositório público não oferece confidencialidade.
