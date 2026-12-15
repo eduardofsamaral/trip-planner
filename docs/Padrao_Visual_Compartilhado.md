@@ -6,7 +6,7 @@ permalink: /metodo/padrao-visual/
 
 # Padrão Visual Compartilhado — Planejador de Viagens
 
-**Versão:** 1.7  
+**Versão:** 1.8  
 **Escopo:** obrigatório para Planejamento Inteligente de Viagens, Guia de Atrações por Cidade e Guia de Gastronomia Local, tanto em uso conjunto quanto isolado.
 
 ## 1. Objetivo
@@ -64,6 +64,17 @@ Todos os cards de atração devem usar a mesma sequência visual, tanto em rotei
 3. **Descrição integral:** texto introdutório e chamada “O essencial” abaixo da imagem, cada qual ocupando 100% da largura interna do card. Não aplicar limites estreitos, colunas ou floats a esses parágrafos.
 4. **Indicadores rápidos:** quatro cartões equivalentes, nesta ordem: **Duração estimada**, **Esforço físico**, **Quando visitar** e **Ingresso**. Todos usam o mesmo fundo, borda, tipografia e hierarquia; nenhum indicador recebe tratamento visual privilegiado.
 5. **Detalhamento:** cada assunto em seu próprio card, em sequência vertical e ocupando 100% da largura disponível. Não usar duas colunas para esses cards, mesmo em desktop.
+
+#### Imagens múltiplas: protagonista + galeria complementar
+
+- Quando uma atração tiver **duas ou mais fotografias**, apresentar uma galeria editorial única: uma imagem protagonista em destaque e as demais como miniaturas complementares.
+- A protagonista deve ser a imagem mais representativa da atração; as miniaturas devem acrescentar ângulos, espaços, detalhes ou etapas diferentes da experiência. Evitar fotografias redundantes.
+- A galeria deve comportar preferencialmente **2 a 4 imagens**. Acima disso, selecionar as mais informativas ou usar um controle de navegação compacto; não alongar o card com uma sequência vertical de fotos.
+- Cada miniatura deve ser clicável e abrir a fotografia em resolução maior ou sua página original de mídia. A navegação não pode prejudicar a leitura do roteiro.
+- Cada imagem mantém legenda, autoria, fonte e licença individualmente. Não agrupar créditos nem presumir que todas as imagens compartilham a mesma licença.
+- Em telas largas, manter a protagonista maior e as miniaturas em uma coluna lateral; em telas estreitas, posicionar as miniaturas abaixo da protagonista em faixa adaptável.
+- A galeria fica após o cabeçalho e antes da descrição e do bloco “O essencial”. A descrição continua em largura integral.
+- Com apenas uma fotografia, manter a imagem protagonista simples, sem criar uma galeria vazia ou um controle sem função.
 
 #### Indicadores e ícones
 
@@ -278,6 +289,7 @@ Antes de entregar, verificar:
 ---
 
 - **1.2 — 14/12/2026:** documentada a implementação web compartilhada das fichas editoriais em `assets/main.scss`, com o componente responsivo `experience-card` e fallback textual para itens sem imagem validada.
+- **1.8 — 14/12/2026:** incluída regra de galeria para duas ou mais imagens: protagonista, miniaturas clicáveis, 2–4 imagens preferenciais e crédito/licença individual.
 - **1.7 — 14/12/2026:** padronizada a ficha de atração com imagem antes da descrição em largura integral, quatro indicadores equivalentes com ícones semânticos de 24 px alinhados à direita e cards de detalhamento em coluna única; definidas regras de fallback para dados não confirmados e implementação compartilhada.
 - **1.3 — 14/12/2026:** incorporada a regra de publicação seletiva: fonte Markdown integral, blocos públicos explícitos processados antes do Jekyll, conteúdo interno excluído do site, migração gradual e ressalva de que o repositório público não oferece confidencialidade.
 
