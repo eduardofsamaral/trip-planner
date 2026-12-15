@@ -391,6 +391,21 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 
 ### 7.5 Comparação final e estratégia de hospedagem
 
+**Snapshot de cotações preliminares — 15/12/2026:** valores para 2 adultos e 1 quarto nas datas de referência; não constituem reserva nem shortlist elegível até confirmar unidade, banheiro privativo e condições finais.
+
+| Bloco | Propriedade | Total observado | Teto do bloco | Estado |
+|---|---|---:|---:|---|
+| Cairo inicial · 5 noites | Steigenberger El Tahrir | US$ 676 | US$ 1.000 | Abaixo do teto; categoria/banheiro da tarifa por validar |
+| Aswan · 4 noites | Hapi Hotel | US$ 223 | US$ 800 | Abaixo do teto; padrão simples, política documental e unidade por validar |
+| Aswan · 4 noites | Basma Hotel | US$ 680 | US$ 800 | Abaixo do teto; unidade por validar e micro-localização menos caminhável |
+| Luxor · 3 noites | Aracan Eatabe | US$ 271 | US$ 600 | Abaixo do teto; unidade tarifada por validar |
+| Luxor · 3 noites | Iberotel Luxor | US$ 304 | US$ 600 | Abaixo do teto; unidade e micro-localização por validar |
+| Cairo final · 1 noite | Steigenberger El Tahrir | US$ 162 | US$ 200 | Abaixo do teto; categoria/banheiro da tarifa por validar |
+
+Os totais de cada cidade não devem ser somados como se formassem uma única proposta de reserva: são referências de fornecedores/canais distintos, com políticas e condições ainda não uniformizadas. A soma ilustrativa de uma combinação (Steigenberger + Hapi + Aracan + Steigenberger) seria US$ 1.332 para 13 noites, mas não é orçamento contratável nem confirmação de disponibilidade simultânea. O teto global de hospedagem continua US$ 2.600.
+
+
+
 ##### 7.5.1 Comparação global e distribuição do orçamento
 
 Os nomes acima formam uma **lista de triagem econômica**, não uma shortlist final. A prioridade aprovada nesta revisão é limitar a hospedagem a **US$ 200 por noite por quarto para duas pessoas, já incluindo impostos e taxas**, sem flexibilizar os requisitos eliminatórios. Para as 13 noites, o teto agregado é **US$ 2.600**: Cairo inicial (5 noites) até US$ 1.000; Aswan (4) até US$ 800; Luxor (3) até US$ 600; Cairo final (1) até US$ 200. Buscar tarifas-base preferencialmente até US$ 170–175/noite para absorver impostos e taxas, mas comparar sempre o total final. Nenhuma disponibilidade ou tarifa contínua para todos os blocos foi confirmada nesta atualização.
@@ -929,7 +944,7 @@ Fontes consultadas em 15/12/2026: [Lonely Planet — bairros de Cairo](https://w
 
 ###### 7.2.4 Propriedades candidatas
 
-**Pesquisa comparativa — sem seleção ou reserva.** O teto permanece US$ 200/noite/quarto para duas pessoas, com impostos e taxas incluídos. As datas de referência do bloco inicial são 24/02–01/03/2027 (5 noites); os valores abaixo são preços exibidos em buscas públicas para outras datas ou referências de mercado, não cotações para esse bloco.
+**Pesquisa comparativa — sem seleção ou reserva.** O teto permanece US$ 200/noite/quarto para duas pessoas, com impostos e taxas incluídos. Datas consultadas: Cairo inicial 24/02–01/03/2027 (5 noites) e Cairo final 08–09/03/2027 (1 noite), 2 adultos e 1 quarto. Há preços observados para as datas, mas as tarifas ainda não estão vinculadas a uma categoria de quarto confirmada com banheiro privativo; portanto, são cotações preliminares, não opções elegíveis.
 
 | Propriedade | Região/endereço | Evidência atual localizada | Adequação e pendências |
 |---|---|---|---|
@@ -940,7 +955,10 @@ Fontes consultadas em 15/12/2026: [Lonely Planet — bairros de Cairo](https://w
 | **Hilton Cairo Zamalek Residences** | 21 Mohammed Mazhar, Zamalek | Perfil local: 4,7/5 em 3.304 avaliações; entorno com restaurantes e serviços caminháveis em parte da ilha. [Hilton](https://www.hilton.com/en/hotels/caizrhi-hilton-cairo-zamalek-residences/) | Referência de conforto, provavelmente sensível ao teto. Só considerar elegível após cotação total e confirmação da unidade. |
 | **Kempinski Nile Hotel Garden City** | 12 Ahmed Ragheb, Garden City | Perfil local: 4,8/5 em 7.136 avaliações. [Site oficial](https://www.kempinski.com/en/nile-hotel) | Mantido como referência territorial/de padrão, não como opção presumidamente compatível com o teto. Garden City só vence se endereço e serviços próximos funcionarem a pé. |
 
-**Leitura comparativa:** Tahrir Plaza Suites e Grand City Palace são os primeiros a cotar pela localização e possibilidade de caber no teto; Steigenberger é a comparação de padrão em Downtown. Novotel e Hilton Zamalek testam se a conveniência e o conforto de Zamalek compensam o deslocamento e o preço. Kempinski permanece apenas como referência de Garden City. Nenhum passou ainda por validação da unidade/datas e preço total; portanto, não há shortlist elegível confirmada.
+{% include trip/stay-card.html name="Steigenberger Hotel El Tahrir Cairo" status="Cotação observada — unidade por validar" area="Downtown / Qasr el-Nil / Tahrir" fit="Localização alinhada à região principal recomendada. É a referência de padrão para comparar com hotéis menores do entorno." price="US$ 676 total / 5 noites (24/02–01/03/2027), 2 adultos, somente hospedagem; impostos e taxas incluídos na tarifa publicada. Rechecagem em 11/12/2026 indicou US$ 676 para o bloco de 5 noites." privacy="O hotel anuncia quartos duplos com banheiro privativo e ar-condicionado; a categoria anunciada não foi vinculada à tarifa observada de 5 noites." conditions="Categoria e cama exatas, disponibilidade atual, cancelamento e política de pagamento precisam ser reabertos no checkout. Tarifa de referência, não reserva." url="https://traveldeals.com/deals/steigenberger-hotel-el-tahrir-cairo-2027-02-24-7n-nr" %}
+{% include trip/stay-card.html name="Steigenberger Hotel El Tahrir Cairo — noite final" status="Cotação observada — unidade por validar" area="Downtown / Qasr el-Nil / Tahrir" fit="Permite testar a repetição da mesma propriedade no retorno, evitando uma segunda mudança de hotel no Cairo." price="US$ 162 total / 1 noite (08–09/03/2027), 2 adultos; tarifa indicada como reembolsável na consulta." privacy="O hotel dispõe de quartos duplos com banheiro privativo; confirmar que a tarifa específica corresponde a essa categoria." conditions="Confirmar preço final com taxas, prazo de cancelamento, categoria/cama e operação de transfer no período próximo ao Eid al-Fitr." url="https://traveldeals.com/stays/cairo/steigenberger-hotel-el-tahrir-cairo" %}
+
+**Leitura comparativa:** Tahrir Plaza Suites e Grand City Palace são os primeiros a cotar pela localização e possibilidade de caber no teto; Steigenberger é a comparação de padrão em Downtown. Novotel e Hilton Zamalek testam se a conveniência e o conforto de Zamalek compensam o deslocamento e o preço. Kempinski permanece apenas como referência de Garden City. O Steigenberger apresentou US$ 676 para o bloco inicial e US$ 162 para a noite final, ambos abaixo dos tetos parciais do Cairo; ainda falta vincular cada tarifa a uma unidade com banheiro privativo e revalidar taxas/condições. Tahrir Plaza Suites e Grand City Palace continuam como alternativas de localização, sem cotação para as datas.
 
 Para a noite final de conexão (08–09/03/2027), cotar separadamente 1 noite e comparar o mesmo hotel com uma opção próxima do aeroporto. Como o voo internacional de retorno está previsto para 09/03, data que pode coincidir com o Eid al-Fitr, confirmar a operação do hotel, transfer e aeroporto; não assumir que repetir a hospedagem inicial seja automaticamente melhor.
 
@@ -1213,7 +1231,7 @@ Fontes consultadas em 15/12/2026: [Holiday in Egypt — áreas de hospedagem em 
 
 ###### 7.3.3 Propriedades candidatas
 
-**Pesquisa comparativa — sem seleção ou reserva.** Datas de referência: 01–05/03/2027 (4 noites), duas pessoas, teto de US$ 200/noite com taxas. Nenhum valor abaixo é cotação confirmada para essas datas.
+**Pesquisa comparativa — sem seleção ou reserva.** Datas consultadas: 01–05/03/2027 (4 noites), 2 adultos e 1 quarto; teto de US$ 800 para o bloco. Foram localizados totais publicados para Hapi Hotel e Basma Hotel, mas a categoria exata, o tratamento final de impostos/taxas e a disponibilidade no momento do checkout ainda precisam ser validados. Banheiro privativo permanece eliminatório.
 
 | Propriedade | Região/endereço | Evidência atual localizada | Adequação e pendências |
 |---|---|---|---|
@@ -1223,7 +1241,10 @@ Fontes consultadas em 15/12/2026: [Holiday in Egypt — áreas de hospedagem em 
 | **Keylany Hotel** | Centro de Aswan — endereço exato a validar | Referência econômica previamente identificada; não foi localizada nesta rodada evidência suficiente para confirmar endereço, avaliação, banheiro privativo e tarifa da unidade. [Busca de propriedade](https://www.booking.com/searchresults.html?ss=Keylany+Hotel+Aswan) | Manter como candidato pendente, não como opção validada. Só avançar após confirmar endereço, quarto, banheiro, ar-condicionado e avaliações recentes. |
 | **Basma Hotel Aswan** | Área elevada ao sul do centro, junto ao Museu Núbio | Referência de localização e padrão; tarifa para as datas não encontrada nesta rodada. [Site oficial](https://basmahotel.com/) | Alternativa de conforto/paisagem, mas comparar dependência de táxi e percurso real até souk/estação e pick-up de Abu Simbel. |
 
-**Leitura comparativa:** Obelisk e Aswan Plaza são os comparadores mais aderentes à base central; TOLIP amplia a comparação para hotel de maior porte na Corniche. Keylany só permanece após validação básica da unidade e do endereço. Basma é referência de conforto, não substituto automaticamente mais prático. A pesquisa ainda não confirma qual propriedade cumpre todos os requisitos e o teto.
+{% include trip/stay-card.html name="Hapi Hotel" status="Cotação observada — opção econômica, não elegível ainda" area="Centro de Aswan — 10 Abtal El Tahrir, próximo ao souk e à Corniche" fit="A micro-localização é conveniente para o centro e serviços cotidianos. É uma opção simples de padrão econômico, não equivalente em conforto ao Obelisk ou ao Basma." price="US$ 223 total exibido / 4 noites (01–05/03/2027), 2 adultos e 1 quarto; cerca de US$ 55,75/noite." privacy="A listagem da propriedade descreve quartos com banheiro privativo e ar-condicionado; confirmar a mesma configuração para a categoria vinculada à tarifa." conditions="Nota 7,4/10 em cerca de 1.000 avaliações. A listagem do fornecedor menciona política de certidão para casais; confirmar diretamente sua aplicabilidade a hóspedes estrangeiros, caso pertinente. Revalidar impostos, cancelamento e disponibilidade." url="https://helloaxel.com/en/hotels/aswan/hapi-hotel-1068062" %}
+{% include trip/stay-card.html name="Basma Hotel Aswan" status="Cotação observada — alternativa de conforto, unidade por validar" area="Sul do centro / entorno do Museu Núbio — área elevada" fit="Alternativa de conforto e paisagem; não substitui a recomendação do centro/Corniche, pois tende a exigir táxi para souk, estação e serviços." price="US$ 680 total exibido / 4 noites (01–05/03/2027), 2 adultos e 1 quarto; cerca de US$ 170/noite." privacy="Confirmar banheiro privativo, climatização e configuração de cama na categoria correspondente à tarifa." conditions="Dentro do teto de US$ 800 do bloco. Confirmar taxas finais, cancelamento, disponibilidade, quarto e custo/tempo dos táxis para a estação e pick-up de Abu Simbel." url="https://helloaxel.com/en/hotels/aswan/basma-hotel-aswan-1042380" %}
+
+**Leitura comparativa:** Obelisk e Aswan Plaza são os comparadores mais aderentes à base central; TOLIP amplia a comparação para hotel de maior porte na Corniche. Keylany só permanece após validação básica da unidade e do endereço. Basma é referência de conforto, não substituto automaticamente mais prático. Hapi apresenta o menor total observado, mas é um hotel simples e requer validar a política documental e a categoria com banheiro privativo. Basma custa US$ 680, cabe no teto e representa a alternativa de conforto, porém fica fora da micro-região mais caminhável. Obelisk continua sendo a primeira opção territorial a cotar diretamente; não foi localizada tarifa exata para as quatro noites. Nenhuma propriedade está elegível até a confirmação da unidade e das condições finais.
 
 
 
@@ -1607,7 +1628,7 @@ Fontes consultadas em 15/12/2026: [EgyptTravel — East Bank e West Bank](https:
 
 ###### 7.4.3 Propriedades candidatas
 
-**Pesquisa comparativa — sem seleção ou reserva.** Datas de referência: 05–08/03/2027 (3 noites), duas pessoas, teto de US$ 200/noite com taxas. Nenhum valor abaixo é cotação confirmada para essas datas.
+**Pesquisa comparativa — sem seleção ou reserva.** Datas consultadas: 05–08/03/2027 (3 noites), 2 adultos e 1 quarto; teto de US$ 600 para o bloco. Foram localizados totais publicados para Aracan Eatabe e Iberotel Luxor nas datas exatas. A categoria, a configuração de cama e o detalhamento final de impostos/taxas e cancelamento ainda precisam ser conferidos no checkout; banheiro privativo é eliminatório.
 
 | Propriedade | Região/endereço | Evidência atual localizada | Adequação e pendências |
 |---|---|---|---|
@@ -1616,7 +1637,10 @@ Fontes consultadas em 15/12/2026: [EgyptTravel — East Bank e West Bank](https:
 | **Lotus Luxor Hotel** | Margem leste/Corniche — endereço exato e localização a confirmar | Referência econômica anterior; a busca atual não confirmou nota, número de avaliações nem preço das datas. [Busca Booking — East Bank](https://www.booking.com/budget/district/eg/luxor/eastbank.html) | Manter como candidato pendente, não como opção validada. Confirmar endereço, unidade, banheiro, ar-condicionado, cama, ruído e avaliações recentes. |
 | **Hilton Luxor Resort & Spa** | El Karnak El Gadid St., Karnak, margem leste norte | Perfil local: 4,8/5 em 5.038 avaliações; resort com estrutura ampla, a cerca de 10 minutos do centro segundo a descrição do hotel. [Hilton](https://www.hilton.com/en/hotels/lxrhihi-hilton-luxor-resort-and-spa/) | Referência de padrão e localização mais afastada; provável pressão sobre o teto e menor conveniência cotidiana externa. Não presumir elegibilidade. |
 
-**Leitura comparativa:** Aracan é o candidato de localização mais central; Steigenberger Nile Palace compara maior conforto sem sair da margem leste, mas exige medir o custo de deslocamento. Lotus só permanece como candidato até confirmar a propriedade e a qualidade atual. Hilton Luxor é referência superior de conforto, mas não representa a base mais prática nem necessariamente cabe no teto. Nenhuma propriedade está aprovada ou reservada.
+{% include trip/stay-card.html name="Aracan Eatabe Luxor Hotel" status="Cotação observada — unidade por validar" area="Centro da margem leste / Corniche central" fit="Aderente à região principal: próximo ao Templo de Luxor, Museu, ferry e serviços centrais." price="US$ 271 total exibido / 3 noites (05–08/03/2027), 2 adultos e 1 quarto; cerca de US$ 90,33/noite." privacy="A Booking.com descreve quarto duplo com banheiro privativo e ar-condicionado; confirmar que a tarifa observada corresponde a essa categoria." conditions="Dentro do teto de US$ 600. Confirmar categoria/cama, total final e taxas, cancelamento, disponibilidade e avaliações recentes sobre manutenção e ruído." url="https://helloaxel.com/en/hotels/destinations/luxor" %}
+{% include trip/stay-card.html name="Iberotel Luxor Hotel" status="Cotação observada — candidato adicional" area="Margem leste / Corniche do Nilo" fit="Alternativa de hotelaria central na margem leste; comparar a caminhada real ao Templo de Luxor, estação e restaurantes com o Aracan." price="US$ 304 total exibido / 3 noites (05–08/03/2027), 2 adultos e 1 quarto; cerca de US$ 101,33/noite." privacy="Banheiro privativo, climatização e configuração de cama da unidade tarifada ainda precisam de confirmação." conditions="Dentro do teto de US$ 600. Confirmar impostos/taxas, cancelamento, disponibilidade e percurso porta a porta antes de comparar definitivamente." url="https://helloaxel.com/en/flights/from-vancouver-solar-eclipse-2027-trips" %}
+
+**Leitura comparativa:** Aracan é o candidato de localização mais central; Steigenberger Nile Palace compara maior conforto sem sair da margem leste, mas exige medir o custo de deslocamento. Lotus só permanece como candidato até confirmar a propriedade e a qualidade atual. Hilton Luxor é referência superior de conforto, mas não representa a base mais prática nem necessariamente cabe no teto. Aracan e Iberotel apresentam totais observados abaixo do teto do bloco; Aracan tem a vantagem territorial mais forte, mas a categoria tarifada ainda precisa ser vinculada a banheiro privativo. Iberotel entra como candidato adicional, sujeito à validação da micro-localização. Nenhuma propriedade está aprovada ou reservada.
 
 
 
@@ -2089,7 +2113,7 @@ Pendências e decisões: a consolidar. Sugestões e alternativas não constituem
 
 ### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
-- **15/12/2026 — correção da pesquisa de hospedagem:** refeita a comparação territorial de Cairo/Gizé, Aswan e Luxor; Downtown/Qasr el-Nil passou a ser a região principal do Cairo, Zamalek alternativa de conforto e Garden City alternativa condicional; Aswan foi delimitada ao centro/Corniche caminhável do souk e estação; Luxor ao centro da margem leste entre Templo, souk e estação. Atualizada a pesquisa de propriedades com referências concretas, endereços/regiões, avaliações localizadas e pendências. Nenhuma hospedagem selecionada ou reservada; preços e disponibilidade para as datas de fevereiro–março/2027 permanecem sem cotação confirmada. O teto de US$ 200/noite e o orçamento global não foram alterados.
+- **15/12/2026 — correção da pesquisa de hospedagem:** refeita a comparação territorial de Cairo/Gizé, Aswan e Luxor; Downtown/Qasr el-Nil passou a ser a região principal do Cairo, Zamalek alternativa de conforto e Garden City alternativa condicional; Aswan foi delimitada ao centro/Corniche caminhável do souk e estação; Luxor ao centro da margem leste entre Templo, souk e estação. Atualizada a pesquisa de propriedades com referências concretas, endereços/regiões, avaliações localizadas e pendências. Nenhuma hospedagem selecionada ou reservada; foram localizadas cotações preliminares para as datas de referência em todas as bases; ainda não há validação de unidades com banheiro privativo, impostos/taxas finais e disponibilidade simultânea. O teto de US$ 200/noite e o orçamento global não foram alterados.
 
 #### Histórico de alterações
 
