@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 1.0  
+**Versão:** 1.1  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -49,12 +49,14 @@ Pesquisar, conforme a oferta local:
 4. Mapear regiões candidatas antes de pesquisar propriedades.
 5. Comparar regiões por percurso porta a porta, transporte público, caminhabilidade, segurança prática, serviços, ambiente noturno, ruído e adequação sazonal.
 6. Selecionar modalidades compatíveis com a região e a duração.
-7. Pesquisar fontes primárias (site oficial e anúncio original) e plataformas de reserva; cruzar dados importantes com fontes independentes recentes.
-8. Verificar as condições da unidade exata, não apenas características genéricas do estabelecimento.
-9. Para datas específicas, consultar disponibilidade, ocupação, tipo de unidade, preço total e condições para a mesma combinação de datas e hóspedes.
-10. Comparar alternativas equivalentes e produzir shortlist priorizada, com motivos e ressalvas.
-11. Registrar lacunas, divergências e pontos que exigem confirmação direta.
-12. Revalidar informações variáveis antes da reserva.
+7. Mapear as noites efetivas de cada cidade-base no calendário, respeitando datas reais de chegada e saída; considerar chegada tardia, saída cedo, noites de deslocamento, bagagem e necessidade de guarda-volumes.
+8. Usar essa sequência real de noites como base de qualquer cotação; não comparar preços de períodos que não correspondam ao roteiro.
+9. Pesquisar fontes primárias (site oficial e anúncio original) e plataformas de reserva; cruzar dados importantes com fontes independentes recentes.
+10. Verificar as condições da unidade exata, não apenas características genéricas do estabelecimento.
+11. Para datas específicas, consultar disponibilidade, ocupação, tipo de unidade, preço total e condições para a mesma combinação de datas e hóspedes.
+12. Comparar alternativas equivalentes e produzir shortlist priorizada, com motivos e ressalvas.
+13. Registrar lacunas, divergências e pontos que exigem confirmação direta.
+14. Revalidar informações variáveis antes da reserva.
 
 ## 4. Análise de bairros e regiões
 
@@ -157,13 +159,14 @@ Não comparar preço por noite sem mostrar o total da estadia e as taxas obrigat
 
 ### 7.1 Estados de disponibilidade
 
-- **Disponibilidade consultada:** a plataforma apresentou unidade reservável para as datas e ocupação especificadas no momento da pesquisa. Não significa reserva efetuada.
+- **Disponibilidade apresentada:** a plataforma exibiu uma unidade compatível como disponível ou selecionável para as datas e ocupação consultadas. Isso registra o resultado da busca, não confirma que a unidade ainda possa ser contratada.
+- **Disponibilidade confirmada no fluxo de reserva:** a unidade e o preço permaneceram disponíveis na etapa final de conferência, antes de qualquer contratação. Não significa reserva efetuada.
 - **Disponibilidade limitada:** plataforma indicou poucas unidades ou restrições; registrar o que foi observado.
 - **Sem disponibilidade apresentada:** nenhuma unidade compatível apareceu na consulta. Não concluir que a propriedade esteja esgotada em todos os canais.
 - **Não consultada:** não houve consulta para datas específicas.
 - **Indisponível/incompatível para a seleção:** não atende a requisito obrigatório, mesmo que o anúncio esteja ativo.
 
-Registrar entrada/saída, noites, hóspedes, unidades e tipo de acomodação. A disponibilidade é dinâmica e deve ser reconfirmada.
+Registrar entrada/saída, noites, hóspedes, unidades e tipo de acomodação, além da etapa em que a disponibilidade foi observada. A disponibilidade é dinâmica e deve ser reconfirmada antes de contratar.
 
 ### 7.2 Estados de preço
 
@@ -178,6 +181,18 @@ Não converter estimativa em cotação nem misturar valores de datas, ocupaçõe
 ### 7.3 Comparação justa
 
 Comparar propriedades com a mesma entrada/saída, hóspedes, unidades e requisitos. Incluir total de noites, preço total, taxas, café da manhã/serviços, cancelamento, pagamento antecipado/no local, caução, custo e tempo de deslocamento e flexibilidade. Não recomendar a opção mais barata sem destacar seus compromissos.
+
+### 7.4 Ordem de seleção e desempate
+
+Aplicar esta hierarquia, sem criar pontuação artificial:
+1. Requisitos eliminatórios: quarto e banheiro privativos, capacidade, configuração de camas e necessidades indispensáveis.
+2. Adequação do bairro e logística do roteiro, incluindo chegada, saída e deslocamentos porta a porta.
+3. Custo total da estadia e impacto do deslocamento, comparados para as mesmas datas e ocupação.
+4. Qualidade, recência e confiabilidade das avaliações.
+5. Flexibilidade e condições de cancelamento, pagamento, caução e check-in/out.
+6. Comodidades adicionais que tenham utilidade concreta para aquela estadia.
+
+Uma opção de menor preço não deve superar automaticamente outra que ofereça localização, privacidade, confiabilidade ou condições significativamente melhores. Explicar o compromisso quando a recomendação não for a de menor custo.
 
 ## 8. Avaliações, qualidade e confiabilidade
 
@@ -221,7 +236,7 @@ Para cada propriedade, explicar motivo, principal vantagem, compromisso/risco, p
 3. Registrar cada propriedade como **opção recomendada**, **alternativa** ou **não selecionada**; usar **reservada** somente após confirmação expressa de reserva efetiva.
 4. Incluir datas consultadas, ocupação, preço total, moeda, disponibilidade, condições e fonte quando houver pesquisa específica.
 5. Sem datas, apresentar estratégia de bairros e propriedades exemplificativas sem afirmar disponibilidade ou preço para a viagem.
-6. Reconciliar custo com orçamento e quantidade de viajantes configurada. Se opções compatíveis excederem a provisão, revisar orçamento e expor diferença; não flexibilizar requisitos sem autorização.
+6. Reconciliar custo com orçamento e quantidade de viajantes configurada. Apresentar provisão e custo observado por cidade-base, diferença entre ambos, impacto no total da viagem e, quando útil, custo por viajante. Se opções compatíveis excederem a provisão, revisar orçamento e expor diferença; não flexibilizar requisitos sem autorização.
 7. Considerar chegada/saída, bagagem, acesso aos terminais, trocas de hotel e ritmo.
 8. Evitar trocas desnecessárias; uma base bem localizada pode ser preferível a várias estadias curtas.
 9. Registrar fontes e data; revalidar antes de qualquer reserva.
@@ -229,7 +244,7 @@ Para cada propriedade, explicar motivo, principal vantagem, compromisso/risco, p
 
 ## 12. Formato recomendado de entrega
 
-1. **Contexto:** cidade, datas/janela, noites, hóspedes e premissas.
+1. **Contexto:** cidade, datas/janela, noites, hóspedes e premissas; datas efetivas de chegada e saída, horários prováveis, bagagem e necessidade de guarda-volumes.
 2. **Bairros recomendados:** comparação territorial antes das propriedades.
 3. **Modalidades adequadas:** hotel, apartamento, apart-hotel ou experiência.
 4. **Shortlist:** propriedades concretas e comparáveis.
@@ -254,6 +269,7 @@ Distinguir o que a propriedade declara do que hóspedes relatam. Se houver confl
 
 ## 14. Checklist final
 
+- [ ] Datas de hospedagem correspondem às noites reais do calendário, incluindo chegada, saída e deslocamentos.
 - [ ] Bairros avaliados antes das propriedades.
 - [ ] Região compatível com roteiro e transportes.
 - [ ] Quarto e banheiro privativos confirmados.
@@ -277,5 +293,7 @@ Distinguir o que a propriedade declara do que hóspedes relatam. Se houver confl
 Para disponibilidade, usar exclusivamente os estados da seção 7.1; para preço, os estados da seção 7.2. Não misturar estado da informação com recomendação editorial.
 
 ---
+
+- **1.1 — 15/12/2026:** refinados os estados de disponibilidade, a ordem de seleção, a correspondência das datas com o calendário real e a reconciliação do orçamento por cidade-base.
 
 **Fim da Skill — Guia de Hospedagem por Cidade.**
