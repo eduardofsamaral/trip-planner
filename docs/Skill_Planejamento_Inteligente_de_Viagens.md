@@ -6,7 +6,7 @@ permalink: /metodo/planejamento/
 
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.41  
+**Versão:** 1.42  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -836,7 +836,7 @@ Três Skills independentes podem apoiar pesquisas de destino, mesmo quando não 
 
 Ao aproveitar seus resultados em um documento individual:
 - selecionar atrações e refeições coerentes com interesses, localização, dias disponíveis e ritmo confortável;
-- selecionar bairros e propriedades compatíveis com as noites e o calendário real, incluindo horários prováveis de chegada/saída, bagagem e trocas de base; aplicar a hierarquia de seleção da Skill de Hospedagem, distinguir disponibilidade apresentada de disponibilidade confirmada no fluxo de reserva e validar unidade, privacidade, preço total e condições; manter uma única hospedagem por bloco contínuo de noites na mesma cidade-base, explicitar os polos turísticos considerados e os deslocamentos até os polos mais distantes, evitando dividir a estadia entre hotéis salvo exceção operacional justificada e aprovada pelo usuário;
+- selecionar bairros e propriedades compatíveis com as noites e o calendário real, incluindo horários prováveis de chegada/saída, bagagem e trocas de base; aplicar a hierarquia de seleção da Skill de Hospedagem, distinguindo requisitos eliminatórios, conveniência cotidiana e logística do roteiro; dar peso elevado ao acesso real a restaurantes/alimentação, comércio, mercados, farmácias, estações/terminais e serviços úteis, além da caminhabilidade e da facilidade de retorno à noite; diferenciar proximidade em linha reta de tempo e esforço porta a porta e da possibilidade de resolver necessidades comuns sem deslocamento planejado; distinguir disponibilidade apresentada de disponibilidade confirmada no fluxo de reserva e validar unidade, privacidade, preço total e condições; manter uma única hospedagem por bloco contínuo de noites na mesma cidade-base, explicitar os polos turísticos considerados e os deslocamentos até os polos mais distantes, evitando dividir a estadia entre hotéis salvo exceção operacional justificada e aprovada pelo usuário;
 - reconciliar a hospedagem por cidade-base: comparar a provisão local com o custo total observado, explicitar a diferença e seu impacto no orçamento global e por viajante quando útil; não flexibilizar requisitos para caber na provisão sem autorização;
 - agrupar visitas e refeições por região sem transformar proximidade geográfica em promessa de deslocamento fácil;
 - preservar a distinção entre recomendação, opção e decisão aprovada;
@@ -861,6 +861,8 @@ A Skill de planejamento continua responsável pela decisão de incluir atraçõe
 
 - **1.37 — 15/12/2026:** consolidada a divisão de responsabilidades para a apresentação dos transportes: esta Skill define conteúdo factual, comparação e recomendação; a Skill Editorial define os blocos visuais e evita repetição de status; o Padrão Visual Compartilhado estabelece o princípio transversal de não redundância.
 ## Histórico de versões
+- **1.42 — 15/12/2026:** integrada à seleção de bairros e hospedagens a conveniência cotidiana — restaurantes, comércio, estações e serviços — com peso elevado; diferenciadas proximidade geográfica, acesso real e conveniência prática, incluindo caminhabilidade e retorno à noite.
+
 - **1.39 — 15/12/2026:** criada a Skill independente de Hospedagem por Cidade e integrada à arquitetura de Skills complementares e à síntese de hospedagem por cidade-base, preservando os critérios gerais já existentes.
 - **1.41 — 15/12/2026:** integrada a regra de hospedagem única por bloco contínuo de noites na mesma cidade-base, com explicitação dos polos turísticos cobertos e dos deslocamentos necessários até os polos mais distantes.\n- **1.40 — 15/12/2026:** detalhada a reconciliação de orçamento de hospedagem por cidade-base, a correspondência das datas com o calendário real e a distinção entre disponibilidade apresentada e confirmada no fluxo de reserva.
 - **1.35 — 14/12/2026:** criada avaliação obrigatória de visitabilidade para estrangeiros em dois níveis — país e cidade — com categorias qualitativas de autonomia, critérios práticos, tratamento de diferenças culturais/gênero, fontes e atualização; integrada à seção de segurança e à avaliação de viabilidade de todos os roteiros.
