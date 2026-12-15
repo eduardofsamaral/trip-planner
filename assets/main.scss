@@ -570,14 +570,14 @@ img { border-radius: 12px; }
 .trip-map__fallback { padding: 1.25rem; color: var(--atlas-muted); }
 .trip-bases {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(112px, .52fr) minmax(0, 1fr) minmax(112px, .52fr) minmax(0, 1fr) minmax(112px, .52fr) minmax(0, 1fr);
   gap: .65rem;
   align-items: center;
   margin-top: .85rem;
 }
-.trip-base { min-width: 0; padding: 1rem; border: 1px solid var(--atlas-line); border-radius: 13px; background: var(--atlas-card); }
+.trip-base { grid-column: span 2; min-width: 0; padding: 1rem; border: 1px solid var(--atlas-line); border-radius: 13px; background: var(--atlas-card); }
 .trip-transfer {
   display: flex;
+  grid-column: span 1;
   min-width: 0;
   flex-direction: column;
   align-items: center;
@@ -588,6 +588,10 @@ img { border-radius: 12px; }
   text-align: center;
   line-height: 1.35;
 }
+.trip-transfer--pending { opacity: .8; }
+.trip-bases--many { grid-template-columns: minmax(0, 1fr); }
+.trip-bases--many .trip-base,
+.trip-bases--many .trip-transfer { grid-column: 1; }
 .trip-transfer__icon { font-size: 1.35rem; line-height: 1; }
 .trip-transfer__label { color: var(--atlas-ink); font-size: .72rem; font-weight: 750; }
 .trip-transfer__route { font-size: .65rem; }
