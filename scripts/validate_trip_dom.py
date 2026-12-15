@@ -1,0 +1,200 @@
+#!/usr/bin/env python3
+"""Valida a estrutura semântica renderizada do roteiro-piloto do Egito."""
+from html.parser import HTMLParser
+from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+SITE = ROOT / "_site"
+EXPECTED = {
+    "cairo-gize-title": [
+        "Perfil e logística", "Transporte local", "Atrações",
+        "Gastronomia", "Bairros e hospedagem", "Bate-voltas e excursões",
+    ],
+    "aswan-title": [
+        "Perfil e logística", "Transporte local", "Atrações",
+        "Gastronomia", "Bairros e hospedagem", "Bate-voltas e excursões",
+    ],
+    "luxor-title": [
+        "Perfil e logística", "Transporte local", "Atrações",
+        "Gastronomia", "Bairros e hospedagem", "Bate-voltas e excursões",
+    ],
+    "cairo-connection-title": ["Função e logística", "Hospedagem"],
+}
+VOID = {
+    "area", "base", "br", "col", "embed", "hr", "img", "input",
+    "link", "meta", "param", "source", "track", "wbr",
+}
+
+
+class Node:
+    def __init__(self, tag, attrs=None, parent=None):
+        self.tag = tag
+        self.attrs = dict(attrs or [])
+        self.parent = parent
+        self.children = []
+        self.text = ""
+
+    def walk(self):
+        yield self
+        for child in self.children:
+            yield from child.walk()
+
+    def text_content(self):
+        return self.text + "".join(child.text_content() for child in self.children)
+
+
+class TreeParser(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.root = Node("document")
+        self.stack = [self.root]
+
+    def handle_starttag(self, tag, attrs):
+        node = Node(tag, attrs, self.stack[-1])
+        self.stack[-1].children.append(node)
+        if tag not in VOID:
+            self.stack.append(node)
+
+    def handle_startendtag(self, tag, attrs):
+        node = Node(tag, attrs, self.stack[-1])
+        self.stack[-1].children.append(node)
+
+    def handle_endtag(self, tag):
+        for index in range(len(self.stack) - 1, 0, -1):
+            if self.stack[index].tag == tag:
+                del self.stack[index:]
+                return
+
+    def handle_data(self, data):
+        self.stack[-1].text += data
+
+
+def has_class(node, class_name):
+    return class_name in node.attrs.get("class", "").split()
+
+
+def descendants(node, tag=None):
+    return [
+        item for item in node.walk()
+        if item is not node and (tag is None or item.tag == tag)
+    ]
+
+
+def validate(path):
+    parser = TreeParser()
+    parser.feed(path.read_text(encoding="utf-8"))
+    root = parser.root
+    all_nodes = list(root.walk())
+
+    ids = [node.attrs["id"] for node in all_nodes if node.attrs.get("id")]
+    duplicates = sorted({value for value in ids if ids.count(value) > 1})
+    if duplicates:
+        raise ValueError("IDs duplicados: " + ", ".join(duplicates))
+
+    mains = [node for node in all_nodes if node.tag == "main"]
+    if len(mains) != 1:
+        raise ValueError(f"esperado exatamente um landmark main; encontrados {len(mains)}")
+
+    articles = [
+        node for node in all_nodes
+        if node.tag == "article" and has_class(node, "trip-page")
+    ]
+    if len(articles) != 1:
+        raise ValueError(f"esperado um article.trip-page; encontrados {len(articles)}")
+    article = articles[0]
+
+    content = [
+        node for node in descendants(article, "div")
+        if has_class(node, "trip-content")
+    ]
+    if len(content) != 1:
+        raise ValueError(f"esperado um .trip-content; encontrados {len(content)}")
+    content = content[0]
+
+    city_sections = [
+        node for node in descendants(content, "section")
+        if has_class(node, "trip-city-section")
+    ]
+    if len(city_sections) != 4:
+        raise ValueError(f"esperadas quatro seções de cidade; encontradas {len(city_sections)}")
+
+    seen = set()
+    for section in city_sections:
+        labelledby = section.attrs.get("aria-labelledby")
+        if labelledby not in EXPECTED:
+            raise ValueError(f"aria-labelledby inesperado: {labelledby!r}")
+        if labelledby in seen:
+            raise ValueError(f"capítulo duplicado: {labelledby}")
+        seen.add(labelledby)
+
+        headings = [
+            node for node in descendants(section)
+            if node.tag in {"h3", "h4", "h5", "h6"}
+        ]
+        title_nodes = [
+            node for node in headings
+            if node.tag == "h3" and node.attrs.get("id") == labelledby
+        ]
+        if len(title_nodes) != 1:
+            raise ValueError(f"{labelledby}: título h3 não corresponde ao aria-labelledby")
+        if not headings or headings[0] is not title_nodes[0]:
+            raise ValueError(f"{labelledby}: o título do capítulo não é o primeiro heading")
+
+        actual = [
+            " ".join(node.text_content().split())
+            for node in headings
+            if node.tag == "h4"
+        ]
+        expected = EXPECTED[labelledby]
+        cursor = 0
+        for label in expected:
+            try:
+                cursor = actual.index(label, cursor) + 1
+            except ValueError as exc:
+                raise ValueError(
+                    f"{labelledby}: heading h4 ausente ou fora de ordem: {label!r}; "
+                    f"ordem encontrada: {actual}"
+                ) from exc
+
+        # O wrapper de cada capítulo deve estar dentro do conteúdo editorial.
+        if not any(has_class(parent, "trip-content") for parent in ancestors(section)):
+            raise ValueError(f"{labelledby}: seção fora de .trip-content")
+
+    missing = sorted(set(EXPECTED) - seen)
+    if missing:
+        raise ValueError("capítulos ausentes: " + ", ".join(missing))
+
+    print(f"DOM validado: {path.relative_to(ROOT)}")
+    print("Landmarks: 1 main e 1 article.trip-page; IDs únicos.")
+    print("Capítulos validados: Cairo/Gizé, Aswan, Luxor e Cairo — conexão final.")
+
+
+def ancestors(node):
+    current = node.parent
+    while current is not None:
+        yield current
+        current = current.parent
+
+
+def main():
+    if not SITE.exists():
+        raise FileNotFoundError("_site não existe; execute após o build Jekyll.")
+    matches = [
+        path for path in SITE.rglob("*.html")
+        if "cairo-gize-title" in path.read_text(encoding="utf-8", errors="replace")
+    ]
+    if len(matches) != 1:
+        raise ValueError(
+            "esperada uma única página HTML do Egito com os capítulos; "
+            f"encontradas {len(matches)}"
+        )
+    validate(matches[0])
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except Exception as exc:
+        print(f"ERRO na validação do DOM do Egito: {exc}", file=sys.stderr)
+        raise SystemExit(1)
