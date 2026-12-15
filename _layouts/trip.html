@@ -67,7 +67,8 @@ layout: default
         <div class="trip-bases">
           {% for base in page.trip_bases %}
             <article class="trip-base">
-              <span class="trip-base__nights">{{ base.nights }} {% if base.nights == 1 %}noite{% else %}noites{% endif %}</span>
+              <div class="trip-base__topline">
+                <span class="trip-base__nights">{{ base.nights }} {% if base.nights == 1 %}noite{% else %}noites{% endif %}</span>
               <h3>{{ base.name | escape }}</h3>
               <p>{{ base.role | escape }}</p>
             </article>
