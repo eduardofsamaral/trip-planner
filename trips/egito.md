@@ -1533,14 +1533,41 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
 
 <div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚌</span><div><h4>Aswan → Abu Simbel → Aswan</h4><span class="transport-card__subtitle">Excursão opcional de dia inteiro</span></div><span class="transport-card__status transport-card__status--review">Operação a confirmar</span></div>
-  - Abu Simbel fica a aproximadamente **280–300 km de Aswan**. A viagem rodoviária leva cerca de **3–3,5 h por trecho**; a excursão compartilhada pesquisada anuncia aproximadamente 10 horas no total. É uma jornada longa, com saída muito cedo: reservar o dia inteiro e não combinar outra atração.
-  - Contratar operador com pickup no hotel, transporte de ida e volta, horários definidos e confirmação explícita sobre ingresso e guia.
-  - Confirmar por escrito bagagem, ponto de embarque, duração real, ingresso, guia, horário de retorno e política de cancelamento.
-  - **Pernoite terrestre:** alternativa opcional caso a excursão de um dia se mostre excessivamente cansativa. Exigiria estudar uma noite em Abu Simbel em substituição a uma noite de Aswan; não alterar o calendário sem validar hospedagem e retorno.
-  - **Opção aérea:** não é premissa do roteiro. Só considerar se houver ida e volta disponíveis na data, transfers entre aeroporto e templos e tempo útil suficiente no sítio. Não presumir voo direto Abu Simbel–Cairo; qualquer retorno deve ser planejado via Aswan.
-  - Ônibus público só deve ser considerado após confirmar horários de ida e volta, política para visitantes estrangeiros, acesso à hospedagem e tempo disponível no sítio. Não presumir retorno flexível.
+
+  Abu Simbel fica a aproximadamente **280–300 km de Aswan**. O percurso rodoviário leva cerca de **3–3,5 h por trecho**; a excursão compartilhada pesquisada anuncia aproximadamente **10 horas no total**. É uma jornada longa, com saída muito cedo: reservar o dia inteiro e não combinar outra atração.
+
+  **Alternativas de deslocamento**
+
+  <div class="transport-options" role="list" aria-label="Alternativas para visitar Abu Simbel desde Aswan">
+    <article class="transport-option transport-option--preferred" role="listitem">
+      <div class="transport-option__top"><strong>Excursão rodoviária compartilhada</strong><span class="transport-option__tag">Referência do roteiro</span></div>
+      <div class="transport-option__duration">Cerca de 10 h no total</div>
+      <p>É a premissa atual de planejamento. Procurar operador com pickup no hotel, ida e volta, horários definidos e confirmação explícita sobre ingresso e guia.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Transfer rodoviário privado</strong><span class="transport-option__tag">Alternativa flexível</span></div>
+      <div class="transport-option__duration">3–3,5 h por trecho, mais visita</div>
+      <p>Permite maior controle de horário e ritmo, mas exige cotação específica e confirmação de motorista, veículo, autorizações, espera no local e retorno a Aswan.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Pernoite em Abu Simbel</strong><span class="transport-option__tag">Alternativa a estudar</span></div>
+      <div class="transport-option__duration">1 noite adicional ou realocada</div>
+      <p>Pode reduzir a pressão de uma excursão longa no mesmo dia. Exigiria estudar hospedagem e transporte de retorno, substituindo uma noite de Aswan; não alterar o calendário sem validar os dois.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Opção aérea</strong><span class="transport-option__tag">Disponibilidade a verificar</span></div>
+      <p>Não é premissa do roteiro. Só considerar se houver ida e volta compatíveis com a data, traslados entre aeroporto e templos e tempo útil suficiente no sítio. Não presumir voo direto Abu Simbel–Cairo; qualquer retorno deve ser planejado via Aswan.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Ônibus público</strong><span class="transport-option__tag">Somente após confirmação</span></div>
+      <p>Antes de considerar, confirmar horários de ida e volta, política para visitantes estrangeiros, acesso à hospedagem e tempo disponível no sítio. Não presumir retorno flexível.</p>
+    </article>
+  </div>
+
+  **Antes de contratar**
+  - Confirmar por escrito pickup, ponto de embarque, duração real, ingresso, guia, bagagem, horário de retorno e política de cancelamento.
   - Levar passaporte e reconfirmar checkpoints, instruções locais, regras de acesso, horários e condições de segurança pouco antes do deslocamento.
-  <p class="transport-card__note"><strong>Impacto no calendário:</strong> a excursão compartilhada permanece como referência de planejamento, ainda sujeita à confirmação do operador. O dia seguinte em Aswan continua reservado para recuperação e margem.</p>
+  <p class="transport-card__note"><strong>Impacto no calendário:</strong> a excursão compartilhada permanece como referência de planejamento, ainda sujeita à confirmação do operador. O dia seguinte em Aswan continua reservado para recuperação e margem. Não combinar Abu Simbel, outro deslocamento longo e voo internacional no mesmo dia.</p>
 </div>
 
 #### 5. Prioridades para contratação e reconfirmação
