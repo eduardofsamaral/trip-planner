@@ -9,7 +9,9 @@
     return;
   }
 
-  const points = config.points || [];
+  if (!config || typeof config !== "object") return;
+
+  const points = Array.isArray(config.points) ? config.points : [];
   if (!points.length) return;
 
   const map = L.map(element, { scrollWheelZoom: false, zoomControl: true });
