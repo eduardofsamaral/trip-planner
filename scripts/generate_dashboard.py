@@ -17,7 +17,7 @@ LABELS = {"avancado": "Avançado", "parcial": "Parcial", "inicial": "Inicial"}
 GROUP_LABELS = {"avancado": "Refinamento avançado", "parcial": "Refinamento parcial", "inicial": "Etapa inicial"}
 REQUIRED_METADATA_FIELDS = {"number", "title"}
 LEGACY_METADATA_FIELDS = {"trip_id", "trip_name"}
-OPTIONAL_METADATA_FIELDS = {
+EDITORIAL_METADATA_FIELDS = {\n    "layout", "editorial_title", "trip_summary", "trip_status_label",\n    "trip_budget_note", "trip_facts", "trip_gallery", "trip_map", "trip_bases",\n}\nOPTIONAL_METADATA_FIELDS = {
     "region", "countries", "status", "season", "duration_nights", "duration_days",
     "start_city", "end_city", "cover_image", "cover_alt", "cover_credit",
     "cover_source", "cover_license", "summary", "publication",
