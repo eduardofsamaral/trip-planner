@@ -326,3 +326,9 @@ A camada editorial pode decidir como apresentar o conteúdo, mas não pode modif
 - Etiquetas de estado operacional de restaurantes não usam a paleta de prioridade; permanecem neutras/verde-acinzentadas para não confundir confirmação de oferta com relevância editorial.
 - Preservar o desenho clean aprovado: fundo claro, bordas suaves, imagem em destaque e blocos de informação. Não copiar toda a densidade ou a estrutura extensa das fichas de atrações.
 - A aprovação visual exige conferir desktop e mobile, incluindo alinhamento dos ícones, quebra dos selos e legibilidade dos indicadores.
+
+
+### Indicadores gastronômicos — alinhamento com atrações
+
+- Posicionar o ícone à direita do rótulo, seguindo exatamente a orientação dos indicadores das fichas de atrações.
+- Usar nos painéis dos indicadores gastronômicos o mesmo fundo de cartão (`var(--atlas-card)`), borda de destaque (`var(--atlas-accent)`), raio e espaçamento adotados em `.experience-card__stat`; manter a tipografia gastronômica própria.
