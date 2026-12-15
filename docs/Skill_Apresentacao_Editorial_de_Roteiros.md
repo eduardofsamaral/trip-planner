@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 3.1  
+**Versão:** 3.2  
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -101,10 +101,11 @@ Não exibir o identificador numérico da viagem como parte do título ou da aber
 ### 2.1 Título e resumo
 
 - O título visível deve identificar o destino ou a experiência, sem prefixos como “Viagem 5”.
-- A abertura deve conter um resumo editorial conciso que explique o percurso e o caráter da viagem.
-- O resumo não deve inventar decisões, destinos, atrações ou experiências.
+- O título deve ser editorial, específico e conciso; evitar construções vagas, redundâncias e títulos excessivamente longos. Preferir uma formulação que comunique o eixo principal da viagem.
+- O subtítulo/resumo deve funcionar como complemento do título, não repeti-lo. Em poucas frases, deve explicar o caráter da viagem, a sequência principal e uma experiência diferenciadora quando pertinente.
+- O resumo deve refletir a rota vigente e distinguir claramente extensões opcionais de etapas principais. Não inventar decisões, destinos, atrações ou experiências.
 - Região, países e estado podem aparecer como metadados discretos, sem competir com o título.
-- O estado deve ser explícito e visualmente contido. Pesquisa ou planejamento não pode parecer reserva confirmada.
+- O estado deve ser explícito e visualmente contido, apresentado em um único selo independente. Não colocar um selo dentro de um contêiner que também pareça selo, nem duplicar o rótulo “Status do roteiro” em dois elementos visuais. Pesquisa ou planejamento não pode parecer reserva confirmada.
 
 ### 2.2 Galeria de abertura
 
