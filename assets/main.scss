@@ -295,6 +295,140 @@ img { border-radius: 12px; }
 }
 .page-content > p > img { max-height: 440px; object-fit: cover; }
 
+
+/* Tabela editorial de ingressos e custos */
+.ticket-reference {
+  margin: 2rem 0;
+  padding: clamp(1rem, 2.4vw, 1.5rem);
+  border: 1px solid var(--atlas-line);
+  border-radius: 18px;
+  background: var(--atlas-card);
+  box-shadow: 0 8px 24px rgba(25, 35, 30, .045);
+}
+.ticket-reference > h4 {
+  margin: 0 0 .65rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.45rem, 2.5vw, 1.8rem);
+}
+.ticket-reference__intro {
+  max-width: 90ch;
+  margin: 0 0 1.1rem;
+  color: var(--atlas-muted);
+  font-size: .9rem;
+  line-height: 1.65;
+}
+.ticket-reference__table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--atlas-line);
+  border-radius: 12px;
+  scrollbar-width: thin;
+}
+.ticket-reference__table-wrap table {
+  width: 100%;
+  min-width: 700px;
+  margin: 0;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: .88rem;
+  line-height: 1.5;
+}
+.ticket-reference__table-wrap th,
+.ticket-reference__table-wrap td {
+  padding: .8rem .9rem;
+  border: 0;
+  border-bottom: 1px solid var(--atlas-line);
+  text-align: left;
+  vertical-align: middle;
+}
+.ticket-reference__table-wrap thead th {
+  color: var(--atlas-ink);
+  background: #efeee8;
+  font-size: .75rem;
+  font-weight: 800;
+  letter-spacing: .045em;
+  text-transform: uppercase;
+}
+.ticket-reference__table-wrap tbody tr:nth-child(even) { background: rgba(120, 125, 110, .045); }
+.ticket-reference__table-wrap tbody tr:last-child td { border-bottom: 0; }
+.ticket-reference__table-wrap th:nth-child(2),
+.ticket-reference__table-wrap td:nth-child(2) {
+  width: 175px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.ticket-reference__table-wrap td:nth-child(2) strong {
+  display: block;
+  color: var(--atlas-accent-dark, var(--atlas-accent));
+  font-size: 1rem;
+  white-space: nowrap;
+}
+.ticket-status {
+  display: inline-flex;
+  align-items: center;
+  margin-top: .28rem;
+  padding: .18rem .48rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: .66rem;
+  font-weight: 750;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+.ticket-status--published {
+  color: #35624e;
+  background: #e8f1eb;
+  border-color: #d0e2d5;
+}
+.ticket-status--pending {
+  color: #805a1b;
+  background: #f6efdc;
+  border-color: #eadcb8;
+}
+.ticket-reference__warning {
+  margin: 1.15rem 0 0;
+  padding: 1rem 1.1rem;
+  border: 1px solid #eadcb8;
+  border-left: 4px solid #b48737;
+  border-radius: 11px;
+  background: #faf5e8;
+  color: #594a2d;
+}
+.ticket-reference__warning p { margin: 0; }
+.ticket-reference__warning-title {
+  margin-bottom: .45rem !important;
+  color: #76551d;
+  font-weight: 800;
+}
+.ticket-reference__warning-note {
+  margin-top: .55rem !important;
+  font-size: .82rem;
+  line-height: 1.5;
+}
+.ticket-reference__sources {
+  margin-top: 1rem;
+  padding-top: .85rem;
+  border-top: 1px solid var(--atlas-line);
+  font-size: .82rem;
+}
+.ticket-reference__sources p { margin: 0 0 .35rem; }
+.ticket-reference__sources ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem 1.25rem;
+  margin: 0;
+  padding-left: 1.1rem;
+}
+.ticket-reference__sources a { text-underline-offset: .18em; }
+@media (max-width: 640px) {
+  .ticket-reference { padding: .85rem; }
+  .ticket-reference__table-wrap table { min-width: 660px; font-size: .82rem; }
+  .ticket-reference__table-wrap th,
+  .ticket-reference__table-wrap td { padding: .68rem .7rem; }
+  .ticket-reference__warning { padding: .85rem; }
+  .ticket-reference__sources ul { display: block; }
+}
+
 /* Galeria editorial dos roteiros individuais */
 .trip-gallery {
   display: grid;
