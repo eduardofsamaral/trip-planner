@@ -1,0 +1,79 @@
+---
+layout: default
+---
+<article class="trip-page">
+  <nav class="trip-breadcrumb" aria-label="Navegação estrutural">
+    <a href="{{ '/atlas/' | relative_url }}">← Voltar ao Atlas de viagens</a>
+  </nav>
+
+  <header class="trip-hero">
+    <div class="trip-hero__copy">
+      <p class="trip-hero__eyebrow">{{ page.region | escape }}{% if page.countries %} · {{ page.countries | join: ", " | escape }}{% endif %}</p>
+      <h1>{{ page.editorial_title | default: page.title | escape }}</h1>
+      {% if page.trip_summary %}
+        <p class="trip-hero__summary">{{ page.trip_summary | escape }}</p>
+      {% endif %}
+      {% if page.trip_status_label %}
+        <p class="trip-hero__status"><span class="status-pill status--{{ page.status | escape }}">{{ page.trip_status_label | escape }}</span></p>
+      {% endif %}
+    </div>
+
+    {% if page.trip_gallery %}
+      <div class="trip-gallery" aria-label="Imagens da viagem">
+        {% for photo in page.trip_gallery %}
+          <figure class="trip-gallery__item{% if forloop.first %} trip-gallery__item--lead{% endif %}">
+            <img src="{{ photo.src | escape }}" alt="{{ photo.alt | escape }}" {% if forloop.first %}loading="eager" fetchpriority="high"{% else %}loading="lazy"{% endif %}>
+            <figcaption>
+              <strong>{{ photo.caption | escape }}</strong>
+              <small>{{ photo.credit | escape }} · <a href="{{ photo.source | escape }}" target="_blank" rel="noopener noreferrer">Origem e licença</a></small>
+            </figcaption>
+          </figure>
+        {% endfor %}
+      </div>
+    {% endif %}
+  </header>
+
+  {% if page.trip_facts %}
+    <section class="trip-facts" aria-label="Informações essenciais da viagem">
+      <div class="trip-facts__grid">
+        {% for fact in page.trip_facts %}
+          <div class="trip-fact">
+            <span class="trip-fact__label">{{ fact.label | escape }}</span>
+            <strong>{{ fact.value | escape }}</strong>
+            {% if fact.note %}<small>{{ fact.note | escape }}</small>{% endif %}
+          </div>
+        {% endfor %}
+      </div>
+      {% if page.trip_budget_note %}<p class="trip-facts__note">{{ page.trip_budget_note | escape }}</p>{% endif %}
+    </section>
+  {% endif %}
+
+  {% if page.trip_map %}
+    <section class="trip-route" aria-labelledby="trip-route-title">
+      <div class="trip-route__heading">
+        <div>
+          <p class="section-eyebrow">O percurso</p>
+          <h2 id="trip-route-title">As cidades-base no mapa</h2>
+          <p>{{ page.trip_map.description | escape }}</p>
+        </div>
+      </div>
+      {% include trip/map.html %}
+      {% if page.trip_bases %}
+        <div class="trip-bases">
+          {% for base in page.trip_bases %}
+            <article class="trip-base">
+              <span class="trip-base__nights">{{ base.nights }} {% if base.nights == 1 %}noite{% else %}noites{% endif %}</span>
+              <h3>{{ base.name | escape }}</h3>
+              <p>{{ base.role | escape }}</p>
+            </article>
+          {% endfor %}
+        </div>
+      {% endif %}
+      {% if page.trip_map.note %}<p class="trip-route__note">{{ page.trip_map.note | escape }}</p>{% endif %}
+    </section>
+  {% endif %}
+
+  <div class="trip-content">
+    {{ content }}
+  </div>
+</article>
