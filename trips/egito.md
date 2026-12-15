@@ -886,7 +886,7 @@ Saqqara + Mênfis é o bate-volta previsto desde esta base; Dendera e Abydos nã
 
 **Perfil:** seis noites distribuídas em dois blocos (cinco no início e uma no retorno), para combinar Cairo central, museus e deslocamentos a Gizé/Saqqara. Manter uma única hospedagem durante o bloco inicial; a noite final é uma conexão independente e só deve repetir a propriedade se preço, guarda-bagagem e acesso ao aeroporto forem convenientes.
 
-**Recomendação territorial para pesquisa: Garden City, no eixo entre a Corniche e a borda sul de Tahrir, com endereço próximo a restaurantes, mercados, farmácias e transporte.** É a região de compromisso mais coerente com cinco noites que combinam Cairo central, museus e deslocamentos para Gizé/Saqqara. A escolha não deve recair automaticamente sobre um hotel isolado na Corniche: conferir se há alimentação e serviços cotidianos acessíveis a pé nas ruas imediatamente próximas.
+**Recomendação territorial revisada: Downtown/Qasr el-Nil, no entorno caminhável de Tahrir e da estação Sadat.** Para os cinco dias iniciais, a concentração de alimentação, comércio, farmácias e transporte torna essa região o compromisso mais funcional para o conjunto do roteiro. Zamalek é a alternativa de conforto cotidiano; Garden City permanece condicional ao endereço e à oferta de serviços a pé.
 
 ###### 7.2.2 Bairros e regiões
 
@@ -904,10 +904,6 @@ A comparação foi refeita considerando os cinco dias de visitas, com um único 
 
 Fontes consultadas em 15/12/2026: [Lonely Planet — bairros de Cairo](https://www.lonelyplanet.com/articles/best-neighborhoods-in-cairo) · [EgyptTravel — Downtown, Garden City, Zamalek e Gizé](https://egypttravel.com/cairo/where-to-stay/) · [Holiday in Egypt — comparação de bairros](https://holidayinegypt.net/en/where-to-stay/where-to-stay-in-cairo) · [Booking.com — hotéis em Downtown Cairo](https://www.booking.com/district/eg/cairo/downtown.html). Fontes editoriais ajudam a comparar perfis; o percurso final depende do endereço e do trânsito no horário.
 
-
-###### 7.2.3 Síntese territorial
-
-A decisão entre Garden City e Downtown deve ser feita pelo endereço exato. Se uma hospedagem em Garden City ficar isolada de restaurantes e comércio, um endereço bem localizado em Downtown pode cumprir melhor a regra de conveniência cotidiana. Zamalek permanece alternativa real, especialmente se a qualidade do entorno e a oferta de refeições forem superiores, mas o custo de cruzar as pontes precisa entrar na comparação.
 
 ###### 7.2.4 Propriedades candidatas
 
