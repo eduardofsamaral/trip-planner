@@ -50,13 +50,13 @@ O layout recebe três grupos de informação, que não devem ser confundidos:
 ### Campos editoriais e critérios
 
 - `editorial_title`: título público, sem numeração interna.
-- `trip_summary`: resumo fiel ao percurso e às decisões vigentes; não introduz destinos nem transforma opções em decisões.
-- `trip_status_label` e `status`: estado explícito do planejamento. O rótulo visível deve corresponder ao estado real; nunca usar linguagem que sugira reserva sem confirmação.
-- `trip_gallery`: lista de imagens com `src`, `alt`, `caption`, `credit` e `source`. A origem deve permitir conferir autoria e licença; imagem sem validação não entra na galeria publicada.
-- `trip_facts`: indicadores curtos com `label`, `value` e, quando necessário, `note`. Cada valor deve ter correspondência identificável no planejamento e data/base de referência quando for variável.
-- `trip_budget_note`: ressalva obrigatória quando o orçamento for estimado, histórico, incompleto ou ainda não reconciliado.
-- `trip_map`: descrição, sequência e geometria da rota. A sequência deve refletir somente o percurso representado; extensões opcionais devem ser diferenciadas e não incorporadas silenciosamente à rota principal.
-- `trip_bases`: cidades efetivamente usadas como base, com noites e função. Bate-voltas, paradas de passagem e excursões não são bases.
+- `editorial_summary`: resumo fiel ao percurso e às decisões vigentes; não introduz destinos nem transforma opções em decisões.
+- `status_label` e `status`: estado explícito do planejamento. O rótulo visível deve corresponder ao estado real; nunca usar linguagem que sugira reserva sem confirmação.
+- `gallery`: lista de imagens com `src`, `alt`, `caption`, `credit` e `source`. A origem deve permitir conferir autoria e licença; imagem sem validação não entra na galeria publicada.
+- `facts`: indicadores curtos com `label`, `value` e, quando necessário, `note`. Cada valor deve ter correspondência identificável no planejamento e data/base de referência quando for variável.
+- `budget_note`: ressalva obrigatória quando o orçamento for estimado, histórico, incompleto ou ainda não reconciliado.
+- `map`: descrição, sequência e geometria da rota. A sequência deve refletir somente o percurso representado; extensões opcionais devem ser diferenciadas e não incorporadas silenciosamente à rota principal.
+- `bases`: cidades efetivamente usadas como base, com noites e função. Bate-voltas, paradas de passagem e excursões não são bases.
 
 A ausência de um campo opcional deve resultar na omissão do componente correspondente, não em conteúdo inventado ou preenchimento genérico. Campos essenciais ausentes devem produzir fallback claro ou apontamento de validação, nunca inferência silenciosa.
 
@@ -367,7 +367,7 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 
 - Cada card de cidade-base deve apresentar a quantidade de noites no canto superior esquerdo e um ícone representativo no canto superior direito.
 - O ícone representa a **função predominante da base dentro daquele roteiro**, não o meio de transporte usado para chegar ou sair dela. Exemplos: patrimônio histórico/arqueológico, natureza e rio, praia, metrópole ou conexão.
-- O perfil deve ser definido no front matter de cada roteiro, junto ao item correspondente de `trip_bases`, por meio de `icon` e, quando necessário, `icon_label`. Não inferir o perfil apenas pelo nome da cidade.
+- O perfil deve ser definido no front matter de cada roteiro, junto ao item correspondente de `bases`, por meio de `icon` e, quando necessário, `icon_label`. Não inferir o perfil apenas pelo nome da cidade.
 - Usar um conjunto pequeno e consistente de símbolos, com significado claro e sem repetir ícones diferentes para a mesma função sem necessidade. Se uma cidade tiver vários atributos, escolher o que melhor explica sua função como base naquele roteiro.
 - A cidade repetida por motivo operacional pode receber ícone diferente quando sua função no percurso mudar (por exemplo, base turística na chegada e pernoite de conexão no retorno).
 - O ícone deve ter dimensão contida, fundo discreto e alinhamento no topo à direita. Não competir com o nome da cidade nem com a quantidade de noites.
@@ -378,7 +378,7 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 ## 2.6 Conectores de transporte entre cidades-base
 
 - Quando houver deslocamentos entre cidades-base, apresentá-los como conectores visuais **entre** os cards, nunca como atributo da cidade de origem ou destino.
-- Os conectores devem seguir a ordem real de `trip_bases`. Cada item de `trip_transfers` representa exclusivamente o trecho entre uma base e a próxima; não criar conector após a última base.
+- Os conectores devem seguir a ordem real de `bases`. Cada item de `transfers` representa exclusivamente o trecho entre uma base e a próxima; não criar conector após a última base.
 - Definir os dados no front matter do roteiro: `icon`, `icon_label`, `label` e, quando pertinente, `status`. O campo `detail` pode ser mantido como anotação complementar da fonte de planejamento, mas não deve ser exibido no conector visual.
 - O conector publicado deve conter somente quatro elementos, nesta ordem: ícone do meio de transporte, rótulo da modalidade (`label`), origem → destino e situação (`status`). O percurso já é identificado pelo par de cidades; não repetir rota ou explicações em texto auxiliar.
 - A situação deve ser curta e inequívoca, por exemplo “A confirmar” ou “Em avaliação”. Não usar o selo para sugerir compra, reserva ou operação confirmada sem evidência.
@@ -390,7 +390,7 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - Os conectores devem ocupar a mesma largura máxima dos cards, mas manter conteúdo compacto e centralizado; não devem formar colunas laterais nem deslocar os cards.
 - Em telas estreitas, cards e conectores usam a largura disponível do contêiner, preservando a igualdade entre cards e a sequência vertical. Não converter conectores em faixas horizontais laterais.
 - Para N cidades-base consecutivas, existem N−1 posições de conectores. O último card nunca recebe conector de saída.
-- Quando uma posição intermediária não tiver item correspondente em `trip_transfers`, apresentar um conector textual neutro “Deslocamento a definir”, com origem e destino. Não inferir ícone, modalidade, duração, custo ou estado.
+- Quando uma posição intermediária não tiver item correspondente em `transfers`, apresentar um conector textual neutro “Deslocamento a definir”, com origem e destino. Não inferir ícone, modalidade, duração, custo ou estado.
 - Se houver apenas uma cidade-base, apresentar somente o card, sem gerar colunas ou conectores adicionais.
 - O piloto inicial é o roteiro do Egito. Validar sequências com duas, três, quatro, cinco e mais de cinco bases, além de trecho sem dados de transporte, em desktop e celular antes de aplicar o padrão aos demais roteiros.
 
@@ -398,7 +398,7 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 ## 2.7 Linha do tempo do roteiro diário
 
 - Apresentar o calendário diário como uma linha do tempo vertical, cronológica, com um marcador numerado por dia e um card de conteúdo associado.
-- Usar dados estruturados no front matter do roteiro (trip_days) e o include compartilhado trip/daily-timeline.html. Não manter uma tabela paralela com os mesmos dias na publicação.
+- Usar dados estruturados no front matter do roteiro (days) e o include compartilhado trip/daily-timeline.html. Não manter uma tabela paralela com os mesmos dias na publicação.
 - Cada dia deve identificar claramente: número, cidade/base ou situação de trânsito, tipo de jornada e atividade principal.
 - O título do card deve resumir a atividade ou deslocamento; a descrição deve preservar as decisões e ressalvas existentes no documento-fonte.
 - Quando a divisão por períodos estiver definida, apresentar manhã/tarde/noite em blocos compactos. Não inventar horários exatos nem dividir todos os dias artificialmente.
