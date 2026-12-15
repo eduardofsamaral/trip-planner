@@ -469,6 +469,53 @@ Quando o usuário disser para continuar ou refinar uma viagem:
 Este guia não substitui pesquisa atual, fontes oficiais, instruções permanentes do projeto nem confirmação do usuário. Também não realiza reservas por si só. Disponibilidade, tarifas, horários, regras de entrada, segurança e condições de transporte devem ser reconfirmados antes de qualquer compra ou partida.
 
 
+## Governança operacional de imagens e painel
+
+O projeto usa exclusivamente imagens hospedadas em suas fontes originais e referenciadas por URLs nos roteiros. Não baixar, copiar, versionar, embutir em base64 nem armazenar arquivos de imagem localmente no repositório.
+
+### Regras para inclusão e manutenção
+
+1. Manter o link da imagem e, sempre que possível, o link da página original do arquivo, além do título, autor/criador e licença informada pela fonte.
+2. Não presumir que uma imagem é reutilizável apenas por estar disponível na internet ou em um catálogo. Preservar os créditos e as informações de licença já registradas; quando houver dúvida sobre direitos de uso, sinalizar a pendência em vez de afirmar que a licença foi validada.
+3. Para renderização no GitHub, preferir miniaturas externas com largura de até 960 px e tamanho abaixo de 5 MB (idealmente abaixo de 1,5 MB), sem embutir imagens em base64 no Markdown.
+4. Não substituir links que ainda funcionam apenas por preferência técnica. Se um link falhar, procurar primeiro a página original e uma URL atualizada da mesma imagem; se ela tiver sido removida ou não puder ser recuperada, selecionar uma alternativa com origem e licença verificáveis.
+5. Preservar a estrutura do roteiro e os créditos. Ao trocar uma imagem, atualizar o texto alternativo, a legenda, o autor, a fonte, a licença e o link de origem, conforme os dados disponíveis.
+6. Fazer uma revisão de funcionamento dos links de imagem a cada três meses, verificando os roteiros que contêm imagens. Registrar data da revisão, links quebrados, correções e itens que não puderam ser resolvidos.
+7. A revisão trimestral dos links de imagens permanece manual e sob demanda. Não criar agendamento ou monitoramento recorrente.
+8. **Atualização manual do painel visual:** é permitido usar GitHub Actions exclusivamente por acionamento manual do usuário, usando o evento `workflow_dispatch`. O workflow não pode conter gatilhos `push`, `pull_request`, `schedule`, `cron`, `repository_dispatch` ou qualquer execução automática.
+9. A atualização deve ser iniciada pela aba **Actions → Atualizar painel de viagens → Run workflow**. O workflow deve gerar o SVG em branch própria e abrir ou atualizar um Pull Request direcionado à `main`; nunca deve gravar diretamente na `main`, mesclar o PR automaticamente ou alterar roteiros, reservas ou decisões. Se não houver diferença no SVG, não abrir PR desnecessário.
+10. **Limite de custo:** não habilitar cobrança, excedentes pagos, serviços externos pagos, APIs faturadas ou créditos adicionais. O acionamento manual evita consumo recorrente em segundo plano, mas cada execução ainda consome minutos de GitHub Actions e depende da franquia e das regras de cobrança do plano. Se houver risco de cobrança não autorizada, não executar o workflow e atualizar o painel manualmente.
+11. A automação manual do painel não autoriza alterar roteiros, reservas, decisões ou conteúdo de viagem. O gerador lê os metadados de identificação e o conteúdo dos 14 arquivos Markdown em `trips/`; pontuação e faixa são calculadas automaticamente a partir dos critérios estruturais documentados no README. Não existe cadastro paralelo de status ou notas. A elegibilidade sazonal é calculada à parte, com base nos nove critérios não sazonais, e exige pelo menos 7 pontos. A revisão de links de imagens continua independente e manual.
+
+
+## Procedimento manual sob demanda — revisão de links de imagens
+
+**Status:** procedimento documentado; não é automação nem tarefa agendada.
+
+**Acionamento:** executar somente quando o usuário solicitar expressamente, por exemplo: “Executar revisão manual de imagens”.
+
+**Objetivo:** verificar os links de imagens presentes nos roteiros individuais e apresentar um relatório de funcionamento, sem modificar os documentos durante a revisão.
+
+### Escopo e sequência
+
+1. Consultar no GitHub a versão mais recente do Atlas e dos arquivos individuais relevantes; não usar cópias locais antigas como fonte principal.
+2. Identificar os roteiros que contêm imagens e registrar os respectivos links e páginas de origem.
+3. Verificar a acessibilidade dos links, distinguindo falha temporária, redirecionamento, remoção do arquivo e bloqueio técnico de acesso.
+4. Para cada falha confirmada, consultar primeiro a página original para procurar uma URL atualizada da mesma imagem.
+5. Se a imagem tiver sido removida ou não puder ser recuperada, apresentar uma possível substituição com origem e licença verificáveis. Não substituir imagens aprovadas automaticamente.
+6. Entregar relatório com data da revisão, arquivo/trecho, URL afetada, resultado, evidência disponível, correção proposta e pendências.
+7. Encerrar sem editar ou commitar arquivos de roteiro. Qualquer correção exige autorização expressa e segue o fluxo normal de atualização e verificação documental.
+
+### Limites de execução e custo
+
+- O procedimento é exclusivamente manual e sob demanda. Não criar agendamento, automação, monitoramento contínuo, notificação ou execução em segundo plano.
+- Não usar APIs faturadas, serviços externos pagos, downloads ou ferramentas que possam gerar cobrança adicional ou consumo de créditos pagos.
+- A documentação do procedimento, por si só, não o executa nem cria uma tarefa ativa.
+- Se a verificação solicitada depender de recurso cujo uso possa gerar custo adicional ou consumir franquia/créditos não autorizados, interromper antes de utilizá-lo e explicar a limitação.
+- A revisão pode ser solicitada a cada três meses como lembrete de planejamento, mas essa periodicidade não cria uma tarefa recorrente.
+
+
+
 ## 9. Regras gerais e parâmetros padrão configuráveis
 
 ### 9.1 Regras gerais do método
