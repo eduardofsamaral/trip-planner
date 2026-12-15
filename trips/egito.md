@@ -350,37 +350,88 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 - **Alternativa curta:** Cairo/Gizé + Luxor, aproximadamente 10–13 dias incluindo voos; Aswan/Abu Simbel ficariam fora dessa configuração.
 
 ### 7. Cidades-base, noites e hospedagem por região
-| Base / cenário | Noites | Como a contagem é formada |
+
+#### 7.1 Distribuição de noites e estratégia de permanência
+
+| Base / bloco | Noites | Estratégia |
 |---|---:|---|
-| Cairo/Gizé — estadia inicial | 5 | Chegada e dias de visita antes de seguir para Aswan |
-| Aswan — cenário sem pernoite em Abu Simbel | 4 | Philae, Nilo e excursão opcional a Abu Simbel |
-| Luxor | 3 | Margens leste e oeste, após o deslocamento Aswan–Luxor |
-| Cairo — noite de conexão/retorno | 1 | Margem antes do voo internacional |
-| **Total do cenário de referência sem pernoite em Abu Simbel** | **13** | **Modelo histórico para duas pessoas, 16 dias porta a porta** |
+| Cairo/Gizé — estadia inicial | 5 | Uma única hospedagem para o conjunto de Gizé/GEM, Saqqara e Cairo histórico; escolher uma região de compromisso, não trocar de hotel entre polos. |
+| Aswan | 4 | Uma única hospedagem no centro/Corniche, prática para embarques, estação, serviços e excursão compartilhada a Abu Simbel. |
+| Luxor | 3 | Uma única hospedagem na margem leste central; visitar a margem oeste em excursão/transfer organizado, sem mudar de hotel. |
+| Cairo — noite final de conexão | 1 | Bloco independente. Preferir a mesma propriedade da estadia inicial se logística, preço e guarda-bagagem forem convenientes; caso contrário, escolher hospedagem compatível com o voo internacional. |
+| **Total do cenário de referência** | **13** | **16 dias porta a porta; duas pessoas.** |
 
-**Variante com pernoite em Abu Simbel (não aprovada):** substituir uma das quatro noites de Aswan por uma noite em Abu Simbel, mantendo 13 noites: Cairo/Gizé 5 + Aswan 3 + Abu Simbel 1 + Luxor 3 + Cairo final 1. Exige orçamento próprio e não integra a estimativa principal.
+**Variante com pernoite em Abu Simbel (não aprovada):** substituir uma das quatro noites de Aswan por uma noite em Abu Simbel, mantendo 13 noites. Essa variante exige pesquisa própria de unidade, transfer, alimentação, disponibilidade e custo, e não integra o roteiro nem o orçamento-base.
 
-O orçamento de referência pressupõe quarto duplo confortável, com banheiro privativo e ar-condicionado. A visita a Abu Simbel considerada no cenário principal é uma excursão compartilhada desde Aswan, não pernoite no destino. As áreas abaixo são **zonas candidatas**, não hotéis escolhidos nem disponibilidade verificada. A seleção final deve comparar o endereço exato, o trajeto com bagagem e o preço total.
+Premissas eliminatórias: quarto duplo de uso exclusivo, banheiro privativo dentro da unidade, climatização adequada ao período, configuração de camas confirmada e condições compatíveis com uma estadia confortável. Dormitórios e banheiros compartilhados ficam excluídos. Nenhuma propriedade está selecionada ou reservada.
 
-| Base | Áreas candidatas | Vantagens e compromissos a avaliar |
-|---|---|---|
-| Cairo/Gizé | Garden City ou centro do Cairo, para museus e centro; Zamalek, para ambiente residencial e restaurantes; Gizé, especialmente entorno do GEM, para reduzir o trajeto às pirâmides e ao museu | O trânsito pode tornar a localização decisiva. Comparar o tempo real até Gizé, GEM, Tahrir e estação/aeroporto; não escolher apenas pela proximidade em linha reta. |
-| Luxor | Margem leste, especialmente entorno da Corniche, estação e Templo de Luxor | Facilita restaurantes, estação e atrações da margem leste. Para a margem oeste, prever motorista, táxi ou travessia do Nilo; verificar ruído e qualidade do entorno à noite. |
-| Aswan | Centro/Corniche e entorno da estação, ou áreas próximas ao Nilo com acesso simples a embarque e transfers | Priorizar facilidade para Philae, estação, aeroporto e saída para Abu Simbel. Ilha Elefantina pode ser agradável, mas exige confirmar barco, horários, bagagem e acesso noturno. |
-| Abu Simbel — somente se aprovada a pernoite | Hospedagem na vila, com transfer previamente combinado para os templos e aeroporto/rodoviária | Oferta menor que nas bases principais; confirmar quarto, banheiro, climatização, recepção, restaurante, transfer e política de cancelamento antes de incorporar a noite ao roteiro. |
+#### 7.2 Cairo/Gizé — cinco noites iniciais e uma noite final
 
-**Requisitos obrigatórios para qualquer opção:**
-- Quarto privativo para duas pessoas e **banheiro privativo dentro da própria unidade**; não considerar dormitórios nem banheiros compartilhados.
-- Confirmar ar-condicionado funcional para março–abril, limpeza, segurança do edifício e avaliações recentes em volume suficiente.
-- Avaliar iluminação e segurança do entorno, recepção/check-in, chegada à noite e disponibilidade de transporte confiável.
-- Conferir o percurso real a pé e com malas entre hospedagem, estação/terminal, embarque de barco e pontos de transporte; não presumir que uma travessia de barco seja conveniente em qualquer horário.
-- Comparar o preço final de todas as noites, com impostos e taxas, política de cancelamento e condições de pagamento. Não comparar apenas a diária anunciada.
-- Confirmar configuração das camas, horário de check-in, guarda-bagagem, elevador (quando aplicável), acesso para bagagem e eventuais interrupções de água/energia informadas nas avaliações.
-- Café da manhã só será diferencial se compensar o preço e a logística de saídas cedo. Piscina, spa e outras amenidades não justificam pagar mais se não forem úteis ao roteiro.
-- Se as opções que cumprirem os requisitos excederem a provisão de hospedagem, revisar o orçamento; não reduzir privacidade, segurança ou localização prática para preservar artificialmente a faixa atual.
+**Recomendação territorial para pesquisa: Garden City, no eixo entre a Corniche e a borda sul de Tahrir, com endereço próximo a restaurantes, mercados, farmácias e transporte.** É a região de compromisso mais coerente com cinco noites que combinam Cairo central, museus e deslocamentos para Gizé/Saqqara. A escolha não deve recair automaticamente sobre um hotel isolado na Corniche: conferir se há alimentação e serviços cotidianos acessíveis a pé nas ruas imediatamente próximas.
 
-**Pendência:** ainda não há shortlist de hotéis nem cotação por endereço. Antes de reservar, comparar pelo menos duas opções adequadas em cada base, com total para as noites previstas e avaliações recentes. Se Abu Simbel passar a ter pernoite, orçar essa noite e recalcular o total de hospedagem e alimentação.
+| Região | Adequação ao roteiro | Conveniência cotidiana e acesso | Compromissos |
+|---|---|---|---|
+| **Garden City / Corniche junto a Tahrir — principal** | Boa base de compromisso para Tahrir, museus centrais, Cairo histórico por carro e deslocamentos organizados a Gizé/Saqqara. | Hotéis e serviços de padrão variado; priorizar micro-localização com restaurantes, minimercados/farmácias e acesso prático a Tahrir/Sadat. | Alguns trechos da Corniche e ruas diplomáticas são menos ativos no comércio cotidiano; a conveniência varia bastante de uma quadra para outra. O trânsito continua relevante para Gizé e Saqqara. |
+| **Downtown / Tahrir — alternativa funcional** | Forte para Museu Egípcio, centro e acesso ao metrô; pode reduzir deslocamentos urbanos em dias de atrações centrais. | Maior densidade de cafés, restaurantes, lojas, farmácias e serviços; melhor possibilidade de resolver necessidades diárias a pé. | Ruído, tráfego, calçadas irregulares e qualidade muito variável entre edifícios e ruas. Exigir avaliações recentes sobre limpeza, manutenção, elevador e isolamento acústico. |
+| **Zamalek — alternativa de conforto cotidiano** | Boa para restaurantes e noites mais tranquilas; acesso ao centro por pontes e carro, com variação por horário. | Boa oferta de cafés, restaurantes, mercados e comércio de bairro; caminhabilidade relativamente melhor em trechos residenciais. | Pontes e congestionamento podem alongar deslocamentos para Tahrir, Cairo histórico, Gizé e Saqqara. Selecionar endereço com saída prática da ilha, não apenas vista do Nilo. |
+| **Gizé / entorno do GEM — não recomendada como base única nesta versão** | Muito conveniente para Planalto de Gizé e GEM. | Serviços próximos dependem do quarteirão e do tipo de hotel; alguns estabelecimentos funcionam como destinos isolados. | Aumenta os deslocamentos para Cairo histórico, Tahrir e museus centrais. A proximidade das pirâmides não compensa automaticamente a perda de conveniência para o conjunto dos cinco dias. |
 
+A decisão entre Garden City e Downtown deve ser feita pelo endereço exato. Se uma hospedagem em Garden City ficar isolada de restaurantes e comércio, um endereço bem localizado em Downtown pode cumprir melhor a regra de conveniência cotidiana. Zamalek permanece alternativa real, especialmente se a qualidade do entorno e a oferta de refeições forem superiores, mas o custo de cruzar as pontes precisa entrar na comparação.
+
+**Candidatos para triagem — não selecionados:** Kempinski Nile Hotel Cairo (Garden City), Hilton Cairo Grand Nile Tower (Corniche/Garden City), Steigenberger Hotel El Tahrir Cairo (Tahrir) e Hilton Cairo Zamalek Residences (Zamalek). São pontos de partida para verificar unidade e custo total, não recomendações finais. A categoria, a nota geral ou a vista do Nilo não comprovam quarto adequado, banheiro privativo, silêncio, disponibilidade ou custo-benefício.
+
+Para a noite final, manter como primeira hipótese o mesmo hotel da estadia inicial, desde que a tarifa de uma noite, o deslocamento ao aeroporto e a guarda de bagagem não tornem outra opção mais racional. Não criar uma troca de hotel no bloco inicial.
+
+#### 7.3 Aswan — quatro noites
+
+**Recomendação territorial: centro de Aswan e Corniche, preferencialmente no trecho com acesso caminhável ao mercado/ruas comerciais e conexão simples com estação, embarques e transfers.** A prioridade é combinar conveniência diária com a logística da excursão a Abu Simbel e das visitas a Philae.
+
+| Região | Adequação ao roteiro | Conveniência cotidiana e acesso | Compromissos |
+|---|---|---|---|
+| **Centro / Corniche — principal** | Melhor compromisso para estação ferroviária, centro, embarques e organização de transfers; permite resolver alimentação e necessidades básicas sem depender sempre de carro. | Restaurantes, mercado, comércio e serviços concentram-se no centro e em eixos próximos à Corniche. Conferir o percurso a pé entre o hotel e esses serviços, não apenas a distância ao Nilo. | A Corniche é extensa; um hotel afastado do centro pode parecer central no mapa, mas exigir táxi para refeições e compras. Verificar ruído de tráfego e atividade fluvial. |
+| **Entorno do mercado e centro comercial — alternativa preferencial dentro da mesma zona** | Boa para refeições, compras e deslocamentos cotidianos; pode ser mais funcional que uma propriedade isolada na margem. | Maior proximidade de lojas, farmácias, restaurantes e serviços do dia a dia. | Ruas movimentadas, ruído e calçadas/ circulação com bagagem podem ser menos confortáveis; avaliar a rua exata e o acesso do veículo. |
+| **Ilha Elefantina — alternativa experiencial, não base principal** | Interessante para atmosfera núbia e paisagem do Nilo; pode funcionar para visita ou refeição, sem exigir hospedagem na ilha. | Serviços mais limitados e dependência de barco para chegar à margem principal. | Horários de travessia, bagagem, retorno noturno, saída cedo para Abu Simbel e conexão com estação/aeroporto reduzem a praticidade para quatro noites. |
+
+**Candidatos para triagem:** Obelisk Nile Hotel (Corniche El Nile; verificar qual unidade — Nile Hotel ou Nile Towers — está sendo cotada) e Aswan Plaza Hotel (Corniche). Mango Guesthouse e outras opções na Ilha Elefantina só devem entrar como alternativas experienciais, após confirmar banheiro privativo, climatização, travessias e funcionamento dos barcos nos horários necessários.
+
+Para Abu Simbel, pedir ao hotel confirmação por escrito do horário de pick-up, ponto de encontro, duração estimada, bagagem permitida e retorno. A conveniência do bairro não substitui a confirmação do operador.
+
+#### 7.4 Luxor — três noites
+
+**Recomendação territorial: margem leste central, no eixo entre a Corniche, o Templo de Luxor e a estação ferroviária.** Para uma permanência curta que combina os templos da margem leste, um dia inteiro na margem oeste e saída posterior, essa região oferece o melhor equilíbrio entre alimentação, comércio, serviços, estação e acesso ao transporte.
+
+| Região | Adequação ao roteiro | Conveniência cotidiana e acesso | Compromissos |
+|---|---|---|---|
+| **Centro / Corniche da margem leste — principal** | Adequada para Templo de Luxor, Museu de Luxor, Karnak por transporte e estação; permite organizar a margem oeste como excursão de dia inteiro. | Maior concentração de restaurantes, lojas, farmácias, mercado, serviços e hotéis; facilita jantar e retorno a pé, conforme a rua e o horário. | Ruas junto à Corniche e áreas turísticas podem ter trânsito, vendedores insistentes e ruído; verificar avaliações recentes e acesso da entrada do hotel. |
+| **Área de Karnak na margem leste — alternativa** | Reduz o percurso ao complexo de Karnak e pode facilitar saída cedo para o norte da cidade. | Hotéis maiores e serviços próprios podem compensar a distância do centro, mas isso precisa ser verificado propriedade por propriedade. | Menor conveniência a pé para estação, Templo de Luxor, mercado e restaurantes do centro; maior dependência de táxi/transfer para noites e refeições. |
+| **Margem oeste — alternativa secundária, não preferencial nesta estadia** | Próxima ao Vale dos Reis, Hatshepsut e outros sítios da necrópole; favorece saída cedo e ambiente mais rural. | Comércio e restaurantes existem, mas são mais dispersos e a oferta cotidiana é menor que no centro da margem leste. | Exige travessia do Nilo ou percurso rodoviário para Templo de Luxor, estação, restaurantes e serviços do centro. Para três noites e roteiro misto, o ganho de proximidade dos túmulos não compensa a perda de conveniência geral. |
+
+**Candidatos para triagem:** Steigenberger Nile Palace e Aracan Eatabe Luxor Hotel, ambos na margem leste; Nefertiti Hotel pode ser comparado pela localização central, desde que a categoria de quarto e o conforto atendam aos requisitos. Marsam Hotel, na margem oeste, permanece alternativa experiencial e não integra a seleção-base sem confirmação explícita de banheiro privativo, climatização e logística noturna.
+
+O deslocamento para a margem oeste deve ser planejado como excursão/transfer, com motorista ou operador definido, sem trocar de hospedagem. A margem oeste não deve ser tratada como caminhada simples desde a margem leste; incluir travessia, espera e retorno no cálculo.
+
+#### 7.5 Comparação de propriedades e requisitos de cotação
+
+Os nomes acima formam uma **lista de triagem**, não uma shortlist final. Nenhuma disponibilidade para março–abril de 2027, tarifa, categoria de quarto ou condição de cancelamento foi confirmada nesta atualização. A pesquisa territorial utilizou guias de bairro e páginas oficiais de propriedades; não substitui consulta de datas específicas.
+
+Antes de classificar qualquer propriedade como recomendada, registrar para a mesma combinação de datas e ocupação:
+- entrada e saída reais por bloco: Cairo inicial (5 noites), Aswan (4), Luxor (3) e Cairo final (1); duas pessoas, uma unidade;
+- tipo de quarto, configuração de camas e confirmação explícita de banheiro privativo dentro da unidade;
+- ar-condicionado, água quente, limpeza, ruído, elevador/acesso com malas, recepção e check-in tardio;
+- total de todas as noites, impostos, taxas, café da manhã, caução, moeda, pagamento e cancelamento;
+- nota, volume e recência das avaliações, além de padrões negativos;
+- distância em linha reta separada do tempo real porta a porta até atrações, estação/aeroporto, restaurantes, mercados e farmácias;
+- caminhabilidade, iluminação, travessias, retorno à noite e funcionamento dos serviços nos horários prováveis;
+- disponibilidade apresentada ou confirmada no fluxo de reserva, sem concluir reserva.
+
+**Reconciliação orçamentária:** a provisão de hospedagem por cidade-base deve ser comparada com o total observado em cada cotação e com o orçamento global de R$ 37.200–54.000 para duas pessoas. Se as opções que atendem aos requisitos excederem a provisão, atualizar o orçamento e explicar o impacto; não reduzir privacidade, climatização, segurança prática ou conveniência cotidiana para encaixar artificialmente a faixa.
+
+**Fontes territoriais consultadas em 15/12/2026:**
+- Cairo: [EgyptTravel — comparação Downtown, Garden City, Zamalek e Gizé](https://egypttravel.com/cairo/where-to-stay/); [Holiday in Egypt — guia por bairros](https://holidayinegypt.net/en/where-to-stay/where-to-stay-in-cairo); [Kempinski — localização oficial em Garden City](https://www.kempinski.com/en/nile-hotel/overview/hotel-information/location).
+- Aswan: [Obelisk Hotels — site oficial e localização na Corniche](https://obeliskhotels.com/); [Obelisk — contato e endereços das unidades](https://obeliskhotels.com/contact/); [Booking.com — Aswan Plaza Hotel, endereço e avaliações](https://www.booking.com/hotel/eg/citymax-aswan-plaza.pt-br.html).
+- Luxor: [EgyptTravel — East Bank e West Bank](https://egypttravel.com/luxor/where-to-stay/); [Noble Travel — comparação das margens](https://www.nobletravel.com.au/egypt-travel-guide/where-to-stay-in-luxor/); [Steigenberger — localização e acesso à estação](https://hrewards.com/en/steigenberger-nile-palace-luxor/location-direction); [Aracan Eatabe — ficha e localização](https://www.karnak-group.com/en/destinations/luxor/hotels/aracan-eatabe-luxor-hotel).
+
+**Pendências:** cotar propriedades com datas finais; comparar unidades equivalentes; calcular percursos porta a porta a partir dos endereços exatos; confirmar transfer e pick-up de Abu Simbel; reconciliar custos por base. Nenhuma hospedagem foi aprovada ou reservada.
 ### 8. Bate-voltas por cidade-base
 Os tempos são estimativas por sentido, da hospedagem até a entrada/área de visita, e variam com trânsito, pontos de controle, permissões locais e operador contratado. No Egito, confirmar a operação e as instruções de segurança imediatamente antes de cada excursão.
 
