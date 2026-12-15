@@ -86,7 +86,6 @@ layout: default
                   <span class="trip-transfer__label">{{ transfer.label | default: 'Deslocamento' | escape }}</span>
                   <span class="trip-transfer__route">{{ base.name | escape }} → {{ next_base.name | escape }}</span>
                   {% if transfer.status %}<span class="trip-transfer__status">{{ transfer.status | escape }}</span>{% endif %}
-                  {% if transfer.detail %}<span class="trip-transfer__detail">{{ transfer.detail | escape }}</span>{% endif %}
                 </div>
               {% else %}
                 <div class="trip-transfer trip-transfer--pending" aria-label="Deslocamento entre {{ base.name | escape }} e {{ next_base.name | escape }} ainda não documentado">
