@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.5
+**Versão:** 5.6
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -201,6 +201,66 @@ A publicação deve ser objetiva, editorial e navegável. O leitor não deve pre
 - Preferir títulos curtos, descritivos e orientados ao assunto.
 - Evitar expor rótulos metodológicos como “Bloco A — Decidir se vale a pena” quando um título editorial direto comunicar melhor o conteúdo.
 
+
+### 3.1.1 Contrato semântico de títulos
+
+A hierarquia deve representar a estrutura real do conteúdo, não ser escolhida pelo tamanho visual desejado. O CSS pode dar aparência editorial própria a cada nível, mas não deve corrigir uma árvore semântica incoerente.
+
+| Nível | Função na página de viagem | Exemplos |
+|---|---|---|
+| H1 | Identificação única da viagem | Egito |
+| H2 | Seção principal da página ou do conteúdo da viagem | O percurso; Atrações; Gastronomia; Preparação |
+| H3 | Agrupamento dentro de uma seção principal | Cairo/Gizé; Aswan; Luxor; Documentos |
+| H4 | Título de card ou unidade editorial independente dentro do agrupamento | Planalto de Gizé; Restaurante X; Hospedagem X |
+| H5 | Painel ou subdivisão interna de um card | Horários; Como visitar; Localização; Cuidados |
+| H6 | Nível excepcional para subdivisão real de H5 | Usar somente quando a estrutura exigir; não usar como rótulo visual |
+
+Regras de aplicação:
+
+- Não saltar níveis para obter um tamanho de fonte específico. Não usar H4 diretamente após H2 se a estrutura intermediária H3 estiver ausente.
+- O mapa, os indicadores e os demais blocos estruturais do layout devem respeitar a mesma árvore de títulos do conteúdo.
+- Rótulos curtos que não introduzem conteúdo subordinado devem ser parágrafos ou elementos span com classe apropriada, não títulos HTML.
+- O nível do título do card deve ser contextual e consistente. Quando o mesmo include for usado em diferentes profundidades, aceitar um parâmetro explícito de nível validado ou separar a composição em componentes semanticamente adequados; não fixar H5/H6 por conveniência.
+- CSS define escala, família tipográfica, peso, cor e espaçamento; HTML define a hierarquia.
+- Não aplicar caixa alta, serifas ou cor de destaque a todos os títulos de mesmo nível automaticamente. A função editorial e o contexto determinam o tratamento visual.
+- A migração da hierarquia existente será gradual, começando pelo Egito. Não alterar o conteúdo-fonte apenas para ajustar a aparência; corrigir a transformação ou o componente responsável.
+
+### 3.1.2 Sistema tipográfico e consistência visual
+
+- **Tipografia editorial:** serifas (atualmente Georgia/Times) para títulos de destino e títulos de cards quando reforçarem o caráter editorial.
+- **Tipografia funcional:** sans-serif do sistema para corpo, navegação, indicadores, metadados, fontes, legendas e controles.
+- **Texto de leitura:** manter corpo, entrelinha, largura de linha e contraste consistentes; não usar caixa alta em parágrafos.
+- **Rótulos:** caixa alta e tracking são permitidos apenas em rótulos curtos, como eyebrow, categoria e legenda de indicador.
+- Não usar tamanho, peso ou cor isoladamente para indicar estado, prioridade, confirmação ou risco. Associar sempre um rótulo textual.
+- Evitar regras CSS concorrentes para o mesmo seletor e evitar que a aparência de um título dependa de sua posição acidental no Markdown.
+- Componentes devem usar tokens e variáveis compartilhadas de cor, borda, raio e espaçamento. Valores locais só são permitidos quando documentarem uma necessidade específica do componente.
+
+### 3.1.3 Padrão de fontes factuais e referências
+
+Toda afirmação operacional ou variável deve permitir identificar a fonte que a sustenta. A referência deve ficar próxima da informação; uma bibliografia geral não substitui a atribuição contextual.
+
+Cada referência deve registrar, sempre que aplicável:
+
+- entidade responsável ou publicador;
+- título da página/documento;
+- link direto para a informação, não apenas para a página inicial;
+- natureza da fonte: oficial/primária, institucional, operadora ou secundária;
+- data de consulta;
+- informação ou afirmação que a fonte sustenta;
+- estado de confiabilidade: confirmado na fonte, confirmação cruzada, estimativa ou a reconfirmar.
+
+Critérios:
+
+- Priorizar órgãos governamentais, gestores oficiais, atrações, operadores de transporte e estabelecimentos para informações sob sua responsabilidade.
+- Usar fontes secundárias para contexto, comparação ou quando a fonte primária não publicar o dado; identificá-las como secundárias.
+- Não usar agregadores como única comprovação de visto, regras de entrada, horários oficiais, tarifas, segurança ou condições de transporte quando houver fonte responsável disponível.
+- Diferenciar a data de consulta da data de validade/publicação da informação. Uma página acessada hoje não torna atual um dado antigo.
+- Quando fontes divergirem, registrar a divergência e evitar escolher silenciosamente uma versão.
+- Associar cada link ao dado correspondente. Não agrupar links sem explicar o que comprovam.
+- Links devem ter rótulos descritivos e abrir a página específica; evitar “clique aqui”, URLs cruas e âncoras HTML visíveis.
+- A camada visual pode agrupar e estilizar fontes, mas não pode apagar sua natureza, data, ressalvas ou relação com a afirmação.
+- A padronização visual não equivale a uma nova pesquisa: dados não revalidados devem permanecer identificados como estimativas ou a reconfirmar.
+
 ### 3.2 Sumários e índices
 
 - Não publicar sumário textual extenso como elemento obrigatório.
@@ -230,6 +290,94 @@ Usar os recursos nativos do Jekyll:
 - front matter para metadados estruturados específicos da viagem.
 
 Não criar um arquivo HTML completo por roteiro quando os dados e componentes compartilhados forem suficientes.
+
+
+### 4.1.1 Arquitetura de componentes reutilizáveis
+
+A página deve ser composta por componentes reutilizáveis sempre que isso reduzir duplicação, preservar consistência e facilitar manutenção. A reutilização é uma decisão arquitetural, não uma obrigação de transformar todo parágrafo ou seção em include.
+
+**Critérios para criar ou extrair um componente**
+
+Criar um include quando uma ou mais condições forem verdadeiras:
+
+- a mesma estrutura visual e semântica aparece em dois ou mais lugares ou tem aplicação prevista em outros roteiros;
+- o bloco tem estrutura complexa, estados, campos opcionais ou comportamento responsivo que seria difícil manter duplicado;
+- a estrutura precisa de correção centralizada para garantir acessibilidade, links, fontes ou comportamento consistente;
+- o padrão é específico e recorrente o suficiente para justificar um contrato próprio.
+
+Manter o conteúdo diretamente em Markdown quando:
+
+- for texto narrativo ou explicação única, sem estrutura visual recorrente;
+- a abstração exigir muitos parâmetros condicionais e tornar o uso mais difícil que a marcação original;
+- o conteúdo tiver diferenças editoriais substanciais que um componente genérico apagaria;
+- a extração criar dependência ou complexidade sem benefício concreto.
+
+**Princípios de desenho**
+
+- Um componente deve ter responsabilidade única e nome que descreva sua função editorial.
+- Preferir componentes específicos e pequenos a um “card universal” com dezenas de parâmetros e ramificações.
+- Separar dados e conteúdo (Markdown/front matter) da estrutura (include), da aparência (SCSS) e do comportamento (JavaScript).
+- Não duplicar no include fatos específicos de uma viagem, textos, preços, horários, nomes de cidades ou recomendações.
+- Definir parâmetros explícitos, documentados e com nomes consistentes. Campos opcionais devem ser omitidos de forma segura quando ausentes.
+- Escapar texto por padrão. Renderizar HTML somente em parâmetros destinados explicitamente a conteúdo confiável e estruturado, como slots de links ou Markdown processado; nunca deixar que uma string arbitrária produza marcação acidental.
+- Não aceitar estilos inline ou classes arbitrárias como substituto de um contrato de componente.
+- Preservar semântica HTML, hierarquia de títulos, acessibilidade por teclado, rótulos ARIA, textos alternativos, links, créditos e fallback sem JavaScript.
+- O componente deve funcionar em desktop e mobile sem impor altura fixa, cortar conteúdo ou exigir rolagem horizontal da página.
+- A composição pode combinar componentes menores. Um componente de seção pode organizar cards, sem absorver a responsabilidade factual dos cards.
+- Classes e estilos devem ficar no SCSS compartilhado, com escopo por componente e tokens comuns; não duplicar regras CSS em arquivos ou páginas de viagem.
+- Não criar abstrações apenas para eliminar poucas linhas. O ganho de manutenção e consistência deve superar o custo de parâmetros, documentação e testes.
+
+**Matriz inicial de responsabilidades**
+
+| Camada | Responsabilidade | Exemplos atuais ou candidatos |
+|---|---|---|
+| Layout de página | Estrutura global e ordem dos grandes blocos | _layouts/trip.html |
+| Componente de seção | Agrupar conteúdo por função ou cidade, com título e navegação quando recorrente | Agrupamento regional de atrações; bloco de preparação |
+| Card especializado | Apresentar uma unidade comparável com estrutura própria | trip/experience-card.html; trip/food-card.html; futuro card de hospedagem |
+| Bloco informativo | Apresentar informação operacional com estados e campos padronizados | Futuro resumo de visto; alertas e fontes |
+| Componente de dados | Renderizar coleções estruturadas sem duplicar marcação | Cidades-base, conectores e linha do tempo |
+| Estilo compartilhado | Tokens, tipografia, espaçamento, responsividade e estados visuais | assets/main.scss |
+| Comportamento | Interação indispensável e progressiva | assets/js/ |
+
+A tabela é uma arquitetura de referência, não uma autorização para criar todos os componentes de uma vez. A necessidade de cada candidato será validada no ciclo correspondente.
+
+**Inventário inicial do repositório**
+
+| Recurso | Situação atual | Diretriz para esta rodada |
+|---|---|---|
+| Layout trip | `_layouts/trip.html` concentra abertura, indicadores, mapa geral, cidades-base, conectores e conteúdo | Manter como composição da página; avaliar extração somente quando um bloco tiver contrato próprio e uso independente |
+| Card de atração | `_includes/trip/experience-card.html` | Preservar como família especializada; revisar nível semântico do título e slots HTML na etapa de atrações |
+| Card gastronômico | `_includes/trip/food-card.html` | Preservar como família especializada; revisar escaping, links e conteúdo rico na etapa de gastronomia |
+| Linha do tempo | `_includes/trip/daily-timeline.html` | Manter como componente de coleção; não duplicar calendário em outra marcação |
+| Mapa | `_includes/trip/map.html` | Manter como componente espacial; avaliar posição e redundância no ciclo de mapas |
+| Hospedagem | Conteúdo já integrado ao roteiro, ainda sem família de card dedicada identificada neste inventário | Avaliar card especializado somente após mapear campos reais da Skill de Hospedagem v1.4 |
+| Visto e preparação | Conteúdo atualmente organizado no roteiro, sem componente específico identificado | Avaliar bloco informativo de visto e componentes menores para documentos/alertas, sem criar um card universal |
+| Fontes | Apresentadas em estruturas locais e seção de fontes do roteiro | Avaliar padrão de referência contextual e eventual include de fontes quando houver repetição estrutural comprovada |
+
+Este inventário descreve o estado observado no início do Ciclo 1. A existência de um candidato não significa que sua extração já esteja aprovada. Cada componente novo deverá ser justificado por repetição, complexidade, consistência ou necessidade de acessibilidade e terá seu contrato validado no ciclo correspondente.
+
+**Contrato mínimo de cada componente**
+
+Antes de implementar ou refatorar um include, documentar:
+
+1. finalidade editorial e casos de uso;
+2. dados de entrada obrigatórios e opcionais;
+3. estrutura HTML e nível de título esperado;
+4. campos que aceitam Markdown ou HTML confiável;
+5. comportamento quando faltarem dados;
+6. estados visuais (por exemplo: confirmado, estimado, pendente);
+7. regras de acessibilidade e responsividade;
+8. exemplos reais de uso no roteiro-piloto;
+9. testes ou verificações que comprovam a renderização.
+
+**Inventário e evolução**
+
+- Manter inventário dos componentes existentes, sua responsabilidade e seus consumidores.
+- Antes de criar um novo, procurar um componente existente que possa ser estendido sem comprometer sua responsabilidade.
+- Não alterar o contrato de um componente em uso sem revisar todos os consumidores.
+- Quando houver mudança incompatível, migrar os usos no piloto e validar o resultado antes de remover a versão anterior.
+- Componentes compartilhados devem ser testados com conteúdo completo, conteúdo mínimo, campos ausentes, links, caracteres especiais e telas estreitas.
+- O Egito é o piloto desta rodada. Só generalizar um padrão para outros roteiros depois da validação.
 
 ### 4.2 HTML estrutural no Markdown-fonte
 
@@ -435,4 +583,4 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 
 
 
-- **5.5 — 15/12/2026:** consolidado o padrão de comparação de transportes em blocos empilhados, com duração em destaque, preferência marcada apenas na alternativa e remoção de status redundante do cabeçalho da ficha.
+- **5.6 — 15/12/2026:** definido contrato semântico de títulos H1–H6, papéis tipográficos e padrão de atribuição de fontes factuais; formalizada a arquitetura de componentes reutilizáveis, com critérios de extração, responsabilidades, contrato mínimo, acessibilidade e evolução gradual usando o Egito como piloto. Mantidos componentes específicos em vez de um card universal.
