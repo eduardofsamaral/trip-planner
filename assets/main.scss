@@ -775,3 +775,47 @@ img { border-radius: 12px; }
   .food-card__details { grid-template-columns: 1fr; }
   .food-card__photo img { max-height: 280px; }
 }
+
+
+/* Transporte — resumo compacto e fichas editoriais */
+.transport-summary {
+  margin: 1rem 0 1.5rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--atlas-line);
+  border-radius: 14px;
+  background: var(--atlas-soft, rgba(120,120,100,.07));
+}
+.transport-summary__eyebrow { margin: 0 0 .8rem; color: var(--atlas-muted); font-size: .68rem; font-weight: 800; letter-spacing: .075em; text-transform: uppercase; }
+.transport-summary__route { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); align-items: center; gap: .7rem; }
+.transport-summary__stop { display: grid; gap: .12rem; min-width: 0; }
+.transport-summary__stop:last-child { text-align: right; }
+.transport-summary__stop strong { color: var(--atlas-ink); font-size: .94rem; }
+.transport-summary__stop span { color: var(--atlas-muted); font-size: .72rem; }
+.transport-summary__connector { color: var(--atlas-accent); font-size: 1.1rem; }
+.transport-summary__legs { display: grid; gap: .45rem; margin: .85rem 0; padding: .75rem 0; border-top: 1px solid var(--atlas-line); border-bottom: 1px solid var(--atlas-line); }
+.transport-summary__legs > div { display: grid; grid-template-columns: 1.4rem minmax(0,1fr) auto; align-items: center; gap: .5rem; font-size: .82rem; }
+.transport-summary__mode { color: var(--atlas-accent-dark, var(--atlas-accent)); text-align: center; }
+.transport-summary__status, .transport-card__status { justify-self: end; padding: .2rem .5rem; border: 1px solid var(--atlas-line); border-radius: 999px; background: var(--atlas-card); color: var(--atlas-muted); font-size: .66rem; font-weight: 700; line-height: 1.35; white-space: nowrap; }
+.transport-summary__status--review { border-color: #c8d9d7; background: #e8f0ef; color: #286477; }
+.transport-summary__note { margin: .75rem 0 0; color: var(--atlas-muted); font-size: .76rem; line-height: 1.5; }
+.transport-card { margin: 1rem 0; padding: 1rem 1.1rem; border: 1px solid var(--atlas-line); border-radius: 14px; background: var(--atlas-card); }
+.transport-card__heading { display: flex; align-items: center; gap: .65rem; margin: 0 0 .85rem; }
+.transport-card__icon { display: grid; flex: 0 0 2.1rem; width: 2.1rem; height: 2.1rem; place-items: center; border-radius: 10px; background: var(--atlas-soft, rgba(120,120,100,.07)); font-size: 1rem; }
+.transport-card__heading > div { flex: 1; min-width: 0; }
+.transport-card__heading h4 { margin: 0; color: var(--atlas-ink); font-size: 1rem; line-height: 1.35; }
+.transport-card__subtitle { display: block; margin-top: .12rem; color: var(--atlas-muted); font-size: .74rem; }
+.transport-card__status { flex: 0 0 auto; }
+.transport-card p, .transport-card li { font-size: .88rem; line-height: 1.62; }
+.transport-card p:last-child, .transport-card ul:last-child { margin-bottom: 0; }
+.transport-card table { width: 100%; margin: .65rem 0 .9rem; font-size: .8rem; }
+.transport-card th, .transport-card td { padding: .5rem .55rem; vertical-align: top; }
+.transport-card__note { margin-top: .85rem !important; padding: .7rem .85rem; border-left: 3px solid var(--atlas-accent); border-radius: 0 9px 9px 0; background: var(--atlas-soft, rgba(120,120,100,.07)); color: var(--atlas-muted); font-size: .8rem !important; }
+@media (max-width: 680px) {
+  .transport-summary { padding: .85rem; }
+  .transport-summary__legs > div { grid-template-columns: 1.25rem minmax(0,1fr); }
+  .transport-summary__status { grid-column: 2; justify-self: start; }
+  .transport-card { padding: .85rem; }
+  .transport-card__heading { flex-wrap: wrap; }
+  .transport-card__status { margin-left: auto; }
+  .transport-card table { display: block; overflow-x: auto; }
+}
