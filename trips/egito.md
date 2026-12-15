@@ -578,22 +578,12 @@ Dedicado principalmente à tríade tebana, foi ligado a cerimônias régias e à
   <span class="experience-card__priority experience-card__priority--must-see">Imperdível</span>
 </header>
 
-<div class="experience-card__gallery" aria-label="Galeria de imagens: Vale dos Reis e Templo de Hatshepsut">
-  <figure class="experience-card__gallery-lead">
-    <a href="https://commons.wikimedia.org/wiki/File:Valley_of_the_Kings_(9794989453).jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar fotografia do Vale dos Reis">
-      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Valley_of_the_Kings_%289794989453%29.jpg?width=1600" alt="Panorama do Vale dos Reis, em Luxor" loading="lazy">
-    </a>
-    <figcaption>Vale dos Reis — Foto: Gary Todd, Wikimedia Commons, CC0 1.0. <a href="https://commons.wikimedia.org/wiki/File:Valley_of_the_Kings_(9794989453).jpg" target="_blank" rel="noopener noreferrer">Origem e licença</a>.</figcaption>
-  </figure>
-  <div class="experience-card__gallery-thumbs">
-    <figure class="experience-card__gallery-thumb">
-      <a href="https://commons.wikimedia.org/wiki/File:Hatshepsut%27s_Temple_at_Deir-el-Bahri,_Egypt_(4058027679).jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar fotografia do templo de Hatshepsut">
-        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hatshepsut%27s_Temple_at_Deir-el-Bahri%2C_Egypt_%284058027679%29.jpg?width=960" alt="Templo funerário de Hatshepsut em Deir el-Bahari" loading="lazy">
-      </a>
-      <figcaption>Templo de Hatshepsut — Foto: David Berkowitz, Wikimedia Commons, CC BY 2.0. <a href="https://commons.wikimedia.org/wiki/File:Hatshepsut%27s_Temple_at_Deir-el-Bahri,_Egypt_(4058027679).jpg" target="_blank" rel="noopener noreferrer">Origem e licença</a>.</figcaption>
-    </figure>
-  </div>
-</div>
+<figure class="experience-card__photo experience-card__photo--wide">
+  <a href="https://commons.wikimedia.org/wiki/File:Valley_of_the_Kings_(9794989453).jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar fotografia do Vale dos Reis">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Valley_of_the_Kings_%289794989453%29.jpg?width=1600" alt="Panorama do Vale dos Reis, em Luxor" loading="lazy">
+  </a>
+  <figcaption>Vale dos Reis — Foto: Gary Todd, Wikimedia Commons, CC0 1.0. <a href="https://commons.wikimedia.org/wiki/File:Valley_of_the_Kings_(9794989453).jpg" target="_blank" rel="noopener noreferrer">Origem e licença</a>.</figcaption>
+</figure>
 <div class="experience-card__intro" markdown="1">
 
 O Vale dos Reis foi necrópole de faraós do Novo Reino; tumbas escavadas na rocha preservam corredores decorados com textos e imagens funerárias. Hatshepsut construiu um templo em terraços junto aos penhascos de Deir el-Bahari, associado à legitimação de seu reinado.
@@ -732,7 +722,7 @@ Os templos foram construídos no reinado de Ramsés II e dedicados a divindades 
 
 </article>
 
-**Aplicação do modelo editorial — Egito:** os oito cards posteriores ao Planalto de Gizé seguem a mesma hierarquia visual e passam a organizar o conteúdo por observação, percurso/experiência, acesso e custo, cuidados e integração ao roteiro, conforme a pertinência de cada atração. Os textos acrescentados usam apenas condições já registradas no roteiro (exposição solar, terreno, deslocamentos, travessia de barco, excursão rodoviária e sequência das bases); não alteram a duração, as noites, a rota nem decisões de inclusão.
+**Aplicação do modelo editorial — Egito:** os oito cards posteriores ao Planalto de Gizé seguem a mesma hierarquia visual e organizam o conteúdo por observação, percurso/experiência, acesso e custo, cuidados e integração ao roteiro, conforme a pertinência de cada atração. Todas as nove fichas de atrações utilizam uma única imagem em largura integral, conforme a Skill editorial v3.8. A imagem do card “Vale dos Reis e Templo de Hatshepsut” representa especificamente o Vale dos Reis; o templo de Hatshepsut continua descrito no texto, mas deixa de ter uma fotografia secundária. Nenhuma duração, noite, rota, prioridade ou decisão de inclusão foi alterada.
 
 #### Ingressos e custos de referência
 Tarifas publicadas pelo Ministério do Turismo e Antiguidades para visitantes estrangeiros, consultadas em dezembro de 2026; sujeitas a reajustes e diferenças entre temporada de inverno/verão. A tabela oficial distingue ingresso de sítio, serviços especiais e horários. Confirmar preço e inclusões na data da visita.
