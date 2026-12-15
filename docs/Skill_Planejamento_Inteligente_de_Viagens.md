@@ -6,7 +6,7 @@ permalink: /metodo/planejamento/
 
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.37  
+**Versão:** 1.38  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -203,44 +203,122 @@ Para cada informação relevante, registrar fonte, data de consulta e o que prec
 
 Não inventar preço, horário, disponibilidade, rota, link, contato ou regra. Quando não for possível validar, escrever **“a confirmar”** e explicar o próximo passo.
 
-### Etapa 5 — Comparar transportes
-**Critério para comparar transporte aéreo e não aéreo (cálculo porta a porta obrigatório):**
-- Comparar os modais pela duração porta a porta, custo total, frequência, conforto, bagagem, localização dos terminais, confiabilidade e risco de conexão. Não aplicar preferência automática por avião nem por transporte terrestre/aquático.
-- **Para qualquer opção aérea, incluir obrigatoriamente o deslocamento entre o centro da cidade (ou hospedagem) e o aeroporto de partida**, nos dois sentidos quando aplicável. Considerar modo de transporte, duração realista, trânsito no horário previsto, frequência, horário de operação, custo, distância até o terminal correto e margem para congestionamentos ou interrupções.
-- **Incluir obrigatoriamente o tempo mínimo de antecedência no aeroporto antes do voo**, contado da chegada ao terminal até o horário de partida, para check-in/despacho de bagagem, controle de segurança, imigração quando aplicável, deslocamento até o portão e encerramento do embarque. Consultar primeiro a recomendação atual da companhia aérea e do aeroporto, bem como os horários-limite de check-in, despacho e fechamento do portão. Não confundir início do embarque com horário de partida.
-- Se a recomendação oficial não estiver disponível, usar como hipótese conservadora de planejamento **2 horas antes para voos domésticos e 3 horas antes para voos internacionais**. Identificar esses valores como estimativas provisórias, não como garantia; aumentar a margem quando houver aeroporto grande ou congestionado, alta temporada, bagagem despachada, controle migratório, múltiplos trechos, necessidade de assistência ou outras particularidades. Nunca planejar chegada após o limite oficial da companhia.
-- No destino, incluir também o tempo entre o aeroporto de chegada e o centro/hospedagem, além de desembarque, imigração, retirada de bagagem e eventuais conexões. Aplicar a mesma lógica a aeroportos secundários e terminais afastados.
-- **A comparação entre avião e outros modais deve usar o tempo total real**, incluindo acesso ao aeroporto, antecedência recomendada, voo, desembarque e saída do aeroporto, comparado ao tempo entre centros urbanos por trem, ônibus ou ferry. Não comparar apenas o tempo de voo com o tempo de trem/ônibus.
-- Quando os tempos porta a porta completos forem próximos — diferença de até **2 horas** — preferir o trajeto não aéreo (trem, ônibus, ferry ou combinação terrestre/aquática), desde que seja seguro, confiável e operacionalmente viável.
-- Quando a diferença superar 2 horas, comparar o ganho real do voo com custo total, frequência, horários, risco de conexão, deslocamentos terrestres em ambos os aeroportos, antecedência exigida, bagagem e impacto no ritmo da viagem. Recomendar avião apenas quando houver vantagem global clara, não apenas diferença nominal de duração.
-- Em trechos intercontinentais sem alternativa terrestre/aquática prática, o avião é o meio necessário. Em trechos regionais, não tratar limiares isolados de duração como decisão automática.
-- Um percurso não aéreo noturno pode ser vantajoso quando for direto, confortável e seguro e poupar uma noite de hospedagem; comparar a qualidade real do descanso e o horário de chegada. Viagens diurnas longas devem ser avaliadas pelo impacto no dia e no ritmo do roteiro.
-- Em cada alternativa aérea apresentada, discriminar no mínimo: hospedagem/centro → aeroporto; antecedência no aeroporto; voo e conexões; desembarque e retirada de bagagem; aeroporto → centro/hospedagem. Informar quais tempos são confirmados e quais são estimativas, com fonte e data de consulta para os dados operacionais.
-- A recomendação aérea pressupõe voo direto. Aceitar no máximo uma conexão apenas como exceção, quando não houver alternativa direta viável; destacar expressamente que a conexão é a única alternativa aérea disponível, informar duração total, tempo de conexão, aeroporto/terminal, risco de perda e se o bilhete é protegido. Não recomendar itinerários com duas ou mais conexões.
-- “Preços muito próximos” deve ser avaliado pelo custo total comparável (tarifa, bagagem, transfers, acesso aos terminais, assentos e eventual hospedagem), e a conclusão deve explicar a diferença observada. Se não houver preços confiáveis, não presumir equivalência.
-- Aplicar estes critérios junto à regra de vistos abaixo: uma rota aérea não é elegível se exigir visto de trânsito/entrada que o viajante não possua.
+### Etapa 5 — Pesquisar, comparar e planejar transportes
 
+O planejamento de transportes deve produzir uma rota executável, confortável e verificável. Comparar o percurso completo, e não apenas o trecho principal ou o tempo anunciado pelo operador. Não aplicar preferência automática por avião, trem, ônibus, ferry ou transporte privado.
 
-**Regra obrigatória de vistos em conexões para brasileiros:**
-- Ao pesquisar passagens para viajantes com passaporte brasileiro comum, excluir da seleção principal qualquer rota que faça conexão em país que exija visto de trânsito ou visto de entrada de brasileiros para a configuração prevista. Não recomendar a rota apenas por ser mais rápida ou barata.
-- A regra vale mesmo quando a conexão é apresentada como “airside” ou sem saída do aeroporto. Não presumir que permanecer na área internacional elimina a exigência: as regras variam por país, aeroporto, companhia, duração, terminal, bilhete e necessidade de retirar/re-despachar bagagem.
-- Verificar todos os pontos de escala, inclusive no retorno, e também troca de aeroporto, pernoite, bilhetes separados, self-transfer, retirada de bagagem e passagem por controle migratório.
-- Só admitir uma exceção quando fonte oficial do país confirmar que brasileiros estão dispensados do visto naquela situação específica. Registrar a condição da isenção, documentos alternativos eventualmente exigidos, fonte e data da consulta.
-- Exemplos de países que exigem atenção especial: Estados Unidos, que exigem visto de trânsito C ou visto apropriado para quem não se enquadra em exceção; México, cuja orientação consular brasileira informa exigência de visto também para conexão/trânsito. Esses exemplos não formam uma lista completa.
-- Se o usuário informar possuir visto válido ou outro documento que possa gerar isenção, não presumir que isso resolve a conexão: verificar a regra oficial e pedir confirmação antes de incluir a rota.
-- Na comparação de tempos e custos, priorizar rotas compatíveis com essa regra. Uma alternativa com conexão em país que exige visto deve ser marcada como **inadequada nas condições atuais**, e não como opção equivalente.
-- Revalidar as regras no momento da compra e antes da viagem, pois podem mudar.
+#### 5.1. Critérios comuns a todos os modais
 
-Comparar alternativas de forma equivalente, incluindo:
-- Duração porta a porta.
-- Custo total estimado (tarifa, bagagem, assentos, transfers, taxas e deslocamento até terminais).
-- Frequência e flexibilidade de horários.
-- Conforto e conveniência com bagagem.
-- Número de conexões e risco de perda/atraso.
-- Necessidade de pernoite ou margem de segurança.
-- Localização dos terminais em relação às bases.
+Para cada trecho relevante, avaliar:
+- **Duração porta a porta:** hospedagem/origem → terminal ou ponto de embarque → espera e procedimentos → percurso principal → desembarque → deslocamento final até hospedagem/destino. Incluir conexões, transfers, caminhada, trânsito e margens realistas.
+- **Custo total comparável:** tarifa, bagagem, assentos, taxas, acesso aos terminais, transfers, deslocamentos urbanos, alimentação quando relevante e eventual hospedagem adicional.
+- **Operação:** frequência, dias de funcionamento, horários úteis, sazonalidade, última partida, primeira partida e compatibilidade com o calendário.
+- **Conforto e esforço:** espaço, qualidade do descanso, bagagem, acessibilidade, trocas de veículo, tempo em pé, deslocamentos noturnos e impacto no dia seguinte.
+- **Confiabilidade e risco:** atrasos, cancelamentos, trânsito, condições meteorológicas, fronteiras, conexões apertadas, necessidade de bilhetes separados e alternativas em caso de interrupção.
+- **Localização dos terminais:** distância e facilidade de acesso a partir das cidades-base e das hospedagens prováveis.
 
-Não declarar um modal “melhor” só por ser mais rápido no trecho principal. Explicar a escolha e em quais condições a alternativa seria preferível. Diferenciar tarifa observada, estimativa e cotação efetivamente disponível para datas escolhidas.
+Comparar alternativas equivalentes, usando a mesma origem e destino e incluindo todos os trechos auxiliares. Distinguir claramente tempo embarcado, tempo entre terminais e duração total porta a porta.
+
+Não declarar um modal melhor apenas por ser mais rápido no trecho principal. Explicar a vantagem global e em quais condições a alternativa seria preferível.
+
+#### 5.2. Voos e acesso aos aeroportos
+
+Para qualquer opção aérea, incluir obrigatoriamente:
+1. Hospedagem/centro → aeroporto de partida, com modalidade, duração realista, custo, frequência, horário de operação e trânsito no horário previsto.
+2. Antecedência necessária no aeroporto, contada da chegada ao terminal até a partida do voo.
+3. Check-in, despacho de bagagem, segurança, imigração quando aplicável, deslocamento até o portão e encerramento do embarque.
+4. Voo e todas as conexões, identificando aeroportos/terminais, duração e tempo de conexão.
+5. Desembarque, imigração, retirada de bagagem e eventuais procedimentos adicionais.
+6. Aeroporto de chegada → centro/hospedagem, incluindo transfer, duração, custo e horário de operação.
+
+Consultar primeiro as recomendações atuais da companhia aérea e do aeroporto, além dos limites de check-in, despacho e fechamento do portão. Não confundir início do embarque com horário de partida. Nunca planejar chegada após o limite oficial da companhia.
+
+Se não houver orientação oficial disponível, usar provisoriamente 2 horas antes para voos domésticos e 3 horas para internacionais. Identificar esses valores como estimativas de planejamento, não como garantia; ampliar a margem conforme porte do aeroporto, alta temporada, bagagem, imigração, assistência necessária ou particularidades do itinerário.
+
+Aplicar a mesma análise a aeroportos secundários, terminais afastados e viagens que exijam troca de aeroporto. Não presumir que o aeroporto mais próximo em linha reta seja o mais conveniente.
+
+#### 5.3. Regra de decisão entre avião e transporte terrestre/aquático
+
+- Comparar o tempo total real do voo — acesso ao aeroporto, antecedência, voo, desembarque e saída do aeroporto — com o percurso completo de trem, ônibus, ferry ou combinação de modais.
+- Quando as durações porta a porta forem próximas, com diferença de até 2 horas, preferir a alternativa não aérea, desde que seja segura, confiável, confortável e operacionalmente viável.
+- Quando a diferença superar 2 horas, avaliar se o ganho efetivo do voo compensa custo total, frequência, horários, risco de conexão, bagagem, deslocamentos nos dois aeroportos e impacto no ritmo da viagem. Recomendar o voo somente quando houver vantagem global clara.
+- Em trechos intercontinentais sem alternativa terrestre/aquática prática, o avião é necessário. Em trechos regionais, não usar limiares isolados como decisão automática.
+- Um percurso noturno não aéreo pode ser vantajoso se for direto, confortável e seguro e realmente substituir uma noite de hospedagem. Avaliar a qualidade do descanso e o horário de chegada; não tratar qualquer viagem noturna como noite bem dormida.
+- Viagens diurnas longas devem ser avaliadas pelo tempo consumido, perda de atividades e efeito sobre o dia seguinte.
+
+#### 5.4. Conexões, bilhetes e vistos de trânsito para brasileiros
+
+- Preferir bilhete único com conexão protegida quando houver conexão aérea. Identificar se todos os trechos estão no mesmo bilhete e se a companhia assume a reacomodação em caso de atraso.
+- Tratar bilhetes separados, self-transfer, troca de aeroporto, retirada e novo despacho de bagagem ou pernoite como operações de maior risco. Incluir imigração, novo check-in, custos e margem de segurança; não apresentar conexão autônoma curta como equivalente a uma conexão protegida.
+- A recomendação aérea deve priorizar voo direto. Admitir no máximo uma conexão como exceção, quando não houver alternativa direta viável. Explicar a necessidade, duração total, tempo de conexão, aeroporto/terminal, proteção do bilhete e risco de perda. Não recomendar itinerários com duas ou mais conexões.
+- Verificar todos os pontos de escala, inclusive no retorno, para viajantes com passaporte brasileiro comum. Excluir da seleção principal rotas que exijam visto de trânsito ou de entrada que o viajante não possua.
+- A exigência pode existir mesmo em conexão airside, sem saída da área internacional. Verificar regras específicas por país, aeroporto, companhia, duração, terminal, bilhete e bagagem.
+- Só admitir exceção quando fonte oficial confirmar que brasileiros estão dispensados do visto naquela configuração específica. Registrar condições, documentos alternativos, fonte e data.
+- Se o usuário informar possuir visto ou documento que possa gerar isenção, verificar a regra oficial antes de considerar a rota elegível; não presumir que o documento resolve todos os casos.
+- Marcar rota incompatível com as condições documentais atuais como **inadequada nas condições atuais**, e não como alternativa equivalente.
+- Revalidar regras de trânsito na compra e antes da viagem, pois podem mudar.
+
+#### 5.5. Deslocamentos entre cidades-base
+
+- Organizar os deslocamentos em sequência geográfica contínua, evitando retornos e cruzamentos repetidos. Comparar entradas e saídas por cidades diferentes (open jaw) quando isso reduzir tempo e custo sem criar conexões frágeis.
+- Considerar trem, ônibus, ferry, voo doméstico, carro, transfer e combinações realistas conforme a infraestrutura local. Não presumir que exista serviço direto nem que a modalidade mais conhecida seja a mais prática.
+- Para cada alternativa relevante, registrar origem e destino, terminais, duração porta a porta, frequência, custo, conforto, bagagem, conexões, horário de chegada e impacto nas noites/calendário.
+- Verificar se o deslocamento permite visitar algo no caminho ou se deve ser tratado como dia de trânsito. Não sobrecarregar o dia com atrações incompatíveis com o horário real de chegada.
+- Quando a malha regional exigir retorno a uma cidade principal, justificar a exceção e concentrar a estadia repetida em blocos claros, evitando idas e vindas adicionais.
+- Considerar noite técnica perto de aeroporto/estação quando horários, distância ou risco de perder a partida tornarem imprudente sair da base no mesmo dia. Contabilizar essa noite e o tempo no limite total da viagem.
+
+#### 5.6. Transporte local nas cidades-base
+
+Organizar a análise por cidade-base, relacionando os meios de transporte às áreas e atrações que serão visitadas. Considerar:
+- Transporte público urbano e integração entre linhas.
+- Caminhada, bicicleta e micromobilidade, quando adequadas.
+- Táxi, aplicativos e pontos oficiais de embarque.
+- Carro alugado, motorista, guia, transfer privado ou compartilhado.
+- Barcos, ferries, teleféricos e outros meios específicos do destino.
+
+Indicar quando cada modalidade é útil, limitações de cobertura, tempo desde a hospedagem, pagamento, bilhetagem, horários, acessibilidade e cuidados de segurança. Diferenciar deslocamentos urbanos simples de visitas que exigem vários locais afastados, estradas difíceis, áreas rurais ou logística especializada.
+
+Não recomendar motorista, guia ou transfer privado apenas por conveniência quando houver alternativa pública viável e segura. Considerar serviço privado quando a alternativa pública não existir, for impraticável ou quando a diferença de segurança, confiabilidade, tempo ou esforço justificar o custo. Identificar claramente a justificativa.
+
+Não presumir disponibilidade de aplicativos, aceitação de cartões, tarifas fixas ou funcionamento noturno. Pesquisar condições locais e registrar o que precisa ser confirmado.
+
+#### 5.7. Excursões e deslocamentos especiais
+
+Criar análise própria para excursões ou deslocamentos que afetem significativamente o calendário, descanso, contratação ou segurança — por exemplo, visitas de dia inteiro, travessias, áreas remotas, safáris, desertos, montanhas e sítios distantes.
+
+A ficha deve esclarecer:
+- Ponto de partida e retorno, incluindo transporte desde/até a hospedagem.
+- Duração total e horário provável de saída/chegada, quando pesquisados.
+- Modalidade e alternativas relevantes (compartilhada, privada, transporte público, pernoite ou voo).
+- O que está incluído e excluído, como ingressos, refeições, guia, taxas e equipamentos.
+- Frequência, sazonalidade, condições de operação, segurança e requisitos físicos.
+- Dependências de reserva, permissões, clima, marés, estado de estradas ou outros fatores.
+- Efeito sobre o dia anterior e seguinte, incluindo descanso e margem para imprevistos.
+
+Não tratar excursão comercial como prova de que um trajeto é um bate-volta confortável. Aplicar os limites e classificações da Etapa 3. Uma excursão que ultrapasse o limite de 3 horas por sentido não deve ser classificada como bate-volta; avaliar pernoite, parada de passagem ou exclusão do roteiro-base.
+
+#### 5.8. Custos, evidências e estado da recomendação
+
+- Pesquisar tarifas e horários em fontes atuais, preferindo operadores oficiais. Registrar fonte, data de consulta, moeda, condições tarifárias e o que está incluído.
+- Distinguir preço observado, estimativa de planejamento e cotação efetivamente disponível para datas específicas. Não converter uma estimativa em preço confirmado.
+- Não inventar preço, horário, frequência, rota, disponibilidade, link, contato ou regra. Quando não for possível validar, escrever **“a confirmar”** e indicar o que precisa ser verificado.
+- Para estimativas, explicitar premissas e margens; evitar falsa precisão.
+- Comparar custos para o mesmo número de viajantes e com bagagem/serviços equivalentes. Se não houver preços confiáveis, não afirmar que os custos são próximos.
+- Separar a recomendação técnica do estado da contratação: **Preferencial**, **Alternativa**, **Em avaliação** e **A confirmar** não significam reservado ou disponível.
+- Nenhuma sugestão de transporte constitui compra, reserva ou confirmação operacional. Registrar contratação somente após evidência explícita.
+
+#### 5.9. Entrega e consistência com o roteiro
+
+A seção de transportes do documento individual deve cobrir, conforme a viagem:
+1. Voos internacionais de entrada e retorno.
+2. Deslocamentos entre cidades-base.
+3. Transporte local por cidade-base.
+4. Excursões e deslocamentos especiais.
+5. Prioridades de contratação, verificação e reconfirmação.
+
+A sequência deve corresponder ao roteiro e ao calendário aprovados. Conferir se horários e deslocamentos são compatíveis com as noites, atrações, dias de descanso e limite total da viagem. Atualizar o calendário e o orçamento quando uma decisão de transporte alterar noites, bases, datas ou custos.
+
+A apresentação visual — resumo compacto da rota, fichas, comparativos, hierarquia, tags e responsividade — é definida pela **Skill de Apresentação Editorial de Roteiros**. Não duplicar aqui regras de HTML, CSS ou desenho dos cards.
 
 ### Etapa 6 — Montar o roteiro
 
