@@ -6,7 +6,7 @@ permalink: /metodo/atracoes/
 
 # Skill — Guia de Atrações por Cidade
 
-**Versão:** 1.9  
+**Versão:** 2.0  
 **Finalidade:** pesquisar, selecionar, classificar e documentar atrações culturais, históricas, arquitetônicas, naturais e de lazer de qualquer cidade, com informação prática verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma Skill de planejamento de viagens. Não pressupõe que exista uma viagem, roteiro ou reserva.
@@ -125,7 +125,7 @@ A ficha **“Planalto de Gizé e Esfinge”** é o modelo editorial e de profund
 - **O essencial:** síntese interpretativa opcional, distinta da descrição, que indique a leitura ou experiência que mais justifica a visita.
 - **O que observar:** identificar elementos concretos, obras, espaços, perspectivas, detalhes ou diferenças que merecem atenção. Não repetir a descrição.
 - **Início dos textos:** todo parágrafo que inaugure uma seção independente do card deve começar com letra maiúscula. Isso vale especialmente para o primeiro texto após cada título `h6`; não iniciar com substantivo ou fragmento em minúscula. Usar minúscula apenas quando a frase for continuação gramatical deliberada de um texto anterior, nunca por descuido editorial.
-- **Conteúdo e apresentação dos cards:** não escrever estruturas HTML de atração no corpo Markdown. Manter os dados da ficha em `experience_cards` no front matter do próprio roteiro, como texto estruturado (descrições e parágrafos podem usar sintaxe Markdown). Renderizar a ficha por meio do include compartilhado `trip/experience-card.html`, responsável por gerar HTML e classes CSS. O componente deve converter os campos textuais com `markdownify`; não usar `markdown="1"` em elementos HTML aninhados. Não criar arquivos `_data` separados para duplicar o conteúdo do roteiro.
+- **Conteúdo e apresentação dos cards:** manter a ficha completa no corpo Markdown do próprio roteiro, em texto legível ao abrir o arquivo. Não armazenar descrições, prioridades, indicadores, créditos ou detalhes em `experience_cards` no front matter nem em arquivos `_data` separados. Delimitar o trecho com Liquid `capture` e passá-lo ao include compartilhado `trip/experience-card.html` como `content`; o include converte o trecho com `markdownify` e fornece apenas o contêiner visual. O CSS compartilhado controla a hierarquia visual do título, prioridade, imagem, destaque, tabela-resumo e subseções. Não inserir HTML de apresentação no corpo do roteiro.
 - **Percurso e experiências:** sugerir uma sequência prática apenas quando sustentada pela configuração do local; distinguir percurso sugerido de percurso oficial e indicar experiências opcionais, restrições ou partes que podem não estar abertas.
 - **Acesso, ingressos e custo:** explicar o que o ingresso cobre e não cobre, categorias e adicionais relevantes, canal oficial, necessidade de reserva, transporte/serviços cobrados à parte e o que precisa ser reconfirmado. Não repetir uma tarifa em mais de um lugar sem acrescentar contexto.
 - **Conforto e cuidados:** registrar esforço, terreno, escadas, exposição climática, vestimenta, água, segurança, acessibilidade e cuidados específicos que alterem a experiência. Incluir somente o que for pertinente e apoiado por fonte.
