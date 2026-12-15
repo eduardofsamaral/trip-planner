@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 1.4  
+**Versão:** 1.5  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -257,3 +257,8 @@ O catálogo deve permitir reconhecer rapidamente o prato ou estabelecimento e de
 ### Consistência dos componentes visuais
 
 As regras comuns de indicadores e títulos de detalhamento são definidas pela [Skill de Apresentação Editorial de Roteiros](./Skill_Apresentacao_Editorial_de_Roteiros.md), seção 1.4. Esta Skill mantém a autoridade sobre conteúdo e pesquisa gastronômica; a Skill editorial define o tratamento visual compartilhado. Não introduzir altura mínima nos indicadores nem restaurar títulos verdes/serifados nos blocos de detalhamento.
+
+
+### Aplicação ao card de restaurante
+
+O padrão compartilhado de indicadores e títulos de detalhamento aplica-se igualmente aos cards de pratos e aos cards de restaurantes que utilizem o componente `trip/food-card.html`. Não criar variantes de altura, padding ou tipografia para o tipo `restaurant`: os indicadores usam padding vertical de `.65rem`, sem altura mínima artificial; os títulos de detalhamento usam fonte sem serifa, caixa alta, peso semibold, cor secundária e divisor inferior discreto. A presença ou ausência de indicadores e blocos de detalhamento depende dos dados disponíveis para cada estabelecimento; não preencher campos sem fonte apenas para completar o layout.
