@@ -6,7 +6,7 @@ permalink: /metodo/atracoes/
 
 # Skill — Guia de Atrações por Cidade
 
-**Versão:** 1.7  
+**Versão:** 1.8  
 **Finalidade:** pesquisar, selecionar, classificar e documentar atrações culturais, históricas, arquitetônicas, naturais e de lazer de qualquer cidade, com informação prática verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma Skill de planejamento de viagens. Não pressupõe que exista uma viagem, roteiro ou reserva.
@@ -125,6 +125,7 @@ A ficha **“Planalto de Gizé e Esfinge”** é o modelo editorial e de profund
 - **O essencial:** síntese interpretativa opcional, distinta da descrição, que indique a leitura ou experiência que mais justifica a visita.
 - **O que observar:** identificar elementos concretos, obras, espaços, perspectivas, detalhes ou diferenças que merecem atenção. Não repetir a descrição.
 - **Início dos textos:** todo parágrafo que inaugure uma seção independente do card deve começar com letra maiúscula. Isso vale especialmente para o primeiro texto após cada título `h6`; não iniciar com substantivo ou fragmento em minúscula. Usar minúscula apenas quando a frase for continuação gramatical deliberada de um texto anterior, nunca por descuido editorial.
+- **Markdown e HTML:** dentro dos cards, escrever parágrafos e ênfases em Markdown sempre que possível. Usar `markdown="1"` nos contêineres HTML estruturais que envolvam texto Markdown, para que o Kramdown gere os elementos semânticos (`p`, `strong` etc.). Reservar HTML explícito para estruturas e atributos necessários ao layout e à acessibilidade — cards, cabeçalhos, figuras, imagens, galerias, indicadores, seções com classes CSS, selos e links com atributos especiais. Não escrever manualmente tags de parágrafo ou negrito quando o Markdown produzir o mesmo resultado.
 - **Percurso e experiências:** sugerir uma sequência prática apenas quando sustentada pela configuração do local; distinguir percurso sugerido de percurso oficial e indicar experiências opcionais, restrições ou partes que podem não estar abertas.
 - **Acesso, ingressos e custo:** explicar o que o ingresso cobre e não cobre, categorias e adicionais relevantes, canal oficial, necessidade de reserva, transporte/serviços cobrados à parte e o que precisa ser reconfirmado. Não repetir uma tarifa em mais de um lugar sem acrescentar contexto.
 - **Conforto e cuidados:** registrar esforço, terreno, escadas, exposição climática, vestimenta, água, segurança, acessibilidade e cuidados específicos que alterem a experiência. Incluir somente o que for pertinente e apoiado por fonte.
