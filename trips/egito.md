@@ -253,7 +253,7 @@ days:
     base: "Em trânsito"
     kind: "Retorno internacional"
     title: "Cairo → Recife"
-    summary: "Voo internacional de retorno, conforme bilhete e conexões. A data de referência (09/03) pode coincidir com o Eid al-Fitr esperado para 09–10/03; confirmar calendário oficial, operação aeroportuária, transfer e horários com antecedência."
+    summary: "Voo internacional de retorno, conforme bilhete e conexões. A data de referência (09/03) pode coincidir com o Eid al-Fitr esperado para 09–11/03; confirmar calendário oficial, operação aeroportuária, transfer e horários com antecedência."
     transport: "Voo internacional"
     transport_icon: "✈️"
   - day: 16
@@ -333,7 +333,7 @@ A escolha de fevereiro–março privilegia condições mais suportáveis no sul 
 
 A escolha de fevereiro–início de março oferece condições climáticas mais confortáveis para Cairo, Gizé, Aswan e Luxor do que abril avançado. As normais climatológicas indicam máximas/mínimas aproximadas de 20/10 °C no Cairo, 25/8 °C em Luxor e 25/11 °C em Aswan em fevereiro; em março, cerca de 23/12 °C, 30/12 °C e 29/15 °C, respectivamente. São médias históricas, não previsão para as datas de 2027. Manhãs e noites no sul podem ser frias; prever uma camada leve e iniciar visitas externas cedo. [Referência climática baseada em normais WMO/EMA](https://egypttravel.com/weather/).
 
-**Ramadã e Eid al-Fitr:** a viagem ocorrerá durante o Ramadã, esperado aproximadamente de 08/02 a 08/03/2027, com variação de um dia conforme observação lunar. O Eid al-Fitr é esperado por volta de 09–10/03. O retorno em 09/03 pode coincidir com o Eid al-Fitr esperado; manter a data aprovada e tratar a operação aeroportuária e o transfer como risco a reconfirmar. A viagem ocorrerá durante o Ramadã; horários de atrações, refeições, lojas, serviços e transportes devem ser reconfirmados, especialmente no fim do período. [Datas e funcionamento no Ramadã](https://egypttravel.com/ramadan) · [Calendário esperado de 2027](https://www.theegyptguides.com/events/ramadan-2027/).
+**Ramadã e Eid al-Fitr:** a viagem ocorrerá durante o Ramadã, esperado aproximadamente de 08–09/02 a 08–09/03/2027, com variação conforme observação lunar. O Eid al-Fitr é esperado entre 09 e 11/03, conforme a duração lunar e o feriado oficial. O retorno em 09/03 pode coincidir com o Eid al-Fitr esperado; manter a data aprovada e tratar a operação aeroportuária e o transfer como risco a reconfirmar. A maior parte da estadia coincide com o Ramadã; o dia de retorno pode coincidir com o Eid al-Fitr. Horários de atrações, refeições, lojas, serviços e transportes devem ser reconfirmados, especialmente entre 08 e 11/03. [EgyptTravel — datas e funcionamento no Ramadã](https://egypttravel.com/ramadan) · [The Egypt Guides — calendário esperado de 2027](https://www.theegyptguides.com/events/ramadan-2027/) · [EgyBI — datas alternativas e horários de sítios](https://egybi.com/ramadan-egypt.html). As datas oficiais dependem da observação lunar e do anúncio egípcio.
 
 **Recomendação sazonal:** manter a viagem entre a segunda metade de fevereiro e o início de março. Esta janela favorece as visitas arqueológicas no sul e evita o calor mais intenso de abril. Não é garantia de clima; vento, poeira e variações diárias continuam possíveis.
 
