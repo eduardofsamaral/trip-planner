@@ -6,7 +6,7 @@ permalink: /metodo/planejamento/
 
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.35  
+**Versão:** 1.36  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -402,7 +402,7 @@ Usar a ordem abaixo. Omitir uma seção somente quando ela for realmente inaplic
 
 12. **Roteiro diário de referência** — sequência dia a dia, noites, deslocamentos, margens e alternativas.
 13. **Mapas** — mapas por grupo/base e mapas locais quando ajudarem a compreender a rota, a proximidade entre atrações ou a logística.
-14. **Transportes internacionais e internos** — comparação porta a porta de duração, custo, conforto, frequência, bagagem, terminais e risco de conexão.
+14. **Transportes** — voos internacionais, deslocamentos entre cidades-base, transporte local e excursões; comparar duração porta a porta, custo, conforto, frequência, bagagem, terminais e risco de conexão.
 15. **Orçamento detalhado e premissas** — custos por categoria, atrações, hospedagem, transportes, contingência, total, cenários comparáveis e nível de confiança.
 
 ### Bloco D — Preparar e controlar
