@@ -92,6 +92,26 @@ def validate(path):
     if duplicates:
         raise ValueError("IDs duplicados: " + ", ".join(duplicates))
 
+    id_set = set(ids)
+    broken_links = []
+    for node in all_nodes:
+        if node.tag != "a":
+            continue
+        href = node.attrs.get("href", "").strip()
+        if not href or href == "#":
+            broken_links.append(href or "(href ausente)")
+        elif href.startswith("#") and href[1:] not in id_set:
+            broken_links.append(href)
+    if broken_links:
+        raise ValueError("links internos sem destino: " + ", ".join(sorted(set(broken_links))))
+
+    breadcrumb = [
+        node for node in descendants(root, "nav")
+        if has_class(node, "trip-breadcrumb")
+    ]
+    if len(breadcrumb) != 1 or not descendants(breadcrumb[0], "a"):
+        raise ValueError("breadcrumb do roteiro ausente ou sem link")
+
     mains = [node for node in all_nodes if node.tag == "main"]
     if len(mains) != 1:
         raise ValueError(f"esperado exatamente um landmark main; encontrados {len(mains)}")
@@ -166,7 +186,7 @@ def validate(path):
         raise ValueError("capítulos ausentes: " + ", ".join(missing))
 
     print(f"DOM validado: {path.relative_to(ROOT)}")
-    print("Landmarks: 1 main e 1 article.trip-page; IDs únicos.")
+    print("Landmarks: 1 main e 1 article.trip-page; IDs únicos; links internos resolvidos; breadcrumb presente.")
     print("Capítulos validados: Cairo/Gizé, Aswan, Luxor e Cairo — conexão final.")
 
 
