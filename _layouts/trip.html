@@ -64,8 +64,7 @@ layout: default
       </div>
       {% include trip/map.html %}
       {% if page.trip_bases %}
-        {% assign transfer_columns = page.trip_bases.size | minus: 1 %}
-        <div class="trip-bases{% if page.trip_bases.size > 5 %} trip-bases--many{% endif %}" aria-label="Sequência das cidades-base e meios de transporte"{% if page.trip_bases.size <= 5 %} style="grid-template-columns:{% if transfer_columns > 0 %}{% for i in (1..transfer_columns) %} minmax(0, 2fr) minmax(4.5rem, 1fr){% endfor %} minmax(0, 2fr){% else %} minmax(0, 1fr){% endif %};"{% endif %}>
+        <div class="trip-bases" aria-label="Sequência das cidades-base e meios de transporte">
           {% for base in page.trip_bases %}
             <article class="trip-base">
               <div class="trip-base__topline">
