@@ -367,6 +367,8 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 
 ##### 7.2.1 Perfil da base e logística
 
+**Perfil:** seis noites distribuídas em dois blocos (cinco no início e uma no retorno), para combinar Cairo central, museus e deslocamentos a Gizé/Saqqara. Manter uma única hospedagem durante o bloco inicial; a noite final é uma conexão independente e só deve repetir a propriedade se preço, guarda-bagagem e acesso ao aeroporto forem convenientes.
+
 **Recomendação territorial para pesquisa: Garden City, no eixo entre a Corniche e a borda sul de Tahrir, com endereço próximo a restaurantes, mercados, farmácias e transporte.** É a região de compromisso mais coerente com cinco noites que combinam Cairo central, museus e deslocamentos para Gizé/Saqqara. A escolha não deve recair automaticamente sobre um hotel isolado na Corniche: conferir se há alimentação e serviços cotidianos acessíveis a pé nas ruas imediatamente próximas.
 
 ##### 7.2.2 Bairros e regiões
@@ -392,6 +394,8 @@ Para a noite final, manter como primeira hipótese o mesmo hotel da estadia inic
 
 ##### 7.3.1 Perfil da base e logística
 
+**Perfil:** quatro noites em uma única base para organizar a visita a Philae e a excursão compartilhada a Abu Simbel, além de embarques, transfers e deslocamentos ferroviários/aéreos. A logística de saída cedo torna importante a confirmação do pick-up e do acesso do hotel.
+
 **Recomendação territorial: centro de Aswan e Corniche, preferencialmente no trecho com acesso caminhável ao mercado/ruas comerciais e conexão simples com estação, embarques e transfers.** A prioridade é combinar conveniência diária com a logística da excursão a Abu Simbel e das visitas a Philae.
 
 ##### 7.3.2 Bairros e regiões
@@ -411,6 +415,8 @@ Para Abu Simbel, pedir ao hotel confirmação por escrito do horário de pick-up
 #### 7.4 Luxor — três noites
 
 ##### 7.4.1 Perfil da base e logística
+
+**Perfil:** três noites em uma única base, com visitas distribuídas entre as margens leste e oeste e deslocamento posterior para a próxima etapa. A margem oeste deve ser tratada como excursão/transfer, não como extensão caminhável da margem leste.
 
 **Recomendação territorial: margem leste central, no eixo entre a Corniche, o Templo de Luxor e a estação ferroviária.** Para uma permanência curta que combina os templos da margem leste, um dia inteiro na margem oeste e saída posterior, essa região oferece o melhor equilíbrio entre alimentação, comércio, serviços, estação e acesso ao transporte.
 
