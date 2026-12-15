@@ -664,3 +664,5 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - **5.6 — 15/12/2026:** definido contrato semântico de títulos H1–H6, papéis tipográficos e padrão de atribuição de fontes factuais; formalizada a arquitetura de componentes reutilizáveis, com critérios de extração, responsabilidades, contrato mínimo, acessibilidade e evolução gradual usando o Egito como piloto. Mantidos componentes específicos em vez de um card universal.
 
 - **5.7 — 15/12/2026:** definida a arquitetura editorial centrada nas cidades-base: conteúdo local reunido por base, regras para pernoites/bate-voltas/paradas, conteúdo transversal, hierarquia visual e semântica, estados de pesquisa e preservação durante migração. O Egito permanece como piloto; replicação depende de revisão e aprovação.
+
+- **5.8 — 15/12/2026:** corrigido e detalhado o contrato semântico H1–H6 para refletir a arquitetura por cidade-base: H3 para bases/agrupamentos, H4 para subseções, H5 para fichas e H6 para detalhamentos reais. Incluídas regras para agrupamentos transversais, bate-voltas, excursões, paradas de passagem e validação no DOM.
