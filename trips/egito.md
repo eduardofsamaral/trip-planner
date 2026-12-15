@@ -1573,8 +1573,6 @@ Dendera e Abydos são alternativas em pesquisa, não incluídas no calendário-b
 
 **Fontes de contexto:** [Experience Egypt — culinária egípcia](https://www.experienceegypt.eg/files/Nile%20Valley-Eng.pdf); [EgyptTravel — pratos e cozinhas regionais](https://egypttravel.com/dining/); [Egyptian Streets — história do Abou Tarek](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/). Consulta: 13/12/2026.
 
-## Planejamento transversal e execução
-
 ## Bloco C — Transformar em roteiro executável
 
 ### 12. Roteiro diário de referência
@@ -1899,8 +1897,6 @@ A diferença estimada é pequena diante da incerteza das tarifas futuras e da so
 
 <!-- PUBLIC:START -->
 
-## Preparação, controle e referências
-
 ## Bloco D — Preparar e controlar
 
 ### 16. Documentos, vistos e regras de entrada
@@ -2019,6 +2015,7 @@ Pendências e decisões: a consolidar. Sugestões e alternativas não constituem
 
 #### Histórico de alterações
 
+- **15/12/2026 — limpeza de redundância editorial:** removidos os cabeçalhos vazios “Planejamento transversal e execução” e “Preparação, controle e referências”; mantidos os títulos dos blocos C e D e todo o conteúdo subordinado, sem alteração do roteiro ou dos dados da viagem.
 - **15/12/2026 — correção do teto e distinção territorial:** elevado o limite de hospedagem para US$ 200/noite por quarto para duas pessoas, incluindo impostos e taxas, com teto agregado de US$ 2.600 para 13 noites. Formalizado que bairros adequados continuam na análise mesmo quando as propriedades encontradas excedem o teto; hotéis acima do limite permanecem apenas como referências, não como opções elegíveis.
 - **15/12/2026 — reorganização editorial da seção de hospedagem:** estruturada cada cidade-base na sequência perfil/logística, bairros/regiões e propriedades candidatas; criada subseção final de comparação global, requisitos eliminatórios e reconciliação orçamentária. Preservados rota, 13 noites e estado não selecionado/não reservado.
 - **15/12/2026 — prioridade econômica inicial de hospedagem (substituída):** havia sido adotado teto de US$ 100/noite e provisão de US$ 1.300; decisão substituída em 15/12/2026 pelo teto de US$ 200/noite e provisão de US$ 2.600. A pesquisa inicial havia priorizado opções econômicas, mas propriedades e bairros permanecem sujeitos à nova comparação. Nenhuma hospedagem foi escolhida ou reservada.
