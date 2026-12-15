@@ -270,41 +270,77 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
   <figcaption>Foto: Abhishek Vijay, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:GizaPyramids.jpg">origem</a>.</figcaption>
 </figure>
 
-<div class="experience-card__intro">
-  <p>Gizé é a grande necrópole real da IV Dinastia. O conjunto reúne as pirâmides de Quéops, Quéfren e Miquerinos, templos associados aos complexos funerários, mastabas de integrantes da elite e a Grande Esfinge. Não é apenas um conjunto de monumentos isolados: a implantação no planalto revela a organização de uma paisagem funerária ligada à realeza.</p>
+<div class="experience-card__intro" markdown="1">
+  
+
+Gizé é a grande necrópole real da IV Dinastia. O conjunto reúne as pirâmides de Quéops, Quéfren e Miquerinos, templos associados aos complexos funerários, mastabas de integrantes da elite e a Grande Esfinge. Não é apenas um conjunto de monumentos isolados: a implantação no planalto revela a organização de uma paisagem funerária ligada à realeza.
+
+
   <p class="experience-card__lead"><strong>O essencial:</strong> observar como as três pirâmides, os templos e a Esfinge formam um mesmo território cerimonial e funerário — uma leitura que a visita externa já permite fazer muito bem.</p>
 </div>
 
-<div class="experience-card__stats" aria-label="Resumo da visita">
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>3–5 h</strong><small>Sem contar trânsito e transfer</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Exigente</strong><small>Areia, desníveis, sol e caminhadas</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Na abertura</strong><small>Preferir manhã cedo; março–início de abril tende a ser mais ameno que o verão</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 700</strong><small>Adulto estrangeiro; acesso geral ao planalto. Quéops: + EGP 1.000 (opcional)</small></div>
+<div class="experience-card__stats" aria-label="Resumo da visita" markdown="1">
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>3–5 h</strong><small>Sem contar trânsito e transfer</small></div>
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Exigente</strong><small>Areia, desníveis, sol e caminhadas</small></div>
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Na abertura</strong><small>Preferir manhã cedo; março–início de abril tende a ser mais ameno que o verão</small></div>
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 700</strong><small>Adulto estrangeiro; acesso geral ao planalto. Quéops: + EGP 1.000 (opcional)</small></div>
 </div>
 
-<div class="experience-card__details">
-  <section class="experience-card__detail">
+<div class="experience-card__details" markdown="1">
+  <section class="experience-card__detail" markdown="1">
     <h6>O que observar</h6>
-    <p><strong>Quéops:</strong> a maior das três pirâmides e o principal marco da necrópole. <strong>Quéfren:</strong> frequentemente parece mais alta por ocupar terreno elevado e conserva parte do revestimento no topo. <strong>Miquerinos:</strong> menor, mas essencial para compreender a composição do conjunto. Na Esfinge, observe a escala da escultura e sua relação com o templo do vale e a pirâmide de Quéfren.</p>
-    <p>Reserve atenção também aos templos funerários, mastabas e perspectivas entre os monumentos. O mirante panorâmico permite compreender melhor a implantação das três pirâmides; confirme com o motorista/guia o ponto de parada e o tempo de permanência.</p>
+    
+
+**Quéops:** a maior das três pirâmides e o principal marco da necrópole. **Quéfren:** frequentemente parece mais alta por ocupar terreno elevado e conserva parte do revestimento no topo. **Miquerinos:** menor, mas essencial para compreender a composição do conjunto. Na Esfinge, observe a escala da escultura e sua relação com o templo do vale e a pirâmide de Quéfren.
+
+
+    
+
+Reserve atenção também aos templos funerários, mastabas e perspectivas entre os monumentos. O mirante panorâmico permite compreender melhor a implantação das três pirâmides; confirme com o motorista/guia o ponto de parada e o tempo de permanência.
+
+
   </section>
-  <section class="experience-card__detail">
+  <section class="experience-card__detail" markdown="1">
     <h6>Percurso e experiências</h6>
-    <p>Uma sequência prática é começar pela área de acesso e pela Grande Pirâmide, seguir para os pontos panorâmicos e a região das pirâmides de Quéfren e Miquerinos e concluir junto à Esfinge e ao templo do vale, conforme o portão e o transporte disponíveis no dia. Não tratar essa ordem como percurso oficial obrigatório: distâncias, acessos e circulação podem mudar.</p>
-    <p>A entrada no interior da Grande Pirâmide é opcional e tem bilhete adicional. O corredor é estreito, inclinado e pouco confortável para quem tem claustrofobia, limitações de mobilidade ou dificuldade com calor e espaços confinados. A experiência externa já justifica a visita.</p>
+    
+
+Uma sequência prática é começar pela área de acesso e pela Grande Pirâmide, seguir para os pontos panorâmicos e a região das pirâmides de Quéfren e Miquerinos e concluir junto à Esfinge e ao templo do vale, conforme o portão e o transporte disponíveis no dia. Não tratar essa ordem como percurso oficial obrigatório: distâncias, acessos e circulação podem mudar.
+
+
+    
+
+A entrada no interior da Grande Pirâmide é opcional e tem bilhete adicional. O corredor é estreito, inclinado e pouco confortável para quem tem claustrofobia, limitações de mobilidade ou dificuldade com calor e espaços confinados. A experiência externa já justifica a visita.
+
+
   </section>
-  <section class="experience-card__detail">
+  <section class="experience-card__detail" markdown="1">
     <h6>Acesso, ingressos e custo</h6>
-    <p>Para visitantes estrangeiros, a tabela oficial consultada indica EGP 700 para a entrada geral na necrópole e EGP 1.000 adicionais para entrar na Pirâmide de Quéops. O bilhete geral não cobre a entrada no interior das pirâmides. Tarifas e regras podem mudar; confirmar novamente no portal oficial antes da viagem. Não presumir que transporte, guia, passeio de camelo/cavalo ou serviços de terceiros estejam incluídos.</p>
-    <p>A visita à Esfinge deve ser planejada dentro do acesso regular ao sítio e das regras vigentes; não interpretar referências a visitas privadas fora do horário como autorização de acesso independente.</p>
+    
+
+Para visitantes estrangeiros, a tabela oficial consultada indica EGP 700 para a entrada geral na necrópole e EGP 1.000 adicionais para entrar na Pirâmide de Quéops. O bilhete geral não cobre a entrada no interior das pirâmides. Tarifas e regras podem mudar; confirmar novamente no portal oficial antes da viagem. Não presumir que transporte, guia, passeio de camelo/cavalo ou serviços de terceiros estejam incluídos.
+
+
+    
+
+A visita à Esfinge deve ser planejada dentro do acesso regular ao sítio e das regras vigentes; não interpretar referências a visitas privadas fora do horário como autorização de acesso independente.
+
+
   </section>
-  <section class="experience-card__detail">
+  <section class="experience-card__detail" markdown="1">
     <h6>Conforto e cuidados</h6>
-    <p>Chegar na abertura, levar água, proteção solar, chapéu e calçado fechado ou firme para areia e piso irregular. Combinar previamente o portão de saída e o transfer de retorno. Evitar aceitar ajuda, transporte ou passeio não solicitado; confirmar preço total, duração, rota e ponto de retorno antes de contratar qualquer serviço.</p>
+    
+
+Chegar na abertura, levar água, proteção solar, chapéu e calçado fechado ou firme para areia e piso irregular. Combinar previamente o portão de saída e o transfer de retorno. Evitar aceitar ajuda, transporte ou passeio não solicitado; confirmar preço total, duração, rota e ponto de retorno antes de contratar qualquer serviço.
+
+
   </section>
-  <section class="experience-card__detail">
+  <section class="experience-card__detail" markdown="1">
     <h6>Como encaixar no roteiro</h6>
-    <p>Tratar Gizé como um bloco próprio de meio dia prolongado. O Grande Museu Egípcio fica próximo e pode ser combinado no mesmo dia apenas se a visita ao planalto terminar sem atrasos e houver energia para mais algumas horas de museu; para uma experiência menos corrida, reservar o GEM em outro período. O trânsito entre hospedagem, sítio e museu deve entrar no cálculo.</p>
+    
+
+Tratar Gizé como um bloco próprio de meio dia prolongado. O Grande Museu Egípcio fica próximo e pode ser combinado no mesmo dia apenas se a visita ao planalto terminar sem atrasos e houver energia para mais algumas horas de museu; para uma experiência menos corrida, reservar o GEM em outro período. O trânsito entre hospedagem, sítio e museu deve entrar no cálculo.
+
+
   </section>
 </div>
 
@@ -322,28 +358,56 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
   
 <figcaption>Foto: Mohamed abdelzaher, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Hall_Grand_Egyptian_museum.jpg">origem</a>.</figcaption></figure>
 
-<div class="experience-card__intro">
-  <p>O museu organiza objetos e narrativas de longa duração e ajuda a contextualizar necrópoles e templos. Complementa, mas não substitui, o Museu Nacional da Civilização Egípcia (NMEC), que abriga a Galeria das Múmias Reais.</p>
+<div class="experience-card__intro" markdown="1">
+  
+
+O museu organiza objetos e narrativas de longa duração e ajuda a contextualizar necrópoles e templos. Complementa, mas não substitui, o Museu Nacional da Civilização Egípcia (NMEC), que abriga a Galeria das Múmias Reais.
+
+
   <p class="experience-card__lead"><strong>O essencial:</strong> galerias principais, escadaria monumental, objetos de Tutancâmon conforme a configuração expositiva vigente e vistas para o planalto.</p>
 </div>
 
-<div class="experience-card__stats" aria-label="Resumo da visita">
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>3–4 h</strong><small>Visita ao museu; reservar meio dia ou mais</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Caminhada extensa</strong><small>Galerias e escadaria monumental; pausas ajudam a dosar o percurso</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 1.830</strong><small>Referência registrada desde 01/11/2026; reconfirmar no checkout oficial</small></div>
+<div class="experience-card__stats" aria-label="Resumo da visita" markdown="1">
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>3–4 h</strong><small>Visita ao museu; reservar meio dia ou mais</small></div>
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Caminhada extensa</strong><small>Galerias e escadaria monumental; pausas ajudam a dosar o percurso</small></div>
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 1.830</strong><small>Referência registrada desde 01/11/2026; reconfirmar no checkout oficial</small></div>
 </div>
 
-<div class="experience-card__details">
-    <section class="experience-card__detail"><h6>O que observar</h6><p>Galerias principais, escadaria monumental, objetos de Tutancâmon conforme a configuração expositiva vigente e vistas para o planalto. Selecionar núcleos e fazer pausas em vez de tentar ver tudo rapidamente.</p></section>
-  <section class="experience-card__detail"><h6>Percurso e experiências</h6><p><strong>Localização/duração:</strong> Gizé, próximo ao planalto; reservar pelo menos 3–4 h, podendo ocupar meio dia ou mais.</p>
+<div class="experience-card__details" markdown="1">
+    <section class="experience-card__detail" markdown="1"><h6>O que observar</h6>
 
-
-<p><strong>Operação:</strong> comprar no [portal oficial](https://tickets.gem.eg/) e confirmar horário, itens permitidos e política de fotografia.</p>
+Galerias principais, escadaria monumental, objetos de Tutancâmon conforme a configuração expositiva vigente e vistas para o planalto. Selecionar núcleos e fazer pausas em vez de tentar ver tudo rapidamente.
 
 </section>
-  <section class="experience-card__detail"><h6>Acesso, ingressos e custo</h6><p>EGP 1.830 adulto estrangeiro desde 01/11/2026, conforme registro anterior; reconfirmar no checkout oficial, pois tarifas podem mudar.</p></section>
-  <section class="experience-card__detail"><h6>Conforto e cuidados</h6><p>Boa alternativa para o período mais quente do dia; prever tempo para controles de segurança.</p></section>
-  <section class="experience-card__detail"><h6>Como encaixar no roteiro</h6><p>O GEM pode ser combinado com o Planalto de Gizé pela proximidade, mas a combinação transforma o dia em uma jornada longa. Para preservar tempo e atenção nas galerias, manter as visitas separadas é a alternativa mais confortável; combinar no mesmo dia somente se o ritmo no planalto e o trânsito permitirem.</p></section>
+  <section class="experience-card__detail" markdown="1"><h6>Percurso e experiências</h6>
+
+**Localização/duração:** Gizé, próximo ao planalto; reservar pelo menos 3–4 h, podendo ocupar meio dia ou mais.
+
+
+
+
+
+
+**Operação:** comprar no [portal oficial](https://tickets.gem.eg/) e confirmar horário, itens permitidos e política de fotografia.
+
+
+
+</section>
+  <section class="experience-card__detail" markdown="1"><h6>Acesso, ingressos e custo</h6>
+
+EGP 1.830 adulto estrangeiro desde 01/11/2026, conforme registro anterior; reconfirmar no checkout oficial, pois tarifas podem mudar.
+
+</section>
+  <section class="experience-card__detail" markdown="1"><h6>Conforto e cuidados</h6>
+
+Boa alternativa para o período mais quente do dia; prever tempo para controles de segurança.
+
+</section>
+  <section class="experience-card__detail" markdown="1"><h6>Como encaixar no roteiro</h6>
+
+O GEM pode ser combinado com o Planalto de Gizé pela proximidade, mas a combinação transforma o dia em uma jornada longa. Para preservar tempo e atenção nas galerias, manter as visitas separadas é a alternativa mais confortável; combinar no mesmo dia somente se o ritmo no planalto e o trânsito permitirem.
+
+</section>
 
 </div>
 
@@ -361,27 +425,55 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
   
 <figcaption>Foto: Richard Mortel, Wikimedia Commons, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Step_Pyramid_of_Djoser,_ca._2700_BCE;_Saqqara.jpg">origem</a>.</figcaption></figure>
 
-<div class="experience-card__intro">
-  <p>A pirâmide escalonada de Djoser, associada ao arquiteto Imhotep, marca etapa decisiva na evolução das construções monumentais em pedra. A necrópole reúne túmulos de diferentes períodos; Mênfis foi centro político e religioso fundamental.</p>
+<div class="experience-card__intro" markdown="1">
+  
+
+A pirâmide escalonada de Djoser, associada ao arquiteto Imhotep, marca etapa decisiva na evolução das construções monumentais em pedra. A necrópole reúne túmulos de diferentes períodos; Mênfis foi centro político e religioso fundamental.
+
+
   <p class="experience-card__lead"><strong>O essencial:</strong> complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.</p>
 </div>
 
-<div class="experience-card__stats" aria-label="Resumo da visita">
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Dia inteiro</strong><small>Inclui deslocamentos desde Cairo e visitas aos dois sítios</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Exigente</strong><small>Sítios dispersos e exposição ao sol; motorista/guia facilita a sequência</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 1.400</strong><small>Bilhete all-inclusive de Saqqara; Mênfis pode exigir bilhete separado</small></div>
+<div class="experience-card__stats" aria-label="Resumo da visita" markdown="1">
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Dia inteiro</strong><small>Inclui deslocamentos desde Cairo e visitas aos dois sítios</small></div>
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Exigente</strong><small>Sítios dispersos e exposição ao sol; motorista/guia facilita a sequência</small></div>
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 1.400</strong><small>Bilhete all-inclusive de Saqqara; Mênfis pode exigir bilhete separado</small></div>
 </div>
 
-<div class="experience-card__details">
-    <section class="experience-card__detail"><h6>O que observar</h6><p>Complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.</p></section>
-  <section class="experience-card__detail"><h6>Percurso e experiências</h6>
-<p><strong>Logística:</strong> excursão de dia inteiro desde Cairo; estimar 1h–1h30 por sentido porta a porta desde hotel central, mais 3–4 h de visita. O sítio é disperso; motorista/guia facilita a sequência e reduz espera sob o sol.</p>
-<p><strong>Estratégia:</strong> combinar Saqqara e Mênfis no mesmo dia com transporte reservado e sequência definida. Dahshur seria extensão adicional, não incluída nesta visita-base.</p>
+<div class="experience-card__details" markdown="1">
+    <section class="experience-card__detail" markdown="1"><h6>O que observar</h6>
+
+Complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.
+
+</section>
+  <section class="experience-card__detail" markdown="1"><h6>Percurso e experiências</h6>
+
+
+**Logística:** excursão de dia inteiro desde Cairo; estimar 1h–1h30 por sentido porta a porta desde hotel central, mais 3–4 h de visita. O sítio é disperso; motorista/guia facilita a sequência e reduz espera sob o sol.
+
+
+
+
+**Estratégia:** combinar Saqqara e Mênfis no mesmo dia com transporte reservado e sequência definida. Dahshur seria extensão adicional, não incluída nesta visita-base.
+
+
 
 
 </section>
-  <section class="experience-card__detail"><h6>Acesso, ingressos e custo</h6><p>O bilhete all-inclusive de Saqqara aparece por EGP 1.400 para estrangeiro na tabela oficial consultada; inclui complexo de Djoser, várias tumbas e Museu Imhotep. Mênfis pode exigir bilhete separado; confirmar o escopo.</p></section>
-  <section class="experience-card__detail"><h6>Conforto e cuidados</h6><p>Os sítios são dispersos e expostos ao sol. Levar água, proteção solar e calçado firme; organizar transporte entre as áreas antes de sair do Cairo. O esforço e o tempo de deslocamento devem ser considerados em conjunto, não apenas a duração dentro dos monumentos.</p></section><section class="experience-card__detail"><h6>Como encaixar no roteiro</h6><p>Reservar um dia próprio desde Cairo/Gizé, como previsto no roteiro de referência. Não acrescentar Dahshur automaticamente: é uma extensão adicional e exigiria mais tempo e transporte.</p></section>
+  <section class="experience-card__detail" markdown="1"><h6>Acesso, ingressos e custo</h6>
+
+O bilhete all-inclusive de Saqqara aparece por EGP 1.400 para estrangeiro na tabela oficial consultada; inclui complexo de Djoser, várias tumbas e Museu Imhotep. Mênfis pode exigir bilhete separado; confirmar o escopo.
+
+</section>
+  <section class="experience-card__detail" markdown="1"><h6>Conforto e cuidados</h6>
+
+Os sítios são dispersos e expostos ao sol. Levar água, proteção solar e calçado firme; organizar transporte entre as áreas antes de sair do Cairo. O esforço e o tempo de deslocamento devem ser considerados em conjunto, não apenas a duração dentro dos monumentos.
+
+</section><section class="experience-card__detail" markdown="1"><h6>Como encaixar no roteiro</h6>
+
+Reservar um dia próprio desde Cairo/Gizé, como previsto no roteiro de referência. Não acrescentar Dahshur automaticamente: é uma extensão adicional e exigiria mais tempo e transporte.
+
+</section>
 
 </div>
 
@@ -399,27 +491,51 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
   
 <figcaption>Foto: Mahmoud Mostafa Ashour, Wikimedia Commons, CC BY-SA 3.0 — <a href="https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A-_%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A.jpg">origem</a>.</figcaption></figure>
 
-<div class="experience-card__intro">
-  <p>A Cidadela foi núcleo de poder e defesa do Cairo por séculos; a Mesquita de Muhammad Ali, com cúpulas e minaretes de influência otomana, domina o horizonte. O Cairo histórico reúne camadas fatímidas, mamelucas e otomanas.</p>
+<div class="experience-card__intro" markdown="1">
+  
+
+A Cidadela foi núcleo de poder e defesa do Cairo por séculos; a Mesquita de Muhammad Ali, com cúpulas e minaretes de influência otomana, domina o horizonte. O Cairo histórico reúne camadas fatímidas, mamelucas e otomanas.
+
+
   <p class="experience-card__lead"><strong>O essencial:</strong> pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a cidade antiga.</p>
 </div>
 
-<div class="experience-card__stats" aria-label="Resumo da visita">
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>2–3 h</strong><small>Tempo na Cidadela; deslocamento e passeio pelo Cairo histórico à parte</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado (estimativa)</strong><small>Pátios, edifícios e circulação a pé; confirmar acessos internos</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 550</strong><small>Tarifa estrangeiro na tabela ministerial consultada; conferir inclusões</small></div>
+<div class="experience-card__stats" aria-label="Resumo da visita" markdown="1">
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>2–3 h</strong><small>Tempo na Cidadela; deslocamento e passeio pelo Cairo histórico à parte</small></div>
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado (estimativa)</strong><small>Pátios, edifícios e circulação a pé; confirmar acessos internos</small></div>
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 550</strong><small>Tarifa estrangeiro na tabela ministerial consultada; conferir inclusões</small></div>
 </div>
 
-<div class="experience-card__details">
-    <section class="experience-card__detail"><h6>O que observar</h6><p>Pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a cidade antiga. Na mesquita, seguir regras locais de vestimenta, calçados e comportamento.</p></section>
-  <section class="experience-card__detail"><h6>Percurso e experiências</h6>
-<p><strong>Logística:</strong> 2–3 h na Cidadela; combinar com o centro histórico somente se o trânsito permitir. Escolher um trecho delimitado para o passeio a pé, em vez de tentar cobrir toda a área em uma tarde.</p>
+<div class="experience-card__details" markdown="1">
+    <section class="experience-card__detail" markdown="1"><h6>O que observar</h6>
+
+Pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a cidade antiga. Na mesquita, seguir regras locais de vestimenta, calçados e comportamento.
+
+</section>
+  <section class="experience-card__detail" markdown="1"><h6>Percurso e experiências</h6>
+
+
+**Logística:** 2–3 h na Cidadela; combinar com o centro histórico somente se o trânsito permitir. Escolher um trecho delimitado para o passeio a pé, em vez de tentar cobrir toda a área em uma tarde.
+
+
 
 
 
 </section>
-  <section class="experience-card__detail"><h6>Acesso, ingressos e custo</h6><p>EGP 550 adulto estrangeiro na tabela ministerial consultada; conferir se os edifícios visitados estão incluídos.</p></section>
-  <section class="experience-card__detail"><h6>Conforto e cuidados</h6><p>Prever caminhada em pátios e edifícios, possíveis desníveis e exposição ao sol. Na mesquita, respeitar regras locais de vestimenta, calçados e comportamento; confirmar quais espaços estarão abertos no dia.</p></section><section class="experience-card__detail"><h6>Como encaixar no roteiro</h6><p>Combinar a Cidadela com um trecho delimitado do Cairo histórico, sem tentar atravessar toda a cidade na mesma tarde. O trânsito pode tornar mais eficiente separar bairros ou usar transporte por aplicativo entre áreas.</p></section>
+  <section class="experience-card__detail" markdown="1"><h6>Acesso, ingressos e custo</h6>
+
+EGP 550 adulto estrangeiro na tabela ministerial consultada; conferir se os edifícios visitados estão incluídos.
+
+</section>
+  <section class="experience-card__detail" markdown="1"><h6>Conforto e cuidados</h6>
+
+Prever caminhada em pátios e edifícios, possíveis desníveis e exposição ao sol. Na mesquita, respeitar regras locais de vestimenta, calçados e comportamento; confirmar quais espaços estarão abertos no dia.
+
+</section><section class="experience-card__detail" markdown="1"><h6>Como encaixar no roteiro</h6>
+
+Combinar a Cidadela com um trecho delimitado do Cairo histórico, sem tentar atravessar toda a cidade na mesma tarde. O trânsito pode tornar mais eficiente separar bairros ou usar transporte por aplicativo entre áreas.
+
+</section>
 
 </div>
 
@@ -437,27 +553,55 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
   
 <figcaption>Foto: May Hachem93, Wikimedia Commons, CC BY-SA 3.0 — <a href="https://commons.wikimedia.org/wiki/File:Karnak_temple,_Luxor,_Egypt.JPG">origem</a>.</figcaption></figure>
 
-<div class="experience-card__intro">
-  <p>Karnak foi grande centro de culto de Amon e recebeu ampliações sucessivas ao longo de muitos séculos. É um conjunto de recintos, eixos processionais, obeliscos e espaços cerimoniais, não um templo isolado.</p>
+<div class="experience-card__intro" markdown="1">
+  
+
+Karnak foi grande centro de culto de Amon e recebeu ampliações sucessivas ao longo de muitos séculos. É um conjunto de recintos, eixos processionais, obeliscos e espaços cerimoniais, não um templo isolado.
+
+
   <p class="experience-card__lead"><strong>O essencial:</strong> avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições.</p>
 </div>
 
-<div class="experience-card__stats" aria-label="Resumo da visita">
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>2–3 h</strong><small>Visita ao complexo</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Exigente</strong><small>Caminhada extensa em área aberta e piso irregular</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Outubro–março</strong><small>Preferir início da manhã; tardes de abril a setembro são menos favoráveis</small></div>
+<div class="experience-card__stats" aria-label="Resumo da visita" markdown="1">
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>2–3 h</strong><small>Visita ao complexo</small></div>
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Exigente</strong><small>Caminhada extensa em área aberta e piso irregular</small></div>
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Outubro–março</strong><small>Preferir início da manhã; tardes de abril a setembro são menos favoráveis</small></div>
 </div>
 
-<div class="experience-card__details">
-    <section class="experience-card__detail"><h6>O que observar</h6><p>Avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições. Um guia de egiptologia ajuda a distinguir fases construtivas, mas não é obrigatório.</p></section>
-  <section class="experience-card__detail"><h6>Percurso e experiências</h6><p><strong>Localização/duração:</strong> margem leste; 2–3 h, com caminhada extensa em área aberta e piso irregular.</p>
+<div class="experience-card__details" markdown="1">
+    <section class="experience-card__detail" markdown="1"><h6>O que observar</h6>
+
+Avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições. Um guia de egiptologia ajuda a distinguir fases construtivas, mas não é obrigatório.
+
+</section>
+  <section class="experience-card__detail" markdown="1"><h6>Percurso e experiências</h6>
+
+**Localização/duração:** margem leste; 2–3 h, com caminhada extensa em área aberta e piso irregular.
 
 
 
 
-<p><strong>Época:</strong> outubro–março, início da manhã; tardes de abril a setembro são menos favoráveis.</p></section>
-  <section class="experience-card__detail"><h6>Acesso, ingressos e custo</h6><p>EGP 600 é valor antigo e não deve ser tratado como tarifa vigente. Consultar a tabela oficial vigente e confirmar o perfil de visitante e as inclusões antes da viagem.</p></section>
-  <section class="experience-card__detail"><h6>Conforto e cuidados</h6><p>O complexo exige caminhada extensa em área aberta e piso irregular. Priorizar a manhã, levar água, chapéu e proteção solar; reservar pausas e não concentrar a visita nas horas mais quentes.</p></section><section class="experience-card__detail"><h6>Como encaixar no roteiro</h6><p>Reservar um bloco próprio na margem leste de Luxor. Pode ser combinado com o Templo de Luxor em um dia, mas a distância, o calor e o ritmo da visita devem orientar a decisão; não tratar a combinação como obrigatória.</p></section>
+
+
+
+
+**Época:** outubro–março, início da manhã; tardes de abril a setembro são menos favoráveis.
+
+</section>
+  <section class="experience-card__detail" markdown="1"><h6>Acesso, ingressos e custo</h6>
+
+EGP 600 é valor antigo e não deve ser tratado como tarifa vigente. Consultar a tabela oficial vigente e confirmar o perfil de visitante e as inclusões antes da viagem.
+
+</section>
+  <section class="experience-card__detail" markdown="1"><h6>Conforto e cuidados</h6>
+
+O complexo exige caminhada extensa em área aberta e piso irregular. Priorizar a manhã, levar água, chapéu e proteção solar; reservar pausas e não concentrar a visita nas horas mais quentes.
+
+</section><section class="experience-card__detail" markdown="1"><h6>Como encaixar no roteiro</h6>
+
+Reservar um bloco próprio na margem leste de Luxor. Pode ser combinado com o Templo de Luxor em um dia, mas a distância, o calor e o ritmo da visita devem orientar a decisão; não tratar a combinação como obrigatória.
+
+</section>
 
 </div>
 
@@ -475,26 +619,54 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
   
 <figcaption>Foto: Ghada abd Elmohsen, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Luxor-temple.jpg">origem</a>.</figcaption></figure>
 
-<div class="experience-card__intro">
-  <p>Dedicado principalmente à tríade tebana, foi ligado a cerimônias régias e à renovação simbólica do poder do faraó. A avenida de esfinges conecta a área ao complexo de Karnak.</p>
+<div class="experience-card__intro" markdown="1">
+  
+
+Dedicado principalmente à tríade tebana, foi ligado a cerimônias régias e à renovação simbólica do poder do faraó. A avenida de esfinges conecta a área ao complexo de Karnak.
+
+
   <p class="experience-card__lead"><strong>O essencial:</strong> pátios, colunatas, relevos e iluminação noturna, quando disponível.</p>
 </div>
 
-<div class="experience-card__stats" aria-label="Resumo da visita">
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>1–2 h</strong><small>Visita ao templo; operação noturna depende do dia</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado (estimativa)</strong><small>Percurso a pé por pátios e colunatas</small></div>
+<div class="experience-card__stats" aria-label="Resumo da visita" markdown="1">
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>1–2 h</strong><small>Visita ao templo; operação noturna depende do dia</small></div>
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado (estimativa)</strong><small>Percurso a pé por pátios e colunatas</small></div>
 </div>
 
-<div class="experience-card__details">
-    <section class="experience-card__detail"><h6>O que observar</h6><p>Pátios, colunatas, relevos e iluminação noturna, quando disponível. A visita noturna é possibilidade, não garantia de funcionamento.</p></section>
-  <section class="experience-card__detail"><h6>Percurso e experiências</h6><p><strong>Localização/duração:</strong> margem leste, centro; 1–2 h.</p>
+<div class="experience-card__details" markdown="1">
+    <section class="experience-card__detail" markdown="1"><h6>O que observar</h6>
 
-
-<p><strong>Operação:</strong> consultar horário do dia, última entrada e disponibilidade noturna antes de organizar jantar ou transporte.</p>
+Pátios, colunatas, relevos e iluminação noturna, quando disponível. A visita noturna é possibilidade, não garantia de funcionamento.
 
 </section>
-  <section class="experience-card__detail"><h6>Acesso, ingressos e custo</h6><p>EGP 500 é valor antigo e não deve ser tratado como tarifa vigente. Consultar a tabela oficial vigente e confirmar o perfil de visitante e as inclusões antes da viagem.</p></section>
-  <section class="experience-card__detail"><h6>Conforto e cuidados</h6><p>O percurso é predominantemente a pé por pátios e colunatas. Considerar calor e exposição solar; uma visita no fim da tarde pode ser agradável, mas a iluminação noturna e os horários precisam ser confirmados.</p></section><section class="experience-card__detail"><h6>Como encaixar no roteiro</h6><p>Por sua localização central na margem leste, pode ser visitado em bloco separado ou combinado com Karnak, desde que haja tempo e energia. A visita noturna é uma possibilidade, não uma operação garantida.</p></section>
+  <section class="experience-card__detail" markdown="1"><h6>Percurso e experiências</h6>
+
+**Localização/duração:** margem leste, centro; 1–2 h.
+
+
+
+
+
+
+**Operação:** consultar horário do dia, última entrada e disponibilidade noturna antes de organizar jantar ou transporte.
+
+
+
+</section>
+  <section class="experience-card__detail" markdown="1"><h6>Acesso, ingressos e custo</h6>
+
+EGP 500 é valor antigo e não deve ser tratado como tarifa vigente. Consultar a tabela oficial vigente e confirmar o perfil de visitante e as inclusões antes da viagem.
+
+</section>
+  <section class="experience-card__detail" markdown="1"><h6>Conforto e cuidados</h6>
+
+O percurso é predominantemente a pé por pátios e colunatas. Considerar calor e exposição solar; uma visita no fim da tarde pode ser agradável, mas a iluminação noturna e os horários precisam ser confirmados.
+
+</section><section class="experience-card__detail" markdown="1"><h6>Como encaixar no roteiro</h6>
+
+Por sua localização central na margem leste, pode ser visitado em bloco separado ou combinado com Karnak, desde que haja tempo e energia. A visita noturna é uma possibilidade, não uma operação garantida.
+
+</section>
 
 </div>
 
@@ -507,14 +679,14 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
   <span class="experience-card__priority experience-card__priority--must-see">Imperdível</span>
 </header>
 
-<div class="experience-card__gallery" aria-label="Galeria de imagens: Vale dos Reis e Templo de Hatshepsut">
+<div class="experience-card__gallery" aria-label="Galeria de imagens: Vale dos Reis e Templo de Hatshepsut" markdown="1">
   <figure class="experience-card__gallery-lead">
     <a href="https://commons.wikimedia.org/wiki/File:Valley_of_the_Kings_(9794989453).jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar fotografia do Vale dos Reis">
       <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Valley_of_the_Kings_%289794989453%29.jpg?width=1600" alt="Panorama do Vale dos Reis, em Luxor" loading="lazy">
     </a>
     <figcaption>Vale dos Reis — Foto: Gary Todd, Wikimedia Commons, CC0 1.0. <a href="https://commons.wikimedia.org/wiki/File:Valley_of_the_Kings_(9794989453).jpg" target="_blank" rel="noopener noreferrer">Origem e licença</a>.</figcaption>
   </figure>
-  <div class="experience-card__gallery-thumbs">
+  <div class="experience-card__gallery-thumbs" markdown="1">
     <figure class="experience-card__gallery-thumb">
       <a href="https://commons.wikimedia.org/wiki/File:Hatshepsut%27s_Temple_at_Deir-el-Bahri,_Egypt_(4058027679).jpg" target="_blank" rel="noopener noreferrer" aria-label="Ampliar fotografia do templo de Hatshepsut">
         <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hatshepsut%27s_Temple_at_Deir-el-Bahri%2C_Egypt_%284058027679%29.jpg?width=960" alt="Templo funerário de Hatshepsut em Deir el-Bahari" loading="lazy">
@@ -523,28 +695,52 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
     </figure>
   </div>
 </div>
-<div class="experience-card__intro">
-  <p>O Vale dos Reis foi necrópole de faraós do Novo Reino; tumbas escavadas na rocha preservam corredores decorados com textos e imagens funerárias. Hatshepsut construiu um templo em terraços junto aos penhascos de Deir el-Bahari, associado à legitimação de seu reinado.</p>
+<div class="experience-card__intro" markdown="1">
+  
+
+O Vale dos Reis foi necrópole de faraós do Novo Reino; tumbas escavadas na rocha preservam corredores decorados com textos e imagens funerárias. Hatshepsut construiu um templo em terraços junto aos penhascos de Deir el-Bahari, associado à legitimação de seu reinado.
+
+
   <p class="experience-card__lead"><strong>O essencial:</strong> comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e respeitar limites de lotação e fotografia.</p>
 </div>
 
-<div class="experience-card__stats" aria-label="Resumo da visita">
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>4–5 h</strong><small>Visita aos sítios; transfers podem ampliar para dia inteiro</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Exigente</strong><small>Terreno irregular, rampas, escadas e exposição solar</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Outubro–março</strong><small>Saída cedo; abril avançado e verão são menos confortáveis</small></div>
+<div class="experience-card__stats" aria-label="Resumo da visita" markdown="1">
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>4–5 h</strong><small>Visita aos sítios; transfers podem ampliar para dia inteiro</small></div>
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Exigente</strong><small>Terreno irregular, rampas, escadas e exposição solar</small></div>
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Outubro–março</strong><small>Saída cedo; abril avançado e verão são menos confortáveis</small></div>
 </div>
 
-<div class="experience-card__details">
-    <section class="experience-card__detail"><h6>O que observar</h6><p>Comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e respeitar limites de lotação e fotografia. No templo, observar a composição em terraços e o cenário natural.</p></section>
+<div class="experience-card__details" markdown="1">
+    <section class="experience-card__detail" markdown="1"><h6>O que observar</h6>
 
-  <section class="experience-card__detail"><h6>Percurso e experiências</h6>
+Comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e respeitar limites de lotação e fotografia. No templo, observar a composição em terraços e o cenário natural.
+
+</section>
+
+  <section class="experience-card__detail" markdown="1"><h6>Percurso e experiências</h6>
 
 
 
 
-<p><strong>Época:</strong> outubro–março, saída cedo; abril avançado e verão são menos confortáveis.</p></section>
-  <section class="experience-card__detail"><h6>Acesso, ingressos e custo</h6><p>Valores anteriores de EGP 750 e EGP 440 precisam de reconfirmação; tumbas especiais podem ser adicionais. Consultar a tabela oficial vigente e confirmar o perfil de visitante e as inclusões antes da viagem.</p></section>
-  <section class="experience-card__detail"><h6>Conforto e cuidados</h6><p>O conjunto envolve terreno irregular, rampas, escadas e exposição solar. Começar cedo, levar água e proteção solar e respeitar regras de conservação, lotação e fotografia nas tumbas. A escolha de tumbas abertas pode variar no dia.</p></section><section class="experience-card__detail"><h6>Como encaixar no roteiro</h6><p>Reservar uma manhã longa ou dia de visita à margem oeste, com transporte coordenado entre Vale dos Reis e Deir el-Bahari. Colossos de Memnon podem ser uma parada adicional se a logística permitir; não comprimir as visitas para cumprir uma lista.</p></section>
+
+
+**Época:** outubro–março, saída cedo; abril avançado e verão são menos confortáveis.
+
+</section>
+  <section class="experience-card__detail" markdown="1"><h6>Acesso, ingressos e custo</h6>
+
+Valores anteriores de EGP 750 e EGP 440 precisam de reconfirmação; tumbas especiais podem ser adicionais. Consultar a tabela oficial vigente e confirmar o perfil de visitante e as inclusões antes da viagem.
+
+</section>
+  <section class="experience-card__detail" markdown="1"><h6>Conforto e cuidados</h6>
+
+O conjunto envolve terreno irregular, rampas, escadas e exposição solar. Começar cedo, levar água e proteção solar e respeitar regras de conservação, lotação e fotografia nas tumbas. A escolha de tumbas abertas pode variar no dia.
+
+</section><section class="experience-card__detail" markdown="1"><h6>Como encaixar no roteiro</h6>
+
+Reservar uma manhã longa ou dia de visita à margem oeste, com transporte coordenado entre Vale dos Reis e Deir el-Bahari. Colossos de Memnon podem ser uma parada adicional se a logística permitir; não comprimir as visitas para cumprir uma lista.
+
+</section>
 
 </div>
 
@@ -562,27 +758,51 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
   
 <figcaption>Foto: Mmelouk, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Aswan_Philae_temple.jpg">origem</a>.</figcaption></figure>
 
-<div class="experience-card__intro">
-  <p>Além do valor religioso do culto de Ísis, Philae é exemplo importante de cooperação internacional para preservar patrimônio ameaçado pela elevação das águas do Nilo.</p>
+<div class="experience-card__intro" markdown="1">
+  
+
+Além do valor religioso do culto de Ísis, Philae é exemplo importante de cooperação internacional para preservar patrimônio ameaçado pela elevação das águas do Nilo.
+
+
   <p class="experience-card__lead"><strong>O essencial:</strong> pavilhões, colunatas, relevos e paisagem da ilha.</p>
 </div>
 
-<div class="experience-card__stats" aria-label="Resumo da visita">
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>2–3 h</strong><small>Inclui embarque e visita; espera do barco pode variar</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado</strong><small>Barco obrigatório, escadas, embarcadouro e piso irregular</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Outubro–março</strong><small>Preferir manhã ou fim da tarde</small></div>
+<div class="experience-card__stats" aria-label="Resumo da visita" markdown="1">
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>2–3 h</strong><small>Inclui embarque e visita; espera do barco pode variar</small></div>
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado</strong><small>Barco obrigatório, escadas, embarcadouro e piso irregular</small></div>
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Outubro–março</strong><small>Preferir manhã ou fim da tarde</small></div>
 </div>
 
-<div class="experience-card__details">
-    <section class="experience-card__detail"><h6>O que observar</h6><p>Pavilhões, colunatas, relevos e paisagem da ilha. A travessia de barco faz parte da experiência; combinar preço e espera antes de embarcar.</p></section>
-  <section class="experience-card__detail"><h6>Percurso e experiências</h6>
+<div class="experience-card__details" markdown="1">
+    <section class="experience-card__detail" markdown="1"><h6>O que observar</h6>
+
+Pavilhões, colunatas, relevos e paisagem da ilha. A travessia de barco faz parte da experiência; combinar preço e espera antes de embarcar.
+
+</section>
+  <section class="experience-card__detail" markdown="1"><h6>Percurso e experiências</h6>
 
 
 
 
-<p><strong>Época:</strong> outubro–março; manhã ou fim da tarde.</p></section>
-  <section class="experience-card__detail"><h6>Acesso, ingressos e custo</h6><p>Confirmar ingresso e perguntar separadamente pelo barco. Consultar a tabela oficial vigente e confirmar o perfil de visitante e as inclusões antes da viagem.</p></section>
-  <section class="experience-card__detail"><h6>Conforto e cuidados</h6><p>A visita depende de barco e inclui embarcadouro, escadas e piso irregular. Confirmar preço da travessia, tempo de espera e ponto de retorno antes de embarcar; levar água e proteção solar, especialmente nas horas de maior exposição.</p></section><section class="experience-card__detail"><h6>Como encaixar no roteiro</h6><p>Reservar meio período em Aswan, considerando deslocamento até a marina, embarque, visita e retorno. Pode ser combinado com outra atividade leve na cidade, mas não presumir que a espera do barco seja fixa.</p></section>
+
+
+**Época:** outubro–março; manhã ou fim da tarde.
+
+</section>
+  <section class="experience-card__detail" markdown="1"><h6>Acesso, ingressos e custo</h6>
+
+Confirmar ingresso e perguntar separadamente pelo barco. Consultar a tabela oficial vigente e confirmar o perfil de visitante e as inclusões antes da viagem.
+
+</section>
+  <section class="experience-card__detail" markdown="1"><h6>Conforto e cuidados</h6>
+
+A visita depende de barco e inclui embarcadouro, escadas e piso irregular. Confirmar preço da travessia, tempo de espera e ponto de retorno antes de embarcar; levar água e proteção solar, especialmente nas horas de maior exposição.
+
+</section><section class="experience-card__detail" markdown="1"><h6>Como encaixar no roteiro</h6>
+
+Reservar meio período em Aswan, considerando deslocamento até a marina, embarque, visita e retorno. Pode ser combinado com outra atividade leve na cidade, mas não presumir que a espera do barco seja fixa.
+
+</section>
 
 </div>
 
@@ -600,26 +820,50 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
   
 <figcaption>Foto: David Mateos García, Wikimedia Commons, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Abu_Simbel.jpg">origem</a>.</figcaption></figure>
 
-<div class="experience-card__intro">
-  <p>Os templos foram construídos no reinado de Ramsés II e dedicados a divindades e à imagem régia. Foram desmontados e reconstruídos em terreno mais alto para evitar a inundação do reservatório de Aswan; a operação tornou-se símbolo da campanha internacional de salvamento da Núbia.</p>
+<div class="experience-card__intro" markdown="1">
+  
+
+Os templos foram construídos no reinado de Ramsés II e dedicados a divindades e à imagem régia. Foram desmontados e reconstruídos em terreno mais alto para evitar a inundação do reservatório de Aswan; a operação tornou-se símbolo da campanha internacional de salvamento da Núbia.
+
+
   <p class="experience-card__lead"><strong>O essencial:</strong> fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor.</p>
 </div>
 
-<div class="experience-card__stats" aria-label="Resumo da visita">
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>1h30–2 h</strong><small>Tempo no sítio; não inclui o deslocamento desde Aswan</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado (estimativa)</strong><small>Percurso no complexo; estrada longa não incluída neste indicador</small></div>
+<div class="experience-card__stats" aria-label="Resumo da visita" markdown="1">
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>1h30–2 h</strong><small>Tempo no sítio; não inclui o deslocamento desde Aswan</small></div>
+  <div class="experience-card__stat" markdown="1"><div class="experience-card__stat-heading" markdown="1"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado (estimativa)</strong><small>Percurso no complexo; estrada longa não incluída neste indicador</small></div>
 </div>
 
-<div class="experience-card__details">
-    <section class="experience-card__detail"><h6>O que observar</h6><p>Fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor. A iluminação interior e o alinhamento solar são temas de interpretação, não espetáculo garantido na visita comum.</p></section>
-  <section class="experience-card__detail"><h6>Percurso e experiências</h6>
+<div class="experience-card__details" markdown="1">
+    <section class="experience-card__detail" markdown="1"><h6>O que observar</h6>
 
+Fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor. A iluminação interior e o alinhamento solar são temas de interpretação, não espetáculo garantido na visita comum.
 
-
-<p><strong>Formato de referência:</strong> excursão compartilhada organizada de um dia desde Aswan, com saída cedo e retorno no mesmo dia. A pernoite terrestre é alternativa opcional, não aprovada; voo no mesmo dia é apenas alternativa sujeita à operação.</p>
 </section>
-  <section class="experience-card__detail"><h6>Acesso, ingressos e custo</h6><p>Não utilizar a antiga referência de EGP 822 sem validação oficial. Consultar a tabela oficial vigente e confirmar o perfil de visitante e as inclusões antes da viagem.</p></section>
-  <section class="experience-card__detail"><h6>Conforto e cuidados</h6><p>A excursão rodoviária desde Aswan é longa, com saída muito cedo e várias horas de estrada em cada sentido. Levar água, proteção solar e itens pessoais necessários para um dia extenso; confirmar conforto do veículo, paradas, alimentação, checkpoints e retorno. Não programar outra atração exigente no mesmo dia.</p></section><section class="experience-card__detail"><h6>Como encaixar no roteiro</h6><p>Tratar como excursão organizada de dia inteiro desde Aswan, no formato de referência do roteiro. A pernoite em Abu Simbel permanece alternativa não aprovada; não alterar noites nem sequência-base sem nova decisão e recálculo.</p></section>
+  <section class="experience-card__detail" markdown="1"><h6>Percurso e experiências</h6>
+
+
+
+
+
+**Formato de referência:** excursão compartilhada organizada de um dia desde Aswan, com saída cedo e retorno no mesmo dia. A pernoite terrestre é alternativa opcional, não aprovada; voo no mesmo dia é apenas alternativa sujeita à operação.
+
+
+</section>
+  <section class="experience-card__detail" markdown="1"><h6>Acesso, ingressos e custo</h6>
+
+Não utilizar a antiga referência de EGP 822 sem validação oficial. Consultar a tabela oficial vigente e confirmar o perfil de visitante e as inclusões antes da viagem.
+
+</section>
+  <section class="experience-card__detail" markdown="1"><h6>Conforto e cuidados</h6>
+
+A excursão rodoviária desde Aswan é longa, com saída muito cedo e várias horas de estrada em cada sentido. Levar água, proteção solar e itens pessoais necessários para um dia extenso; confirmar conforto do veículo, paradas, alimentação, checkpoints e retorno. Não programar outra atração exigente no mesmo dia.
+
+</section><section class="experience-card__detail" markdown="1"><h6>Como encaixar no roteiro</h6>
+
+Tratar como excursão organizada de dia inteiro desde Aswan, no formato de referência do roteiro. A pernoite em Abu Simbel permanece alternativa não aprovada; não alterar noites nem sequência-base sem nova decisão e recálculo.
+
+</section>
 
 </div>
 
@@ -937,7 +1181,7 @@ A combinação mais prática para este roteiro é usar **voo doméstico nos trec
 ### 15. Orçamento detalhado e premissas
 
 #### Orçamento individual — Egito
-<badge>Estimativa modelada — não é cotação</badge>
+**Estimativa modelada — não é cotação**
 
 **Escopo atualizado:** duas pessoas, quarto duplo confortável (categoria intermediária/4 estrelas bem avaliada, banheiro privativo e ar-condicionado), 16 dias porta a porta, 13 noites distribuídas em Cairo/Gizé (5), Aswan (4), Luxor (3) e Cairo final (1), voos internacionais desde/para Recife, dois voos domésticos (Cairo–Aswan e Luxor–Cairo), trem diurno ou transfer organizado Aswan–Luxor, deslocamentos locais, excursão compartilhada organizada de um dia a Abu Simbel desde Aswan, atrações principais, refeições regulares, seguro e vistos. A excursão compartilhada é estimada em aproximadamente 10 horas e exige saída muito cedo; o dia seguinte em Aswan fica livre para recuperação/margem. A estimativa não inclui pernoite em Abu Simbel, cruzeiro pelo Nilo, tumbas especiais nem entrada no interior de Quéops.
 
