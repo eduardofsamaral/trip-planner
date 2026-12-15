@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.8
+**Versão:** 5.9
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -193,15 +193,15 @@ A unidade principal de organização do conteúdo de uma viagem é a **cidade-ba
 
 - Cada cidade com pernoite e função efetiva de base recebe uma seção principal própria.
 - Reunir dentro dessa seção o conteúdo específico daquela cidade, sem duplicá-lo em seções temáticas globais.
-- A sequência padrão, ajustável quando a lógica local justificar, é:
-  1. **Resumo da cidade e papel no roteiro:** contexto, função logística, noites e características relevantes.
-  2. **Atrações:** bloco de maior destaque editorial, com fichas completas, prioridades, duração, acesso, custos, cuidados e fontes.
-  3. **Gastronomia:** pratos, ingredientes e experiências culinárias em apresentação mais compacta que as atrações.
-  4. **Restaurantes:** estabelecimentos específicos e informações práticas para consulta rápida, como localização, horário, faixa de preço, pagamento e fontes.
-  5. **Bairros e hospedagem:** leitura territorial, áreas candidatas, critérios de seleção e propriedades pesquisadas. Distinguir claramente referências, opções dentro dos critérios, pendências, escolhas e reservas.
-  6. **Bate-voltas e excursões:** destinos vinculados à base, com logística porta a porta, duração, transporte, esforço, custos e impacto no calendário.
-- O resumo da cidade não deve repetir integralmente o painel global da viagem. Deve explicar o papel daquela etapa e oferecer contexto local.
-- A ordem das subseções pode mudar quando isso melhorar a compreensão (por exemplo, uma excursão que determine a logística da base), mas a mudança deve ser intencional e consistente.
+- O cabeçalho de cidade-base funciona como abertura do capítulo e já apresenta nome, noites, perfil/função no percurso e transporte de chegada quando disponível. Não criar uma seção textual redundante chamada “Papel da cidade-base e permanência”.
+- A sequência padrão das seções locais é:
+  1. **Atrações:** bloco de maior destaque editorial, com fichas completas, prioridades, duração, acesso, custos, cuidados e fontes.
+  2. **Bate-voltas e excursões:** destinos vinculados à base, com logística porta a porta, duração, transporte, esforço, custos e impacto no calendário.
+  3. **Gastronomia:** pratos, ingredientes e experiências culinárias em apresentação mais compacta que as atrações. **Restaurantes** fica como subseção de Gastronomia, com estabelecimentos específicos e informações práticas para consulta rápida, como localização, horário, faixa de preço, pagamento e fontes.
+  4. **Bairros e hospedagem:** leitura territorial, áreas candidatas, critérios de seleção e propriedades pesquisadas. Distinguir claramente referências, opções dentro dos critérios, pendências, escolhas e reservas.
+  5. **Transporte local:** circulação dentro da cidade e conexões locais/urbanas. Não duplicar aqui o transporte entre cidades, que permanece no conteúdo transversal.
+- A função da cidade e a permanência devem ser comunicadas no cabeçalho de capítulo, sem repetir integralmente o painel global da viagem. Informações adicionais só permanecem quando acrescentam contexto ou decisão operacional.
+- A ordem padrão pode ser ajustada quando uma particularidade logística justificar, mas qualquer exceção deve ser intencional, explicada e consistente.
 
 #### Cidade-base, pernoite e excursão
 
@@ -230,9 +230,10 @@ Informações operacionais específicas — por exemplo, transporte urbano, cuid
 
 - A cidade-base é o nível principal de navegação abaixo do título da viagem.
 - Atrações devem receber o maior destaque dentro de cada cidade.
-- Gastronomia deve ser visualmente mais compacta; restaurantes devem priorizar consulta rápida.
+- Bate-voltas aparecem logo após Atrações, com identificação clara da base de origem, e não competem visualmente com as atrações locais.
+- Gastronomia deve ser visualmente mais compacta; Restaurantes é uma subseção de Gastronomia e prioriza consulta rápida.
 - Bairros/hospedagem devem facilitar comparação territorial e logística, sem aparência de seleção ou reserva quando ainda forem apenas candidatos.
-- Bate-voltas devem indicar visualmente a cidade de origem e não competir com as atrações principais da própria base.
+- Transporte local encerra o conteúdo específico da cidade; deslocamentos entre cidades permanecem na seção transversal de transportes.
 - A hierarquia dos títulos HTML deve refletir a estrutura: página/viagem → cidade-base → subseções locais → títulos de fichas e detalhamentos. Não fixar níveis de heading dentro de componentes sem considerar o contexto em que são usados.
 - Usar `<section>` para grupos temáticos com título próprio. Não criar seções para parágrafos isolados, nem usar `<article>` apenas por conveniência visual. A escolha entre `article` e `div` depende de a unidade ser editorialmente autônoma.
 - A navegação/índice deve refletir as cidades-base e, quando útil, suas subseções; não deve continuar apresentando apenas uma lista de categorias globais que fragmenta a consulta.
@@ -281,7 +282,7 @@ A hierarquia deve representar a estrutura real do conteúdo, não ser escolhida 
 | H1 | Identificação única da viagem | Egito |
 | H2 | Seção principal da página ou do conteúdo da viagem | Visão geral; Roteiro e logística; Preparação e informações práticas |
 | H3 | Cidade-base ou agrupamento transversal dentro de uma seção H2 | Cairo/Gizé; Aswan; Luxor; Documentos; Contatos de emergência |
-| H4 | Subseção temática/local dentro de uma cidade-base ou subdivisão de um agrupamento transversal | Atrações; Gastronomia; Restaurantes; Bairros e hospedagem; Bate-voltas e excursões; Transporte local |
+| H4 | Subseção temática/local dentro de uma cidade-base ou subdivisão de um agrupamento transversal | Atrações; Bate-voltas e excursões; Gastronomia (com Restaurantes como subseção); Bairros e hospedagem; Transporte local |
 | H5 | Unidade editorial independente dentro da subseção: ficha, card ou item consultável | Planalto de Gizé; Museu Egípcio; Koshari; Restaurante X; Excursão a Abu Simbel |
 | H6 | Painel ou subdivisão interna de uma unidade H5, somente quando houver conteúdo subordinado real | O que observar; Percurso e experiência; Acesso e custos; Horário de funcionamento; Cuidados |
 
@@ -290,7 +291,7 @@ A hierarquia de referência para roteiros organizados por cidade-base é, portan
 Regras de aplicação:
 
 - Não saltar níveis para obter um tamanho de fonte específico. Não usar H4 diretamente após H2 quando a estrutura intermediária H3 for necessária, nem usar H5 diretamente após H3 quando houver uma subseção H4.
-- Em páginas organizadas por cidade-base, as cidades com função efetiva de base são H3. As categorias de conteúdo local — como Atrações, Gastronomia, Restaurantes, Bairros e hospedagem, Bate-voltas e excursões e Transporte local — são H4 dentro da cidade correspondente.
+- Em páginas organizadas por cidade-base, as cidades com função efetiva de base são H3. As categorias de conteúdo local — Atrações, Bate-voltas e excursões, Gastronomia, Bairros e hospedagem e Transporte local — são H4 dentro da cidade correspondente. Restaurantes é uma subseção visual e semanticamente subordinada a Gastronomia; seus estabelecimentos permanecem fichas consultáveis subordinadas a essa subseção.
 - Cada atração, prato, restaurante, hospedagem ou excursão que tenha ficha própria é H5 dentro da subseção pertinente. Não elevar fichas ao mesmo nível da cidade-base nem transformar cada item em seção principal da página.
 - Os detalhamentos internos de uma ficha são H6 apenas quando introduzem conteúdo subordinado identificável. Rótulos de indicadores, legendas, campos curtos e textos de apoio não devem virar títulos apenas para receber estilo.
 - Em seções transversais, aplicar os mesmos princípios sem forçar a existência de cidades-base: H3 identifica um agrupamento real; H4, suas subdivisões; H5, unidades editoriais independentes; H6, detalhamentos internos.

@@ -924,3 +924,33 @@ img { border-radius: 12px; }
   .trip-city-chapter__profile { flex-basis: 2.7rem; width: 2.7rem; height: 2.7rem; font-size: 1.3rem; }
   .trip-city-chapter__arrival { align-items: flex-start; font-size: .72rem; }
 }
+
+
+/* Hierarquia visual das seções locais das cidades-base */
+.trip-content > h4 {
+  margin: 2.35rem 0 .9rem;
+  padding: 0 0 .55rem;
+  border-bottom: 1px solid var(--atlas-line);
+  color: var(--atlas-ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.45rem, 2.6vw, 1.85rem);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -.025em;
+  text-transform: none;
+}
+.trip-content > h4 + p { margin-top: 0; }
+.trip-content > h5 {
+  margin: 1.65rem 0 .65rem;
+  color: var(--atlas-accent-dark);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.18rem;
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -.015em;
+  text-transform: none;
+}
+@media (max-width: 640px) {
+  .trip-content > h4 { margin-top: 1.9rem; font-size: 1.4rem; }
+  .trip-content > h5 { margin-top: 1.35rem; font-size: 1.08rem; }
+}

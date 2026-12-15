@@ -506,9 +506,6 @@ Classificação aplicada apenas às atrações deste roteiro: **A** — transpor
 
 {% include trip/city-chapter.html name="Cairo/Gizé" id="cairo-gize" %}
 
-#### Papel da cidade-base e permanência
-
-**Cinco noites iniciais.** Base principal para Gizé/GEM, Saqqara e Cairo histórico. A noite final de conexão permanece separada no planejamento transversal e não transforma o retorno em uma segunda etapa turística.
 
 #### Atrações
 
@@ -786,6 +783,12 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
   detail6_content=attraction_4_detail_6
 %}
 
+
+#### Bate-voltas e excursões desde Cairo/Gizé
+
+Saqqara + Mênfis é o bate-volta previsto desde esta base; Dendera e Abydos não pertencem a esta etapa.
+
+
 #### Gastronomia
 
 {% include trip/food-card.html
@@ -845,7 +848,8 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
 
 
 
-#### Restaurantes
+
+##### Restaurantes
 
 {% include trip/food-card.html
   type="restaurant"
@@ -872,6 +876,7 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
   fact3_icon="/assets/icons/clock.svg"
   fact3_label="Funcionamento"
   fact3_value="Diariamente · 07h–01h* — *Horários divergentes entre diretórios; confirmar"%}
+
 
 #### Bairros e hospedagem
 
@@ -903,9 +908,6 @@ A decisão entre Garden City e Downtown deve ser feita pelo endereço exato. Se 
 Para a noite final, manter como primeira hipótese o mesmo hotel da estadia inicial, desde que a tarifa de uma noite, o deslocamento ao aeroporto e a guarda de bagagem não tornem outra opção mais racional. Não criar uma troca de hotel no bloco inicial.
 
 
-#### Bate-voltas e excursões desde Cairo/Gizé
-
-Saqqara + Mênfis é o bate-volta previsto desde esta base; Dendera e Abydos não pertencem a esta etapa.
 
 #### Transporte local
 
@@ -930,11 +932,9 @@ Saqqara + Mênfis é o bate-volta previsto desde esta base; Dendera e Abydos nã
 </div>
 
 
+
 {% include trip/city-chapter.html name="Aswan" id="aswan" %}
 
-#### Papel da cidade-base e permanência
-
-**Quatro noites.** Base para Philae, visitas locais e a excursão compartilhada a Abu Simbel, ainda em avaliação e sem pernoite aprovada.
 
 #### Atrações
 
@@ -1064,6 +1064,12 @@ fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
   detail6_content=attraction_9_detail_6
 %}
 
+
+#### Bate-voltas e excursões desde Aswan
+
+Abu Simbel permanece como excursão compartilhada organizada em avaliação, com retorno no mesmo dia. A pernoite não está aprovada.
+
+
 #### Gastronomia
 
 {% include trip/food-card.html
@@ -1118,7 +1124,8 @@ fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
 
 
 
-#### Restaurantes
+
+##### Restaurantes
 
 {% include trip/food-card.html
   type="restaurant"
@@ -1142,6 +1149,7 @@ fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
   fact3_icon="/assets/icons/clock.svg"
   fact3_label="Funcionamento"
   fact3_value="Não confirmado — Fontes divergem; confirmar antes de atravessar à ilha"%}
+
 
 #### Bairros e hospedagem
 
@@ -1168,9 +1176,6 @@ fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
 Para Abu Simbel, pedir ao hotel confirmação por escrito do horário de pick-up, ponto de encontro, duração estimada, bagagem permitida e retorno. A conveniência do bairro não substitui a confirmação do operador.
 
 
-#### Bate-voltas e excursões desde Aswan
-
-Abu Simbel permanece como excursão compartilhada organizada em avaliação, com retorno no mesmo dia. A pernoite não está aprovada.
 
 #### Transporte local
 
@@ -1194,11 +1199,9 @@ Abu Simbel permanece como excursão compartilhada organizada em avaliação, com
 </div>
 
 
+
 {% include trip/city-chapter.html name="Luxor" id="luxor" %}
 
-#### Papel da cidade-base e permanência
-
-**Três noites.** Base para as margens leste e oeste de Luxor; a saída seguinte é o voo doméstico para Cairo.
 
 #### Atrações
 
@@ -1441,6 +1444,12 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 
 </section>
 
+
+#### Bate-voltas e excursões desde Luxor
+
+Dendera e Abydos são alternativas em pesquisa, não incluídas no calendário-base.
+
+
 #### Gastronomia
 
 {% include trip/food-card.html
@@ -1495,7 +1504,8 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 
 
 
-#### Restaurantes
+
+##### Restaurantes
 
 {% include trip/food-card.html
   type="restaurant"
@@ -1519,6 +1529,7 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
   fact3_icon="/assets/icons/clock.svg"
   fact3_label="Funcionamento"
   fact3_value="Diariamente · 11h–00h* — *Fechamento indicado varia entre 23h e 00h"%}
+
 
 #### Bairros e hospedagem
 
@@ -1545,9 +1556,6 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 O deslocamento para a margem oeste deve ser planejado como excursão/transfer, com motorista ou operador definido, sem trocar de hospedagem. A margem oeste não deve ser tratada como caminhada simples desde a margem leste; incluir travessia, espera e retorno no cálculo.
 
 
-#### Bate-voltas e excursões desde Luxor
-
-Dendera e Abydos são alternativas em pesquisa, não incluídas no calendário-base.
 
 #### Transporte local
 
@@ -1580,6 +1588,7 @@ Dendera e Abydos são alternativas em pesquisa, não incluídas no calendário-b
 ## Bloco C — Transformar em roteiro executável
 
 ### 12. Roteiro diário de referência
+
 
 #### Linha do tempo diária — 16 dias
 
