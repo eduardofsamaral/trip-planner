@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 3.4  
+**Versão:** 3.6  
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -35,6 +35,7 @@ O HTML/CSS não deve determinar como o planejamento é escrito. Da mesma forma, 
 - Não manter arquivos HTML completos e independentes por viagem quando um layout e componentes compartilhados puderem produzir o mesmo resultado.
 - Não duplicar manualmente no HTML textos, valores, noites ou decisões já registrados no Markdown. Quando a duplicação temporária for inevitável, documentar a origem e eliminar a duplicação na etapa seguinte da migração.
 - O front matter editorial não é uma segunda fonte de verdade: deve conter apenas metadados de publicação, referências a conteúdo existente ou dados cuja manutenção editorial esteja explicitamente atribuída a ele.
+- Dados estruturados de componentes editoriais (por exemplo, fichas de atrações) podem residir no front matter do próprio roteiro quando forem o conteúdo-fonte dessas fichas. Não criar arquivos `_data` separados para duplicar conteúdo que pertence ao roteiro. O componente Liquid deve apenas apresentar esses dados, sem reescrever fatos ou decisões.
 - Campos que repetem fatos do roteiro (duração, noites, bases, orçamento, período e sequência) são dívida de sincronização enquanto não forem derivados ou validados automaticamente contra a fonte de planejamento. Não os tratar como confirmados apenas porque aparecem no front matter.
 
 ## 1.2 Contrato de entrada da publicação
@@ -46,6 +47,7 @@ O layout recebe três grupos de informação, que não devem ser confundidos:
 | Conteúdo narrativo publicado | Blocos delimitados por `PUBLIC:START` e `PUBLIC:END` no corpo do Markdown | É o conteúdo editorial selecionado. Deve preservar ressalvas, fontes e informações necessárias à execução. |
 | Metadados de apresentação | Front matter editorial | Configuram título visível, resumo, estado exibido, galeria e textos de apoio. Não podem contradizer o corpo do roteiro. |
 | Dados operacionais resumidos | Planejamento estruturado e/ou front matter legado | Duração, noites, bases, rota e orçamento precisam ter origem rastreável. Até existir derivação automática, devem ser tratados como campos duplicados sujeitos a conferência. |
+| Dados de componentes editoriais | `experience_cards` no front matter do próprio roteiro | Conteúdo-fonte das fichas de atrações; renderizado por includes compartilhados, sem HTML de apresentação no corpo Markdown. |
 
 ### Campos editoriais e critérios
 
@@ -56,6 +58,7 @@ O layout recebe três grupos de informação, que não devem ser confundidos:
 - `trip_facts`: indicadores curtos com `label`, `value` e, quando necessário, `note`. Cada valor deve ter correspondência identificável no planejamento e data/base de referência quando for variável.
 - `trip_budget_note`: ressalva obrigatória quando o orçamento for estimado, histórico, incompleto ou ainda não reconciliado.
 - `trip_map`: descrição, sequência e geometria da rota. A sequência deve refletir somente o percurso representado; extensões opcionais devem ser diferenciadas e não incorporadas silenciosamente à rota principal.
+- `experience_cards`: dados estruturados das fichas de atrações, mantidos no front matter do próprio roteiro e renderizados pelo include compartilhado. Não duplicar esses dados em `_data` nem inserir HTML de card no corpo Markdown.
 - `trip_bases`: cidades efetivamente usadas como base, com noites e função. Bate-voltas, paradas de passagem e excursões não são bases.
 
 A ausência de um campo opcional deve resultar na omissão do componente correspondente, não em conteúdo inventado ou preenchimento genérico. Campos essenciais ausentes devem produzir fallback claro ou apontamento de validação, nunca inferência silenciosa.
@@ -84,6 +87,17 @@ A camada de publicação não pode:
 - A evolução desejada é reduzir duplicações: derivar indicadores e bases de dados estruturados do planejamento, em vez de manter cópias manuais independentes.
 - Alterações de schema devem ser documentadas nesta Skill e aplicadas de modo compatível aos roteiros existentes antes de remover campos antigos.
 
+### 1.3 Componentes de atrações com conteúdo Markdown no roteiro
+
+- O texto completo de cada ficha de atração permanece no corpo Markdown do próprio arquivo `trips/*.md`; não transferir descrições, prioridades, indicadores, créditos ou detalhes para o front matter.
+- O front matter é reservado aos metadados gerais da viagem e aos dados necessários à composição global da página (título, galeria de abertura, mapa, bases e indicadores gerais).
+- Para aplicar a apresentação compartilhada, envolver o trecho Markdown em `capture` Liquid e passá-lo ao include `_includes/trip/experience-card.html` por `content`. O include usa `markdownify` para converter o texto capturado e cria apenas o contêiner visual.
+- O corpo da ficha deve continuar editorialmente legível: título, prioridade, imagem com texto alternativo e crédito, descrição, destaque “O essencial”, tabela de resumo da visita e subseções temáticas.
+- Não inserir HTML de apresentação no Markdown. A hierarquia visual dos elementos internos é controlada por seletores CSS aplicados ao HTML produzido pelo Markdown.
+- O componente compartilhado não pode alterar, resumir ou omitir fatos, ressalvas, estimativas, fontes ou condições presentes na ficha.
+- A migração é gradual: converter uma atração por vez, comparar o HTML gerado e a apresentação com o card de referência, validar conteúdo, links, imagens, créditos e responsividade. Não migrar os demais cards antes da aprovação visual do piloto.
+- Mudanças de apresentação devem ser feitas no include/CSS; mudanças factuais e editoriais devem ser feitas no Markdown da viagem. Não duplicar o mesmo dado em front matter e corpo do roteiro.
+- O padrão de conteúdo não depende de um schema YAML de atrações. A ficha é a fonte única e pode usar tabelas e subseções Markdown conforme a natureza da experiência.
 ## 2. Hierarquia editorial da página individual
 
 A página publicada deve apresentar primeiro a viagem como experiência e depois as informações práticas. A ordem visual não precisa reproduzir a sequência metodológica do planejamento.

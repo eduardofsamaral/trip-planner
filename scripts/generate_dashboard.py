@@ -18,8 +18,9 @@ GROUP_LABELS = {"avancado": "Refinamento avançado", "parcial": "Refinamento par
 REQUIRED_METADATA_FIELDS = {"number", "title"}
 LEGACY_METADATA_FIELDS = {"trip_id", "trip_name"}
 EDITORIAL_METADATA_FIELDS = {
-    "layout", "editorial_title", "trip_summary", "trip_status_label",
-    "trip_budget_note", "trip_facts", "trip_gallery", "trip_map", "trip_bases",
+    "layout", "editorial_title", "editorial_subtitle", "trip_summary",
+    "trip_status_label", "trip_budget_note", "trip_facts", "trip_gallery",
+    "trip_map", "trip_bases", "experience_cards",
 }
 OPTIONAL_METADATA_FIELDS = {
     "region", "countries", "status", "season", "duration_nights", "duration_days",

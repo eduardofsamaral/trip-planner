@@ -256,62 +256,53 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <h4 class="experience-region" id="cairo-gize">Cairo/Gizé</h4>
 
-<article class="experience-card experience-card--feature" markdown="1">
+{% capture experience_card %}
+#### Planalto de Gizé e Esfinge
 
-<header class="experience-card__header">
-  <h5>Planalto de Gizé e Esfinge</h5>
-  <span class="experience-card__priority experience-card__priority--must-see">Imperdível</span>
-</header>
+**Prioridade:** Imperdível
 
-<figure class="experience-card__photo experience-card__photo--wide">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/GizaPyramids.jpg?width=1600" alt="As pirâmides de Quéops, Quéfren e Miquerinos no planalto de Gizé" loading="lazy">
-  <figcaption>Foto: Abhishek Vijay, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:GizaPyramids.jpg">origem</a>.</figcaption>
-</figure>
+![As pirâmides de Quéops, Quéfren e Miquerinos no planalto de Gizé](https://commons.wikimedia.org/wiki/Special:FilePath/GizaPyramids.jpg?width=1600)
 
-<div class="experience-card__intro" markdown="1">
+<small>Foto: Abhishek Vijay, Wikimedia Commons, CC BY-SA 4.0 — [origem](https://commons.wikimedia.org/wiki/File:GizaPyramids.jpg).</small>
 
 Gizé é a grande necrópole real da IV Dinastia. O conjunto reúne as pirâmides de Quéops, Quéfren e Miquerinos, templos associados aos complexos funerários, mastabas de integrantes da elite e a Grande Esfinge. Não é apenas um conjunto de monumentos isolados: a implantação no planalto revela a organização de uma paisagem funerária ligada à realeza.
 
-  <p class="experience-card__lead"><strong>O essencial:</strong> observar como as três pirâmides, os templos e a Esfinge formam um mesmo território cerimonial e funerário — uma leitura que a visita externa já permite fazer muito bem.</p>
-</div>
+> **O essencial:** observar como as três pirâmides, os templos e a Esfinge formam um mesmo território cerimonial e funerário — uma leitura que a visita externa já permite fazer muito bem.
 
-<div class="experience-card__stats" aria-label="Resumo da visita">
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>3–5 h</strong><small>Sem contar trânsito e transfer</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Exigente</strong><small>Areia, desníveis, sol e caminhadas</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Na abertura</strong><small>Preferir manhã cedo; março–início de abril tende a ser mais ameno que o verão</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 700</strong><small>Adulto estrangeiro; acesso geral ao planalto. Quéops: + EGP 1.000 (opcional)</small></div>
-</div>
+| Resumo da visita | Informação | Observação |
+|---|---|---|
+| **Duração estimada** | 3–5 h | Sem contar trânsito e transfer |
+| **Esforço físico** | Exigente | Areia, desníveis, sol e caminhadas |
+| **Quando visitar** | Na abertura | Preferir manhã cedo; março–início de abril tende a ser mais ameno que o verão |
+| **Ingresso** | EGP 700 | Adulto estrangeiro; acesso geral ao planalto. Quéops: + EGP 1.000 (opcional) |
 
-<div class="experience-card__details">
-  <section class="experience-card__detail"><h6>O que observar</h6>
+##### O que observar
 
-<p><strong>Quéops:</strong> a maior das três pirâmides e o principal marco da necrópole. <strong>Quéfren:</strong> frequentemente parece mais alta por ocupar terreno elevado e conserva parte do revestimento no topo. <strong>Miquerinos:</strong> menor, mas essencial para compreender a composição do conjunto. Na Esfinge, observe a escala da escultura e sua relação com o templo do vale e a pirâmide de Quéfren.</p>
+**Quéops:** a maior das três pirâmides e o principal marco da necrópole. **Quéfren:** frequentemente parece mais alta por ocupar terreno elevado e conserva parte do revestimento no topo. **Miquerinos:** menor, mas essencial para compreender a composição do conjunto. Na Esfinge, observe a escala da escultura e sua relação com o templo do vale e a pirâmide de Quéfren.
 
-<p>Reserve atenção também aos templos funerários, mastabas e perspectivas entre os monumentos. O mirante panorâmico permite compreender melhor a implantação das três pirâmides; confirme com o motorista/guia o ponto de parada e o tempo de permanência.</p>
-</section>
-  <section class="experience-card__detail"><h6>Percurso e experiências</h6>
+Reserve atenção também aos templos funerários, mastabas e perspectivas entre os monumentos. O mirante panorâmico permite compreender melhor a implantação das três pirâmides; confirme com o motorista/guia o ponto de parada e o tempo de permanência.
 
-<p>Uma sequência prática é começar pela área de acesso e pela Grande Pirâmide, seguir para os pontos panorâmicos e a região das pirâmides de Quéfren e Miquerinos e concluir junto à Esfinge e ao templo do vale, conforme o portão e o transporte disponíveis no dia. Não tratar essa ordem como percurso oficial obrigatório: distâncias, acessos e circulação podem mudar.</p>
+##### Percurso e experiências
 
-<p>A entrada no interior da Grande Pirâmide é opcional e tem bilhete adicional. O corredor é estreito, inclinado e pouco confortável para quem tem claustrofobia, limitações de mobilidade ou dificuldade com calor e espaços confinados. A experiência externa já justifica a visita.</p>
-</section>
-  <section class="experience-card__detail"><h6>Acesso, ingressos e custo</h6>
+Uma sequência prática é começar pela área de acesso e pela Grande Pirâmide, seguir para os pontos panorâmicos e a região das pirâmides de Quéfren e Miquerinos e concluir junto à Esfinge e ao templo do vale, conforme o portão e o transporte disponíveis no dia. Não tratar essa ordem como percurso oficial obrigatório: distâncias, acessos e circulação podem mudar.
 
-<p>Para visitantes estrangeiros, a tabela oficial consultada indica EGP 700 para a entrada geral na necrópole e EGP 1.000 adicionais para entrar na Pirâmide de Quéops. O bilhete geral não cobre a entrada no interior das pirâmides. Tarifas e regras podem mudar; confirmar novamente no portal oficial antes da viagem. Não presumir que transporte, guia, passeio de camelo/cavalo ou serviços de terceiros estejam incluídos.</p>
+A entrada no interior da Grande Pirâmide é opcional e tem bilhete adicional. O corredor é estreito, inclinado e pouco confortável para quem tem claustrofobia, limitações de mobilidade ou dificuldade com calor e espaços confinados. A experiência externa já justifica a visita.
 
-<p>A visita à Esfinge deve ser planejada dentro do acesso regular ao sítio e das regras vigentes; não interpretar referências a visitas privadas fora do horário como autorização de acesso independente.</p>
-</section>
-  <section class="experience-card__detail"><h6>Conforto e cuidados</h6>
+##### Acesso, ingressos e custo
 
-<p>Chegar na abertura, levar água, proteção solar, chapéu e calçado fechado ou firme para areia e piso irregular. Combinar previamente o portão de saída e o transfer de retorno. Evitar aceitar ajuda, transporte ou passeio não solicitado; confirmar preço total, duração, rota e ponto de retorno antes de contratar qualquer serviço.</p>
-</section>
-  <section class="experience-card__detail"><h6>Como encaixar no roteiro</h6>
+Para visitantes estrangeiros, a tabela oficial consultada indica EGP 700 para a entrada geral na necrópole e EGP 1.000 adicionais para entrar na Pirâmide de Quéops. O bilhete geral não cobre a entrada no interior das pirâmides. Tarifas e regras podem mudar; confirmar novamente no portal oficial antes da viagem. Não presumir que transporte, guia, passeio de camelo/cavalo ou serviços de terceiros estejam incluídos.
 
-<p>Tratar Gizé como um bloco próprio de meio dia prolongado. O Grande Museu Egípcio fica próximo e pode ser combinado no mesmo dia apenas se a visita ao planalto terminar sem atrasos e houver energia para mais algumas horas de museu; para uma experiência menos corrida, reservar o GEM em outro período. O trânsito entre hospedagem, sítio e museu deve entrar no cálculo.</p>
-</section>
-</div>
+A visita à Esfinge deve ser planejada dentro do acesso regular ao sítio e das regras vigentes; não interpretar referências a visitas privadas fora do horário como autorização de acesso independente.
 
-</article>
+##### Conforto e cuidados
+
+Chegar na abertura, levar água, proteção solar, chapéu e calçado fechado ou firme para areia e piso irregular. Combinar previamente o portão de saída e o transfer de retorno. Evitar aceitar ajuda, transporte ou passeio não solicitado; confirmar preço total, duração, rota e ponto de retorno antes de contratar qualquer serviço.
+
+##### Como encaixar no roteiro
+
+Tratar Gizé como um bloco próprio de meio dia prolongado. O Grande Museu Egípcio fica próximo e pode ser combinado no mesmo dia apenas se a visita ao planalto terminar sem atrasos e houver energia para mais algumas horas de museu; para uma experiência menos corrida, reservar o GEM em outro período. O trânsito entre hospedagem, sítio e museu deve entrar no cálculo.
+{% endcapture %}
+{% include trip/experience-card.html content=experience_card %}
 
 <article class="experience-card experience-card--feature" markdown="1">
 
