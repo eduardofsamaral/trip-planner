@@ -9,12 +9,12 @@
 {% if chapter_base %}
 <header class="trip-city-chapter" id="{{ include.id | escape }}" aria-labelledby="{{ include.id | escape }}-title">
   <div class="trip-city-chapter__topline">
-    <p class="trip-city-chapter__eyebrow">Cidade-base {{ chapter_number | prepend: '0' }}</p>
+    {% if include.eyebrow %}<p class="trip-city-chapter__eyebrow">{{ include.eyebrow | escape }}</p>{% else %}<p class="trip-city-chapter__eyebrow">Cidade-base {{ chapter_number | prepend: '0' }}</p>{% endif %}
     <span class="trip-city-chapter__nights">{{ chapter_base.nights }} {% if chapter_base.nights == 1 %}noite{% else %}noites{% endif %}</span>
   </div>
   <div class="trip-city-chapter__identity">
     <div class="trip-city-chapter__copy">
-      <h3 id="{{ include.id | escape }}-title">{{ chapter_base.name | escape }}</h3>
+      <h3 id="{{ include.id | escape }}-title">{{ include.title | default: chapter_base.name | escape }}</h3>
       <p>{{ chapter_base.role | escape }}</p>
     </div>
     {% if chapter_base.icon %}
