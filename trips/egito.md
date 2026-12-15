@@ -91,16 +91,22 @@ bases:
     icon_label: "Patrimônio histórico e arqueológico"
     nights: 5
     role: "Estadia inicial para pirâmides, museus e sítios arqueológicos."
+    arrival: "Voo internacional · Recife → Cairo"
+    arrival_icon: "✈️"
   - name: "Aswan"
     icon: "⛵"
     icon_label: "Rio Nilo e paisagem fluvial"
     nights: 4
     role: "Primeira base no Alto Egito, para Philae, Nilo e avaliação da excursão a Abu Simbel."
+    arrival: "Voo doméstico · Cairo → Aswan"
+    arrival_icon: "✈️"
   - name: "Luxor"
     icon: "🏺"
     icon_label: "Patrimônio arqueológico"
     nights: 3
     role: "Última base arqueológica, para os templos da margem leste e o patrimônio da margem oeste."
+    arrival: "Trem ou transfer · Aswan → Luxor"
+    arrival_icon: "🚆"
   - name: "Cairo"
     icon: "✈️"
     icon_label: "Conexão internacional"
@@ -498,9 +504,7 @@ Classificação aplicada apenas às atrações deste roteiro: **A** — transpor
 
 <!-- PUBLIC:START -->
 
-<span id="cairo-gize"></span>
-
-### Cairo/Gizé
+{% include trip/city-chapter.html name="Cairo/Gizé" id="cairo-gize" %}
 
 #### Papel da cidade-base e permanência
 
@@ -926,7 +930,7 @@ Saqqara + Mênfis é o bate-volta previsto desde esta base; Dendera e Abydos nã
 </div>
 
 
-### Aswan
+{% include trip/city-chapter.html name="Aswan" id="aswan" %}
 
 #### Papel da cidade-base e permanência
 
@@ -1190,7 +1194,7 @@ Abu Simbel permanece como excursão compartilhada organizada em avaliação, com
 </div>
 
 
-### Luxor
+{% include trip/city-chapter.html name="Luxor" id="luxor" %}
 
 #### Papel da cidade-base e permanência
 
