@@ -37,11 +37,16 @@ trip_gallery:
     caption: "Grande Museu Egípcio"
     credit: "Slyronit · CC BY-SA 4.0"
     source: "https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_Facade.jpg"
-  - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Karnak_Temple_%2C_Luxor%2C_Egypt.jpg?width=960"
-    alt: "Colunas e arquitetura do complexo de Karnak em Luxor"
+  - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Karnak_temple_at_Luxor.jpg?width=960"
+    alt: "Vista do complexo de templos de Karnak em Luxor"
     caption: "Templo de Karnak"
-    credit: "Ashrafkhfagh · CC BY-SA 4.0"
-    source: "https://commons.wikimedia.org/wiki/File:Karnak_Temple_%2C_Luxor%2C_Egypt.jpg"
+    credit: "Mmelouk · CC BY-SA 4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Karnak_temple_at_Luxor.jpg"
+  - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Abu_Simbel_Temple_Egypt.jpg?width=960"
+    alt: "Fachada monumental dos templos de Abu Simbel esculpidos na rocha"
+    caption: "Abu Simbel · visita opcional"
+    credit: "Myousry6666 · CC BY-SA 4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Abu_Simbel_Temple_Egypt.jpg"
   - src: "https://commons.wikimedia.org/wiki/Special:FilePath/The_Philae_temple.jpg?width=960"
     alt: "Templo de Philae na ilha de Agilkia, em Aswan"
     caption: "Templo de Philae"
@@ -258,7 +263,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Planalto de Gizé e Esfinge</h5>
-  <span class="experience-card__priority">Imperdível</span>
+  <span class="experience-card__priority experience-card__priority--must-see">Imperdível</span>
 </header>
 
 <figure class="experience-card__photo experience-card__photo--wide">
@@ -310,7 +315,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Grande Museu Egípcio (GEM)</h5>
-  <span class="experience-card__priority">Imperdível</span>
+  <span class="experience-card__priority experience-card__priority--must-see">Imperdível</span>
 </header>
 
 <figure class="experience-card__photo experience-card__photo--wide">
@@ -326,7 +331,6 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <div class="experience-card__stats" aria-label="Resumo da visita">
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>3–4 h</strong><small>Visita ao museu; reservar meio dia ou mais</small></div>
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Caminhada extensa</strong><small>Galerias e escadaria monumental; pausas ajudam a dosar o percurso</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>A confirmar</strong><small>Confirmar calendário e horário de funcionamento; sazonalidade ainda não avaliada</small></div>
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 1.830</strong><small>Referência registrada desde 01/11/2026; reconfirmar no checkout oficial</small></div>
 </div>
 
@@ -348,7 +352,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Saqqara e Mênfis</h5>
-  <span class="experience-card__priority">Recomendada</span>
+  <span class="experience-card__priority experience-card__priority--recommended">Recomendada</span>
 </header>
 
 <figure class="experience-card__photo experience-card__photo--wide">
@@ -364,7 +368,6 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <div class="experience-card__stats" aria-label="Resumo da visita">
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Dia inteiro</strong><small>Inclui deslocamentos desde Cairo e visitas aos dois sítios</small></div>
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Exigente</strong><small>Sítios dispersos e exposição ao sol; motorista/guia facilita a sequência</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>A confirmar</strong><small>A janela ideal precisa de pesquisa específica</small></div>
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 1.400</strong><small>Bilhete all-inclusive de Saqqara; Mênfis pode exigir bilhete separado</small></div>
 </div>
 
@@ -385,7 +388,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Cidadela de Saladino e Cairo histórico</h5>
-  <span class="experience-card__priority">Recomendada</span>
+  <span class="experience-card__priority experience-card__priority--recommended">Recomendada</span>
 </header>
 
 <figure class="experience-card__photo experience-card__photo--wide">
@@ -401,7 +404,6 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <div class="experience-card__stats" aria-label="Resumo da visita">
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>2–3 h</strong><small>Tempo na Cidadela; deslocamento e passeio pelo Cairo histórico à parte</small></div>
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado (estimativa)</strong><small>Pátios, edifícios e circulação a pé; confirmar acessos internos</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>A confirmar</strong><small>A janela ideal precisa de pesquisa específica</small></div>
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>EGP 550</strong><small>Tarifa estrangeiro na tabela ministerial consultada; conferir inclusões</small></div>
 </div>
 
@@ -422,7 +424,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Karnak</h5>
-  <span class="experience-card__priority">Imperdível</span>
+  <span class="experience-card__priority experience-card__priority--must-see">Imperdível</span>
 </header>
 
 <figure class="experience-card__photo experience-card__photo--wide">
@@ -439,7 +441,6 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>2–3 h</strong><small>Visita ao complexo</small></div>
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Exigente</strong><small>Caminhada extensa em área aberta e piso irregular</small></div>
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Outubro–março</strong><small>Preferir início da manhã; tardes de abril a setembro são menos favoráveis</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>A reconfirmar</strong><small>EGP 600 é valor antigo e não deve ser tratado como tarifa vigente</small></div>
 </div>
 
 <div class="experience-card__details">
@@ -459,7 +460,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Templo de Luxor</h5>
-  <span class="experience-card__priority">Imperdível</span>
+  <span class="experience-card__priority experience-card__priority--must-see">Imperdível</span>
 </header>
 
 <figure class="experience-card__photo experience-card__photo--wide">
@@ -475,8 +476,6 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <div class="experience-card__stats" aria-label="Resumo da visita">
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>1–2 h</strong><small>Visita ao templo; operação noturna depende do dia</small></div>
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado (estimativa)</strong><small>Percurso a pé por pátios e colunatas</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>A confirmar</strong><small>Consultar condições e horário do dia; a experiência noturna não é garantida</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>A reconfirmar</strong><small>EGP 500 é valor antigo e não deve ser tratado como tarifa vigente</small></div>
 </div>
 
 <div class="experience-card__details">
@@ -496,7 +495,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Vale dos Reis e Templo de Hatshepsut</h5>
-  <span class="experience-card__priority">Imperdível</span>
+  <span class="experience-card__priority experience-card__priority--must-see">Imperdível</span>
 </header>
 
 <div class="experience-card__gallery" aria-label="Galeria de imagens: Vale dos Reis e Templo de Hatshepsut">
@@ -524,7 +523,6 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>4–5 h</strong><small>Visita aos sítios; transfers podem ampliar para dia inteiro</small></div>
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Exigente</strong><small>Terreno irregular, rampas, escadas e exposição solar</small></div>
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Outubro–março</strong><small>Saída cedo; abril avançado e verão são menos confortáveis</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>A reconfirmar</strong><small>Valores anteriores de EGP 750 e EGP 440 precisam de reconfirmação; tumbas especiais podem ser adicionais</small></div>
 </div>
 
 <div class="experience-card__details">
@@ -545,7 +543,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Templo de Philae</h5>
-  <span class="experience-card__priority">Imperdível</span>
+  <span class="experience-card__priority experience-card__priority--must-see">Imperdível</span>
 </header>
 
 <figure class="experience-card__photo experience-card__photo--wide">
@@ -562,7 +560,6 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>2–3 h</strong><small>Inclui embarque e visita; espera do barco pode variar</small></div>
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado</strong><small>Barco obrigatório, escadas, embarcadouro e piso irregular</small></div>
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Outubro–março</strong><small>Preferir manhã ou fim da tarde</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>A reconfirmar</strong><small>Confirmar ingresso e perguntar separadamente pelo barco</small></div>
 </div>
 
 <div class="experience-card__details">
@@ -582,7 +579,7 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 
 <header class="experience-card__header">
   <h5>Abu Simbel — templos de Ramsés II e Nefertari</h5>
-  <span class="experience-card__priority">imperdível em valor arqueológico, mas logística condiciona a inclusão.</span>
+  <span class="experience-card__priority experience-card__priority--complementary">Complementar</span>
 </header>
 
 <figure class="experience-card__photo experience-card__photo--wide">
@@ -598,8 +595,6 @@ Seleção editorial resumida das atrações prioritárias. As fichas de acesso e
 <div class="experience-card__stats" aria-label="Resumo da visita">
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Duração estimada</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/clock-3.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>1h30–2 h</strong><small>Tempo no sítio; não inclui o deslocamento desde Aswan</small></div>
   <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Esforço físico</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/footprints.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>Moderado (estimativa)</strong><small>Percurso no complexo; estrada longa não incluída neste indicador</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Quando visitar</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>A confirmar</strong><small>Confirmar condições operacionais e transporte na data escolhida</small></div>
-  <div class="experience-card__stat"><div class="experience-card__stat-heading"><span>Ingresso</span><img class="experience-card__stat-icon" src="{{ '/assets/icons/ticket.svg' | relative_url }}" alt="" aria-hidden="true"></div><strong>A reconfirmar</strong><small>Não utilizar a antiga referência de EGP 822 sem validação oficial</small></div>
 </div>
 
 <div class="experience-card__details">
@@ -1050,12 +1045,6 @@ A diferença estimada é pequena diante da incerteza das tarifas futuras e da so
 
 Guardar os números offline e nos telefones dos dois viajantes. Em emergência, acionar primeiro o serviço local adequado, depois o seguro e a Embaixada quando houver necessidade consular. Reconfirmar números e canais antes do embarque.
 
-### Emergências
-- Polícia: 122
-- Ambulância: 123
-- Polícia turística: 126
-
-Confirmar números e avisos oficiais antes da partida. Evitar áreas de fronteira e locais sob alertas oficiais.
 
 ### 18. Fontes consultadas e itens a reconfirmar
 

@@ -13,10 +13,13 @@ layout: default
       {% if page.trip_summary %}
         <p class="trip-hero__summary">{{ page.trip_summary | escape }}</p>
       {% endif %}
-      {% if page.trip_status_label %}
-        <p class="trip-hero__status"><span class="status-pill status--{{ page.status | escape }}">{{ page.trip_status_label | escape }}</span></p>
-      {% endif %}
     </div>
+    {% if page.trip_status_label %}
+      <aside class="trip-hero__disclaimer" aria-label="Estado do planejamento">
+        <span class="trip-hero__disclaimer-label">Status do roteiro</span>
+        <span class="status-pill status--{{ page.status | escape }}">{{ page.trip_status_label | escape }}</span>
+      </aside>
+    {% endif %}
 
     {% if page.trip_gallery %}
       <div class="trip-gallery" aria-label="Imagens da viagem">
