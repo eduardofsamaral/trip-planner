@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 3.6  
+**Versão:** 3.7  
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -35,7 +35,6 @@ O HTML/CSS não deve determinar como o planejamento é escrito. Da mesma forma, 
 - Não manter arquivos HTML completos e independentes por viagem quando um layout e componentes compartilhados puderem produzir o mesmo resultado.
 - Não duplicar manualmente no HTML textos, valores, noites ou decisões já registrados no Markdown. Quando a duplicação temporária for inevitável, documentar a origem e eliminar a duplicação na etapa seguinte da migração.
 - O front matter editorial não é uma segunda fonte de verdade: deve conter apenas metadados de publicação, referências a conteúdo existente ou dados cuja manutenção editorial esteja explicitamente atribuída a ele.
-- Dados estruturados de componentes editoriais (por exemplo, fichas de atrações) podem residir no front matter do próprio roteiro quando forem o conteúdo-fonte dessas fichas. Não criar arquivos `_data` separados para duplicar conteúdo que pertence ao roteiro. O componente Liquid deve apenas apresentar esses dados, sem reescrever fatos ou decisões.
 - Campos que repetem fatos do roteiro (duração, noites, bases, orçamento, período e sequência) são dívida de sincronização enquanto não forem derivados ou validados automaticamente contra a fonte de planejamento. Não os tratar como confirmados apenas porque aparecem no front matter.
 
 ## 1.2 Contrato de entrada da publicação
@@ -47,7 +46,6 @@ O layout recebe três grupos de informação, que não devem ser confundidos:
 | Conteúdo narrativo publicado | Blocos delimitados por `PUBLIC:START` e `PUBLIC:END` no corpo do Markdown | É o conteúdo editorial selecionado. Deve preservar ressalvas, fontes e informações necessárias à execução. |
 | Metadados de apresentação | Front matter editorial | Configuram título visível, resumo, estado exibido, galeria e textos de apoio. Não podem contradizer o corpo do roteiro. |
 | Dados operacionais resumidos | Planejamento estruturado e/ou front matter legado | Duração, noites, bases, rota e orçamento precisam ter origem rastreável. Até existir derivação automática, devem ser tratados como campos duplicados sujeitos a conferência. |
-| Dados de componentes editoriais | `experience_cards` no front matter do próprio roteiro | Conteúdo-fonte das fichas de atrações; renderizado por includes compartilhados, sem HTML de apresentação no corpo Markdown. |
 
 ### Campos editoriais e critérios
 
@@ -58,7 +56,6 @@ O layout recebe três grupos de informação, que não devem ser confundidos:
 - `trip_facts`: indicadores curtos com `label`, `value` e, quando necessário, `note`. Cada valor deve ter correspondência identificável no planejamento e data/base de referência quando for variável.
 - `trip_budget_note`: ressalva obrigatória quando o orçamento for estimado, histórico, incompleto ou ainda não reconciliado.
 - `trip_map`: descrição, sequência e geometria da rota. A sequência deve refletir somente o percurso representado; extensões opcionais devem ser diferenciadas e não incorporadas silenciosamente à rota principal.
-- `experience_cards`: dados estruturados das fichas de atrações, mantidos no front matter do próprio roteiro e renderizados pelo include compartilhado. Não duplicar esses dados em `_data` nem inserir HTML de card no corpo Markdown.
 - `trip_bases`: cidades efetivamente usadas como base, com noites e função. Bate-voltas, paradas de passagem e excursões não são bases.
 
 A ausência de um campo opcional deve resultar na omissão do componente correspondente, não em conteúdo inventado ou preenchimento genérico. Campos essenciais ausentes devem produzir fallback claro ou apontamento de validação, nunca inferência silenciosa.
@@ -87,17 +84,19 @@ A camada de publicação não pode:
 - A evolução desejada é reduzir duplicações: derivar indicadores e bases de dados estruturados do planejamento, em vez de manter cópias manuais independentes.
 - Alterações de schema devem ser documentadas nesta Skill e aplicadas de modo compatível aos roteiros existentes antes de remover campos antigos.
 
-### 1.3 Componentes de atrações com conteúdo Markdown no roteiro
+### 1.3 Fichas de atrações: conteúdo Markdown e estrutura HTML híbrida
 
-- O texto completo de cada ficha de atração permanece no corpo Markdown do próprio arquivo `trips/*.md`; não transferir descrições, prioridades, indicadores, créditos ou detalhes para o front matter.
-- O front matter é reservado aos metadados gerais da viagem e aos dados necessários à composição global da página (título, galeria de abertura, mapa, bases e indicadores gerais).
-- Para aplicar a apresentação compartilhada, envolver o trecho Markdown em `capture` Liquid e passá-lo ao include `_includes/trip/experience-card.html` por `content`. O include usa `markdownify` para converter o texto capturado e cria apenas o contêiner visual.
-- O corpo da ficha deve continuar editorialmente legível: título, prioridade, imagem com texto alternativo e crédito, descrição, destaque “O essencial”, tabela de resumo da visita e subseções temáticas.
-- Não inserir HTML de apresentação no Markdown. A hierarquia visual dos elementos internos é controlada por seletores CSS aplicados ao HTML produzido pelo Markdown.
-- O componente compartilhado não pode alterar, resumir ou omitir fatos, ressalvas, estimativas, fontes ou condições presentes na ficha.
-- A migração é gradual: converter uma atração por vez, comparar o HTML gerado e a apresentação com o card de referência, validar conteúdo, links, imagens, créditos e responsividade. Não migrar os demais cards antes da aprovação visual do piloto.
-- Mudanças de apresentação devem ser feitas no include/CSS; mudanças factuais e editoriais devem ser feitas no Markdown da viagem. Não duplicar o mesmo dado em front matter e corpo do roteiro.
-- O padrão de conteúdo não depende de um schema YAML de atrações. A ficha é a fonte única e pode usar tabelas e subseções Markdown conforme a natureza da experiência.
+- A ficha completa permanece no corpo do arquivo `trips/*.md`, como fonte editorial legível. Não transferir descrições, prioridades, indicadores, créditos, detalhes ou fontes para front matter ou arquivos `_data`.
+- Usar Markdown para texto corrido, listas, tabelas simples e ênfases sempre que isso não comprometer a composição visual.
+- **HTML estrutural é permitido e recomendado** nos cards cuja identidade visual dependa de elementos específicos: cabeçalho com título e selo de prioridade; `figure` com imagem, legenda e crédito; blocos de indicadores com ícones; contêineres de seções temáticas; classes CSS e atributos de acessibilidade.
+- Não converter automaticamente esses elementos em Markdown genérico. Uma tabela Markdown não substitui quatro indicadores visuais; um parágrafo com imagem não substitui uma figura com legenda; um título e uma citação não substituem cabeçalho e selo.
+- O HTML no roteiro deve ser semântico, enxuto e restrito à estrutura necessária. O texto interno pode continuar em Markdown quando o Kramdown aceitar a combinação sem alterar a árvore do DOM. Usar `markdown="1"` nos contêineres apropriados, conforme o padrão já validado no projeto.
+- Includes Liquid e CSS compartilhado devem cuidar de padrões realmente comuns, sem impor um template genérico que elimine diferenças editoriais legítimas entre atrações. Não encapsular o conteúdo em `capture` + `markdownify` quando isso destruir a estrutura interna ou seus atributos.
+- O componente compartilhado não pode alterar, resumir ou omitir fatos, ressalvas, estimativas, fontes, créditos ou condições presentes na ficha.
+- A migração é gradual: comparar a estrutura HTML gerada e a aparência com o card de referência, em desktop e mobile. Não migrar outros cards até a aprovação visual do piloto.
+- Mudanças de apresentação devem preservar os elementos estruturais necessários; mudanças factuais e editoriais devem ser feitas no próprio roteiro. Não duplicar o mesmo dado em front matter e corpo do roteiro.
+- O padrão é híbrido, não HTML para tudo nem Markdown puro obrigatório. A escolha deve preservar legibilidade da fonte, semântica, acessibilidade e fidelidade visual.
+
 ## 2. Hierarquia editorial da página individual
 
 A página publicada deve apresentar primeiro a viagem como experiência e depois as informações práticas. A ordem visual não precisa reproduzir a sequência metodológica do planejamento.
@@ -201,15 +200,19 @@ Usar os recursos nativos do Jekyll:
 
 Não criar um arquivo HTML completo por roteiro quando os dados e componentes compartilhados forem suficientes.
 
-### 4.2 HTML no Markdown-fonte
+### 4.2 HTML estrutural no Markdown-fonte
 
-O Markdown deve priorizar conteúdo, não marcação de apresentação.
+O Markdown é o formato principal do conteúdo editorial, mas não é uma proibição de HTML. Em cards de atrações, a estrutura visual pode fazer parte do próprio documento-fonte.
 
-- Não inserir HTML para construir capas, galerias, painéis, indicadores, mapas, navegação ou cartões quando houver componente compartilhado.
-- Não usar HTML apenas para obter espaçamento, cor, alinhamento ou hierarquia tipográfica.
-- Converter estruturas HTML de apresentação para dados e includes reutilizáveis, preservando texto, imagens, créditos, fontes e acessibilidade.
-- HTML semântico ou componente especializado pode permanecer temporariamente quando a conversão imediata colocar conteúdo ou funcionalidade em risco. Registrar esse legado e removê-lo após a migração do componente correspondente.
-- Não fazer substituição em massa sem comparar o resultado publicado antes e depois.
+- Manter HTML estrutural quando ele for necessário para cabeçalhos com selos, figuras com legendas/créditos, indicadores em blocos, seções com classes específicas e outros elementos que definam a identidade do card.
+- Usar Markdown dentro e ao redor dessa estrutura para texto, listas, tabelas e ênfases sempre que a conversão Kramdown preservar a estrutura e a hierarquia visual.
+- Não remover HTML existente apenas para alcançar “Markdown puro”. Antes de qualquer refatoração, identificar quais classes, elementos e atributos sustentam o desenho e a acessibilidade.
+- Não substituir componentes ricos por Markdown genérico se isso reduzir a informação visual ou a legibilidade. O caso deve ser avaliado pelo HTML efetivamente gerado, não pela aparência do texto-fonte isolado.
+- Includes compartilhados são apropriados para estruturas comprovadamente comuns; não devem forçar todos os cards a uma composição idêntica nem apagar particularidades relevantes.
+- Não usar HTML para espaçamento arbitrário, cores inline ou formatação tipográfica simples que pertença ao CSS/Markdown.
+- Não criar um arquivo HTML independente por viagem quando a estrutura pode permanecer no Markdown e compartilhar estilos e pequenos componentes.
+- Preservar atributos `alt`, `loading`, rótulos ARIA, créditos, links e semântica. A saída deve continuar acessível e responsiva.
+- Qualquer refatoração deve comparar DOM/HTML gerado, conteúdo, links, imagens, créditos e aparência em desktop e mobile antes de ser considerada concluída.
 
 ### 4.3 Acessibilidade e responsividade
 
