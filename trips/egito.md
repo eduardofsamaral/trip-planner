@@ -829,7 +829,13 @@ Fontes consultadas em 15/12/2026: [Lonely Planet — bairros de Cairo](https://w
 
 #### Bate-voltas e excursões desde Cairo/Gizé
 
-Saqqara + Mênfis é o bate-volta previsto desde esta base; Dendera e Abydos não pertencem a esta etapa.
+##### Saqqara e Mênfis
+
+**Foco:** necrópole de Saqqara, complexo de Djoser, sítios funerários e vestígios da antiga capital de Mênfis.
+
+**Duração e acesso:** estimar 1h–1h30 por sentido, porta a porta desde uma hospedagem central, conforme trânsito e endereço. Reservar o dia inteiro. Motorista/guia ou excursão com roteiro e preço definidos é a opção mais eficiente; a combinação por transporte público tende a consumir muito tempo.
+
+**Integração ao roteiro:** já previsto no calendário-base como dia de excursão desde Cairo/Gizé. Confirmar sequência dos sítios, ingressos incluídos, tempo de espera, preço, cancelamento e retorno ao hotel. Dendera e Abydos pertencem à etapa de Luxor, não a esta base.
 
 </section>
 
@@ -1105,7 +1111,25 @@ Fontes consultadas em 15/12/2026: [Holiday in Egypt — áreas de hospedagem em 
 
 #### Bate-voltas e excursões desde Aswan
 
-Abu Simbel permanece como excursão compartilhada organizada em avaliação, com retorno no mesmo dia. A pernoite não está aprovada.
+##### Abu Simbel — excursão compartilhada organizada
+
+**Foco:** templos de Ramsés II e Nefertari, associados ao Patrimônio Mundial da Núbia.
+
+**Formato de referência:** excursão rodoviária compartilhada, organizada desde Aswan, com saída muito cedo e retorno no mesmo dia. Produtos consultados anunciam jornada total em torno de 10 horas; a estrada leva aproximadamente 3–3h30 por sentido. É um dia excepcionalmente longo, não um passeio leve nem um deslocamento independente recomendado.
+
+**Antes de contratar:** confirmar pickup, horário de saída e retorno, ingresso dos dois templos, guia, alimentação, checkpoints, conforto do veículo, tempo efetivo no complexo e política de cancelamento. O calendário mantém um dia livre/margem depois da excursão.
+
+##### Alternativa aérea
+
+O voo pode levar cerca de 40–45 minutos por trecho, mas exige transfers entre aeroporto e templos e tempo útil suficiente no local. Só considerar se houver operação confirmada para a data, horários compatíveis e margem para atrasos; não converter automaticamente a excursão rodoviária em voo.
+
+##### Pernoite terrestre — alternativa não aprovada
+
+A pernoite permanece apenas como opção futura, não integra o plano-base. Se vier a ser escolhida, deverá substituir uma noite de Aswan e manter o retorno a essa base antes de seguir para Luxor. Não acrescentar noites nem alterar o calendário sem decisão explícita.
+
+##### Edfu e Kom Ombo
+
+São mais lógicos como paradas de passagem no deslocamento Aswan–Luxor ou em um cruzeiro pelo Nilo. Não os tratar como bate-voltas independentes desde Aswan ou Luxor sem redesenhar transporte e calendário; permanecem paradas opcionais, não incluídas automaticamente.
 
 </section>
 
@@ -1497,7 +1521,19 @@ Fontes consultadas em 15/12/2026: [EgyptTravel — East Bank e West Bank](https:
 
 #### Bate-voltas e excursões desde Luxor
 
-Dendera e Abydos são alternativas em pesquisa, não incluídas no calendário-base.
+##### Dendera — Templo de Hathor
+
+**Foco:** templo bem preservado, teto pintado, capelas e criptas. Estimar cerca de 1h–1h30 por sentido por estrada, até aproximadamente 1h30 porta a porta conforme trânsito e controles.
+
+**Avaliação:** opção de meio dia longo ou dia leve. Não está incluída no calendário-base de três noites, que já reserva tempo para as margens leste e oeste. Considerar apenas substituindo uma visita local ou acrescentando uma noite, sem comprimir as atrações prioritárias.
+
+##### Abydos + Dendera
+
+**Foco:** Templo de Seti I, relevos e lista real de Abydos, combinados com o Templo de Hathor em Dendera.
+
+**Duração e avaliação:** Abydos pode exigir cerca de 2h30–3h por sentido; o circuito combinado pode chegar a 10–11 horas porta a porta. É uma excursão muito cansativa e não recomendada na versão atual de três noites em Luxor.
+
+**Condições:** só reavaliar diante de interesse arqueológico específico e após confirmar permissões, pontos de controle, horários, operação do operador e condições de segurança. Não está incluída no calendário-base.
 
 </section>
 
