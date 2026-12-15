@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.3
+**Versão:** 5.5
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -420,7 +420,9 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - Em seguida, apresentar **fichas de transporte** agrupadas por função: voos internacionais; deslocamentos entre bases; transporte local por cidade-base; excursões e deslocamentos especiais; prioridades de contratação/reconfirmação.
 - Cada ficha deve identificar claramente o trecho ou área, modalidade, situação e recomendação quando sustentada. Incluir duração e custo somente quando pesquisados; distinguir tempo embarcado de tempo porta a porta.
 - Comparar alternativas em tabela compacta apenas quando houver opções reais e relevantes. Usar critérios pertinentes ao trecho: duração total, custo, conforto, frequência, bagagem, terminais, flexibilidade e risco de conexão. Não criar comparações artificiais.
-- Para trechos com várias modalidades, preferir blocos comparativos empilhados: modalidade, duração em destaque, avaliação curta e tag discreta apenas para a opção preferencial. A recomendação deve ser justificada no próprio bloco ou em nota imediatamente abaixo.
+- Para trechos com várias modalidades, usar blocos comparativos empilhados: modalidade em destaque, duração em evidência tipográfica, avaliação curta e tag discreta apenas na alternativa preferencial. A recomendação deve ser justificada no próprio bloco ou em nota imediatamente abaixo.
+- No cabeçalho da ficha de deslocamento, manter ícone, rota e subtítulo funcional. Não repetir ali o status da modalidade quando a preferência já estiver marcada no bloco comparativo; em especial, não usar tags como “Preferencial: voo” no cabeçalho e “Preferencial” novamente na alternativa.
+- Manter alternativas em blocos visualmente neutros; reservar o tratamento suave de destaque para a opção recomendada. Não transformar os blocos em botões nem depender apenas da cor para indicar preferência.
 - Não inserir tabelas Markdown dentro de `<div class="transport-card" markdown="1">` quando o conversor não as processar corretamente. Se a tabela aparecer como texto literal (por exemplo, barras verticais), substituir por estrutura HTML semântica ou componente compartilhado; não contornar o problema com caracteres ou parágrafos corridos.
 - Transporte local deve ser organizado por cidade-base e indicar modalidades úteis, acesso às atrações, quando transfer/motorista/guia é mais prático e quais condições precisam ser confirmadas.
 - Excursões longas e deslocamentos especiais devem ter ficha própria quando afetarem o calendário, o descanso, a contratação ou a segurança. Explicitar duração, ponto de partida/retorno, inclusões e dependências operacionais.
@@ -431,3 +433,6 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - A seção deve preservar links e fontes operacionais, com indicação de que horários, preços, regras e disponibilidade precisam ser reconfirmados antes da reserva.
 - O piloto é o Egito. Validar resumo, fichas, tabelas, alertas e responsividade antes de replicar a apresentação nos demais roteiros.
 
+
+
+- **5.5 — 15/12/2026:** consolidado o padrão de comparação de transportes em blocos empilhados, com duração em destaque, preferência marcada apenas na alternativa e remoção de status redundante do cabeçalho da ficha.

@@ -1377,7 +1377,7 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
 #### 2. Deslocamentos entre cidades-base
 
 <div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h4>Cairo → Aswan</h4><span class="transport-card__subtitle">Deslocamento para o Alto Egito</span></div><span class="transport-card__status">Preferencial: voo</span></div>
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h4>Cairo → Aswan</h4><span class="transport-card__subtitle">Deslocamento para o Alto Egito</span></div></div>
   <div class="transport-options" role="list" aria-label="Alternativas de transporte entre Cairo e Aswan">
     <article class="transport-option transport-option--preferred" role="listitem">
       <div class="transport-option__top"><strong>Voo doméstico direto</strong><span class="transport-option__tag">Preferencial</span></div>
@@ -1436,7 +1436,7 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
 </div>
 
 <div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h4>Luxor → Cairo</h4><span class="transport-card__subtitle">Retorno e conexão internacional</span></div><span class="transport-card__status">Preferencial: voo</span></div>
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h4>Luxor → Cairo</h4><span class="transport-card__subtitle">Retorno e conexão internacional</span></div></div>
   <div class="transport-options" role="list" aria-label="Alternativas de transporte entre Luxor e Cairo">
     <article class="transport-option transport-option--preferred" role="listitem">
       <div class="transport-option__top"><strong>Voo doméstico direto</strong><span class="transport-option__tag">Preferencial</span></div>

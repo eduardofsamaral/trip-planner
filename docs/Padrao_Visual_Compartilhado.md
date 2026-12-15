@@ -6,7 +6,7 @@ permalink: /metodo/padrao-visual/
 
 # Padrão Visual Compartilhado — Planejador de Viagens
 
-**Versão:** 1.9  
+**Versão:** 2.0  
 **Escopo:** princípios visuais transversais para Planejamento Inteligente de Viagens, Guia de Atrações por Cidade e Guia de Gastronomia Local, tanto em uso conjunto quanto isolado.
 
 > Este documento define critérios de qualidade visual e editorial que atravessam as diferentes entregas. Não define a arquitetura de publicação do site, não prescreve HTML/CSS/Liquid e não substitui as regras específicas das Skills de planejamento, atrações, gastronomia ou apresentação editorial.
@@ -78,6 +78,7 @@ As fichas devem facilitar a compreensão e a comparação sem transformar inform
 - Para tarifas antigas ou que a fonte manda reconfirmar, não destacar o valor antigo como se fosse atual; identificar claramente seu caráter histórico.
 - Usar ícones apenas quando forem semanticamente claros e acompanhados de rótulos textuais. O significado não pode depender exclusivamente do ícone ou da cor.
 - Evitar excesso de indicadores, selos e cartões equivalentes quando não melhorarem a compreensão.
+- Não repetir a mesma informação em mais de um selo, tag ou posição visual. Cada indicador deve ter uma função distinta; quando o status já estiver identificado junto à alternativa correspondente, não o duplicar no cabeçalho do card.
 
 A sequência, os campos obrigatórios e o desenho específico das fichas de atrações, pratos e estabelecimentos pertencem às Skills especializadas correspondentes. Este padrão não impõe um modelo único de card.
 
@@ -154,6 +155,7 @@ Antes de entregar um documento, resposta ou página, verificar:
 
 ---
 
+- **2.0 — 15/12/2026:** reforçado o princípio de não redundância visual: selos e tags devem ter funções distintas e o mesmo status não deve ser repetido em diferentes posições do card.
 - **1.9 — 15/12/2026:** revisão de escopo para separar princípios visuais transversais das regras de apresentação web e das estruturas específicas de atrações e gastronomia. Removidas instruções de HTML/CSS, classes de componentes, marcadores de publicação e galeria de abertura como obrigações deste documento. Preservados os critérios de qualidade fotográfica, atribuição, acessibilidade, legibilidade, mapas e equilíbrio visual. Definida a precedência entre as Skills.
 
 - **1.2 — 14/12/2026:** documentada a implementação web compartilhada das fichas editoriais em `assets/main.scss`, com o componente responsivo `experience-card` e fallback textual para itens sem imagem validada.

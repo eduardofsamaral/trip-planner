@@ -6,7 +6,7 @@ permalink: /metodo/planejamento/
 
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.36  
+**Versão:** 1.37  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -465,6 +465,7 @@ Aplicar o [Padrão Visual Compartilhado](./Padrao_Visual_Compartilhado.md) aos p
 - Indicar “a confirmar antes da reserva/viagem” para dados sujeitos a mudança.
 - Evitar excesso de atrações por dia, descrições promocionais e conclusões sem fonte.
 - Não impor HTML, CSS, classes, cartões, fichas, mosaicos, carrosséis, galerias ou componentes de interface no Markdown. A escolha da apresentação não altera os requisitos de conteúdo e confiabilidade.
+- Para informações de transporte, registrar no conteúdo-fonte as modalidades realmente disponíveis, duração e escopo do tempo (embarcado ou porta a porta), vantagens, limitações, critérios de escolha, recomendação fundamentada e pontos a confirmar. A organização visual em blocos comparativos, o destaque tipográfico de duração e a localização de rótulos de preferência pertencem exclusivamente à Skill Editorial; não duplicar essas instruções de interface nesta Skill.
 - A pesquisa de atrações e gastronomia continua subordinada às Skills especializadas; esta Skill decide sua inclusão, prioridade e compatibilidade com o roteiro, sem definir a aparência das fichas.
 
 ## 7. Como continuar uma viagem em uma nova conversa
@@ -774,6 +775,7 @@ A Skill de planejamento continua responsável pela decisão de incluir atraçõe
 
 ---
 
+- **1.37 — 15/12/2026:** consolidada a divisão de responsabilidades para a apresentação dos transportes: esta Skill define conteúdo factual, comparação e recomendação; a Skill Editorial define os blocos visuais e evita repetição de status; o Padrão Visual Compartilhado estabelece o princípio transversal de não redundância.
 ## Histórico de versões
 - **1.35 — 14/12/2026:** criada avaliação obrigatória de visitabilidade para estrangeiros em dois níveis — país e cidade — com categorias qualitativas de autonomia, critérios práticos, tratamento de diferenças culturais/gênero, fontes e atualização; integrada à seção de segurança e à avaliação de viabilidade de todos os roteiros.
 - **1.34 — 14/12/2026:** separadas as responsabilidades de planejamento e publicação; a sequência dos blocos passa a organizar a fonte Markdown, enquanto hierarquia, navegação, abertura, galeria e componentes ficam sob a Skill Editorial. Removidas desta Skill as especificações de apresentação visual e a política operacional de imagens/links, preservando pesquisa, logística, conteúdo, integridade factual e validação dos roteiros.
