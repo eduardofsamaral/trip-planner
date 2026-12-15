@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 1.2  
+**Versão:** 1.3  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -66,6 +66,8 @@ Considerar, conforme a cidade:
 - **Transporte:** estações, linhas, frequência e horários; distância real até acessos; baldeações; acesso a aeroportos e terminais.
 - **Caminhabilidade:** calçadas, travessias, relevo, iluminação, acessibilidade e condições para caminhar com bagagem.
 - **Segurança prática:** diferenças entre ruas e horários, movimentação, iluminação, alertas oficiais e cuidados concretos. Não declarar uma região “segura” de forma absoluta.
+- **Conveniência cotidiana:** variedade e horários de restaurantes/alimentação; mercados, farmácias, lojas de conveniência e comércio; lavanderias, caixas eletrônicos, clínicas e outros serviços relevantes; acesso real a estações, ônibus, táxis e aplicativos; facilidade de resolver necessidades comuns sem organizar um deslocamento específico.
+- **Circulação a pé:** qualidade de calçadas, travessias, iluminação, movimento e facilidade de retorno à hospedagem à noite, considerando o contexto local e os horários do roteiro.
 - **Serviços:** restaurantes, mercados, farmácias e serviços úteis.
 - **Ambiente:** ruído, vida noturna, trânsito, obras, eventos e turismo intenso.
 - **Sazonalidade:** clima, enchentes, calor/frio, eventos, alta temporada e alterações de acesso.
@@ -96,7 +98,14 @@ Não classificar bairros apenas por reputação. Se segurança ou qualidade vari
 
 Apresentar, em regra, uma recomendação principal e até duas alternativas realmente distintas. Explicar por que cada uma se encaixa no roteiro, quais deslocamentos facilita ou dificulta, o que se ganha/perde e quais áreas/condições exigem atenção.
 
-A região mais central não é automaticamente a melhor. Uma área mais distante pode ser superior quando oferece conexão direta, melhor ambiente, preço total menor ou acesso mais prático aos pontos de interesse.
+A região mais central não é automaticamente a melhor. Uma área mais distante pode ser superior quando oferece conexão direta, melhor ambiente, preço total menor ou acesso mais prático aos pontos de interesse. **O acesso cotidiano a restaurantes, comércio, estações e serviços é um critério de destaque**, não um detalhe secundário: uma base que permite alimentar-se, comprar itens básicos, usar transporte e resolver necessidades comuns com facilidade pode ser preferível a outra mais próxima de uma atração isolada.
+
+Na comparação, diferenciar explicitamente:
+- **Proximidade geográfica:** distância em linha reta, útil apenas como referência inicial.
+- **Acesso real:** tempo e esforço porta a porta, a pé ou por transporte, incluindo travessias, relevo, entradas de estações, frequência, baldeações e horários.
+- **Conveniência cotidiana:** possibilidade de resolver alimentação, compras e serviços comuns sem planejar um deslocamento específico, inclusive após passeios e no retorno à noite.
+
+Não usar a presença nominal de serviços no mapa como prova de conveniência. Verificar distribuição, horários, rotas caminháveis e funcionamento prático para o período da estadia.
 
 ### 4.3 Uma única hospedagem por permanência na cidade-base
 
@@ -199,11 +208,12 @@ Comparar propriedades com a mesma entrada/saída, hóspedes, unidades e requisit
 
 Aplicar esta hierarquia, sem criar pontuação artificial:
 1. Requisitos eliminatórios: quarto e banheiro privativos, capacidade, configuração de camas e necessidades indispensáveis.
-2. Adequação do bairro e logística do roteiro, incluindo chegada, saída e deslocamentos porta a porta.
-3. Custo total da estadia e impacto do deslocamento, comparados para as mesmas datas e ocupação.
-4. Qualidade, recência e confiabilidade das avaliações.
-5. Flexibilidade e condições de cancelamento, pagamento, caução e check-in/out.
-6. Comodidades adicionais que tenham utilidade concreta para aquela estadia.
+2. Adequação territorial e conveniência cotidiana, com peso elevado: acesso real a restaurantes e alimentação, comércio, mercados, farmácias, estações/terminais e serviços úteis; caminhabilidade e facilidade de circulação/retorno à noite.
+3. Logística do roteiro, incluindo chegada, saída e deslocamentos porta a porta até atrações e terminais relevantes. Avaliar o conjunto da estadia, não a proximidade de um único ponto.
+4. Custo total da estadia e impacto dos deslocamentos, comparados para as mesmas datas e ocupação.
+5. Qualidade, recência e confiabilidade das avaliações.
+6. Flexibilidade e condições de cancelamento, pagamento, caução e check-in/out.
+7. Comodidades adicionais que tenham utilidade concreta para aquela estadia.
 
 Uma opção de menor preço não deve superar automaticamente outra que ofereça localização, privacidade, confiabilidade ou condições significativamente melhores. Explicar o compromisso quando a recomendação não for a de menor custo.
 
@@ -307,6 +317,7 @@ Para disponibilidade, usar exclusivamente os estados da seção 7.1; para preço
 
 ---
 
+- **1.3 — 15/12/2026:** elevado o acesso cotidiano a restaurantes, comércio, estações e serviços a critério de destaque na avaliação territorial e na seleção de hospedagens; explicitada a distinção entre proximidade geográfica, acesso real e conveniência cotidiana, com indicadores de caminhabilidade e serviços próximos.
 - **1.2 — 15/12/2026:** acrescentada a regra de hospedagem única por bloco contínuo de noites na mesma cidade-base; a análise territorial deve explicitar os polos cobertos e os deslocamentos exigidos pelos polos mais distantes, evitando trocas de hotel sem benefício líquido excepcional e aprovação do usuário.\n- **1.1 — 15/12/2026:** refinados os estados de disponibilidade, a ordem de seleção, a correspondência das datas com o calendário real e a reconciliação do orçamento por cidade-base.
 
 **Fim da Skill — Guia de Hospedagem por Cidade.**
