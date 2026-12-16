@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.23
+**Versão:** 5.24
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -851,3 +851,13 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 - Fichas de restaurantes distinguem site oficial, menu oficial e reservas oficiais por campos próprios; não rotular diretórios ou agregadores como canais oficiais.
 - O piloto no Egito usa fotografia licenciada do centro do Cairo no card de Downtown/Qasr el-Nil. Outras regiões permanecem sem imagem até haver fotografia pertinente com licença verificada.
 - Corrigido o SVG de esforço físico para representar pegadas; mantida a biblioteca SVG própria, sem dependência externa.
+
+
+### 5.24 — 16/12/2026: biblioteca local de ícones
+
+- A biblioteca funcional de ícones fica em `assets/icons/` e é documentada em [Design Tokens — Sistema Visual](./Design_Tokens.md), seção 7.
+- Usar os SVGs locais para duração, funcionamento, sazonalidade, ingresso, esforço físico, culinária, momento de consumo, localização, preço, avaliação, reserva, hospedagem, transporte, conveniência e compromissos.
+- Não adicionar dependência externa para iconografia enquanto a biblioteca local atender ao vocabulário necessário.
+- Preservar o mesmo desenho-base (viewBox 24 × 24, traço arredondado e cor de acento); imagens decorativas usam `alt=""` e `aria-hidden="true"` e nunca substituem o rótulo textual.
+- O esforço físico continua sendo informação contextual e não indicador obrigatório na grade fixa de atrações.
+- O piloto substitui os emojis funcionais nos cards de regiões e hospedagem por SVGs locais, sem alterar conteúdo, dados ou decisões do roteiro.
