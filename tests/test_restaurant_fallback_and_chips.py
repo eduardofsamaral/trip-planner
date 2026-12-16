@@ -8,6 +8,8 @@ def test_restaurant_card_uses_neutral_fallback_and_food_style_chips():
     assert "restaurant-placeholder.webp" in component
     assert "restaurant-card__identity" in component
     assert "restaurant-card__icon" in component
+    assert "restaurant-card__identity" in component
+    assert "restaurant-card__icon" in component
     assert 'alt="" loading="lazy" aria-hidden="true"' in component
     assert 'class="restaurant-card__chip"' in component
     assert "trip/indicator.html label=include.fact" not in component
