@@ -470,3 +470,19 @@ Os três indicadores de hospedagem usam `trip/indicator.html`. Texto à esquerda
 - O bloco `stay-card__caution` usa o painel compartilhado `.atlas-caution atlas-caution--warning`: fundo warning preenchido, borda discreta, borda lateral de ênfase e cantos arredondados.
 - Condições, restrições e verificações que possam alterar elegibilidade ou custo permanecem visíveis, nunca exclusivamente em details.
 - A mesma linguagem visual é compartilhada com os avisos gastronômicos e ressalvas de bairros, diferenciando neutralidade e severidade pelo modificador semântico.
+
+
+## 17. Contrato de fontes e severidade das pendências nos cards
+
+- Usar `official_url` somente quando a titularidade do domínio e sua relação com a propriedade estiverem verificadas. A existência de um motor de reservas externo não o torna canal oficial.
+- Usar `booking_url` somente para um fluxo de reserva operado ou explicitamente indicado pela própria propriedade/rede. Quando o vínculo não estiver comprovado, manter o endereço em `url` e identificá-lo como canal de terceiro.
+- O campo `url` deve sempre receber um `source_label` descritivo quando apontar para OTA, agregador, intermediário ou outro terceiro. Não usar rótulos genéricos como “Site” ou “Reservar”.
+- Não inferir avaliação, volume, plataforma ou data. Exibir o conjunto somente quando os dados estiverem disponíveis e rastreáveis; lacunas devem permanecer explícitas no texto de apoio.
+- A severidade do painel é semântica e independente do estado de elegibilidade:
+  - **Neutro (padrão visual base):** conferências rotineiras de tarifa, categoria, cama, taxas, cancelamento e disponibilidade, sem risco concreto identificado.
+  - **Warning:** restrição, divergência, reforma, ruído, política ambígua ou condição que possa alterar materialmente a escolha/experiência.
+  - **Critical:** impedimento ou risco grave confirmado que exija destaque imediato. Não usar para simples ausência de informação.
+- Implementar a severidade por `caution_level="warning"` ou `caution_level="critical"`; sem atributo ou com `neutral`, usar o painel neutro compartilhado `.atlas-caution`. O padrão do componente permanece warning para chamadas antigas, preservando compatibilidade até revisão explícita.
+- Informações que alterem elegibilidade, custo ou segurança continuam visíveis fora de `details`, independentemente da severidade. Details servem para contexto complementar, nunca para esconder pendências decisórias.
+
+**Versão:** 2.3 — 16/12/2026. Atualiza o contrato de fontes e semântica de severidade dos cards sem alterar os critérios de pesquisa territorial ou seleção.
