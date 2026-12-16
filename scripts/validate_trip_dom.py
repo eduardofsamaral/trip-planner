@@ -41,7 +41,7 @@ class Node:
             yield from child.walk()
 
     def text_content(self):
-        return "".join(self.parts) + "".join(child.text_content() for child in self.children)
+        return "".join(part if isinstance(part, str) else part.text_content() for part in self.parts)
 
 
 class TreeParser(HTMLParser):
@@ -53,12 +53,14 @@ class TreeParser(HTMLParser):
     def handle_starttag(self, tag, attrs):
         node = Node(tag, attrs, self.stack[-1])
         self.stack[-1].children.append(node)
+        self.stack[-1].parts.append(node)
         if tag not in VOID:
             self.stack.append(node)
 
     def handle_startendtag(self, tag, attrs):
         node = Node(tag, attrs, self.stack[-1])
         self.stack[-1].children.append(node)
+        self.stack[-1].parts.append(node)
 
     def handle_endtag(self, tag):
         for index in range(len(self.stack) - 1, 0, -1):
