@@ -295,7 +295,7 @@ Todos os controles recolhíveis das fichas gastronômicas devem exibir um sinal 
 
 ### 10.4 Imagens, créditos e responsividade
 
-- Cards de pratos usam imagem lateral quadrada com dimensões responsivas correspondentes ao CSS vigente: **160 × 160 px em desktop; 112 × 112 px em telas até 680 px; 96 × 96 px em telas até 420 px**.
+- Cards de pratos sempre preservam a área visual lateral quadrada: usar a fotografia fornecida quando disponível; sem fotografia, exibir `assets/images/food-placeholder.svg` como ilustração neutra de apoio, sem sugerir que representa o prato. O fallback é decorativo (`aria-hidden="true"`, `alt=""`), mantém o fundo suave e as mesmas dimensões responsivas da fotografia. Não exibir crédito fotográfico para a ilustração. As dimensões responsivas correspondem ao CSS vigente: **160 × 160 px em desktop; 112 × 112 px em telas até 680 px; 96 × 96 px em telas até 420 px**.
 - Manter a imagem e o resumo lado a lado enquanto houver espaço; em telas estreitas, reduzir a imagem conforme os breakpoints existentes, sem criar rolagem horizontal.
 - **Créditos da imagem do prato ficam em uma linha/bloco próprio abaixo da composição principal, alinhados à esquerda com o início do conteúdo interno do card.** Não aplicar recuo para alinhá-los ao texto ao lado da imagem, nem restringir sua largura à miniatura.
 - Crédito deve identificar autor/fonte, licença ou condição de uso e link da origem, quando disponível. Não omitir atribuição exigida pela licença.
@@ -343,3 +343,4 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 - **3.6 — 16/12/2026:** fichas de restaurantes separadas em `trip/restaurant-card.html`; `trip/food-card.html` passa a atender somente pratos e bebidas. Compartilhamento limitado à linguagem visual, sem condicionais Liquid ou árvore DOM comum.
 - **3.7 — 16/12/2026:** padronizados os títulos das subseções de restaurantes e criados blocos próprios para endereço/contato e fontes/canais, sem reutilizar classes visuais dos cards de pratos.
 - **3.8 — 16/12/2026:** definidos quatro indicadores decisórios de restaurantes — especialidade/menu, localização, funcionamento e faixa de preço — com endereço completo separado da localização resumida e classificação de preço baseada em evidências.
+- **3.9 — 16/12/2026:** definido fallback ilustrado para cards de pratos sem fotografia, preservando a composição quadrada, a paleta suave e a semântica decorativa.
