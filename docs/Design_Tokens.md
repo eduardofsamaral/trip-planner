@@ -226,3 +226,6 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 - Estado de atenção/risco: `--atlas-surface-warning`, borda warning e ênfase âmbar. Estado crítico mantém o mesmo fundo de alerta, com borda lateral mais forte.
 - O rótulo fica acima do texto; o conteúdo permanece legível, sem excesso de caixa alta. O painel deve adaptar a largura e quebrar texto em mobile.
 - A severidade depende do significado: trade-off cotidiano não é automaticamente um alerta; alergênicos, restrições e pendências que possam inviabilizar a decisão recebem destaque warning.
+
+- **2.2 — 16/12/2026:** dimensões responsivas de restaurantes ampliadas para 400 px, com proporção 13:8 e empilhamento mobile.
+- **2.3 — 16/12/2026:** fallback ilustrado WebP simplificado, de baixo contraste; cabeçalho de restaurante alinhado à hierarquia visual de hospedagem.
