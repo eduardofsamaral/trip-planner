@@ -16,6 +16,12 @@
       <span class="region-card__role">{{ role_label }}</span>
     </div>
   </header>
+  {%- if region.image -%}
+    <figure class="region-card__photo">
+      <img src="{{ region.image | escape }}" alt="{{ region.image_alt | default: region.name | escape }}" loading="lazy">
+      {%- if region.image_credit -%}<figcaption>{{ region.image_credit }}</figcaption>{%- endif -%}
+    </figure>
+  {%- endif -%}
   {%- if region.access -%}
     <div class="region-card__fact"><span class="region-card__fact-icon" aria-hidden="true">🚆</span><div><strong>Acesso e posição no roteiro</strong><p>{{ region.access | escape }}</p></div></div>
   {%- endif -%}

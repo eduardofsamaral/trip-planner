@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.21
+**Versão:** 5.22
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -109,7 +109,14 @@ A camada de publicação não pode:
 - Esta regra se aplica às fichas de atrações no corpo de `trips/*.md`. **Não altera a galeria de abertura da página da viagem**, que continua sujeita às regras da seção 2.2.
 - Ao migrar ou revisar cards existentes, preservar integralmente o conteúdo textual, prioridade, indicadores, seções temáticas e decisões do roteiro. A alteração de imagem não autoriza mudanças factuais.
 
-### 1.5 Tabelas editoriais de ingressos e custos de visita
+### 1.5 Links oficiais de ação nas fichas de atração e restaurante
+
+- A ficha de atração pode exibir um link de ação oficial opcional (`action_url` e `action_label`) junto ao resumo da visita. Usar rótulo explícito, como “Ingressos oficiais” ou “Visitação oficial”, conforme o destino real do link.
+- O link deve apontar para o canal oficial da atração ou autoridade responsável. Não usar agregadores, blogs ou páginas de terceiros com rótulo de canal oficial.
+- A ficha de restaurante pode distinguir `official_url`, `menu_url` e `booking_url`, exibindo somente os canais efetivamente verificados. Omitir campos sem fonte oficial confirmada.
+- Links de ação complementam o conteúdo detalhado e não substituem fontes, condições, preços, datas de consulta ou avisos de reconfirmação.
+
+### 1.6 Tabelas editoriais de ingressos e custos de visita
 
 - Seções de ingressos devem funcionar como instrumentos de consulta e comparação, não como fichas de atração. Manter uma tabela única quando os itens puderem ser comparados diretamente.
 - A tabela deve distinguir visualmente valores com referência publicada daqueles que ainda precisam ser reconfirmados. Não usar cor como único indicador: manter os rótulos textuais “Publicado” e “A reconfirmar”.
@@ -452,6 +459,9 @@ A tabela é uma arquitetura de referência, não uma autorização para criar to
 Bairros e hospedagens são decisões relacionadas, mas pertencem a níveis diferentes. A apresentação deve separar a recomendação territorial da avaliação de propriedades; um hotel não determina sozinho qual bairro é mais adequado.
 
 **Regiões e bairros — componente `trip/region-card.html`**
+- O card pode receber uma fotografia contextual opcional (`image`, `image_alt`, `image_credit`). Priorizar paisagem urbana, rua, praça ou vista que ajude a reconhecer o caráter da região; não usar imagem de atração isolada como substituto do bairro.
+- A imagem deve ter origem, autoria e licença verificáveis, crédito com link para a página da fonte e texto alternativo descritivo. Sem imagem adequada ou licença clara, omitir o campo; não usar imagem genérica.
+- A fotografia é complementar: não substitui nome, classificação, acesso, conveniência cotidiana nem compromissos. Manter uma única imagem por card, em proporção horizontal e apresentação responsiva.
 - Apresentar primeiro uma região recomendada, quando houver evidência suficiente, e depois alternativas realmente distintas.
 - Cada região deve ter nome, classificação textual, acesso/posição no roteiro, conveniência cotidiana e compromissos/cuidados. Omitir campos sem evidência.
 - Usar iconografia funcional e acompanhada de rótulos textuais: localização, transporte, caminhabilidade/conveniência e compromissos. Ícones nunca substituem texto nem são o único indicador de estado.
@@ -818,3 +828,12 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 - O marcador nativo do navegador deve ser ocultado para evitar duplicidade; o texto do resumo continua identificando o conteúdo.
 - Preservar semântica nativa `details/summary`, foco visível e interação por teclado. O sinal gráfico não substitui o rótulo acessível.
 - Aplicar aos componentes de atrações, pratos/bebidas e restaurantes; não alterar o conteúdo que cada toggle agrupa.
+
+
+### 5.22 — Imagens contextuais de regiões e links oficiais de ação
+
+- `region-card.html` aceita imagem contextual opcional com origem, autoria, licença e texto alternativo; não usar imagem genérica nem imagem de atração isolada para representar um bairro.
+- Fichas de atrações aceitam link de ação oficial opcional, com rótulo explícito. Omitir quando não houver canal oficial verificado.
+- Fichas de restaurantes distinguem site oficial, menu oficial e reservas oficiais por campos próprios; não rotular diretórios ou agregadores como canais oficiais.
+- O piloto no Egito usa fotografia licenciada do centro do Cairo no card de Downtown/Qasr el-Nil. Outras regiões permanecem sem imagem até haver fotografia pertinente com licença verificada.
+- Corrigido o SVG de esforço físico para representar pegadas; mantida a biblioteca SVG própria, sem dependência externa.

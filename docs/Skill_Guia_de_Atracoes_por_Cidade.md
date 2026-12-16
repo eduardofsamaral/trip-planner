@@ -331,7 +331,7 @@ Manter a distinção entre:
 - **Ingresso/custo:** preço e condições, moeda e data da consulta; diferenciar tarifa publicada de valor a reconfirmar.
 - **Esforço físico e acessibilidade:** caminhada, escadas, inclinações, terreno, exposição climática e limitações de acesso; manter nas informações complementares e destacar quando afetarem materialmente a decisão ou a viabilidade da visita.
 
-Quando disponíveis, incluir links diretos e rotulados para o **site oficial**, a página oficial de visitação e a página oficial de ingressos. Não inferir que um portal é oficial pelo nome ou aparência; validar a relação com o gestor/operador. Agregadores e revendedores devem ser rotulados como terceiros. Um link não confirma disponibilidade, compra ou reserva.
+Quando disponíveis, incluir links diretos e rotulados para o **site oficial**, a página oficial de visitação e a página oficial de ingressos. Na ficha publicada, usar `action_url` e `action_label` para um único link de ação principal; manter os demais links contextuais nas subseções quando necessário. Não inferir que um portal é oficial pelo nome ou aparência; validar a relação com o gestor/operador. Agregadores e revendedores devem ser rotulados como terceiros. Um link não confirma disponibilidade, compra ou reserva.
 
 
 

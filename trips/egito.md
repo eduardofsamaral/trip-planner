@@ -501,6 +501,8 @@ observar como as três pirâmides, os templos e a Esfinge formam um mesmo territ
   stat4_label="Ingresso"
   stat4_icon="/assets/icons/ticket.svg"
   stat4_value="EGP 700"
+  action_url="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf"
+  action_label="Consultar tabela oficial de ingressos"
   stat4_note="Adulto estrangeiro; acesso geral ao planalto. Quéops: + EGP 1.000 (opcional)"
   stat5_label="Funcionamento"
   stat5_icon="/assets/icons/clock.svg"
@@ -569,6 +571,8 @@ galerias principais, escadaria monumental, objetos de Tutancâmon conforme a con
   stat3_label="Ingresso"
   stat3_icon="/assets/icons/ticket.svg"
   stat3_value="EGP 1.830"
+  action_url="https://tickets.gem.eg/"
+  action_label="Ingressos e horários oficiais"
   stat3_note="Referência registrada desde 01/11/2026; reconfirmar no checkout oficial"
   stat4_label="Funcionamento"
   stat4_icon="/assets/icons/clock.svg"
@@ -753,7 +757,7 @@ A comparação foi refeita considerando os cinco dias de visitas, com um único 
 
 <div class="region-card-list" role="list" aria-label="Comparação de bairros e regiões">
 {% include trip/region-card.html
-  heading_level="6" name="Downtown / Qasr el-Nil / entorno de Tahrir" role="primary" icon="📍" access="Melhor equilíbrio para Museu Egípcio, centro e acesso ao metrô Sadat; ponto de partida razoável para Cairo histórico e deslocamentos rodoviários a Gizé/Saqqara." convenience="Maior densidade de restaurantes, cafés, lojas, mercados, farmácias e serviços; facilita refeições e compras a pé." tradeoff="Ruído, trânsito, calçadas irregulares e variação entre edifícios. Priorizar ruas internas próximas a Tahrir/Sadat, evitando quartos voltados a avenidas movimentadas." %}
+  heading_level="6" name="Downtown / Qasr el-Nil / entorno de Tahrir" role="primary" icon="📍" image="https://commons.wikimedia.org/wiki/Special:FilePath/Downtown_Cairo.jpg?width=1200" image_alt="Vista urbana do centro do Cairo, com edifícios e ruas de Downtown" image_credit="Foto: Mohamed abdelzaher, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Downtown_Cairo.jpg' target='_blank' rel='noopener noreferrer'>origem e licença</a>." access="Melhor equilíbrio para Museu Egípcio, centro e acesso ao metrô Sadat; ponto de partida razoável para Cairo histórico e deslocamentos rodoviários a Gizé/Saqqara." convenience="Maior densidade de restaurantes, cafés, lojas, mercados, farmácias e serviços; facilita refeições e compras a pé." tradeoff="Ruído, trânsito, calçadas irregulares e variação entre edifícios. Priorizar ruas internas próximas a Tahrir/Sadat, evitando quartos voltados a avenidas movimentadas." %}
 {% include trip/region-card.html
   heading_level="6" name="Zamalek" role="alternative" icon="🌿" access="Posição central na ilha, com acesso por pontes ao centro e ao oeste; útil para refeições e noites mais tranquilas." convenience="Boa concentração de cafés, restaurantes, mercados e comércio de bairro; caminhabilidade melhor em alguns eixos residenciais." tradeoff="Pontes e congestionamento podem alongar percursos a Cairo histórico, Gizé e Saqqara. O endereço exato e a saída da ilha importam." %}
 {% include trip/region-card.html
