@@ -972,3 +972,12 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 - A caixa do indicador mantém o tratamento visual retangular arredondado anterior à alteração: borda fina, fundo neutro suave, espaçamento interno e raio `--atlas-radius-lg`. Não usar formato cápsula (`--atlas-radius-pill`) nos indicadores de atrações, pratos, restaurantes e hospedagem.
 - A alteração tipográfica é independente: usar a tipografia funcional sem serifa aprovada para rótulos, valores e notas auxiliares, mantendo a hierarquia interna definida para cada componente.
 - Não alterar padding, cor de fundo, borda, distribuição ou estrutura dos componentes ao ajustar a tipografia, salvo necessidade responsiva comprovada.
+
+
+### 5.37 — 16/12/2026: sistema único de indicadores (vigente)
+- A estrutura visual e semântica é centralizada em `_includes/trip/indicator.html`; atrações, fatos informativos de gastronomia, restaurantes e hospedagem reutilizam esse include.
+- Rótulo, valor e nota à esquerda; ícone à direita, alinhado ao topo. Nota auxiliar abaixo do valor e alinhada à coluna textual, sem sobreposição.
+- Caixa única: fundo `--atlas-card`, borda fina `--atlas-line`, raio `--atlas-radius-lg`, padding consistente. Não usar `--atlas-soft` como fundo nem formato cápsula.
+- Rótulo, valor e nota usam `--atlas-font-body`. A variante compacta reduz densidade, sem mudar estrutura ou alinhamento.
+- Grades responsivas compartilhadas; duas colunas em telas intermediárias e uma em telas estreitas.
+- Esta regra substitui todas as orientações anteriores que determinem ícone à esquerda, fundo cinza ou implementação visual específica por componente.
