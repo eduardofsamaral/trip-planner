@@ -223,8 +223,8 @@ A ficha deve permanecer compacta e visualmente subordinada às fichas de atraç�
 
 Usar o include independente `trip/restaurant-card.html`. Não passar `type` nem reutilizar a lógica condicional de `trip/food-card.html`; cada componente possui estrutura e parâmetros próprios.
 
-- **Cabeçalho:** seguir a hierarquia dos cards de hospedagem: ícone funcional à esquerda, nome do estabelecimento em tipografia sem serifa, área/localização em linha secundária e etiqueta de evidência/estado à direita. Não usar eyebrow acima do nome. Não confundir evidência de oferta com prioridade editorial ou estado operacional.
-- **Composição principal (padrão de hospedagem):** usar uma única grade com fotografia à esquerda e coluna de conteúdo à direita. Na coluna direita, apresentar cabeçalho (ícone, nome em tipografia sem serifa, área/localização secundária e etiqueta de evidência/estado) no topo, seguido da descrição e imediatamente dos indicadores. Não manter o cabeçalho como faixa separada acima da fotografia. Sem fotografia, usar `assets/images/restaurant-placeholder.webp`, ilustração minimalista e discreta, de baixo contraste, sem sugerir identidade ou oferta real. Em telas estreitas (até 680 px), empilhar fotografia e coluna de conteúdo; a imagem ocupa 100% da largura disponível, limitada a 400 px, mantendo 13:8 (altura automática, sem distorção).
+- **Cabeçalho:** nome do estabelecimento em tipografia sem serifa, área/localização em linha secundária e etiqueta de evidência/estado à direita. Não exibir ícone decorativo à esquerda do nome. Não usar eyebrow acima do nome. Não confundir evidência de oferta com prioridade editorial ou estado operacional.
+- **Composição principal (padrão de hospedagem):** usar uma única grade com fotografia à esquerda e coluna de conteúdo à direita. Na coluna direita, apresentar cabeçalho (nome em tipografia sem serifa, área/localização secundária, canais oficiais junto à identificação e etiqueta de evidência/estado) no topo, seguido da descrição e imediatamente dos indicadores. Não manter o cabeçalho como faixa separada acima da fotografia. Sem fotografia, usar `assets/images/restaurant-placeholder.webp`, ilustração minimalista e discreta, de baixo contraste, sem sugerir identidade ou oferta real. Em telas estreitas (até 680 px), empilhar fotografia e coluna de conteúdo; a imagem ocupa 100% da largura disponível, limitada a 400 px, mantendo 13:8 (altura automática, sem distorção).
 - **Crédito:** apresentar o crédito em bloco próprio abaixo de toda a composição principal (fotografia + cabeçalho + descrição + indicadores), alinhado à esquerda e usando a largura disponível do card; não o limitar à largura da fotografia.
 - **Fatos compactos (até três, nesta ordem):** especialidade/menu; localização; faixa de preço. Omitir somente o fato sem informação sustentada. Funcionamento não é chip: apresentar como linha operacional nos detalhes ou alerta externo quando afetar a decisão. Os chips quebram em múltiplas linhas sem rolagem horizontal.
 - **Localização:** no indicador, informar bairro/região e conveniência em relação ao roteiro, não repetir o endereço postal. O endereço completo, telefone, canais oficiais e link de navegação ficam na subseção “Endereço e contato”.
@@ -247,15 +247,6 @@ Usar o include independente `trip/restaurant-card.html`. Não passar `type` nem 
 - Separar cada assunto em parágrafos Markdown reais; não condensar todo o conteúdo num único parâmetro/linha.
 - O include `trip/restaurant-card.html` mantém estrutura HTML própria, sem depender do include de pratos. Pode compartilhar apenas tokens visuais e convenções de interação (linha divisória, summary textual, foco visível e sinal +/−), sem compartilhar a árvore DOM ou condicionais Liquid.
 
-### 10.2.5 Cabeçalho de pratos e restaurantes — padrão vigente
-
-- O nome do prato/bebida e o nome do restaurante usam a mesma hierarquia de título: tipografia funcional sem serifa (`--atlas-font-body`), cor `--atlas-accent-dark`, peso 700 e entrelinha compacta. O tamanho deve acompanhar o título do restaurante, sem manter a fonte serifada ou o destaque tipográfico maior exclusivo dos pratos.
-- O título vem primeiro. A classificação culinária/eyebrow do prato fica como linha secundária abaixo do nome, com tratamento equivalente à área/localização do restaurante; não deve anteceder o título em caixa alta.
-- O cabeçalho dos pratos mantém a etiqueta editorial alinhada à direita, como no cabeçalho dos restaurantes. Não alterar os chips gastronômicos, imagem, créditos, descrição ou disclosure.
-- O cabeçalho do restaurante não exibe ícone decorativo à esquerda do nome. O nome e a área/localização ficam alinhados ao início da coluna de conteúdo, sem reservar espaço vazio para o ícone.
-- Os canais oficiais (site, menu e reservas) ficam junto à identificação do restaurante, logo abaixo do nome e da área/localização. Não os posicionar isolados abaixo da imagem/crédito. Preservar os rótulos e URLs distintos; não transformar links em ações de reserva da aplicação.
-- Manter fotografia à esquerda e conteúdo à direita no desktop; em telas estreitas, preservar a ordem semântica e empilhar a composição sem rolagem horizontal.
-
 ### 10.2.3 Formatação interna dos detalhes de restaurantes
 
 - O conteúdo expandido deve ser organizado em subseções distintas (oferta/menu, horários, preços, endereço/contato e condições), sem repetir no primeiro subtítulo o mesmo texto do resumo do toggle.
@@ -275,6 +266,15 @@ Usar o include independente `trip/restaurant-card.html`. Não passar `type` nem 
 ### 10.2.1 Sinalização dos toggles
 
 Todos os controles recolhíveis das fichas gastronômicas devem exibir um sinal visual consistente: **“+” quando fechado e “−” quando aberto**, alinhado à extremidade direita do resumo. O sinal deve ser decorativo (oculto de tecnologias assistivas); o texto do resumo nomeia a ação/conteúdo. Ocultar o marcador nativo do navegador para evitar duplicidade. Manter foco visível e interação nativa por teclado.
+
+### 10.2.5 Cabeçalho de pratos e restaurantes — padrão vigente
+
+- O nome do prato/bebida e o nome do restaurante usam a mesma hierarquia de título: tipografia funcional sem serifa (`--atlas-font-body`), cor `--atlas-accent-dark`, peso 700 e entrelinha compacta. O tamanho deve acompanhar o título do restaurante, sem manter a fonte serifada ou o destaque tipográfico maior exclusivo dos pratos.
+- O título vem primeiro. A classificação culinária/eyebrow do prato fica como linha secundária abaixo do nome, com tratamento equivalente à área/localização do restaurante; não deve anteceder o título em caixa alta.
+- O cabeçalho dos pratos mantém a etiqueta editorial alinhada à direita, como no cabeçalho dos restaurantes. Não alterar os chips gastronômicos, imagem, créditos, descrição ou disclosure.
+- O cabeçalho do restaurante não exibe ícone decorativo à esquerda do nome. O nome e a área/localização ficam alinhados ao início da coluna de conteúdo, sem reservar espaço vazio para o ícone.
+- Os canais oficiais (site, menu e reservas) ficam junto à identificação do restaurante, logo abaixo do nome e da área/localização. Não os posicionar isolados abaixo da imagem/crédito. Preservar os rótulos e URLs distintos; não transformar links em ações de reserva da aplicação.
+- Manter fotografia à esquerda e conteúdo à direita no desktop; em telas estreitas, preservar a ordem semântica e empilhar a composição sem rolagem horizontal.
 
 ### 10.3 Indicadores, ícones e etiquetas
 
