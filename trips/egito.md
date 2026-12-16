@@ -1097,6 +1097,21 @@ São mais lógicos como paradas de passagem no deslocamento Aswan–Luxor ou em 
 
 ##### Restaurantes
 
+{% capture nubian_menu %}
+**Oferta indicada, não confirmada:** fontes secundárias citam tagine núbio, tagine de frango, café da manhã núbio servido em cerâmica e sobremesa núbia com chá. Um diretório também mostra menu enviado por usuários, mas não é possível confirmar se está atualizado.
+{% endcapture %}
+{% capture nubian_hours %}
+Não há horário semanal confiável confirmado. As fontes divergem: Restaurant Guru lista 24 horas todos os dias; Open Travel Guide diz que os horários não são publicados e menciona fechamento por volta da meia-noite nos fins de semana; Tripadvisor exibe informação semanal inconsistente. Não tratar 24 horas como garantido. Confirmar diretamente antes da visita.
+{% endcapture %}
+{% capture nubian_prices %}
+Fontes secundárias indicam EGP 180–320 ou EGP 200–400 por pessoa, sem base suficiente para classificar a faixa do restaurante. Usar apenas como estimativa indicativa, não confirmada.
+{% endcapture %}
+{% capture nubian_payment %}
+Um diretório informa cartões aceitos, mas essa informação não foi confirmada pelo estabelecimento. Confirmar diretamente quais meios de pagamento são aceitos antes da visita.
+{% endcapture %}
+{% capture nubian_sources %}
+<a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan'>Restaurant Guru — horários, faixa e contato</a> · <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide — oferta e horário não publicado</a> · <a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Tripadvisor — listagem divergente</a> · <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan/menu'>Restaurant Guru — menu enviado por usuários</a>.
+{% endcapture %}
 {% include trip/restaurant-card.html
   heading_level="6"
   title="Nubian Dreams Restaurant & Café"
@@ -1111,9 +1126,14 @@ São mais lógicos como paradas de passagem no deslocamento Aswan–Luxor ou em 
   fact2_label="Localização"
   fact2_value="Ilha Elefantina · próximo à balsa pública"
   detail1_title="Oferta e menu"
-  detail1_content="**Oferta indicada, não confirmada:** fontes secundárias citam tagine núbio, tagine de frango, café da manhã núbio servido em cerâmica e sobremesa núbia com chá. Um diretório também mostra menu enviado por usuários, mas não é possível confirmar se está atualizado.\n\nFontes: <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide — pratos e dados práticos</a> · <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan/menu'>Restaurant Guru — menu enviado por usuários</a>."
-  detail2_title="Horários, preços e pagamento"
-  detail2_content="**Funcionamento:** não há horário semanal confiável confirmado. As fontes divergem: Restaurant Guru lista 24 horas todos os dias; Open Travel Guide diz que os horários não são publicados e menciona fechamento por volta da meia-noite nos fins de semana; Tripadvisor exibe informação semanal inconsistente. Não tratar 24 horas como garantido. Confirmar diretamente antes da visita.\n\n**Preço geral:** fontes secundárias indicam EGP 180–320 ou EGP 200–400 por pessoa, sem base suficiente para classificar a faixa do restaurante. Usar apenas como estimativa indicativa, não confirmada. Um diretório informa cartões aceitos, mas confirmar diretamente.\n\nFontes: <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan'>Restaurant Guru — horários, faixa e contato</a> · <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide — horário não publicado</a> · <a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Tripadvisor — listagem divergente</a>."
+  detail1_content=nubian_menu
+  detail2_title="Funcionamento"
+  detail2_content=nubian_hours
+  detail3_title="Preços"
+  detail3_content=nubian_prices
+  detail4_title="Pagamento"
+  detail4_content=nubian_payment
+  sources_content=nubian_sources
   where_title="Endereço e contato"
   where_content="Telefone listado: +20 11 1554 3346. Confirmar diretamente antes da visita. A travessia depende da balsa pública."
   links_html="<a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Consultar galeria externa</a> — não incorporada por direitos de reutilização não identificados."
@@ -1490,11 +1510,12 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 Fontes sobre a oferta: <a href='https://www.theluxorguide.com/city/luxor/articles/the-sugar-and-spice-trail-through-luxor-s-home-kitchens'>The Luxor Guide</a> · <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru</a>.
 {% endcapture %}
 {% capture sofra_hours %}
-**Funcionamento:** abertura indicada diariamente às 11h. Tripadvisor e Waze listam fechamento à meia-noite; outra listagem local indica 23h. Considerar o fechamento variável entre 23h e 00h, sem confirmação direta. Ligar antes de ir.
+Abertura indicada diariamente às 11h. Tripadvisor e Waze listam fechamento à meia-noite; outra listagem local indica 23h. Considerar o fechamento variável entre 23h e 00h, sem confirmação direta. Ligar antes de ir.
 
-**Preço geral:** Restaurant Guru lista EGP 200–600 por pessoa e outra fonte estima EGP 300–600; dados secundários sem base suficiente para classificar a faixa do restaurante. Pagamento e acessibilidade precisam de confirmação direta.
-
-Fontes: <a href='https://www.tripadvisor.com/Restaurant_Review-g294205-d1223558-Reviews-Sofra_Restaurant_Cafe-Luxor_Nile_River_Valley.html'>Tripadvisor — horários listados</a> · <a href='https://www.waze.com/live-map/directions/eg/luxor-governorate/sofra-restaurant-and-cafe?to=place.ChIJWWnJ58wVSRQRCeDEsneqVas'>Waze — horário e telefone</a> · <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — faixa de preços</a> · <a href='https://www.bookingmentor.com/sofra-restaurant-cafe'>BookingMentor — relato de menu e preços</a>.
+Fontes: <a href='https://www.tripadvisor.com/Restaurant_Review-g294205-d1223558-Reviews-Sofra_Restaurant_Cafe-Luxor_Nile_River_Valley.html'>Tripadvisor — horários listados</a> · <a href='https://www.waze.com/live-map/directions/eg/luxor-governorate/sofra-restaurant-and-cafe?to=place.ChIJWWnJ58wVSRQRCeDEsneqVas'>Waze — horário e telefone</a>.
+{% endcapture %}
+{% capture sofra_payment %}
+Meios de pagamento e acessibilidade não foram confirmados nas fontes consultadas. Confirmar diretamente com o estabelecimento antes da visita.
 {% endcapture %}
 {% capture sofra_prices %}
 Restaurant Guru lista faixa geral de EGP 200–600 por pessoa; outra fonte estima EGP 300–600. Usar apenas como referência secundária, não como orçamento confirmado. Pagamento e acessibilidade precisam de confirmação direta.
@@ -1526,8 +1547,12 @@ Fontes: <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — fai
   fact2_value="Centro de Luxor · El Manshiya"
   detail1_title="Oferta e menu"
   detail1_content=sofra_menu
-  detail2_title="Funcionamento, preços e pagamento"
+  detail2_title="Funcionamento"
   detail2_content=sofra_hours
+  detail3_title="Preços"
+  detail3_content=sofra_prices
+  detail4_title="Pagamento"
+  detail4_content=sofra_payment
   contact_title="Endereço e contato"
   contact_content=sofra_contact
   sources_content=sofra_sources
