@@ -197,3 +197,9 @@ Antes de entregar um documento, resposta ou página, verificar:
 - Os links da propriedade e canais consultados ficam junto à identidade do estabelecimento, logo abaixo do nome e localização, seguindo o padrão dos restaurantes.
 - Subtópicos informativos independentes podem usar `details/summary` com resumo visível e conteúdo recolhível. Nos cards de hospedagem, aplicar a “Preço e datas” e “Quarto e privacidade”.
 - Ressalvas que afetem elegibilidade, custo, segurança ou experiência permanecem expostas; o disclosure não substitui avisos decisórios.
+
+
+### Ícones de subseções por contexto
+- Restaurantes, comidas/bebidas e atrações têm vocabulários próprios de ícones, escolhidos de acordo com o assunto de cada subseção.
+- Não repetir ícones dentro de um mesmo card/contexto; a repetição entre contextos diferentes é permitida quando semanticamente adequada.
+- Manter tamanho de 18px, alinhamento à esquerda do título e espaçamento de 0,5rem. Os ícones são decorativos; texto e acessibilidade permanecem no título.
