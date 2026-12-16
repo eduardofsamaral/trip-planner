@@ -948,3 +948,13 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 - Rótulos e valores dos indicadores usam exclusivamente `--atlas-font-body` e tamanhos da escala funcional. `--atlas-font-display` fica restrita a títulos editoriais e nomes de cards.
 - Valores longos devem quebrar linha dentro da pílula (`overflow-wrap: anywhere`); nunca sobrepor rótulos ou indicadores vizinhos.
 - Em desktop, distribuir as pílulas em grade ou flex com largura mínima segura; em mobile, empilhar quando necessário. Não usar uma faixa contínua dividida por linhas verticais como substituta das pílulas.
+
+
+### 5.33 — 16/12/2026: consolidação transversal dos indicadores
+
+- Padrão compartilhado para atrações, pratos, restaurantes e hospedagem: pílulas independentes, fundo neutro suave, borda fina, raio completo e ícone funcional à esquerda.
+- O rótulo permanece explícito e subordinado; o valor é a informação de maior ênfase dentro da pílula. Rótulos e valores usam `--atlas-font-body` e tokens de tamanho funcional, nunca `--atlas-font-display`.
+- Quando houver nota/texto auxiliar, mantê-lo abaixo do valor, alinhado à coluna textual (rótulo/valor), não diretamente sob o ícone. Usar corpo menor e `--atlas-muted`. O ícone continua à esquerda do conjunto.
+- Valores e notas longos quebram dentro da própria pílula. A grade se adapta a duas/uma colunas ou empilha em mobile, sem sobreposição ou rolagem horizontal.
+- Não forçar nota auxiliar em indicadores que não precisem de contexto; não inventar ícones, rótulos ou dados ausentes.
+- As estruturas HTML e os contratos dos componentes permanecem independentes. Compartilham-se tokens e princípios, não DOM, classes ou lógica Liquid.
