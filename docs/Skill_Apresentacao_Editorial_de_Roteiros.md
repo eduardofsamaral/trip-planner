@@ -891,3 +891,10 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 - Preservar tamanhos fluidos (`clamp()`) e medidas específicas de componentes quando representarem uma hierarquia própria, sem forçá-los a um token aproximado.
 - Usar `--atlas-line-height-tight` para títulos e valores destacados com entrelinha compacta; manter `--atlas-line-height-body` como referência global de leitura.
 - A adoção dos tokens deve preservar os valores computados e não pode alterar a hierarquia visual ou o comportamento responsivo.
+
+
+## Clareza dos indicadores de momento de consumo
+- Para indicar **momento/tipo de refeição** em cards gastronômicos, utilizar o ícone simples de relógio (`assets/icons/clock.svg`).
+- Não utilizar relógio combinado com talheres: a composição pode ser interpretada como cronômetro ou utensílio, e não comunica claramente o momento de consumo.
+- Reservar `utensils.svg` para especialidade culinária/alimentação.
+- Não confundir momento de consumo com horário de funcionamento do estabelecimento; esses indicadores devem ter rótulos e ícones próprios.
