@@ -10,7 +10,7 @@
 <article class="stay-card stay-card--{{ priority | escape }}">
   <header class="stay-card__header">
     <div class="stay-card__identity">
-      <span class="stay-card__icon" aria-hidden="true">🏨</span>
+      <span class="stay-card__icon" aria-hidden="true"><img src="{{ '/assets/icons/bed.svg' | relative_url }}" alt=""></span>
       <div>
         <h5 class="stay-card__title">{{ stay.name | escape }}</h5>
         {%- if stay.area -%}<p class="stay-card__area">{{ stay.area | escape }}</p>{%- endif -%}
