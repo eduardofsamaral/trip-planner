@@ -1,0 +1,128 @@
+---
+layout: page
+title: "Design Tokens — Sistema Visual"
+permalink: /metodo/design-tokens/
+---
+
+# Design Tokens — Sistema Visual do Site
+
+**Versão:** 1.0  
+**Fonte de implementação:** `assets/main.scss`, bloco `:root`.  
+**Escopo:** tokens semânticos para a interface publicada. Não define a estrutura HTML nem o layout de componentes.
+
+## 1. Princípios
+
+- Tokens representam intenção visual e são compartilhados entre componentes independentes.
+- Componentes mantêm HTML, classes estruturais, condicionais Liquid e regras de layout próprios.
+- Antes de criar um valor novo, verificar se um token existente atende ao mesmo propósito.
+- Não reutilizar classes de um componente em outro para obter semelhança visual.
+- Não substituir valores distintos por um token genérico quando isso reduzir contraste, hierarquia ou significado.
+- Breakpoints ficam documentados nesta página e aplicados diretamente em media queries; custom properties não são válidas como valores de breakpoint em `@media`.
+
+## 2. Catálogo de tokens
+
+### Compatibilidade e identidade existente
+
+| Token | Valor atual | Intenção |
+|---|---|---|
+| `--atlas-ink` | `#24312f` | Texto principal |
+| `--atlas-muted` | `#65736f` | Texto secundário |
+| `--atlas-paper` | `#f7f6f2` | Fundo geral |
+| `--atlas-card` | `#fffefa` | Superfície de cards |
+| `--atlas-line` | `#e5e2d9` | Borda/divisor discreto |
+| `--atlas-accent` | `#37685b` | Acento principal |
+| `--atlas-accent-dark` | `#244b42` | Acento com maior contraste |
+| `--atlas-sand` | `#e9e1d1` | Superfície temática quente |
+| `--atlas-radius` | `18px` | Raio legado de cards |
+
+### Tipografia
+
+| Token | Intenção |
+|---|---|
+| `--atlas-font-body` | Família sem serifa para texto e interface |
+| `--atlas-font-display` | Família serifada para títulos editoriais |
+| `--atlas-font-size-xs/sm/md/lg` | Escala compacta de texto |
+| `--atlas-line-height-tight` | Entrelinha de títulos |
+| `--atlas-line-height-body` | Entrelinha de leitura |
+
+### Cor semântica e estados
+
+| Token | Intenção |
+|---|---|
+| `--atlas-soft` | Superfície suave neutra |
+| `--atlas-text-on-soft` | Texto legível sobre superfície suave |
+| `--atlas-border-strong` | Borda de estado informativo/destaque |
+| `--atlas-border-neutral` | Borda de estado neutro |
+| `--atlas-surface-neutral` / `--atlas-text-neutral` | Estado neutro |
+| `--atlas-surface-info` / `--atlas-text-info` | Estado informativo |
+| `--atlas-surface-success` / `--atlas-text-success` | Estado positivo |
+| `--atlas-surface-warning` / `--atlas-text-warning` | Aviso |
+| `--atlas-border-warning` / `--atlas-text-warning-strong` | Borda e ênfase de aviso |
+
+### Espaçamento
+
+| Token | Valor | Uso típico |
+|---|---:|---|
+| `--atlas-space-2xs` | `.2rem` | Microgap |
+| `--atlas-space-xs` | `.35rem` | Espaço compacto |
+| `--atlas-space-sm` | `.55rem` | Separação curta |
+| `--atlas-space-md` | `.75rem` | Padding/gap médio |
+| `--atlas-space-lg` | `1rem` | Espaço padrão |
+| `--atlas-space-xl` | `1.25rem` | Separação ampla |
+
+### Forma, elevação e interação
+
+| Token | Intenção |
+|---|---|
+| `--atlas-radius-sm/md/lg/pill` | Raios semânticos |
+| `--atlas-border-width` | Espessura padrão de borda |
+| `--atlas-shadow-card` | Elevação discreta de card |
+| `--atlas-focus-width` | Espessura do contorno de foco |
+| `--atlas-focus-offset` | Distância do contorno |
+| `--atlas-focus-color` | Cor de foco visível |
+| `--atlas-motion-fast` | Duração curta de transição |
+
+## 3. Breakpoints de referência
+
+Os breakpoints abaixo preservam os pontos já usados na folha de estilos; não devem ser alterados nesta prova de conceito:
+
+- `900px`: grades que precisam reduzir colunas em tablet.
+- `720px`: composição principal de cards e galerias.
+- `680px`: conteúdo compacto e cards gastronômicos.
+- `520px`: ajustes estreitos de linha do tempo.
+- `480px` e `420px`: ajustes finos para telas pequenas.
+
+Usar o breakpoint mais próximo da necessidade real do componente. Não criar media query redundante ou quase coincidente sem evidência visual.
+
+## 4. Regras para adicionar tokens
+
+1. Identificar a intenção visual e procurar um token existente com a mesma função.
+2. Se não existir, escolher nome semântico independente de componente e categoria coerente.
+3. Verificar contraste, tema, estados e uso em telas estreitas.
+4. Registrar nome, valor, finalidade e exemplos neste catálogo.
+5. Atualizar a implementação em `:root` e migrar os consumidores relevantes na mesma PR.
+6. Não criar token para um valor isolado que seja uma decisão estrutural/local (por exemplo, largura específica de uma imagem ou proporção exclusiva de um card).
+
+## 5. Propriedade dos componentes
+
+- Cada componente possui seu próprio HTML, classes estruturais, condicionais Liquid e regras de layout.
+- Componentes podem consumir os mesmos tokens e convenções de interação.
+- Não compartilhar classes estruturais, seletores de descendência ou árvores DOM apenas porque os componentes têm aparência semelhante.
+- Se duas bases visuais precisarem ser idênticas, declarar os estilos em cada componente e compartilhar apenas os valores via tokens.
+- Alterar o layout de um componente não pode modificar outro componente incidentalmente.
+
+## 6. Acessibilidade e responsividade
+
+- Foco visível e contraste adequado são requisitos, não decoração opcional.
+- Estado, prioridade e confirmação devem ter rótulos textuais; cor e ícone são complementares.
+- Disclosure deve manter semântica nativa, foco visível e indicador compreensível de aberto/fechado.
+- Em telas estreitas, conteúdo deve reordenar sem perda de hierarquia ou rolagem horizontal do documento.
+- Não reduzir texto, ocultar alertas ou cortar conteúdo para fazer o componente caber.
+
+## 7. Prova de conceito
+
+`food-card` e `restaurant-card` são os primeiros componentes migrados. Seus layouts e classes permanecem independentes; tokens comuns tratam tipografia, cor, borda, raio, espaçamento, estados e foco. A migração dos demais componentes depende de auditoria própria e não é automática.
+
+---
+
+- **1.0 — 16/12/2026:** catálogo inicial de tokens semânticos e governança; prova de conceito com pratos e restaurantes.
