@@ -352,10 +352,10 @@ O padrão compartilhado de indicadores e títulos de detalhamento aplica-se igua
 - Validar em desktop e mobile com restaurante com foto e sem foto, dois/três indicadores e conteúdo prático extenso. O Egito é o piloto; não propagar automaticamente a outros roteiros.
 
 
-## 18. Lista gastronômica compacta para pratos e bebidas (2.6)
+## 18. Cards gastronômicos compactos para pratos e bebidas (2.7)
 
-- Apresentar pratos e bebidas em lista contínua, não em grandes cards independentes. Cada item usa separador horizontal sutil, sem sombra, fundo elevado ou borda envolvente.
-- Compor cada item em duas áreas: imagem quadrada pequena à esquerda e conteúdo à direita. O nome mantém tipografia editorial; a descrição é curta e usa cor/tamanho secundários.
+- Apresentar cada prato ou bebida em seu próprio card compacto, com fundo claro, borda sutil, cantos arredondados e espaçamento interno. Não usar lista contínua sem contêiner individual.
+- Compor o topo de cada card em duas áreas: imagem quadrada lateral e conteúdo à direita. Nome, etiqueta de prioridade, descrição e características ficam agrupados na coluna de conteúdo.
 - Manter a fotografia consistente entre itens, com proporção 1:1, cantos arredondados e dimensões responsivas. A legenda de autoria/licença permanece acessível junto à imagem, em escala reduzida, sem ser removida.
 - Converter os indicadores de prato em etiquetas compactas e fluidas, com rótulo e valor juntos. Não exibir caixas de indicadores, ícones grandes ou três colunas para pratos/bebidas.
 - Tags editoriais como “Imperdível” permanecem secundárias, usando a paleta e a geometria já definidas; não transformar toda característica alimentar em selo de prioridade.
@@ -371,3 +371,12 @@ O padrão compartilhado de indicadores e títulos de detalhamento aplica-se igua
 - A legenda de autoria/licença da imagem deve ficar fora da coluna estreita da fotografia e ocupar a largura da linha de conteúdo, alinhada ao início da descrição.
 - Nunca restringir créditos longos à largura da miniatura: isso cria colunas excessivamente altas e desequilibra a lista.
 - A área expansível de detalhes deve começar após a legenda, alinhada ao mesmo eixo do texto principal.
+
+
+### Refinamento da composição do card (2.7)
+
+- O nome do prato deve ficar na coluna de conteúdo, ao lado da imagem, não isolado em cabeçalho acima da fotografia.
+- A imagem e o resumo formam o primeiro bloco horizontal. A imagem deve ter dimensão suficiente para leitura visual (referência desktop aproximada de 120–140 px), reduzida responsivamente em mobile.
+- Separar o conteúdo complementar por uma divisória interna: composição/ingredientes, experiência, onde experimentar, fontes e alertas ficam na área expansível abaixo do resumo.
+- O crédito da imagem não deve ficar confinado à largura da miniatura; alinhar abaixo do conjunto, com largura legível e sem criar uma coluna vertical excessiva.
+- O card deve ser visualmente identificável como unidade individual, mas permanecer mais leve que uma ficha de atração: sem sombra pronunciada, sem grandes indicadores em caixas e sem excesso de padding.
