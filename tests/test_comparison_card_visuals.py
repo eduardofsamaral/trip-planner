@@ -96,7 +96,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn(".food-card__facts > .food-card__chip", SCSS)
 
     def test_indicator_grids_share_responsive_columns(self):
-        shared_grid = r"\.experience-card__stats, \.food-card__facts, \.restaurant-card--compact \.restaurant-card__facts, \.stay-card__indicators\s*\{[^}]*display:\s*grid"
+        shared_grid = r"\.experience-card__stats, \.food-card__facts, (?:\.food-card--dish \.food-card__facts, )?\.restaurant-card--compact \.restaurant-card__facts, \.stay-card__indicators\s*\{[^}]*display:\s*grid"
         self.assertRegex(SCSS, shared_grid)
         self.assertIn("grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr))", SCSS)
         self.assertIn("@media (max-width: 720px)", SCSS)
