@@ -237,7 +237,7 @@ Usar o include independente `trip/restaurant-card.html`. Não passar `type` nem 
 - **Localização:** no indicador, informar bairro/região e conveniência em relação ao roteiro, não repetir o endereço postal. O endereço completo, telefone, canais oficiais e link de navegação ficam na subseção “Endereço e contato”.
 - **Funcionamento:** informar dias e horários de operação quando publicados. Em caso de divergência ou falta de confirmação, usar “Horário divergente”, “Não confirmado” ou “Não encontrado”; não inventar horários nem esconder alertas que afetem a decisão de visita.
 - **Faixa de preço:** apresentar classificação comparável, sem exigir preço exato: econômico (um cifrão), moderado (dois), elevado (três) e premium (quatro). Aplicar escala relativa ao mercado local e de modo consistente entre os estabelecimentos comparados. Exigir evidência suficiente em cardápios, preços publicados ou fontes confiáveis; não inferir a faixa a partir de um único prato. Quando não houver base, usar “Não identificado”. Valores específicos, moeda, base de comparação, data e fonte, quando disponíveis, permanecem nos detalhes.
-- **Tratamento visual:** usar caixas independentes de cantos arredondados com fundo neutro suave, borda fina e cantos arredondados. Ícone funcional à esquerda; rótulo subordinado e valor em destaque, preservando a tipografia própria do card.
+- **Tratamento visual dos indicadores:** reutilizar `trip/indicator.html`, com rótulo, valor e nota auxiliar na coluna textual à esquerda; ícone funcional de 24 × 24 px à direita, alinhado ao topo. Usar fundo `--atlas-card`, borda `--atlas-line`, raio `--atlas-radius-lg` e tipografia `--atlas-font-body`. Fatos compactos podem usar `variant="compact"`, que reduz apenas a densidade. Chips decorativos de metadados permanecem elementos distintos e não devem ser convertidos em indicadores.
 - **Toggle único:** reunir detalhes de menu, preços, horários, pagamento, reservas, acessibilidade, endereço complementar e fontes em um único `<details>` inicialmente fechado, com o resumo “Menu e informações práticas”. Não criar toggles independentes para cada tópico.
 - **Alertas:** estado operacional incerto, restrições importantes e ressalvas que afetem a decisão de visitar permanecem visíveis fora do toggle, em indicador ou aviso próprio. Não esconder exclusivamente nos detalhes.
 - **Conteúdo:** preservar as distinções entre menu oficial confirmado, oferta indicada por fontes secundárias e especialidade associada. Indicar moeda, data e natureza do preço; não tratar agregadores como menu oficial. A classificação de faixa de preço deve ser rastreável às evidências e comparável dentro do mercado local.
@@ -265,7 +265,7 @@ Usar o include independente `trip/restaurant-card.html`. Não passar `type` nem 
 
 ### 10.2.2 Indicadores e toggle no padrão compartilhado
 
-- Os indicadores de restaurantes usam caixas independentes de cantos arredondados, com ícone funcional à esquerda, rótulo visível e valor abaixo do rótulo. Manter fundo neutro suave, borda fina e cantos arredondados, em grade responsiva. O bloco deve manter sua estrutura e densidade mesmo quando o restaurante não tiver fotografia.
+- Os indicadores de restaurantes reutilizam `trip/indicator.html`: rótulo, valor e nota à esquerda; ícone à direita; fundo `--atlas-card`, borda `--atlas-line` e raio `--atlas-radius-lg`. O bloco mantém sua estrutura mesmo quando o restaurante não tiver fotografia.
 - Manter os rótulos explícitos nos próprios blocos; se faltar um ícone específico, preservar o espaço e a hierarquia semântica sem inventar pictograma.
 - O toggle “Menu e informações práticas” deve seguir exatamente a linguagem visual de “Ingredientes, experiência e onde encontrar”: texto simples sobre uma linha superior divisória, sem fundo preenchido, borda em volta, padding de botão ou aparência de tag. Preservar o sinal “+” fechado e “−” aberto à direita.
 - A interação continua sendo um único disclosure nativo, inicialmente fechado; somente a apresentação visual é compartilhada. O conteúdo próprio de restaurante permanece inalterado.
@@ -277,14 +277,13 @@ Todos os controles recolhíveis das fichas gastronômicas devem exibir um sinal 
 ### 10.3 Indicadores, ícones e etiquetas
 
 **Pratos e bebidas**
-- Apresentar os indicadores como chips compactos, sem rótulos visíveis redundantes: ícone à esquerda e valor textual ao lado.
-- O nome semântico do indicador deve permanecer acessível por `aria-label` e `title`, no formato “rótulo: valor”.
-- Se não houver ícone disponível, mostrar o rótulo textual antes do valor. Nunca deixar um indicador sem significado acessível.
-- Quando houver texto auxiliar, manter o ícone à esquerda do conjunto rótulo/valor; o texto auxiliar fica abaixo do valor, alinhado à coluna textual, em corpo menor e cor muted.
-- Reutilizar os SVGs existentes e seus caminhos definidos no projeto; não criar nomes de arquivo ou referências de ícone por suposição.
+- Os fatos curtos dos cards de pratos são chips decorativos de metadados, não indicadores decisórios: preservar ícone de 16 × 16 px à esquerda, texto em linha, formato de cápsula, borda suave e fundo `--atlas-soft`.
+- Não usar `trip/indicator.html` nos chips de pratos e bebidas; não deslocar o ícone para a direita nem aplicar fundo `--atlas-card`.
+- Usar até três chips por prato, somente para fatos úteis e fundamentados (por exemplo, momento de consumo, categoria culinária ou característica marcante). Não inventar dados.
+- O nome semântico do chip deve permanecer acessível por `aria-label` e `title`, no formato “rótulo: valor”. Reutilizar SVGs existentes; não inventar referências de ícone.
 
 **Restaurantes**
-- Preservar rótulos visíveis, ícones à esquerda e valores abaixo, conforme a estrutura da variante atual. A pílula padroniza a caixa, não a tipografia.
+- Preservar rótulo, valor e nota na estrutura compartilhada; a variante compacta altera apenas densidade, nunca posição do ícone ou ordem textual.
 - Omitir indicadores sem dados; não preencher lacunas com suposições.
 
 **Etiquetas**
@@ -345,3 +344,11 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 - **3.7 — 16/12/2026:** padronizados os títulos das subseções de restaurantes e criados blocos próprios para endereço/contato e fontes/canais, sem reutilizar classes visuais dos cards de pratos.
 - **3.8 — 16/12/2026:** definidos quatro indicadores decisórios de restaurantes — especialidade/menu, localização, funcionamento e faixa de preço — com endereço completo separado da localização resumida e classificação de preço baseada em evidências.
 - **3.9 — 16/12/2026:** definido fallback ilustrado para cards de pratos sem fotografia, preservando a composição quadrada, a paleta suave e a semântica decorativa.
+
+
+### Indicadores e chips gastronômicos — contratos visuais vigentes
+**Restaurantes:** os indicadores informativos dos cards de restaurantes usam `trip/indicator.html`: texto à esquerda, ícone à direita, nota abaixo do valor, fundo `--atlas-card`, borda `--atlas-line` e raio `--atlas-radius-lg`. Aplicar os quatro fatos decisórios quando houver dados sustentados: especialidade/menu, localização resumida, funcionamento e faixa de preço; não inventar valores ausentes.
+
+**Pratos e bebidas:** os fatos curtos dos cards de pratos permanecem chips decorativos, não indicadores decisórios. Preservar o padrão aprovado da imagem: ícone de 16 × 16 px à esquerda, texto em linha, cápsula com fundo `--atlas-soft` e borda suave. Usar até três chips, apenas para fatos úteis e fundamentados (por exemplo, momento de consumo, categoria culinária ou característica marcante). Não usar `trip/indicator.html`, não deslocar o ícone para a direita e não aplicar o fundo `--atlas-card` nesses chips.
+
+**Exceção explícita — cards de pratos e bebidas:** manter integralmente os chips gastronômicos existentes, conforme o padrão visual aprovado: ícone à esquerda, texto em linha, formato de cápsula e fundo `--atlas-soft`. Não migrar esses chips para `trip/indicator.html`, nem aplicar a eles o padrão visual dos indicadores de restaurantes, atrações ou hospedagem.

@@ -178,21 +178,21 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 - Componentes equivalentes devem respeitar a mesma distinção: títulos principais em `accent-dark`; títulos de detalhamento em `muted`.
 
 
-## 9. Padrão dos caixas arredondadas de indicadores
+## 9. Base visual compartilhada dos indicadores
 
-- Cada indicador é uma caixa visual independente com fundo neutro suave, borda fina e raio `--atlas-radius-lg`.
-- Ícone funcional fica à esquerda; rótulo e valor seguem a hierarquia tipográfica própria de cada componente.
-- A forma de pílula padroniza somente a caixa, não a família, o tamanho ou o peso das fontes.
-- Grades flexíveis quebram em telas menores; textos longos quebram dentro do próprio indicador sem sobrepor os vizinhos.
+- Usar exclusivamente `_includes/trip/indicator.html` para indicadores informativos.
+- Texto à esquerda; ícone à direita, alinhado ao topo; nota auxiliar abaixo do valor, alinhada à coluna textual.
+- Fundo `--atlas-card`, borda `--atlas-line`, raio `--atlas-radius-lg` e fonte funcional `--atlas-font-body`.
+- Grades responsivas compartilhadas; textos longos quebram dentro do próprio indicador sem sobrepor vizinhos.
 - **1.6 — 16/12/2026:** restauração do padrão visual das caixas de indicadores.
 
 
-## 10. Hierarquia interna das pílulas de indicadores
+## 10. Hierarquia interna dos indicadores
 
-- Ícone funcional à esquerda do conjunto textual, com alinhamento ao início do rótulo.
-- Rótulo e valor preservam família, tamanho e peso tipográfico definidos para o componente correspondente.
+- O include compartilhado organiza rótulo, valor e nota na coluna textual à esquerda e o ícone na coluna direita.
+- Rótulo, valor e nota usam `--atlas-font-body`; valor recebe maior peso e contraste.
 - Nota auxiliar opcional abaixo do valor, alinhada à coluna textual e em tamanho menor/cor `--atlas-muted`; não a alinhar sob o ícone.
-- Não impor uma família tipográfica única aos indicadores.
+- A variante compacta altera apenas padding e escala do valor; não altera estrutura, ordem ou posição do ícone.
 - **1.7 — 16/12/2026:** hierarquia consolidada para indicadores com e sem texto auxiliar.
 
 
@@ -202,6 +202,14 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 ## 11. Caixa visual dos indicadores — correção de referência
 
 - A forma é retangular com cantos arredondados (`--atlas-radius-lg`), não cápsula (`--atlas-radius-pill`).
-- Preservar a borda fina, o fundo neutro suave, o padding e a distribuição próprios de cada componente.
+- Preservar a borda fina, o fundo `--atlas-card`, o padding uniforme e a distribuição responsiva compartilhada.
 - A mudança aprovada de tipografia não autoriza alterar fundo, borda, raio, padding ou estrutura.
 - Rótulos, valores e notas usam a tipografia funcional sem serifa aprovada; a hierarquia de tamanho e peso continua específica por componente.
+
+
+## Sistema único de indicadores — vigente
+- Estrutura única: `_includes/trip/indicator.html`; classes `.atlas-indicator*`.
+- Texto (rótulo, valor e nota) à esquerda; ícone à direita, alinhado ao topo. A nota fica abaixo do valor, alinhada à coluna textual.
+- Fundo `--atlas-card`, borda `--atlas-line`, raio `--atlas-radius-lg`, padding uniforme e fonte funcional `--atlas-font-body`.
+- A variante `compact` reduz densidade sem alterar a estrutura ou a posição do ícone. Chips decorativos de metadados de pratos não são indicadores decisórios.
+- Grades de atrações, indicadores de restaurantes e indicadores de hospedagem usam o mesmo componente e comportamento responsivo. **Os fatos de pratos e bebidas não entram nessa grade:** permanecem como chips decorativos próprios do `food-card`, com ícone à esquerda, texto em linha, formato de cápsula e fundo `--atlas-soft`. Não aplicar `.atlas-indicator` nem `trip/indicator.html` aos chips gastronômicos.

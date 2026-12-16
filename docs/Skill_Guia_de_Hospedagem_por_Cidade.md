@@ -332,8 +332,8 @@ Contrato do componente `trip/stay-card.html`:
 - **Quarto e privacidade:** informar apenas o que a fonte confirma; caso contrário, “a confirmar”.
 - **Condições:** lacunas relevantes como impostos, taxas, ar-condicionado, cama, cancelamento, disponibilidade, avaliações e acesso.
 - **Fonte:** link direto para a propriedade ou fonte específica usada.
-- **Indicadores:** três caixas independentes de cantos arredondados na ordem preço, localização e acomodação, com ícone à esquerda, rótulo subordinado e valor em destaque. Fundo neutro suave, borda fina e cantos arredondados; preservar a tipografia própria do card. Valores não confirmados devem ser identificados no próprio indicador.
-- Se um indicador precisar de texto auxiliar, mantê-lo abaixo do valor e alinhado à coluna textual; o ícone continua à esquerda do conjunto, sem ocupar a linha do texto auxiliar.
+- **Indicadores:** três caixas compartilhadas (`trip/indicator.html`) na ordem preço, localização e acomodação. Rótulo, valor e nota à esquerda; ícone à direita. Fundo `--atlas-card`, borda `--atlas-line`, raio `--atlas-radius-lg` e fonte `--atlas-font-body`. Valores não confirmados devem ser identificados no próprio indicador.
+- Texto auxiliar, quando houver, fica abaixo do valor e alinhado à coluna textual; o ícone fica à direita, alinhado ao topo.
 
 **Os dois eixos não podem ser confundidos:** prioridade de pesquisa não significa elegibilidade; cotação observada não significa tarifa final validada; elegível não significa selecionada; selecionada não significa reservada.
 
@@ -459,3 +459,7 @@ Quando houver dados, organizar o card nesta ordem: **Nome e região → priorida
 - Separar links para “Site oficial” e “Reservas oficiais”. Plataformas de terceiros devem ser identificadas pelo nome ou como canal de terceiros, nunca apresentadas como página oficial da propriedade.
 - O card deve facilitar leitura rápida sem apagar compromissos, limitações, divergências ou pendências relevantes.
 
+
+
+### Indicadores — contrato visual vigente
+Os três indicadores de hospedagem usam `trip/indicator.html`. Texto à esquerda, ícone à direita, nota opcional abaixo do valor; fundo `--atlas-card`, borda `--atlas-line`, raio `--atlas-radius-lg` e fonte `--atlas-font-body`. Esta regra substitui orientações anteriores.

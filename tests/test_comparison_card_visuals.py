@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SCSS = (ROOT / "assets" / "main.scss").read_text(encoding="utf-8")
 STAY = (ROOT / "_includes" / "trip" / "stay-card.html").read_text(encoding="utf-8")
 REGION = (ROOT / "_includes" / "trip" / "region-card.html").read_text(encoding="utf-8")
-RESTAURANT = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
+INDICATOR = (ROOT / "_includes" / "trip" / "indicator.html").read_text(encoding="utf-8")
 
 
 class ComparisonCardVisualTests(unittest.TestCase):
@@ -39,60 +39,79 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn("height: 185px", SCSS)
         self.assertIn("@media (max-width: 720px)", SCSS)
 
-
-
-    def test_all_stay_cards_render_three_neutral_indicators(self):
-        self.assertIn('stay.price_indicator | default: "Sem total confirmado"', STAY)
-        self.assertIn('stay.location_indicator | default: stay.area', STAY)
-        self.assertIn('stay.room_indicator | default: "Categoria a confirmar"', STAY)
-        self.assertIn('grid-template-columns: repeat(3, minmax(0, 1fr))', SCSS)
-        self.assertIn('background: transparent', SCSS)
-        self.assertIn('grid-template-columns: 1.15rem minmax(0, 1fr)', SCSS)
-        self.assertIn('experience-card__stat-icon', (ROOT / "_includes" / "trip" / "experience-card.html").read_text(encoding="utf-8"))
+    def test_all_stay_cards_render_three_shared_indicators(self):
+        self.assertIn('stay_price_value = stay.price_indicator | default: "Sem total confirmado"', STAY)
+        self.assertIn('stay_location_value = stay.location_indicator | default: stay.area', STAY)
+        self.assertIn('stay_room_value = stay.room_indicator | default: "Categoria a confirmar"', STAY)
+        self.assertEqual(STAY.count("include trip/indicator.html"), 3)
 
     def test_stay_subsections_keep_essential_information_visible_and_formatted(self):
         self.assertIn('class="stay-card__fact"', STAY)
-        self.assertIn('Preço e datas', STAY)
-        self.assertIn('Quarto e privacidade', STAY)
-        self.assertIn('.stay-card__facts dd', SCSS)
+        self.assertIn("Preço e datas", STAY)
+        self.assertIn("Quarto e privacidade", STAY)
+        self.assertIn(".stay-card__facts dd", SCSS)
 
     def test_neighborhood_photo_height_is_restrained(self):
-        self.assertIn('max-height: 230px', SCSS)
+        self.assertIn("max-height: 230px", SCSS)
 
     def test_hotel_image_has_license_attribution(self):
-        self.assertIn('CairoSteigenbergerHotelElTahrir.jpg', (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
-        self.assertIn('CC BY-SA 4.0', (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
+        self.assertIn("CairoSteigenbergerHotelElTahrir.jpg", (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
+        self.assertIn("CC BY-SA 4.0", (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
 
+    def test_all_card_types_use_the_shared_indicator_include(self):
+        for filename in ("experience-card.html", "restaurant-card.html", "stay-card.html"):
+            content = (ROOT / "_includes" / "trip" / filename).read_text(encoding="utf-8")
+            self.assertIn("include trip/indicator.html", content, filename)
 
+    def test_shared_indicator_has_accessible_content_and_optional_icon(self):
+        self.assertIn('role="group"', INDICATOR)
+        self.assertIn("aria-label=", INDICATOR)
+        self.assertIn("atlas-indicator__label", INDICATOR)
+        self.assertIn("atlas-indicator__value", INDICATOR)
+        self.assertIn("atlas-indicator__note", INDICATOR)
+        self.assertIn("{% if include.icon %}", INDICATOR)
+        self.assertIn('aria-hidden="true"', INDICATOR)
 
-        for selector in (
-            ".restaurant-card--compact .restaurant-card__fact",
-            ".stay-card__indicator",
-            ".experience-card__stat",
-        ):
-            self.assertRegex(
-                SCSS,
-                re.escape(selector) + r"\s*\{[^}]*border-radius:\s*var\(--atlas-radius-lg\)",
-            )
-        self.assertRegex(
-            SCSS,
-            r"\.restaurant-card--compact \.restaurant-card__fact strong\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)",
-        )
-        self.assertRegex(
-            SCSS,
-            r"\.experience-card__stat strong\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)",
-        )
-        self.assertRegex(
-            SCSS,
-            r"\.stay-card__indicator strong\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)",
-        )
-        self.assertNotIn("font-family: var(--atlas-font-display); font-size: .95rem", SCSS)
-        self.assertRegex(SCSS, r"\.food-card__facts > div, \.food-card__chip\s*\{[^}]*border-radius:\s*var\(--atlas-radius-lg\)")
-        self.assertRegex(SCSS, r"\.restaurant-card--compact \.restaurant-card__fact-heading > span\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)")
-        self.assertRegex(SCSS, r"\.food-card__fact-heading span\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)")
-        self.assertRegex(SCSS, r"\.experience-card__stat-heading > span\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)")
-        self.assertRegex(SCSS, r"\.stay-card__indicator span\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)")
-        self.assertRegex(SCSS, r"\.experience-card__stat small\s*\{[^}]*grid-column:\s*2")
+    def test_shared_indicator_surface_and_icon_alignment_are_consistent(self):
+        self.assertRegex(SCSS, r"\.atlas-indicator\s*\{[^}]*background:\s*var\(--atlas-card\)")
+        self.assertRegex(SCSS, r"\.atlas-indicator\s*\{[^}]*border:\s*1px solid var\(--atlas-line\)")
+        self.assertRegex(SCSS, r"\.atlas-indicator\s*\{[^}]*border-radius:\s*var\(--atlas-radius-lg\)")
+        self.assertRegex(SCSS, r"\.atlas-indicator__icon\s*\{[^}]*grid-column:\s*2")
+        self.assertRegex(SCSS, r"\.atlas-indicator__icon\s*\{[^}]*width:\s*1\.5rem")
+        self.assertRegex(SCSS, r"\.atlas-indicator__note\s*\{[^}]*grid-column:\s*1")
+        self.assertIn("grid-template-columns: minmax(0, 1fr) 1.5rem", SCSS)
+
+    def test_compact_variant_changes_density_without_reversing_structure(self):
+        self.assertIn(".atlas-indicator--compact", SCSS)
+        self.assertIn(".atlas-indicator--compact .atlas-indicator__icon", SCSS)
+        self.assertNotIn('variant="compact"', (ROOT / "_includes" / "trip" / "food-card.html").read_text(encoding="utf-8"))
+        self.assertIn("grid-column: 2", SCSS)
+        self.assertIn("grid-column: 1", SCSS)
+
+    def test_food_dish_facts_keep_their_original_decorative_chip_pattern(self):
+        food = (ROOT / "_includes" / "trip" / "food-card.html").read_text(encoding="utf-8")
+        self.assertEqual(food.count('class="food-card__chip"'), 3)
+        self.assertNotIn("include trip/indicator.html", food)
+        self.assertIn(".food-card--dish .food-card__facts { display: flex", SCSS)
+        self.assertIn(".food-card--dish .food-card__chip { display: inline-flex", SCSS)
+        self.assertIn("background: var(--atlas-soft)", SCSS)
+
+    def test_gastronomy_skills_distinguish_dish_chips_from_restaurant_indicators(self):
+        editorial = (ROOT / "docs" / "Skill_Apresentacao_Editorial_de_Roteiros.md").read_text(encoding="utf-8")
+        gastronomy = (ROOT / "docs" / "Skill_Guia_de_Gastronomia_Local.md").read_text(encoding="utf-8")
+        tokens = (ROOT / "docs" / "Design_Tokens.md").read_text(encoding="utf-8")
+        self.assertIn("Pratos e bebidas preservam os chips gastronômicos próprios", editorial)
+        self.assertIn("ícone de 16 × 16 px à esquerda", gastronomy)
+        self.assertIn("Não usar `trip/indicator.html` nos chips de pratos e bebidas", gastronomy)
+        self.assertIn("indicadores de restaurantes", tokens)
+        self.assertIn("Não aplicar `.atlas-indicator` nem `trip/indicator.html` aos chips gastronômicos", tokens)
+
+    def test_indicator_grids_share_responsive_columns(self):
+        shared_grid = r"\.experience-card__stats, \.restaurant-card--compact \.restaurant-card__facts, \.stay-card__indicators\s*\{[^}]*display:\s*grid"
+        self.assertRegex(SCSS, shared_grid)
+        self.assertIn("grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr))", SCSS)
+        self.assertIn("@media (max-width: 720px)", SCSS)
+        self.assertIn("@media (max-width: 440px)", SCSS)
 
 
 if __name__ == "__main__":

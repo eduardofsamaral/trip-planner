@@ -152,7 +152,7 @@ As seções acima são um repertório editorial, não uma lista de campos obriga
 
 **Indicadores disponíveis**
 
-Os indicadores principais de referência são **Duração estimada**, **Funcionamento**, **Quando visitar** e **Ingresso/custo**. Eles não são campos compulsórios. Manter esta ordem relativa quando mais de um for exibido. Cada indicador presente deve usar `experience-card__stat`, `experience-card__stat-heading`, ícone contextual de 24 × 24 px à esquerda, valor em destaque e nota explicativa quando necessária. A superfície é uma caixa independente de cantos arredondados com fundo neutro suave, borda fina e cantos arredondados. Preservar a tipografia própria do card; a nota fica abaixo do valor e alinhada à coluna textual, nunca sob o ícone. Não exibir indicador baseado em suposição, dado irrelevante ou informação sem utilidade para a decisão do visitante.
+Os indicadores principais de referência são **Duração estimada**, **Funcionamento**, **Quando visitar** e **Ingresso/custo**. Eles não são campos compulsórios. Manter esta ordem relativa quando mais de um for exibido. Cada indicador presente deve reutilizar `trip/indicator.html`: rótulo, valor e nota na coluna textual à esquerda; ícone contextual de 24 × 24 px à direita, alinhado ao topo. A caixa usa fundo `--atlas-card`, borda `--atlas-line` e raio `--atlas-radius-lg`; rótulos, valores e notas usam `--atlas-font-body`. Não exibir indicador baseado em suposição, dado irrelevante ou informação sem utilidade para a decisão do visitante.
 
 **Esforço físico não é indicador fixo.** Informar caminhada, escadas, inclinações, piso, exposição climática e acessibilidade nas informações complementares de percurso, acesso e cuidados. Destacar essa informação no texto quando representar restrição material à visita (por exemplo, subida íngreme, escadaria extensa, caminhada longa, terreno difícil ou limitação de acessibilidade).
 
@@ -343,3 +343,7 @@ Quando disponíveis, incluir links diretos e rotulados para o **site oficial**, 
 - Aplicar o mesmo padrão visual de estados aos toggles de pratos e restaurantes, sem misturar ou alterar os conteúdos de cada componente.
 
 - **2.5 — 16/12/2026:** documentada a sinalização “+”/“−” nos detalhes recolhíveis das fichas de atrações, em alinhamento com os componentes gastronômicos.
+
+
+### Indicadores — contrato visual vigente
+Usar `trip/indicator.html` em todos os indicadores de atração. Texto à esquerda, ícone à direita, nota abaixo do valor; fundo `--atlas-card`, borda `--atlas-line`, raio `--atlas-radius-lg`, fonte `--atlas-font-body`. Não criar CSS próprio nem posicionar o ícone à esquerda. Esta regra substitui orientações anteriores.
