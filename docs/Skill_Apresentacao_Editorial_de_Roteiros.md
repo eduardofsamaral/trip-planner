@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.11
+**Versão:** 5.12
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -441,6 +441,7 @@ Bairros e hospedagens são decisões relacionadas, mas pertencem a níveis difer
 - Não repetir o mesmo catálogo em cards e tabelas extensas sem função complementar. Quando a tabela for inventário de evidências, identificá-la como triagem e manter nos cards apenas propriedades com ação concreta (cotação prioritária ou referência de mercado). Explicitar por que comparadores mantidos somente na tabela não aparecem na síntese visual.
 - Em tabelas de evidências, evitar células com parágrafos longos e ressalvas repetidas. Concentrar requisitos comuns em nota introdutória e deixar cada linha com evidência específica, link direto e pendência decisiva; preservar rastreabilidade.
 - Os componentes devem ter altura natural, ordem de leitura lógica, responsividade e funcionar sem hover ou JavaScript.
+- A hierarquia dos cabeçalhos Markdown deve cobrir tanto os títulos filhos diretos de `.trip-content` quanto os títulos filhos diretos de `.trip-city-section`. Não depender apenas de seletores como `.trip-content > h4` após a introdução de wrappers de cidade-base; os títulos internos de cards e componentes devem manter seus estilos próprios.
 
 **Ordem editorial da subseção local**
 1. Síntese da estratégia de hospedagem (datas, noites, ocupação e teto).
@@ -704,3 +705,5 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - **5.10 — 15/12/2026:** definido padrão editorial próprio para bairros/regiões e hospedagens: card territorial com recomendação principal e alternativas; card de propriedade com prioridade editorial independente do estado de validação; iconografia funcional sempre acompanhada de rótulos; aplicado como piloto no Egito.
 
 - **5.11 — 16/12/2026:** refinada a apresentação de bairros e hospedagens após revisão visual do Egito: destaque territorial mais perceptível sem excesso decorativo; escopo da síntese visual explicitado; tabelas mais concisas sem perda de evidência; cotações separadas por bloco identificadas no card; separação visual entre hospedagem e bate-voltas.
+
+- **5.12 — 16/12/2026:** corrigida a cobertura dos estilos de cabeçalhos Markdown após a introdução dos wrappers `.trip-city-section`; os estilos de H4/H5 agora alcançam os títulos locais dentro das seções sem sobrescrever cabeçalhos internos de componentes.
