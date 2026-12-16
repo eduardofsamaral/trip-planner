@@ -6,7 +6,7 @@ permalink: /metodo/padrao-visual/
 
 # Padrão Visual Compartilhado — Planejador de Viagens
 
-**Versão:** 2.2  
+**Versão:** 2.3  
 **Escopo:** princípios visuais transversais para Planejamento Inteligente de Viagens, Guia de Atrações por Cidade e Guia de Gastronomia Local, tanto em uso conjunto quanto isolado.
 
 > Este documento define critérios de qualidade visual e editorial que atravessam as diferentes entregas. Não define a arquitetura de publicação do site, não prescreve HTML/CSS/Liquid e não substitui as regras específicas das Skills de planejamento, atrações, gastronomia ou apresentação editorial.
@@ -190,3 +190,10 @@ Antes de entregar um documento, resposta ou página, verificar:
 - Chips de restaurantes, pratos/bebidas e hospedagem compartilham a mesma tipografia: `--atlas-font-body`, tamanho `.75rem`, peso `650`, altura de linha `1.35` e cor `--atlas-accent-dark`.
 - O padrão vale para o texto principal do chip, independentemente da estrutura HTML usada por cada ficha. Ícones, fundos, bordas, espaçamentos e formatos podem variar conforme a função do componente, mas não a tipografia.
 - Notas auxiliares permanecem menores e com cor secundária, pois têm hierarquia distinta do valor principal.
+
+
+### 2.3 — 16/12/2026: subseções e links em cards de hospedagem
+
+- Os links da propriedade e canais consultados ficam junto à identidade do estabelecimento, logo abaixo do nome e localização, seguindo o padrão dos restaurantes.
+- Subtópicos informativos independentes podem usar `details/summary` com resumo visível e conteúdo recolhível. Nos cards de hospedagem, aplicar a “Preço e datas” e “Quarto e privacidade”.
+- Ressalvas que afetem elegibilidade, custo, segurança ou experiência permanecem expostas; o disclosure não substitui avisos decisórios.
