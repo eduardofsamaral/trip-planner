@@ -141,7 +141,7 @@ A biblioteca de ícones funcionais do projeto fica em `assets/icons/`. Os arquiv
 | `bed.svg` | Hospedagem | Identificação visual de propriedade |
 | `train.svg` | Acesso/transporte | Acesso por transporte ou estação |
 | `shopping-bag.svg` | Conveniência | Comércio e serviços cotidianos |
-| `scale.svg` | Compromissos | Trade-offs e limitações territoriais |
+| `footsteps.svg` | Deslocamentos | Limitações de percurso e deslocamentos territoriais |
 
 Os ícones seguem geometria `24 × 24`, traço arredondado de `1.8` e cor de acento `#37685b`. `currentColor` não é usado nos ícones funcionais para evitar variação acidental entre contextos. Ícones são decorativos quando acompanhados por rótulo textual: usar `alt=""` e `aria-hidden="true"`. Nunca depender apenas do pictograma para comunicar preço, horário, prioridade, segurança ou estado de reserva.
 
@@ -154,7 +154,7 @@ A biblioteca é aplicada aos componentes do piloto sem unificar suas estruturas:
 - `experience-card`: `timer.svg` para duração; `clock.svg` para funcionamento; `sunrise.svg` para sazonalidade; `ticket.svg` para ingresso; `footsteps.svg` para o quinto indicador opcional de esforço físico, quando útil.
 - `food-card`: `utensils.svg` para perfil culinário; `clock.svg` para momento de consumo; `map-pin.svg` para relação territorial.
 - `restaurant-card`: `utensils.svg` para especialidade; `map-pin.svg` para localização; `clock.svg` para funcionamento; `price-tag.svg` para faixa de preço quando houver esse campo.
-- `region-card`: `train.svg`, `shopping-bag.svg` e `scale.svg` para os três indicadores equivalentes de acesso, conveniência e limitações/deslocamentos; todos usam `trip/indicator.html`, com ícone à direita.
+- `region-card`: `train.svg`, `shopping-bag.svg` e `footsteps.svg` para os três fatos equivalentes de acesso, conveniência e limitações/deslocamentos; todos usam o padrão em linha `.region-card__fact`, com ícone à esquerda, título e descrição.
 - `stay-card`: `bed.svg` para identificação de hospedagem.
 
 Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é contextual: `experience-card` e `restaurant-card` usam `24 × 24 px`; `food-card` usa `16 × 16 px` nos chips compactos; `region-card` usa `1.1rem` nas linhas factuais; `stay-card` usa `1.15rem` dentro do contêiner de identidade de `2rem`. Não ampliar os ícones compactos automaticamente: preservar a hierarquia e o espaço disponível de cada componente.
