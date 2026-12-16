@@ -1566,8 +1566,6 @@ Fontes: <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — fai
 
 </details>
 
-</details>
-
 #### Transporte local
 
 <div class="transport-card" markdown="1">
