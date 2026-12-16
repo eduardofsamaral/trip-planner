@@ -138,6 +138,25 @@ Na comparação, diferenciar explicitamente:
 
 Não usar a presença nominal de serviços no mapa como prova de conveniência. Verificar distribuição, horários, rotas caminháveis e funcionamento prático para o período da estadia.
 
+### 4.2.1 Apresentação comparativa das regiões
+
+A entrega visual deve começar pela recomendação territorial e não pelo catálogo de hotéis. Usar o include `trip/region-card.html` quando houver duas ou mais regiões com diferenças úteis para comparação.
+
+Contrato da ficha:
+- nome e micro-região/delimitação;
+- papel territorial: recomendada, alternativa, condicional, experiência/visita ou não recomendada como base;
+- acesso e posição no roteiro, com percursos porta a porta quando disponíveis;
+- conveniência cotidiana (alimentação, comércio, farmácias, transporte e serviços);
+- compromissos, limitações e cuidados práticos;
+- fontes e data de consulta no texto de apoio ou referência adjacente.
+
+Regras:
+1. Em regra, destacar uma recomendação principal e apresentar até duas alternativas realmente distintas. Outras regiões podem permanecer como referências ou áreas não recomendadas quando isso ajudar a explicar a decisão.
+2. O selo territorial não é avaliação de hotel, preço ou segurança. A região pode ser recomendada mesmo quando os hotéis pesquisados excedem o teto.
+3. Não chamar uma região de “alternativa” sem dizer em que ela é alternativa e qual compromisso envolve.
+4. Usar ícones consistentes para localização, acesso, conveniência e compromissos, sempre acompanhados de texto.
+5. Não transformar bairros de visita em bases recomendadas. Distinguir região experiencial de região funcional para a permanência prevista.
+
 ### 4.3 Uma única hospedagem por permanência na cidade-base
 
 Quando o roteiro prevê um bloco contínuo de noites em uma mesma cidade-base, a recomendação padrão é manter **uma única hospedagem durante todo esse bloco**. Não dividir a estadia entre bairros ou hotéis apenas para aproximar o viajante de polos turísticos diferentes: a troca acrescenta check-in/check-out, arrumação e transporte de bagagem, reduz tempo útil e aumenta o risco operacional.
@@ -303,15 +322,18 @@ Não afirmar que a propriedade é acessível apenas porque informa ter elevador 
 
 Quando houver propriedades concretas suficientes para comparação, usar o componente reutilizável `trip/stay-card.html`. O card é próprio para hospedagem e não deve reutilizar artificialmente as fichas de atrações ou gastronomia.
 
-Contrato do componente:
+Contrato do componente `trip/stay-card.html`:
 - **Nome da propriedade:** nome publicado, sem apelidos inventados.
-- **Estado:** referência para triagem, opção avaliada, recomendada, não selecionada ou reservada (somente após confirmação expressa).
-- **Região:** bairro/área em que a propriedade está localizada; não usar apenas o nome amplo da cidade.
+- **Prioridade editorial:** prioridade de pesquisa, alternativa, referência de mercado, não elegível ou candidato em avaliação.
+- **Estado de validação:** cotação observada, unidade por validar, preço parcial, sem cotação para as datas, elegível, não selecionada ou reservada (somente após confirmação expressa).
+- **Região:** bairro/área e micro-localização; não usar apenas o nome amplo da cidade.
 - **Adequação ao roteiro:** razão objetiva para considerar a localização e principal compromisso logístico.
-- **Preço:** total e período, quando cotados; se não houver datas, declarar “não cotado”. Não exibir preço de referência como tarifa garantida.
-- **Privacidade:** informar apenas o que a fonte confirma; caso contrário, “a confirmar”.
-- **Condições:** lacunas relevantes como impostos, taxas, ar-condicionado, cama, cancelamento, disponibilidade e avaliações.
+- **Preço e datas:** total e período, quando cotados; ocupação e moeda. Se não houver datas, declarar “não cotado”. Não exibir preço de referência como tarifa garantida.
+- **Quarto e privacidade:** informar apenas o que a fonte confirma; caso contrário, “a confirmar”.
+- **Condições:** lacunas relevantes como impostos, taxas, ar-condicionado, cama, cancelamento, disponibilidade, avaliações e acesso.
 - **Fonte:** link direto para a propriedade ou fonte específica usada.
+
+**Os dois eixos não podem ser confundidos:** prioridade de pesquisa não significa elegibilidade; cotação observada não significa tarifa final validada; elegível não significa selecionada; selecionada não significa reservada.
 
 Regras:
 1. Não criar card para preencher quantidade; incluir somente candidatos com alguma evidência útil.
@@ -319,7 +341,8 @@ Regras:
 3. Diferenciar referência territorial/de mercado de opção compatível com orçamento.
 4. Não usar selo visual que sugira seleção, reserva ou confirmação sem evidência.
 5. Cards devem ter altura natural, ser responsivos, acessíveis e manter conteúdo legível sem depender apenas da cor.
-6. O card resume a comparação; não substitui a análise territorial, a fonte, as pendências ou a reconciliação orçamentária.
+6. Agrupar candidatos prioritários e alternativas/referências quando isso facilitar a decisão, mantendo a distinção entre os eixos.
+7. O card resume a comparação; não substitui a análise territorial, a fonte, as pendências ou a reconciliação orçamentária.
 
 ## 10. Shortlist e recomendação final
 
@@ -349,7 +372,7 @@ Para cada propriedade, explicar motivo, principal vantagem, compromisso/risco, p
 ## 12. Formato recomendado de entrega
 
 1. **Contexto:** cidade, datas/janela, noites, hóspedes e premissas; datas efetivas de chegada e saída, horários prováveis, bagagem e necessidade de guarda-volumes.
-2. **Bairros recomendados:** comparação territorial antes das propriedades.
+2. **Bairros e regiões:** recomendação territorial principal, alternativas e compromissos, antes das propriedades.
 3. **Modalidades adequadas:** hotel, apartamento, apart-hotel ou experiência.
 4. **Shortlist:** propriedades concretas e comparáveis.
 5. **Comparação final:** preço total, localização, privacidade, avaliação, condições e disponibilidade.
