@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.16  
+**Versão:** 3.17  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -247,6 +247,15 @@ Usar o include independente `trip/restaurant-card.html`. Não passar `type` nem 
 - Separar cada assunto em parágrafos Markdown reais; não condensar todo o conteúdo num único parâmetro/linha.
 - O include `trip/restaurant-card.html` mantém estrutura HTML própria, sem depender do include de pratos. Pode compartilhar apenas tokens visuais e convenções de interação (linha divisória, summary textual, foco visível e sinal +/−), sem compartilhar a árvore DOM ou condicionais Liquid.
 
+### 10.2.5 Cabeçalho de pratos e restaurantes — padrão vigente
+
+- O nome do prato/bebida e o nome do restaurante usam a mesma hierarquia de título: tipografia funcional sem serifa (`--atlas-font-body`), cor `--atlas-accent-dark`, peso 700 e entrelinha compacta. O tamanho deve acompanhar o título do restaurante, sem manter a fonte serifada ou o destaque tipográfico maior exclusivo dos pratos.
+- O título vem primeiro. A classificação culinária/eyebrow do prato fica como linha secundária abaixo do nome, com tratamento equivalente à área/localização do restaurante; não deve anteceder o título em caixa alta.
+- O cabeçalho dos pratos mantém a etiqueta editorial alinhada à direita, como no cabeçalho dos restaurantes. Não alterar os chips gastronômicos, imagem, créditos, descrição ou disclosure.
+- O cabeçalho do restaurante não exibe ícone decorativo à esquerda do nome. O nome e a área/localização ficam alinhados ao início da coluna de conteúdo, sem reservar espaço vazio para o ícone.
+- Os canais oficiais (site, menu e reservas) ficam junto à identificação do restaurante, logo abaixo do nome e da área/localização. Não os posicionar isolados abaixo da imagem/crédito. Preservar os rótulos e URLs distintos; não transformar links em ações de reserva da aplicação.
+- Manter fotografia à esquerda e conteúdo à direita no desktop; em telas estreitas, preservar a ordem semântica e empilhar a composição sem rolagem horizontal.
+
 ### 10.2.3 Formatação interna dos detalhes de restaurantes
 
 - O conteúdo expandido deve ser organizado em subseções distintas (oferta/menu, horários, preços, endereço/contato e condições), sem repetir no primeiro subtítulo o mesmo texto do resumo do toggle.
@@ -358,3 +367,5 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 - **3.14 — 16/12/2026:** asset WebP de fallback ilustrado, leve e de baixo contraste, confirmado no repositório; dimensionamento máximo de 400 px e proporção 13:8.
 - **3.15 — 16/12/2026:** padronizado o título dos blocos de localização dos pratos como “Onde encontrar”. O conteúdo diferencia estabelecimentos com oferta comprovada de regiões, mercados e canais sugeridos para busca; pistas de procura não podem ser apresentadas como oferta confirmada.
 - **3.16 — 16/12/2026:** reorganizada a ficha de restaurante no padrão de hospedagem: fotografia à esquerda; identificação, descrição e indicadores na coluna direita; crédito abaixo da composição. Chips de restaurante passam a reproduzir exatamente fundo, borda, tipografia e ícones dos chips gastronômicos.
+
+- **3.17 — 16/12/2026:** removido o ícone à esquerda do título do restaurante; título dos pratos alinhado à tipografia e posição dos restaurantes; canais oficiais movidos para junto da identificação do estabelecimento.
