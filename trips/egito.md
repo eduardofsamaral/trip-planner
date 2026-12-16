@@ -487,7 +487,7 @@ observar como as três pirâmides, os templos e a Esfinge formam um mesmo territ
   intro=attraction_1_intro
   essential=attraction_1_essential
   stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/clock-3.svg"
+  stat1_icon="/assets/icons/stopwatch.svg"
   stat1_value="3–5 h"
   stat1_note="Sem contar trânsito e transfer"
   stat2_label="Esforço físico"
@@ -559,7 +559,7 @@ galerias principais, escadaria monumental, objetos de Tutancâmon conforme a con
   intro=attraction_2_intro
   essential=attraction_2_essential
   stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/clock-3.svg"
+  stat1_icon="/assets/icons/stopwatch.svg"
   stat1_value="3–4 h"
   stat1_note="Visita ao museu; reservar meio dia ou mais"
   stat2_label="Esforço físico"
@@ -627,7 +627,7 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
   intro=attraction_4_intro
   essential=attraction_4_essential
   stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/clock-3.svg"
+  stat1_icon="/assets/icons/stopwatch.svg"
   stat1_value="2–3 h"
   stat1_note="Tempo na Cidadela; deslocamento e passeio pelo Cairo histórico à parte"
   stat2_label="Esforço físico"
@@ -672,7 +672,7 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
   fact1_icon="/assets/icons/utensils.svg"
   fact1_label="Perfil"
   fact1_value="Prato principal"
-  fact2_icon="/assets/icons/clock.svg"
+  fact2_icon="/assets/icons/meal.svg"
   fact2_label="Quando comer"
   fact2_value="Almoço ou jantar"
   fact3_icon="/assets/icons/map-pin.svg"
@@ -699,7 +699,7 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
   fact1_icon="/assets/icons/utensils.svg"
   fact1_label="Perfil"
   fact1_value="Favas e bolinhos de fava"
-  fact2_icon="/assets/icons/clock.svg"
+  fact2_icon="/assets/icons/meal.svg"
   fact2_label="Quando comer"
   fact2_value="Café da manhã ou refeição rápida"
   fact3_icon="/assets/icons/map-pin.svg"
@@ -732,15 +732,10 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
   fact2_icon="/assets/icons/map-pin.svg"
   fact2_label="Localização"
   fact2_value="16 Maarouf St., esquina com Champollion St. · Downtown Cairo"
-  detail1_title="Oferta e menu"
-  detail1_content="O koshari é a especialidade associada. Agregador de cardápios consultado em 07/12/2026 lista quatro tamanhos por EGP 55–110; são valores secundários, não um menu oficial confirmado. <a href='https://menuwy.com/en/eg/cairo/koshary-abou-tarek'>Menuwy — preços listados</a>."
-  detail2_title="Antes de ir"
-  detail2_content="Telefone listado: +20 2 2577 5935. Horários divergem entre diretórios (07h–01h e 09h–00h); pagamento por cartão aparece em uma listagem, mas não foi confirmado pelo restaurante. Confirmar horário, preço, forma de pagamento e acessibilidade diretamente. <a href='https://restaurantguru.com/Abou-Tarek-Cairo'>Restaurant Guru</a> · <a href='https://holiplo.com/pt/cairo/p/abou-tarek'>Holiplo</a>."
+  detail1_title="Menu e informações práticas"
+  detail1_content="O koshari é a especialidade associada. Agregador de cardápios consultado em 07/12/2026 lista quatro tamanhos por EGP 55–110; são valores secundários, não um menu oficial confirmado. <a href='https://menuwy.com/en/eg/cairo/koshary-abou-tarek'>Menuwy — preços listados</a>. Telefone listado: +20 2 2577 5935. Horários divergem entre diretórios (07h–01h e 09h–00h); pagamento por cartão aparece em uma listagem, mas não foi confirmado pelo restaurante. Confirmar horário, preço, forma de pagamento e acessibilidade diretamente. <a href='https://restaurantguru.com/Abou-Tarek-Cairo'>Restaurant Guru</a> · <a href='https://holiplo.com/pt/cairo/p/abou-tarek'>Holiplo</a>."
   links_html="<a href='https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304'>Endereço e perfil comercial</a> · <a href='https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/'>História do restaurante</a> · <a href='https://viajar.elperiodico.com/planes/mejores-restaurantes-egipto-vistas-guiza'>Fotografia editorial mais recente para consulta</a> — não incorporada por licença não identificada."
-
-  fact3_icon="/assets/icons/clock.svg"
-  fact3_label="Funcionamento"
-  fact3_value="Diariamente · 07h–01h* — *Horários divergentes entre diretórios; confirmar"%}
+%}
 
 #### Bairros e hospedagem
 
@@ -786,7 +781,7 @@ A síntese apresenta apenas propriedades com ação definida nesta etapa: cotaç
 
 
 {% include trip/stay-card.html name="Tahrir Plaza Suites" priority="primary" status="Categoria dupla documentada — sem cotação para as datas" area="Downtown / Tahrir — 19 Meret Basha Street" fit="Localização muito aderente ao eixo Tahrir e ao Museu Egípcio; mantém a base caminhável recomendada." price="Sem total confirmado para 24/02–01/03/2027 (5 noites), 2 adultos e 1 quarto. O calendário público consultado não apresentou essas datas." privacy="As categorias Hathor Deluxe Double (18 m²), Queen (20–22 m²) e King têm banheiro privativo e ar-condicionado descritos no canal de reservas." conditions="Escolher categoria dupla específica; confirmar disponibilidade, tarifa total com impostos/taxas, cancelamento, cama, ruído e condição atual da unidade. Nenhuma reserva." url="https://app.inn-connect.com/book/properties/Tahrir%20Plaza%20Suites" %}
-{% include trip/stay-card.html name="Grand City Palace Hotel" priority="alternative" status="Categoria dupla documentada — sem cotação para as datas" area="Downtown / entorno de Tahrir — Al Amir Kedadar" fit="Localização central e potencialmente econômica; boa alternativa para cotação paralela ao Steigenberger." price="Sem tarifa confirmada para 24/02–01/03/2027 (5 noites), 2 adultos e 1 quarto. Preços de outras datas não foram usados como cotação." privacy="Booking.com descreve quartos Deluxe Double ou Twin para 2 hóspedes, com banheiro privativo e ar-condicionado." conditions="Nota publicada 8,3/10 em 160 avaliações. Confirmar configuração de cama, manutenção, ruído, total com impostos/taxas, cancelamento e disponibilidade." url="https://www.booking.com/hotel/eg/grand-city-palace-abdeen.html" %}
+{% include trip/stay-card.html name="Grand City Palace Hotel" priority="alternative" rating="8,3/10" review_count="160" rating_source="Booking.com" rating_date="15/12/2026" status="Categoria dupla documentada — sem cotação para as datas" area="Downtown / entorno de Tahrir — Al Amir Kedadar" fit="Localização central e potencialmente econômica; boa alternativa para cotação paralela ao Steigenberger." price="Sem tarifa confirmada para 24/02–01/03/2027 (5 noites), 2 adultos e 1 quarto. Preços de outras datas não foram usados como cotação." privacy="Booking.com descreve quartos Deluxe Double ou Twin para 2 hóspedes, com banheiro privativo e ar-condicionado." conditions="Nota publicada 8,3/10 em 160 avaliações. Confirmar configuração de cama, manutenção, ruído, total com impostos/taxas, cancelamento e disponibilidade." url="https://www.booking.com/hotel/eg/grand-city-palace-abdeen.html" %}
 
 **Leitura comparativa:** Tahrir Plaza Suites e Grand City Palace são os primeiros a cotar; Steigenberger é a referência de padrão em Downtown. Novotel e Hilton permitem testar Zamalek; Kempinski permanece como referência de Garden City. Para o Steigenberger, há duas tarifas observadas independentes: US$ 676 no bloco inicial (5 noites) e US$ 162 na noite final (1 noite). Ambas são preliminares até que cada tarifa seja vinculada à categoria/unidade com banheiro privativo e às respectivas condições. Tahrir Plaza Suites e Grand City Palace têm categorias duplas documentadas, mas seguem sem cotação para as datas.
 
@@ -839,7 +834,7 @@ complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em M
   intro=attraction_3_intro
   essential=attraction_3_essential
   stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/clock-3.svg"
+  stat1_icon="/assets/icons/stopwatch.svg"
   stat1_value="Dia inteiro"
   stat1_note="Inclui deslocamentos desde Cairo e visitas aos dois sítios"
   stat2_label="Esforço físico"
@@ -939,7 +934,7 @@ pavilhões, colunatas, relevos e paisagem da ilha.
   intro=attraction_8_intro
   essential=attraction_8_essential
   stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/clock-3.svg"
+  stat1_icon="/assets/icons/stopwatch.svg"
   stat1_value="2–3 h"
   stat1_note="Inclui embarque e visita; espera do barco pode variar"
   stat2_label="Esforço físico"
@@ -982,7 +977,7 @@ pavilhões, colunatas, relevos e paisagem da ilha.
   fact1_icon="/assets/icons/utensils.svg"
   fact1_label="Perfil"
   fact1_value="Guisados, arroz, legumes e pães"
-  fact2_icon="/assets/icons/clock.svg"
+  fact2_icon="/assets/icons/meal.svg"
   fact2_label="Experiência"
   fact2_value="Refeição durante visita à vila"
   fact3_icon="/assets/icons/map-pin.svg"
@@ -1007,7 +1002,7 @@ pavilhões, colunatas, relevos e paisagem da ilha.
   fact1_icon="/assets/icons/utensils.svg"
   fact1_label="Perfil"
   fact1_value="Infusão de hibisco"
-  fact2_icon="/assets/icons/clock.svg"
+  fact2_icon="/assets/icons/meal.svg"
   fact2_label="Quando consumir"
   fact2_value="Quente ou fria · qualquer horário"
   fact3_icon="/assets/icons/map-pin.svg"
@@ -1037,15 +1032,10 @@ pavilhões, colunatas, relevos e paisagem da ilha.
   fact2_icon="/assets/icons/map-pin.svg"
   fact2_label="Localização"
   fact2_value="Ilha Elefantina, perto da balsa pública · Aswan"
-  detail1_title="Oferta e menu"
-  detail1_content="Fontes secundárias citam tagine núbio, tagine de frango, café da manhã núbio servido em cerâmica e sobremesa núbia com chá. Um diretório também mostra menu enviado por usuários, mas não é possível confirmar se está atualizado. <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide — pratos e dados práticos</a> · <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan/menu'>Restaurant Guru — menu enviado por usuários</a>. Oferta indicada, não confirmada em menu oficial."
-  detail2_title="Antes de ir"
-  detail2_content="Telefone listado: +20 11 1554 3346. <strong>Funcionamento:</strong> não há horário semanal confiável confirmado. As fontes consultadas divergem: Restaurant Guru lista 24 horas todos os dias; Open Travel Guide diz que os horários não são publicados, com funcionamento diário e fechamento por volta da meia-noite nos fins de semana; Tripadvisor exibe informação semanal inconsistente. Não tratar 24 horas como garantido: ligar ou consultar a página oficial/social antes de atravessar para a ilha. <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan'>Restaurant Guru — horários listados</a> · <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide — horário não publicado</a> · <a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Tripadvisor — listagem divergente</a>. Preços secundários variam de EGP 180–320 a EGP 200–400 por pessoa; tratar como faixa indicativa, não confirmada. Um diretório informa cartões aceitos, mas confirmar diretamente. Verificar a última balsa pública antes de jantar na ilha. <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide</a> · <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan'>Restaurant Guru — horário, faixa e contato</a> · <a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Tripadvisor — endereço e telefone listados</a>."
+  detail1_title="Menu e informações práticas"
+  detail1_content="Fontes secundárias citam tagine núbio, tagine de frango, café da manhã núbio servido em cerâmica e sobremesa núbia com chá. Um diretório também mostra menu enviado por usuários, mas não é possível confirmar se está atualizado. <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide — pratos e dados práticos</a> · <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan/menu'>Restaurant Guru — menu enviado por usuários</a>. Oferta indicada, não confirmada em menu oficial. Telefone listado: +20 11 1554 3346. <strong>Funcionamento:</strong> não há horário semanal confiável confirmado. As fontes consultadas divergem: Restaurant Guru lista 24 horas todos os dias; Open Travel Guide diz que os horários não são publicados, com funcionamento diário e fechamento por volta da meia-noite nos fins de semana; Tripadvisor exibe informação semanal inconsistente. Não tratar 24 horas como garantido: ligar ou consultar a página oficial/social antes de atravessar para a ilha. <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan'>Restaurant Guru — horários listados</a> · <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide — horário não publicado</a> · <a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Tripadvisor — listagem divergente</a>. Preços secundários variam de EGP 180–320 a EGP 200–400 por pessoa; tratar como faixa indicativa, não confirmada. Um diretório informa cartões aceitos, mas confirmar diretamente. Verificar a última balsa pública antes de jantar na ilha. <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide</a> · <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan'>Restaurant Guru — horário, faixa e contato</a> · <a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Tripadvisor — endereço e telefone listados</a>."
   links_html="<a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Consultar galeria externa</a> — não incorporada por direitos de reutilização não identificados."
-
-  fact3_icon="/assets/icons/clock.svg"
-  fact3_label="Funcionamento"
-  fact3_value="Não confirmado — Fontes divergem; confirmar antes de atravessar à ilha"%}
+%}
 
 #### Bairros e hospedagem
 
@@ -1130,7 +1120,7 @@ fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
   intro=attraction_9_intro
   essential=attraction_9_essential
   stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/clock-3.svg"
+  stat1_icon="/assets/icons/stopwatch.svg"
   stat1_value="1h30–2 h"
   stat1_note="Tempo no sítio; não inclui o deslocamento desde Aswan"
   stat2_label="Esforço físico"
@@ -1256,7 +1246,7 @@ avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições.
   intro=attraction_5_intro
   essential=attraction_5_essential
   stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/clock-3.svg"
+  stat1_icon="/assets/icons/stopwatch.svg"
   stat1_value="2–3 h"
   stat1_note="Visita ao complexo"
   stat2_label="Esforço físico"
@@ -1324,7 +1314,7 @@ pátios, colunatas, relevos e iluminação noturna, quando disponível.
   intro=attraction_6_intro
   essential=attraction_6_essential
   stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/clock-3.svg"
+  stat1_icon="/assets/icons/stopwatch.svg"
   stat1_value="1–2 h"
   stat1_note="Visita ao templo; operação noturna depende do dia"
   stat2_label="Esforço físico"
@@ -1388,7 +1378,7 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
   intro=attraction_7_intro
   essential=attraction_7_essential
   stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/clock-3.svg"
+  stat1_icon="/assets/icons/stopwatch.svg"
   stat1_value="4–5 h"
   stat1_note="Visita aos sítios; transfers podem ampliar para dia inteiro"
   stat2_label="Esforço físico"
@@ -1474,7 +1464,7 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
   fact1_icon="/assets/icons/utensils.svg"
   fact1_label="Perfil"
   fact1_value="Ensopado e prato de arroz/pão"
-  fact2_icon="/assets/icons/clock.svg"
+  fact2_icon="/assets/icons/meal.svg"
   fact2_label="Quando comer"
   fact2_value="Refeição principal"
   fact3_icon="/assets/icons/map-pin.svg"
@@ -1499,7 +1489,7 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
   fact1_icon="/assets/icons/utensils.svg"
   fact1_label="Perfil"
   fact1_value="Pombo recheado"
-  fact2_icon="/assets/icons/clock.svg"
+  fact2_icon="/assets/icons/meal.svg"
   fact2_label="Quando comer"
   fact2_value="Refeição principal · ocasião especial"
   fact3_icon="/assets/icons/map-pin.svg"
@@ -1529,15 +1519,10 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
   fact2_icon="/assets/icons/map-pin.svg"
   fact2_label="Localização"
   fact2_value="90 Mohamed Farid Street, El Manshiya · Luxor"
-  detail1_title="Oferta e menu"
-  detail1_content="Diretórios e guia local associam a casa à cozinha egípcia; guia de 2026 cita mezze, molokhia, hamam mahshi e tagine de cordeiro como opções, mas não foi localizado menu oficial atual. Tratar como oferta indicada, não confirmada. <a href='https://www.theluxorguide.com/city/luxor/articles/the-sugar-and-spice-trail-through-luxor-s-home-kitchens'>The Luxor Guide</a> · <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru</a>."
-  detail2_title="Antes de ir"
-  detail2_content="Endereço listado: 90 Mohamed Farid Street, El Manshiya, Luxor. Telefone: +20 95 235 9752. <strong>Funcionamento:</strong> diariamente 11h–00h segundo Tripadvisor e Waze; um guia local indica fechamento às 23h em outra listagem. Considerar 11h como abertura indicada e 23h–00h como fechamento variável, sem confirmação direta; ligar antes de ir. <a href='https://www.tripadvisor.com/Restaurant_Review-g294205-d1223558-Reviews-Sofra_Restaurant_Cafe-Luxor_Nile_River_Valley.html'>Tripadvisor — horários listados</a> · <a href='https://www.waze.com/live-map/directions/eg/luxor-governorate/sofra-restaurant-and-cafe?to=place.ChIJWWnJ58wVSRQRCeDEsneqVas'>Waze — horário e telefone</a>. Restaurant Guru lista faixa geral de EGP 200–600 por pessoa. Outra fonte estima EGP 300–600, portanto usar apenas como referência secundária, não orçamento confirmado. Pagamento e acessibilidade precisam de confirmação direta. <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — endereço, telefone e horário</a> · <a href='https://www.bookingmentor.com/sofra-restaurant-cafe'>BookingMentor — relato de menu e preços</a>."
+  detail1_title="Menu e informações práticas"
+  detail1_content="Diretórios e guia local associam a casa à cozinha egípcia; guia de 2026 cita mezze, molokhia, hamam mahshi e tagine de cordeiro como opções, mas não foi localizado menu oficial atual. Tratar como oferta indicada, não confirmada. <a href='https://www.theluxorguide.com/city/luxor/articles/the-sugar-and-spice-trail-through-luxor-s-home-kitchens'>The Luxor Guide</a> · <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru</a>. Endereço listado: 90 Mohamed Farid Street, El Manshiya, Luxor. Telefone: +20 95 235 9752. <strong>Funcionamento:</strong> diariamente 11h–00h segundo Tripadvisor e Waze; um guia local indica fechamento às 23h em outra listagem. Considerar 11h como abertura indicada e 23h–00h como fechamento variável, sem confirmação direta; ligar antes de ir. <a href='https://www.tripadvisor.com/Restaurant_Review-g294205-d1223558-Reviews-Sofra_Restaurant_Cafe-Luxor_Nile_River_Valley.html'>Tripadvisor — horários listados</a> · <a href='https://www.waze.com/live-map/directions/eg/luxor-governorate/sofra-restaurant-and-cafe?to=place.ChIJWWnJ58wVSRQRCeDEsneqVas'>Waze — horário e telefone</a>. Restaurant Guru lista faixa geral de EGP 200–600 por pessoa. Outra fonte estima EGP 300–600, portanto usar apenas como referência secundária, não orçamento confirmado. Pagamento e acessibilidade precisam de confirmação direta. <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — endereço, telefone e horário</a> · <a href='https://www.bookingmentor.com/sofra-restaurant-cafe'>BookingMentor — relato de menu e preços</a>."
   links_html="<a href='https://www.instahop.com/hops/sofra/'>Consultar imagem externa da entrada</a> — não incorporada por licença não identificada."
-
-  fact3_icon="/assets/icons/clock.svg"
-  fact3_label="Funcionamento"
-  fact3_value="Diariamente · 11h–00h* — *Fechamento indicado varia entre 23h e 00h"%}
+%}
 
 #### Bairros e hospedagem
 
@@ -1572,7 +1557,7 @@ Fontes consultadas em 15/12/2026: [EgyptTravel — East Bank e West Bank](https:
 
 **Síntese visual — prioridade de pesquisa e alternativas:**
 
-{% include trip/stay-card.html name="Aracan Eatabe Luxor Hotel" priority="primary" status="Cotação observada — unidade por validar" area="Centro da margem leste / Corniche central" fit="Aderente à região principal: próximo ao Templo de Luxor, Museu, ferry e serviços centrais." price="Axel apresenta US$ 262 total / 3 noites (05–08/03/2027), 2 adultos e 1 quarto, na tabela de tarifas consultada em 15/12/2026. Referências anteriores de Booking.com: US$ 297,08 base e US$ 335,57 reembolsável; não misturar os canais como uma única tarifa." privacy="A Booking.com descreve quarto duplo com banheiro privativo e ar-condicionado; confirmar que a tarifa observada corresponde a essa categoria." conditions="Dentro do teto de US$ 600 pelo valor Axel observado, mas ainda não é cotação elegível: confirmar categoria/cama, banheiro privativo, climatização, taxas finais, disponibilidade e condições de cancelamento. As referências anteriores do Booking.com são de outro canal e não devem ser tratadas como a mesma oferta. A listagem do fornecedor menciona política documental para casais; confirmar por escrito somente se aplicável à composição/nacionalidade dos hóspedes." url="https://helloaxel.com/en/hotels/luxor/aracan-eatabe-luxor-hotel-1218706" %}
+{% include trip/stay-card.html name="Aracan Eatabe Luxor Hotel" priority="primary" rating="3,9/5" review_count="1.010" rating_source="perfil local" rating_date="15/12/2026" status="Cotação observada — unidade por validar" area="Centro da margem leste / Corniche central" fit="Aderente à região principal: próximo ao Templo de Luxor, Museu, ferry e serviços centrais." price="Axel apresenta US$ 262 total / 3 noites (05–08/03/2027), 2 adultos e 1 quarto, na tabela de tarifas consultada em 15/12/2026. Referências anteriores de Booking.com: US$ 297,08 base e US$ 335,57 reembolsável; não misturar os canais como uma única tarifa." privacy="A Booking.com descreve quarto duplo com banheiro privativo e ar-condicionado; confirmar que a tarifa observada corresponde a essa categoria." conditions="Dentro do teto de US$ 600 pelo valor Axel observado, mas ainda não é cotação elegível: confirmar categoria/cama, banheiro privativo, climatização, taxas finais, disponibilidade e condições de cancelamento. As referências anteriores do Booking.com são de outro canal e não devem ser tratadas como a mesma oferta. A listagem do fornecedor menciona política documental para casais; confirmar por escrito somente se aplicável à composição/nacionalidade dos hóspedes." url="https://helloaxel.com/en/hotels/luxor/aracan-eatabe-luxor-hotel-1218706" %}
 {% include trip/stay-card.html name="Iberotel Luxor Hotel" priority="alternative" status="Cotação observada — candidato adicional" area="Margem leste / Corniche do Nilo" fit="Alternativa de hotelaria central na margem leste; comparar a caminhada real ao Templo de Luxor, estação e restaurantes com o Aracan." price="US$ 393 total exibido / 3 noites (05–08/03/2027), reembolsável; cancelamento grátis até 25/02/2027, 2 adultos e 1 quarto; cerca de US$ 131/noite." privacy="Banheiro privativo, climatização e configuração de cama da unidade tarifada ainda precisam de confirmação." conditions="Dentro do teto de US$ 600. A tarifa de US$ 393 aparece reembolsável, com cancelamento grátis até 25/02/2027. A listagem do fornecedor menciona política de certidão para casais; se os dois viajantes forem um casal, confirmar por escrito a aplicabilidade a hóspedes estrangeiros. Confirmar banheiro privativo, configuração da cama, taxas finais e percurso porta a porta." url="https://helloaxel.com/en/hotels/luxor/iberotel-luxor-hotel-1044239" %}
 
 **Leitura comparativa:** Aracan é o candidato de localização mais central; Steigenberger Nile Palace compara maior conforto sem sair da margem leste, mas exige medir o custo de deslocamento. Lotus só permanece como candidato até confirmar a propriedade e a qualidade atual. Hilton Luxor é referência superior de conforto, mas não representa a base mais prática nem necessariamente cabe no teto. Aracan e Iberotel apresentam totais observados abaixo do teto do bloco. Aracan tem a vantagem territorial mais forte; a referência Axel mais recente é US$ 262 para três noites, enquanto as referências anteriores de Booking.com eram US$ 297,08 base e US$ 335,57 reembolsável. São canais e condições distintos; categoria, banheiro privativo e taxas finais continuam pendentes. Iberotel custa US$ 393 e também aparece como reembolsável. Em ambos, categoria tarifada, banheiro privativo e taxas finais precisam ser confirmados. Nenhuma propriedade está aprovada ou reservada.
