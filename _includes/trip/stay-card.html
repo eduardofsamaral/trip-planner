@@ -26,9 +26,22 @@
   <dl class="stay-card__facts">
     {%- if stay.price -%}<div><dt>Preço e datas</dt><dd>{{ stay.price | escape }}</dd></div>{%- endif -%}
     {%- if stay.privacy -%}<div><dt>Quarto e privacidade</dt><dd>{{ stay.privacy | escape }}</dd></div>{%- endif -%}
-    {%- if stay.conditions -%}<div><dt>Validações e condições</dt><dd>{{ stay.conditions | escape }}</dd></div>{%- endif -%}
   </dl>
-  {%- if stay.official_url -%}<p class="stay-card__source"><a href="{{ stay.official_url | escape }}" target="_blank" rel="noopener noreferrer">Site oficial</a></p>{%- endif -%}
-  {%- if stay.booking_url -%}<p class="stay-card__source"><a href="{{ stay.booking_url | escape }}" target="_blank" rel="noopener noreferrer">Reservas oficiais</a></p>{%- endif -%}
-  {%- if stay.url -%}<p class="stay-card__source"><a href="{{ stay.url | escape }}" target="_blank" rel="noopener noreferrer">{{ stay.source_label | default: "Canal consultado" | escape }}</a></p>{%- endif -%}
+  {%- if stay.conditions -%}
+    <aside class="stay-card__caution" aria-label="Condições, restrições e pendências">
+      <strong>Condições e pendências</strong>
+      <p>{{ stay.conditions | escape }}</p>
+    </aside>
+  {%- endif -%}
+  {%- if stay.details -%}
+    <details class="stay-card__details">
+      <summary>Detalhes da propriedade e da comparação</summary>
+      <div class="stay-card__details-content">{{ stay.details | escape }}</div>
+    </details>
+  {%- endif -%}
+  <div class="stay-card__sources">
+    {%- if stay.official_url -%}<p class="stay-card__source"><a href="{{ stay.official_url | escape }}" target="_blank" rel="noopener noreferrer">Site oficial</a></p>{%- endif -%}
+    {%- if stay.booking_url -%}<p class="stay-card__source"><a href="{{ stay.booking_url | escape }}" target="_blank" rel="noopener noreferrer">Reservas oficiais</a></p>{%- endif -%}
+    {%- if stay.url -%}<p class="stay-card__source"><a href="{{ stay.url | escape }}" target="_blank" rel="noopener noreferrer">{{ stay.source_label | default: "Canal consultado" | escape }}</a></p>{%- endif -%}
+  </div>
 </article>
