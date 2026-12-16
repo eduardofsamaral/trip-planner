@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.48
+**Versão:** 5.49
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -475,7 +475,7 @@ Bairros e hospedagens são decisões relacionadas, mas pertencem a níveis difer
 - Cada card apresenta nome, região/micro-localização, adequação ao roteiro, preço e datas, quarto/privacidade, condições/pendências e fonte direta.
 - Aplicar obrigatoriamente três critérios de leitura: **(1)** dados essenciais de comparação sempre visíveis; **(2)** explicações extensas em disclosure nativo `<details>/<summary>`, inicialmente fechado; **(3)** alertas, restrições, riscos e condições importantes sempre visíveis, fora do disclosure.
 - Em `region-card`, manter visíveis nome/classificação e os três fatos equivalentes: acesso/posição, conveniência e limitações/deslocamentos. Todos usam o mesmo padrão em linha, com ícone à esquerda, título e descrição. O campo `tradeoff` usa `footsteps.svg`; não usar `trip/indicator.html` nem painel `.atlas-caution`. Reservar `details` para contexto complementar.
-- Em `stay-card`, manter visíveis nome/micro-localização, prioridade e estado de validação, avaliação quando disponível, adequação resumida, preço/datas e quarto/privacidade. O campo `conditions` permanece sempre visível como alerta/pendência; usar `details` apenas para contexto adicional que não seja necessário à decisão imediata.
+- Em `stay-card`, manter visíveis nome/micro-localização e apenas o selo de prioridade no cabeçalho; o estado de validação permanece no conteúdo-fonte e nas pendências, sem renderização como texto auxiliar, subtítulo, chip ou segundo selo. Exibir avaliação quando disponível, adequação resumida, preço/datas e quarto/privacidade. O campo `conditions` permanece sempre visível como alerta/pendência; usar `details` apenas para contexto adicional que não seja necessário à decisão imediata.
 - O disclosure deve usar semântica nativa, funcionar por teclado, ter foco visível e não depender de JavaScript. Ausência de `details` não deve gerar controle vazio.
 - O card prioritário pode receber destaque discreto; alternativas e referências não devem parecer aprovadas. Não usar cores como único meio de comunicar os estados.
 - Agrupar a leitura em candidatos prioritários e alternativas/referências quando isso reduzir ambiguidade. Não criar cards para preencher quantidade.
@@ -823,7 +823,7 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 
 ### Hospedagem — comparação escaneável
 - Separar a análise territorial de bairros/regiões dos dados de cada propriedade.
-- Ordem de leitura do card: **Nome + região → prioridade de pesquisa e estado de validação → avaliação (nota, volume, plataforma e data) → unidade/privacidade → preço total e datas → condições e pendências**.
+- Ordem de leitura do card: **Nome + região → selo de prioridade editorial → avaliação (nota, volume, plataforma e data) → unidade/privacidade → preço total e datas → condições e pendências**. O estado de validação não aparece no cabeçalho; permanece nos metadados e nas pendências.
 - Prioridade editorial, elegibilidade, seleção e reserva são estados diferentes e não podem ser fundidos.
 - Distinguir “Site oficial”, “Reservas oficiais” e canal de terceiro. Não rotular OTA como canal oficial da propriedade.
 
@@ -929,7 +929,7 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 
 - Em cards de bairros, classificar ressalvas como **compromissos da região** (padrão neutro e compacto), **pontos de atenção** (destaque moderado) ou **atenção importante** (aviso mais evidente). A classificação deve refletir a gravidade real; não tratar todo trade-off como risco.
 - O texto de ressalva permanece sempre visível. Não esconder distância, ruído, dependência de transporte, restrições ou riscos em disclosures.
-- Em hospedagem, adotar composição comparativa com imagem lateral opcional, prioridade e estado de validação, avaliação contextualizada e indicadores compactos de preço, localização e acomodação. A imagem deve ocupar uma fração do card, nunca a largura total no desktop; em mobile, pode passar para a faixa superior.
+- Em hospedagem, adotar composição comparativa com imagem lateral opcional, selo de prioridade editorial no cabeçalho, avaliação contextualizada e indicadores compactos de preço, localização e acomodação. O estado de validação permanece como metadado/pendência, sem texto auxiliar visível no cabeçalho. A imagem deve ocupar uma fração do card, nunca a largura total no desktop; em mobile, pode passar para a faixa superior.
 - Imagens de propriedades só podem ser usadas quando a propriedade estiver identificada corretamente e a origem, autorização/licença e crédito forem verificáveis. Sem imagem adequada, omitir o campo e preservar o layout sem espaço vazio.
 - Indicadores são atalhos de leitura, não substituem os dados completos de preço/datas e quarto/privacidade. Não inferir centralidade, categoria, cama, banheiro, serviços, preço ou elegibilidade sem evidência; marcar explicitamente o que precisa de confirmação.
 - Em restaurantes, ampliar moderadamente a fotografia lateral (referência desktop: 280–320 px de largura e 175–190 px de altura), mantendo texto ao lado. Em telas estreitas, empilhar imagem e texto sem rolagem horizontal.
@@ -1028,7 +1028,7 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 
 - Cards de hospedagem seguem a composição dos cards compactos de restaurantes: imagem à esquerda e conteúdo à direita, com empilhamento em telas estreitas e proporção de imagem 13:8.
 - Quando não houver imagem própria, exibir `/assets/images/hotel-placeholder.webp`; o fallback é uma imagem ilustrada de interior de quarto em WebP, decorativa, com `alt=""` e `aria-hidden="true"`.
-- Remover o ícone de cama ao lado do título. O nome, a região, a prioridade e o estado compõem o cabeçalho.
+- Remover o ícone de cama ao lado do título. O nome, a região e o selo de prioridade compõem o cabeçalho; o estado de validação não é renderizado nele.
 - Posicionar os indicadores de preço, localização e acomodação logo após a descrição. Usar chips compactos com ícone à esquerda, rótulo, valor e nota auxiliar quando houver, preservando os textos e a informação acessível.
 - Não alterar critérios, dados de comparação, estados, fontes, condições ou detalhes da hospedagem ao aplicar a mudança visual.
 
@@ -1070,3 +1070,9 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 - Restaurantes, comidas/bebidas e hospedagem usam a mesma tipografia nos valores dos chips: `--atlas-font-body`, `.75rem`, peso `650`, line-height `1.35` e cor `--atlas-accent-dark`.
 - A regra é aplicada por contrato CSS comum mesmo quando os componentes têm marcação própria. Notas auxiliares mantêm tamanho menor e cor secundária.
 - Não alterar fundos, bordas, ícones, espaçamentos ou geometria dos chips nesta padronização.
+
+### 5.49 — 16/12/2026: prioridade visível e status de hospedagem como metadado
+
+- O cabeçalho de `stay-card` exibe somente o selo de prioridade editorial; não renderizar `stay.status` como texto auxiliar, subtítulo, chip ou segundo selo.
+- Preservar o estado de validação no conteúdo-fonte e nas pendências decisórias. Sua ausência no cabeçalho não significa validação concluída, elegibilidade, seleção ou reserva.
+- Esta regra prevalece sobre descrições anteriores que mencionem prioridade e estado juntos na composição visível.

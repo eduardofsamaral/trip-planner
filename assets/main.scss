@@ -1150,7 +1150,6 @@ img { border-radius: 12px; }
 .stay-card__top-content { min-width: 0; }
 .stay-card__header { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: .5rem 1rem; }
 .stay-card__title { margin: 0; color: var(--atlas-accent-dark); font-size: var(--atlas-font-size-lg); }
-.stay-card__status { color: var(--atlas-muted); font-size: .72rem; font-weight: 600; text-align: right; }
 .stay-card__area { margin: .25rem 0 .65rem; color: var(--atlas-muted); font-size: .85rem; }
 .stay-card__indicators { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .55rem; margin: .9rem 0 .8rem; }
 .stay-card__indicator { display: grid; grid-template-columns: 1.1rem minmax(0, 1fr); grid-template-rows: auto auto; column-gap: .45rem; align-items: center; min-width: 0; padding: .55rem .7rem; border: 1px solid var(--atlas-line); border-radius: var(--atlas-radius-lg); background: var(--atlas-soft); }
@@ -1216,7 +1215,6 @@ img { border-radius: 12px; }
   .stay-card__indicators { grid-template-columns: 1fr; }
   .stay-card__facts { grid-template-columns: 1fr; }
   .restaurant-card--compact .restaurant-card__facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .stay-card__status { text-align: left; }
 }
 @media (max-width: 380px) {
   .stay-card__indicators { grid-template-columns: 1fr; }
@@ -1703,7 +1701,6 @@ img { border-radius: 12px; }
 .stay-card__area { margin: .25rem 0 0; color: var(--atlas-muted); font-size: .85rem; }
 .stay-card__labels { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: .35rem .65rem; min-width: 0; }
 .stay-card__priority { color: var(--atlas-accent-dark); font-size: .67rem; font-weight: 800; letter-spacing: .035em; text-transform: uppercase; }
-.stay-card__status { color: var(--atlas-muted); font-size: .72rem; font-weight: 600; text-align: right; }
 .stay-card__rating { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .45rem; margin: 0; color: var(--atlas-muted); font-size: .75rem; }
 .stay-card__rating strong { color: var(--atlas-accent-dark); font-size: var(--atlas-font-size-md); }
 .stay-card__rating span { overflow-wrap: anywhere; }
@@ -1714,7 +1711,6 @@ img { border-radius: 12px; }
   .stay-card__photo { width: 100%; max-width: 400px; aspect-ratio: 13 / 8; }
   .stay-card__photo img { height: 100%; max-height: none; }
   .stay-card__labels { justify-content: flex-start; }
-  .stay-card__status { text-align: left; }
 }
 @media (max-width: 440px) {
   .stay-card__labels { flex-direction: column; align-items: flex-start; }

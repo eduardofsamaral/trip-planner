@@ -19,6 +19,7 @@ def test_stay_card_matches_compact_restaurant_layout():
     assert 'variant="chip"' in template
     assert ".stay-card__photo { width: 100%; max-width: 400px; aspect-ratio: 13 / 8;" in styles
     assert ".stay-card__indicators .atlas-indicator--chip" in styles
+    assert ".stay-card__status" not in styles
     assert 'include.variant == "chip"' in indicator
     assert 'class="atlas-indicator atlas-indicator--chip"' in indicator
 
