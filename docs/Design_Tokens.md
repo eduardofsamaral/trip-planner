@@ -6,7 +6,7 @@ permalink: /metodo/design-tokens/
 
 # Design Tokens — Sistema Visual do Site
 
-**Versão:** 1.9  
+**Versão:** 2.0  
 **Fonte de implementação:** `assets/main.scss`, bloco `:root`.  
 **Escopo:** tokens semânticos para a interface publicada. Não define a estrutura HTML nem o layout de componentes.
 
@@ -128,6 +128,7 @@ A biblioteca de ícones funcionais do projeto fica em `assets/icons/`. Os arquiv
 | Arquivo | Significado | Uso editorial |
 |---|---|---|
 | `clock.svg` | Horário de funcionamento | Abertura/fechamento e horários publicados |
+| `meal-time.svg` | Momento de consumo | Tipo de refeição e momento indicado para consumir pratos/bebidas |
 | `timer.svg` | Duração | Tempo estimado de visita ou deslocamento |
 | `sunrise.svg` | Janela sazonal / melhor momento | Quando visitar; não usar para horário de funcionamento |
 | `ticket.svg` | Ingresso | Entrada, tarifa e bilhete |
@@ -143,14 +144,14 @@ A biblioteca de ícones funcionais do projeto fica em `assets/icons/`. Os arquiv
 
 Os ícones seguem geometria `24 × 24`, traço arredondado de `1.8` e cor de acento `#37685b`. `currentColor` não é usado nos ícones funcionais para evitar variação acidental entre contextos. Ícones são decorativos quando acompanhados por rótulo textual: usar `alt=""` e `aria-hidden="true"`. Nunca depender apenas do pictograma para comunicar preço, horário, prioridade, segurança ou estado de reserva.
 
-A biblioteca é intencionalmente pequena e semântica. `footsteps.svg` é a representação canônica de esforço físico e deslocamentos; `timer.svg`, de duração; `clock.svg`, de horários e momento de consumo. Os antigos `footprints.svg`, `stopwatch.svg` e `meal.svg` foram retirados por duplicarem intenções já cobertas. Antes de criar um novo arquivo, verificar se um ícone existente representa a mesma intenção. Não duplicar variantes apenas por preferência estética. Imagens SVG devem usar caminho local com `relative_url`; não carregar bibliotecas externas ou emojis como substitutos de ícones funcionais do sistema.
+A biblioteca é intencionalmente pequena e semântica. `footsteps.svg` é a representação canônica de esforço físico e deslocamentos; `timer.svg`, de duração; `clock.svg`, de horários de funcionamento; `meal-time.svg`, de momento de consumo. Os antigos `footprints.svg`, `stopwatch.svg` e `meal.svg` foram retirados por duplicarem intenções já cobertas; `meal-time.svg` é um novo desenho distinto e aprovado para o conceito específico de refeição. Antes de criar um novo arquivo, verificar se um ícone existente representa a mesma intenção. Não duplicar variantes apenas por preferência estética. Imagens SVG devem usar caminho local com `relative_url`; não carregar bibliotecas externas ou emojis como substitutos de ícones funcionais do sistema.
 
 ## 8. Aplicação piloto no Egito
 
 A biblioteca é aplicada aos componentes do piloto sem unificar suas estruturas:
 
 - `experience-card`: `timer.svg` para duração; `clock.svg` para funcionamento; `sunrise.svg` para sazonalidade; `ticket.svg` para ingresso; `footsteps.svg` para o quinto indicador opcional de esforço físico, quando útil.
-- `food-card`: `utensils.svg` para perfil culinário; `clock.svg` para momento de consumo; `map-pin.svg` para relação territorial.
+- `food-card`: `utensils.svg` para perfil culinário; `meal-time.svg` para momento de consumo; `map-pin.svg` para relação territorial.
 - `restaurant-card`: `utensils.svg` para especialidade; `map-pin.svg` para localização; `clock.svg` para funcionamento; `price-tag.svg` para faixa de preço quando houver esse campo.
 - `region-card`: `train.svg`, `shopping-bag.svg` e `footsteps.svg` para os três fatos equivalentes de acesso, conveniência e limitações/deslocamentos; todos usam o padrão em linha `.region-card__fact`, com ícone à esquerda, título e descrição.
 - `stay-card`: `bed.svg` para identificação de hospedagem.
@@ -169,6 +170,7 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 - **1.6 — 16/12/2026:** `footsteps.svg` passa a identificar o quinto indicador opcional de esforço físico nas fichas de atrações, sem torná-lo obrigatório.
 - **1.7 — 16/12/2026:** removidos `meal-time.svg` (substituído por `clock.svg`) e `scale.svg` (substituído por `footsteps.svg` no card de regiões); `calendar-check.svg` e `star.svg` permanecem como recursos sem uso atual, preservados para necessidades futuras semanticamente distintas.
 - **1.9 — 16/12/2026:** validação final do isolamento de `food-card` e `restaurant-card`; regras de grade e tipografia passam a ser declaradas separadamente por componente, e estilos legados sem correspondência no HTML do restaurante são removidos.
+- **2.0 — 16/12/2026:** adicionado `meal-time.svg` para momento de consumo, separando-o de `clock.svg` (funcionamento) e `utensils.svg` (perfil culinário).
 
 
 ## 8. Convenção cromática dos títulos e subseções
