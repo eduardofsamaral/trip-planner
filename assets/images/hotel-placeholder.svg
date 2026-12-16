@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Ilustração simples de fachada de hotel">
+  <rect width="800" height="480" fill="#f8f0e6"/>
+  <g fill="#c4c58f" opacity=".9">
+    <path d="M0 0h18c20 26 34 48 43 76C36 57 16 35 0 30Z"/>
+    <path d="M28 0c32 17 53 39 68 69C66 55 43 38 28 0Z"/>
+    <path d="M74 0c36 9 61 28 83 55-37-12-63-28-83-55Z"/>
+    <path d="M0 66c28 0 51 12 69 35-30-3-52-12-69-35Z"/>
+  </g>
+  <ellipse cx="402" cy="440" rx="337" ry="15" fill="#e5d9c8"/>
+  <g>
+    <path d="M188 150 225 102h354l35 48v274H188Z" fill="#e9d7bd"/>
+    <path d="M225 102h354v49H225Z" fill="#d7c6ad"/>
+    <path d="M205 151h394v18H205Z" fill="#b8b99a"/>
+    <path d="M215 169h374v255H215Z" fill="#f1e3cf"/>
+    <path d="M215 169h374v15H215Z" fill="#d7c6ad"/>
+    <g fill="#a6ad8c">
+      <path d="M254 210h106v104H254Z"/>
+      <path d="M440 210h106v104H440Z"/>
+    </g>
+    <g fill="#e9e0cd">
+      <path d="M263 219h88v86h-88Z"/>
+      <path d="M449 219h88v86h-88Z"/>
+    </g>
+    <g stroke="#a6ad8c" stroke-width="8">
+      <path d="M307 219v86M263 262h88M493 219v86M449 262h88"/>
+    </g>
+    <path d="M352 424V320c0-8 7-15 15-15h83c8 0 15 7 15 15v104Z" fill="#87977f"/>
+    <path d="M365 424V325c0-6 5-11 11-11h65c6 0 11 5 11 11v99Z" fill="#c9c7aa"/>
+    <path d="M398 314v110" stroke="#87977f" stroke-width="5"/>
+    <circle cx="430" cy="372" r="4" fill="#87977f"/>
+    <rect x="336" y="185" width="127" height="13" rx="6" fill="#c4b49e"/>
+    <path d="M369 185v-17h61v17" fill="none" stroke="#a6ad8c" stroke-width="5"/>
+    <circle cx="399" cy="176" r="5" fill="#a6ad8c"/>
+  </g>
+  <g fill="#a8b18e">
+    <path d="M595 362c-28-37-18-79 13-95 8 37 7 65-13 95Z"/>
+    <path d="M614 361c-8-44 13-75 48-79-4 38-18 65-48 79Z"/>
+    <path d="M606 382c17-36 50-48 77-29-22 28-48 40-77 29Z"/>
+    <path d="M635 411c10-29 36-42 62-30-15 23-36 35-62 30Z"/>
+  </g>
+  <g>
+    <path d="M92 369h73l-9 61h-55Z" fill="#c8aa7e"/>
+    <path d="M129 370c-27-27-24-58-4-75 16 25 17 49 4 75Z" fill="#9eaa83"/>
+    <path d="M132 370c-5-35 15-57 42-58-4 28-19 48-42 58Z" fill="#b4b990"/>
+    <path d="M119 373c-31-16-39-43-25-64 24 17 34 37 25 64Z" fill="#a4ad86"/>
+  </g>
+  <g fill="#d8c8ad" opacity=".55">
+    <rect x="198" y="340" width="17" height="12" rx="2"/>
+    <rect x="577" y="257" width="12" height="9" rx="2"/>
+    <rect x="228" y="385" width="13" height="9" rx="2"/>
+  </g>
+</svg>
