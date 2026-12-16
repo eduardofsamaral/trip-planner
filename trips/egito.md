@@ -42,7 +42,7 @@ facts:
     note: "Limite do projeto: 30 dias"
   - label: "Orçamento · 2 pessoas"
     value: "R$ 37.200–54.000"
-    note: "Estimativa atualizada · não é cotação"
+    note: "Provisão histórica · não é orçamento validado"
 gallery:
   - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Giza-Pyramids.jpg?width=1200"
     alt: "Panorama das Pirâmides de Gizé no deserto"
@@ -315,7 +315,7 @@ end_city: "Recife"
 
 **Janela principal:** fevereiro–março de 2027; datas representativas de 23/02–10/03/2027, aprovadas como referência de planejamento, não como passagens ou reservas.
 
-**Duração e custo:** 16 dias porta a porta, 13 noites; estimativa de R$ 37.200–54.000 para duas pessoas, reavaliada para a sequência atual e excursão compartilhada a Abu Simbel desde Aswan. Pernoite não incluída.
+**Duração e custo:** 16 dias porta a porta, 13 noites; R$ 37.200–54.000 é uma provisão histórica para duas pessoas, ainda não recalculada para fevereiro–março de 2027 nem validada para a sequência e o calendário atuais. Pernoite em Abu Simbel não incluída.
 
 **Viabilidade preliminar:** viável em duração; operação pendente de confirmar voos internacionais/domésticos, trem Aswan–Luxor, bilhetes ferroviários, excursões e logística de Abu Simbel.
 
@@ -370,7 +370,7 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 
 #### Orçamento resumido e custo-benefício
 
-**Estimativa atualizada de planejamento para duas pessoas:** **R$ 37.200–54.000**, com contingência de 10%, para 16 dias e 13 noites na sequência Cairo/Gizé → Aswan → Luxor → Cairo, incluindo excursão compartilhada organizada a Abu Simbel desde Aswan. A mudança de ordem mantém dois voos domésticos e um deslocamento terrestre/ferroviário entre as bases; a faixa global permanece como provisão, não cotação. A variante com pernoite em Abu Simbel não está incluída.
+**Provisão histórica de planejamento para duas pessoas:** **R$ 37.200–54.000**, originalmente modelada para outro calendário e ainda não recalculada para fevereiro–março de 2027. Embora o escopo logístico atual considere 16 dias, 13 noites e excursão compartilhada organizada a Abu Simbel desde Aswan, a faixa não deve ser interpretada como orçamento atualizado ou validado. A variante com pernoite em Abu Simbel não está incluída.
 
 #### Rota detalhada e sequência geográfica
 
@@ -387,8 +387,6 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 - **Alternativa curta:** Cairo/Gizé + Luxor, aproximadamente 10–13 dias incluindo voos; Aswan/Abu Simbel ficariam fora dessa configuração.
 
 #### Distribuição de noites e estratégia de permanência
-
-##### Distribuição de noites e estratégia de permanência
 
 | Base / bloco | Datas de hospedagem | Noites | Estratégia |
 |---|---|---:|---|
@@ -1766,7 +1764,7 @@ Os mapas representam os grupos efetivamente considerados. São referências visu
 
 **Escopo transversal:** esta seção reúne voos internacionais, deslocamentos entre cidades-base, conexões e excursões/deslocamentos especiais. A mobilidade urbana de Cairo/Gizé, Aswan e Luxor está descrita dentro de cada cidade-base e não é repetida aqui.
 
-Esta seção reúne os deslocamentos da viagem, do voo internacional ao transporte local. Os tempos e as modalidades abaixo são referências de planejamento, não horários ou serviços confirmados. Custos específicos por trecho ainda precisam ser cotados para as datas escolhidas.
+Esta seção reúne os voos internacionais, os deslocamentos entre cidades-base, as conexões e as excursões especiais. A mobilidade urbana está detalhada dentro de cada cidade-base. Os tempos e as modalidades abaixo são referências de planejamento, não horários ou serviços confirmados. Custos específicos por trecho ainda precisam ser cotados para as datas escolhidas.
 
 <div class="transport-summary" role="group" aria-label="Resumo dos deslocamentos principais">
   <p class="transport-summary__eyebrow">Percurso principal · Recife e Alto Egito</p>
@@ -1929,7 +1927,7 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
   - Confirmar aeroportos, franquia de bagagem e tempo de deslocamento até a hospedagem ou terminal internacional.
 </div>
 
-#### 4. Excursão e deslocamento especial
+#### 3. Excursão e deslocamento especial
 
 <div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚌</span><div><h5>Aswan → Abu Simbel → Aswan</h5><span class="transport-card__subtitle">Excursão opcional de dia inteiro</span></div><span class="transport-card__status transport-card__status--review">Operação a confirmar</span></div>
@@ -1970,7 +1968,7 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
   <p class="transport-card__note"><strong>Impacto no calendário:</strong> a excursão compartilhada permanece como referência de planejamento, ainda sujeita à confirmação do operador. O dia seguinte em Aswan continua reservado para recuperação e margem. Não combinar Abu Simbel, outro deslocamento longo e voo internacional no mesmo dia.</p>
 </div>
 
-#### 5. Prioridades para contratação e reconfirmação
+#### 4. Prioridades para contratação e reconfirmação
 
 1. Definir os voos internacionais REC–CAI e CAI–REC (ou alternativa multi-city), em bilhete único sempre que possível e com conexões protegidas.
 2. Confirmar o trecho Luxor–Cairo, pois ele condiciona o retorno internacional; preservar a noite final de margem no Cairo.
@@ -1990,7 +1988,7 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
 
 **Escopo atualizado:** duas pessoas, quarto duplo confortável (categoria intermediária/4 estrelas bem avaliada, banheiro privativo e ar-condicionado), 16 dias porta a porta, 13 noites distribuídas em Cairo/Gizé (5), Aswan (4), Luxor (3) e Cairo final (1), voos internacionais desde/para Recife, dois voos domésticos (Cairo–Aswan e Luxor–Cairo), trem diurno ou transfer organizado Aswan–Luxor, deslocamentos locais, excursão compartilhada organizada de um dia a Abu Simbel desde Aswan, atrações principais, refeições regulares, seguro e vistos. A excursão compartilhada é estimada em aproximadamente 10 horas e exige saída muito cedo; o dia seguinte em Aswan fica livre para recuperação/margem. A estimativa não inclui pernoite em Abu Simbel, cruzeiro pelo Nilo, tumbas especiais nem entrada no interior de Quéops.
 
-**Revisão da estimativa:** a ordem das bases mudou, mas a estrutura mantém dois voos domésticos e um deslocamento entre Aswan e Luxor. Abu Simbel foi modelado como excursão organizada compartilhada desde Aswan, em vez de presumir pernoite ou voo doméstico. A faixa total de R$ 37.200–54.000 foi originalmente modelada para março–abril e ainda não foi recalculada para fevereiro–março, para o calendário de 24/02–09/03 ou para os efeitos operacionais do Ramadã/Eid. Mantê-la apenas como provisão histórica provisória, não como orçamento validado. Recalcular passagens, hospedagem, transportes, alimentação e atrações após obter cotações equivalentes. A variante com pernoite em Abu Simbel exige orçamento separado.
+**Status da estimativa:** a faixa de R$ 37.200–54.000 foi originalmente modelada para março–abril e não foi recalculada para fevereiro–março de 2027, para o calendário de 24/02–09/03 nem para os efeitos operacionais do Ramadã/Eid. Portanto, deve ser tratada exclusivamente como referência histórica de provisão, não como orçamento vigente, atualizado ou validado. O escopo atual — dois voos domésticos, deslocamento entre Aswan e Luxor e excursão compartilhada a Abu Simbel — descreve a logística pretendida, mas não atualiza os preços. Recalcular passagens, hospedagem, transportes, alimentação e atrações com cotações equivalentes antes de usar qualquer total para decisão financeira. A variante com pernoite em Abu Simbel exige orçamento separado.
 
 **Referências de preço consultadas em 14/12/2026:**
 - KAYAK indica voos REC–CAI de ida e volta normalmente entre R$ 7.012 e R$ 8.745 por pessoa para buscas com partida em abril nos últimos 12 meses; uma oferta recente foi inferior, mas sujeita a disponibilidade. Para 2027, a faixa internacional abaixo é uma provisão ampliada, não uma tarifa disponível: https://www.kayak.com.br/voos/Recife-Guararapes-Intl-REC/Cairo-CAI
@@ -2037,7 +2035,7 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
 | Transportes e funcionamento | Voos domésticos, trens e excursões operam ao longo do ano, mas horários de 2027 ainda precisam ser confirmados. Durante o Ramadã, alguns horários comerciais e de serviços podem mudar; o Eid pode afetar a operação terrestre e a demanda. | Mesma estrutura de transportes; clima de novembro costuma favorecer passeios longos. Não há base para prometer maior frequência ou confiabilidade. |
 | Risco principal | Ramadã durante a viagem e coincidência próxima do Eid; noites frias no sul e eventual vento/poeira. | Calor ainda elevado em outubro; maior procura e custo em novembro. |
 
-**Orçamento comparável modelado para o casal:**
+**Tabela histórica de provisões por temporada — não recalculada para o calendário atual:**
 
 | Categoria | Principal — fev/mar 2027 | Alternativo — out/nov 2027 |
 |---|---:|---:|
@@ -2053,7 +2051,7 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
 | **Contingência (10%)** | **R$ 3.385–4.910** | **R$ 3.465–5.060** |
 | **Total do casal** | **R$ 37.200–54.000** | **R$ 38.100–55.700** |
 
-A comparação financeira abaixo ainda reproduz a modelagem anterior de março–abril; ela não foi recalculada para fevereiro–março e não deve ser usada para concluir que uma janela é mais barata. A diferença estimada é pequena diante da incerteza das tarifas futuras e da sobreposição das faixas. O acréscimo da alternativa é uma hipótese conservadora para a pressão de hospedagem em novembro, não um percentual cotado nem uma previsão de preço. O levantamento sazonal de Luxor registrou média de €112 em outubro, €136 em novembro, €113 em março e €112 em abril em uma amostra de dez hotéis; isso sustenta apenas a direção possível do efeito, não o custo exato da viagem: https://stayversus.com/en/egypt/luxor/prices/
+Os valores desta tabela reproduzem a modelagem anterior de março–abril; não foram recalculados para fevereiro–março nem validados para as datas de 2027. Não devem ser usados como orçamento atual, para comparar o custo real das temporadas ou para concluir que uma janela é mais barata. A diferença indicada é apenas um resultado da modelagem histórica e não uma estimativa confiável para as datas escolhidas. O acréscimo da alternativa é uma hipótese conservadora para a pressão de hospedagem em novembro, não um percentual cotado nem uma previsão de preço. O levantamento sazonal de Luxor registrou média de €112 em outubro, €136 em novembro, €113 em março e €112 em abril em uma amostra de dez hotéis; isso sustenta apenas a direção possível do efeito, não o custo exato da viagem: https://stayversus.com/en/egypt/luxor/prices/
 
 #### Decisão sazonal
 
@@ -2063,7 +2061,7 @@ A comparação financeira abaixo ainda reproduz a modelagem anterior de março�
 - Novembro pode justificar a troca se a prioridade absoluta for clima mais ameno no sul e houver flexibilidade de datas e orçamento.
 - **Recomendação:** conservar fevereiro–março/2027 como base orçamentária e reavaliar a janela antes da compra, quando horários e tarifas aplicáveis estiverem publicados. Não há evidência suficiente para afirmar que uma janela será substancialmente mais barata.
 
-> Todos os valores de 2027 são estimativas modeladas com referências observadas em dezembro de 2026; as faixas foram mantidas como provisões de planejamento, sem aplicar desconto automático por antecipação de um ano. Não são cotações, disponibilidade ou reservas. Reconfirmar tarifas, horários, câmbio, regras de entrada, alertas de segurança e operação de transportes antes de qualquer compra.
+> Os valores financeiros apresentados nesta seção são provisões históricas, baseadas em referências observadas em dezembro de 2026 e em uma modelagem anterior de calendário. Não foram recalculados nem validados para as datas atuais do roteiro. Não são cotações, disponibilidade ou reservas; não usar como orçamento vigente sem nova pesquisa e cálculo por categoria. Reconfirmar tarifas, horários, câmbio, regras de entrada, alertas de segurança e operação de transportes antes de qualquer compra.
 
 <!-- PUBLIC:START -->
 
