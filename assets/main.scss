@@ -884,11 +884,6 @@ img { border-radius: 12px; }
 .restaurant-card--compact .restaurant-card__restaurant-credit { margin: .35rem 0 .75rem; color: var(--atlas-muted); font-size: var(--atlas-font-size-xs); line-height: 1.4; text-align: left; }
 .restaurant-card--compact .restaurant-card__restaurant-credit a { color: inherit; text-decoration: underline; }
 .restaurant-card--compact .restaurant-card__facts { display: flex; flex-wrap: wrap; align-items: stretch; gap: .55rem; margin: 1rem 0; }
-.restaurant-card--compact .restaurant-card__fact { display: grid; align-content: start; gap: .22rem; flex: 1 1 190px; min-width: 0; max-width: 100%; padding: .55rem .75rem; border: 1px solid var(--atlas-line); border-radius: var(--atlas-radius-lg); background: var(--atlas-soft); }
-.restaurant-card--compact .restaurant-card__fact-heading { display: flex; align-items: center; gap: .42rem; min-width: 0; }
-.restaurant-card--compact .restaurant-card__fact-heading > span { min-width: 0; color: var(--atlas-muted); font-family: var(--atlas-font-body); font-size: .68rem; font-weight: 750; text-transform: uppercase; letter-spacing: .055em; }
-.restaurant-card--compact .restaurant-card__fact img { position: static; display: block; flex: 0 0 1.05rem; width: 1.05rem !important; height: 1.05rem !important; max-width: 1.05rem !important; max-height: 1.05rem !important; margin: 0 !important; padding: 0; object-fit: contain; border: 0; border-radius: 0; }
-.restaurant-card--compact .restaurant-card__fact strong { color: var(--atlas-accent-dark, var(--atlas-accent)); font-family: var(--atlas-font-body); font-size: .95rem; font-weight: 700; line-height: 1.3; overflow-wrap: anywhere; }
 .restaurant-card--compact .restaurant-card__more { margin: .15rem 0 0; padding-top: .7rem; border-top: 1px solid var(--atlas-line); }
 .restaurant-card--compact .restaurant-card__more > summary { display: flex; align-items: center; justify-content: space-between; gap: .6rem; width: 100%; color: var(--atlas-accent-dark); cursor: pointer; list-style: none; font-size: .72rem; font-weight: 700; line-height: 1.4; }
 .restaurant-card--compact .restaurant-card__more > summary::-webkit-details-marker { display: none; }
@@ -1221,14 +1216,11 @@ img { border-radius: 12px; }
   .stay-card__indicators { grid-template-columns: 1fr; }
   .stay-card__facts { grid-template-columns: 1fr; }
   .restaurant-card--compact .restaurant-card__facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .restaurant-card--compact .restaurant-card__fact:nth-child(3) { border-left: 0; }
-  .restaurant-card--compact .restaurant-card__fact:nth-child(n+3) { border-top: 1px solid var(--atlas-line); }
   .stay-card__status { text-align: left; }
 }
 @media (max-width: 380px) {
   .stay-card__indicators { grid-template-columns: 1fr; }
   .restaurant-card--compact .restaurant-card__facts { grid-template-columns: 1fr; }
-  .restaurant-card--compact .restaurant-card__fact + .restaurant-card__fact { border-left: 0; border-top: 1px solid var(--atlas-line); }
 }
 
 
@@ -1554,7 +1546,10 @@ img { border-radius: 12px; }
   font-size: var(--atlas-heading-chapter);
   line-height: var(--atlas-line-height-tight);
 }
-.trip-page--egypt .food-card__header .food-card__title,
+.trip-page--egypt .food-card__header .food-card__title {
+  font-size: var(--atlas-heading-card);
+  line-height: var(--atlas-line-height-tight);
+}
 .trip-page--egypt .restaurant-card--compact .restaurant-card__title {
   font-size: var(--atlas-heading-card);
   line-height: var(--atlas-line-height-tight);
@@ -1594,9 +1589,19 @@ img { border-radius: 12px; }
 .atlas-indicator__value { color: var(--atlas-accent-dark); font-family: var(--atlas-font-body); font-size: .95rem; font-weight: 700; line-height: 1.35; overflow-wrap: anywhere; }
 .atlas-indicator__note { grid-column: 1; color: var(--atlas-muted); font-family: var(--atlas-font-body); font-size: .76rem; line-height: 1.45; overflow-wrap: anywhere; }
 .atlas-indicator__icon { grid-column: 2; grid-row: 1; display: block; width: 1.5rem !important; height: 1.5rem !important; max-width: 1.5rem !important; max-height: 1.5rem !important; margin: .05rem 0 0 !important; padding: 0; object-fit: contain; border: 0; border-radius: 0; }
-.experience-card__stats, .restaurant-card--compact .restaurant-card__facts, .stay-card__indicators { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); align-items: stretch; gap: .65rem; margin: 1rem 0; }
+.experience-card__stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); align-items: stretch; gap: .65rem; margin: 1rem 0; }
+.restaurant-card--compact .restaurant-card__facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); align-items: stretch; gap: .65rem; margin: 1rem 0; }
+.stay-card__indicators { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); align-items: stretch; gap: .65rem; margin: 1rem 0; }
 .atlas-indicator--compact { padding: .48rem .65rem; }
 .atlas-indicator--compact .atlas-indicator__value { font-size: .82rem; }
 .atlas-indicator--compact .atlas-indicator__icon { width: 1.1rem !important; height: 1.1rem !important; max-width: 1.1rem !important; max-height: 1.1rem !important; }
-@media (max-width: 720px) { .experience-card__stats, .restaurant-card--compact .restaurant-card__facts, .stay-card__indicators { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; } }
-@media (max-width: 440px) { .experience-card__stats, .restaurant-card--compact .restaurant-card__facts, .stay-card__indicators { grid-template-columns: 1fr; } }
+@media (max-width: 720px) {
+  .experience-card__stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+  .restaurant-card--compact .restaurant-card__facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+  .stay-card__indicators { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+}
+@media (max-width: 440px) {
+  .experience-card__stats { grid-template-columns: 1fr; }
+  .restaurant-card--compact .restaurant-card__facts { grid-template-columns: 1fr; }
+  .stay-card__indicators { grid-template-columns: 1fr; }
+}

@@ -108,11 +108,15 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn("Não aplicar `.atlas-indicator` nem `trip/indicator.html` aos chips gastronômicos", tokens)
 
     def test_indicator_grids_share_responsive_columns(self):
-        shared_grid = r"\.experience-card__stats, \.restaurant-card--compact \.restaurant-card__facts, \.stay-card__indicators\s*\{[^}]*display:\s*grid"
-        self.assertRegex(SCSS, shared_grid)
-        self.assertIn("grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr))", SCSS)
-        self.assertIn("@media (max-width: 720px)", SCSS)
-        self.assertIn("@media (max-width: 440px)", SCSS)
+        for selector in (
+            r"\.experience-card__stats",
+            r"\.restaurant-card--compact \.restaurant-card__facts",
+            r"\.stay-card__indicators",
+        ):
+            self.assertRegex(SCSS, selector + r"\s*\{[^}]*display:\s*grid")
+            self.assertRegex(SCSS, selector + r"\s*\{[^}]*grid-template-columns:\s*repeat\(auto-fit")
+            self.assertRegex(SCSS, r"@media \(max-width: 720px\)[\s\S]*?" + selector + r"\s*\{[^}]*grid-template-columns:\s*repeat\(2")
+            self.assertRegex(SCSS, r"@media \(max-width: 440px\)[\s\S]*?" + selector + r"\s*\{[^}]*grid-template-columns:\s*1fr")
 
 
     def test_caution_panels_share_background_and_severity_styles(self):
@@ -161,6 +165,15 @@ class ComparisonCardVisualTests(unittest.TestCase):
             self.assertNotIn(f"`{filename}`", tokens.split("## 8. Aplicação piloto no Egito")[0])
         self.assertTrue((ROOT / "assets" / "icons" / "calendar-check.svg").exists())
         self.assertTrue((ROOT / "assets" / "icons" / "star.svg").exists())
+
+
+    def test_food_and_restaurant_styles_remain_structurally_isolated(self):
+        rules = re.findall(r"([^{}]+)\{[^{}]*\}", SCSS)
+        for selector_group in rules:
+            if "food-card" in selector_group and "restaurant-card" in selector_group:
+                self.fail(f"Seletor acopla food-card e restaurant-card: {selector_group.strip()}")
+        self.assertNotRegex(SCSS, r"\.restaurant-card__fact(?:\s|[.#:\[])")
+        self.assertNotIn("restaurant-card__fact-heading", SCSS)
 
 if __name__ == "__main__":
     unittest.main()
