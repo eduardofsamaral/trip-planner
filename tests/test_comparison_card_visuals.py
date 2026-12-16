@@ -59,7 +59,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn("CC BY-SA 4.0", (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
 
     def test_all_card_types_use_the_shared_indicator_include(self):
-        for filename in ("experience-card.html", "food-card.html", "restaurant-card.html", "stay-card.html"):
+        for filename in ("experience-card.html", "restaurant-card.html", "stay-card.html"):
             content = (ROOT / "_includes" / "trip" / filename).read_text(encoding="utf-8")
             self.assertIn("include trip/indicator.html", content, filename)
 
@@ -84,7 +84,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
     def test_compact_variant_changes_density_without_reversing_structure(self):
         self.assertIn(".atlas-indicator--compact", SCSS)
         self.assertIn(".atlas-indicator--compact .atlas-indicator__icon", SCSS)
-        self.assertIn('variant="compact"', (ROOT / "_includes" / "trip" / "food-card.html").read_text(encoding="utf-8"))
+        self.assertNotIn('variant="compact"', (ROOT / "_includes" / "trip" / "food-card.html").read_text(encoding="utf-8"))
         self.assertIn("grid-column: 2", SCSS)
         self.assertIn("grid-column: 1", SCSS)
 
@@ -95,8 +95,16 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn(".food-card__chip { display: inline-flex", SCSS)
         self.assertIn(".food-card__facts > .food-card__chip", SCSS)
 
+    def test_food_dish_facts_keep_their_original_decorative_chip_pattern(self):
+        food = (ROOT / "_includes" / "trip" / "food-card.html").read_text(encoding="utf-8")
+        self.assertEqual(food.count('class="food-card__chip"'), 3)
+        self.assertNotIn("include trip/indicator.html", food)
+        self.assertIn(".food-card--dish .food-card__facts { display: flex", SCSS)
+        self.assertIn(".food-card--dish .food-card__chip { display: inline-flex", SCSS)
+        self.assertIn("background: var(--atlas-soft)", SCSS)
+
     def test_indicator_grids_share_responsive_columns(self):
-        shared_grid = r"\.experience-card__stats, \.food-card__facts, (?:\.food-card--dish \.food-card__facts, )?\.restaurant-card--compact \.restaurant-card__facts, \.stay-card__indicators\s*\{[^}]*display:\s*grid"
+        shared_grid = r"\.experience-card__stats, \.restaurant-card--compact \.restaurant-card__facts, \.stay-card__indicators\s*\{[^}]*display:\s*grid"
         self.assertRegex(SCSS, shared_grid)
         self.assertIn("grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr))", SCSS)
         self.assertIn("@media (max-width: 720px)", SCSS)
