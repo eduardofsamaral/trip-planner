@@ -1,32 +1,34 @@
 {%- assign heading_level = include.heading_level | default: 5 -%}
 <article class="restaurant-card restaurant-card--compact" aria-label="{{ include.title | escape }}">
-  <header class="restaurant-card__header">
-    <div class="restaurant-card__identity">
-      <span class="restaurant-card__icon" aria-hidden="true"><img src="{{ '/assets/icons/utensils.svg' | relative_url }}" alt=""></span>
-      <div class="restaurant-card__identity-copy">
-        <h{{ heading_level }} class="restaurant-card__title">{{ include.title | escape }}</h{{ heading_level }}>
-        {% if include.eyebrow %}<p class="restaurant-card__area">{{ include.eyebrow | escape }}</p>{% endif %}
+  <div class="restaurant-card__restaurant-overview">
+    <figure class="restaurant-card__photo{% unless include.image %} restaurant-card__photo--fallback{% endunless %}">
+      {% if include.image %}
+        <img src="{{ include.image | escape }}" alt="{{ include.image_alt | default: include.title | escape }}" loading="lazy">
+      {% else %}
+        <img src="{{ '/assets/images/restaurant-placeholder.webp' | relative_url }}" alt="" loading="lazy" aria-hidden="true">
+      {% endif %}
+    </figure>
+    <div class="restaurant-card__top-content">
+      <header class="restaurant-card__header">
+        <div class="restaurant-card__identity">
+          <span class="restaurant-card__icon" aria-hidden="true"><img src="{{ '/assets/icons/utensils.svg' | relative_url }}" alt=""></span>
+          <div class="restaurant-card__identity-copy">
+            <h{{ heading_level }} class="restaurant-card__title">{{ include.title | escape }}</h{{ heading_level }}>
+            {% if include.eyebrow %}<p class="restaurant-card__area">{{ include.eyebrow | escape }}</p>{% endif %}
+          </div>
+        </div>
+        {% if include.tag %}<span class="restaurant-card__tag{% if include.tag_style == 'status' %} restaurant-card__tag--status{% elsif include.tag_style == 'evidence' %} restaurant-card__tag--evidence{% elsif include.tag_style == 'priority' %} restaurant-card__tag--{{ include.priority | default: 'must-see' }}{% endif %}">{{ include.tag | escape }}</span>{% endif %}
+      </header>
+      {% if include.lead %}<p class="restaurant-card__lead">{{ include.lead | escape }}</p>{% endif %}
+      <div class="restaurant-card__facts" aria-label="Informações do estabelecimento">
+        {% if include.fact1_label and include.fact1_value %}<span class="restaurant-card__chip" aria-label="{{ include.fact1_label | escape }}: {{ include.fact1_value | escape }}" title="{{ include.fact1_label | escape }}">{% if include.fact1_icon %}<img src="{{ include.fact1_icon | relative_url }}" alt="" aria-hidden="true">{% endif %}<span>{{ include.fact1_value | escape }}</span></span>{% endif %}
+        {% if include.fact2_label and include.fact2_value %}<span class="restaurant-card__chip" aria-label="{{ include.fact2_label | escape }}: {{ include.fact2_value | escape }}" title="{{ include.fact2_label | escape }}">{% if include.fact2_icon %}<img src="{{ include.fact2_icon | relative_url }}" alt="" aria-hidden="true">{% endif %}<span>{{ include.fact2_value | escape }}</span></span>{% endif %}
+        {% if include.fact3_label and include.fact3_value %}<span class="restaurant-card__chip" aria-label="{{ include.fact3_label | escape }}: {{ include.fact3_label | escape }}: {{ include.fact3_value | escape }}" title="{{ include.fact3_label | escape }}">{% if include.fact3_icon %}<img src="{{ include.fact3_icon | relative_url }}" alt="" aria-hidden="true">{% endif %}<span>{{ include.fact3_value | escape }}</span></span>{% endif %}
+        {% if include.fact4_label and include.fact4_value %}<span class="restaurant-card__chip" aria-label="{{ include.fact4_label | escape }}: {{ include.fact4_value | escape }}" title="{{ include.fact4_label | escape }}">{% if include.fact4_icon %}<img src="{{ include.fact4_icon | relative_url }}" alt="" aria-hidden="true">{% endif %}<span>{{ include.fact4_value | escape }}</span></span>{% endif %}
       </div>
     </div>
-    {% if include.tag %}<span class="restaurant-card__tag{% if include.tag_style == 'status' %} restaurant-card__tag--status{% elsif include.tag_style == 'evidence' %} restaurant-card__tag--evidence{% elsif include.tag_style == 'priority' %} restaurant-card__tag--{{ include.priority | default: 'must-see' }}{% endif %}">{{ include.tag | escape }}</span>{% endif %}
-  </header>
-  <div class="restaurant-card__restaurant-overview">
-      <figure class="restaurant-card__photo{% unless include.image %} restaurant-card__photo--fallback{% endunless %}">
-        {% if include.image %}
-          <img src="{{ include.image | escape }}" alt="{{ include.image_alt | default: include.title | escape }}" loading="lazy">
-        {% else %}
-          <img src="{{ '/assets/images/restaurant-placeholder.webp' | relative_url }}" alt="" loading="lazy" aria-hidden="true">
-        {% endif %}
-      </figure>
-      {% if include.lead %}<p class="restaurant-card__lead">{{ include.lead | escape }}</p>{% endif %}
-    </div>
-    {% if include.image_caption_html %}<div class="restaurant-card__restaurant-credit">{{ include.image_caption_html }}</div>{% endif %}
-    <div class="restaurant-card__facts" aria-label="Informações do estabelecimento">
-      {% if include.fact1_label and include.fact1_value %}<span class="restaurant-card__chip" aria-label="{{ include.fact1_label | escape }}: {{ include.fact1_value | escape }}" title="{{ include.fact1_label | escape }}">{% if include.fact1_icon %}<img src="{{ include.fact1_icon | relative_url }}" alt="" aria-hidden="true">{% endif %}<span>{{ include.fact1_value | escape }}</span></span>{% endif %}
-      {% if include.fact2_label and include.fact2_value %}<span class="restaurant-card__chip" aria-label="{{ include.fact2_label | escape }}: {{ include.fact2_value | escape }}" title="{{ include.fact2_label | escape }}">{% if include.fact2_icon %}<img src="{{ include.fact2_icon | relative_url }}" alt="" aria-hidden="true">{% endif %}<span>{{ include.fact2_value | escape }}</span></span>{% endif %}
-      {% if include.fact3_label and include.fact3_value %}<span class="restaurant-card__chip" aria-label="{{ include.fact3_label | escape }}: {{ include.fact3_value | escape }}" title="{{ include.fact3_label | escape }}">{% if include.fact3_icon %}<img src="{{ include.fact3_icon | relative_url }}" alt="" aria-hidden="true">{% endif %}<span>{{ include.fact3_value | escape }}</span></span>{% endif %}
-      {% if include.fact4_label and include.fact4_value %}<span class="restaurant-card__chip" aria-label="{{ include.fact4_label | escape }}: {{ include.fact4_value | escape }}" title="{{ include.fact4_label | escape }}">{% if include.fact4_icon %}<img src="{{ include.fact4_icon | relative_url }}" alt="" aria-hidden="true">{% endif %}<span>{{ include.fact4_value | escape }}</span></span>{% endif %}
-    </div>
+  </div>
+  {% if include.image_caption_html %}<div class="restaurant-card__restaurant-credit">{{ include.image_caption_html }}</div>{% endif %}
     {% if include.official_url or include.menu_url or include.booking_url %}
       <nav class="restaurant-card__official-links" aria-label="Canais oficiais">
         {% if include.official_url %}<a href="{{ include.official_url | escape }}" target="_blank" rel="noopener noreferrer">Site oficial</a>{% endif %}
