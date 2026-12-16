@@ -1196,8 +1196,6 @@ img { border-radius: 12px; }
 .region-card__fact p { margin: .1rem 0 0; color: var(--atlas-muted); font-size: .82rem; line-height: 1.5; }
 .stay-card--primary { border-color: #c8d9d7; background: #f7faf8; }
 .stay-card__identity { display: flex; align-items: flex-start; gap: .65rem; min-width: 0; }
-.stay-card__icon { display: grid; flex: 0 0 2rem; width: 2rem; height: 2rem; place-items: center; border-radius: 9px; background: var(--atlas-soft, rgba(120,120,100,.07)); }
-.stay-card__icon img { display: block; width: 1.15rem; height: 1.15rem; object-fit: contain; border-radius: 0; }
 .stay-card__identity > div { min-width: 0; }
 .stay-card__labels { display: grid; justify-items: end; gap: .2rem; }
 .stay-card__priority { color: var(--atlas-accent-dark, var(--atlas-accent)); font-size: .67rem; font-weight: 800; letter-spacing: .035em; text-transform: uppercase; }
