@@ -8,6 +8,8 @@ permalink: /sobre/
 
 Repositório oficial do projeto **Atlas Pessoal de Viagens**. Reúne um índice central, uma metodologia operacional e um arquivo independente para cada viagem.
 
+**Finalidade:** oferecer recomendações e informações para pesquisar destinos, estruturar e comparar roteiros e compreender itinerários, deslocamentos, atrações, hospedagens candidatas e orçamentos. O planejador é exclusivamente consultivo: não realiza reservas, compras, pagamentos, pedidos ou contratações de passagens, hospedagens, restaurantes, ingressos, excursões ou quaisquer outros serviços. Todas as opções são sugestões para avaliação do usuário; qualquer contratação ocorre fora da aplicação.
+
 ## Comece por aqui
 
 1. Consulte o [Atlas Pessoal de Viagens](./docs/Atlas_Pessoal_de_Viagens_mestre.md) para ver as 14 viagens, seus estados, decisões estruturais e pendências prioritárias.

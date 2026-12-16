@@ -6,7 +6,7 @@ permalink: /metodo/planejamento/
 
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.44  
+**Versão:** 1.45  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -32,6 +32,7 @@ Princípios obrigatórios:
 10. **Rota contínua e sem repetição:** em regra, evitar visitar a mesma cidade mais de uma vez e organizar as bases em sequência geográfica contínua, preferindo entradas e saídas por cidades diferentes (open jaw) quando isso reduzir retornos. A regra é flexível quando a conectividade regional/internacional ou a baixa frequência de transporte torna o retorno necessário ou mais seguro. Nesses casos, explicar por que o retorno é inevitável e concentrar a cidade repetida em duas estadias bem definidas — por exemplo, Cairo no início e no fim para conectar o sul do Egito ao voo internacional — em vez de fazer idas e vindas desnecessárias. O exemplo de Marrocos é uma rota contínua Marrakech → Fez → Rabat → Casablanca.
 11. **Orçamento com datas derivadas da sazonalidade:** antes de orçar, recomendar a janela de viagem que melhor atende às atrações prioritárias. Usar essa janela como base do orçamento, sem pedir ao usuário que escolha datas apenas para permitir a estimativa. Definir o ano-base assim: se a janela recomendada começar a pelo menos três meses da data da análise, usar o ano civil dessa ocorrência; se começar a menos de três meses, deslocar a estimativa para a próxima ocorrência anual da janela (ano seguinte). Para janelas que cruzem o limite de três meses, usar datas representativas explícitas e registrar por que a janela escolhida é viável; não deslocar automaticamente uma estação inteira se a parte central da janela já estiver além do limite. Registrar a data atual da análise, a janela recomendada, o ano-base aplicado e a razão. Se o usuário já tiver aprovado outro ano ou datas específicas, respeitar a decisão e sinalizar eventuais diferenças sazonais/preços.
 12. **Visitabilidade real para viajantes estrangeiros:** avaliar obrigatoriamente cada país e cada cidade relevante do roteiro sob a perspectiva prática de quem visita vindo de fora. Não se limitar à existência de atrações ou à classificação geral de segurança: analisar autonomia para circular, barreiras linguísticas, infraestrutura turística, abordagens comerciais e golpes, assédio e diferenças culturais, necessidade de guias/operadores, acesso a serviços e resposta a imprevistos. Distinguir condições nacionais de diferenças entre cidades e regiões; identificar para quem, em quais situações e com quais cuidados a visita é confortável, limitada ou dependente de apoio local. Registrar evidências, fontes, data, grau de confiança e pontos a reconfirmar, sem generalizações sobre a população ou garantias absolutas de segurança.
+13. **Finalidade consultiva e não transacional:** o Planejador de Viagens existe para apoiar a descoberta e a avaliação de destinos e para formular recomendações que ajudem a montar, comparar e compreender roteiros, itinerários, deslocamentos, épocas, atrações, hospedagens candidatas, opções gastronômicas, custos, orçamentos e demais aspectos práticos. A aplicação não executa reservas, compras, pagamentos, contratações, pedidos ou agendamentos de qualquer tipo — incluindo passagens, hotéis, restaurantes, ingressos, excursões, transportes ou atividades. Links para fornecedores e plataformas servem exclusivamente como fontes de informação ou caminhos externos para o usuário, nunca como integração transacional do planejador. Toda propriedade, tarifa, horário, serviço ou estabelecimento deve ser apresentado como sugestão, candidato, referência observada ou estimativa, com estado de confirmação explícito; não usar linguagem que implique seleção, disponibilidade garantida ou contratação. A decisão e eventual reserva/compra são sempre externas à aplicação e de responsabilidade do usuário.
 
 ## 2. Hierarquia de instruções e documentos
 
@@ -78,7 +79,7 @@ Usar estados claros e não intercambiáveis:
 - **Desejado:** destino ou experiência incluída na lista de interesse.
 - **Pesquisando:** levantamento de atrações, épocas, logística, custos ou regras.
 - **Roteiro montado / Planejado:** sequência de cidades, noites e deslocamentos organizada, ainda sujeita a revisão.
-- **Reservado:** somente quando passagens, hospedagens ou serviços tiverem sido efetivamente reservados; registrar o que foi reservado.
+- **Reserva externa declarada:** somente quando o usuário informar que realizou, fora do planejador, uma reserva ou contratação; registrar como informação declarada pelo usuário, sem sugerir que a aplicação executou ou verificou a transação. O planejador não oferece estado de reserva como resultado de uma operação própria.
 - **Realizado:** viagem concluída.
 
 Uma viagem pode ter componentes em estados diferentes. Por exemplo, roteiro planejado não significa passagens reservadas.
@@ -870,6 +871,7 @@ A Skill de planejamento continua responsável pela decisão de incluir atraçõe
 ---
 
 ## Histórico de versões
+- **1.45 — 16/12/2026:** definido o escopo consultivo e não transacional do Planejador: recomendações e apoio à formatação/compreensão de roteiros, itinerários e orçamentos; vedadas reservas, compras, pagamentos, contratações e agendamentos pela aplicação. O estado de reserva passa a registrar apenas informação externa declarada pelo usuário.
 - **1.44 — 15/12/2026:** esclarecida a distinção entre adequação territorial e compatibilidade de preço: bairros podem permanecer recomendados mesmo sem propriedades dentro do teto; propriedades acima dele ficam identificadas como referências, sem serem tratadas como opções elegíveis.
 - **1.43 — 15/12/2026:** detalhada a estrutura interna da seção de cidades-base: perfil/logística, bairros e regiões, propriedades candidatas e síntese por cidade, seguidos de comparação global e estratégia de hospedagem; preservada a separação entre critérios gerais da Skill de Hospedagem e aplicação específica no roteiro.
 - **1.42 — 15/12/2026:** integrada à seleção de bairros e hospedagens a conveniência cotidiana — restaurantes, comércio, estações e serviços — com peso elevado; diferenciadas proximidade geográfica, acesso real e conveniência prática, incluindo caminhabilidade e retorno à noite.
