@@ -372,3 +372,9 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 
 
 - **3.18 — 16/12/2026:** tipografia unificada nos chips de restaurantes, comidas e hospedagem: fonte do corpo, 0,75rem, peso 650, line-height 1,35 e cor verde-escura de destaque. A diferença de função pode preservar estruturas, fundos e espaçamentos próprios, mas não tamanhos ou cores de texto divergentes.
+
+
+### Ícones das subseções — contrato visual
+- Restaurante: usar ícones distintos por subseção — utensílios (detalhe principal), chef (segundo detalhe), telefone (contato) e livro (fontes/canais).
+- Comidas e bebidas: folha (ingredientes), panela (experiência/preparo), localização (onde encontrar) e elo (fontes/canais).
+- Não repetir um mesmo ícone dentro da ficha/contexto. Ícones decorativos usam `alt=""` e `aria-hidden="true"`; o título textual continua obrigatório.
