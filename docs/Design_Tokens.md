@@ -168,3 +168,11 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 - **1.3 — 16/12/2026:** consolidação dos tokens tipográficos e da biblioteca SVG: famílias e entrelinha centralizadas, desenho/cor/traço uniformizados e remoção de três arquivos sem uso que duplicavam significados existentes.
 - **1.4 — 16/12/2026:** adoção dos tokens de escala nos tamanhos recorrentes e da entrelinha compacta em títulos, preservando tamanhos fluidos e específicos.
 - **1.5 — 16/12/2026:** substituição do ícone ambíguo `meal-time.svg` pelo relógio simples `clock.svg` para momento de consumo no piloto Egito; `utensils.svg` permanece para especialidade culinária.
+
+
+## 8. Convenção cromática dos títulos e subseções
+- `--atlas-muted` (`#65736f`) é a cor dos títulos internos de subseções e dos rótulos que organizam detalhes dentro de cards/disclosures.
+- `--atlas-accent-dark` (`#244b42`) é a cor dos títulos principais de cards, nomes de atrações/restaurantes e valores de maior ênfase.
+- `--atlas-accent` (`#37685b`) permanece para elementos de identidade e destaque funcional, como bordas e indicadores.
+- Não usar `accent-dark` em títulos internos apenas para aumentar sua saliência; isso enfraquece a hierarquia.
+- Componentes equivalentes devem respeitar a mesma distinção: títulos principais em `accent-dark`; títulos de detalhamento em `muted`.

@@ -209,7 +209,7 @@ img { border-radius: 12px; }
 .experience-card blockquote { margin-top: .8rem; }
 .experience-card ul, .experience-card ol { margin-bottom: .8rem; }
 .experience-card__header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: .55rem; padding-bottom: .85rem; border-bottom: 1px solid var(--atlas-line); }
-.experience-card__header .experience-card__title { margin: 0; font-size: clamp(1.65rem, 3vw, 2.2rem); letter-spacing: -.025em; }
+.experience-card__header .experience-card__title { margin: 0; color: var(--atlas-accent-dark); font-size: clamp(1.65rem, 3vw, 2.2rem); letter-spacing: -.025em; }
 .experience-card__priority {
   flex: 0 0 auto; padding: .42rem .78rem; border: 1px solid;
   border-radius: 999px; color: #626d70; background: #efeee9; border-color: #d8d7cf;
@@ -831,7 +831,7 @@ img { border-radius: 12px; }
   box-shadow: var(--atlas-shadow-card);
 }
 .food-card__header { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-bottom: .85rem; }
-.food-card__header .food-card__title { margin: 0; font-family: var(--atlas-font-display); font-size: clamp(1.35rem, 2.4vw, 1.75rem); line-height: var(--atlas-line-height-tight); }
+.food-card__header .food-card__title { margin: 0; color: var(--atlas-accent-dark); font-family: var(--atlas-font-display); font-size: clamp(1.35rem, 2.4vw, 1.75rem); line-height: var(--atlas-line-height-tight); }
 .food-card__eyebrow { margin: 0 0 .35rem; color: var(--atlas-muted); font-size: var(--atlas-font-size-xs); font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
 .food-card__tag { flex: 0 0 auto; padding: .42rem .78rem; border: 1px solid; border-radius: var(--atlas-radius-pill); color: #626d70; background: #efeee9; border-color: #d8d7cf; box-shadow: none; font-size: .76rem; font-weight: 700; letter-spacing: .025em; line-height: 1.35; }
 .food-card__tag--must-see { color: #8f4937; background: #f3e8e2; border-color: #e4c9bd; }
@@ -869,7 +869,7 @@ img { border-radius: 12px; }
   box-shadow: none;
 }
 .restaurant-card--compact .restaurant-card__header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: .65rem; padding-bottom: .6rem; border-bottom: 1px solid var(--atlas-line); }
-.restaurant-card--compact .restaurant-card__title { margin: 0; font-family: var(--atlas-font-display); font-size: clamp(1.2rem, 1.9vw, 1.55rem); line-height: var(--atlas-line-height-tight); }
+.restaurant-card--compact .restaurant-card__title { margin: 0; color: var(--atlas-accent-dark); font-family: var(--atlas-font-display); font-size: clamp(1.2rem, 1.9vw, 1.55rem); line-height: var(--atlas-line-height-tight); }
 .restaurant-card--compact .restaurant-card__eyebrow { margin: 0 0 .35rem; color: var(--atlas-muted); font-size: var(--atlas-font-size-xs); font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
 .restaurant-card--compact .restaurant-card__tag { flex: 0 0 auto; padding: .42rem .78rem; border: 1px solid var(--atlas-line); border-radius: var(--atlas-radius-pill); color: var(--atlas-muted); background: var(--atlas-soft); font-size: .76rem; font-weight: 700; line-height: 1.35; }
 .restaurant-card--compact .restaurant-card__tag--evidence { border-color: var(--atlas-border-neutral); background: var(--atlas-surface-success); color: var(--atlas-text-success); }
@@ -1140,7 +1140,7 @@ img { border-radius: 12px; }
   background: var(--atlas-card);
 }
 .stay-card__header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5rem 1rem; }
-.stay-card__title { margin: 0; font-size: var(--atlas-font-size-lg); }
+.stay-card__title { margin: 0; color: var(--atlas-accent-dark); font-size: var(--atlas-font-size-lg); }
 .stay-card__status { color: var(--atlas-muted); font-size: .72rem; font-weight: 600; text-align: right; }
 .stay-card__area { margin: .25rem 0 .65rem; color: var(--atlas-muted); font-size: .85rem; }
 .stay-card__facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .65rem; margin: .75rem 0; }
@@ -1173,7 +1173,7 @@ img { border-radius: 12px; }
 .region-card__photo img { display: block; width: 100%; aspect-ratio: 16 / 7; object-fit: cover; }
 .region-card__photo figcaption { padding: .35rem .5rem 0; color: var(--atlas-muted); font-size: var(--atlas-font-size-xs); line-height: 1.4; }
 .region-card__identity { display: grid; gap: .12rem; min-width: 0; }
-.region-card__title { margin: 0; color: var(--atlas-ink); font-size: .98rem; line-height: 1.35; }
+.region-card__title { margin: 0; color: var(--atlas-accent-dark); font-size: .98rem; line-height: 1.35; }
 .region-card__role { color: var(--atlas-muted); font-size: var(--atlas-font-size-xs); font-weight: 800; letter-spacing: .045em; text-transform: uppercase; }
 .region-card__fact { display: grid; grid-template-columns: 1.25rem minmax(0,1fr); gap: .5rem; margin-top: .55rem; }
 .region-card__fact-icon { display: block; width: 1.1rem; height: 1.1rem; margin-top: .08rem; object-fit: contain; }
