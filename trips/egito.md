@@ -553,7 +553,7 @@ galerias principais, escadaria monumental, objetos de Tutancâmon conforme a con
   stat4_label="Funcionamento"
   stat4_icon="/assets/icons/clock.svg"
   stat4_value="Varia por dia · 08h30–22h"
-  stat4_note="Galerias fecham às 18h ou 21h; última entrada 1h antes"
+  stat4_note="Galerias fecham às 18h ou 21h; última entrada 1 h antes"
   detail1_title="O que observar"
   detail1_content=attraction_2_detail_1
   detail2_title="Percurso e experiências"
@@ -1407,7 +1407,7 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 
 ##### Dendera — Templo de Hathor
 
-**Foco:** templo bem preservado, teto pintado, capelas e criptas. Estimar cerca de 1h–1h30 por sentido por estrada, até aproximadamente 1h30 porta a porta conforme trânsito e controles.
+**Foco:** templo bem preservado, teto pintado, capelas e criptas. Estimar cerca de 1h–1h30 por sentido por estrada, até aproximadamente 1 h 30 min porta a porta conforme trânsito e controles.
 
 **Avaliação:** opção de meio dia longo ou dia leve. Não está incluída no calendário-base de três noites, que já reserva tempo para as margens leste e oeste. Considerar apenas substituindo uma visita local ou acrescentando uma noite, sem comprimir as atrações prioritárias.
 
@@ -1734,7 +1734,7 @@ Classificação aplicada apenas às atrações deste roteiro: **A** — transpor
 | Luxor — Karnak e Templo de Luxor | A/B | Táxi/aplicativo e caminhada apenas nos trechos próximos; transporte público local pode exigir adaptação | Guia opcional para interpretação | Meio dia a dia leve; visitar cedo ou no fim da tarde conforme calor e horários | Confirmar horários e bilhetes |
 | Luxor — Vale dos Reis, Hatshepsut e Colossos de Memnon | C | Ferry e táxis podem funcionar, mas exigem coordenação entre sítios na margem oeste | Motorista/guia por meio período ou dia inteiro é a opção prática | Dia inteiro ou manhã longa; começar cedo e agrupar por margem | Confirmar ingressos, tumbas especiais, travessia e preço do veículo |
 | Dendera desde Luxor | C | Transporte público não é a opção mais simples para uma visita com tempo útil | Carro/guia ou excursão com retorno definido | Meio dia longo; estimativa atual de até 1h30 por sentido, sujeita a trânsito e controles | Confirmar permissões, operação, duração e segurança |
-| Abydos + Dendera desde Luxor | D | Não recomendado como deslocamento independente improvisado | Excursão privada/operador especializado | Dia inteiro muito longo; Abydos pode aproximar-se ou ultrapassar 3 h por sentido | Só reavaliar com interesse arqueológico prioritário e confirmação de rota/segurança |
+| Abydos + Dendera desde Luxor | D | Não recomendado como deslocamento independente improvisado | Excursão privada/operador especializado | Dia inteiro muito longo; Abydos pode aproximar-se ou ultrapassar 3 h por sentido | Só reavaliar com interesse arqueológico prioritário e confirmação de rota/segurança |
 | Aswan — Philae | B | Transporte até a marina e barco local até a ilha | Barco/transfer local organizado; guia opcional | Meio dia, incluindo embarque e visita | Confirmar ponto de embarque, tarifa e horários |
 | Aswan — passeio pelo Nilo e vilarejos núbios | C | Algumas partes podem ser feitas independentemente, mas dependem de barco e acesso local | Barqueiro/operador local com preço e retorno combinados | Meio dia; evitar aceitar transporte informal sem preço claro | Confirmar operador, duração, inclusões e ponto de retorno |
 | Abu Simbel desde Aswan — voo | E | Não é acesso terrestre autônomo; depende de voo sazonal e transfer local | Bilhete aéreo e transfer aeroporto–templos, reservados separadamente ou em pacote | Pode viabilizar visita no mesmo dia; voos de cerca de 45 min por trecho e permanência de aproximadamente 1h30–2h no sítio | Confirmar operação na data, ida e volta, bagagem, transfer, cancelamento e margem |
@@ -1910,7 +1910,7 @@ Esta seção reúne os voos internacionais, os deslocamentos entre cidades-base,
   <div class="transport-options" role="list" aria-label="Alternativas de transporte entre Luxor e Cairo">
     <article class="transport-option transport-option--preferred" role="listitem">
       <div class="transport-option__top"><strong>Voo doméstico direto</strong><span class="transport-option__tag">Preferencial</span></div>
-      <div class="transport-option__duration">1–1h45 de voo</div>
+      <div class="transport-option__duration">1–1 h 45 min de voo</div>
       <p>Preferencial para retornar ao Cairo e preservar a margem antes do voo internacional; considerar também traslados e procedimentos.</p>
     </article>
     <article class="transport-option" role="listitem">
@@ -1942,7 +1942,7 @@ Esta seção reúne os voos internacionais, os deslocamentos entre cidades-base,
   <div class="transport-options" role="list" aria-label="Alternativas para visitar Abu Simbel desde Aswan">
     <article class="transport-option transport-option--preferred" role="listitem">
       <div class="transport-option__top"><strong>Excursão rodoviária compartilhada</strong><span class="transport-option__tag">Referência do roteiro</span></div>
-      <div class="transport-option__duration">Cerca de 10 h no total</div>
+      <div class="transport-option__duration">Cerca de 10 h no total</div>
       <p>É a premissa atual de planejamento. Procurar operador com pickup no hotel, ida e volta, horários definidos e confirmação explícita sobre ingresso e guia.</p>
     </article>
     <article class="transport-option" role="listitem">
@@ -2135,7 +2135,7 @@ Reconfirmar regras com autoridades e companhia aérea antes da viagem.
 - Consultar clínica de medicina do viajante antes da partida para avaliar vacinas de rotina, hepatite A, febre tifoide e outras recomendações conforme histórico e itinerário. Levar medicamentos regulares na embalagem original e receita, se possível.
 - Beber água engarrafada lacrada, evitar gelo de origem desconhecida e preferir alimentos preparados na hora e bem cozidos. Higienizar as mãos e levar sais de reidratação oral.
 - Usar protetor solar, chapéu, óculos, calçado confortável e roupas leves. Levar uma camada para ambientes com ar-condicionado e noites mais frescas.
-- A assistência médica pode ser limitada fora dos grandes centros. O seguro deve cobrir atendimento, hospitalização, evacuação e repatriação; confirmar exclusões e contato 24h.
+- A assistência médica pode ser limitada fora dos grandes centros. O seguro deve cobrir atendimento, hospitalização, evacuação e repatriação; confirmar exclusões e contato 24 h.
 
 #### Acessibilidade
 - Sítios arqueológicos podem ter areia, pedra, degraus, rampas íngremes e pouca sombra. Consultar cada atração sobre acessibilidade antes de fechar o dia.
