@@ -41,3 +41,24 @@ class ComparisonCardVisualTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+    def test_all_stay_cards_render_three_neutral_indicators(self):
+        self.assertIn('stay.price_indicator | default: "Sem total confirmado"', STAY)
+        self.assertIn('stay.location_indicator | default: stay.area', STAY)
+        self.assertIn('stay.room_indicator | default: "Categoria a confirmar"', STAY)
+        self.assertIn('grid-template-columns: repeat(3, minmax(0, 1fr))', SCSS)
+        self.assertIn('background: transparent', SCSS)
+
+    def test_stay_subsections_keep_essential_information_visible_and_formatted(self):
+        self.assertIn('class="stay-card__fact"', STAY)
+        self.assertIn('Preço e datas', STAY)
+        self.assertIn('Quarto e privacidade', STAY)
+        self.assertIn('.stay-card__facts dd', SCSS)
+
+    def test_neighborhood_photo_height_is_restrained(self):
+        self.assertIn('max-height: 230px', SCSS)
+
+    def test_hotel_image_has_license_attribution(self):
+        self.assertIn('CairoSteigenbergerHotelElTahrir.jpg', (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
+        self.assertIn('CC BY-SA 4.0', (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
