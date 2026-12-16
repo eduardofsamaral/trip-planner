@@ -24,7 +24,9 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn("stay.price", STAY)
         self.assertIn("stay.privacy", STAY)
         self.assertIn("stay.conditions", STAY)
-        self.assertIn('atlas-caution atlas-caution--warning stay-card__caution', STAY)
+        self.assertIn('assign caution_level = stay.caution_level | default: "warning"', STAY)
+        self.assertIn('atlas-caution--{{ caution_level | escape }}', STAY)
+        self.assertIn('class="atlas-caution', STAY)
         self.assertIn('class="stay-card__details"', STAY)
 
     def test_restaurant_image_is_larger_but_remains_column_limited(self):
@@ -127,7 +129,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
         ):
             self.assertRegex(SCSS, re.escape(selector) + r"\s*\{[^}]*background:")
         for path, component_class in (
-            ("_includes/trip/stay-card.html", "atlas-caution atlas-caution--warning stay-card__caution"),
+            ("_includes/trip/stay-card.html", "atlas-caution--{{ caution_level | escape }}"),
             ("_includes/trip/food-card.html", "atlas-caution atlas-caution--warning food-card__caution"),
             ("_includes/trip/restaurant-card.html", "atlas-caution atlas-caution--warning restaurant-card__caution"),
         ):
