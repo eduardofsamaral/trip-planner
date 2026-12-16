@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.15
+**Versão:** 5.16
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -139,6 +139,14 @@ A camada de publicação não pode:
 - Um card cujo título principal é H6 não deve criar novos títulos H6 concorrentes para seus detalhes. Os rótulos internos devem ser apresentados como texto forte/labels, sem inventar um nível H7.
 - Os estilos devem depender de classes do componente, não de um nível de heading fixo.
 - Agrupamentos regionais só devem ser criados quando melhorarem a leitura geográfica. Não duplicar uma excursão como atração local e como bate-volta: a ficha completa deve ficar na seção correspondente à sua função no roteiro.
+
+
+### 3.3 Títulos dos cards de transporte
+
+- Na seção transversal “Transportes”, os grupos “Voos internacionais”, “Deslocamentos entre cidades-base” e “Excursão e deslocamento especial” são títulos H4.
+- Cada card de trecho de transporte é subordinado ao respectivo grupo e, portanto, usa H5. Não usar H4 dentro desses cards.
+- A validação do DOM deve confirmar que cada card tem exatamente um título H5 e não introduz heading de nível superior ao grupo.
+- O resumo visual da rota, quando composto apenas por paradas e conectores, não deve criar headings artificiais.
 
 ## 2. Hierarquia editorial da página individual
 
