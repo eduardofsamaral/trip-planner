@@ -1813,6 +1813,10 @@ img { border-radius: 12px; }
 .stay-card__fact-content dd { margin: 0; }
 
 
-/* Ícones de subseção: tamanho e alinhamento consistentes nos três contextos. */
-.restaurant-card__detail-title, .restaurant-card__section-title, .food-card__detail-title, .food-card__where > strong, .food-card__links-label, .experience-card__detail-title { display: flex; align-items: center; gap: .5rem; }
-.restaurant-card__detail-title img, .restaurant-card__section-title img, .food-card__detail-title img, .food-card__where > strong img, .food-card__links-label img, .experience-card__detail-title img { display: block; flex: 0 0 18px; width: 18px; height: 18px; object-fit: contain; opacity: .86; }
+/* Ícones de subseção: regra visual comum, seletores isolados por componente. */
+.restaurant-card__detail-title, .restaurant-card__section-title { display: flex; align-items: center; gap: .5rem; }
+.food-card__detail-title, .food-card__where > strong, .food-card__links-label { display: flex; align-items: center; gap: .5rem; }
+.experience-card__detail-title { display: flex; align-items: center; gap: .5rem; }
+.restaurant-card__detail-title img, .restaurant-card__section-title img { display: block; flex: 0 0 18px; width: 18px; height: 18px; object-fit: contain; opacity: .86; }
+.food-card__detail-title img, .food-card__where > strong img, .food-card__links-label img { display: block; flex: 0 0 18px; width: 18px; height: 18px; object-fit: contain; opacity: .86; }
+.experience-card__detail-title img { display: block; flex: 0 0 18px; width: 18px; height: 18px; object-fit: contain; opacity: .86; }
