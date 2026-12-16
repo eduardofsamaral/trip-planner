@@ -352,3 +352,8 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 **Pratos e bebidas:** os fatos curtos dos cards de pratos permanecem chips decorativos, não indicadores decisórios. Preservar o padrão aprovado da imagem: ícone de 16 × 16 px à esquerda, texto em linha, cápsula com fundo `--atlas-soft` e borda suave. Usar até três chips, apenas para fatos úteis e fundamentados (por exemplo, momento de consumo, categoria culinária ou característica marcante). Não usar `trip/indicator.html`, não deslocar o ícone para a direita e não aplicar o fundo `--atlas-card` nesses chips.
 
 **Exceção explícita — cards de pratos e bebidas:** manter integralmente os chips gastronômicos existentes, conforme o padrão visual aprovado: ícone à esquerda, texto em linha, formato de cápsula e fundo `--atlas-soft`. Não migrar esses chips para `trip/indicator.html`, nem aplicar a eles o padrão visual dos indicadores de restaurantes, atrações ou hospedagem.
+
+
+### Avisos gastronômicos
+- Alertas alimentares, alergênicos e restrições devem usar o painel compartilhado `.atlas-caution atlas-caution--warning`, com fundo preenchido e rótulo acima do conteúdo.
+- Os chips decorativos de pratos e bebidas permanecem inalterados: ícone à esquerda, cápsula e fundo `--atlas-soft`. Não aplicar o painel de atenção aos chips.
