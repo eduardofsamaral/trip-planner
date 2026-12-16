@@ -242,7 +242,7 @@ Usar o include independente `trip/restaurant-card.html`. Não passar `type` nem 
 - **Alertas:** estado operacional incerto, restrições importantes e ressalvas que afetem a decisão de visitar permanecem visíveis fora do toggle, em indicador ou aviso próprio. Não esconder exclusivamente nos detalhes.
 - **Conteúdo:** preservar as distinções entre menu oficial confirmado, oferta indicada por fontes secundárias e especialidade associada. Indicar moeda, data e natureza do preço; não tratar agregadores como menu oficial. A classificação de faixa de preço deve ser rastreável às evidências e comparável dentro do mercado local.
 - **Funcionamento:** pesquisar dias e horários. Se não houver confirmação confiável, apresentar “Não confirmado”, “Horário divergente” ou “Não encontrado”, sem inventar horário.
-- **Fontes e canais:** distinguir site oficial, menu oficial, reservas oficiais e plataformas de terceiros. Um link não significa disponibilidade ou reserva efetuada.
+- **Fontes e canais:** distinguir site oficial, menu oficial, reservas oficiais e plataformas de terceiros. Um link não significa disponibilidade ou reserva efetuada. No componente, usar `official_url`, `menu_url` e `booking_url` apenas quando cada canal tiver sido verificado; manter agregadores em fontes/canais como terceiros.
 - **Responsividade:** em telas estreitas, empilhar imagem e descrição; reduzir colunas de indicadores para duas e depois uma, sem rolagem horizontal. Manter o crédito abaixo da composição e alinhado à esquerda.
 
 ### 10.2.4 Disclosure de restaurantes com subseções estruturadas
