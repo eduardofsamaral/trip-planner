@@ -37,7 +37,7 @@
           </div>
           {% if include.where_title and include.where_content %}<div class="food-card__where"><strong>{{ include.where_title | escape }}</strong>{{ include.where_content | markdownify }}</div>{% endif %}
           {% if include.links_html %}<div class="food-card__links"><strong class="food-card__links-label">Fontes e canais</strong>{{ include.links_html }}</div>{% endif %}
-          {% if include.caution %}<p class="food-card__caution"><strong>{{ include.caution_label | default: "Atenção" | escape }}:</strong> {{ include.caution | escape }}</p>{% endif %}
+          {% if include.caution %}<p class="atlas-caution atlas-caution--warning food-card__caution"><strong>{{ include.caution_label | default: "Atenção" | escape }}:</strong> {{ include.caution | escape }}</p>{% endif %}
         </div>
       </details>
     {% endif %}

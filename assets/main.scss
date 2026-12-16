@@ -1236,38 +1236,48 @@ img { border-radius: 12px; }
 
 /* Bairros e hospedagem — leitura em três níveis:
    comparação essencial visível, contexto opcional recolhível e ressalvas sempre expostas. */
-.region-card__caution,
-.stay-card__caution {
-  margin: .55rem 0 0;
-  padding: .45rem .65rem;
-  border-left: 2px solid var(--atlas-muted);
-  border-radius: 0 7px 7px 0;
-  background: transparent;
+.atlas-caution {
+  margin: .7rem 0 0;
+  padding: .7rem .85rem;
+  border: var(--atlas-border-width) solid var(--atlas-border-neutral);
+  border-left: 3px solid var(--atlas-muted);
+  border-radius: var(--atlas-radius-md);
+  background: var(--atlas-surface-neutral);
+  color: var(--atlas-ink);
+  font-size: var(--atlas-font-size-sm);
+  line-height: 1.55;
 }
-.region-card__caution--caution {
-  border-left-color: var(--atlas-text-warning-strong);
-  background: var(--atlas-surface-warning);
-}
-.region-card__caution--critical {
-  border-left-width: 3px;
-  border-left-color: var(--atlas-text-warning-strong);
-  background: var(--atlas-surface-warning);
-}
-.region-card__caution strong,
-.stay-card__caution strong {
+.atlas-caution strong {
   display: block;
-  margin-bottom: .18rem;
+  margin: 0 0 .2rem;
   color: var(--atlas-accent-dark);
-  font-size: .72rem;
+  font-size: .76rem;
   font-weight: 800;
 }
-.region-card__caution p,
-.stay-card__caution p {
-  margin: 0;
-  color: var(--atlas-ink);
-  font-size: .8rem;
-  line-height: 1.45;
+.atlas-caution p { margin: 0; color: inherit; }
+.atlas-caution--warning {
+  border-color: var(--atlas-border-warning);
+  border-left-color: var(--atlas-text-warning-strong);
+  background: var(--atlas-surface-warning);
+  color: var(--atlas-text-warning);
 }
+.atlas-caution--warning strong,
+.atlas-caution--critical strong { color: var(--atlas-text-warning-strong); }
+.atlas-caution--critical {
+  border-width: var(--atlas-border-width);
+  border-left-width: 4px;
+  border-color: var(--atlas-border-warning);
+  border-left-color: var(--atlas-text-warning-strong);
+  background: var(--atlas-surface-warning);
+  color: var(--atlas-text-warning);
+}
+.region-card__caution,
+.stay-card__caution { margin-top: .55rem; }
+.region-card__caution p,
+.stay-card__caution p { font-size: .8rem; line-height: 1.5; }
+.food-card__caution { margin-top: .9rem; font-size: .82rem; line-height: 1.55; }
+.restaurant-card__caution { margin-top: .65rem; font-size: var(--atlas-font-size-sm); }
+
 .region-card__details,
 .stay-card__details {
   margin-top: .7rem;

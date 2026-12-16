@@ -463,3 +463,9 @@ Quando houver dados, organizar o card nesta ordem: **Nome e região → priorida
 
 ### Indicadores — contrato visual vigente
 Os três indicadores de hospedagem usam `trip/indicator.html`. Texto à esquerda, ícone à direita, nota opcional abaixo do valor; fundo `--atlas-card`, borda `--atlas-line`, raio `--atlas-radius-lg` e fonte `--atlas-font-body`. Esta regra substitui orientações anteriores.
+
+
+### Apresentação de condições e pendências
+- O bloco `stay-card__caution` usa o painel compartilhado `.atlas-caution atlas-caution--warning`: fundo warning preenchido, borda discreta, borda lateral de ênfase e cantos arredondados.
+- Condições, restrições e verificações que possam alterar elegibilidade ou custo permanecem visíveis, nunca exclusivamente em details.
+- A mesma linguagem visual é compartilhada com os avisos gastronômicos e ressalvas de bairros, diferenciando neutralidade e severidade pelo modificador semântico.

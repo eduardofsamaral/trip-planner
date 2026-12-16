@@ -14,9 +14,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
     def test_region_tradeoffs_have_graduated_semantic_levels(self):
         self.assertIn('region.tradeoff_level | default: "commitment"', REGION)
         self.assertIn('region.tradeoff_label | default: "Compromissos da região"', REGION)
-        self.assertIn('region-card__caution--{{ tradeoff_level', REGION)
-        self.assertIn(".region-card__caution--caution", SCSS)
-        self.assertIn(".region-card__caution--critical", SCSS)
+        self.assertIn('atlas-caution atlas-caution--{{ tradeoff_level', REGION)
 
     def test_stay_card_has_optional_image_and_comparison_indicators(self):
         self.assertIn("if stay.image", STAY)
@@ -31,7 +29,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn("stay.price", STAY)
         self.assertIn("stay.privacy", STAY)
         self.assertIn("stay.conditions", STAY)
-        self.assertIn('class="stay-card__caution"', STAY)
+        self.assertIn('atlas-caution atlas-caution--warning stay-card__caution', STAY)
         self.assertIn('class="stay-card__details"', STAY)
 
     def test_restaurant_image_is_larger_but_remains_column_limited(self):
@@ -112,6 +110,29 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn("grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr))", SCSS)
         self.assertIn("@media (max-width: 720px)", SCSS)
         self.assertIn("@media (max-width: 440px)", SCSS)
+
+
+    def test_caution_panels_share_background_and_severity_styles(self):
+        for selector in (
+            ".atlas-caution",
+            ".atlas-caution--warning",
+            ".atlas-caution--critical",
+        ):
+            self.assertRegex(SCSS, re.escape(selector) + r"\s*\{[^}]*background:")
+        for path, component_class in (
+            ("_includes/trip/stay-card.html", "atlas-caution atlas-caution--warning stay-card__caution"),
+            ("_includes/trip/region-card.html", "atlas-caution atlas-caution--"),
+            ("_includes/trip/food-card.html", "atlas-caution atlas-caution--warning food-card__caution"),
+            ("_includes/trip/restaurant-card.html", "atlas-caution atlas-caution--warning restaurant-card__caution"),
+        ):
+            content = (ROOT / path).read_text(encoding="utf-8")
+            self.assertIn(component_class, content)
+
+    def test_region_tradeoffs_use_shared_semantic_panel(self):
+        self.assertIn('region.tradeoff_level | default: "commitment"', REGION)
+        self.assertIn('region.tradeoff_label | default: "Compromissos da região"', REGION)
+        self.assertIn('class="atlas-caution atlas-caution--{{ tradeoff_level | escape }} region-card__caution"', REGION)
+        self.assertIn(".atlas-caution--critical", SCSS)
 
 
 if __name__ == "__main__":
