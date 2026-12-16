@@ -1679,42 +1679,42 @@ Antes de classificar qualquer propriedade como recomendada, registrar para a mes
 
 <section class="ticket-reference" markdown="1">
 
-#### Tarifas por local
+#### Cesta-base do roteiro
 
-<p class="ticket-reference__intro">Tarifas publicadas pelo Ministério do Turismo e Antiguidades para visitantes estrangeiros, consultadas em dezembro de 2026; sujeitas a reajustes e diferenças entre temporada de inverno/verão. A tabela oficial distingue ingresso de sítio, serviços especiais e horários. Confirmar preço e inclusões na data da visita.</p>
+<p class="ticket-reference__intro">Estimativa por adulto estrangeiro para as visitas previstas no calendário-base, usando as tarifas oficiais publicadas pelo Ministério e a tarifa anunciada para o GEM. Consulta: 16/12/2026. São referências de planejamento, não ingressos comprados nem garantia do preço disponível na data futura da viagem. Reconfirmar valores, categoria de visitante, inclusões e condições no canal oficial antes da visita.</p>
 
 <div class="ticket-reference__table-wrap" markdown="1">
 
-| Local | Referência por adulto | Observações |
+| Visita incluída no roteiro-base | Referência por adulto | Observações |
 |---|---:|---|
-| Necrópole de Gizé | <strong>EGP 700</strong><span class="ticket-status ticket-status--published">Publicado</span> | Tarifa estrangeiro publicada; não inclui entrada interna nas pirâmides |
-| Pirâmide de Quéops | <strong>EGP 1.000</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adicional; tabela indica horário 7h–17h e pausa ao meio-dia |
-| Grande Museu Egípcio (GEM) | <strong>EGP 1.830</strong><span class="ticket-status ticket-status--published">Publicado</span> | Referência registrada desde 01/11/2026; confirmar no checkout |
-| Museu Nacional da Civilização Egípcia (NMEC) | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | Referência oficial; Galeria das Múmias Reais |
-| Cidadela de Saladino | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | Tarifa estrangeiro publicada; horário de inverno 8h–17h |
-| Saqqara — bilhete all-inclusive | <strong>EGP 1.400</strong><span class="ticket-status ticket-status--published">Publicado</span> | Inclui complexo de Djoser, tumbas listadas e Museu Imhotep; 8h–16h |
-| Karnak | <strong>EGP 600</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro; confirmar na plataforma oficial |
-| Templo de Luxor | <strong>EGP 500</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro; confirmar na plataforma oficial |
-| Vale dos Reis | <strong>EGP 750</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro; tumbas especiais podem ser adicionais |
-| Templo de Hatshepsut | <strong>EGP 440</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro; margem oeste de Luxor |
-| Templo de Philae | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro; barco até a ilha é custo separado |
-| Abu Simbel | <strong>EGP 822</strong><span class="ticket-status ticket-status--published">Portal oficial</span> | Valor atual no portal de venda; PDF ministerial ainda mostra EGP 750; confirmar inclusões |
+| Necrópole de Gizé | <strong>EGP 700</strong><span class="ticket-status ticket-status--published">Publicado</span> | Entrada do planalto; não inclui entrada interna nas pirâmides |
+| Grande Museu Egípcio (GEM) | <strong>EGP 1.830</strong><span class="ticket-status ticket-status--published">Tarifa anunciada</span> | Valor anunciado pela autoridade desde 01/11/2026; conferir valor efetivamente apresentado no checkout oficial |
+| Cidadela de Saladino | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | Tarifa estrangeiro publicada |
+| Saqqara — bilhete all-inclusive | <strong>EGP 1.400</strong><span class="ticket-status ticket-status--published">Publicado</span> | Inclui complexo de Djoser, tumbas listadas e Museu Imhotep |
+| Karnak | <strong>EGP 600</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro |
+| Templo de Luxor | <strong>EGP 500</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro |
+| Vale dos Reis | <strong>EGP 750</strong><span class="ticket-status ticket-status--published">Publicado</span> | Bilhete-base; tumbas especiais são adicionais |
+| Templo de Hatshepsut | <strong>EGP 440</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro |
+| Templo de Philae | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | Barco até a ilha é custo separado |
+| Abu Simbel | <strong>EGP 822</strong><span class="ticket-status ticket-status--published">Portal oficial</span> | Valor atual no portal; PDF ministerial ainda mostra EGP 750 |
 
 </div>
 
-<aside class="ticket-reference__warning" aria-label="Aviso sobre o orçamento de ingressos">
-  <p class="ticket-reference__warning-title">Cesta de ingressos — precisa de recálculo</p>
-  <p>Não manter o total anterior de EGP 7.342 por adulto como confirmado. As tarifas de sítios foram confrontadas com a tabela ministerial e o portal oficial de venda; Abu Simbel apresenta divergência entre os canais (EGP 750 no PDF e EGP 822 no portal). O GEM também exige atenção: a tarifa anunciada pela autoridade para estrangeiros desde 01/11/2026 é EGP 1.830, mas a página de compra ainda exibe EGP 1.590. Recalcular a cesta em uma rodada única, usando tarifas coerentes e confirmadas no checkout.</p>
-  <p class="ticket-reference__warning-note">Não inclui guias, barco de Philae, transporte, taxas de operador ou extras de tumbas.</p>
+<aside class="ticket-reference__warning" aria-label="Resumo da cesta de ingressos">
+  <p class="ticket-reference__warning-title">Total estimado da cesta-base</p>
+  <p><strong>EGP 8.142 por adulto</strong> · <strong>EGP 16.284 para duas pessoas</strong>. Soma apenas os dez ingressos listados acima, uma entrada por atração e por viajante. O total é uma estimativa de planejamento com base nas tarifas de referência consultadas em 16/12/2026; não representa compra, reserva ou preço garantido para fevereiro–março de 2027.</p>
+  <p><strong>Fora da cesta-base:</strong> NMEC (EGP 550 por adulto, se for acrescentado ao roteiro); interior da pirâmide de Quéops (EGP 1.000); tumbas especiais do Vale dos Reis — Tutancâmon (EGP 700), Ramesses V/VI (EGP 220), Seti I (EGP 2.000) e Aye (EGP 200); panorama de Philae (EGP 200). São opções adicionais e não estão somadas ao total. O NMEC não aparece como visita programada no calendário-base.</p>
+  <p class="ticket-reference__warning-note">Também não inclui barco/lancha de Philae, guias, transporte, estacionamento, taxas de operador, excursão a Abu Simbel ou outros serviços. Esses itens devem ser orçados separadamente, sem confundir ingresso de atração com serviço de deslocamento ou visita guiada.</p>
 </aside>
 
 <div class="ticket-reference__sources">
   <p><strong>Fontes oficiais</strong></p>
   <ul>
     <li><a href="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf">Ministério do Turismo e Antiguidades do Egito — tabela oficial de ingressos</a></li>
-    <li><a href="https://egymonuments.com/">Egymonuments.com — plataforma de venda de ingressos associada ao Ministério</a></li>
+    <li><a href="https://egymonuments.com/">EgyMonuments — plataforma oficial de venda de ingressos associada ao Ministério</a></li>
     <li><a href="https://tickets.gem.eg/">Grande Museu Egípcio — bilheteria oficial</a></li>
   </ul>
+  <p><strong>Conciliação de tarifas:</strong> o PDF ministerial lista Abu Simbel por EGP 750, enquanto o portal oficial de venda apresenta EGP 822; foi adotado EGP 822 na cesta por corresponder ao canal de venda. Para o GEM, a tarifa anunciada pela autoridade é EGP 1.830, mas a página oficial de compra não expõe um preço estático na consulta pública; manter EGP 1.830 como referência anunciada e reconfirmar o valor final no checkout. A cesta não deve ser tratada como cotação fechada.</p>
 </div>
 
 </section>
@@ -2240,7 +2240,7 @@ Pendências e decisões: a consolidar. Sugestões e alternativas não constituem
 
 ### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
-- **16/12/2026 — auditoria complementar de ingressos:** confirmados no portal oficial os valores de Karnak (EGP 600), Templo de Luxor (EGP 500), Vale dos Reis (EGP 750), Hatshepsut (EGP 440) e Philae (EGP 550); identificado valor de EGP 822 para Abu Simbel no portal, em divergência com EGP 750 no PDF ministerial. Registrada também a divergência do GEM: EGP 1.830 anunciado pela autoridade desde 01/11/2026 versus EGP 1.590 ainda exibido na página de compra. Cesta total permanece pendente de recálculo; roteiro, noites e orçamento global preservados.
+- **16/12/2026 — fechamento da cesta-base de ingressos:** consolidada uma cesta de dez visitas previstas no calendário-base, com total estimado de EGP 8.142 por adulto e EGP 16.284 para duas pessoas. Adicionais (NMEC, interior de Quéops, tumbas especiais do Vale dos Reis e panorama de Philae) foram separados e excluídos do subtotal; barco de Philae, guias, transportes e excursão permanecem custos externos. Abu Simbel usa EGP 822 do portal oficial, com divergência frente ao PDF ministerial (EGP 750). GEM usa EGP 1.830 como tarifa anunciada; o preço final deve ser reconfirmado no checkout oficial. Nenhuma compra ou reserva foi realizada; roteiro, noites e orçamento global preservados.
 - **15/12/2026 — correção da pesquisa de hospedagem:** refeita a comparação territorial de Cairo/Gizé, Aswan e Luxor; Downtown/Qasr el-Nil passou a ser a região principal do Cairo, Zamalek alternativa de conforto e Garden City alternativa condicional; Aswan foi delimitada ao centro/Corniche caminhável do souk e estação; Luxor ao centro da margem leste entre Templo, souk e estação. Atualizada a pesquisa de propriedades com referências concretas, endereços/regiões, avaliações localizadas e pendências. Nenhuma hospedagem selecionada ou reservada; foram localizadas cotações preliminares para as datas de referência em todas as bases; ainda não há validação de unidades com banheiro privativo, impostos/taxas finais e disponibilidade simultânea. O teto de US$ 200/noite e o orçamento global não foram alterados.
 
 #### Histórico de alterações
