@@ -969,7 +969,7 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 
 ### 5.35 — 16/12/2026: distinção entre caixa e tipografia dos indicadores
 
-- A caixa do indicador mantém o tratamento visual retangular arredondado anterior à alteração: borda fina, fundo neutro suave, espaçamento interno e raio `--atlas-radius-lg`. Não usar formato cápsula (`--atlas-radius-pill`) nos indicadores de atrações, pratos, restaurantes e hospedagem.
+- A caixa do indicador mantém tratamento retangular arredondado: borda fina, fundo `--atlas-card`, espaçamento interno e raio `--atlas-radius-lg`. Não usar formato cápsula (`--atlas-radius-pill`) nem fundo `--atlas-soft` nos indicadores.
 - A alteração tipográfica é independente: usar a tipografia funcional sem serifa aprovada para rótulos, valores e notas auxiliares, mantendo a hierarquia interna definida para cada componente.
 - Não alterar padding, cor de fundo, borda, distribuição ou estrutura dos componentes ao ajustar a tipografia, salvo necessidade responsiva comprovada.
 
