@@ -1053,8 +1053,8 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 
 ### 5.46 — 16/12/2026: cabeçalho enxuto dos cards de hospedagem
 
-- O selo de prioridade de pesquisa deve aparecer sozinho no cabeçalho do card, sem texto auxiliar de cotação/estado ao lado.
-- Não renderizar `stay.status` junto ao selo de prioridade. A informação de status e suas ressalvas permanecem preservadas no conteúdo-fonte do roteiro e nos blocos de condições/pendências quando aplicável; esta regra altera somente a apresentação do cabeçalho.
+- O selo de prioridade editorial deve aparecer sozinho no cabeçalho do card. Não renderizar `stay.status` como texto auxiliar, subtítulo, chip ou segundo selo ao lado dele.
+- `stay.status` continua sendo metadado de pesquisa no conteúdo-fonte, mas não é conteúdo de cabeçalho. Preservar suas implicações nas informações de preço, unidade/privacidade e nos blocos de condições/pendências quando aplicável. A ausência do rótulo visual não significa validação concluída nem autoriza alterar o estado da pesquisa.
 
 
 ### 5.47 — 16/12/2026: chips de hospedagem sem títulos visíveis
