@@ -134,6 +134,43 @@ def validate(path):
         raise ValueError(f"esperado um .trip-content; encontrados {len(content)}")
     content = content[0]
 
+    # Guardas contra duplicação acidental nas seções práticas do roteiro.
+    def heading_count(label):
+        return sum(
+            1 for node in descendants(content)
+            if node.tag in {"h1", "h2", "h3", "h4", "h5", "h6"}
+            and " ".join(node.text_content().split()) == label
+        )
+
+    for label in (
+        "Preparação e informações práticas",
+        "Entrada e procedimento — brasileiros",
+        "Contatos úteis e emergência",
+        "Prioridades para contratação e reconfirmação",
+    ):
+        count = heading_count(label)
+        if count != 1:
+            raise ValueError(f"seção prática duplicada ou ausente ({label!r}): {count}")
+
+    emergency_groups = [
+        node for node in descendants(content, "div")
+        if has_class(node, "emergency-contacts")
+    ]
+    if len(emergency_groups) != 1:
+        raise ValueError(
+            "esperado um único grupo de contatos de emergência; "
+            f"encontrados {len(emergency_groups)}"
+        )
+    emergency_cards = [
+        node for node in descendants(emergency_groups[0], "article")
+        if has_class(node, "emergency-contact")
+    ]
+    if len(emergency_cards) != 5:
+        raise ValueError(
+            "esperados cinco contatos de emergência (quatro serviços + Embaixada); "
+            f"encontrados {len(emergency_cards)}"
+        )
+
     city_sections = [
         node for node in descendants(content, "section")
         if has_class(node, "trip-city-section")
@@ -412,6 +449,37 @@ def main():
             f"encontradas {len(matches)}"
         )
     validate(matches[0])
+
+    # Página temporária de fixture: força o Jekyll a renderizar um food-card
+    # sem include.image, já que o roteiro do Egito não contém essa ocorrência.
+    fallback_fixture = SITE / "__tests__" / "food-card-fallback" / "index.html"
+    if fallback_fixture.exists():
+        fixture_parser = TreeParser()
+        fixture_parser.feed(fallback_fixture.read_text(encoding="utf-8"))
+        cards = [
+            node for node in descendants(fixture_parser.root, "article")
+            if has_class(node, "food-card")
+        ]
+        if len(cards) != 1:
+            raise ValueError(
+                "fixture food-card: esperado exatamente um card renderizado; "
+                f"encontrados {len(cards)}"
+            )
+        photos = [
+            node for node in descendants(cards[0], "figure")
+            if has_class(node, "food-card__photo")
+        ]
+        if len(photos) != 1 or not has_class(photos[0], "food-card__photo--fallback"):
+            raise ValueError("fixture food-card: ramo sem fotografia não renderizou o fallback")
+        images = descendants(photos[0], "img")
+        if (
+            len(images) != 1
+            or not images[0].attrs.get("src", "").endswith("/assets/images/food-placeholder.svg")
+            or images[0].attrs.get("alt") != ""
+            or photos[0].attrs.get("aria-hidden") != "true"
+        ):
+            raise ValueError("fixture food-card: SVG, alt ou aria-hidden incorreto")
+        print("Fallback food-card validado após renderização Jekyll (sem fotografia).")
 
 
 if __name__ == "__main__":
