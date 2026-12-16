@@ -157,6 +157,7 @@ A biblioteca é aplicada aos componentes do piloto sem unificar suas estruturas:
 - `region-card`: `train.svg` para acesso; `shopping-bag.svg` para conveniência; `scale.svg` para compromissos e limitações territoriais.
 - `stay-card`: `bed.svg` para identificação de hospedagem.
 
+Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é contextual: `experience-card` e `restaurant-card` usam `24 × 24 px`; `food-card` usa `16 × 16 px` nos chips compactos; `region-card` usa `1.1rem` nas linhas factuais; `stay-card` usa `1.15rem` dentro do contêiner de identidade de `2rem`. Não ampliar os ícones compactos automaticamente: preservar a hierarquia e o espaço disponível de cada componente.
 `food-card` e `restaurant-card` mantêm layouts, classes e contratos independentes. `experience-card` mantém seu destaque visual, ordem de indicadores e disclosure. Ícones sem dado correspondente (por exemplo, avaliação e reserva) não devem ser inseridos apenas para preencher a biblioteca. A migração dos demais roteiros depende de validação própria e não é automática.
 
 ---
