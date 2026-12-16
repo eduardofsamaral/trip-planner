@@ -277,11 +277,10 @@ Todos os controles recolhíveis das fichas gastronômicas devem exibir um sinal 
 ### 10.3 Indicadores, ícones e etiquetas
 
 **Pratos e bebidas**
-- Indicadores informativos usam o include compartilhado `trip/indicator.html`; rótulo e valor permanecem visíveis, com ícone à direita. Apenas chips decorativos de metadados sem caráter decisório podem omitir rótulo.
-- O nome semântico do indicador deve permanecer acessível por `aria-label` e `title`, no formato “rótulo: valor”.
-- Se não houver ícone disponível, mostrar o rótulo textual antes do valor. Nunca deixar um indicador sem significado acessível.
-- Quando houver texto auxiliar, ele fica abaixo do valor, alinhado à coluna textual; o ícone fica à direita do bloco, alinhado ao topo.
-- Reutilizar os SVGs existentes e seus caminhos definidos no projeto; não criar nomes de arquivo ou referências de ícone por suposição.
+- Os fatos curtos dos cards de pratos são chips decorativos de metadados, não indicadores decisórios: preservar ícone de 16 × 16 px à esquerda, texto em linha, formato de cápsula, borda suave e fundo `--atlas-soft`.
+- Não usar `trip/indicator.html` nos chips de pratos e bebidas; não deslocar o ícone para a direita nem aplicar fundo `--atlas-card`.
+- Usar até três chips por prato, somente para fatos úteis e fundamentados (por exemplo, momento de consumo, categoria culinária ou característica marcante). Não inventar dados.
+- O nome semântico do chip deve permanecer acessível por `aria-label` e `title`, no formato “rótulo: valor”. Reutilizar SVGs existentes; não inventar referências de ícone.
 
 **Restaurantes**
 - Preservar rótulo, valor e nota na estrutura compartilhada; a variante compacta altera apenas densidade, nunca posição do ícone ou ordem textual.
