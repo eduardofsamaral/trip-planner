@@ -5,10 +5,11 @@ def test_restaurant_card_uses_neutral_fallback_and_food_style_chips():
     component = Path("_includes/trip/restaurant-card.html").read_text(encoding="utf-8")
     stylesheet = Path("assets/main.scss").read_text(encoding="utf-8")
 
-    assert "restaurant-placeholder.svg" in component
+    assert "restaurant-placeholder.webp" in component
     assert 'alt="" loading="lazy" aria-hidden="true"' in component
     assert 'class="restaurant-card__chip"' in component
     assert "trip/indicator.html label=include.fact" not in component
+    assert "max-width: 400px" in stylesheet
     assert "aspect-ratio: 13 / 8" in stylesheet
     assert ".restaurant-card--compact .restaurant-card__chip img" in stylesheet
 
