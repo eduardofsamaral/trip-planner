@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 2.4  
+**Versão:** 2.6  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -337,3 +337,30 @@ O padrão compartilhado de indicadores e títulos de detalhamento aplica-se igua
 - Consolidar blocos redundantes de “Oferta e menu” e “Antes de ir” em “Menu e informações práticas”, mantendo divergências de horário, preço, pagamento ou oferta que possam alterar a visita.
 - Priorizar link do site oficial, menu oficial e reserva oficial, cada um rotulado separadamente. Se não houver fonte oficial, dizer isso; canais de terceiros devem ser identificados como terceiros. Links não confirmam disponibilidade ou reserva.
 
+
+
+## 17. Hierarquia e composição visual dos cards de restaurantes (2.5)
+
+- A ficha de restaurante deve ter peso visual inferior ao card de prato e, sobretudo, ao card de atração. Reduzir apenas a imagem não basta: reorganizar a composição para eliminar grandes áreas vazias e encurtar a altura total.
+- Em desktop, agrupar fotografia e descrição introdutória em uma faixa horizontal: imagem em coluna lateral compacta (aproximadamente 180–230 px) e texto ocupando o espaço restante. Sem fotografia, a descrição ocupa toda a largura.
+- Em telas estreitas, empilhar fotografia e descrição sem criar rolagem horizontal.
+- Os indicadores de restaurante devem reutilizar a mesma linguagem visual dos indicadores de pratos: borda de destaque verde, fundo claro, rótulo em caixa alta com cor secundária, ícone alinhado à direita e valor em verde escuro. Não criar uma variante cinza/neutra exclusiva para restaurantes.
+- Os indicadores devem manter dimensões compactas, mas não perder a identidade compartilhada. Especialidade, localização e funcionamento ocupam três colunas iguais em telas largas; reorganizar em duas colunas e depois uma coluna em telas estreitas.
+- Funcionamento é um indicador obrigatório do estabelecimento, com resumo fiel à evidência. Usar “Horário divergente · confirmar” ou “Não confirmado” quando aplicável; nunca transformar horários de diretórios em confirmação oficial.
+- O detalhamento “Menu e informações práticas” permanece abaixo dos indicadores em bloco compacto. Preservar fontes, telefone, divergências, acessibilidade, pagamento e demais ressalvas sem transferir conteúdo para indicadores.
+- Manter tag de evidência no cabeçalho, secundária ao nome. Não usar a tag como substituto do status textual de funcionamento ou confirmação do menu.
+- Validar em desktop e mobile com restaurante com foto e sem foto, dois/três indicadores e conteúdo prático extenso. O Egito é o piloto; não propagar automaticamente a outros roteiros.
+
+
+## 18. Lista gastronômica compacta para pratos e bebidas (2.6)
+
+- Apresentar pratos e bebidas em lista contínua, não em grandes cards independentes. Cada item usa separador horizontal sutil, sem sombra, fundo elevado ou borda envolvente.
+- Compor cada item em duas áreas: imagem quadrada pequena à esquerda e conteúdo à direita. O nome mantém tipografia editorial; a descrição é curta e usa cor/tamanho secundários.
+- Manter a fotografia consistente entre itens, com proporção 1:1, cantos arredondados e dimensões responsivas. A legenda de autoria/licença permanece acessível junto à imagem, em escala reduzida, sem ser removida.
+- Converter os indicadores de prato em etiquetas compactas e fluidas, com rótulo e valor juntos. Não exibir caixas de indicadores, ícones grandes ou três colunas para pratos/bebidas.
+- Tags editoriais como “Imperdível” permanecem secundárias, usando a paleta e a geometria já definidas; não transformar toda característica alimentar em selo de prioridade.
+- Colocar ingredientes/composição, modo de consumo, onde experimentar, fontes, alergênicos e alertas em área expansível nativa (details/summary) com rótulo claro. O conteúdo não é descartado nem resumido a ponto de perder ressalvas.
+- A área expansível deve funcionar por teclado e toque, manter foco visível e não depender de JavaScript. Pode iniciar fechada para reduzir a altura da página.
+- Em telas estreitas, reduzir a imagem gradualmente e empilhar os detalhes quando necessário, sem rolagem horizontal.
+- Não aplicar esse padrão às fichas de restaurantes, que mantêm estrutura própria compacta, nem às atrações.
+- No roteiro piloto, preservar textos, fontes, créditos e alertas existentes; a mudança é de apresentação, não de pesquisa ou classificação.
