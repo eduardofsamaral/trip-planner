@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.16  
+**Versão:** 3.17  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -223,8 +223,8 @@ A ficha deve permanecer compacta e visualmente subordinada às fichas de atraç�
 
 Usar o include independente `trip/restaurant-card.html`. Não passar `type` nem reutilizar a lógica condicional de `trip/food-card.html`; cada componente possui estrutura e parâmetros próprios.
 
-- **Cabeçalho:** seguir a hierarquia dos cards de hospedagem: ícone funcional à esquerda, nome do estabelecimento em tipografia sem serifa, área/localização em linha secundária e etiqueta de evidência/estado à direita. Não usar eyebrow acima do nome. Não confundir evidência de oferta com prioridade editorial ou estado operacional.
-- **Composição principal (padrão de hospedagem):** usar uma única grade com fotografia à esquerda e coluna de conteúdo à direita. Na coluna direita, apresentar cabeçalho (ícone, nome em tipografia sem serifa, área/localização secundária e etiqueta de evidência/estado) no topo, seguido da descrição e imediatamente dos indicadores. Não manter o cabeçalho como faixa separada acima da fotografia. Sem fotografia, usar `assets/images/restaurant-placeholder.webp`, ilustração minimalista e discreta, de baixo contraste, sem sugerir identidade ou oferta real. Em telas estreitas (até 680 px), empilhar fotografia e coluna de conteúdo; a imagem ocupa 100% da largura disponível, limitada a 400 px, mantendo 13:8 (altura automática, sem distorção).
+- **Cabeçalho:** nome do estabelecimento em tipografia sem serifa, área/localização em linha secundária e etiqueta de evidência/estado à direita. Não exibir ícone decorativo à esquerda do nome. Não usar eyebrow acima do nome. Não confundir evidência de oferta com prioridade editorial ou estado operacional.
+- **Composição principal (padrão de hospedagem):** usar uma única grade com fotografia à esquerda e coluna de conteúdo à direita. Na coluna direita, apresentar cabeçalho (nome em tipografia sem serifa, área/localização secundária, canais oficiais junto à identificação e etiqueta de evidência/estado) no topo, seguido da descrição e imediatamente dos indicadores. Não manter o cabeçalho como faixa separada acima da fotografia. Sem fotografia, usar `assets/images/restaurant-placeholder.webp`, ilustração minimalista e discreta, de baixo contraste, sem sugerir identidade ou oferta real. Em telas estreitas (até 680 px), empilhar fotografia e coluna de conteúdo; a imagem ocupa 100% da largura disponível, limitada a 400 px, mantendo 13:8 (altura automática, sem distorção).
 - **Crédito:** apresentar o crédito em bloco próprio abaixo de toda a composição principal (fotografia + cabeçalho + descrição + indicadores), alinhado à esquerda e usando a largura disponível do card; não o limitar à largura da fotografia.
 - **Fatos compactos (até três, nesta ordem):** especialidade/menu; localização; faixa de preço. Omitir somente o fato sem informação sustentada. Funcionamento não é chip: apresentar como linha operacional nos detalhes ou alerta externo quando afetar a decisão. Os chips quebram em múltiplas linhas sem rolagem horizontal.
 - **Localização:** no indicador, informar bairro/região e conveniência em relação ao roteiro, não repetir o endereço postal. O endereço completo, telefone, canais oficiais e link de navegação ficam na subseção “Endereço e contato”.
@@ -266,6 +266,15 @@ Usar o include independente `trip/restaurant-card.html`. Não passar `type` nem 
 ### 10.2.1 Sinalização dos toggles
 
 Todos os controles recolhíveis das fichas gastronômicas devem exibir um sinal visual consistente: **“+” quando fechado e “−” quando aberto**, alinhado à extremidade direita do resumo. O sinal deve ser decorativo (oculto de tecnologias assistivas); o texto do resumo nomeia a ação/conteúdo. Ocultar o marcador nativo do navegador para evitar duplicidade. Manter foco visível e interação nativa por teclado.
+
+### 10.2.5 Cabeçalho de pratos e restaurantes — padrão vigente
+
+- O nome do prato/bebida e o nome do restaurante usam a mesma hierarquia de título: tipografia funcional sem serifa (`--atlas-font-body`), cor `--atlas-accent-dark`, peso 700 e entrelinha compacta. O tamanho deve acompanhar o título do restaurante, sem manter a fonte serifada ou o destaque tipográfico maior exclusivo dos pratos.
+- O título vem primeiro. A classificação culinária/eyebrow do prato fica como linha secundária abaixo do nome, com tratamento equivalente à área/localização do restaurante; não deve anteceder o título em caixa alta.
+- O cabeçalho dos pratos mantém a etiqueta editorial alinhada à direita, como no cabeçalho dos restaurantes. Não alterar os chips gastronômicos, imagem, créditos, descrição ou disclosure.
+- O cabeçalho do restaurante não exibe ícone decorativo à esquerda do nome. O nome e a área/localização ficam alinhados ao início da coluna de conteúdo, sem reservar espaço vazio para o ícone.
+- Os canais oficiais (site, menu e reservas) ficam junto à identificação do restaurante, logo abaixo do nome e da área/localização. Não os posicionar isolados abaixo da imagem/crédito. Preservar os rótulos e URLs distintos; não transformar links em ações de reserva da aplicação.
+- Manter fotografia à esquerda e conteúdo à direita no desktop; em telas estreitas, preservar a ordem semântica e empilhar a composição sem rolagem horizontal.
 
 ### 10.3 Indicadores, ícones e etiquetas
 
@@ -358,3 +367,5 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 - **3.14 — 16/12/2026:** asset WebP de fallback ilustrado, leve e de baixo contraste, confirmado no repositório; dimensionamento máximo de 400 px e proporção 13:8.
 - **3.15 — 16/12/2026:** padronizado o título dos blocos de localização dos pratos como “Onde encontrar”. O conteúdo diferencia estabelecimentos com oferta comprovada de regiões, mercados e canais sugeridos para busca; pistas de procura não podem ser apresentadas como oferta confirmada.
 - **3.16 — 16/12/2026:** reorganizada a ficha de restaurante no padrão de hospedagem: fotografia à esquerda; identificação, descrição e indicadores na coluna direita; crédito abaixo da composição. Chips de restaurante passam a reproduzir exatamente fundo, borda, tipografia e ícones dos chips gastronômicos.
+
+- **3.17 — 16/12/2026:** removido o ícone à esquerda do título do restaurante; título dos pratos alinhado à tipografia e posição dos restaurantes; canais oficiais movidos para junto da identificação do estabelecimento.

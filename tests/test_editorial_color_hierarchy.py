@@ -5,6 +5,8 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 SCSS = (ROOT / "assets" / "main.scss").read_text(encoding="utf-8")
+FOOD_CARD = (ROOT / "_includes" / "trip" / "food-card.html").read_text(encoding="utf-8")
+RESTAURANT_CARD = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
 
 
 class EditorialColorHierarchyTests(unittest.TestCase):
@@ -44,6 +46,34 @@ class EditorialColorHierarchyTests(unittest.TestCase):
             r"\.restaurant-card--compact \.restaurant-card__section-title strong\s*"
             r"\{\s*color:\s*var\(--atlas-muted\);\s*\}",
         )
+
+
+    def test_food_title_matches_restaurant_title_typography(self):
+        self.assertIn(
+            ".food-card--dish .food-card__title { margin: 0; color: var(--atlas-accent-dark); "
+            "font-family: var(--atlas-font-body); font-size: var(--atlas-font-size-lg); "
+            "font-weight: 700; line-height: 1.3; }",
+            SCSS,
+        )
+        self.assertIn(
+            ".restaurant-card--compact .restaurant-card__title { margin: 0; "
+            "color: var(--atlas-accent-dark); font-family: var(--atlas-font-body); "
+            "font-size: var(--atlas-font-size-lg); font-weight: 700; line-height: 1.3; }",
+            SCSS,
+        )
+        self.assertLess(
+            FOOD_CARD.index('class="food-card__title"'),
+            FOOD_CARD.index('class="food-card__eyebrow"'),
+        )
+
+    def test_restaurant_header_has_no_leading_icon_and_official_links_are_in_identity(self):
+        self.assertNotIn("restaurant-card__icon", RESTAURANT_CARD)
+        identity_start = RESTAURANT_CARD.index('class="restaurant-card__identity-copy"')
+        official_links = RESTAURANT_CARD.index('class="restaurant-card__official-links"')
+        overview_end = RESTAURANT_CARD.index("</div>\n  </div>", identity_start)
+        self.assertLess(identity_start, official_links)
+        self.assertLess(official_links, overview_end)
+        self.assertNotIn('class="restaurant-card__official-links"', RESTAURANT_CARD[overview_end:])
 
 
 if __name__ == "__main__":

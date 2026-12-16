@@ -11,10 +11,16 @@
     <div class="restaurant-card__top-content">
       <header class="restaurant-card__header">
         <div class="restaurant-card__identity">
-          <span class="restaurant-card__icon" aria-hidden="true"><img src="{{ '/assets/icons/utensils.svg' | relative_url }}" alt=""></span>
           <div class="restaurant-card__identity-copy">
             <h{{ heading_level }} class="restaurant-card__title">{{ include.title | escape }}</h{{ heading_level }}>
             {% if include.eyebrow %}<p class="restaurant-card__area">{{ include.eyebrow | escape }}</p>{% endif %}
+            {% if include.official_url or include.menu_url or include.booking_url %}
+              <nav class="restaurant-card__official-links" aria-label="Canais oficiais">
+                {% if include.official_url %}<a href="{{ include.official_url | escape }}" target="_blank" rel="noopener noreferrer">Site oficial</a>{% endif %}
+                {% if include.menu_url %}<a href="{{ include.menu_url | escape }}" target="_blank" rel="noopener noreferrer">Menu oficial</a>{% endif %}
+                {% if include.booking_url %}<a href="{{ include.booking_url | escape }}" target="_blank" rel="noopener noreferrer">Reservas oficiais</a>{% endif %}
+              </nav>
+            {% endif %}
           </div>
         </div>
         {% if include.tag %}<span class="restaurant-card__tag{% if include.tag_style == 'status' %} restaurant-card__tag--status{% elsif include.tag_style == 'evidence' %} restaurant-card__tag--evidence{% elsif include.tag_style == 'priority' %} restaurant-card__tag--{{ include.priority | default: 'must-see' }}{% endif %}">{{ include.tag | escape }}</span>{% endif %}
@@ -29,13 +35,6 @@
     </div>
   </div>
   {% if include.image_caption_html %}<div class="restaurant-card__restaurant-credit">{{ include.image_caption_html }}</div>{% endif %}
-    {% if include.official_url or include.menu_url or include.booking_url %}
-      <nav class="restaurant-card__official-links" aria-label="Canais oficiais">
-        {% if include.official_url %}<a href="{{ include.official_url | escape }}" target="_blank" rel="noopener noreferrer">Site oficial</a>{% endif %}
-        {% if include.menu_url %}<a href="{{ include.menu_url | escape }}" target="_blank" rel="noopener noreferrer">Menu oficial</a>{% endif %}
-        {% if include.booking_url %}<a href="{{ include.booking_url | escape }}" target="_blank" rel="noopener noreferrer">Reservas oficiais</a>{% endif %}
-      </nav>
-    {% endif %}
     {% if include.detail1_title or include.detail2_title or include.where_title or include.where_content or include.links_html %}
       <details class="restaurant-card__more">
         <summary>Menu e informações práticas</summary>

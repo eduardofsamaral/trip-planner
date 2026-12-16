@@ -69,7 +69,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
         restaurant = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
         self.assertIn("restaurant-card__chip", restaurant)
         self.assertIn("restaurant-card__identity", restaurant)
-        self.assertIn("restaurant-card__icon", restaurant)
+        self.assertNotIn("restaurant-card__icon", restaurant)
         self.assertNotIn("include trip/indicator.html", restaurant)
 
     def test_shared_indicator_has_accessible_content_and_optional_icon(self):
