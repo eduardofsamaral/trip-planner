@@ -712,8 +712,6 @@ complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em M
   detail6_content=attraction_3_detail_6
 %}
 
-</section>
-
 #### Gastronomia
 
 {% include trip/food-card.html
@@ -875,6 +873,8 @@ A síntese apresenta apenas propriedades com ação definida nesta etapa: cotaç
   </div>
   <p class="transport-card__note">Antes de iniciar uma corrida, combinar o preço ou confirmar o uso do taxímetro. Evitar ofertas espontâneas de transporte ou guia. Não alugar carro para dirigir no Cairo.</p>
 </div>
+
+</section>
 
 <section class="trip-city-section" aria-labelledby="aswan-title" markdown="1">
 
@@ -1038,8 +1038,6 @@ A pernoite permanece apenas como opção futura, não integra o plano-base. Se v
 
 São mais lógicos como paradas de passagem no deslocamento Aswan–Luxor ou em um cruzeiro pelo Nilo. Não os tratar como bate-voltas independentes desde Aswan ou Luxor sem redesenhar transporte e calendário; permanecem paradas opcionais, não incluídas automaticamente.
 
-</section>
-
 #### Gastronomia
 
 {% include trip/food-card.html
@@ -1184,6 +1182,8 @@ Fontes consultadas em 15/12/2026: [Holiday in Egypt — áreas de hospedagem em 
     </article>
   </div>
 </div>
+
+</section>
 
 <section class="trip-city-section" aria-labelledby="luxor-title" markdown="1">
 
@@ -1419,8 +1419,6 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 
 **Condições:** só reavaliar diante de interesse arqueológico específico e após confirmar permissões, pontos de controle, horários, operação do operador e condições de segurança. Não está incluída no calendário-base.
 
-</section>
-
 #### Gastronomia
 
 {% include trip/food-card.html
@@ -1593,6 +1591,8 @@ Fontes consultadas em 15/12/2026: [EgyptTravel — East Bank e West Bank](https:
 **Preços e meios de pagamento:** não foram encontrados preços atuais em menus oficiais nem dados específicos de pagamento para os estabelecimentos acima. Confirmar preço, taxa de serviço, cartões, dinheiro, alergênicos e preparação diretamente; não inferir pela prática geral do país.
 
 **Fontes de contexto:** [Experience Egypt — culinária egípcia](https://www.experienceegypt.eg/files/Nile%20Valley-Eng.pdf); [EgyptTravel — pratos e cozinhas regionais](https://egypttravel.com/dining/); [Egyptian Streets — história do Abou Tarek](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/). Consulta: 13/12/2026.
+
+</section>
 
 <section class="trip-city-section trip-city-section--connection" aria-labelledby="cairo-connection-title" markdown="1">
 
