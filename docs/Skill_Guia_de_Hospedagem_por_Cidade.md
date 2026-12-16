@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 2.6  
+**Versão:** 2.7  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -451,7 +451,7 @@ Para disponibilidade, usar exclusivamente os estados da seção 7.1; para preço
 
 ## 16. Contrato de leitura dos cards de propriedades
 
-Quando houver dados, organizar o card nesta ordem: **Nome e região → prioridade de pesquisa e estado de validação → avaliação → unidade/privacidade → preço total e datas → condições e pendências**.
+Quando houver dados, organizar o card nesta ordem: **Nome e região → selo de prioridade editorial → avaliação → unidade/privacidade → preço total e datas → condições e pendências**. O estado de validação permanece como metadado no conteúdo-fonte e nas pendências, sem texto auxiliar, subtítulo, chip ou segundo selo no cabeçalho.
 
 - Avaliações devem apresentar nota, quantidade de avaliações, plataforma e data de consulta. Se algum elemento não estiver disponível, omitir ou marcar a lacuna; não exibir nota isolada como evidência completa.
 - Informar tipo de unidade, ocupação e banheiro privativo somente quando confirmados pela fonte.
@@ -485,7 +485,7 @@ Os três indicadores de hospedagem usam `trip/indicator.html` na variante `chip`
 - Implementar a severidade por `caution_level="warning"` ou `caution_level="critical"`; sem atributo ou com `neutral`, usar o painel neutro compartilhado `.atlas-caution`. O padrão do componente permanece warning para chamadas antigas, preservando compatibilidade até revisão explícita.
 - Informações que alterem elegibilidade, custo ou segurança continuam visíveis fora de `details`, independentemente da severidade. Details servem para contexto complementar, nunca para esconder pendências decisórias.
 
-**Versão:** 2.6 — 16/12/2026. Reorganiza links junto à identificação e define subseções recolhíveis para preço/datas e quarto/privacidade, mantendo pendências decisórias expostas. Alinha a tipografia dos chips de hospedagem ao contrato compartilhado com restaurantes e gastronomia. Atualiza o contrato visual dos indicadores compactos, removendo títulos visíveis e preservando identificação acessível. Mantém os critérios de pesquisa territorial, seleção e fontes.
+**Versão:** 2.7 — 16/12/2026. Reforça a separação entre prioridade editorial visível e estado de validação mantido apenas como metadado/pendência. Corrige a ordem de leitura para não sugerir que o status seja renderizado no cabeçalho. Mantém critérios de pesquisa, comparação, seleção e fontes.
 
 
 ### 2.6 — 16/12/2026: links junto à identidade e subseções recolhíveis
