@@ -26,6 +26,11 @@
         <div class="stay-card__identity">
           <h5 class="stay-card__title">{{ stay.name | escape }}</h5>
           {%- if stay.area -%}<p class="stay-card__area">{{ stay.area | escape }}</p>{%- endif -%}
+          <nav class="stay-card__official-links" aria-label="Canais e fontes da hospedagem">
+            {%- if stay.official_url -%}<a href="{{ stay.official_url | escape }}" target="_blank" rel="noopener noreferrer">Site oficial</a>{%- endif -%}
+            {%- if stay.booking_url -%}<a href="{{ stay.booking_url | escape }}" target="_blank" rel="noopener noreferrer">Reservas oficiais</a>{%- endif -%}
+            {%- if stay.url -%}<a href="{{ stay.url | escape }}" target="_blank" rel="noopener noreferrer">{{ stay.source_label | default: "Canal consultado" | escape }}</a>{%- endif -%}
+          </nav>
         </div>
         <div class="stay-card__labels">
           <span class="stay-card__priority">{{ priority_label }}</span>
@@ -40,10 +45,20 @@
       </div>
     </div>
   </div>
-  <dl class="stay-card__facts">
-    {%- if stay.price -%}<div class="stay-card__fact"><dt><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true">Preço e datas</dt><dd>{{ stay.price | escape }}</dd></div>{%- endif -%}
-    {%- if stay.privacy -%}<div class="stay-card__fact"><dt><img src="{{ '/assets/icons/bed.svg' | relative_url }}" alt="" aria-hidden="true">Quarto e privacidade</dt><dd>{{ stay.privacy | escape }}</dd></div>{%- endif -%}
-  </dl>
+  <div class="stay-card__facts" aria-label="Detalhes da hospedagem">
+    {%- if stay.price -%}
+      <details class="stay-card__fact">
+        <summary><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true">Preço e datas</summary>
+        <div class="stay-card__fact-content">{{ stay.price | escape }}</div>
+      </details>
+    {%- endif -%}
+    {%- if stay.privacy -%}
+      <details class="stay-card__fact">
+        <summary><img src="{{ '/assets/icons/bed.svg' | relative_url }}" alt="" aria-hidden="true">Quarto e privacidade</summary>
+        <div class="stay-card__fact-content">{{ stay.privacy | escape }}</div>
+      </details>
+    {%- endif -%}
+  </div>
   {%- if stay.conditions -%}
     {%- assign caution_level = stay.caution_level | default: "warning" -%}
     <aside class="atlas-caution{% if caution_level == "warning" or caution_level == "critical" %} atlas-caution--{{ caution_level | escape }}{% endif %} stay-card__caution" aria-label="Condições, restrições e pendências">
@@ -57,9 +72,4 @@
       <div class="stay-card__details-content">{{ stay.details | escape }}</div>
     </details>
   {%- endif -%}
-  <div class="stay-card__sources">
-    {%- if stay.official_url -%}<p class="stay-card__source"><a href="{{ stay.official_url | escape }}" target="_blank" rel="noopener noreferrer">Site oficial</a></p>{%- endif -%}
-    {%- if stay.booking_url -%}<p class="stay-card__source"><a href="{{ stay.booking_url | escape }}" target="_blank" rel="noopener noreferrer">Reservas oficiais</a></p>{%- endif -%}
-    {%- if stay.url -%}<p class="stay-card__source"><a href="{{ stay.url | escape }}" target="_blank" rel="noopener noreferrer">{{ stay.source_label | default: "Canal consultado" | escape }}</a></p>{%- endif -%}
-  </div>
 </article>
