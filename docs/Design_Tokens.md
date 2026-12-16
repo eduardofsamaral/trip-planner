@@ -6,7 +6,7 @@ permalink: /metodo/design-tokens/
 
 # Design Tokens — Sistema Visual do Site
 
-**Versão:** 2.1  
+**Versão:** 2.2  
 **Fonte de implementação:** `assets/main.scss`, bloco `:root`.  
 **Escopo:** tokens semânticos para a interface publicada. Não define a estrutura HTML nem o layout de componentes.
 
@@ -171,7 +171,7 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 - **1.7 — 16/12/2026:** removidos `meal-time.svg` (substituído por `clock.svg`) e `scale.svg` (substituído por `footsteps.svg` no card de regiões); `calendar-check.svg` e `star.svg` permanecem como recursos sem uso atual, preservados para necessidades futuras semanticamente distintas.
 - **1.9 — 16/12/2026:** validação final do isolamento de `food-card` e `restaurant-card`; regras de grade e tipografia passam a ser declaradas separadamente por componente, e estilos legados sem correspondência no HTML do restaurante são removidos.
 - **2.0 — 16/12/2026:** adicionado `meal-time.svg` para momento de consumo, separando-o de `clock.svg` (funcionamento) e `utensils.svg` (perfil culinário).
-- **2.1 — 16/12/2026:** chips de restaurante alinhados visualmente aos chips gastronômicos, mantendo classes e estrutura próprias; fallback ilustrado horizontal em 13:8.
+- **2.1 — 16/12/2026:** chips de restaurante alinhados visualmente aos chips gastronômicos, mantendo classes e estrutura próprias; fallback com imagem ilustrada aprovada, proporção 13:8 e largura máxima de 400 px.
 
 
 ## 8. Convenção cromática dos títulos e subseções
