@@ -8,19 +8,21 @@
     {% if include.tag %}<span class="restaurant-card__tag{% if include.tag_style == 'status' %} restaurant-card__tag--status{% elsif include.tag_style == 'evidence' %} restaurant-card__tag--evidence{% elsif include.tag_style == 'priority' %} restaurant-card__tag--{{ include.priority | default: 'must-see' }}{% endif %}">{{ include.tag | escape }}</span>{% endif %}
   </header>
   <div class="restaurant-card__restaurant-overview">
-      {% if include.image %}
-        <figure class="restaurant-card__photo">
+      <figure class="restaurant-card__photo{% unless include.image %} restaurant-card__photo--fallback{% endunless %}">
+        {% if include.image %}
           <img src="{{ include.image | escape }}" alt="{{ include.image_alt | default: include.title | escape }}" loading="lazy">
-        </figure>
-      {% endif %}
+        {% else %}
+          <img src="{{ '/assets/images/restaurant-placeholder.svg' | relative_url }}" alt="" loading="lazy" aria-hidden="true">
+        {% endif %}
+      </figure>
       {% if include.lead %}<p class="restaurant-card__lead">{{ include.lead | escape }}</p>{% endif %}
     </div>
     {% if include.image_caption_html %}<div class="restaurant-card__restaurant-credit">{{ include.image_caption_html }}</div>{% endif %}
     <div class="restaurant-card__facts" aria-label="Informações do estabelecimento">
-      {% if include.fact1_label and include.fact1_value %}{% include trip/indicator.html label=include.fact1_label value=include.fact1_value icon=include.fact1_icon %}{% endif %}
-      {% if include.fact2_label and include.fact2_value %}{% include trip/indicator.html label=include.fact2_label value=include.fact2_value icon=include.fact2_icon %}{% endif %}
-      {% if include.fact3_label and include.fact3_value %}{% include trip/indicator.html label=include.fact3_label value=include.fact3_value icon=include.fact3_icon %}{% endif %}
-      {% if include.fact4_label and include.fact4_value %}{% include trip/indicator.html label=include.fact4_label value=include.fact4_value icon=include.fact4_icon %}{% endif %}
+      {% if include.fact1_label and include.fact1_value %}<span class="restaurant-card__chip" aria-label="{{ include.fact1_label | escape }}: {{ include.fact1_value | escape }}" title="{{ include.fact1_label | escape }}">{% if include.fact1_icon %}<img src="{{ include.fact1_icon | relative_url }}" alt="" aria-hidden="true">{% endif %}<span>{{ include.fact1_value | escape }}</span></span>{% endif %}
+      {% if include.fact2_label and include.fact2_value %}<span class="restaurant-card__chip" aria-label="{{ include.fact2_label | escape }}: {{ include.fact2_value | escape }}" title="{{ include.fact2_label | escape }}">{% if include.fact2_icon %}<img src="{{ include.fact2_icon | relative_url }}" alt="" aria-hidden="true">{% endif %}<span>{{ include.fact2_value | escape }}</span></span>{% endif %}
+      {% if include.fact3_label and include.fact3_value %}<span class="restaurant-card__chip" aria-label="{{ include.fact3_label | escape }}: {{ include.fact3_value | escape }}" title="{{ include.fact3_label | escape }}">{% if include.fact3_icon %}<img src="{{ include.fact3_icon | relative_url }}" alt="" aria-hidden="true">{% endif %}<span>{{ include.fact3_value | escape }}</span></span>{% endif %}
+      {% if include.fact4_label and include.fact4_value %}<span class="restaurant-card__chip" aria-label="{{ include.fact4_label | escape }}: {{ include.fact4_value | escape }}" title="{{ include.fact4_label | escape }}">{% if include.fact4_icon %}<img src="{{ include.fact4_icon | relative_url }}" alt="" aria-hidden="true">{% endif %}<span>{{ include.fact4_value | escape }}</span></span>{% endif %}
     </div>
     {% if include.official_url or include.menu_url or include.booking_url %}
       <nav class="restaurant-card__official-links" aria-label="Canais oficiais">
