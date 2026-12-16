@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.14
+**Versão:** 5.15
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -130,6 +130,15 @@ A camada de publicação não pode:
 - Cards de atração e gastronomia inseridos sob subseções locais usam H5 para o título principal e H6 para detalhamentos internos. Não inserir H1–H4 dentro desses cards.
 - O CSS deve estilizar as classes do componente e o nível semântico correspondente, sem depender de um título incorreto para obter tamanho ou peso visual.
 - A validação deve inspecionar o HTML gerado pelo Jekyll e confirmar os níveis dos títulos, a quantidade de cards e a associação dos títulos aos componentes. A ordem textual dos nós deve preservar o intercalamento entre texto direto e elementos filhos.
+
+
+### 3.2 Títulos de cards conforme o contexto
+
+- Componentes que exibem títulos internos devem aceitar nível semântico configurável pelo contexto de inserção; o padrão é H5 quando o card está diretamente sob uma subseção H4.
+- Quando houver um agrupamento regional ou uma subseção H5 (por exemplo, “Margem leste”, “Bairros e regiões” ou “Restaurantes”), os cards subordinados usam H6.
+- Um card cujo título principal é H6 não deve criar novos títulos H6 concorrentes para seus detalhes. Os rótulos internos devem ser apresentados como texto forte/labels, sem inventar um nível H7.
+- Os estilos devem depender de classes do componente, não de um nível de heading fixo.
+- Agrupamentos regionais só devem ser criados quando melhorarem a leitura geográfica. Não duplicar uma excursão como atração local e como bate-volta: a ficha completa deve ficar na seção correspondente à sua função no roteiro.
 
 ## 2. Hierarquia editorial da página individual
 

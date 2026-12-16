@@ -222,10 +222,39 @@ def validate(path):
                 node for node in descendants(card)
                 if node.tag in {"h1", "h2", "h3", "h4", "h5", "h6"}
             ]
-            if not card_headings or card_headings[0].tag != "h5":
-                raise ValueError(f"{card_class}: primeiro título do card deve ser H5")
-            if any(node.tag in {"h1", "h2", "h3", "h4"} for node in card_headings[1:]):
-                raise ValueError(f"{card_class}: título interno não pode subir acima de H5")
+            if not card_headings or card_headings[0].tag not in {"h5", "h6"}:
+                raise ValueError(f"{card_class}: título principal deve ser H5 ou H6 conforme o contexto")
+            if card_headings[0].tag == "h6" and len(card_headings) > 1:
+                raise ValueError(f"{card_class}: card com título H6 não pode criar subtítulos H6 concorrentes")
+            if card_headings[0].tag == "h5" and any(node.tag != "h6" for node in card_headings[1:]):
+                raise ValueError(f"{card_class}: detalhamentos de card H5 devem usar H6")
+
+
+    # Saqqara/Mênfis e Abu Simbel são excursões subordinadas às respectivas
+    # bases; cada experiência deve ter uma única ficha.
+    for title in ("Saqqara e Mênfis", "Abu Simbel — templos de Ramsés II e Nefertari"):
+        matches = [
+            node for node in descendants(content, "article")
+            if has_class(node, "experience-card")
+            and title in " ".join(node.text_content().split())
+        ]
+        if len(matches) != 1:
+            raise ValueError(f"ficha duplicada ou ausente para {title!r}: {len(matches)}")
+
+
+    # Cards de região estão sob o H5 "Bairros e regiões" e, portanto,
+    # seus títulos devem ser H6 no DOM publicado.
+    region_cards = [
+        node for node in descendants(content, "article")
+        if has_class(node, "region-card")
+    ]
+    for card in region_cards:
+        titles = [
+            node for node in descendants(card)
+            if node.tag in {"h1", "h2", "h3", "h4", "h5", "h6"}
+        ]
+        if len(titles) != 1 or titles[0].tag != "h6":
+            raise ValueError("region-card: esperado exatamente um título H6")
 
     missing = sorted(set(EXPECTED) - seen)
     if missing:

@@ -431,6 +431,8 @@ Com Cairo/Gizé e Luxor apenas, reservar aproximadamente 10–13 dias incluindo 
 
 #### Atrações
 
+##### Gizé e entorno
+
 {% capture attraction_1_caption %}
 Foto: Abhishek Vijay, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:GizaPyramids.jpg">origem</a>.
 {% endcapture %}
@@ -465,6 +467,7 @@ observar como as três pirâmides, os templos e a Esfinge formam um mesmo territ
 <p>O portal oficial do Ministério publica <strong>08h–16h, diariamente</strong>. A tabela oficial de ingressos consultada também registra <strong>07h–17h</strong>, portanto há divergência entre duas páginas oficiais. Para planejamento conservador, considerar a janela menor (08h–16h) e reconfirmar no portal de ingressos antes da visita. <strong>Última entrada:</strong> não informada de forma inequívoca na página oficial. <a href="https://egymonuments.gov.eg/archaeological-sites/giza-plateau/">Ministério — Planalto de Gizé</a> · <a href="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf">Tabela oficial de ingressos e horários (PDF)</a>.</p>
 {% endcapture %}
 {% include trip/experience-card.html
+  heading_level="6"
   title="Planalto de Gizé e Esfinge"
   priority="must-see"
   image="https://commons.wikimedia.org/wiki/Special:FilePath/GizaPyramids.jpg?width=1600"
@@ -536,6 +539,7 @@ galerias principais, escadaria monumental, objetos de Tutancâmon conforme a con
 <p><strong>Complexo:</strong> 08h30–19h aos domingos, segundas, terças, quintas e sextas; 08h30–22h às quartas e sábados. <strong>Galerias:</strong> 09h–18h nos mesmos cinco dias; 09h–21h às quartas e sábados. <strong>Última entrada nas galerias:</strong> uma hora antes do fechamento (17h ou 20h, conforme o dia). Horários locais do Cairo. Conferir a data e o horário selecionado na bilheteria oficial. <a href="https://gem.eg/en/visit/plan-your-visit/opening-hours/">GEM — horários oficiais</a> · <a href="https://tickets.gem.eg/">Bilheteria oficial</a>.</p>
 {% endcapture %}
 {% include trip/experience-card.html
+  heading_level="6"
   title="Grande Museu Egípcio (GEM)"
   priority="must-see"
   image="https://commons.wikimedia.org/wiki/Special:FilePath/Hall_Grand_Egyptian_museum.jpg?width=960"
@@ -573,72 +577,7 @@ galerias principais, escadaria monumental, objetos de Tutancâmon conforme a con
   detail6_content=attraction_2_detail_6
 %}
 
-{% capture attraction_3_caption %}
-Foto: Richard Mortel, Wikimedia Commons, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Step_Pyramid_of_Djoser,_ca._2700_BCE;_Saqqara.jpg">origem</a>.
-{% endcapture %}
-{% capture attraction_3_intro %}
-A pirâmide escalonada de Djoser, associada ao arquiteto Imhotep, marca etapa decisiva na evolução das construções monumentais em pedra. A necrópole reúne túmulos de diferentes períodos; Mênfis foi centro político e religioso fundamental.
-{% endcapture %}
-{% capture attraction_3_essential %}
-complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.
-{% endcapture %}
-{% capture attraction_3_detail_1 %}
-<p>Complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.</p>
-{% endcapture %}
-{% capture attraction_3_detail_2 %}
-<p><strong>Logística:</strong> excursão de dia inteiro desde Cairo; estimar 1h–1h30 por sentido porta a porta desde hotel central, mais 3–4 h de visita. O sítio é disperso; motorista/guia facilita a sequência e reduz espera sob o sol.</p>
-
-<p><strong>Estratégia:</strong> combinar Saqqara e Mênfis no mesmo dia com transporte reservado e sequência definida. Dahshur seria extensão adicional, não incluída nesta visita-base.</p>
-{% endcapture %}
-{% capture attraction_3_detail_3 %}
-<p>O bilhete all-inclusive de Saqqara aparece por EGP 1.400 para estrangeiro na tabela oficial consultada; inclui complexo de Djoser, várias tumbas e Museu Imhotep. Mênfis pode exigir bilhete separado; confirmar o escopo.</p>
-{% endcapture %}
-{% capture attraction_3_detail_4 %}
-<p>Os sítios são dispersos e expostos ao sol. Levar água, proteção solar e calçado firme; organizar transporte entre as áreas antes de sair do Cairo. O esforço e o tempo de deslocamento devem ser considerados em conjunto, não apenas a duração dentro dos monumentos.</p>
-{% endcapture %}
-{% capture attraction_3_detail_5 %}
-<p>Reservar um dia próprio desde Cairo/Gizé, como previsto no roteiro de referência. Não acrescentar Dahshur automaticamente: é uma extensão adicional e exigiria mais tempo e transporte.</p>
-{% endcapture %}
-{% capture attraction_3_detail_6 %}
-<p><strong>Saqqara:</strong> 08h–16h, diariamente, conforme o Ministério do Turismo e Antiguidades. A página oficial consultada não informa separadamente a última entrada. <strong>Mênfis/Mit Rahina:</strong> não foi localizada uma página oficial atual com horário específico verificável nesta consulta; confirmar com o operador ou autoridade local antes de definir a ordem do dia. Não presumir que os dois sítios tenham o mesmo horário. <a href="https://egymonuments.gov.eg/archaeological-sites/saqqara">Ministério — Saqqara</a> · <a href="https://egymonuments.gov.eg/en/world-heritage/memphis-and-its-necropolis/">Ministério — Memphis e sua necrópole</a>.</p>
-{% endcapture %}
-{% include trip/experience-card.html
-  title="Saqqara e Mênfis"
-  priority="recommended"
-  image="https://commons.wikimedia.org/wiki/Special:FilePath/Step_Pyramid_of_Djoser%2C_ca._2700_BCE%3B_Saqqara.jpg?width=960"
-  image_alt="Pirâmide escalonada de Djoser em Saqqara"
-  image_caption=attraction_3_caption
-  intro=attraction_3_intro
-  essential=attraction_3_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/clock-3.svg"
-  stat1_value="Dia inteiro"
-  stat1_note="Inclui deslocamentos desde Cairo e visitas aos dois sítios"
-  stat2_label="Esforço físico"
-  stat2_icon="/assets/icons/footprints.svg"
-  stat2_value="Exigente"
-  stat2_note="Sítios dispersos e exposição ao sol; motorista/guia facilita a sequência"
-  stat3_label="Ingresso"
-  stat3_icon="/assets/icons/ticket.svg"
-  stat3_value="EGP 1.400"
-  stat3_note="Bilhete all-inclusive de Saqqara; Mênfis pode exigir bilhete separado"
-  stat4_label="Funcionamento"
-  stat4_icon="/assets/icons/clock.svg"
-  stat4_value="Saqqara · diariamente 08h–16h"
-  stat4_note="Mênfis: horário específico não confirmado"
-  detail1_title="O que observar"
-  detail1_content=attraction_3_detail_1
-  detail2_title="Percurso e experiências"
-  detail2_content=attraction_3_detail_2
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=attraction_3_detail_3
-  detail4_title="Conforto e cuidados"
-  detail4_content=attraction_3_detail_4
-  detail5_title="Como encaixar no roteiro"
-  detail5_content=attraction_3_detail_5
-  detail6_title="Horário de funcionamento"
-  detail6_content=attraction_3_detail_6
-%}
+##### Cairo histórico
 
 {% capture attraction_4_caption %}
 Foto: Mahmoud Mostafa Ashour, Wikimedia Commons, CC BY-SA 3.0 — <a href="https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D8%AC%D8%AF_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A-_%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A.jpg">origem</a>.
@@ -668,6 +607,7 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
 <p><strong>Cidadela:</strong> 08h–17h, diariamente, conforme o Ministério do Turismo e Antiguidades. A última entrada não é informada separadamente. Mesquitas, museus e edifícios internos podem ter horários ou acessos próprios; confirmar quais estarão abertos no dia. “Cairo histórico” não é um único recinto com horário uniforme: verificar individualmente cada monumento incluído no passeio. <a href="https://egymonuments.gov.eg/archaeological-sites/cairo-citadel/">Ministério — Cidadela do Cairo</a>.</p>
 {% endcapture %}
 {% include trip/experience-card.html
+  heading_level="6"
   title="Cidadela de Saladino e Cairo histórico"
   priority="recommended"
   image="https://commons.wikimedia.org/wiki/Special:FilePath/%D9%85%D8%B3%D8%AC%D8%AF_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A-_%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A.jpg?width=960"
@@ -765,6 +705,7 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
 ##### Restaurantes
 
 {% include trip/food-card.html
+  heading_level="6"
   type="restaurant"
   title="Koshary Abou Tarek"
   eyebrow="Restaurante · Downtown Cairo"
@@ -797,11 +738,16 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
 A comparação foi refeita considerando os cinco dias de visitas, com um único hotel no bloco inicial. Os polos são: Gizé/GEM a oeste; Tahrir e museus centrais; Cairo histórico/Cidadela e Khan el-Khalili a leste/sudeste; Saqqara/Mênfis ao sul. Nenhum bairro elimina os deslocamentos longos para todos esses polos.
 
 <div class="region-card-list" role="list" aria-label="Comparação de bairros e regiões">
-{% include trip/region-card.html name="Downtown / Qasr el-Nil / entorno de Tahrir" role="primary" icon="📍" access="Melhor equilíbrio para Museu Egípcio, centro e acesso ao metrô Sadat; ponto de partida razoável para Cairo histórico e deslocamentos rodoviários a Gizé/Saqqara." convenience="Maior densidade de restaurantes, cafés, lojas, mercados, farmácias e serviços; facilita refeições e compras a pé." tradeoff="Ruído, trânsito, calçadas irregulares e variação entre edifícios. Priorizar ruas internas próximas a Tahrir/Sadat, evitando quartos voltados a avenidas movimentadas." %}
-{% include trip/region-card.html name="Zamalek" role="alternative" icon="🌿" access="Posição central na ilha, com acesso por pontes ao centro e ao oeste; útil para refeições e noites mais tranquilas." convenience="Boa concentração de cafés, restaurantes, mercados e comércio de bairro; caminhabilidade melhor em alguns eixos residenciais." tradeoff="Pontes e congestionamento podem alongar percursos a Cairo histórico, Gizé e Saqqara. O endereço exato e a saída da ilha importam." %}
-{% include trip/region-card.html name="Garden City / Corniche norte" role="conditional" icon="🏛️" access="Próxima a Tahrir e ao centro, com acesso rodoviário simples ao eixo sul; concentra hotéis de padrão superior." convenience="Conveniência irregular: hotéis e serviços próprios, mas alguns trechos têm pouca vida comercial de rua e menor variedade de alimentação econômica." tradeoff="Só supera Downtown quando a propriedade fica em trecho caminhável de restaurantes/mercados e o preço total permanece competitivo." %}
-{% include trip/region-card.html name="Gizé / entorno do GEM e das pirâmides" role="not_recommended" icon="🏜️" access="Excelente para Planalto de Gizé e GEM; reduz o deslocamento para esses dois polos." convenience="Serviços dependem muito da rua e do hotel; algumas propriedades são isoladas ou voltadas ao turismo de excursão." tradeoff="Piora a logística para Tahrir, Cairo histórico e Saqqara. Não compensa para cinco noites que cobrem todo o roteiro." %}
-{% include trip/region-card.html name="Heliópolis / aeroporto" role="not_recommended" icon="✈️" access="Útil para voo muito cedo ou conexão curta, não para o bloco turístico principal." convenience="Comércio moderno e serviços, mas fora do eixo de atrações." tradeoff="Distância desnecessária para cinco noites de turismo; considerar apenas para a noite final se o voo exigir." %}
+{% include trip/region-card.html
+  heading_level="6" name="Downtown / Qasr el-Nil / entorno de Tahrir" role="primary" icon="📍" access="Melhor equilíbrio para Museu Egípcio, centro e acesso ao metrô Sadat; ponto de partida razoável para Cairo histórico e deslocamentos rodoviários a Gizé/Saqqara." convenience="Maior densidade de restaurantes, cafés, lojas, mercados, farmácias e serviços; facilita refeições e compras a pé." tradeoff="Ruído, trânsito, calçadas irregulares e variação entre edifícios. Priorizar ruas internas próximas a Tahrir/Sadat, evitando quartos voltados a avenidas movimentadas." %}
+{% include trip/region-card.html
+  heading_level="6" name="Zamalek" role="alternative" icon="🌿" access="Posição central na ilha, com acesso por pontes ao centro e ao oeste; útil para refeições e noites mais tranquilas." convenience="Boa concentração de cafés, restaurantes, mercados e comércio de bairro; caminhabilidade melhor em alguns eixos residenciais." tradeoff="Pontes e congestionamento podem alongar percursos a Cairo histórico, Gizé e Saqqara. O endereço exato e a saída da ilha importam." %}
+{% include trip/region-card.html
+  heading_level="6" name="Garden City / Corniche norte" role="conditional" icon="🏛️" access="Próxima a Tahrir e ao centro, com acesso rodoviário simples ao eixo sul; concentra hotéis de padrão superior." convenience="Conveniência irregular: hotéis e serviços próprios, mas alguns trechos têm pouca vida comercial de rua e menor variedade de alimentação econômica." tradeoff="Só supera Downtown quando a propriedade fica em trecho caminhável de restaurantes/mercados e o preço total permanece competitivo." %}
+{% include trip/region-card.html
+  heading_level="6" name="Gizé / entorno do GEM e das pirâmides" role="not_recommended" icon="🏜️" access="Excelente para Planalto de Gizé e GEM; reduz o deslocamento para esses dois polos." convenience="Serviços dependem muito da rua e do hotel; algumas propriedades são isoladas ou voltadas ao turismo de excursão." tradeoff="Piora a logística para Tahrir, Cairo histórico e Saqqara. Não compensa para cinco noites que cobrem todo o roteiro." %}
+{% include trip/region-card.html
+  heading_level="6" name="Heliópolis / aeroporto" role="not_recommended" icon="✈️" access="Útil para voo muito cedo ou conexão curta, não para o bloco turístico principal." convenience="Comércio moderno e serviços, mas fora do eixo de atrações." tradeoff="Distância desnecessária para cinco noites de turismo; considerar apenas para a noite final se o voo exigir." %}
 </div>
 
 **Conclusão territorial revisada:** Downtown/Qasr el-Nil, no entorno caminhável de Tahrir e da estação Sadat, passa a ser a primeira região a pesquisar. Zamalek é a alternativa mais forte se o conforto cotidiano, a tranquilidade e a oferta de restaurantes compensarem os deslocamentos por pontes. Garden City permanece no mapa, mas deixa de ser a recomendação principal automática; exigir endereço com serviços acessíveis a pé. A decisão é territorial, não uma aprovação de qualquer hotel específico.
@@ -844,6 +790,74 @@ A síntese apresenta apenas propriedades com ação definida nesta etapa: cotaç
 **Duração e acesso:** estimar 1h–1h30 por sentido, porta a porta desde uma hospedagem central, conforme trânsito e endereço. Reservar o dia inteiro. Motorista/guia ou excursão com roteiro e preço definidos é a opção mais eficiente; a combinação por transporte público tende a consumir muito tempo.
 
 **Integração ao roteiro:** já previsto no calendário-base como dia de excursão desde Cairo/Gizé. Confirmar sequência dos sítios, ingressos incluídos, tempo de espera, preço, cancelamento e retorno ao hotel. Dendera e Abydos pertencem à etapa de Luxor, não a esta base.
+
+{% capture attraction_3_caption %}
+Foto: Richard Mortel, Wikimedia Commons, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Step_Pyramid_of_Djoser,_ca._2700_BCE;_Saqqara.jpg">origem</a>.
+{% endcapture %}
+{% capture attraction_3_intro %}
+A pirâmide escalonada de Djoser, associada ao arquiteto Imhotep, marca etapa decisiva na evolução das construções monumentais em pedra. A necrópole reúne túmulos de diferentes períodos; Mênfis foi centro político e religioso fundamental.
+{% endcapture %}
+{% capture attraction_3_essential %}
+complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.
+{% endcapture %}
+{% capture attraction_3_detail_1 %}
+<p>Complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.</p>
+{% endcapture %}
+{% capture attraction_3_detail_2 %}
+<p><strong>Logística:</strong> excursão de dia inteiro desde Cairo; estimar 1h–1h30 por sentido porta a porta desde hotel central, mais 3–4 h de visita. O sítio é disperso; motorista/guia facilita a sequência e reduz espera sob o sol.</p>
+
+<p><strong>Estratégia:</strong> combinar Saqqara e Mênfis no mesmo dia com transporte reservado e sequência definida. Dahshur seria extensão adicional, não incluída nesta visita-base.</p>
+{% endcapture %}
+{% capture attraction_3_detail_3 %}
+<p>O bilhete all-inclusive de Saqqara aparece por EGP 1.400 para estrangeiro na tabela oficial consultada; inclui complexo de Djoser, várias tumbas e Museu Imhotep. Mênfis pode exigir bilhete separado; confirmar o escopo.</p>
+{% endcapture %}
+{% capture attraction_3_detail_4 %}
+<p>Os sítios são dispersos e expostos ao sol. Levar água, proteção solar e calçado firme; organizar transporte entre as áreas antes de sair do Cairo. O esforço e o tempo de deslocamento devem ser considerados em conjunto, não apenas a duração dentro dos monumentos.</p>
+{% endcapture %}
+{% capture attraction_3_detail_5 %}
+<p>Reservar um dia próprio desde Cairo/Gizé, como previsto no roteiro de referência. Não acrescentar Dahshur automaticamente: é uma extensão adicional e exigiria mais tempo e transporte.</p>
+{% endcapture %}
+{% capture attraction_3_detail_6 %}
+<p><strong>Saqqara:</strong> 08h–16h, diariamente, conforme o Ministério do Turismo e Antiguidades. A página oficial consultada não informa separadamente a última entrada. <strong>Mênfis/Mit Rahina:</strong> não foi localizada uma página oficial atual com horário específico verificável nesta consulta; confirmar com o operador ou autoridade local antes de definir a ordem do dia. Não presumir que os dois sítios tenham o mesmo horário. <a href="https://egymonuments.gov.eg/archaeological-sites/saqqara">Ministério — Saqqara</a> · <a href="https://egymonuments.gov.eg/en/world-heritage/memphis-and-its-necropolis/">Ministério — Memphis e sua necrópole</a>.</p>
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="6"
+  title="Saqqara e Mênfis"
+  priority="recommended"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Step_Pyramid_of_Djoser%2C_ca._2700_BCE%3B_Saqqara.jpg?width=960"
+  image_alt="Pirâmide escalonada de Djoser em Saqqara"
+  image_caption=attraction_3_caption
+  intro=attraction_3_intro
+  essential=attraction_3_essential
+  stat1_label="Duração estimada"
+  stat1_icon="/assets/icons/clock-3.svg"
+  stat1_value="Dia inteiro"
+  stat1_note="Inclui deslocamentos desde Cairo e visitas aos dois sítios"
+  stat2_label="Esforço físico"
+  stat2_icon="/assets/icons/footprints.svg"
+  stat2_value="Exigente"
+  stat2_note="Sítios dispersos e exposição ao sol; motorista/guia facilita a sequência"
+  stat3_label="Ingresso"
+  stat3_icon="/assets/icons/ticket.svg"
+  stat3_value="EGP 1.400"
+  stat3_note="Bilhete all-inclusive de Saqqara; Mênfis pode exigir bilhete separado"
+  stat4_label="Funcionamento"
+  stat4_icon="/assets/icons/clock.svg"
+  stat4_value="Saqqara · diariamente 08h–16h"
+  stat4_note="Mênfis: horário específico não confirmado"
+  detail1_title="O que observar"
+  detail1_content=attraction_3_detail_1
+  detail2_title="Percurso e experiências"
+  detail2_content=attraction_3_detail_2
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=attraction_3_detail_3
+  detail4_title="Conforto e cuidados"
+  detail4_content=attraction_3_detail_4
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=attraction_3_detail_5
+  detail6_title="Horário de funcionamento"
+  detail6_content=attraction_3_detail_6
+%}
 
 </section>
 
@@ -945,66 +959,6 @@ pavilhões, colunatas, relevos e paisagem da ilha.
   detail6_content=attraction_8_detail_6
 %}
 
-{% capture attraction_9_caption %}
-Foto: David Mateos García, Wikimedia Commons, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Abu_Simbel.jpg">origem</a>.
-{% endcapture %}
-{% capture attraction_9_intro %}
-Os templos foram construídos no reinado de Ramsés II e dedicados a divindades e à imagem régia. Foram desmontados e reconstruídos em terreno mais alto para evitar a inundação do reservatório de Aswan; a operação tornou-se símbolo da campanha internacional de salvamento da Núbia.
-{% endcapture %}
-{% capture attraction_9_essential %}
-fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor.
-{% endcapture %}
-{% capture attraction_9_detail_1 %}
-<p>Fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor. A iluminação interior e o alinhamento solar são temas de interpretação, não espetáculo garantido na visita comum.</p>
-{% endcapture %}
-{% capture attraction_9_detail_2 %}
-<p><strong>Formato de referência:</strong> excursão compartilhada organizada de um dia desde Aswan, com saída cedo e retorno no mesmo dia. A pernoite terrestre é alternativa opcional, não aprovada; voo no mesmo dia é apenas alternativa sujeita à operação.</p>
-{% endcapture %}
-{% capture attraction_9_detail_3 %}
-<p>Não utilizar a antiga referência de EGP 822 sem validação oficial. Consultar a tabela oficial vigente e confirmar o perfil de visitante e as inclusões antes da viagem.</p>
-{% endcapture %}
-{% capture attraction_9_detail_4 %}
-<p>A excursão rodoviária desde Aswan é longa, com saída muito cedo e várias horas de estrada em cada sentido. Levar água, proteção solar e itens pessoais necessários para um dia extenso; confirmar conforto do veículo, paradas, alimentação, checkpoints e retorno. Não programar outra atração exigente no mesmo dia.</p>
-{% endcapture %}
-{% capture attraction_9_detail_5 %}
-<p>Tratar como excursão organizada de dia inteiro desde Aswan, no formato de referência do roteiro. A pernoite em Abu Simbel permanece alternativa não aprovada; não alterar noites nem sequência-base sem nova decisão e recálculo.</p>
-{% endcapture %}
-{% capture attraction_9_detail_6 %}
-<p><strong>06h–17h, diariamente</strong>, conforme o Ministério do Turismo e Antiguidades. A última entrada não é informada separadamente. O deslocamento desde Aswan exige saída antecipada e margem para controles/estrada; confirmar o horário de acesso e condições operacionais com o operador antes de contratar. <a href="https://egymonuments.gov.eg/archaeological-sites/abu-simbel/">Ministério — Abu Simbel</a>.</p>
-{% endcapture %}
-{% include trip/experience-card.html
-  title="Abu Simbel — templos de Ramsés II e Nefertari"
-  priority="complementary"
-  image="https://commons.wikimedia.org/wiki/Special:FilePath/Abu_Simbel.jpg?width=960"
-  image_alt="Templos de Abu Simbel"
-  image_caption=attraction_9_caption
-  intro=attraction_9_intro
-  essential=attraction_9_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/clock-3.svg"
-  stat1_value="1h30–2 h"
-  stat1_note="Tempo no sítio; não inclui o deslocamento desde Aswan"
-  stat2_label="Esforço físico"
-  stat2_icon="/assets/icons/footprints.svg"
-  stat2_value="Moderado (estimativa)"
-  stat2_note="Percurso no complexo; estrada longa não incluída neste indicador"
-  stat3_label="Funcionamento"
-  stat3_icon="/assets/icons/clock.svg"
-  stat3_value="Diariamente · 06h–17h"
-  stat3_note="Última entrada não informada"
-  detail1_title="O que observar"
-  detail1_content=attraction_9_detail_1
-  detail2_title="Percurso e experiências"
-  detail2_content=attraction_9_detail_2
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=attraction_9_detail_3
-  detail4_title="Conforto e cuidados"
-  detail4_content=attraction_9_detail_4
-  detail5_title="Como encaixar no roteiro"
-  detail5_content=attraction_9_detail_5
-  detail6_title="Horário de funcionamento"
-  detail6_content=attraction_9_detail_6
-%}
 
 #### Gastronomia
 
@@ -1061,6 +1015,7 @@ fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
 ##### Restaurantes
 
 {% include trip/food-card.html
+  heading_level="6"
   type="restaurant"
   title="Nubian Dreams Restaurant & Café"
   eyebrow="Restaurante · Ilha Elefantina, Aswan"
@@ -1088,10 +1043,14 @@ fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
 ##### Bairros e regiões
 
 <div class="region-card-list" role="list" aria-label="Comparação de bairros e regiões">
-{% include trip/region-card.html name="Centro / Corniche junto ao souk e à estação" role="primary" icon="📍" access="Melhor compromisso para quatro noites: acesso ao centro, estação, embarques e transfers; favorece Philae e a saída cedo para Abu Simbel sem depender de barco para chegar à hospedagem." convenience="Maior concentração de restaurantes, mercado, lojas, farmácias e serviços. Priorizar o trecho caminhável entre souk, estação e Corniche." tradeoff="A Corniche é extensa. Hotel afastado do centro pode exigir táxi para refeições e compras; verificar ruído de tráfego e atividade fluvial." %}
-{% include trip/region-card.html name="Ilha Elefantina" role="experience" icon="⛵" access="Boa para experiência núbia, paisagem e tranquilidade; acesso por barco a partir da margem principal." convenience="Oferta de guesthouses e restaurantes, mas serviços mais dispersos e logística diária dependente de travessia." tradeoff="Bagagem, horários de barco, retorno noturno e pick-up muito cedo para Abu Simbel tornam quatro noites menos práticas." %}
-{% include trip/region-card.html name="Margem oeste / Gharb Soheil" role="experience" icon="🏘️" access="Adequada para aldeias núbias e paisagem; distante do eixo de estação, centro e embarques da margem leste." convenience="Restaurantes e pequenos comércios locais, mas menor variedade de serviços e dependência de barco/carro." tradeoff="Não é base funcional para excursão de madrugada e deslocamentos ferroviários; visitar como passeio, sem mudar hospedagem." %}
-{% include trip/region-card.html name="Sul do centro / Museu Núbio e Old Cataract" role="alternative" icon="🌅" access="Paisagem e hotéis de padrão superior; interessante para estadia contemplativa." convenience="Serviços cotidianos menos concentrados e maior dependência de táxi para souk/estação, conforme o endereço." tradeoff="Só vale se o conforto e a experiência do hotel compensarem o custo e os deslocamentos adicionais." %}
+{% include trip/region-card.html
+  heading_level="6" name="Centro / Corniche junto ao souk e à estação" role="primary" icon="📍" access="Melhor compromisso para quatro noites: acesso ao centro, estação, embarques e transfers; favorece Philae e a saída cedo para Abu Simbel sem depender de barco para chegar à hospedagem." convenience="Maior concentração de restaurantes, mercado, lojas, farmácias e serviços. Priorizar o trecho caminhável entre souk, estação e Corniche." tradeoff="A Corniche é extensa. Hotel afastado do centro pode exigir táxi para refeições e compras; verificar ruído de tráfego e atividade fluvial." %}
+{% include trip/region-card.html
+  heading_level="6" name="Ilha Elefantina" role="experience" icon="⛵" access="Boa para experiência núbia, paisagem e tranquilidade; acesso por barco a partir da margem principal." convenience="Oferta de guesthouses e restaurantes, mas serviços mais dispersos e logística diária dependente de travessia." tradeoff="Bagagem, horários de barco, retorno noturno e pick-up muito cedo para Abu Simbel tornam quatro noites menos práticas." %}
+{% include trip/region-card.html
+  heading_level="6" name="Margem oeste / Gharb Soheil" role="experience" icon="🏘️" access="Adequada para aldeias núbias e paisagem; distante do eixo de estação, centro e embarques da margem leste." convenience="Restaurantes e pequenos comércios locais, mas menor variedade de serviços e dependência de barco/carro." tradeoff="Não é base funcional para excursão de madrugada e deslocamentos ferroviários; visitar como passeio, sem mudar hospedagem." %}
+{% include trip/region-card.html
+  heading_level="6" name="Sul do centro / Museu Núbio e Old Cataract" role="alternative" icon="🌅" access="Paisagem e hotéis de padrão superior; interessante para estadia contemplativa." convenience="Serviços cotidianos menos concentrados e maior dependência de táxi para souk/estação, conforme o endereço." tradeoff="Só vale se o conforto e a experiência do hotel compensarem o custo e os deslocamentos adicionais." %}
 </div>
 
 **Conclusão territorial revisada:** manter centro/Corniche leste, mas delimitar a busca ao trecho caminhável do souk e da estação. Não tratar qualquer endereço “na Corniche” como conveniente. Ilha Elefantina e Gharb Soheil ficam como experiências de visita, não como base preferencial para quatro noites com saída muito cedo a Abu Simbel e conexão ferroviária.
@@ -1124,6 +1083,68 @@ Fontes consultadas em 15/12/2026: [Holiday in Egypt — áreas de hospedagem em 
 #### Bate-voltas e excursões desde Aswan
 
 ##### Abu Simbel — excursão compartilhada organizada
+
+{% capture attraction_9_caption %}
+Foto: David Mateos García, Wikimedia Commons, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Abu_Simbel.jpg">origem</a>.
+{% endcapture %}
+{% capture attraction_9_intro %}
+Os templos foram construídos no reinado de Ramsés II e dedicados a divindades e à imagem régia. Foram desmontados e reconstruídos em terreno mais alto para evitar a inundação do reservatório de Aswan; a operação tornou-se símbolo da campanha internacional de salvamento da Núbia.
+{% endcapture %}
+{% capture attraction_9_essential %}
+fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor.
+{% endcapture %}
+{% capture attraction_9_detail_1 %}
+<p>Fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor. A iluminação interior e o alinhamento solar são temas de interpretação, não espetáculo garantido na visita comum.</p>
+{% endcapture %}
+{% capture attraction_9_detail_2 %}
+<p><strong>Formato de referência:</strong> excursão compartilhada organizada de um dia desde Aswan, com saída cedo e retorno no mesmo dia. A pernoite terrestre é alternativa opcional, não aprovada; voo no mesmo dia é apenas alternativa sujeita à operação.</p>
+{% endcapture %}
+{% capture attraction_9_detail_3 %}
+<p>Não utilizar a antiga referência de EGP 822 sem validação oficial. Consultar a tabela oficial vigente e confirmar o perfil de visitante e as inclusões antes da viagem.</p>
+{% endcapture %}
+{% capture attraction_9_detail_4 %}
+<p>A excursão rodoviária desde Aswan é longa, com saída muito cedo e várias horas de estrada em cada sentido. Levar água, proteção solar e itens pessoais necessários para um dia extenso; confirmar conforto do veículo, paradas, alimentação, checkpoints e retorno. Não programar outra atração exigente no mesmo dia.</p>
+{% endcapture %}
+{% capture attraction_9_detail_5 %}
+<p>Tratar como excursão organizada de dia inteiro desde Aswan, no formato de referência do roteiro. A pernoite em Abu Simbel permanece alternativa não aprovada; não alterar noites nem sequência-base sem nova decisão e recálculo.</p>
+{% endcapture %}
+{% capture attraction_9_detail_6 %}
+<p><strong>06h–17h, diariamente</strong>, conforme o Ministério do Turismo e Antiguidades. A última entrada não é informada separadamente. O deslocamento desde Aswan exige saída antecipada e margem para controles/estrada; confirmar o horário de acesso e condições operacionais com o operador antes de contratar. <a href="https://egymonuments.gov.eg/archaeological-sites/abu-simbel/">Ministério — Abu Simbel</a>.</p>
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="6"
+  title="Abu Simbel — templos de Ramsés II e Nefertari"
+  priority="complementary"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Abu_Simbel.jpg?width=960"
+  image_alt="Templos de Abu Simbel"
+  image_caption=attraction_9_caption
+  intro=attraction_9_intro
+  essential=attraction_9_essential
+  stat1_label="Duração estimada"
+  stat1_icon="/assets/icons/clock-3.svg"
+  stat1_value="1h30–2 h"
+  stat1_note="Tempo no sítio; não inclui o deslocamento desde Aswan"
+  stat2_label="Esforço físico"
+  stat2_icon="/assets/icons/footprints.svg"
+  stat2_value="Moderado (estimativa)"
+  stat2_note="Percurso no complexo; estrada longa não incluída neste indicador"
+  stat3_label="Funcionamento"
+  stat3_icon="/assets/icons/clock.svg"
+  stat3_value="Diariamente · 06h–17h"
+  stat3_note="Última entrada não informada"
+  detail1_title="O que observar"
+  detail1_content=attraction_9_detail_1
+  detail2_title="Percurso e experiências"
+  detail2_content=attraction_9_detail_2
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=attraction_9_detail_3
+  detail4_title="Conforto e cuidados"
+  detail4_content=attraction_9_detail_4
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=attraction_9_detail_5
+  detail6_title="Horário de funcionamento"
+  detail6_content=attraction_9_detail_6
+%}
 
 **Foco:** templos de Ramsés II e Nefertari, associados ao Patrimônio Mundial da Núbia.
 
@@ -1185,6 +1206,8 @@ São mais lógicos como paradas de passagem no deslocamento Aswan–Luxor ou em 
 
 #### Atrações
 
+##### Margem leste
+
 {% capture attraction_5_caption %}
 Foto: May Hachem93, Wikimedia Commons, CC BY-SA 3.0 — <a href="https://commons.wikimedia.org/wiki/File:Karnak_temple,_Luxor,_Egypt.JPG">origem</a>.
 {% endcapture %}
@@ -1215,6 +1238,7 @@ avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições.
 <p><strong>06h–17h, diariamente</strong>, conforme o Ministério do Turismo e Antiguidades. A página não publica uma última entrada separada; não planejar chegada no horário de fechamento. Confirmar eventuais alterações sazonais e acessos a áreas específicas. <a href="https://egymonuments.gov.eg/en/archaeological-sites/karnak/">Ministério — Karnak</a>.</p>
 {% endcapture %}
 {% include trip/experience-card.html
+  heading_level="6"
   title="Karnak"
   priority="must-see"
   image="https://commons.wikimedia.org/wiki/Special:FilePath/Karnak_temple%2C_Luxor%2C_Egypt.JPG?width=960"
@@ -1282,6 +1306,7 @@ pátios, colunatas, relevos e iluminação noturna, quando disponível.
 <p><strong>07h–20h, diariamente</strong>, conforme o Ministério do Turismo e Antiguidades. A última entrada não aparece separada do horário de fechamento. Confirmar no dia, sobretudo para visitas noturnas ou durante feriados e Ramadan. <a href="https://egymonuments.gov.eg/en/monuments/luxor-temple">Ministério — Templo de Luxor</a>.</p>
 {% endcapture %}
 {% include trip/experience-card.html
+  heading_level="6"
   title="Templo de Luxor"
   priority="must-see"
   image="https://commons.wikimedia.org/wiki/Special:FilePath/Luxor-temple.jpg?width=960"
@@ -1315,6 +1340,8 @@ pátios, colunatas, relevos e iluminação noturna, quando disponível.
   detail6_content=attraction_6_detail_6
 %}
 
+##### Margem oeste
+
 {% capture attraction_7_caption %}
 Vale dos Reis — Foto: Gary Todd, Wikimedia Commons, CC0 1.0. <a href="https://commons.wikimedia.org/wiki/File:Valley_of_the_Kings_(9794989453).jpg" target="_blank" rel="noopener noreferrer">Origem e licença</a>.
 {% endcapture %}
@@ -1343,6 +1370,7 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 <p><strong>Vale dos Reis:</strong> 06h–17h, diariamente, conforme a página oficial consultada. <strong>Templo de Hatshepsut:</strong> 06h–17h, diariamente. A última entrada não é publicada separadamente nas páginas consultadas. Bilhetes especiais e tumbas individuais podem ter disponibilidade e regras próprias. <a href="https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings/">Ministério — Vale dos Reis</a> · <a href="https://egymonuments.gov.eg/monuments/hatshepsut-temple">Ministério — Templo de Hatshepsut</a>.</p>
 {% endcapture %}
 {% include trip/experience-card.html
+  heading_level="6"
   title="Vale dos Reis e Templo de Hatshepsut"
   priority="must-see"
   image="https://commons.wikimedia.org/wiki/Special:FilePath/Valley_of_the_Kings_%289794989453%29.jpg?width=1600"
@@ -1479,6 +1507,7 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 ##### Restaurantes
 
 {% include trip/food-card.html
+  heading_level="6"
   type="restaurant"
   title="Sofra Restaurant & Café"
   eyebrow="Restaurante · centro de Luxor"
@@ -1506,10 +1535,14 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 ##### Bairros e regiões
 
 <div class="region-card-list" role="list" aria-label="Comparação de bairros e regiões">
-{% include trip/region-card.html name="Centro da margem leste / entre Templo de Luxor, souk e estação" role="primary" icon="📍" access="Melhor para três noites: Templo de Luxor e Museu de Luxor a pé em trechos; Karnak por táxi/transfer; estação acessível para a saída. Margem oeste fica como excursão de dia inteiro." convenience="Maior concentração de restaurantes, lojas, farmácias, mercado, serviços e opções de jantar; favorece retorno à hospedagem sem depender sempre de carro." tradeoff="Ruído e abordagens comerciais em ruas turísticas; avaliar a rua, a entrada do hotel e avaliações recentes." %}
-{% include trip/region-card.html name="Corniche sul / Khaled Ben El-Waleed" role="alternative" icon="🌊" access="Hotéis maiores, acesso rodoviário e vista do Nilo; alguns pontos ficam mais distantes do centro e da estação." convenience="Restaurantes e serviços próprios dos hotéis; conveniência externa varia por trecho." tradeoff="Não confundir hotel à beira-rio com localização central. Incluir caminhada real ao centro ou custo de táxi nas comparações." %}
-{% include trip/region-card.html name="Karnak / norte da margem leste" role="alternative" icon="🏛️" access="Aproxima a saída para Karnak e pode reduzir o deslocamento a esse complexo." convenience="Hotéis e serviços pontuais, com menor densidade de comércio cotidiano que o centro." tradeoff="Mais dependência de táxi para Templo de Luxor, estação, souk e refeições. Não é o melhor compromisso para três noites." %}
-{% include trip/region-card.html name="Margem oeste / vilas de Gezira e Al-Bairat" role="experience" icon="⛵" access="Excelente para Vale dos Reis, Hatshepsut e necrópole, sobretudo saídas muito cedo." convenience="Guesthouses e restaurantes locais, mas comércio e serviços mais dispersos." tradeoff="Travessia do Nilo ou desvio rodoviário para atrações da margem leste, estação e restaurantes centrais. Para roteiro misto e curto, não compensa como base principal." %}
+{% include trip/region-card.html
+  heading_level="6" name="Centro da margem leste / entre Templo de Luxor, souk e estação" role="primary" icon="📍" access="Melhor para três noites: Templo de Luxor e Museu de Luxor a pé em trechos; Karnak por táxi/transfer; estação acessível para a saída. Margem oeste fica como excursão de dia inteiro." convenience="Maior concentração de restaurantes, lojas, farmácias, mercado, serviços e opções de jantar; favorece retorno à hospedagem sem depender sempre de carro." tradeoff="Ruído e abordagens comerciais em ruas turísticas; avaliar a rua, a entrada do hotel e avaliações recentes." %}
+{% include trip/region-card.html
+  heading_level="6" name="Corniche sul / Khaled Ben El-Waleed" role="alternative" icon="🌊" access="Hotéis maiores, acesso rodoviário e vista do Nilo; alguns pontos ficam mais distantes do centro e da estação." convenience="Restaurantes e serviços próprios dos hotéis; conveniência externa varia por trecho." tradeoff="Não confundir hotel à beira-rio com localização central. Incluir caminhada real ao centro ou custo de táxi nas comparações." %}
+{% include trip/region-card.html
+  heading_level="6" name="Karnak / norte da margem leste" role="alternative" icon="🏛️" access="Aproxima a saída para Karnak e pode reduzir o deslocamento a esse complexo." convenience="Hotéis e serviços pontuais, com menor densidade de comércio cotidiano que o centro." tradeoff="Mais dependência de táxi para Templo de Luxor, estação, souk e refeições. Não é o melhor compromisso para três noites." %}
+{% include trip/region-card.html
+  heading_level="6" name="Margem oeste / vilas de Gezira e Al-Bairat" role="experience" icon="⛵" access="Excelente para Vale dos Reis, Hatshepsut e necrópole, sobretudo saídas muito cedo." convenience="Guesthouses e restaurantes locais, mas comércio e serviços mais dispersos." tradeoff="Travessia do Nilo ou desvio rodoviário para atrações da margem leste, estação e restaurantes centrais. Para roteiro misto e curto, não compensa como base principal." %}
 </div>
 
 **Conclusão territorial revisada:** a recomendação permanece no centro da margem leste, mas deve ser estreitada ao entorno entre Templo de Luxor, souk e estação. A Corniche sul é uma alternativa de hotelaria/conforto, não equivalente em conveniência a pé. A margem oeste permanece uma experiência possível, mas não uma base racional para este bloco de três noites.

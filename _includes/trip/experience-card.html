@@ -1,4 +1,5 @@
 {%- assign priority_label = include.priority | default: "complementary" -%}
+{%- assign heading_level = include.heading_level | default: 5 -%}
 {%- assign has_stats = false -%}
 {%- for slot in (1..5) -%}
   {%- assign value_key = "stat" | append: slot | append: "_value" -%}
@@ -11,7 +12,7 @@
 {%- endfor -%}
 <article class="experience-card experience-card--feature">
   <header class="experience-card__header">
-    <h5>{{ include.title | escape }}</h5>
+    <h{{ heading_level }} class="experience-card__title">{{ include.title | escape }}</h{{ heading_level }}>
     <span class="experience-card__priority experience-card__priority--{{ priority_label }}">
       {%- case priority_label -%}
         {%- when "must-see" -%}Imperdível
@@ -65,7 +66,7 @@
         {% assign content_key = "detail" | append: slot | append: "_content" %}
         {% if include[title_key] and include[content_key] %}
           <section class="experience-card__detail">
-            <h6>{{ include[title_key] | escape }}</h6>
+            {% if heading_level == 6 or heading_level == "6" %}<p class="experience-card__detail-title"><strong>{{ include[title_key] | escape }}</strong></p>{% else %}<h6 class="experience-card__detail-title">{{ include[title_key] | escape }}</h6>{% endif %}
             {{ include[content_key] | markdownify }}
           </section>
         {% endif %}
