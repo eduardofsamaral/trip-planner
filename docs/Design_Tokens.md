@@ -205,3 +205,11 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 - Preservar a borda fina, o fundo neutro suave, o padding e a distribuição próprios de cada componente.
 - A mudança aprovada de tipografia não autoriza alterar fundo, borda, raio, padding ou estrutura.
 - Rótulos, valores e notas usam a tipografia funcional sem serifa aprovada; a hierarquia de tamanho e peso continua específica por componente.
+
+
+## Sistema único de indicadores — vigente
+- Estrutura única: `_includes/trip/indicator.html`; classes `.atlas-indicator*`.
+- Texto (rótulo, valor e nota) à esquerda; ícone à direita, alinhado ao topo. A nota fica abaixo do valor, alinhada à coluna textual.
+- Fundo `--atlas-card`, borda `--atlas-line`, raio `--atlas-radius-lg`, padding uniforme e fonte funcional `--atlas-font-body`.
+- A variante `compact` reduz densidade sem alterar a estrutura ou a posição do ícone. Chips decorativos de metadados de pratos não são indicadores decisórios.
+- Grades de atrações, gastronomia informativa, restaurantes e hospedagem usam o mesmo componente e comportamento responsivo; não criar implementações independentes.
