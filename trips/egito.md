@@ -1119,7 +1119,7 @@ fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
 <p><strong>Formato de referência:</strong> excursão compartilhada organizada de um dia desde Aswan, com saída cedo e retorno no mesmo dia. A pernoite terrestre é alternativa opcional, não aprovada; voo no mesmo dia é apenas alternativa sujeita à operação.</p>
 {% endcapture %}
 {% capture attraction_9_detail_3 %}
-<p>A tabela ministerial consultada em 16/12/2026 publica <strong>EGP 750</strong> para adulto estrangeiro. Confirmar no portal de ingressos se o valor permanece vigente e se cobre os dois templos; transporte e serviços do operador são cobrados à parte.</p>
+<p>O portal oficial de ingressos consultado em 16/12/2026 apresenta <strong>EGP 822</strong> para adulto estrangeiro; a tabela PDF ministerial ainda lista EGP 750. Para planejamento, adotar provisoriamente o valor do portal de venda e reconfirmar no checkout, inclusive se o ingresso cobre os dois templos. Transporte e serviços do operador são cobrados à parte. <a href="https://egymonuments.com/locations/details/AbuSimbel">Portal oficial — Abu Simbel</a>.</p>
 {% endcapture %}
 {% capture attraction_9_detail_4 %}
 <p>A excursão rodoviária desde Aswan é longa, com saída muito cedo e várias horas de estrada em cada sentido. Levar água, proteção solar e itens pessoais necessários para um dia extenso; confirmar conforto do veículo, paradas, alimentação, checkpoints e retorno. Não programar outra atração exigente no mesmo dia.</p>
@@ -1698,13 +1698,13 @@ Antes de classificar qualquer propriedade como recomendada, registrar para a mes
 | Vale dos Reis | <strong>EGP 750</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro; tumbas especiais podem ser adicionais |
 | Templo de Hatshepsut | <strong>EGP 440</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro; margem oeste de Luxor |
 | Templo de Philae | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro; barco até a ilha é custo separado |
-| Abu Simbel | <strong>EGP 750</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro; confirmar se cobre os dois templos |
+| Abu Simbel | <strong>EGP 822</strong><span class="ticket-status ticket-status--published">Portal oficial</span> | Valor atual no portal de venda; PDF ministerial ainda mostra EGP 750; confirmar inclusões |
 
 </div>
 
 <aside class="ticket-reference__warning" aria-label="Aviso sobre o orçamento de ingressos">
   <p class="ticket-reference__warning-title">Cesta de ingressos — precisa de recálculo</p>
-  <p>Não manter o total anterior de EGP 7.342 por adulto como confirmado. A tabela ministerial consultada em 16/12/2026 publica valores para Gizé, Quéops, GEM, NMEC, Cidadela, Saqqara, Karnak, Templo de Luxor, Vale dos Reis, Hatshepsut, Philae e Abu Simbel. Recalcular a cesta em uma rodada única, verificando se todos os valores pertencem à mesma versão tarifária e se as inclusões são comparáveis.</p>
+  <p>Não manter o total anterior de EGP 7.342 por adulto como confirmado. As tarifas de sítios foram confrontadas com a tabela ministerial e o portal oficial de venda; Abu Simbel apresenta divergência entre os canais (EGP 750 no PDF e EGP 822 no portal). O GEM também exige atenção: a tarifa anunciada pela autoridade para estrangeiros desde 01/11/2026 é EGP 1.830, mas a página de compra ainda exibe EGP 1.590. Recalcular a cesta em uma rodada única, usando tarifas coerentes e confirmadas no checkout.</p>
   <p class="ticket-reference__warning-note">Não inclui guias, barco de Philae, transporte, taxas de operador ou extras de tumbas.</p>
 </aside>
 
@@ -2240,7 +2240,7 @@ Pendências e decisões: a consolidar. Sugestões e alternativas não constituem
 
 ### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
-- **16/12/2026 — atualização da auditoria de ingressos:** substituídas as pendências de tarifa de Karnak, Templo de Luxor, Vale dos Reis, Hatshepsut, Philae e Abu Simbel pelos valores publicados na tabela ministerial consultada nesta data; corrigida a referência de Abu Simbel para EGP 750; mantida a necessidade de reconfirmar tarifa, inclusões e custos acessórios antes da visita. Orçamento total e roteiro preservados.
+- **16/12/2026 — auditoria complementar de ingressos:** confirmados no portal oficial os valores de Karnak (EGP 600), Templo de Luxor (EGP 500), Vale dos Reis (EGP 750), Hatshepsut (EGP 440) e Philae (EGP 550); identificado valor de EGP 822 para Abu Simbel no portal, em divergência com EGP 750 no PDF ministerial. Registrada também a divergência do GEM: EGP 1.830 anunciado pela autoridade desde 01/11/2026 versus EGP 1.590 ainda exibido na página de compra. Cesta total permanece pendente de recálculo; roteiro, noites e orçamento global preservados.
 - **15/12/2026 — correção da pesquisa de hospedagem:** refeita a comparação territorial de Cairo/Gizé, Aswan e Luxor; Downtown/Qasr el-Nil passou a ser a região principal do Cairo, Zamalek alternativa de conforto e Garden City alternativa condicional; Aswan foi delimitada ao centro/Corniche caminhável do souk e estação; Luxor ao centro da margem leste entre Templo, souk e estação. Atualizada a pesquisa de propriedades com referências concretas, endereços/regiões, avaliações localizadas e pendências. Nenhuma hospedagem selecionada ou reservada; foram localizadas cotações preliminares para as datas de referência em todas as bases; ainda não há validação de unidades com banheiro privativo, impostos/taxas finais e disponibilidade simultânea. O teto de US$ 200/noite e o orçamento global não foram alterados.
 
 #### Histórico de alterações
