@@ -1811,3 +1811,8 @@ img { border-radius: 12px; }
 .stay-card__fact-content { margin: 0; padding-top: .55rem; font-size: .84rem; line-height: 1.55; overflow-wrap: anywhere; }
 .stay-card__fact-term { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 .stay-card__fact-content dd { margin: 0; }
+
+
+/* Ícones de subseção: tamanho e alinhamento consistentes nos três contextos. */
+.restaurant-card__detail-title, .restaurant-card__section-title, .food-card__detail-title, .food-card__where > strong, .food-card__links-label, .experience-card__detail-title { display: flex; align-items: center; gap: .5rem; }
+.restaurant-card__detail-title img, .restaurant-card__section-title img, .food-card__detail-title img, .food-card__where > strong img, .food-card__links-label img, .experience-card__detail-title img { display: block; flex: 0 0 18px; width: 18px; height: 18px; object-fit: contain; opacity: .86; }
