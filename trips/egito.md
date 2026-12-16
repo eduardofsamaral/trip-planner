@@ -1652,6 +1652,8 @@ Antes de classificar qualquer propriedade como recomendada, registrar para a mes
 
 **Prioridade atual:** consolidar primeiro a leitura dos bairros e micro-regiões já comparados em Cairo, Aswan e Luxor. Os dados de propriedades permanecem como referências secundárias, não como shortlist; a pesquisa tarifária e a validação documental serão retomadas depois, sem reabrir automaticamente as decisões territoriais. **Pendências posteriores:** cotar propriedades com datas finais; comparar unidades equivalentes; calcular percursos porta a porta a partir dos endereços exatos; confirmar transfer e pick-up de Abu Simbel; reconciliar custos por base. Nenhuma hospedagem foi aprovada ou reservada.
 
+<!-- PUBLIC:START -->
+
 #### Ingressos e custos de referência
 
 <section class="ticket-reference" markdown="1">
@@ -1695,6 +1697,8 @@ Antes de classificar qualquer propriedade como recomendada, registrar para a mes
 </div>
 
 </section>
+
+<!-- PUBLIC:END -->
 
 <!-- PUBLIC:START -->
 
