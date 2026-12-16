@@ -45,20 +45,24 @@
       </div>
     </div>
   </div>
-  <div class="stay-card__facts" aria-label="Detalhes da hospedagem">
+  <dl class="stay-card__facts" aria-label="Detalhes da hospedagem">
     {%- if stay.price -%}
-      <details class="stay-card__fact">
-        <summary><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true">Preço e datas</summary>
-        <div class="stay-card__fact-content">{{ stay.price | escape }}</div>
-      </details>
+      <div class="stay-card__fact">
+        <details>
+          <summary><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true">Preço e datas</summary>
+          <dl class="stay-card__fact-content"><div><dt class="stay-card__fact-term">Preço e datas</dt><dd>{{ stay.price | escape }}</dd></div></dl>
+        </details>
+      </div>
     {%- endif -%}
     {%- if stay.privacy -%}
-      <details class="stay-card__fact">
-        <summary><img src="{{ '/assets/icons/bed.svg' | relative_url }}" alt="" aria-hidden="true">Quarto e privacidade</summary>
-        <div class="stay-card__fact-content">{{ stay.privacy | escape }}</div>
-      </details>
+      <div class="stay-card__fact">
+        <details>
+          <summary><img src="{{ '/assets/icons/bed.svg' | relative_url }}" alt="" aria-hidden="true">Quarto e privacidade</summary>
+          <dl class="stay-card__fact-content"><div><dt class="stay-card__fact-term">Quarto e privacidade</dt><dd>{{ stay.privacy | escape }}</dd></div></dl>
+        </details>
+      </div>
     {%- endif -%}
-  </div>
+  </dl>
   {%- if stay.conditions -%}
     {%- assign caution_level = stay.caution_level | default: "warning" -%}
     <aside class="atlas-caution{% if caution_level == "warning" or caution_level == "critical" %} atlas-caution--{{ caution_level | escape }}{% endif %} stay-card__caution" aria-label="Condições, restrições e pendências">
