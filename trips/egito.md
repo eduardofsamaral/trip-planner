@@ -2071,14 +2071,11 @@ A comparação financeira abaixo ainda reproduz a modelagem anterior de março�
 
 ### 16. Documentos, vistos e regras de entrada
 
-#### Entrada, visto e passaporte — brasileiros
-- Brasileiros constam entre as nacionalidades elegíveis ao e-Visa oficial do Egito.
-- O portal oficial lista e-Visa turístico de entrada única por US$30 e múltiplas entradas por US$65; brasileiros constam entre as nacionalidades elegíveis. Para o roteiro com uma entrada, a provisão de trabalho é US$30 por pessoa. Isso não equivale a visto aprovado nem garante admissão: solicitar apenas pelo portal oficial, com antecedência, e confirmar se o tipo de entrada corresponde ao itinerário.
-- O portal oficial exige passaporte válido por pelo menos 6 meses a partir da chegada. Levar impressão do e-Visa quando aplicável, itinerário e dados de hospedagem.
-- Solicitar somente pelo portal oficial: https://visa2egypt.gov.eg/.
+#### Entrada e procedimento — brasileiros
+O painel de visto acima concentra a modalidade, a tarifa publicada, a validade mínima do passaporte e os documentos de entrada. Esta seção complementa o resumo com o procedimento e o checklist. O e-Visa deve ser solicitado exclusivamente pelo [portal oficial do Egito](https://visa2egypt.gov.eg/); elegibilidade e tarifa devem ser reconfirmadas antes da solicitação. A emissão do e-Visa não garante admissão no país.
 
 #### Checklist de documentos
-- [ ] Passaporte com seis meses ou mais de validade.
+- [ ] Passaporte com pelo menos seis meses de validade a partir da chegada.
 - [ ] e-Visa aprovado e impresso, se aplicável.
 - [ ] Passagens de saída.
 - [ ] Comprovantes/dados das hospedagens.
@@ -2090,18 +2087,36 @@ Reconfirmar regras com autoridades e companhia aérea antes da viagem.
 ### 17. Segurança, saúde, cultura, contatos e contingências
 
 #### Cultura, etiqueta e segurança
-- Em mesquitas e bairros tradicionais, usar roupas discretas que cubram ombros e joelhos; mulheres devem levar lenço para cobrir os cabelos quando exigido. Retirar calçados quando indicado.
-- Demonstrações públicas de afeto devem ser discretas. Respeitar horários de oração e costumes durante o Ramadã. Confirmar horários de atrações, restaurantes, mercados e transportes; não presumir funcionamento regular durante o iftar ou no Eid al-Fitr.
-- Combinar preços e serviços antes de aceitar transporte, passeio, fotografia ou ajuda; negociar com calma em bazares.
-- Pedir autorização antes de fotografar pessoas. O turismo oficial informa que não se deve fotografar crianças e que fotografar cidadãos egípcios exige consentimento por escrito. Não fotografar instalações militares, policiais, aeroportos ou estruturas de segurança.
-- O turismo oficial informa que fotografia pessoal não comercial é geralmente permitida em áreas públicas, sítios e museus sem flash em ambientes internos; equipamentos profissionais, iluminação e uso comercial podem exigir autorização. Seguir sinalização e instruções locais.
-- Gorjetas (baksheesh) são comuns; ter notas pequenas e não se sentir obrigado a pagar por abordagens não solicitadas.
 
-**Para mulheres:** avisos oficiais relatam assédio verbal e físico, inclusive contra estrangeiras. Preferir aplicativos de transporte ou transfers confiáveis, evitar caminhar sozinha à noite e áreas arqueológicas isoladas. Se houver assédio, procurar funcionários do sítio ou polícia turística. Vestimenta discreta pode facilitar visitas religiosas, mas não transfere à viajante a responsabilidade por assédio.
+<div class="practical-grid" role="list" aria-label="Orientações culturais e de segurança no Egito">
+  <article class="practical-card" role="listitem">
+    <div class="practical-card__icon" aria-hidden="true">🕌</div>
+    <h5>Vestimenta e locais religiosos</h5>
+    <p>Em mesquitas e bairros tradicionais, usar roupas discretas que cubram ombros e joelhos. Mulheres devem levar lenço para cobrir os cabelos quando exigido. Retirar os calçados quando indicado.</p>
+  </article>
+  <article class="practical-card" role="listitem">
+    <div class="practical-card__icon" aria-hidden="true">🌙</div>
+    <h5>Costumes e horários</h5>
+    <p>Manter discrição em demonstrações públicas de afeto e respeitar horários de oração. Durante o Ramadã, confirmar funcionamento de atrações, restaurantes, mercados e transportes, especialmente no iftar e no Eid al-Fitr.</p>
+  </article>
+  <article class="practical-card" role="listitem">
+    <div class="practical-card__icon" aria-hidden="true">🤝</div>
+    <h5>Negociação e gorjetas</h5>
+    <p>Combinar preços antes de aceitar transporte, passeio, fotografia ou ajuda; negociar com calma em bazares. Gorjetas (baksheesh) são comuns: ter notas pequenas, sem obrigação de pagar por abordagens não solicitadas.</p>
+  </article>
+  <article class="practical-card" role="listitem">
+    <div class="practical-card__icon" aria-hidden="true">📷</div>
+    <h5>Fotografia e restrições</h5>
+    <p>Pedir autorização antes de fotografar pessoas. O turismo oficial informa que não se deve fotografar crianças e que fotografar cidadãos egípcios exige consentimento por escrito. Não fotografar instalações militares, policiais, aeroportos ou estruturas de segurança. Fotografia pessoal não comercial é geralmente permitida em áreas públicas, sítios e museus, sem flash em ambientes internos; equipamentos profissionais, iluminação e uso comercial podem exigir autorização. Seguir sinalização e instruções locais.</p>
+  </article>
+</div>
 
-**Para homens:** evitar confrontos com vendedores insistentes, falsos guias e motoristas; esclarecer preços antes de aceitar serviços. Manter postura respeitosa em locais religiosos e evitar convites de desconhecidos para locais sem reputação ou preços claros.
-
-**Para ambos:** separar passaportes e dinheiro reserva; usar operadores com avaliações verificáveis; contratar seguro com cobertura médica, evacuação e repatriação; confirmar previamente documentos exigidos pelo hotel. Não levar drones sem autorização prévia; evitar manifestações e áreas com alertas oficiais.
+<div class="practical-safety">
+  <h5>Cuidados de segurança por situação</h5>
+  <p><strong>Para mulheres:</strong> avisos oficiais relatam assédio verbal e físico, inclusive contra estrangeiras. Preferir aplicativos de transporte ou transfers confiáveis, evitar caminhar sozinha à noite e áreas arqueológicas isoladas. Se houver assédio, procurar funcionários do sítio ou polícia turística. Vestimenta discreta pode facilitar visitas religiosas, mas não transfere à viajante a responsabilidade por assédio.</p>
+  <p><strong>Para homens:</strong> evitar confrontos com vendedores insistentes, falsos guias e motoristas; esclarecer preços antes de aceitar serviços. Manter postura respeitosa em locais religiosos e evitar convites de desconhecidos para locais sem reputação ou preços claros.</p>
+  <p><strong>Para ambos:</strong> separar passaportes e dinheiro reserva; usar operadores com avaliações verificáveis; contratar seguro com cobertura médica, evacuação e repatriação; confirmar previamente documentos exigidos pelo hotel. Não levar drones sem autorização prévia; evitar manifestações e áreas com alertas oficiais.</p>
+</div>
 
 #### Saúde e prevenção
 - Consultar clínica de medicina do viajante antes da partida para avaliar vacinas de rotina, hepatite A, febre tifoide e outras recomendações conforme histórico e itinerário. Levar medicamentos regulares na embalagem original e receita, se possível.
@@ -2113,13 +2128,29 @@ Reconfirmar regras com autoridades e companhia aérea antes da viagem.
 - Sítios arqueológicos podem ter areia, pedra, degraus, rampas íngremes e pouca sombra. Consultar cada atração sobre acessibilidade antes de fechar o dia.
 
 #### Contatos úteis e emergência
-| Serviço | Número / canal | Uso |
-|---|---|---|
-| Polícia | **122** | Emergência policial local |
-| Ambulância | **123** | Emergência médica |
-| Polícia turística | **126** | Ocorrências e apoio a visitantes |
-| Ministério do Turismo e Antiguidades | **19654** | Reclamações sobre serviços e locais turísticos |
-| Embaixada do Brasil no Cairo | [Portal consular oficial](https://ec-cairo.itamaraty.gov.br/) | Agendamento e orientações; confirmar contato de plantão antes da viagem |
+
+<div class="emergency-contacts" role="list" aria-label="Contatos de emergência no Egito">
+  <article class="emergency-contact" role="listitem">
+    <span class="emergency-contact__icon" aria-hidden="true">🚔</span>
+    <div><h5>Polícia</h5><strong>122</strong><p>Emergência policial local</p></div>
+  </article>
+  <article class="emergency-contact" role="listitem">
+    <span class="emergency-contact__icon" aria-hidden="true">🚑</span>
+    <div><h5>Ambulância</h5><strong>123</strong><p>Emergência médica</p></div>
+  </article>
+  <article class="emergency-contact" role="listitem">
+    <span class="emergency-contact__icon" aria-hidden="true">🛡️</span>
+    <div><h5>Polícia turística</h5><strong>126</strong><p>Ocorrências e apoio a visitantes</p></div>
+  </article>
+  <article class="emergency-contact" role="listitem">
+    <span class="emergency-contact__icon" aria-hidden="true">ℹ️</span>
+    <div><h5>Ministério do Turismo e Antiguidades</h5><strong>19654</strong><p>Reclamações sobre serviços e locais turísticos</p></div>
+  </article>
+  <article class="emergency-contact emergency-contact--embassy" role="listitem">
+    <span class="emergency-contact__icon" aria-hidden="true">🇧🇷</span>
+    <div><h5>Embaixada do Brasil no Cairo</h5><strong><a href="https://ec-cairo.itamaraty.gov.br/" target="_blank" rel="noopener noreferrer">Portal consular oficial</a></strong><p>Agendamento e orientações; confirmar contato de plantão antes da viagem</p></div>
+  </article>
+</div>
 
 Guardar os números offline e nos telefones dos dois viajantes. Em emergência, acionar primeiro o serviço local adequado, depois o seguro e a Embaixada quando houver necessidade consular. Reconfirmar números e canais antes do embarque.
 
