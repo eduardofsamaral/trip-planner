@@ -6,7 +6,7 @@ permalink: /metodo/atracoes/
 
 # Skill — Guia de Atrações por Cidade
 
-**Versão:** 2.4  
+**Versão:** 2.5  
 **Finalidade:** pesquisar, selecionar, classificar e documentar atrações culturais, históricas, arquitetônicas, naturais e de lazer de qualquer cidade, com informação prática verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma Skill de planejamento de viagens. Não pressupõe que exista uma viagem, roteiro ou reserva.
@@ -331,3 +331,13 @@ Manter a distinção entre:
 
 Quando disponíveis, incluir links diretos e rotulados para o **site oficial**, a página oficial de visitação e a página oficial de ingressos. Não inferir que um portal é oficial pelo nome ou aparência; validar a relação com o gestor/operador. Agregadores e revendedores devem ser rotulados como terceiros. Um link não confirma disponibilidade, compra ou reserva.
 
+
+
+## 17. Sinalização dos detalhes recolhíveis
+
+- Toda ficha de atração com conteúdo recolhível deve exibir **“+” quando fechada e “−” quando aberta**, alinhado à direita do texto “Detalhes da visita e contexto”.
+- Ocultar o marcador nativo do navegador para evitar dois símbolos simultâneos.
+- O símbolo é decorativo; o texto do resumo permanece explícito e acessível. Preservar o elemento nativo `<details>/<summary>`, foco visível e navegação por teclado.
+- Aplicar o mesmo padrão visual de estados aos toggles de pratos e restaurantes, sem misturar ou alterar os conteúdos de cada componente.
+
+- **2.5 — 16/12/2026:** documentada a sinalização “+”/“−” nos detalhes recolhíveis das fichas de atrações, em alinhamento com os componentes gastronômicos.
