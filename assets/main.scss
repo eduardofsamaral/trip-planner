@@ -1221,7 +1221,6 @@ img { border-radius: 12px; }
 @media (max-width: 380px) {
   .stay-card__indicators { grid-template-columns: 1fr; }
   .restaurant-card--compact .restaurant-card__facts { grid-template-columns: 1fr; }
-  .restaurant-card--compact .restaurant-card__fact + .restaurant-card__fact { border-left: 0; border-top: 1px solid var(--atlas-line); }
 }
 
 
