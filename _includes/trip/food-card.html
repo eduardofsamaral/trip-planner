@@ -25,8 +25,8 @@
   </div>
 
   <div class="food-card__details">
-    {% if include.detail1_title and include.detail1_content %}<section>{% if heading_level == 6 or heading_level == "6" %}<p class="food-card__detail-title"><strong>{{ include.detail1_title | escape }}</strong></p>{% else %}<h6 class="food-card__detail-title">{{ include.detail1_title | escape }}</h6>{% endif %}{{ include.detail1_content | markdownify }}</section>{% endif %}
-    {% if include.detail2_title and include.detail2_content %}<section>{% if heading_level == 6 or heading_level == "6" %}<p class="food-card__detail-title"><strong>{{ include.detail2_title | escape }}</strong></p>{% else %}<h6 class="food-card__detail-title">{{ include.detail2_title | escape }}</h6>{% endif %}{{ include.detail2_content | markdownify }}</section>{% endif %}
+    {% if include.detail1_title and include.detail1_content %}{% if heading_level == 6 or heading_level == "6" %}<div class="food-card__detail"><p class="food-card__detail-title"><strong>{{ include.detail1_title | escape }}</strong></p>{{ include.detail1_content | markdownify }}</div>{% else %}<section class="food-card__detail"><h6 class="food-card__detail-title">{{ include.detail1_title | escape }}</h6>{{ include.detail1_content | markdownify }}</section>{% endif %}{% endif %}
+    {% if include.detail2_title and include.detail2_content %}{% if heading_level == 6 or heading_level == "6" %}<div class="food-card__detail"><p class="food-card__detail-title"><strong>{{ include.detail2_title | escape }}</strong></p>{{ include.detail2_content | markdownify }}</div>{% else %}<section class="food-card__detail"><h6 class="food-card__detail-title">{{ include.detail2_title | escape }}</h6>{{ include.detail2_content | markdownify }}</section>{% endif %}{% endif %}
   </div>
 
   {% if include.where_title and include.where_content %}

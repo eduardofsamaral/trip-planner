@@ -783,8 +783,6 @@ A síntese apresenta apenas propriedades com ação definida nesta etapa: cotaç
 
 #### Bate-voltas e excursões desde Cairo/Gizé
 
-##### Saqqara e Mênfis
-
 **Foco:** necrópole de Saqqara, complexo de Djoser, sítios funerários e vestígios da antiga capital de Mênfis.
 
 **Duração e acesso:** estimar 1h–1h30 por sentido, porta a porta desde uma hospedagem central, conforme trânsito e endereço. Reservar o dia inteiro. Motorista/guia ou excursão com roteiro e preço definidos é a opção mais eficiente; a combinação por transporte público tende a consumir muito tempo.
@@ -821,7 +819,7 @@ complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em M
 <p><strong>Saqqara:</strong> 08h–16h, diariamente, conforme o Ministério do Turismo e Antiguidades. A página oficial consultada não informa separadamente a última entrada. <strong>Mênfis/Mit Rahina:</strong> não foi localizada uma página oficial atual com horário específico verificável nesta consulta; confirmar com o operador ou autoridade local antes de definir a ordem do dia. Não presumir que os dois sítios tenham o mesmo horário. <a href="https://egymonuments.gov.eg/archaeological-sites/saqqara">Ministério — Saqqara</a> · <a href="https://egymonuments.gov.eg/en/world-heritage/memphis-and-its-necropolis/">Ministério — Memphis e sua necrópole</a>.</p>
 {% endcapture %}
 {% include trip/experience-card.html
-  heading_level="6"
+  heading_level="5"
   title="Saqqara e Mênfis"
   priority="recommended"
   image="https://commons.wikimedia.org/wiki/Special:FilePath/Step_Pyramid_of_Djoser%2C_ca._2700_BCE%3B_Saqqara.jpg?width=960"

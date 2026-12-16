@@ -137,6 +137,7 @@ A camada de publicação não pode:
 - Componentes que exibem títulos internos devem aceitar nível semântico configurável pelo contexto de inserção; o padrão é H5 quando o card está diretamente sob uma subseção H4.
 - Quando houver um agrupamento regional ou uma subseção H5 (por exemplo, “Margem leste”, “Bairros e regiões” ou “Restaurantes”), os cards subordinados usam H6.
 - Um card cujo título principal é H6 não deve criar novos títulos H6 concorrentes para seus detalhes. Os rótulos internos devem ser apresentados como texto forte/labels, sem inventar um nível H7.
+- Quando o título do card for H6, os agrupamentos de detalhamento sem heading próprio devem usar contêiner neutro (`div`), não `section`. Reservar `section` para unidades temáticas com título H6 real; não criar seções sem nome acessível apenas para estilização.
 - Os estilos devem depender de classes do componente, não de um nível de heading fixo.
 - Agrupamentos regionais só devem ser criados quando melhorarem a leitura geográfica. Não duplicar uma excursão como atração local e como bate-volta: a ficha completa deve ficar na seção correspondente à sua função no roteiro.
 
