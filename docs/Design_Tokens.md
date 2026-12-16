@@ -178,9 +178,9 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 - Componentes equivalentes devem respeitar a mesma distinção: títulos principais em `accent-dark`; títulos de detalhamento em `muted`.
 
 
-## 9. Padrão dos indicadores em pílula
+## 9. Padrão dos caixas arredondadas de indicadores
 
-- Cada indicador é uma unidade visual independente com fundo neutro suave, borda fina e raio `--atlas-radius-pill`.
+- Cada indicador é uma caixa visual independente com fundo neutro suave, borda fina e raio `--atlas-radius-lg`.
 - Ícone funcional fica à esquerda; rótulo e valor seguem a hierarquia tipográfica própria de cada componente.
 - A forma de pílula padroniza somente a caixa, não a família, o tamanho ou o peso das fontes.
 - Grades flexíveis quebram em telas menores; textos longos quebram dentro do próprio indicador sem sobrepor os vizinhos.
@@ -197,3 +197,11 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 
 
 - **1.8 — 16/12/2026:** esclarecido que o padrão de pílula se aplica à caixa; tipografia permanece específica de cada componente.
+
+
+## 11. Caixa visual dos indicadores — correção de referência
+
+- A forma é retangular com cantos arredondados (`--atlas-radius-lg`), não cápsula (`--atlas-radius-pill`).
+- Preservar a borda fina, o fundo neutro suave, o padding e a distribuição próprios de cada componente.
+- A mudança aprovada de tipografia não autoriza alterar fundo, borda, raio, padding ou estrutura.
+- Rótulos, valores e notas usam a tipografia funcional sem serifa aprovada; a hierarquia de tamanho e peso continua específica por componente.
