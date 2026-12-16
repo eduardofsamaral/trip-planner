@@ -1009,3 +1009,13 @@ img { border-radius: 12px; }
   .stay-card__labels { justify-items: start; }
   .stay-card__status { text-align: left; }
 }
+
+
+/* Revisão visual de bairros e hospedagem — Egito (dez/2026) */
+.region-card--primary {
+  border-left: 4px solid var(--atlas-accent-dark, var(--atlas-accent));
+  background: #f1f6f3;
+}
+@media (max-width: 640px) {
+  .region-card--primary { border-left-width: 4px; }
+}
