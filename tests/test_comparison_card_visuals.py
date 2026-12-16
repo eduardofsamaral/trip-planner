@@ -162,9 +162,11 @@ class ComparisonCardVisualTests(unittest.TestCase):
 
     def test_retired_icon_assets_are_removed_and_not_catalogued(self):
         tokens = (ROOT / "docs" / "Design_Tokens.md").read_text(encoding="utf-8")
-        for filename in ("meal-time.svg", "scale.svg"):
+        for filename in ("scale.svg",):
             self.assertFalse((ROOT / "assets" / "icons" / filename).exists())
             self.assertNotIn(f"`{filename}`", tokens.split("## 8. Aplicação piloto no Egito")[0])
+        self.assertTrue((ROOT / "assets" / "icons" / "meal-time.svg").exists())
+        self.assertIn("`meal-time.svg`", tokens.split("## 8. Aplicação piloto no Egito")[0])
         self.assertTrue((ROOT / "assets" / "icons" / "calendar-check.svg").exists())
         self.assertTrue((ROOT / "assets" / "icons" / "star.svg").exists())
 
