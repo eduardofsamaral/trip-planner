@@ -28,3 +28,23 @@ def test_restaurant_card_renders_contact_and_legacy_where_fields():
     assert "include.contact_content | default: include.where_content" in component
     assert "restaurant-card__contact" in component
     assert "restaurant_contact_content | markdownify" in component
+
+
+def test_restaurant_card_supports_four_independent_practical_sections():
+    component = Path("_includes/trip/restaurant-card.html").read_text(encoding="utf-8")
+    assert "include.detail3_title and include.detail3_content" in component
+    assert "include.detail4_title and include.detail4_content" in component
+    assert "assets/icons/clock.svg" in component
+    assert "assets/icons/price-tag.svg" in component
+    assert component.count('class="restaurant-card__detail"') == 4
+
+
+def test_egypt_restaurant_content_uses_real_markdown_paragraphs():
+    egypt = Path("trips/egito.md").read_text(encoding="utf-8")
+    assert "\\n\\n" not in egypt
+    assert "detail2_title=\"Funcionamento\"" in egypt
+    assert "detail3_title=\"Preços\"" in egypt
+    assert "detail4_title=\"Pagamento\"" in egypt
+    assert "{% capture nubian_hours %}" in egypt
+    assert "{% capture nubian_prices %}" in egypt
+    assert "{% capture nubian_payment %}" in egypt

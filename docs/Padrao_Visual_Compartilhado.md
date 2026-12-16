@@ -203,3 +203,10 @@ Antes de entregar um documento, resposta ou página, verificar:
 - Restaurantes, comidas/bebidas e atrações têm vocabulários próprios de ícones, escolhidos de acordo com o assunto de cada subseção.
 - Não repetir ícones dentro de um mesmo card/contexto; a repetição entre contextos diferentes é permitida quando semanticamente adequada.
 - Manter tamanho de 18px, alinhamento à esquerda do título e espaçamento de 0,5rem. Os ícones são decorativos; texto e acessibilidade permanecem no título.
+
+
+### Restaurantes — subseções práticas e Markdown
+- O disclosure de restaurante mantém um único toggle, “Menu e informações práticas”, mas organiza o conteúdo em até quatro cards independentes: “Oferta e menu”, “Funcionamento”, “Preços” e “Pagamento”.
+- Funcionamento, preços e pagamento não devem compartilhar um mesmo bloco. Cada card tem título próprio, ícone contextual quando disponível e corpo Markdown.
+- A grade usa duas colunas em telas largas e uma coluna em telas estreitas, sem rolagem horizontal. Endereço/contato e fontes permanecem em blocos próprios abaixo da grade.
+- Conteúdo Markdown passado a includes Liquid deve usar quebras de linha reais. É proibido inserir as sequências literais `\\n` ou `\\n\\n` em strings entre aspas, pois serão exibidas como texto em vez de formar parágrafos. Preferir variáveis `capture` com parágrafos separados e aplicar `markdownify`.

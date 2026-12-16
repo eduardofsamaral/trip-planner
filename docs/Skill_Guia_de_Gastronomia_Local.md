@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.18  
+**Versão:** 3.19  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -241,10 +241,10 @@ Usar o include independente `trip/restaurant-card.html`. Não passar `type` nem 
 ### 10.2.4 Disclosure de restaurantes com subseções estruturadas
 
 - O toggle “Menu e informações práticas” deve seguir a mesma linguagem visual e interação de “Ingredientes, experiência e onde encontrar” (linha divisória, resumo textual simples e sinal +/−), mantendo HTML, classes estruturais e CSS próprios do componente de restaurante.
-- O conteúdo deve usar o mesmo grid de subseções dos pratos: dois blocos responsivos com título em caixa alta, linha inferior e corpo Markdown. Usar títulos objetivos e consistentes: “Oferta e menu” e “Horários, preços e pagamento”.
+- O conteúdo deve usar uma grade própria de até quatro subseções responsivas, com título em caixa alta, linha inferior e corpo Markdown: “Oferta e menu”, “Funcionamento”, “Preços” e “Pagamento”. Horários, valores/faixas e meios de pagamento são assuntos independentes e não devem ser agrupados em um único bloco. Omitir apenas a subseção sem informação útil, sem deslocar seu conteúdo para outra categoria.
 - Endereço/contato e fontes ficam em blocos próprios abaixo da grade, sem serem comprimidos no mesmo parágrafo das subseções. Usar classes próprias do restaurante (`restaurant-card__contact` e `restaurant-card__sources`), com título semântico, borda neutra, fundo discreto e parágrafos/listas Markdown; não reutilizar os blocos `food-card__where`/`food-card__links` dos pratos.
 - Não repetir “Menu e informações práticas” como título interno. O summary nomeia o conjunto; os títulos dos blocos nomeiam cada assunto.
-- Separar cada assunto em parágrafos Markdown reais; não condensar todo o conteúdo num único parâmetro/linha.
+- Separar cada assunto em parágrafos Markdown reais; não condensar todo o conteúdo num único parâmetro/linha. Em includes Liquid, não inserir sequências literais `\\n` ou `\\n\\n` em strings entre aspas: usar blocos Liquid de captura com nome de variável e quebras reais de linha, ou parâmetros Markdown em linhas reais, para que `markdownify` receba parágrafos de verdade. Como esta Skill também é publicada pelo Jekyll, não escrever delimitadores Liquid literais no texto da documentação.
 - O include `trip/restaurant-card.html` mantém estrutura HTML própria, sem depender do include de pratos. Pode compartilhar apenas tokens visuais e convenções de interação (linha divisória, summary textual, foco visível e sinal +/−), sem compartilhar a árvore DOM ou condicionais Liquid.
 
 ### 10.2.3 Formatação interna dos detalhes de restaurantes
@@ -378,3 +378,5 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 - Restaurante: usar ícones distintos por subseção — utensílios (detalhe principal), chef (segundo detalhe), telefone (contato) e livro (fontes/canais).
 - Comidas e bebidas: folha (ingredientes), panela (experiência/preparo), localização (onde encontrar) e elo (fontes/canais).
 - Não repetir um mesmo ícone dentro da ficha/contexto. Ícones decorativos usam `alt=""` e `aria-hidden="true"`; o título textual continua obrigatório.
+
+- **3.19 — 16/12/2026:** subseções de restaurantes separadas em oferta/menu, funcionamento, preços e pagamento; conteúdo longo deve usar Markdown com quebras reais, nunca sequências literais `\\n` em parâmetros Liquid.
