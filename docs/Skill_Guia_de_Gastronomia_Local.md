@@ -277,14 +277,14 @@ Todos os controles recolhíveis das fichas gastronômicas devem exibir um sinal 
 ### 10.3 Indicadores, ícones e etiquetas
 
 **Pratos e bebidas**
-- Apresentar os indicadores como chips compactos, sem rótulos visíveis redundantes: ícone à esquerda e valor textual ao lado.
+- Indicadores informativos usam o include compartilhado `trip/indicator.html`; rótulo e valor permanecem visíveis, com ícone à direita. Apenas chips decorativos de metadados sem caráter decisório podem omitir rótulo.
 - O nome semântico do indicador deve permanecer acessível por `aria-label` e `title`, no formato “rótulo: valor”.
 - Se não houver ícone disponível, mostrar o rótulo textual antes do valor. Nunca deixar um indicador sem significado acessível.
-- Quando houver texto auxiliar, manter o ícone à esquerda do conjunto rótulo/valor; o texto auxiliar fica abaixo do valor, alinhado à coluna textual, em corpo menor e cor muted.
+- Quando houver texto auxiliar, ele fica abaixo do valor, alinhado à coluna textual; o ícone fica à direita do bloco, alinhado ao topo.
 - Reutilizar os SVGs existentes e seus caminhos definidos no projeto; não criar nomes de arquivo ou referências de ícone por suposição.
 
 **Restaurantes**
-- Preservar rótulos visíveis, ícones à esquerda e valores abaixo, conforme a estrutura da variante atual. A pílula padroniza a caixa, não a tipografia.
+- Preservar rótulo, valor e nota na estrutura compartilhada; a variante compacta altera apenas densidade, nunca posição do ícone ou ordem textual.
 - Omitir indicadores sem dados; não preencher lacunas com suposições.
 
 **Etiquetas**
