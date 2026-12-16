@@ -6,7 +6,7 @@ permalink: /metodo/design-tokens/
 
 # Design Tokens — Sistema Visual do Site
 
-**Versão:** 1.0  
+**Versão:** 1.1  
 **Fonte de implementação:** `assets/main.scss`, bloco `:root`.  
 **Escopo:** tokens semânticos para a interface publicada. Não define a estrutura HTML nem o layout de componentes.
 
@@ -119,10 +119,36 @@ Usar o breakpoint mais próximo da necessidade real do componente. Não criar me
 - Em telas estreitas, conteúdo deve reordenar sem perda de hierarquia ou rolagem horizontal do documento.
 - Não reduzir texto, ocultar alertas ou cortar conteúdo para fazer o componente caber.
 
-## 7. Prova de conceito
+## 7. Biblioteca local de ícones SVG
+
+A biblioteca de ícones funcionais do projeto fica em `assets/icons/`. Os arquivos são SVGs locais, sem dependência de CDN, pacote JavaScript ou biblioteca remota.
+
+| Arquivo | Significado | Uso editorial |
+|---|---|---|
+| `clock.svg` | Horário de funcionamento | Abertura/fechamento e horários publicados |
+| `timer.svg` | Duração | Tempo estimado de visita ou deslocamento |
+| `sunrise.svg` | Janela sazonal / melhor momento | Quando visitar; não usar para horário de funcionamento |
+| `ticket.svg` | Ingresso | Entrada, tarifa e bilhete |
+| `footsteps.svg` | Esforço físico | Caminhada, escadas e exigência do percurso; não torna esforço um indicador obrigatório |
+| `utensils.svg` | Perfil culinário | Tipo/especialidade de prato ou estabelecimento |
+| `meal-time.svg` | Momento de consumo | Café da manhã, almoço, jantar ou refeição rápida; distinto de horário de abertura |
+| `map-pin.svg` | Localização | Região, bairro ou relação territorial |
+| `price-tag.svg` | Preço | Faixa de preço ou custo geral |
+| `star.svg` | Avaliação | Nota/avaliação, sempre acompanhada de contexto textual |
+| `calendar-check.svg` | Reserva | Reserva necessária ou canal de agendamento |
+| `bed.svg` | Hospedagem | Identificação visual de propriedade |
+| `train.svg` | Acesso/transporte | Acesso por transporte ou estação |
+| `shopping-bag.svg` | Conveniência | Comércio e serviços cotidianos |
+| `scale.svg` | Compromissos | Trade-offs e limitações territoriais |
+
+Os ícones existentes `clock.svg`, `ticket.svg`, `map-pin.svg`, `sunrise.svg` e `utensils.svg` são preservados. Os novos SVGs seguem a mesma geometria `24 × 24`, traço arredondado e cor de acento local. Ícones são decorativos quando acompanhados por rótulo textual: usar `alt=""` e `aria-hidden="true"`. Nunca depender apenas do pictograma para comunicar preço, horário, prioridade, segurança ou estado de reserva.
+
+A biblioteca é intencionalmente pequena e semântica. Antes de criar um novo arquivo, verificar se um ícone existente representa a mesma intenção. Não duplicar variantes apenas por preferência estética. Imagens SVG devem usar caminho local com `relative_url`; não carregar bibliotecas externas ou emojis como substitutos de ícones funcionais do sistema.
+
+## 8. Prova de conceito
 
 `food-card` e `restaurant-card` são os primeiros componentes migrados. Seus layouts e classes permanecem independentes; tokens comuns tratam tipografia, cor, borda, raio, espaçamento, estados e foco. A migração dos demais componentes depende de auditoria própria e não é automática.
 
 ---
 
-- **1.0 — 16/12/2026:** catálogo inicial de tokens semânticos e governança; prova de conceito com pratos e restaurantes.
+- **1.0 — 16/12/2026:** catálogo inicial de tokens semânticos e governança; prova de conceito com pratos e restaurantes.\n- **1.1 — 16/12/2026:** catálogo da biblioteca local de ícones SVG, vocabulário semântico e regras de acessibilidade; sem dependências externas.
