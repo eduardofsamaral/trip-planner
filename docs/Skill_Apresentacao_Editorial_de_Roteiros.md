@@ -871,3 +871,14 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 - Nos cards de restaurantes, usar `price-tag.svg` para faixa de preço; manter os ícones de especialidade, localização e funcionamento conforme seus significados. Não inserir ícone de avaliação ou reserva sem dado/campo correspondente.
 - Todo ícone permanece decorativo (`alt=""`, `aria-hidden="true"`) e acompanhado do rótulo textual. Não alterar valores, fontes, ressalvas, ordem dos fatos, classes, HTML estrutural ou contratos independentes de `experience-card`, `food-card` e `restaurant-card`.
 - O piloto cobre todas as fichas de atrações, pratos/bebidas e restaurantes do arquivo Egito. Validar os caminhos locais, HTML renderizado, testes automatizados, build e responsividade antes de replicar em outros roteiros.
+
+### 5.26 — 16/12/2026: consolidação de tipografia e biblioteca SVG
+
+- Consumir `--atlas-font-body` para corpo, interface, controles e texto funcional; consumir `--atlas-font-display` para títulos editoriais e valores destacados. Não repetir pilhas de fontes diretamente nos seletores.
+- Consumir `--atlas-line-height-body` para a entrelinha global de leitura. O valor do token deve refletir a apresentação validada existente; não alterar ritmo tipográfico incidentalmente durante a tokenização.
+- Manter Georgia/Times nos títulos e a pilha sem serifa do sistema no corpo. A consolidação centraliza a implementação sem redesenhar a identidade visual.
+- Consolidar regras duplicadas de seletores preservando o resultado efetivo da cascata. Antes de remover uma declaração posterior, incorporar seus valores finais à regra canônica.
+- A biblioteca funcional usa SVGs locais com viewBox `0 0 24 24`, traço arredondado de `1.8` e cor de acento `#37685b`. Os rótulos textuais permanecem obrigatórios.
+- Arquivos canônicos para duração, esforço físico e momento de consumo: `timer.svg`, `footsteps.svg` e `meal-time.svg`. Não recriar variantes semanticamente equivalentes (`stopwatch.svg`, `footprints.svg`, `meal.svg`).
+- Ícones sem adoção no piloto, mas com semântica distinta e documentada — avaliação, reserva e compromissos — permanecem disponíveis; ausência de uso não é, por si só, motivo para remoção.
+- Validar referências locais, SVGs, build e comportamento visual em desktop/mobile. Não alterar a estrutura, os dados ou os contratos independentes de `experience-card`, `food-card`, `restaurant-card`, `stay-card` e `region-card`.
