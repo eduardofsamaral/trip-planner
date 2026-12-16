@@ -347,5 +347,7 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 - **3.9 — 16/12/2026:** definido fallback ilustrado para cards de pratos sem fotografia, preservando a composição quadrada, a paleta suave e a semântica decorativa.
 
 
-### Indicadores — contrato visual vigente
-Indicadores informativos usam `trip/indicator.html`; restaurantes usam a variante padrão e fatos compactos de pratos podem usar `variant="compact"`. Texto à esquerda, ícone à direita, nota abaixo do valor; fundo `--atlas-card`, borda `--atlas-line`, raio `--atlas-radius-lg`. Chips decorativos de metadados permanecem distintos. Esta regra substitui orientações anteriores.
+### Indicadores de restaurantes — contrato visual vigente
+Os indicadores informativos dos cards de restaurantes usam `trip/indicator.html`: texto à esquerda, ícone à direita, nota abaixo do valor, fundo `--atlas-card`, borda `--atlas-line` e raio `--atlas-radius-lg`.
+
+**Exceção explícita — cards de pratos e bebidas:** manter integralmente os chips gastronômicos existentes, conforme o padrão visual aprovado: ícone à esquerda, texto em linha, formato de cápsula e fundo `--atlas-soft`. Não migrar esses chips para `trip/indicator.html`, nem aplicar a eles o padrão visual dos indicadores de restaurantes, atrações ou hospedagem.
