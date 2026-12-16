@@ -1631,6 +1631,7 @@ img { border-radius: 12px; }
 @media (max-width: 680px) {
   .restaurant-card--compact .restaurant-card__restaurant-overview { grid-template-columns: minmax(0, 1fr); }
   .restaurant-card--compact .restaurant-card__photo { width: 100%; max-width: 400px; aspect-ratio: 13 / 8; }
+  .restaurant-card--compact .restaurant-card__photo img { height: 100%; max-height: none; }
   .restaurant-card--compact .restaurant-card__top-content { gap: .55rem; }
 }
 @media (max-width: 520px) {
