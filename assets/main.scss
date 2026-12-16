@@ -261,6 +261,44 @@ img { border-radius: 12px; }
 .experience-card__stat strong { font-family: Georgia, "Times New Roman", serif; font-size: 1.22rem; line-height: 1.25; }
 .experience-card__stat small { color: var(--atlas-muted); font-size: .74rem; line-height: 1.4; }
 .experience-card__stat strong { color: var(--atlas-accent-dark, var(--atlas-accent)); }
+.experience-card__disclosure {
+  width: 100%;
+  margin-top: 1rem;
+  border-top: 1px solid var(--atlas-line);
+}
+.experience-card__disclosure-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .8rem;
+  padding: .9rem 0 .15rem;
+  color: var(--atlas-accent-dark, var(--atlas-accent));
+  font-size: .88rem;
+  font-weight: 750;
+  line-height: 1.4;
+  cursor: pointer;
+  list-style: none;
+}
+.experience-card__disclosure-summary::-webkit-details-marker { display: none; }
+.experience-card__disclosure-summary::after {
+  content: "+";
+  flex: 0 0 auto;
+  color: var(--atlas-muted);
+  font-size: 1.25rem;
+  font-weight: 500;
+  transition: transform .18s ease;
+}
+.experience-card__disclosure[open] > .experience-card__disclosure-summary::after {
+  content: "−";
+}
+.experience-card__disclosure-summary:focus-visible {
+  outline: 2px solid var(--atlas-accent);
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+.experience-card__disclosure[open] > .experience-card__details {
+  padding-top: .9rem;
+}
 .experience-card--feature > .experience-card__details {
   display: flex !important;
   flex-direction: column !important;

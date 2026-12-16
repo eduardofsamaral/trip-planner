@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.18
+**Versão:** 5.19
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -794,3 +794,14 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 - Antes de adotar biblioteca externa, priorizar correção dos SVGs próprios e eliminar duplicações visuais/semânticas; só propor dependência quando houver benefício demonstrável de cobertura, consistência ou manutenção.
 - A validação deve conferir ícone, rótulo, tamanho, alinhamento e comportamento em desktop/mobile.
 
+
+
+### 5.19 — Detalhamento recolhível nas fichas de atrações
+
+- Nas fichas de atrações, manter cabeçalho, imagem, introdução, bloco “O essencial” e indicadores sempre visíveis.
+- Reunir todas as subseções editoriais posteriores aos indicadores em um único disclosure nativo `<details>`, inicialmente fechado, com o resumo “Detalhes da visita e contexto”.
+- Dentro do disclosure, preservar a ordem, os títulos e todo o conteúdo das subseções existentes; não resumir, apagar ou reescrever conteúdo factual durante a migração.
+- O disclosure é único por atração. Não criar um controle independente para cada subseção.
+- Informações essenciais para decidir ou executar a visita — alertas críticos de segurança, restrições de acesso, indisponibilidade, condições que possam inviabilizar a visita e ressalvas relevantes de custo/funcionamento — devem permanecer visíveis na introdução/indicadores ou ser sinalizadas também fora do disclosure. Não esconder alertas críticos exclusivamente no conteúdo recolhido.
+- Usar o elemento nativo `details/summary` para interação por teclado e leitores de tela; manter foco visível, indicação visual de expandido/recolhido e comportamento responsivo.
+- Aplicação inicial: piloto Egito. Não migrar outros roteiros sem revisão e aprovação.
