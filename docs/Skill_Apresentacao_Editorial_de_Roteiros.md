@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.17
+**Versão:** 5.18
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -759,3 +759,38 @@ Para cards informativos curtos, como cultura, etiqueta, segurança e recomendaç
 - Preservar o cabeçalho horizontal também em telas estreitas; permitir quebra natural do título sem deslocar o ícone para uma linha independente.
 - Manter borda, fundo, raio e espaçamento coerentes com os demais cards do roteiro.
 - Não aplicar automaticamente esse padrão a cards de atrações, culinária ou hospedagem, que seguem seus próprios componentes e contratos visuais.
+
+## Contratos editoriais consolidados — piloto Egito (5.18)
+
+Os componentes mantêm identidades próprias e pesos visuais distintos. Esta regra complementa os contratos existentes; não autoriza uma migração automática dos demais roteiros.
+
+### Atrações — componente de destaque
+- Manter o card de atração em largura integral, com imagem protagonista, prioridade, síntese, indicadores úteis e detalhamento condicional. Não converter a lista em colunas nesta rodada: o contrato vigente exige largura integral e uma coluna de detalhes.
+- Quando disponíveis, ordenar os indicadores assim: **Duração estimada → Funcionamento → Quando visitar → Ingresso/custo → Esforço físico**. Omitir campos sem informação sustentada, sem reordenar os restantes.
+- Distinguir duração da visita, horário de funcionamento e janela sazonal. Não usar ícones visualmente equivalentes para conceitos diferentes.
+- Links de operação devem ser identificados com precisão: “Site oficial”, “Ingressos oficiais” ou “Visitação oficial”. Não chamar agregador, diretório ou OTA de fonte oficial.
+
+### Gastronomia — pratos e bebidas compactos
+- Manter peso visual inferior ao das atrações: imagem menor, descrição curta e poucos indicadores.
+- Ordem dos fatos: **Perfil/tipo → Momento de consumo → Relação com destino/região**. Detalhes devem priorizar ingredientes/preparo, modo de consumo e onde experimentar, sem repetir integralmente a ficha do estabelecimento.
+- Alertas de alergênicos e restrições relevantes permanecem visíveis; compactação não autoriza remover ressalvas.
+
+### Restaurantes — variante própria, não card de prato
+- Restaurante permanece como subseção de Gastronomia, mas sua ficha deve ser visualmente mais compacta que a atração e estruturalmente distinta da ficha de prato.
+- Ordem principal: **Especialidade/menu → Localização → Faixa de preço**, somente quando houver evidência. Horários, pagamento, reserva e observações operacionais ficam em linha prática secundária, conforme relevância.
+- Faixa geral do estabelecimento não se confunde com preço de um prato. Informar moeda, base (por pessoa, prato ou refeição), data e fonte; não inferir faixa por um único item.
+- Consolidar “Oferta e menu” e “Antes de ir” em um bloco conciso de “Menu e informações práticas”, preservando divergências e ressalvas que afetem a visita.
+- Links devem distinguir “Site oficial”, “Menu oficial” e “Reservas oficiais”. Canais de terceiros devem ser identificados como tais. Link não significa disponibilidade nem reserva confirmada.
+
+### Hospedagem — comparação escaneável
+- Separar a análise territorial de bairros/regiões dos dados de cada propriedade.
+- Ordem de leitura do card: **Nome + região → prioridade de pesquisa e estado de validação → avaliação (nota, volume, plataforma e data) → unidade/privacidade → preço total e datas → condições e pendências**.
+- Prioridade editorial, elegibilidade, seleção e reserva são estados diferentes e não podem ser fundidos.
+- Distinguir “Site oficial”, “Reservas oficiais” e canal de terceiro. Não rotular OTA como canal oficial da propriedade.
+
+### Iconografia semântica
+- Usar um vocabulário consistente: duração (cronômetro), funcionamento (relógio/calendário), sazonalidade (sol/nascer do sol ou calendário sazonal), ingresso (ticket), esforço físico (pegadas), gastronomia/especialidade (talheres), localização (pin), preço (etiqueta/moeda), avaliação (estrela) e reserva (calendário/reserva).
+- O rótulo textual permanece obrigatório. Ícone é apoio, não substituto da informação.
+- Antes de adotar biblioteca externa, priorizar correção dos SVGs próprios e eliminar duplicações visuais/semânticas; só propor dependência quando houver benefício demonstrável de cobertura, consistência ou manutenção.
+- A validação deve conferir ícone, rótulo, tamanho, alinhamento e comportamento em desktop/mobile.
+
