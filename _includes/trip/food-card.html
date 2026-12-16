@@ -36,7 +36,6 @@
       {% if include.image %}
         <figure class="food-card__photo">
           <img src="{{ include.image | escape }}" alt="{{ include.image_alt | default: include.title | escape }}" loading="lazy">
-          {% if include.image_caption_html %}<figcaption>{{ include.image_caption_html }}</figcaption>{% endif %}
         </figure>
       {% endif %}
       <div class="food-card__dish-summary">
@@ -48,6 +47,7 @@
         </div>
       </div>
     </div>
+    {% if include.image_caption_html %}<div class="food-card__dish-credit">{{ include.image_caption_html }}</div>{% endif %}
     {% if include.detail1_title or include.detail2_title or include.where_title or include.links_html or include.caution %}
       <details class="food-card__more">
         <summary>Ingredientes, experiência e onde encontrar</summary>
