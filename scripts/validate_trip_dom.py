@@ -8,16 +8,16 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "_site"
 EXPECTED = {
     "cairo-gize-title": [
-        "Perfil e logística", "Transporte local", "Atrações",
-        "Gastronomia", "Bairros e hospedagem", "Bate-voltas e excursões desde Cairo/Gizé",
+        "Perfil e logística", "Atrações", "Bate-voltas e excursões desde Cairo/Gizé",
+        "Gastronomia", "Bairros e hospedagem", "Transporte local",
     ],
     "aswan-title": [
-        "Perfil e logística", "Transporte local", "Atrações",
-        "Gastronomia", "Bairros e hospedagem", "Bate-voltas e excursões desde Aswan",
+        "Perfil e logística", "Atrações", "Bate-voltas e excursões desde Aswan",
+        "Gastronomia", "Bairros e hospedagem", "Transporte local",
     ],
     "luxor-title": [
-        "Perfil e logística", "Transporte local", "Atrações",
-        "Gastronomia", "Bairros e hospedagem", "Bate-voltas e excursões desde Luxor",
+        "Perfil e logística", "Atrações", "Bate-voltas e excursões desde Luxor",
+        "Gastronomia", "Bairros e hospedagem", "Transporte local",
     ],
     "cairo-connection-title": ["Função e logística", "Hospedagem"],
 }
