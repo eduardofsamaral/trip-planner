@@ -152,7 +152,9 @@ As seções acima são um repertório editorial, não uma lista de campos obriga
 
 **Indicadores disponíveis**
 
-Os quatro indicadores de referência são **Duração estimada**, **Esforço físico**, **Quando visitar** e **Ingresso**. Eles não são campos compulsórios. Manter esta ordem relativa quando mais de um for exibido. Cada indicador presente deve usar `experience-card__stat`, `experience-card__stat-heading`, ícone contextual de 24 × 24 px, valor em destaque e nota explicativa quando necessária. Não exibir indicador baseado em suposição, dado irrelevante ou informação sem utilidade para a decisão do visitante.
+Os indicadores principais de referência são **Duração estimada**, **Funcionamento**, **Quando visitar** e **Ingresso/custo**. Eles não são campos compulsórios. Manter esta ordem relativa quando mais de um for exibido. Cada indicador presente deve usar `experience-card__stat`, `experience-card__stat-heading`, ícone contextual de 24 × 24 px, valor em destaque e nota explicativa quando necessária. Não exibir indicador baseado em suposição, dado irrelevante ou informação sem utilidade para a decisão do visitante.
+
+**Esforço físico não é indicador fixo.** Informar caminhada, escadas, inclinações, piso, exposição climática e acessibilidade nas informações complementares de percurso, acesso e cuidados. Destacar essa informação no texto quando representar restrição material à visita (por exemplo, subida íngreme, escadaria extensa, caminhada longa, terreno difícil ou limitação de acessibilidade).
 
 **Classificação de prioridade**
 
@@ -320,14 +322,14 @@ Descrever acessibilidade com precisão: acessibilidade do edifício não garante
 
 ## 16. Ordem dos indicadores e links oficiais
 
-Na ficha visual da atração, ordenar os indicadores disponíveis nesta sequência: **Duração estimada → Funcionamento → Quando visitar → Ingresso/custo → Esforço físico**. Omitir os indicadores sem dado confiável; não preencher lacunas com estimativas não identificadas.
+Na ficha visual da atração, ordenar os indicadores principais disponíveis nesta sequência: **Duração estimada → Funcionamento → Quando visitar → Ingresso/custo**. Omitir os indicadores sem dado confiável; não preencher lacunas com estimativas não identificadas. O esforço físico deve aparecer nas informações complementares e receber destaque contextual apenas quando representar restrição relevante.
 
 Manter a distinção entre:
 - **Duração estimada:** tempo de visita, com escopo explicitado quando necessário.
 - **Funcionamento:** dias e horários de abertura, incluindo exceções relevantes.
 - **Quando visitar:** sazonalidade, clima, luz, eventos ou janela recomendada; não repetir o horário de abertura.
 - **Ingresso/custo:** preço e condições, moeda e data da consulta; diferenciar tarifa publicada de valor a reconfirmar.
-- **Esforço físico:** caminhada, escadas, terreno e exigência física quando isso afetar a decisão.
+- **Esforço físico e acessibilidade:** caminhada, escadas, inclinações, terreno, exposição climática e limitações de acesso; manter nas informações complementares e destacar quando afetarem materialmente a decisão ou a viabilidade da visita.
 
 Quando disponíveis, incluir links diretos e rotulados para o **site oficial**, a página oficial de visitação e a página oficial de ingressos. Não inferir que um portal é oficial pelo nome ou aparência; validar a relação com o gestor/operador. Agregadores e revendedores devem ser rotulados como terceiros. Um link não confirma disponibilidade, compra ou reserva.
 
