@@ -78,6 +78,7 @@ As fichas devem facilitar a compreensão e a comparação sem transformar inform
 - Para tarifas antigas ou que a fonte manda reconfirmar, não destacar o valor antigo como se fosse atual; identificar claramente seu caráter histórico.
 - Usar ícones apenas quando forem semanticamente claros e acompanhados de rótulos textuais. O significado não pode depender exclusivamente do ícone ou da cor.
 - Evitar excesso de indicadores, selos e cartões equivalentes quando não melhorarem a compreensão.
+- Em cards de regiões, acesso/posição, conveniência e limitações/deslocamentos são três indicadores factuais equivalentes; não converter o terceiro em painel de alerta apenas por descrever uma desvantagem.
 - Em fichas de atrações, esforço físico pode ser apresentado como quinto indicador opcional, depois de ingresso/custo, quando acrescentar informação prática; não é campo obrigatório.
 - Não repetir a mesma informação em mais de um selo, tag ou posição visual. Cada indicador deve ter uma função distinta; quando o status já estiver identificado junto à alternativa correspondente, não o duplicar no cabeçalho do card.
 
