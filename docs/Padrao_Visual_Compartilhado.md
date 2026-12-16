@@ -6,7 +6,7 @@ permalink: /metodo/padrao-visual/
 
 # Padrão Visual Compartilhado — Planejador de Viagens
 
-**Versão:** 2.0  
+**Versão:** 2.3  
 **Escopo:** princípios visuais transversais para Planejamento Inteligente de Viagens, Guia de Atrações por Cidade e Guia de Gastronomia Local, tanto em uso conjunto quanto isolado.
 
 > Este documento define critérios de qualidade visual e editorial que atravessam as diferentes entregas. Não define a arquitetura de publicação do site, não prescreve HTML/CSS/Liquid e não substitui as regras específicas das Skills de planejamento, atrações, gastronomia ou apresentação editorial.
@@ -77,7 +77,7 @@ As fichas devem facilitar a compreensão e a comparação sem transformar inform
 - Não omitir qualificações, ressalvas, fontes ou detalhes relevantes para produzir uma ficha mais curta.
 - Não preencher lacunas com valores ou indicadores presumidos. Usar “A confirmar”, “Não encontrado” ou formulação equivalente, acompanhada de nota explicativa.
 - Para tarifas antigas ou que a fonte manda reconfirmar, não destacar o valor antigo como se fosse atual; identificar claramente seu caráter histórico.
-- Usar ícones apenas quando forem semanticamente claros e acompanhados de rótulos textuais. O significado não pode depender exclusivamente do ícone ou da cor.
+- Usar ícones apenas quando forem semanticamente claros e acompanhados de identificação textual acessível. Em chips compactos, o rótulo pode ficar fora da apresentação visual quando o ícone e o valor forem claros; preservar a identificação completa em `aria-label` e, quando útil, `title`. O significado não pode depender exclusivamente do ícone ou da cor.
 - Evitar excesso de indicadores, selos e cartões equivalentes quando não melhorarem a compreensão.
 - Em cards de regiões, acesso/posição, conveniência e limitações/deslocamentos são três indicadores factuais equivalentes; não converter o terceiro em painel de alerta apenas por descrever uma desvantagem.
 - Em fichas de atrações, esforço físico pode ser apresentado como quinto indicador opcional, depois de ingresso/custo, quando acrescentar informação prática; não é campo obrigatório.
@@ -175,3 +175,31 @@ Antes de entregar um documento, resposta ou página, verificar:
 - Os títulos internos de `.practical-card` e `.practical-safety` usam `--atlas-font-body`, assim como os textos descritivos.
 - A hierarquia entre título e descrição é feita por tamanho, peso, cor e espaçamento, não pela alternância entre fonte serifada e sem serifa.
 - Reservar `--atlas-font-display` para títulos editoriais de capítulos e fichas cujo caráter editorial justifique essa distinção.
+
+
+### 2.1 — 16/12/2026: chips compactos sem títulos visíveis
+
+- Em indicadores compactos com ícone semanticamente claro, apresentar ícone e valor, sem repetir o título da categoria dentro do chip.
+- Preservar o nome da categoria e o valor completo em `aria-label`; usar `title` como apoio de identificação quando disponível.
+- Manter notas, ressalvas e estados de confirmação quando existirem. A compactação remove somente o título visível, nunca o dado nem sua qualificação.
+- Não aplicar a remoção a indicadores em bloco ou a componentes nos quais o rótulo visível seja necessário para distinguir informações ambíguas.
+
+
+### 2.2 — 16/12/2026: tipografia única para chips
+
+- Chips de restaurantes, pratos/bebidas e hospedagem compartilham a mesma tipografia: `--atlas-font-body`, tamanho `.75rem`, peso `650`, altura de linha `1.35` e cor `--atlas-accent-dark`.
+- O padrão vale para o texto principal do chip, independentemente da estrutura HTML usada por cada ficha. Ícones, fundos, bordas, espaçamentos e formatos podem variar conforme a função do componente, mas não a tipografia.
+- Notas auxiliares permanecem menores e com cor secundária, pois têm hierarquia distinta do valor principal.
+
+
+### 2.3 — 16/12/2026: subseções e links em cards de hospedagem
+
+- Os links da propriedade e canais consultados ficam junto à identidade do estabelecimento, logo abaixo do nome e localização, seguindo o padrão dos restaurantes.
+- Subtópicos informativos independentes podem usar `details/summary` com resumo visível e conteúdo recolhível. Nos cards de hospedagem, aplicar a “Preço e datas” e “Quarto e privacidade”.
+- Ressalvas que afetem elegibilidade, custo, segurança ou experiência permanecem expostas; o disclosure não substitui avisos decisórios.
+
+
+### Ícones de subseções por contexto
+- Restaurantes, comidas/bebidas e atrações têm vocabulários próprios de ícones, escolhidos de acordo com o assunto de cada subseção.
+- Não repetir ícones dentro de um mesmo card/contexto; a repetição entre contextos diferentes é permitida quando semanticamente adequada.
+- Manter tamanho de 18px, alinhamento à esquerda do título e espaçamento de 0,5rem. Os ícones são decorativos; texto e acessibilidade permanecem no título.

@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 2.2  
+**Versão:** 2.6  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -333,7 +333,7 @@ Contrato do componente `trip/stay-card.html`:
 - **Quarto e privacidade:** informar apenas o que a fonte confirma; caso contrário, “a confirmar”.
 - **Condições:** lacunas relevantes como impostos, taxas, ar-condicionado, cama, cancelamento, disponibilidade, avaliações e acesso.
 - **Fonte:** link direto para a propriedade ou fonte específica usada.
-- **Indicadores:** três caixas compartilhadas (`trip/indicator.html`) na ordem preço, localização e acomodação. Rótulo, valor e nota à esquerda; ícone à direita. Fundo `--atlas-card`, borda `--atlas-line`, raio `--atlas-radius-lg` e fonte `--atlas-font-body`. Valores não confirmados devem ser identificados no próprio indicador.
+- **Indicadores:** três chips compartilhados (`trip/indicator.html`) na ordem preço, localização e acomodação. Ícone à esquerda e valor em destaque; remover o título visível (“Preço”, “Localização”, “Acomodação”) para evitar redundância. Preservar a categoria em `aria-label` e `title`, e manter nota auxiliar abaixo do valor quando houver. Fundo `--atlas-card`, borda `--atlas-line`, raio `999px` e fonte `--atlas-font-body`. Valores não confirmados devem ser identificados no próprio indicador.
 - Texto auxiliar, quando houver, fica abaixo do valor e alinhado à coluna textual; o ícone fica à direita, alinhado ao topo.
 
 **Os dois eixos não podem ser confundidos:** prioridade de pesquisa não significa elegibilidade; cotação observada não significa tarifa final validada; elegível não significa selecionada; selecionada não significa reservada.
@@ -463,7 +463,7 @@ Quando houver dados, organizar o card nesta ordem: **Nome e região → priorida
 
 
 ### Indicadores — contrato visual vigente
-Os três indicadores de hospedagem usam `trip/indicator.html`. Texto à esquerda, ícone à direita, nota opcional abaixo do valor; fundo `--atlas-card`, borda `--atlas-line`, raio `--atlas-radius-lg` e fonte `--atlas-font-body`. Esta regra substitui orientações anteriores.
+Os três indicadores de hospedagem usam `trip/indicator.html` na variante `chip`: ícone à esquerda e valor visível, sem título de categoria. A categoria permanece em `aria-label` e `title`; a nota opcional aparece abaixo do valor. Fundo `--atlas-card`, borda `--atlas-line`, cápsula com raio `999px`. Texto principal segue o contrato tipográfico comum: `--atlas-font-body`, `.75rem`, peso `650`, line-height `1.35` e cor `--atlas-accent-dark`. Notas auxiliares mantêm hierarquia menor e cor secundária. Esta regra substitui orientações anteriores.
 
 
 ### Apresentação de condições e pendências
@@ -485,4 +485,12 @@ Os três indicadores de hospedagem usam `trip/indicator.html`. Texto à esquerda
 - Implementar a severidade por `caution_level="warning"` ou `caution_level="critical"`; sem atributo ou com `neutral`, usar o painel neutro compartilhado `.atlas-caution`. O padrão do componente permanece warning para chamadas antigas, preservando compatibilidade até revisão explícita.
 - Informações que alterem elegibilidade, custo ou segurança continuam visíveis fora de `details`, independentemente da severidade. Details servem para contexto complementar, nunca para esconder pendências decisórias.
 
-**Versão:** 2.3 — 16/12/2026. Atualiza o contrato de fontes e semântica de severidade dos cards sem alterar os critérios de pesquisa territorial ou seleção.
+**Versão:** 2.6 — 16/12/2026. Reorganiza links junto à identificação e define subseções recolhíveis para preço/datas e quarto/privacidade, mantendo pendências decisórias expostas. Alinha a tipografia dos chips de hospedagem ao contrato compartilhado com restaurantes e gastronomia. Atualiza o contrato visual dos indicadores compactos, removendo títulos visíveis e preservando identificação acessível. Mantém os critérios de pesquisa territorial, seleção e fontes.
+
+
+### 2.6 — 16/12/2026: links junto à identidade e subseções recolhíveis
+
+- Links oficiais e canais consultados devem aparecer logo abaixo do nome/localização, junto à identificação da hospedagem, seguindo a organização visual dos cards de restaurantes. Não repetir esses links no rodapé do card.
+- “Preço e datas” e “Quarto e privacidade” são subseções independentes implementadas com `details/summary`, em painéis equivalentes aos detalhes do card de restaurante.
+- Condições e pendências que possam alterar elegibilidade, custo, segurança ou experiência permanecem visíveis fora de `details`; não ocultá-las em subseções recolhíveis.
+- Preservar rótulos claros para canais oficiais e de terceiros, sem sugerir que links de terceiros sejam reservas oficiais.

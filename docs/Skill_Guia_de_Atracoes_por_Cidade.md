@@ -347,3 +347,7 @@ Quando disponíveis, incluir links diretos e rotulados para o **site oficial**, 
 
 ### Indicadores — contrato visual vigente
 Usar `trip/indicator.html` em todos os indicadores de atração. Texto à esquerda, ícone à direita, nota abaixo do valor; fundo `--atlas-card`, borda `--atlas-line`, raio `--atlas-radius-lg`, fonte `--atlas-font-body`. Não criar CSS próprio nem posicionar o ícone à esquerda. Esta regra substitui orientações anteriores.
+
+
+### Ícones das subseções — contrato visual
+Cada subseção de atração recebe um ícone específico, sem repetição dentro da mesma ficha: observar (olho), percurso/experiência (pegadas), acesso/ingressos (bilhete), conforto/cuidados (escudo), integração ao roteiro (rota), funcionamento (relógio), agenda/horário (calendário) e contexto complementar (informação). Ícones são decorativos, com `alt=""` e `aria-hidden="true"`; o título textual permanece obrigatório.

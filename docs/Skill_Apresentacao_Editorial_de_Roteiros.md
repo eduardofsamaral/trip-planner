@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.36
+**Versão:** 5.48
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -1055,3 +1055,18 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 
 - O selo de prioridade de pesquisa deve aparecer sozinho no cabeçalho do card, sem texto auxiliar de cotação/estado ao lado.
 - Não renderizar `stay.status` junto ao selo de prioridade. A informação de status e suas ressalvas permanecem preservadas no conteúdo-fonte do roteiro e nos blocos de condições/pendências quando aplicável; esta regra altera somente a apresentação do cabeçalho.
+
+
+### 5.47 — 16/12/2026: chips de hospedagem sem títulos visíveis
+
+- A variante `chip` de `trip/indicator.html` apresenta o ícone funcional e o valor, sem o título visível da categoria.
+- A categoria permanece acessível por `aria-label` e `title`; o valor e eventuais notas/ressalvas continuam completos.
+- A ordem dos indicadores de hospedagem permanece preço, localização e acomodação; a posição do grupo permanece logo após a descrição do estabelecimento.
+- Não alterar os indicadores em bloco nem os chips gastronômicos, que já seguem seu contrato próprio de ícone e valor.
+
+
+### 5.48 — 16/12/2026: tipografia compartilhada dos chips
+
+- Restaurantes, comidas/bebidas e hospedagem usam a mesma tipografia nos valores dos chips: `--atlas-font-body`, `.75rem`, peso `650`, line-height `1.35` e cor `--atlas-accent-dark`.
+- A regra é aplicada por contrato CSS comum mesmo quando os componentes têm marcação própria. Notas auxiliares mantêm tamanho menor e cor secundária.
+- Não alterar fundos, bordas, ícones, espaçamentos ou geometria dos chips nesta padronização.
