@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.32
+**Versão:** 5.33
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -1023,3 +1023,11 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 - Envolver a tabela em contêiner com rolagem horizontal acessível, largura mínima controlada, cabeçalho visualmente distinto, células alinhadas no topo e links legíveis.
 - Não repetir um título imediatamente antes do disclosure quando o próprio `summary` já identifica o inventário.
 - Preservar todas as linhas, evidências, links, fontes e pendências durante a conversão de apresentação.
+
+### 5.42 — 16/12/2026: padrão visual compacto para cards de hospedagem
+
+- Cards de hospedagem seguem a composição dos cards compactos de restaurantes: imagem à esquerda e conteúdo à direita, com empilhamento em telas estreitas e proporção de imagem 13:8.
+- Quando não houver imagem própria, exibir `/assets/images/hotel-placeholder.webp`; o fallback é decorativo e deve usar `alt=""` e `aria-hidden="true"`.
+- Remover o ícone de cama ao lado do título. O nome, a região, a prioridade e o estado compõem o cabeçalho.
+- Posicionar os indicadores de preço, localização e acomodação logo após a descrição. Usar chips compactos com ícone à esquerda, rótulo, valor e nota auxiliar quando houver, preservando os textos e a informação acessível.
+- Não alterar critérios, dados de comparação, estados, fontes, condições ou detalhes da hospedagem ao aplicar a mudança visual.
