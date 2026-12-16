@@ -936,7 +936,7 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 - Quando a evidência não sustentar um valor, explicitar “sem total confirmado”, “endereço a confirmar”, “categoria a confirmar” ou formulação equivalente. Não inferir centralidade, categoria de quarto ou elegibilidade.
 - As subseções “Preço e datas” e “Quarto e privacidade” permanecem visíveis, em painéis discretos com fundo neutro, título e ícone à esquerda. São dados essenciais e não devem ser ocultados em disclosures.
 - Reservar details/summary para descrição complementar, comodidades, contexto de propriedade e metodologia extensa. Condições, restrições, pendências e alertas permanecem visíveis.
-- Indicadores de restaurantes adotam a mesma lógica de ícone à esquerda, rótulo subordinado e valor em destaque, sem caixas preenchidas individuais. Manter adaptação responsiva e separação por linhas.
+- Indicadores de restaurantes e atrações adotam a mesma lógica de ícone à esquerda, rótulo subordinado e valor em destaque, sem caixas preenchidas individuais. Manter adaptação responsiva e separação por linhas.
 - Reduzir a altura das imagens dos cards de bairros para proporção mais panorâmica e altura máxima de 230 px. A imagem identifica a região sem dominar o card.
 - Imagem de hospedagem só quando representar a propriedade exata e houver origem, autor e licença reutilizável verificáveis. A imagem do Steigenberger Hotel El Tahrir Cairo pode ser usada com crédito e licença CC BY-SA 4.0; não substituir fotografias de hotéis por imagens genéricas da cidade.
 - Preservar a tabela de inventário de evidências separada da síntese visual.
