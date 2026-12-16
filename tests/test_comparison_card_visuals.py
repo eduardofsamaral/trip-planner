@@ -39,9 +39,6 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn("@media (max-width: 720px)", SCSS)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 
     def test_all_stay_cards_render_three_neutral_indicators(self):
         self.assertIn('stay.price_indicator | default: "Sem total confirmado"', STAY)
@@ -62,3 +59,7 @@ if __name__ == "__main__":
     def test_hotel_image_has_license_attribution(self):
         self.assertIn('CairoSteigenbergerHotelElTahrir.jpg', (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
         self.assertIn('CC BY-SA 4.0', (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
+
+
+if __name__ == "__main__":
+    unittest.main()
