@@ -6,7 +6,7 @@ permalink: /metodo/design-tokens/
 
 # Design Tokens — Sistema Visual do Site
 
-**Versão:** 1.1  
+**Versão:** 1.2  
 **Fonte de implementação:** `assets/main.scss`, bloco `:root`.  
 **Escopo:** tokens semânticos para a interface publicada. Não define a estrutura HTML nem o layout de componentes.
 
@@ -145,10 +145,17 @@ Os ícones existentes `clock.svg`, `ticket.svg`, `map-pin.svg`, `sunrise.svg` e 
 
 A biblioteca é intencionalmente pequena e semântica. Antes de criar um novo arquivo, verificar se um ícone existente representa a mesma intenção. Não duplicar variantes apenas por preferência estética. Imagens SVG devem usar caminho local com `relative_url`; não carregar bibliotecas externas ou emojis como substitutos de ícones funcionais do sistema.
 
-## 8. Prova de conceito
+## 8. Aplicação piloto no Egito
 
-`food-card` e `restaurant-card` são os primeiros componentes migrados. Seus layouts e classes permanecem independentes; tokens comuns tratam tipografia, cor, borda, raio, espaçamento, estados e foco. A migração dos demais componentes depende de auditoria própria e não é automática.
+A biblioteca é aplicada aos três componentes editoriais do piloto sem unificar suas estruturas:
+
+- `experience-card`: `timer.svg` para duração; `clock.svg` para funcionamento; `sunrise.svg` para sazonalidade; `ticket.svg` para ingresso; `footsteps.svg` apenas para percurso/esforço contextual, fora da grade fixa.
+- `food-card`: `utensils.svg` para perfil culinário; `meal-time.svg` para momento de consumo; `map-pin.svg` para relação territorial.
+- `restaurant-card`: `utensils.svg` para especialidade; `map-pin.svg` para localização; `clock.svg` para funcionamento; `price-tag.svg` para faixa de preço quando houver esse campo.
+
+`food-card` e `restaurant-card` mantêm layouts, classes e contratos independentes. `experience-card` mantém seu destaque visual, ordem de indicadores e disclosure. Ícones sem dado correspondente (por exemplo, avaliação e reserva) não devem ser inseridos apenas para preencher a biblioteca. A migração dos demais roteiros depende de validação própria e não é automática.
 
 ---
 
 - **1.0 — 16/12/2026:** catálogo inicial de tokens semânticos e governança; prova de conceito com pratos e restaurantes.\n- **1.1 — 16/12/2026:** catálogo da biblioteca local de ícones SVG, vocabulário semântico e regras de acessibilidade; sem dependências externas.
+- **1.2 — 16/12/2026:** aplicação semântica dos ícones aos componentes de atrações, pratos e restaurantes no piloto Egito, preservando os contratos e layouts independentes.
