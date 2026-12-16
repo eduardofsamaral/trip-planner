@@ -953,8 +953,15 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 ### 5.33 — 16/12/2026: consolidação transversal dos indicadores
 
 - Padrão compartilhado para atrações, pratos, restaurantes e hospedagem: pílulas independentes, fundo neutro suave, borda fina, raio completo e ícone funcional à esquerda.
-- O rótulo permanece explícito e subordinado; o valor é a informação de maior ênfase dentro da pílula. Rótulos e valores usam `--atlas-font-body` e tokens de tamanho funcional, nunca `--atlas-font-display`.
-- Quando houver nota/texto auxiliar, mantê-lo abaixo do valor, alinhado à coluna textual (rótulo/valor), não diretamente sob o ícone. Usar corpo menor e `--atlas-muted`. O ícone continua à esquerda do conjunto.
+- O rótulo permanece explícito e subordinado; o valor é a informação de maior ênfase dentro da pílula. Não padronizar famílias ou tamanhos tipográficos entre componentes: preservar a tipografia própria de cada card.
+- Quando houver nota/texto auxiliar, mantê-lo abaixo do valor, alinhado à coluna textual (rótulo/valor), não diretamente sob o ícone. Usar a escala e a família tipográfica já adotadas pelo componente, com cor muted quando apropriado. O ícone continua à esquerda do conjunto.
 - Valores e notas longos quebram dentro da própria pílula. A grade se adapta a duas/uma colunas ou empilha em mobile, sem sobreposição ou rolagem horizontal.
 - Não forçar nota auxiliar em indicadores que não precisem de contexto; não inventar ícones, rótulos ou dados ausentes.
 - As estruturas HTML e os contratos dos componentes permanecem independentes. Compartilham-se tokens e princípios, não DOM, classes ou lógica Liquid.
+
+
+### 5.34 — 16/12/2026: precisão do padrão de pílula
+
+- “Pílula” refere-se à caixa do indicador: superfície neutra suave, borda fina e cantos bem arredondados, conforme a referência visual aprovada.
+- A convenção não determina família, tamanho ou peso tipográfico. Preservar as escolhas tipográficas já existentes em cada componente (atração, prato, restaurante ou hospedagem).
+- Manter ícone à esquerda; rótulo e valor na coluna textual; eventual nota auxiliar abaixo do valor, alinhada à mesma coluna.
