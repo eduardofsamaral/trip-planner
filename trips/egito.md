@@ -1119,7 +1119,7 @@ fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
 <p><strong>Formato de referência:</strong> excursão compartilhada organizada de um dia desde Aswan, com saída cedo e retorno no mesmo dia. A pernoite terrestre é alternativa opcional, não aprovada; voo no mesmo dia é apenas alternativa sujeita à operação.</p>
 {% endcapture %}
 {% capture attraction_9_detail_3 %}
-<p>O portal oficial de ingressos consultado em 16/12/2026 apresenta <strong>EGP 822</strong> para adulto estrangeiro; a tabela PDF ministerial ainda lista EGP 750. Para planejamento, adotar provisoriamente o valor do portal de venda e reconfirmar no checkout, inclusive se o ingresso cobre os dois templos. Transporte e serviços do operador são cobrados à parte. <a href="https://egymonuments.com/locations/details/AbuSimbel">Portal oficial — Abu Simbel</a>.</p>
+<p>Há divergência entre canais oficiais: o portal oficial de venda consultado em 16/12/2026 apresenta <strong>EGP 822</strong> para adulto estrangeiro, enquanto tanto a tabela PDF ministerial quanto a página do próprio Ministério para Abu Simbel publicam <strong>EGP 750</strong>. A cesta-base mantém provisoriamente EGP 822, por ser o valor exibido no fluxo de venda; confirmar o preço final no checkout e se o ingresso cobre os dois templos. Transporte e serviços do operador são cobrados à parte. <a href="https://egymonuments.com/locations/details/AbuSimbel">Portal oficial de venda — Abu Simbel</a> · <a href="https://egymonuments.gov.eg/archaeological-sites/abu-simbel/">Página do Ministério — Abu Simbel</a> · <a href="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf">Tabela ministerial (PDF)</a>.</p>
 {% endcapture %}
 {% capture attraction_9_detail_4 %}
 <p>A excursão rodoviária desde Aswan é longa, com saída muito cedo e várias horas de estrada em cada sentido. Levar água, proteção solar e itens pessoais necessários para um dia extenso; confirmar conforto do veículo, paradas, alimentação, checkpoints e retorno. Não programar outra atração exigente no mesmo dia.</p>
@@ -1128,7 +1128,7 @@ fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
 <p>Tratar como excursão organizada de dia inteiro desde Aswan, no formato de referência do roteiro. A pernoite em Abu Simbel permanece alternativa não aprovada; não alterar noites nem sequência-base sem nova decisão e recálculo.</p>
 {% endcapture %}
 {% capture attraction_9_detail_6 %}
-<p><strong>06h–17h, diariamente</strong>, conforme o Ministério do Turismo e Antiguidades. A última entrada não é informada separadamente. O deslocamento desde Aswan exige saída antecipada e margem para controles/estrada; confirmar o horário de acesso e condições operacionais com o operador antes de contratar. <a href="https://egymonuments.gov.eg/archaeological-sites/abu-simbel/">Ministério — Abu Simbel</a>.</p>
+<p><strong>Horário publicado pelo Ministério: 06h–17h, diariamente.</strong> O portal oficial de venda informa última entrada às 16h no horário de inverno. Não tratar 17h como horário de última admissão: planejar chegada até 16h e reconfirmar a regra na data da visita. O deslocamento desde Aswan exige saída antecipada e margem para controles/estrada; confirmar também condições operacionais com o operador. <a href="https://egymonuments.gov.eg/archaeological-sites/abu-simbel/">Ministério — Abu Simbel</a> · <a href="https://egymonuments.com/locations/details/AbuSimbel">Portal oficial — horário e última entrada</a>.</p>
 {% endcapture %}
 {% include trip/experience-card.html
   heading_level="6"
