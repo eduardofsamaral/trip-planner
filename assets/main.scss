@@ -896,7 +896,7 @@ img { border-radius: 12px; }
 .restaurant-card--compact .restaurant-card__more-content { padding-top: .55rem; }
 .restaurant-card--compact .restaurant-card__details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; margin: .25rem 0 .5rem; }
 .restaurant-card--compact .restaurant-card__detail { min-width: 0; padding: .75rem .85rem; border: 1px solid var(--atlas-line); border-radius: var(--atlas-radius-md); background: var(--atlas-soft); font-size: .83rem; line-height: 1.55; }
-.restaurant-card--compact .restaurant-card__detail-title { margin: 0 0 .5rem; padding-bottom: .4rem; border-bottom: 1px solid var(--atlas-line); color: var(--atlas-muted); font-size: var(--atlas-font-size-xs); font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+.restaurant-card--compact .restaurant-card__detail-title { margin: 0 0 .5rem; padding-bottom: .4rem; border-bottom: 1px solid var(--atlas-line); color: var(--atlas-accent-dark, var(--atlas-accent)); font-size: var(--atlas-font-size-xs); font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
 .restaurant-card--compact .restaurant-card__detail p { margin: .45rem 0; }
 .restaurant-card--compact .restaurant-card__detail p:first-child { margin-top: 0; }
 .restaurant-card--compact .restaurant-card__detail p:last-child { margin-bottom: 0; }
@@ -908,7 +908,7 @@ img { border-radius: 12px; }
 .restaurant-card--compact .restaurant-card__detail strong { color: var(--atlas-ink); }
 .restaurant-card--compact .restaurant-card__contact,
 .restaurant-card--compact .restaurant-card__sources { margin-top: .65rem; padding: .8rem .9rem; border: 1px solid var(--atlas-line); border-radius: 11px; background: var(--atlas-soft); font-size: .82rem; line-height: 1.55; }
-.restaurant-card--compact .restaurant-card__section-title { margin: 0 0 .45rem; padding-bottom: .38rem; border-bottom: 1px solid var(--atlas-line); color: var(--atlas-muted); font-size: var(--atlas-font-size-xs); font-weight: 800; letter-spacing: .065em; line-height: 1.35; text-transform: uppercase; }
+.restaurant-card--compact .restaurant-card__section-title { margin: 0 0 .45rem; padding-bottom: .38rem; border-bottom: 1px solid var(--atlas-line); color: var(--atlas-accent-dark, var(--atlas-accent)); font-size: var(--atlas-font-size-xs); font-weight: 800; letter-spacing: .065em; line-height: 1.35; text-transform: uppercase; }
 .restaurant-card--compact .restaurant-card__contact p,
 .restaurant-card--compact .restaurant-card__sources p { margin: .35rem 0; }
 .restaurant-card--compact .restaurant-card__contact p:first-of-type,
