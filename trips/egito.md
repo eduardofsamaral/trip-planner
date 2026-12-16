@@ -1510,11 +1510,11 @@ Fontes: <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — fai
   fact3_value="11h · fechamento variável"
   detail1_title="Oferta e menu"
   detail1_content=sofra_menu
-  detail2_title="Horários e preços"
+  detail2_title="Horários, preços e pagamento"
   detail2_content=sofra_hours
-  where_title="Endereço e contato"
-  where_content="90 Mohamed Farid Street, El Manshiya, Luxor. Telefone: +20 95 235 9752."
-  links_html="<a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — perfil do estabelecimento</a> · <a href='https://www.instahop.com/hops/sofra/'>Imagem externa da entrada (não incorporada por licença não identificada)</a>"
+  contact_title="Endereço e contato"
+  contact_content="**Endereço:** 90 Mohamed Farid Street, El Manshiya, Luxor.\n\n**Telefone:** +20 95 235 9752."
+  sources_content="**Perfil do estabelecimento:** [Restaurant Guru](https://restaurantguru.com/Sofra-Luxor).\n\n**Imagem externa da entrada:** [InstaHop](https://www.instahop.com/hops/sofra/) — link de referência; imagem não incorporada por licença não identificada."
 %}
 
 #### Bairros e hospedagem
