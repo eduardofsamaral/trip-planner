@@ -72,7 +72,7 @@
           {% assign content_key = "detail" | append: slot | append: "_content" %}
           {% if include[title_key] and include[content_key] %}
             {% if heading_level == 6 or heading_level == "6" %}<div class="experience-card__detail">
-              <p class="experience-card__detail-title"><strong>{{ include[title_key] | escape }}</strong></p>
+              <p class="experience-card__detail-title"><img src="{{ '/assets/icons/footsteps.svg' | relative_url }}" alt="" aria-hidden="true"><strong>{{ include[title_key] | escape }}</strong></p>
               {{ include[content_key] | markdownify }}
             </div>{% else %}<section class="experience-card__detail">
               <h6 class="experience-card__detail-title"><img src="{{ '/assets/icons/eye.svg' | relative_url }}" alt="" aria-hidden="true">{{ include[title_key] | escape }}</h6>
