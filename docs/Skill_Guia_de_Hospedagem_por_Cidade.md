@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 2.2  
+**Versão:** 2.4  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -333,7 +333,7 @@ Contrato do componente `trip/stay-card.html`:
 - **Quarto e privacidade:** informar apenas o que a fonte confirma; caso contrário, “a confirmar”.
 - **Condições:** lacunas relevantes como impostos, taxas, ar-condicionado, cama, cancelamento, disponibilidade, avaliações e acesso.
 - **Fonte:** link direto para a propriedade ou fonte específica usada.
-- **Indicadores:** três caixas compartilhadas (`trip/indicator.html`) na ordem preço, localização e acomodação. Rótulo, valor e nota à esquerda; ícone à direita. Fundo `--atlas-card`, borda `--atlas-line`, raio `--atlas-radius-lg` e fonte `--atlas-font-body`. Valores não confirmados devem ser identificados no próprio indicador.
+- **Indicadores:** três chips compartilhados (`trip/indicator.html`) na ordem preço, localização e acomodação. Ícone à esquerda e valor em destaque; remover o título visível (“Preço”, “Localização”, “Acomodação”) para evitar redundância. Preservar a categoria em `aria-label` e `title`, e manter nota auxiliar abaixo do valor quando houver. Fundo `--atlas-card`, borda `--atlas-line`, raio `999px` e fonte `--atlas-font-body`. Valores não confirmados devem ser identificados no próprio indicador.
 - Texto auxiliar, quando houver, fica abaixo do valor e alinhado à coluna textual; o ícone fica à direita, alinhado ao topo.
 
 **Os dois eixos não podem ser confundidos:** prioridade de pesquisa não significa elegibilidade; cotação observada não significa tarifa final validada; elegível não significa selecionada; selecionada não significa reservada.
@@ -463,7 +463,7 @@ Quando houver dados, organizar o card nesta ordem: **Nome e região → priorida
 
 
 ### Indicadores — contrato visual vigente
-Os três indicadores de hospedagem usam `trip/indicator.html`. Texto à esquerda, ícone à direita, nota opcional abaixo do valor; fundo `--atlas-card`, borda `--atlas-line`, raio `--atlas-radius-lg` e fonte `--atlas-font-body`. Esta regra substitui orientações anteriores.
+Os três indicadores de hospedagem usam `trip/indicator.html` na variante `chip`: ícone à esquerda e valor visível, sem título de categoria. A categoria permanece em `aria-label` e `title`; a nota opcional aparece abaixo do valor. Fundo `--atlas-card`, borda `--atlas-line`, cápsula com raio `999px` e fonte `--atlas-font-body`. Esta regra substitui orientações anteriores.
 
 
 ### Apresentação de condições e pendências
@@ -485,4 +485,4 @@ Os três indicadores de hospedagem usam `trip/indicator.html`. Texto à esquerda
 - Implementar a severidade por `caution_level="warning"` ou `caution_level="critical"`; sem atributo ou com `neutral`, usar o painel neutro compartilhado `.atlas-caution`. O padrão do componente permanece warning para chamadas antigas, preservando compatibilidade até revisão explícita.
 - Informações que alterem elegibilidade, custo ou segurança continuam visíveis fora de `details`, independentemente da severidade. Details servem para contexto complementar, nunca para esconder pendências decisórias.
 
-**Versão:** 2.3 — 16/12/2026. Atualiza o contrato de fontes e semântica de severidade dos cards sem alterar os critérios de pesquisa territorial ou seleção.
+**Versão:** 2.4 — 16/12/2026. Atualiza o contrato visual dos indicadores compactos, removendo títulos visíveis e preservando identificação acessível. Mantém os critérios de pesquisa territorial, seleção e fontes.
