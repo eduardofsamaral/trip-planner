@@ -49,25 +49,18 @@ class EditorialColorHierarchyTests(unittest.TestCase):
 
 
     def test_food_title_matches_restaurant_title_typography(self):
-        food_rules = re.findall(
-            r"\.food-card--dish \.food-card__title\s*\{([^}]*)\}", SCSS, re.S
+        self.assertIn(
+            ".food-card--dish .food-card__title { margin: 0; color: var(--atlas-accent-dark); "
+            "font-family: var(--atlas-font-body); font-size: var(--atlas-font-size-lg); "
+            "font-weight: 700; line-height: 1.3; }",
+            SCSS,
         )
-        restaurant_rules = re.findall(
-            r"\.restaurant-card--compact \.restaurant-card__title\s*\{([^}]*)\}", SCSS, re.S
+        self.assertIn(
+            ".restaurant-card--compact .restaurant-card__title { margin: 0; "
+            "color: var(--atlas-accent-dark); font-family: var(--atlas-font-body); "
+            "font-size: var(--atlas-font-size-lg); font-weight: 700; line-height: 1.3; }",
+            SCSS,
         )
-        self.assertTrue(food_rules)
-        self.assertTrue(restaurant_rules)
-        food_rule = food_rules[-1]
-        restaurant_rule = restaurant_rules[-1]
-        declarations = (
-            r"font-family:\s*var\(--atlas-font-body\)",
-            r"font-size:\s*var\(--atlas-font-size-lg\)",
-            r"font-weight:\s*700",
-            r"line-height:\s*1\.3",
-        )
-        for declaration in declarations:
-            self.assertRegex(food_rule, declaration)
-            self.assertRegex(restaurant_rule, declaration)
         self.assertLess(
             FOOD_CARD.index('class="food-card__title"'),
             FOOD_CARD.index('class="food-card__eyebrow"'),
