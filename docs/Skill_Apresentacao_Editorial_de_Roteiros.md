@@ -983,7 +983,7 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 
 
 ### Painéis de atenção, condições e pendências
-- Usar `.atlas-caution` para compromissos, condições, restrições e alertas em bairros, hospedagem, gastronomia e restaurantes.
+- Usar `.atlas-caution` para condições de hospedagem, alertas alimentares e ressalvas de restaurantes. Em bairros/regiões, trade-offs cotidianos ficam no terceiro indicador compartilhado; reservar painéis de atenção para riscos ou restrições excepcionais.
 - Fundo sempre preenchido: neutro para compromissos cotidianos, warning para riscos/restrições e critical para situações críticas. Não usar fundo transparente.
 - O rótulo fica acima do texto; manter borda discreta, ênfase lateral, cantos arredondados e padding consistente.
 - A severidade é semântica: não classificar todo trade-off como risco. Conteúdo importante permanece visível, não apenas dentro de `details`.
