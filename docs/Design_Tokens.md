@@ -6,7 +6,7 @@ permalink: /metodo/design-tokens/
 
 # Design Tokens — Sistema Visual do Site
 
-**Versão:** 2.0  
+**Versão:** 2.1  
 **Fonte de implementação:** `assets/main.scss`, bloco `:root`.  
 **Escopo:** tokens semânticos para a interface publicada. Não define a estrutura HTML nem o layout de componentes.
 
@@ -152,7 +152,7 @@ A biblioteca é aplicada aos componentes do piloto sem unificar suas estruturas:
 
 - `experience-card`: `timer.svg` para duração; `clock.svg` para funcionamento; `sunrise.svg` para sazonalidade; `ticket.svg` para ingresso; `footsteps.svg` para o quinto indicador opcional de esforço físico, quando útil.
 - `food-card`: `utensils.svg` para perfil culinário; `meal-time.svg` para momento de consumo; `map-pin.svg` para relação territorial.
-- `restaurant-card`: `utensils.svg` para especialidade; `map-pin.svg` para localização; `clock.svg` para funcionamento; `price-tag.svg` para faixa de preço quando houver esse campo.
+- `restaurant-card`: `utensils.svg` para especialidade; `map-pin.svg` para localização; `price-tag.svg` para faixa de preço quando houver esse campo. Os três fatos são apresentados como chips compactos com ícone à esquerda; `clock.svg` permanece reservado à linha operacional de funcionamento.
 - `region-card`: `train.svg`, `shopping-bag.svg` e `footsteps.svg` para os três fatos equivalentes de acesso, conveniência e limitações/deslocamentos; todos usam o padrão em linha `.region-card__fact`, com ícone à esquerda, título e descrição.
 - `stay-card`: `bed.svg` para identificação de hospedagem.
 
@@ -171,6 +171,7 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 - **1.7 — 16/12/2026:** removidos `meal-time.svg` (substituído por `clock.svg`) e `scale.svg` (substituído por `footsteps.svg` no card de regiões); `calendar-check.svg` e `star.svg` permanecem como recursos sem uso atual, preservados para necessidades futuras semanticamente distintas.
 - **1.9 — 16/12/2026:** validação final do isolamento de `food-card` e `restaurant-card`; regras de grade e tipografia passam a ser declaradas separadamente por componente, e estilos legados sem correspondência no HTML do restaurante são removidos.
 - **2.0 — 16/12/2026:** adicionado `meal-time.svg` para momento de consumo, separando-o de `clock.svg` (funcionamento) e `utensils.svg` (perfil culinário).
+- **2.1 — 16/12/2026:** chips de restaurante alinhados visualmente aos chips gastronômicos, mantendo classes e estrutura próprias; fallback ilustrado horizontal em 13:8.
 
 
 ## 8. Convenção cromática dos títulos e subseções
