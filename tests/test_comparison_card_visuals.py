@@ -46,6 +46,8 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn('stay.room_indicator | default: "Categoria a confirmar"', STAY)
         self.assertIn('grid-template-columns: repeat(3, minmax(0, 1fr))', SCSS)
         self.assertIn('background: transparent', SCSS)
+        self.assertIn('grid-template-columns: 1.15rem minmax(0, 1fr)', SCSS)
+        self.assertIn('experience-card__stat-icon', (ROOT / "_includes" / "trip" / "experience-card.html").read_text(encoding="utf-8"))
 
     def test_stay_subsections_keep_essential_information_visible_and_formatted(self):
         self.assertIn('class="stay-card__fact"', STAY)
