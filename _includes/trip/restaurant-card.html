@@ -40,11 +40,11 @@
         <summary>Menu e informações práticas</summary>
         <div class="restaurant-card__more-content">
           <div class="restaurant-card__details">
-            {% if include.detail1_title and include.detail1_content %}<div class="restaurant-card__detail"><p class="restaurant-card__detail-title"><strong>{{ include.detail1_title | escape }}</strong></p>{{ include.detail1_content | markdownify }}</div>{% endif %}
-            {% if include.detail2_title and include.detail2_content %}<div class="restaurant-card__detail"><p class="restaurant-card__detail-title"><strong>{{ include.detail2_title | escape }}</strong></p>{{ include.detail2_content | markdownify }}</div>{% endif %}
+            {% if include.detail1_title and include.detail1_content %}<div class="restaurant-card__detail"><p class="restaurant-card__detail-title"><img src="{{ '/assets/icons/utensils.svg' | relative_url }}" alt="" aria-hidden="true"><strong>{{ include.detail1_title | escape }}</strong></p>{{ include.detail1_content | markdownify }}</div>{% endif %}
+            {% if include.detail2_title and include.detail2_content %}<div class="restaurant-card__detail"><p class="restaurant-card__detail-title"><img src="{{ '/assets/icons/chef-hat.svg' | relative_url }}" alt="" aria-hidden="true"><strong>{{ include.detail2_title | escape }}</strong></p>{{ include.detail2_content | markdownify }}</div>{% endif %}
           </div>
-          {% if include.contact_title and include.contact_content %}<div class="restaurant-card__contact" role="group" aria-label="{{ include.contact_title | escape }}"><p class="restaurant-card__section-title"><strong>{{ include.contact_title | escape }}</strong></p>{{ include.contact_content | markdownify }}</div>{% endif %}
-          {% if include.sources_content %}<div class="restaurant-card__sources" role="group" aria-label="Fontes e canais"><p class="restaurant-card__section-title"><strong>Fontes e canais</strong></p>{{ include.sources_content | markdownify }}</div>{% endif %}
+          {% if include.contact_title and include.contact_content %}<div class="restaurant-card__contact" role="group" aria-label="{{ include.contact_title | escape }}"><p class="restaurant-card__section-title"><img src="{{ '/assets/icons/phone.svg' | relative_url }}" alt="" aria-hidden="true"><strong>{{ include.contact_title | escape }}</strong></p>{{ include.contact_content | markdownify }}</div>{% endif %}
+          {% if include.sources_content %}<div class="restaurant-card__sources" role="group" aria-label="Fontes e canais"><p class="restaurant-card__section-title"><img src="{{ '/assets/icons/book-open.svg' | relative_url }}" alt="" aria-hidden="true"><strong>Fontes e canais</strong></p>{{ include.sources_content | markdownify }}</div>{% endif %}
         </div>
       </details>
     {% endif %}
