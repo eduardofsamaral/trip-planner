@@ -20,6 +20,11 @@
   --atlas-font-size-sm: .8rem;
   --atlas-font-size-md: .9rem;
   --atlas-font-size-lg: 1rem;
+  --atlas-font-size-body: 1rem;
+  --atlas-heading-chapter: clamp(2rem, 3.2vw, 2.35rem);
+  --atlas-heading-section: 1.5rem;
+  --atlas-heading-subsection: 1.125rem;
+  --atlas-heading-card: 1.35rem;
   --atlas-line-height-tight: 1.2;
   --atlas-line-height-body: 1.68;
 
@@ -1408,4 +1413,44 @@ img { border-radius: 12px; }
   .food-card--dish { padding: .7rem; }
   .food-card--dish .food-card__more { margin-left: 0; }
   .food-card--dish .food-card__chip { font-size: .64rem; }
+}
+
+
+/* Hierarquia tipográfica piloto — Egito.
+   Os tokens definem papéis editoriais; a exceção é restrita ao roteiro-piloto. */
+.trip-page--egypt .trip-content {
+  font-size: var(--atlas-font-size-body);
+}
+.trip-page--egypt .trip-content > h4,
+.trip-page--egypt .trip-content > .trip-city-section > h4 {
+  font-size: var(--atlas-heading-section);
+  line-height: var(--atlas-line-height-tight);
+}
+.trip-page--egypt .trip-content > h5,
+.trip-page--egypt .trip-content > .trip-city-section > h5 {
+  font-size: var(--atlas-heading-subsection);
+  line-height: var(--atlas-line-height-tight);
+}
+.trip-page--egypt .trip-city-chapter h3 {
+  font-size: var(--atlas-heading-chapter);
+  line-height: var(--atlas-line-height-tight);
+}
+.trip-page--egypt .food-card__header .food-card__title,
+.trip-page--egypt .restaurant-card--compact .restaurant-card__title {
+  font-size: var(--atlas-heading-card);
+  line-height: var(--atlas-line-height-tight);
+}
+.trip-page--egypt .stay-card__title,
+.trip-page--egypt .region-card__title {
+  font-size: var(--atlas-heading-subsection);
+  line-height: var(--atlas-line-height-tight);
+}
+@media (max-width: 640px) {
+  .trip-page--egypt .trip-content > h4,
+  .trip-page--egypt .trip-content > .trip-city-section > h4 {
+    font-size: 1.4rem;
+  }
+  .trip-page--egypt .trip-city-chapter h3 {
+    font-size: clamp(1.8rem, 8vw, 2.2rem);
+  }
 }
