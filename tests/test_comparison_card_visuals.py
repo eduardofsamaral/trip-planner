@@ -21,6 +21,8 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn(".stay-card__photo", SCSS)
 
     def test_stay_comparison_keeps_price_room_and_conditions_visible(self):
+        self.assertIn("stay.status", STAY)
+        self.assertIn('class="stay-card__status"', STAY)
         self.assertIn("stay.price", STAY)
         self.assertIn("stay.privacy", STAY)
         self.assertIn("stay.conditions", STAY)
@@ -61,6 +63,8 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertNotIn("has_effort", experience)
         self.assertNotIn("Atenção ao percurso:", experience)
         self.assertIn("footsteps.svg", (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
+        self.assertIn("append: detail_icon | relative_url", experience)
+        self.assertNotIn("{{ detail_icon }}", experience)
 
     def test_all_card_types_use_the_shared_indicator_include(self):
         for filename in ("experience-card.html", "stay-card.html"):
