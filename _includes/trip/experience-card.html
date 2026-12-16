@@ -39,7 +39,7 @@
   {% endif %}
 
   {% if has_stats %}
-    {% assign stat_order = "Duração estimada|Funcionamento|Quando visitar|Ingresso|Ingresso/custo|Esforço físico" | split: "|" %}
+    {% assign stat_order = "Duração estimada|Funcionamento|Quando visitar|Ingresso|Ingresso/custo" | split: "|" %}
     <div class="experience-card__stats" aria-label="Resumo da visita">
       {% for wanted_label in stat_order %}
         {% for slot in (1..5) %}
