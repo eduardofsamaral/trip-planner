@@ -16,9 +16,9 @@ def test_restaurant_card_uses_neutral_fallback_and_food_style_chips():
     assert ".restaurant-card--compact .restaurant-card__chip img" in stylesheet
 
 
-def test_restaurant_facts_follow_description_and_credit():
+def test_restaurant_facts_follow_description_and_precede_credit():
     component = Path("_includes/trip/restaurant-card.html").read_text(encoding="utf-8")
-    assert component.index("restaurant-card__restaurant-overview") < component.index("restaurant-card__restaurant-credit") < component.index("restaurant-card__facts")
+    assert component.index("restaurant-card__restaurant-overview") < component.index("restaurant-card__facts") < component.index("restaurant-card__restaurant-credit")
 
 
 def test_restaurant_card_renders_contact_and_legacy_where_fields():
