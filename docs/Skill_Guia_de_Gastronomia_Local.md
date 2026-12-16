@@ -364,3 +364,10 @@ O padrão compartilhado de indicadores e títulos de detalhamento aplica-se igua
 - Em telas estreitas, reduzir a imagem gradualmente e empilhar os detalhes quando necessário, sem rolagem horizontal.
 - Não aplicar esse padrão às fichas de restaurantes, que mantêm estrutura própria compacta, nem às atrações.
 - No roteiro piloto, preservar textos, fontes, créditos e alertas existentes; a mudança é de apresentação, não de pesquisa ou classificação.
+
+
+### Ajuste de legenda na lista compacta (2.6.1)
+
+- A legenda de autoria/licença da imagem deve ficar fora da coluna estreita da fotografia e ocupar a largura da linha de conteúdo, alinhada ao início da descrição.
+- Nunca restringir créditos longos à largura da miniatura: isso cria colunas excessivamente altas e desequilibra a lista.
+- A área expansível de detalhes deve começar após a legenda, alinhada ao mesmo eixo do texto principal.
