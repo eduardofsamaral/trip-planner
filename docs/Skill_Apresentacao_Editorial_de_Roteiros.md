@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.9
+**Versão:** 5.10
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -420,6 +420,33 @@ Manter o conteúdo diretamente em Markdown quando:
 
 A tabela é uma arquitetura de referência, não uma autorização para criar todos os componentes de uma vez. A necessidade de cada candidato será validada no ciclo correspondente.
 
+### 4.1.2 Apresentação de bairros e hospedagens
+
+Bairros e hospedagens são decisões relacionadas, mas pertencem a níveis diferentes. A apresentação deve separar a recomendação territorial da avaliação de propriedades; um hotel não determina sozinho qual bairro é mais adequado.
+
+**Regiões e bairros — componente `trip/region-card.html`**
+- Apresentar primeiro uma região recomendada, quando houver evidência suficiente, e depois alternativas realmente distintas.
+- Cada região deve ter nome, classificação textual, acesso/posição no roteiro, conveniência cotidiana e compromissos/cuidados. Omitir campos sem evidência.
+- Usar iconografia funcional e acompanhada de rótulos textuais: localização, transporte, caminhabilidade/conveniência e compromissos. Ícones nunca substituem texto nem são o único indicador de estado.
+- Estados territoriais permitidos: recomendada, alternativa, alternativa condicional, experiência/visita e não recomendada como base. Não confundir “não recomendada como base” com destino descartado.
+- Destacar visualmente apenas a recomendação principal. Alternativas permanecem legíveis e comparáveis, sem competir em peso visual.
+- Não usar nota, ranking ou selo de segurança absoluta. Explicitar micro-localização, limites e trade-offs.
+
+**Propriedades — componente `trip/stay-card.html`**
+- Separar dois eixos independentes: **prioridade editorial** (prioridade de pesquisa, alternativa, referência de mercado, não elegível) e **estado de validação** (cotação observada, unidade por validar, pendente, elegível, não selecionada, reservada).
+- A prioridade editorial não confirma elegibilidade, seleção ou reserva. “Reservada” só pode aparecer após confirmação expressa de reserva efetiva.
+- Cada card apresenta nome, região/micro-localização, adequação ao roteiro, preço e datas, quarto/privacidade, condições/pendências e fonte direta.
+- O card prioritário pode receber destaque discreto; alternativas e referências não devem parecer aprovadas. Não usar cores como único meio de comunicar os estados.
+- Agrupar a leitura em candidatos prioritários e alternativas/referências quando isso reduzir ambiguidade. Não criar cards para preencher quantidade.
+- Não repetir o mesmo catálogo em cards e tabelas extensas sem função complementar. Quando uma tabela for mantida como inventário de evidências, deixar explícito que é material de triagem e evitar duplicar a mesma descrição integral.
+- Os componentes devem ter altura natural, ordem de leitura lógica, responsividade e funcionar sem hover ou JavaScript.
+
+**Ordem editorial da subseção local**
+1. Síntese da estratégia de hospedagem (datas, noites, ocupação e teto).
+2. Bairros e regiões: recomendação principal e alternativas.
+3. Propriedades: prioridade de pesquisa e alternativas/referências.
+4. Leitura comparativa e pendências, sem transformar candidatos em escolhas.
+
 **Inventário inicial do repositório**
 
 | Recurso | Situação atual | Diretriz para esta rodada |
@@ -429,7 +456,8 @@ A tabela é uma arquitetura de referência, não uma autorização para criar to
 | Card gastronômico | `_includes/trip/food-card.html` | Preservar como família especializada; revisar escaping, links e conteúdo rico na etapa de gastronomia |
 | Linha do tempo | `_includes/trip/daily-timeline.html` | Manter como componente de coleção; não duplicar calendário em outra marcação |
 | Mapa | `_includes/trip/map.html` | Manter como componente espacial; avaliar posição e redundância no ciclo de mapas |
-| Hospedagem | Conteúdo já integrado ao roteiro, ainda sem família de card dedicada identificada neste inventário | Avaliar card especializado somente após mapear campos reais da Skill de Hospedagem v1.4 |
+| Regiões e bairros | `_includes/trip/region-card.html` | Usar para recomendação territorial e alternativas, com acesso, conveniência e compromissos; não confundir região com propriedade |
+| Hospedagem | `_includes/trip/stay-card.html` | Manter família especializada com prioridade editorial separada do estado de validação; não equivale a seleção ou reserva |
 | Visto e preparação | Conteúdo atualmente organizado no roteiro, sem componente específico identificado | Avaliar bloco informativo de visto e componentes menores para documentos/alertas, sem criar um card universal |
 | Fontes | Apresentadas em estruturas locais e seção de fontes do roteiro | Avaliar padrão de referência contextual e eventual include de fontes quando houver repetição estrutural comprovada |
 
@@ -670,3 +698,6 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 
 
 - **5.9 — 15/12/2026:** transporte local consolidado dentro de cada cidade-base e removido da seção transversal de Transportes. A subseção local passa a ser condicional: omitir integralmente quando não houver orientação operacional relevante; manter no transversal apenas deslocamentos internacionais/intermunicipais, conexões e excursões especiais.
+
+
+- **5.10 — 15/12/2026:** definido padrão editorial próprio para bairros/regiões e hospedagens: card territorial com recomendação principal e alternativas; card de propriedade com prioridade editorial independente do estado de validação; iconografia funcional sempre acompanhada de rótulos; aplicado como piloto no Egito.

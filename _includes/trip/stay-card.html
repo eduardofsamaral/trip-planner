@@ -1,15 +1,31 @@
 {%- assign stay = include -%}
-<article class="stay-card">
+{%- assign priority = stay.priority | default: "candidate" -%}
+{%- case priority -%}
+  {%- when "primary" -%}{%- assign priority_label = "Prioridade de pesquisa" -%}
+  {%- when "alternative" -%}{%- assign priority_label = "Alternativa" -%}
+  {%- when "reference" -%}{%- assign priority_label = "Referência de mercado" -%}
+  {%- when "excluded" -%}{%- assign priority_label = "Não elegível" -%}
+  {%- else -%}{%- assign priority_label = "Candidato em avaliação" -%}
+{%- endcase -%}
+<article class="stay-card stay-card--{{ priority | escape }}">
   <header class="stay-card__header">
-    <h5 class="stay-card__title">{{ stay.name | escape }}</h5>
-    <span class="stay-card__status">{{ stay.status | default: "Referência para triagem" | escape }}</span>
+    <div class="stay-card__identity">
+      <span class="stay-card__icon" aria-hidden="true">🏨</span>
+      <div>
+        <h5 class="stay-card__title">{{ stay.name | escape }}</h5>
+        {%- if stay.area -%}<p class="stay-card__area">{{ stay.area | escape }}</p>{%- endif -%}
+      </div>
+    </div>
+    <div class="stay-card__labels">
+      <span class="stay-card__priority">{{ priority_label }}</span>
+      <span class="stay-card__status">{{ stay.status | default: "Estado não informado" | escape }}</span>
+    </div>
   </header>
-  {%- if stay.area -%}<p class="stay-card__area">{{ stay.area | escape }}</p>{%- endif -%}
-  {%- if stay.fit -%}<p>{{ stay.fit | escape }}</p>{%- endif -%}
+  {%- if stay.fit -%}<p class="stay-card__fit">{{ stay.fit | escape }}</p>{%- endif -%}
   <dl class="stay-card__facts">
-    {%- if stay.price -%}<div><dt>Preço</dt><dd>{{ stay.price | escape }}</dd></div>{%- endif -%}
-    {%- if stay.privacy -%}<div><dt>Privacidade</dt><dd>{{ stay.privacy | escape }}</dd></div>{%- endif -%}
-    {%- if stay.conditions -%}<div><dt>Condições</dt><dd>{{ stay.conditions | escape }}</dd></div>{%- endif -%}
+    {%- if stay.price -%}<div><dt>Preço e datas</dt><dd>{{ stay.price | escape }}</dd></div>{%- endif -%}
+    {%- if stay.privacy -%}<div><dt>Quarto e privacidade</dt><dd>{{ stay.privacy | escape }}</dd></div>{%- endif -%}
+    {%- if stay.conditions -%}<div><dt>Validações e condições</dt><dd>{{ stay.conditions | escape }}</dd></div>{%- endif -%}
   </dl>
   {%- if stay.url -%}<p class="stay-card__source"><a href="{{ stay.url | escape }}" target="_blank" rel="noopener noreferrer">Consultar propriedade / fonte</a></p>{%- endif -%}
 </article>

@@ -973,3 +973,39 @@ img { border-radius: 12px; }
 .stay-card__facts dd { margin: .15rem 0 0; }
 .stay-card__source { margin: .5rem 0 0; font-size: .85rem; }
 @media (max-width: 36rem) { .stay-card { padding: .85rem; } }
+
+
+/* Ciclo 3 — apresentação de regiões e hospedagens */
+.region-card-list { display: grid; gap: .7rem; margin: .85rem 0 1.1rem; }
+.region-card {
+  min-width: 0; padding: .9rem 1rem; border: 1px solid var(--atlas-line);
+  border-radius: 12px; background: var(--atlas-card);
+}
+.region-card--primary { border-color: #c8d9d7; background: #f3f7f5; }
+.region-card__header { display: flex; align-items: flex-start; gap: .7rem; margin-bottom: .65rem; }
+.region-card__icon {
+  display: grid; flex: 0 0 2.15rem; width: 2.15rem; height: 2.15rem;
+  place-items: center; border-radius: 10px; background: var(--atlas-soft, rgba(120,120,100,.07)); font-size: 1rem;
+}
+.region-card__identity { display: grid; gap: .12rem; min-width: 0; }
+.region-card__title { margin: 0; color: var(--atlas-ink); font-size: .98rem; line-height: 1.35; }
+.region-card__role { color: var(--atlas-muted); font-size: .68rem; font-weight: 800; letter-spacing: .045em; text-transform: uppercase; }
+.region-card__fact { display: grid; grid-template-columns: 1.25rem minmax(0,1fr); gap: .5rem; margin-top: .55rem; }
+.region-card__fact-icon { padding-top: .08rem; text-align: center; }
+.region-card__fact strong { display: block; color: var(--atlas-ink); font-size: .77rem; }
+.region-card__fact p { margin: .1rem 0 0; color: var(--atlas-muted); font-size: .82rem; line-height: 1.5; }
+.stay-card { border-radius: 13px; }
+.stay-card--primary { border-color: #c8d9d7; background: #f7faf8; }
+.stay-card__identity { display: flex; align-items: flex-start; gap: .65rem; min-width: 0; }
+.stay-card__icon { display: grid; flex: 0 0 2rem; width: 2rem; height: 2rem; place-items: center; border-radius: 9px; background: var(--atlas-soft, rgba(120,120,100,.07)); font-size: .95rem; }
+.stay-card__identity > div { min-width: 0; }
+.stay-card__labels { display: grid; justify-items: end; gap: .2rem; }
+.stay-card__priority { color: var(--atlas-accent-dark, var(--atlas-accent)); font-size: .67rem; font-weight: 800; letter-spacing: .035em; text-transform: uppercase; }
+.stay-card__status { color: var(--atlas-muted); font-size: .72rem; text-align: right; }
+.stay-card__fit { margin: .55rem 0 .25rem; }
+@media (max-width: 520px) {
+  .region-card { padding: .8rem; }
+  .stay-card__header { align-items: flex-start; flex-direction: column; }
+  .stay-card__labels { justify-items: start; }
+  .stay-card__status { text-align: left; }
+}
