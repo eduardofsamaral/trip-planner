@@ -63,8 +63,8 @@
           {% if include[label_key] == wanted_label and include[value_key] %}
             <div class="experience-card__stat">
               <div class="experience-card__stat-heading">
-                <span>{{ include[label_key] | escape }}</span>
                 {% if include[icon_key] %}<img class="experience-card__stat-icon" src="{{ include[icon_key] | relative_url }}" alt="" aria-hidden="true">{% endif %}
+                <span>{{ include[label_key] | escape }}</span>
               </div>
               <strong>{{ include[value_key] | escape }}</strong>
               {% if include[note_key] %}<small>{{ include[note_key] | escape }}</small>{% endif %}
