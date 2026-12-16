@@ -231,7 +231,7 @@ A ficha deve permanecer compacta e visualmente subordinada às fichas de atraç�
 Usar o mesmo include com `type="restaurant"`. Esta variante é um componente próprio, não uma ficha de prato ampliada.
 
 - **Cabeçalho:** nome do estabelecimento, eyebrow com especialidade/área e etiqueta de evidência. Não confundir evidência de oferta com prioridade editorial ou estado operacional.
-- **Imagem horizontal:** manter fotografia horizontal em coluna lateral, com descrição alinhada pelo topo à direita. A descrição não deve ser centralizada verticalmente nem deixar grandes áreas vazias.
+- **Imagem horizontal:** usar proporção aproximada de 13:8, com área de referência de **260 × 160 px em desktop** (coluna de 220–260 px), sem ampliar a foto a ponto de competir com o nome e a descrição. A descrição fica alinhada pelo topo à direita, sem centralização vertical nem grandes áreas vazias. Em telas estreitas, a imagem ocupa a largura disponível com altura de referência de **180 px**, mantendo corte proporcional com `object-fit: cover`.
 - **Crédito:** apresentar o crédito em bloco próprio abaixo da composição de imagem e descrição, alinhado à esquerda e usando a largura disponível do card; não o limitar à largura da fotografia.
 - **Indicadores:** especialidade/menu, localização e funcionamento quando houver informação relevante. Até três indicadores, em colunas; omitir os que não tiverem dados. Não criar indicador artificial.
 - **Tratamento visual:** usar bordas neutras e discretas nos indicadores, com cor de destaque reservada à tipografia dos valores/ícones. Evitar molduras verdes saturadas ou competição visual entre os três blocos.
