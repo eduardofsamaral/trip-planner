@@ -65,3 +65,28 @@ class ComparisonCardVisualTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+    def test_indicators_keep_pill_surfaces_and_functional_sans_typography(self):
+        for selector in (
+            ".restaurant-card--compact .restaurant-card__fact",
+            ".stay-card__indicator",
+            ".experience-card__stat",
+        ):
+            self.assertRegex(
+                SCSS,
+                re.escape(selector) + r"\s*\{[^}]*border-radius:\s*var\(--atlas-radius-pill\)",
+            )
+        self.assertRegex(
+            SCSS,
+            r"\.restaurant-card--compact \.restaurant-card__fact strong\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)",
+        )
+        self.assertRegex(
+            SCSS,
+            r"\.experience-card__stat strong\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)",
+        )
+        self.assertRegex(
+            SCSS,
+            r"\.stay-card__indicator strong\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)",
+        )
+        self.assertNotIn("font-family: var(--atlas-font-display); font-size: .95rem", SCSS)
