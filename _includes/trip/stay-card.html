@@ -47,7 +47,7 @@
     {%- if stay.privacy -%}<div class="stay-card__fact"><dt><img src="{{ '/assets/icons/bed.svg' | relative_url }}" alt="" aria-hidden="true">Quarto e privacidade</dt><dd>{{ stay.privacy | escape }}</dd></div>{%- endif -%}
   </dl>
   {%- if stay.conditions -%}
-    <aside class="stay-card__caution" aria-label="Condições, restrições e pendências">
+    <aside class="atlas-caution atlas-caution--warning stay-card__caution" aria-label="Condições, restrições e pendências">
       <strong>Condições e pendências</strong>
       <p>{{ stay.conditions | escape }}</p>
     </aside>
