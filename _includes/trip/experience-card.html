@@ -60,6 +60,17 @@
         {% endfor %}
       {% endfor %}
     </div>
+    {% for slot in (1..5) %}
+      {% assign label_key = "stat" | append: slot | append: "_label" %}
+      {% assign value_key = "stat" | append: slot | append: "_value" %}
+      {% assign note_key = "stat" | append: slot | append: "_note" %}
+      {% if include[label_key] == "Esforço físico" and include[value_key] %}
+        {% assign effort_value = include[value_key] | downcase %}
+        {% if effort_value contains "exigente" or effort_value contains "extensa" or effort_value contains "íngreme" or effort_value contains "difícil" %}
+          <p><strong>Atenção ao percurso:</strong> {{ include[value_key] | escape }}{% if include[note_key] %} — {{ include[note_key] | escape }}{% endif %}</p>
+        {% endif %}
+      {% endif %}
+    {% endfor %}
   {% endif %}
 
   {% if has_details %}
