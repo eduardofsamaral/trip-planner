@@ -843,7 +843,6 @@ A síntese apresenta apenas propriedades com ação definida nesta etapa: cotaç
 <details class="stay-card__details stay-evidence" markdown="1">
 <summary><span class="stay-evidence__title">Consultar inventário completo de evidências e pendências</span><span class="stay-evidence__hint">6 propriedades pesquisadas · fontes, categorias, tarifas e validações</span></summary>
 
-<summary>Abrir inventário completo de evidências e pendências</summary>
 
 | Propriedade | Região/endereço | Evidência atual localizada | Adequação e pendências |
 |---|---|---|---|
@@ -1161,7 +1160,6 @@ Fontes consultadas em 15/12/2026: [Holiday in Egypt — áreas de hospedagem em 
 <details class="stay-card__details stay-evidence" markdown="1">
 <summary><span class="stay-evidence__title">Consultar inventário completo de evidências e pendências</span><span class="stay-evidence__hint">6 propriedades pesquisadas · fontes, cotações e pontos a confirmar</span></summary>
 
-<summary>Abrir inventário completo de evidências e pendências</summary>
 
 | Propriedade | Região/endereço | Evidência atual localizada | Adequação e pendências |
 |---|---|---|---|
