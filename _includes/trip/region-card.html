@@ -30,7 +30,7 @@
   {%- endif -%}
   {%- if region.tradeoff -%}
     {%- assign tradeoff_label = region.tradeoff_label | default: "Limitações e deslocamentos" -%}
-    {% include trip/indicator.html label=tradeoff_label value=region.tradeoff icon="/assets/icons/scale.svg" variant="compact" %}
+    <div class="region-card__fact"><img class="region-card__fact-icon" src="{{ '/assets/icons/footsteps.svg' | relative_url }}" alt="" aria-hidden="true"><div><strong>{{ tradeoff_label | escape }}</strong><p>{{ region.tradeoff | escape }}</p></div></div>
   {%- endif -%}
   {%- if region.details -%}
     <details class="region-card__details">
