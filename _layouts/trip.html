@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-<article class="trip-page">
+<article class="trip-page{% if page.title == "Egito" %} trip-page--egypt{% endif %}">
   <nav class="trip-breadcrumb" aria-label="Navegação estrutural">
     <a href="{{ '/atlas/' | relative_url }}">← Voltar ao Atlas de viagens</a>
   </nav>
