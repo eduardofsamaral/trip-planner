@@ -487,7 +487,7 @@ observar como as três pirâmides, os templos e a Esfinge formam um mesmo territ
   intro=attraction_1_intro
   essential=attraction_1_essential
   stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/clock-3.svg"
+  stat1_icon="/assets/icons/stopwatch.svg"
   stat1_value="3–5 h"
   stat1_note="Sem contar trânsito e transfer"
   stat2_label="Esforço físico"
@@ -559,7 +559,7 @@ galerias principais, escadaria monumental, objetos de Tutancâmon conforme a con
   intro=attraction_2_intro
   essential=attraction_2_essential
   stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/clock-3.svg"
+  stat1_icon="/assets/icons/stopwatch.svg"
   stat1_value="3–4 h"
   stat1_note="Visita ao museu; reservar meio dia ou mais"
   stat2_label="Esforço físico"
@@ -627,7 +627,7 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
   intro=attraction_4_intro
   essential=attraction_4_essential
   stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/clock-3.svg"
+  stat1_icon="/assets/icons/stopwatch.svg"
   stat1_value="2–3 h"
   stat1_note="Tempo na Cidadela; deslocamento e passeio pelo Cairo histórico à parte"
   stat2_label="Esforço físico"
@@ -672,7 +672,7 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
   fact1_icon="/assets/icons/utensils.svg"
   fact1_label="Perfil"
   fact1_value="Prato principal"
-  fact2_icon="/assets/icons/clock.svg"
+  fact2_icon="/assets/icons/meal.svg"
   fact2_label="Quando comer"
   fact2_value="Almoço ou jantar"
   fact3_icon="/assets/icons/map-pin.svg"
@@ -699,7 +699,7 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
   fact1_icon="/assets/icons/utensils.svg"
   fact1_label="Perfil"
   fact1_value="Favas e bolinhos de fava"
-  fact2_icon="/assets/icons/clock.svg"
+  fact2_icon="/assets/icons/meal.svg"
   fact2_label="Quando comer"
   fact2_value="Café da manhã ou refeição rápida"
   fact3_icon="/assets/icons/map-pin.svg"
@@ -834,7 +834,7 @@ complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em M
   intro=attraction_3_intro
   essential=attraction_3_essential
   stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/clock-3.svg"
+  stat1_icon="/assets/icons/stopwatch.svg"
   stat1_value="Dia inteiro"
   stat1_note="Inclui deslocamentos desde Cairo e visitas aos dois sítios"
   stat2_label="Esforço físico"
@@ -934,7 +934,7 @@ pavilhões, colunatas, relevos e paisagem da ilha.
   intro=attraction_8_intro
   essential=attraction_8_essential
   stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/clock-3.svg"
+  stat1_icon="/assets/icons/stopwatch.svg"
   stat1_value="2–3 h"
   stat1_note="Inclui embarque e visita; espera do barco pode variar"
   stat2_label="Esforço físico"
@@ -977,7 +977,7 @@ pavilhões, colunatas, relevos e paisagem da ilha.
   fact1_icon="/assets/icons/utensils.svg"
   fact1_label="Perfil"
   fact1_value="Guisados, arroz, legumes e pães"
-  fact2_icon="/assets/icons/clock.svg"
+  fact2_icon="/assets/icons/meal.svg"
   fact2_label="Experiência"
   fact2_value="Refeição durante visita à vila"
   fact3_icon="/assets/icons/map-pin.svg"
@@ -1002,7 +1002,7 @@ pavilhões, colunatas, relevos e paisagem da ilha.
   fact1_icon="/assets/icons/utensils.svg"
   fact1_label="Perfil"
   fact1_value="Infusão de hibisco"
-  fact2_icon="/assets/icons/clock.svg"
+  fact2_icon="/assets/icons/meal.svg"
   fact2_label="Quando consumir"
   fact2_value="Quente ou fria · qualquer horário"
   fact3_icon="/assets/icons/map-pin.svg"
@@ -1120,7 +1120,7 @@ fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
   intro=attraction_9_intro
   essential=attraction_9_essential
   stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/clock-3.svg"
+  stat1_icon="/assets/icons/stopwatch.svg"
   stat1_value="1h30–2 h"
   stat1_note="Tempo no sítio; não inclui o deslocamento desde Aswan"
   stat2_label="Esforço físico"
@@ -1246,7 +1246,7 @@ avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições.
   intro=attraction_5_intro
   essential=attraction_5_essential
   stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/clock-3.svg"
+  stat1_icon="/assets/icons/stopwatch.svg"
   stat1_value="2–3 h"
   stat1_note="Visita ao complexo"
   stat2_label="Esforço físico"
@@ -1314,7 +1314,7 @@ pátios, colunatas, relevos e iluminação noturna, quando disponível.
   intro=attraction_6_intro
   essential=attraction_6_essential
   stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/clock-3.svg"
+  stat1_icon="/assets/icons/stopwatch.svg"
   stat1_value="1–2 h"
   stat1_note="Visita ao templo; operação noturna depende do dia"
   stat2_label="Esforço físico"
@@ -1378,7 +1378,7 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
   intro=attraction_7_intro
   essential=attraction_7_essential
   stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/clock-3.svg"
+  stat1_icon="/assets/icons/stopwatch.svg"
   stat1_value="4–5 h"
   stat1_note="Visita aos sítios; transfers podem ampliar para dia inteiro"
   stat2_label="Esforço físico"
@@ -1464,7 +1464,7 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
   fact1_icon="/assets/icons/utensils.svg"
   fact1_label="Perfil"
   fact1_value="Ensopado e prato de arroz/pão"
-  fact2_icon="/assets/icons/clock.svg"
+  fact2_icon="/assets/icons/meal.svg"
   fact2_label="Quando comer"
   fact2_value="Refeição principal"
   fact3_icon="/assets/icons/map-pin.svg"
@@ -1489,7 +1489,7 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
   fact1_icon="/assets/icons/utensils.svg"
   fact1_label="Perfil"
   fact1_value="Pombo recheado"
-  fact2_icon="/assets/icons/clock.svg"
+  fact2_icon="/assets/icons/meal.svg"
   fact2_label="Quando comer"
   fact2_value="Refeição principal · ocasião especial"
   fact3_icon="/assets/icons/map-pin.svg"
