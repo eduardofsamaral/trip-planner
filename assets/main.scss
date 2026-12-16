@@ -926,6 +926,14 @@ img { border-radius: 12px; }
 }
 
 
+/* Linha secundária para títulos de seções transversais dos roteiros. */
+.trip-section-subtitle {
+  margin: -.35rem 0 1.45rem;
+  color: var(--atlas-muted, #68736e);
+  font-size: .94rem;
+  line-height: 1.5;
+}
+
 /* Hierarquia visual das seções locais das cidades-base.
    Os capítulos são agrupados em .trip-city-section; cobrir tanto
    títulos fora dos agrupamentos quanto os filhos diretos das seções. */
