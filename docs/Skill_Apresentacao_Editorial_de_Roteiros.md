@@ -989,4 +989,8 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 - A severidade é semântica: não classificar todo trade-off como risco. Conteúdo importante permanece visível, não apenas dentro de `details`.
 
 
-- **5.29 — 16/12/2026:** criado e aprovado `meal-time.svg` para momento/tipo de refeição; `clock.svg` permanece exclusivo para funcionamento. Atualizados o contrato semântico e os chips do piloto Egito, sem alterar a estrutura visual do `food-card`.
+### 5.38 — 16/12/2026: ícone próprio para momento de consumo
+
+- `meal-time.svg` identifica o momento/tipo de refeição, com relógio circular e talheres integrados.
+- `clock.svg` permanece exclusivo para funcionamento; `utensils.svg` identifica perfil/especialidade culinária.
+- Aplicado aos chips de momento/experiência de consumo do Egito, mantendo o layout próprio do `food-card`.
