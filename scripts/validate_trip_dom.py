@@ -241,6 +241,23 @@ def validate(path):
                     if not any(node.tag == "h6" for node in descendants(detail)):
                         raise ValueError(f"{card_class}: section de detalhamento precisa de heading H6")
 
+            if card_class == "food-card":
+                photos = [
+                    node for node in descendants(card, "figure")
+                    if has_class(node, "food-card__photo")
+                ]
+                if len(photos) != 1:
+                    raise ValueError("food-card: esperado exatamente um espaço de imagem ou fallback")
+                photo = photos[0]
+                images = descendants(photo, "img")
+                if len(images) != 1 or not images[0].attrs.get("src"):
+                    raise ValueError("food-card: imagem ou fallback sem src")
+                if has_class(photo, "food-card__photo--fallback"):
+                    if photo.attrs.get("aria-hidden") != "true" or images[0].attrs.get("alt") != "":
+                        raise ValueError("food-card: fallback deve ser decorativo e oculto de leitores de tela")
+                    if not images[0].attrs["src"].endswith("/assets/images/food-placeholder.svg"):
+                        raise ValueError("food-card: caminho do fallback inesperado")
+
 
     # Toda section deve ter título próprio ou nome acessível; section sem
     # heading só para estilização é substituída por contêiner neutro.

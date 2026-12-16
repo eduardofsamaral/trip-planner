@@ -5,6 +5,10 @@
         <figure class="food-card__photo">
           <img src="{{ include.image | escape }}" alt="{{ include.image_alt | default: include.title | escape }}" loading="lazy">
         </figure>
+      {% else %}
+        <figure class="food-card__photo food-card__photo--fallback" aria-hidden="true">
+          <img src="{{ '/assets/images/food-placeholder.svg' | relative_url }}" alt="" loading="lazy">
+        </figure>
       {% endif %}
       <div class="food-card__dish-summary">
         <header class="food-card__header">
