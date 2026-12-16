@@ -13,6 +13,17 @@ editorial_summary: >-
   Das pirâmides de Gizé aos templos de Aswan e Luxor, uma jornada pela história do Egito Antigo. A rota segue Cairo/Gizé → Aswan → Luxor, com Abu Simbel como excursão opcional desde Aswan.
 status_label: "Em pesquisa · roteiro em revisão"
 budget_note: "Estimativa de R$ 37.200–54.000 para duas pessoas, com excursão compartilhada a Abu Simbel desde Aswan; provisão, não cotação."
+visa_status:
+  requirement: "Visto exigido para brasileiros"
+  modality: "e-Visa turístico · entrada única"
+  status: "Disponível para solicitação · não solicitado"
+  cost: "US$ 30 por pessoa"
+  validity: "Passaporte válido por pelo menos 6 meses a partir da chegada"
+  documents: "Passaporte, e-Visa emitido e impresso, itinerário e dados da hospedagem"
+  source_label: "Portal oficial Egypt e-Visa · FAQ"
+  source_url: "https://www.visa2egypt.gov.eg/eVisa/FAQ"
+  checked_at: "15/12/2026"
+  reconfirmation: "Reconfirmar elegibilidade, tarifa, documentos e prazo no portal oficial antes de solicitar e antes do embarque."
 facts:
   - label: "Duração total"
     value: "16 dias"
