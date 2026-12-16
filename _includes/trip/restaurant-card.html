@@ -1,9 +1,12 @@
 {%- assign heading_level = include.heading_level | default: 5 -%}
 <article class="restaurant-card restaurant-card--compact" aria-label="{{ include.title | escape }}">
   <header class="restaurant-card__header">
-    <div>
-      {% if include.eyebrow %}<p class="restaurant-card__eyebrow">{{ include.eyebrow | escape }}</p>{% endif %}
-      <h{{ heading_level }} class="restaurant-card__title">{{ include.title | escape }}</h{{ heading_level }}>
+    <div class="restaurant-card__identity">
+      <span class="restaurant-card__icon" aria-hidden="true"><img src="{{ '/assets/icons/utensils.svg' | relative_url }}" alt=""></span>
+      <div class="restaurant-card__identity-copy">
+        <h{{ heading_level }} class="restaurant-card__title">{{ include.title | escape }}</h{{ heading_level }}>
+        {% if include.eyebrow %}<p class="restaurant-card__area">{{ include.eyebrow | escape }}</p>{% endif %}
+      </div>
     </div>
     {% if include.tag %}<span class="restaurant-card__tag{% if include.tag_style == 'status' %} restaurant-card__tag--status{% elsif include.tag_style == 'evidence' %} restaurant-card__tag--evidence{% elsif include.tag_style == 'priority' %} restaurant-card__tag--{{ include.priority | default: 'must-see' }}{% endif %}">{{ include.tag | escape }}</span>{% endif %}
   </header>
