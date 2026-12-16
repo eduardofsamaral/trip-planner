@@ -452,6 +452,9 @@ A tabela é uma arquitetura de referência, não uma autorização para criar to
 Bairros e hospedagens são decisões relacionadas, mas pertencem a níveis diferentes. A apresentação deve separar a recomendação territorial da avaliação de propriedades; um hotel não determina sozinho qual bairro é mais adequado.
 
 **Regiões e bairros — componente `trip/region-card.html`**
+- O card pode receber uma fotografia contextual opcional (`image`, `image_alt`, `image_credit`). Priorizar paisagem urbana, rua, praça ou vista que ajude a reconhecer o caráter da região; não usar imagem de atração isolada como substituto do bairro.
+- A imagem deve ter origem, autoria e licença verificáveis, crédito com link para a página da fonte e texto alternativo descritivo. Sem imagem adequada ou licença clara, omitir o campo; não usar imagem genérica.
+- A fotografia é complementar: não substitui nome, classificação, acesso, conveniência cotidiana nem compromissos. Manter uma única imagem por card, em proporção horizontal e apresentação responsiva.
 - Apresentar primeiro uma região recomendada, quando houver evidência suficiente, e depois alternativas realmente distintas.
 - Cada região deve ter nome, classificação textual, acesso/posição no roteiro, conveniência cotidiana e compromissos/cuidados. Omitir campos sem evidência.
 - Usar iconografia funcional e acompanhada de rótulos textuais: localização, transporte, caminhabilidade/conveniência e compromissos. Ícones nunca substituem texto nem são o único indicador de estado.
