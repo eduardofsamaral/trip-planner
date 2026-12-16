@@ -5,9 +5,9 @@ def test_stay_card_matches_compact_restaurant_layout():
     template = Path("_includes/trip/stay-card.html").read_text(encoding="utf-8")
     styles = Path("assets/main.scss").read_text(encoding="utf-8")
     indicator = Path("_includes/trip/indicator.html").read_text(encoding="utf-8")
-    fallback = Path("assets/images/hotel-placeholder.svg").read_text(encoding="utf-8")
+    fallback = Path("assets/images/hotel-placeholder.webp")
 
-    assert "hotel-placeholder.svg" in template
+    assert "hotel-placeholder.webp" in template
     assert 'alt="" aria-hidden="true" loading="lazy"' in template
     assert 'class="stay-card__icon"' not in template
     assert template.index('class="stay-card__fit"') < template.index('class="stay-card__indicators"')
@@ -19,12 +19,10 @@ def test_stay_card_matches_compact_restaurant_layout():
     assert 'include.variant == "chip"' in indicator
     assert 'class="atlas-indicator atlas-indicator--chip"' in indicator
 
-    # O fallback representa o interior de um quarto, não a fachada do edifício.
-    assert 'viewBox="0 0 800 480"' in fallback
-    for element in ('id="headboard"', 'id="bed"', 'id="pillows"', 'id="nightstand"', 'id="lamp"'):
-        assert element in fallback
-    assert "hotel-placeholder.webp" not in fallback
-    assert "<text" not in fallback
+    # O fallback aprovado é uma imagem WebP, não uma ilustração SVG.
+    assert fallback.is_file()
+    assert fallback.stat().st_size > 0
+    assert "hotel-placeholder.svg" not in template
 
 
 def test_stay_card_preserves_optional_evidence_and_source_fields():

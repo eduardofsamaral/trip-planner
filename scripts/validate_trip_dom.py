@@ -376,17 +376,11 @@ def validate(path):
         if has_class(photos[0], "stay-card__photo--fallback"):
             if images[0].attrs.get("aria-hidden") != "true" or images[0].attrs.get("alt") != "":
                 raise ValueError("stay-card: fallback deve ser decorativo e oculto de leitores de tela")
-            if not images[0].attrs["src"].endswith("/assets/images/hotel-placeholder.svg"):
+            if not images[0].attrs["src"].endswith("/assets/images/hotel-placeholder.webp"):
                 raise ValueError("stay-card: caminho do fallback inesperado")
-            fallback_file = ROOT / "assets" / "images" / "hotel-placeholder.svg"
-            if not fallback_file.is_file():
-                raise ValueError("stay-card: arquivo SVG de fallback ausente")
-            fallback_svg = fallback_file.read_text(encoding="utf-8")
-            for element in ('id="headboard"', 'id="bed"', 'id="pillows"', 'id="nightstand"', 'id="lamp"'):
-                if element not in fallback_svg:
-                    raise ValueError(f"stay-card: ilustração de quarto sem elemento {element}")
-            if 'id="facade"' in fallback_svg or "<text" in fallback_svg:
-                raise ValueError("stay-card: fallback deve ser uma ilustração simples do interior de um quarto")
+            fallback_file = ROOT / "assets" / "images" / "hotel-placeholder.webp"
+            if not fallback_file.is_file() or fallback_file.stat().st_size == 0:
+                raise ValueError("stay-card: imagem WebP de fallback ausente ou vazia")
 
         icons = [
             node for node in descendants(card)

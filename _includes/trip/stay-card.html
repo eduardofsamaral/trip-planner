@@ -18,7 +18,7 @@
         {%- if stay.image_credit_html -%}<figcaption>{{ stay.image_credit_html }}</figcaption>
         {%- elsif stay.image_credit -%}<figcaption>{{ stay.image_credit | escape }}</figcaption>{%- endif -%}
       {%- else -%}
-        <img src="{{ '/assets/images/hotel-placeholder.svg' | relative_url }}" alt="" aria-hidden="true" loading="lazy">
+        <img src="{{ '/assets/images/hotel-placeholder.webp' | relative_url }}" alt="" aria-hidden="true" loading="lazy">
       {%- endif -%}
     </figure>
     <div class="stay-card__top-content">
