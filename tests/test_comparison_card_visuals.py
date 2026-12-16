@@ -14,7 +14,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
     def test_region_tradeoffs_have_graduated_semantic_levels(self):
         self.assertIn('region.tradeoff_level | default: "commitment"', REGION)
         self.assertIn('region.tradeoff_label | default: "Compromissos da região"', REGION)
-        self.assertIn('region-card__caution--{{ tradeoff_level', REGION)
+        self.assertIn('atlas-caution atlas-caution--{{ tradeoff_level', REGION)
         self.assertIn(".region-card__caution--caution", SCSS)
         self.assertIn(".region-card__caution--critical", SCSS)
 
@@ -31,7 +31,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn("stay.price", STAY)
         self.assertIn("stay.privacy", STAY)
         self.assertIn("stay.conditions", STAY)
-        self.assertIn('class="stay-card__caution"', STAY)
+        self.assertIn('atlas-caution atlas-caution--warning stay-card__caution', STAY)
         self.assertIn('class="stay-card__details"', STAY)
 
     def test_restaurant_image_is_larger_but_remains_column_limited(self):
