@@ -42,13 +42,13 @@ class ComparisonCardVisualTests(unittest.TestCase):
 
 
     def test_all_stay_cards_render_three_neutral_indicators(self):
-        self.assertIn('stay.price_indicator | default: "Sem total confirmado"', STAY)
-        self.assertIn('stay.location_indicator | default: stay.area', STAY)
-        self.assertIn('stay.room_indicator | default: "Categoria a confirmar"', STAY)
-        self.assertIn('grid-template-columns: repeat(3, minmax(0, 1fr))', SCSS)
-        self.assertIn('background: transparent', SCSS)
-        self.assertIn('grid-template-columns: 1.15rem minmax(0, 1fr)', SCSS)
-        self.assertIn('experience-card__stat-icon', (ROOT / "_includes" / "trip" / "experience-card.html").read_text(encoding="utf-8"))
+        self.assertIn('stay_price_value = stay.price_indicator | default: "Sem total confirmado"', STAY)
+        self.assertIn('stay_location_value = stay.location_indicator | default: stay.area', STAY)
+        self.assertIn('stay_room_value = stay.room_indicator | default: "Categoria a confirmar"', STAY)
+        self.assertEqual(STAY.count('include trip/indicator.html'), 3)
+        self.assertIn('background: var(--atlas-card)', SCSS)
+        self.assertIn('grid-template-columns: minmax(0, 1fr) 1.15rem', SCSS)
+        self.assertIn('atlas-indicator__icon', (ROOT / "_includes" / "trip" / "indicator.html").read_text(encoding="utf-8"))
 
     def test_stay_subsections_keep_essential_information_visible_and_formatted(self):
         self.assertIn('class="stay-card__fact"', STAY)
