@@ -1,5 +1,15 @@
 {%- assign indicator_label = include.label | default: "Informação" -%}
 {%- assign indicator_value = include.value | default: "Não informado" -%}
+{%- if include.variant == "chip" -%}
+<div class="atlas-indicator atlas-indicator--chip" role="group" aria-label="{{ indicator_label | escape }}: {{ indicator_value | escape }}{% if include.note %}. {{ include.note | escape }}{% endif %}">
+  {% if include.icon %}<img class="atlas-indicator__icon" src="{{ include.icon | relative_url }}" alt="" aria-hidden="true" loading="lazy">{% endif %}
+  <div class="atlas-indicator__content">
+    <span class="atlas-indicator__label">{{ indicator_label | escape }}</span>
+    <strong class="atlas-indicator__value">{{ indicator_value | escape }}</strong>
+    {% if include.note %}<small class="atlas-indicator__note">{{ include.note | escape }}</small>{% endif %}
+  </div>
+</div>
+{%- else -%}
 <div class="atlas-indicator{% if include.variant == 'compact' %} atlas-indicator--compact{% endif %}" role="group" aria-label="{{ indicator_label | escape }}: {{ indicator_value | escape }}{% if include.note %}. {{ include.note | escape }}{% endif %}">
   <div class="atlas-indicator__content">
     <span class="atlas-indicator__label">{{ indicator_label | escape }}</span>
@@ -8,3 +18,4 @@
   </div>
   {% if include.icon %}<img class="atlas-indicator__icon" src="{{ include.icon | relative_url }}" alt="" aria-hidden="true" loading="lazy">{% endif %}
 </div>
+{%- endif -%}
