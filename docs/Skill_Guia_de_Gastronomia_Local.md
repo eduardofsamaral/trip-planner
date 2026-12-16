@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.10  
+**Versão:** 3.14  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -223,14 +223,14 @@ A ficha deve permanecer compacta e visualmente subordinada às fichas de atraç�
 
 Usar o include independente `trip/restaurant-card.html`. Não passar `type` nem reutilizar a lógica condicional de `trip/food-card.html`; cada componente possui estrutura e parâmetros próprios.
 
-- **Cabeçalho:** nome do estabelecimento, eyebrow com especialidade/área e etiqueta de evidência. Não confundir evidência de oferta com prioridade editorial ou estado operacional.
-- **Imagem horizontal:** usar proporção aproximada de 13:8, com área de referência de **260 × 160 px em desktop** (coluna de 220–260 px), sem ampliar a foto a ponto de competir com o nome e a descrição. A descrição fica alinhada pelo topo à direita, sem centralização vertical nem grandes áreas vazias. Em telas estreitas, a imagem ocupa a largura disponível com altura de referência de **180 px**, mantendo corte proporcional com `object-fit: cover`.
+- **Cabeçalho:** seguir a hierarquia dos cards de hospedagem: ícone funcional à esquerda, nome do estabelecimento em tipografia sem serifa, área/localização em linha secundária e etiqueta de evidência/estado à direita. Não usar eyebrow acima do nome. Não confundir evidência de oferta com prioridade editorial ou estado operacional.
+- **Imagem horizontal:** usar proporção 13:8, com referência de **400 × 246 px em desktop**. A descrição fica alinhada pelo topo à direita. Sem fotografia, usar `assets/images/restaurant-placeholder.webp`, ilustração minimalista e discreta, de baixo contraste, sem sugerir identidade ou oferta real. Em telas estreitas (até 680 px), empilhar imagem e descrição; a imagem ocupa 100% da largura disponível, limitada a 400 px, mantendo 13:8 (altura automática, sem distorção).
 - **Crédito:** apresentar o crédito em bloco próprio abaixo da composição de imagem e descrição, alinhado à esquerda e usando a largura disponível do card; não o limitar à largura da fotografia.
-- **Indicadores decisórios (quatro, nesta ordem):** especialidade/menu; localização; funcionamento; faixa de preço. Omitir somente o indicador sem informação sustentada, sem preencher lacunas por suposição. A grade deve comportar quatro colunas em telas largas e reduzir progressivamente para duas e uma em telas estreitas, sem rolagem horizontal.
+- **Fatos compactos (até três, nesta ordem):** especialidade/menu; localização; faixa de preço. Omitir somente o fato sem informação sustentada. Funcionamento não é chip: apresentar como linha operacional nos detalhes ou alerta externo quando afetar a decisão. Os chips quebram em múltiplas linhas sem rolagem horizontal.
 - **Localização:** no indicador, informar bairro/região e conveniência em relação ao roteiro, não repetir o endereço postal. O endereço completo, telefone, canais oficiais e link de navegação ficam na subseção “Endereço e contato”.
 - **Funcionamento:** informar dias e horários de operação quando publicados. Em caso de divergência ou falta de confirmação, usar “Horário divergente”, “Não confirmado” ou “Não encontrado”; não inventar horários nem esconder alertas que afetem a decisão de visita.
 - **Faixa de preço:** apresentar classificação comparável, sem exigir preço exato: econômico (um cifrão), moderado (dois), elevado (três) e premium (quatro). Aplicar escala relativa ao mercado local e de modo consistente entre os estabelecimentos comparados. Exigir evidência suficiente em cardápios, preços publicados ou fontes confiáveis; não inferir a faixa a partir de um único prato. Quando não houver base, usar “Não identificado”. Valores específicos, moeda, base de comparação, data e fonte, quando disponíveis, permanecem nos detalhes.
-- **Tratamento visual dos indicadores:** reutilizar `trip/indicator.html`, com rótulo, valor e nota auxiliar na coluna textual à esquerda; ícone funcional de 24 × 24 px à direita, alinhado ao topo. Usar fundo `--atlas-card`, borda `--atlas-line`, raio `--atlas-radius-lg` e tipografia `--atlas-font-body`. Fatos compactos podem usar `variant="compact"`, que reduz apenas a densidade. Chips decorativos de metadados permanecem elementos distintos e não devem ser convertidos em indicadores.
+- **Tratamento visual dos indicadores:** após a descrição (e eventual crédito da imagem), apresentar os fatos em chips compactos no mesmo padrão dos pratos: ícone funcional de 16 × 16 px à esquerda, texto em linha, cápsula com fundo `--atlas-soft` e borda `--atlas-line`. Manter rótulo acessível por `aria-label` e `title`; não reutilizar `trip/indicator.html`. A ordem é especialidade/menu, localização e faixa de preço geral. Funcionamento continua como linha operacional nos detalhes ou alerta externo.
 - **Toggle único:** reunir detalhes de menu, preços, horários, pagamento, reservas, acessibilidade, endereço complementar e fontes em um único `<details>` inicialmente fechado, com o resumo “Menu e informações práticas”. Não criar toggles independentes para cada tópico.
 - **Alertas:** estado operacional incerto, restrições importantes e ressalvas que afetem a decisão de visitar permanecem visíveis fora do toggle, em indicador ou aviso próprio. Não esconder exclusivamente nos detalhes.
 - **Conteúdo:** preservar as distinções entre menu oficial confirmado, oferta indicada por fontes secundárias e especialidade associada. Indicar moeda, data e natureza do preço; não tratar agregadores como menu oficial. A classificação de faixa de preço deve ser rastreável às evidências e comparável dentro do mercado local.
@@ -338,10 +338,11 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 - **3.8 — 16/12/2026:** definidos quatro indicadores decisórios de restaurantes — especialidade/menu, localização, funcionamento e faixa de preço — com endereço completo separado da localização resumida e classificação de preço baseada em evidências.
 - **3.9 — 16/12/2026:** definido fallback ilustrado para cards de pratos sem fotografia, preservando a composição quadrada, a paleta suave e a semântica decorativa.
 - **3.10 — 16/12/2026:** consolidado o contrato editorial de restaurantes: especialidade/menu, localização e faixa de preço fundamentada como indicadores; funcionamento em linha operacional; preços de pratos separados da faixa geral; links oficiais identificados separadamente de terceiros. Removido o bloco introdutório legado da versão 2.9.
+- **3.11 — 16/12/2026:** fallback ilustrado minimalista, discreto e de baixo contraste, proporção 13:8 e largura máxima de 400 px; chips informativos após a descrição, alinhados ao padrão compacto dos pratos, sem compartilhar estrutura HTML.
 
 
 ### Indicadores e chips gastronômicos — contratos visuais vigentes
-**Restaurantes:** os indicadores informativos dos cards de restaurantes usam `trip/indicator.html`: texto à esquerda, ícone à direita, nota abaixo do valor, fundo `--atlas-card`, borda `--atlas-line` e raio `--atlas-radius-lg`. A sequência editorial é: especialidade/menu, localização resumida e faixa de preço geral. Omitir a faixa quando não houver base comparável; não inferi-la a partir de um prato isolado. Funcionamento não integra a grade: apresentar como linha operacional curta nos detalhes ou alerta externo quando afetar a decisão de visita. Preço de prato/tamanho/menu deve permanecer separado da faixa geral do estabelecimento.
+**Restaurantes:** após a descrição e o crédito, os fatos decisórios usam chips compactos no padrão dos pratos: ícone de 16 × 16 px à esquerda, texto em linha, cápsula com fundo `--atlas-soft` e borda `--atlas-line`. Ordem: especialidade/menu, localização resumida e faixa de preço geral. Omitir a faixa quando não houver base comparável; não inferi-la a partir de um prato isolado. Preço de prato/tamanho/menu deve permanecer separado da faixa geral do estabelecimento.
 
 **Pratos e bebidas:** os fatos curtos dos cards de pratos permanecem chips decorativos, não indicadores decisórios. Preservar o padrão aprovado da imagem: ícone de 16 × 16 px à esquerda, texto em linha, cápsula com fundo `--atlas-soft` e borda suave. Usar até três chips, apenas para fatos úteis e fundamentados (por exemplo, momento de consumo, categoria culinária ou característica marcante). Não usar `trip/indicator.html`, não deslocar o ícone para a direita e não aplicar o fundo `--atlas-card` nesses chips.
 
@@ -351,3 +352,7 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 ### Avisos gastronômicos
 - Alertas alimentares, alergênicos e restrições devem usar o painel compartilhado `.atlas-caution atlas-caution--warning`, com fundo preenchido e rótulo acima do conteúdo.
 - Os chips decorativos de pratos e bebidas permanecem inalterados: ícone à esquerda, cápsula e fundo `--atlas-soft`. Não aplicar o painel de atenção aos chips.
+
+
+- **3.13 — 16/12/2026:** cabeçalho dos restaurantes alinhado à hierarquia de hospedagem; fallback minimalista e discreto com proporção 13:8.
+- **3.14 — 16/12/2026:** asset WebP de fallback ilustrado, leve e de baixo contraste, confirmado no repositório; dimensionamento máximo de 400 px e proporção 13:8.
