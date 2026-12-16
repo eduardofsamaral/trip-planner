@@ -64,11 +64,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn('CC BY-SA 4.0', (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
 
 
-if __name__ == "__main__":
-    unittest.main()
 
-
-    def test_indicators_keep_pill_surfaces_and_functional_sans_typography(self):
         for selector in (
             ".restaurant-card--compact .restaurant-card__fact",
             ".stay-card__indicator",
@@ -91,3 +87,8 @@ if __name__ == "__main__":
             r"\.stay-card__indicator strong\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)",
         )
         self.assertNotIn("font-family: var(--atlas-font-display); font-size: .95rem", SCSS)
+        self.assertRegex(SCSS, r"\.experience-card__stat small\s*\{[^}]*grid-column:\s*2")
+
+
+if __name__ == "__main__":
+    unittest.main()
