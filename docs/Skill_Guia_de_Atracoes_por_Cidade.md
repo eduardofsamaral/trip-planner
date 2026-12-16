@@ -6,7 +6,7 @@ permalink: /metodo/atracoes/
 
 # Skill — Guia de Atrações por Cidade
 
-**Versão:** 2.3  
+**Versão:** 2.4  
 **Finalidade:** pesquisar, selecionar, classificar e documentar atrações culturais, históricas, arquitetônicas, naturais e de lazer de qualquer cidade, com informação prática verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma Skill de planejamento de viagens. Não pressupõe que exista uma viagem, roteiro ou reserva.
@@ -317,3 +317,17 @@ Descrever acessibilidade com precisão: acessibilidade do edifício não garante
 - **1.2 — 14/12/2026:** estabelecido padrão visual obrigatório dos cards de atração, com fotografia antes da descrição integral, quatro indicadores com ícones contextuais de 24 px e detalhamento em cards de largura total em coluna única; incluídos fallbacks explícitos para esforço, sazonalidade e tarifa não confirmados.
 
 **Uso:** informe a cidade e, se desejar, o país, o recorte geográfico ou os interesses prioritários. A Skill pode ser utilizada sem qualquer planejamento de viagem associado.
+
+## 16. Ordem dos indicadores e links oficiais
+
+Na ficha visual da atração, ordenar os indicadores disponíveis nesta sequência: **Duração estimada → Funcionamento → Quando visitar → Ingresso/custo → Esforço físico**. Omitir os indicadores sem dado confiável; não preencher lacunas com estimativas não identificadas.
+
+Manter a distinção entre:
+- **Duração estimada:** tempo de visita, com escopo explicitado quando necessário.
+- **Funcionamento:** dias e horários de abertura, incluindo exceções relevantes.
+- **Quando visitar:** sazonalidade, clima, luz, eventos ou janela recomendada; não repetir o horário de abertura.
+- **Ingresso/custo:** preço e condições, moeda e data da consulta; diferenciar tarifa publicada de valor a reconfirmar.
+- **Esforço físico:** caminhada, escadas, terreno e exigência física quando isso afetar a decisão.
+
+Quando disponíveis, incluir links diretos e rotulados para o **site oficial**, a página oficial de visitação e a página oficial de ingressos. Não inferir que um portal é oficial pelo nome ou aparência; validar a relação com o gestor/operador. Agregadores e revendedores devem ser rotulados como terceiros. Um link não confirma disponibilidade, compra ou reserva.
+

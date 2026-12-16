@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 2.3  
+**Versão:** 2.4  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -321,3 +321,19 @@ O padrão compartilhado de indicadores e títulos de detalhamento aplica-se igua
 - A tag deve permanecer secundária ao nome do restaurante, no canto superior direito do cabeçalho. Não competir com título, fotografia ou indicadores.
 - A redação deve refletir a evidência disponível. “Oferta associada” e “Culinária indicada” não significam que o menu atual foi confirmado; essa ressalva permanece detalhada no corpo da ficha.
 - Aplicar a regra de forma consistente em todos os estabelecimentos, sem alterar conteúdo factual, fontes ou estado de confirmação do menu.
+
+## 16. Contrato editorial compacto para pratos e restaurantes
+
+### Pratos e bebidas
+- Apresentar pratos e bebidas em fichas compactas, com imagem menor que a das atrações, descrição objetiva e poucos indicadores.
+- Ordem dos indicadores: **Perfil/tipo → Momento de consumo → Relação com destino/região**.
+- Detalhes priorizam ingredientes/preparo, modo tradicional de consumo e onde experimentar. Não repetir a ficha do restaurante como se fosse parte do prato.
+- Alergênicos, contaminação cruzada e incertezas relevantes permanecem explícitos.
+
+### Restaurantes
+- Tratar o restaurante como estabelecimento, com ficha própria e hierarquia mais compacta que a atração e distinta da ficha de prato.
+- Ordem dos fatos principais: **Especialidade/menu → Localização → Faixa de preço**, quando sustentados. Horário, pagamento, reserva e alertas ficam em linha ou bloco prático secundário.
+- Diferenciar faixa de preço geral do estabelecimento e preço de prato específico. Registrar moeda, base de comparação (por pessoa, prato ou refeição), data e fonte. Não inferir faixa geral a partir de um único preço.
+- Consolidar blocos redundantes de “Oferta e menu” e “Antes de ir” em “Menu e informações práticas”, mantendo divergências de horário, preço, pagamento ou oferta que possam alterar a visita.
+- Priorizar link do site oficial, menu oficial e reserva oficial, cada um rotulado separadamente. Se não houver fonte oficial, dizer isso; canais de terceiros devem ser identificados como terceiros. Links não confirmam disponibilidade ou reserva.
+
