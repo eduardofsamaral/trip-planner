@@ -30,9 +30,9 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn('class="stay-card__details"', STAY)
 
     def test_restaurant_image_is_larger_but_remains_column_limited(self):
-        self.assertIn("minmax(260px, 300px)", SCSS)
-        self.assertIn("height: 185px", SCSS)
-        self.assertIn("@media (max-width: 720px)", SCSS)
+        self.assertIn("grid-template-columns: 260px minmax(0, 1fr)", SCSS)
+        self.assertIn("aspect-ratio: 13 / 8", SCSS)
+        self.assertIn("@media (max-width: 680px)", SCSS)
 
     def test_all_stay_cards_render_three_shared_indicators(self):
         self.assertIn('stay_price_value = stay.price_indicator | default: "Sem total confirmado"', STAY)
@@ -62,9 +62,12 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn("footsteps.svg", (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
 
     def test_all_card_types_use_the_shared_indicator_include(self):
-        for filename in ("experience-card.html", "restaurant-card.html", "stay-card.html"):
+        for filename in ("experience-card.html", "stay-card.html"):
             content = (ROOT / "_includes" / "trip" / filename).read_text(encoding="utf-8")
             self.assertIn("include trip/indicator.html", content, filename)
+        restaurant = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
+        self.assertIn("restaurant-card__chip", restaurant)
+        self.assertNotIn("include trip/indicator.html", restaurant)
 
     def test_shared_indicator_has_accessible_content_and_optional_icon(self):
         self.assertIn('role="group"', INDICATOR)
