@@ -1699,7 +1699,9 @@ Classificação aplicada apenas às atrações deste roteiro: **A** — transpor
 
 <!-- PUBLIC:START -->
 
-## Planejamento transversal — calendário, mapas e transportes
+## Planejamento da viagem
+
+<p class="trip-section-subtitle">Calendário, mapas e transportes</p>
 
 ### 12. Roteiro diário de referência
 
@@ -2021,7 +2023,9 @@ A comparação financeira abaixo ainda reproduz a modelagem anterior de março�
 
 <!-- PUBLIC:START -->
 
-## Preparação e controle
+## Preparação e informações práticas
+
+<p class="trip-section-subtitle">Documentos, segurança, custos e contatos de emergência</p>
 
 ### 16. Documentos, vistos e regras de entrada
 
@@ -2143,6 +2147,7 @@ Pendências e decisões: a consolidar. Sugestões e alternativas não constituem
 
 #### Histórico de alterações
 
+- **16/12/2026 — padronização dos títulos das seções transversais:** renomeadas “Planejamento transversal — calendário, mapas e transportes” e “Preparação e controle” para “Planejamento da viagem” e “Preparação e informações práticas”; adicionadas linhas secundárias explicativas com estilo discreto, preservando a hierarquia principal e todo o conteúdo subordinado.
 - **15/12/2026 — limpeza de redundância editorial:** removidos os cabeçalhos vazios “Planejamento transversal e execução” e “Preparação, controle e referências”; mantidos os títulos dos blocos C e D e todo o conteúdo subordinado, sem alteração do roteiro ou dos dados da viagem.
 - **15/12/2026 — correção do teto e distinção territorial:** elevado o limite de hospedagem para US$ 200/noite por quarto para duas pessoas, incluindo impostos e taxas, com teto agregado de US$ 2.600 para 13 noites. Formalizado que bairros adequados continuam na análise mesmo quando as propriedades encontradas excedem o teto; hotéis acima do limite permanecem apenas como referências, não como opções elegíveis.
 - **15/12/2026 — reorganização editorial da seção de hospedagem:** estruturada cada cidade-base na sequência perfil/logística, bairros/regiões e propriedades candidatas; criada subseção final de comparação global, requisitos eliminatórios e reconciliação orçamentária. Preservados rota, 13 noites e estado não selecionado/não reservado.
