@@ -416,28 +416,6 @@ Com Cairo/Gizé e Luxor apenas, reservar aproximadamente 10–13 dias incluindo 
 
 **Recomendação territorial revisada: Downtown/Qasr el-Nil, no entorno caminhável de Tahrir e da estação Sadat.** Para os cinco dias iniciais, a concentração de alimentação, comércio, farmácias e transporte torna essa região o compromisso mais funcional para o conjunto do roteiro. Zamalek é a alternativa de conforto cotidiano; Garden City permanece condicional ao endereço e à oferta de serviços a pé.
 
-#### Transporte local
-
-<div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚕</span><div><h5>Cairo e Gizé</h5><span class="transport-card__subtitle">Deslocamentos urbanos e sítios arqueológicos</span></div></div>
-
-  <div class="transport-options" role="list" aria-label="Modalidades de transporte local no Cairo e em Gizé">
-    <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Metrô e caminhada em trechos adequados</strong></div>
-      <p>Úteis em deslocamentos urbanos compatíveis com a rede, a localização da hospedagem e as condições do dia. Não depender de caminhar entre atrações distantes.</p>
-    </article>
-    <article class="transport-option transport-option--preferred" role="listitem">
-      <div class="transport-option__top"><strong>Aplicativo, táxi identificado ou transfer</strong><span class="transport-option__tag">Mais prático para atrações afastadas</span></div>
-      <p>Usar para o Planalto de Gizé e o Grande Museu Egípcio. Confirmar portão de entrada, ponto de retorno, motorista e preço/forma de pagamento.</p>
-    </article>
-    <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Motorista/guia por período ou excursão</strong></div>
-      <p>Mais adequado para combinar Saqqara e Mênfis no mesmo percurso. Definir roteiro, duração, inclusões, preço e retorno antes da contratação; o transporte público combinado pode consumir muito tempo.</p>
-    </article>
-  </div>
-  <p class="transport-card__note">Antes de iniciar uma corrida, combinar o preço ou confirmar o uso do taxímetro. Evitar ofertas espontâneas de transporte ou guia. Não alugar carro para dirigir no Cairo.</p>
-</div>
-
 #### Atrações
 
 ##### Gizé e entorno
@@ -658,6 +636,84 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
   detail6_content=attraction_4_detail_6
 %}
 
+#### Bate-voltas e excursões desde Cairo/Gizé
+
+**Foco:** necrópole de Saqqara, complexo de Djoser, sítios funerários e vestígios da antiga capital de Mênfis.
+
+**Duração e acesso:** estimar 1h–1h30 por sentido, porta a porta desde uma hospedagem central, conforme trânsito e endereço. Reservar o dia inteiro. Motorista/guia ou excursão com roteiro e preço definidos é a opção mais eficiente; a combinação por transporte público tende a consumir muito tempo.
+
+**Integração ao roteiro:** já previsto no calendário-base como dia de excursão desde Cairo/Gizé. Confirmar sequência dos sítios, ingressos incluídos, tempo de espera, preço, cancelamento e retorno ao hotel. Dendera e Abydos pertencem à etapa de Luxor, não a esta base.
+
+{% capture attraction_3_caption %}
+Foto: Richard Mortel, Wikimedia Commons, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Step_Pyramid_of_Djoser,_ca._2700_BCE;_Saqqara.jpg">origem</a>.
+{% endcapture %}
+{% capture attraction_3_intro %}
+A pirâmide escalonada de Djoser, associada ao arquiteto Imhotep, marca etapa decisiva na evolução das construções monumentais em pedra. A necrópole reúne túmulos de diferentes períodos; Mênfis foi centro político e religioso fundamental.
+{% endcapture %}
+{% capture attraction_3_essential %}
+complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.
+{% endcapture %}
+{% capture attraction_3_detail_1 %}
+<p>Complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.</p>
+{% endcapture %}
+{% capture attraction_3_detail_2 %}
+<p><strong>Logística:</strong> excursão de dia inteiro desde Cairo; estimar 1h–1h30 por sentido porta a porta desde hotel central, mais 3–4 h de visita. O sítio é disperso; motorista/guia facilita a sequência e reduz espera sob o sol.</p>
+
+<p><strong>Estratégia:</strong> combinar Saqqara e Mênfis no mesmo dia com transporte reservado e sequência definida. Dahshur seria extensão adicional, não incluída nesta visita-base.</p>
+{% endcapture %}
+{% capture attraction_3_detail_3 %}
+<p>O bilhete all-inclusive de Saqqara aparece por EGP 1.400 para estrangeiro na tabela oficial consultada; inclui complexo de Djoser, várias tumbas e Museu Imhotep. Mênfis pode exigir bilhete separado; confirmar o escopo.</p>
+{% endcapture %}
+{% capture attraction_3_detail_4 %}
+<p>Os sítios são dispersos e expostos ao sol. Levar água, proteção solar e calçado firme; organizar transporte entre as áreas antes de sair do Cairo. O esforço e o tempo de deslocamento devem ser considerados em conjunto, não apenas a duração dentro dos monumentos.</p>
+{% endcapture %}
+{% capture attraction_3_detail_5 %}
+<p>Reservar um dia próprio desde Cairo/Gizé, como previsto no roteiro de referência. Não acrescentar Dahshur automaticamente: é uma extensão adicional e exigiria mais tempo e transporte.</p>
+{% endcapture %}
+{% capture attraction_3_detail_6 %}
+<p><strong>Saqqara:</strong> 08h–16h, diariamente, conforme o Ministério do Turismo e Antiguidades. A página oficial consultada não informa separadamente a última entrada. <strong>Mênfis/Mit Rahina:</strong> não foi localizada uma página oficial atual com horário específico verificável nesta consulta; confirmar com o operador ou autoridade local antes de definir a ordem do dia. Não presumir que os dois sítios tenham o mesmo horário. <a href="https://egymonuments.gov.eg/archaeological-sites/saqqara">Ministério — Saqqara</a> · <a href="https://egymonuments.gov.eg/en/world-heritage/memphis-and-its-necropolis/">Ministério — Memphis e sua necrópole</a>.</p>
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Saqqara e Mênfis"
+  priority="recommended"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Step_Pyramid_of_Djoser%2C_ca._2700_BCE%3B_Saqqara.jpg?width=960"
+  image_alt="Pirâmide escalonada de Djoser em Saqqara"
+  image_caption=attraction_3_caption
+  intro=attraction_3_intro
+  essential=attraction_3_essential
+  stat1_label="Duração estimada"
+  stat1_icon="/assets/icons/timer.svg"
+  stat1_value="Dia inteiro"
+  stat1_note="Inclui deslocamentos desde Cairo e visitas aos dois sítios"
+  stat2_label="Esforço físico"
+  stat2_icon="/assets/icons/footsteps.svg"
+  stat2_value="Exigente"
+  stat2_note="Sítios dispersos e exposição ao sol; motorista/guia facilita a sequência"
+  stat3_label="Ingresso"
+  stat3_icon="/assets/icons/ticket.svg"
+  stat3_value="EGP 1.400"
+  stat3_note="Bilhete all-inclusive de Saqqara; Mênfis pode exigir bilhete separado"
+  stat4_label="Funcionamento"
+  stat4_icon="/assets/icons/clock.svg"
+  stat4_value="Saqqara · diariamente 08h–16h"
+  stat4_note="Mênfis: horário específico não confirmado"
+  detail1_title="O que observar"
+  detail1_content=attraction_3_detail_1
+  detail2_title="Percurso e experiências"
+  detail2_content=attraction_3_detail_2
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=attraction_3_detail_3
+  detail4_title="Conforto e cuidados"
+  detail4_content=attraction_3_detail_4
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=attraction_3_detail_5
+  detail6_title="Horário de funcionamento"
+  detail6_content=attraction_3_detail_6
+%}
+
+</section>
+
 #### Gastronomia
 
 {% include trip/food-card.html
@@ -798,83 +854,27 @@ A síntese apresenta apenas propriedades com ação definida nesta etapa: cotaç
 
 ---
 
-#### Bate-voltas e excursões desde Cairo/Gizé
+#### Transporte local
 
-**Foco:** necrópole de Saqqara, complexo de Djoser, sítios funerários e vestígios da antiga capital de Mênfis.
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚕</span><div><h5>Cairo e Gizé</h5><span class="transport-card__subtitle">Deslocamentos urbanos e sítios arqueológicos</span></div></div>
 
-**Duração e acesso:** estimar 1h–1h30 por sentido, porta a porta desde uma hospedagem central, conforme trânsito e endereço. Reservar o dia inteiro. Motorista/guia ou excursão com roteiro e preço definidos é a opção mais eficiente; a combinação por transporte público tende a consumir muito tempo.
-
-**Integração ao roteiro:** já previsto no calendário-base como dia de excursão desde Cairo/Gizé. Confirmar sequência dos sítios, ingressos incluídos, tempo de espera, preço, cancelamento e retorno ao hotel. Dendera e Abydos pertencem à etapa de Luxor, não a esta base.
-
-{% capture attraction_3_caption %}
-Foto: Richard Mortel, Wikimedia Commons, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Step_Pyramid_of_Djoser,_ca._2700_BCE;_Saqqara.jpg">origem</a>.
-{% endcapture %}
-{% capture attraction_3_intro %}
-A pirâmide escalonada de Djoser, associada ao arquiteto Imhotep, marca etapa decisiva na evolução das construções monumentais em pedra. A necrópole reúne túmulos de diferentes períodos; Mênfis foi centro político e religioso fundamental.
-{% endcapture %}
-{% capture attraction_3_essential %}
-complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.
-{% endcapture %}
-{% capture attraction_3_detail_1 %}
-<p>Complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.</p>
-{% endcapture %}
-{% capture attraction_3_detail_2 %}
-<p><strong>Logística:</strong> excursão de dia inteiro desde Cairo; estimar 1h–1h30 por sentido porta a porta desde hotel central, mais 3–4 h de visita. O sítio é disperso; motorista/guia facilita a sequência e reduz espera sob o sol.</p>
-
-<p><strong>Estratégia:</strong> combinar Saqqara e Mênfis no mesmo dia com transporte reservado e sequência definida. Dahshur seria extensão adicional, não incluída nesta visita-base.</p>
-{% endcapture %}
-{% capture attraction_3_detail_3 %}
-<p>O bilhete all-inclusive de Saqqara aparece por EGP 1.400 para estrangeiro na tabela oficial consultada; inclui complexo de Djoser, várias tumbas e Museu Imhotep. Mênfis pode exigir bilhete separado; confirmar o escopo.</p>
-{% endcapture %}
-{% capture attraction_3_detail_4 %}
-<p>Os sítios são dispersos e expostos ao sol. Levar água, proteção solar e calçado firme; organizar transporte entre as áreas antes de sair do Cairo. O esforço e o tempo de deslocamento devem ser considerados em conjunto, não apenas a duração dentro dos monumentos.</p>
-{% endcapture %}
-{% capture attraction_3_detail_5 %}
-<p>Reservar um dia próprio desde Cairo/Gizé, como previsto no roteiro de referência. Não acrescentar Dahshur automaticamente: é uma extensão adicional e exigiria mais tempo e transporte.</p>
-{% endcapture %}
-{% capture attraction_3_detail_6 %}
-<p><strong>Saqqara:</strong> 08h–16h, diariamente, conforme o Ministério do Turismo e Antiguidades. A página oficial consultada não informa separadamente a última entrada. <strong>Mênfis/Mit Rahina:</strong> não foi localizada uma página oficial atual com horário específico verificável nesta consulta; confirmar com o operador ou autoridade local antes de definir a ordem do dia. Não presumir que os dois sítios tenham o mesmo horário. <a href="https://egymonuments.gov.eg/archaeological-sites/saqqara">Ministério — Saqqara</a> · <a href="https://egymonuments.gov.eg/en/world-heritage/memphis-and-its-necropolis/">Ministério — Memphis e sua necrópole</a>.</p>
-{% endcapture %}
-{% include trip/experience-card.html
-  heading_level="5"
-  title="Saqqara e Mênfis"
-  priority="recommended"
-  image="https://commons.wikimedia.org/wiki/Special:FilePath/Step_Pyramid_of_Djoser%2C_ca._2700_BCE%3B_Saqqara.jpg?width=960"
-  image_alt="Pirâmide escalonada de Djoser em Saqqara"
-  image_caption=attraction_3_caption
-  intro=attraction_3_intro
-  essential=attraction_3_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="Dia inteiro"
-  stat1_note="Inclui deslocamentos desde Cairo e visitas aos dois sítios"
-  stat2_label="Esforço físico"
-  stat2_icon="/assets/icons/footsteps.svg"
-  stat2_value="Exigente"
-  stat2_note="Sítios dispersos e exposição ao sol; motorista/guia facilita a sequência"
-  stat3_label="Ingresso"
-  stat3_icon="/assets/icons/ticket.svg"
-  stat3_value="EGP 1.400"
-  stat3_note="Bilhete all-inclusive de Saqqara; Mênfis pode exigir bilhete separado"
-  stat4_label="Funcionamento"
-  stat4_icon="/assets/icons/clock.svg"
-  stat4_value="Saqqara · diariamente 08h–16h"
-  stat4_note="Mênfis: horário específico não confirmado"
-  detail1_title="O que observar"
-  detail1_content=attraction_3_detail_1
-  detail2_title="Percurso e experiências"
-  detail2_content=attraction_3_detail_2
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=attraction_3_detail_3
-  detail4_title="Conforto e cuidados"
-  detail4_content=attraction_3_detail_4
-  detail5_title="Como encaixar no roteiro"
-  detail5_content=attraction_3_detail_5
-  detail6_title="Horário de funcionamento"
-  detail6_content=attraction_3_detail_6
-%}
-
-</section>
+  <div class="transport-options" role="list" aria-label="Modalidades de transporte local no Cairo e em Gizé">
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Metrô e caminhada em trechos adequados</strong></div>
+      <p>Úteis em deslocamentos urbanos compatíveis com a rede, a localização da hospedagem e as condições do dia. Não depender de caminhar entre atrações distantes.</p>
+    </article>
+    <article class="transport-option transport-option--preferred" role="listitem">
+      <div class="transport-option__top"><strong>Aplicativo, táxi identificado ou transfer</strong><span class="transport-option__tag">Mais prático para atrações afastadas</span></div>
+      <p>Usar para o Planalto de Gizé e o Grande Museu Egípcio. Confirmar portão de entrada, ponto de retorno, motorista e preço/forma de pagamento.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Motorista/guia por período ou excursão</strong></div>
+      <p>Mais adequado para combinar Saqqara e Mênfis no mesmo percurso. Definir roteiro, duração, inclusões, preço e retorno antes da contratação; o transporte público combinado pode consumir muito tempo.</p>
+    </article>
+  </div>
+  <p class="transport-card__note">Antes de iniciar uma corrida, combinar o preço ou confirmar o uso do taxímetro. Evitar ofertas espontâneas de transporte ou guia. Não alugar carro para dirigir no Cairo.</p>
+</div>
 
 <section class="trip-city-section" aria-labelledby="aswan-title" markdown="1">
 
@@ -885,27 +885,6 @@ complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em M
 **Perfil:** quatro noites em uma única base para organizar a visita a Philae e a excursão compartilhada a Abu Simbel, além de embarques, transfers e deslocamentos ferroviários/aéreos. A logística de saída cedo torna importante a confirmação do pick-up e do acesso do hotel.
 
 **Recomendação territorial: centro de Aswan e Corniche, preferencialmente no trecho com acesso caminhável ao mercado/ruas comerciais e conexão simples com estação, embarques e transfers.** A prioridade é combinar conveniência diária com a logística da excursão a Abu Simbel e das visitas a Philae.
-
-#### Transporte local
-
-<div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">⛵</span><div><h5>Aswan</h5><span class="transport-card__subtitle">Centro urbano, margem do Nilo e acesso a Philae</span></div></div>
-
-  <div class="transport-options" role="list" aria-label="Modalidades de transporte local em Aswan">
-    <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Táxi, aplicativo ou transfer</strong></div>
-      <p>Para deslocamentos urbanos e ligações com a hospedagem. Confirmar previamente preço, ponto de embarque e retorno.</p>
-    </article>
-    <article class="transport-option transport-option--preferred" role="listitem">
-      <div class="transport-option__top"><strong>Carro até o embarcadouro + barco para Philae</strong><span class="transport-option__tag">Necessário para a visita à ilha</span></div>
-      <p>Planejar as duas etapas: transporte terrestre até o embarcadouro e barco até a ilha/complexo. Confirmar local de embarque, espera, ingresso e retorno.</p>
-    </article>
-    <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Barco para passeios pelo Nilo</strong></div>
-      <p>Combinar duração, percurso, preço e condições de retorno antes do embarque.</p>
-    </article>
-  </div>
-</div>
 
 #### Atrações
 
@@ -974,6 +953,92 @@ pavilhões, colunatas, relevos e paisagem da ilha.
   detail6_content=attraction_8_detail_6
 %}
 
+
+#### Bate-voltas e excursões desde Aswan
+
+##### Abu Simbel — excursão compartilhada organizada
+
+{% capture attraction_9_caption %}
+Foto: David Mateos García, Wikimedia Commons, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Abu_Simbel.jpg">origem</a>.
+{% endcapture %}
+{% capture attraction_9_intro %}
+Os templos foram construídos no reinado de Ramsés II e dedicados a divindades e à imagem régia. Foram desmontados e reconstruídos em terreno mais alto para evitar a inundação do reservatório de Aswan; a operação tornou-se símbolo da campanha internacional de salvamento da Núbia.
+{% endcapture %}
+{% capture attraction_9_essential %}
+fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor.
+{% endcapture %}
+{% capture attraction_9_detail_1 %}
+<p>Fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor. A iluminação interior e o alinhamento solar são temas de interpretação, não espetáculo garantido na visita comum.</p>
+{% endcapture %}
+{% capture attraction_9_detail_2 %}
+<p><strong>Formato de referência:</strong> excursão compartilhada organizada de um dia desde Aswan, com saída cedo e retorno no mesmo dia. A pernoite terrestre é alternativa opcional, não aprovada; voo no mesmo dia é apenas alternativa sujeita à operação.</p>
+{% endcapture %}
+{% capture attraction_9_detail_3 %}
+<p>Há divergência entre canais oficiais: o portal oficial de venda consultado em 16/12/2026 apresenta <strong>EGP 822</strong> para adulto estrangeiro, enquanto tanto a tabela PDF ministerial quanto a página do próprio Ministério para Abu Simbel publicam <strong>EGP 750</strong>. A cesta-base mantém provisoriamente EGP 822, por ser o valor exibido no fluxo de venda; confirmar o preço final no checkout e se o ingresso cobre os dois templos. Transporte e serviços do operador são cobrados à parte. <a href="https://egymonuments.com/locations/details/AbuSimbel">Portal oficial de venda — Abu Simbel</a> · <a href="https://egymonuments.gov.eg/archaeological-sites/abu-simbel/">Página do Ministério — Abu Simbel</a> · <a href="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf">Tabela ministerial (PDF)</a>.</p>
+{% endcapture %}
+{% capture attraction_9_detail_4 %}
+<p>A excursão rodoviária desde Aswan é longa, com saída muito cedo e várias horas de estrada em cada sentido. Levar água, proteção solar e itens pessoais necessários para um dia extenso; confirmar conforto do veículo, paradas, alimentação, checkpoints e retorno. Não programar outra atração exigente no mesmo dia.</p>
+{% endcapture %}
+{% capture attraction_9_detail_5 %}
+<p>Tratar como excursão organizada de dia inteiro desde Aswan, no formato de referência do roteiro. A pernoite em Abu Simbel permanece alternativa não aprovada; não alterar noites nem sequência-base sem nova decisão e recálculo.</p>
+{% endcapture %}
+{% capture attraction_9_detail_6 %}
+<p><strong>Horário publicado pelo Ministério: 06h–17h, diariamente.</strong> O portal oficial de venda informa última entrada às 16h no horário de inverno. Não tratar 17h como horário de última admissão: planejar chegada até 16h e reconfirmar a regra na data da visita. O deslocamento desde Aswan exige saída antecipada e margem para controles/estrada; confirmar também condições operacionais com o operador. <a href="https://egymonuments.gov.eg/archaeological-sites/abu-simbel/">Ministério — Abu Simbel</a> · <a href="https://egymonuments.com/locations/details/AbuSimbel">Portal oficial — horário e última entrada</a>.</p>
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="6"
+  title="Abu Simbel — templos de Ramsés II e Nefertari"
+  priority="complementary"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Abu_Simbel.jpg?width=960"
+  image_alt="Templos de Abu Simbel"
+  image_caption=attraction_9_caption
+  intro=attraction_9_intro
+  essential=attraction_9_essential
+  stat1_label="Duração estimada"
+  stat1_icon="/assets/icons/timer.svg"
+  stat1_value="1h30–2 h"
+  stat1_note="Tempo no sítio; não inclui o deslocamento desde Aswan"
+  stat2_label="Esforço físico"
+  stat2_icon="/assets/icons/footsteps.svg"
+  stat2_value="Moderado (estimativa)"
+  stat2_note="Percurso no complexo; estrada longa não incluída neste indicador"
+  stat3_label="Funcionamento"
+  stat3_icon="/assets/icons/clock.svg"
+  stat3_value="Diariamente · 06h–17h"
+  stat3_note="Última entrada não informada"
+  detail1_title="O que observar"
+  detail1_content=attraction_9_detail_1
+  detail2_title="Percurso e experiências"
+  detail2_content=attraction_9_detail_2
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=attraction_9_detail_3
+  detail4_title="Conforto e cuidados"
+  detail4_content=attraction_9_detail_4
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=attraction_9_detail_5
+  detail6_title="Horário de funcionamento"
+  detail6_content=attraction_9_detail_6
+%}
+
+**Foco:** templos de Ramsés II e Nefertari, associados ao Patrimônio Mundial da Núbia.
+
+**Formato de referência:** excursão rodoviária compartilhada, organizada desde Aswan, com saída muito cedo e retorno no mesmo dia. Produtos consultados anunciam jornada total em torno de 10 horas; a estrada leva aproximadamente 3–3h30 por sentido. É um dia excepcionalmente longo, não um passeio leve nem um deslocamento independente recomendado.
+
+**Antes de contratar:** confirmar pickup, horário de saída e retorno, ingresso dos dois templos, guia, alimentação, checkpoints, conforto do veículo, tempo efetivo no complexo e política de cancelamento. O calendário mantém um dia livre/margem depois da excursão.
+
+##### Alternativa aérea
+
+O voo pode levar cerca de 40–45 minutos por trecho, mas exige transfers entre aeroporto e templos e tempo útil suficiente no local. Só considerar se houver operação confirmada para a data, horários compatíveis e margem para atrasos; não converter automaticamente a excursão rodoviária em voo.
+
+##### Pernoite terrestre — alternativa não aprovada
+
+A pernoite permanece apenas como opção futura, não integra o plano-base. Se vier a ser escolhida, deverá substituir uma noite de Aswan e manter o retorno a essa base antes de seguir para Luxor. Não acrescentar noites nem alterar o calendário sem decisão explícita.
+
+##### Edfu e Kom Ombo
+
+São mais lógicos como paradas de passagem no deslocamento Aswan–Luxor ou em um cruzeiro pelo Nilo. Não os tratar como bate-voltas independentes desde Aswan ou Luxor sem redesenhar transporte e calendário; permanecem paradas opcionais, não incluídas automaticamente.
+
+</section>
 
 #### Gastronomia
 
@@ -1099,91 +1164,26 @@ Fontes consultadas em 15/12/2026: [Holiday in Egypt — áreas de hospedagem em 
 
 **Leitura comparativa:** Obelisk e Aswan Plaza são os comparadores mais aderentes à base central; TOLIP amplia a comparação para hotel de maior porte na Corniche. Keylany só permanece após validação básica da unidade e do endereço. Basma é referência de conforto, não substituto automaticamente mais prático. Hapi apresenta o menor total observado (US$ 223 na consulta mais recente), mas é um hotel simples e requer validar a política documental e a categoria com banheiro privativo. Basma apresentou US$ 680 total exibido, cabe no teto e representa a alternativa de conforto, porém fica fora da micro-região mais caminhável. Obelisk continua sendo a primeira opção territorial a cotar diretamente; a página oficial exibe preços por categoria, mas não tarifa para as quatro noites. Aswan Plaza apresenta apenas US$ 399 para três noites (01–04/03), sem total do bloco completo. Nenhuma propriedade está elegível até a confirmação da unidade e das condições finais.
 
-#### Bate-voltas e excursões desde Aswan
+#### Transporte local
 
-##### Abu Simbel — excursão compartilhada organizada
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">⛵</span><div><h5>Aswan</h5><span class="transport-card__subtitle">Centro urbano, margem do Nilo e acesso a Philae</span></div></div>
 
-{% capture attraction_9_caption %}
-Foto: David Mateos García, Wikimedia Commons, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Abu_Simbel.jpg">origem</a>.
-{% endcapture %}
-{% capture attraction_9_intro %}
-Os templos foram construídos no reinado de Ramsés II e dedicados a divindades e à imagem régia. Foram desmontados e reconstruídos em terreno mais alto para evitar a inundação do reservatório de Aswan; a operação tornou-se símbolo da campanha internacional de salvamento da Núbia.
-{% endcapture %}
-{% capture attraction_9_essential %}
-fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor.
-{% endcapture %}
-{% capture attraction_9_detail_1 %}
-<p>Fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor. A iluminação interior e o alinhamento solar são temas de interpretação, não espetáculo garantido na visita comum.</p>
-{% endcapture %}
-{% capture attraction_9_detail_2 %}
-<p><strong>Formato de referência:</strong> excursão compartilhada organizada de um dia desde Aswan, com saída cedo e retorno no mesmo dia. A pernoite terrestre é alternativa opcional, não aprovada; voo no mesmo dia é apenas alternativa sujeita à operação.</p>
-{% endcapture %}
-{% capture attraction_9_detail_3 %}
-<p>Há divergência entre canais oficiais: o portal oficial de venda consultado em 16/12/2026 apresenta <strong>EGP 822</strong> para adulto estrangeiro, enquanto tanto a tabela PDF ministerial quanto a página do próprio Ministério para Abu Simbel publicam <strong>EGP 750</strong>. A cesta-base mantém provisoriamente EGP 822, por ser o valor exibido no fluxo de venda; confirmar o preço final no checkout e se o ingresso cobre os dois templos. Transporte e serviços do operador são cobrados à parte. <a href="https://egymonuments.com/locations/details/AbuSimbel">Portal oficial de venda — Abu Simbel</a> · <a href="https://egymonuments.gov.eg/archaeological-sites/abu-simbel/">Página do Ministério — Abu Simbel</a> · <a href="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf">Tabela ministerial (PDF)</a>.</p>
-{% endcapture %}
-{% capture attraction_9_detail_4 %}
-<p>A excursão rodoviária desde Aswan é longa, com saída muito cedo e várias horas de estrada em cada sentido. Levar água, proteção solar e itens pessoais necessários para um dia extenso; confirmar conforto do veículo, paradas, alimentação, checkpoints e retorno. Não programar outra atração exigente no mesmo dia.</p>
-{% endcapture %}
-{% capture attraction_9_detail_5 %}
-<p>Tratar como excursão organizada de dia inteiro desde Aswan, no formato de referência do roteiro. A pernoite em Abu Simbel permanece alternativa não aprovada; não alterar noites nem sequência-base sem nova decisão e recálculo.</p>
-{% endcapture %}
-{% capture attraction_9_detail_6 %}
-<p><strong>Horário publicado pelo Ministério: 06h–17h, diariamente.</strong> O portal oficial de venda informa última entrada às 16h no horário de inverno. Não tratar 17h como horário de última admissão: planejar chegada até 16h e reconfirmar a regra na data da visita. O deslocamento desde Aswan exige saída antecipada e margem para controles/estrada; confirmar também condições operacionais com o operador. <a href="https://egymonuments.gov.eg/archaeological-sites/abu-simbel/">Ministério — Abu Simbel</a> · <a href="https://egymonuments.com/locations/details/AbuSimbel">Portal oficial — horário e última entrada</a>.</p>
-{% endcapture %}
-{% include trip/experience-card.html
-  heading_level="6"
-  title="Abu Simbel — templos de Ramsés II e Nefertari"
-  priority="complementary"
-  image="https://commons.wikimedia.org/wiki/Special:FilePath/Abu_Simbel.jpg?width=960"
-  image_alt="Templos de Abu Simbel"
-  image_caption=attraction_9_caption
-  intro=attraction_9_intro
-  essential=attraction_9_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="1h30–2 h"
-  stat1_note="Tempo no sítio; não inclui o deslocamento desde Aswan"
-  stat2_label="Esforço físico"
-  stat2_icon="/assets/icons/footsteps.svg"
-  stat2_value="Moderado (estimativa)"
-  stat2_note="Percurso no complexo; estrada longa não incluída neste indicador"
-  stat3_label="Funcionamento"
-  stat3_icon="/assets/icons/clock.svg"
-  stat3_value="Diariamente · 06h–17h"
-  stat3_note="Última entrada não informada"
-  detail1_title="O que observar"
-  detail1_content=attraction_9_detail_1
-  detail2_title="Percurso e experiências"
-  detail2_content=attraction_9_detail_2
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=attraction_9_detail_3
-  detail4_title="Conforto e cuidados"
-  detail4_content=attraction_9_detail_4
-  detail5_title="Como encaixar no roteiro"
-  detail5_content=attraction_9_detail_5
-  detail6_title="Horário de funcionamento"
-  detail6_content=attraction_9_detail_6
-%}
-
-**Foco:** templos de Ramsés II e Nefertari, associados ao Patrimônio Mundial da Núbia.
-
-**Formato de referência:** excursão rodoviária compartilhada, organizada desde Aswan, com saída muito cedo e retorno no mesmo dia. Produtos consultados anunciam jornada total em torno de 10 horas; a estrada leva aproximadamente 3–3h30 por sentido. É um dia excepcionalmente longo, não um passeio leve nem um deslocamento independente recomendado.
-
-**Antes de contratar:** confirmar pickup, horário de saída e retorno, ingresso dos dois templos, guia, alimentação, checkpoints, conforto do veículo, tempo efetivo no complexo e política de cancelamento. O calendário mantém um dia livre/margem depois da excursão.
-
-##### Alternativa aérea
-
-O voo pode levar cerca de 40–45 minutos por trecho, mas exige transfers entre aeroporto e templos e tempo útil suficiente no local. Só considerar se houver operação confirmada para a data, horários compatíveis e margem para atrasos; não converter automaticamente a excursão rodoviária em voo.
-
-##### Pernoite terrestre — alternativa não aprovada
-
-A pernoite permanece apenas como opção futura, não integra o plano-base. Se vier a ser escolhida, deverá substituir uma noite de Aswan e manter o retorno a essa base antes de seguir para Luxor. Não acrescentar noites nem alterar o calendário sem decisão explícita.
-
-##### Edfu e Kom Ombo
-
-São mais lógicos como paradas de passagem no deslocamento Aswan–Luxor ou em um cruzeiro pelo Nilo. Não os tratar como bate-voltas independentes desde Aswan ou Luxor sem redesenhar transporte e calendário; permanecem paradas opcionais, não incluídas automaticamente.
-
-</section>
+  <div class="transport-options" role="list" aria-label="Modalidades de transporte local em Aswan">
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Táxi, aplicativo ou transfer</strong></div>
+      <p>Para deslocamentos urbanos e ligações com a hospedagem. Confirmar previamente preço, ponto de embarque e retorno.</p>
+    </article>
+    <article class="transport-option transport-option--preferred" role="listitem">
+      <div class="transport-option__top"><strong>Carro até o embarcadouro + barco para Philae</strong><span class="transport-option__tag">Necessário para a visita à ilha</span></div>
+      <p>Planejar as duas etapas: transporte terrestre até o embarcadouro e barco até a ilha/complexo. Confirmar local de embarque, espera, ingresso e retorno.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Barco para passeios pelo Nilo</strong></div>
+      <p>Combinar duração, percurso, preço e condições de retorno antes do embarque.</p>
+    </article>
+  </div>
+</div>
 
 <section class="trip-city-section" aria-labelledby="luxor-title" markdown="1">
 
@@ -1194,34 +1194,6 @@ São mais lógicos como paradas de passagem no deslocamento Aswan–Luxor ou em 
 **Perfil:** três noites em uma única base, com visitas distribuídas entre as margens leste e oeste e deslocamento posterior para a próxima etapa. A margem oeste deve ser tratada como excursão/transfer, não como extensão caminhável da margem leste.
 
 **Recomendação territorial: margem leste central, no eixo entre a Corniche, o Templo de Luxor e a estação ferroviária.** Para uma permanência curta que combina os templos da margem leste, um dia inteiro na margem oeste e saída posterior, essa região oferece o melhor equilíbrio entre alimentação, comércio, serviços, estação e acesso ao transporte.
-
-#### Transporte local
-
-<div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚐</span><div><h5>Luxor</h5><span class="transport-card__subtitle">Margem leste, margem oeste e travessia do Nilo</span></div></div>
-
-  <div class="transport-options" role="list" aria-label="Modalidades de transporte local em Luxor">
-    <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Margem leste — táxi, aplicativo ou transfer</strong></div>
-      <p>Karnak e Templo de Luxor podem ser combinados por transporte rodoviário. Caminhar apenas em trechos curtos e em horários amenos.</p>
-    </article>
-    <article class="transport-option transport-option--preferred" role="listitem">
-      <div class="transport-option__top"><strong>Margem oeste — motorista/guia contratado</strong><span class="transport-option__tag">Mais prático para múltiplos sítios</span></div>
-      <p>Vale dos Reis, Templo de Hatshepsut e Colossos de Memnon ficam em áreas separadas. Contratar por meio período ou dia inteiro, com paradas e retorno ao hotel definidos.</p>
-    </article>
-    <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Ferry local — travessia do Nilo</strong></div>
-      <p>Pode servir para travessias pontuais, conforme disponibilidade e localização do embarque. Para visitar vários sítios no mesmo dia, transfer rodoviário tende a ser mais simples.</p>
-    </article>
-  </div>
-  <p class="transport-card__note">Confirmar por escrito duração, paradas, ingressos incluídos ou não, tempo de espera e preço de retorno. Começar cedo por causa do calor.</p>
-</div>
-
-**Política visual e factual:** foi possível incorporar uma fotografia de arquivo licenciada do Abou Tarek (2007), identificada como histórica e não como fachada atual. Para Sofra e Nubian Dreams, as fotografias encontradas em diretórios, redes sociais e plataformas de avaliação não foram reproduzidas porque a licença não estava claramente aberta; links de consulta não equivalem a autorização. Fotografias de pratos não são usadas como prova de que um restaurante específico oferece aquele item.
-
-**Preços e meios de pagamento:** não foram encontrados preços atuais em menus oficiais nem dados específicos de pagamento para os estabelecimentos acima. Confirmar preço, taxa de serviço, cartões, dinheiro, alergênicos e preparação diretamente; não inferir pela prática geral do país.
-
-**Fontes de contexto:** [Experience Egypt — culinária egípcia](https://www.experienceegypt.eg/files/Nile%20Valley-Eng.pdf); [EgyptTravel — pratos e cozinhas regionais](https://egypttravel.com/dining/); [Egyptian Streets — história do Abou Tarek](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/). Consulta: 13/12/2026.
 
 #### Atrações
 
@@ -1431,6 +1403,24 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 
 
 
+#### Bate-voltas e excursões desde Luxor
+
+##### Dendera — Templo de Hathor
+
+**Foco:** templo bem preservado, teto pintado, capelas e criptas. Estimar cerca de 1h–1h30 por sentido por estrada, até aproximadamente 1h30 porta a porta conforme trânsito e controles.
+
+**Avaliação:** opção de meio dia longo ou dia leve. Não está incluída no calendário-base de três noites, que já reserva tempo para as margens leste e oeste. Considerar apenas substituindo uma visita local ou acrescentando uma noite, sem comprimir as atrações prioritárias.
+
+##### Abydos + Dendera
+
+**Foco:** Templo de Seti I, relevos e lista real de Abydos, combinados com o Templo de Hathor em Dendera.
+
+**Duração e avaliação:** Abydos pode exigir cerca de 2h30–3h por sentido; o circuito combinado pode chegar a 10–11 horas porta a porta. É uma excursão muito cansativa e não recomendada na versão atual de três noites em Luxor.
+
+**Condições:** só reavaliar diante de interesse arqueológico específico e após confirmar permissões, pontos de controle, horários, operação do operador e condições de segurança. Não está incluída no calendário-base.
+
+</section>
+
 #### Gastronomia
 
 {% include trip/food-card.html
@@ -1576,23 +1566,33 @@ Fontes consultadas em 15/12/2026: [EgyptTravel — East Bank e West Bank](https:
 
 **Leitura comparativa:** Aracan é o candidato de localização mais central; Steigenberger Nile Palace compara maior conforto sem sair da margem leste, mas exige medir o custo de deslocamento. Lotus só permanece como candidato até confirmar a propriedade e a qualidade atual. Hilton Luxor é referência superior de conforto, mas não representa a base mais prática nem necessariamente cabe no teto. Aracan e Iberotel apresentam totais observados abaixo do teto do bloco. Aracan tem a vantagem territorial mais forte; a referência Axel mais recente é US$ 262 para três noites, enquanto as referências anteriores de Booking.com eram US$ 297,08 base e US$ 335,57 reembolsável. São canais e condições distintos; categoria, banheiro privativo e taxas finais continuam pendentes. Iberotel custa US$ 393 e também aparece como reembolsável. Em ambos, categoria tarifada, banheiro privativo e taxas finais precisam ser confirmados. Nenhuma propriedade está aprovada ou reservada.
 
-#### Bate-voltas e excursões desde Luxor
+#### Transporte local
 
-##### Dendera — Templo de Hathor
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚐</span><div><h5>Luxor</h5><span class="transport-card__subtitle">Margem leste, margem oeste e travessia do Nilo</span></div></div>
 
-**Foco:** templo bem preservado, teto pintado, capelas e criptas. Estimar cerca de 1h–1h30 por sentido por estrada, até aproximadamente 1h30 porta a porta conforme trânsito e controles.
+  <div class="transport-options" role="list" aria-label="Modalidades de transporte local em Luxor">
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Margem leste — táxi, aplicativo ou transfer</strong></div>
+      <p>Karnak e Templo de Luxor podem ser combinados por transporte rodoviário. Caminhar apenas em trechos curtos e em horários amenos.</p>
+    </article>
+    <article class="transport-option transport-option--preferred" role="listitem">
+      <div class="transport-option__top"><strong>Margem oeste — motorista/guia contratado</strong><span class="transport-option__tag">Mais prático para múltiplos sítios</span></div>
+      <p>Vale dos Reis, Templo de Hatshepsut e Colossos de Memnon ficam em áreas separadas. Contratar por meio período ou dia inteiro, com paradas e retorno ao hotel definidos.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Ferry local — travessia do Nilo</strong></div>
+      <p>Pode servir para travessias pontuais, conforme disponibilidade e localização do embarque. Para visitar vários sítios no mesmo dia, transfer rodoviário tende a ser mais simples.</p>
+    </article>
+  </div>
+  <p class="transport-card__note">Confirmar por escrito duração, paradas, ingressos incluídos ou não, tempo de espera e preço de retorno. Começar cedo por causa do calor.</p>
+</div>
 
-**Avaliação:** opção de meio dia longo ou dia leve. Não está incluída no calendário-base de três noites, que já reserva tempo para as margens leste e oeste. Considerar apenas substituindo uma visita local ou acrescentando uma noite, sem comprimir as atrações prioritárias.
+**Política visual e factual:** foi possível incorporar uma fotografia de arquivo licenciada do Abou Tarek (2007), identificada como histórica e não como fachada atual. Para Sofra e Nubian Dreams, as fotografias encontradas em diretórios, redes sociais e plataformas de avaliação não foram reproduzidas porque a licença não estava claramente aberta; links de consulta não equivalem a autorização. Fotografias de pratos não são usadas como prova de que um restaurante específico oferece aquele item.
 
-##### Abydos + Dendera
+**Preços e meios de pagamento:** não foram encontrados preços atuais em menus oficiais nem dados específicos de pagamento para os estabelecimentos acima. Confirmar preço, taxa de serviço, cartões, dinheiro, alergênicos e preparação diretamente; não inferir pela prática geral do país.
 
-**Foco:** Templo de Seti I, relevos e lista real de Abydos, combinados com o Templo de Hathor em Dendera.
-
-**Duração e avaliação:** Abydos pode exigir cerca de 2h30–3h por sentido; o circuito combinado pode chegar a 10–11 horas porta a porta. É uma excursão muito cansativa e não recomendada na versão atual de três noites em Luxor.
-
-**Condições:** só reavaliar diante de interesse arqueológico específico e após confirmar permissões, pontos de controle, horários, operação do operador e condições de segurança. Não está incluída no calendário-base.
-
-</section>
+**Fontes de contexto:** [Experience Egypt — culinária egípcia](https://www.experienceegypt.eg/files/Nile%20Valley-Eng.pdf); [EgyptTravel — pratos e cozinhas regionais](https://egypttravel.com/dining/); [Egyptian Streets — história do Abou Tarek](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/). Consulta: 13/12/2026.
 
 <section class="trip-city-section trip-city-section--connection" aria-labelledby="cairo-connection-title" markdown="1">
 
