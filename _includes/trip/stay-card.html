@@ -34,6 +34,7 @@
         </div>
         <div class="stay-card__labels">
           <span class="stay-card__priority">{{ priority_label }}</span>
+          {% if stay.status %}<span class="stay-card__status" aria-label="Estado de validação: {{ stay.status | escape }}">{{ stay.status | escape }}</span>{% endif %}
         </div>
       </header>
       {%- if stay.rating or stay.review_count -%}<p class="stay-card__rating"><strong>{% if stay.rating %}{{ stay.rating | escape }}{% else %}Avaliação não informada{% endif %}</strong>{% if stay.review_count %}<span>{{ stay.review_count | escape }} avaliações</span>{% endif %}{% if stay.rating_source %}<span>· {{ stay.rating_source | escape }}</span>{% endif %}{% if stay.rating_date %}<span>· consulta {{ stay.rating_date | escape }}</span>{% endif %}</p>{%- endif -%}
