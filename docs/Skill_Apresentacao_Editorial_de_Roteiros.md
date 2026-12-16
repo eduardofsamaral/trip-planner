@@ -971,10 +971,11 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 - Não alterar padding, cor de fundo, borda, distribuição ou estrutura dos componentes ao ajustar a tipografia, salvo necessidade responsiva comprovada.
 
 
-### 5.37 — 16/12/2026: sistema único de indicadores (vigente)
-- A estrutura visual e semântica é centralizada em `_includes/trip/indicator.html`; atrações, fatos informativos de gastronomia, restaurantes e hospedagem reutilizam esse include.
+### 5.37 — 16/12/2026: sistema único de indicadores informativos (vigente)
+- A estrutura visual e semântica é centralizada em `_includes/trip/indicator.html`; aplica-se aos indicadores informativos de atrações, restaurantes e hospedagem, além de outros fatos explicitamente definidos como indicadores.
 - Rótulo, valor e nota à esquerda; ícone à direita, alinhado ao topo. Nota auxiliar abaixo do valor e alinhada à coluna textual, sem sobreposição.
-- Caixa única: fundo `--atlas-card`, borda fina `--atlas-line`, raio `--atlas-radius-lg`, padding consistente. Não usar `--atlas-soft` como fundo nem formato cápsula.
+- Caixa única: fundo `--atlas-card`, borda fina `--atlas-line`, raio `--atlas-radius-lg`, padding consistente. Não usar `--atlas-soft` como fundo nem formato cápsula nesses indicadores.
 - Rótulo, valor e nota usam `--atlas-font-body`. A variante compacta reduz densidade, sem mudar estrutura ou alinhamento.
 - Grades responsivas compartilhadas; duas colunas em telas intermediárias e uma em telas estreitas.
-- Esta regra substitui todas as orientações anteriores que determinem ícone à esquerda, fundo cinza ou implementação visual específica por componente.
+- **Exceção preservada — chips de pratos e bebidas:** os fatos dos cards gastronômicos mantêm o padrão próprio aprovado, com ícone à esquerda, texto em linha, formato de cápsula e fundo `--atlas-soft`. Não migrar esses chips para o include compartilhado nem aplicar a eles a regra dos indicadores informativos.
+- Esta regra substitui orientações anteriores conflitantes somente nos indicadores abrangidos; não altera componentes e padrões visuais explicitamente preservados.
