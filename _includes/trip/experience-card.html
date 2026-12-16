@@ -70,12 +70,22 @@
         {% for slot in (1..8) %}
           {% assign title_key = "detail" | append: slot | append: "_title" %}
           {% assign content_key = "detail" | append: slot | append: "_content" %}
+          {% case slot %}
+            {% when 1 %}{% assign detail_icon = "eye.svg" %}
+            {% when 2 %}{% assign detail_icon = "footsteps.svg" %}
+            {% when 3 %}{% assign detail_icon = "ticket.svg" %}
+            {% when 4 %}{% assign detail_icon = "shield-check.svg" %}
+            {% when 5 %}{% assign detail_icon = "route.svg" %}
+            {% when 6 %}{% assign detail_icon = "clock.svg" %}
+            {% when 7 %}{% assign detail_icon = "calendar-check.svg" %}
+            {% else %}{% assign detail_icon = "info.svg" %}
+          {% endcase %}
           {% if include[title_key] and include[content_key] %}
             {% if heading_level == 6 or heading_level == "6" %}<div class="experience-card__detail">
-              <p class="experience-card__detail-title"><img src="{{ '/assets/icons/footsteps.svg' | relative_url }}" alt="" aria-hidden="true"><strong>{{ include[title_key] | escape }}</strong></p>
+              <p class="experience-card__detail-title"><img src="{{ '/assets/icons/' | append: detail_icon | relative_url }}" alt="" aria-hidden="true"><strong>{{ include[title_key] | escape }}</strong></p>
               {{ include[content_key] | markdownify }}
             </div>{% else %}<section class="experience-card__detail">
-              <h6 class="experience-card__detail-title"><img src="{{ '/assets/icons/eye.svg' | relative_url }}" alt="" aria-hidden="true">{{ include[title_key] | escape }}</h6>
+              <h6 class="experience-card__detail-title"><img src="{{ '/assets/icons/{{ detail_icon }}' | relative_url }}" alt="" aria-hidden="true">{{ include[title_key] | escape }}</h6>
               {{ include[content_key] | markdownify }}
             </section>{% endif %}
           {% endif %}
