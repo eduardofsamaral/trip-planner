@@ -145,3 +145,10 @@ class ComparisonCardVisualTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+    def test_region_card_uses_three_shared_indicators_without_caution_panel(self):
+        region = (ROOT / "_includes" / "trip" / "region-card.html").read_text(encoding="utf-8")
+        self.assertIn('include trip/indicator.html label=tradeoff_label value=region.tradeoff icon="/assets/icons/scale.svg" variant="compact"', region)
+        self.assertIn('region.tradeoff_label | default: "Limitações e deslocamentos"', region)
+        self.assertNotIn("atlas-caution", region)
