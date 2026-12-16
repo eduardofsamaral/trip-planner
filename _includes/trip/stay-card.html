@@ -35,9 +35,12 @@
     </div>
   </div>
   <div class="stay-card__indicators" aria-label="Indicadores para comparação">
-    {% include trip/indicator.html label="Preço" value=stay.price_indicator icon="/assets/icons/price-tag.svg" note=stay.price_note %}
-    {% include trip/indicator.html label="Localização" value=stay.location_indicator icon="/assets/icons/map-pin.svg" note=stay.location_note %}
-    {% include trip/indicator.html label="Acomodação" value=stay.room_indicator icon="/assets/icons/bed.svg" note=stay.room_note %}
+    {% assign stay_price_value = stay.price_indicator | default: "Sem total confirmado" %}
+    {% assign stay_location_value = stay.location_indicator | default: stay.area | default: "Endereço a confirmar" %}
+    {% assign stay_room_value = stay.room_indicator | default: "Categoria a confirmar" %}
+    {% include trip/indicator.html label="Preço" value=stay_price_value icon="/assets/icons/price-tag.svg" note=stay.price_note %}
+    {% include trip/indicator.html label="Localização" value=stay_location_value icon="/assets/icons/map-pin.svg" note=stay.location_note %}
+    {% include trip/indicator.html label="Acomodação" value=stay_room_value icon="/assets/icons/bed.svg" note=stay.room_note %}
   </div>
   <dl class="stay-card__facts">
     {%- if stay.price -%}<div class="stay-card__fact"><dt><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true">Preço e datas</dt><dd>{{ stay.price | escape }}</dd></div>{%- endif -%}
