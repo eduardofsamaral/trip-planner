@@ -206,7 +206,7 @@ days:
     base: "Aswan"
     kind: "Excursão longa"
     title: "Abu Simbel"
-    summary: "Excursão compartilhada organizada, com saída muito cedo, visita aos dois templos conforme ingresso e tempo contratado e retorno a Aswan. Jornada estimada em cerca de 10 horas; não marcar outra atividade."
+    summary: "Excursão compartilhada organizada, com saída muito cedo, visita aos dois templos conforme ingresso e tempo contratado e retorno a Aswan. Jornada estimada em cerca de 10 h; não marcar outra atividade."
     transport: "Excursão rodoviária compartilhada"
     transport_icon: "🚌"
     overnight: "Aswan"
@@ -364,7 +364,7 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 
 #### Viabilidade, rota e duração
 
-**Avaliação preliminar: viável em duração, com 16 dias porta a porta e 13 noites**, abaixo do limite de 30 dias. A operação depende de confirmar voos internacionais, voos domésticos Cairo–Aswan e Luxor–Cairo, trem/transfer Aswan–Luxor e excursão compartilhada a Abu Simbel. O passeio compartilhado consultado dura cerca de 10 horas; será um dia longo, sem outra atividade programada. A pernoite permanece alternativa opcional e não aprovada.
+**Avaliação preliminar: viável em duração, com 16 dias porta a porta e 13 noites**, abaixo do limite de 30 dias. A operação depende de confirmar voos internacionais, voos domésticos Cairo–Aswan e Luxor–Cairo, trem/transfer Aswan–Luxor e excursão compartilhada a Abu Simbel. O passeio compartilhado consultado dura cerca de 10 h; será um dia longo, sem outra atividade programada. A pernoite permanece alternativa opcional e não aprovada.
 
 ### Formato, noites e orçamento
 
@@ -464,7 +464,7 @@ observar como as três pirâmides, os templos e a Esfinge formam um mesmo territ
   essential=attraction_1_essential
   stat1_label="Duração estimada"
   stat1_icon="/assets/icons/timer.svg"
-  stat1_value="3–5 h"
+  stat1_value="3–5 h"
   stat1_note="Sem contar trânsito e transfer"
   stat2_label="Esforço físico"
   stat2_icon="/assets/icons/footsteps.svg"
@@ -511,7 +511,7 @@ galerias principais, escadaria monumental, objetos de Tutancâmon conforme a con
 <p>Galerias principais, escadaria monumental, objetos de Tutancâmon conforme a configuração expositiva vigente e vistas para o planalto. Selecionar núcleos e fazer pausas em vez de tentar ver tudo rapidamente.</p>
 {% endcapture %}
 {% capture attraction_2_detail_2 %}
-<p><strong>Localização/duração:</strong> Gizé, próximo ao planalto; reservar pelo menos 3–4 h, podendo ocupar meio dia ou mais.</p>
+<p><strong>Localização/duração:</strong> Gizé, próximo ao planalto; reservar pelo menos 3–4 h, podendo ocupar meio dia ou mais.</p>
 
 <p><strong>Operação:</strong> comprar no <a href="https://tickets.gem.eg/">portal oficial</a> e confirmar horário, itens permitidos e política de fotografia.</p>
 {% endcapture %}
@@ -538,7 +538,7 @@ galerias principais, escadaria monumental, objetos de Tutancâmon conforme a con
   essential=attraction_2_essential
   stat1_label="Duração estimada"
   stat1_icon="/assets/icons/timer.svg"
-  stat1_value="3–4 h"
+  stat1_value="3–4 h"
   stat1_note="Visita ao museu; reservar meio dia ou mais"
   stat2_label="Esforço físico"
   stat2_icon="/assets/icons/footsteps.svg"
@@ -553,7 +553,7 @@ galerias principais, escadaria monumental, objetos de Tutancâmon conforme a con
   stat4_label="Funcionamento"
   stat4_icon="/assets/icons/clock.svg"
   stat4_value="Varia por dia · 08h30–22h"
-  stat4_note="Galerias fecham às 18h ou 21h; última entrada 1h antes"
+  stat4_note="Galerias fecham às 18h ou 21h; última entrada 1 h antes"
   detail1_title="O que observar"
   detail1_content=attraction_2_detail_1
   detail2_title="Percurso e experiências"
@@ -583,7 +583,7 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
 <p>Pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a cidade antiga. Na mesquita, seguir regras locais de vestimenta, calçados e comportamento.</p>
 {% endcapture %}
 {% capture attraction_4_detail_2 %}
-<p><strong>Logística:</strong> 2–3 h na Cidadela; combinar com o centro histórico somente se o trânsito permitir. Escolher um trecho delimitado para o passeio a pé, em vez de tentar cobrir toda a área em uma tarde.</p>
+<p><strong>Logística:</strong> 2–3 h na Cidadela; combinar com o centro histórico somente se o trânsito permitir. Escolher um trecho delimitado para o passeio a pé, em vez de tentar cobrir toda a área em uma tarde.</p>
 {% endcapture %}
 {% capture attraction_4_detail_3 %}
 <p>EGP 550 adulto estrangeiro na tabela ministerial consultada; conferir se os edifícios visitados estão incluídos.</p>
@@ -608,7 +608,7 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
   essential=attraction_4_essential
   stat1_label="Duração estimada"
   stat1_icon="/assets/icons/timer.svg"
-  stat1_value="2–3 h"
+  stat1_value="2–3 h"
   stat1_note="Tempo na Cidadela; deslocamento e passeio pelo Cairo histórico à parte"
   stat2_label="Esforço físico"
   stat2_icon="/assets/icons/footsteps.svg"
@@ -640,7 +640,7 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
 
 **Foco:** necrópole de Saqqara, complexo de Djoser, sítios funerários e vestígios da antiga capital de Mênfis.
 
-**Duração e acesso:** estimar 1h–1h30 por sentido, porta a porta desde uma hospedagem central, conforme trânsito e endereço. Reservar o dia inteiro. Motorista/guia ou excursão com roteiro e preço definidos é a opção mais eficiente; a combinação por transporte público tende a consumir muito tempo.
+**Duração e acesso:** estimar 1 h–1 h 30 min por sentido, porta a porta desde uma hospedagem central, conforme trânsito e endereço. Reservar o dia inteiro. Motorista/guia ou excursão com roteiro e preço definidos é a opção mais eficiente; a combinação por transporte público tende a consumir muito tempo.
 
 **Integração ao roteiro:** já previsto no calendário-base como dia de excursão desde Cairo/Gizé. Confirmar sequência dos sítios, ingressos incluídos, tempo de espera, preço, cancelamento e retorno ao hotel. Dendera e Abydos pertencem à etapa de Luxor, não a esta base.
 
@@ -657,7 +657,7 @@ complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em M
 <p>Complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.</p>
 {% endcapture %}
 {% capture attraction_3_detail_2 %}
-<p><strong>Logística:</strong> excursão de dia inteiro desde Cairo; estimar 1h–1h30 por sentido porta a porta desde hotel central, mais 3–4 h de visita. O sítio é disperso; motorista/guia facilita a sequência e reduz espera sob o sol.</p>
+<p><strong>Logística:</strong> excursão de dia inteiro desde Cairo; estimar 1 h–1 h 30 min por sentido porta a porta desde hotel central, mais 3–4 h de visita. O sítio é disperso; motorista/guia facilita a sequência e reduz espera sob o sol.</p>
 
 <p><strong>Estratégia:</strong> combinar Saqqara e Mênfis no mesmo dia com transporte reservado e sequência definida. Dahshur seria extensão adicional, não incluída nesta visita-base.</p>
 {% endcapture %}
@@ -925,7 +925,7 @@ pavilhões, colunatas, relevos e paisagem da ilha.
   essential=attraction_8_essential
   stat1_label="Duração estimada"
   stat1_icon="/assets/icons/timer.svg"
-  stat1_value="2–3 h"
+  stat1_value="2–3 h"
   stat1_note="Inclui embarque e visita; espera do barco pode variar"
   stat2_label="Esforço físico"
   stat2_icon="/assets/icons/footsteps.svg"
@@ -996,7 +996,7 @@ fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
   essential=attraction_9_essential
   stat1_label="Duração estimada"
   stat1_icon="/assets/icons/timer.svg"
-  stat1_value="1h30–2 h"
+  stat1_value="1 h 30 min–2 h"
   stat1_note="Tempo no sítio; não inclui o deslocamento desde Aswan"
   stat2_label="Esforço físico"
   stat2_icon="/assets/icons/footsteps.svg"
@@ -1022,7 +1022,7 @@ fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
 
 **Foco:** templos de Ramsés II e Nefertari, associados ao Patrimônio Mundial da Núbia.
 
-**Formato de referência:** excursão rodoviária compartilhada, organizada desde Aswan, com saída muito cedo e retorno no mesmo dia. Produtos consultados anunciam jornada total em torno de 10 horas; a estrada leva aproximadamente 3–3h30 por sentido. É um dia excepcionalmente longo, não um passeio leve nem um deslocamento independente recomendado.
+**Formato de referência:** excursão rodoviária compartilhada, organizada desde Aswan, com saída muito cedo e retorno no mesmo dia. Produtos consultados anunciam jornada total em torno de 10 h; a estrada leva aproximadamente 3–3 h 30 min por sentido. É um dia excepcionalmente longo, não um passeio leve nem um deslocamento independente recomendado.
 
 **Antes de contratar:** confirmar pickup, horário de saída e retorno, ingresso dos dois templos, guia, alimentação, checkpoints, conforto do veículo, tempo efetivo no complexo e política de cancelamento. O calendário mantém um dia livre/margem depois da excursão.
 
@@ -1212,7 +1212,7 @@ avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições.
 <p>Avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições. Um guia de egiptologia ajuda a distinguir fases construtivas, mas não é obrigatório.</p>
 {% endcapture %}
 {% capture attraction_5_detail_2 %}
-<p><strong>Localização/duração:</strong> margem leste; 2–3 h, com caminhada extensa em área aberta e piso irregular.</p>
+<p><strong>Localização/duração:</strong> margem leste; 2–3 h, com caminhada extensa em área aberta e piso irregular.</p>
 
 <p><strong>Época:</strong> outubro–março, início da manhã; tardes de abril a setembro são menos favoráveis.</p>
 {% endcapture %}
@@ -1239,7 +1239,7 @@ avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições.
   essential=attraction_5_essential
   stat1_label="Duração estimada"
   stat1_icon="/assets/icons/timer.svg"
-  stat1_value="2–3 h"
+  stat1_value="2–3 h"
   stat1_note="Visita ao complexo"
   stat2_label="Esforço físico"
   stat2_icon="/assets/icons/footsteps.svg"
@@ -1280,7 +1280,7 @@ pátios, colunatas, relevos e iluminação noturna, quando disponível.
 <p>Pátios, colunatas, relevos e iluminação noturna, quando disponível. A visita noturna é possibilidade, não garantia de funcionamento.</p>
 {% endcapture %}
 {% capture attraction_6_detail_2 %}
-<p><strong>Localização/duração:</strong> margem leste, centro; 1–2 h.</p>
+<p><strong>Localização/duração:</strong> margem leste, centro; 1–2 h.</p>
 
 <p><strong>Operação:</strong> consultar horário do dia, última entrada e disponibilidade noturna antes de organizar jantar ou transporte.</p>
 {% endcapture %}
@@ -1307,7 +1307,7 @@ pátios, colunatas, relevos e iluminação noturna, quando disponível.
   essential=attraction_6_essential
   stat1_label="Duração estimada"
   stat1_icon="/assets/icons/timer.svg"
-  stat1_value="1–2 h"
+  stat1_value="1–2 h"
   stat1_note="Visita ao templo; operação noturna depende do dia"
   stat2_label="Esforço físico"
   stat2_icon="/assets/icons/footsteps.svg"
@@ -1371,7 +1371,7 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
   essential=attraction_7_essential
   stat1_label="Duração estimada"
   stat1_icon="/assets/icons/timer.svg"
-  stat1_value="4–5 h"
+  stat1_value="4–5 h"
   stat1_note="Visita aos sítios; transfers podem ampliar para dia inteiro"
   stat2_label="Esforço físico"
   stat2_icon="/assets/icons/footsteps.svg"
@@ -1407,7 +1407,7 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 
 ##### Dendera — Templo de Hathor
 
-**Foco:** templo bem preservado, teto pintado, capelas e criptas. Estimar cerca de 1h–1h30 por sentido por estrada, até aproximadamente 1h30 porta a porta conforme trânsito e controles.
+**Foco:** templo bem preservado, teto pintado, capelas e criptas. Estimar cerca de 1 h–1 h 30 min por sentido por estrada, até aproximadamente 1 h 30 min porta a porta conforme trânsito e controles.
 
 **Avaliação:** opção de meio dia longo ou dia leve. Não está incluída no calendário-base de três noites, que já reserva tempo para as margens leste e oeste. Considerar apenas substituindo uma visita local ou acrescentando uma noite, sem comprimir as atrações prioritárias.
 
@@ -1415,7 +1415,7 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 
 **Foco:** Templo de Seti I, relevos e lista real de Abydos, combinados com o Templo de Hathor em Dendera.
 
-**Duração e avaliação:** Abydos pode exigir cerca de 2h30–3h por sentido; o circuito combinado pode chegar a 10–11 horas porta a porta. É uma excursão muito cansativa e não recomendada na versão atual de três noites em Luxor.
+**Duração e avaliação:** Abydos pode exigir cerca de 2 h 30 min–3 h por sentido; o circuito combinado pode chegar a 10 h–11 h porta a porta. É uma excursão muito cansativa e não recomendada na versão atual de três noites em Luxor.
 
 **Condições:** só reavaliar diante de interesse arqueológico específico e após confirmar permissões, pontos de controle, horários, operação do operador e condições de segurança. Não está incluída no calendário-base.
 
@@ -1733,12 +1733,12 @@ Classificação aplicada apenas às atrações deste roteiro: **A** — transpor
 | Saqqara e Mênfis | C | Possível com combinação de transporte, mas pouco eficiente para visitar os sítios no mesmo dia | Motorista/guia ou excursão com preço e inclusões definidos | Dia inteiro; já previsto como excursão desde Cairo | Confirmar roteiro, entradas, espera, preço e cancelamento |
 | Luxor — Karnak e Templo de Luxor | A/B | Táxi/aplicativo e caminhada apenas nos trechos próximos; transporte público local pode exigir adaptação | Guia opcional para interpretação | Meio dia a dia leve; visitar cedo ou no fim da tarde conforme calor e horários | Confirmar horários e bilhetes |
 | Luxor — Vale dos Reis, Hatshepsut e Colossos de Memnon | C | Ferry e táxis podem funcionar, mas exigem coordenação entre sítios na margem oeste | Motorista/guia por meio período ou dia inteiro é a opção prática | Dia inteiro ou manhã longa; começar cedo e agrupar por margem | Confirmar ingressos, tumbas especiais, travessia e preço do veículo |
-| Dendera desde Luxor | C | Transporte público não é a opção mais simples para uma visita com tempo útil | Carro/guia ou excursão com retorno definido | Meio dia longo; estimativa atual de até 1h30 por sentido, sujeita a trânsito e controles | Confirmar permissões, operação, duração e segurança |
-| Abydos + Dendera desde Luxor | D | Não recomendado como deslocamento independente improvisado | Excursão privada/operador especializado | Dia inteiro muito longo; Abydos pode aproximar-se ou ultrapassar 3 h por sentido | Só reavaliar com interesse arqueológico prioritário e confirmação de rota/segurança |
+| Dendera desde Luxor | C | Transporte público não é a opção mais simples para uma visita com tempo útil | Carro/guia ou excursão com retorno definido | Meio dia longo; estimativa atual de até 1 h 30 min por sentido, sujeita a trânsito e controles | Confirmar permissões, operação, duração e segurança |
+| Abydos + Dendera desde Luxor | D | Não recomendado como deslocamento independente improvisado | Excursão privada/operador especializado | Dia inteiro muito longo; Abydos pode aproximar-se ou ultrapassar 3 h por sentido | Só reavaliar com interesse arqueológico prioritário e confirmação de rota/segurança |
 | Aswan — Philae | B | Transporte até a marina e barco local até a ilha | Barco/transfer local organizado; guia opcional | Meio dia, incluindo embarque e visita | Confirmar ponto de embarque, tarifa e horários |
 | Aswan — passeio pelo Nilo e vilarejos núbios | C | Algumas partes podem ser feitas independentemente, mas dependem de barco e acesso local | Barqueiro/operador local com preço e retorno combinados | Meio dia; evitar aceitar transporte informal sem preço claro | Confirmar operador, duração, inclusões e ponto de retorno |
 | Abu Simbel desde Aswan — voo | E | Não é acesso terrestre autônomo; depende de voo sazonal e transfer local | Bilhete aéreo e transfer aeroporto–templos, reservados separadamente ou em pacote | Pode viabilizar visita no mesmo dia; voos de cerca de 45 min por trecho e permanência de aproximadamente 1h30–2h no sítio | Confirmar operação na data, ida e volta, bagagem, transfer, cancelamento e margem |
-| Abu Simbel desde Aswan — excursão rodoviária compartilhada | D | Não é adequada como deslocamento independente; exige operador organizado | Excursão compartilhada de dia inteiro com pickup e retorno a Aswan | Produto consultado anuncia cerca de 10 h totais; estrada de aproximadamente 3–3h30 por sentido | Confirmar se ingresso e guia estão incluídos, hora de saída/retorno, checkpoints, alimentação, conforto do veículo e cancelamento. Dia seguinte reservado para descanso/margem. |
+| Abu Simbel desde Aswan — excursão rodoviária compartilhada | D | Não é adequada como deslocamento independente; exige operador organizado | Excursão compartilhada de dia inteiro com pickup e retorno a Aswan | Produto consultado anuncia cerca de 10 h totais; estrada de aproximadamente 3–3 h 30 min por sentido | Confirmar se ingresso e guia estão incluídos, hora de saída/retorno, checkpoints, alimentação, conforto do veículo e cancelamento. Dia seguinte reservado para descanso/margem. |
 
 <!-- PUBLIC:END -->
 
@@ -1856,17 +1856,17 @@ Esta seção reúne os voos internacionais, os deslocamentos entre cidades-base,
     </article>
     <article class="transport-option" role="listitem">
       <div class="transport-option__top"><strong>Trem noturno / sleeper</strong></div>
-      <div class="transport-option__duration">9,5–10,5 h</div>
+      <div class="transport-option__duration">9,5–10,5 h</div>
       <p>Pode poupar uma noite de hotel; considerar cabine, conforto, estação e política de venda.</p>
     </article>
     <article class="transport-option" role="listitem">
       <div class="transport-option__top"><strong>Trem diurno</strong></div>
-      <div class="transport-option__duration">9–11 h</div>
+      <div class="transport-option__duration">9–11 h</div>
       <p>Alternativa para quem prefere viajar durante o dia; conferir serviço e classe.</p>
     </article>
     <article class="transport-option" role="listitem">
       <div class="transport-option__top"><strong>Ônibus</strong></div>
-      <div class="transport-option__duration">Em geral 9–10 h ou mais</div>
+      <div class="transport-option__duration">Em geral 9–10 h ou mais</div>
       <p>Pode ser econômico, mas tende a ser menos confortável e sujeito a variações.</p>
     </article>
   </div>
@@ -1882,12 +1882,12 @@ Esta seção reúne os voos internacionais, os deslocamentos entre cidades-base,
   <div class="transport-options" role="list" aria-label="Alternativas de transporte entre Aswan e Luxor">
     <article class="transport-option transport-option--preferred" role="listitem">
       <div class="transport-option__top"><strong>Trem diurno</strong><span class="transport-option__tag">Preferencial</span></div>
-      <div class="transport-option__duration">3–4 h</div>
+      <div class="transport-option__duration">3–4 h</div>
       <p>Boa opção independente; verificar horário, classe, estação e política de venda.</p>
     </article>
     <article class="transport-option" role="listitem">
       <div class="transport-option__top"><strong>Transfer privado</strong></div>
-      <div class="transport-option__duration">3–4 h de estrada, sem paradas longas</div>
+      <div class="transport-option__duration">3–4 h de estrada, sem paradas longas</div>
       <p>Flexível; pode incluir Edfu e Kom Ombo se contratados previamente.</p>
     </article>
     <article class="transport-option" role="listitem">
@@ -1910,12 +1910,12 @@ Esta seção reúne os voos internacionais, os deslocamentos entre cidades-base,
   <div class="transport-options" role="list" aria-label="Alternativas de transporte entre Luxor e Cairo">
     <article class="transport-option transport-option--preferred" role="listitem">
       <div class="transport-option__top"><strong>Voo doméstico direto</strong><span class="transport-option__tag">Preferencial</span></div>
-      <div class="transport-option__duration">1–1h45 de voo</div>
+      <div class="transport-option__duration">1–1 h 45 min de voo</div>
       <p>Preferencial para retornar ao Cairo e preservar a margem antes do voo internacional; considerar também traslados e procedimentos.</p>
     </article>
     <article class="transport-option" role="listitem">
       <div class="transport-option__top"><strong>Trem noturno / sleeper</strong></div>
-      <div class="transport-option__duration">12–13 h</div>
+      <div class="transport-option__duration">12–13 h</div>
       <p>Alternativa longa; considerar conforto e chegada após uma noite de viagem.</p>
     </article>
     <article class="transport-option" role="listitem">
@@ -1935,19 +1935,19 @@ Esta seção reúne os voos internacionais, os deslocamentos entre cidades-base,
 <div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚌</span><div><h5>Aswan → Abu Simbel → Aswan</h5><span class="transport-card__subtitle">Excursão opcional de dia inteiro</span></div><span class="transport-card__status transport-card__status--review">Operação a confirmar</span></div>
 
-  Abu Simbel fica a aproximadamente **280–300 km de Aswan**. O percurso rodoviário leva cerca de **3–3,5 h por trecho**; a excursão compartilhada pesquisada anuncia aproximadamente **10 horas no total**. É uma jornada longa, com saída muito cedo: reservar o dia inteiro e não combinar outra atração.
+  Abu Simbel fica a aproximadamente **280–300 km de Aswan**. O percurso rodoviário leva cerca de **3–3,5 h por trecho**; a excursão compartilhada pesquisada anuncia aproximadamente **10 h no total**. É uma jornada longa, com saída muito cedo: reservar o dia inteiro e não combinar outra atração.
 
   **Alternativas de deslocamento**
 
   <div class="transport-options" role="list" aria-label="Alternativas para visitar Abu Simbel desde Aswan">
     <article class="transport-option transport-option--preferred" role="listitem">
       <div class="transport-option__top"><strong>Excursão rodoviária compartilhada</strong><span class="transport-option__tag">Referência do roteiro</span></div>
-      <div class="transport-option__duration">Cerca de 10 h no total</div>
+      <div class="transport-option__duration">Cerca de 10 h no total</div>
       <p>É a premissa atual de planejamento. Procurar operador com pickup no hotel, ida e volta, horários definidos e confirmação explícita sobre ingresso e guia.</p>
     </article>
     <article class="transport-option" role="listitem">
       <div class="transport-option__top"><strong>Transfer rodoviário privado</strong><span class="transport-option__tag">Alternativa flexível</span></div>
-      <div class="transport-option__duration">3–3,5 h por trecho, mais visita</div>
+      <div class="transport-option__duration">3–3,5 h por trecho, mais visita</div>
       <p>Permite maior controle de horário e ritmo, mas exige cotação específica e confirmação de motorista, veículo, autorizações, espera no local e retorno a Aswan.</p>
     </article>
     <article class="transport-option" role="listitem">
@@ -1989,7 +1989,7 @@ Esta seção reúne os voos internacionais, os deslocamentos entre cidades-base,
 #### Orçamento individual — Egito
 **Estimativa modelada — não é cotação**
 
-**Escopo atualizado:** duas pessoas, quarto duplo confortável (categoria intermediária/4 estrelas bem avaliada, banheiro privativo e ar-condicionado), 16 dias porta a porta, 13 noites distribuídas em Cairo/Gizé (5), Aswan (4), Luxor (3) e Cairo final (1), voos internacionais desde/para Recife, dois voos domésticos (Cairo–Aswan e Luxor–Cairo), trem diurno ou transfer organizado Aswan–Luxor, deslocamentos locais, excursão compartilhada organizada de um dia a Abu Simbel desde Aswan, atrações principais, refeições regulares, seguro e vistos. A excursão compartilhada é estimada em aproximadamente 10 horas e exige saída muito cedo; o dia seguinte em Aswan fica livre para recuperação/margem. A estimativa não inclui pernoite em Abu Simbel, cruzeiro pelo Nilo, tumbas especiais nem entrada no interior de Quéops.
+**Escopo atualizado:** duas pessoas, quarto duplo confortável (categoria intermediária/4 estrelas bem avaliada, banheiro privativo e ar-condicionado), 16 dias porta a porta, 13 noites distribuídas em Cairo/Gizé (5), Aswan (4), Luxor (3) e Cairo final (1), voos internacionais desde/para Recife, dois voos domésticos (Cairo–Aswan e Luxor–Cairo), trem diurno ou transfer organizado Aswan–Luxor, deslocamentos locais, excursão compartilhada organizada de um dia a Abu Simbel desde Aswan, atrações principais, refeições regulares, seguro e vistos. A excursão compartilhada é estimada em aproximadamente 10 h e exige saída muito cedo; o dia seguinte em Aswan fica livre para recuperação/margem. A estimativa não inclui pernoite em Abu Simbel, cruzeiro pelo Nilo, tumbas especiais nem entrada no interior de Quéops.
 
 **Status da estimativa:** a faixa de R$ 37.200–54.000 foi originalmente modelada para março–abril e não foi recalculada para fevereiro–março de 2027, para o calendário de 24/02–09/03 nem para os efeitos operacionais do Ramadã/Eid. Portanto, deve ser tratada exclusivamente como referência histórica de provisão, não como orçamento vigente, atualizado ou validado. O escopo atual — dois voos domésticos, deslocamento entre Aswan e Luxor e excursão compartilhada a Abu Simbel — descreve a logística pretendida, mas não atualiza os preços. Recalcular passagens, hospedagem, transportes, alimentação e atrações com cotações equivalentes antes de usar qualquer total para decisão financeira. A variante com pernoite em Abu Simbel exige orçamento separado.
 
@@ -1997,8 +1997,8 @@ Esta seção reúne os voos internacionais, os deslocamentos entre cidades-base,
 - KAYAK indica voos REC–CAI de ida e volta normalmente entre R$ 7.012 e R$ 8.745 por pessoa para buscas com partida em abril nos últimos 12 meses; uma oferta recente foi inferior, mas sujeita a disponibilidade. Para 2027, a faixa internacional abaixo é uma provisão ampliada, não uma tarifa disponível: https://www.kayak.com.br/voos/Recife-Guararapes-Intl-REC/Cairo-CAI
 - Como referência de hospedagem, páginas de reserva indicam médias atuais de aproximadamente US$ 66/noite para hotel 4 estrelas no Cairo e US$ 108 em Aswan; em Luxor, uma amostra de hotéis acompanhados apresentou média de €97 para abril e €141 para hotel 4 estrelas em novembro. A amostra é pequena e não representa garantia para 2027: https://www.booking.com/city/eg/cairo.html ; https://www.booking.com/city/eg/aswan.html ; https://stayversus.com/en/egypt/luxor/prices/
 - Como referência indicativa, uma busca para março/2027 encontrou tarifas CAI–ASW de ida e volta desde cerca de EGP 10.404 em combinações específicas; não equivale a uma cotação do trecho de ida necessário ao roteiro nem garante franquia de bagagem: https://flycheapclub.com/en/from-cairo/explore/route-months/asw-2027/
-- O trem Aswan–Luxor tem duração indicativa de cerca de 3–4 h; preços variam por classe e serviço, e a compra para estrangeiros deve ser confirmada diretamente com o operador/agente: https://www.seat61.com/Egypt.htm
-- Excursão compartilhada a Abu Simbel desde Aswan: referência publicada em dezembro/2026 de US$ 40–70 por pessoa para transporte compartilhado (ingresso pode ser extra) e cerca de US$ 65 por pessoa para produto guiado com ingresso incluído; duração anunciada em torno de 10 horas. Para duas pessoas, provisionar aproximadamente US$ 130 (cerca de R$ 741 ao câmbio de modelagem de R$ 5,70/US$), antes de gorjetas/extras e sujeito a data e inclusões: https://www.theegyptguides.com/things-to-do/abu-simbel-day-trip-from-aswan/; opção all-inclusive para dois adultos aparece a US$ 260: https://www.haqqitours.com/en/egypt/aswan/tours/abu-simbel-temple-day-trip-from-aswan/
+- O trem Aswan–Luxor tem duração indicativa de cerca de 3–4 h; preços variam por classe e serviço, e a compra para estrangeiros deve ser confirmada diretamente com o operador/agente: https://www.seat61.com/Egypt.htm
+- Excursão compartilhada a Abu Simbel desde Aswan: referência publicada em dezembro/2026 de US$ 40–70 por pessoa para transporte compartilhado (ingresso pode ser extra) e cerca de US$ 65 por pessoa para produto guiado com ingresso incluído; duração anunciada em torno de 10 h. Para duas pessoas, provisionar aproximadamente US$ 130 (cerca de R$ 741 ao câmbio de modelagem de R$ 5,70/US$), antes de gorjetas/extras e sujeito a data e inclusões: https://www.theegyptguides.com/things-to-do/abu-simbel-day-trip-from-aswan/; opção all-inclusive para dois adultos aparece a US$ 260: https://www.haqqitours.com/en/egypt/aswan/tours/abu-simbel-temple-day-trip-from-aswan/
 
 **Câmbio de referência da modelagem (11/12/2026):** US$ 1 ≈ R$ 5,70 e EGP 1 ≈ R$ 0,1065. São taxas indicativas de mercado, não taxas garantidas de cartão, banco ou câmbio. Fontes: https://www.waverate.app/rates/usd-to-brl ; https://tollbit.forbes.com/advisor/money-transfer/currency-converter/egp-brl/
 
@@ -2023,7 +2023,7 @@ Esta seção reúne os voos internacionais, os deslocamentos entre cidades-base,
 
 #### Comparativo sazonal — fevereiro–março de 2027 x outubro–novembro de 2027
 
-**Limite desta comparação:** as faixas sazonais consideram a excursão compartilhada organizada de um dia a Abu Simbel desde Aswan, com jornada longa estimada em cerca de 10 horas e provisão de aproximadamente US$ 130 para duas pessoas com ingresso incluído. Não incluem pernoite no destino; confirmar duração, inclusões e operação para as datas.
+**Limite desta comparação:** as faixas sazonais consideram a excursão compartilhada organizada de um dia a Abu Simbel desde Aswan, com jornada longa estimada em cerca de 10 h e provisão de aproximadamente US$ 130 para duas pessoas com ingresso incluído. Não incluem pernoite no destino; confirmar duração, inclusões e operação para as datas.
 
 **Alternativa comparada:** outubro–novembro de 2027, com datas representativas de 01–16/11/2027 (16 dias porta a porta). O escopo é idêntico ao cenário principal: duas pessoas, 13 noites, mesmas cidades, atrações, conforto e bagagem. A comparação é climática; os orçamentos sazonais abaixo permanecem estimativas antigas e precisam ser refeitos antes de qualquer decisão financeira.
 
@@ -2135,7 +2135,7 @@ Reconfirmar regras com autoridades e companhia aérea antes da viagem.
 - Consultar clínica de medicina do viajante antes da partida para avaliar vacinas de rotina, hepatite A, febre tifoide e outras recomendações conforme histórico e itinerário. Levar medicamentos regulares na embalagem original e receita, se possível.
 - Beber água engarrafada lacrada, evitar gelo de origem desconhecida e preferir alimentos preparados na hora e bem cozidos. Higienizar as mãos e levar sais de reidratação oral.
 - Usar protetor solar, chapéu, óculos, calçado confortável e roupas leves. Levar uma camada para ambientes com ar-condicionado e noites mais frescas.
-- A assistência médica pode ser limitada fora dos grandes centros. O seguro deve cobrir atendimento, hospitalização, evacuação e repatriação; confirmar exclusões e contato 24h.
+- A assistência médica pode ser limitada fora dos grandes centros. O seguro deve cobrir atendimento, hospitalização, evacuação e repatriação; confirmar exclusões e contato 24 h.
 
 #### Acessibilidade
 - Sítios arqueológicos podem ter areia, pedra, degraus, rampas íngremes e pouca sombra. Consultar cada atração sobre acessibilidade antes de fechar o dia.
@@ -2261,7 +2261,7 @@ Pendências e decisões: a consolidar. Sugestões e alternativas não constituem
 
 - **11/12/2026 — atualização da Skill v1.10 (regra dos três meses):** o período principal fevereiro–março foi reancorado em 2027, com datas representativas de 23/02–10/03/2027; outubro–novembro/2027 passou a ser a alternativa comparável. As faixas de R$ 37,2–54,0 mil e R$ 38,1–55,7 mil foram mantidas como estimativas modeladas de planejamento, sem ajuste automático por ano, pois não há base tarifária futura suficiente para quantificar uma diferença confiável. Roteiro, 13 noites, categorias e contingência de 10% permanecem idênticos. Nenhuma reserva foi feita.
 
-- **11/12/2026 — adequação inicial à Skill v1.20:** incluída classificação A–E das atrações com acesso e serviços específicos do Egito; corrigida a classificação de Abu Simbel, retirando a excursão rodoviária de 3–3h30 por sentido da categoria de bate-volta. Mantida como possibilidade condicional a visita aérea sazonal no mesmo dia, sujeita a confirmação de horários, transfers e tempo útil; acrescentada a alternativa terrestre com pernoite. Incluída seção de hospedagem com áreas candidatas e critérios práticos de privacidade, segurança, localização, bagagem, preço total e clima. Nenhuma noite, base, orçamento ou decisão principal foi alterada; a escolha entre voo e pernoite permanece pendente de aprovação. Fontes de transporte consultadas em 11/12/2026.
+- **11/12/2026 — adequação inicial à Skill v1.20:** incluída classificação A–E das atrações com acesso e serviços específicos do Egito; corrigida a classificação de Abu Simbel, retirando a excursão rodoviária de 3–3 h 30 min por sentido da categoria de bate-volta. Mantida como possibilidade condicional a visita aérea sazonal no mesmo dia, sujeita a confirmação de horários, transfers e tempo útil; acrescentada a alternativa terrestre com pernoite. Incluída seção de hospedagem com áreas candidatas e critérios práticos de privacidade, segurança, localização, bagagem, preço total e clima. Nenhuma noite, base, orçamento ou decisão principal foi alterada; a escolha entre voo e pernoite permanece pendente de aprovação. Fontes de transporte consultadas em 11/12/2026.
 - **12/12/2026 — ajuste de fluxo de Abu Simbel:** a pernoite terrestre passou a ser a alternativa preferencial para estudo, mas não obrigatória. O calendário foi organizado como Aswan → Abu Simbel (uma noite) → Aswan, substituindo uma noite de Aswan em vez de acrescentar automaticamente uma noite ou dia. O dia de retorno fica sem excursões adicionais e preserva margem antes do voo Aswan–Cairo. A alternativa aérea no mesmo dia permanece condicional; se a logística terrestre não encaixar sem prejudicar o retorno, Abu Simbel continua opcional fora do calendário-base. Orçamento de referência não recalculado.
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
