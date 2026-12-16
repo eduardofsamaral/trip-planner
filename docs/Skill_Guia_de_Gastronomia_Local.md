@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.4  
+**Versão:** 3.6  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -228,7 +228,7 @@ A ficha deve permanecer compacta e visualmente subordinada às fichas de atraç�
 
 ### 10.2 Ficha própria de restaurante ou mercado
 
-Usar o mesmo include com `type="restaurant"`. Esta variante é um componente próprio, não uma ficha de prato ampliada.
+Usar o include independente `trip/restaurant-card.html`. Não passar `type` nem reutilizar a lógica condicional de `trip/food-card.html`; cada componente possui estrutura e parâmetros próprios.
 
 - **Cabeçalho:** nome do estabelecimento, eyebrow com especialidade/área e etiqueta de evidência. Não confundir evidência de oferta com prioridade editorial ou estado operacional.
 - **Imagem horizontal:** usar proporção aproximada de 13:8, com área de referência de **260 × 160 px em desktop** (coluna de 220–260 px), sem ampliar a foto a ponto de competir com o nome e a descrição. A descrição fica alinhada pelo topo à direita, sem centralização vertical nem grandes áreas vazias. Em telas estreitas, a imagem ocupa a largura disponível com altura de referência de **180 px**, mantendo corte proporcional com `object-fit: cover`.
@@ -241,6 +241,15 @@ Usar o mesmo include com `type="restaurant"`. Esta variante é um componente pr�
 - **Funcionamento:** pesquisar dias e horários. Se não houver confirmação confiável, apresentar “Não confirmado”, “Horário divergente” ou “Não encontrado”, sem inventar horário.
 - **Fontes e canais:** distinguir site oficial, menu oficial, reservas oficiais e plataformas de terceiros. Um link não significa disponibilidade ou reserva efetuada.
 - **Responsividade:** em telas estreitas, empilhar imagem e descrição; reduzir colunas de indicadores para duas e depois uma, sem rolagem horizontal. Manter o crédito abaixo da composição e alinhado à esquerda.
+
+### 10.2.4 Disclosure de restaurantes com subseções estruturadas
+
+- O toggle “Menu e informações práticas” deve seguir a mesma linguagem visual e interação de “Ingredientes, experiência e onde encontrar” (linha divisória, resumo textual simples e sinal +/−), mantendo HTML, classes estruturais e CSS próprios do componente de restaurante.
+- O conteúdo deve usar o mesmo grid de subseções dos pratos: dois blocos responsivos com título em caixa alta, linha inferior e corpo Markdown. Exemplos: “Oferta e menu”, “Horários, preços e pagamento”.
+- Endereço/contato e fontes ficam em blocos próprios abaixo da grade, sem serem comprimidos no mesmo parágrafo das subseções.
+- Não repetir “Menu e informações práticas” como título interno. O summary nomeia o conjunto; os títulos dos blocos nomeiam cada assunto.
+- Separar cada assunto em parágrafos Markdown reais; não condensar todo o conteúdo num único parâmetro/linha.
+- O include `trip/restaurant-card.html` mantém estrutura HTML própria, sem depender do include de pratos. Pode compartilhar apenas tokens visuais e convenções de interação (linha divisória, summary textual, foco visível e sinal +/−), sem compartilhar a árvore DOM ou condicionais Liquid.
 
 ### 10.2.3 Formatação interna dos detalhes de restaurantes
 
@@ -326,3 +335,6 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 - **3.3 — 16/12/2026:** indicadores de restaurantes passam a seguir o modelo das atrações, garantindo densidade informativa também em fichas sem imagem; o toggle permanece no padrão textual compartilhado com os pratos.
 
 - **3.4 — 16/12/2026:** detalhamento interno dos restaurantes passa a usar subseções, parágrafos curtos, links contextuais e hierarquia tipográfica preservada.
+
+- **3.5 — 16/12/2026:** disclosure dos restaurantes passa a usar subseções, conteúdo Markdown separado e bloco próprio de contato/fontes.
+- **3.6 — 16/12/2026:** fichas de restaurantes separadas em `trip/restaurant-card.html`; `trip/food-card.html` passa a atender somente pratos e bebidas. Compartilhamento limitado à linguagem visual, sem condicionais Liquid ou árvore DOM comum.

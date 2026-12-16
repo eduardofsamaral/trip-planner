@@ -715,9 +715,8 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
 
 ##### Restaurantes
 
-{% include trip/food-card.html
+{% include trip/restaurant-card.html
   heading_level="6"
-  type="restaurant"
   title="Koshary Abou Tarek"
   eyebrow="Restaurante · Downtown Cairo"
   tag="Oferta associada"
@@ -735,8 +734,12 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
   fact3_icon="/assets/icons/clock.svg"
   fact3_label="Funcionamento"
   fact3_value="Horário divergente · confirmar"
-  detail1_title="Menu e informações práticas"
-  detail1_content="O koshari é a especialidade associada. Agregador de cardápios consultado em 07/12/2026 lista quatro tamanhos por EGP 55–110; são valores secundários, não um menu oficial confirmado. <a href='https://menuwy.com/en/eg/cairo/koshary-abou-tarek'>Menuwy — preços listados</a>. Telefone listado: +20 2 2577 5935. Horários divergem entre diretórios (07h–01h e 09h–00h); pagamento por cartão aparece em uma listagem, mas não foi confirmado pelo restaurante. Confirmar horário, preço, forma de pagamento e acessibilidade diretamente. <a href='https://restaurantguru.com/Abou-Tarek-Cairo'>Restaurant Guru</a> · <a href='https://holiplo.com/pt/cairo/p/abou-tarek'>Holiplo</a>."
+  detail1_title="Oferta e menu"
+  detail1_content="O koshari é a especialidade associada ao estabelecimento. Um agregador consultado em 07/12/2026 lista quatro tamanhos por EGP 55–110; são valores secundários, não um menu oficial confirmado. <a href='https://menuwy.com/en/eg/cairo/koshary-abou-tarek'>Menuwy — preços listados</a>."
+  detail2_title="Horários, preços e pagamento"
+  detail2_content="**Horários:** diretórios divergem entre 07h–01h e 09h–00h; não foi localizada confirmação em canal oficial. **Pagamento:** cartão aparece em uma listagem, mas não foi confirmado pelo restaurante. Confirmar horário, preço e forma de pagamento diretamente. Telefone listado: +20 2 2577 5935. <a href='https://restaurantguru.com/Abou-Tarek-Cairo'>Restaurant Guru</a> · <a href='https://holiplo.com/pt/cairo/p/abou-tarek'>Holiplo</a>."
+  where_title="Endereço e contato"
+  where_content="16 Maarouf St., esquina com Champollion St., Downtown Cairo. Telefone listado: +20 2 2577 5935. Confirmar diretamente antes da visita."
   links_html="<a href='https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304'>Endereço e perfil comercial</a> · <a href='https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/'>História do restaurante</a> · <a href='https://viajar.elperiodico.com/planes/mejores-restaurantes-egipto-vistas-guiza'>Fotografia editorial mais recente para consulta</a> — não incorporada por licença não identificada."
 %}
 
@@ -1021,9 +1024,8 @@ pavilhões, colunatas, relevos e paisagem da ilha.
 
 ##### Restaurantes
 
-{% include trip/food-card.html
+{% include trip/restaurant-card.html
   heading_level="6"
-  type="restaurant"
   title="Nubian Dreams Restaurant & Café"
   eyebrow="Restaurante · Ilha Elefantina, Aswan"
   tag="Culinária núbia indicada"
@@ -1038,8 +1040,12 @@ pavilhões, colunatas, relevos e paisagem da ilha.
   fact3_icon="/assets/icons/clock.svg"
   fact3_label="Funcionamento"
   fact3_value="Não confirmado · verificar antes da travessia"
-  detail1_title="Menu e informações práticas"
-  detail1_content="Fontes secundárias citam tagine núbio, tagine de frango, café da manhã núbio servido em cerâmica e sobremesa núbia com chá. Um diretório também mostra menu enviado por usuários, mas não é possível confirmar se está atualizado. <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide — pratos e dados práticos</a> · <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan/menu'>Restaurant Guru — menu enviado por usuários</a>. Oferta indicada, não confirmada em menu oficial. Telefone listado: +20 11 1554 3346. <strong>Funcionamento:</strong> não há horário semanal confiável confirmado. As fontes consultadas divergem: Restaurant Guru lista 24 horas todos os dias; Open Travel Guide diz que os horários não são publicados, com funcionamento diário e fechamento por volta da meia-noite nos fins de semana; Tripadvisor exibe informação semanal inconsistente. Não tratar 24 horas como garantido: ligar ou consultar a página oficial/social antes de atravessar para a ilha. <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan'>Restaurant Guru — horários listados</a> · <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide — horário não publicado</a> · <a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Tripadvisor — listagem divergente</a>. Preços secundários variam de EGP 180–320 a EGP 200–400 por pessoa; tratar como faixa indicativa, não confirmada. Um diretório informa cartões aceitos, mas confirmar diretamente. Verificar a última balsa pública antes de jantar na ilha. <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide</a> · <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan'>Restaurant Guru — horário, faixa e contato</a> · <a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Tripadvisor — endereço e telefone listados</a>."
+  detail1_title="Oferta e menu"
+  detail1_content="**Oferta indicada, não confirmada:** fontes secundárias citam tagine núbio, tagine de frango, café da manhã núbio servido em cerâmica e sobremesa núbia com chá. Um diretório também mostra menu enviado por usuários, mas não é possível confirmar se está atualizado.\n\nFontes: <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide — pratos e dados práticos</a> · <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan/menu'>Restaurant Guru — menu enviado por usuários</a>."
+  detail2_title="Horários, preços e pagamento"
+  detail2_content="**Funcionamento:** não há horário semanal confiável confirmado. As fontes divergem: Restaurant Guru lista 24 horas todos os dias; Open Travel Guide diz que os horários não são publicados e menciona fechamento por volta da meia-noite nos fins de semana; Tripadvisor exibe informação semanal inconsistente. Não tratar 24 horas como garantido. Ligar ou consultar a página oficial/social antes de atravessar para a ilha.\n\n**Preços:** fontes secundárias indicam EGP 180–320 ou EGP 200–400 por pessoa. Usar apenas como faixa indicativa, não confirmada. Um diretório informa cartões aceitos, mas confirmar diretamente. Verificar a última balsa pública antes de jantar na ilha.\n\nFontes: <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan'>Restaurant Guru — horários, faixa e contato</a> · <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide — horário não publicado</a> · <a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Tripadvisor — listagem divergente</a>."
+  where_title="Endereço e contato"
+  where_content="Telefone listado: +20 11 1554 3346. Confirmar diretamente antes da visita. A travessia depende da balsa pública."
   links_html="<a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Consultar galeria externa</a> — não incorporada por direitos de reutilização não identificados."
 %}
 
@@ -1486,9 +1492,8 @@ Restaurant Guru lista faixa geral de EGP 200–600 por pessoa; outra fonte estim
 
 Fontes: <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — faixa de preços</a> · <a href='https://www.bookingmentor.com/sofra-restaurant-cafe'>BookingMentor — relato de menu e preços</a>.
 {% endcapture %}
-{% include trip/food-card.html
+{% include trip/restaurant-card.html
   heading_level="6"
-  type="restaurant"
   title="Sofra Restaurant & Café"
   eyebrow="Restaurante · centro de Luxor"
   tag="Culinária egípcia indicada"

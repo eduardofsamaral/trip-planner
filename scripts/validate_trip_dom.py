@@ -211,8 +211,8 @@ def validate(path):
         levels = [node.tag for node in timeline_headings]
         raise ValueError(f"linha do tempo: títulos diários devem ser H5; encontrados {levels}")
 
-    # Cards locais usam H5 para o título e H6 para detalhamentos internos.
-    for card_class in ("experience-card", "food-card"):
+    # Cards locais usam H5 para o título e H6 para detalhamentos internos; restaurantes H6 usam contêineres neutros.
+    for card_class in ("experience-card", "food-card", "restaurant-card"):
         cards = [
             node for node in descendants(content, "article")
             if has_class(node, card_class)
