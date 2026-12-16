@@ -917,3 +917,14 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 - Manter a mesma convenção entre componentes equivalentes. Os títulos internos de `experience-card`, `food-card` e `restaurant-card` devem usar `var(--atlas-muted)`, salvo exceção editorial documentada e aprovada.
 - Preservar tipografia, peso, espaçamento, bordas e estrutura ao corrigir apenas a cor. Validar desktop e mobile e conferir o CSS efetivamente aplicado no componente.
 - Para momento/tipo de refeição, usar `clock.svg`; `utensils.svg` identifica especialidade/perfil culinário. Não usar composição de relógio com talheres, que se mostrou ambígua na inspeção do site publicado.
+
+
+### 5.30 — 16/12/2026: refinamento comparativo de bairros, hospedagem e restaurantes
+
+- Em cards de bairros, classificar ressalvas como **compromissos da região** (padrão neutro e compacto), **pontos de atenção** (destaque moderado) ou **atenção importante** (aviso mais evidente). A classificação deve refletir a gravidade real; não tratar todo trade-off como risco.
+- O texto de ressalva permanece sempre visível. Não esconder distância, ruído, dependência de transporte, restrições ou riscos em disclosures.
+- Em hospedagem, adotar composição comparativa com imagem lateral opcional, prioridade e estado de validação, avaliação contextualizada e indicadores compactos de preço, localização e acomodação. A imagem deve ocupar uma fração do card, nunca a largura total no desktop; em mobile, pode passar para a faixa superior.
+- Imagens de propriedades só podem ser usadas quando a propriedade estiver identificada corretamente e a origem, autorização/licença e crédito forem verificáveis. Sem imagem adequada, omitir o campo e preservar o layout sem espaço vazio.
+- Indicadores são atalhos de leitura, não substituem os dados completos de preço/datas e quarto/privacidade. Não inferir centralidade, categoria, cama, banheiro, serviços, preço ou elegibilidade sem evidência; marcar explicitamente o que precisa de confirmação.
+- Em restaurantes, ampliar moderadamente a fotografia lateral (referência desktop: 280–320 px de largura e 175–190 px de altura), mantendo texto ao lado. Em telas estreitas, empilhar imagem e texto sem rolagem horizontal.
+- Manter contratos, classes e estilos específicos de cada componente. Compartilhar apenas tokens e princípios de hierarquia; não unificar DOM ou classes estruturais.

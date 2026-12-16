@@ -874,10 +874,10 @@ img { border-radius: 12px; }
 .restaurant-card--compact .restaurant-card__tag { flex: 0 0 auto; padding: .42rem .78rem; border: 1px solid var(--atlas-line); border-radius: var(--atlas-radius-pill); color: var(--atlas-muted); background: var(--atlas-soft); font-size: .76rem; font-weight: 700; line-height: 1.35; }
 .restaurant-card--compact .restaurant-card__tag--evidence { border-color: var(--atlas-border-neutral); background: var(--atlas-surface-success); color: var(--atlas-text-success); }
 .restaurant-card--compact .restaurant-card__tag--status { border-color: var(--atlas-border-strong); background: var(--atlas-surface-info); color: var(--atlas-text-info); }
-.restaurant-card--compact .restaurant-card__restaurant-overview { display: grid; grid-template-columns: minmax(220px, 260px) minmax(0, 1fr); align-items: start; gap: 1rem; margin: .25rem 0 0; }
+.restaurant-card--compact .restaurant-card__restaurant-overview { display: grid; grid-template-columns: minmax(260px, 300px) minmax(0, 1fr); align-items: start; gap: 1rem; margin: .25rem 0 0; }
 .restaurant-card--compact .restaurant-card__restaurant-overview:not(:has(.restaurant-card__photo)) { grid-template-columns: 1fr; }
 .restaurant-card--compact .restaurant-card__photo { max-width: none; margin: 0; overflow: hidden; border-radius: var(--atlas-radius-sm); background: var(--atlas-soft); }
-.restaurant-card--compact .restaurant-card__photo img { display: block; width: 100%; height: 160px; max-height: 160px; object-fit: cover; border-radius: var(--atlas-radius-sm); }
+.restaurant-card--compact .restaurant-card__photo img { display: block; width: 100%; height: 185px; max-height: 185px; object-fit: cover; border-radius: var(--atlas-radius-sm); }
 .restaurant-card--compact .restaurant-card__lead { align-self: start; margin: .15rem 0 0; color: var(--atlas-ink); font-size: .92rem; line-height: 1.55; }
 .restaurant-card--compact .restaurant-card__restaurant-credit { margin: .35rem 0 .75rem; color: var(--atlas-muted); font-size: var(--atlas-font-size-xs); line-height: 1.4; text-align: left; }
 .restaurant-card--compact .restaurant-card__restaurant-credit a { color: inherit; text-decoration: underline; }
@@ -1139,10 +1139,21 @@ img { border-radius: 12px; }
   border-radius: 13px;
   background: var(--atlas-card);
 }
-.stay-card__header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5rem 1rem; }
+.stay-card__top { display: grid; grid-template-columns: minmax(0, 1fr); gap: .9rem; }
+.stay-card__top:has(.stay-card__photo) { grid-template-columns: minmax(170px, 30%) minmax(0, 1fr); align-items: start; }
+.stay-card__photo { min-width: 0; margin: 0; overflow: hidden; border-radius: var(--atlas-radius-sm); background: var(--atlas-soft); }
+.stay-card__photo img { display: block; width: 100%; aspect-ratio: 4 / 5; max-height: 250px; object-fit: cover; border-radius: var(--atlas-radius-sm); }
+.stay-card__photo figcaption { padding: .3rem .1rem 0; color: var(--atlas-muted); font-size: var(--atlas-font-size-xs); line-height: 1.35; }
+.stay-card__top-content { min-width: 0; }
+.stay-card__header { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: .5rem 1rem; }
 .stay-card__title { margin: 0; color: var(--atlas-accent-dark); font-size: var(--atlas-font-size-lg); }
 .stay-card__status { color: var(--atlas-muted); font-size: .72rem; font-weight: 600; text-align: right; }
 .stay-card__area { margin: .25rem 0 .65rem; color: var(--atlas-muted); font-size: .85rem; }
+.stay-card__indicators { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; margin: .9rem 0 .75rem; }
+.stay-card__indicator { display: grid; grid-template-columns: 1.15rem minmax(0, 1fr); column-gap: .45rem; align-items: center; min-width: 0; padding: .55rem .65rem; border: 1px solid var(--atlas-line); border-radius: var(--atlas-radius-md); background: var(--atlas-soft); }
+.stay-card__indicator img { grid-row: span 2; width: 1.1rem; height: 1.1rem; object-fit: contain; border-radius: 0; }
+.stay-card__indicator span { color: var(--atlas-muted); font-size: .66rem; font-weight: 750; letter-spacing: .045em; text-transform: uppercase; }
+.stay-card__indicator strong { color: var(--atlas-accent-dark); font-size: .88rem; line-height: 1.3; overflow-wrap: anywhere; }
 .stay-card__facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .65rem; margin: .75rem 0; }
 .stay-card__facts div { min-width: 0; }
 .stay-card__facts dt { color: var(--atlas-muted); font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
@@ -1196,9 +1207,15 @@ img { border-radius: 12px; }
 
 @media (max-width: 520px) {
   .region-card { padding: .8rem; }
+  .stay-card__top:has(.stay-card__photo) { grid-template-columns: minmax(0, 1fr); }
+  .stay-card__photo img { aspect-ratio: 16 / 9; max-height: 220px; }
   .stay-card__header { align-items: flex-start; flex-direction: column; }
   .stay-card__labels { justify-items: start; }
+  .stay-card__indicators { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .stay-card__status { text-align: left; }
+}
+@media (max-width: 380px) {
+  .stay-card__indicators { grid-template-columns: 1fr; }
 }
 
 
@@ -1208,11 +1225,20 @@ img { border-radius: 12px; }
    comparação essencial visível, contexto opcional recolhível e ressalvas sempre expostas. */
 .region-card__caution,
 .stay-card__caution {
-  margin: .7rem 0 0;
-  padding: .7rem .8rem;
-  border-left: 3px solid var(--atlas-accent);
-  border-radius: 0 9px 9px 0;
-  background: var(--atlas-soft, rgba(120,120,100,.07));
+  margin: .55rem 0 0;
+  padding: .45rem .65rem;
+  border-left: 2px solid var(--atlas-muted);
+  border-radius: 0 7px 7px 0;
+  background: transparent;
+}
+.region-card__caution--caution {
+  border-left-color: var(--atlas-text-warning-strong);
+  background: var(--atlas-surface-warning);
+}
+.region-card__caution--critical {
+  border-left-width: 3px;
+  border-left-color: var(--atlas-text-warning-strong);
+  background: var(--atlas-surface-warning);
 }
 .region-card__caution strong,
 .stay-card__caution strong {
@@ -1226,8 +1252,8 @@ img { border-radius: 12px; }
 .stay-card__caution p {
   margin: 0;
   color: var(--atlas-ink);
-  font-size: .82rem;
-  line-height: 1.5;
+  font-size: .8rem;
+  line-height: 1.45;
 }
 .region-card__details,
 .stay-card__details {
