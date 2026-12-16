@@ -814,22 +814,26 @@ Fontes consultadas em 15/12/2026: [Lonely Planet — bairros de Cairo](https://w
 
 | Propriedade | Região/endereço | Evidência atual localizada | Adequação e pendências |
 |---|---|---|---|
-| **Tahrir Plaza Suites** | 19 Meret Basha Street, Tahrir Square; Downtown/Qasr el-Nil | Canal próprio de reservas descreve quartos duplos Deluxe (18 m²), Queen (20–22 m²) e King, com banheiro privativo e ar-condicionado. O calendário público acessível nesta consulta não exibe 24/02–01/03/2027; sem tarifa completa para as datas. [Reservas e categorias oficiais](https://app.inn-connect.com/book/properties/Tahrir%20Plaza%20Suites) | Forte aderência territorial e categorias compatíveis com dois hóspedes; selecionar uma categoria dupla específica e obter cotação total de 5 noites, taxas, cancelamento e disponibilidade. Ruído e condição da unidade ainda precisam de avaliação recente. |
-| **Grand City Palace Hotel** | Al Amir Kedadar, Downtown/Tahrir | Booking.com lista Deluxe Double ou Twin para 2 hóspedes; quartos descritos com banheiro privativo e ar-condicionado. Nota 8,3/10 em 160 avaliações; sem tarifa verificável para 24/02–01/03/2027 nesta consulta. [Booking — propriedade e categorias](https://www.booking.com/hotel/eg/grand-city-palace-abdeen.html) | Alternativa econômica e central; confirmar categoria/cama escolhida, estado de manutenção, ruído, total com taxas, cancelamento e disponibilidade. |
+| **Tahrir Plaza Suites** | 19 Meret Basha Street, Tahrir Square; Downtown/Qasr el-Nil | Canal oficial descreve Deluxe Double (18 m²), Queen (20–22 m²) e King, com banheiro privativo e ar-condicionado. Calendário consultado sem tarifa para 24/02–01/03/2027. [Categorias e reservas](https://app.inn-connect.com/book/properties/Tahrir%20Plaza%20Suites) | Cotar uma categoria dupla específica para 5 noites; confirmar total, taxas, cancelamento e disponibilidade. Ruído e condição atual da unidade pendentes. |
+| **Grand City Palace Hotel** | Al Amir Kedadar, Downtown/Tahrir | Booking.com descreve Deluxe Double/Twin para 2 pessoas, banheiro privativo e ar-condicionado; nota 8,3/10 (160 avaliações). Sem tarifa verificável para as datas. [Propriedade e categorias](https://www.booking.com/hotel/eg/grand-city-palace-abdeen.html) | Alternativa central para cotação paralela; validar cama, manutenção, ruído, total com taxas, cancelamento e disponibilidade. |
 | **Steigenberger Hotel El Tahrir Cairo** | 2 Kasr Al Nile, Qasr El Nil; Downtown/Tahrir | Perfil local: 4,7/5 em 2.853 avaliações; localização central. [Site oficial](https://hrewards.com/en/steigenberger-hotel-el-tahrir-cairo) | Referência de conforto e localização. Pode pressionar o teto; consultar total final e ruído de quartos voltados à praça. |
-| **Novotel Cairo El Borg** | 3 Saraya El Gezira St.; Zamalek/Gezira | Perfil local: 4,1/5 em 1.894 avaliações; a cerca de 1,5 km do Museu Egípcio segundo descrição de localização. [Accor](https://all.accor.com/hotel/6600/index.en.shtml) | Comparador de Zamalek, com estrutura hoteleira. Confirmar se tarifa total fica no teto, tipo de cama, banheiro e custo dos deslocamentos. |
-| **Hilton Cairo Zamalek Residences** | 21 Mohammed Mazhar, Zamalek | Perfil local: 4,7/5 em 3.304 avaliações; entorno com restaurantes e serviços caminháveis em parte da ilha. [Hilton](https://www.hilton.com/en/hotels/caizrhi-hilton-cairo-zamalek-residences/) | Referência de conforto, provavelmente sensível ao teto. Só considerar elegível após cotação total e confirmação da unidade. |
-| **Kempinski Nile Hotel Garden City** | 12 Ahmed Ragheb, Garden City | Perfil local: 4,8/5 em 7.136 avaliações. [Site oficial](https://www.kempinski.com/en/nile-hotel) | Mantido como referência territorial/de padrão, não como opção presumidamente compatível com o teto. Garden City só vence se endereço e serviços próximos funcionarem a pé. |
+| **Novotel Cairo El Borg** | 3 Saraya El Gezira St.; Zamalek/Gezira | Perfil local: 4,1/5 (1.894 avaliações); cerca de 1,5 km do Museu Egípcio segundo a fonte. [Accor](https://all.accor.com/hotel/6600/index.en.shtml) | Comparador territorial; cotar total, cama, banheiro e deslocamentos se Zamalek avançar. |
+| **Hilton Cairo Zamalek Residences** | 21 Mohammed Mazhar, Zamalek | Perfil local: 4,7/5 (3.304 avaliações); restaurantes e serviços caminháveis em parte da ilha. [Hilton](https://www.hilton.com/en/hotels/caizrhi-hilton-cairo-zamalek-residences/) | Referência de conforto; confirmar total e unidade antes de avaliar elegibilidade. |
+| **Kempinski Nile Hotel Garden City** | 12 Ahmed Ragheb, Garden City | Perfil local: 4,8/5 (7.136 avaliações). [Site oficial](https://www.kempinski.com/en/nile-hotel) | Referência territorial/de padrão, não opção presumidamente dentro do teto; Garden City depende de serviços caminháveis no endereço exato. |
 
 **Síntese visual — prioridade de pesquisa e alternativas:**
 
-{% include trip/stay-card.html name="Steigenberger Hotel El Tahrir Cairo" priority="reference" status="Cotação observada — unidade por validar" area="Downtown / Qasr el-Nil / Tahrir" fit="Localização alinhada à região principal recomendada. É a referência de padrão para comparar com hotéis menores do entorno." price="US$ 676 total / 5 noites (24/02–01/03/2027), 2 adultos, somente hospedagem; impostos e taxas incluídos na tarifa publicada. Preço observado na publicação; revalidar no checkout antes de qualquer decisão." privacy="O hotel anuncia quartos duplos com banheiro privativo e ar-condicionado; a categoria anunciada não foi vinculada à tarifa observada de 5 noites." conditions="Categoria e cama exatas, disponibilidade atual, cancelamento e política de pagamento precisam ser reabertos no checkout. Tarifa de referência, não reserva." url="https://traveldeals.com/deals/steigenberger-hotel-el-tahrir-cairo-2027-02-24-7n-nr" %}
+A síntese apresenta apenas propriedades com ação definida nesta etapa: cotação prioritária ou referência direta de mercado. Novotel Cairo El Borg, Hilton Cairo Zamalek Residences e Kempinski Nile Hotel permanecem no inventário como comparadores territoriais; não recebem card individual porque não há cotação datada nem validação prioritária registrada para eles nesta rodada.
+
+{% include trip/stay-card.html name="Steigenberger Hotel El Tahrir Cairo" priority="reference" status="Cotações observadas — unidades por validar" area="Downtown / Qasr el-Nil / Tahrir" fit="Localização alinhada à região principal recomendada. É a referência de padrão para comparar com hotéis menores do entorno." price="Bloco inicial: US$ 676 total / 5 noites (24/02–01/03/2027), 2 adultos, somente hospedagem; impostos e taxas incluídos na tarifa publicada. Noite final: US$ 162 total / 1 noite (08–09/03/2027), na mesma propriedade. São blocos e tarifas independentes, não uma estadia contínua nem uma cotação combinada; revalidar ambos no checkout." privacy="O hotel anuncia quartos duplos com banheiro privativo e ar-condicionado; nenhuma das duas tarifas foi vinculada a uma categoria/unidade específica com esses requisitos." conditions="Para cada bloco, confirmar categoria e cama exatas, disponibilidade, banheiro privativo da unidade tarifada, cancelamento e política de pagamento. Referência de mercado, não seleção nem reserva." url="https://traveldeals.com/deals/steigenberger-hotel-el-tahrir-cairo-2027-02-24-7n-nr" %}
 
 
 {% include trip/stay-card.html name="Tahrir Plaza Suites" priority="primary" status="Categoria dupla documentada — sem cotação para as datas" area="Downtown / Tahrir — 19 Meret Basha Street" fit="Localização muito aderente ao eixo Tahrir e ao Museu Egípcio; mantém a base caminhável recomendada." price="Sem total confirmado para 24/02–01/03/2027 (5 noites), 2 adultos e 1 quarto. O calendário público consultado não apresentou essas datas." privacy="As categorias Hathor Deluxe Double (18 m²), Queen (20–22 m²) e King têm banheiro privativo e ar-condicionado descritos no canal de reservas." conditions="Escolher categoria dupla específica; confirmar disponibilidade, tarifa total com impostos/taxas, cancelamento, cama, ruído e condição atual da unidade. Nenhuma reserva." url="https://app.inn-connect.com/book/properties/Tahrir%20Plaza%20Suites" %}
 {% include trip/stay-card.html name="Grand City Palace Hotel" priority="alternative" status="Categoria dupla documentada — sem cotação para as datas" area="Downtown / entorno de Tahrir — Al Amir Kedadar" fit="Localização central e potencialmente econômica; boa alternativa para cotação paralela ao Steigenberger." price="Sem tarifa confirmada para 24/02–01/03/2027 (5 noites), 2 adultos e 1 quarto. Preços de outras datas não foram usados como cotação." privacy="Booking.com descreve quartos Deluxe Double ou Twin para 2 hóspedes, com banheiro privativo e ar-condicionado." conditions="Nota publicada 8,3/10 em 160 avaliações. Confirmar configuração de cama, manutenção, ruído, total com impostos/taxas, cancelamento e disponibilidade." url="https://www.booking.com/hotel/eg/grand-city-palace-abdeen.html" %}
 
-**Leitura comparativa:** Tahrir Plaza Suites e Grand City Palace são os primeiros a cotar pela localização e possibilidade de caber no teto; Steigenberger é a comparação de padrão em Downtown. Novotel e Hilton Zamalek testam se a conveniência e o conforto de Zamalek compensam o deslocamento e o preço. Kempinski permanece apenas como referência de Garden City. O Steigenberger apresentou US$ 676 para o bloco inicial e US$ 162 para a noite final, ambos abaixo dos tetos parciais do Cairo; ainda falta vincular cada tarifa a uma unidade com banheiro privativo e revalidar taxas/condições. Tahrir Plaza Suites e Grand City Palace continuam como alternativas de localização; as categorias duplas com banheiro privativo e climatização estão documentadas, mas sem cotação para as datas.
+**Leitura comparativa:** Tahrir Plaza Suites e Grand City Palace são os primeiros a cotar; Steigenberger é a referência de padrão em Downtown. Novotel e Hilton permitem testar Zamalek; Kempinski permanece como referência de Garden City. Para o Steigenberger, há duas tarifas observadas independentes: US$ 676 no bloco inicial (5 noites) e US$ 162 na noite final (1 noite). Ambas são preliminares até que cada tarifa seja vinculada à categoria/unidade com banheiro privativo e às respectivas condições. Tahrir Plaza Suites e Grand City Palace têm categorias duplas documentadas, mas seguem sem cotação para as datas.
+
+---
 
 #### Bate-voltas e excursões desde Cairo/Gizé
 
@@ -1695,7 +1699,9 @@ Classificação aplicada apenas às atrações deste roteiro: **A** — transpor
 
 <!-- PUBLIC:START -->
 
-## Planejamento transversal — calendário, mapas e transportes
+## Planejamento da viagem
+
+<p class="trip-section-subtitle">Calendário, mapas e transportes</p>
 
 ### 12. Roteiro diário de referência
 
@@ -2017,7 +2023,9 @@ A comparação financeira abaixo ainda reproduz a modelagem anterior de março�
 
 <!-- PUBLIC:START -->
 
-## Preparação e controle
+## Preparação e informações práticas
+
+<p class="trip-section-subtitle">Documentos, segurança, custos e contatos de emergência</p>
 
 ### 16. Documentos, vistos e regras de entrada
 
@@ -2139,6 +2147,7 @@ Pendências e decisões: a consolidar. Sugestões e alternativas não constituem
 
 #### Histórico de alterações
 
+- **16/12/2026 — padronização dos títulos das seções transversais:** renomeadas “Planejamento transversal — calendário, mapas e transportes” e “Preparação e controle” para “Planejamento da viagem” e “Preparação e informações práticas”; adicionadas linhas secundárias explicativas com estilo discreto, preservando a hierarquia principal e todo o conteúdo subordinado.
 - **15/12/2026 — limpeza de redundância editorial:** removidos os cabeçalhos vazios “Planejamento transversal e execução” e “Preparação, controle e referências”; mantidos os títulos dos blocos C e D e todo o conteúdo subordinado, sem alteração do roteiro ou dos dados da viagem.
 - **15/12/2026 — correção do teto e distinção territorial:** elevado o limite de hospedagem para US$ 200/noite por quarto para duas pessoas, incluindo impostos e taxas, com teto agregado de US$ 2.600 para 13 noites. Formalizado que bairros adequados continuam na análise mesmo quando as propriedades encontradas excedem o teto; hotéis acima do limite permanecem apenas como referências, não como opções elegíveis.
 - **15/12/2026 — reorganização editorial da seção de hospedagem:** estruturada cada cidade-base na sequência perfil/logística, bairros/regiões e propriedades candidatas; criada subseção final de comparação global, requisitos eliminatórios e reconciliação orçamentária. Preservados rota, 13 noites e estado não selecionado/não reservado.

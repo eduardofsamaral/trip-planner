@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.10
+**Versão:** 5.13
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -429,7 +429,7 @@ Bairros e hospedagens são decisões relacionadas, mas pertencem a níveis difer
 - Cada região deve ter nome, classificação textual, acesso/posição no roteiro, conveniência cotidiana e compromissos/cuidados. Omitir campos sem evidência.
 - Usar iconografia funcional e acompanhada de rótulos textuais: localização, transporte, caminhabilidade/conveniência e compromissos. Ícones nunca substituem texto nem são o único indicador de estado.
 - Estados territoriais permitidos: recomendada, alternativa, alternativa condicional, experiência/visita e não recomendada como base. Não confundir “não recomendada como base” com destino descartado.
-- Destacar visualmente apenas a recomendação principal. Alternativas permanecem legíveis e comparáveis, sem competir em peso visual.
+- Destacar visualmente apenas a recomendação principal com reforço discreto e inequívoco (por exemplo, borda lateral mais espessa e fundo levemente diferenciado). Não depender apenas de mudança sutil de cor; alternativas permanecem neutras e comparáveis, sem sombras ou decoração excessiva.
 - Não usar nota, ranking ou selo de segurança absoluta. Explicitar micro-localização, limites e trade-offs.
 
 **Propriedades — componente `trip/stay-card.html`**
@@ -438,8 +438,11 @@ Bairros e hospedagens são decisões relacionadas, mas pertencem a níveis difer
 - Cada card apresenta nome, região/micro-localização, adequação ao roteiro, preço e datas, quarto/privacidade, condições/pendências e fonte direta.
 - O card prioritário pode receber destaque discreto; alternativas e referências não devem parecer aprovadas. Não usar cores como único meio de comunicar os estados.
 - Agrupar a leitura em candidatos prioritários e alternativas/referências quando isso reduzir ambiguidade. Não criar cards para preencher quantidade.
-- Não repetir o mesmo catálogo em cards e tabelas extensas sem função complementar. Quando uma tabela for mantida como inventário de evidências, deixar explícito que é material de triagem e evitar duplicar a mesma descrição integral.
+- Não repetir o mesmo catálogo em cards e tabelas extensas sem função complementar. Quando a tabela for inventário de evidências, identificá-la como triagem e manter nos cards apenas propriedades com ação concreta (cotação prioritária ou referência de mercado). Explicitar por que comparadores mantidos somente na tabela não aparecem na síntese visual.
+- Em tabelas de evidências, evitar células com parágrafos longos e ressalvas repetidas. Concentrar requisitos comuns em nota introdutória e deixar cada linha com evidência específica, link direto e pendência decisiva; preservar rastreabilidade.
 - Os componentes devem ter altura natural, ordem de leitura lógica, responsividade e funcionar sem hover ou JavaScript.
+- A hierarquia dos cabeçalhos Markdown deve cobrir tanto os títulos filhos diretos de `.trip-content` quanto os títulos filhos diretos de `.trip-city-section`.
+- Em seções transversais de nível principal, usar títulos curtos e funcionais; quando necessário, colocar o escopo do conteúdo em uma linha secundária com a classe `.trip-section-subtitle`, sem competir com o título nem alterar o nível hierárquico. Não depender apenas de seletores como `.trip-content > h4` após a introdução de wrappers de cidade-base; os títulos internos de cards e componentes devem manter seus estilos próprios.
 
 **Ordem editorial da subseção local**
 1. Síntese da estratégia de hospedagem (datas, noites, ocupação e teto).
@@ -701,3 +704,9 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 
 
 - **5.10 — 15/12/2026:** definido padrão editorial próprio para bairros/regiões e hospedagens: card territorial com recomendação principal e alternativas; card de propriedade com prioridade editorial independente do estado de validação; iconografia funcional sempre acompanhada de rótulos; aplicado como piloto no Egito.
+
+- **5.11 — 16/12/2026:** refinada a apresentação de bairros e hospedagens após revisão visual do Egito: destaque territorial mais perceptível sem excesso decorativo; escopo da síntese visual explicitado; tabelas mais concisas sem perda de evidência; cotações separadas por bloco identificadas no card; separação visual entre hospedagem e bate-voltas.
+
+- **5.12 — 16/12/2026:** corrigida a cobertura dos estilos de cabeçalhos Markdown após a introdução dos wrappers `.trip-city-section`; os estilos de H4/H5 agora alcançam os títulos locais dentro das seções sem sobrescrever cabeçalhos internos de componentes.
+
+- **5.13 — 16/12/2026:** padronizada a apresentação de seções transversais: títulos principais concisos e linhas secundárias explicativas discretas, sem competir com a hierarquia dos capítulos.
