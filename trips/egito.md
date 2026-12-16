@@ -2077,7 +2077,15 @@ A comparação financeira abaixo ainda reproduz a modelagem anterior de março�
 - O portal oficial exige passaporte válido por pelo menos 6 meses a partir da chegada. Levar impressão do e-Visa quando aplicável, itinerário e dados de hospedagem.
 - Solicitar somente pelo portal oficial: https://visa2egypt.gov.eg/.
 
-**Checklist:** passaporte com seis meses ou mais de validade; e-Visa aprovado e impresso, se aplicável; passagens de saída; hospedagens; seguro; cópias digitais e impressas dos documentos. Reconfirmar regras com autoridades e companhia aérea antes da viagem.
+#### Checklist de documentos
+- [ ] Passaporte com seis meses ou mais de validade.
+- [ ] e-Visa aprovado e impresso, se aplicável.
+- [ ] Passagens de saída.
+- [ ] Comprovantes/dados das hospedagens.
+- [ ] Seguro-viagem e contatos de assistência.
+- [ ] Cópias digitais e impressas dos documentos.
+
+Reconfirmar regras com autoridades e companhia aérea antes da viagem.
 
 ### 17. Segurança, saúde, cultura, contatos e contingências
 
@@ -2095,11 +2103,13 @@ A comparação financeira abaixo ainda reproduz a modelagem anterior de março�
 
 **Para ambos:** separar passaportes e dinheiro reserva; usar operadores com avaliações verificáveis; contratar seguro com cobertura médica, evacuação e repatriação; confirmar previamente documentos exigidos pelo hotel. Não levar drones sem autorização prévia; evitar manifestações e áreas com alertas oficiais.
 
-#### Saúde, prevenção e acessibilidade
+#### Saúde e prevenção
 - Consultar clínica de medicina do viajante antes da partida para avaliar vacinas de rotina, hepatite A, febre tifoide e outras recomendações conforme histórico e itinerário. Levar medicamentos regulares na embalagem original e receita, se possível.
 - Beber água engarrafada lacrada, evitar gelo de origem desconhecida e preferir alimentos preparados na hora e bem cozidos. Higienizar as mãos e levar sais de reidratação oral.
 - Usar protetor solar, chapéu, óculos, calçado confortável e roupas leves. Levar uma camada para ambientes com ar-condicionado e noites mais frescas.
-- A assistência médica e a acessibilidade podem ser limitadas fora dos grandes centros. O seguro deve cobrir atendimento, hospitalização, evacuação e repatriação; confirmar exclusões e contato 24h.
+- A assistência médica pode ser limitada fora dos grandes centros. O seguro deve cobrir atendimento, hospitalização, evacuação e repatriação; confirmar exclusões e contato 24h.
+
+#### Acessibilidade
 - Sítios arqueológicos podem ter areia, pedra, degraus, rampas íngremes e pouca sombra. Consultar cada atração sobre acessibilidade antes de fechar o dia.
 
 #### Contatos úteis e emergência
@@ -2115,38 +2125,41 @@ Guardar os números offline e nos telefones dos dois viajantes. Em emergência, 
 
 ### 18. Fontes consultadas e itens a reconfirmar
 
-#### Fontes oficiais e de referência
+#### Vistos, entrada e ingressos
 - [Egito — portal oficial de e-Visa](https://visa2egypt.gov.eg/)
+- [FAQ oficial do e-Visa egípcio](https://www.visa2egypt.gov.eg/eVisa/FAQ): elegibilidade de brasileiros, taxas de US$30/US$65 e validade mínima de passaporte de seis meses; reconfirmar antes da viagem.
 - [Ministério egípcio — tabela oficial de ingressos (PDF)](https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf)
 - [Venda oficial de ingressos de monumentos](https://egymonuments.com/)
 - [Grande Museu Egípcio — ingressos](https://tickets.gem.eg/)
+- [Tabela oficial de ingressos do Ministério do Turismo e Antiguidades](https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf): valores e horários publicados para sítios arqueológicos; confirmar novamente perto da visita.
+- [Ingressos oficiais do Grande Museu Egípcio](https://tickets.gem.eg/) e [notícia sobre reajuste em 01/11/2026](https://english.ahram.org.eg/NewsContent/1/1238/581222/Egypt/Tourism/-GEM-to-raise-ticket-prices-by-EGP--for-Egyptians%2C.aspx).
+
+#### Segurança, saúde e informações oficiais
+- [Experience Egypt — informações práticas e fotografia](https://www.experienceegypt.eg/en/UsefulInfo): orientação oficial sobre vestimenta, fotografia pessoal, restrições a imagens de crianças/cidadãos egípcios, drones e uso de dinheiro.
+- [Experience Egypt — FAQ](https://www.experienceegypt.eg/en/home/faq): roupa em locais religiosos, canais de reclamação e Polícia Turística (126).
 - [Aviso de segurança — Egito (Governo britânico)](https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security)
 - [Avisos de viagem — Egito (Governo australiano)](https://www.smartraveller.gov.au/destinations/africa/egypt)
+- [Governo dos Estados Unidos — aviso de viagem ao Egito](https://travel.state.gov/en/international-travel/travel-advisories/egypt.html): números locais 122 (polícia), 123 (ambulância), 126 (Polícia Turística) e 19654 (reclamações turísticas), além de riscos de assédio, golpes e limitações de atendimento médico em áreas remotas.
+- [Governo do Reino Unido — segurança no Egito](https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security): assédio, cautela com deslocamentos noturnos, golpes em áreas turísticas e restrições regionais.
+- [Embaixada do Brasil no Cairo — e-Consular](https://ec-cairo.itamaraty.gov.br/): canal oficial de serviços consulares; confirmar contatos de emergência antes da viagem.
 
+#### Transporte e excursões
 - Abu Simbel desde Aswan — distância, estrada, voo sazonal, transfers e alternativa com pernoite; guia independente atualizado em 02/12/2026: https://egypttravel.com/abu-simbel/getting-there/
 - Abu Simbel — comparação de ônibus, carro e avião; atualização de 19/11/2026: https://thisis-egypt.com/guides/abu-simbel-from-aswan-bus-or-plane
 - Horários publicados de voos Abu Simbel–Aswan e disponibilidade de ligação via Aswan; consultar novamente para as datas escolhidas: https://www.flightsfrom.com/ABS-ASW ; não há voo direto Abu Simbel–Cairo listado na consulta atual: https://www.directflights.com/ABS-CAI
 - Operador de transfers que descreve opção com retorno no dia seguinte e possibilidade de transfer até o aeroporto de Aswan, sujeito a confirmação: https://www.a2brides.com/aswan-transfers-private-transport
 - Dendera e Abydos desde Luxor — distâncias e duração de excursões consultadas em dezembro de 2026: https://egypttravel.com/abydos-dendera/getting-there/ ; https://www.theluxorguide.com/city/luxor/articles/the-dendera-and-abydos-day-trip-from-luxor-worth-making-time-for
-
 - [Egyptian National Railways — reserva online](https://obs.enr.gov.eg/o-city/obs/enr/railway/en/home): a página consultada informa que a reserva online é exclusiva para cidadãos egípcios e que a reserva para outras nacionalidades está em desenvolvimento; confirmar canal alternativo para brasileiros antes de planejar o trem.
-- [Experience Egypt — informações práticas e fotografia](https://www.experienceegypt.eg/en/UsefulInfo): orientação oficial sobre vestimenta, fotografia pessoal, restrições a imagens de crianças/cidadãos egípcios, drones e uso de dinheiro.
-- [Experience Egypt — FAQ](https://www.experienceegypt.eg/en/home/faq): roupa em locais religiosos, canais de reclamação e Polícia Turística (126).
-- [Governo dos Estados Unidos — aviso de viagem ao Egito](https://travel.state.gov/en/international-travel/travel-advisories/egypt.html): números locais 122 (polícia), 123 (ambulância), 126 (Polícia Turística) e 19654 (reclamações turísticas), além de riscos de assédio, golpes e limitações de atendimento médico em áreas remotas.
-- [Governo do Reino Unido — segurança no Egito](https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security): assédio, cautela com deslocamentos noturnos, golpes em áreas turísticas e restrições regionais.
-- [Embaixada do Brasil no Cairo — e-Consular](https://ec-cairo.itamaraty.gov.br/): canal oficial de serviços consulares; confirmar contatos de emergência antes da viagem.
 
-> Valores e regras são referências consultadas em dezembro de 2026, não garantias para a data futura. Reconfirmar preços, vistos, segurança e horários antes de reservar.
-
-**Fontes verificadas nesta revisão (15/12/2026):**
-- [EgyptTravel — normais climáticas mensais para Cairo, Luxor e Aswan](https://egypttravel.com/weather/): médias históricas WMO/EMA, não previsão diária.
-- [EgyptTravel — Ramadã 2027 no Egito](https://egypttravel.com/ramadan), [The Egypt Guides — datas esperadas e funcionamento](https://www.theegyptguides.com/events/ramadan-2027/) e [EgyBI — datas alternativas e horários de sítios](https://egybi.com/ramadan-egypt.html): as projeções divergem em até um dia; datas oficiais dependem da observação lunar e do anúncio egípcio.
-- [FAQ oficial do e-Visa egípcio](https://www.visa2egypt.gov.eg/eVisa/FAQ): elegibilidade de brasileiros, taxas de US$30/US$65 e validade mínima de passaporte de seis meses; reconfirmar antes da viagem.
-- [Tabela oficial de ingressos do Ministério do Turismo e Antiguidades](https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf): valores e horários publicados para sítios arqueológicos; confirmar novamente perto da visita.
-- [Ingressos oficiais do Grande Museu Egípcio](https://tickets.gem.eg/) e [notícia sobre reajuste em 01/11/2026](https://english.ahram.org.eg/NewsContent/1/1238/581222/Egypt/Tourism/-GEM-to-raise-ticket-prices-by-EGP--for-Egyptians%2C.aspx).
+#### Clima, calendário e referências complementares
+- **Fontes verificadas nesta revisão (15/12/2026):**
+  - [EgyptTravel — normais climáticas mensais para Cairo, Luxor e Aswan](https://egypttravel.com/weather/): médias históricas WMO/EMA, não previsão diária.
+  - [EgyptTravel — Ramadã 2027 no Egito](https://egypttravel.com/ramadan), [The Egypt Guides — datas esperadas e funcionamento](https://www.theegyptguides.com/events/ramadan-2027/) e [EgyBI — datas alternativas e horários de sítios](https://egybi.com/ramadan-egypt.html): as projeções divergem em até um dia; datas oficiais dependem da observação lunar e do anúncio egípcio.
 - [Abou Tarek — endereço e perfil do estabelecimento](https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304) e [história da casa e do koshari](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/).
 - Imagens gastronômicas: [ful e falafel — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Fool_and_falafel.jpg); [café da manhã núbio em Gharb Soheil — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil,_Arti_ka_Hotel_%26_Restaurant,_Aswan_at_7_September_2021.jpg); [fachada de arquivo do Abou Tarek — CC BY 2.0](https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Cairo,_Abou_Tarek_restourant.jpg).
 - Licenças das imagens da galeria e atrações: [Giza — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Giza-Pyramids.jpg); [GEM — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_Facade.jpg); [Karnak — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Karnak_Temple_%2C_Luxor_%2C_Egypt.jpg); [Philae — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:The_Philae_temple.jpg); [Koshari — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg).
+
+> Valores e regras são referências consultadas em dezembro de 2026, não garantias para a data futura. Reconfirmar preços, vistos, segurança e horários antes de reservar.
 
 <!-- PUBLIC:END -->
 
