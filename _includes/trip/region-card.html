@@ -7,7 +7,7 @@
   {%- when "experience" -%}{%- assign role_label = "Experiência / visita" -%}
   {%- else -%}{%- assign role_label = "Alternativa" -%}
 {%- endcase -%}
-<article class="region-card region-card--{{ role | escape }}">
+<article class="region-card region-card--{{ role | escape }}" role="listitem">
   <header class="region-card__header">
     <span class="region-card__icon" aria-hidden="true">{{ region.icon | default: "📍" | escape }}</span>
     <div class="region-card__identity">
