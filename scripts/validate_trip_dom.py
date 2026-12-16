@@ -134,6 +134,43 @@ def validate(path):
         raise ValueError(f"esperado um .trip-content; encontrados {len(content)}")
     content = content[0]
 
+    # Guardas contra duplicação acidental nas seções práticas do roteiro.
+    def heading_count(label):
+        return sum(
+            1 for node in descendants(content)
+            if node.tag in {"h1", "h2", "h3", "h4", "h5", "h6"}
+            and " ".join(node.text_content().split()) == label
+        )
+
+    for label in (
+        "Preparação e informações práticas",
+        "Entrada e procedimento — brasileiros",
+        "Contatos úteis e emergência",
+        "Prioridades para contratação e reconfirmação",
+    ):
+        count = heading_count(label)
+        if count != 1:
+            raise ValueError(f"seção prática duplicada ou ausente ({label!r}): {count}")
+
+    emergency_groups = [
+        node for node in descendants(content, "div")
+        if has_class(node, "emergency-contacts")
+    ]
+    if len(emergency_groups) != 1:
+        raise ValueError(
+            "esperado um único grupo de contatos de emergência; "
+            f"encontrados {len(emergency_groups)}"
+        )
+    emergency_cards = [
+        node for node in descendants(emergency_groups[0], "article")
+        if has_class(node, "emergency-contact")
+    ]
+    if len(emergency_cards) != 5:
+        raise ValueError(
+            "esperados cinco contatos de emergência (quatro serviços + Embaixada); "
+            f"encontrados {len(emergency_cards)}"
+        )
+
     city_sections = [
         node for node in descendants(content, "section")
         if has_class(node, "trip-city-section")
