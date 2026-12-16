@@ -176,3 +176,22 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 - `--atlas-accent` (`#37685b`) permanece para elementos de identidade e destaque funcional, como bordas e indicadores.
 - Não usar `accent-dark` em títulos internos apenas para aumentar sua saliência; isso enfraquece a hierarquia.
 - Componentes equivalentes devem respeitar a mesma distinção: títulos principais em `accent-dark`; títulos de detalhamento em `muted`.
+
+
+## 9. Padrão dos indicadores em pílula
+
+- Cada indicador é uma unidade visual independente com fundo neutro suave, borda fina e raio `--atlas-radius-pill`.
+- Ícone funcional fica à esquerda; rótulo curto usa `--atlas-font-body`, caixa alta discreta e cor `--atlas-muted`; valor também usa `--atlas-font-body`, com peso semibold e cor `--atlas-accent-dark`.
+- `--atlas-font-display` não deve ser usada em rótulos ou valores de indicadores. É reservada a títulos editoriais.
+- Grades flexíveis quebram em telas menores; textos longos quebram dentro do próprio indicador sem sobrepor os vizinhos.
+- **1.6 — 16/12/2026:** restauração do padrão de indicadores em pílulas e da tipografia funcional sem serifa.
+
+
+## 10. Hierarquia interna das pílulas de indicadores
+
+- Ícone funcional à esquerda do conjunto textual, com alinhamento ao início do rótulo.
+- Rótulo curto em `--atlas-font-body`, `--atlas-muted` e caixa alta discreta.
+- Valor em `--atlas-font-body`, `--atlas-accent-dark` e peso semibold.
+- Nota auxiliar opcional abaixo do valor, alinhada à coluna textual e em tamanho menor/cor `--atlas-muted`; não a alinhar sob o ícone.
+- Não usar `--atlas-font-display` nos indicadores. Ela é reservada a títulos editoriais.
+- **1.7 — 16/12/2026:** hierarquia consolidada para indicadores com e sem texto auxiliar.

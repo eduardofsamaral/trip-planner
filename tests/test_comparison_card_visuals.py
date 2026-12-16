@@ -1,4 +1,5 @@
 from pathlib import Path
+import re
 import unittest
 
 
@@ -61,6 +62,32 @@ class ComparisonCardVisualTests(unittest.TestCase):
     def test_hotel_image_has_license_attribution(self):
         self.assertIn('CairoSteigenbergerHotelElTahrir.jpg', (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
         self.assertIn('CC BY-SA 4.0', (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
+
+
+
+        for selector in (
+            ".restaurant-card--compact .restaurant-card__fact",
+            ".stay-card__indicator",
+            ".experience-card__stat",
+        ):
+            self.assertRegex(
+                SCSS,
+                re.escape(selector) + r"\s*\{[^}]*border-radius:\s*var\(--atlas-radius-pill\)",
+            )
+        self.assertRegex(
+            SCSS,
+            r"\.restaurant-card--compact \.restaurant-card__fact strong\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)",
+        )
+        self.assertRegex(
+            SCSS,
+            r"\.experience-card__stat strong\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)",
+        )
+        self.assertRegex(
+            SCSS,
+            r"\.stay-card__indicator strong\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)",
+        )
+        self.assertNotIn("font-family: var(--atlas-font-display); font-size: .95rem", SCSS)
+        self.assertRegex(SCSS, r"\.experience-card__stat small\s*\{[^}]*grid-column:\s*2")
 
 
 if __name__ == "__main__":
