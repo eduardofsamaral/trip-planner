@@ -869,8 +869,10 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 - Aplicar `footsteps.svg` somente à informação contextual de percurso/esforço físico. Não recolocar esforço físico na grade fixa de indicadores; preservar alertas relevantes e o disclosure existente.
 - Nos cards de pratos e bebidas, usar `meal-time.svg` para momento de consumo; manter `utensils.svg` para perfil culinário e `map-pin.svg` para relação/localização territorial.
 - Nos cards de restaurantes, usar `price-tag.svg` para faixa de preço; manter os ícones de especialidade, localização e funcionamento conforme seus significados. Não inserir ícone de avaliação ou reserva sem dado/campo correspondente.
-- Todo ícone permanece decorativo (`alt=""`, `aria-hidden="true"`) e acompanhado do rótulo textual. Não alterar valores, fontes, ressalvas, ordem dos fatos, classes, HTML estrutural ou contratos independentes de `experience-card`, `food-card` e `restaurant-card`.
-- O piloto cobre todas as fichas de atrações, pratos/bebidas e restaurantes do arquivo Egito. Validar os caminhos locais, HTML renderizado, testes automatizados, build e responsividade antes de replicar em outros roteiros.
+- Em `region-card`, usar `train.svg`, `shopping-bag.svg` e `scale.svg` apenas nos fatos de acesso, conveniência e compromissos; em `stay-card`, usar `bed.svg` como identificação da propriedade. Não inserir ícones de avaliação ou reserva sem dado correspondente.
+- Preservar o tamanho de exibição por componente: 24 px em `experience-card` e `restaurant-card`, 16 px nos chips de `food-card`, 1.1 rem nos fatos de `region-card` e 1.15 rem no ícone de `stay-card`. O viewBox continua `24 × 24` em todos os arquivos.
+- Todo ícone permanece decorativo (`alt=""`, `aria-hidden="true"`) e acompanhado do rótulo textual. Não alterar valores, fontes, ressalvas, ordem dos fatos, classes, HTML estrutural ou contratos independentes de `experience-card`, `food-card`, `restaurant-card`, `region-card` e `stay-card`.
+- O piloto cobre fichas de atrações, pratos/bebidas, restaurantes, regiões e hospedagem no arquivo Egito. Validar os caminhos locais, HTML renderizado, testes automatizados, build e responsividade antes de replicar em outros roteiros.
 
 ### 5.26 — 16/12/2026: consolidação de tipografia e biblioteca SVG
 
