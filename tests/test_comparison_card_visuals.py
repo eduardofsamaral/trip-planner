@@ -72,7 +72,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
         ):
             self.assertRegex(
                 SCSS,
-                re.escape(selector) + r"\s*\{[^}]*border-radius:\s*var\(--atlas-radius-pill\)",
+                re.escape(selector) + r"\s*\{[^}]*border-radius:\s*var\(--atlas-radius-lg\)",
             )
         self.assertRegex(
             SCSS,
@@ -87,6 +87,11 @@ class ComparisonCardVisualTests(unittest.TestCase):
             r"\.stay-card__indicator strong\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)",
         )
         self.assertNotIn("font-family: var(--atlas-font-display); font-size: .95rem", SCSS)
+        self.assertRegex(SCSS, r"\.food-card__facts > div, \.food-card__chip\s*\{[^}]*border-radius:\s*var\(--atlas-radius-lg\)")
+        self.assertRegex(SCSS, r"\.restaurant-card--compact \.restaurant-card__fact-heading > span\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)")
+        self.assertRegex(SCSS, r"\.food-card__fact-heading span\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)")
+        self.assertRegex(SCSS, r"\.experience-card__stat-heading > span\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)")
+        self.assertRegex(SCSS, r"\.stay-card__indicator span\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)")
         self.assertRegex(SCSS, r"\.experience-card__stat small\s*\{[^}]*grid-column:\s*2")
 
 

@@ -178,20 +178,30 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 - Componentes equivalentes devem respeitar a mesma distinção: títulos principais em `accent-dark`; títulos de detalhamento em `muted`.
 
 
-## 9. Padrão dos indicadores em pílula
+## 9. Padrão dos caixas arredondadas de indicadores
 
-- Cada indicador é uma unidade visual independente com fundo neutro suave, borda fina e raio `--atlas-radius-pill`.
-- Ícone funcional fica à esquerda; rótulo curto usa `--atlas-font-body`, caixa alta discreta e cor `--atlas-muted`; valor também usa `--atlas-font-body`, com peso semibold e cor `--atlas-accent-dark`.
-- `--atlas-font-display` não deve ser usada em rótulos ou valores de indicadores. É reservada a títulos editoriais.
+- Cada indicador é uma caixa visual independente com fundo neutro suave, borda fina e raio `--atlas-radius-lg`.
+- Ícone funcional fica à esquerda; rótulo e valor seguem a hierarquia tipográfica própria de cada componente.
+- A forma de pílula padroniza somente a caixa, não a família, o tamanho ou o peso das fontes.
 - Grades flexíveis quebram em telas menores; textos longos quebram dentro do próprio indicador sem sobrepor os vizinhos.
-- **1.6 — 16/12/2026:** restauração do padrão de indicadores em pílulas e da tipografia funcional sem serifa.
+- **1.6 — 16/12/2026:** restauração do padrão visual das caixas de indicadores.
 
 
 ## 10. Hierarquia interna das pílulas de indicadores
 
 - Ícone funcional à esquerda do conjunto textual, com alinhamento ao início do rótulo.
-- Rótulo curto em `--atlas-font-body`, `--atlas-muted` e caixa alta discreta.
-- Valor em `--atlas-font-body`, `--atlas-accent-dark` e peso semibold.
+- Rótulo e valor preservam família, tamanho e peso tipográfico definidos para o componente correspondente.
 - Nota auxiliar opcional abaixo do valor, alinhada à coluna textual e em tamanho menor/cor `--atlas-muted`; não a alinhar sob o ícone.
-- Não usar `--atlas-font-display` nos indicadores. Ela é reservada a títulos editoriais.
+- Não impor uma família tipográfica única aos indicadores.
 - **1.7 — 16/12/2026:** hierarquia consolidada para indicadores com e sem texto auxiliar.
+
+
+- **1.8 — 16/12/2026:** esclarecido que o padrão de pílula se aplica à caixa; tipografia permanece específica de cada componente.
+
+
+## 11. Caixa visual dos indicadores — correção de referência
+
+- A forma é retangular com cantos arredondados (`--atlas-radius-lg`), não cápsula (`--atlas-radius-pill`).
+- Preservar a borda fina, o fundo neutro suave, o padding e a distribuição próprios de cada componente.
+- A mudança aprovada de tipografia não autoriza alterar fundo, borda, raio, padding ou estrutura.
+- Rótulos, valores e notas usam a tipografia funcional sem serifa aprovada; a hierarquia de tamanho e peso continua específica por componente.
