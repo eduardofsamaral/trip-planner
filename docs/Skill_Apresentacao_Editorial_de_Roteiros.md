@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.24
+**Versão:** 5.25
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -861,3 +861,13 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 - Preservar o mesmo desenho-base (viewBox 24 × 24, traço arredondado e cor de acento); imagens decorativas usam `alt=""` e `aria-hidden="true"` e nunca substituem o rótulo textual.
 - O esforço físico continua sendo informação contextual e não indicador obrigatório na grade fixa de atrações.
 - O piloto substitui os emojis funcionais nos cards de regiões e hospedagem por SVGs locais, sem alterar conteúdo, dados ou decisões do roteiro.
+
+
+### 5.25 — 16/12/2026: aplicação dos ícones semânticos no piloto Egito
+
+- Aplicar `timer.svg` à duração estimada das atrações; manter `clock.svg` para funcionamento, `sunrise.svg` para janela sazonal e `ticket.svg` para ingresso.
+- Aplicar `footsteps.svg` somente à informação contextual de percurso/esforço físico. Não recolocar esforço físico na grade fixa de indicadores; preservar alertas relevantes e o disclosure existente.
+- Nos cards de pratos e bebidas, usar `meal-time.svg` para momento de consumo; manter `utensils.svg` para perfil culinário e `map-pin.svg` para relação/localização territorial.
+- Nos cards de restaurantes, usar `price-tag.svg` para faixa de preço; manter os ícones de especialidade, localização e funcionamento conforme seus significados. Não inserir ícone de avaliação ou reserva sem dado/campo correspondente.
+- Todo ícone permanece decorativo (`alt=""`, `aria-hidden="true"`) e acompanhado do rótulo textual. Não alterar valores, fontes, ressalvas, ordem dos fatos, classes, HTML estrutural ou contratos independentes de `experience-card`, `food-card` e `restaurant-card`.
+- O piloto cobre todas as fichas de atrações, pratos/bebidas e restaurantes do arquivo Egito. Validar os caminhos locais, HTML renderizado, testes automatizados, build e responsividade antes de replicar em outros roteiros.
