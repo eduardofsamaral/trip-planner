@@ -342,3 +342,4 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 - **3.5 — 16/12/2026:** disclosure dos restaurantes passa a usar subseções, conteúdo Markdown separado e bloco próprio de contato/fontes.
 - **3.6 — 16/12/2026:** fichas de restaurantes separadas em `trip/restaurant-card.html`; `trip/food-card.html` passa a atender somente pratos e bebidas. Compartilhamento limitado à linguagem visual, sem condicionais Liquid ou árvore DOM comum.
 - **3.7 — 16/12/2026:** padronizados os títulos das subseções de restaurantes e criados blocos próprios para endereço/contato e fontes/canais, sem reutilizar classes visuais dos cards de pratos.
+- **3.8 — 16/12/2026:** definidos quatro indicadores decisórios de restaurantes — especialidade/menu, localização, funcionamento e faixa de preço — com endereço completo separado da localização resumida e classificação de preço baseada em evidências.
