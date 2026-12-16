@@ -12,7 +12,8 @@
     {%- if stay.image -%}
       <figure class="stay-card__photo">
         <img src="{{ stay.image | escape }}" alt="{{ stay.image_alt | default: stay.name | escape }}" loading="lazy">
-        {%- if stay.image_credit -%}<figcaption>{{ stay.image_credit | escape }}</figcaption>{%- endif -%}
+        {%- if stay.image_credit_html -%}<figcaption>{{ stay.image_credit_html }}</figcaption>
+        {%- elsif stay.image_credit -%}<figcaption>{{ stay.image_credit | escape }}</figcaption>{%- endif -%}
       </figure>
     {%- endif -%}
     <div class="stay-card__top-content">
@@ -33,16 +34,14 @@
       {%- if stay.fit -%}<p class="stay-card__fit">{{ stay.fit | escape }}</p>{%- endif -%}
     </div>
   </div>
-  {%- if stay.price_indicator or stay.location_indicator or stay.room_indicator -%}
-    <div class="stay-card__indicators" aria-label="Indicadores para comparação">
-      {%- if stay.price_indicator -%}<div class="stay-card__indicator"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><span>Preço</span><strong>{{ stay.price_indicator | escape }}</strong></div>{%- endif -%}
-      {%- if stay.location_indicator -%}<div class="stay-card__indicator"><img src="{{ '/assets/icons/map-pin.svg' | relative_url }}" alt="" aria-hidden="true"><span>Localização</span><strong>{{ stay.location_indicator | escape }}</strong></div>{%- endif -%}
-      {%- if stay.room_indicator -%}<div class="stay-card__indicator"><img src="{{ '/assets/icons/bed.svg' | relative_url }}" alt="" aria-hidden="true"><span>Acomodação</span><strong>{{ stay.room_indicator | escape }}</strong></div>{%- endif -%}
-    </div>
-  {%- endif -%}
+  <div class="stay-card__indicators" aria-label="Indicadores para comparação">
+    <div class="stay-card__indicator"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><span>Preço</span><strong>{{ stay.price_indicator | default: "Sem total confirmado" | escape }}</strong></div>
+    <div class="stay-card__indicator"><img src="{{ '/assets/icons/map-pin.svg' | relative_url }}" alt="" aria-hidden="true"><span>Localização</span><strong>{{ stay.location_indicator | default: stay.area | default: "Endereço a confirmar" | escape }}</strong></div>
+    <div class="stay-card__indicator"><img src="{{ '/assets/icons/bed.svg' | relative_url }}" alt="" aria-hidden="true"><span>Acomodação</span><strong>{{ stay.room_indicator | default: "Categoria a confirmar" | escape }}</strong></div>
+  </div>
   <dl class="stay-card__facts">
-    {%- if stay.price -%}<div><dt>Preço e datas</dt><dd>{{ stay.price | escape }}</dd></div>{%- endif -%}
-    {%- if stay.privacy -%}<div><dt>Quarto e privacidade</dt><dd>{{ stay.privacy | escape }}</dd></div>{%- endif -%}
+    {%- if stay.price -%}<div class="stay-card__fact"><dt><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true">Preço e datas</dt><dd>{{ stay.price | escape }}</dd></div>{%- endif -%}
+    {%- if stay.privacy -%}<div class="stay-card__fact"><dt><img src="{{ '/assets/icons/bed.svg' | relative_url }}" alt="" aria-hidden="true">Quarto e privacidade</dt><dd>{{ stay.privacy | escape }}</dd></div>{%- endif -%}
   </dl>
   {%- if stay.conditions -%}
     <aside class="stay-card__caution" aria-label="Condições, restrições e pendências">

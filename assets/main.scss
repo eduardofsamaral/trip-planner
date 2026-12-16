@@ -281,35 +281,39 @@ img { border-radius: 12px; }
 .experience-card--feature > .experience-card__intro { margin: .85rem 0 1rem; font-size: 1.04rem; line-height: 1.72; }
 .experience-card__intro p:first-child { margin-bottom: .65rem; }
 .experience-card__lead { padding: .7rem 1rem; border-left: 4px solid var(--atlas-accent); border-radius: 0 9px 9px 0; background: var(--atlas-soft, rgba(120,120,100,.07)); font-weight: 600; }
-.experience-card__stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr)); gap: .7rem; margin: 1.25rem 0; }
-.experience-card__stat { display: grid; align-content: start; gap: .24rem; min-width: 0; padding: .65rem 1rem; border: 1px solid var(--atlas-accent); border-radius: 12px; background: var(--atlas-card); }
+.experience-card__stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr)); gap: 0; margin: 1rem 0; padding: .55rem 0; border-top: 1px solid var(--atlas-line); border-bottom: 1px solid var(--atlas-line); }
+.experience-card__stat { display: grid; align-content: start; gap: .24rem; min-width: 0; padding: .35rem .7rem; border: 0; border-radius: 0; background: transparent; }
+.experience-card__stat + .experience-card__stat { border-left: 1px solid var(--atlas-line); }
 .experience-card__stat-heading {
-  display: flex;
+  display: grid;
+  grid-template-columns: 1.15rem minmax(0, 1fr);
   align-items: center;
-  justify-content: space-between;
-  gap: .75rem;
+  gap: .2rem .45rem;
   min-width: 0;
 }
 .experience-card__stat-heading > span {
+  grid-column: 2;
   min-width: 0;
   flex: 1 1 auto;
 }
 .experience-card__stat img.experience-card__stat-icon {
+  grid-column: 1;
+  grid-row: 1 / span 2;
   position: static;
   display: block;
-  flex: 0 0 24px;
-  width: 24px !important;
-  height: 24px !important;
-  max-width: 24px !important;
-  max-height: 24px !important;
+  flex: 0 0 1.1rem;
+  width: 1.1rem !important;
+  height: 1.1rem !important;
+  max-width: 1.1rem !important;
+  max-height: 1.1rem !important;
   margin: 0 !important;
   padding: 0;
   object-fit: contain;
   border: 0;
   border-radius: 0;
 }
-.experience-card__stat-heading > span { color: var(--atlas-muted); font-size: .7rem; font-weight: 750; text-transform: uppercase; letter-spacing: .065em; }
-.experience-card__stat strong { color: var(--atlas-accent-dark, var(--atlas-accent)); font-family: var(--atlas-font-display); font-size: 1.22rem; line-height: 1.25; }
+.experience-card__stat-heading > span { color: var(--atlas-muted); font-size: .68rem; font-weight: 750; text-transform: uppercase; letter-spacing: .055em; }
+.experience-card__stat strong { grid-column: 2; color: var(--atlas-accent-dark, var(--atlas-accent)); font-family: var(--atlas-font-display); font-size: 1.05rem; line-height: 1.25; }
 .experience-card__stat small { color: var(--atlas-muted); font-size: .74rem; line-height: 1.4; }
 .experience-card__disclosure {
   width: 100%;
@@ -881,12 +885,13 @@ img { border-radius: 12px; }
 .restaurant-card--compact .restaurant-card__lead { align-self: start; margin: .15rem 0 0; color: var(--atlas-ink); font-size: .92rem; line-height: 1.55; }
 .restaurant-card--compact .restaurant-card__restaurant-credit { margin: .35rem 0 .75rem; color: var(--atlas-muted); font-size: var(--atlas-font-size-xs); line-height: 1.4; text-align: left; }
 .restaurant-card--compact .restaurant-card__restaurant-credit a { color: inherit; text-decoration: underline; }
-.restaurant-card--compact .restaurant-card__facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .7rem; margin: 1.25rem 0; }
-.restaurant-card--compact .restaurant-card__fact { display: grid; align-content: start; gap: .24rem; min-width: 0; padding: .65rem 1rem; border: 1px solid var(--atlas-accent); border-radius: var(--atlas-radius-md); background: var(--atlas-card); }
-.restaurant-card--compact .restaurant-card__fact-heading { display: flex; align-items: center; justify-content: space-between; gap: .75rem; min-width: 0; }
-.restaurant-card--compact .restaurant-card__fact-heading > span { min-width: 0; flex: 1 1 auto; color: var(--atlas-muted); font-size: .7rem; font-weight: 750; text-transform: uppercase; letter-spacing: .065em; }
-.restaurant-card--compact .restaurant-card__fact img { position: static; display: block; flex: 0 0 24px; width: 24px !important; height: 24px !important; max-width: 24px !important; max-height: 24px !important; margin: 0 !important; padding: 0; object-fit: contain; border: 0; border-radius: 0; }
-.restaurant-card--compact .restaurant-card__fact strong { color: var(--atlas-accent-dark, var(--atlas-accent)); font-family: var(--atlas-font-display); font-size: 1.08rem; line-height: 1.25; overflow-wrap: anywhere; }
+.restaurant-card--compact .restaurant-card__facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin: 1rem 0; padding: .55rem 0; border-top: 1px solid var(--atlas-line); border-bottom: 1px solid var(--atlas-line); }
+.restaurant-card--compact .restaurant-card__fact { display: grid; align-content: start; gap: .24rem; min-width: 0; padding: .35rem .7rem; border: 0; border-radius: 0; background: transparent; }
+.restaurant-card--compact .restaurant-card__fact + .restaurant-card__fact { border-left: 1px solid var(--atlas-line); }
+.restaurant-card--compact .restaurant-card__fact-heading { display: grid; grid-template-columns: 1.15rem minmax(0, 1fr); grid-template-rows: auto auto; align-items: center; gap: .2rem .45rem; min-width: 0; }
+.restaurant-card--compact .restaurant-card__fact-heading > span { grid-column: 2; grid-row: 1; min-width: 0; color: var(--atlas-muted); font-size: .68rem; font-weight: 750; text-transform: uppercase; letter-spacing: .055em; }
+.restaurant-card--compact .restaurant-card__fact img { grid-column: 1; grid-row: 1 / span 2; position: static; display: block; flex: 0 0 1.1rem; width: 1.1rem !important; height: 1.1rem !important; max-width: 1.1rem !important; max-height: 1.1rem !important; margin: 0 !important; padding: 0; object-fit: contain; border: 0; border-radius: 0; }
+.restaurant-card--compact .restaurant-card__fact strong { grid-column: 2; color: var(--atlas-accent-dark, var(--atlas-accent)); font-family: var(--atlas-font-display); font-size: .95rem; line-height: 1.3; overflow-wrap: anywhere; }
 .restaurant-card--compact .restaurant-card__more { margin: .15rem 0 0; padding-top: .7rem; border-top: 1px solid var(--atlas-line); }
 .restaurant-card--compact .restaurant-card__more > summary { display: flex; align-items: center; justify-content: space-between; gap: .6rem; width: 100%; color: var(--atlas-accent-dark); cursor: pointer; list-style: none; font-size: .72rem; font-weight: 700; line-height: 1.4; }
 .restaurant-card--compact .restaurant-card__more > summary::-webkit-details-marker { display: none; }
@@ -909,6 +914,8 @@ img { border-radius: 12px; }
 .restaurant-card--compact .restaurant-card__contact,
 .restaurant-card--compact .restaurant-card__sources { margin-top: .65rem; padding: .8rem .9rem; border: 1px solid var(--atlas-line); border-radius: 11px; background: var(--atlas-soft); font-size: .82rem; line-height: 1.55; }
 .restaurant-card--compact .restaurant-card__section-title { margin: 0 0 .45rem; padding-bottom: .38rem; border-bottom: 1px solid var(--atlas-line); color: var(--atlas-muted); font-size: var(--atlas-font-size-xs); font-weight: 800; letter-spacing: .065em; line-height: 1.35; text-transform: uppercase; }
+.restaurant-card--compact .restaurant-card__detail-title strong,
+.restaurant-card--compact .restaurant-card__section-title strong { color: var(--atlas-muted); }
 .restaurant-card--compact .restaurant-card__contact p,
 .restaurant-card--compact .restaurant-card__sources p { margin: .35rem 0; }
 .restaurant-card--compact .restaurant-card__contact p:first-of-type,
@@ -922,10 +929,15 @@ img { border-radius: 12px; }
   .restaurant-card--compact .restaurant-card__restaurant-overview { grid-template-columns: minmax(0, 1fr); gap: .6rem; }
   .restaurant-card--compact .restaurant-card__photo img { height: 180px; max-height: 180px; }
   .restaurant-card--compact .restaurant-card__facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .experience-card__stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .experience-card__stat:nth-child(odd) { border-left: 0; }
+  .experience-card__stat:nth-child(n+3) { border-top: 1px solid var(--atlas-line); }
 }
 @media (max-width: 480px) {
   .restaurant-card--compact { padding: .8rem; }
   .restaurant-card--compact .restaurant-card__facts { grid-template-columns: 1fr; }
+  .experience-card__stats { grid-template-columns: 1fr; }
+  .experience-card__stat + .experience-card__stat { border-left: 0; border-top: 1px solid var(--atlas-line); }
 }
 
 @media (max-width: 680px) {
@@ -1149,15 +1161,17 @@ img { border-radius: 12px; }
 .stay-card__title { margin: 0; color: var(--atlas-accent-dark); font-size: var(--atlas-font-size-lg); }
 .stay-card__status { color: var(--atlas-muted); font-size: .72rem; font-weight: 600; text-align: right; }
 .stay-card__area { margin: .25rem 0 .65rem; color: var(--atlas-muted); font-size: .85rem; }
-.stay-card__indicators { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; margin: .9rem 0 .75rem; }
-.stay-card__indicator { display: grid; grid-template-columns: 1.15rem minmax(0, 1fr); column-gap: .45rem; align-items: center; min-width: 0; padding: .55rem .65rem; border: 1px solid var(--atlas-line); border-radius: var(--atlas-radius-md); background: var(--atlas-soft); }
-.stay-card__indicator img { grid-row: span 2; width: 1.1rem; height: 1.1rem; object-fit: contain; border-radius: 0; }
-.stay-card__indicator span { color: var(--atlas-muted); font-size: .66rem; font-weight: 750; letter-spacing: .045em; text-transform: uppercase; }
-.stay-card__indicator strong { color: var(--atlas-accent-dark); font-size: .88rem; line-height: 1.3; overflow-wrap: anywhere; }
-.stay-card__facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .65rem; margin: .75rem 0; }
-.stay-card__facts div { min-width: 0; }
-.stay-card__facts dt { color: var(--atlas-muted); font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
-.stay-card__facts dd { margin: .15rem 0 0; }
+.stay-card__indicators { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin: .9rem 0 .8rem; padding: .55rem 0; border-top: 1px solid var(--atlas-line); border-bottom: 1px solid var(--atlas-line); }
+.stay-card__indicator { display: grid; grid-template-columns: 1.25rem minmax(0, 1fr); grid-template-rows: auto auto; column-gap: .5rem; align-items: center; min-width: 0; padding: .25rem .75rem; }
+.stay-card__indicator + .stay-card__indicator { border-left: 1px solid var(--atlas-line); }
+.stay-card__indicator img { grid-column: 1; grid-row: 1 / span 2; width: 1.15rem; height: 1.15rem; object-fit: contain; border-radius: 0; }
+.stay-card__indicator span { grid-column: 2; color: var(--atlas-muted); font-size: .68rem; font-weight: 750; letter-spacing: .045em; text-transform: uppercase; }
+.stay-card__indicator strong { grid-column: 2; color: var(--atlas-accent-dark); font-size: .88rem; line-height: 1.3; overflow-wrap: anywhere; }
+.stay-card__facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; margin: .8rem 0; }
+.stay-card__fact { min-width: 0; padding: .75rem .85rem; border: 1px solid var(--atlas-line); border-radius: var(--atlas-radius-md); background: var(--atlas-soft); }
+.stay-card__facts dt { display: flex; align-items: center; gap: .45rem; color: var(--atlas-muted); font-size: .7rem; font-weight: 800; letter-spacing: .055em; text-transform: uppercase; }
+.stay-card__facts dt img { width: 1rem; height: 1rem; object-fit: contain; }
+.stay-card__facts dd { margin: .4rem 0 0; font-size: .84rem; line-height: 1.55; }
 @media (max-width: 36rem) { .stay-card { padding: .85rem; } }
 
 
@@ -1181,7 +1195,7 @@ img { border-radius: 12px; }
 .experience-card__official-action a, .restaurant-card__official-links a { color: var(--atlas-accent-dark, var(--atlas-accent)); text-decoration: underline; text-underline-offset: .16em; }
 .restaurant-card__official-links { display: flex; flex-wrap: wrap; gap: .45rem .9rem; margin: .55rem 0; font-size: var(--atlas-font-size-sm); font-weight: 700; }
 .region-card__photo { margin: 0 0 .7rem; overflow: hidden; border-radius: 9px; background: var(--atlas-soft, rgba(120,120,100,.07)); }
-.region-card__photo img { display: block; width: 100%; aspect-ratio: 16 / 7; object-fit: cover; }
+.region-card__photo img { display: block; width: 100%; aspect-ratio: 16 / 6; max-height: 230px; object-fit: cover; }
 .region-card__photo figcaption { padding: .35rem .5rem 0; color: var(--atlas-muted); font-size: var(--atlas-font-size-xs); line-height: 1.4; }
 .region-card__identity { display: grid; gap: .12rem; min-width: 0; }
 .region-card__title { margin: 0; color: var(--atlas-accent-dark); font-size: .98rem; line-height: 1.35; }
@@ -1211,11 +1225,19 @@ img { border-radius: 12px; }
   .stay-card__photo img { aspect-ratio: 16 / 9; max-height: 220px; }
   .stay-card__header { align-items: flex-start; flex-direction: column; }
   .stay-card__labels { justify-items: start; }
-  .stay-card__indicators { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stay-card__indicators { grid-template-columns: 1fr; }
+  .stay-card__indicator { padding: .4rem .25rem; }
+  .stay-card__indicator + .stay-card__indicator { border-left: 0; border-top: 1px solid var(--atlas-line); }
+  .stay-card__facts { grid-template-columns: 1fr; }
+  .restaurant-card--compact .restaurant-card__facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .restaurant-card--compact .restaurant-card__fact:nth-child(3) { border-left: 0; }
+  .restaurant-card--compact .restaurant-card__fact:nth-child(n+3) { border-top: 1px solid var(--atlas-line); }
   .stay-card__status { text-align: left; }
 }
 @media (max-width: 380px) {
   .stay-card__indicators { grid-template-columns: 1fr; }
+  .restaurant-card--compact .restaurant-card__facts { grid-template-columns: 1fr; }
+  .restaurant-card--compact .restaurant-card__fact + .restaurant-card__fact { border-left: 0; border-top: 1px solid var(--atlas-line); }
 }
 
 
