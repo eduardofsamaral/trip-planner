@@ -936,7 +936,7 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 - Quando a evidência não sustentar um valor, explicitar “sem total confirmado”, “endereço a confirmar”, “categoria a confirmar” ou formulação equivalente. Não inferir centralidade, categoria de quarto ou elegibilidade.
 - As subseções “Preço e datas” e “Quarto e privacidade” permanecem visíveis, em painéis discretos com fundo neutro, título e ícone à esquerda. São dados essenciais e não devem ser ocultados em disclosures.
 - Reservar details/summary para descrição complementar, comodidades, contexto de propriedade e metodologia extensa. Condições, restrições, pendências e alertas permanecem visíveis.
-- Indicadores de restaurantes, fatos informativos de gastronomia e atrações reutilizam `trip/indicator.html`, com texto à esquerda e ícone à direita. Usar tipografia funcional sem serifa nos rótulos e valores; não usar a fonte serifada editorial nos indicadores. A grade deve quebrar em telas estreitas sem sobreposição ou rolagem horizontal.
+- Indicadores de atrações e restaurantes reutilizam `trip/indicator.html`, com texto à esquerda e ícone à direita. **Pratos e bebidas preservam os chips gastronômicos próprios**: ícone à esquerda, texto em linha, cápsula e fundo `--atlas-soft`; não os converter em indicadores informativos. Usar tipografia funcional sem serifa nos indicadores compartilhados; a grade deve quebrar em telas estreitas sem sobreposição ou rolagem horizontal.
 - Reduzir a altura das imagens dos cards de bairros para proporção mais panorâmica e altura máxima de 230 px. A imagem identifica a região sem dominar o card.
 - Imagem de hospedagem só quando representar a propriedade exata e houver origem, autor e licença reutilizável verificáveis. A imagem do Steigenberger Hotel El Tahrir Cairo pode ser usada com crédito e licença CC BY-SA 4.0; não substituir fotografias de hotéis por imagens genéricas da cidade.
 - Preservar a tabela de inventário de evidências separada da síntese visual.
@@ -944,7 +944,7 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 
 ### 5.32 — 16/12/2026: restauração das pílulas e tipografia funcional dos indicadores
 
-- Indicadores de restaurante, fatos informativos de gastronomia, atração e hospedagem usam a caixa compartilhada `trip/indicator.html`, com fundo `--atlas-card`, borda fina, raio `--atlas-radius-lg` e ícone à direita.
+- Indicadores de restaurantes, atrações e hospedagem usam a caixa compartilhada `trip/indicator.html`, com fundo `--atlas-card`, borda fina, raio `--atlas-radius-lg` e ícone à direita. Os fatos de pratos e bebidas permanecem nos chips gastronômicos originais, sem migração para esse include.
 - Rótulos e valores dos indicadores usam exclusivamente `--atlas-font-body` e tamanhos da escala funcional. `--atlas-font-display` fica restrita a títulos editoriais e nomes de cards.
 - Valores longos devem quebrar linha dentro da pílula (`overflow-wrap: anywhere`); nunca sobrepor rótulos ou indicadores vizinhos.
 - Em desktop, distribuir as pílulas em grade ou flex com largura mínima segura; em mobile, empilhar quando necessário. Não usar uma faixa contínua dividida por linhas verticais como substituta das pílulas.
