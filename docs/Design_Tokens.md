@@ -212,4 +212,4 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 - Texto (rótulo, valor e nota) à esquerda; ícone à direita, alinhado ao topo. A nota fica abaixo do valor, alinhada à coluna textual.
 - Fundo `--atlas-card`, borda `--atlas-line`, raio `--atlas-radius-lg`, padding uniforme e fonte funcional `--atlas-font-body`.
 - A variante `compact` reduz densidade sem alterar a estrutura ou a posição do ícone. Chips decorativos de metadados de pratos não são indicadores decisórios.
-- Grades de atrações, gastronomia informativa, restaurantes e hospedagem usam o mesmo componente e comportamento responsivo; não criar implementações independentes.
+- Grades de atrações, indicadores de restaurantes e indicadores de hospedagem usam o mesmo componente e comportamento responsivo. **Os fatos de pratos e bebidas não entram nessa grade:** permanecem como chips decorativos próprios do `food-card`, com ícone à esquerda, texto em linha, formato de cápsula e fundo `--atlas-soft`. Não aplicar `.atlas-indicator` nem `trip/indicator.html` aos chips gastronômicos.
