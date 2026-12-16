@@ -162,5 +162,14 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertTrue((ROOT / "assets" / "icons" / "calendar-check.svg").exists())
         self.assertTrue((ROOT / "assets" / "icons" / "star.svg").exists())
 
+
+    def test_food_and_restaurant_styles_remain_structurally_isolated(self):
+        rules = re.findall(r"([^{}]+)\\{[^{}]*\\}", SCSS)
+        for selector_group in rules:
+            if "food-card" in selector_group and "restaurant-card" in selector_group:
+                self.fail(f"Seletor acopla food-card e restaurant-card: {selector_group.strip()}")
+        self.assertNotRegex(SCSS, r"\\.restaurant-card__fact(?:\\s|[.#:\\[])")
+        self.assertNotIn("restaurant-card__fact-heading", SCSS)
+
 if __name__ == "__main__":
     unittest.main()
