@@ -140,8 +140,8 @@ class ComparisonCardVisualTests(unittest.TestCase):
 
 
     def test_transport_option_durations_use_the_shared_sans_serif_font(self):
-        self.assertRegex(SCSS, r"\.transport-option__duration\\s*\\{[^}]*font-family:\\s*var\\(--atlas-font-body\\)")
-        self.assertNotRegex(SCSS, r"\.transport-option__duration\\s*\\{[^}]*font-family:\\s*var\\(--atlas-font-display\\)")
+        self.assertRegex(SCSS, r"\.transport-option__duration\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)")
+        self.assertNotRegex(SCSS, r"\.transport-option__duration\s*\{[^}]*font-family:\s*var\(--atlas-font-display\)")
 
 if __name__ == "__main__":
     unittest.main()
