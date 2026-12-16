@@ -213,3 +213,12 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 - Fundo `--atlas-card`, borda `--atlas-line`, raio `--atlas-radius-lg`, padding uniforme e fonte funcional `--atlas-font-body`.
 - A variante `compact` reduz densidade sem alterar a estrutura ou a posição do ícone. Chips decorativos de metadados de pratos não são indicadores decisórios.
 - Grades de atrações, indicadores de restaurantes e indicadores de hospedagem usam o mesmo componente e comportamento responsivo. **Os fatos de pratos e bebidas não entram nessa grade:** permanecem como chips decorativos próprios do `food-card`, com ícone à esquerda, texto em linha, formato de cápsula e fundo `--atlas-soft`. Não aplicar `.atlas-indicator` nem `trip/indicator.html` aos chips gastronômicos.
+
+
+## Painéis de atenção, condições e pendências
+- Usar o componente visual compartilhado `.atlas-caution` para compromissos de região, condições de hospedagem, alertas alimentares e ressalvas de restaurantes.
+- O painel tem fundo preenchido, borda discreta, borda lateral de ênfase, cantos arredondados e padding consistente. Não usar apenas uma barra lateral sobre fundo transparente.
+- Estado neutro/compromisso: `--atlas-surface-neutral`, borda neutra e ênfase muted.
+- Estado de atenção/risco: `--atlas-surface-warning`, borda warning e ênfase âmbar. Estado crítico mantém o mesmo fundo de alerta, com borda lateral mais forte.
+- O rótulo fica acima do texto; o conteúdo permanece legível, sem excesso de caixa alta. O painel deve adaptar a largura e quebrar texto em mobile.
+- A severidade depende do significado: trade-off cotidiano não é automaticamente um alerta; alergênicos, restrições e pendências que possam inviabilizar a decisão recebem destaque warning.
