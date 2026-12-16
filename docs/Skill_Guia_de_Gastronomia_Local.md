@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.1  
+**Versão:** 3.3  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -242,6 +242,13 @@ Usar o mesmo include com `type="restaurant"`. Esta variante é um componente pr�
 - **Fontes e canais:** distinguir site oficial, menu oficial, reservas oficiais e plataformas de terceiros. Um link não significa disponibilidade ou reserva efetuada.
 - **Responsividade:** em telas estreitas, empilhar imagem e descrição; reduzir colunas de indicadores para duas e depois uma, sem rolagem horizontal. Manter o crédito abaixo da composição e alinhado à esquerda.
 
+### 10.2.2 Indicadores e toggle no padrão compartilhado
+
+- Os indicadores de restaurantes devem seguir o padrão de indicadores das atrações: blocos informativos com rótulo em caixa alta à esquerda, ícone de 24 px à direita e valor destacado abaixo. Usar borda e fundo discretos da identidade editorial, em grade responsiva. O bloco deve manter sua estrutura e densidade mesmo quando o restaurante não tiver fotografia; os indicadores garantem que a ficha continue informativa e visualmente preenchida.
+- Manter os rótulos explícitos nos próprios blocos; se faltar um ícone específico, preservar o espaço e a hierarquia semântica sem inventar pictograma.
+- O toggle “Menu e informações práticas” deve seguir exatamente a linguagem visual de “Ingredientes, experiência e onde encontrar”: texto simples sobre uma linha superior divisória, sem fundo preenchido, borda em volta, padding de botão ou aparência de tag. Preservar o sinal “+” fechado e “−” aberto à direita.
+- A interação continua sendo um único disclosure nativo, inicialmente fechado; somente a apresentação visual é compartilhada. O conteúdo próprio de restaurante permanece inalterado.
+
 ### 10.2.1 Sinalização dos toggles
 
 Todos os controles recolhíveis das fichas gastronômicas devem exibir um sinal visual consistente: **“+” quando fechado e “−” quando aberto**, alinhado à extremidade direita do resumo. O sinal deve ser decorativo (oculto de tecnologias assistivas); o texto do resumo nomeia a ação/conteúdo. Ocultar o marcador nativo do navegador para evitar duplicidade. Manter foco visível e interação nativa por teclado.
@@ -305,3 +312,6 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 **Uso:** informe a cidade e o país. Se desejar, acrescente restrições alimentares ou interesses gastronômicos. A Skill pode ser utilizada sem planejamento de viagem associado.
 
 - **3.1 — 16/12/2026:** padronizados os sinais “+”/“−” nos toggles de pratos e restaurantes; ambos indicam claramente os estados fechado e aberto.
+
+- **3.2 — 16/12/2026:** alinhados os indicadores de restaurantes aos chips dos cards de pratos e o resumo do disclosure ao padrão textual de “Ingredientes, experiência e onde encontrar”.
+- **3.3 — 16/12/2026:** indicadores de restaurantes passam a seguir o modelo das atrações, garantindo densidade informativa também em fichas sem imagem; o toggle permanece no padrão textual compartilhado com os pratos.
