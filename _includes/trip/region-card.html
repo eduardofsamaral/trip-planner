@@ -1,5 +1,6 @@
 {%- assign region = include -%}
 {%- assign role = region.role | default: "alternative" -%}
+{%- assign heading_level = region.heading_level | default: 5 -%}
 {%- case role -%}
   {%- when "primary" -%}{%- assign role_label = "Região recomendada" -%}
   {%- when "conditional" -%}{%- assign role_label = "Alternativa condicional" -%}
@@ -11,7 +12,7 @@
   <header class="region-card__header">
     <span class="region-card__icon" aria-hidden="true">{{ region.icon | default: "📍" | escape }}</span>
     <div class="region-card__identity">
-      <h5 class="region-card__title">{{ region.name | escape }}</h5>
+      <h{{ heading_level }} class="region-card__title">{{ region.name | escape }}</h{{ heading_level }}>
       <span class="region-card__role">{{ role_label }}</span>
     </div>
   </header>
