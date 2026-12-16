@@ -78,6 +78,7 @@ As fichas devem facilitar a compreensão e a comparação sem transformar inform
 - Para tarifas antigas ou que a fonte manda reconfirmar, não destacar o valor antigo como se fosse atual; identificar claramente seu caráter histórico.
 - Usar ícones apenas quando forem semanticamente claros e acompanhados de rótulos textuais. O significado não pode depender exclusivamente do ícone ou da cor.
 - Evitar excesso de indicadores, selos e cartões equivalentes quando não melhorarem a compreensão.
+- Em fichas de atrações, esforço físico pode ser apresentado como quinto indicador opcional, depois de ingresso/custo, quando acrescentar informação prática; não é campo obrigatório.
 - Não repetir a mesma informação em mais de um selo, tag ou posição visual. Cada indicador deve ter uma função distinta; quando o status já estiver identificado junto à alternativa correspondente, não o duplicar no cabeçalho do card.
 
 A sequência, os campos obrigatórios e o desenho específico das fichas de atrações, pratos e estabelecimentos pertencem às Skills especializadas correspondentes. Este padrão não impõe um modelo único de card.
@@ -161,6 +162,7 @@ Antes de entregar um documento, resposta ou página, verificar:
 - **1.2 — 14/12/2026:** documentada a implementação web compartilhada das fichas editoriais em `assets/main.scss`, com o componente responsivo `experience-card` e fallback textual para itens sem imagem validada.
 - **1.8 — 14/12/2026:** incluída regra de galeria para duas ou mais imagens: protagonista, miniaturas clicáveis, 2–4 imagens preferenciais e crédito/licença individual.
 - **1.7 — 14/12/2026:** padronizada a ficha de atração com imagem antes da descrição em largura integral, quatro indicadores equivalentes com ícones semânticos de 24 px alinhados à direita e cards de detalhamento em coluna única; definidas regras de fallback para dados não confirmados e implementação compartilhada.
+- **1.8 — 16/12/2026:** esforço físico definido como quinto indicador opcional, com o mesmo componente visual compartilhado e sem duplicação automática no disclosure.
 - **1.3 — 14/12/2026:** incorporada a regra de publicação seletiva: fonte Markdown integral, blocos públicos explícitos processados antes do Jekyll, conteúdo interno excluído do site, migração gradual e ressalva de que o repositório público não oferece confidencialidade.
 
 **Princípio central:** a identidade visual é compartilhada; a composição e os componentes são definidos pela natureza da entrega e pela Skill responsável.

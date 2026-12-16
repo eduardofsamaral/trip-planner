@@ -797,9 +797,10 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 
 ### Atrações — componente de destaque
 - Manter o card de atração em largura integral, com imagem protagonista, prioridade, síntese, indicadores úteis e detalhamento condicional. Não converter a lista em colunas nesta rodada: o contrato vigente exige largura integral e uma coluna de detalhes.
-- Priorizar como indicadores principais, quando houver informação confiável: **Duração estimada → Funcionamento → Quando visitar → Ingresso/custo**. Omitir campos sem informação sustentada, sem preencher lacunas por suposição.
-- **Esforço físico não integra a grade fixa de indicadores.** Registrar caminhada, escadas, inclinações, tipo de piso, exposição climática e acessibilidade nas informações complementares de percurso, acesso e cuidados.
-- Dar destaque contextual ao esforço físico quando representar restrição relevante para a decisão ou execução da visita (por exemplo, subida íngreme, escadaria extensa, caminhada longa, terreno difícil ou limitação de acessibilidade). Não transformar a avaliação genérica de esforço em indicador obrigatório nem ocultar uma restrição importante.
+- Priorizar os indicadores úteis e sustentados, nesta ordem: **Duração estimada → Funcionamento → Quando visitar → Ingresso/custo → Esforço físico**. Os quatro primeiros são os indicadores principais; esforço físico é um **quinto indicador opcional**, exibido somente quando acrescentar informação prática para decidir ou preparar a visita. Omitir campos sem informação confiável.
+- Quando exibido, esforço físico usa `footsteps.svg` e o componente compartilhado `trip/indicator.html`, com rótulo, valor e nota auxiliar. A caixa mantém o mesmo fundo, borda, raio, tipografia, alinhamento do ícone à direita e comportamento responsivo dos demais indicadores.
+- Informar caminhada, escadas, inclinações, tipo de piso, exposição climática e acessibilidade na nota do indicador ou nas informações complementares. Não usar avaliação genérica sem base; quando a intensidade não puder ser estimada, preferir descrição objetiva do percurso.
+- Não repetir no disclosure o valor e a nota já apresentados no indicador. Detalhes adicionais sobre percurso, barreiras e acessibilidade podem permanecer nas subseções quando acrescentarem contexto relevante.
 - Distinguir duração da visita, horário de funcionamento e janela sazonal. Não usar ícones visualmente equivalentes para conceitos diferentes.
 - Links de operação devem ser identificados com precisão: “Site oficial”, “Ingressos oficiais” ou “Visitação oficial”. Não chamar agregador, diretório ou OTA de fonte oficial.
 
@@ -863,14 +864,14 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 - Usar os SVGs locais para duração, funcionamento, sazonalidade, ingresso, esforço físico, culinária, momento de consumo, localização, preço, avaliação, reserva, hospedagem, transporte, conveniência e compromissos.
 - Não adicionar dependência externa para iconografia enquanto a biblioteca local atender ao vocabulário necessário.
 - Preservar o mesmo desenho-base (viewBox 24 × 24, traço arredondado e cor de acento); imagens decorativas usam `alt=""` e `aria-hidden="true"` e nunca substituem o rótulo textual.
-- O esforço físico continua sendo informação contextual e não indicador obrigatório na grade fixa de atrações.
+- O esforço físico é um quinto indicador opcional na grade de atrações, depois de ingresso/custo; exibi-lo apenas quando acrescentar informação prática.
 - O piloto substitui os emojis funcionais nos cards de regiões e hospedagem por SVGs locais, sem alterar conteúdo, dados ou decisões do roteiro.
 
 
 ### 5.25 — 16/12/2026: aplicação dos ícones semânticos no piloto Egito
 
 - Aplicar `timer.svg` à duração estimada das atrações; manter `clock.svg` para funcionamento, `sunrise.svg` para janela sazonal e `ticket.svg` para ingresso.
-- Aplicar `footsteps.svg` somente à informação contextual de percurso/esforço físico. Não recolocar esforço físico na grade fixa de indicadores; preservar alertas relevantes e o disclosure existente.
+- Aplicar `footsteps.svg` ao quinto indicador opcional de esforço físico, quando houver informação útil. Manter detalhes adicionais de percurso no disclosure sem repetir valor e nota do indicador.
 - Nos cards de pratos e bebidas, usar `clock.svg` para momento de consumo; manter `utensils.svg` para perfil culinário e `map-pin.svg` para relação/localização territorial.
 - Nos cards de restaurantes, usar `price-tag.svg` para faixa de preço; manter os ícones de especialidade, localização e funcionamento conforme seus significados. Não inserir ícone de avaliação ou reserva sem dado/campo correspondente.
 - Em `region-card`, usar `train.svg`, `shopping-bag.svg` e `scale.svg` apenas nos fatos de acesso, conveniência e compromissos; em `stay-card`, usar `bed.svg` como identificação da propriedade. Não inserir ícones de avaliação ou reserva sem dado correspondente.

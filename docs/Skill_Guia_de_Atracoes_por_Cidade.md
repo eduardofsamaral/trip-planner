@@ -154,7 +154,7 @@ As seções acima são um repertório editorial, não uma lista de campos obriga
 
 Os indicadores principais de referência são **Duração estimada**, **Funcionamento**, **Quando visitar** e **Ingresso/custo**. Eles não são campos compulsórios. Manter esta ordem relativa quando mais de um for exibido. Cada indicador presente deve reutilizar `trip/indicator.html`: rótulo, valor e nota na coluna textual à esquerda; ícone contextual de 24 × 24 px à direita, alinhado ao topo. A caixa usa fundo `--atlas-card`, borda `--atlas-line` e raio `--atlas-radius-lg`; rótulos, valores e notas usam `--atlas-font-body`. Não exibir indicador baseado em suposição, dado irrelevante ou informação sem utilidade para a decisão do visitante.
 
-**Esforço físico não é indicador fixo.** Informar caminhada, escadas, inclinações, piso, exposição climática e acessibilidade nas informações complementares de percurso, acesso e cuidados. Destacar essa informação no texto quando representar restrição material à visita (por exemplo, subida íngreme, escadaria extensa, caminhada longa, terreno difícil ou limitação de acessibilidade).
+**Esforço físico é um quinto indicador opcional**, depois de duração, funcionamento, sazonalidade e ingresso/custo. Exibi-lo somente quando ajudar a avaliar a viabilidade ou o preparo da visita; usar `footsteps.svg` e o componente compartilhado `trip/indicator.html`. Informar caminhada, escadas, inclinações, piso, exposição climática e acessibilidade no valor/nota ou nas informações complementares. Não duplicar no disclosure o que já estiver no indicador; manter detalhes adicionais quando trouxerem contexto útil.
 
 **Classificação de prioridade**
 
