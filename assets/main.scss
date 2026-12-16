@@ -828,7 +828,7 @@ img { border-radius: 12px; }
 }
 .food-card__header { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-bottom: .85rem; }
 .food-card__header .food-card__title { margin: 0; font-family: var(--atlas-font-display); font-size: clamp(1.35rem, 2.4vw, 1.75rem); line-height: 1.2; }
-.food-card__eyebrow { margin: 0 0 .35rem; color: var(--atlas-muted); font-size: .68rem; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
+.food-card__eyebrow { margin: 0 0 .35rem; color: var(--atlas-muted); font-size: var(--atlas-font-size-xs); font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
 .food-card__tag { flex: 0 0 auto; padding: .42rem .78rem; border: 1px solid; border-radius: var(--atlas-radius-pill); color: #626d70; background: #efeee9; border-color: #d8d7cf; box-shadow: none; font-size: .76rem; font-weight: 700; letter-spacing: .025em; line-height: 1.35; }
 .food-card__tag--must-see { color: #8f4937; background: #f3e8e2; border-color: #e4c9bd; }
 .food-card__tag--recommended { color: #286477; background: #e8f0ef; border-color: #c8d9d7; }
@@ -840,7 +840,7 @@ img { border-radius: 12px; }
 .food-card__photo figcaption { padding: .55rem .75rem .65rem; color: var(--atlas-muted); font-size: .72rem; line-height: 1.45; }
 .food-card__photo figcaption a { color: inherit; text-decoration: underline; }
 .food-card__lead { max-width: 78ch; margin: .2rem 0 1rem; color: var(--atlas-ink); font-size: 1rem; line-height: 1.65; }
-.food-card__facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; margin: 1rem 0; }
+.food-card__facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--atlas-space-sm); margin: var(--atlas-space-lg) 0; }
 .restaurant-card--compact .food-card__facts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .food-card__facts > div { display: grid; align-content: start; gap: .3rem; min-width: 0; padding: .65rem 1rem; border: 1px solid var(--atlas-accent); border-radius: var(--atlas-radius-md); background: var(--atlas-card); }
 .restaurant-card--compact .food-card__facts > div { min-width: 0; }
@@ -848,12 +848,12 @@ img { border-radius: 12px; }
 .food-card__fact-heading { display: flex; align-items: center; justify-content: space-between; gap: .55rem; min-width: 0; }
 .food-card__fact-heading span { color: var(--atlas-muted); font-size: .65rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
 .food-card__fact-heading img { display: block; flex: 0 0 24px; width: 24px; height: 24px; max-width: 24px; max-height: 24px; margin: 0; padding: 0; object-fit: contain; border: 0; border-radius: 0; opacity: .9; }
-.food-card__facts strong { color: var(--atlas-accent-dark, var(--atlas-accent)); font-size: .9rem; line-height: 1.35; }
-.food-card__facts strong { color: var(--atlas-accent-dark, var(--atlas-accent)); font-size: .9rem; line-height: 1.35; }
-.food-card__details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; margin: 1rem 0; }
-.food-card__details .food-card__detail { min-width: 0; padding: .95rem 1rem; border: 1px solid var(--atlas-line); border-radius: var(--atlas-radius-md); background: var(--atlas-soft); font-size: .9rem; line-height: 1.6; }
+.food-card__facts strong { color: var(--atlas-accent-dark, var(--atlas-accent)); font-size: var(--atlas-font-size-md); line-height: 1.35; }
+.food-card__facts strong { color: var(--atlas-accent-dark, var(--atlas-accent)); font-size: var(--atlas-font-size-md); line-height: 1.35; }
+.food-card__details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--atlas-space-md); margin: var(--atlas-space-lg) 0; }
+.food-card__details .food-card__detail { min-width: 0; padding: .95rem 1rem; border: 1px solid var(--atlas-line); border-radius: var(--atlas-radius-md); background: var(--atlas-soft); font-size: var(--atlas-font-size-md); line-height: var(--atlas-line-height-body); }
 .food-card__details .food-card__detail-title { display: flex; align-items: center; gap: .55rem; margin: 0 0 .65rem; padding-bottom: .45rem; border-bottom: 1px solid var(--atlas-line); color: var(--atlas-muted); font-family: inherit; font-size: .7rem; font-weight: 750; letter-spacing: .065em; line-height: 1.35; text-transform: uppercase; }
-.food-card__where, .food-card__links { margin-top: .9rem; padding: .9rem 1rem; border-left: 3px solid var(--atlas-accent); border-radius: 0 10px 10px 0; background: var(--atlas-soft); font-size: .88rem; line-height: 1.6; }
+.food-card__where, .food-card__links { margin-top: .9rem; padding: .9rem 1rem; border-left: 3px solid var(--atlas-accent); border-radius: 0 10px 10px 0; background: var(--atlas-soft); font-size: .88rem; line-height: var(--atlas-line-height-body); }
 .food-card__where > strong { display: block; margin-bottom: .25rem; color: var(--atlas-accent-dark, var(--atlas-accent)); font-size: .7rem; letter-spacing: .07em; text-transform: uppercase; }
 .food-card__caution { margin: .9rem 0 0; padding: .75rem .9rem; border: var(--atlas-border-width) solid var(--atlas-border-warning); border-radius: var(--atlas-radius-sm); background: var(--atlas-surface-warning); color: var(--atlas-text-warning); font-size: .82rem; line-height: 1.55; }
 .food-card__caution strong { color: var(--atlas-text-warning-strong); }
@@ -869,16 +869,16 @@ img { border-radius: 12px; }
 }
 .restaurant-card--compact .restaurant-card__header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: .65rem; padding-bottom: .6rem; border-bottom: 1px solid var(--atlas-line); }
 .restaurant-card--compact .restaurant-card__title { margin: 0; font-family: var(--atlas-font-display); font-size: clamp(1.2rem, 1.9vw, 1.55rem); line-height: 1.2; }
-.restaurant-card--compact .restaurant-card__eyebrow { margin: 0 0 .35rem; color: var(--atlas-muted); font-size: .68rem; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
+.restaurant-card--compact .restaurant-card__eyebrow { margin: 0 0 .35rem; color: var(--atlas-muted); font-size: var(--atlas-font-size-xs); font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
 .restaurant-card--compact .restaurant-card__tag { flex: 0 0 auto; padding: .42rem .78rem; border: 1px solid var(--atlas-line); border-radius: var(--atlas-radius-pill); color: var(--atlas-muted); background: var(--atlas-soft); font-size: .76rem; font-weight: 700; line-height: 1.35; }
 .restaurant-card--compact .restaurant-card__tag--evidence { border-color: var(--atlas-border-neutral); background: var(--atlas-surface-success); color: var(--atlas-text-success); }
 .restaurant-card--compact .restaurant-card__tag--status { border-color: var(--atlas-border-strong); background: var(--atlas-surface-info); color: var(--atlas-text-info); }
 .restaurant-card--compact .restaurant-card__restaurant-overview { display: grid; grid-template-columns: minmax(220px, 260px) minmax(0, 1fr); align-items: start; gap: 1rem; margin: .25rem 0 0; }
 .restaurant-card--compact .restaurant-card__restaurant-overview:not(:has(.restaurant-card__photo)) { grid-template-columns: 1fr; }
-.restaurant-card--compact .restaurant-card__photo { max-width: none; margin: 0; overflow: hidden; border-radius: 10px; background: var(--atlas-soft); }
-.restaurant-card--compact .restaurant-card__photo img { display: block; width: 100%; height: 160px; max-height: 160px; object-fit: cover; border-radius: 10px; }
+.restaurant-card--compact .restaurant-card__photo { max-width: none; margin: 0; overflow: hidden; border-radius: var(--atlas-radius-sm); background: var(--atlas-soft); }
+.restaurant-card--compact .restaurant-card__photo img { display: block; width: 100%; height: 160px; max-height: 160px; object-fit: cover; border-radius: var(--atlas-radius-sm); }
 .restaurant-card--compact .restaurant-card__lead { align-self: start; margin: .15rem 0 0; color: var(--atlas-ink); font-size: .92rem; line-height: 1.55; }
-.restaurant-card--compact .restaurant-card__restaurant-credit { margin: .35rem 0 .75rem; color: var(--atlas-muted); font-size: .68rem; line-height: 1.4; text-align: left; }
+.restaurant-card--compact .restaurant-card__restaurant-credit { margin: .35rem 0 .75rem; color: var(--atlas-muted); font-size: var(--atlas-font-size-xs); line-height: 1.4; text-align: left; }
 .restaurant-card--compact .restaurant-card__restaurant-credit a { color: inherit; text-decoration: underline; }
 .restaurant-card--compact .restaurant-card__facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .7rem; margin: 1.25rem 0; }
 .restaurant-card--compact .restaurant-card__fact { display: grid; align-content: start; gap: .24rem; min-width: 0; padding: .65rem 1rem; border: 1px solid var(--atlas-accent); border-radius: var(--atlas-radius-md); background: var(--atlas-card); }
@@ -895,7 +895,7 @@ img { border-radius: 12px; }
 .restaurant-card--compact .restaurant-card__more-content { padding-top: .55rem; }
 .restaurant-card--compact .restaurant-card__details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; margin: .25rem 0 .5rem; }
 .restaurant-card--compact .restaurant-card__detail { min-width: 0; padding: .75rem .85rem; border: 1px solid var(--atlas-line); border-radius: var(--atlas-radius-md); background: var(--atlas-soft); font-size: .83rem; line-height: 1.55; }
-.restaurant-card--compact .restaurant-card__detail-title { margin: 0 0 .5rem; padding-bottom: .4rem; border-bottom: 1px solid var(--atlas-line); color: var(--atlas-muted); font-size: .68rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+.restaurant-card--compact .restaurant-card__detail-title { margin: 0 0 .5rem; padding-bottom: .4rem; border-bottom: 1px solid var(--atlas-line); color: var(--atlas-muted); font-size: var(--atlas-font-size-xs); font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
 .restaurant-card--compact .restaurant-card__detail p { margin: .45rem 0; }
 .restaurant-card--compact .restaurant-card__detail p:first-child { margin-top: 0; }
 .restaurant-card--compact .restaurant-card__detail p:last-child { margin-bottom: 0; }
@@ -907,7 +907,7 @@ img { border-radius: 12px; }
 .restaurant-card--compact .restaurant-card__detail strong { color: var(--atlas-ink); }
 .restaurant-card--compact .restaurant-card__contact,
 .restaurant-card--compact .restaurant-card__sources { margin-top: .65rem; padding: .8rem .9rem; border: 1px solid var(--atlas-line); border-radius: 11px; background: var(--atlas-soft); font-size: .82rem; line-height: 1.55; }
-.restaurant-card--compact .restaurant-card__section-title { margin: 0 0 .45rem; padding-bottom: .38rem; border-bottom: 1px solid var(--atlas-line); color: var(--atlas-muted); font-size: .68rem; font-weight: 800; letter-spacing: .065em; line-height: 1.35; text-transform: uppercase; }
+.restaurant-card--compact .restaurant-card__section-title { margin: 0 0 .45rem; padding-bottom: .38rem; border-bottom: 1px solid var(--atlas-line); color: var(--atlas-muted); font-size: var(--atlas-font-size-xs); font-weight: 800; letter-spacing: .065em; line-height: 1.35; text-transform: uppercase; }
 .restaurant-card--compact .restaurant-card__contact p,
 .restaurant-card--compact .restaurant-card__sources p { margin: .35rem 0; }
 .restaurant-card--compact .restaurant-card__contact p:first-of-type,
@@ -916,7 +916,7 @@ img { border-radius: 12px; }
 .restaurant-card--compact .restaurant-card__sources p:last-child { margin-bottom: 0; }
 .restaurant-card--compact .restaurant-card__sources ul,
 .restaurant-card--compact .restaurant-card__sources ol { margin: .35rem 0; padding-left: 1.2rem; }
-.restaurant-card--compact .restaurant-card__caution { margin-top: .65rem; font-size: .8rem; }
+.restaurant-card--compact .restaurant-card__caution { margin-top: .65rem; font-size: var(--atlas-font-size-sm); }
 @media (max-width: 720px) {
   .restaurant-card--compact .restaurant-card__restaurant-overview { grid-template-columns: minmax(0, 1fr); gap: .6rem; }
   .restaurant-card--compact .restaurant-card__photo img { height: 180px; max-height: 180px; }
