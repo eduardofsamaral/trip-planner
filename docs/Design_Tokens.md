@@ -43,7 +43,9 @@ permalink: /metodo/design-tokens/
 | `--atlas-font-display` | Família serifada para títulos editoriais |
 | `--atlas-font-size-xs/sm/md/lg` | Escala compacta de texto |
 | `--atlas-line-height-tight` | Entrelinha de títulos |
-| `--atlas-line-height-body` | Entrelinha de leitura |
+| `--atlas-line-height-body` (`1.68`) | Entrelinha de leitura |
+
+Famílias tipográficas: `--atlas-font-body` concentra a pilha sem serifa do sistema; `--atlas-font-display` concentra Georgia/Times para títulos editoriais. Os consumidores devem usar os tokens, não repetir as pilhas diretamente.
 
 ### Cor semântica e estados
 
@@ -141,9 +143,9 @@ A biblioteca de ícones funcionais do projeto fica em `assets/icons/`. Os arquiv
 | `shopping-bag.svg` | Conveniência | Comércio e serviços cotidianos |
 | `scale.svg` | Compromissos | Trade-offs e limitações territoriais |
 
-Os ícones existentes `clock.svg`, `ticket.svg`, `map-pin.svg`, `sunrise.svg` e `utensils.svg` são preservados. Os novos SVGs seguem a mesma geometria `24 × 24`, traço arredondado e cor de acento local. Ícones são decorativos quando acompanhados por rótulo textual: usar `alt=""` e `aria-hidden="true"`. Nunca depender apenas do pictograma para comunicar preço, horário, prioridade, segurança ou estado de reserva.
+Os ícones seguem geometria `24 × 24`, traço arredondado de `1.8` e cor de acento `#37685b`. `currentColor` não é usado nos ícones funcionais para evitar variação acidental entre contextos. Ícones são decorativos quando acompanhados por rótulo textual: usar `alt=""` e `aria-hidden="true"`. Nunca depender apenas do pictograma para comunicar preço, horário, prioridade, segurança ou estado de reserva.
 
-A biblioteca é intencionalmente pequena e semântica. Antes de criar um novo arquivo, verificar se um ícone existente representa a mesma intenção. Não duplicar variantes apenas por preferência estética. Imagens SVG devem usar caminho local com `relative_url`; não carregar bibliotecas externas ou emojis como substitutos de ícones funcionais do sistema.
+A biblioteca é intencionalmente pequena e semântica. `footsteps.svg` é a representação canônica de esforço físico; `timer.svg`, de duração; `meal-time.svg`, de momento de consumo. Os antigos `footprints.svg`, `stopwatch.svg` e `meal.svg` foram retirados por duplicarem intenções já cobertas. Antes de criar um novo arquivo, verificar se um ícone existente representa a mesma intenção. Não duplicar variantes apenas por preferência estética. Imagens SVG devem usar caminho local com `relative_url`; não carregar bibliotecas externas ou emojis como substitutos de ícones funcionais do sistema.
 
 ## 8. Aplicação piloto no Egito
 
@@ -158,4 +160,4 @@ A biblioteca é aplicada aos três componentes editoriais do piloto sem unificar
 ---
 
 - **1.0 — 16/12/2026:** catálogo inicial de tokens semânticos e governança; prova de conceito com pratos e restaurantes.\n- **1.1 — 16/12/2026:** catálogo da biblioteca local de ícones SVG, vocabulário semântico e regras de acessibilidade; sem dependências externas.
-- **1.2 — 16/12/2026:** aplicação semântica dos ícones aos componentes de atrações, pratos e restaurantes no piloto Egito, preservando os contratos e layouts independentes.
+- **1.2 — 16/12/2026:** aplicação semântica dos ícones aos componentes de atrações, pratos e restaurantes no piloto Egito, preservando os contratos e layouts independentes.\n- **1.3 — 16/12/2026:** consolidação dos tokens tipográficos e da biblioteca SVG: famílias e entrelinha centralizadas, desenho/cor/traço uniformizados e remoção de três arquivos sem uso que duplicavam significados existentes.
