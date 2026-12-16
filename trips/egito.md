@@ -2090,23 +2090,31 @@ Reconfirmar regras com autoridades e companhia aérea antes da viagem.
 
 <div class="practical-grid" role="list" aria-label="Orientações culturais e de segurança no Egito">
   <article class="practical-card" role="listitem">
-    <div class="practical-card__icon" aria-hidden="true">🕌</div>
-    <h5>Vestimenta e locais religiosos</h5>
+    <div class="practical-card__header">
+      <div class="practical-card__icon" aria-hidden="true">🕌</div>
+      <h5>Vestimenta e locais religiosos</h5>
+    </div>
     <p>Em mesquitas e bairros tradicionais, usar roupas discretas que cubram ombros e joelhos. Mulheres devem levar lenço para cobrir os cabelos quando exigido. Retirar os calçados quando indicado.</p>
   </article>
   <article class="practical-card" role="listitem">
-    <div class="practical-card__icon" aria-hidden="true">🌙</div>
-    <h5>Costumes e horários</h5>
+    <div class="practical-card__header">
+      <div class="practical-card__icon" aria-hidden="true">🌙</div>
+      <h5>Costumes e horários</h5>
+    </div>
     <p>Manter discrição em demonstrações públicas de afeto e respeitar horários de oração. Durante o Ramadã, confirmar funcionamento de atrações, restaurantes, mercados e transportes, especialmente no iftar e no Eid al-Fitr.</p>
   </article>
   <article class="practical-card" role="listitem">
-    <div class="practical-card__icon" aria-hidden="true">🤝</div>
-    <h5>Negociação e gorjetas</h5>
+    <div class="practical-card__header">
+      <div class="practical-card__icon" aria-hidden="true">🤝</div>
+      <h5>Negociação e gorjetas</h5>
+    </div>
     <p>Combinar preços antes de aceitar transporte, passeio, fotografia ou ajuda; negociar com calma em bazares. Gorjetas (baksheesh) são comuns: ter notas pequenas, sem obrigação de pagar por abordagens não solicitadas.</p>
   </article>
   <article class="practical-card" role="listitem">
-    <div class="practical-card__icon" aria-hidden="true">📷</div>
-    <h5>Fotografia e restrições</h5>
+    <div class="practical-card__header">
+      <div class="practical-card__icon" aria-hidden="true">📷</div>
+      <h5>Fotografia e restrições</h5>
+    </div>
     <p>Pedir autorização antes de fotografar pessoas. O turismo oficial informa que não se deve fotografar crianças e que fotografar cidadãos egípcios exige consentimento por escrito. Não fotografar instalações militares, policiais, aeroportos ou estruturas de segurança. Fotografia pessoal não comercial é geralmente permitida em áreas públicas, sítios e museus, sem flash em ambientes internos; equipamentos profissionais, iluminação e uso comercial podem exigir autorização. Seguir sinalização e instruções locais.</p>
   </article>
 </div>

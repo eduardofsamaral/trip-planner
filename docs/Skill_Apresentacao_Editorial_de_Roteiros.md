@@ -746,3 +746,14 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - Usar fonte oficial do país de destino para elegibilidade, modalidade, tarifa e documentos. Registrar a data de consulta e orientar reconfirmação antes da solicitação e do embarque.
 - O painel resume a situação; a seção de preparação mantém instruções e checklist completos. Não remover nem duplicar desnecessariamente os detalhes.
 - O componente deve usar um aside nomeado, links descritivos, texto legível sem depender de cor/ícones e grade responsiva com uma coluna em telas estreitas.
+
+
+### Cards de orientação prática com iconografia
+
+Para cards informativos curtos, como cultura, etiqueta, segurança e recomendações locais:
+- Compor o cabeçalho em uma linha: ícone à esquerda e título imediatamente ao lado, alinhados verticalmente ao centro.
+- Manter o ícone em área fixa e discreta (aproximadamente 40–44 px), com fundo suave e sem competir com o título.
+- Posicionar a descrição abaixo do cabeçalho, ocupando toda a largura interna do card.
+- Preservar o cabeçalho horizontal também em telas estreitas; permitir quebra natural do título sem deslocar o ícone para uma linha independente.
+- Manter borda, fundo, raio e espaçamento coerentes com os demais cards do roteiro.
+- Não aplicar automaticamente esse padrão a cards de atrações, culinária ou hospedagem, que seguem seus próprios componentes e contratos visuais.

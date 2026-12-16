@@ -1066,17 +1066,33 @@ img { border-radius: 12px; }
   border-radius: 13px;
   background: var(--atlas-card);
 }
+.practical-card__header {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  min-width: 0;
+  margin-bottom: .65rem;
+}
 .practical-card__icon {
   display: grid;
+  flex: 0 0 2.5rem;
+  width: 2.5rem;
+  height: 2.5rem;
   place-items: center;
-  width: 2.35rem;
-  height: 2.35rem;
-  margin-bottom: .55rem;
+  margin: 0;
   border-radius: 10px;
   background: var(--atlas-soft, rgba(120,120,100,.07));
   font-size: 1.2rem;
 }
-.practical-card h5, .practical-safety h5 {
+.practical-card__header h5 {
+  min-width: 0;
+  margin: 0;
+  color: var(--atlas-ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.05rem;
+  line-height: 1.3;
+}
+.practical-safety h5 {
   margin: 0 0 .4rem;
   color: var(--atlas-ink);
   font-family: Georgia, "Times New Roman", serif;
