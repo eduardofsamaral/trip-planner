@@ -5,6 +5,8 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 SCSS = (ROOT / "assets" / "main.scss").read_text(encoding="utf-8")
+FOOD_CARD = (ROOT / "_includes" / "trip" / "food-card.html").read_text(encoding="utf-8")
+RESTAURANT_CARD = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
 
 
 class EditorialColorHierarchyTests(unittest.TestCase):
@@ -44,6 +46,39 @@ class EditorialColorHierarchyTests(unittest.TestCase):
             r"\.restaurant-card--compact \.restaurant-card__section-title strong\s*"
             r"\{\s*color:\s*var\(--atlas-muted\);\s*\}",
         )
+
+
+    def test_food_title_matches_restaurant_title_typography(self):
+        food_rule = re.search(
+            r"\.food-card--dish \.food-card__title\s*\{([^}]*)\}", SCSS, re.S
+        )
+        restaurant_rule = re.search(
+            r"\.restaurant-card--compact \.restaurant-card__title\s*\{([^}]*)\}", SCSS, re.S
+        )
+        self.assertIsNotNone(food_rule)
+        self.assertIsNotNone(restaurant_rule)
+        declarations = (
+            r"font-family:\s*var\(--atlas-font-body\)",
+            r"font-size:\s*var\(--atlas-font-size-lg\)",
+            r"font-weight:\s*700",
+            r"line-height:\s*1\.3",
+        )
+        for declaration in declarations:
+            self.assertRegex(food_rule.group(1), declaration)
+            self.assertRegex(restaurant_rule.group(1), declaration)
+        self.assertLess(
+            FOOD_CARD.index('class="food-card__title"'),
+            FOOD_CARD.index('class="food-card__eyebrow"'),
+        )
+
+    def test_restaurant_header_has_no_leading_icon_and_official_links_are_in_identity(self):
+        self.assertNotIn("restaurant-card__icon", RESTAURANT_CARD)
+        identity_start = RESTAURANT_CARD.index('class="restaurant-card__identity-copy"')
+        official_links = RESTAURANT_CARD.index('class="restaurant-card__official-links"')
+        overview_end = RESTAURANT_CARD.index("</div>\n  </div>", identity_start)
+        self.assertLess(identity_start, official_links)
+        self.assertLess(official_links, overview_end)
+        self.assertNotIn('class="restaurant-card__official-links"', RESTAURANT_CARD[overview_end:])
 
 
 if __name__ == "__main__":
