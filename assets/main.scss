@@ -196,7 +196,7 @@ img { border-radius: 12px; }
   background: var(--atlas-card);
   box-shadow: 0 8px 26px rgba(25, 35, 30, .055);
 }
-.experience-card h4, .experience-card h5 { margin-top: .15rem; margin-bottom: .8rem; }
+.experience-card h4 { margin-top: .15rem; margin-bottom: .8rem; }
 .experience-card h4 { font-family: var(--atlas-font-display); font-size: 1.45rem; }
 .experience-card h5 { margin: .1rem 0 .9rem; font-family: var(--atlas-font-display); font-size: 1.35rem; line-height: 1.2; }
 .experience-card img { display: block; width: 100%; max-height: 390px; object-fit: cover; border-radius: 13px; }
@@ -304,9 +304,8 @@ img { border-radius: 12px; }
   border-radius: 0;
 }
 .experience-card__stat-heading > span { color: var(--atlas-muted); font-size: .7rem; font-weight: 750; text-transform: uppercase; letter-spacing: .065em; }
-.experience-card__stat strong { font-family: var(--atlas-font-display); font-size: 1.22rem; line-height: 1.25; }
+.experience-card__stat strong { color: var(--atlas-accent-dark, var(--atlas-accent)); font-family: var(--atlas-font-display); font-size: 1.22rem; line-height: 1.25; }
 .experience-card__stat small { color: var(--atlas-muted); font-size: .74rem; line-height: 1.4; }
-.experience-card__stat strong { color: var(--atlas-accent-dark, var(--atlas-accent)); }
 .experience-card__disclosure {
   width: 100%;
   margin-top: 1rem;
@@ -1132,18 +1131,17 @@ img { border-radius: 12px; }
   margin: 1rem 0;
   padding: 1rem 1.1rem;
   border: 1px solid var(--atlas-line);
-  border-radius: 12px;
+  border-radius: 13px;
   background: var(--atlas-card);
 }
 .stay-card__header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5rem 1rem; }
 .stay-card__title { margin: 0; font-size: 1rem; }
-.stay-card__status { color: var(--atlas-muted); font-size: .75rem; font-weight: 600; }
+.stay-card__status { color: var(--atlas-muted); font-size: .72rem; font-weight: 600; text-align: right; }
 .stay-card__area { margin: .25rem 0 .65rem; color: var(--atlas-muted); font-size: .85rem; }
 .stay-card__facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .65rem; margin: .75rem 0; }
 .stay-card__facts div { min-width: 0; }
 .stay-card__facts dt { color: var(--atlas-muted); font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
 .stay-card__facts dd { margin: .15rem 0 0; }
-.stay-card__source { margin: .5rem 0 0; font-size: .85rem; }
 @media (max-width: 36rem) { .stay-card { padding: .85rem; } }
 
 
@@ -1153,7 +1151,11 @@ img { border-radius: 12px; }
   min-width: 0; padding: .9rem 1rem; border: 1px solid var(--atlas-line);
   border-radius: 12px; background: var(--atlas-card);
 }
-.region-card--primary { border-color: #c8d9d7; background: #f3f7f5; }
+.region-card--primary {
+  border-color: #c8d9d7;
+  border-left: 4px solid var(--atlas-accent-dark, var(--atlas-accent));
+  background: #f1f6f3;
+}
 .region-card__header { display: flex; align-items: flex-start; gap: .7rem; margin-bottom: .65rem; }
 .region-card__icon {
   display: grid; flex: 0 0 2.15rem; width: 2.15rem; height: 2.15rem;
@@ -1172,7 +1174,6 @@ img { border-radius: 12px; }
 .region-card__fact-icon { display: block; width: 1.1rem; height: 1.1rem; margin-top: .08rem; object-fit: contain; }
 .region-card__fact strong { display: block; color: var(--atlas-ink); font-size: .77rem; }
 .region-card__fact p { margin: .1rem 0 0; color: var(--atlas-muted); font-size: .82rem; line-height: 1.5; }
-.stay-card { border-radius: 13px; }
 .stay-card--primary { border-color: #c8d9d7; background: #f7faf8; }
 .stay-card__identity { display: flex; align-items: flex-start; gap: .65rem; min-width: 0; }
 .stay-card__icon { display: grid; flex: 0 0 2rem; width: 2rem; height: 2rem; place-items: center; border-radius: 9px; background: var(--atlas-soft, rgba(120,120,100,.07)); }
@@ -1180,7 +1181,6 @@ img { border-radius: 12px; }
 .stay-card__identity > div { min-width: 0; }
 .stay-card__labels { display: grid; justify-items: end; gap: .2rem; }
 .stay-card__priority { color: var(--atlas-accent-dark, var(--atlas-accent)); font-size: .67rem; font-weight: 800; letter-spacing: .035em; text-transform: uppercase; }
-.stay-card__status { color: var(--atlas-muted); font-size: .72rem; text-align: right; }
 .stay-card__fit { margin: .55rem 0 .25rem; }
 
 .stay-card__rating { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .45rem; margin: .35rem 0 .45rem; color: var(--atlas-muted); font-size: .75rem; }
@@ -1198,13 +1198,6 @@ img { border-radius: 12px; }
 
 
 /* Revisão visual de bairros e hospedagem — Egito (dez/2026) */
-.region-card--primary {
-  border-left: 4px solid var(--atlas-accent-dark, var(--atlas-accent));
-  background: #f1f6f3;
-}
-@media (max-width: 640px) {
-  .region-card--primary { border-left-width: 4px; }
-}
 
 /* Painel de visto — resumo operacional após os indicadores da viagem */
 .visa-status { margin: 1.1rem 0 2rem; padding: clamp(1rem, 2.5vw, 1.35rem); border: 1px solid var(--atlas-line); border-left: 4px solid var(--atlas-accent); border-radius: 14px; background: var(--atlas-card); }
