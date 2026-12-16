@@ -75,7 +75,7 @@
               <p class="experience-card__detail-title"><strong>{{ include[title_key] | escape }}</strong></p>
               {{ include[content_key] | markdownify }}
             </div>{% else %}<section class="experience-card__detail">
-              <h6 class="experience-card__detail-title">{{ include[title_key] | escape }}</h6>
+              <h6 class="experience-card__detail-title"><img src="{{ '/assets/icons/eye.svg' | relative_url }}" alt="" aria-hidden="true">{{ include[title_key] | escape }}</h6>
               {{ include[content_key] | markdownify }}
             </section>{% endif %}
           {% endif %}
