@@ -33,7 +33,7 @@ class Node:
         self.attrs = dict(attrs or [])
         self.parent = parent
         self.children = []
-        self.text = ""
+        self.parts = []
 
     def walk(self):
         yield self
@@ -41,7 +41,7 @@ class Node:
             yield from child.walk()
 
     def text_content(self):
-        return self.text + "".join(child.text_content() for child in self.children)
+        return "".join(part if isinstance(part, str) else part.text_content() for part in self.parts)
 
 
 class TreeParser(HTMLParser):
@@ -53,12 +53,14 @@ class TreeParser(HTMLParser):
     def handle_starttag(self, tag, attrs):
         node = Node(tag, attrs, self.stack[-1])
         self.stack[-1].children.append(node)
+        self.stack[-1].parts.append(node)
         if tag not in VOID:
             self.stack.append(node)
 
     def handle_startendtag(self, tag, attrs):
         node = Node(tag, attrs, self.stack[-1])
         self.stack[-1].children.append(node)
+        self.stack[-1].parts.append(node)
 
     def handle_endtag(self, tag):
         for index in range(len(self.stack) - 1, 0, -1):
@@ -67,7 +69,7 @@ class TreeParser(HTMLParser):
                 return
 
     def handle_data(self, data):
-        self.stack[-1].text += data
+        self.stack[-1].parts.append(data)
 
 
 def has_class(node, class_name):
@@ -180,6 +182,50 @@ def validate(path):
         # O wrapper de cada capítulo deve estar dentro do conteúdo editorial.
         if not any(has_class(parent, "trip-content") for parent in ancestors(section)):
             raise ValueError(f"{labelledby}: seção fora de .trip-content")
+
+
+    # A linha do tempo aparece sob o H4 "Linha do tempo diária".
+    # Cada dia deve ser um título H5; H3/H4 dentro do componente quebrariam
+    # a hierarquia e fariam o calendário parecer seção irmã do capítulo.
+    timelines = [
+        node for node in descendants(content, "div")
+        if has_class(node, "trip-timeline")
+    ]
+    if len(timelines) != 1:
+        raise ValueError(f"esperada uma linha do tempo; encontradas {len(timelines)}")
+    timeline = timelines[0]
+    timeline_articles = [
+        node for node in descendants(timeline, "article")
+        if has_class(node, "trip-timeline__item")
+    ]
+    timeline_headings = [
+        node for node in descendants(timeline)
+        if node.tag in {"h1", "h2", "h3", "h4", "h5", "h6"}
+    ]
+    if len(timeline_articles) != 16 or len(timeline_headings) != 16:
+        raise ValueError(
+            "linha do tempo: esperados 16 cards e 16 títulos; "
+            f"encontrados {len(timeline_articles)} cards e {len(timeline_headings)} títulos"
+        )
+    if any(node.tag != "h5" for node in timeline_headings):
+        levels = [node.tag for node in timeline_headings]
+        raise ValueError(f"linha do tempo: títulos diários devem ser H5; encontrados {levels}")
+
+    # Cards locais usam H5 para o título e H6 para detalhamentos internos.
+    for card_class in ("experience-card", "food-card"):
+        cards = [
+            node for node in descendants(content, "article")
+            if has_class(node, card_class)
+        ]
+        for card in cards:
+            card_headings = [
+                node for node in descendants(card)
+                if node.tag in {"h1", "h2", "h3", "h4", "h5", "h6"}
+            ]
+            if not card_headings or card_headings[0].tag != "h5":
+                raise ValueError(f"{card_class}: primeiro título do card deve ser H5")
+            if any(node.tag in {"h1", "h2", "h3", "h4"} for node in card_headings[1:]):
+                raise ValueError(f"{card_class}: título interno não pode subir acima de H5")
 
     missing = sorted(set(EXPECTED) - seen)
     if missing:
