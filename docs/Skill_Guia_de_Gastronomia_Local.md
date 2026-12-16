@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.6  
+**Versão:** 3.7  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -245,8 +245,8 @@ Usar o include independente `trip/restaurant-card.html`. Não passar `type` nem 
 ### 10.2.4 Disclosure de restaurantes com subseções estruturadas
 
 - O toggle “Menu e informações práticas” deve seguir a mesma linguagem visual e interação de “Ingredientes, experiência e onde encontrar” (linha divisória, resumo textual simples e sinal +/−), mantendo HTML, classes estruturais e CSS próprios do componente de restaurante.
-- O conteúdo deve usar o mesmo grid de subseções dos pratos: dois blocos responsivos com título em caixa alta, linha inferior e corpo Markdown. Exemplos: “Oferta e menu”, “Horários, preços e pagamento”.
-- Endereço/contato e fontes ficam em blocos próprios abaixo da grade, sem serem comprimidos no mesmo parágrafo das subseções.
+- O conteúdo deve usar o mesmo grid de subseções dos pratos: dois blocos responsivos com título em caixa alta, linha inferior e corpo Markdown. Usar títulos objetivos e consistentes: “Oferta e menu” e “Horários, preços e pagamento”.
+- Endereço/contato e fontes ficam em blocos próprios abaixo da grade, sem serem comprimidos no mesmo parágrafo das subseções. Usar classes próprias do restaurante (`restaurant-card__contact` e `restaurant-card__sources`), com título semântico, borda neutra, fundo discreto e parágrafos/listas Markdown; não reutilizar os blocos `food-card__where`/`food-card__links` dos pratos.
 - Não repetir “Menu e informações práticas” como título interno. O summary nomeia o conjunto; os títulos dos blocos nomeiam cada assunto.
 - Separar cada assunto em parágrafos Markdown reais; não condensar todo o conteúdo num único parâmetro/linha.
 - O include `trip/restaurant-card.html` mantém estrutura HTML própria, sem depender do include de pratos. Pode compartilhar apenas tokens visuais e convenções de interação (linha divisória, summary textual, foco visível e sinal +/−), sem compartilhar a árvore DOM ou condicionais Liquid.
@@ -338,3 +338,4 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 
 - **3.5 — 16/12/2026:** disclosure dos restaurantes passa a usar subseções, conteúdo Markdown separado e bloco próprio de contato/fontes.
 - **3.6 — 16/12/2026:** fichas de restaurantes separadas em `trip/restaurant-card.html`; `trip/food-card.html` passa a atender somente pratos e bebidas. Compartilhamento limitado à linguagem visual, sem condicionais Liquid ou árvore DOM comum.
+- **3.7 — 16/12/2026:** padronizados os títulos das subseções de restaurantes e criados blocos próprios para endereço/contato e fontes/canais, sem reutilizar classes visuais dos cards de pratos.

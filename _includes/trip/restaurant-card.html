@@ -29,8 +29,8 @@
             {% if include.detail1_title and include.detail1_content %}<div class="food-card__detail"><p class="food-card__detail-title"><strong>{{ include.detail1_title | escape }}</strong></p>{{ include.detail1_content | markdownify }}</div>{% endif %}
             {% if include.detail2_title and include.detail2_content %}<div class="food-card__detail"><p class="food-card__detail-title"><strong>{{ include.detail2_title | escape }}</strong></p>{{ include.detail2_content | markdownify }}</div>{% endif %}
           </div>
-          {% if include.where_title and include.where_content %}<div class="food-card__where"><strong>{{ include.where_title | escape }}</strong>{{ include.where_content | markdownify }}</div>{% endif %}
-          {% if include.links_html %}<div class="food-card__links"><strong class="food-card__links-label">Fontes e canais</strong>{{ include.links_html }}</div>{% endif %}
+          {% if include.contact_title and include.contact_content %}<div class="restaurant-card__contact" role="group" aria-label="{{ include.contact_title | escape }}"><p class="restaurant-card__section-title"><strong>{{ include.contact_title | escape }}</strong></p>{{ include.contact_content | markdownify }}</div>{% endif %}
+          {% if include.sources_content %}<div class="restaurant-card__sources" role="group" aria-label="Fontes e canais"><p class="restaurant-card__section-title"><strong>Fontes e canais</strong></p>{{ include.sources_content | markdownify }}</div>{% endif %}
         </div>
       </details>
     {% endif %}
