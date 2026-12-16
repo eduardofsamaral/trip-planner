@@ -979,3 +979,10 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 - Grades responsivas compartilhadas; duas colunas em telas intermediárias e uma em telas estreitas.
 - **Exceção preservada — chips de pratos e bebidas:** os fatos dos cards gastronômicos mantêm o padrão próprio aprovado, com ícone à esquerda, texto em linha, formato de cápsula e fundo `--atlas-soft`. Não migrar esses chips para o include compartilhado nem aplicar a eles a regra dos indicadores informativos.
 - Esta regra substitui orientações anteriores conflitantes somente nos indicadores abrangidos; não altera componentes e padrões visuais explicitamente preservados.
+
+
+### Painéis de atenção, condições e pendências
+- Usar `.atlas-caution` para compromissos, condições, restrições e alertas em bairros, hospedagem, gastronomia e restaurantes.
+- Fundo sempre preenchido: neutro para compromissos cotidianos, warning para riscos/restrições e critical para situações críticas. Não usar fundo transparente.
+- O rótulo fica acima do texto; manter borda discreta, ênfase lateral, cantos arredondados e padding consistente.
+- A severidade é semântica: não classificar todo trade-off como risco. Conteúdo importante permanece visível, não apenas dentro de `details`.
