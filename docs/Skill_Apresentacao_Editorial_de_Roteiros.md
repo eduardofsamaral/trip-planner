@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.16
+**Versão:** 5.17
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -747,6 +747,8 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - O painel resume a situação; a seção de preparação mantém instruções e checklist completos. Não remover nem duplicar desnecessariamente os detalhes.
 - O componente deve usar um aside nomeado, links descritivos, texto legível sem depender de cor/ícones e grade responsiva com uma coluna em telas estreitas.
 
+
+- **5.17 — 16/12/2026:** definido o cabeçalho horizontal dos cards de orientação prática: ícone à esquerda do título, alinhamento vertical, descrição abaixo e manutenção do padrão em telas estreitas. Regra aplicada aos cards de cultura, etiqueta e segurança do piloto Egito; não altera os contratos visuais de atrações, gastronomia ou hospedagem.
 
 ### Cards de orientação prática com iconografia
 
