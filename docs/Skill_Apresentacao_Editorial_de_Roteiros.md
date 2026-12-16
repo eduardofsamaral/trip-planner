@@ -463,7 +463,7 @@ Bairros e hospedagens são decisões relacionadas, mas pertencem a níveis difer
 - A imagem deve ter origem, autoria e licença verificáveis, crédito com link para a página da fonte e texto alternativo descritivo. Sem imagem adequada ou licença clara, omitir o campo; não usar imagem genérica.
 - A fotografia é complementar: não substitui nome, classificação, acesso, conveniência cotidiana nem compromissos. Manter uma única imagem por card, em proporção horizontal e apresentação responsiva.
 - Apresentar primeiro uma região recomendada, quando houver evidência suficiente, e depois alternativas realmente distintas.
-- Cada região deve ter nome, classificação textual, acesso/posição no roteiro, conveniência cotidiana e compromissos/cuidados. Omitir campos sem evidência.
+- Cada região deve ter nome, classificação textual e até três indicadores factuais: acesso e posição no roteiro, conveniência cotidiana e limitações e deslocamentos. Omitir campos sem evidência.
 - Usar iconografia funcional e acompanhada de rótulos textuais: localização, transporte, caminhabilidade/conveniência e compromissos. Ícones nunca substituem texto nem são o único indicador de estado.
 - Estados territoriais permitidos: recomendada, alternativa, alternativa condicional, experiência/visita e não recomendada como base. Não confundir “não recomendada como base” com destino descartado.
 - Destacar visualmente apenas a recomendação principal com reforço discreto e inequívoco (por exemplo, borda lateral mais espessa e fundo levemente diferenciado). Não depender apenas de mudança sutil de cor; alternativas permanecem neutras e comparáveis, sem sombras ou decoração excessiva.
@@ -474,7 +474,7 @@ Bairros e hospedagens são decisões relacionadas, mas pertencem a níveis difer
 - A prioridade editorial não confirma elegibilidade, seleção ou reserva. “Reservada” só pode aparecer após confirmação expressa de reserva efetiva.
 - Cada card apresenta nome, região/micro-localização, adequação ao roteiro, preço e datas, quarto/privacidade, condições/pendências e fonte direta.
 - Aplicar obrigatoriamente três critérios de leitura: **(1)** dados essenciais de comparação sempre visíveis; **(2)** explicações extensas em disclosure nativo `<details>/<summary>`, inicialmente fechado; **(3)** alertas, restrições, riscos e condições importantes sempre visíveis, fora do disclosure.
-- Em `region-card`, manter visíveis nome/classificação, acesso/posição, conveniência e limites/cuidados; reservar `details` para contexto complementar. O campo `tradeoff` é sempre exibido como ressalva, nunca recolhido.
+- Em `region-card`, manter visíveis nome/classificação e os três indicadores equivalentes: acesso/posição, conveniência e limitações/deslocamentos. O campo `tradeoff` usa `trip/indicator.html` com `scale.svg` à direita; não recebe painel `.atlas-caution`. Reservar `details` para contexto complementar.
 - Em `stay-card`, manter visíveis nome/micro-localização, prioridade e estado de validação, avaliação quando disponível, adequação resumida, preço/datas e quarto/privacidade. O campo `conditions` permanece sempre visível como alerta/pendência; usar `details` apenas para contexto adicional que não seja necessário à decisão imediata.
 - O disclosure deve usar semântica nativa, funcionar por teclado, ter foco visível e não depender de JavaScript. Ausência de `details` não deve gerar controle vazio.
 - O card prioritário pode receber destaque discreto; alternativas e referências não devem parecer aprovadas. Não usar cores como único meio de comunicar os estados.
@@ -874,7 +874,7 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 - Aplicar `footsteps.svg` ao quinto indicador opcional de esforço físico, quando houver informação útil. Manter detalhes adicionais de percurso no disclosure sem repetir valor e nota do indicador.
 - Nos cards de pratos e bebidas, usar `clock.svg` para momento de consumo; manter `utensils.svg` para perfil culinário e `map-pin.svg` para relação/localização territorial.
 - Nos cards de restaurantes, usar `price-tag.svg` para faixa de preço; manter os ícones de especialidade, localização e funcionamento conforme seus significados. Não inserir ícone de avaliação ou reserva sem dado/campo correspondente.
-- Em `region-card`, usar `train.svg`, `shopping-bag.svg` e `scale.svg` apenas nos fatos de acesso, conveniência e compromissos; em `stay-card`, usar `bed.svg` como identificação da propriedade. Não inserir ícones de avaliação ou reserva sem dado correspondente.
+- Em `region-card`, usar `train.svg`, `shopping-bag.svg` e `scale.svg` nos três indicadores equivalentes de acesso, conveniência e limitações/deslocamentos; todos usam `trip/indicator.html`, com ícone à direita. Não usar `.atlas-caution` para trade-offs rotineiros de região. Em `stay-card`, usar `bed.svg` como identificação da propriedade. Não inserir ícones de avaliação ou reserva sem dado correspondente.
 - Preservar o tamanho de exibição por componente: 24 px em `experience-card` e `restaurant-card`, 16 px nos chips de `food-card`, 1.1 rem nos fatos de `region-card` e 1.15 rem no ícone de `stay-card`. O viewBox continua `24 × 24` em todos os arquivos.
 - Todo ícone permanece decorativo (`alt=""`, `aria-hidden="true"`) e acompanhado do rótulo textual. Não alterar valores, fontes, ressalvas, ordem dos fatos, classes, HTML estrutural ou contratos independentes de `experience-card`, `food-card`, `restaurant-card`, `region-card` e `stay-card`.
 - O piloto cobre fichas de atrações, pratos/bebidas, restaurantes, regiões e hospedagem no arquivo Egito. Validar os caminhos locais, HTML renderizado, testes automatizados, build e responsividade antes de replicar em outros roteiros.
@@ -907,7 +907,7 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 ### 5.29 — 16/12/2026: leitura progressiva dos cards de bairros e hospedagem
 
 - Aplicados os três critérios de comparação: dados essenciais sempre visíveis; explicações extensas em disclosure nativo recolhível; alertas, restrições e condições importantes sempre visíveis.
-- `region-card` mantém acesso, conveniência e trade-offs na leitura principal; `stay-card` mantém preço/datas, quarto/privacidade, estado e pendências expostos. Detalhes adicionais são opcionais e não escondem ressalvas.
+- `region-card` mantém acesso, conveniência e limitações/deslocamentos como indicadores equivalentes na leitura principal; `stay-card` mantém preço/datas, quarto/privacidade, estado e pendências expostos. Detalhes adicionais são opcionais e não escondem ressalvas.
 
 ### 5.28 — 16/12/2026: convenção cromática dos títulos de subseção
 
@@ -983,7 +983,7 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 
 
 ### Painéis de atenção, condições e pendências
-- Usar `.atlas-caution` para compromissos, condições, restrições e alertas em bairros, hospedagem, gastronomia e restaurantes.
+- Usar `.atlas-caution` para condições de hospedagem, alertas alimentares e ressalvas de restaurantes. Em bairros/regiões, trade-offs cotidianos ficam no terceiro indicador compartilhado; reservar painéis de atenção para riscos ou restrições excepcionais.
 - Fundo sempre preenchido: neutro para compromissos cotidianos, warning para riscos/restrições e critical para situações críticas. Não usar fundo transparente.
 - O rótulo fica acima do texto; manter borda discreta, ênfase lateral, cantos arredondados e padding consistente.
 - A severidade é semântica: não classificar todo trade-off como risco. Conteúdo importante permanece visível, não apenas dentro de `details`.

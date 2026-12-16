@@ -147,15 +147,16 @@ Contrato da ficha:
 - papel territorial: recomendada, alternativa, condicional, experiência/visita ou não recomendada como base;
 - acesso e posição no roteiro, com percursos porta a porta quando disponíveis;
 - conveniência cotidiana (alimentação, comércio, farmácias, transporte e serviços);
-- compromissos, limitações e cuidados práticos;
+- limitações e deslocamentos, como terceiro indicador factual do card;
 - fontes e data de consulta no texto de apoio ou referência adjacente.
 
 Regras:
 1. Em regra, destacar uma recomendação principal e apresentar até duas alternativas realmente distintas. Outras regiões podem permanecer como referências ou áreas não recomendadas quando isso ajudar a explicar a decisão.
 2. O selo territorial não é avaliação de hotel, preço ou segurança. A região pode ser recomendada mesmo quando os hotéis pesquisados excedem o teto.
 3. Não chamar uma região de “alternativa” sem dizer em que ela é alternativa e qual compromisso envolve.
-4. Usar ícones consistentes para localização, acesso, conveniência e compromissos, sempre acompanhados de texto.
-5. Não transformar bairros de visita em bases recomendadas. Distinguir região experiencial de região funcional para a permanência prevista.
+4. Usar três indicadores factuais equivalentes: acesso e posição no roteiro, conveniência cotidiana e limitações e deslocamentos. O terceiro usa o componente compartilhado `trip/indicator.html`, com `scale.svg` à direita, assim como os demais indicadores.
+5. Não criar um painel `.atlas-caution` para o trade-off rotineiro da região. Reservar painéis de atenção para riscos, restrições ou alertas excepcionais que exijam destaque; não duplicar o terceiro indicador em outro painel.
+6. Não transformar bairros de visita em bases recomendadas. Distinguir região experiencial de região funcional para a permanência prevista.
 
 ### 4.3 Uma única hospedagem por permanência na cidade-base
 

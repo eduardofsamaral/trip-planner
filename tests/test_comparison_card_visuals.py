@@ -11,11 +11,6 @@ INDICATOR = (ROOT / "_includes" / "trip" / "indicator.html").read_text(encoding=
 
 
 class ComparisonCardVisualTests(unittest.TestCase):
-    def test_region_tradeoffs_have_graduated_semantic_levels(self):
-        self.assertIn('region.tradeoff_level | default: "commitment"', REGION)
-        self.assertIn('region.tradeoff_label | default: "Compromissos da região"', REGION)
-        self.assertIn('atlas-caution atlas-caution--{{ tradeoff_level', REGION)
-
     def test_stay_card_has_optional_image_and_comparison_indicators(self):
         self.assertIn("if stay.image", STAY)
         self.assertIn('stay.image_alt | default: stay.name', STAY)
@@ -129,18 +124,18 @@ class ComparisonCardVisualTests(unittest.TestCase):
             self.assertRegex(SCSS, re.escape(selector) + r"\s*\{[^}]*background:")
         for path, component_class in (
             ("_includes/trip/stay-card.html", "atlas-caution atlas-caution--warning stay-card__caution"),
-            ("_includes/trip/region-card.html", "atlas-caution atlas-caution--"),
             ("_includes/trip/food-card.html", "atlas-caution atlas-caution--warning food-card__caution"),
             ("_includes/trip/restaurant-card.html", "atlas-caution atlas-caution--warning restaurant-card__caution"),
         ):
             content = (ROOT / path).read_text(encoding="utf-8")
             self.assertIn(component_class, content)
 
-    def test_region_tradeoffs_use_shared_semantic_panel(self):
-        self.assertIn('region.tradeoff_level | default: "commitment"', REGION)
-        self.assertIn('region.tradeoff_label | default: "Compromissos da região"', REGION)
-        self.assertIn('class="atlas-caution atlas-caution--{{ tradeoff_level | escape }} region-card__caution"', REGION)
-        self.assertIn(".atlas-caution--critical", SCSS)
+
+    def test_region_tradeoffs_use_the_third_shared_indicator(self):
+        self.assertIn('region.tradeoff_label | default: "Limitações e deslocamentos"', REGION)
+        self.assertIn('include trip/indicator.html label=tradeoff_label value=region.tradeoff icon="/assets/icons/scale.svg" variant="compact"', REGION)
+        self.assertNotIn("atlas-caution", REGION)
+        self.assertIn("scale.svg", (ROOT / "docs" / "Design_Tokens.md").read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":
