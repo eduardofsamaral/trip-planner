@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.30
+**Versão:** 5.31
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -992,6 +992,15 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 - Fundo sempre preenchido: neutro para compromissos cotidianos, warning para riscos/restrições e critical para situações críticas. Não usar fundo transparente.
 - O rótulo fica acima do texto; manter borda discreta, ênfase lateral, cantos arredondados e padding consistente.
 - A severidade é semântica: não classificar todo trade-off como risco. Conteúdo importante permanece visível, não apenas dentro de `details`.
+
+
+### 5.40 — 16/12/2026: aplicação transversal da hierarquia de hospedagem no Egito
+
+- Aplicar a mesma ordem editorial em todas as bases e pernoites de conexão: leitura territorial e fontes; comparação com datas, noites, ocupação, teto e critérios eliminatórios; cards de prioridade/alternativas; leitura comparativa; inventário integral em disclosure destacado ao final.
+- Em bases com apenas uma propriedade ou sem tabela de inventário, manter a seção de comparação e o estado factual (referência, candidato, pendência), sem criar tabela ou card artificial.
+- Cairo inicial e Cairo final são blocos de hospedagem independentes, com datas e tetos próprios; não consolidar suas tarifas como uma única estadia.
+- A reorganização editorial não autoriza mudar propriedades, cotações, regiões recomendadas, orçamento, elegibilidade ou estado de decisão.
+
 
 
 ### 5.39 — 16/12/2026: hierarquia da pesquisa de hospedagem
