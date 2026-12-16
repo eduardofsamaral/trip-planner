@@ -380,3 +380,13 @@ O padrão compartilhado de indicadores e títulos de detalhamento aplica-se igua
 - Separar o conteúdo complementar por uma divisória interna: composição/ingredientes, experiência, onde experimentar, fontes e alertas ficam na área expansível abaixo do resumo.
 - O crédito da imagem não deve ficar confinado à largura da miniatura; alinhar abaixo do conjunto, com largura legível e sem criar uma coluna vertical excessiva.
 - O card deve ser visualmente identificável como unidade individual, mas permanecer mais leve que uma ficha de atração: sem sombra pronunciada, sem grandes indicadores em caixas e sem excesso de padding.
+
+
+### Indicadores sem rótulos redundantes (2.8)
+
+- Nos cards de pratos e bebidas, não repetir em texto o rótulo do indicador quando ele já está representado semanticamente por um ícone.
+- Exibir ícone discreto seguido diretamente pelo valor (ex.: ícone de refeição + “Almoço ou jantar”; ícone de localização + “Culinária nacional”).
+- Preservar o nome do indicador em atributo acessível/tooltip para que o significado não dependa exclusivamente do desenho do ícone.
+- Reutilizar os ícones já definidos nos dados do roteiro; não introduzir novos símbolos semânticos quando já houver um ativo correspondente.
+- Se o indicador não tiver ícone configurado, exibir seu rótulo textual como fallback para não perder significado.
+- Não remover informação do dado estruturado: a mudança é de apresentação. Evitar chips que exibam simultaneamente “Perfil: Perfil” ou rótulos repetidos.
