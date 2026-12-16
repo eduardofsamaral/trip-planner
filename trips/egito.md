@@ -1492,6 +1492,16 @@ Restaurant Guru lista faixa geral de EGP 200–600 por pessoa; outra fonte estim
 
 Fontes: <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — faixa de preços</a> · <a href='https://www.bookingmentor.com/sofra-restaurant-cafe'>BookingMentor — relato de menu e preços</a>.
 {% endcapture %}
+{% capture sofra_contact %}
+**Endereço:** 90 Mohamed Farid Street, El Manshiya, Luxor.
+
+**Telefone:** +20 95 235 9752.
+{% endcapture %}
+{% capture sofra_sources %}
+**Perfil do estabelecimento:** [Restaurant Guru](https://restaurantguru.com/Sofra-Luxor).
+
+**Imagem externa da entrada:** [InstaHop](https://www.instahop.com/hops/sofra/) — link de referência; imagem não incorporada por licença não identificada.
+{% endcapture %}
 {% include trip/restaurant-card.html
   heading_level="6"
   title="Sofra Restaurant & Café"
@@ -1513,8 +1523,8 @@ Fontes: <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — fai
   detail2_title="Horários, preços e pagamento"
   detail2_content=sofra_hours
   contact_title="Endereço e contato"
-  contact_content="**Endereço:** 90 Mohamed Farid Street, El Manshiya, Luxor.\n\n**Telefone:** +20 95 235 9752."
-  sources_content="**Perfil do estabelecimento:** [Restaurant Guru](https://restaurantguru.com/Sofra-Luxor).\n\n**Imagem externa da entrada:** [InstaHop](https://www.instahop.com/hops/sofra/) — link de referência; imagem não incorporada por licença não identificada."
+  contact_content=sofra_contact
+  sources_content=sofra_sources
 %}
 
 #### Bairros e hospedagem
