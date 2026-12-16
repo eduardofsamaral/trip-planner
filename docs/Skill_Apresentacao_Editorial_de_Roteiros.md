@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.28
+**Versão:** 5.29
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -872,7 +872,7 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 
 - Aplicar `timer.svg` à duração estimada das atrações; manter `clock.svg` para funcionamento, `sunrise.svg` para janela sazonal e `ticket.svg` para ingresso.
 - Aplicar `footsteps.svg` ao quinto indicador opcional de esforço físico, quando houver informação útil. Manter detalhes adicionais de percurso no disclosure sem repetir valor e nota do indicador.
-- Nos cards de pratos e bebidas, usar `clock.svg` para momento de consumo; manter `utensils.svg` para perfil culinário e `map-pin.svg` para relação/localização territorial.
+- Nos cards de pratos e bebidas, usar `meal-time.svg` para momento de consumo; manter `utensils.svg` para perfil culinário e `map-pin.svg` para relação/localização territorial.
 - Nos cards de restaurantes, usar `price-tag.svg` para faixa de preço; manter os ícones de especialidade, localização e funcionamento conforme seus significados. Não inserir ícone de avaliação ou reserva sem dado/campo correspondente.
 - Em `region-card`, usar `train.svg`, `shopping-bag.svg` e `footsteps.svg` nos três fatos equivalentes de acesso, conveniência e limitações/deslocamentos; todos usam o padrão `.region-card__fact`, com ícone à esquerda, título e descrição. Não usar `trip/indicator.html` nesse card. Não usar `.atlas-caution` para trade-offs rotineiros de região. Em `stay-card`, usar `bed.svg` como identificação da propriedade. Não inserir ícones de avaliação ou reserva sem dado correspondente.
 - Preservar o tamanho de exibição por componente: 24 px em `experience-card` e `restaurant-card`, 16 px nos chips de `food-card`, 1.1 rem nos fatos de `region-card` e 1.15 rem no ícone de `stay-card`. O viewBox continua `24 × 24` em todos os arquivos.
@@ -886,7 +886,7 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 - Manter Georgia/Times nos títulos e a pilha sem serifa do sistema no corpo. A consolidação centraliza a implementação sem redesenhar a identidade visual.
 - Consolidar regras duplicadas de seletores preservando o resultado efetivo da cascata. Antes de remover uma declaração posterior, incorporar seus valores finais à regra canônica.
 - A biblioteca funcional usa SVGs locais com viewBox `0 0 24 24`, traço arredondado de `1.8` e cor de acento `#37685b`. Os rótulos textuais permanecem obrigatórios.
-- Arquivos canônicos para duração, esforço físico e momento de consumo: `timer.svg`, `footsteps.svg` e `clock.svg`. Não recriar variantes semanticamente equivalentes (`stopwatch.svg`, `footprints.svg`, `meal.svg`).
+- Arquivos canônicos para duração, esforço físico e momento de consumo: `timer.svg`, `footsteps.svg` e `meal-time.svg`. `clock.svg` fica reservado a horários de funcionamento. Não recriar variantes semanticamente equivalentes (`stopwatch.svg`, `footprints.svg`, `meal.svg`).
 - Ícones sem adoção no piloto, mas com semântica distinta e documentada — avaliação, reserva e compromissos — permanecem disponíveis; ausência de uso não é, por si só, motivo para remoção.
 - Validar referências locais, SVGs, build e comportamento visual em desktop/mobile. Não alterar a estrutura, os dados ou os contratos independentes de `experience-card`, `food-card`, `restaurant-card`, `stay-card` e `region-card`.
 
@@ -899,10 +899,10 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 
 
 ## Clareza dos indicadores de momento de consumo
-- Para indicar **momento/tipo de refeição** em cards gastronômicos, utilizar o ícone simples de relógio (`assets/icons/clock.svg`).
-- Não utilizar relógio combinado com talheres: a composição pode ser interpretada como cronômetro ou utensílio, e não comunica claramente o momento de consumo.
-- Reservar `utensils.svg` para especialidade culinária/alimentação.
-- Não confundir momento de consumo com horário de funcionamento do estabelecimento; esses indicadores devem ter rótulos e ícones próprios.
+- Para indicar **momento/tipo de refeição** em cards gastronômicos, utilizar `assets/icons/meal-time.svg`, com relógio circular e talheres integrados.
+- Reservar `clock.svg` exclusivamente para horário de funcionamento; reservar `utensils.svg` para perfil/especialidade culinária.
+- A composição aprovada de relógio com talheres distingue visualmente o momento da refeição do horário operacional do estabelecimento.
+- Não confundir momento de consumo com horário de funcionamento; cada conceito deve manter rótulo e ícone próprios.
 
 ### 5.29 — 16/12/2026: leitura progressiva dos cards de bairros e hospedagem
 
@@ -917,7 +917,7 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 - A distinção é hierárquica: `muted` identifica informação subordinada; `accent-dark` sinaliza conteúdo de maior importância. Não trocar as cores apenas para intensificar um título interno.
 - Manter a mesma convenção entre componentes equivalentes. Os títulos internos de `experience-card`, `food-card` e `restaurant-card` devem usar `var(--atlas-muted)`, salvo exceção editorial documentada e aprovada.
 - Preservar tipografia, peso, espaçamento, bordas e estrutura ao corrigir apenas a cor. Validar desktop e mobile e conferir o CSS efetivamente aplicado no componente.
-- Para momento/tipo de refeição, usar `clock.svg`; `utensils.svg` identifica especialidade/perfil culinário. Não usar composição de relógio com talheres, que se mostrou ambígua na inspeção do site publicado.
+- Para momento/tipo de refeição, usar `meal-time.svg`; `clock.svg` identifica funcionamento e `utensils.svg` identifica especialidade/perfil culinário.
 
 
 ### 5.30 — 16/12/2026: refinamento comparativo de bairros, hospedagem e restaurantes
@@ -987,3 +987,6 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 - Fundo sempre preenchido: neutro para compromissos cotidianos, warning para riscos/restrições e critical para situações críticas. Não usar fundo transparente.
 - O rótulo fica acima do texto; manter borda discreta, ênfase lateral, cantos arredondados e padding consistente.
 - A severidade é semântica: não classificar todo trade-off como risco. Conteúdo importante permanece visível, não apenas dentro de `details`.
+
+
+- **5.29 — 16/12/2026:** criado e aprovado `meal-time.svg` para momento/tipo de refeição; `clock.svg` permanece exclusivo para funcionamento. Atualizados o contrato semântico e os chips do piloto Egito, sem alterar a estrutura visual do `food-card`.
