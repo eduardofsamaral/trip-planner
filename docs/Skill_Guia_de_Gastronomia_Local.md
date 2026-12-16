@@ -265,7 +265,7 @@ Usar o include independente `trip/restaurant-card.html`. Não passar `type` nem 
 
 ### 10.2.2 Indicadores e toggle no padrão compartilhado
 
-- Os indicadores de restaurantes usam caixas independentes de cantos arredondados, com ícone funcional à esquerda, rótulo visível e valor abaixo do rótulo. Manter fundo neutro suave, borda fina e cantos arredondados, em grade responsiva. O bloco deve manter sua estrutura e densidade mesmo quando o restaurante não tiver fotografia.
+- Os indicadores de restaurantes reutilizam `trip/indicator.html`: rótulo, valor e nota à esquerda; ícone à direita; fundo `--atlas-card`, borda `--atlas-line` e raio `--atlas-radius-lg`. O bloco mantém sua estrutura mesmo quando o restaurante não tiver fotografia.
 - Manter os rótulos explícitos nos próprios blocos; se faltar um ícone específico, preservar o espaço e a hierarquia semântica sem inventar pictograma.
 - O toggle “Menu e informações práticas” deve seguir exatamente a linguagem visual de “Ingredientes, experiência e onde encontrar”: texto simples sobre uma linha superior divisória, sem fundo preenchido, borda em volta, padding de botão ou aparência de tag. Preservar o sinal “+” fechado e “−” aberto à direita.
 - A interação continua sendo um único disclosure nativo, inicialmente fechado; somente a apresentação visual é compartilhada. O conteúdo próprio de restaurante permanece inalterado.
