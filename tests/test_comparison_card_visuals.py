@@ -153,5 +153,14 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertNotRegex(SCSS, r"\.practical-card__header h5\s*\{[^}]*font-family:\s*var\(--atlas-font-display\)")
         self.assertNotRegex(SCSS, r"\.practical-safety h5\s*\{[^}]*font-family:\s*var\(--atlas-font-display\)")
 
+
+    def test_retired_icon_assets_are_removed_and_not_catalogued(self):
+        tokens = (ROOT / "docs" / "Design_Tokens.md").read_text(encoding="utf-8")
+        for filename in ("meal-time.svg", "scale.svg"):
+            self.assertFalse((ROOT / "assets" / "icons" / filename).exists())
+            self.assertNotIn(f"`{filename}`", tokens.split("## 8. Aplicação piloto no Egito")[0])
+        self.assertTrue((ROOT / "assets" / "icons" / "calendar-check.svg").exists())
+        self.assertTrue((ROOT / "assets" / "icons" / "star.svg").exists())
+
 if __name__ == "__main__":
     unittest.main()

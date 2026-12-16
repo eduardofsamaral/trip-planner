@@ -131,9 +131,7 @@ A biblioteca de ícones funcionais do projeto fica em `assets/icons/`. Os arquiv
 | `timer.svg` | Duração | Tempo estimado de visita ou deslocamento |
 | `sunrise.svg` | Janela sazonal / melhor momento | Quando visitar; não usar para horário de funcionamento |
 | `ticket.svg` | Ingresso | Entrada, tarifa e bilhete |
-| `footsteps.svg` | Esforço físico | Quinto indicador opcional de atrações; caminhada, escadas e exigência do percurso |
 | `utensils.svg` | Perfil culinário | Tipo/especialidade de prato ou estabelecimento |
-| `meal-time.svg` | Momento de consumo | Café da manhã, almoço, jantar ou refeição rápida; distinto de horário de abertura |
 | `map-pin.svg` | Localização | Região, bairro ou relação territorial |
 | `price-tag.svg` | Preço | Faixa de preço ou custo geral |
 | `star.svg` | Avaliação | Nota/avaliação, sempre acompanhada de contexto textual |
@@ -141,11 +139,11 @@ A biblioteca de ícones funcionais do projeto fica em `assets/icons/`. Os arquiv
 | `bed.svg` | Hospedagem | Identificação visual de propriedade |
 | `train.svg` | Acesso/transporte | Acesso por transporte ou estação |
 | `shopping-bag.svg` | Conveniência | Comércio e serviços cotidianos |
-| `footsteps.svg` | Deslocamentos | Limitações de percurso e deslocamentos territoriais |
+| `footsteps.svg` | Percurso e deslocamentos | Esforço físico em atrações e limitações de percurso em regiões |
 
 Os ícones seguem geometria `24 × 24`, traço arredondado de `1.8` e cor de acento `#37685b`. `currentColor` não é usado nos ícones funcionais para evitar variação acidental entre contextos. Ícones são decorativos quando acompanhados por rótulo textual: usar `alt=""` e `aria-hidden="true"`. Nunca depender apenas do pictograma para comunicar preço, horário, prioridade, segurança ou estado de reserva.
 
-A biblioteca é intencionalmente pequena e semântica. `footsteps.svg` é a representação canônica de esforço físico; `timer.svg`, de duração; `clock.svg`, de momento de consumo. Os antigos `footprints.svg`, `stopwatch.svg` e `meal.svg` foram retirados por duplicarem intenções já cobertas. Antes de criar um novo arquivo, verificar se um ícone existente representa a mesma intenção. Não duplicar variantes apenas por preferência estética. Imagens SVG devem usar caminho local com `relative_url`; não carregar bibliotecas externas ou emojis como substitutos de ícones funcionais do sistema.
+A biblioteca é intencionalmente pequena e semântica. `footsteps.svg` é a representação canônica de esforço físico e deslocamentos; `timer.svg`, de duração; `clock.svg`, de horários e momento de consumo. Os antigos `footprints.svg`, `stopwatch.svg` e `meal.svg` foram retirados por duplicarem intenções já cobertas. Antes de criar um novo arquivo, verificar se um ícone existente representa a mesma intenção. Não duplicar variantes apenas por preferência estética. Imagens SVG devem usar caminho local com `relative_url`; não carregar bibliotecas externas ou emojis como substitutos de ícones funcionais do sistema.
 
 ## 8. Aplicação piloto no Egito
 
@@ -169,6 +167,7 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 - **1.4 — 16/12/2026:** adoção dos tokens de escala nos tamanhos recorrentes e da entrelinha compacta em títulos, preservando tamanhos fluidos e específicos.
 - **1.5 — 16/12/2026:** substituição do ícone ambíguo `meal-time.svg` pelo relógio simples `clock.svg` para momento de consumo no piloto Egito; `utensils.svg` permanece para especialidade culinária.
 - **1.6 — 16/12/2026:** `footsteps.svg` passa a identificar o quinto indicador opcional de esforço físico nas fichas de atrações, sem torná-lo obrigatório.
+- **1.7 — 16/12/2026:** removidos `meal-time.svg` (substituído por `clock.svg`) e `scale.svg` (substituído por `footsteps.svg` no card de regiões); `calendar-check.svg` e `star.svg` permanecem como recursos sem uso atual, preservados para necessidades futuras semanticamente distintas.
 
 
 ## 8. Convenção cromática dos títulos e subseções
