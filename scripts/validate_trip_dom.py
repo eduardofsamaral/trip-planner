@@ -450,6 +450,37 @@ def main():
         )
     validate(matches[0])
 
+    # Página temporária de fixture: força o Jekyll a renderizar um food-card
+    # sem include.image, já que o roteiro do Egito não contém essa ocorrência.
+    fallback_fixture = SITE / "__tests__" / "food-card-fallback" / "index.html"
+    if fallback_fixture.exists():
+        fixture_parser = TreeParser()
+        fixture_parser.feed(fallback_fixture.read_text(encoding="utf-8"))
+        cards = [
+            node for node in descendants(fixture_parser.root, "article")
+            if has_class(node, "food-card")
+        ]
+        if len(cards) != 1:
+            raise ValueError(
+                "fixture food-card: esperado exatamente um card renderizado; "
+                f"encontrados {len(cards)}"
+            )
+        photos = [
+            node for node in descendants(cards[0], "figure")
+            if has_class(node, "food-card__photo")
+        ]
+        if len(photos) != 1 or not has_class(photos[0], "food-card__photo--fallback"):
+            raise ValueError("fixture food-card: ramo sem fotografia não renderizou o fallback")
+        images = descendants(photos[0], "img")
+        if (
+            len(images) != 1
+            or not images[0].attrs.get("src", "").endswith("/assets/images/food-placeholder.svg")
+            or images[0].attrs.get("alt") != ""
+            or photos[0].attrs.get("aria-hidden") != "true"
+        ):
+            raise ValueError("fixture food-card: SVG, alt ou aria-hidden incorreto")
+        print("Fallback food-card validado após renderização Jekyll (sem fotografia).")
+
 
 if __name__ == "__main__":
     try:
