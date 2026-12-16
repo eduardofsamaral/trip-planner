@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.13
+**Versão:** 5.14
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -121,6 +121,15 @@ A camada de publicação não pode:
 - Não somar automaticamente valores publicados e pendentes, nem apresentar uma cesta parcial como total confirmado.
 - A tabela e o aviso devem permanecer acessíveis sem depender de cor, ícones, hover ou JavaScript. Em desktop, priorizar leitura tabular; em celular, preservar todas as colunas por rolagem local.
 - Aplicar classes específicas da seção, sem reutilizar classes de fichas de atrações nem alterar a galeria de abertura da viagem.
+
+
+### 3.1 Contrato semântico dos títulos dos componentes
+
+- O nível de heading de um componente depende do ponto em que ele é inserido; não escolher níveis apenas pela aparência visual.
+- No roteiro-piloto do Egito, a linha do tempo diária fica sob o título H4 “Linha do tempo diária”. Portanto, cada título de dia usa H5. Não usar H3 dentro desse componente, pois isso sobe artificialmente na hierarquia e quebra a sequência do capítulo.
+- Cards de atração e gastronomia inseridos sob subseções locais usam H5 para o título principal e H6 para detalhamentos internos. Não inserir H1–H4 dentro desses cards.
+- O CSS deve estilizar as classes do componente e o nível semântico correspondente, sem depender de um título incorreto para obter tamanho ou peso visual.
+- A validação deve inspecionar o HTML gerado pelo Jekyll e confirmar os níveis dos títulos, a quantidade de cards e a associação dos títulos aos componentes. A ordem textual dos nós deve preservar o intercalamento entre texto direto e elementos filhos.
 
 ## 2. Hierarquia editorial da página individual
 
