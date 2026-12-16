@@ -131,11 +131,14 @@ class ComparisonCardVisualTests(unittest.TestCase):
             self.assertIn(component_class, content)
 
 
-    def test_region_tradeoffs_use_the_third_shared_indicator(self):
+    def test_region_tradeoffs_follow_the_inline_region_fact_pattern(self):
         self.assertIn('region.tradeoff_label | default: "Limitações e deslocamentos"', REGION)
-        self.assertIn('include trip/indicator.html label=tradeoff_label value=region.tradeoff icon="/assets/icons/scale.svg" variant="compact"', REGION)
+        self.assertIn('class="region-card__fact"', REGION)
+        self.assertIn("{{ region.tradeoff | escape }}", REGION)
+        self.assertIn("assets/icons/footsteps.svg", REGION)
+        self.assertNotIn("trip/indicator.html", REGION)
         self.assertNotIn("atlas-caution", REGION)
-        self.assertIn("scale.svg", (ROOT / "docs" / "Design_Tokens.md").read_text(encoding="utf-8"))
+        self.assertIn("footsteps.svg", (ROOT / "docs" / "Design_Tokens.md").read_text(encoding="utf-8"))
 
 
 
