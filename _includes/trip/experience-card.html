@@ -47,6 +47,10 @@
     </div>
   {% endif %}
 
+  {% if include.action_url %}
+    <p class="experience-card__official-action"><a href="{{ include.action_url | escape }}" target="_blank" rel="noopener noreferrer">{{ include.action_label | default: "Consultar canal oficial" | escape }}</a></p>
+  {% endif %}
+
   {% if has_stats %}
     {% assign stat_order = "Duração estimada|Funcionamento|Quando visitar|Ingresso|Ingresso/custo" | split: "|" %}
     <div class="experience-card__stats" aria-label="Resumo da visita">
