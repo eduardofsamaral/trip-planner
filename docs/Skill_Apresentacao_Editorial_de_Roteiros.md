@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.29
+**Versão:** 5.30
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -488,8 +488,13 @@ Bairros e hospedagens são decisões relacionadas, mas pertencem a níveis difer
 **Ordem editorial da subseção local**
 1. Síntese da estratégia de hospedagem (datas, noites, ocupação e teto).
 2. Bairros e regiões: recomendação principal e alternativas.
-3. Propriedades: prioridade de pesquisa e alternativas/referências.
-4. Leitura comparativa e pendências, sem transformar candidatos em escolhas.
+3. Conclusão territorial curta e fontes da análise, imediatamente após os cards de região.
+4. Comparação de propriedades: introdução concisa com datas, ocupação, teto e critérios eliminatórios.
+5. Cards de prioridade de pesquisa e alternativas, sem aparência de seleção ou reserva.
+6. Leitura comparativa e pendências, sem transformar candidatos em escolhas.
+7. Inventário integral de evidências em disclosure nativo, depois dos cards e da leitura comparativa. O disclosure deve ter apresentação visual perceptível como painel complementar, com título e linha auxiliar que antecipem seu conteúdo. Não o colocar antes dos cards nem deixá-lo como link isolado entre parágrafos.
+
+A tabela de inventário complementa os cards: conserva candidatos de triagem, fontes, evidências específicas e pendências; não deve repetir em detalhe os dados já visíveis nos cards sem função adicional.
 
 **Inventário inicial do repositório**
 
@@ -987,6 +992,14 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 - Fundo sempre preenchido: neutro para compromissos cotidianos, warning para riscos/restrições e critical para situações críticas. Não usar fundo transparente.
 - O rótulo fica acima do texto; manter borda discreta, ênfase lateral, cantos arredondados e padding consistente.
 - A severidade é semântica: não classificar todo trade-off como risco. Conteúdo importante permanece visível, não apenas dentro de `details`.
+
+
+### 5.39 — 16/12/2026: hierarquia da pesquisa de hospedagem
+
+- A análise territorial e suas fontes ficam junto à comparação de bairros, antes da pesquisa de propriedades.
+- Os cards de prioridade e alternativas aparecem antes do inventário completo.
+- A leitura comparativa resume diferenças e pendências após os cards.
+- O inventário detalhado permanece integral, mas em disclosure nativo destacado ao final do bloco de hospedagem, com título e linha auxiliar; não deve parecer um link solto nem competir com a síntese visual.
 
 
 ### 5.38 — 16/12/2026: ícone próprio para momento de consumo
