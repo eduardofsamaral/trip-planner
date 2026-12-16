@@ -1568,7 +1568,7 @@ img { border-radius: 12px; }
 /* Base única de indicadores: texto à esquerda, ícone à direita e nota sob o valor. */
 .atlas-indicator {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 1.15rem;
+  grid-template-columns: minmax(0, 1fr) 1.5rem;
   grid-template-rows: auto auto;
   align-items: start;
   column-gap: .7rem;
@@ -1583,10 +1583,10 @@ img { border-radius: 12px; }
 .atlas-indicator__label { color: var(--atlas-muted); font-family: var(--atlas-font-body); font-size: .68rem; font-weight: 750; letter-spacing: .055em; line-height: 1.35; text-transform: uppercase; overflow-wrap: anywhere; }
 .atlas-indicator__value { color: var(--atlas-accent-dark); font-family: var(--atlas-font-body); font-size: .95rem; font-weight: 700; line-height: 1.35; overflow-wrap: anywhere; }
 .atlas-indicator__note { grid-column: 1; color: var(--atlas-muted); font-family: var(--atlas-font-body); font-size: .76rem; line-height: 1.45; overflow-wrap: anywhere; }
-.atlas-indicator__icon { grid-column: 2; grid-row: 1; display: block; width: 1.15rem !important; height: 1.15rem !important; max-width: 1.15rem !important; max-height: 1.15rem !important; margin: .05rem 0 0 !important; padding: 0; object-fit: contain; border: 0; border-radius: 0; }
+.atlas-indicator__icon { grid-column: 2; grid-row: 1; display: block; width: 1.5rem !important; height: 1.5rem !important; max-width: 1.5rem !important; max-height: 1.5rem !important; margin: .05rem 0 0 !important; padding: 0; object-fit: contain; border: 0; border-radius: 0; }
 .experience-card__stats, .food-card__facts, .restaurant-card--compact .restaurant-card__facts, .stay-card__indicators { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); align-items: stretch; gap: .65rem; margin: 1rem 0; }
 .atlas-indicator--compact { padding: .48rem .65rem; }
 .atlas-indicator--compact .atlas-indicator__value { font-size: .82rem; }
-.atlas-indicator--compact .atlas-indicator__icon { width: 1rem !important; height: 1rem !important; max-width: 1rem !important; max-height: 1rem !important; }
+.atlas-indicator--compact .atlas-indicator__icon { width: 1.1rem !important; height: 1.1rem !important; max-width: 1.1rem !important; max-height: 1.1rem !important; }
 @media (max-width: 720px) { .experience-card__stats, .food-card__facts, .restaurant-card--compact .restaurant-card__facts, .stay-card__indicators { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; } }
 @media (max-width: 440px) { .experience-card__stats, .food-card__facts, .restaurant-card--compact .restaurant-card__facts, .stay-card__indicators { grid-template-columns: 1fr; } }
