@@ -326,7 +326,7 @@ Quando houver propriedades concretas suficientes para comparação, usar o compo
 Contrato do componente `trip/stay-card.html`:
 - **Nome da propriedade:** nome publicado, sem apelidos inventados.
 - **Prioridade editorial:** prioridade de pesquisa, alternativa, referência de mercado, não elegível ou candidato em avaliação.
-- **Estado de validação:** cotação observada, unidade por validar, preço parcial, sem cotação para as datas, elegível, não selecionada ou reservada (somente após confirmação expressa).
+- **Estado de validação (metadado da pesquisa):** cotação observada, unidade por validar, preço parcial, sem cotação para as datas, elegível, não selecionada ou reservada (somente após confirmação expressa). Preservar no conteúdo-fonte e nas pendências; não o renderizar como texto auxiliar ao lado do selo de prioridade.
 - **Região:** bairro/área e micro-localização; não usar apenas o nome amplo da cidade.
 - **Adequação ao roteiro:** razão objetiva para considerar a localização e principal compromisso logístico.
 - **Preço e datas:** total e período, quando cotados; ocupação e moeda. Se não houver datas, declarar “não cotado”. Não exibir preço de referência como tarifa garantida.

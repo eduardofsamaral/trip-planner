@@ -21,8 +21,9 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn(".stay-card__photo", SCSS)
 
     def test_stay_comparison_keeps_price_room_and_conditions_visible(self):
-        self.assertIn("stay.status", STAY)
-        self.assertIn('class="stay-card__status"', STAY)
+        self.assertNotIn("stay.status", STAY)
+        self.assertNotIn('class="stay-card__status"', STAY)
+        self.assertIn('class="stay-card__priority"', STAY)
         self.assertIn("stay.price", STAY)
         self.assertIn("stay.privacy", STAY)
         self.assertIn("stay.conditions", STAY)
