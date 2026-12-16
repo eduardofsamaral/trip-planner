@@ -459,3 +459,7 @@ Quando houver dados, organizar o card nesta ordem: **Nome e região → priorida
 - Separar links para “Site oficial” e “Reservas oficiais”. Plataformas de terceiros devem ser identificadas pelo nome ou como canal de terceiros, nunca apresentadas como página oficial da propriedade.
 - O card deve facilitar leitura rápida sem apagar compromissos, limitações, divergências ou pendências relevantes.
 
+
+
+### Indicadores — contrato visual vigente
+Os três indicadores de hospedagem usam `trip/indicator.html`. Texto à esquerda, ícone à direita, nota opcional abaixo do valor; fundo `--atlas-card`, borda `--atlas-line`, raio `--atlas-radius-lg` e fonte `--atlas-font-body`. Esta regra substitui orientações anteriores.
