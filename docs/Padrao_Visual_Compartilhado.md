@@ -167,3 +167,10 @@ Antes de entregar um documento, resposta ou página, verificar:
 - **1.3 — 14/12/2026:** incorporada a regra de publicação seletiva: fonte Markdown integral, blocos públicos explícitos processados antes do Jekyll, conteúdo interno excluído do site, migração gradual e ressalva de que o repositório público não oferece confidencialidade.
 
 **Princípio central:** a identidade visual é compartilhada; a composição e os componentes são definidos pela natureza da entrega e pela Skill responsável.
+
+
+### Cards de orientações práticas
+
+- Os títulos internos de `.practical-card` e `.practical-safety` usam `--atlas-font-body`, assim como os textos descritivos.
+- A hierarquia entre título e descrição é feita por tamanho, peso, cor e espaçamento, não pela alternância entre fonte serifada e sem serifa.
+- Reservar `--atlas-font-display` para títulos editoriais de capítulos e fichas cujo caráter editorial justifique essa distinção.
