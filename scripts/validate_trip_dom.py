@@ -256,6 +256,40 @@ def validate(path):
         if len(titles) != 1 or titles[0].tag != "h6":
             raise ValueError("region-card: esperado exatamente um título H6")
 
+
+    # Os cards de transporte ficam subordinados aos subtítulos H4 da seção.
+    transport_cards = [
+        node for node in descendants(content, "div")
+        if has_class(node, "transport-card")
+    ]
+    # Há três cards de mobilidade urbana dentro das cidades-base (Cairo/Gizé,
+    # Aswan e Luxor) e seis cards transversais na seção "14. Transportes".
+    # Validar os nove evita confundir os componentes locais com os seis
+    # deslocamentos/trechos da seção transversal.
+    if len(transport_cards) != 9:
+        raise ValueError(
+            "esperados nove cards de transporte no total "
+            "(três locais + seis transversais); "
+            f"encontrados {len(transport_cards)}"
+        )
+    local_transport_titles = {"Cairo e Gizé", "Aswan", "Luxor"}
+    local_count = 0
+    for card in transport_cards:
+        headings = [
+            node for node in descendants(card)
+            if node.tag in {"h1", "h2", "h3", "h4", "h5", "h6"}
+        ]
+        if len(headings) != 1 or headings[0].tag != "h5":
+            raise ValueError("transport-card: esperado exatamente um título H5")
+        title = " ".join(headings[0].text_content().split())
+        if title in local_transport_titles:
+            local_count += 1
+    if local_count != 3:
+        raise ValueError(
+            "esperados três cards de transporte local (Cairo e Gizé, Aswan e Luxor); "
+            f"encontrados {local_count}"
+        )
+
     missing = sorted(set(EXPECTED) - seen)
     if missing:
         raise ValueError("capítulos ausentes: " + ", ".join(missing))

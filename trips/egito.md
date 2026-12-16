@@ -1780,7 +1780,7 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
 #### 1. Voos internacionais
 
 <div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h4>Recife (REC) → Cairo (CAI)</h4><span class="transport-card__subtitle">Chegada internacional · início da viagem</span></div><span class="transport-card__status">A pesquisar</span></div>
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h5>Recife (REC) → Cairo (CAI)</h5><span class="transport-card__subtitle">Chegada internacional · início da viagem</span></div><span class="transport-card__status">A pesquisar</span></div>
 
   <div class="transport-options" role="list" aria-label="Critérios para escolher o voo de chegada">
     <article class="transport-option transport-option--preferred" role="listitem">
@@ -1813,7 +1813,7 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
 </div>
 
 <div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h4>Cairo (CAI) → Recife (REC)</h4><span class="transport-card__subtitle">Retorno internacional · encerramento da viagem</span></div><span class="transport-card__status">A pesquisar</span></div>
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h5>Cairo (CAI) → Recife (REC)</h5><span class="transport-card__subtitle">Retorno internacional · encerramento da viagem</span></div><span class="transport-card__status">A pesquisar</span></div>
 
   <div class="transport-options" role="list" aria-label="Estratégia para o voo internacional de retorno">
     <article class="transport-option transport-option--preferred" role="listitem">
@@ -1835,7 +1835,7 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
 #### 2. Deslocamentos entre cidades-base
 
 <div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h4>Cairo → Aswan</h4><span class="transport-card__subtitle">Deslocamento para o Alto Egito</span></div></div>
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h5>Cairo → Aswan</h5><span class="transport-card__subtitle">Deslocamento para o Alto Egito</span></div></div>
   <div class="transport-options" role="list" aria-label="Alternativas de transporte entre Cairo e Aswan">
     <article class="transport-option transport-option--preferred" role="listitem">
       <div class="transport-option__top"><strong>Voo doméstico direto</strong><span class="transport-option__tag">Preferencial</span></div>
@@ -1866,7 +1866,7 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
 </div>
 
 <div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚆</span><div><h4>Aswan → Luxor</h4><span class="transport-card__subtitle">Deslocamento entre bases do Alto Egito</span></div><span class="transport-card__status transport-card__status--review">Em avaliação</span></div>
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚆</span><div><h5>Aswan → Luxor</h5><span class="transport-card__subtitle">Deslocamento entre bases do Alto Egito</span></div><span class="transport-card__status transport-card__status--review">Em avaliação</span></div>
   <div class="transport-options" role="list" aria-label="Alternativas de transporte entre Aswan e Luxor">
     <article class="transport-option transport-option--preferred" role="listitem">
       <div class="transport-option__top"><strong>Trem diurno</strong><span class="transport-option__tag">Preferencial</span></div>
@@ -1894,7 +1894,7 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
 </div>
 
 <div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h4>Luxor → Cairo</h4><span class="transport-card__subtitle">Retorno e conexão internacional</span></div></div>
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h5>Luxor → Cairo</h5><span class="transport-card__subtitle">Retorno e conexão internacional</span></div></div>
   <div class="transport-options" role="list" aria-label="Alternativas de transporte entre Luxor e Cairo">
     <article class="transport-option transport-option--preferred" role="listitem">
       <div class="transport-option__top"><strong>Voo doméstico direto</strong><span class="transport-option__tag">Preferencial</span></div>
@@ -1921,7 +1921,7 @@ Esta seção reúne os deslocamentos da viagem, do voo internacional ao transpor
 #### 4. Excursão e deslocamento especial
 
 <div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚌</span><div><h4>Aswan → Abu Simbel → Aswan</h4><span class="transport-card__subtitle">Excursão opcional de dia inteiro</span></div><span class="transport-card__status transport-card__status--review">Operação a confirmar</span></div>
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚌</span><div><h5>Aswan → Abu Simbel → Aswan</h5><span class="transport-card__subtitle">Excursão opcional de dia inteiro</span></div><span class="transport-card__status transport-card__status--review">Operação a confirmar</span></div>
 
   Abu Simbel fica a aproximadamente **280–300 km de Aswan**. O percurso rodoviário leva cerca de **3–3,5 h por trecho**; a excursão compartilhada pesquisada anuncia aproximadamente **10 horas no total**. É uma jornada longa, com saída muito cedo: reservar o dia inteiro e não combinar outra atração.
 
