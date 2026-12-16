@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.12  
+**Versão:** 3.13  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -223,7 +223,7 @@ A ficha deve permanecer compacta e visualmente subordinada às fichas de atraç�
 
 Usar o include independente `trip/restaurant-card.html`. Não passar `type` nem reutilizar a lógica condicional de `trip/food-card.html`; cada componente possui estrutura e parâmetros próprios.
 
-- **Cabeçalho:** nome do estabelecimento, eyebrow com especialidade/área e etiqueta de evidência. Não confundir evidência de oferta com prioridade editorial ou estado operacional.
+- **Cabeçalho:** seguir a hierarquia dos cards de hospedagem: ícone funcional à esquerda, nome do estabelecimento em tipografia sem serifa, área/localização em linha secundária e etiqueta de evidência/estado à direita. Não usar eyebrow acima do nome. Não confundir evidência de oferta com prioridade editorial ou estado operacional.
 - **Imagem horizontal:** usar proporção 13:8, com referência de **400 × 246 px em desktop**. A descrição fica alinhada pelo topo à direita. Sem fotografia, usar `assets/images/restaurant-placeholder.svg`, ilustração neutra de estabelecimento, sem sugerir identidade ou oferta real. Em telas estreitas (até 680 px), empilhar imagem e descrição; a imagem ocupa 100% da largura disponível, limitada a 400 px, mantendo 13:8 (altura automática, sem distorção).
 - **Crédito:** apresentar o crédito em bloco próprio abaixo da composição de imagem e descrição, alinhado à esquerda e usando a largura disponível do card; não o limitar à largura da fotografia.
 - **Fatos compactos (até três, nesta ordem):** especialidade/menu; localização; faixa de preço. Omitir somente o fato sem informação sustentada. Funcionamento não é chip: apresentar como linha operacional nos detalhes ou alerta externo quando afetar a decisão. Os chips quebram em múltiplas linhas sem rolagem horizontal.
@@ -338,7 +338,7 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 - **3.8 — 16/12/2026:** definidos quatro indicadores decisórios de restaurantes — especialidade/menu, localização, funcionamento e faixa de preço — com endereço completo separado da localização resumida e classificação de preço baseada em evidências.
 - **3.9 — 16/12/2026:** definido fallback ilustrado para cards de pratos sem fotografia, preservando a composição quadrada, a paleta suave e a semântica decorativa.
 - **3.10 — 16/12/2026:** consolidado o contrato editorial de restaurantes: especialidade/menu, localização e faixa de preço fundamentada como indicadores; funcionamento em linha operacional; preços de pratos separados da faixa geral; links oficiais identificados separadamente de terceiros. Removido o bloco introdutório legado da versão 2.9.
-- **3.11 — 16/12/2026:** fallback fotográfico com a ilustração aprovada, proporção 13:8 e largura máxima de 400 px; chips informativos após a descrição, alinhados ao padrão compacto dos pratos, sem compartilhar estrutura HTML.
+- **3.11 — 16/12/2026:** fallback ilustrado minimalista, discreto e de baixo contraste, proporção 13:8 e largura máxima de 400 px; chips informativos após a descrição, alinhados ao padrão compacto dos pratos, sem compartilhar estrutura HTML.
 
 
 ### Indicadores e chips gastronômicos — contratos visuais vigentes
@@ -352,3 +352,6 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 ### Avisos gastronômicos
 - Alertas alimentares, alergênicos e restrições devem usar o painel compartilhado `.atlas-caution atlas-caution--warning`, com fundo preenchido e rótulo acima do conteúdo.
 - Os chips decorativos de pratos e bebidas permanecem inalterados: ícone à esquerda, cápsula e fundo `--atlas-soft`. Não aplicar o painel de atenção aos chips.
+
+
+- **3.13 — 16/12/2026:** cabeçalho dos restaurantes alinhado à hierarquia de hospedagem; fallback minimalista e discreto com proporção 13:8.
