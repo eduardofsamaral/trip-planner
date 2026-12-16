@@ -21,11 +21,14 @@
       <span class="stay-card__status">{{ stay.status | default: "Estado não informado" | escape }}</span>
     </div>
   </header>
-  {%- if stay.rating or stay.review_count -%}<p class="stay-card__rating"><strong>{% if stay.rating %}{{ stay.rating | escape }}{% else %}Avaliação não informada{% endif %}</strong>{% if stay.review_count %}<span>{{ stay.review_count | escape }} avaliações</span>{% endif %}{% if stay.rating_source %}<span>· {{ stay.rating_source | escape }}</span>{% endif %}{% if stay.rating_date %}<span>· consulta {{ stay.rating_date | escape }}</span>{% endif %}</p>{%- endif -%}\n  {%- if stay.fit -%}<p class="stay-card__fit">{{ stay.fit | escape }}</p>{%- endif -%}
+  {%- if stay.rating or stay.review_count -%}<p class="stay-card__rating"><strong>{% if stay.rating %}{{ stay.rating | escape }}{% else %}Avaliação não informada{% endif %}</strong>{% if stay.review_count %}<span>{{ stay.review_count | escape }} avaliações</span>{% endif %}{% if stay.rating_source %}<span>· {{ stay.rating_source | escape }}</span>{% endif %}{% if stay.rating_date %}<span>· consulta {{ stay.rating_date | escape }}</span>{% endif %}</p>{%- endif -%}
+  {%- if stay.fit -%}<p class="stay-card__fit">{{ stay.fit | escape }}</p>{%- endif -%}
   <dl class="stay-card__facts">
     {%- if stay.price -%}<div><dt>Preço e datas</dt><dd>{{ stay.price | escape }}</dd></div>{%- endif -%}
     {%- if stay.privacy -%}<div><dt>Quarto e privacidade</dt><dd>{{ stay.privacy | escape }}</dd></div>{%- endif -%}
     {%- if stay.conditions -%}<div><dt>Validações e condições</dt><dd>{{ stay.conditions | escape }}</dd></div>{%- endif -%}
   </dl>
-  {%- if stay.official_url -%}<p class="stay-card__source"><a href="{{ stay.official_url | escape }}" target="_blank" rel="noopener noreferrer">Site oficial</a></p>{%- endif -%}\n  {%- if stay.booking_url -%}<p class="stay-card__source"><a href="{{ stay.booking_url | escape }}" target="_blank" rel="noopener noreferrer">Reservas oficiais</a></p>{%- endif -%}\n  {%- if stay.url -%}<p class="stay-card__source"><a href="{{ stay.url | escape }}" target="_blank" rel="noopener noreferrer">{{ stay.source_label | default: "Canal consultado" | escape }}</a></p>{%- endif -%}
+  {%- if stay.official_url -%}<p class="stay-card__source"><a href="{{ stay.official_url | escape }}" target="_blank" rel="noopener noreferrer">Site oficial</a></p>{%- endif -%}
+  {%- if stay.booking_url -%}<p class="stay-card__source"><a href="{{ stay.booking_url | escape }}" target="_blank" rel="noopener noreferrer">Reservas oficiais</a></p>{%- endif -%}
+  {%- if stay.url -%}<p class="stay-card__source"><a href="{{ stay.url | escape }}" target="_blank" rel="noopener noreferrer">{{ stay.source_label | default: "Canal consultado" | escape }}</a></p>{%- endif -%}
 </article>
