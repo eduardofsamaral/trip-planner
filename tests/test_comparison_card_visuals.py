@@ -88,6 +88,13 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn("grid-column: 2", SCSS)
         self.assertIn("grid-column: 1", SCSS)
 
+    def test_food_indicators_are_not_captured_by_decorative_chip_styles(self):
+        self.assertIn(".food-card--dish .food-card__facts", SCSS)
+        self.assertNotIn(".food-card__facts > div,", SCSS)
+        self.assertNotRegex(SCSS, r"\.food-card__facts strong\s*,")
+        self.assertIn(".food-card__chip { display: inline-flex", SCSS)
+        self.assertIn(".food-card__facts > .food-card__chip", SCSS)
+
     def test_indicator_grids_share_responsive_columns(self):
         shared_grid = r"\.experience-card__stats, \.food-card__facts, \.restaurant-card--compact \.restaurant-card__facts, \.stay-card__indicators\s*\{[^}]*display:\s*grid"
         self.assertRegex(SCSS, shared_grid)
