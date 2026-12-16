@@ -29,12 +29,8 @@
     <div class="region-card__fact"><img class="region-card__fact-icon" src="{{ '/assets/icons/shopping-bag.svg' | relative_url }}" alt="" aria-hidden="true"><div><strong>Conveniência cotidiana</strong><p>{{ region.convenience | escape }}</p></div></div>
   {%- endif -%}
   {%- if region.tradeoff -%}
-    {%- assign tradeoff_level = region.tradeoff_level | default: "commitment" -%}
-    {%- assign tradeoff_label = region.tradeoff_label | default: "Compromissos da região" -%}
-    <aside class="atlas-caution atlas-caution--{{ tradeoff_level | escape }} region-card__caution" aria-label="{{ tradeoff_label | escape }}">
-      <strong>{{ tradeoff_label | escape }}</strong>
-      <p>{{ region.tradeoff | escape }}</p>
-    </aside>
+    {%- assign tradeoff_label = region.tradeoff_label | default: "Limitações e deslocamentos" -%}
+    {% include trip/indicator.html label=tradeoff_label value=region.tradeoff icon="/assets/icons/scale.svg" variant="compact" %}
   {%- endif -%}
   {%- if region.details -%}
     <details class="region-card__details">
