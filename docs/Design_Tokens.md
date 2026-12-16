@@ -131,7 +131,7 @@ A biblioteca de ícones funcionais do projeto fica em `assets/icons/`. Os arquiv
 | `timer.svg` | Duração | Tempo estimado de visita ou deslocamento |
 | `sunrise.svg` | Janela sazonal / melhor momento | Quando visitar; não usar para horário de funcionamento |
 | `ticket.svg` | Ingresso | Entrada, tarifa e bilhete |
-| `footsteps.svg` | Esforço físico | Caminhada, escadas e exigência do percurso; não torna esforço um indicador obrigatório |
+| `footsteps.svg` | Esforço físico | Quinto indicador opcional de atrações; caminhada, escadas e exigência do percurso |
 | `utensils.svg` | Perfil culinário | Tipo/especialidade de prato ou estabelecimento |
 | `meal-time.svg` | Momento de consumo | Café da manhã, almoço, jantar ou refeição rápida; distinto de horário de abertura |
 | `map-pin.svg` | Localização | Região, bairro ou relação territorial |
@@ -151,7 +151,7 @@ A biblioteca é intencionalmente pequena e semântica. `footsteps.svg` é a repr
 
 A biblioteca é aplicada aos componentes do piloto sem unificar suas estruturas:
 
-- `experience-card`: `timer.svg` para duração; `clock.svg` para funcionamento; `sunrise.svg` para sazonalidade; `ticket.svg` para ingresso; `footsteps.svg` apenas para percurso/esforço contextual, fora da grade fixa.
+- `experience-card`: `timer.svg` para duração; `clock.svg` para funcionamento; `sunrise.svg` para sazonalidade; `ticket.svg` para ingresso; `footsteps.svg` para o quinto indicador opcional de esforço físico, quando útil.
 - `food-card`: `utensils.svg` para perfil culinário; `clock.svg` para momento de consumo; `map-pin.svg` para relação territorial.
 - `restaurant-card`: `utensils.svg` para especialidade; `map-pin.svg` para localização; `clock.svg` para funcionamento; `price-tag.svg` para faixa de preço quando houver esse campo.
 - `region-card`: `train.svg` para acesso; `shopping-bag.svg` para conveniência; `scale.svg` para compromissos e limitações territoriais.
@@ -168,6 +168,7 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 - **1.3 — 16/12/2026:** consolidação dos tokens tipográficos e da biblioteca SVG: famílias e entrelinha centralizadas, desenho/cor/traço uniformizados e remoção de três arquivos sem uso que duplicavam significados existentes.
 - **1.4 — 16/12/2026:** adoção dos tokens de escala nos tamanhos recorrentes e da entrelinha compacta em títulos, preservando tamanhos fluidos e específicos.
 - **1.5 — 16/12/2026:** substituição do ícone ambíguo `meal-time.svg` pelo relógio simples `clock.svg` para momento de consumo no piloto Egito; `utensils.svg` permanece para especialidade culinária.
+- **1.6 — 16/12/2026:** `footsteps.svg` passa a identificar o quinto indicador opcional de esforço físico nas fichas de atrações, sem torná-lo obrigatório.
 
 
 ## 8. Convenção cromática dos títulos e subseções
