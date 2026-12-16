@@ -73,6 +73,7 @@ As fichas devem facilitar a compreensão e a comparação sem transformar inform
 - Dar destaque ao nome e à informação mais útil para a decisão, sem fazer com que selos, ícones ou indicadores substituam texto.
 - Manter descrições e explicações em largura e extensão suficientes para leitura confortável.
 - Separar visualmente contexto, experiência, dados operacionais, custos, cuidados e fontes quando isso facilitar a consulta.
+- Títulos de blocos informativos devem usar cor tipográfica neutra (`--atlas-muted`); reservar a cor de destaque para bordas, marcadores ou elementos cuja função seja realmente enfatizar um estado ou ação.
 - Não omitir qualificações, ressalvas, fontes ou detalhes relevantes para produzir uma ficha mais curta.
 - Não preencher lacunas com valores ou indicadores presumidos. Usar “A confirmar”, “Não encontrado” ou formulação equivalente, acompanhada de nota explicativa.
 - Para tarifas antigas ou que a fonte manda reconfirmar, não destacar o valor antigo como se fosse atual; identificar claramente seu caráter histórico.
