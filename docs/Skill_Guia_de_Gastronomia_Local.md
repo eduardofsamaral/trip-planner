@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.13  
+**Versão:** 3.14  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -224,7 +224,7 @@ A ficha deve permanecer compacta e visualmente subordinada às fichas de atraç�
 Usar o include independente `trip/restaurant-card.html`. Não passar `type` nem reutilizar a lógica condicional de `trip/food-card.html`; cada componente possui estrutura e parâmetros próprios.
 
 - **Cabeçalho:** seguir a hierarquia dos cards de hospedagem: ícone funcional à esquerda, nome do estabelecimento em tipografia sem serifa, área/localização em linha secundária e etiqueta de evidência/estado à direita. Não usar eyebrow acima do nome. Não confundir evidência de oferta com prioridade editorial ou estado operacional.
-- **Imagem horizontal:** usar proporção 13:8, com referência de **400 × 246 px em desktop**. A descrição fica alinhada pelo topo à direita. Sem fotografia, usar `assets/images/restaurant-placeholder.svg`, ilustração neutra de estabelecimento, sem sugerir identidade ou oferta real. Em telas estreitas (até 680 px), empilhar imagem e descrição; a imagem ocupa 100% da largura disponível, limitada a 400 px, mantendo 13:8 (altura automática, sem distorção).
+- **Imagem horizontal:** usar proporção 13:8, com referência de **400 × 246 px em desktop**. A descrição fica alinhada pelo topo à direita. Sem fotografia, usar `assets/images/restaurant-placeholder.webp`, ilustração minimalista e discreta, de baixo contraste, sem sugerir identidade ou oferta real. Em telas estreitas (até 680 px), empilhar imagem e descrição; a imagem ocupa 100% da largura disponível, limitada a 400 px, mantendo 13:8 (altura automática, sem distorção).
 - **Crédito:** apresentar o crédito em bloco próprio abaixo da composição de imagem e descrição, alinhado à esquerda e usando a largura disponível do card; não o limitar à largura da fotografia.
 - **Fatos compactos (até três, nesta ordem):** especialidade/menu; localização; faixa de preço. Omitir somente o fato sem informação sustentada. Funcionamento não é chip: apresentar como linha operacional nos detalhes ou alerta externo quando afetar a decisão. Os chips quebram em múltiplas linhas sem rolagem horizontal.
 - **Localização:** no indicador, informar bairro/região e conveniência em relação ao roteiro, não repetir o endereço postal. O endereço completo, telefone, canais oficiais e link de navegação ficam na subseção “Endereço e contato”.
@@ -355,3 +355,4 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 
 
 - **3.13 — 16/12/2026:** cabeçalho dos restaurantes alinhado à hierarquia de hospedagem; fallback minimalista e discreto com proporção 13:8.
+- **3.14 — 16/12/2026:** asset WebP de fallback ilustrado, leve e de baixo contraste, confirmado no repositório; dimensionamento máximo de 400 px e proporção 13:8.
