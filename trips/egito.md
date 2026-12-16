@@ -1417,7 +1417,7 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 
 <section class="ticket-reference" markdown="1">
 
-##### Ingressos e custos de referência
+#### Ingressos e custos de referência
 
 <p class="ticket-reference__intro">Tarifas publicadas pelo Ministério do Turismo e Antiguidades para visitantes estrangeiros, consultadas em dezembro de 2026; sujeitas a reajustes e diferenças entre temporada de inverno/verão. A tabela oficial distingue ingresso de sítio, serviços especiais e horários. Confirmar preço e inclusões na data da visita.</p>
 
