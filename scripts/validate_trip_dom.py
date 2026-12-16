@@ -229,6 +229,43 @@ def validate(path):
             if card_headings[0].tag == "h5" and any(node.tag != "h6" for node in card_headings[1:]):
                 raise ValueError(f"{card_class}: detalhamentos de card H5 devem usar H6")
 
+            detail_class = "experience-card__detail" if card_class == "experience-card" else "food-card__detail"
+            detail_sections = [
+                node for node in descendants(card, "section")
+                if has_class(node, detail_class)
+            ]
+            if card_headings[0].tag == "h6" and detail_sections:
+                raise ValueError(f"{card_class}: detalhes de card H6 devem usar contêiner neutro, não section")
+            if card_headings[0].tag == "h5":
+                for detail in detail_sections:
+                    if not any(node.tag == "h6" for node in descendants(detail)):
+                        raise ValueError(f"{card_class}: section de detalhamento precisa de heading H6")
+
+
+    # Toda section deve ter título próprio ou nome acessível; section sem
+    # heading só para estilização é substituída por contêiner neutro.
+    unnamed_sections = []
+    for section in descendants(content, "section"):
+        if section.attrs.get("aria-label") or section.attrs.get("aria-labelledby"):
+            continue
+        if not any(
+            node.tag in {"h1", "h2", "h3", "h4", "h5", "h6"}
+            for node in descendants(section)
+        ):
+            unnamed_sections.append(section.attrs.get("class", "(sem classe)"))
+    if unnamed_sections:
+        raise ValueError("sections sem título/nome acessível: " + ", ".join(unnamed_sections))
+
+    # Evita repetição imediata do mesmo título em níveis H5/H6.
+    page_headings = [
+        node for node in descendants(content)
+        if node.tag in {"h1", "h2", "h3", "h4", "h5", "h6"}
+    ]
+    for previous, current in zip(page_headings, page_headings[1:]):
+        previous_text = " ".join(previous.text_content().split())
+        current_text = " ".join(current.text_content().split())
+        if previous.tag == "h5" and current.tag == "h6" and previous_text and previous_text == current_text:
+            raise ValueError("título duplicado em H5/H6: " + current_text)
 
     # Saqqara/Mênfis e Abu Simbel são excursões subordinadas às respectivas
     # bases; cada experiência deve ter uma única ficha.
