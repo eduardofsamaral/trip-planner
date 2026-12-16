@@ -20,7 +20,7 @@ LEGACY_METADATA_FIELDS = {"trip_id", "trip_name"}
 EDITORIAL_METADATA_FIELDS = {
     "layout", "editorial_title", "editorial_subtitle", "editorial_summary",
     "status_label", "budget_note", "facts", "gallery",
-    "map", "bases", "transfers", "days", "experience_cards",
+    "map", "bases", "transfers", "days", "experience_cards", "visa_status",
 }
 OPTIONAL_METADATA_FIELDS = {
     "region", "countries", "status", "season", "duration_nights", "duration_days",
