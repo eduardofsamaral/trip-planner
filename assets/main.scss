@@ -854,32 +854,57 @@ img { border-radius: 12px; }
 }
 .food-card--compact .food-card__restaurant-credit a { color: inherit; text-decoration: underline; }
 .food-card--compact .food-card__facts {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .35rem;
-  margin: .55rem 0 .75rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr));
+  gap: .7rem;
+  margin: 1.25rem 0;
 }
-.food-card--compact .food-card__chip {
-  display: inline-flex;
-  align-items: center;
-  gap: .35rem;
-  padding: .22rem .5rem;
-  border: 1px solid var(--atlas-line);
-  border-radius: 999px;
+.food-card--compact .food-card__fact {
+  display: grid;
+  align-content: start;
+  gap: .24rem;
+  min-width: 0;
+  padding: .65rem 1rem;
+  border: 1px solid var(--atlas-accent);
+  border-radius: 12px;
   background: var(--atlas-card);
+}
+.food-card--compact .food-card__fact-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  min-width: 0;
+}
+.food-card--compact .food-card__fact-heading > span {
+  min-width: 0;
+  flex: 1 1 auto;
   color: var(--atlas-muted);
   font-size: .7rem;
-  line-height: 1.35;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: .065em;
 }
-.food-card--compact .food-card__chip img {
+.food-card--compact .food-card__fact img {
+  position: static;
   display: block;
-  flex: 0 0 16px;
-  width: 16px;
-  height: 16px;
+  flex: 0 0 24px;
+  width: 24px !important;
+  height: 24px !important;
+  max-width: 24px !important;
+  max-height: 24px !important;
+  margin: 0 !important;
+  padding: 0;
   object-fit: contain;
-  opacity: .82;
+  border: 0;
+  border-radius: 0;
 }
-.food-card--compact .food-card__chip > span { min-width: 0; }
+.food-card--compact .food-card__fact strong {
+  color: var(--atlas-accent-dark, var(--atlas-accent));
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.22rem;
+  line-height: 1.25;
+}
 .food-card--compact .food-card__restaurant-more {
   margin: .15rem 0 0;
   padding: .7rem 0 0;
