@@ -1,13 +1,15 @@
 {%- assign card_type = include.type | default: "dish" -%}
 {%- assign heading_level = include.heading_level | default: 5 -%}
 <article class="food-card food-card--{{ card_type }}{% if card_type == "restaurant" %} food-card--compact{% endif %}" aria-label="{{ include.title | escape }}">
-  <header class="food-card__header">
-    <div>
-      {% if include.eyebrow %}<p class="food-card__eyebrow">{{ include.eyebrow | escape }}</p>{% endif %}
-      <h{{ heading_level }} class="food-card__title">{{ include.title | escape }}</h{{ heading_level }}>
-    </div>
-    {% if include.tag %}<span class="food-card__tag{% if include.tag_style == 'status' %} food-card__tag--status{% elsif include.tag_style == 'evidence' %} food-card__tag--evidence{% elsif include.tag_style == 'priority' %} food-card__tag--{{ include.priority | default: 'must-see' }}{% endif %}">{{ include.tag | escape }}</span>{% endif %}
-  </header>
+  {% if card_type == "restaurant" %}
+    <header class="food-card__header">
+      <div>
+        {% if include.eyebrow %}<p class="food-card__eyebrow">{{ include.eyebrow | escape }}</p>{% endif %}
+        <h{{ heading_level }} class="food-card__title">{{ include.title | escape }}</h{{ heading_level }}>
+      </div>
+      {% if include.tag %}<span class="food-card__tag{% if include.tag_style == 'status' %} food-card__tag--status{% elsif include.tag_style == 'evidence' %} food-card__tag--evidence{% elsif include.tag_style == 'priority' %} food-card__tag--{{ include.priority | default: 'must-see' }}{% endif %}">{{ include.tag | escape }}</span>{% endif %}
+    </header>
+  {% endif %}
 
   {% if card_type == "restaurant" %}
     <div class="food-card__restaurant-overview">
@@ -36,18 +38,25 @@
       {% if include.image %}
         <figure class="food-card__photo">
           <img src="{{ include.image | escape }}" alt="{{ include.image_alt | default: include.title | escape }}" loading="lazy">
-          {% if include.image_caption_html %}<figcaption>{{ include.image_caption_html }}</figcaption>{% endif %}
         </figure>
       {% endif %}
       <div class="food-card__dish-summary">
+        <header class="food-card__header">
+          <div>
+            {% if include.eyebrow %}<p class="food-card__eyebrow">{{ include.eyebrow | escape }}</p>{% endif %}
+            <h{{ heading_level }} class="food-card__title">{{ include.title | escape }}</h{{ heading_level }}>
+          </div>
+          {% if include.tag %}<span class="food-card__tag{% if include.tag_style == 'status' %} food-card__tag--status{% elsif include.tag_style == 'evidence' %} food-card__tag--evidence{% elsif include.tag_style == 'priority' %} food-card__tag--{{ include.priority | default: 'must-see' }}{% endif %}">{{ include.tag | escape }}</span>{% endif %}
+        </header>
         {% if include.lead %}<p class="food-card__lead">{{ include.lead | escape }}</p>{% endif %}
         <div class="food-card__facts">
-          {% if include.fact1_label and include.fact1_value %}<span class="food-card__chip"><strong>{{ include.fact1_label | escape }}:</strong> {{ include.fact1_value | escape }}</span>{% endif %}
-          {% if include.fact2_label and include.fact2_value %}<span class="food-card__chip"><strong>{{ include.fact2_label | escape }}:</strong> {{ include.fact2_value | escape }}</span>{% endif %}
-          {% if include.fact3_label and include.fact3_value %}<span class="food-card__chip"><strong>{{ include.fact3_label | escape }}:</strong> {{ include.fact3_value | escape }}</span>{% endif %}
+          {% if include.fact1_label and include.fact1_value %}<span class="food-card__chip" aria-label="{{ include.fact1_label | escape }}: {{ include.fact1_value | escape }}" title="{{ include.fact1_label | escape }}">{% if include.fact1_icon %}<img src="{{ include.fact1_icon | relative_url }}" alt="" aria-hidden="true">{% else %}<strong>{{ include.fact1_label | escape }}:</strong>{% endif %}<span>{{ include.fact1_value | escape }}</span></span>{% endif %}
+          {% if include.fact2_label and include.fact2_value %}<span class="food-card__chip" aria-label="{{ include.fact2_label | escape }}: {{ include.fact2_value | escape }}" title="{{ include.fact2_label | escape }}">{% if include.fact2_icon %}<img src="{{ include.fact2_icon | relative_url }}" alt="" aria-hidden="true">{% else %}<strong>{{ include.fact2_label | escape }}:</strong>{% endif %}<span>{{ include.fact2_value | escape }}</span></span>{% endif %}
+          {% if include.fact3_label and include.fact3_value %}<span class="food-card__chip" aria-label="{{ include.fact3_label | escape }}: {{ include.fact3_value | escape }}" title="{{ include.fact3_label | escape }}">{% if include.fact3_icon %}<img src="{{ include.fact3_icon | relative_url }}" alt="" aria-hidden="true">{% else %}<strong>{{ include.fact3_label | escape }}:</strong>{% endif %}<span>{{ include.fact3_value | escape }}</span></span>{% endif %}
         </div>
       </div>
     </div>
+    {% if include.image_caption_html %}<div class="food-card__dish-credit">{{ include.image_caption_html }}</div>{% endif %}
     {% if include.detail1_title or include.detail2_title or include.where_title or include.links_html or include.caution %}
       <details class="food-card__more">
         <summary>Ingredientes, experiência e onde encontrar</summary>
