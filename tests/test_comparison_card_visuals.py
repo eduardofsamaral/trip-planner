@@ -30,8 +30,9 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn('class="stay-card__details"', STAY)
 
     def test_restaurant_image_is_larger_but_remains_column_limited(self):
-        self.assertIn("grid-template-columns: 260px minmax(0, 1fr)", SCSS)
+        self.assertIn("grid-template-columns: minmax(0, 400px) minmax(0, 1fr)", SCSS)
         self.assertIn("aspect-ratio: 13 / 8", SCSS)
+        self.assertIn("max-width: 400px", SCSS)
         self.assertIn("@media (max-width: 680px)", SCSS)
 
     def test_all_stay_cards_render_three_shared_indicators(self):
