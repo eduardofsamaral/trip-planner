@@ -345,3 +345,7 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 - **3.7 — 16/12/2026:** padronizados os títulos das subseções de restaurantes e criados blocos próprios para endereço/contato e fontes/canais, sem reutilizar classes visuais dos cards de pratos.
 - **3.8 — 16/12/2026:** definidos quatro indicadores decisórios de restaurantes — especialidade/menu, localização, funcionamento e faixa de preço — com endereço completo separado da localização resumida e classificação de preço baseada em evidências.
 - **3.9 — 16/12/2026:** definido fallback ilustrado para cards de pratos sem fotografia, preservando a composição quadrada, a paleta suave e a semântica decorativa.
+
+
+### Indicadores — contrato visual vigente
+Indicadores informativos usam `trip/indicator.html`; restaurantes usam a variante padrão e fatos compactos de pratos podem usar `variant="compact"`. Texto à esquerda, ícone à direita, nota abaixo do valor; fundo `--atlas-card`, borda `--atlas-line`, raio `--atlas-radius-lg`. Chips decorativos de metadados permanecem distintos. Esta regra substitui orientações anteriores.
