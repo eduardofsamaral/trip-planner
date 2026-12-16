@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.33
+**Versão:** 5.34
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -1031,3 +1031,9 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 - Remover o ícone de cama ao lado do título. O nome, a região, a prioridade e o estado compõem o cabeçalho.
 - Posicionar os indicadores de preço, localização e acomodação logo após a descrição. Usar chips compactos com ícone à esquerda, rótulo, valor e nota auxiliar quando houver, preservando os textos e a informação acessível.
 - Não alterar critérios, dados de comparação, estados, fontes, condições ou detalhes da hospedagem ao aplicar a mudança visual.
+
+### 5.43 — 16/12/2026: indicadores compactos de hospedagem pelo componente compartilhado
+
+- Os três indicadores de hospedagem devem continuar usando `trip/indicator.html`, com `variant="chip"`; não duplicar a marcação interna do indicador no include de hospedagem.
+- A variante `chip` apresenta ícone à esquerda e rótulo, valor e nota auxiliar em superfície compacta, sem alterar o layout padrão dos demais indicadores.
+- O grupo de indicadores permanece logo após a descrição do estabelecimento, dentro da coluna de conteúdo do card.
