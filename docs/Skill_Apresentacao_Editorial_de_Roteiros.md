@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.21
+**Versão:** 5.22
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -828,3 +828,12 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 - O marcador nativo do navegador deve ser ocultado para evitar duplicidade; o texto do resumo continua identificando o conteúdo.
 - Preservar semântica nativa `details/summary`, foco visível e interação por teclado. O sinal gráfico não substitui o rótulo acessível.
 - Aplicar aos componentes de atrações, pratos/bebidas e restaurantes; não alterar o conteúdo que cada toggle agrupa.
+
+
+### 5.22 — Imagens contextuais de regiões e links oficiais de ação
+
+- `region-card.html` aceita imagem contextual opcional com origem, autoria, licença e texto alternativo; não usar imagem genérica nem imagem de atração isolada para representar um bairro.
+- Fichas de atrações aceitam link de ação oficial opcional, com rótulo explícito. Omitir quando não houver canal oficial verificado.
+- Fichas de restaurantes distinguem site oficial, menu oficial e reservas oficiais por campos próprios; não rotular diretórios ou agregadores como canais oficiais.
+- O piloto no Egito usa fotografia licenciada do centro do Cairo no card de Downtown/Qasr el-Nil. Outras regiões permanecem sem imagem até haver fotografia pertinente com licença verificada.
+- Corrigido o SVG de esforço físico para representar pegadas; mantida a biblioteca SVG própria, sem dependência externa.
