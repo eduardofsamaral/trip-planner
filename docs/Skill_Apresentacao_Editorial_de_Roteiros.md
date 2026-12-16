@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.34
+**Versão:** 5.35
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -1037,3 +1037,9 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 - Os três indicadores de hospedagem devem continuar usando `trip/indicator.html`, com `variant="chip"`; não duplicar a marcação interna do indicador no include de hospedagem.
 - A variante `chip` apresenta ícone à esquerda e rótulo, valor e nota auxiliar em superfície compacta, sem alterar o layout padrão dos demais indicadores.
 - O grupo de indicadores permanece logo após a descrição do estabelecimento, dentro da coluna de conteúdo do card.
+
+### 5.44 — 16/12/2026: simplificação do fallback de hospedagem
+
+- O fallback de hotel deve seguir a linguagem visual do fallback de restaurante: ilustração vetorial simples, plana, com poucos elementos, formas suaves e paleta neutra/verde-sálvia do projeto.
+- Evitar imagens realistas, texturas, excesso de detalhes, textos ou aparência de fotografia. A imagem deve funcionar como placeholder discreto, sem competir com fotografias reais.
+- Preferir SVG leve, escalável e decorativo, com `alt=""` e `aria-hidden="true"` quando usado apenas como fallback.
