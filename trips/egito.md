@@ -2091,6 +2091,8 @@ Reconfirmar regras com autoridades e companhia aérea antes da viagem.
 
 #### Cultura, etiqueta e segurança
 
+**Aviso de viagem — verificação em 16/12/2026:** o Smartraveller (Austrália) mantém recomendação de exercer alto grau de cautela no Egito como um todo, com níveis mais elevados em áreas específicas, e alerta que tensões regionais podem afetar a aviação. O FCDO britânico mantém restrições para áreas que não integram este roteiro, incluindo o norte do Sinai e zonas de fronteira/deserto; Cairo, Gizé, Luxor, Aswan e Abu Simbel aparecem entre as exceções indicadas para o deserto ocidental. Isso não equivale a uma garantia de segurança: consultar novamente os avisos oficiais e as condições regionais antes da partida e durante a viagem, sobretudo diante de alterações no espaço aéreo ou na operação dos voos. Evitar manifestações, aglomerações políticas e qualquer deslocamento para áreas sob alerta. [Smartraveller — Egito, atualizado em 05/12/2026](https://www.smartraveller.gov.au/destinations/africa/egypt) · [FCDO — aviso geral, atualizado em 04/12/2026](https://www.gov.uk/foreign-travel-advice/egypt) · [FCDO — riscos regionais](https://www.gov.uk/foreign-travel-advice/egypt/regional-risks).
+
 <div class="practical-grid" role="list" aria-label="Orientações culturais e de segurança no Egito">
   <article class="practical-card" role="listitem">
     <div class="practical-card__header">
