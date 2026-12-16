@@ -6,7 +6,7 @@ permalink: /metodo/padrao-visual/
 
 # Padrão Visual Compartilhado — Planejador de Viagens
 
-**Versão:** 2.0  
+**Versão:** 2.1  
 **Escopo:** princípios visuais transversais para Planejamento Inteligente de Viagens, Guia de Atrações por Cidade e Guia de Gastronomia Local, tanto em uso conjunto quanto isolado.
 
 > Este documento define critérios de qualidade visual e editorial que atravessam as diferentes entregas. Não define a arquitetura de publicação do site, não prescreve HTML/CSS/Liquid e não substitui as regras específicas das Skills de planejamento, atrações, gastronomia ou apresentação editorial.
@@ -77,7 +77,7 @@ As fichas devem facilitar a compreensão e a comparação sem transformar inform
 - Não omitir qualificações, ressalvas, fontes ou detalhes relevantes para produzir uma ficha mais curta.
 - Não preencher lacunas com valores ou indicadores presumidos. Usar “A confirmar”, “Não encontrado” ou formulação equivalente, acompanhada de nota explicativa.
 - Para tarifas antigas ou que a fonte manda reconfirmar, não destacar o valor antigo como se fosse atual; identificar claramente seu caráter histórico.
-- Usar ícones apenas quando forem semanticamente claros e acompanhados de rótulos textuais. O significado não pode depender exclusivamente do ícone ou da cor.
+- Usar ícones apenas quando forem semanticamente claros e acompanhados de identificação textual acessível. Em chips compactos, o rótulo pode ficar fora da apresentação visual quando o ícone e o valor forem claros; preservar a identificação completa em `aria-label` e, quando útil, `title`. O significado não pode depender exclusivamente do ícone ou da cor.
 - Evitar excesso de indicadores, selos e cartões equivalentes quando não melhorarem a compreensão.
 - Em cards de regiões, acesso/posição, conveniência e limitações/deslocamentos são três indicadores factuais equivalentes; não converter o terceiro em painel de alerta apenas por descrever uma desvantagem.
 - Em fichas de atrações, esforço físico pode ser apresentado como quinto indicador opcional, depois de ingresso/custo, quando acrescentar informação prática; não é campo obrigatório.
@@ -175,3 +175,11 @@ Antes de entregar um documento, resposta ou página, verificar:
 - Os títulos internos de `.practical-card` e `.practical-safety` usam `--atlas-font-body`, assim como os textos descritivos.
 - A hierarquia entre título e descrição é feita por tamanho, peso, cor e espaçamento, não pela alternância entre fonte serifada e sem serifa.
 - Reservar `--atlas-font-display` para títulos editoriais de capítulos e fichas cujo caráter editorial justifique essa distinção.
+
+
+### 2.1 — 16/12/2026: chips compactos sem títulos visíveis
+
+- Em indicadores compactos com ícone semanticamente claro, apresentar ícone e valor, sem repetir o título da categoria dentro do chip.
+- Preservar o nome da categoria e o valor completo em `aria-label`; usar `title` como apoio de identificação quando disponível.
+- Manter notas, ressalvas e estados de confirmação quando existirem. A compactação remove somente o título visível, nunca o dado nem sua qualificação.
+- Não aplicar a remoção a indicadores em bloco ou a componentes nos quais o rótulo visível seja necessário para distinguir informações ambíguas.
