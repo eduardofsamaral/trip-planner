@@ -376,7 +376,7 @@ def validate(path):
         if has_class(photos[0], "stay-card__photo--fallback"):
             if images[0].attrs.get("aria-hidden") != "true" or images[0].attrs.get("alt") != "":
                 raise ValueError("stay-card: fallback deve ser decorativo e oculto de leitores de tela")
-            if not images[0].attrs["src"].endswith("/assets/images/hotel-placeholder.webp"):
+            if not images[0].attrs["src"].endswith("/assets/images/hotel-placeholder.svg"):
                 raise ValueError("stay-card: caminho do fallback inesperado")
 
         icons = [
