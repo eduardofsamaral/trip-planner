@@ -45,7 +45,7 @@ permalink: /metodo/design-tokens/
 | `--atlas-line-height-tight` | Entrelinha de títulos |
 | `--atlas-line-height-body` (`1.68`) | Entrelinha de leitura |
 
-Famílias tipográficas: `--atlas-font-body` concentra a pilha sem serifa do sistema; `--atlas-font-display` concentra Georgia/Times para títulos editoriais. Os consumidores devem usar os tokens, não repetir as pilhas diretamente. A distinção é intencional: fichas editoriais de atrações, pratos e restaurantes usam a serifada nos títulos; cards comparativos e operacionais de regiões, hospedagem e transporte mantêm a sem serifa para leitura compacta.
+Famílias tipográficas: `--atlas-font-body` concentra a pilha sem serifa do sistema; `--atlas-font-display` concentra Georgia/Times para títulos editoriais. Os consumidores devem usar os tokens, não repetir as pilhas diretamente. Quando o tamanho corresponde exatamente à escala compacta, usar `--atlas-font-size-xs/sm/md/lg`; valores fluidos (`clamp`) e tamanhos específicos de componentes permanecem explícitos. Títulos com entrelinha de `1.2` usam `--atlas-line-height-tight`. A distinção tipográfica é intencional: fichas editoriais de atrações, pratos e restaurantes usam a serifada nos títulos; cards comparativos e operacionais de regiões, hospedagem e transporte mantêm a sem serifa para leitura compacta.
 
 ### Cor semântica e estados
 
@@ -165,3 +165,4 @@ A biblioteca é aplicada aos componentes do piloto sem unificar suas estruturas:
 - **1.1 — 16/12/2026:** catálogo da biblioteca local de ícones SVG, vocabulário semântico e regras de acessibilidade; sem dependências externas.
 - **1.2 — 16/12/2026:** aplicação semântica dos ícones aos componentes de atrações, pratos e restaurantes no piloto Egito, preservando os contratos e layouts independentes.
 - **1.3 — 16/12/2026:** consolidação dos tokens tipográficos e da biblioteca SVG: famílias e entrelinha centralizadas, desenho/cor/traço uniformizados e remoção de três arquivos sem uso que duplicavam significados existentes.
+- **1.4 — 16/12/2026:** adoção dos tokens de escala nos tamanhos recorrentes e da entrelinha compacta em títulos, preservando tamanhos fluidos e específicos.
