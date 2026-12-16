@@ -313,7 +313,7 @@ img { border-radius: 12px; }
 }
 .experience-card__stat-heading > span { color: var(--atlas-muted); font-size: .68rem; font-weight: 750; text-transform: uppercase; letter-spacing: .055em; }
 .experience-card__stat strong { grid-column: 2; color: var(--atlas-accent-dark, var(--atlas-accent)); font-family: var(--atlas-font-body); font-size: var(--atlas-font-size-md); font-weight: 700; line-height: 1.35; overflow-wrap: anywhere; }
-.experience-card__stat small { color: var(--atlas-muted); font-size: .74rem; line-height: 1.4; }
+.experience-card__stat small { grid-column: 2; color: var(--atlas-muted); font-family: var(--atlas-font-body); font-size: var(--atlas-font-size-xs); line-height: 1.45; overflow-wrap: anywhere; }
 .experience-card__disclosure {
   width: 100%;
   margin-top: 1rem;
