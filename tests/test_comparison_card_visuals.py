@@ -120,7 +120,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
             ".atlas-caution--warning",
             ".atlas-caution--critical",
         ):
-            self.assertRegex(SCSS, re.escape(selector) + r"\\s*\\{[^}]*background:")
+            self.assertRegex(SCSS, re.escape(selector) + r"\s*\{[^}]*background:")
         for path, component_class in (
             ("_includes/trip/stay-card.html", "atlas-caution atlas-caution--warning stay-card__caution"),
             ("_includes/trip/region-card.html", "atlas-caution atlas-caution--"),
