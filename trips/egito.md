@@ -739,7 +739,7 @@ complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em M
   detail2_title="Como pedir"
   detail2_content="Pergunte o tamanho da porção e se o molho picante é servido separadamente. É uma refeição substancial."
   where_title="Onde experimentar"
-  where_content="<strong>Koshary Abou Tarek</strong>, 16 Maarouf St., esquina com Champollion, Downtown Cairo. O diretório Menuwy registrava em 07/12/2026 koshari pequeno/médio/grande/extra grande por EGP 55/75/85/110; valores de agregador, não cardápio oficial, sujeitos a mudança. <a href='https://menuwy.com/en/eg/cairo/koshary-abou-tarek'>Menuwy — preços listados</a>. <strong>Funcionamento:</strong> diretórios consultados divergem: dois listam diariamente 07h–01h, enquanto outra fonte informa 09h–00h. Não foi localizada confirmação em canal oficial do restaurante. Tratar 07h–01h como indicação secundária, não garantia; confirmar no dia pelo telefone listado +20 2 2577 5935.  Pagamento por cartão aparece em diretório, mas não foi confirmado pelo restaurante. <a href='https://restaurantguru.com/Abou-Tarek-Cairo'>Restaurant Guru — contato/horário</a> · <a href='https://holiplo.com/pt/cairo/p/abou-tarek'>Holiplo — horário e relato de gasto</a>."
+  where_content="O koshari é associado ao <strong>Koshary Abou Tarek</strong>, casa especializada no prato. A ficha do estabelecimento reúne endereço, canais oficiais, preços listados por terceiros e ressalvas operacionais; consulte-a para evitar duplicação de dados."
   caution_label="Atenção alimentar"
   caution="Contém trigo/glúten na massa; ingredientes e preparo podem variar. Confirmar composição, molhos e risco de contaminação cruzada diretamente com o estabelecimento."
 %}
@@ -782,24 +782,19 @@ complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em M
   image_caption_html="Foto de arquivo: Francesco Gasparetti, Wikimedia Commons, CC BY 2.0 — <a href='https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Cairo,_Abou_Tarek_restourant.jpg' target='_blank' rel='noopener noreferrer'>origem e licença</a>. Registro de 2007; não representa necessariamente a fachada atual."
   lead="Casa conhecida pelo koshari, no centro do Cairo. A imagem é histórica e serve apenas como referência documental do estabelecimento."
   fact1_icon="/assets/icons/utensils.svg"
-  fact1_label="Especialidade associada"
-  fact1_value="Koshari"
+  fact1_label="Especialidade / menu"
+  fact1_value="Koshari · especialidade da casa"
   fact2_icon="/assets/icons/map-pin.svg"
   fact2_label="Localização"
   fact2_value="Downtown Cairo · próximo à Champollion St."
-  fact3_icon="/assets/icons/clock.svg"
-  fact3_label="Funcionamento"
-  fact3_value="Horário divergente · confirmar"
-  fact4_icon="/assets/icons/price-tag.svg"
-  fact4_label="Faixa de preço"
-  fact4_value="Não identificada · dados insuficientes"
+  official_url="https://www.koshary-aboutarek.com/en/branches"
   detail1_title="Oferta e menu"
-  detail1_content="O koshari é a especialidade associada ao estabelecimento. Um agregador consultado em 07/12/2026 lista quatro tamanhos por EGP 55–110; são valores secundários, não um menu oficial confirmado. <a href='https://menuwy.com/en/eg/cairo/koshary-abou-tarek'>Menuwy — preços listados</a>."
-  detail2_title="Horários, preços e pagamento"
-  detail2_content="**Horários:** diretórios divergem entre 07h–01h e 09h–00h; não foi localizada confirmação em canal oficial. **Pagamento:** cartão aparece em uma listagem, mas não foi confirmado pelo restaurante. Confirmar horário, preço e forma de pagamento diretamente. Telefone listado: +20 2 2577 5935. <a href='https://restaurantguru.com/Abou-Tarek-Cairo'>Restaurant Guru</a> · <a href='https://holiplo.com/pt/cairo/p/abou-tarek'>Holiplo</a>."
+  detail1_content="O site oficial apresenta a marca como especializada em koshari e identifica a filial Shamblion/West El Balad. Não foi localizado menu oficial com preços. Como referência secundária, um agregador consultado em 07/12/2026 lista quatro tamanhos por EGP 55–110; valores não oficiais, sujeitos a mudança. <a href='https://menuwy.com/en/eg/cairo/koshary-abou-tarek'>Menuwy — preços listados</a>."
+  detail2_title="Funcionamento, preços e pagamento"
+  detail2_content="**Funcionamento:** diretórios divergem entre 07h–01h e 09h–00h; o site oficial consultado não confirma horário. Confirmar antes da visita. **Preço geral:** não há base comparável suficiente para classificar a faixa do restaurante; os valores EGP 55–110 referem-se a tamanhos de koshari listados por terceiro, não à faixa geral. **Pagamento:** cartão aparece em uma listagem, mas não foi confirmado pelo restaurante. <a href='https://restaurantguru.com/Abou-Tarek-Cairo'>Restaurant Guru</a> · <a href='https://holiplo.com/pt/cairo/p/abou-tarek'>Holiplo</a>."
   where_title="Endereço e contato"
-  where_content="16 Maarouf St., esquina com Champollion St., Downtown Cairo. Telefone listado: +20 2 2577 5935. Confirmar diretamente antes da visita."
-  links_html="<a href='https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304'>Endereço e perfil comercial</a> · <a href='https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/'>História do restaurante</a> · <a href='https://viajar.elperiodico.com/planes/mejores-restaurantes-egipto-vistas-guiza'>Fotografia editorial mais recente para consulta</a> — não incorporada por licença não identificada."
+  where_content="**Endereço:** 16 Maarouf St., esquina com Champollion St., filial Shamblion/West El Balad, Downtown Cairo. **Telefones oficiais:** 16011 e +20 2 2577 5935. <a href='https://www.koshary-aboutarek.com/en/contact-us'>Contato oficial</a>."
+  links_html="<a href='https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/'>História do restaurante</a> · <a href='https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304'>Perfil comercial complementar</a> · <a href='https://viajar.elperiodico.com/planes/mejores-restaurantes-egipto-vistas-guiza'>Fotografia editorial para consulta</a> — não incorporada por licença não identificada."
 %}
 
 #### Bairros e hospedagem
@@ -1100,24 +1095,20 @@ São mais lógicos como paradas de passagem no deslocamento Aswan–Luxor ou em 
   tag_style="evidence"
   lead="Restaurante/café de perfil egípcio-núbio na Ilha Elefantina, próximo à balsa pública."
   fact1_icon="/assets/icons/utensils.svg"
-  fact1_label="Especialidade associada"
-  fact1_value="Culinária núbia/egípcia"
+  fact1_label="Especialidade / menu"
+  fact1_value="Culinária núbia/egípcia indicada"
   fact2_icon="/assets/icons/map-pin.svg"
   fact2_label="Localização"
   fact2_value="Ilha Elefantina · próximo à balsa pública"
-  fact3_icon="/assets/icons/clock.svg"
-  fact3_label="Funcionamento"
-  fact3_value="Não confirmado · verificar antes da travessia"
-  fact4_icon="/assets/icons/price-tag.svg"
-  fact4_label="Faixa de preço"
-  fact4_value="Não identificada · dados insuficientes"
   detail1_title="Oferta e menu"
   detail1_content="**Oferta indicada, não confirmada:** fontes secundárias citam tagine núbio, tagine de frango, café da manhã núbio servido em cerâmica e sobremesa núbia com chá. Um diretório também mostra menu enviado por usuários, mas não é possível confirmar se está atualizado.\n\nFontes: <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide — pratos e dados práticos</a> · <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan/menu'>Restaurant Guru — menu enviado por usuários</a>."
   detail2_title="Horários, preços e pagamento"
-  detail2_content="**Funcionamento:** não há horário semanal confiável confirmado. As fontes divergem: Restaurant Guru lista 24 horas todos os dias; Open Travel Guide diz que os horários não são publicados e menciona fechamento por volta da meia-noite nos fins de semana; Tripadvisor exibe informação semanal inconsistente. Não tratar 24 horas como garantido. Ligar ou consultar a página oficial/social antes de atravessar para a ilha.\n\n**Preços:** fontes secundárias indicam EGP 180–320 ou EGP 200–400 por pessoa. Usar apenas como faixa indicativa, não confirmada. Um diretório informa cartões aceitos, mas confirmar diretamente. Verificar a última balsa pública antes de jantar na ilha.\n\nFontes: <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan'>Restaurant Guru — horários, faixa e contato</a> · <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide — horário não publicado</a> · <a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Tripadvisor — listagem divergente</a>."
+  detail2_content="**Funcionamento:** não há horário semanal confiável confirmado. As fontes divergem: Restaurant Guru lista 24 horas todos os dias; Open Travel Guide diz que os horários não são publicados e menciona fechamento por volta da meia-noite nos fins de semana; Tripadvisor exibe informação semanal inconsistente. Não tratar 24 horas como garantido. Confirmar diretamente antes da visita.\n\n**Preço geral:** fontes secundárias indicam EGP 180–320 ou EGP 200–400 por pessoa, sem base suficiente para classificar a faixa do restaurante. Usar apenas como estimativa indicativa, não confirmada. Um diretório informa cartões aceitos, mas confirmar diretamente.\n\nFontes: <a href='https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan'>Restaurant Guru — horários, faixa e contato</a> · <a href='https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/'>Open Travel Guide — horário não publicado</a> · <a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Tripadvisor — listagem divergente</a>."
   where_title="Endereço e contato"
   where_content="Telefone listado: +20 11 1554 3346. Confirmar diretamente antes da visita. A travessia depende da balsa pública."
   links_html="<a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Consultar galeria externa</a> — não incorporada por direitos de reutilização não identificados."
+  caution_label="Atenção ao deslocamento"
+  caution="A visita depende da balsa pública para a Ilha Elefantina. Verificar a última travessia antes de jantar e confirmar o funcionamento do restaurante no mesmo dia."
 %}
 
 #### Bairros e hospedagem
@@ -1479,9 +1470,11 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 Fontes sobre a oferta: <a href='https://www.theluxorguide.com/city/luxor/articles/the-sugar-and-spice-trail-through-luxor-s-home-kitchens'>The Luxor Guide</a> · <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru</a>.
 {% endcapture %}
 {% capture sofra_hours %}
-**Horário de abertura indicado:** diariamente às 11h. Tripadvisor e Waze listam fechamento à meia-noite; outra listagem local indica 23h. Considerar o fechamento variável entre 23h e 00h, sem confirmação direta. Ligar antes de ir.
+**Funcionamento:** abertura indicada diariamente às 11h. Tripadvisor e Waze listam fechamento à meia-noite; outra listagem local indica 23h. Considerar o fechamento variável entre 23h e 00h, sem confirmação direta. Ligar antes de ir.
 
-Fontes: <a href='https://www.tripadvisor.com/Restaurant_Review-g294205-d1223558-Reviews-Sofra_Restaurant_Cafe-Luxor_Nile_River_Valley.html'>Tripadvisor — horários listados</a> · <a href='https://www.waze.com/live-map/directions/eg/luxor-governorate/sofra-restaurant-and-cafe?to=place.ChIJWWnJ58wVSRQRCeDEsneqVas'>Waze — horário e telefone</a>.
+**Preço geral:** Restaurant Guru lista EGP 200–600 por pessoa e outra fonte estima EGP 300–600; dados secundários sem base suficiente para classificar a faixa do restaurante. Pagamento e acessibilidade precisam de confirmação direta.
+
+Fontes: <a href='https://www.tripadvisor.com/Restaurant_Review-g294205-d1223558-Reviews-Sofra_Restaurant_Cafe-Luxor_Nile_River_Valley.html'>Tripadvisor — horários listados</a> · <a href='https://www.waze.com/live-map/directions/eg/luxor-governorate/sofra-restaurant-and-cafe?to=place.ChIJWWnJ58wVSRQRCeDEsneqVas'>Waze — horário e telefone</a> · <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — faixa de preços</a> · <a href='https://www.bookingmentor.com/sofra-restaurant-cafe'>BookingMentor — relato de menu e preços</a>.
 {% endcapture %}
 {% capture sofra_prices %}
 Restaurant Guru lista faixa geral de EGP 200–600 por pessoa; outra fonte estima EGP 300–600. Usar apenas como referência secundária, não como orçamento confirmado. Pagamento e acessibilidade precisam de confirmação direta.
@@ -1506,20 +1499,14 @@ Fontes: <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — fai
   tag_style="evidence"
   lead="Casa tradicional no centro de Luxor, indicada como opção de culinária egípcia. Pratos específicos ainda precisam de confirmação."
   fact1_icon="/assets/icons/utensils.svg"
-  fact1_label="Especialidade associada"
-  fact1_value="Culinária egípcia"
+  fact1_label="Especialidade / menu"
+  fact1_value="Culinária egípcia indicada"
   fact2_icon="/assets/icons/map-pin.svg"
   fact2_label="Localização"
   fact2_value="Centro de Luxor · El Manshiya"
-  fact3_icon="/assets/icons/clock.svg"
-  fact3_label="Funcionamento"
-  fact3_value="11h · fechamento variável"
-  fact4_icon="/assets/icons/price-tag.svg"
-  fact4_label="Faixa de preço"
-  fact4_value="Não classificada · EGP 200–600/pessoa"
   detail1_title="Oferta e menu"
   detail1_content=sofra_menu
-  detail2_title="Horários, preços e pagamento"
+  detail2_title="Funcionamento, preços e pagamento"
   detail2_content=sofra_hours
   contact_title="Endereço e contato"
   contact_content=sofra_contact
