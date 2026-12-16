@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.14  
+**Versão:** 3.15  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -75,7 +75,7 @@ Classificar a relevância gastronômica como **imperdível**, **recomendada** ou
 | Restrições alimentares | Adequação possível, somente quando ingredientes e preparo sustentarem a afirmação |
 | Preço | Valor ou faixa na moeda local, quando encontrado |
 | Estado do preço | Confirmado, estimado, não confirmado ou não encontrado |
-| Onde experimentar | Estabelecimentos com evidência de oferta no menu |
+| Onde encontrar | Estabelecimentos com evidência de oferta, mercados, regiões e outros locais de busca, sempre com o nível de confirmação explícito |
 | Fontes | Fontes culturais/culinárias e evidência de menu, com data |
 
 Se não houver informação confiável, escrever **“não encontrado”**. Não deixar o leitor inferir que ausência de informação significa ausência do ingrediente.
@@ -120,7 +120,7 @@ Classificar o consumo habitual:
 
 Um prato pode aparecer em mais de uma refeição. Explicar diferenças entre hábito local, disponibilidade comercial e adaptação turística. Para sazonalidade, indicar estação, festividade ou período quando sustentado por fontes; não transformar costume variável em regra universal.
 
-## 7. Restaurantes, mercados e locais para experimentar
+## 7. Onde encontrar: estabelecimentos, mercados e locais para experimentar
 
 ### 7.1 Confirmação de oferta
 
@@ -197,7 +197,7 @@ Entregar, conforme a cidade e a quantidade de informação:
 2. **Pratos e bebidas prioritários:** seleção de cinco a dez itens relevantes, quando a oferta local permitir, com justificativa.
 3. **Catálogo visual por tipo ou momento de consumo:** pratos principais, comida de rua/mercados, doces, bebidas e especialidades sazonais, organizados em fichas ilustradas.
 4. **Fichas detalhadas:** ingredientes, preparo, sabor, refeição, sazonalidade, alergênicos e relação com a cidade.
-5. **Onde experimentar:** estabelecimentos agrupados por bairro, em fichas próprias com imagem pertinente do local ou do prato, confirmação de menu, preço, endereço e pagamento.
+5. **Onde encontrar:** apresentar estabelecimentos agrupados por bairro quando houver evidência de oferta; quando não houver, indicar mercados, regiões, tipos de comércio ou canais plausíveis de busca, deixando explícito que são pistas de procura e não oferta confirmada. Fichas próprias de estabelecimentos devem informar confirmação de menu, preço, endereço e pagamento.
 6. **Opções para restrições alimentares:** apenas quando houver evidência suficiente e ressalvas explícitas.
 7. **Mapa:** incluir restaurantes/mercados efetivamente identificados quando a distribuição geográfica ajudar na escolha. Não mapear estabelecimentos sem localização sustentada.
 8. **Lacunas e cuidados:** alergênicos não confirmados, menus sem evidência, preços e pagamentos não encontrados.
@@ -215,7 +215,7 @@ Ordem e conteúdo:
 - **Imagem:** uma fotografia representativa, com texto alternativo descritivo. Não usar imagem genérica como prova da receita ou da oferta comercial.
 - **Descrição:** uma frase curta que comunique experiência sensorial e contexto cultural, sem repetir o conteúdo detalhado.
 - **Indicadores:** até três fatos, nesta ordem: perfil/tipo, momento de consumo e relação com cidade/região. Usar `fact1_label/value/icon`, `fact2_label/value/icon` e `fact3_label/value/icon` apenas quando houver informação sustentada.
-- **Detalhamento expansível:** usar o resumo “Ingredientes, experiência e onde encontrar”. Organizar ingredientes/preparo e variações, modo de consumo/ocasião, onde experimentar, fontes e alertas. Não esconder no detalhamento alertas de alergênicos ou restrições que precisem ser vistos antes da escolha.
+- **Detalhamento expansível:** usar o resumo “Ingredientes, experiência e onde encontrar”. Organizar ingredientes/preparo e variações, modo de consumo/ocasião, onde encontrar, fontes e alertas. Não esconder no detalhamento alertas de alergênicos ou restrições que precisem ser vistos antes da escolha.
 
 A ficha deve permanecer compacta e visualmente subordinada às fichas de atrações. Não repetir no card do prato toda a ficha do restaurante.
 
@@ -356,3 +356,4 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 
 - **3.13 — 16/12/2026:** cabeçalho dos restaurantes alinhado à hierarquia de hospedagem; fallback minimalista e discreto com proporção 13:8.
 - **3.14 — 16/12/2026:** asset WebP de fallback ilustrado, leve e de baixo contraste, confirmado no repositório; dimensionamento máximo de 400 px e proporção 13:8.
+- **3.15 — 16/12/2026:** padronizado o título dos blocos de localização dos pratos como “Onde encontrar”. O conteúdo diferencia estabelecimentos com oferta comprovada de regiões, mercados e canais sugeridos para busca; pistas de procura não podem ser apresentadas como oferta confirmada.
