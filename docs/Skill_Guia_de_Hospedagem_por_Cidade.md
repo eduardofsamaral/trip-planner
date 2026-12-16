@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 1.9  
+**Versão:** 2.0  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -438,3 +438,5 @@ Para disponibilidade, usar exclusivamente os estados da seção 7.1; para preço
 - **1.8 — 15/12/2026:** corrigida a orientação documental para o Egito: a exigência de certidão associada a casais egípcios/situações com hóspede egípcio não deve ser generalizada para dois turistas estrangeiros; separadas regras de check-in e tarifas restritas a residentes/cidadãos; confirmação direta passa a ser exigida apenas diante de política específica ou ambígua.
 
 - **1.9 — 15/12/2026:** criado protocolo de cotação rastreável, com registro de consulta, datas, ocupação, unidade, privacidade, impostos/taxas, condições e etapa de disponibilidade; proibida extrapolação de noites parciais e soma de canais distintos como cesta reservável; formalizada matriz por cidade-base e reconciliação do teto.
+
+- **2.0 — 15/12/2026:** estabelecido padrão de apresentação comparativa para bairros e hospedagens, com o componente `trip/region-card.html`, prioridade territorial separada de validação tarifária e dois eixos independentes nos cards de propriedade (prioridade editorial e estado de validação). Iconografia funcional deve sempre acompanhar rótulos textuais.
