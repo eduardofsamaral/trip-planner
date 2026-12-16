@@ -1040,7 +1040,7 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 
 ### 5.44 — 16/12/2026: simplificação do fallback de hospedagem
 
-- O fallback de hotel deve seguir a linguagem visual do fallback de restaurante: ilustração vetorial simples, plana, com poucos elementos, formas suaves e paleta neutra/verde-sálvia do projeto.
+- O fallback de hotel deve seguir a linguagem visual do fallback de restaurante: imagem ilustrada simples e plana, com poucos elementos, formas suaves e paleta neutra/verde-sálvia do projeto.
 - Evitar imagens realistas, texturas, excesso de detalhes, textos ou aparência de fotografia. A imagem deve funcionar como placeholder discreto, sem competir com fotografias reais.
 - Usar a imagem WebP ilustrada aprovada, otimizada e discreta; não substituir por SVG ou por uma nova ilustração vetorial sem aprovação explícita. O fallback é decorativo, com `alt=""` e `aria-hidden="true"`.
 
