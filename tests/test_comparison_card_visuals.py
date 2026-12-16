@@ -96,6 +96,16 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn(".food-card--dish .food-card__chip { display: inline-flex", SCSS)
         self.assertIn("background: var(--atlas-soft)", SCSS)
 
+    def test_gastronomy_skills_distinguish_dish_chips_from_restaurant_indicators(self):
+        editorial = (ROOT / "docs" / "Skill_Apresentacao_Editorial_de_Roteiros.md").read_text(encoding="utf-8")
+        gastronomy = (ROOT / "docs" / "Skill_Guia_de_Gastronomia_Local.md").read_text(encoding="utf-8")
+        tokens = (ROOT / "docs" / "Design_Tokens.md").read_text(encoding="utf-8")
+        self.assertIn("Pratos e bebidas preservam os chips gastronômicos próprios", editorial)
+        self.assertIn("ícone de 16 × 16 px à esquerda", gastronomy)
+        self.assertIn("não usar `trip/indicator.html`", gastronomy)
+        self.assertIn("indicadores de restaurantes", tokens)
+        self.assertIn("Não aplicar `.atlas-indicator` nem `trip/indicator.html` aos chips gastronômicos", tokens)
+
     def test_indicator_grids_share_responsive_columns(self):
         shared_grid = r"\.experience-card__stats, \.restaurant-card--compact \.restaurant-card__facts, \.stay-card__indicators\s*\{[^}]*display:\s*grid"
         self.assertRegex(SCSS, shared_grid)
