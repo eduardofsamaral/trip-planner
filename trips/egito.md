@@ -824,6 +824,9 @@ Fontes consultadas em 15/12/2026: [Lonely Planet — bairros de Cairo](https://w
 
 **Pesquisa comparativa — sem seleção ou reserva.** O quadro abaixo mantém o inventário de evidências e pendências; os cards seguintes sintetizam a prioridade de pesquisa e não representam aprovação. O teto permanece US$ 200/noite/quarto para duas pessoas, com impostos e taxas incluídos. Datas consultadas: Cairo inicial 24/02–01/03/2027 (5 noites) e Cairo final 08–09/03/2027 (1 noite), 2 adultos e 1 quarto. Há preços observados para as datas, mas as tarifas ainda não estão vinculadas a uma categoria de quarto confirmada com banheiro privativo; portanto, são cotações preliminares, não opções elegíveis.
 
+<details class="stay-evidence" markdown="1">
+<summary>Abrir inventário completo de evidências e pendências</summary>
+
 | Propriedade | Região/endereço | Evidência atual localizada | Adequação e pendências |
 |---|---|---|---|
 | **Tahrir Plaza Suites** | 19 Meret Basha Street, Tahrir Square; Downtown/Qasr el-Nil | Canal oficial descreve Deluxe Double (18 m²), Queen (20–22 m²) e King, com banheiro privativo e ar-condicionado. Calendário consultado sem tarifa para 24/02–01/03/2027. [Categorias e reservas](https://app.inn-connect.com/book/properties/Tahrir%20Plaza%20Suites) | Cotar uma categoria dupla específica para 5 noites; confirmar total, taxas, cancelamento e disponibilidade. Ruído e condição atual da unidade pendentes. |
@@ -832,6 +835,8 @@ Fontes consultadas em 15/12/2026: [Lonely Planet — bairros de Cairo](https://w
 | **Novotel Cairo El Borg** | 3 Saraya El Gezira St.; Zamalek/Gezira | Perfil local: 4,1/5 (1.894 avaliações); cerca de 1,5 km do Museu Egípcio segundo a fonte. [Accor](https://all.accor.com/hotel/6600/index.en.shtml) | Comparador territorial; cotar total, cama, banheiro e deslocamentos se Zamalek avançar. |
 | **Hilton Cairo Zamalek Residences** | 21 Mohammed Mazhar, Zamalek | Perfil local: 4,7/5 (3.304 avaliações); restaurantes e serviços caminháveis em parte da ilha. [Hilton](https://www.hilton.com/en/hotels/caizrhi-hilton-cairo-zamalek-residences/) | Referência de conforto; confirmar total e unidade antes de avaliar elegibilidade. |
 | **Kempinski Nile Hotel Garden City** | 12 Ahmed Ragheb, Garden City | Perfil local: 4,8/5 (7.136 avaliações). [Site oficial](https://www.kempinski.com/en/nile-hotel) | Referência territorial/de padrão, não opção presumidamente dentro do teto; Garden City depende de serviços caminháveis no endereço exato. |
+
+</details>
 
 **Síntese visual — prioridade de pesquisa e alternativas:**
 
@@ -1134,6 +1139,9 @@ Fontes consultadas em 15/12/2026: [Holiday in Egypt — áreas de hospedagem em 
 
 **Pesquisa comparativa — sem seleção ou reserva.** O quadro abaixo preserva o inventário de evidências; os cards seguintes destacam a ordem de pesquisa, não uma seleção. Datas consultadas: 01–05/03/2027 (4 noites), 2 adultos e 1 quarto; teto de US$ 800 para o bloco. Foram localizados totais publicados para Hapi Hotel e Basma Hotel, mas a categoria exata, o tratamento final de impostos/taxas e a disponibilidade no momento do checkout ainda precisam ser validados. Banheiro privativo permanece eliminatório.
 
+<details class="stay-evidence" markdown="1">
+<summary>Abrir inventário completo de evidências e pendências</summary>
+
 | Propriedade | Região/endereço | Evidência atual localizada | Adequação e pendências |
 |---|---|---|---|
 | **Obelisk Nile Hotel** | Corniche El Nile St., margem leste central | Página oficial lista Standard Garden View a US$ 111,65/noite e Obelisk Nile Shore Room a US$ 127,05/noite; são preços publicados por categoria, não cotação para 01–05/03/2027. A página descreve banheiro privativo e ar-condicionado explicitamente para categorias do Obelisk Nile Towers, não para todas as categorias do Obelisk Nile Hotel. [Lista oficial de quartos e preços](https://obeliskhotels.com/room-list/) | Continua sendo o primeiro candidato territorial a cotar diretamente. Confirmar qual propriedade/categoria corresponde ao quarto, banheiro privativo, climatização, total de 4 noites, taxas, cancelamento e logística cedo para Abu Simbel. |
@@ -1142,6 +1150,8 @@ Fontes consultadas em 15/12/2026: [Holiday in Egypt — áreas de hospedagem em 
 | **Keylany Hotel** | Centro de Aswan — endereço exato a validar | Referência econômica previamente identificada; não foi localizada nesta rodada evidência suficiente para confirmar endereço, avaliação, banheiro privativo e tarifa da unidade. [Busca de propriedade](https://www.booking.com/searchresults.html?ss=Keylany+Hotel+Aswan) | Manter como candidato pendente, não como opção validada. Só avançar após confirmar endereço, quarto, banheiro, ar-condicionado e avaliações recentes. |
 | **Hapi Hotel** | 10 Abtal Al Tahrir, centro, próximo ao souk e à Corniche | Cotação observada atualizada: US$ 223 / 4 noites (01–05/03/2027), 2 adultos, 1 quarto, na tabela de tarifas consultada em 15/12/2026; a tarifa não identifica a categoria. [Axel — calendário de preços](https://helloaxel.com/en/hotels/aswan/hapi-hotel-1068062) · [Booking — quartos](https://www.booking.com/hotel/eg/happi.html) | Opção econômica e central, porém simples e com relatos de ruído; confirmar unidade, política documental se aplicável, taxas e cancelamento. |
 | **Basma Hotel Aswan** | Área elevada ao sul do centro, junto ao Museu Núbio | Axel mostra US$ 680 para 01–05/03/2027 (4 noites), 2 adultos e 1 quarto, na tabela consultada em 15/12/2026. [Axel — calendário por destino](https://helloaxel.com/en/hotels/destinations/aswan) · [Site oficial](https://basmahotel.com/) | Alternativa de conforto/paisagem, mas comparar dependência de táxi e percurso real até souk/estação e pick-up de Abu Simbel. |
+
+</details>
 
 **Síntese visual — prioridade de pesquisa e alternativas:**
 
@@ -1536,6 +1546,9 @@ Fontes consultadas em 15/12/2026: [EgyptTravel — East Bank e West Bank](https:
 
 **Pesquisa comparativa — sem seleção ou reserva.** O quadro abaixo preserva o inventário de evidências; os cards seguintes destacam a ordem de pesquisa, não uma seleção. Datas consultadas: 05–08/03/2027 (3 noites), 2 adultos e 1 quarto; teto de US$ 600 para o bloco. Foram localizados totais publicados para Aracan Eatabe e Iberotel Luxor nas datas exatas. A categoria, a configuração de cama e o detalhamento final de impostos/taxas e cancelamento ainda precisam ser conferidos no checkout; banheiro privativo é eliminatório.
 
+<details class="stay-evidence" markdown="1">
+<summary>Abrir inventário completo de evidências e pendências</summary>
+
 | Propriedade | Região/endereço | Evidência atual localizada | Adequação e pendências |
 |---|---|---|---|
 | **Aracan Eatabe Luxor Hotel** | Corniche El Nile, centro da margem leste | Perfil local: 3,9/5 em 1.010 avaliações; hóspedes citam proximidade a pé do Templo de Luxor, Museu e ferry. [Site oficial](https://www.karnak-group.com/en/destinations/luxor/hotels/aracan-eatabe-luxor-hotel) | Candidato forte pela localização. Nota intermediária exige leitura de avaliações recentes sobre manutenção, limpeza e ruído; confirmar quarto, banheiro e preço total. |
@@ -1543,6 +1556,8 @@ Fontes consultadas em 15/12/2026: [EgyptTravel — East Bank e West Bank](https:
 | **Lotus Luxor Hotel** | Margem leste/Corniche — endereço exato e localização a confirmar | Referência econômica anterior; a busca atual não confirmou nota, número de avaliações nem preço das datas. [Busca Booking — East Bank](https://www.booking.com/budget/district/eg/luxor/eastbank.html) | Manter como candidato pendente, não como opção validada. Confirmar endereço, unidade, banheiro, ar-condicionado, cama, ruído e avaliações recentes. |
 | **Iberotel Luxor Hotel** | Corniche do Nilo, margem leste | Registro histórico de cotação: US$ 304 / 3 noites (05–08/03/2027), 2 adultos, 1 quarto, consultado em 15/12/2026. O link anteriormente associado estava incorreto (levava a uma página de voos para o eclipse de 2027); a tarifa não tem, nesta revisão, uma fonte direta recuperável. [Site oficial do Iberotel Luxor by JAZ](https://www.jazhotels.com/hoteldetail/14-egypt-luxor-iberotel-luxor) — referência de propriedade, não comprovação desse preço. | Candidato adicional para comparar com Aracan; confirmar banheiro privativo, cama, taxas, cancelamento e micro-localização porta a porta. |
 | **Hilton Luxor Resort & Spa** | El Karnak El Gadid St., Karnak, margem leste norte | Perfil local: 4,8/5 em 5.038 avaliações; resort com estrutura ampla, a cerca de 10 minutos do centro segundo a descrição do hotel. [Hilton](https://www.hilton.com/en/hotels/lxrhihi-hilton-luxor-resort-and-spa/) | Referência de padrão e localização mais afastada; provável pressão sobre o teto e menor conveniência cotidiana externa. Não presumir elegibilidade. |
+
+</details>
 
 **Síntese visual — prioridade de pesquisa e alternativas:**
 
