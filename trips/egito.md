@@ -1471,6 +1471,21 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 
 ##### Restaurantes
 
+{% capture sofra_menu %}
+**Oferta indicada, não confirmada:** diretórios e guia local associam a casa à cozinha egípcia. O guia de 2026 cita mezze, molokhia, hamam mahshi e tagine de cordeiro como opções; não foi localizado menu oficial atual.
+
+Fontes sobre a oferta: <a href='https://www.theluxorguide.com/city/luxor/articles/the-sugar-and-spice-trail-through-luxor-s-home-kitchens'>The Luxor Guide</a> · <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru</a>.
+{% endcapture %}
+{% capture sofra_hours %}
+**Horário de abertura indicado:** diariamente às 11h. Tripadvisor e Waze listam fechamento à meia-noite; outra listagem local indica 23h. Considerar o fechamento variável entre 23h e 00h, sem confirmação direta. Ligar antes de ir.
+
+Fontes: <a href='https://www.tripadvisor.com/Restaurant_Review-g294205-d1223558-Reviews-Sofra_Restaurant_Cafe-Luxor_Nile_River_Valley.html'>Tripadvisor — horários listados</a> · <a href='https://www.waze.com/live-map/directions/eg/luxor-governorate/sofra-restaurant-and-cafe?to=place.ChIJWWnJ58wVSRQRCeDEsneqVas'>Waze — horário e telefone</a>.
+{% endcapture %}
+{% capture sofra_prices %}
+Restaurant Guru lista faixa geral de EGP 200–600 por pessoa; outra fonte estima EGP 300–600. Usar apenas como referência secundária, não como orçamento confirmado. Pagamento e acessibilidade precisam de confirmação direta.
+
+Fontes: <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — faixa de preços</a> · <a href='https://www.bookingmentor.com/sofra-restaurant-cafe'>BookingMentor — relato de menu e preços</a>.
+{% endcapture %}
 {% include trip/food-card.html
   heading_level="6"
   type="restaurant"
@@ -1488,9 +1503,13 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
   fact3_icon="/assets/icons/clock.svg"
   fact3_label="Funcionamento"
   fact3_value="11h · fechamento variável"
-  detail1_title="Menu e informações práticas"
-  detail1_content="Diretórios e guia local associam a casa à cozinha egípcia; guia de 2026 cita mezze, molokhia, hamam mahshi e tagine de cordeiro como opções, mas não foi localizado menu oficial atual. Tratar como oferta indicada, não confirmada. <a href='https://www.theluxorguide.com/city/luxor/articles/the-sugar-and-spice-trail-through-luxor-s-home-kitchens'>The Luxor Guide</a> · <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru</a>. Endereço listado: 90 Mohamed Farid Street, El Manshiya, Luxor. Telefone: +20 95 235 9752. <strong>Funcionamento:</strong> diariamente 11h–00h segundo Tripadvisor e Waze; um guia local indica fechamento às 23h em outra listagem. Considerar 11h como abertura indicada e 23h–00h como fechamento variável, sem confirmação direta; ligar antes de ir. <a href='https://www.tripadvisor.com/Restaurant_Review-g294205-d1223558-Reviews-Sofra_Restaurant_Cafe-Luxor_Nile_River_Valley.html'>Tripadvisor — horários listados</a> · <a href='https://www.waze.com/live-map/directions/eg/luxor-governorate/sofra-restaurant-and-cafe?to=place.ChIJWWnJ58wVSRQRCeDEsneqVas'>Waze — horário e telefone</a>. Restaurant Guru lista faixa geral de EGP 200–600 por pessoa. Outra fonte estima EGP 300–600, portanto usar apenas como referência secundária, não orçamento confirmado. Pagamento e acessibilidade precisam de confirmação direta. <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — endereço, telefone e horário</a> · <a href='https://www.bookingmentor.com/sofra-restaurant-cafe'>BookingMentor — relato de menu e preços</a>."
-  links_html="<a href='https://www.instahop.com/hops/sofra/'>Consultar imagem externa da entrada</a> — não incorporada por licença não identificada."
+  detail1_title="Oferta e menu"
+  detail1_content=sofra_menu
+  detail2_title="Horários e preços"
+  detail2_content=sofra_hours
+  where_title="Endereço e contato"
+  where_content="90 Mohamed Farid Street, El Manshiya, Luxor. Telefone: +20 95 235 9752."
+  links_html="<a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — perfil do estabelecimento</a> · <a href='https://www.instahop.com/hops/sofra/'>Imagem externa da entrada (não incorporada por licença não identificada)</a>"
 %}
 
 #### Bairros e hospedagem
