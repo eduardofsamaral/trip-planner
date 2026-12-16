@@ -6,10 +6,19 @@
   {%- if include[value_key] -%}{%- assign has_stats = true -%}{%- endif -%}
 {%- endfor -%}
 {%- assign has_details = false -%}
+{%- assign has_effort = false -%}
+{%- for slot in (1..5) -%}
+  {%- assign label_key = "stat" | append: slot | append: "_label" -%}
+  {%- assign value_key = "stat" | append: slot | append: "_value" -%}
+  {%- if include[label_key] == "Esforço físico" and include[value_key] -%}
+    {%- assign has_effort = true -%}
+  {%- endif -%}
+{%- endfor -%}
 {%- for slot in (1..8) -%}
   {%- assign title_key = "detail" | append: slot | append: "_title" -%}
   {%- if include[title_key] -%}{%- assign has_details = true -%}{%- endif -%}
 {%- endfor -%}
+{%- if has_effort -%}{%- assign has_details = true -%}{%- endif -%}
 <article class="experience-card experience-card--feature">
   <header class="experience-card__header">
     <h{{ heading_level }} class="experience-card__title">{{ include.title | escape }}</h{{ heading_level }}>
@@ -77,6 +86,19 @@
     <details class="experience-card__disclosure">
       <summary class="experience-card__disclosure-summary">Detalhes da visita e contexto</summary>
       <div class="experience-card__details">
+        {% if has_effort %}
+          {% for slot in (1..5) %}
+            {% assign label_key = "stat" | append: slot | append: "_label" %}
+            {% assign value_key = "stat" | append: slot | append: "_value" %}
+            {% assign note_key = "stat" | append: slot | append: "_note" %}
+            {% if include[label_key] == "Esforço físico" and include[value_key] %}
+              <div class="experience-card__detail">
+                <p class="experience-card__detail-title"><strong>Percurso e esforço físico</strong></p>
+                <p><strong>{{ include[value_key] | escape }}</strong>{% if include[note_key] %} — {{ include[note_key] | escape }}{% endif %}</p>
+              </div>
+            {% endif %}
+          {% endfor %}
+        {% endif %}
         {% for slot in (1..8) %}
           {% assign title_key = "detail" | append: slot | append: "_title" %}
           {% assign content_key = "detail" | append: slot | append: "_content" %}
