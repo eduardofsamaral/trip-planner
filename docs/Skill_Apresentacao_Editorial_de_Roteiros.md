@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.20
+**Versão:** 5.21
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -536,11 +536,14 @@ As fichas gastronômicas têm identidade própria e não devem ser cópias reduz
 
 - Separar visualmente **pratos/bebidas** de **restaurantes/mercados**. O prato comunica cultura, composição e experiência; o estabelecimento comunica localização, oferta e condições práticas.
 - Para pratos e bebidas, usar cabeçalho com nome e classificação, uma fotografia protagonista, frase curta de contexto, indicadores compactos e blocos de composição/como pedir/onde experimentar.
-- Para estabelecimentos, usar cabeçalho com nome e localização, estado da evidência de menu, fotografia do próprio local quando licenciada, endereço, oferta associada e pendências operacionais.
+- Para estabelecimentos, usar o include independente `trip/restaurant-card.html`, com cabeçalho próprio, estado da evidência de menu, fotografia do próprio local quando licenciada, descrição e informações práticas. Pratos/bebidas usam exclusivamente `trip/food-card.html`; não compartilhar árvore DOM, classes estruturais ou condicionais entre os dois componentes.
+- Os quatro indicadores decisórios dos restaurantes são **especialidade/menu**, **localização**, **funcionamento** e **faixa de preço**, nesta ordem. Omitir apenas o indicador para o qual não exista informação sustentada; não substituir lacunas por suposições.
+- Localização no indicador significa bairro/região e conveniência em relação ao roteiro. Endereço completo, telefone, canais oficiais e link de navegação pertencem à subseção própria “Endereço e contato”, evitando duplicidade.
+- Funcionamento deve informar dias e horários quando publicados; divergências ou ausência de confirmação devem ser explicitadas (“Horário divergente”, “Não confirmado” ou “Não encontrado”). Não esconder alertas operacionais decisórios apenas no conteúdo expansível.
+- Faixa de preço é uma classificação comparativa, não exige valor exato: escala de um a quatro cifrões — econômico, moderado, elevado e premium — com critério coerente entre estabelecimentos da mesma cidade/mercado. A classificação exige evidência suficiente em cardápios, preços publicados ou fontes confiáveis; sem base, usar “Não identificado”. Não inferir faixa a partir de um único item isolado. Quando disponíveis, valores concretos, moeda, base de comparação, data e fonte ficam nos detalhes.
 - Uma única imagem por ficha. Preservar alt, legenda, autoria, licença e link de origem. Não incorporar imagem sem licença reutilizável clara; link externo de consulta não é autorização.
 - Não tratar fotografia de prato como prova de que um restaurante o serve, nem fotografia antiga como retrato atual da fachada.
 - Priorizar leitura rápida e hierarquia informacional; não converter a ficha em longa lista de campos. A informação completa e as ressalvas relevantes devem continuar acessíveis.
-- Usar o include reutilizável `trip/food-card.html` para compor pratos e estabelecimentos. No Markdown da viagem, manter apenas chamadas Liquid com os dados editoriais; a estrutura HTML fica centralizada no include. Não duplicar a estrutura do card nem usar HTML extenso nas páginas de roteiro.
 - Validar o piloto em desktop e mobile, incluindo imagem, legenda, indicadores, links, ordem de leitura e acessibilidade, antes de aplicar aos demais itens.
 
 ### 4.3 Acessibilidade e responsividade
