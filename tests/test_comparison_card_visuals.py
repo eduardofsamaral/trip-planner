@@ -143,5 +143,12 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertRegex(SCSS, r"\.transport-option__duration\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)")
         self.assertNotRegex(SCSS, r"\.transport-option__duration\s*\{[^}]*font-family:\s*var\(--atlas-font-display\)")
 
+
+    def test_practical_guidance_cards_use_sans_serif_titles(self):
+        self.assertRegex(SCSS, r"\.practical-card__header h5\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)")
+        self.assertRegex(SCSS, r"\.practical-safety h5\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)")
+        self.assertNotRegex(SCSS, r"\.practical-card__header h5\s*\{[^}]*font-family:\s*var\(--atlas-font-display\)")
+        self.assertNotRegex(SCSS, r"\.practical-safety h5\s*\{[^}]*font-family:\s*var\(--atlas-font-display\)")
+
 if __name__ == "__main__":
     unittest.main()
