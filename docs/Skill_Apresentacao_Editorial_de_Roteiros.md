@@ -737,3 +737,12 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - **5.12 — 16/12/2026:** corrigida a cobertura dos estilos de cabeçalhos Markdown após a introdução dos wrappers `.trip-city-section`; os estilos de H4/H5 agora alcançam os títulos locais dentro das seções sem sobrescrever cabeçalhos internos de componentes.
 
 - **5.13 — 16/12/2026:** padronizada a apresentação de seções transversais: títulos principais concisos e linhas secundárias explicativas discretas, sem competir com a hierarquia dos capítulos.
+
+### 3.4 Painel de situação de visto
+
+- O painel de visto é um componente especializado de preparação, exibido após os indicadores essenciais da viagem e antes do mapa geral.
+- Deve distinguir requisito de entrada, modalidade aplicável à nacionalidade, estado da solicitação, custo, validade do passaporte, documentos exigidos, fonte oficial, data da consulta e ação de reconfirmação.
+- O estado “disponível para solicitação” não significa visto solicitado, emitido ou aprovação garantida. Não apresentar tarifa como custo pago ou reserva.
+- Usar fonte oficial do país de destino para elegibilidade, modalidade, tarifa e documentos. Registrar a data de consulta e orientar reconfirmação antes da solicitação e do embarque.
+- O painel resume a situação; a seção de preparação mantém instruções e checklist completos. Não remover nem duplicar desnecessariamente os detalhes.
+- O componente deve usar um aside nomeado, links descritivos, texto legível sem depender de cor/ícones e grade responsiva com uma coluna em telas estreitas.

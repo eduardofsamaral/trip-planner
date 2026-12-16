@@ -53,6 +53,10 @@ layout: default
     </section>
   {% endif %}
 
+  {% if page.visa_status %}
+    {% include trip/visa-status-card.html visa=page.visa_status %}
+  {% endif %}
+
   {% if page.map %}
     <section class="trip-route" aria-labelledby="trip-route-title">
       <div class="trip-route__heading">
