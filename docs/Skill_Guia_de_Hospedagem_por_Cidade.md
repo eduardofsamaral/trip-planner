@@ -332,7 +332,7 @@ Contrato do componente `trip/stay-card.html`:
 - **Quarto e privacidade:** informar apenas o que a fonte confirma; caso contrário, “a confirmar”.
 - **Condições:** lacunas relevantes como impostos, taxas, ar-condicionado, cama, cancelamento, disponibilidade, avaliações e acesso.
 - **Fonte:** link direto para a propriedade ou fonte específica usada.
-- **Indicadores:** três pílulas independentes na ordem preço, localização e acomodação, com ícone à esquerda, rótulo subordinado e valor em destaque. Fundo neutro suave, borda fina e raio completo; preservar a tipografia própria do card. Valores não confirmados devem ser identificados no próprio indicador.
+- **Indicadores:** três caixas independentes de cantos arredondados na ordem preço, localização e acomodação, com ícone à esquerda, rótulo subordinado e valor em destaque. Fundo neutro suave, borda fina e cantos arredondados; preservar a tipografia própria do card. Valores não confirmados devem ser identificados no próprio indicador.
 - Se um indicador precisar de texto auxiliar, mantê-lo abaixo do valor e alinhado à coluna textual; o ícone continua à esquerda do conjunto, sem ocupar a linha do texto auxiliar.
 
 **Os dois eixos não podem ser confundidos:** prioridade de pesquisa não significa elegibilidade; cotação observada não significa tarifa final validada; elegível não significa selecionada; selecionada não significa reservada.
