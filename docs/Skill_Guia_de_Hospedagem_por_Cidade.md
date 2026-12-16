@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 2.1  
+**Versão:** 2.2  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -445,3 +445,15 @@ Para disponibilidade, usar exclusivamente os estados da seção 7.1; para preço
 - **2.0 — 15/12/2026:** estabelecido padrão de apresentação comparativa para bairros e hospedagens, com o componente `trip/region-card.html`, prioridade territorial separada de validação tarifária e dois eixos independentes nos cards de propriedade (prioridade editorial e estado de validação). Iconografia funcional deve sempre acompanhar rótulos textuais.
 
 - **2.1 — 16/12/2026:** incluídas regras de rastreabilidade para tarifas de blocos separados, critério explícito de inclusão na síntese visual e redução de redundância nas tabelas sem eliminar evidências.
+
+## 16. Contrato de leitura dos cards de propriedades
+
+Quando houver dados, organizar o card nesta ordem: **Nome e região → prioridade de pesquisa e estado de validação → avaliação → unidade/privacidade → preço total e datas → condições e pendências**.
+
+- Avaliações devem apresentar nota, quantidade de avaliações, plataforma e data de consulta. Se algum elemento não estiver disponível, omitir ou marcar a lacuna; não exibir nota isolada como evidência completa.
+- Informar tipo de unidade, ocupação e banheiro privativo somente quando confirmados pela fonte.
+- Preço deve privilegiar o total da estadia para datas e hóspedes exatos, com taxas obrigatórias e condições conhecidas. Não comparar total de uma propriedade com diária de outra.
+- Manter prioridade de pesquisa, estado de validação, elegibilidade, seleção e reserva como dimensões independentes.
+- Separar links para “Site oficial” e “Reservas oficiais”. Plataformas de terceiros devem ser identificadas pelo nome ou como canal de terceiros, nunca apresentadas como página oficial da propriedade.
+- O card deve facilitar leitura rápida sem apagar compromissos, limitações, divergências ou pendências relevantes.
+
