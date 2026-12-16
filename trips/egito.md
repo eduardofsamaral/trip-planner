@@ -925,7 +925,7 @@ pavilhões, colunatas, relevos e paisagem da ilha.
 <p><strong>Época:</strong> outubro–março; manhã ou fim da tarde.</p>
 {% endcapture %}
 {% capture attraction_8_detail_3 %}
-<p>Confirmar ingresso e perguntar separadamente pelo barco. Consultar a tabela oficial vigente e confirmar o perfil de visitante e as inclusões antes da viagem.</p>
+<p>A tabela ministerial consultada em 16/12/2026 publica <strong>EGP 550</strong> para adulto estrangeiro. Confirmar a tarifa e as inclusões; o barco até a ilha é um serviço separado e deve ser cotado no embarcadouro.</p>
 {% endcapture %}
 {% capture attraction_8_detail_4 %}
 <p>A visita depende de barco e inclui embarcadouro, escadas e piso irregular. Confirmar preço da travessia, tempo de espera e ponto de retorno antes de embarcar; levar água e proteção solar, especialmente nas horas de maior exposição.</p>
@@ -1119,7 +1119,7 @@ fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
 <p><strong>Formato de referência:</strong> excursão compartilhada organizada de um dia desde Aswan, com saída cedo e retorno no mesmo dia. A pernoite terrestre é alternativa opcional, não aprovada; voo no mesmo dia é apenas alternativa sujeita à operação.</p>
 {% endcapture %}
 {% capture attraction_9_detail_3 %}
-<p>Não utilizar a antiga referência de EGP 822 sem validação oficial. Consultar a tabela oficial vigente e confirmar o perfil de visitante e as inclusões antes da viagem.</p>
+<p>A tabela ministerial consultada em 16/12/2026 publica <strong>EGP 750</strong> para adulto estrangeiro. Confirmar no portal de ingressos se o valor permanece vigente e se cobre os dois templos; transporte e serviços do operador são cobrados à parte.</p>
 {% endcapture %}
 {% capture attraction_9_detail_4 %}
 <p>A excursão rodoviária desde Aswan é longa, com saída muito cedo e várias horas de estrada em cada sentido. Levar água, proteção solar e itens pessoais necessários para um dia extenso; confirmar conforto do veículo, paradas, alimentação, checkpoints e retorno. Não programar outra atração exigente no mesmo dia.</p>
@@ -1245,7 +1245,7 @@ avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições.
 <p><strong>Época:</strong> outubro–março, início da manhã; tardes de abril a setembro são menos favoráveis.</p>
 {% endcapture %}
 {% capture attraction_5_detail_3 %}
-<p>EGP 600 é valor antigo e não deve ser tratado como tarifa vigente. Consultar a tabela oficial vigente e confirmar o perfil de visitante e as inclusões antes da viagem.</p>
+<p>A tabela ministerial consultada em 16/12/2026 publica <strong>EGP 600</strong> para adulto estrangeiro. Confirmar valor e condições na plataforma oficial antes da visita.</p>
 {% endcapture %}
 {% capture attraction_5_detail_4 %}
 <p>O complexo exige caminhada extensa em área aberta e piso irregular. Priorizar a manhã, levar água, chapéu e proteção solar; reservar pausas e não concentrar a visita nas horas mais quentes.</p>
@@ -1313,7 +1313,7 @@ pátios, colunatas, relevos e iluminação noturna, quando disponível.
 <p><strong>Operação:</strong> consultar horário do dia, última entrada e disponibilidade noturna antes de organizar jantar ou transporte.</p>
 {% endcapture %}
 {% capture attraction_6_detail_3 %}
-<p>EGP 500 é valor antigo e não deve ser tratado como tarifa vigente. Consultar a tabela oficial vigente e confirmar o perfil de visitante e as inclusões antes da viagem.</p>
+<p>A tabela ministerial consultada em 16/12/2026 publica <strong>EGP 500</strong> para adulto estrangeiro. Confirmar valor e condições na plataforma oficial antes da visita.</p>
 {% endcapture %}
 {% capture attraction_6_detail_4 %}
 <p>O percurso é predominantemente a pé por pátios e colunatas. Considerar calor e exposição solar; uma visita no fim da tarde pode ser agradável, mas a iluminação noturna e os horários precisam ser confirmados.</p>
@@ -1377,7 +1377,7 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 <p><strong>Época:</strong> outubro–março, saída cedo; abril avançado e verão são menos confortáveis.</p>
 {% endcapture %}
 {% capture attraction_7_detail_3 %}
-<p>Valores anteriores de EGP 750 e EGP 440 precisam de reconfirmação; tumbas especiais podem ser adicionais. Consultar a tabela oficial vigente e confirmar o perfil de visitante e as inclusões antes da viagem.</p>
+<p>A tabela ministerial consultada em 16/12/2026 publica <strong>EGP 750 para o Vale dos Reis</strong> e <strong>EGP 440 para o Templo de Hatshepsut</strong>, por adulto estrangeiro. Tumbas especiais podem ser cobradas à parte; confirmar as inclusões e a disponibilidade no dia.</p>
 {% endcapture %}
 {% capture attraction_7_detail_4 %}
 <p>O conjunto envolve terreno irregular, rampas, escadas e exposição solar. Começar cedo, levar água e proteção solar e respeitar regras de conservação, lotação e fotografia nas tumbas. A escolha de tumbas abertas pode variar no dia.</p>
@@ -1693,18 +1693,18 @@ Antes de classificar qualquer propriedade como recomendada, registrar para a mes
 | Museu Nacional da Civilização Egípcia (NMEC) | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | Referência oficial; Galeria das Múmias Reais |
 | Cidadela de Saladino | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | Tarifa estrangeiro publicada; horário de inverno 8h–17h |
 | Saqqara — bilhete all-inclusive | <strong>EGP 1.400</strong><span class="ticket-status ticket-status--published">Publicado</span> | Inclui complexo de Djoser, tumbas listadas e Museu Imhotep; 8h–16h |
-| Karnak | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Não manter EGP 600 como tarifa atual sem validação |
-| Templo de Luxor | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Não manter EGP 500 como tarifa atual sem validação |
-| Vale dos Reis | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Bilhete padrão e tumbas especiais podem ser cobrados separadamente |
-| Templo de Hatshepsut | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Margem oeste de Luxor |
-| Templo de Philae | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Barco da marina pode ser custo separado |
-| Abu Simbel | <span class="ticket-status ticket-status--pending">A reconfirmar</span> | Confirmar tarifa e se o bilhete cobre os dois templos |
+| Karnak | <strong>EGP 600</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro; confirmar na plataforma oficial |
+| Templo de Luxor | <strong>EGP 500</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro; confirmar na plataforma oficial |
+| Vale dos Reis | <strong>EGP 750</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro; tumbas especiais podem ser adicionais |
+| Templo de Hatshepsut | <strong>EGP 440</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro; margem oeste de Luxor |
+| Templo de Philae | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro; barco até a ilha é custo separado |
+| Abu Simbel | <strong>EGP 750</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro; confirmar se cobre os dois templos |
 
 </div>
 
 <aside class="ticket-reference__warning" aria-label="Aviso sobre o orçamento de ingressos">
   <p class="ticket-reference__warning-title">Cesta de ingressos — precisa de recálculo</p>
-  <p>Não manter o total anterior de EGP 7.342 por adulto como confirmado: a tabela oficial consultada traz Saqqara all-inclusive por EGP 1.400 (não EGP 600), e tarifas de Luxor/Aswan precisam ser reconferidas. Fechar a cesta somente quando todos os valores estrangeiros da mesma versão da tabela estiverem verificados.</p>
+  <p>Não manter o total anterior de EGP 7.342 por adulto como confirmado. A tabela ministerial consultada em 16/12/2026 publica valores para Gizé, Quéops, GEM, NMEC, Cidadela, Saqqara, Karnak, Templo de Luxor, Vale dos Reis, Hatshepsut, Philae e Abu Simbel. Recalcular a cesta em uma rodada única, verificando se todos os valores pertencem à mesma versão tarifária e se as inclusões são comparáveis.</p>
   <p class="ticket-reference__warning-note">Não inclui guias, barco de Philae, transporte, taxas de operador ou extras de tumbas.</p>
 </aside>
 
@@ -2173,7 +2173,7 @@ Guardar os números offline e nos telefones dos dois viajantes. Em emergência, 
 - [Ministério egípcio — tabela oficial de ingressos (PDF)](https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf)
 - [Egymonuments.com — plataforma de venda de ingressos associada ao Ministério](https://egymonuments.com/)
 - [Grande Museu Egípcio — ingressos](https://tickets.gem.eg/)
-- [Tabela oficial de ingressos do Ministério do Turismo e Antiguidades](https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf): valores e horários publicados para sítios arqueológicos; confirmar novamente perto da visita.
+- [Tabela oficial de ingressos do Ministério do Turismo e Antiguidades](https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf): valores e horários publicados para sítios arqueológicos, consultados em 16/12/2026; reconfirmar tarifas e inclusões antes da visita.
 - [Ingressos oficiais do Grande Museu Egípcio](https://tickets.gem.eg/) e [notícia sobre reajuste em 01/11/2026](https://english.ahram.org.eg/NewsContent/1/1238/581222/Egypt/Tourism/-GEM-to-raise-ticket-prices-by-EGP--for-Egyptians%2C.aspx).
 
 #### Segurança, saúde e informações oficiais
@@ -2194,7 +2194,7 @@ Guardar os números offline e nos telefones dos dois viajantes. Em emergência, 
 - [Egyptian National Railways — reserva online](https://obs.enr.gov.eg/o-city/obs/enr/railway/en/home): a página consultada informa que a reserva online é exclusiva para cidadãos egípcios e que a reserva para outras nacionalidades está em desenvolvimento; confirmar canal alternativo para brasileiros antes de planejar o trem.
 
 #### Clima, calendário e referências complementares
-- **Fontes verificadas nesta revisão (15/12/2026):**
+- **Fontes verificadas nesta revisão (16/12/2026):**
   - [EgyptTravel — normais climáticas mensais para Cairo, Luxor e Aswan](https://egypttravel.com/weather/): médias históricas WMO/EMA, não previsão diária.
   - [EgyptTravel — Ramadã 2027 no Egito](https://egypttravel.com/ramadan), [The Egypt Guides — datas esperadas e funcionamento](https://www.theegyptguides.com/events/ramadan-2027/) e [EgyBI — datas alternativas e horários de sítios](https://egybi.com/ramadan-egypt.html): as projeções divergem em até um dia; datas oficiais dependem da observação lunar e do anúncio egípcio.
 - [Abou Tarek — endereço e perfil do estabelecimento](https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304) e [história da casa e do koshari](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/).
@@ -2240,6 +2240,7 @@ Pendências e decisões: a consolidar. Sugestões e alternativas não constituem
 
 ### 20. Histórico de alterações e link de retorno ao Atlas mestre
 
+- **16/12/2026 — atualização da auditoria de ingressos:** substituídas as pendências de tarifa de Karnak, Templo de Luxor, Vale dos Reis, Hatshepsut, Philae e Abu Simbel pelos valores publicados na tabela ministerial consultada nesta data; corrigida a referência de Abu Simbel para EGP 750; mantida a necessidade de reconfirmar tarifa, inclusões e custos acessórios antes da visita. Orçamento total e roteiro preservados.
 - **15/12/2026 — correção da pesquisa de hospedagem:** refeita a comparação territorial de Cairo/Gizé, Aswan e Luxor; Downtown/Qasr el-Nil passou a ser a região principal do Cairo, Zamalek alternativa de conforto e Garden City alternativa condicional; Aswan foi delimitada ao centro/Corniche caminhável do souk e estação; Luxor ao centro da margem leste entre Templo, souk e estação. Atualizada a pesquisa de propriedades com referências concretas, endereços/regiões, avaliações localizadas e pendências. Nenhuma hospedagem selecionada ou reservada; foram localizadas cotações preliminares para as datas de referência em todas as bases; ainda não há validação de unidades com banheiro privativo, impostos/taxas finais e disponibilidade simultânea. O teto de US$ 200/noite e o orçamento global não foram alterados.
 
 #### Histórico de alterações
