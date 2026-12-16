@@ -1016,3 +1016,10 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 - `meal-time.svg` identifica o momento/tipo de refeição, com relógio circular e talheres integrados.
 - `clock.svg` permanece exclusivo para funcionamento; `utensils.svg` identifica perfil/especialidade culinária.
 - Aplicado aos chips de momento/experiência de consumo do Egito, mantendo o layout próprio do `food-card`.
+
+### 5.42 — 16/12/2026: tabelas de evidências em disclosures HTML
+
+- Inventários extensos de hospedagem dentro de `details` devem usar tabela HTML explícita (`table`, `thead`, `tbody`, `tr`, `th`, `td`); não depender de tabela Markdown dentro de HTML bruto, pois ela pode ser exibida como texto corrido.
+- Envolver a tabela em contêiner com rolagem horizontal acessível, largura mínima controlada, cabeçalho visualmente distinto, células alinhadas no topo e links legíveis.
+- Não repetir um título imediatamente antes do disclosure quando o próprio `summary` já identifica o inventário.
+- Preservar todas as linhas, evidências, links, fontes e pendências durante a conversão de apresentação.
