@@ -97,3 +97,15 @@ class ComparisonCardVisualTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+    def test_shared_indicator_component_is_used_by_all_card_types(self):
+        shared = (ROOT / "_includes" / "trip" / "indicator.html").read_text(encoding="utf-8")
+        for token in ("atlas-indicator__label", "atlas-indicator__value", "atlas-indicator__note", "atlas-indicator__icon"):
+            self.assertIn(token, shared)
+        for path in ("experience-card.html", "food-card.html", "restaurant-card.html", "stay-card.html"):
+            content = (ROOT / "_includes" / "trip" / path).read_text(encoding="utf-8")
+            self.assertIn("include trip/indicator.html", content)
+        self.assertRegex(SCSS, r"\.atlas-indicator\s*\{[^}]*background:\s*var\(--atlas-card\)")
+        self.assertRegex(SCSS, r"\.atlas-indicator__icon\s*\{[^}]*grid-column:\s*2")
+        self.assertRegex(SCSS, r"\.atlas-indicator__note\s*\{[^}]*grid-column:\s*1")
