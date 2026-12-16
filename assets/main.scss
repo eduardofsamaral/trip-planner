@@ -914,6 +914,8 @@ img { border-radius: 12px; }
 .restaurant-card--compact .restaurant-card__contact,
 .restaurant-card--compact .restaurant-card__sources { margin-top: .65rem; padding: .8rem .9rem; border: 1px solid var(--atlas-line); border-radius: 11px; background: var(--atlas-soft); font-size: .82rem; line-height: 1.55; }
 .restaurant-card--compact .restaurant-card__section-title { margin: 0 0 .45rem; padding-bottom: .38rem; border-bottom: 1px solid var(--atlas-line); color: var(--atlas-muted); font-size: var(--atlas-font-size-xs); font-weight: 800; letter-spacing: .065em; line-height: 1.35; text-transform: uppercase; }
+.restaurant-card--compact .restaurant-card__detail-title strong,
+.restaurant-card--compact .restaurant-card__section-title strong { color: var(--atlas-muted); }
 .restaurant-card--compact .restaurant-card__contact p,
 .restaurant-card--compact .restaurant-card__sources p { margin: .35rem 0; }
 .restaurant-card--compact .restaurant-card__contact p:first-of-type,
