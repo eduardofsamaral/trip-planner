@@ -1209,7 +1209,7 @@ São mais lógicos como paradas de passagem no deslocamento Aswan–Luxor ou em 
 ##### Margem leste
 
 {% capture attraction_5_caption %}
-Foto: Yassmin Anwar, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:The_Great_Hypostyle_Hall_-_Karnak_Temple.jpg">origem e licença</a>.
+Foto: Yassmin Anwar, Wikimedia Commons — <a href="https://commons.wikimedia.org/wiki/File:The_Great_Hypostyle_Hall_-_Karnak_Temple.jpg">origem</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
 {% endcapture %}
 {% capture attraction_5_intro %}
 Karnak foi grande centro de culto de Amon e recebeu ampliações sucessivas ao longo de muitos séculos. É um conjunto de recintos, eixos processionais, obeliscos e espaços cerimoniais, não um templo isolado.
@@ -1242,7 +1242,7 @@ avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições.
   title="Karnak"
   priority="must-see"
   image="https://commons.wikimedia.org/wiki/Special:FilePath/The_Great_Hypostyle_Hall_-_Karnak_Temple.jpg?width=1600"
-  image_alt="Templo de Karnak"
+  image_alt="Colunas monumentais do salão hipostilo do Templo de Karnak"
   image_caption=attraction_5_caption
   intro=attraction_5_intro
   essential=attraction_5_essential
