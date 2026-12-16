@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.4  
+**Versão:** 3.5  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -242,6 +242,15 @@ Usar o mesmo include com `type="restaurant"`. Esta variante é um componente pr�
 - **Fontes e canais:** distinguir site oficial, menu oficial, reservas oficiais e plataformas de terceiros. Um link não significa disponibilidade ou reserva efetuada.
 - **Responsividade:** em telas estreitas, empilhar imagem e descrição; reduzir colunas de indicadores para duas e depois uma, sem rolagem horizontal. Manter o crédito abaixo da composição e alinhado à esquerda.
 
+### 10.2.4 Disclosure de restaurantes com subseções estruturadas
+
+- O toggle “Menu e informações práticas” deve compartilhar a mesma estrutura visual e interação de “Ingredientes, experiência e onde encontrar”: linha divisória, resumo textual simples, sinal +/− e conteúdo interno com espaçamento consistente.
+- O conteúdo deve usar o mesmo grid de subseções dos pratos: dois blocos responsivos com título em caixa alta, linha inferior e corpo Markdown. Exemplos: “Oferta e menu”, “Horários, preços e pagamento”.
+- Endereço/contato e fontes ficam em blocos próprios abaixo da grade, sem serem comprimidos no mesmo parágrafo das subseções.
+- Não repetir “Menu e informações práticas” como título interno. O summary nomeia o conjunto; os títulos dos blocos nomeiam cada assunto.
+- Separar cada assunto em parágrafos Markdown reais; não condensar todo o conteúdo num único parâmetro/linha.
+- O include de restaurante deve reutilizar as classes compartilhadas `food-card__more`, `food-card__more-content` e `food-card__details`, evitando um segundo componente visual de disclosure.
+
 ### 10.2.3 Formatação interna dos detalhes de restaurantes
 
 - O conteúdo expandido deve ser organizado em subseções distintas (oferta/menu, horários, preços, endereço/contato e condições), sem repetir no primeiro subtítulo o mesmo texto do resumo do toggle.
@@ -326,3 +335,5 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 - **3.3 — 16/12/2026:** indicadores de restaurantes passam a seguir o modelo das atrações, garantindo densidade informativa também em fichas sem imagem; o toggle permanece no padrão textual compartilhado com os pratos.
 
 - **3.4 — 16/12/2026:** detalhamento interno dos restaurantes passa a usar subseções, parágrafos curtos, links contextuais e hierarquia tipográfica preservada.
+
+- **3.5 — 16/12/2026:** disclosure dos restaurantes passa a reutilizar o padrão estrutural dos pratos, com grade de subseções, conteúdo Markdown separado e bloco próprio de contato/fontes.
