@@ -475,7 +475,7 @@ observar como as três pirâmides, os templos e a Esfinge formam um mesmo territ
 <p>Tratar Gizé como um bloco próprio de meio dia prolongado. O Grande Museu Egípcio fica próximo e pode ser combinado no mesmo dia apenas se a visita ao planalto terminar sem atrasos e houver energia para mais algumas horas de museu; para uma experiência menos corrida, reservar o GEM em outro período. O trânsito entre hospedagem, sítio e museu deve entrar no cálculo.</p>
 {% endcapture %}
 {% capture attraction_1_detail_6 %}
-<p>O portal oficial do Ministério publica <strong>08h–16h, diariamente</strong>. A tabela oficial de ingressos consultada também registra <strong>07h–17h</strong>, portanto há divergência entre duas páginas oficiais. Para planejamento conservador, considerar a janela menor (08h–16h) e reconfirmar no portal de ingressos antes da visita. <strong>Última entrada:</strong> não informada de forma inequívoca na página oficial. <a href="https://egymonuments.gov.eg/archaeological-sites/giza-plateau/">Ministério — Planalto de Gizé</a> · <a href="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf">Tabela oficial de ingressos e horários (PDF)</a>.</p>
+<p>O Ministério do Turismo e Antiguidades informa <strong>07h–17h, diariamente</strong>, horário também indicado na tabela oficial de ingressos. A última entrada não é informada separadamente de forma inequívoca; não planejar a chegada perto do fechamento. Reconfirmar o horário e eventuais regras de acesso antes da visita. <a href="https://egymonuments.gov.eg/archaeological-sites/giza-plateau/">Ministério — Planalto de Gizé</a> · <a href="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf">Tabela oficial de ingressos e horários (PDF)</a>.</p>
 {% endcapture %}
 {% include trip/experience-card.html
   heading_level="6"
@@ -504,8 +504,8 @@ observar como as três pirâmides, os templos e a Esfinge formam um mesmo territ
   stat4_note="Adulto estrangeiro; acesso geral ao planalto. Quéops: + EGP 1.000 (opcional)"
   stat5_label="Funcionamento"
   stat5_icon="/assets/icons/clock.svg"
-  stat5_value="Diariamente · 08h–16h*"
-  stat5_note="*Divergência oficial; última entrada não informada"
+  stat5_value="Diariamente · 07h–17h"
+  stat5_note="Última entrada não informada separadamente"
   detail1_title="O que observar"
   detail1_content=attraction_1_detail_1
   detail2_title="Percurso e experiências"
@@ -547,7 +547,7 @@ galerias principais, escadaria monumental, objetos de Tutancâmon conforme a con
 <p>O GEM pode ser combinado com o Planalto de Gizé pela proximidade, mas a combinação transforma o dia em uma jornada longa. Para preservar tempo e atenção nas galerias, manter as visitas separadas é a alternativa mais confortável; combinar no mesmo dia somente se o ritmo no planalto e o trânsito permitirem.</p>
 {% endcapture %}
 {% capture attraction_2_detail_6 %}
-<p><strong>Complexo:</strong> 08h30–19h aos domingos, segundas, terças, quintas e sextas; 08h30–22h às quartas e sábados. <strong>Galerias:</strong> 09h–18h nos mesmos cinco dias; 09h–21h às quartas e sábados. <strong>Última entrada nas galerias:</strong> uma hora antes do fechamento (17h ou 20h, conforme o dia). Horários locais do Cairo. Conferir a data e o horário selecionado na bilheteria oficial. <a href="https://gem.eg/en/visit/plan-your-visit/opening-hours/">GEM — horários oficiais</a> · <a href="https://tickets.gem.eg/">Bilheteria oficial</a>.</p>
+<p><strong>Complexo:</strong> 08h30–19h aos domingos, segundas, terças, quintas e sextas; 08h30–22h às quartas e sábados. <strong>Galerias:</strong> 09h–18h nos mesmos cinco dias; 09h–21h às quartas e sábados. <strong>Última entrada nas galerias:</strong> uma hora antes do fechamento (17h ou 20h, conforme o dia). Horários locais do Cairo. Conferir a data e o horário selecionado na bilheteria oficial. <a href="https://tickets.gem.eg/">Bilheteria oficial do GEM — horários e compra</a>.</p>
 {% endcapture %}
 {% include trip/experience-card.html
   heading_level="6"
@@ -1444,7 +1444,7 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
   <p><strong>Fontes oficiais</strong></p>
   <ul>
     <li><a href="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf">Ministério do Turismo e Antiguidades do Egito — tabela oficial de ingressos</a></li>
-    <li><a href="https://egymonuments.com/">Egymonuments — portal oficial de venda</a></li>
+    <li><a href="https://egymonuments.com/">Egymonuments.com — plataforma de venda de ingressos associada ao Ministério</a></li>
     <li><a href="https://tickets.gem.eg/">Grande Museu Egípcio — bilheteria oficial</a></li>
   </ul>
 </div>
@@ -1696,7 +1696,7 @@ Antes de classificar qualquer propriedade como recomendada, registrar para a mes
   <p><strong>Fontes oficiais</strong></p>
   <ul>
     <li><a href="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf">Ministério do Turismo e Antiguidades do Egito — tabela oficial de ingressos</a></li>
-    <li><a href="https://egymonuments.com/">Egymonuments — portal oficial de venda</a></li>
+    <li><a href="https://egymonuments.com/">Egymonuments.com — plataforma de venda de ingressos associada ao Ministério</a></li>
     <li><a href="https://tickets.gem.eg/">Grande Museu Egípcio — bilheteria oficial</a></li>
   </ul>
 </div>
@@ -2153,7 +2153,7 @@ Guardar os números offline e nos telefones dos dois viajantes. Em emergência, 
 - [Egito — portal oficial de e-Visa](https://visa2egypt.gov.eg/)
 - [FAQ oficial do e-Visa egípcio](https://www.visa2egypt.gov.eg/eVisa/FAQ): elegibilidade de brasileiros, taxas de US$30/US$65 e validade mínima de passaporte de seis meses; reconfirmar antes da viagem.
 - [Ministério egípcio — tabela oficial de ingressos (PDF)](https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf)
-- [Venda oficial de ingressos de monumentos](https://egymonuments.com/)
+- [Egymonuments.com — plataforma de venda de ingressos associada ao Ministério](https://egymonuments.com/)
 - [Grande Museu Egípcio — ingressos](https://tickets.gem.eg/)
 - [Tabela oficial de ingressos do Ministério do Turismo e Antiguidades](https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf): valores e horários publicados para sítios arqueológicos; confirmar novamente perto da visita.
 - [Ingressos oficiais do Grande Museu Egípcio](https://tickets.gem.eg/) e [notícia sobre reajuste em 01/11/2026](https://english.ahram.org.eg/NewsContent/1/1238/581222/Egypt/Tourism/-GEM-to-raise-ticket-prices-by-EGP--for-Egyptians%2C.aspx).
