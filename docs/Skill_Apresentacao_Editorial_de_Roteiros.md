@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.9
+**Versão:** 5.10
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -456,7 +456,7 @@ Bairros e hospedagens são decisões relacionadas, mas pertencem a níveis difer
 | Card gastronômico | `_includes/trip/food-card.html` | Preservar como família especializada; revisar escaping, links e conteúdo rico na etapa de gastronomia |
 | Linha do tempo | `_includes/trip/daily-timeline.html` | Manter como componente de coleção; não duplicar calendário em outra marcação |
 | Mapa | `_includes/trip/map.html` | Manter como componente espacial; avaliar posição e redundância no ciclo de mapas |
-| Hospedagem | Conteúdo já integrado ao roteiro, ainda sem família de card dedicada identificada neste inventário | Avaliar card especializado somente após mapear campos reais da Skill de Hospedagem v1.4 |
+| Regiões e bairros | `_includes/trip/region-card.html` | Usar para recomendação territorial e alternativas, com acesso, conveniência e compromissos; não confundir região com propriedade |\n| Hospedagem | `_includes/trip/stay-card.html` | Manter família especializada com prioridade editorial separada do estado de validação; não equivale a seleção ou reserva |
 | Visto e preparação | Conteúdo atualmente organizado no roteiro, sem componente específico identificado | Avaliar bloco informativo de visto e componentes menores para documentos/alertas, sem criar um card universal |
 | Fontes | Apresentadas em estruturas locais e seção de fontes do roteiro | Avaliar padrão de referência contextual e eventual include de fontes quando houver repetição estrutural comprovada |
 
@@ -697,3 +697,6 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 
 
 - **5.9 — 15/12/2026:** transporte local consolidado dentro de cada cidade-base e removido da seção transversal de Transportes. A subseção local passa a ser condicional: omitir integralmente quando não houver orientação operacional relevante; manter no transversal apenas deslocamentos internacionais/intermunicipais, conexões e excursões especiais.
+
+
+- **5.10 — 15/12/2026:** definido padrão editorial próprio para bairros/regiões e hospedagens: card territorial com recomendação principal e alternativas; card de propriedade com prioridade editorial independente do estado de validação; iconografia funcional sempre acompanhada de rótulos; aplicado como piloto no Egito.
