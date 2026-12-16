@@ -12,7 +12,7 @@
           {% if day.night %}
             <span class="trip-timeline__night"><span aria-hidden="true">☾</span> {{ day.overnight | default: day.base | escape }} · {{ day.night | escape }}</span>
           {% else %}
-            <span class="trip-timeline__day-label">Dia {{ day.day }}</span>
+            <span class="trip-timeline__day-label">{% if day.date %}{{ day.date | slice: 0, 5 | escape }}{% else %}Dia {{ day.day }}{% endif %}</span>
           {% endif %}
         </header>
         <p class="trip-timeline__summary">{{ day.summary | escape }}</p>
