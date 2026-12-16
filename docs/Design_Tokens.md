@@ -159,5 +159,7 @@ A biblioteca é aplicada aos três componentes editoriais do piloto sem unificar
 
 ---
 
-- **1.0 — 16/12/2026:** catálogo inicial de tokens semânticos e governança; prova de conceito com pratos e restaurantes.\n- **1.1 — 16/12/2026:** catálogo da biblioteca local de ícones SVG, vocabulário semântico e regras de acessibilidade; sem dependências externas.
-- **1.2 — 16/12/2026:** aplicação semântica dos ícones aos componentes de atrações, pratos e restaurantes no piloto Egito, preservando os contratos e layouts independentes.\n- **1.3 — 16/12/2026:** consolidação dos tokens tipográficos e da biblioteca SVG: famílias e entrelinha centralizadas, desenho/cor/traço uniformizados e remoção de três arquivos sem uso que duplicavam significados existentes.
+- **1.0 — 16/12/2026:** catálogo inicial de tokens semânticos e governança; prova de conceito com pratos e restaurantes.
+- **1.1 — 16/12/2026:** catálogo da biblioteca local de ícones SVG, vocabulário semântico e regras de acessibilidade; sem dependências externas.
+- **1.2 — 16/12/2026:** aplicação semântica dos ícones aos componentes de atrações, pratos e restaurantes no piloto Egito, preservando os contratos e layouts independentes.
+- **1.3 — 16/12/2026:** consolidação dos tokens tipográficos e da biblioteca SVG: famílias e entrelinha centralizadas, desenho/cor/traço uniformizados e remoção de três arquivos sem uso que duplicavam significados existentes.
