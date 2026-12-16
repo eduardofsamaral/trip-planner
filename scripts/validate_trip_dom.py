@@ -294,6 +294,45 @@ def validate(path):
             raise ValueError("region-card: esperado exatamente um título H6")
 
 
+    # Cards de hospedagem são comparativos e devem expor um único título H5,
+    # ícone decorativo acessível e links externos com proteção de nova aba.
+    stay_cards = [
+        node for node in descendants(content, "article")
+        if has_class(node, "stay-card")
+    ]
+    if not stay_cards:
+        raise ValueError("stay-card: nenhum card de hospedagem encontrado no roteiro-piloto")
+    for card in stay_cards:
+        titles = [
+            node for node in descendants(card)
+            if has_class(node, "stay-card__title")
+        ]
+        if len(titles) != 1 or titles[0].tag != "h5":
+            raise ValueError("stay-card: esperado exatamente um título H5 com classe stay-card__title")
+
+        icons = [
+            node for node in descendants(card)
+            if has_class(node, "stay-card__icon")
+        ]
+        if len(icons) != 1 or icons[0].attrs.get("aria-hidden") != "true":
+            raise ValueError("stay-card: ícone deve ser único e decorativo (aria-hidden=true)")
+        icon_images = descendants(icons[0], "img")
+        if len(icon_images) != 1 or icon_images[0].attrs.get("alt") != "":
+            raise ValueError("stay-card: imagem do ícone deve ter alt vazio")
+
+        terms = descendants(card, "dt")
+        definitions = descendants(card, "dd")
+        if not terms or len(terms) != len(definitions):
+            raise ValueError("stay-card: fatos devem usar pares completos de dt/dd")
+
+        for link in descendants(card, "a"):
+            if link.attrs.get("target") == "_blank":
+                rel = set(link.attrs.get("rel", "").lower().split())
+                if not {"noopener", "noreferrer"}.issubset(rel):
+                    raise ValueError("stay-card: link em nova aba precisa de rel noopener noreferrer")
+
+
+
     # Os cards de transporte ficam subordinados aos subtítulos H4 da seção.
     transport_cards = [
         node for node in descendants(content, "div")
