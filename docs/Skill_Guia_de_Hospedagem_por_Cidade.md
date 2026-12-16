@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 2.4  
+**Versão:** 2.5  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -463,7 +463,7 @@ Quando houver dados, organizar o card nesta ordem: **Nome e região → priorida
 
 
 ### Indicadores — contrato visual vigente
-Os três indicadores de hospedagem usam `trip/indicator.html` na variante `chip`: ícone à esquerda e valor visível, sem título de categoria. A categoria permanece em `aria-label` e `title`; a nota opcional aparece abaixo do valor. Fundo `--atlas-card`, borda `--atlas-line`, cápsula com raio `999px` e fonte `--atlas-font-body`. Esta regra substitui orientações anteriores.
+Os três indicadores de hospedagem usam `trip/indicator.html` na variante `chip`: ícone à esquerda e valor visível, sem título de categoria. A categoria permanece em `aria-label` e `title`; a nota opcional aparece abaixo do valor. Fundo `--atlas-card`, borda `--atlas-line`, cápsula com raio `999px`. Texto principal segue o contrato tipográfico comum: `--atlas-font-body`, `.75rem`, peso `650`, line-height `1.35` e cor `--atlas-accent-dark`. Notas auxiliares mantêm hierarquia menor e cor secundária. Esta regra substitui orientações anteriores.
 
 
 ### Apresentação de condições e pendências
@@ -485,4 +485,4 @@ Os três indicadores de hospedagem usam `trip/indicator.html` na variante `chip`
 - Implementar a severidade por `caution_level="warning"` ou `caution_level="critical"`; sem atributo ou com `neutral`, usar o painel neutro compartilhado `.atlas-caution`. O padrão do componente permanece warning para chamadas antigas, preservando compatibilidade até revisão explícita.
 - Informações que alterem elegibilidade, custo ou segurança continuam visíveis fora de `details`, independentemente da severidade. Details servem para contexto complementar, nunca para esconder pendências decisórias.
 
-**Versão:** 2.4 — 16/12/2026. Atualiza o contrato visual dos indicadores compactos, removendo títulos visíveis e preservando identificação acessível. Mantém os critérios de pesquisa territorial, seleção e fontes.
+**Versão:** 2.5 — 16/12/2026. Alinha a tipografia dos chips de hospedagem ao contrato compartilhado com restaurantes e gastronomia. Atualiza o contrato visual dos indicadores compactos, removendo títulos visíveis e preservando identificação acessível. Mantém os critérios de pesquisa territorial, seleção e fontes.
