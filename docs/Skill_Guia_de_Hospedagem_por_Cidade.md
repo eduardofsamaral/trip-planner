@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 2.0  
+**Versão:** 2.1  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -343,6 +343,9 @@ Regras:
 5. Cards devem ter altura natural, ser responsivos, acessíveis e manter conteúdo legível sem depender apenas da cor.
 6. Agrupar candidatos prioritários e alternativas/referências quando isso facilitar a decisão, mantendo a distinção entre os eixos.
 7. O card resume a comparação; não substitui a análise territorial, a fonte, as pendências ou a reconciliação orçamentária.
+8. Quando houver tarifas observadas para blocos separados (por exemplo, estadia inicial e noite final), identificar cada período, número de noites e valor separadamente. Não somar os blocos nem sugerir estadia contínua; declarar que são cotações independentes e validar a unidade de cada uma.
+9. Se a síntese visual destacar apenas parte do inventário, declarar o critério de inclusão e explicar por que os demais imóveis permanecem somente como comparadores ou evidências de tabela.
+10. Em tabelas de evidências, reduzir repetições por meio de uma nota comum para pendências compartilhadas; manter em cada linha os dados específicos, o link direto e a principal validação pendente.
 
 ## 10. Shortlist e recomendação final
 
@@ -440,3 +443,5 @@ Para disponibilidade, usar exclusivamente os estados da seção 7.1; para preço
 - **1.9 — 15/12/2026:** criado protocolo de cotação rastreável, com registro de consulta, datas, ocupação, unidade, privacidade, impostos/taxas, condições e etapa de disponibilidade; proibida extrapolação de noites parciais e soma de canais distintos como cesta reservável; formalizada matriz por cidade-base e reconciliação do teto.
 
 - **2.0 — 15/12/2026:** estabelecido padrão de apresentação comparativa para bairros e hospedagens, com o componente `trip/region-card.html`, prioridade territorial separada de validação tarifária e dois eixos independentes nos cards de propriedade (prioridade editorial e estado de validação). Iconografia funcional deve sempre acompanhar rótulos textuais.
+
+- **2.1 — 16/12/2026:** incluídas regras de rastreabilidade para tarifas de blocos separados, critério explícito de inclusão na síntese visual e redução de redundância nas tabelas sem eliminar evidências.
