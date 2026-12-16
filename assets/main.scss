@@ -1614,3 +1614,10 @@ img { border-radius: 12px; }
   .restaurant-card--compact .restaurant-card__restaurant-overview { grid-template-columns: minmax(0, 1fr); }
   .restaurant-card--compact .restaurant-card__photo { width: 100%; max-width: none; aspect-ratio: 13 / 8; }
 }
+
+/* Chips de restaurante: manter fluxo em linha após os indicadores compartilhados. */
+.restaurant-card--compact .restaurant-card__facts { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: .7rem 0 1rem; }
+@media (max-width: 680px) {
+  .restaurant-card--compact .restaurant-card__restaurant-overview { grid-template-columns: minmax(0, 1fr); }
+  .restaurant-card--compact .restaurant-card__photo { width: 100%; max-width: none; aspect-ratio: 13 / 8; }
+}
