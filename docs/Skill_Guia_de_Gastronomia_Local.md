@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 2.9  
+**Versão:** 3.1  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -230,14 +230,21 @@ A ficha deve permanecer compacta e visualmente subordinada às fichas de atraç�
 
 Usar o mesmo include com `type="restaurant"`. Esta variante é um componente próprio, não uma ficha de prato ampliada.
 
-- **Cabeçalho:** nome do estabelecimento, eyebrow com especialidade/área e estado de evidência da oferta.
-- **Estado de evidência:** usar `tag_style="evidence"` para evidência de menu, `tag_style="status"` para estado operacional ou `tag_style="priority"` apenas quando houver prioridade editorial explicitamente definida. Não misturar esses significados.
-- **Imagem e apresentação:** priorizar imagem do próprio estabelecimento; quando indisponível, usar imagem de prato apenas se a legenda deixar claro o que ela representa. A imagem não comprova oferta atual.
-- **Indicadores:** especialidade/menu, localização e, quando útil e sustentado, faixa de preço. Não criar um terceiro indicador artificial para preencher espaço.
-- **Rótulos:** na variante de restaurante, manter rótulo textual do indicador, ícone SVG à direita e valor abaixo. O rótulo visível é necessário para leitura imediata; o ícone é complementar.
-- **Detalhes:** consolidar oferta/menu e informações práticas em blocos concisos. Incluir endereço/bairro, item específico e evidência de menu, preço, horário, pagamento, reserva e acessibilidade conforme disponibilidade.
-- **Funcionamento:** pesquisar dias e horários. Se não houver confirmação confiável, apresentar “Não confirmado” ou “Não encontrado”, sem omitir o estado de incerteza nem inventar horário.
+- **Cabeçalho:** nome do estabelecimento, eyebrow com especialidade/área e etiqueta de evidência. Não confundir evidência de oferta com prioridade editorial ou estado operacional.
+- **Imagem horizontal:** usar proporção aproximada de 13:8, com área de referência de **260 × 160 px em desktop** (coluna de 220–260 px), sem ampliar a foto a ponto de competir com o nome e a descrição. A descrição fica alinhada pelo topo à direita, sem centralização vertical nem grandes áreas vazias. Em telas estreitas, a imagem ocupa a largura disponível com altura de referência de **180 px**, mantendo corte proporcional com `object-fit: cover`.
+- **Crédito:** apresentar o crédito em bloco próprio abaixo da composição de imagem e descrição, alinhado à esquerda e usando a largura disponível do card; não o limitar à largura da fotografia.
+- **Indicadores:** especialidade/menu, localização e funcionamento quando houver informação relevante. Até três indicadores, em colunas; omitir os que não tiverem dados. Não criar indicador artificial.
+- **Tratamento visual:** usar bordas neutras e discretas nos indicadores, com cor de destaque reservada à tipografia dos valores/ícones. Evitar molduras verdes saturadas ou competição visual entre os três blocos.
+- **Toggle único:** reunir detalhes de menu, preços, horários, pagamento, reservas, acessibilidade, endereço complementar e fontes em um único `<details>` inicialmente fechado, com o resumo “Menu e informações práticas”. Não criar toggles independentes para cada tópico.
+- **Alertas:** estado operacional incerto, restrições importantes e ressalvas que afetem a decisão de visitar permanecem visíveis fora do toggle, em indicador ou aviso próprio. Não esconder exclusivamente nos detalhes.
+- **Conteúdo:** preservar as distinções entre menu oficial confirmado, oferta indicada por fontes secundárias e especialidade associada. Indicar moeda, data e natureza do preço; não tratar agregadores como menu oficial.
+- **Funcionamento:** pesquisar dias e horários. Se não houver confirmação confiável, apresentar “Não confirmado”, “Horário divergente” ou “Não encontrado”, sem inventar horário.
 - **Fontes e canais:** distinguir site oficial, menu oficial, reservas oficiais e plataformas de terceiros. Um link não significa disponibilidade ou reserva efetuada.
+- **Responsividade:** em telas estreitas, empilhar imagem e descrição; reduzir colunas de indicadores para duas e depois uma, sem rolagem horizontal. Manter o crédito abaixo da composição e alinhado à esquerda.
+
+### 10.2.1 Sinalização dos toggles
+
+Todos os controles recolhíveis das fichas gastronômicas devem exibir um sinal visual consistente: **“+” quando fechado e “−” quando aberto**, alinhado à extremidade direita do resumo. O sinal deve ser decorativo (oculto de tecnologias assistivas); o texto do resumo nomeia a ação/conteúdo. Ocultar o marcador nativo do navegador para evitar duplicidade. Manter foco visível e interação nativa por teclado.
 
 ### 10.3 Indicadores, ícones e etiquetas
 
@@ -296,3 +303,5 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 ---
 
 **Uso:** informe a cidade e o país. Se desejar, acrescente restrições alimentares ou interesses gastronômicos. A Skill pode ser utilizada sem planejamento de viagem associado.
+
+- **3.1 — 16/12/2026:** padronizados os sinais “+”/“−” nos toggles de pratos e restaurantes; ambos indicam claramente os estados fechado e aberto.

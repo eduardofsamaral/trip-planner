@@ -16,22 +16,33 @@
       {% if include.image %}
         <figure class="food-card__photo">
           <img src="{{ include.image | escape }}" alt="{{ include.image_alt | default: include.title | escape }}" loading="lazy">
-          {% if include.image_caption_html %}<figcaption>{{ include.image_caption_html }}</figcaption>{% endif %}
         </figure>
       {% endif %}
       {% if include.lead %}<p class="food-card__lead">{{ include.lead | escape }}</p>{% endif %}
     </div>
+    {% if include.image_caption_html %}<div class="food-card__restaurant-credit">{{ include.image_caption_html }}</div>{% endif %}
     <div class="food-card__facts">
       {% if include.fact1_label and include.fact1_value %}<div><div class="food-card__fact-heading"><span>{{ include.fact1_label | escape }}</span>{% if include.fact1_icon %}<img src="{{ include.fact1_icon | relative_url }}" alt="" aria-hidden="true">{% endif %}</div><strong>{{ include.fact1_value | escape }}</strong></div>{% endif %}
       {% if include.fact2_label and include.fact2_value %}<div><div class="food-card__fact-heading"><span>{{ include.fact2_label | escape }}</span>{% if include.fact2_icon %}<img src="{{ include.fact2_icon | relative_url }}" alt="" aria-hidden="true">{% endif %}</div><strong>{{ include.fact2_value | escape }}</strong></div>{% endif %}
       {% if include.fact3_label and include.fact3_value %}<div><div class="food-card__fact-heading"><span>{{ include.fact3_label | escape }}</span>{% if include.fact3_icon %}<img src="{{ include.fact3_icon | relative_url }}" alt="" aria-hidden="true">{% endif %}</div><strong>{{ include.fact3_value | escape }}</strong></div>{% endif %}
     </div>
-    <div class="food-card__details">
-      {% if include.detail1_title and include.detail1_content %}<div class="food-card__detail"><p class="food-card__detail-title"><strong>{{ include.detail1_title | escape }}</strong></p>{{ include.detail1_content | markdownify }}</div>{% endif %}
-      {% if include.detail2_title and include.detail2_content %}<div class="food-card__detail"><p class="food-card__detail-title"><strong>{{ include.detail2_title | escape }}</strong></p>{{ include.detail2_content | markdownify }}</div>{% endif %}
-    </div>
-    {% if include.where_title and include.where_content %}<div class="food-card__where"><strong>{{ include.where_title | escape }}</strong>{{ include.where_content | markdownify }}</div>{% endif %}
-    {% if include.links_html %}<div class="food-card__links"><strong class="food-card__links-label">Fontes e canais</strong>{{ include.links_html }}</div>{% endif %}
+    {% if include.detail1_title or include.detail2_title or include.where_title or include.where_content or include.links_html %}
+      <details class="food-card__restaurant-more">
+        <summary>Menu e informações práticas</summary>
+        <div class="food-card__restaurant-more-content">
+          {% if include.detail1_title and include.detail1_content %}
+            {% if heading_level == 6 or heading_level == "6" %}<div class="food-card__detail"><p class="food-card__detail-title"><strong>{{ include.detail1_title | escape }}</strong></p>{{ include.detail1_content | markdownify }}</div>
+            {% else %}<section class="food-card__detail"><h6 class="food-card__detail-title">{{ include.detail1_title | escape }}</h6>{{ include.detail1_content | markdownify }}</section>{% endif %}
+          {% endif %}
+          {% if include.detail2_title and include.detail2_content %}
+            {% if heading_level == 6 or heading_level == "6" %}<div class="food-card__detail"><p class="food-card__detail-title"><strong>{{ include.detail2_title | escape }}</strong></p>{{ include.detail2_content | markdownify }}</div>
+            {% else %}<section class="food-card__detail"><h6 class="food-card__detail-title">{{ include.detail2_title | escape }}</h6>{{ include.detail2_content | markdownify }}</section>{% endif %}
+          {% endif %}
+          {% if include.where_title and include.where_content %}<div class="food-card__where"><strong>{{ include.where_title | escape }}</strong>{{ include.where_content | markdownify }}</div>{% endif %}
+          {% if include.links_html %}<div class="food-card__links"><strong class="food-card__links-label">Fontes e canais</strong>{{ include.links_html }}</div>{% endif %}
+        </div>
+      </details>
+    {% endif %}
     {% if include.caution %}<p class="food-card__caution"><strong>{{ include.caution_label | default: "Atenção" | escape }}:</strong> {{ include.caution | escape }}</p>{% endif %}
   {% else %}
     <div class="food-card__dish-row">
