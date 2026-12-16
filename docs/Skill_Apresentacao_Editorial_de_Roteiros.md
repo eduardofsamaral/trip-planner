@@ -473,6 +473,10 @@ Bairros e hospedagens são decisões relacionadas, mas pertencem a níveis difer
 - Separar dois eixos independentes: **prioridade editorial** (prioridade de pesquisa, alternativa, referência de mercado, não elegível) e **estado de validação** (cotação observada, unidade por validar, pendente, elegível, não selecionada, reservada).
 - A prioridade editorial não confirma elegibilidade, seleção ou reserva. “Reservada” só pode aparecer após confirmação expressa de reserva efetiva.
 - Cada card apresenta nome, região/micro-localização, adequação ao roteiro, preço e datas, quarto/privacidade, condições/pendências e fonte direta.
+- Aplicar obrigatoriamente três critérios de leitura: **(1)** dados essenciais de comparação sempre visíveis; **(2)** explicações extensas em disclosure nativo `<details>/<summary>`, inicialmente fechado; **(3)** alertas, restrições, riscos e condições importantes sempre visíveis, fora do disclosure.
+- Em `region-card`, manter visíveis nome/classificação, acesso/posição, conveniência e limites/cuidados; reservar `details` para contexto complementar. O campo `tradeoff` é sempre exibido como ressalva, nunca recolhido.
+- Em `stay-card`, manter visíveis nome/micro-localização, prioridade e estado de validação, avaliação quando disponível, adequação resumida, preço/datas e quarto/privacidade. O campo `conditions` permanece sempre visível como alerta/pendência; usar `details` apenas para contexto adicional que não seja necessário à decisão imediata.
+- O disclosure deve usar semântica nativa, funcionar por teclado, ter foco visível e não depender de JavaScript. Ausência de `details` não deve gerar controle vazio.
 - O card prioritário pode receber destaque discreto; alternativas e referências não devem parecer aprovadas. Não usar cores como único meio de comunicar os estados.
 - Agrupar a leitura em candidatos prioritários e alternativas/referências quando isso reduzir ambiguidade. Não criar cards para preencher quantidade.
 - Não repetir o mesmo catálogo em cards e tabelas extensas sem função complementar. Quando a tabela for inventário de evidências, identificá-la como triagem e manter nos cards apenas propriedades com ação concreta (cotação prioritária ou referência de mercado). Explicitar por que comparadores mantidos somente na tabela não aparecem na síntese visual.
@@ -898,6 +902,11 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 - Não utilizar relógio combinado com talheres: a composição pode ser interpretada como cronômetro ou utensílio, e não comunica claramente o momento de consumo.
 - Reservar `utensils.svg` para especialidade culinária/alimentação.
 - Não confundir momento de consumo com horário de funcionamento do estabelecimento; esses indicadores devem ter rótulos e ícones próprios.
+
+### 5.29 — 16/12/2026: leitura progressiva dos cards de bairros e hospedagem
+
+- Aplicados os três critérios de comparação: dados essenciais sempre visíveis; explicações extensas em disclosure nativo recolhível; alertas, restrições e condições importantes sempre visíveis.
+- `region-card` mantém acesso, conveniência e trade-offs na leitura principal; `stay-card` mantém preço/datas, quarto/privacidade, estado e pendências expostos. Detalhes adicionais são opcionais e não escondem ressalvas.
 
 ### 5.28 — 16/12/2026: convenção cromática dos títulos de subseção
 
