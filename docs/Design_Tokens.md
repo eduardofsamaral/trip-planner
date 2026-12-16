@@ -45,7 +45,7 @@ permalink: /metodo/design-tokens/
 | `--atlas-line-height-tight` | Entrelinha de títulos |
 | `--atlas-line-height-body` (`1.68`) | Entrelinha de leitura |
 
-Famílias tipográficas: `--atlas-font-body` concentra a pilha sem serifa do sistema; `--atlas-font-display` concentra Georgia/Times para títulos editoriais. Os consumidores devem usar os tokens, não repetir as pilhas diretamente.
+Famílias tipográficas: `--atlas-font-body` concentra a pilha sem serifa do sistema; `--atlas-font-display` concentra Georgia/Times para títulos editoriais. Os consumidores devem usar os tokens, não repetir as pilhas diretamente. A distinção é intencional: fichas editoriais de atrações, pratos e restaurantes usam a serifada nos títulos; cards comparativos e operacionais de regiões, hospedagem e transporte mantêm a sem serifa para leitura compacta.
 
 ### Cor semântica e estados
 
@@ -149,11 +149,13 @@ A biblioteca é intencionalmente pequena e semântica. `footsteps.svg` é a repr
 
 ## 8. Aplicação piloto no Egito
 
-A biblioteca é aplicada aos três componentes editoriais do piloto sem unificar suas estruturas:
+A biblioteca é aplicada aos componentes do piloto sem unificar suas estruturas:
 
 - `experience-card`: `timer.svg` para duração; `clock.svg` para funcionamento; `sunrise.svg` para sazonalidade; `ticket.svg` para ingresso; `footsteps.svg` apenas para percurso/esforço contextual, fora da grade fixa.
 - `food-card`: `utensils.svg` para perfil culinário; `meal-time.svg` para momento de consumo; `map-pin.svg` para relação territorial.
 - `restaurant-card`: `utensils.svg` para especialidade; `map-pin.svg` para localização; `clock.svg` para funcionamento; `price-tag.svg` para faixa de preço quando houver esse campo.
+- `region-card`: `train.svg` para acesso; `shopping-bag.svg` para conveniência; `scale.svg` para compromissos e limitações territoriais.
+- `stay-card`: `bed.svg` para identificação de hospedagem.
 
 `food-card` e `restaurant-card` mantêm layouts, classes e contratos independentes. `experience-card` mantém seu destaque visual, ordem de indicadores e disclosure. Ícones sem dado correspondente (por exemplo, avaliação e reserva) não devem ser inseridos apenas para preencher a biblioteca. A migração dos demais roteiros depende de validação própria e não é automática.
 
