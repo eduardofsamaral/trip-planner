@@ -29,7 +29,6 @@
         </div>
         <div class="stay-card__labels">
           <span class="stay-card__priority">{{ priority_label }}</span>
-          <span class="stay-card__status">{{ stay.status | default: "Estado não informado" | escape }}</span>
         </div>
       </header>
       {%- if stay.rating or stay.review_count -%}<p class="stay-card__rating"><strong>{% if stay.rating %}{{ stay.rating | escape }}{% else %}Avaliação não informada{% endif %}</strong>{% if stay.review_count %}<span>{{ stay.review_count | escape }} avaliações</span>{% endif %}{% if stay.rating_source %}<span>· {{ stay.rating_source | escape }}</span>{% endif %}{% if stay.rating_date %}<span>· consulta {{ stay.rating_date | escape }}</span>{% endif %}</p>{%- endif -%}

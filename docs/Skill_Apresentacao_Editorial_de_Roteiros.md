@@ -1049,3 +1049,9 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 - O fallback de hospedagem representa o interior de um quarto acolhedor, com cama como elemento principal e poucos elementos secundários (por exemplo, cabeceira, travesseiros, mesa lateral ou luminária).
 - Não usar fachada, prédio, letreiro ou paisagem urbana como tema principal: o placeholder deve comunicar acomodação/quarto, não arquitetura externa.
 - Preservar a imagem aprovada, a proporção 13:8 e a paleta suave do projeto. Exibir com largura máxima de 400 px no desktop e largura disponível no mobile, mantendo a proporção e o empilhamento responsivo até 680 px. Não recriar nem trocar o asset sem aprovação.
+
+
+### 5.46 — 16/12/2026: cabeçalho enxuto dos cards de hospedagem
+
+- O selo de prioridade de pesquisa deve aparecer sozinho no cabeçalho do card, sem texto auxiliar de cotação/estado ao lado.
+- Não renderizar `stay.status` junto ao selo de prioridade. A informação de status e suas ressalvas permanecem preservadas no conteúdo-fonte do roteiro e nos blocos de condições/pendências quando aplicável; esta regra altera somente a apresentação do cabeçalho.
