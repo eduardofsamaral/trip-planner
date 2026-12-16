@@ -10,8 +10,9 @@ def test_stay_card_matches_compact_restaurant_layout():
     assert "hotel-placeholder.webp" in template
     assert 'alt="" aria-hidden="true" loading="lazy"' in template
     assert 'class="stay-card__icon"' not in template
-    assert "stay.status" not in template
+    assert 'stay.status | escape' in template
     assert '<span class="stay-card__priority">{{ priority_label }}</span>' in template
+    assert 'class="stay-card__status" aria-label="Estado de validação:' in template
     assert template.index('class="stay-card__fit"') < template.index('class="stay-card__indicators"')
     assert template.index('class="stay-card__indicators"') < template.index("</div>\n    </div>\n  </div>\n  <dl class=\"stay-card__facts\"")
     assert template.count("include trip/indicator.html") == 3
@@ -31,7 +32,7 @@ def test_stay_card_preserves_optional_evidence_and_source_fields():
     template = Path("_includes/trip/stay-card.html").read_text(encoding="utf-8")
 
     for field in (
-        "stay.rating", "stay.review_count", "stay.rating_source", "stay.rating_date",
+        "stay.status", "stay.rating", "stay.review_count", "stay.rating_source", "stay.rating_date",
         "stay.fit", "stay.price_note", "stay.location_note", "stay.room_note",
         "stay.price", "stay.privacy", "stay.conditions", "stay.details",
         "stay.official_url", "stay.booking_url", "stay.url",
