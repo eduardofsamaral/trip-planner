@@ -769,7 +769,9 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 
 ### Atrações — componente de destaque
 - Manter o card de atração em largura integral, com imagem protagonista, prioridade, síntese, indicadores úteis e detalhamento condicional. Não converter a lista em colunas nesta rodada: o contrato vigente exige largura integral e uma coluna de detalhes.
-- Quando disponíveis, ordenar os indicadores assim: **Duração estimada → Funcionamento → Quando visitar → Ingresso/custo → Esforço físico**. Omitir campos sem informação sustentada, sem reordenar os restantes.
+- Priorizar como indicadores principais, quando houver informação confiável: **Duração estimada → Funcionamento → Quando visitar → Ingresso/custo**. Omitir campos sem informação sustentada, sem preencher lacunas por suposição.
+- **Esforço físico não integra a grade fixa de indicadores.** Registrar caminhada, escadas, inclinações, tipo de piso, exposição climática e acessibilidade nas informações complementares de percurso, acesso e cuidados.
+- Dar destaque contextual ao esforço físico quando representar restrição relevante para a decisão ou execução da visita (por exemplo, subida íngreme, escadaria extensa, caminhada longa, terreno difícil ou limitação de acessibilidade). Não transformar a avaliação genérica de esforço em indicador obrigatório nem ocultar uma restrição importante.
 - Distinguir duração da visita, horário de funcionamento e janela sazonal. Não usar ícones visualmente equivalentes para conceitos diferentes.
 - Links de operação devem ser identificados com precisão: “Site oficial”, “Ingressos oficiais” ou “Visitação oficial”. Não chamar agregador, diretório ou OTA de fonte oficial.
 
