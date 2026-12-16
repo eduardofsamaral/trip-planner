@@ -4,6 +4,7 @@ from pathlib import Path
 def test_stay_card_matches_compact_restaurant_layout():
     template = Path("_includes/trip/stay-card.html").read_text(encoding="utf-8")
     styles = Path("assets/main.scss").read_text(encoding="utf-8")
+    indicator = Path("_includes/trip/indicator.html").read_text(encoding="utf-8")
 
     assert "hotel-placeholder.webp" in template
     assert 'alt="" aria-hidden="true" loading="lazy"' in template
@@ -14,6 +15,8 @@ def test_stay_card_matches_compact_restaurant_layout():
     assert 'variant="chip"' in template
     assert ".stay-card__photo { width: 100%; max-width: 400px; aspect-ratio: 13 / 8;" in styles
     assert ".stay-card__indicators .atlas-indicator--chip" in styles
+    assert 'include.variant == "chip"' in indicator
+    assert 'class="atlas-indicator atlas-indicator--chip"' in indicator
 
 
 def test_stay_card_preserves_optional_evidence_and_source_fields():
