@@ -61,14 +61,7 @@
           {% assign value_key = "stat" | append: slot | append: "_value" %}
           {% assign note_key = "stat" | append: slot | append: "_note" %}
           {% if include[label_key] == wanted_label and include[value_key] %}
-            <div class="experience-card__stat">
-              <div class="experience-card__stat-heading">
-                {% if include[icon_key] %}<img class="experience-card__stat-icon" src="{{ include[icon_key] | relative_url }}" alt="" aria-hidden="true">{% endif %}
-                <span>{{ include[label_key] | escape }}</span>
-              </div>
-              <strong>{{ include[value_key] | escape }}</strong>
-              {% if include[note_key] %}<small>{{ include[note_key] | escape }}</small>{% endif %}
-            </div>
+            {% include trip/indicator.html label=include[label_key] value=include[value_key] icon=include[icon_key] note=include[note_key] %}
           {% endif %}
         {% endfor %}
       {% endfor %}
