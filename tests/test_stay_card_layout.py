@@ -6,7 +6,7 @@ def test_stay_card_matches_compact_restaurant_layout():
     styles = Path("assets/main.scss").read_text(encoding="utf-8")
     indicator = Path("_includes/trip/indicator.html").read_text(encoding="utf-8")
 
-    assert "hotel-placeholder.webp" in template
+    assert "hotel-placeholder.svg" in template
     assert 'alt="" aria-hidden="true" loading="lazy"' in template
     assert 'class="stay-card__icon"' not in template
     assert template.index('class="stay-card__fit"') < template.index('class="stay-card__indicators"')
