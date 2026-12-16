@@ -237,7 +237,7 @@ Usar o include independente `trip/restaurant-card.html`. Não passar `type` nem 
 - **Localização:** no indicador, informar bairro/região e conveniência em relação ao roteiro, não repetir o endereço postal. O endereço completo, telefone, canais oficiais e link de navegação ficam na subseção “Endereço e contato”.
 - **Funcionamento:** informar dias e horários de operação quando publicados. Em caso de divergência ou falta de confirmação, usar “Horário divergente”, “Não confirmado” ou “Não encontrado”; não inventar horários nem esconder alertas que afetem a decisão de visita.
 - **Faixa de preço:** apresentar classificação comparável, sem exigir preço exato: econômico (um cifrão), moderado (dois), elevado (três) e premium (quatro). Aplicar escala relativa ao mercado local e de modo consistente entre os estabelecimentos comparados. Exigir evidência suficiente em cardápios, preços publicados ou fontes confiáveis; não inferir a faixa a partir de um único prato. Quando não houver base, usar “Não identificado”. Valores específicos, moeda, base de comparação, data e fonte, quando disponíveis, permanecem nos detalhes.
-- **Tratamento visual:** usar pílulas independentes com fundo neutro suave, borda fina e raio completo. Ícone funcional à esquerda; rótulo subordinado e valor em destaque, ambos em tipografia sem serifa.
+- **Tratamento visual:** usar pílulas independentes com fundo neutro suave, borda fina e raio completo. Ícone funcional à esquerda; rótulo subordinado e valor em destaque, preservando a tipografia própria do card.
 - **Toggle único:** reunir detalhes de menu, preços, horários, pagamento, reservas, acessibilidade, endereço complementar e fontes em um único `<details>` inicialmente fechado, com o resumo “Menu e informações práticas”. Não criar toggles independentes para cada tópico.
 - **Alertas:** estado operacional incerto, restrições importantes e ressalvas que afetem a decisão de visitar permanecem visíveis fora do toggle, em indicador ou aviso próprio. Não esconder exclusivamente nos detalhes.
 - **Conteúdo:** preservar as distinções entre menu oficial confirmado, oferta indicada por fontes secundárias e especialidade associada. Indicar moeda, data e natureza do preço; não tratar agregadores como menu oficial. A classificação de faixa de preço deve ser rastreável às evidências e comparável dentro do mercado local.
@@ -284,7 +284,7 @@ Todos os controles recolhíveis das fichas gastronômicas devem exibir um sinal 
 - Reutilizar os SVGs existentes e seus caminhos definidos no projeto; não criar nomes de arquivo ou referências de ícone por suposição.
 
 **Restaurantes**
-- Preservar rótulos visíveis, ícones à esquerda e valores abaixo, conforme a estrutura da variante atual. Rótulos e valores usam `--atlas-font-body`, nunca a fonte serifada editorial.
+- Preservar rótulos visíveis, ícones à esquerda e valores abaixo, conforme a estrutura da variante atual. A pílula padroniza a caixa, não a tipografia.
 - Omitir indicadores sem dados; não preencher lacunas com suposições.
 
 **Etiquetas**
