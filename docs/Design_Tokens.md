@@ -154,7 +154,7 @@ A biblioteca é aplicada aos componentes do piloto sem unificar suas estruturas:
 - `experience-card`: `timer.svg` para duração; `clock.svg` para funcionamento; `sunrise.svg` para sazonalidade; `ticket.svg` para ingresso; `footsteps.svg` para o quinto indicador opcional de esforço físico, quando útil.
 - `food-card`: `utensils.svg` para perfil culinário; `clock.svg` para momento de consumo; `map-pin.svg` para relação territorial.
 - `restaurant-card`: `utensils.svg` para especialidade; `map-pin.svg` para localização; `clock.svg` para funcionamento; `price-tag.svg` para faixa de preço quando houver esse campo.
-- `region-card`: `train.svg` para acesso; `shopping-bag.svg` para conveniência; `scale.svg` para compromissos e limitações territoriais.
+- `region-card`: `train.svg`, `shopping-bag.svg` e `scale.svg` para os três indicadores equivalentes de acesso, conveniência e limitações/deslocamentos; todos usam `trip/indicator.html`, com ícone à direita.
 - `stay-card`: `bed.svg` para identificação de hospedagem.
 
 Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é contextual: `experience-card` e `restaurant-card` usam `24 × 24 px`; `food-card` usa `16 × 16 px` nos chips compactos; `region-card` usa `1.1rem` nas linhas factuais; `stay-card` usa `1.15rem` dentro do contêiner de identidade de `2rem`. Não ampliar os ícones compactos automaticamente: preservar a hierarquia e o espaço disponível de cada componente.
@@ -217,7 +217,7 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 
 
 ## Painéis de atenção, condições e pendências
-- Usar o componente visual compartilhado `.atlas-caution` para compromissos de região, condições de hospedagem, alertas alimentares e ressalvas de restaurantes.
+- Usar o componente visual compartilhado `.atlas-caution` para condições de hospedagem, alertas alimentares e ressalvas de restaurantes. Trade-offs rotineiros de bairros/regiões são o terceiro indicador factual do `region-card`, não um painel de atenção.
 - O painel tem fundo preenchido, borda discreta, borda lateral de ênfase, cantos arredondados e padding consistente. Não usar apenas uma barra lateral sobre fundo transparente.
 - Estado neutro/compromisso: `--atlas-surface-neutral`, borda neutra e ênfase muted.
 - Estado de atenção/risco: `--atlas-surface-warning`, borda warning e ênfase âmbar. Estado crítico mantém o mesmo fundo de alerta, com borda lateral mais forte.
