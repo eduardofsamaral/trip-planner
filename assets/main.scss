@@ -1778,3 +1778,25 @@ img { border-radius: 12px; }
   font-weight: 400;
   line-height: 1.35;
 }
+
+
+/* Contrato tipográfico único para chips de restaurantes, gastronomia e hospedagem. */
+.restaurant-card--compact .restaurant-card__chip,
+.food-card__chip,
+.stay-card__indicators .atlas-indicator--chip {
+  font-family: var(--atlas-font-body);
+  font-size: .75rem;
+  font-weight: 650;
+  line-height: 1.35;
+  color: var(--atlas-accent-dark);
+}
+.restaurant-card--compact .restaurant-card__chip > span,
+.food-card__chip > span,
+.food-card__chip > strong,
+.stay-card__indicators .atlas-indicator--chip .atlas-indicator__value {
+  font-family: var(--atlas-font-body);
+  font-size: .75rem;
+  font-weight: 650;
+  line-height: 1.35;
+  color: var(--atlas-accent-dark);
+}
