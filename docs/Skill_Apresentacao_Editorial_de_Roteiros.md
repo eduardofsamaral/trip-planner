@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.19
+**Versão:** 5.20
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -805,3 +805,11 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 - Informações essenciais para decidir ou executar a visita — alertas críticos de segurança, restrições de acesso, indisponibilidade, condições que possam inviabilizar a visita e ressalvas relevantes de custo/funcionamento — devem permanecer visíveis na introdução/indicadores ou ser sinalizadas também fora do disclosure. Não esconder alertas críticos exclusivamente no conteúdo recolhido.
 - Usar o elemento nativo `details/summary` para interação por teclado e leitores de tela; manter foco visível, indicação visual de expandido/recolhido e comportamento responsivo.
 - Aplicação inicial: piloto Egito. Não migrar outros roteiros sem revisão e aprovação.
+
+
+### 5.20 — Sinal visual unificado dos toggles
+
+- Todos os disclosures de componentes editoriais usam o mesmo affordance: **“+” no estado fechado e “−” no estado aberto**, posicionado à direita do rótulo.
+- O marcador nativo do navegador deve ser ocultado para evitar duplicidade; o texto do resumo continua identificando o conteúdo.
+- Preservar semântica nativa `details/summary`, foco visível e interação por teclado. O sinal gráfico não substitui o rótulo acessível.
+- Aplicar aos componentes de atrações, pratos/bebidas e restaurantes; não alterar o conteúdo que cada toggle agrupa.
