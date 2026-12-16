@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.3  
+**Versão:** 3.4  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -242,6 +242,15 @@ Usar o mesmo include com `type="restaurant"`. Esta variante é um componente pr�
 - **Fontes e canais:** distinguir site oficial, menu oficial, reservas oficiais e plataformas de terceiros. Um link não significa disponibilidade ou reserva efetuada.
 - **Responsividade:** em telas estreitas, empilhar imagem e descrição; reduzir colunas de indicadores para duas e depois uma, sem rolagem horizontal. Manter o crédito abaixo da composição e alinhado à esquerda.
 
+### 10.2.3 Formatação interna dos detalhes de restaurantes
+
+- O conteúdo expandido deve ser organizado em subseções distintas (oferta/menu, horários, preços, endereço/contato e condições), sem repetir no primeiro subtítulo o mesmo texto do resumo do toggle.
+- Evitar um único parágrafo longo. Usar parágrafos curtos, listas quando houver itens comparáveis e negrito para evidências, ressalvas e dados operacionais.
+- Manter links junto ao tópico que fundamentam; fontes adicionais podem ser agrupadas no bloco “Fontes e canais”.
+- O include deve receber conteúdo Markdown com quebras de parágrafo reais e aplicar `markdownify`, preservando parágrafos, listas, ênfases e links.
+- O CSS do conteúdo expandido deve estilizar parágrafos, listas, links e ênfases sem achatar a hierarquia do conteúdo.
+- Não duplicar títulos: o texto do `summary` nomeia o conjunto; os títulos internos nomeiam assuntos específicos.
+
 ### 10.2.2 Indicadores e toggle no padrão compartilhado
 
 - Os indicadores de restaurantes devem seguir o padrão de indicadores das atrações: blocos informativos com rótulo em caixa alta à esquerda, ícone de 24 px à direita e valor destacado abaixo. Usar borda e fundo discretos da identidade editorial, em grade responsiva. O bloco deve manter sua estrutura e densidade mesmo quando o restaurante não tiver fotografia; os indicadores garantem que a ficha continue informativa e visualmente preenchida.
@@ -315,3 +324,5 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 
 - **3.2 — 16/12/2026:** alinhados os indicadores de restaurantes aos chips dos cards de pratos e o resumo do disclosure ao padrão textual de “Ingredientes, experiência e onde encontrar”.
 - **3.3 — 16/12/2026:** indicadores de restaurantes passam a seguir o modelo das atrações, garantindo densidade informativa também em fichas sem imagem; o toggle permanece no padrão textual compartilhado com os pratos.
+
+- **3.4 — 16/12/2026:** detalhamento interno dos restaurantes passa a usar subseções, parágrafos curtos, links contextuais e hierarquia tipográfica preservada.
