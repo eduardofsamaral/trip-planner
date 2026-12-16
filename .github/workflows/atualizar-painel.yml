@@ -1,0 +1,46 @@
+name: Atualizar painel de viagens
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: painel-viagens-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  atualizar-painel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    env:
+      GIT_DEFAULT_HASH: sha256
+    steps:
+      - name: Obter repositório
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Executar testes
+        run: python3 -m unittest discover -s tests -v
+      - name: Gerar SVG
+        run: python3 scripts/generate_dashboard.py
+      - name: Validar SVG gerado
+        run: python3 scripts/generate_dashboard.py --check
+      - name: Abrir ou atualizar Pull Request do painel
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: automation/atualizar-painel-viagens
+          delete-branch: false
+          commit-message: "docs: atualizar painel visual de viagens"
+          title: "Atualizar painel visual de viagens"
+          body: |
+            Atualização gerada manualmente pelo workflow `workflow_dispatch`.
+
+            - O SVG foi regenerado e validado pelos testes.
+            - Este PR não altera roteiros, reservas ou decisões de viagem.
+            - Revise a diferença visual antes de mesclar.
+          add-paths: assets/painel-viagens.svg
+          base: main

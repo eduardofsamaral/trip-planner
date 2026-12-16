@@ -1,0 +1,9 @@
+<div class="trip-map" id="trip-map" data-map='{{ page.map | jsonify | escape }}' role="region" aria-label="Mapa interativo das cidades-base do roteiro">
+  <div class="trip-map__fallback">
+    <p><strong>Sequência geográfica:</strong> {{ page.map.sequence | join: " → " | escape }}</p>
+    <p>O mapa interativo requer JavaScript e conexão para carregar a cartografia.</p>
+  </div>
+</div>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+<script src="{{ '/assets/js/trip-map.js' | relative_url }}" defer></script>
