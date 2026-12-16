@@ -299,14 +299,14 @@ img { border-radius: 12px; }
 .experience-card__disclosure[open] > .experience-card__details {
   padding-top: .9rem;
 }
-.experience-card--feature > .experience-card__details {
+.experience-card--feature > .experience-card__disclosure > .experience-card__details {
   display: flex !important;
   flex-direction: column !important;
   flex-wrap: nowrap !important;
   width: 100% !important;
   gap: .9rem;
 }
-.experience-card--feature > .experience-card__details > .experience-card__detail {
+.experience-card--feature > .experience-card__disclosure > .experience-card__details > .experience-card__detail {
   display: block;
   box-sizing: border-box;
   width: 100% !important;
