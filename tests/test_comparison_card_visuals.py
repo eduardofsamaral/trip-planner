@@ -56,6 +56,14 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn("CairoSteigenbergerHotelElTahrir.jpg", (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
         self.assertIn("CC BY-SA 4.0", (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
 
+    def test_experience_card_supports_optional_physical_effort_as_fifth_indicator(self):
+        experience = (ROOT / "_includes" / "trip" / "experience-card.html").read_text(encoding="utf-8")
+        self.assertIn('"Duração estimada|Funcionamento|Quando visitar|Ingresso|Ingresso/custo|Esforço físico"', experience)
+        self.assertIn('include[label_key] == wanted_label and include[value_key]', experience)
+        self.assertNotIn("has_effort", experience)
+        self.assertNotIn("Atenção ao percurso:", experience)
+        self.assertIn("footsteps.svg", (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
+
     def test_all_card_types_use_the_shared_indicator_include(self):
         for filename in ("experience-card.html", "restaurant-card.html", "stay-card.html"):
             content = (ROOT / "_includes" / "trip" / filename).read_text(encoding="utf-8")
