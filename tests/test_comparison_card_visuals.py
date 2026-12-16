@@ -102,7 +102,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
         tokens = (ROOT / "docs" / "Design_Tokens.md").read_text(encoding="utf-8")
         self.assertIn("Pratos e bebidas preservam os chips gastronômicos próprios", editorial)
         self.assertIn("ícone de 16 × 16 px à esquerda", gastronomy)
-        self.assertIn("não usar `trip/indicator.html`", gastronomy)
+        self.assertIn("Não usar `trip/indicator.html` nos chips de pratos e bebidas", gastronomy)
         self.assertIn("indicadores de restaurantes", tokens)
         self.assertIn("Não aplicar `.atlas-indicator` nem `trip/indicator.html` aos chips gastronômicos", tokens)
 
