@@ -29,6 +29,15 @@
     <div class="region-card__fact"><img class="region-card__fact-icon" src="{{ '/assets/icons/shopping-bag.svg' | relative_url }}" alt="" aria-hidden="true"><div><strong>Conveniência cotidiana</strong><p>{{ region.convenience | escape }}</p></div></div>
   {%- endif -%}
   {%- if region.tradeoff -%}
-    <div class="region-card__fact"><img class="region-card__fact-icon" src="{{ '/assets/icons/scale.svg' | relative_url }}" alt="" aria-hidden="true"><div><strong>Compromissos e cuidados</strong><p>{{ region.tradeoff | escape }}</p></div></div>
+    <aside class="region-card__caution" aria-label="Limites e cuidados">
+      <strong>Limites e cuidados</strong>
+      <p>{{ region.tradeoff | escape }}</p>
+    </aside>
+  {%- endif -%}
+  {%- if region.details -%}
+    <details class="region-card__details">
+      <summary>Detalhes e contexto da região</summary>
+      <div class="region-card__details-content">{{ region.details | escape }}</div>
+    </details>
   {%- endif -%}
 </article>
