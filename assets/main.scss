@@ -1110,6 +1110,9 @@ img { border-radius: 12px; }
   display: grid; flex: 0 0 2.15rem; width: 2.15rem; height: 2.15rem;
   place-items: center; border-radius: 10px; background: var(--atlas-soft, rgba(120,120,100,.07)); font-size: 1rem;
 }
+.experience-card__official-action { margin: .55rem 0; font-size: .84rem; font-weight: 700; }
+.experience-card__official-action a, .restaurant-card__official-links a { color: var(--atlas-accent-dark, var(--atlas-accent)); text-decoration: underline; text-underline-offset: .16em; }
+.restaurant-card__official-links { display: flex; flex-wrap: wrap; gap: .45rem .9rem; margin: .55rem 0; font-size: .8rem; font-weight: 700; }
 .region-card__photo { margin: 0 0 .7rem; overflow: hidden; border-radius: 9px; background: var(--atlas-soft, rgba(120,120,100,.07)); }
 .region-card__photo img { display: block; width: 100%; aspect-ratio: 16 / 7; object-fit: cover; }
 .region-card__photo figcaption { padding: .35rem .5rem 0; color: var(--atlas-muted); font-size: .68rem; line-height: 1.4; }
