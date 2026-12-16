@@ -185,3 +185,13 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 - `--atlas-font-display` não deve ser usada em rótulos ou valores de indicadores. É reservada a títulos editoriais.
 - Grades flexíveis quebram em telas menores; textos longos quebram dentro do próprio indicador sem sobrepor os vizinhos.
 - **1.6 — 16/12/2026:** restauração do padrão de indicadores em pílulas e da tipografia funcional sem serifa.
+
+
+## 10. Hierarquia interna das pílulas de indicadores
+
+- Ícone funcional à esquerda do conjunto textual, com alinhamento ao início do rótulo.
+- Rótulo curto em `--atlas-font-body`, `--atlas-muted` e caixa alta discreta.
+- Valor em `--atlas-font-body`, `--atlas-accent-dark` e peso semibold.
+- Nota auxiliar opcional abaixo do valor, alinhada à coluna textual e em tamanho menor/cor `--atlas-muted`; não a alinhar sob o ícone.
+- Não usar `--atlas-font-display` nos indicadores. Ela é reservada a títulos editoriais.
+- **1.7 — 16/12/2026:** hierarquia consolidada para indicadores com e sem texto auxiliar.
