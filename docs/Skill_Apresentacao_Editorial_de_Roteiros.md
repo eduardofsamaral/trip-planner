@@ -950,14 +950,11 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 - Em desktop, distribuir as pílulas em grade ou flex com largura mínima segura; em mobile, empilhar quando necessário. Não usar uma faixa contínua dividida por linhas verticais como substituta das pílulas.
 
 
-### 5.33 — 16/12/2026: consolidação transversal dos indicadores
+### 5.33 — 16/12/2026: histórico da consolidação transversal dos indicadores
 
-- Padrão compartilhado para atrações, pratos, restaurantes e hospedagem: caixas independentes de cantos arredondados, fundo neutro suave, borda fina, raio completo e ícone funcional à esquerda.
-- O rótulo permanece explícito e subordinado; o valor é a informação de maior ênfase dentro da pílula. Não padronizar famílias ou tamanhos tipográficos entre componentes: preservar a tipografia própria de cada card.
-- Quando houver nota/texto auxiliar, mantê-lo abaixo do valor, alinhado à coluna textual. O ícone fica à direita, alinhado ao topo do bloco.
-- Valores e notas longos quebram dentro da própria pílula. A grade se adapta a duas/uma colunas ou empilha em mobile, sem sobreposição ou rolagem horizontal.
-- Não forçar nota auxiliar em indicadores que não precisem de contexto; não inventar ícones, rótulos ou dados ausentes.
-- As estruturas HTML e os contratos dos componentes permanecem independentes. Compartilham-se tokens e princípios, não DOM, classes ou lógica Liquid.
+Registro histórico de decisões anteriores, substituído pelo sistema único vigente da seção 5.37. As referências antigas a fundo neutro suave, ícone à esquerda, tipografia independente por card e estruturas HTML separadas não são instruções atuais e não devem orientar novas implementações.
+
+Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso opcional de notas auxiliares e ausência de dados ou ícones inventados. Para implementação, estrutura, superfície, ícone, tipografia e responsividade, seguir exclusivamente o contrato de 5.37 e o include `trip/indicator.html`.
 
 
 ### 5.34 — 16/12/2026: precisão do padrão de pílula
