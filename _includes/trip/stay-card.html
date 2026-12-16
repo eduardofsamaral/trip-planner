@@ -12,7 +12,8 @@
     {%- if stay.image -%}
       <figure class="stay-card__photo">
         <img src="{{ stay.image | escape }}" alt="{{ stay.image_alt | default: stay.name | escape }}" loading="lazy">
-        {%- if stay.image_credit -%}<figcaption>{{ stay.image_credit | escape }}</figcaption>{%- endif -%}
+        {%- if stay.image_credit_html -%}<figcaption>{{ stay.image_credit_html }}</figcaption>
+        {%- elsif stay.image_credit -%}<figcaption>{{ stay.image_credit | escape }}</figcaption>{%- endif -%}
       </figure>
     {%- endif -%}
     <div class="stay-card__top-content">
