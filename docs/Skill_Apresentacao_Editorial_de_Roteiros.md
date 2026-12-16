@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.31
+**Versão:** 5.32
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -1017,7 +1017,7 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 - `clock.svg` permanece exclusivo para funcionamento; `utensils.svg` identifica perfil/especialidade culinária.
 - Aplicado aos chips de momento/experiência de consumo do Egito, mantendo o layout próprio do `food-card`.
 
-### 5.42 — 16/12/2026: tabelas de evidências em disclosures HTML
+### 5.41 — 16/12/2026: tabelas de evidências em disclosures HTML
 
 - Inventários extensos de hospedagem dentro de `details` devem usar tabela HTML explícita (`table`, `thead`, `tbody`, `tr`, `th`, `td`); não depender de tabela Markdown dentro de HTML bruto, pois ela pode ser exibida como texto corrido.
 - Envolver a tabela em contêiner com rolagem horizontal acessível, largura mínima controlada, cabeçalho visualmente distinto, células alinhadas no topo e links legíveis.
