@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.32
+**Versão:** 5.36
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -1023,3 +1023,29 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 - Envolver a tabela em contêiner com rolagem horizontal acessível, largura mínima controlada, cabeçalho visualmente distinto, células alinhadas no topo e links legíveis.
 - Não repetir um título imediatamente antes do disclosure quando o próprio `summary` já identifica o inventário.
 - Preservar todas as linhas, evidências, links, fontes e pendências durante a conversão de apresentação.
+
+### 5.42 — 16/12/2026: padrão visual compacto para cards de hospedagem
+
+- Cards de hospedagem seguem a composição dos cards compactos de restaurantes: imagem à esquerda e conteúdo à direita, com empilhamento em telas estreitas e proporção de imagem 13:8.
+- Quando não houver imagem própria, exibir `/assets/images/hotel-placeholder.webp`; o fallback é uma imagem ilustrada de interior de quarto em WebP, decorativa, com `alt=""` e `aria-hidden="true"`.
+- Remover o ícone de cama ao lado do título. O nome, a região, a prioridade e o estado compõem o cabeçalho.
+- Posicionar os indicadores de preço, localização e acomodação logo após a descrição. Usar chips compactos com ícone à esquerda, rótulo, valor e nota auxiliar quando houver, preservando os textos e a informação acessível.
+- Não alterar critérios, dados de comparação, estados, fontes, condições ou detalhes da hospedagem ao aplicar a mudança visual.
+
+### 5.43 — 16/12/2026: indicadores compactos de hospedagem pelo componente compartilhado
+
+- Os três indicadores de hospedagem devem continuar usando `trip/indicator.html`, com `variant="chip"`; não duplicar a marcação interna do indicador no include de hospedagem.
+- A variante `chip` apresenta ícone à esquerda e rótulo, valor e nota auxiliar em superfície compacta, sem alterar o layout padrão dos demais indicadores.
+- O grupo de indicadores permanece logo após a descrição do estabelecimento, dentro da coluna de conteúdo do card.
+
+### 5.44 — 16/12/2026: simplificação do fallback de hospedagem
+
+- O fallback de hotel deve seguir a linguagem visual do fallback de restaurante: imagem ilustrada simples e plana, com poucos elementos, formas suaves e paleta neutra/verde-sálvia do projeto.
+- Evitar imagens realistas, texturas, excesso de detalhes, textos ou aparência de fotografia. A imagem deve funcionar como placeholder discreto, sem competir com fotografias reais.
+- Usar a imagem WebP ilustrada aprovada, otimizada e discreta; não substituir por SVG ou por uma nova ilustração vetorial sem aprovação explícita. O fallback é decorativo, com `alt=""` e `aria-hidden="true"`.
+
+### 5.45 — 16/12/2026: tema ilustrado do fallback de hospedagem
+
+- O fallback de hospedagem representa o interior de um quarto acolhedor, com cama como elemento principal e poucos elementos secundários (por exemplo, cabeceira, travesseiros, mesa lateral ou luminária).
+- Não usar fachada, prédio, letreiro ou paisagem urbana como tema principal: o placeholder deve comunicar acomodação/quarto, não arquitetura externa.
+- Preservar a imagem aprovada, a proporção 13:8 e a paleta suave do projeto. Exibir com largura máxima de 400 px no desktop e largura disponível no mobile, mantendo a proporção e o empilhamento responsivo até 680 px. Não recriar nem trocar o asset sem aprovação.

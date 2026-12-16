@@ -119,12 +119,13 @@ class ComparisonCardVisualTests(unittest.TestCase):
         for selector in (
             r"\.experience-card__stats",
             r"\.restaurant-card--compact \.restaurant-card__facts",
-            r"\.stay-card__indicators",
         ):
             self.assertRegex(SCSS, selector + r"\s*\{[^}]*display:\s*grid")
             self.assertRegex(SCSS, selector + r"\s*\{[^}]*grid-template-columns:\s*repeat\(auto-fit")
             self.assertRegex(SCSS, r"@media \(max-width: 720px\)[\s\S]*?" + selector + r"\s*\{[^}]*grid-template-columns:\s*repeat\(2")
             self.assertRegex(SCSS, r"@media \(max-width: 440px\)[\s\S]*?" + selector + r"\s*\{[^}]*grid-template-columns:\s*1fr")
+        self.assertRegex(SCSS, r"\.stay-card__indicators\s*\{[^}]*display:\s*flex")
+        self.assertIn("stay-card__indicators .atlas-indicator--chip", SCSS)
 
 
     def test_caution_panels_share_background_and_severity_styles(self):

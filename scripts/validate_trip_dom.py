@@ -349,7 +349,7 @@ def validate(path):
 
 
     # Cards de hospedagem são comparativos e devem expor um único título H5,
-    # ícone decorativo acessível e links externos com proteção de nova aba.
+    # imagem própria ou fallback e links externos com proteção de nova aba.
     stay_cards = [
         node for node in descendants(content, "article")
         if has_class(node, "stay-card")
@@ -364,15 +364,30 @@ def validate(path):
         if len(titles) != 1 or titles[0].tag != "h5":
             raise ValueError("stay-card: esperado exatamente um título H5 com classe stay-card__title")
 
+        photos = [
+            node for node in descendants(card, "figure")
+            if has_class(node, "stay-card__photo")
+        ]
+        if len(photos) != 1:
+            raise ValueError("stay-card: esperado exatamente um espaço de imagem ou fallback")
+        images = descendants(photos[0], "img")
+        if len(images) != 1 or not images[0].attrs.get("src"):
+            raise ValueError("stay-card: imagem ou fallback sem src")
+        if has_class(photos[0], "stay-card__photo--fallback"):
+            if images[0].attrs.get("aria-hidden") != "true" or images[0].attrs.get("alt") != "":
+                raise ValueError("stay-card: fallback deve ser decorativo e oculto de leitores de tela")
+            if not images[0].attrs["src"].endswith("/assets/images/hotel-placeholder.webp"):
+                raise ValueError("stay-card: caminho do fallback inesperado")
+            fallback_file = ROOT / "assets" / "images" / "hotel-placeholder.webp"
+            if not fallback_file.is_file() or fallback_file.stat().st_size == 0:
+                raise ValueError("stay-card: imagem WebP de fallback ausente ou vazia")
+
         icons = [
             node for node in descendants(card)
             if has_class(node, "stay-card__icon")
         ]
-        if len(icons) != 1 or icons[0].attrs.get("aria-hidden") != "true":
-            raise ValueError("stay-card: ícone deve ser único e decorativo (aria-hidden=true)")
-        icon_images = descendants(icons[0], "img")
-        if len(icon_images) != 1 or icon_images[0].attrs.get("alt") != "":
-            raise ValueError("stay-card: imagem do ícone deve ter alt vazio")
+        if icons:
+            raise ValueError("stay-card: ícone junto ao título deve estar ausente")
 
         terms = descendants(card, "dt")
         definitions = descendants(card, "dd")
