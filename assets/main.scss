@@ -1711,12 +1711,6 @@ img { border-radius: 12px; }
 .stay-card__rating span { overflow-wrap: anywhere; }
 .stay-card__fit { align-self: stretch; margin: 0; color: var(--atlas-ink); font-size: .92rem; line-height: 1.55; }
 .stay-card__indicators { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; width: 100%; margin: 0; }
-.stay-card__chip { display: inline-flex; align-items: center; gap: .35rem; min-width: 0; max-width: 100%; padding: .22rem .5rem; border: 1px solid var(--atlas-line); border-radius: 999px; background: var(--atlas-card); color: var(--atlas-muted); font-size: .7rem; font-weight: 650; line-height: 1.35; }
-.stay-card__chip > img { display: block; flex: 0 0 16px; width: 16px; height: 16px; max-width: 16px; max-height: 16px; margin: 0; padding: 0; object-fit: contain; border: 0; border-radius: 0; opacity: .82; }
-.stay-card__chip-copy { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .3rem; min-width: 0; }
-.stay-card__chip-label { color: var(--atlas-muted); font-size: .64rem; font-weight: 800; letter-spacing: .045em; text-transform: uppercase; }
-.stay-card__chip-copy strong { color: var(--atlas-accent-dark); font-size: .72rem; font-weight: 700; overflow-wrap: anywhere; }
-.stay-card__chip-copy small { flex-basis: 100%; color: var(--atlas-muted); font-size: .66rem; font-weight: 400; line-height: 1.35; }
 @media (max-width: 680px) {
   .stay-card__top { grid-template-columns: minmax(0, 1fr); }
   .stay-card__photo { width: 100%; max-width: 400px; aspect-ratio: 13 / 8; }
@@ -1727,4 +1721,62 @@ img { border-radius: 12px; }
 @media (max-width: 440px) {
   .stay-card__labels { flex-direction: column; align-items: flex-start; }
   .stay-card__chip { max-width: 100%; }
+}
+
+/* Variante em chip do indicador compartilhado: ícone à esquerda, como nos restaurantes. */
+.stay-card__indicators .atlas-indicator--chip {
+  display: inline-flex;
+  flex: 0 1 auto;
+  align-items: center;
+  gap: .35rem;
+  min-width: 0;
+  max-width: 100%;
+  padding: .22rem .5rem;
+  border: 1px solid var(--atlas-line);
+  border-radius: 999px;
+  background: var(--atlas-card);
+  color: var(--atlas-muted);
+  box-shadow: none;
+  font-size: .7rem;
+  font-weight: 650;
+  line-height: 1.35;
+}
+.stay-card__indicators .atlas-indicator--chip .atlas-indicator__icon {
+  display: block;
+  flex: 0 0 16px;
+  width: 16px !important;
+  height: 16px !important;
+  max-width: 16px !important;
+  max-height: 16px !important;
+  margin: 0 !important;
+  object-fit: contain;
+  border: 0;
+  border-radius: 0;
+  opacity: .82;
+}
+.stay-card__indicators .atlas-indicator--chip .atlas-indicator__content {
+  display: inline-flex;
+  flex: 1 1 auto;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .15rem .3rem;
+  min-width: 0;
+}
+.stay-card__indicators .atlas-indicator--chip .atlas-indicator__label {
+  color: var(--atlas-muted);
+  font-size: .64rem;
+  font-weight: 800;
+  letter-spacing: .045em;
+}
+.stay-card__indicators .atlas-indicator--chip .atlas-indicator__value {
+  color: var(--atlas-accent-dark);
+  font-size: .72rem;
+  font-weight: 700;
+}
+.stay-card__indicators .atlas-indicator--chip .atlas-indicator__note {
+  flex-basis: 100%;
+  color: var(--atlas-muted);
+  font-size: .66rem;
+  font-weight: 400;
+  line-height: 1.35;
 }
