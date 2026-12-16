@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.22
+**Versão:** 5.23
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -751,7 +751,21 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 
 - **5.13 — 16/12/2026:** padronizada a apresentação de seções transversais: títulos principais concisos e linhas secundárias explicativas discretas, sem competir com a hierarquia dos capítulos.
 
-### 3.4 Painel de situação de visto
+#
+
+## 3.5 Sistema de design tokens e propriedade dos componentes
+
+- A camada de tokens de implementação está catalogada em [Design Tokens — sistema visual do site](./Design_Tokens.md) e centralizada em `:root` de `assets/main.scss`.
+- Usar nomes semânticos por intenção (texto principal/secundário, superfície, estado, espaço, forma, foco e movimento), nunca nomes vinculados a um componente.
+- Antes de criar um valor visual, procurar token existente. Se não houver correspondência semântica adequada, propor um token global e documentar finalidade, valor, contraste/uso e compatibilidade; não criar aliases redundantes apenas para evitar uma decisão de design.
+- Tokens globais podem ser compartilhados. HTML, classes estruturais, condicionais Liquid e regras de layout permanecem exclusivos de cada componente. Não selecionar ou estilizar um componente por meio das classes estruturais de outro.
+- Similaridade visual não justifica compartilhar DOM ou classes. Repetições intencionais de declarações de base são preferíveis a acoplar componentes independentes.
+- Breakpoints são convenções documentadas, não custom properties CSS usadas em media queries (CSS não permite usar variáveis comuns nesse contexto). Preservar os pontos de quebra já validados, salvo revisão visual explícita.
+- Estados interativos devem ter foco visível, contraste suficiente, rótulo textual e comportamento por teclado. Não depender exclusivamente de cor, hover ou animação.
+- A migração inicial de `food-card` e `restaurant-card` é uma prova de conceito: preservar os dois layouts, os parâmetros Liquid, a hierarquia e os comportamentos existentes; substituir valores comuns por tokens semânticos e remover seletores estruturais compartilhados.
+- Validar o HTML renderizado e a aparência em desktop e mobile. Uma alteração no componente de pratos não pode modificar o card de restaurante, e vice-versa.
+
+## 3.4 Painel de situação de visto
 
 - O painel de visto é um componente especializado de preparação, exibido após os indicadores essenciais da viagem e antes do mapa geral.
 - Deve distinguir requisito de entrada, modalidade aplicável à nacionalidade, estado da solicitação, custo, validade do passaporte, documentos exigidos, fonte oficial, data da consulta e ação de reconfirmação.
