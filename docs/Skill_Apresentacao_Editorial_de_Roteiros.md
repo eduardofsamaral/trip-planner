@@ -882,3 +882,10 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 - Arquivos canônicos para duração, esforço físico e momento de consumo: `timer.svg`, `footsteps.svg` e `meal-time.svg`. Não recriar variantes semanticamente equivalentes (`stopwatch.svg`, `footprints.svg`, `meal.svg`).
 - Ícones sem adoção no piloto, mas com semântica distinta e documentada — avaliação, reserva e compromissos — permanecem disponíveis; ausência de uso não é, por si só, motivo para remoção.
 - Validar referências locais, SVGs, build e comportamento visual em desktop/mobile. Não alterar a estrutura, os dados ou os contratos independentes de `experience-card`, `food-card`, `restaurant-card`, `stay-card` e `region-card`.
+
+### 5.27 — 16/12/2026: aplicação da escala tipográfica
+
+- Usar `--atlas-font-size-xs/sm/md/lg` quando o tamanho pretendido corresponder exatamente aos valores da escala semântica; não manter valores literais repetidos sem necessidade.
+- Preservar tamanhos fluidos (`clamp()`) e medidas específicas de componentes quando representarem uma hierarquia própria, sem forçá-los a um token aproximado.
+- Usar `--atlas-line-height-tight` para títulos e valores destacados com entrelinha compacta; manter `--atlas-line-height-body` como referência global de leitura.
+- A adoção dos tokens deve preservar os valores computados e não pode alterar a hierarquia visual ou o comportamento responsivo.
