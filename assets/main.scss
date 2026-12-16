@@ -1043,6 +1043,13 @@ img { border-radius: 12px; }
 .stay-card__priority { color: var(--atlas-accent-dark, var(--atlas-accent)); font-size: .67rem; font-weight: 800; letter-spacing: .035em; text-transform: uppercase; }
 .stay-card__status { color: var(--atlas-muted); font-size: .72rem; text-align: right; }
 .stay-card__fit { margin: .55rem 0 .25rem; }
+
+.stay-card__rating { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .45rem; margin: .35rem 0 .45rem; color: var(--atlas-muted); font-size: .75rem; }
+.stay-card__rating strong { color: var(--atlas-accent-dark, var(--atlas-accent)); font-size: .9rem; }
+.stay-card__rating span { overflow-wrap: anywhere; }
+.stay-card__source { margin: .35rem 0 0; font-size: .78rem; }
+.stay-card__source a { text-decoration: underline; text-underline-offset: .15em; }
+
 @media (max-width: 520px) {
   .region-card { padding: .8rem; }
   .stay-card__header { align-items: flex-start; flex-direction: column; }
