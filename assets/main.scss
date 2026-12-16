@@ -944,6 +944,23 @@ img { border-radius: 12px; }
   border-radius: 3px;
 }
 .food-card--compact .food-card__restaurant-more-content { padding-top: .55rem; }
+.food-card--compact .food-card__detail p {
+  margin: .45rem 0;
+}
+.food-card--compact .food-card__detail p:first-child { margin-top: 0; }
+.food-card--compact .food-card__detail p:last-child { margin-bottom: 0; }
+.food-card--compact .food-card__detail ul,
+.food-card--compact .food-card__detail ol {
+  margin: .45rem 0;
+  padding-left: 1.25rem;
+}
+.food-card--compact .food-card__detail a,
+.food-card--compact .food-card__where a {
+  color: var(--atlas-accent-dark);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.food-card--compact .food-card__detail strong { color: var(--atlas-ink); }
 .food-card--compact .food-card__detail {
   padding: .65rem .75rem;
   border-top: 1px solid var(--atlas-line);
