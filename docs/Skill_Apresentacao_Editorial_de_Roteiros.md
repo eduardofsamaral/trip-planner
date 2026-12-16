@@ -1027,7 +1027,7 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 ### 5.42 — 16/12/2026: padrão visual compacto para cards de hospedagem
 
 - Cards de hospedagem seguem a composição dos cards compactos de restaurantes: imagem à esquerda e conteúdo à direita, com empilhamento em telas estreitas e proporção de imagem 13:8.
-- Quando não houver imagem própria, exibir `/assets/images/hotel-placeholder.webp`; o fallback é decorativo e deve usar `alt=""` e `aria-hidden="true"`.
+- Quando não houver imagem própria, exibir `/assets/images/hotel-placeholder.svg`; o fallback é uma ilustração vetorial de interior de quarto, decorativa, com `alt=""` e `aria-hidden="true"`.
 - Remover o ícone de cama ao lado do título. O nome, a região, a prioridade e o estado compõem o cabeçalho.
 - Posicionar os indicadores de preço, localização e acomodação logo após a descrição. Usar chips compactos com ícone à esquerda, rótulo, valor e nota auxiliar quando houver, preservando os textos e a informação acessível.
 - Não alterar critérios, dados de comparação, estados, fontes, condições ou detalhes da hospedagem ao aplicar a mudança visual.
@@ -1043,3 +1043,9 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 - O fallback de hotel deve seguir a linguagem visual do fallback de restaurante: ilustração vetorial simples, plana, com poucos elementos, formas suaves e paleta neutra/verde-sálvia do projeto.
 - Evitar imagens realistas, texturas, excesso de detalhes, textos ou aparência de fotografia. A imagem deve funcionar como placeholder discreto, sem competir com fotografias reais.
 - Preferir SVG leve, escalável e decorativo, com `alt=""` e `aria-hidden="true"` quando usado apenas como fallback.
+
+### 5.45 — 16/12/2026: tema ilustrado do fallback de hospedagem
+
+- O fallback de hospedagem representa o interior de um quarto acolhedor, com cama como elemento principal e poucos elementos secundários (por exemplo, cabeceira, travesseiros, mesa lateral ou luminária).
+- Não usar fachada, prédio, letreiro ou paisagem urbana como tema principal: o placeholder deve comunicar acomodação/quarto, não arquitetura externa.
+- Preservar a linguagem plana e simplificada, a proporção 5:3 e a paleta creme, areia e verde-sálvia do projeto, sem texturas, realismo ou excesso de ornamentos.
