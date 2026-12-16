@@ -343,3 +343,7 @@ Quando disponíveis, incluir links diretos e rotulados para o **site oficial**, 
 - Aplicar o mesmo padrão visual de estados aos toggles de pratos e restaurantes, sem misturar ou alterar os conteúdos de cada componente.
 
 - **2.5 — 16/12/2026:** documentada a sinalização “+”/“−” nos detalhes recolhíveis das fichas de atrações, em alinhamento com os componentes gastronômicos.
+
+
+### Indicadores — contrato visual vigente
+Usar `trip/indicator.html` em todos os indicadores de atração. Texto à esquerda, ícone à direita, nota abaixo do valor; fundo `--atlas-card`, borda `--atlas-line`, raio `--atlas-radius-lg`, fonte `--atlas-font-body`. Não criar CSS próprio nem posicionar o ícone à esquerda. Esta regra substitui orientações anteriores.
