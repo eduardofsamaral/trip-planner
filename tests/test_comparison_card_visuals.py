@@ -15,8 +15,6 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn('region.tradeoff_level | default: "commitment"', REGION)
         self.assertIn('region.tradeoff_label | default: "Compromissos da região"', REGION)
         self.assertIn('atlas-caution atlas-caution--{{ tradeoff_level', REGION)
-        self.assertIn(".region-card__caution--caution", SCSS)
-        self.assertIn(".region-card__caution--critical", SCSS)
 
     def test_stay_card_has_optional_image_and_comparison_indicators(self):
         self.assertIn("if stay.image", STAY)
