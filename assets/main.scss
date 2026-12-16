@@ -1204,6 +1204,76 @@ img { border-radius: 12px; }
 
 /* Revisão visual de bairros e hospedagem — Egito (dez/2026) */
 
+/* Bairros e hospedagem — leitura em três níveis:
+   comparação essencial visível, contexto opcional recolhível e ressalvas sempre expostas. */
+.region-card__caution,
+.stay-card__caution {
+  margin: .7rem 0 0;
+  padding: .7rem .8rem;
+  border-left: 3px solid var(--atlas-accent);
+  border-radius: 0 9px 9px 0;
+  background: var(--atlas-soft, rgba(120,120,100,.07));
+}
+.region-card__caution strong,
+.stay-card__caution strong {
+  display: block;
+  margin-bottom: .18rem;
+  color: var(--atlas-accent-dark);
+  font-size: .72rem;
+  font-weight: 800;
+}
+.region-card__caution p,
+.stay-card__caution p {
+  margin: 0;
+  color: var(--atlas-ink);
+  font-size: .82rem;
+  line-height: 1.5;
+}
+.region-card__details,
+.stay-card__details {
+  margin-top: .7rem;
+  padding-top: .65rem;
+  border-top: 1px solid var(--atlas-line);
+}
+.region-card__details summary,
+.stay-card__details summary {
+  color: var(--atlas-accent-dark);
+  cursor: pointer;
+  font-size: .78rem;
+  font-weight: 750;
+  line-height: 1.45;
+  list-style: none;
+}
+.region-card__details summary::-webkit-details-marker,
+.stay-card__details summary::-webkit-details-marker { display: none; }
+.region-card__details summary::after,
+.stay-card__details summary::after {
+  content: "+";
+  float: right;
+  color: var(--atlas-muted);
+  font-size: 1rem;
+  font-weight: 500;
+}
+.region-card__details[open] summary::after,
+.stay-card__details[open] summary::after { content: "−"; }
+.region-card__details summary:focus-visible,
+.stay-card__details summary:focus-visible {
+  outline: 2px solid var(--atlas-accent);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+.region-card__details-content,
+.stay-card__details-content {
+  padding-top: .55rem;
+  color: var(--atlas-muted);
+  font-size: .82rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.stay-card__sources { display: flex; flex-wrap: wrap; gap: .2rem 1rem; }
+.stay-card__sources .stay-card__source { margin-bottom: 0; }
+
+
 /* Painel de visto — resumo operacional após os indicadores da viagem */
 .visa-status { margin: 1.1rem 0 2rem; padding: clamp(1rem, 2.5vw, 1.35rem); border: 1px solid var(--atlas-line); border-left: 4px solid var(--atlas-accent); border-radius: 14px; background: var(--atlas-card); }
 .visa-status__header { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: .6rem 1rem; }
