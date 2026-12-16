@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 2.5  
+**Versão:** 2.6  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -485,4 +485,12 @@ Os três indicadores de hospedagem usam `trip/indicator.html` na variante `chip`
 - Implementar a severidade por `caution_level="warning"` ou `caution_level="critical"`; sem atributo ou com `neutral`, usar o painel neutro compartilhado `.atlas-caution`. O padrão do componente permanece warning para chamadas antigas, preservando compatibilidade até revisão explícita.
 - Informações que alterem elegibilidade, custo ou segurança continuam visíveis fora de `details`, independentemente da severidade. Details servem para contexto complementar, nunca para esconder pendências decisórias.
 
-**Versão:** 2.5 — 16/12/2026. Alinha a tipografia dos chips de hospedagem ao contrato compartilhado com restaurantes e gastronomia. Atualiza o contrato visual dos indicadores compactos, removendo títulos visíveis e preservando identificação acessível. Mantém os critérios de pesquisa territorial, seleção e fontes.
+**Versão:** 2.6 — 16/12/2026. Reorganiza links junto à identificação e define subseções recolhíveis para preço/datas e quarto/privacidade, mantendo pendências decisórias expostas. Alinha a tipografia dos chips de hospedagem ao contrato compartilhado com restaurantes e gastronomia. Atualiza o contrato visual dos indicadores compactos, removendo títulos visíveis e preservando identificação acessível. Mantém os critérios de pesquisa territorial, seleção e fontes.
+
+
+### 2.6 — 16/12/2026: links junto à identidade e subseções recolhíveis
+
+- Links oficiais e canais consultados devem aparecer logo abaixo do nome/localização, junto à identificação da hospedagem, seguindo a organização visual dos cards de restaurantes. Não repetir esses links no rodapé do card.
+- “Preço e datas” e “Quarto e privacidade” são subseções independentes implementadas com `details/summary`, em painéis equivalentes aos detalhes do card de restaurante.
+- Condições e pendências que possam alterar elegibilidade, custo, segurança ou experiência permanecem visíveis fora de `details`; não ocultá-las em subseções recolhíveis.
+- Preservar rótulos claros para canais oficiais e de terceiros, sem sugerir que links de terceiros sejam reservas oficiais.
