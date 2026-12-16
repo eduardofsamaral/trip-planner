@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.8  
+**Versão:** 3.9  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -188,13 +188,6 @@ Hierarquia preferida:
 
 Para cada afirmação importante, associar fonte direta e data de consulta. Separar fontes sobre a história do prato das fontes que comprovam a oferta atual em um restaurante.
 
-# Skill — Guia de Gastronomia Local
-
-**Versão:** 2.9  
-**Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
-
-> Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
-
 ## 10. Formato da resposta
 
 Aplicar obrigatoriamente o [Padrão Visual Compartilhado](./Padrao_Visual_Compartilhado.md), inclusive quando esta Skill for usada isoladamente. A gastronomia deve ser apresentada como experiência visual, não como inventário textual: abrir com imagens representativas da cultura alimentar local; ilustrar pratos e bebidas prioritários; usar fichas visuais com nome local, fotografia, descrição sensorial, ingredientes centrais e contexto; e apresentar restaurantes em fichas próprias com imagens do local ou do prato quando disponíveis. Não usar uma fotografia genérica como se comprovasse a composição de uma receita ou a oferta atual de um restaurante.
@@ -344,10 +337,11 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 - **3.7 — 16/12/2026:** padronizados os títulos das subseções de restaurantes e criados blocos próprios para endereço/contato e fontes/canais, sem reutilizar classes visuais dos cards de pratos.
 - **3.8 — 16/12/2026:** definidos quatro indicadores decisórios de restaurantes — especialidade/menu, localização, funcionamento e faixa de preço — com endereço completo separado da localização resumida e classificação de preço baseada em evidências.
 - **3.9 — 16/12/2026:** definido fallback ilustrado para cards de pratos sem fotografia, preservando a composição quadrada, a paleta suave e a semântica decorativa.
+- **3.10 — 16/12/2026:** consolidado o contrato editorial de restaurantes: especialidade/menu, localização e faixa de preço fundamentada como indicadores; funcionamento em linha operacional; preços de pratos separados da faixa geral; links oficiais identificados separadamente de terceiros. Removido o bloco introdutório legado da versão 2.9.
 
 
 ### Indicadores e chips gastronômicos — contratos visuais vigentes
-**Restaurantes:** os indicadores informativos dos cards de restaurantes usam `trip/indicator.html`: texto à esquerda, ícone à direita, nota abaixo do valor, fundo `--atlas-card`, borda `--atlas-line` e raio `--atlas-radius-lg`. Aplicar os quatro fatos decisórios quando houver dados sustentados: especialidade/menu, localização resumida, funcionamento e faixa de preço; não inventar valores ausentes.
+**Restaurantes:** os indicadores informativos dos cards de restaurantes usam `trip/indicator.html`: texto à esquerda, ícone à direita, nota abaixo do valor, fundo `--atlas-card`, borda `--atlas-line` e raio `--atlas-radius-lg`. A sequência editorial é: especialidade/menu, localização resumida e faixa de preço geral. Omitir a faixa quando não houver base comparável; não inferi-la a partir de um prato isolado. Funcionamento não integra a grade: apresentar como linha operacional curta nos detalhes ou alerta externo quando afetar a decisão de visita. Preço de prato/tamanho/menu deve permanecer separado da faixa geral do estabelecimento.
 
 **Pratos e bebidas:** os fatos curtos dos cards de pratos permanecem chips decorativos, não indicadores decisórios. Preservar o padrão aprovado da imagem: ícone de 16 × 16 px à esquerda, texto em linha, cápsula com fundo `--atlas-soft` e borda suave. Usar até três chips, apenas para fatos úteis e fundamentados (por exemplo, momento de consumo, categoria culinária ou característica marcante). Não usar `trip/indicator.html`, não deslocar o ícone para a direita e não aplicar o fundo `--atlas-card` nesses chips.
 
