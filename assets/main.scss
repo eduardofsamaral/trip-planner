@@ -1233,8 +1233,9 @@ img { border-radius: 12px; }
 .food-card--dish .food-card__dish-summary { min-width: 0; }
 .food-card--dish .food-card__lead { max-width: 72ch; margin: .05rem 0 .45rem; font-size: .88rem; line-height: 1.48; }
 .food-card--dish .food-card__facts { display: flex; flex-wrap: wrap; gap: .35rem; margin: 0; }
-.food-card--dish .food-card__chip { display: inline-flex; flex-wrap: wrap; gap: .2rem; padding: .22rem .5rem; border: 1px solid var(--atlas-line); border-radius: 999px; background: var(--atlas-card); color: var(--atlas-muted); font-size: .68rem; line-height: 1.35; }
-.food-card--dish .food-card__chip strong { color: var(--atlas-accent-dark); font-weight: 700; }
+.food-card--dish .food-card__chip { display: inline-flex; align-items: center; gap: .35rem; padding: .22rem .5rem; border: 1px solid var(--atlas-line); border-radius: 999px; background: var(--atlas-card); color: var(--atlas-muted); font-size: .7rem; line-height: 1.35; }
+.food-card--dish .food-card__chip img { display: block; flex: 0 0 16px; width: 16px; height: 16px; object-fit: contain; opacity: .82; }
+.food-card--dish .food-card__chip > span { min-width: 0; }
 .food-card--dish .food-card__more { margin: .15rem 0 0; padding-top: .7rem; border-top: 1px solid var(--atlas-line); }
 .food-card--dish .food-card__more summary { display: inline-flex; align-items: center; gap: .35rem; color: var(--atlas-accent-dark); cursor: pointer; font-size: .72rem; font-weight: 700; line-height: 1.4; }
 .food-card--dish .food-card__more summary:focus-visible { outline: 2px solid var(--atlas-accent); outline-offset: 3px; border-radius: 3px; }
