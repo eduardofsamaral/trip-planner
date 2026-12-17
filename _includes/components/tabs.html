@@ -9,6 +9,6 @@
     {% assign parts = item | split: ":" %}
     {% assign tab_id = parts[0] | strip %}
     {% assign tab_label = parts[1] | strip %}
-    <button class="tabs__tab" id="city-tab-{{ tab_id | escape }}" type="button" role="tab" data-tab-trigger="{{ tab_id | escape }}" aria-controls="city-panel-{{ tab_id | escape }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" tabindex="{% if forloop.first %}0{% else %}-1{% endif %}">{{ tab_label | escape }}</button>
+    <button class="tabs__tab" id="{{ include.id | escape }}-tab-{{ tab_id | escape }}" type="button" role="tab" data-tab-trigger="{{ tab_id | escape }}" aria-controls="{{ include.id | escape }}-panel-{{ tab_id | escape }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" tabindex="{% if forloop.first %}0{% else %}-1{% endif %}">{{ tab_label | escape }}</button>
   {% endfor %}
 </div>
