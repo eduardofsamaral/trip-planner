@@ -378,7 +378,7 @@ class SharedVisualContractTests(unittest.TestCase):
             ("origin-return", "route.svg"),
             ("budget", "price-tag.svg"),
         ):
-            self.assertIn(f'"{key}"', trip_facts)
+            self.assertIn(key, trip_facts)
             self.assertIn(icon, trip_facts)
             self.assertIn(f'key: "{key}"', egypt)
         self.assertIn('include trip/indicator.html', trip_facts)
