@@ -1,4 +1,9 @@
 {%- assign heading_level = include.heading_level | default: 5 -%}
+{%- assign detail_title_tag = "p" -%}
+{%- case heading_level -%}
+  {%- when 4 or "4" -%}{%- assign detail_title_tag = "h5" -%}
+  {%- when 5 or "5" -%}{%- assign detail_title_tag = "h6" -%}
+{%- endcase -%}
 <article class="food-card food-card--dish" aria-label="{{ include.title | escape }}">
     <div class="food-card__dish-row">
       {% if include.image %}
@@ -27,18 +32,18 @@
       </div>
     </div>
     {% if include.image_caption_html %}<div class="food-card__dish-credit">{{ include.image_caption_html }}</div>{% endif %}
-    {% if include.detail1_title or include.detail2_title or include.where_title or include.links_html or include.caution %}
+    {% if include.detail1_title or include.detail2_title or include.where_title or include.links_html %}
       <details class="food-card__more">
         <summary>Ingredientes, experiência e onde encontrar</summary>
         <div class="food-card__more-content">
           <div class="food-card__details">
-            {% if include.detail1_title and include.detail1_content %}<section class="food-card__detail"><h6 class="food-card__detail-title"><img src="{{ '/assets/icons/leaf.svg' | relative_url }}" alt="" aria-hidden="true">{{ include.detail1_title | escape }}</h6>{{ include.detail1_content | markdownify }}</section>{% endif %}
-            {% if include.detail2_title and include.detail2_content %}<section class="food-card__detail"><h6 class="food-card__detail-title"><img src="{{ '/assets/icons/cooking-pot.svg' | relative_url }}" alt="" aria-hidden="true">{{ include.detail2_title | escape }}</h6>{{ include.detail2_content | markdownify }}</section>{% endif %}
+            {% if include.detail1_title and include.detail1_content %}{% capture food_section_content %}{{ include.detail1_content | markdownify }}{% endcapture %}{% include trip/info-section.html class="food-card__detail" title_class="food-card__detail-title" content_class="food-card__detail-content" title=include.detail1_title title_tag=detail_title_tag icon="/assets/icons/leaf.svg" content=food_section_content %}{% endif %}
+            {% if include.detail2_title and include.detail2_content %}{% capture food_section_content %}{{ include.detail2_content | markdownify }}{% endcapture %}{% include trip/info-section.html class="food-card__detail" title_class="food-card__detail-title" content_class="food-card__detail-content" title=include.detail2_title title_tag=detail_title_tag icon="/assets/icons/cooking-pot.svg" content=food_section_content %}{% endif %}
           </div>
           {% if include.where_title and include.where_content %}<div class="food-card__where"><strong><img src="{{ '/assets/icons/map-pin.svg' | relative_url }}" alt="" aria-hidden="true">Onde encontrar</strong>{{ include.where_content | markdownify }}</div>{% endif %}
           {% if include.links_html %}<div class="food-card__links"><strong class="food-card__links-label"><img src="{{ '/assets/icons/link.svg' | relative_url }}" alt="" aria-hidden="true">Fontes e canais</strong>{{ include.links_html }}</div>{% endif %}
-          {% if include.caution %}<p class="atlas-caution atlas-caution--warning food-card__caution"><strong>{{ include.caution_label | default: "Atenção" | escape }}:</strong> {{ include.caution | escape }}</p>{% endif %}
         </div>
       </details>
     {% endif %}
+    {% if include.caution %}<p class="atlas-caution atlas-caution--warning food-card__caution"><strong>{{ include.caution_label | default: "Atenção" | escape }}:</strong> {{ include.caution | escape }}</p>{% endif %}
 </article>
