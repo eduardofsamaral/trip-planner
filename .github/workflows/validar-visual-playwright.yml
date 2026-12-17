@@ -22,7 +22,8 @@ jobs:
       - name: Obter código da branch da PR
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          ref: ${{ github.event.pull_request.head.ref || github.ref_name }}
+          repository: ${{ github.event.pull_request.head.repo.full_name || github.repository }}
 
       - name: Preparar Python
         uses: actions/setup-python@v5
