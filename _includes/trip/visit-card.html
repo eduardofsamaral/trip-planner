@@ -1,59 +1,39 @@
-<div class="visit-card">
-{%- assign visit_heading_level = include.heading_level | default: 5 -%}
-{%- assign visit_title = include.title -%}
-{%- assign visit_intro = include.intro -%}
-{%- assign visit_essential = include.essential -%}
-{%- assign visit_image = include.image -%}
-{%- assign visit_image_alt = include.image_alt -%}
-{%- assign visit_image_caption = include.image_caption -%}
-{% capture visit_detail_1_content %}{{ include.detail1_content }}{% endcapture %}
-{% capture visit_detail_2_content %}{{ include.detail2_content }}{% endcapture %}
-{% capture visit_detail_3_content %}{{ include.detail3_content }}{% endcapture %}
-{% capture visit_detail_4_content %}{{ include.detail4_content }}{% endcapture %}
-{% capture visit_detail_5_content %}{{ include.detail5_content }}{% endcapture %}
-{% capture visit_detail_6_content %}{{ include.detail6_content }}{% endcapture %}
-{% capture visit_detail_7_content %}{{ include.detail7_content }}{% endcapture %}
-{% capture visit_detail_8_content %}{{ include.detail8_content }}{% endcapture %}
-{% include trip/experience-card.html
-  heading_level=visit_heading_level
-  title=visit_title
-  show_priority=false
-  visit_mode=true
-  image=visit_image
-  image_alt=visit_image_alt
-  image_caption=visit_image_caption
-  intro=visit_intro
-  essential=visit_essential
-  stat1_label="Dinâmica logística"
-  stat1_icon="/assets/icons/route.svg"
-  stat1_value=include.dynamics
-  stat2_label="Duração porta a porta"
-  stat2_icon="/assets/icons/timer.svg"
-  stat2_value=include.total_duration
-  stat2_note=include.total_duration_note
-  stat3_label="Origem"
-  stat3_icon="/assets/icons/map-pin.svg"
-  stat3_value=include.origin
-  stat4_label="Modalidade de referência"
-  stat4_icon="/assets/icons/route.svg"
-  stat4_value=include.primary_mode
-  stat4_note=include.primary_mode_note
-  detail1_title=include.detail1_title
-  detail1_content=visit_detail_1_content
-  detail2_title=include.detail2_title
-  detail2_content=visit_detail_2_content
-  detail3_title=include.detail3_title
-  detail3_content=visit_detail_3_content
-  detail4_title=include.detail4_title
-  detail4_content=visit_detail_4_content
-  detail5_title=include.detail5_title
-  detail5_content=visit_detail_5_content
-  detail6_title=include.detail6_title
-  detail6_content=visit_detail_6_content
-  detail7_title=include.detail7_title
-  detail7_content=visit_detail_7_content
-  detail8_title=include.detail8_title
-  detail8_content=visit_detail_8_content
-%}
-
-</div>
+{%- assign has_details = false -%}
+{%- for slot in (1..8) -%}
+  {%- assign title_key = "detail" | append: slot | append: "_title" -%}
+  {%- if include[title_key] -%}{%- assign has_details = true -%}{%- endif -%}
+{%- endfor -%}
+<section class="visit-card" aria-label="Logística da visita">
+  <header class="visit-card__header">
+    <h6 class="visit-card__title">{{ include.title | default: "Bate-volta" | escape }}</h6>
+    {% if include.route %}<p class="visit-card__route">{{ include.route | escape }}</p>{% endif %}
+  </header>
+  <div class="visit-card__stats" aria-label="Indicadores do bate-volta">
+    {% for slot in (1..5) %}
+      {% assign label_key = "stat" | append: slot | append: "_label" %}
+      {% assign value_key = "stat" | append: slot | append: "_value" %}
+      {% assign icon_key = "stat" | append: slot | append: "_icon" %}
+      {% assign note_key = "stat" | append: slot | append: "_note" %}
+      {% if include[label_key] and include[value_key] %}
+        {% include trip/indicator.html label=include[label_key] value=include[value_key] icon=include[icon_key] note=include[note_key] %}
+      {% endif %}
+    {% endfor %}
+  </div>
+  {% if include.summary %}<div class="visit-card__summary">{{ include.summary | markdownify }}</div>{% endif %}
+  {% if has_details %}
+    <details class="visit-card__disclosure">
+      <summary class="visit-card__disclosure-summary">Deslocamento, alternativas e cuidados</summary>
+      <div class="visit-card__details">
+        {% for slot in (1..8) %}
+          {% assign title_key = "detail" | append: slot | append: "_title" %}
+          {% assign content_key = "detail" | append: slot | append: "_content" %}
+          {% if include[title_key] and include[content_key] %}
+            {% assign visit_detail_title = include[title_key] %}
+            {% capture visit_section_content %}{{ include[content_key] | markdownify }}{% endcapture %}
+            {% include trip/info-section.html class="visit-card__detail" title_class="visit-card__detail-title" content_class="visit-card__detail-content" title=visit_detail_title title_tag="p" content=visit_section_content %}
+          {% endif %}
+        {% endfor %}
+      </div>
+    </details>
+  {% endif %}
+</section>
