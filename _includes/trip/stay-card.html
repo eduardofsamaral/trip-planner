@@ -45,24 +45,27 @@
       </div>
     </div>
   </div>
-  <dl class="stay-card__facts" aria-label="Detalhes da hospedagem">
-    {%- if stay.price -%}
-      <div class="stay-card__fact">
-        <details>
-          <summary><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true">Preço e datas</summary>
-          <dl class="stay-card__fact-content"><div><dt class="stay-card__fact-term">Preço e datas</dt><dd>{{ stay.price | escape }}</dd></div></dl>
-        </details>
+  {%- if stay.price or stay.privacy -%}
+    <details class="stay-card__more">
+      <summary>Preço, datas e acomodação</summary>
+      <div class="stay-card__more-content">
+        <div class="stay-card__facts" aria-label="Informações práticas da hospedagem">
+          {%- if stay.price -%}
+            <section class="stay-card__fact">
+              <p class="stay-card__fact-title"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><strong>Preço e datas</strong></p>
+              <div class="stay-card__fact-content">{{ stay.price | escape | newline_to_br }}</div>
+            </section>
+          {%- endif -%}
+          {%- if stay.privacy -%}
+            <section class="stay-card__fact">
+              <p class="stay-card__fact-title"><img src="{{ '/assets/icons/bed.svg' | relative_url }}" alt="" aria-hidden="true"><strong>Quarto e privacidade</strong></p>
+              <div class="stay-card__fact-content">{{ stay.privacy | escape | newline_to_br }}</div>
+            </section>
+          {%- endif -%}
+        </div>
       </div>
-    {%- endif -%}
-    {%- if stay.privacy -%}
-      <div class="stay-card__fact">
-        <details>
-          <summary><img src="{{ '/assets/icons/bed.svg' | relative_url }}" alt="" aria-hidden="true">Quarto e privacidade</summary>
-          <dl class="stay-card__fact-content"><div><dt class="stay-card__fact-term">Quarto e privacidade</dt><dd>{{ stay.privacy | escape }}</dd></div></dl>
-        </details>
-      </div>
-    {%- endif -%}
-  </dl>
+    </details>
+  {%- endif -%}
   {%- if stay.conditions -%}
     {%- assign caution_level = stay.caution_level | default: "warning" -%}
     <aside class="atlas-caution{% if caution_level == "warning" or caution_level == "critical" %} atlas-caution--{{ caution_level | escape }}{% endif %} stay-card__caution" aria-label="Condições, restrições e pendências">
