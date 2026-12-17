@@ -6,8 +6,8 @@ permalink: /metodo/design-tokens/
 
 # Design Tokens — Sistema Visual do Site
 
-**Versão:** 2.3  
-**Fonte de implementação:** `assets/main.scss`, bloco `:root`.  
+**Versão:** 2.4  
+**Fonte de implementação:** `assets/main.scss`, bloco `:root`. A nomenclatura vigente usa camadas `--ds-primitive-*`, `--ds-semantic-*` e papéis de tema `--theme-*`.  
 **Escopo:** tokens semânticos para a interface publicada. Não define a estrutura HTML nem o layout de componentes.
 
 ## 1. Princípios
@@ -19,7 +19,7 @@ permalink: /metodo/design-tokens/
 - Não substituir valores distintos por um token genérico quando isso reduzir contraste, hierarquia ou significado.
 - Breakpoints ficam documentados nesta página e aplicados diretamente em media queries; custom properties não são válidas como valores de breakpoint em `@media`.
 
-## 2. Catálogo de tokens
+## 2. Arquitetura e nomenclatura\n\n- `--ds-primitive-*` concentra valores-base sem intenção de componente.\n- `--ds-semantic-*` define papéis consumidos pelos componentes; é a API visual pública do sistema.\n- `--theme-*` fornece valores configuráveis do tema para contextos que precisam refletir a identidade ativa, inclusive elementos consumidos por JavaScript.\n- `--ds-component-*` só deve ser criado quando um valor específico de componente for justificado, documentado e reutilizável.\n- Valores literais ficam nas definições centrais dos tokens. Componentes e scripts consomem papéis semânticos ou de tema; não mantêm paletas próprias.\n- Os nomes `--atlas-*` eram a nomenclatura anterior e não devem ser reintroduzidos em novos consumidores. A migração de referências remanescentes em Skills e componentes especializados será concluída nas etapas correspondentes da Issue #228.\n\n## 3. Catálogo de tokens
 
 ### Compatibilidade e identidade existente
 
@@ -84,7 +84,7 @@ Famílias tipográficas: `--atlas-font-body` mantém a pilha sem serifa nativa d
 | `--atlas-focus-color` | Cor de foco visível |
 | `--atlas-motion-fast` | Duração curta de transição |
 
-## 3. Breakpoints de referência
+## 4. Breakpoints de referência
 
 Os breakpoints abaixo preservam os pontos já usados na folha de estilos; não devem ser alterados nesta prova de conceito:
 
@@ -96,7 +96,7 @@ Os breakpoints abaixo preservam os pontos já usados na folha de estilos; não d
 
 Usar o breakpoint mais próximo da necessidade real do componente. Não criar media query redundante ou quase coincidente sem evidência visual.
 
-## 4. Regras para adicionar tokens
+## 5. Regras para adicionar tokens
 
 1. Identificar a intenção visual e procurar um token existente com a mesma função.
 2. Se não existir, escolher nome semântico independente de componente e categoria coerente.
@@ -105,7 +105,7 @@ Usar o breakpoint mais próximo da necessidade real do componente. Não criar me
 5. Atualizar a implementação em `:root` e migrar os consumidores relevantes na mesma PR.
 6. Não criar token para um valor isolado que seja uma decisão estrutural/local (por exemplo, largura específica de uma imagem ou proporção exclusiva de um card).
 
-## 5. Propriedade dos componentes
+## 6. Propriedade dos componentes
 
 - Cada componente possui seu próprio HTML, classes estruturais, condicionais Liquid e regras de layout.
 - Componentes podem consumir os mesmos tokens e convenções de interação.
@@ -113,7 +113,7 @@ Usar o breakpoint mais próximo da necessidade real do componente. Não criar me
 - Se duas bases visuais precisarem ser idênticas, declarar os estilos em cada componente e compartilhar apenas os valores via tokens.
 - Alterar o layout de um componente não pode modificar outro componente incidentalmente.
 
-## 6. Acessibilidade e responsividade
+## 7. Acessibilidade e responsividade
 
 - Foco visível e contraste adequado são requisitos, não decoração opcional.
 - Estado, prioridade e confirmação devem ter rótulos textuais; cor e ícone são complementares.
@@ -121,7 +121,7 @@ Usar o breakpoint mais próximo da necessidade real do componente. Não criar me
 - Em telas estreitas, conteúdo deve reordenar sem perda de hierarquia ou rolagem horizontal do documento.
 - Não reduzir texto, ocultar alertas ou cortar conteúdo para fazer o componente caber.
 
-## 7. Biblioteca local de ícones SVG
+## 8. Biblioteca local de ícones SVG
 
 A biblioteca de ícones funcionais do projeto fica em `assets/icons/`. Os arquivos são SVGs locais, sem dependência de CDN, pacote JavaScript ou biblioteca remota.
 
@@ -142,11 +142,11 @@ A biblioteca de ícones funcionais do projeto fica em `assets/icons/`. Os arquiv
 | `shopping-bag.svg` | Conveniência | Comércio e serviços cotidianos |
 | `footsteps.svg` | Percurso e deslocamentos | Esforço físico em atrações e limitações de percurso em regiões |
 
-Os ícones seguem geometria `24 × 24`, traço arredondado de `1.8` e cor de acento `#37685b`. `currentColor` não é usado nos ícones funcionais para evitar variação acidental entre contextos. Ícones são decorativos quando acompanhados por rótulo textual: usar `alt=""` e `aria-hidden="true"`. Nunca depender apenas do pictograma para comunicar preço, horário, prioridade, segurança ou estado de reserva.
+Os ícones seguem geometria `24 × 24`, traço arredondado de `1.8` e cor derivada do papel semântico de acento do tema. `currentColor` não é usado nos ícones funcionais para evitar variação acidental entre contextos. Ícones são decorativos quando acompanhados por rótulo textual: usar `alt=""` e `aria-hidden="true"`. Nunca depender apenas do pictograma para comunicar preço, horário, prioridade, segurança ou estado de reserva.
 
 A biblioteca é intencionalmente pequena e semântica. `footsteps.svg` é a representação canônica de esforço físico e deslocamentos; `timer.svg`, de duração; `clock.svg`, de horários de funcionamento; `meal-time.svg`, de momento de consumo. Os antigos `footprints.svg`, `stopwatch.svg` e `meal.svg` foram retirados por duplicarem intenções já cobertas; `meal-time.svg` é um novo desenho distinto e aprovado para o conceito específico de refeição. Antes de criar um novo arquivo, verificar se um ícone existente representa a mesma intenção. Não duplicar variantes apenas por preferência estética. Imagens SVG devem usar caminho local com `relative_url`; não carregar bibliotecas externas ou emojis como substitutos de ícones funcionais do sistema.
 
-## 8. Aplicação piloto no Egito
+## 9. Aplicação piloto no Egito
 
 A biblioteca é aplicada aos componentes do piloto sem unificar suas estruturas:
 
@@ -228,4 +228,4 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 - A severidade depende do significado: trade-off cotidiano não é automaticamente um alerta; alergênicos, restrições e pendências que possam inviabilizar a decisão recebem destaque warning.
 
 - **2.2 — 16/12/2026:** dimensões responsivas de restaurantes ampliadas para 400 px, com proporção 13:8 e empilhamento mobile.
-- **2.3 — 16/12/2026:** fallback ilustrado WebP simplificado, de baixo contraste; cabeçalho de restaurante alinhado à hierarquia visual de hospedagem.
+- **2.4 — 17/12/2026:** introduz camadas primitivas, semânticas e de tema; migra os consumidores SCSS para `--ds-semantic-*` e conecta as cores do mapa aos papéis `--theme-map-*`, compartilhados entre CSS e JavaScript.\n- **2.3 — 16/12/2026:** fallback ilustrado WebP simplificado, de baixo contraste; cabeçalho de restaurante alinhado à hierarquia visual de hospedagem.
