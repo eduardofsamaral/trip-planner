@@ -263,3 +263,11 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 
 
 - **2.8 — 17/12/2026:** Lote D da Issue #228: migra pesos, tracking e entrelinha recorrentes de `Card`, `ListItemCard` e `HighlightCard` para tokens funcionais; substitui cores neutras e informativas equivalentes nas variantes de prioridade e mantém local a combinação exclusiva de destaque imperdível. Estrutura, conteúdo, geometria e layouts de domínio preservados.
+
+## 10. Consumo nos componentes gerais
+
+O Lote E aplica os papéis semânticos existentes aos componentes gerais quando a equivalência de intenção e valor é exata: raios `sm/md/lg/pill`, espessura padrão de borda, pesos funcionais, espaçamentos recorrentes e duração curta de movimento. Valores de composição (grids, proporções, alturas, dimensões de mídia, offsets e breakpoints) permanecem no contrato local quando não há papel compartilhado equivalente.
+
+O status operacional do catálogo continua distinto de Chip e de prioridade editorial. Alertas mantêm severidade própria; fatos de região permanecem descritivos e não são convertidos automaticamente em Indicator. `prefers-reduced-motion` reduz transições e animações não essenciais sem ocultar conteúdo ou estados.
+
+- **2.9 — 17/12/2026:** documenta o consumo dos tokens semânticos pelos componentes gerais e a regra transversal de movimento reduzido.

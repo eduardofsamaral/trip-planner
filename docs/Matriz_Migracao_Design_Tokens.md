@@ -1,6 +1,6 @@
 # Matriz de migração — Design Tokens
 
-> **Estado:** proposta operacional para revisão. Esta matriz consolida a auditoria da branch `main` após as PRs #235 e #236. Não declara inventário exaustivo de cada declaração SCSS; registra decisões por papel visual e consumidor para orientar a migração sem substituições mecânicas.
+ > **Estado:** matriz aprovada e em execução. A sequência foi aprovada antes da PR #238; os Lotes A–D foram concluídos nas PRs #238–#241, e o Lote E está em revisão nesta branch. A matriz não declara inventário exaustivo de cada declaração SCSS; registra decisões por papel visual e consumidor para orientar a migração sem substituições mecânicas.
 
 ## 1. Regras de decisão
 
@@ -87,4 +87,4 @@ Cada lote deve terminar com PR verificável. Não reabrir a auditoria geral a ca
 
 A triagem sintática feita em `assets/main.scss` encontrou declarações locais relevantes de tamanho/peso/entrelinha, espaçamento, raios, sombras e transições. Como a contagem simples não captura propriedades agrupadas na mesma linha nem todas as regras aninhadas, ela não deve ser apresentada como inventário exaustivo. A migração deve usar busca por propriedade e revisão dos consumidores em cada lote.
 
-**Aprovação necessária:** revisar esta matriz e a sequência dos lotes antes de iniciar mudanças de tokens/componentes. A criação deste documento não altera a implementação visual.
+**Estado de aprovação:** matriz e sequência aprovadas; alterações estruturais são executadas por lote, em PRs verificáveis. A inspeção visual em navegador e o fechamento dos critérios de validação permanecem etapas obrigatórias.

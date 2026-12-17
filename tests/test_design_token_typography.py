@@ -110,10 +110,10 @@ def test_lote_d_domain_cards_consume_functional_typography_tokens():
     scss = Path("assets/main.scss").read_text(encoding="utf-8")
     selectors = (".food-card", ".restaurant-card", ".stay-card", ".experience-card")
     blocks = [
-        body for selector, body in re.findall(r"([^{}]+)\\{([^{}]*)\\}", scss)
+        body for selector, body in re.findall(r"([^{}]+)\{([^{}]*)\}", scss)
         if any(name in selector for name in selectors)
     ]
-    combined = "\\n".join(blocks)
+    combined = "\n".join(blocks)
     assert "var(--ds-semantic-font-weight-bold)" in combined
     assert "var(--ds-semantic-font-weight-extrabold)" in combined
     assert "var(--ds-semantic-line-height-compact)" in combined
@@ -127,3 +127,28 @@ def test_lote_d_domain_card_neutral_and_info_priority_colors_are_semantic():
         assert "var(--ds-semantic-color-text-" in block
         assert "var(--ds-semantic-color-surface-" in block
         assert "var(--ds-semantic-color-border-" in block
+
+
+
+def test_lote_e_general_components_consume_existing_semantic_tokens():
+    scss = Path("assets/main.scss").read_text(encoding="utf-8")
+    general = (
+        ".home-hero", ".catalog-controls", ".trip-card", ".trip-overview",
+        ".trip-timeline__card", ".transport-card", ".region-card",
+        ".atlas-caution", ".visa-status", ".practical-card",
+    )
+    blocks = []
+    for selector, body in re.findall(r"([^{}]+)\{([^{}]*)\}", scss):
+        if any(name in selector for name in general):
+            blocks.append(body)
+    combined = "\n".join(blocks)
+    assert "var(--ds-semantic-radius-" in combined
+    assert "var(--ds-semantic-font-weight-" in combined
+    assert "var(--ds-semantic-space-" in combined
+
+
+def test_reduced_motion_is_respected_globally():
+    scss = Path("assets/main.scss").read_text(encoding="utf-8")
+    assert "@media (prefers-reduced-motion: reduce)" in scss
+    assert "transition-duration: .01ms !important" in scss
+    assert "animation-duration: .01ms !important" in scss

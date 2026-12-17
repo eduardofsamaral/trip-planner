@@ -213,3 +213,14 @@ Antes de entregar um documento, resposta ou página, verificar:
 - Funcionamento, preços e pagamento não devem compartilhar um mesmo bloco. Cada card tem título próprio, ícone contextual quando disponível e corpo Markdown.
 - A grade usa duas colunas em telas largas e uma coluna em telas estreitas, sem rolagem horizontal. Endereço/contato e fontes permanecem em blocos próprios abaixo da grade.
 - Conteúdo Markdown passado a includes Liquid deve usar quebras de linha reais. É proibido inserir as sequências literais `\\n` ou `\\n\\n` em strings entre aspas, pois serão exibidas como texto em vez de formar parágrafos. Preferir variáveis `capture` com parágrafos separados e aplicar `markdownify`.
+
+## 13. Tokens nos componentes gerais
+
+Os componentes gerais devem consumir os papéis semânticos de tipografia, espaçamento, forma, borda, superfície, estado e movimento quando a intenção coincidir exatamente. Não aproximar valores apenas por semelhança numérica nem tokenizar geometria de composição.
+
+- Status de viagem é estado operacional, não Chip de prioridade.
+- Prioridade editorial permanece separada de status e severidade.
+- Fatos de região são descrições contextuais; não se tornam Indicator automaticamente.
+- Alertas mantêm níveis de severidade e conteúdo decisório visível.
+- Timeline, transporte, mapa, galeria e capítulos preservam suas composições e dados próprios.
+- Em `prefers-reduced-motion: reduce`, remover movimento não essencial sem prejudicar orientação, feedback ou compreensão do estado.
