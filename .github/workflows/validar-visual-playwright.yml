@@ -1,0 +1,92 @@
+name: Validar responsividade com Playwright
+
+on:
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: visual-playwright-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  visual-tests:
+    name: Playwright responsivo
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Obter código da branch da PR
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Preparar conteúdo público
+        run: python3 scripts/prepare_public_content.py
+
+      - name: Construir site Jekyll
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Instalar dependências Playwright
+        working-directory: tools/visual-tests
+        run: |
+          npm install
+          npx playwright install --with-deps chromium
+
+      - name: Preparar caminho local compatível com GitHub Pages
+        run: |
+          mkdir -p .playwright-preview
+          ln -s "$GITHUB_WORKSPACE/_site" .playwright-preview/trip-planner
+
+      - name: Iniciar prévia local do site
+        run: |
+          python3 -m http.server 4173 --directory .playwright-preview > /tmp/playwright-preview.log 2>&1 &
+          echo $! > /tmp/playwright-preview.pid
+          for attempt in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:4173/trip-planner/ > /dev/null; then
+              exit 0
+            fi
+            sleep 1
+          done
+          cat /tmp/playwright-preview.log
+          exit 1
+
+      - name: Executar testes responsivos
+        working-directory: tools/visual-tests
+        env:
+          PLAYWRIGHT_BASE_URL: http://127.0.0.1:4173
+        run: npm run test:visual
+
+      - name: Encerrar prévia local
+        if: always()
+        run: |
+          if [ -f /tmp/playwright-preview.pid ]; then
+            kill "$(cat /tmp/playwright-preview.pid)" || true
+          fi
+
+      - name: Publicar screenshots, traces e relatório
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-visual-${{ github.event.pull_request.number || github.run_number }}
+          path: |
+            tools/visual-tests/test-results/
+            tools/visual-tests/playwright-report/
+          if-no-files-found: warn
+          retention-days: 14
