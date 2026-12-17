@@ -296,3 +296,14 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 
 - **1.3 — 17/12/2026:** separa `RestaurantCard` e `StayCard` como componentes de domínio independentes.
 - **1.4 — 17/12/2026:** distingue componentes visuais, componentes de domínio e padrões de composição; aprova `EntityCard` como moldura externa e `InfoSection` como contrato visual de subseção; classifica `HighlightCard` e `CardListItem` como contratos visuais.
+
+## 1.6 Tokens e validação dos componentes gerais
+
+Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capítulo de cidade, região, alertas, visto e preparação prática) consomem tokens semânticos por intenção. A migração não os transforma em um componente genérico nem altera seus dados ou hierarquia.
+
+- Status do roteiro continua operacional e textual; não é Chip.
+- Prioridade editorial, fato descritivo e severidade de alerta continuam contratos distintos.
+- Geometria intrínseca de mapa, galeria, grid e mídia permanece local quando não há papel reutilizável.
+- Movimento reduzido é aplicado globalmente, preservando conteúdo e estados.
+
+**Histórico:** **1.6 — 17/12/2026:** registra a aplicação dos tokens semânticos e o requisito de movimento reduzido aos componentes gerais.
