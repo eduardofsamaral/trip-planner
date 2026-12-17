@@ -382,5 +382,4 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 
 - **3.19 — 16/12/2026:** subseções de restaurantes separadas em oferta/menu, funcionamento, preços e pagamento; conteúdo longo deve usar Markdown com quebras reais, nunca sequências literais `\\n` em parâmetros Liquid.
 
-
 - **3.20 — 17/12/2026:** alinha os detalhamentos de pratos ao contrato semântico de `InfoSection` e torna explícita a posição externa e sempre visível dos alertas alimentares.
