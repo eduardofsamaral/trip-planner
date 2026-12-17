@@ -281,6 +281,8 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertIn('node.tag != "h6"', validator)
         self.assertIn('and has_class(node, "info-section__title")', validator)
         self.assertIn('"p", "h2", "h3", "h4", "h5", "h6"', validator)
+        self.assertIn('"restaurant-card": "restaurant-card__detail"', validator)
+        self.assertIn('detail_class = detail_classes[card_class]', validator)
 
     def test_experience_detail_surface_is_not_limited_to_feature_modifier(self):
         self.assertIn(".experience-card__detail {", SCSS)
