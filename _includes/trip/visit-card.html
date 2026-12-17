@@ -3,7 +3,7 @@
   {%- assign title_key = "detail" | append: slot | append: "_title" -%}
   {%- if include[title_key] -%}{%- assign has_details = true -%}{%- endif -%}
 {%- endfor -%}
-<section class="visit-card" aria-label="Logística da visita">
+<section class="visit-card" id="{{ include.id | escape }}" aria-label="Logística da visita">
   {% include components/chapter-header.html
     variant="visit"
     id=include.id
@@ -30,6 +30,11 @@
     {% endfor %}
   </div>
   {% if include.summary %}<div class="visit-card__summary">{{ include.summary | markdownify }}</div>{% endif %}
+  {% if include.transport_content %}
+    <div class="visit-card__transport" aria-label="Comparação de transporte da excursão">
+      {{ include.transport_content }}
+    </div>
+  {% endif %}
   {% if has_details %}
     <details class="visit-card__disclosure">
       <summary class="visit-card__disclosure-summary">Deslocamento, alternativas e cuidados</summary>

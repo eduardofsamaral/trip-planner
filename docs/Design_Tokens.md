@@ -158,7 +158,10 @@ A biblioteca de ícones funcionais do projeto fica em `assets/icons/`. Os arquiv
 | `star.svg` | Avaliação | Nota/avaliação, sempre acompanhada de contexto textual |
 | `calendar-check.svg` | Reserva | Reserva necessária ou canal de agendamento |
 | `bed.svg` | Hospedagem | Identificação visual de propriedade |
-| `train.svg` | Acesso/transporte | Acesso por transporte ou estação |
+| `train.svg` | Acesso ferroviário | Acesso por trem ou estação ferroviária |
+| `bus.svg` | Excursão rodoviária | Ônibus e excursões rodoviárias compartilhadas |
+| `car.svg` | Transfer rodoviário privado | Carro com motorista ou transfer privado |
+| `clipboard-check.svg` | Checklist e conferência | Verificações antes de contratar ou executar uma atividade |
 | `shopping-bag.svg` | Conveniência | Comércio e serviços cotidianos |
 | `footsteps.svg` | Percurso e deslocamentos | Esforço físico em atrações e limitações de percurso em regiões |
 
@@ -193,6 +196,7 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 - **1.9 — 16/12/2026:** validação final do isolamento de `food-card` e `restaurant-card`; regras de grade e tipografia passam a ser declaradas separadamente por componente, e estilos legados sem correspondência no HTML do restaurante são removidos.
 - **2.0 — 16/12/2026:** adicionado `meal-time.svg` para momento de consumo, separando-o de `clock.svg` (funcionamento) e `utensils.svg` (perfil culinário).
 - **2.1 — 16/12/2026:** chips de restaurante alinhados visualmente aos chips gastronômicos, mantendo classes e estrutura próprias; fallback ilustrado minimalista em WebP, discreto e de baixo contraste, proporção 13:8 e largura máxima de 400 px; cabeçalho alinhado à hierarquia de hospedagem.
+- **2.2 — 17/12/2026:** adicionados `bus.svg` para modalidade rodoviária e `clipboard-check.svg` para conferência pré-contratação, evitando reutilizar ícones de rota e reserva em significados distintos.
 
 
 ## 8. Convenção cromática dos títulos e subseções
