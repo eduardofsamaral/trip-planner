@@ -165,6 +165,7 @@ A biblioteca é aplicada aos componentes do piloto sem unificar suas estruturas:
 - `restaurant-card`: `utensils.svg` para especialidade; `map-pin.svg` para localização; `price-tag.svg` para faixa de preço quando houver esse campo. Os três fatos são apresentados como chips compactos com ícone à esquerda; `clock.svg` permanece reservado à linha operacional de funcionamento.
 - `region-card`: `train.svg`, `shopping-bag.svg` e `footsteps.svg` para os três fatos equivalentes de acesso, conveniência e limitações/deslocamentos; todos usam o padrão em linha `.region-card__fact`, com ícone à esquerda, título e descrição.
 - `stay-card`: `bed.svg` para identificação de hospedagem.
+- `restaurant-card`: `credit-card.svg` para a subseção Pagamento.
 
 Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é contextual: `experience-card` e `restaurant-card` usam `24 × 24 px`; `food-card` usa `16 × 16 px` nos chips compactos; `region-card` usa `1.1rem` nas linhas factuais; `stay-card` usa `1.15rem` dentro do contêiner de identidade de `2rem`. Não ampliar os ícones compactos automaticamente: preservar a hierarquia e o espaço disponível de cada componente.
 `food-card` e `restaurant-card` mantêm layouts, classes e contratos independentes. `experience-card` mantém seu destaque visual, ordem de indicadores e disclosure. Ícones sem dado correspondente (por exemplo, avaliação e reserva) não devem ser inseridos apenas para preencher a biblioteca. A migração dos demais roteiros depende de validação própria e não é automática.
@@ -240,3 +241,6 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 - **2.2 — 16/12/2026:** dimensões responsivas de restaurantes ampliadas para 400 px, com proporção 13:8 e empilhamento mobile.
 - **2.4 — 17/12/2026:** introduz camadas primitivas, semânticas e de tema; migra os consumidores SCSS para `--ds-semantic-*` e conecta as cores do mapa aos papéis `--theme-map-*`, compartilhados entre CSS e JavaScript.
 - **2.3 — 16/12/2026:** fallback ilustrado WebP simplificado, de baixo contraste; cabeçalho de restaurante alinhado à hierarquia visual de hospedagem.
+
+
+- **2.5 — 17/12/2026:** adiciona `credit-card.svg` ao vocabulário de ícones para identificar a subseção Pagamento em `restaurant-card`.
