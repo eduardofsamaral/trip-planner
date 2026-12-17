@@ -386,9 +386,7 @@ def validate(path):
         for expected in expected_visits[visit_id]:
             if expected not in visit_text:
                 raise ValueError(f"VisitCard {visit_id}: informação logística ausente: {expected!r}")
-        if not any(has_class(parent, "transport-card") for parent in ancestors(visit)):
-            pass
-        elif any(has_class(parent, "transport-card") for parent in ancestors(visit)):
+        if any(has_class(parent, "transport-card") for parent in ancestors(visit)):
             raise ValueError(f"VisitCard {visit_id}: comparação de transporte não pode estar aninhada no bate-volta")
 
     # Saqqara/Mênfis e Abu Simbel são excursões subordinadas às respectivas
