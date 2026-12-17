@@ -965,8 +965,6 @@ pavilhões, colunatas, relevos e paisagem da ilha.
 
 #### Visitas desde Aswan
 
-##### Abu Simbel — excursão compartilhada organizada
-
 {% capture visit_abu_caption %}
 Foto: David Mateos García, Wikimedia Commons, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Abu_Simbel.jpg">origem</a>.
 {% endcapture %}
@@ -1000,7 +998,7 @@ Fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
 <p><strong>Horário publicado pelo Ministério: 06h–17h, diariamente.</strong> O portal oficial de venda informa última entrada às 16h no horário de inverno. Não tratar 17h como horário de última admissão: planejar chegada até 16h e reconfirmar a regra na data da visita. <a href="https://egymonuments.gov.eg/archaeological-sites/abu-simbel/">Ministério — Abu Simbel</a> · <a href="https://egymonuments.com/locations/details/AbuSimbel">Portal oficial — horário e última entrada</a>.</p>
 {% endcapture %}
 {% include trip/visit-card.html
-  heading_level="6"
+  heading_level="5"
   title="Abu Simbel — templos de Ramsés II e Nefertari"
   image="https://commons.wikimedia.org/wiki/Special:FilePath/Abu_Simbel.jpg?width=960"
   image_alt="Templos de Abu Simbel"
