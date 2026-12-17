@@ -21,13 +21,13 @@
   }).addTo(map);
 
   const theme = getComputedStyle(element);
-  const themeColor = (token, fallback) => theme.getPropertyValue(token).trim() || fallback;
+  const themeColor = token => theme.getPropertyValue(token).trim();
   const mapColors = {
-    route: themeColor("--theme-map-route", "#37685b"),
-    marker: themeColor("--theme-map-marker", "#244b42"),
-    markerFill: themeColor("--theme-map-marker-fill", "#37685b"),
-    optionalMarker: themeColor("--theme-map-optional-marker", "#8a7651"),
-    optionalMarkerFill: themeColor("--theme-map-optional-marker-fill", "#e9e1d1")
+    route: themeColor("--theme-map-route"),
+    marker: themeColor("--theme-map-marker"),
+    markerFill: themeColor("--theme-map-marker-fill"),
+    optionalMarker: themeColor("--theme-map-optional-marker"),
+    optionalMarkerFill: themeColor("--theme-map-optional-marker-fill")
   };
 
   const route = config.route || points.filter(point => !point.optional).map(point => [point.lat, point.lon]);
