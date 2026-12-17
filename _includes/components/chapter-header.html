@@ -1,0 +1,42 @@
+{% if include.variant == "visit" %}
+<header class="trip-visit-chapter" aria-labelledby="{{ include.id | default: 'visit' | escape }}-title">
+  <div class="trip-visit-chapter__topline">
+    <p class="trip-visit-chapter__eyebrow">{{ include.eyebrow | escape }}</p>
+    {% if include.badge %}<span class="trip-visit-chapter__badge">{{ include.badge | escape }}</span>{% endif %}
+  </div>
+  <div class="trip-visit-chapter__identity">
+    <div class="trip-visit-chapter__copy">
+      <h5 id="{{ include.id | default: 'visit' | escape }}-title">{{ include.title | escape }}</h5>
+      {% if include.description %}<p>{{ include.description | escape }}</p>{% endif %}
+    </div>
+  </div>
+  {% if include.route %}
+    <div class="trip-visit-chapter__route">
+      {% if include.route_icon %}<img src="{{ include.route_icon | relative_url }}" alt="" aria-hidden="true">{% endif %}
+      <span>{{ include.route | escape }}</span>
+    </div>
+  {% endif %}
+</header>
+{% else %}
+<header class="trip-city-chapter" id="{{ include.id | escape }}" aria-labelledby="{{ include.id | escape }}-title">
+  <div class="trip-city-chapter__topline">
+    <p class="trip-city-chapter__eyebrow">{{ include.eyebrow | escape }}</p>
+    {% if include.badge %}<span class="trip-city-chapter__nights">{{ include.badge | escape }}</span>{% endif %}
+  </div>
+  <div class="trip-city-chapter__identity">
+    <div class="trip-city-chapter__copy">
+      <h3 id="{{ include.id | escape }}-title">{{ include.title | escape }}</h3>
+      {% if include.description %}<p>{{ include.description | escape }}</p>{% endif %}
+    </div>
+    {% if include.icon %}
+      <span class="trip-city-chapter__profile" role="img" aria-label="{{ include.icon_label | default: 'Perfil da cidade-base' | escape }}">{{ include.icon | escape }}</span>
+    {% endif %}
+  </div>
+  {% if include.arrival %}
+    <div class="trip-city-chapter__arrival">
+      {% if include.arrival_icon %}<span aria-hidden="true">{{ include.arrival_icon | escape }}</span>{% endif %}
+      <span>{{ include.arrival | escape }}</span>
+    </div>
+  {% endif %}
+</header>
+{% endif %}
