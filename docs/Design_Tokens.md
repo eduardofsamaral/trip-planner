@@ -54,8 +54,12 @@ permalink: /metodo/design-tokens/
 | `--ds-semantic-font-size-xs/sm/md/lg` | Escala compacta de texto |
 | `--ds-semantic-line-height-tight` | Entrelinha de títulos |
 | `--ds-semantic-line-height-body` (`1.68`) | Entrelinha de leitura |
+| `--ds-semantic-line-height-compact` (`1.35`) | Entrelinha compacta de rótulos e valores funcionais |
+| `--ds-semantic-font-weight-regular/medium/semibold/bold/extrabold` | Pesos tipográficos funcionais |
+| `--ds-semantic-letter-spacing-label` (`.055em`) | Tracking de rótulos compactos |
+| `--ds-semantic-letter-spacing-emphasis` (`.06em`) | Tracking de títulos de subseção em caixa alta |
 
-Famílias tipográficas: `--ds-semantic-font-family-body` mantém a pilha sem serifa nativa do sistema para corpo, interface e informação funcional; `--ds-semantic-font-family-display` usa Manrope para títulos editoriais e destaques tipográficos. Manrope é carregada pelo Google Fonts com `display=swap`; a pilha local sem serifa funciona como fallback quando a rede ou o serviço externo não estiver disponível. Os consumidores devem usar os tokens, não repetir as pilhas diretamente. Quando o tamanho corresponde exatamente à escala compacta, usar `--ds-semantic-font-size-xs/sm/md/lg`; valores fluidos (`clamp`) e tamanhos específicos de componentes permanecem explícitos. Títulos com entrelinha de `1.2` usam `--ds-semantic-line-height-tight`. A distinção tipográfica é intencional: fichas editoriais de atrações, pratos e restaurantes usam Manrope nos títulos; cards comparativos e operacionais de regiões, hospedagem, transporte e orientações práticas (incluindo segurança, costumes e logística) mantêm a sem serifa em todos os elementos, inclusive títulos internos, valores e métricas, para leitura compacta.
+Famílias tipográficas: `--ds-semantic-font-family-body` mantém a pilha sem serifa nativa do sistema para corpo, interface e informação funcional; `--ds-semantic-font-family-display` usa Manrope para títulos editoriais e destaques tipográficos. Manrope é carregada pelo Google Fonts com `display=swap`; a pilha local sem serifa funciona como fallback quando a rede ou o serviço externo não estiver disponível. Os consumidores devem usar os tokens, não repetir as pilhas diretamente. Quando o tamanho corresponde exatamente à escala compacta, usar `--ds-semantic-font-size-xs/sm/md/lg`; valores fluidos (`clamp`) e tamanhos específicos de componentes permanecem explícitos. Títulos com entrelinha de `1.2` usam `--ds-semantic-line-height-tight`. Rótulos e valores compactos usam `--ds-semantic-line-height-compact`; pesos funcionais devem usar os tokens de `font-weight`, e tracking de rótulos/subseções deve usar os papéis `letter-spacing` documentados. A distinção tipográfica é intencional: fichas editoriais de atrações, pratos e restaurantes usam Manrope nos títulos; cards comparativos e operacionais de regiões, hospedagem, transporte e orientações práticas (incluindo segurança, costumes e logística) mantêm a sem serifa em todos os elementos, inclusive títulos internos, valores e métricas, para leitura compacta.
 
 ### Cor semântica e estados
 
@@ -244,3 +248,6 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 
 
 - **2.5 — 17/12/2026:** adiciona `credit-card.svg` ao vocabulário de ícones para identificar a subseção Pagamento em `restaurant-card`.
+
+
+- **2.6 — 17/12/2026:** Lote A da Issue #228: centraliza pesos tipográficos funcionais, tracking de rótulos e entrelinha compacta; migra os consumidores de `Indicator`, `InfoSection` e chips existentes sem alterar estrutura, conteúdo ou layout.
