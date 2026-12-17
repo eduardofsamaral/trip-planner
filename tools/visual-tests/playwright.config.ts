@@ -5,7 +5,7 @@ const baseURL = process.env.PLAYWRIGHT_BASE_URL ?? 'https://eduardofsamaral.gith
 export default defineConfig({
   testDir: './specs',
   fullyParallel: true,
-  reporter: [['list'], ['html', { outputFolder: 'playwright-report', open: 'never' }]],
+  reporter: [\n    ['list'],\n    ['html', { outputFolder: 'playwright-report', open: 'never' }],\n    ['json', { outputFile: 'test-results/results.json' }],\n  ],
   outputDir: 'test-results',
   use: {
     baseURL,
