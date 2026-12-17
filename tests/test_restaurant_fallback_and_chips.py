@@ -34,8 +34,10 @@ def test_restaurant_card_supports_four_independent_practical_sections():
     component = Path("_includes/trip/restaurant-card.html").read_text(encoding="utf-8")
     assert "include.detail3_title and include.detail3_content" in component
     assert "include.detail4_title and include.detail4_content" in component
-    assert "assets/icons/clock.svg" in component
-    assert "assets/icons/price-tag.svg" in component
+    assert 'domain="restaurant"' in component
+    resolver = Path("_includes/trip/section-icon.html").read_text(encoding="utf-8")
+    assert "clock.svg" in resolver
+    assert "price-tag.svg" in resolver
     assert component.count('class="restaurant-card__detail"') == 4
 
 
