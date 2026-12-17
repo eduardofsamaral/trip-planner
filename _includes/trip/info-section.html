@@ -1,10 +1,25 @@
 {%- assign info_class = include.class | default: "" -%}
 {%- assign info_title_class = include.title_class | default: "" -%}
 {%- assign info_content_class = include.content_class | default: "" -%}
+{%- assign info_title_tag = include.title_tag | default: "p" -%}
 <div class="info-section {{ info_class | escape }}">
-  <p class="info-section__title {{ info_title_class | escape }}">
+  {%- case info_title_tag -%}
+    {%- when "h2" -%}<h2 class="info-section__title {{ info_title_class | escape }}">
+    {%- when "h3" -%}<h3 class="info-section__title {{ info_title_class | escape }}">
+    {%- when "h4" -%}<h4 class="info-section__title {{ info_title_class | escape }}">
+    {%- when "h5" -%}<h5 class="info-section__title {{ info_title_class | escape }}">
+    {%- when "h6" -%}<h6 class="info-section__title {{ info_title_class | escape }}">
+    {%- else -%}<p class="info-section__title {{ info_title_class | escape }}">
+  {%- endcase -%}
     {%- if include.icon -%}<img src="{{ include.icon | relative_url }}" alt="" aria-hidden="true">{%- endif -%}
     <strong>{{ include.title | escape }}</strong>
-  </p>
+  {%- case info_title_tag -%}
+    {%- when "h2" -%}</h2>
+    {%- when "h3" -%}</h3>
+    {%- when "h4" -%}</h4>
+    {%- when "h5" -%}</h5>
+    {%- when "h6" -%}</h6>
+    {%- else -%}</p>
+  {%- endcase -%}
   <div class="info-section__content {{ info_content_class | escape }}">{{ include.content }}</div>
 </div>
