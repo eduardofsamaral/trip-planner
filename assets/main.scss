@@ -1155,7 +1155,8 @@ img { border-radius: 12px; }
    Os capítulos são agrupados em .trip-city-section; cobrir tanto
    títulos fora dos agrupamentos quanto os filhos diretos das seções. */
 .trip-content > h4,
-.trip-content > .trip-city-section > h4 {
+.trip-content > .trip-city-section > h4,
+.trip-content > .trip-city-navigation > .trip-city-section > h4 {
   margin: 2.35rem 0 .9rem;
   padding: 0 0 .55rem;
   border-bottom: 1px solid var(--ds-semantic-color-border-subtle);
@@ -1168,9 +1169,11 @@ img { border-radius: 12px; }
   text-transform: none;
 }
 .trip-content > h4 + p,
-.trip-content > .trip-city-section > h4 + p { margin-top: 0; }
+.trip-content > .trip-city-section > h4,
+.trip-content > .trip-city-navigation > .trip-city-section > h4 + p { margin-top: 0; }
 .trip-content > h5,
-.trip-content > .trip-city-section > h5 {
+.trip-content > .trip-city-section > h5,
+.trip-content > .trip-city-navigation > .trip-city-section > h5 {
   margin: 1.65rem 0 .65rem;
   color: var(--ds-semantic-color-accent-strong);
   font-family: var(--ds-semantic-font-family-display);
@@ -1182,9 +1185,11 @@ img { border-radius: 12px; }
 }
 @media (max-width: 640px) {
   .trip-content > h4,
-  .trip-content > .trip-city-section > h4 { margin-top: 1.9rem; font-size: 1.4rem; }
+  .trip-content > .trip-city-section > h4,
+.trip-content > .trip-city-navigation > .trip-city-section > h4 { margin-top: 1.9rem; font-size: 1.4rem; }
   .trip-content > h5,
-  .trip-content > .trip-city-section > h5 { margin-top: 1.35rem; font-size: 1.08rem; }
+  .trip-content > .trip-city-section > h5,
+.trip-content > .trip-city-navigation > .trip-city-section > h5 { margin-top: 1.35rem; font-size: 1.08rem; }
 }
 
 /* Accommodation comparison cards — Cycle 3 */
@@ -1628,12 +1633,16 @@ img { border-radius: 12px; }
   font-size: var(--ds-semantic-font-size-body);
 }
 .trip-page--egypt .trip-content > h4,
-.trip-page--egypt .trip-content > .trip-city-section > h4 {
+.trip-page--egypt .trip-content > .trip-city-section > h4,
+.trip-page--egypt .trip-content > .trip-city-navigation > .trip-city-section > h4,
+.trip-content > .trip-city-navigation > .trip-city-section > h4 {
   font-size: var(--ds-semantic-font-size-heading-section);
   line-height: var(--ds-semantic-line-height-tight);
 }
 .trip-page--egypt .trip-content > h5,
-.trip-page--egypt .trip-content > .trip-city-section > h5 {
+.trip-page--egypt .trip-content > .trip-city-section > h5,
+.trip-page--egypt .trip-content > .trip-city-navigation > .trip-city-section > h5,
+.trip-content > .trip-city-navigation > .trip-city-section > h5 {
   font-size: var(--ds-semantic-font-size-heading-subsection);
   line-height: var(--ds-semantic-line-height-tight);
 }
@@ -1656,7 +1665,9 @@ img { border-radius: 12px; }
 }
 @media (max-width: 640px) {
   .trip-page--egypt .trip-content > h4,
-  .trip-page--egypt .trip-content > .trip-city-section > h4 {
+  .trip-page--egypt .trip-content > .trip-city-section > h4,
+.trip-page--egypt .trip-content > .trip-city-navigation > .trip-city-section > h4,
+.trip-content > .trip-city-navigation > .trip-city-section > h4 {
     font-size: 1.4rem;
   }
   .trip-page--egypt .trip-city-chapter h3 {
