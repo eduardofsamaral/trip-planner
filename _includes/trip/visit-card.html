@@ -30,6 +30,11 @@
     {% endfor %}
   </div>
   {% if include.summary %}<div class="visit-card__summary">{{ include.summary | markdownify }}</div>{% endif %}
+  {% if include.transport_content %}
+    <div class="visit-card__transport" aria-label="Comparação de transporte da excursão">
+      {{ include.transport_content }}
+    </div>
+  {% endif %}
   {% if has_details %}
     <details class="visit-card__disclosure">
       <summary class="visit-card__disclosure-summary">Deslocamento, alternativas e cuidados</summary>
