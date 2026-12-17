@@ -14,7 +14,7 @@
     route=include.route
     route_icon="/assets/icons/route.svg"
   %}
-  <div class="visit-card__stats" aria-label="Indicadores do bate-volta">
+  <div class="visit-card__stats" aria-label="Indicadores da visita">
     {% for slot in (1..5) %}
       {% assign label_key = "stat" | append: slot | append: "_label" %}
       {% assign value_key = "stat" | append: slot | append: "_value" %}
