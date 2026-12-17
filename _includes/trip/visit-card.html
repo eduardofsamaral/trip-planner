@@ -14,7 +14,7 @@
     route=include.route
     route_icon="/assets/icons/route.svg"
   %}
-  <div class="visit-card__stats" aria-label="Indicadores do bate-volta">
+  <div class="visit-card__stats" aria-label="Indicadores da visita">
     {% for slot in (1..5) %}
       {% assign label_key = "stat" | append: slot | append: "_label" %}
       {% assign value_key = "stat" | append: slot | append: "_value" %}
@@ -45,14 +45,20 @@
           {% if include[title_key] and include[content_key] %}
             {% assign visit_detail_title = include[title_key] %}
             {% capture visit_section_content %}{{ include[content_key] | markdownify }}{% endcapture %}
-            {% case slot %}
-              {% when 1 %}{% assign visit_detail_icon = "route.svg" %}
-              {% when 2 %}{% assign visit_detail_icon = "clipboard-check.svg" %}
-              {% when 3 %}{% assign visit_detail_icon = "shield-check.svg" %}
-              {% when 4 %}{% assign visit_detail_icon = "clock.svg" %}
-              {% when 5 %}{% assign visit_detail_icon = "ticket.svg" %}
-              {% else %}{% assign visit_detail_icon = "info.svg" %}
-            {% endcase %}
+            {% assign visit_detail_title_normalized = visit_detail_title | downcase %}
+            {% if visit_detail_title_normalized contains "contratar" or visit_detail_title_normalized contains "contratação" %}
+              {% assign visit_detail_icon = "clipboard-check.svg" %}
+            {% elsif visit_detail_title_normalized contains "percurso" or visit_detail_title_normalized contains "rota" or visit_detail_title_normalized contains "deslocamento" %}
+              {% assign visit_detail_icon = "route.svg" %}
+            {% elsif visit_detail_title_normalized contains "cuidado" or visit_detail_title_normalized contains "segurança" %}
+              {% assign visit_detail_icon = "shield-check.svg" %}
+            {% elsif visit_detail_title_normalized contains "horário" or visit_detail_title_normalized contains "duração" %}
+              {% assign visit_detail_icon = "clock.svg" %}
+            {% elsif visit_detail_title_normalized contains "ingresso" or visit_detail_title_normalized contains "acesso" %}
+              {% assign visit_detail_icon = "ticket.svg" %}
+            {% else %}
+              {% assign visit_detail_icon = "info.svg" %}
+            {% endif %}
             {% assign visit_detail_icon = "/assets/icons/" | append: visit_detail_icon %}
             {% include trip/info-section.html class="visit-card__detail" title_class="visit-card__detail-title" content_class="visit-card__detail-content" title=visit_detail_title title_tag="p" icon=visit_detail_icon content=visit_section_content %}
           {% endif %}
