@@ -12,7 +12,7 @@ EXPECTED = {
         "Gastronomia", "Bairros e hospedagem", "Transporte local",
     ],
     "aswan-title": [
-        "Perfil e logística", "Atrações", "Bate-voltas e excursões desde Aswan",
+        "Perfil e logística", "Atrações", "Visitas desde Aswan",
         "Gastronomia", "Bairros e hospedagem", "Transporte local",
     ],
     "luxor-title": [
@@ -364,6 +364,25 @@ def validate(path):
         current_text = " ".join(current.text_content().split())
         if previous.tag == "h5" and current.tag == "h6" and previous_text and previous_text == current_text:
             raise ValueError("título duplicado em H5/H6: " + current_text)
+
+    # Abu Simbel é uma visita de domínio composta por um ExperienceCard.
+    visit_wrappers = [
+        node for node in descendants(content, "div") if has_class(node, "visit-card")
+    ]
+    if len(visit_wrappers) != 1:
+        raise ValueError(f"esperado um VisitCard piloto; encontrados {len(visit_wrappers)}")
+    composed_cards = [
+        node for node in descendants(visit_wrappers[0], "article")
+        if has_class(node, "experience-card")
+    ]
+    if len(composed_cards) != 1:
+        raise ValueError("VisitCard deve compor exatamente um ExperienceCard")
+    if any(has_class(node, "experience-card__priority") for node in descendants(composed_cards[0])):
+        raise ValueError("VisitCard não deve herdar o selo de prioridade de atração")
+    visit_text = " ".join(visit_wrappers[0].text_content().split())
+    for expected in ("Bate-volta", "Cerca de 10 h", "Excursão rodoviária compartilhada", "Alternativa aérea", "Pernoite terrestre"):
+        if expected not in visit_text:
+            raise ValueError(f"VisitCard: informação logística ausente: {expected!r}")
 
     # Saqqara/Mênfis e Abu Simbel são excursões subordinadas às respectivas
     # bases; cada experiência deve ter uma única ficha.
