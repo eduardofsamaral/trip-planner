@@ -642,11 +642,41 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
 
 #### Bate-voltas e excursões desde Cairo/Gizé
 
-**Foco:** necrópole de Saqqara, complexo de Djoser, sítios funerários e vestígios da antiga capital de Mênfis.
-
-**Duração e acesso:** estimar 1 h–1 h 30 min por sentido, porta a porta desde uma hospedagem central, conforme trânsito e endereço. Reservar o dia inteiro. Motorista/guia ou excursão com roteiro e preço definidos é a opção mais eficiente; a combinação por transporte público tende a consumir muito tempo.
-
-**Integração ao roteiro:** já previsto no calendário-base como dia de excursão desde Cairo/Gizé. Confirmar sequência dos sítios, ingressos incluídos, tempo de espera, preço, cancelamento e retorno ao hotel. Dendera e Abydos pertencem à etapa de Luxor, não a esta base.
+{% capture saqqara_summary %}
+A necrópole de Saqqara e o Museu a Céu Aberto de Mênfis ficam ao sul do Cairo e funcionam como um circuito de dia inteiro. Saqqara exige tempo para percorrer áreas dispersas; Mênfis é uma parada menor, mas acrescenta outro ingresso e deslocamento local.
+{% endcapture %}
+{% capture saqqara_details %}
+<p><strong>Roteiro recomendado:</strong> saída cedo do hotel; Saqqara primeiro, com complexo de Djoser, áreas funerárias e Museu Imhotep; depois Mit Rahina/Mênfis; retorno à mesma hospedagem. Reservar aproximadamente 3–4 h em Saqqara e cerca de 45–75 min em Mênfis, além dos deslocamentos. A ordem pode mudar conforme horário, acesso e orientação local.</p>
+<p><strong>Alternativas:</strong> motorista privado com espera e roteiro definido oferece melhor controle; excursão compartilhada pode reduzir custo, mas confirmar tamanho do grupo, duração real e tempo em cada sítio. Aplicativos/táxis entre sítios são possíveis, porém exigem coordenação e sinal de dados. Transporte público combinado não é recomendado para este circuito no mesmo dia.</p>
+<p><strong>Ingressos:</strong> o bilhete inclusivo de Saqqara publicado pelo Ministério custa EGP 1.400 por adulto estrangeiro e inclui área, Museu Imhotep e tumbas especificadas na página oficial. Mênfis aparece a EGP 200 por adulto estrangeiro no portal oficial. Provisão-base: EGP 1.600 por pessoa (EGP 3.200 para duas), sem transporte, guia, alimentação ou estacionamento. Confirmar no checkout o escopo e tarifas vigentes; não presumir que o ingresso de Saqqara cubra Mênfis.</p>
+<p><strong>Cuidados e calendário:</strong> os sítios são expostos ao sol e Saqqara é extensa; levar água, proteção solar e calçado firme. Confirmar pickup, ordem, tempo de espera, inclusões, cancelamento e retorno ao hotel. A visita já ocupa um dia próprio no calendário-base; não acrescentar Dahshur automaticamente.</p>
+<p><strong>Funcionamento:</strong> Saqqara 08h–16h, diariamente, conforme o Ministério. O portal oficial de Mênfis indica entrada a partir de 08h e última entrada às 16h. Planejar chegada com antecedência e reconfirmar antes da viagem.</p>
+{% endcapture %}
+{% include trip/visit-card.html
+  id="saqqara-memphis-visit"
+  eyebrow="Bate-volta 02"
+  badge="Dia inteiro"
+  title="Saqqara e Mênfis"
+  description="Necrópole de Djoser e vestígios da antiga capital egípcia, desde Cairo/Gizé."
+  route="Cairo/Gizé → Saqqara → Mênfis → Cairo/Gizé"
+  stat1_label="Dinâmica logística"
+  stat1_icon="/assets/icons/route.svg"
+  stat1_value="Bate-volta · retorno à mesma hospedagem"
+  stat2_label="Duração porta a porta"
+  stat2_icon="/assets/icons/timer.svg"
+  stat2_value="Cerca de 7–9 h"
+  stat2_note="Estimativa com 3–4 h em Saqqara, parada em Mênfis e trânsito variável"
+  stat3_label="Origem"
+  stat3_icon="/assets/icons/map-pin.svg"
+  stat3_value="Cairo/Gizé"
+  stat4_label="Modalidade de referência"
+  stat4_icon="/assets/icons/route.svg"
+  stat4_value="Motorista privado ou excursão organizada"
+  stat4_note="Confirmar roteiro, espera, ingressos e retorno"
+  summary=saqqara_summary
+  detail1_title="Percurso, alternativas e duração"
+  detail1_content=saqqara_details
+%}
 
 {% capture attraction_3_caption %}
 Foto: Richard Mortel, Wikimedia Commons, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Step_Pyramid_of_Djoser,_ca._2700_BCE;_Saqqara.jpg">origem</a>.
@@ -1459,19 +1489,42 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 
 #### Bate-voltas e excursões desde Luxor
 
-##### Dendera — Templo de Hathor
-
-**Foco:** templo bem preservado, teto pintado, capelas e criptas. Estimar cerca de 1 h–1 h 30 min por sentido por estrada, até aproximadamente 1 h 30 min porta a porta conforme trânsito e controles.
-
-**Avaliação:** opção de meio dia longo ou dia leve. Não está incluída no calendário-base de três noites, que já reserva tempo para as margens leste e oeste. Considerar apenas substituindo uma visita local ou acrescentando uma noite, sem comprimir as atrações prioritárias.
-
-##### Abydos + Dendera
-
-**Foco:** Templo de Seti I, relevos e lista real de Abydos, combinados com o Templo de Hathor em Dendera.
-
-**Duração e avaliação:** Abydos pode exigir cerca de 2 h 30 min–3 h por sentido; o circuito combinado pode chegar a 10 h–11 h porta a porta. É uma excursão muito cansativa e não recomendada na versão atual de três noites em Luxor.
-
-**Condições:** só reavaliar diante de interesse arqueológico específico e após confirmar permissões, pontos de controle, horários, operação do operador e condições de segurança. Não está incluída no calendário-base.
+{% capture dendera_summary %}
+Dendera é um bate-volta rodoviário desde Luxor, normalmente de meio dia longo. O Templo de Hathor merece tempo próprio para observar o salão hipostilo, os tetos astronômicos, capelas e áreas acessíveis no dia. O circuito combinado com Abydos é uma alternativa muito mais extensa, não uma extensão automática.
+{% endcapture %}
+{% capture dendera_details %}
+<p><strong>Dendera isoladamente:</strong> percurso aproximado de 60–75 km por sentido; reservar cerca de 1–1,5 h de estrada por trecho e 1,5–2 h no complexo. Provisão porta a porta: 5–6 h, variando conforme ponto de partida, trânsito, controles e tempo no local. É a configuração mais confortável e a única recomendável como excursão opcional na estadia atual.</p>
+<p><strong>Alternativas de realização:</strong> transfer privado com motorista aguardando no local ou excursão organizada com retorno definido são as opções práticas. Trem até Qena seguido de táxi pode ser estudado, mas depende de horários de ida e volta, conexão terrestre e disponibilidade de táxi; não tratar como solução garantida nem como opção mais simples. Confirmar por escrito veículo, espera, permissões, pickup e preço total.</p>
+<p><strong>Ingresso:</strong> o Ministério publica EGP 300 por adulto estrangeiro para o templo; panorama do templo e serdab aparecem como adicionais de EGP 100 cada. O total com ambos seria EGP 500 por adulto, mas são opcionais e devem ser escolhidos conforme interesse e acesso no dia. Transporte, guia e estacionamento não estão incluídos.</p>
+<p><strong>Alternativa ampliada — Abydos + Dendera:</strong> circuito de aproximadamente 350–360 km, com cerca de 6 h de estrada e 1,5–2 h em cada templo; estimativa porta a porta de 10–11 h. A sequência usual é Luxor → Abydos → Dendera → Luxor, visitando primeiro o sítio mais distante. Pode haver checkpoints e exigência de coordenação/veículo turístico autorizado; levar passaporte. É cansativo e não recomendado para o calendário atual de três noites em Luxor. Só considerar substituindo o dia de Dendera isolada e após confirmação formal do operador e das autoridades locais.</p>
+<p><strong>Segurança e funcionamento:</strong> não improvisar condução independente em estrada rural. Usar operador licenciado e reconfirmar condições locais, controles e rota. O Ministério publica 07h–17h para Dendera; a plataforma oficial informa última entrada às 16h. Chegar com margem e verificar horários do dia.</p>
+<p><strong>Impacto no roteiro:</strong> Dendera não integra o calendário-base. Considerar apenas substituindo uma visita local ou acrescentando uma noite, sem comprimir Karnak, Templo de Luxor e margem oeste. O circuito Abydos + Dendera não deve ser adicionado ao roteiro atual sem reavaliar noites e recuperação.</p>
+{% endcapture %}
+{% include trip/visit-card.html
+  id="dendera-abydos-visit"
+  eyebrow="Visita opcional desde Luxor"
+  badge="Meio dia longo"
+  title="Dendera e opção de Abydos"
+  description="Templo de Hathor como visita principal; Abydos pode ser combinado apenas em uma jornada excepcionalmente longa."
+  route="Luxor → Dendera → Luxor"
+  stat1_label="Dinâmica logística"
+  stat1_icon="/assets/icons/route.svg"
+  stat1_value="Bate-volta · retorno à mesma hospedagem"
+  stat2_label="Duração porta a porta"
+  stat2_icon="/assets/icons/timer.svg"
+  stat2_value="5–6 h · Dendera isolada"
+  stat2_note="Abydos + Dendera: estimativa de 10–11 h"
+  stat3_label="Origem"
+  stat3_icon="/assets/icons/map-pin.svg"
+  stat3_value="Luxor"
+  stat4_label="Modalidade de referência"
+  stat4_icon="/assets/icons/route.svg"
+  stat4_value="Transfer privado ou excursão organizada"
+  stat4_note="Para o circuito combinado, exigir operador experiente e autorização confirmada"
+  summary=dendera_summary
+  detail1_title="Percurso, alternativas e duração"
+  detail1_content=dendera_details
+%}
 
 #### Gastronomia
 
