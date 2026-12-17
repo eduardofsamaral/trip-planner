@@ -1,0 +1,13 @@
+{
+  "name": "trip-planner-visual-tests",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "test:visual": "playwright test",
+    "test:visual:ui": "playwright test --ui",
+    "test:visual:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0"
+  }
+}
