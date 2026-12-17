@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 1.2  
+**Versão:** 1.3  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -51,28 +51,34 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Relações:** usa `Chip`, `Alert` e, quando necessário, `Disclosure`.
 - **Legado identificado:** a implementação consultada coloca `caution` dentro de `details`; isso contraria o contrato e deve ser corrigido na migração de componentes, com teste estrutural de regressão.
 
-#### EntityCard — restaurante
+#### RestaurantCard — restaurante
 - **Estado e referência:** implementação própria em `_includes/trip/restaurant-card.html`.
 - **Finalidade/contexto:** apresentar estabelecimento gastronômico e apoiar avaliação prática.
 - **Estrutura e hierarquia:** imagem/fallback e identidade; área; canais oficiais; resumo; chips de informação; detalhes complementares expansíveis.
 - **Dados e variações:** nome, localização, imagem, canais oficiais/menu/reserva, resumo, metadados, menu, horários, preço, contato, localização, fontes e informações complementares. Campos são específicos do domínio restaurante.
-- **Tokens:** contrato visual compartilhado de `EntityCard`, tipografia, superfície, borda, raio, espaçamento, `Chip`, mídia e foco.
+- **Tokens:** tokens semânticos de tipografia, superfície, borda, raio, espaçamento, `Chip`, mídia e foco.
 - **Estados/interação:** links oficiais são links; conteúdo complementar pode ser expansível. Não apresentar disponibilidade ou reserva como confirmada sem evidência.
 - **Responsividade/acessibilidade:** preservar identidade e links em telas estreitas; links devem ter rótulos claros; fallback deve manter a mesma proporção da imagem.
-- **Relações:** compartilha apresentação com hospedagem, mas não seus dados nem sua lógica.
+- **Relações:** compartilha com `StayCard` apenas o padrão `EntityHeader` (imagem/fallback, nome, localização, canais e metadados compactos). O conteúdo e a composição interna são próprios do domínio restaurante.
 
-#### EntityCard — hospedagem
+#### StayCard — hospedagem
 - **Estado e referência:** implementação própria em `_includes/trip/stay-card.html`.
 - **Finalidade/contexto:** apresentar e comparar opções de hospedagem.
 - **Estrutura e hierarquia:** imagem/fallback; nome e área; canais oficiais; classificação de pesquisa; avaliação e adequação; chips de preço/localização/acomodação; fatos e condições; detalhes complementares.
 - **Dados e variações:** propriedade, área, fontes, links, avaliação, quantidade/data de avaliações, adequação, preço, localização, quarto, condições, privacidade e detalhes. Campos e regras permanecem específicos de hospedagem.
-- **Tokens:** contrato visual compartilhado de `EntityCard`, tipografia, superfície, borda, raio, espaçamento, `Chip`, alerta, mídia e foco.
+- **Tokens:** tokens semânticos de tipografia, superfície, borda, raio, espaçamento, `Chip`, alerta, mídia e foco.
 - **Estados/interação:** prioridade de pesquisa não é reserva; condições e restrições permanecem visíveis; detalhes secundários podem ser expansíveis.
 - **Responsividade/acessibilidade:** manter nome, condições e informações comparativas legíveis; fallback com proporção equivalente à imagem.
-- **Relações:** compartilha apresentação com restaurante, não dados ou regras de domínio.
+- **Relações:** compartilha com `RestaurantCard` apenas o padrão `EntityHeader`; a estrutura de comparação, preço, acomodação, privacidade e condições é própria da hospedagem.
 - **Legado identificado:** a implementação ainda chama `indicator.html` com `variant="chip"`; migrar para o componente `Chip`, sem preservar essa variante como contrato.
 
 ### 1.3 Componentes informativos
+
+#### EntityHeader — padrão compartilhado de cabeçalho
+- **Estado e referência:** padrão visual compartilhado entre `RestaurantCard` e `StayCard`; não implica um card universal nem exige extração para include independente.
+- **Finalidade/contexto:** manter consistentes a identificação e a entrada visual de estabelecimentos de domínios distintos.
+- **Estrutura:** imagem/fallback, nome, localização, canais pertinentes e metadados compactos (`Chip`) quando houver dados.
+- **Limites:** não compartilhar subseções, dados de domínio, estados, regras de pesquisa ou composição integral dos cards. Cada componente mantém seu include, contrato e estilos próprios.
 
 #### Indicator — informação estruturada de atração
 - **Estado e referência:** implementado em `_includes/trip/indicator.html`; o include ainda contém uma variante `chip` legada.
@@ -93,7 +99,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Tokens:** texto, superfície suave, borda, raio pill, espaçamento, ícone e foco quando interativo.
 - **Estados/interação:** não interativo por padrão; se houver ação, deve usar semântica e foco de controle apropriados.
 - **Responsividade/acessibilidade:** quebrar em múltiplas linhas sem truncar informação; rótulos acessíveis não podem depender apenas de tooltip ou ícone.
-- **Relações:** usado por `CardListItem` e `EntityCard`; nunca substituir `Indicator`.
+- **Relações:** usado por `CardListItem`, `RestaurantCard` e `StayCard`; nunca substituir `Indicator`.
 
 #### RegionCard — comparação de regiões
 - **Estado e referência:** implementado em `_includes/trip/region-card.html`.
@@ -252,3 +258,6 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **1.2 — 17/12/2026:** esclarece que `CardListItem` é o contrato conceitual do item e `CardList` um padrão de composição, sem pressupor includes correspondentes ou extração de componente.
 - **1.1 — 17/12/2026:** renomeia `ListItemCard` (denominação anterior, substituída) para `CardListItem`, alinhando o nome do item à convenção `CardList` sem alterar o include de implementação.
 - **1.0 — 17/12/2026:** separação do catálogo específico do projeto da Skill genérica de Sistema de Design. Consolida contratos, referências de implementação e pendências de migração dos componentes atuais.
+
+
+- **1.3 — 17/12/2026:** separa `RestaurantCard` e `StayCard`; documenta `EntityHeader` como padrão visual compartilhado apenas para o cabeçalho, sem unificação das estruturas de domínio.
