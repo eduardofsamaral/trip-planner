@@ -13,9 +13,12 @@
       {% assign label_key = "stat" | append: slot | append: "_label" %}
       {% assign value_key = "stat" | append: slot | append: "_value" %}
       {% assign icon_key = "stat" | append: slot | append: "_icon" %}
-      {% assign note_key = "stat" | append: slot | append: "_note" %}
-      {% if include[label_key] and include[value_key] %}
-        {% include trip/indicator.html label=include[label_key] value=include[value_key] icon=include[icon_key] note=include[note_key] %}
+      {% assign indicator_label = include[label_key] %}
+      {% assign indicator_value = include[value_key] %}
+      {% assign indicator_icon = include[icon_key] %}
+      {% assign indicator_note = include[note_key] %}
+      {% if indicator_label and indicator_value %}
+        {% include trip/indicator.html label=indicator_label value=indicator_value icon=indicator_icon note=indicator_note %}
       {% endif %}
     {% endfor %}
   </div>
