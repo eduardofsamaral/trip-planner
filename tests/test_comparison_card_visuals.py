@@ -275,6 +275,17 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertIn("food-card__where", food)
         self.assertIn("food-card__links", food)
 
+    def test_dom_validator_accepts_info_section_heading_and_neutral_title_contract(self):
+        validator = (ROOT / "scripts" / "validate_trip_dom.py").read_text(encoding="utf-8")
+        self.assertIn('has_class(node, "info-section") and has_class(node, detail_class)', validator)
+        self.assertIn('node.tag != "h6"', validator)
+        self.assertIn('and has_class(node, "info-section__title")', validator)
+        self.assertIn('"p", "h2", "h3", "h4", "h5", "h6"', validator)
+
+    def test_experience_detail_surface_is_not_limited_to_feature_modifier(self):
+        self.assertIn(".experience-card__detail {", SCSS)
+        self.assertNotIn(".experience-card--feature .experience-card__detail {", SCSS)
+
     def test_experience_card_uses_info_section_without_changing_detail_hierarchy(self):
         experience = (ROOT / "_includes" / "trip" / "experience-card.html").read_text(encoding="utf-8")
         self.assertEqual(experience.count("include trip/info-section.html"), 1)
