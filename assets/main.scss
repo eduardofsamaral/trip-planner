@@ -13,6 +13,7 @@
   --ds-primitive-color-accent: #37685b;
   --ds-primitive-color-accent-strong: #244b42;
   --ds-primitive-color-sand: #e9e1d1;
+  --ds-primitive-color-map-optional-marker: #8a7651;
   --ds-primitive-color-soft: #f1f0e9;
   --ds-primitive-color-text-on-soft: #52615c;
   --ds-primitive-color-border-strong: #c8d9d7;
@@ -94,7 +95,7 @@
   --theme-map-route: var(--ds-semantic-color-accent);
   --theme-map-marker: var(--ds-semantic-color-accent-strong);
   --theme-map-marker-fill: var(--ds-semantic-color-accent);
-  --theme-map-optional-marker: #8a7651;
+  --theme-map-optional-marker: var(--ds-primitive-color-map-optional-marker);
   --theme-map-optional-marker-fill: var(--ds-semantic-color-surface-sand);
 }
 
