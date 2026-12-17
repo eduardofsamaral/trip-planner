@@ -365,17 +365,31 @@ def validate(path):
         if previous.tag == "h5" and current.tag == "h6" and previous_text and previous_text == current_text:
             raise ValueError("título duplicado em H5/H6: " + current_text)
 
-    # Abu Simbel tem um bloco logístico próprio e uma ficha de atração independente.
+    # Os bate-voltas do Egito usam VisitCard; a ficha ExperienceCard da atração
+    # continua independente e as comparações de transporte ficam fora desses cards.
     visit_cards = [
         node for node in descendants(content, "section")
         if has_class(node, "visit-card")
     ]
-    if len(visit_cards) != 1:
-        raise ValueError(f"esperado um VisitCard logístico; encontrados {len(visit_cards)}")
-    visit_text = " ".join(visit_cards[0].text_content().split())
-    for expected in ("Bate-volta", "Cerca de 10 h", "Excursão rodoviária compartilhada", "Alternativas de deslocamento"):
-        if expected not in visit_text:
-            raise ValueError(f"VisitCard: informação logística ausente: {expected!r}")
+    if len(visit_cards) != 3:
+        raise ValueError(f"esperados três VisitCards logísticos; encontrados {len(visit_cards)}")
+    expected_visits = {
+        "abu-simbel-visit": ("Abu Simbel", "Cerca de 10 h", "Excursão rodoviária compartilhada"),
+        "saqqara-memphis-visit": ("Saqqara e Mênfis", "Cerca de 7–9 h", "Motorista privado ou excursão organizada"),
+        "dendera-abydos-visit": ("Dendera e opção de Abydos", "5–6 h", "Transfer privado ou excursão organizada"),
+    }
+    for visit in visit_cards:
+        visit_id = visit.attrs.get("id")
+        if visit_id not in expected_visits:
+            raise ValueError(f"VisitCard com id inesperado: {visit_id!r}")
+        visit_text = " ".join(visit.text_content().split())
+        for expected in expected_visits[visit_id]:
+            if expected not in visit_text:
+                raise ValueError(f"VisitCard {visit_id}: informação logística ausente: {expected!r}")
+        if not any(has_class(parent, "transport-card") for parent in ancestors(visit)):
+            pass
+        elif any(has_class(parent, "transport-card") for parent in ancestors(visit)):
+            raise ValueError(f"VisitCard {visit_id}: comparação de transporte não pode estar aninhada no bate-volta")
 
     # Saqqara/Mênfis e Abu Simbel são excursões subordinadas às respectivas
     # bases; cada experiência deve ter uma única ficha.
@@ -509,14 +523,12 @@ def validate(path):
         node for node in descendants(content, "div")
         if has_class(node, "transport-card")
     ]
-    # Há três cards de mobilidade urbana dentro das cidades-base (Cairo/Gizé,
-    # Aswan e Luxor) e seis cards transversais na seção "14. Transportes".
-    # Validar os nove evita confundir os componentes locais com os seis
-    # deslocamentos/trechos da seção transversal.
-    if len(transport_cards) != 9:
+    # Há três cards locais, seis comparações de trechos entre bases e dois
+    # comparativos independentes de transporte para bate-voltas.
+    if len(transport_cards) != 11:
         raise ValueError(
-            "esperados nove cards de transporte no total "
-            "(três locais + seis transversais); "
+            "esperados onze cards de transporte no total "
+            "(três locais + seis transversais + dois de bate-voltas); "
             f"encontrados {len(transport_cards)}"
         )
     local_transport_titles = {"Cairo e Gizé", "Aswan", "Luxor"}
