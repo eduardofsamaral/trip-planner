@@ -410,7 +410,7 @@ Com Cairo/Gizé e Luxor apenas, reservar aproximadamente 10–13 dias incluindo 
 
 {% include trip/city-navigation.html %}
 
-<section class="trip-city-section" id="city-base-panel-cairo-gize" data-tab-panel="cairo-gize" aria-labelledby="city-base-tab-cairo-gize" markdown="1">
+<section class="trip-city-section tabs__panel" id="city-base-panel-cairo-gize" data-tab-panel="cairo-gize" aria-labelledby="city-base-tab-cairo-gize" markdown="1">
 
 {% include trip/city-chapter.html name="Cairo/Gizé" id="cairo-gize" %}
 
@@ -885,7 +885,7 @@ A síntese destaca candidatos com ação definida: cotação prioritária ou ref
 
 </section>
 
-<section class="trip-city-section" id="city-base-panel-aswan" data-tab-panel="aswan" aria-labelledby="city-base-tab-aswan" markdown="1">
+<section class="trip-city-section tabs__panel" id="city-base-panel-aswan" data-tab-panel="aswan" aria-labelledby="city-base-tab-aswan" markdown="1">
 
 {% include trip/city-chapter.html name="Aswan" id="aswan" %}
 
@@ -1220,7 +1220,7 @@ Fontes consultadas em 15/12/2026: [Holiday in Egypt — áreas de hospedagem em 
 
 </section>
 
-<section class="trip-city-section" id="city-base-panel-luxor" data-tab-panel="luxor" aria-labelledby="city-base-tab-luxor" markdown="1">
+<section class="trip-city-section tabs__panel" id="city-base-panel-luxor" data-tab-panel="luxor" aria-labelledby="city-base-tab-luxor" markdown="1">
 
 {% include trip/city-chapter.html name="Luxor" id="luxor" %}
 
