@@ -1,5 +1,6 @@
 ---
 ---
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
 @import "minima";
 
 :root {
@@ -15,7 +16,7 @@
 
   /* Tokens semânticos — tipografia */
   --atlas-font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --atlas-font-display: Georgia, "Times New Roman", serif;
+  --atlas-font-display: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --atlas-font-size-xs: .68rem;
   --atlas-font-size-sm: .8rem;
   --atlas-font-size-md: .9rem;
