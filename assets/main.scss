@@ -1850,3 +1850,19 @@ img { border-radius: 12px; }
 .restaurant-card__detail-title img, .restaurant-card__section-title img { display: block; flex: 0 0 18px; width: 18px; height: 18px; object-fit: contain; opacity: .86; }
 .food-card__detail-title img, .food-card__where > strong img, .food-card__links-label img { display: block; flex: 0 0 18px; width: 18px; height: 18px; object-fit: contain; opacity: .86; }
 .experience-card__detail-title img { display: block; flex: 0 0 18px; width: 18px; height: 18px; object-fit: contain; opacity: .86; }
+
+
+/* StayCard: painéis práticos alinhados à linguagem das subseções de RestaurantCard. */
+.stay-card__more { margin: .8rem 0; border-top: 1px solid var(--ds-semantic-color-border-subtle); }
+.stay-card__more > summary { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: .75rem 0; color: var(--ds-semantic-color-text-secondary); cursor: pointer; font-size: var(--ds-semantic-font-size-sm); font-weight: 800; list-style: none; }
+.stay-card__more > summary::-webkit-details-marker { display: none; }
+.stay-card__more > summary::after { content: "+"; font-size: 1.1rem; font-weight: 500; }
+.stay-card__more[open] > summary::after { content: "−"; }
+.stay-card__more > summary:focus-visible { outline: var(--ds-semantic-focus-width) solid var(--ds-semantic-color-accent); outline-offset: var(--ds-semantic-focus-offset); border-radius: 3px; }
+.stay-card__more-content { padding: .25rem 0 .4rem; }
+.stay-card__facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; margin: 0; }
+.stay-card__fact { min-width: 0; padding: .85rem; border: 1px solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-lg); background: var(--ds-semantic-color-surface-soft); }
+.stay-card__fact-title { display: flex; align-items: center; gap: .5rem; margin: 0 0 .55rem; padding-bottom: .5rem; border-bottom: 1px solid var(--ds-semantic-color-border-subtle); color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); font-weight: 800; letter-spacing: .055em; text-transform: uppercase; }
+.stay-card__fact-title img { display: block; flex: 0 0 18px; width: 18px; height: 18px; object-fit: contain; opacity: .86; }
+.stay-card__fact-content { margin: 0; color: var(--ds-semantic-color-text-primary); font-size: var(--ds-semantic-font-size-sm); line-height: var(--ds-semantic-line-height-body); overflow-wrap: anywhere; }
+@media (max-width: 680px) { .stay-card__facts { grid-template-columns: minmax(0, 1fr); } }
