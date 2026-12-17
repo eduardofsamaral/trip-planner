@@ -52,11 +52,11 @@
         <div class="stay-card__facts" aria-label="Informações práticas da hospedagem">
           {%- if stay.price -%}
             {% capture stay_price_content %}{{ stay.price | escape | newline_to_br }}{% endcapture %}
-            {% include trip/info-section.html class="stay-card__fact" title_class="stay-card__fact-title" content_class="stay-card__fact-content" title="Preço e datas" icon="/assets/icons/price-tag.svg" content=stay_price_content %}
+            {% include trip/info-section.html class="stay-card__fact" title_class="stay-card__fact-title" content_class="stay-card__fact-content" title="Preço e datas" title_tag="h6" icon="/assets/icons/price-tag.svg" content=stay_price_content %}
           {%- endif -%}
           {%- if stay.privacy -%}
             {% capture stay_privacy_content %}{{ stay.privacy | escape | newline_to_br }}{% endcapture %}
-            {% include trip/info-section.html class="stay-card__fact" title_class="stay-card__fact-title" content_class="stay-card__fact-content" title="Quarto e privacidade" icon="/assets/icons/bed.svg" content=stay_privacy_content %}
+            {% include trip/info-section.html class="stay-card__fact" title_class="stay-card__fact-title" content_class="stay-card__fact-content" title="Quarto e privacidade" title_tag="h6" icon="/assets/icons/bed.svg" content=stay_privacy_content %}
           {%- endif -%}
         </div>
       </div>

@@ -248,7 +248,23 @@ def validate(path):
         levels = [node.tag for node in timeline_headings]
         raise ValueError(f"linha do tempo: títulos diários devem ser H5; encontrados {levels}")
 
-    # Cards locais usam H5 para o título e H6 para detalhamentos internos; restaurantes H6 usam contêineres neutros.
+    # Alertas alimentares são decisórios e nunca podem ficar dentro de disclosures.
+    food_cards = [
+        node for node in descendants(content, "article")
+        if has_class(node, "food-card")
+    ]
+    for card in food_cards:
+        for caution in descendants(card):
+            if has_class(caution, "food-card__caution"):
+                if any(has_class(parent, "food-card__more") for parent in ancestors(caution)):
+                    raise ValueError("food-card: alerta alimentar não pode ficar dentro de details")
+
+    # Cards locais usam títulos contextuais: H5 → InfoSection H6; H6 → InfoSection P.
+    detail_classes = {
+        "experience-card": "experience-card__detail",
+        "food-card": "food-card__detail",
+        "restaurant-card": "restaurant-card__detail",
+    }
     for card_class in ("experience-card", "food-card", "restaurant-card"):
         cards = [
             node for node in descendants(content, "article")
@@ -266,17 +282,23 @@ def validate(path):
             if card_headings[0].tag == "h5" and any(node.tag != "h6" for node in card_headings[1:]):
                 raise ValueError(f"{card_class}: detalhamentos de card H5 devem usar H6")
 
-            detail_class = "experience-card__detail" if card_class == "experience-card" else "food-card__detail"
+            detail_class = detail_classes[card_class]
             detail_sections = [
-                node for node in descendants(card, "section")
-                if has_class(node, detail_class)
+                node for node in descendants(card, "div")
+                if has_class(node, "info-section") and has_class(node, detail_class)
             ]
-            if card_headings[0].tag == "h6" and detail_sections:
-                raise ValueError(f"{card_class}: detalhes de card H6 devem usar contêiner neutro, não section")
+            if card_headings[0].tag == "h6":
+                for detail in detail_sections:
+                    if any(node.tag in {"h1", "h2", "h3", "h4", "h5", "h6"} for node in descendants(detail)):
+                        raise ValueError(f"{card_class}: card H6 deve usar título neutro em InfoSection")
             if card_headings[0].tag == "h5":
                 for detail in detail_sections:
-                    if not any(node.tag == "h6" for node in descendants(detail)):
-                        raise ValueError(f"{card_class}: section de detalhamento precisa de heading H6")
+                    detail_titles = [
+                        node for node in descendants(detail)
+                        if has_class(node, "info-section__title")
+                    ]
+                    if len(detail_titles) != 1 or detail_titles[0].tag != "h6":
+                        raise ValueError(f"{card_class}: InfoSection de card H5 precisa de título H6")
 
             if card_class == "food-card":
                 photos = [
@@ -360,10 +382,17 @@ def validate(path):
         info_sections = [node for node in descendants(card, "div") if has_class(node, "info-section")]
         total_info_sections += len(info_sections)
         for section in info_sections:
-            titles = [node for node in descendants(section, "p") if has_class(node, "info-section__title")]
-            contents = [node for node in descendants(section, "div") if has_class(node, "info-section__content")]
+            titles = [
+                node for node in descendants(section)
+                if node.tag in {"p", "h2", "h3", "h4", "h5", "h6"}
+                and has_class(node, "info-section__title")
+            ]
+            contents = [
+                node for node in descendants(section, "div")
+                if has_class(node, "info-section__content")
+            ]
             if len(titles) != 1 or len(contents) != 1:
-                raise ValueError("InfoSection: esperado exatamente um título e um conteúdo")
+                raise ValueError("InfoSection: esperado exatamente um título (p ou heading validado) e um conteúdo")
             if not descendants(titles[0], "strong"):
                 raise ValueError("InfoSection: título deve conter texto em strong")
 
@@ -419,7 +448,7 @@ def validate(path):
             raise ValueError("stay-card: esperado ao menos um painel factual")
         for panel in fact_panels:
             titles = [
-                node for node in descendants(panel, "p")
+                node for node in descendants(panel, "h6")
                 if has_class(node, "stay-card__fact-title")
             ]
             values = [
@@ -428,7 +457,7 @@ def validate(path):
             ]
             if len(titles) != 1 or len(values) != 1:
                 raise ValueError(
-                    "stay-card: cada painel deve conter um título e um conteúdo em contêineres neutros"
+                    "stay-card: cada painel deve conter um título H6 e um conteúdo em contêineres neutros"
                 )
             if not descendants(titles[0], "strong"):
                 raise ValueError("stay-card: título do painel deve ter texto em destaque")

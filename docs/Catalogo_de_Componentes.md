@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 1.5  
+**Versão:** 1.6  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -273,8 +273,9 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 
 #### InfoSection — subseção informativa
 - **Natureza:** componente visual.
-- **Estado e referência:** implementado em `_includes/trip/info-section.html`, utilizado pelas subseções de `RestaurantCard` e pelos painéis factuais de `StayCard`. `HighlightCard` e `CardListItem` também estão autorizados a compô-lo quando a estrutura do conteúdo justificar; essa possibilidade está documentada, mas não significa que a migração desses dois cards já tenha sido implementada.
+- **Estado e referência:** implementado em `_includes/trip/info-section.html`, utilizado por `RestaurantCard`, `StayCard`, `HighlightCard` e `CardListItem` quando há subseções informativas reais.
 - **Finalidade/contexto:** padronizar a apresentação de uma subseção com cabeçalho, ícone contextual, título e conteúdo.
+- **Hierarquia semântica:** aceita `title_tag="p"` (padrão visual neutro) ou headings validados de `h2` a `h6`. O componente chamador escolhe conforme o nível do título que o contém; um card H5 normalmente usa H6 nas subseções, enquanto um card H6 usa P para rótulos internos.
 - **Limites:** controla apresentação, não define nomes, quantidade, ordem, dados ou regras das subseções de cada domínio. `RestaurantCard`, `StayCard`, `HighlightCard` e `CardListItem` podem compor `InfoSection` sem compartilhar campos, semântica ou lógica. Seu uso é adequado para blocos informativos com conteúdo próprio; não deve envolver automaticamente todo campo, indicador, descrição, alerta ou metadado compacto.
 
 **Nomenclatura e composição:** `CardListItem` identifica o contrato do item individual; `CardList` identifica o padrão de contêiner/coleção. A relação é conceitual e de composição, não uma dependência de includes com nomes correspondentes. O include atual `food-card.html` permanece com nome orientado ao domínio. Uma eventual renomeação de arquivo ou extração de componente genérico exigirá decisão e migração próprias; não está implícita nesta nomenclatura.
@@ -283,6 +284,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 
 ## Histórico
 
+- **1.6 — 17/12/2026:** registra o contrato semântico configurável de títulos de `InfoSection` e a migração das subseções de atrações e gastronomia.
 - **1.5 — 17/12/2026:** amplia o escopo de composição de `InfoSection` para `HighlightCard` e `CardListItem` quando houver subseções informativas reais; distingue possibilidade documentada de migração implementada.
 
 - **1.2 — 17/12/2026:** esclarece que `CardListItem` é o contrato conceitual do item e `CardList` um padrão de composição, sem pressupor includes correspondentes ou extração de componente.

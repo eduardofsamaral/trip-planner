@@ -1,4 +1,9 @@
 {%- assign heading_level = include.heading_level | default: 5 -%}
+{%- assign detail_title_tag = "p" -%}
+{%- case heading_level -%}
+  {%- when 4 or "4" -%}{%- assign detail_title_tag = "h5" -%}
+  {%- when 5 or "5" -%}{%- assign detail_title_tag = "h6" -%}
+{%- endcase -%}
 <article class="entity-card restaurant-card restaurant-card--compact" aria-label="{{ include.title | escape }}">
   <div class="restaurant-card__restaurant-overview">
     <figure class="restaurant-card__photo{% unless include.image %} restaurant-card__photo--fallback{% endunless %}">
@@ -40,10 +45,10 @@
         <summary>Menu e informações práticas</summary>
         <div class="restaurant-card__more-content">
           <div class="restaurant-card__details">
-            {% if include.detail1_title and include.detail1_content %}{% capture restaurant_section_content %}{{ include.detail1_content | markdownify }}{% endcapture %}{% include trip/info-section.html class="restaurant-card__detail" title_class="restaurant-card__detail-title" content_class="restaurant-card__detail-content" title=include.detail1_title icon="/assets/icons/utensils.svg" content=restaurant_section_content %}{% endif %}
-            {% if include.detail2_title and include.detail2_content %}{% capture restaurant_section_content %}{{ include.detail2_content | markdownify }}{% endcapture %}{% include trip/info-section.html class="restaurant-card__detail" title_class="restaurant-card__detail-title" content_class="restaurant-card__detail-content" title=include.detail2_title icon="/assets/icons/clock.svg" content=restaurant_section_content %}{% endif %}
-            {% if include.detail3_title and include.detail3_content %}{% capture restaurant_section_content %}{{ include.detail3_content | markdownify }}{% endcapture %}{% include trip/info-section.html class="restaurant-card__detail" title_class="restaurant-card__detail-title" content_class="restaurant-card__detail-content" title=include.detail3_title icon="/assets/icons/price-tag.svg" content=restaurant_section_content %}{% endif %}
-            {% if include.detail4_title and include.detail4_content %}{% capture restaurant_section_content %}{{ include.detail4_content | markdownify }}{% endcapture %}{% include trip/info-section.html class="restaurant-card__detail" title_class="restaurant-card__detail-title" content_class="restaurant-card__detail-content" title=include.detail4_title icon="/assets/icons/credit-card.svg" content=restaurant_section_content %}{% endif %}
+            {% if include.detail1_title and include.detail1_content %}{% capture restaurant_section_content %}{{ include.detail1_content | markdownify }}{% endcapture %}{% include trip/info-section.html class="restaurant-card__detail" title_class="restaurant-card__detail-title" content_class="restaurant-card__detail-content" title=include.detail1_title title_tag=detail_title_tag icon="/assets/icons/utensils.svg" content=restaurant_section_content %}{% endif %}
+            {% if include.detail2_title and include.detail2_content %}{% capture restaurant_section_content %}{{ include.detail2_content | markdownify }}{% endcapture %}{% include trip/info-section.html class="restaurant-card__detail" title_class="restaurant-card__detail-title" content_class="restaurant-card__detail-content" title=include.detail2_title title_tag=detail_title_tag icon="/assets/icons/clock.svg" content=restaurant_section_content %}{% endif %}
+            {% if include.detail3_title and include.detail3_content %}{% capture restaurant_section_content %}{{ include.detail3_content | markdownify }}{% endcapture %}{% include trip/info-section.html class="restaurant-card__detail" title_class="restaurant-card__detail-title" content_class="restaurant-card__detail-content" title=include.detail3_title title_tag=detail_title_tag icon="/assets/icons/price-tag.svg" content=restaurant_section_content %}{% endif %}
+            {% if include.detail4_title and include.detail4_content %}{% capture restaurant_section_content %}{{ include.detail4_content | markdownify }}{% endcapture %}{% include trip/info-section.html class="restaurant-card__detail" title_class="restaurant-card__detail-title" content_class="restaurant-card__detail-content" title=include.detail4_title title_tag=detail_title_tag icon="/assets/icons/credit-card.svg" content=restaurant_section_content %}{% endif %}
           </div>
           {% assign restaurant_contact_title = include.contact_title | default: include.where_title | default: "Endereço e contato" %}
           {% assign restaurant_contact_content = include.contact_content | default: include.where_content %}
