@@ -365,5 +365,26 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertIn('section_title contains "funcionamento" and section_title contains "preço" and section_title contains "pagamento"', resolver)
         self.assertIn('assign section_icon = "info.svg"', resolver)
 
+
+    def test_trip_facts_reuses_shared_indicator_with_semantic_keys(self):
+        trip_facts = (ROOT / "_includes" / "trip" / "trip-facts.html").read_text(encoding="utf-8")
+        layout = (ROOT / "_layouts" / "trip.html").read_text(encoding="utf-8")
+        egypt = (ROOT / "trips" / "egito.md").read_text(encoding="utf-8")
+        for key, icon in (
+            ("duration", "clock.svg"),
+            ("accommodation", "bed.svg"),
+            ("base-cities", "map-pin.svg"),
+            ("period", "calendar-check.svg"),
+            ("origin-return", "route.svg"),
+            ("budget", "price-tag.svg"),
+        ):
+            self.assertIn(f'"{key}"', trip_facts)
+            self.assertIn(icon, trip_facts)
+            self.assertIn(f'key: "{key}"', egypt)
+        self.assertIn('include trip/indicator.html', trip_facts)
+        self.assertIn('include trip/trip-facts.html facts=page.facts budget_note=page.budget_note', layout)
+        self.assertNotIn('class="trip-fact"', layout)
+        self.assertIn('class="trip-facts__grid"', trip_facts)
+
 if __name__ == "__main__":
     unittest.main()
