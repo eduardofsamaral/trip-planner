@@ -252,6 +252,36 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertNotIn("<dd>", STAY)
         self.assertNotIn('<section class="stay-card__fact">', STAY)
 
+    def test_info_section_supports_validated_semantic_heading_tags(self):
+        info = (ROOT / "_includes" / "trip" / "info-section.html").read_text(encoding="utf-8")
+        for level in ("h2", "h3", "h4", "h5", "h6"):
+            self.assertIn(f'when "{level}"', info)
+        self.assertIn('default: "p"', info)
+        self.assertIn('title_tag="h6"', STAY)
+        for filename in ("food-card.html", "experience-card.html", "restaurant-card.html"):
+            content = (ROOT / "_includes" / "trip" / filename).read_text(encoding="utf-8")
+            self.assertIn("title_tag=detail_title_tag", content)
+
+    def test_food_card_uses_info_section_and_keeps_food_alert_outside_disclosure(self):
+        food = (ROOT / "_includes" / "trip" / "food-card.html").read_text(encoding="utf-8")
+        self.assertEqual(food.count("include trip/info-section.html"), 2)
+        details_start = food.index('<details class="food-card__more">')
+        details_end = food.index("</details>", details_start)
+        caution = food.index('class="atlas-caution atlas-caution--warning food-card__caution"')
+        self.assertGreater(caution, details_end)
+        self.assertNotIn("include.caution", food[details_start:details_end])
+        self.assertIn("food-card__where", food)
+        self.assertIn("food-card__links", food)
+
+    def test_experience_card_uses_info_section_without_changing_detail_hierarchy(self):
+        experience = (ROOT / "_includes" / "trip" / "experience-card.html").read_text(encoding="utf-8")
+        self.assertEqual(experience.count("include trip/info-section.html"), 1)
+        self.assertIn('when 5 or "5"', experience)
+        self.assertIn('assign detail_title_tag = "h6"', experience)
+        self.assertIn('when 4 or "4"', experience)
+        self.assertIn('assign detail_title_tag = "h5"', experience)
+        self.assertIn('title_tag=detail_title_tag', experience)
+
 
 if __name__ == "__main__":
     unittest.main()
