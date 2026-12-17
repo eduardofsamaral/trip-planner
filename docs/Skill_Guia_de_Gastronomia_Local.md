@@ -359,7 +359,7 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 
 
 ### Avisos gastronômicos
-- Alertas alimentares, alergênicos e restrições devem usar o painel compartilhado `.atlas-caution atlas-caution--warning`, com fundo preenchido e rótulo acima do conteúdo.
+- Alertas alimentares, alergênicos e restrições devem usar o painel compartilhado `.atlas-caution atlas-caution--warning`, com fundo preenchido e rótulo acima do conteúdo. Em `food-card`, devem permanecer diretamente visíveis no fluxo principal, fora de `details`; o disclosure é reservado a conteúdo complementar.
 - Os chips decorativos de pratos e bebidas permanecem inalterados: ícone à esquerda, cápsula e fundo `--atlas-soft`. Não aplicar o painel de atenção aos chips.
 
 
