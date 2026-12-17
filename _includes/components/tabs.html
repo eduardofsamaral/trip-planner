@@ -1,0 +1,14 @@
+{% comment %}
+  General tabs visual primitive.
+  include.items: pipe-separated "panel-id:Label" pairs.
+  The caller owns the panels and their domain-specific semantics.
+{% endcomment %}
+{% assign tab_items = include.items | split: "|" %}
+<div class="tabs__list" role="tablist" aria-label="{{ include.label | default: 'Seções' | escape }}">
+  {% for item in tab_items %}
+    {% assign parts = item | split: ":" %}
+    {% assign tab_id = parts[0] | strip %}
+    {% assign tab_label = parts[1] | strip %}
+    <button class="tabs__tab" id="city-tab-{{ tab_id | escape }}" type="button" role="tab" data-tab-trigger="{{ tab_id | escape }}" aria-controls="city-panel-{{ tab_id | escape }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" tabindex="{% if forloop.first %}0{% else %}-1{% endif %}">{{ tab_label | escape }}</button>
+  {% endfor %}
+</div>
