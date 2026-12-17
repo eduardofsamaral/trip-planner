@@ -8,6 +8,7 @@ test('Egypt city tabs: selection, keyboard and technical stop separation', async
   const buttons = tabs.getByRole('tab');
   await expect(buttons).toHaveCount(3);
   await expect(buttons.nth(0)).toHaveAttribute('aria-selected', 'true');
+  await expect(page.locator('#city-base-panel-cairo-gize')).toHaveAttribute('role', 'tabpanel');
   await expect(page.locator('#city-base-panel-cairo-gize')).toBeVisible();
   await expect(page.locator('#city-base-panel-aswan')).toBeHidden();
   await expect(page.locator('#city-base-panel-luxor')).toBeHidden();
