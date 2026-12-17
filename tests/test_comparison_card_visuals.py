@@ -356,5 +356,14 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertNotIn('icon="/assets/icons/utensils.svg"', restaurant)
         self.assertNotIn('icon="/assets/icons/clock.svg"', restaurant)
 
+
+    def test_semantic_resolver_handles_ordering_locations_and_compound_titles(self):
+        resolver = (ROOT / "_includes" / "trip" / "section-icon.html").read_text(encoding="utf-8")
+        self.assertIn('section_title contains "como pedir"', resolver)
+        self.assertIn('assign section_icon = "shopping-bag.svg"', resolver)
+        self.assertIn('section_title contains "onde "', resolver)
+        self.assertIn('section_title contains "funcionamento" and section_title contains "preço" and section_title contains "pagamento"', resolver)
+        self.assertIn('assign section_icon = "info.svg"', resolver)
+
 if __name__ == "__main__":
     unittest.main()
