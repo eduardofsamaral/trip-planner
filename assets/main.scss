@@ -1916,6 +1916,19 @@ img { border-radius: 12px; }
 .stay-card__fact-content { margin: 0; color: var(--ds-semantic-color-text-primary); font-size: var(--ds-semantic-font-size-sm); line-height: var(--ds-semantic-line-height-body); overflow-wrap: anywhere; }
 @media (max-width: 680px) { .stay-card__facts { grid-template-columns: minmax(0, 1fr); } }
 
+/* Tabelas densas: rolagem horizontal localizada, sem ampliar a página. */
+.table-scroll {
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+}
+.table-scroll > table {
+  width: max-content;
+  min-width: 100%;
+}
+
 /* Movimento reduzido: mantém estados e conteúdo sem animações não essenciais. */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

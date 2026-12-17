@@ -1,0 +1,189 @@
+name: Validar responsividade com Playwright
+
+on:
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: visual-playwright-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  visual-tests:
+    name: Playwright responsivo
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GIT_DEFAULT_HASH: sha256
+    steps:
+      - name: Obter código da branch da PR
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.ref || github.ref_name }}
+          repository: ${{ github.event.pull_request.head.repo.full_name || github.repository }}
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Preparar conteúdo público
+        run: python3 scripts/prepare_public_content.py
+
+      - name: Construir site Jekyll
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Instalar dependências Playwright
+        working-directory: tools/visual-tests
+        run: |
+          npm install
+          npx playwright install --with-deps chromium
+
+      - name: Preparar caminho local compatível com GitHub Pages
+        run: |
+          mkdir -p .playwright-preview
+          ln -s "$GITHUB_WORKSPACE/_site" .playwright-preview/trip-planner
+
+      - name: Iniciar prévia local do site
+        run: |
+          python3 -m http.server 4173 --directory .playwright-preview > /tmp/playwright-preview.log 2>&1 &
+          echo $! > /tmp/playwright-preview.pid
+          for attempt in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:4173/trip-planner/ > /dev/null; then
+              exit 0
+            fi
+            sleep 1
+          done
+          cat /tmp/playwright-preview.log
+          exit 1
+
+      - name: Executar testes responsivos
+        working-directory: tools/visual-tests
+        env:
+          PLAYWRIGHT_BASE_URL: http://127.0.0.1:4173
+        run: npm run test:visual
+
+      - name: Encerrar prévia local
+        if: always()
+        run: |
+          if [ -f /tmp/playwright-preview.pid ]; then
+            kill "$(cat /tmp/playwright-preview.pid)" || true
+          fi
+
+      - name: Publicar screenshots, traces e relatório
+        id: playwright-artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-visual-${{ github.event.pull_request.number || github.run_number }}
+          path: |
+            tools/visual-tests/test-results/
+            tools/visual-tests/playwright-report/
+          if-no-files-found: warn
+          retention-days: 14
+
+      - name: Publicar resumo na execução e na PR
+        if: always()
+        uses: actions/github-script@v7
+        env:
+          ARTIFACT_URL: ${{ steps.playwright-artifacts.outputs.artifact-url }}
+          REPORT_PATH: tools/visual-tests/test-results/results.json
+        with:
+          script: |
+            const fs = require('fs');
+            const reportPath = process.env.REPORT_PATH;
+            const artifactUrl = process.env.ARTIFACT_URL;
+            const runUrl = `https://github.com/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+            const marker = '<!-- playwright-responsive-summary -->';
+            const reportExists = fs.existsSync(reportPath);
+            const report = reportExists ? JSON.parse(fs.readFileSync(reportPath, 'utf8')) : null;
+
+            function collectByProject(suites, groups) {
+              for (const suite of suites || []) {
+                for (const spec of suite.specs || []) {
+                  for (const test of spec.tests || []) {
+                    const projectName = test.projectName || 'default';
+                    const counts = groups[projectName] ||= { passed: 0, failed: 0, skipped: 0, other: 0 };
+                    const statuses = (test.results || []).map(result => result.status);
+                    if (statuses.includes('failed') || statuses.includes('timedOut') || statuses.includes('interrupted')) counts.failed++;
+                    else if (statuses.includes('skipped')) counts.skipped++;
+                    else if (statuses.includes('passed')) counts.passed++;
+                    else counts.other++;
+                  }
+                }
+                collectByProject(suite.suites, groups);
+              }
+            }
+
+            const groups = {};
+            if (report) collectByProject(report.suites, groups);
+            const projectRows = Object.entries(groups).map(([projectName, counts]) => {
+              const total = counts.passed + counts.failed + counts.skipped + counts.other;
+              const status = counts.failed > 0 || counts.other > 0 ? '❌ Falhou' : counts.passed > 0 ? '✅ Passou' : '⚪ Sem testes';
+              return `| ${projectName} | ${status} | ${counts.passed} | ${counts.failed} | ${counts.skipped} | ${total} |`;
+            });
+            const totals = Object.values(groups).reduce((sum, counts) => {
+              for (const key of Object.keys(sum)) sum[key] += counts[key];
+              return sum;
+            }, { passed: 0, failed: 0, skipped: 0, other: 0 });
+            const hasTests = Object.keys(groups).length > 0;
+            const overallFailed = !report || !hasTests || totals.failed > 0 || totals.other > 0;
+            const heading = overallFailed ? '## ❌ Validação responsiva: falhou ou não foi concluída' : '## ✅ Validação responsiva: aprovada';
+            const details = [
+              marker,
+              heading,
+              '',
+              `**Commit:** \`${context.sha.slice(0, 7)}\` · **Execução:** [Abrir logs e detalhes](${runUrl})`,
+              '',
+              '| Viewport | Resultado | Aprovados | Falhas | Ignorados | Total |',
+              '|---|---:|---:|---:|---:|---:|',
+              ...(projectRows.length ? projectRows : ['| — | Relatório não disponível | — | — | — | — |']),
+              '',
+              hasTests ? `**Total:** ${totals.passed} aprovados, ${totals.failed} falhas, ${totals.skipped} ignorados.` : '**Total:** relatório JSON não foi gerado; consulte os logs da execução.',
+              '',
+              artifactUrl ? `[Baixar screenshots, traces e relatório HTML (artefato ZIP)](${artifactUrl}) · [Abrir execução no GitHub Actions](${runUrl})` : `[Abrir execução no GitHub Actions](${runUrl}) — artefato não disponível nesta execução.`,
+              '',
+              '_As capturas e o relatório HTML são disponibilizados no artefato ZIP. A aprovação automatizada verifica os critérios técnicos; não substitui a revisão visual humana._'
+            ].join('\n');
+
+            await core.summary.addRaw(details).write();
+
+            if (context.eventName === 'pull_request') {
+              const issue_number = context.issue.number;
+              const { data: comments } = await github.rest.issues.listComments({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number,
+                per_page: 100
+              });
+              const existing = comments.find(comment => comment.body?.includes(marker));
+              if (existing) {
+                await github.rest.issues.updateComment({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  comment_id: existing.id,
+                  body: details
+                });
+              } else {
+                await github.rest.issues.createComment({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  issue_number,
+                  body: details
+                });
+              }
+            }
