@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 2.7  
+**Versão:** 2.8  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -491,6 +491,12 @@ Os três indicadores de hospedagem usam `trip/indicator.html` na variante `chip`
 ### 2.6 — 16/12/2026: links junto à identidade e subseções recolhíveis
 
 - Links oficiais e canais consultados devem aparecer logo abaixo do nome/localização, junto à identificação da hospedagem, seguindo a organização visual dos cards de restaurantes. Não repetir esses links no rodapé do card.
-- “Preço e datas” e “Quarto e privacidade” são subseções independentes implementadas com `details/summary`, em painéis equivalentes aos detalhes do card de restaurante.
+- “Preço e datas” e “Quarto e privacidade” são painéis informativos próprios, organizados em grade e apresentados dentro de um único disclosure de informações práticas, seguindo a linguagem visual das subseções de restaurante. Não reutilizar a estrutura nem os campos do restaurante.
 - Condições e pendências que possam alterar elegibilidade, custo, segurança ou experiência permanecem visíveis fora de `details`; não ocultá-las em subseções recolhíveis.
 - Preservar rótulos claros para canais oficiais e de terceiros, sem sugerir que links de terceiros sejam reservas oficiais.
+
+
+### 2.8 — 17/12/2026: organização visual das subseções
+
+- `StayCard` permanece independente de `RestaurantCard`; compartilha somente o padrão de cabeçalho `EntityHeader`.
+- Preço/datas e quarto/privacidade são apresentados em painéis informativos dentro de um disclosure único. Condições, restrições e pendências que afetem elegibilidade, custo, segurança ou experiência permanecem sempre visíveis fora dele.
