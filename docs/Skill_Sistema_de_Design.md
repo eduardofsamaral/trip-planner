@@ -132,113 +132,63 @@ A tipografia deve ser definida por função e hierarquia, não por ajustes arbit
 - Não alterar a hierarquia semântica dos headings apenas para obter aparência visual.
 - O padrão do Egito é a referência vigente; não manter exceções antigas de outros roteiros como requisito permanente.
 
-## 6. Taxonomia e contratos visuais
+## 6. Documentação de componentes e padrões
 
-Os nomes e responsabilidades vigentes são:
+O sistema deve documentar componentes e padrões de interface por meio de contratos claros, sem tornar esta Skill dependente de um produto, domínio ou biblioteca específica.
 
-| Componente | Domínio | Responsabilidade |
-|---|---|---|
-| `HighlightCard` | Atrações | Ficha editorial de destaque, com descrição, mídia, indicadores e detalhes. |
-| `ListItemCard` | Comidas e bebidas | Ficha de item gastronômico, com dados e detalhes próprios. |
-| `EntityCard` | Restaurantes e hospedagens | Apresentação visual compartilhada de entidades, preservando dados e regras de domínio próprios. |
-| `Chip` | Comidas, restaurantes e hospedagens | Metadado compacto com estrutura, apresentação e comportamento compartilhados. |
-| `Indicator` | Atrações | Informação estruturada com rótulo, valor, nota opcional e ícone. |
-| `CardList` | Contêiner | Agrupamento/listagem de cards; não é um tipo de card individual. |
+### 6.1 Taxonomia
 
-### 6.1 EntityCard
+Classificar cada elemento conforme sua responsabilidade:
+- **Componente:** unidade reutilizável com contrato identificável de estrutura, dados e comportamento.
+- **Padrão:** solução recorrente de composição ou interação que pode não exigir componente de código.
+- **Contêiner:** organiza uma coleção de elementos sem redefinir o contrato dos itens.
+- **Primitiva:** elemento visual ou funcional de baixo nível, quando houver necessidade real de padronização.
 
-Restaurantes e hospedagens compartilham o contrato visual de `EntityCard`, mas não o contrato de conteúdo.
+Não classificar elementos apenas por semelhança visual. Responsabilidades distintas devem continuar distintas; aparência compartilhada, por si só, não justifica unificação de dados, comportamento ou estrutura.
 
-- Campos, evidências, fontes, condicionais e regras de domínio continuam específicos.
-- Compartilhar apresentação não autoriza unificar árvores DOM, includes Liquid ou dados.
-- Alterações visuais comuns devem ser feitas de forma controlada, sem efeitos colaterais sobre a lógica de cada domínio.
+### 6.2 Contrato de componente
 
-### 6.2 ListItemCard e HighlightCard
+A documentação de cada componente deve registrar, conforme aplicável:
+1. Nome e responsabilidade.
+2. Finalidade e contextos de uso.
+3. Estrutura e hierarquia dos elementos.
+4. Entradas, saídas e dados necessários.
+5. Tokens consumidos e eventuais tokens próprios.
+6. Variantes permitidas e critérios para escolhê-las.
+7. Estados e comportamento de interação.
+8. Comportamento responsivo.
+9. Requisitos de acessibilidade.
+10. Relações com outros componentes e padrões.
+11. Implementação de referência e testes.
+12. Status de maturidade e limitações conhecidas.
 
-- `ListItemCard` atende comidas e bebidas.
-- `HighlightCard` atende atrações e mantém maior destaque editorial.
-- Não usar esses nomes como sinônimos genéricos de card.
-- Não elevar ou reduzir a hierarquia editorial apenas para uniformizar dimensões.
+A ficha deve descrever o contrato, não copiar código-fonte nem duplicar regras de conteúdo pertencentes ao domínio.
 
-### 6.3 Chip e Indicator são componentes distintos
+### 6.3 Critérios para criar ou extrair componentes
 
-`Chip` e `Indicator` não são variantes de um componente genérico.
+Criar ou extrair um componente quando houver responsabilidade única, contrato estável, reutilização ou complexidade que justifique isolamento, baixo acoplamento e benefício demonstrável de manutenção, teste ou acessibilidade.
 
-**Chip**
-- Metadado compacto.
-- Apresentação em linha e formato de cápsula conforme o padrão aprovado.
-- Ícone à esquerda quando aplicável.
-- Texto e quebras devem permanecer legíveis em telas estreitas.
-- Utilizado por comidas/bebidas, restaurantes e hospedagens.
+Não criar componentes para cada seletor, wrapper ou bloco isolado. Quando apenas valores visuais forem compartilhados, preferir tokens. Quando apenas a composição for recorrente, documentar um padrão antes de introduzir abstração de código.
 
-**Indicator**
-- Informação estruturada e decisória de atração.
-- Rótulo, valor e nota auxiliar opcional na coluna textual.
-- Ícone à direita, alinhado ao topo.
-- Nota abaixo do valor, alinhada à coluna textual.
-- Caixa retangular com cantos arredondados, fundo de card e borda discreta.
-- Não deve oferecer uma variante visual chamada `chip`.
+### 6.4 Variantes e composição
 
-A função determina o componente. Não converter um indicador em chip apenas para reduzir espaço, nem usar um chip para representar uma informação que exige rótulo e nota estruturados.
+Variantes devem representar diferenças funcionais ou de contexto sustentáveis, não exceções locais sem critério. Evitar componentes genéricos com condicionais excessivas para acomodar responsabilidades distintas.
 
+Composição deve preservar a semântica e o contrato de cada elemento filho. Um contêiner não deve alterar silenciosamente dados, estados ou hierarquia de seus itens.
 
-### 6.4 Componentes estruturais e de navegação
+### 6.5 Estados, responsividade e acessibilidade
 
-Estes componentes organizam a página, a hierarquia e a navegação. Não são cards de conteúdo e não devem ser classificados como variantes de `HighlightCard`, `ListItemCard` ou `EntityCard`.
+Todo contrato deve considerar os estados pertinentes à sua função, incluindo padrão, foco, interação, seleção, desabilitado, carregamento, sucesso e erro quando aplicáveis.
 
-- **`TripHero`**: abertura editorial da página de viagem, com título, contexto, resumo e estado quando aplicável.
-- **`TripGallery`**: composição de imagens da viagem, com legendas, créditos e hierarquia entre imagem principal e complementares.
-- **`SiteNavigation`**: navegação global do site.
-- **`Breadcrumb`**: orientação hierárquica e retorno à seção superior.
-- **`SectionHeader`**: introdução e título de uma seção. Deve manter hierarquia de headings e não ser confundido com um card.
+Documentar a adaptação a diferentes larguras, a ordem de leitura, os limites de conteúdo, os comportamentos de mídia e a degradação progressiva. Garantir uso por teclado, semântica apropriada, foco visível, nomes acessíveis e informação que não dependa exclusivamente de cor, forma ou ícone.
 
-Esses nomes identificam padrões visuais e responsabilidades. Só devem se tornar componentes de código independentes quando houver reutilização real, contrato estável e benefício de manutenção. Uma estrutura única usada apenas pelo layout pode continuar implementada diretamente nele.
+### 6.6 Inventário e ciclo de vida
 
-### 6.5 Componentes de percurso e organização
+Manter o inventário distinguindo componentes implementados, padrões documentados, candidatos à extração e elementos legados. Registrar implementação de referência, testes, dependências e critério de remoção ou substituição.
 
-- **`TripMap`**: mapa interativo e sua alternativa textual. Consome cores do tema, apresenta apenas os dados fornecidos e não transforma proximidade geográfica em afirmação de facilidade de deslocamento.
-- **`TripBase`**: representação de uma cidade-base, incluindo papel no roteiro e noites quando disponíveis.
-- **`TripTransfer`**: representação da ligação entre bases, com meio, percurso e estado da informação. Não deve sugerir confirmação quando o deslocamento estiver pendente.
-- **`CityChapter`**: abertura de capítulo de cidade-base, contextualizando a seção local.
-- **`Timeline`**: sequência cronológica de dias e períodos, preservando a ordem e a relação temporal.
-- **`RegionCard`**: comparação de regiões/bairros por fatos de acesso, conveniência e limitações. Os fatos permanecem equivalentes; uma desvantagem não se torna automaticamente alerta.
+O catálogo de componentes de cada produto ou projeto deve permanecer em documento próprio, referenciado por esta Skill, para que princípios genéricos não sejam confundidos com decisões locais.
 
-Mapa, bases, transferências, capítulos e timeline são padrões distintos. Não os fundir em um componente genérico de percurso apenas por compartilharem dados geográficos ou cronológicos.
-
-### 6.6 Componentes informativos e operacionais
-
-- **`FactsGrid`**: agrupamento de fatos essenciais e compactos da viagem, como duração, período, orçamento ou quantidade de bases. Cada fato possui rótulo, valor e nota opcional. Não é um `Indicator`: não representa uma avaliação individual de atração nem herda seu ícone e sua estrutura.
-- **`StatusCard`**: painel para uma condição operacional que exige contexto, como preparação de entrada ou situação documental. Deve distinguir status, modalidade, custo, validade, documentos, fonte e necessidade de reconfirmação quando esses dados existirem.
-- **`Alert`**: comunicação de risco, restrição ou condição que pode alterar uma decisão. Deve ser visível no fluxo principal quando decisório, sem depender de cor.
-- **`Disclosure`**: padrão expansível para conteúdo complementar. Não pode ocultar informação necessária a uma decisão imediata, incluindo alertas, alergênicos e restrições.
-- **`DataTable`**: apresentação tabular de dados realmente comparáveis. Deve manter cabeçalhos, associação entre células e alternativa responsiva legível.
-- **`CardList`**: contêiner de agrupamento de cards; não altera o contrato dos itens que contém.
-
-O nome descreve a responsabilidade visual. Não implica que já exista um include independente ou que deva ser criado automaticamente.
-
-### 6.7 Critérios para transformar um padrão em componente de código
-
-Um padrão documentado só deve virar include, macro ou componente independente quando atender à maioria dos critérios:
-
-1. Reaparece em mais de um contexto ou página, ou possui complexidade que justifique isolamento mesmo em uso único.
-2. Tem responsabilidade visual única e identificável.
-3. Possui entradas e saídas previsíveis, com campos opcionais e obrigatórios documentados.
-4. Pode ser alterado sem acoplar regras de domínio diferentes.
-5. Reduz duplicação real ou melhora teste, acessibilidade e manutenção.
-6. Tem estados, responsividade e fallback que podem ser validados.
-7. Não cria uma abstração genérica com condicionais excessivas para acomodar domínios distintos.
-
-Não criar componentes apenas para cada classe CSS, wrapper ou bloco HTML. Não unificar includes independentes só porque compartilham aparência. Quando a reutilização for apenas de valores visuais, compartilhar tokens; quando for de comportamento ou estrutura estável, avaliar componente compartilhado.
-
-### 6.8 Inventário e status
-
-A documentação deve distinguir:
-- **Componente implementado**: possui include, layout ou módulo identificável no repositório.
-- **Padrão documentado**: contrato visual definido, mas sem componente de código independente.
-- **Candidato**: padrão recorrente ou complexo cuja extração ainda precisa ser justificada.
-- **Legado**: implementação existente que ainda não foi migrada para o contrato vigente.
-
-A classificação deve ser revisada conforme a implementação evoluir. Não declarar um componente implementado apenas porque seu nome aparece nesta Skill.
+[Catálogo de Componentes do Planejador de Viagens](./Catalogo_de_Componentes.md) — referência das implementações e contratos específicos deste projeto.
 
 ## 7. Estados, prioridade e alertas
 
