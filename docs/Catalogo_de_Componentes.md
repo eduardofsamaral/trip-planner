@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 1.3  
+**Versão:** 1.4  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -18,7 +18,15 @@ Este catálogo registra os contratos visuais próprios do projeto. É a referên
 
 ### 1.1 Como interpretar as fichas
 
-Cada ficha registra finalidade, contextos, estrutura e hierarquia, dados/elementos, tokens, estados/variações, responsividade, acessibilidade, relações e implementação de referência. Os nomes de tokens abaixo descrevem papéis semânticos; a nomenclatura técnica definitiva será consolidada na migração da Etapa 5.
+Cada ficha registra finalidade, contextos, estrutura e hierarquia, dados/elementos, tokens, estados/variações, responsividade, acessibilidade, relações e implementação de referência.
+
+O catálogo separa três naturezas, que não devem ser confundidas com o estado de implementação nem com o contexto em que o item é usado:
+
+- **Componente visual:** define um contrato de apresentação reutilizável. Pode ter uso atual em apenas um domínio; isso não o transforma em componente de domínio.
+- **Componente de domínio:** interpreta dados, regras, estados e conteúdo de uma área do produto. Pode compor componentes visuais sem transferir a eles a lógica do domínio.
+- **Padrão de composição:** descreve como elementos são organizados em conjunto. Não implica a existência de include ou componente independente.
+
+O estado de implementação é registrado separadamente: implementado, padrão documentado, candidato ou legado. A classificação descreve a responsabilidade, não a quantidade de usos atuais.
 
 - **Implementado:** existe include, layout ou módulo identificável.
 - **Padrão documentado:** contrato descrito, sem componente independente.
@@ -29,7 +37,8 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 
 ### 1.2 Componentes de conteúdo editorial
 
-#### HighlightCard — atração
+#### HighlightCard — contrato visual de destaque editorial
+- **Natureza:** componente visual.
 - **Estado e referência:** implementado em `_includes/trip/experience-card.html`.
 - **Finalidade/contexto:** ficha editorial de monumentos, museus, parques, sítios históricos e experiências.
 - **Estrutura e hierarquia:** título e prioridade editorial; imagem ou galeria; introdução e essencial; indicadores; detalhes complementares expansíveis. A atração mantém maior destaque editorial que gastronomia, hospedagem e restaurantes.
@@ -52,6 +61,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Legado identificado:** a implementação consultada coloca `caution` dentro de `details`; isso contraria o contrato e deve ser corrigido na migração de componentes, com teste estrutural de regressão.
 
 #### RestaurantCard — restaurante
+- **Natureza:** componente de domínio.
 - **Estado e referência:** implementação própria em `_includes/trip/restaurant-card.html`.
 - **Finalidade/contexto:** apresentar estabelecimento gastronômico e apoiar avaliação prática.
 - **Estrutura e hierarquia:** imagem/fallback e identidade; área; canais oficiais; resumo; chips de informação; detalhes complementares expansíveis.
@@ -59,9 +69,10 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Tokens:** tokens semânticos de tipografia, superfície, borda, raio, espaçamento, `Chip`, mídia e foco.
 - **Estados/interação:** links oficiais são links; conteúdo complementar pode ser expansível. Não apresentar disponibilidade ou reserva como confirmada sem evidência.
 - **Responsividade/acessibilidade:** preservar identidade e links em telas estreitas; links devem ter rótulos claros; fallback deve manter a mesma proporção da imagem.
-- **Relações:** compartilha com `StayCard` apenas o padrão `EntityHeader` (imagem/fallback, nome, localização, canais e metadados compactos). O conteúdo e a composição interna são próprios do domínio restaurante.
+- **Relações:** compõe `EntityCard`, `EntityHeader` e `InfoSection`, além de `Chip` quando pertinente. Dados, quantidade, ordem e conteúdo das subseções permanecem específicos do domínio restaurante.
 
 #### StayCard — hospedagem
+- **Natureza:** componente de domínio.
 - **Estado e referência:** implementação própria em `_includes/trip/stay-card.html`.
 - **Finalidade/contexto:** apresentar e comparar opções de hospedagem.
 - **Estrutura e hierarquia:** imagem/fallback; nome e área; canais oficiais; classificação de pesquisa; avaliação e adequação; chips de preço/localização/acomodação; fatos e condições; detalhes complementares.
@@ -69,18 +80,27 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Tokens:** tokens semânticos de tipografia, superfície, borda, raio, espaçamento, `Chip`, alerta, mídia e foco.
 - **Estados/interação:** prioridade de pesquisa não é reserva; condições e restrições permanecem visíveis; detalhes secundários podem ser expansíveis.
 - **Responsividade/acessibilidade:** manter nome, condições e informações comparativas legíveis; fallback com proporção equivalente à imagem.
-- **Relações:** compartilha com `RestaurantCard` apenas o padrão `EntityHeader`; a estrutura de comparação, preço, acomodação, privacidade e condições é própria da hospedagem.
+- **Relações:** compõe `EntityCard`, `EntityHeader` e `InfoSection`, além de `Chip` quando pertinente. Comparação, preço, acomodação, privacidade e condições permanecem específicos da hospedagem.
 - **Legado identificado:** a implementação ainda chama `indicator.html` com `variant="chip"`; migrar para o componente `Chip`, sem preservar essa variante como contrato.
 
-#### EntityHeader — padrão compartilhado de cabeçalho
-- **Estado e referência:** padrão visual compartilhado entre `RestaurantCard` e `StayCard`; não implica um card universal nem exige extração para include independente.
+#### EntityCard — moldura visual externa
+- **Natureza:** componente visual.
+- **Estado e referência:** contrato visual aprovado; extração/implementação Liquid e SCSS pendente.
+- **Finalidade/contexto:** fornecer a moldura externa comum dos cards de entidades, sem conhecer o tipo de entidade.
+- **Estrutura e hierarquia:** superfície, borda, raio, padding e composição externa. Não define cabeçalho, subseções, campos, estados de pesquisa ou conteúdo.
+- **Relações:** pode envolver componentes de domínio distintos, como `RestaurantCard` e `StayCard`, sem os unificar.
+
+#### EntityHeader — contrato visual de cabeçalho
+- **Natureza:** componente visual e padrão de composição enquanto não houver include independente.
+- **Estado e referência:** padrão visual compartilhado entre `RestaurantCard` e `StayCard`; extração independente não implementada.
 - **Finalidade/contexto:** manter consistentes a identificação e a entrada visual de estabelecimentos de domínios distintos.
 - **Estrutura:** imagem/fallback, nome, localização, canais pertinentes e metadados compactos (`Chip`) quando houver dados.
 - **Limites:** não compartilhar subseções, dados de domínio, estados, regras de pesquisa ou composição integral dos cards.
 
 ### 1.3 Componentes informativos
 
-#### Indicator — informação estruturada de atração
+#### Indicator — informação estruturada
+- **Natureza:** componente visual.
 - **Estado e referência:** implementado em `_includes/trip/indicator.html`; o include ainda contém uma variante `chip` legada.
 - **Finalidade/contexto:** apresentar um dado relevante para a visita, como duração estimada, funcionamento, quando visitar, ingresso/custo ou esforço físico.
 - **Estrutura e hierarquia:** rótulo, valor e nota opcional em coluna textual; ícone à direita, alinhado ao topo; nota abaixo do valor; caixa retangular com fundo `--atlas-card`, borda `--atlas-line` e raio `--atlas-radius-lg` na implementação vigente.
@@ -92,6 +112,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Migração:** remover a variante `chip` do include após migrar restaurantes e hospedagens para `Chip`.
 
 #### Chip — metadado compacto
+- **Natureza:** componente visual.
 - **Estado e referência:** contrato visual aprovado; implementações atuais estão embutidas em `food-card.html`, `restaurant-card.html` e chamadas legadas em `stay-card.html`. Extração/normalização de implementação ainda pendente.
 - **Finalidade/contexto:** exibir metadado curto e escaneável em comida/bebida, restaurante e hospedagem.
 - **Estrutura e hierarquia:** cápsula compacta em linha; ícone à esquerda quando aplicável; texto com quebra legível. Apresentação e comportamento compartilhados entre os três domínios.
@@ -242,12 +263,19 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Relações:** pode compor comparações, custos e logística; não substituir cards quando a leitura narrativa for prioritária.
 
 #### CardList
+- **Natureza:** padrão de composição.
 - **Estado:** padrão documentado de composição/contêiner; não existe, nesta etapa, um componente Liquid independente chamado `CardList`.
 - **Finalidade/contexto:** agrupar itens do mesmo contexto editorial.
 - **Estrutura:** lista ou grade de itens, com espaçamento e comportamento responsivo consistentes.
 - **Tokens:** espaçamento e regras de layout; dimensões estruturais permanecem locais quando não compartilhadas.
 - **Responsividade/acessibilidade:** ordem de leitura preservada; usar semântica de lista quando os itens formarem uma coleção.
 - **Relações:** contém `HighlightCard`, `CardListItem`, `RestaurantCard` ou `StayCard`; nunca altera o contrato individual desses componentes.
+
+#### InfoSection — subseção informativa
+- **Natureza:** componente visual.
+- **Estado e referência:** contrato visual aprovado; implementação compartilhada pendente.
+- **Finalidade/contexto:** padronizar a apresentação de uma subseção com cabeçalho, ícone contextual, título e conteúdo.
+- **Limites:** controla apresentação, não define nomes, quantidade, ordem, dados ou regras das subseções de cada domínio. Restaurante e hospedagem podem compor `InfoSection` sem compartilhar campos ou lógica.
 
 **Nomenclatura e composição:** `CardListItem` identifica o contrato do item individual; `CardList` identifica o padrão de contêiner/coleção. A relação é conceitual e de composição, não uma dependência de includes com nomes correspondentes. O include atual `food-card.html` permanece com nome orientado ao domínio. Uma eventual renomeação de arquivo ou extração de componente genérico exigirá decisão e migração próprias; não está implícita nesta nomenclatura.
 
@@ -260,4 +288,5 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **1.0 — 17/12/2026:** separação do catálogo específico do projeto da Skill genérica de Sistema de Design. Consolida contratos, referências de implementação e pendências de migração dos componentes atuais.
 
 
-- **1.3 — 17/12/2026:** separa `RestaurantCard` e `StayCard`; documenta `EntityHeader` como padrão visual compartilhado apenas para o cabeçalho, sem unificação das estruturas de domínio.
+- **1.3 — 17/12/2026:** separa `RestaurantCard` e `StayCard` como componentes de domínio independentes.
+- **1.4 — 17/12/2026:** distingue componentes visuais, componentes de domínio e padrões de composição; aprova `EntityCard` como moldura externa e `InfoSection` como contrato visual de subseção; classifica `HighlightCard` e `CardListItem` como contratos visuais.
