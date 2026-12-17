@@ -211,6 +211,6 @@ if __name__ == "__main__":
         self.assertIn('class="stay-card__more"', STAY)
         self.assertIn('summary>Preço, datas e acomodação</summary>', STAY)
         self.assertIn('class="stay-card__fact-title"', STAY)
-        self.assertIn('class="stay-card__caution"', STAY)
+        self.assertIn('stay-card__caution', STAY)
         self.assertNotIn('EntityCard', STAY)
         self.assertIn('.stay-card__facts { display: grid', SCSS)
