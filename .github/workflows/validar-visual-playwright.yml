@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: read
+  pull-requests: write
 
 concurrency:
   group: visual-playwright-${{ github.event.pull_request.number || github.ref }}
@@ -84,6 +85,7 @@ jobs:
           fi
 
       - name: Publicar screenshots, traces e relatório
+        id: playwright-artifacts
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -93,3 +95,95 @@ jobs:
             tools/visual-tests/playwright-report/
           if-no-files-found: warn
           retention-days: 14
+
+      - name: Publicar resumo na execução e na PR
+        if: always()
+        uses: actions/github-script@v7
+        env:
+          ARTIFACT_URL: ${{ steps.playwright-artifacts.outputs.artifact-url }}
+          REPORT_PATH: tools/visual-tests/test-results/results.json
+        with:
+          script: |
+            const fs = require('fs');
+            const reportPath = process.env.REPORT_PATH;
+            const artifactUrl = process.env.ARTIFACT_URL;
+            const runUrl = `https://github.com/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+            const marker = '<!-- playwright-responsive-summary -->';
+            const reportExists = fs.existsSync(reportPath);
+            const report = reportExists ? JSON.parse(fs.readFileSync(reportPath, 'utf8')) : null;
+
+            function collect(suites, counts) {
+              for (const suite of suites || []) {
+                for (const spec of suite.specs || []) {
+                  for (const test of spec.tests || []) {
+                    const results = test.results || [];
+                    const statuses = results.map(result => result.status);
+                    if (statuses.includes('failed') || statuses.includes('timedOut') || statuses.includes('interrupted')) counts.failed++;
+                    else if (statuses.includes('skipped')) counts.skipped++;
+                    else if (statuses.includes('passed')) counts.passed++;
+                    else counts.other++;
+                  }
+                }
+                collect(suite.suites, counts);
+              }
+            }
+
+            const projectRows = report?.projects?.map(project => {
+              const counts = { passed: 0, failed: 0, skipped: 0, other: 0 };
+              collect(project.suites, counts);
+              const total = counts.passed + counts.failed + counts.skipped + counts.other;
+              const status = counts.failed > 0 || counts.other > 0 ? '❌ Falhou' : counts.passed > 0 ? '✅ Passou' : '⚪ Sem testes';
+              return `| ${project.name} | ${status} | ${counts.passed} | ${counts.failed} | ${counts.skipped} | ${total} |`;
+            }) || [];
+
+            const totals = projectRows.length ? (() => {
+              const counts = { passed: 0, failed: 0, skipped: 0, other: 0 };
+              collect(report.projects.flatMap(project => project.suites || []), counts);
+              return counts;
+            })() : null;
+            const overallFailed = !report || !totals || totals.failed > 0 || totals.other > 0;
+            const heading = overallFailed ? '## ❌ Validação responsiva: falhou ou não foi concluída' : '## ✅ Validação responsiva: aprovada';
+            const details = [
+              marker,
+              heading,
+              '',
+              `**Commit:** \`${context.sha.slice(0, 7)}\` · **Execução:** [Abrir logs e detalhes](${runUrl})`,
+              '',
+              '| Viewport | Resultado | Aprovados | Falhas | Ignorados | Total |',
+              '|---|---:|---:|---:|---:|---:|',
+              ...(projectRows.length ? projectRows : ['| — | Relatório não disponível | — | — | — | — |']),
+              '',
+              totals ? `**Total:** ${totals.passed} aprovados, ${totals.failed} falhas, ${totals.skipped} ignorados.` : '**Total:** relatório JSON não foi gerado; consulte os logs da execução.',
+              '',
+              artifactUrl ? `[Baixar screenshots, traces e relatório HTML (artefato ZIP)](${artifactUrl}) · [Abrir execução no GitHub Actions](${runUrl})` : `[Abrir execução no GitHub Actions](${runUrl}) — artefato não disponível nesta execução.`,
+              '',
+              '_As capturas e o relatório HTML são disponibilizados no artefato ZIP. A aprovação automatizada verifica os critérios técnicos; não substitui a revisão visual humana._'
+            ].join('\n');
+
+            await core.summary.addRaw(details).write();
+
+            if (context.eventName === 'pull_request') {
+              const issue_number = context.issue.number;
+              const { data: comments } = await github.rest.issues.listComments({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number,
+                per_page: 100
+              });
+              const existing = comments.find(comment => comment.body?.includes(marker));
+              if (existing) {
+                await github.rest.issues.updateComment({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  comment_id: existing.id,
+                  body: details
+                });
+              } else {
+                await github.rest.issues.createComment({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  issue_number,
+                  body: details
+                });
+              }
+            }
