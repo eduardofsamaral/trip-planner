@@ -20,10 +20,20 @@
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
   }).addTo(map);
 
+  const theme = getComputedStyle(element);
+  const themeColor = token => theme.getPropertyValue(token).trim();
+  const mapColors = {
+    route: themeColor("--theme-map-route"),
+    marker: themeColor("--theme-map-marker"),
+    markerFill: themeColor("--theme-map-marker-fill"),
+    optionalMarker: themeColor("--theme-map-optional-marker"),
+    optionalMarkerFill: themeColor("--theme-map-optional-marker-fill")
+  };
+
   const route = config.route || points.filter(point => !point.optional).map(point => [point.lat, point.lon]);
   if (route.length > 1) {
     L.polyline(route, {
-      color: "#37685b",
+      color: mapColors.route,
       weight: 4,
       opacity: 0.82
     }).addTo(map);
@@ -32,9 +42,9 @@
   points.forEach(point => {
     const marker = L.circleMarker([point.lat, point.lon], {
       radius: point.optional ? 7 : 9,
-      color: point.optional ? "#8a7651" : "#244b42",
+      color: point.optional ? mapColors.optionalMarker : mapColors.marker,
       weight: 2,
-      fillColor: point.optional ? "#e9e1d1" : "#37685b",
+      fillColor: point.optional ? mapColors.optionalMarkerFill : mapColors.markerFill,
       fillOpacity: 1,
       dashArray: point.optional ? "3 3" : null
     }).addTo(map);

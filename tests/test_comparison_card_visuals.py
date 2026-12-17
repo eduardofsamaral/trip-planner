@@ -87,9 +87,9 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn('aria-hidden="true"', INDICATOR)
 
     def test_shared_indicator_surface_and_icon_alignment_are_consistent(self):
-        self.assertRegex(SCSS, r"\.atlas-indicator\s*\{[^}]*background:\s*var\(--atlas-card\)")
-        self.assertRegex(SCSS, r"\.atlas-indicator\s*\{[^}]*border:\s*1px solid var\(--atlas-line\)")
-        self.assertRegex(SCSS, r"\.atlas-indicator\s*\{[^}]*border-radius:\s*var\(--atlas-radius-lg\)")
+        self.assertRegex(SCSS, r"\.atlas-indicator\s*\{[^}]*background:\s*var\(--ds-semantic-color-surface-card\)")
+        self.assertRegex(SCSS, r"\.atlas-indicator\s*\{[^}]*border:\s*1px solid var\(--ds-semantic-color-border-subtle\)")
+        self.assertRegex(SCSS, r"\.atlas-indicator\s*\{[^}]*border-radius:\s*var\(--ds-semantic-radius-lg\)")
         self.assertRegex(SCSS, r"\.atlas-indicator__icon\s*\{[^}]*grid-column:\s*2")
         self.assertRegex(SCSS, r"\.atlas-indicator__icon\s*\{[^}]*width:\s*1\.5rem")
         self.assertRegex(SCSS, r"\.atlas-indicator__note\s*\{[^}]*grid-column:\s*1")
@@ -108,7 +108,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertNotIn("include trip/indicator.html", food)
         self.assertIn(".food-card--dish .food-card__facts { display: flex", SCSS)
         self.assertIn(".food-card--dish .food-card__chip { display: inline-flex", SCSS)
-        self.assertIn("background: var(--atlas-soft)", SCSS)
+        self.assertIn("background: var(--ds-semantic-color-surface-soft)", SCSS)
 
     def test_gastronomy_skills_distinguish_dish_chips_from_restaurant_indicators(self):
         editorial = (ROOT / "docs" / "Skill_Apresentacao_Editorial_de_Roteiros.md").read_text(encoding="utf-8")
@@ -161,29 +161,31 @@ class ComparisonCardVisualTests(unittest.TestCase):
 
 
     def test_editorial_display_font_uses_manrope_and_body_font_remains_system_sans(self):
-        self.assertIn('--atlas-font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;', SCSS)
-        self.assertIn('--atlas-font-display: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;', SCSS)
+        self.assertIn('--ds-primitive-font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;', SCSS)
+        self.assertIn('--ds-semantic-font-family-body: var(--ds-primitive-font-body);', SCSS)
+        self.assertIn('--ds-primitive-font-display: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;', SCSS)
+        self.assertIn('--ds-semantic-font-family-display: var(--ds-primitive-font-display);', SCSS)
         self.assertIn('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap', SCSS)
 
     def test_transport_option_durations_use_the_shared_sans_serif_font(self):
-        self.assertRegex(SCSS, r"\.transport-option__duration\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)")
-        self.assertNotRegex(SCSS, r"\.transport-option__duration\s*\{[^}]*font-family:\s*var\(--atlas-font-display\)")
+        self.assertRegex(SCSS, r"\.transport-option__duration\s*\{[^}]*font-family:\s*var\(--ds-semantic-font-family-body\)")
+        self.assertNotRegex(SCSS, r"\.transport-option__duration\s*\{[^}]*font-family:\s*var\(--ds-semantic-font-family-display\)")
 
 
     def test_practical_guidance_cards_use_sans_serif_titles(self):
-        self.assertRegex(SCSS, r"\.practical-card__header h5\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)")
-        self.assertRegex(SCSS, r"\.practical-safety h5\s*\{[^}]*font-family:\s*var\(--atlas-font-body\)")
-        self.assertNotRegex(SCSS, r"\.practical-card__header h5\s*\{[^}]*font-family:\s*var\(--atlas-font-display\)")
-        self.assertNotRegex(SCSS, r"\.practical-safety h5\s*\{[^}]*font-family:\s*var\(--atlas-font-display\)")
+        self.assertRegex(SCSS, r"\.practical-card__header h5\s*\{[^}]*font-family:\s*var\(--ds-semantic-font-family-body\)")
+        self.assertRegex(SCSS, r"\.practical-safety h5\s*\{[^}]*font-family:\s*var\(--ds-semantic-font-family-body\)")
+        self.assertNotRegex(SCSS, r"\.practical-card__header h5\s*\{[^}]*font-family:\s*var\(--ds-semantic-font-family-display\)")
+        self.assertNotRegex(SCSS, r"\.practical-safety h5\s*\{[^}]*font-family:\s*var\(--ds-semantic-font-family-display\)")
 
 
     def test_retired_icon_assets_are_removed_and_not_catalogued(self):
         tokens = (ROOT / "docs" / "Design_Tokens.md").read_text(encoding="utf-8")
         for filename in ("scale.svg",):
             self.assertFalse((ROOT / "assets" / "icons" / filename).exists())
-            self.assertNotIn(f"`{filename}`", tokens.split("## 8. Aplicação piloto no Egito")[0])
+            self.assertNotIn(f"`{filename}`", tokens.split("## 9. Aplicação piloto no Egito")[0])
         self.assertTrue((ROOT / "assets" / "icons" / "meal-time.svg").exists())
-        self.assertIn("`meal-time.svg`", tokens.split("## 8. Aplicação piloto no Egito")[0])
+        self.assertIn("`meal-time.svg`", tokens.split("## 9. Aplicação piloto no Egito")[0])
         self.assertTrue((ROOT / "assets" / "icons" / "calendar-check.svg").exists())
         self.assertTrue((ROOT / "assets" / "icons" / "star.svg").exists())
 

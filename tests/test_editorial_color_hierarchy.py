@@ -24,7 +24,7 @@ class EditorialColorHierarchyTests(unittest.TestCase):
                     re.escape(selector) + r"\s*\{([^}]*)\}", SCSS, re.S
                 )
                 self.assertIsNotNone(match, f"Missing CSS rule: {selector}")
-                self.assertRegex(match.group(1), r"color:\s*var\(--atlas-accent-dark\)")
+                self.assertRegex(match.group(1), r"color:\s*var\(--ds-semantic-color-accent-strong\)")
 
     def test_detail_and_subsection_titles_use_muted(self):
         selectors = (
@@ -39,26 +39,26 @@ class EditorialColorHierarchyTests(unittest.TestCase):
                     re.escape(selector) + r"\s*\{([^}]*)\}", SCSS, re.S
                 )
                 self.assertIsNotNone(match, f"Missing CSS rule: {selector}")
-                self.assertRegex(match.group(1), r"color:\s*var\(--atlas-muted\)")
+                self.assertRegex(match.group(1), r"color:\s*var\(--ds-semantic-color-text-secondary\)")
         self.assertRegex(
             SCSS,
             r"\.restaurant-card--compact \.restaurant-card__detail-title strong,\s*"
             r"\.restaurant-card--compact \.restaurant-card__section-title strong\s*"
-            r"\{\s*color:\s*var\(--atlas-muted\);\s*\}",
+            r"\{\s*color:\s*var\(--ds-semantic-color-text-secondary\);\s*\}",
         )
 
 
     def test_food_title_matches_restaurant_title_typography(self):
         self.assertIn(
-            ".food-card--dish .food-card__title { margin: 0; color: var(--atlas-accent-dark); "
-            "font-family: var(--atlas-font-body); font-size: var(--atlas-font-size-lg); "
+            ".food-card--dish .food-card__title { margin: 0; color: var(--ds-semantic-color-accent-strong); "
+            "font-family: var(--ds-semantic-font-family-body); font-size: var(--ds-semantic-font-size-lg); "
             "font-weight: 700; line-height: 1.3; }",
             SCSS,
         )
         self.assertIn(
             ".restaurant-card--compact .restaurant-card__title { margin: 0; "
-            "color: var(--atlas-accent-dark); font-family: var(--atlas-font-body); "
-            "font-size: var(--atlas-font-size-lg); font-weight: 700; line-height: 1.3; }",
+            "color: var(--ds-semantic-color-accent-strong); font-family: var(--ds-semantic-font-family-body); "
+            "font-size: var(--ds-semantic-font-size-lg); font-weight: 700; line-height: 1.3; }",
             SCSS,
         )
         self.assertLess(

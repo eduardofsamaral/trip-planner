@@ -6,8 +6,8 @@ permalink: /metodo/design-tokens/
 
 # Design Tokens — Sistema Visual do Site
 
-**Versão:** 2.3  
-**Fonte de implementação:** `assets/main.scss`, bloco `:root`.  
+**Versão:** 2.4  
+**Fonte de implementação:** `assets/main.scss`, bloco `:root`. A nomenclatura vigente usa camadas `--ds-primitive-*`, `--ds-semantic-*` e papéis de tema `--theme-*`.  
 **Escopo:** tokens semânticos para a interface publicada. Não define a estrutura HTML nem o layout de componentes.
 
 ## 1. Princípios
@@ -19,72 +19,82 @@ permalink: /metodo/design-tokens/
 - Não substituir valores distintos por um token genérico quando isso reduzir contraste, hierarquia ou significado.
 - Breakpoints ficam documentados nesta página e aplicados diretamente em media queries; custom properties não são válidas como valores de breakpoint em `@media`.
 
-## 2. Catálogo de tokens
+## 2. Arquitetura e nomenclatura
+
+- `--ds-primitive-*` concentra valores-base sem intenção de componente.
+- `--ds-semantic-*` define papéis consumidos pelos componentes; é a API visual pública do sistema.
+- `--theme-*` fornece valores configuráveis do tema para contextos que precisam refletir a identidade ativa, inclusive elementos consumidos por JavaScript.
+- `--ds-component-*` só deve ser criado quando um valor específico de componente for justificado, documentado e reutilizável.
+- Valores literais ficam nas definições centrais dos tokens. Componentes e scripts consomem papéis semânticos ou de tema; não mantêm paletas próprias.
+- Os nomes `--atlas-*` eram a nomenclatura anterior e não devem ser reintroduzidos em novos consumidores. A migração de referências remanescentes em Skills e componentes especializados será concluída nas etapas correspondentes da Issue #228.
+
+## 3. Catálogo de tokens
 
 ### Compatibilidade e identidade existente
 
 | Token | Valor atual | Intenção |
 |---|---|---|
-| `--atlas-ink` | `#24312f` | Texto principal |
-| `--atlas-muted` | `#65736f` | Texto secundário |
-| `--atlas-paper` | `#f7f6f2` | Fundo geral |
-| `--atlas-card` | `#fffefa` | Superfície de cards |
-| `--atlas-line` | `#e5e2d9` | Borda/divisor discreto |
-| `--atlas-accent` | `#37685b` | Acento principal |
-| `--atlas-accent-dark` | `#244b42` | Acento com maior contraste |
-| `--atlas-sand` | `#e9e1d1` | Superfície temática quente |
-| `--atlas-radius` | `18px` | Raio legado de cards |
+| `--ds-semantic-color-text-primary` | `#24312f` | Texto principal |
+| `--ds-semantic-color-text-secondary` | `#65736f` | Texto secundário |
+| `--ds-semantic-color-surface-page` | `#f7f6f2` | Fundo geral |
+| `--ds-semantic-color-surface-card` | `#fffefa` | Superfície de cards |
+| `--ds-semantic-color-border-subtle` | `#e5e2d9` | Borda/divisor discreto |
+| `--ds-semantic-color-accent` | `#37685b` | Acento principal |
+| `--ds-semantic-color-accent-strong` | `#244b42` | Acento com maior contraste |
+| `--ds-primitive-color-map-optional-marker` | `#8a7651` | Primitivo usado pelo papel de marcador opcional no tema Atlas |
+| `--ds-semantic-color-surface-sand` | `#e9e1d1` | Superfície temática quente |
+| `--ds-semantic-radius-lg` | `18px` | Raio legado de cards |
 
 ### Tipografia
 
 | Token | Intenção |
 |---|---|
-| `--atlas-font-body` | Família sem serifa para texto e interface |
-| `--atlas-font-display` | Manrope, sem serifa, para títulos editoriais e destaques tipográficos |
-| `--atlas-font-size-xs/sm/md/lg` | Escala compacta de texto |
-| `--atlas-line-height-tight` | Entrelinha de títulos |
-| `--atlas-line-height-body` (`1.68`) | Entrelinha de leitura |
+| `--ds-semantic-font-family-body` | Família sem serifa para texto e interface |
+| `--ds-semantic-font-family-display` | Manrope, sem serifa, para títulos editoriais e destaques tipográficos |
+| `--ds-semantic-font-size-xs/sm/md/lg` | Escala compacta de texto |
+| `--ds-semantic-line-height-tight` | Entrelinha de títulos |
+| `--ds-semantic-line-height-body` (`1.68`) | Entrelinha de leitura |
 
-Famílias tipográficas: `--atlas-font-body` mantém a pilha sem serifa nativa do sistema para corpo, interface e informação funcional; `--atlas-font-display` usa Manrope para títulos editoriais e destaques tipográficos. Manrope é carregada pelo Google Fonts com `display=swap`; a pilha local sem serifa funciona como fallback quando a rede ou o serviço externo não estiver disponível. Os consumidores devem usar os tokens, não repetir as pilhas diretamente. Quando o tamanho corresponde exatamente à escala compacta, usar `--atlas-font-size-xs/sm/md/lg`; valores fluidos (`clamp`) e tamanhos específicos de componentes permanecem explícitos. Títulos com entrelinha de `1.2` usam `--atlas-line-height-tight`. A distinção tipográfica é intencional: fichas editoriais de atrações, pratos e restaurantes usam Manrope nos títulos; cards comparativos e operacionais de regiões, hospedagem, transporte e orientações práticas (incluindo segurança, costumes e logística) mantêm a sem serifa em todos os elementos, inclusive títulos internos, valores e métricas, para leitura compacta.
+Famílias tipográficas: `--ds-semantic-font-family-body` mantém a pilha sem serifa nativa do sistema para corpo, interface e informação funcional; `--ds-semantic-font-family-display` usa Manrope para títulos editoriais e destaques tipográficos. Manrope é carregada pelo Google Fonts com `display=swap`; a pilha local sem serifa funciona como fallback quando a rede ou o serviço externo não estiver disponível. Os consumidores devem usar os tokens, não repetir as pilhas diretamente. Quando o tamanho corresponde exatamente à escala compacta, usar `--ds-semantic-font-size-xs/sm/md/lg`; valores fluidos (`clamp`) e tamanhos específicos de componentes permanecem explícitos. Títulos com entrelinha de `1.2` usam `--ds-semantic-line-height-tight`. A distinção tipográfica é intencional: fichas editoriais de atrações, pratos e restaurantes usam Manrope nos títulos; cards comparativos e operacionais de regiões, hospedagem, transporte e orientações práticas (incluindo segurança, costumes e logística) mantêm a sem serifa em todos os elementos, inclusive títulos internos, valores e métricas, para leitura compacta.
 
 ### Cor semântica e estados
 
 | Token | Intenção |
 |---|---|
-| `--atlas-soft` | Superfície suave neutra |
-| `--atlas-text-on-soft` | Texto legível sobre superfície suave |
-| `--atlas-border-strong` | Borda de estado informativo/destaque |
-| `--atlas-border-neutral` | Borda de estado neutro |
-| `--atlas-surface-neutral` / `--atlas-text-neutral` | Estado neutro |
-| `--atlas-surface-info` / `--atlas-text-info` | Estado informativo |
-| `--atlas-surface-success` / `--atlas-text-success` | Estado positivo |
-| `--atlas-surface-warning` / `--atlas-text-warning` | Aviso |
-| `--atlas-border-warning` / `--atlas-text-warning-strong` | Borda e ênfase de aviso |
+| `--ds-semantic-color-surface-soft` | Superfície suave neutra |
+| `--ds-semantic-color-text-on-soft` | Texto legível sobre superfície suave |
+| `--ds-semantic-color-border-strong` | Borda de estado informativo/destaque |
+| `--ds-semantic-color-border-neutral` | Borda de estado neutro |
+| `--ds-semantic-color-surface-neutral` / `--ds-semantic-color-text-neutral` | Estado neutro |
+| `--ds-semantic-color-surface-info` / `--ds-semantic-color-text-info` | Estado informativo |
+| `--ds-semantic-color-surface-success` / `--ds-semantic-color-text-success` | Estado positivo |
+| `--ds-semantic-color-surface-warning` / `--ds-semantic-color-text-warning` | Aviso |
+| `--ds-semantic-color-border-warning` / `--ds-semantic-color-text-warning-strong` | Borda e ênfase de aviso |
 
 ### Espaçamento
 
 | Token | Valor | Uso típico |
 |---|---:|---|
-| `--atlas-space-2xs` | `.2rem` | Microgap |
-| `--atlas-space-xs` | `.35rem` | Espaço compacto |
-| `--atlas-space-sm` | `.55rem` | Separação curta |
-| `--atlas-space-md` | `.75rem` | Padding/gap médio |
-| `--atlas-space-lg` | `1rem` | Espaço padrão |
-| `--atlas-space-xl` | `1.25rem` | Separação ampla |
+| `--ds-semantic-space-2xs` | `.2rem` | Microgap |
+| `--ds-semantic-space-xs` | `.35rem` | Espaço compacto |
+| `--ds-semantic-space-sm` | `.55rem` | Separação curta |
+| `--ds-semantic-space-md` | `.75rem` | Padding/gap médio |
+| `--ds-semantic-space-lg` | `1rem` | Espaço padrão |
+| `--ds-semantic-space-xl` | `1.25rem` | Separação ampla |
 
 ### Forma, elevação e interação
 
 | Token | Intenção |
 |---|---|
-| `--atlas-radius-sm/md/lg/pill` | Raios semânticos |
-| `--atlas-border-width` | Espessura padrão de borda |
-| `--atlas-shadow-card` | Elevação discreta de card |
-| `--atlas-focus-width` | Espessura do contorno de foco |
-| `--atlas-focus-offset` | Distância do contorno |
-| `--atlas-focus-color` | Cor de foco visível |
-| `--atlas-motion-fast` | Duração curta de transição |
+| `--ds-semantic-radius-sm/md/lg/pill` | Raios semânticos |
+| `--ds-semantic-border-width` | Espessura padrão de borda |
+| `--ds-semantic-shadow-card` | Elevação discreta de card |
+| `--ds-semantic-focus-width` | Espessura do contorno de foco |
+| `--ds-semantic-focus-offset` | Distância do contorno |
+| `--ds-semantic-color-accent` | Cor de foco visível |
+| `--ds-semantic-motion-fast` | Duração curta de transição |
 
-## 3. Breakpoints de referência
+## 4. Breakpoints de referência
 
 Os breakpoints abaixo preservam os pontos já usados na folha de estilos; não devem ser alterados nesta prova de conceito:
 
@@ -96,7 +106,7 @@ Os breakpoints abaixo preservam os pontos já usados na folha de estilos; não d
 
 Usar o breakpoint mais próximo da necessidade real do componente. Não criar media query redundante ou quase coincidente sem evidência visual.
 
-## 4. Regras para adicionar tokens
+## 5. Regras para adicionar tokens
 
 1. Identificar a intenção visual e procurar um token existente com a mesma função.
 2. Se não existir, escolher nome semântico independente de componente e categoria coerente.
@@ -105,7 +115,7 @@ Usar o breakpoint mais próximo da necessidade real do componente. Não criar me
 5. Atualizar a implementação em `:root` e migrar os consumidores relevantes na mesma PR.
 6. Não criar token para um valor isolado que seja uma decisão estrutural/local (por exemplo, largura específica de uma imagem ou proporção exclusiva de um card).
 
-## 5. Propriedade dos componentes
+## 6. Propriedade dos componentes
 
 - Cada componente possui seu próprio HTML, classes estruturais, condicionais Liquid e regras de layout.
 - Componentes podem consumir os mesmos tokens e convenções de interação.
@@ -113,7 +123,7 @@ Usar o breakpoint mais próximo da necessidade real do componente. Não criar me
 - Se duas bases visuais precisarem ser idênticas, declarar os estilos em cada componente e compartilhar apenas os valores via tokens.
 - Alterar o layout de um componente não pode modificar outro componente incidentalmente.
 
-## 6. Acessibilidade e responsividade
+## 7. Acessibilidade e responsividade
 
 - Foco visível e contraste adequado são requisitos, não decoração opcional.
 - Estado, prioridade e confirmação devem ter rótulos textuais; cor e ícone são complementares.
@@ -121,7 +131,7 @@ Usar o breakpoint mais próximo da necessidade real do componente. Não criar me
 - Em telas estreitas, conteúdo deve reordenar sem perda de hierarquia ou rolagem horizontal do documento.
 - Não reduzir texto, ocultar alertas ou cortar conteúdo para fazer o componente caber.
 
-## 7. Biblioteca local de ícones SVG
+## 8. Biblioteca local de ícones SVG
 
 A biblioteca de ícones funcionais do projeto fica em `assets/icons/`. Os arquivos são SVGs locais, sem dependência de CDN, pacote JavaScript ou biblioteca remota.
 
@@ -142,11 +152,11 @@ A biblioteca de ícones funcionais do projeto fica em `assets/icons/`. Os arquiv
 | `shopping-bag.svg` | Conveniência | Comércio e serviços cotidianos |
 | `footsteps.svg` | Percurso e deslocamentos | Esforço físico em atrações e limitações de percurso em regiões |
 
-Os ícones seguem geometria `24 × 24`, traço arredondado de `1.8` e cor de acento `#37685b`. `currentColor` não é usado nos ícones funcionais para evitar variação acidental entre contextos. Ícones são decorativos quando acompanhados por rótulo textual: usar `alt=""` e `aria-hidden="true"`. Nunca depender apenas do pictograma para comunicar preço, horário, prioridade, segurança ou estado de reserva.
+Os ícones seguem geometria `24 × 24`, traço arredondado de `1.8` e cor derivada do papel semântico de acento do tema. `currentColor` não é usado nos ícones funcionais para evitar variação acidental entre contextos. Ícones são decorativos quando acompanhados por rótulo textual: usar `alt=""` e `aria-hidden="true"`. Nunca depender apenas do pictograma para comunicar preço, horário, prioridade, segurança ou estado de reserva.
 
 A biblioteca é intencionalmente pequena e semântica. `footsteps.svg` é a representação canônica de esforço físico e deslocamentos; `timer.svg`, de duração; `clock.svg`, de horários de funcionamento; `meal-time.svg`, de momento de consumo. Os antigos `footprints.svg`, `stopwatch.svg` e `meal.svg` foram retirados por duplicarem intenções já cobertas; `meal-time.svg` é um novo desenho distinto e aprovado para o conceito específico de refeição. Antes de criar um novo arquivo, verificar se um ícone existente representa a mesma intenção. Não duplicar variantes apenas por preferência estética. Imagens SVG devem usar caminho local com `relative_url`; não carregar bibliotecas externas ou emojis como substitutos de ícones funcionais do sistema.
 
-## 8. Aplicação piloto no Egito
+## 9. Aplicação piloto no Egito
 
 A biblioteca é aplicada aos componentes do piloto sem unificar suas estruturas:
 
@@ -175,9 +185,9 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 
 
 ## 8. Convenção cromática dos títulos e subseções
-- `--atlas-muted` (`#65736f`) é a cor dos títulos internos de subseções e dos rótulos que organizam detalhes dentro de cards/disclosures.
-- `--atlas-accent-dark` (`#244b42`) é a cor dos títulos principais de cards, nomes de atrações/restaurantes e valores de maior ênfase.
-- `--atlas-accent` (`#37685b`) permanece para elementos de identidade e destaque funcional, como bordas e indicadores.
+- `--ds-semantic-color-text-secondary` (`#65736f`) é a cor dos títulos internos de subseções e dos rótulos que organizam detalhes dentro de cards/disclosures.
+- `--ds-semantic-color-accent-strong` (`#244b42`) é a cor dos títulos principais de cards, nomes de atrações/restaurantes e valores de maior ênfase.
+- `--ds-semantic-color-accent` (`#37685b`) permanece para elementos de identidade e destaque funcional, como bordas e indicadores.
 - Não usar `accent-dark` em títulos internos apenas para aumentar sua saliência; isso enfraquece a hierarquia.
 - Componentes equivalentes devem respeitar a mesma distinção: títulos principais em `accent-dark`; títulos de detalhamento em `muted`.
 
@@ -186,7 +196,7 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 
 - Usar exclusivamente `_includes/trip/indicator.html` para indicadores informativos.
 - Texto à esquerda; ícone à direita, alinhado ao topo; nota auxiliar abaixo do valor, alinhada à coluna textual.
-- Fundo `--atlas-card`, borda `--atlas-line`, raio `--atlas-radius-lg` e fonte funcional `--atlas-font-body`.
+- Fundo `--ds-semantic-color-surface-card`, borda `--ds-semantic-color-border-subtle`, raio `--ds-semantic-radius-lg` e fonte funcional `--ds-semantic-font-family-body`.
 - Grades responsivas compartilhadas; textos longos quebram dentro do próprio indicador sem sobrepor vizinhos.
 - **1.6 — 16/12/2026:** restauração do padrão visual das caixas de indicadores.
 
@@ -194,8 +204,8 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 ## 10. Hierarquia interna dos indicadores
 
 - O include compartilhado organiza rótulo, valor e nota na coluna textual à esquerda e o ícone na coluna direita.
-- Rótulo, valor e nota usam `--atlas-font-body`; valor recebe maior peso e contraste.
-- Nota auxiliar opcional abaixo do valor, alinhada à coluna textual e em tamanho menor/cor `--atlas-muted`; não a alinhar sob o ícone.
+- Rótulo, valor e nota usam `--ds-semantic-font-family-body`; valor recebe maior peso e contraste.
+- Nota auxiliar opcional abaixo do valor, alinhada à coluna textual e em tamanho menor/cor `--ds-semantic-color-text-secondary`; não a alinhar sob o ícone.
 - A variante compacta altera apenas padding e escala do valor; não altera estrutura, ordem ou posição do ícone.
 - **1.7 — 16/12/2026:** hierarquia consolidada para indicadores com e sem texto auxiliar.
 
@@ -205,8 +215,8 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 
 ## 11. Caixa visual dos indicadores — correção de referência
 
-- A forma é retangular com cantos arredondados (`--atlas-radius-lg`), não cápsula (`--atlas-radius-pill`).
-- Preservar a borda fina, o fundo `--atlas-card`, o padding uniforme e a distribuição responsiva compartilhada.
+- A forma é retangular com cantos arredondados (`--ds-semantic-radius-lg`), não cápsula (`--ds-semantic-radius-pill`).
+- Preservar a borda fina, o fundo `--ds-semantic-color-surface-card`, o padding uniforme e a distribuição responsiva compartilhada.
 - A mudança aprovada de tipografia não autoriza alterar fundo, borda, raio, padding ou estrutura.
 - Rótulos, valores e notas usam a tipografia funcional sem serifa aprovada; a hierarquia de tamanho e peso continua específica por componente.
 
@@ -214,18 +224,19 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 ## Sistema único de indicadores — vigente
 - Estrutura única: `_includes/trip/indicator.html`; classes `.atlas-indicator*`.
 - Texto (rótulo, valor e nota) à esquerda; ícone à direita, alinhado ao topo. A nota fica abaixo do valor, alinhada à coluna textual.
-- Fundo `--atlas-card`, borda `--atlas-line`, raio `--atlas-radius-lg`, padding uniforme e fonte funcional `--atlas-font-body`.
+- Fundo `--ds-semantic-color-surface-card`, borda `--ds-semantic-color-border-subtle`, raio `--ds-semantic-radius-lg`, padding uniforme e fonte funcional `--ds-semantic-font-family-body`.
 - A variante `compact` reduz densidade sem alterar a estrutura ou a posição do ícone. Chips decorativos de metadados de pratos não são indicadores decisórios.
-- Grades de atrações, indicadores de restaurantes e indicadores de hospedagem usam o mesmo componente e comportamento responsivo. **Os fatos de pratos e bebidas não entram nessa grade:** permanecem como chips decorativos próprios do `food-card`, com ícone à esquerda, texto em linha, formato de cápsula e fundo `--atlas-soft`. Não aplicar `.atlas-indicator` nem `trip/indicator.html` aos chips gastronômicos.
+- Grades de atrações, indicadores de restaurantes e indicadores de hospedagem usam o mesmo componente e comportamento responsivo. **Os fatos de pratos e bebidas não entram nessa grade:** permanecem como chips decorativos próprios do `food-card`, com ícone à esquerda, texto em linha, formato de cápsula e fundo `--ds-semantic-color-surface-soft`. Não aplicar `.atlas-indicator` nem `trip/indicator.html` aos chips gastronômicos.
 
 
 ## Painéis de atenção, condições e pendências
 - Usar o componente visual compartilhado `.atlas-caution` para condições de hospedagem, alertas alimentares e ressalvas de restaurantes. Trade-offs rotineiros de bairros/regiões são o terceiro indicador factual do `region-card`, não um painel de atenção.
 - O painel tem fundo preenchido, borda discreta, borda lateral de ênfase, cantos arredondados e padding consistente. Não usar apenas uma barra lateral sobre fundo transparente.
-- Estado neutro/compromisso: `--atlas-surface-neutral`, borda neutra e ênfase muted.
-- Estado de atenção/risco: `--atlas-surface-warning`, borda warning e ênfase âmbar. Estado crítico mantém o mesmo fundo de alerta, com borda lateral mais forte.
+- Estado neutro/compromisso: `--ds-semantic-color-surface-neutral`, borda neutra e ênfase muted.
+- Estado de atenção/risco: `--ds-semantic-color-surface-warning`, borda warning e ênfase âmbar. Estado crítico mantém o mesmo fundo de alerta, com borda lateral mais forte.
 - O rótulo fica acima do texto; o conteúdo permanece legível, sem excesso de caixa alta. O painel deve adaptar a largura e quebrar texto em mobile.
 - A severidade depende do significado: trade-off cotidiano não é automaticamente um alerta; alergênicos, restrições e pendências que possam inviabilizar a decisão recebem destaque warning.
 
 - **2.2 — 16/12/2026:** dimensões responsivas de restaurantes ampliadas para 400 px, com proporção 13:8 e empilhamento mobile.
+- **2.4 — 17/12/2026:** introduz camadas primitivas, semânticas e de tema; migra os consumidores SCSS para `--ds-semantic-*` e conecta as cores do mapa aos papéis `--theme-map-*`, compartilhados entre CSS e JavaScript.
 - **2.3 — 16/12/2026:** fallback ilustrado WebP simplificado, de baixo contraste; cabeçalho de restaurante alinhado à hierarquia visual de hospedagem.
