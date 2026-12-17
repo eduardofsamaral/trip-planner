@@ -963,7 +963,7 @@ pavilhões, colunatas, relevos e paisagem da ilha.
 %}
 
 
-#### Bate-voltas e excursões desde Aswan
+#### Visitas desde Aswan
 
 ##### Abu Simbel — excursão compartilhada organizada
 
