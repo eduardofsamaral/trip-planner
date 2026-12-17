@@ -400,7 +400,7 @@ img { border-radius: 12px; }
   max-width: none !important;
   flex: 0 0 auto;
 }
-.experience-card__detail { padding: 1.1rem 1.2rem; border: 1px solid var(--ds-semantic-color-border-subtle); border-radius: 12px; background: var(--ds-semantic-color-surface-soft, rgba(120,120,100,.07)); }
+.experience-card--feature .experience-card__detail { padding: 1.1rem 1.2rem; border: 1px solid var(--ds-semantic-color-border-subtle); border-radius: 12px; background: var(--ds-semantic-color-surface-soft, rgba(120,120,100,.07)); }
 .experience-card__detail .experience-card__detail-title { display: flex; align-items: center; gap: .55rem; margin: 0 0 .65rem; padding-bottom: .45rem; border-bottom: 1px solid var(--ds-semantic-color-border-subtle); color: var(--ds-semantic-color-text-secondary); font-family: inherit; font-size: .7rem; font-weight: 750; letter-spacing: .065em; line-height: 1.35; text-transform: uppercase; }
 .experience-card__detail p:last-child { margin-bottom: 0; }
 .experience-card--feature { overflow: hidden; }
