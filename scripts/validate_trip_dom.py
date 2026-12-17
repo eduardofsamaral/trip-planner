@@ -248,6 +248,17 @@ def validate(path):
         levels = [node.tag for node in timeline_headings]
         raise ValueError(f"linha do tempo: títulos diários devem ser H5; encontrados {levels}")
 
+    # Alertas alimentares são decisórios e nunca podem ficar dentro de disclosures.
+    food_cards = [
+        node for node in descendants(content, "article")
+        if has_class(node, "food-card")
+    ]
+    for card in food_cards:
+        for caution in descendants(card):
+            if has_class(caution, "food-card__caution"):
+                if any(has_class(parent, "food-card__more") for parent in ancestors(caution)):
+                    raise ValueError("food-card: alerta alimentar não pode ficar dentro de details")
+
     # Cards locais usam H5 para o título e H6 para detalhamentos internos; restaurantes H6 usam contêineres neutros.
     for card_class in ("experience-card", "food-card", "restaurant-card"):
         cards = [
