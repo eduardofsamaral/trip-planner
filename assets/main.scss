@@ -129,7 +129,7 @@ body {
 .wrapper { max-width: 1320px; }
 .site-header {
   border-top: 0;
-  border-bottom: 1px solid var(--ds-semantic-color-border-subtle);
+  border-bottom: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
   background: rgba(255,254,250,.94);
 }
 .site-title, .site-title:visited { color: var(--ds-semantic-color-text-primary); font-weight: 700; letter-spacing: -.035em; }
