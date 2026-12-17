@@ -4,7 +4,7 @@
   The caller owns the panels and their domain-specific semantics.
 {% endcomment %}
 {% assign tab_items = include.items | split: "|" %}
-<div class="tabs__list" role="tablist" aria-label="{{ include.label | default: 'Seções' | escape }}">
+<div class="tabs__list" hidden role="tablist" aria-label="{{ include.label | default: 'Seções' | escape }}">
   {% for item in tab_items %}
     {% assign parts = item | split: ":" %}
     {% assign tab_id = parts[0] | strip %}
