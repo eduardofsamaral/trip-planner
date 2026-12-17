@@ -91,8 +91,8 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Relações:** pode envolver componentes de domínio distintos, como `RestaurantCard` e `StayCard`, sem os unificar.
 
 #### EntityHeader — contrato visual de cabeçalho
-- **Natureza:** componente visual e padrão de composição enquanto não houver include independente.
-- **Estado e referência:** padrão visual compartilhado entre `RestaurantCard` e `StayCard`; extração independente não implementada.
+- **Natureza:** componente visual.
+- **Estado e referência:** padrão visual compartilhado documentado entre `RestaurantCard` e `StayCard`; extração independente não implementada.
 - **Finalidade/contexto:** manter consistentes a identificação e a entrada visual de estabelecimentos de domínios distintos.
 - **Estrutura:** imagem/fallback, nome, localização, canais pertinentes e metadados compactos (`Chip`) quando houver dados.
 - **Limites:** não compartilhar subseções, dados de domínio, estados, regras de pesquisa ou composição integral dos cards.
