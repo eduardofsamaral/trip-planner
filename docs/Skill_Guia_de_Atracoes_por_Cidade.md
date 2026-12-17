@@ -6,7 +6,7 @@ permalink: /metodo/atracoes/
 
 # Skill — Guia de Atrações por Cidade
 
-**Versão:** 2.5  
+**Versão:** 2.6  
 **Finalidade:** pesquisar, selecionar, classificar e documentar atrações culturais, históricas, arquitetônicas, naturais e de lazer de qualquer cidade, com informação prática verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma Skill de planejamento de viagens. Não pressupõe que exista uma viagem, roteiro ou reserva.
@@ -148,7 +148,7 @@ As seções acima são um repertório editorial, não uma lista de campos obriga
 3. Fotografia protagonista com texto alternativo, crédito, licença e link de origem; se houver duas ou mais imagens realmente úteis, usar `experience-card__gallery` com protagonista e miniaturas creditadas.
 4. `div.experience-card__intro`: descrição concisa e, quando houver uma síntese realmente útil, chamada `experience-card__lead` com o rótulo **O essencial**.
 5. `div.experience-card__stats`: indicadores disponíveis e relevantes. Usar somente os indicadores que tenham informação útil; não preencher lacunas com “A confirmar”, “A reconfirmar”, “Não encontrado”, traços ou texto genérico apenas para completar o layout. Se nenhum indicador acrescentar informação, omitir todo o bloco `experience-card__stats`.
-6. `div.experience-card__details`: seções explicativas pertinentes, cada uma em `section.experience-card__detail` com título `h6`. Exibir somente seções que tragam conteúdo substancial e não redundante. Se não houver detalhamento relevante, omitir a seção; se nenhuma seção for necessária, omitir `experience-card__details`.
+6. `div.experience-card__details`: subseções explicativas pertinentes compostas por `InfoSection`, com título `h6` quando o título do card for `h5`. Se o card for contextualizado com título `h6`, usar título visual neutro (`p`) nos detalhes para não criar um nível concorrente. Exibir somente subseções com conteúdo substancial e não redundante; omitir as vazias.
 
 **Indicadores disponíveis**
 
@@ -351,3 +351,6 @@ Usar `trip/indicator.html` em todos os indicadores de atração. Texto à esquer
 
 ### Ícones das subseções — contrato visual
 Cada subseção de atração recebe um ícone específico, sem repetição dentro da mesma ficha: observar (olho), percurso/experiência (pegadas), acesso/ingressos (bilhete), conforto/cuidados (escudo), integração ao roteiro (rota), funcionamento (relógio), agenda/horário (calendário) e contexto complementar (informação). Ícones são decorativos, com `alt=""` e `aria-hidden="true"`; o título textual permanece obrigatório.
+
+
+- **2.6 — 17/12/2026:** alinha os detalhamentos de atrações ao contrato compartilhado de `InfoSection`, preservando o nível semântico contextual e a composição específica de `HighlightCard`.
