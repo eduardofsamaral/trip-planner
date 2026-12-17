@@ -109,7 +109,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Tokens:** tipografia, superfície, borda, raio, espaçamento, mídia e disclosure.
 - **Estados/interação:** papel (recomendado, condicional, alternativa, não recomendado ou experiência) descreve adequação; os três fatos comparativos são equivalentes e a limitação não vira automaticamente alerta.
 - **Responsividade/acessibilidade:** manter os três fatos legíveis e equivalentes; imagem com texto alternativo; disclosure nativo.
-- **Relações:** pode compor uma comparação/lista; não é `EntityCard`.
+- **Relações:** pode compor uma comparação/lista; não é um card de estabelecimento.
 
 #### StatusCard — situação documental/operacional
 - **Estado e referência:** implementado em `_includes/trip/visa-status-card.html`.
@@ -223,7 +223,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Estrutura:** mensagem explícita, contexto e nível quando relevante; ícone/cor apenas como reforço.
 - **Tokens:** superfície, texto e borda semânticos por estado, espaçamento e foco se interativo.
 - **Responsividade/acessibilidade:** mensagem permanece visível, legível e identificável sem cor; conteúdo decisório não pode ser recolhido.
-- **Relações:** pode aparecer em `CardListItem`, `EntityCard`, `StatusCard` e outros contextos; não é prioridade editorial.
+- **Relações:** pode aparecer em `CardListItem`, `RestaurantCard`, `StayCard`, `StatusCard` e outros contextos; não é prioridade editorial.
 
 #### Disclosure
 - **Estado:** padrão documentado baseado em `details/summary` nativos; não requer include genérico por padrão.
@@ -247,7 +247,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Estrutura:** lista ou grade de itens, com espaçamento e comportamento responsivo consistentes.
 - **Tokens:** espaçamento e regras de layout; dimensões estruturais permanecem locais quando não compartilhadas.
 - **Responsividade/acessibilidade:** ordem de leitura preservada; usar semântica de lista quando os itens formarem uma coleção.
-- **Relações:** contém `HighlightCard`, `CardListItem` ou `EntityCard`; nunca altera o contrato individual desses componentes.
+- **Relações:** contém `HighlightCard`, `CardListItem`, `RestaurantCard` ou `StayCard`; nunca altera o contrato individual desses componentes.
 
 **Nomenclatura e composição:** `CardListItem` identifica o contrato do item individual; `CardList` identifica o padrão de contêiner/coleção. A relação é conceitual e de composição, não uma dependência de includes com nomes correspondentes. O include atual `food-card.html` permanece com nome orientado ao domínio. Uma eventual renomeação de arquivo ou extração de componente genérico exigirá decisão e migração próprias; não está implícita nesta nomenclatura.
 
