@@ -13,6 +13,7 @@
       {% assign label_key = "stat" | append: slot | append: "_label" %}
       {% assign value_key = "stat" | append: slot | append: "_value" %}
       {% assign icon_key = "stat" | append: slot | append: "_icon" %}
+      {% assign note_key = "stat" | append: slot | append: "_note" %}
       {% assign indicator_label = include[label_key] %}
       {% assign indicator_value = include[value_key] %}
       {% assign indicator_icon = include[icon_key] %}
