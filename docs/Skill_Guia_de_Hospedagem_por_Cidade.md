@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 2.8  
+**Versão:** 2.9  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -495,6 +495,10 @@ Os três indicadores de hospedagem usam `trip/indicator.html` na variante `chip`
 - Condições e pendências que possam alterar elegibilidade, custo, segurança ou experiência permanecem visíveis fora de `details`; não ocultá-las em subseções recolhíveis.
 - Preservar rótulos claros para canais oficiais e de terceiros, sem sugerir que links de terceiros sejam reservas oficiais.
 
+
+### 2.9 — 17/12/2026: contratos visuais compartilhados
+
+- Alinha a composição da hospedagem aos contratos visuais `EntityCard`, `EntityHeader` e `InfoSection`, preservando a independência do domínio.
 
 ### 2.8 — 17/12/2026: organização visual das subseções
 
