@@ -248,7 +248,10 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertIn(".info-section__title", SCSS)
         self.assertIn(".info-section__content", SCSS)
 
-    def test_stay_info_section_keeps_neutral_div_contract(self):
+    def test_stay_info_section_keeps_semantic_h6_title_and_neutral_content_wrapper(self):
+        validator = (ROOT / "scripts" / "validate_trip_dom.py").read_text(encoding="utf-8")
+        self.assertIn('descendants(panel, "h6")', validator)
+        self.assertIn("título H6", validator)
         self.assertNotIn('<dl class="stay-card__fact">', STAY)
         self.assertNotIn("<dt>", STAY)
         self.assertNotIn("<dd>", STAY)
