@@ -6,7 +6,7 @@ permalink: /metodo/design-tokens/
 
 # Design Tokens — Sistema Visual do Site
 
-**Versão:** 2.5  
+**Versão:** 2.7  
 **Fonte de implementação:** `assets/main.scss`, bloco `:root`. A nomenclatura vigente usa camadas `--ds-primitive-*`, `--ds-semantic-*` e papéis de tema `--theme-*`.  
 **Escopo:** tokens semânticos para a interface publicada. Não define a estrutura HTML nem o layout de componentes.
 
@@ -74,6 +74,8 @@ Famílias tipográficas: `--ds-semantic-font-family-body` mantém a pilha sem se
 | `--ds-semantic-color-surface-success` / `--ds-semantic-color-text-success` | Estado positivo |
 | `--ds-semantic-color-surface-warning` / `--ds-semantic-color-text-warning` | Aviso |
 | `--ds-semantic-color-border-warning` / `--ds-semantic-color-text-warning-strong` | Borda e ênfase de aviso |
+| `--ds-semantic-color-surface-progress` / `--ds-semantic-color-text-progress` / `--ds-semantic-color-border-progress` | Estado em andamento |
+| `--ds-semantic-color-surface-danger` / `--ds-semantic-color-text-danger` / `--ds-semantic-color-border-danger` | Estado cancelado/crítico |
 
 ### Espaçamento
 
@@ -255,3 +257,6 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 
 
 - **2.6 — 17/12/2026:** Lote A da Issue #228: centraliza pesos tipográficos funcionais, tracking de rótulos e entrelinha compacta; migra os consumidores de `Indicator`, `InfoSection` e chips existentes sem alterar estrutura, conteúdo ou layout.
+
+
+- **2.7 — 17/12/2026:** Lote C da Issue #228: centraliza cores de estados em pares semânticos, adiciona papéis progress/danger e migra status de viagem, revisão de transporte e estado de visto para tokens. Razões de contraste dos pares de texto/superfície foram verificadas e registradas nos testes.
