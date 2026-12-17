@@ -49,6 +49,14 @@ class TabsComponentContractTests(unittest.TestCase):
         self.assertIn('a[href^="#"]', self.script)
         self.assertNotRegex(self.trip, r'data-tab-panel="[^"]+"[^>]*\shidden(?:\s|>)')
 
+    def test_tabs_fill_available_width_with_neutral_active_state_and_compact_spacing(self):
+        self.assertIn("width: 100%;", self.styles)
+        self.assertIn("flex: 1 1 0;", self.styles)
+        self.assertIn("background: var(--ds-semantic-color-surface-card);", self.styles)
+        self.assertIn(".tabs__panel {", self.styles)
+        self.assertIn("margin-top: .75rem;", self.styles)
+        self.assertIn(".tabs__panel > h3:first-child", self.styles)
+
     def test_print_exposes_every_panel_and_script_is_loaded(self):
         self.assertIn("@media print", self.styles)
         self.assertIn(".tabs__panel[hidden] { display: block !important;", self.styles)
