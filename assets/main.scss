@@ -122,6 +122,7 @@
   --ds-semantic-radius-lg: var(--ds-primitive-radius-lg);
   --ds-semantic-radius-pill: var(--ds-primitive-radius-pill);
   --ds-semantic-border-width: 1px;
+  --ds-semantic-border-width-accent: 3px;
   --ds-semantic-shadow-card: 0 8px 24px rgba(25, 35, 30, .045);
   --ds-semantic-focus-width: 2px;
   --ds-semantic-focus-offset: 3px;
@@ -350,7 +351,7 @@ img { border-radius: 12px; }
 }
 .experience-card--feature > .experience-card__intro { margin: var(--ds-semantic-space-md) 0 var(--ds-semantic-space-lg); font-size: var(--ds-semantic-font-size-body); line-height: var(--ds-semantic-line-height-body); }
 .experience-card__intro p:first-child { margin-bottom: var(--ds-semantic-space-sm); }
-.experience-card__lead { padding: var(--ds-semantic-space-md) var(--ds-semantic-space-lg); border-left: 4px solid var(--ds-semantic-color-accent); border-radius: 0 var(--ds-semantic-radius-sm) var(--ds-semantic-radius-sm) 0; background: var(--ds-semantic-color-surface-soft); font-weight: var(--ds-semantic-font-weight-semibold); }
+.experience-card__lead { padding: var(--ds-semantic-space-md) var(--ds-semantic-space-lg); border-left: var(--ds-semantic-border-width-accent) solid var(--ds-semantic-color-accent); border-radius: 0 var(--ds-semantic-radius-sm) var(--ds-semantic-radius-sm) 0; background: var(--ds-semantic-color-surface-soft); font-weight: var(--ds-semantic-font-weight-semibold); }
 .experience-card__stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr)); gap: var(--ds-semantic-space-sm); margin: var(--ds-semantic-space-lg) 0; }
 .experience-card__stat { display: grid; align-content: start; gap: var(--ds-semantic-space-2xs); min-width: 0; padding: var(--ds-semantic-space-md) var(--ds-semantic-space-lg); border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-lg); background: var(--ds-semantic-color-surface-soft); }
 .experience-card__stat-heading {
@@ -877,7 +878,7 @@ img { border-radius: 12px; }
 }
 .trip-timeline__transport span:first-child { font-size: var(--ds-semantic-font-size-lg); }
 .trip-timeline__note {
-  margin: .65rem 0 0; padding: .55rem .7rem; border-left: 3px solid var(--ds-semantic-color-accent);
+  margin: .65rem 0 0; padding: .55rem .7rem; border-left: var(--ds-semantic-border-width-accent) solid var(--ds-semantic-color-accent);
   border-radius: 0 7px 7px 0; background: #f5f0e9; color: var(--ds-semantic-color-text-secondary);
   font-size: .76rem; line-height: 1.45;
 }
