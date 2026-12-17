@@ -167,7 +167,7 @@ Antes de entregar um documento, resposta ou página, verificar:
 - **1.8 — 16/12/2026:** esforço físico definido como quinto indicador opcional, com o mesmo componente visual compartilhado e sem duplicação automática no disclosure.
 - **1.3 — 14/12/2026:** incorporada a regra de publicação seletiva: fonte Markdown integral, blocos públicos explícitos processados antes do Jekyll, conteúdo interno excluído do site, migração gradual e ressalva de que o repositório público não oferece confidencialidade.
 
-**Princípio central:** a identidade visual é compartilhada; a composição e os componentes são definidos pela natureza da entrega e pela Skill responsável.
+**Princípio central:** a identidade visual é compartilhada por contratos visuais explícitos; a composição e os componentes de domínio são definidos pela natureza da entrega e pela Skill responsável. Reutilizar molduras ou subseções visuais não compartilha dados, regras, estados ou semântica entre domínios.
 
 
 ### Cards de orientações práticas
