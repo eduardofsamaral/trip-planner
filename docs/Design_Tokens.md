@@ -159,7 +159,8 @@ A biblioteca de ícones funcionais do projeto fica em `assets/icons/`. Os arquiv
 | `calendar-check.svg` | Reserva | Reserva necessária ou canal de agendamento |
 | `bed.svg` | Hospedagem | Identificação visual de propriedade |
 | `train.svg` | Acesso ferroviário | Acesso por trem ou estação ferroviária |
-| `bus.svg` | Transporte rodoviário | Ônibus, excursão ou transfer rodoviário |
+| `bus.svg` | Excursão rodoviária | Ônibus e excursões rodoviárias compartilhadas |
+| `car.svg` | Transfer rodoviário privado | Carro com motorista ou transfer privado |
 | `clipboard-check.svg` | Checklist e conferência | Verificações antes de contratar ou executar uma atividade |
 | `shopping-bag.svg` | Conveniência | Comércio e serviços cotidianos |
 | `footsteps.svg` | Percurso e deslocamentos | Esforço físico em atrações e limitações de percurso em regiões |
