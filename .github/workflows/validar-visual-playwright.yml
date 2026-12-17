@@ -112,36 +112,36 @@ jobs:
             const reportExists = fs.existsSync(reportPath);
             const report = reportExists ? JSON.parse(fs.readFileSync(reportPath, 'utf8')) : null;
 
-            function collect(suites, counts) {
+            function collectByProject(suites, groups) {
               for (const suite of suites || []) {
                 for (const spec of suite.specs || []) {
                   for (const test of spec.tests || []) {
-                    const results = test.results || [];
-                    const statuses = results.map(result => result.status);
+                    const projectName = test.projectName || 'default';
+                    const counts = groups[projectName] ||= { passed: 0, failed: 0, skipped: 0, other: 0 };
+                    const statuses = (test.results || []).map(result => result.status);
                     if (statuses.includes('failed') || statuses.includes('timedOut') || statuses.includes('interrupted')) counts.failed++;
                     else if (statuses.includes('skipped')) counts.skipped++;
                     else if (statuses.includes('passed')) counts.passed++;
                     else counts.other++;
                   }
                 }
-                collect(suite.suites, counts);
+                collectByProject(suite.suites, groups);
               }
             }
 
-            const projectRows = report?.projects?.map(project => {
-              const counts = { passed: 0, failed: 0, skipped: 0, other: 0 };
-              collect(project.suites, counts);
+            const groups = {};
+            if (report) collectByProject(report.suites, groups);
+            const projectRows = Object.entries(groups).map(([projectName, counts]) => {
               const total = counts.passed + counts.failed + counts.skipped + counts.other;
               const status = counts.failed > 0 || counts.other > 0 ? '❌ Falhou' : counts.passed > 0 ? '✅ Passou' : '⚪ Sem testes';
-              return `| ${project.name} | ${status} | ${counts.passed} | ${counts.failed} | ${counts.skipped} | ${total} |`;
-            }) || [];
-
-            const totals = projectRows.length ? (() => {
-              const counts = { passed: 0, failed: 0, skipped: 0, other: 0 };
-              collect(report.projects.flatMap(project => project.suites || []), counts);
-              return counts;
-            })() : null;
-            const overallFailed = !report || !totals || totals.failed > 0 || totals.other > 0;
+              return `| ${projectName} | ${status} | ${counts.passed} | ${counts.failed} | ${counts.skipped} | ${total} |`;
+            });
+            const totals = Object.values(groups).reduce((sum, counts) => {
+              for (const key of Object.keys(sum)) sum[key] += counts[key];
+              return sum;
+            }, { passed: 0, failed: 0, skipped: 0, other: 0 });
+            const hasTests = Object.keys(groups).length > 0;
+            const overallFailed = !report || !hasTests || totals.failed > 0 || totals.other > 0;
             const heading = overallFailed ? '## ❌ Validação responsiva: falhou ou não foi concluída' : '## ✅ Validação responsiva: aprovada';
             const details = [
               marker,
@@ -153,7 +153,7 @@ jobs:
               '|---|---:|---:|---:|---:|---:|',
               ...(projectRows.length ? projectRows : ['| — | Relatório não disponível | — | — | — | — |']),
               '',
-              totals ? `**Total:** ${totals.passed} aprovados, ${totals.failed} falhas, ${totals.skipped} ignorados.` : '**Total:** relatório JSON não foi gerado; consulte os logs da execução.',
+              hasTests ? `**Total:** ${totals.passed} aprovados, ${totals.failed} falhas, ${totals.skipped} ignorados.` : '**Total:** relatório JSON não foi gerado; consulte os logs da execução.',
               '',
               artifactUrl ? `[Baixar screenshots, traces e relatório HTML (artefato ZIP)](${artifactUrl}) · [Abrir execução no GitHub Actions](${runUrl})` : `[Abrir execução no GitHub Actions](${runUrl}) — artefato não disponível nesta execução.`,
               '',
