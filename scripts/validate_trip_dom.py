@@ -365,8 +365,8 @@ def validate(path):
         if previous.tag == "h5" and current.tag == "h6" and previous_text and previous_text == current_text:
             raise ValueError("título duplicado em H5/H6: " + current_text)
 
-    # Os bate-voltas do Egito usam VisitCard; a ficha ExperienceCard da atração
-    # continua independente e as comparações de transporte ficam fora desses cards.
+    # Cada bate-volta tem comparação de transporte específica dentro do VisitCard.
+    # A ficha ExperienceCard permanece independente e focada na atração.
     visit_cards = [
         node for node in descendants(content, "section")
         if has_class(node, "visit-card")
@@ -386,8 +386,15 @@ def validate(path):
         for expected in expected_visits[visit_id]:
             if expected not in visit_text:
                 raise ValueError(f"VisitCard {visit_id}: informação logística ausente: {expected!r}")
-        if any(has_class(parent, "transport-card") for parent in ancestors(visit)):
-            raise ValueError(f"VisitCard {visit_id}: comparação de transporte não pode estar aninhada no bate-volta")
+        nested_transport = [
+            node for node in descendants(visit, "div")
+            if has_class(node, "transport-card")
+        ]
+        if len(nested_transport) != 1:
+            raise ValueError(
+                f"VisitCard {visit_id}: esperado um transport-card interno; "
+                f"encontrados {len(nested_transport)}"
+            )
 
     # Saqqara/Mênfis e Abu Simbel são excursões subordinadas às respectivas
     # bases; cada experiência deve ter uma única ficha.
@@ -521,12 +528,12 @@ def validate(path):
         node for node in descendants(content, "div")
         if has_class(node, "transport-card")
     ]
-    # Há três cards locais, seis comparações de trechos entre bases e dois
-    # comparativos independentes de transporte para bate-voltas.
+    # Há três cards locais, cinco comparações de trechos entre bases e três
+    # comparações específicas aninhadas nos VisitCards.
     if len(transport_cards) != 11:
         raise ValueError(
             "esperados onze cards de transporte no total "
-            "(três locais + seis transversais + dois de bate-voltas); "
+            "(três locais + cinco transversais + três nos VisitCards); "
             f"encontrados {len(transport_cards)}"
         )
     local_transport_titles = {"Cairo e Gizé", "Aswan", "Luxor"}
