@@ -6,7 +6,7 @@ permalink: /metodo/sistema-de-design/
 
 # Skill — Sistema de Design
 
-**Versão:** 1.0  
+**Versão:** 1.1  
 **Projeto:** Planejador de Viagens  
 **Escopo:** governança da linguagem visual, tokens, temas, componentes visuais e validação da interface publicada.
 
@@ -181,6 +181,65 @@ Restaurantes e hospedagens compartilham o contrato visual de `EntityCard`, mas n
 
 A função determina o componente. Não converter um indicador em chip apenas para reduzir espaço, nem usar um chip para representar uma informação que exige rótulo e nota estruturados.
 
+
+### 6.4 Componentes estruturais e de navegação
+
+Estes componentes organizam a página, a hierarquia e a navegação. Não são cards de conteúdo e não devem ser classificados como variantes de `HighlightCard`, `ListItemCard` ou `EntityCard`.
+
+- **`TripHero`**: abertura editorial da página de viagem, com título, contexto, resumo e estado quando aplicável.
+- **`TripGallery`**: composição de imagens da viagem, com legendas, créditos e hierarquia entre imagem principal e complementares.
+- **`SiteNavigation`**: navegação global do site.
+- **`Breadcrumb`**: orientação hierárquica e retorno à seção superior.
+- **`SectionHeader`**: introdução e título de uma seção. Deve manter hierarquia de headings e não ser confundido com um card.
+
+Esses nomes identificam padrões visuais e responsabilidades. Só devem se tornar componentes de código independentes quando houver reutilização real, contrato estável e benefício de manutenção. Uma estrutura única usada apenas pelo layout pode continuar implementada diretamente nele.
+
+### 6.5 Componentes de percurso e organização
+
+- **`TripMap`**: mapa interativo e sua alternativa textual. Consome cores do tema, apresenta apenas os dados fornecidos e não transforma proximidade geográfica em afirmação de facilidade de deslocamento.
+- **`TripBase`**: representação de uma cidade-base, incluindo papel no roteiro e noites quando disponíveis.
+- **`TripTransfer`**: representação da ligação entre bases, com meio, percurso e estado da informação. Não deve sugerir confirmação quando o deslocamento estiver pendente.
+- **`CityChapter`**: abertura de capítulo de cidade-base, contextualizando a seção local.
+- **`Timeline`**: sequência cronológica de dias e períodos, preservando a ordem e a relação temporal.
+- **`RegionCard`**: comparação de regiões/bairros por fatos de acesso, conveniência e limitações. Os fatos permanecem equivalentes; uma desvantagem não se torna automaticamente alerta.
+
+Mapa, bases, transferências, capítulos e timeline são padrões distintos. Não os fundir em um componente genérico de percurso apenas por compartilharem dados geográficos ou cronológicos.
+
+### 6.6 Componentes informativos e operacionais
+
+- **`FactsGrid`**: agrupamento de fatos essenciais e compactos da viagem, como duração, período, orçamento ou quantidade de bases. Cada fato possui rótulo, valor e nota opcional. Não é um `Indicator`: não representa uma avaliação individual de atração nem herda seu ícone e sua estrutura.
+- **`StatusCard`**: painel para uma condição operacional que exige contexto, como preparação de entrada ou situação documental. Deve distinguir status, modalidade, custo, validade, documentos, fonte e necessidade de reconfirmação quando esses dados existirem.
+- **`Alert`**: comunicação de risco, restrição ou condição que pode alterar uma decisão. Deve ser visível no fluxo principal quando decisório, sem depender de cor.
+- **`Disclosure`**: padrão expansível para conteúdo complementar. Não pode ocultar informação necessária a uma decisão imediata, incluindo alertas, alergênicos e restrições.
+- **`DataTable`**: apresentação tabular de dados realmente comparáveis. Deve manter cabeçalhos, associação entre células e alternativa responsiva legível.
+- **`CardList`**: contêiner de agrupamento de cards; não altera o contrato dos itens que contém.
+
+O nome descreve a responsabilidade visual. Não implica que já exista um include independente ou que deva ser criado automaticamente.
+
+### 6.7 Critérios para transformar um padrão em componente de código
+
+Um padrão documentado só deve virar include, macro ou componente independente quando atender à maioria dos critérios:
+
+1. Reaparece em mais de um contexto ou página, ou possui complexidade que justifique isolamento mesmo em uso único.
+2. Tem responsabilidade visual única e identificável.
+3. Possui entradas e saídas previsíveis, com campos opcionais e obrigatórios documentados.
+4. Pode ser alterado sem acoplar regras de domínio diferentes.
+5. Reduz duplicação real ou melhora teste, acessibilidade e manutenção.
+6. Tem estados, responsividade e fallback que podem ser validados.
+7. Não cria uma abstração genérica com condicionais excessivas para acomodar domínios distintos.
+
+Não criar componentes apenas para cada classe CSS, wrapper ou bloco HTML. Não unificar includes independentes só porque compartilham aparência. Quando a reutilização for apenas de valores visuais, compartilhar tokens; quando for de comportamento ou estrutura estável, avaliar componente compartilhado.
+
+### 6.8 Inventário e status
+
+A documentação deve distinguir:
+- **Componente implementado**: possui include, layout ou módulo identificável no repositório.
+- **Padrão documentado**: contrato visual definido, mas sem componente de código independente.
+- **Candidato**: padrão recorrente ou complexo cuja extração ainda precisa ser justificada.
+- **Legado**: implementação existente que ainda não foi migrada para o contrato vigente.
+
+A classificação deve ser revisada conforme a implementação evoluir. Não declarar um componente implementado apenas porque seu nome aparece nesta Skill.
+
 ## 7. Estados, prioridade e alertas
 
 Manter separados os seguintes conceitos:
@@ -247,6 +306,30 @@ Não tokenizar automaticamente todos os valores literais. Não substituir cores 
 - Respeitar `prefers-reduced-motion`.
 - Não reduzir texto, ocultar alertas ou cortar conteúdo para caber em telas estreitas.
 
+## 10.1 Estados e interação
+
+Os estados de interface são distintos de prioridade editorial, estado do planejamento, evidência e alerta de domínio.
+
+Estados visuais a considerar conforme a função do controle:
+- padrão;
+- hover (somente como reforço em dispositivos que o suportem);
+- foco por teclado, claramente visível;
+- pressionado/ativo;
+- selecionado ou atual;
+- desabilitado;
+- carregando;
+- sucesso e erro, quando houver operação ou validação.
+
+Regras:
+- Links navegam; botões executam ações. Não simular um botão com texto ou elemento não interativo.
+- O estado atual de navegação deve ser expresso semanticamente, por exemplo com `aria-current`, além da apresentação visual.
+- Controles desabilitados precisam comunicar a condição sem depender apenas de baixa opacidade.
+- Estados de carregamento e erro devem preservar contexto e oferecer mensagem compreensível; não substituir silenciosamente conteúdo por uma área vazia.
+- Foco não pode ser removido sem alternativa equivalente, nem ficar cortado por `overflow`, contêineres ou camadas.
+- Áreas clicáveis devem ter dimensão e espaçamento suficientes para uso por toque.
+- Não usar hover como única forma de revelar informação ou ação.
+- Interações devem manter comportamento previsível com teclado, toque e leitor de tela.
+
 ## 11. Responsividade e composição
 
 A responsividade deve ser validada nos componentes e páginas reais, não apenas inferida da existência de media queries.
@@ -260,6 +343,30 @@ A responsividade deve ser validada nos componentes e páginas reais, não apenas
 - Manter geometria local quando ela expressar uma necessidade específica do componente.
 
 Os breakpoints são decisões de implementação documentadas no catálogo técnico. Custom properties não devem ser usadas como valores de breakpoint em media queries.
+
+### 11.1 Mídia, ícones e degradação
+
+**Imagens**
+- O componente define proporção, dimensão máxima, comportamento de recorte e alinhamento conforme sua função; não impor uma proporção universal a todas as imagens.
+- Usar `object-fit` e ponto de corte que preservem o elemento relevante. Não cortar informação essencial para preencher uma caixa.
+- Imagens informativas precisam de texto alternativo adequado; imagens decorativas devem usar alternativa vazia e ser ignoradas por tecnologias assistivas.
+- Créditos e licenças seguem o Padrão Visual Compartilhado. Esta Skill governa apenas a apresentação desses créditos.
+- Quando a imagem não existir ou falhar, usar fallback coerente com o tipo de conteúdo, sem imagem enganosa nem quebra de layout.
+- Reservar espaço para mídia antes do carregamento para reduzir deslocamento de layout. Carregamento prioritário deve ser reservado à mídia principal visível; imagens fora da primeira área podem usar carregamento tardio.
+- Não usar a imagem como única fonte de informação sobre preço, horário, acesso, ingredientes, segurança ou disponibilidade.
+
+**Ícones**
+- Preferir a biblioteca SVG local aprovada. Não substituir ícones funcionais por emojis, nem introduzir arquivos duplicados com o mesmo significado.
+- Tamanho e alinhamento devem seguir o papel do elemento: ícone junto ao rótulo, ícone de ação, ícone decorativo ou ícone de estado.
+- Ícones decorativos acompanhados de texto devem ser ocultados das tecnologias assistivas. Ícones que comunicam informação sem texto equivalente precisam de nome acessível.
+- A cor deve vir do token semântico adequado, exceto quando o ativo tiver uma regra explícita de identidade aprovada e documentada.
+
+**Fallback e degradação**
+- Ausência de imagem, JavaScript, biblioteca externa ou serviço de mapas não pode tornar o conteúdo essencial inacessível.
+- Mapas devem manter alternativa textual útil; controles dependentes de JavaScript não devem aparentar funcionar quando a dependência não carregou.
+- Fallbacks devem preservar hierarquia, dimensões razoáveis e contexto do conteúdo.
+- Erros de carregamento devem ser distinguíveis de ausência intencional de dado.
+- Dependências externas devem ter fallback ou mensagem de indisponibilidade e não podem ser tratadas como garantidas.
 
 ## 12. Testes e critérios de aceitação
 
@@ -323,4 +430,5 @@ Não mesclar PR nem alterar a estrutura do Atlas mestre como consequência autom
 
 ---
 
+- **1.1 — 16/12/2026:** amplia a taxonomia para componentes estruturais, navegação, percurso e informação operacional; distingue componentes implementados, padrões documentados, candidatos e legado; acrescenta critérios de extração, estados de interação, mídia, ícones e degradação progressiva.
 - **1.0 — 16/12/2026:** criação da Skill de Sistema de Design após aprovação da arquitetura e da matriz da Issue #228. Estabelece camadas de tokens, temas, contratos visuais, integração CSS/JavaScript, acessibilidade, testes e governança de migração.
