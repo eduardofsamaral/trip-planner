@@ -2096,6 +2096,54 @@ Esta seção reúne os voos internacionais, os deslocamentos entre cidades-base,
   <p class="transport-card__note"><strong>Impacto no calendário:</strong> a excursão compartilhada permanece como referência de planejamento, ainda sujeita à confirmação do operador. O dia seguinte em Aswan continua reservado para recuperação e margem. Não combinar Abu Simbel, outro deslocamento longo e voo internacional no mesmo dia.</p>
 </div>
 
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚐</span><div><h5>Cairo/Gizé → Saqqara → Mênfis → Cairo/Gizé</h5><span class="transport-card__subtitle">Comparação de transporte · circuito de dia inteiro</span></div></div>
+  <div class="transport-options" role="list" aria-label="Alternativas de transporte para Saqqara e Mênfis">
+    <article class="transport-option transport-option--preferred" role="listitem">
+      <div class="transport-option__top"><strong>Motorista privado com espera</strong><span class="transport-option__tag">Preferencial</span></div>
+      <div class="transport-option__duration">Dia contratado, com roteiro fechado</div>
+      <p>Facilita a sequência entre Saqqara e Mit Rahina, permite controlar o tempo em cada sítio e retornar à hospedagem. Cotar veículo, combustível, estacionamento, espera, guia e eventuais taxas separadamente.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Excursão organizada compartilhada</strong><span class="transport-option__tag">Alternativa de custo</span></div>
+      <p>Pode reduzir o custo por pessoa. Confirmar tamanho do grupo, ordem das paradas, duração em Saqqara, inclusão de Mênfis, ingressos, almoço, pickup e política de cancelamento.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Aplicativos/táxis contratados por trecho</strong></div>
+      <p>Possíveis, mas exigem sinal, coordenação de espera e novo veículo entre os sítios. Não presumir disponibilidade imediata em Mit Rahina; combinar retorno antes de iniciar a visita.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Transporte público combinado</strong><span class="transport-option__tag">Não recomendado</span></div>
+      <p>A sucessão de linhas, estações e táxis locais tende a consumir tempo e tornar incerto o retorno no mesmo dia. Não usar como premissa para cumprir os dois sítios no mesmo roteiro.</p>
+    </article>
+  </div>
+  <p class="transport-card__note">O VisitCard de Saqqara e Mênfis descreve a experiência e sua logística. Esta comparação permanece separada para avaliar os meios de transporte, sem duplicar o conteúdo do componente de visita.</p>
+</div>
+
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚗</span><div><h5>Luxor → Dendera / Abydos → Luxor</h5><span class="transport-card__subtitle">Comparação de transporte · visita isolada ou circuito combinado</span></div></div>
+  <div class="transport-options" role="list" aria-label="Alternativas de transporte para Dendera e Abydos">
+    <article class="transport-option transport-option--preferred" role="listitem">
+      <div class="transport-option__top"><strong>Carro privado com motorista</strong><span class="transport-option__tag">Preferencial</span></div>
+      <div class="transport-option__duration">Dendera: 5–6 h porta a porta · circuito combinado: 10–11 h</div>
+      <p>Para Dendera isolada, permite ida e retorno sem depender de conexões. Para Abydos + Dendera, só contratar operador experiente que confirme rota, permissões, checkpoints, veículo turístico autorizado, horários e retorno antes de escurecer.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Excursão organizada / guia egiptólogo</strong><span class="transport-option__tag">Alternativa estruturada</span></div>
+      <p>Boa alternativa quando inclui pickup no hotel, entradas discriminadas, tempo de visita, guia, refeição, checkpoints e retorno. Para o circuito combinado, confirmar expressamente que ambas as visitas e a rota estão autorizadas; não aceitar itinerário apenas anunciado sem detalhes.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Trem até Qena + táxi local (Dendera)</strong><span class="transport-option__tag">Condicional</span></div>
+      <p>Pode ser estudado para Dendera isolada, mas exige sincronizar trem de ida e volta e táxi entre Qena e o templo. Não há garantia de conexão imediata nem de transporte local na saída; não usar sem horários e retorno confirmados.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Transporte público independente até Abydos</strong><span class="transport-option__tag">Não recomendado</span></div>
+      <p>Conexões ferroviárias e táxis locais aumentam a incerteza em uma região com controles rodoviários. Não é alternativa adequada para combinar os dois templos e regressar a Luxor no mesmo dia.</p>
+    </article>
+  </div>
+  <p class="transport-card__note">A comparação de transporte fica fora do VisitCard. Reconfirmar a situação de segurança e os procedimentos de autorização com o operador e autoridades locais antes de contratar; levar passaportes e não improvisar desvios ou condução noturna.</p>
+</div>
+
 #### 4. Prioridades para contratação e reconfirmação
 
 1. Definir os voos internacionais REC–CAI e CAI–REC (ou alternativa multi-city), em bilhete único sempre que possível e com conexões protegidas.
@@ -2317,7 +2365,11 @@ Guardar os números offline e nos telefones dos dois viajantes. Em emergência, 
 - Abu Simbel — comparação de ônibus, carro e avião; atualização de 19/11/2026: https://thisis-egypt.com/guides/abu-simbel-from-aswan-bus-or-plane
 - Horários publicados de voos Abu Simbel–Aswan e disponibilidade de ligação via Aswan; consultar novamente para as datas escolhidas: https://www.flightsfrom.com/ABS-ASW ; não há voo direto Abu Simbel–Cairo listado na consulta atual: https://www.directflights.com/ABS-CAI
 - Operador de transfers que descreve opção com retorno no dia seguinte e possibilidade de transfer até o aeroporto de Aswan, sujeito a confirmação: https://www.a2brides.com/aswan-transfers-private-transport
-- Dendera e Abydos desde Luxor — distâncias e duração de excursões consultadas em dezembro de 2026: https://egypttravel.com/abydos-dendera/getting-there/ ; https://www.theluxorguide.com/city/luxor/articles/the-dendera-and-abydos-day-trip-from-luxor-worth-making-time-for
+- Saqqara — horários, tarifas e escopo do ingresso inclusivo: [Ministério do Turismo e Antiguidades](https://egymonuments.gov.eg/en/archaeological-sites/saqqara/) e [tabela oficial de ingressos (PDF)](https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf).
+- Mênfis/Mit Rahina — tarifa estrangeiro e última entrada: [portal oficial de ingressos](https://egymonuments.com/details/Memphis).
+- Dendera — horários, ingresso e adicionais: [Ministério do Turismo e Antiguidades](https://egymonuments.gov.eg/monuments/temple-of-dendera/).
+- Abydos + Dendera desde Luxor — distâncias, duração, checkpoints e organização do circuito: [EgyptTravel — atualização de 02/12/2026](https://egypttravel.com/abydos-dendera/getting-there/) · [Earth Trekkers — roteiro combinado](https://www.earthtrekkers.com/DENDERA-AND-ABYDOS-DAY-TRIP-FROM-LUXOR-EGYPT/). Tempos e preços de operadores são estimativas; não são cotações nem confirmação de autorização.
+- Segurança rodoviária e checkpoints — [Smartraveller (Austrália)](https://www.smartraveller.gov.au/destinations/africa/egypt) e [Governo do Canadá](https://travel.gc.ca/destinations/egypt): consultar novamente antes da viagem; seguir instruções locais e utilizar transporte turístico autorizado.
 - [Egyptian National Railways — reserva online](https://obs.enr.gov.eg/o-city/obs/enr/railway/en/home): a página consultada informa que a reserva online é exclusiva para cidadãos egípcios e que a reserva para outras nacionalidades está em desenvolvimento; confirmar canal alternativo para brasileiros antes de planejar o trem.
 
 #### Clima, calendário e referências complementares
