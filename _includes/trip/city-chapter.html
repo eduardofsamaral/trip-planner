@@ -7,25 +7,18 @@
   {% endif %}
 {% endfor %}
 {% if chapter_base %}
-<header class="trip-city-chapter" id="{{ include.id | escape }}" aria-labelledby="{{ include.id | escape }}-title">
-  <div class="trip-city-chapter__topline">
-    {% if include.eyebrow %}<p class="trip-city-chapter__eyebrow">{{ include.eyebrow | escape }}</p>{% else %}<p class="trip-city-chapter__eyebrow">Cidade-base {{ chapter_number | prepend: '0' }}</p>{% endif %}
-    <span class="trip-city-chapter__nights">{{ chapter_base.nights }} {% if chapter_base.nights == 1 %}noite{% else %}noites{% endif %}</span>
-  </div>
-  <div class="trip-city-chapter__identity">
-    <div class="trip-city-chapter__copy">
-      <h3 id="{{ include.id | escape }}-title">{{ include.title | default: chapter_base.name | escape }}</h3>
-      <p>{{ chapter_base.role | escape }}</p>
-    </div>
-    {% if chapter_base.icon %}
-      <span class="trip-city-chapter__profile" role="img" aria-label="{{ chapter_base.icon_label | default: 'Perfil da cidade-base' | escape }}">{{ chapter_base.icon | escape }}</span>
-    {% endif %}
-  </div>
-  {% if chapter_base.arrival %}
-    <div class="trip-city-chapter__arrival">
-      {% if chapter_base.arrival_icon %}<span aria-hidden="true">{{ chapter_base.arrival_icon | escape }}</span>{% endif %}
-      <span>{{ chapter_base.arrival | escape }}</span>
-    </div>
-  {% endif %}
-</header>
+  {% capture chapter_eyebrow %}Cidade-base {{ chapter_number | prepend: '0' }}{% endcapture %}
+  {% capture chapter_badge %}{{ chapter_base.nights }} {% if chapter_base.nights == 1 %}noite{% else %}noites{% endif %}{% endcapture %}
+  {% include components/chapter-header.html
+    variant="city"
+    id=include.id
+    eyebrow=chapter_eyebrow
+    badge=chapter_badge
+    title=include.title
+    description=chapter_base.role
+    icon=chapter_base.icon
+    icon_label=chapter_base.icon_label
+    arrival=chapter_base.arrival
+    arrival_icon=chapter_base.arrival_icon
+  %}
 {% endif %}
