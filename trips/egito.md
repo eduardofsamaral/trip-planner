@@ -642,6 +642,32 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
 
 #### Bate-voltas e excursões desde Cairo/Gizé
 
+{% capture saqqara_transport %}
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚐</span><div><h5>Cairo/Gizé → Saqqara → Mênfis → Cairo/Gizé</h5><span class="transport-card__subtitle">Comparação de transporte · circuito de dia inteiro</span></div></div>
+  <div class="transport-options" role="list" aria-label="Alternativas de transporte para Saqqara e Mênfis">
+    <article class="transport-option transport-option--preferred" role="listitem">
+      <div class="transport-option__top"><strong>Motorista privado com espera</strong><span class="transport-option__tag">Preferencial</span></div>
+      <div class="transport-option__duration">Dia contratado, com roteiro fechado</div>
+      <p>É a opção com melhor controle de sequência, tempo em cada sítio e retorno à hospedagem. Solicitar preço total com veículo, combustível, estacionamento, espera, guia e eventuais taxas discriminados.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Excursão organizada compartilhada</strong><span class="transport-option__tag">Alternativa de custo</span></div>
+      <p>Pode reduzir o custo por pessoa, mas confirmar tamanho do grupo, ordem das paradas, duração efetiva em Saqqara, inclusão de Mênfis, ingressos, almoço, pickup e cancelamento.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Aplicativos/táxis por trecho</strong><span class="transport-option__tag">Flexibilidade com risco</span></div>
+      <p>Podem atender aos deslocamentos, mas exigem sinal e coordenação de espera. Não presumir disponibilidade imediata em Mit Rahina; combinar retorno antes de iniciar a visita.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Transporte público combinado</strong><span class="transport-option__tag">Não recomendado</span></div>
+      <p>A sucessão de linhas, estações e táxis locais tende a consumir tempo e torna incerto o retorno no mesmo dia. Não usar como premissa para cumprir os dois sítios no mesmo roteiro.</p>
+    </article>
+  </div>
+  <p class="transport-card__note"><strong>Antes de contratar:</strong> confirmar por escrito pickup, sequência, duração em cada sítio, ingressos incluídos, tempo de espera, retorno ao hotel, preço total e cancelamento. Não acrescentar Dahshur sem reavaliar o dia.</p>
+</div>
+{% endcapture %}
+
 {% capture saqqara_summary %}
 A necrópole de Saqqara e o Museu a Céu Aberto de Mênfis ficam ao sul do Cairo e funcionam como um circuito de dia inteiro. Saqqara exige tempo para percorrer áreas dispersas; Mênfis é uma parada menor, mas acrescenta outro ingresso e deslocamento local.
 {% endcapture %}
@@ -674,6 +700,7 @@ A necrópole de Saqqara e o Museu a Céu Aberto de Mênfis ficam ao sul do Cairo
   stat4_value="Motorista privado ou excursão organizada"
   stat4_note="Confirmar roteiro, espera, ingressos e retorno"
   summary=saqqara_summary
+  transport_content=saqqara_transport
   detail1_title="Percurso, alternativas e duração"
   detail1_content=saqqara_details
 %}
@@ -691,21 +718,19 @@ complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em M
 <p>Complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.</p>
 {% endcapture %}
 {% capture attraction_3_detail_2 %}
-<p><strong>Logística:</strong> excursão de dia inteiro desde Cairo; estimar 1 h–1 h 30 min por sentido porta a porta desde hotel central, mais 3–4 h de visita. O sítio é disperso; motorista/guia facilita a sequência e reduz espera sob o sol.</p>
-
-<p><strong>Estratégia:</strong> combinar Saqqara e Mênfis no mesmo dia com transporte reservado e sequência definida. Dahshur seria extensão adicional, não incluída nesta visita-base.</p>
+<p>Observar a implantação do complexo de Djoser, os recintos cerimoniais, os relevos, a arquitetura das tumbas abertas no dia e a relação entre os diferentes setores da necrópole. Em Mênfis, observar a escultura monumental e os vestígios da antiga capital.</p>
 {% endcapture %}
 {% capture attraction_3_detail_3 %}
-<p>O bilhete all-inclusive de Saqqara aparece por EGP 1.400 para estrangeiro na tabela oficial consultada; inclui complexo de Djoser, várias tumbas e Museu Imhotep. Mênfis pode exigir bilhete separado; confirmar o escopo.</p>
+<p>Os ingressos e o escopo de acesso variam por sítio e por área aberta no dia. A ficha logística do bate-volta reúne a provisão de ingressos, itens incluídos e pontos que precisam ser confirmados antes da compra.</p>
 {% endcapture %}
 {% capture attraction_3_detail_4 %}
-<p>Os sítios são dispersos e expostos ao sol. Levar água, proteção solar e calçado firme; organizar transporte entre as áreas antes de sair do Cairo. O esforço e o tempo de deslocamento devem ser considerados em conjunto, não apenas a duração dentro dos monumentos.</p>
+<p>Saqqara é um conjunto arqueológico extenso, com áreas abertas, terreno irregular e pouca sombra. Priorizar água, proteção solar e calçado firme; respeitar as regras de conservação e os limites de acesso das tumbas.</p>
 {% endcapture %}
 {% capture attraction_3_detail_5 %}
-<p>Reservar um dia próprio desde Cairo/Gizé, como previsto no roteiro de referência. Não acrescentar Dahshur automaticamente: é uma extensão adicional e exigiria mais tempo e transporte.</p>
+<p>A ficha logística de Saqqara e Mênfis organiza o percurso e as alternativas para a visita combinada. Dahshur permanece uma extensão independente, não incluída automaticamente neste circuito.</p>
 {% endcapture %}
 {% capture attraction_3_detail_6 %}
-<p><strong>Saqqara:</strong> 08h–16h, diariamente, conforme o Ministério do Turismo e Antiguidades. A página oficial consultada não informa separadamente a última entrada. <strong>Mênfis/Mit Rahina:</strong> não foi localizada uma página oficial atual com horário específico verificável nesta consulta; confirmar com o operador ou autoridade local antes de definir a ordem do dia. Não presumir que os dois sítios tenham o mesmo horário. <a href="https://egymonuments.gov.eg/archaeological-sites/saqqara">Ministério — Saqqara</a> · <a href="https://egymonuments.gov.eg/en/world-heritage/memphis-and-its-necropolis/">Ministério — Memphis e sua necrópole</a>.</p>
+<p>O horário publicado para Saqqara é 08h–16h, diariamente, conforme o Ministério do Turismo e Antiguidades. A última entrada e o horário de Mênfis devem ser confirmados com as autoridades locais ou operador antes da visita. <a href="https://egymonuments.gov.eg/archaeological-sites/saqqara">Ministério — Saqqara</a> · <a href="https://egymonuments.gov.eg/en/world-heritage/memphis-and-its-necropolis/">Ministério — Memphis e sua necrópole</a>.</p>
 {% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
@@ -995,6 +1020,38 @@ pavilhões, colunatas, relevos e paisagem da ilha.
 
 #### Visitas desde Aswan
 
+{% capture abu_transport %}
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚌</span><div><h5>Aswan → Abu Simbel → Aswan</h5><span class="transport-card__subtitle">Comparação de transporte · excursão opcional de dia inteiro</span></div><span class="transport-card__status transport-card__status--review">Operação a confirmar</span></div>
+  <div class="transport-options" role="list" aria-label="Alternativas para visitar Abu Simbel desde Aswan">
+    <article class="transport-option transport-option--preferred" role="listitem">
+      <div class="transport-option__top"><strong>Excursão rodoviária compartilhada</strong><span class="transport-option__tag">Referência do roteiro</span></div>
+      <div class="transport-option__duration">Cerca de 10 h no total</div>
+      <p>É a premissa atual. Procurar operador com pickup no hotel, ida e volta, horários definidos e confirmação explícita sobre ingresso, guia, bagagem e cancelamento.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Transfer rodoviário privado</strong><span class="transport-option__tag">Alternativa flexível</span></div>
+      <div class="transport-option__duration">3–3,5 h por trecho, mais visita</div>
+      <p>Permite maior controle de horário e ritmo, mas exige cotação específica e confirmação de motorista, veículo, autorizações, espera no local e retorno a Aswan.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Pernoite em Abu Simbel</strong><span class="transport-option__tag">Alternativa não aprovada</span></div>
+      <div class="transport-option__duration">1 noite adicional ou realocada</div>
+      <p>Pode reduzir a pressão de uma excursão longa no mesmo dia. Exigiria estudar hospedagem e transporte de retorno, substituindo uma noite de Aswan; não alterar o calendário sem validar ambos.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Opção aérea</strong><span class="transport-option__tag">Disponibilidade a verificar</span></div>
+      <p>Não é premissa do roteiro. Só considerar se houver ida e volta compatíveis com a data, traslados entre aeroporto e templos e tempo útil suficiente no sítio. Não presumir voo direto Abu Simbel–Cairo; qualquer retorno deve ser planejado via Aswan.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Ônibus público</strong><span class="transport-option__tag">Somente após confirmação</span></div>
+      <p>Antes de considerar, confirmar horários de ida e volta, política para visitantes estrangeiros, acesso à hospedagem e tempo disponível no sítio. Não presumir retorno flexível.</p>
+    </article>
+  </div>
+  <p class="transport-card__note"><strong>Impacto no calendário:</strong> excursão compartilhada permanece como referência, ainda sujeita à confirmação. O dia seguinte em Aswan continua reservado para recuperação e margem. Não combinar Abu Simbel, outro deslocamento longo e voo internacional no mesmo dia.</p>
+</div>
+{% endcapture %}
+
 {% capture abu_logistics_summary %}
 Abu Simbel fica a aproximadamente **280–300 km de Aswan**. O percurso rodoviário leva cerca de **3–3,5 h por trecho**; a excursão compartilhada pesquisada anuncia aproximadamente **10 h no total**. É uma jornada longa, com saída muito cedo: reservar o dia inteiro e não combinar outra atração.
 {% endcapture %}
@@ -1034,6 +1091,7 @@ Abu Simbel fica a aproximadamente **280–300 km de Aswan**. O percurso rodoviá
   stat4_value="Excursão rodoviária compartilhada"
   stat4_note="Operação e disponibilidade a confirmar"
   summary=abu_logistics_summary
+  transport_content=abu_transport
   detail1_title="Alternativas de deslocamento"
   detail1_content=abu_mode
   detail2_title="Antes de contratar"
@@ -1489,6 +1547,32 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 
 #### Bate-voltas e excursões desde Luxor
 
+{% capture dendera_transport %}
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚗</span><div><h5>Luxor → Dendera / Abydos → Luxor</h5><span class="transport-card__subtitle">Comparação de transporte · visita isolada ou circuito combinado</span></div><span class="transport-card__status transport-card__status--review">Autorizações a confirmar</span></div>
+  <div class="transport-options" role="list" aria-label="Alternativas de transporte para Dendera e Abydos">
+    <article class="transport-option transport-option--preferred" role="listitem">
+      <div class="transport-option__top"><strong>Carro privado com motorista</strong><span class="transport-option__tag">Preferencial para Dendera</span></div>
+      <div class="transport-option__duration">Dendera: 5–6 h porta a porta · circuito combinado: 10–11 h</div>
+      <p>Para Dendera isolada, permite ida e retorno sem depender de conexões. Para Abydos + Dendera, só contratar operador experiente que confirme rota, permissões, checkpoints, veículo turístico autorizado, horários e retorno.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Excursão organizada / guia egiptólogo</strong><span class="transport-option__tag">Alternativa estruturada</span></div>
+      <p>Boa alternativa quando inclui pickup no hotel, entradas discriminadas, tempo de visita, guia, refeição, checkpoints e retorno. Para o circuito combinado, confirmar expressamente que ambas as visitas e a rota estão autorizadas.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Trem até Qena + táxi local (Dendera)</strong><span class="transport-option__tag">Condicional</span></div>
+      <p>Pode ser estudado para Dendera isolada, mas exige sincronizar trem de ida e volta e táxi entre Qena e o templo. Não há garantia de conexão imediata nem de transporte local na saída; não usar sem horários e retorno confirmados.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Transporte público independente até Abydos</strong><span class="transport-option__tag">Não recomendado</span></div>
+      <p>Conexões ferroviárias e táxis locais aumentam a incerteza em uma região com controles rodoviários. Não é alternativa adequada para combinar os dois templos e regressar a Luxor no mesmo dia.</p>
+    </article>
+  </div>
+  <p class="transport-card__note">Reconfirmar segurança e procedimentos de autorização com o operador e autoridades locais; levar passaportes e não improvisar desvios ou condução noturna. Abydos + Dendera não é recomendado no calendário atual.</p>
+</div>
+{% endcapture %}
+
 {% capture dendera_summary %}
 Dendera é um bate-volta rodoviário desde Luxor, normalmente de meio dia longo. O Templo de Hathor merece tempo próprio para observar o salão hipostilo, os tetos astronômicos, capelas e áreas acessíveis no dia. O circuito combinado com Abydos é uma alternativa muito mais extensa, não uma extensão automática.
 {% endcapture %}
@@ -1522,6 +1606,7 @@ Dendera é um bate-volta rodoviário desde Luxor, normalmente de meio dia longo.
   stat4_value="Transfer privado ou excursão organizada"
   stat4_note="Para o circuito combinado, exigir operador experiente e autorização confirmada"
   summary=dendera_summary
+  transport_content=dendera_transport
   detail1_title="Percurso, alternativas e duração"
   detail1_content=dendera_details
 %}
@@ -2055,94 +2140,9 @@ Esta seção reúne os voos internacionais, os deslocamentos entre cidades-base,
   - Confirmar aeroportos, franquia de bagagem e tempo de deslocamento até a hospedagem ou terminal internacional.
 </div>
 
-#### 3. Excursão e deslocamento especial
+#### 3. Excursões desde as cidades-base
 
-<div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚌</span><div><h5>Aswan → Abu Simbel → Aswan</h5><span class="transport-card__subtitle">Excursão opcional de dia inteiro</span></div><span class="transport-card__status transport-card__status--review">Operação a confirmar</span></div>
-
-  Abu Simbel fica a aproximadamente **280–300 km de Aswan**. O percurso rodoviário leva cerca de **3–3,5 h por trecho**; a excursão compartilhada pesquisada anuncia aproximadamente **10 h no total**. É uma jornada longa, com saída muito cedo: reservar o dia inteiro e não combinar outra atração.
-
-  **Alternativas de deslocamento**
-
-  <div class="transport-options" role="list" aria-label="Alternativas para visitar Abu Simbel desde Aswan">
-    <article class="transport-option transport-option--preferred" role="listitem">
-      <div class="transport-option__top"><strong>Excursão rodoviária compartilhada</strong><span class="transport-option__tag">Referência do roteiro</span></div>
-      <div class="transport-option__duration">Cerca de 10 h no total</div>
-      <p>É a premissa atual de planejamento. Procurar operador com pickup no hotel, ida e volta, horários definidos e confirmação explícita sobre ingresso e guia.</p>
-    </article>
-    <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Transfer rodoviário privado</strong><span class="transport-option__tag">Alternativa flexível</span></div>
-      <div class="transport-option__duration">3–3,5 h por trecho, mais visita</div>
-      <p>Permite maior controle de horário e ritmo, mas exige cotação específica e confirmação de motorista, veículo, autorizações, espera no local e retorno a Aswan.</p>
-    </article>
-    <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Pernoite em Abu Simbel</strong><span class="transport-option__tag">Alternativa a estudar</span></div>
-      <div class="transport-option__duration">1 noite adicional ou realocada</div>
-      <p>Pode reduzir a pressão de uma excursão longa no mesmo dia. Exigiria estudar hospedagem e transporte de retorno, substituindo uma noite de Aswan; não alterar o calendário sem validar os dois.</p>
-    </article>
-    <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Opção aérea</strong><span class="transport-option__tag">Disponibilidade a verificar</span></div>
-      <p>Não é premissa do roteiro. Só considerar se houver ida e volta compatíveis com a data, traslados entre aeroporto e templos e tempo útil suficiente no sítio. Não presumir voo direto Abu Simbel–Cairo; qualquer retorno deve ser planejado via Aswan.</p>
-    </article>
-    <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Ônibus público</strong><span class="transport-option__tag">Somente após confirmação</span></div>
-      <p>Antes de considerar, confirmar horários de ida e volta, política para visitantes estrangeiros, acesso à hospedagem e tempo disponível no sítio. Não presumir retorno flexível.</p>
-    </article>
-  </div>
-
-  **Antes de contratar**
-  - Confirmar por escrito pickup, ponto de embarque, duração real, ingresso, guia, bagagem, horário de retorno e política de cancelamento.
-  - Levar passaporte e reconfirmar checkpoints, instruções locais, regras de acesso, horários e condições de segurança pouco antes do deslocamento.
-  <p class="transport-card__note"><strong>Impacto no calendário:</strong> a excursão compartilhada permanece como referência de planejamento, ainda sujeita à confirmação do operador. O dia seguinte em Aswan continua reservado para recuperação e margem. Não combinar Abu Simbel, outro deslocamento longo e voo internacional no mesmo dia.</p>
-</div>
-
-<div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚐</span><div><h5>Cairo/Gizé → Saqqara → Mênfis → Cairo/Gizé</h5><span class="transport-card__subtitle">Comparação de transporte · circuito de dia inteiro</span></div></div>
-  <div class="transport-options" role="list" aria-label="Alternativas de transporte para Saqqara e Mênfis">
-    <article class="transport-option transport-option--preferred" role="listitem">
-      <div class="transport-option__top"><strong>Motorista privado com espera</strong><span class="transport-option__tag">Preferencial</span></div>
-      <div class="transport-option__duration">Dia contratado, com roteiro fechado</div>
-      <p>Facilita a sequência entre Saqqara e Mit Rahina, permite controlar o tempo em cada sítio e retornar à hospedagem. Cotar veículo, combustível, estacionamento, espera, guia e eventuais taxas separadamente.</p>
-    </article>
-    <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Excursão organizada compartilhada</strong><span class="transport-option__tag">Alternativa de custo</span></div>
-      <p>Pode reduzir o custo por pessoa. Confirmar tamanho do grupo, ordem das paradas, duração em Saqqara, inclusão de Mênfis, ingressos, almoço, pickup e política de cancelamento.</p>
-    </article>
-    <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Aplicativos/táxis contratados por trecho</strong></div>
-      <p>Possíveis, mas exigem sinal, coordenação de espera e novo veículo entre os sítios. Não presumir disponibilidade imediata em Mit Rahina; combinar retorno antes de iniciar a visita.</p>
-    </article>
-    <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Transporte público combinado</strong><span class="transport-option__tag">Não recomendado</span></div>
-      <p>A sucessão de linhas, estações e táxis locais tende a consumir tempo e tornar incerto o retorno no mesmo dia. Não usar como premissa para cumprir os dois sítios no mesmo roteiro.</p>
-    </article>
-  </div>
-  <p class="transport-card__note">O VisitCard de Saqqara e Mênfis descreve a experiência e sua logística. Esta comparação permanece separada para avaliar os meios de transporte, sem duplicar o conteúdo do componente de visita.</p>
-</div>
-
-<div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚗</span><div><h5>Luxor → Dendera / Abydos → Luxor</h5><span class="transport-card__subtitle">Comparação de transporte · visita isolada ou circuito combinado</span></div></div>
-  <div class="transport-options" role="list" aria-label="Alternativas de transporte para Dendera e Abydos">
-    <article class="transport-option transport-option--preferred" role="listitem">
-      <div class="transport-option__top"><strong>Carro privado com motorista</strong><span class="transport-option__tag">Preferencial</span></div>
-      <div class="transport-option__duration">Dendera: 5–6 h porta a porta · circuito combinado: 10–11 h</div>
-      <p>Para Dendera isolada, permite ida e retorno sem depender de conexões. Para Abydos + Dendera, só contratar operador experiente que confirme rota, permissões, checkpoints, veículo turístico autorizado, horários e retorno antes de escurecer.</p>
-    </article>
-    <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Excursão organizada / guia egiptólogo</strong><span class="transport-option__tag">Alternativa estruturada</span></div>
-      <p>Boa alternativa quando inclui pickup no hotel, entradas discriminadas, tempo de visita, guia, refeição, checkpoints e retorno. Para o circuito combinado, confirmar expressamente que ambas as visitas e a rota estão autorizadas; não aceitar itinerário apenas anunciado sem detalhes.</p>
-    </article>
-    <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Trem até Qena + táxi local (Dendera)</strong><span class="transport-option__tag">Condicional</span></div>
-      <p>Pode ser estudado para Dendera isolada, mas exige sincronizar trem de ida e volta e táxi entre Qena e o templo. Não há garantia de conexão imediata nem de transporte local na saída; não usar sem horários e retorno confirmados.</p>
-    </article>
-    <article class="transport-option" role="listitem">
-      <div class="transport-option__top"><strong>Transporte público independente até Abydos</strong><span class="transport-option__tag">Não recomendado</span></div>
-      <p>Conexões ferroviárias e táxis locais aumentam a incerteza em uma região com controles rodoviários. Não é alternativa adequada para combinar os dois templos e regressar a Luxor no mesmo dia.</p>
-    </article>
-  </div>
-  <p class="transport-card__note">A comparação de transporte fica fora do VisitCard. Reconfirmar a situação de segurança e os procedimentos de autorização com o operador e autoridades locais antes de contratar; levar passaportes e não improvisar desvios ou condução noturna.</p>
-</div>
+As comparações específicas de Abu Simbel, Saqqara/Mênfis e Dendera/Abydos estão dentro do respectivo VisitCard, junto à logística de cada excursão. As demais comparações transversais permanecem nesta seção.
 
 #### 4. Prioridades para contratação e reconfirmação
 
@@ -2424,7 +2424,7 @@ Pendências e decisões: a consolidar. Sugestões e alternativas não constituem
 
 #### Histórico de alterações
 
-- **17/12/2026 — expansão do modelo VisitCard no Egito:** aprovado o piloto de Abu Simbel e aplicado o componente também a Saqqara/Mênfis e Dendera (com Abydos como alternativa combinada excepcional). Cada ficha explicita dinâmica, duração porta a porta, origem, modalidade de referência, percurso, cuidados e impacto no calendário. A comparação de meios de transporte permanece em `transport-card`, em seção independente, sem ser aninhada nem duplicada no `VisitCard`; foram acrescentados comparativos próprios para Saqqara/Mênfis e Dendera/Abydos. Mantidas as fichas `ExperienceCard` das atrações, sem duplicar seu conteúdo. Edfu e Kom Ombo continuam como paradas em trânsito Aswan–Luxor, não bate-voltas; Philae permanece visita local desde Aswan. Nenhuma cidade-base, noite, data ou sequência do roteiro foi alterada; excursões opcionais não foram convertidas em decisões ou reservas.
+- **17/12/2026 — aprofundamento dos VisitCards e integração do transporte:** Abu Simbel, Saqqara/Mênfis e Dendera (com Abydos como alternativa combinada excepcional) passaram a apresentar o respectivo `transport-card` dentro da ficha logística, sem separar o comparativo da excursão. A ficha `ExperienceCard` de Saqqara foi enxugada para evitar duplicação, concentrando percurso, tarifas operacionais e cuidados no VisitCard. Edfu e Kom Ombo continuam como paradas em trânsito Aswan–Luxor, não bate-voltas; Philae permanece visita local desde Aswan. Nenhuma cidade-base, noite, data ou sequência do roteiro foi alterada; alternativas e excursões opcionais não foram convertidas em decisões ou reservas.
 - **16/12/2026 — padronização dos títulos das seções transversais:** renomeadas “Planejamento transversal — calendário, mapas e transportes” e “Preparação e controle” para “Planejamento da viagem” e “Preparação e informações práticas”; adicionadas linhas secundárias explicativas com estilo discreto, preservando a hierarquia principal e todo o conteúdo subordinado.
 - **15/12/2026 — limpeza de redundância editorial:** removidos os cabeçalhos vazios “Planejamento transversal e execução” e “Preparação, controle e referências”; mantidos os títulos dos blocos C e D e todo o conteúdo subordinado, sem alteração do roteiro ou dos dados da viagem.
 - **15/12/2026 — correção do teto e distinção territorial:** elevado o limite de hospedagem para US$ 200/noite por quarto para duas pessoas, incluindo impostos e taxas, com teto agregado de US$ 2.600 para 13 noites. Formalizado que bairros adequados continuam na análise mesmo quando as propriedades encontradas excedem o teto; hotéis acima do limite permanecem apenas como referências, não como opções elegíveis.
