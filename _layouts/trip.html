@@ -77,7 +77,8 @@ layout: default
               </div>
               <h3>{{ base.name | escape }}</h3>
               <p>{{ base.role | escape }}</p>
-            </article>
+              <script src="{{ '/assets/js/tabs.js' | relative_url }}" defer></script>
+</article>
             {% assign transfer_index = forloop.index0 %}
             {% assign next_base_index = forloop.index %}
             {% assign next_base = page.bases[next_base_index] %}
