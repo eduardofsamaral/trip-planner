@@ -673,7 +673,7 @@ A necrópole de Saqqara e o Museu a Céu Aberto de Mênfis ficam ao sul do Cairo
 {% endcapture %}
 {% capture saqqara_details %}
 <p><strong>Roteiro recomendado:</strong> saída cedo do hotel; Saqqara primeiro, com complexo de Djoser, áreas funerárias e Museu Imhotep; depois Mit Rahina/Mênfis; retorno à mesma hospedagem. Reservar aproximadamente 3–4 h em Saqqara e cerca de 45–75 min em Mênfis, além dos deslocamentos. A ordem pode mudar conforme horário, acesso e orientação local.</p>
-<p><strong>Alternativas:</strong> motorista privado com espera e roteiro definido oferece melhor controle; excursão compartilhada pode reduzir custo, mas confirmar tamanho do grupo, duração real e tempo em cada sítio. Aplicativos/táxis entre sítios são possíveis, porém exigem coordenação e sinal de dados. Transporte público combinado não é recomendado para este circuito no mesmo dia.</p>
+<p>As modalidades de transporte, suas diferenças de custo e flexibilidade e os riscos de retorno estão comparados no quadro de transporte desta ficha. Para o dia-base, privilegiar uma opção com sequência reservada e espera confirmada.</p>
 <p><strong>Ingressos:</strong> o bilhete inclusivo de Saqqara publicado pelo Ministério custa EGP 1.400 por adulto estrangeiro e inclui área, Museu Imhotep e tumbas especificadas na página oficial. Mênfis aparece a EGP 200 por adulto estrangeiro no portal oficial. Provisão-base: EGP 1.600 por pessoa (EGP 3.200 para duas), sem transporte, guia, alimentação ou estacionamento. Confirmar no checkout o escopo e tarifas vigentes; não presumir que o ingresso de Saqqara cubra Mênfis.</p>
 <p><strong>Cuidados e calendário:</strong> os sítios são expostos ao sol e Saqqara é extensa; levar água, proteção solar e calçado firme. Confirmar pickup, ordem, tempo de espera, inclusões, cancelamento e retorno ao hotel. A visita já ocupa um dia próprio no calendário-base; não acrescentar Dahshur automaticamente.</p>
 <p><strong>Funcionamento:</strong> Saqqara 08h–16h, diariamente, conforme o Ministério. O portal oficial de Mênfis indica entrada a partir de 08h e última entrada às 16h. Planejar chegada com antecedência e reconfirmar antes da viagem.</p>
@@ -1055,13 +1055,6 @@ pavilhões, colunatas, relevos e paisagem da ilha.
 {% capture abu_logistics_summary %}
 Abu Simbel fica a aproximadamente **280–300 km de Aswan**. O percurso rodoviário leva cerca de **3–3,5 h por trecho**; a excursão compartilhada pesquisada anuncia aproximadamente **10 h no total**. É uma jornada longa, com saída muito cedo: reservar o dia inteiro e não combinar outra atração.
 {% endcapture %}
-{% capture abu_mode %}
-<p><strong>Excursão rodoviária compartilhada — referência do roteiro:</strong> procurar operador com pickup no hotel, ida e volta, horários definidos e confirmação explícita sobre ingresso e guia.</p>
-<p><strong>Transfer rodoviário privado:</strong> permite maior controle de horário e ritmo, mas exige cotação específica e confirmação de motorista, veículo, autorizações, espera no local e retorno a Aswan.</p>
-<p><strong>Pernoite em Abu Simbel:</strong> alternativa não aprovada. Poderia reduzir a pressão de uma excursão longa no mesmo dia, mas exigiria estudar hospedagem e transporte de retorno, substituindo uma noite de Aswan. Não alterar o calendário sem validar os dois.</p>
-<p><strong>Opção aérea:</strong> não é premissa do roteiro. Só considerar se houver ida e volta compatíveis com a data, traslados entre aeroporto e templos e tempo útil suficiente no sítio. Não presumir voo direto Abu Simbel–Cairo; qualquer retorno deve ser planejado via Aswan.</p>
-<p><strong>Ônibus público:</strong> antes de considerar, confirmar horários de ida e volta, política para visitantes estrangeiros, acesso à hospedagem e tempo disponível no sítio. Não presumir retorno flexível.</p>
-{% endcapture %}
 {% capture abu_before_booking %}
 <ul>
 <li>Confirmar por escrito pickup, ponto de embarque, duração real, ingresso, guia, bagagem, horário de retorno e política de cancelamento.</li>
@@ -1092,10 +1085,8 @@ Abu Simbel fica a aproximadamente **280–300 km de Aswan**. O percurso rodoviá
   stat4_note="Operação e disponibilidade a confirmar"
   summary=abu_logistics_summary
   transport_content=abu_transport
-  detail1_title="Alternativas de deslocamento"
-  detail1_content=abu_mode
-  detail2_title="Antes de contratar"
-  detail2_content=abu_before_booking
+  detail1_title="Antes de contratar"
+  detail1_content=abu_before_booking
 %}
 
 {% capture abu_caption %}
@@ -1578,7 +1569,7 @@ Dendera é um bate-volta rodoviário desde Luxor, normalmente de meio dia longo.
 {% endcapture %}
 {% capture dendera_details %}
 <p><strong>Dendera isoladamente:</strong> percurso aproximado de 60–75 km por sentido; reservar cerca de 1–1,5 h de estrada por trecho e 1,5–2 h no complexo. Provisão porta a porta: 5–6 h, variando conforme ponto de partida, trânsito, controles e tempo no local. É a configuração mais confortável e a única recomendável como excursão opcional na estadia atual.</p>
-<p><strong>Alternativas de realização:</strong> transfer privado com motorista aguardando no local ou excursão organizada com retorno definido são as opções práticas. Trem até Qena seguido de táxi pode ser estudado, mas depende de horários de ida e volta, conexão terrestre e disponibilidade de táxi; não tratar como solução garantida nem como opção mais simples. Confirmar por escrito veículo, espera, permissões, pickup e preço total.</p>
+<p>As modalidades para Dendera isolada e para o circuito ampliado com Abydos estão comparadas no quadro de transporte desta ficha. A escolha deve ser condicionada à confirmação do veículo, das permissões aplicáveis e do retorno à hospedagem.</p>
 <p><strong>Ingresso:</strong> o Ministério publica EGP 300 por adulto estrangeiro para o templo; panorama do templo e serdab aparecem como adicionais de EGP 100 cada. O total com ambos seria EGP 500 por adulto, mas são opcionais e devem ser escolhidos conforme interesse e acesso no dia. Transporte, guia e estacionamento não estão incluídos.</p>
 <p><strong>Alternativa ampliada — Abydos + Dendera:</strong> circuito de aproximadamente 350–360 km, com cerca de 6 h de estrada e 1,5–2 h em cada templo; estimativa porta a porta de 10–11 h. A sequência usual é Luxor → Abydos → Dendera → Luxor, visitando primeiro o sítio mais distante. Pode haver checkpoints e exigência de coordenação/veículo turístico autorizado; levar passaporte. É cansativo e não recomendado para o calendário atual de três noites em Luxor. Só considerar substituindo o dia de Dendera isolada e após confirmação formal do operador e das autoridades locais.</p>
 <p><strong>Segurança e funcionamento:</strong> não improvisar condução independente em estrada rural. Usar operador licenciado e reconfirmar condições locais, controles e rota. O Ministério publica 07h–17h para Dendera; a plataforma oficial informa última entrada às 16h. Chegar com margem e verificar horários do dia.</p>
