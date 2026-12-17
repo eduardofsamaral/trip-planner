@@ -1,0 +1,254 @@
+---
+layout: page
+title: "Catálogo de Componentes do Planejador de Viagens"
+permalink: /metodo/catalogo-de-componentes/
+---
+
+# Catálogo de Componentes do Planejador de Viagens
+
+**Versão:** 1.2  
+**Projeto:** Planejador de Viagens  
+**Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
+
+> Este documento registra os contratos visuais específicos dos componentes e padrões do Planejador de Viagens. A arquitetura, os princípios de tokens, temas, acessibilidade e governança são definidos pela Skill de Sistema de Design. As regras de conteúdo e domínio permanecem nas Skills especializadas.
+
+## 1. Inventário de componentes e padrões
+
+Este catálogo registra os contratos visuais próprios do projeto. É a referência para decisões de apresentação e evolução dos componentes, sem duplicar a implementação Liquid/HTML/SCSS/JavaScript nem substituir as Skills de domínio e a Skill Editorial.
+
+### 1.1 Como interpretar as fichas
+
+Cada ficha registra finalidade, contextos, estrutura e hierarquia, dados/elementos, tokens, estados/variações, responsividade, acessibilidade, relações e implementação de referência. Os nomes de tokens abaixo descrevem papéis semânticos; a nomenclatura técnica definitiva será consolidada na migração da Etapa 5.
+
+- **Implementado:** existe include, layout ou módulo identificável.
+- **Padrão documentado:** contrato descrito, sem componente independente.
+- **Candidato:** padrão inline cuja extração ainda precisa ser justificada.
+- **Legado:** código existente que ainda não cumpre o contrato vigente. Legado não é uma variante autorizada.
+
+A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida entre contrato e código atual, ela é explicitada para orientar a migração, não para legitimar a divergência.
+
+### 1.2 Componentes de conteúdo editorial
+
+#### HighlightCard — atração
+- **Estado e referência:** implementado em `_includes/trip/experience-card.html`.
+- **Finalidade/contexto:** ficha editorial de monumentos, museus, parques, sítios históricos e experiências.
+- **Estrutura e hierarquia:** título e prioridade editorial; imagem ou galeria; introdução e essencial; indicadores; detalhes complementares expansíveis. A atração mantém maior destaque editorial que gastronomia, hospedagem e restaurantes.
+- **Dados e variações:** título, prioridade (imperdível, recomendada ou complementar), mídia, descrição, informação essencial, indicadores e detalhes opcionais. A quantidade de indicadores varia conforme o conteúdo; não criar slots sem valor.
+- **Tokens:** tipografia de destaque, superfície de card, texto, borda, raio, espaçamento, prioridade, foco e mídia.
+- **Estados/interação:** prioridade editorial não representa confirmação, disponibilidade ou evidência. Disclosure apenas para conteúdo complementar.
+- **Responsividade/acessibilidade:** preservar ordem de leitura, proporção/legibilidade da mídia, heading hierárquico e controles expansíveis acessíveis por teclado.
+- **Relações:** usa `Indicator`; pode conter `Disclosure`; não deve usar `Chip` para substituir informação estruturada.
+- **Observação de migração:** manter a ordem editorial e a distinção entre prioridade, estado operacional e alerta.
+
+#### CardListItem — item editorial de comida ou bebida
+- **Estado e referência:** contrato de componente documentado; sua implementação atual está em `_includes/trip/food-card.html`. `CardListItem` é o nome conceitual do item na taxonomia, não o nome do arquivo Liquid nem uma afirmação de que exista um include genérico `card-list-item`.
+- **Finalidade/contexto:** apresentar um prato ou bebida, sua identidade, características e contexto gastronômico.
+- **Estrutura e hierarquia:** imagem ou fallback; nome e identificação; descrição curta; metadados compactos; conteúdo complementar sobre ingredientes, experiência, onde encontrar e fontes.
+- **Dados e variações:** título, imagem/alt, contexto, descrição, até os metadados relevantes, detalhes, localização, fontes e cautelas.
+- **Tokens:** tipografia de conteúdo, superfície, borda, raio, espaçamento, `Chip`, alerta, mídia e foco.
+- **Estados/interação:** conteúdo complementar pode usar disclosure; alergênicos, restrições e riscos alimentares devem ficar diretamente visíveis no fluxo principal.
+- **Responsividade/acessibilidade:** imagem e texto devem reorganizar-se sem perda de conteúdo; fallback deve preservar proporção; chips precisam de nome compreensível e quebra de linha.
+- **Relações:** usa `Chip`, `Alert` e, quando necessário, `Disclosure`.
+- **Legado identificado:** a implementação consultada coloca `caution` dentro de `details`; isso contraria o contrato e deve ser corrigido na migração de componentes, com teste estrutural de regressão.
+
+#### EntityCard — restaurante
+- **Estado e referência:** implementação própria em `_includes/trip/restaurant-card.html`.
+- **Finalidade/contexto:** apresentar estabelecimento gastronômico e apoiar avaliação prática.
+- **Estrutura e hierarquia:** imagem/fallback e identidade; área; canais oficiais; resumo; chips de informação; detalhes complementares expansíveis.
+- **Dados e variações:** nome, localização, imagem, canais oficiais/menu/reserva, resumo, metadados, menu, horários, preço, contato, localização, fontes e informações complementares. Campos são específicos do domínio restaurante.
+- **Tokens:** contrato visual compartilhado de `EntityCard`, tipografia, superfície, borda, raio, espaçamento, `Chip`, mídia e foco.
+- **Estados/interação:** links oficiais são links; conteúdo complementar pode ser expansível. Não apresentar disponibilidade ou reserva como confirmada sem evidência.
+- **Responsividade/acessibilidade:** preservar identidade e links em telas estreitas; links devem ter rótulos claros; fallback deve manter a mesma proporção da imagem.
+- **Relações:** compartilha apresentação com hospedagem, mas não seus dados nem sua lógica.
+
+#### EntityCard — hospedagem
+- **Estado e referência:** implementação própria em `_includes/trip/stay-card.html`.
+- **Finalidade/contexto:** apresentar e comparar opções de hospedagem.
+- **Estrutura e hierarquia:** imagem/fallback; nome e área; canais oficiais; classificação de pesquisa; avaliação e adequação; chips de preço/localização/acomodação; fatos e condições; detalhes complementares.
+- **Dados e variações:** propriedade, área, fontes, links, avaliação, quantidade/data de avaliações, adequação, preço, localização, quarto, condições, privacidade e detalhes. Campos e regras permanecem específicos de hospedagem.
+- **Tokens:** contrato visual compartilhado de `EntityCard`, tipografia, superfície, borda, raio, espaçamento, `Chip`, alerta, mídia e foco.
+- **Estados/interação:** prioridade de pesquisa não é reserva; condições e restrições permanecem visíveis; detalhes secundários podem ser expansíveis.
+- **Responsividade/acessibilidade:** manter nome, condições e informações comparativas legíveis; fallback com proporção equivalente à imagem.
+- **Relações:** compartilha apresentação com restaurante, não dados ou regras de domínio.
+- **Legado identificado:** a implementação ainda chama `indicator.html` com `variant="chip"`; migrar para o componente `Chip`, sem preservar essa variante como contrato.
+
+### 1.3 Componentes informativos
+
+#### Indicator — informação estruturada de atração
+- **Estado e referência:** implementado em `_includes/trip/indicator.html`; o include ainda contém uma variante `chip` legada.
+- **Finalidade/contexto:** apresentar um dado relevante para a visita, como duração estimada, funcionamento, quando visitar, ingresso/custo ou esforço físico.
+- **Estrutura e hierarquia:** rótulo, valor e nota opcional em coluna textual; ícone à direita, alinhado ao topo; nota abaixo do valor; caixa retangular com fundo `--atlas-card`, borda `--atlas-line` e raio `--atlas-radius-lg` na implementação vigente.
+- **Dados e variações:** rótulo e valor são essenciais; nota e ícone são opcionais. Compactação não pode eliminar rótulo ou inverter a hierarquia.
+- **Tokens:** texto, superfície de card, borda discreta, raio, espaçamento, ícone e foco.
+- **Estados/interação:** informativo, não interativo por padrão; não usar cor isolada para comunicar significado.
+- **Responsividade/acessibilidade:** permitir quebra de textos; manter leitura rótulo–valor–nota e nome acessível; ícone decorativo oculto de leitores de tela.
+- **Relações:** usado por `HighlightCard`; não é `Chip`.
+- **Migração:** remover a variante `chip` do include após migrar restaurantes e hospedagens para `Chip`.
+
+#### Chip — metadado compacto
+- **Estado e referência:** contrato visual aprovado; implementações atuais estão embutidas em `food-card.html`, `restaurant-card.html` e chamadas legadas em `stay-card.html`. Extração/normalização de implementação ainda pendente.
+- **Finalidade/contexto:** exibir metadado curto e escaneável em comida/bebida, restaurante e hospedagem.
+- **Estrutura e hierarquia:** cápsula compacta em linha; ícone à esquerda quando aplicável; texto com quebra legível. Apresentação e comportamento compartilhados entre os três domínios.
+- **Dados e variações:** texto curto e ícone opcional; variações semânticas só quando justificadas pelo tipo de informação, não por domínio.
+- **Tokens:** texto, superfície suave, borda, raio pill, espaçamento, ícone e foco quando interativo.
+- **Estados/interação:** não interativo por padrão; se houver ação, deve usar semântica e foco de controle apropriados.
+- **Responsividade/acessibilidade:** quebrar em múltiplas linhas sem truncar informação; rótulos acessíveis não podem depender apenas de tooltip ou ícone.
+- **Relações:** usado por `CardListItem` e `EntityCard`; nunca substituir `Indicator`.
+
+#### RegionCard — comparação de regiões
+- **Estado e referência:** implementado em `_includes/trip/region-card.html`.
+- **Finalidade/contexto:** comparar regiões ou bairros como possíveis bases ou locais de visita.
+- **Estrutura e hierarquia:** identidade e papel da região; imagem opcional; fatos de acesso/posição, conveniência e limitações; detalhes complementares.
+- **Dados e variações:** nome, papel, ícone, imagem/crédito, acesso, conveniência, limitações e detalhes.
+- **Tokens:** tipografia, superfície, borda, raio, espaçamento, mídia e disclosure.
+- **Estados/interação:** papel (recomendado, condicional, alternativa, não recomendado ou experiência) descreve adequação; os três fatos comparativos são equivalentes e a limitação não vira automaticamente alerta.
+- **Responsividade/acessibilidade:** manter os três fatos legíveis e equivalentes; imagem com texto alternativo; disclosure nativo.
+- **Relações:** pode compor uma comparação/lista; não é `EntityCard`.
+
+#### StatusCard — situação documental/operacional
+- **Estado e referência:** implementado em `_includes/trip/visa-status-card.html`.
+- **Finalidade/contexto:** comunicar preparação de entrada ou outra condição operacional que exige contexto e reconfirmação.
+- **Estrutura e hierarquia:** título/contexto; estado textual; fatos estruturados; fonte e data de consulta; orientação de reconfirmação.
+- **Dados e variações:** modalidade, custo, validade, documentos, fonte, data e reconfirmação, conforme disponibilidade.
+- **Tokens:** texto, superfície de estado, borda de estado, tipografia, espaçamento e foco.
+- **Estados/interação:** status deve ser textual; fonte e data devem acompanhar afirmações sujeitas a mudança. Não sugerir aprovação/garantia quando houver apenas pesquisa.
+- **Responsividade/acessibilidade:** fatos em ordem lógica; links com rótulo descritivo; estado não depende apenas de cor.
+- **Relações:** pode conter `Alert`; não substitui a Skill de planejamento nem a fonte oficial.
+
+### 1.4 Componentes estruturais, navegação e percurso
+
+#### SiteNavigation
+- **Estado e referência:** implementado em `_includes/header.html`.
+- **Finalidade/contexto:** navegação global entre início, roteiros, Atlas e método.
+- **Estrutura e hierarquia:** marca do site e conjunto de links primários.
+- **Dados/estados:** URLs do site e indicação semântica da página/seção atual.
+- **Tokens:** tipografia de interface, superfície, texto, espaçamento, foco e estado atual.
+- **Responsividade/acessibilidade:** landmark `nav` nomeado, links por teclado, foco visível e indicação atual por `aria-current`; eventual adaptação mobile não pode ocultar destinos.
+- **Relações:** navegação global, distinta do breadcrumb da viagem.
+
+#### Breadcrumb
+- **Estado e referência:** padrão inline em `_layouts/trip.html`.
+- **Finalidade/contexto:** indicar posição hierárquica e oferecer retorno ao Atlas.
+- **Estrutura e hierarquia:** navegação nomeada com caminho/retorno curto, anterior ao conteúdo principal da viagem.
+- **Tokens:** tipografia de interface, texto/ação, espaçamento e foco.
+- **Responsividade/acessibilidade:** nome acessível, link real e foco visível; não depender apenas de seta.
+- **Relações:** complementar a `SiteNavigation`, sem duplicá-la.
+
+#### TripHero
+- **Estado e referência:** padrão inline em `_layouts/trip.html`; não é include independente.
+- **Finalidade/contexto:** abertura editorial e identificação da viagem.
+- **Estrutura e hierarquia:** região/países; título principal; subtítulo e resumo; status do roteiro quando informado; galeria quando disponível.
+- **Dados/variações:** textos editoriais, estado e mídia são opcionais conforme conteúdo.
+- **Tokens:** tipografia de display, texto, superfície, espaçamento, status e mídia.
+- **Responsividade/acessibilidade:** um único `h1`; ordem linear em mobile; texto não sobreposto à mídia; status compreensível sem cor.
+- **Relações:** contém ou antecede `TripGallery`; introduz conteúdo e não substitui fatos essenciais.
+
+#### TripGallery
+- **Estado e referência:** padrão inline em `_layouts/trip.html`; não é include independente.
+- **Finalidade/contexto:** apresentar seleção editorial de imagens da viagem.
+- **Estrutura e hierarquia:** imagem principal e imagens complementares, cada uma com legenda, crédito e origem/licença.
+- **Dados/variações:** lista de imagens com src, alt, legenda, crédito e fonte.
+- **Tokens:** espaçamento, borda/raio quando aplicável e foco para links de origem; proporções e geometria podem permanecer estruturais.
+- **Responsividade/acessibilidade:** preservar ordem e recorte; texto alternativo contextual; crédito e origem acessíveis; carregamento prioritário apenas para imagem principal quando justificado.
+- **Relações:** parte do `TripHero`; não confundir com galerias internas de `HighlightCard`.
+
+#### FactsGrid
+- **Estado e referência:** padrão inline em `_layouts/trip.html` (`trip-facts`); candidato à extração, não componente independente.
+- **Finalidade/contexto:** resumir fatos gerais da viagem, como duração, período, orçamento e quantidade de bases.
+- **Estrutura e hierarquia:** grade de fatos compactos, cada um com rótulo, valor e nota opcional; observação orçamentária pode vir após a grade.
+- **Dados/variações:** lista de fatos; quantidade flexível conforme relevância.
+- **Tokens:** tipografia de interface, texto, superfície, espaçamento e borda quando necessária.
+- **Estados/interação:** informativo e não interativo; estimativas devem ser identificadas como tais.
+- **Responsividade/acessibilidade:** grade adapta colunas sem inverter ordem de leitura nem truncar valores.
+- **Relações:** não é `Indicator`; resume a viagem, não uma atração.
+
+#### SectionHeader
+- **Estado e referência:** padrão documentado; títulos e introduções de seção aparecem em layouts e conteúdo.
+- **Finalidade/contexto:** introduzir uma seção e organizar hierarquia de leitura.
+- **Estrutura e hierarquia:** eyebrow opcional, heading semântico e texto introdutório opcional.
+- **Tokens:** tipografia por nível semântico, texto, espaçamento.
+- **Responsividade/acessibilidade:** heading correto sem saltos hierárquicos; não usar apenas aparência para determinar nível.
+- **Relações:** precede listas, mapas, tabelas ou cards; não é card.
+
+#### TripMap
+- **Estado e referência:** implementado em `_includes/trip/map.html` e `assets/js/trip-map.js`.
+- **Finalidade/contexto:** visualizar bases e sequência geográfica do roteiro.
+- **Estrutura e hierarquia:** mapa interativo, rota, marcadores e alternativa textual/fallback.
+- **Dados/variações:** pontos, coordenadas, rota, nomes, notas e condição opcional; apresentar apenas dados fornecidos.
+- **Tokens:** papéis semânticos do tema para rota, marcador principal/opcional, preenchimentos e bordas.
+- **Estados/interação:** deve funcionar com tema selecionado; ausência de JS/cartografia mantém sequência textual; não confundir proximidade no mapa com duração ou facilidade de deslocamento.
+- **Responsividade/acessibilidade:** controles do mapa operáveis, contraste adequado, altura útil em telas estreitas e alternativa textual equivalente.
+- **Relações:** representa bases e percurso; não substitui análise logística de `TripTransfer`.
+- **Migração:** cores hardcoded em JavaScript são legado a eliminar; JS deve ler os valores publicados pelo tema em CSS custom properties, com fallback coerente.
+
+#### TripBase e TripTransfer
+- **Estado e referência:** padrões inline/candidatos em `_layouts/trip.html`.
+- **Finalidade/contexto:** representar, respectivamente, cidades-base e ligações entre elas.
+- **Estrutura e hierarquia:** base com nome, noites, papel e ícone opcional; transferência entre duas bases com meio, percurso e estado.
+- **Dados/variações:** dados de cada base e transferência são independentes; transferência ausente deve aparecer como pendente, nunca presumida.
+- **Tokens:** texto, superfície, borda, espaçamento, ícone e estados.
+- **Responsividade/acessibilidade:** sequência preservada em mobile; estados expressos por texto; ícones decorativos ocultos quando redundantes.
+- **Relações:** compõem o bloco de percurso; não inferem tempo, custo ou confirmação.
+
+#### CityChapter
+- **Estado e referência:** implementado em `_includes/trip/city-chapter.html`.
+- **Finalidade/contexto:** abrir capítulo de uma cidade-base dentro do roteiro.
+- **Estrutura e hierarquia:** identificação ordinal/eyebrow, noites, título, papel da base e chegada quando houver.
+- **Dados/variações:** associa a cidade informada à base correspondente no front matter; informações de chegada e perfil são opcionais.
+- **Tokens:** tipografia de seção, texto, espaçamento e superfície.
+- **Responsividade/acessibilidade:** heading com nível fornecido de forma coerente; não omitir nome/noites em telas estreitas.
+- **Relações:** contextualiza conteúdo local; não substitui `TripBase`.
+
+#### Timeline
+- **Estado e referência:** implementado em `_includes/trip/daily-timeline.html`.
+- **Finalidade/contexto:** apresentar a sequência diária de um roteiro.
+- **Estrutura e hierarquia:** dia/marcador; base e tipo; título; resumo; períodos; transporte; nota e pernoite quando disponíveis.
+- **Dados/variações:** lista ordenada de dias e subperíodos; campos opcionais não devem criar lacunas confusas.
+- **Tokens:** tipografia, texto, superfície, borda, espaçamento e estado temporal.
+- **Estados/interação:** sequência informativa; não implica reserva ou confirmação de transporte.
+- **Responsividade/acessibilidade:** ordem cronológica no DOM; não depender apenas da linha ou dos marcadores visuais.
+- **Relações:** complementa `CityChapter`, `TripBase` e `TripTransfer`.
+
+### 1.5 Padrões transversais
+
+#### Alert
+- **Estado:** padrão documentado, aplicado por classes em componentes.
+- **Finalidade/contexto:** comunicar risco, restrição ou condição capaz de alterar uma decisão.
+- **Estrutura:** mensagem explícita, contexto e nível quando relevante; ícone/cor apenas como reforço.
+- **Tokens:** superfície, texto e borda semânticos por estado, espaçamento e foco se interativo.
+- **Responsividade/acessibilidade:** mensagem permanece visível, legível e identificável sem cor; conteúdo decisório não pode ser recolhido.
+- **Relações:** pode aparecer em `CardListItem`, `EntityCard`, `StatusCard` e outros contextos; não é prioridade editorial.
+
+#### Disclosure
+- **Estado:** padrão documentado baseado em `details/summary` nativos; não requer include genérico por padrão.
+- **Finalidade/contexto:** recolher conteúdo complementar e não decisório.
+- **Estrutura:** summary que descreve o conteúdo e painel expansível.
+- **Tokens:** texto, borda, superfície, espaçamento e foco.
+- **Responsividade/acessibilidade:** semântica nativa, acionamento por teclado e estado compreensível; conteúdo essencial/alertas não podem ficar ocultos.
+- **Relações:** usado em cards e fatos complementares.
+
+#### DataTable
+- **Estado:** padrão documentado; extração não aprovada automaticamente.
+- **Finalidade/contexto:** comparar dados com dimensões e unidades equivalentes.
+- **Estrutura:** cabeçalho, linhas e células associadas; unidades e notas explícitas.
+- **Tokens:** tipografia, texto, borda, superfície e espaçamento.
+- **Responsividade/acessibilidade:** cabeçalhos semânticos; em mobile, permitir rolagem controlada ou apresentação alternativa sem perder associação entre rótulo e valor.
+- **Relações:** pode compor comparações, custos e logística; não substituir cards quando a leitura narrativa for prioritária.
+
+#### CardList
+- **Estado:** padrão documentado de composição/contêiner; não existe, nesta etapa, um componente Liquid independente chamado `CardList`.
+- **Finalidade/contexto:** agrupar itens do mesmo contexto editorial.
+- **Estrutura:** lista ou grade de itens, com espaçamento e comportamento responsivo consistentes.
+- **Tokens:** espaçamento e regras de layout; dimensões estruturais permanecem locais quando não compartilhadas.
+- **Responsividade/acessibilidade:** ordem de leitura preservada; usar semântica de lista quando os itens formarem uma coleção.
+- **Relações:** contém `HighlightCard`, `CardListItem` ou `EntityCard`; nunca altera o contrato individual desses componentes.
+
+**Nomenclatura e composição:** `CardListItem` identifica o contrato do item individual; `CardList` identifica o padrão de contêiner/coleção. A relação é conceitual e de composição, não uma dependência de includes com nomes correspondentes. O include atual `food-card.html` permanece com nome orientado ao domínio. Uma eventual renomeação de arquivo ou extração de componente genérico exigirá decisão e migração próprias; não está implícita nesta nomenclatura.
+
+**Regra de manutenção do catálogo:** mudanças em estrutura, hierarquia, tokens, estados ou responsividade de um componente devem atualizar esta ficha e a implementação correspondente na mesma alteração. As Skills de domínio podem detalhar campos e regras de conteúdo, mas não redefinir contratos visuais aqui estabelecidos. A Skill Editorial pode explicar composição e uso em páginas, mas não criar uma segunda versão desses contratos.
+
+## Histórico
+
+- **1.2 — 17/12/2026:** esclarece que `CardListItem` é o contrato conceitual do item e `CardList` um padrão de composição, sem pressupor includes correspondentes ou extração de componente.
+- **1.1 — 17/12/2026:** renomeia `ListItemCard` (denominação anterior, substituída) para `CardListItem`, alinhando o nome do item à convenção `CardList` sem alterar o include de implementação.
+- **1.0 — 17/12/2026:** separação do catálogo específico do projeto da Skill genérica de Sistema de Design. Consolida contratos, referências de implementação e pendências de migração dos componentes atuais.
