@@ -102,3 +102,27 @@ def test_lote_c_contrast_pairs_meet_wcag_aa_for_normal_text():
         "danger": 6.28,
     }
     assert all(ratio >= 4.5 for ratio in ratios.values())
+
+
+
+def test_lote_d_domain_cards_consume_functional_typography_tokens():
+    scss = Path("assets/main.scss").read_text(encoding="utf-8")
+    selectors = (".food-card", ".restaurant-card", ".stay-card", ".experience-card")
+    blocks = [
+        body for selector, body in re.findall(r"([^{}]+)\\{([^{}]*)\\}", scss)
+        if any(name in selector for name in selectors)
+    ]
+    combined = "\\n".join(blocks)
+    assert "var(--ds-semantic-font-weight-bold)" in combined
+    assert "var(--ds-semantic-font-weight-extrabold)" in combined
+    assert "var(--ds-semantic-line-height-compact)" in combined
+    assert "var(--ds-semantic-letter-spacing-label)" in combined
+
+
+def test_lote_d_domain_card_neutral_and_info_priority_colors_are_semantic():
+    scss = Path("assets/main.scss").read_text(encoding="utf-8")
+    for selector in (".experience-card__priority--recommended", ".experience-card__priority--complementary", ".food-card__tag--recommended", ".food-card__tag--complementary"):
+        block = scss.split(selector + " {", 1)[1].split("}", 1)[0]
+        assert "var(--ds-semantic-color-text-" in block
+        assert "var(--ds-semantic-color-surface-" in block
+        assert "var(--ds-semantic-color-border-" in block
