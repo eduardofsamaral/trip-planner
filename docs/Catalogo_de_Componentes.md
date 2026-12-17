@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 1.1  
+**Versão:** 1.2  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -40,8 +40,8 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Relações:** usa `Indicator`; pode conter `Disclosure`; não deve usar `Chip` para substituir informação estruturada.
 - **Observação de migração:** manter a ordem editorial e a distinção entre prioridade, estado operacional e alerta.
 
-#### CardListItem — item de lista para comida ou bebida
-- **Estado e referência:** implementado em `_includes/trip/food-card.html`; o nome do include permanece descritivo da implementação atual.
+#### CardListItem — item editorial de comida ou bebida
+- **Estado e referência:** contrato de componente documentado; sua implementação atual está em `_includes/trip/food-card.html`. `CardListItem` é o nome conceitual do item na taxonomia, não o nome do arquivo Liquid nem uma afirmação de que exista um include genérico `card-list-item`.
 - **Finalidade/contexto:** apresentar um prato ou bebida, sua identidade, características e contexto gastronômico.
 - **Estrutura e hierarquia:** imagem ou fallback; nome e identificação; descrição curta; metadados compactos; conteúdo complementar sobre ingredientes, experiência, onde encontrar e fontes.
 - **Dados e variações:** título, imagem/alt, contexto, descrição, até os metadados relevantes, detalhes, localização, fontes e cautelas.
@@ -236,18 +236,19 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Relações:** pode compor comparações, custos e logística; não substituir cards quando a leitura narrativa for prioritária.
 
 #### CardList
-- **Estado:** padrão documentado/contêiner.
+- **Estado:** padrão documentado de composição/contêiner; não existe, nesta etapa, um componente Liquid independente chamado `CardList`.
 - **Finalidade/contexto:** agrupar itens do mesmo contexto editorial.
 - **Estrutura:** lista ou grade de itens, com espaçamento e comportamento responsivo consistentes.
 - **Tokens:** espaçamento e regras de layout; dimensões estruturais permanecem locais quando não compartilhadas.
 - **Responsividade/acessibilidade:** ordem de leitura preservada; usar semântica de lista quando os itens formarem uma coleção.
 - **Relações:** contém `HighlightCard`, `CardListItem` ou `EntityCard`; nunca altera o contrato individual desses componentes.
 
-**Nomenclatura:** `CardListItem` identifica o item individual; `CardList` identifica o contêiner/coleção. O item não precisa ser filho técnico direto de um include chamado `card-list`; a relação é conceitual e de composição. O nome do arquivo Liquid pode continuar refletindo o domínio (`food-card.html`) enquanto não houver decisão de renomear a implementação.
+**Nomenclatura e composição:** `CardListItem` identifica o contrato do item individual; `CardList` identifica o padrão de contêiner/coleção. A relação é conceitual e de composição, não uma dependência de includes com nomes correspondentes. O include atual `food-card.html` permanece com nome orientado ao domínio. Uma eventual renomeação de arquivo ou extração de componente genérico exigirá decisão e migração próprias; não está implícita nesta nomenclatura.
 
 **Regra de manutenção do catálogo:** mudanças em estrutura, hierarquia, tokens, estados ou responsividade de um componente devem atualizar esta ficha e a implementação correspondente na mesma alteração. As Skills de domínio podem detalhar campos e regras de conteúdo, mas não redefinir contratos visuais aqui estabelecidos. A Skill Editorial pode explicar composição e uso em páginas, mas não criar uma segunda versão desses contratos.
 
 ## Histórico
 
-- **1.1 — 17/12/2026:** renomeia `ListItemCard` para `CardListItem`, alinhando o nome do item à convenção `CardList` sem alterar o include de implementação.
+- **1.2 — 17/12/2026:** esclarece que `CardListItem` é o contrato conceitual do item e `CardList` um padrão de composição, sem pressupor includes correspondentes ou extração de componente.
+- **1.1 — 17/12/2026:** renomeia `ListItemCard` (denominação anterior, substituída) para `CardListItem`, alinhando o nome do item à convenção `CardList` sem alterar o include de implementação.
 - **1.0 — 17/12/2026:** separação do catálogo específico do projeto da Skill genérica de Sistema de Design. Consolida contratos, referências de implementação e pendências de migração dos componentes atuais.
