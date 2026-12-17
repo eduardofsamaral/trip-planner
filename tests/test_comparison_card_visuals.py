@@ -65,7 +65,8 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertNotIn("has_effort", experience)
         self.assertNotIn("Atenção ao percurso:", experience)
         self.assertIn("footsteps.svg", (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
-        self.assertIn('append: detail_icon', experience)
+        self.assertIn('domain="experience" title=experience_detail_title', experience)
+        self.assertNotIn('{% case slot %}', experience)
         info = (ROOT / "_includes" / "trip" / "info-section.html").read_text(encoding="utf-8")
         self.assertIn("include.icon | relative_url", info)
         self.assertNotIn("{{ detail_icon }}", experience)
@@ -203,7 +204,9 @@ class ComparisonCardVisualTests(unittest.TestCase):
 
     def test_restaurant_payment_subsection_has_contextual_icon(self):
         restaurant = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
-        self.assertIn("credit-card.svg", restaurant)
+        resolver = (ROOT / "_includes" / "trip" / "section-icon.html").read_text(encoding="utf-8")
+        self.assertIn("credit-card.svg", resolver)
+        self.assertIn('domain="restaurant"', restaurant)
         self.assertIn('title=include.detail4_title', restaurant)
         self.assertTrue((ROOT / "assets" / "icons" / "credit-card.svg").exists())
 
@@ -243,7 +246,8 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertIn('title="Preço e datas"', STAY)
         self.assertIn('title="Quarto e privacidade"', STAY)
         self.assertIn('include.detail4_title', restaurant)
-        self.assertIn("credit-card.svg", restaurant)
+        resolver = (ROOT / "_includes" / "trip" / "section-icon.html").read_text(encoding="utf-8")
+        self.assertIn("credit-card.svg", resolver)
         self.assertIn(".info-section {", SCSS)
         self.assertIn(".info-section__title", SCSS)
         self.assertIn(".info-section__content", SCSS)
@@ -315,6 +319,51 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertIn('assign detail_title_tag = "h5"', experience)
         self.assertIn('title_tag=detail_title_tag', experience)
 
+
+    def test_subsection_icons_are_resolved_from_semantic_titles_not_slot_positions(self):
+        resolver = (ROOT / "_includes" / "trip" / "section-icon.html").read_text(encoding="utf-8")
+        cases = {
+            "visit": ("alternativas", "route.svg", "contratar", "clipboard-check.svg"),
+            "experience": ("observar", "eye.svg", "conforto", "shield-check.svg"),
+            "food": ("ingrediente", "leaf.svg", "preparo", "cooking-pot.svg"),
+            "restaurant": ("funcionamento", "clock.svg", "pagamento", "credit-card.svg"),
+        }
+        for domain, (first_title, first_icon, second_title, second_icon) in cases.items():
+            self.assertIn(f'when "{domain}"', resolver)
+            self.assertIn(f'section_title contains "{first_title}"', resolver)
+            self.assertIn(first_icon, resolver)
+            self.assertIn(f'section_title contains "{second_title}"', resolver)
+            self.assertIn(second_icon, resolver)
+        for filename, domain in (
+            ("visit-card.html", "visit"),
+            ("experience-card.html", "experience"),
+            ("food-card.html", "food"),
+            ("restaurant-card.html", "restaurant"),
+        ):
+            component = (ROOT / "_includes" / "trip" / filename).read_text(encoding="utf-8")
+            self.assertIn(f'domain="{domain}"', component)
+            self.assertNotIn("{% case slot %}", component)
+        self.assertIn('assign section_icon = "info.svg"', resolver)
+
+    def test_food_and_restaurant_subsection_titles_are_not_tied_to_detail_slots(self):
+        food = (ROOT / "_includes" / "trip" / "food-card.html").read_text(encoding="utf-8")
+        restaurant = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
+        self.assertIn('title=include.where_title', food)
+        self.assertIn('title=restaurant_contact_title', restaurant)
+        self.assertIn('title="Fontes e canais"', restaurant)
+        self.assertNotIn('icon="/assets/icons/leaf.svg"', food)
+        self.assertNotIn('icon="/assets/icons/cooking-pot.svg"', food)
+        self.assertNotIn('icon="/assets/icons/utensils.svg"', restaurant)
+        self.assertNotIn('icon="/assets/icons/clock.svg"', restaurant)
+
+
+    def test_semantic_resolver_handles_ordering_locations_and_compound_titles(self):
+        resolver = (ROOT / "_includes" / "trip" / "section-icon.html").read_text(encoding="utf-8")
+        self.assertIn('section_title contains "como pedir"', resolver)
+        self.assertIn('assign section_icon = "shopping-bag.svg"', resolver)
+        self.assertIn('section_title contains "onde "', resolver)
+        self.assertIn('section_title contains "funcionamento" and section_title contains "preço" and section_title contains "pagamento"', resolver)
+        self.assertIn('assign section_icon = "info.svg"', resolver)
 
 if __name__ == "__main__":
     unittest.main()

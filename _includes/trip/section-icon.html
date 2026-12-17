@@ -1,0 +1,66 @@
+{%- assign section_title = include.title | default: "" | downcase -%}
+{%- assign section_domain = include.domain | default: "" -%}
+{%- assign section_icon = "info.svg" -%}
+{%- case section_domain -%}
+  {%- when "visit" -%}
+    {%- if section_title contains "deslocamento" or section_title contains "transporte" or section_title contains "percurso" or section_title contains "alternativas" or section_title contains "trajeto" -%}
+      {%- assign section_icon = "route.svg" -%}
+    {%- elsif section_title contains "contratar" or section_title contains "confirmar" or section_title contains "reserva" or section_title contains "checklist" -%}
+      {%- assign section_icon = "clipboard-check.svg" -%}
+    {%- elsif section_title contains "segurança" or section_title contains "cuidados" or section_title contains "documentos" or section_title contains "precauções" -%}
+      {%- assign section_icon = "shield-check.svg" -%}
+    {%- elsif section_title contains "horário" or section_title contains "duração" or section_title contains "funcionamento" -%}
+      {%- assign section_icon = "clock.svg" -%}
+    {%- elsif section_title contains "ingresso" or section_title contains "custo" or section_title contains "preço" or section_title contains "pagamento" -%}
+      {%- assign section_icon = "ticket.svg" -%}
+    {%- endif -%}
+  {%- when "experience" -%}
+    {%- if section_title contains "observar" or section_title contains "descrição" or section_title contains "história" or section_title contains "contexto" -%}
+      {%- assign section_icon = "eye.svg" -%}
+    {%- elsif section_title contains "ingresso" or section_title contains "custo" or section_title contains "preço" or section_title contains "bilhete" -%}
+      {%- assign section_icon = "ticket.svg" -%}
+    {%- elsif section_title contains "percurso" or section_title contains "experiência" or section_title contains "acesso" or section_title contains "como chegar" -%}
+      {%- assign section_icon = "footsteps.svg" -%}
+    {%- elsif section_title contains "conforto" or section_title contains "cuidados" or section_title contains "segurança" or section_title contains "precauções" -%}
+      {%- assign section_icon = "shield-check.svg" -%}
+    {%- elsif section_title contains "roteiro" or section_title contains "integração" or section_title contains "deslocamento" or section_title contains "transporte" -%}
+      {%- assign section_icon = "route.svg" -%}
+    {%- elsif section_title contains "funcionamento" or section_title contains "horário" or section_title contains "duração" -%}
+      {%- assign section_icon = "clock.svg" -%}
+    {%- elsif section_title contains "visitar" or section_title contains "época" or section_title contains "temporada" -%}
+      {%- assign section_icon = "calendar-check.svg" -%}
+    {%- endif -%}
+  {%- when "food" -%}
+    {%- if section_title contains "ingrediente" or section_title contains "composição" or section_title contains "o que leva" or section_title contains "contém" -%}
+      {%- assign section_icon = "leaf.svg" -%}
+    {%- elsif section_title contains "preparo" or section_title contains "preparação" or section_title contains "produção" or section_title contains "feito" -%}
+      {%- assign section_icon = "cooking-pot.svg" -%}
+    {%- elsif section_title contains "como pedir" -%}
+      {%- assign section_icon = "shopping-bag.svg" -%}
+    {%- elsif section_title contains "experiência" or section_title contains "sabor" or section_title contains "serviço" or section_title contains "consumo" -%}
+      {%- assign section_icon = "utensils.svg" -%}
+    {%- elsif section_title contains "onde " or section_title contains "endereço" or section_title contains "localização" -%}
+      {%- assign section_icon = "map-pin.svg" -%}
+    {%- elsif section_title contains "fonte" or section_title contains "canal" -%}
+      {%- assign section_icon = "link.svg" -%}
+    {%- endif -%}
+  {%- when "restaurant" -%}
+    {%- if section_title contains "funcionamento" and section_title contains "preço" and section_title contains "pagamento" -%}
+      {%- assign section_icon = "info.svg" -%}
+    {%- elsif section_title contains "pagamento" or section_title contains "cartão" or section_title contains "dinheiro" -%}
+      {%- assign section_icon = "credit-card.svg" -%}
+    {%- elsif section_title contains "preço" or section_title contains "preços" or section_title contains "custo" or section_title contains "valor" -%}
+      {%- assign section_icon = "price-tag.svg" -%}
+    {%- elsif section_title contains "funcionamento" or section_title contains "horário" or section_title contains "abertura" -%}
+      {%- assign section_icon = "clock.svg" -%}
+    {%- elsif section_title contains "menu" or section_title contains "especialidade" or section_title contains "culinária" or section_title contains "prato" -%}
+      {%- assign section_icon = "utensils.svg" -%}
+    {%- elsif section_title contains "endereço" or section_title contains "localização" or section_title contains "onde encontrar" -%}
+      {%- assign section_icon = "map-pin.svg" -%}
+    {%- elsif section_title contains "contato" or section_title contains "telefone" -%}
+      {%- assign section_icon = "phone.svg" -%}
+    {%- elsif section_title contains "fonte" or section_title contains "canal" -%}
+      {%- assign section_icon = "book-open.svg" -%}
+    {%- endif -%}
+{%- endcase -%}
+{{- "/assets/icons/" | append: section_icon -}}

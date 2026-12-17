@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.52
+**Versão:** 5.53
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -1101,6 +1101,13 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 - A subseção Pagamento de restaurantes recebe o ícone `credit-card.svg`.
 
 - **5.52 — 17/12/2026:** formaliza a escolha semântica dos títulos internos de `InfoSection` conforme a hierarquia do componente chamador e alinha atrações, gastronomia, restaurantes e hospedagem ao mesmo contrato.
+
+- **5.53 — 17/12/2026: ícones de subseções determinados pelo significado**
+  - Em `VisitCard`, `ExperienceCard`, `FoodCard` e `RestaurantCard`, o ícone de cada subseção é resolvido pelo significado do título, nunca pela posição (`detail1`, `detail2` etc.).
+  - O mapeamento fica no include de domínio `trip/section-icon.html`, que recebe domínio e título e devolve o asset correspondente. Títulos não reconhecidos usam `info.svg` como fallback neutro.
+  - Títulos e conteúdos continuam independentes dos ícones; reorganizar ou inserir subseções não pode alterar sua representação semântica.
+  - `StayCard` mantém seus ícones diretamente associados aos campos fixos de preço e acomodação. `InfoSection` continua estritamente visual e apenas recebe o ícone resolvido pelo chamador.
+  - Chips de pratos/bebidas, indicadores e demais ícones funcionais fora de subseções não são afetados.
 
 ## 3.6 Consumo dos tokens semânticos nos componentes gerais
 
