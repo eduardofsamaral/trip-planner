@@ -12,11 +12,11 @@ permalink: /metodo/catalogo-de-componentes/
 
 > Este documento registra os contratos visuais específicos dos componentes e padrões do Planejador de Viagens. A arquitetura, os princípios de tokens, temas, acessibilidade e governança são definidos pela Skill de Sistema de Design. As regras de conteúdo e domínio permanecem nas Skills especializadas.
 
-## 6.9 Catálogo de componentes do Planejador de Viagens
+## 1. Inventário de componentes e padrões
 
 Este catálogo registra os contratos visuais próprios do projeto. É a referência para decisões de apresentação e evolução dos componentes, sem duplicar a implementação Liquid/HTML/SCSS/JavaScript nem substituir as Skills de domínio e a Skill Editorial.
 
-### 6.9.1 Como interpretar as fichas
+### 1.1 Como interpretar as fichas
 
 Cada ficha registra finalidade, contextos, estrutura e hierarquia, dados/elementos, tokens, estados/variações, responsividade, acessibilidade, relações e implementação de referência. Os nomes de tokens abaixo descrevem papéis semânticos; a nomenclatura técnica definitiva será consolidada na migração da Etapa 5.
 
@@ -27,7 +27,7 @@ Cada ficha registra finalidade, contextos, estrutura e hierarquia, dados/element
 
 A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida entre contrato e código atual, ela é explicitada para orientar a migração, não para legitimar a divergência.
 
-### 6.9.2 Conteúdo editorial
+### 1.2 Componentes de conteúdo editorial
 
 #### HighlightCard — atração
 - **Estado e referência:** implementado em `_includes/trip/experience-card.html`.
@@ -72,7 +72,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Relações:** compartilha apresentação com restaurante, não dados ou regras de domínio.
 - **Legado identificado:** a implementação ainda chama `indicator.html` com `variant="chip"`; migrar para o componente `Chip`, sem preservar essa variante como contrato.
 
-### 6.9.3 Componentes informativos
+### 1.3 Componentes informativos
 
 #### Indicator — informação estruturada de atração
 - **Estado e referência:** implementado em `_includes/trip/indicator.html`; o include ainda contém uma variante `chip` legada.
@@ -115,7 +115,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Responsividade/acessibilidade:** fatos em ordem lógica; links com rótulo descritivo; estado não depende apenas de cor.
 - **Relações:** pode conter `Alert`; não substitui a Skill de planejamento nem a fonte oficial.
 
-### 6.9.4 Estrutura, navegação e percurso
+### 1.4 Componentes estruturais, navegação e percurso
 
 #### SiteNavigation
 - **Estado e referência:** implementado em `_includes/header.html`.
@@ -209,7 +209,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Responsividade/acessibilidade:** ordem cronológica no DOM; não depender apenas da linha ou dos marcadores visuais.
 - **Relações:** complementa `CityChapter`, `TripBase` e `TripTransfer`.
 
-### 6.9.5 Padrões transversais
+### 1.5 Padrões transversais
 
 #### Alert
 - **Estado:** padrão documentado, aplicado por classes em componentes.
