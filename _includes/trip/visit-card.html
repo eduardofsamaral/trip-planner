@@ -3,7 +3,7 @@
   {%- assign title_key = "detail" | append: slot | append: "_title" -%}
   {%- if include[title_key] -%}{%- assign has_details = true -%}{%- endif -%}
 {%- endfor -%}
-<section class="visit-card" aria-label="Logística da visita">
+<section class="visit-card" id="{{ include.id | escape }}" aria-label="Logística da visita">
   {% include components/chapter-header.html
     variant="visit"
     id=include.id
