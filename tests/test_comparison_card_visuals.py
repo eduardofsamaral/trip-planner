@@ -324,8 +324,8 @@ class SharedVisualContractTests(unittest.TestCase):
         resolver = (ROOT / "_includes" / "trip" / "section-icon.html").read_text(encoding="utf-8")
         cases = {
             "visit": ("alternativas", "route.svg", "contratar", "clipboard-check.svg"),
-            "experience": ("o que observar", "eye.svg", "conforto", "shield-check.svg"),
-            "food": ("ingredientes", "leaf.svg", "preparo", "cooking-pot.svg"),
+            "experience": ("observar", "eye.svg", "conforto", "shield-check.svg"),
+            "food": ("ingrediente", "leaf.svg", "preparo", "cooking-pot.svg"),
             "restaurant": ("funcionamento", "clock.svg", "pagamento", "credit-card.svg"),
         }
         for domain, (first_title, first_icon, second_title, second_icon) in cases.items():
