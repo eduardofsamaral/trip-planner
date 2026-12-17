@@ -6,7 +6,7 @@ permalink: /metodo/sistema-de-design/
 
 # Skill — Sistema de Design
 
-**Versão:** 1.3  
+**Versão:** 1.4  
 **Projeto:** Planejador de Viagens  
 **Escopo:** governança da linguagem visual, tokens, temas, componentes visuais e validação da interface publicada.
 
@@ -124,8 +124,8 @@ Não codificar nomes de temas nos tokens semânticos. Não criar token cujo nome
 
 A tipografia deve ser definida por função e hierarquia, não por ajustes arbitrários em cada seletor.
 
-- `--atlas-font-display` representa Manrope para títulos editoriais e destaques definidos pela hierarquia vigente.
-- `--atlas-font-body` representa a família funcional sem serifa para corpo, interface e informação operacional.
+- Na implementação atual, `--atlas-font-display` representa Manrope para títulos editoriais e destaques, e `--atlas-font-body` representa a família funcional sem serifa para corpo, interface e informação operacional.
+- Os prefixos `--atlas-*` são nomes existentes da implementação, não a nomenclatura-alvo da arquitetura. A migração deverá mapear esses valores para tokens `--ds-*` conforme sua função, sem renomeação automática nem aliases redundantes.
 - Escalas de tamanho, pesos e entrelinhas devem ser centralizados quando houver intenção recorrente.
 - Tamanhos fluidos e dimensões tipográficas intrínsecas de um componente podem permanecer locais quando justificadas.
 - Não criar tokens para cada combinação isolada de peso e tamanho.
@@ -243,26 +243,29 @@ Antes de criar ou migrar um valor:
 
 Não tokenizar automaticamente todos os valores literais. Não substituir cores diferentes por um token genérico se isso reduzir contraste ou alterar o significado. Não transformar dimensões estruturais em tokens sem uma necessidade real de compartilhamento.
 
-## 10. Acessibilidade e interação
+## 10. Acessibilidade, estados e interação
 
+**Contraste e percepção**
 - Texto normal deve atender ao contraste WCAG AA (4,5:1); texto grande, 3:1.
 - Componentes gráficos e limites de controles necessários à compreensão devem atender aos critérios aplicáveis de contraste não textual.
 - Bordas decorativas não devem ser classificadas automaticamente como controles funcionais; avaliar sua função.
 - Prioridade, estado, preço, segurança e confirmação não podem depender exclusivamente de cor ou ícone.
 - Ícones decorativos acompanhados de texto devem ser ocultados das tecnologias assistivas; ícones informativos precisam de nome acessível.
-- Links, botões, disclosures e controles devem ser operáveis por teclado e ter foco visível.
-- O foco deve manter contraste e não ser cortado por contêineres.
-- Disclosures devem preservar semântica nativa e indicar claramente seu estado.
 - Respeitar `prefers-reduced-motion`.
-- Não reduzir texto, ocultar alertas ou cortar conteúdo para caber em telas estreitas.
 
-## 10.1 Estados e interação
+**Foco e operação**
+- Links, botões, disclosures e controles devem ser operáveis por teclado e ter foco visível.
+- O foco deve manter contraste e não ser cortado por contêineres, `overflow` ou camadas.
+- Áreas clicáveis devem ter dimensão e espaçamento suficientes para uso por toque.
+- Não usar hover como única forma de revelar informação ou ação.
+- Interações devem manter comportamento previsível com teclado, toque e leitor de tela.
+- Disclosures devem preservar semântica nativa e indicar claramente seu estado.
 
-Os estados de interface são distintos de prioridade editorial, estado do planejamento, evidência e alerta de domínio.
+**Estados de interface**
 
-Estados visuais a considerar conforme a função do controle:
+Os estados de interface são distintos de prioridade editorial, estado do planejamento, evidência e alerta de domínio. Considerar, conforme a função do controle:
 - padrão;
-- hover (somente como reforço em dispositivos que o suportem);
+- hover, somente como reforço em dispositivos que o suportem;
 - foco por teclado, claramente visível;
 - pressionado/ativo;
 - selecionado ou atual;
@@ -275,10 +278,7 @@ Regras:
 - O estado atual de navegação deve ser expresso semanticamente, por exemplo com `aria-current`, além da apresentação visual.
 - Controles desabilitados precisam comunicar a condição sem depender apenas de baixa opacidade.
 - Estados de carregamento e erro devem preservar contexto e oferecer mensagem compreensível; não substituir silenciosamente conteúdo por uma área vazia.
-- Foco não pode ser removido sem alternativa equivalente, nem ficar cortado por `overflow`, contêineres ou camadas.
-- Áreas clicáveis devem ter dimensão e espaçamento suficientes para uso por toque.
-- Não usar hover como única forma de revelar informação ou ação.
-- Interações devem manter comportamento previsível com teclado, toque e leitor de tela.
+- Não reduzir texto, ocultar alertas ou cortar conteúdo para acomodar estados ou telas estreitas.
 
 ## 11. Responsividade e composição
 
