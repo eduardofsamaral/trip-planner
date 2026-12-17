@@ -6,7 +6,7 @@ permalink: /metodo/padrao-visual/
 
 # Padrão Visual Compartilhado — Planejador de Viagens
 
-**Versão:** 2.5  
+**Versão:** 2.6  
 **Escopo:** princípios visuais transversais para Planejamento Inteligente de Viagens, Guia de Atrações por Cidade e Guia de Gastronomia Local, tanto em uso conjunto quanto isolado.
 
 > Este documento define critérios de qualidade visual e editorial que atravessam as diferentes entregas. Não define a arquitetura de publicação do site, não prescreve HTML/CSS/Liquid e não substitui as regras específicas das Skills de planejamento, atrações, gastronomia ou apresentação editorial.
@@ -73,6 +73,7 @@ As fichas devem facilitar a compreensão e a comparação sem transformar inform
 - Dar destaque ao nome e à informação mais útil para a decisão, sem fazer com que selos, ícones ou indicadores substituam texto.
 - Manter descrições e explicações em largura e extensão suficientes para leitura confortável.
 - Separar visualmente contexto, experiência, dados operacionais, custos, cuidados e fontes quando isso facilitar a consulta.
+- Quando diferentes fichas tiverem subseções com cabeçalho, ícone contextual, título e conteúdo próprio, podem compartilhar um mesmo contrato visual de subseção. Essa reutilização padroniza apenas a apresentação: não unifica campos, ordem, semântica, regras ou conteúdo dos domínios. Não transformar automaticamente descrições, indicadores, alertas ou metadados compactos em subseções.
 - Títulos de blocos informativos devem usar o token semântico de texto secundário (`--ds-semantic-color-text-secondary`); reservar a cor de destaque semântica para bordas, marcadores ou elementos cuja função seja realmente enfatizar um estado ou ação. Componentes devem consumir tokens semânticos centralizados, não declarar cores locais.
 - Não omitir qualificações, ressalvas, fontes ou detalhes relevantes para produzir uma ficha mais curta.
 - Não preencher lacunas com valores ou indicadores presumidos. Usar “A confirmar”, “Não encontrado” ou formulação equivalente, acompanhada de nota explicativa.
@@ -158,6 +159,7 @@ Antes de entregar um documento, resposta ou página, verificar:
 
 ---
 
+- **2.6 — 17/12/2026:** explicita que subseções informativas podem compartilhar um contrato visual entre diferentes fichas, preservando semântica e regras específicas de cada domínio.
 - **2.5 — 17/12/2026:** explicita a distinção entre contratos visuais compartilhados e componentes de domínio independentes.
 - **2.4 — 17/12/2026:** alinha a referência de cor tipográfica ao token semântico central e reforça que componentes consomem tokens, sem declarar valores visuais locais.\n- **2.0 — 15/12/2026:** reforçado o princípio de não redundância visual: selos e tags devem ter funções distintas e o mesmo status não deve ser repetido em diferentes posições do card.
 - **1.9 — 15/12/2026:** revisão de escopo para separar princípios visuais transversais das regras de apresentação web e das estruturas específicas de atrações e gastronomia. Removidas instruções de HTML/CSS, classes de componentes, marcadores de publicação e galeria de abertura como obrigações deste documento. Preservados os critérios de qualidade fotográfica, atribuição, acessibilidade, legibilidade, mapas e equilíbrio visual. Definida a precedência entre as Skills.
