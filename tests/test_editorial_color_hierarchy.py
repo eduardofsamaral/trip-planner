@@ -52,7 +52,7 @@ class EditorialColorHierarchyTests(unittest.TestCase):
         self.assertIn(
             ".food-card--dish .food-card__title { margin: 0; color: var(--ds-semantic-color-accent-strong); "
             "font-family: var(--ds-semantic-font-family-body); font-size: var(--ds-semantic-font-size-lg); "
-            "font-weight: 700; line-height: 1.3; }",
+            "font-weight: var(--ds-semantic-font-weight-bold); line-height: 1.3; }",
             SCSS,
         )
         self.assertIn(
