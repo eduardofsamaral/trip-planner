@@ -199,9 +199,6 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertNotRegex(SCSS, r"\.restaurant-card__fact(?:\s|[.#:\[])")
         self.assertNotIn("restaurant-card__fact-heading", SCSS)
 
-if __name__ == "__main__":
-    unittest.main()
-
     def test_restaurant_payment_subsection_has_contextual_icon(self):
         restaurant = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
         self.assertIn("credit-card.svg", restaurant)
@@ -222,3 +219,7 @@ if __name__ == "__main__":
         self.assertIn('stay-card__caution', STAY)
         self.assertNotIn('EntityCard', STAY)
         self.assertIn('.stay-card__facts { display: grid', SCSS)
+
+
+if __name__ == "__main__":
+    unittest.main()
