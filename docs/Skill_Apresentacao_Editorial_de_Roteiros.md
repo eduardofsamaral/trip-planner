@@ -1101,3 +1101,15 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 - A subseção Pagamento de restaurantes recebe o ícone `credit-card.svg`.
 
 - **5.52 — 17/12/2026:** formaliza a escolha semântica dos títulos internos de `InfoSection` conforme a hierarquia do componente chamador e alinha atrações, gastronomia, restaurantes e hospedagem ao mesmo contrato.
+
+## 3.6 Consumo dos tokens semânticos nos componentes gerais
+
+A Skill Editorial aplica os contratos do Catálogo de Componentes e os papéis semânticos definidos em Design Tokens; não cria escalas locais paralelas. Em hero, catálogo, fatos, mapa, timeline, transporte, capítulos, regiões, alertas, visto e preparação prática:
+
+- usar tokens semânticos existentes quando a intenção coincidir exatamente;
+- preservar medidas intrínsecas de composição, como grids, proporções de galeria, dimensões de mapa e breakpoints;
+- manter separados status operacional, prioridade editorial, fatos descritivos e severidade de alertas;
+- preservar hierarquia de headings e conteúdo decisório visível;
+- respeitar `prefers-reduced-motion` sem eliminar feedback ou estados.
+
+O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a composição editorial e não redefine variantes, tokens ou hierarquia.
