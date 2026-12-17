@@ -5,6 +5,8 @@
     var triggers = Array.prototype.slice.call(root.querySelectorAll("[data-tab-trigger]"));
     var panels = Array.prototype.slice.call(root.querySelectorAll("[data-tab-panel]"));
     if (!triggers.length || triggers.length !== panels.length) return;
+    var tabList = root.querySelector(".tabs__list");
+    if (tabList) tabList.hidden = false;
 
     var activeId = triggers[0].getAttribute("data-tab-trigger");
 
