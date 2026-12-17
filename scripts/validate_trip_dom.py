@@ -533,7 +533,7 @@ def validate(path):
     # comparações específicas aninhadas nos VisitCards.
     if len(transport_cards) != 12:
         raise ValueError(
-            "esperados onze cards de transporte no total "
+             "
             "(três locais + cinco transversais + quatro nos VisitCards); "
             f"encontrados {len(transport_cards)}"
         )
