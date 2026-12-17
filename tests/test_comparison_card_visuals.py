@@ -200,3 +200,17 @@ class ComparisonCardVisualTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+    def test_restaurant_payment_subsection_has_contextual_icon(self):
+        restaurant = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
+        self.assertIn("credit-card.svg", restaurant)
+        self.assertIn('include.detail4_title | escape', restaurant)
+        self.assertTrue((ROOT / "assets" / "icons" / "credit-card.svg").exists())
+
+    def test_stay_card_uses_restaurant_style_subsection_panels_without_domain_unification(self):
+        self.assertIn('class="stay-card__more"', STAY)
+        self.assertIn('summary>Preço, datas e acomodação</summary>', STAY)
+        self.assertIn('class="stay-card__fact-title"', STAY)
+        self.assertIn('class="stay-card__caution"', STAY)
+        self.assertNotIn('EntityCard', STAY)
+        self.assertIn('.stay-card__facts { display: grid', SCSS)
