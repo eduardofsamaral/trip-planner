@@ -1018,7 +1018,7 @@ pavilhões, colunatas, relevos e paisagem da ilha.
 %}
 
 
-#### Visitas desde Aswan
+#### Bate-voltas e excursões desde Aswan
 
 {% capture abu_transport %}
 <div class="transport-card" markdown="1">
@@ -1144,6 +1144,73 @@ Fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
 ##### Edfu e Kom Ombo
 
 São mais lógicos como paradas de passagem no deslocamento Aswan–Luxor ou em um cruzeiro pelo Nilo. Não os tratar como bate-voltas independentes desde Aswan ou Luxor sem redesenhar transporte e calendário; permanecem paradas opcionais, não incluídas automaticamente.
+
+{% capture edfu_komombo_transport %}
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚗</span><div><h5>Aswan → Kom Ombo → Edfu → Luxor</h5><span class="transport-card__subtitle">Comparação de transporte · transferência entre bases com paradas</span></div><span class="transport-card__status transport-card__status--review">Operação e paradas a confirmar</span></div>
+  <div class="transport-options" role="list" aria-label="Alternativas para visitar Kom Ombo e Edfu no deslocamento de Aswan a Luxor">
+    <article class="transport-option transport-option--preferred" role="listitem">
+      <div class="transport-option__top"><strong>Transfer privado com motorista e espera</strong><span class="transport-option__tag">Mais aderente à visita dos dois templos</span></div>
+      <div class="transport-option__duration">Estimativa de 7–9 h porta a porta</div>
+      <p>Permite sair de Aswan com bagagem, visitar Kom Ombo primeiro e Edfu depois e terminar na hospedagem em Luxor. A estimativa considera cerca de 3,5 h de estrada sem paradas, aproximadamente 2,5–3 h de visitas e margens para embarque, alimentação e controles. Contratar como serviço unidirecional, com bagagem protegida e espera incluída.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Excursão privada organizada com drop-off em Luxor</strong><span class="transport-option__tag">Alternativa estruturada</span></div>
+      <p>Alguns operadores oferecem o percurso como passeio com traslado final em Luxor. Confirmar que não é um tour circular com retorno a Aswan, que as duas entradas estão incluídas ou discriminadas e que a hospedagem em Luxor é o ponto final contratado.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Trem direto Aswan–Luxor</strong><span class="transport-option__tag">Melhor para deslocamento sem visitas</span></div>
+      <p>É a alternativa a priorizar se o objetivo for chegar a Luxor com menor esforço e sem paradas turísticas. Não permite visitar os templos como parte do trajeto; não planejar desembarques improvisados em Edfu ou Kom Ombo sem bilhetes, bagagem e transporte local previamente organizados.</p>
+    </article>
+    <article class="transport-option" role="listitem">
+      <div class="transport-option__top"><strong>Cruzeiro pelo Nilo</strong><span class="transport-option__tag">Experiência de vários dias · exige replanejamento</span></div>
+      <p>Inclui navegação e escalas em templos conforme o itinerário do barco. Os programas usuais ocupam várias noites e têm dias/horários fixos; não é substituição simples do transfer de 05/03. Só considerar trocando noites e revendo toda a sequência, sem presumir disponibilidade ou paradas garantidas.</p>
+    </article>
+  </div>
+  <p class="transport-card__note"><strong>Antes de contratar:</strong> confirmar por escrito a ordem Kom Ombo → Edfu, duração e tempo de espera em cada templo, bagagem no veículo, água/almoço, ingressos, guia, permissões/controles, ponto de desembarque em Luxor, preço total e cancelamento. Não aceitar roteiro que termine com retorno a Aswan.</p>
+</div>
+{% endcapture %}
+
+{% capture edfu_komombo_summary %}
+A transferência Aswan–Luxor pode ser transformada em um dia de patrimônio no caminho, visitando **Kom Ombo primeiro** e **Edfu depois**, sem regressar à cidade de origem. É uma alternativa opcional ao trem direto, não um bate-volta. A sequência preserva o sentido norte da viagem e termina na hospedagem em Luxor.
+{% endcapture %}
+
+{% capture edfu_komombo_details %}
+<p><strong>Kom Ombo:</strong> templo duplo dedicado a Sobek e Haroeris, junto ao Nilo; reservar aproximadamente 45–75 min para o conjunto e o Museu do Crocodilo, conforme interesse e acesso no dia. O ingresso oficial consultado indica EGP 450 por adulto estrangeiro e inclui o Museu do Crocodilo; confirmar escopo no checkout.</p>
+<p><strong>Edfu:</strong> Templo de Hórus, um dos conjuntos ptolomaicos mais bem preservados do Egito. Reservar cerca de 1–1,5 h para pátio, pilone, salas hipostilas e santuário, além do traslado local entre estacionamento/centro e entrada quando necessário.</p>
+<p><strong>Ingressos de referência:</strong> Edfu EGP 550 + Kom Ombo EGP 450 = <strong>EGP 1.000 por pessoa</strong> (EGP 2.000 para duas pessoas), sem transporte, guia ou serviços adicionais. Valores publicados nos portais oficiais consultados em 17/12/2026; reconfirmar no checkout antes da viagem.</p>
+<p><strong>Horários e ordem:</strong> Edfu tem divergência entre páginas oficiais: o portal de venda indica início às 07h e última entrada às 16h; a página do Ministério lista abertura às 06h em domingos e quartas e às 07h nos demais dias, com fechamento às 17h. Kom Ombo aparece com início às 07h e última entrada às 20h no portal de venda; tabela ministerial consultada informa fechamento às 21h. Planejar Edfu como a parada limitante e chegar com margem; confirmar os horários efetivos na semana da visita.</p>
+<p><strong>Cuidados:</strong> levar passaportes, água, proteção solar e calçado firme. A retirada de bagagem deve ser possível durante as visitas e o veículo deve permanecer disponível; confirmar procedimentos de checkpoint, autorização do operador e seguro. Não deixar bagagem desacompanhada nem depender de táxi espontâneo entre a estação/centro e os templos.</p>
+<p><strong>Impacto no calendário:</strong> o dia 05/03/2027 já é a mudança de base Aswan–Luxor. A visita conjunta não acrescenta noite nem altera a sequência, mas transforma o deslocamento em dia longo. Se a cotação, horários ou operação não forem confirmados, manter o trem/transfer direto e visitar os templos em outra viagem; não comprimir a chegada nem as visitas de Luxor.</p>
+{% endcapture %}
+
+{% include trip/visit-card.html
+  id="edfu-kom-ombo-transit"
+  eyebrow="Deslocamento entre bases"
+  badge="Paradas opcionais"
+  title="Edfu e Kom Ombo"
+  description="Dois templos no percurso entre Aswan e Luxor, sem retorno à base de origem."
+  route="Aswan → Kom Ombo → Edfu → Luxor"
+  stat1_label="Dinâmica logística"
+  stat1_icon="/assets/icons/route.svg"
+  stat1_value="Transfer unidirecional com duas paradas"
+  stat1_note="Bagagem segue no veículo; chegada final em Luxor"
+  stat2_label="Duração porta a porta"
+  stat2_icon="/assets/icons/timer.svg"
+  stat2_value="Cerca de 7–9 h"
+  stat2_note="Estimativa com visitas; sem paradas, estrada leva cerca de 3,5 h"
+  stat3_label="Origem"
+  stat3_icon="/assets/icons/map-pin.svg"
+  stat3_value="Aswan"
+  stat4_label="Modalidade de referência"
+  stat4_icon="/assets/icons/car.svg"
+  stat4_value="Transfer privado com motorista e espera"
+  stat4_note="Cotação e autorização operacional pendentes"
+  summary=edfu_komombo_summary
+  transport_content=edfu_komombo_transport
+  detail1_title="Percurso, duração e ingressos"
+  detail1_content=edfu_komombo_details
+%}
 
 #### Gastronomia
 
