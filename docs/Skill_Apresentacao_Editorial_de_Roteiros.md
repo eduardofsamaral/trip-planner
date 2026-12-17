@@ -334,7 +334,6 @@ Regras de aplicação:
 - Rótulos curtos que não introduzem conteúdo subordinado devem ser parágrafos ou elementos span com classe apropriada, não títulos HTML.
 - O nível do título de um componente reutilizável deve ser contextual e consistente. Quando o mesmo include for usado em diferentes profundidades, aceitar um parâmetro explícito de nível validado ou separar a composição em componentes semanticamente adequados; não fixar H5/H6 por conveniência.
 - Contratos visuais que apresentam cabeçalhos internos (como `InfoSection`) devem permitir texto visual sem heading (`p`) ou um heading semântico validado (`h2`–`h6`). A escolha depende da hierarquia real: um card H5 pode ter subseções H6; um card H6 deve usar rótulos neutros, sem criar outro H6. Não escolher a tag apenas pela aparência.
-- Contratos visuais que apresentam cabeçalhos internos (como `InfoSection`) devem permitir texto visual sem heading (`p`) ou um heading semântico validado (`h2`–`h6`). A escolha depende da hierarquia real: um card H5 pode ter subseções H6; um card H6 deve usar rótulos neutros, sem criar outro H6. Não escolher a tag apenas pela aparência.
 - CSS define escala, família tipográfica, peso, cor e espaçamento; HTML define a hierarquia.
 - Não aplicar caixa alta, serifas ou cor de destaque a todos os títulos de mesmo nível automaticamente. A função editorial e o contexto determinam o tratamento visual.
 - A hierarquia semântica deve ser validada no HTML/DOM gerado, não apenas pela aparência do Markdown ou pelo tamanho visual dos títulos.
@@ -1100,6 +1099,5 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 - `RestaurantCard` e `StayCard` permanecem componentes independentes; `EntityHeader` nomeia somente o padrão compartilhado de cabeçalho.
 - A hospedagem passa a organizar preço/datas e quarto/privacidade em painéis informativos alinhados à linguagem visual das subseções de restaurante, sem reutilizar campos ou regras gastronômicas. Condições e pendências decisórias continuam expostas.
 - A subseção Pagamento de restaurantes recebe o ícone `credit-card.svg`.
-
 
 - **5.52 — 17/12/2026:** formaliza a escolha semântica dos títulos internos de `InfoSection` conforme a hierarquia do componente chamador e alinha atrações, gastronomia, restaurantes e hospedagem ao mesmo contrato.
