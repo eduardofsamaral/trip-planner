@@ -41,6 +41,7 @@ permalink: /metodo/design-tokens/
 | `--ds-semantic-color-border-subtle` | `#e5e2d9` | Borda/divisor discreto |
 | `--ds-semantic-color-accent` | `#37685b` | Acento principal |
 | `--ds-semantic-color-accent-strong` | `#244b42` | Acento com maior contraste |
+| `--ds-primitive-color-map-optional-marker` | `#8a7651` | Primitivo usado pelo papel de marcador opcional no tema Atlas |
 | `--ds-semantic-color-surface-sand` | `#e9e1d1` | Superfície temática quente |
 | `--ds-semantic-radius-lg` | `18px` | Raio legado de cards |
 
