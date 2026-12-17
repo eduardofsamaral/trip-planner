@@ -52,8 +52,8 @@
           </div>
           {% assign restaurant_contact_title = include.contact_title | default: include.where_title | default: "Endereço e contato" %}
           {% assign restaurant_contact_content = include.contact_content | default: include.where_content %}
-          {% if restaurant_contact_content %}<div class="restaurant-card__contact" role="group" aria-label="{{ restaurant_contact_title | escape }}"><p class="restaurant-card__section-title"><img src="{{ '/assets/icons/phone.svg' | relative_url }}" alt="" aria-hidden="true"><strong>{{ restaurant_contact_title | escape }}</strong></p>{{ restaurant_contact_content | markdownify }}</div>{% endif %}
-          {% if include.sources_content %}<div class="restaurant-card__sources" role="group" aria-label="Fontes e canais"><p class="restaurant-card__section-title"><img src="{{ '/assets/icons/book-open.svg' | relative_url }}" alt="" aria-hidden="true"><strong>Fontes e canais</strong></p>{{ include.sources_content | markdownify }}</div>{% endif %}
+          {% if restaurant_contact_content %}{% capture restaurant_contact_html %}{{ restaurant_contact_content | markdownify }}{% endcapture %}{% include trip/info-section.html class="restaurant-card__contact" title_class="restaurant-card__section-title" content_class="restaurant-card__section-content" title=restaurant_contact_title title_tag=detail_title_tag icon="/assets/icons/phone.svg" content=restaurant_contact_html layout=include.contact_layout %}{% endif %}
+          {% if include.sources_content %}{% capture restaurant_sources_html %}{{ include.sources_content | markdownify }}{% endcapture %}{% include trip/info-section.html class="restaurant-card__sources" title_class="restaurant-card__section-title" content_class="restaurant-card__section-content" title="Fontes e canais" title_tag=detail_title_tag icon="/assets/icons/book-open.svg" content=restaurant_sources_html layout=include.sources_layout %}{% endif %}
         </div>
       </details>
     {% endif %}
