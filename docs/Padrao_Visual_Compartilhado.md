@@ -174,7 +174,7 @@ Antes de entregar um documento, resposta ou página, verificar:
 
 - Os títulos internos de `.practical-card` e `.practical-safety` usam `--atlas-font-body`, assim como os textos descritivos.
 - A hierarquia entre título e descrição é feita por tamanho, peso, cor e espaçamento, não pela alternância entre fonte serifada e sem serifa.
-- Reservar `--atlas-font-display` para títulos editoriais de capítulos e fichas cujo caráter editorial justifique essa distinção.
+- Reservar `--atlas-font-display` (Manrope, sem serifa) para títulos editoriais de capítulos e fichas cujo caráter editorial justifique essa distinção. A família de corpo/interface permanece definida por `--atlas-font-body`.
 
 
 ### 2.1 — 16/12/2026: chips compactos sem títulos visíveis
