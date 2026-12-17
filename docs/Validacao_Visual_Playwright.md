@@ -24,6 +24,7 @@ As larguras são viewports de teste, não a declaração dos breakpoints CSS do 
 Requisitos: Node.js LTS e npm.
 
 ```bash
+cd tools/visual-tests
 npm install
 npx playwright install chromium
 npm run test:visual
