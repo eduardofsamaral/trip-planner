@@ -333,6 +333,7 @@ Regras de aplicação:
 - O mapa, os indicadores e os demais blocos estruturais do layout devem respeitar a mesma árvore de títulos do conteúdo, sem criar níveis fictícios para elementos que não são seções.
 - Rótulos curtos que não introduzem conteúdo subordinado devem ser parágrafos ou elementos span com classe apropriada, não títulos HTML.
 - O nível do título de um componente reutilizável deve ser contextual e consistente. Quando o mesmo include for usado em diferentes profundidades, aceitar um parâmetro explícito de nível validado ou separar a composição em componentes semanticamente adequados; não fixar H5/H6 por conveniência.
+- Contratos visuais que apresentam cabeçalhos internos (como `InfoSection`) devem permitir texto visual sem heading (`p`) ou um heading semântico validado (`h2`–`h6`). A escolha depende da hierarquia real: um card H5 pode ter subseções H6; um card H6 deve usar rótulos neutros, sem criar outro H6. Não escolher a tag apenas pela aparência.
 - CSS define escala, família tipográfica, peso, cor e espaçamento; HTML define a hierarquia.
 - Não aplicar caixa alta, serifas ou cor de destaque a todos os títulos de mesmo nível automaticamente. A função editorial e o contexto determinam o tratamento visual.
 - A hierarquia semântica deve ser validada no HTML/DOM gerado, não apenas pela aparência do Markdown ou pelo tamanho visual dos títulos.
