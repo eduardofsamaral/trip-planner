@@ -86,9 +86,10 @@
             {% else %}{% assign detail_icon = "info.svg" %}
           {% endcase %}
           {% if include[title_key] and include[content_key] %}
+            {% assign experience_detail_title = include[title_key] %}
             {% capture experience_section_content %}{{ include[content_key] | markdownify }}{% endcapture %}
             {% assign experience_detail_icon = "/assets/icons/" | append: detail_icon %}
-            {% include trip/info-section.html class="experience-card__detail" title_class="experience-card__detail-title" content_class="experience-card__detail-content" title=include[title_key] title_tag=detail_title_tag icon=experience_detail_icon content=experience_section_content %}
+            {% include trip/info-section.html class="experience-card__detail" title_class="experience-card__detail-title" content_class="experience-card__detail-content" title=experience_detail_title title_tag=detail_title_tag icon=experience_detail_icon content=experience_section_content %}
           {% endif %}
         {% endfor %}
       </div>
