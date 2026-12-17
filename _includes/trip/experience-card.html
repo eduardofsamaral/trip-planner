@@ -1,5 +1,10 @@
 {%- assign priority_label = include.priority | default: "complementary" -%}
 {%- assign heading_level = include.heading_level | default: 5 -%}
+{%- assign detail_title_tag = "p" -%}
+{%- case heading_level -%}
+  {%- when 4 or "4" -%}{%- assign detail_title_tag = "h5" -%}
+  {%- when 5 or "5" -%}{%- assign detail_title_tag = "h6" -%}
+{%- endcase -%}
 {%- assign has_stats = false -%}
 {%- for slot in (1..5) -%}
   {%- assign value_key = "stat" | append: slot | append: "_value" -%}
@@ -81,13 +86,9 @@
             {% else %}{% assign detail_icon = "info.svg" %}
           {% endcase %}
           {% if include[title_key] and include[content_key] %}
-            {% if heading_level == 6 or heading_level == "6" %}<div class="experience-card__detail">
-              <p class="experience-card__detail-title"><img src="{{ '/assets/icons/' | append: detail_icon | relative_url }}" alt="" aria-hidden="true"><strong>{{ include[title_key] | escape }}</strong></p>
-              {{ include[content_key] | markdownify }}
-            </div>{% else %}<section class="experience-card__detail">
-              <h6 class="experience-card__detail-title"><img src="{{ '/assets/icons/' | append: detail_icon | relative_url }}" alt="" aria-hidden="true">{{ include[title_key] | escape }}</h6>
-              {{ include[content_key] | markdownify }}
-            </section>{% endif %}
+            {% capture experience_section_content %}{{ include[content_key] | markdownify }}{% endcapture %}
+            {% assign experience_detail_icon = "/assets/icons/" | append: detail_icon %}
+            {% include trip/info-section.html class="experience-card__detail" title_class="experience-card__detail-title" content_class="experience-card__detail-content" title=include[title_key] title_tag=detail_title_tag icon=experience_detail_icon content=experience_section_content %}
           {% endif %}
         {% endfor %}
       </div>
