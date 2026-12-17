@@ -18,6 +18,8 @@ jobs:
     name: Playwright responsivo
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      GIT_DEFAULT_HASH: sha256
     steps:
       - name: Obter código da branch da PR
         uses: actions/checkout@v4
