@@ -47,7 +47,7 @@ class TabsComponentContractTests(unittest.TestCase):
         self.assertIn('role", "tabpanel"', self.script)
         self.assertIn("hashchange", self.script)
         self.assertIn('a[href^="#"]', self.script)
-        self.assertNotRegex(self.trip, r'data-tab-panel="[^"]+"[^>]*\\shidden(?:\\s|>)')
+        self.assertNotRegex(self.trip, r'data-tab-panel="[^"]+"[^>]*\shidden(?:\\s|>)')
 
     def test_print_exposes_every_panel_and_script_is_loaded(self):
         self.assertIn("@media print", self.styles)
