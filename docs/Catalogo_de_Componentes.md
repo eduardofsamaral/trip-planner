@@ -72,13 +72,13 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Relações:** compartilha com `RestaurantCard` apenas o padrão `EntityHeader`; a estrutura de comparação, preço, acomodação, privacidade e condições é própria da hospedagem.
 - **Legado identificado:** a implementação ainda chama `indicator.html` com `variant="chip"`; migrar para o componente `Chip`, sem preservar essa variante como contrato.
 
-### 1.3 Componentes informativos
-
 #### EntityHeader — padrão compartilhado de cabeçalho
 - **Estado e referência:** padrão visual compartilhado entre `RestaurantCard` e `StayCard`; não implica um card universal nem exige extração para include independente.
 - **Finalidade/contexto:** manter consistentes a identificação e a entrada visual de estabelecimentos de domínios distintos.
 - **Estrutura:** imagem/fallback, nome, localização, canais pertinentes e metadados compactos (`Chip`) quando houver dados.
-- **Limites:** não compartilhar subseções, dados de domínio, estados, regras de pesquisa ou composição integral dos cards. Cada componente mantém seu include, contrato e estilos próprios.
+- **Limites:** não compartilhar subseções, dados de domínio, estados, regras de pesquisa ou composição integral dos cards.
+
+### 1.3 Componentes informativos
 
 #### Indicator — informação estruturada de atração
 - **Estado e referência:** implementado em `_includes/trip/indicator.html`; o include ainda contém uma variante `chip` legada.
