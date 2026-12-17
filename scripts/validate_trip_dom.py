@@ -12,7 +12,7 @@ EXPECTED = {
         "Gastronomia", "Bairros e hospedagem", "Transporte local",
     ],
     "aswan-title": [
-        "Perfil e logística", "Atrações", "Visitas desde Aswan",
+        "Perfil e logística", "Atrações", "Bate-voltas e excursões desde Aswan",
         "Gastronomia", "Bairros e hospedagem", "Transporte local",
     ],
     "luxor-title": [
@@ -371,12 +371,13 @@ def validate(path):
         node for node in descendants(content, "section")
         if has_class(node, "visit-card")
     ]
-    if len(visit_cards) != 3:
-        raise ValueError(f"esperados três VisitCards logísticos; encontrados {len(visit_cards)}")
+    if len(visit_cards) != 4:
+        raise ValueError(f"esperados quatro VisitCards logísticos; encontrados {len(visit_cards)}")
     expected_visits = {
         "abu-simbel-visit": ("Abu Simbel", "Cerca de 10 h", "Excursão rodoviária compartilhada"),
         "saqqara-memphis-visit": ("Saqqara e Mênfis", "Cerca de 7–9 h", "Motorista privado ou excursão organizada"),
         "dendera-abydos-visit": ("Dendera e opção de Abydos", "5–6 h", "Transfer privado ou excursão organizada"),
+        "edfu-kom-ombo-transit": ("Edfu e Kom Ombo", "Cerca de 7–9 h", "Transfer privado com motorista e espera"),
     }
     for visit in visit_cards:
         visit_id = visit.attrs.get("id")
@@ -528,12 +529,12 @@ def validate(path):
         node for node in descendants(content, "div")
         if has_class(node, "transport-card")
     ]
-    # Há três cards locais, cinco comparações de trechos entre bases e três
+    # Há três cards locais, cinco comparações de trechos entre bases e quatro
     # comparações específicas aninhadas nos VisitCards.
-    if len(transport_cards) != 11:
+    if len(transport_cards) != 12:
         raise ValueError(
-            "esperados onze cards de transporte no total "
-            "(três locais + cinco transversais + três nos VisitCards); "
+            "esperados doze cards de transporte no total "
+            "(três locais + cinco transversais + quatro nos VisitCards); "
             f"encontrados {len(transport_cards)}"
         )
     local_transport_titles = {"Cairo e Gizé", "Aswan", "Luxor"}
