@@ -52,7 +52,10 @@
   {% endif %}
 
   {% if has_stats %}
-    {% assign stat_order = "Dinâmica logística|Duração porta a porta|Origem|Modalidade de referência|Duração estimada|Funcionamento|Quando visitar|Ingresso|Ingresso/custo|Esforço físico" | split: "|" %}
+    {% assign stat_order = "Duração estimada|Funcionamento|Quando visitar|Ingresso|Ingresso/custo|Esforço físico" | split: "|" %}
+    {% if include.visit_mode %}
+      {% assign stat_order = "Dinâmica logística|Duração porta a porta|Origem|Modalidade de referência|Duração estimada|Funcionamento|Quando visitar|Ingresso|Ingresso/custo|Esforço físico" | split: "|" %}
+    {% endif %}
     <div class="experience-card__stats" aria-label="Resumo da visita">
       {% for wanted_label in stat_order %}
         {% for slot in (1..5) %}
