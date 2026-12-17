@@ -51,16 +51,16 @@
       <div class="stay-card__more-content">
         <div class="stay-card__facts" aria-label="Informações práticas da hospedagem">
           {%- if stay.price -%}
-            <div class="stay-card__fact">
-              <p class="stay-card__fact-title"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><strong>Preço e datas</strong></p>
-              <div class="stay-card__fact-content">{{ stay.price | escape | newline_to_br }}</div>
-            </div>
+            <dl class="stay-card__fact">
+              <dt><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true">Preço e datas</dt>
+              <dd>{{ stay.price | escape | newline_to_br }}</dd>
+            </dl>
           {%- endif -%}
           {%- if stay.privacy -%}
-            <div class="stay-card__fact">
-              <p class="stay-card__fact-title"><img src="{{ '/assets/icons/bed.svg' | relative_url }}" alt="" aria-hidden="true"><strong>Quarto e privacidade</strong></p>
-              <div class="stay-card__fact-content">{{ stay.privacy | escape | newline_to_br }}</div>
-            </div>
+            <dl class="stay-card__fact">
+              <dt><img src="{{ '/assets/icons/bed.svg' | relative_url }}" alt="" aria-hidden="true">Quarto e privacidade</dt>
+              <dd>{{ stay.privacy | escape | newline_to_br }}</dd>
+            </dl>
           {%- endif -%}
         </div>
       </div>
