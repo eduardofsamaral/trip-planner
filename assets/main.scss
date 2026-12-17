@@ -1169,7 +1169,7 @@ img { border-radius: 12px; }
   text-transform: none;
 }
 .trip-content > h4 + p,
-.trip-content > .trip-city-section > h4,
+.trip-content > .trip-city-section > h4 + p,
 .trip-content > .trip-city-navigation > .trip-city-section > h4 + p { margin-top: 0; }
 .trip-content > h5,
 .trip-content > .trip-city-section > h5,
@@ -1186,10 +1186,10 @@ img { border-radius: 12px; }
 @media (max-width: 640px) {
   .trip-content > h4,
   .trip-content > .trip-city-section > h4,
-.trip-content > .trip-city-navigation > .trip-city-section > h4 { margin-top: 1.9rem; font-size: 1.4rem; }
+  .trip-content > .trip-city-navigation > .trip-city-section > h4 { margin-top: 1.9rem; font-size: 1.4rem; }
   .trip-content > h5,
   .trip-content > .trip-city-section > h5,
-.trip-content > .trip-city-navigation > .trip-city-section > h5 { margin-top: 1.35rem; font-size: 1.08rem; }
+  .trip-content > .trip-city-navigation > .trip-city-section > h5 { margin-top: 1.35rem; font-size: 1.08rem; }
 }
 
 /* Accommodation comparison cards — Cycle 3 */
@@ -1634,15 +1634,13 @@ img { border-radius: 12px; }
 }
 .trip-page--egypt .trip-content > h4,
 .trip-page--egypt .trip-content > .trip-city-section > h4,
-.trip-page--egypt .trip-content > .trip-city-navigation > .trip-city-section > h4,
-.trip-content > .trip-city-navigation > .trip-city-section > h4 {
+.trip-page--egypt .trip-page--egypt .trip-content > .trip-city-navigation > .trip-city-section > h4 {
   font-size: var(--ds-semantic-font-size-heading-section);
   line-height: var(--ds-semantic-line-height-tight);
 }
 .trip-page--egypt .trip-content > h5,
 .trip-page--egypt .trip-content > .trip-city-section > h5,
-.trip-page--egypt .trip-content > .trip-city-navigation > .trip-city-section > h5,
-.trip-content > .trip-city-navigation > .trip-city-section > h5 {
+.trip-page--egypt .trip-page--egypt .trip-content > .trip-city-navigation > .trip-city-section > h5 {
   font-size: var(--ds-semantic-font-size-heading-subsection);
   line-height: var(--ds-semantic-line-height-tight);
 }
@@ -1666,8 +1664,7 @@ img { border-radius: 12px; }
 @media (max-width: 640px) {
   .trip-page--egypt .trip-content > h4,
   .trip-page--egypt .trip-content > .trip-city-section > h4,
-.trip-page--egypt .trip-content > .trip-city-navigation > .trip-city-section > h4,
-.trip-content > .trip-city-navigation > .trip-city-section > h4 {
+.trip-page--egypt .trip-page--egypt .trip-content > .trip-city-navigation > .trip-city-section > h4 {
     font-size: 1.4rem;
   }
   .trip-page--egypt .trip-city-chapter h3 {
