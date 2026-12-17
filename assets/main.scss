@@ -2038,10 +2038,9 @@ img { border-radius: 12px; }
 
 /* Visit chapter header: identidade compartilhada com CityChapter, em escala secundária. */
 .trip-visit-chapter {
-  margin: var(--ds-semantic-space-xl) 0 var(--ds-semantic-space-md);
-  padding: var(--ds-semantic-space-md) var(--ds-semantic-space-lg);
-  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-neutral);
-  border-radius: var(--ds-semantic-radius-md);
+  margin: calc(-1 * var(--ds-semantic-border-width)) calc(-1 * var(--ds-semantic-border-width)) 0;
+  padding: var(--ds-semantic-space-lg);
+  border-radius: var(--ds-semantic-radius-md) var(--ds-semantic-radius-md) 0 0;
   color: var(--ds-semantic-color-text-primary);
   background: var(--ds-semantic-color-surface-sand);
 }
@@ -2054,15 +2053,17 @@ img { border-radius: 12px; }
 .trip-visit-chapter__copy > p { margin: var(--ds-semantic-space-2xs) 0 0; color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-sm); line-height: var(--ds-semantic-line-height-compact); }
 .trip-visit-chapter__route { display: inline-flex; align-items: center; gap: var(--ds-semantic-space-xs); max-width: 100%; margin: var(--ds-semantic-space-sm) 0 0; padding: var(--ds-semantic-space-xs) var(--ds-semantic-space-sm); border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-neutral); border-radius: var(--ds-semantic-radius-sm); color: var(--ds-semantic-color-text-primary); background: var(--ds-semantic-color-surface-card); font-size: var(--ds-semantic-font-size-xs); line-height: var(--ds-semantic-line-height-compact); }
 .trip-visit-chapter__route img { display: block; width: 15px; height: 15px; margin: 0; border-radius: 0; }
-.visit-card { margin: var(--ds-semantic-space-md) 0 var(--ds-semantic-space-xl); padding: var(--ds-semantic-space-md); border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-md); background: var(--ds-semantic-color-surface-card); }
-.visit-card__stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr)); gap: var(--ds-semantic-space-sm); }
-.visit-card__summary { margin-top: var(--ds-semantic-space-md); }
-.visit-card__disclosure { margin-top: var(--ds-semantic-space-md); padding-top: var(--ds-semantic-space-sm); border-top: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle); }
+.visit-card { margin: var(--ds-semantic-space-md) 0 var(--ds-semantic-space-xl); padding: 0; overflow: hidden; border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-md); background: var(--ds-semantic-color-surface-card); }
+.visit-card__stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr)); gap: var(--ds-semantic-space-sm); padding: var(--ds-semantic-space-md) var(--ds-semantic-space-lg) 0; }
+.visit-card__summary { margin: var(--ds-semantic-space-md) var(--ds-semantic-space-lg) 0; }
+.visit-card__disclosure { margin: var(--ds-semantic-space-md) var(--ds-semantic-space-lg) var(--ds-semantic-space-lg); padding-top: var(--ds-semantic-space-sm); border-top: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle); }
 .visit-card__disclosure-summary { cursor: pointer; color: var(--ds-semantic-color-text-primary); font-weight: var(--ds-semantic-font-weight-semibold); }
 .visit-card__details { display: grid; gap: var(--ds-semantic-space-sm); padding-top: var(--ds-semantic-space-sm); }
 @media (max-width: 600px) {
-  .trip-visit-chapter { margin: var(--ds-semantic-space-lg) 0 var(--ds-semantic-space-md); padding: var(--ds-semantic-space-md); }
+  .trip-visit-chapter { padding: var(--ds-semantic-space-md); }
   .trip-visit-chapter h5 { font-size: var(--ds-semantic-font-size-heading-card); }
-  .visit-card { padding: var(--ds-semantic-space-sm); }
+  .visit-card__stats { padding-right: var(--ds-semantic-space-md); padding-left: var(--ds-semantic-space-md); }
+  .visit-card__summary { margin-right: var(--ds-semantic-space-md); margin-left: var(--ds-semantic-space-md); }
+  .visit-card__disclosure { margin-right: var(--ds-semantic-space-md); margin-left: var(--ds-semantic-space-md); }
   .visit-card__stats { grid-template-columns: 1fr; }
 }
