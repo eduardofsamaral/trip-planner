@@ -202,23 +202,55 @@ class ComparisonCardVisualTests(unittest.TestCase):
     def test_restaurant_payment_subsection_has_contextual_icon(self):
         restaurant = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
         self.assertIn("credit-card.svg", restaurant)
-        self.assertIn('include.detail4_title | escape', restaurant)
+        self.assertIn('title=include.detail4_title', restaurant)
         self.assertTrue((ROOT / "assets" / "icons" / "credit-card.svg").exists())
 
     def test_stay_card_uses_restaurant_style_subsection_panels_without_domain_unification(self):
         self.assertIn('class="stay-card__more"', STAY)
         self.assertIn('summary>Preço, datas e acomodação</summary>', STAY)
-        self.assertIn('class="stay-card__fact-title"', STAY)
-        self.assertIn('<div class="stay-card__fact">', STAY)
-        self.assertIn('class="stay-card__fact-title"', STAY)
-        self.assertIn('class="stay-card__fact-content"', STAY)
+        self.assertIn('title_class="stay-card__fact-title"', STAY)
+        self.assertIn('class="stay-card__fact"', STAY)
+        self.assertIn('content_class="stay-card__fact-content"', STAY)
+        self.assertEqual(STAY.count("include trip/info-section.html"), 2)
         self.assertNotIn('<dl class="stay-card__fact">', STAY)
         self.assertNotIn('<dt>', STAY)
         self.assertNotIn('<dd>', STAY)
         self.assertNotIn('<section class="stay-card__fact">', STAY)
         self.assertIn('stay-card__caution', STAY)
-        self.assertNotIn('EntityCard', STAY)
+        self.assertIn('class="entity-card stay-card stay-card--{{ priority | escape }}"', STAY)
         self.assertIn('.stay-card__facts { display: grid', SCSS)
+
+
+class SharedVisualContractTests(unittest.TestCase):
+    def test_entity_card_is_the_shared_outer_visual_contract(self):
+        restaurant = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
+        self.assertIn('class="entity-card restaurant-card restaurant-card--compact"', restaurant)
+        self.assertIn('class="entity-card stay-card stay-card--{{ priority | escape }}"', STAY)
+        self.assertRegex(SCSS, r"\.entity-card\s*\{[^}]*border:[^}]*border-radius:[^}]*background:")
+        self.assertNotRegex(SCSS, r"\.restaurant-card--compact\s*\{[^}]*border:")
+        self.assertNotRegex(SCSS, r"\.stay-card\s*\{[^}]*border:")
+
+    def test_info_section_is_shared_without_sharing_domain_content(self):
+        info = (ROOT / "_includes" / "trip" / "info-section.html").read_text(encoding="utf-8")
+        restaurant = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
+        self.assertIn('class="info-section {{ info_class | escape }}"', info)
+        self.assertIn("info-section__title", info)
+        self.assertIn("info-section__content", info)
+        self.assertEqual(restaurant.count("include trip/info-section.html"), 4)
+        self.assertEqual(STAY.count("include trip/info-section.html"), 2)
+        self.assertIn('title="Preço e datas"', STAY)
+        self.assertIn('title="Quarto e privacidade"', STAY)
+        self.assertIn('include.detail4_title', restaurant)
+        self.assertIn("credit-card.svg", restaurant)
+        self.assertIn(".info-section {", SCSS)
+        self.assertIn(".info-section__title", SCSS)
+        self.assertIn(".info-section__content", SCSS)
+
+    def test_stay_info_section_keeps_neutral_div_contract(self):
+        self.assertNotIn('<dl class="stay-card__fact">', STAY)
+        self.assertNotIn("<dt>", STAY)
+        self.assertNotIn("<dd>", STAY)
+        self.assertNotIn('<section class="stay-card__fact">', STAY)
 
 
 if __name__ == "__main__":

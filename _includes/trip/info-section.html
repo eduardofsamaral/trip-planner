@@ -1,0 +1,10 @@
+{%- assign info_class = include.class | default: "" -%}
+{%- assign info_title_class = include.title_class | default: "" -%}
+{%- assign info_content_class = include.content_class | default: "" -%}
+<div class="info-section {{ info_class | escape }}">
+  <p class="info-section__title {{ info_title_class | escape }}">
+    {%- if include.icon -%}<img src="{{ include.icon | relative_url }}" alt="" aria-hidden="true">{%- endif -%}
+    <strong>{{ include.title | escape }}</strong>
+  </p>
+  <div class="info-section__content {{ info_content_class | escape }}">{{ include.content }}</div>
+</div>

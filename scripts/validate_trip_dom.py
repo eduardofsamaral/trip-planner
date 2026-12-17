@@ -348,6 +348,28 @@ def validate(path):
             raise ValueError("region-card: esperado exatamente um título H6")
 
 
+    # Contratos visuais compartilhados devem estar presentes sem substituir os componentes de domínio.
+    entity_cards = [
+        node for node in descendants(content, "article")
+        if has_class(node, "restaurant-card") or has_class(node, "stay-card")
+    ]
+    total_info_sections = 0
+    for card in entity_cards:
+        if not has_class(card, "entity-card"):
+            raise ValueError("RestaurantCard/StayCard: moldura visual entity-card ausente")
+        info_sections = [node for node in descendants(card, "div") if has_class(node, "info-section")]
+        total_info_sections += len(info_sections)
+        for section in info_sections:
+            titles = [node for node in descendants(section, "p") if has_class(node, "info-section__title")]
+            contents = [node for node in descendants(section, "div") if has_class(node, "info-section__content")]
+            if len(titles) != 1 or len(contents) != 1:
+                raise ValueError("InfoSection: esperado exatamente um título e um conteúdo")
+            if not descendants(titles[0], "strong"):
+                raise ValueError("InfoSection: título deve conter texto em strong")
+
+    if not entity_cards or total_info_sections == 0:
+        raise ValueError("EntityCard/InfoSection: contratos visuais não encontrados no roteiro")
+
     # Cards de hospedagem são comparativos e devem expor um único título H5,
     # imagem própria ou fallback e links externos com proteção de nova aba.
     stay_cards = [

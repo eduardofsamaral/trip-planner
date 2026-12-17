@@ -10,7 +10,7 @@
 {%- assign stay_price_value = stay.price_indicator | default: "Sem total confirmado" -%}
 {%- assign stay_location_value = stay.location_indicator | default: stay.area | default: "Endereço a confirmar" -%}
 {%- assign stay_room_value = stay.room_indicator | default: "Categoria a confirmar" -%}
-<article class="stay-card stay-card--{{ priority | escape }}">
+<article class="entity-card stay-card stay-card--{{ priority | escape }}">
   <div class="stay-card__top">
     <figure class="stay-card__photo{% unless stay.image %} stay-card__photo--fallback{% endunless %}">
       {%- if stay.image -%}
@@ -51,16 +51,12 @@
       <div class="stay-card__more-content">
         <div class="stay-card__facts" aria-label="Informações práticas da hospedagem">
           {%- if stay.price -%}
-            <div class="stay-card__fact">
-              <p class="stay-card__fact-title"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><strong>Preço e datas</strong></p>
-              <div class="stay-card__fact-content">{{ stay.price | escape | newline_to_br }}</div>
-            </div>
+            {% capture stay_price_content %}{{ stay.price | escape | newline_to_br }}{% endcapture %}
+            {% include trip/info-section.html class="stay-card__fact" title_class="stay-card__fact-title" content_class="stay-card__fact-content" title="Preço e datas" icon="/assets/icons/price-tag.svg" content=stay_price_content %}
           {%- endif -%}
           {%- if stay.privacy -%}
-            <div class="stay-card__fact">
-              <p class="stay-card__fact-title"><img src="{{ '/assets/icons/bed.svg' | relative_url }}" alt="" aria-hidden="true"><strong>Quarto e privacidade</strong></p>
-              <div class="stay-card__fact-content">{{ stay.privacy | escape | newline_to_br }}</div>
-            </div>
+            {% capture stay_privacy_content %}{{ stay.privacy | escape | newline_to_br }}{% endcapture %}
+            {% include trip/info-section.html class="stay-card__fact" title_class="stay-card__fact-title" content_class="stay-card__fact-content" title="Quarto e privacidade" icon="/assets/icons/bed.svg" content=stay_privacy_content %}
           {%- endif -%}
         </div>
       </div>
