@@ -225,7 +225,7 @@ days:
     base: "Luxor"
     kind: "Deslocamento entre bases"
     title: "Aswan → Luxor"
-    summary: "Trem diurno ou transfer organizado. Não programar atração com horário rígido na chegada. Edfu e Kom Ombo somente como paradas de passagem contratadas previamente."
+    summary: "Trem diurno direto ou transfer rodoviário organizado. A alternativa opcional de transfer com paradas segue Aswan → Kom Ombo → Edfu → Luxor, com chegada à hospedagem em Luxor; não programar atração com horário rígido na chegada."
     transport: "Trem ou transfer"
     transport_icon: "🚆"
     overnight: "Luxor"
@@ -1182,6 +1182,7 @@ A transferência Aswan–Luxor pode ser transformada em um dia de patrimônio no
 <p><strong>Horários e ordem:</strong> Edfu tem divergência entre páginas oficiais: o portal de venda indica início às 07h e última entrada às 16h; a página do Ministério lista abertura às 06h em domingos e quartas e às 07h nos demais dias, com fechamento às 17h. Kom Ombo aparece com início às 07h e última entrada às 20h no portal de venda; tabela ministerial consultada informa fechamento às 21h. Planejar Edfu como a parada limitante e chegar com margem; confirmar os horários efetivos na semana da visita.</p>
 <p><strong>Cuidados:</strong> levar passaportes, água, proteção solar e calçado firme. A retirada de bagagem deve ser possível durante as visitas e o veículo deve permanecer disponível; confirmar procedimentos de checkpoint, autorização do operador e seguro. Não deixar bagagem desacompanhada nem depender de táxi espontâneo entre a estação/centro e os templos.</p>
 <p><strong>Impacto no calendário:</strong> o dia 05/03/2027 já é a mudança de base Aswan–Luxor. A visita conjunta não acrescenta noite nem altera a sequência, mas transforma o deslocamento em dia longo. Se a cotação, horários ou operação não forem confirmados, manter o trem/transfer direto e visitar os templos em outra viagem; não comprimir a chegada nem as visitas de Luxor.</p>
+<p><strong>Fontes e reconfirmação:</strong> <a href="https://egymonuments.gov.eg/en/monuments/temple-of-edfu/">Ministério — Templo de Edfu</a> · <a href="https://egymonuments.com/details/Edfu">Portal oficial de ingressos — Edfu</a> · <a href="https://egymonuments.com/en/locations/details/KomOmboTemple">Portal oficial de ingressos — Kom Ombo</a> · <a href="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf">Tabela ministerial de ingressos e horários (PDF)</a> · <a href="https://www.haqqitours.com/en/egypt/aswan/tours/private-edfu-and-kom-ombo-day-trip-with-transfer-to-luxor-from-aswan/">Exemplo de operador para transferência com paradas e drop-off em Luxor</a>. Consulta: 17/12/2026. Tarifas, horários, operação e autorizações devem ser reconfirmados antes da contratação.</p>
 {% endcapture %}
 
 {% include trip/visit-card.html
