@@ -235,10 +235,10 @@ class SharedVisualContractTests(unittest.TestCase):
     def test_info_section_is_shared_without_sharing_domain_content(self):
         info = (ROOT / "_includes" / "trip" / "info-section.html").read_text(encoding="utf-8")
         restaurant = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
-        self.assertIn('class="info-section {{ info_class | escape }}"', info)
+        self.assertIn('class="info-section {{ info_layout_class }} {{ info_class | escape }}"', info)
         self.assertIn("info-section__title", info)
         self.assertIn("info-section__content", info)
-        self.assertEqual(restaurant.count("include trip/info-section.html"), 4)
+        self.assertEqual(restaurant.count("include trip/info-section.html"), 6)
         self.assertEqual(STAY.count("include trip/info-section.html"), 2)
         self.assertIn('title="Preço e datas"', STAY)
         self.assertIn('title="Quarto e privacidade"', STAY)
