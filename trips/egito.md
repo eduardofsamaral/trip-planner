@@ -983,7 +983,11 @@ Abu Simbel fica a aproximadamente **280–300 km de Aswan**. O percurso rodoviá
 <p><strong>Impacto no calendário:</strong> a excursão compartilhada permanece como referência de planejamento, ainda sujeita à confirmação do operador. O dia seguinte em Aswan continua reservado para recuperação e margem. Não combinar Abu Simbel, outro deslocamento longo e voo internacional no mesmo dia.</p>
 {% endcapture %}
 {% include trip/visit-card.html
-  title="Bate-volta a Abu Simbel"
+  id="abu-simbel-visit"
+  eyebrow="Bate-volta 01"
+  badge="Dia inteiro"
+  title="Abu Simbel"
+  description="Templos de Ramsés II e Nefertari, a partir de Aswan."
   route="Aswan → Abu Simbel → Aswan"
   stat1_label="Dinâmica logística"
   stat1_icon="/assets/icons/route.svg"
