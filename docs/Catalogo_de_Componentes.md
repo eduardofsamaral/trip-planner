@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 1.4  
+**Versão:** 1.5  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -46,7 +46,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Tokens:** tipografia de destaque, superfície de card, texto, borda, raio, espaçamento, prioridade, foco e mídia.
 - **Estados/interação:** prioridade editorial não representa confirmação, disponibilidade ou evidência. Disclosure apenas para conteúdo complementar.
 - **Responsividade/acessibilidade:** preservar ordem de leitura, proporção/legibilidade da mídia, heading hierárquico e controles expansíveis acessíveis por teclado.
-- **Relações:** usa `Indicator`; pode conter `Disclosure`; não deve usar `Chip` para substituir informação estruturada.
+- **Relações:** usa `Indicator`; pode conter `Disclosure`; pode compor `InfoSection` quando houver blocos informativos com cabeçalho, ícone contextual e conteúdo próprio. `InfoSection` não substitui os indicadores estruturados nem deve fragmentar a descrição principal; não deve usar `Chip` para substituir informação estruturada.
 - **Observação de migração:** manter a ordem editorial e a distinção entre prioridade, estado operacional e alerta.
 
 #### CardListItem — item editorial de comida ou bebida
@@ -57,8 +57,8 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Tokens:** tipografia de conteúdo, superfície, borda, raio, espaçamento, `Chip`, alerta, mídia e foco.
 - **Estados/interação:** conteúdo complementar pode usar disclosure; alergênicos, restrições e riscos alimentares devem ficar diretamente visíveis no fluxo principal.
 - **Responsividade/acessibilidade:** imagem e texto devem reorganizar-se sem perda de conteúdo; fallback deve preservar proporção; chips precisam de nome compreensível e quebra de linha.
-- **Relações:** usa `Chip`, `Alert` e, quando necessário, `Disclosure`.
-- **Legado identificado:** a implementação consultada coloca `caution` dentro de `details`; isso contraria o contrato e deve ser corrigido na migração de componentes, com teste estrutural de regressão.
+- **Relações:** usa `Chip`, `Alert` e, quando necessário, `Disclosure`; pode compor `InfoSection` para agrupar informações complementares que tenham título, ícone contextual e conteúdo próprio, sem converter metadados compactos ou alertas em subseções.
+- **Legado identificado: a implementação consultada coloca `caution` dentro de `details`; isso contraria o contrato e deve ser corrigido na migração de componentes, com teste estrutural de regressão.
 
 #### RestaurantCard — restaurante
 - **Natureza:** componente de domínio.
@@ -273,15 +273,17 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 
 #### InfoSection — subseção informativa
 - **Natureza:** componente visual.
-- **Estado e referência:** implementado em `_includes/trip/info-section.html`, utilizado pelas subseções de `RestaurantCard` e pelos painéis factuais de `StayCard`.
+- **Estado e referência:** implementado em `_includes/trip/info-section.html`, utilizado pelas subseções de `RestaurantCard` e pelos painéis factuais de `StayCard`. `HighlightCard` e `CardListItem` também estão autorizados a compô-lo quando a estrutura do conteúdo justificar; essa possibilidade está documentada, mas não significa que a migração desses dois cards já tenha sido implementada.
 - **Finalidade/contexto:** padronizar a apresentação de uma subseção com cabeçalho, ícone contextual, título e conteúdo.
-- **Limites:** controla apresentação, não define nomes, quantidade, ordem, dados ou regras das subseções de cada domínio. Restaurante e hospedagem podem compor `InfoSection` sem compartilhar campos ou lógica.
+- **Limites:** controla apresentação, não define nomes, quantidade, ordem, dados ou regras das subseções de cada domínio. `RestaurantCard`, `StayCard`, `HighlightCard` e `CardListItem` podem compor `InfoSection` sem compartilhar campos, semântica ou lógica. Seu uso é adequado para blocos informativos com conteúdo próprio; não deve envolver automaticamente todo campo, indicador, descrição, alerta ou metadado compacto.
 
 **Nomenclatura e composição:** `CardListItem` identifica o contrato do item individual; `CardList` identifica o padrão de contêiner/coleção. A relação é conceitual e de composição, não uma dependência de includes com nomes correspondentes. O include atual `food-card.html` permanece com nome orientado ao domínio. Uma eventual renomeação de arquivo ou extração de componente genérico exigirá decisão e migração próprias; não está implícita nesta nomenclatura.
 
 **Regra de manutenção do catálogo:** mudanças em estrutura, hierarquia, tokens, estados ou responsividade de um componente devem atualizar esta ficha e a implementação correspondente na mesma alteração. As Skills de domínio podem detalhar campos e regras de conteúdo, mas não redefinir contratos visuais aqui estabelecidos. A Skill Editorial pode explicar composição e uso em páginas, mas não criar uma segunda versão desses contratos.
 
 ## Histórico
+
+- **1.5 — 17/12/2026:** amplia o escopo de composição de `InfoSection` para `HighlightCard` e `CardListItem` quando houver subseções informativas reais; distingue possibilidade documentada de migração implementada.
 
 - **1.2 — 17/12/2026:** esclarece que `CardListItem` é o contrato conceitual do item e `CardList` um padrão de composição, sem pressupor includes correspondentes ou extração de componente.
 - **1.1 — 17/12/2026:** renomeia `ListItemCard` (denominação anterior, substituída) para `CardListItem`, alinhando o nome do item à convenção `CardList` sem alterar o include de implementação.
