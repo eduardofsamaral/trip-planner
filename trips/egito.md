@@ -1145,6 +1145,8 @@ Fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
 
 São mais lógicos como paradas de passagem no deslocamento Aswan–Luxor ou em um cruzeiro pelo Nilo. Não os tratar como bate-voltas independentes desde Aswan ou Luxor sem redesenhar transporte e calendário; permanecem paradas opcionais, não incluídas automaticamente.
 
+##### Paradas opcionais no deslocamento entre bases
+
 {% capture edfu_komombo_transport %}
 <div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚗</span><div><h5>Aswan → Kom Ombo → Edfu → Luxor</h5><span class="transport-card__subtitle">Comparação de transporte · transferência entre bases com paradas</span></div><span class="transport-card__status transport-card__status--review">Operação e paradas a confirmar</span></div>
