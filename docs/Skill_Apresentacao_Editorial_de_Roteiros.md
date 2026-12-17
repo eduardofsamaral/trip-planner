@@ -174,7 +174,7 @@ Não exibir o identificador numérico da viagem como parte do título ou da aber
 
 - O título visível deve identificar o destino de forma direta, sem prefixos como “Viagem 5”. Quando o destino for suficiente, usar apenas seu nome como título principal (por exemplo, “Egito”).
 - O subtítulo deve aparecer em linha própria e complementar o título com uma frase curta que comunique o eixo/experiência da viagem (por exemplo, “Entre as pirâmides e o Vale do Nilo”).
-- Título e subtítulo devem ter estilos tipográficos claramente diferentes para estabelecer hierarquia sem competição: o título é o foco dominante, em fonte serifada e corpo significativamente maior; o subtítulo usa fonte sem serifa, corpo menor, peso médio e cor mais suave. O subtítulo não deve se aproximar do título em tamanho, peso ou contraste.
+- Título e subtítulo devem ter estilos tipográficos claramente diferentes para estabelecer hierarquia sem competição: o título é o foco dominante, em Manrope e corpo significativamente maior; o subtítulo usa fonte sem serifa, corpo menor, peso médio e cor mais suave. O subtítulo não deve se aproximar do título em tamanho, peso ou contraste.
 - Não fundir título e subtítulo em uma única frase ou campo visual. O título identifica o destino; o subtítulo apresenta o conceito da viagem. O resumo descritivo, quando houver, fica em terceiro nível, menor e mais discreto que o subtítulo.
 - O resumo descritivo, quando necessário, permanece como um terceiro nível, em corpo menor, explicando percurso e caráter da viagem sem repetir literalmente o subtítulo.
 - O resumo deve refletir a rota vigente e distinguir claramente extensões opcionais de etapas principais. Não inventar decisões, destinos, atrações ou experiências.
@@ -888,7 +888,7 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 
 - Consumir `--atlas-font-body` para corpo, interface, controles e texto funcional; consumir `--atlas-font-display` para títulos editoriais e valores destacados. Não repetir pilhas de fontes diretamente nos seletores.
 - Consumir `--atlas-line-height-body` para a entrelinha global de leitura. O valor do token deve refletir a apresentação validada existente; não alterar ritmo tipográfico incidentalmente durante a tokenização.
-- Manter Georgia/Times nos títulos e a pilha sem serifa do sistema no corpo. A consolidação centraliza a implementação sem redesenhar a identidade visual.
+- Manter Manrope nos títulos editoriais e a pilha sem serifa do sistema no corpo. A consolidação centraliza a implementação sem redesenhar a identidade visual.
 - Consolidar regras duplicadas de seletores preservando o resultado efetivo da cascata. Antes de remover uma declaração posterior, incorporar seus valores finais à regra canônica.
 - A biblioteca funcional usa SVGs locais com viewBox `0 0 24 24`, traço arredondado de `1.8` e cor de acento `#37685b`. Os rótulos textuais permanecem obrigatórios.
 - Arquivos canônicos para duração, esforço físico e momento de consumo: `timer.svg`, `footsteps.svg` e `meal-time.svg`. `clock.svg` fica reservado a horários de funcionamento. Não recriar variantes semanticamente equivalentes (`stopwatch.svg`, `footprints.svg`, `meal.svg`).
@@ -1076,3 +1076,12 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 - O cabeçalho de `stay-card` exibe somente o selo de prioridade editorial; não renderizar `stay.status` como texto auxiliar, subtítulo, chip ou segundo selo.
 - Preservar o estado de validação no conteúdo-fonte e nas pendências decisórias. Sua ausência no cabeçalho não significa validação concluída, elegibilidade, seleção ou reserva.
 - Esta regra prevalece sobre descrições anteriores que mencionem prioridade e estado juntos na composição visível.
+
+
+### 5.50 — 16/12/2026: Manrope nos títulos editoriais
+
+- `--atlas-font-display` passa a usar Manrope, uma família sem serifa distinta da pilha nativa `--atlas-font-body`.
+- Corpo, navegação, controles, indicadores, chips, metadados, fontes e legendas continuam usando `--atlas-font-body`.
+- Carregar Manrope nos pesos 400, 500, 600, 700 e 800 pelo Google Fonts, com `display=swap` e fallback local sem serifa. O carregamento externo é uma dependência de rede; se indisponível, o site permanece legível com a família de fallback.
+- Preservar tamanhos, pesos declarados, entrelinhas, cores e espaçamentos existentes. Ajustes de composição só podem ocorrer após evidência de quebra ou clipping em validação responsiva.
+- Não aplicar Manrope aos indicadores e chips: seus contratos funcionais continuam vinculados a `--atlas-font-body`.
