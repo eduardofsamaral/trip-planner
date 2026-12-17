@@ -498,5 +498,5 @@ Os três indicadores de hospedagem usam `trip/indicator.html` na variante `chip`
 
 ### 2.8 — 17/12/2026: organização visual das subseções
 
-- `StayCard` permanece independente de `RestaurantCard`; compartilha somente o padrão de cabeçalho `EntityHeader`.
+- `StayCard` permanece componente de domínio independente de `RestaurantCard`. Pode compor os contratos visuais `EntityCard` (moldura externa), `EntityHeader` (identificação/cabeçalho) e `InfoSection` (subseções com ícone, título e conteúdo), sem compartilhar campos, dados, regras, estados ou condicionais Liquid do restaurante. A hospedagem mantém suas subseções específicas de preço/datas e quarto/privacidade, além das condições e pendências visíveis.
 - Preço/datas e quarto/privacidade são apresentados em painéis informativos dentro de um disclosure único. Condições, restrições e pendências que afetem elegibilidade, custo, segurança ou experiência permanecem sempre visíveis fora dele.
