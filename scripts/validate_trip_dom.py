@@ -259,7 +259,12 @@ def validate(path):
                 if any(has_class(parent, "food-card__more") for parent in ancestors(caution)):
                     raise ValueError("food-card: alerta alimentar não pode ficar dentro de details")
 
-    # Cards locais usam H5 para o título e H6 para detalhamentos internos; restaurantes H6 usam contêineres neutros.
+    # Cards locais usam títulos contextuais: H5 → InfoSection H6; H6 → InfoSection P.
+    detail_classes = {
+        "experience-card": "experience-card__detail",
+        "food-card": "food-card__detail",
+        "restaurant-card": "restaurant-card__detail",
+    }
     for card_class in ("experience-card", "food-card", "restaurant-card"):
         cards = [
             node for node in descendants(content, "article")
@@ -277,7 +282,7 @@ def validate(path):
             if card_headings[0].tag == "h5" and any(node.tag != "h6" for node in card_headings[1:]):
                 raise ValueError(f"{card_class}: detalhamentos de card H5 devem usar H6")
 
-            detail_class = "experience-card__detail" if card_class == "experience-card" else "food-card__detail"
+            detail_class = detail_classes[card_class]
             detail_sections = [
                 node for node in descendants(card, "div")
                 if has_class(node, "info-section") and has_class(node, detail_class)
