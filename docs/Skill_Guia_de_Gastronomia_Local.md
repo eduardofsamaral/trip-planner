@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.19  
+**Versão:** 3.20  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -360,6 +360,7 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 
 ### Avisos gastronômicos
 - Alertas alimentares, alergênicos e restrições devem usar o painel compartilhado `.atlas-caution atlas-caution--warning`, com fundo preenchido e rótulo acima do conteúdo. Em `food-card`, devem permanecer diretamente visíveis no fluxo principal, fora de `details`; o disclosure é reservado a conteúdo complementar.
+- Ingredientes e preparo/experiência podem compor `InfoSection` quando forem subseções reais. O título usa H6 quando o card é H5; se o card for H6, o título interno é um rótulo visual neutro (`p`). Onde encontrar, fontes/canais, chips e alertas mantêm suas estruturas próprias. Em `food-card`, devem permanecer diretamente visíveis no fluxo principal, fora de `details`; o disclosure é reservado a conteúdo complementar.
 - Os chips decorativos de pratos e bebidas permanecem inalterados: ícone à esquerda, cápsula e fundo `--atlas-soft`. Não aplicar o painel de atenção aos chips.
 
 
@@ -380,3 +381,6 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 - Não repetir um mesmo ícone dentro da ficha/contexto. Ícones decorativos usam `alt=""` e `aria-hidden="true"`; o título textual continua obrigatório.
 
 - **3.19 — 16/12/2026:** subseções de restaurantes separadas em oferta/menu, funcionamento, preços e pagamento; conteúdo longo deve usar Markdown com quebras reais, nunca sequências literais `\\n` em parâmetros Liquid.
+
+
+- **3.20 — 17/12/2026:** alinha os detalhamentos de pratos ao contrato semântico de `InfoSection` e torna explícita a posição externa e sempre visível dos alertas alimentares.
