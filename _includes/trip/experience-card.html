@@ -1,4 +1,6 @@
 {%- assign priority_label = include.priority | default: "complementary" -%}
+{%- assign show_priority = include.show_priority -%}
+{%- if show_priority == nil -%}{%- assign show_priority = true -%}{%- endif -%}
 {%- assign heading_level = include.heading_level | default: 5 -%}
 {%- assign detail_title_tag = "p" -%}
 {%- case heading_level -%}
@@ -18,13 +20,15 @@
 <article class="experience-card experience-card--feature">
   <header class="experience-card__header">
     <h{{ heading_level }} class="experience-card__title">{{ include.title | escape }}</h{{ heading_level }}>
-    <span class="experience-card__priority experience-card__priority--{{ priority_label }}">
-      {%- case priority_label -%}
-        {%- when "must-see" -%}Imperdível
-        {%- when "recommended" -%}Recomendada
-        {%- else -%}Complementar
-      {%- endcase -%}
-    </span>
+    {% if show_priority %}
+      <span class="experience-card__priority experience-card__priority--{{ priority_label }}">
+        {%- case priority_label -%}
+          {%- when "must-see" -%}Imperdível
+          {%- when "recommended" -%}Recomendada
+          {%- else -%}Complementar
+        {%- endcase -%}
+      </span>
+    {% endif %}
   </header>
 
   {% if include.gallery %}
@@ -48,7 +52,7 @@
   {% endif %}
 
   {% if has_stats %}
-    {% assign stat_order = "Duração estimada|Funcionamento|Quando visitar|Ingresso|Ingresso/custo|Esforço físico" | split: "|" %}
+    {% assign stat_order = "Dinâmica logística|Duração porta a porta|Origem|Modalidade de referência|Duração estimada|Funcionamento|Quando visitar|Ingresso|Ingresso/custo|Esforço físico" | split: "|" %}
     <div class="experience-card__stats" aria-label="Resumo da visita">
       {% for wanted_label in stat_order %}
         {% for slot in (1..5) %}
