@@ -235,10 +235,10 @@ class SharedVisualContractTests(unittest.TestCase):
     def test_info_section_is_shared_without_sharing_domain_content(self):
         info = (ROOT / "_includes" / "trip" / "info-section.html").read_text(encoding="utf-8")
         restaurant = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
-        self.assertIn('class="info-section {{ info_class | escape }}"', info)
+        self.assertIn('class="info-section {{ info_layout_class }} {{ info_class | escape }}"', info)
         self.assertIn("info-section__title", info)
         self.assertIn("info-section__content", info)
-        self.assertEqual(restaurant.count("include trip/info-section.html"), 4)
+        self.assertEqual(restaurant.count("include trip/info-section.html"), 6)
         self.assertEqual(STAY.count("include trip/info-section.html"), 2)
         self.assertIn('title="Preço e datas"', STAY)
         self.assertIn('title="Quarto e privacidade"', STAY)
@@ -247,6 +247,21 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertIn(".info-section {", SCSS)
         self.assertIn(".info-section__title", SCSS)
         self.assertIn(".info-section__content", SCSS)
+
+    def test_info_section_supports_stack_and_inline_content_layouts(self):
+        info = (ROOT / "_includes" / "trip" / "info-section.html").read_text(encoding="utf-8")
+        restaurant = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
+        self.assertIn('include.layout | default: "stack"', info)
+        self.assertIn('info-section--layout-inline', info)
+        self.assertIn('info-section--layout-stack', info)
+        self.assertIn('.info-section--layout-inline .info-section__content', SCSS)
+        self.assertIn('flex-wrap: wrap', SCSS)
+        self.assertIn('flex-direction: column', SCSS)
+        self.assertIn('title=restaurant_contact_title', restaurant)
+        self.assertIn('title="Fontes e canais"', restaurant)
+        self.assertIn('layout=include.contact_layout', restaurant)
+        self.assertIn('layout=include.sources_layout', restaurant)
+        self.assertEqual(restaurant.count("include trip/info-section.html"), 6)
 
     def test_stay_info_section_keeps_semantic_h6_title_and_neutral_content_wrapper(self):
         validator = (ROOT / "scripts" / "validate_trip_dom.py").read_text(encoding="utf-8")
