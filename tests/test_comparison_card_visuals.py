@@ -48,7 +48,8 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn('class="stay-card__fact"', STAY)
         self.assertIn("Preço e datas", STAY)
         self.assertIn("Quarto e privacidade", STAY)
-        self.assertIn(".stay-card__facts dd", SCSS)
+        self.assertIn(".stay-card__fact-title", SCSS)
+        self.assertIn(".stay-card__fact-content", SCSS)
 
     def test_neighborhood_photo_height_is_restrained(self):
         self.assertIn("max-height: 230px", SCSS)
@@ -197,6 +198,28 @@ class ComparisonCardVisualTests(unittest.TestCase):
                 self.fail(f"Seletor acopla food-card e restaurant-card: {selector_group.strip()}")
         self.assertNotRegex(SCSS, r"\.restaurant-card__fact(?:\s|[.#:\[])")
         self.assertNotIn("restaurant-card__fact-heading", SCSS)
+
+    def test_restaurant_payment_subsection_has_contextual_icon(self):
+        restaurant = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
+        self.assertIn("credit-card.svg", restaurant)
+        self.assertIn('include.detail4_title | escape', restaurant)
+        self.assertTrue((ROOT / "assets" / "icons" / "credit-card.svg").exists())
+
+    def test_stay_card_uses_restaurant_style_subsection_panels_without_domain_unification(self):
+        self.assertIn('class="stay-card__more"', STAY)
+        self.assertIn('summary>Preço, datas e acomodação</summary>', STAY)
+        self.assertIn('class="stay-card__fact-title"', STAY)
+        self.assertIn('<div class="stay-card__fact">', STAY)
+        self.assertIn('class="stay-card__fact-title"', STAY)
+        self.assertIn('class="stay-card__fact-content"', STAY)
+        self.assertNotIn('<dl class="stay-card__fact">', STAY)
+        self.assertNotIn('<dt>', STAY)
+        self.assertNotIn('<dd>', STAY)
+        self.assertNotIn('<section class="stay-card__fact">', STAY)
+        self.assertIn('stay-card__caution', STAY)
+        self.assertNotIn('EntityCard', STAY)
+        self.assertIn('.stay-card__facts { display: grid', SCSS)
+
 
 if __name__ == "__main__":
     unittest.main()

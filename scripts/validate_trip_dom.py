@@ -389,10 +389,27 @@ def validate(path):
         if icons:
             raise ValueError("stay-card: ícone junto ao título deve estar ausente")
 
-        terms = descendants(card, "dt")
-        definitions = descendants(card, "dd")
-        if not terms or len(terms) != len(definitions):
-            raise ValueError("stay-card: fatos devem usar pares completos de dt/dd")
+        fact_panels = [
+            node for node in descendants(card, "div")
+            if has_class(node, "stay-card__fact")
+        ]
+        if not fact_panels:
+            raise ValueError("stay-card: esperado ao menos um painel factual")
+        for panel in fact_panels:
+            titles = [
+                node for node in descendants(panel, "p")
+                if has_class(node, "stay-card__fact-title")
+            ]
+            values = [
+                node for node in descendants(panel, "div")
+                if has_class(node, "stay-card__fact-content")
+            ]
+            if len(titles) != 1 or len(values) != 1:
+                raise ValueError(
+                    "stay-card: cada painel deve conter um título e um conteúdo em contêineres neutros"
+                )
+            if not descendants(titles[0], "strong"):
+                raise ValueError("stay-card: título do painel deve ter texto em destaque")
 
         for link in descendants(card, "a"):
             if link.attrs.get("target") == "_blank":

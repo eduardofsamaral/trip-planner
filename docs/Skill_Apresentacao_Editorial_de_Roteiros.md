@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.49
+**Versão:** 5.51
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -555,7 +555,8 @@ As fichas gastronômicas têm identidade própria e não devem ser cópias reduz
 
 - Separar visualmente **pratos/bebidas** de **restaurantes/mercados**. O prato comunica cultura, composição e experiência; o estabelecimento comunica localização, oferta e condições práticas.
 - Para pratos e bebidas, usar cabeçalho com nome e classificação, uma fotografia protagonista, frase curta de contexto, indicadores compactos e blocos de composição/como pedir/onde experimentar.
-- Para estabelecimentos, usar o include independente `trip/restaurant-card.html`, com cabeçalho próprio, estado da evidência de menu, fotografia do próprio local quando licenciada ou imagem ilustrada de referência aprovada, proporção 13:8 e largura máxima de 400 px quando ausente, descrição e informações práticas. Pratos/bebidas usam exclusivamente `trip/food-card.html`; não compartilhar árvore DOM, classes estruturais ou condicionais entre os dois componentes.
+- Para estabelecimentos, usar o include independente `trip/restaurant-card.html`, com cabeçalho próprio, estado da evidência de menu, fotografia do próprio local quando licenciada ou imagem ilustrada de referência aprovada, proporção 13:8 e largura máxima de 400 px quando ausente, descrição e informações práticas. Pratos/bebidas usam exclusivamente `trip/food-card.html`; não compartilhar árvore DOM, classes estruturais ou condicionais entre esses componentes.
+- `RestaurantCard` e `StayCard` são componentes de domínio distintos, com dados, regras, estados e composições próprios. Ambos podem compor os contratos visuais `EntityCard` (moldura externa), `EntityHeader` (identificação/cabeçalho) e `InfoSection` (subseções com ícone, título e conteúdo), além de `Chip` quando pertinente. Compartilhar esses contratos não autoriza compartilhar campos, lógica, condicionais Liquid ou semântica de domínio. A hospedagem mantém seus campos (preço/datas, quarto/privacidade) e condições sempre visíveis conforme sua regra específica.
 - Os fatos compactos visíveis após a descrição são **especialidade/menu**, **localização** e **faixa de preço**, nesta ordem; funcionamento permanece como linha operacional nos detalhes ou alerta externo. Omitir apenas o indicador para o qual não exista informação sustentada; não substituir lacunas por suposições.
 - Localização no indicador significa bairro/região e conveniência em relação ao roteiro. Endereço completo, telefone, canais oficiais e link de navegação pertencem à subseção própria “Endereço e contato”, evitando duplicidade.
 - Funcionamento deve informar dias e horários quando publicados; divergências ou ausência de confirmação devem ser explicitadas (“Horário divergente”, “Não confirmado” ou “Não encontrado”). Não esconder alertas operacionais decisórios apenas no conteúdo expansível.
@@ -879,7 +880,7 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 - Aplicar `footsteps.svg` ao quinto indicador opcional de esforço físico, quando houver informação útil. Manter detalhes adicionais de percurso no disclosure sem repetir valor e nota do indicador.
 - Nos cards de pratos e bebidas, usar `meal-time.svg` para momento de consumo; manter `utensils.svg` para perfil culinário e `map-pin.svg` para relação/localização territorial.
 - Nos cards de restaurantes, usar `price-tag.svg` para faixa de preço; manter os ícones de especialidade, localização e funcionamento conforme seus significados. Não inserir ícone de avaliação ou reserva sem dado/campo correspondente.
-- Em `region-card`, usar `train.svg`, `shopping-bag.svg` e `footsteps.svg` nos três fatos equivalentes de acesso, conveniência e limitações/deslocamentos; todos usam o padrão `.region-card__fact`, com ícone à esquerda, título e descrição. Não usar `trip/indicator.html` nesse card. Não usar `.atlas-caution` para trade-offs rotineiros de região. Em `stay-card`, usar `bed.svg` como identificação da propriedade. Não inserir ícones de avaliação ou reserva sem dado correspondente.
+- Em `region-card`, usar `train.svg`, `shopping-bag.svg` e `footsteps.svg` nos três fatos equivalentes de acesso, conveniência e limitações/deslocamentos; todos usam o padrão `.region-card__fact`, com ícone à esquerda, título e descrição. Não usar `trip/indicator.html` nesse card. Não usar `.atlas-caution` para trade-offs rotineiros de região. Em `stay-card`, usar `bed.svg` como identificação da propriedade. Para a subseção de pagamento dos restaurantes, usar `credit-card.svg`; os quatro títulos de subseção devem ter ícone contextual, inclusive Pagamento. Não inserir ícones de avaliação ou reserva sem dado correspondente.
 - Preservar o tamanho de exibição por componente: 24 px em `experience-card` e `restaurant-card`, 16 px nos chips de `food-card`, 1.1 rem nos fatos de `region-card` e 1.15 rem no ícone de `stay-card`. O viewBox continua `24 × 24` em todos os arquivos.
 - Todo ícone permanece decorativo (`alt=""`, `aria-hidden="true"`) e acompanhado do rótulo textual. Não alterar valores, fontes, ressalvas, ordem dos fatos, classes, HTML estrutural ou contratos independentes de `experience-card`, `food-card`, `restaurant-card`, `region-card` e `stay-card`.
 - O piloto cobre fichas de atrações, pratos/bebidas, restaurantes, regiões e hospedagem no arquivo Egito. Validar os caminhos locais, HTML renderizado, testes automatizados, build e responsividade antes de replicar em outros roteiros.
@@ -1085,3 +1086,15 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 - Carregar Manrope nos pesos 400, 500, 600, 700 e 800 pelo Google Fonts, com `display=swap` e fallback local sem serifa. O carregamento externo é uma dependência de rede; se indisponível, o site permanece legível com a família de fallback.
 - Preservar tamanhos, pesos declarados, entrelinhas, cores e espaçamentos existentes. Ajustes de composição só podem ocorrer após evidência de quebra ou clipping em validação responsiva.
 - Não aplicar Manrope aos indicadores e chips: seus contratos funcionais continuam vinculados a `--atlas-font-body`.
+
+
+### 5.51 — 17/12/2026: contratos visuais compartilhados
+
+- Distingue contratos visuais, componentes de domínio e padrões de composição.
+- `RestaurantCard` e `StayCard` podem compor `EntityCard`, `EntityHeader` e `InfoSection`, mantendo independentes dados, campos, regras e estados.
+
+### 5.50 — 17/12/2026: separação dos cards de estabelecimentos
+
+- `RestaurantCard` e `StayCard` permanecem componentes independentes; `EntityHeader` nomeia somente o padrão compartilhado de cabeçalho.
+- A hospedagem passa a organizar preço/datas e quarto/privacidade em painéis informativos alinhados à linguagem visual das subseções de restaurante, sem reutilizar campos ou regras gastronômicas. Condições e pendências decisórias continuam expostas.
+- A subseção Pagamento de restaurantes recebe o ícone `credit-card.svg`.

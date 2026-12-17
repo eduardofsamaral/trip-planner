@@ -6,7 +6,7 @@ permalink: /metodo/padrao-visual/
 
 # Padrão Visual Compartilhado — Planejador de Viagens
 
-**Versão:** 2.4  
+**Versão:** 2.5  
 **Escopo:** princípios visuais transversais para Planejamento Inteligente de Viagens, Guia de Atrações por Cidade e Guia de Gastronomia Local, tanto em uso conjunto quanto isolado.
 
 > Este documento define critérios de qualidade visual e editorial que atravessam as diferentes entregas. Não define a arquitetura de publicação do site, não prescreve HTML/CSS/Liquid e não substitui as regras específicas das Skills de planejamento, atrações, gastronomia ou apresentação editorial.
@@ -158,6 +158,7 @@ Antes de entregar um documento, resposta ou página, verificar:
 
 ---
 
+- **2.5 — 17/12/2026:** explicita a distinção entre contratos visuais compartilhados e componentes de domínio independentes.
 - **2.4 — 17/12/2026:** alinha a referência de cor tipográfica ao token semântico central e reforça que componentes consomem tokens, sem declarar valores visuais locais.\n- **2.0 — 15/12/2026:** reforçado o princípio de não redundância visual: selos e tags devem ter funções distintas e o mesmo status não deve ser repetido em diferentes posições do card.
 - **1.9 — 15/12/2026:** revisão de escopo para separar princípios visuais transversais das regras de apresentação web e das estruturas específicas de atrações e gastronomia. Removidas instruções de HTML/CSS, classes de componentes, marcadores de publicação e galeria de abertura como obrigações deste documento. Preservados os critérios de qualidade fotográfica, atribuição, acessibilidade, legibilidade, mapas e equilíbrio visual. Definida a precedência entre as Skills.
 
@@ -167,7 +168,7 @@ Antes de entregar um documento, resposta ou página, verificar:
 - **1.8 — 16/12/2026:** esforço físico definido como quinto indicador opcional, com o mesmo componente visual compartilhado e sem duplicação automática no disclosure.
 - **1.3 — 14/12/2026:** incorporada a regra de publicação seletiva: fonte Markdown integral, blocos públicos explícitos processados antes do Jekyll, conteúdo interno excluído do site, migração gradual e ressalva de que o repositório público não oferece confidencialidade.
 
-**Princípio central:** a identidade visual é compartilhada; a composição e os componentes são definidos pela natureza da entrega e pela Skill responsável.
+**Princípio central:** a identidade visual é compartilhada por contratos visuais explícitos; a composição e os componentes de domínio são definidos pela natureza da entrega e pela Skill responsável. Reutilizar molduras ou subseções visuais não compartilha dados, regras, estados ou semântica entre domínios.
 
 
 ### Cards de orientações práticas
