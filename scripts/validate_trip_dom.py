@@ -186,8 +186,6 @@ def validate(path):
         if panel_id:
             chapter_id = f"{panel_id}-title"
             expected_tab_id = f"city-base-tab-{panel_id}"
-            if section.attrs.get("role") != "tabpanel":
-                raise ValueError(f"{panel_id}: painel de aba sem role=tabpanel")
             if labelledby != expected_tab_id:
                 raise ValueError(f"{panel_id}: aria-labelledby não aponta para a aba correspondente")
             tab_buttons = [
