@@ -52,7 +52,7 @@
         <div class="stay-card__facts" aria-label="Informações práticas da hospedagem">
           {%- if stay.price -%}
             <dl class="stay-card__fact">
-              <dt><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true">Preço e datas</dt>
+              <dt class="stay-card__fact-title"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true">Preço e datas</dt>
               <dd>{{ stay.price | escape | newline_to_br }}</dd>
             </dl>
           {%- endif -%}
