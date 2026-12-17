@@ -6,11 +6,6 @@
 {%- assign visit_image = include.image -%}
 {%- assign visit_image_alt = include.image_alt -%}
 {%- assign visit_image_caption = include.image_caption -%}
-{%- assign visit_detail_title_tag = "p" -%}
-{%- case visit_heading_level -%}
-  {%- when 4 or "4" -%}{%- assign visit_detail_title_tag = "h5" -%}
-  {%- when 5 or "5" -%}{%- assign visit_detail_title_tag = "h6" -%}
-{%- endcase -%}
 {% capture visit_detail_1_content %}{{ include.detail1_content }}{% endcapture %}
 {% capture visit_detail_2_content %}{{ include.detail2_content }}{% endcapture %}
 {% capture visit_detail_3_content %}{{ include.detail3_content }}{% endcapture %}
