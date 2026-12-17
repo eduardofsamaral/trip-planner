@@ -75,20 +75,11 @@
         {% for slot in (1..8) %}
           {% assign title_key = "detail" | append: slot | append: "_title" %}
           {% assign content_key = "detail" | append: slot | append: "_content" %}
-          {% case slot %}
-            {% when 1 %}{% assign detail_icon = "eye.svg" %}
-            {% when 2 %}{% assign detail_icon = "footsteps.svg" %}
-            {% when 3 %}{% assign detail_icon = "ticket.svg" %}
-            {% when 4 %}{% assign detail_icon = "shield-check.svg" %}
-            {% when 5 %}{% assign detail_icon = "route.svg" %}
-            {% when 6 %}{% assign detail_icon = "clock.svg" %}
-            {% when 7 %}{% assign detail_icon = "calendar-check.svg" %}
-            {% else %}{% assign detail_icon = "info.svg" %}
-          {% endcase %}
+
           {% if include[title_key] and include[content_key] %}
             {% assign experience_detail_title = include[title_key] %}
             {% capture experience_section_content %}{{ include[content_key] | markdownify }}{% endcapture %}
-            {% assign experience_detail_icon = "/assets/icons/" | append: detail_icon %}
+            {% capture experience_detail_icon %}{% include trip/section-icon.html domain="experience" title=experience_detail_title %}{% endcapture %}
             {% include trip/info-section.html class="experience-card__detail" title_class="experience-card__detail-title" content_class="experience-card__detail-content" title=experience_detail_title title_tag=detail_title_tag icon=experience_detail_icon content=experience_section_content %}
           {% endif %}
         {% endfor %}
