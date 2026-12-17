@@ -320,7 +320,6 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertIn('title_tag=detail_title_tag', experience)
 
 
-
     def test_subsection_icons_are_resolved_from_semantic_titles_not_slot_positions(self):
         resolver = (ROOT / "_includes" / "trip" / "section-icon.html").read_text(encoding="utf-8")
         cases = {
