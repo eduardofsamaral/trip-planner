@@ -1,5 +1,5 @@
 {%- assign fact_order = "duration|accommodation|base-cities|period|origin-return|budget" | split: "|" -%}
-{%- assign fact_icons = "clock.svg|bed.svg|map-pin.svg|calendar-check.svg|route.svg|price-tag.svg" | split: "|" -%}
+{%- assign fact_icons = "/assets/icons/clock.svg|/assets/icons/bed.svg|/assets/icons/map-pin.svg|/assets/icons/calendar-check.svg|/assets/icons/route.svg|/assets/icons/price-tag.svg" | split: "|" -%}
 <section class="trip-facts" aria-label="Informações essenciais da viagem">
   <div class="trip-facts__grid">
     {% for fact_key in fact_order %}
