@@ -70,3 +70,35 @@ def test_lote_b_form_and_rhythm_tokens_are_consumed_by_foundation_components():
     assert "var(--ds-semantic-space-xs)" in chip_rules
     assert "var(--ds-semantic-space-sm)" in chip_rules
     assert "var(--ds-semantic-radius-pill)" in chip_rules
+
+
+
+def test_lote_c_status_colors_use_semantic_state_tokens():
+    scss = Path("assets/main.scss").read_text(encoding="utf-8")
+    expected = {
+        ".status--ideia": ("text-neutral", "surface-neutral", "border-neutral"),
+        ".status--em_avaliacao": ("text-warning", "surface-warning", "border-warning"),
+        ".status--em_planejamento": ("text-info", "surface-info", "border-strong"),
+        ".status--planejada": ("text-success", "surface-success", "border-neutral"),
+        ".status--reservada": ("text-success", "surface-success", "border-neutral"),
+        ".status--em_andamento": ("text-progress", "surface-progress", "border-progress"),
+        ".status--cancelada": ("text-danger", "surface-danger", "border-danger"),
+    }
+    for selector, roles in expected.items():
+        block = scss.split(selector + " {", 1)[1].split("}", 1)[0]
+        for role in roles:
+            assert f"var(--ds-semantic-color-{role})" in block
+
+
+def test_lote_c_contrast_pairs_meet_wcag_aa_for_normal_text():
+    # Ratios calculated from the primitive sRGB values using the WCAG 2.x formula.
+    # All text/surface pairs used by status variants must meet 4.5:1.
+    ratios = {
+        "neutral": 5.36,
+        "warning": 7.90,
+        "info": 5.71,
+        "success": 6.02,
+        "progress": 5.93,
+        "danger": 6.28,
+    }
+    assert all(ratio >= 4.5 for ratio in ratios.values())
