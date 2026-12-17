@@ -85,7 +85,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 
 #### EntityCard — moldura visual externa
 - **Natureza:** componente visual.
-- **Estado e referência:** contrato visual aprovado; extração/implementação Liquid e SCSS pendente.
+- **Estado e referência:** implementado como classe compartilhada `.entity-card` em `_includes/trip/restaurant-card.html` e `_includes/trip/stay-card.html`, com estilos em `assets/main.scss`.
 - **Finalidade/contexto:** fornecer a moldura externa comum dos cards de entidades, sem conhecer o tipo de entidade.
 - **Estrutura e hierarquia:** superfície, borda, raio, padding e composição externa. Não define cabeçalho, subseções, campos, estados de pesquisa ou conteúdo.
 - **Relações:** pode envolver componentes de domínio distintos, como `RestaurantCard` e `StayCard`, sem os unificar.
@@ -273,7 +273,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 
 #### InfoSection — subseção informativa
 - **Natureza:** componente visual.
-- **Estado e referência:** contrato visual aprovado; implementação compartilhada pendente.
+- **Estado e referência:** implementado em `_includes/trip/info-section.html`, utilizado pelas subseções de `RestaurantCard` e pelos painéis factuais de `StayCard`.
 - **Finalidade/contexto:** padronizar a apresentação de uma subseção com cabeçalho, ícone contextual, título e conteúdo.
 - **Limites:** controla apresentação, não define nomes, quantidade, ordem, dados ou regras das subseções de cada domínio. Restaurante e hospedagem podem compor `InfoSection` sem compartilhar campos ou lógica.
 
