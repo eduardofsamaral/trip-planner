@@ -217,7 +217,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertNotIn('<dd>', STAY)
         self.assertNotIn('<section class="stay-card__fact">', STAY)
         self.assertIn('stay-card__caution', STAY)
-        self.assertNotIn('EntityCard', STAY)
+        self.assertIn('class="entity-card stay-card stay-card--{{ priority | escape }}"', STAY)
         self.assertIn('.stay-card__facts { display: grid', SCSS)
 
 
