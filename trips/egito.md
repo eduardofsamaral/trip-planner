@@ -965,66 +965,97 @@ pavilhões, colunatas, relevos e paisagem da ilha.
 
 #### Visitas desde Aswan
 
-{% capture visit_abu_caption %}
-Foto: David Mateos García, Wikimedia Commons, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Abu_Simbel.jpg">origem</a>.
+{% capture abu_logistics_summary %}
+Abu Simbel fica a aproximadamente **280–300 km de Aswan**. O percurso rodoviário leva cerca de **3–3,5 h por trecho**; a excursão compartilhada pesquisada anuncia aproximadamente **10 h no total**. É uma jornada longa, com saída muito cedo: reservar o dia inteiro e não combinar outra atração.
 {% endcapture %}
-{% capture visit_abu_intro %}
-Os templos foram construídos no reinado de Ramsés II e dedicados a divindades e à imagem régia. Foram desmontados e reconstruídos em terreno mais alto para evitar a inundação do reservatório de Aswan; a operação tornou-se símbolo da campanha internacional de salvamento da Núbia.
+{% capture abu_mode %}
+<p><strong>Excursão rodoviária compartilhada — referência do roteiro:</strong> procurar operador com pickup no hotel, ida e volta, horários definidos e confirmação explícita sobre ingresso e guia.</p>
+<p><strong>Transfer rodoviário privado:</strong> permite maior controle de horário e ritmo, mas exige cotação específica e confirmação de motorista, veículo, autorizações, espera no local e retorno a Aswan.</p>
+<p><strong>Pernoite em Abu Simbel:</strong> alternativa não aprovada. Poderia reduzir a pressão de uma excursão longa no mesmo dia, mas exigiria estudar hospedagem e transporte de retorno, substituindo uma noite de Aswan. Não alterar o calendário sem validar os dois.</p>
+<p><strong>Opção aérea:</strong> não é premissa do roteiro. Só considerar se houver ida e volta compatíveis com a data, traslados entre aeroporto e templos e tempo útil suficiente no sítio. Não presumir voo direto Abu Simbel–Cairo; qualquer retorno deve ser planejado via Aswan.</p>
+<p><strong>Ônibus público:</strong> antes de considerar, confirmar horários de ida e volta, política para visitantes estrangeiros, acesso à hospedagem e tempo disponível no sítio. Não presumir retorno flexível.</p>
 {% endcapture %}
-{% capture visit_abu_essential %}
-Fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor.
-{% endcapture %}
-{% capture visit_abu_detail_1 %}
-<p>Fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor. A iluminação interior e o alinhamento solar são temas de interpretação, não espetáculo garantido na visita comum.</p>
-{% endcapture %}
-{% capture visit_abu_detail_2 %}
-<p><strong>Tempo no sítio:</strong> cerca de 1 h 30 min–2 h. <strong>Estrada:</strong> aproximadamente 3–3 h 30 min por sentido. <strong>Jornada total:</strong> em torno de 10 h, conforme operador, controles e condições da estrada. A saída é muito cedo e o retorno ocorre a Aswan no mesmo dia.</p>
-{% endcapture %}
-{% capture visit_abu_detail_3 %}
-<p>O portal oficial de venda consultado em 16/12/2026 apresenta <strong>EGP 822</strong> para adulto estrangeiro, enquanto a tabela PDF ministerial e a página do Ministério publicam <strong>EGP 750</strong>. A referência provisória é EGP 822, por ser o valor exibido no fluxo de venda; confirmar o preço final no checkout e se o ingresso cobre os dois templos. Transporte e serviços do operador são cobrados à parte. <a href="https://egymonuments.com/locations/details/AbuSimbel">Portal oficial de venda — Abu Simbel</a> · <a href="https://egymonuments.gov.eg/archaeological-sites/abu-simbel/">Página do Ministério — Abu Simbel</a> · <a href="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf">Tabela ministerial (PDF)</a>.</p>
-{% endcapture %}
-{% capture visit_abu_detail_4 %}
-<p>Levar água, proteção solar e itens pessoais necessários para um dia extenso. Confirmar conforto do veículo, paradas, alimentação, checkpoints e retorno. Não programar outra atração exigente no mesmo dia.</p>
-{% endcapture %}
-{% capture visit_abu_detail_5 %}
-<p><strong>Referência do roteiro:</strong> excursão rodoviária compartilhada organizada desde Aswan, com saída muito cedo e retorno no mesmo dia. É uma jornada excepcionalmente longa, não um passeio leve nem um deslocamento independente recomendado. O calendário mantém um dia livre/margem depois da excursão.</p>
-{% endcapture %}
-{% capture visit_abu_detail_6 %}
-<p><strong>Excursão rodoviária compartilhada:</strong> modalidade de referência. Antes de contratar, confirmar pickup, horários de saída e retorno, ingresso dos dois templos, guia, alimentação, checkpoints, conforto do veículo, tempo efetivo no complexo e política de cancelamento.</p>
-<p><strong>Alternativa aérea:</strong> o voo pode levar cerca de 40–45 minutos por trecho, mas exige transfers entre aeroporto e templos e tempo útil suficiente no local. Só considerar se houver operação confirmada para a data, horários compatíveis e margem para atrasos.</p>
-<p><strong>Pernoite terrestre:</strong> alternativa não aprovada e fora do plano-base. Se vier a ser considerada, deverá substituir uma noite de Aswan e manter o retorno a essa base antes de seguir para Luxor. Não alterar noites ou sequência sem nova decisão e recálculo.</p>
-{% endcapture %}
-{% capture visit_abu_detail_7 %}
-<p><strong>Horário publicado pelo Ministério: 06h–17h, diariamente.</strong> O portal oficial de venda informa última entrada às 16h no horário de inverno. Não tratar 17h como horário de última admissão: planejar chegada até 16h e reconfirmar a regra na data da visita. <a href="https://egymonuments.gov.eg/archaeological-sites/abu-simbel/">Ministério — Abu Simbel</a> · <a href="https://egymonuments.com/locations/details/AbuSimbel">Portal oficial — horário e última entrada</a>.</p>
+{% capture abu_before_booking %}
+<ul>
+<li>Confirmar por escrito pickup, ponto de embarque, duração real, ingresso, guia, bagagem, horário de retorno e política de cancelamento.</li>
+<li>Levar passaporte e reconfirmar checkpoints, instruções locais, regras de acesso, horários e condições de segurança pouco antes do deslocamento.</li>
+</ul>
+<p><strong>Impacto no calendário:</strong> a excursão compartilhada permanece como referência de planejamento, ainda sujeita à confirmação do operador. O dia seguinte em Aswan continua reservado para recuperação e margem. Não combinar Abu Simbel, outro deslocamento longo e voo internacional no mesmo dia.</p>
 {% endcapture %}
 {% include trip/visit-card.html
+  title="Bate-volta a Abu Simbel"
+  route="Aswan → Abu Simbel → Aswan"
+  stat1_label="Dinâmica logística"
+  stat1_icon="/assets/icons/route.svg"
+  stat1_value="Bate-volta · retorno à mesma hospedagem"
+  stat2_label="Duração porta a porta"
+  stat2_icon="/assets/icons/timer.svg"
+  stat2_value="Cerca de 10 h"
+  stat2_note="Jornada estimada; confirmar com o operador"
+  stat3_label="Origem"
+  stat3_icon="/assets/icons/map-pin.svg"
+  stat3_value="Aswan"
+  stat4_label="Modalidade de referência"
+  stat4_icon="/assets/icons/route.svg"
+  stat4_value="Excursão rodoviária compartilhada"
+  stat4_note="Operação e disponibilidade a confirmar"
+  summary=abu_logistics_summary
+  detail1_title="Alternativas de deslocamento"
+  detail1_content=abu_mode
+  detail2_title="Antes de contratar"
+  detail2_content=abu_before_booking
+%}
+
+{% capture abu_caption %}
+Foto: David Mateos García, Wikimedia Commons, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Abu_Simbel.jpg">origem</a>.
+{% endcapture %}
+{% capture abu_intro %}
+Os templos foram construídos no reinado de Ramsés II e dedicados a divindades e à imagem régia. Foram desmontados e reconstruídos em terreno mais alto para evitar a inundação do reservatório de Aswan; a operação tornou-se símbolo da campanha internacional de salvamento da Núbia.
+{% endcapture %}
+{% capture abu_essential %}
+Fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor.
+{% endcapture %}
+{% capture abu_observation %}
+<p>Fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor. A iluminação interior e o alinhamento solar são temas de interpretação, não espetáculo garantido na visita comum.</p>
+{% endcapture %}
+{% capture abu_access %}
+<p>O portal oficial de venda consultado em 16/12/2026 apresenta <strong>EGP 822</strong> para adulto estrangeiro, enquanto a tabela PDF ministerial e a página do Ministério publicam <strong>EGP 750</strong>. A referência provisória é EGP 822, por ser o valor exibido no fluxo de venda; confirmar o preço final no checkout e se o ingresso cobre os dois templos. Transporte e serviços do operador são cobrados à parte. <a href="https://egymonuments.com/locations/details/AbuSimbel">Portal oficial de venda — Abu Simbel</a> · <a href="https://egymonuments.gov.eg/archaeological-sites/abu-simbel/">Página do Ministério — Abu Simbel</a> · <a href="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf">Tabela ministerial (PDF)</a>.</p>
+{% endcapture %}
+{% capture abu_care %}
+<p>Levar água, proteção solar e itens pessoais necessários para um dia extenso. Confirmar conforto do veículo, paradas, alimentação, checkpoints e retorno. Não programar outra atração exigente no mesmo dia.</p>
+{% endcapture %}
+{% capture abu_hours %}
+<p><strong>Horário publicado pelo Ministério: 06h–17h, diariamente.</strong> O portal oficial de venda informa última entrada às 16h no horário de inverno. Não tratar 17h como horário de última admissão: planejar chegada até 16h e reconfirmar a regra na data da visita. <a href="https://egymonuments.gov.eg/archaeological-sites/abu-simbel/">Ministério — Abu Simbel</a> · <a href="https://egymonuments.com/locations/details/AbuSimbel">Portal oficial — horário e última entrada</a>.</p>
+{% endcapture %}
+{% include trip/experience-card.html
   heading_level="5"
   title="Abu Simbel — templos de Ramsés II e Nefertari"
+  priority="complementary"
   image="https://commons.wikimedia.org/wiki/Special:FilePath/Abu_Simbel.jpg?width=960"
   image_alt="Templos de Abu Simbel"
-  image_caption=visit_abu_caption
-  intro=visit_abu_intro
-  essential=visit_abu_essential
-  origin="Aswan"
-  dynamics="Bate-volta · retorno à mesma hospedagem"
-  total_duration="Cerca de 10 h"
-  total_duration_note="Jornada porta a porta estimada; confirmar com o operador"
-  primary_mode="Excursão rodoviária compartilhada"
-  primary_mode_note="Modalidade de referência do roteiro"
+  image_caption=abu_caption
+  intro=abu_intro
+  essential=abu_essential
+  stat1_label="Duração estimada"
+  stat1_icon="/assets/icons/timer.svg"
+  stat1_value="1 h 30 min–2 h"
+  stat1_note="Tempo no sítio; deslocamento desde Aswan é apresentado acima"
+  stat2_label="Esforço físico"
+  stat2_icon="/assets/icons/footsteps.svg"
+  stat2_value="Moderado (estimativa)"
+  stat2_note="Percurso no complexo; estrada longa não incluída neste indicador"
+  stat3_label="Funcionamento"
+  stat3_icon="/assets/icons/clock.svg"
+  stat3_value="Diariamente · 06h–17h"
+  stat3_note="Última entrada pode ocorrer antes do fechamento"
   detail1_title="O que observar"
-  detail1_content=visit_abu_detail_1
-  detail2_title="Percurso e duração"
-  detail2_content=visit_abu_detail_2
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=visit_abu_detail_3
-  detail4_title="Conforto e cuidados"
-  detail4_content=visit_abu_detail_4
-  detail5_title="Como encaixar no roteiro"
-  detail5_content=visit_abu_detail_5
-  detail6_title="Modalidades e alternativas"
-  detail6_content=visit_abu_detail_6
-  detail7_title="Horário de funcionamento"
-  detail7_content=visit_abu_detail_7
+  detail1_content=abu_observation
+  detail2_title="Acesso, ingressos e custo"
+  detail2_content=abu_access
+  detail3_title="Conforto e cuidados"
+  detail3_content=abu_care
+  detail4_title="Horário de funcionamento"
+  detail4_content=abu_hours
 %}
 
 ##### Edfu e Kom Ombo

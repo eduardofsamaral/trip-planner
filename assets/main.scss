@@ -2014,3 +2014,15 @@ img { border-radius: 12px; }
   .tabs__panel[hidden] { display: block !important; break-inside: auto; }
   .tabs__panel + .tabs__panel { break-before: page; }
 }
+
+/* VisitCard — logística do deslocamento separada da ficha da atração. */
+.visit-card { margin: 1rem 0 1.25rem; padding: 1rem; border: 1px solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-xl); background: var(--ds-semantic-color-surface); }
+.visit-card__header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .35rem 1rem; margin-bottom: .75rem; }
+.visit-card__title { margin: 0; color: var(--ds-semantic-color-text); font-size: 1.05rem; }
+.visit-card__route { margin: 0; color: var(--ds-semantic-color-text-muted); }
+.visit-card__stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr)); gap: .65rem; }
+.visit-card__summary { margin-top: .85rem; }
+.visit-card__disclosure { margin-top: .85rem; padding-top: .75rem; border-top: 1px solid var(--ds-semantic-color-border-subtle); }
+.visit-card__disclosure-summary { cursor: pointer; color: var(--ds-semantic-color-text); font-weight: var(--ds-semantic-font-weight-semibold); }
+.visit-card__details { display: grid; gap: .8rem; padding-top: .8rem; }
+@media (max-width: 600px) { .visit-card { padding: .8rem; } .visit-card__stats { grid-template-columns: 1fr; } }
