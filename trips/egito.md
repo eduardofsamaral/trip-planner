@@ -696,7 +696,7 @@ A necrópole de Saqqara e o Museu a Céu Aberto de Mênfis ficam ao sul do Cairo
   stat3_icon="/assets/icons/map-pin.svg"
   stat3_value="Cairo/Gizé"
   stat4_label="Modalidade de referência"
-  stat4_icon="/assets/icons/bus.svg"
+  stat4_icon="/assets/icons/car.svg"
   stat4_value="Motorista privado ou excursão organizada"
   stat4_note="Confirmar roteiro, espera, ingressos e retorno"
   summary=saqqara_summary
@@ -1593,7 +1593,7 @@ Dendera é um bate-volta rodoviário desde Luxor, normalmente de meio dia longo.
   stat3_icon="/assets/icons/map-pin.svg"
   stat3_value="Luxor"
   stat4_label="Modalidade de referência"
-  stat4_icon="/assets/icons/bus.svg"
+  stat4_icon="/assets/icons/car.svg"
   stat4_value="Transfer privado ou excursão organizada"
   stat4_note="Para o circuito combinado, exigir operador experiente e autorização confirmada"
   summary=dendera_summary
