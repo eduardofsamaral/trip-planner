@@ -448,7 +448,7 @@ def validate(path):
             raise ValueError("stay-card: esperado ao menos um painel factual")
         for panel in fact_panels:
             titles = [
-                node for node in descendants(panel, "p")
+                node for node in descendants(panel, "h6")
                 if has_class(node, "stay-card__fact-title")
             ]
             values = [
@@ -457,7 +457,7 @@ def validate(path):
             ]
             if len(titles) != 1 or len(values) != 1:
                 raise ValueError(
-                    "stay-card: cada painel deve conter um título e um conteúdo em contêineres neutros"
+                    "stay-card: cada painel deve conter um título H6 e um conteúdo em contêineres neutros"
                 )
             if not descendants(titles[0], "strong"):
                 raise ValueError("stay-card: título do painel deve ter texto em destaque")
