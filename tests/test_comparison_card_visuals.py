@@ -91,7 +91,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
 
     def test_shared_indicator_surface_and_icon_alignment_are_consistent(self):
         self.assertRegex(SCSS, r"\.atlas-indicator\s*\{[^}]*background:\s*var\(--ds-semantic-color-surface-card\)")
-        self.assertRegex(SCSS, r"\.atlas-indicator\s*\{[^}]*border:\s*1px solid var\(--ds-semantic-color-border-subtle\)")
+        self.assertRegex(SCSS, r"\.atlas-indicator\s*\{[^}]*border:\s*var\(--ds-semantic-border-width\) solid var\(--ds-semantic-color-border-subtle\)")
         self.assertRegex(SCSS, r"\.atlas-indicator\s*\{[^}]*border-radius:\s*var\(--ds-semantic-radius-lg\)")
         self.assertRegex(SCSS, r"\.atlas-indicator__icon\s*\{[^}]*grid-column:\s*2")
         self.assertRegex(SCSS, r"\.atlas-indicator__icon\s*\{[^}]*width:\s*1\.5rem")

@@ -925,7 +925,7 @@ img { border-radius: 12px; }
 .restaurant-card--compact .restaurant-card__restaurant-credit { margin: .35rem 0 .75rem; color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); line-height: 1.4; text-align: left; }
 .restaurant-card--compact .restaurant-card__restaurant-credit a { color: inherit; text-decoration: underline; }
 .restaurant-card--compact .restaurant-card__facts { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: .7rem 0 1rem; }
-.restaurant-card--compact .restaurant-card__chip { display: inline-flex; align-items: center; gap: .35rem; min-width: 0; max-width: 100%; padding: .22rem .5rem; border: 1px solid var(--ds-semantic-color-border-subtle); border-radius: 999px; background: var(--ds-semantic-color-surface-card); color: var(--ds-semantic-color-text-secondary); font-size: .7rem; font-weight: var(--ds-semantic-font-weight-semibold); line-height: var(--ds-semantic-line-height-compact); }
+.restaurant-card--compact .restaurant-card__chip { display: inline-flex; align-items: center; gap: var(--ds-semantic-space-xs); min-width: 0; max-width: 100%; padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm); border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-pill); background: var(--ds-semantic-color-surface-card); color: var(--ds-semantic-color-text-secondary); font-size: .7rem; font-weight: var(--ds-semantic-font-weight-semibold); line-height: var(--ds-semantic-line-height-compact); }
 .restaurant-card--compact .restaurant-card__chip img { display: block; flex: 0 0 16px; width: 16px; height: 16px; max-width: 16px; max-height: 16px; margin: 0; padding: 0; object-fit: contain; border: 0; border-radius: 0; opacity: .82; }
 .restaurant-card--compact .restaurant-card__more { margin: .15rem 0 0; padding-top: .7rem; border-top: 1px solid var(--ds-semantic-color-border-subtle); }
 .restaurant-card--compact .restaurant-card__more > summary { display: flex; align-items: center; justify-content: space-between; gap: .6rem; width: 100%; color: var(--ds-semantic-color-accent-strong); cursor: pointer; list-style: none; font-size: .72rem; font-weight: 700; line-height: 1.4; }
@@ -1555,7 +1555,7 @@ img { border-radius: 12px; }
 .food-card--dish .food-card__dish-summary { min-width: 0; }
 .food-card--dish .food-card__lead { max-width: 72ch; margin: .05rem 0 .45rem; font-size: .88rem; line-height: 1.48; }
 .food-card--dish .food-card__facts { display: flex; flex-wrap: wrap; gap: .35rem; margin: 0; }
-.food-card--dish .food-card__chip { display: inline-flex; align-items: center; gap: .35rem; padding: .22rem .5rem; border: 1px solid var(--ds-semantic-color-border-subtle); border-radius: 999px; background: var(--ds-semantic-color-surface-card); color: var(--ds-semantic-color-text-secondary); font-size: .7rem; line-height: 1.35; }
+.food-card--dish .food-card__chip { display: inline-flex; align-items: center; gap: var(--ds-semantic-space-xs); padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm); border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-pill); background: var(--ds-semantic-color-surface-card); color: var(--ds-semantic-color-text-secondary); font-size: .7rem; line-height: 1.35; }
 .food-card--dish .food-card__chip img { display: block; flex: 0 0 16px; width: 16px; height: 16px; object-fit: contain; opacity: .82; }
 .food-card--dish .food-card__chip > span { min-width: 0; }
 .food-card--dish .food-card__more { margin: .15rem 0 0; padding-top: .7rem; border-top: 1px solid var(--ds-semantic-color-border-subtle); }
@@ -1659,15 +1659,15 @@ img { border-radius: 12px; }
   grid-template-columns: minmax(0, 1fr) 1.5rem;
   grid-template-rows: auto auto;
   align-items: start;
-  column-gap: .7rem;
+  column-gap: var(--ds-semantic-space-md);
   min-width: 0;
   padding: .7rem .85rem;
-  border: 1px solid var(--ds-semantic-color-border-subtle);
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
   border-radius: var(--ds-semantic-radius-lg);
   background: var(--ds-semantic-color-surface-card);
   color: var(--ds-semantic-color-text-primary);
 }
-.atlas-indicator__content { grid-column: 1; grid-row: 1 / span 2; display: grid; align-content: start; gap: .2rem; min-width: 0; }
+.atlas-indicator__content { grid-column: 1; grid-row: 1 / span 2; display: grid; align-content: start; gap: var(--ds-semantic-space-2xs); min-width: 0; }
 .atlas-indicator__label { color: var(--ds-semantic-color-text-secondary); font-family: var(--ds-semantic-font-family-body); font-size: .68rem; font-weight: var(--ds-semantic-font-weight-extrabold); letter-spacing: var(--ds-semantic-letter-spacing-label); line-height: var(--ds-semantic-line-height-compact); text-transform: uppercase; overflow-wrap: anywhere; }
 .atlas-indicator__value { color: var(--ds-semantic-color-accent-strong); font-family: var(--ds-semantic-font-family-body); font-size: .95rem; font-weight: var(--ds-semantic-font-weight-bold); line-height: var(--ds-semantic-line-height-compact); overflow-wrap: anywhere; }
 .atlas-indicator__note { grid-column: 1; color: var(--ds-semantic-color-text-secondary); font-family: var(--ds-semantic-font-family-body); font-size: .76rem; line-height: 1.45; overflow-wrap: anywhere; }
@@ -1754,12 +1754,12 @@ img { border-radius: 12px; }
   display: inline-flex;
   flex: 0 1 auto;
   align-items: center;
-  gap: .35rem;
+  gap: var(--ds-semantic-space-xs);
   min-width: 0;
   max-width: 100%;
-  padding: .22rem .5rem;
-  border: 1px solid var(--ds-semantic-color-border-subtle);
-  border-radius: 999px;
+  padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm);
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-pill);
   background: var(--ds-semantic-color-surface-card);
   color: var(--ds-semantic-color-text-secondary);
   box-shadow: none;
@@ -1827,17 +1827,17 @@ img { border-radius: 12px; }
 /* InfoSection: contrato visual compartilhado para subseções informativas. */
 .info-section {
   min-width: 0;
-  padding: .75rem .85rem;
-  border: 1px solid var(--ds-semantic-color-border-subtle);
+  padding: var(--ds-semantic-space-md) .85rem;
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
   border-radius: var(--ds-semantic-radius-md);
   background: var(--ds-semantic-color-surface-soft);
 }
 .info-section__title {
   display: flex;
   align-items: center;
-  gap: .5rem;
-  margin: 0 0 .5rem;
-  padding-bottom: .45rem;
+  gap: var(--ds-semantic-space-sm);
+  margin: 0 0 var(--ds-semantic-space-sm);
+  padding-bottom: var(--ds-semantic-space-sm);
   border-bottom: 1px solid var(--ds-semantic-color-border-subtle);
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-xs);

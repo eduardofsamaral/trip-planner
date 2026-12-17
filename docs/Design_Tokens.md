@@ -6,7 +6,7 @@ permalink: /metodo/design-tokens/
 
 # Design Tokens — Sistema Visual do Site
 
-**Versão:** 2.4  
+**Versão:** 2.5  
 **Fonte de implementação:** `assets/main.scss`, bloco `:root`. A nomenclatura vigente usa camadas `--ds-primitive-*`, `--ds-semantic-*` e papéis de tema `--theme-*`.  
 **Escopo:** tokens semânticos para a interface publicada. Não define a estrutura HTML nem o layout de componentes.
 
@@ -77,6 +77,8 @@ Famílias tipográficas: `--ds-semantic-font-family-body` mantém a pilha sem se
 
 ### Espaçamento
 
+Os consumidores mapeiam intervalos recorrentes para a escala por intenção: `2xs` para microgaps, `xs` para espaços compactos, `sm` para separações curtas, `md` para padding/gap médio, `lg` para ritmo padrão e `xl` para separações amplas. Valores de composição que não correspondem à escala permanecem locais quando sua diferença é deliberada.
+
 | Token | Valor | Uso típico |
 |---|---:|---|
 | `--ds-semantic-space-2xs` | `.2rem` | Microgap |
@@ -87,6 +89,8 @@ Famílias tipográficas: `--ds-semantic-font-family-body` mantém a pilha sem se
 | `--ds-semantic-space-xl` | `1.25rem` | Separação ampla |
 
 ### Forma, elevação e interação
+
+A escala de raios semânticos existente (`sm`, `md`, `lg` e `pill`) deve ser consumida conforme a intenção do contorno. `pill` representa elementos cápsula, como chips; os demais raios representam superfícies com cantos progressivamente mais arredondados. A espessura de borda compartilhada usa `--ds-semantic-border-width`.
 
 | Token | Intenção |
 |---|---|
