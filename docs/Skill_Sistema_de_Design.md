@@ -6,7 +6,7 @@ permalink: /metodo/sistema-de-design/
 
 # Skill — Sistema de Design
 
-**Versão:** 1.4  
+**Versão:** 1.5  
 **Projeto:** Planejador de Viagens  
 **Escopo:** governança da linguagem visual, tokens, temas, componentes visuais e validação da interface publicada.
 
@@ -124,7 +124,7 @@ Não codificar nomes de temas nos tokens semânticos. Não criar token cujo nome
 
 A tipografia deve ser definida por função e hierarquia, não por ajustes arbitrários em cada seletor.
 
-- Na implementação atual, `--atlas-font-display` representa Manrope para títulos editoriais e destaques, e `--atlas-font-body` representa a família funcional sem serifa para corpo, interface e informação operacional.
+- Na implementação atual, `--ds-semantic-font-family-display` representa Manrope para títulos editoriais e destaques, e `--ds-semantic-font-family-body` representa a família funcional sem serifa para corpo, interface e informação operacional.
 - Os prefixos `--atlas-*` são nomes existentes da implementação, não a nomenclatura-alvo da arquitetura. A migração deverá mapear esses valores para tokens `--ds-*` conforme sua função, sem renomeação automática nem aliases redundantes.
 - Escalas de tamanho, pesos e entrelinhas devem ser centralizados quando houver intenção recorrente.
 - Tamanhos fluidos e dimensões tipográficas intrínsecas de um componente podem permanecer locais quando justificadas.
@@ -385,3 +385,11 @@ Não mesclar PR nem alterar a estrutura do Atlas mestre como consequência autom
 - **1.2 — 17/12/2026:** revisão intermediária de catálogo, posteriormente separado da Skill para preservar seu escopo genérico.
 - **1.1 — 16/12/2026:** amplia a taxonomia para componentes estruturais, navegação, percurso e informação operacional; distingue componentes implementados, padrões documentados, candidatos e legado; acrescenta critérios de extração, estados de interação, mídia, ícones e degradação progressiva.
 - **1.0 — 16/12/2026:** criação da Skill de Sistema de Design após aprovação da arquitetura e da matriz da Issue #228. Estabelece camadas de tokens, temas, contratos visuais, integração CSS/JavaScript, acessibilidade, testes e governança de migração.
+
+## 13. Migração dos componentes gerais
+
+Os componentes gerais devem consumir os tokens semânticos já existentes sempre que a intenção coincidir: pesos funcionais, espaçamentos recorrentes, raios, espessura de borda, estados, foco e movimento. Não criar aliases para valores apenas próximos. Geometria de composição (proporção de mídia, dimensões de mapa, grids e breakpoints) permanece no contrato local quando não houver recorrência semântica demonstrada.
+
+Manter explicitamente distintos o estado operacional do roteiro, a prioridade editorial, os fatos descritivos de região e a severidade de alertas e condições decisórias. Não converter esses conceitos em Chip ou Indicator por conveniência visual. Conteúdo decisório permanece visível fora de disclosures. A preferência `prefers-reduced-motion` deve reduzir animações e transições não essenciais sem remover feedback ou estados.
+
+**Histórico:** **1.5 — 17/12/2026:** atualiza a nomenclatura tipográfica para `--ds-semantic-*` e consolida os limites de migração dos componentes gerais.
