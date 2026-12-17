@@ -340,7 +340,7 @@ Regras de aplicação:
 
 ### 3.1.2 Sistema tipográfico e consistência visual
 
-- **Tipografia editorial:** serifas (atualmente Georgia/Times) para títulos de destino e títulos de cards quando reforçarem o caráter editorial.
+- **Tipografia editorial:** Manrope, sem serifa, para títulos de destino e títulos de cards quando reforçarem o caráter editorial.
 - **Tipografia funcional:** sans-serif do sistema para corpo, navegação, indicadores, metadados, fontes, legendas e controles.
 - **Texto de leitura:** manter corpo, entrelinha, largura de linha e contraste consistentes; não usar caixa alta em parágrafos.
 - **Rótulos:** caixa alta e tracking são permitidos apenas em rótulos curtos, como eyebrow, categoria e legenda de indicador.
