@@ -406,7 +406,11 @@ Com Cairo/Gizé e Luxor apenas, reservar aproximadamente 10–13 dias incluindo 
 
 <!-- PUBLIC:START -->
 
-<section class="trip-city-section" aria-labelledby="cairo-gize-title" markdown="1">
+<div class="trip-city-navigation tabs" data-tabs="city-navigation" markdown="1">
+
+{% include trip/city-navigation.html %}
+
+<section class="trip-city-section tabs__panel" id="city-base-panel-cairo-gize" data-tab-panel="cairo-gize" aria-labelledby="city-base-tab-cairo-gize" markdown="1">
 
 {% include trip/city-chapter.html name="Cairo/Gizé" id="cairo-gize" %}
 
@@ -881,7 +885,7 @@ A síntese destaca candidatos com ação definida: cotação prioritária ou ref
 
 </section>
 
-<section class="trip-city-section" aria-labelledby="aswan-title" markdown="1">
+<section class="trip-city-section tabs__panel" id="city-base-panel-aswan" data-tab-panel="aswan" aria-labelledby="city-base-tab-aswan" markdown="1">
 
 {% include trip/city-chapter.html name="Aswan" id="aswan" %}
 
@@ -1216,7 +1220,7 @@ Fontes consultadas em 15/12/2026: [Holiday in Egypt — áreas de hospedagem em 
 
 </section>
 
-<section class="trip-city-section" aria-labelledby="luxor-title" markdown="1">
+<section class="trip-city-section tabs__panel" id="city-base-panel-luxor" data-tab-panel="luxor" aria-labelledby="city-base-tab-luxor" markdown="1">
 
 {% include trip/city-chapter.html name="Luxor" id="luxor" %}
 
@@ -1632,6 +1636,8 @@ Fontes: <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — fai
 **Fontes de contexto:** [Experience Egypt — culinária egípcia](https://www.experienceegypt.eg/files/Nile%20Valley-Eng.pdf); [EgyptTravel — pratos e cozinhas regionais](https://egypttravel.com/dining/); [Egyptian Streets — história do Abou Tarek](https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/). Consulta: 13/12/2026.
 
 </section>
+
+</div>
 
 <section class="trip-city-section trip-city-section--connection" aria-labelledby="cairo-connection-title" markdown="1">
 

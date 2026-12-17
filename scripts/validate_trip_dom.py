@@ -179,13 +179,35 @@ def validate(path):
         raise ValueError(f"esperadas quatro seções de cidade; encontradas {len(city_sections)}")
 
     seen = set()
+    tab_panels = []
     for section in city_sections:
+        panel_id = section.attrs.get("data-tab-panel")
         labelledby = section.attrs.get("aria-labelledby")
-        if labelledby not in EXPECTED:
-            raise ValueError(f"aria-labelledby inesperado: {labelledby!r}")
-        if labelledby in seen:
-            raise ValueError(f"capítulo duplicado: {labelledby}")
-        seen.add(labelledby)
+        if panel_id:
+            chapter_id = f"{panel_id}-title"
+            expected_tab_id = f"city-base-tab-{panel_id}"
+            if labelledby != expected_tab_id:
+                raise ValueError(f"{panel_id}: aria-labelledby não aponta para a aba correspondente")
+            tab_buttons = [
+                node for node in all_nodes
+                if node.tag == "button"
+                and node.attrs.get("id") == expected_tab_id
+                and node.attrs.get("role") == "tab"
+                and node.attrs.get("aria-controls") == section.attrs.get("id")
+                and node.attrs.get("data-tab-trigger") == panel_id
+            ]
+            if len(tab_buttons) != 1:
+                raise ValueError(f"{panel_id}: botão de aba ausente ou com aria-controls incorreto")
+            tab_panels.append(section)
+        else:
+            chapter_id = labelledby
+            if labelledby not in EXPECTED:
+                raise ValueError(f"aria-labelledby inesperado: {labelledby!r}")
+        if chapter_id not in EXPECTED:
+            raise ValueError(f"capítulo inesperado: {chapter_id!r}")
+        if chapter_id in seen:
+            raise ValueError(f"capítulo duplicado: {chapter_id}")
+        seen.add(chapter_id)
 
         headings = [
             node for node in descendants(section)
@@ -193,19 +215,19 @@ def validate(path):
         ]
         title_nodes = [
             node for node in headings
-            if node.tag == "h3" and node.attrs.get("id") == labelledby
+            if node.tag == "h3" and node.attrs.get("id") == chapter_id
         ]
         if len(title_nodes) != 1:
-            raise ValueError(f"{labelledby}: título h3 não corresponde ao aria-labelledby")
+            raise ValueError(f"{chapter_id}: título h3 não corresponde ao identificador do capítulo")
         if not headings or headings[0] is not title_nodes[0]:
-            raise ValueError(f"{labelledby}: o título do capítulo não é o primeiro heading")
+            raise ValueError(f"{chapter_id}: o título do capítulo não é o primeiro heading")
 
         actual = [
             " ".join(node.text_content().split())
             for node in headings
             if node.tag == "h4"
         ]
-        expected = EXPECTED[labelledby]
+        expected = EXPECTED[chapter_id]
         cursor = 0
         for label in expected:
             try:
@@ -502,6 +524,23 @@ def validate(path):
             "esperados três cards de transporte local (Cairo e Gizé, Aswan e Luxor); "
             f"encontrados {local_count}"
         )
+
+    if len(tab_panels) != 3:
+        raise ValueError(f"esperados três painéis de cidades-base turísticas; encontrados {len(tab_panels)}")
+    tab_wrappers = [
+        node for node in descendants(content, "div")
+        if node.attrs.get("data-tabs") == "city-navigation"
+    ]
+    if len(tab_wrappers) != 1:
+        raise ValueError(f"esperado um wrapper CityNavigation; encontrados {len(tab_wrappers)}")
+    if any(not any(parent is tab_wrappers[0] for parent in ancestors(panel)) for panel in tab_panels):
+        raise ValueError("painel turístico fora do wrapper CityNavigation")
+    technical_sections = [
+        section for section in city_sections
+        if has_class(section, "trip-city-section--connection")
+    ]
+    if len(technical_sections) != 1 or technical_sections[0].attrs.get("data-tab-panel"):
+        raise ValueError("a conexão técnica do Cairo deve permanecer fora das abas")
 
     missing = sorted(set(EXPECTED) - seen)
     if missing:
