@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.50
+**Versão:** 5.51
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -1087,6 +1087,11 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 - Preservar tamanhos, pesos declarados, entrelinhas, cores e espaçamentos existentes. Ajustes de composição só podem ocorrer após evidência de quebra ou clipping em validação responsiva.
 - Não aplicar Manrope aos indicadores e chips: seus contratos funcionais continuam vinculados a `--atlas-font-body`.
 
+
+### 5.51 — 17/12/2026: contratos visuais compartilhados
+
+- Distingue contratos visuais, componentes de domínio e padrões de composição.
+- `RestaurantCard` e `StayCard` podem compor `EntityCard`, `EntityHeader` e `InfoSection`, mantendo independentes dados, campos, regras e estados.
 
 ### 5.50 — 17/12/2026: separação dos cards de estabelecimentos
 
