@@ -161,8 +161,10 @@ class ComparisonCardVisualTests(unittest.TestCase):
 
 
     def test_editorial_display_font_uses_manrope_and_body_font_remains_system_sans(self):
-        self.assertIn('--ds-semantic-font-family-body: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;', SCSS)
-        self.assertIn('--ds-semantic-font-family-display: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;', SCSS)
+        self.assertIn('--ds-primitive-font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;', SCSS)
+        self.assertIn('--ds-semantic-font-family-body: var(--ds-primitive-font-body);', SCSS)
+        self.assertIn('--ds-primitive-font-display: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;', SCSS)
+        self.assertIn('--ds-semantic-font-family-display: var(--ds-primitive-font-display);', SCSS)
         self.assertIn('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap', SCSS)
 
     def test_transport_option_durations_use_the_shared_sans_serif_font(self):
