@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 1.0  
+**Versão:** 1.1  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -40,8 +40,8 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Relações:** usa `Indicator`; pode conter `Disclosure`; não deve usar `Chip` para substituir informação estruturada.
 - **Observação de migração:** manter a ordem editorial e a distinção entre prioridade, estado operacional e alerta.
 
-#### ListItemCard — comida ou bebida
-- **Estado e referência:** implementado em `_includes/trip/food-card.html`.
+#### CardListItem — item de lista para comida ou bebida
+- **Estado e referência:** implementado em `_includes/trip/food-card.html`; o nome do include permanece descritivo da implementação atual.
 - **Finalidade/contexto:** apresentar um prato ou bebida, sua identidade, características e contexto gastronômico.
 - **Estrutura e hierarquia:** imagem ou fallback; nome e identificação; descrição curta; metadados compactos; conteúdo complementar sobre ingredientes, experiência, onde encontrar e fontes.
 - **Dados e variações:** título, imagem/alt, contexto, descrição, até os metadados relevantes, detalhes, localização, fontes e cautelas.
@@ -93,7 +93,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Tokens:** texto, superfície suave, borda, raio pill, espaçamento, ícone e foco quando interativo.
 - **Estados/interação:** não interativo por padrão; se houver ação, deve usar semântica e foco de controle apropriados.
 - **Responsividade/acessibilidade:** quebrar em múltiplas linhas sem truncar informação; rótulos acessíveis não podem depender apenas de tooltip ou ícone.
-- **Relações:** usado por `ListItemCard` e `EntityCard`; nunca substituir `Indicator`.
+- **Relações:** usado por `CardListItem` e `EntityCard`; nunca substituir `Indicator`.
 
 #### RegionCard — comparação de regiões
 - **Estado e referência:** implementado em `_includes/trip/region-card.html`.
@@ -217,7 +217,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Estrutura:** mensagem explícita, contexto e nível quando relevante; ícone/cor apenas como reforço.
 - **Tokens:** superfície, texto e borda semânticos por estado, espaçamento e foco se interativo.
 - **Responsividade/acessibilidade:** mensagem permanece visível, legível e identificável sem cor; conteúdo decisório não pode ser recolhido.
-- **Relações:** pode aparecer em `ListItemCard`, `EntityCard`, `StatusCard` e outros contextos; não é prioridade editorial.
+- **Relações:** pode aparecer em `CardListItem`, `EntityCard`, `StatusCard` e outros contextos; não é prioridade editorial.
 
 #### Disclosure
 - **Estado:** padrão documentado baseado em `details/summary` nativos; não requer include genérico por padrão.
@@ -241,10 +241,13 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Estrutura:** lista ou grade de itens, com espaçamento e comportamento responsivo consistentes.
 - **Tokens:** espaçamento e regras de layout; dimensões estruturais permanecem locais quando não compartilhadas.
 - **Responsividade/acessibilidade:** ordem de leitura preservada; usar semântica de lista quando os itens formarem uma coleção.
-- **Relações:** contém `HighlightCard`, `ListItemCard` ou `EntityCard`; nunca altera o contrato individual desses componentes.
+- **Relações:** contém `HighlightCard`, `CardListItem` ou `EntityCard`; nunca altera o contrato individual desses componentes.
+
+**Nomenclatura:** `CardListItem` identifica o item individual; `CardList` identifica o contêiner/coleção. O item não precisa ser filho técnico direto de um include chamado `card-list`; a relação é conceitual e de composição. O nome do arquivo Liquid pode continuar refletindo o domínio (`food-card.html`) enquanto não houver decisão de renomear a implementação.
 
 **Regra de manutenção do catálogo:** mudanças em estrutura, hierarquia, tokens, estados ou responsividade de um componente devem atualizar esta ficha e a implementação correspondente na mesma alteração. As Skills de domínio podem detalhar campos e regras de conteúdo, mas não redefinir contratos visuais aqui estabelecidos. A Skill Editorial pode explicar composição e uso em páginas, mas não criar uma segunda versão desses contratos.
 
 ## Histórico
 
+- **1.1 — 17/12/2026:** renomeia `ListItemCard` para `CardListItem`, alinhando o nome do item à convenção `CardList` sem alterar o include de implementação.
 - **1.0 — 17/12/2026:** separação do catálogo específico do projeto da Skill genérica de Sistema de Design. Consolida contratos, referências de implementação e pendências de migração dos componentes atuais.
