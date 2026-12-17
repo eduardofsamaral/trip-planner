@@ -65,7 +65,9 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertNotIn("has_effort", experience)
         self.assertNotIn("Atenção ao percurso:", experience)
         self.assertIn("footsteps.svg", (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
-        self.assertIn("append: detail_icon | relative_url", experience)
+        self.assertIn('append: detail_icon', experience)
+        info = (ROOT / "_includes" / "trip" / "info-section.html").read_text(encoding="utf-8")
+        self.assertIn("include.icon | relative_url", info)
         self.assertNotIn("{{ detail_icon }}", experience)
 
     def test_all_card_types_use_the_shared_indicator_include(self):
