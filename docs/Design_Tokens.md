@@ -40,12 +40,12 @@ permalink: /metodo/design-tokens/
 | Token | Intenção |
 |---|---|
 | `--atlas-font-body` | Família sem serifa para texto e interface |
-| `--atlas-font-display` | Família serifada para títulos editoriais |
+| `--atlas-font-display` | Manrope, sem serifa, para títulos editoriais e destaques tipográficos |
 | `--atlas-font-size-xs/sm/md/lg` | Escala compacta de texto |
 | `--atlas-line-height-tight` | Entrelinha de títulos |
 | `--atlas-line-height-body` (`1.68`) | Entrelinha de leitura |
 
-Famílias tipográficas: `--atlas-font-body` concentra a pilha sem serifa do sistema; `--atlas-font-display` concentra Georgia/Times para títulos editoriais. Os consumidores devem usar os tokens, não repetir as pilhas diretamente. Quando o tamanho corresponde exatamente à escala compacta, usar `--atlas-font-size-xs/sm/md/lg`; valores fluidos (`clamp`) e tamanhos específicos de componentes permanecem explícitos. Títulos com entrelinha de `1.2` usam `--atlas-line-height-tight`. A distinção tipográfica é intencional: fichas editoriais de atrações, pratos e restaurantes usam a serifada nos títulos; cards comparativos e operacionais de regiões, hospedagem, transporte e orientações práticas (incluindo segurança, costumes e logística) mantêm a sem serifa em todos os elementos, inclusive títulos internos, valores e métricas, para leitura compacta.
+Famílias tipográficas: `--atlas-font-body` mantém a pilha sem serifa nativa do sistema para corpo, interface e informação funcional; `--atlas-font-display` usa Manrope para títulos editoriais e destaques tipográficos. Manrope é carregada pelo Google Fonts com `display=swap`; a pilha local sem serifa funciona como fallback quando a rede ou o serviço externo não estiver disponível. Os consumidores devem usar os tokens, não repetir as pilhas diretamente. Quando o tamanho corresponde exatamente à escala compacta, usar `--atlas-font-size-xs/sm/md/lg`; valores fluidos (`clamp`) e tamanhos específicos de componentes permanecem explícitos. Títulos com entrelinha de `1.2` usam `--atlas-line-height-tight`. A distinção tipográfica é intencional: fichas editoriais de atrações, pratos e restaurantes usam Manrope nos títulos; cards comparativos e operacionais de regiões, hospedagem, transporte e orientações práticas (incluindo segurança, costumes e logística) mantêm a sem serifa em todos os elementos, inclusive títulos internos, valores e métricas, para leitura compacta.
 
 ### Cor semântica e estados
 
