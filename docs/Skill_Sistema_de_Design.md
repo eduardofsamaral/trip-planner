@@ -380,5 +380,8 @@ Não mesclar PR nem alterar a estrutura do Atlas mestre como consequência autom
 
 ---
 
-- **1.3 — 17/12/2026:** generaliza a documentação de componentes e separa os contratos específicos do Planejador de Viagens em catálogo próprio.\n- **1.2 — 17/12/2026:** revisão intermediária de catálogo, posteriormente separado da Skill para preservar seu escopo genérico.\n- **1.1 — 16/12/2026:** amplia a taxonomia para componentes estruturais, navegação, percurso e informação operacional; distingue componentes implementados, padrões documentados, candidatos e legado; acrescenta critérios de extração, estados de interação, mídia, ícones e degradação progressiva.
+- **1.4 — 17/12/2026:** esclarece a distinção entre nomes `--atlas-*` existentes e nomenclatura-alvo `--ds-*`; consolida acessibilidade, estados e interação; corrige a formatação do histórico.
+- **1.3 — 17/12/2026:** generaliza a documentação de componentes e separa os contratos específicos do Planejador de Viagens em catálogo próprio.
+- **1.2 — 17/12/2026:** revisão intermediária de catálogo, posteriormente separado da Skill para preservar seu escopo genérico.
+- **1.1 — 16/12/2026:** amplia a taxonomia para componentes estruturais, navegação, percurso e informação operacional; distingue componentes implementados, padrões documentados, candidatos e legado; acrescenta critérios de extração, estados de interação, mídia, ícones e degradação progressiva.
 - **1.0 — 16/12/2026:** criação da Skill de Sistema de Design após aprovação da arquitetura e da matriz da Issue #228. Estabelece camadas de tokens, temas, contratos visuais, integração CSS/JavaScript, acessibilidade, testes e governança de migração.
