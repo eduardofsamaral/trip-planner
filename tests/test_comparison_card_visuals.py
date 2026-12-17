@@ -221,10 +221,6 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn('.stay-card__facts { display: grid', SCSS)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class SharedVisualContractTests(unittest.TestCase):
     def test_entity_card_is_the_shared_outer_visual_contract(self):
         restaurant = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
@@ -255,3 +251,7 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertNotIn("<dt>", STAY)
         self.assertNotIn("<dd>", STAY)
         self.assertNotIn('<section class="stay-card__fact">', STAY)
+
+
+if __name__ == "__main__":
+    unittest.main()
