@@ -332,7 +332,7 @@ A validação deve combinar camadas complementares:
 ### 12.2 Testes de contrato dos componentes
 - Confirmar a taxonomia e os usos permitidos.
 - Verificar que `Chip` e `Indicator` não compartilham variante ou contrato genérico.
-- Confirmar que restaurantes e hospedagens compartilham apresentação de `EntityCard`, sem perder seus campos e regras próprios.
+- Confirmar que componentes com apresentação compartilhada preservam os dados e as regras próprias de cada domínio.
 - Confirmar a hierarquia e posição do conteúdo de `Indicator`.
 - Garantir que alertas decisórios estejam fora de disclosures.
 
