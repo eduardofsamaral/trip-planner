@@ -212,10 +212,10 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertNotIn("Volubilis no Dia 11", self.trip)
 
     def test_pilot_scope_preserves_route_nights_and_budget_suspension(self):
-        self.assertEqual(len(re.findall(r"(?m)^  - day: \\d+$", self.trip)), 20)
+        self.assertEqual(len(re.findall(r"(?m)^  - day: \d+$", self.trip)), 20)
         self.assertIn("16 noites no destino", self.trip)
         self.assertIn("18 dias-base", self.trip)
-        self.assertIn("dias 19–20 são margens opcionais", self.trip)
+        self.assertIn("dias 19 e 20 são margens opcionais", self.trip)
         self.assertIn("Orçamento atual:** suspenso", self.trip)
         self.assertNotIn("Orçamento-base pendente de revisão", self.trip)
 
@@ -226,7 +226,7 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn("primeira partida útil", self.trip)
 
     def test_public_sections_do_not_contain_editorial_audit_notes(self):
-        public_sections = re.findall(r"<!-- PUBLIC:START -->([\\s\\S]*?)<!-- PUBLIC:END -->", self.trip)
+        public_sections = re.findall(r"<!-- PUBLIC:START -->([\s\S]*?)<!-- PUBLIC:END -->", self.trip)
         self.assertTrue(public_sections)
         for section in public_sections:
             self.assertNotRegex(section, r"(?i)auditoria editorial|nota de implementação|migração editorial")
