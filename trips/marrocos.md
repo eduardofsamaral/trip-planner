@@ -158,6 +158,163 @@ bases:
     icon_label: "Arquitetura e conexão internacional"
     nights: 1
     role: "Base funcional para a Mesquita Hassan II e o retorno por CMN."
+days:
+  - day: 1
+    base: "Em trânsito"
+    kind: "Deslocamento internacional"
+    title: "Recife → Marrakech"
+    summary: "Saída de Recife (REC) em voo internacional com conexão protegida. Países de escala e exigências de visto devem ser verificados para o passaporte brasileiro."
+    transport: "Voo internacional"
+    transport_icon: "✈️"
+  - day: 2
+    base: "Marrakech"
+    kind: "Chegada e adaptação"
+    title: "Chegada a Marrakech"
+    summary: "Imigração, bagagem, transfer previamente combinado e check-in. Manter o restante do dia livre para adaptação e passeio leve apenas se houver disposição."
+    transport: "Aeroporto RAK → hospedagem"
+    transport_icon: "🚗"
+    overnight: "Marrakech"
+    night: "1/3"
+  - day: 3
+    base: "Marrakech"
+    kind: "Medina e experiência urbana"
+    title: "Medina, souks e Jemaa el-Fna"
+    summary: "Explorar a medina a pé, com orientação inicial opcional, agrupando souks, praças e monumentos próximos. Confirmar horários de visita e ponto de encontro do riad."
+    transport: "Caminhada na medina"
+    transport_icon: "🚶"
+    overnight: "Marrakech"
+    night: "2/3"
+  - day: 4
+    base: "Marrakech"
+    kind: "Palácios e jardins"
+    title: "Palácio Bahia, El Badi e monumentos"
+    summary: "Visitar Palácio Bahia e Palácio El Badi, com Túmulos Saadianos ou Koutoubia exterior conforme ritmo e horários. Jardim Majorelle pode ser alternativa em bloco separado, fora da medina."
+    transport: "Caminhada e petit taxi"
+    transport_icon: "🚕"
+    overnight: "Marrakech"
+    night: "3/3"
+  - day: 5
+    base: "Circuito Atlas–Saara"
+    kind: "Circuito itinerante · dia 1/4"
+    title: "Marrakech → Alto Atlas → Aït Ben Haddou → Dades"
+    summary: "Saída cedo, travessia do Tizi n'Tichka e visita a Aït Ben Haddou. Continuação para a região de pernoite definida pelo operador; confirmar endereço e horário de chegada."
+    transport: "Excursão compartilhada com motorista"
+    transport_icon: "🚐"
+    overnight: "Circuito Atlas–Saara"
+    night: "1/3"
+    note: "Dia longo, com 6–7 h potenciais de direção somadas às paradas. Pernoite exato ainda não identificado."
+  - day: 6
+    base: "Circuito Atlas–Saara"
+    kind: "Circuito itinerante · dia 2/4"
+    title: "Vale do Dades → Gargantas de Todra → Merzouga"
+    summary: "Percurso por vales e gargantas, com paradas de paisagem e continuação até Merzouga. Confirmar horário de chegada, transferência ao acampamento e transporte da bagagem."
+    transport: "Veículo do operador; camelo ou 4x4 conforme pacote"
+    transport_icon: "🚐"
+    overnight: "Circuito Atlas–Saara"
+    night: "2/3"
+    note: "Confirmar banheiro privativo/compartilhado, água quente, eletricidade, roupa de cama e refeições no acampamento."
+  - day: 7
+    base: "Circuito Atlas–Saara"
+    kind: "Circuito itinerante · dia 3/4"
+    title: "Merzouga e Erg Chebbi"
+    summary: "Experiência no deserto e nas dunas, incluindo pôr do sol e atividades previstas no pacote. O tempo livre depende do operador, clima e deslocamento ao acampamento."
+    transport: "Veículo do operador; atividade no deserto a confirmar"
+    transport_icon: "🏜️"
+    overnight: "Circuito Atlas–Saara"
+    night: "3/3"
+  - day: 8
+    base: "Fez"
+    kind: "Circuito itinerante · dia 4/4 e chegada à base"
+    title: "Merzouga → Vale do Ziz → Médio Atlas → Fez"
+    summary: "Travessia rodoviária longa, com paradas conforme o operador, até Fez. Chegada, desembarque e transfer final para a hospedagem; não programar atração ou trem no mesmo dia."
+    transport: "Veículo do operador"
+    transport_icon: "🚐"
+    overnight: "Fez"
+    night: "1/4"
+    note: "Considerar 7–8 h de estrada efetiva, além das paradas. Confirmar ponto final e apoio com bagagem na medina."
+  - day: 9
+    base: "Fez"
+    kind: "Patrimônio e medina"
+    title: "Fez el-Bali e principais monumentos"
+    summary: "Explorar a medina por setores, com madraças, souks, curtumes e pausas. Priorizar as atrações com horário e acesso confirmados."
+    transport: "Caminhada na medina; petit taxi entre bairros"
+    transport_icon: "🚶"
+    overnight: "Fez"
+    night: "2/4"
+  - day: 10
+    base: "Fez"
+    kind: "Museus e cidade histórica"
+    title: "Museu Al Batha e bairros históricos"
+    summary: "Visitar o Museu Al Batha e completar a exploração urbana conforme horário de funcionamento, descanso e interesse. Al-Attarine permanece complementar, com horário e tarifa a reconfirmar."
+    transport: "Caminhada e petit taxi"
+    transport_icon: "🚕"
+    overnight: "Fez"
+    night: "3/4"
+  - day: 11
+    base: "Fez"
+    kind: "Bate-volta de dia inteiro"
+    title: "Meknes e Volubilis"
+    summary: "Bate-volta cultural prioritário, combinando a cidade imperial e o sítio arqueológico romano. Escolher entre motorista privado e trem ONCF com transferência rural previamente confirmada."
+    transport: "Motorista privado ou trem + táxi/transfer"
+    transport_icon: "🚐"
+    overnight: "Fez"
+    night: "4/4"
+    note: "Não marcar trem intermunicipal ou voo no mesmo dia. Se a ligação rural não puder ser confirmada, priorizar Meknes e reavaliar Volubilis."
+  - day: 12
+    base: "Rabat"
+    kind: "Mudança de cidade-base"
+    title: "Fez → Rabat"
+    summary: "Trem ONCF, chegada à estação indicada no bilhete, transfer/check-in e passeio leve pelo centro conforme horário e disposição."
+    transport: "Trem ONCF"
+    transport_icon: "🚆"
+    overnight: "Rabat"
+    night: "1/2"
+  - day: 13
+    base: "Rabat"
+    kind: "Patrimônio urbano"
+    title: "Kasbah dos Oudaias, Torre Hassan e Mausoléu"
+    summary: "Agrupar os monumentos do centro e a Kasbah por proximidade. Confirmar horários do mausoléu e deixar Chellah para um bloco próprio."
+    transport: "Caminhada, tramway e petit taxi"
+    transport_icon: "🚊"
+    overnight: "Rabat"
+    night: "2/2"
+  - day: 14
+    base: "Rabat → Casablanca"
+    kind: "Visita e mudança de base"
+    title: "Chellah e transferência para Casablanca"
+    summary: "Reservar um bloco próprio para Chellah e, se o ritmo e os horários permitirem, seguir de trem para Casablanca no fim do dia. Essa sequência é a referência condicional para manter duas noites em Rabat e uma em Casablanca."
+    transport: "Táxi/tram até Chellah; trem ONCF Rabat → Casablanca"
+    transport_icon: "🚆"
+    overnight: "Casablanca"
+    night: "1/1"
+    note: "Confirmar horário de Chellah, tempo de visita e trem. Se a transferência no mesmo dia ficar apertada, reavaliar a distribuição de noites antes de fixar datas."
+  - day: 15
+    base: "Casablanca"
+    kind: "Visita e retorno internacional"
+    title: "Mesquita Hassan II e centro Art Déco"
+    summary: "Visita guiada à Mesquita Hassan II e passeio curto pelo centro, condicionados à sessão disponível e ao horário do voo. Priorizar a mesquita se o tempo for limitado."
+    transport: "Tramway, petit taxi e transfer para CMN"
+    transport_icon: "🚊"
+    note: "A referência de 13 noites pressupõe saída tardia de CMN neste dia. Se o bilhete exigir pernoite adicional, acrescentar uma noite em Casablanca e revisar o orçamento."
+  - day: 16
+    base: "Em trânsito / Recife"
+    kind: "Retorno internacional"
+    title: "Casablanca → Recife"
+    summary: "Voo internacional de retorno, com conexão protegida, e chegada a Recife conforme a rota e os fusos do bilhete."
+    transport: "Voo internacional"
+    transport_icon: "✈️"
+  - day: 17
+    base: "Margem opcional"
+    kind: "Contingência"
+    title: "Margem para conexões ou atrasos"
+    summary: "Dia não programado. Usar apenas se a malha aérea, conexão protegida ou alteração operacional exigir; não é uma noite adicional aprovada."
+    note: "Não incluir no calendário-base nem no orçamento sem necessidade real."
+  - day: 18
+    base: "Margem opcional"
+    kind: "Contingência"
+    title: "Margem adicional de segurança"
+    summary: "Segundo dia de contingência opcional para conexão longa, atraso ou descanso. A viagem-base permanece estimada em 16 dias porta a porta."
+    note: "Usar somente se a combinação de voos exigir; reconfirmar duração total abaixo do limite de 30 dias."
 transfers:
   - icon: "🏜️"
     icon_label: "Circuito itinerante"
@@ -201,6 +358,8 @@ Comparar primavera e outono, especialmente abril–maio e setembro–outubro, ve
 ##### Comparativo sazonal — período principal x alternativo
 **Data da comparação:** 11/12/2026. **Escopo comum:** duas pessoas, hospedagem confortável, excursão compartilhada superior de 4 dias/3 noites pelo Atlas e Saara, chegada por Marrakech e retorno por Casablanca, roteiro de 16–18 dias porta a porta desde/para Recife.
 
+<div class="table-scroll" markdown="1">
+
 | Critério | Principal — outono/2027 | Alternativo — primavera/2027 |
 |---|---|---|
 | Janela representativa | Setembro–outubro/2027, conforme orçamento atual | 08–25/04/2027, evitando datas locais de maior movimento quando possível |
@@ -208,6 +367,10 @@ Comparar primavera e outono, especialmente abril–maio e setembro–outubro, ve
 | Atlas e Saara | Outubro é especialmente favorável ao deserto; calor diurno mais controlado e noites frias. | Março–abril também é uma boa janela para o deserto; temperaturas podem ser agradáveis, com noites frias e possibilidade de vento/areia. |
 | Lotação | Boa temporada, com demanda internacional; datas exatas e festivais podem elevar preços. | Também é alta temporada; feriados e férias europeias podem pressionar voos e riads. |
 | Orçamento para o casal | **R$ 27.140–35.900** (estimativa atual; meta de planejamento R$ 32.000). | **R$ 27.100–36.500** (estimativa modelada de paridade, com pequena margem adicional para variação de hospedagem/voos; não é cotação). |
+
+</div>
+
+<div class="table-scroll" markdown="1">
 
 | Categoria | Comparação principal x alternativa |
 |---|---|
@@ -217,6 +380,8 @@ Comparar primavera e outono, especialmente abril–maio e setembro–outubro, ve
 | Trens e transporte local | Sem diferença sazonal estrutural relevante; tarifas e horários ONCF devem ser reconfirmados. |
 | Atrações e ingressos | Valores de referência semelhantes, sujeitos a reajuste até 2027. |
 | Alimentação, seguro e despesas | Faixas semelhantes; seguro deve ser cotado para a duração e atividades exatas. |
+
+</div>
 
 **Leitura financeira:** primavera e outono são ambas temporadas recomendadas para o circuito completo. Não há evidência suficiente para afirmar que a primavera será mais barata; o valor do multi-city REC–RAK/CMN–REC e a tarifa da excursão compartilhada podem dominar a diferença. A faixa alternativa mantém a mesma contingência e o mesmo padrão de conforto.
 
@@ -250,7 +415,9 @@ Depois de Fez, a recomendação é seguir de trem para Rabat e, em seguida, para
 
 **Duração e noites:** 13 noites no destino (3 Marrakech + 3 no circuito + 4 Fez + 2 Rabat + 1 Casablanca) e aproximadamente 16–18 dias porta a porta, conforme conexões e horários. A tabela diária contém margens opcionais nos dias 17–18; confirmar a soma exata quando houver voos definidos.
 
-#### Distribuição de noites e estratégia de permanência
+#### Cidades-base e noites
+
+<div class="table-scroll" markdown="1">
 
 | Cidade-base / etapa | Noites | Foco | Avaliação |
 |---|---:|---|---|
@@ -260,23 +427,29 @@ Depois de Fez, a recomendação é seguir de trem para Rabat e, em seguida, para
 | Rabat | 2 | Kasbah dos Oudaias, Torre Hassan, Mausoléu de Mohammed V e Chellah | **Base própria.** Não tratar como bate-volta de Casablanca: o pernoite permite ritmo mais confortável e visita a Chellah. |
 | Casablanca | 1 | Mesquita Hassan II, centro Art Déco e logística do voo de retorno por CMN | **Base funcional de saída.** Uma noite é suficiente se o voo não for muito cedo; considerar duas se a malha exigir margem. |
 
+</div>
+
+#### Bate-voltas por cidade-base
+
+A tabela resume apenas excursões com retorno à mesma hospedagem. Etapas itinerantes e extensões que exigem pernoite não são classificadas como bate-voltas.
+
+<div class="table-scroll" markdown="1">
+
+| Cidade-base | Destino | Foco | Tempo estimado por sentido | Avaliação |
+|---|---|---|---|---|
+| Fez | Meknes + Volubilis | Cidade imperial, Bab Mansour e patrimônio arqueológico romano | Fez–Meknes: 35–45 min entre estações; até Volubilis: 1h30–2h porta a porta, incluindo transferência rural | **Recomendado — dia inteiro.** Motorista privado simplifica a ligação rural; trem ONCF + táxi/transfer é alternativa se horários e retorno forem confirmados. Ver ficha detalhada no painel de Fez. |
+
+</div>
+
 **Total de referência:** 10 noites em cidades-base + 3 noites itinerantes no circuito do Atlas/Saara = 13 noites no destino. A duração de 16–18 dias inclui voos e margens; confirmar a soma porta a porta antes de fixar datas.
 
 **Rabat — inclusão recomendada (2 noites).** A capital acrescenta um perfil diferente ao roteiro: mais organizada e tranquila, com patrimônio histórico e espaços costeiros. Priorizar Kasbah dos Oudaias, Torre Hassan, Mausoléu de Mohammed V e Chellah. A visita a Chellah merece tempo próprio, sem tentar encaixar todos os pontos em uma única tarde.
 
 **Casablanca — inclusão funcional (1 noite).** A principal atração é a Mesquita Hassan II, além do centro com arquitetura Art Déco, Place Mohammed V, bairro Habous e Corniche. A cidade também é uma boa escolha para o voo de volta por CMN. Não precisa receber tantos dias quanto Marrakech ou Fez, a menos que haja interesse específico por arquitetura moderna, gastronomia ou vida urbana.
 
-#### Critérios de hospedagem por cidade-base
+#### Critérios gerais de hospedagem
 
 A seleção deve priorizar localização prática e segura, conforto funcional e privacidade para duas pessoas. **Exigir quarto privativo e banheiro privativo dentro da própria unidade**, sem dormitórios ou banheiros compartilhados. Não reduzir esses requisitos para caber na estimativa; se as opções adequadas custarem mais, revisar o orçamento.
-
-| Base | Áreas a priorizar na pesquisa | Critérios práticos de localização |
-|---|---|---|
-| Marrakech | Medina em área com acesso viável por portão/ponto de desembarque; alternativa fora da medina próxima a transporte e serviços | Confirmar ponto de encontro do transfer, distância real a pé com bagagem e se o riad oferece ajuda no trajeto por ruas sem acesso de carro. |
-| Fez | Medina com acesso razoável por portão e ponto de táxi; alternativa em área moderna com acesso fácil à estação e à medina | Verificar ladeiras, escadarias, distância do ponto de desembarque e disponibilidade de carregador/transfer confiável. |
-| Rabat | Região central próxima à estação efetivamente usada (Ville ou Agdal), com acesso prático aos pontos históricos | Comparar caminhada, tram/táxi, retorno à noite e conexão ferroviária para Casablanca. |
-| Casablanca | Área com acesso prático à estação/transfer do aeroporto e à Mesquita Hassan II | Priorizar logística do voo de saída e não apenas proximidade em linha reta; considerar trânsito e horário do trem ao aeroporto. |
-| Circuito Atlas–Saara | Hospedagens integrantes do pacote, avaliadas como parte do serviço contratado | Exigir nome/endereço de cada pernoite, configuração de quarto/tenda, banheiro privativo, água quente, roupa de cama, refeições, bagagem e plano de contingência. |
 
 **Checklist para cada opção antes de entrar na shortlist:**
 - Nome, endereço completo e bairro; tipo exato de unidade e confirmação escrita de quarto e banheiro privativos.
@@ -308,9 +481,201 @@ O percurso turístico está organizado em painéis de primeiro nível: quatro ci
 
 #### Atrações e experiências
 
-- Medina, souks, Jemaa el-Fna e exterior da Koutoubia.
-- Palácio Bahia, Palácio El Badi, Túmulos Saadianos e Madraça Ben Youssef.
-- Jardim Majorelle; Le Jardin Secret e Museu Yves Saint Laurent como opcionais.
+- Medina, souks, Jemaa el-Fna e exterior da Koutoubia: conjunto de orientação urbana e caminhadas pela área central.
+- Palácio Bahia, Palácio El Badi, Túmulos Saadianos e Madraça Ben Youssef: fichas individuais abaixo.
+- Jardim Majorelle: ficha individual; Le Jardin Secret e Museu Yves Saint Laurent permanecem opcionais e dependem de interesse/tempo.
+
+##### Palácio El Badi — Marrakech
+
+{% capture elbadi_caption %}
+Foto: YassirZek, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:El_Badi_Palace.jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
+{% endcapture %}
+{% capture elbadi_observation %}
+Complexo palaciano histórico de grande escala, com pátios, pavilhões, vestígios arquitetônicos e áreas abertas. A visita complementa o Palácio Bahia ao apresentar uma experiência de ruínas monumentais e escala urbana.
+{% endcapture %}
+{% capture elbadi_route %}
+Percorrer os grandes pátios e vestígios do conjunto, observando a dimensão do antigo palácio e a relação entre arquitetura, jardins e espaços abertos. A visita é predominantemente ao ar livre.
+{% endcapture %}
+{% capture elbadi_access %}
+O portal oficial do Ministério da Cultura publica ingresso de 100 MAD para adulto estrangeiro. O portal oficial informa horário de visita das 9h às 17h; reconfirmar antes da visita. <a href="https://e-services.minculture.gov.ma/en/tickets/palais-badii" target="_blank" rel="noopener noreferrer">Ministério da Cultura — El Badi Palace</a>.
+{% endcapture %}
+{% capture elbadi_care %}
+Há exposição ao sol e áreas abertas; levar água, proteção solar e calçado firme. Confirmar acessibilidade e condições do percurso diretamente, pois a gratuidade para pessoas com mobilidade reduzida não descreve o trajeto.
+{% endcapture %}
+{% capture elbadi_fit %}
+Agrupar com os Túmulos Saadianos e a Kasbah no mesmo setor da cidade, sem sobrecarregar o dia reservado ao Palácio Bahia e à medina central.
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Palácio El Badi — Marrakech"
+  priority="recommended"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/El_Badi_Palace.jpg?width=960"
+  image_alt="Pátio e ruínas do Palácio El Badi em Marrakech"
+  image_caption=elbadi_caption
+  intro="Grande complexo palaciano saadiano, hoje visitado como conjunto monumental de ruínas e pátios."
+  stat1_label="Ingresso"
+  stat1_icon="/assets/icons/ticket.svg"
+  stat1_value="100 MAD"
+  stat1_note="Adulto estrangeiro; tarifa oficial consultada em 18/12/2026."
+  stat2_label="Funcionamento"
+  stat2_icon="/assets/icons/clock.svg"
+  stat2_value="09h–17h"
+  stat2_note="Horário publicado no portal oficial; reconfirmar."
+  detail1_title="O que observar"
+  detail1_content=elbadi_observation
+  detail2_title="Percurso e experiência"
+  detail2_content=elbadi_route
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=elbadi_access
+  detail4_title="Conforto e cuidados"
+  detail4_content=elbadi_care
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=elbadi_fit
+%}
+
+##### Túmulos Saadianos — Marrakech
+
+{% capture saad_caption %}
+Foto: Penyulap, Wikimedia Commons, CC BY-SA 3.0 — <a href="https://commons.wikimedia.org/wiki/File:Marrakech,_Saadian_tombs.JPG" target="_blank" rel="noopener noreferrer">origem e licença</a>.
+{% endcapture %}
+{% capture saad_observation %}
+Necrópole da dinastia saadiana, com salas funerárias ornamentadas, mármore, zellige e decoração elaborada. O núcleo do conjunto remonta ao século XVI.
+{% endcapture %}
+{% capture saad_route %}
+A visita concentra-se nas salas funerárias, incluindo a Sala das Doze Colunas e os espaços associados a Lalla Messaouda. A circulação pode formar fila nos ambientes mais procurados.
+{% endcapture %}
+{% capture saad_access %}
+O portal oficial do Ministério da Cultura publica ingresso de 100 MAD para adulto estrangeiro. O portal oficial informa horário de visita das 9h às 17h; reconfirmar antes da visita. <a href="https://e-services.minculture.gov.ma/en/tickets/tombeaux-saadiens" target="_blank" rel="noopener noreferrer">Ministério da Cultura — Saadian Tombs</a>.
+{% endcapture %}
+{% capture saad_care %}
+Espaços internos podem ficar congestionados. Respeitar o fluxo de visita, não tocar nas superfícies decoradas e confirmar eventuais restrições de fotografia.
+{% endcapture %}
+{% capture saad_fit %}
+Combinar com El Badi e a Kasbah em um mesmo bloco geográfico. Evitar encaixar antes de uma excursão longa ou de um deslocamento intermunicipal.
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Túmulos Saadianos — Marrakech"
+  priority="recommended"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Marrakech,_Saadian_tombs.JPG?width=960"
+  image_alt="Interior ornamentado dos Túmulos Saadianos em Marrakech"
+  image_caption=saad_caption
+  intro="Conjunto funerário da dinastia saadiana, reconhecido pela ornamentação das salas e dos túmulos."
+  stat1_label="Ingresso"
+  stat1_icon="/assets/icons/ticket.svg"
+  stat1_value="100 MAD"
+  stat1_note="Adulto estrangeiro; tarifa oficial consultada em 18/12/2026."
+  stat2_label="Funcionamento"
+  stat2_icon="/assets/icons/clock.svg"
+  stat2_value="09h–17h"
+  stat2_note="Horário publicado no portal oficial; reconfirmar."
+  detail1_title="O que observar"
+  detail1_content=saad_observation
+  detail2_title="Percurso e experiência"
+  detail2_content=saad_route
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=saad_access
+  detail4_title="Conforto e cuidados"
+  detail4_content=saad_care
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=saad_fit
+%}
+
+##### Madraça Ben Youssef — Marrakech
+
+{% capture ben_caption %}
+Foto: Marco Almbauer, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Medersa_Ben_Youssef_Madrasa_Marrakesh.jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
+{% endcapture %}
+{% capture ben_observation %}
+Antiga escola corânica com pátio central, decoração geométrica, madeira entalhada, estuque e zellige. O conjunto preserva dormitórios e espaços de estudo que ajudam a compreender a vida estudantil da medina.
+{% endcapture %}
+{% capture ben_route %}
+Começar pelo pátio central e observar a composição arquitetônica; depois percorrer os níveis e antigas câmaras dos estudantes. Reservar tempo para detalhes decorativos e para a circulação nos espaços internos.
+{% endcapture %}
+{% capture ben_access %}
+O site oficial publica 50 MAD para adulto estrangeiro e funcionamento diário das 9h às 19h; durante o Ramadã, 9h–16h30. A bilheteria online informa manutenção e venda presencial na entrada. <a href="https://www.medersabenyoussef.ma/en/horaires-et-tarifs/" target="_blank" rel="noopener noreferrer">Horários e tarifas oficiais</a> · <a href="https://www.medersabenyoussef.ma/en/billeterie/" target="_blank" rel="noopener noreferrer">bilheteria</a>.
+{% endcapture %}
+{% capture ben_care %}
+A visita ocorre em espaços históricos com escadas e áreas de circulação estreitas. Confirmar acessibilidade, eventuais restrições e a operação durante o período de viagem.
+{% endcapture %}
+{% capture ben_fit %}
+Agrupar com os souks, o Museu de Marrakech e a área central da medina. Pode ser combinada com a visita a Jemaa el-Fna em outro período do mesmo dia.
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Madraça Ben Youssef — Marrakech"
+  priority="must-see"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Medersa_Ben_Youssef_Madrasa_Marrakesh.jpg?width=960"
+  image_alt="Pátio central da Madraça Ben Youssef em Marrakech"
+  image_caption=ben_caption
+  intro="Um dos conjuntos arquitetônicos mais importantes da medina, com pátio central e antigas câmaras de estudantes."
+  stat1_label="Ingresso"
+  stat1_icon="/assets/icons/ticket.svg"
+  stat1_value="50 MAD"
+  stat1_note="Adulto estrangeiro; compra presencial indicada no site oficial."
+  stat2_label="Funcionamento"
+  stat2_icon="/assets/icons/clock.svg"
+  stat2_value="09h–19h"
+  stat2_note="Durante o Ramadã: 09h–16h30."
+  detail1_title="O que observar"
+  detail1_content=ben_observation
+  detail2_title="Percurso e experiência"
+  detail2_content=ben_route
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=ben_access
+  detail4_title="Conforto e cuidados"
+  detail4_content=ben_care
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=ben_fit
+%}
+
+##### Jardim Majorelle — Marrakech
+
+{% capture maj_caption %}
+Foto: Haimed mohamed, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:The_Jardin_Majorelle_marrakech.jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
+{% endcapture %}
+{% capture maj_observation %}
+Jardim botânico concebido por Jacques Majorelle, com espécies de diferentes regiões, caminhos sombreados, espelhos d'água e arquitetura em cores intensas. O conjunto tem identidade visual própria e difere da paisagem da medina.
+{% endcapture %}
+{% capture maj_route %}
+Percorrer os caminhos e áreas de água com ritmo tranquilo. A visita ao jardim não deve ser confundida com a entrada no Museu Yves Saint Laurent ou no Museu Pierre Bergé das Artes Berberes, que possuem regras e bilhetes próprios ou combinados.
+{% endcapture %}
+{% capture maj_access %}
+O site oficial publica ingresso geral de 170 MAD, abertura diária das 8h às 18h30 e última entrada às 18h. Recomenda reserva online antecipada; comprar somente no canal oficial. <a href="https://www.jardinmajorelle.com/en/thegarden/" target="_blank" rel="noopener noreferrer">Jardin Majorelle — site oficial e horários</a> · <a href="https://www.lbsca.ma/tickets/" target="_blank" rel="noopener noreferrer">bilheteria oficial</a>.
+{% endcapture %}
+{% capture maj_care %}
+A visita é ao ar livre, com caminhos e áreas de água. Respeitar as regras do jardim e a capacidade de visita. Verificar acessibilidade e condições de entrada para o dia escolhido.
+{% endcapture %}
+{% capture maj_fit %}
+Visita complementar fora da medina, preferencialmente em um período separado do circuito dos palácios. Combinar com o Museu Yves Saint Laurent apenas se houver interesse específico e tempo suficiente.
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Jardim Majorelle — Marrakech"
+  priority="recommended"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/The_Jardin_Majorelle_marrakech.jpg?width=960"
+  image_alt="Caminhos e vegetação do Jardim Majorelle em Marrakech"
+  image_caption=maj_caption
+  intro="Jardim botânico de Jacques Majorelle, com vegetação exuberante, arquitetura colorida e caminhos de visita."
+  stat1_label="Ingresso"
+  stat1_icon="/assets/icons/ticket.svg"
+  stat1_value="170 MAD"
+  stat1_note="Tarifa geral publicada pelo canal oficial."
+  stat2_label="Funcionamento"
+  stat2_icon="/assets/icons/clock.svg"
+  stat2_value="08h–18h30"
+  stat2_note="Última entrada às 18h."
+  detail1_title="O que observar"
+  detail1_content=maj_observation
+  detail2_title="Percurso e experiência"
+  detail2_content=maj_route
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=maj_access
+  detail4_title="Conforto e cuidados"
+  detail4_content=maj_care
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=maj_fit
+%}
 
 ##### Palácio Bahia — Marrakech
 
@@ -377,6 +742,8 @@ Funcionamento publicado: 09h–17h. Reconfirmar antes da visita.
 
 #### Gastronomia e restaurantes
 
+**Referências culinárias da cidade:** tanjia marrakchia (especialidade associada a Marrakech), tajine, pastilla, harira e chá de hortelã. O menu do Restaurant Argana identifica tajines e tanjia; a oferta deve ser confirmada diretamente antes da visita. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
+
 ##### Restaurant Argana — Marrakech
 
 {% capture argana_caption %}
@@ -413,6 +780,41 @@ Foto: Manuel Heinemann, 13/03/2010, Wikimedia Commons, CC BY-SA 3.0 (também pub
   detail6_title="Fontes e canais"
   detail6_content="Menu oficial e informações do restaurante, consultados em 13/12/2026: <a href='https://www.restaurantargana.com/menu.html'>menu</a> · <a href='https://www.restaurantargana.com/'>site oficial</a>."
 %}
+
+#### Bairros e hospedagem
+
+{% include trip/region-card.html
+  heading_level="5"
+  name="Medina · acesso prático por portão"
+  role="primary"
+  icon="🕌"
+  access="Priorizar uma rua com desembarque viável em portão/ponto de encontro e percurso realista até o riad. A medina é a escolha de pesquisa para manter palácios, souks e Jemaa el-Fna caminháveis."
+  tradeoff="Carros não chegam a muitas ruas internas. Confirmar distância a pé com malas, escadarias, piso, iluminação no retorno e se a hospedagem oferece encontro/ajuda com bagagem."
+  convenience="Verificar restaurantes, mercados, farmácias e serviços no raio caminhável do endereço exato; não presumir que toda a medina tenha a mesma conveniência."
+  details="Alternativa de pesquisa: Guéliz/Ville Nouvelle, desde que a propriedade tenha acesso simples a táxis, ônibus e serviços cotidianos. Comparar o tempo e custo de deslocamento diário até a medina. Esta é uma orientação territorial, não uma propriedade selecionada."
+%}
+
+#### Transporte local
+
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚶</span><div><h5>Marrakech — circulação urbana e chegada</h5><span class="transport-card__subtitle">Mobilidade dentro da cidade-base</span></div></div>
+  <div class="transport-options" aria-label="Modalidades de transporte local em Marrakech">
+    <article class="transport-option transport-option--preferred">
+      <div class="transport-option__top"><strong>Caminhada na medina</strong><span class="transport-option__tag">Preferencial no centro histórico</span></div>
+      <p>Souks, Jemaa el-Fna e grande parte dos monumentos da medina devem ser organizados a pé. Ruas estreitas e áreas pedonais limitam a chegada de carros; confirmar com o riad o portão ou ponto de desembarque mais próximo e o apoio com bagagem.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Ônibus urbano</strong><span class="transport-option__tag">Alternativa econômica</span></div>
+      <p>A rede Marrakech Mobilité atende deslocamentos urbanos: a tarifa publicada é 4 MAD por viagem. A linha 19 liga o aeroporto ao centro por 30 MAD, a cada 20 minutos, das 6h às 21h30. Reconfirmar horários e tarifas antes da viagem; não presumir que o ônibus deixe o viajante na porta da hospedagem.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Petit taxi autorizado ou transfer do alojamento</strong><span class="transport-option__tag">Mais prático com bagagem</span></div>
+      <p>Usar para aeroporto, estação ferroviária, Guéliz, Jardim Majorelle e outros pontos fora da medina. O portal turístico publica 70 MAD de dia e 100 MAD à noite para a ligação aeroporto–centro; confirmar tarifa aplicável, taxímetro e ponto de encontro no embarque.</p>
+    </article>
+  </div>
+  <p class="transport-card__note"><strong>Chegada:</strong> combinar previamente com a hospedagem o transfer ou o ponto de encontro acessível para malas. Evitar aceitar ofertas espontâneas de transporte ou guia. Para excursões fora da cidade, usar operador/motorista contratado com roteiro, preço e retorno definidos — isso não substitui a mobilidade urbana.</p>
+  <p class="transport-card__sources"><strong>Fontes:</strong> <a href="https://www.visitmarrakech.com/en/transport" target="_blank" rel="noopener noreferrer">Visit Marrakech — Transport</a> (rede urbana e ligação do aeroporto); consultar novamente antes da viagem.</p>
+</div>
 
 </section>
 
@@ -490,6 +892,39 @@ Visita no circuito itinerante de quatro dias/3 noites Marrakech–Fez; não é b
   detail6_title="Como encaixar no roteiro"
   detail6_content=mar_exp_2_fit%}
 
+#### Alimentação durante o circuito
+
+Tajines de cordeiro/frango e legumes, pão assado localmente, cuscuz e chá são referências possíveis para as refeições do percurso. A oferta depende do alojamento e do operador; confirmar por escrito quais refeições estão incluídas, horários, água potável e alternativas alimentares. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
+
+#### Transporte do circuito
+
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚐</span><div><h5>Marrakech → Fez via Alto Atlas e Saara</h5><span class="transport-card__subtitle">Comparação de modalidades · travessia de quatro dias e três noites</span></div></div>
+  <div class="transport-options" aria-label="Alternativas de transporte para o circuito Atlas–Saara">
+    <article class="transport-option transport-option--preferred">
+      <div class="transport-option__top"><strong>Excursão compartilhada com operador e motorista</strong><span class="transport-option__tag">Modalidade-base do planejamento</span></div>
+      <div class="transport-option__duration">4 dias / 3 noites · sentido único até Fez</div>
+      <p>É a configuração usada no orçamento e permite combinar paradas patrimoniais, gargantas, dunas e pernoites sem retornar a Marrakech. Contratar somente após confirmar tamanho do grupo, veículo, roteiro, tempos de estrada, refeições, bagagem, ingressos, seguro, política de cancelamento e endereço de cada hospedagem.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Motorista e veículo privados</strong><span class="transport-option__tag">Alternativa de conforto</span></div>
+      <div class="transport-option__duration">Roteiro sob medida · quatro dias ou mais</div>
+      <p>Oferece maior controle de paradas e ritmo, mas exige cotação específica e confirmação de motorista, veículo, combustível, hospedagens, refeições e serviços incluídos. Não está aprovado nem incluído no orçamento-base.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Carro alugado e direção própria</strong><span class="transport-option__tag">Não adotado como referência</span></div>
+      <p>Exige condução em estradas montanhosas e longas, gestão de estacionamento e devolução em outra cidade. Não é a premissa do roteiro; só reavaliar se houver decisão expressa de dirigir e comparação real de custo total.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Ônibus e táxis por trecho</strong><span class="transport-option__tag">Não validado para esta sequência</span></div>
+      <p>Não há uma sequência pública contínua confirmada que conecte, no calendário proposto, Aït Ben Haddou, Dades, Todra, Merzouga e Fez com as paradas e pernoites necessários. Não usar como base sem pesquisa operacional específica.</p>
+    </article>
+  </div>
+  <p class="transport-card__note"><strong>Tempos de referência:</strong> Dia 1 pode somar 6–7 h de direção até a região de pernoite; Dia 2, cerca de 4–5 h antes das paradas; Dia 4, cerca de 7–8 h de estrada efetiva até Fez. São estimativas de planejamento, não horários garantidos; clima, trânsito e duração das visitas alteram a jornada.</p>
+  <p class="transport-card__note"><strong>Pendência crítica:</strong> o pacote prevê três noites, mas a documentação atual não identifica com clareza as três hospedagens. Exigir nome, endereço, tipo de quarto/tenda, banheiro privativo, refeições, água quente, bagagem e política de contingência por escrito antes de contratar.</p>
+  <p class="transport-card__sources"><strong>Referências de operação:</strong> <a href="https://www.escortedmoroccotours.com/tours/4-days-tour-from-marrakech-to-fes-via-merzouga-morocco" target="_blank" rel="noopener noreferrer">referência de circuito compartilhado Marrakech–Fez</a>; <a href="https://www.moroccotravel101.com/tours/5-day-desert-tour-from-marrakech/" target="_blank" rel="noopener noreferrer">referência de rota e etapas do deserto</a>. São referências de produto/rota, não reserva, endosso ou confirmação de disponibilidade.</p>
+</div>
+
 </section>
 
 <section class="trip-city-section tabs__panel" id="visit-groups-panel-fes" data-tab-panel="fes" aria-labelledby="visit-groups-tab-fes" markdown="1">
@@ -498,7 +933,7 @@ Visita no circuito itinerante de quatro dias/3 noites Marrakech–Fez; não é b
 
 #### Atrações e experiências
 
-- Medina de Fez el-Bali, Museu Batha, madraças Bou Inania e Al-Attarine e curtumes Chouara.
+- Medina de Fez el-Bali, Museu Al Batha, Madraça Bou Inania e curtumes Chouara têm fichas individuais; Al-Attarine permanece complementar, com tarifa e horário a confirmar.
 - Meknes e Volubilis como bate-volta de dia inteiro.
 
 ##### Atrações de Fez
@@ -672,11 +1107,61 @@ Funcionamento publicado: 09h–17h. Reconfirmar antes da visita.
 
 ##### Meknes e Volubilis
 
-Os tempos abaixo são estimativas por sentido desde a hospedagem, incluindo acesso à estação, trecho ferroviário/rodoviário e transferência final. Horários e conexões devem ser reconfirmados na ONCF e com o transporte local.
-
-| Cidade-base | Destino / bate-volta | Foco | Tempo estimado por sentido | Avaliação |
-|---|---|---|---|---|
-| **Fez** | Meknes + sítio arqueológico de Volubilis | Cidade imperial, Bab Mansour, medina de Meknes e patrimônio romano/mosaicos de Volubilis | Fez–Meknes de trem: cerca de 35–45 min entre estações; com acesso urbano e transferência Meknes–Volubilis, estimar **1h30–2h porta a porta** até Volubilis | **Recomendado — dia inteiro, mas longo.** É o bate-volta cultural prioritário do roteiro. A combinação trem + táxi/transfer é viável; motorista privado simplifica a ligação rural e a espera em Volubilis. Confirmar preço fechado e retorno. |
+{% capture meknes_volubilis_transport %}
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚆</span><div><h5>Fez → Meknes → Volubilis → Fez</h5><span class="transport-card__subtitle">Comparação de transporte · bate-volta de dia inteiro</span></div></div>
+  <div class="transport-options" aria-label="Alternativas de transporte para Meknes e Volubilis">
+    <article class="transport-option transport-option--preferred">
+      <div class="transport-option__top"><strong>Motorista privado com espera</strong><span class="transport-option__tag">Mais simples porta a porta</span></div>
+      <div class="transport-option__duration">Dia contratado, com roteiro e retorno definidos</div>
+      <p>Facilita combinar Meknes e o sítio rural de Volubilis no mesmo dia, controlar o tempo de visita e retornar à hospedagem em Fez. Solicitar preço total com veículo, combustível, estacionamento, espera e eventuais serviços discriminados.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Trem ONCF + táxi/transfer local</strong><span class="transport-option__tag">Alternativa independente</span></div>
+      <div class="transport-option__duration">Fez–Meknes: cerca de 35–45 min entre estações; até Volubilis: estimativa de 1h30–2h porta a porta</div>
+      <p>O trem atende o trecho entre as cidades, mas não chega ao sítio arqueológico. É necessário organizar previamente a ligação Meknes–Volubilis, a espera e o retorno à estação; confirmar a grade da ONCF e o último serviço compatível.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Excursão compartilhada organizada</strong><span class="transport-option__tag">Disponibilidade a confirmar</span></div>
+      <p>Pode simplificar a logística, mas não há operador nem saída confirmados neste roteiro. Verificar tamanho do grupo, pickup, ordem das visitas, tempo em cada local, ingressos, guia, preço total e cancelamento.</p>
+    </article>
+  </div>
+  <p class="transport-card__note"><strong>Antes de sair:</strong> confirmar horários e estação do trem, ponto de encontro, preço e espera do transporte rural, horário de retorno e condições de pagamento. Se a ligação Meknes–Volubilis não puder ser garantida, priorizar Meknes e deixar Volubilis para uma excursão com motorista.</p>
+  <p class="transport-card__sources"><strong>Fontes:</strong> <a href="https://www.oncf-voyages.ma/" target="_blank" rel="noopener noreferrer">ONCF — horários e bilhetes</a>; <a href="https://visit-meknes.com/en/" target="_blank" rel="noopener noreferrer">Visit Meknes</a>. Horários e conexões devem ser reconfirmados para a data escolhida.</p>
+</div>
+{% endcapture %}
+{% capture meknes_volubilis_summary %}
+Bate-volta cultural prioritário desde Fez, combinando a cidade imperial de Meknes com o sítio arqueológico romano de Volubilis. O trecho ferroviário chega a Meknes; a ligação rural até Volubilis exige táxi, transfer ou motorista contratado.
+{% endcapture %}
+{% capture meknes_volubilis_details %}
+<p><strong>Sequência:</strong> sair cedo de Fez, visitar Meknes (Bab Mansour, Place el-Hedim e centro histórico), seguir por transporte rodoviário até Volubilis e retornar a Fez. Reservar o dia inteiro; o tempo de visita em cada local e a duração da espera dependem do serviço contratado.</p>
+<p><strong>Estimativa porta a porta:</strong> Fez–Meknes por trem leva cerca de 35–45 minutos entre estações. Com acesso urbano e transferência Meknes–Volubilis, estimar 1h30–2h por sentido até o sítio, sujeito a conexões e trânsito.</p>
+<p><strong>Ingressos:</strong> Meknes e Volubilis têm bilheterias e tarifas próprias; consultar os valores e horários nas fichas das atrações e reconfirmar nos canais oficiais antes da visita. Não presumir que um ingresso cubra os dois locais.</p>
+<p><strong>Conforto e calendário:</strong> Volubilis é um sítio amplo ao ar livre, com exposição ao sol e terreno irregular. Levar água, proteção solar e calçado firme. Não combinar o bate-volta com trem intermunicipal ou voo no mesmo dia.</p>
+{% endcapture %}
+{% include trip/visit-card.html
+  id="meknes-volubilis-visit"
+  eyebrow="Bate-volta prioritário desde Fez"
+  badge="Dia inteiro"
+  title="Meknes e Volubilis"
+  description="Cidade imperial e patrimônio romano, com retorno à mesma hospedagem em Fez."
+  route="Fez → Meknes → Volubilis → Fez"
+  stat1_label="Dinâmica logística"
+  stat1_icon="/assets/icons/route.svg"
+  stat1_value="Bate-volta · retorno a Fez"
+  stat2_label="Tempo por sentido"
+  stat2_icon="/assets/icons/timer.svg"
+  stat2_value="1h30–2h até Volubilis"
+  stat2_note="Estimativa porta a porta; trem + transferência rodoviária"
+  stat3_label="Modalidade de referência"
+  stat3_icon="/assets/icons/car.svg"
+  stat3_value="Motorista privado ou trem + táxi/transfer"
+  stat3_note="Escolha depende da confirmação da ligação rural"
+  summary=meknes_volubilis_summary
+  transport_content=meknes_volubilis_transport
+  detail1_title="Sequência, duração e cuidados"
+  detail1_content=meknes_volubilis_details
+%}
 
 - **Essaouira desde Marrakech:** a estrada consome aproximadamente 2h30–3h por sentido; seria um dia muito longo e pouco tempo útil na cidade. Mantê-la como extensão com 2 noites, não como excursão de ida e volta.
 - **Chefchaouen desde Fez:** deslocamento rodoviário longo, em geral cerca de 4h por sentido; não é bate-volta confortável. Se for prioridade, planejar pernoite(s) e recalcular a rota.
@@ -684,10 +1169,192 @@ Os tempos abaixo são estimativas por sentido desde a hospedagem, incluindo aces
 - **Merzouga / Erg Chebbi:** exige pernoite no deserto e faz parte do circuito itinerante; não é bate-volta desde Fez ou Marrakech.
 - **Rabat e Casablanca:** ambas têm hospedagem própria no roteiro; não as reclassificar como excursões a partir uma da outra.
 
-- **Dia 11 — Fez → Meknes → Volubilis → Fez:** manter como o bate-volta previsto no roteiro. Se a ligação rural não puder ser confirmada com segurança, priorizar Meknes e deixar Volubilis para excursão com motorista.
 - **Dias 13–15 — Rabat e Casablanca:** preservar as noites próprias e os deslocamentos ferroviários; não adicionar outras excursões sem sacrificar a visita às cidades-base.
 
 
+
+##### Museu Al Batha de Artes Islâmicas — Fez
+
+{% capture batha_caption %}
+Foto: R Prazeres, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Dar_Batha_DSCF2788.jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
+{% endcapture %}
+{% capture batha_observation %}
+Museu instalado no antigo Dar Batha, com coleções de manuscritos, tapetes, têxteis, cerâmicas e objetos de metal. O jardim andaluz é parte importante da experiência e oferece uma pausa do ritmo da medina.
+{% endcapture %}
+{% capture batha_route %}
+Organizar a visita pelas coleções e pelo jardim, verificando quais salas estão abertas. A visita pode complementar a medina sem exigir deslocamento para fora da área histórica.
+{% endcapture %}
+{% capture batha_access %}
+A Fondation Nationale des Musées publica 60 MAD para adulto estrangeiro e funcionamento diário das 10h às 18h, com fechamento às terças-feiras. Confirmar eventuais alterações e exposições temporárias. <a href="https://www.fnm.ma/museums/44" target="_blank" rel="noopener noreferrer">Fondation Nationale des Musées — Al Batha</a>.
+{% endcapture %}
+{% capture batha_care %}
+Verificar quais coleções e salas estão abertas no dia. Respeitar as regras de conservação e não tocar nos objetos expostos.
+{% endcapture %}
+{% capture batha_fit %}
+Agrupar com a medina e a Madraça Bou Inania, considerando a localização da hospedagem e o horário de fechamento às terças.
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Museu Al Batha de Artes Islâmicas — Fez"
+  priority="recommended"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Dar_Batha_DSCF2788.jpg?width=960"
+  image_alt="Pátio e jardim do Dar Batha, atual Museu Al Batha em Fez"
+  image_caption=batha_caption
+  intro="Museu de artes islâmicas com manuscritos, têxteis, cerâmicas, objetos de metal e jardim andaluz."
+  stat1_label="Ingresso"
+  stat1_icon="/assets/icons/ticket.svg"
+  stat1_value="60 MAD"
+  stat1_note="Adulto estrangeiro; tarifa oficial publicada."
+  stat2_label="Funcionamento"
+  stat2_icon="/assets/icons/clock.svg"
+  stat2_value="10h–18h"
+  stat2_note="Diariamente, exceto terça-feira."
+  detail1_title="O que observar"
+  detail1_content=batha_observation
+  detail2_title="Percurso e experiência"
+  detail2_content=batha_route
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=batha_access
+  detail4_title="Conforto e cuidados"
+  detail4_content=batha_care
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=batha_fit
+%}
+
+##### Madraça Bou Inania — Fez
+
+{% capture bou_caption %}
+Foto: JasmineartGallery, Wikimedia Commons, CC0 1.0 — <a href="https://commons.wikimedia.org/wiki/File:Bou_Inania_Madrasa_Fes.jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
+{% endcapture %}
+{% capture bou_observation %}
+Madraça merínida do século XIV, reconhecida pelo pátio, zellige, madeira entalhada, estuque e minarete. É uma das poucas instituições religiosas históricas de Fez abertas à visita de não muçulmanos em áreas específicas.
+{% endcapture %}
+{% capture bou_route %}
+A entrada fica na Talaa Kebira, perto de Bab Bou Jeloud. Visitar o pátio e as galerias acessíveis; a sala de oração pode ter restrições e a visita pode ser interrompida durante os horários de oração.
+{% endcapture %}
+{% capture bou_access %}
+Referências turísticas secundárias indicam cerca de 20 MAD e funcionamento diurno, geralmente 9h–18h, com pausas e restrições em horários de oração e às sextas. Não foi encontrada tarifa oficial atual publicada; confirmar na bilheteria antes de entrar. <a href="https://www.barcelo.com/guia-turismo/en/morocco/fez/things-to-do/madrasa-bou-inania/" target="_blank" rel="noopener noreferrer">Barceló Experiences — informação prática</a>.
+{% endcapture %}
+{% capture bou_care %}
+Usar roupa discreta que cubra ombros e joelhos, manter silêncio e respeitar as áreas de oração. Abertura e acesso às salas podem mudar conforme a atividade religiosa.
+{% endcapture %}
+{% capture bou_fit %}
+Agrupar com a medina, os souks e o Museu Al Batha. Visitar cedo pode reduzir a concentração de grupos no pátio.
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Madraça Bou Inania — Fez"
+  priority="recommended"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Bou_Inania_Madrasa_Fes.jpg?width=960"
+  image_alt="Detalhe de estuque e decoração da Madraça Bou Inania em Fez"
+  image_caption=bou_caption
+  intro="Madraça merínida do século XIV, com pátio e decoração em zellige, madeira e estuque."
+  stat1_label="Ingresso"
+  stat1_icon="/assets/icons/ticket.svg"
+  stat1_value="~20 MAD"
+  stat1_note="Estimativa secundária; confirmar na entrada."
+  stat2_label="Funcionamento"
+  stat2_icon="/assets/icons/clock.svg"
+  stat2_value="Indicativo · 09h–18h"
+  stat2_note="Pausas de oração e restrições de sexta-feira; reconfirmar."
+  detail1_title="O que observar"
+  detail1_content=bou_observation
+  detail2_title="Percurso e experiência"
+  detail2_content=bou_route
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=bou_access
+  detail4_title="Conforto e cuidados"
+  detail4_content=bou_care
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=bou_fit
+%}
+
+##### Curtumes Chouara — Fez
+
+{% capture chouara_caption %}
+Foto: Houssain tork, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:La_Chouara_Tannery.jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
+{% endcapture %}
+{% capture chouara_observation %}
+Um dos conjuntos tradicionais de curtumes da medina, com tanques de tingimento e secagem de peles. A experiência mostra uma atividade artesanal histórica, mas também envolve trabalho, comércio e condições sensoriais intensas.
+{% endcapture %}
+{% capture chouara_route %}
+A observação costuma ocorrer de terraços de estabelecimentos do entorno, não de uma plataforma pública única. A vista depende do acesso permitido e do funcionamento do trabalho no dia; não presumir que todos os tanques estejam ativos ou coloridos.
+{% endcapture %}
+{% capture chouara_access %}
+Não foi identificado ingresso oficial padronizado para os terraços. Alguns acessos são oferecidos por lojas, podendo haver expectativa de compra ou contribuição; combinar qualquer valor antes de subir e não aceitar pressão comercial. <a href="https://www.moroccotravelvibe.com/things-to-do-in-fes/" target="_blank" rel="noopener noreferrer">Referência prática de visita em Fez</a>.
+{% endcapture %}
+{% capture chouara_care %}
+O odor pode ser intenso; pessoas sensíveis devem avaliar a permanência. Há escadas e terraços elevados; atenção ao piso e às bordas. Pedir autorização antes de fotografar trabalhadores de perto.
+{% endcapture %}
+{% capture chouara_fit %}
+Agrupar com a caminhada pela medina e com as madraças. A parada deve ser breve e flexível, conforme as condições do dia e a qualidade do acesso oferecido.
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Curtumes Chouara — Fez"
+  priority="recommended"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/La_Chouara_Tannery.jpg?width=960"
+  image_alt="Tanques e estruturas do curtume Chouara na medina de Fez"
+  image_caption=chouara_caption
+  intro="Conjunto tradicional de curtumes da medina, com tanques de tingimento e secagem de peles."
+  stat1_label="Acesso"
+  stat1_icon="/assets/icons/ticket.svg"
+  stat1_value="Sem tarifa oficial padronizada"
+  stat1_note="Confirmar eventual valor do terraço antes de subir."
+  stat2_label="Funcionamento"
+  stat2_icon="/assets/icons/clock.svg"
+  stat2_value="Confirmar localmente"
+  stat2_note="Atividade e acesso variam conforme o dia."
+  detail1_title="O que observar"
+  detail1_content=chouara_observation
+  detail2_title="Percurso e experiência"
+  detail2_content=chouara_route
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=chouara_access
+  detail4_title="Conforto e cuidados"
+  detail4_content=chouara_care
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=chouara_fit
+%}
+
+#### Gastronomia local
+
+Pastilla, bissara, harira, cuscuz e doces de amêndoa são referências para procurar na medina. Não há restaurante adicional aprovado nesta pesquisa; confirmar ingredientes, preço, horário e meios de pagamento diretamente com cada estabelecimento. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
+
+#### Bairros e hospedagem
+
+{% include trip/region-card.html
+  heading_level="5"
+  name="Fez el-Bali · proximidade de portão e táxi"
+  role="primary"
+  icon="🏛️"
+  access="Priorizar área da medina com acesso razoável por portão e ponto de táxi, para reduzir o percurso com bagagem e facilitar o retorno depois das visitas."
+  tradeoff="Verificar ladeiras, escadarias, piso irregular e distância real do ponto de desembarque. Confirmar carregador ou transfer confiável se o riad ficar em rua interna."
+  convenience="Avaliar restaurantes, mercados, farmácias e serviços no entorno imediato, além do caminho entre a hospedagem e os principais setores da medina."
+  details="Alternativa de pesquisa: Ville Nouvelle, em área moderna próxima à estação e com acesso simples à medina. Comparar o custo e o tempo de táxi em cada dia. Não há propriedade individual validada nesta etapa."
+%}
+
+#### Transporte local
+
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚶</span><div><h5>Fez — medina e deslocamentos entre bairros</h5><span class="transport-card__subtitle">Mobilidade dentro da cidade-base</span></div></div>
+  <div class="transport-options" aria-label="Modalidades de transporte local em Fez">
+    <article class="transport-option transport-option--preferred">
+      <div class="transport-option__top"><strong>Caminhada na medina de Fez el-Bali</strong><span class="transport-option__tag">Essencial no centro histórico</span></div>
+      <p>A medina é predominantemente pedonal, com ruas estreitas, escadarias e piso irregular. Organizar atrações por setor e identificar o portão mais próximo da hospedagem; um guia credenciado pode facilitar a orientação, mas não é obrigatório para circular.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Petit taxi vermelho</strong><span class="transport-option__tag">Entre bairros e portões</span></div>
+      <p>Útil para ligar a medina/portões a Fez el-Jdid, Mellah, Ville Nouvelle, estação ferroviária e outros pontos urbanos. Confirmar taxímetro ou preço antes de embarcar; táxis não entram nas ruas internas da medina.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Ônibus urbano</strong><span class="transport-option__tag">Alternativa a avaliar</span></div>
+      <p>A rede atende a cidade, mas linhas, frequência e lotação precisam ser conferidas conforme o endereço e o horário. Não usar ônibus como premissa para cumprir visitas com horários rígidos sem verificar a ligação específica.</p>
+    </article>
+  </div>
+  <p class="transport-card__note"><strong>Com bagagem:</strong> combinar com o riad o portão de desembarque e, se necessário, carregador oficial ou encontro com funcionário. Recusar abordagens de guias não solicitados e confirmar previamente o preço de qualquer serviço de bagagem.</p>
+  <p class="transport-card__sources"><strong>Fontes:</strong> <a href="https://www.riadjamai.com/en/organizing-your-trip/getting-around-fez/" target="_blank" rel="noopener noreferrer">Riad Jamai — Getting around Fez</a>; <a href="https://www.moroccomuseum.com/en/guides-inspirations/fes-comment-venir-se-deplacer" target="_blank" rel="noopener noreferrer">MoroccoMuseum — Getting to and around Fez</a>. Reconfirmar rotas e condições localmente.</p>
+</div>
 
 </section>
 
@@ -697,7 +1364,7 @@ Os tempos abaixo são estimativas por sentido desde a hospedagem, incluindo aces
 
 #### Atrações e experiências
 
-- Kasbah dos Oudaias, Torre Hassan, Mausoléu de Mohammed V e Chellah.
+- Kasbah dos Oudaias, Torre Hassan, Mausoléu de Mohammed V e Chellah têm fichas individuais.
 
 ##### Kasbah dos Oudaias — Rabat
 
@@ -756,6 +1423,146 @@ Funcionamento publicado: 09h–20h. Reconfirmar antes da visita.
   detail6_title="Como encaixar no roteiro"
   detail6_content=mar_exp_6_fit%}
 
+##### Torre Hassan e Mausoléu de Mohammed V — Rabat
+
+{% capture hassan_caption %}
+Foto: Abderrahmane ALAMRANI, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Hassan_Tower_Rabat.jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
+{% endcapture %}
+{% capture hassan_observation %}
+A Torre Hassan é o minarete inacabado de uma mesquita almóada; na mesma esplanada está o Mausoléu de Mohammed V, com mármore branco, telhado verde e decoração em zellige. O conjunto reúne patrimônio histórico e memória nacional.
+{% endcapture %}
+{% capture hassan_route %}
+Percorrer a esplanada da Torre Hassan e visitar o mausoléu, observando a arquitetura externa e o interior aberto ao público. A proximidade permite integrar os dois pontos na mesma parada, respeitando o caráter religioso e cerimonial do mausoléu.
+{% endcapture %}
+{% capture hassan_access %}
+O Visit Rabat publica funcionamento do Mausoléu de Mohammed V: dias úteis 8h–18h; fins de semana 8h15–17h45. Não foi identificada tarifa de entrada na página consultada; confirmar eventuais restrições e condições no local. <a href="https://www.visitrabat.com/en/lieux/the-mausoleum-of-mohammed-v/" target="_blank" rel="noopener noreferrer">Visit Rabat — Mausoléu de Mohammed V</a>.
+{% endcapture %}
+{% capture hassan_care %}
+Usar vestimenta respeitosa e seguir instruções dos guardas. O local pode ter controles de acesso ou fechamento temporário por cerimônias oficiais; verificar antes de se deslocar.
+{% endcapture %}
+{% capture hassan_fit %}
+Agrupar com a Kasbah dos Oudaias no mesmo dia; Chellah deve receber um bloco separado para não reduzir o tempo de visita ao sítio arqueológico.
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Torre Hassan e Mausoléu de Mohammed V — Rabat"
+  priority="must-see"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Hassan_Tower_Rabat.jpg?width=960"
+  image_alt="Torre Hassan, marco histórico de Rabat"
+  image_caption=hassan_caption
+  intro="Conjunto monumental da esplanada Hassan, com a torre almóada e o mausoléu real."
+  stat1_label="Duração estimada"
+  stat1_icon="/assets/icons/timer.svg"
+  stat1_value="45–90 min"
+  stat2_label="Funcionamento"
+  stat2_icon="/assets/icons/clock.svg"
+  stat2_value="Mausoléu: 08h–18h"
+  stat2_note="Fim de semana: 08h15–17h45; confirmar."
+  detail1_title="O que observar"
+  detail1_content=hassan_observation
+  detail2_title="Percurso e experiência"
+  detail2_content=hassan_route
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=hassan_access
+  detail4_title="Conforto e cuidados"
+  detail4_content=hassan_care
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=hassan_fit
+%}
+
+##### Chellah — Rabat
+
+{% capture chellah_caption %}
+Foto: Sherif217, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Chellah,_Rabat.jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
+{% endcapture %}
+{% capture chellah_observation %}
+Sítio arqueológico de cerca de sete hectares que reúne vestígios da cidade antiga, ruínas romanas, necrópole merínida, muralhas e jardins. A visita combina patrimônio e paisagem, com percurso mais extenso que os monumentos do centro.
+{% endcapture %}
+{% capture chellah_route %}
+Percorrer muralhas, portões, área arqueológica e jardim, seguindo a sinalização. Reservar tempo próprio para o sítio e evitar encaixá-lo como parada rápida entre outros monumentos.
+{% endcapture %}
+{% capture chellah_access %}
+O site oficial publica ingresso padrão de 70 MAD para adulto acima de 25 anos e audioguia por 120 MAD. Horário de inverno (outubro–março): 9h–18h; verão (abril–setembro): 9h–20h. Durante o Ramadã, a própria página oficial apresenta 9h–15h em uma seção e 9h–16h em outra; confirmar o horário vigente. <a href="https://www.chellah.site/en/practical-information/" target="_blank" rel="noopener noreferrer">Chellah — informações práticas e tarifas</a>.
+{% endcapture %}
+{% capture chellah_care %}
+Área ampla, com trechos irregulares e exposição ao sol. Levar água e calçado confortável. Acessibilidade é parcial e algumas áreas podem permanecer inacessíveis devido à preservação.
+{% endcapture %}
+{% capture chellah_fit %}
+Dedicar um bloco próprio durante as duas noites em Rabat. Combinar com outros monumentos apenas se houver tempo suficiente e transporte porta a porta.
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Chellah — sítio arqueológico de Rabat"
+  priority="must-see"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Chellah,_Rabat.jpg?width=960"
+  image_alt="Minarete e ruínas arqueológicas de Chellah em Rabat"
+  image_caption=chellah_caption
+  intro="Sítio arqueológico com ruínas antigas, necrópole merínida, muralhas e jardins."
+  stat1_label="Duração estimada"
+  stat1_icon="/assets/icons/timer.svg"
+  stat1_value="2–3 h"
+  stat2_label="Ingresso"
+  stat2_icon="/assets/icons/ticket.svg"
+  stat2_value="70 MAD"
+  stat2_note="Adulto acima de 25 anos; audioguia 120 MAD."
+  stat3_label="Funcionamento"
+  stat3_icon="/assets/icons/clock.svg"
+  stat3_value="09h–18h / 20h"
+  stat3_note="Inverno / verão; Ramadã com divergência na página oficial (09h–15h ou 09h–16h), confirmar."
+  action_url="https://www.chellah.site/en/practical-information/"
+  action_label="Informações oficiais"
+  detail1_title="O que observar"
+  detail1_content=chellah_observation
+  detail2_title="Percurso e experiências"
+  detail2_content=chellah_route
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=chellah_access
+  detail4_title="Conforto e cuidados"
+  detail4_content=chellah_care
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=chellah_fit
+%}
+
+#### Gastronomia local
+
+Tajine de peixe e saladas marroquinas são opções para procurar. R’fissa aparece em referências da culinária nacional e é frequentemente associada a Casablanca; não foi confirmada como especialidade exclusiva de Rabat. Confirmar menu, ingredientes e preço no estabelecimento. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
+
+#### Bairros e hospedagem
+
+{% include trip/region-card.html
+  heading_level="5"
+  name="Centro de Rabat · estação e patrimônio"
+  role="primary"
+  icon="🏰"
+  access="Priorizar região central próxima à estação ONCF efetivamente usada (Rabat Ville ou Rabat Agdal), com ligação prática à Kasbah dos Oudaias, Torre Hassan, Mausoléu e Chellah."
+  tradeoff="A escolha entre Ville e Agdal depende da estação indicada no bilhete e do endereço exato do hotel. Comparar caminhada, tram/táxi, retorno à noite e conexão ferroviária para Casablanca."
+  convenience="Verificar restaurantes, comércio, farmácias e serviços cotidianos a pé, além do acesso às paradas de tram e táxi."
+  details="A região é um critério de pesquisa, não uma recomendação de propriedade. Confirmar micro-localização e percurso porta a porta antes de incluir qualquer hotel na shortlist."
+%}
+
+#### Transporte local
+
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚊</span><div><h5>Rabat — centro, medina e eixo Rabat–Salé</h5><span class="transport-card__subtitle">Mobilidade dentro da cidade-base</span></div></div>
+  <div class="transport-options" aria-label="Modalidades de transporte local em Rabat">
+    <article class="transport-option transport-option--preferred">
+      <div class="transport-option__top"><strong>Tramway Rabat–Salé</strong><span class="transport-option__tag">Rede estruturante</span></div>
+      <div class="transport-option__duration">2 linhas · 43 estações · 27 km</div>
+      <p>Conecta os centros de Rabat e Salé e atende polos importantes, incluindo áreas administrativas, estações e serviços. A tarifa unitária publicada é 7 MAD, com validade de uma hora e possibilidade de transferência entre linhas; validar o bilhete em cada embarque e reconfirmar preço e operação.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Caminhada no centro e na medina</strong><span class="transport-option__tag">Boa para visitas agrupadas</span></div>
+      <p>Kasbah dos Oudaias, Torre Hassan e Mausoléu de Mohammed V podem ser organizados por setores, conforme a localização do hotel e o ritmo do dia. Chellah fica fora do núcleo imediato; avaliar táxi ou transporte público para evitar caminhada longa sem necessidade.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Petit taxi</strong><span class="transport-option__tag">Complemento porta a porta</span></div>
+      <p>Útil para Chellah, deslocamentos com bagagem e pontos não próximos às estações do tram. Confirmar taxímetro/preço e o ponto exato de embarque e desembarque.</p>
+    </article>
+  </div>
+  <p class="transport-card__note"><strong>Bilhetagem:</strong> o operador informa compra em máquinas, quiosques e aplicativo Tram Mobile; o bilhete não é vendido dentro do veículo e deve ser validado a cada embarque, inclusive em transferências.</p>
+  <p class="transport-card__sources"><strong>Fontes oficiais:</strong> <a href="https://www.tram-way.ma/en/who-we-are/" target="_blank" rel="noopener noreferrer">Tramway Rabat–Salé — rede</a>; <a href="https://www.tram-way.ma/en/ticket-and-fines/" target="_blank" rel="noopener noreferrer">tarifas e validade</a>; <a href="https://www.tram-way.ma/en/tram-user-guide/" target="_blank" rel="noopener noreferrer">guia do usuário</a>. Consultadas em 18/12/2026; reconfirmar antes da viagem.</p>
+</div>
+
 </section>
 
 <section class="trip-city-section tabs__panel" id="visit-groups-panel-casablanca" data-tab-panel="casablanca" aria-labelledby="visit-groups-tab-casablanca" markdown="1">
@@ -764,7 +1571,7 @@ Funcionamento publicado: 09h–20h. Reconfirmar antes da visita.
 
 #### Atrações e experiências
 
-- Mesquita Hassan II, centro Art Déco, bairro Habous e Corniche.
+- Mesquita Hassan II e passeio Art Déco/centro têm fichas individuais; Habous e Corniche são extensões conforme o tempo disponível.
 
 ##### Mesquita Hassan II — Casablanca
 
@@ -826,9 +1633,100 @@ Visita no Dia 15, durante a única noite em Casablanca, condicionada ao horário
   detail6_title="Como encaixar no roteiro"
   detail6_content=mar_exp_7_fit%}
 
+##### Passeio Art Déco e centro histórico — Casablanca
+
+{% capture artdeco_caption %}
+Foto: Sandra Cohen-Rose e Colin Rose, Wikimedia Commons, CC BY-SA 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Casablanca_Art_Deco_(5540363947).jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
+{% endcapture %}
+{% capture artdeco_observation %}
+Casablanca preserva edifícios de arquitetura Art Déco e fachadas do período moderno, especialmente no centro. O passeio ajuda a compreender a identidade urbana da cidade para além da Mesquita Hassan II.
+{% endcapture %}
+{% capture artdeco_route %}
+Organizar uma caminhada por setores centrais, incluindo Place Mohammed V, Marché Central e edifícios de referência do centro. O bairro Habous pode ser incluído como extensão, enquanto a Corniche e a Mesquita Hassan II devem ser tratadas como outro setor e conectadas por transporte.
+{% endcapture %}
+{% capture artdeco_access %}
+A observação das fachadas e espaços públicos é externa e não exige ingresso geral. Museus, interiores, visitas guiadas e estabelecimentos comerciais têm regras e custos próprios; nenhum tour guiado está selecionado ou reservado.
+{% endcapture %}
+{% capture artdeco_care %}
+O percurso ocorre em ruas urbanas com tráfego e travessias. Evitar fotografar pessoas sem consentimento e considerar o calor e a distância entre os setores. Confirmar quais edifícios permitem entrada interna.
+{% endcapture %}
+{% capture artdeco_fit %}
+Usar como bloco urbano na única noite de Casablanca, condicionado ao horário de chegada de Rabat e à sessão da Mesquita Hassan II. Priorizar a Mesquita se houver conflito de tempo.
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Arquitetura Art Déco e centro histórico — Casablanca"
+  priority="recommended"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Casablanca_Art_Deco_(5540363947).jpg?width=960"
+  image_alt="Fachadas de arquitetura Art Déco no centro de Casablanca"
+  image_caption=artdeco_caption
+  intro="Caminhada urbana por edifícios Art Déco e espaços públicos do centro de Casablanca."
+  stat1_label="Ingresso"
+  stat1_icon="/assets/icons/ticket.svg"
+  stat1_value="Sem ingresso geral"
+  stat1_note="Passeio exterior; interiores e tours podem ter custo."
+  stat2_label="Duração estimada"
+  stat2_icon="/assets/icons/timer.svg"
+  stat2_value="1h30–2h"
+  stat2_note="Estimativa para percurso central curto, sem Corniche."
+  detail1_title="O que observar"
+  detail1_content=artdeco_observation
+  detail2_title="Percurso e experiências"
+  detail2_content=artdeco_route
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=artdeco_access
+  detail4_title="Conforto e cuidados"
+  detail4_content=artdeco_care
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=artdeco_fit
+%}
+
+#### Gastronomia local
+
+Peixes e frutos do mar, r’fissa, tajines e pastelaria marroquina são referências para explorar em Casablanca. A oferta real depende do menu de cada estabelecimento; confirmar ingredientes, alergênicos e preço antes de pedir. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
+
+#### Bairros e hospedagem
+
+{% include trip/region-card.html
+  heading_level="5"
+  name="Área central · Casa Voyageurs e Mesquita Hassan II"
+  role="primary"
+  icon="🕌"
+  access="Pesquisar área com acesso prático à estação/transfer do aeroporto e à Mesquita Hassan II. Não escolher apenas pela proximidade em linha reta: comparar tempo porta a porta e trânsito."
+  tradeoff="A proximidade da estação e da mesquita pode apontar para setores diferentes. Definir prioridade conforme o horário do voo de retorno e a sessão de visita guiada; confirmar o tempo até CMN."
+  convenience="Verificar restaurantes, comércio, farmácias e ligação à rede de tramway/busway no endereço exato."
+  details="Uma noite é a referência atual. Considerar duas somente se o horário do voo ou a operação do transporte exigir margem adicional. Nenhuma propriedade está selecionada ou reservada."
+%}
+
+#### Transporte local
+
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚊</span><div><h5>Casablanca — centro, Corniche e Mesquita Hassan II</h5><span class="transport-card__subtitle">Mobilidade dentro da cidade-base</span></div></div>
+  <div class="transport-options" aria-label="Modalidades de transporte local em Casablanca">
+    <article class="transport-option transport-option--preferred">
+      <div class="transport-option__top"><strong>Casatramway e Casabusway</strong><span class="transport-option__tag">Rede pública integrada</span></div>
+      <div class="transport-option__duration">4 linhas de tramway · 2 linhas de busway · 151 estações</div>
+      <p>O operador informa integração de tramway e busway com bilhete/rede comum e aplicativo para planejar trajetos, consultar horários e acompanhar o serviço. Conferir no mapa oficial quais estações atendem o hotel, o centro e os pontos de visita.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Caminhada por setores</strong><span class="transport-option__tag">Para áreas próximas</span></div>
+      <p>Centro Art Déco, Place Mohammed V, Marché Central e bairros centrais podem ser agrupados conforme a hospedagem. A Corniche e a Mesquita Hassan II devem ser avaliadas como outro setor, sem presumir que todo o trajeto seja confortável a pé.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Petit taxi</strong><span class="transport-option__tag">Complemento porta a porta</span></div>
+      <p>Útil para a Mesquita Hassan II, Corniche, deslocamentos com bagagem e pontos afastados da rede. Confirmar taxímetro/preço e o local de retorno; prever trânsito nos horários de maior movimento.</p>
+    </article>
+  </div>
+  <p class="transport-card__note"><strong>Separação importante:</strong> o trem Casa Voyageurs–aeroporto Mohammed V (CMN) é conexão intermodal de saída, não transporte urbano para passeios. A duração e a margem para o voo permanecem na seção de deslocamentos intermunicipais/aeroporto.</p>
+  <p class="transport-card__sources"><strong>Fontes oficiais:</strong> <a href="https://www.casatramway.ma/" target="_blank" rel="noopener noreferrer">Casatramway &amp; Casabusway</a>; <a href="https://www.ratpdev.com/fr/casablanca/" target="_blank" rel="noopener noreferrer">RATP Dev Casablanca — rede</a>. Consultadas em 18/12/2026; reconfirmar mapa, horários e bilhetagem antes da viagem.</p>
+</div>
+
 </section>
 
 </div>
+
+<details class="trip-reference-details" markdown="1">
+<summary>Créditos e licenças das imagens das atrações</summary>
 
 ### Créditos e licenças das atrações
 
@@ -842,7 +1740,21 @@ Visita no Dia 15, durante a única noite em Casablanca, condicionada ao horário
 - **Kasbah dos Oudaias, Rabat:** P. Hughes, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Morocco_-_Kasbah_of_the_Udayas.jpg), CC BY 4.0.
 - **Mesquita Hassan II, Casablanca:** Ayman.mesa25, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg), CC BY-SA 4.0.
 
+- **Palácio El Badi, Marrakech:** YassirZek, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:El_Badi_Palace.jpg), CC BY-SA 4.0.
+- **Túmulos Saadianos, Marrakech:** Penyulap, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marrakech,_Saadian_tombs.JPG), CC BY-SA 3.0.
+- **Madraça Ben Youssef, Marrakech:** Marco Almbauer, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Medersa_Ben_Youssef_Madrasa_Marrakesh.jpg), CC BY-SA 4.0.
+- **Jardim Majorelle, Marrakech:** Haimed mohamed, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Jardin_Majorelle_marrakech.jpg), CC BY-SA 4.0.
+
+- **Museu Al Batha, Fez:** R Prazeres, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dar_Batha_DSCF2788.jpg), CC BY-SA 4.0.
+- **Madraça Bou Inania, Fez:** JasmineartGallery, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bou_Inania_Madrasa_Fes.jpg), CC0 1.0.
+- **Curtumes Chouara, Fez:** Houssain tork, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:La_Chouara_Tannery.jpg), CC BY-SA 4.0.
+- **Torre Hassan, Rabat:** Abderrahmane ALAMRANI, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hassan_Tower_Rabat.jpg), CC BY-SA 4.0.
+- **Chellah, Rabat:** Sherif217, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chellah,_Rabat.jpg), CC BY-SA 4.0.
+- **Arquitetura Art Déco, Casablanca:** Sandra Cohen-Rose e Colin Rose, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Casablanca_Art_Deco_(5540363947).jpg), CC BY-SA 2.0.
+
 As imagens não foram alteradas. CC BY requer atribuição; CC BY-SA também exige licença compatível para adaptações. Conferir a página de origem antes de reutilizar fora deste documento.
+
+</details>
 
 ### Gastronomia marroquina — referências transversais
 
@@ -906,13 +1818,12 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
   caution="A receita simples não costuma incluir alergênicos prioritários, mas confirmar misturas, ervas adicionais e utensílios em caso de sensibilidade."
 %}
 
-- **Marrakech:** tanjia marrakchia (carne cozida lentamente em recipiente de barro), tajine, pastilla, harira e chá de hortelã; tanjia é uma especialidade especialmente associada a Marrakech. [Visit Morocco — Food & Drinks](https://www.visitmorocco.com/en/travel-info/food-drinks).
-- **Atlas e Saara:** tajines de cordeiro/frango e legumes, pão assado localmente, cuscuz e chá; a oferta depende do alojamento e do operador do circuito, devendo ser confirmada no pacote.
-- **Fez:** pastilla, bissara, harira, cuscuz e doces de amêndoa; a medina concentra tradições culinárias variadas, sem que um restaurante específico esteja aprovado.
-- **Rabat:** r’fissa (frango com lentilhas e msemen), tajine de peixe e saladas marroquinas; a r’fissa é uma especialidade tradicional associada a Casablanca e também encontrada em outras cidades. [Visit Morocco — Food & Drinks](https://www.visitmorocco.com/en/travel-info/food-drinks).
-- **Casablanca:** r’fissa, peixe e frutos do mar, tajines e pastelaria marroquina; confirmar no menu de cada estabelecimento.
+
+
+
+
+
 - **Nota prática:** perguntar sobre amendoim, frutos secos, gergelim e laticínios em doces e molhos; confirmar água engarrafada e ingredientes com o operador do Saara. Cuscuz é tradicionalmente servido em muitas casas às sextas-feiras, mas a oferta diária varia.
-</article>
 <!-- PUBLIC:END -->
 
 <details class="trip-reference-details" markdown="1">
@@ -922,10 +1833,14 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 
 As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou bebidas**, não fotografias de fachadas, interiores ou ambientes de restaurantes. Portanto, não devem ser usadas como imagem de um estabelecimento nem como prova de que ele serve o prato hoje. A avaliação por imagem é:
 
+<div class="table-scroll" markdown="1">
+
 | Imagem atual | O que representa | Decisão editorial |
 |---|---|---|
 | Tajine | Fotografia de preparação/prato em recipiente tradicional; não identifica restaurante | Manter como imagem do prato |
 | Chá de hortelã | Fotografia da bebida; não identifica café ou restaurante | Manter como imagem da bebida |
+
+</div>
 
 **Auditoria atualizada:** o estabelecimento com menu identificado, Restaurant Argana, está no painel da cidade-base de Marrakech. Sua fotografia de arquivo tem licença aberta e não comprova que a fachada permaneça igual.
 
@@ -948,6 +1863,8 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 Classificação preliminar com base na rota e nos acessos descritos neste documento; reconfirmar operação antes da visita.
 
+<div class="table-scroll" markdown="1">
+
 | Atração / grupo | Classe | Acesso autônomo | Excursão/serviço | Tempo útil e observações | Custos, sazonalidade e pendências |
 |---|---|---|---|---|---|
 | Marrakech — medina, souks, Jemaa el-Fna e exterior da Koutoubia | A | Caminhada a partir de hospedagem bem localizada na medina | Guia local pode ajudar na orientação inicial, mas não é obrigatório | Agrupar por zonas | Praças e áreas públicas sem ingresso; confirmar horários de monumentos. |
@@ -964,6 +1881,8 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 | Casablanca — Mesquita Hassan II | B/E | Acesso urbano por táxi/transporte local | Visita guiada oficial para o interior conforme modelo descrito | Reservar horário específico e margem para deslocamento | Confirmar horários, dias, vestimenta e tarifa oficial. |
 | Casablanca — centro Art Déco, Habous e Corniche | A/B | Caminhada por setores e transporte urbano entre áreas | Guia opcional | Conferir distâncias entre bairros | Áreas públicas em geral; verificar transporte no dia. |
 
+</div>
+
 **Nota de custo:** valores publicados e estimativas estão detalhados no orçamento. Para Aït Ben Haddou, Dades/Todra e serviços do circuito, confirmar se ingressos, guias e transfer estão incluídos.
 
 </details>
@@ -974,25 +1893,7 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 
 ### Roteiro diário de referência
 
-| Dia | Base | Plano |
-|---|---|---|
-| 1 | Em trânsito | Saída de Recife, com conexão protegida. |
-| 2 | Marrakech | Chegada, traslado ao riad e passeio leve. |
-| 3 | Marrakech | Medina, souks e Jemaa el-Fna; orientação inicial com guia local. |
-| 4 | Marrakech | Palácio Bahia, El Badi, Túmulos Saadianos e Koutoubia (exterior). |
-| 5 | Rota do Atlas | Saída cedo; cruzar Tizi n'Tichka e visitar Aït Ben Haddou; pernoite na região de Ouarzazate/Dades conforme operador. |
-| 6 | Dades / Todra | Vale do Dades, Gargantas de Todra e deslocamento para Merzouga. |
-| 7 | Merzouga | Erg Chebbi, pôr do sol nas dunas e noite em acampamento no deserto. |
-| 8 | Fez | Vale do Ziz, Midelt, Ifrane e chegada a Fez; dia longo de estrada. |
-| 9 | Fez | Medina de Fez el-Bali com guia oficial; madraças, souks e curtumes conforme acesso. |
-| 10 | Fez | Exploração independente da cidade, palácio real (exterior) e bairros históricos. |
-| 11 | Fez / Meknes | Bate-volta a Meknes e Volubilis, se houver interesse em patrimônio romano e cidade imperial. |
-| 12 | Rabat | Trem de Fez para Rabat; chegada, check-in e passeio leve pela região central, conforme horário ferroviário. |
-| 13 | Rabat | Kasbah dos Oudaias, Torre Hassan e Mausoléu de Mohammed V. |
-| 14 | Rabat | Sítio arqueológico de Chellah e tempo livre na cidade. |
-| 15 | Casablanca | Trem para Casablanca; visita à Mesquita Hassan II (reservar/confirmar visita guiada), centro Art Déco e/ou Habous. |
-| 16 | Em trânsito | Retorno internacional por Casablanca (CMN), idealmente com conexão protegida. |
-| 17–18 | Margem | Dias de segurança para conexões longas, alteração de voo ou descanso; usar apenas se necessário. |
+{% include trip/daily-timeline.html days=page.days %}
 
 **Lógica da ordem:** Marrakech → travessia do Atlas e Saara → Fez → Rabat → Casablanca. O trecho do deserto é uma travessia de 4 dias, não um bate-volta. Fez–Rabat–Casablanca deve ser feito preferencialmente por trem, deixando o carro/motorista para o circuito do Atlas e Saara.
 
@@ -1009,48 +1910,22 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 
 ### Transportes internacionais e internos
 
-#### Transporte detalhado — circuito do Atlas, Saara e cidades imperiais
+### Conexões internacionais e transporte intermunicipal
 A logística ideal combina **transfer/operador com motorista no circuito Marrakech–Saara–Fez e trem ONCF entre Fez, Rabat e Casablanca**. Não vale alugar carro apenas para o circuito se a preferência for não dirigir em estradas montanhosas e longas; o operador deve fazer a travessia em sentido único e terminar em Fez.
 
-##### 1. Voos internacionais, chegada e conexões
+#### Voos internacionais, chegada e conexões
 - Pesquisar como bilhete multi-city: REC → RAK na ida e CMN → REC na volta. Priorizar bilhete único ou conexões protegidas; as tarifas de ida e volta em aeroportos diferentes citadas no orçamento são apenas referências, não uma cotação multi-city.
 - Confirmar aeroporto e terminal de cada conexão. Evitar bilhetes separados com troca de aeroporto ou conexão curta.
 - Para a chegada em Marrakech, combinar transfer do riad/hotel, especialmente se a hospedagem ficar dentro da medina, onde carros não chegam à porta. Confirmar um ponto de encontro acessível para bagagem.
 
 **Regra de elegibilidade das conexões para passaporte brasileiro:** verificar todos os países de escala, inclusive no retorno. Excluir da seleção principal qualquer conexão que exija visto de trânsito/entrada de brasileiros na configuração prevista, mesmo em área internacional, salvo isenção oficial confirmada para a situação exata. Evitar itinerários com duas ou mais conexões; admitir no máximo uma conexão como exceção, com bilhete protegido e margem adequada. Confirmar terminais, bagagem, troca de aeroporto, pernoite e controle migratório. Revalidar antes da compra e da viagem.
 
-##### 2. Marrakech — aeroporto, medina e deslocamentos locais
-- Na medina, a maior parte dos passeios é feita a pé; ruas estreitas e áreas de pedestres limitam o acesso de carros.
-- Para aeroporto, estação ferroviária, jardins mais afastados e deslocamentos com bagagem, usar táxi autorizado ou transfer do alojamento. Combinar preço/uso do taxímetro antes de iniciar.
-- Para passeios fora da cidade, contratar motorista/guia com roteiro e preço definidos; evitar aceitar ofertas espontâneas na rua.
-
-##### 3. Marrakech → Aït Ben Haddou/Ouarzazate → Vale do Dades
-- O circuito cruza o Alto Atlas pela estrada do Tizi n'Tichka. O trecho Marrakech–Aït Ben Haddou leva em torno de 3–4 h de direção, sem contar paradas, e o dia completo até Dades/Ouarzazate pode somar aproximadamente 6–7 h ao volante.
-- A estrada é sinuosa e o tempo depende do clima, obras e tráfego. Sair cedo, fazer pausas e não planejar chegada noturna como meta.
-- Pernoite na região de Ouarzazate/Aït Ben Haddou ou Dades, conforme o pacote contratado. Confirmar no voucher o nome e endereço da hospedagem, pois “região de Dades” pode significar localidades diferentes.
-
-##### 4. Dades → Gargantas de Todra → Merzouga/Erg Chebbi
-- Percurso rodoviário aproximado de 4–5 h de direção, antes das paradas para mirantes, caminhada nas gargantas, almoço e fotos.
-- Chegada a Merzouga no período da tarde, conforme o ritmo do grupo. O trecho final até o acampamento pode ser feito em camelo ou 4x4; confirmar se a bagagem principal segue no veículo e qual volume pode ser levado à tenda.
-- A noite no acampamento deve ser confirmada por escrito: banheiro privativo/compartilhado, água quente, eletricidade, roupa de cama, jantar/café e transfer de acesso.
-
-##### 5. Merzouga → Vale do Ziz → Midelt/Ifrane → Fez
-- A travessia até Fez é um dia longo: considerar aproximadamente **7–8 h de estrada efetiva**, podendo se estender com paradas, refeições e trânsito. O percurso passa pelo Vale do Ziz e pelo Médio Atlas; a sequência exata de paradas depende do operador.
-- Confirmar se o pacote termina na medina, em um ponto de encontro central ou no hotel. Carros podem não entrar nas ruas internas de Fez el-Bali; combinar carregador oficial ou transfer final do ponto de desembarque.
-- Não marcar voo ou trem de Fez no mesmo dia da chegada do tour. Reservar uma noite de margem na cidade.
-
-##### 6. Fez e bate-volta a Meknes/Volubilis
-- A medina de Fez el-Bali deve ser explorada a pé; ruas estreitas não são acessíveis a veículos. Guia oficial pode ajudar na orientação e reduzir abordagens de falsos guias.
-- **Meknes:** trem ONCF de Fez a Meknes é uma alternativa prática; a duração costuma ficar perto de 40–60 min, conforme serviço. Da estação de Meknes, usar táxi autorizado para o centro histórico.
-- **Volubilis:** não há estação ferroviária no sítio arqueológico. Completar o percurso de Meknes com táxi/transfer previamente combinado ou contratar motorista para o dia inteiro (Fez–Meknes–Volubilis–Fez). Confirmar preço de espera e retorno antes de sair.
-- Para o bate-volta, motorista privado simplifica a combinação dos dois locais; trem + táxi pode reduzir custo, mas exige organizar a ligação rural.
-
-##### 7. Fez → Rabat (trem ONCF)
+##### 2. Fez → Rabat (trem ONCF)
 - Trem direto é a opção recomendada. Planejar aproximadamente **2h30–3h**, variando por serviço e paradas; consultar a grade do dia no ONCF.
 - Comprar bilhete de 1ª ou 2ª classe conforme disponibilidade e preferência; em horários concorridos, reservar assento com antecedência.
 - Em Rabat, a estação Rabat Ville costuma ser prática para a região central; verificar a estação indicada no bilhete (Rabat Ville ou Rabat Agdal) e a distância até o hotel.
 
-##### 8. Rabat → Casablanca (trem ONCF)
+##### 3. Rabat → Casablanca (trem ONCF)
 - Trem frequente e direto; reservar aproximadamente **1 h–1h30**, dependendo do serviço e da estação de chegada.
 - Para hospedagem e visita à Mesquita Hassan II, escolher hotel considerando o deslocamento até a estação e a região da mesquita. Táxi autorizado ou tram/ônibus podem completar o percurso.
 
@@ -1093,6 +1968,8 @@ Referência publicada para excursão compartilhada de 4 dias/3 noites, Marrakech
 
 Valores para adultos estrangeiros; preços podem mudar até 2027. O total abaixo não inclui guias privados nem deslocamentos.
 
+<div class="table-scroll" markdown="1">
+
 | Atração | MAD por pessoa | MAD casal | Observação |
 |---|---:|---:|---|
 | Palácio Bahia | 100 | 200 | Monumento estatal |
@@ -1102,7 +1979,11 @@ Valores para adultos estrangeiros; preços podem mudar até 2027. O total abaixo
 | Jardim Majorelle | 170 | 340 | Compra online com horário |
 | **Subtotal principal** | **520** | **1.040** | Cerca de R$ 584 para o casal |
 
+</div>
+
 O Le Jardin Secret (100 MAD por pessoa) e o Museu Yves Saint Laurent (140 MAD por pessoa) são opcionais; juntos acrescentariam 480 MAD para o casal, cerca de R$ 269. Jemaa el-Fna, souks e exterior da Koutoubia são gratuitos.
+
+<div class="table-scroll" markdown="1">
 
 | Atração | MAD por pessoa | MAD casal | Observação |
 |---|---:|---:|---|
@@ -1114,6 +1995,10 @@ O Le Jardin Secret (100 MAD por pessoa) e o Museu Yves Saint Laurent (140 MAD po
 | Curtumes Chouara | Não há tarifa oficial fixa confirmada | — | Levar pequenas notas para eventual contribuição; não tratar como ingresso obrigatório |
 | **Subtotal com preços confirmados** | **190** | **380** | Cerca de R$ 213 para o casal, sem as duas madraças |
 
+</div>
+
+<div class="table-scroll" markdown="1">
+
 | Atração | MAD por pessoa | MAD casal | Observação |
 |---|---:|---:|---|
 | Sítio arqueológico de Chellah | 70 | 140 | Entrada individual; audioguia custa mais |
@@ -1121,14 +2006,22 @@ O Le Jardin Secret (100 MAD por pessoa) e o Museu Yves Saint Laurent (140 MAD po
 | Torre Hassan | Gratuito | Gratuito | Exterior e entorno |
 | Mausoléu de Mohammed V | Gratuito | Gratuito | Visita gratuita, respeitando regras locais |
 
+</div>
+
+<div class="table-scroll" markdown="1">
+
 | Atração | MAD por pessoa | MAD casal | Observação |
 |---|---:|---:|---|
 | Mesquita Hassan II — visita guiada | 140 | 280 | Tarifa oficial publicada para estrangeiro adulto; confirmar horário |
 | Centro Art Déco / Habous / Corniche | Gratuito | Gratuito | Passeios urbanos e exteriores |
 
+</div>
+
 **Subtotal de ingressos com preços confirmados:** 1.840 MAD para o casal (aprox. R$ 1.030), incluindo as cinco atrações principais de Marrakech, Batha, Dar Jamai, Volubilis, Chellah e visita guiada à Mesquita Hassan II. Acrescentar uma provisão de 100–200 MAD para as duas madraças de Fez, sujeita à confirmação no local. O orçamento prudente de atrações fica em **R$ 1.100–1.300 para o casal**, sem guias privados.
 
 O roteiro definido contempla 3 noites em Marrakech, 3 noites durante a excursão (incluídas no pacote), 4 noites em Fez, 2 noites em Rabat e 1 noite em Casablanca: 13 noites no destino, sendo 10 fora da excursão. A saída de Fez para Rabat ocorre no Dia 12; confirmar o horário do trem para preservar a visita leve de chegada e os dois dias previstos em Rabat.
+
+<div class="table-scroll" markdown="1">
 
 | Categoria | Provisão para o casal | Premissas |
 |---|---:|---|
@@ -1137,6 +2030,10 @@ O roteiro definido contempla 3 noites em Marrakech, 3 noites durante a excursão
 | Trens Fez–Rabat–Casablanca e transporte urbano | R$ 800–1.300 | Trens, táxis, traslados e aeroporto; confirmar tarifas ONCF na data |
 | Seguro viagem para duas pessoas | R$ 500–900 | Provisão, cotar conforme idade, cobertura e duração |
 | Gorjetas, água, lanches e pequenas despesas | R$ 500–900 | Além do que estiver incluído no tour |
+
+</div>
+
+<div class="table-scroll" markdown="1">
 
 | Categoria | Estimativa |
 |---|---:|
@@ -1149,6 +2046,8 @@ O roteiro definido contempla 3 noites em Marrakech, 3 noites durante a excursão
 | Seguro viagem | R$ 500–900 |
 | Gorjetas e pequenas despesas | R$ 500–900 |
 | **Total estimado** | **R$ 27.140–35.900** |
+
+</div>
 
 **Meta de planejamento recomendada:** R$ 32.000 para o casal. Para maior segurança, reservar teto de R$ 36.000. Não inclui compras pessoais, upgrades de cabine, extensão para Essaouira/Chefchaouen nem excursões privadas adicionais.
 
@@ -1255,6 +2154,8 @@ Os avisos oficiais consultados destacam furtos em áreas turísticas, assédio a
 
 Salvar estes números no celular e também em uma cópia offline. Ao ligar de um telefone estrangeiro, incluir o código do país quando aplicável; nos números curtos, discar diretamente.
 
+<div class="table-scroll" markdown="1">
+
 | Serviço | Número | Quando usar |
 |---|---:|---|
 | Polícia — áreas urbanas | **19** | Roubo, agressão e ocorrências policiais nas cidades |
@@ -1263,6 +2164,8 @@ Salvar estes números no celular e também em uma cópia offline. Ao ligar de um
 | SAMU — assistência médica | **141** | Emergência médica; confirmar disponibilidade local |
 | Polícia turística de Marrakech | **+212 524 38 46 01** ou **+212 524 88 86 80** | Apoio a visitantes em Marrakech; a fonte consular francesa informa atendimento 24h para esses contatos |
 | SAMU de Marrakech | **+212 524 42 24 46** ou **+212 524 42 24 51** | Contato local de urgência médica em Marrakech |
+
+</div>
 
 **Atenção às ambulâncias:** algumas orientações oficiais estrangeiras também publicam o **150** para ambulância/proteção civil, enquanto outras indicam o 15. Se o 15 não completar a chamada para socorro médico, tentar 150 ou 141 e pedir ao hotel/operador que acione o serviço local. A disponibilidade e o tempo de resposta podem variar, especialmente fora das cidades.
 
