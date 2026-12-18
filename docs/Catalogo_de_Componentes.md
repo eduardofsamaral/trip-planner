@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 2.0  
+**Versão:** 2.1  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -357,8 +357,10 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 
 ### InfoSection — contrato de subseção informativa
 
+**Histórico:** **2.1 — 18/12/2026:** registra os usos aprovados de `highlight` para orientação de busca/localização e integração ao roteiro.
+
 - **Natureza:** componente visual compartilhado em `_includes/trip/info-section.html`.
-- **API:** título e conteúdo obrigatórios; ícone decorativo opcional; tag do título restrita a `p` ou `h2`–`h6`; layout `stack` (padrão) ou `inline`.
+- **API:** título e conteúdo obrigatórios; ícone decorativo opcional; tag do título restrita a `p` ou `h2`–`h6`; layout `stack` (padrão) ou `inline`; variante `default` (padrão) ou `highlight`.
 - **Fallbacks:** tag desconhecida vira `p`; layout desconhecido vira `stack`; sem título ou conteúdo o componente não renderiza.
 - **Slots:** o conteúdo HTML deve ser preparado pelo chamador e não pode conter dados externos não sanitizados.
 - **Limites:** não decide ordem, quantidade, semântica de domínio ou conteúdo; não substitui descrição principal, Indicator, Chip ou Alert.
