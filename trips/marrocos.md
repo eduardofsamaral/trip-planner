@@ -75,13 +75,16 @@ gallery:
     source: "https://commons.wikimedia.org/wiki/File:The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg"
 map:
   description: "Rota contínua de Marrakech ao norte do país: travessia do Alto Atlas e do Saara até Fez, seguida por trem para Rabat e Casablanca. O circuito Atlas–Saara é uma etapa itinerante de quatro dias e três noites, não uma cidade-base."
-  sequence: ["Marrakech", "Aït Ben Haddou", "Vale do Dades", "Gargantas de Todra", "Merzouga / Erg Chebbi", "Fez", "Rabat", "Casablanca"]
+  sequence: ["Marrakech", "Aït Ben Haddou", "Vale do Dades", "Gargantas de Todra", "Merzouga / Erg Chebbi", "Vale do Ziz / Errachidia", "Midelt", "Ifrane", "Fez", "Rabat", "Casablanca"]
   route:
     - [31.6295, -7.9811]
     - [31.0472, -7.1292]
     - [31.3748, -5.9995]
     - [31.5450, -5.5940]
     - [31.0802, -4.0134]
+    - [31.9314, -4.4244]
+    - [32.6852, -4.7389]
+    - [33.5228, -5.1107]
     - [34.0331, -5.0003]
     - [34.0209, -6.8416]
     - [33.5731, -7.5898]
@@ -107,6 +110,18 @@ map:
       lat: 31.0802
       lon: -4.0134
       note: "Etapa do Saara · pernoite no circuito"
+    - name: "Vale do Ziz / Errachidia"
+      lat: 31.9314
+      lon: -4.4244
+      note: "Corredor de passagem no deslocamento entre Merzouga e o Médio Atlas"
+    - name: "Midelt"
+      lat: 32.6852
+      lon: -4.7389
+      note: "Parada de passagem no percurso para Fez"
+    - name: "Ifrane"
+      lat: 33.5228
+      lon: -5.1107
+      note: "Parada de passagem no Médio Atlas, conforme operador"
     - name: "Fez"
       lat: 34.0331
       lon: -5.0003
