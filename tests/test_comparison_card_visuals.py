@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SCSS = (ROOT / "assets" / "main.scss").read_text(encoding="utf-8")
 STAY = (ROOT / "_includes" / "trip" / "stay-card.html").read_text(encoding="utf-8")
 REGION = (ROOT / "_includes" / "trip" / "region-card.html").read_text(encoding="utf-8")
-INDICATOR = (ROOT / "_includes" / "trip" / "indicator.html").read_text(encoding="utf-8")
+INDICATOR = (ROOT / "_includes" / "components" / "indicator.html").read_text(encoding="utf-8")
 
 
 class ComparisonCardVisualTests(unittest.TestCase):
@@ -74,12 +74,12 @@ class ComparisonCardVisualTests(unittest.TestCase):
     def test_all_card_types_use_the_shared_indicator_include(self):
         for filename in ("experience-card.html", "stay-card.html"):
             content = (ROOT / "_includes" / "trip" / filename).read_text(encoding="utf-8")
-            self.assertIn("include trip/indicator.html", content, filename)
+            self.assertIn("include components/indicator.html", content, filename)
         restaurant = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
         self.assertIn("restaurant-card__chip", restaurant)
         self.assertIn("restaurant-card__identity", restaurant)
         self.assertNotIn("restaurant-card__icon", restaurant)
-        self.assertNotIn("include trip/indicator.html", restaurant)
+        self.assertNotIn("include components/indicator.html", restaurant)
 
     def test_shared_indicator_has_accessible_content_and_optional_icon(self):
         self.assertIn('role="group"', INDICATOR)
@@ -109,7 +109,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
     def test_food_dish_facts_keep_their_original_decorative_chip_pattern(self):
         food = (ROOT / "_includes" / "trip" / "food-card.html").read_text(encoding="utf-8")
         self.assertEqual(food.count("include components/chip.html"), 3)
-        self.assertNotIn("include trip/indicator.html", food)
+        self.assertNotIn("include components/indicator.html", food)
         self.assertIn(".food-card--dish .food-card__facts { display: flex", SCSS)
         self.assertIn(".food-card--dish .food-card__chip { display: inline-flex", SCSS)
         self.assertIn("background: var(--ds-semantic-color-surface-soft)", SCSS)
@@ -381,7 +381,7 @@ class SharedVisualContractTests(unittest.TestCase):
             self.assertIn(key, trip_facts)
             self.assertIn(icon, trip_facts)
             self.assertIn(f'key: "{key}"', egypt)
-        self.assertIn('include trip/indicator.html', trip_facts)
+        self.assertIn('include components/indicator.html', trip_facts)
         self.assertIn('include trip/trip-facts.html facts=page.facts budget_note=page.budget_note', layout)
         self.assertNotIn('class="trip-fact"', layout)
         self.assertIn('class="trip-facts__grid"', trip_facts)
