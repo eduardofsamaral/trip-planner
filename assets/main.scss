@@ -974,15 +974,7 @@ img { border-radius: 12px; }
 .atlas-chip__label,
 .atlas-chip__value { min-width: 0; overflow-wrap: anywhere; }
 .atlas-chip__value { color: var(--ds-semantic-color-accent-strong); font-weight: var(--ds-semantic-font-weight-semibold); }
-.atlas-chip__note {
-  display: block;
-  flex-basis: 100%;
-  min-width: 0;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-xs);
-  font-weight: var(--ds-semantic-font-weight-regular);
-  line-height: var(--ds-semantic-line-height-compact);
-}
+
 
 
 .food-card__facts { display: flex; flex-wrap: wrap; gap: var(--ds-semantic-space-sm); margin: var(--ds-semantic-space-lg) 0; }
