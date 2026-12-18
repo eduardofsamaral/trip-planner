@@ -62,6 +62,8 @@ Quando a rota-base tiver dois ou mais agrupamentos principais, apresentá-los em
 
 As tabs compartilham o mesmo contrato visual, interação, hierarquia e acessibilidade. O cabeçalho de cada painel mantém apresentação equivalente — identificação do agrupamento, título, descrição/função e metadado de permanência ou percurso — mas os metadados e o conteúdo são específicos do tipo. Não forçar uma cidade-base a exibir dados de circuito, nem um circuito a simular uma cidade-base.
 
+**Paridade visual dos cabeçalhos:** o título do circuito itinerante deve usar a mesma escala tipográfica, hierarquia e dimensões do cabeçalho da cidade-base. A diferença de tipo de visita é indicada por uma cor exclusiva do circuito, distinta da cor das cidades-base e da identidade dos bate-voltas. Aplicar a cor por tokens semânticos e manter contraste acessível em título, descrição, badge e sequência da rota. Não reduzir o cabeçalho do circuito à escala de card.
+
 ### 3.2 Conteúdo de cada tipo de agrupamento
 
 **Cidade-base** — apresentar, conforme a pesquisa disponível e a utilidade local:
