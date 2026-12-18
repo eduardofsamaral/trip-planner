@@ -201,7 +201,7 @@ days:
     transport: "Excursão compartilhada com motorista"
     transport_icon: "🚐"
     overnight: "Circuito Atlas–Saara"
-    night: "1/3"
+    night: "1/4"
     note: "Dia longo, com 6–7 h potenciais de direção somadas às paradas. Pernoite exato ainda não identificado."
   - day: 6
     base: "Circuito Atlas–Saara"
@@ -211,7 +211,7 @@ days:
     transport: "Veículo do operador; camelo ou 4x4 conforme pacote"
     transport_icon: "🚐"
     overnight: "Circuito Atlas–Saara"
-    night: "2/3"
+    night: "2/4"
     note: "Confirmar banheiro privativo/compartilhado, água quente, eletricidade, roupa de cama e refeições no acampamento."
   - day: 7
     base: "Circuito Atlas–Saara"
@@ -221,7 +221,7 @@ days:
     transport: "Veículo do operador; atividade no deserto a confirmar"
     transport_icon: "🏜️"
     overnight: "Circuito Atlas–Saara"
-    night: "3/3"
+    night: "3/4"
   - day: 8
     base: "Circuito Atlas–Saara"
     kind: "Circuito itinerante · dia 4/5"
@@ -415,7 +415,7 @@ Comparar primavera e outono, especialmente abril–maio e setembro–outubro, ve
 
 ##### Sequência geográfica e duração
 
-A proposta é começar em Marrakech e terminar em Fez, atravessando o Alto Atlas e o Saara em vez de voltar pelo mesmo caminho. O trecho Marrakech → Aït Ben Haddou → Dades/Todra → Merzouga (Erg Chebbi) → Vale do Ziz → Fez deve ser feito em **4 dias**, preferencialmente com motorista/guia ou excursão pequena com itinerário e inclusões confirmados. Isso permite conhecer o deserto e chegar à outra cidade imperial sem transformar o retorno em um longo bate-volta. Rotas de 3 dias existem, mas são mais corridas; 4 dias dão melhor margem para paradas e paisagens.
+A proposta é começar em Marrakech e terminar em Fez, atravessando o Alto Atlas e o Saara em vez de voltar pelo mesmo caminho. O trecho Marrakech → Aït Ben Haddou → Dades/Todra → Merzouga (Erg Chebbi) → Vale do Ziz → Midelt → Ifrane → Fez deve ser feito em **5 dias/4 noites**, preferencialmente com motorista/guia ou excursão pequena com itinerário e inclusões confirmados. Isso permite conhecer o deserto e chegar à outra cidade imperial sem transformar o retorno em um longo bate-volta. Rotas de 3 dias existem, mas são mais corridas; 4 dias dão melhor margem para paradas e paisagens.
 
 A logística aérea deve ser estudada como chegada por Marrakech e retorno por Casablanca (CMN), com Fez e Rabat no caminho. Essa ordem evita voltar para o sul e oferece uma saída internacional prática. Comparar também a possibilidade de chegada por Casablanca e deslocamento imediato a Marrakech, caso a tarifa seja significativamente melhor. Não presumir que Fez terá a melhor conexão para Recife; comparar bilhetes multi-cidade e horários de trem.
 
@@ -875,7 +875,7 @@ Não há tarifa única de entrada para as dunas; o custo depende do operador, ac
 Evitar calor extremo do verão; primavera e outono são janelas geralmente mais confortáveis. Vento, tempestades de areia e temperaturas noturnas podem alterar a experiência. Confirmar banheiro, água, roupa de cama, refeições e transfer.
 {% endcapture %}
 {% capture mar_exp_2_fit %}
-Visita no circuito itinerante de cinco dias/3 noites Marrakech–Fez; não é bate-volta desde Marrakech ou Fez.
+Visita no circuito itinerante de cinco dias/4 noites Marrakech–Fez; não é bate-volta desde Marrakech ou Fez.
 {% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
@@ -1878,7 +1878,7 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 | Marrakech — medina, souks, Jemaa el-Fna e exterior da Koutoubia | A | Caminhada a partir de hospedagem bem localizada na medina | Guia local pode ajudar na orientação inicial, mas não é obrigatório | Agrupar por zonas | Praças e áreas públicas sem ingresso; confirmar horários de monumentos. |
 | Marrakech — Palácio Bahia, El Badi, Túmulos Saadianos e Madraça Ben Youssef | A | Caminhada entre monumentos da medina | Guia opcional | Meio dia a um dia | valores do orçamento detalhado; reconfirmar horários e tarifas. |
 | Marrakech — Jardim Majorelle | B/E | Deslocamento urbano desde a medina, com trecho local | Táxi/transfer pode simplificar | Reservar janela própria | Compra online com horário indicada na referência atual; reconfirmar disponibilidade e tarifa. |
-| Alto Atlas — Tizi n'Tichka e Aït Ben Haddou/Ouarzazate | C/D/E | Transporte coletivo pode não servir ao itinerário com paradas e pernoites | Operador/motorista em circuito de sentido único recomendado; serviço contratado praticamente necessário nesta configuração | Parte de circuito de 4 dias; estrada sinuosa e paradas | Confirmar clima, obras, veículo, motorista, pernoite e inclusões. |
+| Alto Atlas — Tizi n'Tichka e Aït Ben Haddou/Ouarzazate | C/D/E | Transporte coletivo pode não servir ao itinerário com paradas e pernoites | Operador/motorista em circuito de sentido único recomendado; serviço contratado praticamente necessário nesta configuração | Parte de circuito de 5 dias/4 noites; estrada sinuosa e paradas | Confirmar clima, obras, veículo, motorista, pernoite e inclusões. |
 | Vale do Dades e Gargantas de Todra | C/D/E | Acesso independente depende de transporte interurbano e ligação local | Excursão/motorista do circuito recomendado e praticamente necessário | Visita integrada ao percurso rumo a Merzouga | Confirmar estrada, tempo real, paradas e acesso local. |
 | Merzouga / Erg Chebbi e acampamento no Saara | C/D/E | Requer deslocamento à região e acesso às dunas/acampamento | Circuito com operador e transfer 4x4 ou camelo conforme pacote | Exige pernoite; circuito de 5 dias/4 noites | Confirmar banheiro privativo, água, roupa de cama, refeições, transfer, bagagem, clima/vento e alternativa ao camelo. |
 | Fez — medina, curtumes, Museu Batha e madraças | A/C | Caminhada na medina; acesso independente possível | Guia oficial recomendado para orientação, não obrigatório | Agrupar por setor; ruas estreitas e orientação complexa | ingressos no orçamento detalhado; verificar dias/horários. |
@@ -1905,7 +1905,7 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 
 {% include trip/daily-timeline.html days=page.days %}
 
-**Lógica da ordem:** Marrakech → travessia do Atlas e Saara → Fez → Rabat → Casablanca. O trecho do deserto é uma travessia de 4 dias, não um bate-volta. Fez–Rabat–Casablanca deve ser feito preferencialmente por trem, deixando o carro/motorista para o circuito do Atlas e Saara.
+**Lógica da ordem:** Marrakech → travessia do Atlas e Saara → Fez → Rabat → Casablanca. O trecho do deserto é uma travessia de 5 dias/4 noites, não um bate-volta. Fez–Rabat–Casablanca deve ser feito preferencialmente por trem, deixando o carro/motorista para o circuito do Atlas e Saara.
 
 ### Mapas
 - [Marrakech — medina, Jemaa el-Fna e Palácio Bahia](https://www.google.com/maps/dir/?api=1&origin=Jemaa%20el-Fna&destination=Bahia%20Palace%2C%20Marrakech&travelmode=walking)
