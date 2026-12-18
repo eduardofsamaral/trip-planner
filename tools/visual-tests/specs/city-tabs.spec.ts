@@ -85,10 +85,15 @@ test('Morocco visit-group tabs: five panels, keyboard and circuit header semanti
   await expect(buttons.nth(1)).toHaveAttribute('aria-selected', 'true');
   await expect(circuitPanel).toBeVisible();
 
-  const baseTitleSize = await page.locator('#visit-groups-panel-fez .trip-city-chapter h3').evaluate((el) => getComputedStyle(el).fontSize);
-  const circuitTitleSize = await circuitPanel.locator('.trip-city-chapter--circuit h3').evaluate((el) => getComputedStyle(el).fontSize);
+  const baseHeader = page.locator('#visit-groups-panel-fez .trip-city-chapter');
+  const circuitHeader = circuitPanel.locator('.trip-city-chapter--circuit');
+  const baseTitleSize = await baseHeader.locator('h3').evaluate((el) => getComputedStyle(el).fontSize);
+  const circuitTitleSize = await circuitHeader.locator('h3').evaluate((el) => getComputedStyle(el).fontSize);
+  const baseBackground = await baseHeader.evaluate((el) => getComputedStyle(el).backgroundColor);
+  const circuitBackground = await circuitHeader.evaluate((el) => getComputedStyle(el).backgroundColor);
   expect(circuitTitleSize).toBe(baseTitleSize);
-  await expect(circuitPanel.locator('.trip-city-chapter--circuit')).toHaveCount(1);
+  expect(circuitBackground).not.toBe(baseBackground);
+  await expect(circuitHeader).toHaveCount(1);
   await expect(page.locator('.trip-visit-chapter--circuit')).toHaveCount(0);
 
   const dayTrip = page.locator('#visit-groups-panel-fes #meknes-volubilis-visit');
