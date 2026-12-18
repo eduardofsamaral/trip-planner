@@ -16,7 +16,7 @@ def test_domain_cards_compose_the_shared_chip_without_indicator_variant():
     food = Path("_includes/trip/food-card.html").read_text(encoding="utf-8")
     restaurant = Path("_includes/trip/restaurant-card.html").read_text(encoding="utf-8")
     stay = Path("_includes/trip/stay-card.html").read_text(encoding="utf-8")
-    indicator = Path("_includes/trip/indicator.html").read_text(encoding="utf-8")
+    indicator = Path("_includes/components/indicator.html").read_text(encoding="utf-8")
 
     assert food.count("include components/chip.html") == 3
     assert restaurant.count("include components/chip.html") == 4
