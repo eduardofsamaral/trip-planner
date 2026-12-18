@@ -2122,7 +2122,7 @@ Salvar estes números no celular e também em uma cópia offline. As fontes estr
 <article><span>AMBULÂNCIA · BOMBEIROS</span><strong>150 / 15</strong><small>150 em móvel; 15 em telefone fixo</small></article>
 <article><span>POLÍCIA TURÍSTICA · MARRAKECH</span><strong>+212 524 38 46 01</strong><small>Alternativa: +212 524 88 86 80 · linha turística</small></article>
 <article><span>BRIGADA TURÍSTICA · FEZ</span><strong>+212 535 62 48 43</strong><small>Contato local publicado por France Diplomatie</small></article>
-<article><span>SAMU · RABAT</span><strong>+212 537 73 73 73</strong><small>SMUP: +212 537 72 72 72</small></article>
+<article><span>POLÍCIA CENTRAL · RABAT</span><strong>+212 537 72 02 31</strong><small>Alternativa: +212 537 72 02 32 · France Diplomatie</small></article>
 <article><span>POLÍCIA CENTRAL · CASABLANCA</span><strong>+212 522 98 98 65</strong><small>Contato local publicado por France Diplomatie</small></article>
 </div>
 
@@ -2171,10 +2171,8 @@ Em qualquer ocorrência, primeiro procurar segurança e acionar o serviço local
 - [Horários de referência Fez–Rabat, quadro consultado em dezembro/2026 (fonte secundária; confirmar na ONCF)](https://boxspot.ma/en/blog/train-fes-casablanca-rabat-tanger-horaires-prix-bagages-2027)
 - [Horários e tarifas de referência Rabat Ville–Casablanca (fonte secundária; confirmar na ONCF)](https://www.rome2rio.com/Train/Gare-Rabat-Ville/Casablanca)
 - [Itamaraty — assistência consular e rede consular brasileira](https://www.gov.br/mre/pt-br/assuntos/portal-consular)
-- [France Diplomatie — contatos úteis e emergência no Marrocos (atualização de 18/11/2026)](https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-contacts-utiles)
 - [U.S. Department of State — Morocco: números de emergência](https://travel.state.gov/en/international-travel/travel-advisories/destination.mar.html)
 - [Governo do Brasil — Embaixada em Rabat e plantão consular (documento oficial, seção de endereços)](https://www.gov.br/empresas-e-negocios/pt-br/invest-export-brasil/exportar/conheca-os-mercados/como_exportar_privado/como-exportar.pdf/marrocos.pdf#page=77)
-- [Itamaraty — plantão consular para brasileiros no exterior](https://www.gov.br/mre/pt-br/assuntos/portal-consular)
 
 #### Fontes consultadas e ressalvas do orçamento
 As referências de passagens (KAYAK/Trip.com), excursão, ingressos e câmbio foram consultadas em dezembro de 2026, mas os links diretos e as datas exatas de consulta dessas cotações não estão registrados integralmente nesta versão. Até que sejam recuperados e reconferidos, tratar os valores do orçamento detalhado como estimativas preliminares, não como cotações verificáveis. Antes de atualizar o orçamento, registrar a fonte direta, a data da consulta, as condições tarifárias e se o preço é por pessoa ou pelo casal.
@@ -2204,7 +2202,7 @@ As referências de passagens (KAYAK/Trip.com), excursão, ingressos e câmbio fo
 
 **18/12/2026 — decisão revisada:** Meknes permanece como bate-volta de dia inteiro no roteiro principal, a partir de Fez. Volubilis passa a ser extensão opcional, condicionada ao interesse e à confirmação de transporte rural e retorno. Mantidas as quatro noites em Fez e o calendário-base de 18 dias.
 
-**18/12/2026 — auditoria semântica e migração editorial (em revisão):** transformadas em callouts as referências gastronômicas locais de Fez, Rabat e Casablanca, sem antecipar a decisão sobre a organização transversal ou por cidade (issue #296). Mantidas as fichas existentes de pratos e do Restaurant Argana. Reconciliada a duração com a linha do tempo: 18 dias no calendário-base, com dias 19–20 como contingências opcionais; 16 noites no destino permanecem inalteradas. A estrutura de transporte local já existente foi preservada.
+**18/12/2026 — consolidação editorial concluída nesta rodada:** referências gastronômicas locais preservadas por cidade sem adicionar restaurantes não verificados; chá mantido como contexto transversal. Revisadas as 17 fichas de experiência (imagem contextual, alt, autoria/licença/fonte e duração estimada), a sequência e os pernoites do circuito Atlas–Saara e a coerência do cartão de transporte com o dia de chegada a Fez. Visão geral e orçamento foram consolidados sem reativar os valores antigos. Pendências de transporte porta a porta, operador, tarifas futuras, hospedagens e reconfirmações de segurança permanecem explicitamente abertas.
 
 **18/12/2026 — aprovação do circuito principal:** aprovada a travessia Atlas–Saara de 5 dias/4 noites, incluindo pernoite em Midelt, como parte do roteiro principal de Marrocos. A configuração consolidada soma 16 noites no destino (3 Marrakech + 4 circuito + 4 Fez + 3 Rabat + 2 Casablanca) e 18 dias no calendário-base, incluindo os voos internacionais. Os dias 19–20 são contingências opcionais, não visitas programadas. A estimativa anterior de 19–21 dias foi superada pela reconciliação da linha do tempo. A decisão define o itinerário, não uma reserva: operador compartilhado, distribuição exata das quatro hospedagens, inclusões e preço ainda precisam ser confirmados. Orçamento anterior suspenso até cotação.
 
