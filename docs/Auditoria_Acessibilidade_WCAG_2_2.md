@@ -108,15 +108,6 @@ Com a aprovação manual e os checks automatizados aprovados, a auditoria desta 
 
 ## Limitações e registro de evidências
 
-1. Testar a navegação completa por teclado, ordem do foco, visibilidade e ausência de armadilhas em desktop e mobile.
-2. Inspecionar a árvore de acessibilidade e testar abas, disclosures, tabelas e navegação com VoiceOver e/ou NVDA.
-3. Conferir contraste de texto, componentes gráficos, estados e fundos alternativos que não estejam cobertos pela execução automatizada.
-4. Testar zoom/reflow a 400%, espaçamento de texto e alvos de toque.
-5. Verificar textos alternativos, relações semânticas e anúncios de mensagens de estado no contexto real.
-6. Registrar evidências e eventuais correções antes de declarar a auditoria concluída.
-
-## Limitações e registro de evidências
-
 Axe-core identifica apenas parte dos problemas verificáveis no DOM. A validação manual aprovada complementa a triagem automatizada para o escopo desta auditoria. Como os detalhes individualizados dos testes manuais não foram transcritos para este registro, não se atribuem versões específicas de dispositivos, leitores de tela ou resultados por critério.
 
 A conclusão documenta a aprovação da auditoria no escopo avaliado; não constitui certificação formal independente de conformidade WCAG para todas as páginas e roteiros do planejador.
