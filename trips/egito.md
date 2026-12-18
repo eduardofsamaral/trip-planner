@@ -803,7 +803,7 @@ complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em M
   detail1_content="Arroz, lentilhas, massa, grão-de-bico, molho de tomate, cebola frita e tempero de alho e vinagre. As receitas variam; o molho picante pode vir à parte."
   detail2_title="Como pedir"
   detail2_content="Pergunte o tamanho da porção e se o molho picante é servido separadamente. É uma refeição substancial."
-  where_title="Onde experimentar"
+  where_title="Onde encontrar"
   where_content="O koshari é associado ao <strong>Koshary Abou Tarek</strong>, casa especializada no prato. A ficha do estabelecimento reúne endereço, canais oficiais, preços listados por terceiros e ressalvas operacionais; consulte-a para evitar duplicação de dados."
   caution_label="Atenção alimentar"
   caution="Contém trigo/glúten na massa; ingredientes e preparo podem variar. Confirmar composição, molhos e risco de contaminação cruzada diretamente com o estabelecimento."
@@ -830,7 +830,7 @@ complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em M
   detail1_content="Favas cozidas lentamente e bolinhos fritos de fava e ervas, servidos com pão baladi, saladas e conservas."
   detail2_title="Como pedir"
   detail2_content="Verificar se acompanhamentos e picles estão incluídos; a oferta pode variar ao longo do dia."
-  where_title="Onde procurar"
+  where_title="Onde encontrar"
   where_content="Lojas e carrinhos de café da manhã no centro são pistas adequadas; não foi encontrada confirmação recente e específica de ful/ta’ameya em uma unidade de Felfela ou Gad. A descrição tradicional de ful e ta’ameya como itens comuns do café da manhã é apoiada por <a href='https://www.egyptarch.gov.eg/sites/default/files/pdf/Books/Culture%20Shock_Egypt.pdf'>CultureShock! Egypt</a> (capítulo Breakfast) e pela ficha institucional do <a href='https://prod.lsa.umich.edu/content/dam/kelsey-assets/kelsey-images/education/educational-resources/recipes/recipe_egypt_ful-medames.pdf'>Kelsey Museum, University of Michigan</a>. Oferta por estabelecimento: não confirmada."
 %}
 
@@ -1244,7 +1244,7 @@ A transferência Aswan–Luxor pode ser transformada em um dia de patrimônio no
   detail1_content="Receitas variam e podem incluir ensopados, arroz, legumes, carnes, molhos e pães locais como gourrasa."
   detail2_title="Experiência respeitosa"
   detail2_content="Combinar a refeição com visita contratada com anfitriões locais; não fotografar moradores sem consentimento."
-  where_title="Onde experimentar"
+  where_title="Onde encontrar"
   where_content="Nubian Dreams Restaurant & Café, na Ilha Elefantina, ou Kush Nubian Restaurant, também na ilha. A culinária núbia/egípcia é indicada por listagens; pratos individuais e menu atual não confirmados."
 %}
 
@@ -1269,7 +1269,7 @@ A transferência Aswan–Luxor pode ser transformada em um dia de patrimônio no
   detail1_content="Hibisco seco em infusão; pode vir adoçado."
   detail2_title="Como pedir"
   detail2_content="Perguntar se é preparado na hora e se contém açúcar."
-  where_title="Onde procurar"
+  where_title="Onde encontrar"
   where_content="Cafés e restaurantes em Aswan; não foi localizada confirmação de karkadeh no menu de um estabelecimento específico. A UNIDO identifica o karkade como infusão consumida quente ou fria e destaca Aswan e Qena como áreas produtoras de hibisco no Alto Egito. <a href='https://www.unido.org/sites/default/files/files/2020-08/Inventorying_of_Egypian_Terroir_Food_Products.pdf'>UNIDO — Inventorying Egyptian Terroir Food Products</a> (seção Hibiscus)."
 %}
 
@@ -1701,7 +1701,7 @@ Dendera é um bate-volta rodoviário desde Luxor, normalmente de meio dia longo.
   detail1_content="Molokhia: folhas de jute com alho e coentro, frequentemente servidas com arroz e carne. Fatta: pão, arroz e molho de alho/vinagre, podendo levar carne."
   detail2_title="Como pedir"
   detail2_content="Perguntar se a molokhia é servida com coelho, frango ou carne bovina e se a fatta é porção individual ou para compartilhar."
-  where_title="Onde experimentar"
+  where_title="Onde encontrar"
   where_content="O <strong>Sofra Restaurant & Café</strong> é associado a pratos caseiros egípcios; guia local atualizado em 2026 menciona molokhia, tagines e mahshi, mas não é menu primário. <a href='https://www.theluxorguide.com/city/luxor/articles/the-sugar-and-spice-trail-through-luxor-s-home-kitchens'>The Luxor Guide — cozinhas de Luxor</a>. Confirmar o prato do dia diretamente. O <strong>El-Kababgy</strong> também é citado para fatta e hamam mahshi no mesmo guia; não há confirmação de menu oficial atual."
 %}
 
@@ -1726,7 +1726,7 @@ Dendera é um bate-volta rodoviário desde Luxor, normalmente de meio dia longo.
   detail1_content="Pombo recheado com arroz ou freekeh (trigo verde), conforme a receita da casa; normalmente assado ou grelhado após o recheio."
   detail2_title="Como pedir"
   detail2_content="Confirmar preço por unidade, tamanho e acompanhamentos antes de pedir."
-  where_title="Onde procurar"
+  where_title="Onde encontrar"
   where_content="<strong>Al-Sahaby Lane</strong> e <strong>El-Kababgy Luxor</strong> são citados por guia local de 2026 como locais que servem hamam mahshi; isso é evidência secundária, não menu oficial consultado. <a href='https://www.theluxorguide.com/city/luxor/articles/the-sugar-and-spice-trail-through-luxor-s-home-kitchens'>The Luxor Guide — especialidades de Luxor</a>. Confirmar disponibilidade, preço por unidade e acompanhamentos antes de pedir."
 %}
 

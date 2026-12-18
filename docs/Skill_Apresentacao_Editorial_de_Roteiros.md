@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.57
+**Versão:** 5.59
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -84,6 +84,14 @@ A camada de publicação não pode:
 - Quando um fato for repetido no front matter por limitação técnica, a alteração deve atualizar as duas ocorrências na mesma revisão e incluir conferência de consistência.
 - A evolução desejada é reduzir duplicações: derivar indicadores e bases de dados estruturados do planejamento, em vez de manter cópias manuais independentes.
 - Alterações de schema devem ser documentadas nesta Skill e aplicadas de modo compatível aos roteiros existentes antes de remover campos antigos.
+
+### 1.2.1 Variante de InfoSection por intenção editorial
+
+- `variant="default"` é o padrão para subseções descritivas, factuais ou de referência: observação, percurso, acesso/ingressos, funcionamento, menu, preços, pagamento, contato, fontes, preço/datas e acomodação.
+- `variant="highlight"` é reservado a uma orientação contextual que ajuda o leitor a decidir como procurar, combinar ou integrar uma visita. Aplicar em “Onde encontrar” de FoodCard e em “Como encaixar no roteiro” (ou título semanticamente equivalente) de ExperienceCard.
+- O componente de domínio identifica a intenção e fornece a variante; InfoSection apenas apresenta a escolha. Não inferir destaque pela presença de palavras como “custo”, “alternativas”, “cuidados” ou “recomendação” sem avaliar o significado do bloco.
+- Não usar `highlight` para riscos, restrições, alertas alimentares, impedimentos ou condições decisórias. Esses conteúdos usam Alert e permanecem visíveis fora de disclosures.
+- Não destacar automaticamente contato, fontes, indicadores ou metadados compactos. Não aplicar a variante a VisitCard ou StayCard sem uma subseção de orientação contextual equivalente.
 
 ### 1.3 Fichas de atrações: conteúdo Markdown e estrutura HTML híbrida
 
@@ -556,7 +564,7 @@ O Markdown é o formato principal do conteúdo editorial, mas não é uma proibi
 As fichas gastronômicas têm identidade própria e não devem ser cópias reduzidas dos cards de atração.
 
 - Separar visualmente **pratos/bebidas** de **restaurantes/mercados**. O prato comunica cultura, composição e experiência; o estabelecimento comunica localização, oferta e condições práticas.
-- Para pratos e bebidas, usar cabeçalho com nome e classificação, uma fotografia protagonista, frase curta de contexto, indicadores compactos e blocos de composição/como pedir/onde experimentar.
+- Para pratos e bebidas, usar cabeçalho com nome e classificação, uma fotografia protagonista, frase curta de contexto, indicadores compactos e blocos de composição/como pedir/onde encontrar.
 - Para estabelecimentos, usar o include independente `trip/restaurant-card.html`, com cabeçalho próprio, estado da evidência de menu, fotografia do próprio local quando licenciada ou imagem ilustrada de referência aprovada, proporção 13:8 e largura máxima de 400 px quando ausente, descrição e informações práticas. Pratos/bebidas usam exclusivamente `trip/food-card.html`; não compartilhar árvore DOM, classes estruturais ou condicionais entre esses componentes.
 - `RestaurantCard` e `StayCard` são componentes de domínio distintos, com dados, regras, estados e composições próprios. Ambos podem compor os contratos visuais `EntityCard` (moldura externa), `EntityHeader` (identificação/cabeçalho) e `InfoSection` (subseções com ícone, título e conteúdo), além de `Chip` quando pertinente. Compartilhar esses contratos não autoriza compartilhar campos, lógica, condicionais Liquid ou semântica de domínio. A hospedagem mantém seus campos (preço/datas, quarto/privacidade) e condições sempre visíveis conforme sua regra específica.
 - Os fatos compactos visíveis após a descrição são **especialidade/menu**, **localização** e **faixa de preço**, nesta ordem; funcionamento permanece como linha operacional nos detalhes ou alerta externo. Omitir apenas o indicador para o qual não exista informação sustentada; não substituir lacunas por suposições.
@@ -814,7 +822,7 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 
 ### Gastronomia — pratos e bebidas compactos
 - Manter peso visual inferior ao das atrações: imagem menor, descrição curta e poucos indicadores.
-- Ordem dos fatos: **Perfil/tipo → Momento de consumo → Relação com destino/região**. Detalhes devem priorizar ingredientes/preparo, modo de consumo e onde experimentar, sem repetir integralmente a ficha do estabelecimento.
+- Ordem dos fatos: **Perfil/tipo → Momento de consumo → Relação com destino/região**. Detalhes devem priorizar ingredientes/preparo, modo de consumo e onde encontrar, sem repetir integralmente a ficha do estabelecimento.
 - Alertas de alergênicos e restrições relevantes permanecem visíveis; compactação não autoriza remover ressalvas.
 
 ### Restaurantes — variante própria, não card de prato
@@ -991,7 +999,7 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 
 
 ### Painéis de atenção, condições e pendências
-- Usar `.atlas-caution` para condições de hospedagem, alertas alimentares e ressalvas de restaurantes. Em bairros/regiões, trade-offs cotidianos ficam no terceiro indicador compartilhado; reservar painéis de atenção para riscos ou restrições excepcionais.
+- Usar `components/alert.html` para condições de hospedagem, alertas alimentares e ressalvas de restaurantes. O domínio fornece título, conteúdo e severidade; não reproduzir classes ou estilos do painel diretamente. Em bairros/regiões, trade-offs cotidianos ficam no terceiro indicador compartilhado; reservar painéis de atenção para riscos ou restrições excepcionais.
 - Fundo sempre preenchido: neutro para compromissos cotidianos, warning para riscos/restrições e critical para situações críticas. Não usar fundo transparente.
 - O rótulo fica acima do texto; manter borda discreta, ênfase lateral, cantos arredondados e padding consistente.
 - A severidade é semântica: não classificar todo trade-off como risco. Conteúdo importante permanece visível, não apenas dentro de `details`.
@@ -1151,3 +1159,19 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - Contexto explicativo deve permanecer no conteúdo do componente de domínio ou em componente informativo adequado.
 - Rótulos semânticos podem compor nome acessível e tooltip, sem acrescentar texto visual.
 - Indicator mantém o contrato de informação estruturada com rótulo, valor, nota e ícone contextual.
+
+### Alert e InfoSection — aplicação editorial
+
+**Histórico:** **5.58 — 18/12/2026:** estabelece critérios de seleção da variante `highlight` por intenção editorial e domínio.
+
+- Alert apresenta condições, riscos e restrições fornecidos pelo domínio; severidade e decisão não são inferidas pelo componente visual.
+- Alertas decisórios permanecem visíveis fora de disclosures e não dependem apenas de cor.
+- InfoSection apresenta subseções com título e conteúdo; título semântico segue a hierarquia do card chamador. Usar `p` quando não houver nível de heading apropriado.
+- A variante `highlight` enfatiza orientações e contexto semântico informativo; não usar como substituto de Alert nem inferir risco pela aparência.
+- Não usar InfoSection para substituir descrição principal, indicadores compactos ou Alert.
+
+### 5.59 — 18/12/2026: nomenclatura gastronômica
+
+- Usar exclusivamente “Onde encontrar” para a subseção de localização/oferta de pratos e bebidas em FoodCard.
+- Não alternar com “Onde procurar” ou “Onde experimentar”. O conteúdo pode incluir estabelecimentos, mercados, regiões e pistas de busca, sempre distinguindo evidência de oferta confirmada.
+

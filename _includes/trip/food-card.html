@@ -50,11 +50,12 @@
           </div>
           {% if include.where_title and include.where_content %}
             {% capture food_where_icon %}{% include trip/section-icon.html domain="food" title=include.where_title %}{% endcapture %}
-            <div class="food-card__where"><strong><img src="{{ food_where_icon | relative_url }}" alt="" aria-hidden="true">{{ include.where_title | default: "Onde encontrar" | escape }}</strong>{{ include.where_content | markdownify }}</div>
+            {% capture food_where_content %}{{ include.where_content | markdownify }}{% endcapture %}
+            {% include trip/info-section.html variant="highlight" title=include.where_title title_tag="p" icon=food_where_icon content=food_where_content %}
           {% endif %}
           {% if include.links_html %}<div class="food-card__links"><strong class="food-card__links-label"><img src="{{ '/assets/icons/link.svg' | relative_url }}" alt="" aria-hidden="true">Fontes e canais</strong>{{ include.links_html }}</div>{% endif %}
         </div>
       </details>
     {% endif %}
-    {% if include.caution %}<p class="atlas-caution atlas-caution--warning food-card__caution"><strong>{{ include.caution_label | default: "Atenção" | escape }}:</strong> {{ include.caution | escape }}</p>{% endif %}
+    {% if include.caution %}{% assign caution_content = include.caution | escape %}{% include components/alert.html class="food-card__caution" severity="warning" title=include.caution_label content=caution_content %}{% endif %}
 </article>

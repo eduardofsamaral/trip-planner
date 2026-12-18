@@ -6,7 +6,7 @@ permalink: /metodo/atracoes/
 
 # Skill — Guia de Atrações por Cidade
 
-**Versão:** 2.8  
+**Versão:** 2.9  
 **Finalidade:** pesquisar, selecionar, classificar e documentar atrações culturais, históricas, arquitetônicas, naturais e de lazer de qualquer cidade, com informação prática verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma Skill de planejamento de viagens. Não pressupõe que exista uma viagem, roteiro ou reserva.
@@ -140,6 +140,12 @@ As seções acima são um repertório editorial, não uma lista de campos obriga
 - Textos longos podem ser preparados em variáveis `capture` no próprio documento da viagem e enviados como parâmetros; manter ali a autoria editorial e as fontes específicas da atração.
 - A galeria é um slot opcional de conteúdo estruturado; quando ausente, o componente apresenta a fotografia simples, se fornecida.
 - O componente deve continuar compatível com a classe `experience-card` e com o CSS aprovado; refatorar estrutura não é autorização para redesenhar o card.
+
+**Variante de ênfase das subseções**
+- “Como encaixar no roteiro” (ou título equivalente de integração) usa `InfoSection variant="highlight"` porque apresenta uma orientação contextual para combinar a atração com outras visitas, avaliar proximidade, duração e esforço.
+- “O que observar”, “Percurso e experiências”, “Acesso, ingressos e custo”, “Conforto e cuidados” e “Horário de funcionamento” permanecem em `variant="default"` como conteúdo descritivo ou operacional.
+- Riscos, restrições e condições que alterem a decisão devem usar Alert quando aplicável, nunca `highlight` como substituto de severidade.
+- A variante é definida pelo `ExperienceCard` a partir do título semântico da subseção; não codificar classes visuais no Markdown do roteiro.
 
 **Estrutura e ordem do card:**
 
@@ -353,6 +359,7 @@ Usar `trip/indicator.html` em todos os indicadores de atração. Texto à esquer
 Cada subseção de atração recebe um ícone específico, sem repetição dentro da mesma ficha: observar (olho), percurso/experiência (pegadas), acesso/ingressos (bilhete), conforto/cuidados (escudo), integração ao roteiro (rota), funcionamento (relógio), agenda/horário (calendário) e contexto complementar (informação). Ícones são decorativos, com `alt=""` e `aria-hidden="true"`; o título textual permanece obrigatório.
 
 - **2.6 — 17/12/2026:** alinha os detalhamentos de atrações ao contrato compartilhado de `InfoSection`, preservando o nível semântico contextual e a composição específica de `HighlightCard`.
+- **2.7 — 18/12/2026:** define `highlight` para a subseção de integração ao roteiro; demais detalhes descritivos/operacionais permanecem `default`, e riscos usam Alert.
 
 
 ## Componente visual de indicadores — atualização 18/12/2026
@@ -374,3 +381,5 @@ O componente de domínio fornece rótulo, valor, nota e ícone contextual; o com
 Chip não deve ser usado para apresentar explicações de atrações. Seu contrato admite somente ícone decorativo opcional e texto principal, sem nota ou segunda linha. Informações estruturadas de atrações — duração, funcionamento, período recomendado, ingresso/custo e cuidados — permanecem em Indicator ou nas seções de conteúdo apropriadas, com rótulo, valor, nota e ícone conforme o contrato próprio.
 
 **Histórico:** **2.8 — 18/12/2026:** esclarece que Chip não comporta texto auxiliar e reforça o uso de Indicator para fatos estruturados.
+
+**2.9 — 18/12/2026:** define `InfoSection highlight` para a orientação de integração ao roteiro.

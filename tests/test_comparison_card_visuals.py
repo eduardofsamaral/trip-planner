@@ -39,9 +39,9 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn("stay.price", STAY)
         self.assertIn("stay.privacy", STAY)
         self.assertIn("stay.conditions", STAY)
-        self.assertIn('assign caution_level = stay.caution_level | default: "warning"', STAY)
-        self.assertIn('atlas-caution--{{ caution_level | escape }}', STAY)
-        self.assertIn('class="atlas-caution', STAY)
+        self.assertIn('severity=stay.caution_level', STAY)
+        self.assertIn('components/alert.html', STAY)
+        self.assertIn('class="stay-card__caution"', STAY)
         self.assertIn('class="stay-card__details"', STAY)
 
     def test_restaurant_image_is_larger_but_remains_column_limited(self):
@@ -153,15 +153,15 @@ class ComparisonCardVisualTests(unittest.TestCase):
 
     def test_caution_panels_share_background_and_severity_styles(self):
         for selector in (
-            ".atlas-caution",
-            ".atlas-caution--warning",
-            ".atlas-caution--critical",
+            ".atlas-alert",
+            ".atlas-alert--warning",
+            ".atlas-alert--critical",
         ):
             self.assertRegex(SCSS, re.escape(selector) + r"\s*\{[^}]*background:")
         for path, component_class in (
-            ("_includes/trip/stay-card.html", "atlas-caution--{{ caution_level | escape }}"),
-            ("_includes/trip/food-card.html", "atlas-caution atlas-caution--warning food-card__caution"),
-            ("_includes/trip/restaurant-card.html", "atlas-caution atlas-caution--warning restaurant-card__caution"),
+            ("_includes/trip/stay-card.html", "components/alert.html class=\"stay-card__caution\" severity=stay.caution_level"),
+            ("_includes/trip/food-card.html", "components/alert.html class=\"food-card__caution\" severity=\"warning\""),
+            ("_includes/trip/restaurant-card.html", "components/alert.html class=\"restaurant-card__caution\" severity=\"warning\""),
         ):
             content = (ROOT / path).read_text(encoding="utf-8")
             self.assertIn(component_class, content)
@@ -252,7 +252,9 @@ class SharedVisualContractTests(unittest.TestCase):
     def test_info_section_is_shared_without_sharing_domain_content(self):
         info = (ROOT / "_includes" / "trip" / "info-section.html").read_text(encoding="utf-8")
         restaurant = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
-        self.assertIn('class="info-section {{ info_layout_class }} {{ info_class | escape }}"', info)
+        self.assertIn('info-section--{{ info_variant }} {{ info_layout_class }}', info)
+        self.assertIn('include.variant | default: "default"', info)
+        self.assertIn('info_variant == "highlight"', info)
         self.assertIn("info-section__title", info)
         self.assertIn("info-section__content", info)
         self.assertEqual(restaurant.count("include trip/info-section.html"), 6)
@@ -265,6 +267,17 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertIn(".info-section {", SCSS)
         self.assertIn(".info-section__title", SCSS)
         self.assertIn(".info-section__content", SCSS)
+
+    def test_info_section_supports_highlight_variant_without_alert_semantics(self):
+        info = (ROOT / "_includes" / "trip" / "info-section.html").read_text(encoding="utf-8")
+        food = (ROOT / "_includes" / "trip" / "food-card.html").read_text(encoding="utf-8")
+        self.assertIn('info-section--{{ info_variant }}', info)
+        self.assertIn('info_variant == "highlight"', info)
+        self.assertIn('variant="highlight" title=include.where_title', food)
+        self.assertNotIn('food-card__where', food)
+        self.assertIn('.info-section.info-section--highlight {', SCSS)
+        self.assertIn('border-left: 3px solid var(--ds-semantic-color-accent)', SCSS)
+        self.assertIn('.info-section--highlight .info-section__title', SCSS)
 
     def test_info_section_supports_stack_and_inline_content_layouts(self):
         info = (ROOT / "_includes" / "trip" / "info-section.html").read_text(encoding="utf-8")
@@ -302,13 +315,13 @@ class SharedVisualContractTests(unittest.TestCase):
 
     def test_food_card_uses_info_section_and_keeps_food_alert_outside_disclosure(self):
         food = (ROOT / "_includes" / "trip" / "food-card.html").read_text(encoding="utf-8")
-        self.assertEqual(food.count("include trip/info-section.html"), 2)
+        self.assertEqual(food.count("include trip/info-section.html"), 3)
         details_start = food.index('<details class="food-card__more">')
         details_end = food.index("</details>", details_start)
-        caution = food.index('class="atlas-caution atlas-caution--warning food-card__caution"')
+        caution = food.index('class="food-card__caution" severity="warning"')
         self.assertGreater(caution, details_end)
         self.assertNotIn("include.caution", food[details_start:details_end])
-        self.assertIn("food-card__where", food)
+        self.assertIn('variant="highlight" title=include.where_title', food)
         self.assertIn("food-card__links", food)
 
     def test_dom_validator_accepts_info_section_heading_and_neutral_title_contract(self):
@@ -323,6 +336,15 @@ class SharedVisualContractTests(unittest.TestCase):
     def test_experience_detail_surface_is_not_limited_to_feature_modifier(self):
         self.assertIn(".experience-card__detail {", SCSS)
         self.assertNotIn(".experience-card--feature .experience-card__detail {", SCSS)
+
+    def test_experience_card_highlights_only_itinerary_integration_guidance(self):
+        experience = (ROOT / "_includes" / "trip" / "experience-card.html").read_text(encoding="utf-8")
+        self.assertIn('experience_detail_title_normalized contains "encaixar no roteiro"', experience)
+        self.assertIn('experience_detail_title_normalized contains "integração ao roteiro"', experience)
+        self.assertIn('experience_detail_variant = "highlight"', experience)
+        self.assertIn('variant=experience_detail_variant', experience)
+        self.assertIn('assign experience_detail_variant = "default"', experience)
+        self.assertIn('Acesso, ingressos e custo', (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
 
     def test_experience_card_uses_info_section_without_changing_detail_hierarchy(self):
         experience = (ROOT / "_includes" / "trip" / "experience-card.html").read_text(encoding="utf-8")
@@ -402,3 +424,21 @@ class SharedVisualContractTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+    def test_alert_component_has_safe_severity_and_accessible_roles(self):
+        alert = (ROOT / "_includes" / "components" / "alert.html").read_text(encoding="utf-8")
+        self.assertIn('assign alert_severity = include.severity | default: "neutral"', alert)
+        self.assertIn('alert_severity == "warning" or alert_severity == "critical"', alert)
+        self.assertIn('role="{{ alert_role }}"', alert)
+        self.assertIn('aria-live="assertive"', alert)
+        self.assertIn('include.content', alert)
+        self.assertIn(".atlas-alert--warning", SCSS)
+        self.assertIn(".atlas-alert--critical", SCSS)
+
+    def test_info_section_restricts_title_and_layout_and_requires_content(self):
+        info = (ROOT / "_includes" / "trip" / "info-section.html").read_text(encoding="utf-8")
+        self.assertIn('unless info_title_tag == "p"', info)
+        self.assertIn('info_title_tag == "h6"', info)
+        self.assertIn('if info_layout == "inline"', info)
+        self.assertIn('if include.title and include.content', info)
+

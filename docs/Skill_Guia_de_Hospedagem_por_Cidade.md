@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 3.1  
+**Versão:** 3.2  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -467,7 +467,7 @@ Os três indicadores de hospedagem usam `trip/indicator.html` na variante `chip`
 
 
 ### Apresentação de condições e pendências
-- O bloco `stay-card__caution` usa o painel compartilhado `.atlas-caution atlas-caution--warning`: fundo warning preenchido, borda discreta, borda lateral de ênfase e cantos arredondados.
+- O bloco `stay-card__caution` usa o componente compartilhado `components/alert.html`, com severidade definida pelo domínio e apresentação centralizada em tokens semânticos.
 - Condições, restrições e verificações que possam alterar elegibilidade ou custo permanecem visíveis, nunca exclusivamente em details.
 - A mesma linguagem visual é compartilhada com os avisos gastronômicos e ressalvas de bairros, diferenciando neutralidade e severidade pelo modificador semântico.
 
@@ -482,7 +482,7 @@ Os três indicadores de hospedagem usam `trip/indicator.html` na variante `chip`
   - **Neutro (padrão visual base):** conferências rotineiras de tarifa, categoria, cama, taxas, cancelamento e disponibilidade, sem risco concreto identificado.
   - **Warning:** restrição, divergência, reforma, ruído, política ambígua ou condição que possa alterar materialmente a escolha/experiência.
   - **Critical:** impedimento ou risco grave confirmado que exija destaque imediato. Não usar para simples ausência de informação.
-- Implementar a severidade por `caution_level="warning"` ou `caution_level="critical"`; sem atributo ou com `neutral`, usar o painel neutro compartilhado `.atlas-caution`. O padrão do componente permanece warning para chamadas antigas, preservando compatibilidade até revisão explícita.
+- Implementar a severidade por `caution_level="warning"` ou `caution_level="critical"`; sem atributo ou com `neutral`, usar `components/alert.html` com severidade `neutral`. O padrão do componente permanece warning para chamadas antigas, preservando compatibilidade até revisão explícita.
 - Informações que alterem elegibilidade, custo ou segurança continuam visíveis fora de `details`, independentemente da severidade. Details servem para contexto complementar, nunca para esconder pendências decisórias.
 
 **Versão:** 2.7 — 16/12/2026. Reforça a separação entre prioridade editorial visível e estado de validação mantido apenas como metadado/pendência. Corrige a ordem de leitura para não sugerir que o status seja renderizado no cabeçalho. Mantém critérios de pesquisa, comparação, seleção e fontes.
@@ -496,6 +496,12 @@ Os três indicadores de hospedagem usam `trip/indicator.html` na variante `chip`
 - Preservar rótulos claros para canais oficiais e de terceiros, sem sugerir que links de terceiros sejam reservas oficiais.
 
 
+### Variante de InfoSection em hospedagem
+
+- “Preço e datas” e “Quarto e privacidade” permanecem em `variant="default"`: são fatos comparativos e condições da acomodação, não chamadas editoriais de orientação.
+- Condições, restrições e pendências que alterem elegibilidade, custo, segurança ou experiência usam Alert com severidade definida pelo domínio e permanecem visíveis fora do disclosure.
+- Não aplicar `highlight` apenas para dar maior contraste a um preço ou condição; usar somente quando houver uma orientação contextual autônoma que ajude a decidir como proceder.
+
 ### 2.9 — 17/12/2026: contratos visuais compartilhados
 
 - Alinha a composição da hospedagem aos contratos visuais `EntityCard`, `EntityHeader` e `InfoSection`, preservando a independência do domínio.
@@ -505,6 +511,10 @@ Os três indicadores de hospedagem usam `trip/indicator.html` na variante `chip`
 - `StayCard` permanece componente de domínio independente de `RestaurantCard`. Pode compor os contratos visuais `EntityCard` (moldura externa), `EntityHeader` (identificação/cabeçalho) e `InfoSection` (subseções com ícone, título e conteúdo), sem compartilhar campos, dados, regras, estados ou condicionais Liquid do restaurante. A hospedagem mantém suas subseções específicas de preço/datas e quarto/privacidade, além das condições e pendências visíveis.
 - Preço/datas e quarto/privacidade são apresentados em painéis informativos dentro de um disclosure único. Condições, restrições e pendências que afetem elegibilidade, custo, segurança ou experiência permanecem sempre visíveis fora dele.
 
+
+### 2.10 — 18/12/2026: variantes de InfoSection
+
+- Define `default` para preço/datas e quarto/privacidade; Alert permanece reservado a condições e pendências decisórias.
 
 ## Chips de comparação — atualização 18/12/2026
 
@@ -531,3 +541,10 @@ Os chips de preço, localização e acomodação de StayCard apresentam somente 
 Rótulos de categoria podem permanecer no nome acessível e no tooltip, sem texto visual adicional. Não passar parâmetros `note` ao include. Não reduzir informações relevantes da hospedagem apenas para adequá-las ao Chip.
 
 **Histórico:** **3.1 — 18/12/2026:** simplifica os chips de hospedagem para ícone e texto principal, preservando detalhes no conteúdo de domínio.
+
+**3.2 — 18/12/2026:** explicita que fatos comparativos de hospedagem usam InfoSection `default`; condições decisórias permanecem em Alert.
+
+### Alertas de hospedagem — componente compartilhado
+
+Condições, restrições e pendências usam `components/alert.html`. O domínio fornece título, conteúdo escapado e severidade: neutra para compromissos rotineiros, warning para restrições ou condições materialmente relevantes, critical apenas para impedimento ou risco grave confirmado. Não usar critical para ausência de informação. O conteúdo permanece visível fora de disclosures.
+

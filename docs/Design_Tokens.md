@@ -6,7 +6,7 @@ permalink: /metodo/design-tokens/
 
 # Design Tokens — Sistema Visual do Site
 
-**Versão:** 2.8  
+**Versão:** 3.1  
 **Fonte de implementação:** `assets/main.scss`, bloco `:root`. A nomenclatura vigente usa camadas `--ds-primitive-*`, `--ds-semantic-*` e papéis de tema `--theme-*`.  
 **Escopo:** tokens semânticos para a interface publicada. Não define a estrutura HTML nem o layout de componentes.
 
@@ -268,6 +268,14 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 
 - **2.8 — 17/12/2026:** Lote D da Issue #228: migra pesos, tracking e entrelinha recorrentes de `Card`, `ListItemCard` e `HighlightCard` para tokens funcionais; substitui cores neutras e informativas equivalentes nas variantes de prioridade e mantém local a combinação exclusiva de destaque imperdível. Estrutura, conteúdo, geometria e layouts de domínio preservados.
 
+### Variante highlight de InfoSection
+
+**Histórico:** **3.1 — 18/12/2026:** padroniza o exemplo gastronômico de `InfoSection` como “Onde encontrar”.
+
+**Histórico:** **3.0 — 18/12/2026:** documenta a aplicação da variante a orientação de busca e integração ao roteiro, sem confundi-la com Alert.
+
+`InfoSection` oferece `variant="highlight"` para enfatizar orientações e contexto informativo sem classificar o conteúdo como alerta. Usos aprovados: “Onde encontrar” em FoodCard e “Como encaixar no roteiro” em ExperienceCard. Não aplicar automaticamente a preços, horários, contatos, fontes ou dados comparativos. A variante usa superfície suave, borda lateral de acento e título sem divisor inferior. A composição consome tokens semânticos de superfície, acento, espaçamento, tipografia e raio; não cria paleta nem tokens exclusivos. Usar `Alert` somente quando houver condição, risco ou restrição que demande atenção.
+
 ## 10. Consumo nos componentes gerais
 
 O Lote E aplica os papéis semânticos existentes aos componentes gerais quando a equivalência de intenção e valor é exata: raios `sm/md/lg/pill`, espessura padrão de borda, pesos funcionais, espaçamentos recorrentes e duração curta de movimento. Valores de composição (grids, proporções, alturas, dimensões de mídia, offsets e breakpoints) permanecem no contrato local quando não há papel compartilhado equivalente.
@@ -279,3 +287,13 @@ O status operacional do catálogo continua distinto de Chip e de prioridade edit
 ### 10.1 Contrato visual compartilhado de Chip — 18/12/2026
 
 Os chips de metadados de FoodCard, RestaurantCard e StayCard usam a mesma apresentação visual do chip de prato: cápsula, superfície de card, borda sutil, padding 2xs/sm, tipografia xs, ícone de 16 px à esquerda e espaçamento xs entre chips. O contrato fica em `.atlas-chip` e consome tokens semânticos. Os domínios preservam apenas conteúdo, quantidade, ordem, notas e composição; não devem sobrescrever tipografia, geometria, cores, ícones ou espaçamento interno dos chips. A diferença de rótulos continua semântica: o nome do fato permanece acessível por `aria-label` e `title`.
+
+### Alert — contrato visual compartilhado
+
+- A apresentação compartilhada usa `.atlas-alert`, implementada em `_includes/components/alert.html`.
+- O domínio fornece severidade (`neutral`, `warning` ou `critical`), título e conteúdo; o componente visual não interpreta risco, elegibilidade ou decisão.
+- Neutro usa superfície e borda neutras; warning e critical usam a superfície semântica warning. Critical recebe ênfase lateral mais forte e semântica de anúncio assertivo.
+- O título é textual e explícito. O conteúdo permanece integralmente visível, fora de disclosures.
+- Consumidores podem acrescentar classe de composição, mas não sobrescrever cores, tipografia, borda ou geometria do contrato compartilhado.
+- Não depender apenas de cor para comunicar severidade. O título e o texto devem explicar a condição.
+

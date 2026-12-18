@@ -6,14 +6,14 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.22  
+**Versão:** 3.24  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
 
 ## 1. Papel e princípios
 
-Atue como pesquisador de gastronomia, cultura alimentar e oferta local. A pesquisa deve responder: o que é típico ou popular na cidade, o que contém, quando é consumido, quais cuidados alimentares considerar e onde pode ser experimentado.
+Atue como pesquisador de gastronomia, cultura alimentar e oferta local. A pesquisa deve responder: o que é típico ou popular na cidade, o que contém, quando é consumido, quais cuidados alimentares considerar e onde encontrar cada preparação.
 
 Princípios obrigatórios:
 1. Diferenciar especialidades próprias da cidade, pratos regionais e pratos nacionais/internacionais apenas populares no local.
@@ -120,7 +120,7 @@ Classificar o consumo habitual:
 
 Um prato pode aparecer em mais de uma refeição. Explicar diferenças entre hábito local, disponibilidade comercial e adaptação turística. Para sazonalidade, indicar estação, festividade ou período quando sustentado por fontes; não transformar costume variável em regra universal.
 
-## 7. Onde encontrar: estabelecimentos, mercados e locais para experimentar
+## 7. Onde encontrar: estabelecimentos, mercados e locais de oferta
 
 ### 7.1 Confirmação de oferta
 
@@ -359,8 +359,8 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 
 
 ### Avisos gastronômicos
-- Alertas alimentares, alergênicos e restrições devem usar o painel compartilhado `.atlas-caution atlas-caution--warning`, com fundo preenchido e rótulo acima do conteúdo. Em `food-card`, devem permanecer diretamente visíveis no fluxo principal, fora de `details`; o disclosure é reservado a conteúdo complementar.
-- Ingredientes e preparo/experiência podem compor `InfoSection` quando forem subseções reais. O título usa H6 quando o card é H5; se o card for H6, o título interno é um rótulo visual neutro (`p`). Onde encontrar, fontes/canais, chips e alertas mantêm suas estruturas próprias. Em `food-card`, devem permanecer diretamente visíveis no fluxo principal, fora de `details`; o disclosure é reservado a conteúdo complementar.
+Alertas alimentares, alergênicos e restrições devem usar `components/alert.html` com severidade `warning`, título explícito e conteúdo escapado.
+- Ingredientes e preparo/experiência podem compor `InfoSection` quando forem subseções reais. O título usa H6 quando o card é H5; se o card for H6, o título interno é um rótulo visual neutro (`p`). “Onde encontrar” pode compor `InfoSection` com `variant="highlight"`, para enfatizar orientação de busca e contexto de oferta sem semântica de alerta; fontes/canais, chips e alertas mantêm suas estruturas próprias. Em `food-card`, devem permanecer diretamente visíveis no fluxo principal, fora de `details`; o disclosure é reservado a conteúdo complementar.
 - Os chips decorativos de pratos e bebidas permanecem inalterados: ícone à esquerda, cápsula e fundo `--atlas-soft`. Não aplicar o painel de atenção aos chips.
 
 
@@ -370,6 +370,9 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 - **3.16 — 16/12/2026:** reorganizada a ficha de restaurante no padrão de hospedagem: fotografia à esquerda; identificação, descrição e indicadores na coluna direita; crédito abaixo da composição. Chips de restaurante passam a reproduzir exatamente fundo, borda, tipografia e ícones dos chips gastronômicos.
 
 - **3.17 — 16/12/2026:** removido o ícone à esquerda do título do restaurante; título dos pratos alinhado à tipografia e posição dos restaurantes; canais oficiais movidos para junto da identificação do estabelecimento.
+- **3.18 — 18/12/2026:** “Onde encontrar” dos pratos passa a compor `InfoSection` na variante `highlight`, mantendo a distinção entre pistas de procura e oferta confirmada.
+- **3.21 — 18/12/2026:** esclarece que `highlight` enfatiza orientação de busca, não disponibilidade confirmada; alertas alimentares continuam em Alert e fora de disclosures.
+- **3.24 — 18/12/2026:** consolida “Onde encontrar” como único título e termo editorial para a seção dos pratos; mantém separadas oferta confirmada, oferta indicada e pistas de busca.
 
 
 - **3.18 — 16/12/2026:** tipografia unificada nos chips de restaurantes, comidas e hospedagem: fonte do corpo, 0,75rem, peso 650, line-height 1,35 e cor verde-escura de destaque. A diferença de função pode preservar estruturas, fundos e espaçamentos próprios, mas não tamanhos ou cores de texto divergentes.
@@ -412,3 +415,10 @@ Os chips de pratos e restaurantes apresentam somente ícone decorativo opcional 
 Rótulos de categoria usados para acessibilidade podem permanecer no nome acessível e no tooltip, sem virar texto visual adicional. Não passar parâmetros `note` ao include nem criar CSS local para conteúdo auxiliar. A aparência permanece centralizada em `components/chip.html`.
 
 **Histórico:** **3.22 — 18/12/2026:** adota o contrato enxuto de Chip com ícone e texto principal, sem conteúdo auxiliar.
+
+**3.23 — 18/12/2026:** documenta `InfoSection highlight` para orientação de busca/localização, sem inferir oferta confirmada.
+
+### Alertas gastronômicos — componente compartilhado
+
+Alertas alimentares, alergênicos e restrições usam `components/alert.html`, com severidade `warning`, título explícito e conteúdo escapado. Permanecem diretamente visíveis no fluxo principal, fora de `details`. A decisão sobre severidade e o texto são responsabilidade editorial do domínio; não converter avisos rotineiros em critical.
+

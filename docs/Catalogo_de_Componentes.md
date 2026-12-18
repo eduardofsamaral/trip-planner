@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 2.0  
+**Versão:** 2.1  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -279,7 +279,8 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Finalidade/contexto:** padronizar a apresentação de uma subseção com cabeçalho, ícone contextual, título e conteúdo.
 - **Hierarquia semântica:** aceita `title_tag="p"` (padrão visual neutro) ou headings validados de `h2` a `h6`. O componente chamador escolhe conforme o nível do título que o contém; um card H5 normalmente usa H6 nas subseções, enquanto um card H6 usa P para rótulos internos.
 - **Limites:** controla apresentação, não define nomes, quantidade, ordem, dados ou regras das subseções de cada domínio. `RestaurantCard`, `StayCard`, `HighlightCard` e `CardListItem` podem compor `InfoSection` sem compartilhar campos, semântica ou lógica. Seu uso é adequado para blocos informativos com conteúdo próprio; não deve envolver automaticamente todo campo, indicador, descrição, alerta ou metadado compacto.
-- **Disposição do conteúdo:** `layout="stack"` (padrão) organiza os elementos em coluna; `layout="inline"` distribui os elementos em linha com quebra automática. Em telas de até 520 px, o modo inline empilha os elementos para preservar a leitura. A opção afeta somente o conteúdo, não o cabeçalho nem a identidade visual da seção.
+- **Variantes visuais:** `variant="default"` (padrão) mantém a subseção em painel neutro; `variant="highlight"` aplica superfície suave e borda lateral de acento para orientações/contextos que merecem ênfase, sem semântica de alerta. Valor desconhecido retorna a `default`. A seleção é feita pelo componente de domínio: usar `highlight` para orientação de busca/localização e integração ao roteiro; manter fatos, operação, contato e fontes em `default`. Alertas e condições decisórias usam Alert.
+- **Disposição do conteúdo:** `layout="stack"` (padrão) organiza os elementos em coluna; `layout="inline"` distribui os elementos em linha com quebra automática. Em telas de até 520 px, o modo inline empilha os elementos para preservar a leitura. A opção afeta somente o conteúdo, não o cabeçalho nem a identidade visual da seção. A variante `highlight` altera apenas a apresentação e não substitui `Alert` para riscos, restrições ou condições decisórias.
 
 **Nomenclatura e composição:** `CardListItem` identifica o contrato do item individual; `CardList` identifica o padrão de contêiner/coleção. A relação é conceitual e de composição, não uma dependência de includes com nomes correspondentes. O include atual `food-card.html` permanece com nome orientado ao domínio. Uma eventual renomeação de arquivo ou extração de componente genérico exigirá decisão e migração próprias; não está implícita nesta nomenclatura.
 
@@ -343,3 +344,24 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 **Validação:** verificar ausência de parâmetros e seletores de nota, alinhamento vertical do ícone e texto, espaçamento consistente entre chips e comportamento responsivo. Indicator continua reservado a informação estruturada com rótulo, valor, nota e ícone contextual.
 
 **Histórico:** **2.0 — 18/12/2026:** elimina texto auxiliar do contrato de Chip e documenta sua composição exclusivamente com ícone e texto principal.
+
+### Alert — painel de condição e severidade
+
+- **Natureza:** componente visual compartilhado.
+- **Implementação:** `_includes/components/alert.html`; classe-base `.atlas-alert`.
+- **API:** `severity` (`neutral`, `warning`, `critical`), `title`, `content` e classe adicional de composição.
+- **Responsabilidade:** apresentação, sem inferir severidade ou decidir se uma condição é impeditiva.
+- **Acessibilidade:** título textual, conteúdo visível; critical usa `role="alert"` e anúncio assertivo. Warning/neutro usam `role="note"`.
+- **Consumidores:** FoodCard, RestaurantCard e StayCard. Os domínios mantêm texto, severidade e regra editorial.
+- **Limites:** nunca ocultar conteúdo decisório em disclosure; não usar cor como único sinal.
+
+### InfoSection — contrato de subseção informativa
+
+**Histórico:** **2.1 — 18/12/2026:** registra os usos aprovados de `highlight` para orientação de busca/localização e integração ao roteiro.
+
+- **Natureza:** componente visual compartilhado em `_includes/trip/info-section.html`.
+- **API:** título e conteúdo obrigatórios; ícone decorativo opcional; tag do título restrita a `p` ou `h2`–`h6`; layout `stack` (padrão) ou `inline`; variante `default` (padrão) ou `highlight`.
+- **Fallbacks:** tag desconhecida vira `p`; layout desconhecido vira `stack`; sem título ou conteúdo o componente não renderiza.
+- **Slots:** o conteúdo HTML deve ser preparado pelo chamador e não pode conter dados externos não sanitizados.
+- **Limites:** não decide ordem, quantidade, semântica de domínio ou conteúdo; não substitui descrição principal, Indicator, Chip ou Alert.
+

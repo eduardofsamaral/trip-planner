@@ -6,7 +6,7 @@ permalink: /metodo/planejamento/
 
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.45  
+**Versão:** 1.46  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -485,7 +485,7 @@ Usar a ordem abaixo. Omitir uma seção somente quando ela for realmente inaplic
    Usar a sequência editorial **cidade-base → bairros/regiões → propriedades candidatas** em cada bloco. A seção 7.1 apresenta a visão geral das bases e noites; as subseções seguintes seguem a ordem geográfica da rota; a última subseção consolida a comparação global. Critérios gerais e metodologia detalhada pertencem à Skill de Hospedagem; o roteiro registra apenas a aplicação específica, a shortlist pertinente e as decisões/pendências.
 8. **Bate-voltas por cidade-base** — imediatamente após cidades-base/noites, sem intercalar outra seção.
 9. **Atrações por cidade ou região** — seleção resumida das atrações prioritárias, organizada por cidade/base e região; não reproduzir o catálogo completo da Skill complementar.
-10. **Gastronomia e culinária local** — seção independente para pratos, bebidas e especialidades, com conteúdo e critérios próprios e indicação de onde experimentar quando houver evidência.
+10. **Gastronomia e culinária local** — seção independente para pratos, bebidas e especialidades, com conteúdo e critérios próprios e indicação de onde encontrar quando houver evidência.
 11. **Atrações por modalidade de acesso e excursões específicas** — classificação A–E, acesso autônomo, serviço/excursão, tempo útil, custos, sazonalidade/restrições e pendências.
 
 ### Bloco C — Transformar em roteiro executável
@@ -519,7 +519,7 @@ Usar a ordem abaixo. Omitir uma seção somente quando ela for realmente inaplic
 - “Gastronomia e culinária local” deve ser uma seção principal independente, imediatamente após atrações por cidade/região. Não misturar pratos com fichas de atrações nem reduzir gastronomia a uma lista incidental.
 - “Atrações por modalidade de acesso e excursões específicas” passa a ser a seção 11, após a gastronomia; manter nela somente logística de acesso, modalidades, excursões e restrições operacionais.
 - A seção de atrações deve apresentar síntese curta por cidade/base relevante, como referência 3–5 atrações, sem preencher cotas artificialmente. Registrar nome, motivo da escolha, região/localização e nota prática; quando a sazonalidade afetar a experiência, indicar melhor época e período a evitar.
-- A seção gastronômica deve apresentar, como referência, 2–4 pratos, bebidas ou especialidades por cidade, ajustando à oferta e ao tempo disponível. Registrar nome local, breve descrição, contexto/ingredientes essenciais, momento habitual de consumo e, quando possível, um ou dois locais onde experimentar.
+- A seção gastronômica deve apresentar, como referência, 2–4 pratos, bebidas ou especialidades por cidade, ajustando à oferta e ao tempo disponível. Registrar nome local, breve descrição, contexto/ingredientes essenciais, momento habitual de consumo e, quando possível, um ou dois locais onde encontrar.
 - A seção de cidades-base deve sintetizar a estratégia de hospedagem: bairro/região recomendado, justificativa logística, alternativas consideradas e, quando pesquisado, shortlist enxuta de propriedades. A pesquisa detalhada pertence à Skill de Hospedagem; não apresentar disponibilidade ou preço como confirmado sem consulta específica às datas.
 - A forma de publicação dessas seções é definida pela Skill Editorial e pelos princípios transversais do Padrão Visual Compartilhado. Esta Skill não prescreve fichas, imagens ou componentes.
 - Não repetir fichas completas de atrações, ingredientes, história culinária, alergênicos, horários, preços detalhados ou listas extensas de restaurantes. Incluir alertas essenciais e remeter aos guias independentes.
@@ -837,7 +837,7 @@ Três Skills independentes podem apoiar pesquisas de destino, mesmo quando não 
 ### 15.1 Quando utilizar
 
 1. Acionar a Skill de Atrações quando o usuário solicitar o que visitar, atrações de uma cidade, patrimônio, museus, parques, bairros ou experiências culturais.
-2. Acionar a Skill de Gastronomia quando o usuário solicitar comidas típicas, pratos locais, ingredientes, alergênicos, restaurantes ou onde experimentar especialidades.
+2. Acionar a Skill de Gastronomia quando o usuário solicitar comidas típicas, pratos locais, ingredientes, alergênicos, restaurantes ou onde encontrar especialidades.
 3. Acionar a Skill de Hospedagem quando o usuário solicitar bairros para se hospedar, hotéis, apartamentos, Airbnb ou similares, comparação de regiões, pesquisa de propriedades ou disponibilidade para datas específicas.
 4. As Skills podem ser usadas isoladamente ou em conjunto quando a pesquisa abranger atrações, gastronomia e hospedagem.
 5. Não exigir essas pesquisas em toda viagem. Aplicá-las quando agregarem valor ao objetivo, ao tempo disponível e aos interesses informados.
@@ -873,6 +873,7 @@ A Skill de planejamento continua responsável pela decisão de incluir atraçõe
 ## Histórico de versões
 - **1.45 — 16/12/2026:** definido o escopo consultivo e não transacional do Planejador: recomendações e apoio à formatação/compreensão de roteiros, itinerários e orçamentos; vedadas reservas, compras, pagamentos, contratações e agendamentos pela aplicação. O estado de reserva passa a registrar apenas informação externa declarada pelo usuário.
 - **1.44 — 15/12/2026:** esclarecida a distinção entre adequação territorial e compatibilidade de preço: bairros podem permanecer recomendados mesmo sem propriedades dentro do teto; propriedades acima dele ficam identificadas como referências, sem serem tratadas como opções elegíveis.
+- **1.46 — 18/12/2026:** padroniza a referência gastronômica em “Onde encontrar” nas orientações de roteiro e nos critérios de acionamento da Skill de Gastronomia.
 - **1.43 — 15/12/2026:** detalhada a estrutura interna da seção de cidades-base: perfil/logística, bairros e regiões, propriedades candidatas e síntese por cidade, seguidos de comparação global e estratégia de hospedagem; preservada a separação entre critérios gerais da Skill de Hospedagem e aplicação específica no roteiro.
 - **1.42 — 15/12/2026:** integrada à seleção de bairros e hospedagens a conveniência cotidiana — restaurantes, comércio, estações e serviços — com peso elevado; diferenciadas proximidade geográfica, acesso real e conveniência prática, incluindo caminhabilidade e retorno à noite.
 - **1.41 — 15/12/2026:** integrada a regra de hospedagem única por bloco contínuo de noites na mesma cidade-base, com explicitação dos polos turísticos cobertos e dos deslocamentos necessários até os polos mais distantes.
