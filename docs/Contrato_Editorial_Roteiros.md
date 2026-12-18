@@ -6,8 +6,8 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 1.0  
-**Referência de implementação:** `trips/egito.md` (modelo editorial vigente)  
+**Versão:** 1.1  
+**Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
 > Este contrato formaliza a estrutura editorial observada e aprovada no roteiro do Egito. Não substitui as Skills de Planejamento, Apresentação Editorial, Sistema de Design, Atrações, Gastronomia ou Hospedagem. Em caso de conflito, prevalece a Skill responsável pelo domínio.
@@ -37,48 +37,72 @@ O documento individual permanece a fonte principal da viagem. O Atlas não deve 
 
 ## 3. Estrutura editorial de referência
 
-A estrutura deve seguir a sequência abaixo, omitindo apenas subseções sem conteúdo aplicável. Não criar seções vazias para cumprir uma lista.
+A página organiza o percurso por **agrupamentos de visita**. Cidade-base e circuito itinerante são tipos diferentes de agrupamento, mas compartilham o mesmo nível de navegação e a mesma experiência de tabs quando houver dois ou mais agrupamentos principais.
 
-1. **Identidade e visão geral**
-   - Front matter com número, título, estado, período, capa e metadados editoriais disponíveis.
-   - Título editorial e subtítulo descritivo.
-   - Resumo fiel à rota-base e às decisões vigentes.
-   - Galeria de abertura com imagens relevantes aos destinos efetivamente incluídos.
-   - Indicadores: duração porta a porta, noites, cidades-base, período, origem/retorno e orçamento, quando houver dados rastreáveis.
-2. **Decidir se vale a pena**
-   - Resumo executivo e ficha de decisão.
-   - Atratividade e experiências prioritárias.
-   - Época recomendada e comparação sazonal quando houver base suficiente.
-   - Viabilidade, rota e duração porta a porta.
-3. **Formato, noites e orçamento**
-   - Orçamento resumido e custo-benefício.
-   - Rota detalhada e sequência geográfica.
-   - Distribuição de noites e estratégia de permanência.
-   - Alternativa curta ou extensões somente quando já fizerem parte da pesquisa.
-4. **Roteiro por cidade-base**
-   - Perfil e logística da base.
-   - Atrações.
-   - Bate-voltas e excursões desde a base.
-   - Gastronomia.
-   - Bairros e hospedagem.
-   - Transporte local.
-   - Repetir a estrutura por base, adaptando o conteúdo ao destino.
-   - A seção de bate-voltas deve permanecer associada à cidade-base correspondente. Aplicar os limites e classificações da Skill de Planejamento.
-5. **Planejamento transversal**
-   - Comparação global de hospedagem quando houver pesquisa comparável.
-   - Requisitos eliminatórios, distribuição orçamentária e pendências.
-   - Ingressos, custos de referência e matriz de acesso/modalidades, quando úteis.
-6. **Planejamento da viagem**
-   - Roteiro diário de referência.
-   - Mapas por grupo de destinos e/ou etapa da rota.
-   - Transportes internacionais e internos, organizados por trecho.
-   - Orçamento detalhado, premissas, contingências e comparações sazonais pertinentes.
-7. **Preparação e informações práticas**
-   - Documentos, vistos e regras de entrada.
-   - Segurança, saúde, cultura, acessibilidade, contatos e contingências.
-   - Fontes consultadas, datas de consulta e itens a reconfirmar.
-   - Pendências, alternativas e decisões.
-   - Histórico de alterações e link para o Atlas.
+A estrutura geral da página permanece:
+
+1. **Identidade e visão geral** — título, resumo, estado, galeria, indicadores e decisão.
+2. **Decidir se vale a pena** — atratividade, sazonalidade, viabilidade, duração e limitações.
+3. **Formato, noites e orçamento** — rota-base, sequência geográfica, bases, circuitos, distribuição de noites e estimativa consolidada.
+4. **Roteiro por agrupamento de visita** — tabs de primeiro nível para as cidades-base e circuitos itinerantes que compõem a rota-base.
+5. **Planejamento transversal** — informações compartilhadas por vários agrupamentos ou pelo percurso inteiro.
+6. **Planejamento da viagem** — calendário diário, mapas, transportes entre agrupamentos e orçamento detalhado.
+7. **Preparação e informações práticas** — documentos, segurança, saúde, acessibilidade, contatos, fontes, pendências e histórico.
+
+### 3.1 Agrupamentos de visita e navegação por tabs
+
+- **Cidade-base:** localidade com pernoite e função de apoio a visitas locais ou deslocamentos próximos. Cada cidade-base turística da rota-base recebe um painel próprio.
+- **Circuito itinerante:** percurso contínuo de várias etapas, normalmente com deslocamentos e pernoites sucessivos, sem uma única cidade que funcione como base para todo o conjunto. Recebe um painel próprio, no mesmo nível das cidades-base.
+- **Destino com pernoite independente:** pode receber painel próprio quando constituir uma etapa turística autônoma e relevante; uma noite técnica de conexão não vira agrupamento turístico automaticamente.
+- **Bate-volta:** destino visitado sem pernoite, apresentado no painel da cidade-base de origem.
+- **Parada de passagem:** localidade visitada durante o deslocamento entre agrupamentos; permanece associada à etapa ou trecho correspondente, sem ganhar tab própria.
+- **Conteúdo transversal:** informações aplicáveis a várias bases/circuitos ou ao percurso inteiro permanecem fora dos painéis locais, em seção compartilhada.
+
+Quando a rota-base tiver dois ou mais agrupamentos principais, apresentá-los em **um único conjunto de tabs de primeiro nível**, na ordem real do percurso. Cidades-base e circuitos itinerantes podem coexistir nesse conjunto. Não criar tabs aninhadas para categorias de conteúdo nem incluir conexões técnicas apenas para completar a navegação.
+
+As tabs compartilham o mesmo contrato visual, interação, hierarquia e acessibilidade. O cabeçalho de cada painel mantém apresentação equivalente — identificação do agrupamento, título, descrição/função e metadado de permanência ou percurso — mas os metadados e o conteúdo são específicos do tipo. Não forçar uma cidade-base a exibir dados de circuito, nem um circuito a simular uma cidade-base.
+
+### 3.2 Conteúdo de cada tipo de agrupamento
+
+**Cidade-base** — apresentar, conforme a pesquisa disponível e a utilidade local:
+1. Perfil e logística de chegada/permanência.
+2. Atrações e experiências locais.
+3. Bate-voltas e excursões vinculados à base, com duração porta a porta e comparação de transporte junto à excursão específica.
+4. Gastronomia e restaurantes locais.
+5. Bairros e hospedagem.
+6. Transporte local, quando houver informação operacional relevante.
+
+**Circuito itinerante** — apresentar somente os blocos pertinentes à experiência:
+1. Perfil, função no percurso e duração total do circuito.
+2. Sequência de etapas e deslocamentos, com tempos e condições operacionais.
+3. Atrações e experiências ao longo do percurso, vinculadas à etapa geográfica correta.
+4. Pernoites sucessivos e características das hospedagens incluídas ou a contratar.
+5. Alimentação e serviços incluídos, quando relevantes.
+6. Transporte, operador, veículo, bagagem, segurança, condições de estrada/clima e contingências.
+7. Integração do circuito com a cidade-base de entrada e a de saída.
+
+A sequência não é uma lista obrigatória de seções vazias. Um circuito pode ter atrações, pernoites e transporte sem possuir bairros ou transporte local; uma cidade-base pode não precisar de excursões ou de uma seção própria de transporte local. O conteúdo deve refletir a natureza da visita e a maturidade da pesquisa.
+
+### 3.3 Conteúdo transversal
+
+Manter fora dos painéis locais o que se aplica ao percurso inteiro ou a mais de um agrupamento:
+- visão geral da rota, mapa geral e sequência dos agrupamentos;
+- transportes internacionais e deslocamentos entre agrupamentos;
+- calendário consolidado e orçamento geral;
+- comparação consolidada de ingressos quando os itens forem diretamente comparáveis;
+- vistos, documentos, seguro, saúde, segurança geral e preparação;
+- contatos de emergência gerais e fontes transversais.
+
+Uma comparação de transporte que pertença a um bate-volta ou a uma etapa específica do circuito deve permanecer junto dessa unidade, e não ser deslocada para a seção transversal.
+
+### 3.4 Preservação e exceções
+
+- Não duplicar a mesma ficha em mais de um painel. Quando uma experiência atravessar mais de uma etapa, definir sua associação principal e usar referência cruzada quando necessário.
+- Não transformar parada de passagem, excursão ou conexão técnica em cidade-base/circuito sem função real no roteiro.
+- A ordem dos painéis segue a rota-base, não a ordem alfabética nem a quantidade de noites.
+- Se houver apenas um agrupamento principal, não criar tabs sem utilidade: apresentar o painel diretamente.
+- Se o JavaScript não estiver disponível, todos os painéis devem continuar acessíveis em sequência no documento.
+- Preservar conteúdo, fontes, links, créditos, licenças, estimativas, alertas, alternativas e estados durante a migração. Mudanças de rota, noites, orçamento ou status continuam sujeitas às regras de decisão do projeto.
 
 ## 4. Contratos de conteúdo e componentes
 
@@ -174,4 +198,4 @@ O fluxo aprovado para esta rodada é:
 4. Após aprovação do piloto, migrar os roteiros complexos (China, Japão e Coreia) e depois os demais em ondas por maturidade.
 5. Manter roteiros apenas desejados ou em avaliação em formato proporcional ao estágio; não fabricar conteúdo para fazê-los parecer completos.
 
-**Registro de versão:** 1.0 — formalização do modelo do Egito como contrato de migração, sem alteração de decisões de viagem.
+**Registro de versão:** 1.1 — arquitetura de agrupamentos de visita; cidade-base e circuito itinerante como tabs de primeiro nível, com cabeçalhos compartilhados e conteúdo específico por tipo.
