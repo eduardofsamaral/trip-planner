@@ -414,6 +414,28 @@ Foto: Manuel Heinemann, 13/03/2010, Wikimedia Commons, CC BY-SA 3.0 (também pub
   detail6_content="Menu oficial e informações do restaurante, consultados em 13/12/2026: <a href='https://www.restaurantargana.com/menu.html'>menu</a> · <a href='https://www.restaurantargana.com/'>site oficial</a>."
 %}
 
+#### Transporte local
+
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚶</span><div><h5>Marrakech — circulação urbana e chegada</h5><span class="transport-card__subtitle">Mobilidade dentro da cidade-base</span></div></div>
+  <div class="transport-options" aria-label="Modalidades de transporte local em Marrakech">
+    <article class="transport-option transport-option--preferred">
+      <div class="transport-option__top"><strong>Caminhada na medina</strong><span class="transport-option__tag">Preferencial no centro histórico</span></div>
+      <p>Souks, Jemaa el-Fna e grande parte dos monumentos da medina devem ser organizados a pé. Ruas estreitas e áreas pedonais limitam a chegada de carros; confirmar com o riad o portão ou ponto de desembarque mais próximo e o apoio com bagagem.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Ônibus urbano</strong><span class="transport-option__tag">Alternativa econômica</span></div>
+      <p>A rede Marrakech Mobilité atende deslocamentos por corredores urbanos. O Visit Marrakech informa a linha 19 entre o aeroporto e o centro, mas horários, percurso e tarifa devem ser reconfirmados no dia; não presumir que o ônibus deixe o viajante na porta da hospedagem.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Petit taxi autorizado ou transfer do alojamento</strong><span class="transport-option__tag">Mais prático com bagagem</span></div>
+      <p>Usar para aeroporto, estação ferroviária, Guéliz, Jardim Majorelle e outros pontos fora da medina. Combinar taxímetro/preço antes da partida e confirmar o ponto de encontro quando a hospedagem estiver em rua sem acesso de veículos.</p>
+    </article>
+  </div>
+  <p class="transport-card__note"><strong>Chegada:</strong> combinar previamente com a hospedagem o transfer ou o ponto de encontro acessível para malas. Evitar aceitar ofertas espontâneas de transporte ou guia. Para excursões fora da cidade, usar operador/motorista contratado com roteiro, preço e retorno definidos — isso não substitui a mobilidade urbana.</p>
+  <p class="transport-card__sources"><strong>Fontes:</strong> <a href="https://www.visitmarrakech.com/en/transport" target="_blank" rel="noopener noreferrer">Visit Marrakech — Transport</a> (rede urbana e ligação do aeroporto); consultar novamente antes da viagem.</p>
+</div>
+
 </section>
 
 <section class="trip-city-section tabs__panel" id="visit-groups-panel-atlas-sahara" data-tab-panel="atlas-sahara" aria-labelledby="visit-groups-tab-atlas-sahara" markdown="1">
@@ -689,6 +711,28 @@ Os tempos abaixo são estimativas por sentido desde a hospedagem, incluindo aces
 
 
 
+#### Transporte local
+
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚶</span><div><h5>Fez — medina e deslocamentos entre bairros</h5><span class="transport-card__subtitle">Mobilidade dentro da cidade-base</span></div></div>
+  <div class="transport-options" aria-label="Modalidades de transporte local em Fez">
+    <article class="transport-option transport-option--preferred">
+      <div class="transport-option__top"><strong>Caminhada na medina de Fez el-Bali</strong><span class="transport-option__tag">Essencial no centro histórico</span></div>
+      <p>A medina é predominantemente pedonal, com ruas estreitas, escadarias e piso irregular. Organizar atrações por setor e identificar o portão mais próximo da hospedagem; um guia credenciado pode facilitar a orientação, mas não é obrigatório para circular.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Petit taxi vermelho</strong><span class="transport-option__tag">Entre bairros e portões</span></div>
+      <p>Útil para ligar a medina/portões a Fez el-Jdid, Mellah, Ville Nouvelle, estação ferroviária e outros pontos urbanos. Confirmar taxímetro ou preço antes de embarcar; táxis não entram nas ruas internas da medina.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Ônibus urbano</strong><span class="transport-option__tag">Alternativa a avaliar</span></div>
+      <p>A rede atende a cidade, mas linhas, frequência e lotação precisam ser conferidas conforme o endereço e o horário. Não usar ônibus como premissa para cumprir visitas com horários rígidos sem verificar a ligação específica.</p>
+    </article>
+  </div>
+  <p class="transport-card__note"><strong>Com bagagem:</strong> combinar com o riad o portão de desembarque e, se necessário, carregador oficial ou encontro com funcionário. Recusar abordagens de guias não solicitados e confirmar previamente o preço de qualquer serviço de bagagem.</p>
+  <p class="transport-card__sources"><strong>Fontes:</strong> <a href="https://www.riadjamai.com/en/organizing-your-trip/getting-around-fez/" target="_blank" rel="noopener noreferrer">Riad Jamai — Getting around Fez</a>; <a href="https://www.moroccomuseum.com/en/guides-inspirations/fes-comment-venir-se-deplacer" target="_blank" rel="noopener noreferrer">MoroccoMuseum — Getting to and around Fez</a>. Reconfirmar rotas e condições localmente.</p>
+</div>
+
 </section>
 
 <section class="trip-city-section tabs__panel" id="visit-groups-panel-rabat" data-tab-panel="rabat" aria-labelledby="visit-groups-tab-rabat" markdown="1">
@@ -755,6 +799,29 @@ Funcionamento publicado: 09h–20h. Reconfirmar antes da visita.
   detail5_content=mar_exp_6_comfort
   detail6_title="Como encaixar no roteiro"
   detail6_content=mar_exp_6_fit%}
+
+#### Transporte local
+
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚊</span><div><h5>Rabat — centro, medina e eixo Rabat–Salé</h5><span class="transport-card__subtitle">Mobilidade dentro da cidade-base</span></div></div>
+  <div class="transport-options" aria-label="Modalidades de transporte local em Rabat">
+    <article class="transport-option transport-option--preferred">
+      <div class="transport-option__top"><strong>Tramway Rabat–Salé</strong><span class="transport-option__tag">Rede estruturante</span></div>
+      <div class="transport-option__duration">2 linhas · 43 estações · 27 km</div>
+      <p>Conecta os centros de Rabat e Salé e atende polos importantes, incluindo áreas administrativas, estações e serviços. A tarifa unitária publicada é 7 MAD, com validade de uma hora e possibilidade de transferência entre linhas; validar o bilhete em cada embarque e reconfirmar preço e operação.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Caminhada no centro e na medina</strong><span class="transport-option__tag">Boa para visitas agrupadas</span></div>
+      <p>Kasbah dos Oudaias, Torre Hassan e Mausoléu de Mohammed V podem ser organizados por setores, conforme a localização do hotel e o ritmo do dia. Chellah fica fora do núcleo imediato; avaliar táxi ou transporte público para evitar caminhada longa sem necessidade.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Petit taxi</strong><span class="transport-option__tag">Complemento porta a porta</span></div>
+      <p>Útil para Chellah, deslocamentos com bagagem e pontos não próximos às estações do tram. Confirmar taxímetro/preço e o ponto exato de embarque e desembarque.</p>
+    </article>
+  </div>
+  <p class="transport-card__note"><strong>Bilhetagem:</strong> o operador informa compra em máquinas, quiosques e aplicativo Tram Mobile; o bilhete não é vendido dentro do veículo e deve ser validado a cada embarque, inclusive em transferências.</p>
+  <p class="transport-card__sources"><strong>Fontes oficiais:</strong> <a href="https://www.tram-way.ma/en/who-we-are/" target="_blank" rel="noopener noreferrer">Tramway Rabat–Salé — rede</a>; <a href="https://www.tram-way.ma/en/ticket-and-fines/" target="_blank" rel="noopener noreferrer">tarifas e validade</a>; <a href="https://www.tram-way.ma/en/tram-user-guide/" target="_blank" rel="noopener noreferrer">guia do usuário</a>. Consultadas em 18/12/2026; reconfirmar antes da viagem.</p>
+</div>
 
 </section>
 
@@ -825,6 +892,29 @@ Visita no Dia 15, durante a única noite em Casablanca, condicionada ao horário
   detail5_content=mar_exp_7_comfort
   detail6_title="Como encaixar no roteiro"
   detail6_content=mar_exp_7_fit%}
+
+#### Transporte local
+
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚊</span><div><h5>Casablanca — centro, Corniche e Mesquita Hassan II</h5><span class="transport-card__subtitle">Mobilidade dentro da cidade-base</span></div></div>
+  <div class="transport-options" aria-label="Modalidades de transporte local em Casablanca">
+    <article class="transport-option transport-option--preferred">
+      <div class="transport-option__top"><strong>Casatramway e Casabusway</strong><span class="transport-option__tag">Rede pública integrada</span></div>
+      <div class="transport-option__duration">4 linhas de tramway · 2 linhas de busway · 151 estações</div>
+      <p>O operador informa integração de tramway e busway com bilhete/rede comum e aplicativo para planejar trajetos, consultar horários e acompanhar o serviço. Conferir no mapa oficial quais estações atendem o hotel, o centro e os pontos de visita.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Caminhada por setores</strong><span class="transport-option__tag">Para áreas próximas</span></div>
+      <p>Centro Art Déco, Place Mohammed V, Marché Central e bairros centrais podem ser agrupados conforme a hospedagem. A Corniche e a Mesquita Hassan II devem ser avaliadas como outro setor, sem presumir que todo o trajeto seja confortável a pé.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Petit taxi</strong><span class="transport-option__tag">Complemento porta a porta</span></div>
+      <p>Útil para a Mesquita Hassan II, Corniche, deslocamentos com bagagem e pontos afastados da rede. Confirmar taxímetro/preço e o local de retorno; prever trânsito nos horários de maior movimento.</p>
+    </article>
+  </div>
+  <p class="transport-card__note"><strong>Separação importante:</strong> o trem Casa Voyageurs–aeroporto Mohammed V (CMN) é conexão intermodal de saída, não transporte urbano para passeios. A duração e a margem para o voo permanecem na seção de deslocamentos intermunicipais/aeroporto.</p>
+  <p class="transport-card__sources"><strong>Fontes oficiais:</strong> <a href="https://www.casatramway.ma/" target="_blank" rel="noopener noreferrer">Casatramway &amp; Casabusway</a>; <a href="https://www.ratpdev.com/fr/casablanca/" target="_blank" rel="noopener noreferrer">RATP Dev Casablanca — rede</a>. Consultadas em 18/12/2026; reconfirmar mapa, horários e bilhetagem antes da viagem.</p>
+</div>
 
 </section>
 
@@ -1019,11 +1109,6 @@ A logística ideal combina **transfer/operador com motorista no circuito Marrake
 
 **Regra de elegibilidade das conexões para passaporte brasileiro:** verificar todos os países de escala, inclusive no retorno. Excluir da seleção principal qualquer conexão que exija visto de trânsito/entrada de brasileiros na configuração prevista, mesmo em área internacional, salvo isenção oficial confirmada para a situação exata. Evitar itinerários com duas ou mais conexões; admitir no máximo uma conexão como exceção, com bilhete protegido e margem adequada. Confirmar terminais, bagagem, troca de aeroporto, pernoite e controle migratório. Revalidar antes da compra e da viagem.
 
-##### 2. Marrakech — aeroporto, medina e deslocamentos locais
-- Na medina, a maior parte dos passeios é feita a pé; ruas estreitas e áreas de pedestres limitam o acesso de carros.
-- Para aeroporto, estação ferroviária, jardins mais afastados e deslocamentos com bagagem, usar táxi autorizado ou transfer do alojamento. Combinar preço/uso do taxímetro antes de iniciar.
-- Para passeios fora da cidade, contratar motorista/guia com roteiro e preço definidos; evitar aceitar ofertas espontâneas na rua.
-
 ##### 3. Marrakech → Aït Ben Haddou/Ouarzazate → Vale do Dades
 - O circuito cruza o Alto Atlas pela estrada do Tizi n'Tichka. O trecho Marrakech–Aït Ben Haddou leva em torno de 3–4 h de direção, sem contar paradas, e o dia completo até Dades/Ouarzazate pode somar aproximadamente 6–7 h ao volante.
 - A estrada é sinuosa e o tempo depende do clima, obras e tráfego. Sair cedo, fazer pausas e não planejar chegada noturna como meta.
@@ -1040,7 +1125,6 @@ A logística ideal combina **transfer/operador com motorista no circuito Marrake
 - Não marcar voo ou trem de Fez no mesmo dia da chegada do tour. Reservar uma noite de margem na cidade.
 
 ##### 6. Fez e bate-volta a Meknes/Volubilis
-- A medina de Fez el-Bali deve ser explorada a pé; ruas estreitas não são acessíveis a veículos. Guia oficial pode ajudar na orientação e reduzir abordagens de falsos guias.
 - **Meknes:** trem ONCF de Fez a Meknes é uma alternativa prática; a duração costuma ficar perto de 40–60 min, conforme serviço. Da estação de Meknes, usar táxi autorizado para o centro histórico.
 - **Volubilis:** não há estação ferroviária no sítio arqueológico. Completar o percurso de Meknes com táxi/transfer previamente combinado ou contratar motorista para o dia inteiro (Fez–Meknes–Volubilis–Fez). Confirmar preço de espera e retorno antes de sair.
 - Para o bate-volta, motorista privado simplifica a combinação dos dois locais; trem + táxi pode reduzir custo, mas exige organizar a ligação rural.
