@@ -1243,6 +1243,11 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - Determina auditoria das capas existentes e migração em ordem: ausentes, pouco relevantes e refinamentos finais.
 - Preserva a separação entre imagem de catálogo e galeria editorial da viagem.
 
+### 5.62 — 18/12/2026: galeria de abertura com cinco imagens
+
+- Para roteiros maduros, define cinco imagens relevantes e licenciadas como padrão de abertura: uma protagonista e quatro complementares, cobrindo diferentes destinos e experiências da rota-base.
+- A quantidade não autoriza imagens genéricas, repetidas ou sem licença verificável; quando não houver cinco imagens adequadas, registrar a pendência e publicar somente as validadas.
+
 ### 5.61 — 18/12/2026: hierarquia contextual das subseções
 
 - Reordena RestaurantCard para oferta e preço antes de funcionamento, contato antes de pagamento e fontes ao final.
