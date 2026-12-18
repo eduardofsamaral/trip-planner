@@ -455,7 +455,7 @@ O contrato visual deve manter alinhamento central, espaçamento interno consiste
 - Neutral e warning usam `role="note"`; critical usa `role="alert"` com anúncio assertivo.
 - Warning usa tokens semânticos warning; critical usa tokens semânticos danger. Não usar cor como único indicador.
 
-- `StatusCard` (situação documental/operacional) usa `InfoSection` para modalidade, custo, validade e documentos; o ícone é resolvido pelo domínio `visa`, sem repetição entre os quatro fatos do mesmo cartão.
+- `VisaCard` (situação documental/operacional) usa `InfoSection` para modalidade, custo, validade e documentos; o ícone é resolvido pelo domínio `visa`, sem repetição entre os quatro fatos do mesmo cartão.
 **InfoSection**
 - API permitida: `title` e `content_html` obrigatórios; `icon_src` opcional e decorativo; `title_tag` limitado a `p` ou headings `h2`–`h6`; `content_layout` limitado a `stack` (padrão) ou `inline`; `variant` limitado a `default` (padrão) ou `highlight`; `modifier` opcional para classe de composição do domínio.
 - O componente não aceita classes independentes para título e conteúdo. Tipografia, espaçamento, cabeçalho e slot pertencem ao contrato visual compartilhado; os consumidores estilizam apenas o contexto por meio de `modifier`.
