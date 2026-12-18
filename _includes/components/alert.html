@@ -1,0 +1,11 @@
+{%- assign alert_severity = include.severity | default: "neutral" -%}
+{%- unless alert_severity == "warning" or alert_severity == "critical" -%}{%- assign alert_severity = "neutral" -%}{%- endunless -%}
+{%- assign alert_title = include.title | default: "Atenção" -%}
+{%- assign alert_role = "note" -%}
+{%- if alert_severity == "critical" -%}{%- assign alert_role = "alert" -%}{%- endif -%}
+{%- if alert_title and include.content -%}
+<aside class="atlas-alert atlas-alert--{{ alert_severity }} {{ include.class | escape }}" role="{{ alert_role }}"{% if alert_severity == "critical" %} aria-live="assertive"{% endif %} aria-label="{{ alert_title | escape }}">
+  <strong class="atlas-alert__title">{{ alert_title | escape }}</strong>
+  <div class="atlas-alert__content">{{ include.content }}</div>
+</aside>
+{%- endif -%}
