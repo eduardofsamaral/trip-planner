@@ -412,3 +412,8 @@ Os chips de pratos e restaurantes apresentam somente ícone decorativo opcional 
 Rótulos de categoria usados para acessibilidade podem permanecer no nome acessível e no tooltip, sem virar texto visual adicional. Não passar parâmetros `note` ao include nem criar CSS local para conteúdo auxiliar. A aparência permanece centralizada em `components/chip.html`.
 
 **Histórico:** **3.22 — 18/12/2026:** adota o contrato enxuto de Chip com ícone e texto principal, sem conteúdo auxiliar.
+
+### Alertas gastronômicos — componente compartilhado
+
+Alertas alimentares, alergênicos e restrições usam `components/alert.html`, com severidade `warning`, título explícito e conteúdo escapado. Permanecem diretamente visíveis no fluxo principal, fora de `details`. A decisão sobre severidade e o texto são responsabilidade editorial do domínio; não converter avisos rotineiros em critical.
+
