@@ -390,3 +390,7 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 - Chips de metadados em pratos/bebidas e restaurantes são compostos por `components/chip.html`; manter os modificadores de domínio e a diferença entre os respectivos conteúdos.
 - Indicadores informativos de restaurantes continuam usando `components/indicator.html`, com rótulo, valor e nota à esquerda e ícone à direita.
 - Não usar Indicator para chips gastronômicos. Não duplicar marcação de Chip nos cards.
+
+### Unificação visual dos chips — atualização 18/12/2026
+
+FoodCard, RestaurantCard e StayCard usam o mesmo contrato visual de `components/chip.html`, tomando como referência a apresentação compacta aprovada dos chips de pratos: cápsula, fundo de superfície de card, borda sutil, padding 2xs/sm, tipografia xs, ícone de 16 px à esquerda e espaçamento xs. Não criar sobrescritas visuais por domínio. A diferença entre os domínios fica restrita ao conteúdo, quantidade, ordem, notas, contexto e organização do card. Os rótulos permanecem acessíveis por `aria-label` e `title`.
