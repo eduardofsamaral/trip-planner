@@ -56,17 +56,6 @@ end_city: "Recife"
   San Pedro de      Geysers del Tatio Natureza /        Saída muito cedo
   Atacama                             excursão          e altitude
 
-  Cusco             Machu Picchu      Patrimônio /      Planejar
-                                      excursão          ingressos e
-                                                        transporte com
-                                                        antecedência
-
-  Cusco             Vale Sagrado      Passeio /         Complemento
-                                      patrimônio        recomendado
-
-  Ollantaytambo     Sítio             Patrimônio        Pode integrar a
-                    arqueológico e                      logística de
-                    vila                                Machu Picchu
   -----------------------------------------------------------------------
 
 ### Escopo excluído deste roteiro
