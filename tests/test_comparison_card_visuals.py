@@ -108,7 +108,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
 
     def test_food_dish_facts_keep_their_original_decorative_chip_pattern(self):
         food = (ROOT / "_includes" / "trip" / "food-card.html").read_text(encoding="utf-8")
-        self.assertEqual(food.count('class="food-card__chip"'), 3)
+        self.assertEqual(food.count("include components/chip.html"), 3)
         self.assertNotIn("include trip/indicator.html", food)
         self.assertIn(".food-card--dish .food-card__facts { display: flex", SCSS)
         self.assertIn(".food-card--dish .food-card__chip { display: inline-flex", SCSS)
