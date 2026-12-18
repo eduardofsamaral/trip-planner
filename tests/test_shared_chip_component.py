@@ -41,10 +41,11 @@ def test_chip_styles_use_semantic_tokens_and_keep_domain_modifiers():
     assert ".stay-card__indicators .atlas-indicator--chip" not in styles
 
 
-def test_chip_note_uses_explicit_span_layout_not_small_user_agent_defaults():
+def test_chip_contract_contains_only_icon_and_primary_text():
     chip = Path("_includes/components/chip.html").read_text(encoding="utf-8")
     styles = Path("assets/main.scss").read_text(encoding="utf-8")
-    assert '<span class="atlas-chip__note">' in chip
-    assert '<small class="atlas-chip__note">' not in chip
-    note_styles = styles.split(".atlas-chip__note {", 1)[1].split("}", 1)[0]
-    assert "display: block" in note_styles
+    stay = Path("_includes/trip/stay-card.html").read_text(encoding="utf-8")
+    assert "chip_note" not in chip
+    assert "atlas-chip__note" not in chip
+    assert ".atlas-chip__note" not in styles
+    assert not any("components/chip.html" in line and "note=" in line for line in stay.splitlines())
