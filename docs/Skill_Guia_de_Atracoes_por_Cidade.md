@@ -358,7 +358,8 @@ Usar `trip/indicator.html` em todos os indicadores de atração. Texto à esquer
 ### Ícones das subseções — contrato visual
 Cada subseção de atração recebe um ícone específico, sem repetição dentro da mesma ficha: observar (olho), percurso/experiência (pegadas), acesso/ingressos (bilhete), conforto/cuidados (escudo), integração ao roteiro (rota), funcionamento (relógio), agenda/horário (calendário) e contexto complementar (informação). Ícones são decorativos, com `alt=""` e `aria-hidden="true"`; o título textual permanece obrigatório.
 
-- **2.6 — 17/12/2026:** alinha os detalhamentos de atrações ao contrato compartilhado de `InfoSection`, preservando o nível semântico contextual e a composição específica de `HighlightCard`.\n- **2.7 — 18/12/2026:** define `highlight` para a subseção de integração ao roteiro; demais detalhes descritivos/operacionais permanecem `default`, e riscos usam Alert.
+- **2.6 — 17/12/2026:** alinha os detalhamentos de atrações ao contrato compartilhado de `InfoSection`, preservando o nível semântico contextual e a composição específica de `HighlightCard`.
+- **2.7 — 18/12/2026:** define `highlight` para a subseção de integração ao roteiro; demais detalhes descritivos/operacionais permanecem `default`, e riscos usam Alert.
 
 
 ## Componente visual de indicadores — atualização 18/12/2026
