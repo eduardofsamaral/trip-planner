@@ -22,6 +22,17 @@ editorial_summary: >-
   Marrakech, a travessia de cinco dias pelo Alto Atlas e Saara, Fez, Rabat e Casablanca em uma rota contínua. Essaouira e Chefchaouen permanecem extensões opcionais, fora do percurso-base.
 status_label: "Roteiro principal definido · operador e reservas pendentes"
 budget_note: "Orçamento pendente de recálculo: R$ 28.700–38.300 era a estimativa do circuito anterior de 4 dias/3 noites e não representa a nova recomendação de 5 dias/4 noites. Cotar o operador e a noite em Midelt antes de atualizar o total."
+visa_status:
+  requirement: "Brasileiros dispensados de visto para turismo"
+  modality: "Turismo sem visto · permanência de até 90 dias"
+  status: "Isento de visto · não exige solicitação"
+  cost: "Não se aplica · entrada isenta de visto"
+  validity: "Passaporte comum válido por pelo menos 3 meses após a entrada"
+  documents: "Passaporte comum; comprovantes de retorno, hospedagem e recursos financeiros acessíveis, caso solicitados"
+  source_label: "Consulado-Geral do Marrocos · países dispensados de visto"
+  source_url: "https://www.consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc"
+  checked_at: "18/12/2026"
+  reconfirmation: "A lista oficial pode ser atualizada. Reconfirmar a isenção, o limite de permanência, a validade do passaporte e os documentos exigidos antes de emitir os voos e novamente antes do embarque."
 facts:
   - key: "duration"
     label: "Duração total"
@@ -1985,7 +1996,7 @@ O roteiro principal aprovado contempla 3 noites em Marrakech, 4 noites durante a
 
 ### Documentos, vistos e regras de entrada
 
-**Visto de turismo:** cidadãos brasileiros estão dispensados de visto para viagens turísticas ao Marrocos de até **90 dias**, conforme publicação do Ministério das Relações Exteriores brasileiro. O portal oficial de turismo marroquino também informa permanência turística máxima de 90 dias. A publicação brasileira consultada foi concluída em julho de 2020; reconfirmar a dispensa e o limite aplicável ao passaporte brasileiro antes da emissão e novamente próximo da viagem.
+**Visto de turismo:** brasileiros estão dispensados de visto para turismo no Marrocos, com permanência de até **90 dias** conforme a orientação publicada pelo Ministério das Relações Exteriores brasileiro e a lista consular marroquina. O painel de preparação de entrada acima resume a situação; a isenção não garante admissão automática, que permanece sujeita ao controle de fronteira. Reconfirmar a regra oficial antes da emissão e novamente próximo da viagem.
 
 **Passaporte:** viajar com passaporte brasileiro em bom estado e com validade mínima de **3 meses**, conforme a orientação publicada pelo governo brasileiro. Como margem conservadora para evitar problemas de embarque ou interpretação de regras, é preferível que tenha **6 meses ou mais** de validade na data de entrada. A recomendação de seis meses é uma margem prudencial, não o prazo mínimo que a fonte brasileira consultada declara.
 
