@@ -136,7 +136,7 @@ class VisitGroupTabsTests(unittest.TestCase):
 
     def test_markdown_comparison_tables_are_responsive(self):
         tables = list(re.finditer(r"(?m)^\|.*\|\n\|[-:| ]+\|\n(?:^\|.*\|\n?)+", self.trip))
-        self.assertEqual(len(tables), 12)
+        self.assertEqual(len(tables), 13)
         for table in tables:
             before = self.trip[:table.start()].rstrip().splitlines()[-1]
             after = self.trip[table.end():].lstrip().splitlines()[0]
@@ -161,6 +161,16 @@ class VisitGroupTabsTests(unittest.TestCase):
         flight_section = self.trip[flight_start:next_section]
         for code in ("REC", "RAK", "CMN"):
             self.assertIn(code, flight_section)
+
+    def test_day_trip_summary_follows_base_nights_table(self):
+        start = self.trip.index("#### Cidades-base e noites")
+        table_end = self.trip.index("</div>", start)
+        next_heading = self.trip.index("#### ", table_end)
+        self.assertTrue(self.trip[next_heading:].startswith("#### Bate-voltas por cidade-base"))
+        day_trip_section = self.trip[next_heading:self.trip.index("#### Critérios gerais de hospedagem", next_heading)]
+        self.assertIn("Meknes + Volubilis", day_trip_section)
+        self.assertIn("1h30–2h porta a porta", day_trip_section)
+        self.assertIn("Ver ficha detalhada no painel de Fez", day_trip_section)
 
     def test_national_food_content_remains_transversal(self):
         self.assertIn("### Gastronomia marroquina — referências transversais", self.trip)
