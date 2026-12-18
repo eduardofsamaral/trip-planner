@@ -136,7 +136,9 @@ class VisitGroupTabsTests(unittest.TestCase):
 
     def test_markdown_comparison_tables_are_responsive(self):
         tables = list(re.finditer(r"(?m)^\|.*\|\n\|[-:| ]+\|\n(?:^\|.*\|\n?)+", self.trip))
-        self.assertEqual(len(tables), 3)
+        # A matriz de comparação de modais acrescenta uma quarta tabela ao roteiro.
+        self.assertEqual(len(tables), 4)
+        self.assertIn("| Trecho | Modal-base / recomendação atual |", self.trip)
         for table in tables:
             before = self.trip[:table.start()].rstrip().splitlines()[-1]
             after = self.trip[table.end():].lstrip().splitlines()[0]
