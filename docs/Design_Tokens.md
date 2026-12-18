@@ -6,7 +6,7 @@ permalink: /metodo/design-tokens/
 
 # Design Tokens — Sistema Visual do Site
 
-**Versão:** 3.1  
+**Versão:** 3.2  
 **Fonte de implementação:** `assets/main.scss`, bloco `:root`. A nomenclatura vigente usa camadas `--ds-primitive-*`, `--ds-semantic-*` e papéis de tema `--theme-*`.  
 **Escopo:** tokens semânticos para a interface publicada. Não define a estrutura HTML nem o layout de componentes.
 
@@ -270,11 +270,13 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 
 ### Variante highlight de InfoSection
 
+**Histórico:** **3.2 — 18/12/2026:** explicita que `highlight` não altera a cor tipográfica do título; mantém `--ds-semantic-color-text-secondary` compartilhada com `default`.
+
 **Histórico:** **3.1 — 18/12/2026:** padroniza o exemplo gastronômico de `InfoSection` como “Onde encontrar”.
 
 **Histórico:** **3.0 — 18/12/2026:** documenta a aplicação da variante a orientação de busca e integração ao roteiro, sem confundi-la com Alert.
 
-`InfoSection` oferece `variant="highlight"` para enfatizar orientações e contexto informativo sem classificar o conteúdo como alerta. Usos aprovados: “Onde encontrar” em FoodCard e “Como encaixar no roteiro” em ExperienceCard. Não aplicar automaticamente a preços, horários, contatos, fontes ou dados comparativos. A variante usa superfície suave, borda lateral de acento e título sem divisor inferior. A composição consome tokens semânticos de superfície, acento, espaçamento, tipografia e raio; não cria paleta nem tokens exclusivos. Usar `Alert` somente quando houver condição, risco ou restrição que demande atenção.
+`InfoSection` oferece `variant="highlight"` para enfatizar orientações e contexto informativo sem classificar o conteúdo como alerta. A variante altera superfície, borda e espaçamento, mas preserva a cor tipográfica compartilhada do título (`--ds-semantic-color-text-secondary`), igual à variante `default`. Usos aprovados: “Onde encontrar” em FoodCard e “Como encaixar no roteiro” em ExperienceCard. Não aplicar automaticamente a preços, horários, contatos, fontes ou dados comparativos. A variante usa superfície suave, borda lateral de acento e título sem divisor inferior. A composição consome tokens semânticos de superfície, acento, espaçamento, tipografia e raio; não cria paleta nem tokens exclusivos. Usar `Alert` somente quando houver condição, risco ou restrição que demande atenção.
 
 ## 10. Consumo nos componentes gerais
 
