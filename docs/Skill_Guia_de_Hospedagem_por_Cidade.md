@@ -504,3 +504,8 @@ Os três indicadores de hospedagem usam `trip/indicator.html` na variante `chip`
 
 - `StayCard` permanece componente de domínio independente de `RestaurantCard`. Pode compor os contratos visuais `EntityCard` (moldura externa), `EntityHeader` (identificação/cabeçalho) e `InfoSection` (subseções com ícone, título e conteúdo), sem compartilhar campos, dados, regras, estados ou condicionais Liquid do restaurante. A hospedagem mantém suas subseções específicas de preço/datas e quarto/privacidade, além das condições e pendências visíveis.
 - Preço/datas e quarto/privacidade são apresentados em painéis informativos dentro de um disclosure único. Condições, restrições e pendências que afetem elegibilidade, custo, segurança ou experiência permanecem sempre visíveis fora dele.
+
+
+## Chips de comparação — atualização 18/12/2026
+
+Os três metadados de preço, localização e acomodação de `StayCard` são compostos por `components/chip.html`, com ícone à esquerda e categoria preservada no nome acessível e tooltip. Não usar `components/indicator.html` para esses metadados. O componente de domínio mantém ordem, valores, notas e ressalvas.
