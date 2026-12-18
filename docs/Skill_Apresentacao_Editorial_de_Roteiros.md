@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.63
+**Versão:** 5.64
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -462,6 +462,32 @@ Critérios:
 ### 3.3 Conteúdo e seleção editorial
 
 - A página pública deve comunicar o resultado do planejamento, não reproduzir todo o processo de deliberação.
+
+#### Inventário semântico e decisão de apresentação
+
+A migração editorial deve partir de um inventário semântico e de um mapa conteúdo → apresentação, conforme o [Contrato Editorial dos Roteiros](./Contrato_Editorial_Roteiros.md). A simples transferência de todos os parágrafos para novos painéis, mantendo a mesma prosa contínua, não é uma migração editorial satisfatória.
+
+Para cada unidade relevante, identificar sua natureza e a tarefa do leitor antes de escolher a forma visual:
+- contexto, justificativa ou narrativa → texto corrido em parágrafos curtos e subtítulos temáticos;
+- entidade pesquisada (atração, prato, restaurante, hospedagem, região) → card específico do domínio;
+- comparação de alternativas → tabela ou conjunto de opções comparáveis, mantendo critérios e unidades comuns;
+- sequência temporal ou operacional → linha do tempo, etapas numeradas ou sequência conectada;
+- dado compacto de decisão → indicador/chip com rótulo e unidade claros;
+- risco, restrição ou condição decisória → Alert visível junto ao contexto;
+- detalhe secundário, metodologia e fontes → disclosure ou bloco de referência, sem esconder conteúdo essencial;
+- inventário de auditoria, nota de implementação ou deliberação interna → não publicar; converter apenas a conclusão útil ao viajante, sem expor o processo interno.
+
+A escolha do formato precisa ser justificada pela função da informação, não pela disponibilidade de um componente. Não transformar todo parágrafo em card, nem manter em prosa longa conteúdo naturalmente comparativo, sequencial ou consultável. Não usar tabelas como formato universal. O roteiro deve combinar formatos quando a natureza do conteúdo exigir.
+
+A revisão de densidade deve procurar:
+- parágrafos que misturam assuntos, cidades, decisões ou condições diferentes;
+- comparações escondidas em texto corrido;
+- números e estados importantes sem destaque localizável;
+- sequências de deslocamento que não permitem compreender etapas e pernoites rapidamente;
+- alertas e pendências diluídos em texto extenso;
+- excesso de cards sem função ou repetição da mesma informação em texto, indicador e tabela.
+
+Não impor limites mecânicos de palavras ou parágrafos. A pergunta de validação é se o leitor consegue compreender o contexto, localizar os dados relevantes, comparar opções e executar o roteiro sem reler repetidamente blocos extensos. A apresentação deve ser variada, mas não fragmentada artificialmente.
 - Manter distinção clara entre decisões aprovadas, alternativas, estimativas e pendências.
 - Selecionar conteúdo sem ocultar ressalvas essenciais para a segurança ou execução.
 - A ordem pode variar conforme o destino, mas a identidade visual e os componentes compartilhados devem permanecer consistentes.
@@ -664,15 +690,15 @@ As fichas gastronômicas têm identidade própria e não devem ser cópias reduz
 
 A migração deve ser gradual, com um roteiro-piloto antes de alterar os demais.
 
-1. Consultar a versão mais recente do Markdown, CSS, scripts e workflow.
-2. Identificar conteúdo público, estruturas HTML existentes e dados que precisam virar metadados.
-3. Implementar layout e componentes compartilhados.
-4. Migrar um roteiro-piloto sem alterar decisões nem conteúdo substantivo.
-5. Remover do Markdown somente o HTML cuja responsabilidade já tenha sido assumida por componente funcional.
+1. Consultar a versão mais recente do Markdown, CSS, scripts, workflow, Contrato Editorial e Skills de domínio.
+2. Ler integralmente o roteiro e produzir inventário semântico de cada unidade relevante: localização na fonte, função para o viajante, tipo de informação, estado, destino editorial, dependências e visibilidade pública/interna.
+3. Elaborar e revisar o mapa conteúdo → apresentação: definir para cada unidade se será narrativa, lista, tabela comparativa, etapa/timeline, indicador, card de domínio, bloco de transporte, Alert, disclosure ou conteúdo interno. Justificar escolhas atípicas e registrar ambiguidades sem resolvê-las por inferência.
+4. Só depois do plano aprovado, reorganizar os agrupamentos e implementar layout/componentes compartilhados; preservar o conteúdo válido e a distinção entre decisões, alternativas, estimativas e pendências.
+5. Remover ou substituir estruturas antigas somente quando a nova apresentação tiver assumido integralmente sua função e os dados continuarem rastreáveis.
 6. Executar testes automatizados e build do Jekyll.
-7. Verificar a página gerada, links, âncoras, imagens, créditos, mapas, títulos e responsividade.
-8. Comparar a publicação com a fonte para garantir que nenhum conteúdo selecionado foi perdido.
-9. Só então aplicar a arquitetura aos demais roteiros.
+7. Verificar a página gerada e revisar a experiência como leitor: hierarquia, densidade textual, variedade funcional de formatos, escaneabilidade, comparações, sequência de etapas, alertas, links, âncoras, imagens, créditos, mapas e responsividade.
+8. Comparar fonte, inventário, mapa de apresentação e publicação para comprovar que cada unidade foi preservada, consolidada com justificativa ou mantida internamente por não ser conteúdo público.
+9. Só então aprovar o piloto e aplicar a arquitetura aos demais roteiros.
 
 A validação deve confirmar:
 - nenhum identificador numérico indevido no título;
@@ -683,7 +709,11 @@ A validação deve confirmar:
 - cidades-base e noites sem inferências;
 - títulos sem numeração na publicação;
 - ausência de sumário e índice redundantes;
-- conteúdo público preservado;
+- conteúdo público preservado e rastreável ao inventário semântico;
+- cada unidade relevante tem forma de apresentação coerente com sua função;
+- comparações, etapas, dados de decisão e alertas não permanecem escondidos em prosa longa;
+- densidade textual e escaneabilidade revisadas em desktop e mobile;
+- variedade de formatos sem fragmentação artificial ou uso indiscriminado de cards/tabelas;
 - ausência de HTML de apresentação desnecessário no Markdown migrado.
 
 ## 6. Relação com as demais referências
@@ -1236,6 +1266,12 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - InfoSection apresenta subseções com título e conteúdo; título semântico segue a hierarquia do card chamador. Usar `p` quando não houver nível de heading apropriado.
 - A variante `highlight` enfatiza orientações e contexto semântico informativo; não usar como substituto de Alert nem inferir risco pela aparência.
 - Não usar InfoSection para substituir descrição principal, indicadores compactos ou Alert.
+
+### 5.64 — 18/12/2026: inventário semântico e plano de apresentação antes da migração
+
+- Exige mapear cada unidade de conteúdo para sua função e forma de apresentação antes de migrar.
+- Acrescenta revisão de densidade textual, escaneabilidade e variedade funcional, evitando tanto prosa contínua excessiva quanto fragmentação artificial em cards.
+- Reorganiza o processo de migração para que a implementação só comece após revisão do inventário e do mapa conteúdo → apresentação.
 
 ### 5.63 — 18/12/2026: agrupamentos de visita e tabs
 
