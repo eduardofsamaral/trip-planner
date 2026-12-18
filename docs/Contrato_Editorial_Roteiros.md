@@ -145,6 +145,8 @@ Uma comparação de transporte que pertença a um bate-volta ou a uma etapa espe
 - Incluir mapas quando ajudarem a compreender a geografia, as bases, os bate-voltas ou a sequência da viagem.
 - Em roteiros maduros com rota geográfica definida, configurar o mapa integrado do layout por meio do front matter `map`, incluindo sequência, linha da rota e pontos nomeados com coordenadas. O mapa deve contemplar as etapas relevantes de circuitos itinerantes, sem convertê-las em cidades-base.
 - A galeria de abertura deve seguir a regra de cinco imagens da Skill Editorial quando houver cinco imagens relevantes e licenciadas; nunca sacrificar relevância ou licenciamento apenas para atingir a quantidade.
+- Relevância contextual é critério obrigatório para toda imagem publicada (capa, galeria e fichas): a fotografia deve corresponder de modo identificável e verificável ao destino/atração/experiência efetivamente incluído na rota-base. Imagens genéricas ou intercambiáveis, mesmo visualmente atraentes, não substituem imagens específicas; se não houver opção adequada e licenciada, usar fallback neutro e registrar a pendência.
+- A galeria deve representar a diversidade do itinerário, com assuntos distintos e legendas fiéis ao que aparece na fotografia. Validar a correspondência imagem–destino, a autoria, a origem e a licença antes da publicação.
 - Representar a rota-base separadamente de opções e extensões. Não incluir destinos opcionais como se fossem parte do percurso confirmado.
 - Um mapa pode agrupar cidades próximas; rotas complexas podem exigir mapas por região ou etapa.
 
@@ -202,4 +204,4 @@ O fluxo aprovado para esta rodada é:
 4. Após aprovação do piloto, migrar os roteiros complexos (China, Japão e Coreia) e depois os demais em ondas por maturidade.
 5. Manter roteiros apenas desejados ou em avaliação em formato proporcional ao estágio; não fabricar conteúdo para fazê-los parecer completos.
 
-**Registro de versão:** 1.3 — explicita a composição da galeria de abertura, o mapa integrado para rotas maduras e a separação entre conteúdo público e auditorias editoriais internas.
+**Registro de versão:** 1.4 — explicita relevância contextual obrigatória para imagens, além da galeria de abertura, do mapa integrado e da separação entre conteúdo público e auditorias editoriais internas.
