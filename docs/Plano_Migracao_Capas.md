@@ -20,8 +20,8 @@ A fila combina ausência de capa, relevância da imagem atual e maturidade do ro
 |---:|---:|---|---|---|---|
 | 1 | 11 | Turquia | Capa migrada nesta rodada; rota-base em planejamento | Paisagem/atração emblemática incluída na rota-base, escolhida após conferir as regiões e cidades efetivamente priorizadas | Roteiro relativamente desenvolvido e ausência total no catálogo |
 | 2 | 04 | Aurora Boreal | Capa migrada nesta rodada; rota multirregional em avaliação | Aurora boreal em Tromsø ou Lapônia, conforme a identidade predominante do percurso vigente | Experiência central muito específica; evitar imagem genérica de neve ou de país |
-| 3 | 07 | México — Yucatán | Sem capa; em avaliação | Cenote ou sítio arqueológico efetivamente incluído, preferencialmente Chichén Itzá/cenote se ambos permanecerem na rota | Tema regional definido, mas cidades-base e percurso ainda precisam de consolidação |
-| 4 | 13 | França — Normandia e Monte Saint-Michel | Sem capa; ideia | Monte Saint-Michel, desde que permaneça como eixo confirmado do agrupamento | Marco visual forte, mas roteiro ainda inicial |
+| 3 | 07 | México — Yucatán | Capa migrada nesta rodada; rota preliminar em avaliação | Cenote ou sítio arqueológico efetivamente incluído, preferencialmente Chichén Itzá/cenote se ambos permanecerem na rota | Tema regional definido, mas cidades-base e percurso ainda precisam de consolidação |
+| 4 | 13 | França — Normandia e Monte Saint-Michel | Capa migrada nesta rodada; agrupamento em pesquisa | Monte Saint-Michel, desde que permaneça como eixo confirmado do agrupamento | Marco visual forte, mas roteiro ainda inicial |
 | 5 | 06 | América do Sul — Atacama, Peru e Patagônia | Sem capa; ideia e agrupamento em avaliação | Não escolher ainda; avaliar separação entre Atacama–Peru e Patagônia antes de selecionar uma imagem | A capa pode induzir uma unidade que talvez seja desmembrada em viagens independentes |
 | 6 | 09 | São Petersburgo | Sem capa; ideia e viabilidade pendente | Hermitage/Praça do Palácio, somente após nova avaliação de acesso, segurança e viabilidade | Evitar investir em capa definitiva antes da decisão sobre desenvolver o destino |
 
@@ -71,7 +71,7 @@ A fila combina ausência de capa, relevância da imagem atual e maturidade do ro
 | Lote | Estado |
 |---|---|
 | Atualização das Skills | Em revisão nesta PR |
-| Lote A — ausências | Em execução; itens 1 e 2 migrados, itens 3–6 pendentes |
+| Lote A — ausências | Em execução; itens 1–4 migrados, itens 5–6 pendentes |
 | Lote B — baixa aderência | Pendente |
 | Lote C — auditoria final | Pendente |
 
@@ -86,3 +86,13 @@ A fila combina ausência de capa, relevância da imagem atual e maturidade do ro
 | 04 — Aurora Boreal | Aurora boreal em Tromsø | Tromsø consta como uma das bases da rota integrada Oslo–Tromsø–Islândia–Lapônia–Helsinki | Andi Gentsch · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · [arquivo no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aurora_Borealis_Tromsø_Norway.jpg) | Metadados migrados; aguarda validação visual da PR |
 
 As duas imagens foram verificadas nas páginas individuais do Wikimedia Commons, incluindo autoria, resolução original e licença específica. A entrada provisória correspondente foi removida de `_data/provisional_covers.yml` para que o catálogo passe a tratá-las como capas próprias dos roteiros, sem o rótulo “Imagem provisória”. A rota, o agrupamento, as cidades, as noites e o estado de planejamento não foram alterados.
+
+
+## Registro da segunda rodada — 18/12/2026
+
+| Roteiro | Capa selecionada | Aderência ao escopo atual | Crédito e licença | Estado |
+|---|---|---|---|---|
+| 07 — México / Yucatán | Cenote Ik-Kil | O cenote está citado na área de Valladolid e a região de Chichén Itzá está no escopo de estudo; rota segue em avaliação | Laredawg · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [arquivo no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cenote_Ik-Kil.jpg) | Metadados migrados; capa permanece sujeita à revisão caso a rota-base mude |
+| 13 — França / Normandia | Monte Saint-Michel | Monumento explicitamente preservado como núcleo de interesse; cidades e noites ainda não aprovadas | Yogab · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [arquivo no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mont_Saint_Michel_Normandy.jpg) | Metadados migrados; agrupamento continua em pesquisa |
+
+As páginas individuais dos arquivos foram verificadas quanto a autoria, licença exata e resolução original. As entradas 07 e 13 foram removidas de `_data/provisional_covers.yml`; as capas passam a ser declaradas nos respectivos roteiros. A marcação de provisório no catálogo deixa de ser exibida para esses dois itens. Nenhum destino foi promovido de alternativa a decisão, e nenhuma rota, noite, temporada, orçamento ou status foi alterado.
