@@ -101,7 +101,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 
 #### Indicator — informação estruturada
 - **Natureza:** componente visual.
-- **Estado e referência:** implementado em `_includes/trip/indicator.html`; o include ainda contém uma variante `chip` legada.
+- **Estado e referência:** implementado em `_includes/trip/indicator.html`; contrato exclusivo para informação estruturada. Não possui variante compacta do tipo Chip.
 - **Finalidade/contexto:** apresentar um dado relevante para a visita, como duração estimada, funcionamento, quando visitar, ingresso/custo ou esforço físico.
 - **Estrutura e hierarquia:** rótulo, valor e nota opcional em coluna textual; ícone à direita, alinhado ao topo; nota abaixo do valor; caixa retangular com fundo `--atlas-card`, borda `--atlas-line` e raio `--atlas-radius-lg` na implementação vigente.
 - **Dados e variações:** rótulo e valor são essenciais; nota e ícone são opcionais. Compactação não pode eliminar rótulo ou inverter a hierarquia.
@@ -109,18 +109,18 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Estados/interação:** informativo, não interativo por padrão; não usar cor isolada para comunicar significado.
 - **Responsividade/acessibilidade:** permitir quebra de textos; manter leitura rótulo–valor–nota e nome acessível; ícone decorativo oculto de leitores de tela.
 - **Relações:** usado por `HighlightCard`; não é `Chip`.
-- **Migração:** remover a variante `chip` do include após migrar restaurantes e hospedagens para `Chip`.
+- **Contrato:** rótulo, valor e nota opcional à esquerda; ícone decorativo à direita; superfície retangular arredondada. Não usar para metadados em cápsula.
 
 #### Chip — metadado compacto
 - **Natureza:** componente visual.
-- **Estado e referência:** contrato visual aprovado; implementações atuais estão embutidas em `food-card.html`, `restaurant-card.html` e chamadas legadas em `stay-card.html`. Extração/normalização de implementação ainda pendente.
+- **Estado e referência:** implementado em `_includes/components/chip.html`; consumido por `FoodCard`, `RestaurantCard` e `StayCard`.
 - **Finalidade/contexto:** exibir metadado curto e escaneável em comida/bebida, restaurante e hospedagem.
-- **Estrutura e hierarquia:** cápsula compacta em linha; ícone à esquerda quando aplicável; texto com quebra legível. Apresentação e comportamento compartilhados entre os três domínios.
+- **Estrutura e hierarquia:** cápsula compacta em linha; ícone à esquerda quando aplicável; valor textual e nota opcional com quebra legível. Rótulo pode ser visível em chips textuais ou permanecer no nome acessível quando o ícone identifica a categoria.
 - **Dados e variações:** texto curto e ícone opcional; variações semânticas só quando justificadas pelo tipo de informação, não por domínio.
 - **Tokens:** texto, superfície suave, borda, raio pill, espaçamento, ícone e foco quando interativo.
 - **Estados/interação:** não interativo por padrão; se houver ação, deve usar semântica e foco de controle apropriados.
 - **Responsividade/acessibilidade:** quebrar em múltiplas linhas sem truncar informação; rótulos acessíveis não podem depender apenas de tooltip ou ícone.
-- **Relações:** usado por `CardListItem`, `RestaurantCard` e `StayCard`; nunca substituir `Indicator`.
+- **Relações:** usado por `CardListItem`, `RestaurantCard` e `StayCard`; nunca substituir `Indicator`. Os domínios fornecem rótulo, valor, ícone e eventual nota; o componente visual não interpreta os dados.
 
 #### RegionCard — comparação de regiões
 - **Estado e referência:** implementado em `_includes/trip/region-card.html`.
