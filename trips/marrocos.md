@@ -355,7 +355,7 @@ Agrupar com os Túmulos Saadianos e a Kasbah no mesmo setor da cidade, sem sobre
 ##### Túmulos Saadianos — Marrakech
 
 {% capture saad_caption %}
-Foto: Muhammad Mansour, Wikimedia Commons, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Saadian_Tombs,_Marrakesh.jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
+Foto: Penyulap, Wikimedia Commons, CC BY-SA 3.0 — <a href="https://commons.wikimedia.org/wiki/File:Marrakech,_Saadian_tombs.JPG" target="_blank" rel="noopener noreferrer">origem e licença</a>.
 {% endcapture %}
 {% capture saad_observation %}
 Necrópole da dinastia saadiana, com salas funerárias ornamentadas, mármore, zellige e decoração elaborada. O núcleo do conjunto remonta ao século XVI.
@@ -376,7 +376,7 @@ Combinar com El Badi e a Kasbah em um mesmo bloco geográfico. Evitar encaixar a
   heading_level="5"
   title="Túmulos Saadianos — Marrakech"
   priority="recommended"
-  image="https://commons.wikimedia.org/wiki/Special:FilePath/Saadian_Tombs,_Marrakesh.jpg?width=960"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Marrakech,_Saadian_tombs.JPG?width=960"
   image_alt="Interior ornamentado dos Túmulos Saadianos em Marrakech"
   image_caption=saad_caption
   intro="Conjunto funerário da dinastia saadiana, reconhecido pela ornamentação das salas e dos túmulos."
@@ -1266,6 +1266,11 @@ Peixes e frutos do mar, r’fissa, tajines e pastelaria marroquina são referên
 - **Volubilis:** High Contrast, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Archaeological_site_Volubilis_in_Morocco.jpg), CC BY 3.0 DE.
 - **Kasbah dos Oudaias, Rabat:** P. Hughes, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Morocco_-_Kasbah_of_the_Udayas.jpg), CC BY 4.0.
 - **Mesquita Hassan II, Casablanca:** Ayman.mesa25, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg), CC BY-SA 4.0.
+
+- **Palácio El Badi, Marrakech:** YassirZek, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:El_Badi_Palace.jpg), CC BY-SA 4.0.
+- **Túmulos Saadianos, Marrakech:** Penyulap, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marrakech,_Saadian_tombs.JPG), CC BY-SA 3.0.
+- **Madraça Ben Youssef, Marrakech:** Marco Almbauer, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Medersa_Ben_Youssef_Madrasa_Marrakesh.jpg), CC BY-SA 4.0.
+- **Jardim Majorelle, Marrakech:** Haimed mohamed, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Jardin_Majorelle_marrakech.jpg), CC BY-SA 4.0.
 
 As imagens não foram alteradas. CC BY requer atribuição; CC BY-SA também exige licença compatível para adaptações. Conferir a página de origem antes de reutilizar fora deste documento.
 
