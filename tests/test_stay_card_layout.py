@@ -20,7 +20,7 @@ def test_stay_card_matches_compact_restaurant_layout():
     assert ".stay-card__photo { width: 100%; max-width: 400px; aspect-ratio: 13 / 8;" in styles
     assert ".stay-card__indicators .stay-card__chip" in styles
     assert ".stay-card__status" not in styles
-    assert 'include.variant == "chip"' not in Path("_includes/trip/indicator.html").read_text(encoding="utf-8")
+    assert 'include.variant == "chip"' not in Path("_includes/components/indicator.html").read_text(encoding="utf-8")
     assert "atlas-chip__value" in chip
 
     # O fallback aprovado é uma imagem WebP, não uma ilustração SVG.
