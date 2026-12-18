@@ -111,8 +111,10 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertEqual(food.count("include components/chip.html"), 3)
         self.assertNotIn("include components/indicator.html", food)
         self.assertIn(".food-card--dish .food-card__facts { display: flex", SCSS)
-        self.assertIn(".food-card--dish .food-card__chip { display: inline-flex", SCSS)
-        self.assertIn("background: var(--ds-semantic-color-surface-soft)", SCSS)
+        chip = SCSS.split(".atlas-chip {", 1)[1].split(".atlas-chip__icon", 1)[0]
+        self.assertIn("border-radius: var(--ds-semantic-radius-pill)", chip)
+        self.assertIn("background: var(--ds-semantic-color-surface-card)", chip)
+        self.assertIn("font-size: var(--ds-semantic-font-size-xs)", chip)
 
     def test_gastronomy_skills_distinguish_dish_chips_from_restaurant_indicators(self):
         editorial = (ROOT / "docs" / "Skill_Apresentacao_Editorial_de_Roteiros.md").read_text(encoding="utf-8")
@@ -122,7 +124,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn("ícone de 16 × 16 px à esquerda", gastronomy)
         self.assertIn("Não usar `trip/indicator.html` nos chips de pratos e bebidas", gastronomy)
         self.assertIn("indicadores de restaurantes", tokens)
-        self.assertIn("Não aplicar `.atlas-indicator` nem `trip/indicator.html` aos chips gastronômicos", tokens)
+        self.assertIn("Não aplicar `.atlas-indicator` nem `components/indicator.html` aos chips gastronômicos", tokens)
 
     def test_indicator_grids_share_responsive_columns(self):
         for selector in (
@@ -134,7 +136,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
             self.assertRegex(SCSS, r"@media \(max-width: 720px\)[\s\S]*?" + selector + r"\s*\{[^}]*grid-template-columns:\s*repeat\(2")
             self.assertRegex(SCSS, r"@media \(max-width: 440px\)[\s\S]*?" + selector + r"\s*\{[^}]*grid-template-columns:\s*1fr")
         self.assertRegex(SCSS, r"\.stay-card__indicators\s*\{[^}]*display:\s*flex")
-        self.assertIn("stay-card__indicators .stay-card__chip", SCSS)
+        self.assertIn(".stay-card__indicators { display: flex", SCSS)
 
 
     def test_caution_panels_share_background_and_severity_styles(self):
