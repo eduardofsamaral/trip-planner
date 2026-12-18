@@ -6,7 +6,7 @@ permalink: /metodo/sistema-de-design/
 
 # Skill — Sistema de Design
 
-**Versão:** 1.8  
+**Versão:** 1.9  
 **Projeto:** Planejador de Viagens  
 **Escopo:** governança da linguagem visual, tokens, temas, componentes visuais e validação da interface publicada.
 
@@ -441,13 +441,17 @@ O contrato visual deve manter alinhamento central, espaçamento interno consiste
 
 ### Alert e InfoSection — contratos visuais consolidados
 
+**Histórico:** **1.9 — 18/12/2026:** formaliza API, fallback, semântica e tokens próprios de severidade do componente Alert.
+
 **Histórico:** **1.8 — 18/12/2026:** define critérios semânticos para a seleção de `InfoSection` `default` e `highlight`.
 
 **Alert**
 - Usar `components/alert.html` para painéis de condição, restrição e risco.
 - A camada de domínio determina se a situação é neutra, warning ou critical e fornece título/conteúdo; Alert apenas apresenta esses dados.
 - Conteúdo decisório permanece visível fora de `details`. Não classificar trade-offs cotidianos como alerta por padrão.
-- Warning usa anúncio não intrusivo; critical usa semântica assertiva. Não usar cor como único indicador.
+- A API aceita somente `neutral` (padrão/fallback), `warning` ou `critical`; `title` é opcional (padrão “Atenção”), `content` é obrigatório e `class` serve apenas à composição do domínio.
+- Neutral e warning usam `role="note"`; critical usa `role="alert"` com anúncio assertivo.
+- Warning usa tokens semânticos warning; critical usa tokens semânticos danger. Não usar cor como único indicador.
 
 **InfoSection**
 - Usar `trip/info-section.html` para subseções com título e conteúdo próprios.

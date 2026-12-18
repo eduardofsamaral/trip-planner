@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 2.3  
+**Versão:** 2.4  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -240,13 +240,15 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 
 ### 1.5 Padrões transversais
 
-#### Alert
-- **Estado:** padrão documentado, aplicado por classes em componentes.
-- **Finalidade/contexto:** comunicar risco, restrição ou condição capaz de alterar uma decisão.
-- **Estrutura:** mensagem explícita, contexto e nível quando relevante; ícone/cor apenas como reforço.
-- **Tokens:** superfície, texto e borda semânticos por estado, espaçamento e foco se interativo.
-- **Responsividade/acessibilidade:** mensagem permanece visível, legível e identificável sem cor; conteúdo decisório não pode ser recolhido.
-- **Relações:** pode aparecer em `CardListItem`, `RestaurantCard`, `StayCard`, `StatusCard` e outros contextos; não é prioridade editorial.
+#### Alert — condição, restrição e risco
+- **Natureza:** componente visual compartilhado.
+- **Estado e referência:** implementado em `_includes/components/alert.html`, com estilos centralizados em `.atlas-alert`.
+- **API:** `severity` aceita `neutral` (padrão/fallback), `warning` ou `critical`; `title` é opcional e assume “Atenção”; `content` é obrigatório; `class` é modificador de composição do domínio.
+- **Responsabilidade:** o domínio interpreta a condição, escolhe a severidade e fornece título/conteúdo. Alert não infere risco, não altera decisões e não contém regras de viagem.
+- **Semântica:** neutral e warning usam `role="note"`; critical usa `role="alert"` com anúncio assertivo. O título nomeia o painel e o conteúdo permanece textual.
+- **Tokens:** neutral usa papéis neutros; warning usa tokens semânticos warning; critical usa tokens semânticos danger. Cor não é o único indicador de severidade.
+- **Responsividade/acessibilidade:** conteúdo sempre visível, quebra textos longos, título acessível e nenhuma dependência de ícone/cor. Alertas decisórios não podem ficar dentro de disclosures.
+- **Consumidores atuais:** `FoodCard`, `RestaurantCard` e `StayCard`; cada domínio mantém a regra que decide quando emitir alerta, sua severidade e sua mensagem.
 
 #### Disclosure
 - **Estado:** padrão documentado baseado em `details/summary` nativos; não requer include genérico por padrão.
@@ -360,6 +362,8 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - **Limites:** nunca ocultar conteúdo decisório em disclosure; não usar cor como único sinal.
 
 ### InfoSection — contrato de subseção informativa
+
+**Histórico:** **2.4 — 18/12/2026:** registra Alert como componente visual implementado, seus níveis semânticos e o uso de tokens warning/danger distintos.
 
 **Histórico:** **2.3 — 18/12/2026:** registra que a ordem das subseções segue prioridade decisória e contexto de uso, além da nomenclatura fixa por tipo de entidade.
 
