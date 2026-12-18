@@ -241,9 +241,9 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 
 #### Tabs — navegação por painéis relacionados
 - **Natureza:** componente visual funcional; os rótulos, a coleção de painéis e seu conteúdo pertencem ao componente de domínio chamador.
-- **Estado e referência:** implementado em `_includes/components/tabs.html`, com comportamento em `assets/js/tabs.js`; aplicado por `CityNavigation` no roteiro do Egito.
+- **Estado e referência:** implementado em `_includes/components/tabs.html`, com comportamento em `assets/js/tabs.js`; aplicado por wrappers de domínio como `CityNavigation` no Egito e `VisitGroupNavigation` em roteiros com cidade-base e circuito itinerante.
 - **Contrato de entrada:** `id` estável para compor IDs; `label` acessível para o tablist; `items` no formato `panel-id:Label`. O chamador fornece exatamente um painel `data-tab-panel` para cada acionador `data-tab-trigger`, mantendo IDs únicos e correspondência biunívoca.
-- **Responsabilidades:** o componente visual cuida da apresentação e interação genérica. O domínio decide quais seções são abas, seus rótulos, ordem e conteúdo. Não converter conexões técnicas, avisos ou conteúdo que precise permanecer simultaneamente visível em abas.
+- **Responsabilidades:** o componente visual cuida da apresentação e interação genérica. O domínio decide quais agrupamentos são abas, seus rótulos, ordem e conteúdo. Cidade-base e circuito itinerante podem coexistir no mesmo tablist; seus painéis mantêm conteúdo específico, sem forçar a mesma estrutura interna. Não converter conexões técnicas, avisos ou conteúdo que precise permanecer simultaneamente visível em abas.
 - **Semântica e acessibilidade:** `tablist`, `tab` e `tabpanel`; cada tab associa `aria-controls` ao painel, e cada painel referencia seu acionador por `aria-labelledby`. Seleção única, `aria-selected`, roving tabindex e foco visível.
 - **Teclado:** setas esquerda/direita percorrem e ativam as abas; Home/End ativam primeira/última. Clique também seleciona. Links internos e fragmentos de URL devem revelar o painel que contém o destino.
 - **Progressive enhancement:** a lista de abas inicia oculta e só é exibida quando o JavaScript valida que acionadores e painéis correspondem; sem JavaScript, todos os painéis permanecem visíveis. Na impressão, todos os painéis são expostos.
@@ -307,7 +307,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 
 ## Histórico
 
-- **2.6 — 18/12/2026:** documenta contrato funcional e validação de Tabs, formaliza EntityHeader como padrão sem extração independente e corrige o status de cautelas alimentares do FoodCard.
+- **2.7 — 18/12/2026:** amplia a aplicação de Tabs para agrupamentos de visita (cidade-base e circuito itinerante), preservando a separação entre componente visual genérico e wrappers de domínio.
 - **2.5 — 18/12/2026:** restringe API de InfoSection a modifier único, slot HTML explícito e classes internas para título/conteúdo.
 - **1.8 — 17/12/2026:** extrai `TripFacts` como componente de domínio composto por seis instâncias do `Indicator` compartilhado, com chaves semânticas e grade responsiva.
 
