@@ -429,6 +429,18 @@ Depois de Fez, a recomendação é seguir de trem para Rabat e, em seguida, para
 
 </div>
 
+#### Bate-voltas por cidade-base
+
+A tabela resume apenas excursões com retorno à mesma hospedagem. Etapas itinerantes e extensões que exigem pernoite não são classificadas como bate-voltas.
+
+<div class="table-scroll" markdown="1">
+
+| Cidade-base | Destino | Foco | Tempo estimado por sentido | Avaliação |
+|---|---|---|---|---|
+| Fez | Meknes + Volubilis | Cidade imperial, Bab Mansour e patrimônio arqueológico romano | Fez–Meknes: 35–45 min entre estações; até Volubilis: 1h30–2h porta a porta, incluindo transferência rural | **Recomendado — dia inteiro.** Motorista privado simplifica a ligação rural; trem ONCF + táxi/transfer é alternativa se horários e retorno forem confirmados. Ver ficha detalhada no painel de Fez. |
+
+</div>
+
 **Total de referência:** 10 noites em cidades-base + 3 noites itinerantes no circuito do Atlas/Saara = 13 noites no destino. A duração de 16–18 dias inclui voos e margens; confirmar a soma porta a porta antes de fixar datas.
 
 **Rabat — inclusão recomendada (2 noites).** A capital acrescenta um perfil diferente ao roteiro: mais organizada e tranquila, com patrimônio histórico e espaços costeiros. Priorizar Kasbah dos Oudaias, Torre Hassan, Mausoléu de Mohammed V e Chellah. A visita a Chellah merece tempo próprio, sem tentar encaixar todos os pontos em uma única tarde.
