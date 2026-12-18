@@ -191,17 +191,17 @@ Cuidados e contatos.
 
 
 class RepositoryValidationTests(unittest.TestCase):
-    def test_requires_exactly_fourteen_documents_and_ids(self):
+    def test_requires_exactly_sixteen_documents_and_ids(self):
         with tempfile.TemporaryDirectory() as temp:
             trips = Path(temp) / "trips"
             trips.mkdir()
-            for number in range(1, 15):
+            for number in range(1, 17):
                 (trips / f"{number:02d}_trip.md").write_text(
                     f'---\nnumber: "{number:02d}"\ntitle: "Trip {number}"\n---\n',
                     encoding="utf-8",
                 )
-            self.assertEqual(len(dashboard.load_trips(Path(temp))), 14)
-            (trips / "14_trip.md").unlink()
+            self.assertEqual(len(dashboard.load_trips(Path(temp))), 16)
+            (trips / "16_trip.md").unlink()
             with self.assertRaises(ValueError):
                 dashboard.load_trips(Path(temp))
 
@@ -209,8 +209,8 @@ class RepositoryValidationTests(unittest.TestCase):
 class RealRepositoryIntegrationTests(unittest.TestCase):
     def test_all_real_documents_are_loaded_and_each_criterion_is_reported(self):
         trips = dashboard.load_trips(dashboard.ROOT)
-        self.assertEqual(len(trips), 14)
-        self.assertEqual([trip["id"] for trip in trips], [f"{n:02d}" for n in range(1, 15)])
+        self.assertEqual(len(trips), 16)
+        self.assertEqual([trip["id"] for trip in trips], [f"{n:02d}" for n in range(1, 17)])
         expected_keys = {key for key, _ in dashboard.CRITERIA}
         for trip in trips:
             with self.subTest(trip=trip["id"], name=trip["name"]):
