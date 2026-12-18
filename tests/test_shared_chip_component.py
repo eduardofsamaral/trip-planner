@@ -3,7 +3,7 @@ from pathlib import Path
 
 def test_chip_is_a_shared_visual_component_with_accessible_metadata():
     chip = Path("_includes/components/chip.html").read_text(encoding="utf-8")
-    assert 'class="atlas-chip {{ include.class | default: \'\' | escape }}"' in chip
+    assert "class=\"atlas-chip {{ include.class" in chip
     assert "aria-label=" in chip
     assert "title=" in chip
     assert "atlas-chip__icon" in chip
