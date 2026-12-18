@@ -35,14 +35,14 @@ def test_functional_typography_tokens_are_centralized_and_consumed():
 def test_metadata_chips_use_shared_functional_typography_tokens():
     scss = Path("assets/main.scss").read_text(encoding="utf-8")
 
-    food_chip = scss.split(".food-card__chip strong,", 1)[1].split(
+    food_chip = scss.split(".food-card__chip .atlas-chip__label,", 1)[1].split(
         ".food-card__details", 1
     )[0]
     restaurant_chip = scss.split(".restaurant-card__chip {", 1)[1].split(
         ".restaurant-card--compact", 1
     )[0]
-    stay_chip = scss.split(".stay-card__indicators .atlas-indicator--chip {", 1)[1].split(
-        ".stay-card__indicators .atlas-indicator--chip .atlas-indicator__icon", 1
+    stay_chip = scss.split(".stay-card__indicators .stay-card__chip {", 1)[1].split(
+        ".stay-card__indicators .stay-card__chip .atlas-chip__value", 1
     )[0]
 
     for block in (food_chip, restaurant_chip, stay_chip):
