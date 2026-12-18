@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 3.2  
+**Versão:** 3.4  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -145,9 +145,9 @@ A entrega visual deve começar pela recomendação territorial e não pelo catá
 Contrato da ficha:
 - nome e micro-região/delimitação;
 - papel territorial: recomendada, alternativa, condicional, experiência/visita ou não recomendada como base;
-- acesso e posição no roteiro, com percursos porta a porta quando disponíveis;
-- conveniência cotidiana (alimentação, comércio, farmácias, transporte e serviços);
-- limitações e deslocamentos, como terceiro indicador factual do card;
+- **Acesso e posição no roteiro**, com percursos porta a porta quando disponíveis;
+- **Limitações e deslocamentos**, que sintetizam o custo logístico da escolha;
+- **Conveniência cotidiana** (alimentação, comércio, farmácias, transporte e serviços), como terceiro indicador factual do card; esses três títulos são fixos em todos os RegionCards;
 - fontes e data de consulta no texto de apoio ou referência adjacente.
 
 Regras:
@@ -496,6 +496,10 @@ Os três indicadores de hospedagem usam `trip/indicator.html` na variante `chip`
 - Preservar rótulos claros para canais oficiais e de terceiros, sem sugerir que links de terceiros sejam reservas oficiais.
 
 
+### Contrato fixo de subseções de StayCard
+
+Todos os StayCards mantêm os mesmos títulos e ordem no disclosure de informações práticas: **Preço e datas → Quarto e privacidade**. O bloco de condições e pendências permanece em Alert, fora do disclosure; “Detalhes da propriedade e da comparação” é um disclosure complementar próprio. Não renomear essas subseções por propriedade, cidade ou disponibilidade de dados; omitir somente o conteúdo sem informação útil.
+
 ### Variante de InfoSection em hospedagem
 
 - “Preço e datas” e “Quarto e privacidade” permanecem em `variant="default"`: são fatos comparativos e condições da acomodação, não chamadas editoriais de orientação.
@@ -539,6 +543,10 @@ Não usar components/indicator.html para esses metadados em cápsula. Indicator 
 Os chips de preço, localização e acomodação de StayCard apresentam somente ícone decorativo e texto principal. Remover notas, descrições ou explicações auxiliares dos chips; informação adicional que afete comparação, preço, privacidade, condições ou elegibilidade permanece no conteúdo próprio de StayCard, fora do Chip e visível conforme as regras editoriais.
 
 Rótulos de categoria podem permanecer no nome acessível e no tooltip, sem texto visual adicional. Não passar parâmetros `note` ao include. Não reduzir informações relevantes da hospedagem apenas para adequá-las ao Chip.
+
+**Histórico:** **3.4 — 18/12/2026:** prioriza limitações e deslocamentos antes da conveniência cotidiana nos RegionCards; mantém o contrato de StayCard.
+
+**Histórico:** **3.3 — 18/12/2026:** fixa os títulos e a ordem das subseções de StayCard e distingue condições em Alert de conteúdo recolhível.
 
 **Histórico:** **3.1 — 18/12/2026:** simplifica os chips de hospedagem para ícone e texto principal, preservando detalhes no conteúdo de domínio.
 

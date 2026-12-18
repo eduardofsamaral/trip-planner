@@ -6,7 +6,7 @@ permalink: /metodo/atracoes/
 
 # Skill — Guia de Atrações por Cidade
 
-**Versão:** 2.9  
+**Versão:** 2.11  
 **Finalidade:** pesquisar, selecionar, classificar e documentar atrações culturais, históricas, arquitetônicas, naturais e de lazer de qualquer cidade, com informação prática verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma Skill de planejamento de viagens. Não pressupõe que exista uma viagem, roteiro ou reserva.
@@ -326,6 +326,10 @@ Descrever acessibilidade com precisão: acessibilidade do edifício não garante
 
 **Uso:** informe a cidade e, se desejar, o país, o recorte geográfico ou os interesses prioritários. A Skill pode ser utilizada sem qualquer planejamento de viagem associado.
 
+### Contrato fixo de subseções de atrações
+
+Os ExperienceCards usam um vocabulário estável e a mesma ordem sempre que as subseções forem pertinentes: **O que observar → Percurso e experiências → Acesso, ingressos e custo → Horário de funcionamento → Conforto e cuidados → Como encaixar no roteiro**. Cada bloco é opcional conforme a informação disponível, mas seu título não deve ser substituído por sinônimos ou variantes locais. “Como encaixar no roteiro” é a única subseção desta lista que recebe `InfoSection variant="highlight"`; as demais usam `default`. Indicadores, alertas e links de ação não são subseções e mantêm seus contratos próprios.
+
 ## 16. Ordem dos indicadores e links oficiais
 
 Na ficha visual da atração, ordenar os indicadores principais disponíveis nesta sequência: **Duração estimada → Funcionamento → Quando visitar → Ingresso/custo**. Omitir os indicadores sem dado confiável; não preencher lacunas com estimativas não identificadas. O esforço físico deve aparecer nas informações complementares e receber destaque contextual apenas quando representar restrição relevante.
@@ -379,6 +383,10 @@ O componente de domínio fornece rótulo, valor, nota e ícone contextual; o com
 ### Distinção entre Chip e Indicator — atualização 18/12/2026
 
 Chip não deve ser usado para apresentar explicações de atrações. Seu contrato admite somente ícone decorativo opcional e texto principal, sem nota ou segunda linha. Informações estruturadas de atrações — duração, funcionamento, período recomendado, ingresso/custo e cuidados — permanecem em Indicator ou nas seções de conteúdo apropriadas, com rótulo, valor, nota e ícone conforme o contrato próprio.
+
+**Histórico:** **2.11 — 18/12/2026:** prioriza acesso e horário antes de cuidados e integração ao roteiro, mantendo a ordem estável em todos os ExperienceCards.
+
+**Histórico:** **2.10 — 18/12/2026:** fixa títulos e ordem das subseções de ExperienceCard, sem exigir a exibição de blocos sem conteúdo.
 
 **Histórico:** **2.8 — 18/12/2026:** esclarece que Chip não comporta texto auxiliar e reforça o uso de Indicator para fatos estruturados.
 

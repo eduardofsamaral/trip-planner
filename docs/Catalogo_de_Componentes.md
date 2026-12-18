@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 2.1  
+**Versão:** 2.3  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -273,6 +273,10 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Responsividade/acessibilidade:** ordem de leitura preservada; usar semântica de lista quando os itens formarem uma coleção.
 - **Relações:** contém `HighlightCard`, `CardListItem`, `RestaurantCard` ou `StayCard`; nunca altera o contrato individual desses componentes.
 
+### Contrato transversal de nomenclatura de subseções
+
+`InfoSection` não define o vocabulário do conteúdo. Cada componente de domínio deve manter títulos e ordem estáveis entre todas as entidades de seu tipo. A referência operacional é a tabela “Nomenclatura e ordem de subseções por tipo de entidade” da Skill Editorial; as Skills de Gastronomia, Atrações e Hospedagem definem os detalhes semânticos. É permitido omitir uma subseção sem conteúdo útil, mas não substituí-la por sinônimo, fundir assuntos independentes ou mudar a ordem localmente. Alterações no contrato exigem atualização conjunta da Skill especializada, dos dados consumidores, dos testes e deste catálogo quando afetarem a apresentação.
+
 #### InfoSection — subseção informativa
 - **Natureza:** componente visual.
 - **Estado e referência:** implementado em `_includes/trip/info-section.html`, utilizado por `RestaurantCard`, `StayCard`, `HighlightCard` e `CardListItem` quando há subseções informativas reais.
@@ -356,6 +360,10 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - **Limites:** nunca ocultar conteúdo decisório em disclosure; não usar cor como único sinal.
 
 ### InfoSection — contrato de subseção informativa
+
+**Histórico:** **2.3 — 18/12/2026:** registra que a ordem das subseções segue prioridade decisória e contexto de uso, além da nomenclatura fixa por tipo de entidade.
+
+**Histórico:** **2.2 — 18/12/2026:** estabelece nomenclatura e ordem de subseções por tipo de entidade, separando contrato semântico de domínio do contrato visual de InfoSection.
 
 **Histórico:** **2.1 — 18/12/2026:** registra os usos aprovados de `highlight` para orientação de busca/localização e integração ao roteiro.
 
