@@ -60,7 +60,6 @@
               {% capture restaurant_detail_icon %}{% include trip/section-icon.html domain="restaurant" title=include.detail3_title %}{% endcapture %}
               {% include trip/info-section.html class="restaurant-card__detail" title_class="restaurant-card__detail-title" content_class="restaurant-card__detail-content" title=include.detail3_title title_tag=detail_title_tag icon=restaurant_detail_icon content=restaurant_section_content %}
             {% endif %}
-          </div>
           {% assign restaurant_contact_title = include.contact_title | default: include.where_title | default: "Endereço e contato" %}
           {% assign restaurant_contact_content = include.contact_content | default: include.where_content %}
           {% if restaurant_contact_content %}
@@ -68,6 +67,7 @@
             {% capture restaurant_contact_icon %}{% include trip/section-icon.html domain="restaurant" title=restaurant_contact_title %}{% endcapture %}
             {% include trip/info-section.html class="restaurant-card__contact" title_class="restaurant-card__section-title" content_class="restaurant-card__section-content" title=restaurant_contact_title title_tag=detail_title_tag icon=restaurant_contact_icon content=restaurant_contact_html layout=include.contact_layout %}
           {% endif %}
+          </div>
             {% if include.detail4_title and include.detail4_content %}
               {% capture restaurant_section_content %}{{ include.detail4_content | markdownify }}{% endcapture %}
               {% capture restaurant_detail_icon %}{% include trip/section-icon.html domain="restaurant" title=include.detail4_title %}{% endcapture %}
