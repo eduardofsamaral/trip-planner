@@ -12,6 +12,8 @@
   --ds-primitive-color-line: #e5e2d9;
   --ds-primitive-color-accent: #37685b;
   --ds-primitive-color-accent-strong: #244b42;
+  --ds-primitive-color-circuit: #51416a;
+  --ds-primitive-color-text-on-circuit: #fbf9ff;
   --ds-primitive-color-sand: #e9e1d1;
   --ds-primitive-color-map-optional-marker: #8a7651;
   --ds-primitive-color-soft: #f1f0e9;
@@ -87,6 +89,8 @@
   --ds-semantic-color-surface-accent-overlay-subtle: var(--ds-primitive-color-accent-overlay-subtle-surface);
   --ds-semantic-color-accent: var(--ds-primitive-color-accent);
   --ds-semantic-color-accent-strong: var(--ds-primitive-color-accent-strong);
+  --ds-semantic-color-circuit: var(--ds-primitive-color-circuit);
+  --ds-semantic-color-text-on-circuit: var(--ds-primitive-color-text-on-circuit);
 
   --ds-semantic-font-family-body: var(--ds-primitive-font-body);
   --ds-semantic-font-family-display: var(--ds-primitive-font-display);
@@ -2042,7 +2046,32 @@ img { border-radius: 12px; }
   .tabs__panel + .tabs__panel { break-before: page; }
 }
 
-/* Visit chapter header: identidade compartilhada com CityChapter, em escala secundária. */
+/* Cabeçalho de circuito itinerante: mesma escala de capítulo da cidade-base,
+   com identidade cromática exclusiva para distinguir o tipo de visita. */
+.trip-visit-chapter--circuit {
+  padding: clamp(var(--ds-semantic-space-lg), 3vw, var(--ds-semantic-space-xl));
+  color: var(--ds-semantic-color-text-on-circuit);
+  background: var(--ds-semantic-color-circuit);
+}
+.trip-visit-chapter--circuit .trip-visit-chapter__eyebrow,
+.trip-visit-chapter--circuit h3,
+.trip-visit-chapter--circuit .trip-visit-chapter__copy > p {
+  color: var(--ds-semantic-color-text-on-circuit);
+}
+.trip-visit-chapter--circuit h3 {
+  font-size: var(--ds-semantic-font-size-heading-chapter);
+  font-weight: var(--ds-semantic-font-weight-medium);
+}
+.trip-visit-chapter--circuit .trip-visit-chapter__badge {
+  border-color: rgba(251,249,255,.42);
+  color: var(--ds-semantic-color-text-on-circuit);
+  background: rgba(251,249,255,.12);
+}
+.trip-visit-chapter--circuit .trip-visit-chapter__route {
+  border-color: rgba(251,249,255,.35);
+  color: var(--ds-semantic-color-text-on-circuit);
+  background: rgba(251,249,255,.10);
+}
 .trip-visit-chapter {
   margin: calc(-1 * var(--ds-semantic-border-width)) calc(-1 * var(--ds-semantic-border-width)) 0;
   padding: var(--ds-semantic-space-lg);
@@ -2070,6 +2099,7 @@ img { border-radius: 12px; }
 @media (max-width: 600px) {
   .trip-visit-chapter { padding: var(--ds-semantic-space-md); }
   .trip-visit-chapter h3 { font-size: var(--ds-semantic-font-size-heading-card); }
+  .trip-visit-chapter--circuit h3 { font-size: var(--ds-semantic-font-size-heading-chapter); }
   .visit-card__stats { padding-right: var(--ds-semantic-space-md); padding-left: var(--ds-semantic-space-md); }
   .visit-card__summary { margin-right: var(--ds-semantic-space-md); margin-left: var(--ds-semantic-space-md); }
   .visit-card__transport { margin-right: var(--ds-semantic-space-md); margin-left: var(--ds-semantic-space-md); }
