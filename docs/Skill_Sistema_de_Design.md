@@ -432,3 +432,19 @@ O texto principal é obrigatório. O ícone, quando presente, usa `alt=""` e `ar
 O contrato visual deve manter alinhamento central, espaçamento interno consistente e quebra externa controlada pelo layout do grupo. Não usar `small`, margens tipográficas implícitas nem estilos de nota no Chip. Indicator permanece o componente de informação estruturada com rótulo, valor, nota e ícone contextual.
 
 **Histórico:** **1.7 — 18/12/2026:** simplifica Chip para ícone decorativo opcional e texto principal obrigatório, removendo texto auxiliar e suporte a segunda linha.
+
+### Alert e InfoSection — contratos visuais consolidados
+
+**Alert**
+- Usar `components/alert.html` para painéis de condição, restrição e risco.
+- A camada de domínio determina se a situação é neutra, warning ou critical e fornece título/conteúdo; Alert apenas apresenta esses dados.
+- Conteúdo decisório permanece visível fora de `details`. Não classificar trade-offs cotidianos como alerta por padrão.
+- Warning usa anúncio não intrusivo; critical usa semântica assertiva. Não usar cor como único indicador.
+
+**InfoSection**
+- Usar `trip/info-section.html` para subseções com título e conteúdo próprios.
+- Título e conteúdo são obrigatórios; tag aceita somente `p` ou headings `h2` a `h6`, com fallback seguro para `p`.
+- Layout aceita `stack` (padrão) ou `inline`; qualquer valor desconhecido retorna a `stack`.
+- Classe adicional serve somente à composição do domínio. O componente não decide conteúdo, ordem, quantidade, ícone ou hierarquia editorial.
+- Conteúdo HTML é slot confiável preparado pelo chamador; não passar texto não sanitizado de fontes externas.
+
