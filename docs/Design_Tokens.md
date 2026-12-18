@@ -274,7 +274,7 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 
 **Histórico:** **3.0 — 18/12/2026:** documenta a aplicação da variante a orientação de busca e integração ao roteiro, sem confundi-la com Alert.
 
-`InfoSection` oferece `variant="highlight"` para enfatizar orientações e contexto informativo sem classificar o conteúdo como alerta. Usos aprovados: “Onde encontrar” em FoodCard e “Como encaixar no roteiro” em ExperienceCard. Não aplicar automaticamente a preços, horários, contatos, fontes ou dados comparativos. A variante usa superfície suave, borda lateral de acento e título sem divisor inferior. A composição consome tokens semânticos de superfície, acento, espaçamento, tipografia e raio; não cria paleta nem tokens exclusivos. Usar `Alert` somente quando houver condição, risco ou restrição que demande atenção.
+`InfoSection` oferece `variant="highlight"` para enfatizar orientações e contexto informativo sem classificar o conteúdo como alerta. A variante altera superfície, borda e espaçamento, mas preserva a cor tipográfica compartilhada do título (`--ds-semantic-color-text-secondary`), igual à variante `default`. Usos aprovados: “Onde encontrar” em FoodCard e “Como encaixar no roteiro” em ExperienceCard. Não aplicar automaticamente a preços, horários, contatos, fontes ou dados comparativos. A variante usa superfície suave, borda lateral de acento e título sem divisor inferior. A composição consome tokens semânticos de superfície, acento, espaçamento, tipografia e raio; não cria paleta nem tokens exclusivos. Usar `Alert` somente quando houver condição, risco ou restrição que demande atenção.
 
 ## 10. Consumo nos componentes gerais
 
