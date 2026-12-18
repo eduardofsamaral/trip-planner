@@ -286,6 +286,11 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertIn('.info-section.info-section--highlight {', SCSS)
         self.assertIn('border-left: 3px solid var(--ds-semantic-color-accent)', SCSS)
         self.assertIn('.info-section--highlight .info-section__title', SCSS)
+        highlight_css = SCSS[SCSS.index("/* Variante highlight"):]
+        highlight_rule = re.search(r"\\.info-section--highlight\\s*\\{([^}]*)\\}", highlight_css, re.S)
+        self.assertIsNotNone(highlight_rule)
+        self.assertNotRegex(highlight_rule.group(1), r"margin-top\\s*:")
+        self.assertIn(".food-card--dish .info-section.info-section--highlight { margin-top:", SCSS)
 
     def test_info_section_supports_stack_and_inline_content_layouts(self):
         info = (ROOT / "_includes" / "trip" / "info-section.html").read_text(encoding="utf-8")
