@@ -182,12 +182,6 @@ A organização padrão é **contextualizada por cidade-base ou circuito**, com 
 A Skill de Gastronomia governa pesquisa, campos, evidência e componentes; este contrato governa apenas a associação editorial e a não duplicação.
 
 
-
-- FoodCard representa prato/bebida e usa o contrato de subseções da Skill de Gastronomia.
-- RestaurantCard representa estabelecimento e mantém oferta/menu, preços, funcionamento, endereço/contato, pagamento e fontes.
-- Gastronomia tem hierarquia visual secundária em relação às atrações; não omitir pratos, alergênicos, fontes ou condições para reduzir o volume da página.
-- Pratos e estabelecimentos pesquisados devem receber FoodCard, RestaurantCard ou CardListItem conforme a natureza e a maturidade da informação. Não manter listas genéricas em prosa quando já houver opções concretas suficientemente verificadas.
-
 ### 4.4 Hospedagem
 
 - Distinguir cidade/região recomendada, critérios de seleção e propriedades candidatas.
