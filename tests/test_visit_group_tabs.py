@@ -251,6 +251,21 @@ class VisitGroupTabsTests(unittest.TestCase):
             self.assertRegex(caption, r"CC BY(?:-SA)?|CC0|Public domain")
             self.assertRegex(caption, r"""href=["']https://commons\.wikimedia\.org/wiki/File/""")
 
+
+    def test_every_experience_card_has_estimated_duration_and_required_sections(self):
+        cards = re.findall(r"{% include trip/experience-card\.html([\s\S]*?)%}", self.trip)
+        self.assertEqual(len(cards), 17)
+        for card in cards:
+            self.assertRegex(card, r'stat\d+_label="Duração estimada"')
+            self.assertRegex(card, r'stat\d+_value="[^"]+"')
+            for section in ("Acesso, ingressos e custo", "Conforto e cuidados", "Como encaixar no roteiro"):
+                self.assertIn(section, card)
+
+    def test_circuit_transport_durations_match_five_day_stages(self):
+        self.assertIn("Dia 4, cerca de 4–5 h até Midelt", self.trip)
+        self.assertIn("Dia 5, cerca de 3–4 h até Fez", self.trip)
+        self.assertNotIn("Dia 4, cerca de 7–8 h de estrada efetiva até Fez", self.trip)
+
     def test_food_sections_do_not_claim_unverified_local_offers(self):
         self.assertIn('title="Tajine"', self.trip)
         self.assertIn("O que procurar na medina", self.trip)
