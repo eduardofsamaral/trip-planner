@@ -840,7 +840,7 @@ complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em M
 Diretórios divergem entre 07h–01h e 09h–00h; o site oficial consultado não confirma horário. Confirmar antes da visita. <a href='https://restaurantguru.com/Abou-Tarek-Cairo'>Restaurant Guru</a>.
 {% endcapture %}
 {% capture aboutarek_prices %}
-Não há base comparável suficiente para classificar a faixa do restaurante. Os valores EGP 55–110 referem-se a tamanhos de koshari listados por terceiro, não à faixa geral. <a href='https://holiplo.com/pt/cairo/p/abou-tarek'>Holiplo</a>.
+Não há base comparável suficiente para classificar a faixa do restaurante. Como referência secundária, um agregador consultado em 07/12/2026 lista quatro tamanhos de koshari por EGP 55–110; valores não oficiais, sujeitos a mudança, e não equivalentes à faixa geral do estabelecimento. <a href='https://menuwy.com/en/eg/cairo/koshary-abou-tarek'>Menuwy — preços listados</a>.
 {% endcapture %}
 {% capture aboutarek_payment %}
 Cartão aparece em uma listagem, mas não foi confirmado pelo restaurante. Confirmar diretamente antes da visita.
@@ -863,7 +863,7 @@ Cartão aparece em uma listagem, mas não foi confirmado pelo restaurante. Confi
   fact2_value="Downtown Cairo · próximo à Champollion St."
   official_url="https://www.koshary-aboutarek.com/en/branches"
   detail1_title="Oferta e menu"
-  detail1_content="O site oficial apresenta a marca como especializada em koshari e identifica a filial Shamblion/West El Balad. Não foi localizado menu oficial com preços. Como referência secundária, um agregador consultado em 07/12/2026 lista quatro tamanhos por EGP 55–110; valores não oficiais, sujeitos a mudança. <a href='https://menuwy.com/en/eg/cairo/koshary-abou-tarek'>Menuwy — preços listados</a>."
+  detail1_content="O site oficial apresenta a marca como especializada em koshari e identifica a filial Shamblion/West El Balad. Não foi localizado menu oficial com preços."
   detail2_title="Funcionamento"
   detail2_content=aboutarek_hours
   detail3_title="Preços"
