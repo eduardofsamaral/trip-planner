@@ -2073,3 +2073,8 @@ img { border-radius: 12px; }
 /* Visible keyboard focus for horizontally scrollable table regions. */
 .ticket-reference__table-wrap:focus-visible,
 .table-scroll:focus-visible { outline: var(--ds-semantic-focus-width) solid var(--ds-semantic-color-accent-strong); outline-offset: var(--ds-semantic-focus-offset); }
+
+/* Acessibilidade: sobrescreve cinzas de baixo contraste herdados do tema Minima. */
+blockquote, .site-footer, .site-footer p, .site-footer li, .site-footer .p-name {
+  color: var(--ds-semantic-color-text-secondary);
+}
