@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 1.2  
+**Versão:** 1.4  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -77,6 +77,8 @@ Esses padrões são critérios de decisão, não uma ordem para transformar todo
 - Não converter narrativa útil em cards só para aumentar a variedade visual. Alternar formatos de acordo com a função, mantendo hierarquia e ritmo.
 - Cada bloco visual deve responder a uma pergunta ou tarefa clara; remover molduras decorativas que não organizem informação.
 - Informações decisórias, custos, duração, alternativas, restrições e pendências devem ser localizáveis sem leitura integral de longos parágrafos.
+- O resumo de decisão sazonal deve ser visual e curto: comparar somente as duas janelas principais, com vantagens, desvantagens e recomendação explícita. Não publicar um inventário textual extenso de critérios repetidos.
+- A leitura inicial deve comunicar a proposta da viagem em poucos minutos. Como teste editorial, um leitor deve conseguir identificar destino, sequência, duração, experiências prioritárias, melhor janela e principais ressalvas sem percorrer todo o documento.
 - Verificar a página renderizada em desktop e mobile; uma estrutura visualmente variada no Markdown não garante uma publicação legível.
 
 **Entregável de pré-migração:** inventário semântico + mapa conteúdo → apresentação + lista de ambiguidades que exigem decisão. A migração só começa depois da revisão desse plano. Se a migração for feita em PR, anexar o mapa ao corpo da PR ou mantê-lo em artefato interno versionado; nunca publicá-lo como conteúdo turístico.
@@ -85,15 +87,9 @@ Esses padrões são critérios de decisão, não uma ordem para transformar todo
 
 A página organiza o percurso por **agrupamentos de visita**. Cidade-base e circuito itinerante são tipos diferentes de agrupamento, mas compartilham o mesmo nível de navegação e a mesma experiência de tabs quando houver dois ou mais agrupamentos principais.
 
-A estrutura geral da página permanece:
+A arquitetura é **global e compartilhada** por todos os roteiros. A página deve apresentar, nesta progressão funcional, a identidade e síntese da viagem; a decisão sazonal; o mapa e a rota; os agrupamentos de visita; a execução (calendário, transportes e orçamento, quando disponíveis); e a preparação prática. Essa progressão não obriga a criar uma seção para cada assunto nem a reproduzir uma lista fixa de títulos. Seções são incluídas quando há conteúdo relevante, útil e suficientemente pesquisado; se não houver, são omitidas sem criar espaços vazios ou texto de preenchimento.
 
-1. **Identidade e visão geral** — título, resumo, estado, galeria, indicadores e decisão.
-2. **Decidir se vale a pena** — atratividade, sazonalidade, viabilidade, duração e limitações.
-3. **Formato, noites e orçamento** — rota-base, sequência geográfica, bases, circuitos, distribuição de noites e estimativa consolidada.
-4. **Roteiro por agrupamento de visita** — tabs de primeiro nível para as cidades-base e circuitos itinerantes que compõem a rota-base.
-5. **Planejamento transversal** — informações compartilhadas por vários agrupamentos ou pelo percurso inteiro.
-6. **Planejamento da viagem** — calendário diário, mapas, transportes entre agrupamentos e orçamento detalhado.
-7. **Preparação e informações práticas** — documentos, segurança, saúde, acessibilidade, contatos, fontes, pendências e histórico.
+A estrutura deve permitir compreender a proposta, a rota, as principais experiências, as limitações e a ordem de grandeza dos custos por leitura rápida. O roteiro é uma sugestão de viagem, não um relatório de pesquisa: texto longo, repetitivo ou metodológico deve ser sintetizado, convertido em apresentação visual adequada ou mantido fora da publicação. Se for necessário ler dezenas de parágrafos para entender a viagem, a apresentação não está aprovada.
 
 ### 3.1 Agrupamentos de visita e navegação por tabs
 
@@ -141,7 +137,7 @@ Manter fora dos painéis locais o que se aplica ao percurso inteiro ou a mais de
 - vistos, documentos, seguro, saúde, segurança geral e preparação;
 - contatos de emergência gerais e fontes transversais.
 
-Uma comparação de transporte que pertença a um bate-volta ou a uma etapa específica do circuito deve permanecer junto dessa unidade, e não ser deslocada para a seção transversal.
+Uma comparação de transporte que pertença a um bate-volta ou a uma etapa específica do circuito deve permanecer junto dessa unidade, e não ser deslocada para a seção transversal. Bate-voltas não constituem seção transversal: cada bate-volta ou excursão é apresentado dentro da cidade-base ou do circuito que o origina.
 
 ### 3.4 Preservação e exceções
 
@@ -171,9 +167,20 @@ Uma comparação de transporte que pertença a um bate-volta ou a uma etapa espe
 
 ### 4.3 Gastronomia e restaurantes
 
-- FoodCard representa prato/bebida e usa o contrato de subseções da Skill de Gastronomia.
-- RestaurantCard representa estabelecimento e mantém oferta/menu, preços, funcionamento, endereço/contato, pagamento e fontes.
-- Gastronomia tem hierarquia visual secundária em relação às atrações; não omitir pratos, alergênicos, fontes ou condições para reduzir o volume da página.
+A organização padrão é **contextualizada por cidade-base ou circuito**, com camada transversal excepcional — não uma seção gastronômica obrigatória em todos os roteiros.
+
+- **Pratos e bebidas (FoodCard):** ficam no painel do agrupamento em que o viajante pode procurá-los/experimentá-los. Classificar corretamente a relação com o destino (especialidade da cidade, regional, culinária nacional ou popular na cidade); não atribuir origem local sem evidência.
+- **Restaurantes e mercados (RestaurantCard):** ficam exclusivamente no agrupamento geográfico onde estão localizados. A ficha documenta o estabelecimento e sua oferta; não deve ser duplicada em outros painéis.
+- **Experiências gastronômicas:** ficam junto à atração, etapa ou circuito que as origina. Uma experiência regional que atravesse várias bases pode ser sintetizada em bloco transversal, desde que tenha utilidade própria e não replique fichas locais.
+- **Conteúdo transversal:** usar somente para panorama cultural ou experiência compartilhada por várias etapas, quando isso acrescentar contexto. Não criar catálogo nacional paralelo nem seção vazia para cumprir estrutura.
+- **Repetição de pratos:** manter uma ficha principal. Em outra cidade, usar referência curta; criar ficha local distinta apenas quando houver variação regional/local relevante, oferta pesquisada ou experiência diferente sustentada por fontes.
+- **Relação prato–restaurante:** FoodCard explica preparação, contexto, ingredientes e alergênicos; RestaurantCard registra endereço, menu, preço, funcionamento, pagamento e evidência. Referenciar o estabelecimento no FoodCard quando houver evidência específica, sem copiar sua ficha.
+- **Maturidade da evidência:** distinguir menu confirmado, oferta indicada não confirmada, especialista na culinária com prato não confirmado e não encontrado. Não converter popularidade ou reputação do restaurante em confirmação de oferta.
+- **Ausência de dados:** não criar card vazio nem lista genérica para preencher seção. Uma indicação curta de pratos a procurar pode permanecer em texto se ainda não houver base suficiente para FoodCard; declarar a lacuna.
+- **Ordem editorial:** gastronomia permanece subordinada às atrações e excursões, sem perder alertas de alergênicos, restrições, fontes ou condições decisórias.
+
+A Skill de Gastronomia governa pesquisa, campos, evidência e componentes; este contrato governa apenas a associação editorial e a não duplicação.
+
 
 ### 4.4 Hospedagem
 
@@ -197,6 +204,10 @@ Uma comparação de transporte que pertença a um bate-volta ou a uma etapa espe
 - A galeria deve representar a diversidade do itinerário, com assuntos distintos e legendas fiéis ao que aparece na fotografia. Validar a correspondência imagem–destino, a autoria, a origem e a licença antes da publicação.
 - Representar a rota-base separadamente de opções e extensões. Não incluir destinos opcionais como se fossem parte do percurso confirmado.
 - Um mapa pode agrupar cidades próximas; rotas complexas podem exigir mapas por região ou etapa.
+
+## 4.7 Resumo de decisão sazonal
+
+Quando houver duas janelas relevantes para visitação, apresentar um comparativo visual compacto, preferencialmente lado a lado, com apenas: janela/período, vantagens principais, desvantagens principais e recomendação. A recomendação deve indicar qual janela é preferível e em que condição a alternativa faria sentido. Não repetir a análise climática, o orçamento completo ou a lista de atrações nessa ficha; detalhes e fontes permanecem nas seções próprias. Não há obrigação de produzir comparativo quando os dados forem insuficientes ou a segunda janela não for uma alternativa real.
 
 ## 5. Front matter e indicadores
 
@@ -254,4 +265,4 @@ O fluxo aprovado para esta rodada é:
 4. Após aprovação do piloto, migrar os roteiros complexos (China, Japão e Coreia) e depois os demais em ondas por maturidade.
 5. Manter roteiros apenas desejados ou em avaliação em formato proporcional ao estágio; não fabricar conteúdo para fazê-los parecer completos.
 
-**Registro de versão:** 1.4 — explicita relevância contextual obrigatória para imagens, além da galeria de abertura, do mapa integrado e da separação entre conteúdo público e auditorias editoriais internas.
+**Registro de versão:** 1.4 — consolida a arquitetura global flexível, leitura rápida, decisão sazonal compacta, associação geográfica dos bate-voltas, atribuição junto às imagens e gastronomia contextualizada por agrupamento, com camada transversal excepcional.

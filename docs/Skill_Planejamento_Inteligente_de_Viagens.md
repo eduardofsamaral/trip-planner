@@ -6,7 +6,7 @@ permalink: /metodo/planejamento/
 
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.51  
+**Versão:** 1.53  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -139,9 +139,11 @@ Classificar como:
 Estas são as únicas definições de classificação; checklists e tabelas devem remeter a elas, sem criar limites alternativos.
 - **Excluir ou deixar opcional:** custo de tempo/esforço não compensa ou prioridade baixa.
 
-**Seção obrigatória no documento individual:** apresentar uma seção própria intitulada **“Bate-voltas por cidade-base”** imediatamente após **“Cidades-base e noites”**, sem intercalar outras seções. As duas tabelas devem ser lidas em conjunto: a primeira mostra onde dormir e por quanto tempo; a segunda mostra o que visitar a partir de cada base sem trocar de hospedagem.
+**Apresentação no roteiro:** incluir os bate-voltas e excursões dentro do painel da cidade-base ou circuito de origem, junto às atrações e à logística pertinente. Não criar seção transversal ou tabela obrigatória independente. A ficha deve apresentar, de forma compacta, destino, motivo da visita, duração porta a porta, modalidade recomendada e principais condições; ampliar a comparação somente quando houver alternativas reais.
 
-A tabela de bate-voltas deve conter, no mínimo:
+Quando a rota não tiver bate-voltas relevantes, omitir esse conteúdo sem criar seção vazia. A classificação operacional continua sendo obrigatória durante o planejamento, mesmo quando não precisa aparecer como tabela publicada.
+
+A ficha ou lista local deve conter, conforme a informação disponível:
 - **Cidade-base:** de onde começa e termina o deslocamento.
 - **Destino / bate-volta:** cidade, vila, ilha ou atração fora da base.
 - **Foco:** por que vale a visita (história, patrimônio, natureza, cultura, gastronomia etc.).
@@ -448,7 +450,7 @@ Antes de considerar uma atualização concluída, verificar:
 - [ ] Cidades-base e bate-voltas avaliados por tempo porta a porta.
 - [ ] Nenhum bate-volta excede 3 horas estimadas por sentido; destinos acima desse limite foram avaliados como pernoite/parada de passagem.
 - [ ] Pernoites sugeridos para destinos interessantes acima de 3 horas foram testados contra a rota contínua, com desvios, retornos e tempo incremental explicitados; desvios desproporcionais não foram incluídos automaticamente.
-- [ ] Seção “Bate-voltas por cidade-base” imediatamente após “Cidades-base e noites”, com base, destino, foco, tempo por sentido e avaliação.
+- [ ] Bate-voltas e excursões aparecem dentro da cidade-base ou circuito de origem; não há seção transversal independente.
 - [ ] Bate-voltas distinguidos de paradas de passagem, passeios locais e destinos com pernoite; conflitos por dias livres explicitados no calendário.
 - [ ] Horários, tarifas e regras críticas acompanhados de fontes e data.
 - [ ] Estimativas não apresentadas como reservas ou cotações confirmadas.
@@ -463,92 +465,53 @@ Ao concluir, informar exatamente quais arquivos foram alterados, o que mudou, o 
 
 ---
 
-## 5. Ordem obrigatória e estrutura dos documentos individuais
+## 5. Arquitetura global e estrutura dos documentos individuais
 
-**Todos os documentos individuais de viagem, independentemente do estado ou nível de desenvolvimento, devem seguir a mesma sequência principal.** A estrutura segue uma lógica de decisão antes de execução: primeiro avaliar se a viagem vale a pena, quando fazê-la e se é viável; depois definir seu formato; por fim, transformar a escolha em um plano executável e preparar a viagem.
+A estrutura editorial é global e está definida na [Skill de Apresentação Editorial](./Skill_Apresentacao_Editorial_de_Roteiros.md) e no [Contrato Editorial dos Roteiros](./Contrato_Editorial_Roteiros.md). Esta Skill define o conteúdo de planejamento e as decisões necessárias; não cria uma arquitetura visual ou uma sequência rígida de seções paralela à Skill Editorial.
 
-Usar a ordem abaixo. Omitir uma seção somente quando ela for realmente inaplicável ao destino, sem deslocar as demais seções para uma ordem diferente. Não criar conteúdo fictício para preencher lacunas: registrar “a pesquisar” ou “a confirmar” dentro da seção correspondente. Se o documento ainda estiver incompleto, manter os títulos na ordem-padrão e identificar as lacunas.
+### Princípios obrigatórios
 
-### Bloco A — Decidir se vale a pena
+- Todos os roteiros seguem a mesma arquitetura global, hierarquia de títulos, componentes compartilhados e padrões de leitura. Exceções só são aceitas quando resolvem uma necessidade específica do destino e podem ser justificadas como melhoria reutilizável.
+- As seções não são uma lista obrigatória. Incluir somente o que for relevante, pesquisado e útil ao viajante; omitir blocos sem conteúdo suficiente. Não publicar títulos vazios, metodologias genéricas ou listas extensas de pendências.
+- O roteiro deve ser compreendido rapidamente. A abertura deve comunicar destino, proposta, rota, duração, experiências prioritárias, janela recomendada e principais limitações sem exigir leitura integral. Texto longo, repetitivo ou cansativo deve ser resumido e apresentado em formato visual adequado, sem perda de fatos, ressalvas ou condições relevantes.
+- O resumo de decisão sazonal deve comparar visualmente apenas as duas janelas principais: vantagens, desvantagens e qual é recomendada. Não usar uma lista interminável de critérios. Detalhes de clima, eventos, preços e fontes ficam nas respectivas seções e são referenciados apenas quando necessário.
+- Atrações, gastronomia, hospedagem, bate-voltas e transporte pertencem ao agrupamento geográfico correto. Atrações locais devem ser apresentadas na cidade onde estão; bate-voltas e excursões ficam na cidade-base ou circuito de origem. Não criar uma seção transversal de bate-voltas.
+- Rota, sequência geográfica e cidades-base não devem ser descritas repetidamente em prosa se já estiverem claras no mapa, na sequência visual e nos indicadores. Texto adicional deve explicar somente o que o visual não comunica.
+- Critérios gerais de hospedagem pertencem à Skill de Hospedagem. O roteiro registra aplicação local, opções pesquisadas, custos e pendências, sem reproduzir metodologia genérica.
+- Créditos e licenças de imagens devem acompanhar cada imagem. Não criar seção final de créditos duplicada.
+- Gastronomia pesquisada não deve ficar como prosa genérica: usar FoodCard para pratos/bebidas, RestaurantCard para estabelecimentos e CardListItem para opções/itens locais que tenham informação suficiente. Não inventar fichas quando a pesquisa não sustentar os campos.
 
-1. **Resumo executivo e ficha de decisão** — objetivo e identidade da viagem; estado do planejamento; viajantes e premissas; experiências que justificam o destino; janela principal e alternativas; duração porta a porta; faixa de orçamento resumido; viabilidade atual; riscos, limitações e decisões pendentes. Distinguir claramente recomendação, hipótese, informação confirmada e decisão aprovada.
-2. **Atratividade e experiências prioritárias** — razões para visitar; experiências distintivas; atrações e regiões que mais justificam a viagem; relevância e prioridade; aspectos que podem não corresponder às expectativas. Não substituir o catálogo detalhado de atrações.
-3. **Época recomendada e comparativo sazonal** — melhor janela para as experiências prioritárias, períodos alternativos e períodos a evitar; clima, lotação, funcionamento, acessibilidade sazonal e impactos nos custos. Aplicar a regra de elegibilidade de 7/9 pontos não sazonais para a comparação sazonal completa; abaixo dela, registrar alertas indispensáveis e lacunas, sem conclusão sazonal definitiva.
-4. **Viabilidade, rota e duração** — origem e retorno configurados na seção 9.2; países/cidades de entrada e saída; agrupamento geográfico; duração porta a porta; conexões, fronteiras, restrições operacionais e cumprimento do limite máximo; conclusão explícita de viabilidade (viável, viável com ressalvas, pendente de validação ou inviável nas condições atuais), sempre justificada.
-5. **Orçamento resumido e custo-benefício** — faixa total estimada para o número de viajantes configurado, por pessoa e total do grupo quando útil; grandes categorias de custo; custo-benefício e fatores de maior impacto; confiança da estimativa; diferenças entre janelas sazonais quando aplicável. É um resumo derivado do orçamento detalhado, não uma segunda estimativa independente nem uma cotação confirmada.
+### Decisão sazonal — conteúdo mínimo
 
-### Bloco B — Definir o formato da viagem
+Quando duas janelas de visitação forem realmente comparáveis, apresentar:
+1. janela principal e janela alternativa, com meses de referência;
+2. vantagens concretas de cada uma;
+3. desvantagens/limitações de cada uma;
+4. recomendação explícita e condição em que a alternativa seria preferível.
 
-6. **Rota detalhada e sequência geográfica** — percurso recomendado, cidades de entrada/saída, ordem das regiões e alternativas de configuração.
-7. **Cidades-base, noites e hospedagem por região** — sequência das bases, distribuição de noites e, para cada cidade-base, um bloco completo nesta ordem:
-   - **Perfil da base e logística:** função da cidade no roteiro, duração da estadia, horários de chegada/saída, polos de visita, deslocamentos principais e razão para manter uma única hospedagem.
-   - **Bairros e regiões:** região recomendada primeiro, alternativas viáveis e áreas descartadas ou secundárias; comparar adequação ao roteiro, conveniência cotidiana, caminhabilidade, acesso a alimentação/comércio/farmácia/transporte, retorno à noite e compromissos logísticos.
-   - **Propriedades candidatas:** shortlist enxuta de estabelecimentos localizados nas regiões consideradas adequadas, com faixa/preço observado, requisitos eliminatórios, vantagens, limitações e estado da disponibilidade. Não comparar hotéis isoladamente do bairro em que estão.
-   - **Separação entre território e preço:** não descartar nem omitir um bairro pertinente apenas porque as propriedades encontradas estão acima do teto. Explicar a adequação territorial separadamente; classificar hotéis acima do limite como referências, não como opções elegíveis, e procurar alternativas na mesma região antes de sugerir mudança de bairro.
-   - **Síntese da cidade-base:** recomendação territorial provisória, condições que poderiam alterar a escolha e pendências de validação.
-   - **Comparação final e estratégia de hospedagem:** após os blocos de todas as cidades, consolidar orçamento por base e total, distribuição das noites, requisitos eliminatórios, consistência entre regiões e propriedades e pendências. Não repetir fichas de bairros ou hotéis; remeter aos blocos de cada cidade.
-   
-   Usar a sequência editorial **cidade-base → bairros/regiões → propriedades candidatas** em cada bloco. A seção 7.1 apresenta a visão geral das bases e noites; as subseções seguintes seguem a ordem geográfica da rota; a última subseção consolida a comparação global. Critérios gerais e metodologia detalhada pertencem à Skill de Hospedagem; o roteiro registra apenas a aplicação específica, a shortlist pertinente e as decisões/pendências.
-8. **Bate-voltas por cidade-base** — imediatamente após cidades-base/noites, sem intercalar outra seção.
-9. **Atrações por cidade ou região** — seleção resumida das atrações prioritárias, organizada por cidade/base e região; não reproduzir o catálogo completo da Skill complementar.
-10. **Gastronomia e culinária local** — seção independente para pratos, bebidas e especialidades, com conteúdo e critérios próprios e indicação de onde encontrar quando houver evidência.
-11. **Atrações por modalidade de acesso e excursões específicas** — classificação A–E, acesso autônomo, serviço/excursão, tempo útil, custos, sazonalidade/restrições e pendências.
+A apresentação deve ser visual, compacta e escaneável. O comparativo completo de custos e evidências, quando aplicável, permanece no orçamento detalhado; a ficha inicial não replica esse material. Se a segunda janela não for defensável, não fabricar uma comparação.
 
-### Bloco C — Transformar em roteiro executável
+### Estrutura funcional sugerida
 
-12. **Roteiro diário de referência** — sequência dia a dia, noites, deslocamentos, margens e alternativas.
-13. **Mapas** — mapas por grupo/base e mapas locais quando ajudarem a compreender a rota, a proximidade entre atrações ou a logística.
-14. **Transportes e comparação obrigatória de modais** — incluir uma matriz comparativa por trecho relevante, com origem/destino idênticos e avaliação porta a porta; confrontar transporte público regular com alternativas terrestres/aquáticas ou aéreas plausíveis, além de transfer, motorista e excursão quando pertinentes. Registrar frequência, custo total, conforto/esforço, bagagem, conexões, confiabilidade, terminais, impacto no calendário, recomendação e pendências. Justificar expressamente quando houver apenas um modal viável. Aplicar os critérios da Etapa 5 e não repetir a mesma comparação em várias seções.
-15. **Orçamento detalhado e premissas** — custos por categoria, atrações, hospedagem, transportes, contingência, total, cenários comparáveis e nível de confiança.
+A página pode conter, conforme o estágio e as necessidades da viagem:
+- abertura, resumo e indicadores;
+- comparativo sazonal compacto, quando aplicável;
+- mapa e sequência geográfica;
+- painéis de cidade-base e circuito itinerante;
+- atrações, gastronomia, hospedagem e excursões dentro do agrupamento correto;
+- calendário, transportes e orçamento;
+- preparação prática, contatos, fontes e pendências essenciais.
 
-### Bloco D — Preparar e controlar
+A ordem e os títulos específicos seguem a Skill Editorial. A ausência de uma seção não é falha quando o assunto não se aplica ou ainda não tem conteúdo suficiente.
 
-16. **Documentos, vistos e regras de entrada** — passaporte, vistos, trânsito, alfândega e requisitos específicos.
-17. **Visitabilidade para estrangeiros; segurança, saúde, cultura, contatos e contingências** — avaliação obrigatória por país e cidade, autonomia, barreiras práticas, abordagens comerciais, golpes, assédio, normas culturais, alertas oficiais, assistência, seguro, emergências e contatos.
-18. **Fontes consultadas e itens a reconfirmar** — fontes agrupadas por assunto, data de consulta e pendências de validação.
-19. **Pendências, alternativas e decisões** — separar claramente decisões aprovadas, sugestões, hipóteses e questões em aberto.
-20. **Histórico de alterações e link de retorno ao Atlas mestre** — registrar data, escopo, arquivos relacionados e manter o link relativo vigente.
+### Regras de reconciliação antes do orçamento
 
-### Regras de aplicação da ordem
-
-- A ordem principal é obrigatória para **todos** os roteiros do projeto, inclusive os ainda em pesquisa ou em desenvolvimento; “avançado” não é condição para padronização.
-- Os quatro blocos devem permanecer visualmente identificados no documento. Os títulos podem ser adaptados ao destino, mas sua função e posição devem continuar reconhecíveis.
-- O resumo executivo deve permitir uma primeira decisão sem exigir a leitura integral do roteiro. Apresentar apenas conclusões sustentadas pelo nível atual da pesquisa; lacunas devem aparecer como pendências, não como fatos.
-- A ficha de decisão não aprova a viagem, a época ou uma reserva. Preservar o estado do planejamento e as decisões expressas pelo usuário.
-- A viabilidade deve considerar origem e retorno, limite de duração, ritmo, transporte, vistos, visitabilidade prática para estrangeiros em cada país/cidade, segurança, sazonalidade e orçamento. Não classificar como viável sem verificar os fatores críticos conhecidos.
-- A seção de visitabilidade para estrangeiros é obrigatória em todos os roteiros e deve apresentar contexto nacional e avaliação específica de cada cidade relevante. Não substituir essa análise por uma frase genérica como “destino turístico” ou “seguro para turistas”; usar as categorias qualitativas definidas na Etapa 4 e explicar as condições que sustentam cada uma.
-- A avaliação de visitabilidade não é uma pontuação de segurança, não presume que todos os estrangeiros tenham a mesma experiência e não autoriza excluir ou incluir destinos automaticamente. Deve indicar o grau de autonomia, quando apoio organizado faz diferença e quais cuidados concretos alteram a experiência.
-- O orçamento resumido deve ser derivado da seção detalhada, com o mesmo número de viajantes, moeda, data-base e premissas. Se ainda não houver dados suficientes, apresentar faixa preliminar ou “a pesquisar”, sem falsa precisão.
-- A seção de cidades-base deve concentrar a distribuição de noites e as informações de hospedagem por base. Evitar duplicar critérios de hospedagem em seção distante; detalhes extensos podem ser subseções dessa mesma seção.
-- “Bate-voltas por cidade-base” deve vir imediatamente após “Cidades-base, noites e hospedagem por região”.
-- “Atrações por cidade ou região” deve vir imediatamente após “Bate-voltas por cidade-base” e antes da gastronomia; a galeria de abertura integra a apresentação da viagem e não cria uma seção independente.
-- “Gastronomia e culinária local” deve ser uma seção principal independente, imediatamente após atrações por cidade/região. Não misturar pratos com fichas de atrações nem reduzir gastronomia a uma lista incidental.
-- “Atrações por modalidade de acesso e excursões específicas” passa a ser a seção 11, após a gastronomia; manter nela somente logística de acesso, modalidades, excursões e restrições operacionais.
-- A seção de atrações deve apresentar síntese curta por cidade/base relevante, como referência 3–5 atrações, sem preencher cotas artificialmente. Registrar nome, motivo da escolha, região/localização e nota prática; quando a sazonalidade afetar a experiência, indicar melhor época e período a evitar.
-- A seção gastronômica deve apresentar, como referência, 2–4 pratos, bebidas ou especialidades por cidade, ajustando à oferta e ao tempo disponível. Registrar nome local, breve descrição, contexto/ingredientes essenciais, momento habitual de consumo e, quando possível, um ou dois locais onde encontrar.
-- A seção de cidades-base deve sintetizar a estratégia de hospedagem: bairro/região recomendado, justificativa logística, alternativas consideradas e, quando pesquisado, shortlist enxuta de propriedades. A pesquisa detalhada pertence à Skill de Hospedagem; não apresentar disponibilidade ou preço como confirmado sem consulta específica às datas.
-- A forma de publicação dessas seções é definida pela Skill Editorial e pelos princípios transversais do Padrão Visual Compartilhado. Esta Skill não prescreve fichas, imagens ou componentes.
-- Não repetir fichas completas de atrações, ingredientes, história culinária, alergênicos, horários, preços detalhados ou listas extensas de restaurantes. Incluir alertas essenciais e remeter aos guias independentes.
-- Para restaurantes, só afirmar que oferecem um prato específico quando houver evidência atual do menu. Se não houver confirmação, identificar como sugestão de estabelecimento/culinária, não como oferta confirmada.
-- Quando o preço for útil e estiver disponível, apresentar apenas uma referência na moeda local e indicar se confirmado ou estimado; caso não haja dado confiável, escrever “não encontrado”.
-- Incluir meios de pagamento somente quando houver confirmação específica do estabelecimento/atração; se não houver informação, indicar “não encontrado” ou “não confirmado”, sem inferir pela prática geral do país.
-- Usar as Skills complementares para pesquisa aprofundada quando necessário e registrar links/fontes essenciais no roteiro. A síntese não substitui a seção geral de fontes nem deve tornar o documento excessivamente longo.
-- A apresentação e a localização das imagens são definidas pela Skill Editorial e pelo Padrão Visual Compartilhado; os mapas permanecem como conteúdo de planejamento na seção própria.
-- Os títulos e a ordem das subseções dos cards devem seguir o contrato fixo do respectivo tipo de entidade, definido nas Skills especializadas e consolidado na Skill Editorial. Não criar sinônimos nem combinar assuntos independentes; omitir apenas blocos sem informação útil.
-- Fontes devem ficar agrupadas em uma seção própria, não dispersas como substituto da bibliografia final. Manter referências contextuais junto às tabelas quando forem necessárias para interpretar preços ou regras, além da lista de fontes.
-- O histórico é sempre a última seção principal. O link para o Atlas pode aparecer também no início para navegação, mas deve permanecer registrado no encerramento da estrutura.
-- Ao padronizar um documento existente, reorganizar blocos completos sem apagar informações, alterar decisões, recalcular valores ou converter sugestões em aprovações. Se uma reorganização exigir mudança substantiva, registrar e solicitar confirmação antes de fazê-la.
-
-### Estrutura de conteúdo e publicação
-
-A sequência dos quatro blocos e das seções numeradas define a **organização da informação na fonte de planejamento**. Ela ajuda a localizar decisões, dados operacionais e pendências, mas não determina a hierarquia, a ordem visual ou a navegação da página publicada.
-
-- Manter os conteúdos e suas responsabilidades nos blocos definidos nesta seção, sem exigir que a página web reproduza literalmente a sequência do Markdown.
-- A camada editorial pode reorganizar, agrupar, resumir visualmente e apresentar os conteúdos por componentes, desde que preserve os fatos, as decisões, as ressalvas, as fontes e as distinções entre confirmado, estimado, sugerido e pendente.
-- A criação de títulos editoriais, abertura, galeria, indicadores, navegação, sumário, âncoras, índices locais e demais elementos de interface pertence à **Skill de Apresentação Editorial de Roteiros**.
-- Metadados de publicação e campos do front matter são definidos e mantidos conforme o contrato da Skill Editorial; não criar instruções paralelas nesta Skill nem tratar metadados editoriais como segunda fonte de verdade para fatos do planejamento.
-- Uma alteração na apresentação web não autoriza modificar a rota, as noites, os custos, os destinos ou o estado de aprovação. Alterações substantivas continuam sujeitas às regras de decisão e autorização do projeto.
-- A ordem da fonte Markdown pode ser preservada durante a migração editorial, mas não deve ser usada como justificativa para duplicar conteúdo ou impedir uma composição mais clara na publicação.
+- O orçamento detalhado é a fonte do resumo financeiro; nunca criar um resumo ou uma seção visual de orçamento antes de reconciliar o escopo do roteiro.
+- Antes de atualizar ou publicar o orçamento, confirmar a rota-base, cidades-base, noites, circuito, bate-voltas/excursões incluídos, alternativas aprovadas, número de viajantes, padrão de hospedagem e janelas sazonais relevantes.
+- Se houver pendência sobre percurso, inclusão de cidade, bate-volta, excursão ou pernoite, interromper a consolidação do orçamento e solicitar a decisão necessária. Não atribuir custo a um escopo que ainda pode mudar.
+- Após confirmar o escopo, recalcular primeiro o orçamento detalhado por categoria e por trecho; só então derivar o resumo visual com totais coerentes, premissas e pendências. Não transportar estimativas antigas para um novo roteiro sem verificar se o escopo permanece idêntico.
+- Identificar custos cotados, preços observados, estimativas modeladas, provisões e itens pendentes. Se uma categoria depender de confirmação, manter “a cotar/recalcular” e não fabricar total fechado.
+- A revisão do orçamento deve preceder a incorporação de uma nova seção de orçamento no documento. A nova apresentação não legitima números antigos nem substitui a reconciliação financeira.
 
 ## 6. Linguagem, clareza e integridade da informação
 
@@ -697,9 +660,9 @@ A presença de um passeio em plataforma não prova que ele seja obrigatório, of
 
 Manter distinção explícita entre bate-volta independente por transporte público; bate-volta com transfer/shuttle local; excursão organizada de dia inteiro; passeio local dentro da cidade-base; parada de passagem entre bases; e destino que exige pernoite. Aplicar o teto padrão de 3 horas por sentido aos bate-voltas independentes. Uma excursão organizada que ultrapasse esse limite deve ser apresentada como excursão de dia inteiro, com duração, esforço e trade-offs claros, e não como bate-volta independente recomendado. Acima de 3 horas por sentido, testar primeiro pernoite ou parada de passagem.
 
-### 10.5 Seção obrigatória nos documentos individuais
+### 10.5 Apresentação da modalidade de acesso
 
-Após “Bate-voltas por cidade-base”, incluir **“Atrações por modalidade de acesso e excursões específicas”**, com tabela contendo: atração; categoria A–E; acesso autônomo; excursão/serviço específico; duração e tempo útil; custo indicativo; sazonalidade/restrições; recomendação e pendências.
+A classificação A–E, a possibilidade de acesso autônomo, serviços/excursões, duração, custos, sazonalidade e restrições devem ser incorporados à ficha da atração ou à excursão correspondente, dentro do agrupamento geográfico correto. Não criar seção independente obrigatória. Se várias atrações compartilharem a mesma condição de acesso, uma síntese local pode evitar repetição; não duplicar os mesmos dados em fichas e tabelas.
 
 ### 10.6 Agrupamentos de visita: cidade-base e circuito itinerante
 
@@ -890,6 +853,7 @@ Ao aproveitar seus resultados em um documento individual:
 - selecionar atrações e refeições coerentes com interesses, localização, dias disponíveis e ritmo confortável;
 - selecionar bairros e propriedades compatíveis com as noites e o calendário real, incluindo horários prováveis de chegada/saída, bagagem e trocas de base; aplicar a hierarquia de seleção da Skill de Hospedagem, distinguindo requisitos eliminatórios, conveniência cotidiana e logística do roteiro; dar peso elevado ao acesso real a restaurantes/alimentação, comércio, mercados, farmácias, estações/terminais e serviços úteis, além da caminhabilidade e da facilidade de retorno à noite; diferenciar proximidade em linha reta de tempo e esforço porta a porta e da possibilidade de resolver necessidades comuns sem deslocamento planejado; distinguir disponibilidade apresentada de disponibilidade confirmada no fluxo de reserva e validar unidade, privacidade, preço total e condições; manter uma única hospedagem por bloco contínuo de noites na mesma cidade-base, explicitar os polos turísticos considerados e os deslocamentos até os polos mais distantes, evitando dividir a estadia entre hotéis salvo exceção operacional justificada e aprovada pelo usuário;
 - reconciliar a hospedagem por cidade-base: comparar a provisão local com o custo total observado, explicitar a diferença e seu impacto no orçamento global e por viajante quando útil; não flexibilizar requisitos para caber na provisão sem autorização;
+- organizar refeições e gastronomia no agrupamento geográfico em que a experiência será vivida; manter restaurantes no painel da cidade onde estão localizados; pratos/bebidas podem ter referência cruzada entre cidades sem duplicar fichas; reservar síntese transversal para experiência regional/nacional realmente compartilhada por várias etapas, sem catálogo redundante;
 - agrupar visitas e refeições por região sem transformar proximidade geográfica em promessa de deslocamento fácil;
 - preservar a distinção entre recomendação, opção e decisão aprovada;
 - registrar no roteiro os dados operacionais relevantes, a fonte e a data da consulta, sem copiar catálogos completos;
@@ -912,9 +876,10 @@ A Skill de planejamento continua responsável pela decisão de incluir atraçõe
 ---
 
 ## Histórico de versões
+- **1.53 — 18/12/2026:** integra a decisão de gastronomia contextualizada por cidade-base/circuito, com camada transversal excepcional, fichas de restaurantes vinculadas à localização e não duplicação de pratos.
 - **1.51 — 18/12/2026:** torna obrigatória a comparação explícita de modais na seção Transportes de todos os roteiros, por trecho relevante, com critérios porta a porta, alternativas plausíveis, justificativa de exclusões, recomendação e pendências; inclui a verificação no checklist final.
 - **1.50 — 18/12/2026:** estabelece disciplina de branches e PRs: uma entrega lógica por branch/PR, consulta de PRs existentes, criação a partir do HEAD atual da main, sincronização da branch existente, tratamento de histórico squash, substituição apenas excepcional e validação após a última sincronização.
-- **1.49 — 18/12/2026:** formaliza agrupamentos de visita, distinguindo cidade-base, circuito itinerante, bate-volta, parada de passagem e conexão técnica; determina reconciliar noites e duração do circuito com o calendário sem forçar cada parada a virar base.
+- **1.52 — 18/12/2026:** revisa conflitos remanescentes com a arquitetura editorial global: bate-voltas e modalidades de acesso deixam de exigir seções/tabelas independentes e passam a integrar o agrupamento geográfico correto; mantém a avaliação operacional como etapa de planejamento.
 - **1.45 — 16/12/2026:** definido o escopo consultivo e não transacional do Planejador: recomendações e apoio à formatação/compreensão de roteiros, itinerários e orçamentos; vedadas reservas, compras, pagamentos, contratações e agendamentos pela aplicação. O estado de reserva passa a registrar apenas informação externa declarada pelo usuário.
 - **1.44 — 15/12/2026:** esclarecida a distinção entre adequação territorial e compatibilidade de preço: bairros podem permanecer recomendados mesmo sem propriedades dentro do teto; propriedades acima dele ficam identificadas como referências, sem serem tratadas como opções elegíveis.
 - **1.48 — 18/12/2026:** determina que a ordem das subseções priorize importância decisória, contexto de uso e dependência entre informações.
