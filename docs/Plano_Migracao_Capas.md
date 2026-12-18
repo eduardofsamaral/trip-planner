@@ -22,8 +22,10 @@ A fila combina ausência de capa, relevância da imagem atual e maturidade do ro
 | 2 | 04 | Aurora Boreal | Capa migrada nesta rodada; rota multirregional em avaliação | Aurora boreal em Tromsø ou Lapônia, conforme a identidade predominante do percurso vigente | Experiência central muito específica; evitar imagem genérica de neve ou de país |
 | 3 | 07 | México — Yucatán | Capa migrada nesta rodada; rota preliminar em avaliação | Cenote ou sítio arqueológico efetivamente incluído, preferencialmente Chichén Itzá/cenote se ambos permanecerem na rota | Tema regional definido, mas cidades-base e percurso ainda precisam de consolidação |
 | 4 | 13 | França — Normandia e Monte Saint-Michel | Capa migrada nesta rodada; agrupamento em pesquisa | Monte Saint-Michel, desde que permaneça como eixo confirmado do agrupamento | Marco visual forte, mas roteiro ainda inicial |
-| 5 | 06 | América do Sul — Atacama, Peru e Patagônia | Sem capa; ideia e agrupamento em avaliação | Não escolher ainda; avaliar separação entre Atacama–Peru e Patagônia antes de selecionar uma imagem | A capa pode induzir uma unidade que talvez seja desmembrada em viagens independentes |
-| 6 | 09 | São Petersburgo | Sem capa; ideia e viabilidade pendente | Hermitage/Praça do Palácio, somente após nova avaliação de acesso, segurança e viabilidade | Evitar investir em capa definitiva antes da decisão sobre desenvolver o destino |
+| 5 | 06 | Chile — Atacama | Capa provisória não validada; viagem independente aprovada | Deserto do Atacama, após verificar licença exata do arquivo e confirmar aderência ao roteiro chileno | O agrupamento anterior foi dividido; a imagem atual tem metadados de licença ambíguos |
+| 6 | 15 | Peru | Sem capa | Machu Picchu ou paisagem do Vale Sagrado, conforme rota-base desenvolvida | Novo roteiro independente; escolher imagem somente após consolidar o percurso |
+| 7 | 16 | Patagônia | Sem capa | Glaciar Perito Moreno, Ushuaia ou paisagem patagônica efetivamente incluída | Novo roteiro independente; escopo Argentina/Chile ainda será definido |
+| 8 | 09 | Rússia — São Petersburgo e Moscou | Capa provisória; viagem futura | Composição ou marco de São Petersburgo/Moscou após consolidar o percurso e reavaliar viabilidade futura | Moscou foi incluída; situação atual não é adequada para viajar, portanto capa definitiva fica adiada |
 
 **Tratamento provisório:** as capas temporárias da PR #275 podem preencher os cards ausentes quando forem relevantes e tiverem direitos verificados. Elas não substituem a curadoria definitiva desta fila.
 
@@ -70,8 +72,8 @@ A fila combina ausência de capa, relevância da imagem atual e maturidade do ro
 
 | Lote | Estado |
 |---|---|
-| Atualização das Skills | Em revisão nesta PR |
-| Lote A — ausências | Em execução; itens 1–4 migrados, itens 5–6 pendentes |
+| Atualização das Skills | Integrada na PR #276 |
+| Lote A — ausências | Em execução; itens 1–4 migrados; antigos itens 5–6 reestruturados em três roteiros e aguardam curadoria própria |
 | Lote B — baixa aderência | Pendente |
 | Lote C — auditoria final | Pendente |
 

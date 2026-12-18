@@ -12,7 +12,7 @@ Repositório oficial do projeto **Atlas Pessoal de Viagens**. Reúne um índice 
 
 ## Comece por aqui
 
-1. Consulte o [Atlas Pessoal de Viagens](./docs/Atlas_Pessoal_de_Viagens_mestre.md) para ver as 14 viagens, seus estados, decisões estruturais e pendências prioritárias.
+1. Consulte o [Atlas Pessoal de Viagens](./docs/Atlas_Pessoal_de_Viagens_mestre.md) para ver as 16 viagens, seus estados, decisões estruturais e pendências prioritárias.
 2. Abra o [documento individual](./roteiros.md) da viagem para consultar rota, cidades-base, noites, atrações, mapas, transportes, hospedagem, custos, documentos, segurança, contatos e fontes.
 3. Consulte a [Skill — Planejamento Inteligente de Viagens](./docs/Skill_Planejamento_Inteligente_de_Viagens.md) para regras, critérios de pesquisa e procedimentos de atualização.
 4. Use o [Guia de Atrações por Cidade](./docs/Skill_Guia_de_Atracoes_por_Cidade.md) para pesquisar atrações e o [Guia de Gastronomia Local](./docs/Skill_Guia_de_Gastronomia_Local.md) para pesquisar pratos e estabelecimentos.
@@ -24,7 +24,7 @@ Repositório oficial do projeto **Atlas Pessoal de Viagens**. Reúne um índice 
 
 ![Painel de maturidade dos roteiros](./assets/painel-viagens.svg)
 
-O painel resume a completude documental dos 14 roteiros por dez critérios estruturais. As faixas são inicial (0–4), parcial (5–7) e avançado (8–10). A pontuação não mede qualidade, viabilidade, atualidade, aprovação ou reserva; é calculada a partir dos arquivos individuais e de seus metadados.
+O painel resume a completude documental dos 16 roteiros por dez critérios estruturais. As faixas são inicial (0–4), parcial (5–7) e avançado (8–10). A pontuação não mede qualidade, viabilidade, atualidade, aprovação ou reserva; é calculada a partir dos arquivos individuais e de seus metadados.
 
 A atualização é manual: **Actions → Atualizar painel de viagens → Run workflow**. O workflow gera o SVG e abre ou atualiza um Pull Request; não grava diretamente na `main` nem mescla automaticamente. Para validar sem alterar o SVG:
 
@@ -52,7 +52,7 @@ A elegibilidade para comparação sazonal exige pelo menos 7 dos 9 critérios n�
 │   └── generate_dashboard.py
 ├── tests/
 └── trips/
-    └── 01–14_*.md
+    └── arquivos individuais sem prefixo numérico
 ```
 
 - **README:** entrada e orientação de navegação.
@@ -71,15 +71,17 @@ A elegibilidade para comparação sazonal exige pelo menos 7 dos 9 critérios n�
 | 03 | Dolomitas, Cinque Terre, Suíça e Floresta Negra | [Abrir](./trips/03_dolomitas-cinque-terre-suica-floresta-negra.md) |
 | 04 | Aurora Boreal | [Abrir](./trips/04_aurora-boreal.md) |
 | 05 | Egito | [Abrir](./trips/egito.md) |
-| 06 | América do Sul | [Abrir](./trips/06_america-do-sul.md) |
+| 06 | Chile — Atacama | [Abrir](./trips/chile.md) |
 | 07 | México — Yucatán | [Abrir](./trips/07_mexico-yucatan.md) |
 | 08 | Canadá | [Abrir](./trips/08_canada.md) |
-| 09 | São Petersburgo | [Abrir](./trips/09_sao-petersburgo.md) |
+| 09 | São Petersburgo e Moscou | [Abrir](./trips/sao-petersburgo-moscou.md) |
 | 10 | Marrocos | [Abrir](./trips/10_marrocos.md) |
 | 11 | Turquia | [Abrir](./trips/11_turquia.md) |
 | 12 | Coreia do Sul | [Abrir](./trips/12_coreia-do-sul.md) |
 | 13 | França — Paris, Normandia e Monte Saint-Michel | [Abrir](./trips/13_franca-normandia-monte-saint-michel.md) |
 | 14 | Adriático e Bálcãs Ocidentais | [Abrir](./trips/14_adriatico-croacia-montenegro-albania.md) |
+| 15 | Peru | [Abrir](./trips/peru.md) |
+| 16 | Patagônia | [Abrir](./trips/patagonia.md) |
 
 ## Estados do planejamento
 

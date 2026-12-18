@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 TRIPS_DIR = ROOT / "trips"
 OUTPUT = ROOT / "assets" / "painel-viagens.svg"
-EXPECTED_IDS = [f"{number:02d}" for number in range(1, 15)]
+EXPECTED_IDS = [f"{number:02d}" for number in range(1, 17)]
 COLORS = {"avancado": "#287A5B", "parcial": "#B7791F", "inicial": "#64748B"}
 LABELS = {"avancado": "Avançado", "parcial": "Parcial", "inicial": "Inicial"}
 GROUP_LABELS = {"avancado": "Refinamento avançado", "parcial": "Refinamento parcial", "inicial": "Etapa inicial"}
@@ -214,7 +214,7 @@ def load_trips(root=ROOT):
     root = Path(root)
     files = sorted((root / "trips").glob("*.md"))
     if len(files) != len(EXPECTED_IDS):
-        raise ValueError(f"esperados 14 roteiros Markdown em trips/, encontrados {len(files)}")
+        raise ValueError(f"esperados {len(EXPECTED_IDS)} roteiros Markdown em trips/, encontrados {len(files)}")
     trips, seen = [], set()
     for path in files:
         try:
@@ -236,7 +236,7 @@ def load_trips(root=ROOT):
             "missing": [label for key, label in CRITERIA if not checks[key]],
         })
     if sorted(seen) != EXPECTED_IDS:
-        raise ValueError("IDs devem ser únicos e contínuos de 01 a 14; encontrados: " + ", ".join(sorted(seen)))
+        raise ValueError(f"IDs devem ser únicos e contínuos de 01 a {EXPECTED_IDS[-1]}; encontrados: " + ", ".join(sorted(seen)))
     return sorted(trips, key=lambda trip: trip["id"])
 
 def esc(value):
