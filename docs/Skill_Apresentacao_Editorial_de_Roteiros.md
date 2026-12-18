@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.64
+**Versão:** 5.65
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -186,15 +186,9 @@ Os contratos de dados continuam específicos dos componentes de domínio. `InfoS
 
 ## 2. Hierarquia editorial da página individual
 
-A página publicada deve apresentar primeiro a viagem como experiência e depois as informações práticas. A ordem visual não precisa reproduzir a sequência metodológica do planejamento.
+A página publicada deve apresentar primeiro a viagem como experiência e depois as informações práticas. A arquitetura e os componentes são globais: todos os roteiros usam o mesmo sistema de hierarquia, tipografia, cartões, indicadores, navegação e densidade. Diferenças de destino justificam conteúdo e variantes semânticas, não uma estrutura visual independente.
 
-Ordem recomendada:
-
-1. Abertura editorial: título, resumo e galeria.
-2. Painel de informações essenciais.
-3. Mapa incorporado e apresentação das cidades-base.
-4. Conteúdo da viagem organizado por assunto.
-5. Informações operacionais, fontes e avisos necessários à execução.
+Progressão editorial recomendada: abertura e síntese; comparativo sazonal quando aplicável; mapa e rota; agrupamentos de visita; execução e custos quando pesquisados; preparação prática. Não transformar essa progressão em uma lista obrigatória de seções. Cada seção só aparece quando acrescenta informação relevante ao viajante. Ausência de conteúdo não deve ser preenchida com explicações genéricas, metodologia ou listas de pendências extensas.
 
 Não exibir o identificador numérico da viagem como parte do título ou da abertura. O identificador permanece nos metadados, nomes de arquivos e mecanismos internos.
 
@@ -206,13 +200,14 @@ Não exibir o identificador numérico da viagem como parte do título ou da aber
 - Não fundir título e subtítulo em uma única frase ou campo visual. O título identifica o destino; o subtítulo apresenta o conceito da viagem. O resumo descritivo, quando houver, fica em terceiro nível, menor e mais discreto que o subtítulo.
 - O resumo descritivo, quando necessário, permanece como um terceiro nível, em corpo menor, explicando percurso e caráter da viagem sem repetir literalmente o subtítulo.
 - O resumo deve refletir a rota vigente e distinguir claramente extensões opcionais de etapas principais. Não inventar decisões, destinos, atrações ou experiências.
+- O texto de abertura e a ficha de decisão devem ser sintéticos e visuais. Não reproduzir a ficha como lista longa de premissas, riscos, vantagens e pendências.
 - Região, países e estado podem aparecer como metadados discretos, sem competir com o título.
 - O estado deve ser explícito em um único selo independente. Aplicar ao próprio selo o tratamento visual destacado do antigo contêiner “Status do roteiro” (fundo azul-claro, borda fina, borda esquerda de destaque e cantos arredondados). O texto “Status do roteiro” e o valor devem ficar juntos no mesmo elemento; não aninhar uma tag em outro contêiner nem duplicar o rótulo. Pesquisa ou planejamento não pode parecer reserva confirmada.
 
 ### 2.2 Galeria de abertura
 
 - Integrar as imagens à abertura, sem criar uma seção redundante chamada “Apresentação visual”.
-- Cada imagem deve ter texto alternativo descritivo, legenda útil e crédito/licença com link para a origem.
+- Cada imagem deve ter texto alternativo descritivo, legenda útil e crédito/licença com link para a origem. Não criar seção agregada de créditos ao final do roteiro quando a atribuição já estiver junto de cada imagem.
 - **Relevância contextual é requisito de aprovação, não preferência estética.** A fotografia precisa comunicar um lugar, atração, paisagem ou atividade reconhecível que pertença à rota-base vigente. Ser uma fotografia bonita do país ou da região não basta.
 - A correspondência entre imagem e destino deve ser específica e verificável: conferir o que aparece de fato na fotografia, a localização/identificação do local e a relação com o roteiro. Não atribuir a uma cidade, monumento ou região uma imagem apenas porque o arquivo foi encontrado por uma busca com esse nome.
 - Para cada destino, priorizar marcos visuais distintivos e ambientes que ajudem a diferenciá-lo dos demais. Evitar fotografias intercambiáveis de medinas, montanhas, praias, desertos, edifícios ou ruas sem identificação contextual suficiente.
@@ -269,6 +264,16 @@ A capa do card do catálogo é uma imagem editorial independente da galeria de a
 - Se a rota ainda estiver em avaliação, selecionar uma imagem que represente apenas a configuração-base atual e marcar a capa como provisória quando houver incerteza relevante.
 - A prioridade de migração deve considerar primeiro roteiros sem capa, depois capas com baixa aderência ao roteiro e, por último, capas adequadas que apenas precisem de refinamento.
 
+### 2.2.1 Ficha visual de decisão sazonal
+
+Quando houver duas janelas principais plausíveis, apresentar um comparativo compacto e visual, preferencialmente em dois cards paralelos. Cada janela contém somente:
+- nome da estação/período e meses de referência;
+- até três vantagens concretas;
+- até três desvantagens ou limitações concretas;
+- indicação visual clara de janela recomendada ou alternativa.
+
+Abaixo dos dois cards, uma conclusão de uma ou duas frases declara a recomendação e a condição que poderia tornar a alternativa preferível. Não incluir listas extensas de critérios, premissas gerais, riscos já apresentados em outro lugar, fontes em bloco ou orçamento detalhado. Não usar pontuação decorativa nem sugerir precisão inexistente. Se não houver duas janelas comparáveis com evidência suficiente, apresentar a melhor janela conhecida e registrar a lacuna de forma breve, sem fabricar um comparativo.
+
 ### 2.3 Painel de informações essenciais
 
 Usar indicadores visuais para apresentar somente informações relevantes e sustentadas pelo roteiro, por exemplo:
@@ -298,7 +303,11 @@ Evitar listas longas em que todos os dados recebem o mesmo peso. Indicadores nã
 
 ## 3. Organização do conteúdo publicado
 
-### 3.0 Arquitetura editorial por agrupamentos de visita
+### 3.0 Arquitetura editorial global por agrupamentos de visita
+
+O padrão definido nesta Skill aplica-se a todos os roteiros e deve ser implementado por componentes compartilhados. Nenhum destino mantém uma arquitetura visual própria. Uma exceção só é válida quando melhora a compreensão de uma necessidade real do destino; deve ser documentada como variante reutilizável, não como estilo local isolado.
+
+A redução de texto longo é requisito de qualidade. Preferir sínteses, indicadores, listas curtas, tabelas comparativas e componentes de domínio quando ajudam a decidir. Não repetir a mesma rota no mapa, em parágrafo, em tabela e no calendário sem que cada representação tenha função distinta. Não converter cada frase em card: a concisão deve preservar contexto e encadeamento necessários.
 
 A unidade principal de navegação do roteiro é o **agrupamento de visita**. Cidade-base e circuito itinerante são tipos diferentes de agrupamento, apresentados no mesmo nível de navegação por tabs quando a rota-base possuir dois ou mais agrupamentos principais.
 
@@ -352,11 +361,12 @@ Não exigir bairros, transporte urbano ou subseções de cidade-base em um circu
 
 #### Bate-voltas, passagens e conteúdo transversal
 
-- **Bate-volta:** permanece no painel da cidade-base de origem, com tempos de ida e volta e comparação de transporte dentro da própria excursão.
+- **Bate-volta:** permanece no painel da cidade-base de origem, com tempos de ida e volta e comparação de transporte dentro da própria excursão. Não criar seção transversal de bate-voltas; quando o circuito itinerante originar uma visita sem pernoite, ela fica no próprio painel do circuito.
 - **Excursão longa:** permanece associada à base quando parte e retorna a ela; se for um circuito com pernoites e progressão para outra localidade, deve ser avaliada como circuito itinerante.
 - **Parada de passagem:** fica vinculada à etapa/trecho em que ocorre; não recebe tab própria.
 - **Conexão técnica:** permanece fora das tabs turísticas quando sua função é apenas proteger voo ou deslocamento.
-- **Conteúdo transversal:** rota geral, transportes entre agrupamentos, calendário, orçamento consolidado, documentos, segurança geral, contatos e fontes compartilhadas permanecem fora dos painéis locais.
+- **Conteúdo transversal:** somente informações realmente compartilhadas por vários agrupamentos ou por toda a viagem — por exemplo, voos internacionais, transportes entre bases, calendário consolidado, orçamento global, documentos, segurança geral, contatos e fontes comuns — permanecem fora dos painéis locais.
+- A rota geral e as cidades-base não devem ser repetidas em longos blocos textuais quando já estiverem representadas pelo mapa, pela sequência visual e pelos indicadores. Acrescentar texto apenas para explicar uma decisão, restrição ou detalhe não comunicado visualmente.
 - Uma comparação de transporte específica de um bate-volta ou etapa itinerante permanece junto à unidade correspondente.
 
 #### Hierarquia semântica e preservação
