@@ -360,7 +360,7 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 
 ### Avisos gastronômicos
 - Alertas alimentares, alergênicos e restrições devem usar o painel compartilhado `.atlas-caution atlas-caution--warning`, com fundo preenchido e rótulo acima do conteúdo. Em `food-card`, devem permanecer diretamente visíveis no fluxo principal, fora de `details`; o disclosure é reservado a conteúdo complementar.
-- Ingredientes e preparo/experiência podem compor `InfoSection` quando forem subseções reais. O título usa H6 quando o card é H5; se o card for H6, o título interno é um rótulo visual neutro (`p`). Onde encontrar, fontes/canais, chips e alertas mantêm suas estruturas próprias. Em `food-card`, devem permanecer diretamente visíveis no fluxo principal, fora de `details`; o disclosure é reservado a conteúdo complementar.
+- Ingredientes e preparo/experiência podem compor `InfoSection` quando forem subseções reais. O título usa H6 quando o card é H5; se o card for H6, o título interno é um rótulo visual neutro (`p`). Onde encontrar pode compor `InfoSection` com `variant="highlight"`, para enfatizar pistas de procura e ressalvas sem semântica de alerta; fontes/canais, chips e alertas mantêm suas estruturas próprias. Em `food-card`, devem permanecer diretamente visíveis no fluxo principal, fora de `details`; o disclosure é reservado a conteúdo complementar.
 - Os chips decorativos de pratos e bebidas permanecem inalterados: ícone à esquerda, cápsula e fundo `--atlas-soft`. Não aplicar o painel de atenção aos chips.
 
 
@@ -369,7 +369,7 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 - **3.15 — 16/12/2026:** padronizado o título dos blocos de localização dos pratos como “Onde encontrar”. O conteúdo diferencia estabelecimentos com oferta comprovada de regiões, mercados e canais sugeridos para busca; pistas de procura não podem ser apresentadas como oferta confirmada.
 - **3.16 — 16/12/2026:** reorganizada a ficha de restaurante no padrão de hospedagem: fotografia à esquerda; identificação, descrição e indicadores na coluna direita; crédito abaixo da composição. Chips de restaurante passam a reproduzir exatamente fundo, borda, tipografia e ícones dos chips gastronômicos.
 
-- **3.17 — 16/12/2026:** removido o ícone à esquerda do título do restaurante; título dos pratos alinhado à tipografia e posição dos restaurantes; canais oficiais movidos para junto da identificação do estabelecimento.
+- **3.17 — 16/12/2026:** removido o ícone à esquerda do título do restaurante; título dos pratos alinhado à tipografia e posição dos restaurantes; canais oficiais movidos para junto da identificação do estabelecimento.\n- **3.18 — 18/12/2026:** “Onde encontrar” dos pratos passa a compor `InfoSection` na variante `highlight`, mantendo a distinção entre pistas de procura e oferta confirmada.
 
 
 - **3.18 — 16/12/2026:** tipografia unificada nos chips de restaurantes, comidas e hospedagem: fonte do corpo, 0,75rem, peso 650, line-height 1,35 e cor verde-escura de destaque. A diferença de função pode preservar estruturas, fundos e espaçamentos próprios, mas não tamanhos ou cores de texto divergentes.
