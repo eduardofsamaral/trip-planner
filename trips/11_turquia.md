@@ -6,6 +6,11 @@ countries: ["Turquia"]
 status: "em_planejamento"
 start_city: "Recife"
 end_city: "Recife"
+cover_image: "https://commons.wikimedia.org/wiki/Special:FilePath/Fairy_Chimneys,_Cappadocia.jpg?width=1200"
+cover_alt: "Formações rochosas conhecidas como chaminés de fada na paisagem da Capadócia"
+cover_credit: "Iain MacFadzean"
+cover_source: "https://commons.wikimedia.org/wiki/File:Fairy_Chimneys,_Cappadocia.jpg"
+cover_license: "CC BY-SA 4.0"
 ---
 
 # Nova viagem — Turquia: impérios, Anatólia e costa do Egeu e Mediterrâneo
