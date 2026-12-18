@@ -38,7 +38,7 @@ jobs:
 
           import re
           version = Path("VERSION").read_text(encoding="utf-8").strip()
-          if not re.fullmatch(r"0|[1-9]\\d*\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)", version):
+          if not re.fullmatch(r"(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)", version):
               raise SystemExit(f"VERSION inválida: {version!r}; esperado MAJOR.MINOR.PATCH")
           sha = os.environ["GITHUB_SHA"]
           repository = os.environ["GITHUB_REPOSITORY"]
