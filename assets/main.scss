@@ -984,8 +984,7 @@ img { border-radius: 12px; }
 .food-card__details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--ds-semantic-space-md); margin: var(--ds-semantic-space-lg) 0; }
 .food-card__details .food-card__detail { min-width: 0; padding: var(--ds-semantic-space-lg); border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-md); background: var(--ds-semantic-color-surface-soft); font-size: var(--ds-semantic-font-size-md); line-height: var(--ds-semantic-line-height-body); }
 .food-card__details .food-card__detail-title { display: flex; align-items: center; gap: var(--ds-semantic-space-sm); margin: 0 0 var(--ds-semantic-space-sm); padding-bottom: var(--ds-semantic-space-xs); border-bottom: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle); color: var(--ds-semantic-color-text-secondary); font-family: inherit; font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-extrabold); letter-spacing: var(--ds-semantic-letter-spacing-label); line-height: var(--ds-semantic-line-height-compact); text-transform: uppercase; }
-.food-card__where, .food-card__links { margin-top: var(--ds-semantic-space-md); padding: var(--ds-semantic-space-md) var(--ds-semantic-space-lg); border-left: 3px solid var(--ds-semantic-color-accent); border-radius: 0 var(--ds-semantic-radius-sm) var(--ds-semantic-radius-sm) 0; background: var(--ds-semantic-color-surface-soft); font-size: var(--ds-semantic-font-size-sm); line-height: var(--ds-semantic-line-height-body); }
-.food-card__where > strong { display: block; margin-bottom: var(--ds-semantic-space-2xs); color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); letter-spacing: var(--ds-semantic-letter-spacing-label); text-transform: uppercase; }
+.food-card__links { margin-top: var(--ds-semantic-space-md); padding: var(--ds-semantic-space-md) var(--ds-semantic-space-lg); border-left: 3px solid var(--ds-semantic-color-accent); border-radius: 0 var(--ds-semantic-radius-sm) var(--ds-semantic-radius-sm) 0; background: var(--ds-semantic-color-surface-soft); font-size: var(--ds-semantic-font-size-sm); line-height: var(--ds-semantic-line-height-body); }
 .food-card__caution { margin: var(--ds-semantic-space-md) 0 0; padding: var(--ds-semantic-space-md) var(--ds-semantic-space-lg); border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-warning); border-radius: var(--ds-semantic-radius-sm); background: var(--ds-semantic-color-surface-warning); color: var(--ds-semantic-color-text-warning); font-size: var(--ds-semantic-font-size-sm); line-height: var(--ds-semantic-line-height-body); }
 .food-card__caution strong { color: var(--ds-semantic-color-text-warning-strong); }
 
@@ -1669,7 +1668,8 @@ img { border-radius: 12px; }
 .food-card--dish .food-card__details { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--ds-semantic-space-xs); margin: var(--ds-semantic-space-2xs) 0 var(--ds-semantic-space-sm); }
 .food-card--dish .food-card__details .food-card__detail { padding: var(--ds-semantic-space-sm) var(--ds-semantic-space-md); border-radius: var(--ds-semantic-radius-sm); font-size: var(--ds-semantic-font-size-sm); line-height: var(--ds-semantic-line-height-body); }
 .food-card--dish .food-card__details .food-card__detail-title { margin-bottom: var(--ds-semantic-space-xs); padding-bottom: var(--ds-semantic-space-2xs); }
-.food-card--dish .food-card__where, .food-card--dish .food-card__links { margin-top: var(--ds-semantic-space-xs); padding: var(--ds-semantic-space-sm) var(--ds-semantic-space-md); font-size: var(--ds-semantic-font-size-sm); line-height: var(--ds-semantic-line-height-body); }
+.food-card--dish .food-card__links { margin-top: var(--ds-semantic-space-xs); padding: var(--ds-semantic-space-sm) var(--ds-semantic-space-md); font-size: var(--ds-semantic-font-size-sm); line-height: var(--ds-semantic-line-height-body); }
+.food-card--dish .info-section--highlight { margin-top: var(--ds-semantic-space-xs); padding: var(--ds-semantic-space-sm) var(--ds-semantic-space-md); font-size: var(--ds-semantic-font-size-sm); line-height: var(--ds-semantic-line-height-body); }
 .food-card--dish .food-card__caution { margin-top: var(--ds-semantic-space-xs); padding: var(--ds-semantic-space-sm) var(--ds-semantic-space-md); font-size: var(--ds-semantic-font-size-sm); }
 @media (max-width: 680px) {
   .food-card--dish { padding: var(--ds-semantic-space-md); }
@@ -1841,6 +1841,24 @@ img { border-radius: 12px; }
 .stay-card__fact-content { margin: 0; color: var(--ds-semantic-color-text-primary); font-size: var(--ds-semantic-font-size-sm); line-height: var(--ds-semantic-line-height-body); overflow-wrap: anywhere; }
 @media (max-width: 520px) { .stay-card__facts { grid-template-columns: minmax(0, 1fr); } }
 
+
+/* Variante highlight: ênfase informativa sem semântica de alerta. */
+.info-section--highlight {
+  margin-top: var(--ds-semantic-space-md);
+  padding: var(--ds-semantic-space-md) var(--ds-semantic-space-lg);
+  border: 0;
+  border-left: 3px solid var(--ds-semantic-color-accent);
+  border-radius: 0 var(--ds-semantic-radius-md) var(--ds-semantic-radius-md) 0;
+  background: var(--ds-semantic-color-surface-soft);
+  font-size: var(--ds-semantic-font-size-md);
+  line-height: var(--ds-semantic-line-height-body);
+}
+.info-section--highlight .info-section__title {
+  margin-bottom: var(--ds-semantic-space-xs);
+  padding-bottom: 0;
+  border-bottom: 0;
+  color: var(--ds-semantic-color-text-primary);
+}
 
 /* InfoSection: contrato visual compartilhado para subseções informativas. */
 .info-section {
