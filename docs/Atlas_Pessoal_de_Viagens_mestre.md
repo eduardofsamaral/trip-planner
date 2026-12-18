@@ -41,10 +41,12 @@ Os resumos abaixo servem apenas para localizar o roteiro e recuperar seu estado 
 | 03 | Dolomitas, Cinque Terre, Suíça e Floresta Negra | Em desenvolvimento. 18 noites-base; setembro/2027 como janela principal. Florença permanece etapa intermediária em estudo. Aeroportos de entrada/saída e duração porta a porta precisam de validação final. | [Europa — Alpes e Floresta Negra](../trips/03_dolomitas-cinque-terre-suica-floresta-negra.md) |
 | 04 | Aurora Boreal — Oslo, Tromsø, Islândia e Lapônia | Em desenvolvimento. Janela principal recomendada: fim de fevereiro/início de março de 2028 (referência flexível 20/02–10/03, não datas confirmadas). Agrupamento: Recife → Oslo → Tromsø → Reykjavík (Islândia) → Helsinki → Rovaniemi (Lapônia finlandesa) → Helsinki → Recife. Saariselkä/Inari seguem em comparação; validar malha 2027/28 e manter até 30 dias porta a porta. | [Aurora Boreal](../trips/04_aurora-boreal.md) |
 | 05 | Egito — civilização do Nilo | Em pesquisa. Viagem independente da Turquia; sequência de referência adotada: Cairo/Gizé → Aswan → Luxor → Cairo. 16 dias e 13 noites; janela operacional de referência 23/02–10/03/2027 (hospedagem 24/02–09/03), dentro da temporada recomendada. Cairo → Aswan → Luxor → Cairo; Abu Simbel como excursão desde Aswan. Ramadã durante a viagem e retorno próximo ao Eid, com risco operacional a reconfirmar; logística e tarifas ainda em validação. | [Egito](../trips/egito.md) |
-| 06 | América do Sul — Atacama, Peru e Patagônia | Desejado / agrupamento em avaliação. Atacama–Peru e Patagônia podem exigir viagens independentes para manter ritmo confortável e duração adequada. | [América do Sul](../trips/06_america-do-sul.md) |
+| 06 | Chile — Deserto do Atacama | Desejado / viagem independente. O eixo chileno será desenvolvido sem combinar com Peru ou Patagônia. | [Chile](../trips/06_chile.md) |
+| 15 | Peru — Cusco, Vale Sagrado e Machu Picchu | Desejado / viagem independente. Roteiro a desenvolver, com logística própria a partir de Recife. | [Peru](../trips/15_peru.md) |
+| 16 | Patagônia — Argentina e possíveis extensões chilenas | Desejado / viagem independente. Escopo geográfico e bases serão definidos no documento próprio; não combinar com o Atacama ou Peru. | [Patagônia](../trips/16_patagonia.md) |
 | 07 | México — Yucatán | Desejado / pesquisa inicial. Valladolid e Mérida aparecem como cidades-base candidatas; roteiro ainda precisa de desenvolvimento. | [México — Yucatán](../trips/07_mexico-yucatan.md) |
 | 08 | Canadá — Montreal, Quebec City, Ottawa e Toronto | Roteiro-base aprovado para orçamento: outono/2027, 16 noites e Niagara Falls como bate-volta desde Toronto. Datas e cotações ainda pendentes. | [Canadá](../trips/08_canada.md) |
-| 09 | São Petersburgo | Desejado / viabilidade pendente. Reavaliar condições atuais de segurança, acesso, pagamentos e entrada antes de desenvolver o roteiro. | [São Petersburgo](../trips/09_sao-petersburgo.md) |
+| 09 | Rússia — São Petersburgo e Moscou | Desejado / viagem futura. As duas cidades permanecem no mesmo roteiro; a situação atual não é considerada adequada para viajar. Reavaliar condições e planos futuros antes de desenvolver logística e datas. | [São Petersburgo e Moscou](../trips/09_sao-petersburgo.md) |
 | 10 | Marrocos — Marrakech, Saara, Fez, Rabat e Casablanca | Em desenvolvimento. Agrupamento independente; Rabat e Casablanca foram incluídas após Fez. Essaouira e Chefchaouen continuam como possibilidades, não decisões. | [Marrocos](../trips/10_marrocos.md) |
 | 11 | Turquia — Istambul, Anatólia e litoral | Em pesquisa. Istambul fica exclusiva desta viagem. Rota com várias regiões; orçamento isolado e validação dos deslocamentos permanecem pendentes. | [Turquia](../trips/11_turquia.md) |
 | 12 | Coreia do Sul | Em pesquisa. Primavera/2028 escolhida como janela de planejamento; 16 noites como referência. Seul, Jeju, Busan, Gyeongju e Daegu; Jeonju e Gangneung como bate-voltas em avaliação. | [Coreia do Sul](../trips/12_coreia-do-sul.md) |
@@ -59,7 +61,7 @@ Estas decisões afetam o agrupamento ou a identidade das viagens. Detalhes e jus
 - **Egito, Turquia e Marrocos:** três viagens independentes, numeradas 05, 11 e 10. Istambul pertence somente à viagem da Turquia.
 - **Europa:** o agrupamento amplo foi dividido em 03 (Dolomitas–Cinque Terre–Suíça–Floresta Negra), 13 (França/Normandia/Monte Saint-Michel) e 14 (Adriático/Bálcãs).
 - **Canadá:** Montreal e Quebec City permanecem na mesma viagem, junto com Ottawa e Toronto.
-- **América do Sul:** manter sob revisão a separação entre Atacama–Peru e Patagônia, sem forçar a combinação em uma única viagem.
+- **América do Sul:** divisão aprovada em três viagens independentes: 06 Chile (Atacama), 15 Peru e 16 Patagônia.
 - **Todas as viagens:** preservar Recife (REC) como origem e retorno padrão e o teto de 30 dias, salvo exceção expressamente aprovada.
 
 ## Pendências prioritárias
@@ -70,10 +72,10 @@ A lista abaixo contém somente decisões ou verificações que afetam o desenho 
 - [ ] **Japão (02):** confirmar horários e conexões internas e validar a margem total de dias com os voos reais.
 - [ ] **Europa (03):** comparar aeroportos de entrada e saída e confirmar a duração porta a porta dentro do limite.
 - [ ] **Egito (05):** validar a logística da excursão a Abu Simbel desde Aswan e os deslocamentos Cairo–Aswan, Aswan–Luxor e Luxor–Cairo.
-- [ ] **América do Sul (06):** definir se Atacama–Peru e Patagônia serão dois roteiros independentes.
+- [ ] **Chile (06), Peru (15) e Patagônia (16):** desenvolver três roteiros separados, cada um com até 30 dias porta a porta.
 - [ ] **Turquia (11):** concluir orçamento isolado e validar a sequência logística, mantendo o limite de 30 dias.
 - [ ] **Aurora Boreal (04):** validar voos e conexões para a janela recomendada de fim de fevereiro/início de março de 2028 e escolher a base da Lapônia.
-- [ ] **São Petersburgo (09):** verificar se as condições atuais permitem desenvolver um roteiro viável.
+- [ ] **Rússia (09):** manter São Petersburgo e Moscou no mesmo roteiro; reavaliar a situação geopolítica, segurança, entrada, conexões, pagamentos e serviços antes de definir janela de viagem.
 
 ## Como manter este Atlas
 
@@ -92,6 +94,7 @@ Não copiar para cá tabelas de atrações, horários, custos detalhados, hotéi
 
 - **14/12/2026:** para o Egito (05), adotada a sequência Cairo/Gizé → Aswan → Luxor → Cairo, preservando 16 dias e 13 noites. Abu Simbel permanece opcional e a logística da excursão desde Aswan segue em validação.
 
+- **18/12/2026:** aprovada a divisão da antiga viagem 06 em três roteiros independentes: Chile (06), Peru (15) e Patagônia (16). A viagem 09 permanece com São Petersburgo e passa a incluir Moscou; a realização fica condicionada a uma reavaliação futura das condições de viagem.
 - **10–11/12/2026:** consolidados os agrupamentos independentes e os documentos individuais 01–14; Japão/Coreia, Egito/Turquia/Marrocos e os três eixos europeus foram separados conforme decisões do usuário.
 - **11/12/2026:** Canadá manteve Montreal e Quebec City na mesma viagem; outono/2027 e 16 noites foram aprovados como base de orçamento.
 - **11–12/12/2026:** rota do Adriático passou a priorizar entrada por Tirana, sequência em direção ao norte e duas noites turísticas em Veneza ao final. Duração porta a porta permanece pendente de validação com voos reais.
