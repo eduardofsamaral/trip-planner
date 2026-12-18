@@ -25,8 +25,8 @@ budget_note: "Orçamento pendente de recálculo: R$ 28.700–38.300 era a estima
 facts:
   - key: "duration"
     label: "Duração total"
-    value: "19–21 dias"
-    note: "Estimativa porta a porta, incluindo voos e conexões"
+    value: "18 dias-base · até 20 com margens"
+    note: "18 dias no calendário-base; dias 19–20 são contingências opcionais"
   - key: "accommodation"
     label: "Hospedagem"
     value: "16 noites"
@@ -403,7 +403,7 @@ Comparar primavera e outono, especialmente abril–maio e setembro–outubro, ve
 
 #### Viabilidade, rota e duração
 
-**Avaliação preliminar: viável em princípio.** A referência atual é de 19–21 dias porta a porta, com 16 noites no destino (incluindo as quatro noites do circuito do Atlas/Saara) e margem ampla até o limite de 30 dias. A rota REC–Marrakech (RAK) / Casablanca (CMN)–REC é coerente com o percurso contínuo Marrakech → Atlas/Saara → Fez → Rabat → Casablanca. A validação depende de voos multicidades com conexões protegidas, confirmação do operador e inclusões da excursão compartilhada, horários ONCF e hospedagens privativas. Visto, alertas de segurança e recomendações culturais para brasileiros devem ser reconfirmados antes da compra.
+**Avaliação preliminar: viável em princípio.** O calendário-base contém **18 dias**, incluindo a saída de Recife e o retorno internacional, com 16 noites no destino. Os dias 19 e 20 são margens opcionais para conexões ou atrasos, não parte obrigatória do roteiro. A sequência REC → Marrakech (RAK) → Atlas/Saara → Fez → Rabat → Casablanca (CMN) → REC é contínua e permanece bem abaixo do limite de 30 dias. A validação operacional depende de voos com conexões protegidas, confirmação do operador e das inclusões da excursão compartilhada, horários ONCF e hospedagens privativas. Visto, alertas de segurança e recomendações culturais para brasileiros devem ser reconfirmados antes da compra.
 
 ### Formato, noites e orçamento
 
@@ -423,7 +423,7 @@ Depois de Fez, a recomendação é seguir de trem para Rabat e, em seguida, para
 
 **Configuração de referência:** REC → RAK; Marrakech → travessia do Alto Atlas e Saara em 5 dias/4 noites → Fez → Rabat → Casablanca (CMN) → REC. A travessia do deserto é etapa itinerante com pernoites, não bate-volta.
 
-**Duração e noites:** 16 noites no destino (3 Marrakech + 4 no circuito + 4 Fez + 3 Rabat + 2 Casablanca) e aproximadamente 19–21 dias porta a porta, conforme conexões e horários. A tabela diária contém margens opcionais nos dias 19–20; confirmar a soma exata quando houver voos definidos.
+**Duração e noites:** 16 noites no destino (3 Marrakech + 4 no circuito + 4 Fez + 3 Rabat + 2 Casablanca). O calendário de referência ocupa 18 dias, incluindo os voos internacionais; os dias 19–20 são margens opcionais e só entram na duração efetiva se a malha aérea ou uma contingência exigir.
 
 #### Cidades-base e noites
 
@@ -446,7 +446,7 @@ O roteiro-base tem um bate-volta prioritário, organizado a partir da hospedagem
 <p><strong>Modalidade preferida:</strong> motorista privado para simplificar a ligação rural. Alternativa: trem ONCF + táxi/transfer, somente com horários e retorno confirmados.</p>
 <span class="trip-summary-card__meta">Recomendado · Ver ficha detalhada no painel de Fez</span></article></div>
 
-**Total de referência:** 12 noites em cidades-base + 4 noites itinerantes no circuito do Atlas/Saara = 16 noites no destino. A duração de 19–21 dias inclui voos e margens; confirmar a soma porta a porta antes de fixar datas.
+**Total de referência:** 12 noites em cidades-base + 4 noites itinerantes no circuito do Atlas/Saara = 16 noites no destino. O calendário atual soma 18 dias com os voos; até dois dias adicionais permanecem como contingência opcional, a validar quando houver bilhetes.
 
 **Rabat — inclusão recomendada (3 noites).** A capital acrescenta um perfil diferente ao roteiro: mais organizada e tranquila, com patrimônio histórico e espaços costeiros. Priorizar Kasbah dos Oudaias, Torre Hassan, Mausoléu de Mohammed V e Chellah. A visita a Chellah merece tempo próprio, sem tentar encaixar todos os pontos em uma única tarde.
 
@@ -1325,8 +1325,6 @@ Agrupar com a caminhada pela medina e com as madraças. A parada deve ser breve 
   detail5_content=chouara_fit
 %}
 
-#### Gastronomia local
-
 Pastilla, bissara, harira, cuscuz e doces de amêndoa são referências para procurar na medina. Não há restaurante adicional aprovado nesta pesquisa; confirmar ingredientes, preço, horário e meios de pagamento diretamente com cada estabelecimento. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
 
 #### Bairros e hospedagem
@@ -1531,8 +1529,6 @@ Dedicar um dia próprio durante as três noites em Rabat. Combinar com outros mo
   detail5_content=chellah_fit
 %}
 
-#### Gastronomia local
-
 Tajine de peixe e saladas marroquinas são opções para procurar. R’fissa aparece em referências da culinária nacional e é frequentemente associada a Casablanca; não foi confirmada como especialidade exclusiva de Rabat. Confirmar menu, ingredientes e preço no estabelecimento. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
 
 #### Bairros e hospedagem
@@ -1688,8 +1684,6 @@ Usar como bloco urbano no Dia 16, após a chegada desde Rabat. O Dia 17 fica res
   detail5_title="Como encaixar no roteiro"
   detail5_content=artdeco_fit
 %}
-
-#### Gastronomia local
 
 Peixes e frutos do mar, r’fissa, tajines e pastelaria marroquina são referências para explorar em Casablanca. A oferta real depende do menu de cada estabelecimento; confirmar ingredientes, alergênicos e preço antes de pedir. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
 
@@ -1901,11 +1895,11 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 
 ### Roteiro diário de referência
 
-#### Linha do tempo diária — 19 dias
+#### Linha do tempo diária — 18 dias-base + 2 dias opcionais
 
 {% include trip/daily-timeline.html days=page.days %}
 
-**Lógica da ordem:** Marrakech → travessia do Atlas e Saara → Fez → Rabat → Casablanca. O trecho do deserto é uma travessia de 5 dias/4 noites, não um bate-volta. Fez–Rabat–Casablanca deve ser feito preferencialmente por trem, deixando o carro/motorista para o circuito do Atlas e Saara.
+**Lógica da ordem:** Marrakech → travessia do Atlas e Saara → Fez → Rabat → Casablanca. O trecho do deserto é uma travessia de 5 dias/4 noites, não um bate-volta. Fez–Rabat–Casablanca deve ser feito preferencialmente por trem, deixando o operador/motorista para o circuito do Atlas e Saara. O calendário-base tem 18 dias; os dias 19–20 são reservas de contingência, não visitas programadas.
 
 ### Mapas
 - [Marrakech — medina, Jemaa el-Fna e Palácio Bahia](https://www.google.com/maps/dir/?api=1&origin=Jemaa%20el-Fna&destination=Bahia%20Palace%2C%20Marrakech&travelmode=walking)
