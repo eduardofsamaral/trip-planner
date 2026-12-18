@@ -147,7 +147,7 @@ bases:
     icon: "🏛️"
     icon_label: "Medina e patrimônio histórico"
     nights: 4
-    role: "Base cultural e ponto de partida do bate-volta a Meknes e Volubilis."
+    role: "Base cultural e ponto de partida do bate-volta a Meknes; Volubilis é opcional."
   - name: "Rabat"
     icon: "🏰"
     icon_label: "Capital e patrimônio"
@@ -942,7 +942,7 @@ Tajines de cordeiro/frango e legumes, pão assado localmente, cuscuz e chá são
 #### Atrações e experiências
 
 - Medina de Fez el-Bali, Museu Al Batha, Madraça Bou Inania e curtumes Chouara têm fichas individuais; Al-Attarine permanece complementar, com tarifa e horário a confirmar.
-- Meknes e Volubilis como bate-volta de dia inteiro.
+- Meknes como bate-volta de dia inteiro; Volubilis como extensão opcional.
 
 ##### Atrações de Fez
 
@@ -971,7 +971,7 @@ A medina é uma área urbana habitada, sem horário único; horários dos monume
 A medina tem acesso limitado em trechos estreitos, escadarias e piso irregular; não presumir percurso acessível para cadeira de rodas.
 {% endcapture %}
 {% capture mar_exp_3_fit %}
-Visita nos dias reservados à estadia de quatro noites em Fez; o bate-volta a Meknes e Volubilis ocupa um dia separado.
+Visita nos dias reservados à estadia de quatro noites em Fez; o bate-volta principal a Meknes ocupa um dia separado. Volubilis só entra como extensão opcional se a logística permitir.
 {% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
@@ -1113,7 +1113,7 @@ Funcionamento publicado: 09h–17h. Reconfirmar antes da visita.
 
 #### Bate-voltas e excursões
 
-##### Meknes e Volubilis
+##### Meknes (Volubilis opcional)
 
 {% capture meknes_volubilis_transport %}
 <div class="transport-card" markdown="1">
@@ -1151,16 +1151,16 @@ Bate-volta prioritário desde Fez para conhecer a cidade imperial de Meknes. Vol
   id="meknes-volubilis-visit"
   eyebrow="Bate-volta prioritário desde Fez"
   badge="Dia inteiro"
-  title="Meknes e Volubilis"
-  description="Cidade imperial e patrimônio romano, com retorno à mesma hospedagem em Fez."
-  route="Fez → Meknes → Volubilis → Fez"
+  title="Meknes (Volubilis opcional)"
+  description="Visita à cidade imperial de Meknes, com retorno à mesma hospedagem em Fez; Volubilis é uma extensão opcional."
+  route="Fez → Meknes → Fez (Volubilis opcional)"
   stat1_label="Dinâmica logística"
   stat1_icon="/assets/icons/route.svg"
   stat1_value="Bate-volta · retorno a Fez"
   stat2_label="Tempo por sentido"
   stat2_icon="/assets/icons/timer.svg"
-  stat2_value="1h30–2h até Volubilis"
-  stat2_note="Estimativa porta a porta; trem + transferência rodoviária"
+  stat2_value="35–45 min até Meknes"
+  stat2_note="Tempo ferroviário aproximado entre estações; acesso urbano à parte"
   stat3_label="Modalidade de referência"
   stat3_icon="/assets/icons/car.svg"
   stat3_value="Motorista privado ou trem + táxi/transfer"
@@ -1882,7 +1882,7 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 | Vale do Dades e Gargantas de Todra | C/D/E | Acesso independente depende de transporte interurbano e ligação local | Excursão/motorista do circuito recomendado e praticamente necessário | Visita integrada ao percurso rumo a Merzouga | Confirmar estrada, tempo real, paradas e acesso local. |
 | Merzouga / Erg Chebbi e acampamento no Saara | C/D/E | Requer deslocamento à região e acesso às dunas/acampamento | Circuito com operador e transfer 4x4 ou camelo conforme pacote | Exige pernoite; circuito de 5 dias/4 noites | Confirmar banheiro privativo, água, roupa de cama, refeições, transfer, bagagem, clima/vento e alternativa ao camelo. |
 | Fez — medina, curtumes, Museu Batha e madraças | A/C | Caminhada na medina; acesso independente possível | Guia oficial recomendado para orientação, não obrigatório | Agrupar por setor; ruas estreitas e orientação complexa | ingressos no orçamento detalhado; verificar dias/horários. |
-| Fez → Meknes | B | Trem ONCF e deslocamento local entre estação e centro | Táxi local pode completar o trecho | Meio dia; combinado com Volubilis pode ocupar o dia inteiro | Consultar grade, estação e tarifa ONCF na data. |
+| Fez → Meknes | B | Trem ONCF e deslocamento local entre estação e centro | Táxi local pode completar o trecho | Meio dia; bate-volta principal a Meknes | Consultar grade, estação e tarifa ONCF na data. |
 | Meknes → Volubilis | C/D/E | Não há estação ferroviária no sítio; exige trecho rodoviário local | Táxi/transfer previamente combinado ou motorista para o dia | Reservar tempo de ida/volta e visita; não depender de táxi espontâneo para retorno | Confirmar preço fechado, espera, retorno, horário e clima. |
 | Rabat — Kasbah dos Oudaias, Torre Hassan e Mausoléu de Mohammed V | A | Caminhada e transporte urbano conforme localização do hotel | Guia opcional | Agrupar no mesmo setor | Confirmar restrições e horários. |
 | Rabat — Chellah | B | Transporte urbano/táxi desde a região central | Táxi/transfer local pode simplificar | Reservar tempo próprio | tarifa no orçamento detalhado; confirmar horário, tarifa e fechamentos. |
@@ -1914,7 +1914,7 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 - [Fez → Rabat → Casablanca](https://www.google.com/maps/dir/?api=1&origin=Fes%2C%20Morocco&destination=Casablanca%2C%20Morocco&waypoints=Rabat%2C%20Morocco&travelmode=driving) — mapa de referência; preferir trem nesse trecho.
 - [Rabat — Kasbah dos Oudaias, Torre Hassan e Chellah](https://www.google.com/maps/search/?api=1&query=Kasbah%20des%20Oudaias%20Hassan%20Tower%20Chellah%20Rabat%20Morocco)
 - [Casablanca — Mesquita Hassan II e centro Art Déco](https://www.google.com/maps/search/?api=1&query=Hassan%20II%20Mosque%20Casablanca%20Morocco)
-- [Fez → Meknes → Volubilis](https://www.google.com/maps/dir/?api=1&origin=Fes%2C%20Morocco&destination=Volubilis%2C%20Morocco&waypoints=Meknes%2C%20Morocco&travelmode=driving)
+- [Fez → Meknes](https://www.google.com/maps/dir/?api=1&origin=Fes%2C%20Morocco&destination=Meknes%2C%20Morocco&travelmode=driving) — [extensão opcional a Volubilis](https://www.google.com/maps/dir/?api=1&origin=Meknes%2C%20Morocco&destination=Volubilis%2C%20Morocco&travelmode=driving)
 - [Fez → Chefchaouen (opcional)](https://www.google.com/maps/dir/?api=1&origin=Fes%2C%20Morocco&destination=Chefchaouen%2C%20Morocco&travelmode=driving)
 - [Marrakech → Essaouira (opcional)](https://www.google.com/maps/dir/?api=1&origin=Marrakech%2C%20Morocco&destination=Essaouira%2C%20Morocco&travelmode=driving)
 
