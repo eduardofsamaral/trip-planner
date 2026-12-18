@@ -294,6 +294,48 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn("https://www.gov.uk/foreign-travel-advice/morocco/getting-help", self.trip)
         self.assertIn("https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-contacts-utiles", self.trip)
 
+
+    def test_six_transport_cards_have_comparable_decision_fields(self):
+        cards = re.findall(r'<div class="transport-card"[\\s\\S]*?</div>\\s*</div>', self.trip)
+        self.assertEqual(self.trip.count('class="transport-card"'), 6)
+        for title in (
+            "Marrakech — circulação urbana e chegada",
+            "Marrakech → Fez via Alto Atlas e Saara",
+            "Fez → Meknes → Fez (Volubilis opcional)",
+            "Fez — medina e deslocamentos entre bairros",
+            "Rabat — centro, medina e eixo Rabat–Salé",
+            "Casablanca — centro, Corniche e Mesquita Hassan II",
+        ):
+            self.assertIn(title, self.trip)
+        self.assertEqual(self.trip.count("<strong>Comparação prática:</strong>"), 6)
+        for term in ("bagagem", "preço a confirmar", "cotação", "porta a porta"):
+            self.assertIn(term, self.trip.lower())
+
+    def test_transport_matrix_covers_all_six_cards_and_intercity_legs(self):
+        start = self.trip.index("#### Comparação de modais por trecho")
+        end = self.trip.index("#### Voos internacionais", start)
+        matrix = self.trip[start:end]
+        for route in (
+            "Marrakech — aeroporto e circulação urbana",
+            "Marrakech → Fez via Atlas–Saara",
+            "Fez → Meknes → Fez",
+            "Fez — urbano/medina",
+            "Fez → Rabat",
+            "Rabat — urbano/Rabat–Salé",
+            "Rabat → Casablanca",
+            "Casablanca — urbano",
+            "Centro de Casablanca → CMN",
+        ):
+            self.assertIn(route, matrix)
+        rows = re.findall(r"(?m)^\\| (?!Trecho\\s*\\|)(?![-:| ]+$)[^\\n]+", matrix)
+        self.assertGreaterEqual(len(rows), 9)
+
+    def test_transport_hierarchy_and_public_copy_have_no_internal_audit_heading(self):
+        self.assertNotIn("###### Casablanca", self.trip)
+        self.assertIn("##### Casablanca → aeroporto Mohammed V (CMN)", self.trip)
+        self.assertNotIn("Auditoria editorial das imagens de pratos e estabelecimentos", self.trip)
+        self.assertNotIn("### Créditos e licenças das atrações", self.trip)
+
     def test_food_sections_do_not_claim_unverified_local_offers(self):
         self.assertIn('title="Tajine"', self.trip)
         self.assertIn("O que procurar na medina", self.trip)
