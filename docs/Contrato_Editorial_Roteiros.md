@@ -135,6 +135,7 @@ Manter fora dos painéis locais o que se aplica ao percurso inteiro ou a mais de
 - calendário consolidado e orçamento geral;
 - comparação consolidada de ingressos quando os itens forem diretamente comparáveis;
 - vistos, documentos, seguro, saúde, segurança geral e preparação;
+- apresentar a situação de entrada/visto em painel visual compartilhado quando houver requisitos ou isenções relevantes para a nacionalidade considerada; a seção de preparação mantém o checklist e as instruções complementares.
 - contatos de emergência gerais e fontes transversais.
 
 Uma comparação de transporte que pertença a um bate-volta ou a uma etapa específica do circuito deve permanecer junto dessa unidade, e não ser deslocada para a seção transversal. Bate-voltas não constituem seção transversal: cada bate-volta ou excursão é apresentado dentro da cidade-base ou do circuito que o origina.
@@ -198,6 +199,7 @@ A Skill de Gastronomia governa pesquisa, campos, evidência e componentes; este 
 ### 4.6 Mapas
 
 - Incluir mapas quando ajudarem a compreender a geografia, as bases, os bate-voltas ou a sequência da viagem.
+- Quando houver mapa geral da rota, usar o título editorial comum **“Mapa da rota”** em todos os roteiros. O texto descritivo, os pontos e a representação geográfica variam conforme o destino; o título não.
 - Em roteiros maduros com rota geográfica definida, configurar o mapa integrado do layout por meio do front matter `map`, incluindo sequência, linha da rota e pontos nomeados com coordenadas. O mapa deve contemplar as etapas relevantes de circuitos itinerantes, sem convertê-las em cidades-base.
 - A galeria de abertura deve seguir a regra de cinco imagens da Skill Editorial quando houver cinco imagens relevantes e licenciadas; nunca sacrificar relevância ou licenciamento apenas para atingir a quantidade.
 - Relevância contextual é critério obrigatório para toda imagem publicada (capa, galeria e fichas): a fotografia deve corresponder de modo identificável e verificável ao destino/atração/experiência efetivamente incluído na rota-base. Imagens genéricas ou intercambiáveis, mesmo visualmente atraentes, não substituem imagens específicas; se não houver opção adequada e licenciada, usar fallback neutro e registrar a pendência.
