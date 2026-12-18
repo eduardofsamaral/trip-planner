@@ -1173,6 +1173,61 @@ img { border-radius: 12px; }
 }
 
 
+/* Painéis visuais de síntese: bases, voos, circuito, custos e contatos. */
+.trip-summary-grid,.trip-price-grid,.trip-budget-grid,.emergency-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:.7rem;margin:.85rem 0 1rem}
+.trip-summary-card,.trip-price-card,.trip-budget-grid article,.emergency-grid article{min-width:0;padding:.9rem 1rem;border:1px solid var(--ds-semantic-color-border-subtle);border-radius:var(--ds-semantic-radius-lg);background:var(--ds-semantic-color-surface-card)}
+.trip-summary-card__number{display:inline-block;color:var(--ds-semantic-color-accent-strong);font-size:1.8rem;font-weight:var(--ds-semantic-font-weight-extrabold);line-height:1;font-variant-numeric:tabular-nums}
+.trip-summary-card__unit{margin-left:.35rem;color:var(--ds-semantic-color-text-secondary);font-size:.75rem}
+.trip-summary-card h5{margin:.45rem 0 .3rem;color:var(--ds-semantic-color-text-primary);font-size:1rem}
+.trip-summary-card p,.trip-price-card p{margin:.25rem 0;color:var(--ds-semantic-color-text-secondary);font-size:.82rem;line-height:1.5}
+.trip-summary-card__meta,.trip-price-card small{display:block;margin-top:.55rem;color:var(--ds-semantic-color-text-secondary);font-size:.7rem;line-height:1.45}
+.trip-base-card--circuit{border-color:var(--ds-semantic-color-circuit);background:var(--ds-semantic-color-surface-soft)}
+.trip-summary-total,.trip-summary-callout{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.4rem .9rem;margin:.8rem 0;padding:.85rem 1rem;border-left:3px solid var(--ds-semantic-color-accent-strong);border-radius:0 var(--ds-semantic-radius-md) var(--ds-semantic-radius-md) 0;background:var(--ds-semantic-color-surface-soft)}
+.trip-summary-total strong,.trip-summary-callout strong{color:var(--ds-semantic-color-text-primary)}
+.trip-summary-total span,.trip-summary-callout span{color:var(--ds-semantic-color-text-secondary);font-size:.8rem}
+.trip-summary-callout{display:grid;justify-content:stretch}
+.trip-summary-callout--warning{border-left-color:var(--ds-semantic-color-warning,#a56b25)}
+.trip-excursion-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.5rem;margin:.7rem 0}
+.trip-excursion-facts span{padding:.55rem;border-radius:var(--ds-semantic-radius-sm);background:var(--ds-semantic-color-surface-soft);color:var(--ds-semantic-color-text-secondary);font-size:.75rem}
+.trip-excursion-facts strong{display:block;color:var(--ds-semantic-color-text-primary);font-size:1rem}
+.circuit-stages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin:1rem 0}
+.circuit-stage{min-width:0;padding:1rem;border:1px solid var(--ds-semantic-color-border-subtle);border-radius:var(--ds-semantic-radius-lg);background:var(--ds-semantic-color-surface-card)}
+.circuit-stage__day,.flight-leg__heading>span,.trip-price-card__city,.trip-budget-total>span,.emergency-grid article>span{color:var(--ds-semantic-color-accent-strong);font-size:.68rem;font-weight:var(--ds-semantic-font-weight-extrabold);letter-spacing:.06em}
+.circuit-stage h5{margin:.35rem 0;color:var(--ds-semantic-color-text-primary);font-size:.95rem}
+.circuit-stage__metric{margin:.5rem 0;color:var(--ds-semantic-color-accent-strong);font-size:1.2rem;font-weight:var(--ds-semantic-font-weight-bold)}
+.circuit-stage__metric small{color:var(--ds-semantic-color-text-secondary);font-size:.68rem;font-weight:var(--ds-semantic-font-weight-medium)}
+.circuit-stage p{color:var(--ds-semantic-color-text-secondary);font-size:.8rem;line-height:1.5}
+.circuit-stage__overnight{display:block;margin-top:.6rem;padding-top:.55rem;border-top:1px solid var(--ds-semantic-color-border-subtle);color:var(--ds-semantic-color-text-secondary);font-size:.72rem}
+.circuit-stage--highlight{border-color:var(--ds-semantic-color-circuit);background:var(--ds-semantic-color-surface-soft)}
+.circuit-stage--long{border-color:var(--ds-semantic-color-warning,#a56b25)}
+.flight-comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin:1rem 0}
+.flight-leg{min-width:0;padding:.85rem;border:1px solid var(--ds-semantic-color-border-subtle);border-radius:var(--ds-semantic-radius-lg);background:var(--ds-semantic-color-surface-soft)}
+.flight-leg__heading{margin-bottom:.65rem}
+.flight-leg__heading h5{margin:.2rem 0;color:var(--ds-semantic-color-text-primary);font-size:1rem}
+.flight-option{min-width:0;margin-top:.55rem;padding:.75rem;border:1px solid var(--ds-semantic-color-border-subtle);border-radius:var(--ds-semantic-radius-md);background:var(--ds-semantic-color-surface-card)}
+.flight-option--preferred{border-color:var(--ds-semantic-color-accent-strong)}
+.flight-option--conditional{border-style:dashed}
+.flight-option__route{display:flex;align-items:center;justify-content:space-between;gap:.35rem;color:var(--ds-semantic-color-text-secondary);font-size:.75rem}
+.flight-option__route strong{color:var(--ds-semantic-color-text-primary);font-size:.9rem}
+.flight-option__title{margin-top:.45rem;color:var(--ds-semantic-color-text-primary);font-weight:var(--ds-semantic-font-weight-bold);font-size:.85rem}
+.flight-option__time{margin:.15rem 0;color:var(--ds-semantic-color-accent-strong);font-size:1.12rem;font-weight:var(--ds-semantic-font-weight-extrabold);font-variant-numeric:tabular-nums}
+.flight-option p{margin:.3rem 0;color:var(--ds-semantic-color-text-secondary);font-size:.76rem;line-height:1.48}
+.flight-option__tag{display:inline-block;margin-top:.35rem;padding:.18rem .45rem;border-radius:var(--ds-semantic-radius-pill);background:var(--ds-semantic-color-surface-soft);color:var(--ds-semantic-color-text-secondary);font-size:.65rem;font-weight:var(--ds-semantic-font-weight-bold)}
+.trip-price-card>strong{display:block;margin:.35rem 0 .1rem;color:var(--ds-semantic-color-text-primary);font-size:1.45rem;font-variant-numeric:tabular-nums}
+.trip-price-card>span:not(.trip-price-card__city){color:var(--ds-semantic-color-text-secondary);font-size:.7rem}
+.trip-budget-panel{margin:1rem 0;padding:.9rem;border:1px solid var(--ds-semantic-color-border-subtle);border-radius:var(--ds-semantic-radius-lg);background:var(--ds-semantic-color-surface-soft)}
+.trip-budget-total{display:grid;gap:.2rem;padding:.6rem .7rem .9rem;border-bottom:1px solid var(--ds-semantic-color-border-subtle)}
+.trip-budget-total strong{color:var(--ds-semantic-color-text-primary);font-size:clamp(1.5rem,4vw,2.1rem);font-variant-numeric:tabular-nums}
+.trip-budget-total small{color:var(--ds-semantic-color-text-secondary);font-size:.75rem}
+.trip-budget-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));margin-bottom:0}
+.trip-budget-grid article span{display:block;color:var(--ds-semantic-color-text-secondary);font-size:.72rem}
+.trip-budget-grid article strong{display:block;margin:.3rem 0;color:var(--ds-semantic-color-text-primary);font-size:.95rem;font-variant-numeric:tabular-nums}
+.trip-budget-grid article small{color:var(--ds-semantic-color-text-secondary);font-size:.68rem}
+.emergency-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr))}
+.emergency-grid article strong{display:block;margin:.35rem 0;color:var(--ds-semantic-color-text-primary);font-size:1.25rem;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.emergency-grid article small{display:block;color:var(--ds-semantic-color-text-secondary);font-size:.7rem;line-height:1.4}
+@media(max-width:680px){.circuit-stages,.flight-comparison,.trip-summary-grid,.trip-price-grid,.trip-budget-grid,.emergency-grid{grid-template-columns:minmax(0,1fr)}}
+
 /* Correções responsivas identificadas na revisão visual do roteiro do Egito */
 @media (max-width: 640px) {
   .trip-content > table {
