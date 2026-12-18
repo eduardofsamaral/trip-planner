@@ -137,8 +137,8 @@ class VisitGroupTabsTests(unittest.TestCase):
     def test_markdown_comparison_tables_are_responsive(self):
         tables = list(re.finditer(r"(?m)^\|.*\|\n\|[-:| ]+\|\n(?:^\|.*\|\n?)+", self.trip))
         # A matriz de comparação de modais acrescenta uma quarta tabela ao roteiro.
-        self.assertEqual(len(tables), 4)
-        self.assertIn("| Trecho | Modal-base / recomendação atual |", self.trip)
+        self.assertEqual(len(tables), 3)
+        self.assertIn("| Trecho | Modal-base | Alternativas | Síntese comparativa |", self.trip)
         for table in tables:
             before = self.trip[:table.start()].rstrip().splitlines()[-1]
             after = self.trip[table.end():].lstrip().splitlines()[0]
@@ -154,8 +154,8 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn('class="emergency-grid"', self.trip)
         self.assertIn("TAP via Lisboa", self.trip)
         self.assertIn("Iberia via Madri", self.trip)
-        self.assertIn("Dia 4, cerca de 4–5 h até Midelt", self.trip)
-        self.assertIn("Dia 5, cerca de 3–4 h até Fez", self.trip)
+        self.assertIn("Dia 4: 4–5 h até Midelt", self.trip)
+        self.assertIn("Dia 5: 3–4 h até Fez", self.trip)
         self.assertIn("16 noites no destino", self.trip)
 
     def test_daily_schedule_uses_structured_timeline_and_preserves_night_count(self):
@@ -284,7 +284,7 @@ class VisitGroupTabsTests(unittest.TestCase):
     def test_morocco_transport_references_are_dated_and_not_presented_as_quotes(self):
         self.assertIn("2h59 entre estações", self.trip)
         self.assertIn("1h06 entre Rabat Ville e Casablanca", self.trip)
-        self.assertIn("06h50 e 22h50", self.trip)
+        self.assertIn("06h50–22h50", self.trip)
         self.assertIn("60 MAD em 2ª classe / 80 MAD em 1ª", self.trip)
         self.assertIn("não equivalem a uma cotação para outubro/2027", self.trip)
 
