@@ -1373,11 +1373,12 @@ img { border-radius: 12px; }
 .atlas-alert--critical {
   border-width: var(--ds-semantic-border-width);
   border-left-width: 4px;
-  border-color: var(--ds-semantic-color-border-warning);
-  border-left-color: var(--ds-semantic-color-text-warning-strong);
-  background: var(--ds-semantic-color-surface-warning);
-  color: var(--ds-semantic-color-text-warning);
+  border-color: var(--ds-semantic-color-border-danger);
+  border-left-color: var(--ds-semantic-color-text-danger);
+  background: var(--ds-semantic-color-surface-danger);
+  color: var(--ds-semantic-color-text-danger);
 }
+.atlas-alert--critical .atlas-alert__title { color: var(--ds-semantic-color-text-danger); }
 .region-card__caution,
 .stay-card__caution { margin-top: .55rem; }
 .region-card__caution p,
