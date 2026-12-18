@@ -1,14 +1,14 @@
 ---
 number: "06"
-title: "América do Sul"
+title: "Chile"
 region: "América do Sul"
-countries: ["Chile", "Peru", "Argentina"]
+countries: ["Chile"]
 status: "ideia"
 start_city: "Recife"
 end_city: "Recife"
 ---
 
-# Viagem 6 --- América do Sul: Atacama, Peru e Patagônia
+# Viagem 6 --- Chile: Deserto do Atacama
 
 > Documento individual do Atlas Pessoal de Viagens.
 > Base: Recife (REC). Duração máxima: 30 dias corridos, incluindo ida, deslocamentos e retorno.
@@ -19,36 +19,30 @@ end_city: "Recife"
 
 ## Visão rápida da viagem
 
-- **Viagem:** América do Sul.
+- **Viagem:** Chile — Deserto do Atacama.
 - **Estado:** consultar o estado registrado na ficha de decisão; não há classificação resumida no cabeçalho.
 - **Origem e retorno:** Recife (REC). **Limite:** 30 dias corridos, incluindo voos, conexões e deslocamentos.
 
 ## Sumário
 
-- [Mapas do grupo](#mapas-do-grupo)
-- [6A. Atacama e Peru](#6a-atacama-e-peru)
-- [6B. Patagônia argentina](#6b-patagônia-argentina)
+- [Mapa do roteiro](#mapa-do-roteiro)
+- [Atacama](#deserto-do-atacama)
 
 
 ---
 
-**Duração inicial para estudo:** 18--25 dias se combinados; preferível
-dividir em duas viagens para aproveitar melhor.
+**Duração inicial para estudo:** 7--10 dias no Chile, sem incluir voos internacionais. Validar a duração porta a porta a partir de Recife antes de consolidar o roteiro.
 
 
-### Mapas do grupo
+### Mapa do roteiro
 
-**6A. Atacama e Peru**
+**Chile — Deserto do Atacama**
 - [Ver mapa: San Pedro de Atacama e atrações do deserto](https://www.google.com/maps/search/?api=1&query=San%20Pedro%20de%20Atacama%20Valle%20de%20la%20Luna%20Lagunas%20Altiplanicas%20Geysers%20del%20Tatio%20Chile)
-- [Ver mapa: Cusco, Vale Sagrado, Ollantaytambo e Machu Picchu](https://www.google.com/maps/search/?api=1&query=Cusco%20Sacred%20Valley%20Ollantaytambo%20Machu%20Picchu%20Peru)
 
-**6B. Patagônia argentina**
-- [Ver mapa: Ushuaia e Parque Nacional Tierra del Fuego](https://www.google.com/maps/search/?api=1&query=Ushuaia%20Tierra%20del%20Fuego%20National%20Park%20Argentina)
-- [Ver mapa: El Calafate, Perito Moreno e El Chaltén](https://www.google.com/maps/search/?api=1&query=El%20Calafate%20Perito%20Moreno%20El%20Chalten%20Argentina)
 
-> Os mapas mostram núcleos regionais. Atacama–Peru e Ushuaia–El Calafate exigem conexões aéreas e/ou terrestres próprias.
+> Este documento cobre somente o Chile. Peru e Patagônia passam a ter documentos independentes: [Peru](15_peru.md) e [Patagônia](16_patagonia.md).
 
-### 6A. Atacama e Peru
+### Deserto do Atacama
 
   -----------------------------------------------------------------------
   Cidade-base       Lugar / atração   Categoria         Observações
@@ -75,29 +69,9 @@ dividir em duas viagens para aproveitar melhor.
                     vila                                Machu Picchu
   -----------------------------------------------------------------------
 
-### 6B. Patagônia argentina
+### Escopo excluído deste roteiro
 
-  -----------------------------------------------------------------------
-  Cidade-base       Lugar / atração   Categoria         Observações
-  ----------------- ----------------- ----------------- -----------------
-  Ushuaia           Parque Nacional   Natureza          Prioridade
-                    Tierra del Fuego                    
+- Peru (Cusco, Vale Sagrado e Machu Picchu): consultar [Viagem 15 — Peru](15_peru.md).
+- Patagônia (Ushuaia, El Calafate e El Chaltén): consultar [Viagem 16 — Patagônia](16_patagonia.md).
 
-  Ushuaia           Canal Beagle      Passeio de barco  Pesquisar
-                                      / natureza        operadores
-
-  El Calafate       Glaciar Perito    Natureza          Prioridade
-                    Moreno                              
-
-  El Calafate       El Chaltén        Bate-volta ou     Avaliar distância
-                                      pernoite          e trilhas
-  -----------------------------------------------------------------------
-
-**Estrutura preliminar:** Atacama e Peru formam um eixo andino; Ushuaia
-e El Calafate formam uma viagem patagônica. A Patagônia exige atenção às
-distâncias e aos voos internos.
-
-**Pontos a pesquisar:** aclimatação à altitude; temporada de cada
-passeio; permissões e ingressos de Machu Picchu; transporte até Aguas
-Calientes; voos entre regiões; aluguel de carro e condições de estrada
-na Patagônia.
+A separação evita combinar regiões distantes e permite planejar três viagens independentes, cada uma respeitando o limite de 30 dias corridos porta a porta.
