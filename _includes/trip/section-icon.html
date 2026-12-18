@@ -31,12 +31,10 @@
       {%- assign section_icon = "calendar-check.svg" -%}
     {%- endif -%}
   {%- when "food" -%}
-    {%- if section_title contains "ingrediente" or section_title contains "composição" or section_title contains "o que leva" or section_title contains "contém" -%}
+    {%- if section_title contains "ingrediente" or section_title contains "composição" or section_title contains "contém" -%}
       {%- assign section_icon = "leaf.svg" -%}
     {%- elsif section_title contains "preparo" or section_title contains "preparação" or section_title contains "produção" or section_title contains "feito" -%}
       {%- assign section_icon = "cooking-pot.svg" -%}
-    {%- elsif section_title contains "como pedir" -%}
-      {%- assign section_icon = "shopping-bag.svg" -%}
     {%- elsif section_title contains "experiência" or section_title contains "sabor" or section_title contains "serviço" or section_title contains "consumo" -%}
       {%- assign section_icon = "utensils.svg" -%}
     {%- elsif section_title contains "onde " or section_title contains "endereço" or section_title contains "localização" -%}
