@@ -20,7 +20,7 @@ editorial_title: "Marrocos"
 editorial_subtitle: "Entre o Atlas, as medinas e as dunas do Saara"
 editorial_summary: >-
   Marrakech, a travessia de cinco dias pelo Alto Atlas e Saara, Fez, Rabat e Casablanca em uma rota contínua. Essaouira e Chefchaouen permanecem extensões opcionais, fora do percurso-base.
-status_label: "Em planejamento · sem reservas"
+status_label: "Roteiro principal definido · operador e reservas pendentes"
 budget_note: "Orçamento pendente de recálculo: R$ 28.700–38.300 era a estimativa do circuito anterior de 4 dias/3 noites e não representa a nova recomendação de 5 dias/4 noites. Cotar o operador e a noite em Midelt antes de atualizar o total."
 facts:
   - key: "duration"
@@ -842,7 +842,7 @@ Foto: Manuel Heinemann, 13/03/2010, Wikimedia Commons, CC BY-SA 3.0 (também pub
 <article class="circuit-stage circuit-stage--highlight"><span class="circuit-stage__day">DIA 5</span><h5>Midelt → Ifrane → Fez</h5><div class="circuit-stage__metric">3–4 h <small>estimativa de estrada, sem paradas</small></div><p>Trecho final mais curto, com parada em Ifrane apenas se o ritmo e as condições permitirem. Chegada a Fez para check-in e descanso.</p><span class="circuit-stage__overnight">Chegada e hospedagem: Fez · noite 1/4</span></article>
 </div>
 <div class="trip-summary-callout"><strong>Pernoites a exigir na proposta do operador</strong><span>1 noite na região de Dades/Ouarzazate + 2 noites em Merzouga + 1 noite em Midelt. O pacote deve identificar as quatro hospedagens, endereços e configuração de quarto/tenda. A noite em Midelt é a principal mudança logística e ainda não está contratada.</span></div>
-<div class="trip-summary-callout trip-summary-callout--warning"><strong>Recomendação de ritmo</strong><span>A versão de 5 dias passa a ser a recomendação principal: divide o retorno em Merzouga–Midelt e Midelt–Fez, reduzindo a concentração de estrada no último dia. Há oferta pública de circuito de 5 dias Marrakech–Fez em formato privado ou compartilhado, com rota via Midelt e preço anunciado desde €235/pessoa; outra oferta descreve duas noites em Merzouga e Midelt, mas em formato privado. Portanto, a configuração de quatro pernoites (Dades/Ouarzazate + duas em Merzouga + Midelt) é a preferência a solicitar, não um pacote compartilhado já confirmado. Confirmar por escrito disponibilidade, tamanho do grupo, distribuição das noites, banheiro privativo e preço final; a alternativa de 4 dias fica como opção mais curta, menos confortável.</span></div>
+<div class="trip-summary-callout trip-summary-callout--warning"><strong>Recomendação de ritmo</strong><span>A versão de 5 dias está aprovada como parte do roteiro principal: divide o retorno em Merzouga–Midelt e Midelt–Fez, reduzindo a concentração de estrada no último dia. Há oferta pública de circuito de 5 dias Marrakech–Fez em formato privado ou compartilhado, com rota via Midelt e preço anunciado desde €235/pessoa; outra oferta descreve duas noites em Merzouga e Midelt, mas em formato privado. Portanto, a configuração de quatro pernoites (Dades/Ouarzazate + duas em Merzouga + Midelt) é a preferência a solicitar, não um pacote compartilhado já confirmado. Confirmar por escrito disponibilidade, tamanho do grupo, distribuição das noites, banheiro privativo e preço final; a alternativa de 4 dias fica como opção mais curta, menos confortável.</span></div>
 
 Valores e pendências de ingressos estão no planejamento transversal e no orçamento detalhado.
 
@@ -1999,7 +1999,7 @@ Valores de referência para adultos estrangeiros, consultados em dezembro de 202
 
 **Subtotal de ingressos com preços confirmados:** 1.840 MAD para o casal (aprox. R$ 1.030), incluindo as cinco atrações principais de Marrakech, Batha, Dar Jamai, Volubilis, Chellah e visita guiada à Mesquita Hassan II. Acrescentar uma provisão de 100–200 MAD para as duas madraças de Fez, sujeita à confirmação no local. O orçamento prudente de atrações fica em **R$ 1.100–1.300 para o casal**, sem guias privados.
 
-O roteiro recomendado contempla 3 noites em Marrakech, 4 noites durante a excursão (incluídas no pacote), 4 noites em Fez, 3 noites em Rabat e 2 noites em Casablanca: 16 noites no destino, sendo 12 fora da excursão. A saída de Fez para Rabat ocorre no Dia 13; Chellah ocupa o Dia 15 inteiro e a transferência para Casablanca fica para o Dia 16.
+O roteiro principal aprovado contempla 3 noites em Marrakech, 4 noites durante a excursão (incluídas no pacote), 4 noites em Fez, 3 noites em Rabat e 2 noites em Casablanca: 16 noites no destino, sendo 12 fora da excursão. A saída de Fez para Rabat ocorre no Dia 13; Chellah ocupa o Dia 15 inteiro e a transferência para Casablanca fica para o Dia 16.
 
 <div class="trip-budget-panel"><div class="trip-budget-total"><span>ORÇAMENTO · 2 PESSOAS</span><strong>A recalcular</strong><small>Faixa anterior: R$ 28.700–38.300 para o circuito de 4 dias/3 noites; não aplicável à nova versão sem cotação.</small></div>
 <div class="trip-budget-grid">
@@ -2184,7 +2184,7 @@ As referências de passagens (KAYAK/Trip.com), excursão, ingressos e câmbio fo
 #### Pendências para a próxima rodada
 - Definir datas aproximadas de ida e volta para pesquisar o multi-city REC–RAK / CMN–REC; a sugestão anterior de 1–17 de outubro de 2027 é apenas exemplo, não data aprovada.
 - Validar voo que cumpra as regras de conexão para brasileiros, com duração porta a porta e bilhete protegido.
-- Confirmar operador, tamanho do grupo, itinerário, três hospedagens, banheiro privativo, refeições, bagagem, transfers, seguro e cancelamento do circuito compartilhado.
+- Cotar e confirmar operador compartilhado de 5 dias/4 noites, tamanho do grupo, itinerário, quatro hospedagens (incluindo Midelt), banheiro privativo, refeições, bagagem, transfers, seguro e cancelamento.
 - [ ] Confirmar o horário do trem Fez–Rabat para o Dia 13 e a logística de chegada à hospedagem; manter 4 noites em Fez e 16 noites no destino.
 - Pesquisar e comparar hospedagens por base segundo o checklist da seção 4; ainda não há shortlist verificada.
 - Reconfirmar preços de atrações, horários, trens ONCF, vistos, segurança, clima do Atlas e contatos de emergência antes de reservar.
@@ -2194,6 +2194,10 @@ As referências de passagens (KAYAK/Trip.com), excursão, ingressos e câmbio fo
 <!-- PUBLIC:END -->
 
 ### Histórico de alterações
+
+**18/12/2026 — aprovação do circuito principal:** aprovada a travessia Atlas–Saara de 5 dias/4 noites, incluindo pernoite em Midelt, como parte do roteiro principal de Marrocos. A viagem fica com 16 noites no destino (3 Marrakech + 4 circuito + 4 Fez + 3 Rabat + 2 Casablanca), cerca de 19–21 dias porta a porta. A decisão define o itinerário, não uma reserva: operador compartilhado, distribuição exata das quatro hospedagens, inclusões e preço ainda precisam ser confirmados. Orçamento anterior suspenso até cotação.
+
+
 
 - **13/12/2026 — padronização visual das seções 9 e 10:** acrescentadas fichas editoriais às atrações ilustradas, fichas gastronômicas para os pratos fotografados e auditoria das imagens de estabelecimentos. Fotos de pratos foram explicitamente separadas de fotos de restaurantes; a imagem de tourtière foi retirada por não representar de forma comprovada o prato tradicional. Dados operacionais e menus não confirmados foram marcados como pendentes. Rotas, bases, noites e decisões preservadas.
 - **12/12/2026 — aplicação editorial da Skill 1.33:** separadas as seções de atrações por cidade/região e gastronomia; movida a classificação de acesso/excursões para depois delas; renumeradas as seções seguintes e atualizados os links principais. Rotas, bases, noites e decisões preservadas. Galerias de abertura e imagens de atrações e culinária foram atualizadas; créditos e licenças foram registrados.
