@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 1.3  
+**Versão:** 1.4  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -167,6 +167,22 @@ Uma comparação de transporte que pertença a um bate-volta ou a uma etapa espe
 
 ### 4.3 Gastronomia e restaurantes
 
+A organização padrão é **contextualizada por cidade-base ou circuito**, com camada transversal excepcional — não uma seção gastronômica obrigatória em todos os roteiros.
+
+- **Pratos e bebidas (FoodCard):** ficam no painel do agrupamento em que o viajante pode procurá-los/experimentá-los. Classificar corretamente a relação com o destino (especialidade da cidade, regional, culinária nacional ou popular na cidade); não atribuir origem local sem evidência.
+- **Restaurantes e mercados (RestaurantCard):** ficam exclusivamente no agrupamento geográfico onde estão localizados. A ficha documenta o estabelecimento e sua oferta; não deve ser duplicada em outros painéis.
+- **Experiências gastronômicas:** ficam junto à atração, etapa ou circuito que as origina. Uma experiência regional que atravesse várias bases pode ser sintetizada em bloco transversal, desde que tenha utilidade própria e não replique fichas locais.
+- **Conteúdo transversal:** usar somente para panorama cultural ou experiência compartilhada por várias etapas, quando isso acrescentar contexto. Não criar catálogo nacional paralelo nem seção vazia para cumprir estrutura.
+- **Repetição de pratos:** manter uma ficha principal. Em outra cidade, usar referência curta; criar ficha local distinta apenas quando houver variação regional/local relevante, oferta pesquisada ou experiência diferente sustentada por fontes.
+- **Relação prato–restaurante:** FoodCard explica preparação, contexto, ingredientes e alergênicos; RestaurantCard registra endereço, menu, preço, funcionamento, pagamento e evidência. Referenciar o estabelecimento no FoodCard quando houver evidência específica, sem copiar sua ficha.
+- **Maturidade da evidência:** distinguir menu confirmado, oferta indicada não confirmada, especialista na culinária com prato não confirmado e não encontrado. Não converter popularidade ou reputação do restaurante em confirmação de oferta.
+- **Ausência de dados:** não criar card vazio nem lista genérica para preencher seção. Uma indicação curta de pratos a procurar pode permanecer em texto se ainda não houver base suficiente para FoodCard; declarar a lacuna.
+- **Ordem editorial:** gastronomia permanece subordinada às atrações e excursões, sem perder alertas de alergênicos, restrições, fontes ou condições decisórias.
+
+A Skill de Gastronomia governa pesquisa, campos, evidência e componentes; este contrato governa apenas a associação editorial e a não duplicação.
+
+
+
 - FoodCard representa prato/bebida e usa o contrato de subseções da Skill de Gastronomia.
 - RestaurantCard representa estabelecimento e mantém oferta/menu, preços, funcionamento, endereço/contato, pagamento e fontes.
 - Gastronomia tem hierarquia visual secundária em relação às atrações; não omitir pratos, alergênicos, fontes ou condições para reduzir o volume da página.
@@ -255,4 +271,4 @@ O fluxo aprovado para esta rodada é:
 4. Após aprovação do piloto, migrar os roteiros complexos (China, Japão e Coreia) e depois os demais em ondas por maturidade.
 5. Manter roteiros apenas desejados ou em avaliação em formato proporcional ao estágio; não fabricar conteúdo para fazê-los parecer completos.
 
-**Registro de versão:** 1.3 — estabelece arquitetura global flexível, leitura rápida, ficha sazonal visual e compacta, associação geográfica dos bate-voltas e atribuição de imagens junto às figuras.
+**Registro de versão:** 1.4 — consolida a arquitetura global flexível, leitura rápida, decisão sazonal compacta, associação geográfica dos bate-voltas, atribuição junto às imagens e gastronomia contextualizada por agrupamento, com camada transversal excepcional.
