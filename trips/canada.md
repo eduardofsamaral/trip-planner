@@ -16,7 +16,7 @@ summary: "Montreal, Quebec City, Ottawa e Toronto, com Niagara Falls como bate-v
 end_city: "Recife"
 ---
 
-# Viagem 08 — Canadá: Montreal, Quebec City, Ottawa e Toronto
+# Canadá: Montreal, Quebec City, Ottawa e Toronto
 
 > Documento individual do Atlas Pessoal de Viagens.  
 > **Status:** Roteiro-base aprovado para orçamento: outono/2027, 16 noites no Canadá, Montreal → Quebec City → Ottawa → Toronto e Niagara Falls como bate-volta. Datas e preços ainda são estimativas; nenhuma reserva foi feita.  

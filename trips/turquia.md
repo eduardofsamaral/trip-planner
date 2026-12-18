@@ -13,7 +13,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Fairy_Chimneys,_Cappadoci
 cover_license: "CC BY-SA 4.0"
 ---
 
-# Nova viagem — Turquia: impérios, Anatólia e costa do Egeu e Mediterrâneo
+# Turquia: impérios, Anatólia e costa do Egeu e Mediterrâneo
 
 > Documento individual do Atlas Pessoal de Viagens.
 > Base: Recife (REC). Duração máxima: 30 dias corridos, incluindo voos, conexões e deslocamentos.

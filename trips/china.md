@@ -16,7 +16,7 @@ summary: "Uma rota por Beijing, Xi’an, Chengdu, Jiuzhaigou, Huanglong, Zhangji
 end_city: "Recife"
 ---
 
-# Viagem 1 — China: história, natureza e paisagens
+# China: história, natureza e paisagens
 
 > Documento individual do Atlas Pessoal de Viagens.
 > Base: Recife (REC). Duração máxima: 30 dias corridos, incluindo ida, deslocamentos e retorno.

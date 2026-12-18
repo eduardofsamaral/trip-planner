@@ -16,7 +16,7 @@ summary: "Uma viagem de primavera entre Jeju, Busan, Gyeongju, Daegu e Seul, com
 end_city: "Recife"
 ---
 
-# Viagem 12 — Coreia do Sul: primavera, patrimônio e litoral
+# Coreia do Sul: primavera, patrimônio e litoral
 
 > Documento individual do Atlas Pessoal de Viagens. Base: Recife (REC); máximo de 30 dias corridos, incluindo voos e deslocamentos.
 

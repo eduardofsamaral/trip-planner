@@ -16,7 +16,7 @@ summary: "Uma jornada pelo Japão histórico e montanhoso, de Tóquio e Fuji a K
 end_city: "Recife"
 ---
 
-# Viagem 02 — Japão: história e cultura tradicional
+# Japão: história e cultura tradicional
 
 > Documento individual do Atlas Pessoal de Viagens. **Status: Pesquisando / roteiro em estruturação.** A separação do Japão e da Coreia do Sul foi solicitada; cidades e sequência abaixo são propostas de planejamento, não reservas.
 >

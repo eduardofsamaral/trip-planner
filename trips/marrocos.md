@@ -16,7 +16,7 @@ summary: "Marrakech, travessia do Atlas e Saara, Fez, Rabat e Casablanca em uma 
 end_city: "Recife"
 ---
 
-# Viagem 10 — Marrocos: cidades imperiais, Atlas e deserto do Saara
+# Marrocos: cidades imperiais, Atlas e deserto do Saara
 
 > Documento individual do Atlas Pessoal de Viagens.
 > Base: Recife (REC). Duração máxima: 30 dias corridos, incluindo ida, deslocamentos e retorno.

@@ -14,7 +14,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Aurora_Borealis_Tromsø_N
 cover_license: "CC BY-SA 2.0"
 ---
 
-# Viagem 4 --- Aurora Boreal
+# Aurora Boreal
 
 > Documento individual do Atlas Pessoal de Viagens.
 > Base: Recife (REC). Duração máxima: 30 dias corridos, incluindo ida, deslocamentos e retorno.

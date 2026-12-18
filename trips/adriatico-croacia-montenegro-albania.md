@@ -16,7 +16,7 @@ cover_license: "CC BY-SA 4.0"
 summary: "Rota pelo Adriático e pelos Bálcãs Ocidentais, de Tirana a Veneza, com oito bases, preferência por transporte público e bate-volta a Plitvice desde Zadar."
 ---
 
-# Viagem 14 — Adriático e Bálcãs Ocidentais: Albânia, Montenegro, Croácia, Eslovênia e Veneza
+# Adriático e Bálcãs Ocidentais: Albânia, Montenegro, Croácia, Eslovênia e Veneza
 
 > Documento individual do Atlas Pessoal de Viagens. Origem e retorno padrão: Recife (REC). Limite absoluto: 30 dias corridos, incluindo voos, conexões, fronteiras e deslocamentos. Status: **em planejamento**. Nenhuma passagem, hospedagem ou excursão reservada.
 

@@ -66,20 +66,20 @@ A elegibilidade para comparação sazonal exige pelo menos 7 dos 9 critérios n�
 
 | Nº | Viagem | Documento |
 |---:|---|---|
-| 01 | China | [Abrir](./trips/01_china.md) |
-| 02 | Japão | [Abrir](./trips/02_japao.md) |
-| 03 | Dolomitas, Cinque Terre, Suíça e Floresta Negra | [Abrir](./trips/03_dolomitas-cinque-terre-suica-floresta-negra.md) |
-| 04 | Aurora Boreal | [Abrir](./trips/04_aurora-boreal.md) |
+| 01 | China | [Abrir](./trips/china.md) |
+| 02 | Japão | [Abrir](./trips/japao.md) |
+| 03 | Dolomitas, Cinque Terre, Suíça e Floresta Negra | [Abrir](./trips/dolomitas-cinque-terre-suica-floresta-negra.md) |
+| 04 | Aurora Boreal | [Abrir](./trips/aurora-boreal.md) |
 | 05 | Egito | [Abrir](./trips/egito.md) |
 | 06 | Chile — Atacama | [Abrir](./trips/chile.md) |
-| 07 | México — Yucatán | [Abrir](./trips/07_mexico-yucatan.md) |
-| 08 | Canadá | [Abrir](./trips/08_canada.md) |
+| 07 | México — Yucatán | [Abrir](./trips/mexico-yucatan.md) |
+| 08 | Canadá | [Abrir](./trips/canada.md) |
 | 09 | São Petersburgo e Moscou | [Abrir](./trips/sao-petersburgo-moscou.md) |
-| 10 | Marrocos | [Abrir](./trips/10_marrocos.md) |
-| 11 | Turquia | [Abrir](./trips/11_turquia.md) |
-| 12 | Coreia do Sul | [Abrir](./trips/12_coreia-do-sul.md) |
-| 13 | França — Paris, Normandia e Monte Saint-Michel | [Abrir](./trips/13_franca-normandia-monte-saint-michel.md) |
-| 14 | Adriático e Bálcãs Ocidentais | [Abrir](./trips/14_adriatico-croacia-montenegro-albania.md) |
+| 10 | Marrocos | [Abrir](./trips/marrocos.md) |
+| 11 | Turquia | [Abrir](./trips/turquia.md) |
+| 12 | Coreia do Sul | [Abrir](./trips/coreia-do-sul.md) |
+| 13 | França — Paris, Normandia e Monte Saint-Michel | [Abrir](./trips/franca-normandia-monte-saint-michel.md) |
+| 14 | Adriático e Bálcãs Ocidentais | [Abrir](./trips/adriatico-croacia-montenegro-albania.md) |
 | 15 | Peru | [Abrir](./trips/peru.md) |
 | 16 | Patagônia | [Abrir](./trips/patagonia.md) |
 

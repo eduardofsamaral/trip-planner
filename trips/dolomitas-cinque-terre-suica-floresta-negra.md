@@ -15,7 +15,7 @@ summary: "Dolomitas, Riviera Italiana, Suíça e Floresta Negra, com bases, noit
 end_city: "Recife"
 ---
 
-# Viagem 03 — Alpes, Riviera Italiana e Floresta Negra
+# Alpes, Riviera Italiana e Floresta Negra
 
 > Documento individual do Atlas Pessoal de Viagens.  
 > Origem e retorno: Recife (REC). Limite: 30 dias corridos, incluindo voos, conexões e deslocamentos.  

@@ -13,7 +13,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Cenote_Ik-Kil.jpg"
 cover_license: "CC BY-SA 4.0"
 ---
 
-# Viagem 7 --- México: Yucatán, Chichén Itzá e cenotes
+# México: Yucatán, Chichén Itzá e cenotes
 
 > Documento individual do Atlas Pessoal de Viagens.
 > Base: Recife (REC). Duração máxima: 30 dias corridos, incluindo ida, deslocamentos e retorno.
