@@ -134,6 +134,15 @@ class VisitGroupTabsTests(unittest.TestCase):
         for credit in ("El_Badi_Palace.jpg", "La_Chouara_Tannery.jpg", "Hassan_Tower_Rabat.jpg", "Chellah,_Rabat.jpg", "Casablanca_Art_Deco"):
             self.assertIn(credit, self.trip)
 
+    def test_markdown_comparison_tables_are_responsive(self):
+        tables = list(re.finditer(r"(?m)^\\|.*\\|\\n\\|[-:| ]+\\|\\n(?:^\\|.*\\|\\n?)+", self.trip))
+        self.assertEqual(len(tables), 13)
+        for table in tables:
+            before = self.trip[:table.start()].rstrip().splitlines()[-1]
+            after = self.trip[table.end():].lstrip().splitlines()[0]
+            self.assertEqual(before, '<div class="table-scroll" markdown="1">')
+            self.assertEqual(after, "</div>")
+
     def test_national_food_content_remains_transversal(self):
         self.assertIn("### Gastronomia marroquina — referências transversais", self.trip)
         self.assertIn('title="Tajine"', self.trip)
