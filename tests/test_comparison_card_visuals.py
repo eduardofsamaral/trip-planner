@@ -153,15 +153,15 @@ class ComparisonCardVisualTests(unittest.TestCase):
 
     def test_caution_panels_share_background_and_severity_styles(self):
         for selector in (
-            ".atlas-caution",
-            ".atlas-caution--warning",
-            ".atlas-caution--critical",
+            ".atlas-alert",
+            ".atlas-alert--warning",
+            ".atlas-alert--critical",
         ):
             self.assertRegex(SCSS, re.escape(selector) + r"\s*\{[^}]*background:")
         for path, component_class in (
-            ("_includes/trip/stay-card.html", "atlas-caution--{{ caution_level | escape }}"),
-            ("_includes/trip/food-card.html", "atlas-caution atlas-caution--warning food-card__caution"),
-            ("_includes/trip/restaurant-card.html", "atlas-caution atlas-caution--warning restaurant-card__caution"),
+            ("_includes/trip/stay-card.html", "components/alert.html class=\"stay-card__caution\" severity=stay.caution_level"),
+            ("_includes/trip/food-card.html", "components/alert.html class=\"food-card__caution\" severity=\"warning\""),
+            ("_includes/trip/restaurant-card.html", "components/alert.html class=\"restaurant-card__caution\" severity=\"warning\""),
         ):
             content = (ROOT / path).read_text(encoding="utf-8")
             self.assertIn(component_class, content)
@@ -402,3 +402,21 @@ class SharedVisualContractTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+    def test_alert_component_has_safe_severity_and_accessible_roles(self):
+        alert = (ROOT / "_includes" / "components" / "alert.html").read_text(encoding="utf-8")
+        self.assertIn('assign alert_severity = include.severity | default: "neutral"', alert)
+        self.assertIn('alert_severity == "warning" or alert_severity == "critical"', alert)
+        self.assertIn('role="{{ alert_role }}"', alert)
+        self.assertIn('aria-live="assertive"', alert)
+        self.assertIn('include.content', alert)
+        self.assertIn(".atlas-alert--warning", SCSS)
+        self.assertIn(".atlas-alert--critical", SCSS)
+
+    def test_info_section_restricts_title_and_layout_and_requires_content(self):
+        info = (ROOT / "_includes" / "trip" / "info-section.html").read_text(encoding="utf-8")
+        self.assertIn('unless info_title_tag == "p"', info)
+        self.assertIn('info_title_tag == "h6"', info)
+        self.assertIn('if info_layout == "inline"', info)
+        self.assertIn('if include.title and include.content', info)
+
