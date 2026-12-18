@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.54
+**Versão:** 5.55
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -1134,3 +1134,12 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - `Chip` é o componente visual para metadados compactos em cápsula, com ícone à esquerda quando aplicável. A implementação compartilhada é `components/chip.html`.
 - `FoodCard`, `RestaurantCard` e `StayCard` compõem `Chip`; cada domínio preserva seus rótulos, valores, ícones, notas e regras de apresentação. Não duplicar a marcação do componente nem reutilizar `Indicator` como chip.
 - A migração não altera os dados dos cards nem a ordem dos metadados. Rótulos ocultos visualmente continuam presentes no nome acessível e no tooltip.
+
+### 5.56 — 18/12/2026: contratos independentes de Chip e Indicator
+
+- components/chip.html é o contrato visual compartilhado para metadados compactos em cápsula. FoodCard, RestaurantCard e StayCard o compõem sem duplicar sua marcação ou sobrescrever localmente sua aparência.
+- A apresentação visual do Chip é uniforme entre esses domínios. Conteúdo, rótulos, valores, quantidade, ordem, notas, regras e composição externa permanecem específicos de cada componente de domínio.
+- components/indicator.html é o contrato exclusivo para informação estruturada: rótulo, valor e nota à esquerda, ícone à direita e caixa retangular. Não possui variante chip.
+- Atrações, visitas e TripFacts usam Indicator. Metadados compactos de gastronomia, restaurantes e hospedagem usam Chip.
+- A seleção do componente deve refletir a função da informação, nunca apenas a aparência desejada. Não criar estilos locais para reproduzir nem modificar a aparência de componentes visuais compartilhados.
+- Revisar e validar os consumidores reais em desktop e mobile, incluindo quebra de textos/notas, alinhamento dos ícones e nomes acessíveis.
