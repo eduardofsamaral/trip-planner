@@ -1848,7 +1848,6 @@ img { border-radius: 12px; }
 
 /* Variante highlight: ênfase informativa sem semântica de alerta. */
 .info-section--highlight {
-  margin-top: var(--ds-semantic-space-md);
   padding: var(--ds-semantic-space-md) var(--ds-semantic-space-lg);
   border: 0;
   border-left: 3px solid var(--ds-semantic-color-accent);
