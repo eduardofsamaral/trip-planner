@@ -531,3 +531,8 @@ Os chips de preço, localização e acomodação de StayCard apresentam somente 
 Rótulos de categoria podem permanecer no nome acessível e no tooltip, sem texto visual adicional. Não passar parâmetros `note` ao include. Não reduzir informações relevantes da hospedagem apenas para adequá-las ao Chip.
 
 **Histórico:** **3.1 — 18/12/2026:** simplifica os chips de hospedagem para ícone e texto principal, preservando detalhes no conteúdo de domínio.
+
+### Alertas de hospedagem — componente compartilhado
+
+Condições, restrições e pendências usam `components/alert.html`. O domínio fornece título, conteúdo escapado e severidade: neutra para compromissos rotineiros, warning para restrições ou condições materialmente relevantes, critical apenas para impedimento ou risco grave confirmado. Não usar critical para ausência de informação. O conteúdo permanece visível fora de disclosures.
+
