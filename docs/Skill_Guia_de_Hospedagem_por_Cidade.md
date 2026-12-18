@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 3.0  
+**Versão:** 3.1  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -523,3 +523,11 @@ A unificação é exclusivamente visual. StayCard mantém seus três metadados, 
 Não usar components/indicator.html para esses metadados em cápsula. Indicator é reservado a informação estruturada com rótulo, valor e nota à esquerda e ícone à direita, em caixa retangular. Não duplicar a marcação do Chip no card de hospedagem.
 
 **Histórico:** **3.0 — 18/12/2026:** alinha a apresentação dos chips de hospedagem ao contrato visual compartilhado, preservando os dados e critérios próprios de StayCard.
+
+### Contrato definitivo de Chip — atualização 18/12/2026
+
+Os chips de preço, localização e acomodação de StayCard apresentam somente ícone decorativo e texto principal. Remover notas, descrições ou explicações auxiliares dos chips; informação adicional que afete comparação, preço, privacidade, condições ou elegibilidade permanece no conteúdo próprio de StayCard, fora do Chip e visível conforme as regras editoriais.
+
+Rótulos de categoria podem permanecer no nome acessível e no tooltip, sem texto visual adicional. Não passar parâmetros `note` ao include. Não reduzir informações relevantes da hospedagem apenas para adequá-las ao Chip.
+
+**Histórico:** **3.1 — 18/12/2026:** simplifica os chips de hospedagem para ícone e texto principal, preservando detalhes no conteúdo de domínio.
