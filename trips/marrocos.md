@@ -1923,6 +1923,24 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 ### Conexões internacionais e transporte intermunicipal
 A logística ideal combina **transfer/operador com motorista no circuito Marrakech–Saara–Fez e trem ONCF entre Fez, Rabat e Casablanca**. Não vale alugar carro apenas para o circuito se a preferência for não dirigir em estradas montanhosas e longas; o operador deve fazer a travessia em sentido único e terminar em Fez.
 
+A comparação abaixo aplica a regra obrigatória da Skill: cada trecho relevante deve confrontar os modais realmente plausíveis usando a mesma origem e destino e duração porta a porta. Onde faltam cotações, horários ou tempos completos, a lacuna fica explícita e o trecho não deve ser considerado operacionalmente validado.
+
+#### Comparação de modais por trecho
+
+<div class="table-scroll" tabindex="0" markdown="1">
+
+| Trecho | Modal-base / recomendação atual | Alternativas relevantes | Comparação e pendências |
+|---|---|---|---|
+| Recife (REC) → Marrakech (RAK) | Avião, necessário para o trecho intercontinental | TAP via Lisboa; Iberia via Madri. Não há alternativa terrestre/aquática prática para a viagem completa. | Os tempos publicados de 9h05 e 10h10 são apenas soma dos voos. Comparar, com datas concretas, duração porta a porta, espera, antecedência, custo multi-city, bagagem e proteção da conexão. |
+| Marrakech → Fez via Atlas–Saara | Excursão compartilhada com motorista, modalidade-base do roteiro de 5 dias/4 noites | Motorista/veículo privados; carro alugado e direção própria; ônibus/táxis por trechos. | O serviço compartilhado é a premissa aprovada, mas ainda sem operador confirmado. Privado tende a oferecer flexibilidade com custo a cotar; direção própria exige avaliar estrada, cansaço e devolução em outra cidade; transporte público contínuo com as paradas e pernoites não está validado. Comparar preço total, grupo, veículo, inclusões e tempos reais após receber propostas. |
+| Fez → Rabat | Trem ONCF direto, recomendação preliminar | Ônibus intermunicipal; carro/táxi privado | A estimativa ferroviária de 2h30–3h é estação a estação, não porta a porta. Falta comparar tarifa, frequência, acesso às estações, tempo total desde a hospedagem e chegada ao hotel; ônibus e carro precisam de horários/cotações equivalentes. |
+| Rabat → Casablanca | Trem ONCF direto, recomendação preliminar | Ônibus intermunicipal; carro/táxi privado | A estimativa ferroviária de 1h–1h30 depende do serviço e das estações. Completar comparação porta a porta, custo, frequência, trânsito, bagagem e acesso à hospedagem; não presumir que o trem vence sem considerar os terminais. |
+| Centro de Casablanca → aeroporto CMN | Trem Casa Voyageurs–aeroporto, se compatível com o horário do voo | Táxi/transfer | Trem: referência de 45–60 min, mais acesso e margem; táxi/transfer: referência de 45–60 min ou mais conforme trânsito. Confirmar primeira/última partida, custo total, horário do voo e antecedência exigida; se o trem não servir, usar transfer com margem. |
+
+</div>
+
+**Estado da comparação:** a escolha preliminar dos modais está indicada, mas Fez–Rabat, Rabat–Casablanca e os acessos porta a porta ainda precisam de comparação operacional completa com datas, horários e tarifas. Não tratar essas lacunas como validação concluída.
+
 #### Voos internacionais, chegada e conexões
 
 A rota mais coerente com o roteiro é um bilhete **multi-city**: ida REC → RAK e volta CMN → REC. Não há voos diretos em nenhum dos dois trechos; as opções abaixo são rotas de referência encontradas na malha consultada em 18/12/2026, não horários ou tarifas garantidos para o outono de 2027.
@@ -1960,7 +1978,7 @@ A rota mais coerente com o roteiro é um bilhete **multi-city**: ida REC → RAK
 #### Como reservar e o que confirmar
 1. Fechar primeiro o multi-city REC–RAK / CMN–REC e confirmar a margem em Casablanca antes do voo internacional.
 2. Contratar o circuito de cinco dias com operador identificado, avaliações recentes, seguro, veículo adequado, cintos, motorista descansado, roteiro por escrito e política de cancelamento.
-3. Confirmar se o circuito inclui três noites e em quais localidades; discriminar refeições, ingressos, passeio de camelo/4x4, bagagem e transfer final em Fez.
+3. Confirmar as quatro noites do circuito e suas localidades (Dades/Ouarzazate, duas em Merzouga e Midelt); discriminar refeições, ingressos, passeio de camelo/4x4, bagagem e transfer final em Fez.
 4. Consultar a ONCF para os trens Fez–Rabat–Casablanca; comprar os trechos ferroviários depois de definir as datas e estações exatas.
 5. Não usar o mapa rodoviário Fez–Rabat–Casablanca como recomendação de carro: o trem é preferível nesse eixo.
 6. Não agendar conexão aérea apertada no dia de chegada do circuito do Saara nem no mesmo dia de deslocamento longo entre cidades.
