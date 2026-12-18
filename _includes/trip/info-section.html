@@ -4,10 +4,12 @@
 {%- assign info_title_tag = include.title_tag | default: "p" -%}
 {%- unless info_title_tag == "p" or info_title_tag == "h2" or info_title_tag == "h3" or info_title_tag == "h4" or info_title_tag == "h5" or info_title_tag == "h6" -%}{%- assign info_title_tag = "p" -%}{%- endunless -%}
 {%- assign info_layout = include.layout | default: "stack" -%}
+{%- assign info_variant = include.variant | default: "default" -%}
+{%- unless info_variant == "default" or info_variant == "highlight" -%}{%- assign info_variant = "default" -%}{%- endunless -%}
 {%- assign info_layout_class = "info-section--layout-stack" -%}
 {%- if info_layout == "inline" -%}{%- assign info_layout_class = "info-section--layout-inline" -%}{%- endif -%}
 {%- if include.title and include.content -%}
-<div class="info-section {{ info_layout_class }} {{ info_class | escape }}">
+<div class="info-section info-section--{{ info_variant }} {{ info_layout_class }} {{ info_class | escape }}">
   {%- case info_title_tag -%}
     {%- when "h2" -%}<h2 class="info-section__title {{ info_title_class | escape }}">
     {%- when "h3" -%}<h3 class="info-section__title {{ info_title_class | escape }}">
