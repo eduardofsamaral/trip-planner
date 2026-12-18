@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.58
+**Versão:** 5.59
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -1169,4 +1169,9 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - InfoSection apresenta subseções com título e conteúdo; título semântico segue a hierarquia do card chamador. Usar `p` quando não houver nível de heading apropriado.
 - A variante `highlight` enfatiza orientações e contexto semântico informativo; não usar como substituto de Alert nem inferir risco pela aparência.
 - Não usar InfoSection para substituir descrição principal, indicadores compactos ou Alert.
+
+### 5.59 — 18/12/2026: nomenclatura gastronômica
+
+- Usar exclusivamente “Onde encontrar” para a subseção de localização/oferta de pratos e bebidas em FoodCard.
+- Não alternar com “Onde procurar” ou “Onde experimentar”. O conteúdo pode incluir estabelecimentos, mercados, regiões e pistas de busca, sempre distinguindo evidência de oferta confirmada.
 
