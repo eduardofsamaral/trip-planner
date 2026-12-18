@@ -359,7 +359,7 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 
 
 ### Avisos gastronômicos
-- Alertas alimentares, alergênicos e restrições devem usar o painel compartilhado `components/alert.html` com severidade `warning`, título explícito e conteúdo escapado. Em `food-card`, devem permanecer diretamente visíveis no fluxo principal, fora de `details`; o disclosure é reservado a conteúdo complementar.
+Alertas alimentares, alergênicos e restrições devem usar `components/alert.html` com severidade `warning`, título explícito e conteúdo escapado.
 - Ingredientes e preparo/experiência podem compor `InfoSection` quando forem subseções reais. O título usa H6 quando o card é H5; se o card for H6, o título interno é um rótulo visual neutro (`p`). “Onde encontrar/Onde procurar” pode compor `InfoSection` com `variant="highlight"`, para enfatizar orientação de busca e contexto de oferta sem semântica de alerta; fontes/canais, chips e alertas mantêm suas estruturas próprias. Em `food-card`, devem permanecer diretamente visíveis no fluxo principal, fora de `details`; o disclosure é reservado a conteúdo complementar.
 - Os chips decorativos de pratos e bebidas permanecem inalterados: ícone à esquerda, cápsula e fundo `--atlas-soft`. Não aplicar o painel de atenção aos chips.
 
