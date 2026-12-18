@@ -40,12 +40,12 @@
             {% if include.detail1_title and include.detail1_content %}
               {% capture food_section_content %}{{ include.detail1_content | markdownify }}{% endcapture %}
               {% capture food_detail_icon %}{% include trip/section-icon.html domain="food" title=include.detail1_title %}{% endcapture %}
-              {% include trip/info-section.html class="food-card__detail" title_class="food-card__detail-title" content_class="food-card__detail-content" title=include.detail1_title title_tag=detail_title_tag icon=food_detail_icon content=food_section_content %}
+              {% include trip/info-section.html modifier="food-card__detail" title=include.detail1_title title_tag=detail_title_tag icon=food_detail_icon content=food_section_content %}
             {% endif %}
             {% if include.detail2_title and include.detail2_content %}
               {% capture food_section_content %}{{ include.detail2_content | markdownify }}{% endcapture %}
               {% capture food_detail_icon %}{% include trip/section-icon.html domain="food" title=include.detail2_title %}{% endcapture %}
-              {% include trip/info-section.html class="food-card__detail" title_class="food-card__detail-title" content_class="food-card__detail-content" title=include.detail2_title title_tag=detail_title_tag icon=food_detail_icon content=food_section_content %}
+              {% include trip/info-section.html modifier="food-card__detail" title=include.detail2_title title_tag=detail_title_tag icon=food_detail_icon content=food_section_content %}
             {% endif %}
           </div>
           {% if include.where_title and include.where_content %}
