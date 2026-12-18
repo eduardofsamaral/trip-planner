@@ -1,0 +1,78 @@
+# Plano de migração das capas dos roteiros
+
+**Atualização:** 18/12/2026  
+**Escopo:** auditoria e curadoria das imagens de capa dos 14 roteiros do Atlas.  
+**Autoridade editorial:** [Skill de Apresentação Editorial de Roteiros](./Skill_Apresentacao_Editorial_de_Roteiros.md) e [Padrão Visual Compartilhado](./Padrao_Visual_Compartilhado.md).
+
+## Objetivo
+
+Garantir que cada capa represente visualmente uma experiência que pertença à rota-base vigente, com qualidade adequada ao card do catálogo, texto alternativo descritivo, autoria, origem e licença verificáveis.
+
+A capa não precisa representar todos os destinos. Deve comunicar o diferencial da viagem com um assunto reconhecível e verdadeiro. A galeria de abertura continua responsável por ampliar o contexto e apresentar a diversidade do percurso.
+
+## Ordem de prioridade
+
+A fila combina ausência de capa, relevância da imagem atual e maturidade do roteiro. Uma viagem cuja rota ainda pode mudar não deve receber uma capa definitiva antes da estabilização do agrupamento.
+
+### Lote A — preencher ausências
+
+| Ordem | Nº | Roteiro | Situação atual | Direção visual para pesquisa | Justificativa |
+|---:|---:|---|---|---|---|
+| 1 | 11 | Turquia | Sem capa; em planejamento | Paisagem/atração emblemática incluída na rota-base, escolhida após conferir as regiões e cidades efetivamente priorizadas | Roteiro relativamente desenvolvido e ausência total no catálogo |
+| 2 | 04 | Aurora Boreal | Sem capa; em avaliação, percurso multirregional já delineado | Aurora boreal em Tromsø ou Lapônia, conforme a identidade predominante do percurso vigente | Experiência central muito específica; evitar imagem genérica de neve ou de país |
+| 3 | 07 | México — Yucatán | Sem capa; em avaliação | Cenote ou sítio arqueológico efetivamente incluído, preferencialmente Chichén Itzá/cenote se ambos permanecerem na rota | Tema regional definido, mas cidades-base e percurso ainda precisam de consolidação |
+| 4 | 13 | França — Normandia e Monte Saint-Michel | Sem capa; ideia | Monte Saint-Michel, desde que permaneça como eixo confirmado do agrupamento | Marco visual forte, mas roteiro ainda inicial |
+| 5 | 06 | América do Sul — Atacama, Peru e Patagônia | Sem capa; ideia e agrupamento em avaliação | Não escolher ainda; avaliar separação entre Atacama–Peru e Patagônia antes de selecionar uma imagem | A capa pode induzir uma unidade que talvez seja desmembrada em viagens independentes |
+| 6 | 09 | São Petersburgo | Sem capa; ideia e viabilidade pendente | Hermitage/Praça do Palácio, somente após nova avaliação de acesso, segurança e viabilidade | Evitar investir em capa definitiva antes da decisão sobre desenvolver o destino |
+
+**Tratamento provisório:** as capas temporárias da PR #275 podem preencher os cards ausentes quando forem relevantes e tiverem direitos verificados. Elas não substituem a curadoria definitiva desta fila.
+
+### Lote B — corrigir baixa aderência ou representação genérica
+
+| Ordem | Nº | Roteiro | Capa atual | Direção de revisão | Motivo |
+|---:|---:|---|---|---|---|
+| 7 | 10 | Marrocos | Marrakech genérica | Comparar imagem de experiência do Saara com uma imagem de Marrakech que comunique melhor o percurso; incluir Fez/Rabat/Casablanca na avaliação editorial da escolha | O roteiro inclui cidades imperiais e excursão ao deserto; a imagem atual comunica pouco dessa diversidade |
+| 8 | 08 | Canadá | Skyline de Montreal | Preferir elemento reconhecível de Quebec City, Niagara Falls ou composição que sintetize a rota sem parecer genérica | O roteiro inclui Montreal, Quebec City, Ottawa, Toronto e Niagara; skyline genérico não traduz o conjunto |
+| 9 | 02 | Japão | Monte Fuji | Conferir primeiro se Fuji pertence à rota-base vigente; se não pertencer, substituir por atração/cidade histórica realmente incluída | O foco definido privilegia cidades históricas e culturais; não usar um ícone nacional fora do percurso |
+| 10 | 12 | Coreia do Sul | Costa de Jeju | Validar se Jeju continua como parte da rota-base e se a imagem comunica melhor o roteiro do que uma referência histórica/cultural, como Gyeongju | Jeju é um destino considerado, mas a capa deve refletir o equilíbrio atual da rota |
+
+### Lote C — auditoria de capas aparentemente adequadas
+
+| Ordem | Nº | Roteiro | Capa atual | Verificação |
+|---:|---:|---|---|---|
+| 11 | 01 | China | Cidade Proibida, Beijing | Confirmar que continua representativa da rota e que o recorte comunica bem a viagem multirregional |
+| 12 | 03 | Dolomitas, Cinque Terre, Suíça e Floresta Negra | Seceda, Dolomitas | Confirmar que a paisagem é central e que não reduz excessivamente a percepção do percurso |
+| 13 | 05 | Egito | Pirâmides de Gizé | Manter se a capa continuar representando o eixo Cairo/Gizé–Aswan–Luxor; conferir licença e metadados |
+| 14 | 14 | Adriático e Bálcãs Ocidentais | Baía de Kotor | Confirmar coerência com a sequência Tirana–Shkodër–Kotor–Dubrovnik–Split–Zadar–Ljubljana–Veneza |
+
+## Fluxo obrigatório por roteiro
+
+1. Ler a versão mais recente do documento individual e recuperar a rota-base, cidades, atrações prioritárias e alternativas.
+2. Identificar 2–4 conceitos visuais possíveis que correspondam a experiências efetivamente incluídas.
+3. Pesquisar imagens com licença verificável e comparar relevância antes de comparar estética.
+4. Conferir a página específica do arquivo, autoria, licença exata, origem e condições de atribuição.
+5. Validar composição horizontal, resolução, assunto principal e comportamento esperado no recorte do card.
+6. Escrever alt text descritivo e curto, sem inferências nem repetição de palavras-chave.
+7. Atualizar somente capa, alt, crédito, origem, licença e marcação de provisório quando aplicável.
+8. Verificar a renderização do card e da galeria em desktop e mobile.
+9. Atualizar o status deste plano e registrar a decisão no histórico do roteiro quando a troca for efetivada.
+
+## Regras de preservação
+
+- Não alterar destinos, cidades-base, noites, rota, orçamento, temporada, status ou decisões por causa da escolha visual.
+- Não converter uma alternativa em destino aprovado para justificar uma fotografia.
+- Se o roteiro estiver em avaliação, escolher apenas uma imagem coerente com a configuração-base vigente e mantê-la provisória se houver risco real de mudança.
+- Se o agrupamento estiver estruturalmente indefinido, adiar a capa definitiva.
+- Não reutilizar a mesma imagem em capa e galeria sem ganho informativo claro.
+- Se não houver imagem adequada e licenciável, manter fallback neutro em vez de fotografia genérica ou enganosa.
+
+## Controle de execução
+
+| Lote | Estado |
+|---|---|
+| Atualização das Skills | Em revisão nesta PR |
+| Lote A — ausências | Pendente |
+| Lote B — baixa aderência | Pendente |
+| Lote C — auditoria final | Pendente |
+
+**Nenhuma rota, agrupamento ou reserva é alterada por este plano.** A ordem é uma fila editorial e pode ser ajustada se a rota-base de algum roteiro mudar.
