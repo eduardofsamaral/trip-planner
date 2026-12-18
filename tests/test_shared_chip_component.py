@@ -39,3 +39,13 @@ def test_chip_styles_use_semantic_tokens_and_keep_domain_modifiers():
     assert ".restaurant-card--compact .restaurant-card__chip {" not in styles
     assert ".stay-card__indicators .stay-card__chip {" not in styles
     assert ".stay-card__indicators .atlas-indicator--chip" not in styles
+
+
+def test_chip_contract_contains_only_icon_and_primary_text():
+    chip = Path("_includes/components/chip.html").read_text(encoding="utf-8")
+    styles = Path("assets/main.scss").read_text(encoding="utf-8")
+    stay = Path("_includes/trip/stay-card.html").read_text(encoding="utf-8")
+    assert "chip_note" not in chip
+    assert "atlas-chip__note" not in chip
+    assert ".atlas-chip__note" not in styles
+    assert not any("components/chip.html" in line and "note=" in line for line in stay.splitlines())

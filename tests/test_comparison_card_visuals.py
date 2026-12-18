@@ -11,6 +11,18 @@ INDICATOR = (ROOT / "_includes" / "components" / "indicator.html").read_text(enc
 
 
 class ComparisonCardVisualTests(unittest.TestCase):
+    def test_food_dish_description_uses_available_summary_width(self):
+        self.assertRegex(
+            SCSS,
+            r"\.food-card--dish \.food-card__lead\s*\{[^}]*max-width:\s*none",
+        )
+
+    def test_food_dish_chips_keep_consistent_semantic_spacing(self):
+        self.assertRegex(
+            SCSS,
+            r"\.food-card--dish \.food-card__facts\s*\{[^}]*gap:\s*var\(--ds-semantic-space-sm\)",
+        )
+
     def test_stay_card_has_optional_image_and_comparison_indicators(self):
         self.assertIn("if stay.image", STAY)
         self.assertIn('stay.image_alt | default: stay.name', STAY)

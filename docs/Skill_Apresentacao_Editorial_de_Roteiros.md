@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.56
+**Versão:** 5.57
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -1143,3 +1143,11 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - Atrações, visitas e TripFacts usam Indicator. Metadados compactos de gastronomia, restaurantes e hospedagem usam Chip.
 - A seleção do componente deve refletir a função da informação, nunca apenas a aparência desejada. Não criar estilos locais para reproduzir nem modificar a aparência de componentes visuais compartilhados.
 - Revisar e validar os consumidores reais em desktop e mobile, incluindo quebra de textos/notas, alinhamento dos ícones e nomes acessíveis.
+
+### 5.57 — 18/12/2026: Chip contém apenas ícone e texto principal
+
+- Chip admite ícone decorativo opcional e texto principal obrigatório.
+- Não admite nota, descrição, legenda auxiliar, segundo valor ou conteúdo em segunda linha.
+- Contexto explicativo deve permanecer no conteúdo do componente de domínio ou em componente informativo adequado.
+- Rótulos semânticos podem compor nome acessível e tooltip, sem acrescentar texto visual.
+- Indicator mantém o contrato de informação estruturada com rótulo, valor, nota e ícone contextual.

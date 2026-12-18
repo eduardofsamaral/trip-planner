@@ -6,7 +6,7 @@ permalink: /metodo/sistema-de-design/
 
 # Skill — Sistema de Design
 
-**Versão:** 1.6  
+**Versão:** 1.7  
 **Projeto:** Planejador de Viagens  
 **Escopo:** governança da linguagem visual, tokens, temas, componentes visuais e validação da interface publicada.
 
@@ -422,3 +422,13 @@ A escolha depende da função da informação, não do domínio nem da semelhan�
 Na revisão de uma alteração, verificar todos os consumidores do contrato compartilhado, remover sobrescritas locais redundantes e validar quebra de texto, alinhamento, nomes acessíveis, tooltip complementar e comportamento em desktop/mobile. O padrão visual vigente de Chip usa os tokens semânticos documentados no catálogo; não copiar valores literais para as Skills.
 
 **Histórico:** **1.6 — 18/12/2026:** formaliza os contratos independentes de Chip e Indicator e a regra de unificação visual entre domínios.
+
+## 13. Contrato definitivo de Chip — ícone e texto principal
+
+Chip é um metadado compacto de uma única linha lógica: ícone decorativo opcional e texto principal. Não admite nota, descrição, legenda auxiliar, segundo valor nem conteúdo em segunda linha. Não acrescentar texto auxiliar para compensar falta de contexto; informação explicativa pertence ao conteúdo do componente de domínio ou a outro componente apropriado.
+
+O texto principal é obrigatório. O ícone, quando presente, usa `alt=""` e `aria-hidden="true"`. Rótulos semânticos de categoria podem compor o nome acessível e o tooltip, mas não devem introduzir uma segunda linha ou conteúdo visual adicional. O componente visual não deve aceitar parâmetro de nota.
+
+O contrato visual deve manter alinhamento central, espaçamento interno consistente e quebra externa controlada pelo layout do grupo. Não usar `small`, margens tipográficas implícitas nem estilos de nota no Chip. Indicator permanece o componente de informação estruturada com rótulo, valor, nota e ícone contextual.
+
+**Histórico:** **1.7 — 18/12/2026:** simplifica Chip para ícone decorativo opcional e texto principal obrigatório, removendo texto auxiliar e suporte a segunda linha.

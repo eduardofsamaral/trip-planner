@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.21  
+**Versão:** 3.22  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -404,3 +404,11 @@ A unificação é exclusivamente visual. Pratos e bebidas e restaurantes continu
 Não usar components/indicator.html para esses metadados compactos. Indicator permanece reservado a informação estruturada no formato rótulo, valor e nota, com ícone à direita e caixa retangular, quando esse tipo de informação for explicitamente necessário. Não recriar a marcação do Chip dentro dos cards nem usar CSS de domínio para simular o componente compartilhado.
 
 **Histórico:** **3.21 — 18/12/2026:** atualiza o contrato de chips gastronômicos à apresentação visual compartilhada implementada em FoodCard e RestaurantCard, preservando as regras de conteúdo por domínio.
+
+### Contrato definitivo de Chip — atualização 18/12/2026
+
+Os chips de pratos e restaurantes apresentam somente ícone decorativo opcional e texto principal. Não adicionar nota, descrição, legenda auxiliar, segundo valor ou texto em segunda linha. O texto principal deve ser compreensível sem depender do ícone; quando houver contexto explicativo, mantê-lo na descrição do prato ou no conteúdo informativo do restaurante, fora do Chip.
+
+Rótulos de categoria usados para acessibilidade podem permanecer no nome acessível e no tooltip, sem virar texto visual adicional. Não passar parâmetros `note` ao include nem criar CSS local para conteúdo auxiliar. A aparência permanece centralizada em `components/chip.html`.
+
+**Histórico:** **3.22 — 18/12/2026:** adota o contrato enxuto de Chip com ícone e texto principal, sem conteúdo auxiliar.
