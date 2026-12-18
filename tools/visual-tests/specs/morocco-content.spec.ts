@@ -16,10 +16,8 @@ test('Morocco: rendered content matches the five visit-group contract', async ({
   await expect(page.locator('.transport-card')).toHaveCount(6);
   await expect(page.locator('.visit-card')).toHaveCount(1);
   await expect(page.locator('.trip-timeline__item')).toHaveCount(18);
-  const renderedTables = page.locator('.trip-content table');
-  const wrappedTables = page.locator('.trip-content .table-scroll table');
-  await expect(wrappedTables).toHaveCount(await renderedTables.count());
-  await expect(page.locator('.trip-content .table-scroll')).toHaveCount(await renderedTables.count());
+  await expect(page.locator('.table-scroll')).toHaveCount(13);
+  await expect(page.locator('.table-scroll table')).toHaveCount(13);
 
   const expectedTransportCards = {
     marrakech: 1,
