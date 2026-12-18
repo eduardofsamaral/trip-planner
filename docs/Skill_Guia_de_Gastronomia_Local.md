@@ -369,7 +369,9 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 - **3.15 — 16/12/2026:** padronizado o título dos blocos de localização dos pratos como “Onde encontrar”. O conteúdo diferencia estabelecimentos com oferta comprovada de regiões, mercados e canais sugeridos para busca; pistas de procura não podem ser apresentadas como oferta confirmada.
 - **3.16 — 16/12/2026:** reorganizada a ficha de restaurante no padrão de hospedagem: fotografia à esquerda; identificação, descrição e indicadores na coluna direita; crédito abaixo da composição. Chips de restaurante passam a reproduzir exatamente fundo, borda, tipografia e ícones dos chips gastronômicos.
 
-- **3.17 — 16/12/2026:** removido o ícone à esquerda do título do restaurante; título dos pratos alinhado à tipografia e posição dos restaurantes; canais oficiais movidos para junto da identificação do estabelecimento.\n- **3.18 — 18/12/2026:** “Onde encontrar/Onde procurar” dos pratos passa a compor `InfoSection` na variante `highlight`, mantendo a distinção entre pistas de procura e oferta confirmada.\n- **3.21 — 18/12/2026:** esclarece que `highlight` enfatiza orientação de busca, não disponibilidade confirmada; alertas alimentares continuam em Alert e fora de disclosures.
+- **3.17 — 16/12/2026:** removido o ícone à esquerda do título do restaurante; título dos pratos alinhado à tipografia e posição dos restaurantes; canais oficiais movidos para junto da identificação do estabelecimento.
+- **3.18 — 18/12/2026:** “Onde encontrar/Onde procurar” dos pratos passa a compor `InfoSection` na variante `highlight`, mantendo a distinção entre pistas de procura e oferta confirmada.
+- **3.21 — 18/12/2026:** esclarece que `highlight` enfatiza orientação de busca, não disponibilidade confirmada; alertas alimentares continuam em Alert e fora de disclosures.
 
 
 - **3.18 — 16/12/2026:** tipografia unificada nos chips de restaurantes, comidas e hospedagem: fonte do corpo, 0,75rem, peso 650, line-height 1,35 e cor verde-escura de destaque. A diferença de função pode preservar estruturas, fundos e espaçamentos próprios, mas não tamanhos ou cores de texto divergentes.
