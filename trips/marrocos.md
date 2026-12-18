@@ -434,7 +434,7 @@ Depois de Fez, a recomendação é seguir de trem para Rabat e, em seguida, para
   <article class="trip-summary-card"><span class="trip-summary-card__number">03</span><span class="trip-summary-card__unit">noites</span><h5>Rabat</h5><p>Centro histórico em um dia; Chellah em dia próprio.</p><span class="trip-summary-card__meta">Base com tempo ampliado</span></article>
   <article class="trip-summary-card"><span class="trip-summary-card__number">02</span><span class="trip-summary-card__unit">noites</span><h5>Casablanca</h5><p>Chegada sem pressa, Mesquita Hassan II e saída por CMN.</p><span class="trip-summary-card__meta">Base de saída</span></article>
 </div>
-<div class="trip-summary-total"><strong>16 noites no destino</strong><span>12 noites em cidades-base + 4 noites no circuito · cerca de 19–21 dias porta a porta</span></div>
+<div class="trip-summary-total"><strong>16 noites no destino</strong><span>12 noites em cidades-base + 4 noites no circuito · 18 dias-base, com até 2 dias opcionais de margem</span></div>
 
 #### Bate-voltas por cidade-base
 
@@ -2201,11 +2201,13 @@ As referências de passagens (KAYAK/Trip.com), excursão, ingressos e câmbio fo
 - Pesquisar e comparar hospedagens por base segundo o checklist da seção 4; ainda não há shortlist verificada.
 - Reconfirmar preços de atrações, horários, trens ONCF, vistos, segurança, clima do Atlas e contatos de emergência antes de reservar.
 - Manter Essaouira e Chefchaouen como extensões não incluídas até decisão expressa; qualquer inclusão exige recalcular duração e orçamento.
-- Verificar se a margem de 18–19 dias será necessária após a escolha dos voos.
+- Confirmar a duração porta a porta após a emissão dos voos; o calendário-base tem 18 dias e admite até dois dias opcionais de contingência.
 
 <!-- PUBLIC:END -->
 
 ### Histórico de alterações
+
+**18/12/2026 — auditoria semântica e migração editorial (em revisão):** removidas as subseções vazias de gastronomia em Fez, Rabat e Casablanca; mantidas as fichas existentes de pratos e do Restaurant Argana enquanto a decisão transversal/por cidade é avaliada na issue #296. Reconciliada a duração com a linha do tempo: 18 dias no calendário-base, com dias 19–20 como contingências opcionais; 16 noites no destino permanecem inalteradas. A estrutura de transporte local já existente foi preservada.
 
 **18/12/2026 — aprovação do circuito principal:** aprovada a travessia Atlas–Saara de 5 dias/4 noites, incluindo pernoite em Midelt, como parte do roteiro principal de Marrocos. A viagem fica com 16 noites no destino (3 Marrakech + 4 circuito + 4 Fez + 3 Rabat + 2 Casablanca), cerca de 19–21 dias porta a porta. A decisão define o itinerário, não uma reserva: operador compartilhado, distribuição exata das quatro hospedagens, inclusões e preço ainda precisam ser confirmados. Orçamento anterior suspenso até cotação.
 
