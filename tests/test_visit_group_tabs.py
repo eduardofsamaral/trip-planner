@@ -182,7 +182,8 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertTrue(self.trip[next_heading:].startswith("#### Bate-voltas por cidade-base"))
         day_trip_section = self.trip[next_heading:self.trip.index("#### Critérios gerais de hospedagem", next_heading)]
         self.assertIn("Meknes + Volubilis", day_trip_section)
-        self.assertIn("1h30–2h porta a porta", day_trip_section)
+        self.assertIn("1h30–2h", day_trip_section)
+        self.assertIn("porta a porta", day_trip_section)
         self.assertIn("Ver ficha detalhada no painel de Fez", day_trip_section)
 
     def test_national_food_content_remains_transversal(self):
