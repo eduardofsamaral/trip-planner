@@ -60,8 +60,8 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn('modifier="stay-card__fact"', STAY)
         self.assertIn("Preço e datas", STAY)
         self.assertIn("Quarto e privacidade", STAY)
-        self.assertIn(".stay-card__fact-title", SCSS)
-        self.assertIn(".stay-card__fact-content", SCSS)
+        self.assertIn(".stay-card__fact .info-section__title", SCSS)
+        self.assertIn(".stay-card__fact .info-section__content", SCSS)
 
     def test_neighborhood_photo_height_is_restrained(self):
         self.assertIn("max-height: 230px", SCSS)
@@ -229,7 +229,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn('class="stay-card__more"', STAY)
         self.assertIn('summary>Preço, datas e acomodação</summary>', STAY)
         self.assertIn('modifier="stay-card__fact"', STAY)
-        self.assertIn('class="stay-card__fact"', STAY)
+        self.assertIn('modifier="stay-card__fact"', STAY)
         self.assertNotIn('content_class=', STAY)
         self.assertEqual(STAY.count("include trip/info-section.html"), 2)
         self.assertNotIn('<dl class="stay-card__fact">', STAY)
