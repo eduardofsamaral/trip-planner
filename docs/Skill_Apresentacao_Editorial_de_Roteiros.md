@@ -212,6 +212,8 @@ Não exibir o identificador numérico da viagem como parte do título ou da aber
 - Integrar as imagens à abertura, sem criar uma seção redundante chamada “Apresentação visual”.
 - Cada imagem deve ter texto alternativo descritivo, legenda útil e crédito/licença com link para a origem.
 - Preferir uma imagem protagonista e imagens complementares, em composição responsiva.
+- Em roteiros maduros com material visual validado, a galeria de abertura deve conter **exatamente cinco imagens**: uma protagonista e quatro complementares, cobrindo destinos, paisagens e experiências efetivamente presentes na rota-base. Cada item exige `src`, `alt`, `caption`, `credit` e `source` verificáveis.
+- Se não houver cinco imagens com relevância e licença verificáveis, não preencher a galeria com imagens genéricas ou repetidas: registrar a pendência e manter apenas as imagens validadas até resolver a seleção.
 - Não repetir imagem apenas para preencher espaços.
 - A galeria deve ser gerada pelo layout a partir de dados estruturados; não inserir estruturas HTML completas de galeria no Markdown.
 - Se não houver imagens validadas, omitir a galeria ou usar fallback neutro, sem fotografia genérica enganosa.
