@@ -28,10 +28,11 @@ class EditorialColorHierarchyTests(unittest.TestCase):
 
     def test_detail_and_subsection_titles_use_muted(self):
         selectors = (
-            ".experience-card__detail .experience-card__detail-title",
-            ".food-card__details .food-card__detail-title",
-            ".restaurant-card--compact .restaurant-card__detail-title",
-            ".restaurant-card--compact .restaurant-card__section-title",
+            ".experience-card__detail .info-section__title",
+            ".food-card__details .food-card__detail .info-section__title",
+            ".restaurant-card--compact .restaurant-card__detail .info-section__title",
+            ".restaurant-card--compact .restaurant-card__contact .info-section__title",
+            ".restaurant-card--compact .restaurant-card__sources .info-section__title",
         )
         for selector in selectors:
             with self.subTest(selector=selector):
@@ -40,12 +41,7 @@ class EditorialColorHierarchyTests(unittest.TestCase):
                 )
                 self.assertIsNotNone(match, f"Missing CSS rule: {selector}")
                 self.assertRegex(match.group(1), r"color:\s*var\(--ds-semantic-color-text-secondary\)")
-        self.assertRegex(
-            SCSS,
-            r"\.restaurant-card--compact \.restaurant-card__detail-title strong,\s*"
-            r"\.restaurant-card--compact \.restaurant-card__section-title strong\s*"
-            r"\{\s*color:\s*var\(--ds-semantic-color-text-secondary\);\s*\}",
-        )
+        # InfoSection owns the title text directly; no nested <strong> is required.
 
 
     def test_food_title_matches_restaurant_title_typography(self):
