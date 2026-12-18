@@ -353,3 +353,8 @@ Usar `trip/indicator.html` em todos os indicadores de atração. Texto à esquer
 Cada subseção de atração recebe um ícone específico, sem repetição dentro da mesma ficha: observar (olho), percurso/experiência (pegadas), acesso/ingressos (bilhete), conforto/cuidados (escudo), integração ao roteiro (rota), funcionamento (relógio), agenda/horário (calendário) e contexto complementar (informação). Ícones são decorativos, com `alt=""` e `aria-hidden="true"`; o título textual permanece obrigatório.
 
 - **2.6 — 17/12/2026:** alinha os detalhamentos de atrações ao contrato compartilhado de `InfoSection`, preservando o nível semântico contextual e a composição específica de `HighlightCard`.
+
+
+## Componente visual de indicadores — atualização 18/12/2026
+
+Todos os indicadores de atrações e visitas usam `components/indicator.html`. O contrato permanece rótulo, valor e nota à esquerda, ícone à direita e caixa retangular. Não criar variantes compactas de Chip dentro de Indicator; metadados em cápsula pertencem a `components/chip.html`.
