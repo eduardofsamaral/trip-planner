@@ -7,7 +7,7 @@
         <header class="trip-timeline__header">
           <div>
             <p class="trip-timeline__eyebrow">{{ day.base | escape }} · {{ day.kind | escape }}</p>
-            <h5>{{ day.title | escape }}</h5>
+            <h4>{{ day.title | escape }}</h4>
           </div>
           {% if day.night %}
             <span class="trip-timeline__night"><span aria-hidden="true">☾</span> {{ day.overnight | default: day.base | escape }} · {{ day.night | escape }}</span>
