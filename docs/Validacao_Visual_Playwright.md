@@ -16,8 +16,9 @@ Reduzir o esforço repetitivo de captura e inspeção responsiva, sem tratar tes
 |---|---:|---:|---:|---:|
 | Início/painel | 1440 px | 768 px | 390 px | 320 px |
 | Egito (amostra editorial) | 1440 px | 768 px | 390 px | 320 px |
+| Marrocos (piloto em auditoria) | 1440 px | 768 px | 390 px | 320 px |
 
-As larguras são viewports de teste, não a declaração dos breakpoints CSS do site. A matriz será ampliada após a primeira execução e a inspeção dos componentes efetivamente presentes em cada página.
+As larguras são viewports de teste, não a declaração dos breakpoints CSS do site. A matriz inclui agora Marrocos para validar os componentes específicos do piloto, além do Egito como referência de regressão. A aprovação automatizada continua separada da revisão visual humana.
 
 ## Execução local
 
@@ -71,6 +72,7 @@ Os screenshots e o relatório HTML são gravados em `test-results/` e `playwrigh
 ## O que a primeira suíte verifica
 
 - carregamento da página e presença do corpo;
+- cobertura de Marrocos e Egito em quatro viewports, com captura individual por página;
 - título do documento;
 - família tipográfica computada;
 - ausência de overflow horizontal no documento;
