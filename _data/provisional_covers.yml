@@ -1,9 +1,3 @@
-"04":
-  image: "https://commons.wikimedia.org/wiki/Special:FilePath/Aurora_Borealis_Troms%C3%B8_Norway.jpg?width=1200"
-  alt: "Aurora boreal sobre a região de Tromsø, no norte da Noruega"
-  credit: "Andi Gentsch"
-  source: "https://commons.wikimedia.org/wiki/File:Aurora_Borealis_Tromsø_Norway.jpg"
-  license: "CC BY-SA 2.0"
 "06":
   image: "https://commons.wikimedia.org/wiki/Special:FilePath/AtacamaSaltFlats.jpg?width=1200"
   alt: "Planícies salinas do deserto do Atacama, no Chile"
@@ -22,12 +16,6 @@
   credit: "Ninaras"
   source: "https://commons.wikimedia.org/wiki/File:Palace_Square_Saint_Petersburg_Russia.jpg"
   license: "CC BY 4.0"
-"11":
-  image: "https://commons.wikimedia.org/wiki/Special:FilePath/Istanbul_Skyline.jpg?width=1200"
-  alt: "Panorama do horizonte urbano de Istambul"
-  credit: "Ben Morlok"
-  source: "https://commons.wikimedia.org/wiki/File:Istanbul_Skyline.jpg"
-  license: "CC BY-SA 2.0"
 "13":
   image: "https://commons.wikimedia.org/wiki/Special:FilePath/Mont_Saint_Michel_Normandy.jpg?width=1200"
   alt: "Monte Saint-Michel visto da ponte de acesso, na Normandia"
