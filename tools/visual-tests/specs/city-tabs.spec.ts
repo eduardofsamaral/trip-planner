@@ -82,9 +82,9 @@ test('Morocco visit-group tabs: five panels, keyboard and circuit header semanti
 
   // Measure the city-base header only while its tab is active and visible.
   await buttons.nth(2).click();
-  const baseHeader = page.locator('#visit-groups-panel-fez .trip-city-chapter');
+  const baseHeader = page.locator('#visit-groups-panel-fez header.trip-city-chapter');
   await expect(baseHeader).toBeVisible();
-  const circuitHeader = circuitPanel.locator('.trip-city-chapter--circuit');
+  const circuitHeader = circuitPanel.locator('header.trip-city-chapter--circuit');
   const baseTitleSize = await baseHeader.locator('h3').evaluate((el) => getComputedStyle(el).fontSize);
   const baseBackground = await baseHeader.evaluate((el) => getComputedStyle(el).backgroundColor);
   await buttons.nth(1).click();
