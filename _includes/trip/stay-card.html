@@ -39,9 +39,9 @@
       {%- if stay.rating or stay.review_count -%}<p class="stay-card__rating"><strong>{% if stay.rating %}{{ stay.rating | escape }}{% else %}Avaliação não informada{% endif %}</strong>{% if stay.review_count %}<span>{{ stay.review_count | escape }} avaliações</span>{% endif %}{% if stay.rating_source %}<span>· {{ stay.rating_source | escape }}</span>{% endif %}{% if stay.rating_date %}<span>· consulta {{ stay.rating_date | escape }}</span>{% endif %}</p>{%- endif -%}
       {%- if stay.fit -%}<p class="stay-card__fit">{{ stay.fit | escape }}</p>{%- endif -%}
       <div class="stay-card__indicators" aria-label="Indicadores para comparação">
-        {% include components/chip.html class="stay-card__chip" label="Preço" value=stay_price_value icon="/assets/icons/price-tag.svg" note=stay.price_note hide_label=true %}
-        {% include components/chip.html class="stay-card__chip" label="Localização" value=stay_location_value icon="/assets/icons/map-pin.svg" note=stay.location_note hide_label=true %}
-        {% include components/chip.html class="stay-card__chip" label="Acomodação" value=stay_room_value icon="/assets/icons/bed.svg" note=stay.room_note hide_label=true %}
+        {% include components/chip.html class="stay-card__chip" label="Preço" value=stay_price_value icon="/assets/icons/price-tag.svg" hide_label=true %}
+        {% include components/chip.html class="stay-card__chip" label="Localização" value=stay_location_value icon="/assets/icons/map-pin.svg" hide_label=true %}
+        {% include components/chip.html class="stay-card__chip" label="Acomodação" value=stay_room_value icon="/assets/icons/bed.svg" hide_label=true %}
       </div>
     </div>
   </div>
