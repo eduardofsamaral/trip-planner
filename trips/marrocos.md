@@ -415,7 +415,7 @@ Depois de Fez, a recomendação é seguir de trem para Rabat e, em seguida, para
 
 **Duração e noites:** 13 noites no destino (3 Marrakech + 3 no circuito + 4 Fez + 2 Rabat + 1 Casablanca) e aproximadamente 16–18 dias porta a porta, conforme conexões e horários. A tabela diária contém margens opcionais nos dias 17–18; confirmar a soma exata quando houver voos definidos.
 
-#### Distribuição de noites e estratégia de permanência
+#### Cidades-base e noites
 
 <div class="table-scroll" markdown="1">
 
@@ -1898,10 +1898,10 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 
 ### Transportes internacionais e internos
 
-#### Conexões internacionais e transporte intermunicipal
+### Conexões internacionais e transporte intermunicipal
 A logística ideal combina **transfer/operador com motorista no circuito Marrakech–Saara–Fez e trem ONCF entre Fez, Rabat e Casablanca**. Não vale alugar carro apenas para o circuito se a preferência for não dirigir em estradas montanhosas e longas; o operador deve fazer a travessia em sentido único e terminar em Fez.
 
-##### 1. Voos internacionais, chegada e conexões
+#### Voos internacionais, chegada e conexões
 - Pesquisar como bilhete multi-city: REC → RAK na ida e CMN → REC na volta. Priorizar bilhete único ou conexões protegidas; as tarifas de ida e volta em aeroportos diferentes citadas no orçamento são apenas referências, não uma cotação multi-city.
 - Confirmar aeroporto e terminal de cada conexão. Evitar bilhetes separados com troca de aeroporto ou conexão curta.
 - Para a chegada em Marrakech, combinar transfer do riad/hotel, especialmente se a hospedagem ficar dentro da medina, onde carros não chegam à porta. Confirmar um ponto de encontro acessível para bagagem.
