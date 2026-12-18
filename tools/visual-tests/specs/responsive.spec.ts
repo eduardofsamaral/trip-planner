@@ -3,6 +3,7 @@ import { test, expect } from '@playwright/test';
 const pages = [
   { name: 'home', path: '/trip-planner/' },
   { name: 'egypt', path: '/trip-planner/trips/egito/' },
+  { name: 'morocco', path: '/trip-planner/trips/marrocos/' },
 ];
 
 for (const target of pages) {
