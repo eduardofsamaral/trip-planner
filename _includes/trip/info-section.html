@@ -18,7 +18,7 @@
     {%- else -%}<p class="info-section__title">
   {%- endcase -%}
     {%- if include.icon_src -%}<img src="{{ include.icon_src | relative_url }}" alt="" aria-hidden="true">{%- endif -%}
-    <strong>{{ include.title | escape }}</strong>
+    {{ include.title | escape }}
   {%- case info_title_tag -%}
     {%- when "h2" -%}</h2>
     {%- when "h3" -%}</h3>
