@@ -56,5 +56,5 @@
         </div>
       </details>
     {% endif %}
-    {% if include.caution %}{% assign caution_content = include.caution | escape %}{% include components/alert.html class="food-card__caution" severity="warning" title=include.caution_label content=include.caution %}{% endif %}
+    {% if include.caution %}{% assign caution_content = include.caution | escape %}{% include components/alert.html class="food-card__caution" severity="warning" title=include.caution_label content=caution_content %}{% endif %}
 </article>
