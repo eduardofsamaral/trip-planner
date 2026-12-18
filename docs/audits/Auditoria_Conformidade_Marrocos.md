@@ -42,10 +42,10 @@ Arquivo auditado: `trips/marrocos.md`, branch `main`, blob `a89083d4764759dbb6e8
 | Seção | Conteúdo atual | Tratamento editorial |
 |---|---|---|
 | Visão geral e decisão | Premissas, atratividade, sazonalidade, viabilidade | Resumo conciso + componentes de decisão; evitar duplicar detalhes que pertencem aos painéis |
-| Distribuição de noites | Tabela de bases/circuito, justificativas e total de noites | Manter comparação tabular estruturada e responsiva; relacionar os agrupamentos sem repetir a tabela inteira em cada painel |
-| Hospedagem | Critérios por base e checklist, sem shortlist verificada | Apresentar critérios por cidade-base; status de pesquisa explícito; não criar recomendações ou reservas |
+| Distribuição de noites | Tabela de bases/circuito, justificativas e total de noites | Mantida como comparação tabular responsiva; 13 noites no destino, com 10 em cidades-base e 3 no circuito. A compatibilidade com o calendário depende do voo de saída de CMN |
+| Hospedagem | Critérios gerais e checklist transversais; áreas prioritárias em `RegionCard` por cidade-base; sem shortlist verificada | Não criar recomendações de propriedades ou reservas; manter requisitos de quarto e banheiro privativos |
 | Rota e duração | Narrativa da sequência geográfica e trechos ferroviários | Preservar como visão de conjunto; distinguir circuito itinerante de deslocamentos entre bases |
-| Gastronomia | Lista transversal de pratos e fichas de pratos/restaurante | Distribuir conteúdo local por cidade-base; manter referências gastronômicas transversais somente quando realmente gerais |
+| Gastronomia | Referências locais nos painéis; duas `FoodCard` nacionais permanecem transversais; Restaurant Argana no painel de Marrakech | Completar somente com restaurantes e pratos verificados, sem repetir fichas nacionais |
 | Matriz de acesso | Classificação operacional e notas de acesso | Auditoria interna ou material de apoio; não deve competir com as fichas publicadas nem duplicar seus dados |
 | Roteiro diário | 18 dias estruturados em `page.days`, apresentados por `DailyTimeline`; 13 noites base e 2 dias opcionais de margem | Dia 14 propõe Chellah + transferência para Casablanca; Dia 15 pressupõe voo tardio de CMN para manter 1 noite em Casablanca. Ambos dependem de horários reais e devem ser reconfirmados antes de fixar datas |
 | Transporte | REC–Marrocos, circuito, mobilidade Marrakech, Fez/Meknes/Volubilis, trens Fez–Rabat–Casablanca e CMN | Separar: mobilidade local dentro de cada cidade-base; transporte do bate-volta dentro do respectivo bate-volta; etapas do circuito dentro do circuito; conexões entre bases em planejamento intermunicipal |
@@ -77,15 +77,20 @@ A correção deve manter um único componente e um único DOM base para cidade-b
 
 - [x] Inventário inicial do arquivo e estrutura de publicação.
 - [x] Identificação das lacunas por agrupamento e dos conteúdos transversais.
-- [ ] Corrigir o cabeçalho compartilhado e validar a classe semântica.
-- [ ] Reorganizar transporte local para cada cidade-base, reutilizando `transport-card`.
-- [ ] Reorganizar logística do circuito e comparações do bate-volta nos respectivos agrupamentos.
-- [x] Distribuir referências gastronômicas específicas por agrupamento e manter apenas as duas fichas de pratos nacionais na seção transversal.\n- [x] Migrar critérios territoriais de hospedagem para `RegionCard` dentro de cada cidade-base; manter a exigência de privacidade, checklist e ausência de shortlist como premissas transversais.\n- [x] Migrar atrações prioritárias de Marrakech, Fez, Rabat e Casablanca para 17 fichas `ExperienceCard`, com imagens específicas, alt, legenda, crédito e licença verificados.\n- [ ] Revisar o restante das listas de experiências e confirmar se cada item deve virar ficha, permanecer como visita de contexto ou ser removido por falta de relevância.
-- [ ] Reorganizar noites, sazonalidade e orçamento com padrões existentes e tabelas responsivas.\n- [ ] Reconfirmar, após definição dos voos, se a sequência condicional Dia 14 (Chellah + trem para Casablanca) e Dia 15 (visita e saída tardia de CMN) é operacionalmente viável. Se não for, ajustar a distribuição de noites e orçamento antes de confirmar o roteiro.
-- [ ] Reconciliar preparação, checklists, fontes e pendências.
-- [ ] Verificar que nenhum conteúdo válido foi perdido ou duplicado.
-- [ ] Validar DOM, headings, acessibilidade, links, imagens, tabs e quatro viewports.
-- [ ] Revisão visual humana do site publicado e aprovação editorial final.
+- [x] Corrigir o cabeçalho compartilhado: circuito usa a estrutura e a escala de CityChapter; modificador semântico restrito a `context="circuit"`.
+- [x] Consolidar transporte local de Marrakech, Fez, Rabat e Casablanca dentro dos painéis, reutilizando o padrão existente `transport-card`.
+- [x] Mover a comparação Meknes–Volubilis para um `VisitCard` dentro de Fez.
+- [x] Mover a comparação e as etapas rodoviárias do Atlas–Saara para o painel do circuito; manter no planejamento transversal apenas conexões internacionais e intermunicipais.
+- [x] Distribuir referências gastronômicas específicas por agrupamento; manter as duas fichas de pratos nacionais na seção transversal.
+- [x] Migrar critérios territoriais de hospedagem para `RegionCard` dentro de cada cidade-base; manter requisitos de privacidade, checklist e ausência de shortlist como premissas transversais.
+- [x] Migrar 17 atrações prioritárias para `ExperienceCard`, com imagem específica, alt, legenda, crédito e licença identificados.
+- [x] Envolver as 12 tabelas Markdown restantes em `.table-scroll`; substituir a tabela diária por `DailyTimeline` com 18 registros em `page.days`.
+- [ ] Revisar atrações complementares ainda em listas; criar fichas somente quando houver pesquisa e imagem contextual/licenciada.
+- [ ] Confirmar se Chellah + transferência Rabat–Casablanca no Dia 14 é confortável e se o voo de CMN permite saída tardia no Dia 15. Se não, ajustar noites e orçamento.
+- [ ] Revisar valores, premissas e totais de noites, sazonalidade, orçamento e preparação.
+- [ ] Reconciliar créditos, fontes e pendências e verificar que nenhum conteúdo válido foi perdido ou duplicado.
+- [ ] Validar DOM, headings, acessibilidade, links, imagens, tabs e quatro viewports no head mais recente.
+- [ ] Fazer revisão visual humana do site publicado e aprovação editorial final.
 
 ## Critério de encerramento
 
