@@ -132,7 +132,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Relações:** pode compor uma comparação/lista; não é um card de estabelecimento.
 
 #### VisaCard — condições de entrada e visto
-- **Estado e referência:** implementado em `_includes/trip/visa-status-card.html`.
+- **Estado e referência:** implementado em `_includes/trip/visa-card.html`.
 - **Finalidade/contexto:** comunicar condições de entrada (visto ou isenção) que exige contexto e reconfirmação.
 - **Estrutura e hierarquia:** título/contexto; estado textual; fatos estruturados; fonte e data de consulta; orientação de reconfirmação.
 - **Composição visual:** usar `InfoSection` para os fatos de modalidade, custo, validade e documentos, com ícones semânticos distintos dentro do mesmo cartão; estado, fonte, data e reconfirmação permanecem em seus blocos próprios.
