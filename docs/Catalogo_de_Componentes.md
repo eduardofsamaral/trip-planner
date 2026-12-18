@@ -363,7 +363,9 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 
 ### InfoSection — contrato de subseção informativa
 
-**Histórico:** **2.4 — 18/12/2026:** registra Alert como componente visual implementado, seus níveis semânticos e o uso de tokens warning/danger distintos.\n\n**Histórico:** **2.3 — 18/12/2026:** registra que a ordem das subseções segue prioridade decisória e contexto de uso, além da nomenclatura fixa por tipo de entidade.
+**Histórico:** **2.4 — 18/12/2026:** registra Alert como componente visual implementado, seus níveis semânticos e o uso de tokens warning/danger distintos.
+
+**Histórico:** **2.3 — 18/12/2026:** registra que a ordem das subseções segue prioridade decisória e contexto de uso, além da nomenclatura fixa por tipo de entidade.
 
 **Histórico:** **2.2 — 18/12/2026:** estabelece nomenclatura e ordem de subseções por tipo de entidade, separando contrato semântico de domínio do contrato visual de InfoSection.
 
