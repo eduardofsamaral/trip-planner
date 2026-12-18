@@ -1203,7 +1203,11 @@ img { border-radius: 12px; }
   color: var(--ds-semantic-color-text-on-accent);
   background: var(--ds-semantic-color-accent-strong);
 }
-.trip-city-chapter__topline { display: flex; align-items: center; justify-content: space-between; gap: var(--ds-semantic-space-md); margin-bottom: var(--ds-semantic-space-md); }
+.trip-city-chapter__topline { display: flex; align-items: center; justify-content: space-between; gap: var(--ds-semantic-space-md); margin-bottom: var(--ds-semantic-space-md); min-width: 0; }
+.trip-city-chapter__topline > .trip-city-chapter__eyebrow { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 520px) {
+  .trip-city-chapter__topline { flex-wrap: wrap; align-items: flex-start; }
+}
 .trip-city-chapter__eyebrow { margin: 0; color: var(--ds-semantic-color-text-on-accent); font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-extrabold); letter-spacing: var(--ds-semantic-letter-spacing-label); line-height: var(--ds-semantic-line-height-compact); text-transform: uppercase; }
 .trip-city-chapter__nights { flex: 0 0 auto; padding: var(--ds-semantic-space-xs) var(--ds-semantic-space-md); border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-strong); border-radius: var(--ds-semantic-radius-pill); color: var(--ds-semantic-color-text-on-accent); font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-bold); line-height: var(--ds-semantic-line-height-compact); }
 .trip-city-chapter__identity { display: flex; align-items: center; justify-content: space-between; gap: var(--ds-semantic-space-lg); }
