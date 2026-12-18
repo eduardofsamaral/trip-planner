@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.57
+**Versão:** 5.58
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -84,6 +84,14 @@ A camada de publicação não pode:
 - Quando um fato for repetido no front matter por limitação técnica, a alteração deve atualizar as duas ocorrências na mesma revisão e incluir conferência de consistência.
 - A evolução desejada é reduzir duplicações: derivar indicadores e bases de dados estruturados do planejamento, em vez de manter cópias manuais independentes.
 - Alterações de schema devem ser documentadas nesta Skill e aplicadas de modo compatível aos roteiros existentes antes de remover campos antigos.
+
+### 1.2.1 Variante de InfoSection por intenção editorial
+
+- `variant="default"` é o padrão para subseções descritivas, factuais ou de referência: observação, percurso, acesso/ingressos, funcionamento, menu, preços, pagamento, contato, fontes, preço/datas e acomodação.
+- `variant="highlight"` é reservado a uma orientação contextual que ajuda o leitor a decidir como procurar, combinar ou integrar uma visita. Aplicar em “Onde encontrar/Onde procurar” de FoodCard e em “Como encaixar no roteiro” (ou título semanticamente equivalente) de ExperienceCard.
+- O componente de domínio identifica a intenção e fornece a variante; InfoSection apenas apresenta a escolha. Não inferir destaque pela presença de palavras como “custo”, “alternativas”, “cuidados” ou “recomendação” sem avaliar o significado do bloco.
+- Não usar `highlight` para riscos, restrições, alertas alimentares, impedimentos ou condições decisórias. Esses conteúdos usam Alert e permanecem visíveis fora de disclosures.
+- Não destacar automaticamente contato, fontes, indicadores ou metadados compactos. Não aplicar a variante a VisitCard ou StayCard sem uma subseção de orientação contextual equivalente.
 
 ### 1.3 Fichas de atrações: conteúdo Markdown e estrutura HTML híbrida
 
