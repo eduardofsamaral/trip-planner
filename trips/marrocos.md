@@ -1157,7 +1157,7 @@ Funcionamento publicado: 09h–17h. Reconfirmar antes da visita.
     </article>
   </div>
   <p class="transport-card__note"><strong>Comparação prática:</strong> trem ONCF é a melhor relação entre custo e previsibilidade para Fez–Meknes: cerca de 38 min, partidas aproximadamente horárias e 22–45 MAD por trecho; ônibus CTM leva cerca de 1h25, parte aproximadamente a cada 4 h e custa 40–60 MAD. Motorista privado é mais confortável e flexível, sobretudo com Volubilis, mas exige cotação fechada e espera incluída. Para o trem, somar acesso às estações e deslocamento urbano; Volubilis não tem estação. CTM cobra bagagem à parte: até duas malas de porão de 20 kg cada, conforme condições da empresa. Confirmar grade e último retorno.</p>
-  <p class="transport-card__sources"><strong>Fontes:</strong> <a href="https://www.oncf-voyages.ma/" target="_blank" rel="noopener noreferrer">ONCF — horários e bilhetes</a>; <a href="https://visit-meknes.com/en/" target="_blank" rel="noopener noreferrer">Visit Meknes</a>. Horários e conexões devem ser reconfirmados para a data escolhida.</p>
+  <p class="transport-card__sources"><strong>Fontes:</strong> <a href="https://www.oncf-voyages.ma/" target="_blank" rel="noopener noreferrer">ONCF — horários e bilhetes</a>; <a href="https://visit-meknes.com/en/" target="_blank" rel="noopener noreferrer">Visit Meknes</a>; <a href="https://www.rome2rio.com/s/Fes/Mekn%C3%A8s" target="_blank" rel="noopener noreferrer">Rome2Rio — comparação indicativa trem/CTM</a>; <a href="https://ctm.ma/cgv/" target="_blank" rel="noopener noreferrer">CTM — condições e bagagem</a>. Durações e tarifas são referências de pesquisa, não cotação; reconfirmar na data.</p>
 </div>
 {% endcapture %}
 {% capture meknes_volubilis_summary %}
@@ -2120,6 +2120,9 @@ Em qualquer ocorrência, primeiro procurar segurança e acionar o serviço local
 - [Aeroporto Mohammed V / ONDA — trem até Casa Voyageurs, horários e tarifas](https://www.aeroportcasablanca.ma/en/Our-Airports/Casablanca-Mohammed-V-Airport/Access-Facilitations/By-train)
 - [Visit Marrakech — transporte urbano e aeroporto](https://www.visitmarrakech.com/en/transport)
 - [CTM — condições de transporte e bagagem](https://ctm.ma/cgv/)
+- [CTM — consulta de horários e tarifas](https://booking.ctm.ma/)
+- [ONCF — grade Fez–Meknes e compra de bilhetes](https://www.oncf-voyages.ma/)
+- [Rabat–Salé Tramway — guia do usuário e regras de bagagem](https://www.tram-way.ma/en/tram-user-guide/)
 - [Casatramway — tarifas integradas tramway/busway](https://www.casatramway.ma/titres/tickets/titre-de-voyage)
 - [Rabat–Salé Tramway — tarifa, validade e regras de bagagem](https://www.tram-way.ma/en/ticket-and-fines/)
 - [ONCF — tarifas e compra antecipada de bilhetes](https://www.oncf-voyages.ma/exercice-1)
