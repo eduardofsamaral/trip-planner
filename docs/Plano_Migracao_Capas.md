@@ -72,7 +72,7 @@ A fila combina ausência de capa, relevância da imagem atual e maturidade do ro
 
 | Lote | Estado |
 |---|---|
-| Atualização das Skills | Em revisão nesta PR |
+| Atualização das Skills | Integrada na PR #276 |
 | Lote A — ausências | Em execução; itens 1–4 migrados; antigos itens 5–6 reestruturados em três roteiros e aguardam curadoria própria |
 | Lote B — baixa aderência | Pendente |
 | Lote C — auditoria final | Pendente |
