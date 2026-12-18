@@ -6,6 +6,11 @@ countries: ["França"]
 status: "ideia"
 start_city: "Recife"
 end_city: "Recife"
+cover_image: "https://commons.wikimedia.org/wiki/Special:FilePath/Mont_Saint_Michel_Normandy.jpg?width=1200"
+cover_alt: "Monte Saint-Michel visto da ponte de acesso, na Normandia"
+cover_credit: "Yogab"
+cover_source: "https://commons.wikimedia.org/wiki/File:Mont_Saint_Michel_Normandy.jpg"
+cover_license: "CC BY-SA 4.0"
 ---
 
 # Viagem 13 — França: Paris, Normandia e Monte Saint-Michel
