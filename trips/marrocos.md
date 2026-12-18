@@ -201,6 +201,8 @@ Comparar primavera e outono, especialmente abril–maio e setembro–outubro, ve
 ##### Comparativo sazonal — período principal x alternativo
 **Data da comparação:** 11/12/2026. **Escopo comum:** duas pessoas, hospedagem confortável, excursão compartilhada superior de 4 dias/3 noites pelo Atlas e Saara, chegada por Marrakech e retorno por Casablanca, roteiro de 16–18 dias porta a porta desde/para Recife.
 
+<div class="table-scroll" markdown="1">
+
 | Critério | Principal — outono/2027 | Alternativo — primavera/2027 |
 |---|---|---|
 | Janela representativa | Setembro–outubro/2027, conforme orçamento atual | 08–25/04/2027, evitando datas locais de maior movimento quando possível |
@@ -208,6 +210,10 @@ Comparar primavera e outono, especialmente abril–maio e setembro–outubro, ve
 | Atlas e Saara | Outubro é especialmente favorável ao deserto; calor diurno mais controlado e noites frias. | Março–abril também é uma boa janela para o deserto; temperaturas podem ser agradáveis, com noites frias e possibilidade de vento/areia. |
 | Lotação | Boa temporada, com demanda internacional; datas exatas e festivais podem elevar preços. | Também é alta temporada; feriados e férias europeias podem pressionar voos e riads. |
 | Orçamento para o casal | **R$ 27.140–35.900** (estimativa atual; meta de planejamento R$ 32.000). | **R$ 27.100–36.500** (estimativa modelada de paridade, com pequena margem adicional para variação de hospedagem/voos; não é cotação). |
+
+</div>
+
+<div class="table-scroll" markdown="1">
 
 | Categoria | Comparação principal x alternativa |
 |---|---|
@@ -217,6 +223,8 @@ Comparar primavera e outono, especialmente abril–maio e setembro–outubro, ve
 | Trens e transporte local | Sem diferença sazonal estrutural relevante; tarifas e horários ONCF devem ser reconfirmados. |
 | Atrações e ingressos | Valores de referência semelhantes, sujeitos a reajuste até 2027. |
 | Alimentação, seguro e despesas | Faixas semelhantes; seguro deve ser cotado para a duração e atividades exatas. |
+
+</div>
 
 **Leitura financeira:** primavera e outono são ambas temporadas recomendadas para o circuito completo. Não há evidência suficiente para afirmar que a primavera será mais barata; o valor do multi-city REC–RAK/CMN–REC e a tarifa da excursão compartilhada podem dominar a diferença. A faixa alternativa mantém a mesma contingência e o mesmo padrão de conforto.
 
@@ -252,6 +260,8 @@ Depois de Fez, a recomendação é seguir de trem para Rabat e, em seguida, para
 
 #### Distribuição de noites e estratégia de permanência
 
+<div class="table-scroll" markdown="1">
+
 | Cidade-base / etapa | Noites | Foco | Avaliação |
 |---|---:|---|---|
 | Marrakech | 3 | Medina, palácios, jardins, souks e adaptação após o voo | **Base principal de entrada.** Três noites permitem dois dias úteis antes do circuito; não sobrecarregar com excursões longas adicionais. |
@@ -259,6 +269,8 @@ Depois de Fez, a recomendação é seguir de trem para Rabat e, em seguida, para
 | Fez | 4 | Medina, madraças, curtumes, patrimônio urbano; Meknes e Volubilis como excursão | **Base cultural principal.** Quatro noites permitem a medina, o bate-volta e uma margem de descanso após a travessia do deserto. |
 | Rabat | 2 | Kasbah dos Oudaias, Torre Hassan, Mausoléu de Mohammed V e Chellah | **Base própria.** Não tratar como bate-volta de Casablanca: o pernoite permite ritmo mais confortável e visita a Chellah. |
 | Casablanca | 1 | Mesquita Hassan II, centro Art Déco e logística do voo de retorno por CMN | **Base funcional de saída.** Uma noite é suficiente se o voo não for muito cedo; considerar duas se a malha exigir margem. |
+
+</div>
 
 **Total de referência:** 10 noites em cidades-base + 3 noites itinerantes no circuito do Atlas/Saara = 13 noites no destino. A duração de 16–18 dias inclui voos e margens; confirmar a soma porta a porta antes de fixar datas.
 
@@ -1652,10 +1664,14 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 
 As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou bebidas**, não fotografias de fachadas, interiores ou ambientes de restaurantes. Portanto, não devem ser usadas como imagem de um estabelecimento nem como prova de que ele serve o prato hoje. A avaliação por imagem é:
 
+<div class="table-scroll" markdown="1">
+
 | Imagem atual | O que representa | Decisão editorial |
 |---|---|---|
 | Tajine | Fotografia de preparação/prato em recipiente tradicional; não identifica restaurante | Manter como imagem do prato |
 | Chá de hortelã | Fotografia da bebida; não identifica café ou restaurante | Manter como imagem da bebida |
+
+</div>
 
 **Auditoria atualizada:** o estabelecimento com menu identificado, Restaurant Argana, está no painel da cidade-base de Marrakech. Sua fotografia de arquivo tem licença aberta e não comprova que a fachada permaneça igual.
 
@@ -1678,6 +1694,8 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 Classificação preliminar com base na rota e nos acessos descritos neste documento; reconfirmar operação antes da visita.
 
+<div class="table-scroll" markdown="1">
+
 | Atração / grupo | Classe | Acesso autônomo | Excursão/serviço | Tempo útil e observações | Custos, sazonalidade e pendências |
 |---|---|---|---|---|---|
 | Marrakech — medina, souks, Jemaa el-Fna e exterior da Koutoubia | A | Caminhada a partir de hospedagem bem localizada na medina | Guia local pode ajudar na orientação inicial, mas não é obrigatório | Agrupar por zonas | Praças e áreas públicas sem ingresso; confirmar horários de monumentos. |
@@ -1694,6 +1712,8 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 | Casablanca — Mesquita Hassan II | B/E | Acesso urbano por táxi/transporte local | Visita guiada oficial para o interior conforme modelo descrito | Reservar horário específico e margem para deslocamento | Confirmar horários, dias, vestimenta e tarifa oficial. |
 | Casablanca — centro Art Déco, Habous e Corniche | A/B | Caminhada por setores e transporte urbano entre áreas | Guia opcional | Conferir distâncias entre bairros | Áreas públicas em geral; verificar transporte no dia. |
 
+</div>
+
 **Nota de custo:** valores publicados e estimativas estão detalhados no orçamento. Para Aït Ben Haddou, Dades/Todra e serviços do circuito, confirmar se ingressos, guias e transfer estão incluídos.
 
 </details>
@@ -1703,6 +1723,8 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 ## Planejamento da viagem
 
 ### Roteiro diário de referência
+
+<div class="table-scroll" markdown="1">
 
 | Dia | Base | Plano |
 |---|---|---|
@@ -1723,6 +1745,8 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 | 15 | Casablanca | Trem para Casablanca; visita à Mesquita Hassan II (reservar/confirmar visita guiada), centro Art Déco e/ou Habous. |
 | 16 | Em trânsito | Retorno internacional por Casablanca (CMN), idealmente com conexão protegida. |
 | 17–18 | Margem | Dias de segurança para conexões longas, alteração de voo ou descanso; usar apenas se necessário. |
+
+</div>
 
 **Lógica da ordem:** Marrakech → travessia do Atlas e Saara → Fez → Rabat → Casablanca. O trecho do deserto é uma travessia de 4 dias, não um bate-volta. Fez–Rabat–Casablanca deve ser feito preferencialmente por trem, deixando o carro/motorista para o circuito do Atlas e Saara.
 
@@ -1797,6 +1821,8 @@ Referência publicada para excursão compartilhada de 4 dias/3 noites, Marrakech
 
 Valores para adultos estrangeiros; preços podem mudar até 2027. O total abaixo não inclui guias privados nem deslocamentos.
 
+<div class="table-scroll" markdown="1">
+
 | Atração | MAD por pessoa | MAD casal | Observação |
 |---|---:|---:|---|
 | Palácio Bahia | 100 | 200 | Monumento estatal |
@@ -1806,7 +1832,11 @@ Valores para adultos estrangeiros; preços podem mudar até 2027. O total abaixo
 | Jardim Majorelle | 170 | 340 | Compra online com horário |
 | **Subtotal principal** | **520** | **1.040** | Cerca de R$ 584 para o casal |
 
+</div>
+
 O Le Jardin Secret (100 MAD por pessoa) e o Museu Yves Saint Laurent (140 MAD por pessoa) são opcionais; juntos acrescentariam 480 MAD para o casal, cerca de R$ 269. Jemaa el-Fna, souks e exterior da Koutoubia são gratuitos.
+
+<div class="table-scroll" markdown="1">
 
 | Atração | MAD por pessoa | MAD casal | Observação |
 |---|---:|---:|---|
@@ -1818,6 +1848,10 @@ O Le Jardin Secret (100 MAD por pessoa) e o Museu Yves Saint Laurent (140 MAD po
 | Curtumes Chouara | Não há tarifa oficial fixa confirmada | — | Levar pequenas notas para eventual contribuição; não tratar como ingresso obrigatório |
 | **Subtotal com preços confirmados** | **190** | **380** | Cerca de R$ 213 para o casal, sem as duas madraças |
 
+</div>
+
+<div class="table-scroll" markdown="1">
+
 | Atração | MAD por pessoa | MAD casal | Observação |
 |---|---:|---:|---|
 | Sítio arqueológico de Chellah | 70 | 140 | Entrada individual; audioguia custa mais |
@@ -1825,14 +1859,22 @@ O Le Jardin Secret (100 MAD por pessoa) e o Museu Yves Saint Laurent (140 MAD po
 | Torre Hassan | Gratuito | Gratuito | Exterior e entorno |
 | Mausoléu de Mohammed V | Gratuito | Gratuito | Visita gratuita, respeitando regras locais |
 
+</div>
+
+<div class="table-scroll" markdown="1">
+
 | Atração | MAD por pessoa | MAD casal | Observação |
 |---|---:|---:|---|
 | Mesquita Hassan II — visita guiada | 140 | 280 | Tarifa oficial publicada para estrangeiro adulto; confirmar horário |
 | Centro Art Déco / Habous / Corniche | Gratuito | Gratuito | Passeios urbanos e exteriores |
 
+</div>
+
 **Subtotal de ingressos com preços confirmados:** 1.840 MAD para o casal (aprox. R$ 1.030), incluindo as cinco atrações principais de Marrakech, Batha, Dar Jamai, Volubilis, Chellah e visita guiada à Mesquita Hassan II. Acrescentar uma provisão de 100–200 MAD para as duas madraças de Fez, sujeita à confirmação no local. O orçamento prudente de atrações fica em **R$ 1.100–1.300 para o casal**, sem guias privados.
 
 O roteiro definido contempla 3 noites em Marrakech, 3 noites durante a excursão (incluídas no pacote), 4 noites em Fez, 2 noites em Rabat e 1 noite em Casablanca: 13 noites no destino, sendo 10 fora da excursão. A saída de Fez para Rabat ocorre no Dia 12; confirmar o horário do trem para preservar a visita leve de chegada e os dois dias previstos em Rabat.
+
+<div class="table-scroll" markdown="1">
 
 | Categoria | Provisão para o casal | Premissas |
 |---|---:|---|
@@ -1841,6 +1883,10 @@ O roteiro definido contempla 3 noites em Marrakech, 3 noites durante a excursão
 | Trens Fez–Rabat–Casablanca e transporte urbano | R$ 800–1.300 | Trens, táxis, traslados e aeroporto; confirmar tarifas ONCF na data |
 | Seguro viagem para duas pessoas | R$ 500–900 | Provisão, cotar conforme idade, cobertura e duração |
 | Gorjetas, água, lanches e pequenas despesas | R$ 500–900 | Além do que estiver incluído no tour |
+
+</div>
+
+<div class="table-scroll" markdown="1">
 
 | Categoria | Estimativa |
 |---|---:|
@@ -1853,6 +1899,8 @@ O roteiro definido contempla 3 noites em Marrakech, 3 noites durante a excursão
 | Seguro viagem | R$ 500–900 |
 | Gorjetas e pequenas despesas | R$ 500–900 |
 | **Total estimado** | **R$ 27.140–35.900** |
+
+</div>
 
 **Meta de planejamento recomendada:** R$ 32.000 para o casal. Para maior segurança, reservar teto de R$ 36.000. Não inclui compras pessoais, upgrades de cabine, extensão para Essaouira/Chefchaouen nem excursões privadas adicionais.
 
@@ -1959,6 +2007,8 @@ Os avisos oficiais consultados destacam furtos em áreas turísticas, assédio a
 
 Salvar estes números no celular e também em uma cópia offline. Ao ligar de um telefone estrangeiro, incluir o código do país quando aplicável; nos números curtos, discar diretamente.
 
+<div class="table-scroll" markdown="1">
+
 | Serviço | Número | Quando usar |
 |---|---:|---|
 | Polícia — áreas urbanas | **19** | Roubo, agressão e ocorrências policiais nas cidades |
@@ -1967,6 +2017,8 @@ Salvar estes números no celular e também em uma cópia offline. Ao ligar de um
 | SAMU — assistência médica | **141** | Emergência médica; confirmar disponibilidade local |
 | Polícia turística de Marrakech | **+212 524 38 46 01** ou **+212 524 88 86 80** | Apoio a visitantes em Marrakech; a fonte consular francesa informa atendimento 24h para esses contatos |
 | SAMU de Marrakech | **+212 524 42 24 46** ou **+212 524 42 24 51** | Contato local de urgência médica em Marrakech |
+
+</div>
 
 **Atenção às ambulâncias:** algumas orientações oficiais estrangeiras também publicam o **150** para ambulância/proteção civil, enquanto outras indicam o 15. Se o 15 não completar a chamada para socorro médico, tentar 150 ou 141 e pedir ao hotel/operador que acione o serviço local. A disponibilidade e o tempo de resposta podem variar, especialmente fora das cidades.
 
