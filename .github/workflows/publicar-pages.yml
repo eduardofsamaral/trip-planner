@@ -30,6 +30,37 @@ jobs:
         with:
           ref: ${{ github.head_ref || github.ref_name }}
 
+      - name: Registrar metadados da versão publicada
+        env:
+          APP_VERSION: ${{ steps.version.outputs.value }}
+        run: |
+          python3 - <<'PY'
+          import datetime, json, os
+          from pathlib import Path
+
+          version = Path("VERSION").read_text(encoding="utf-8").strip()
+          sha = os.environ["GITHUB_SHA"]
+          repository = os.environ["GITHUB_REPOSITORY"]
+          run_id = os.environ["GITHUB_RUN_ID"]
+          event_path = os.environ.get("GITHUB_EVENT_PATH")
+          built_at = None
+          if event_path and Path(event_path).exists():
+              event = json.loads(Path(event_path).read_text(encoding="utf-8"))
+              built_at = (event.get("head_commit") or {}).get("timestamp")
+          if not built_at:
+              built_at = datetime.datetime.now(datetime.timezone.utc).isoformat()
+          data = {
+              "version": version,
+              "built_at": built_at,
+              "sha": sha,
+              "short_sha": sha[:7],
+              "commit_url": f"https://github.com/{repository}/commit/{sha}",
+              "run_url": f"https://github.com/{repository}/actions/runs/{run_id}",
+          }
+          Path("_data").mkdir(exist_ok=True)
+          Path("_data/build.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+          PY
+
       - name: Preparar conteúdo destinado à publicação
         run: python3 scripts/prepare_public_content.py
 
