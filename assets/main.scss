@@ -872,7 +872,7 @@ img { border-radius: 12px; }
   margin: 0 0 .25rem; color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs);
   font-weight: 750; letter-spacing: .055em; text-transform: uppercase;
 }
-.trip-timeline__header h5 {
+.trip-timeline__header h4 {
   margin: 0; color: var(--ds-semantic-color-text-primary); font-family: var(--ds-semantic-font-family-display);
   font-size: clamp(1.12rem, 2.2vw, 1.4rem); line-height: 1.22;
   letter-spacing: 0; text-transform: none;
@@ -1213,6 +1213,7 @@ img { border-radius: 12px; }
 .trip-city-chapter__profile { display: grid; place-items: center; flex: 0 0 3.25rem; width: 3.25rem; height: 3.25rem; border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-accent-overlay); border-radius: 50%; background: var(--ds-semantic-color-surface-accent-overlay); font-size: var(--ds-semantic-font-size-heading-section); line-height: var(--ds-semantic-line-height-tight); }
 .trip-city-chapter__arrival { display: flex; align-items: center; gap: var(--ds-semantic-space-xs); width: fit-content; max-width: 100%; margin-top: var(--ds-semantic-space-md); padding: var(--ds-semantic-space-xs) var(--ds-semantic-space-md); border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-accent-overlay-subtle); border-radius: var(--ds-semantic-radius-sm); color: var(--ds-semantic-color-text-on-accent); background: var(--ds-semantic-color-surface-accent-overlay-subtle); font-size: var(--ds-semantic-font-size-sm); line-height: var(--ds-semantic-line-height-compact); }
 .trip-city-chapter__arrival span:first-child { flex: 0 0 auto; font-size: var(--ds-semantic-font-size-lg); }
+.trip-city-chapter__route span { min-width: 0; overflow-wrap: anywhere; }
 @media (max-width: 520px) {
   .trip-city-chapter { margin: var(--ds-semantic-space-xl) 0 var(--ds-semantic-space-lg); padding: var(--ds-semantic-space-lg); border-radius: var(--ds-semantic-radius-lg); }
   .trip-city-chapter__topline { margin-bottom: var(--ds-semantic-space-sm); }
@@ -2068,7 +2069,7 @@ img { border-radius: 12px; }
   border-color: rgba(251,249,255,.35);
   background: rgba(251,249,255,.10);
 }
-.trip-city-chapter--circuit .trip-city-chapter__route { width: fit-content; }
+.trip-city-chapter--circuit .trip-city-chapter__route { width: 100%; min-width: 0; }
 .trip-visit-chapter {
   margin: calc(-1 * var(--ds-semantic-border-width)) calc(-1 * var(--ds-semantic-border-width)) 0;
   padding: var(--ds-semantic-space-lg);
