@@ -1156,6 +1156,6 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 
 - Alert apresenta condições, riscos e restrições fornecidos pelo domínio; severidade e decisão não são inferidas pelo componente visual.
 - Alertas decisórios permanecem visíveis fora de disclosures e não dependem apenas de cor.
-- InfoSection apresenta subseções com título e conteúdo; título semântico segue a hierarquia do card chamador. Usar `p` quando não houver nível de heading apropriado.
+- InfoSection apresenta subseções com título e conteúdo; título semântico segue a hierarquia do card chamador. Usar `p` quando não houver nível de heading apropriado.\n- A variante `highlight` enfatiza orientações e contexto semântico informativo; não usar como substituto de Alert nem inferir risco pela aparência.
 - Não usar InfoSection para substituir descrição principal, indicadores compactos ou Alert.
 
