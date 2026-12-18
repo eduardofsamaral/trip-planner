@@ -377,6 +377,8 @@ Funcionamento publicado: 09h–17h. Reconfirmar antes da visita.
 
 #### Gastronomia e restaurantes
 
+**Referências culinárias da cidade:** tanjia marrakchia (especialidade associada a Marrakech), tajine, pastilla, harira e chá de hortelã. O menu do Restaurant Argana identifica tajines e tanjia; a oferta deve ser confirmada diretamente antes da visita. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
+
 ##### Restaurant Argana — Marrakech
 
 {% capture argana_caption %}
@@ -511,6 +513,10 @@ Visita no circuito itinerante de quatro dias/3 noites Marrakech–Fez; não é b
   detail5_content=mar_exp_2_comfort
   detail6_title="Como encaixar no roteiro"
   detail6_content=mar_exp_2_fit%}
+
+#### Alimentação durante o circuito
+
+Tajines de cordeiro/frango e legumes, pão assado localmente, cuscuz e chá são referências possíveis para as refeições do percurso. A oferta depende do alojamento e do operador; confirmar por escrito quais refeições estão incluídas, horários, água potável e alternativas alimentares. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
 
 #### Transporte do circuito
 
@@ -789,6 +795,10 @@ Bate-volta cultural prioritário desde Fez, combinando a cidade imperial de Mekn
 
 
 
+#### Gastronomia local
+
+Pastilla, bissara, harira, cuscuz e doces de amêndoa são referências para procurar na medina. Não há restaurante adicional aprovado nesta pesquisa; confirmar ingredientes, preço, horário e meios de pagamento diretamente com cada estabelecimento. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
+
 #### Transporte local
 
 <div class="transport-card" markdown="1">
@@ -877,6 +887,10 @@ Funcionamento publicado: 09h–20h. Reconfirmar antes da visita.
   detail5_content=mar_exp_6_comfort
   detail6_title="Como encaixar no roteiro"
   detail6_content=mar_exp_6_fit%}
+
+#### Gastronomia local
+
+Tajine de peixe e saladas marroquinas são opções para procurar. R’fissa aparece em referências da culinária nacional e é frequentemente associada a Casablanca; não foi confirmada como especialidade exclusiva de Rabat. Confirmar menu, ingredientes e preço no estabelecimento. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
 
 #### Transporte local
 
@@ -971,6 +985,10 @@ Visita no Dia 15, durante a única noite em Casablanca, condicionada ao horário
   detail6_title="Como encaixar no roteiro"
   detail6_content=mar_exp_7_fit%}
 
+#### Gastronomia local
+
+Peixes e frutos do mar, r’fissa, tajines e pastelaria marroquina são referências para explorar em Casablanca. A oferta real depende do menu de cada estabelecimento; confirmar ingredientes, alergênicos e preço antes de pedir. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
+
 #### Transporte local
 
 <div class="transport-card" markdown="1">
@@ -998,6 +1016,9 @@ Visita no Dia 15, durante a única noite em Casablanca, condicionada ao horário
 
 </div>
 
+<details class="trip-reference-details" markdown="1">
+<summary>Créditos e licenças das imagens das atrações</summary>
+
 ### Créditos e licenças das atrações
 
 - **Mesquita Koutoubia, Marrakech (galeria):** Maesi64, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Koutoubia_Mosque_-_01.jpg), CC0 1.0.
@@ -1011,6 +1032,8 @@ Visita no Dia 15, durante a única noite em Casablanca, condicionada ao horário
 - **Mesquita Hassan II, Casablanca:** Ayman.mesa25, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg), CC BY-SA 4.0.
 
 As imagens não foram alteradas. CC BY requer atribuição; CC BY-SA também exige licença compatível para adaptações. Conferir a página de origem antes de reutilizar fora deste documento.
+
+</details>
 
 ### Gastronomia marroquina — referências transversais
 
@@ -1074,13 +1097,12 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
   caution="A receita simples não costuma incluir alergênicos prioritários, mas confirmar misturas, ervas adicionais e utensílios em caso de sensibilidade."
 %}
 
-- **Marrakech:** tanjia marrakchia (carne cozida lentamente em recipiente de barro), tajine, pastilla, harira e chá de hortelã; tanjia é uma especialidade especialmente associada a Marrakech. [Visit Morocco — Food & Drinks](https://www.visitmorocco.com/en/travel-info/food-drinks).
-- **Atlas e Saara:** tajines de cordeiro/frango e legumes, pão assado localmente, cuscuz e chá; a oferta depende do alojamento e do operador do circuito, devendo ser confirmada no pacote.
-- **Fez:** pastilla, bissara, harira, cuscuz e doces de amêndoa; a medina concentra tradições culinárias variadas, sem que um restaurante específico esteja aprovado.
-- **Rabat:** r’fissa (frango com lentilhas e msemen), tajine de peixe e saladas marroquinas; a r’fissa é uma especialidade tradicional associada a Casablanca e também encontrada em outras cidades. [Visit Morocco — Food & Drinks](https://www.visitmorocco.com/en/travel-info/food-drinks).
-- **Casablanca:** r’fissa, peixe e frutos do mar, tajines e pastelaria marroquina; confirmar no menu de cada estabelecimento.
+
+
+
+
+
 - **Nota prática:** perguntar sobre amendoim, frutos secos, gergelim e laticínios em doces e molhos; confirmar água engarrafada e ingredientes com o operador do Saara. Cuscuz é tradicionalmente servido em muitas casas às sextas-feiras, mas a oferta diária varia.
-</article>
 <!-- PUBLIC:END -->
 
 <details class="trip-reference-details" markdown="1">
