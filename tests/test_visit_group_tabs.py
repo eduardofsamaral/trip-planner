@@ -216,15 +216,15 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertEqual(len(re.findall(r"(?m)^  - day: \d+$", self.trip)), 20)
         self.assertIn("16 noites no destino", self.trip)
         self.assertIn("18 dias-base", self.trip)
-        self.assertIn("dias 19 e 20 são margens opcionais", self.trip)
+        self.assertIn("dias 19–20 seguem apenas como margens opcionais", self.trip)
         self.assertIn("Orçamento atual:** suspenso", self.trip)
         self.assertNotIn("Orçamento-base pendente de revisão", self.trip)
 
     def test_intercity_transport_gaps_are_explicitly_unresolved(self):
-        for route in ("Fez → Rabat", "Rabat → Casablanca", "Centro de Casablanca → aeroporto CMN"):
+        for route in ("Fez → Rabat", "Rabat → Casablanca", "Centro de Casablanca → CMN"):
             self.assertIn(route, self.trip)
-        self.assertIn("ainda não há comparação porta a porta fechada", self.trip)
-        self.assertIn("endereços das hospedagens", self.trip)
+        self.assertIn("porta a porta depende dos hotéis", self.trip)
+        self.assertIn("Sem endereço de hospedagem", self.trip)
         self.assertIn("cotação equivalente de ônibus/carro/transfer", self.trip)
 
     def test_public_sections_do_not_contain_editorial_audit_notes(self):
@@ -264,8 +264,8 @@ class VisitGroupTabsTests(unittest.TestCase):
                 self.assertIn(section, card)
 
     def test_circuit_transport_durations_match_five_day_stages(self):
-        self.assertIn("Dia 4, cerca de 4–5 h até Midelt", self.trip)
-        self.assertIn("Dia 5, cerca de 3–4 h até Fez", self.trip)
+        self.assertIn("Dia 4: 4–5 h até Midelt", self.trip)
+        self.assertIn("Dia 5: 3–4 h até Fez", self.trip)
         self.assertNotIn("Dia 4, cerca de 7–8 h de estrada efetiva até Fez", self.trip)
 
 
@@ -282,11 +282,11 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertNotIn("<strong>141</strong>", self.trip)
 
     def test_morocco_transport_references_are_dated_and_not_presented_as_quotes(self):
-        self.assertIn("2h59 entre estações", self.trip)
+        self.assertIn("2h59, aproximadamente horário", self.trip)
         self.assertIn("1h06 entre Rabat Ville e Casablanca", self.trip)
         self.assertIn("06h50–22h50", self.trip)
-        self.assertIn("60 MAD em 2ª classe / 80 MAD em 1ª", self.trip)
-        self.assertIn("não equivalem a uma cotação para outubro/2027", self.trip)
+        self.assertIn("60 MAD/80 MAD (2ª/1ª)", self.trip)
+        self.assertIn("desde 49 MAD antecipado", self.trip)
 
     def test_current_morocco_safety_sources_are_recorded(self):
         self.assertIn("12/12/2026", self.trip)
@@ -332,7 +332,8 @@ class VisitGroupTabsTests(unittest.TestCase):
 
     def test_transport_hierarchy_and_public_copy_have_no_internal_audit_heading(self):
         self.assertNotIn("###### Casablanca", self.trip)
-        self.assertIn("##### Casablanca → aeroporto Mohammed V (CMN)", self.trip)
+        self.assertNotIn("##### Casablanca → aeroporto Mohammed V (CMN)", self.trip)
+        self.assertNotIn("##### 2. Fez → Rabat (trem ONCF)", self.trip)
         self.assertNotIn("Auditoria editorial das imagens de pratos e estabelecimentos", self.trip)
         self.assertNotIn("### Créditos e licenças das atrações", self.trip)
 
