@@ -7,6 +7,11 @@ status: "em_avaliacao"
 season: "Fevereiro–março de 2028"
 start_city: "Recife"
 end_city: "Recife"
+cover_image: "https://commons.wikimedia.org/wiki/Special:FilePath/Aurora_Borealis_Troms%C3%B8_Norway.jpg?width=1200"
+cover_alt: "Aurora boreal sobre Tromsø, no norte da Noruega"
+cover_credit: "Andi Gentsch"
+cover_source: "https://commons.wikimedia.org/wiki/File:Aurora_Borealis_Tromsø_Norway.jpg"
+cover_license: "CC BY-SA 2.0"
 ---
 
 # Viagem 4 --- Aurora Boreal
