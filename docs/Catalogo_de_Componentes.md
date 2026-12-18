@@ -227,6 +227,13 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Responsividade/acessibilidade:** heading com nível fornecido de forma coerente; não omitir nome/noites em telas estreitas.
 - **Relações:** contextualiza conteúdo local; não substitui `TripBase`.
 
+#### VisitGroupChapter
+- **Estado e referência:** padrão de composição implementado por `_includes/trip/visit-group-chapter.html`, reutilizando `chapter-header.html` e `city-chapter.html`.
+- **Finalidade/contexto:** abrir painel de agrupamento de visita, seja cidade-base ou circuito itinerante.
+- **Estrutura e hierarquia:** identificação ordinal/tipo, título H3, descrição/função e metadado contextual; cidade-base apresenta noites/perfil/chegada, circuito apresenta duração/etapas/percurso.
+- **Dados/variações:** os campos dependem do tipo de agrupamento; não exigir atributos de cidade-base em circuito nem atributos de circuito em cidade-base.
+- **Relações:** usado dentro de um painel `Tabs`; não decide quais agrupamentos entram na navegação nem altera dados da rota.
+
 #### Timeline
 - **Estado e referência:** implementado em `_includes/trip/daily-timeline.html`.
 - **Finalidade/contexto:** apresentar a sequência diária de um roteiro.
@@ -307,7 +314,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 
 ## Histórico
 
-- **2.7 — 18/12/2026:** amplia a aplicação de Tabs para agrupamentos de visita (cidade-base e circuito itinerante), preservando a separação entre componente visual genérico e wrappers de domínio.
+- **2.8 — 18/12/2026:** registra VisitGroupChapter como padrão de cabeçalho para painéis de cidade-base e circuito itinerante, com hierarquia H3 e metadados contextuais.
 - **2.5 — 18/12/2026:** restringe API de InfoSection a modifier único, slot HTML explícito e classes internas para título/conteúdo.
 - **1.8 — 17/12/2026:** extrai `TripFacts` como componente de domínio composto por seis instâncias do `Indicator` compartilhado, com chaves semânticas e grade responsiva.
 
