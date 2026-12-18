@@ -223,8 +223,9 @@ class VisitGroupTabsTests(unittest.TestCase):
     def test_intercity_transport_gaps_are_explicitly_unresolved(self):
         for route in ("Fez → Rabat", "Rabat → Casablanca", "Centro de Casablanca → aeroporto CMN"):
             self.assertIn(route, self.trip)
-        self.assertIn("não existe comparação porta a porta equivalente", self.trip)
-        self.assertIn("primeira partida útil", self.trip)
+        self.assertIn("ainda não há comparação porta a porta fechada", self.trip)
+        self.assertIn("endereço das hospedagens", self.trip)
+        self.assertIn("cotação equivalente de ônibus/carro/transfer", self.trip)
 
     def test_public_sections_do_not_contain_editorial_audit_notes(self):
         public_sections = re.findall(r"<!-- PUBLIC:START -->([\s\S]*?)<!-- PUBLIC:END -->", self.trip)
@@ -266,6 +267,30 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn("Dia 4, cerca de 4–5 h até Midelt", self.trip)
         self.assertIn("Dia 5, cerca de 3–4 h até Fez", self.trip)
         self.assertNotIn("Dia 4, cerca de 7–8 h de estrada efetiva até Fez", self.trip)
+
+
+    def test_morocco_emergency_numbers_distinguish_mobile_and_landline(self):
+        self.assertIn("190 / 19", self.trip)
+        self.assertIn("150 / 15", self.trip)
+        self.assertIn("177", self.trip)
+        self.assertIn("+212 524 38 46 01", self.trip)
+        self.assertIn("+212 535 62 48 43", self.trip)
+        self.assertIn("+212 537 73 73 73", self.trip)
+        self.assertIn("+212 522 98 98 65", self.trip)
+        self.assertNotIn("<strong>141</strong>", self.trip)
+
+    def test_morocco_transport_references_are_dated_and_not_presented_as_quotes(self):
+        self.assertIn("2h59 entre estações", self.trip)
+        self.assertIn("1h06 entre Rabat Ville e Casablanca", self.trip)
+        self.assertIn("06h50 e 22h50", self.trip)
+        self.assertIn("60 MAD em 2ª classe / 80 MAD em 1ª", self.trip)
+        self.assertIn("não constitui", self.trip) if "não constitui" in self.trip else self.assertIn("não são cotação para outubro/2027", self.trip)
+
+    def test_current_morocco_safety_sources_are_recorded(self):
+        self.assertIn("12/12/2026", self.trip)
+        self.assertIn("18/11/2026", self.trip)
+        self.assertIn("https://www.gov.uk/foreign-travel-advice/morocco/getting-help", self.trip)
+        self.assertIn("https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-contacts-utiles", self.trip)
 
     def test_food_sections_do_not_claim_unverified_local_offers(self):
         self.assertIn('title="Tajine"', self.trip)
