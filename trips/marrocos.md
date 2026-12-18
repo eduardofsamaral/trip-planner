@@ -805,7 +805,7 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
   detail2_title="Consumo e experiência"
   detail2_content="É consumido no almoço ou jantar ao longo do ano; ingredientes acompanham a estação. Perguntar sobre a composição específica e os acompanhamentos, pois as receitas variam por casa e região."
   where_title="Onde encontrar"
-  where_content="Restaurantes marroquinos e casas tradicionais são pistas de busca; nenhum menu de estabelecimento específico foi confirmado nesta pesquisa. Preço, pagamento e reserva não foram pesquisados. O Restaurant Argana, em Marrakech, tem tajines indicados no menu oficial, conforme a ficha do restaurante abaixo. <a href='https://www.visitmorocco.com/en/travel-info/food-drinks'>Visit Morocco — Food & Drinks</a>."
+  where_content="Restaurantes marroquinos e casas tradicionais são pistas de busca; Restaurant Argana, em Marrakech, é um exemplo com tajines identificados no menu oficial; consultar sua ficha no painel de Marrakech. Preço e condições de outros estabelecimentos não foram pesquisados. <a href='https://www.visitmorocco.com/en/travel-info/food-drinks'>Visit Morocco — Food & Drinks</a>."
   caution_label="Atenção alimentar"
   caution="Possíveis frutos secos, gergelim, laticínios ou glúten em acompanhamentos; confirmar composição e risco de contaminação cruzada diretamente com o estabelecimento."
 %}
