@@ -88,7 +88,7 @@ A camada de publicação não pode:
 ### 1.2.1 Variante de InfoSection por intenção editorial
 
 - `variant="default"` é o padrão para subseções descritivas, factuais ou de referência: observação, percurso, acesso/ingressos, funcionamento, menu, preços, pagamento, contato, fontes, preço/datas e acomodação.
-- `variant="highlight"` é reservado a uma orientação contextual que ajuda o leitor a decidir como procurar, combinar ou integrar uma visita. Aplicar em “Onde encontrar/Onde procurar” de FoodCard e em “Como encaixar no roteiro” (ou título semanticamente equivalente) de ExperienceCard.
+- `variant="highlight"` é reservado a uma orientação contextual que ajuda o leitor a decidir como procurar, combinar ou integrar uma visita. Aplicar em “Onde encontrar” de FoodCard e em “Como encaixar no roteiro” (ou título semanticamente equivalente) de ExperienceCard.
 - O componente de domínio identifica a intenção e fornece a variante; InfoSection apenas apresenta a escolha. Não inferir destaque pela presença de palavras como “custo”, “alternativas”, “cuidados” ou “recomendação” sem avaliar o significado do bloco.
 - Não usar `highlight` para riscos, restrições, alertas alimentares, impedimentos ou condições decisórias. Esses conteúdos usam Alert e permanecem visíveis fora de disclosures.
 - Não destacar automaticamente contato, fontes, indicadores ou metadados compactos. Não aplicar a variante a VisitCard ou StayCard sem uma subseção de orientação contextual equivalente.
@@ -564,7 +564,7 @@ O Markdown é o formato principal do conteúdo editorial, mas não é uma proibi
 As fichas gastronômicas têm identidade própria e não devem ser cópias reduzidas dos cards de atração.
 
 - Separar visualmente **pratos/bebidas** de **restaurantes/mercados**. O prato comunica cultura, composição e experiência; o estabelecimento comunica localização, oferta e condições práticas.
-- Para pratos e bebidas, usar cabeçalho com nome e classificação, uma fotografia protagonista, frase curta de contexto, indicadores compactos e blocos de composição/como pedir/onde experimentar.
+- Para pratos e bebidas, usar cabeçalho com nome e classificação, uma fotografia protagonista, frase curta de contexto, indicadores compactos e blocos de composição/como pedir/onde encontrar.
 - Para estabelecimentos, usar o include independente `trip/restaurant-card.html`, com cabeçalho próprio, estado da evidência de menu, fotografia do próprio local quando licenciada ou imagem ilustrada de referência aprovada, proporção 13:8 e largura máxima de 400 px quando ausente, descrição e informações práticas. Pratos/bebidas usam exclusivamente `trip/food-card.html`; não compartilhar árvore DOM, classes estruturais ou condicionais entre esses componentes.
 - `RestaurantCard` e `StayCard` são componentes de domínio distintos, com dados, regras, estados e composições próprios. Ambos podem compor os contratos visuais `EntityCard` (moldura externa), `EntityHeader` (identificação/cabeçalho) e `InfoSection` (subseções com ícone, título e conteúdo), além de `Chip` quando pertinente. Compartilhar esses contratos não autoriza compartilhar campos, lógica, condicionais Liquid ou semântica de domínio. A hospedagem mantém seus campos (preço/datas, quarto/privacidade) e condições sempre visíveis conforme sua regra específica.
 - Os fatos compactos visíveis após a descrição são **especialidade/menu**, **localização** e **faixa de preço**, nesta ordem; funcionamento permanece como linha operacional nos detalhes ou alerta externo. Omitir apenas o indicador para o qual não exista informação sustentada; não substituir lacunas por suposições.
@@ -822,7 +822,7 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 
 ### Gastronomia — pratos e bebidas compactos
 - Manter peso visual inferior ao das atrações: imagem menor, descrição curta e poucos indicadores.
-- Ordem dos fatos: **Perfil/tipo → Momento de consumo → Relação com destino/região**. Detalhes devem priorizar ingredientes/preparo, modo de consumo e onde experimentar, sem repetir integralmente a ficha do estabelecimento.
+- Ordem dos fatos: **Perfil/tipo → Momento de consumo → Relação com destino/região**. Detalhes devem priorizar ingredientes/preparo, modo de consumo e onde encontrar, sem repetir integralmente a ficha do estabelecimento.
 - Alertas de alergênicos e restrições relevantes permanecem visíveis; compactação não autoriza remover ressalvas.
 
 ### Restaurantes — variante própria, não card de prato
