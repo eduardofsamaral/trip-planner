@@ -512,7 +512,11 @@ Os três indicadores de hospedagem usam `trip/indicator.html` na variante `chip`
 - Preço/datas e quarto/privacidade são apresentados em painéis informativos dentro de um disclosure único. Condições, restrições e pendências que afetem elegibilidade, custo, segurança ou experiência permanecem sempre visíveis fora dele.
 
 
-### 2.10 — 18/12/2026: variantes de InfoSection\n\n- Define `default` para preço/datas e quarto/privacidade; Alert permanece reservado a condições e pendências decisórias.\n\n## Chips de comparação — atualização 18/12/2026
+### 2.10 — 18/12/2026: variantes de InfoSection
+
+- Define `default` para preço/datas e quarto/privacidade; Alert permanece reservado a condições e pendências decisórias.
+
+## Chips de comparação — atualização 18/12/2026
 
 Os três metadados de preço, localização e acomodação de `StayCard` são compostos por `components/chip.html`, com ícone à esquerda e categoria preservada no nome acessível e tooltip. Não usar `components/indicator.html` para esses metadados. O componente de domínio mantém ordem, valores, notas e ressalvas.
 
