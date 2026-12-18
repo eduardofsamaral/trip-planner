@@ -300,9 +300,201 @@ O percurso turístico está organizado em painéis de primeiro nível: quatro ci
 
 #### Atrações e experiências
 
-- Medina, souks, Jemaa el-Fna e exterior da Koutoubia.
-- Palácio Bahia, Palácio El Badi, Túmulos Saadianos e Madraça Ben Youssef.
-- Jardim Majorelle; Le Jardin Secret e Museu Yves Saint Laurent como opcionais.
+- Medina, souks, Jemaa el-Fna e exterior da Koutoubia: conjunto de orientação urbana e caminhadas pela área central.
+- Palácio Bahia, Palácio El Badi, Túmulos Saadianos e Madraça Ben Youssef: fichas individuais abaixo.
+- Jardim Majorelle: ficha individual; Le Jardin Secret e Museu Yves Saint Laurent permanecem opcionais e dependem de interesse/tempo.
+
+##### Palácio El Badi — Marrakech
+
+{% capture elbadi_caption %}
+Foto: YassirZek, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:El_Badi_Palace.jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
+{% endcapture %}
+{% capture elbadi_observation %}
+Complexo palaciano saadiano do século XVI, com pátios, pavilhões, vestígios arquitetônicos e grandes áreas abertas. A visita complementa o Palácio Bahia ao apresentar uma experiência de ruínas monumentais e escala urbana.
+{% endcapture %}
+{% capture elbadi_route %}
+Percorrer os grandes pátios e vestígios do conjunto, observando a dimensão do antigo palácio e a relação entre arquitetura, jardins e espaços abertos. A visita é predominantemente ao ar livre.
+{% endcapture %}
+{% capture elbadi_access %}
+O portal oficial do Ministério da Cultura publica ingresso de 100 MAD para adulto estrangeiro. Horário de funcionamento não foi confirmado na página de bilhetes; verificar no canal oficial antes da visita. <a href="https://e-services.minculture.gov.ma/en/tickets/palais-badii" target="_blank" rel="noopener noreferrer">Ministério da Cultura — El Badi Palace</a>.
+{% endcapture %}
+{% capture elbadi_care %}
+Há exposição ao sol e áreas abertas; levar água, proteção solar e calçado firme. Confirmar acessibilidade e condições do percurso diretamente, pois a gratuidade para pessoas com mobilidade reduzida não descreve o trajeto.
+{% endcapture %}
+{% capture elbadi_fit %}
+Agrupar com os Túmulos Saadianos e a Kasbah no mesmo setor da cidade, sem sobrecarregar o dia reservado ao Palácio Bahia e à medina central.
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Palácio El Badi — Marrakech"
+  priority="recommended"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/El_Badi_Palace.jpg?width=960"
+  image_alt="Pátio e ruínas do Palácio El Badi em Marrakech"
+  image_caption=elbadi_caption
+  intro="Grande complexo palaciano saadiano, hoje visitado como conjunto monumental de ruínas e pátios."
+  stat1_label="Ingresso"
+  stat1_icon="/assets/icons/ticket.svg"
+  stat1_value="100 MAD"
+  stat1_note="Adulto estrangeiro; tarifa oficial consultada em 18/12/2026."
+  stat2_label="Funcionamento"
+  stat2_icon="/assets/icons/clock.svg"
+  stat2_value="Confirmar"
+  stat2_note="Horário não identificado no portal de bilhetes."
+  detail1_title="O que observar"
+  detail1_content=elbadi_observation
+  detail2_title="Percurso e experiência"
+  detail2_content=elbadi_route
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=elbadi_access
+  detail4_title="Conforto e cuidados"
+  detail4_content=elbadi_care
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=elbadi_fit
+%}
+
+##### Túmulos Saadianos — Marrakech
+
+{% capture saad_caption %}
+Foto: Muhammad Mansour, Wikimedia Commons, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Saadian_Tombs,_Marrakesh.jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
+{% endcapture %}
+{% capture saad_observation %}
+Necrópole da dinastia saadiana, com salas funerárias ornamentadas, mármore, zellige e decoração elaborada. O núcleo do conjunto remonta ao século XVI.
+{% endcapture %}
+{% capture saad_route %}
+A visita concentra-se nas salas funerárias, incluindo a Sala das Doze Colunas e os espaços associados a Lalla Messaouda. A circulação pode formar fila nos ambientes mais procurados.
+{% endcapture %}
+{% capture saad_access %}
+O portal oficial do Ministério da Cultura publica ingresso de 100 MAD para adulto estrangeiro. Horário de funcionamento não foi confirmado na página de bilhetes; verificar no canal oficial antes da visita. <a href="https://e-services.minculture.gov.ma/en/tickets/tombeaux-saadiens" target="_blank" rel="noopener noreferrer">Ministério da Cultura — Saadian Tombs</a>.
+{% endcapture %}
+{% capture saad_care %}
+Espaços internos podem ficar congestionados. Respeitar o fluxo de visita, não tocar nas superfícies decoradas e confirmar eventuais restrições de fotografia.
+{% endcapture %}
+{% capture saad_fit %}
+Combinar com El Badi e a Kasbah em um mesmo bloco geográfico. Evitar encaixar antes de uma excursão longa ou de um deslocamento intermunicipal.
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Túmulos Saadianos — Marrakech"
+  priority="recommended"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Saadian_Tombs,_Marrakesh.jpg?width=960"
+  image_alt="Interior ornamentado dos Túmulos Saadianos em Marrakech"
+  image_caption=saad_caption
+  intro="Conjunto funerário da dinastia saadiana, reconhecido pela ornamentação das salas e dos túmulos."
+  stat1_label="Ingresso"
+  stat1_icon="/assets/icons/ticket.svg"
+  stat1_value="100 MAD"
+  stat1_note="Adulto estrangeiro; tarifa oficial consultada em 18/12/2026."
+  stat2_label="Funcionamento"
+  stat2_icon="/assets/icons/clock.svg"
+  stat2_value="Confirmar"
+  stat2_note="Horário não identificado no portal de bilhetes."
+  detail1_title="O que observar"
+  detail1_content=saad_observation
+  detail2_title="Percurso e experiência"
+  detail2_content=saad_route
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=saad_access
+  detail4_title="Conforto e cuidados"
+  detail4_content=saad_care
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=saad_fit
+%}
+
+##### Madraça Ben Youssef — Marrakech
+
+{% capture ben_caption %}
+Foto: Marco Almbauer, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Medersa_Ben_Youssef_Madrasa_Marrakesh.jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
+{% endcapture %}
+{% capture ben_observation %}
+Antiga escola corânica com pátio central, decoração geométrica, madeira entalhada, estuque e zellige. O conjunto preserva dormitórios e espaços de estudo que ajudam a compreender a vida estudantil da medina.
+{% endcapture %}
+{% capture ben_route %}
+Começar pelo pátio central e observar a composição arquitetônica; depois percorrer os níveis e antigas câmaras dos estudantes. Reservar tempo para detalhes decorativos e para a circulação nos espaços internos.
+{% endcapture %}
+{% capture ben_access %}
+O site oficial publica 50 MAD para adulto estrangeiro e funcionamento diário das 9h às 19h; durante o Ramadã, 9h–16h30. A bilheteria online informa manutenção e venda presencial na entrada. <a href="https://www.medersabenyoussef.ma/en/horaires-et-tarifs/" target="_blank" rel="noopener noreferrer">Horários e tarifas oficiais</a> · <a href="https://www.medersabenyoussef.ma/en/billeterie/" target="_blank" rel="noopener noreferrer">bilheteria</a>.
+{% endcapture %}
+{% capture ben_care %}
+A visita ocorre em espaços históricos com escadas e áreas de circulação estreitas. Confirmar acessibilidade, eventuais restrições e a operação durante o período de viagem.
+{% endcapture %}
+{% capture ben_fit %}
+Agrupar com os souks, o Museu de Marrakech e a área central da medina. Pode ser combinada com a visita a Jemaa el-Fna em outro período do mesmo dia.
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Madraça Ben Youssef — Marrakech"
+  priority="must-see"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Medersa_Ben_Youssef_Madrasa_Marrakesh.jpg?width=960"
+  image_alt="Pátio central da Madraça Ben Youssef em Marrakech"
+  image_caption=ben_caption
+  intro="Um dos conjuntos arquitetônicos mais importantes da medina, com pátio central e antigas câmaras de estudantes."
+  stat1_label="Ingresso"
+  stat1_icon="/assets/icons/ticket.svg"
+  stat1_value="50 MAD"
+  stat1_note="Adulto estrangeiro; compra presencial indicada no site oficial."
+  stat2_label="Funcionamento"
+  stat2_icon="/assets/icons/clock.svg"
+  stat2_value="09h–19h"
+  stat2_note="Durante o Ramadã: 09h–16h30."
+  detail1_title="O que observar"
+  detail1_content=ben_observation
+  detail2_title="Percurso e experiência"
+  detail2_content=ben_route
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=ben_access
+  detail4_title="Conforto e cuidados"
+  detail4_content=ben_care
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=ben_fit
+%}
+
+##### Jardim Majorelle — Marrakech
+
+{% capture maj_caption %}
+Foto: Haimed mohamed, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:The_Jardin_Majorelle_marrakech.jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
+{% endcapture %}
+{% capture maj_observation %}
+Jardim botânico concebido por Jacques Majorelle, com espécies de diferentes regiões, caminhos sombreados, espelhos d'água e arquitetura em cores intensas. O conjunto tem identidade visual própria e difere da paisagem da medina.
+{% endcapture %}
+{% capture maj_route %}
+Percorrer os caminhos e áreas de água com ritmo tranquilo. A visita ao jardim não deve ser confundida com a entrada no Museu Yves Saint Laurent ou no Museu Pierre Bergé das Artes Berberes, que possuem regras e bilhetes próprios ou combinados.
+{% endcapture %}
+{% capture maj_access %}
+O site oficial publica ingresso geral de 170 MAD, abertura diária das 8h às 18h30 e última entrada às 18h. Recomenda reserva online antecipada; comprar somente no canal oficial. <a href="https://www.jardinmajorelle.com/en/thegarden/" target="_blank" rel="noopener noreferrer">Jardin Majorelle — site oficial e horários</a> · <a href="https://www.lbsca.ma/tickets/" target="_blank" rel="noopener noreferrer">bilheteria oficial</a>.
+{% endcapture %}
+{% capture maj_care %}
+A visita é ao ar livre, com caminhos e áreas de água. Respeitar as regras do jardim e a capacidade de visita. Verificar acessibilidade e condições de entrada para o dia escolhido.
+{% endcapture %}
+{% capture maj_fit %}
+Visita complementar fora da medina, preferencialmente em um período separado do circuito dos palácios. Combinar com o Museu Yves Saint Laurent apenas se houver interesse específico e tempo suficiente.
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Jardim Majorelle — Marrakech"
+  priority="recommended"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/The_Jardin_Majorelle_marrakech.jpg?width=960"
+  image_alt="Caminhos e vegetação do Jardim Majorelle em Marrakech"
+  image_caption=maj_caption
+  intro="Jardim botânico de Jacques Majorelle, com vegetação exuberante, arquitetura colorida e caminhos de visita."
+  stat1_label="Ingresso"
+  stat1_icon="/assets/icons/ticket.svg"
+  stat1_value="170 MAD"
+  stat1_note="Tarifa geral publicada pelo canal oficial."
+  stat2_label="Funcionamento"
+  stat2_icon="/assets/icons/clock.svg"
+  stat2_value="08h–18h30"
+  stat2_note="Última entrada às 18h."
+  detail1_title="O que observar"
+  detail1_content=maj_observation
+  detail2_title="Percurso e experiência"
+  detail2_content=maj_route
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=maj_access
+  detail4_title="Conforto e cuidados"
+  detail4_content=maj_care
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=maj_fit
+%}
 
 ##### Palácio Bahia — Marrakech
 
