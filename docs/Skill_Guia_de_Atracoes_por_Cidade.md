@@ -380,4 +380,6 @@ O componente de domínio fornece rótulo, valor, nota e ícone contextual; o com
 
 Chip não deve ser usado para apresentar explicações de atrações. Seu contrato admite somente ícone decorativo opcional e texto principal, sem nota ou segunda linha. Informações estruturadas de atrações — duração, funcionamento, período recomendado, ingresso/custo e cuidados — permanecem em Indicator ou nas seções de conteúdo apropriadas, com rótulo, valor, nota e ícone conforme o contrato próprio.
 
-**Histórico:** **2.8 — 18/12/2026:** esclarece que Chip não comporta texto auxiliar e reforça o uso de Indicator para fatos estruturados.\n\n**2.9 — 18/12/2026:** define `InfoSection highlight` para a orientação de integração ao roteiro.
+**Histórico:** **2.8 — 18/12/2026:** esclarece que Chip não comporta texto auxiliar e reforça o uso de Indicator para fatos estruturados.
+
+**2.9 — 18/12/2026:** define `InfoSection highlight` para a orientação de integração ao roteiro.
