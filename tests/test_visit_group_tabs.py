@@ -41,10 +41,14 @@ class VisitGroupTabsTests(unittest.TestCase):
 
     def test_city_and_circuit_share_chapter_pattern_but_keep_contextual_data(self):
         self.assertIn('variant="visit"', self.chapter)
+        self.assertIn('context="circuit"', self.chapter)
         self.assertIn('eyebrow=include.eyebrow', self.chapter)
         self.assertIn('include.eyebrow | default: default_chapter_eyebrow', self.city_chapter)
-        self.assertIn('<h3 id="{{ include.id | default: \'visit\' | escape }}-title">', self.header)
-        self.assertIn(".trip-visit-chapter h3", self.styles)
+        self.assertIn('trip-city-chapter--circuit', self.header)
+        self.assertIn('trip-city-chapter__route', self.header)
+        self.assertIn('font-size: var(--ds-semantic-font-size-heading-chapter)', self.styles)
+        self.assertIn('trip-visit-chapter', self.header)
+        self.assertNotIn('trip-visit-chapter--circuit', self.header)
 
     def test_city_specific_content_stays_in_its_panel(self):
         marrakech = self.panel("marrakech", "atlas-sahara")
