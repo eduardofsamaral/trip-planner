@@ -752,7 +752,7 @@ Tajines de cordeiro/frango e legumes, pão assado localmente, cuscuz e chá são
 
 #### Atrações e experiências
 
-- Medina de Fez el-Bali, Museu Batha, madraças Bou Inania e Al-Attarine e curtumes Chouara.
+- Medina de Fez el-Bali, Museu Al Batha, Madraça Bou Inania e curtumes Chouara têm fichas individuais; Al-Attarine permanece complementar, com tarifa e horário a confirmar.
 - Meknes e Volubilis como bate-volta de dia inteiro.
 
 ##### Atrações de Fez
@@ -992,6 +992,150 @@ Bate-volta cultural prioritário desde Fez, combinando a cidade imperial de Mekn
 
 
 
+##### Museu Al Batha de Artes Islâmicas — Fez
+
+{% capture batha_caption %}
+Foto: R Prazeres, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Dar_Batha_DSCF2788.jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
+{% endcapture %}
+{% capture batha_observation %}
+Museu instalado no antigo Dar Batha, com coleções de manuscritos, tapetes, têxteis, cerâmicas e objetos de metal. O jardim andaluz é parte importante da experiência e oferece uma pausa do ritmo da medina.
+{% endcapture %}
+{% capture batha_route %}
+Organizar a visita pelas coleções e pelo jardim, verificando quais salas estão abertas. A visita pode complementar a medina sem exigir deslocamento para fora da área histórica.
+{% endcapture %}
+{% capture batha_access %}
+A Fondation Nationale des Musées publica 60 MAD para adulto estrangeiro e funcionamento diário das 10h às 18h, com fechamento às terças-feiras. Confirmar eventuais alterações e exposições temporárias. <a href="https://www.fnm.ma/museums/44" target="_blank" rel="noopener noreferrer">Fondation Nationale des Musées — Al Batha</a>.
+{% endcapture %}
+{% capture batha_care %}
+Verificar quais coleções e salas estão abertas no dia. Respeitar as regras de conservação e não tocar nos objetos expostos.
+{% endcapture %}
+{% capture batha_fit %}
+Agrupar com a medina e a Madraça Bou Inania, considerando a localização da hospedagem e o horário de fechamento às terças.
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Museu Al Batha de Artes Islâmicas — Fez"
+  priority="recommended"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Dar_Batha_DSCF2788.jpg?width=960"
+  image_alt="Pátio e jardim do Dar Batha, atual Museu Al Batha em Fez"
+  image_caption=batha_caption
+  intro="Museu de artes islâmicas com manuscritos, têxteis, cerâmicas, objetos de metal e jardim andaluz."
+  stat1_label="Ingresso"
+  stat1_icon="/assets/icons/ticket.svg"
+  stat1_value="60 MAD"
+  stat1_note="Adulto estrangeiro; tarifa oficial publicada."
+  stat2_label="Funcionamento"
+  stat2_icon="/assets/icons/clock.svg"
+  stat2_value="10h–18h"
+  stat2_note="Diariamente, exceto terça-feira."
+  detail1_title="O que observar"
+  detail1_content=batha_observation
+  detail2_title="Percurso e experiência"
+  detail2_content=batha_route
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=batha_access
+  detail4_title="Conforto e cuidados"
+  detail4_content=batha_care
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=batha_fit
+%}
+
+##### Madraça Bou Inania — Fez
+
+{% capture bou_caption %}
+Foto: JasmineartGallery, Wikimedia Commons, CC0 1.0 — <a href="https://commons.wikimedia.org/wiki/File:Bou_Inania_Madrasa_Fes.jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
+{% endcapture %}
+{% capture bou_observation %}
+Madraça merínida do século XIV, reconhecida pelo pátio, zellige, madeira entalhada, estuque e minarete. É uma das poucas instituições religiosas históricas de Fez abertas à visita de não muçulmanos em áreas específicas.
+{% endcapture %}
+{% capture bou_route %}
+A entrada fica na Talaa Kebira, perto de Bab Bou Jeloud. Visitar o pátio e as galerias acessíveis; a sala de oração pode ter restrições e a visita pode ser interrompida durante os horários de oração.
+{% endcapture %}
+{% capture bou_access %}
+Referências turísticas secundárias indicam cerca de 20 MAD e funcionamento diurno, geralmente 9h–18h, com pausas e restrições em horários de oração e às sextas. Não foi encontrada tarifa oficial atual publicada; confirmar na bilheteria antes de entrar. <a href="https://www.barcelo.com/guia-turismo/en/morocco/fez/things-to-do/madrasa-bou-inania/" target="_blank" rel="noopener noreferrer">Barceló Experiences — informação prática</a>.
+{% endcapture %}
+{% capture bou_care %}
+Usar roupa discreta que cubra ombros e joelhos, manter silêncio e respeitar as áreas de oração. Abertura e acesso às salas podem mudar conforme a atividade religiosa.
+{% endcapture %}
+{% capture bou_fit %}
+Agrupar com a medina, os souks e o Museu Al Batha. Visitar cedo pode reduzir a concentração de grupos no pátio.
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Madraça Bou Inania — Fez"
+  priority="recommended"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Bou_Inania_Madrasa_Fes.jpg?width=960"
+  image_alt="Detalhe de estuque e decoração da Madraça Bou Inania em Fez"
+  image_caption=bou_caption
+  intro="Madraça merínida do século XIV, com pátio e decoração em zellige, madeira e estuque."
+  stat1_label="Ingresso"
+  stat1_icon="/assets/icons/ticket.svg"
+  stat1_value="~20 MAD"
+  stat1_note="Estimativa secundária; confirmar na entrada."
+  stat2_label="Funcionamento"
+  stat2_icon="/assets/icons/clock.svg"
+  stat2_value="Indicativo · 09h–18h"
+  stat2_note="Pausas de oração e restrições de sexta-feira; reconfirmar."
+  detail1_title="O que observar"
+  detail1_content=bou_observation
+  detail2_title="Percurso e experiência"
+  detail2_content=bou_route
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=bou_access
+  detail4_title="Conforto e cuidados"
+  detail4_content=bou_care
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=bou_fit
+%}
+
+##### Curtumes Chouara — Fez
+
+{% capture chouara_caption %}
+Foto: Houssain tork, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:La_Chouara_Tannery.jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
+{% endcapture %}
+{% capture chouara_observation %}
+Um dos conjuntos tradicionais de curtumes da medina, com tanques de tingimento e secagem de peles. A experiência mostra uma atividade artesanal histórica, mas também envolve trabalho, comércio e condições sensoriais intensas.
+{% endcapture %}
+{% capture chouara_route %}
+A observação costuma ocorrer de terraços de estabelecimentos do entorno, não de uma plataforma pública única. A vista depende do acesso permitido e do funcionamento do trabalho no dia; não presumir que todos os tanques estejam ativos ou coloridos.
+{% endcapture %}
+{% capture chouara_access %}
+Não foi identificado ingresso oficial padronizado para os terraços. Alguns acessos são oferecidos por lojas, podendo haver expectativa de compra ou contribuição; combinar qualquer valor antes de subir e não aceitar pressão comercial. <a href="https://www.moroccotravelvibe.com/things-to-do-in-fes/" target="_blank" rel="noopener noreferrer">Referência prática de visita em Fez</a>.
+{% endcapture %}
+{% capture chouara_care %}
+O odor pode ser intenso; pessoas sensíveis devem avaliar a permanência. Há escadas e terraços elevados; atenção ao piso e às bordas. Pedir autorização antes de fotografar trabalhadores de perto.
+{% endcapture %}
+{% capture chouara_fit %}
+Agrupar com a caminhada pela medina e com as madraças. A parada deve ser breve e flexível, conforme as condições do dia e a qualidade do acesso oferecido.
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Curtumes Chouara — Fez"
+  priority="recommended"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/La_Chouara_Tannery.jpg?width=960"
+  image_alt="Tanques e estruturas do curtume Chouara na medina de Fez"
+  image_caption=chouara_caption
+  intro="Conjunto tradicional de curtumes da medina, com tanques de tingimento e secagem de peles."
+  stat1_label="Acesso"
+  stat1_icon="/assets/icons/ticket.svg"
+  stat1_value="Sem tarifa oficial padronizada"
+  stat1_note="Confirmar eventual valor do terraço antes de subir."
+  stat2_label="Funcionamento"
+  stat2_icon="/assets/icons/clock.svg"
+  stat2_value="Confirmar localmente"
+  stat2_note="Atividade e acesso variam conforme o dia."
+  detail1_title="O que observar"
+  detail1_content=chouara_observation
+  detail2_title="Percurso e experiência"
+  detail2_content=chouara_route
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=chouara_access
+  detail4_title="Conforto e cuidados"
+  detail4_content=chouara_care
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=chouara_fit
+%}
+
 #### Gastronomia local
 
 Pastilla, bissara, harira, cuscuz e doces de amêndoa são referências para procurar na medina. Não há restaurante adicional aprovado nesta pesquisa; confirmar ingredientes, preço, horário e meios de pagamento diretamente com cada estabelecimento. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
@@ -1039,7 +1183,7 @@ Pastilla, bissara, harira, cuscuz e doces de amêndoa são referências para pro
 
 #### Atrações e experiências
 
-- Kasbah dos Oudaias, Torre Hassan, Mausoléu de Mohammed V e Chellah.
+- Kasbah dos Oudaias, Torre Hassan, Mausoléu de Mohammed V e Chellah têm fichas individuais.
 
 ##### Kasbah dos Oudaias — Rabat
 
@@ -1098,6 +1242,106 @@ Funcionamento publicado: 09h–20h. Reconfirmar antes da visita.
   detail6_title="Como encaixar no roteiro"
   detail6_content=mar_exp_6_fit%}
 
+##### Torre Hassan e Mausoléu de Mohammed V — Rabat
+
+{% capture hassan_caption %}
+Foto: Abderrahmane ALAMRANI, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Hassan_Tower_Rabat.jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
+{% endcapture %}
+{% capture hassan_observation %}
+A Torre Hassan é o minarete inacabado de uma mesquita almóada; na mesma esplanada está o Mausoléu de Mohammed V, com mármore branco, telhado verde e decoração em zellige. O conjunto reúne patrimônio histórico e memória nacional.
+{% endcapture %}
+{% capture hassan_route %}
+Percorrer a esplanada da Torre Hassan e visitar o mausoléu, observando a arquitetura externa e o interior aberto ao público. A proximidade permite integrar os dois pontos na mesma parada, respeitando o caráter religioso e cerimonial do mausoléu.
+{% endcapture %}
+{% capture hassan_access %}
+O Visit Rabat publica funcionamento do Mausoléu de Mohammed V: dias úteis 8h–18h; fins de semana 8h15–17h45. Não foi identificada tarifa de entrada na página consultada; confirmar eventuais restrições e condições no local. <a href="https://www.visitrabat.com/en/lieux/the-mausoleum-of-mohammed-v/" target="_blank" rel="noopener noreferrer">Visit Rabat — Mausoléu de Mohammed V</a>.
+{% endcapture %}
+{% capture hassan_care %}
+Usar vestimenta respeitosa e seguir instruções dos guardas. O local pode ter controles de acesso ou fechamento temporário por cerimônias oficiais; verificar antes de se deslocar.
+{% endcapture %}
+{% capture hassan_fit %}
+Agrupar com a Kasbah dos Oudaias no mesmo dia; Chellah deve receber um bloco separado para não reduzir o tempo de visita ao sítio arqueológico.
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Torre Hassan e Mausoléu de Mohammed V — Rabat"
+  priority="must-see"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Hassan_Tower_Rabat.jpg?width=960"
+  image_alt="Torre Hassan, marco histórico de Rabat"
+  image_caption=hassan_caption
+  intro="Conjunto monumental da esplanada Hassan, com a torre almóada e o mausoléu real."
+  stat1_label="Duração estimada"
+  stat1_icon="/assets/icons/timer.svg"
+  stat1_value="45–90 min"
+  stat2_label="Funcionamento"
+  stat2_icon="/assets/icons/clock.svg"
+  stat2_value="Mausoléu: 08h–18h"
+  stat2_note="Fim de semana: 08h15–17h45; confirmar."
+  detail1_title="O que observar"
+  detail1_content=hassan_observation
+  detail2_title="Percurso e experiência"
+  detail2_content=hassan_route
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=hassan_access
+  detail4_title="Conforto e cuidados"
+  detail4_content=hassan_care
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=hassan_fit
+%}
+
+##### Chellah — Rabat
+
+{% capture chellah_caption %}
+Foto: Sherif217, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Chellah,_Rabat.jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
+{% endcapture %}
+{% capture chellah_observation %}
+Sítio arqueológico de cerca de sete hectares que reúne vestígios da cidade antiga, ruínas romanas, necrópole merínida, muralhas e jardins. A visita combina patrimônio e paisagem, com percurso mais extenso que os monumentos do centro.
+{% endcapture %}
+{% capture chellah_route %}
+Percorrer muralhas, portões, área arqueológica e jardim, seguindo a sinalização. Reservar tempo próprio para o sítio e evitar encaixá-lo como parada rápida entre outros monumentos.
+{% endcapture %}
+{% capture chellah_access %}
+O site oficial publica ingresso padrão de 70 MAD para adulto acima de 25 anos e audioguia por 120 MAD. Horário de inverno (outubro–março): 9h–18h; verão (abril–setembro): 9h–20h; Ramadã: 9h–15h. <a href="https://www.chellah.site/en/practical-information/" target="_blank" rel="noopener noreferrer">Chellah — informações práticas e tarifas</a>.
+{% endcapture %}
+{% capture chellah_care %}
+Área ampla, com trechos irregulares e exposição ao sol. Levar água e calçado confortável. Acessibilidade é parcial e algumas áreas podem permanecer inacessíveis devido à preservação.
+{% endcapture %}
+{% capture chellah_fit %}
+Dedicar um bloco próprio durante as duas noites em Rabat. Combinar com outros monumentos apenas se houver tempo suficiente e transporte porta a porta.
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Chellah — sítio arqueológico de Rabat"
+  priority="must-see"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Chellah,_Rabat.jpg?width=960"
+  image_alt="Minarete e ruínas arqueológicas de Chellah em Rabat"
+  image_caption=chellah_caption
+  intro="Sítio arqueológico com ruínas antigas, necrópole merínida, muralhas e jardins."
+  stat1_label="Duração estimada"
+  stat1_icon="/assets/icons/timer.svg"
+  stat1_value="2–3 h"
+  stat2_label="Ingresso"
+  stat2_icon="/assets/icons/ticket.svg"
+  stat2_value="70 MAD"
+  stat2_note="Adulto acima de 25 anos; audioguia 120 MAD."
+  stat3_label="Funcionamento"
+  stat3_icon="/assets/icons/clock.svg"
+  stat3_value="09h–18h / 20h"
+  stat3_note="Inverno / verão; Ramadã 09h–15h."
+  action_url="https://www.chellah.site/en/practical-information/"
+  action_label="Informações oficiais"
+  detail1_title="O que observar"
+  detail1_content=chellah_observation
+  detail2_title="Percurso e experiências"
+  detail2_content=chellah_route
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=chellah_access
+  detail4_title="Conforto e cuidados"
+  detail4_content=chellah_care
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=chellah_fit
+%}
+
 #### Gastronomia local
 
 Tajine de peixe e saladas marroquinas são opções para procurar. R’fissa aparece em referências da culinária nacional e é frequentemente associada a Casablanca; não foi confirmada como especialidade exclusiva de Rabat. Confirmar menu, ingredientes e preço no estabelecimento. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
@@ -1146,7 +1390,7 @@ Tajine de peixe e saladas marroquinas são opções para procurar. R’fissa apa
 
 #### Atrações e experiências
 
-- Mesquita Hassan II, centro Art Déco, bairro Habous e Corniche.
+- Mesquita Hassan II e passeio Art Déco/centro têm fichas individuais; Habous e Corniche são extensões conforme o tempo disponível.
 
 ##### Mesquita Hassan II — Casablanca
 
@@ -1207,6 +1451,54 @@ Visita no Dia 15, durante a única noite em Casablanca, condicionada ao horário
   detail5_content=mar_exp_7_comfort
   detail6_title="Como encaixar no roteiro"
   detail6_content=mar_exp_7_fit%}
+
+##### Passeio Art Déco e centro histórico — Casablanca
+
+{% capture artdeco_caption %}
+Foto: Sandra Cohen-Rose e Colin Rose, Wikimedia Commons, CC BY-SA 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Casablanca_Art_Deco_(5540363947).jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
+{% endcapture %}
+{% capture artdeco_observation %}
+Casablanca preserva edifícios de arquitetura Art Déco e fachadas do período moderno, especialmente no centro. O passeio ajuda a compreender a identidade urbana da cidade para além da Mesquita Hassan II.
+{% endcapture %}
+{% capture artdeco_route %}
+Organizar uma caminhada por setores centrais, incluindo Place Mohammed V, Marché Central e edifícios de referência do centro. O bairro Habous pode ser incluído como extensão, enquanto a Corniche e a Mesquita Hassan II devem ser tratadas como outro setor e conectadas por transporte.
+{% endcapture %}
+{% capture artdeco_access %}
+A observação das fachadas e espaços públicos é externa e não exige ingresso geral. Museus, interiores, visitas guiadas e estabelecimentos comerciais têm regras e custos próprios; nenhum tour guiado está selecionado ou reservado.
+{% endcapture %}
+{% capture artdeco_care %}
+O percurso ocorre em ruas urbanas com tráfego e travessias. Evitar fotografar pessoas sem consentimento e considerar o calor e a distância entre os setores. Confirmar quais edifícios permitem entrada interna.
+{% endcapture %}
+{% capture artdeco_fit %}
+Usar como bloco urbano na única noite de Casablanca, condicionado ao horário de chegada de Rabat e à sessão da Mesquita Hassan II. Priorizar a Mesquita se houver conflito de tempo.
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Arquitetura Art Déco e centro histórico — Casablanca"
+  priority="recommended"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Casablanca_Art_Deco_(5540363947).jpg?width=960"
+  image_alt="Fachadas de arquitetura Art Déco no centro de Casablanca"
+  image_caption=artdeco_caption
+  intro="Caminhada urbana por edifícios Art Déco e espaços públicos do centro de Casablanca."
+  stat1_label="Ingresso"
+  stat1_icon="/assets/icons/ticket.svg"
+  stat1_value="Sem ingresso geral"
+  stat1_note="Passeio exterior; interiores e tours podem ter custo."
+  stat2_label="Duração estimada"
+  stat2_icon="/assets/icons/timer.svg"
+  stat2_value="1h30–2h"
+  stat2_note="Estimativa para percurso central curto, sem Corniche."
+  detail1_title="O que observar"
+  detail1_content=artdeco_observation
+  detail2_title="Percurso e experiências"
+  detail2_content=artdeco_route
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=artdeco_access
+  detail4_title="Conforto e cuidados"
+  detail4_content=artdeco_care
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=artdeco_fit
+%}
 
 #### Gastronomia local
 
