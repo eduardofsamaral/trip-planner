@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.23  
+**Versão:** 3.24  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -372,6 +372,7 @@ Alertas alimentares, alergênicos e restrições devem usar `components/alert.ht
 - **3.17 — 16/12/2026:** removido o ícone à esquerda do título do restaurante; título dos pratos alinhado à tipografia e posição dos restaurantes; canais oficiais movidos para junto da identificação do estabelecimento.
 - **3.18 — 18/12/2026:** “Onde encontrar” dos pratos passa a compor `InfoSection` na variante `highlight`, mantendo a distinção entre pistas de procura e oferta confirmada.
 - **3.21 — 18/12/2026:** esclarece que `highlight` enfatiza orientação de busca, não disponibilidade confirmada; alertas alimentares continuam em Alert e fora de disclosures.
+- **3.24 — 18/12/2026:** consolida “Onde encontrar” como único título e termo editorial para a seção dos pratos; mantém separadas oferta confirmada, oferta indicada e pistas de busca.
 
 
 - **3.18 — 16/12/2026:** tipografia unificada nos chips de restaurantes, comidas e hospedagem: fonte do corpo, 0,75rem, peso 650, line-height 1,35 e cor verde-escura de destaque. A diferença de função pode preservar estruturas, fundos e espaçamentos próprios, mas não tamanhos ou cores de texto divergentes.
