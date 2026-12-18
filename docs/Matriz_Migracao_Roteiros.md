@@ -1,0 +1,79 @@
+---
+layout: page
+title: "Matriz de Migração dos Roteiros"
+permalink: /metodo/matriz-migracao-roteiros/
+---
+
+# Matriz de Migração dos Roteiros
+
+**Base da auditoria:** 18/12/2026  
+**Referência editorial:** `trips/egito.md`  
+**Escopo:** 16 roteiros individuais do Atlas.
+
+> Esta matriz organiza a migração documental. Não representa aprovação de viagens, não altera decisões de destino e não mede a qualidade do planejamento. O estado de cada viagem permanece no Atlas e no respectivo arquivo.
+
+## Critérios
+
+- **Referência:** roteiro que já segue o modelo editorial vigente e serve de comparação.
+- **Piloto:** roteiro escolhido para validar o contrato de migração.
+- **Complexo:** roteiro com várias bases, países/regiões, transportes, sazonalidade ou grande volume de conteúdo.
+- **Maduro:** documento com pesquisa e conteúdo substanciais que exigem preservação cuidadosa.
+- **Inicial:** documento ainda em descoberta; aplicar apenas estrutura proporcional, sem inventar conteúdo.
+- **Condicionado:** roteiro que deve aguardar decisão de viabilidade ou aprofundamento antes de receber uma migração completa.
+
+## Inventário e prioridade
+
+| Nº | Roteiro | Situação documental observada | Classe | Onda | Tratamento |
+|---:|---|---|---|---|---|
+| 01 | China | Documento extenso, com rota em pesquisa, várias regiões, mapas e logística ferroviária/aérea | Complexo | 2 | Migrar após validar o piloto; preservar opções e distinguir rota-base |
+| 02 | Japão | Documento extenso, múltiplas cidades, bate-voltas, sazonalidade e alternativas primavera/outono | Complexo | 2 | Migrar após validar o piloto; preservar as seis cidades prioritárias e as alternativas sazonais |
+| 03 | Alpes, Riviera Italiana e Floresta Negra | Documento extenso, várias regiões e decisões de entrada/saída ainda em estudo | Complexo | 3 | Migrar com reconciliação de duração porta a porta e alternativas de aeroporto |
+| 04 | Aurora Boreal | Documento em avaliação, com hubs e agrupamento ainda em comparação | Condicionado | 3 | Primeiro consolidar decisão de agrupamento; depois aplicar o modelo proporcional |
+| 05 | Egito | Modelo editorial de referência vigente | Referência | 0 | Não migrar; preservar como benchmark |
+| 06 | Chile — Atacama | Documento inicial, escopo independente definido | Inicial | 4 | Desenvolver conteúdo primeiro; não fabricar seções vazias |
+| 07 | México — Yucatán | Documento inicial, cidades-base candidatas | Inicial | 4 | Desenvolver conteúdo primeiro; preservar o caráter de pesquisa inicial |
+| 08 | Canadá | Documento maduro, quatro bases e Niagara como bate-volta | Maduro | 3 | Migrar após piloto; validar indicadores, transporte ferroviário e bate-volta |
+| 09 | Rússia — São Petersburgo e Moscou | Documento deliberadamente condicionado à viabilidade futura | Condicionado | 4 | Não desenvolver logística agora; preservar destinos e condição de reavaliação |
+| 10 | Marrocos | Documento maduro, rota contínua, circuito de 4 dias/3 noites, cidades imperiais, excursões e orçamento | Piloto | 1 | Migrar integralmente; manter decisões e dados, sem atualização factual automática |
+| 11 | Turquia | Documento parcial, com rota ampla e transporte ainda a consolidar | Maduro | 3 | Migrar depois do piloto e da revisão da sequência logística |
+| 12 | Coreia do Sul | Documento extenso, várias bases e sazonalidade de primavera | Complexo | 2 | Migrar após o piloto; preservar Jeju, Busan, Gyeongju, Daegu e Seul conforme estado atual |
+| 13 | França — Normandia e Monte Saint-Michel | Documento inicial, agrupamento e logística a desenvolver | Inicial | 4 | Desenvolver conteúdo primeiro; aplicar estrutura proporcional |
+| 14 | Adriático e Bálcãs Ocidentais | Documento extenso, rota contínua e várias fronteiras/transportes | Complexo | 3 | Migrar após a onda de alta complexidade; recalcular porta a porta |
+| 15 | Peru | Documento inicial, núcleo Cusco/Vale Sagrado/Machu Picchu | Inicial | 4 | Desenvolver conteúdo primeiro; não transformar o núcleo inicial em roteiro aprovado |
+| 16 | Patagônia | Documento inicial, núcleos e escopo ainda em desenvolvimento | Inicial | 4 | Desenvolver conteúdo primeiro; manter independente de Chile e Peru |
+
+## Ondas de execução
+
+### Onda 0 — Referência
+- Egito (05): manter como modelo. Mudanças futuras no modelo devem ser deliberadas e documentadas antes de afetar os demais roteiros.
+
+### Onda 1 — Piloto
+- Marrocos (10): migração completa e comparação editorial com Egito.
+- A aprovação do piloto exige validação de conteúdo, publicação, desktop e mobile.
+
+### Onda 2 — Alta complexidade
+- China (01), Japão (02) e Coreia do Sul (12).
+- Migrar individualmente, sem agrupar os três em uma única PR.
+
+### Onda 3 — Documentos maduros e complexos restantes
+- Alpes/Riviera/Floresta Negra (03), Canadá (08), Turquia (11), Adriático/Bálcãs (14) e Aurora Boreal (04), respeitando as dependências de decisão indicadas na tabela.
+
+### Onda 4 — Documentos iniciais ou condicionados
+- Chile (06), México (07), França (13), Peru (15), Patagônia (16) e Rússia (09).
+- Aplicar estrutura proporcional ao conteúdo disponível. Rússia permanece condicionada à reavaliação futura de viabilidade.
+
+## Critérios de conclusão por roteiro
+
+- [ ] Inventário de conteúdo e decisões registrado.
+- [ ] Estrutura reorganizada segundo o [Contrato Editorial](./Contrato_Editorial_Roteiros.md).
+- [ ] Conteúdo, fontes, valores, imagens e ressalvas preservados.
+- [ ] Atrações, bate-voltas, gastronomia, hospedagem e transportes seguem as Skills específicas.
+- [ ] Front matter, indicadores, bases, calendário e mapas reconciliados.
+- [ ] Publicação Jekyll validada.
+- [ ] Desktop e mobile validados.
+- [ ] Atlas atualizado somente se houver mudança estrutural aprovada.
+- [ ] PR revisada; nenhuma mesclagem sem autorização explícita.
+
+## Histórico
+
+- **18/12/2026:** inventário inicial dos 16 documentos e definição do Marrocos como piloto. O Egito permanece como referência e não será reescrito nesta etapa.
