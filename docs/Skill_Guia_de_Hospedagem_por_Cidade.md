@@ -540,7 +540,9 @@ Os chips de preço, localização e acomodação de StayCard apresentam somente 
 
 Rótulos de categoria podem permanecer no nome acessível e no tooltip, sem texto visual adicional. Não passar parâmetros `note` ao include. Não reduzir informações relevantes da hospedagem apenas para adequá-las ao Chip.
 
-**Histórico:** **3.1 — 18/12/2026:** simplifica os chips de hospedagem para ícone e texto principal, preservando detalhes no conteúdo de domínio.\n\n**3.2 — 18/12/2026:** explicita que fatos comparativos de hospedagem usam InfoSection `default`; condições decisórias permanecem em Alert.
+**Histórico:** **3.1 — 18/12/2026:** simplifica os chips de hospedagem para ícone e texto principal, preservando detalhes no conteúdo de domínio.
+
+**3.2 — 18/12/2026:** explicita que fatos comparativos de hospedagem usam InfoSection `default`; condições decisórias permanecem em Alert.
 
 ### Alertas de hospedagem — componente compartilhado
 
