@@ -2046,32 +2046,29 @@ img { border-radius: 12px; }
   .tabs__panel + .tabs__panel { break-before: page; }
 }
 
-/* Cabeçalho de circuito itinerante: mesma escala de capítulo da cidade-base,
-   com identidade cromática exclusiva para distinguir o tipo de visita. */
-.trip-visit-chapter--circuit {
-  padding: clamp(var(--ds-semantic-space-lg), 3vw, var(--ds-semantic-space-xl));
+/* Modificador semântico do mesmo cabeçalho de capítulo: circuito itinerante.
+   Estrutura, escala tipográfica, padding e hierarquia herdados de CityChapter. */
+.trip-city-chapter--circuit {
+  border-color: var(--ds-semantic-color-circuit);
   color: var(--ds-semantic-color-text-on-circuit);
   background: var(--ds-semantic-color-circuit);
 }
-.trip-visit-chapter--circuit .trip-visit-chapter__eyebrow,
-.trip-visit-chapter--circuit h3,
-.trip-visit-chapter--circuit .trip-visit-chapter__copy > p {
+.trip-city-chapter--circuit .trip-city-chapter__eyebrow,
+.trip-city-chapter--circuit h3,
+.trip-city-chapter--circuit .trip-city-chapter__copy > p,
+.trip-city-chapter--circuit .trip-city-chapter__nights,
+.trip-city-chapter--circuit .trip-city-chapter__arrival {
   color: var(--ds-semantic-color-text-on-circuit);
 }
-.trip-visit-chapter--circuit h3 {
-  font-size: var(--ds-semantic-font-size-heading-chapter);
-  font-weight: var(--ds-semantic-font-weight-medium);
+.trip-city-chapter--circuit .trip-city-chapter__nights {
+  border-color: rgba(251,249,255,.55);
+  background: rgba(251,249,255,.08);
 }
-.trip-visit-chapter--circuit .trip-visit-chapter__badge {
-  border-color: rgba(251,249,255,.42);
-  color: var(--ds-semantic-color-text-on-circuit);
-  background: rgba(251,249,255,.12);
-}
-.trip-visit-chapter--circuit .trip-visit-chapter__route {
+.trip-city-chapter--circuit .trip-city-chapter__arrival {
   border-color: rgba(251,249,255,.35);
-  color: var(--ds-semantic-color-text-on-circuit);
   background: rgba(251,249,255,.10);
 }
+.trip-city-chapter--circuit .trip-city-chapter__route { width: fit-content; }
 .trip-visit-chapter {
   margin: calc(-1 * var(--ds-semantic-border-width)) calc(-1 * var(--ds-semantic-border-width)) 0;
   padding: var(--ds-semantic-space-lg);
@@ -2099,7 +2096,6 @@ img { border-radius: 12px; }
 @media (max-width: 600px) {
   .trip-visit-chapter { padding: var(--ds-semantic-space-md); }
   .trip-visit-chapter h3 { font-size: var(--ds-semantic-font-size-heading-card); }
-  .trip-visit-chapter--circuit h3 { font-size: var(--ds-semantic-font-size-heading-chapter); }
   .visit-card__stats { padding-right: var(--ds-semantic-space-md); padding-left: var(--ds-semantic-space-md); }
   .visit-card__summary { margin-right: var(--ds-semantic-space-md); margin-left: var(--ds-semantic-space-md); }
   .visit-card__transport { margin-right: var(--ds-semantic-space-md); margin-left: var(--ds-semantic-space-md); }
