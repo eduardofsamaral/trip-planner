@@ -233,23 +233,23 @@ class VisitGroupTabsTests(unittest.TestCase):
 
 
     def test_every_experience_card_has_specific_attributed_image(self):
-        cards = re.findall(r"{% include trip/experience-card\\.html([\\s\\S]*?)%}", self.trip)
+        cards = re.findall(r"{% include trip/experience-card\.html([\s\S]*?)%}", self.trip)
         self.assertEqual(len(cards), 17)
         for card in cards:
-            self.assertRegex(card, r'\\bimage="https://')
-            self.assertRegex(card, r'\\bimage_alt="[^"]+')
-            caption_match = re.search(r'\\bimage_caption=(\\w+)', card)
+            self.assertRegex(card, r'\bimage="https://')
+            self.assertRegex(card, r'\bimage_alt="[^"]+')
+            caption_match = re.search(r'\bimage_caption=(\w+)', card)
             self.assertIsNotNone(caption_match)
             caption_name = caption_match.group(1)
             caption_block = re.search(
-                rf"{{% capture {re.escape(caption_name)} %}}([\\s\\S]*?){{% endcapture %}}",
+                rf"{{% capture {re.escape(caption_name)} %}}([\s\S]*?){{% endcapture %}}",
                 self.trip
             )
             self.assertIsNotNone(caption_block, caption_name)
             caption = caption_block.group(1)
             self.assertIn("Wikimedia Commons", caption, caption_name)
             self.assertRegex(caption, r"CC BY(?:-SA)?|CC0|Public domain")
-            self.assertRegex(caption, r'href=["\\']https://commons\\.wikimedia\\.org/wiki/File/')
+            self.assertRegex(caption, r"""href=["']https://commons\.wikimedia\.org/wiki/File/""")
 
     def test_food_sections_do_not_claim_unverified_local_offers(self):
         self.assertIn('title="Tajine"', self.trip)
