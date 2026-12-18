@@ -101,7 +101,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 
 #### Indicator — informação estruturada
 - **Natureza:** componente visual.
-- **Estado e referência:** implementado em `_includes/trip/indicator.html`; contrato exclusivo para informação estruturada. Não possui variante compacta do tipo Chip.
+- **Estado e referência:** implementado em `_includes/components/indicator.html`; contrato exclusivo para informação estruturada. Não possui variante compacta do tipo Chip.
 - **Finalidade/contexto:** apresentar um dado relevante para a visita, como duração estimada, funcionamento, quando visitar, ingresso/custo ou esforço físico.
 - **Estrutura e hierarquia:** rótulo, valor e nota opcional em coluna textual; ícone à direita, alinhado ao topo; nota abaixo do valor; caixa retangular com fundo `--atlas-card`, borda `--atlas-line` e raio `--atlas-radius-lg` na implementação vigente.
 - **Dados e variações:** rótulo e valor são essenciais; nota e ícone são opcionais. Compactação não pode eliminar rótulo ou inverter a hierarquia.
@@ -181,7 +181,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 
 #### TripFacts — resumo estruturado da viagem
 - **Natureza:** componente de domínio.
-- **Estado e referência:** implementado em `_includes/trip/trip-facts.html`, composto pelo componente visual `Indicator` (`_includes/trip/indicator.html`).
+- **Estado e referência:** implementado em `_includes/trip/trip-facts.html`, composto pelo componente visual `Indicator` (`_includes/components/indicator.html`).
 - **Finalidade/contexto:** resumir informações essenciais de qualquer roteiro, sem introduzir regras específicas de destino.
 - **Estrutura e hierarquia:** grade fixa de seis indicadores, na ordem duração total, hospedagem, cidades-base, período, origem e retorno e orçamento; observação orçamentária opcional após a grade.
 - **Dados/variações:** cada fato recebe chave semântica estável (`duration`, `accommodation`, `base-cities`, `period`, `origin-return`, `budget`), rótulo, valor e nota opcional. A chave determina o ícone, nunca o texto do rótulo ou a posição fornecida no front matter.
