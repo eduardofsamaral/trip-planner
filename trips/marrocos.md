@@ -388,10 +388,6 @@ transfers:
 
 **Decisão sazonal:** manter o outono de 2027 como período principal; primavera de 2027 é alternativa válida, sem economia comprovada. Fontes, data de consulta e ressalvas permanecem registradas na seção de referências.
 
-#### Viabilidade, rota e duração
-
-**Viável em princípio:** 18 dias-base e 16 noites no destino; dias 19–20 são margens opcionais. A rota contínua REC–Marrakech–Atlas/Saara–Fez–Rabat–Casablanca–REC respeita o limite de 30 dias. A confirmação depende de voos protegidos, operador, hospedagens, grade ONCF e reconfirmação das regras de entrada.
-
 ### Formato, noites e orçamento
 
 #### Orçamento resumido e custo-benefício
