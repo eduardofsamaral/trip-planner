@@ -14,7 +14,7 @@ def test_stay_card_matches_compact_restaurant_layout():
     assert '<span class="stay-card__priority">{{ priority_label }}</span>' in template
     assert 'class="stay-card__status"' not in template
     assert template.index('class="stay-card__fit"') < template.index('class="stay-card__indicators"')
-    assert template.index('class="stay-card__indicators"') < template.index("</div>\n    </div>\n  </div>\n  <dl class=\"stay-card__facts\"")
+    assert template.index('class="stay-card__indicators"') < template.index('<details class="stay-card__more">')
     assert template.count("include components/chip.html") == 3
     assert 'variant="chip"' not in template
     assert ".stay-card__photo { width: 100%; max-width: 400px; aspect-ratio: 13 / 8;" in styles
