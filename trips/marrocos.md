@@ -1762,15 +1762,6 @@ Usar como bloco urbano no Dia 16, após a chegada desde Rabat. O Dia 17 fica res
 
 </div>
 
-<details class="trip-reference-details" markdown="1">
-<summary>Créditos e licenças das imagens das atrações</summary>
-
-### Créditos e licenças das atrações
-
-As legendas e créditos aparecem junto às respectivas fichas e às imagens da galeria. Conferir sempre a página de origem e a licença vigente antes de reutilizar qualquer imagem fora do roteiro.
-
-</details>
-
 ### Experiência cultural transversal — chá marroquino
 
 O chá de hortelã atravessa diferentes etapas da viagem como prática de hospitalidade e convívio. A ficha permanece aqui como contexto cultural compartilhado; a oferta em um estabelecimento específico não está confirmada.
@@ -1896,8 +1887,6 @@ A comparação abaixo aplica a regra obrigatória da Skill: cada trecho relevant
 
 </div>
 
-**Estado da comparação:** a pesquisa já tem referências de estação a estação, frequência e algumas tarifas indicativas para os três trechos, mas ainda não há comparação porta a porta fechada. Faltam datas/horários de viagem, endereços das hospedagens, cotação equivalente de ônibus/carro/transfer e escolha do voo por CMN. Revalidar a grade e as tarifas ONCF na data de compra; a pesquisa de 18/12/2026 não constitui horário futuro garantido nem reserva.
-
 #### Voos internacionais, chegada e conexões
 
 A rota mais coerente com o roteiro é um bilhete **multi-city**: ida REC → RAK e volta CMN → REC. Não há voos diretos em nenhum dos dois trechos; as opções abaixo são rotas de referência encontradas na malha consultada em 18/12/2026, não horários ou tarifas garantidos para o outono de 2027.
@@ -1916,20 +1905,6 @@ A rota mais coerente com o roteiro é um bilhete **multi-city**: ida REC → RAK
 **Tarifa:** não há preço multi-city comparável sem datas de ida e volta. A provisão existente de **R$ 13.000–17.000 para duas pessoas** permanece apenas como estimativa orçamentária e não deve ser confundida com cotação. Não usar preços de ida e volta de REC–RAK ou REC–CMN como se fossem o bilhete aberto REC–RAK / CMN–REC.
 **Regras de conexão para passaporte brasileiro:** excluir rotas que exijam visto de trânsito/entrada na configuração específica. Lisboa e Madri ficam no espaço Schengen; brasileiros não precisam de visto para estadias curtas, mas devem cumprir as regras de entrada e trânsito aplicáveis na data. Conferir requisitos oficiais antes de emitir. Priorizar bilhete único, conexão protegida, bagagem despachada até o destino e no máximo uma escala.
 **Fontes de malha consultadas em 18/12/2026:** [REC–RAK · FlightConnections](https://www.flightconnections.com/flights-from-rec-to-rak); [CMN–REC · FlightConnections](https://www.flightconnections.com/flights-from-cmn-to-rec); [REC–RAK · KAYAK](https://www.kayak.com.br/voos/Recife-Guararapes-Intl-REC/Marrakech-Menara-RAK). Reconfirmar frequência, companhia operadora, horários e preço quando as datas de outubro/2027 forem definidas.
-
-##### 2. Fez → Rabat (trem ONCF)
-- Trem direto é a opção recomendada. Planejar aproximadamente **2h30–3h**, variando por serviço e paradas; consultar a grade do dia no ONCF.
-- Comprar bilhete de 1ª ou 2ª classe conforme disponibilidade e preferência; em horários concorridos, reservar assento com antecedência.
-- Em Rabat, a estação Rabat Ville costuma ser prática para a região central; verificar a estação indicada no bilhete (Rabat Ville ou Rabat Agdal) e a distância até o hotel.
-
-##### 3. Rabat → Casablanca (trem ONCF)
-- Trem frequente e direto; reservar aproximadamente **1 h–1h30**, dependendo do serviço e da estação de chegada.
-- Para hospedagem e visita à Mesquita Hassan II, escolher hotel considerando o deslocamento até a estação e a região da mesquita. Táxi autorizado ou tram/ônibus podem completar o percurso.
-
-##### Casablanca → aeroporto Mohammed V (CMN)
-- A ligação ferroviária desde Casa Voyageurs até o aeroporto é a opção mais previsível quando coincide com o horário do voo; planejar cerca de **45–60 min**, mais a caminhada e a margem para embarque. Confirmar a primeira/última partida e eventuais alterações.
-- Táxi/transfer pode levar cerca de 45–60 min ou mais conforme trânsito. Para voo internacional, sair com folga e não contar com a duração mínima do aplicativo.
-- Se o voo partir cedo demais para usar o trem, reservar transfer ou dormir em hotel com acesso simples ao aeroporto.
 
 #### Como reservar e o que confirmar
 1. Fechar primeiro o multi-city REC–RAK / CMN–REC e confirmar a margem em Casablanca antes do voo internacional.
