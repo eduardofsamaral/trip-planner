@@ -494,19 +494,19 @@ observar como as três pirâmides, os templos e a Esfinge formam um mesmo territ
   stat5_icon="/assets/icons/clock.svg"
   stat5_value="Diariamente · 07h–17h"
   stat5_note="Última entrada não informada separadamente"
+
   detail1_title="O que observar"
   detail1_content=attraction_1_detail_1
   detail2_title="Percurso e experiências"
   detail2_content=attraction_1_detail_2
   detail3_title="Acesso, ingressos e custo"
   detail3_content=attraction_1_detail_3
-  detail4_title="Conforto e cuidados"
-  detail4_content=attraction_1_detail_4
-  detail5_title="Como encaixar no roteiro"
-  detail5_content=attraction_1_detail_5
-  detail6_title="Horário de funcionamento"
-  detail6_content=attraction_1_detail_6
-%}
+  detail4_title="Horário de funcionamento"
+  detail4_content=attraction_1_detail_6
+  detail5_title="Conforto e cuidados"
+  detail5_content=attraction_1_detail_4
+  detail6_title="Como encaixar no roteiro"
+  detail6_content=attraction_1_detail_5%}
 
 {% capture attraction_2_caption %}
 Foto: Mohamed abdelzaher, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Hall_Grand_Egyptian_museum.jpg">origem</a>.
@@ -564,19 +564,19 @@ galerias principais, escadaria monumental, objetos de Tutancâmon conforme a con
   stat4_icon="/assets/icons/clock.svg"
   stat4_value="Varia por dia · 08h30–22h"
   stat4_note="Galerias fecham às 18h ou 21h; última entrada 1 h antes"
+
   detail1_title="O que observar"
   detail1_content=attraction_2_detail_1
   detail2_title="Percurso e experiências"
   detail2_content=attraction_2_detail_2
   detail3_title="Acesso, ingressos e custo"
   detail3_content=attraction_2_detail_3
-  detail4_title="Conforto e cuidados"
-  detail4_content=attraction_2_detail_4
-  detail5_title="Como encaixar no roteiro"
-  detail5_content=attraction_2_detail_5
-  detail6_title="Horário de funcionamento"
-  detail6_content=attraction_2_detail_6
-%}
+  detail4_title="Horário de funcionamento"
+  detail4_content=attraction_2_detail_6
+  detail5_title="Conforto e cuidados"
+  detail5_content=attraction_2_detail_4
+  detail6_title="Como encaixar no roteiro"
+  detail6_content=attraction_2_detail_5%}
 
 ##### Cairo histórico
 
@@ -632,19 +632,19 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
   stat4_icon="/assets/icons/clock.svg"
   stat4_value="Cidadela · diariamente 08h–17h"
   stat4_note="Monumentos do Cairo histórico têm horários próprios"
+
   detail1_title="O que observar"
   detail1_content=attraction_4_detail_1
   detail2_title="Percurso e experiências"
   detail2_content=attraction_4_detail_2
   detail3_title="Acesso, ingressos e custo"
   detail3_content=attraction_4_detail_3
-  detail4_title="Conforto e cuidados"
-  detail4_content=attraction_4_detail_4
-  detail5_title="Como encaixar no roteiro"
-  detail5_content=attraction_4_detail_5
-  detail6_title="Horário de funcionamento"
-  detail6_content=attraction_4_detail_6
-%}
+  detail4_title="Horário de funcionamento"
+  detail4_content=attraction_4_detail_6
+  detail5_title="Conforto e cuidados"
+  detail5_content=attraction_4_detail_4
+  detail6_title="Como encaixar no roteiro"
+  detail6_content=attraction_4_detail_5%}
 
 #### Bate-voltas e excursões desde Cairo/Gizé
 
@@ -763,19 +763,19 @@ complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em M
   stat4_icon="/assets/icons/clock.svg"
   stat4_value="Saqqara · diariamente 08h–16h"
   stat4_note="Mênfis: horário específico não confirmado"
+
   detail1_title="O que observar"
   detail1_content=attraction_3_detail_1
   detail2_title="Percurso e experiências"
   detail2_content=attraction_3_detail_2
   detail3_title="Acesso, ingressos e custo"
   detail3_content=attraction_3_detail_3
-  detail4_title="Conforto e cuidados"
-  detail4_content=attraction_3_detail_4
-  detail5_title="Como encaixar no roteiro"
-  detail5_content=attraction_3_detail_5
-  detail6_title="Horário de funcionamento"
-  detail6_content=attraction_3_detail_6
-%}
+  detail4_title="Horário de funcionamento"
+  detail4_content=attraction_3_detail_6
+  detail5_title="Conforto e cuidados"
+  detail5_content=attraction_3_detail_4
+  detail6_title="Como encaixar no roteiro"
+  detail6_content=attraction_3_detail_5%}
 
 #### Gastronomia
 
@@ -864,10 +864,10 @@ Cartão aparece em uma listagem, mas não foi confirmado pelo restaurante. Confi
   official_url="https://www.koshary-aboutarek.com/en/branches"
   detail1_title="Oferta e menu"
   detail1_content="O site oficial apresenta a marca como especializada em koshari e identifica a filial Shamblion/West El Balad. Não foi localizado menu oficial com preços."
-  detail2_title="Funcionamento"
-  detail2_content=aboutarek_hours
-  detail3_title="Preços"
-  detail3_content=aboutarek_prices
+  detail3_title="Funcionamento"
+  detail3_content=aboutarek_hours
+  detail2_title="Preços"
+  detail2_content=aboutarek_prices
   detail4_title="Pagamento"
   detail4_content=aboutarek_payment
   where_title="Endereço e contato"
@@ -1022,19 +1022,19 @@ pavilhões, colunatas, relevos e paisagem da ilha.
   stat4_icon="/assets/icons/clock.svg"
   stat4_value="Diariamente · 07h–16h"
   stat4_note="Barco tem operação e retorno próprios"
+
   detail1_title="O que observar"
   detail1_content=attraction_8_detail_1
   detail2_title="Percurso e experiências"
   detail2_content=attraction_8_detail_2
   detail3_title="Acesso, ingressos e custo"
   detail3_content=attraction_8_detail_3
-  detail4_title="Conforto e cuidados"
-  detail4_content=attraction_8_detail_4
-  detail5_title="Como encaixar no roteiro"
-  detail5_content=attraction_8_detail_5
-  detail6_title="Horário de funcionamento"
-  detail6_content=attraction_8_detail_6
-%}
+  detail4_title="Horário de funcionamento"
+  detail4_content=attraction_8_detail_6
+  detail5_title="Conforto e cuidados"
+  detail5_content=attraction_8_detail_4
+  detail6_title="Como encaixar no roteiro"
+  detail6_content=attraction_8_detail_5%}
 
 
 #### Bate-voltas e excursões desde Aswan
@@ -1150,15 +1150,15 @@ Fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
   stat3_icon="/assets/icons/clock.svg"
   stat3_value="Diariamente · 06h–17h"
   stat3_note="Última entrada pode ocorrer antes do fechamento"
+
   detail1_title="O que observar"
   detail1_content=abu_observation
   detail2_title="Acesso, ingressos e custo"
   detail2_content=abu_access
-  detail3_title="Conforto e cuidados"
-  detail3_content=abu_care
-  detail4_title="Horário de funcionamento"
-  detail4_content=abu_hours
-%}
+  detail3_title="Horário de funcionamento"
+  detail3_content=abu_hours
+  detail4_title="Conforto e cuidados"
+  detail4_content=abu_care%}
 
 ##### Edfu e Kom Ombo
 
@@ -1318,10 +1318,10 @@ Um diretório informa cartões aceitos, mas essa informação não foi confirmad
   fact2_value="Ilha Elefantina · próximo à balsa pública"
   detail1_title="Oferta e menu"
   detail1_content=nubian_menu
-  detail2_title="Funcionamento"
-  detail2_content=nubian_hours
-  detail3_title="Preços"
-  detail3_content=nubian_prices
+  detail3_title="Funcionamento"
+  detail3_content=nubian_hours
+  detail2_title="Preços"
+  detail2_content=nubian_prices
   detail4_title="Pagamento"
   detail4_content=nubian_payment
   sources_content=nubian_sources
@@ -1475,19 +1475,19 @@ avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições.
   stat4_icon="/assets/icons/clock.svg"
   stat4_value="Diariamente · 06h–17h"
   stat4_note="Última entrada não informada"
+
   detail1_title="O que observar"
   detail1_content=attraction_5_detail_1
   detail2_title="Percurso e experiências"
   detail2_content=attraction_5_detail_2
   detail3_title="Acesso, ingressos e custo"
   detail3_content=attraction_5_detail_3
-  detail4_title="Conforto e cuidados"
-  detail4_content=attraction_5_detail_4
-  detail5_title="Como encaixar no roteiro"
-  detail5_content=attraction_5_detail_5
-  detail6_title="Horário de funcionamento"
-  detail6_content=attraction_5_detail_6
-%}
+  detail4_title="Horário de funcionamento"
+  detail4_content=attraction_5_detail_6
+  detail5_title="Conforto e cuidados"
+  detail5_content=attraction_5_detail_4
+  detail6_title="Como encaixar no roteiro"
+  detail6_content=attraction_5_detail_5%}
 
 {% capture attraction_6_caption %}
 Foto: Ghada abd Elmohsen, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Luxor-temple.jpg">origem</a>.
@@ -1539,19 +1539,19 @@ pátios, colunatas, relevos e iluminação noturna, quando disponível.
   stat3_icon="/assets/icons/clock.svg"
   stat3_value="Diariamente · 07h–20h"
   stat3_note="Última entrada não informada"
+
   detail1_title="O que observar"
   detail1_content=attraction_6_detail_1
   detail2_title="Percurso e experiências"
   detail2_content=attraction_6_detail_2
   detail3_title="Acesso, ingressos e custo"
   detail3_content=attraction_6_detail_3
-  detail4_title="Conforto e cuidados"
-  detail4_content=attraction_6_detail_4
-  detail5_title="Como encaixar no roteiro"
-  detail5_content=attraction_6_detail_5
-  detail6_title="Horário de funcionamento"
-  detail6_content=attraction_6_detail_6
-%}
+  detail4_title="Horário de funcionamento"
+  detail4_content=attraction_6_detail_6
+  detail5_title="Conforto e cuidados"
+  detail5_content=attraction_6_detail_4
+  detail6_title="Como encaixar no roteiro"
+  detail6_content=attraction_6_detail_5%}
 
 ##### Margem oeste
 
@@ -1607,19 +1607,19 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
   stat4_icon="/assets/icons/clock.svg"
   stat4_value="Diariamente · 06h–17h"
   stat4_note="Última entrada não informada"
+
   detail1_title="O que observar"
   detail1_content=attraction_7_detail_1
   detail2_title="Percurso e experiências"
   detail2_content=attraction_7_detail_2
   detail3_title="Acesso, ingressos e custo"
   detail3_content=attraction_7_detail_3
-  detail4_title="Conforto e cuidados"
-  detail4_content=attraction_7_detail_4
-  detail5_title="Como encaixar no roteiro"
-  detail5_content=attraction_7_detail_5
-  detail6_title="Horário de funcionamento"
-  detail6_content=attraction_7_detail_6
-%}
+  detail4_title="Horário de funcionamento"
+  detail4_content=attraction_7_detail_6
+  detail5_title="Conforto e cuidados"
+  detail5_content=attraction_7_detail_4
+  detail6_title="Como encaixar no roteiro"
+  detail6_content=attraction_7_detail_5%}
 
 
 
@@ -1788,10 +1788,10 @@ Fontes: <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — fai
   fact2_value="Centro de Luxor · El Manshiya"
   detail1_title="Oferta e menu"
   detail1_content=sofra_menu
-  detail2_title="Funcionamento"
-  detail2_content=sofra_hours
-  detail3_title="Preços"
-  detail3_content=sofra_prices
+  detail3_title="Funcionamento"
+  detail3_content=sofra_hours
+  detail2_title="Preços"
+  detail2_content=sofra_prices
   detail4_title="Pagamento"
   detail4_content=sofra_payment
   contact_title="Endereço e contato"
