@@ -6,7 +6,7 @@ permalink: /metodo/planejamento/
 
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.50  
+**Versão:** 1.51  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -223,6 +223,10 @@ Para cada trecho relevante, avaliar:
 
 Comparar alternativas equivalentes, usando a mesma origem e destino e incluindo todos os trechos auxiliares. Distinguir claramente tempo embarcado, tempo entre terminais e duração total porta a porta.
 
+**Comparação de modais é parte obrigatória de todo roteiro, não uma pesquisa opcional nem um apêndice isolado.** Na seção de Transportes do documento individual, apresentar uma comparação explícita para cada deslocamento intermunicipal/inter-regional relevante e para os acessos críticos (aeroporto, estação, terminal, porto e atração remota) quando houver mais de uma forma plausível de realizá-los. Avaliar primeiro transporte público regular — trem, metrô, ônibus e ferry — e depois carro próprio/alugado, táxi/transfer, motorista ou excursão, conforme a geografia e a oferta real. Incluir somente alternativas operacionalmente plausíveis; quando um modal não existir, não atender ao percurso completo ou não for adequado ao calendário, registrar isso e justificar sua exclusão em vez de inventar uma opção.
+
+A comparação deve usar a mesma origem e destino e cobrir, no mínimo, duração porta a porta, custo total comparável, frequência/horários, conforto e esforço, bagagem, conexões/trocas, confiabilidade e risco operacional, localização dos terminais e impacto nas noites e no tempo útil. Identificar a opção recomendada e explicar por que vence no conjunto, além de indicar em que condições outra alternativa seria preferível. Quando dados ainda não estiverem disponíveis, manter a comparação visível como pendência, indicar exatamente o que falta e não declarar o trecho validado. Não basta listar vantagens de um único modal ou comparar apenas o tempo embarcado.
+
 Não declarar um modal melhor apenas por ser mais rápido no trecho principal. Explicar a vantagem global e em quais condições a alternativa seria preferível.
 
 #### 5.2. Voos e acesso aos aeroportos
@@ -438,6 +442,8 @@ Antes de considerar uma atualização concluída, verificar:
 - [ ] Ano-base do orçamento derivado da janela recomendada e da regra dos três meses.
 - [ ] Se a viagem atingir pelo menos 7/9 pontos nos critérios não sazonais, comparar período principal e alternativo, com datas/ano-base, clima/atrações, lotação/logística e orçamento de escopo idêntico; abaixo desse limiar, registrar apenas alertas sazonais indispensáveis e a pendência da comparação completa.
 - [ ] Alternativa não substitui decisão principal nem é tratada como reserva; quando houver dois cenários, ambos respeitam a duração máxima configurada.
+- [ ] Comparação explícita de modais incluída na seção Transportes para cada trecho intermunicipal/inter-regional relevante e acessos críticos; alternativas não disponíveis/inadequadas foram justificadas, e lacunas permanecem marcadas como pendência.
+- [ ] Comparações usam a mesma origem/destino e tempo porta a porta, custo total, frequência/horários, conforto/esforço, bagagem, conexões, confiabilidade, terminais e impacto no calendário; recomendação fundamentada.
 - [ ] Quando os tempos porta a porta forem próximos (diferença de até 2h), preferir transporte não aéreo se seguro e viável; quando a diferença for maior, comparar custo, frequência, conforto, conexões, terminais e impacto no ritmo. Aplicar a regra de visto e o limite de conexões.
 - [ ] Cidades-base e bate-voltas avaliados por tempo porta a porta.
 - [ ] Nenhum bate-volta excede 3 horas estimadas por sentido; destinos acima desse limite foram avaliados como pernoite/parada de passagem.
@@ -492,7 +498,7 @@ Usar a ordem abaixo. Omitir uma seção somente quando ela for realmente inaplic
 
 12. **Roteiro diário de referência** — sequência dia a dia, noites, deslocamentos, margens e alternativas.
 13. **Mapas** — mapas por grupo/base e mapas locais quando ajudarem a compreender a rota, a proximidade entre atrações ou a logística.
-14. **Transportes** — voos internacionais, deslocamentos entre cidades-base, transporte local e excursões; comparar duração porta a porta, custo, conforto, frequência, bagagem, terminais e risco de conexão.
+14. **Transportes e comparação obrigatória de modais** — incluir uma matriz comparativa por trecho relevante, com origem/destino idênticos e avaliação porta a porta; confrontar transporte público regular com alternativas terrestres/aquáticas ou aéreas plausíveis, além de transfer, motorista e excursão quando pertinentes. Registrar frequência, custo total, conforto/esforço, bagagem, conexões, confiabilidade, terminais, impacto no calendário, recomendação e pendências. Justificar expressamente quando houver apenas um modal viável. Aplicar os critérios da Etapa 5 e não repetir a mesma comparação em várias seções.
 15. **Orçamento detalhado e premissas** — custos por categoria, atrações, hospedagem, transportes, contingência, total, cenários comparáveis e nível de confiança.
 
 ### Bloco D — Preparar e controlar
@@ -906,6 +912,7 @@ A Skill de planejamento continua responsável pela decisão de incluir atraçõe
 ---
 
 ## Histórico de versões
+- **1.51 — 18/12/2026:** torna obrigatória a comparação explícita de modais na seção Transportes de todos os roteiros, por trecho relevante, com critérios porta a porta, alternativas plausíveis, justificativa de exclusões, recomendação e pendências; inclui a verificação no checklist final.
 - **1.50 — 18/12/2026:** estabelece disciplina de branches e PRs: uma entrega lógica por branch/PR, consulta de PRs existentes, criação a partir do HEAD atual da main, sincronização da branch existente, tratamento de histórico squash, substituição apenas excepcional e validação após a última sincronização.
 - **1.49 — 18/12/2026:** formaliza agrupamentos de visita, distinguindo cidade-base, circuito itinerante, bate-volta, parada de passagem e conexão técnica; determina reconciliar noites e duração do circuito com o calendário sem forçar cada parada a virar base.
 - **1.45 — 16/12/2026:** definido o escopo consultivo e não transacional do Planejador: recomendações e apoio à formatação/compreensão de roteiros, itinerários e orçamentos; vedadas reservas, compras, pagamentos, contratações e agendamentos pela aplicação. O estado de reserva passa a registrar apenas informação externa declarada pelo usuário.
