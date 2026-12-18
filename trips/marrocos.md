@@ -90,6 +90,19 @@ bases:
     icon_label: "Arquitetura e conexão internacional"
     nights: 1
     role: "Base funcional para a Mesquita Hassan II e o retorno por CMN."
+transfers:
+  - icon: "🏜️"
+    icon_label: "Circuito itinerante"
+    label: "Travessia Atlas–Saara · 4 dias / 3 noites"
+    status: "Rota-base proposta · operador a confirmar"
+  - icon: "🚆"
+    icon_label: "Trem"
+    label: "Trem ONCF"
+    status: "Horários a confirmar"
+  - icon: "🚆"
+    icon_label: "Trem"
+    label: "Trem ONCF"
+    status: "Horários a confirmar"
 ---
 # Marrocos
 
@@ -224,49 +237,23 @@ A seleção deve priorizar localização prática e segura, conforto funcional e
 
 **Estado da pesquisa:** ainda não há shortlist de estabelecimentos individualmente verificados neste documento. As áreas acima são critérios de busca, não recomendações de hotéis ou reservas. Preços finais e configurações devem ser confirmados antes da compra.
 
-## Roteiro por cidade-base
+## Roteiro por agrupamento de visita
 
 ### Atrações e experiências por cidade/região
 
-O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atrações destacadas. A prioridade é editorial e não equivale a reserva. Campos operacionais não presentes nas fontes atuais ficam identificados como pendentes; a fotografia não comprova horários, tarifas, acessibilidade ou condições de acesso.
+O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atrações destacadas. A prioridade é editorial e não equivale a reserva. Campos operacionais não presentes nas fontes atuais ficam identificados como pendentes; a fotografia não comprova horários, tarifas, acessibilidade ou condições de{% include trip/visit-group-navigation.html items="marrakech:Marrakech|atlas-sahara:Atlas–Saara|fes:Fez|rabat:Rabat|casablanca:Casablanca" %}
 
-#### Índice de cidades e regiões
+<section class="trip-city-section tabs__panel" id="visit-groups-panel-marrakech" data-tab-panel="marrakech" aria-labelledby="visit-groups-tab-marrakech" markdown="1">
 
-- [Marrakech](#marrakech)
-- [Circuito do Atlas e Saara](#circuito-do-atlas-e-saara)
-- [Fez e arredores](#fez-e-arredores)
-- [Rabat](#rabat)
-- [Casablanca](#casablanca)
+{% include trip/visit-group-chapter.html type="city" name="Marrakech" id="marrakech" eyebrow="Agrupamento 01 · Cidade-base" %}
 
-#### Atrações e passeios por cidade ou região
+#### Atrações e experiências
 
-#### Marrakech
 - Medina, souks, Jemaa el-Fna e exterior da Koutoubia.
 - Palácio Bahia, Palácio El Badi, Túmulos Saadianos e Madraça Ben Youssef.
 - Jardim Majorelle; Le Jardin Secret e Museu Yves Saint Laurent como opcionais.
 
-#### Circuito do Atlas e Saara
-- Tizi n'Tichka, Aït Ben Haddou/Ouarzazate, Vale do Dades, Gargantas de Todra, Merzouga/Erg Chebbi e Vale do Ziz.
-- Visitas integradas ao circuito itinerante de quatro dias, não bate-voltas desde Marrakech ou Fez.
-
-#### Fez e arredores
-- Medina de Fez el-Bali, Museu Batha, madraças Bou Inania e Al-Attarine e curtumes Chouara.
-- Meknes e Volubilis como bate-volta de dia inteiro.
-
-#### Rabat
-- Kasbah dos Oudaias, Torre Hassan, Mausoléu de Mohammed V e Chellah.
-
-#### Casablanca
-- Mesquita Hassan II, centro Art Déco, bairro Habous e Corniche.
-
-Valores e pendências de ingressos estão no planejamento transversal e no orçamento detalhado.
-
-- Merzouga/Erg Chebbi é a opção de dunas mais associada à experiência clássica do Saara nesta rota. Não confundir com Agafay, que é uma região árida próxima de Marrakech e não oferece o mesmo cenário de dunas do Saara.
-- Confirmar duração real dos trechos, tempo de paradas, tipo de veículo, tamanho do grupo, bagagem permitida, refeições, padrão do acampamento, banheiro privativo ou compartilhado e política para clima adverso.
-- Evitar voo internacional no mesmo dia em que o circuito chega a Fez.
-- Se houver sensibilidade a estradas sinuosas ou longos trajetos, escolher a versão de 5 dias ou retirar Essaouira/Chefchaouen.
-
-#### Marrakech — ficha de atração
+##### Palácio Bahia — Marrakech
 
 {% capture mar_exp_1_caption %}
 Foto: Adam Harangozó, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Bahia_Palace_001.jpg'>origem e licença</a>.
@@ -329,7 +316,68 @@ Funcionamento publicado: 09h–17h. Reconfirmar antes da visita.
   detail6_title="Como encaixar no roteiro"
   detail6_content=mar_exp_1_fit%}
 
-#### Circuito do Atlas e Saara — ficha de atração
+#### Gastronomia e restaurantes
+
+#### Gastronomia e restaurantes
+
+##### Restaurant Argana — Marrakech
+
+{% capture argana_caption %}
+Foto: Manuel Heinemann, 13/03/2010, Wikimedia Commons, CC BY-SA 3.0 (também publicada sob GFDL 1.2+) — <a href='https://commons.wikimedia.org/wiki/File:Marrakech_Restaurant_Argana.jpg' target='_blank' rel='noopener noreferrer'>origem e licença</a>. Imagem de arquivo; não garante que a fachada permaneça igual.
+{% endcapture %}
+{% include trip/restaurant-card.html
+  heading_level="5"
+  title="Restaurant Argana"
+  eyebrow="Restaurante · Jemaa el-Fna, Marrakech"
+  tag="Menu oficial identificado"
+  tag_style="evidence"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Marrakech_Restaurant_Argana.jpg?width=960"
+  image_alt="Restaurante Argana na praça Jemaa el-Fna, Marrakech"
+  image_caption_html=argana_caption
+  lead="Estabelecimento na praça Jemaa el-Fna, com menu online que identifica tajines e tanjia marrakchia."
+  fact1_icon="/assets/icons/utensils.svg"
+  fact1_label="Especialidade / menu"
+  fact1_value="Tajines e tanjia marrakchia"
+  fact2_icon="/assets/icons/map-pin.svg"
+  fact2_label="Localização"
+  fact2_value="Place Jamaa El Fna, Marrakech"
+  official_url="https://www.restaurantargana.com/"
+  menu_url="https://www.restaurantargana.com/menu.html"
+  detail1_title="Oferta e menu"
+  detail1_content="Menu oficial consultado em 13/12/2026 lista tajines de frango, kefta, cordeiro e carne bovina, além de tanjia marrakchia. A oferta deve ser reconfirmada diretamente antes da visita."
+  detail2_title="Preços"
+  detail2_content="Preços publicados no menu online: tajines de 70 a 110 MAD conforme a versão; tanjia marrakchia 150 MAD. Valores sujeitos a alteração e confirmação presencial."
+  detail3_title="Funcionamento"
+  detail3_content="Horário publicado: diariamente, 8h–23h. Reconfirmar antes da visita."
+  detail4_title="Endereço e contato"
+  detail4_content="Place Jamaa El Fna, Marrakech. Consultar os canais oficiais para contato e informações atualizadas."
+  detail5_title="Pagamento"
+  detail5_content="Meios de pagamento não identificados nas informações consultadas; confirmar diretamente com o estabelecimento."
+  detail6_title="Fontes e canais"
+  detail6_content="Menu oficial e informações do restaurante, consultados em 13/12/2026: <a href='https://www.restaurantargana.com/menu.html'>menu</a> · <a href='https://www.restaurantargana.com/'>site oficial</a>."
+%}
+
+
+
+</section>
+
+<section class="trip-city-section tabs__panel" id="visit-groups-panel-atlas-sahara" data-tab-panel="atlas-sahara" aria-labelledby="visit-groups-tab-atlas-sahara" markdown="1">
+
+{% include trip/visit-group-chapter.html type="circuit" id="atlas-sahara" eyebrow="Agrupamento 02 · Circuito itinerante" badge="4 dias · 3 noites" title="Atlas–Saara" description="Travessia terrestre do Alto Atlas ao Saara, com chegada a Fez." route="Marrakech → Alto Atlas → Dades/Todra → Merzouga → Fez" %}
+
+#### Etapas e experiências
+
+- Tizi n'Tichka, Aït Ben Haddou/Ouarzazate, Vale do Dades, Gargantas de Todra, Merzouga/Erg Chebbi e Vale do Ziz.
+- Visitas integradas ao circuito itinerante de quatro dias, não bate-voltas desde Marrakech ou Fez.
+
+Valores e pendências de ingressos estão no planejamento transversal e no orçamento detalhado.
+
+- Merzouga/Erg Chebbi é a opção de dunas mais associada à experiência clássica do Saara nesta rota. Não confundir com Agafay, que é uma região árida próxima de Marrakech e não oferece o mesmo cenário de dunas do Saara.
+- Confirmar duração real dos trechos, tempo de paradas, tipo de veículo, tamanho do grupo, bagagem permitida, refeições, padrão do acampamento, banheiro privativo ou compartilhado e política para clima adverso.
+- Evitar voo internacional no mesmo dia em que o circuito chega a Fez.
+- Se houver sensibilidade a estradas sinuosas ou longos trajetos, escolher a versão de 5 dias ou retirar Essaouira/Chefchaouen.
+
+##### Erg Chebbi — experiência no Saara
 
 {% capture mar_exp_2_caption %}
 Foto: ThartmannWiki, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Erg_Chebbi.jpg'>origem e licença</a>.
@@ -378,7 +426,18 @@ Visita no circuito itinerante de quatro dias/3 noites Marrakech–Fez; não é b
   detail6_title="Como encaixar no roteiro"
   detail6_content=mar_exp_2_fit%}
 
-#### Fez e arredores — fichas de atrações
+</section>
+
+<section class="trip-city-section tabs__panel" id="visit-groups-panel-fes" data-tab-panel="fes" aria-labelledby="visit-groups-tab-fes" markdown="1">
+
+{% include trip/visit-group-chapter.html type="city" name="Fez" id="fes" eyebrow="Agrupamento 03 · Cidade-base" %}
+
+#### Atrações e experiências
+
+- Medina de Fez el-Bali, Museu Batha, madraças Bou Inania e Al-Attarine e curtumes Chouara.
+- Meknes e Volubilis como bate-volta de dia inteiro.
+
+##### Atrações de Fez
 
 {% capture mar_exp_3_caption %}
 Foto: Yuliya Boda, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Medina_of_Fez.jpg'>origem e licença</a>.
@@ -545,7 +604,38 @@ Funcionamento publicado: 09h–17h. Reconfirmar antes da visita.
   detail6_title="Como encaixar no roteiro"
   detail6_content=mar_exp_5_fit%}
 
-#### Rabat — ficha de atração
+#### Bate-voltas e excursões
+
+##### Meknes e Volubilis
+
+Os tempos abaixo são estimativas por sentido desde a hospedagem, incluindo acesso à estação, trecho ferroviário/rodoviário e transferência final. Horários e conexões devem ser reconfirmados na ONCF e com o transporte local.
+
+| Cidade-base | Destino / bate-volta | Foco | Tempo estimado por sentido | Avaliação |
+|---|---|---|---|---|
+| **Fez** | Meknes + sítio arqueológico de Volubilis | Cidade imperial, Bab Mansour, medina de Meknes e patrimônio romano/mosaicos de Volubilis | Fez–Meknes de trem: cerca de 35–45 min entre estações; com acesso urbano e transferência Meknes–Volubilis, estimar **1h30–2h porta a porta** até Volubilis | **Recomendado — dia inteiro, mas longo.** É o bate-volta cultural prioritário do roteiro. A combinação trem + táxi/transfer é viável; motorista privado simplifica a ligação rural e a espera em Volubilis. Confirmar preço fechado e retorno. |
+
+- **Essaouira desde Marrakech:** a estrada consome aproximadamente 2h30–3h por sentido; seria um dia muito longo e pouco tempo útil na cidade. Mantê-la como extensão com 2 noites, não como excursão de ida e volta.
+- **Chefchaouen desde Fez:** deslocamento rodoviário longo, em geral cerca de 4h por sentido; não é bate-volta confortável. Se for prioridade, planejar pernoite(s) e recalcular a rota.
+- **Ouarzazate / Aït Ben Haddou:** já integram o circuito de travessia do Atlas e Saara; não acrescentar uma ida e volta desde Marrakech.
+- **Merzouga / Erg Chebbi:** exige pernoite no deserto e faz parte do circuito itinerante; não é bate-volta desde Fez ou Marrakech.
+- **Rabat e Casablanca:** ambas têm hospedagem própria no roteiro; não as reclassificar como excursões a partir uma da outra.
+
+- **Dia 11 — Fez → Meknes → Volubilis → Fez:** manter como o bate-volta previsto no roteiro. Se a ligação rural não puder ser confirmada com segurança, priorizar Meknes e deixar Volubilis para excursão com motorista.
+- **Dias 13–15 — Rabat e Casablanca:** preservar as noites próprias e os deslocamentos ferroviários; não adicionar outras excursões sem sacrificar a visita às cidades-base.
+
+
+
+</section>
+
+<section class="trip-city-section tabs__panel" id="visit-groups-panel-rabat" data-tab-panel="rabat" aria-labelledby="visit-groups-tab-rabat" markdown="1">
+
+{% include trip/visit-group-chapter.html type="city" name="Rabat" id="rabat" eyebrow="Agrupamento 04 · Cidade-base" %}
+
+#### Atrações e experiências
+
+- Kasbah dos Oudaias, Torre Hassan, Mausoléu de Mohammed V e Chellah.
+
+##### Kasbah dos Oudaias — Rabat
 
 {% capture mar_exp_6_caption %}
 Foto: P. Hughes, Wikimedia Commons, CC BY 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Morocco_-_Kasbah_of_the_Udayas.jpg'>origem e licença</a>.
@@ -602,7 +692,17 @@ Funcionamento publicado: 09h–20h. Reconfirmar antes da visita.
   detail6_title="Como encaixar no roteiro"
   detail6_content=mar_exp_6_fit%}
 
-#### Casablanca — ficha de atração
+</section>
+
+<section class="trip-city-section tabs__panel" id="visit-groups-panel-casablanca" data-tab-panel="casablanca" aria-labelledby="visit-groups-tab-casablanca" markdown="1">
+
+{% include trip/visit-group-chapter.html type="city" name="Casablanca" id="casablanca" eyebrow="Agrupamento 05 · Cidade-base" %}
+
+#### Atrações e experiências
+
+- Mesquita Hassan II, centro Art Déco, bairro Habous e Corniche.
+
+##### Mesquita Hassan II — Casablanca
 
 {% capture mar_exp_7_caption %}
 Foto: Ayman.mesa25, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg'>origem e licença</a>.
@@ -662,7 +762,10 @@ Visita no Dia 15, durante a única noite em Casablanca, condicionada ao horário
   detail6_title="Como encaixar no roteiro"
   detail6_content=mar_exp_7_fit%}
 
-##### Créditos e licenças
+</section>
+
+### Créditos e licenças das atrações
+
 - **Palácio Bahia, Marrakech:** Adam Harangozó, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bahia_Palace_001.jpg), CC BY-SA 4.0.
 - **Erg Chebbi, Merzouga:** ThartmannWiki, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Erg_Chebbi.jpg), CC BY-SA 4.0.
 - **Medina de Fez:** Yuliya Boda, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Medina_of_Fez.jpg), CC BY-SA 4.0.
@@ -672,6 +775,8 @@ Visita no Dia 15, durante a única noite em Casablanca, condicionada ao horário
 - **Mesquita Hassan II, Casablanca:** Ayman.mesa25, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg), CC BY-SA 4.0.
 
 As imagens não foram alteradas. CC BY requer atribuição; CC BY-SA também exige licença compatível para adaptações. Conferir a página de origem antes de reutilizar fora deste documento.
+
+cumento.
 
 ### Bate-voltas e excursões por cidade-base
 
@@ -692,7 +797,7 @@ Os tempos abaixo são estimativas por sentido desde a hospedagem, incluindo aces
 - **Dia 11 — Fez → Meknes → Volubilis → Fez:** manter como o bate-volta previsto no roteiro. Se a ligação rural não puder ser confirmada com segurança, priorizar Meknes e deixar Volubilis para excursão com motorista.
 - **Dias 13–15 — Rabat e Casablanca:** preservar as noites próprias e os deslocamentos ferroviários; não adicionar outras excursões sem sacrificar a visita às cidades-base.
 
-### Gastronomia marroquina
+### Gastronomia marroquina — referências transversais
 
 #### Pratos e bebidas
 
@@ -772,7 +877,6 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 **Auditoria atualizada:** abaixo estão separados os estabelecimentos com menu comprovado. As fotografias incorporadas são de estabelecimentos identificados e têm licença aberta; quando a imagem oficial não possui licença de reutilização clara, o documento oferece o link para a página original, sem copiar a imagem.
 
-#### Restaurante com menu identificado
 
 {% capture argana_caption %}
 Foto: Manuel Heinemann, 13/03/2010, Wikimedia Commons, CC BY-SA 3.0 (também publicada sob GFDL 1.2+) — <a href='https://commons.wikimedia.org/wiki/File:Marrakech_Restaurant_Argana.jpg' target='_blank' rel='noopener noreferrer'>origem e licença</a>. Imagem de arquivo; não garante que a fachada permaneça igual.
