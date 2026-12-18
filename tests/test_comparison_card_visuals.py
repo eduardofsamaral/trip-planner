@@ -124,7 +124,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn("ícone de 16 × 16 px à esquerda", gastronomy)
         self.assertIn("Não usar `trip/indicator.html` nos chips de pratos e bebidas", gastronomy)
         self.assertIn("indicadores de restaurantes", tokens)
-        self.assertIn("Não aplicar `.atlas-indicator` nem `components/indicator.html` aos chips gastronômicos", tokens)
+        self.assertIn("Os chips de metadados de FoodCard, RestaurantCard e StayCard usam a mesma apresentação visual", tokens)
 
     def test_indicator_grids_share_responsive_columns(self):
         for selector in (
