@@ -216,7 +216,7 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertEqual(len(re.findall(r"(?m)^  - day: \d+$", self.trip)), 20)
         self.assertIn("16 noites no destino", self.trip)
         self.assertIn("18 dias-base", self.trip)
-        self.assertIn("dias 19–20 seguem apenas como margens opcionais", self.trip)
+        self.assertIn("dias 19–20 são margens opcionais", self.trip)
         self.assertIn("Orçamento atual:** suspenso", self.trip)
         self.assertNotIn("Orçamento-base pendente de revisão", self.trip)
 
@@ -224,7 +224,7 @@ class VisitGroupTabsTests(unittest.TestCase):
         for route in ("Fez → Rabat", "Rabat → Casablanca", "Centro de Casablanca → CMN"):
             self.assertIn(route, self.trip)
         self.assertIn("porta a porta depende dos hotéis", self.trip)
-        self.assertIn("Sem endereço de hospedagem", self.trip)
+        self.assertIn("Sem endereço de hotel", self.trip)
         self.assertIn("cotação equivalente de ônibus/carro/transfer", self.trip)
 
     def test_public_sections_do_not_contain_editorial_audit_notes(self):
