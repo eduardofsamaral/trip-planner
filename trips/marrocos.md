@@ -47,26 +47,78 @@ facts:
     value: "R$ 27.140–35.900"
     note: "Estimativa preliminar · não é cotação"
 gallery:
-  - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Marrakech.jpg?width=1200"
-    alt: "Panorama de Marrakech ao entardecer"
-    caption: "Marrakech"
-    credit: "المصطفى كحلاوي · CC BY-SA 4.0"
-    source: "https://commons.wikimedia.org/wiki/File:Marrakech.jpg"
-  - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Moroccan_Sahara_-_Marrakech.jpg?width=1200"
-    alt: "Paisagem desértica do Saara marroquino"
-    caption: "Travessia do Saara"
-    credit: "Hafsa Moustamine · CC BY-SA 4.0"
-    source: "https://commons.wikimedia.org/wiki/File:Moroccan_Sahara_-_Marrakech.jpg"
-  - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Morocco_-_Fes_-_MedinaView.jpg?width=1200"
-    alt: "Vista elevada da medina de Fez e de seus bairros históricos"
-    caption: "Medina de Fez"
-    credit: "Pawel Ryszawa · CC BY-SA 3.0"
-    source: "https://commons.wikimedia.org/wiki/File:Morocco_-_Fes_-_MedinaView.jpg"
-  - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Landscape_from_the_urban_forest_Rabat.jpg?width=1200"
-    alt: "Paisagem da floresta urbana de Rabat"
-    caption: "Rabat"
-    credit: "RACHID BAYA · CC BY-SA 4.0"
-    source: "https://commons.wikimedia.org/wiki/File:Landscape_from_the_urban_forest_Rabat.jpg"
+  - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Koutoubia_Mosque_-_01.jpg?width=1200"
+    alt: "Mesquita Koutoubia, marco arquitetônico de Marrakech"
+    caption: "Marrakech · Mesquita Koutoubia"
+    credit: "Maesi64 · CC0 1.0"
+    source: "https://commons.wikimedia.org/wiki/File:Koutoubia_Mosque_-_01.jpg"
+  - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Ait_ben_hadou.jpg?width=1200"
+    alt: "Ksar fortificado de Aït Ben Haddou na encosta do vale do Ounila"
+    caption: "Alto Atlas · Aït Ben Haddou"
+    credit: "Zuuhair · CC BY-SA 4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Ait_ben_hadou.jpg"
+  - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Erg_Chebbi.jpg?width=1200"
+    alt: "Dunas de areia do Erg Chebbi próximas a Merzouga"
+    caption: "Saara · Erg Chebbi"
+    credit: "ThartmannWiki · CC BY-SA 4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Erg_Chebbi.jpg"
+  - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Medina_of_Fez.jpg?width=1200"
+    alt: "Vista da medina histórica de Fez, com seus telhados e construções tradicionais"
+    caption: "Fez · Medina histórica"
+    credit: "Yuliya Boda · CC BY-SA 4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Medina_of_Fez.jpg"
+  - src: "https://commons.wikimedia.org/wiki/Special:FilePath/The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg?width=1200"
+    alt: "Esplanada e arquitetura da Mesquita Hassan II à beira-mar em Casablanca"
+    caption: "Casablanca · Mesquita Hassan II"
+    credit: "Ayman.mesa25 · CC BY-SA 4.0"
+    source: "https://commons.wikimedia.org/wiki/File:The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg"
+map:
+  description: "Rota contínua de Marrakech ao norte do país: travessia do Alto Atlas e do Saara até Fez, seguida por trem para Rabat e Casablanca. O circuito Atlas–Saara é uma etapa itinerante de quatro dias e três noites, não uma cidade-base."
+  sequence: ["Marrakech", "Aït Ben Haddou", "Vale do Dades", "Gargantas de Todra", "Merzouga / Erg Chebbi", "Fez", "Rabat", "Casablanca"]
+  route:
+    - [31.6295, -7.9811]
+    - [31.0472, -7.1292]
+    - [31.3748, -5.9995]
+    - [31.5450, -5.5940]
+    - [31.0802, -4.0134]
+    - [34.0331, -5.0003]
+    - [34.0209, -6.8416]
+    - [33.5731, -7.5898]
+  note: "A linha representa a sequência geográfica de referência, não uma reserva de transporte. A travessia Marrakech–Fez deve ser confirmada com o operador; Fez–Rabat–Casablanca é preferencialmente ferroviário. Essaouira e Chefchaouen permanecem extensões opcionais fora da rota-base."
+  points:
+    - name: "Marrakech"
+      lat: 31.6295
+      lon: -7.9811
+      note: "Cidade-base de entrada · 3 noites"
+    - name: "Aït Ben Haddou"
+      lat: 31.0472
+      lon: -7.1292
+      note: "Parada patrimonial no circuito do Alto Atlas"
+    - name: "Vale do Dades"
+      lat: 31.3748
+      lon: -5.9995
+      note: "Etapa de travessia e pernoite conforme operador"
+    - name: "Gargantas de Todra"
+      lat: 31.5450
+      lon: -5.5940
+      note: "Parada de paisagem no percurso para Merzouga"
+    - name: "Merzouga / Erg Chebbi"
+      lat: 31.0802
+      lon: -4.0134
+      note: "Etapa do Saara · pernoite no circuito"
+    - name: "Fez"
+      lat: 34.0331
+      lon: -5.0003
+      note: "Cidade-base · 4 noites"
+    - name: "Rabat"
+      lat: 34.0209
+      lon: -6.8416
+      note: "Cidade-base · 2 noites"
+    - name: "Casablanca"
+      lat: 33.5731
+      lon: -7.5898
+      note: "Cidade-base de saída · 1 noite"
+
 bases:
   - name: "Marrakech"
     icon: "🕌"
@@ -104,30 +156,13 @@ transfers:
     label: "Trem ONCF"
     status: "Horários a confirmar"
 ---
-# Marrocos
-
-> Entre o Atlas, as medinas e as dunas do Saara
-
-[← Voltar ao documento mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
-
 ## Visão geral da viagem
 
 ### Decidir se vale a pena
 
 #### Resumo executivo e ficha de decisão
 
-##### Identificação da viagem
-
-**Duração recomendada:** 16–18 dias, incluindo ida e volta internacional; limite absoluto de 30 dias.  
-**País:** Marrocos.  
-**Cidades-base:** Marrakech (3 noites), circuito terrestre pelo Atlas e Saara (4 dias/3 noites), Fez (4 noites), Rabat (2 noites) e Casablanca (1 noite).  
-**Perfil:** medinas, arquitetura, cultura, paisagens montanhosas, kasbahs, experiência no deserto e capitais históricas
-
-**Estado do planejamento:** em pesquisa; roteiro-base e premissas orçamentárias preliminares, sem datas exatas nem reservas.
-**Viajantes:** duas pessoas.
-**Padrão de hospedagem:** confortável, com quarto e banheiro privativos dentro da unidade.
-**Origem e retorno:** Recife (REC), com chegada prevista por Marrakech (RAK) e saída por Casablanca (CMN).
-**Limite:** até 30 dias corridos porta a porta, incluindo voos, conexões e deslocamentos. A referência atual de 16–18 dias permanece abaixo do limite.
+**Premissas da viagem:** roteiro independente para duas pessoas, com hospedagem confortável e quarto e banheiro privativos. A viagem parte e retorna a Recife (REC), com chegada prevista por Marrakech (RAK) e saída por Casablanca (CMN). O planejamento permanece em pesquisa, sem datas exatas nem reservas; a estimativa porta a porta está abaixo do limite de 30 dias.
 
 #### Atratividade e experiências prioritárias
 
@@ -240,6 +275,8 @@ A seleção deve priorizar localização prática e segura, conforto funcional e
 ## Roteiro por agrupamento de visita
 
 O percurso turístico está organizado em painéis de primeiro nível: quatro cidades-base e um circuito itinerante. Cada painel compartilha o cabeçalho e a navegação, mas apresenta apenas o conteúdo pertinente à sua natureza. A prioridade das fichas é editorial e não equivale a reserva. Campos operacionais não presentes nas fontes atuais ficam identificados como pendentes.
+
+<!-- PUBLIC:START -->
 
 <div class="trip-city-navigation tabs" data-tabs="visit-groups" markdown="1">
 
@@ -845,6 +882,9 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 - **Casablanca:** r’fissa, peixe e frutos do mar, tajines e pastelaria marroquina; confirmar no menu de cada estabelecimento.
 - **Nota prática:** perguntar sobre amendoim, frutos secos, gergelim e laticínios em doces e molhos; confirmar água engarrafada e ingredientes com o operador do Saara. Cuscuz é tradicionalmente servido em muitas casas às sextas-feiras, mas a oferta diária varia.
 </article>
+<details class="trip-reference-details">
+<summary>Auditoria editorial das imagens de pratos e estabelecimentos</summary>
+
 #### Auditoria das imagens de pratos e estabelecimentos
 
 As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou bebidas**, não fotografias de fachadas, interiores ou ambientes de restaurantes. Portanto, não devem ser usadas como imagem de um estabelecimento nem como prova de que ele serve o prato hoje. A avaliação por imagem é:
@@ -856,7 +896,14 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 **Auditoria atualizada:** o estabelecimento com menu identificado, Restaurant Argana, está no painel da cidade-base de Marrakech. Sua fotografia de arquivo tem licença aberta e não comprova que a fachada permaneça igual.
 
+</details>
+
+<!-- PUBLIC:END -->
+
 ## Planejamento transversal — hospedagem e ingressos
+
+<details class="trip-reference-details">
+<summary>Matriz operacional de acesso e modalidades de visita</summary>
 
 ### Matriz de acesso e modalidades de visita
 
@@ -887,6 +934,8 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 | Casablanca — centro Art Déco, Habous e Corniche | A/B | Caminhada por setores e transporte urbano entre áreas | Guia opcional | Conferir distâncias entre bairros | Áreas públicas em geral; verificar transporte no dia. |
 
 **Nota de custo:** valores publicados e estimativas estão detalhados no orçamento. Para Aït Ben Haddou, Dades/Todra e serviços do circuito, confirmar se ingressos, guias e transfer estão incluídos.
+
+</details>
 
 ## Planejamento da viagem
 
