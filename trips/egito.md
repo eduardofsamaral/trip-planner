@@ -707,7 +707,7 @@ A necrópole de Saqqara e o Museu a Céu Aberto de Mênfis ficam ao sul do Cairo
   stat4_note="Confirmar roteiro, espera, ingressos e retorno"
   summary=saqqara_summary
   transport_content=saqqara_transport
-  detail1_title="Percurso, alternativas e duração"
+  detail1_title="Percurso, alternativas e condições"
   detail1_content=saqqara_details
 %}
 
@@ -799,9 +799,9 @@ complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em M
   fact3_icon="/assets/icons/map-pin.svg"
   fact3_label="Relação com o destino"
   fact3_value="Culinária nacional"
-  detail1_title="O que leva"
+  detail1_title="Composição"
   detail1_content="Arroz, lentilhas, massa, grão-de-bico, molho de tomate, cebola frita e tempero de alho e vinagre. As receitas variam; o molho picante pode vir à parte."
-  detail2_title="Como pedir"
+  detail2_title="Consumo e experiência"
   detail2_content="Pergunte o tamanho da porção e se o molho picante é servido separadamente. É uma refeição substancial."
   where_title="Onde encontrar"
   where_content="O koshari é associado ao <strong>Koshary Abou Tarek</strong>, casa especializada no prato. A ficha do estabelecimento reúne endereço, canais oficiais, preços listados por terceiros e ressalvas operacionais; consulte-a para evitar duplicação de dados."
@@ -828,7 +828,7 @@ complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em M
   fact3_value="Culinária nacional"
   detail1_title="Composição"
   detail1_content="Favas cozidas lentamente e bolinhos fritos de fava e ervas, servidos com pão baladi, saladas e conservas."
-  detail2_title="Como pedir"
+  detail2_title="Consumo e experiência"
   detail2_content="Verificar se acompanhamentos e picles estão incluídos; a oferta pode variar ao longo do dia."
   where_title="Onde encontrar"
   where_content="Lojas e carrinhos de café da manhã no centro são pistas adequadas; não foi encontrada confirmação recente e específica de ful/ta’ameya em uma unidade de Felfela ou Gad. A descrição tradicional de ful e ta’ameya como itens comuns do café da manhã é apoiada por <a href='https://www.egyptarch.gov.eg/sites/default/files/pdf/Books/Culture%20Shock_Egypt.pdf'>CultureShock! Egypt</a> (capítulo Breakfast) e pela ficha institucional do <a href='https://prod.lsa.umich.edu/content/dam/kelsey-assets/kelsey-images/education/educational-resources/recipes/recipe_egypt_ful-medames.pdf'>Kelsey Museum, University of Michigan</a>. Oferta por estabelecimento: não confirmada."
@@ -836,6 +836,15 @@ complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em M
 
 ##### Restaurantes
 
+{% capture aboutarek_hours %}
+Diretórios divergem entre 07h–01h e 09h–00h; o site oficial consultado não confirma horário. Confirmar antes da visita. <a href='https://restaurantguru.com/Abou-Tarek-Cairo'>Restaurant Guru</a>.
+{% endcapture %}
+{% capture aboutarek_prices %}
+Não há base comparável suficiente para classificar a faixa do restaurante. Os valores EGP 55–110 referem-se a tamanhos de koshari listados por terceiro, não à faixa geral. <a href='https://holiplo.com/pt/cairo/p/abou-tarek'>Holiplo</a>.
+{% endcapture %}
+{% capture aboutarek_payment %}
+Cartão aparece em uma listagem, mas não foi confirmado pelo restaurante. Confirmar diretamente antes da visita.
+{% endcapture %}
 {% include trip/restaurant-card.html
   heading_level="6"
   title="Koshary Abou Tarek"
@@ -855,8 +864,12 @@ complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em M
   official_url="https://www.koshary-aboutarek.com/en/branches"
   detail1_title="Oferta e menu"
   detail1_content="O site oficial apresenta a marca como especializada em koshari e identifica a filial Shamblion/West El Balad. Não foi localizado menu oficial com preços. Como referência secundária, um agregador consultado em 07/12/2026 lista quatro tamanhos por EGP 55–110; valores não oficiais, sujeitos a mudança. <a href='https://menuwy.com/en/eg/cairo/koshary-abou-tarek'>Menuwy — preços listados</a>."
-  detail2_title="Funcionamento, preços e pagamento"
-  detail2_content="**Funcionamento:** diretórios divergem entre 07h–01h e 09h–00h; o site oficial consultado não confirma horário. Confirmar antes da visita. **Preço geral:** não há base comparável suficiente para classificar a faixa do restaurante; os valores EGP 55–110 referem-se a tamanhos de koshari listados por terceiro, não à faixa geral. **Pagamento:** cartão aparece em uma listagem, mas não foi confirmado pelo restaurante. <a href='https://restaurantguru.com/Abou-Tarek-Cairo'>Restaurant Guru</a> · <a href='https://holiplo.com/pt/cairo/p/abou-tarek'>Holiplo</a>."
+  detail2_title="Funcionamento"
+  detail2_content=aboutarek_hours
+  detail3_title="Preços"
+  detail3_content=aboutarek_prices
+  detail4_title="Pagamento"
+  detail4_content=aboutarek_payment
   where_title="Endereço e contato"
   where_content="**Endereço:** 16 Maarouf St., esquina com Champollion St., filial Shamblion/West El Balad, Downtown Cairo. **Telefones oficiais:** 16011 e +20 2 2577 5935. <a href='https://www.koshary-aboutarek.com/en/contact-us'>Contato oficial</a>."
   links_html="<a href='https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/'>História do restaurante</a> · <a href='https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304'>Perfil comercial complementar</a> · <a href='https://viajar.elperiodico.com/planes/mejores-restaurantes-egipto-vistas-guiza'>Fotografia editorial para consulta</a> — não incorporada por licença não identificada."
@@ -1091,7 +1104,7 @@ Abu Simbel fica a aproximadamente **280–300 km de Aswan**. O percurso rodoviá
   stat4_note="Operação e disponibilidade a confirmar"
   summary=abu_logistics_summary
   transport_content=abu_transport
-  detail1_title="Antes de contratar"
+  detail1_title="Percurso, alternativas e condições"
   detail1_content=abu_before_booking
 %}
 
@@ -1217,7 +1230,7 @@ A transferência Aswan–Luxor pode ser transformada em um dia de patrimônio no
   stat4_note="Cotação e autorização operacional pendentes"
   summary=edfu_komombo_summary
   transport_content=edfu_komombo_transport
-  detail1_title="Percurso, duração e ingressos"
+  detail1_title="Percurso, alternativas e condições"
   detail1_content=edfu_komombo_details
 %}
 
@@ -1242,7 +1255,7 @@ A transferência Aswan–Luxor pode ser transformada em um dia de patrimônio no
   fact3_value="Culinária núbia · Aswan"
   detail1_title="Composição"
   detail1_content="Receitas variam e podem incluir ensopados, arroz, legumes, carnes, molhos e pães locais como gourrasa."
-  detail2_title="Experiência respeitosa"
+  detail2_title="Consumo e experiência"
   detail2_content="Combinar a refeição com visita contratada com anfitriões locais; não fotografar moradores sem consentimento."
   where_title="Onde encontrar"
   where_content="Nubian Dreams Restaurant & Café, na Ilha Elefantina, ou Kush Nubian Restaurant, também na ilha. A culinária núbia/egípcia é indicada por listagens; pratos individuais e menu atual não confirmados."
@@ -1267,7 +1280,7 @@ A transferência Aswan–Luxor pode ser transformada em um dia de patrimônio no
   fact3_value="Bebida tradicional egípcia"
   detail1_title="Composição"
   detail1_content="Hibisco seco em infusão; pode vir adoçado."
-  detail2_title="Como pedir"
+  detail2_title="Consumo e experiência"
   detail2_content="Perguntar se é preparado na hora e se contém açúcar."
   where_title="Onde encontrar"
   where_content="Cafés e restaurantes em Aswan; não foi localizada confirmação de karkadeh no menu de um estabelecimento específico. A UNIDO identifica o karkade como infusão consumida quente ou fria e destaca Aswan e Qena como áreas produtoras de hibisco no Alto Egito. <a href='https://www.unido.org/sites/default/files/files/2020-08/Inventorying_of_Egypian_Terroir_Food_Products.pdf'>UNIDO — Inventorying Egyptian Terroir Food Products</a> (seção Hibiscus)."
@@ -1674,7 +1687,7 @@ Dendera é um bate-volta rodoviário desde Luxor, normalmente de meio dia longo.
   stat4_note="Para o circuito combinado, exigir operador experiente e autorização confirmada"
   summary=dendera_summary
   transport_content=dendera_transport
-  detail1_title="Percurso, alternativas e duração"
+  detail1_title="Percurso, alternativas e condições"
   detail1_content=dendera_details
 %}
 
@@ -1699,7 +1712,7 @@ Dendera é um bate-volta rodoviário desde Luxor, normalmente de meio dia longo.
   fact3_value="Culinária egípcia"
   detail1_title="Composição"
   detail1_content="Molokhia: folhas de jute com alho e coentro, frequentemente servidas com arroz e carne. Fatta: pão, arroz e molho de alho/vinagre, podendo levar carne."
-  detail2_title="Como pedir"
+  detail2_title="Consumo e experiência"
   detail2_content="Perguntar se a molokhia é servida com coelho, frango ou carne bovina e se a fatta é porção individual ou para compartilhar."
   where_title="Onde encontrar"
   where_content="O <strong>Sofra Restaurant & Café</strong> é associado a pratos caseiros egípcios; guia local atualizado em 2026 menciona molokhia, tagines e mahshi, mas não é menu primário. <a href='https://www.theluxorguide.com/city/luxor/articles/the-sugar-and-spice-trail-through-luxor-s-home-kitchens'>The Luxor Guide — cozinhas de Luxor</a>. Confirmar o prato do dia diretamente. O <strong>El-Kababgy</strong> também é citado para fatta e hamam mahshi no mesmo guia; não há confirmação de menu oficial atual."
@@ -1724,7 +1737,7 @@ Dendera é um bate-volta rodoviário desde Luxor, normalmente de meio dia longo.
   fact3_value="Culinária egípcia"
   detail1_title="Composição"
   detail1_content="Pombo recheado com arroz ou freekeh (trigo verde), conforme a receita da casa; normalmente assado ou grelhado após o recheio."
-  detail2_title="Como pedir"
+  detail2_title="Consumo e experiência"
   detail2_content="Confirmar preço por unidade, tamanho e acompanhamentos antes de pedir."
   where_title="Onde encontrar"
   where_content="<strong>Al-Sahaby Lane</strong> e <strong>El-Kababgy Luxor</strong> são citados por guia local de 2026 como locais que servem hamam mahshi; isso é evidência secundária, não menu oficial consultado. <a href='https://www.theluxorguide.com/city/luxor/articles/the-sugar-and-spice-trail-through-luxor-s-home-kitchens'>The Luxor Guide — especialidades de Luxor</a>. Confirmar disponibilidade, preço por unidade e acompanhamentos antes de pedir."
@@ -1792,7 +1805,7 @@ Fontes: <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — fai
 
 <div class="region-card-list" role="list" aria-label="Comparação de bairros e regiões">
 {% include trip/region-card.html
-  heading_level="6" name="Centro da margem leste / entre Templo de Luxor, souk e estação" role="primary" icon="📍" access="Base mais prática para três noites: Templo e Museu de Luxor em trechos caminháveis; Karnak por táxi; estação acessível. Margem oeste como excursão." convenience="Maior concentração de restaurantes, mercado, farmácias e serviços; facilita voltar a pé após os passeios." tradeoff_label="Pontos de atenção" tradeoff_level="caution" tradeoff="Pode haver ruído e abordagens comerciais; avaliar rua, entrada e avaliações recentes." %}
+  heading_level="6" name="Centro da margem leste / entre Templo de Luxor, souk e estação" role="primary" icon="📍" access="Base mais prática para três noites: Templo e Museu de Luxor em trechos caminháveis; Karnak por táxi; estação acessível. Margem oeste como excursão." convenience="Maior concentração de restaurantes, mercado, farmácias e serviços; facilita voltar a pé após os passeios." tradeoff_level="caution" tradeoff="Pode haver ruído e abordagens comerciais; avaliar rua, entrada e avaliações recentes." %}
 {% include trip/region-card.html
   heading_level="6" name="Corniche sul / Khaled Ben El-Waleed" role="alternative" icon="🌊" access="Hotéis maiores e vista do Nilo; alguns endereços ficam longe do centro e da estação." convenience="Restaurantes e serviços no hotel; oferta externa varia por trecho." tradeoff="Vista para o rio não significa localização central; comparar caminhada real e custo de táxi." %}
 {% include trip/region-card.html
