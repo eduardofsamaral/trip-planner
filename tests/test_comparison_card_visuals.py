@@ -168,7 +168,8 @@ class ComparisonCardVisualTests(unittest.TestCase):
 
 
     def test_region_tradeoffs_follow_the_inline_region_fact_pattern(self):
-        self.assertIn('region.tradeoff_label | default: "Limitações e deslocamentos"', REGION)
+        self.assertIn('assign tradeoff_label = "Limitações e deslocamentos"', REGION)
+        self.assertNotIn("region.tradeoff_label", REGION)
         self.assertIn('class="region-card__fact"', REGION)
         self.assertIn("{{ region.tradeoff | escape }}", REGION)
         self.assertIn("assets/icons/footsteps.svg", REGION)
