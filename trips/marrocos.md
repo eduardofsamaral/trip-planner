@@ -398,6 +398,9 @@ Fez el-Bali, cidade antiga de Fez; acesso por portões históricos e entradas de
 {% capture mar_exp_3_access %}
 Circulação nas ruas públicas sem ingresso geral; madraças, museus e monumentos específicos podem cobrar entrada. <a href='https://whc.unesco.org/en/list/170/'>UNESCO — Medina of Fez</a>; consulta em 13/12/2026.
 {% endcapture %}
+{% capture mar_exp_3_hours %}
+A medina é uma área urbana habitada, sem horário único; horários dos monumentos são independentes. Guia local é recomendável para navegação, mas não obrigatório.
+{% endcapture %}
 {% capture mar_exp_3_comfort %}
 A medina tem acesso limitado em trechos estreitos, escadarias e piso irregular; não presumir percurso acessível para cadeira de rodas.
 {% endcapture %}
@@ -422,6 +425,8 @@ Visita nos dias reservados à estadia de quatro noites em Fez; o bate-volta a Me
   detail2_content=mar_exp_3_route
   detail3_title="Acesso, ingressos e custo"
   detail3_content=mar_exp_3_access
+  detail4_title="Horário de funcionamento"
+  detail4_content=mar_exp_3_hours
   detail5_title="Conforto e cuidados"
   detail5_content=mar_exp_3_comfort
   detail6_title="Como encaixar no roteiro"
@@ -444,6 +449,9 @@ Centro histórico de Meknes, em torno da Place el-Hedim e da Bab Mansour. Caminh
 {% endcapture %}
 {% capture mar_exp_4_access %}
 Circulação no centro histórico e na praça sem ingresso geral; monumentos e museus específicos podem ter tarifa própria. <a href='https://visit-meknes.com/en/'>Visit Meknes</a>; consulta em 13/12/2026.
+{% endcapture %}
+{% capture mar_exp_4_hours %}
+A área urbana e a praça são abertas; confirmar individualmente os horários dos monumentos e eventuais obras.
 {% endcapture %}
 {% capture mar_exp_4_comfort %}
 Pavimentação histórica e áreas de pedestres podem ser irregulares; acessibilidade detalhada não confirmada.
@@ -469,6 +477,8 @@ Integrada ao bate-volta de dia inteiro desde Fez, combinada com Volubilis no Dia
   detail2_content=mar_exp_4_route
   detail3_title="Acesso, ingressos e custo"
   detail3_content=mar_exp_4_access
+  detail4_title="Horário de funcionamento"
+  detail4_content=mar_exp_4_hours
   detail5_title="Conforto e cuidados"
   detail5_content=mar_exp_4_comfort
   detail6_title="Como encaixar no roteiro"
@@ -612,6 +622,9 @@ Boulevard de la Corniche, área de Sidi Belyout, Casablanca. Percurso em grupo p
 {% capture mar_exp_7_access %}
 Visita guiada oficial; comprar/confirmar no canal da Fundação antes de ir. <a href='https://www.fmh2.ma/en/mosque/visits/paid-guided-tour'>Fundação da Mesquita Hassan II — visitas, horários e preços</a>; consulta em 13/12/2026.
 {% endcapture %}
+{% capture mar_exp_7_hours %}
+As visitas guiadas ocorrem em horários fixos; a Fundação publica sessões matinais e vespertinas que variam conforme a estação e a sexta-feira. Confirmar a sessão e a tarifa no canal oficial antes de ir.
+{% endcapture %}
 {% capture mar_exp_7_comfort %}
 Usar roupa que cubra ombros, peito e joelhos; seguir as instruções da equipe e retirar os sapatos quando solicitado. Acessibilidade do percurso completo não foi confirmada.
 {% endcapture %}
@@ -642,6 +655,8 @@ Visita no Dia 15, durante a única noite em Casablanca, condicionada ao horário
   detail2_content=mar_exp_7_route
   detail3_title="Acesso, ingressos e custo"
   detail3_content=mar_exp_7_access
+  detail4_title="Horário de funcionamento"
+  detail4_content=mar_exp_7_hours
   detail5_title="Conforto e cuidados"
   detail5_content=mar_exp_7_comfort
   detail6_title="Como encaixar no roteiro"
@@ -706,7 +721,7 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
   detail2_title="Consumo e experiência"
   detail2_content="É consumido no almoço ou jantar ao longo do ano; ingredientes acompanham a estação. Perguntar sobre a composição específica e os acompanhamentos, pois as receitas variam por casa e região."
   where_title="Onde encontrar"
-  where_content="Restaurantes marroquinos e casas tradicionais são pistas de busca; nenhum menu de estabelecimento específico foi confirmado nesta pesquisa. O Restaurant Argana, em Marrakech, tem tajines indicados no menu oficial, conforme a ficha do restaurante abaixo. <a href='https://www.visitmorocco.com/en/travel-info/food-drinks'>Visit Morocco — Food & Drinks</a>."
+  where_content="Restaurantes marroquinos e casas tradicionais são pistas de busca; nenhum menu de estabelecimento específico foi confirmado nesta pesquisa. Preço, pagamento e reserva não foram pesquisados. O Restaurant Argana, em Marrakech, tem tajines indicados no menu oficial, conforme a ficha do restaurante abaixo. <a href='https://www.visitmorocco.com/en/travel-info/food-drinks'>Visit Morocco — Food & Drinks</a>."
   caution_label="Atenção alimentar"
   caution="Possíveis frutos secos, gergelim, laticínios ou glúten em acompanhamentos; confirmar composição e risco de contaminação cruzada diretamente com o estabelecimento."
 %}
@@ -734,7 +749,7 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
   detail2_title="Consumo e experiência"
   detail2_content="Consumido ao longo do dia e oferecido a visitantes; não depende de estação específica. Perguntar se é preparado com açúcar e se há misturas ou ervas adicionais."
   where_title="Onde encontrar"
-  where_content="Cafés, restaurantes, riads e casas de chá são pistas de busca; nenhum estabelecimento/menu específico foi confirmado nesta pesquisa. <a href='https://www.visitmorocco.com/en/travel-info/food-drinks'>Visit Morocco — Food & Drinks</a>."
+  where_content="Cafés, restaurantes, riads e casas de chá são pistas de busca; nenhum estabelecimento/menu específico foi confirmado nesta pesquisa. Preço, pagamento e reserva não foram pesquisados. <a href='https://www.visitmorocco.com/en/travel-info/food-drinks'>Visit Morocco — Food & Drinks</a>."
   caution_label="Atenção alimentar"
   caution="A receita simples não costuma incluir alergênicos prioritários, mas confirmar misturas, ervas adicionais e utensílios em caso de sensibilidade."
 %}
