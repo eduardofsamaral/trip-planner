@@ -146,7 +146,7 @@ class VisitGroupTabsTests(unittest.TestCase):
     def test_daily_schedule_uses_structured_timeline_and_preserves_night_count(self):
         self.assertIn("{% include trip/daily-timeline.html days=page.days %}", self.trip)
         self.assertNotIn("| Dia | Base | Plano |", self.trip)
-        self.assertEqual(len(re.findall(r"(?m)^  - day: \\d+$", self.trip)), 18)
+        self.assertEqual(len(re.findall(r"(?m)^  - day: \d+$", self.trip)), 18)
         for base, night in (("Marrakech", "3/3"), ("Circuito Atlas–Saara", "3/3"), ("Fez", "4/4"), ("Rabat", "2/2"), ("Casablanca", "1/1")):
             self.assertIn(f'overnight: "{base}"', self.trip)
             self.assertIn(f'night: "{night}"', self.trip)
