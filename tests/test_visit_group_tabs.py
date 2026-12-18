@@ -71,7 +71,7 @@ class VisitGroupTabsTests(unittest.TestCase):
             "Rabat": self.panel("rabat", "casablanca"),
         }
         casa_start = self.trip.index('data-tab-panel="casablanca"')
-        casa_end = self.trip.index("### Créditos e licenças das atrações", casa_start)
+        casa_end = self.trip.index("</section>", casa_start)
         panels["Casablanca"] = self.trip[casa_start:casa_end]
         for city, panel in panels.items():
             self.assertIn("#### Transporte local", panel, city)
@@ -94,7 +94,7 @@ class VisitGroupTabsTests(unittest.TestCase):
             "Rabat": self.panel("rabat", "casablanca"),
         }
         casa_start = self.trip.index('data-tab-panel="casablanca"')
-        casa_end = self.trip.index("### Créditos e licenças das atrações", casa_start)
+        casa_end = self.trip.index("</section>", casa_start)
         panels["Casablanca"] = self.trip[casa_start:casa_end]
         for city, panel in panels.items():
             self.assertIn("#### Bairros e hospedagem", panel, city)
@@ -114,7 +114,7 @@ class VisitGroupTabsTests(unittest.TestCase):
             "Rabat": self.panel("rabat", "casablanca"),
         }
         casa_start = self.trip.index('data-tab-panel="casablanca"')
-        casa_end = self.trip.index("### Créditos e licenças das atrações", casa_start)
+        casa_end = self.trip.index("</section>", casa_start)
         panels["Casablanca"] = self.trip[casa_start:casa_end]
         expected = {
             "Marrakech": ("Palácio El Badi", "Túmulos Saadianos", "Madraça Ben Youssef", "Jardim Majorelle"),
@@ -137,8 +137,8 @@ class VisitGroupTabsTests(unittest.TestCase):
     def test_markdown_comparison_tables_are_responsive(self):
         tables = list(re.finditer(r"(?m)^\|.*\|\n\|[-:| ]+\|\n(?:^\|.*\|\n?)+", self.trip))
         # A matriz de comparação de modais acrescenta uma quarta tabela ao roteiro.
-        self.assertEqual(len(tables), 4)
-        self.assertIn("| Trecho | Modal-base / recomendação atual |", self.trip)
+        self.assertEqual(len(tables), 3)
+        self.assertIn("| Trecho | Modal-base | Alternativas | Síntese comparativa |", self.trip)
         for table in tables:
             before = self.trip[:table.start()].rstrip().splitlines()[-1]
             after = self.trip[table.end():].lstrip().splitlines()[0]
@@ -154,7 +154,8 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn('class="emergency-grid"', self.trip)
         self.assertIn("TAP via Lisboa", self.trip)
         self.assertIn("Iberia via Madri", self.trip)
-        self.assertIn("7–8 h", self.trip)
+        self.assertIn("Dia 4: 4–5 h até Midelt", self.trip)
+        self.assertIn("Dia 5: 3–4 h até Fez", self.trip)
         self.assertIn("16 noites no destino", self.trip)
 
     def test_daily_schedule_uses_structured_timeline_and_preserves_night_count(self):
@@ -189,10 +190,162 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn("porta a porta", day_trip_section)
         self.assertIn("Ver ficha detalhada no painel de Fez", day_trip_section)
 
-    def test_national_food_content_remains_transversal(self):
-        self.assertIn("### Gastronomia marroquina — referências transversais", self.trip)
+    def test_food_cards_follow_geographic_and_transversal_placement(self):
+        marrakech_start = self.trip.index('id="visit-groups-panel-marrakech"')
+        fes_start = self.trip.index('id="visit-groups-panel-fes"', marrakech_start)
+        marrakech_panel = self.trip[marrakech_start:fes_start]
+        self.assertIn('title="Tajine"', marrakech_panel)
+        self.assertIn("Restaurant Argana", marrakech_panel)
+        self.assertNotIn('title="Chá marroquino de hortelã"', marrakech_panel)
+
+        transversal_start = self.trip.index("### Experiência cultural transversal — chá marroquino")
+        transversal_end = self.trip.index("<!-- PUBLIC:END -->", transversal_start)
+        transversal_section = self.trip[transversal_start:transversal_end]
+        self.assertIn('title="Chá marroquino de hortelã"', transversal_section)
+        self.assertIn('heading_level="4"', transversal_section)
+        self.assertNotIn('title="Tajine"', transversal_section)
+
+    def test_volubilis_remains_optional_on_meknes_day_12(self):
+        self.assertIn('title: "Meknes (Volubilis opcional)"', self.trip)
+        self.assertIn('title="Sítio arqueológico de Volubilis"', self.trip)
+        self.assertIn('priority="complementary"', self.trip)
+        self.assertIn("Pode ser acrescentada ao bate-volta principal a Meknes no Dia 12", self.trip)
+        self.assertNotIn("Volubilis no Dia 11", self.trip)
+
+    def test_pilot_scope_preserves_route_nights_and_budget_suspension(self):
+        self.assertEqual(len(re.findall(r"(?m)^  - day: \d+$", self.trip)), 20)
+        self.assertIn("16 noites no destino", self.trip)
+        self.assertIn("18 dias-base", self.trip)
+        self.assertIn("dias 19–20 são margens opcionais", self.trip)
+        self.assertIn("Orçamento atual:** suspenso", self.trip)
+        self.assertNotIn("Orçamento-base pendente de revisão", self.trip)
+
+    def test_intercity_transport_gaps_are_explicitly_unresolved(self):
+        for route in ("Fez → Rabat", "Rabat → Casablanca", "Centro de Casablanca → CMN"):
+            self.assertIn(route, self.trip)
+        self.assertIn("porta a porta depende dos hotéis", self.trip)
+        self.assertIn("Sem endereço de hotel", self.trip)
+        self.assertIn("CTM exige tarifa/horário para a data", self.trip)
+        self.assertIn("falta cotação", self.trip)
+
+    def test_public_sections_do_not_contain_editorial_audit_notes(self):
+        public_sections = re.findall(r"<!-- PUBLIC:START -->([\s\S]*?)<!-- PUBLIC:END -->", self.trip)
+        self.assertTrue(public_sections)
+        for section in public_sections:
+            self.assertNotRegex(section, r"(?i)auditoria editorial|nota de implementação|migração editorial")
+
+
+    def test_every_experience_card_has_specific_attributed_image(self):
+        cards = re.findall(r"{% include trip/experience-card\.html([\s\S]*?)%}", self.trip)
+        self.assertEqual(len(cards), 17)
+        for card in cards:
+            self.assertRegex(card, r'\bimage="https://')
+            self.assertRegex(card, r'\bimage_alt="[^"]+')
+            caption_match = re.search(r'\bimage_caption=(\w+)', card)
+            self.assertIsNotNone(caption_match)
+            caption_name = caption_match.group(1)
+            caption_block = re.search(
+                rf"{{% capture {re.escape(caption_name)} %}}([\s\S]*?){{% endcapture %}}",
+                self.trip
+            )
+            self.assertIsNotNone(caption_block, caption_name)
+            caption = caption_block.group(1)
+            self.assertIn("Wikimedia Commons", caption, caption_name)
+            self.assertRegex(caption, r"CC BY(?:-SA)?|CC0|Public domain")
+            self.assertRegex(caption, r"""href=["']https://commons[.]wikimedia[.]org/wiki/File:""")
+
+
+    def test_every_experience_card_has_estimated_duration_and_required_sections(self):
+        cards = re.findall(r"{% include trip/experience-card\.html([\s\S]*?)%}", self.trip)
+        self.assertEqual(len(cards), 17)
+        for card in cards:
+            self.assertRegex(card, r'stat\d+_label="Duração estimada"')
+            self.assertRegex(card, r'stat\d+_value="[^"]+"')
+            for section in ("Acesso, ingressos e custo", "Conforto e cuidados", "Como encaixar no roteiro"):
+                self.assertIn(section, card)
+
+    def test_circuit_transport_durations_match_five_day_stages(self):
+        self.assertIn("Dia 4: 4–5 h até Midelt", self.trip)
+        self.assertIn("Dia 5: 3–4 h até Fez", self.trip)
+        self.assertNotIn("Dia 4, cerca de 7–8 h de estrada efetiva até Fez", self.trip)
+
+
+    def test_morocco_emergency_numbers_distinguish_mobile_and_landline(self):
+        self.assertIn("190 / 19", self.trip)
+        self.assertIn("150 / 15", self.trip)
+        self.assertIn("177", self.trip)
+        self.assertIn("+212 524 38 46 01", self.trip)
+        self.assertIn("+212 535 62 48 43", self.trip)
+        self.assertIn("+212 537 72 02 31", self.trip)
+        self.assertIn("+212 537 72 02 32", self.trip)
+        self.assertIn("+212 522 98 98 65", self.trip)
+        self.assertNotIn("+212 537 73 73 73", self.trip)
+        self.assertNotIn("<strong>141</strong>", self.trip)
+
+    def test_morocco_transport_references_are_dated_and_not_presented_as_quotes(self):
+        self.assertIn("2h59, aproximadamente horário", self.trip)
+        self.assertIn("cerca de 1h06, aproximadamente horário", self.trip)
+        self.assertIn("06h50–22h50", self.trip)
+        self.assertIn("60 MAD/80 MAD (2ª/1ª)", self.trip)
+        self.assertIn("desde 49 MAD antecipado", self.trip)
+
+    def test_current_morocco_safety_sources_are_recorded(self):
+        self.assertIn("12/12/2026", self.trip)
+        self.assertIn("18/11/2026", self.trip)
+        self.assertIn("https://www.gov.uk/foreign-travel-advice/morocco/getting-help", self.trip)
+        self.assertIn("https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-contacts-utiles", self.trip)
+
+
+    def test_six_transport_cards_have_comparable_decision_fields(self):
+        cards = re.findall(r'<div class="transport-card"[\\s\\S]*?</div>\\s*</div>', self.trip)
+        self.assertEqual(self.trip.count('class="transport-card"'), 6)
+        for title in (
+            "Marrakech — circulação urbana e chegada",
+            "Marrakech → Fez via Alto Atlas e Saara",
+            "Fez → Meknes → Fez (Volubilis opcional)",
+            "Fez — medina e deslocamentos entre bairros",
+            "Rabat — centro, medina e eixo Rabat–Salé",
+            "Casablanca — centro, Corniche e Mesquita Hassan II",
+        ):
+            self.assertIn(title, self.trip)
+        self.assertEqual(self.trip.count("<strong>Comparação prática:</strong>"), 6)
+        for term in ("bagagem", "preço a confirmar", "cotação", "porta a porta"):
+            self.assertIn(term, self.trip.lower())
+
+    def test_transport_matrix_covers_all_six_cards_and_intercity_legs(self):
+        start = self.trip.index("#### Comparação de modais por trecho")
+        end = self.trip.index("#### Voos internacionais", start)
+        matrix = self.trip[start:end]
+        for route in (
+            "Marrakech — urbano/aeroporto",
+            "Marrakech → Fez via Atlas–Saara",
+            "Fez → Meknes → Fez",
+            "Fez — urbano/medina",
+            "Fez → Rabat",
+            "Rabat — urbano/Rabat–Salé",
+            "Rabat → Casablanca",
+            "Casablanca — urbano",
+            "Centro de Casablanca → CMN",
+        ):
+            self.assertIn(route, matrix)
+        rows = re.findall(r"(?m)^\| (?!Trecho\s*\|)(?![-:| ]+$)[^\n]+", matrix)
+        self.assertGreaterEqual(len(rows), 9)
+
+    def test_transport_hierarchy_and_public_copy_have_no_internal_audit_heading(self):
+        self.assertNotIn("###### Casablanca", self.trip)
+        self.assertNotIn("##### Casablanca → aeroporto Mohammed V (CMN)", self.trip)
+        self.assertNotIn("##### 2. Fez → Rabat (trem ONCF)", self.trip)
+        self.assertNotIn("Auditoria editorial das imagens de pratos e estabelecimentos", self.trip)
+        self.assertNotIn("### Créditos e licenças das atrações", self.trip)
+
+    def test_food_sections_do_not_claim_unverified_local_offers(self):
         self.assertIn('title="Tajine"', self.trip)
-        self.assertIn('title="Chá marroquino de hortelã"', self.trip)
+        self.assertIn("O que procurar na medina", self.trip)
+        self.assertIn("Referências gastronômicas em Rabat", self.trip)
+        self.assertIn("Referências gastronômicas em Casablanca", self.trip)
+        self.assertIn("Não há restaurante adicional aprovado nesta pesquisa", self.trip)
+        self.assertIn("Chá marroquino de hortelã", self.trip)
+
 
 
 if __name__ == "__main__":
