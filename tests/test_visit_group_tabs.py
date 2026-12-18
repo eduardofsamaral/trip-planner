@@ -201,6 +201,7 @@ class VisitGroupTabsTests(unittest.TestCase):
         transversal_end = self.trip.index("<!-- PUBLIC:END -->", transversal_start)
         transversal_section = self.trip[transversal_start:transversal_end]
         self.assertIn('title="Chá marroquino de hortelã"', transversal_section)
+        self.assertIn('heading_level="4"', transversal_section)
         self.assertNotIn('title="Tajine"', transversal_section)
 
     def test_volubilis_remains_optional_on_meknes_day_12(self):
