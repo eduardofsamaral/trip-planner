@@ -45,9 +45,7 @@
       {%- assign section_icon = "link.svg" -%}
     {%- endif -%}
   {%- when "restaurant" -%}
-    {%- if section_title contains "funcionamento" and section_title contains "preço" and section_title contains "pagamento" -%}
-      {%- assign section_icon = "info.svg" -%}
-    {%- elsif section_title contains "pagamento" or section_title contains "cartão" or section_title contains "dinheiro" -%}
+    {%- if section_title contains "pagamento" or section_title contains "cartão" or section_title contains "dinheiro" -%}
       {%- assign section_icon = "credit-card.svg" -%}
     {%- elsif section_title contains "preço" or section_title contains "preços" or section_title contains "custo" or section_title contains "valor" -%}
       {%- assign section_icon = "price-tag.svg" -%}
