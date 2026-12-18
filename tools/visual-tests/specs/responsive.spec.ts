@@ -41,11 +41,35 @@ for (const target of pages) {
       for (const group of groups) {
         await page.getByRole('tab', { name: group.label }).click();
         await expect(page.locator('#visit-groups-panel-' + group.id)).toBeVisible();
-        const panelDimensions = await page.evaluate(() => ({
-          viewport: document.documentElement.clientWidth,
-          content: document.documentElement.scrollWidth,
-        }));
-        expect(panelDimensions.content, `horizontal overflow in ${group.id}`).toBeLessThanOrEqual(panelDimensions.viewport + 1);
+        const panelDimensions = await page.evaluate(() => {
+          const viewport = document.documentElement.clientWidth;
+          const offenders = [...document.querySelectorAll('body *')]
+            .map((element) => {
+              const rect = element.getBoundingClientRect();
+              const style = getComputedStyle(element);
+              return {
+                tag: element.tagName.toLowerCase(),
+                className: typeof element.className === 'string' ? element.className : '',
+                id: element.id,
+                left: Math.round(rect.left),
+                right: Math.round(rect.right),
+                width: Math.round(rect.width),
+                scrollWidth: element.scrollWidth,
+                clientWidth: element.clientWidth,
+                display: style.display,
+                minWidth: style.minWidth,
+                text: (element.textContent || '').trim().replace(/\\s+/g, ' ').slice(0, 100),
+              };
+            })
+            .filter((item) => item.right > viewport + 1 || item.left < -1)
+            .sort((left, right) => right.right - left.right)
+            .slice(0, 12);
+          return { viewport, content: document.documentElement.scrollWidth, offenders };
+        });
+        expect(
+          panelDimensions.content,
+          `horizontal overflow in ${group.id}: ${JSON.stringify(panelDimensions.offenders)}`,
+        ).toBeLessThanOrEqual(panelDimensions.viewport + 1);
         await page.screenshot({
           path: testInfo.outputPath(`morocco-${group.id}-${testInfo.project.name}.png`),
           fullPage: true,
