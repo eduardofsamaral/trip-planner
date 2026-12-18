@@ -2068,3 +2068,8 @@ img { border-radius: 12px; }
   .visit-card__disclosure { margin-right: var(--ds-semantic-space-md); margin-left: var(--ds-semantic-space-md); }
   .visit-card__stats { grid-template-columns: 1fr; }
 }
+
+
+/* Visible keyboard focus for horizontally scrollable table regions. */
+.ticket-reference__table-wrap:focus-visible,
+.table-scroll:focus-visible { outline: var(--ds-semantic-focus-width) solid var(--ds-semantic-color-accent-strong); outline-offset: var(--ds-semantic-focus-offset); }
