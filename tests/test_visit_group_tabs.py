@@ -136,12 +136,24 @@ class VisitGroupTabsTests(unittest.TestCase):
 
     def test_markdown_comparison_tables_are_responsive(self):
         tables = list(re.finditer(r"(?m)^\|.*\|\n\|[-:| ]+\|\n(?:^\|.*\|\n?)+", self.trip))
-        self.assertEqual(len(tables), 13)
+        self.assertEqual(len(tables), 3)
         for table in tables:
             before = self.trip[:table.start()].rstrip().splitlines()[-1]
             after = self.trip[table.end():].lstrip().splitlines()[0]
             self.assertEqual(before, '<div class="table-scroll" tabindex="0" markdown="1">')
             self.assertEqual(after, "</div>")
+
+    def test_morocco_visual_summaries_and_flight_comparison_are_present(self):
+        self.assertIn('class="flight-comparison"', self.trip)
+        self.assertIn('class="circuit-stages"', self.trip)
+        self.assertIn('class="trip-summary-grid trip-base-grid"', self.trip)
+        self.assertIn('class="trip-price-grid"', self.trip)
+        self.assertIn('class="trip-budget-panel"', self.trip)
+        self.assertIn('class="emergency-grid"', self.trip)
+        self.assertIn("TAP via Lisboa", self.trip)
+        self.assertIn("Iberia via Madri", self.trip)
+        self.assertIn("7–8 h", self.trip)
+        self.assertIn("15 noites no destino", self.trip)
 
     def test_daily_schedule_uses_structured_timeline_and_preserves_night_count(self):
         self.assertIn("{% include trip/daily-timeline.html days=page.days %}", self.trip)
