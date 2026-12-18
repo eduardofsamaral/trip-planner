@@ -1,0 +1,69 @@
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+TRIP = ROOT / "trips" / "marrocos.md"
+NAV = ROOT / "_includes" / "trip" / "visit-group-navigation.html"
+CHAPTER = ROOT / "_includes" / "trip" / "visit-group-chapter.html"
+HEADER = ROOT / "_includes" / "components" / "chapter-header.html"
+CITY_CHAPTER = ROOT / "_includes" / "trip" / "city-chapter.html"
+STYLES = ROOT / "assets" / "main.scss"
+
+
+class VisitGroupTabsTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.trip = TRIP.read_text(encoding="utf-8")
+        cls.nav = NAV.read_text(encoding="utf-8")
+        cls.chapter = CHAPTER.read_text(encoding="utf-8")
+        cls.header = HEADER.read_text(encoding="utf-8")
+        cls.city_chapter = CITY_CHAPTER.read_text(encoding="utf-8")
+        cls.styles = STYLES.read_text(encoding="utf-8")
+
+    def panel(self, key, next_key):
+        start = self.trip.index(f'data-tab-panel="{key}"')
+        end = self.trip.index(f'data-tab-panel="{next_key}"', start)
+        return self.trip[start:end]
+
+    def test_route_has_four_city_bases_and_one_itinerary_circuit_tab(self):
+        self.assertIn('data-tabs="visit-groups"', self.trip)
+        self.assertIn('items="marrakech:Marrakech|atlas-sahara:Atlas–Saara|fes:Fez|rabat:Rabat|casablanca:Casablanca"', self.trip)
+        self.assertEqual(self.trip.count('data-tab-panel="'), 5)
+        self.assertIn('type="circuit"', self.trip)
+        self.assertIn('badge="4 dias · 3 noites"', self.trip)
+
+    def test_every_tab_has_a_matching_panel_and_accessible_label(self):
+        for key in ("marrakech", "atlas-sahara", "fes", "rabat", "casablanca"):
+            self.assertIn(f'data-tab-panel="{key}"', self.trip)
+            self.assertIn(f'aria-labelledby="visit-groups-tab-{key}"', self.trip)
+        self.assertIn('id="visit-groups"', self.nav)
+        self.assertIn('label="Agrupamentos de visita"', self.nav)
+
+    def test_city_and_circuit_share_chapter_pattern_but_keep_contextual_data(self):
+        self.assertIn('variant="visit"', self.chapter)
+        self.assertIn('eyebrow=include.eyebrow', self.chapter)
+        self.assertIn('include.eyebrow | default: default_chapter_eyebrow', self.city_chapter)
+        self.assertIn('<h3 id="{{ include.id | default: \'visit\' | escape }}-title">', self.header)
+        self.assertIn(".trip-visit-chapter h3", self.styles)
+
+    def test_city_specific_content_stays_in_its_panel(self):
+        marrakech = self.panel("marrakech", "atlas-sahara")
+        fes = self.panel("fes", "rabat")
+        self.assertIn('title="Restaurant Argana"', marrakech)
+        self.assertIn("Meknes e Volubilis", fes)
+        self.assertIn("Bate-voltas e excursões", fes)
+
+    def test_circuit_has_its_own_content_and_no_city_base_fields(self):
+        circuit = self.panel("atlas-sahara", "fes")
+        self.assertIn("Etapas e experiências", circuit)
+        self.assertIn("Erg Chebbi", circuit)
+        self.assertNotIn("Bairros e hospedagem por cidade-base", circuit)
+
+    def test_national_food_content_remains_transversal(self):
+        self.assertIn("### Gastronomia marroquina — referências transversais", self.trip)
+        self.assertIn('title="Tajine"', self.trip)
+        self.assertIn('title="Chá marroquino de hortelã"', self.trip)
+
+
+if __name__ == "__main__":
+    unittest.main()
