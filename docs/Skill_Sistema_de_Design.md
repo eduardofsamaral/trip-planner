@@ -441,7 +441,9 @@ O contrato visual deve manter alinhamento central, espaçamento interno consiste
 
 ### Alert e InfoSection — contratos visuais consolidados
 
-**Histórico:** **2.0 — 18/12/2026:** restringe a API de InfoSection, explicita o slot HTML e centraliza a apresentação de título/conteúdo no componente.\n\n**Histórico:** **1.9 — 18/12/2026:** formaliza API, fallback, semântica e tokens próprios de severidade do componente Alert.
+**Histórico:** **2.0 — 18/12/2026:** restringe a API de InfoSection, explicita o slot HTML e centraliza a apresentação de título/conteúdo no componente.
+
+**Histórico:** **1.9 — 18/12/2026:** formaliza API, fallback, semântica e tokens próprios de severidade do componente Alert.
 
 **Histórico:** **1.8 — 18/12/2026:** define critérios semânticos para a seleção de `InfoSection` `default` e `highlight`.
 
