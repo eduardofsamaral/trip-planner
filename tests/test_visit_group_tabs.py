@@ -154,7 +154,8 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn('class="emergency-grid"', self.trip)
         self.assertIn("TAP via Lisboa", self.trip)
         self.assertIn("Iberia via Madri", self.trip)
-        self.assertIn("7–8 h", self.trip)
+        self.assertIn("Dia 4, cerca de 4–5 h até Midelt", self.trip)
+        self.assertIn("Dia 5, cerca de 3–4 h até Fez", self.trip)
         self.assertIn("16 noites no destino", self.trip)
 
     def test_daily_schedule_uses_structured_timeline_and_preserves_night_count(self):
