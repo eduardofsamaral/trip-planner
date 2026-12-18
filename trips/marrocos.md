@@ -411,6 +411,10 @@ O roteiro-base tem um bate-volta prioritário a Meknes, organizado a partir da h
 <p><strong>Modalidade preferida:</strong> trem ONCF para Meknes. Se decidir incluir Volubilis, contratar previamente motorista/transfer ou confirmar a ligação rural e o retorno.</p>
 <span class="trip-summary-card__meta">Recomendado · Ver ficha detalhada no painel de Fez</span></article></div>
 
+<section class="trip-city-section tabs__panel" id="visit-groups-panel-marrakech" data-tab-panel="marrakech" aria-labelledby="visit-groups-tab-marrakech" markdown="1">
+
+{% include trip/visit-group-chapter.html type="city" id="marrakech" eyebrow="Agrupamento 01 · Cidade-base" badge="3 noites" title="Marrakech" description="Base de entrada para explorar a medina, os palácios e os jardins antes da travessia do Alto Atlas e Saara." route="Marrakech · medina, palácios e jardins" %}
+
 #### Atrações e experiências
 
 - Medina, souks, Jemaa el-Fna e exterior da Koutoubia: conjunto de orientação urbana e caminhadas pela área central.
