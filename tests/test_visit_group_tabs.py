@@ -154,7 +154,7 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn("acrescentar uma noite em Casablanca", self.trip)
 
     def test_dashboard_sections_include_base_nights_and_iata_flights(self):
-        self.assertRegex(self.trip, r"(?m)^### Cidades-base e noites$")
+        self.assertRegex(self.trip, r"(?m)^#### Cidades-base e noites$")
         self.assertRegex(self.trip, r"(?m)^#### Voos internacionais, chegada e conexões$")
         flight_start = self.trip.index("#### Voos internacionais, chegada e conexões")
         next_section = self.trip.index("\n#### ", flight_start + 1)
