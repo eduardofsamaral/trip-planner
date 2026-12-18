@@ -83,7 +83,7 @@
             {% if experience_detail_title_normalized contains "encaixar no roteiro" or experience_detail_title_normalized contains "integração ao roteiro" or experience_detail_title_normalized contains "integrar ao roteiro" %}{% assign experience_detail_variant = "highlight" %}{% endif %}
             {% capture experience_section_content %}{{ include[content_key] | markdownify }}{% endcapture %}
             {% capture experience_detail_icon %}{% include trip/section-icon.html domain="experience" title=experience_detail_title %}{% endcapture %}
-            {% include trip/info-section.html modifier="experience-card__detail" title=experience_detail_title title_tag=detail_title_tag icon=experience_detail_icon variant=experience_detail_variant content=experience_section_content %}
+            {% include trip/info-section.html modifier="experience-card__detail" title=experience_detail_title title_tag=detail_title_tag icon_src=experience_detail_icon variant=experience_detail_variant content_html=experience_section_content %}
           {% endif %}
         {% endfor %}
       </div>
