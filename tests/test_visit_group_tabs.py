@@ -1,3 +1,4 @@
+import re
 import unittest
 from pathlib import Path
 
@@ -105,6 +106,33 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertNotIn("- **Marrakech:** tanjia marrakchia", self.trip)
         self.assertNotIn("- **Fez:** pastilla, bissara", self.trip)
         self.assertNotIn("</article>\n<!-- PUBLIC:END -->", self.trip)
+
+    def test_priority_attractions_use_contextual_cards_with_image_credits(self):
+        panels = {
+            "Marrakech": self.panel("marrakech", "atlas-sahara"),
+            "Fez": self.panel("fes", "rabat"),
+            "Rabat": self.panel("rabat", "casablanca"),
+        }
+        casa_start = self.trip.index('data-tab-panel="casablanca"')
+        casa_end = self.trip.index("### Créditos e licenças das atrações", casa_start)
+        panels["Casablanca"] = self.trip[casa_start:casa_end]
+        expected = {
+            "Marrakech": ("Palácio El Badi", "Túmulos Saadianos", "Madraça Ben Youssef", "Jardim Majorelle"),
+            "Fez": ("Museu Al Batha", "Madraça Bou Inania", "Curtumes Chouara"),
+            "Rabat": ("Torre Hassan", "Chellah"),
+            "Casablanca": ("Arquitetura Art Déco",),
+        }
+        for city, titles in expected.items():
+            for title in titles:
+                self.assertIn(title, panels[city], city)
+        cards = re.findall(r"{% include trip/experience-card\.html(.*?)%}", self.trip, re.S)
+        self.assertEqual(len(cards), 17)
+        for card in cards:
+            self.assertIn("image=", card)
+            self.assertIn("image_alt=", card)
+            self.assertIn("image_caption", card)
+        for credit in ("El_Badi_Palace.jpg", "La_Chouara_Tannery.jpg", "Hassan_Tower_Rabat.jpg", "Chellah,_Rabat.jpg", "Casablanca_Art_Deco"):
+            self.assertIn(credit, self.trip)
 
     def test_national_food_content_remains_transversal(self):
         self.assertIn("### Gastronomia marroquina — referências transversais", self.trip)
