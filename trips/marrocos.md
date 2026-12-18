@@ -266,17 +266,9 @@ Depois de Fez, a recomendação é seguir de trem para Rabat e, em seguida, para
 
 **Casablanca — inclusão funcional (1 noite).** A principal atração é a Mesquita Hassan II, além do centro com arquitetura Art Déco, Place Mohammed V, bairro Habous e Corniche. A cidade também é uma boa escolha para o voo de volta por CMN. Não precisa receber tantos dias quanto Marrakech ou Fez, a menos que haja interesse específico por arquitetura moderna, gastronomia ou vida urbana.
 
-#### Critérios de hospedagem por cidade-base
+#### Critérios gerais de hospedagem
 
 A seleção deve priorizar localização prática e segura, conforto funcional e privacidade para duas pessoas. **Exigir quarto privativo e banheiro privativo dentro da própria unidade**, sem dormitórios ou banheiros compartilhados. Não reduzir esses requisitos para caber na estimativa; se as opções adequadas custarem mais, revisar o orçamento.
-
-| Base | Áreas a priorizar na pesquisa | Critérios práticos de localização |
-|---|---|---|
-| Marrakech | Medina em área com acesso viável por portão/ponto de desembarque; alternativa fora da medina próxima a transporte e serviços | Confirmar ponto de encontro do transfer, distância real a pé com bagagem e se o riad oferece ajuda no trajeto por ruas sem acesso de carro. |
-| Fez | Medina com acesso razoável por portão e ponto de táxi; alternativa em área moderna com acesso fácil à estação e à medina | Verificar ladeiras, escadarias, distância do ponto de desembarque e disponibilidade de carregador/transfer confiável. |
-| Rabat | Região central próxima à estação efetivamente usada (Ville ou Agdal), com acesso prático aos pontos históricos | Comparar caminhada, tram/táxi, retorno à noite e conexão ferroviária para Casablanca. |
-| Casablanca | Área com acesso prático à estação/transfer do aeroporto e à Mesquita Hassan II | Priorizar logística do voo de saída e não apenas proximidade em linha reta; considerar trânsito e horário do trem ao aeroporto. |
-| Circuito Atlas–Saara | Hospedagens integrantes do pacote, avaliadas como parte do serviço contratado | Exigir nome/endereço de cada pernoite, configuração de quarto/tenda, banheiro privativo, água quente, roupa de cama, refeições, bagagem e plano de contingência. |
 
 **Checklist para cada opção antes de entrar na shortlist:**
 - Nome, endereço completo e bairro; tipo exato de unidade e confirmação escrita de quarto e banheiro privativos.
@@ -414,6 +406,19 @@ Foto: Manuel Heinemann, 13/03/2010, Wikimedia Commons, CC BY-SA 3.0 (também pub
   detail5_content="Meios de pagamento não identificados nas informações consultadas; confirmar diretamente com o estabelecimento."
   detail6_title="Fontes e canais"
   detail6_content="Menu oficial e informações do restaurante, consultados em 13/12/2026: <a href='https://www.restaurantargana.com/menu.html'>menu</a> · <a href='https://www.restaurantargana.com/'>site oficial</a>."
+%}
+
+#### Bairros e hospedagem
+
+{% include trip/region-card.html
+  heading_level="5"
+  name="Medina · acesso prático por portão"
+  role="primary"
+  icon="🕌"
+  access="Priorizar uma rua com desembarque viável em portão/ponto de encontro e percurso realista até o riad. A medina é a escolha de pesquisa para manter palácios, souks e Jemaa el-Fna caminháveis."
+  tradeoff="Carros não chegam a muitas ruas internas. Confirmar distância a pé com malas, escadarias, piso, iluminação no retorno e se a hospedagem oferece encontro/ajuda com bagagem."
+  convenience="Verificar restaurantes, mercados, farmácias e serviços no raio caminhável do endereço exato; não presumir que toda a medina tenha a mesma conveniência."
+  details="Alternativa de pesquisa: Guéliz/Ville Nouvelle, desde que a propriedade tenha acesso simples a táxis, ônibus e serviços cotidianos. Comparar o tempo e custo de deslocamento diário até a medina. Esta é uma orientação territorial, não uma propriedade selecionada."
 %}
 
 #### Transporte local
@@ -799,6 +804,19 @@ Bate-volta cultural prioritário desde Fez, combinando a cidade imperial de Mekn
 
 Pastilla, bissara, harira, cuscuz e doces de amêndoa são referências para procurar na medina. Não há restaurante adicional aprovado nesta pesquisa; confirmar ingredientes, preço, horário e meios de pagamento diretamente com cada estabelecimento. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
 
+#### Bairros e hospedagem
+
+{% include trip/region-card.html
+  heading_level="5"
+  name="Fez el-Bali · proximidade de portão e táxi"
+  role="primary"
+  icon="🏛️"
+  access="Priorizar área da medina com acesso razoável por portão e ponto de táxi, para reduzir o percurso com bagagem e facilitar o retorno depois das visitas."
+  tradeoff="Verificar ladeiras, escadarias, piso irregular e distância real do ponto de desembarque. Confirmar carregador ou transfer confiável se o riad ficar em rua interna."
+  convenience="Avaliar restaurantes, mercados, farmácias e serviços no entorno imediato, além do caminho entre a hospedagem e os principais setores da medina."
+  details="Alternativa de pesquisa: Ville Nouvelle, em área moderna próxima à estação e com acesso simples à medina. Comparar o custo e o tempo de táxi em cada dia. Não há propriedade individual validada nesta etapa."
+%}
+
 #### Transporte local
 
 <div class="transport-card" markdown="1">
@@ -891,6 +909,19 @@ Funcionamento publicado: 09h–20h. Reconfirmar antes da visita.
 #### Gastronomia local
 
 Tajine de peixe e saladas marroquinas são opções para procurar. R’fissa aparece em referências da culinária nacional e é frequentemente associada a Casablanca; não foi confirmada como especialidade exclusiva de Rabat. Confirmar menu, ingredientes e preço no estabelecimento. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
+
+#### Bairros e hospedagem
+
+{% include trip/region-card.html
+  heading_level="5"
+  name="Centro de Rabat · estação e patrimônio"
+  role="primary"
+  icon="🏰"
+  access="Priorizar região central próxima à estação ONCF efetivamente usada (Rabat Ville ou Rabat Agdal), com ligação prática à Kasbah dos Oudaias, Torre Hassan, Mausoléu e Chellah."
+  tradeoff="A escolha entre Ville e Agdal depende da estação indicada no bilhete e do endereço exato do hotel. Comparar caminhada, tram/táxi, retorno à noite e conexão ferroviária para Casablanca."
+  convenience="Verificar restaurantes, comércio, farmácias e serviços cotidianos a pé, além do acesso às paradas de tram e táxi."
+  details="A região é um critério de pesquisa, não uma recomendação de propriedade. Confirmar micro-localização e percurso porta a porta antes de incluir qualquer hotel na shortlist."
+%}
 
 #### Transporte local
 
@@ -988,6 +1019,19 @@ Visita no Dia 15, durante a única noite em Casablanca, condicionada ao horário
 #### Gastronomia local
 
 Peixes e frutos do mar, r’fissa, tajines e pastelaria marroquina são referências para explorar em Casablanca. A oferta real depende do menu de cada estabelecimento; confirmar ingredientes, alergênicos e preço antes de pedir. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
+
+#### Bairros e hospedagem
+
+{% include trip/region-card.html
+  heading_level="5"
+  name="Área central · Casa Voyageurs e Mesquita Hassan II"
+  role="primary"
+  icon="🕌"
+  access="Pesquisar área com acesso prático à estação/transfer do aeroporto e à Mesquita Hassan II. Não escolher apenas pela proximidade em linha reta: comparar tempo porta a porta e trânsito."
+  tradeoff="A proximidade da estação e da mesquita pode apontar para setores diferentes. Definir prioridade conforme o horário do voo de retorno e a sessão de visita guiada; confirmar o tempo até CMN."
+  convenience="Verificar restaurantes, comércio, farmácias e ligação à rede de tramway/busway no endereço exato."
+  details="Uma noite é a referência atual. Considerar duas somente se o horário do voo ou a operação do transporte exigir margem adicional. Nenhuma propriedade está selecionada ou reservada."
+%}
 
 #### Transporte local
 
