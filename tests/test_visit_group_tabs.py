@@ -31,7 +31,7 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn('items="marrakech:Marrakech|atlas-sahara:Atlas–Saara|fes:Fez|rabat:Rabat|casablanca:Casablanca"', self.trip)
         self.assertEqual(self.trip.count('data-tab-panel="'), 5)
         self.assertIn('type="circuit"', self.trip)
-        self.assertIn('badge="4 dias · 3 noites"', self.trip)
+        self.assertIn('badge="5 dias · 4 noites"', self.trip)
 
     def test_every_tab_has_a_matching_panel_and_accessible_label(self):
         for key in ("marrakech", "atlas-sahara", "fes", "rabat", "casablanca"):
@@ -136,18 +136,30 @@ class VisitGroupTabsTests(unittest.TestCase):
 
     def test_markdown_comparison_tables_are_responsive(self):
         tables = list(re.finditer(r"(?m)^\|.*\|\n\|[-:| ]+\|\n(?:^\|.*\|\n?)+", self.trip))
-        self.assertEqual(len(tables), 13)
+        self.assertEqual(len(tables), 3)
         for table in tables:
             before = self.trip[:table.start()].rstrip().splitlines()[-1]
             after = self.trip[table.end():].lstrip().splitlines()[0]
             self.assertEqual(before, '<div class="table-scroll" tabindex="0" markdown="1">')
             self.assertEqual(after, "</div>")
 
+    def test_morocco_visual_summaries_and_flight_comparison_are_present(self):
+        self.assertIn('class="flight-comparison"', self.trip)
+        self.assertIn('class="circuit-stages"', self.trip)
+        self.assertIn('class="trip-summary-grid trip-base-grid"', self.trip)
+        self.assertIn('class="trip-price-grid"', self.trip)
+        self.assertIn('class="trip-budget-panel"', self.trip)
+        self.assertIn('class="emergency-grid"', self.trip)
+        self.assertIn("TAP via Lisboa", self.trip)
+        self.assertIn("Iberia via Madri", self.trip)
+        self.assertIn("7–8 h", self.trip)
+        self.assertIn("16 noites no destino", self.trip)
+
     def test_daily_schedule_uses_structured_timeline_and_preserves_night_count(self):
         self.assertIn("{% include trip/daily-timeline.html days=page.days %}", self.trip)
         self.assertNotIn("| Dia | Base | Plano |", self.trip)
-        self.assertEqual(len(re.findall(r"(?m)^  - day: \d+$", self.trip)), 19)
-        for base, night in (("Marrakech", "3/3"), ("Circuito Atlas–Saara", "3/3"), ("Fez", "4/4"), ("Rabat", "3/3"), ("Casablanca", "2/2")):
+        self.assertEqual(len(re.findall(r"(?m)^  - day: \d+$", self.trip)), 20)
+        for base, night in (("Marrakech", "3/3"), ("Circuito Atlas–Saara", "4/4"), ("Fez", "4/4"), ("Rabat", "3/3"), ("Casablanca", "2/2")):
             self.assertIn(f'overnight: "{base}"', self.trip)
             self.assertIn(f'night: "{night}"', self.trip)
         self.assertIn("Chellah e tempo livre em Rabat", self.trip)
@@ -170,7 +182,8 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertTrue(self.trip[next_heading:].startswith("#### Bate-voltas por cidade-base"))
         day_trip_section = self.trip[next_heading:self.trip.index("#### Critérios gerais de hospedagem", next_heading)]
         self.assertIn("Meknes + Volubilis", day_trip_section)
-        self.assertIn("1h30–2h porta a porta", day_trip_section)
+        self.assertIn("1h30–2h", day_trip_section)
+        self.assertIn("porta a porta", day_trip_section)
         self.assertIn("Ver ficha detalhada no painel de Fez", day_trip_section)
 
     def test_national_food_content_remains_transversal(self):
