@@ -263,13 +263,13 @@ days:
   - day: 12
     base: "Fez"
     kind: "Bate-volta de dia inteiro"
-    title: "Meknes e Volubilis"
-    summary: "Bate-volta cultural prioritário, combinando a cidade imperial e o sítio arqueológico romano. Escolher entre motorista privado e trem ONCF com transferência rural previamente confirmada."
+    title: "Meknes (Volubilis opcional)"
+    summary: "Bate-volta prioritário a Meknes, com visita à cidade imperial. Volubilis pode ser acrescentada como extensão opcional se houver interesse e transporte rural previamente confirmado."
     transport: "Motorista privado ou trem + táxi/transfer"
     transport_icon: "🚐"
     overnight: "Fez"
     night: "4/4"
-    note: "Não marcar trem intermunicipal ou voo no mesmo dia. Meknes + Volubilis permanecem no roteiro principal; se a ligação rural por transporte público não puder ser garantida, contratar motorista/transfer com espera e retorno previamente acordados."
+    note: "Não marcar trem intermunicipal ou voo no mesmo dia. Meknes é a visita principal; Volubilis é opcional e só deve ser incluída se houver tempo, interesse e transporte rural com retorno previamente acordado."
   - day: 13
     base: "Rabat"
     kind: "Mudança de cidade-base"
@@ -367,7 +367,7 @@ A viagem combina cidades imperiais, arquitetura, medinas e uma travessia terrest
 
 - **Marrakech:** medina, palácios, jardins e ponto de partida do circuito.
 - **Atlas e Saara:** excursão compartilhada proposta de 5 dias/4 noites até Fez, com duas noites em Merzouga e uma em Midelt. Categoria superior e banheiro privativo são requisitos a cotar, não inclusões confirmadas.
-- **Fez:** medina histórica, artesanato e bate-volta principal confirmado a Meknes + Volubilis, em dia integral e com retorno à mesma hospedagem.
+- **Fez:** medina histórica, artesanato e bate-volta principal a Meknes; Volubilis permanece como extensão opcional, conforme interesse e logística.
 - **Rabat:** capital, patrimônio e visita a Chellah.
 - **Casablanca:** Mesquita Hassan II e saída internacional.
 
@@ -438,12 +438,12 @@ Depois de Fez, a recomendação é seguir de trem para Rabat e, em seguida, para
 
 #### Bate-voltas por cidade-base
 
-O roteiro-base tem um bate-volta prioritário, organizado a partir da hospedagem em Fez:
+O roteiro-base tem um bate-volta prioritário a Meknes, organizado a partir da hospedagem em Fez. Volubilis pode ser acrescentada opcionalmente, desde que a logística permita retorno confortável:
 
 <div class="trip-summary-grid trip-excursion-grid"><article class="trip-summary-card">
-<span class="trip-summary-card__meta">FEZ · DIA INTEIRO</span><h5>Meknes + Volubilis</h5><p>Cidade imperial, Bab Mansour e sítio arqueológico romano.</p>
+<span class="trip-summary-card__meta">FEZ · DIA INTEIRO</span><h5>Meknes</h5><p>Cidade imperial e Bab Mansour. Volubilis é uma extensão opcional, não necessária para cumprir o bate-volta.</p>
 <div class="trip-excursion-facts"><span><strong>35–45 min</strong> Fez–Meknes de trem</span><span><strong>1h30–2h</strong> até Volubilis, porta a porta</span></div>
-<p><strong>Modalidade preferida:</strong> motorista privado para simplificar a ligação rural. Alternativa: trem ONCF + táxi/transfer, somente com horários e retorno confirmados.</p>
+<p><strong>Modalidade preferida:</strong> trem ONCF para Meknes. Se decidir incluir Volubilis, contratar previamente motorista/transfer ou confirmar a ligação rural e o retorno.</p>
 <span class="trip-summary-card__meta">Recomendado · Ver ficha detalhada no painel de Fez</span></article></div>
 
 **Total de referência:** 12 noites em cidades-base + 4 noites itinerantes no circuito do Atlas/Saara = 16 noites no destino. O calendário atual soma 18 dias com os voos; até dois dias adicionais permanecem como contingência opcional, a validar quando houver bilhetes.
@@ -1117,32 +1117,32 @@ Funcionamento publicado: 09h–17h. Reconfirmar antes da visita.
 
 {% capture meknes_volubilis_transport %}
 <div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚆</span><div><h5>Fez → Meknes → Volubilis → Fez</h5><span class="transport-card__subtitle">Comparação de transporte · bate-volta de dia inteiro</span></div></div>
-  <div class="transport-options" aria-label="Alternativas de transporte para Meknes e Volubilis">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚆</span><div><h5>Fez → Meknes → Fez (Volubilis opcional)</h5><span class="transport-card__subtitle">Comparação de transporte · bate-volta de dia inteiro</span></div></div>
+  <div class="transport-options" aria-label="Alternativas de transporte para Meknes e extensão opcional a Volubilis">
     <article class="transport-option transport-option--preferred">
       <div class="transport-option__top"><strong>Motorista privado com espera</strong><span class="transport-option__tag">Mais simples porta a porta</span></div>
       <div class="transport-option__duration">Dia contratado, com roteiro e retorno definidos</div>
-      <p>Facilita combinar Meknes e o sítio rural de Volubilis no mesmo dia, controlar o tempo de visita e retornar à hospedagem em Fez. Solicitar preço total com veículo, combustível, estacionamento, espera e eventuais serviços discriminados.</p>
+      <p>Permite acrescentar Volubilis ao dia de Meknes, se desejado, controlando o tempo de visita e o retorno à hospedagem em Fez. Solicitar preço total com veículo, combustível, estacionamento, espera e eventuais serviços discriminados.</p>
     </article>
     <article class="transport-option">
       <div class="transport-option__top"><strong>Trem ONCF + táxi/transfer local</strong><span class="transport-option__tag">Alternativa independente</span></div>
       <div class="transport-option__duration">Fez–Meknes: cerca de 35–45 min entre estações; até Volubilis: estimativa de 1h30–2h porta a porta</div>
-      <p>O trem atende o trecho entre as cidades, mas não chega ao sítio arqueológico. É necessário organizar previamente a ligação Meknes–Volubilis, a espera e o retorno à estação; confirmar a grade da ONCF e o último serviço compatível.</p>
+      <p>O trem atende Fez–Meknes, mas não chega a Volubilis. Para incluir o sítio arqueológico, organizar previamente a ligação rural, a espera e o retorno à estação; confirmar a grade da ONCF e o último serviço compatível.</p>
     </article>
     <article class="transport-option">
       <div class="transport-option__top"><strong>Excursão compartilhada organizada</strong><span class="transport-option__tag">Disponibilidade a confirmar</span></div>
       <p>Pode simplificar a logística, mas não há operador nem saída confirmados neste roteiro. Verificar tamanho do grupo, pickup, ordem das visitas, tempo em cada local, ingressos, guia, preço total e cancelamento.</p>
     </article>
   </div>
-  <p class="transport-card__note"><strong>Antes de sair:</strong> confirmar horários e estação do trem, ponto de encontro, preço e espera do transporte rural, horário de retorno e condições de pagamento. Meknes + Volubilis permanecem no roteiro principal; se a combinação trem + transporte rural não for confiável, contratar motorista/transfer para o dia inteiro, com espera e retorno acordados.</p>
+  <p class="transport-card__note"><strong>Antes de sair:</strong> confirmar horários e estação do trem e o retorno a Fez. Volubilis é opcional: só incluir após confirmar transporte rural, preço, tempo de visita e retorno, sem comprometer a visita a Meknes.</p>
   <p class="transport-card__sources"><strong>Fontes:</strong> <a href="https://www.oncf-voyages.ma/" target="_blank" rel="noopener noreferrer">ONCF — horários e bilhetes</a>; <a href="https://visit-meknes.com/en/" target="_blank" rel="noopener noreferrer">Visit Meknes</a>. Horários e conexões devem ser reconfirmados para a data escolhida.</p>
 </div>
 {% endcapture %}
 {% capture meknes_volubilis_summary %}
-Bate-volta cultural prioritário desde Fez, combinando a cidade imperial de Meknes com o sítio arqueológico romano de Volubilis. O trecho ferroviário chega a Meknes; a ligação rural até Volubilis exige táxi, transfer ou motorista contratado.
+Bate-volta prioritário desde Fez para conhecer a cidade imperial de Meknes. Volubilis é uma extensão opcional; o trecho ferroviário chega a Meknes, enquanto a ligação rural até o sítio exige táxi, transfer ou motorista contratado.
 {% endcapture %}
 {% capture meknes_volubilis_details %}
-<p><strong>Sequência:</strong> sair cedo de Fez, visitar Meknes (Bab Mansour, Place el-Hedim e centro histórico), seguir por transporte rodoviário até Volubilis e retornar a Fez. Reservar o dia inteiro; o tempo de visita em cada local e a duração da espera dependem do serviço contratado.</p>
+<p><strong>Sequência principal:</strong> sair de Fez, visitar Meknes (Bab Mansour, Place el-Hedim e centro histórico) e retornar à base. <strong>Extensão opcional:</strong> seguir até Volubilis somente se houver interesse e transporte rodoviário previamente confirmado, com tempo suficiente para retornar a Fez sem pressa.</p>
 <p><strong>Estimativa porta a porta:</strong> Fez–Meknes por trem leva cerca de 35–45 minutos entre estações. Com acesso urbano e transferência Meknes–Volubilis, estimar 1h30–2h por sentido até o sítio, sujeito a conexões e trânsito.</p>
 <p><strong>Ingressos:</strong> Meknes e Volubilis têm bilheterias e tarifas próprias; consultar os valores e horários nas fichas das atrações e reconfirmar nos canais oficiais antes da visita. Não presumir que um ingresso cubra os dois locais.</p>
 <p><strong>Conforto e calendário:</strong> Volubilis é um sítio amplo ao ar livre, com exposição ao sol e terreno irregular. Levar água, proteção solar e calçado firme. Não combinar o bate-volta com trem intermunicipal ou voo no mesmo dia.</p>
@@ -2195,7 +2195,7 @@ As referências de passagens (KAYAK/Trip.com), excursão, ingressos e câmbio fo
 #### Extensões, alternativas e escolhas
 1. **Essaouira (2 noites):** extensão costeira agradável, mas exige retornar a Marrakech antes de seguir para o circuito do deserto, ou reorganizar a ordem. Acrescenta aproximadamente 2–3 dias contando deslocamentos; incluir se o total permanecer confortável.
 2. **Chefchaouen (2 noites):** extensão ao norte, possível a partir de Fez, mas acrescenta estrada e deslocamento; priorizar apenas se a cidade azul for um interesse forte.
-3. **Meknes e Volubilis:** melhor como bate-volta de Fez, evitando trocar de hotel.
+3. **Meknes:** bate-volta principal desde Fez, evitando trocar de hotel. **Volubilis** permanece opcional e depende de interesse e logística rural.
 4. **Rabat e Casablanca:** agora fazem parte do roteiro principal: 3 noites em Rabat e 2 em Casablanca, com deslocamento ferroviário entre Fez, Rabat e Casablanca. A distribuição prioriza Chellah em dia integral e mantém margem antes do voo internacional.
 5. **Ouarzazate:** incluir como parada no percurso do deserto, não como bate-volta independente desde Marrakech.
 
@@ -2213,7 +2213,7 @@ As referências de passagens (KAYAK/Trip.com), excursão, ingressos e câmbio fo
 
 ### Histórico de alterações
 
-**18/12/2026 — decisão confirmada:** Meknes + Volubilis aprovados como bate-volta de dia inteiro no roteiro principal, a partir de Fez, sem pernoite adicional. Mantidas as quatro noites em Fez e o calendário-base de 18 dias. A logística preferencial continua em avaliação; se trem + ligação rural não oferecerem retorno confiável, contratar motorista/transfer para manter ambas as visitas no mesmo dia.
+**18/12/2026 — decisão revisada:** Meknes permanece como bate-volta de dia inteiro no roteiro principal, a partir de Fez. Volubilis passa a ser extensão opcional, condicionada ao interesse e à confirmação de transporte rural e retorno. Mantidas as quatro noites em Fez e o calendário-base de 18 dias.
 
 **18/12/2026 — auditoria semântica e migração editorial (em revisão):** transformadas em callouts as referências gastronômicas locais de Fez, Rabat e Casablanca, sem antecipar a decisão sobre a organização transversal ou por cidade (issue #296). Mantidas as fichas existentes de pratos e do Restaurant Argana. Reconciliada a duração com a linha do tempo: 18 dias no calendário-base, com dias 19–20 como contingências opcionais; 16 noites no destino permanecem inalteradas. A estrutura de transporte local já existente foi preservada.
 
