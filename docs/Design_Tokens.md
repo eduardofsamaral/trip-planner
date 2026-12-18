@@ -279,3 +279,13 @@ O status operacional do catálogo continua distinto de Chip e de prioridade edit
 ### 10.1 Contrato visual compartilhado de Chip — 18/12/2026
 
 Os chips de metadados de FoodCard, RestaurantCard e StayCard usam a mesma apresentação visual do chip de prato: cápsula, superfície de card, borda sutil, padding 2xs/sm, tipografia xs, ícone de 16 px à esquerda e espaçamento xs entre chips. O contrato fica em `.atlas-chip` e consome tokens semânticos. Os domínios preservam apenas conteúdo, quantidade, ordem, notas e composição; não devem sobrescrever tipografia, geometria, cores, ícones ou espaçamento interno dos chips. A diferença de rótulos continua semântica: o nome do fato permanece acessível por `aria-label` e `title`.
+
+### Alert — contrato visual compartilhado
+
+- A apresentação compartilhada usa `.atlas-alert`, implementada em `_includes/components/alert.html`.
+- O domínio fornece severidade (`neutral`, `warning` ou `critical`), título e conteúdo; o componente visual não interpreta risco, elegibilidade ou decisão.
+- Neutro usa superfície e borda neutras; warning e critical usam a superfície semântica warning. Critical recebe ênfase lateral mais forte e semântica de anúncio assertivo.
+- O título é textual e explícito. O conteúdo permanece integralmente visível, fora de disclosures.
+- Consumidores podem acrescentar classe de composição, mas não sobrescrever cores, tipografia, borda ou geometria do contrato compartilhado.
+- Não depender apenas de cor para comunicar severidade. O título e o texto devem explicar a condição.
+
