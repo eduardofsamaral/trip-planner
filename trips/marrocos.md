@@ -1881,18 +1881,18 @@ A comparação abaixo aplica a regra obrigatória da Skill: cada trecho relevant
 
 <div class="table-scroll" tabindex="0" markdown="1">
 
-| Trecho | Modal-base / recomendação atual | Alternativas relevantes | Comparação de duração, custo, conforto, bagagem e confiabilidade |
+| Trecho | Modal-base | Alternativas | Síntese comparativa |
 |---|---|---|---|
-| Recife (REC) → Marrakech (RAK) | Avião, necessário para o trecho intercontinental | TAP via Lisboa; Iberia via Madri | 9h05 e 10h10 são apenas soma dos voos, não porta a porta. Comparar bilhete multi-city, espera, proteção da conexão, franquia de bagagem e tarifa total quando houver datas. |
-| Marrakech — aeroporto e circulação urbana | Caminhada nos setores centrais; ônibus urbano para deslocamentos servidos | Táxi oficial/transfer do riad | Ônibus urbano: 4 MAD; linha 19 aeroporto–centro: 30 MAD, a cada 20 min, 06h–21h30. Táxi aeroporto–centro: 70 MAD de dia/100 MAD à noite. Ônibus é barato, mas exige caminhada final e não resolve malas até riad na medina; táxi/transfer é mais confortável e direto. Sem endereço de hospedagem, não há porta a porta calculável. |
-| Marrakech → Fez via Atlas–Saara | Excursão compartilhada com motorista, 5 dias/4 noites | Veículo privado; carro alugado; ônibus/táxis por trechos | Compartilhado é a premissa de menor custo relativo, mas sem proposta/operador confirmado. Privado oferece maior espaço, flexibilidade e pausas, com tarifa superior a cotar. Exigir lotação, assentos, ar-condicionado, limite de malas, quatro pernoites, refeições, banheiro privativo e cancelamento. Carro próprio transfere fadiga e risco rodoviário ao viajante; transporte público não valida as paradas e noites. |
-| Fez → Meknes → Fez (Volubilis opcional) | Trem ONCF + táxi/transfer local | Ônibus CTM; motorista privado; excursão compartilhada | Trem: cerca de 38 min, 22–45 MAD e partidas aproximadamente horárias. CTM: cerca de 1h25, a cada 4 h, 40–60 MAD; bagagem de porão paga, até duas malas de 20 kg conforme regras CTM. Motorista privado é mais confortável e permite Volubilis sem trocar de modal, mas falta cotação. Porta a porta inclui acesso às estações e transporte rural até Volubilis; reconfirmar último retorno. |
-| Fez — medina e deslocamentos entre bairros | Caminhada na medina; petit taxi entre setores | Ônibus urbano | Caminhada é gratuita, mas exige esforço e não comporta malas; táxi é mais prático entre portões, Ville Nouvelle e estação, com preço a confirmar; ônibus pode reduzir custo, mas linha, frequência e tarifa precisam ser verificadas para o endereço e horário. Não há comparação porta a porta sem hospedagem definida. |
-| Fez → Rabat | Trem ONCF direto | Ônibus CTM; carro/táxi privado | Trem: cerca de 2h59 entre estações e partidas aproximadamente horárias; referência ONCF 125 MAD normal / desde 49 MAD promocional antecipada. Ônibus CTM tem bagagem paga e até duas malas de 20 kg, mas tarifa/horário devem ser cotados para a data. Trem tende a oferecer melhor conforto e previsibilidade; porta a porta depende das estações e hotéis. |
-| Rabat — centro, medina e Rabat–Salé | Tramway | Caminhada; petit taxi | Tramway: 7 MAD, transferência entre linhas por uma hora; bilhete validado a cada embarque. Pequenas malas permitidas fora dos picos, bagagem volumosa proibida. Caminhada é gratuita para setores próximos; táxi atende Chellah e bagagem, com tarifa a confirmar. |
-| Rabat → Casablanca | Trem ONCF direto | Ônibus CTM; carro/táxi privado | Trem: cerca de 1h06 entre Rabat Ville e Casablanca, serviço aproximadamente horário; tarifa a confirmar na ONCF. CTM: consulta pontual mostrou 1h–1h20 e desde 35 MAD, sujeito à saída/terminal; bagagem de porão cobrada à parte. Ônibus pode custar menos, trem tende a ter frequência e conforto mais previsíveis. Porta a porta depende dos hotéis e da estação de chegada. |
-| Casablanca — centro, Corniche e Mesquita Hassan II | Casatramway/Casabusway | Caminhada; petit taxi | Bilhete avulso: 8 MAD (1 viagem) ou 14 MAD (2); cartão recarregável: 6 MAD/viagem + 15 MAD pelo cartão. Rede integrada de quatro linhas de tram e duas de busway; busway a cada 5min30 no pico. Caminhada funciona por setores; táxi é mais direto para Corniche/mesquita e bagagem, sujeito ao trânsito. Confirmar acesso e espaço para malas na linha escolhida. |
-| Centro de Casablanca → aeroporto CMN | Trem ONCF desde Casa Voyageurs | Táxi/transfer | Referência oficial: cerca de 30 min entre Casa Voyageurs e CMN; serviço publicado 06h50–22h50; 60 MAD em 2ª classe/80 MAD em 1ª. Táxi/transfer é porta a porta, mas depende do trânsito e cotação. Trem é previsível, mas exige acesso a Casa Voyageurs, espera e margem para voo; reconfirmar primeira partida útil. |
+| REC → RAK | Avião | TAP via Lisboa; Iberia via Madri | 9h05/10h10 de voo somado, sem escala. Comparar bilhete único, espera, bagagem e preço multi-city quando houver datas. |
+| Marrakech — urbano/aeroporto | Caminhada e ônibus | Táxi oficial/transfer | Ônibus urbano 4 MAD; linha 19 aeroporto–centro 30 MAD, a cada 20 min (06h–21h30). Táxi aeroporto–centro 70/100 MAD dia/noite; melhor com malas, sujeito a trânsito. |
+| Marrakech → Fez via Atlas–Saara | Excursão compartilhada 5d/4n | Veículo privado; carro alugado; ônibus/táxis por trechos | Compartilhado é a premissa econômica, mas sem operador/cotação. Privado oferece espaço e pausas, por preço maior. Exigir lotação, ar-condicionado, franquia de malas, inclusões, quatro noites e cancelamento. Transporte público não cobre a sequência. |
+| Fez → Meknes → Fez (Volubilis opcional) | Trem ONCF + táxi local | CTM; motorista privado; excursão | Trem: 38 min, 22–45 MAD, aproximadamente horário. CTM: 1h25, a cada 4 h, 40–60 MAD; bagagem paga. Privado facilita Volubilis, mas falta cotação. Somar acesso às estações e transporte rural. |
+| Fez — urbano/medina | Caminhada e petit taxi | Ônibus urbano | Caminhada gratuita, mas exige esforço e não serve para malas; táxi facilita ligação entre portões e bairros. Ônibus pode ser econômico, mas linha/frequência/tarifa dependem do trajeto. |
+| Fez → Rabat | Trem ONCF direto | CTM; carro/táxi | Trem: cerca de 2h59, aproximadamente horário; referência ONCF 125 MAD normal / desde 49 MAD antecipado. CTM exige tarifa/horário para a data e cobra bagagem. Porta a porta depende dos hotéis e estações. |
+| Rabat — urbano/Rabat–Salé | Tramway | Caminhada; petit taxi | 7 MAD, transferência entre linhas por uma hora. Pequena mala permitida fora dos picos; bagagem volumosa proibida. Táxi complementa Chellah e bagagem. |
+| Rabat → Casablanca | Trem ONCF direto | CTM; carro/táxi | Trem: cerca de 1h06, aproximadamente horário. CTM: referência pontual de 1h–1h20, desde 35 MAD; bagagem paga. Confirmar estação, tarifa e horários; porta a porta depende dos hotéis. |
+| Casablanca — urbano | Casatramway/Casabusway | Caminhada; petit taxi | Bilhete avulso 8 MAD; cartão recarregável 6 MAD/viagem + 15 MAD pelo cartão. Rede integrada; busway a cada 5min30 no pico. Táxi é mais direto para Corniche/mesquita e malas. |
+| Centro de Casablanca → CMN | Trem ONCF desde Casa Voyageurs | Táxi/transfer | Trem: cerca de 30 min, 06h50–22h50, 60 MAD/80 MAD (2ª/1ª). Táxi é porta a porta, mas sujeito a trânsito. Trem exige acesso à estação, espera e margem para voo. |
 
 </div>
 
@@ -1926,7 +1926,7 @@ A rota mais coerente com o roteiro é um bilhete **multi-city**: ida REC → RAK
 - Trem frequente e direto; reservar aproximadamente **1 h–1h30**, dependendo do serviço e da estação de chegada.
 - Para hospedagem e visita à Mesquita Hassan II, escolher hotel considerando o deslocamento até a estação e a região da mesquita. Táxi autorizado ou tram/ônibus podem completar o percurso.
 
-###### Casablanca → aeroporto Mohammed V (CMN)
+##### Casablanca → aeroporto Mohammed V (CMN)
 - A ligação ferroviária desde Casa Voyageurs até o aeroporto é a opção mais previsível quando coincide com o horário do voo; planejar cerca de **45–60 min**, mais a caminhada e a margem para embarque. Confirmar a primeira/última partida e eventuais alterações.
 - Táxi/transfer pode levar cerca de 45–60 min ou mais conforme trânsito. Para voo internacional, sair com folga e não contar com a duração mínima do aplicativo.
 - Se o voo partir cedo demais para usar o trem, reservar transfer ou dormir em hotel com acesso simples ao aeroporto.
@@ -2143,6 +2143,10 @@ Em qualquer ocorrência, primeiro procurar segurança e acionar o serviço local
 - [Smartraveller — Morocco: travel advice and safety (atualização de 12/12/2026)](https://www.smartraveller.gov.au/destinations/africa/morocco)
 - [U.S. Department of State — Morocco Travel Advisory e números de emergência](https://travel.state.gov/en/international-travel/travel-advisories/morocco.html)
 - [Aeroporto Mohammed V / ONDA — trem até Casa Voyageurs, horários e tarifas](https://www.aeroportcasablanca.ma/en/Our-Airports/Casablanca-Mohammed-V-Airport/Access-Facilitations/By-train)
+- [Visit Marrakech — transporte urbano e aeroporto](https://www.visitmarrakech.com/en/transport)
+- [CTM — condições de transporte e bagagem](https://ctm.ma/cgv/)
+- [Casatramway — tarifas integradas tramway/busway](https://www.casatramway.ma/titres/tickets/titre-de-voyage)
+- [Rabat–Salé Tramway — tarifa, validade e regras de bagagem](https://www.tram-way.ma/en/ticket-and-fines/)
 - [ONCF — tarifas e compra antecipada de bilhetes](https://www.oncf-voyages.ma/exercice-1)
 - [Horários de referência Fez–Rabat, quadro consultado em dezembro/2026 (fonte secundária; confirmar na ONCF)](https://boxspot.ma/en/blog/train-fes-casablanca-rabat-tanger-horaires-prix-bagages-2027)
 - [Horários e tarifas de referência Rabat Ville–Casablanca (fonte secundária; confirmar na ONCF)](https://www.rome2rio.com/Train/Gare-Rabat-Ville/Casablanca)
