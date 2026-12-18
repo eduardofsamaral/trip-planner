@@ -75,6 +75,7 @@ class VisitGroupTabsTests(unittest.TestCase):
         for city, panel in panels.items():
             self.assertIn("#### Transporte local", panel, city)
             self.assertIn('class="transport-card"', panel, city)
+        fes = panels["Fez"]
         self.assertEqual(self.trip.count('class="transport-card"'), 6)
         circuit = self.panel("atlas-sahara", "fes")
         self.assertIn("#### Transporte do circuito", circuit)
@@ -84,6 +85,25 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn("include trip/visit-card.html", fes)
         self.assertNotIn("##### 2. Marrakech — aeroporto, medina e deslocamentos locais", self.trip)
         self.assertNotIn("A medina de Fez el-Bali deve ser explorada a pé", self.trip)
+
+    def test_base_specific_lodging_and_food_are_inside_their_panels(self):
+        panels = {
+            "Marrakech": self.panel("marrakech", "atlas-sahara"),
+            "Fez": self.panel("fes", "rabat"),
+            "Rabat": self.panel("rabat", "casablanca"),
+        }
+        casa_start = self.trip.index('data-tab-panel="casablanca"')
+        casa_end = self.trip.index("### Créditos e licenças das atrações", casa_start)
+        panels["Casablanca"] = self.trip[casa_start:casa_end]
+        for city, panel in panels.items():
+            self.assertIn("#### Bairros e hospedagem", panel, city)
+            self.assertIn("include trip/region-card.html", panel, city)
+            self.assertIn("#### Gastronomia local", panel, city)
+        circuit = self.panel("atlas-sahara", "fes")
+        self.assertIn("#### Alimentação durante o circuito", circuit)
+        self.assertNotIn("- **Marrakech:** tanjia marrakchia", self.trip)
+        self.assertNotIn("- **Fez:** pastilla, bissara", self.trip)
+        self.assertNotIn("</article>\n<!-- PUBLIC:END -->", self.trip)
 
     def test_national_food_content_remains_transversal(self):
         self.assertIn("### Gastronomia marroquina — referências transversais", self.trip)
