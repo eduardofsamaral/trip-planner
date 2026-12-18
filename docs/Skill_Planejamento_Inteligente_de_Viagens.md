@@ -6,7 +6,7 @@ permalink: /metodo/planejamento/
 
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.47  
+**Versão:** 1.48  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -874,6 +874,7 @@ A Skill de planejamento continua responsável pela decisão de incluir atraçõe
 ## Histórico de versões
 - **1.45 — 16/12/2026:** definido o escopo consultivo e não transacional do Planejador: recomendações e apoio à formatação/compreensão de roteiros, itinerários e orçamentos; vedadas reservas, compras, pagamentos, contratações e agendamentos pela aplicação. O estado de reserva passa a registrar apenas informação externa declarada pelo usuário.
 - **1.44 — 15/12/2026:** esclarecida a distinção entre adequação territorial e compatibilidade de preço: bairros podem permanecer recomendados mesmo sem propriedades dentro do teto; propriedades acima dele ficam identificadas como referências, sem serem tratadas como opções elegíveis.
+- **1.48 — 18/12/2026:** determina que a ordem das subseções priorize importância decisória, contexto de uso e dependência entre informações.
 - **1.47 — 18/12/2026:** incorpora a regra transversal de nomenclatura e ordem estáveis das subseções por tipo de entidade.
 - **1.46 — 18/12/2026:** padroniza a referência gastronômica em “Onde encontrar” nas orientações de roteiro e nos critérios de acionamento da Skill de Gastronomia.
 - **1.43 — 15/12/2026:** detalhada a estrutura interna da seção de cidades-base: perfil/logística, bairros e regiões, propriedades candidatas e síntese por cidade, seguidos de comparação global e estratégia de hospedagem; preservada a separação entre critérios gerais da Skill de Hospedagem e aplicação específica no roteiro.
