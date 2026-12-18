@@ -1127,3 +1127,10 @@ A Skill Editorial aplica os contratos do Catálogo de Componentes e os papéis s
 - respeitar `prefers-reduced-motion` sem eliminar feedback ou estados.
 
 O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a composição editorial e não redefine variantes, tokens ou hierarquia.
+
+### 5.55 — 18/12/2026: separação dos contratos Indicator e Chip
+
+- `Indicator` é exclusivo para informação estruturada: rótulo, valor e nota, com caixa retangular e ícone à direita. Sua implementação é `trip/indicator.html`, sem variante `chip`.
+- `Chip` é o componente visual para metadados compactos em cápsula, com ícone à esquerda quando aplicável. A implementação compartilhada é `components/chip.html`.
+- `FoodCard`, `RestaurantCard` e `StayCard` compõem `Chip`; cada domínio preserva seus rótulos, valores, ícones, notas e regras de apresentação. Não duplicar a marcação do componente nem reutilizar `Indicator` como chip.
+- A migração não altera os dados dos cards nem a ordem dos metadados. Rótulos ocultos visualmente continuam presentes no nome acessível e no tooltip.
