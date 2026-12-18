@@ -224,7 +224,7 @@ class VisitGroupTabsTests(unittest.TestCase):
         for route in ("Fez → Rabat", "Rabat → Casablanca", "Centro de Casablanca → aeroporto CMN"):
             self.assertIn(route, self.trip)
         self.assertIn("ainda não há comparação porta a porta fechada", self.trip)
-        self.assertIn("endereço das hospedagens", self.trip)
+        self.assertIn("endereços das hospedagens", self.trip)
         self.assertIn("cotação equivalente de ônibus/carro/transfer", self.trip)
 
     def test_public_sections_do_not_contain_editorial_audit_notes(self):
@@ -284,7 +284,7 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn("1h06 entre Rabat Ville e Casablanca", self.trip)
         self.assertIn("06h50 e 22h50", self.trip)
         self.assertIn("60 MAD em 2ª classe / 80 MAD em 1ª", self.trip)
-        self.assertIn("não constitui", self.trip) if "não constitui" in self.trip else self.assertIn("não são cotação para outubro/2027", self.trip)
+        self.assertIn("não equivalem a uma cotação para outubro/2027", self.trip)
 
     def test_current_morocco_safety_sources_are_recorded(self):
         self.assertIn("12/12/2026", self.trip)
