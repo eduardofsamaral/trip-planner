@@ -2,7 +2,7 @@
 title: Auditoria de conformidade editorial — Marrocos
 status: em execução — calendário ampliado
 scope: trips/marrocos.md
-branch: editorial/morocco-compliance-reviewed
+branch: editorial/morocco-compliance-review-final
 date: 2026-12-18
 publication: internal
 ---
