@@ -942,8 +942,8 @@ img { border-radius: 12px; }
 .food-card__chip { display: inline-flex; align-items: center; gap: var(--ds-semantic-space-xs); min-width: 0; max-width: 100%; padding: var(--ds-semantic-space-xs) var(--ds-semantic-space-md); border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-lg); background: var(--ds-semantic-color-surface-soft); }
 .food-card__fact-heading { display: flex; align-items: center; gap: var(--ds-semantic-space-xs); min-width: 0; }
 .food-card__fact-heading span { color: var(--ds-semantic-color-text-secondary); font-family: var(--ds-semantic-font-family-body); font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-extrabold); letter-spacing: var(--ds-semantic-letter-spacing-label); text-transform: uppercase; }
-.food-card__fact-heading img, .food-card__chip img { display: block; flex: 0 0 1rem; width: 1rem; height: 1rem; max-width: 1rem; max-height: 1rem; margin: 0; padding: 0; object-fit: contain; border: 0; border-radius: 0; opacity: .9; }
-.food-card__chip strong, .food-card__chip > span { color: var(--ds-semantic-color-accent-strong, var(--ds-semantic-color-accent)); font-family: var(--ds-semantic-font-family-body); font-size: var(--ds-semantic-font-size-md); font-weight: var(--ds-semantic-font-weight-semibold); line-height: var(--ds-semantic-line-height-compact); }
+.food-card__fact-heading img, .food-card__chip .atlas-chip__icon { display: block; flex: 0 0 1rem; width: 1rem; height: 1rem; max-width: 1rem; max-height: 1rem; margin: 0; padding: 0; object-fit: contain; border: 0; border-radius: 0; opacity: .9; }
+.food-card__chip .atlas-chip__label, .food-card__chip .atlas-chip__value { color: var(--ds-semantic-color-accent-strong, var(--ds-semantic-color-accent)); font-family: var(--ds-semantic-font-family-body); font-size: var(--ds-semantic-font-size-md); font-weight: var(--ds-semantic-font-weight-semibold); line-height: var(--ds-semantic-line-height-compact); }
 .food-card__details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--ds-semantic-space-md); margin: var(--ds-semantic-space-lg) 0; }
 .food-card__details .food-card__detail { min-width: 0; padding: var(--ds-semantic-space-lg); border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-md); background: var(--ds-semantic-color-surface-soft); font-size: var(--ds-semantic-font-size-md); line-height: var(--ds-semantic-line-height-body); }
 .food-card__details .food-card__detail-title { display: flex; align-items: center; gap: var(--ds-semantic-space-sm); margin: 0 0 var(--ds-semantic-space-sm); padding-bottom: var(--ds-semantic-space-xs); border-bottom: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle); color: var(--ds-semantic-color-text-secondary); font-family: inherit; font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-extrabold); letter-spacing: var(--ds-semantic-letter-spacing-label); line-height: var(--ds-semantic-line-height-compact); text-transform: uppercase; }
@@ -969,7 +969,7 @@ img { border-radius: 12px; }
 .restaurant-card--compact .restaurant-card__restaurant-credit a { color: inherit; text-decoration: underline; }
 .restaurant-card--compact .restaurant-card__facts { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: .7rem 0 1rem; }
 .restaurant-card--compact .restaurant-card__chip { display: inline-flex; align-items: center; gap: var(--ds-semantic-space-xs); min-width: 0; max-width: 100%; padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm); border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-pill); background: var(--ds-semantic-color-surface-card); color: var(--ds-semantic-color-text-secondary); font-size: .7rem; font-weight: var(--ds-semantic-font-weight-semibold); line-height: var(--ds-semantic-line-height-compact); }
-.restaurant-card--compact .restaurant-card__chip img { display: block; flex: 0 0 16px; width: 16px; height: 16px; max-width: 16px; max-height: 16px; margin: 0; padding: 0; object-fit: contain; border: 0; border-radius: 0; opacity: .82; }
+.restaurant-card--compact .restaurant-card__chip .atlas-chip__icon { display: block; flex: 0 0 16px; width: 16px; height: 16px; max-width: 16px; max-height: 16px; margin: 0; padding: 0; object-fit: contain; border: 0; border-radius: 0; opacity: .82; }
 .restaurant-card--compact .restaurant-card__more { margin: .15rem 0 0; padding-top: .7rem; border-top: 1px solid var(--ds-semantic-color-border-subtle); }
 .restaurant-card--compact .restaurant-card__more > summary { display: flex; align-items: center; justify-content: space-between; gap: var(--ds-semantic-space-sm); width: 100%; color: var(--ds-semantic-color-accent-strong); cursor: pointer; list-style: none; font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-bold); line-height: 1.4; }
 .restaurant-card--compact .restaurant-card__more > summary::-webkit-details-marker { display: none; }
@@ -1800,8 +1800,8 @@ img { border-radius: 12px; }
   .stay-card__chip { max-width: 100%; }
 }
 
-/* Variante em chip do indicador compartilhado: ícone à esquerda, como nos restaurantes. */
-.stay-card__indicators .atlas-indicator--chip {
+/* Chip: contrato visual compacto compartilhado; domínios controlam apenas contexto e composição. */
+.atlas-chip {
   display: inline-flex;
   flex: 0 1 auto;
   align-items: center;
@@ -1813,51 +1813,34 @@ img { border-radius: 12px; }
   border-radius: var(--ds-semantic-radius-pill);
   background: var(--ds-semantic-color-surface-card);
   color: var(--ds-semantic-color-text-secondary);
-  box-shadow: none;
-  font-size: .7rem;
-  font-weight: 650;
+  font-family: var(--ds-semantic-font-family-body);
+  font-size: var(--ds-semantic-font-size-sm);
+  font-weight: var(--ds-semantic-font-weight-semibold);
   line-height: var(--ds-semantic-line-height-compact);
+  overflow-wrap: anywhere;
 }
-.stay-card__indicators .atlas-indicator--chip .atlas-indicator__icon {
+.atlas-chip__icon {
   display: block;
-  flex: 0 0 16px;
-  width: 16px !important;
-  height: 16px !important;
-  max-width: 16px !important;
-  max-height: 16px !important;
-  margin: 0 !important;
+  flex: 0 0 1rem;
+  width: 1rem;
+  height: 1rem;
+  max-width: 1rem;
+  max-height: 1rem;
+  margin: 0;
   object-fit: contain;
   border: 0;
   border-radius: 0;
-  opacity: .82;
 }
-.stay-card__indicators .atlas-indicator--chip .atlas-indicator__content {
-  display: inline-flex;
-  flex: 1 1 auto;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: .15rem .3rem;
-  min-width: 0;
-}
-.stay-card__indicators .atlas-indicator--chip .atlas-indicator__label {
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: .64rem;
-  font-weight: var(--ds-semantic-font-weight-extrabold);
-  letter-spacing: var(--ds-semantic-letter-spacing-label);
-}
-.stay-card__indicators .atlas-indicator--chip .atlas-indicator__value {
-  color: var(--ds-semantic-color-accent-strong);
-  font-size: var(--ds-semantic-font-size-xs);
-  font-weight: var(--ds-semantic-font-weight-bold);
-}
-.stay-card__indicators .atlas-indicator--chip .atlas-indicator__note {
+.atlas-chip__label,
+.atlas-chip__value { min-width: 0; overflow-wrap: anywhere; }
+.atlas-chip__note {
   flex-basis: 100%;
+  min-width: 0;
   color: var(--ds-semantic-color-text-secondary);
-  font-size: .66rem;
+  font-size: var(--ds-semantic-font-size-xs);
   font-weight: var(--ds-semantic-font-weight-regular);
   line-height: var(--ds-semantic-line-height-compact);
 }
-
 
 /* Contrato tipográfico único para chips: seletores isolados por componente. */
 .restaurant-card--compact .restaurant-card__chip { font-family: var(--ds-semantic-font-family-body); font-size: .75rem; font-weight: var(--ds-semantic-font-weight-semibold); line-height: var(--ds-semantic-line-height-compact); color: var(--ds-semantic-color-accent-strong); }
