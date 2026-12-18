@@ -32,7 +32,9 @@ O HTML/CSS não deve determinar como o planejamento é escrito. Da mesma forma, 
 - Cada roteiro mantém um único documento de planejamento em Markdown.
 - Metadados editoriais necessários à publicação podem ser estruturados no front matter, desde que sejam dados específicos da viagem e não uma segunda versão do planejamento.
 - O layout Jekyll e os includes compartilhados transformam esses dados em componentes HTML.
-- O conteúdo selecionado para publicação continua sendo delimitado explicitamente pelos marcadores `PUBLIC:START` e `PUBLIC:END`, até que uma etapa futura substitua esse mecanismo por uma seleção estruturada equivalente.
+- O conteúdo selecionado para publicação continua sendo delimitado explicitamente pelos marcadores `PUBLIC:START` e `PUBLIC:END`, até que uma etapa futura substitua esse mecanismo por uma seleção estruturada equivalente. O front matter deve declarar `publication: "marked"` para ativar o filtro.
+- Usar blocos públicos separados para visão geral, agrupamentos, planejamento operacional e preparação prática. Incluir o título de seção dentro do bloco correspondente; não criar blocos aninhados.
+- Inventários editoriais, auditorias internas, matrizes de triagem e notas de implementação permanecem fora dos blocos públicos, salvo quando forem convertidos em informação útil ao viajante. Preservar esses dados na fonte Markdown, sem expô-los na página.
 - O processamento de publicação pode transformar títulos, remover identificadores técnicos e reorganizar a apresentação sem modificar o arquivo Markdown original.
 - Não manter arquivos HTML completos e independentes por viagem quando um layout e componentes compartilhados puderem produzir o mesmo resultado.
 - Não duplicar manualmente no HTML textos, valores, noites ou decisões já registrados no Markdown. Quando a duplicação temporária for inevitável, documentar a origem e eliminar a duplicação na etapa seguinte da migração.
@@ -211,10 +213,16 @@ Não exibir o identificador numérico da viagem como parte do título ou da aber
 
 - Integrar as imagens à abertura, sem criar uma seção redundante chamada “Apresentação visual”.
 - Cada imagem deve ter texto alternativo descritivo, legenda útil e crédito/licença com link para a origem.
-- Preferir uma imagem protagonista e imagens complementares, em composição responsiva.
-- Não repetir imagem apenas para preencher espaços.
+- **Relevância contextual é requisito de aprovação, não preferência estética.** A fotografia precisa comunicar um lugar, atração, paisagem ou atividade reconhecível que pertença à rota-base vigente. Ser uma fotografia bonita do país ou da região não basta.
+- A correspondência entre imagem e destino deve ser específica e verificável: conferir o que aparece de fato na fotografia, a localização/identificação do local e a relação com o roteiro. Não atribuir a uma cidade, monumento ou região uma imagem apenas porque o arquivo foi encontrado por uma busca com esse nome.
+- Para cada destino, priorizar marcos visuais distintivos e ambientes que ajudem a diferenciá-lo dos demais. Evitar fotografias intercambiáveis de medinas, montanhas, praias, desertos, edifícios ou ruas sem identificação contextual suficiente.
+- A galeria deve contar a história geográfica da viagem: distribuir as imagens entre destinos e experiências relevantes da rota-base, em vez de concentrar todas em paisagens genéricas ou em um único tipo de atração. A imagem protagonista deve sintetizar o diferencial do percurso; as complementares devem acrescentar contexto distinto.
+- Em roteiros maduros com material visual validado, a galeria de abertura deve conter **exatamente cinco imagens**: uma protagonista e quatro complementares, cobrindo destinos, paisagens e experiências efetivamente presentes na rota-base. Cada item exige `src`, `alt`, `caption`, `credit` e `source` verificáveis.
+- Se não houver cinco imagens com relevância contextual e licença verificáveis, não preencher a galeria com imagens genéricas ou repetidas: registrar a pendência e manter apenas as imagens validadas até resolver a seleção.
+- Não repetir imagem, enquadramento ou assunto apenas para preencher espaços; imagens diferentes devem acrescentar informação visual diferente.
+- Antes de aprovar a galeria, fazer uma revisão de correspondência imagem–destino: (1) o assunto é identificável? (2) o local pertence à rota-base? (3) a legenda descreve exatamente o que aparece? (4) a seleção diferencia os destinos e comunica o caráter da viagem? (5) autoria, origem e licença foram verificadas?
 - A galeria deve ser gerada pelo layout a partir de dados estruturados; não inserir estruturas HTML completas de galeria no Markdown.
-- Se não houver imagens validadas, omitir a galeria ou usar fallback neutro, sem fotografia genérica enganosa.
+- Se não houver imagens contextualmente adequadas e validadas, omitir a galeria ou usar fallback neutro, sem fotografia genérica enganosa.
 
 
 ### 2.2.1 Capa do catálogo de viagens
@@ -309,6 +317,8 @@ A unidade principal de navegação do roteiro é o **agrupamento de visita**. Ci
 #### Cabeçalho compartilhado e dados específicos
 
 Cidade-base e circuito itinerante compartilham a mesma identidade de capítulo: número/posição no percurso, título, descrição/função e um metadado de permanência ou percurso. O padrão de cabeçalho é visualmente semelhante, mas não exige os mesmos campos.
+
+**Paridade visual obrigatória:** o cabeçalho do circuito usa a mesma escala tipográfica do título da cidade-base (token `heading-chapter`), o mesmo nível hierárquico, e dimensões/padding equivalentes. Não reduzir o título do circuito à escala de card ou subtítulo. A distinção entre tipos de visita deve ser cromática e semântica: cidade-base mantém a identidade verde; circuito itinerante recebe cor exclusiva própria, diferente também da identidade dos bate-voltas. A cor deve ter contraste suficiente para texto, metadados e rota, com tokens semânticos — nunca valores locais espalhados pelo componente. A estrutura e a informação continuam específicas de cada tipo.
 
 - **Cidade-base:** o cabeçalho identifica a cidade, número de noites, função como base e chegada quando relevante. O perfil/iconografia continua associado à função da cidade no roteiro.
 - **Circuito itinerante:** o cabeçalho identifica o nome do percurso, duração em dias e/ou noites, função na rota e síntese da sequência ou dos extremos do trajeto. Não exibir “cidade-base”, nem exigir ícone de perfil urbano.
@@ -1240,6 +1250,21 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - Estabelece aderência à rota-base como critério obrigatório, hierarquia de seleção, qualidade visual, direitos, atribuição, alt text e identificação de capas provisórias.
 - Determina auditoria das capas existentes e migração em ordem: ausentes, pouco relevantes e refinamentos finais.
 - Preserva a separação entre imagem de catálogo e galeria editorial da viagem.
+
+### 5.62 — 18/12/2026: galeria de abertura com cinco imagens
+
+- Para roteiros maduros, define cinco imagens relevantes e licenciadas como padrão de abertura: uma protagonista e quatro complementares, cobrindo diferentes destinos e experiências da rota-base.
+- A quantidade não autoriza imagens genéricas, repetidas ou sem licença verificável; quando não houver cinco imagens adequadas, registrar a pendência e publicar somente as validadas.
+
+### 5.65 — 18/12/2026: paridade visual e cor exclusiva para circuitos itinerantes\n\n- Determina que cabeçalhos de circuitos usem a mesma escala de título e dimensões das cidades-base.\n- Distingue circuitos por identidade cromática própria, diferente das cidades-base e dos bate-voltas, com tokens semânticos e contraste acessível.\n\n### 5.64 — 18/12/2026: relevância contextual obrigatória das imagens
+
+- A seleção de imagens passa a exigir correspondência específica e verificável com a rota-base: identificar o que a fotografia mostra, onde fica e por que representa aquele destino ou experiência.
+- Galerias devem comunicar a diversidade geográfica e temática do itinerário; imagens bonitas, mas genéricas ou intercambiáveis entre destinos, são reprovadas.
+- A revisão final inclui checklist de correspondência imagem–destino, diversidade visual, legenda fiel, autoria, origem e licença. Na ausência de imagem adequada, usar fallback neutro e registrar a pendência.
+### 5.63 — 18/12/2026: seleção de conteúdo público em blocos editoriais
+
+- Roteiros com `publication: "marked"` devem delimitar blocos públicos não aninhados para visão geral, agrupamentos, planejamento e preparação.
+- Auditorias internas, matrizes de triagem e notas de implementação ficam fora dos blocos públicos; a informação de viagem útil permanece preservada e publicada.
 
 ### 5.61 — 18/12/2026: hierarquia contextual das subseções
 

@@ -1,4 +1,4 @@
-<div class="trip-map" id="trip-map" data-map='{{ page.map | jsonify | escape }}' role="region" aria-label="Mapa interativo das cidades-base do roteiro">
+<div class="trip-map" id="trip-map" data-map='{{ page.map | jsonify | escape }}' role="region" aria-label="Mapa interativo da rota e dos agrupamentos de visita">
   <div class="trip-map__fallback">
     <p><strong>Sequência geográfica:</strong> {{ page.map.sequence | join: " → " | escape }}</p>
     <p>O mapa interativo requer JavaScript e conexão para carregar a cartografia.</p>

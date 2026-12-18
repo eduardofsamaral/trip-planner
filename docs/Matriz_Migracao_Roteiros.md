@@ -34,7 +34,7 @@ permalink: /metodo/matriz-migracao-roteiros/
 | 07 | México — Yucatán | Documento inicial, cidades-base candidatas | Inicial | 4 | Desenvolver conteúdo primeiro; preservar o caráter de pesquisa inicial | Aguardando |
 | 08 | Canadá | Documento maduro, quatro bases e Niagara como bate-volta | Maduro | 3 | Migrar após piloto; validar indicadores, transporte ferroviário e bate-volta | Aguardando |
 | 09 | Rússia — São Petersburgo e Moscou | Documento deliberadamente condicionado à viabilidade futura | Condicionado | 4 | Não desenvolver logística agora; preservar destinos e condição de reavaliação | Aguardando |
-| 10 | Marrocos | Documento maduro, rota contínua, circuito de 4 dias/3 noites, cidades imperiais, excursões e orçamento | Piloto | 1 | Migrar integralmente; manter decisões e dados, sem atualização factual automática | Em migração — PR aberta |
+| 10 | Marrocos | Piloto migrado estruturalmente; em revisão editorial completa para adequar galeria, mapa, agrupamentos e densidade de informação | Piloto | 1 | Concluir revisão e validar conteúdo, publicação, desktop e mobile antes de aprovar o piloto | Em revisão editorial — PR aberta |
 | 11 | Turquia | Documento parcial, com rota ampla e transporte ainda a consolidar | Maduro | 3 | Migrar depois do piloto e da revisão da sequência logística | Aguardando |
 | 12 | Coreia do Sul | Documento extenso, várias bases e sazonalidade de primavera | Complexo | 2 | Migrar após o piloto; preservar Jeju, Busan, Gyeongju, Daegu e Seul conforme estado atual | Aguardando |
 | 13 | França — Normandia e Monte Saint-Michel | Documento inicial, agrupamento e logística a desenvolver | Inicial | 4 | Desenvolver conteúdo primeiro; aplicar estrutura proporcional | Aguardando |
@@ -77,4 +77,4 @@ permalink: /metodo/matriz-migracao-roteiros/
 ## Histórico
 
 - **18/12/2026:** inventário inicial dos 16 documentos e definição do Marrocos como piloto. O Egito permanece como referência e não será reescrito nesta etapa.
-- **18/12/2026:** iniciada a migração do Marrocos em branch e PR independentes; estrutura, front matter, galeria e cards estão em revisão e validação.
+- **18/12/2026:** primeira migração do Marrocos integrada; auditoria posterior identificou lacunas de galeria, mapa integrado, redundâncias e exposição de matrizes internas. A conclusão do piloto foi reaberta para revisão editorial em PR independente.
