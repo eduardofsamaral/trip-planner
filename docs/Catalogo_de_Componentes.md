@@ -81,7 +81,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Estados/interação:** prioridade de pesquisa não é reserva; condições e restrições permanecem visíveis; detalhes secundários podem ser expansíveis.
 - **Responsividade/acessibilidade:** manter nome, condições e informações comparativas legíveis; fallback com proporção equivalente à imagem.
 - **Relações:** compõe `EntityCard`, `EntityHeader` e `InfoSection`, além de `Chip` quando pertinente. Comparação, preço, acomodação, privacidade e condições permanecem específicos da hospedagem.
-- **Legado identificado:** a implementação ainda chama `indicator.html` com `variant="chip"`; migrar para o componente `Chip`, sem preservar essa variante como contrato.
+- **Migração concluída:** os metadados compactos são compostos por `Chip` (`_includes/components/chip.html`); `StayCard` não usa mais uma variante de `Indicator`.
 
 #### EntityCard — moldura visual externa
 - **Natureza:** componente visual.
