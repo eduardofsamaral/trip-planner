@@ -512,6 +512,35 @@ Visita no circuito itinerante de quatro dias/3 noites Marrakech–Fez; não é b
   detail6_title="Como encaixar no roteiro"
   detail6_content=mar_exp_2_fit%}
 
+#### Transporte do circuito
+
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚐</span><div><h5>Marrakech → Fez via Alto Atlas e Saara</h5><span class="transport-card__subtitle">Comparação de modalidades · travessia de quatro dias e três noites</span></div></div>
+  <div class="transport-options" aria-label="Alternativas de transporte para o circuito Atlas–Saara">
+    <article class="transport-option transport-option--preferred">
+      <div class="transport-option__top"><strong>Excursão compartilhada com operador e motorista</strong><span class="transport-option__tag">Modalidade-base do planejamento</span></div>
+      <div class="transport-option__duration">4 dias / 3 noites · sentido único até Fez</div>
+      <p>É a configuração usada no orçamento e permite combinar paradas patrimoniais, gargantas, dunas e pernoites sem retornar a Marrakech. Contratar somente após confirmar tamanho do grupo, veículo, roteiro, tempos de estrada, refeições, bagagem, ingressos, seguro, política de cancelamento e endereço de cada hospedagem.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Motorista e veículo privados</strong><span class="transport-option__tag">Alternativa de conforto</span></div>
+      <div class="transport-option__duration">Roteiro sob medida · quatro dias ou mais</div>
+      <p>Oferece maior controle de paradas e ritmo, mas exige cotação específica e confirmação de motorista, veículo, combustível, hospedagens, refeições e serviços incluídos. Não está aprovado nem incluído no orçamento-base.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Carro alugado e direção própria</strong><span class="transport-option__tag">Não adotado como referência</span></div>
+      <p>Exige condução em estradas montanhosas e longas, gestão de estacionamento e devolução em outra cidade. Não é a premissa do roteiro; só reavaliar se houver decisão expressa de dirigir e comparação real de custo total.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Ônibus e táxis por trecho</strong><span class="transport-option__tag">Não validado para esta sequência</span></div>
+      <p>Não há uma sequência pública contínua confirmada que conecte, no calendário proposto, Aït Ben Haddou, Dades, Todra, Merzouga e Fez com as paradas e pernoites necessários. Não usar como base sem pesquisa operacional específica.</p>
+    </article>
+  </div>
+  <p class="transport-card__note"><strong>Tempos de referência:</strong> Dia 1 pode somar 6–7 h de direção até a região de pernoite; Dia 2, cerca de 4–5 h antes das paradas; Dia 4, cerca de 7–8 h de estrada efetiva até Fez. São estimativas de planejamento, não horários garantidos; clima, trânsito e duração das visitas alteram a jornada.</p>
+  <p class="transport-card__note"><strong>Pendência crítica:</strong> o pacote prevê três noites, mas a documentação atual não identifica com clareza as três hospedagens. Exigir nome, endereço, tipo de quarto/tenda, banheiro privativo, refeições, água quente, bagagem e política de contingência por escrito antes de contratar.</p>
+  <p class="transport-card__sources"><strong>Referências de operação:</strong> <a href="https://www.escortedmoroccotours.com/tours/4-days-tour-from-marrakech-to-fes-via-merzouga-morocco" target="_blank" rel="noopener noreferrer">referência de circuito compartilhado Marrakech–Fez</a>; <a href="https://www.moroccotravel101.com/tours/5-day-desert-tour-from-marrakech/" target="_blank" rel="noopener noreferrer">referência de rota e etapas do deserto</a>. São referências de produto/rota, não reserva, endosso ou confirmação de disponibilidade.</p>
+</div>
+
 </section>
 
 <section class="trip-city-section tabs__panel" id="visit-groups-panel-fes" data-tab-panel="fes" aria-labelledby="visit-groups-tab-fes" markdown="1">
@@ -1148,7 +1177,7 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 
 ### Transportes internacionais e internos
 
-#### Transporte detalhado — circuito do Atlas, Saara e cidades imperiais
+#### Conexões internacionais e transporte intermunicipal
 A logística ideal combina **transfer/operador com motorista no circuito Marrakech–Saara–Fez e trem ONCF entre Fez, Rabat e Casablanca**. Não vale alugar carro apenas para o circuito se a preferência for não dirigir em estradas montanhosas e longas; o operador deve fazer a travessia em sentido único e terminar em Fez.
 
 ##### 1. Voos internacionais, chegada e conexões
@@ -1158,32 +1187,12 @@ A logística ideal combina **transfer/operador com motorista no circuito Marrake
 
 **Regra de elegibilidade das conexões para passaporte brasileiro:** verificar todos os países de escala, inclusive no retorno. Excluir da seleção principal qualquer conexão que exija visto de trânsito/entrada de brasileiros na configuração prevista, mesmo em área internacional, salvo isenção oficial confirmada para a situação exata. Evitar itinerários com duas ou mais conexões; admitir no máximo uma conexão como exceção, com bilhete protegido e margem adequada. Confirmar terminais, bagagem, troca de aeroporto, pernoite e controle migratório. Revalidar antes da compra e da viagem.
 
-##### 3. Marrakech → Aït Ben Haddou/Ouarzazate → Vale do Dades
-- O circuito cruza o Alto Atlas pela estrada do Tizi n'Tichka. O trecho Marrakech–Aït Ben Haddou leva em torno de 3–4 h de direção, sem contar paradas, e o dia completo até Dades/Ouarzazate pode somar aproximadamente 6–7 h ao volante.
-- A estrada é sinuosa e o tempo depende do clima, obras e tráfego. Sair cedo, fazer pausas e não planejar chegada noturna como meta.
-- Pernoite na região de Ouarzazate/Aït Ben Haddou ou Dades, conforme o pacote contratado. Confirmar no voucher o nome e endereço da hospedagem, pois “região de Dades” pode significar localidades diferentes.
-
-##### 4. Dades → Gargantas de Todra → Merzouga/Erg Chebbi
-- Percurso rodoviário aproximado de 4–5 h de direção, antes das paradas para mirantes, caminhada nas gargantas, almoço e fotos.
-- Chegada a Merzouga no período da tarde, conforme o ritmo do grupo. O trecho final até o acampamento pode ser feito em camelo ou 4x4; confirmar se a bagagem principal segue no veículo e qual volume pode ser levado à tenda.
-- A noite no acampamento deve ser confirmada por escrito: banheiro privativo/compartilhado, água quente, eletricidade, roupa de cama, jantar/café e transfer de acesso.
-
-##### 5. Merzouga → Vale do Ziz → Midelt/Ifrane → Fez
-- A travessia até Fez é um dia longo: considerar aproximadamente **7–8 h de estrada efetiva**, podendo se estender com paradas, refeições e trânsito. O percurso passa pelo Vale do Ziz e pelo Médio Atlas; a sequência exata de paradas depende do operador.
-- Confirmar se o pacote termina na medina, em um ponto de encontro central ou no hotel. Carros podem não entrar nas ruas internas de Fez el-Bali; combinar carregador oficial ou transfer final do ponto de desembarque.
-- Não marcar voo ou trem de Fez no mesmo dia da chegada do tour. Reservar uma noite de margem na cidade.
-
-##### 6. Fez e bate-volta a Meknes/Volubilis
-- **Meknes:** trem ONCF de Fez a Meknes é uma alternativa prática; a duração costuma ficar perto de 40–60 min, conforme serviço. Da estação de Meknes, usar táxi autorizado para o centro histórico.
-- **Volubilis:** não há estação ferroviária no sítio arqueológico. Completar o percurso de Meknes com táxi/transfer previamente combinado ou contratar motorista para o dia inteiro (Fez–Meknes–Volubilis–Fez). Confirmar preço de espera e retorno antes de sair.
-- Para o bate-volta, motorista privado simplifica a combinação dos dois locais; trem + táxi pode reduzir custo, mas exige organizar a ligação rural.
-
-##### 7. Fez → Rabat (trem ONCF)
+##### 2. Fez → Rabat (trem ONCF)
 - Trem direto é a opção recomendada. Planejar aproximadamente **2h30–3h**, variando por serviço e paradas; consultar a grade do dia no ONCF.
 - Comprar bilhete de 1ª ou 2ª classe conforme disponibilidade e preferência; em horários concorridos, reservar assento com antecedência.
 - Em Rabat, a estação Rabat Ville costuma ser prática para a região central; verificar a estação indicada no bilhete (Rabat Ville ou Rabat Agdal) e a distância até o hotel.
 
-##### 8. Rabat → Casablanca (trem ONCF)
+##### 3. Rabat → Casablanca (trem ONCF)
 - Trem frequente e direto; reservar aproximadamente **1 h–1h30**, dependendo do serviço e da estação de chegada.
 - Para hospedagem e visita à Mesquita Hassan II, escolher hotel considerando o deslocamento até a estação e a região da mesquita. Táxi autorizado ou tram/ônibus podem completar o percurso.
 
