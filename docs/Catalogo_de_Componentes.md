@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 1.8  
+**Versão:** 1.9  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -311,3 +311,19 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - Movimento reduzido é aplicado globalmente, preservando conteúdo e estados.
 
 **Histórico:** **1.6 — 17/12/2026:** registra a aplicação dos tokens semânticos e o requisito de movimento reduzido aos componentes gerais.
+
+## 1.7 Contrato visual compartilhado de Chip
+
+**Implementação:** _includes/components/chip.html.
+
+**Consumidores:** FoodCard, RestaurantCard e StayCard.
+
+**Contrato visual:** cápsula compacta com superfície de card, borda sutil, padding semântico 2xs/sm, raio pill, tipografia xs, ícone de 16 px à esquerda quando aplicável e espaçamento semântico entre chips. Valores e notas mantêm a hierarquia tipográfica definida pelo componente. A aparência é centralizada no CSS do componente compartilhado; os consumidores não devem introduzir sobrescritas locais para fundo, borda, raio, padding, tipografia ou ícone.
+
+**Responsabilidade dos domínios:** cada componente de domínio fornece rótulo, valor, ícone, nota, quantidade e ordem segundo suas próprias regras. O nome acessível deve preservar a categoria e o valor, mesmo quando o rótulo não estiver visível. A unificação visual não unifica campos, semântica, dados nem lógica de FoodCard, RestaurantCard e StayCard.
+
+**Distinção de Indicator:** _includes/components/indicator.html é exclusivo para informação estruturada em caixa retangular, com rótulo, valor e nota à esquerda e ícone à direita. Não existe variante compacta de Indicator. Atrações, visitas e TripFacts o utilizam; metadados compactos usam Chip.
+
+**Validação:** testar os três consumidores em desktop e mobile, incluindo textos longos, notas em linha adicional, quebra sem truncamento, alinhamento do ícone e acessibilidade. O teste estrutural deve verificar a reutilização do include e a ausência de estilos locais conflitantes.
+
+**Histórico:** **1.9 — 18/12/2026:** registra o contrato visual unificado de Chip e sua distinção funcional de Indicator.
