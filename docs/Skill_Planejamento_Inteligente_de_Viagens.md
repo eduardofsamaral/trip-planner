@@ -6,7 +6,7 @@ permalink: /metodo/planejamento/
 
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.52  
+**Versão:** 1.53  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -853,6 +853,7 @@ Ao aproveitar seus resultados em um documento individual:
 - selecionar atrações e refeições coerentes com interesses, localização, dias disponíveis e ritmo confortável;
 - selecionar bairros e propriedades compatíveis com as noites e o calendário real, incluindo horários prováveis de chegada/saída, bagagem e trocas de base; aplicar a hierarquia de seleção da Skill de Hospedagem, distinguindo requisitos eliminatórios, conveniência cotidiana e logística do roteiro; dar peso elevado ao acesso real a restaurantes/alimentação, comércio, mercados, farmácias, estações/terminais e serviços úteis, além da caminhabilidade e da facilidade de retorno à noite; diferenciar proximidade em linha reta de tempo e esforço porta a porta e da possibilidade de resolver necessidades comuns sem deslocamento planejado; distinguir disponibilidade apresentada de disponibilidade confirmada no fluxo de reserva e validar unidade, privacidade, preço total e condições; manter uma única hospedagem por bloco contínuo de noites na mesma cidade-base, explicitar os polos turísticos considerados e os deslocamentos até os polos mais distantes, evitando dividir a estadia entre hotéis salvo exceção operacional justificada e aprovada pelo usuário;
 - reconciliar a hospedagem por cidade-base: comparar a provisão local com o custo total observado, explicitar a diferença e seu impacto no orçamento global e por viajante quando útil; não flexibilizar requisitos para caber na provisão sem autorização;
+- organizar refeições e gastronomia no agrupamento geográfico em que a experiência será vivida; manter restaurantes no painel da cidade onde estão localizados; pratos/bebidas podem ter referência cruzada entre cidades sem duplicar fichas; reservar síntese transversal para experiência regional/nacional realmente compartilhada por várias etapas, sem catálogo redundante;
 - agrupar visitas e refeições por região sem transformar proximidade geográfica em promessa de deslocamento fácil;
 - preservar a distinção entre recomendação, opção e decisão aprovada;
 - registrar no roteiro os dados operacionais relevantes, a fonte e a data da consulta, sem copiar catálogos completos;
@@ -875,6 +876,7 @@ A Skill de planejamento continua responsável pela decisão de incluir atraçõe
 ---
 
 ## Histórico de versões
+- **1.53 — 18/12/2026:** integra a decisão de gastronomia contextualizada por cidade-base/circuito, com camada transversal excepcional, fichas de restaurantes vinculadas à localização e não duplicação de pratos.
 - **1.51 — 18/12/2026:** torna obrigatória a comparação explícita de modais na seção Transportes de todos os roteiros, por trecho relevante, com critérios porta a porta, alternativas plausíveis, justificativa de exclusões, recomendação e pendências; inclui a verificação no checklist final.
 - **1.50 — 18/12/2026:** estabelece disciplina de branches e PRs: uma entrega lógica por branch/PR, consulta de PRs existentes, criação a partir do HEAD atual da main, sincronização da branch existente, tratamento de histórico squash, substituição apenas excepcional e validação após a última sincronização.
 - **1.52 — 18/12/2026:** revisa conflitos remanescentes com a arquitetura editorial global: bate-voltas e modalidades de acesso deixam de exigir seções/tabelas independentes e passam a integrar o agrupamento geográfico correto; mantém a avaliação operacional como etapa de planejamento.
