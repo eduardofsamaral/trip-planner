@@ -201,7 +201,12 @@ Não exibir o identificador numérico da viagem como parte do título ou da aber
 - Não fundir título e subtítulo em uma única frase ou campo visual. O título identifica o destino; o subtítulo apresenta o conceito da viagem. O resumo descritivo, quando houver, fica em terceiro nível, menor e mais discreto que o subtítulo.
 - O resumo descritivo, quando necessário, permanece como um terceiro nível, em corpo menor, explicando percurso e caráter da viagem sem repetir literalmente o subtítulo.
 - O resumo deve refletir a rota vigente e distinguir claramente extensões opcionais de etapas principais. Não inventar decisões, destinos, atrações ou experiências.
-- O texto de abertura e a ficha de decisão devem ser sintéticos e visuais. Não reproduzir a ficha como lista longa de premissas, riscos, vantagens e pendências.
+- O resumo executivo e a ficha de decisão são opcionais e específicos de cada roteiro; não criar nem replicar a seção em documentos que não a possuem.
+- Quando existentes, devem responder rapidamente: qual é a viagem proposta, por que esse percurso faz sentido, como o tempo está distribuído, quais experiências são prioritárias, qual janela é recomendada, qual é a situação real do orçamento e o que ainda impede uma decisão de compra.
+- O resumo deve sintetizar a rota e sua lógica, bases/noites, experiências distintivas, ritmo/duração e estratégia de transporte. Não pode se limitar a premissas administrativas como quantidade de viajantes, origem/retorno, estado de pesquisa ou ausência de reservas.
+- A ficha de decisão deve distinguir escolhas definidas, propostas condicionais e pendências. Para cada pendência relevante, indicar o impacto sobre rota, custo ou viabilidade e a ação necessária para resolvê-la.
+- Usar dados já sustentados no roteiro; não inventar orçamento, vantagem sazonal, reserva, disponibilidade ou confirmação. Se o orçamento estiver suspenso ou desatualizado, identificar o valor histórico como não vigente e explicar o que precisa ser cotado/recalculado.
+- Não repetir tabelas, fichas de atrações ou explicações completas que já aparecem adiante. A síntese deve orientar a leitura e apontar para os detalhes, não competir com eles.
 - Região, países e estado podem aparecer como metadados discretos, sem competir com o título.
 - O estado deve ser explícito em um único selo independente. Aplicar ao próprio selo o tratamento visual destacado do antigo contêiner “Status do roteiro” (fundo azul-claro, borda fina, borda esquerda de destaque e cantos arredondados). O texto “Status do roteiro” e o valor devem ficar juntos no mesmo elemento; não aninhar uma tag em outro contêiner nem duplicar o rótulo. Pesquisa ou planejamento não pode parecer reserva confirmada.
 
