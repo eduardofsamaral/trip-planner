@@ -2104,3 +2104,193 @@ blockquote, .site-footer, .site-footer p, .site-footer li, .site-footer .p-name 
   text-decoration: underline;
   text-underline-offset: 0.15em;
 }
+
+/* Home — segunda etapa: visão geral, descoberta e leitura dos cards do catálogo. */
+.trip-overview {
+  gap: var(--ds-semantic-space-md);
+  margin: var(--ds-semantic-space-xl) 0 3.25rem;
+}
+.overview-stat {
+  display: flex;
+  min-height: 112px;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--ds-semantic-space-xs);
+  padding: 1.15rem 1.3rem;
+  border-radius: var(--ds-semantic-radius-lg);
+  box-shadow: var(--ds-semantic-shadow-card);
+}
+.overview-stat strong {
+  color: var(--ds-semantic-color-text-primary);
+  font-size: clamp(1.9rem, 2.6vw, 2.25rem);
+  font-weight: var(--ds-semantic-font-weight-extrabold);
+  letter-spacing: -.045em;
+  line-height: 1;
+}
+.overview-stat span {
+  margin: 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-compact);
+}
+
+.catalog-heading {
+  align-items: flex-start;
+  margin-bottom: var(--ds-semantic-space-xl);
+}
+.catalog-heading .section-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: var(--ds-semantic-space-sm);
+  margin-bottom: var(--ds-semantic-space-xs);
+}
+.catalog-heading .section-eyebrow::before {
+  width: 1.35rem;
+  height: 2px;
+  background: var(--ds-semantic-color-accent);
+  content: "";
+}
+.catalog-heading h2 {
+  font-family: var(--ds-semantic-font-family-display);
+  font-size: clamp(1.8rem, 3vw, 2.35rem);
+  font-weight: var(--ds-semantic-font-weight-bold);
+  letter-spacing: -.035em;
+  line-height: var(--ds-semantic-line-height-tight);
+}
+.catalog-heading p:not(.section-eyebrow) {
+  max-width: 62ch;
+  margin-top: var(--ds-semantic-space-sm);
+  font-size: var(--ds-semantic-font-size-md);
+  line-height: var(--ds-semantic-line-height-body);
+}
+
+.catalog-controls {
+  gap: var(--ds-semantic-space-md);
+  margin: 0 0 var(--ds-semantic-space-lg);
+  padding: 1.15rem;
+  border-radius: var(--ds-semantic-radius-lg);
+  background: var(--ds-semantic-color-surface-card);
+  box-shadow: var(--ds-semantic-shadow-card);
+}
+.catalog-field label {
+  margin-bottom: var(--ds-semantic-space-xs);
+  font-size: var(--ds-semantic-font-size-xs);
+  letter-spacing: var(--ds-semantic-letter-spacing-label);
+  text-transform: uppercase;
+}
+.catalog-field input,
+.catalog-field select {
+  min-height: 46px;
+  border-color: var(--ds-semantic-color-border-neutral);
+  border-radius: var(--ds-semantic-radius-sm);
+  color: var(--ds-semantic-color-text-primary);
+  background-color: var(--ds-semantic-color-surface-page);
+  font: inherit;
+  font-size: var(--ds-semantic-font-size-sm);
+}
+.catalog-field input:focus-visible,
+.catalog-field select:focus-visible,
+.catalog-reset:focus-visible {
+  outline: var(--ds-semantic-focus-width) solid var(--ds-semantic-color-accent-strong);
+  outline-offset: var(--ds-semantic-focus-offset);
+}
+.catalog-reset {
+  min-height: 46px;
+  padding: .65rem .9rem;
+  border: 1px solid var(--ds-semantic-color-border-strong);
+  border-radius: var(--ds-semantic-radius-sm);
+  color: var(--ds-semantic-color-accent-strong);
+  background: var(--ds-semantic-color-surface-info);
+  font: inherit;
+  font-size: var(--ds-semantic-font-size-sm);
+  font-weight: var(--ds-semantic-font-weight-bold);
+}
+.catalog-reset:hover {
+  background: var(--ds-semantic-color-surface-soft);
+}
+
+.catalog-meta {
+  align-items: baseline;
+  gap: var(--ds-semantic-space-sm) var(--ds-semantic-space-lg);
+  margin: 0 0 var(--ds-semantic-space-lg);
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-sm);
+}
+.catalog-meta #trip-result-count {
+  color: var(--ds-semantic-color-text-primary);
+  font-weight: var(--ds-semantic-font-weight-bold);
+}
+
+.trip-card-grid {
+  gap: var(--ds-semantic-space-lg);
+}
+.trip-card {
+  overflow: hidden;
+  border-color: var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-lg);
+  box-shadow: var(--ds-semantic-shadow-card);
+  transition: border-color var(--ds-semantic-motion-fast) ease, box-shadow var(--ds-semantic-motion-fast) ease, transform var(--ds-semantic-motion-fast) ease;
+}
+.trip-card__media {
+  overflow: hidden;
+  background: var(--ds-semantic-color-surface-soft);
+}
+.trip-card__media img,
+.trip-card__placeholder {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+.trip-card__body {
+  display: flex;
+  min-height: 220px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.05rem 1.15rem 1.2rem;
+}
+.trip-card__body h3 {
+  margin: var(--ds-semantic-space-xs) 0 var(--ds-semantic-space-sm);
+  font-size: 1.35rem;
+  letter-spacing: -.025em;
+}
+.trip-card__context {
+  margin: 0 0 var(--ds-semantic-space-sm);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-compact);
+}
+.trip-card__summary {
+  margin: 0 0 var(--ds-semantic-space-sm);
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-body);
+}
+.trip-card__facts {
+  margin-top: auto;
+  padding-top: var(--ds-semantic-space-sm);
+}
+.trip-card__fact {
+  border: 1px solid var(--ds-semantic-color-border-subtle);
+  color: var(--ds-semantic-color-text-secondary);
+  background: var(--ds-semantic-color-surface-soft);
+  line-height: var(--ds-semantic-line-height-compact);
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .trip-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--ds-semantic-color-border-strong);
+    box-shadow: 0 12px 28px rgba(25, 35, 30, .08);
+  }
+  .trip-card__media img { transition: transform .4s ease; }
+  .trip-card:hover .trip-card__media img { transform: scale(1.025); }
+}
+@media (max-width: 640px) {
+  .trip-overview { margin-bottom: 2.5rem; }
+  .overview-stat { min-height: 96px; padding: .9rem; }
+  .overview-stat span { font-size: var(--ds-semantic-font-size-xs); }
+  .catalog-heading { margin-bottom: var(--ds-semantic-space-lg); }
+  .catalog-controls { padding: var(--ds-semantic-space-md); }
+  .trip-card__body { min-height: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .trip-card { transition: none; }
+}
+
