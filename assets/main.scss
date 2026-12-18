@@ -975,6 +975,7 @@ img { border-radius: 12px; }
 .atlas-chip__value { min-width: 0; overflow-wrap: anywhere; }
 .atlas-chip__value { color: var(--ds-semantic-color-accent-strong); font-weight: var(--ds-semantic-font-weight-semibold); }
 .atlas-chip__note {
+  display: block;
   flex-basis: 100%;
   min-width: 0;
   color: var(--ds-semantic-color-text-secondary);
