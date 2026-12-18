@@ -413,7 +413,9 @@ Os chips de pratos e restaurantes apresentam somente ícone decorativo opcional 
 
 Rótulos de categoria usados para acessibilidade podem permanecer no nome acessível e no tooltip, sem virar texto visual adicional. Não passar parâmetros `note` ao include nem criar CSS local para conteúdo auxiliar. A aparência permanece centralizada em `components/chip.html`.
 
-**Histórico:** **3.22 — 18/12/2026:** adota o contrato enxuto de Chip com ícone e texto principal, sem conteúdo auxiliar.\n\n**3.23 — 18/12/2026:** documenta `InfoSection highlight` para orientação de busca/localização, sem inferir oferta confirmada.
+**Histórico:** **3.22 — 18/12/2026:** adota o contrato enxuto de Chip com ícone e texto principal, sem conteúdo auxiliar.
+
+**3.23 — 18/12/2026:** documenta `InfoSection highlight` para orientação de busca/localização, sem inferir oferta confirmada.
 
 ### Alertas gastronômicos — componente compartilhado
 
