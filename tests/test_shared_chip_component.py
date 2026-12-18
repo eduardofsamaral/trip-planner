@@ -31,7 +31,11 @@ def test_chip_styles_use_semantic_tokens_and_keep_domain_modifiers():
     assert ".atlas-chip {" in styles
     assert "border-radius: var(--ds-semantic-radius-pill)" in styles
     assert "background: var(--ds-semantic-color-surface-card)" in styles
-    assert ".food-card__chip {" in styles
-    assert ".restaurant-card--compact .restaurant-card__chip {" in styles
-    assert ".stay-card__indicators .stay-card__chip" in styles
+    shared = styles.split(".atlas-chip {", 1)[1].split(".atlas-chip__icon", 1)[0]
+    assert "padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm)" in shared
+    assert "border-radius: var(--ds-semantic-radius-pill)" in shared
+    assert "background: var(--ds-semantic-color-surface-card)" in shared
+    assert "font-size: var(--ds-semantic-font-size-xs)" in shared
+    assert ".restaurant-card--compact .restaurant-card__chip {" not in styles
+    assert ".stay-card__indicators .stay-card__chip {" not in styles
     assert ".stay-card__indicators .atlas-indicator--chip" not in styles
