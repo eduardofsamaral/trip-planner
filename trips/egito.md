@@ -650,7 +650,7 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
 
 {% capture saqqara_transport %}
 <div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚐</span><div><h5>Cairo/Gizé → Saqqara → Mênfis → Cairo/Gizé</h5><span class="transport-card__subtitle">Comparação de transporte · circuito de dia inteiro</span></div></div>
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚐</span><div><h4>Cairo/Gizé → Saqqara → Mênfis → Cairo/Gizé</h4><span class="transport-card__subtitle">Comparação de transporte · circuito de dia inteiro</span></div></div>
   <div class="transport-options" aria-label="Alternativas de transporte para Saqqara e Mênfis">
     <article class="transport-option transport-option--preferred">
       <div class="transport-option__top"><strong>Motorista privado com espera</strong><span class="transport-option__tag">Preferencial</span></div>
