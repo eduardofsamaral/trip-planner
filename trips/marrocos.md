@@ -242,7 +242,7 @@ days:
     overnight: "Fez"
     night: "1/4"
     note: "Confirmar duração efetiva, paradas e ponto final em Fez; chegada sem condução excessiva ou noturna."
-  - day: 9
+  - day: 10
     base: "Fez"
     kind: "Patrimônio e medina"
     title: "Fez el-Bali e principais monumentos"
@@ -251,7 +251,7 @@ days:
     transport_icon: "🚶"
     overnight: "Fez"
     night: "2/4"
-  - day: 10
+  - day: 11
     base: "Fez"
     kind: "Museus e cidade histórica"
     title: "Museu Al Batha e bairros históricos"
@@ -260,7 +260,7 @@ days:
     transport_icon: "🚕"
     overnight: "Fez"
     night: "3/4"
-  - day: 11
+  - day: 12
     base: "Fez"
     kind: "Bate-volta de dia inteiro"
     title: "Meknes e Volubilis"
@@ -270,7 +270,7 @@ days:
     overnight: "Fez"
     night: "4/4"
     note: "Não marcar trem intermunicipal ou voo no mesmo dia. Se a ligação rural não puder ser confirmada, priorizar Meknes e reavaliar Volubilis."
-  - day: 12
+  - day: 13
     base: "Rabat"
     kind: "Mudança de cidade-base"
     title: "Fez → Rabat"
@@ -279,7 +279,7 @@ days:
     transport_icon: "🚆"
     overnight: "Rabat"
     night: "1/3"
-  - day: 13
+  - day: 14
     base: "Rabat"
     kind: "Patrimônio urbano"
     title: "Kasbah dos Oudaias, Torre Hassan e Mausoléu"
@@ -288,7 +288,7 @@ days:
     transport_icon: "🚊"
     overnight: "Rabat"
     night: "2/3"
-  - day: 14
+  - day: 15
     base: "Rabat"
     kind: "Patrimônio arqueológico"
     title: "Chellah e tempo livre em Rabat"
@@ -298,7 +298,7 @@ days:
     overnight: "Rabat"
     night: "3/3"
     note: "Não combinar com a transferência para Casablanca. Confirmar horário sazonal e eventual ajuste durante o Ramadã antes de organizar a visita."
-  - day: 15
+  - day: 16
     base: "Rabat → Casablanca"
     kind: "Mudança de cidade-base"
     title: "Rabat → Casablanca e passeio leve"
@@ -308,7 +308,7 @@ days:
     overnight: "Casablanca"
     night: "1/2"
     note: "A transferência ocorre depois do dia completo em Rabat; não há necessidade de encaixar Chellah e trem no mesmo dia."
-  - day: 16
+  - day: 17
     base: "Casablanca"
     kind: "Arquitetura e visita guiada"
     title: "Mesquita Hassan II e Casablanca"
@@ -318,20 +318,20 @@ days:
     overnight: "Casablanca"
     night: "2/2"
     note: "Manter o transfer para CMN no dia seguinte; confirmar antecedência recomendada pelo voo e condições de trânsito."
-  - day: 17
+  - day: 18
     base: "Em trânsito / Recife"
     kind: "Retorno internacional"
     title: "Casablanca → Recife"
     summary: "Voo internacional de retorno, com conexão protegida, e chegada a Recife conforme a rota e os fusos do bilhete."
     transport: "Voo internacional"
     transport_icon: "✈️"
-  - day: 18
+  - day: 19
     base: "Margem opcional"
     kind: "Contingência"
     title: "Margem para conexões ou atrasos"
     summary: "Dia não programado. Usar apenas se a malha aérea, conexão protegida ou alteração operacional exigir; não é uma noite adicional aprovada."
     note: "Não incluir no calendário-base nem no orçamento sem necessidade real."
-  - day: 19
+  - day: 20
     base: "Margem opcional"
     kind: "Contingência"
     title: "Margem adicional de segurança"
