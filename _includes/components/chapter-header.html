@@ -19,10 +19,7 @@
       <span>{{ include.arrival | escape }}</span>
     </div>
   {% elsif include.context == "circuit" and include.route %}
-    <div class="trip-city-chapter__arrival trip-city-chapter__route">
-      {% if include.route_icon %}<img src="{{ include.route_icon | relative_url }}" alt="" aria-hidden="true">{% endif %}
-      <span>{{ include.route | escape }}</span>
-    </div>
+    {% include components/chip.html value=include.route icon=include.route_icon class="trip-city-chapter__route-chip" %}
   {% endif %}
 </header>
 {% else %}
