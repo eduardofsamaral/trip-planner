@@ -126,7 +126,7 @@ def test_lote_e_general_components_consume_existing_semantic_tokens():
     general = (
         ".home-hero", ".catalog-controls", ".trip-card", ".trip-overview",
         ".trip-timeline__card", ".transport-card", ".region-card",
-        ".atlas-caution", ".visa-status", ".practical-card",
+        ".atlas-caution", ".visa-card", ".practical-card",
     )
     blocks = []
     for selector, body in re.findall(r"([^{}]+)\{([^{}]*)\}", scss):
