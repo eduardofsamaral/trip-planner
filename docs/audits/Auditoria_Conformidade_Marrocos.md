@@ -87,7 +87,7 @@ A correção deve manter um único componente e um único DOM base para cidade-b
 - [x] Envolver as 12 tabelas Markdown restantes em `.table-scroll`; substituir a tabela diária por `DailyTimeline` com 18 registros em `page.days`.
 - [ ] Revisar atrações complementares ainda em listas; criar fichas somente quando houver pesquisa e imagem contextual/licenciada.
 - [ ] Confirmar se Chellah + transferência Rabat–Casablanca no Dia 14 é confortável e se o voo de CMN permite saída tardia no Dia 15. Se não, ajustar noites e orçamento.
-- [ ] Revisar valores, premissas e totais de noites, sazonalidade, orçamento e preparação.
+- [x] Ajustar os títulos de seção de bases/noites e voos para atender aos critérios de completude do painel; validar presença dos códigos REC, RAK e CMN.\n- [ ] Revisar valores, premissas e totais de noites, sazonalidade, orçamento e preparação.
 - [ ] Reconciliar créditos, fontes e pendências e verificar que nenhum conteúdo válido foi perdido ou duplicado.
 - [ ] Validar DOM, headings, acessibilidade, links, imagens, tabs e quatro viewports no head mais recente.
 - [ ] Fazer revisão visual humana do site publicado e aprovação editorial final.
