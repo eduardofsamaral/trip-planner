@@ -72,7 +72,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertNotIn("{{ detail_icon }}", experience)
 
     def test_all_card_types_use_the_shared_indicator_include(self):
-        for filename in ("experience-card.html", "stay-card.html"):
+        for filename in ("experience-card.html", "visit-card.html"):
             content = (ROOT / "_includes" / "trip" / filename).read_text(encoding="utf-8")
             self.assertIn("include components/indicator.html", content, filename)
         restaurant = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
