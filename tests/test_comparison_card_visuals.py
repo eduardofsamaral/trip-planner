@@ -252,7 +252,9 @@ class SharedVisualContractTests(unittest.TestCase):
     def test_info_section_is_shared_without_sharing_domain_content(self):
         info = (ROOT / "_includes" / "trip" / "info-section.html").read_text(encoding="utf-8")
         restaurant = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
-        self.assertIn('class="info-section {{ info_layout_class }} {{ info_class | escape }}"', info)
+        self.assertIn('info-section--{{ info_variant }} {{ info_layout_class }}', info)
+        self.assertIn('include.variant | default: "default"', info)
+        self.assertIn('info_variant == "highlight"', info)
         self.assertIn("info-section__title", info)
         self.assertIn("info-section__content", info)
         self.assertEqual(restaurant.count("include trip/info-section.html"), 6)
@@ -265,6 +267,17 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertIn(".info-section {", SCSS)
         self.assertIn(".info-section__title", SCSS)
         self.assertIn(".info-section__content", SCSS)
+
+    def test_info_section_supports_highlight_variant_without_alert_semantics(self):
+        info = (ROOT / "_includes" / "trip" / "info-section.html").read_text(encoding="utf-8")
+        food = (ROOT / "_includes" / "trip" / "food-card.html").read_text(encoding="utf-8")
+        self.assertIn('info-section--{{ info_variant }}', info)
+        self.assertIn('info_variant == "highlight"', info)
+        self.assertIn('variant="highlight" title=include.where_title', food)
+        self.assertNotIn('food-card__where', food)
+        self.assertIn('.info-section--highlight {', SCSS)
+        self.assertIn('border-left: 3px solid var(--ds-semantic-color-accent)', SCSS)
+        self.assertIn('.info-section--highlight .info-section__title', SCSS)
 
     def test_info_section_supports_stack_and_inline_content_layouts(self):
         info = (ROOT / "_includes" / "trip" / "info-section.html").read_text(encoding="utf-8")
