@@ -7,7 +7,8 @@
   {% endif %}
 {% endfor %}
 {% if chapter_base %}
-  {% capture chapter_eyebrow %}Cidade-base {{ chapter_number | prepend: '0' }}{% endcapture %}
+  {% capture default_chapter_eyebrow %}Cidade-base {{ chapter_number | prepend: '0' }}{% endcapture %}
+  {% assign chapter_eyebrow = include.eyebrow | default: default_chapter_eyebrow %}
   {% capture chapter_badge %}{{ chapter_base.nights }} {% if chapter_base.nights == 1 %}noite{% else %}noites{% endif %}{% endcapture %}
   {% assign chapter_title = include.title | default: chapter_base.name %}
   {% include components/chapter-header.html
