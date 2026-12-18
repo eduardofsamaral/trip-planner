@@ -28,5 +28,30 @@ for (const target of pages) {
       fullPage: true,
       animations: 'disabled',
     });
+
+    if (target.name === 'morocco') {
+      const groups = [
+        { id: 'marrakech', label: 'Marrakech' },
+        { id: 'atlas-sahara', label: 'Atlas–Saara' },
+        { id: 'fes', label: 'Fez' },
+        { id: 'rabat', label: 'Rabat' },
+        { id: 'casablanca', label: 'Casablanca' },
+      ];
+
+      for (const group of groups) {
+        await page.getByRole('tab', { name: group.label }).click();
+        await expect(page.locator('#visit-groups-panel-' + group.id)).toBeVisible();
+        const panelDimensions = await page.evaluate(() => ({
+          viewport: document.documentElement.clientWidth,
+          content: document.documentElement.scrollWidth,
+        }));
+        expect(panelDimensions.content, `horizontal overflow in ${group.id}`).toBeLessThanOrEqual(panelDimensions.viewport + 1);
+        await page.screenshot({
+          path: testInfo.outputPath(`morocco-${group.id}-${testInfo.project.name}.png`),
+          fullPage: true,
+          animations: 'disabled',
+        });
+      }
+    }
   });
 }
