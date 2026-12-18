@@ -39,9 +39,9 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn("stay.price", STAY)
         self.assertIn("stay.privacy", STAY)
         self.assertIn("stay.conditions", STAY)
-        self.assertIn('assign caution_level = stay.caution_level | default: "warning"', STAY)
-        self.assertIn('atlas-caution--{{ caution_level | escape }}', STAY)
-        self.assertIn('class="atlas-caution', STAY)
+        self.assertIn('severity=stay.caution_level', STAY)
+        self.assertIn('components/alert.html', STAY)
+        self.assertIn('class="stay-card__caution"', STAY)
         self.assertIn('class="stay-card__details"', STAY)
 
     def test_restaurant_image_is_larger_but_remains_column_limited(self):
@@ -305,7 +305,7 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertEqual(food.count("include trip/info-section.html"), 2)
         details_start = food.index('<details class="food-card__more">')
         details_end = food.index("</details>", details_start)
-        caution = food.index('class="atlas-caution atlas-caution--warning food-card__caution"')
+        caution = food.index('class="food-card__caution" severity="warning"')
         self.assertGreater(caution, details_end)
         self.assertNotIn("include.caution", food[details_start:details_end])
         self.assertIn("food-card__where", food)
