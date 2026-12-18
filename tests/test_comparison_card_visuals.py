@@ -337,6 +337,15 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertIn(".experience-card__detail {", SCSS)
         self.assertNotIn(".experience-card--feature .experience-card__detail {", SCSS)
 
+    def test_experience_card_highlights_only_itinerary_integration_guidance(self):
+        experience = (ROOT / "_includes" / "trip" / "experience-card.html").read_text(encoding="utf-8")
+        self.assertIn('experience_detail_title_normalized contains "encaixar no roteiro"', experience)
+        self.assertIn('experience_detail_title_normalized contains "integração ao roteiro"', experience)
+        self.assertIn('experience_detail_variant = "highlight"', experience)
+        self.assertIn('variant=experience_detail_variant', experience)
+        self.assertIn('assign experience_detail_variant = "default"', experience)
+        self.assertIn('Acesso, ingressos e custo', (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
+
     def test_experience_card_uses_info_section_without_changing_detail_hierarchy(self):
         experience = (ROOT / "_includes" / "trip" / "experience-card.html").read_text(encoding="utf-8")
         self.assertEqual(experience.count("include trip/info-section.html"), 1)
