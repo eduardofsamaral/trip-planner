@@ -62,32 +62,51 @@ test('Egypt: keyboard can enter and leave the page without a focus trap', async 
 
 const moroccoPath = '/trip-planner/trips/marrocos/';
 
-test('Morocco: WCAG 2.2 AA automated accessibility audit', async ({ page }, testInfo) => {
+test('Morocco: WCAG 2.2 AA automated accessibility audit across all visit groups', async ({ page }, testInfo) => {
   await page.goto(moroccoPath, { waitUntil: 'networkidle' });
 
-  const results = await new AxeBuilder({ page })
-    .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'])
-    .analyze();
+  const groups = [
+    { id: 'marrakech', label: 'Marrakech' },
+    { id: 'atlas-sahara', label: 'Atlas–Saara' },
+    { id: 'fes', label: 'Fez' },
+    { id: 'rabat', label: 'Rabat' },
+    { id: 'casablanca', label: 'Casablanca' },
+  ];
+  const reports = [];
+
+  for (const group of groups) {
+    await page.getByRole('tab', { name: group.label }).click();
+    await expect(page.locator('#visit-groups-panel-' + group.id)).toBeVisible();
+    const results = await new AxeBuilder({ page })
+      .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'])
+      .analyze();
+    reports.push({
+      group: group.id,
+      violations: results.violations.map((violation) => ({
+        id: violation.id,
+        impact: violation.impact,
+        description: violation.description,
+        help: violation.help,
+        helpUrl: violation.helpUrl,
+        nodes: violation.nodes.map((node) => ({
+          target: node.target,
+          html: node.html,
+          failureSummary: node.failureSummary,
+        })),
+      })),
+    });
+  }
 
   await testInfo.attach('axe-accessibility-results-morocco.json', {
-    body: JSON.stringify(results, null, 2),
+    body: JSON.stringify(reports, null, 2),
     contentType: 'application/json',
   });
 
-  const summary = results.violations.map((violation) => ({
-    id: violation.id,
-    impact: violation.impact,
-    description: violation.description,
-    help: violation.help,
-    helpUrl: violation.helpUrl,
-    nodes: violation.nodes.map((node) => ({
-      target: node.target,
-      html: node.html,
-      failureSummary: node.failureSummary,
-    })),
-  }));
-
-  expect(summary, JSON.stringify(summary, null, 2)).toEqual([]);
+  const violations = reports.flatMap((report) => report.violations.map((violation) => ({
+    group: report.group,
+    ...violation,
+  })));
+  expect(violations, JSON.stringify(violations, null, 2)).toEqual([]);
 });
 
 test('Morocco: tabs script is included exactly once', async ({ page }) => {
