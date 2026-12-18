@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.65
+**Versão:** 5.66
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -358,6 +358,19 @@ O painel de circuito deve refletir o encadeamento real da experiência. Pode inc
 - integração com a cidade-base de origem e a cidade-base de chegada.
 
 Não exigir bairros, transporte urbano ou subseções de cidade-base em um circuito. Não transformar cada parada em capítulo/tab independente, salvo quando se tornar efetivamente um agrupamento autônomo na rota.
+
+#### Gastronomia: localização e não duplicação
+
+- **Regra padrão:** organizar pratos, bebidas e restaurantes dentro do painel da cidade-base ou circuito em que a experiência pode ser vivida. Não criar seção transversal obrigatória.
+- **FoodCard:** pertence ao agrupamento geográfico pertinente. Identificar se o item é especialidade da cidade, regional, culinária nacional ou apenas popular no local; a localização do card não prova origem local.
+- **RestaurantCard:** pertence à cidade/agrupamento onde o estabelecimento está localizado. Não duplicar a ficha em painéis de outras cidades, mesmo que sirva um prato citado neles.
+- **Experiência transversal:** admitir síntese regional/nacional quando atravessar de fato vários agrupamentos e acrescentar valor cultural ou operacional. Manter as fichas detalhadas nos locais principais e usar referências cruzadas.
+- **Prato repetido:** manter uma ficha principal e referenciar a partir de outros painéis. Criar outra ficha somente para variação local relevante, com informação e fontes próprias.
+- **Evidência:** distinguir menu confirmado, oferta indicada não confirmada, especialista na culinária sem prato confirmado e não encontrado. Não inferir oferta pelo tipo ou reputação do restaurante.
+- **Lacunas:** não criar card vazio, restaurante hipotético ou seção de preenchimento. Texto curto de pistas gastronômicas é aceitável quando a pesquisa ainda não sustenta fichas completas.
+- **Hierarquia:** gastronomia continua visualmente secundária às atrações; alertas alimentares e evidências importantes permanecem visíveis.
+
+A Skill de Gastronomia mantém autoridade sobre pesquisa, campos, conteúdo e evidência dos cards. Esta Skill determina sua localização editorial e apresentação na página.
 
 #### Bate-voltas, passagens e conteúdo transversal
 
