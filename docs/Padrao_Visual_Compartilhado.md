@@ -6,7 +6,7 @@ permalink: /metodo/padrao-visual/
 
 # Padrão Visual Compartilhado — Planejador de Viagens
 
-**Versão:** 2.6  
+**Versão:** 2.7  
 **Escopo:** princípios visuais transversais para Planejamento Inteligente de Viagens, Guia de Atrações por Cidade e Guia de Gastronomia Local, tanto em uso conjunto quanto isolado.
 
 > Este documento define critérios de qualidade visual e editorial que atravessam as diferentes entregas. Não define a arquitetura de publicação do site, não prescreve HTML/CSS/Liquid e não substitui as regras específicas das Skills de planejamento, atrações, gastronomia ou apresentação editorial.
@@ -40,6 +40,22 @@ Sempre que houver imagens pertinentes e tecnicamente utilizáveis, escolher a fo
 Não criar galerias repetitivas nem incluir imagens apenas para preencher espaço. Se não houver imagem utilizável, não inventar nem usar fotografia enganosa: manter uma apresentação textual clara e registrar a limitação quando ela for relevante.
 
 A quantidade, sequência, dimensões e comportamento de galerias, mapas e fichas em cada página são definidos pela Skill responsável pela entrega e, no site, pela Skill de Apresentação Editorial de Roteiros.
+
+
+### 3.1 Relevância da imagem de capa
+
+A imagem de capa de uma viagem deve ser escolhida pela relação com a experiência planejada, não apenas por sua beleza ou por representar genericamente o país.
+
+- **Aderência obrigatória:** o lugar, a atração ou a paisagem fotografada deve pertencer à rota-base vigente ou representar uma experiência explicitamente incluída. Não usar destino que apareça somente como alternativa, extensão não aprovada ou possibilidade futura.
+- **Ordem de preferência:** atração emblemática incluída na rota → paisagem/experiência distintiva do percurso → cidade-base com elemento reconhecível → composição de destinos legível → imagem ampla da região somente como último recurso.
+- **Representatividade:** em roteiros multicidades ou multinacionais, selecionar o elemento que melhor comunique o diferencial do percurso; não escolher automaticamente a capital, a primeira cidade ou o destino mais famoso.
+- **Qualidade e leitura:** preferir fotografia nítida, assunto principal claro, resolução adequada e composição horizontal que continue reconhecível em recortes de cards. Evitar imagens genéricas, clichês sem contexto, baixa resolução, marca d'água e duplicatas.
+- **Direitos:** autor, página específica de origem e licença/condição de uso devem ser verificáveis para o arquivo exato. Licença incerta não é licença presumida.
+- **Acessibilidade:** alt text descreve o que está visível na fotografia, sem inferências nem palavras-chave artificiais. Crédito e legenda complementam o texto alternativo, não o substituem.
+- **Provisório:** uma capa provisória ainda deve ser pertinente e licenciável; a condição provisória indica refinamento editorial pendente, não autorização ou verificação pendente. Se não houver imagem adequada, usar fallback neutro.
+- **Separação de funções:** a capa comunica a identidade da viagem no catálogo; a galeria de abertura amplia o contexto e apresenta a diversidade do percurso. Não repetir imagens sem ganho informativo.
+
+A Skill de Apresentação Editorial de Roteiros define a aplicação técnica no catálogo, os metadados e o comportamento visual. Este padrão estabelece os critérios editoriais compartilhados.
 
 ## 4. Qualidade e confiabilidade das imagens
 
