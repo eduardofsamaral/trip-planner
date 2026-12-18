@@ -266,7 +266,7 @@ Valores e pendências de ingressos estão no planejamento transversal e no orça
 - Evitar voo internacional no mesmo dia em que o circuito chega a Fez.
 - Se houver sensibilidade a estradas sinuosas ou longos trajetos, escolher a versão de 5 dias ou retirar Essaouira/Chefchaouen.
 
-#### Fichas de atrações
+#### Marrakech — ficha de atração
 
 {% capture mar_exp_1_caption %}
 Foto: Adam Harangozó, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Bahia_Palace_001.jpg'>origem e licença</a>.
@@ -329,6 +329,8 @@ Funcionamento publicado: 09h–17h. Reconfirmar antes da visita.
   detail6_title="Como encaixar no roteiro"
   detail6_content=mar_exp_1_fit%}
 
+#### Circuito do Atlas e Saara — ficha de atração
+
 {% capture mar_exp_2_caption %}
 Foto: ThartmannWiki, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Erg_Chebbi.jpg'>origem e licença</a>.
 {% endcapture %}
@@ -375,6 +377,8 @@ Visita no circuito itinerante de quatro dias/3 noites Marrakech–Fez; não é b
   detail5_content=mar_exp_2_comfort
   detail6_title="Como encaixar no roteiro"
   detail6_content=mar_exp_2_fit%}
+
+#### Fez e arredores — fichas de atrações
 
 {% capture mar_exp_3_caption %}
 Foto: Yuliya Boda, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Medina_of_Fez.jpg'>origem e licença</a>.
@@ -531,6 +535,8 @@ Funcionamento publicado: 09h–17h. Reconfirmar antes da visita.
   detail6_title="Como encaixar no roteiro"
   detail6_content=mar_exp_5_fit%}
 
+#### Rabat — ficha de atração
+
 {% capture mar_exp_6_caption %}
 Foto: P. Hughes, Wikimedia Commons, CC BY 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Morocco_-_Kasbah_of_the_Udayas.jpg'>origem e licença</a>.
 {% endcapture %}
@@ -585,6 +591,8 @@ Funcionamento publicado: 09h–20h. Reconfirmar antes da visita.
   detail5_content=mar_exp_6_comfort
   detail6_title="Como encaixar no roteiro"
   detail6_content=mar_exp_6_fit%}
+
+#### Casablanca — ficha de atração
 
 {% capture mar_exp_7_caption %}
 Foto: Ayman.mesa25, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg'>origem e licença</a>.
