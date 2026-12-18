@@ -211,6 +211,31 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn("Pode ser acrescentada ao bate-volta principal a Meknes no Dia 12", self.trip)
         self.assertNotIn("Volubilis no Dia 11", self.trip)
 
+    def test_pilot_scope_preserves_route_nights_and_budget_suspension(self):
+        self.assertEqual(len(re.findall(r"(?m)^  - day: \\d+$", self.trip)), 20)
+        self.assertIn("16 noites no destino", self.trip)
+        self.assertIn("18 dias-base", self.trip)
+        self.assertIn("dias 19–20 são margens opcionais", self.trip)
+        self.assertIn("Orçamento atual:** suspenso", self.trip)
+        self.assertNotIn("Orçamento-base pendente de revisão", self.trip)
+
+    def test_intercity_transport_gaps_are_explicitly_unresolved(self):
+        for route in ("Fez → Rabat", "Rabat → Casablanca", "Centro de Casablanca → aeroporto CMN"):
+            self.assertIn(route, self.trip)
+        self.assertIn("não existe comparação porta a porta equivalente", self.trip)
+        self.assertIn("primeira partida útil", self.trip)
+
+    def test_public_sections_do_not_contain_editorial_audit_notes(self):
+        public_sections = re.findall(r"<!-- PUBLIC:START -->([\\s\\S]*?)<!-- PUBLIC:END -->", self.trip)
+        self.assertTrue(public_sections)
+        for section in public_sections:
+            self.assertNotRegex(section, r"(?i)auditoria editorial|nota de implementação|migração editorial")
+
+    def test_food_sections_do_not_claim_unverified_local_offers(self):
+        self.assertIn("Não há ficha de prato ou restaurante local a acrescentar", self.trip)
+        self.assertIn("Chá marroquino de hortelã", self.trip)
+
+
 
 if __name__ == "__main__":
     unittest.main()
