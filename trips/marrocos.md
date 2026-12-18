@@ -370,7 +370,7 @@ Comparar primavera e outono, especialmente abril–maio e setembro–outubro, ve
 ##### Comparativo sazonal — período principal x alternativo
 **Data da comparação:** 11/12/2026. **Escopo comum:** duas pessoas, hospedagem confortável, excursão compartilhada superior de 4 dias/3 noites pelo Atlas e Saara, chegada por Marrakech e retorno por Casablanca, roteiro de 18–20 dias porta a porta desde/para Recife.
 
-<div class="table-scroll" role="region" tabindex="0" markdown="1">
+<div class="table-scroll" tabindex="0" markdown="1">
 
 | Critério | Principal — outono/2027 | Alternativo — primavera/2027 |
 |---|---|---|
@@ -382,7 +382,7 @@ Comparar primavera e outono, especialmente abril–maio e setembro–outubro, ve
 
 </div>
 
-<div class="table-scroll" role="region" tabindex="0" markdown="1">
+<div class="table-scroll" tabindex="0" markdown="1">
 
 | Categoria | Comparação principal x alternativa |
 |---|---|
@@ -429,7 +429,7 @@ Depois de Fez, a recomendação é seguir de trem para Rabat e, em seguida, para
 
 #### Cidades-base e noites
 
-<div class="table-scroll" role="region" tabindex="0" markdown="1">
+<div class="table-scroll" tabindex="0" markdown="1">
 
 | Cidade-base / etapa | Noites | Foco | Avaliação |
 |---|---:|---|---|
@@ -445,7 +445,7 @@ Depois de Fez, a recomendação é seguir de trem para Rabat e, em seguida, para
 
 A tabela resume apenas excursões com retorno à mesma hospedagem. Etapas itinerantes e extensões que exigem pernoite não são classificadas como bate-voltas.
 
-<div class="table-scroll" role="region" tabindex="0" markdown="1">
+<div class="table-scroll" tabindex="0" markdown="1">
 
 | Cidade-base | Destino | Foco | Tempo estimado por sentido | Avaliação |
 |---|---|---|---|---|
@@ -1845,7 +1845,7 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 
 As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou bebidas**, não fotografias de fachadas, interiores ou ambientes de restaurantes. Portanto, não devem ser usadas como imagem de um estabelecimento nem como prova de que ele serve o prato hoje. A avaliação por imagem é:
 
-<div class="table-scroll" role="region" tabindex="0" markdown="1">
+<div class="table-scroll" tabindex="0" markdown="1">
 
 | Imagem atual | O que representa | Decisão editorial |
 |---|---|---|
@@ -1875,7 +1875,7 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 Classificação preliminar com base na rota e nos acessos descritos neste documento; reconfirmar operação antes da visita.
 
-<div class="table-scroll" role="region" tabindex="0" markdown="1">
+<div class="table-scroll" tabindex="0" markdown="1">
 
 | Atração / grupo | Classe | Acesso autônomo | Excursão/serviço | Tempo útil e observações | Custos, sazonalidade e pendências |
 |---|---|---|---|---|---|
@@ -1982,7 +1982,7 @@ Referência publicada para excursão compartilhada de 4 dias/3 noites, Marrakech
 
 Valores para adultos estrangeiros; preços podem mudar até 2027. O total abaixo não inclui guias privados nem deslocamentos.
 
-<div class="table-scroll" role="region" tabindex="0" markdown="1">
+<div class="table-scroll" tabindex="0" markdown="1">
 
 | Atração | MAD por pessoa | MAD casal | Observação |
 |---|---:|---:|---|
@@ -1997,7 +1997,7 @@ Valores para adultos estrangeiros; preços podem mudar até 2027. O total abaixo
 
 O Le Jardin Secret (100 MAD por pessoa) e o Museu Yves Saint Laurent (140 MAD por pessoa) são opcionais; juntos acrescentariam 480 MAD para o casal, cerca de R$ 269. Jemaa el-Fna, souks e exterior da Koutoubia são gratuitos.
 
-<div class="table-scroll" role="region" tabindex="0" markdown="1">
+<div class="table-scroll" tabindex="0" markdown="1">
 
 | Atração | MAD por pessoa | MAD casal | Observação |
 |---|---:|---:|---|
@@ -2011,7 +2011,7 @@ O Le Jardin Secret (100 MAD por pessoa) e o Museu Yves Saint Laurent (140 MAD po
 
 </div>
 
-<div class="table-scroll" role="region" tabindex="0" markdown="1">
+<div class="table-scroll" tabindex="0" markdown="1">
 
 | Atração | MAD por pessoa | MAD casal | Observação |
 |---|---:|---:|---|
@@ -2022,7 +2022,7 @@ O Le Jardin Secret (100 MAD por pessoa) e o Museu Yves Saint Laurent (140 MAD po
 
 </div>
 
-<div class="table-scroll" role="region" tabindex="0" markdown="1">
+<div class="table-scroll" tabindex="0" markdown="1">
 
 | Atração | MAD por pessoa | MAD casal | Observação |
 |---|---:|---:|---|
@@ -2035,7 +2035,7 @@ O Le Jardin Secret (100 MAD por pessoa) e o Museu Yves Saint Laurent (140 MAD po
 
 O roteiro definido contempla 3 noites em Marrakech, 3 noites durante a excursão (incluídas no pacote), 4 noites em Fez, 3 noites em Rabat e 2 noites em Casablanca: 15 noites no destino, sendo 12 fora da excursão. A saída de Fez para Rabat ocorre no Dia 12; Chellah ocupa o Dia 14 inteiro e a transferência para Casablanca fica para o Dia 15.
 
-<div class="table-scroll" role="region" tabindex="0" markdown="1">
+<div class="table-scroll" tabindex="0" markdown="1">
 
 | Categoria | Provisão para o casal | Premissas |
 |---|---:|---|
@@ -2047,7 +2047,7 @@ O roteiro definido contempla 3 noites em Marrakech, 3 noites durante a excursão
 
 </div>
 
-<div class="table-scroll" role="region" tabindex="0" markdown="1">
+<div class="table-scroll" tabindex="0" markdown="1">
 
 | Categoria | Estimativa |
 |---|---:|
@@ -2168,7 +2168,7 @@ Os avisos oficiais consultados destacam furtos em áreas turísticas, assédio a
 
 Salvar estes números no celular e também em uma cópia offline. Ao ligar de um telefone estrangeiro, incluir o código do país quando aplicável; nos números curtos, discar diretamente.
 
-<div class="table-scroll" role="region" tabindex="0" markdown="1">
+<div class="table-scroll" tabindex="0" markdown="1">
 
 | Serviço | Número | Quando usar |
 |---|---:|---|
