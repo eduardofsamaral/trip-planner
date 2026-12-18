@@ -378,7 +378,7 @@ Comparar primavera e outono, especialmente abril–maio e setembro–outubro, ve
 | Marrakech, Fez, Rabat e Casablanca | Dias quentes a amenos e noites mais frescas; boa condição para medinas e visitas urbanas. | Também costuma oferecer dias amenos e noites frescas; possível maior variabilidade de chuva na primavera. |
 | Atlas e Saara | Outubro é especialmente favorável ao deserto; calor diurno mais controlado e noites frias. | Março–abril também é uma boa janela para o deserto; temperaturas podem ser agradáveis, com noites frias e possibilidade de vento/areia. |
 | Lotação | Boa temporada, com demanda internacional; datas exatas e festivais podem elevar preços. | Também é alta temporada; feriados e férias europeias podem pressionar voos e riads. |
-| Orçamento para o casal | **R$ 27.140–35.900** (estimativa atual; meta de planejamento R$ 32.000). | **R$ 27.100–36.500** (estimativa modelada de paridade, com pequena margem adicional para variação de hospedagem/voos; não é cotação). |
+| Orçamento para o casal | **R$ 28.700–38.300** (estimativa revisada; meta de planejamento R$ 34.000). | **R$ 28.700–38.800** (estimativa modelada de paridade com duas noites adicionais fora do pacote; não é cotação). |
 
 </div>
 
@@ -411,7 +411,7 @@ Comparar primavera e outono, especialmente abril–maio e setembro–outubro, ve
 
 #### Orçamento resumido e custo-benefício
 
-**Orçamento-base vigente para duas pessoas:** **R$ 27.140–35.900**, com provisões para voos multi-city, excursão compartilhada superior de 4 dias/3 noites, doze noites de hospedagem fora do pacote, alimentação, trens, atrações, seguro e despesas. A meta de planejamento indicada é R$ 32.000, com teto de segurança aproximado de R$ 36.000. Valores são estimativas baseadas em referências de dezembro de 2026, não cotação para datas específicas. Não inclui Essaouira, Chefchaouen, excursões privadas ou compras.
+**Orçamento-base revisado para duas pessoas:** **R$ 28.700–38.300**, com provisões para voos multi-city, excursão compartilhada superior de 4 dias/3 noites, doze noites de hospedagem fora do pacote, alimentação, trens, atrações, seguro e despesas. A meta de planejamento indicada é R$ 34.000, com teto de segurança aproximado de R$ 39.000. O acréscimo reflete duas noites adicionais fora da excursão e dois dias de alimentação/mobilidade; estimativa proporcional, não cotação. Valores são estimativas baseadas em referências de dezembro de 2026, não cotação para datas específicas. Não inclui Essaouira, Chefchaouen, excursões privadas ou compras.
 
 #### Rota detalhada e sequência geográfica
 
@@ -2231,7 +2231,7 @@ As referências de passagens (KAYAK/Trip.com), excursão, ingressos e câmbio fo
 1. **Essaouira (2 noites):** extensão costeira agradável, mas exige retornar a Marrakech antes de seguir para o circuito do deserto, ou reorganizar a ordem. Acrescenta aproximadamente 2–3 dias contando deslocamentos; incluir se o total permanecer confortável.
 2. **Chefchaouen (2 noites):** extensão ao norte, possível a partir de Fez, mas acrescenta estrada e deslocamento; priorizar apenas se a cidade azul for um interesse forte.
 3. **Meknes e Volubilis:** melhor como bate-volta de Fez, evitando trocar de hotel.
-4. **Rabat e Casablanca:** agora fazem parte do roteiro principal: 2 noites em Rabat e 1 em Casablanca, com deslocamento ferroviário entre Fez, Rabat e Casablanca. Se os voos exigirem, aumentar Casablanca para 2 noites.
+4. **Rabat e Casablanca:** agora fazem parte do roteiro principal: 3 noites em Rabat e 2 em Casablanca, com deslocamento ferroviário entre Fez, Rabat e Casablanca. A distribuição prioriza Chellah em dia integral e mantém margem antes do voo internacional.
 5. **Ouarzazate:** incluir como parada no percurso do deserto, não como bate-volta independente desde Marrakech.
 
 #### Pendências para a próxima rodada
@@ -2242,7 +2242,7 @@ As referências de passagens (KAYAK/Trip.com), excursão, ingressos e câmbio fo
 - Pesquisar e comparar hospedagens por base segundo o checklist da seção 4; ainda não há shortlist verificada.
 - Reconfirmar preços de atrações, horários, trens ONCF, vistos, segurança, clima do Atlas e contatos de emergência antes de reservar.
 - Manter Essaouira e Chefchaouen como extensões não incluídas até decisão expressa; qualquer inclusão exige recalcular duração e orçamento.
-- Verificar se a margem de 17–18 dias será necessária após a escolha dos voos.
+- Verificar se a margem de 18–19 dias será necessária após a escolha dos voos.
 
 <!-- PUBLIC:END -->
 
