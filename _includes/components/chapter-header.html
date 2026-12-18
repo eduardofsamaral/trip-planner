@@ -6,7 +6,7 @@
   </div>
   <div class="trip-visit-chapter__identity">
     <div class="trip-visit-chapter__copy">
-      <h5 id="{{ include.id | default: 'visit' | escape }}-title">{{ include.title | escape }}</h5>
+      <h3 id="{{ include.id | default: 'visit' | escape }}-title">{{ include.title | escape }}</h3>
       {% if include.description %}<p>{{ include.description | escape }}</p>{% endif %}
     </div>
   </div>
