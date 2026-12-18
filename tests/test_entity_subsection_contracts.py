@@ -41,8 +41,8 @@ def test_restaurant_cards_keep_practical_sections_separate_and_ordered():
     assert cards, "Expected at least one RestaurantCard in trip sources"
     expected = {
         "detail1_title": "Oferta e menu",
-        "detail2_title": "Funcionamento",
-        "detail3_title": "Preços",
+        "detail2_title": "Preços",
+        "detail3_title": "Funcionamento",
         "detail4_title": "Pagamento",
     }
     for card in cards:
@@ -57,9 +57,9 @@ def test_experience_cards_use_canonical_titles_in_canonical_order():
         "O que observar",
         "Percurso e experiências",
         "Acesso, ingressos e custo",
+        "Horário de funcionamento",
         "Conforto e cuidados",
         "Como encaixar no roteiro",
-        "Horário de funcionamento",
     ]
     rank = {title: index for index, title in enumerate(canonical)}
     cards = [
@@ -101,6 +101,7 @@ def test_region_and_stay_cards_enforce_their_fixed_subsection_titles():
     assert "region.tradeoff_label" not in region
     assert "Acesso e posição no roteiro" in region
     assert "Conveniência cotidiana" in region
+    assert region.index("Limitações e deslocamentos") < region.index("Conveniência cotidiana")
     assert "Preço e datas" in stay
     assert "Quarto e privacidade" in stay
 
@@ -110,9 +111,11 @@ def test_egypt_restaurants_do_not_merge_functioning_prices_and_payment():
     blocks = include_blocks(egypt, "restaurant-card")
     assert blocks
     for block in blocks:
-        assert field_values(block, "detail2_title") == ["Funcionamento"]
-        assert field_values(block, "detail3_title") == ["Preços"]
+        assert field_values(block, "detail2_title") == ["Preços"]
+        assert field_values(block, "detail3_title") == ["Funcionamento"]
         assert field_values(block, "detail4_title") == ["Pagamento"]
+    renderer = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
+    assert renderer.index("include.detail3_title") < renderer.index("restaurant_contact_title") < renderer.index("include.detail4_title")
     assert 'detail2_title="Funcionamento, preços e pagamento"' not in egypt
 
 
