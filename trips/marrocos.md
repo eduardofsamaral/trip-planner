@@ -1564,6 +1564,13 @@ Peixes e frutos do mar, r’fissa, tajines e pastelaria marroquina são referên
 - **Madraça Ben Youssef, Marrakech:** Marco Almbauer, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Medersa_Ben_Youssef_Madrasa_Marrakesh.jpg), CC BY-SA 4.0.
 - **Jardim Majorelle, Marrakech:** Haimed mohamed, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Jardin_Majorelle_marrakech.jpg), CC BY-SA 4.0.
 
+- **Museu Al Batha, Fez:** R Prazeres, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dar_Batha_DSCF2788.jpg), CC BY-SA 4.0.
+- **Madraça Bou Inania, Fez:** JasmineartGallery, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bou_Inania_Madrasa_Fes.jpg), CC0 1.0.
+- **Curtumes Chouara, Fez:** Houssain tork, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:La_Chouara_Tannery.jpg), CC BY-SA 4.0.
+- **Torre Hassan, Rabat:** Abderrahmane ALAMRANI, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hassan_Tower_Rabat.jpg), CC BY-SA 4.0.
+- **Chellah, Rabat:** Sherif217, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chellah,_Rabat.jpg), CC BY-SA 4.0.
+- **Arquitetura Art Déco, Casablanca:** Sandra Cohen-Rose e Colin Rose, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Casablanca_Art_Deco_(5540363947).jpg), CC BY-SA 2.0.
+
 As imagens não foram alteradas. CC BY requer atribuição; CC BY-SA também exige licença compatível para adaptações. Conferir a página de origem antes de reutilizar fora deste documento.
 
 </details>
