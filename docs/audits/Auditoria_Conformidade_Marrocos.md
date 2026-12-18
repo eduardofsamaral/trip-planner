@@ -43,6 +43,7 @@ Arquivo auditado: `trips/marrocos.md`, branch `main`, blob `a89083d4764759dbb6e8
 |---|---|---|
 | Visão geral e decisão | Premissas, atratividade, sazonalidade, viabilidade | Resumo conciso + componentes de decisão; evitar duplicar detalhes que pertencem aos painéis |
 | Distribuição de noites | Tabela de bases/circuito, justificativas e total de noites | Mantida como comparação tabular responsiva; 13 noites no destino, com 10 em cidades-base e 3 no circuito. A compatibilidade com o calendário depende do voo de saída de CMN |
+| Bate-voltas | Resumo de Meknes + Volubilis imediatamente após a tabela de noites; ficha detalhada `VisitCard` dentro de Fez | A tabela de visão geral não duplica a comparação detalhada; extensões com pernoite e circuito continuam separados |
 | Hospedagem | Critérios gerais e checklist transversais; áreas prioritárias em `RegionCard` por cidade-base; sem shortlist verificada | Não criar recomendações de propriedades ou reservas; manter requisitos de quarto e banheiro privativos |
 | Rota e duração | Narrativa da sequência geográfica e trechos ferroviários | Preservar como visão de conjunto; distinguir circuito itinerante de deslocamentos entre bases |
 | Gastronomia | Referências locais nos painéis; duas `FoodCard` nacionais permanecem transversais; Restaurant Argana no painel de Marrakech | Completar somente com restaurantes e pratos verificados, sem repetir fichas nacionais |
@@ -79,15 +80,16 @@ A correção deve manter um único componente e um único DOM base para cidade-b
 - [x] Identificação das lacunas por agrupamento e dos conteúdos transversais.
 - [x] Corrigir o cabeçalho compartilhado: circuito usa a estrutura e a escala de CityChapter; modificador semântico restrito a `context="circuit"`.
 - [x] Consolidar transporte local de Marrakech, Fez, Rabat e Casablanca dentro dos painéis, reutilizando o padrão existente `transport-card`.
-- [x] Mover a comparação Meknes–Volubilis para um `VisitCard` dentro de Fez.
+- [x] Mover a comparação Meknes–Volubilis para um `VisitCard` dentro de Fez e adicionar o resumo de bate-volta imediatamente após a tabela de bases/noites, conforme a Skill de planejamento.
 - [x] Mover a comparação e as etapas rodoviárias do Atlas–Saara para o painel do circuito; manter no planejamento transversal apenas conexões internacionais e intermunicipais.
 - [x] Distribuir referências gastronômicas específicas por agrupamento; manter as duas fichas de pratos nacionais na seção transversal.
 - [x] Migrar critérios territoriais de hospedagem para `RegionCard` dentro de cada cidade-base; manter requisitos de privacidade, checklist e ausência de shortlist como premissas transversais.
 - [x] Migrar 17 atrações prioritárias para `ExperienceCard`, com imagem específica, alt, legenda, crédito e licença identificados.
-- [x] Envolver as 12 tabelas Markdown restantes em `.table-scroll`; substituir a tabela diária por `DailyTimeline` com 18 registros em `page.days`.
+- [x] Envolver as 13 tabelas Markdown restantes em `.table-scroll`; substituir a tabela diária por `DailyTimeline` com 18 registros em `page.days`.
 - [ ] Revisar atrações complementares ainda em listas; criar fichas somente quando houver pesquisa e imagem contextual/licenciada.
 - [ ] Confirmar se Chellah + transferência Rabat–Casablanca no Dia 14 é confortável e se o voo de CMN permite saída tardia no Dia 15. Se não, ajustar noites e orçamento.
-- [x] Ajustar os títulos de seção de bases/noites e voos para atender aos critérios de completude do painel; validar presença dos códigos REC, RAK e CMN.\n- [ ] Revisar valores, premissas e totais de noites, sazonalidade, orçamento e preparação.
+- [x] Ajustar os títulos de seção de bases/noites e voos para atender aos critérios de completude do painel; validar presença dos códigos REC, RAK e CMN.
+- [ ] Revisar valores, premissas e totais de noites, sazonalidade, orçamento e preparação.
 - [ ] Reconciliar créditos, fontes e pendências e verificar que nenhum conteúdo válido foi perdido ou duplicado.
 - [ ] Validar DOM, headings, acessibilidade, links, imagens, tabs e quatro viewports no head mais recente.
 - [ ] Fazer revisão visual humana do site publicado e aprovação editorial final.
