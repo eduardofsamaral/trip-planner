@@ -190,6 +190,18 @@ O catálogo de componentes de cada produto ou projeto deve permanecer em documen
 
 [Catálogo de Componentes do Planejador de Viagens](./Catalogo_de_Componentes.md) — referência das implementações e contratos específicos deste projeto.
 
+
+
+### 6.7 Biblioteca interna de componentes
+
+A biblioteca de componentes do produto pode ser organizada, extraída e estabilizada dentro do próprio repositório sem exigir um segundo projeto consumidor. A decisão de manter componentes visuais separados dos componentes de domínio é arquitetural e independe de distribuição externa.
+
+- Componentes visuais definem apresentação, API, estados e acessibilidade; não interpretam regras de viagem.
+- Componentes de domínio interpretam dados e regras do Planejador e compõem componentes visuais.
+- Padrões de composição documentam arranjos recorrentes sem exigir extração de código.
+- Componentes especializados não devem ser generalizados apenas por semelhança visual.
+- Publicar pacote, registry ou repositório independente é uma decisão posterior, baseada em necessidade concreta de distribuição e manutenção.
+
 ## 7. Estados, prioridade e alertas
 
 Manter separados os seguintes conceitos:
@@ -352,6 +364,8 @@ A validação deve combinar camadas complementares:
 A aprovação de uma migração deve registrar testes executados, resultados, limitações e evidências visuais. Não declarar validação visual se apenas testes estáticos foram executados.
 
 ## 13. Processo de migração e governança
+
+A evolução da biblioteca interna pode ocorrer no mesmo repositório e não depende de um segundo consumidor. Distribuição externa não é consequência automática da extração interna.
 
 Cada migração deve seguir esta sequência:
 
