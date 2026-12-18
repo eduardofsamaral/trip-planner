@@ -100,6 +100,7 @@ A consistência editorial é obrigatória **entre entidades do mesmo tipo**, nã
 | **ExperienceCard — atração/experiência** | O que observar → Percurso e experiências → Acesso, ingressos e custo → Horário de funcionamento → Conforto e cuidados → Como encaixar no roteiro |
 | **VisitCard — bate-volta/excursão** | Percurso, alternativas e condições |
 | **StayCard — hospedagem** | Preço e datas → Quarto e privacidade; condições e pendências usam Alert |
+| **StatusCard — entrada/visto** | Modalidade de entrada → Custo do visto → Validade do passaporte → Documentos de entrada |
 | **RegionCard — bairro/região** | Acesso e posição no roteiro → Limitações e deslocamentos → Conveniência cotidiana |
 
 Os contratos de dados continuam específicos dos componentes de domínio. `InfoSection` compartilha apenas a apresentação de título, ícone e conteúdo; não escolhe, traduz, infere ou altera os nomes das subseções. O Catálogo de Componentes registra o contrato visual, enquanto as Skills especializadas definem a semântica e os campos de cada tipo.
@@ -1238,6 +1239,7 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
   - O mapeamento fica no include de domínio `trip/section-icon.html`, que recebe domínio e título e devolve o asset correspondente. Títulos não reconhecidos usam `info.svg` como fallback neutro.
   - Títulos e conteúdos continuam independentes dos ícones; reorganizar ou inserir subseções não pode alterar sua representação semântica.
   - `StayCard` mantém seus ícones diretamente associados aos campos fixos de preço e acomodação. `InfoSection` continua estritamente visual e apenas recebe o ícone resolvido pelo chamador.
+  - `StatusCard` usa `InfoSection` para os quatro fatos de entrada; o domínio `visa` resolve ícones por significado. Os quatro ícones são distintos dentro do cartão: `ticket.svg`, `price-tag.svg`, `calendar-check.svg` e `clipboard-check.svg`. Estado, fonte e reconfirmação permanecem fora dessas subseções.
   - Chips de pratos/bebidas, indicadores e demais ícones funcionais fora de subseções não são afetados.
 
 ### 5.54 — 17/12/2026: TripFacts reutiliza Indicator
