@@ -60,7 +60,7 @@ end_city: "Recife"
 
 ### Escopo excluído deste roteiro
 
-- Peru (Cusco, Vale Sagrado e Machu Picchu): consultar [Viagem 15 — Peru](15_peru.md).
-- Patagônia (Ushuaia, El Calafate e El Chaltén): consultar [Viagem 16 — Patagônia](16_patagonia.md).
+- Peru (Cusco, Vale Sagrado e Machu Picchu): consultar [Peru](peru.md).
+- Patagônia (Ushuaia, El Calafate e El Chaltén): consultar [Patagônia](patagonia.md).
 
 A separação evita combinar regiões distantes e permite planejar três viagens independentes, cada uma respeitando o limite de 30 dias corridos porta a porta.
