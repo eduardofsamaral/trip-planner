@@ -41,6 +41,17 @@ class TabsComponentContractTests(unittest.TestCase):
         for anchor in ("cairo-gize", "aswan", "luxor", "cairo-connection"):
             self.assertIn(f'id="{anchor}"', self.trip)
 
+    def test_tab_and_panel_aria_relationships_are_bidirectional(self):
+        # Liquid composes each tab's ID and controls target from the caller's
+        # stable component ID plus the matching panel key.
+        self.assertIn('id="{{ include.id | escape }}-tab-{{ tab_id | escape }}"', self.tabs)
+        self.assertIn('aria-controls="{{ include.id | escape }}-panel-{{ tab_id | escape }}"', self.tabs)
+        for city in ("cairo-gize", "aswan", "luxor"):
+            tab_id = f"city-base-tab-{city}"
+            panel_id = f"city-base-panel-{city}"
+            self.assertIn(f'id="{panel_id}"', self.trip)
+            self.assertIn(f'aria-labelledby="{tab_id}"', self.trip)
+
     def test_accessibility_keyboard_hash_and_progressive_enhancement_contract(self):
         for key in ("ArrowRight", "ArrowLeft", "Home", "End"):
             self.assertIn(f'"{key}"', self.script)
