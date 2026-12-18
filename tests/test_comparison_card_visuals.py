@@ -80,7 +80,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn('domain="experience" title=experience_detail_title', experience)
         self.assertNotIn('{% case slot %}', experience)
         info = (ROOT / "_includes" / "trip" / "info-section.html").read_text(encoding="utf-8")
-        self.assertIn("include.icon | relative_url", info)
+        self.assertIn("include.icon_src | relative_url", info)
         self.assertNotIn("{{ detail_icon }}", experience)
 
     def test_all_card_types_use_the_shared_indicator_include(self):
