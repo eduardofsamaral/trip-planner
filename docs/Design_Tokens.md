@@ -6,7 +6,7 @@ permalink: /metodo/design-tokens/
 
 # Design Tokens — Sistema Visual do Site
 
-**Versão:** 3.1  
+**Versão:** 3.2  
 **Fonte de implementação:** `assets/main.scss`, bloco `:root`. A nomenclatura vigente usa camadas `--ds-primitive-*`, `--ds-semantic-*` e papéis de tema `--theme-*`.  
 **Escopo:** tokens semânticos para a interface publicada. Não define a estrutura HTML nem o layout de componentes.
 
@@ -269,6 +269,8 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 - **2.8 — 17/12/2026:** Lote D da Issue #228: migra pesos, tracking e entrelinha recorrentes de `Card`, `ListItemCard` e `HighlightCard` para tokens funcionais; substitui cores neutras e informativas equivalentes nas variantes de prioridade e mantém local a combinação exclusiva de destaque imperdível. Estrutura, conteúdo, geometria e layouts de domínio preservados.
 
 ### Variante highlight de InfoSection
+
+**Histórico:** **3.2 — 18/12/2026:** explicita que `highlight` não altera a cor tipográfica do título; mantém `--ds-semantic-color-text-secondary` compartilhada com `default`.
 
 **Histórico:** **3.1 — 18/12/2026:** padroniza o exemplo gastronômico de `InfoSection` como “Onde encontrar”.
 
