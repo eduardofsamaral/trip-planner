@@ -1905,6 +1905,8 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 
 ### Roteiro diário de referência
 
+#### Linha do tempo diária — 19 dias
+
 {% include trip/daily-timeline.html days=page.days %}
 
 **Lógica da ordem:** Marrakech → travessia do Atlas e Saara → Fez → Rabat → Casablanca. O trecho do deserto é uma travessia de 4 dias, não um bate-volta. Fez–Rabat–Casablanca deve ser feito preferencialmente por trem, deixando o carro/motorista para o circuito do Atlas e Saara.
