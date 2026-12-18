@@ -5,14 +5,15 @@ permalink: /
 ---
 
 <section class="home-hero" aria-labelledby="home-title">
-  <div>
+  <div class="home-hero__copy">
     <p class="home-hero__eyebrow">Atlas digital de destinos e roteiros</p>
     <h1 id="home-title">Destinos que ganham forma. Viagens que fazem sentido.</h1>
     <p class="home-hero__lead">Um espaço para descobrir destinos, comparar possibilidades e transformar ideias em roteiros bem planejados — sem confundir pesquisa, planejamento e reserva.</p>
     <div class="home-hero__actions">
       <a class="atlas-button" href="#explorar-roteiros">Explorar viagens</a>
-      <a class="atlas-text-link" href="{{ '/atlas/' | relative_url }}">Abrir o Atlas mestre →</a>
+      <a class="atlas-text-link" href="{{ '/atlas/' | relative_url }}">Abrir o Atlas mestre <span aria-hidden="true">→</span></a>
     </div>
+    <p class="home-hero__note">Da primeira ideia ao roteiro pronto para viajar.</p>
   </div>
   <div class="home-hero__mosaic" aria-label="Paisagens de destinos presentes no planejamento">
     <figure>
