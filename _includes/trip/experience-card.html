@@ -61,7 +61,7 @@
             {% assign current_indicator_value = include[value_key] %}
             {% assign current_indicator_icon = include[icon_key] %}
             {% assign current_indicator_note = include[note_key] %}
-            {% include trip/indicator.html label=current_indicator_label value=current_indicator_value icon=current_indicator_icon note=current_indicator_note %}
+            {% include components/indicator.html label=current_indicator_label value=current_indicator_value icon=current_indicator_icon note=current_indicator_note %}
           {% endif %}
         {% endfor %}
       {% endfor %}

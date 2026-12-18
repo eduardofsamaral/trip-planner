@@ -6,7 +6,7 @@ permalink: /metodo/atracoes/
 
 # Skill — Guia de Atrações por Cidade
 
-**Versão:** 2.6  
+**Versão:** 2.7  
 **Finalidade:** pesquisar, selecionar, classificar e documentar atrações culturais, históricas, arquitetônicas, naturais e de lazer de qualquer cidade, com informação prática verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma Skill de planejamento de viagens. Não pressupõe que exista uma viagem, roteiro ou reserva.
@@ -353,3 +353,18 @@ Usar `trip/indicator.html` em todos os indicadores de atração. Texto à esquer
 Cada subseção de atração recebe um ícone específico, sem repetição dentro da mesma ficha: observar (olho), percurso/experiência (pegadas), acesso/ingressos (bilhete), conforto/cuidados (escudo), integração ao roteiro (rota), funcionamento (relógio), agenda/horário (calendário) e contexto complementar (informação). Ícones são decorativos, com `alt=""` e `aria-hidden="true"`; o título textual permanece obrigatório.
 
 - **2.6 — 17/12/2026:** alinha os detalhamentos de atrações ao contrato compartilhado de `InfoSection`, preservando o nível semântico contextual e a composição específica de `HighlightCard`.
+
+
+## Componente visual de indicadores — atualização 18/12/2026
+
+Todos os indicadores de atrações e visitas usam `components/indicator.html`. O contrato permanece rótulo, valor e nota à esquerda, ícone à direita e caixa retangular. Não criar variantes compactas de Chip dentro de Indicator; metadados em cápsula pertencem a `components/chip.html`.
+
+### Contrato vigente de Indicator — atualização 18/12/2026
+
+Os indicadores de atrações e visitas usam exclusivamente components/indicator.html: rótulo, valor e nota na coluna textual à esquerda; ícone contextual à direita; caixa retangular com tokens semânticos compartilhados. O componente não possui variante compacta do tipo Chip.
+
+Não substituir Indicator por Chip para economizar espaço nem criar CSS local que reproduza uma cápsula. Chip é reservado a metadados compactos; sua apresentação visual compartilhada não altera o contrato dos indicadores de duração estimada, funcionamento, quando visitar, ingresso/custo e esforço físico opcional. A presença de cada indicador continua condicionada à utilidade e à existência de informação sustentada.
+
+O componente de domínio fornece rótulo, valor, nota e ícone contextual; o componente visual controla a apresentação. Manter a ordem relativa definida nesta Skill, omitir informações não verificadas e validar quebra de conteúdo e leitura em telas estreitas.
+
+**Histórico:** **2.7 — 18/12/2026:** explicita a separação entre Indicator e Chip e consolida o uso exclusivo de Indicator nos fatos estruturados de atrações e visitas.

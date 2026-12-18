@@ -6,7 +6,7 @@ permalink: /metodo/sistema-de-design/
 
 # Skill — Sistema de Design
 
-**Versão:** 1.5  
+**Versão:** 1.6  
 **Projeto:** Planejador de Viagens  
 **Escopo:** governança da linguagem visual, tokens, temas, componentes visuais e validação da interface publicada.
 
@@ -190,6 +190,18 @@ O catálogo de componentes de cada produto ou projeto deve permanecer em documen
 
 [Catálogo de Componentes do Planejador de Viagens](./Catalogo_de_Componentes.md) — referência das implementações e contratos específicos deste projeto.
 
+
+
+### 6.7 Biblioteca interna de componentes
+
+A biblioteca de componentes do produto pode ser organizada, extraída e estabilizada dentro do próprio repositório sem exigir um segundo projeto consumidor. A decisão de manter componentes visuais separados dos componentes de domínio é arquitetural e independe de distribuição externa.
+
+- Componentes visuais definem apresentação, API, estados e acessibilidade; não interpretam regras de viagem.
+- Componentes de domínio interpretam dados e regras do Planejador e compõem componentes visuais.
+- Padrões de composição documentam arranjos recorrentes sem exigir extração de código.
+- Componentes especializados não devem ser generalizados apenas por semelhança visual.
+- Publicar pacote, registry ou repositório independente é uma decisão posterior, baseada em necessidade concreta de distribuição e manutenção.
+
 ## 7. Estados, prioridade e alertas
 
 Manter separados os seguintes conceitos:
@@ -353,6 +365,8 @@ A aprovação de uma migração deve registrar testes executados, resultados, li
 
 ## 13. Processo de migração e governança
 
+A evolução da biblioteca interna pode ocorrer no mesmo repositório e não depende de um segundo consumidor. Distribuição externa não é consequência automática da extração interna.
+
 Cada migração deve seguir esta sequência:
 
 1. Consultar a versão mais recente dos arquivos envolvidos.
@@ -392,4 +406,19 @@ Os componentes gerais devem consumir os tokens semânticos já existentes sempre
 
 Manter explicitamente distintos o estado operacional do roteiro, a prioridade editorial, os fatos descritivos de região e a severidade de alertas e condições decisórias. Não converter esses conceitos em Chip ou Indicator por conveniência visual. Conteúdo decisório permanece visível fora de disclosures. A preferência `prefers-reduced-motion` deve reduzir animações e transições não essenciais sem remover feedback ou estados.
 
-**Histórico:** **1.5 — 17/12/2026:** atualiza a nomenclatura tipográfica para `--ds-semantic-*` e consolida os limites de migração dos componentes gerais.
+**Histórico:** **1.6 — 18/12/2026:** define a biblioteca interna como objetivo independente de segundo consumidor e separa componentes visuais, componentes de domínio e distribuição externa.
+
+**1.5 — 17/12/2026:** atualiza a nomenclatura tipográfica para `--ds-semantic-*` e consolida os limites de migração dos componentes gerais.
+
+## 12. Contratos visuais compartilhados: Chip e Indicator
+
+A biblioteca interna mantém dois contratos distintos, sem variante híbrida:
+
+- **Chip** (_includes/components/chip.html): metadado compacto em cápsula, com ícone à esquerda quando aplicável, valor textual e nota opcional. Seu contrato visual compartilhado é definido uma única vez no componente e consumido por componentes de domínio. FoodCard, RestaurantCard e StayCard preservam conteúdo, rótulos, quantidade, ordem, notas e regras próprios; não devem criar sobrescritas locais de aparência.
+- **Indicator** (_includes/components/indicator.html): informação estruturada com rótulo, valor e nota à esquerda e ícone à direita, em caixa retangular. Não possui variante Chip. Atrações, visitas e TripFacts usam esse contrato quando o conteúdo for um indicador estruturado.
+
+A escolha depende da função da informação, não do domínio nem da semelhança superficial. Não converter um indicador em Chip apenas para compactá-lo, nem usar Indicator para metadados em cápsula. Componentes de domínio fornecem dados e contexto; componentes visuais controlam apresentação e acessibilidade.
+
+Na revisão de uma alteração, verificar todos os consumidores do contrato compartilhado, remover sobrescritas locais redundantes e validar quebra de texto, alinhamento, nomes acessíveis, tooltip complementar e comportamento em desktop/mobile. O padrão visual vigente de Chip usa os tokens semânticos documentados no catálogo; não copiar valores literais para as Skills.
+
+**Histórico:** **1.6 — 18/12/2026:** formaliza os contratos independentes de Chip e Indicator e a regra de unificação visual entre domínios.

@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.54
+**Versão:** 5.56
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -54,7 +54,7 @@ O layout recebe três grupos de informação, que não devem ser confundidos:
 - `status_label` e `status`: estado explícito do planejamento. O rótulo visível deve corresponder ao estado real; nunca usar linguagem que sugira reserva sem confirmação.
 - `gallery`: lista de imagens com `src`, `alt`, `caption`, `credit` e `source`. A origem deve permitir conferir autoria e licença; imagem sem validação não entra na galeria publicada.
 - `facts`: indicadores curtos com `label`, `value` e, quando necessário, `note`. Cada valor deve ter correspondência identificável no planejamento e data/base de referência quando for variável.
-- O resumo é renderizado pelo include compartilhado `trip/trip-facts.html`, composto por seis indicadores semânticos na ordem fixa: `duration`, `accommodation`, `base-cities`, `period`, `origin-return`, `budget`. Cada fato deve declarar sua chave estável; o ícone é resolvido pela chave, nunca pelo rótulo nem pela posição. Cada item reutiliza `trip/indicator.html`, mantendo o mesmo contrato visual das atrações e visitas. A grade é responsabilidade de `TripFacts`; não criar estilos locais para os indicadores. A observação geral do orçamento permanece fora da grade.
+- O resumo é renderizado pelo include compartilhado `trip/trip-facts.html`, composto por seis indicadores semânticos na ordem fixa: `duration`, `accommodation`, `base-cities`, `period`, `origin-return`, `budget`. Cada fato deve declarar sua chave estável; o ícone é resolvido pela chave, nunca pelo rótulo nem pela posição. Cada item reutiliza `components/indicator.html`, mantendo o mesmo contrato visual das atrações e visitas. A grade é responsabilidade de `TripFacts`; não criar estilos locais para os indicadores. A observação geral do orçamento permanece fora da grade.
 - `budget_note`: ressalva obrigatória quando o orçamento for estimado, histórico, incompleto ou ainda não reconciliado.
 - `map`: descrição, sequência e geometria da rota. A sequência deve refletir somente o percurso representado; extensões opcionais devem ser diferenciadas e não incorporadas silenciosamente à rota principal.
 - `bases`: cidades efetivamente usadas como base, com noites e função. Bate-voltas, paradas de passagem e excursões não são bases.
@@ -476,7 +476,7 @@ Bairros e hospedagens são decisões relacionadas, mas pertencem a níveis difer
 - A prioridade editorial não confirma elegibilidade, seleção ou reserva. “Reservada” só pode aparecer após confirmação expressa de reserva efetiva.
 - Cada card apresenta nome, região/micro-localização, adequação ao roteiro, preço e datas, quarto/privacidade, condições/pendências e fonte direta.
 - Aplicar obrigatoriamente três critérios de leitura: **(1)** dados essenciais de comparação sempre visíveis; **(2)** explicações extensas em disclosure nativo `<details>/<summary>`, inicialmente fechado; **(3)** alertas, restrições, riscos e condições importantes sempre visíveis, fora do disclosure.
-- Em `region-card`, manter visíveis nome/classificação e os três fatos equivalentes: acesso/posição, conveniência e limitações/deslocamentos. Todos usam o mesmo padrão em linha, com ícone à esquerda, título e descrição. O campo `tradeoff` usa `footsteps.svg`; não usar `trip/indicator.html` nem painel `.atlas-caution`. Reservar `details` para contexto complementar.
+- Em `region-card`, manter visíveis nome/classificação e os três fatos equivalentes: acesso/posição, conveniência e limitações/deslocamentos. Todos usam o mesmo padrão em linha, com ícone à esquerda, título e descrição. O campo `tradeoff` usa `footsteps.svg`; não usar `components/indicator.html` nem painel `.atlas-caution`. Reservar `details` para contexto complementar.
 - Em `stay-card`, manter visíveis nome/micro-localização e apenas o selo de prioridade no cabeçalho; o estado de validação permanece no conteúdo-fonte e nas pendências, sem renderização como texto auxiliar, subtítulo, chip ou segundo selo. Exibir avaliação quando disponível, adequação resumida, preço/datas e quarto/privacidade. O campo `conditions` permanece sempre visível como alerta/pendência; usar `details` apenas para contexto adicional que não seja necessário à decisão imediata.
 - O disclosure deve usar semântica nativa, funcionar por teclado, ter foco visível e não depender de JavaScript. Ausência de `details` não deve gerar controle vazio.
 - O card prioritário pode receber destaque discreto; alternativas e referências não devem parecer aprovadas. Não usar cores como único meio de comunicar os estados.
@@ -806,7 +806,7 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 ### Atrações — componente de destaque
 - Manter o card de atração em largura integral, com imagem protagonista, prioridade, síntese, indicadores úteis e detalhamento condicional. Não converter a lista em colunas nesta rodada: o contrato vigente exige largura integral e uma coluna de detalhes.
 - Priorizar os indicadores úteis e sustentados, nesta ordem: **Duração estimada → Funcionamento → Quando visitar → Ingresso/custo → Esforço físico**. Os quatro primeiros são os indicadores principais; esforço físico é um **quinto indicador opcional**, exibido somente quando acrescentar informação prática para decidir ou preparar a visita. Omitir campos sem informação confiável.
-- Quando exibido, esforço físico usa `footsteps.svg` e o componente compartilhado `trip/indicator.html`, com rótulo, valor e nota auxiliar. A caixa mantém o mesmo fundo, borda, raio, tipografia, alinhamento do ícone à direita e comportamento responsivo dos demais indicadores.
+- Quando exibido, esforço físico usa `footsteps.svg` e o componente compartilhado `components/indicator.html`, com rótulo, valor e nota auxiliar. A caixa mantém o mesmo fundo, borda, raio, tipografia, alinhamento do ícone à direita e comportamento responsivo dos demais indicadores.
 - Informar caminhada, escadas, inclinações, tipo de piso, exposição climática e acessibilidade na nota do indicador ou nas informações complementares. Não usar avaliação genérica sem base; quando a intensidade não puder ser estimada, preferir descrição objetiva do percurso.
 - Não repetir no disclosure o valor e a nota já apresentados no indicador. Detalhes adicionais sobre percurso, barreiras e acessibilidade podem permanecer nas subseções quando acrescentarem contexto relevante.
 - Distinguir duração da visita, horário de funcionamento e janela sazonal. Não usar ícones visualmente equivalentes para conceitos diferentes.
@@ -882,7 +882,7 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 - Aplicar `footsteps.svg` ao quinto indicador opcional de esforço físico, quando houver informação útil. Manter detalhes adicionais de percurso no disclosure sem repetir valor e nota do indicador.
 - Nos cards de pratos e bebidas, usar `meal-time.svg` para momento de consumo; manter `utensils.svg` para perfil culinário e `map-pin.svg` para relação/localização territorial.
 - Nos cards de restaurantes, usar `price-tag.svg` para faixa de preço; manter os ícones de especialidade, localização e funcionamento conforme seus significados. Não inserir ícone de avaliação ou reserva sem dado/campo correspondente.
-- Em `region-card`, usar `train.svg`, `shopping-bag.svg` e `footsteps.svg` nos três fatos equivalentes de acesso, conveniência e limitações/deslocamentos; todos usam o padrão `.region-card__fact`, com ícone à esquerda, título e descrição. Não usar `trip/indicator.html` nesse card. Não usar `.atlas-caution` para trade-offs rotineiros de região. Em `stay-card`, usar `bed.svg` como identificação da propriedade. Para a subseção de pagamento dos restaurantes, usar `credit-card.svg`; os quatro títulos de subseção devem ter ícone contextual, inclusive Pagamento. Não inserir ícones de avaliação ou reserva sem dado correspondente.
+- Em `region-card`, usar `train.svg`, `shopping-bag.svg` e `footsteps.svg` nos três fatos equivalentes de acesso, conveniência e limitações/deslocamentos; todos usam o padrão `.region-card__fact`, com ícone à esquerda, título e descrição. Não usar `components/indicator.html` nesse card. Não usar `.atlas-caution` para trade-offs rotineiros de região. Em `stay-card`, usar `bed.svg` como identificação da propriedade. Para a subseção de pagamento dos restaurantes, usar `credit-card.svg`; os quatro títulos de subseção devem ter ícone contextual, inclusive Pagamento. Não inserir ícones de avaliação ou reserva sem dado correspondente.
 - Preservar o tamanho de exibição por componente: 24 px em `experience-card` e `restaurant-card`, 16 px nos chips de `food-card`, 1.1 rem nos fatos de `region-card` e 1.15 rem no ícone de `stay-card`. O viewBox continua `24 × 24` em todos os arquivos.
 - Todo ícone permanece decorativo (`alt=""`, `aria-hidden="true"`) e acompanhado do rótulo textual. Não alterar valores, fontes, ressalvas, ordem dos fatos, classes, HTML estrutural ou contratos independentes de `experience-card`, `food-card`, `restaurant-card`, `region-card` e `stay-card`.
 - O piloto cobre fichas de atrações, pratos/bebidas, restaurantes, regiões e hospedagem no arquivo Egito. Validar os caminhos locais, HTML renderizado, testes automatizados, build e responsividade antes de replicar em outros roteiros.
@@ -941,11 +941,11 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 
 ### 5.31 — 16/12/2026: padronização dos indicadores e subseções de hospedagem
 
-- Todos os cards de hospedagem exibem três indicadores na mesma ordem: preço, localização e acomodação. Cada indicador reutiliza `trip/indicator.html`, com texto à esquerda e ícone à direita; fundo `--atlas-card`, borda `--atlas-line` e raio `--atlas-radius-lg`.
+- Todos os cards de hospedagem exibem três indicadores na mesma ordem: preço, localização e acomodação. Cada indicador reutiliza `components/indicator.html`, com texto à esquerda e ícone à direita; fundo `--atlas-card`, borda `--atlas-line` e raio `--atlas-radius-lg`.
 - Quando a evidência não sustentar um valor, explicitar “sem total confirmado”, “endereço a confirmar”, “categoria a confirmar” ou formulação equivalente. Não inferir centralidade, categoria de quarto ou elegibilidade.
 - As subseções “Preço e datas” e “Quarto e privacidade” permanecem visíveis, em painéis discretos com fundo neutro, título e ícone à esquerda. São dados essenciais e não devem ser ocultados em disclosures.
 - Reservar details/summary para descrição complementar, comodidades, contexto de propriedade e metodologia extensa. Condições, restrições, pendências e alertas permanecem visíveis.
-- Indicadores de atrações e restaurantes reutilizam `trip/indicator.html`, com texto à esquerda e ícone à direita. **Pratos e bebidas preservam os chips gastronômicos próprios**: ícone à esquerda, texto em linha, cápsula e fundo `--atlas-soft`; não os converter em indicadores informativos. Usar tipografia funcional sem serifa nos indicadores compartilhados; a grade deve quebrar em telas estreitas sem sobreposição ou rolagem horizontal.
+- Indicadores de atrações e restaurantes reutilizam `components/indicator.html`, com texto à esquerda e ícone à direita. **Pratos e bebidas preservam os chips gastronômicos próprios**: ícone à esquerda, texto em linha, cápsula e fundo `--atlas-soft`; não os converter em indicadores informativos. Usar tipografia funcional sem serifa nos indicadores compartilhados; a grade deve quebrar em telas estreitas sem sobreposição ou rolagem horizontal.
 - Reduzir a altura das imagens dos cards de bairros para proporção mais panorâmica e altura máxima de 230 px. A imagem identifica a região sem dominar o card.
 - Imagem de hospedagem só quando representar a propriedade exata e houver origem, autor e licença reutilizável verificáveis. A imagem do Steigenberger Hotel El Tahrir Cairo pode ser usada com crédito e licença CC BY-SA 4.0; não substituir fotografias de hotéis por imagens genéricas da cidade.
 - Preservar a tabela de inventário de evidências separada da síntese visual.
@@ -953,7 +953,7 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 
 ### 5.32 — 16/12/2026: restauração das pílulas e tipografia funcional dos indicadores
 
-- Indicadores de restaurantes, atrações e hospedagem usam a caixa compartilhada `trip/indicator.html`, com fundo `--atlas-card`, borda fina, raio `--atlas-radius-lg` e ícone à direita. Os fatos de pratos e bebidas permanecem nos chips gastronômicos originais, sem migração para esse include.
+- Indicadores de restaurantes, atrações e hospedagem usam a caixa compartilhada `components/indicator.html`, com fundo `--atlas-card`, borda fina, raio `--atlas-radius-lg` e ícone à direita. Os fatos de pratos e bebidas permanecem nos chips gastronômicos originais, sem migração para esse include.
 - Rótulos e valores dos indicadores usam exclusivamente `--atlas-font-body` e tamanhos da escala funcional. `--atlas-font-display` fica restrita a títulos editoriais e nomes de cards.
 - Valores longos devem quebrar linha dentro da pílula (`overflow-wrap: anywhere`); nunca sobrepor rótulos ou indicadores vizinhos.
 - Em desktop, distribuir as pílulas em grade ou flex com largura mínima segura; em mobile, empilhar quando necessário. Não usar uma faixa contínua dividida por linhas verticais como substituta das pílulas.
@@ -963,7 +963,7 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 
 Registro histórico de decisões anteriores, substituído pelo sistema único vigente da seção 5.37. As referências antigas a fundo neutro suave, ícone à esquerda, tipografia independente por card e estruturas HTML separadas não são instruções atuais e não devem orientar novas implementações.
 
-Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso opcional de notas auxiliares e ausência de dados ou ícones inventados. Para implementação, estrutura, superfície, ícone, tipografia e responsividade, seguir exclusivamente o contrato de 5.37 e o include `trip/indicator.html`.
+Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso opcional de notas auxiliares e ausência de dados ou ícones inventados. Para implementação, estrutura, superfície, ícone, tipografia e responsividade, seguir exclusivamente o contrato de 5.37 e o include `components/indicator.html`.
 
 
 ### 5.34 — 16/12/2026: precisão do padrão de pílula
@@ -981,7 +981,7 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 
 
 ### 5.37 — 16/12/2026: sistema único de indicadores informativos (vigente)
-- A estrutura visual e semântica é centralizada em `_includes/trip/indicator.html`; aplica-se aos indicadores informativos de atrações, restaurantes e hospedagem, além de outros fatos explicitamente definidos como indicadores.
+- A estrutura visual e semântica é centralizada em `_includes/components/indicator.html`; aplica-se aos indicadores informativos de atrações, restaurantes e hospedagem, além de outros fatos explicitamente definidos como indicadores.
 - Rótulo, valor e nota à esquerda; ícone à direita, alinhado ao topo. Nota auxiliar abaixo do valor e alinhada à coluna textual, sem sobreposição.
 - Caixa única: fundo `--atlas-card`, borda fina `--atlas-line`, raio `--atlas-radius-lg`, padding consistente. Não usar `--atlas-soft` como fundo nem formato cápsula nesses indicadores.
 - Rótulo, valor e nota usam `--atlas-font-body`. A variante compacta reduz densidade, sem mudar estrutura ou alinhamento.
@@ -1037,7 +1037,7 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 
 ### 5.43 — 16/12/2026: indicadores compactos de hospedagem pelo componente compartilhado
 
-- Os três indicadores de hospedagem devem continuar usando `trip/indicator.html`, com `variant="chip"`; não duplicar a marcação interna do indicador no include de hospedagem.
+- Os três indicadores de hospedagem devem continuar usando `components/indicator.html`, com `variant="chip"`; não duplicar a marcação interna do indicador no include de hospedagem.
 - A variante `chip` apresenta ícone à esquerda e rótulo, valor e nota auxiliar em superfície compacta, sem alterar o layout padrão dos demais indicadores.
 - O grupo de indicadores permanece logo após a descrição do estabelecimento, dentro da coluna de conteúdo do card.
 
@@ -1062,7 +1062,7 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 
 ### 5.47 — 16/12/2026: chips de hospedagem sem títulos visíveis
 
-- A variante `chip` de `trip/indicator.html` apresenta o ícone funcional e o valor, sem o título visível da categoria.
+- A variante `chip` de `components/indicator.html` apresenta o ícone funcional e o valor, sem o título visível da categoria.
 - A categoria permanece acessível por `aria-label` e `title`; o valor e eventuais notas/ressalvas continuam completos.
 - A ordem dos indicadores de hospedagem permanece preço, localização e acomodação; a posição do grupo permanece logo após a descrição do estabelecimento.
 - Não alterar os indicadores em bloco nem os chips gastronômicos, que já seguem seu contrato próprio de ícone e valor.
@@ -1113,7 +1113,7 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 ### 5.54 — 17/12/2026: TripFacts reutiliza Indicator
 
 - O resumo de cada roteiro usa o componente de domínio `TripFacts`, com seis indicadores e chaves semânticas estáveis.
-- Os seis itens reutilizam `trip/indicator.html`, o mesmo componente visual de atrações e visitas; não duplicar tipografia, fundo, borda, raio, ícone ou espaçamento.
+- Os seis itens reutilizam `components/indicator.html`, o mesmo componente visual de atrações e visitas; não duplicar tipografia, fundo, borda, raio, ícone ou espaçamento.
 - A grade e a observação geral do orçamento permanecem responsabilidades de `TripFacts`; estimativas e ressalvas não podem ser alteradas na camada visual.
 
 ## 3.6 Consumo dos tokens semânticos nos componentes gerais
@@ -1127,3 +1127,19 @@ A Skill Editorial aplica os contratos do Catálogo de Componentes e os papéis s
 - respeitar `prefers-reduced-motion` sem eliminar feedback ou estados.
 
 O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a composição editorial e não redefine variantes, tokens ou hierarquia.
+
+### 5.55 — 18/12/2026: separação dos contratos Indicator e Chip
+
+- `Indicator` é exclusivo para informação estruturada: rótulo, valor e nota, com caixa retangular e ícone à direita. Sua implementação é `components/indicator.html`, sem variante `chip`.
+- `Chip` é o componente visual para metadados compactos em cápsula, com ícone à esquerda quando aplicável. A implementação compartilhada é `components/chip.html`.
+- `FoodCard`, `RestaurantCard` e `StayCard` compõem `Chip`; cada domínio preserva seus rótulos, valores, ícones, notas e regras de apresentação. Não duplicar a marcação do componente nem reutilizar `Indicator` como chip.
+- A migração não altera os dados dos cards nem a ordem dos metadados. Rótulos ocultos visualmente continuam presentes no nome acessível e no tooltip.
+
+### 5.56 — 18/12/2026: contratos independentes de Chip e Indicator
+
+- components/chip.html é o contrato visual compartilhado para metadados compactos em cápsula. FoodCard, RestaurantCard e StayCard o compõem sem duplicar sua marcação ou sobrescrever localmente sua aparência.
+- A apresentação visual do Chip é uniforme entre esses domínios. Conteúdo, rótulos, valores, quantidade, ordem, notas, regras e composição externa permanecem específicos de cada componente de domínio.
+- components/indicator.html é o contrato exclusivo para informação estruturada: rótulo, valor e nota à esquerda, ícone à direita e caixa retangular. Não possui variante chip.
+- Atrações, visitas e TripFacts usam Indicator. Metadados compactos de gastronomia, restaurantes e hospedagem usam Chip.
+- A seleção do componente deve refletir a função da informação, nunca apenas a aparência desejada. Não criar estilos locais para reproduzir nem modificar a aparência de componentes visuais compartilhados.
+- Revisar e validar os consumidores reais em desktop e mobile, incluindo quebra de textos/notas, alinhamento dos ícones e nomes acessíveis.

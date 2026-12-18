@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SCSS = (ROOT / "assets" / "main.scss").read_text(encoding="utf-8")
 STAY = (ROOT / "_includes" / "trip" / "stay-card.html").read_text(encoding="utf-8")
 REGION = (ROOT / "_includes" / "trip" / "region-card.html").read_text(encoding="utf-8")
-INDICATOR = (ROOT / "_includes" / "trip" / "indicator.html").read_text(encoding="utf-8")
+INDICATOR = (ROOT / "_includes" / "components" / "indicator.html").read_text(encoding="utf-8")
 
 
 class ComparisonCardVisualTests(unittest.TestCase):
@@ -42,7 +42,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn('stay_price_value = stay.price_indicator | default: "Sem total confirmado"', STAY)
         self.assertIn('stay_location_value = stay.location_indicator | default: stay.area', STAY)
         self.assertIn('stay_room_value = stay.room_indicator | default: "Categoria a confirmar"', STAY)
-        self.assertEqual(STAY.count("include trip/indicator.html"), 3)
+        self.assertEqual(STAY.count("include components/chip.html"), 3)
 
     def test_stay_subsections_keep_essential_information_visible_and_formatted(self):
         self.assertIn('class="stay-card__fact"', STAY)
@@ -72,14 +72,14 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertNotIn("{{ detail_icon }}", experience)
 
     def test_all_card_types_use_the_shared_indicator_include(self):
-        for filename in ("experience-card.html", "stay-card.html"):
+        for filename in ("experience-card.html", "visit-card.html"):
             content = (ROOT / "_includes" / "trip" / filename).read_text(encoding="utf-8")
-            self.assertIn("include trip/indicator.html", content, filename)
+            self.assertIn("include components/indicator.html", content, filename)
         restaurant = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
         self.assertIn("restaurant-card__chip", restaurant)
         self.assertIn("restaurant-card__identity", restaurant)
         self.assertNotIn("restaurant-card__icon", restaurant)
-        self.assertNotIn("include trip/indicator.html", restaurant)
+        self.assertNotIn("include components/indicator.html", restaurant)
 
     def test_shared_indicator_has_accessible_content_and_optional_icon(self):
         self.assertIn('role="group"', INDICATOR)
@@ -108,11 +108,13 @@ class ComparisonCardVisualTests(unittest.TestCase):
 
     def test_food_dish_facts_keep_their_original_decorative_chip_pattern(self):
         food = (ROOT / "_includes" / "trip" / "food-card.html").read_text(encoding="utf-8")
-        self.assertEqual(food.count('class="food-card__chip"'), 3)
-        self.assertNotIn("include trip/indicator.html", food)
+        self.assertEqual(food.count("include components/chip.html"), 3)
+        self.assertNotIn("include components/indicator.html", food)
         self.assertIn(".food-card--dish .food-card__facts { display: flex", SCSS)
-        self.assertIn(".food-card--dish .food-card__chip { display: inline-flex", SCSS)
-        self.assertIn("background: var(--ds-semantic-color-surface-soft)", SCSS)
+        chip = SCSS.split(".atlas-chip {", 1)[1].split(".atlas-chip__icon", 1)[0]
+        self.assertIn("border-radius: var(--ds-semantic-radius-pill)", chip)
+        self.assertIn("background: var(--ds-semantic-color-surface-card)", chip)
+        self.assertIn("font-size: var(--ds-semantic-font-size-xs)", chip)
 
     def test_gastronomy_skills_distinguish_dish_chips_from_restaurant_indicators(self):
         editorial = (ROOT / "docs" / "Skill_Apresentacao_Editorial_de_Roteiros.md").read_text(encoding="utf-8")
@@ -122,7 +124,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn("ícone de 16 × 16 px à esquerda", gastronomy)
         self.assertIn("Não usar `trip/indicator.html` nos chips de pratos e bebidas", gastronomy)
         self.assertIn("indicadores de restaurantes", tokens)
-        self.assertIn("Não aplicar `.atlas-indicator` nem `trip/indicator.html` aos chips gastronômicos", tokens)
+        self.assertIn("Os chips de metadados de FoodCard, RestaurantCard e StayCard usam a mesma apresentação visual", tokens)
 
     def test_indicator_grids_share_responsive_columns(self):
         for selector in (
@@ -134,7 +136,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
             self.assertRegex(SCSS, r"@media \(max-width: 720px\)[\s\S]*?" + selector + r"\s*\{[^}]*grid-template-columns:\s*repeat\(2")
             self.assertRegex(SCSS, r"@media \(max-width: 440px\)[\s\S]*?" + selector + r"\s*\{[^}]*grid-template-columns:\s*1fr")
         self.assertRegex(SCSS, r"\.stay-card__indicators\s*\{[^}]*display:\s*flex")
-        self.assertIn("stay-card__indicators .atlas-indicator--chip", SCSS)
+        self.assertIn(".stay-card__indicators { display: flex", SCSS)
 
 
     def test_caution_panels_share_background_and_severity_styles(self):
@@ -381,7 +383,7 @@ class SharedVisualContractTests(unittest.TestCase):
             self.assertIn(key, trip_facts)
             self.assertIn(icon, trip_facts)
             self.assertIn(f'key: "{key}"', egypt)
-        self.assertIn('include trip/indicator.html', trip_facts)
+        self.assertIn('include components/indicator.html', trip_facts)
         self.assertIn('include trip/trip-facts.html facts=page.facts budget_note=page.budget_note', layout)
         self.assertNotIn('class="trip-fact"', layout)
         self.assertIn('class="trip-facts__grid"', trip_facts)

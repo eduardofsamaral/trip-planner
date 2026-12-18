@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 1.8  
+**Versão:** 1.9  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -81,7 +81,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Estados/interação:** prioridade de pesquisa não é reserva; condições e restrições permanecem visíveis; detalhes secundários podem ser expansíveis.
 - **Responsividade/acessibilidade:** manter nome, condições e informações comparativas legíveis; fallback com proporção equivalente à imagem.
 - **Relações:** compõe `EntityCard`, `EntityHeader` e `InfoSection`, além de `Chip` quando pertinente. Comparação, preço, acomodação, privacidade e condições permanecem específicos da hospedagem.
-- **Legado identificado:** a implementação ainda chama `indicator.html` com `variant="chip"`; migrar para o componente `Chip`, sem preservar essa variante como contrato.
+- **Migração concluída:** os metadados compactos são compostos por `Chip` (`_includes/components/chip.html`); `StayCard` não usa mais uma variante de `Indicator`.
 
 #### EntityCard — moldura visual externa
 - **Natureza:** componente visual.
@@ -101,7 +101,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 
 #### Indicator — informação estruturada
 - **Natureza:** componente visual.
-- **Estado e referência:** implementado em `_includes/trip/indicator.html`; o include ainda contém uma variante `chip` legada.
+- **Estado e referência:** implementado em `_includes/components/indicator.html`; contrato exclusivo para informação estruturada. Não possui variante compacta do tipo Chip.
 - **Finalidade/contexto:** apresentar um dado relevante para a visita, como duração estimada, funcionamento, quando visitar, ingresso/custo ou esforço físico.
 - **Estrutura e hierarquia:** rótulo, valor e nota opcional em coluna textual; ícone à direita, alinhado ao topo; nota abaixo do valor; caixa retangular com fundo `--atlas-card`, borda `--atlas-line` e raio `--atlas-radius-lg` na implementação vigente.
 - **Dados e variações:** rótulo e valor são essenciais; nota e ícone são opcionais. Compactação não pode eliminar rótulo ou inverter a hierarquia.
@@ -109,18 +109,18 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Estados/interação:** informativo, não interativo por padrão; não usar cor isolada para comunicar significado.
 - **Responsividade/acessibilidade:** permitir quebra de textos; manter leitura rótulo–valor–nota e nome acessível; ícone decorativo oculto de leitores de tela.
 - **Relações:** usado por `HighlightCard`; não é `Chip`.
-- **Migração:** remover a variante `chip` do include após migrar restaurantes e hospedagens para `Chip`.
+- **Contrato:** rótulo, valor e nota opcional à esquerda; ícone decorativo à direita; superfície retangular arredondada. Não usar para metadados em cápsula.
 
 #### Chip — metadado compacto
 - **Natureza:** componente visual.
-- **Estado e referência:** contrato visual aprovado; implementações atuais estão embutidas em `food-card.html`, `restaurant-card.html` e chamadas legadas em `stay-card.html`. Extração/normalização de implementação ainda pendente.
+- **Estado e referência:** implementado em `_includes/components/chip.html`; consumido por `FoodCard`, `RestaurantCard` e `StayCard`.
 - **Finalidade/contexto:** exibir metadado curto e escaneável em comida/bebida, restaurante e hospedagem.
-- **Estrutura e hierarquia:** cápsula compacta em linha; ícone à esquerda quando aplicável; texto com quebra legível. Apresentação e comportamento compartilhados entre os três domínios.
+- **Estrutura e hierarquia:** cápsula compacta em linha; ícone à esquerda quando aplicável; valor textual e nota opcional com quebra legível. Rótulo pode ser visível em chips textuais ou permanecer no nome acessível quando o ícone identifica a categoria.
 - **Dados e variações:** texto curto e ícone opcional; variações semânticas só quando justificadas pelo tipo de informação, não por domínio.
 - **Tokens:** texto, superfície suave, borda, raio pill, espaçamento, ícone e foco quando interativo.
 - **Estados/interação:** não interativo por padrão; se houver ação, deve usar semântica e foco de controle apropriados.
 - **Responsividade/acessibilidade:** quebrar em múltiplas linhas sem truncar informação; rótulos acessíveis não podem depender apenas de tooltip ou ícone.
-- **Relações:** usado por `CardListItem`, `RestaurantCard` e `StayCard`; nunca substituir `Indicator`.
+- **Relações:** usado por `CardListItem`, `RestaurantCard` e `StayCard`; nunca substituir `Indicator`. Os domínios fornecem rótulo, valor, ícone e eventual nota; o componente visual não interpreta os dados.
 
 #### RegionCard — comparação de regiões
 - **Estado e referência:** implementado em `_includes/trip/region-card.html`.
@@ -181,7 +181,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 
 #### TripFacts — resumo estruturado da viagem
 - **Natureza:** componente de domínio.
-- **Estado e referência:** implementado em `_includes/trip/trip-facts.html`, composto pelo componente visual `Indicator` (`_includes/trip/indicator.html`).
+- **Estado e referência:** implementado em `_includes/trip/trip-facts.html`, composto pelo componente visual `Indicator` (`_includes/components/indicator.html`).
 - **Finalidade/contexto:** resumir informações essenciais de qualquer roteiro, sem introduzir regras específicas de destino.
 - **Estrutura e hierarquia:** grade fixa de seis indicadores, na ordem duração total, hospedagem, cidades-base, período, origem e retorno e orçamento; observação orçamentária opcional após a grade.
 - **Dados/variações:** cada fato recebe chave semântica estável (`duration`, `accommodation`, `base-cities`, `period`, `origin-return`, `budget`), rótulo, valor e nota opcional. A chave determina o ícone, nunca o texto do rótulo ou a posição fornecida no front matter.
@@ -311,3 +311,19 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - Movimento reduzido é aplicado globalmente, preservando conteúdo e estados.
 
 **Histórico:** **1.6 — 17/12/2026:** registra a aplicação dos tokens semânticos e o requisito de movimento reduzido aos componentes gerais.
+
+## 1.7 Contrato visual compartilhado de Chip
+
+**Implementação:** _includes/components/chip.html.
+
+**Consumidores:** FoodCard, RestaurantCard e StayCard.
+
+**Contrato visual:** cápsula compacta com superfície de card, borda sutil, padding semântico 2xs/sm, raio pill, tipografia xs, ícone de 16 px à esquerda quando aplicável e espaçamento semântico entre chips. Valores e notas mantêm a hierarquia tipográfica definida pelo componente. A aparência é centralizada no CSS do componente compartilhado; os consumidores não devem introduzir sobrescritas locais para fundo, borda, raio, padding, tipografia ou ícone.
+
+**Responsabilidade dos domínios:** cada componente de domínio fornece rótulo, valor, ícone, nota, quantidade e ordem segundo suas próprias regras. O nome acessível deve preservar a categoria e o valor, mesmo quando o rótulo não estiver visível. A unificação visual não unifica campos, semântica, dados nem lógica de FoodCard, RestaurantCard e StayCard.
+
+**Distinção de Indicator:** _includes/components/indicator.html é exclusivo para informação estruturada em caixa retangular, com rótulo, valor e nota à esquerda e ícone à direita. Não existe variante compacta de Indicator. Atrações, visitas e TripFacts o utilizam; metadados compactos usam Chip.
+
+**Validação:** testar os três consumidores em desktop e mobile, incluindo textos longos, notas em linha adicional, quebra sem truncamento, alinhamento do ícone e acessibilidade. O teste estrutural deve verificar a reutilização do include e a ausência de estilos locais conflitantes.
+
+**Histórico:** **1.9 — 18/12/2026:** registra o contrato visual unificado de Chip e sua distinção funcional de Indicator.

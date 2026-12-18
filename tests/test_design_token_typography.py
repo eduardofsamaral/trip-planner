@@ -32,24 +32,15 @@ def test_functional_typography_tokens_are_centralized_and_consumed():
     assert "var(--ds-semantic-line-height-compact)" in info_section
 
 
-def test_metadata_chips_use_shared_functional_typography_tokens():
+def test_metadata_chips_share_the_food_card_typographic_contract():
     scss = Path("assets/main.scss").read_text(encoding="utf-8")
+    chip = scss.split(".atlas-chip {", 1)[1].split(".atlas-chip__icon", 1)[0]
 
-    food_chip = scss.split(".food-card__chip strong,", 1)[1].split(
-        ".food-card__details", 1
-    )[0]
-    restaurant_chip = scss.split(".restaurant-card__chip {", 1)[1].split(
-        ".restaurant-card--compact", 1
-    )[0]
-    stay_chip = scss.split(".stay-card__indicators .atlas-indicator--chip {", 1)[1].split(
-        ".stay-card__indicators .atlas-indicator--chip .atlas-indicator__icon", 1
-    )[0]
-
-    for block in (food_chip, restaurant_chip, stay_chip):
-        assert "var(--ds-semantic-font-weight-semibold)" in block or (
-            "var(--ds-semantic-font-weight-bold)" in block
-        )
-        assert "var(--ds-semantic-line-height-compact)" in block
+    assert "var(--ds-semantic-font-size-xs)" in chip
+    assert "var(--ds-semantic-font-weight-semibold)" in chip
+    assert "var(--ds-semantic-line-height-compact)" in chip
+    assert ".restaurant-card--compact .restaurant-card__chip {" not in scss
+    assert ".stay-card__indicators .stay-card__chip {" not in scss
 
 
 def test_lote_b_form_and_rhythm_tokens_are_consumed_by_foundation_components():
@@ -61,7 +52,7 @@ def test_lote_b_form_and_rhythm_tokens_are_consumed_by_foundation_components():
     info_section = scss.split(".info-section {", 1)[1].split(
         ".info-section__title img", 1
     )[0]
-    chip_rules = scss.split("/* Contrato tipográfico único para chips:", 1)[0]
+    chip_rules = scss.split(".atlas-chip {", 1)[1].split(".food-card__facts", 1)[0]
 
     assert "var(--ds-semantic-space-md)" in indicator
     assert "var(--ds-semantic-space-2xs)" in indicator
