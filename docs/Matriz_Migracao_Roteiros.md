@@ -23,24 +23,24 @@ permalink: /metodo/matriz-migracao-roteiros/
 
 ## Inventário e prioridade
 
-| Nº | Roteiro | Situação documental observada | Classe | Onda | Tratamento |
+| Nº | Roteiro | Situação documental observada | Classe | Onda | Tratamento | Andamento |
 |---:|---|---|---|---|---|
-| 01 | China | Documento extenso, com rota em pesquisa, várias regiões, mapas e logística ferroviária/aérea | Complexo | 2 | Migrar após validar o piloto; preservar opções e distinguir rota-base |
-| 02 | Japão | Documento extenso, múltiplas cidades, bate-voltas, sazonalidade e alternativas primavera/outono | Complexo | 2 | Migrar após validar o piloto; preservar as seis cidades prioritárias e as alternativas sazonais |
-| 03 | Alpes, Riviera Italiana e Floresta Negra | Documento extenso, várias regiões e decisões de entrada/saída ainda em estudo | Complexo | 3 | Migrar com reconciliação de duração porta a porta e alternativas de aeroporto |
-| 04 | Aurora Boreal | Documento em avaliação, com hubs e agrupamento ainda em comparação | Condicionado | 3 | Primeiro consolidar decisão de agrupamento; depois aplicar o modelo proporcional |
-| 05 | Egito | Modelo editorial de referência vigente | Referência | 0 | Não migrar; preservar como benchmark |
-| 06 | Chile — Atacama | Documento inicial, escopo independente definido | Inicial | 4 | Desenvolver conteúdo primeiro; não fabricar seções vazias |
-| 07 | México — Yucatán | Documento inicial, cidades-base candidatas | Inicial | 4 | Desenvolver conteúdo primeiro; preservar o caráter de pesquisa inicial |
-| 08 | Canadá | Documento maduro, quatro bases e Niagara como bate-volta | Maduro | 3 | Migrar após piloto; validar indicadores, transporte ferroviário e bate-volta |
-| 09 | Rússia — São Petersburgo e Moscou | Documento deliberadamente condicionado à viabilidade futura | Condicionado | 4 | Não desenvolver logística agora; preservar destinos e condição de reavaliação |
-| 10 | Marrocos | Documento maduro, rota contínua, circuito de 4 dias/3 noites, cidades imperiais, excursões e orçamento | Piloto | 1 | Migrar integralmente; manter decisões e dados, sem atualização factual automática |
-| 11 | Turquia | Documento parcial, com rota ampla e transporte ainda a consolidar | Maduro | 3 | Migrar depois do piloto e da revisão da sequência logística |
-| 12 | Coreia do Sul | Documento extenso, várias bases e sazonalidade de primavera | Complexo | 2 | Migrar após o piloto; preservar Jeju, Busan, Gyeongju, Daegu e Seul conforme estado atual |
-| 13 | França — Normandia e Monte Saint-Michel | Documento inicial, agrupamento e logística a desenvolver | Inicial | 4 | Desenvolver conteúdo primeiro; aplicar estrutura proporcional |
-| 14 | Adriático e Bálcãs Ocidentais | Documento extenso, rota contínua e várias fronteiras/transportes | Complexo | 3 | Migrar após a onda de alta complexidade; recalcular porta a porta |
-| 15 | Peru | Documento inicial, núcleo Cusco/Vale Sagrado/Machu Picchu | Inicial | 4 | Desenvolver conteúdo primeiro; não transformar o núcleo inicial em roteiro aprovado |
-| 16 | Patagônia | Documento inicial, núcleos e escopo ainda em desenvolvimento | Inicial | 4 | Desenvolver conteúdo primeiro; manter independente de Chile e Peru |
+| 01 | China | Documento extenso, com rota em pesquisa, várias regiões, mapas e logística ferroviária/aérea | Complexo | 2 | Migrar após validar o piloto; preservar opções e distinguir rota-base | Aguardando |
+| 02 | Japão | Documento extenso, múltiplas cidades, bate-voltas, sazonalidade e alternativas primavera/outono | Complexo | 2 | Migrar após validar o piloto; preservar as seis cidades prioritárias e as alternativas sazonais | Aguardando |
+| 03 | Alpes, Riviera Italiana e Floresta Negra | Documento extenso, várias regiões e decisões de entrada/saída ainda em estudo | Complexo | 3 | Migrar com reconciliação de duração porta a porta e alternativas de aeroporto | Aguardando |
+| 04 | Aurora Boreal | Documento em avaliação, com hubs e agrupamento ainda em comparação | Condicionado | 3 | Primeiro consolidar decisão de agrupamento; depois aplicar o modelo proporcional | Aguardando |
+| 05 | Egito | Modelo editorial de referência vigente | Referência | 0 | Não migrar; preservar como benchmark | Referência vigente |
+| 06 | Chile — Atacama | Documento inicial, escopo independente definido | Inicial | 4 | Desenvolver conteúdo primeiro; não fabricar seções vazias | Aguardando |
+| 07 | México — Yucatán | Documento inicial, cidades-base candidatas | Inicial | 4 | Desenvolver conteúdo primeiro; preservar o caráter de pesquisa inicial | Aguardando |
+| 08 | Canadá | Documento maduro, quatro bases e Niagara como bate-volta | Maduro | 3 | Migrar após piloto; validar indicadores, transporte ferroviário e bate-volta | Aguardando |
+| 09 | Rússia — São Petersburgo e Moscou | Documento deliberadamente condicionado à viabilidade futura | Condicionado | 4 | Não desenvolver logística agora; preservar destinos e condição de reavaliação | Aguardando |
+| 10 | Marrocos | Documento maduro, rota contínua, circuito de 4 dias/3 noites, cidades imperiais, excursões e orçamento | Piloto | 1 | Migrar integralmente; manter decisões e dados, sem atualização factual automática | Em migração — PR aberta |
+| 11 | Turquia | Documento parcial, com rota ampla e transporte ainda a consolidar | Maduro | 3 | Migrar depois do piloto e da revisão da sequência logística | Aguardando |
+| 12 | Coreia do Sul | Documento extenso, várias bases e sazonalidade de primavera | Complexo | 2 | Migrar após o piloto; preservar Jeju, Busan, Gyeongju, Daegu e Seul conforme estado atual | Aguardando |
+| 13 | França — Normandia e Monte Saint-Michel | Documento inicial, agrupamento e logística a desenvolver | Inicial | 4 | Desenvolver conteúdo primeiro; aplicar estrutura proporcional | Aguardando |
+| 14 | Adriático e Bálcãs Ocidentais | Documento extenso, rota contínua e várias fronteiras/transportes | Complexo | 3 | Migrar após a onda de alta complexidade; recalcular porta a porta | Aguardando |
+| 15 | Peru | Documento inicial, núcleo Cusco/Vale Sagrado/Machu Picchu | Inicial | 4 | Desenvolver conteúdo primeiro; não transformar o núcleo inicial em roteiro aprovado | Aguardando |
+| 16 | Patagônia | Documento inicial, núcleos e escopo ainda em desenvolvimento | Inicial | 4 | Desenvolver conteúdo primeiro; manter independente de Chile e Peru | Aguardando |
 
 ## Ondas de execução
 
@@ -77,3 +77,4 @@ permalink: /metodo/matriz-migracao-roteiros/
 ## Histórico
 
 - **18/12/2026:** inventário inicial dos 16 documentos e definição do Marrocos como piloto. O Egito permanece como referência e não será reescrito nesta etapa.
+- **18/12/2026:** iniciada a migração do Marrocos em branch e PR independentes; estrutura, front matter, galeria e cards estão em revisão e validação.

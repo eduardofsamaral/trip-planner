@@ -6,7 +6,7 @@ permalink: /metodo/planejamento/
 
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.48  
+**Versão:** 1.49  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -695,6 +695,22 @@ Manter distinção explícita entre bate-volta independente por transporte públ
 
 Após “Bate-voltas por cidade-base”, incluir **“Atrações por modalidade de acesso e excursões específicas”**, com tabela contendo: atração; categoria A–E; acesso autônomo; excursão/serviço específico; duração e tempo útil; custo indicativo; sazonalidade/restrições; recomendação e pendências.
 
+### 10.6 Agrupamentos de visita: cidade-base e circuito itinerante
+
+A rota e o calendário devem distinguir **agrupamentos de visita**, sem reduzir toda viagem a uma sequência de cidades-base.
+
+- **Cidade-base:** localidade com pernoite e função de apoio a visitas locais e excursões próximas.
+- **Circuito itinerante:** percurso contínuo com etapas e, em geral, pernoites sucessivos, no qual o deslocamento faz parte da experiência e não existe uma única cidade-base para todo o trecho.
+- **Bate-volta:** visita sem pernoite que parte e retorna à mesma cidade-base.
+- **Parada de passagem:** visita integrada a um deslocamento entre agrupamentos, sem pernoite ou função de base própria.
+- **Conexão técnica:** pernoite ou parada cuja função principal é proteger uma conexão; não é automaticamente uma etapa turística.
+
+A decisão entre cidade-base e circuito itinerante deve considerar a continuidade geográfica, a progressão do percurso, a sequência de pernoites, a logística de bagagem e a função dos deslocamentos. Uma excursão comercial de vários dias que termina em outra cidade não deve ser tratada como bate-volta da base inicial: avaliar como circuito itinerante.
+
+Cada agrupamento deve ter duração e noites claramente reconciliadas com o calendário. Distinguir noites em cidades-base, noites no circuito e duração total porta a porta. As etapas e atrações de um circuito devem permanecer vinculadas ao trecho geográfico correto; não transformar cada parada em nova base sem justificativa.
+
+A apresentação publicada em tabs é definida pela Skill Editorial. Esta Skill define a classificação e o conteúdo operacional, sem prescrever HTML, CSS ou componentes visuais.
+
 ## 11. Ordem de atualização e controle de conflitos documentais
 
 Quando uma alteração envolver Atlas e arquivo individual, seguir obrigatoriamente esta sequência:
@@ -872,6 +888,7 @@ A Skill de planejamento continua responsável pela decisão de incluir atraçõe
 ---
 
 ## Histórico de versões
+- **1.49 — 18/12/2026:** formaliza agrupamentos de visita, distinguindo cidade-base, circuito itinerante, bate-volta, parada de passagem e conexão técnica; determina reconciliar noites e duração do circuito com o calendário sem forçar cada parada a virar base.
 - **1.45 — 16/12/2026:** definido o escopo consultivo e não transacional do Planejador: recomendações e apoio à formatação/compreensão de roteiros, itinerários e orçamentos; vedadas reservas, compras, pagamentos, contratações e agendamentos pela aplicação. O estado de reserva passa a registrar apenas informação externa declarada pelo usuário.
 - **1.44 — 15/12/2026:** esclarecida a distinção entre adequação territorial e compatibilidade de preço: bairros podem permanecer recomendados mesmo sem propriedades dentro do teto; propriedades acima dele ficam identificadas como referências, sem serem tratadas como opções elegíveis.
 - **1.48 — 18/12/2026:** determina que a ordem das subseções priorize importância decisória, contexto de uso e dependência entre informações.

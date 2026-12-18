@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 2.6  
+**Versão:** 2.8  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -227,6 +227,13 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Responsividade/acessibilidade:** heading com nível fornecido de forma coerente; não omitir nome/noites em telas estreitas.
 - **Relações:** contextualiza conteúdo local; não substitui `TripBase`.
 
+#### VisitGroupChapter
+- **Estado e referência:** padrão de composição implementado por `_includes/trip/visit-group-chapter.html`, reutilizando `chapter-header.html` e `city-chapter.html`.
+- **Finalidade/contexto:** abrir painel de agrupamento de visita, seja cidade-base ou circuito itinerante.
+- **Estrutura e hierarquia:** identificação ordinal/tipo, título H3, descrição/função e metadado contextual; cidade-base apresenta noites/perfil/chegada, circuito apresenta duração/etapas/percurso.
+- **Dados/variações:** os campos dependem do tipo de agrupamento; não exigir atributos de cidade-base em circuito nem atributos de circuito em cidade-base.
+- **Relações:** usado dentro de um painel `Tabs`; não decide quais agrupamentos entram na navegação nem altera dados da rota.
+
 #### Timeline
 - **Estado e referência:** implementado em `_includes/trip/daily-timeline.html`.
 - **Finalidade/contexto:** apresentar a sequência diária de um roteiro.
@@ -241,9 +248,9 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 
 #### Tabs — navegação por painéis relacionados
 - **Natureza:** componente visual funcional; os rótulos, a coleção de painéis e seu conteúdo pertencem ao componente de domínio chamador.
-- **Estado e referência:** implementado em `_includes/components/tabs.html`, com comportamento em `assets/js/tabs.js`; aplicado por `CityNavigation` no roteiro do Egito.
+- **Estado e referência:** implementado em `_includes/components/tabs.html`, com comportamento em `assets/js/tabs.js`; aplicado por wrappers de domínio como `CityNavigation` no Egito e `VisitGroupNavigation` em roteiros com cidade-base e circuito itinerante.
 - **Contrato de entrada:** `id` estável para compor IDs; `label` acessível para o tablist; `items` no formato `panel-id:Label`. O chamador fornece exatamente um painel `data-tab-panel` para cada acionador `data-tab-trigger`, mantendo IDs únicos e correspondência biunívoca.
-- **Responsabilidades:** o componente visual cuida da apresentação e interação genérica. O domínio decide quais seções são abas, seus rótulos, ordem e conteúdo. Não converter conexões técnicas, avisos ou conteúdo que precise permanecer simultaneamente visível em abas.
+- **Responsabilidades:** o componente visual cuida da apresentação e interação genérica. O domínio decide quais agrupamentos são abas, seus rótulos, ordem e conteúdo. Cidade-base e circuito itinerante podem coexistir no mesmo tablist; seus painéis mantêm conteúdo específico, sem forçar a mesma estrutura interna. Não converter conexões técnicas, avisos ou conteúdo que precise permanecer simultaneamente visível em abas.
 - **Semântica e acessibilidade:** `tablist`, `tab` e `tabpanel`; cada tab associa `aria-controls` ao painel, e cada painel referencia seu acionador por `aria-labelledby`. Seleção única, `aria-selected`, roving tabindex e foco visível.
 - **Teclado:** setas esquerda/direita percorrem e ativam as abas; Home/End ativam primeira/última. Clique também seleciona. Links internos e fragmentos de URL devem revelar o painel que contém o destino.
 - **Progressive enhancement:** a lista de abas inicia oculta e só é exibida quando o JavaScript valida que acionadores e painéis correspondem; sem JavaScript, todos os painéis permanecem visíveis. Na impressão, todos os painéis são expostos.
@@ -307,7 +314,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 
 ## Histórico
 
-- **2.6 — 18/12/2026:** documenta contrato funcional e validação de Tabs, formaliza EntityHeader como padrão sem extração independente e corrige o status de cautelas alimentares do FoodCard.
+- **2.8 — 18/12/2026:** registra VisitGroupChapter como padrão de cabeçalho para painéis de cidade-base e circuito itinerante, com hierarquia H3 e metadados contextuais.
 - **2.5 — 18/12/2026:** restringe API de InfoSection a modifier único, slot HTML explícito e classes internas para título/conteúdo.
 - **1.8 — 17/12/2026:** extrai `TripFacts` como componente de domínio composto por seis instâncias do `Indicator` compartilhado, com chaves semânticas e grade responsiva.
 

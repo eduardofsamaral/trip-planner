@@ -1,0 +1,21 @@
+{% assign group_type = include.type | default: "city" %}
+{% if group_type == "circuit" %}
+  {% assign group_eyebrow = include.eyebrow | default: "Circuito itinerante" %}
+  {% include components/chapter-header.html
+    variant="visit"
+    id=include.id
+    eyebrow=group_eyebrow
+    badge=include.badge
+    title=include.title
+    description=include.description
+    route=include.route
+    route_icon=include.route_icon
+  %}
+{% else %}
+  {% include trip/city-chapter.html
+    name=include.name
+    id=include.id
+    title=include.title
+    eyebrow=include.eyebrow
+  %}
+{% endif %}

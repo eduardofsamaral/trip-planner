@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.62
+**Versão:** 5.63
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -290,78 +290,73 @@ Evitar listas longas em que todos os dados recebem o mesmo peso. Indicadores nã
 
 ## 3. Organização do conteúdo publicado
 
-### 3.0 Arquitetura editorial centrada nas cidades-base
+### 3.0 Arquitetura editorial por agrupamentos de visita
 
-A unidade principal de organização do conteúdo de uma viagem é a **cidade-base**, e não o tipo de conteúdo. A página deve permitir que o leitor compreenda e consulte cada etapa da viagem sem precisar alternar repetidamente entre blocos globais de atrações, gastronomia, hospedagem e excursões.
+A unidade principal de navegação do roteiro é o **agrupamento de visita**. Cidade-base e circuito itinerante são tipos diferentes de agrupamento, apresentados no mesmo nível de navegação por tabs quando a rota-base possuir dois ou mais agrupamentos principais.
 
-#### Regra estrutural
+#### Tabs de primeiro nível
 
-- Cada cidade com pernoite e função efetiva de base recebe uma seção principal própria.
-- Reunir dentro dessa seção o conteúdo específico daquela cidade, sem duplicá-lo em seções temáticas globais.
-- O cabeçalho de cidade-base funciona como abertura do capítulo e já apresenta nome, noites, perfil/função no percurso e transporte de chegada quando disponível. Não criar uma seção textual redundante chamada “Papel da cidade-base e permanência”.
-- A sequência padrão das seções locais é:
-  1. **Atrações:** bloco de maior destaque editorial, com fichas completas, prioridades, duração, acesso, custos, cuidados e fontes.
-  2. **Bate-voltas e excursões:** destinos vinculados à base, com logística porta a porta, duração, transporte, esforço, custos e impacto no calendário.
-  3. **Gastronomia:** pratos, ingredientes e experiências culinárias em apresentação mais compacta que as atrações. **Restaurantes** fica como subseção de Gastronomia, com estabelecimentos específicos e informações práticas para consulta rápida, como localização, horário, faixa de preço, pagamento e fontes.
-  4. **Bairros e hospedagem:** leitura territorial, áreas candidatas, critérios de seleção e propriedades pesquisadas. Distinguir claramente referências, opções dentro dos critérios, pendências, escolhas e reservas.
-  5. **Transporte local (condicional):** circulação dentro da cidade e conexões locais/urbanas. Incluir somente quando houver informação operacional relevante; se não houver conteúdo útil, omitir a subseção inteira, sem título vazio ou placeholder. Não duplicar aqui o transporte entre cidades, que permanece no conteúdo transversal.
-- A função da cidade e a permanência devem ser comunicadas no cabeçalho de capítulo, sem repetir integralmente o painel global da viagem. Informações adicionais só permanecem quando acrescentam contexto ou decisão operacional.
-- A ordem padrão pode ser ajustada quando uma particularidade logística justificar, mas qualquer exceção deve ser intencional, explicada e consistente.
+- Reunir as cidades-base turísticas e os circuitos itinerantes da rota-base em um único tablist, seguindo a ordem geográfica real da viagem.
+- Cada tab abre um painel independente, com ID estável, título acessível e relação bidirecional entre acionador e painel.
+- Usar o componente visual genérico `Tabs`; o domínio do roteiro define os rótulos, a ordem e o conteúdo dos painéis. Não criar uma implementação visual de tabs específica para cidade ou circuito.
+- Não criar tabs aninhadas para atrações, gastronomia, hospedagem ou etapas internas. Essas categorias permanecem dentro do painel do agrupamento correspondente.
+- Não incluir paradas de passagem, bate-voltas ou noites técnicas de conexão como tabs independentes apenas por serem localidades geográficas.
+- Se houver apenas um agrupamento principal, apresentar seu conteúdo sem uma navegação de tabs artificial.
+- A lista de tabs deve usar progressive enhancement: sem JavaScript, todos os painéis permanecem visíveis em sequência; com JavaScript, a navegação seleciona um painel por vez; na impressão, todos os painéis são expostos.
+- Preservar navegação por teclado, foco visível, fragmentos/âncoras, correspondência biunívoca entre tabs e painéis e rótulos acessíveis. Links internos para conteúdo em painel inativo devem ativar o painel correspondente.
+- A navegação deve continuar compreensível em telas estreitas, sem truncar rótulos nem depender de hover.
 
-#### Cidade-base, pernoite e excursão
+#### Cabeçalho compartilhado e dados específicos
 
-- **Cidade-base:** localidade com pernoite e função de apoio a visitas locais ou deslocamentos próximos. Tem seção principal própria.
-- **Destino com pernoite independente:** recebe seção principal própria mesmo quando tiver apenas uma noite ou função de conexão relevante.
-- **Bate-volta:** destino visitado sem pernoite, apresentado dentro da seção da cidade-base de origem. Deve identificar claramente a base e os tempos de ida e volta.
-- **Excursão longa ou especial:** permanece subordinada à cidade-base quando a operação parte e retorna a ela, mas recebe destaque/ficha própria quando afetar descanso, segurança, contratação ou calendário.
-- **Parada de passagem:** localidade visitada como parte de um deslocamento entre bases não deve ser promovida artificialmente a cidade-base. Apresentar junto ao trecho de transporte correspondente.
-- **Cruzeiros e percursos com múltiplas paradas:** organizar pelo encadeamento real do deslocamento, sem forçar a estrutura de cidade-base quando ela não representar a experiência.
-- Aplicar o limite de planejamento do projeto para bate-voltas: até 3 horas de deslocamento por sentido. Acima disso, avaliar pernoite, mudança de base ou alternativa; não classificar automaticamente como bate-volta confortável.
-- Agrupamentos regionais podem ser usados dentro da cidade quando forem geograficamente úteis, mas nunca devem ocultar a localidade a que uma atração pertence. O nome da cidade/região deve ser inequívoco.
+Cidade-base e circuito itinerante compartilham a mesma identidade de capítulo: número/posição no percurso, título, descrição/função e um metadado de permanência ou percurso. O padrão de cabeçalho é visualmente semelhante, mas não exige os mesmos campos.
 
-#### Conteúdo transversal da viagem
+- **Cidade-base:** o cabeçalho identifica a cidade, número de noites, função como base e chegada quando relevante. O perfil/iconografia continua associado à função da cidade no roteiro.
+- **Circuito itinerante:** o cabeçalho identifica o nome do percurso, duração em dias e/ou noites, função na rota e síntese da sequência ou dos extremos do trajeto. Não exibir “cidade-base”, nem exigir ícone de perfil urbano.
+- Não converter duração do circuito em noites de cidade-base. Distinguir noites no circuito, noites em bases e duração porta a porta da viagem.
+- A apresentação compartilhada não significa conteúdo idêntico: cada painel seleciona apenas subseções adequadas à sua natureza e à maturidade da pesquisa.
 
-Manter fora das seções de cidade o conteúdo que se aplica ao percurso inteiro ou a várias bases:
-- visão geral da rota, mapa geral e sequência das cidades-base;
-- transportes intermunicipais/internacionais e conexões entre bases;
-- calendário consolidado e orçamento geral;
-- comparação consolidada de ingressos e custos quando os itens forem comparáveis entre cidades;
-- vistos, documentos, seguro, saúde, segurança geral e preparação;
-- contatos de emergência gerais e fontes transversais.
+#### Conteúdo da cidade-base
 
-Informações operacionais específicas — por exemplo, transporte urbano, cuidados locais, custos de uma atração ou restaurantes de uma cidade — pertencem à seção da cidade correspondente. A subseção Transporte local é condicional: sua ausência é preferível a uma seção vazia ou a conteúdo genérico. Evitar cópias integrais: quando uma informação global precisar ser contextualizada localmente, usar referência ou resumo sem criar fontes de verdade concorrentes.
+A sequência local de referência é:
+1. **Perfil e logística:** função, permanência, chegada e localização.
+2. **Atrações:** maior destaque editorial, com fichas completas e prioridade.
+3. **Bate-voltas e excursões:** destinos vinculados à base, com duração porta a porta, transporte, esforço, custos e impacto no calendário.
+4. **Gastronomia:** pratos e experiências culinárias em apresentação mais compacta; Restaurantes como subseção.
+5. **Bairros e hospedagem:** áreas, critérios e propriedades pesquisadas, distinguindo referências, opções, pendências, escolhas e reservas.
+6. **Transporte local:** somente quando houver informação operacional relevante.
 
-#### Hierarquia visual e semântica
+A ordem pode variar quando a logística justificar, sem duplicar conteúdo em blocos globais.
 
-- A cidade-base é o nível principal de navegação abaixo do título da viagem.
-- Atrações devem receber o maior destaque dentro de cada cidade.
-- Bate-voltas aparecem logo após Atrações, com identificação clara da base de origem, e não competem visualmente com as atrações locais.
-- Gastronomia deve ser visualmente mais compacta; Restaurantes é uma subseção de Gastronomia e prioriza consulta rápida.
-- Bairros/hospedagem devem facilitar comparação territorial e logística, sem aparência de seleção ou reserva quando ainda forem apenas candidatos.
-- Transporte local encerra o conteúdo específico da cidade somente quando houver conteúdo relevante; cidades sem informação útil não exibem essa subseção. Deslocamentos entre cidades permanecem na seção transversal de transportes.
-- A hierarquia dos títulos HTML deve refletir a estrutura: página/viagem → cidade-base → subseções locais → títulos de fichas e detalhamentos. Não fixar níveis de heading dentro de componentes sem considerar o contexto em que são usados.
-- Usar `<section>` para grupos temáticos com título próprio. Não criar seções para parágrafos isolados, nem usar `<article>` apenas por conveniência visual. A escolha entre `article` e `div` depende de a unidade ser editorialmente autônoma.
-- A navegação/índice deve refletir as cidades-base e, quando útil, suas subseções; não deve continuar apresentando apenas uma lista de categorias globais que fragmenta a consulta.
+#### Conteúdo do circuito itinerante
 
-#### Lacunas e estados de pesquisa
+O painel de circuito deve refletir o encadeamento real da experiência. Pode incluir:
+- perfil, duração e papel do circuito na rota;
+- sequência das etapas, deslocamentos, tempos, paradas e condições;
+- atrações e experiências vinculadas à etapa geográfica correta;
+- pernoites sucessivos e hospedagens integrantes do circuito;
+- alimentação e serviços incluídos ou a confirmar;
+- transporte, operador, veículo, bagagem, segurança, clima, estradas e contingências;
+- integração com a cidade-base de origem e a cidade-base de chegada.
 
-- A estrutura pode indicar subseções relevantes ainda não desenvolvidas com rótulos explícitos como “A pesquisar” ou “Pendente”, desde que isso ajude a compreender o escopo. Não preencher lacunas com conteúdo genérico.
-- Não inventar bairros, hotéis, restaurantes, preços, horários, avaliações, fontes ou recomendações.
-- Diferenciar “não pesquisado”, “em pesquisa”, “referência”, “opção avaliada”, “recomendado”, “selecionado” e “reservado”, conforme o estado real do planejamento.
-- Não converter sugestão em decisão, nem opção em reserva.
-- A ausência de dados pode justificar a omissão temporária de uma subseção quando sua exibição não acrescentar clareza; a decisão deve ser consistente e não esconder uma pendência importante.
+Não exigir bairros, transporte urbano ou subseções de cidade-base em um circuito. Não transformar cada parada em capítulo/tab independente, salvo quando se tornar efetivamente um agrupamento autônomo na rota.
 
-#### Preservação na migração
+#### Bate-voltas, passagens e conteúdo transversal
 
-- A reorganização é editorial: não altera rota, duração, noites, transporte, orçamento ou decisão de viagem.
-- Preservar conteúdo textual, IDs/âncoras úteis, links, fontes, datas de consulta, créditos, licenças, alertas, estimativas e estados de confirmação.
-- Antes de mover conteúdo, mapear cada bloco para cidade-base, bate-volta, deslocamento ou conteúdo transversal. Não descartar conteúdo apenas porque não se encaixa na sequência padrão.
-- Atualizar sumário, âncoras, mapas e referências cruzadas quando a mudança de posição exigir; verificar links internos após a migração.
-- O Egito é o piloto inicial desta arquitetura. Não replicar nos demais roteiros até revisão e aprovação do piloto.
-- A validação semântica deve ser feita no HTML efetivamente gerado pelo Jekyll, incluindo a árvore DOM após o processamento de Markdown/Liquid. A inspeção do arquivo Markdown, isoladamente, não comprova a estrutura final.
+- **Bate-volta:** permanece no painel da cidade-base de origem, com tempos de ida e volta e comparação de transporte dentro da própria excursão.
+- **Excursão longa:** permanece associada à base quando parte e retorna a ela; se for um circuito com pernoites e progressão para outra localidade, deve ser avaliada como circuito itinerante.
+- **Parada de passagem:** fica vinculada à etapa/trecho em que ocorre; não recebe tab própria.
+- **Conexão técnica:** permanece fora das tabs turísticas quando sua função é apenas proteger voo ou deslocamento.
+- **Conteúdo transversal:** rota geral, transportes entre agrupamentos, calendário, orçamento consolidado, documentos, segurança geral, contatos e fontes compartilhadas permanecem fora dos painéis locais.
+- Uma comparação de transporte específica de um bate-volta ou etapa itinerante permanece junto à unidade correspondente.
 
+#### Hierarquia semântica e preservação
 
-A publicação deve ser objetiva, editorial e navegável. O leitor não deve precisar compreender a metodologia interna para aproveitar o roteiro.
+- O título da viagem é H1; a seção de roteiro é H2; cada painel de agrupamento começa com H3; subseções locais e do circuito usam H4; fichas usam H5; detalhamentos internos usam H6 somente quando houver conteúdo subordinado real.
+- O tablist é navegação, não substitui a hierarquia de headings. Cada painel deve continuar semanticamente compreensível quando todos estiverem visíveis.
+- Antes de mover conteúdo, mapear cada bloco para cidade-base, circuito itinerante, bate-volta, parada de passagem ou conteúdo transversal.
+- Não duplicar fichas entre painéis. Usar referência cruzada quando a mesma experiência tiver relação com mais de uma etapa.
+- Preservar texto, IDs/âncoras úteis, links, fontes, datas de consulta, créditos, licenças, alertas, estimativas e estados.
+- Validar o HTML efetivamente gerado pelo Jekyll, incluindo árvore DOM, tabs, âncoras, teclado, fallback sem JavaScript, impressão, responsividade e acessibilidade.
 
 ### 3.1 Títulos
 
@@ -1231,6 +1226,13 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - InfoSection apresenta subseções com título e conteúdo; título semântico segue a hierarquia do card chamador. Usar `p` quando não houver nível de heading apropriado.
 - A variante `highlight` enfatiza orientações e contexto semântico informativo; não usar como substituto de Alert nem inferir risco pela aparência.
 - Não usar InfoSection para substituir descrição principal, indicadores compactos ou Alert.
+
+### 5.63 — 18/12/2026: agrupamentos de visita e tabs
+
+- Substitui a organização centrada exclusivamente em cidades-base por agrupamentos de visita.
+- Cidade-base e circuito itinerante compartilham tabs de primeiro nível, cabeçalho visual semelhante e dados semânticos próprios.
+- Define conteúdo específico por tipo, sem exigir subseções artificiais nem transformar paradas de passagem, bate-voltas ou conexões técnicas em tabs.
+- Formaliza progressive enhancement, navegação acessível e validação dos painéis.
 
 ### 5.62 — 18/12/2026: contrato de relevância das capas
 
