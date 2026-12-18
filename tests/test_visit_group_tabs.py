@@ -153,6 +153,15 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn("saída tardia de CMN", self.trip)
         self.assertIn("acrescentar uma noite em Casablanca", self.trip)
 
+    def test_dashboard_sections_include_base_nights_and_iata_flights(self):
+        self.assertRegex(self.trip, r"(?m)^### Cidades-base e noites$")
+        self.assertRegex(self.trip, r"(?m)^#### Voos internacionais, chegada e conexões$")
+        flight_start = self.trip.index("#### Voos internacionais, chegada e conexões")
+        next_section = self.trip.index("\n#### ", flight_start + 1)
+        flight_section = self.trip[flight_start:next_section]
+        for code in ("REC", "RAK", "CMN"):
+            self.assertIn(code, flight_section)
+
     def test_national_food_content_remains_transversal(self):
         self.assertIn("### Gastronomia marroquina — referências transversais", self.trip)
         self.assertIn('title="Tajine"', self.trip)
