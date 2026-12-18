@@ -58,6 +58,25 @@ for (const target of pages) {
                 clientWidth: element.clientWidth,
                 display: style.display,
                 minWidth: style.minWidth,
+                overflowX: style.overflowX,
+                ancestors: (() => {
+                  const chain = [];
+                  let parent = element.parentElement;
+                  while (parent && chain.length < 5) {
+                    const parentStyle = getComputedStyle(parent);
+                    const parentRect = parent.getBoundingClientRect();
+                    chain.push({
+                      tag: parent.tagName.toLowerCase(),
+                      className: typeof parent.className === 'string' ? parent.className : '',
+                      id: parent.id,
+                      width: Math.round(parentRect.width),
+                      overflowX: parentStyle.overflowX,
+                      display: parentStyle.display,
+                    });
+                    parent = parent.parentElement;
+                  }
+                  return chain;
+                })(),
                 text: (element.textContent || '').trim().replace(/\\s+/g, ' ').slice(0, 100),
               };
             })
