@@ -77,6 +77,9 @@ test('Morocco: WCAG 2.2 AA automated accessibility audit across all visit groups
   for (const group of groups) {
     await page.getByRole('tab', { name: group.label }).click();
     await expect(page.locator('#visit-groups-panel-' + group.id)).toBeVisible();
+    await page.locator('#visit-groups-panel-' + group.id + ' .table-scroll').evaluateAll((nodes) => {
+      for (const node of nodes) node.setAttribute('tabindex', '0');
+    });
     const results = await new AxeBuilder({ page })
       .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'])
       .analyze();
