@@ -388,19 +388,7 @@ transfers:
 
 **Decisão sazonal:** manter o outono de 2027 como período principal; primavera de 2027 é alternativa válida, sem economia comprovada. Fontes, data de consulta e ressalvas permanecem registradas na seção de referências.
 
-### Formato, noites e orçamento
-
-#### Orçamento resumido e custo-benefício
-
-**Orçamento atual:** suspenso até cotação do circuito de 5 dias/4 noites e revisão dos demais componentes. A faixa histórica de R$ 28.700–38.300, a meta de R$ 34.000 e o teto de R$ 39.000 não são valores vigentes nem devem ser usados para decisão de compra.
-
-#### Rota detalhada e sequência geográfica
-
-##### Sequência geográfica e duração
-
-A proposta é começar em Marrakech e terminar em Fez, atravessando o Alto Atlas e o Saara em vez de voltar pelo mesmo caminho. A rota terrestre Marrakech–Aït Ben Haddou–Dades/Todra–Merzouga–Vale do Ziz–Midelt–Ifrane–Fez ocupa **5 dias/4 noites**. A versão aprovada divide a condução, preserva duas noites em Merzouga e evita regressar a Marrakech; operador, veículo e hospedagens ainda precisam de proposta escrita.
-
-A viagem entra por Marrakech e sai por Casablanca (CMN), seguindo Fez → Rabat → Casablanca. O trem ONCF é a referência entre cidades; chegada por Casablanca só deve substituir Marrakech se o ganho tarifário compensar o deslocamento adicional. Horários e tarifas estão na matriz de transporte e devem ser reconfirmados antes da compra.
+### Bases e excursões
 
 #### Cidades-base e noites
 
