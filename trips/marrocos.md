@@ -366,42 +366,6 @@ transfers:
 
 ## Visão geral da viagem
 
-### Decidir se vale a pena
-
-#### Decidir se vale a pena
-
-Marrocos se destaca pela combinação de experiências muito diferentes em uma única rota terrestre: a intensidade urbana de Marrakech e Fez, a travessia de paisagens do Alto Atlas até as dunas do Saara e, ao norte, o patrimônio histórico de Rabat e Meknes. O principal diferencial é fazer essa progressão sem retornar a Marrakech, encerrando a viagem em Casablanca.
-
-**O que favorece a viagem**
-- **Diversidade real de experiências:** medinas e arquitetura histórica, paisagens de montanha e deserto, sítios patrimoniais e cidades com caráter distinto.
-- **Travessia com propósito:** o circuito Atlas–Saara conecta o sul ao norte e evita transformar o deserto em um desvio isolado com retorno pelo mesmo caminho.
-- **Tempo para conhecer, não apenas passar:** a proposta reserva espaço para explorar Fez e Rabat com calma, em vez de concentrar essas cidades em visitas apressadas.
-
-**Trade-offs a considerar**
-- A travessia do Atlas e Saara envolve vários dias de estrada e depende bastante da qualidade do operador, do veículo, dos alojamentos e da distribuição efetiva das paradas.
-- O roteiro privilegia patrimônio, cidades e deserto; não tenta incluir todas as regiões do país. Essaouira e Chefchaouen ficam como extensões, não como compromissos do percurso principal.
-- O circuito compartilhado pode reduzir o custo em relação a uma operação privada, mas exige aceitar ritmo, horários e composição do grupo definidos pelo operador.
-
-**Pendências que podem alterar a decisão**
-- **Circuito Atlas–Saara:** obter proposta escrita para cinco dias e quatro noites, confirmando pernoites, duas noites em Merzouga, alojamento em Midelt, tamanho do grupo, banheiro privativo, refeições, bagagem e duração diária de estrada.
-- **Hospedagem:** confirmar disponibilidade de quartos e banheiros privativos no padrão confortável definido como requisito, especialmente no circuito.
-- **Voos e conexões:** encontrar itinerário protegido entre Recife e Marrakech e no retorno de Casablanca, sem conexão que exija visto incompatível com as regras do planejamento.
-- **Custo total:** recalcular o orçamento somente depois de cotar o circuito e reconciliar voos, hospedagens, trens, transfers e entradas. A estimativa antiga está suspensa e não deve ser usada para decidir compras.
-
-**Leitura decisória:** a rota e o conjunto de experiências justificam manter Marrocos no planejamento. A decisão de avançar para compras depende principalmente de encontrar um circuito que cumpra os requisitos de conforto e de validar um orçamento completo compatível com esse padrão. O planejamento continua em pesquisa, sem reservas confirmadas.
-
-#### Atratividade e experiências prioritárias
-
-A viagem combina cidades imperiais, arquitetura, medinas e uma travessia terrestre do Atlas ao Saara:
-
-- **Marrakech:** medina, palácios, jardins e ponto de partida do circuito.
-- **Atlas e Saara:** excursão compartilhada proposta de 5 dias/4 noites até Fez, com duas noites em Merzouga e uma em Midelt. Categoria superior e banheiro privativo são requisitos a cotar, não inclusões confirmadas.
-- **Fez:** medina histórica, artesanato e bate-volta principal a Meknes; Volubilis permanece como extensão opcional, conforme interesse e logística.
-- **Rabat:** capital, patrimônio e visita a Chellah.
-- **Casablanca:** Mesquita Hassan II e saída internacional.
-
-Essaouira e Chefchaouen permanecem extensões opcionais, fora do roteiro-base.
-
 #### Época recomendada e comparativo sazonal
 
 **Período principal:** outono de 2027, preferencialmente outubro. **Alternativa:** abril–maio de 2027. Não há vantagem de preço comprovada.
