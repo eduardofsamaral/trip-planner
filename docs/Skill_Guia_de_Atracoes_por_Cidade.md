@@ -6,7 +6,7 @@ permalink: /metodo/atracoes/
 
 # Skill — Guia de Atrações por Cidade
 
-**Versão:** 2.7  
+**Versão:** 2.8  
 **Finalidade:** pesquisar, selecionar, classificar e documentar atrações culturais, históricas, arquitetônicas, naturais e de lazer de qualquer cidade, com informação prática verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma Skill de planejamento de viagens. Não pressupõe que exista uma viagem, roteiro ou reserva.
@@ -368,3 +368,9 @@ Não substituir Indicator por Chip para economizar espaço nem criar CSS local q
 O componente de domínio fornece rótulo, valor, nota e ícone contextual; o componente visual controla a apresentação. Manter a ordem relativa definida nesta Skill, omitir informações não verificadas e validar quebra de conteúdo e leitura em telas estreitas.
 
 **Histórico:** **2.7 — 18/12/2026:** explicita a separação entre Indicator e Chip e consolida o uso exclusivo de Indicator nos fatos estruturados de atrações e visitas.
+
+### Distinção entre Chip e Indicator — atualização 18/12/2026
+
+Chip não deve ser usado para apresentar explicações de atrações. Seu contrato admite somente ícone decorativo opcional e texto principal, sem nota ou segunda linha. Informações estruturadas de atrações — duração, funcionamento, período recomendado, ingresso/custo e cuidados — permanecem em Indicator ou nas seções de conteúdo apropriadas, com rótulo, valor, nota e ícone conforme o contrato próprio.
+
+**Histórico:** **2.8 — 18/12/2026:** esclarece que Chip não comporta texto auxiliar e reforça o uso de Indicator para fatos estruturados.
