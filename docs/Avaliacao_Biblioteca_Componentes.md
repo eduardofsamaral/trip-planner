@@ -2,7 +2,7 @@
 
 **Issue:** [#229 — Avalia uma biblioteca reutilizável de componentes visuais](https://github.com/eduardofsamaral/trip-planner/issues/229)  
 **Base de análise:** `main`, após a integração da PR #255.  
-**Status:** avaliação e preparação; nenhuma extração ou publicação autorizada.  
+**Status:** avaliação concluída; evolução da biblioteca interna autorizada pela Issue #257. Distribuição externa permanece fora do escopo.  
 **Data:** 18/12/2026
 
 ## 1. Decisão arquitetural
@@ -17,7 +17,7 @@ A direção recomendada é manter, por enquanto, os contratos visuais e os token
 
 A existência de um componente visual reutilizável dentro do Atlas não significa que ele já seja distribuível fora dele. Os includes atuais usam Liquid/Jekyll, classes CSS globais e, em alguns casos, convenções e assets locais. A extração exigirá uma camada de integração/adaptação para a tecnologia do segundo consumidor ou a escolha explícita de uma tecnologia compartilhada.
 
-**Decisão nesta etapa:** não criar pacote, registry ou repositório. Não reescrever os componentes atuais.
+**Decisão:** organizar e evoluir uma biblioteca interna neste repositório, com implementação incremental e fronteiras explícitas. Não criar pacote, registry ou repositório independente nesta etapa.
 
 ## 2. Inventário e classificação
 
@@ -160,39 +160,37 @@ O estado é atribuído por componente, não à biblioteca inteira. Um componente
 
 | Estratégia | Vantagens | Custos/riscos | Quando escolher |
 |---|---|---|---|
-| Mesmo repositório, fronteiras claras | Menor custo inicial; evolução e testes no mesmo fluxo | Consumidores externos não recebem distribuição independente | **Escolha atual** enquanto não houver segundo consumidor. |
+| Mesmo repositório, fronteiras claras | Menor custo inicial; evolução e testes no mesmo fluxo | Consumidores externos não recebem distribuição independente | **Escolha atual** para a biblioteca interna do Planejador de Viagens. |
 | Cópia controlada ou subtree | Integração simples; consumidor controla atualização | Divergência e sincronização manual | Protótipo pequeno ou consumidor com ciclo próprio, se a manutenção for documentada. |
 | Pacote versionado | Versionamento, changelog e dependências explícitas | Pipeline, compatibilidade, release e suporte; tecnologia compartilhada necessária | Quando houver dois ou mais consumidores reais e API estável. |
 | Repositório independente | Governança e ciclo de release próprios | Mais infraestrutura, permissões, CI, documentação e coordenação | Apenas se a autonomia de manutenção justificar o custo além de um pacote. |
 
 ### 6.1 Critério objetivo de extração
 
-A extração só deve ser proposta quando todos os pontos forem demonstrados:
-1. Existe pelo menos um segundo projeto consumidor, identificado e acessível.
-2. Esse projeto possui caso de uso concreto, não apenas interesse hipotético.
-3. Há pelo menos um pequeno conjunto de componentes cuja reutilização reduz duplicação ou custo de manutenção.
-4. Os contratos não dependem de conteúdo, lógica ou identidade do Atlas.
-5. O consumidor consegue fornecer os tokens semânticos exigidos e adaptar a tecnologia de integração.
-6. Existem responsável(is), estratégia de versionamento, política de compatibilidade, testes e documentação.
-7. O custo total de distribuição é menor que manter implementações independentes.
-8. A decisão entre pacote e repositório é registrada e aprovada explicitamente.
+A evolução interna não depende de um segundo consumidor. Para organizar e estabilizar componentes neste repositório, exigir:
+1. Responsabilidade visual ou de domínio claramente definida.
+2. Contrato, API, estados e limites documentados.
+3. Separação entre tokens, tema, componente visual, componente de domínio e padrão de composição.
+4. Uso demonstrável em um contexto real do próprio Planejador de Viagens.
+5. Testes estruturais/funcionais e validação de acessibilidade e responsividade proporcionais ao componente.
+6. Documentação e exemplos coerentes com a implementação.
+
+A extração para distribuição externa é uma decisão separada. Pacote, registry ou repositório independente exigem avaliação de consumidores reais, tecnologia de integração, versionamento, compatibilidade, governança e custo de manutenção.
 
 ## 7. Prova de conceito futura
 
-**Gatilho:** identificação e aprovação de um segundo projeto consumidor.
+**Gatilho:** prioridade e necessidade identificadas no próprio produto; não é necessário segundo consumidor.
 
-**Escopo sugerido:** Indicator e Chip; incluir Alert somente se o caso real exigir.
+**Escopo inicial:** consolidar Indicator e Chip como componentes visuais independentes; em seguida avaliar Alert, InfoSection e Tabs. Componentes de domínio devem compor esses contratos sem transferir regras próprias para a camada visual.
 
 **Plano:**
-1. Registrar o segundo projeto, sua tecnologia, tema e caso de uso.
-2. Implementar tema de demonstração sem qualquer identidade Atlas.
-3. Consumir apenas tokens semânticos; não importar paleta, fontes, assets ou CSS global do Planejador.
-4. Integrar os componentes por um adaptador compatível com a tecnologia do consumidor.
-5. Validar conteúdo longo, ausência de ícones, estados, zoom, teclado e contraste.
-6. Medir esforço de integração, atualização e manutenção em comparação com cópia local.
-7. Registrar limitações e recomendar manter no monorepo, copiar/subtree, publicar pacote ou criar repositório.
-
-Sem segundo consumidor, a prova de conceito permanece planejada e não deve ser simulada com um projeto fictício.
+1. Formalizar contratos, APIs, tokens e responsabilidades.
+2. Implementar/migrar um componente por vez, preservando os consumidores e dados existentes.
+3. Migrar componentes de domínio para os visuais compartilhados quando houver correspondência semântica real.
+4. Adicionar testes de contrato e regressão.
+5. Validar responsividade, teclado, foco, contraste e renderização no navegador conforme aplicável.
+6. Atualizar Catálogo e Skills junto da implementação.
+7. Avaliar distribuição externa somente se surgir necessidade concreta.
 
 ## 8. Próximos passos e limites desta issue
 
@@ -202,10 +200,10 @@ Sem segundo consumidor, a prova de conceito permanece planejada e não deve ser 
 - [x] Definir critérios de acessibilidade, testes e maturidade.
 - [x] Comparar estratégias de distribuição e manutenção.
 - [x] Definir critério objetivo de extração e prova de conceito futura.
-- [ ] Executar prova de conceito: depende de segundo consumidor concreto.
-- [ ] Criar pacote/repositório: fora do escopo até decisão explícita baseada em evidência.
+- [ ] Consolidar a biblioteca interna: acompanhada pela Issue #257.
+- [ ] Avaliar distribuição externa: decisão futura, independente da evolução interna.
 
-Esta avaliação não autoriza migração estrutural dos componentes atuais. A evolução dos contratos e a correção de dependências no Atlas devem ocorrer em issues próprias, preservando os componentes de domínio e a arquitetura aprovada do Design System.
+A evolução estrutural interna está autorizada e será conduzida incrementalmente pela Issue #257, preservando componentes de domínio e a arquitetura aprovada do Design System.
 
 ## 9. Referências
 
@@ -219,4 +217,5 @@ Esta avaliação não autoriza migração estrutural dos componentes atuais. A e
 ---
 
 **Histórico**
+- **1.1 — 18/12/2026:** remove segundo consumidor como pré-requisito para evolução interna; separa biblioteca interna de distribuição externa e registra a Issue #257 como execução incremental.
 - **1.0 — 18/12/2026:** inventário inicial, classificação, contratos mínimos, arquitetura de tokens/tema, maturidade, validação, distribuição e critério de extração para a Issue #229.
