@@ -6,6 +6,11 @@ countries: ["Peru"]
 status: "ideia"
 start_city: "Recife"
 end_city: "Recife"
+cover_image: "https://commons.wikimedia.org/wiki/Special:FilePath/Machu_Picchu_panorama.jpg?width=1200"
+cover_alt: "Vista panorâmica de Machu Picchu, no Vale Sagrado dos Incas, Peru"
+cover_credit: "Brian Jeffery Beggerly"
+cover_source: "https://commons.wikimedia.org/wiki/File:Machu_Picchu_panorama.jpg"
+cover_license: "CC BY 2.0"
 ---
 
 # Peru: Cusco, Vale Sagrado e Machu Picchu
