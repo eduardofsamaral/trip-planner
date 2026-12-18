@@ -63,6 +63,22 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn("Erg Chebbi", circuit)
         self.assertNotIn("Bairros e hospedagem por cidade-base", circuit)
 
+    def test_local_transport_is_consolidated_inside_each_city_base(self):
+        panels = {
+            "Marrakech": self.panel("marrakech", "atlas-sahara"),
+            "Fez": self.panel("fes", "rabat"),
+            "Rabat": self.panel("rabat", "casablanca"),
+        }
+        casa_start = self.trip.index('data-tab-panel="casablanca"')
+        casa_end = self.trip.index("### Créditos e licenças das atrações", casa_start)
+        panels["Casablanca"] = self.trip[casa_start:casa_end]
+        for city, panel in panels.items():
+            self.assertIn("#### Transporte local", panel, city)
+            self.assertIn('class="transport-card"', panel, city)
+        self.assertEqual(self.trip.count('class="transport-card"'), 4)
+        self.assertNotIn("##### 2. Marrakech — aeroporto, medina e deslocamentos locais", self.trip)
+        self.assertNotIn("A medina de Fez el-Bali deve ser explorada a pé", self.trip)
+
     def test_national_food_content_remains_transversal(self):
         self.assertIn("### Gastronomia marroquina — referências transversais", self.trip)
         self.assertIn('title="Tajine"', self.trip)
