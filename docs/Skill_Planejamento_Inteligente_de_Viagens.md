@@ -6,7 +6,7 @@ permalink: /metodo/planejamento/
 
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.49  
+**Versão:** 1.50  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -793,6 +793,24 @@ Toda alteração no repositório deve seguir este fluxo:
 
 Se a plataforma ou ferramenta disponível não permitir branch, Pull Request ou verificação, interromper antes de gravar diretamente na `main`; explicar a limitação e solicitar orientação.
 
+### 14.3.1 Disciplina de branches, Pull Requests e sincronização
+
+Aplicar estas regras a toda alteração no repositório, inclusive correções editoriais, componentes, skills, roteiros, testes e workflows:
+
+1. **Uma entrega lógica, uma branch e uma PR:** agrupar alterações que fazem parte do mesmo objetivo e precisam ser validadas em conjunto. Evitar PRs pequenas e sucessivas que apenas repartam a mesma entrega.
+2. **Verificar antes de criar:** pesquisar PRs abertas e branches existentes para o mesmo escopo. Se houver uma PR adequada, continuar nela; não criar outra apenas para reiniciar, atualizar ou corrigir o trabalho.
+3. **Base atual no início:** obter o HEAD mais recente de `main` imediatamente antes de criar a branch. Registrar o commit-base e criar a branch a partir dele.
+4. **Sincronizar a branch existente:** se `main` avançar durante o trabalho, atualizar a branch da PR existente com a estratégia compatível com o histórico do repositório. Antes, comparar `base...head`, identificar commits exclusivos e arquivos alterados; depois, verificar novamente a comparação e resolver conflitos preservando os dois lados. Não substituir a PR por outra só porque ficou atrás de `main`.
+5. **Não confundir destino com base atualizada:** uma PR direcionada à `main` não prova que sua branch contém o HEAD atual de `main`. Antes da validação final, confirmar explicitamente a relação entre os commits-base, a base de merge e o HEAD da branch.
+6. **Cuidado com squash e histórico:** quando a integração anterior tiver usado squash, não presumir que reutilizar uma branch antiga ou fazer merge simples de `main` será suficiente. Inspecionar o histórico e a comparação; escolher rebase, atualização da branch ou reconstrução controlada conforme o caso, sem perder commits ou reaplicar alterações já integradas.
+7. **Substituição é exceção:** abrir uma PR substituta somente quando a anterior estiver irrecuperável, tiver escopo incorreto ou houver uma razão técnica concreta. Antes de fechar a anterior, identificar seus commits e alterações exclusivas, transferir o conteúdo necessário e verificar que nada foi perdido. Registrar a razão no corpo da nova PR.
+8. **Validação no HEAD final:** executar build, testes documentais, testes de DOM/Playwright, acessibilidade e revisão visual aplicáveis somente depois da última sincronização. Se novos commits forem adicionados, repetir as verificações afetadas antes do merge.
+9. **Merge controlado:** não mesclar enquanto houver conflitos, verificações pendentes ou revisão visual exigida. Não fazer merge sem autorização explícita do usuário. Após o merge, conferir o commit e os arquivos na `main`.
+10. **Relato sem ambiguidade:** no resumo da PR e no encerramento, informar branch, PR, commit-base, estado de sincronização com `main`, verificações executadas e pendências. Nunca afirmar que a branch está atualizada sem comparar os refs.
+
+O objetivo é manter continuidade do trabalho, reduzir conflitos recorrentes e evitar PRs substitutas que repetem o mesmo escopo. A quantidade de PRs não é uma medida de progresso: a unidade de entrega é a mudança lógica validada e integrada.
+
+
 ### 14.4 Ordem e validação documental
 
 A validação documental deve incluir uma **revisão editorial e de consistência**, não apenas a conferência técnica de links e estrutura. O objetivo é tornar o roteiro claro, coerente e fácil de manter, sem alterar decisões aprovadas.
@@ -888,6 +906,7 @@ A Skill de planejamento continua responsável pela decisão de incluir atraçõe
 ---
 
 ## Histórico de versões
+- **1.50 — 18/12/2026:** estabelece disciplina de branches e PRs: uma entrega lógica por branch/PR, consulta de PRs existentes, criação a partir do HEAD atual da main, sincronização da branch existente, tratamento de histórico squash, substituição apenas excepcional e validação após a última sincronização.
 - **1.49 — 18/12/2026:** formaliza agrupamentos de visita, distinguindo cidade-base, circuito itinerante, bate-volta, parada de passagem e conexão técnica; determina reconciliar noites e duração do circuito com o calendário sem forçar cada parada a virar base.
 - **1.45 — 16/12/2026:** definido o escopo consultivo e não transacional do Planejador: recomendações e apoio à formatação/compreensão de roteiros, itinerários e orçamentos; vedadas reservas, compras, pagamentos, contratações e agendamentos pela aplicação. O estado de reserva passa a registrar apenas informação externa declarada pelo usuário.
 - **1.44 — 15/12/2026:** esclarecida a distinção entre adequação territorial e compatibilidade de preço: bairros podem permanecer recomendados mesmo sem propriedades dentro do teto; propriedades acima dele ficam identificadas como referências, sem serem tratadas como opções elegíveis.
