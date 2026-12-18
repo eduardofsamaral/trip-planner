@@ -158,6 +158,163 @@ bases:
     icon_label: "Arquitetura e conexão internacional"
     nights: 1
     role: "Base funcional para a Mesquita Hassan II e o retorno por CMN."
+days:
+  - day: 1
+    base: "Em trânsito"
+    kind: "Deslocamento internacional"
+    title: "Recife → Marrakech"
+    summary: "Saída de Recife (REC) em voo internacional com conexão protegida. Países de escala e exigências de visto devem ser verificados para o passaporte brasileiro."
+    transport: "Voo internacional"
+    transport_icon: "✈️"
+  - day: 2
+    base: "Marrakech"
+    kind: "Chegada e adaptação"
+    title: "Chegada a Marrakech"
+    summary: "Imigração, bagagem, transfer previamente combinado e check-in. Manter o restante do dia livre para adaptação e passeio leve apenas se houver disposição."
+    transport: "Aeroporto RAK → hospedagem"
+    transport_icon: "🚗"
+    overnight: "Marrakech"
+    night: "1/3"
+  - day: 3
+    base: "Marrakech"
+    kind: "Medina e experiência urbana"
+    title: "Medina, souks e Jemaa el-Fna"
+    summary: "Explorar a medina a pé, com orientação inicial opcional, agrupando souks, praças e monumentos próximos. Confirmar horários de visita e ponto de encontro do riad."
+    transport: "Caminhada na medina"
+    transport_icon: "🚶"
+    overnight: "Marrakech"
+    night: "2/3"
+  - day: 4
+    base: "Marrakech"
+    kind: "Palácios e jardins"
+    title: "Palácio Bahia, El Badi e monumentos"
+    summary: "Visitar Palácio Bahia e Palácio El Badi, com Túmulos Saadianos ou Koutoubia exterior conforme ritmo e horários. Jardim Majorelle pode ser alternativa em bloco separado, fora da medina."
+    transport: "Caminhada e petit taxi"
+    transport_icon: "🚕"
+    overnight: "Marrakech"
+    night: "3/3"
+  - day: 5
+    base: "Circuito Atlas–Saara"
+    kind: "Circuito itinerante · dia 1/4"
+    title: "Marrakech → Alto Atlas → Aït Ben Haddou → Dades"
+    summary: "Saída cedo, travessia do Tizi n'Tichka e visita a Aït Ben Haddou. Continuação para a região de pernoite definida pelo operador; confirmar endereço e horário de chegada."
+    transport: "Excursão compartilhada com motorista"
+    transport_icon: "🚐"
+    overnight: "Circuito Atlas–Saara"
+    night: "1/3"
+    note: "Dia longo, com 6–7 h potenciais de direção somadas às paradas. Pernoite exato ainda não identificado."
+  - day: 6
+    base: "Circuito Atlas–Saara"
+    kind: "Circuito itinerante · dia 2/4"
+    title: "Vale do Dades → Gargantas de Todra → Merzouga"
+    summary: "Percurso por vales e gargantas, com paradas de paisagem e continuação até Merzouga. Confirmar horário de chegada, transferência ao acampamento e transporte da bagagem."
+    transport: "Veículo do operador; camelo ou 4x4 conforme pacote"
+    transport_icon: "🚐"
+    overnight: "Circuito Atlas–Saara"
+    night: "2/3"
+    note: "Confirmar banheiro privativo/compartilhado, água quente, eletricidade, roupa de cama e refeições no acampamento."
+  - day: 7
+    base: "Circuito Atlas–Saara"
+    kind: "Circuito itinerante · dia 3/4"
+    title: "Merzouga e Erg Chebbi"
+    summary: "Experiência no deserto e nas dunas, incluindo pôr do sol e atividades previstas no pacote. O tempo livre depende do operador, clima e deslocamento ao acampamento."
+    transport: "Veículo do operador; atividade no deserto a confirmar"
+    transport_icon: "🏜️"
+    overnight: "Circuito Atlas–Saara"
+    night: "3/3"
+  - day: 8
+    base: "Fez"
+    kind: "Circuito itinerante · dia 4/4 e chegada à base"
+    title: "Merzouga → Vale do Ziz → Médio Atlas → Fez"
+    summary: "Travessia rodoviária longa, com paradas conforme o operador, até Fez. Chegada, desembarque e transfer final para a hospedagem; não programar atração ou trem no mesmo dia."
+    transport: "Veículo do operador"
+    transport_icon: "🚐"
+    overnight: "Fez"
+    night: "1/4"
+    note: "Considerar 7–8 h de estrada efetiva, além das paradas. Confirmar ponto final e apoio com bagagem na medina."
+  - day: 9
+    base: "Fez"
+    kind: "Patrimônio e medina"
+    title: "Fez el-Bali e principais monumentos"
+    summary: "Explorar a medina por setores, com madraças, souks, curtumes e pausas. Priorizar as atrações com horário e acesso confirmados."
+    transport: "Caminhada na medina; petit taxi entre bairros"
+    transport_icon: "🚶"
+    overnight: "Fez"
+    night: "2/4"
+  - day: 10
+    base: "Fez"
+    kind: "Museus e cidade histórica"
+    title: "Museu Al Batha e bairros históricos"
+    summary: "Visitar o Museu Al Batha e completar a exploração urbana conforme horário de funcionamento, descanso e interesse. Al-Attarine permanece complementar, com horário e tarifa a reconfirmar."
+    transport: "Caminhada e petit taxi"
+    transport_icon: "🚕"
+    overnight: "Fez"
+    night: "3/4"
+  - day: 11
+    base: "Fez"
+    kind: "Bate-volta de dia inteiro"
+    title: "Meknes e Volubilis"
+    summary: "Bate-volta cultural prioritário, combinando a cidade imperial e o sítio arqueológico romano. Escolher entre motorista privado e trem ONCF com transferência rural previamente confirmada."
+    transport: "Motorista privado ou trem + táxi/transfer"
+    transport_icon: "🚐"
+    overnight: "Fez"
+    night: "4/4"
+    note: "Não marcar trem intermunicipal ou voo no mesmo dia. Se a ligação rural não puder ser confirmada, priorizar Meknes e reavaliar Volubilis."
+  - day: 12
+    base: "Rabat"
+    kind: "Mudança de cidade-base"
+    title: "Fez → Rabat"
+    summary: "Trem ONCF, chegada à estação indicada no bilhete, transfer/check-in e passeio leve pelo centro conforme horário e disposição."
+    transport: "Trem ONCF"
+    transport_icon: "🚆"
+    overnight: "Rabat"
+    night: "1/2"
+  - day: 13
+    base: "Rabat"
+    kind: "Patrimônio urbano"
+    title: "Kasbah dos Oudaias, Torre Hassan e Mausoléu"
+    summary: "Agrupar os monumentos do centro e a Kasbah por proximidade. Confirmar horários do mausoléu e deixar Chellah para um bloco próprio."
+    transport: "Caminhada, tramway e petit taxi"
+    transport_icon: "🚊"
+    overnight: "Rabat"
+    night: "2/2"
+  - day: 14
+    base: "Rabat → Casablanca"
+    kind: "Visita e mudança de base"
+    title: "Chellah e transferência para Casablanca"
+    summary: "Reservar um bloco próprio para Chellah e, se o ritmo e os horários permitirem, seguir de trem para Casablanca no fim do dia. Essa sequência é a referência condicional para manter duas noites em Rabat e uma em Casablanca."
+    transport: "Táxi/tram até Chellah; trem ONCF Rabat → Casablanca"
+    transport_icon: "🚆"
+    overnight: "Casablanca"
+    night: "1/1"
+    note: "Confirmar horário de Chellah, tempo de visita e trem. Se a transferência no mesmo dia ficar apertada, reavaliar a distribuição de noites antes de fixar datas."
+  - day: 15
+    base: "Casablanca"
+    kind: "Visita e retorno internacional"
+    title: "Mesquita Hassan II e centro Art Déco"
+    summary: "Visita guiada à Mesquita Hassan II e passeio curto pelo centro, condicionados à sessão disponível e ao horário do voo. Priorizar a mesquita se o tempo for limitado."
+    transport: "Tramway, petit taxi e transfer para CMN"
+    transport_icon: "🚊"
+    note: "A referência de 13 noites pressupõe saída tardia de CMN neste dia. Se o bilhete exigir pernoite adicional, acrescentar uma noite em Casablanca e revisar o orçamento."
+  - day: 16
+    base: "Em trânsito / Recife"
+    kind: "Retorno internacional"
+    title: "Casablanca → Recife"
+    summary: "Voo internacional de retorno, com conexão protegida, e chegada a Recife conforme a rota e os fusos do bilhete."
+    transport: "Voo internacional"
+    transport_icon: "✈️"
+  - day: 17
+    base: "Margem opcional"
+    kind: "Contingência"
+    title: "Margem para conexões ou atrasos"
+    summary: "Dia não programado. Usar apenas se a malha aérea, conexão protegida ou alteração operacional exigir; não é uma noite adicional aprovada."
+    note: "Não incluir no calendário-base nem no orçamento sem necessidade real."
+  - day: 18
+    base: "Margem opcional"
+    kind: "Contingência"
+    title: "Margem adicional de segurança"
+    summary: "Segundo dia de contingência opcional para conexão longa, atraso ou descanso. A viagem-base permanece estimada em 16 dias porta a porta."
+    note: "Usar somente se a combinação de voos exigir; reconfirmar duração total abaixo do limite de 30 dias."
 transfers:
   - icon: "🏜️"
     icon_label: "Circuito itinerante"
@@ -1724,29 +1881,7 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 
 ### Roteiro diário de referência
 
-<div class="table-scroll" markdown="1">
-
-| Dia | Base | Plano |
-|---|---|---|
-| 1 | Em trânsito | Saída de Recife, com conexão protegida. |
-| 2 | Marrakech | Chegada, traslado ao riad e passeio leve. |
-| 3 | Marrakech | Medina, souks e Jemaa el-Fna; orientação inicial com guia local. |
-| 4 | Marrakech | Palácio Bahia, El Badi, Túmulos Saadianos e Koutoubia (exterior). |
-| 5 | Rota do Atlas | Saída cedo; cruzar Tizi n'Tichka e visitar Aït Ben Haddou; pernoite na região de Ouarzazate/Dades conforme operador. |
-| 6 | Dades / Todra | Vale do Dades, Gargantas de Todra e deslocamento para Merzouga. |
-| 7 | Merzouga | Erg Chebbi, pôr do sol nas dunas e noite em acampamento no deserto. |
-| 8 | Fez | Vale do Ziz, Midelt, Ifrane e chegada a Fez; dia longo de estrada. |
-| 9 | Fez | Medina de Fez el-Bali com guia oficial; madraças, souks e curtumes conforme acesso. |
-| 10 | Fez | Exploração independente da cidade, palácio real (exterior) e bairros históricos. |
-| 11 | Fez / Meknes | Bate-volta a Meknes e Volubilis, se houver interesse em patrimônio romano e cidade imperial. |
-| 12 | Rabat | Trem de Fez para Rabat; chegada, check-in e passeio leve pela região central, conforme horário ferroviário. |
-| 13 | Rabat | Kasbah dos Oudaias, Torre Hassan e Mausoléu de Mohammed V. |
-| 14 | Rabat | Sítio arqueológico de Chellah e tempo livre na cidade. |
-| 15 | Casablanca | Trem para Casablanca; visita à Mesquita Hassan II (reservar/confirmar visita guiada), centro Art Déco e/ou Habous. |
-| 16 | Em trânsito | Retorno internacional por Casablanca (CMN), idealmente com conexão protegida. |
-| 17–18 | Margem | Dias de segurança para conexões longas, alteração de voo ou descanso; usar apenas se necessário. |
-
-</div>
+{% include trip/daily-timeline.html days=page.days %}
 
 **Lógica da ordem:** Marrakech → travessia do Atlas e Saara → Fez → Rabat → Casablanca. O trecho do deserto é uma travessia de 4 dias, não um bate-volta. Fez–Rabat–Casablanca deve ser feito preferencialmente por trem, deixando o carro/motorista para o circuito do Atlas e Saara.
 
