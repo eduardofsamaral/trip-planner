@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 2.2  
+**Versão:** 2.3  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -360,6 +360,8 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - **Limites:** nunca ocultar conteúdo decisório em disclosure; não usar cor como único sinal.
 
 ### InfoSection — contrato de subseção informativa
+
+**Histórico:** **2.3 — 18/12/2026:** registra que a ordem das subseções segue prioridade decisória e contexto de uso, além da nomenclatura fixa por tipo de entidade.
 
 **Histórico:** **2.2 — 18/12/2026:** estabelece nomenclatura e ordem de subseções por tipo de entidade, separando contrato semântico de domínio do contrato visual de InfoSection.
 
