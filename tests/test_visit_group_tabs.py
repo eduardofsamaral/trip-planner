@@ -71,7 +71,7 @@ class VisitGroupTabsTests(unittest.TestCase):
             "Rabat": self.panel("rabat", "casablanca"),
         }
         casa_start = self.trip.index('data-tab-panel="casablanca"')
-        casa_end = self.trip.index("### Créditos e licenças das atrações", casa_start)
+        casa_end = self.trip.index("</section>", casa_start)
         panels["Casablanca"] = self.trip[casa_start:casa_end]
         for city, panel in panels.items():
             self.assertIn("#### Transporte local", panel, city)
@@ -94,7 +94,7 @@ class VisitGroupTabsTests(unittest.TestCase):
             "Rabat": self.panel("rabat", "casablanca"),
         }
         casa_start = self.trip.index('data-tab-panel="casablanca"')
-        casa_end = self.trip.index("### Créditos e licenças das atrações", casa_start)
+        casa_end = self.trip.index("</section>", casa_start)
         panels["Casablanca"] = self.trip[casa_start:casa_end]
         for city, panel in panels.items():
             self.assertIn("#### Bairros e hospedagem", panel, city)
@@ -114,7 +114,7 @@ class VisitGroupTabsTests(unittest.TestCase):
             "Rabat": self.panel("rabat", "casablanca"),
         }
         casa_start = self.trip.index('data-tab-panel="casablanca"')
-        casa_end = self.trip.index("### Créditos e licenças das atrações", casa_start)
+        casa_end = self.trip.index("</section>", casa_start)
         panels["Casablanca"] = self.trip[casa_start:casa_end]
         expected = {
             "Marrakech": ("Palácio El Badi", "Túmulos Saadianos", "Madraça Ben Youssef", "Jardim Majorelle"),
@@ -225,7 +225,8 @@ class VisitGroupTabsTests(unittest.TestCase):
             self.assertIn(route, self.trip)
         self.assertIn("porta a porta depende dos hotéis", self.trip)
         self.assertIn("Sem endereço de hotel", self.trip)
-        self.assertIn("cotação equivalente de ônibus/carro/transfer", self.trip)
+        self.assertIn("CTM exige tarifa/horário para a data", self.trip)
+        self.assertIn("falta cotação", self.trip)
 
     def test_public_sections_do_not_contain_editorial_audit_notes(self):
         public_sections = re.findall(r"<!-- PUBLIC:START -->([\s\S]*?)<!-- PUBLIC:END -->", self.trip)
@@ -283,7 +284,7 @@ class VisitGroupTabsTests(unittest.TestCase):
 
     def test_morocco_transport_references_are_dated_and_not_presented_as_quotes(self):
         self.assertIn("2h59, aproximadamente horário", self.trip)
-        self.assertIn("1h06 entre Rabat Ville e Casablanca", self.trip)
+        self.assertIn("cerca de 1h06, aproximadamente horário", self.trip)
         self.assertIn("06h50–22h50", self.trip)
         self.assertIn("60 MAD/80 MAD (2ª/1ª)", self.trip)
         self.assertIn("desde 49 MAD antecipado", self.trip)
@@ -316,7 +317,7 @@ class VisitGroupTabsTests(unittest.TestCase):
         end = self.trip.index("#### Voos internacionais", start)
         matrix = self.trip[start:end]
         for route in (
-            "Marrakech — aeroporto e circulação urbana",
+            "Marrakech — urbano/aeroporto",
             "Marrakech → Fez via Atlas–Saara",
             "Fez → Meknes → Fez",
             "Fez — urbano/medina",
