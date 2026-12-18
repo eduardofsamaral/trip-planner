@@ -388,7 +388,7 @@ O período principal é o outono de 2027, com preferência por outubro. Abril–
 | Cidades imperiais | Dias amenos a quentes e noites mais frescas; boa janela para medinas e visitas urbanas | Condições também favoráveis, com maior possibilidade de chuva variável |
 | Atlas e Saara | Outubro tende a oferecer calor diurno mais controlado e noites frias | Março–abril também é adequado; atenção a vento, areia e noites frias |
 | Lotação e custos | Demanda internacional; feriados e eventos podem elevar preços | Feriados e férias europeias podem pressionar voos e riads |
-| Orçamento do casal | **A recalcular** · estimativa anterior baseada em circuito de 4 dias | **A recalcular** · não há cenário validado para 5 dias |
+| Orçamento do casal | **A recalcular** · orçamento suspenso até cotação do circuito de 5 dias/4 noites | **A recalcular** · não há cenário validado para 5 dias |
 | Principal incerteza | Tarifa multi-city REC–RAK / CMN–REC e excursão compartilhada | Os mesmos fatores; não há evidência de economia sazonal |
 
 </div>
@@ -415,9 +415,7 @@ A logística aérea deve ser estudada como chegada por Marrakech e retorno por C
 
 Depois de Fez, a recomendação é seguir de trem para Rabat e, em seguida, para Casablanca. A rede ferroviária conecta as principais cidades do norte e do eixo Casablanca–Marrakech–Fez; confirmar horários e eventuais obras no site/app da ONCF antes de comprar. A ligação Casablanca–Rabat também é curta, tornando as duas cidades fáceis de combinar. [Visit Morocco — circuito Casablanca–Rabat](https://www.visitmorocco.com/sites/default/files/atoms/files/maroc_city-break_20250729_pbi20251103-en_1.pdf) | [ONCF — horários e informações](https://www.oncf-voyages.ma/)
 
-**Configuração de referência:** REC → RAK; Marrakech → travessia do Alto Atlas e Saara em 5 dias/4 noites → Fez → Rabat → Casablanca (CMN) → REC. A travessia do deserto é etapa itinerante com pernoites, não bate-volta.
 
-**Duração e noites:** 16 noites no destino (3 Marrakech + 4 no circuito + 4 Fez + 3 Rabat + 2 Casablanca). O calendário de referência ocupa 18 dias, incluindo os voos internacionais; os dias 19–20 são margens opcionais e só entram na duração efetiva se a malha aérea ou uma contingência exigir.
 
 #### Cidades-base e noites
 
@@ -439,10 +437,6 @@ O roteiro-base tem um bate-volta prioritário a Meknes, organizado a partir da h
 <div class="trip-excursion-facts"><span><strong>35–45 min</strong> Fez–Meknes de trem</span><span><strong>1h30–2h</strong> até Volubilis, porta a porta</span></div>
 <p><strong>Modalidade preferida:</strong> trem ONCF para Meknes. Se decidir incluir Volubilis, contratar previamente motorista/transfer ou confirmar a ligação rural e o retorno.</p>
 <span class="trip-summary-card__meta">Recomendado · Ver ficha detalhada no painel de Fez</span></article></div>
-
-
-
-
 
 #### Critérios gerais de hospedagem
 
@@ -518,6 +512,9 @@ Agrupar com os Túmulos Saadianos e a Kasbah no mesmo setor da cidade, sem sobre
   stat2_icon="/assets/icons/clock.svg"
   stat2_value="09h–17h"
   stat2_note="Horário publicado no portal oficial; reconfirmar."
+  stat3_label="Duração estimada"
+  stat3_icon="/assets/icons/timer.svg"
+  stat3_value="45–60 min"
   detail1_title="O que observar"
   detail1_content=elbadi_observation
   detail2_title="Percurso e experiência"
@@ -566,6 +563,9 @@ Combinar com El Badi e a Kasbah em um mesmo bloco geográfico. Evitar encaixar a
   stat2_icon="/assets/icons/clock.svg"
   stat2_value="09h–17h"
   stat2_note="Horário publicado no portal oficial; reconfirmar."
+  stat3_label="Duração estimada"
+  stat3_icon="/assets/icons/timer.svg"
+  stat3_value="30–45 min"
   detail1_title="O que observar"
   detail1_content=saad_observation
   detail2_title="Percurso e experiência"
@@ -614,6 +614,9 @@ Agrupar com os souks, o Museu de Marrakech e a área central da medina. Pode ser
   stat2_icon="/assets/icons/clock.svg"
   stat2_value="09h–19h"
   stat2_note="Durante o Ramadã: 09h–16h30."
+  stat3_label="Duração estimada"
+  stat3_icon="/assets/icons/timer.svg"
+  stat3_value="45–60 min"
   detail1_title="O que observar"
   detail1_content=ben_observation
   detail2_title="Percurso e experiência"
@@ -662,6 +665,9 @@ Visita complementar fora da medina, preferencialmente em um período separado do
   stat2_icon="/assets/icons/clock.svg"
   stat2_value="08h–18h30"
   stat2_note="Última entrada às 18h."
+  stat3_label="Duração estimada"
+  stat3_icon="/assets/icons/timer.svg"
+  stat3_value="60–90 min"
   detail1_title="O que observar"
   detail1_content=maj_observation
   detail2_title="Percurso e experiência"
@@ -948,7 +954,7 @@ Tajines de cordeiro/frango e legumes, pão assado localmente, cuscuz e chá são
       <p>Não há uma sequência pública contínua confirmada que conecte, no calendário proposto, Aït Ben Haddou, Dades, Todra, Merzouga e Fez com as paradas e pernoites necessários. Não usar como base sem pesquisa operacional específica.</p>
     </article>
   </div>
-  <p class="transport-card__note"><strong>Tempos de referência:</strong> Dia 1 pode somar 6–7 h de direção até a região de pernoite; Dia 2, cerca de 4–5 h antes das paradas; Dia 4, cerca de 7–8 h de estrada efetiva até Fez. São estimativas de planejamento, não horários garantidos; clima, trânsito e duração das visitas alteram a jornada.</p>
+  <p class="transport-card__note"><strong>Tempos de referência:</strong> Dia 1 pode somar 6–7 h de direção até a região de pernoite; Dia 2, cerca de 4–5 h antes das paradas; Dia 4, cerca de 4–5 h até Midelt; Dia 5, cerca de 3–4 h até Fez, sem contar paradas. São estimativas de planejamento, não horários garantidos; clima, trânsito e duração das visitas alteram a jornada.</p>
   <p class="transport-card__note"><strong>Pendência crítica:</strong> a versão recomendada exige quatro noites: região de Dades/Ouarzazate, duas noites em Merzouga e Midelt. Exigir nome, endereço, tipo de quarto/tenda, banheiro privativo, refeições, água quente, bagagem e política de contingência por escrito antes de contratar.</p>
   <p class="transport-card__sources"><strong>Referências de operação:</strong> <a href="https://www.escortedmoroccotours.com/tours/4-days-tour-from-marrakech-to-fes-via-merzouga-morocco" target="_blank" rel="noopener noreferrer">referência de circuito compartilhado Marrakech–Fez</a>; <a href="https://www.moroccotravel101.com/tours/5-day-desert-tour-from-marrakech/" target="_blank" rel="noopener noreferrer">referência de rota e etapas do deserto</a>. São referências de produto/rota, não reserva, endosso ou confirmação de disponibilidade.</p>
 </div>
@@ -1237,6 +1243,9 @@ Agrupar com a medina e a Madraça Bou Inania, considerando a localização da ho
   stat2_icon="/assets/icons/clock.svg"
   stat2_value="10h–18h"
   stat2_note="Diariamente, exceto terça-feira."
+  stat3_label="Duração estimada"
+  stat3_icon="/assets/icons/timer.svg"
+  stat3_value="45–75 min"
   detail1_title="O que observar"
   detail1_content=batha_observation
   detail2_title="Percurso e experiência"
@@ -1285,6 +1294,9 @@ Agrupar com a medina, os souks e o Museu Al Batha. Visitar cedo pode reduzir a c
   stat2_icon="/assets/icons/clock.svg"
   stat2_value="Indicativo · 09h–18h"
   stat2_note="Pausas de oração e restrições de sexta-feira; reconfirmar."
+  stat3_label="Duração estimada"
+  stat3_icon="/assets/icons/timer.svg"
+  stat3_value="30–45 min"
   detail1_title="O que observar"
   detail1_content=bou_observation
   detail2_title="Percurso e experiência"
@@ -1333,6 +1345,9 @@ Agrupar com a caminhada pela medina e com as madraças. A parada deve ser breve 
   stat2_icon="/assets/icons/clock.svg"
   stat2_value="Confirmar localmente"
   stat2_note="Atividade e acesso variam conforme o dia."
+  stat3_label="Duração estimada"
+  stat3_icon="/assets/icons/timer.svg"
+  stat3_value="30–45 min"
   detail1_title="O que observar"
   detail1_content=chouara_observation
   detail2_title="Percurso e experiência"
