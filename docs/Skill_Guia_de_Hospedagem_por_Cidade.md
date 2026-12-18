@@ -509,3 +509,7 @@ Os três indicadores de hospedagem usam `trip/indicator.html` na variante `chip`
 ## Chips de comparação — atualização 18/12/2026
 
 Os três metadados de preço, localização e acomodação de `StayCard` são compostos por `components/chip.html`, com ícone à esquerda e categoria preservada no nome acessível e tooltip. Não usar `components/indicator.html` para esses metadados. O componente de domínio mantém ordem, valores, notas e ressalvas.
+
+### Unificação visual dos chips — atualização 18/12/2026
+
+Os chips de hospedagem seguem exatamente o contrato visual compartilhado usado por FoodCard: cápsula, superfície de card, borda sutil, padding 2xs/sm, tipografia xs, ícone de 16 px à esquerda e espaçamento xs. Não introduzir sobrescritas de aparência em StayCard. Preservar apenas os dados e notas específicos de preço, localização e acomodação, assim como a ordem e a composição próprias da hospedagem.
