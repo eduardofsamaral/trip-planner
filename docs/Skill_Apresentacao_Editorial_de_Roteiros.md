@@ -1162,6 +1162,8 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 
 ### Alert e InfoSection — aplicação editorial
 
+**Histórico:** **5.58 — 18/12/2026:** estabelece critérios de seleção da variante `highlight` por intenção editorial e domínio.
+
 - Alert apresenta condições, riscos e restrições fornecidos pelo domínio; severidade e decisão não são inferidas pelo componente visual.
 - Alertas decisórios permanecem visíveis fora de disclosures e não dependem apenas de cor.
 - InfoSection apresenta subseções com título e conteúdo; título semântico segue a hierarquia do card chamador. Usar `p` quando não houver nível de heading apropriado.
