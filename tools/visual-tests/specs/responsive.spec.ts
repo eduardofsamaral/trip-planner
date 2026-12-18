@@ -125,7 +125,7 @@ for (const target of pages) {
             `table-scroll exceeds viewport in ${group.id}: ${JSON.stringify(container)}`,
           ).toBeLessThanOrEqual(panelDimensions.viewport + 1);
           expect(container.overflowX).toBe('auto');
-          expect(container.scrollWidth).toBeGreaterThanOrEqual(container.clientWidth);
+          expect(container.scrollWidth).toBeGreaterThan(container.clientWidth);
         }
         await page.screenshot({
           path: testInfo.outputPath(`morocco-${group.id}-${testInfo.project.name}.png`),
