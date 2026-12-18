@@ -6,6 +6,11 @@ countries: ["Chile"]
 status: "ideia"
 start_city: "Recife"
 end_city: "Recife"
+cover_image: "https://commons.wikimedia.org/wiki/Special:FilePath/DuneVall%C3%A9eDeLaLunep8.jpg?width=1200"
+cover_alt: "Panorama das dunas e formações rochosas do Valle de la Luna, em San Pedro de Atacama, Chile"
+cover_credit: "Roger Culos"
+cover_source: "https://commons.wikimedia.org/wiki/File:DuneVall%C3%A9eDeLaLunep8.jpg"
+cover_license: "CC BY-SA 4.0"
 ---
 
 # Chile: Deserto do Atacama
