@@ -29,6 +29,14 @@ def test_restaurant_card_renders_contact_and_legacy_where_fields():
     assert "include.contact_content | default: include.where_content" in component
     assert "restaurant-card__contact" in component
     assert "restaurant_contact_content | markdownify" in component
+    details_grid_start = component.index('<div class="restaurant-card__details">')
+    contact_start = component.index('class="restaurant-card__contact"')
+    details_grid_end = component.index("</div>", contact_start)
+    payment_start = component.index('include.detail4_title and include.detail4_content')
+    assert details_grid_start < contact_start < details_grid_end < payment_start
+    stylesheet = Path("assets/main.scss").read_text(encoding="utf-8")
+    assert ".restaurant-card--compact .restaurant-card__contact { margin-top: 0; }" in stylesheet
+    assert ".restaurant-card--compact .restaurant-card__details { grid-template-columns: minmax(0, 1fr); }" in stylesheet
 
 
 def test_restaurant_card_supports_four_independent_practical_sections():
