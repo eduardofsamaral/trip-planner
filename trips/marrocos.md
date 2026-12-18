@@ -1913,13 +1913,13 @@ A comparação abaixo aplica a regra obrigatória da Skill: cada trecho relevant
 |---|---|---|---|
 | Recife (REC) → Marrakech (RAK) | Avião, necessário para o trecho intercontinental | TAP via Lisboa; Iberia via Madri. Não há alternativa terrestre/aquática prática para a viagem completa. | Os tempos publicados de 9h05 e 10h10 são apenas soma dos voos. Comparar, com datas concretas, duração porta a porta, espera, antecedência, custo multi-city, bagagem e proteção da conexão. |
 | Marrakech → Fez via Atlas–Saara | Excursão compartilhada com motorista, modalidade-base do roteiro de 5 dias/4 noites | Motorista/veículo privados; carro alugado e direção própria; ônibus/táxis por trechos. | O serviço compartilhado é a premissa aprovada, mas ainda sem operador confirmado. Privado tende a oferecer flexibilidade com custo a cotar; direção própria exige avaliar estrada, cansaço e devolução em outra cidade; transporte público contínuo com as paradas e pernoites não está validado. Comparar preço total, grupo, veículo, inclusões e tempos reais após receber propostas. |
-| Fez → Rabat | Trem ONCF direto, recomendação preliminar | Ônibus intermunicipal; carro/táxi privado | **Porta a porta ainda não comparado.** A referência de 2h30–3h é estação a estação; acrescentar acesso à estação em Fez, antecedência de embarque, espera, desembarque e trajeto até a hospedagem em Rabat. Registrar tarifa, frequência e condições de bagagem somente após consulta à ONCF para a data escolhida. Ônibus/carro permanecem alternativas sem comparação tarifária equivalente. |
-| Rabat → Casablanca | Trem ONCF direto, recomendação preliminar | Ônibus intermunicipal; carro/táxi privado | **Porta a porta ainda não comparado.** A referência de 1h–1h30 depende do serviço e das estações; acrescentar acesso às estações, espera, desembarque e trajeto até a hospedagem. Registrar tarifa, frequência e bagagem somente após consulta à ONCF para a data escolhida. Trânsito rodoviário pode alterar o carro/táxi; não há cotação equivalente. |
-| Centro de Casablanca → aeroporto CMN | Trem Casa Voyageurs–aeroporto, se compatível com o horário do voo | Táxi/transfer | **Escolha condicionada ao horário do voo.** A referência ferroviária de 45–60 min não inclui acesso à Casa Voyageurs, espera, caminhada com bagagem nem margem de segurança. Táxi/transfer pode variar com trânsito. Antes de escolher, verificar primeira partida útil, frequência, tarifa, tempo até o terminal e antecedência de apresentação exigida pela companhia; sem voos emitidos, manter ambas as opções em aberto. |
+| Fez → Rabat | Trem ONCF direto | Ônibus intermunicipal; carro/táxi privado | **Referência de pesquisa (18/12/2026):** cerca de 2h59 entre estações e partidas aproximadamente horárias no quadro consultado; confirmar grade ONCF para o dia escolhido. O site ONCF apresenta Rabat–Fez a 125 MAD como preço normal de referência e desde 49 MAD em tarifa promocional antecipada; valores e classes dependem da disponibilidade e não são cotação para outubro/2027. O tempo porta a porta ainda depende dos endereços das hospedagens, acesso às estações e espera. Ônibus/carro sem preço e duração equivalentes confirmados. |
+| Rabat → Casablanca | Trem ONCF direto | Ônibus intermunicipal; carro/táxi privado | **Referência de pesquisa (18/12/2026):** cerca de 1h06 entre Rabat Ville e Casablanca, com serviço aproximadamente horário; faixa indicativa de 35–75 MAD em agregador que remete à ONCF. Confirmar estação de chegada (Casa Voyageurs ou outra) e tarifa/grade no canal ONCF para a data. O porta a porta depende do acesso às estações e dos endereços das hospedagens; ônibus/carro não têm cotação comparável nesta rodada. |
+| Centro de Casablanca → aeroporto CMN | Trem ONCF desde Casa Voyageurs | Táxi/transfer | **Referência oficial do aeroporto (consulta em 18/12/2026):** estação ferroviária no subsolo do Terminal 1, com acesso direto ao hall; serviço publicado entre 06h50 e 22h50; cerca de 30 min entre CMN e Casa Voyageurs; 60 MAD em 2ª classe / 80 MAD em 1ª. Isso não inclui o deslocamento da hospedagem até Casa Voyageurs nem espera/margem. Táxi/transfer depende do endereço, trânsito e cotação; comparar quando houver hospedagem e voo definidos. Reconfirmar primeira partida útil e grade para a data de embarque. |
 
 </div>
 
-**Estado da comparação:** a modalidade-base está indicada por trecho, mas não existe comparação porta a porta equivalente enquanto não houver datas e horários. Para Fez–Rabat e Rabat–Casablanca, consultar ONCF e registrar tarifa, frequência, estações, duração de/para hospedagem e manejo de bagagem. Para CMN, conferir primeira partida útil, tempo no terminal e antecedência do voo; manter táxi/transfer como alternativa condicionada ao trânsito. **Essas três decisões continuam pendentes de pesquisa operacional e não foram marcadas como concluídas.**
+**Estado da comparação:** a pesquisa já tem referências de estação a estação, frequência e algumas tarifas indicativas para os três trechos, mas ainda não há comparação porta a porta fechada. Faltam datas/horários de viagem, endereços das hospedagens, cotação equivalente de ônibus/carro/transfer e escolha do voo por CMN. Revalidar a grade e as tarifas ONCF na data de compra; a pesquisa de 18/12/2026 não constitui horário futuro garantido nem reserva.
 
 #### Voos internacionais, chegada e conexões
 
@@ -2034,7 +2034,7 @@ O roteiro principal aprovado contempla 3 noites em Marrakech, 4 noites durante a
 
 ### Documentos, vistos e regras de entrada
 
-**Visto de turismo:** cidadãos brasileiros estão dispensados de visto para viagens turísticas ao Marrocos de até **90 dias**. A informação consta no material do governo brasileiro sobre o país; o portal oficial de turismo marroquino também informa permanência turística máxima de 90 dias. Reconfirmar a regra antes de emitir as passagens e novamente próximo da viagem, pois exigências migratórias podem mudar.
+**Visto de turismo:** cidadãos brasileiros estão dispensados de visto para viagens turísticas ao Marrocos de até **90 dias**, conforme publicação do Ministério das Relações Exteriores brasileiro. O portal oficial de turismo marroquino também informa permanência turística máxima de 90 dias. A publicação brasileira consultada foi concluída em julho de 2020; reconfirmar a dispensa e o limite aplicável ao passaporte brasileiro antes da emissão e novamente próximo da viagem.
 
 **Passaporte:** viajar com passaporte brasileiro em bom estado e com validade mínima de **3 meses**, conforme a orientação publicada pelo governo brasileiro. Como margem conservadora para evitar problemas de embarque ou interpretação de regras, é preferível que tenha **6 meses ou mais** de validade na data de entrada. A recomendação de seis meses é uma margem prudencial, não o prazo mínimo que a fonte brasileira consultada declara.
 
@@ -2076,7 +2076,7 @@ O Marrocos tem grande diversidade regional, mas os costumes tendem a ser mais co
 - Negociar preços nos souks com cordialidade. Se não houver interesse, agradecer e seguir sem se sentir obrigado a comprar.
 - Não discutir religião ou política de forma provocativa; evitar fotografar instalações militares, policiais, fronteiras, edifícios oficiais ou manifestações.
 
-Os avisos oficiais consultados destacam furtos em áreas turísticas, assédio a mulheres, golpes com falsos guias, riscos em deslocamentos noturnos e a necessidade de atenção a manifestações e à ameaça terrorista. Isso não significa que a viagem deva ser evitada, mas recomenda cuidados consistentes.
+Os avisos oficiais consultados destacam furtos em áreas turísticas, assédio a mulheres, golpes com falsos guias, riscos rodoviários, manifestações e ameaça terrorista. Na atualização de 12/12/2026, o Smartraveller mantém recomendação de cautela elevada para Marrocos e desaconselha áreas próximas ao Berm e regiões a sul/leste dessa linha por risco de conflito; o roteiro-base Marrakech–Atlas–Merzouga–Fez–Rabat–Casablanca não inclui essas zonas. Não acrescentar desvios ao Saara Ocidental ou áreas de fronteira sem nova avaliação oficial. A França atualizou sua orientação de segurança em 18/11/2026 e o GOV.UK mantinha seu aviso atualizado em 10/12/2026. As avaliações são recomendações de governos estrangeiros, não garantia de segurança nem avaliação específica para viajantes brasileiros.
 
 **Medinas, ruas e pertences**
 - Usar bolsa transversal fechada, à frente do corpo; não deixar celular, carteira ou câmera à mostra junto à rua, onde podem ser arrancados por motociclistas.
@@ -2107,24 +2107,26 @@ Os avisos oficiais consultados destacam furtos em áreas turísticas, assédio a
 - Evitar manifestações e aglomerações políticas; acompanhar notícias locais e seguir instruções das autoridades.
 
 - Contratar seguro viagem para ambos, com despesas médicas, hospitalização, evacuação/repatriação e cobertura explícita das atividades contratadas (por exemplo, passeio de camelo, 4x4 e caminhadas). Conferir franquias e exclusões.
-- Não há vacina específica de entrada indicada no material brasileiro consultado, mas manter vacinas de rotina atualizadas e confirmar exigências sanitárias antes da partida.
+- A publicação brasileira consultada (concluída em julho de 2020) não indicava vacina específica de entrada; isso não confirma as exigências sanitárias para 2027. Manter vacinas de rotina atualizadas e reconfirmar exigências e recomendações com autoridades sanitárias brasileiras e marroquinas antes da partida.
 - Beber água engarrafada ou tratada, higienizar as mãos e ter cuidado com alimentos crus ou mal conservados. Levar medicação pessoal em embalagem original e receita quando aplicável.
 - No deserto, usar protetor solar, óculos escuros, chapéu/lenço, hidratar-se e levar camada quente: a temperatura pode cair bastante à noite.
 - Ter um plano de dados/eSIM, mapas offline e endereços dos hotéis salvos em árabe/francês. Guardar contatos do operador, alojamentos, seguradora e representação consular brasileira.
 - Avisar familiares sobre o itinerário e combinar check-ins nos dias de deslocamento longo.
 - Em caso de roubo ou agressão, priorizar sair do local e buscar ajuda; solicitar registro policial para acionar seguro. Em caso de perda do passaporte, contatar a representação consular brasileira e a seguradora.
 
-Salvar estes números no celular e também em uma cópia offline. Ao ligar de um telefone estrangeiro, incluir o código do país quando aplicável; nos números curtos, discar diretamente.
+Salvar estes números no celular e também em uma cópia offline. As fontes estrangeiras consultadas distinguem números para telefone móvel e fixo: polícia **190 (móvel) / 19 (fixo)**; ambulância/bombeiros **150 (móvel) / 15 (fixo)**; Gendarmerie **177**. Ao ligar de um telefone estrangeiro, confirmar a discagem internacional e pedir ao hotel/operador que acione o serviço local se a chamada não completar.
 
 <div class="emergency-grid" aria-label="Contatos de emergência no Marrocos">
-<article><span>POLÍCIA · CIDADES</span><strong>19</strong><small>Roubo, agressão e ocorrências policiais</small></article>
-<article><span>GENDARMERIE ROYALE</span><strong>177</strong><small>Estradas, áreas rurais, Atlas e deserto</small></article>
-<article><span>PROTEÇÃO CIVIL</span><strong>15</strong><small>Incêndios, acidentes, resgate e socorro</small></article>
-<article><span>SAMU</span><strong>141</strong><small>Emergência médica; confirmar disponibilidade</small></article>
-<article><span>POLÍCIA TURÍSTICA · MARRAKECH</span><strong>+212 524 38 46 01</strong><small>Alternativa: +212 524 88 86 80</small></article>
-<article><span>SAMU · MARRAKECH</span><strong>+212 524 42 24 46</strong><small>Alternativa: +212 524 42 24 51</small></article></div>
+<article><span>POLÍCIA · CIDADES</span><strong>190 / 19</strong><small>190 em móvel; 19 em telefone fixo</small></article>
+<article><span>GENDARMERIE ROYALE</span><strong>177</strong><small>Estradas e áreas fora dos centros urbanos</small></article>
+<article><span>AMBULÂNCIA · BOMBEIROS</span><strong>150 / 15</strong><small>150 em móvel; 15 em telefone fixo</small></article>
+<article><span>POLÍCIA TURÍSTICA · MARRAKECH</span><strong>+212 524 38 46 01</strong><small>Alternativa: +212 524 88 86 80 · linha turística</small></article>
+<article><span>BRIGADA TURÍSTICA · FEZ</span><strong>+212 535 62 48 43</strong><small>Contato local publicado por France Diplomatie</small></article>
+<article><span>SAMU · RABAT</span><strong>+212 537 73 73 73</strong><small>SMUP: +212 537 72 72 72</small></article>
+<article><span>POLÍCIA CENTRAL · CASABLANCA</span><strong>+212 522 98 98 65</strong><small>Contato local publicado por France Diplomatie</small></article>
+</div>
 
-**Atenção às ambulâncias:** algumas orientações oficiais estrangeiras também publicam o **150** para ambulância/proteção civil, enquanto outras indicam o 15. Se o 15 não completar a chamada para socorro médico, tentar 150 ou 141 e pedir ao hotel/operador que acione o serviço local. A disponibilidade e o tempo de resposta podem variar, especialmente fora das cidades.
+**Nota sobre os contatos locais:** polícia turística de Marrakech, brigada turística de Fez, polícia central de Casablanca e SAMU/SMUP de Rabat constam na página de contatos da France Diplomatie, atualizada em 18/11/2026. Os números curtos são confirmados também por orientações do GOV.UK e do Departamento de Estado dos EUA. Reconfirmar números, disponibilidade e códigos de discagem imediatamente antes da viagem; cobertura e tempo de resposta podem variar fora das cidades.
 
 **Embaixada do Brasil em Rabat — Setor Consular**
 - Telefone geral da Embaixada: **+212 537 57 27 30**.
@@ -2158,9 +2160,16 @@ Em qualquer ocorrência, primeiro procurar segurança e acionar o serviço local
 
 - [Visit Morocco — formalidades, visto e passaporte](https://www.visitmorocco.com/pt/formalidades)
 - [Governo do Brasil — Como Exportar: Marrocos (visto, passaporte e saúde)](https://www.gov.br/empresas-e-negocios/pt-br/invest-export-brasil/exportar/conheca-os-mercados/como_exportar_privado/como-exportar.pdf/marrocos.pdf#page=89)
-- [GOV.UK — Morocco: safety and security, laws and customs](https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security)
-- [Smartraveller — Morocco: travel advice and safety](https://www.smartraveller.gov.au/destinations/africa/morocco)
-- [U.S. Department of State — Morocco Travel Advisory](https://travel.state.gov/en/international-travel/travel-advisories/morocco.html)
+- [GOV.UK — Morocco: travel advice (situação da orientação em 10/12/2026)](https://www.gov.uk/foreign-travel-advice/morocco)
+- [GOV.UK — Morocco: emergency services](https://www.gov.uk/foreign-travel-advice/morocco/getting-help)
+- [France Diplomatie — Maroc: sécurité (atualização de 18/11/2026)](https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-securite)
+- [France Diplomatie — Maroc: contacts utiles (atualização de 18/11/2026)](https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-contacts-utiles)
+- [Smartraveller — Morocco: travel advice and safety (atualização de 12/12/2026)](https://www.smartraveller.gov.au/destinations/africa/morocco)
+- [U.S. Department of State — Morocco Travel Advisory e números de emergência](https://travel.state.gov/en/international-travel/travel-advisories/morocco.html)
+- [Aeroporto Mohammed V / ONDA — trem até Casa Voyageurs, horários e tarifas](https://www.aeroportcasablanca.ma/en/Our-Airports/Casablanca-Mohammed-V-Airport/Access-Facilitations/By-train)
+- [ONCF — tarifas e compra antecipada de bilhetes](https://www.oncf-voyages.ma/exercice-1)
+- [Horários de referência Fez–Rabat, quadro consultado em dezembro/2026 (fonte secundária; confirmar na ONCF)](https://boxspot.ma/en/blog/train-fes-casablanca-rabat-tanger-horaires-prix-bagages-2027)
+- [Horários e tarifas de referência Rabat Ville–Casablanca (fonte secundária; confirmar na ONCF)](https://www.rome2rio.com/Train/Gare-Rabat-Ville/Casablanca)
 - [Itamaraty — assistência consular e rede consular brasileira](https://www.gov.br/mre/pt-br/assuntos/portal-consular)
 - [France Diplomatie — contatos úteis e emergência no Marrocos (atualização de 18/11/2026)](https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-contacts-utiles)
 - [U.S. Department of State — Morocco: números de emergência](https://travel.state.gov/en/international-travel/travel-advisories/destination.mar.html)
