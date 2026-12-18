@@ -6,6 +6,11 @@ countries: ["Argentina"]
 status: "ideia"
 start_city: "Recife"
 end_city: "Recife"
+cover_image: "https://commons.wikimedia.org/wiki/Special:FilePath/Glaciar_Perito_Moreno_Argentina.jpg?width=1200"
+cover_alt: "Glaciar Perito Moreno visto das passarelas no Parque Nacional Los Glaciares, Argentina"
+cover_credit: "Accuratelibrarian"
+cover_source: "https://commons.wikimedia.org/wiki/File:Glaciar_Perito_Moreno_Argentina.jpg"
+cover_license: "CC BY-SA 4.0"
 ---
 
 # Patagônia
