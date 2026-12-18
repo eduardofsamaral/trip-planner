@@ -671,7 +671,7 @@ Os tempos abaixo são estimativas por sentido desde a hospedagem, incluindo aces
 
 ### Gastronomia marroquina
 
-### Gastronomia marroquina
+#### Pratos e bebidas
 
 As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurante será separada e só será criada quando houver prova recente do item no menu e imagem pertinente com direitos de uso identificados.
 
@@ -803,16 +803,16 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 | Atração / grupo | Classe | Acesso autônomo | Excursão/serviço | Tempo útil e observações | Custos, sazonalidade e pendências |
 |---|---|---|---|---|---|
 | Marrakech — medina, souks, Jemaa el-Fna e exterior da Koutoubia | A | Caminhada a partir de hospedagem bem localizada na medina | Guia local pode ajudar na orientação inicial, mas não é obrigatório | Agrupar por zonas | Praças e áreas públicas sem ingresso; confirmar horários de monumentos. |
-| Marrakech — Palácio Bahia, El Badi, Túmulos Saadianos e Madraça Ben Youssef | A | Caminhada entre monumentos da medina | Guia opcional | Meio dia a um dia | Valores na seção 11; reconfirmar horários e tarifas. |
+| Marrakech — Palácio Bahia, El Badi, Túmulos Saadianos e Madraça Ben Youssef | A | Caminhada entre monumentos da medina | Guia opcional | Meio dia a um dia | valores do orçamento detalhado; reconfirmar horários e tarifas. |
 | Marrakech — Jardim Majorelle | B/E | Deslocamento urbano desde a medina, com trecho local | Táxi/transfer pode simplificar | Reservar janela própria | Compra online com horário indicada na referência atual; reconfirmar disponibilidade e tarifa. |
 | Alto Atlas — Tizi n'Tichka e Aït Ben Haddou/Ouarzazate | C/D/E | Transporte coletivo pode não servir ao itinerário com paradas e pernoites | Operador/motorista em circuito de sentido único recomendado; serviço contratado praticamente necessário nesta configuração | Parte de circuito de 4 dias; estrada sinuosa e paradas | Confirmar clima, obras, veículo, motorista, pernoite e inclusões. |
 | Vale do Dades e Gargantas de Todra | C/D/E | Acesso independente depende de transporte interurbano e ligação local | Excursão/motorista do circuito recomendado e praticamente necessário | Visita integrada ao percurso rumo a Merzouga | Confirmar estrada, tempo real, paradas e acesso local. |
 | Merzouga / Erg Chebbi e acampamento no Saara | C/D/E | Requer deslocamento à região e acesso às dunas/acampamento | Circuito com operador e transfer 4x4 ou camelo conforme pacote | Exige pernoite; circuito de 4 dias/3 noites | Confirmar banheiro privativo, água, roupa de cama, refeições, transfer, bagagem, clima/vento e alternativa ao camelo. |
-| Fez — medina, curtumes, Museu Batha e madraças | A/C | Caminhada na medina; acesso independente possível | Guia oficial recomendado para orientação, não obrigatório | Agrupar por setor; ruas estreitas e orientação complexa | Ingressos na seção 11; verificar dias/horários. |
+| Fez — medina, curtumes, Museu Batha e madraças | A/C | Caminhada na medina; acesso independente possível | Guia oficial recomendado para orientação, não obrigatório | Agrupar por setor; ruas estreitas e orientação complexa | ingressos no orçamento detalhado; verificar dias/horários. |
 | Fez → Meknes | B | Trem ONCF e deslocamento local entre estação e centro | Táxi local pode completar o trecho | Meio dia; combinado com Volubilis pode ocupar o dia inteiro | Consultar grade, estação e tarifa ONCF na data. |
 | Meknes → Volubilis | C/D/E | Não há estação ferroviária no sítio; exige trecho rodoviário local | Táxi/transfer previamente combinado ou motorista para o dia | Reservar tempo de ida/volta e visita; não depender de táxi espontâneo para retorno | Confirmar preço fechado, espera, retorno, horário e clima. |
 | Rabat — Kasbah dos Oudaias, Torre Hassan e Mausoléu de Mohammed V | A | Caminhada e transporte urbano conforme localização do hotel | Guia opcional | Agrupar no mesmo setor | Confirmar restrições e horários. |
-| Rabat — Chellah | B | Transporte urbano/táxi desde a região central | Táxi/transfer local pode simplificar | Reservar tempo próprio | Tarifa na seção 11; confirmar horário, tarifa e fechamentos. |
+| Rabat — Chellah | B | Transporte urbano/táxi desde a região central | Táxi/transfer local pode simplificar | Reservar tempo próprio | tarifa no orçamento detalhado; confirmar horário, tarifa e fechamentos. |
 | Casablanca — Mesquita Hassan II | B/E | Acesso urbano por táxi/transporte local | Visita guiada oficial para o interior conforme modelo descrito | Reservar horário específico e margem para deslocamento | Confirmar horários, dias, vestimenta e tarifa oficial. |
 | Casablanca — centro Art Déco, Habous e Corniche | A/B | Caminhada por setores e transporte urbano entre áreas | Guia opcional | Conferir distâncias entre bairros | Áreas públicas em geral; verificar transporte no dia. |
 
