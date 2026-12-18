@@ -2078,3 +2078,22 @@ img { border-radius: 12px; }
 blockquote, .site-footer, .site-footer p, .site-footer li, .site-footer .p-name {
   color: var(--ds-semantic-color-text-secondary);
 }
+
+/* Metadados da versão efetivamente empacotada no artefato do Pages. */
+.site-version {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ds-semantic-space-2xs);
+  margin: 0;
+  font-size: var(--ds-semantic-font-size-xs);
+  line-height: var(--ds-semantic-line-height-compact);
+}
+.site-version strong {
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-sm);
+}
+.site-version span { display: block; }
+.site-version a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
