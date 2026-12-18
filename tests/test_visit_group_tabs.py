@@ -98,7 +98,8 @@ class VisitGroupTabsTests(unittest.TestCase):
         for city, panel in panels.items():
             self.assertIn("#### Bairros e hospedagem", panel, city)
             self.assertIn("include trip/region-card.html", panel, city)
-            self.assertIn("#### Gastronomia local", panel, city)
+            food_heading = "#### Gastronomia e restaurantes" if city == "Marrakech" else "#### Gastronomia local"
+            self.assertIn(food_heading, panel, city)
         circuit = self.panel("atlas-sahara", "fes")
         self.assertIn("#### Alimentação durante o circuito", circuit)
         self.assertNotIn("- **Marrakech:** tanjia marrakchia", self.trip)
