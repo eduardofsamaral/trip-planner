@@ -255,4 +255,4 @@ O fluxo aprovado para esta rodada é:
 4. Após aprovação do piloto, migrar os roteiros complexos (China, Japão e Coreia) e depois os demais em ondas por maturidade.
 5. Manter roteiros apenas desejados ou em avaliação em formato proporcional ao estágio; não fabricar conteúdo para fazê-los parecer completos.
 
-**Registro de versão:** 1.4 — explicita relevância contextual obrigatória para imagens, além da galeria de abertura, do mapa integrado e da separação entre conteúdo público e auditorias editoriais internas.
+**Registro de versão:** 1.3 — estabelece arquitetura global flexível, leitura rápida, ficha sazonal visual e compacta, associação geográfica dos bate-voltas e atribuição de imagens junto às figuras.
