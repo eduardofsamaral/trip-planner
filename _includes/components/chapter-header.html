@@ -1,5 +1,5 @@
 {% if include.variant == "visit" %}
-<header class="trip-visit-chapter" aria-labelledby="{{ include.id | default: 'visit' | escape }}-title">
+<header class="trip-visit-chapter trip-visit-chapter--circuit" aria-labelledby="{{ include.id | default: 'visit' | escape }}-title">
   <div class="trip-visit-chapter__topline">
     <p class="trip-visit-chapter__eyebrow">{{ include.eyebrow | escape }}</p>
     {% if include.badge %}<span class="trip-visit-chapter__badge">{{ include.badge | escape }}</span>{% endif %}
