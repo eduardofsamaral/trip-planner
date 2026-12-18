@@ -86,10 +86,10 @@ test('Morocco visit-group tabs: five panels, keyboard and circuit header semanti
   await expect(baseHeader).toBeVisible();
   const circuitHeader = circuitPanel.locator('.trip-city-chapter--circuit');
   const baseTitleSize = await baseHeader.locator('h3').evaluate((el) => getComputedStyle(el).fontSize);
+  const baseBackground = await baseHeader.evaluate((el) => getComputedStyle(el).backgroundColor);
   await buttons.nth(1).click();
   await expect(circuitPanel).toBeVisible();
   const circuitTitleSize = await circuitHeader.locator('h3').evaluate((el) => getComputedStyle(el).fontSize);
-  const baseBackground = await baseHeader.evaluate((el) => getComputedStyle(el).backgroundColor);
   const circuitBackground = await circuitHeader.evaluate((el) => getComputedStyle(el).backgroundColor);
   expect(circuitTitleSize).toBe(baseTitleSize);
   expect(circuitBackground).not.toBe(baseBackground);
