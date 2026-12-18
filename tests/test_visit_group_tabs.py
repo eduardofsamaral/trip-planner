@@ -189,10 +189,26 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn("porta a porta", day_trip_section)
         self.assertIn("Ver ficha detalhada no painel de Fez", day_trip_section)
 
-    def test_national_food_content_remains_transversal(self):
-        self.assertIn("### Gastronomia marroquina — referências transversais", self.trip)
-        self.assertIn('title="Tajine"', self.trip)
-        self.assertIn('title="Chá marroquino de hortelã"', self.trip)
+    def test_food_cards_follow_geographic_and_transversal_placement(self):
+        marrakech_start = self.trip.index('id="visit-groups-panel-marrakech"')
+        fes_start = self.trip.index('id="visit-groups-panel-fes"', marrakech_start)
+        marrakech_panel = self.trip[marrakech_start:fes_start]
+        self.assertIn('title="Tajine"', marrakech_panel)
+        self.assertIn("Restaurant Argana", marrakech_panel)
+        self.assertNotIn('title="Chá marroquino de hortelã"', marrakech_panel)
+
+        transversal_start = self.trip.index("### Experiência cultural transversal — chá marroquino")
+        transversal_end = self.trip.index("<!-- PUBLIC:END -->", transversal_start)
+        transversal_section = self.trip[transversal_start:transversal_end]
+        self.assertIn('title="Chá marroquino de hortelã"', transversal_section)
+        self.assertNotIn('title="Tajine"', transversal_section)
+
+    def test_volubilis_remains_optional_on_meknes_day_12(self):
+        self.assertIn('title: "Meknes (Volubilis opcional)"', self.trip)
+        self.assertIn('title="Sítio arqueológico de Volubilis"', self.trip)
+        self.assertIn('priority="complementary"', self.trip)
+        self.assertIn("Pode ser acrescentada ao bate-volta principal a Meknes no Dia 12", self.trip)
+        self.assertNotIn("Volubilis no Dia 11", self.trip)
 
 
 if __name__ == "__main__":
