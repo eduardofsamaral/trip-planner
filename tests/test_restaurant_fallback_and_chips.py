@@ -10,7 +10,7 @@ def test_restaurant_card_uses_neutral_fallback_and_food_style_chips():
     assert "restaurant-card__icon" not in component
     assert 'alt="" loading="lazy" aria-hidden="true"' in component
     assert 'class="restaurant-card__chip"' not in component
-    assert 'class="restaurant-card__chip"' in (ROOT / "_includes" / "components" / "chip.html").read_text(encoding="utf-8")
+    assert 'class="restaurant-card__chip"' in Path("_includes/components/chip.html").read_text(encoding="utf-8")
     assert "trip/indicator.html label=include.fact" not in component
     assert "max-width: 400px" in stylesheet
     assert "aspect-ratio: 13 / 8" in stylesheet
