@@ -25,12 +25,12 @@
   {%- if region.access -%}
     <div class="region-card__fact"><img class="region-card__fact-icon" src="{{ '/assets/icons/train.svg' | relative_url }}" alt="" aria-hidden="true"><div><strong>Acesso e posição no roteiro</strong><p>{{ region.access | escape }}</p></div></div>
   {%- endif -%}
-  {%- if region.convenience -%}
-    <div class="region-card__fact"><img class="region-card__fact-icon" src="{{ '/assets/icons/shopping-bag.svg' | relative_url }}" alt="" aria-hidden="true"><div><strong>Conveniência cotidiana</strong><p>{{ region.convenience | escape }}</p></div></div>
-  {%- endif -%}
   {%- if region.tradeoff -%}
     {%- assign tradeoff_label = "Limitações e deslocamentos" -%}
     <div class="region-card__fact"><img class="region-card__fact-icon" src="{{ '/assets/icons/footsteps.svg' | relative_url }}" alt="" aria-hidden="true"><div><strong>{{ tradeoff_label | escape }}</strong><p>{{ region.tradeoff | escape }}</p></div></div>
+  {%- endif -%}
+  {%- if region.convenience -%}
+    <div class="region-card__fact"><img class="region-card__fact-icon" src="{{ '/assets/icons/shopping-bag.svg' | relative_url }}" alt="" aria-hidden="true"><div><strong>Conveniência cotidiana</strong><p>{{ region.convenience | escape }}</p></div></div>
   {%- endif -%}
   {%- if region.details -%}
     <details class="region-card__details">
