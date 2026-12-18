@@ -135,7 +135,7 @@ class VisitGroupTabsTests(unittest.TestCase):
             self.assertIn(credit, self.trip)
 
     def test_markdown_comparison_tables_are_responsive(self):
-        tables = list(re.finditer(r"(?m)^\\|.*\\|\\n\\|[-:| ]+\\|\\n(?:^\\|.*\\|\\n?)+", self.trip))
+        tables = list(re.finditer(r"(?m)^\|.*\|\n\|[-:| ]+\|\n(?:^\|.*\|\n?)+", self.trip))
         self.assertEqual(len(tables), 12)
         for table in tables:
             before = self.trip[:table.start()].rstrip().splitlines()[-1]
