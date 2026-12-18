@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.60
+**Versão:** 5.61
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -92,11 +92,11 @@ A consistência editorial é obrigatória **entre entidades do mesmo tipo**, nã
 | Tipo de entidade | Subseções canônicas, na ordem |
 |---|---|
 | **FoodCard — prato/bebida** | Composição → Consumo e experiência → Onde encontrar |
-| **RestaurantCard** | Oferta e menu → Funcionamento → Preços → Pagamento → Endereço e contato → Fontes e canais |
-| **ExperienceCard — atração/experiência** | O que observar → Percurso e experiências → Acesso, ingressos e custo → Conforto e cuidados → Como encaixar no roteiro → Horário de funcionamento |
+| **RestaurantCard** | Oferta e menu → Preços → Funcionamento → Endereço e contato → Pagamento → Fontes e canais |
+| **ExperienceCard — atração/experiência** | O que observar → Percurso e experiências → Acesso, ingressos e custo → Horário de funcionamento → Conforto e cuidados → Como encaixar no roteiro |
 | **VisitCard — bate-volta/excursão** | Percurso, alternativas e condições |
 | **StayCard — hospedagem** | Preço e datas → Quarto e privacidade; condições e pendências usam Alert |
-| **RegionCard — bairro/região** | Acesso e posição no roteiro → Conveniência cotidiana → Limitações e deslocamentos |
+| **RegionCard — bairro/região** | Acesso e posição no roteiro → Limitações e deslocamentos → Conveniência cotidiana |
 
 Os contratos de dados continuam específicos dos componentes de domínio. `InfoSection` compartilha apenas a apresentação de título, ícone e conteúdo; não escolhe, traduz, infere ou altera os nomes das subseções. O Catálogo de Componentes registra o contrato visual, enquanto as Skills especializadas definem a semântica e os campos de cada tipo.
 
@@ -1184,6 +1184,13 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - InfoSection apresenta subseções com título e conteúdo; título semântico segue a hierarquia do card chamador. Usar `p` quando não houver nível de heading apropriado.
 - A variante `highlight` enfatiza orientações e contexto semântico informativo; não usar como substituto de Alert nem inferir risco pela aparência.
 - Não usar InfoSection para substituir descrição principal, indicadores compactos ou Alert.
+
+### 5.61 — 18/12/2026: hierarquia contextual das subseções
+
+- Reordena RestaurantCard para oferta e preço antes de funcionamento, contato antes de pagamento e fontes ao final.
+- Reordena ExperienceCard para reunir acesso e horário antes de cuidados e integração ao roteiro.
+- Reordena RegionCard para priorizar localização e limitações logísticas antes de conveniência cotidiana.
+- Mantém títulos e ordem idênticos entre entidades do mesmo tipo; blocos sem conteúdo útil podem ser omitidos.
 
 ### 5.60 — 18/12/2026: contratos de nomenclatura por tipo de entidade
 
