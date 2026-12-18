@@ -328,7 +328,7 @@ class VisitGroupTabsTests(unittest.TestCase):
             "Centro de Casablanca → CMN",
         ):
             self.assertIn(route, matrix)
-        rows = re.findall(r"(?m)^\\| (?!Trecho\\s*\\|)(?![-:| ]+$)[^\\n]+", matrix)
+        rows = re.findall(r"(?m)^\| (?!Trecho\s*\|)(?![-:| ]+$)[^\n]+", matrix)
         self.assertGreaterEqual(len(rows), 9)
 
     def test_transport_hierarchy_and_public_copy_have_no_internal_audit_heading(self):
