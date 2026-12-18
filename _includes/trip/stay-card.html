@@ -63,11 +63,7 @@
     </details>
   {%- endif -%}
   {%- if stay.conditions -%}
-    {%- assign caution_level = stay.caution_level | default: "warning" -%}
-    <aside class="atlas-caution{% if caution_level == "warning" or caution_level == "critical" %} atlas-caution--{{ caution_level | escape }}{% endif %} stay-card__caution" aria-label="Condições, restrições e pendências">
-      <strong>Condições e pendências</strong>
-      <p>{{ stay.conditions | escape }}</p>
-    </aside>
+    {% include components/alert.html class="stay-card__caution" severity=stay.caution_level title="Condições e pendências" content=stay.conditions | escape %}
   {%- endif -%}
   {%- if stay.details -%}
     <details class="stay-card__details">
