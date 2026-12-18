@@ -81,5 +81,5 @@
         </div>
       </details>
     {% endif %}
-    {% if include.caution %}<p class="atlas-caution atlas-caution--warning restaurant-card__caution"><strong>{{ include.caution_label | default: "Atenção" | escape }}:</strong> {{ include.caution | escape }}</p>{% endif %}
+    {% if include.caution %}{% include components/alert.html class="restaurant-card__caution" severity="warning" title=include.caution_label content=include.caution %}{% endif %}
 </article>
