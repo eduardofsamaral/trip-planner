@@ -1011,7 +1011,7 @@ img { border-radius: 12px; }
 .restaurant-card--compact .restaurant-card__lead { align-self: start; margin: .15rem 0 0; color: var(--ds-semantic-color-text-primary); font-size: .92rem; line-height: 1.55; }
 .restaurant-card--compact .restaurant-card__restaurant-credit { margin: .35rem 0 .75rem; color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); line-height: 1.4; text-align: left; }
 .restaurant-card--compact .restaurant-card__restaurant-credit a { color: inherit; text-decoration: underline; }
-.restaurant-card--compact .restaurant-card__facts { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: .7rem 0 1rem; }
+.restaurant-card--compact .restaurant-card__facts { display: flex; flex-wrap: wrap; align-items: center; gap: var(--ds-semantic-space-xs); margin: .7rem 0 1rem; }
 .restaurant-card--compact .restaurant-card__chip .atlas-chip__icon { flex-basis: 1rem; width: 1rem; height: 1rem; max-width: 1rem; max-height: 1rem; }
 .restaurant-card--compact .restaurant-card__more { margin: .15rem 0 0; padding-top: .7rem; border-top: 1px solid var(--ds-semantic-color-border-subtle); }
 .restaurant-card--compact .restaurant-card__more > summary { display: flex; align-items: center; justify-content: space-between; gap: var(--ds-semantic-space-sm); width: 100%; color: var(--ds-semantic-color-accent-strong); cursor: pointer; list-style: none; font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-bold); line-height: 1.4; }
@@ -1826,7 +1826,7 @@ img { border-radius: 12px; }
 .stay-card__rating strong { color: var(--ds-semantic-color-accent-strong); font-size: var(--ds-semantic-font-size-md); }
 .stay-card__rating span { overflow-wrap: anywhere; }
 .stay-card__fit { align-self: stretch; margin: 0; color: var(--ds-semantic-color-text-primary); font-size: .92rem; line-height: 1.55; }
-.stay-card__indicators { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; width: 100%; margin: 0; }
+.stay-card__indicators { display: flex; flex-wrap: wrap; align-items: center; gap: var(--ds-semantic-space-xs); width: 100%; margin: 0; }
 @media (max-width: 680px) {
   .stay-card__top { grid-template-columns: minmax(0, 1fr); }
   .stay-card__photo { width: 100%; max-width: 400px; aspect-ratio: 13 / 8; }
