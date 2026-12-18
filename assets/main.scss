@@ -1219,10 +1219,9 @@ img { border-radius: 12px; }
 .trip-city-chapter__arrival span:first-child { flex: 0 0 auto; font-size: var(--ds-semantic-font-size-lg); }
 .trip-city-chapter__route span {
   /* Sem ícone, o texto do percurso também é o primeiro span.
-     Sobrescreve o flex: 0 0 auto reservado ao ícone de chegada. */
+     Permite encolher no flex sem reduzir sua largura intrínseca a zero. */
   display: block;
-  flex: 1 1 0;
-  width: 0;
+  flex: 1 1 auto;
   min-width: 0;
   white-space: normal;
   overflow-wrap: anywhere;
