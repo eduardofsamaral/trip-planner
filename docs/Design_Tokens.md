@@ -275,3 +275,7 @@ O Lote E aplica os papéis semânticos existentes aos componentes gerais quando 
 O status operacional do catálogo continua distinto de Chip e de prioridade editorial. Alertas mantêm severidade própria; fatos de região permanecem descritivos e não são convertidos automaticamente em Indicator. `prefers-reduced-motion` reduz transições e animações não essenciais sem ocultar conteúdo ou estados.
 
 - **2.9 — 17/12/2026:** documenta o consumo dos tokens semânticos pelos componentes gerais e a regra transversal de movimento reduzido.
+
+### 10.1 Contrato visual compartilhado de Chip — 18/12/2026
+
+Os chips de metadados de FoodCard, RestaurantCard e StayCard usam a mesma apresentação visual do chip de prato: cápsula, superfície de card, borda sutil, padding 2xs/sm, tipografia xs, ícone de 16 px à esquerda e espaçamento xs entre chips. O contrato fica em `.atlas-chip` e consome tokens semânticos. Os domínios preservam apenas conteúdo, quantidade, ordem, notas e composição; não devem sobrescrever tipografia, geometria, cores, ícones ou espaçamento interno dos chips. A diferença de rótulos continua semântica: o nome do fato permanece acessível por `aria-label` e `title`.
