@@ -136,12 +136,22 @@ class VisitGroupTabsTests(unittest.TestCase):
 
     def test_markdown_comparison_tables_are_responsive(self):
         tables = list(re.finditer(r"(?m)^\\|.*\\|\\n\\|[-:| ]+\\|\\n(?:^\\|.*\\|\\n?)+", self.trip))
-        self.assertEqual(len(tables), 13)
+        self.assertEqual(len(tables), 12)
         for table in tables:
             before = self.trip[:table.start()].rstrip().splitlines()[-1]
             after = self.trip[table.end():].lstrip().splitlines()[0]
             self.assertEqual(before, '<div class="table-scroll" markdown="1">')
             self.assertEqual(after, "</div>")
+
+    def test_daily_schedule_uses_structured_timeline_and_preserves_night_count(self):
+        self.assertIn("{% include trip/daily-timeline.html days=page.days %}", self.trip)
+        self.assertNotIn("| Dia | Base | Plano |", self.trip)
+        self.assertEqual(len(re.findall(r"(?m)^  - day: \\d+$", self.trip)), 18)
+        for base, night in (("Marrakech", "3/3"), ("Circuito Atlas–Saara", "3/3"), ("Fez", "4/4"), ("Rabat", "2/2"), ("Casablanca", "1/1")):
+            self.assertIn(f'overnight: "{base}"', self.trip)
+            self.assertIn(f'night: "{night}"', self.trip)
+        self.assertIn("saída tardia de CMN", self.trip)
+        self.assertIn("acrescentar uma noite em Casablanca", self.trip)
 
     def test_national_food_content_remains_transversal(self):
         self.assertIn("### Gastronomia marroquina — referências transversais", self.trip)
