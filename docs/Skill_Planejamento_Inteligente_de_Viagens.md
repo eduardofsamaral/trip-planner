@@ -6,7 +6,7 @@ permalink: /metodo/planejamento/
 
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.51  
+**Versão:** 1.52  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -139,9 +139,11 @@ Classificar como:
 Estas são as únicas definições de classificação; checklists e tabelas devem remeter a elas, sem criar limites alternativos.
 - **Excluir ou deixar opcional:** custo de tempo/esforço não compensa ou prioridade baixa.
 
-**Seção obrigatória no documento individual:** apresentar uma seção própria intitulada **“Bate-voltas por cidade-base”** imediatamente após **“Cidades-base e noites”**, sem intercalar outras seções. As duas tabelas devem ser lidas em conjunto: a primeira mostra onde dormir e por quanto tempo; a segunda mostra o que visitar a partir de cada base sem trocar de hospedagem.
+**Apresentação no roteiro:** incluir os bate-voltas e excursões dentro do painel da cidade-base ou circuito de origem, junto às atrações e à logística pertinente. Não criar seção transversal ou tabela obrigatória independente. A ficha deve apresentar, de forma compacta, destino, motivo da visita, duração porta a porta, modalidade recomendada e principais condições; ampliar a comparação somente quando houver alternativas reais.
 
-A tabela de bate-voltas deve conter, no mínimo:
+Quando a rota não tiver bate-voltas relevantes, omitir esse conteúdo sem criar seção vazia. A classificação operacional continua sendo obrigatória durante o planejamento, mesmo quando não precisa aparecer como tabela publicada.
+
+A ficha ou lista local deve conter, conforme a informação disponível:
 - **Cidade-base:** de onde começa e termina o deslocamento.
 - **Destino / bate-volta:** cidade, vila, ilha ou atração fora da base.
 - **Foco:** por que vale a visita (história, patrimônio, natureza, cultura, gastronomia etc.).
@@ -658,9 +660,9 @@ A presença de um passeio em plataforma não prova que ele seja obrigatório, of
 
 Manter distinção explícita entre bate-volta independente por transporte público; bate-volta com transfer/shuttle local; excursão organizada de dia inteiro; passeio local dentro da cidade-base; parada de passagem entre bases; e destino que exige pernoite. Aplicar o teto padrão de 3 horas por sentido aos bate-voltas independentes. Uma excursão organizada que ultrapasse esse limite deve ser apresentada como excursão de dia inteiro, com duração, esforço e trade-offs claros, e não como bate-volta independente recomendado. Acima de 3 horas por sentido, testar primeiro pernoite ou parada de passagem.
 
-### 10.5 Seção obrigatória nos documentos individuais
+### 10.5 Apresentação da modalidade de acesso
 
-Após “Bate-voltas por cidade-base”, incluir **“Atrações por modalidade de acesso e excursões específicas”**, com tabela contendo: atração; categoria A–E; acesso autônomo; excursão/serviço específico; duração e tempo útil; custo indicativo; sazonalidade/restrições; recomendação e pendências.
+A classificação A–E, a possibilidade de acesso autônomo, serviços/excursões, duração, custos, sazonalidade e restrições devem ser incorporados à ficha da atração ou à excursão correspondente, dentro do agrupamento geográfico correto. Não criar seção independente obrigatória. Se várias atrações compartilharem a mesma condição de acesso, uma síntese local pode evitar repetição; não duplicar os mesmos dados em fichas e tabelas.
 
 ### 10.6 Agrupamentos de visita: cidade-base e circuito itinerante
 
@@ -875,7 +877,7 @@ A Skill de planejamento continua responsável pela decisão de incluir atraçõe
 ## Histórico de versões
 - **1.51 — 18/12/2026:** torna obrigatória a comparação explícita de modais na seção Transportes de todos os roteiros, por trecho relevante, com critérios porta a porta, alternativas plausíveis, justificativa de exclusões, recomendação e pendências; inclui a verificação no checklist final.
 - **1.50 — 18/12/2026:** estabelece disciplina de branches e PRs: uma entrega lógica por branch/PR, consulta de PRs existentes, criação a partir do HEAD atual da main, sincronização da branch existente, tratamento de histórico squash, substituição apenas excepcional e validação após a última sincronização.
-- **1.50 — 18/12/2026:** consolida arquitetura editorial global e flexível; elimina a exigência de sequência fixa de 20 seções, define ficha sazonal visual e compacta, vincula atrações e bate-voltas aos agrupamentos de origem e exige reconciliação do orçamento antes de criar/atualizar sua apresentação.
+- **1.52 — 18/12/2026:** revisa conflitos remanescentes com a arquitetura editorial global: bate-voltas e modalidades de acesso deixam de exigir seções/tabelas independentes e passam a integrar o agrupamento geográfico correto; mantém a avaliação operacional como etapa de planejamento.
 - **1.45 — 16/12/2026:** definido o escopo consultivo e não transacional do Planejador: recomendações e apoio à formatação/compreensão de roteiros, itinerários e orçamentos; vedadas reservas, compras, pagamentos, contratações e agendamentos pela aplicação. O estado de reserva passa a registrar apenas informação externa declarada pelo usuário.
 - **1.44 — 15/12/2026:** esclarecida a distinção entre adequação territorial e compatibilidade de preço: bairros podem permanecer recomendados mesmo sem propriedades dentro do teto; propriedades acima dele ficam identificadas como referências, sem serem tratadas como opções elegíveis.
 - **1.48 — 18/12/2026:** determina que a ordem das subseções priorize importância decisória, contexto de uso e dependência entre informações.
