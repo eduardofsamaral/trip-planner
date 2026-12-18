@@ -277,11 +277,11 @@ A seleção deve priorizar localização prática e segura, conforto funcional e
 
 <!-- PUBLIC:END -->
 
+<!-- PUBLIC:START -->
+
 ## Roteiro por agrupamento de visita
 
 O percurso turístico está organizado em painéis de primeiro nível: quatro cidades-base e um circuito itinerante. Cada painel compartilha o cabeçalho e a navegação, mas apresenta apenas o conteúdo pertinente à sua natureza. A prioridade das fichas é editorial e não equivale a reserva. Campos operacionais não presentes nas fontes atuais ficam identificados como pendentes.
-
-<!-- PUBLIC:START -->
 
 <div class="trip-city-navigation tabs" data-tabs="visit-groups" markdown="1">
 
