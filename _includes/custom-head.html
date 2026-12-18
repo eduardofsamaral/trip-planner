@@ -1,8 +1,7 @@
-<link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
+<!-- Identidade do site: SVG vetorial com URL versionada para evitar cache antigo. -->
+<link rel="icon" type="image/svg+xml" sizes="any" href="{{ '/assets/favicon.svg?v=20261218-2' | relative_url }}">
+<link rel="shortcut icon" type="image/svg+xml" href="{{ '/assets/favicon.svg?v=20261218-2' | relative_url }}">
+<meta name="theme-color" content="#173B43">
 
-<!--
-  Cache-busting explícito para o CSS editorial.
-  O GitHub Pages mantém a URL /assets/main.css estável; ao acrescentar uma versão
-  à URL, navegadores que guardaram uma folha anterior baixam a versão atualizada.
--->
+<!-- Cache-busting explícito para o CSS editorial. -->
 <link rel="stylesheet" href="{{ '/assets/main.css?v=20261215-food-card-fix-1' | relative_url }}">
