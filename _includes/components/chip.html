@@ -1,9 +1,7 @@
 {%- assign chip_label = include.label | default: "" -%}
 {%- assign chip_value = include.value | default: "" -%}
-{%- assign chip_note = include.note | default: "" -%}
-<span class="atlas-chip {{ include.class | default: '' | escape }}" role="group" aria-label="{% if chip_label != blank %}{{ chip_label | escape }}: {% endif %}{{ chip_value | escape }}{% if chip_note != blank %}. {{ chip_note | escape }}{% endif %}"{% if chip_label != blank %} title="{{ chip_label | escape }}"{% endif %}>
+<span class="atlas-chip {{ include.class | default: '' | escape }}" role="group" aria-label="{% if chip_label != blank %}{{ chip_label | escape }}: {% endif %}{{ chip_value | escape }}"{% if chip_label != blank %} title="{{ chip_label | escape }}"{% endif %}>
   {%- if include.icon -%}<img class="atlas-chip__icon" src="{{ include.icon | relative_url }}" alt="" aria-hidden="true" loading="lazy">{%- endif -%}
   {%- if chip_label != blank and include.hide_label != true and include.icon == blank -%}<strong class="atlas-chip__label">{{ chip_label | escape }}:</strong>{%- endif -%}
   <span class="atlas-chip__value">{{ chip_value | escape }}</span>
-  {%- if chip_note != blank -%}<span class="atlas-chip__note">{{ chip_note | escape }}</span>{%- endif -%}
 </span>
