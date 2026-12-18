@@ -275,8 +275,10 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn("177", self.trip)
         self.assertIn("+212 524 38 46 01", self.trip)
         self.assertIn("+212 535 62 48 43", self.trip)
-        self.assertIn("+212 537 73 73 73", self.trip)
+        self.assertIn("+212 537 72 02 31", self.trip)
+        self.assertIn("+212 537 72 02 32", self.trip)
         self.assertIn("+212 522 98 98 65", self.trip)
+        self.assertNotIn("+212 537 73 73 73", self.trip)
         self.assertNotIn("<strong>141</strong>", self.trip)
 
     def test_morocco_transport_references_are_dated_and_not_presented_as_quotes(self):
