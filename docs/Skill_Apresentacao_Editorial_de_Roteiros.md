@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.66
+**Versão:** 5.67
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -201,12 +201,14 @@ Não exibir o identificador numérico da viagem como parte do título ou da aber
 - Não fundir título e subtítulo em uma única frase ou campo visual. O título identifica o destino; o subtítulo apresenta o conceito da viagem. O resumo descritivo, quando houver, fica em terceiro nível, menor e mais discreto que o subtítulo.
 - O resumo descritivo, quando necessário, permanece como um terceiro nível, em corpo menor, explicando percurso e caráter da viagem sem repetir literalmente o subtítulo.
 - O resumo deve refletir a rota vigente e distinguir claramente extensões opcionais de etapas principais. Não inventar decisões, destinos, atrações ou experiências.
-- O resumo executivo e a ficha de decisão são opcionais e específicos de cada roteiro; não criar nem replicar a seção em documentos que não a possuem.
-- Quando existentes, devem responder rapidamente: qual é a viagem proposta, por que esse percurso faz sentido, como o tempo está distribuído, quais experiências são prioritárias, qual janela é recomendada, qual é a situação real do orçamento e o que ainda impede uma decisão de compra.
-- O resumo deve sintetizar a rota e sua lógica, bases/noites, experiências distintivas, ritmo/duração e estratégia de transporte. Não pode se limitar a premissas administrativas como quantidade de viajantes, origem/retorno, estado de pesquisa ou ausência de reservas.
-- A ficha de decisão deve distinguir escolhas definidas, propostas condicionais e pendências. Para cada pendência relevante, indicar o impacto sobre rota, custo ou viabilidade e a ação necessária para resolvê-la.
-- Usar dados já sustentados no roteiro; não inventar orçamento, vantagem sazonal, reserva, disponibilidade ou confirmação. Se o orçamento estiver suspenso ou desatualizado, identificar o valor histórico como não vigente e explicar o que precisa ser cotado/recalculado.
-- Não repetir tabelas, fichas de atrações ou explicações completas que já aparecem adiante. A síntese deve orientar a leitura e apontar para os detalhes, não competir com eles.
+- Resumo executivo e ficha de decisão **não são componentes obrigatórios** da visão geral. Só devem existir quando houver uma necessidade decisória real que não seja atendida pelos indicadores, pelo mapa, pelo comparativo sazonal ou pelo conteúdo dos agrupamentos. Não criar nem replicar essa seção automaticamente entre roteiros.
+- Antes de incluir qualquer síntese, verificar se cada informação já está apresentada em outro componente. Duração, noites, cidades-base, período, origem/retorno e orçamento pertencem aos indicadores da viagem; sequência geográfica e relação entre destinos pertencem ao mapa da rota; experiências e atrações pertencem às fichas dos respectivos agrupamentos.
+- Não criar na visão geral blocos narrativos de “Resumo executivo”, “Atratividade e experiências prioritárias” ou “Viabilidade, rota e duração” quando eles apenas reescreverem informações já disponíveis nos indicadores, mapa ou cartas do percurso. Remover duplicações em vez de produzir uma segunda explicação.
+- Atrações e experiências devem ser apresentadas nas fichas de domínio correspondentes, associadas à cidade-base, circuito itinerante ou etapa geográfica correta. Não manter uma lista transversal na visão geral como substituto ou repetição dessas fichas.
+- O comparativo sazonal pode permanecer na visão geral quando houver duas janelas reais e relevantes para a decisão. Deve acrescentar uma comparação que não esteja contida nos indicadores, ser compacto e distinguir período principal, alternativa, vantagens, limitações e recomendação. Se não houver dados suficientes ou alternativa real, omitir.
+- Uma síntese decisória excepcional deve acrescentar somente o que não está registrado em outro lugar: trade-offs específicos, condições que podem alterar a escolha e ações necessárias antes de avançar. Não repetir premissas administrativas, indicadores, itinerário, lista de atrações ou orçamento detalhado.
+- Usar dados já sustentados no roteiro; não inventar orçamento, vantagem sazonal, reserva, disponibilidade ou confirmação. Se o orçamento estiver suspenso ou desatualizado, manter essa condição no indicador e nos detalhes operacionais pertinentes, sem criar uma seção redundante apenas para repeti-la.
+- A visão geral deve funcionar como orientação de leitura, não como relatório paralelo do roteiro. Na dúvida, priorizar os componentes específicos e omitir a síntese.
 - Região, países e estado podem aparecer como metadados discretos, sem competir com o título.
 - O estado deve ser explícito em um único selo independente. Aplicar ao próprio selo o tratamento visual destacado do antigo contêiner “Status do roteiro” (fundo azul-claro, borda fina, borda esquerda de destaque e cantos arredondados). O texto “Status do roteiro” e o valor devem ficar juntos no mesmo elemento; não aninhar uma tag em outro contêiner nem duplicar o rótulo. Pesquisa ou planejamento não pode parecer reserva confirmada.
 
@@ -1351,3 +1353,12 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - Usar exclusivamente “Onde encontrar” para a subseção de localização/oferta de pratos e bebidas em FoodCard.
 - Não alternar com “Onde procurar” ou “Onde experimentar”. O conteúdo pode incluir estabelecimentos, mercados, regiões e pistas de busca, sempre distinguindo evidência de oferta confirmada.
 
+
+
+### 5.67 — 18/12/2026: visão geral sem duplicação de indicadores, mapa e fichas
+
+- Torna resumo executivo/ficha de decisão opcionais e condicionados à existência de informação decisória não atendida pelos componentes existentes.
+- Veda repetir na visão geral dados já apresentados nos indicadores, mapa da rota ou fichas dos agrupamentos.
+- Direciona atratividade, atrações e experiências às fichas das cidades-base, circuitos e etapas correspondentes.
+- Mantém o comparativo sazonal na visão geral quando houver alternativa real e análise útil que acrescente informação; não o torna obrigatório.
+- Recomenda omitir blocos de resumo, atratividade e viabilidade/duração quando forem apenas paráfrases de conteúdo já apresentado.
