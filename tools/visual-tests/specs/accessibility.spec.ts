@@ -1,0 +1,60 @@
+import { test, expect } from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
+
+const egyptPath = '/trip-planner/trips/egito/';
+
+test('Egypt: WCAG 2.2 AA automated accessibility audit', async ({ page }, testInfo) => {
+  await page.goto(egyptPath, { waitUntil: 'networkidle' });
+
+  const results = await new AxeBuilder({ page })
+    .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'])
+    .analyze();
+
+  await testInfo.attach('axe-accessibility-results.json', {
+    body: JSON.stringify(results, null, 2),
+    contentType: 'application/json',
+  });
+
+  const summary = results.violations.map((violation) => ({
+    id: violation.id,
+    impact: violation.impact,
+    description: violation.description,
+    help: violation.help,
+    helpUrl: violation.helpUrl,
+    nodes: violation.nodes.map((node) => ({
+      target: node.target,
+      html: node.html,
+      failureSummary: node.failureSummary,
+    })),
+  }));
+
+  expect(summary, JSON.stringify(summary, null, 2)).toEqual([]);
+});
+
+test('Egypt: tabs script is included exactly once', async ({ page }) => {
+  await page.goto(egyptPath, { waitUntil: 'networkidle' });
+  await expect(page.locator('script[src*="/assets/js/tabs.js"]')).toHaveCount(1);
+});
+
+test('Egypt: keyboard can enter and leave the page without a focus trap', async ({ page }) => {
+  await page.goto(egyptPath, { waitUntil: 'networkidle' });
+  await page.locator('body').click({ position: { x: 2, y: 2 } });
+
+  const first = page.locator(':focus');
+  await page.keyboard.press('Tab');
+  await expect(page.locator(':focus')).not.toHaveCount(0);
+  await expect(page.locator(':focus')).toBeVisible();
+
+  // Repeated Tab presses must continue moving focus rather than trapping it.
+  const visited = new Set<string>();
+  for (let index = 0; index < 30; index += 1) {
+    const active = await page.locator(':focus').evaluate((element) => {
+      const item = element as HTMLElement;
+      return item.id || item.getAttribute('aria-label') || item.textContent?.trim().slice(0, 80) || item.tagName;
+    });
+    visited.add(active);
+    await page.keyboard.press('Tab');
+  }
+  expect(visited.size).toBeGreaterThan(5);
+  await expect(page.locator(':focus')).toBeVisible();
+});

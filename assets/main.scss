@@ -6,7 +6,7 @@
 :root {
   /* Primitivos: valores-base exclusivos da definição central de tokens. */
   --ds-primitive-color-ink: #24312f;
-  --ds-primitive-color-muted: #65736f;
+  --ds-primitive-color-muted: #4b5954;
   --ds-primitive-color-paper: #f7f6f2;
   --ds-primitive-color-card: #fffefa;
   --ds-primitive-color-line: #e5e2d9;
@@ -154,7 +154,7 @@ body {
 .page-content { padding-top: 2.5rem; padding-bottom: 4rem; }
 h1, h2, h3, h4, h5 { color: var(--ds-semantic-color-text-primary); letter-spacing: -.025em; line-height: 1.22; }
 h2 { margin-top: 2.7rem; padding-bottom: .55rem; border-bottom: 1px solid var(--ds-semantic-color-border-subtle); }
-a { color: var(--ds-semantic-color-accent-strong); text-underline-offset: .18em; }
+a { color: var(--ds-semantic-color-accent-strong); text-decoration: underline; text-underline-offset: .18em; text-decoration-thickness: .08em; }
 a:hover { color: var(--ds-semantic-color-accent); }
 img { border-radius: 12px; }
 
@@ -2067,4 +2067,14 @@ img { border-radius: 12px; }
   .visit-card__transport { margin-right: var(--ds-semantic-space-md); margin-left: var(--ds-semantic-space-md); }
   .visit-card__disclosure { margin-right: var(--ds-semantic-space-md); margin-left: var(--ds-semantic-space-md); }
   .visit-card__stats { grid-template-columns: 1fr; }
+}
+
+
+/* Visible keyboard focus for horizontally scrollable table regions. */
+.ticket-reference__table-wrap:focus-visible,
+.table-scroll:focus-visible { outline: var(--ds-semantic-focus-width) solid var(--ds-semantic-color-accent-strong); outline-offset: var(--ds-semantic-focus-offset); }
+
+/* Acessibilidade: sobrescreve cinzas de baixo contraste herdados do tema Minima. */
+blockquote, .site-footer, .site-footer p, .site-footer li, .site-footer .p-name {
+  color: var(--ds-semantic-color-text-secondary);
 }

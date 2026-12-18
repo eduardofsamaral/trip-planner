@@ -26,11 +26,11 @@
         <div class="stay-card__identity">
           <h5 class="stay-card__title">{{ stay.name | escape }}</h5>
           {%- if stay.area -%}<p class="stay-card__area">{{ stay.area | escape }}</p>{%- endif -%}
-          <nav class="stay-card__official-links" aria-label="Canais e fontes da hospedagem">
+          <div class="stay-card__official-links">
             {%- if stay.official_url -%}<a href="{{ stay.official_url | escape }}" target="_blank" rel="noopener noreferrer">Site oficial</a>{%- endif -%}
             {%- if stay.booking_url -%}<a href="{{ stay.booking_url | escape }}" target="_blank" rel="noopener noreferrer">Reservas oficiais</a>{%- endif -%}
             {%- if stay.url -%}<a href="{{ stay.url | escape }}" target="_blank" rel="noopener noreferrer">{{ stay.source_label | default: "Canal consultado" | escape }}</a>{%- endif -%}
-          </nav>
+          </div>
         </div>
         <div class="stay-card__labels">
           <span class="stay-card__priority">{{ priority_label }}</span>
