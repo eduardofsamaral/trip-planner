@@ -938,6 +938,50 @@ img { border-radius: 12px; }
 .food-card__photo figcaption { padding: var(--ds-semantic-space-sm) var(--ds-semantic-space-md); color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); line-height: var(--ds-semantic-line-height-compact); }
 .food-card__photo figcaption a { color: inherit; text-decoration: underline; }
 .food-card__lead { max-width: 78ch; margin: var(--ds-semantic-space-2xs) 0 var(--ds-semantic-space-lg); color: var(--ds-semantic-color-text-primary); font-size: var(--ds-semantic-font-size-body); line-height: var(--ds-semantic-line-height-body); }
+/* Chip: contrato visual compacto compartilhado; domínios controlam apenas contexto e composição. */
+.atlas-chip {
+  display: inline-flex;
+  flex: 0 1 auto;
+  align-items: center;
+  gap: var(--ds-semantic-space-xs);
+  min-width: 0;
+  max-width: 100%;
+  padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm);
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-pill);
+  background: var(--ds-semantic-color-surface-card);
+  color: var(--ds-semantic-color-text-secondary);
+  font-family: var(--ds-semantic-font-family-body);
+  font-size: var(--ds-semantic-font-size-sm);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+  line-height: var(--ds-semantic-line-height-compact);
+  overflow-wrap: anywhere;
+  flex-wrap: wrap;
+}
+.atlas-chip__icon {
+  display: block;
+  flex: 0 0 1rem;
+  width: 1rem;
+  height: 1rem;
+  max-width: 1rem;
+  max-height: 1rem;
+  margin: 0;
+  object-fit: contain;
+  border: 0;
+  border-radius: 0;
+}
+.atlas-chip__label,
+.atlas-chip__value { min-width: 0; overflow-wrap: anywhere; }
+.atlas-chip__note {
+  flex-basis: 100%;
+  min-width: 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-regular);
+  line-height: var(--ds-semantic-line-height-compact);
+}
+
+
 .food-card__facts { display: flex; flex-wrap: wrap; gap: var(--ds-semantic-space-sm); margin: var(--ds-semantic-space-lg) 0; }
 .food-card__chip { display: inline-flex; align-items: center; gap: var(--ds-semantic-space-xs); min-width: 0; max-width: 100%; padding: var(--ds-semantic-space-xs) var(--ds-semantic-space-md); border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-lg); background: var(--ds-semantic-color-surface-soft); }
 .food-card__fact-heading { display: flex; align-items: center; gap: var(--ds-semantic-space-xs); min-width: 0; }
@@ -1798,48 +1842,6 @@ img { border-radius: 12px; }
 @media (max-width: 440px) {
   .stay-card__labels { flex-direction: column; align-items: flex-start; }
   .stay-card__chip { max-width: 100%; }
-}
-
-/* Chip: contrato visual compacto compartilhado; domínios controlam apenas contexto e composição. */
-.atlas-chip {
-  display: inline-flex;
-  flex: 0 1 auto;
-  align-items: center;
-  gap: var(--ds-semantic-space-xs);
-  min-width: 0;
-  max-width: 100%;
-  padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm);
-  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
-  border-radius: var(--ds-semantic-radius-pill);
-  background: var(--ds-semantic-color-surface-card);
-  color: var(--ds-semantic-color-text-secondary);
-  font-family: var(--ds-semantic-font-family-body);
-  font-size: var(--ds-semantic-font-size-sm);
-  font-weight: var(--ds-semantic-font-weight-semibold);
-  line-height: var(--ds-semantic-line-height-compact);
-  overflow-wrap: anywhere;
-}
-.atlas-chip__icon {
-  display: block;
-  flex: 0 0 1rem;
-  width: 1rem;
-  height: 1rem;
-  max-width: 1rem;
-  max-height: 1rem;
-  margin: 0;
-  object-fit: contain;
-  border: 0;
-  border-radius: 0;
-}
-.atlas-chip__label,
-.atlas-chip__value { min-width: 0; overflow-wrap: anywhere; }
-.atlas-chip__note {
-  flex-basis: 100%;
-  min-width: 0;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-xs);
-  font-weight: var(--ds-semantic-font-weight-regular);
-  line-height: var(--ds-semantic-line-height-compact);
 }
 
 /* Contrato tipográfico único para chips: seletores isolados por componente. */
