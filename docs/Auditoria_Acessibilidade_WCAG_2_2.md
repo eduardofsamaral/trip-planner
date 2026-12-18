@@ -1,0 +1,79 @@
+---
+layout: page
+title: "Auditoria de acessibilidade — WCAG 2.2 AA"
+permalink: /metodo/auditoria-acessibilidade/
+---
+
+# Auditoria de acessibilidade — WCAG 2.2 AA
+
+## Objetivo e método
+
+Auditoria iniciada pela Issue [#225](https://github.com/eduardofsamaral/trip-planner/issues/225), usando o roteiro do Egito como página de referência. A referência normativa é WCAG 2.2 nível AA.
+
+A avaliação combina inspeção de código, testes automatizados com Playwright/axe-core e verificação manual. Um resultado automatizado sem violações não será tratado como prova de conformidade. Os resultados desta página se referem à versão de código explicitamente identificada; não representam automaticamente os demais roteiros.
+
+**Baseline inspecionada:** `main`, commit `822cc708c22f6d467de9f222ac56c3fcdf1e5091`, em 18/12/2026.
+
+### Estados
+
+- **Aprovado:** evidência suficiente para o critério e escopo descritos.
+- **Parcial:** existe implementação ou teste limitado, mas falta cobertura.
+- **Falha confirmada:** comportamento reproduzível que não atende ao requisito.
+- **Risco:** sinal de possível problema que depende de validação no navegador ou com tecnologia assistiva.
+- **Pendente:** ainda não avaliado.
+- **Não aplicável:** critério sem conteúdo ou funcionalidade correspondente na página avaliada.
+
+## Matriz inicial
+
+| Critério WCAG 2.2 | Escopo observado | Estado | Evidência / próximo passo |
+|---|---|---|---|
+| 1.1.1 Conteúdo não textual | Imagens do roteiro e imagens geradas por componentes | Pendente | Conferir texto alternativo no DOM renderizado, distinguindo imagem informativa e decorativa. |
+| 1.3.1 Informações e relações | Títulos, listas, tabelas, abas e regiões | Risco | O conteúdo Markdown usa níveis de título 2–5; componentes podem emitir títulos próprios (inclusive nível 6). Verificar a hierarquia final no DOM, não apenas a fonte Markdown. |
+| 1.4.3 Contraste (mínimo) | Texto e fundos dos tokens principais | Parcial | Cálculo estático preliminar: texto principal `#24312f` sobre página `#f7f6f2` ≈ 12,49:1; texto secundário `#65736f` sobre página ≈ 4,59:1; acento forte `#244b42` sobre página ≈ 8,99:1. Ainda faltam pares reais de componentes, estados e fundos alternativos. |
+| 1.4.10 Reflow | Página em larguras estreitas | Parcial | Playwright já verifica overflow horizontal em 320 px. Isso não substitui teste de zoom/reflow a 400% nem inspeção de rolagem bidimensional localizada. |
+| 1.4.11 Contraste não textual | Bordas, ícones e estados de controles | Pendente | Medir componentes e estados relevantes; contraste de texto não cobre este critério. |
+| 1.4.12 Espaçamento de texto | Conteúdo após aplicação de espaçamentos definidos pela WCAG | Pendente | Testar line-height, espaçamento de parágrafos/letras/palavras e ausência de clipping. |
+| 2.1.1 Teclado | Links, controles nativos, disclosures e abas | Parcial | As abas implementam setas, Home e End e já possuem teste Playwright. Ampliar para o fluxo completo da página. |
+| 2.1.2 Sem armadilha de teclado | Navegação pela página | Pendente | Novo cenário Playwright percorre elementos focáveis; validar manualmente também. |
+| 2.4.3 Ordem do foco | Sequência de navegação | Pendente | Conferir ordem lógica em desktop e mobile e comparar com a ordem visual. |
+| 2.4.7 Foco visível | Links, botões, summaries e abas | Risco | Há regras `:focus-visible` específicas para alguns componentes, mas não foi encontrada regra global de foco no CSS do projeto. Verificar foco nativo e consistência em todos os controles no navegador. |
+| 2.4.11 Foco não obscurecido (mínimo) | Cabeçalhos fixos, rolagem e alvos focados | Pendente | Verificar se o elemento focado permanece visível, inclusive ao navegar por âncoras e painéis. |
+| 2.5.8 Tamanho do alvo (mínimo) | Alvos interativos | Parcial | Abas têm altura mínima de 46–48 px. Medir links e demais controles; considerar espaçamento entre alvos. |
+| 3.3.2 Rótulos ou instruções | Formulários e controles | Pendente | A página de referência não foi validada no DOM renderizado para associação de todos os rótulos. |
+| 4.1.2 Nome, função, valor | Abas e componentes interativos | Parcial | As abas declaram tablist/tab, aria-controls, aria-selected e relação inversa nos painéis. Fazer verificação de árvore de acessibilidade e leitor de tela. |
+| 4.1.3 Mensagens de estado | Mudanças dinâmicas anunciadas | Pendente | Verificar mensagens de atualização e mudanças de estado que não recebem foco. |
+
+## Achados confirmados e correções
+
+### A11Y-001 — Inclusão repetida do script das abas
+
+- **Componente/local:** `_layouts/trip.html`, loop de `page.bases`.
+- **Evidência:** o elemento `script` que carrega `assets/js/tabs.js` estava dentro do loop Liquid das cidades-base, resultando em três inclusões na página do Egito.
+- **Impacto:** cada inclusão registra novamente o listener de `DOMContentLoaded`; isso pode inicializar o mesmo conjunto de abas mais de uma vez e duplicar listeners de teclado e clique.
+- **Severidade:** média (risco funcional e de navegação por teclado).
+- **Correção proposta nesta auditoria:** mover a inclusão para fora do loop e mantê-la condicional à existência de cidades-base.
+- **Estado:** corrigido na PR #268; aguardando validação CI.
+
+## Melhorias já existentes que devem ser preservadas
+
+- As abas ficam ocultas até a inicialização JavaScript; sem JavaScript, os painéis permanecem disponíveis.
+- As abas implementam navegação por setas, Home e End, seleção e foco móvel.
+- Os painéis são expostos na impressão.
+- A folha de estilos respeita `prefers-reduced-motion: reduce`, removendo rolagem suave e reduzindo animações/transições.
+- Tabelas densas usam contêiner de rolagem horizontal localizado; a experiência de teclado e a indicação de foco desse contêiner precisam ser testadas.
+
+## Plano de validação
+
+1. Executar axe-core na página completa do Egito e registrar cada violação com alvo e evidência.
+2. Testar navegação completa por teclado, ordem de foco, visibilidade e ausência de armadilhas.
+3. Inspecionar árvore de acessibilidade e testar abas, disclosures, tabelas e navegação com leitor de tela.
+4. Medir contraste de texto, componentes gráficos e estados.
+5. Testar zoom/reflow a 400%, espaçamento de texto e alvos de toque.
+6. Corrigir problemas compartilhados primeiro; depois verificar particularidades do roteiro do Egito.
+7. Reexecutar testes automatizados e manuais após as correções.
+
+## Limitações e registro de evidências
+
+Axe-core identifica apenas parte dos problemas verificáveis no DOM. Não avalia adequadamente qualidade editorial de textos alternativos, clareza das instruções, ordem lógica em todos os contextos, experiência real de leitor de tela ou usabilidade. Esses itens permanecem pendentes até inspeção manual.
+
+Não foram executados nesta etapa testes com leitor de tela real, zoom de navegador a 400% ou inspeção manual completa em dispositivos. Não declarar conformidade WCAG enquanto esses itens permanecerem pendentes.
