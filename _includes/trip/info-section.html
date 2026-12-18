@@ -6,7 +6,8 @@
 {%- assign info_layout = include.layout | default: "stack" -%}
 {%- assign info_layout_class = "info-section--layout-stack" -%}
 {%- if info_layout == "inline" -%}{%- assign info_layout_class = "info-section--layout-inline" -%}{%- endif -%}
-{%- if include.title and include.content -%}\n<div class="info-section {{ info_layout_class }} {{ info_class | escape }}">
+{%- if include.title and include.content -%}
+<div class="info-section {{ info_layout_class }} {{ info_class | escape }}">
   {%- case info_title_tag -%}
     {%- when "h2" -%}<h2 class="info-section__title {{ info_title_class | escape }}">
     {%- when "h3" -%}<h3 class="info-section__title {{ info_title_class | escape }}">
