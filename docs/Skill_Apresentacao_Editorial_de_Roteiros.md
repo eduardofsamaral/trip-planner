@@ -318,6 +318,8 @@ A unidade principal de navegação do roteiro é o **agrupamento de visita**. Ci
 
 Cidade-base e circuito itinerante compartilham a mesma identidade de capítulo: número/posição no percurso, título, descrição/função e um metadado de permanência ou percurso. O padrão de cabeçalho é visualmente semelhante, mas não exige os mesmos campos.
 
+**Paridade visual obrigatória:** o cabeçalho do circuito usa a mesma escala tipográfica do título da cidade-base (token `heading-chapter`), o mesmo nível hierárquico, e dimensões/padding equivalentes. Não reduzir o título do circuito à escala de card ou subtítulo. A distinção entre tipos de visita deve ser cromática e semântica: cidade-base mantém a identidade verde; circuito itinerante recebe cor exclusiva própria, diferente também da identidade dos bate-voltas. A cor deve ter contraste suficiente para texto, metadados e rota, com tokens semânticos — nunca valores locais espalhados pelo componente. A estrutura e a informação continuam específicas de cada tipo.
+
 - **Cidade-base:** o cabeçalho identifica a cidade, número de noites, função como base e chegada quando relevante. O perfil/iconografia continua associado à função da cidade no roteiro.
 - **Circuito itinerante:** o cabeçalho identifica o nome do percurso, duração em dias e/ou noites, função na rota e síntese da sequência ou dos extremos do trajeto. Não exibir “cidade-base”, nem exigir ícone de perfil urbano.
 - Não converter duração do circuito em noites de cidade-base. Distinguir noites no circuito, noites em bases e duração porta a porta da viagem.
@@ -1254,7 +1256,7 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - Para roteiros maduros, define cinco imagens relevantes e licenciadas como padrão de abertura: uma protagonista e quatro complementares, cobrindo diferentes destinos e experiências da rota-base.
 - A quantidade não autoriza imagens genéricas, repetidas ou sem licença verificável; quando não houver cinco imagens adequadas, registrar a pendência e publicar somente as validadas.
 
-### 5.64 — 18/12/2026: relevância contextual obrigatória das imagens
+### 5.65 — 18/12/2026: paridade visual e cor exclusiva para circuitos itinerantes\n\n- Determina que cabeçalhos de circuitos usem a mesma escala de título e dimensões das cidades-base.\n- Distingue circuitos por identidade cromática própria, diferente das cidades-base e dos bate-voltas, com tokens semânticos e contraste acessível.\n\n### 5.64 — 18/12/2026: relevância contextual obrigatória das imagens
 
 - A seleção de imagens passa a exigir correspondência específica e verificável com a rota-base: identificar o que a fotografia mostra, onde fica e por que representa aquele destino ou experiência.
 - Galerias devem comunicar a diversidade geográfica e temática do itinerário; imagens bonitas, mas genéricas ou intercambiáveis entre destinos, são reprovadas.
