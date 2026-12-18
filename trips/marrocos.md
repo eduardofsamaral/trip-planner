@@ -423,38 +423,6 @@ O roteiro-base tem um bate-volta prioritário a Meknes, organizado a partir da h
 <p><strong>Modalidade preferida:</strong> trem ONCF para Meknes. Se decidir incluir Volubilis, contratar previamente motorista/transfer ou confirmar a ligação rural e o retorno.</p>
 <span class="trip-summary-card__meta">Recomendado · Ver ficha detalhada no painel de Fez</span></article></div>
 
-#### Critérios gerais de hospedagem
-
-A seleção deve priorizar localização prática e segura, conforto funcional e privacidade para duas pessoas. **Exigir quarto privativo e banheiro privativo dentro da própria unidade**, sem dormitórios ou banheiros compartilhados. Não reduzir esses requisitos para caber na estimativa; se as opções adequadas custarem mais, revisar o orçamento.
-
-**Checklist para cada opção antes de entrar na shortlist:**
-- Nome, endereço completo e bairro; tipo exato de unidade e confirmação escrita de quarto e banheiro privativos.
-- Configuração de camas para duas pessoas e capacidade real da unidade.
-- Nota, volume e recência das avaliações; atenção a comentários sobre limpeza, ruído, segurança e atendimento.
-- Caminho real a pé até transporte, pontos de interesse e local de embarque; avaliar com bagagem e após o anoitecer.
-- Preço total para todas as noites, incluindo impostos, taxas, limpeza e encargos obrigatórios; política de cancelamento e pagamento.
-- Ar-condicionado/ventilação para Marrakech e Casablanca; aquecimento/cobertores para noites frias no Atlas e deserto.
-- Horário de recepção/check-in, instruções de chegada, guarda-bagagem, escadas/elevador e apoio com malas.
-- Café da manhã e outras comodidades somente como diferenciais se compensarem no custo total e na logística.
-
-**Estado da pesquisa:** ainda não há shortlist de estabelecimentos individualmente verificados neste documento. As áreas acima são critérios de busca, não recomendações de hotéis ou reservas. Preços finais e configurações devem ser confirmados antes da compra.
-
-<!-- PUBLIC:END -->
-
-<!-- PUBLIC:START -->
-
-## Roteiro por agrupamento de visita
-
-O percurso turístico está organizado em painéis de primeiro nível: quatro cidades-base e um circuito itinerante. Cada painel compartilha o cabeçalho e a navegação, mas apresenta apenas o conteúdo pertinente à sua natureza. A prioridade das fichas é editorial e não equivale a reserva. Campos operacionais não presentes nas fontes atuais ficam identificados como pendentes.
-
-<div class="trip-city-navigation tabs" data-tabs="visit-groups" markdown="1">
-
-{% include trip/visit-group-navigation.html items="marrakech:Marrakech|atlas-sahara:Atlas–Saara|fes:Fez|rabat:Rabat|casablanca:Casablanca" %}
-
-<section class="trip-city-section tabs__panel" id="visit-groups-panel-marrakech" data-tab-panel="marrakech" aria-labelledby="visit-groups-tab-marrakech" markdown="1">
-
-{% include trip/visit-group-chapter.html type="city" name="Marrakech" id="marrakech" eyebrow="Agrupamento 01 · Cidade-base" %}
-
 #### Atrações e experiências
 
 - Medina, souks, Jemaa el-Fna e exterior da Koutoubia: conjunto de orientação urbana e caminhadas pela área central.
