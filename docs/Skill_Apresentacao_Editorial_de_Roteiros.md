@@ -12,6 +12,8 @@ permalink: /metodo/apresentacao-editorial/
 
 > Esta Skill rege a publicação visual. Ela não define a estrutura documental do planejamento nem substitui as Skills de pesquisa. Em caso de conflito entre a organização do Markdown-fonte e a apresentação publicada, prevalecem as regras desta Skill para o site.
 
+**Governança da migração dos roteiros:** a estrutura editorial de referência e o processo de migração estão documentados no [Contrato Editorial dos Roteiros](./Contrato_Editorial_Roteiros.md); o andamento dos 16 documentos está na [Matriz de Migração](./Matriz_Migracao_Roteiros.md). Esta Skill continua sendo a autoridade para os contratos de publicação, front matter e componentes visuais.
+
 ## 1. Princípio arquitetural: conteúdo e apresentação separados
 
 O projeto mantém duas camadas com responsabilidades diferentes:
