@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.20  
+**Versão:** 3.21  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -394,3 +394,13 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 ### Unificação visual dos chips — atualização 18/12/2026
 
 FoodCard, RestaurantCard e StayCard usam o mesmo contrato visual de `components/chip.html`, tomando como referência a apresentação compacta aprovada dos chips de pratos: cápsula, fundo de superfície de card, borda sutil, padding 2xs/sm, tipografia xs, ícone de 16 px à esquerda e espaçamento xs. Não criar sobrescritas visuais por domínio. A diferença entre os domínios fica restrita ao conteúdo, quantidade, ordem, notas, contexto e organização do card. Os rótulos permanecem acessíveis por `aria-label` e `title`.
+
+### Contrato vigente de Chip e Indicator — atualização 18/12/2026
+
+Os metadados compactos de pratos/bebidas e restaurantes são compostos por components/chip.html. FoodCard e RestaurantCard compartilham integralmente a apresentação visual definida no componente: cápsula, superfície de card, borda sutil, padding semântico, tipografia compacta e ícone de 16 px à esquerda quando aplicável. Não criar estilos locais para alterar fundo, borda, raio, tipografia, padding ou dimensão/alinhamento do ícone.
+
+A unificação é exclusivamente visual. Pratos e bebidas e restaurantes continuam com conteúdo, quantidade, ordem, rótulos, valores, notas e critérios de seleção próprios. Os rótulos precisam permanecer acessíveis por nome acessível e tooltip complementar; não depender apenas do ícone.
+
+Não usar components/indicator.html para esses metadados compactos. Indicator permanece reservado a informação estruturada no formato rótulo, valor e nota, com ícone à direita e caixa retangular, quando esse tipo de informação for explicitamente necessário. Não recriar a marcação do Chip dentro dos cards nem usar CSS de domínio para simular o componente compartilhado.
+
+**Histórico:** **3.21 — 18/12/2026:** atualiza o contrato de chips gastronômicos à apresentação visual compartilhada implementada em FoodCard e RestaurantCard, preservando as regras de conteúdo por domínio.
