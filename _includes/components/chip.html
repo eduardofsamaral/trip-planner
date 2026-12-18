@@ -5,5 +5,5 @@
   {%- if include.icon -%}<img class="atlas-chip__icon" src="{{ include.icon | relative_url }}" alt="" aria-hidden="true" loading="lazy">{%- endif -%}
   {%- if chip_label != blank and include.hide_label != true and include.icon == blank -%}<strong class="atlas-chip__label">{{ chip_label | escape }}:</strong>{%- endif -%}
   <span class="atlas-chip__value">{{ chip_value | escape }}</span>
-  {%- if chip_note != blank -%}<small class="atlas-chip__note">{{ chip_note | escape }}</small>{%- endif -%}
+  {%- if chip_note != blank -%}<span class="atlas-chip__note">{{ chip_note | escape }}</span>{%- endif -%}
 </span>
