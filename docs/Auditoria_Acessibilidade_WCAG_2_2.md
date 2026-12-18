@@ -45,6 +45,32 @@ A avaliação combina inspeção de código, testes automatizados com Playwright
 
 ## Achados confirmados e correções
 
+### A11Y-002 — Contraste insuficiente e links sem distinção visual
+
+- **Evidência:** axe identificou texto secundário abaixo de 4,5:1 em superfícies suaves e de areia, além de links com contraste diferencial inferior a 3:1 e sem sublinhado.
+- **Correção na PR #268:** escurecimento do token de texto secundário para `#4b5954`, correção do neutro legado `#828282` para `#5b6260` e sublinhado global para links, preservando o acento visual.
+- **Estado:** corrigido no CSS; aguardando nova execução automatizada.
+
+### A11Y-003 — Papéis de lista incompatíveis com elementos article
+
+- **Evidência:** `article[role="listitem"]` foi sinalizado por `aria-allowed-role` em opções de transporte, contatos e cartões de região.
+- **Correção na PR #268:** removidos os papéis ARIA conflitantes nos cartões sem alterar o texto editorial; artigos mantêm sua semântica nativa.
+- **Estado:** corrigido na marcação do Egito e no include compartilhado de RegionCard; aguardando nova execução.
+
+### A11Y-004 — Controles e regiões sem nome/foco
+
+- **Evidência:** checkboxes desabilitados gerados por task lists não tinham nome acessível; a tabela de ingressos tinha rolagem horizontal sem foco por teclado.
+- **Correção na PR #268:** nome acessível derivado do texto do item para checkboxes renderizados; região da tabela recebeu `tabindex="0"`, nome acessível e indicador de foco visível.
+- **Estado:** implementado; aguardando nova execução.
+
+### A11Y-005 — Landmark duplicado em links de hospedagem
+
+- **Evidência:** o bloco de links oficiais de cada hospedagem usava `<nav>` com o mesmo nome acessível.
+- **Correção na PR #268:** substituído por `div`, pois é um agrupamento de links dentro do card, não uma região de navegação independente.
+- **Estado:** corrigido no include compartilhado StayCard; aguardando nova execução.
+
+## Achados confirmados e correções
+
 ### A11Y-001 — Inclusão repetida do script das abas
 
 - **Componente/local:** `_layouts/trip.html`, loop de `page.bases`.
