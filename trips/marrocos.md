@@ -375,10 +375,10 @@ Essaouira e Chefchaouen permanecem extensões opcionais, fora do roteiro-base.
 
 #### Época recomendada e comparativo sazonal
 
-O período principal é o outono de 2027, com preferência por outubro. Abril–maio de 2027 permanece como alternativa. A comparação abaixo é qualitativa; não há cotação sazonal nem vantagem de preço comprovada. Reconfirmar clima do Atlas e do Saara, feriados e tarifas antes de reservar.
+**Período principal:** outono de 2027, preferencialmente outubro. **Alternativa:** abril–maio de 2027. Não há vantagem de preço comprovada.
 
 ##### Comparativo sazonal — período principal x alternativo
-**Data da comparação:** 11/12/2026. **Escopo de referência atualizado:** duas pessoas, hospedagem confortável e circuito de 5 dias/4 noites, conforme decisão posterior de itinerário. A comparação sazonal é qualitativa; custos, inclusões e disponibilidade do pacote ampliado ainda precisam ser cotados.
+**Comparação qualitativa de 11/12/2026:** duas pessoas, hospedagem confortável e circuito de 5 dias/4 noites. Custos e disponibilidade ainda dependem de cotação.
 
 <div class="table-scroll" tabindex="0" markdown="1">
 
@@ -397,7 +397,7 @@ O período principal é o outono de 2027, com preferência por outubro. Abril–
 
 #### Viabilidade, rota e duração
 
-**Avaliação preliminar: viável em princípio.** O calendário-base contém **18 dias**, incluindo a saída de Recife e o retorno internacional, com 16 noites no destino. Os dias 19 e 20 são margens opcionais para conexões ou atrasos, não parte obrigatória do roteiro. A sequência REC → Marrakech (RAK) → Atlas/Saara → Fez → Rabat → Casablanca (CMN) → REC é contínua e permanece bem abaixo do limite de 30 dias. A validação operacional depende de voos com conexões protegidas, confirmação do operador e das inclusões da excursão compartilhada, horários ONCF e hospedagens privativas. Visto, alertas de segurança e recomendações culturais para brasileiros devem ser reconfirmados antes da compra.
+**Viável em princípio:** 18 dias-base e 16 noites no destino; dias 19–20 são margens opcionais. A rota contínua REC–Marrakech–Atlas/Saara–Fez–Rabat–Casablanca–REC respeita o limite de 30 dias. A confirmação depende de voos protegidos, operador, hospedagens, grade ONCF e reconfirmação das regras de entrada.
 
 ### Formato, noites e orçamento
 
