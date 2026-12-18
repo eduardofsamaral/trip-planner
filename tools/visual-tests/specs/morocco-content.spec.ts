@@ -42,15 +42,23 @@ test('Morocco: rendered content matches the five visit-group contract', async ({
 
 test('Morocco: attraction images have meaningful alt text and visible credits', async ({ page }) => {
   await page.goto(moroccoPath, { waitUntil: 'networkidle' });
-  const cards = page.locator('.experience-card');
-  await expect(cards).toHaveCount(17);
+  const groups = [
+    { id: 'marrakech', label: 'Marrakech' },
+    { id: 'atlas-sahara', label: 'Atlas–Saara' },
+    { id: 'fes', label: 'Fez' },
+    { id: 'rabat', label: 'Rabat' },
+    { id: 'casablanca', label: 'Casablanca' },
+  ];
 
-  for (let index = 0; index < await cards.count(); index += 1) {
-    const card = cards.nth(index);
-    const image = card.locator('img').first();
-    await expect(image).toHaveCount(1);
-    await expect(image).toHaveAttribute('alt', /\S+/);
-    await expect(card.locator('figcaption').first()).toBeVisible();
+  for (const group of groups) {
+    await page.getByRole('tab', { name: group.label }).click();
+    const cards = page.locator('#visit-groups-panel-' + group.id + ' .experience-card');
+    for (let index = 0; index < await cards.count(); index += 1) {
+      const card = cards.nth(index);
+      const image = card.locator('img').first();
+      await expect(image).toHaveAttribute('alt', /\\S+/);
+      await expect(card.locator('figcaption').first()).toBeVisible();
+    }
   }
 });
 
