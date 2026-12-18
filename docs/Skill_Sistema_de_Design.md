@@ -406,4 +406,6 @@ Os componentes gerais devem consumir os tokens semânticos já existentes sempre
 
 Manter explicitamente distintos o estado operacional do roteiro, a prioridade editorial, os fatos descritivos de região e a severidade de alertas e condições decisórias. Não converter esses conceitos em Chip ou Indicator por conveniência visual. Conteúdo decisório permanece visível fora de disclosures. A preferência `prefers-reduced-motion` deve reduzir animações e transições não essenciais sem remover feedback ou estados.
 
-**Histórico:** **1.5 — 17/12/2026:** atualiza a nomenclatura tipográfica para `--ds-semantic-*` e consolida os limites de migração dos componentes gerais.
+**Histórico:** **1.6 — 18/12/2026:** define a biblioteca interna como objetivo independente de segundo consumidor e separa componentes visuais, componentes de domínio e distribuição externa.
+
+**1.5 — 17/12/2026:** atualiza a nomenclatura tipográfica para `--ds-semantic-*` e consolida os limites de migração dos componentes gerais.
