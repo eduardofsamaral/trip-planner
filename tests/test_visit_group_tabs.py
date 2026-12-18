@@ -232,7 +232,11 @@ class VisitGroupTabsTests(unittest.TestCase):
             self.assertNotRegex(section, r"(?i)auditoria editorial|nota de implementação|migração editorial")
 
     def test_food_sections_do_not_claim_unverified_local_offers(self):
-        self.assertIn("Não há ficha de prato ou restaurante local a acrescentar", self.trip)
+        self.assertIn('title="Tajine"', self.trip)
+        self.assertIn("O que procurar na medina", self.trip)
+        self.assertIn("Referências gastronômicas em Rabat", self.trip)
+        self.assertIn("Referências gastronômicas em Casablanca", self.trip)
+        self.assertIn("Não há restaurante adicional aprovado nesta pesquisa", self.trip)
         self.assertIn("Chá marroquino de hortelã", self.trip)
 
 
