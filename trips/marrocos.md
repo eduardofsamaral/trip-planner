@@ -269,7 +269,7 @@ days:
     transport_icon: "🚐"
     overnight: "Fez"
     night: "4/4"
-    note: "Não marcar trem intermunicipal ou voo no mesmo dia. Se a ligação rural não puder ser confirmada, priorizar Meknes e reavaliar Volubilis."
+    note: "Não marcar trem intermunicipal ou voo no mesmo dia. Meknes + Volubilis permanecem no roteiro principal; se a ligação rural por transporte público não puder ser garantida, contratar motorista/transfer com espera e retorno previamente acordados."
   - day: 13
     base: "Rabat"
     kind: "Mudança de cidade-base"
@@ -367,7 +367,7 @@ A viagem combina cidades imperiais, arquitetura, medinas e uma travessia terrest
 
 - **Marrakech:** medina, palácios, jardins e ponto de partida do circuito.
 - **Atlas e Saara:** excursão compartilhada proposta de 5 dias/4 noites até Fez, com duas noites em Merzouga e uma em Midelt. Categoria superior e banheiro privativo são requisitos a cotar, não inclusões confirmadas.
-- **Fez:** medina histórica, artesanato e excursão a Meknes/Volubilis em estudo como bate-volta.
+- **Fez:** medina histórica, artesanato e bate-volta principal confirmado a Meknes + Volubilis, em dia integral e com retorno à mesma hospedagem.
 - **Rabat:** capital, patrimônio e visita a Chellah.
 - **Casablanca:** Mesquita Hassan II e saída internacional.
 
@@ -1134,7 +1134,7 @@ Funcionamento publicado: 09h–17h. Reconfirmar antes da visita.
       <p>Pode simplificar a logística, mas não há operador nem saída confirmados neste roteiro. Verificar tamanho do grupo, pickup, ordem das visitas, tempo em cada local, ingressos, guia, preço total e cancelamento.</p>
     </article>
   </div>
-  <p class="transport-card__note"><strong>Antes de sair:</strong> confirmar horários e estação do trem, ponto de encontro, preço e espera do transporte rural, horário de retorno e condições de pagamento. Se a ligação Meknes–Volubilis não puder ser garantida, priorizar Meknes e deixar Volubilis para uma excursão com motorista.</p>
+  <p class="transport-card__note"><strong>Antes de sair:</strong> confirmar horários e estação do trem, ponto de encontro, preço e espera do transporte rural, horário de retorno e condições de pagamento. Meknes + Volubilis permanecem no roteiro principal; se a combinação trem + transporte rural não for confiável, contratar motorista/transfer para o dia inteiro, com espera e retorno acordados.</p>
   <p class="transport-card__sources"><strong>Fontes:</strong> <a href="https://www.oncf-voyages.ma/" target="_blank" rel="noopener noreferrer">ONCF — horários e bilhetes</a>; <a href="https://visit-meknes.com/en/" target="_blank" rel="noopener noreferrer">Visit Meknes</a>. Horários e conexões devem ser reconfirmados para a data escolhida.</p>
 </div>
 {% endcapture %}
@@ -2212,6 +2212,8 @@ As referências de passagens (KAYAK/Trip.com), excursão, ingressos e câmbio fo
 <!-- PUBLIC:END -->
 
 ### Histórico de alterações
+
+**18/12/2026 — decisão confirmada:** Meknes + Volubilis aprovados como bate-volta de dia inteiro no roteiro principal, a partir de Fez, sem pernoite adicional. Mantidas as quatro noites em Fez e o calendário-base de 18 dias. A logística preferencial continua em avaliação; se trem + ligação rural não oferecerem retorno confiável, contratar motorista/transfer para manter ambas as visitas no mesmo dia.
 
 **18/12/2026 — auditoria semântica e migração editorial (em revisão):** transformadas em callouts as referências gastronômicas locais de Fez, Rabat e Casablanca, sem antecipar a decisão sobre a organização transversal ou por cidade (issue #296). Mantidas as fichas existentes de pratos e do Restaurant Argana. Reconciliada a duração com a linha do tempo: 18 dias no calendário-base, com dias 19–20 como contingências opcionais; 16 noites no destino permanecem inalteradas. A estrutura de transporte local já existente foi preservada.
 
