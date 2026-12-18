@@ -140,7 +140,7 @@ class VisitGroupTabsTests(unittest.TestCase):
         for table in tables:
             before = self.trip[:table.start()].rstrip().splitlines()[-1]
             after = self.trip[table.end():].lstrip().splitlines()[0]
-            self.assertEqual(before, '<div class="table-scroll" markdown="1">')
+            self.assertEqual(before, '<div class="table-scroll" tabindex="0" markdown="1">')
             self.assertEqual(after, "</div>")
 
     def test_daily_schedule_uses_structured_timeline_and_preserves_night_count(self):
