@@ -378,7 +378,7 @@ Essa configuração é independente da viagem Egito–Turquia. Essaouira e Chefc
 Comparar primavera e outono, especialmente abril–maio e setembro–outubro, verificando temperaturas no deserto, amplitude térmica entre dia e noite, condições das estradas do Atlas e feriados locais. Levar roupas para calor durante o dia e frio à noite no deserto.
 
 ##### Comparativo sazonal — período principal x alternativo
-**Data da comparação:** 11/12/2026. **Escopo original:** duas pessoas, hospedagem confortável e circuito de 4 dias/3 noites. A extensão para 5 dias/4 noites é uma recomendação posterior; custos e inclusões ainda precisam ser cotados.
+**Data da comparação:** 11/12/2026. **Escopo de referência atualizado:** duas pessoas, hospedagem confortável e circuito de 5 dias/4 noites, conforme decisão posterior de itinerário. A comparação sazonal é qualitativa; custos, inclusões e disponibilidade do pacote ampliado ainda precisam ser cotados.
 
 <div class="table-scroll" tabindex="0" markdown="1">
 
@@ -415,7 +415,7 @@ Comparar primavera e outono, especialmente abril–maio e setembro–outubro, ve
 
 ##### Sequência geográfica e duração
 
-A proposta é começar em Marrakech e terminar em Fez, atravessando o Alto Atlas e o Saara em vez de voltar pelo mesmo caminho. O trecho Marrakech → Aït Ben Haddou → Dades/Todra → Merzouga (Erg Chebbi) → Vale do Ziz → Midelt → Ifrane → Fez deve ser feito em **5 dias/4 noites**, preferencialmente com motorista/guia ou excursão pequena com itinerário e inclusões confirmados. Isso permite conhecer o deserto e chegar à outra cidade imperial sem transformar o retorno em um longo bate-volta. Rotas de 3 dias existem, mas são mais corridas; 4 dias dão melhor margem para paradas e paisagens.
+A proposta é começar em Marrakech e terminar em Fez, atravessando o Alto Atlas e o Saara em vez de voltar pelo mesmo caminho. O trecho Marrakech → Aït Ben Haddou → Dades/Todra → Merzouga (Erg Chebbi) → Vale do Ziz → Midelt → Ifrane → Fez deve ser feito em **5 dias/4 noites**, preferencialmente com motorista/guia ou excursão pequena com itinerário e inclusões confirmados. Isso permite conhecer o deserto e chegar à outra cidade imperial sem transformar o retorno em um longo bate-volta. Rotas de 3 ou 4 dias existem, mas exigem cortes ou ritmo mais intenso. A configuração aprovada de 5 dias/4 noites oferece a margem desejada para as paradas, duas noites em Merzouga e o pernoite em Midelt antes de chegar a Fez.
 
 A logística aérea deve ser estudada como chegada por Marrakech e retorno por Casablanca (CMN), com Fez e Rabat no caminho. Essa ordem evita voltar para o sul e oferece uma saída internacional prática. Comparar também a possibilidade de chegada por Casablanca e deslocamento imediato a Marrakech, caso a tarifa seja significativamente melhor. Não presumir que Fez terá a melhor conexão para Recife; comparar bilhetes multi-cidade e horários de trem.
 
@@ -2212,7 +2212,7 @@ As referências de passagens (KAYAK/Trip.com), excursão, ingressos e câmbio fo
 
 **18/12/2026 — auditoria semântica e migração editorial (em revisão):** transformadas em callouts as referências gastronômicas locais de Fez, Rabat e Casablanca, sem antecipar a decisão sobre a organização transversal ou por cidade (issue #296). Mantidas as fichas existentes de pratos e do Restaurant Argana. Reconciliada a duração com a linha do tempo: 18 dias no calendário-base, com dias 19–20 como contingências opcionais; 16 noites no destino permanecem inalteradas. A estrutura de transporte local já existente foi preservada.
 
-**18/12/2026 — aprovação do circuito principal:** aprovada a travessia Atlas–Saara de 5 dias/4 noites, incluindo pernoite em Midelt, como parte do roteiro principal de Marrocos. A viagem fica com 16 noites no destino (3 Marrakech + 4 circuito + 4 Fez + 3 Rabat + 2 Casablanca), cerca de 19–21 dias porta a porta. A decisão define o itinerário, não uma reserva: operador compartilhado, distribuição exata das quatro hospedagens, inclusões e preço ainda precisam ser confirmados. Orçamento anterior suspenso até cotação.
+**18/12/2026 — aprovação do circuito principal:** aprovada a travessia Atlas–Saara de 5 dias/4 noites, incluindo pernoite em Midelt, como parte do roteiro principal de Marrocos. A configuração consolidada soma 16 noites no destino (3 Marrakech + 4 circuito + 4 Fez + 3 Rabat + 2 Casablanca) e 18 dias no calendário-base, incluindo os voos internacionais. Os dias 19–20 são contingências opcionais, não visitas programadas. A estimativa anterior de 19–21 dias foi superada pela reconciliação da linha do tempo. A decisão define o itinerário, não uma reserva: operador compartilhado, distribuição exata das quatro hospedagens, inclusões e preço ainda precisam ser confirmados. Orçamento anterior suspenso até cotação.
 
 
 
@@ -2228,4 +2228,4 @@ As referências de passagens (KAYAK/Trip.com), excursão, ingressos e câmbio fo
 [← Voltar ao Atlas Pessoal de Viagens](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
 
 
-**18/12/2026 — decisão de calendário Rabat–Casablanca:** aprovada a prioridade de mais tempo em Rabat e uma segunda noite em Casablanca. A referência passa a 3 noites em Rabat e 2 em Casablanca, totalizando 15 noites no destino (12 em cidades-base + 3 no circuito) e aproximadamente 18–20 dias porta a porta. Chellah fica em dia integral próprio; a transferência para Casablanca ocorre no dia seguinte; a Mesquita Hassan II e o centro recebem um dia próprio antes do voo de retorno. Orçamento atualizado por estimativa proporcional, sem representar cotação. Nenhuma data ou reserva foi confirmada.
+**18/12/2026 — decisão de calendário Rabat–Casablanca (contagem corrigida):** aprovada a prioridade de mais tempo em Rabat e uma segunda noite em Casablanca. A distribuição final fica em 3 noites em Rabat e 2 em Casablanca, totalizando 16 noites no destino: 12 em cidades-base e 4 no circuito Atlas–Saara. O calendário-base permanece em 18 dias porta a porta, com os dias 19–20 como contingências opcionais. Chellah fica em dia integral próprio; a transferência para Casablanca ocorre no dia seguinte; a Mesquita Hassan II e o centro recebem um dia próprio antes do voo de retorno. O orçamento segue suspenso até cotação do circuito de 5 dias/4 noites; nenhuma estimativa proporcional substitui essa cotação. Nenhuma data ou reserva foi confirmada.
