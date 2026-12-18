@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 2.4  
+**Versão:** 2.5  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -283,10 +283,12 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Natureza:** componente visual.
 - **Estado e referência:** implementado em `_includes/trip/info-section.html`, utilizado por `RestaurantCard`, `StayCard`, `HighlightCard` e `CardListItem` quando há subseções informativas reais.
 - **Finalidade/contexto:** padronizar a apresentação de uma subseção com cabeçalho, ícone contextual, título e conteúdo.
+- **API permitida:** `title` e `content_html` obrigatórios; `icon_src` opcional; `title_tag` limitado a `p` ou headings `h2`–`h6`; `content_layout` limitado a `stack` ou `inline`; `variant` limitado a `default` ou `highlight`; `modifier` opcional para composição do domínio.
+- **Slots e classes:** `content_html` é slot confiável preparado pelo chamador. O componente não aceita `title_class` ou `content_class`; título e conteúdo usam classes próprias e estilo centralizado. `modifier` é o único ponto de extensão de classe para o contexto do domínio.
 - **Hierarquia semântica:** aceita `title_tag="p"` (padrão visual neutro) ou headings validados de `h2` a `h6`. O componente chamador escolhe conforme o nível do título que o contém; um card H5 normalmente usa H6 nas subseções, enquanto um card H6 usa P para rótulos internos.
 - **Limites:** controla apresentação, não define nomes, quantidade, ordem, dados ou regras das subseções de cada domínio. `RestaurantCard`, `StayCard`, `HighlightCard` e `CardListItem` podem compor `InfoSection` sem compartilhar campos, semântica ou lógica. Seu uso é adequado para blocos informativos com conteúdo próprio; não deve envolver automaticamente todo campo, indicador, descrição, alerta ou metadado compacto.
 - **Variantes visuais:** `variant="default"` (padrão) mantém a subseção em painel neutro; `variant="highlight"` aplica superfície suave e borda lateral de acento para orientações/contextos que merecem ênfase, sem semântica de alerta. Valor desconhecido retorna a `default`. A seleção é feita pelo componente de domínio: usar `highlight` para orientação de busca/localização e integração ao roteiro; manter fatos, operação, contato e fontes em `default`. Alertas e condições decisórias usam Alert.
-- **Disposição do conteúdo:** `layout="stack"` (padrão) organiza os elementos em coluna; `layout="inline"` distribui os elementos em linha com quebra automática. Em telas de até 520 px, o modo inline empilha os elementos para preservar a leitura. A opção afeta somente o conteúdo, não o cabeçalho nem a identidade visual da seção. A variante `highlight` altera apenas a apresentação e não substitui `Alert` para riscos, restrições ou condições decisórias.
+- **Disposição do conteúdo:** `content_layout="stack"` (padrão) organiza os elementos em coluna; `content_layout="inline"` distribui os elementos em linha com quebra automática. Em telas de até 520 px, o modo inline empilha os elementos para preservar a leitura. A opção afeta somente o conteúdo, não o cabeçalho nem a identidade visual da seção. A variante `highlight` altera apenas a apresentação e não substitui `Alert` para riscos, restrições ou condições decisórias.
 
 **Nomenclatura e composição:** `CardListItem` identifica o contrato do item individual; `CardList` identifica o padrão de contêiner/coleção. A relação é conceitual e de composição, não uma dependência de includes com nomes correspondentes. O include atual `food-card.html` permanece com nome orientado ao domínio. Uma eventual renomeação de arquivo ou extração de componente genérico exigirá decisão e migração próprias; não está implícita nesta nomenclatura.
 
@@ -294,6 +296,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 
 ## Histórico
 
+- **2.5 — 18/12/2026:** restringe API de InfoSection a modifier único, slot HTML explícito e classes internas para título/conteúdo.
 - **1.8 — 17/12/2026:** extrai `TripFacts` como componente de domínio composto por seis instâncias do `Indicator` compartilhado, com chaves semânticas e grade responsiva.
 
 - **1.7 — 17/12/2026:** adiciona disposição configurável em coluna ou linha ao conteúdo de `InfoSection` e migra contato e fontes de restaurantes para o contrato compartilhado.

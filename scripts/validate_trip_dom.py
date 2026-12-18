@@ -447,8 +447,8 @@ def validate(path):
             ]
             if len(titles) != 1 or len(contents) != 1:
                 raise ValueError("InfoSection: esperado exatamente um título (p ou heading validado) e um conteúdo")
-            if not descendants(titles[0], "strong"):
-                raise ValueError("InfoSection: título deve conter texto em strong")
+            if not titles[0].text_content().strip():
+                raise ValueError("InfoSection: título não pode ficar vazio")
 
     if not entity_cards or total_info_sections == 0:
         raise ValueError("EntityCard/InfoSection: contratos visuais não encontrados no roteiro")
@@ -503,18 +503,18 @@ def validate(path):
         for panel in fact_panels:
             titles = [
                 node for node in descendants(panel, "h6")
-                if has_class(node, "stay-card__fact-title")
+                if has_class(node, "info-section__title")
             ]
             values = [
                 node for node in descendants(panel, "div")
-                if has_class(node, "stay-card__fact-content")
+                if has_class(node, "info-section__content")
             ]
             if len(titles) != 1 or len(values) != 1:
                 raise ValueError(
                     "stay-card: cada painel deve conter um título H6 e um conteúdo em contêineres neutros"
                 )
-            if not descendants(titles[0], "strong"):
-                raise ValueError("stay-card: título do painel deve ter texto em destaque")
+            if not titles[0].text_content().strip():
+                raise ValueError("stay-card: título do painel não pode ficar vazio")
 
         for link in descendants(card, "a"):
             if link.attrs.get("target") == "_blank":

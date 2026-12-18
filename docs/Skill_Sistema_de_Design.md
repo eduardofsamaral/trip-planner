@@ -6,7 +6,7 @@ permalink: /metodo/sistema-de-design/
 
 # Skill — Sistema de Design
 
-**Versão:** 1.9  
+**Versão:** 2.0  
 **Projeto:** Planejador de Viagens  
 **Escopo:** governança da linguagem visual, tokens, temas, componentes visuais e validação da interface publicada.
 
@@ -441,6 +441,8 @@ O contrato visual deve manter alinhamento central, espaçamento interno consiste
 
 ### Alert e InfoSection — contratos visuais consolidados
 
+**Histórico:** **2.0 — 18/12/2026:** restringe a API de InfoSection, explicita o slot HTML e centraliza a apresentação de título/conteúdo no componente.
+
 **Histórico:** **1.9 — 18/12/2026:** formaliza API, fallback, semântica e tokens próprios de severidade do componente Alert.
 
 **Histórico:** **1.8 — 18/12/2026:** define critérios semânticos para a seleção de `InfoSection` `default` e `highlight`.
@@ -454,10 +456,10 @@ O contrato visual deve manter alinhamento central, espaçamento interno consiste
 - Warning usa tokens semânticos warning; critical usa tokens semânticos danger. Não usar cor como único indicador.
 
 **InfoSection**
-- Usar `trip/info-section.html` para subseções com título e conteúdo próprios.
-- Título e conteúdo são obrigatórios; tag aceita somente `p` ou headings `h2` a `h6`, com fallback seguro para `p`.
-- Layout aceita `stack` (padrão) ou `inline`; qualquer valor desconhecido retorna a `stack`.
-- `variant` aceita `default` (padrão) ou `highlight`; valores desconhecidos retornam a `default`. `highlight` enfatiza orientação/contexto informativo com superfície suave e borda lateral de acento, sem semântica de alerta.
-- Classe adicional serve somente à composição do domínio. O componente não decide conteúdo, ordem, quantidade, ícone ou hierarquia editorial.
-- Conteúdo HTML é slot confiável preparado pelo chamador; não passar texto não sanitizado de fontes externas.
+- API permitida: `title` e `content_html` obrigatórios; `icon_src` opcional e decorativo; `title_tag` limitado a `p` ou headings `h2`–`h6`; `content_layout` limitado a `stack` (padrão) ou `inline`; `variant` limitado a `default` (padrão) ou `highlight`; `modifier` opcional para classe de composição do domínio.
+- O componente não aceita classes independentes para título e conteúdo. Tipografia, espaçamento, cabeçalho e slot pertencem ao contrato visual compartilhado; os consumidores estilizam apenas o contexto por meio de `modifier`.
+- Tag desconhecida retorna a `p`; layout desconhecido retorna a `stack`; variante desconhecida retorna a `default`. Sem título ou slot, não renderiza.
+- `highlight` enfatiza orientação/contexto informativo com superfície suave e borda lateral de acento, sem semântica de alerta.
+- O consumidor escolhe o nível semântico do título conforme a hierarquia real; não selecionar heading pela aparência. O ícone é decorativo e ignorado por tecnologia assistiva.
+- `content_html` é slot HTML confiável preparado pelo chamador. Nunca passar texto externo não sanitizado. InfoSection não decide conteúdo, ordem, quantidade, ícone ou hierarquia editorial.
 

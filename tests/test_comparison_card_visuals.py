@@ -57,11 +57,11 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertEqual(STAY.count("include components/chip.html"), 3)
 
     def test_stay_subsections_keep_essential_information_visible_and_formatted(self):
-        self.assertIn('class="stay-card__fact"', STAY)
+        self.assertIn('modifier="stay-card__fact"', STAY)
         self.assertIn("Preço e datas", STAY)
         self.assertIn("Quarto e privacidade", STAY)
-        self.assertIn(".stay-card__fact-title", SCSS)
-        self.assertIn(".stay-card__fact-content", SCSS)
+        self.assertIn(".stay-card__fact .info-section__title", SCSS)
+        self.assertIn(".stay-card__fact .info-section__content", SCSS)
 
     def test_neighborhood_photo_height_is_restrained(self):
         self.assertIn("max-height: 230px", SCSS)
@@ -80,7 +80,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn('domain="experience" title=experience_detail_title', experience)
         self.assertNotIn('{% case slot %}', experience)
         info = (ROOT / "_includes" / "trip" / "info-section.html").read_text(encoding="utf-8")
-        self.assertIn("include.icon | relative_url", info)
+        self.assertIn("include.icon_src | relative_url", info)
         self.assertNotIn("{{ detail_icon }}", experience)
 
     def test_all_card_types_use_the_shared_indicator_include(self):
@@ -228,9 +228,9 @@ class ComparisonCardVisualTests(unittest.TestCase):
     def test_stay_card_uses_restaurant_style_subsection_panels_without_domain_unification(self):
         self.assertIn('class="stay-card__more"', STAY)
         self.assertIn('summary>Preço, datas e acomodação</summary>', STAY)
-        self.assertIn('title_class="stay-card__fact-title"', STAY)
-        self.assertIn('class="stay-card__fact"', STAY)
-        self.assertIn('content_class="stay-card__fact-content"', STAY)
+        self.assertIn('modifier="stay-card__fact"', STAY)
+        self.assertIn('modifier="stay-card__fact"', STAY)
+        self.assertNotIn('content_class=', STAY)
         self.assertEqual(STAY.count("include trip/info-section.html"), 2)
         self.assertNotIn('<dl class="stay-card__fact">', STAY)
         self.assertNotIn('<dt>', STAY)
@@ -258,6 +258,13 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertIn('info_variant == "highlight"', info)
         self.assertIn("info-section__title", info)
         self.assertIn("info-section__content", info)
+        self.assertIn('include.modifier | default: ""', info)
+        self.assertIn('include.content_html', info)
+        self.assertIn('include.icon_src', info)
+        self.assertNotIn('include.class', info)
+        self.assertNotIn('include.title_class', info)
+        self.assertNotIn('include.content_class', info)
+        self.assertNotIn('include.content }}', info)
         self.assertEqual(restaurant.count("include trip/info-section.html"), 6)
         self.assertEqual(STAY.count("include trip/info-section.html"), 2)
         self.assertIn('title="Preço e datas"', STAY)
@@ -283,7 +290,7 @@ class SharedVisualContractTests(unittest.TestCase):
     def test_info_section_supports_stack_and_inline_content_layouts(self):
         info = (ROOT / "_includes" / "trip" / "info-section.html").read_text(encoding="utf-8")
         restaurant = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
-        self.assertIn('include.layout | default: "stack"', info)
+        self.assertIn('include.content_layout | default: "stack"', info)
         self.assertIn('info-section--layout-inline', info)
         self.assertIn('info-section--layout-stack', info)
         self.assertIn('.info-section--layout-inline .info-section__content', SCSS)
@@ -291,8 +298,8 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertIn('flex-direction: column', SCSS)
         self.assertIn('title=restaurant_contact_title', restaurant)
         self.assertIn('title="Fontes e canais"', restaurant)
-        self.assertIn('layout=include.contact_layout', restaurant)
-        self.assertIn('layout=include.sources_layout', restaurant)
+        self.assertIn('content_layout=include.contact_layout', restaurant)
+        self.assertIn('content_layout=include.sources_layout', restaurant)
         self.assertEqual(restaurant.count("include trip/info-section.html"), 6)
 
     def test_stay_info_section_keeps_semantic_h6_title_and_neutral_content_wrapper(self):
@@ -442,6 +449,6 @@ if __name__ == "__main__":
         info = (ROOT / "_includes" / "trip" / "info-section.html").read_text(encoding="utf-8")
         self.assertIn('unless info_title_tag == "p"', info)
         self.assertIn('info_title_tag == "h6"', info)
-        self.assertIn('if info_layout == "inline"', info)
-        self.assertIn('if include.title and include.content', info)
+        self.assertIn('info_content_layout == "inline"', info)
+        self.assertIn('if include.title and include.content_html', info)
 
