@@ -651,21 +651,21 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
 {% capture saqqara_transport %}
 <div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚐</span><div><h5>Cairo/Gizé → Saqqara → Mênfis → Cairo/Gizé</h5><span class="transport-card__subtitle">Comparação de transporte · circuito de dia inteiro</span></div></div>
-  <div class="transport-options" role="list" aria-label="Alternativas de transporte para Saqqara e Mênfis">
-    <article class="transport-option transport-option--preferred" role="listitem">
+  <div class="transport-options" aria-label="Alternativas de transporte para Saqqara e Mênfis">
+    <article class="transport-option transport-option--preferred">
       <div class="transport-option__top"><strong>Motorista privado com espera</strong><span class="transport-option__tag">Preferencial</span></div>
       <div class="transport-option__duration">Dia contratado, com roteiro fechado</div>
       <p>É a opção com melhor controle de sequência, tempo em cada sítio e retorno à hospedagem. Solicitar preço total com veículo, combustível, estacionamento, espera, guia e eventuais taxas discriminados.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Excursão organizada compartilhada</strong><span class="transport-option__tag">Alternativa de custo</span></div>
       <p>Pode reduzir o custo por pessoa, mas confirmar tamanho do grupo, ordem das paradas, duração efetiva em Saqqara, inclusão de Mênfis, ingressos, almoço, pickup e cancelamento.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Aplicativos/táxis por trecho</strong><span class="transport-option__tag">Flexibilidade com risco</span></div>
       <p>Podem atender aos deslocamentos, mas exigem sinal e coordenação de espera. Não presumir disponibilidade imediata em Mit Rahina; combinar retorno antes de iniciar a visita.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Transporte público combinado</strong><span class="transport-option__tag">Não recomendado</span></div>
       <p>A sucessão de linhas, estações e táxis locais tende a consumir tempo e torna incerto o retorno no mesmo dia. Não usar como premissa para cumprir os dois sítios no mesmo roteiro.</p>
     </article>
@@ -881,7 +881,7 @@ Cartão aparece em uma listagem, mas não foi confirmado pelo restaurante. Confi
 
 A comparação foi refeita considerando os cinco dias de visitas, com um único hotel no bloco inicial. Os polos são: Gizé/GEM a oeste; Tahrir e museus centrais; Cairo histórico/Cidadela e Khan el-Khalili a leste/sudeste; Saqqara/Mênfis ao sul. Nenhum bairro elimina os deslocamentos longos para todos esses polos.
 
-<div class="region-card-list" role="list" aria-label="Comparação de bairros e regiões">
+<div class="region-card-list" aria-label="Comparação de bairros e regiões">
 {% include trip/region-card.html
   heading_level="6" name="Downtown / Qasr el-Nil / entorno de Tahrir" role="primary" icon="📍" image="https://commons.wikimedia.org/wiki/Special:FilePath/Downtown_Cairo.jpg?width=1200" image_alt="Vista urbana do centro do Cairo, com edifícios e ruas de Downtown" image_credit="Foto: Mohamed abdelzaher, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Downtown_Cairo.jpg' target='_blank' rel='noopener noreferrer'>origem e licença</a>." access="Base equilibrada para Museu Egípcio, centro e metrô Sadat; demais polos exigem deslocamento rodoviário." convenience="Maior concentração de restaurantes, mercados, farmácias e serviços caminháveis." tradeoff="Ruído e trânsito; priorizar ruas internas próximas a Tahrir/Sadat." %}
 {% include trip/region-card.html
@@ -940,16 +940,16 @@ A síntese destaca candidatos com ação definida: cotação prioritária ou ref
 <div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚕</span><div><h5>Cairo e Gizé</h5><span class="transport-card__subtitle">Deslocamentos urbanos e sítios arqueológicos</span></div></div>
 
-  <div class="transport-options" role="list" aria-label="Modalidades de transporte local no Cairo e em Gizé">
-    <article class="transport-option" role="listitem">
+  <div class="transport-options" aria-label="Modalidades de transporte local no Cairo e em Gizé">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Metrô e caminhada em trechos adequados</strong></div>
       <p>Úteis em deslocamentos urbanos compatíveis com a rede, a localização da hospedagem e as condições do dia. Não depender de caminhar entre atrações distantes.</p>
     </article>
-    <article class="transport-option transport-option--preferred" role="listitem">
+    <article class="transport-option transport-option--preferred">
       <div class="transport-option__top"><strong>Aplicativo, táxi identificado ou transfer</strong><span class="transport-option__tag">Mais prático para atrações afastadas</span></div>
       <p>Usar para o Planalto de Gizé e o Grande Museu Egípcio. Confirmar portão de entrada, ponto de retorno, motorista e preço/forma de pagamento.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Motorista/guia por período ou excursão</strong></div>
       <p>Mais adequado para combinar Saqqara e Mênfis no mesmo percurso. Definir roteiro, duração, inclusões, preço e retorno antes da contratação; o transporte público combinado pode consumir muito tempo.</p>
     </article>
@@ -1042,27 +1042,27 @@ pavilhões, colunatas, relevos e paisagem da ilha.
 {% capture abu_transport %}
 <div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚌</span><div><h5>Aswan → Abu Simbel → Aswan</h5><span class="transport-card__subtitle">Comparação de transporte · excursão opcional de dia inteiro</span></div><span class="transport-card__status transport-card__status--review">Operação a confirmar</span></div>
-  <div class="transport-options" role="list" aria-label="Alternativas para visitar Abu Simbel desde Aswan">
-    <article class="transport-option transport-option--preferred" role="listitem">
+  <div class="transport-options" aria-label="Alternativas para visitar Abu Simbel desde Aswan">
+    <article class="transport-option transport-option--preferred">
       <div class="transport-option__top"><strong>Excursão rodoviária compartilhada</strong><span class="transport-option__tag">Referência do roteiro</span></div>
       <div class="transport-option__duration">Cerca de 10 h no total</div>
       <p>É a premissa atual. Procurar operador com pickup no hotel, ida e volta, horários definidos e confirmação explícita sobre ingresso, guia, bagagem e cancelamento.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Transfer rodoviário privado</strong><span class="transport-option__tag">Alternativa flexível</span></div>
       <div class="transport-option__duration">3–3,5 h por trecho, mais visita</div>
       <p>Permite maior controle de horário e ritmo, mas exige cotação específica e confirmação de motorista, veículo, autorizações, espera no local e retorno a Aswan.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Pernoite em Abu Simbel</strong><span class="transport-option__tag">Alternativa não aprovada</span></div>
       <div class="transport-option__duration">1 noite adicional ou realocada</div>
       <p>Pode reduzir a pressão de uma excursão longa no mesmo dia. Exigiria estudar hospedagem e transporte de retorno, substituindo uma noite de Aswan; não alterar o calendário sem validar ambos.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Opção aérea</strong><span class="transport-option__tag">Disponibilidade a verificar</span></div>
       <p>Não é premissa do roteiro. Só considerar se houver ida e volta compatíveis com a data, traslados entre aeroporto e templos e tempo útil suficiente no sítio. Não presumir voo direto Abu Simbel–Cairo; qualquer retorno deve ser planejado via Aswan.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Ônibus público</strong><span class="transport-option__tag">Somente após confirmação</span></div>
       <p>Antes de considerar, confirmar horários de ida e volta, política para visitantes estrangeiros, acesso à hospedagem e tempo disponível no sítio. Não presumir retorno flexível.</p>
     </article>
@@ -1169,21 +1169,21 @@ São mais lógicos como paradas de passagem no deslocamento Aswan–Luxor ou em 
 {% capture edfu_komombo_transport %}
 <div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚗</span><div><h5>Aswan → Kom Ombo → Edfu → Luxor</h5><span class="transport-card__subtitle">Comparação de transporte · transferência entre bases com paradas</span></div><span class="transport-card__status transport-card__status--review">Operação e paradas a confirmar</span></div>
-  <div class="transport-options" role="list" aria-label="Alternativas para visitar Kom Ombo e Edfu no deslocamento de Aswan a Luxor">
-    <article class="transport-option transport-option--preferred" role="listitem">
+  <div class="transport-options" aria-label="Alternativas para visitar Kom Ombo e Edfu no deslocamento de Aswan a Luxor">
+    <article class="transport-option transport-option--preferred">
       <div class="transport-option__top"><strong>Transfer privado com motorista e espera</strong><span class="transport-option__tag">Mais aderente à visita dos dois templos</span></div>
       <div class="transport-option__duration">Estimativa de 7–9 h porta a porta</div>
       <p>Permite sair de Aswan com bagagem, visitar Kom Ombo primeiro e Edfu depois e terminar na hospedagem em Luxor. A estimativa considera cerca de 3,5 h de estrada sem paradas, aproximadamente 2,5–3 h de visitas e margens para embarque, alimentação e controles. Contratar como serviço unidirecional, com bagagem protegida e espera incluída.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Excursão privada organizada com drop-off em Luxor</strong><span class="transport-option__tag">Alternativa estruturada</span></div>
       <p>Alguns operadores oferecem o percurso como passeio com traslado final em Luxor. Confirmar que não é um tour circular com retorno a Aswan, que as duas entradas estão incluídas ou discriminadas e que a hospedagem em Luxor é o ponto final contratado.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Trem direto Aswan–Luxor</strong><span class="transport-option__tag">Melhor para deslocamento sem visitas</span></div>
       <p>É a alternativa a priorizar se o objetivo for chegar a Luxor com menor esforço e sem paradas turísticas. Não permite visitar os templos como parte do trajeto; não planejar desembarques improvisados em Edfu ou Kom Ombo sem bilhetes, bagagem e transporte local previamente organizados.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Cruzeiro pelo Nilo</strong><span class="transport-option__tag">Experiência de vários dias · exige replanejamento</span></div>
       <p>Inclui navegação e escalas em templos conforme o itinerário do barco. Os programas usuais ocupam várias noites e têm dias/horários fixos; não é substituição simples do transfer de 05/03. Só considerar trocando noites e revendo toda a sequência, sem presumir disponibilidade ou paradas garantidas.</p>
     </article>
@@ -1336,7 +1336,7 @@ Um diretório informa cartões aceitos, mas essa informação não foi confirmad
 
 ##### Bairros e regiões
 
-<div class="region-card-list" role="list" aria-label="Comparação de bairros e regiões">
+<div class="region-card-list" aria-label="Comparação de bairros e regiões">
 {% include trip/region-card.html
   heading_level="6" name="Centro / Corniche junto ao souk e à estação" role="primary" icon="📍" access="Base mais prática para quatro noites: centro, estação e embarques; facilita Philae e a saída cedo para Abu Simbel." convenience="Maior concentração de restaurantes, mercado, farmácias e serviços no trecho entre souk, estação e Corniche." tradeoff="A Corniche é extensa; endereços afastados exigem táxi. Verificar ruído de tráfego e atividade fluvial." %}
 {% include trip/region-card.html
@@ -1389,16 +1389,16 @@ Fontes consultadas em 15/12/2026: [Holiday in Egypt — áreas de hospedagem em 
 <div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">⛵</span><div><h5>Aswan</h5><span class="transport-card__subtitle">Centro urbano, margem do Nilo e acesso a Philae</span></div></div>
 
-  <div class="transport-options" role="list" aria-label="Modalidades de transporte local em Aswan">
-    <article class="transport-option" role="listitem">
+  <div class="transport-options" aria-label="Modalidades de transporte local em Aswan">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Táxi, aplicativo ou transfer</strong></div>
       <p>Para deslocamentos urbanos e ligações com a hospedagem. Confirmar previamente preço, ponto de embarque e retorno.</p>
     </article>
-    <article class="transport-option transport-option--preferred" role="listitem">
+    <article class="transport-option transport-option--preferred">
       <div class="transport-option__top"><strong>Carro até o embarcadouro + barco para Philae</strong><span class="transport-option__tag">Necessário para a visita à ilha</span></div>
       <p>Planejar as duas etapas: transporte terrestre até o embarcadouro e barco até a ilha/complexo. Confirmar local de embarque, espera, ingresso e retorno.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Barco para passeios pelo Nilo</strong></div>
       <p>Combinar duração, percurso, preço e condições de retorno antes do embarque.</p>
     </article>
@@ -1630,21 +1630,21 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 {% capture dendera_transport %}
 <div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚗</span><div><h5>Luxor → Dendera / Abydos → Luxor</h5><span class="transport-card__subtitle">Comparação de transporte · visita isolada ou circuito combinado</span></div><span class="transport-card__status transport-card__status--review">Autorizações a confirmar</span></div>
-  <div class="transport-options" role="list" aria-label="Alternativas de transporte para Dendera e Abydos">
-    <article class="transport-option transport-option--preferred" role="listitem">
+  <div class="transport-options" aria-label="Alternativas de transporte para Dendera e Abydos">
+    <article class="transport-option transport-option--preferred">
       <div class="transport-option__top"><strong>Carro privado com motorista</strong><span class="transport-option__tag">Preferencial para Dendera</span></div>
       <div class="transport-option__duration">Dendera: 5–6 h porta a porta · circuito combinado: 10–11 h</div>
       <p>Para Dendera isolada, permite ida e retorno sem depender de conexões. Para Abydos + Dendera, só contratar operador experiente que confirme rota, permissões, checkpoints, veículo turístico autorizado, horários e retorno.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Excursão organizada / guia egiptólogo</strong><span class="transport-option__tag">Alternativa estruturada</span></div>
       <p>Boa alternativa quando inclui pickup no hotel, entradas discriminadas, tempo de visita, guia, refeição, checkpoints e retorno. Para o circuito combinado, confirmar expressamente que ambas as visitas e a rota estão autorizadas.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Trem até Qena + táxi local (Dendera)</strong><span class="transport-option__tag">Condicional</span></div>
       <p>Pode ser estudado para Dendera isolada, mas exige sincronizar trem de ida e volta e táxi entre Qena e o templo. Não há garantia de conexão imediata nem de transporte local na saída; não usar sem horários e retorno confirmados.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Transporte público independente até Abydos</strong><span class="transport-option__tag">Não recomendado</span></div>
       <p>Conexões ferroviárias e táxis locais aumentam a incerteza em uma região com controles rodoviários. Não é alternativa adequada para combinar os dois templos e regressar a Luxor no mesmo dia.</p>
     </article>
@@ -1803,7 +1803,7 @@ Fontes: <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — fai
 
 ##### Bairros e regiões
 
-<div class="region-card-list" role="list" aria-label="Comparação de bairros e regiões">
+<div class="region-card-list" aria-label="Comparação de bairros e regiões">
 {% include trip/region-card.html
   heading_level="6" name="Centro da margem leste / entre Templo de Luxor, souk e estação" role="primary" icon="📍" access="Base mais prática para três noites: Templo e Museu de Luxor em trechos caminháveis; Karnak por táxi; estação acessível. Margem oeste como excursão." convenience="Maior concentração de restaurantes, mercado, farmácias e serviços; facilita voltar a pé após os passeios." tradeoff_level="caution" tradeoff="Pode haver ruído e abordagens comerciais; avaliar rua, entrada e avaliações recentes." %}
 {% include trip/region-card.html
@@ -1849,16 +1849,16 @@ Fontes: <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — fai
 <div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚐</span><div><h5>Luxor</h5><span class="transport-card__subtitle">Margem leste, margem oeste e travessia do Nilo</span></div></div>
 
-  <div class="transport-options" role="list" aria-label="Modalidades de transporte local em Luxor">
-    <article class="transport-option" role="listitem">
+  <div class="transport-options" aria-label="Modalidades de transporte local em Luxor">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Margem leste — táxi, aplicativo ou transfer</strong></div>
       <p>Karnak e Templo de Luxor podem ser combinados por transporte rodoviário. Caminhar apenas em trechos curtos e em horários amenos.</p>
     </article>
-    <article class="transport-option transport-option--preferred" role="listitem">
+    <article class="transport-option transport-option--preferred">
       <div class="transport-option__top"><strong>Margem oeste — motorista/guia contratado</strong><span class="transport-option__tag">Mais prático para múltiplos sítios</span></div>
       <p>Vale dos Reis, Templo de Hatshepsut e Colossos de Memnon ficam em áreas separadas. Contratar por meio período ou dia inteiro, com paradas e retorno ao hotel definidos.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Ferry local — travessia do Nilo</strong></div>
       <p>Pode servir para travessias pontuais, conforme disponibilidade e localização do embarque. Para visitar vários sítios no mesmo dia, transfer rodoviário tende a ser mais simples.</p>
     </article>
@@ -1969,7 +1969,7 @@ Antes de classificar qualquer propriedade como recomendada, registrar para a mes
 
 <p class="ticket-reference__intro">Estimativa por adulto estrangeiro para as visitas previstas no calendário-base, usando as tarifas oficiais publicadas pelo Ministério e a tarifa anunciada para o GEM. Consulta: 16/12/2026. São referências de planejamento, não ingressos comprados nem garantia do preço disponível na data futura da viagem. Reconfirmar valores, categoria de visitante, inclusões e condições no canal oficial antes da visita.</p>
 
-<div class="ticket-reference__table-wrap" markdown="1">
+<div class="ticket-reference__table-wrap" tabindex="0" role="region" aria-label="Tabela de referência de ingressos; use as setas para rolar horizontalmente" markdown="1">
 
 | Visita incluída no roteiro-base | Referência por adulto | Observações |
 |---|---:|---|
@@ -2084,12 +2084,12 @@ Esta seção reúne os voos internacionais, os deslocamentos entre cidades-base,
 <div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h5>Recife (REC) → Cairo (CAI)</h5><span class="transport-card__subtitle">Chegada internacional · início da viagem</span></div><span class="transport-card__status">A pesquisar</span></div>
 
-  <div class="transport-options" role="list" aria-label="Critérios para escolher o voo de chegada">
-    <article class="transport-option transport-option--preferred" role="listitem">
+  <div class="transport-options" aria-label="Critérios para escolher o voo de chegada">
+    <article class="transport-option transport-option--preferred">
       <div class="transport-option__top"><strong>Bilhete único com conexões protegidas</strong><span class="transport-option__tag">Preferencial</span></div>
       <p>Priorizar uma única emissão, com conexões protegidas e bagagem despachada até o destino final, conforme as regras da companhia.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Bilhetes separados / self-transfer</strong><span class="transport-option__tag">Evitar</span></div>
       <p>Maior exposição a atrasos, retirada e novo despacho de bagagem, imigração e perda da conexão. Só considerar com margem ampla e avaliação explícita do risco.</p>
     </article>
@@ -2097,12 +2097,12 @@ Esta seção reúne os voos internacionais, os deslocamentos entre cidades-base,
 
   **Aeroporto de chegada — comparar antes de emitir**
 
-  <div class="transport-options" role="list" aria-label="Aeroportos possíveis de chegada na região do Cairo">
-    <article class="transport-option" role="listitem">
+  <div class="transport-options" aria-label="Aeroportos possíveis de chegada na região do Cairo">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Cairo International (CAI)</strong><span class="transport-option__tag">Opção principal a cotar</span></div>
       <p>Usar como referência inicial da pesquisa. Avaliar horário de chegada, preço, conexões e tempo real de traslado até a hospedagem.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Sphinx International (SPX)</strong><span class="transport-option__tag">Alternativa a verificar</span></div>
       <p>Comparar somente se houver voo conveniente. Considerar a localização da hospedagem e o acesso inicial a Gizé e ao Grande Museu Egípcio; não presumir que seja mais rápido ou barato.</p>
     </article>
@@ -2117,12 +2117,12 @@ Esta seção reúne os voos internacionais, os deslocamentos entre cidades-base,
 <div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h5>Cairo (CAI) → Recife (REC)</h5><span class="transport-card__subtitle">Retorno internacional · encerramento da viagem</span></div><span class="transport-card__status">A pesquisar</span></div>
 
-  <div class="transport-options" role="list" aria-label="Estratégia para o voo internacional de retorno">
-    <article class="transport-option transport-option--preferred" role="listitem">
+  <div class="transport-options" aria-label="Estratégia para o voo internacional de retorno">
+    <article class="transport-option transport-option--preferred">
       <div class="transport-option__top"><strong>Bilhete único com conexões protegidas</strong><span class="transport-option__tag">Preferencial</span></div>
       <p>Priorizar uma única emissão desde Cairo até Recife, verificando a proteção das conexões, franquia de bagagem e aeroportos envolvidos.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Bilhetes separados</strong><span class="transport-option__tag">Maior risco</span></div>
       <p>Evitar conexão curta entre companhias ou aeroportos diferentes. Se não houver alternativa, avaliar pernoite e margem suficiente para imprevistos.</p>
     </article>
@@ -2138,23 +2138,23 @@ Esta seção reúne os voos internacionais, os deslocamentos entre cidades-base,
 
 <div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h5>Cairo → Aswan</h5><span class="transport-card__subtitle">Deslocamento para o Alto Egito</span></div></div>
-  <div class="transport-options" role="list" aria-label="Alternativas de transporte entre Cairo e Aswan">
-    <article class="transport-option transport-option--preferred" role="listitem">
+  <div class="transport-options" aria-label="Alternativas de transporte entre Cairo e Aswan">
+    <article class="transport-option transport-option--preferred">
       <div class="transport-option__top"><strong>Voo doméstico direto</strong><span class="transport-option__tag">Preferencial</span></div>
       <div class="transport-option__duration">1h20–1h30 de voo</div>
       <p>Comparar horários, bagagem, aeroportos e tempo porta a porta, incluindo traslados e procedimentos.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Trem noturno / sleeper</strong></div>
       <div class="transport-option__duration">9,5–10,5 h</div>
       <p>Pode poupar uma noite de hotel; considerar cabine, conforto, estação e política de venda.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Trem diurno</strong></div>
       <div class="transport-option__duration">9–11 h</div>
       <p>Alternativa para quem prefere viajar durante o dia; conferir serviço e classe.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Ônibus</strong></div>
       <div class="transport-option__duration">Em geral 9–10 h ou mais</div>
       <p>Pode ser econômico, mas tende a ser menos confortável e sujeito a variações.</p>
@@ -2169,23 +2169,23 @@ Esta seção reúne os voos internacionais, os deslocamentos entre cidades-base,
 
 <div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚆</span><div><h5>Aswan → Luxor</h5><span class="transport-card__subtitle">Deslocamento entre bases do Alto Egito</span></div><span class="transport-card__status transport-card__status--review">Em avaliação</span></div>
-  <div class="transport-options" role="list" aria-label="Alternativas de transporte entre Aswan e Luxor">
-    <article class="transport-option transport-option--preferred" role="listitem">
+  <div class="transport-options" aria-label="Alternativas de transporte entre Aswan e Luxor">
+    <article class="transport-option transport-option--preferred">
       <div class="transport-option__top"><strong>Trem diurno</strong><span class="transport-option__tag">Preferencial</span></div>
       <div class="transport-option__duration">3–4 h</div>
       <p>Boa opção independente; verificar horário, classe, estação e política de venda.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Transfer privado</strong></div>
       <div class="transport-option__duration">3–4 h de estrada, sem paradas longas</div>
       <p>Flexível; pode incluir Edfu e Kom Ombo se contratados previamente.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Cruzeiro pelo Nilo</strong></div>
       <div class="transport-option__duration">Normalmente 3–4 noites</div>
       <p>Experiência de viagem, não apenas transporte; confirmar embarque, itinerário, noites, refeições, excursões e taxas.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Voo</strong></div>
       <div class="transport-option__duration">Disponibilidade limitada e variável</div>
       <p>Considerar apenas se houver voo direto conveniente; comparar tempo total porta a porta.</p>
@@ -2197,18 +2197,18 @@ Esta seção reúne os voos internacionais, os deslocamentos entre cidades-base,
 
 <div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h5>Luxor → Cairo</h5><span class="transport-card__subtitle">Retorno e conexão internacional</span></div></div>
-  <div class="transport-options" role="list" aria-label="Alternativas de transporte entre Luxor e Cairo">
-    <article class="transport-option transport-option--preferred" role="listitem">
+  <div class="transport-options" aria-label="Alternativas de transporte entre Luxor e Cairo">
+    <article class="transport-option transport-option--preferred">
       <div class="transport-option__top"><strong>Voo doméstico direto</strong><span class="transport-option__tag">Preferencial</span></div>
       <div class="transport-option__duration">1–1 h 45 min de voo</div>
       <p>Preferencial para retornar ao Cairo e preservar a margem antes do voo internacional; considerar também traslados e procedimentos.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Trem noturno / sleeper</strong></div>
       <div class="transport-option__duration">12–13 h</div>
       <p>Alternativa longa; considerar conforto e chegada após uma noite de viagem.</p>
     </article>
-    <article class="transport-option" role="listitem">
+    <article class="transport-option">
       <div class="transport-option__top"><strong>Trem diurno ou ônibus</strong></div>
       <div class="transport-option__duration">Muitas horas</div>
       <p>Considerar apenas se preço ou experiência justificar o tempo adicional.</p>
@@ -2346,29 +2346,29 @@ Reconfirmar regras com autoridades e companhia aérea antes da viagem.
 
 **Aviso de viagem — verificação em 16/12/2026:** o Smartraveller (Austrália) mantém recomendação de exercer alto grau de cautela no Egito como um todo, com níveis mais elevados em áreas específicas, e alerta que tensões regionais podem afetar a aviação. O FCDO britânico mantém restrições para áreas que não integram este roteiro, incluindo o norte do Sinai e zonas de fronteira/deserto; Cairo, Gizé, Luxor, Aswan e Abu Simbel aparecem entre as exceções indicadas para o deserto ocidental. Isso não equivale a uma garantia de segurança: consultar novamente os avisos oficiais e as condições regionais antes da partida e durante a viagem, sobretudo diante de alterações no espaço aéreo ou na operação dos voos. Evitar manifestações, aglomerações políticas e qualquer deslocamento para áreas sob alerta. [Smartraveller — Egito, atualizado em 05/12/2026](https://www.smartraveller.gov.au/destinations/africa/egypt) · [FCDO — aviso geral, atualizado em 04/12/2026](https://www.gov.uk/foreign-travel-advice/egypt) · [FCDO — riscos regionais](https://www.gov.uk/foreign-travel-advice/egypt/regional-risks).
 
-<div class="practical-grid" role="list" aria-label="Orientações culturais e de segurança no Egito">
-  <article class="practical-card" role="listitem">
+<div class="practical-grid" aria-label="Orientações culturais e de segurança no Egito">
+  <article class="practical-card">
     <div class="practical-card__header">
       <div class="practical-card__icon" aria-hidden="true">🕌</div>
       <h5>Vestimenta e locais religiosos</h5>
     </div>
     <p>Em mesquitas e bairros tradicionais, usar roupas discretas que cubram ombros e joelhos. Mulheres devem levar lenço para cobrir os cabelos quando exigido. Retirar os calçados quando indicado.</p>
   </article>
-  <article class="practical-card" role="listitem">
+  <article class="practical-card">
     <div class="practical-card__header">
       <div class="practical-card__icon" aria-hidden="true">🌙</div>
       <h5>Costumes e horários</h5>
     </div>
     <p>Manter discrição em demonstrações públicas de afeto e respeitar horários de oração. Durante o Ramadã, confirmar funcionamento de atrações, restaurantes, mercados e transportes, especialmente no iftar e no Eid al-Fitr.</p>
   </article>
-  <article class="practical-card" role="listitem">
+  <article class="practical-card">
     <div class="practical-card__header">
       <div class="practical-card__icon" aria-hidden="true">🤝</div>
       <h5>Negociação e gorjetas</h5>
     </div>
     <p>Combinar preços antes de aceitar transporte, passeio, fotografia ou ajuda; negociar com calma em bazares. Gorjetas (baksheesh) são comuns: ter notas pequenas, sem obrigação de pagar por abordagens não solicitadas.</p>
   </article>
-  <article class="practical-card" role="listitem">
+  <article class="practical-card">
     <div class="practical-card__header">
       <div class="practical-card__icon" aria-hidden="true">📷</div>
       <h5>Fotografia e restrições</h5>
@@ -2395,24 +2395,24 @@ Reconfirmar regras com autoridades e companhia aérea antes da viagem.
 
 #### Contatos úteis e emergência
 
-<div class="emergency-contacts" role="list" aria-label="Contatos de emergência no Egito">
-  <article class="emergency-contact" role="listitem">
+<div class="emergency-contacts" aria-label="Contatos de emergência no Egito">
+  <article class="emergency-contact">
     <span class="emergency-contact__icon" aria-hidden="true">🚔</span>
     <div><h5>Polícia</h5><strong>122</strong><p>Emergência policial local</p></div>
   </article>
-  <article class="emergency-contact" role="listitem">
+  <article class="emergency-contact">
     <span class="emergency-contact__icon" aria-hidden="true">🚑</span>
     <div><h5>Ambulância</h5><strong>123</strong><p>Emergência médica</p></div>
   </article>
-  <article class="emergency-contact" role="listitem">
+  <article class="emergency-contact">
     <span class="emergency-contact__icon" aria-hidden="true">🛡️</span>
     <div><h5>Polícia turística</h5><strong>126</strong><p>Ocorrências e apoio a visitantes</p></div>
   </article>
-  <article class="emergency-contact" role="listitem">
+  <article class="emergency-contact">
     <span class="emergency-contact__icon" aria-hidden="true">ℹ️</span>
     <div><h5>Ministério do Turismo e Antiguidades</h5><strong>19654</strong><p>Reclamações sobre serviços e locais turísticos</p></div>
   </article>
-  <article class="emergency-contact emergency-contact--embassy" role="listitem">
+  <article class="emergency-contact emergency-contact--embassy">
     <span class="emergency-contact__icon" aria-hidden="true">🇧🇷</span>
     <div><h5>Embaixada do Brasil no Cairo</h5><strong><a href="https://ec-cairo.itamaraty.gov.br/" target="_blank" rel="noopener noreferrer">Portal consular oficial</a></strong><p>Agendamento e orientações; confirmar contato de plantão antes da viagem</p></div>
   </article>
