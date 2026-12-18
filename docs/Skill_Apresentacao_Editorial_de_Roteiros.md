@@ -1151,3 +1151,11 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - Contexto explicativo deve permanecer no conteúdo do componente de domínio ou em componente informativo adequado.
 - Rótulos semânticos podem compor nome acessível e tooltip, sem acrescentar texto visual.
 - Indicator mantém o contrato de informação estruturada com rótulo, valor, nota e ícone contextual.
+
+### Alert e InfoSection — aplicação editorial
+
+- Alert apresenta condições, riscos e restrições fornecidos pelo domínio; severidade e decisão não são inferidas pelo componente visual.
+- Alertas decisórios permanecem visíveis fora de disclosures e não dependem apenas de cor.
+- InfoSection apresenta subseções com título e conteúdo; título semântico segue a hierarquia do card chamador. Usar `p` quando não houver nível de heading apropriado.
+- Não usar InfoSection para substituir descrição principal, indicadores compactos ou Alert.
+
