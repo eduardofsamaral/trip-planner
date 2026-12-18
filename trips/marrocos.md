@@ -1181,7 +1181,7 @@ Bate-volta cultural prioritário desde Fez, combinando a cidade imperial de Mekn
 - **Merzouga / Erg Chebbi:** exige pernoite no deserto e faz parte do circuito itinerante; não é bate-volta desde Fez ou Marrakech.
 - **Rabat e Casablanca:** ambas têm hospedagem própria no roteiro; não as reclassificar como excursões a partir uma da outra.
 
-- **Dias 13–15 — Rabat e Casablanca:** preservar as noites próprias e os deslocamentos ferroviários; não adicionar outras excursões sem sacrificar a visita às cidades-base.
+- **Dias 13–16 — Rabat e Casablanca:** preservar os dias próprios para o centro histórico, Chellah e Mesquita Hassan II, com deslocamento ferroviário entre as bases.
 
 
 
@@ -1402,7 +1402,7 @@ A circulação pela kasbah não tem tarifa geral identificada; o Museu Nacional 
 Ruas estreitas e pavimento irregular; acessibilidade integral não confirmada. O museu fecha às terças, conforme a referência consultada.
 {% endcapture %}
 {% capture mar_exp_6_fit %}
-Durante as duas noites de hospedagem em Rabat, agrupada com Torre Hassan e Mausoléu de Mohammed V.
+Durante as três noites de hospedagem em Rabat; agrupar com Torre Hassan e Mausoléu de Mohammed V, mantendo Chellah em dia próprio.
 {% endcapture %}
 {% capture mar_exp_6_hours %}
 Funcionamento publicado: 09h–20h. Reconfirmar antes da visita.
@@ -1500,7 +1500,7 @@ O site oficial publica ingresso padrão de 70 MAD para adulto acima de 25 anos e
 Área ampla, com trechos irregulares e exposição ao sol. Levar água e calçado confortável. Acessibilidade é parcial e algumas áreas podem permanecer inacessíveis devido à preservação.
 {% endcapture %}
 {% capture chellah_fit %}
-Dedicar um bloco próprio durante as duas noites em Rabat. Combinar com outros monumentos apenas se houver tempo suficiente e transporte porta a porta.
+Dedicar um dia próprio durante as três noites em Rabat. Combinar com outros monumentos apenas se houver tempo suficiente e transporte porta a porta.
 {% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
@@ -1612,7 +1612,7 @@ As visitas guiadas ocorrem em horários fixos; a Fundação publica sessões mat
 Usar roupa que cubra ombros, peito e joelhos; seguir as instruções da equipe e retirar os sapatos quando solicitado. Acessibilidade do percurso completo não foi confirmada.
 {% endcapture %}
 {% capture mar_exp_7_fit %}
-Visita no Dia 15, durante a única noite em Casablanca, condicionada ao horário da visita guiada.
+Visita no Dia 16, durante a segunda noite em Casablanca, sem conflito com a transferência desde Rabat ou com o voo do dia seguinte.
 {% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
@@ -1663,7 +1663,7 @@ A observação das fachadas e espaços públicos é externa e não exige ingress
 O percurso ocorre em ruas urbanas com tráfego e travessias. Evitar fotografar pessoas sem consentimento e considerar o calor e a distância entre os setores. Confirmar quais edifícios permitem entrada interna.
 {% endcapture %}
 {% capture artdeco_fit %}
-Usar como bloco urbano na única noite de Casablanca, condicionado ao horário de chegada de Rabat e à sessão da Mesquita Hassan II. Priorizar a Mesquita se houver conflito de tempo.
+Usar como bloco urbano no Dia 15, após a chegada desde Rabat. O Dia 16 fica reservado à Mesquita Hassan II, com tempo próprio para a visita guiada.
 {% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
@@ -1707,7 +1707,7 @@ Peixes e frutos do mar, r’fissa, tajines e pastelaria marroquina são referên
   access="Pesquisar área com acesso prático à estação/transfer do aeroporto e à Mesquita Hassan II. Não escolher apenas pela proximidade em linha reta: comparar tempo porta a porta e trânsito."
   tradeoff="A proximidade da estação e da mesquita pode apontar para setores diferentes. Definir prioridade conforme o horário do voo de retorno e a sessão de visita guiada; confirmar o tempo até CMN."
   convenience="Verificar restaurantes, comércio, farmácias e ligação à rede de tramway/busway no endereço exato."
-  details="Uma noite é a referência atual. Considerar duas somente se o horário do voo ou a operação do transporte exigir margem adicional. Nenhuma propriedade está selecionada ou reservada."
+  details="Duas noites são a referência atual: uma para a chegada desde Rabat e passeio urbano leve, outra para a Mesquita Hassan II e a cidade antes do voo. Nenhuma propriedade está selecionada ou reservada."
 %}
 
 #### Transporte local
