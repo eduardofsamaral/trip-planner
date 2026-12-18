@@ -1325,7 +1325,7 @@ Agrupar com a caminhada pela medina e com as madraças. A parada deve ser breve 
   detail5_content=chouara_fit
 %}
 
-Pastilla, bissara, harira, cuscuz e doces de amêndoa são referências para procurar na medina. Não há restaurante adicional aprovado nesta pesquisa; confirmar ingredientes, preço, horário e meios de pagamento diretamente com cada estabelecimento. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
+<div class="trip-summary-callout"><strong>O que procurar na medina</strong><span>Pastilla, bissara, harira, cuscuz e doces de amêndoa são referências gastronômicas para Fez. Não há restaurante adicional aprovado nesta pesquisa; confirmar ingredientes, preço, horário e meios de pagamento diretamente com cada estabelecimento. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.</span></div>
 
 #### Bairros e hospedagem
 
@@ -1529,7 +1529,7 @@ Dedicar um dia próprio durante as três noites em Rabat. Combinar com outros mo
   detail5_content=chellah_fit
 %}
 
-Tajine de peixe e saladas marroquinas são opções para procurar. R’fissa aparece em referências da culinária nacional e é frequentemente associada a Casablanca; não foi confirmada como especialidade exclusiva de Rabat. Confirmar menu, ingredientes e preço no estabelecimento. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
+<div class="trip-summary-callout"><strong>Referências gastronômicas em Rabat</strong><span>Tajine de peixe e saladas marroquinas são opções para procurar. R’fissa aparece em referências da culinária nacional e é frequentemente associada a Casablanca; não foi confirmada como especialidade exclusiva de Rabat. Confirmar menu, ingredientes e preço no estabelecimento. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.</span></div>
 
 #### Bairros e hospedagem
 
@@ -1685,7 +1685,7 @@ Usar como bloco urbano no Dia 16, após a chegada desde Rabat. O Dia 17 fica res
   detail5_content=artdeco_fit
 %}
 
-Peixes e frutos do mar, r’fissa, tajines e pastelaria marroquina são referências para explorar em Casablanca. A oferta real depende do menu de cada estabelecimento; confirmar ingredientes, alergênicos e preço antes de pedir. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
+<div class="trip-summary-callout"><strong>Referências gastronômicas em Casablanca</strong><span>Peixes e frutos do mar, r’fissa, tajines e pastelaria marroquina são referências para explorar. A oferta real depende do menu de cada estabelecimento; confirmar ingredientes, alergênicos e preço antes de pedir. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.</span></div>
 
 #### Bairros e hospedagem
 
@@ -2207,7 +2207,7 @@ As referências de passagens (KAYAK/Trip.com), excursão, ingressos e câmbio fo
 
 ### Histórico de alterações
 
-**18/12/2026 — auditoria semântica e migração editorial (em revisão):** removidas as subseções vazias de gastronomia em Fez, Rabat e Casablanca; mantidas as fichas existentes de pratos e do Restaurant Argana enquanto a decisão transversal/por cidade é avaliada na issue #296. Reconciliada a duração com a linha do tempo: 18 dias no calendário-base, com dias 19–20 como contingências opcionais; 16 noites no destino permanecem inalteradas. A estrutura de transporte local já existente foi preservada.
+**18/12/2026 — auditoria semântica e migração editorial (em revisão):** transformadas em callouts as referências gastronômicas locais de Fez, Rabat e Casablanca, sem antecipar a decisão sobre a organização transversal ou por cidade (issue #296). Mantidas as fichas existentes de pratos e do Restaurant Argana. Reconciliada a duração com a linha do tempo: 18 dias no calendário-base, com dias 19–20 como contingências opcionais; 16 noites no destino permanecem inalteradas. A estrutura de transporte local já existente foi preservada.
 
 **18/12/2026 — aprovação do circuito principal:** aprovada a travessia Atlas–Saara de 5 dias/4 noites, incluindo pernoite em Midelt, como parte do roteiro principal de Marrocos. A viagem fica com 16 noites no destino (3 Marrakech + 4 circuito + 4 Fez + 3 Rabat + 2 Casablanca), cerca de 19–21 dias porta a porta. A decisão define o itinerário, não uma reserva: operador compartilhado, distribuição exata das quatro hospedagens, inclusões e preço ainda precisam ser confirmados. Orçamento anterior suspenso até cotação.
 
