@@ -141,6 +141,12 @@ As seções acima são um repertório editorial, não uma lista de campos obriga
 - A galeria é um slot opcional de conteúdo estruturado; quando ausente, o componente apresenta a fotografia simples, se fornecida.
 - O componente deve continuar compatível com a classe `experience-card` e com o CSS aprovado; refatorar estrutura não é autorização para redesenhar o card.
 
+**Variante de ênfase das subseções**
+- “Como encaixar no roteiro” (ou título equivalente de integração) usa `InfoSection variant="highlight"` porque apresenta uma orientação contextual para combinar a atração com outras visitas, avaliar proximidade, duração e esforço.
+- “O que observar”, “Percurso e experiências”, “Acesso, ingressos e custo”, “Conforto e cuidados” e “Horário de funcionamento” permanecem em `variant="default"` como conteúdo descritivo ou operacional.
+- Riscos, restrições e condições que alterem a decisão devem usar Alert quando aplicável, nunca `highlight` como substituto de severidade.
+- A variante é definida pelo `ExperienceCard` a partir do título semântico da subseção; não codificar classes visuais no Markdown do roteiro.
+
 **Estrutura e ordem do card:**
 
 1. `article.experience-card.experience-card--feature`: contêiner da atração.
@@ -352,7 +358,7 @@ Usar `trip/indicator.html` em todos os indicadores de atração. Texto à esquer
 ### Ícones das subseções — contrato visual
 Cada subseção de atração recebe um ícone específico, sem repetição dentro da mesma ficha: observar (olho), percurso/experiência (pegadas), acesso/ingressos (bilhete), conforto/cuidados (escudo), integração ao roteiro (rota), funcionamento (relógio), agenda/horário (calendário) e contexto complementar (informação). Ícones são decorativos, com `alt=""` e `aria-hidden="true"`; o título textual permanece obrigatório.
 
-- **2.6 — 17/12/2026:** alinha os detalhamentos de atrações ao contrato compartilhado de `InfoSection`, preservando o nível semântico contextual e a composição específica de `HighlightCard`.
+- **2.6 — 17/12/2026:** alinha os detalhamentos de atrações ao contrato compartilhado de `InfoSection`, preservando o nível semântico contextual e a composição específica de `HighlightCard`.\n- **2.7 — 18/12/2026:** define `highlight` para a subseção de integração ao roteiro; demais detalhes descritivos/operacionais permanecem `default`, e riscos usam Alert.
 
 
 ## Componente visual de indicadores — atualização 18/12/2026
