@@ -1325,6 +1325,8 @@ Agrupar com a caminhada pela medina e com as madraças. A parada deve ser breve 
   detail5_content=chouara_fit
 %}
 
+#### Gastronomia local
+
 <div class="trip-summary-callout"><strong>O que procurar na medina</strong><span>Pastilla, bissara, harira, cuscuz e doces de amêndoa são referências gastronômicas para Fez. Não há restaurante adicional aprovado nesta pesquisa; confirmar ingredientes, preço, horário e meios de pagamento diretamente com cada estabelecimento. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.</span></div>
 
 #### Bairros e hospedagem
@@ -1529,6 +1531,8 @@ Dedicar um dia próprio durante as três noites em Rabat. Combinar com outros mo
   detail5_content=chellah_fit
 %}
 
+#### Gastronomia local
+
 <div class="trip-summary-callout"><strong>Referências gastronômicas em Rabat</strong><span>Tajine de peixe e saladas marroquinas são opções para procurar. R’fissa aparece em referências da culinária nacional e é frequentemente associada a Casablanca; não foi confirmada como especialidade exclusiva de Rabat. Confirmar menu, ingredientes e preço no estabelecimento. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.</span></div>
 
 #### Bairros e hospedagem
@@ -1684,6 +1688,8 @@ Usar como bloco urbano no Dia 16, após a chegada desde Rabat. O Dia 17 fica res
   detail5_title="Como encaixar no roteiro"
   detail5_content=artdeco_fit
 %}
+
+#### Gastronomia local
 
 <div class="trip-summary-callout"><strong>Referências gastronômicas em Casablanca</strong><span>Peixes e frutos do mar, r’fissa, tajines e pastelaria marroquina são referências para explorar. A oferta real depende do menu de cada estabelecimento; confirmar ingredientes, alergênicos e preço antes de pedir. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.</span></div>
 
