@@ -46,7 +46,7 @@
             {% assign visit_detail_title = include[title_key] %}
             {% capture visit_section_content %}{{ include[content_key] | markdownify }}{% endcapture %}
             {% capture visit_detail_icon %}{% include trip/section-icon.html domain="visit" title=visit_detail_title %}{% endcapture %}
-            {% include trip/info-section.html modifier="visit-card__detail" title=visit_detail_title title_tag="p" icon=visit_detail_icon content=visit_section_content %}
+            {% include trip/info-section.html modifier="visit-card__detail" title=visit_detail_title title_tag="p" icon_src=visit_detail_icon content_html=visit_section_content %}
           {% endif %}
         {% endfor %}
       </div>
