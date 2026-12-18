@@ -25,7 +25,7 @@ A classificação abaixo considera a implementação e o catálogo atuais. “Ca
 
 | Elemento | Natureza | Implementação/referência atual | Dependências e limites | Avaliação |
 |---|---|---|---|---|
-| Indicator | Componente visual | `_includes/trip/indicator.html` | Liquid; classes `.atlas-indicator*`; tokens DS; ícone opcional via URL; sem lógica de viagem | **Candidato prioritário**. Contrato compacto e dados simples. Rever nomenclatura de classes e dependência de Liquid antes de distribuir. |
+| Indicator | Componente visual | `_includes/components/indicator.html` | Liquid; classes `.atlas-indicator*`; tokens DS; ícone opcional via URL; sem lógica de viagem | **Implementado na biblioteca interna**. Contrato exclusivo para informação estruturada; sem variante Chip. |
 | Chip | Componente visual | Classes e usos registrados no Catálogo | CSS global e tokens DS; conteúdo textual curto; não substitui Indicator nem estados de domínio | **Candidato**. Definir limites de conteúdo, variantes e semântica antes de extrair. |
 | Alert / caution | Componente visual com conteúdo de estado | Classes de alerta/caution nos includes de domínio | Tokens de estado; severidade e texto fornecidos pelo domínio; alertas decisórios devem permanecer visíveis | **Candidato condicionado**. Separar apresentação da decisão de severidade e nunca esconder informação essencial. |
 | InfoSection | Componente visual de composição | `_includes/trip/info-section.html` | Liquid; slots de conteúdo HTML; ícone local; opções de tag e layout | **Candidato condicionado**. API atual permite classes arbitrárias e tag configurável; precisa de contrato mais restrito e semântica explícita. |
