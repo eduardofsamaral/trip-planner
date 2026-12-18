@@ -34,7 +34,7 @@ permalink: /metodo/matriz-migracao-roteiros/
 | 07 | México — Yucatán | Documento inicial, cidades-base candidatas | Inicial | 4 | Desenvolver conteúdo primeiro; preservar o caráter de pesquisa inicial | Aguardando |
 | 08 | Canadá | Documento maduro, quatro bases e Niagara como bate-volta | Maduro | 3 | Migrar após piloto; validar indicadores, transporte ferroviário e bate-volta | Aguardando |
 | 09 | Rússia — São Petersburgo e Moscou | Documento deliberadamente condicionado à viabilidade futura | Condicionado | 4 | Não desenvolver logística agora; preservar destinos e condição de reavaliação | Aguardando |
-| 10 | Marrocos | Piloto migrado estruturalmente; em revisão editorial completa para adequar galeria, mapa, agrupamentos e densidade de informação | Piloto | 1 | Concluir revisão e validar conteúdo, publicação, desktop e mobile antes de aprovar o piloto | Em revisão editorial — PR aberta |
+| 10 | Marrocos | Piloto estruturalmente migrado, mas ainda não aprovado; precisa de inventário semântico e mapa conteúdo → apresentação para corrigir densidade textual, hierarquia e uso dos componentes | Piloto | 1 | Reauditar o conteúdo por agrupamento e função; definir tratamento visual antes de refatorar; validar publicação, desktop e mobile | Revisão editorial reaberta |
 | 11 | Turquia | Documento parcial, com rota ampla e transporte ainda a consolidar | Maduro | 3 | Migrar depois do piloto e da revisão da sequência logística | Aguardando |
 | 12 | Coreia do Sul | Documento extenso, várias bases e sazonalidade de primavera | Complexo | 2 | Migrar após o piloto; preservar Jeju, Busan, Gyeongju, Daegu e Seul conforme estado atual | Aguardando |
 | 13 | França — Normandia e Monte Saint-Michel | Documento inicial, agrupamento e logística a desenvolver | Inicial | 4 | Desenvolver conteúdo primeiro; aplicar estrutura proporcional | Aguardando |
@@ -64,7 +64,9 @@ permalink: /metodo/matriz-migracao-roteiros/
 
 ## Critérios de conclusão por roteiro
 
-- [ ] Inventário de conteúdo e decisões registrado.
+- [ ] Inventário semântico registra cada unidade relevante, sua função para o viajante, estado, localização e destino editorial.
+- [ ] Mapa conteúdo → apresentação define e justifica narrativa, lista, tabela, timeline, indicador, card, Alert, disclosure ou conteúdo interno para cada unidade.
+- [ ] Densidade textual, escaneabilidade e variedade funcional revisadas; não há prosa excessiva para conteúdo comparável nem fragmentação artificial em cards.
 - [ ] Estrutura reorganizada segundo o [Contrato Editorial](./Contrato_Editorial_Roteiros.md).
 - [ ] Conteúdo, fontes, valores, imagens e ressalvas preservados.
 - [ ] Atrações, bate-voltas, gastronomia, hospedagem e transportes seguem as Skills específicas.
@@ -78,3 +80,4 @@ permalink: /metodo/matriz-migracao-roteiros/
 
 - **18/12/2026:** inventário inicial dos 16 documentos e definição do Marrocos como piloto. O Egito permanece como referência e não será reescrito nesta etapa.
 - **18/12/2026:** primeira migração do Marrocos integrada; auditoria posterior identificou lacunas de galeria, mapa integrado, redundâncias e exposição de matrizes internas. A conclusão do piloto foi reaberta para revisão editorial em PR independente.
+- **18/12/2026:** revisão do método após constatação de que a migração preservava conteúdo, mas não exigia classificação semântica nem decisão de apresentação por unidade. Marrocos permanece piloto não aprovado até concluir inventário semântico, mapa conteúdo → apresentação e auditoria de densidade visual.
