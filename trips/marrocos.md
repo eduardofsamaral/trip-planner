@@ -239,9 +239,11 @@ A seleção deve priorizar localização prática e segura, conforto funcional e
 
 ## Roteiro por agrupamento de visita
 
-### Atrações e experiências por cidade/região
+O percurso turístico está organizado em painéis de primeiro nível: quatro cidades-base e um circuito itinerante. Cada painel compartilha o cabeçalho e a navegação, mas apresenta apenas o conteúdo pertinente à sua natureza. A prioridade das fichas é editorial e não equivale a reserva. Campos operacionais não presentes nas fontes atuais ficam identificados como pendentes.
 
-O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atrações destacadas. A prioridade é editorial e não equivale a reserva. Campos operacionais não presentes nas fontes atuais ficam identificados como pendentes; a fotografia não comprova horários, tarifas, acessibilidade ou condições de{% include trip/visit-group-navigation.html items="marrakech:Marrakech|atlas-sahara:Atlas–Saara|fes:Fez|rabat:Rabat|casablanca:Casablanca" %}
+<div class="trip-city-navigation tabs" data-tabs="visit-groups" markdown="1">
+
+{% include trip/visit-group-navigation.html items="marrakech:Marrakech|atlas-sahara:Atlas–Saara|fes:Fez|rabat:Rabat|casablanca:Casablanca" %}
 
 <section class="trip-city-section tabs__panel" id="visit-groups-panel-marrakech" data-tab-panel="marrakech" aria-labelledby="visit-groups-tab-marrakech" markdown="1">
 
@@ -318,8 +320,6 @@ Funcionamento publicado: 09h–17h. Reconfirmar antes da visita.
 
 #### Gastronomia e restaurantes
 
-#### Gastronomia e restaurantes
-
 ##### Restaurant Argana — Marrakech
 
 {% capture argana_caption %}
@@ -356,8 +356,6 @@ Foto: Manuel Heinemann, 13/03/2010, Wikimedia Commons, CC BY-SA 3.0 (também pub
   detail6_title="Fontes e canais"
   detail6_content="Menu oficial e informações do restaurante, consultados em 13/12/2026: <a href='https://www.restaurantargana.com/menu.html'>menu</a> · <a href='https://www.restaurantargana.com/'>site oficial</a>."
 %}
-
-
 
 </section>
 
@@ -764,6 +762,8 @@ Visita no Dia 15, durante a única noite em Casablanca, condicionada ao horário
 
 </section>
 
+</div>
+
 ### Créditos e licenças das atrações
 
 - **Palácio Bahia, Marrakech:** Adam Harangozó, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bahia_Palace_001.jpg), CC BY-SA 4.0.
@@ -775,27 +775,6 @@ Visita no Dia 15, durante a única noite em Casablanca, condicionada ao horário
 - **Mesquita Hassan II, Casablanca:** Ayman.mesa25, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg), CC BY-SA 4.0.
 
 As imagens não foram alteradas. CC BY requer atribuição; CC BY-SA também exige licença compatível para adaptações. Conferir a página de origem antes de reutilizar fora deste documento.
-
-cumento.
-
-### Bate-voltas e excursões por cidade-base
-
-#### Fez — Meknes e Volubilis
-
-Os tempos abaixo são estimativas por sentido desde a hospedagem, incluindo acesso à estação, trecho ferroviário/rodoviário e transferência final. Horários e conexões devem ser reconfirmados na ONCF e com o transporte local.
-
-| Cidade-base | Destino / bate-volta | Foco | Tempo estimado por sentido | Avaliação |
-|---|---|---|---|---|
-| **Fez** | Meknes + sítio arqueológico de Volubilis | Cidade imperial, Bab Mansour, medina de Meknes e patrimônio romano/mosaicos de Volubilis | Fez–Meknes de trem: cerca de 35–45 min entre estações; com acesso urbano e transferência Meknes–Volubilis, estimar **1h30–2h porta a porta** até Volubilis | **Recomendado — dia inteiro, mas longo.** É o bate-volta cultural prioritário do roteiro. A combinação trem + táxi/transfer é viável; motorista privado simplifica a ligação rural e a espera em Volubilis. Confirmar preço fechado e retorno. |
-
-- **Essaouira desde Marrakech:** a estrada consome aproximadamente 2h30–3h por sentido; seria um dia muito longo e pouco tempo útil na cidade. Mantê-la como extensão com 2 noites, não como excursão de ida e volta.
-- **Chefchaouen desde Fez:** deslocamento rodoviário longo, em geral cerca de 4h por sentido; não é bate-volta confortável. Se for prioridade, planejar pernoite(s) e recalcular a rota.
-- **Ouarzazate / Aït Ben Haddou:** já integram o circuito de travessia do Atlas e Saara; não acrescentar uma ida e volta desde Marrakech.
-- **Merzouga / Erg Chebbi:** exige pernoite no deserto e faz parte do circuito itinerante; não é bate-volta desde Fez ou Marrakech.
-- **Rabat e Casablanca:** ambas têm hospedagem própria no roteiro; não as reclassificar como excursões a partir uma da outra.
-
-- **Dia 11 — Fez → Meknes → Volubilis → Fez:** manter como o bate-volta previsto no roteiro. Se a ligação rural não puder ser confirmada com segurança, priorizar Meknes e deixar Volubilis para excursão com motorista.
-- **Dias 13–15 — Rabat e Casablanca:** preservar as noites próprias e os deslocamentos ferroviários; não adicionar outras excursões sem sacrificar a visita às cidades-base.
 
 ### Gastronomia marroquina — referências transversais
 
@@ -875,43 +854,7 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 | Tajine | Fotografia de preparação/prato em recipiente tradicional; não identifica restaurante | Manter como imagem do prato |
 | Chá de hortelã | Fotografia da bebida; não identifica café ou restaurante | Manter como imagem da bebida |
 
-**Auditoria atualizada:** abaixo estão separados os estabelecimentos com menu comprovado. As fotografias incorporadas são de estabelecimentos identificados e têm licença aberta; quando a imagem oficial não possui licença de reutilização clara, o documento oferece o link para a página original, sem copiar a imagem.
-
-
-{% capture argana_caption %}
-Foto: Manuel Heinemann, 13/03/2010, Wikimedia Commons, CC BY-SA 3.0 (também publicada sob GFDL 1.2+) — <a href='https://commons.wikimedia.org/wiki/File:Marrakech_Restaurant_Argana.jpg' target='_blank' rel='noopener noreferrer'>origem e licença</a>. Imagem de arquivo; não garante que a fachada permaneça igual.
-{% endcapture %}
-{% include trip/restaurant-card.html
-  heading_level="5"
-  title="Restaurant Argana"
-  eyebrow="Restaurante · Jemaa el-Fna, Marrakech"
-  tag="Menu oficial identificado"
-  tag_style="evidence"
-  image="https://commons.wikimedia.org/wiki/Special:FilePath/Marrakech_Restaurant_Argana.jpg?width=960"
-  image_alt="Restaurante Argana na praça Jemaa el-Fna, Marrakech"
-  image_caption_html=argana_caption
-  lead="Estabelecimento na praça Jemaa el-Fna, com menu online que identifica tajines e tanjia marrakchia."
-  fact1_icon="/assets/icons/utensils.svg"
-  fact1_label="Especialidade / menu"
-  fact1_value="Tajines e tanjia marrakchia"
-  fact2_icon="/assets/icons/map-pin.svg"
-  fact2_label="Localização"
-  fact2_value="Place Jamaa El Fna, Marrakech"
-  official_url="https://www.restaurantargana.com/"
-  menu_url="https://www.restaurantargana.com/menu.html"
-  detail1_title="Oferta e menu"
-  detail1_content="Menu oficial consultado em 13/12/2026 lista tajines de frango, kefta, cordeiro e carne bovina, além de tanjia marrakchia. A oferta deve ser reconfirmada diretamente antes da visita."
-  detail2_title="Preços"
-  detail2_content="Preços publicados no menu online: tajines de 70 a 110 MAD conforme a versão; tanjia marrakchia 150 MAD. Valores sujeitos a alteração e confirmação presencial."
-  detail3_title="Funcionamento"
-  detail3_content="Horário publicado: diariamente, 8h–23h. Reconfirmar antes da visita."
-  detail4_title="Endereço e contato"
-  detail4_content="Place Jamaa El Fna, Marrakech. Consultar os canais oficiais para contato e informações atualizadas."
-  detail5_title="Pagamento"
-  detail5_content="Meios de pagamento não identificados nas informações consultadas; confirmar diretamente com o estabelecimento."
-  detail6_title="Fontes e canais"
-  detail6_content="Menu oficial e informações do restaurante, consultados em 13/12/2026: <a href='https://www.restaurantargana.com/menu.html'>menu</a> · <a href='https://www.restaurantargana.com/'>site oficial</a>."
-%}
+**Auditoria atualizada:** o estabelecimento com menu identificado, Restaurant Argana, está no painel da cidade-base de Marrakech. Sua fotografia de arquivo tem licença aberta e não comprova que a fachada permaneça igual.
 
 ## Planejamento transversal — hospedagem e ingressos
 
