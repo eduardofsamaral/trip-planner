@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 2.9  
+**Versão:** 3.0  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -513,3 +513,13 @@ Os três metadados de preço, localização e acomodação de `StayCard` são co
 ### Unificação visual dos chips — atualização 18/12/2026
 
 Os chips de hospedagem seguem exatamente o contrato visual compartilhado usado por FoodCard: cápsula, superfície de card, borda sutil, padding 2xs/sm, tipografia xs, ícone de 16 px à esquerda e espaçamento xs. Não introduzir sobrescritas de aparência em StayCard. Preservar apenas os dados e notas específicos de preço, localização e acomodação, assim como a ordem e a composição próprias da hospedagem.
+
+### Contrato vigente de Chip — atualização 18/12/2026
+
+Os metadados compactos de preço, localização e acomodação do StayCard são compostos por components/chip.html. A apresentação visual é compartilhada com FoodCard e RestaurantCard: cápsula, superfície de card, borda sutil, padding semântico, tipografia compacta e ícone de 16 px à esquerda quando aplicável. Não criar sobrescritas locais de fundo, borda, raio, tipografia, padding ou dimensão/alinhamento do ícone.
+
+A unificação é exclusivamente visual. StayCard mantém seus três metadados, ordem, valores, notas, ressalvas e regras de comparação próprias. A categoria deve permanecer disponível no nome acessível e em tooltip complementar; o componente visual não interpreta preço, localização, acomodação nem estado de validação.
+
+Não usar components/indicator.html para esses metadados em cápsula. Indicator é reservado a informação estruturada com rótulo, valor e nota à esquerda e ícone à direita, em caixa retangular. Não duplicar a marcação do Chip no card de hospedagem.
+
+**Histórico:** **3.0 — 18/12/2026:** alinha a apresentação dos chips de hospedagem ao contrato visual compartilhado, preservando os dados e critérios próprios de StayCard.
