@@ -63,7 +63,8 @@
     </details>
   {%- endif -%}
   {%- if stay.conditions -%}
-    {% include components/alert.html class="stay-card__caution" severity=stay.caution_level title="Condições e pendências" content=stay.conditions | escape %}
+    {%- assign stay_conditions = stay.conditions | escape -%}
+    {% include components/alert.html class="stay-card__caution" severity=stay.caution_level title="Condições e pendências" content=stay_conditions %}
   {%- endif -%}
   {%- if stay.details -%}
     <details class="stay-card__details">
