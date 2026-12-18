@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.61
+**Versão:** 5.62
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -213,6 +213,51 @@ Não exibir o identificador numérico da viagem como parte do título ou da aber
 - Não repetir imagem apenas para preencher espaços.
 - A galeria deve ser gerada pelo layout a partir de dados estruturados; não inserir estruturas HTML completas de galeria no Markdown.
 - Se não houver imagens validadas, omitir a galeria ou usar fallback neutro, sem fotografia genérica enganosa.
+
+
+### 2.2.1 Capa do catálogo de viagens
+
+A capa do card do catálogo é uma imagem editorial independente da galeria de abertura. Sua função é comunicar rapidamente a identidade da viagem em um espaço horizontal pequeno; não precisa representar todos os destinos nem substituir a apresentação visual completa do roteiro.
+
+**Regra central de relevância:** a fotografia deve representar um destino, uma atração, uma paisagem ou uma experiência que esteja efetivamente incluída na rota-base vigente. A associação deve ser verificável no documento da viagem. Uma fotografia bonita do país, mas sem ligação reconhecível com o percurso, não é suficiente.
+
+**Hierarquia de seleção, em ordem obrigatória:**
+1. Atração emblemática que esteja incluída na rota-base e seja central para a viagem.
+2. Paisagem ou experiência distintiva efetivamente prevista no percurso.
+3. Cidade-base relevante, desde que a imagem mostre um elemento reconhecível e coerente com a experiência planejada.
+4. Composição que represente mais de um destino, somente quando continuar legível em tamanho reduzido e não parecer uma colagem genérica.
+5. Imagem ampla do país ou região apenas como último recurso; evitar quando não comunicar o caráter específico do roteiro.
+
+**Critérios de aprovação:**
+- Fidelidade ao roteiro tem precedência sobre beleza ou popularidade da fotografia. Não usar como capa um destino que esteja apenas em alternativa, extensão não aprovada ou possibilidade futura.
+- A imagem deve ter identidade visual reconhecível, assunto principal claro e boa leitura no recorte horizontal do card.
+- Preferir fotografia nítida, resolução suficiente para telas de alta densidade e composição que tolere recortes responsivos sem eliminar o elemento que torna a imagem relevante.
+- Evitar panoramas urbanos genéricos, imagens turísticas clichês sem ligação com a rota, imagens excessivamente fechadas sem contexto, baixa resolução, marca d'água, duplicatas e imagens promocionais sem licença clara.
+- Em viagens multicidades ou multinacionais, escolher o elemento que melhor sintetize o diferencial do itinerário, não necessariamente a capital, o primeiro destino ou o país mais conhecido.
+- Não escolher a capa apenas pela disponibilidade de licença: entre imagens igualmente relevantes, preferir a de melhor qualidade e atribuição mais clara. Se a licença não permitir reprodução, procurar alternativa; não flexibilizar direitos autorais.
+
+**Fontes, direitos e metadados:**
+- Priorizar páginas oficiais de destinos/atrações, acervos institucionais e repositórios com licença explícita, como Wikimedia Commons. Bancos de imagem só podem ser usados quando a licença permitir claramente a incorporação no site.
+- Registrar autor/criador, página específica do arquivo, licença exata e texto alternativo que descreva o conteúdo visível. Não usar apenas a página inicial do repositório como fonte.
+- O alt text descreve a imagem concreta, sem repetir palavras-chave, prometer experiências ou inferir fatos que a fotografia não comprova. A legenda/atribuição pode acrescentar contexto, mas não substitui o alt.
+- Confirmar que a página de origem e a licença correspondem exatamente ao arquivo incorporado. Licenças ambíguas, múltiplas ou condicionais exigem conferência antes da publicação; não registrar uma licença genérica ou presumida.
+
+**Imagem provisória:**
+- É permitido usar uma capa provisória para eliminar a ausência visual do card, desde que ela já cumpra a regra central de relevância e tenha direitos, origem e atribuição verificados.
+- Identificar a condição provisória de forma visível no catálogo e manter a origem/licença junto ao crédito. Não apresentar uma imagem provisória como curadoria final.
+- Provisória significa pendente de refinamento editorial, não licença pendente, imagem não verificada ou fotografia sem relação com a viagem.
+- Se nenhuma imagem adequada e licenciável estiver disponível, manter fallback neutro; nunca preencher o espaço com fotografia enganosa.
+
+**Relação com a galeria de abertura:**
+- A capa pode ser reutilizada na galeria apenas se cumprir função editorial própria e não gerar repetição desnecessária.
+- A galeria deve ampliar o contexto, mostrando outros ambientes, destinos ou experiências relevantes; não deve ser uma sequência de cópias da mesma ideia visual.
+- A capa não substitui a galeria nem obriga a galeria a repetir o mesmo assunto.
+
+**Migração e preservação:**
+- Auditar cada capa existente contra estes critérios; não presumir que uma capa atual é válida apenas por já estar publicada.
+- Na migração, alterar somente imagem, alt text, crédito, origem, licença e metadados estritamente necessários. Preservar rota, cidades, noites, decisões, status e conteúdo do roteiro.
+- Se a rota ainda estiver em avaliação, selecionar uma imagem que represente apenas a configuração-base atual e marcar a capa como provisória quando houver incerteza relevante.
+- A prioridade de migração deve considerar primeiro roteiros sem capa, depois capas com baixa aderência ao roteiro e, por último, capas adequadas que apenas precisem de refinamento.
 
 ### 2.3 Painel de informações essenciais
 
@@ -1184,6 +1229,13 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - InfoSection apresenta subseções com título e conteúdo; título semântico segue a hierarquia do card chamador. Usar `p` quando não houver nível de heading apropriado.
 - A variante `highlight` enfatiza orientações e contexto semântico informativo; não usar como substituto de Alert nem inferir risco pela aparência.
 - Não usar InfoSection para substituir descrição principal, indicadores compactos ou Alert.
+
+### 5.62 — 18/12/2026: contrato de relevância das capas
+
+- Define a capa do catálogo como elemento independente da galeria de abertura, com função de reconhecimento rápido em formato horizontal.
+- Estabelece aderência à rota-base como critério obrigatório, hierarquia de seleção, qualidade visual, direitos, atribuição, alt text e identificação de capas provisórias.
+- Determina auditoria das capas existentes e migração em ordem: ausentes, pouco relevantes e refinamentos finais.
+- Preserva a separação entre imagem de catálogo e galeria editorial da viagem.
 
 ### 5.61 — 18/12/2026: hierarquia contextual das subseções
 
