@@ -747,6 +747,34 @@ Funcionamento publicado: 09h–17h. Reconfirmar antes da visita.
 
 #### Gastronomia e restaurantes
 
+{% include trip/food-card.html
+  heading_level="5"
+  type="dish"
+  title="Tajine"
+  eyebrow="Culinária marroquina · prato tradicional"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Tajine.JPG?width=960"
+  image_alt="Tajine marroquino servido em recipiente tradicional"
+  image_caption_html="Foto: Anvar11, Wikimedia Commons, CC BY-SA 3.0 — <a href='https://commons.wikimedia.org/wiki/File:Tajine.JPG' target='_blank' rel='noopener noreferrer'>origem e licença</a>. Consulta: 12/12/2026."
+  lead="Preparação cozida lentamente em recipiente tradicional; ingredientes e acompanhamentos variam por região e estabelecimento."
+  fact1_icon="/assets/icons/utensils.svg"
+  fact1_label="Perfil"
+  fact1_value="Prato de preparo lento"
+  fact2_icon="/assets/icons/meal-time.svg"
+  fact2_label="Quando consumir"
+  fact2_value="Almoço ou jantar"
+  fact3_icon="/assets/icons/map-pin.svg"
+  fact3_label="Relação com o destino"
+  fact3_value="Culinária marroquina"
+  detail1_title="Composição"
+  detail1_content="Tajine é o nome do recipiente de barro com tampa cônica e, por extensão, das preparações cozidas nele. Ingredientes tradicionais incluem cordeiro, frango ou peixe, vegetais, azeitonas, limão em conserva, ameixas ou damascos e especiarias, conforme a receita. O cozimento lento concentra os sucos e produz textura macia e molho aromático; não existe uma única receita."
+  detail2_title="Consumo e experiência"
+  detail2_content="É consumido no almoço ou jantar ao longo do ano; ingredientes acompanham a estação. Perguntar sobre a composição específica e os acompanhamentos, pois as receitas variam por casa e região."
+  where_title="Onde encontrar"
+  where_content="Restaurantes marroquinos e casas tradicionais são pistas de busca; Restaurant Argana, em Marrakech, é um exemplo com tajines identificados no menu oficial; consultar sua ficha no painel de Marrakech. Preço e condições de outros estabelecimentos não foram pesquisados. <a href='https://www.visitmorocco.com/en/travel-info/food-drinks'>Visit Morocco — Food & Drinks</a>."
+  caution_label="Atenção alimentar"
+  caution="Possíveis frutos secos, gergelim, laticínios ou glúten em acompanhamentos; confirmar composição e risco de contaminação cruzada diretamente com o estabelecimento."
+%}
+
 **Referências culinárias da cidade:** tanjia marrakchia (especialidade associada a Marrakech), tajine, pastilla, harira e chá de hortelã. O menu do Restaurant Argana identifica tajines e tanjia; a oferta deve ser confirmada diretamente antes da visita. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
 
 ##### Restaurant Argana — Marrakech
@@ -1023,7 +1051,7 @@ A área urbana e a praça são abertas; confirmar individualmente os horários d
 Pavimentação histórica e áreas de pedestres podem ser irregulares; acessibilidade detalhada não confirmada.
 {% endcapture %}
 {% capture mar_exp_4_fit %}
-Integrada ao bate-volta de dia inteiro desde Fez, combinada com Volubilis no Dia 11.
+Integra o bate-volta principal a Meknes no Dia 12. Volubilis permanece opcional e só deve ser acrescentada se houver interesse e transporte rural previamente confirmado.
 {% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
@@ -1054,10 +1082,10 @@ Integrada ao bate-volta de dia inteiro desde Fez, combinada com Volubilis no Dia
 Foto: High Contrast, Wikimedia Commons, CC BY 3.0 DE — <a href='https://commons.wikimedia.org/wiki/File:Archaeological_site_Volubilis_in_Morocco.jpg'>origem e licença</a>.
 {% endcapture %}
 {% capture mar_exp_5_intro %}
-Ruínas romanas previstas como bate-volta desde Fez; confirmar transporte, tempo de visita e condições de exposição ao sol.
+Ruínas romanas que podem ser acrescentadas como extensão opcional ao bate-volta principal a Meknes desde Fez; confirmar transporte, tempo de visita e condições de exposição ao sol.
 {% endcapture %}
 {% capture mar_exp_5_essential %}
-Imperdível — um dos principais sítios arqueológicos do país e bate-volta prioritário desde Fez.
+Complementar — extensão opcional de interesse arqueológico, condicionada à logística rural e ao tempo disponível no bate-volta a Meknes.
 {% endcapture %}
 {% capture mar_exp_5_observation %}
 Patrimônio arqueológico romano e sítio UNESCO.
@@ -1072,7 +1100,7 @@ Tarifa oficial para adulto estrangeiro publicada em 100 MAD. Bilhete pelo canal 
 A informação oficial não detalha o percurso; fontes operacionais indicam acessibilidade parcial. Não presumir acesso a todas as ruínas.
 {% endcapture %}
 {% capture mar_exp_5_fit %}
-Integrada ao bate-volta de dia inteiro desde Fez, combinada com Meknes no Dia 11.
+Pode ser acrescentada ao bate-volta principal a Meknes no Dia 12, somente se houver interesse, tempo e transporte rural com retorno previamente confirmado.
 {% endcapture %}
 {% capture mar_exp_5_hours %}
 Funcionamento publicado: 09h–17h. Reconfirmar antes da visita.
@@ -1080,7 +1108,7 @@ Funcionamento publicado: 09h–17h. Reconfirmar antes da visita.
 {% include trip/experience-card.html
   heading_level="5"
   title="Sítio arqueológico de Volubilis"
-  priority="must-see"
+  priority="complementary"
   image="https://commons.wikimedia.org/wiki/Special:FilePath/Archaeological_site_Volubilis_in_Morocco.jpg?width=960"
   image_alt="Ruínas romanas de Volubilis, destino do bate-volta desde Fez"
   image_caption=mar_exp_5_caption
@@ -1764,39 +1792,11 @@ As imagens não foram alteradas. CC BY requer atribuição; CC BY-SA também exi
 
 </details>
 
-### Gastronomia marroquina — referências transversais
+### Experiência cultural transversal — chá marroquino
 
-#### Pratos e bebidas
+O chá de hortelã atravessa diferentes etapas da viagem como prática de hospitalidade e convívio. A ficha permanece aqui como contexto cultural compartilhado; a oferta em um estabelecimento específico não está confirmada.
 
-As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurante será separada e só será criada quando houver prova recente do item no menu e imagem pertinente com direitos de uso identificados.
 
-{% include trip/food-card.html
-  heading_level="5"
-  type="dish"
-  title="Tajine"
-  eyebrow="Culinária marroquina · prato tradicional"
-  image="https://commons.wikimedia.org/wiki/Special:FilePath/Tajine.JPG?width=960"
-  image_alt="Tajine marroquino servido em recipiente tradicional"
-  image_caption_html="Foto: Anvar11, Wikimedia Commons, CC BY-SA 3.0 — <a href='https://commons.wikimedia.org/wiki/File:Tajine.JPG' target='_blank' rel='noopener noreferrer'>origem e licença</a>. Consulta: 12/12/2026."
-  lead="Preparação cozida lentamente em recipiente tradicional; ingredientes e acompanhamentos variam por região e estabelecimento."
-  fact1_icon="/assets/icons/utensils.svg"
-  fact1_label="Perfil"
-  fact1_value="Prato de preparo lento"
-  fact2_icon="/assets/icons/meal-time.svg"
-  fact2_label="Quando consumir"
-  fact2_value="Almoço ou jantar"
-  fact3_icon="/assets/icons/map-pin.svg"
-  fact3_label="Relação com o destino"
-  fact3_value="Culinária marroquina"
-  detail1_title="Composição"
-  detail1_content="Tajine é o nome do recipiente de barro com tampa cônica e, por extensão, das preparações cozidas nele. Ingredientes tradicionais incluem cordeiro, frango ou peixe, vegetais, azeitonas, limão em conserva, ameixas ou damascos e especiarias, conforme a receita. O cozimento lento concentra os sucos e produz textura macia e molho aromático; não existe uma única receita."
-  detail2_title="Consumo e experiência"
-  detail2_content="É consumido no almoço ou jantar ao longo do ano; ingredientes acompanham a estação. Perguntar sobre a composição específica e os acompanhamentos, pois as receitas variam por casa e região."
-  where_title="Onde encontrar"
-  where_content="Restaurantes marroquinos e casas tradicionais são pistas de busca; Restaurant Argana, em Marrakech, é um exemplo com tajines identificados no menu oficial; consultar sua ficha no painel de Marrakech. Preço e condições de outros estabelecimentos não foram pesquisados. <a href='https://www.visitmorocco.com/en/travel-info/food-drinks'>Visit Morocco — Food & Drinks</a>."
-  caution_label="Atenção alimentar"
-  caution="Possíveis frutos secos, gergelim, laticínios ou glúten em acompanhamentos; confirmar composição e risco de contaminação cruzada diretamente com o estabelecimento."
-%}
 
 {% include trip/food-card.html
   heading_level="5"
@@ -1825,11 +1825,6 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
   caution_label="Atenção alimentar"
   caution="A receita simples não costuma incluir alergênicos prioritários, mas confirmar misturas, ervas adicionais e utensílios em caso de sensibilidade."
 %}
-
-
-
-
-
 
 - **Nota prática:** perguntar sobre amendoim, frutos secos, gergelim e laticínios em doces e molhos; confirmar água engarrafada e ingredientes com o operador do Saara. Cuscuz é tradicionalmente servido em muitas casas às sextas-feiras, mas a oferta diária varia.
 <!-- PUBLIC:END -->
