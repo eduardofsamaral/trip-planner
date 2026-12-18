@@ -32,7 +32,9 @@ O HTML/CSS não deve determinar como o planejamento é escrito. Da mesma forma, 
 - Cada roteiro mantém um único documento de planejamento em Markdown.
 - Metadados editoriais necessários à publicação podem ser estruturados no front matter, desde que sejam dados específicos da viagem e não uma segunda versão do planejamento.
 - O layout Jekyll e os includes compartilhados transformam esses dados em componentes HTML.
-- O conteúdo selecionado para publicação continua sendo delimitado explicitamente pelos marcadores `PUBLIC:START` e `PUBLIC:END`, até que uma etapa futura substitua esse mecanismo por uma seleção estruturada equivalente.
+- O conteúdo selecionado para publicação continua sendo delimitado explicitamente pelos marcadores `PUBLIC:START` e `PUBLIC:END`, até que uma etapa futura substitua esse mecanismo por uma seleção estruturada equivalente. O front matter deve declarar `publication: "marked"` para ativar o filtro.
+- Usar blocos públicos separados para visão geral, agrupamentos, planejamento operacional e preparação prática. Incluir o título de seção dentro do bloco correspondente; não criar blocos aninhados.
+- Inventários editoriais, auditorias internas, matrizes de triagem e notas de implementação permanecem fora dos blocos públicos, salvo quando forem convertidos em informação útil ao viajante. Preservar esses dados na fonte Markdown, sem expô-los na página.
 - O processamento de publicação pode transformar títulos, remover identificadores técnicos e reorganizar a apresentação sem modificar o arquivo Markdown original.
 - Não manter arquivos HTML completos e independentes por viagem quando um layout e componentes compartilhados puderem produzir o mesmo resultado.
 - Não duplicar manualmente no HTML textos, valores, noites ou decisões já registrados no Markdown. Quando a duplicação temporária for inevitável, documentar a origem e eliminar a duplicação na etapa seguinte da migração.
@@ -1247,6 +1249,11 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 
 - Para roteiros maduros, define cinco imagens relevantes e licenciadas como padrão de abertura: uma protagonista e quatro complementares, cobrindo diferentes destinos e experiências da rota-base.
 - A quantidade não autoriza imagens genéricas, repetidas ou sem licença verificável; quando não houver cinco imagens adequadas, registrar a pendência e publicar somente as validadas.
+
+### 5.63 — 18/12/2026: seleção de conteúdo público em blocos editoriais
+
+- Roteiros com `publication: "marked"` devem delimitar blocos públicos não aninhados para visão geral, agrupamentos, planejamento e preparação.
+- Auditorias internas, matrizes de triagem e notas de implementação ficam fora dos blocos públicos; a informação de viagem útil permanece preservada e publicada.
 
 ### 5.61 — 18/12/2026: hierarquia contextual das subseções
 
