@@ -368,32 +368,27 @@ transfers:
 
 ### Decidir se vale a pena
 
-#### Resumo executivo e ficha de decisão
+#### Decidir se vale a pena
 
-**Síntese da proposta**
+Marrocos se destaca pela combinação de experiências muito diferentes em uma única rota terrestre: a intensidade urbana de Marrakech e Fez, a travessia de paisagens do Alto Atlas até as dunas do Saara e, ao norte, o patrimônio histórico de Rabat e Meknes. O principal diferencial é fazer essa progressão sem retornar a Marrakech, encerrando a viagem em Casablanca.
 
-Uma viagem de 18 dias-base pelo Marrocos, com 16 noites no destino, ligando Marrakech ao norte do país sem retornar ao ponto de entrada. O percurso combina cidades imperiais e patrimônio urbano com uma travessia terrestre de cinco dias pelo Alto Atlas e Saara. A distribuição reserva tempo próprio para Fez e Rabat, inclui Meknes como bate-volta prioritário e termina em Casablanca, de onde parte o voo de retorno.
+**O que favorece a viagem**
+- **Diversidade real de experiências:** medinas e arquitetura histórica, paisagens de montanha e deserto, sítios patrimoniais e cidades com caráter distinto.
+- **Travessia com propósito:** o circuito Atlas–Saara conecta o sul ao norte e evita transformar o deserto em um desvio isolado com retorno pelo mesmo caminho.
+- **Tempo para conhecer, não apenas passar:** a proposta reserva espaço para explorar Fez e Rabat com calma, em vez de concentrar essas cidades em visitas apressadas.
 
-O desenho atende a uma viagem independente para duas pessoas, com hospedagem confortável e quarto e banheiro privativos. A entrada está prevista por Marrakech (RAK) e a saída por Casablanca (CMN), ambas a partir de/para Recife (REC). O outono de 2027, preferencialmente outubro, é a janela principal; primavera é alternativa, sem economia comprovada. A rota-base permanece abaixo do limite de 30 dias, mesmo considerando as margens operacionais previstas.
+**Trade-offs a considerar**
+- A travessia do Atlas e Saara envolve vários dias de estrada e depende bastante da qualidade do operador, do veículo, dos alojamentos e da distribuição efetiva das paradas.
+- O roteiro privilegia patrimônio, cidades e deserto; não tenta incluir todas as regiões do país. Essaouira e Chefchaouen ficam como extensões, não como compromissos do percurso principal.
+- O circuito compartilhado pode reduzir o custo em relação a uma operação privada, mas exige aceitar ritmo, horários e composição do grupo definidos pelo operador.
 
-**O que torna o roteiro interessante**
-- **Contraste de experiências:** medina, palácios e jardins de Marrakech; paisagens do Alto Atlas, gargantas e dunas do Erg Chebbi; patrimônio e artesanato de Fez; monumentos e sítio arqueológico de Rabat; arquitetura e Mesquita Hassan II em Casablanca.
-- **Travessia sem retorno desnecessário:** o circuito Marrakech–Aït Ben Haddou–Dades/Todra–Merzouga–Vale do Ziz–Midelt–Ifrane–Fez segue em direção ao norte e termina na próxima cidade-base.
-- **Ritmo com permanências reais:** quatro noites em Fez permitem explorar a medina e fazer o bate-volta a Meknes; três noites em Rabat separam o centro histórico de Chellah; duas noites em Casablanca evitam concentrar a visita e a saída internacional no mesmo dia.
+**Pendências que podem alterar a decisão**
+- **Circuito Atlas–Saara:** obter proposta escrita para cinco dias e quatro noites, confirmando pernoites, duas noites em Merzouga, alojamento em Midelt, tamanho do grupo, banheiro privativo, refeições, bagagem e duração diária de estrada.
+- **Hospedagem:** confirmar disponibilidade de quartos e banheiros privativos no padrão confortável definido como requisito, especialmente no circuito.
+- **Voos e conexões:** encontrar itinerário protegido entre Recife e Marrakech e no retorno de Casablanca, sem conexão que exija visto incompatível com as regras do planejamento.
+- **Custo total:** recalcular o orçamento somente depois de cotar o circuito e reconciliar voos, hospedagens, trens, transfers e entradas. A estimativa antiga está suspensa e não deve ser usada para decidir compras.
 
-**Ficha de decisão**
-
-| Tema | Proposta atual | Estado e consequência |
-|---|---|---|
-| Percurso e bases | Marrakech (3 noites) → circuito Atlas–Saara (4 noites) → Fez (4) → Rabat (3) → Casablanca (2) | Estrutura principal definida; 16 noites no destino. |
-| Experiência no deserto | Circuito compartilhado de 5 dias/4 noites, com duas noites em Merzouga e uma em Midelt | Proposta de rota; operador, categoria, banheiro privativo, inclusões e pernoites exatos ainda precisam de cotação e confirmação escrita. |
-| Visitas complementares | Meknes como bate-volta principal a partir de Fez; Volubilis opcional | Meknes integra a proposta-base; Volubilis só entra se interesse e transporte rural forem confirmados. |
-| Época | Outono de 2027, preferencialmente outubro | Janela principal; primavera de 2027 permanece alternativa, não decisão equivalente em prioridade. |
-| Voos | Recife–Marrakech na ida e Casablanca–Recife na volta | Aeroportos de entrada e saída definidos como estratégia; companhias, conexões, datas e tarifas não estão reservadas. |
-| Hospedagem | Quarto e banheiro privativos para duas pessoas, padrão confortável | Requisito fixo; propriedades e preços ainda não selecionados. |
-| Orçamento | Total suspenso até nova cotação | A faixa histórica de R$ 28.700–38.300 não representa o circuito atual e não deve orientar compra. |
-
-**Decisão recomendada neste estágio:** manter a rota-base e a distribuição de noites como referência de planejamento. Antes de considerar o roteiro pronto para compra, obter proposta comparável para o circuito de cinco dias, selecionar hospedagens que cumpram a privacidade exigida, recalcular o orçamento completo e validar voos/conexões e horários ferroviários. O roteiro está em pesquisa: não há datas exatas, passagens, hospedagens ou excursão reservadas.
+**Leitura decisória:** a rota e o conjunto de experiências justificam manter Marrocos no planejamento. A decisão de avançar para compras depende principalmente de encontrar um circuito que cumpra os requisitos de conforto e de validar um orçamento completo compatível com esse padrão. O planejamento continua em pesquisa, sem reservas confirmadas.
 
 #### Atratividade e experiências prioritárias
 
