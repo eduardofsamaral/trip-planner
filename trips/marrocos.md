@@ -388,7 +388,7 @@ Comparar primavera e outono, especialmente abril–maio e setembro–outubro, ve
 | Cidades imperiais | Dias amenos a quentes e noites mais frescas; boa janela para medinas e visitas urbanas | Condições também favoráveis, com maior possibilidade de chuva variável |
 | Atlas e Saara | Outubro tende a oferecer calor diurno mais controlado e noites frias | Março–abril também é adequado; atenção a vento, areia e noites frias |
 | Lotação e custos | Demanda internacional; feriados e eventos podem elevar preços | Feriados e férias europeias podem pressionar voos e riads |
-| Orçamento do casal | **R$ 28.700–38.300** · estimativa | **R$ 28.700–38.800** · cenário modelado, não cotação |
+| Orçamento do casal | **A recalcular** · estimativa anterior baseada em circuito de 4 dias | **A recalcular** · não há cenário validado para 5 dias |
 | Principal incerteza | Tarifa multi-city REC–RAK / CMN–REC e excursão compartilhada | Os mesmos fatores; não há evidência de economia sazonal |
 
 </div>
@@ -2013,7 +2013,7 @@ O roteiro recomendado contempla 3 noites em Marrakech, 4 noites durante a excurs
 <article><span>Despesas e gorjetas</span><strong>R$ 600–1.100</strong><small>Água, lanches e pequenas despesas</small></article>
 </div></div>
 
-**Meta de planejamento recomendada:** R$ 34.000 para o casal. Para maior segurança, reservar teto de R$ 39.000. Não inclui compras pessoais, upgrades de cabine, extensão para Essaouira/Chefchaouen nem excursões privadas adicionais.
+**Meta de planejamento anterior (R$ 34.000) e teto de R$ 39.000 suspensos:** ambos foram calculados para a versão de 4 dias/3 noites. Reestabelecer somente após cotar o circuito de 5 dias/4 noites e atualizar hospedagem/refeições. Não inclui compras pessoais, upgrades de cabine, extensão para Essaouira/Chefchaouen nem excursões privadas adicionais.
 
 - KAYAK: referências de tarifas REC–RAK e REC–CMN; são dados de rota e não uma cotação multi-city para datas fixas.
 - Trip.com: referências recentes CMN–REC e alternativas de conexão.
