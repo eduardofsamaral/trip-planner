@@ -6,7 +6,7 @@ permalink: /metodo/sistema-de-design/
 
 # Skill — Sistema de Design
 
-**Versão:** 1.7  
+**Versão:** 1.8  
 **Projeto:** Planejador de Viagens  
 **Escopo:** governança da linguagem visual, tokens, temas, componentes visuais e validação da interface publicada.
 
@@ -440,6 +440,8 @@ O contrato visual deve manter alinhamento central, espaçamento interno consiste
 - Não usar `highlight` para substituir Alert nem para elevar visualmente todos os campos de um card. Preço, horários, contato, fontes e condições comparativas permanecem `default` salvo orientação explícita com propósito próprio.
 
 ### Alert e InfoSection — contratos visuais consolidados
+
+**Histórico:** **1.8 — 18/12/2026:** define critérios semânticos para a seleção de `InfoSection` `default` e `highlight`.
 
 **Alert**
 - Usar `components/alert.html` para painéis de condição, restrição e risco.
