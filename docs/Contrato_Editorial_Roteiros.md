@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 1.1  
+**Versão:** 1.2  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -34,6 +34,52 @@ O Egito é a referência estrutural e visual. Seu conteúdo específico — cida
 | Índice, agrupamentos e decisões transversais | Atlas mestre |
 
 O documento individual permanece a fonte principal da viagem. O Atlas não deve duplicar conteúdo operacional.
+
+### 2.1 Inventário semântico e plano de apresentação — etapa obrigatória antes da migração
+
+A migração não começa pela conversão de Markdown em componentes. Começa pela leitura integral do roteiro vigente e pela identificação do que cada bloco **é**, para quem serve e qual forma de apresentação torna a informação mais clara. Preservar o texto sem decidir sua função editorial não caracteriza uma migração concluída.
+
+Antes de mover, reescrever, dividir, agrupar ou converter conteúdo, produzir um inventário rastreável com uma linha por unidade de informação relevante. O inventário deve registrar:
+
+- localização na fonte (título, âncora ou trecho identificável);
+- conteúdo e assunto, sem resumir a ponto de perder condições ou ressalvas;
+- natureza semântica: narrativa/contexto, decisão, comparação, sequência/etapas, ficha de entidade, dado compacto, alerta/condição, referência/fonte ou nota interna de auditoria;
+- função para o viajante: compreender, decidir, comparar, executar, preparar ou consultar;
+- destino editorial: visão geral, agrupamento/cidade-base, circuito, bate-volta, transporte transversal, preparação ou área interna;
+- estado da informação: aprovado, confirmado, estimado, sugerido, alternativo, pendente ou histórico;
+- relações com outros blocos, duplicações comprovadas e dependências;
+- apresentação proposta: texto narrativo, lista, tabela comparativa, linha do tempo/etapas, indicador, card de entidade, VisitCard, bloco de transporte, Alert, disclosure ou referência cruzada;
+- motivo da escolha e quais elementos precisam permanecer visíveis;
+- situação de publicação: público, interno ou conteúdo a converter em síntese pública sem expor notas de trabalho.
+
+O inventário deve ser acompanhado de um **mapa conteúdo → apresentação** que permita conferir, depois da migração, onde cada unidade foi parar. Não é permitido escolher o componente apenas porque ele existe ou porque é fácil de implementar.
+
+#### Critérios de escolha da apresentação
+
+| Natureza e função do conteúdo | Apresentação preferencial | Não fazer |
+|---|---|---|
+| Contexto, explicação, justificativa e síntese que dependem de leitura contínua | Narrativa em parágrafos curtos, com subtítulos quando houver mudança real de assunto | Fragmentar cada frase em cards ou deixar um bloco extenso sem hierarquia |
+| Atração, prato, restaurante, hospedagem ou outra entidade pesquisada | Card específico do domínio, conforme a Skill correspondente | Converter a ficha inteira em parágrafo genérico ou usar um card genérico que apague campos próprios |
+| Alternativas comparáveis por mesma origem/destino ou critérios comuns | Tabela comparativa ou conjunto de cards comparáveis, conforme quantidade de critérios e largura disponível | Esconder diferenças em prosa longa ou usar tabela para itens que não são comparáveis |
+| Etapas cronológicas, circuito, roteiro diário ou procedimento | Linha do tempo, sequência numerada ou cards de etapa conectados | Repetir a mesma sequência em parágrafos e tabelas sem função distinta |
+| Fatos curtos que apoiam decisão imediata (duração, noites, custo, frequência, prioridade) | Indicadores/chips com rótulo inequívoco e unidade | Embutir números importantes em texto corrido ou repetir o mesmo dado em vários selos |
+| Risco, restrição, condição que pode alterar a decisão ou ação necessária | Alert visível junto ao trecho afetado | Esconder condição crítica em nota longa, rodapé ou conteúdo recolhido |
+| Detalhes complementares, metodologia extensa, fontes e explicações secundárias | Disclosure ou bloco de referência, quando a leitura principal continuar compreensível sem abri-lo | Recolher informação essencial à escolha, segurança ou execução |
+| Conteúdo interno de auditoria, inventário técnico e notas de implementação | Fora da publicação; manter na fonte ou documentação interna | Exibir ao viajante como parte do roteiro |
+
+Esses padrões são critérios de decisão, não uma ordem para transformar todo conteúdo em componente. Texto narrativo continua sendo a forma correta quando a informação exige encadeamento, contexto ou argumentação. O objetivo é evitar tanto a prosa contínua excessiva quanto a fragmentação artificial em cards.
+
+#### Revisão de densidade e qualidade de leitura
+
+- Identificar blocos de texto que acumulam assuntos, decisões, condições ou destinos diferentes; separá-los por subtítulos, listas, comparação ou componente adequado.
+- Parágrafos longos não são proibidos por contagem fixa, mas devem ser revistos quando exigirem que o leitor retenha muitos fatos para comparar ou executar uma ação.
+- Não deixar a página composta predominantemente por prosa quando o conteúdo contém dados comparáveis, etapas, entidades ou decisões que pedem leitura escaneável.
+- Não converter narrativa útil em cards só para aumentar a variedade visual. Alternar formatos de acordo com a função, mantendo hierarquia e ritmo.
+- Cada bloco visual deve responder a uma pergunta ou tarefa clara; remover molduras decorativas que não organizem informação.
+- Informações decisórias, custos, duração, alternativas, restrições e pendências devem ser localizáveis sem leitura integral de longos parágrafos.
+- Verificar a página renderizada em desktop e mobile; uma estrutura visualmente variada no Markdown não garante uma publicação legível.
+
+**Entregável de pré-migração:** inventário semântico + mapa conteúdo → apresentação + lista de ambiguidades que exigem decisão. A migração só começa depois da revisão desse plano. Se a migração for feita em PR, anexar o mapa ao corpo da PR ou mantê-lo em artefato interno versionado; nunca publicá-lo como conteúdo turístico.
 
 ## 3. Estrutura editorial de referência
 
@@ -193,6 +239,8 @@ Uma migração só pode ser considerada concluída quando passar por:
 6. **Publicação:** Jekyll gera a página sem erros; navegação e links internos funcionam.
 7. **Responsividade e acessibilidade:** validar desktop e mobile, headings, foco, contraste, imagens, tabelas e mapas.
 8. **Revisão visual comparativa:** conferir lado a lado com o Egito, sem exigir que destinos diferentes tenham o mesmo volume ou conteúdo.
+9. **Rastreabilidade editorial:** conferir o inventário semântico e o mapa conteúdo → apresentação; cada unidade relevante deve ter destino claro, e o HTML publicado deve refletir a função informacional prevista.
+10. **Densidade e escaneabilidade:** confirmar variedade funcional de formatos, ausência de blocos extensos que misturem assuntos e ausência de cards/tabelas artificiais; custos, etapas, comparações, decisões e alertas devem ser localizáveis rapidamente.
 9. **Atlas:** atualizar apenas se uma decisão estrutural ou o estado geral tiver mudado.
 
 Cada roteiro deve ser migrado em PR próprio ou em PRs pequenos de escopo inequívoco. Não mesclar sem autorização explícita.
