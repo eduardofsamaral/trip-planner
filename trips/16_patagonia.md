@@ -2,7 +2,7 @@
 number: "16"
 title: "Patagônia"
 region: "América do Sul"
-countries: ["Argentina", "Chile"]
+countries: ["Argentina"]
 status: "ideia"
 start_city: "Recife"
 end_city: "Recife"
