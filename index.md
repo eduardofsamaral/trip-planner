@@ -114,12 +114,11 @@ permalink: /
     {% for trip in trip_pages %}
       {% assign item_title = trip.title | default: trip.trip_name %}
       {% assign item_status = trip.status | default: "ideia" %}
-      {% assign provisional_cover = site.data.provisional_covers[trip.number] %}
-      {% assign card_cover_image = trip.cover_image | default: provisional_cover.image %}
-      {% assign card_cover_alt = trip.cover_alt | default: provisional_cover.alt | default: item_title %}
-      {% assign card_cover_credit = trip.cover_credit | default: provisional_cover.credit %}
-      {% assign card_cover_source = trip.cover_source | default: provisional_cover.source %}
-      {% assign card_cover_license = trip.cover_license | default: provisional_cover.license %}
+      {% assign card_cover_image = trip.cover_image %}
+      {% assign card_cover_alt = trip.cover_alt | default: item_title %}
+      {% assign card_cover_credit = trip.cover_credit %}
+      {% assign card_cover_source = trip.cover_source %}
+      {% assign card_cover_license = trip.cover_license %}
       {% assign status_label = "Estado não informado" %}
       {% case item_status %}
         {% when "ideia" %}{% assign status_label = "Ideia de viagem" %}
@@ -141,7 +140,6 @@ permalink: /
             <p class="trip-card__credit">
               {% if card_cover_source %}<a href="{{ card_cover_source }}" target="_blank" rel="noopener noreferrer">Foto: {{ card_cover_credit | escape }}</a>{% else %}Foto: {{ card_cover_credit | escape }}{% endif %}
               {% if card_cover_license %} · {{ card_cover_license | escape }}{% endif %}
-              {% if provisional_cover %} · Imagem provisória{% endif %}
             </p>
           {% else %}
             <a href="{{ trip.url | relative_url }}" aria-label="Abrir roteiro: {{ item_title | escape }}">
