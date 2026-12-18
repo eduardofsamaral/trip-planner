@@ -1799,7 +1799,7 @@ O chá de hortelã atravessa diferentes etapas da viagem como prática de hospit
 
 
 {% include trip/food-card.html
-  heading_level="5"
+  heading_level="4"
   type="dish"
   title="Chá marroquino de hortelã"
   eyebrow="Bebida tradicional · hospitalidade e convívio"
