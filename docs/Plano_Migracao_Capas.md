@@ -18,8 +18,8 @@ A fila combina ausência de capa, relevância da imagem atual e maturidade do ro
 
 | Ordem | Nº | Roteiro | Situação atual | Direção visual para pesquisa | Justificativa |
 |---:|---:|---|---|---|---|
-| 1 | 11 | Turquia | Sem capa; em planejamento | Paisagem/atração emblemática incluída na rota-base, escolhida após conferir as regiões e cidades efetivamente priorizadas | Roteiro relativamente desenvolvido e ausência total no catálogo |
-| 2 | 04 | Aurora Boreal | Sem capa; em avaliação, percurso multirregional já delineado | Aurora boreal em Tromsø ou Lapônia, conforme a identidade predominante do percurso vigente | Experiência central muito específica; evitar imagem genérica de neve ou de país |
+| 1 | 11 | Turquia | Capa migrada nesta rodada; rota-base em planejamento | Paisagem/atração emblemática incluída na rota-base, escolhida após conferir as regiões e cidades efetivamente priorizadas | Roteiro relativamente desenvolvido e ausência total no catálogo |
+| 2 | 04 | Aurora Boreal | Capa migrada nesta rodada; rota multirregional em avaliação | Aurora boreal em Tromsø ou Lapônia, conforme a identidade predominante do percurso vigente | Experiência central muito específica; evitar imagem genérica de neve ou de país |
 | 3 | 07 | México — Yucatán | Sem capa; em avaliação | Cenote ou sítio arqueológico efetivamente incluído, preferencialmente Chichén Itzá/cenote se ambos permanecerem na rota | Tema regional definido, mas cidades-base e percurso ainda precisam de consolidação |
 | 4 | 13 | França — Normandia e Monte Saint-Michel | Sem capa; ideia | Monte Saint-Michel, desde que permaneça como eixo confirmado do agrupamento | Marco visual forte, mas roteiro ainda inicial |
 | 5 | 06 | América do Sul — Atacama, Peru e Patagônia | Sem capa; ideia e agrupamento em avaliação | Não escolher ainda; avaliar separação entre Atacama–Peru e Patagônia antes de selecionar uma imagem | A capa pode induzir uma unidade que talvez seja desmembrada em viagens independentes |
@@ -71,8 +71,18 @@ A fila combina ausência de capa, relevância da imagem atual e maturidade do ro
 | Lote | Estado |
 |---|---|
 | Atualização das Skills | Em revisão nesta PR |
-| Lote A — ausências | Pendente |
+| Lote A — ausências | Em execução; itens 1 e 2 migrados, itens 3–6 pendentes |
 | Lote B — baixa aderência | Pendente |
 | Lote C — auditoria final | Pendente |
 
 **Nenhuma rota, agrupamento ou reserva é alterada por este plano.** A ordem é uma fila editorial e pode ser ajustada se a rota-base de algum roteiro mudar.
+
+
+## Registro da primeira rodada — 18/12/2026
+
+| Roteiro | Capa selecionada | Aderência à rota-base | Crédito e licença | Estado |
+|---|---|---|---|---|
+| 11 — Turquia | Chaminés de fada da Capadócia | Capadócia (Göreme/Uçhisar) consta como base do roteiro principal | Iain MacFadzean · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [arquivo no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fairy_Chimneys,_Cappadocia.jpg) | Metadados migrados; aguarda validação visual da PR |
+| 04 — Aurora Boreal | Aurora boreal em Tromsø | Tromsø consta como uma das bases da rota integrada Oslo–Tromsø–Islândia–Lapônia–Helsinki | Andi Gentsch · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · [arquivo no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aurora_Borealis_Tromsø_Norway.jpg) | Metadados migrados; aguarda validação visual da PR |
+
+As duas imagens foram verificadas nas páginas individuais do Wikimedia Commons, incluindo autoria, resolução original e licença específica. A entrada provisória correspondente foi removida de `_data/provisional_covers.yml` para que o catálogo passe a tratá-las como capas próprias dos roteiros, sem o rótulo “Imagem provisória”. A rota, o agrupamento, as cidades, as noites e o estado de planejamento não foram alterados.
