@@ -968,9 +968,9 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 
 </details>
 
-## Planejamento da viagem
-
 <!-- PUBLIC:START -->
+
+## Planejamento da viagem
 
 ### Roteiro diário de referência
 
@@ -1167,9 +1167,9 @@ O roteiro definido contempla 3 noites em Marrakech, 3 noites durante a excursão
 
 <!-- PUBLIC:END -->
 
-## Preparação e informações práticas
-
 <!-- PUBLIC:START -->
+
+## Preparação e informações práticas
 
 ### Documentos, vistos e regras de entrada
 
