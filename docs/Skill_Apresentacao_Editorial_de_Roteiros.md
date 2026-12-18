@@ -293,6 +293,7 @@ Evitar listas longas em que todos os dados recebem o mesmo peso. Indicadores nã
 ### 2.4 Mapa e cidades-base
 
 - Incorporar o mapa diretamente na página quando a geografia ajudar a compreender a rota.
+- Usar o título comum **“Mapa da rota”** em todos os roteiros. Não criar títulos locais como “As cidades-base no mapa” ou “Rota e agrupamentos”; adaptar somente a descrição e os dados do mapa.
 - O mapa não deve ser apenas um link externo nem uma imagem estática quando houver suporte técnico para mapa interativo.
 - Mostrar as cidades-base efetivas e a sequência geográfica da rota.
 - Diferenciar bases principais, retornos operacionais e extensões opcionais.
@@ -909,6 +910,7 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 
 - O painel de visto é um componente especializado de preparação, exibido após os indicadores essenciais da viagem e antes do mapa geral.
 - Deve distinguir requisito de entrada, modalidade aplicável à nacionalidade, estado da solicitação, custo, validade do passaporte, documentos exigidos, fonte oficial, data da consulta e ação de reconfirmação.
+- Aplicar o painel também quando houver isenção de visto: indicar explicitamente a dispensa e o limite de permanência, sem sugerir solicitação ou emissão. Para isenção, o campo de custo deve dizer “Não se aplica — entrada isenta de visto”, nunca “grátis” como se fosse uma tarifa de visto.
 - O estado “disponível para solicitação” não significa visto solicitado, emitido ou aprovação garantida. Não apresentar tarifa como custo pago ou reserva.
 - Usar fonte oficial do país de destino para elegibilidade, modalidade, tarifa e documentos. Registrar a data de consulta e orientar reconfirmação antes da solicitação e do embarque.
 - O painel resume a situação; a seção de preparação mantém instruções e checklist completos. Não remover nem duplicar desnecessariamente os detalhes.
