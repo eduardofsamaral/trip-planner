@@ -6,7 +6,7 @@ permalink: /metodo/planejamento/
 
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.46  
+**Versão:** 1.47  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -528,6 +528,7 @@ Usar a ordem abaixo. Omitir uma seção somente quando ela for realmente inaplic
 - Incluir meios de pagamento somente quando houver confirmação específica do estabelecimento/atração; se não houver informação, indicar “não encontrado” ou “não confirmado”, sem inferir pela prática geral do país.
 - Usar as Skills complementares para pesquisa aprofundada quando necessário e registrar links/fontes essenciais no roteiro. A síntese não substitui a seção geral de fontes nem deve tornar o documento excessivamente longo.
 - A apresentação e a localização das imagens são definidas pela Skill Editorial e pelo Padrão Visual Compartilhado; os mapas permanecem como conteúdo de planejamento na seção própria.
+- Os títulos e a ordem das subseções dos cards devem seguir o contrato fixo do respectivo tipo de entidade, definido nas Skills especializadas e consolidado na Skill Editorial. Não criar sinônimos nem combinar assuntos independentes; omitir apenas blocos sem informação útil.
 - Fontes devem ficar agrupadas em uma seção própria, não dispersas como substituto da bibliografia final. Manter referências contextuais junto às tabelas quando forem necessárias para interpretar preços ou regras, além da lista de fontes.
 - O histórico é sempre a última seção principal. O link para o Atlas pode aparecer também no início para navegação, mas deve permanecer registrado no encerramento da estrutura.
 - Ao padronizar um documento existente, reorganizar blocos completos sem apagar informações, alterar decisões, recalcular valores ou converter sugestões em aprovações. Se uma reorganização exigir mudança substantiva, registrar e solicitar confirmação antes de fazê-la.
@@ -873,6 +874,7 @@ A Skill de planejamento continua responsável pela decisão de incluir atraçõe
 ## Histórico de versões
 - **1.45 — 16/12/2026:** definido o escopo consultivo e não transacional do Planejador: recomendações e apoio à formatação/compreensão de roteiros, itinerários e orçamentos; vedadas reservas, compras, pagamentos, contratações e agendamentos pela aplicação. O estado de reserva passa a registrar apenas informação externa declarada pelo usuário.
 - **1.44 — 15/12/2026:** esclarecida a distinção entre adequação territorial e compatibilidade de preço: bairros podem permanecer recomendados mesmo sem propriedades dentro do teto; propriedades acima dele ficam identificadas como referências, sem serem tratadas como opções elegíveis.
+- **1.47 — 18/12/2026:** incorpora a regra transversal de nomenclatura e ordem estáveis das subseções por tipo de entidade.
 - **1.46 — 18/12/2026:** padroniza a referência gastronômica em “Onde encontrar” nas orientações de roteiro e nos critérios de acionamento da Skill de Gastronomia.
 - **1.43 — 15/12/2026:** detalhada a estrutura interna da seção de cidades-base: perfil/logística, bairros e regiões, propriedades candidatas e síntese por cidade, seguidos de comparação global e estratégia de hospedagem; preservada a separação entre critérios gerais da Skill de Hospedagem e aplicação específica no roteiro.
 - **1.42 — 15/12/2026:** integrada à seleção de bairros e hospedagens a conveniência cotidiana — restaurantes, comércio, estações e serviços — com peso elevado; diferenciadas proximidade geográfica, acesso real e conveniência prática, incluindo caminhabilidade e retorno à noite.
