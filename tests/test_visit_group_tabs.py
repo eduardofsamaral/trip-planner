@@ -183,7 +183,8 @@ class VisitGroupTabsTests(unittest.TestCase):
         next_heading = self.trip.index("#### ", table_end)
         self.assertTrue(self.trip[next_heading:].startswith("#### Bate-voltas por cidade-base"))
         day_trip_section = self.trip[next_heading:self.trip.index("#### Critérios gerais de hospedagem", next_heading)]
-        self.assertIn("Meknes + Volubilis", day_trip_section)
+        self.assertIn("Meknes", day_trip_section)
+        self.assertIn("Volubilis é uma extensão opcional", day_trip_section)
         self.assertIn("1h30–2h", day_trip_section)
         self.assertIn("porta a porta", day_trip_section)
         self.assertIn("Ver ficha detalhada no painel de Fez", day_trip_section)

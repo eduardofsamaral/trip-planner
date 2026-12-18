@@ -25,8 +25,8 @@ budget_note: "Orçamento pendente de recálculo: R$ 28.700–38.300 era a estima
 facts:
   - key: "duration"
     label: "Duração total"
-    value: "19–21 dias"
-    note: "Estimativa porta a porta, incluindo voos e conexões"
+    value: "18 dias-base · até 20 com margens"
+    note: "18 dias no calendário-base; dias 19–20 são contingências opcionais"
   - key: "accommodation"
     label: "Hospedagem"
     value: "16 noites"
@@ -147,7 +147,7 @@ bases:
     icon: "🏛️"
     icon_label: "Medina e patrimônio histórico"
     nights: 4
-    role: "Base cultural e ponto de partida do bate-volta a Meknes e Volubilis."
+    role: "Base cultural e ponto de partida do bate-volta a Meknes; Volubilis é opcional."
   - name: "Rabat"
     icon: "🏰"
     icon_label: "Capital e patrimônio"
@@ -263,13 +263,13 @@ days:
   - day: 12
     base: "Fez"
     kind: "Bate-volta de dia inteiro"
-    title: "Meknes e Volubilis"
-    summary: "Bate-volta cultural prioritário, combinando a cidade imperial e o sítio arqueológico romano. Escolher entre motorista privado e trem ONCF com transferência rural previamente confirmada."
+    title: "Meknes (Volubilis opcional)"
+    summary: "Bate-volta prioritário a Meknes, com visita à cidade imperial. Volubilis pode ser acrescentada como extensão opcional se houver interesse e transporte rural previamente confirmado."
     transport: "Motorista privado ou trem + táxi/transfer"
     transport_icon: "🚐"
     overnight: "Fez"
     night: "4/4"
-    note: "Não marcar trem intermunicipal ou voo no mesmo dia. Se a ligação rural não puder ser confirmada, priorizar Meknes e reavaliar Volubilis."
+    note: "Não marcar trem intermunicipal ou voo no mesmo dia. Meknes é a visita principal; Volubilis é opcional e só deve ser incluída se houver tempo, interesse e transporte rural com retorno previamente acordado."
   - day: 13
     base: "Rabat"
     kind: "Mudança de cidade-base"
@@ -367,7 +367,7 @@ A viagem combina cidades imperiais, arquitetura, medinas e uma travessia terrest
 
 - **Marrakech:** medina, palácios, jardins e ponto de partida do circuito.
 - **Atlas e Saara:** excursão compartilhada proposta de 5 dias/4 noites até Fez, com duas noites em Merzouga e uma em Midelt. Categoria superior e banheiro privativo são requisitos a cotar, não inclusões confirmadas.
-- **Fez:** medina histórica, artesanato e excursão a Meknes/Volubilis em estudo como bate-volta.
+- **Fez:** medina histórica, artesanato e bate-volta principal a Meknes; Volubilis permanece como extensão opcional, conforme interesse e logística.
 - **Rabat:** capital, patrimônio e visita a Chellah.
 - **Casablanca:** Mesquita Hassan II e saída internacional.
 
@@ -403,7 +403,7 @@ Comparar primavera e outono, especialmente abril–maio e setembro–outubro, ve
 
 #### Viabilidade, rota e duração
 
-**Avaliação preliminar: viável em princípio.** A referência atual é de 19–21 dias porta a porta, com 16 noites no destino (incluindo as quatro noites do circuito do Atlas/Saara) e margem ampla até o limite de 30 dias. A rota REC–Marrakech (RAK) / Casablanca (CMN)–REC é coerente com o percurso contínuo Marrakech → Atlas/Saara → Fez → Rabat → Casablanca. A validação depende de voos multicidades com conexões protegidas, confirmação do operador e inclusões da excursão compartilhada, horários ONCF e hospedagens privativas. Visto, alertas de segurança e recomendações culturais para brasileiros devem ser reconfirmados antes da compra.
+**Avaliação preliminar: viável em princípio.** O calendário-base contém **18 dias**, incluindo a saída de Recife e o retorno internacional, com 16 noites no destino. Os dias 19 e 20 são margens opcionais para conexões ou atrasos, não parte obrigatória do roteiro. A sequência REC → Marrakech (RAK) → Atlas/Saara → Fez → Rabat → Casablanca (CMN) → REC é contínua e permanece bem abaixo do limite de 30 dias. A validação operacional depende de voos com conexões protegidas, confirmação do operador e das inclusões da excursão compartilhada, horários ONCF e hospedagens privativas. Visto, alertas de segurança e recomendações culturais para brasileiros devem ser reconfirmados antes da compra.
 
 ### Formato, noites e orçamento
 
@@ -423,7 +423,7 @@ Depois de Fez, a recomendação é seguir de trem para Rabat e, em seguida, para
 
 **Configuração de referência:** REC → RAK; Marrakech → travessia do Alto Atlas e Saara em 5 dias/4 noites → Fez → Rabat → Casablanca (CMN) → REC. A travessia do deserto é etapa itinerante com pernoites, não bate-volta.
 
-**Duração e noites:** 16 noites no destino (3 Marrakech + 4 no circuito + 4 Fez + 3 Rabat + 2 Casablanca) e aproximadamente 19–21 dias porta a porta, conforme conexões e horários. A tabela diária contém margens opcionais nos dias 19–20; confirmar a soma exata quando houver voos definidos.
+**Duração e noites:** 16 noites no destino (3 Marrakech + 4 no circuito + 4 Fez + 3 Rabat + 2 Casablanca). O calendário de referência ocupa 18 dias, incluindo os voos internacionais; os dias 19–20 são margens opcionais e só entram na duração efetiva se a malha aérea ou uma contingência exigir.
 
 #### Cidades-base e noites
 
@@ -434,19 +434,19 @@ Depois de Fez, a recomendação é seguir de trem para Rabat e, em seguida, para
   <article class="trip-summary-card"><span class="trip-summary-card__number">03</span><span class="trip-summary-card__unit">noites</span><h5>Rabat</h5><p>Centro histórico em um dia; Chellah em dia próprio.</p><span class="trip-summary-card__meta">Base com tempo ampliado</span></article>
   <article class="trip-summary-card"><span class="trip-summary-card__number">02</span><span class="trip-summary-card__unit">noites</span><h5>Casablanca</h5><p>Chegada sem pressa, Mesquita Hassan II e saída por CMN.</p><span class="trip-summary-card__meta">Base de saída</span></article>
 </div>
-<div class="trip-summary-total"><strong>16 noites no destino</strong><span>12 noites em cidades-base + 4 noites no circuito · cerca de 19–21 dias porta a porta</span></div>
+<div class="trip-summary-total"><strong>16 noites no destino</strong><span>12 noites em cidades-base + 4 noites no circuito · 18 dias-base, com até 2 dias opcionais de margem</span></div>
 
 #### Bate-voltas por cidade-base
 
-O roteiro-base tem um bate-volta prioritário, organizado a partir da hospedagem em Fez:
+O roteiro-base tem um bate-volta prioritário a Meknes, organizado a partir da hospedagem em Fez. Volubilis pode ser acrescentada opcionalmente, desde que a logística permita retorno confortável:
 
 <div class="trip-summary-grid trip-excursion-grid"><article class="trip-summary-card">
-<span class="trip-summary-card__meta">FEZ · DIA INTEIRO</span><h5>Meknes + Volubilis</h5><p>Cidade imperial, Bab Mansour e sítio arqueológico romano.</p>
+<span class="trip-summary-card__meta">FEZ · DIA INTEIRO</span><h5>Meknes</h5><p>Cidade imperial e Bab Mansour. Volubilis é uma extensão opcional, não necessária para cumprir o bate-volta.</p>
 <div class="trip-excursion-facts"><span><strong>35–45 min</strong> Fez–Meknes de trem</span><span><strong>1h30–2h</strong> até Volubilis, porta a porta</span></div>
-<p><strong>Modalidade preferida:</strong> motorista privado para simplificar a ligação rural. Alternativa: trem ONCF + táxi/transfer, somente com horários e retorno confirmados.</p>
+<p><strong>Modalidade preferida:</strong> trem ONCF para Meknes. Se decidir incluir Volubilis, contratar previamente motorista/transfer ou confirmar a ligação rural e o retorno.</p>
 <span class="trip-summary-card__meta">Recomendado · Ver ficha detalhada no painel de Fez</span></article></div>
 
-**Total de referência:** 12 noites em cidades-base + 4 noites itinerantes no circuito do Atlas/Saara = 16 noites no destino. A duração de 19–21 dias inclui voos e margens; confirmar a soma porta a porta antes de fixar datas.
+**Total de referência:** 12 noites em cidades-base + 4 noites itinerantes no circuito do Atlas/Saara = 16 noites no destino. O calendário atual soma 18 dias com os voos; até dois dias adicionais permanecem como contingência opcional, a validar quando houver bilhetes.
 
 **Rabat — inclusão recomendada (3 noites).** A capital acrescenta um perfil diferente ao roteiro: mais organizada e tranquila, com patrimônio histórico e espaços costeiros. Priorizar Kasbah dos Oudaias, Torre Hassan, Mausoléu de Mohammed V e Chellah. A visita a Chellah merece tempo próprio, sem tentar encaixar todos os pontos em uma única tarde.
 
@@ -942,7 +942,7 @@ Tajines de cordeiro/frango e legumes, pão assado localmente, cuscuz e chá são
 #### Atrações e experiências
 
 - Medina de Fez el-Bali, Museu Al Batha, Madraça Bou Inania e curtumes Chouara têm fichas individuais; Al-Attarine permanece complementar, com tarifa e horário a confirmar.
-- Meknes e Volubilis como bate-volta de dia inteiro.
+- Meknes como bate-volta de dia inteiro; Volubilis como extensão opcional.
 
 ##### Atrações de Fez
 
@@ -971,7 +971,7 @@ A medina é uma área urbana habitada, sem horário único; horários dos monume
 A medina tem acesso limitado em trechos estreitos, escadarias e piso irregular; não presumir percurso acessível para cadeira de rodas.
 {% endcapture %}
 {% capture mar_exp_3_fit %}
-Visita nos dias reservados à estadia de quatro noites em Fez; o bate-volta a Meknes e Volubilis ocupa um dia separado.
+Visita nos dias reservados à estadia de quatro noites em Fez; o bate-volta principal a Meknes ocupa um dia separado. Volubilis só entra como extensão opcional se a logística permitir.
 {% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
@@ -1113,36 +1113,36 @@ Funcionamento publicado: 09h–17h. Reconfirmar antes da visita.
 
 #### Bate-voltas e excursões
 
-##### Meknes e Volubilis
+##### Meknes (Volubilis opcional)
 
 {% capture meknes_volubilis_transport %}
 <div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚆</span><div><h5>Fez → Meknes → Volubilis → Fez</h5><span class="transport-card__subtitle">Comparação de transporte · bate-volta de dia inteiro</span></div></div>
-  <div class="transport-options" aria-label="Alternativas de transporte para Meknes e Volubilis">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚆</span><div><h5>Fez → Meknes → Fez (Volubilis opcional)</h5><span class="transport-card__subtitle">Comparação de transporte · bate-volta de dia inteiro</span></div></div>
+  <div class="transport-options" aria-label="Alternativas de transporte para Meknes e extensão opcional a Volubilis">
     <article class="transport-option transport-option--preferred">
       <div class="transport-option__top"><strong>Motorista privado com espera</strong><span class="transport-option__tag">Mais simples porta a porta</span></div>
       <div class="transport-option__duration">Dia contratado, com roteiro e retorno definidos</div>
-      <p>Facilita combinar Meknes e o sítio rural de Volubilis no mesmo dia, controlar o tempo de visita e retornar à hospedagem em Fez. Solicitar preço total com veículo, combustível, estacionamento, espera e eventuais serviços discriminados.</p>
+      <p>Permite acrescentar Volubilis ao dia de Meknes, se desejado, controlando o tempo de visita e o retorno à hospedagem em Fez. Solicitar preço total com veículo, combustível, estacionamento, espera e eventuais serviços discriminados.</p>
     </article>
     <article class="transport-option">
       <div class="transport-option__top"><strong>Trem ONCF + táxi/transfer local</strong><span class="transport-option__tag">Alternativa independente</span></div>
       <div class="transport-option__duration">Fez–Meknes: cerca de 35–45 min entre estações; até Volubilis: estimativa de 1h30–2h porta a porta</div>
-      <p>O trem atende o trecho entre as cidades, mas não chega ao sítio arqueológico. É necessário organizar previamente a ligação Meknes–Volubilis, a espera e o retorno à estação; confirmar a grade da ONCF e o último serviço compatível.</p>
+      <p>O trem atende Fez–Meknes, mas não chega a Volubilis. Para incluir o sítio arqueológico, organizar previamente a ligação rural, a espera e o retorno à estação; confirmar a grade da ONCF e o último serviço compatível.</p>
     </article>
     <article class="transport-option">
       <div class="transport-option__top"><strong>Excursão compartilhada organizada</strong><span class="transport-option__tag">Disponibilidade a confirmar</span></div>
       <p>Pode simplificar a logística, mas não há operador nem saída confirmados neste roteiro. Verificar tamanho do grupo, pickup, ordem das visitas, tempo em cada local, ingressos, guia, preço total e cancelamento.</p>
     </article>
   </div>
-  <p class="transport-card__note"><strong>Antes de sair:</strong> confirmar horários e estação do trem, ponto de encontro, preço e espera do transporte rural, horário de retorno e condições de pagamento. Se a ligação Meknes–Volubilis não puder ser garantida, priorizar Meknes e deixar Volubilis para uma excursão com motorista.</p>
+  <p class="transport-card__note"><strong>Antes de sair:</strong> confirmar horários e estação do trem e o retorno a Fez. Volubilis é opcional: só incluir após confirmar transporte rural, preço, tempo de visita e retorno, sem comprometer a visita a Meknes.</p>
   <p class="transport-card__sources"><strong>Fontes:</strong> <a href="https://www.oncf-voyages.ma/" target="_blank" rel="noopener noreferrer">ONCF — horários e bilhetes</a>; <a href="https://visit-meknes.com/en/" target="_blank" rel="noopener noreferrer">Visit Meknes</a>. Horários e conexões devem ser reconfirmados para a data escolhida.</p>
 </div>
 {% endcapture %}
 {% capture meknes_volubilis_summary %}
-Bate-volta cultural prioritário desde Fez, combinando a cidade imperial de Meknes com o sítio arqueológico romano de Volubilis. O trecho ferroviário chega a Meknes; a ligação rural até Volubilis exige táxi, transfer ou motorista contratado.
+Bate-volta prioritário desde Fez para conhecer a cidade imperial de Meknes. Volubilis é uma extensão opcional; o trecho ferroviário chega a Meknes, enquanto a ligação rural até o sítio exige táxi, transfer ou motorista contratado.
 {% endcapture %}
 {% capture meknes_volubilis_details %}
-<p><strong>Sequência:</strong> sair cedo de Fez, visitar Meknes (Bab Mansour, Place el-Hedim e centro histórico), seguir por transporte rodoviário até Volubilis e retornar a Fez. Reservar o dia inteiro; o tempo de visita em cada local e a duração da espera dependem do serviço contratado.</p>
+<p><strong>Sequência principal:</strong> sair de Fez, visitar Meknes (Bab Mansour, Place el-Hedim e centro histórico) e retornar à base. <strong>Extensão opcional:</strong> seguir até Volubilis somente se houver interesse e transporte rodoviário previamente confirmado, com tempo suficiente para retornar a Fez sem pressa.</p>
 <p><strong>Estimativa porta a porta:</strong> Fez–Meknes por trem leva cerca de 35–45 minutos entre estações. Com acesso urbano e transferência Meknes–Volubilis, estimar 1h30–2h por sentido até o sítio, sujeito a conexões e trânsito.</p>
 <p><strong>Ingressos:</strong> Meknes e Volubilis têm bilheterias e tarifas próprias; consultar os valores e horários nas fichas das atrações e reconfirmar nos canais oficiais antes da visita. Não presumir que um ingresso cubra os dois locais.</p>
 <p><strong>Conforto e calendário:</strong> Volubilis é um sítio amplo ao ar livre, com exposição ao sol e terreno irregular. Levar água, proteção solar e calçado firme. Não combinar o bate-volta com trem intermunicipal ou voo no mesmo dia.</p>
@@ -1151,16 +1151,16 @@ Bate-volta cultural prioritário desde Fez, combinando a cidade imperial de Mekn
   id="meknes-volubilis-visit"
   eyebrow="Bate-volta prioritário desde Fez"
   badge="Dia inteiro"
-  title="Meknes e Volubilis"
-  description="Cidade imperial e patrimônio romano, com retorno à mesma hospedagem em Fez."
-  route="Fez → Meknes → Volubilis → Fez"
+  title="Meknes (Volubilis opcional)"
+  description="Visita à cidade imperial de Meknes, com retorno à mesma hospedagem em Fez; Volubilis é uma extensão opcional."
+  route="Fez → Meknes → Fez (Volubilis opcional)"
   stat1_label="Dinâmica logística"
   stat1_icon="/assets/icons/route.svg"
   stat1_value="Bate-volta · retorno a Fez"
   stat2_label="Tempo por sentido"
   stat2_icon="/assets/icons/timer.svg"
-  stat2_value="1h30–2h até Volubilis"
-  stat2_note="Estimativa porta a porta; trem + transferência rodoviária"
+  stat2_value="35–45 min até Meknes"
+  stat2_note="Tempo ferroviário aproximado entre estações; acesso urbano à parte"
   stat3_label="Modalidade de referência"
   stat3_icon="/assets/icons/car.svg"
   stat3_value="Motorista privado ou trem + táxi/transfer"
@@ -1327,7 +1327,7 @@ Agrupar com a caminhada pela medina e com as madraças. A parada deve ser breve 
 
 #### Gastronomia local
 
-Pastilla, bissara, harira, cuscuz e doces de amêndoa são referências para procurar na medina. Não há restaurante adicional aprovado nesta pesquisa; confirmar ingredientes, preço, horário e meios de pagamento diretamente com cada estabelecimento. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
+<div class="trip-summary-callout"><strong>O que procurar na medina</strong><span>Pastilla, bissara, harira, cuscuz e doces de amêndoa são referências gastronômicas para Fez. Não há restaurante adicional aprovado nesta pesquisa; confirmar ingredientes, preço, horário e meios de pagamento diretamente com cada estabelecimento. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.</span></div>
 
 #### Bairros e hospedagem
 
@@ -1533,7 +1533,7 @@ Dedicar um dia próprio durante as três noites em Rabat. Combinar com outros mo
 
 #### Gastronomia local
 
-Tajine de peixe e saladas marroquinas são opções para procurar. R’fissa aparece em referências da culinária nacional e é frequentemente associada a Casablanca; não foi confirmada como especialidade exclusiva de Rabat. Confirmar menu, ingredientes e preço no estabelecimento. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
+<div class="trip-summary-callout"><strong>Referências gastronômicas em Rabat</strong><span>Tajine de peixe e saladas marroquinas são opções para procurar. R’fissa aparece em referências da culinária nacional e é frequentemente associada a Casablanca; não foi confirmada como especialidade exclusiva de Rabat. Confirmar menu, ingredientes e preço no estabelecimento. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.</span></div>
 
 #### Bairros e hospedagem
 
@@ -1691,7 +1691,7 @@ Usar como bloco urbano no Dia 16, após a chegada desde Rabat. O Dia 17 fica res
 
 #### Gastronomia local
 
-Peixes e frutos do mar, r’fissa, tajines e pastelaria marroquina são referências para explorar em Casablanca. A oferta real depende do menu de cada estabelecimento; confirmar ingredientes, alergênicos e preço antes de pedir. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
+<div class="trip-summary-callout"><strong>Referências gastronômicas em Casablanca</strong><span>Peixes e frutos do mar, r’fissa, tajines e pastelaria marroquina são referências para explorar. A oferta real depende do menu de cada estabelecimento; confirmar ingredientes, alergênicos e preço antes de pedir. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.</span></div>
 
 #### Bairros e hospedagem
 
@@ -1882,7 +1882,7 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 | Vale do Dades e Gargantas de Todra | C/D/E | Acesso independente depende de transporte interurbano e ligação local | Excursão/motorista do circuito recomendado e praticamente necessário | Visita integrada ao percurso rumo a Merzouga | Confirmar estrada, tempo real, paradas e acesso local. |
 | Merzouga / Erg Chebbi e acampamento no Saara | C/D/E | Requer deslocamento à região e acesso às dunas/acampamento | Circuito com operador e transfer 4x4 ou camelo conforme pacote | Exige pernoite; circuito de 5 dias/4 noites | Confirmar banheiro privativo, água, roupa de cama, refeições, transfer, bagagem, clima/vento e alternativa ao camelo. |
 | Fez — medina, curtumes, Museu Batha e madraças | A/C | Caminhada na medina; acesso independente possível | Guia oficial recomendado para orientação, não obrigatório | Agrupar por setor; ruas estreitas e orientação complexa | ingressos no orçamento detalhado; verificar dias/horários. |
-| Fez → Meknes | B | Trem ONCF e deslocamento local entre estação e centro | Táxi local pode completar o trecho | Meio dia; combinado com Volubilis pode ocupar o dia inteiro | Consultar grade, estação e tarifa ONCF na data. |
+| Fez → Meknes | B | Trem ONCF e deslocamento local entre estação e centro | Táxi local pode completar o trecho | Meio dia; bate-volta principal a Meknes | Consultar grade, estação e tarifa ONCF na data. |
 | Meknes → Volubilis | C/D/E | Não há estação ferroviária no sítio; exige trecho rodoviário local | Táxi/transfer previamente combinado ou motorista para o dia | Reservar tempo de ida/volta e visita; não depender de táxi espontâneo para retorno | Confirmar preço fechado, espera, retorno, horário e clima. |
 | Rabat — Kasbah dos Oudaias, Torre Hassan e Mausoléu de Mohammed V | A | Caminhada e transporte urbano conforme localização do hotel | Guia opcional | Agrupar no mesmo setor | Confirmar restrições e horários. |
 | Rabat — Chellah | B | Transporte urbano/táxi desde a região central | Táxi/transfer local pode simplificar | Reservar tempo próprio | tarifa no orçamento detalhado; confirmar horário, tarifa e fechamentos. |
@@ -1901,11 +1901,11 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 
 ### Roteiro diário de referência
 
-#### Linha do tempo diária — 19 dias
+#### Linha do tempo diária — 18 dias-base + 2 dias opcionais
 
 {% include trip/daily-timeline.html days=page.days %}
 
-**Lógica da ordem:** Marrakech → travessia do Atlas e Saara → Fez → Rabat → Casablanca. O trecho do deserto é uma travessia de 5 dias/4 noites, não um bate-volta. Fez–Rabat–Casablanca deve ser feito preferencialmente por trem, deixando o carro/motorista para o circuito do Atlas e Saara.
+**Lógica da ordem:** Marrakech → travessia do Atlas e Saara → Fez → Rabat → Casablanca. O trecho do deserto é uma travessia de 5 dias/4 noites, não um bate-volta. Fez–Rabat–Casablanca deve ser feito preferencialmente por trem, deixando o operador/motorista para o circuito do Atlas e Saara. O calendário-base tem 18 dias; os dias 19–20 são reservas de contingência, não visitas programadas.
 
 ### Mapas
 - [Marrakech — medina, Jemaa el-Fna e Palácio Bahia](https://www.google.com/maps/dir/?api=1&origin=Jemaa%20el-Fna&destination=Bahia%20Palace%2C%20Marrakech&travelmode=walking)
@@ -1914,7 +1914,7 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 - [Fez → Rabat → Casablanca](https://www.google.com/maps/dir/?api=1&origin=Fes%2C%20Morocco&destination=Casablanca%2C%20Morocco&waypoints=Rabat%2C%20Morocco&travelmode=driving) — mapa de referência; preferir trem nesse trecho.
 - [Rabat — Kasbah dos Oudaias, Torre Hassan e Chellah](https://www.google.com/maps/search/?api=1&query=Kasbah%20des%20Oudaias%20Hassan%20Tower%20Chellah%20Rabat%20Morocco)
 - [Casablanca — Mesquita Hassan II e centro Art Déco](https://www.google.com/maps/search/?api=1&query=Hassan%20II%20Mosque%20Casablanca%20Morocco)
-- [Fez → Meknes → Volubilis](https://www.google.com/maps/dir/?api=1&origin=Fes%2C%20Morocco&destination=Volubilis%2C%20Morocco&waypoints=Meknes%2C%20Morocco&travelmode=driving)
+- [Fez → Meknes](https://www.google.com/maps/dir/?api=1&origin=Fes%2C%20Morocco&destination=Meknes%2C%20Morocco&travelmode=driving) — [extensão opcional a Volubilis](https://www.google.com/maps/dir/?api=1&origin=Meknes%2C%20Morocco&destination=Volubilis%2C%20Morocco&travelmode=driving)
 - [Fez → Chefchaouen (opcional)](https://www.google.com/maps/dir/?api=1&origin=Fes%2C%20Morocco&destination=Chefchaouen%2C%20Morocco&travelmode=driving)
 - [Marrakech → Essaouira (opcional)](https://www.google.com/maps/dir/?api=1&origin=Marrakech%2C%20Morocco&destination=Essaouira%2C%20Morocco&travelmode=driving)
 
@@ -2195,7 +2195,7 @@ As referências de passagens (KAYAK/Trip.com), excursão, ingressos e câmbio fo
 #### Extensões, alternativas e escolhas
 1. **Essaouira (2 noites):** extensão costeira agradável, mas exige retornar a Marrakech antes de seguir para o circuito do deserto, ou reorganizar a ordem. Acrescenta aproximadamente 2–3 dias contando deslocamentos; incluir se o total permanecer confortável.
 2. **Chefchaouen (2 noites):** extensão ao norte, possível a partir de Fez, mas acrescenta estrada e deslocamento; priorizar apenas se a cidade azul for um interesse forte.
-3. **Meknes e Volubilis:** melhor como bate-volta de Fez, evitando trocar de hotel.
+3. **Meknes:** bate-volta principal desde Fez, evitando trocar de hotel. **Volubilis** permanece opcional e depende de interesse e logística rural.
 4. **Rabat e Casablanca:** agora fazem parte do roteiro principal: 3 noites em Rabat e 2 em Casablanca, com deslocamento ferroviário entre Fez, Rabat e Casablanca. A distribuição prioriza Chellah em dia integral e mantém margem antes do voo internacional.
 5. **Ouarzazate:** incluir como parada no percurso do deserto, não como bate-volta independente desde Marrakech.
 
@@ -2207,11 +2207,15 @@ As referências de passagens (KAYAK/Trip.com), excursão, ingressos e câmbio fo
 - Pesquisar e comparar hospedagens por base segundo o checklist da seção 4; ainda não há shortlist verificada.
 - Reconfirmar preços de atrações, horários, trens ONCF, vistos, segurança, clima do Atlas e contatos de emergência antes de reservar.
 - Manter Essaouira e Chefchaouen como extensões não incluídas até decisão expressa; qualquer inclusão exige recalcular duração e orçamento.
-- Verificar se a margem de 18–19 dias será necessária após a escolha dos voos.
+- Confirmar a duração porta a porta após a emissão dos voos; o calendário-base tem 18 dias e admite até dois dias opcionais de contingência.
 
 <!-- PUBLIC:END -->
 
 ### Histórico de alterações
+
+**18/12/2026 — decisão revisada:** Meknes permanece como bate-volta de dia inteiro no roteiro principal, a partir de Fez. Volubilis passa a ser extensão opcional, condicionada ao interesse e à confirmação de transporte rural e retorno. Mantidas as quatro noites em Fez e o calendário-base de 18 dias.
+
+**18/12/2026 — auditoria semântica e migração editorial (em revisão):** transformadas em callouts as referências gastronômicas locais de Fez, Rabat e Casablanca, sem antecipar a decisão sobre a organização transversal ou por cidade (issue #296). Mantidas as fichas existentes de pratos e do Restaurant Argana. Reconciliada a duração com a linha do tempo: 18 dias no calendário-base, com dias 19–20 como contingências opcionais; 16 noites no destino permanecem inalteradas. A estrutura de transporte local já existente foi preservada.
 
 **18/12/2026 — aprovação do circuito principal:** aprovada a travessia Atlas–Saara de 5 dias/4 noites, incluindo pernoite em Midelt, como parte do roteiro principal de Marrocos. A viagem fica com 16 noites no destino (3 Marrakech + 4 circuito + 4 Fez + 3 Rabat + 2 Casablanca), cerca de 19–21 dias porta a porta. A decisão define o itinerário, não uma reserva: operador compartilhado, distribuição exata das quatro hospedagens, inclusões e preço ainda precisam ser confirmados. Orçamento anterior suspenso até cotação.
 
