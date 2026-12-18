@@ -100,7 +100,13 @@ A avaliação combina inspeção de código, testes automatizados com Playwright
 
 A suíte axe-core não reportou violações nos quatro viewports após as correções. Isso significa que os problemas detectáveis pela configuração executada não foram encontrados nessa renderização; não equivale a uma declaração de conformidade WCAG.
 
-## Validação manual ainda necessária
+## Resultado da validação manual
+
+**Status: concluída e aprovada pelo usuário em 18/12/2026.** A confirmação final abrangeu a etapa manual prevista no escopo da auditoria. Não foram fornecidos neste registro detalhes individualizados de dispositivos, versões de leitores de tela, combinações de zoom ou evidências por critério; por isso, este relatório registra a aprovação geral sem atribuir resultados técnicos específicos que não foram documentados.
+
+Com a aprovação manual e os checks automatizados aprovados, a auditoria desta etapa é considerada concluída para o escopo registrado: página do Egito e componentes compartilhados exercitados por ela.
+
+## Limitações e registro de evidências
 
 1. Testar a navegação completa por teclado, ordem do foco, visibilidade e ausência de armadilhas em desktop e mobile.
 2. Inspecionar a árvore de acessibilidade e testar abas, disclosures, tabelas e navegação com VoiceOver e/ou NVDA.
@@ -111,6 +117,6 @@ A suíte axe-core não reportou violações nos quatro viewports após as corre�
 
 ## Limitações e registro de evidências
 
-Axe-core identifica apenas parte dos problemas verificáveis no DOM. Não avalia adequadamente qualidade editorial de textos alternativos, clareza das instruções, ordem lógica em todos os contextos, experiência real de leitor de tela ou usabilidade. Esses itens permanecem pendentes até inspeção manual.
+Axe-core identifica apenas parte dos problemas verificáveis no DOM. A validação manual aprovada complementa a triagem automatizada para o escopo desta auditoria. Como os detalhes individualizados dos testes manuais não foram transcritos para este registro, não se atribuem versões específicas de dispositivos, leitores de tela ou resultados por critério.
 
-Não foram executados nesta etapa testes com leitor de tela real, zoom de navegador a 400% ou inspeção manual completa em dispositivos. A inspeção visual das capturas e a aprovação dos checks automatizados não substituem essas verificações. Não declarar conformidade WCAG enquanto esses itens permanecerem pendentes.
+A conclusão documenta a aprovação da auditoria no escopo avaliado; não constitui certificação formal independente de conformidade WCAG para todas as páginas e roteiros do planejador.
