@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 3.1  
+**Versão:** 3.2  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -467,7 +467,7 @@ Os três indicadores de hospedagem usam `trip/indicator.html` na variante `chip`
 
 
 ### Apresentação de condições e pendências
-- O bloco `stay-card__caution` usa o painel compartilhado `.atlas-caution atlas-caution--warning`: fundo warning preenchido, borda discreta, borda lateral de ênfase e cantos arredondados.
+- O bloco `stay-card__caution` usa o componente compartilhado `components/alert.html`, com severidade definida pelo domínio e apresentação centralizada em tokens semânticos.
 - Condições, restrições e verificações que possam alterar elegibilidade ou custo permanecem visíveis, nunca exclusivamente em details.
 - A mesma linguagem visual é compartilhada com os avisos gastronômicos e ressalvas de bairros, diferenciando neutralidade e severidade pelo modificador semântico.
 
@@ -482,7 +482,7 @@ Os três indicadores de hospedagem usam `trip/indicator.html` na variante `chip`
   - **Neutro (padrão visual base):** conferências rotineiras de tarifa, categoria, cama, taxas, cancelamento e disponibilidade, sem risco concreto identificado.
   - **Warning:** restrição, divergência, reforma, ruído, política ambígua ou condição que possa alterar materialmente a escolha/experiência.
   - **Critical:** impedimento ou risco grave confirmado que exija destaque imediato. Não usar para simples ausência de informação.
-- Implementar a severidade por `caution_level="warning"` ou `caution_level="critical"`; sem atributo ou com `neutral`, usar o painel neutro compartilhado `.atlas-caution`. O padrão do componente permanece warning para chamadas antigas, preservando compatibilidade até revisão explícita.
+- Implementar a severidade por `caution_level="warning"` ou `caution_level="critical"`; sem atributo ou com `neutral`, usar `components/alert.html` com severidade `neutral`. O padrão do componente permanece warning para chamadas antigas, preservando compatibilidade até revisão explícita.
 - Informações que alterem elegibilidade, custo ou segurança continuam visíveis fora de `details`, independentemente da severidade. Details servem para contexto complementar, nunca para esconder pendências decisórias.
 
 **Versão:** 2.7 — 16/12/2026. Reforça a separação entre prioridade editorial visível e estado de validação mantido apenas como metadado/pendência. Corrige a ordem de leitura para não sugerir que o status seja renderizado no cabeçalho. Mantém critérios de pesquisa, comparação, seleção e fontes.
