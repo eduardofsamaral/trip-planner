@@ -42,7 +42,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn('stay_price_value = stay.price_indicator | default: "Sem total confirmado"', STAY)
         self.assertIn('stay_location_value = stay.location_indicator | default: stay.area', STAY)
         self.assertIn('stay_room_value = stay.room_indicator | default: "Categoria a confirmar"', STAY)
-        self.assertEqual(STAY.count("include trip/indicator.html"), 3)
+        self.assertEqual(STAY.count("include components/chip.html"), 3)
 
     def test_stay_subsections_keep_essential_information_visible_and_formatted(self):
         self.assertIn('class="stay-card__fact"', STAY)
@@ -134,7 +134,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
             self.assertRegex(SCSS, r"@media \(max-width: 720px\)[\s\S]*?" + selector + r"\s*\{[^}]*grid-template-columns:\s*repeat\(2")
             self.assertRegex(SCSS, r"@media \(max-width: 440px\)[\s\S]*?" + selector + r"\s*\{[^}]*grid-template-columns:\s*1fr")
         self.assertRegex(SCSS, r"\.stay-card__indicators\s*\{[^}]*display:\s*flex")
-        self.assertIn("stay-card__indicators .atlas-indicator--chip", SCSS)
+        self.assertIn("stay-card__indicators .stay-card__chip", SCSS)
 
 
     def test_caution_panels_share_background_and_severity_styles(self):
