@@ -147,11 +147,12 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn("{% include trip/daily-timeline.html days=page.days %}", self.trip)
         self.assertNotIn("| Dia | Base | Plano |", self.trip)
         self.assertEqual(len(re.findall(r"(?m)^  - day: \d+$", self.trip)), 19)
-        for base, night in (("Marrakech", "3/3"), ("Circuito Atlas–Saara", "3/3"), ("Fez", "4/4"), ("Rabat", "2/2"), ("Casablanca", "1/1")):
+        for base, night in (("Marrakech", "3/3"), ("Circuito Atlas–Saara", "3/3"), ("Fez", "4/4"), ("Rabat", "3/3"), ("Casablanca", "2/2")):
             self.assertIn(f'overnight: "{base}"', self.trip)
             self.assertIn(f'night: "{night}"', self.trip)
-        self.assertIn("saída tardia de CMN", self.trip)
-        self.assertIn("acrescentar uma noite em Casablanca", self.trip)
+        self.assertIn("Chellah e tempo livre em Rabat", self.trip)
+        self.assertIn("Mesquita Hassan II e Casablanca", self.trip)
+        self.assertIn("Casablanca → Recife", self.trip)
 
     def test_dashboard_sections_include_base_nights_and_iata_flights(self):
         self.assertRegex(self.trip, r"(?m)^#### Cidades-base e noites$")
