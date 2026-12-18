@@ -51,3 +51,72 @@ test('Egypt city tabs: content remains visible without JavaScript', async ({ bro
   }
   await context.close();
 });
+
+
+const moroccoPath = '/trip-planner/trips/marrocos/';
+
+test('Morocco visit-group tabs: five panels, keyboard and circuit header semantics', async ({ page }) => {
+  await page.goto(moroccoPath, { waitUntil: 'networkidle' });
+  const tabs = page.getByRole('tablist', { name: 'Agrupamentos de visita' });
+  const buttons = tabs.getByRole('tab');
+  await expect(buttons).toHaveCount(5);
+  await expect(buttons.nth(0)).toHaveAttribute('aria-selected', 'true');
+
+  const panelIds = [
+    'marrakech',
+    'atlas-sahara',
+    'fes',
+    'rabat',
+    'casablanca',
+  ];
+  for (const id of panelIds) {
+    const panel = page.locator('#visit-groups-panel-' + id);
+    await expect(panel).toHaveAttribute('role', 'tabpanel');
+    await expect(panel).toHaveAttribute('aria-labelledby', 'visit-groups-tab-' + id);
+    const tab = page.locator('#visit-groups-tab-' + id);
+    await expect(tab).toHaveAttribute('aria-controls', 'visit-groups-panel-' + id);
+  }
+
+  const circuitPanel = page.locator('#visit-groups-panel-atlas-sahara');
+  await expect(circuitPanel).toBeHidden();
+
+  // Measure the city-base header only while its tab is active and visible.
+  await buttons.nth(2).click();
+  const baseHeader = page.locator('#visit-groups-panel-fez .trip-city-chapter');
+  await expect(baseHeader).toBeVisible();
+  const circuitHeader = circuitPanel.locator('.trip-city-chapter--circuit');
+  const baseTitleSize = await baseHeader.locator('h3').evaluate((el) => getComputedStyle(el).fontSize);
+  const baseBackground = await baseHeader.evaluate((el) => getComputedStyle(el).backgroundColor);
+  await buttons.nth(1).click();
+  await expect(circuitPanel).toBeVisible();
+  const circuitTitleSize = await circuitHeader.locator('h3').evaluate((el) => getComputedStyle(el).fontSize);
+  const circuitBackground = await circuitHeader.evaluate((el) => getComputedStyle(el).backgroundColor);
+  expect(circuitTitleSize).toBe(baseTitleSize);
+  expect(circuitBackground).not.toBe(baseBackground);
+  await expect(circuitHeader).toHaveCount(1);
+  await expect(page.locator('.trip-visit-chapter--circuit')).toHaveCount(0);
+
+  const dayTrip = page.locator('#visit-groups-panel-fes #meknes-volubilis-visit');
+  await expect(dayTrip).toHaveCount(1);
+  await expect(dayTrip.locator('.trip-visit-chapter')).toHaveCount(1);
+  await expect(dayTrip.locator('.trip-city-chapter--circuit')).toHaveCount(0);
+  await expect(dayTrip.locator('.transport-card')).toHaveCount(1);
+});
+
+test('Morocco visit-group tabs: all panels are available in print', async ({ page }) => {
+  await page.goto(moroccoPath, { waitUntil: 'networkidle' });
+  await page.emulateMedia({ media: 'print' });
+  for (const id of ['marrakech', 'atlas-sahara', 'fes', 'rabat', 'casablanca']) {
+    await expect(page.locator('#visit-groups-panel-' + id)).toBeVisible();
+  }
+});
+
+test('Morocco visit-group tabs: all panels remain visible without JavaScript', async ({ browser }) => {
+  const context = await browser.newContext({ javaScriptEnabled: false });
+  const page = await context.newPage();
+  await page.goto(moroccoPath, { waitUntil: 'networkidle' });
+  for (const id of ['marrakech', 'atlas-sahara', 'fes', 'rabat', 'casablanca']) {
+    await expect(page.locator('#visit-groups-panel-' + id)).toBeVisible();
+  }
+  await context.close();
+});
