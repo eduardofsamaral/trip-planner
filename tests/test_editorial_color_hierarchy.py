@@ -27,22 +27,27 @@ class EditorialColorHierarchyTests(unittest.TestCase):
                 self.assertRegex(match.group(1), r"color:\s*var\(--ds-semantic-color-accent-strong\)")
 
     def test_detail_and_subsection_titles_use_muted(self):
-        selectors = (
-            ".experience-card__detail .info-section__title",
-            ".food-card__details .food-card__detail .info-section__title",
-            ".restaurant-card--compact .restaurant-card__detail .info-section__title",
-            ".restaurant-card--compact .restaurant-card__contact .info-section__title",
-            ".restaurant-card--compact .restaurant-card__sources .info-section__title",
+        # The shared InfoSection owns title color; domain modifiers only add
+        # contextual layout/icon treatment and must not duplicate that token.
+        shared_title = re.search(
+            r"\.info-section__title\s*\{([^}]*)\}", SCSS, re.S
         )
-        for selector in selectors:
-            with self.subTest(selector=selector):
-                match = re.search(
-                    re.escape(selector) + r"\s*\{([^}]*)\}", SCSS, re.S
-                )
-                self.assertIsNotNone(match, f"Missing CSS rule: {selector}")
-                self.assertRegex(match.group(1), r"color:\s*var\(--ds-semantic-color-text-secondary\)")
-        # InfoSection owns the title text directly; no nested <strong> is required.
+        self.assertIsNotNone(shared_title, "Missing shared InfoSection title rule")
+        self.assertRegex(
+            shared_title.group(1),
+            r"color:\s*var\(--ds-semantic-color-text-secondary\)",
+        )
 
+        modifiers = (
+            ".experience-card__detail .info-section__title",
+            ".food-card__detail .info-section__title",
+            ".restaurant-card__detail .info-section__title",
+            ".restaurant-card__contact .info-section__title",
+            ".restaurant-card__sources .info-section__title",
+        )
+        for selector in modifiers:
+            with self.subTest(selector=selector):
+                self.assertIn(selector, SCSS, f"Missing InfoSection modifier: {selector}")
 
     def test_food_title_matches_restaurant_title_typography(self):
         self.assertIn(
