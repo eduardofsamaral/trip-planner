@@ -479,13 +479,13 @@ O percurso turístico está organizado em painéis de primeiro nível: quatro ci
 Foto: YassirZek, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:El_Badi_Palace.jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
 {% endcapture %}
 {% capture elbadi_observation %}
-Complexo palaciano saadiano do século XVI, com pátios, pavilhões, vestígios arquitetônicos e grandes áreas abertas. A visita complementa o Palácio Bahia ao apresentar uma experiência de ruínas monumentais e escala urbana.
+Complexo palaciano histórico de grande escala, com pátios, pavilhões, vestígios arquitetônicos e áreas abertas. A visita complementa o Palácio Bahia ao apresentar uma experiência de ruínas monumentais e escala urbana.
 {% endcapture %}
 {% capture elbadi_route %}
 Percorrer os grandes pátios e vestígios do conjunto, observando a dimensão do antigo palácio e a relação entre arquitetura, jardins e espaços abertos. A visita é predominantemente ao ar livre.
 {% endcapture %}
 {% capture elbadi_access %}
-O portal oficial do Ministério da Cultura publica ingresso de 100 MAD para adulto estrangeiro. Horário de funcionamento não foi confirmado na página de bilhetes; verificar no canal oficial antes da visita. <a href="https://e-services.minculture.gov.ma/en/tickets/palais-badii" target="_blank" rel="noopener noreferrer">Ministério da Cultura — El Badi Palace</a>.
+O portal oficial do Ministério da Cultura publica ingresso de 100 MAD para adulto estrangeiro. O portal oficial informa horário de visita das 9h às 17h; reconfirmar antes da visita. <a href="https://e-services.minculture.gov.ma/en/tickets/palais-badii" target="_blank" rel="noopener noreferrer">Ministério da Cultura — El Badi Palace</a>.
 {% endcapture %}
 {% capture elbadi_care %}
 Há exposição ao sol e áreas abertas; levar água, proteção solar e calçado firme. Confirmar acessibilidade e condições do percurso diretamente, pois a gratuidade para pessoas com mobilidade reduzida não descreve o trajeto.
@@ -507,8 +507,8 @@ Agrupar com os Túmulos Saadianos e a Kasbah no mesmo setor da cidade, sem sobre
   stat1_note="Adulto estrangeiro; tarifa oficial consultada em 18/12/2026."
   stat2_label="Funcionamento"
   stat2_icon="/assets/icons/clock.svg"
-  stat2_value="Confirmar"
-  stat2_note="Horário não identificado no portal de bilhetes."
+  stat2_value="09h–17h"
+  stat2_note="Horário publicado no portal oficial; reconfirmar."
   detail1_title="O que observar"
   detail1_content=elbadi_observation
   detail2_title="Percurso e experiência"
@@ -533,7 +533,7 @@ Necrópole da dinastia saadiana, com salas funerárias ornamentadas, mármore, z
 A visita concentra-se nas salas funerárias, incluindo a Sala das Doze Colunas e os espaços associados a Lalla Messaouda. A circulação pode formar fila nos ambientes mais procurados.
 {% endcapture %}
 {% capture saad_access %}
-O portal oficial do Ministério da Cultura publica ingresso de 100 MAD para adulto estrangeiro. Horário de funcionamento não foi confirmado na página de bilhetes; verificar no canal oficial antes da visita. <a href="https://e-services.minculture.gov.ma/en/tickets/tombeaux-saadiens" target="_blank" rel="noopener noreferrer">Ministério da Cultura — Saadian Tombs</a>.
+O portal oficial do Ministério da Cultura publica ingresso de 100 MAD para adulto estrangeiro. O portal oficial informa horário de visita das 9h às 17h; reconfirmar antes da visita. <a href="https://e-services.minculture.gov.ma/en/tickets/tombeaux-saadiens" target="_blank" rel="noopener noreferrer">Ministério da Cultura — Saadian Tombs</a>.
 {% endcapture %}
 {% capture saad_care %}
 Espaços internos podem ficar congestionados. Respeitar o fluxo de visita, não tocar nas superfícies decoradas e confirmar eventuais restrições de fotografia.
@@ -555,8 +555,8 @@ Combinar com El Badi e a Kasbah em um mesmo bloco geográfico. Evitar encaixar a
   stat1_note="Adulto estrangeiro; tarifa oficial consultada em 18/12/2026."
   stat2_label="Funcionamento"
   stat2_icon="/assets/icons/clock.svg"
-  stat2_value="Confirmar"
-  stat2_note="Horário não identificado no portal de bilhetes."
+  stat2_value="09h–17h"
+  stat2_note="Horário publicado no portal oficial; reconfirmar."
   detail1_title="O que observar"
   detail1_content=saad_observation
   detail2_title="Percurso e experiência"
@@ -793,11 +793,11 @@ Foto: Manuel Heinemann, 13/03/2010, Wikimedia Commons, CC BY-SA 3.0 (também pub
     </article>
     <article class="transport-option">
       <div class="transport-option__top"><strong>Ônibus urbano</strong><span class="transport-option__tag">Alternativa econômica</span></div>
-      <p>A rede Marrakech Mobilité atende deslocamentos por corredores urbanos. O Visit Marrakech informa a linha 19 entre o aeroporto e o centro, mas horários, percurso e tarifa devem ser reconfirmados no dia; não presumir que o ônibus deixe o viajante na porta da hospedagem.</p>
+      <p>A rede Marrakech Mobilité atende deslocamentos urbanos: a tarifa publicada é 4 MAD por viagem. A linha 19 liga o aeroporto ao centro por 30 MAD, a cada 20 minutos, das 6h às 21h30. Reconfirmar horários e tarifas antes da viagem; não presumir que o ônibus deixe o viajante na porta da hospedagem.</p>
     </article>
     <article class="transport-option">
       <div class="transport-option__top"><strong>Petit taxi autorizado ou transfer do alojamento</strong><span class="transport-option__tag">Mais prático com bagagem</span></div>
-      <p>Usar para aeroporto, estação ferroviária, Guéliz, Jardim Majorelle e outros pontos fora da medina. Combinar taxímetro/preço antes da partida e confirmar o ponto de encontro quando a hospedagem estiver em rua sem acesso de veículos.</p>
+      <p>Usar para aeroporto, estação ferroviária, Guéliz, Jardim Majorelle e outros pontos fora da medina. O portal turístico publica 70 MAD de dia e 100 MAD à noite para a ligação aeroporto–centro; confirmar tarifa aplicável, taxímetro e ponto de encontro no embarque.</p>
     </article>
   </div>
   <p class="transport-card__note"><strong>Chegada:</strong> combinar previamente com a hospedagem o transfer ou o ponto de encontro acessível para malas. Evitar aceitar ofertas espontâneas de transporte ou guia. Para excursões fora da cidade, usar operador/motorista contratado com roteiro, preço e retorno definidos — isso não substitui a mobilidade urbana.</p>
@@ -1470,7 +1470,7 @@ Sítio arqueológico de cerca de sete hectares que reúne vestígios da cidade a
 Percorrer muralhas, portões, área arqueológica e jardim, seguindo a sinalização. Reservar tempo próprio para o sítio e evitar encaixá-lo como parada rápida entre outros monumentos.
 {% endcapture %}
 {% capture chellah_access %}
-O site oficial publica ingresso padrão de 70 MAD para adulto acima de 25 anos e audioguia por 120 MAD. Horário de inverno (outubro–março): 9h–18h; verão (abril–setembro): 9h–20h; Ramadã: 9h–15h. <a href="https://www.chellah.site/en/practical-information/" target="_blank" rel="noopener noreferrer">Chellah — informações práticas e tarifas</a>.
+O site oficial publica ingresso padrão de 70 MAD para adulto acima de 25 anos e audioguia por 120 MAD. Horário de inverno (outubro–março): 9h–18h; verão (abril–setembro): 9h–20h. Durante o Ramadã, a própria página oficial apresenta 9h–15h em uma seção e 9h–16h em outra; confirmar o horário vigente. <a href="https://www.chellah.site/en/practical-information/" target="_blank" rel="noopener noreferrer">Chellah — informações práticas e tarifas</a>.
 {% endcapture %}
 {% capture chellah_care %}
 Área ampla, com trechos irregulares e exposição ao sol. Levar água e calçado confortável. Acessibilidade é parcial e algumas áreas podem permanecer inacessíveis devido à preservação.
@@ -1496,7 +1496,7 @@ Dedicar um bloco próprio durante as duas noites em Rabat. Combinar com outros m
   stat3_label="Funcionamento"
   stat3_icon="/assets/icons/clock.svg"
   stat3_value="09h–18h / 20h"
-  stat3_note="Inverno / verão; Ramadã 09h–15h."
+  stat3_note="Inverno / verão; Ramadã com divergência na página oficial (09h–15h ou 09h–16h), confirmar."
   action_url="https://www.chellah.site/en/practical-information/"
   action_label="Informações oficiais"
   detail1_title="O que observar"
