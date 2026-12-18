@@ -56,7 +56,7 @@ test('Morocco: attraction images have meaningful alt text and visible credits', 
     for (let index = 0; index < await cards.count(); index += 1) {
       const card = cards.nth(index);
       const image = card.locator('img').first();
-      await expect(image).toHaveAttribute('alt', /\\S+/);
+      await expect(image).toHaveAttribute('alt', /\S+/);
       await expect(card.locator('figcaption').first()).toBeVisible();
     }
   }
