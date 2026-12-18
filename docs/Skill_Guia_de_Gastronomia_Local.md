@@ -383,3 +383,10 @@ O Egito permanece como piloto. Não migrar automaticamente outros roteiros para 
 - **3.19 — 16/12/2026:** subseções de restaurantes separadas em oferta/menu, funcionamento, preços e pagamento; conteúdo longo deve usar Markdown com quebras reais, nunca sequências literais `\\n` em parâmetros Liquid.
 
 - **3.20 — 17/12/2026:** alinha os detalhamentos de pratos ao contrato semântico de `InfoSection` e torna explícita a posição externa e sempre visível dos alertas alimentares.
+
+
+## Contratos visuais compartilhados — atualização 18/12/2026
+
+- Chips de metadados em pratos/bebidas e restaurantes são compostos por `components/chip.html`; manter os modificadores de domínio e a diferença entre os respectivos conteúdos.
+- Indicadores informativos de restaurantes continuam usando `components/indicator.html`, com rótulo, valor e nota à esquerda e ícone à direita.
+- Não usar Indicator para chips gastronômicos. Não duplicar marcação de Chip nos cards.
