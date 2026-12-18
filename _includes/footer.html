@@ -29,8 +29,9 @@
         {%- if site.data.build %}
           <p class="site-version">
             <strong>Versão {{ site.data.build.version | escape }}</strong>
-            <span>Publicado em {{ site.data.build.built_at | date: "%d/%m/%Y às %H:%M UTC" }}</span>
+            <span>Build gerado em {{ site.data.build.built_at | date: "%d/%m/%Y às %H:%M UTC" }}</span>
             <span>Commit <a href="{{ site.data.build.commit_url }}">{{ site.data.build.short_sha | escape }}</a></span>
+            <span><a href="{{ site.data.build.run_url }}">Detalhes da publicação</a></span>
           </p>
         {%- endif %}
       </div>
