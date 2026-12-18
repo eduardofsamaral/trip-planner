@@ -6,6 +6,11 @@ countries: ["México"]
 status: "em_avaliacao"
 start_city: "Recife"
 end_city: "Recife"
+cover_image: "https://commons.wikimedia.org/wiki/Special:FilePath/Cenote_Ik-Kil.jpg?width=1200"
+cover_alt: "Cenote Ik-Kil, próximo a Chichén Itzá, na península de Yucatán"
+cover_credit: "Laredawg"
+cover_source: "https://commons.wikimedia.org/wiki/File:Cenote_Ik-Kil.jpg"
+cover_license: "CC BY-SA 4.0"
 ---
 
 # Viagem 7 --- México: Yucatán, Chichén Itzá e cenotes
