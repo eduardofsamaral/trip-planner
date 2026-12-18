@@ -1,24 +1,23 @@
-{%- assign info_class = include.class | default: "" -%}
-{%- assign info_title_class = include.title_class | default: "" -%}
-{%- assign info_content_class = include.content_class | default: "" -%}
+{%- assign info_modifier = include.modifier | default: "" -%}
 {%- assign info_title_tag = include.title_tag | default: "p" -%}
 {%- unless info_title_tag == "p" or info_title_tag == "h2" or info_title_tag == "h3" or info_title_tag == "h4" or info_title_tag == "h5" or info_title_tag == "h6" -%}{%- assign info_title_tag = "p" -%}{%- endunless -%}
-{%- assign info_layout = include.layout | default: "stack" -%}
+{%- assign info_content_layout = include.content_layout | default: "stack" -%}
+{%- unless info_content_layout == "stack" or info_content_layout == "inline" -%}{%- assign info_content_layout = "stack" -%}{%- endunless -%}
 {%- assign info_variant = include.variant | default: "default" -%}
 {%- unless info_variant == "default" or info_variant == "highlight" -%}{%- assign info_variant = "default" -%}{%- endunless -%}
 {%- assign info_layout_class = "info-section--layout-stack" -%}
-{%- if info_layout == "inline" -%}{%- assign info_layout_class = "info-section--layout-inline" -%}{%- endif -%}
-{%- if include.title and include.content -%}
-<div class="info-section info-section--{{ info_variant }} {{ info_layout_class }} {{ info_class | escape }}">
+{%- if info_content_layout == "inline" -%}{%- assign info_layout_class = "info-section--layout-inline" -%}{%- endif -%}
+{%- if include.title and include.content_html -%}
+<div class="info-section info-section--{{ info_variant }} {{ info_layout_class }} {{ info_modifier | escape }}">
   {%- case info_title_tag -%}
-    {%- when "h2" -%}<h2 class="info-section__title {{ info_title_class | escape }}">
-    {%- when "h3" -%}<h3 class="info-section__title {{ info_title_class | escape }}">
-    {%- when "h4" -%}<h4 class="info-section__title {{ info_title_class | escape }}">
-    {%- when "h5" -%}<h5 class="info-section__title {{ info_title_class | escape }}">
-    {%- when "h6" -%}<h6 class="info-section__title {{ info_title_class | escape }}">
-    {%- else -%}<p class="info-section__title {{ info_title_class | escape }}">
+    {%- when "h2" -%}<h2 class="info-section__title">
+    {%- when "h3" -%}<h3 class="info-section__title">
+    {%- when "h4" -%}<h4 class="info-section__title">
+    {%- when "h5" -%}<h5 class="info-section__title">
+    {%- when "h6" -%}<h6 class="info-section__title">
+    {%- else -%}<p class="info-section__title">
   {%- endcase -%}
-    {%- if include.icon -%}<img src="{{ include.icon | relative_url }}" alt="" aria-hidden="true">{%- endif -%}
+    {%- if include.icon_src -%}<img src="{{ include.icon_src | relative_url }}" alt="" aria-hidden="true">{%- endif -%}
     <strong>{{ include.title | escape }}</strong>
   {%- case info_title_tag -%}
     {%- when "h2" -%}</h2>
@@ -28,6 +27,6 @@
     {%- when "h6" -%}</h6>
     {%- else -%}</p>
   {%- endcase -%}
-  <div class="info-section__content {{ info_content_class | escape }}">{{ include.content }}</div>
+  <div class="info-section__content">{{ include.content_html }}</div>
 </div>
 {%- endif -%}
