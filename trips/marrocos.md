@@ -4,6 +4,7 @@ title: "Marrocos"
 region: "África"
 countries: ["Marrocos"]
 status: "em_planejamento"
+publication: "marked"
 season: "Outono de 2027"
 duration_nights: 13
 start_city: "Recife"
@@ -156,6 +157,8 @@ transfers:
     label: "Trem ONCF"
     status: "Horários a confirmar"
 ---
+<!-- PUBLIC:START -->
+
 ## Visão geral da viagem
 
 ### Decidir se vale a pena
@@ -271,6 +274,8 @@ A seleção deve priorizar localização prática e segura, conforto funcional e
 - Café da manhã e outras comodidades somente como diferenciais se compensarem no custo total e na logística.
 
 **Estado da pesquisa:** ainda não há shortlist de estabelecimentos individualmente verificados neste documento. As áreas acima são critérios de busca, não recomendações de hotéis ou reservas. Preços finais e configurações devem ser confirmados antes da compra.
+
+<!-- PUBLIC:END -->
 
 ## Roteiro por agrupamento de visita
 
@@ -893,7 +898,9 @@ As fichas ilustradas abaixo descrevem pratos e bebidas. A ficha de um restaurant
 - **Casablanca:** r’fissa, peixe e frutos do mar, tajines e pastelaria marroquina; confirmar no menu de cada estabelecimento.
 - **Nota prática:** perguntar sobre amendoim, frutos secos, gergelim e laticínios em doces e molhos; confirmar água engarrafada e ingredientes com o operador do Saara. Cuscuz é tradicionalmente servido em muitas casas às sextas-feiras, mas a oferta diária varia.
 </article>
-<details class="trip-reference-details">
+<!-- PUBLIC:END -->
+
+<details class="trip-reference-details" markdown="1">
 <summary>Auditoria editorial das imagens de pratos e estabelecimentos</summary>
 
 #### Auditoria das imagens de pratos e estabelecimentos
@@ -909,11 +916,9 @@ As fotografias atualmente incorporadas nesta seção são **imagens de pratos ou
 
 </details>
 
-<!-- PUBLIC:END -->
-
 ## Planejamento transversal — hospedagem e ingressos
 
-<details class="trip-reference-details">
+<details class="trip-reference-details" markdown="1">
 <summary>Matriz operacional de acesso e modalidades de visita</summary>
 
 ### Matriz de acesso e modalidades de visita
@@ -949,6 +954,8 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 </details>
 
 ## Planejamento da viagem
+
+<!-- PUBLIC:START -->
 
 ### Roteiro diário de referência
 
@@ -1143,7 +1150,11 @@ O roteiro definido contempla 3 noites em Marrakech, 3 noites durante a excursão
 
 **Próxima etapa:** definir datas aproximadas de ida e volta (por exemplo, 1–17 de outubro de 2027) para cotar o multi-city em mecanismos de busca e ajustar hospedagens à disponibilidade real. Atualizar os ingressos novamente antes da compra, pois os preços de 2026 não são garantia para 2027.
 
+<!-- PUBLIC:END -->
+
 ## Preparação e informações práticas
+
+<!-- PUBLIC:START -->
 
 ### Documentos, vistos e regras de entrada
 
@@ -1302,6 +1313,8 @@ As referências de passagens (KAYAK/Trip.com), excursão, ingressos e câmbio fo
 - Reconfirmar preços de atrações, horários, trens ONCF, vistos, segurança, clima do Atlas e contatos de emergência antes de reservar.
 - Manter Essaouira e Chefchaouen como extensões não incluídas até decisão expressa; qualquer inclusão exige recalcular duração e orçamento.
 - Verificar se a margem de 17–18 dias será necessária após a escolha dos voos.
+
+<!-- PUBLIC:END -->
 
 ### Histórico de alterações
 
