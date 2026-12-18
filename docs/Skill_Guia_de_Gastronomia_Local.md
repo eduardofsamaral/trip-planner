@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.25  
+**Versão:** 3.26  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -251,7 +251,7 @@ Usar o include independente `trip/restaurant-card.html`. Não passar `type` nem 
 ### 10.2.4 Disclosure de restaurantes com subseções estruturadas
 
 - O toggle “Menu e informações práticas” deve seguir a mesma linguagem visual e interação de “Ingredientes, experiência e onde encontrar” (linha divisória, resumo textual simples e sinal +/−), mantendo HTML, classes estruturais e CSS próprios do componente de restaurante.
-- O conteúdo deve usar uma grade própria de até quatro subseções responsivas, com títulos fixos e nesta ordem: “Oferta e menu”, “Funcionamento”, “Preços” e “Pagamento”. Horários, valores/faixas e meios de pagamento são assuntos independentes e não devem ser agrupados em um único bloco. Omitir apenas a subseção sem informação útil, sem renomear as demais nem deslocar seu conteúdo para outra categoria.
+- O conteúdo deve usar uma grade própria de até quatro subseções responsivas, com títulos fixos e nesta ordem: “Oferta e menu”, “Preços”, “Funcionamento” e “Pagamento”. Horários, valores/faixas e meios de pagamento são assuntos independentes e não devem ser agrupados em um único bloco. Omitir apenas a subseção sem informação útil, sem renomear as demais nem deslocar seu conteúdo para outra categoria.
 - Endereço/contato e fontes ficam em blocos próprios abaixo da grade, sem serem comprimidos no mesmo parágrafo das subseções. Usar classes próprias do restaurante (`restaurant-card__contact` e `restaurant-card__sources`), com título semântico, borda neutra, fundo discreto e parágrafos/listas Markdown; não reutilizar os blocos `food-card__where`/`food-card__links` dos pratos.
 - Não repetir “Menu e informações práticas” como título interno. O summary nomeia o conjunto; os títulos dos blocos nomeiam cada assunto.
 - Separar cada assunto em parágrafos Markdown reais; não condensar todo o conteúdo num único parâmetro/linha. Em includes Liquid, não inserir sequências literais `\\n` ou `\\n\\n` em strings entre aspas: usar blocos Liquid de captura com nome de variável e quebras reais de linha, ou parâmetros Markdown em linhas reais, para que `markdownify` receba parágrafos de verdade. Como esta Skill também é publicada pelo Jekyll, não escrever delimitadores Liquid literais no texto da documentação.
@@ -383,6 +383,7 @@ Alertas alimentares, alergênicos e restrições devem usar `components/alert.ht
 - **3.18 — 18/12/2026:** “Onde encontrar” dos pratos passa a compor `InfoSection` na variante `highlight`, mantendo a distinção entre pistas de procura e oferta confirmada.
 - **3.21 — 18/12/2026:** esclarece que `highlight` enfatiza orientação de busca, não disponibilidade confirmada; alertas alimentares continuam em Alert e fora de disclosures.
 - **3.24 — 18/12/2026:** consolida “Onde encontrar” como único título e termo editorial para a seção dos pratos; mantém separadas oferta confirmada, oferta indicada e pistas de busca.
+- **3.26 — 18/12/2026:** prioriza oferta e preço antes de funcionamento no RestaurantCard, mantendo contato antes de pagamento e fontes ao final.
 - **3.25 — 18/12/2026:** fixa o vocabulário e a ordem das subseções de FoodCard e RestaurantCard; variações de conteúdo não geram variações de título.
 
 
