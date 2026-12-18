@@ -145,9 +145,9 @@ A entrega visual deve começar pela recomendação territorial e não pelo catá
 Contrato da ficha:
 - nome e micro-região/delimitação;
 - papel territorial: recomendada, alternativa, condicional, experiência/visita ou não recomendada como base;
-- acesso e posição no roteiro, com percursos porta a porta quando disponíveis;
-- conveniência cotidiana (alimentação, comércio, farmácias, transporte e serviços);
-- limitações e deslocamentos, como terceiro indicador factual do card;
+- **Acesso e posição no roteiro**, com percursos porta a porta quando disponíveis;
+- **Conveniência cotidiana** (alimentação, comércio, farmácias, transporte e serviços);
+- **Limitações e deslocamentos**, como terceiro indicador factual do card; esses três títulos são fixos em todos os RegionCards;
 - fontes e data de consulta no texto de apoio ou referência adjacente.
 
 Regras:
