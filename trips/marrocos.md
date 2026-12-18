@@ -405,6 +405,15 @@ Foto: Manuel Heinemann, 13/03/2010, Wikimedia Commons, CC BY-SA 3.0 (também pub
 - Tizi n'Tichka, Aït Ben Haddou/Ouarzazate, Vale do Dades, Gargantas de Todra, Merzouga/Erg Chebbi e Vale do Ziz.
 - Visitas integradas ao circuito itinerante de quatro dias, não bate-voltas desde Marrakech ou Fez.
 
+**Sequência de referência do circuito:**
+
+1. **Dia 1 — Marrakech → Alto Atlas → Aït Ben Haddou → região de Ouarzazate/Dades.** Cruzar o Tizi n'Tichka e visitar o ksar de Aït Ben Haddou. A direção pode somar aproximadamente 6–7 horas até a região de pernoite, sem contar paradas; sair cedo e não transformar chegada noturna em meta.
+2. **Dia 2 — Dades → Gargantas de Todra → Merzouga.** Estimar 4–5 horas de direção antes das paradas para mirantes, caminhada e almoço. A chegada a Merzouga depende do ritmo do grupo; confirmar como será o acesso final ao acampamento.
+3. **Dia 3 — Merzouga e Erg Chebbi.** Reservar tempo para a experiência nas dunas e para o acampamento. Atividades com camelo são opcionais; confirmar alternativa a pé/4x4, refeições, banheiro, água e condições da tenda.
+4. **Dia 4 — Merzouga → Vale do Ziz → Midelt/Ifrane → Fez.** Dia longo, com cerca de 7–8 horas de estrada efetiva, podendo aumentar com paradas, refeições e trânsito. Não marcar voo ou trem de Fez no mesmo dia.
+
+**Pendência importante de hospedagem:** o roteiro prevê três noites no pacote, mas a documentação atual identifica claramente apenas a região de Ouarzazate/Dades e o acampamento em Merzouga. A localização e a configuração da terceira noite ainda não estão suficientemente especificadas. Exigir do operador, antes de contratar, o nome e endereço de cada uma das três hospedagens, tipo de quarto/tenda e confirmação de banheiro privativo dentro da unidade.
+
 Valores e pendências de ingressos estão no planejamento transversal e no orçamento detalhado.
 
 - Merzouga/Erg Chebbi é a opção de dunas mais associada à experiência clássica do Saara nesta rota. Não confundir com Agafay, que é uma região árida próxima de Marrakech e não oferece o mesmo cenário de dunas do Saara.
@@ -803,6 +812,8 @@ Visita no Dia 15, durante a única noite em Casablanca, condicionada ao horário
 
 ### Créditos e licenças das atrações
 
+- **Mesquita Koutoubia, Marrakech (galeria):** Maesi64, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Koutoubia_Mosque_-_01.jpg), CC0 1.0.
+- **Aït Ben Haddou (galeria):** Zuuhair, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ait_ben_hadou.jpg), CC BY-SA 4.0.
 - **Palácio Bahia, Marrakech:** Adam Harangozó, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bahia_Palace_001.jpg), CC BY-SA 4.0.
 - **Erg Chebbi, Merzouga:** ThartmannWiki, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Erg_Chebbi.jpg), CC BY-SA 4.0.
 - **Medina de Fez:** Yuliya Boda, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Medina_of_Fez.jpg), CC BY-SA 4.0.
