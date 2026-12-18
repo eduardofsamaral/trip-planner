@@ -43,13 +43,7 @@ jobs:
           sha = os.environ["GITHUB_SHA"]
           repository = os.environ["GITHUB_REPOSITORY"]
           run_id = os.environ["GITHUB_RUN_ID"]
-          event_path = os.environ.get("GITHUB_EVENT_PATH")
-          built_at = None
-          if event_path and Path(event_path).exists():
-              event = json.loads(Path(event_path).read_text(encoding="utf-8"))
-              built_at = (event.get("head_commit") or {}).get("timestamp")
-          if not built_at:
-              built_at = datetime.datetime.now(datetime.timezone.utc).isoformat()
+          built_at = datetime.datetime.now(datetime.timezone.utc).isoformat()
           data = {
               "version": version,
               "built_at": built_at,
