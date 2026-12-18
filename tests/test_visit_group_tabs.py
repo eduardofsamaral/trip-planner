@@ -250,7 +250,7 @@ class VisitGroupTabsTests(unittest.TestCase):
             caption = caption_block.group(1)
             self.assertIn("Wikimedia Commons", caption, caption_name)
             self.assertRegex(caption, r"CC BY(?:-SA)?|CC0|Public domain")
-            self.assertRegex(caption, r"""href=["']https://commons[.]wikimedia[.]org/wiki/File/""")
+            self.assertRegex(caption, r"""href=["']https://commons[.]wikimedia[.]org/wiki/File:""")
 
 
     def test_every_experience_card_has_estimated_duration_and_required_sections(self):
