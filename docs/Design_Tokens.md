@@ -209,7 +209,7 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 
 ## 9. Base visual compartilhada dos indicadores
 
-- Usar exclusivamente `_includes/trip/indicator.html` para indicadores informativos.
+- Usar exclusivamente `_includes/components/indicator.html` para indicadores informativos.
 - Texto à esquerda; ícone à direita, alinhado ao topo; nota auxiliar abaixo do valor, alinhada à coluna textual.
 - Fundo `--ds-semantic-color-surface-card`, borda `--ds-semantic-color-border-subtle`, raio `--ds-semantic-radius-lg` e fonte funcional `--ds-semantic-font-family-body`.
 - Grades responsivas compartilhadas; textos longos quebram dentro do próprio indicador sem sobrepor vizinhos.
@@ -237,11 +237,11 @@ Os SVGs mantêm o arquivo-fonte em `24 × 24`, mas o tamanho de exibição é co
 
 
 ## Sistema único de indicadores — vigente
-- Estrutura única: `_includes/trip/indicator.html`; classes `.atlas-indicator*`.
+- Estrutura única: `_includes/components/indicator.html`; classes `.atlas-indicator*`.
 - Texto (rótulo, valor e nota) à esquerda; ícone à direita, alinhado ao topo. A nota fica abaixo do valor, alinhada à coluna textual.
 - Fundo `--ds-semantic-color-surface-card`, borda `--ds-semantic-color-border-subtle`, raio `--ds-semantic-radius-lg`, padding uniforme e fonte funcional `--ds-semantic-font-family-body`.
 - A variante `compact` reduz densidade sem alterar a estrutura ou a posição do ícone. Chips decorativos de metadados de pratos não são indicadores decisórios.
-- Grades de atrações, indicadores de restaurantes e indicadores de hospedagem usam o mesmo componente e comportamento responsivo. **Os fatos de pratos e bebidas não entram nessa grade:** permanecem como chips decorativos próprios do `food-card`, com ícone à esquerda, texto em linha, formato de cápsula e fundo `--ds-semantic-color-surface-soft`. Não aplicar `.atlas-indicator` nem `trip/indicator.html` aos chips gastronômicos.
+- Grades de atrações, indicadores de restaurantes e indicadores de hospedagem usam o mesmo componente e comportamento responsivo. **Os fatos de pratos e bebidas não entram nessa grade:** permanecem como chips decorativos próprios do `food-card`, com ícone à esquerda, texto em linha, formato de cápsula e fundo `--ds-semantic-color-surface-soft`. Não aplicar `.atlas-indicator` nem `components/indicator.html` aos chips gastronômicos.
 
 
 ## Painéis de atenção, condições e pendências
