@@ -275,7 +275,7 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertIn('info_variant == "highlight"', info)
         self.assertIn('variant="highlight" title=include.where_title', food)
         self.assertNotIn('food-card__where', food)
-        self.assertIn('.info-section--highlight {', SCSS)
+        self.assertIn('.info-section.info-section--highlight {', SCSS)
         self.assertIn('border-left: 3px solid var(--ds-semantic-color-accent)', SCSS)
         self.assertIn('.info-section--highlight .info-section__title', SCSS)
 
@@ -315,13 +315,13 @@ class SharedVisualContractTests(unittest.TestCase):
 
     def test_food_card_uses_info_section_and_keeps_food_alert_outside_disclosure(self):
         food = (ROOT / "_includes" / "trip" / "food-card.html").read_text(encoding="utf-8")
-        self.assertEqual(food.count("include trip/info-section.html"), 2)
+        self.assertEqual(food.count("include trip/info-section.html"), 3)
         details_start = food.index('<details class="food-card__more">')
         details_end = food.index("</details>", details_start)
         caution = food.index('class="food-card__caution" severity="warning"')
         self.assertGreater(caution, details_end)
         self.assertNotIn("include.caution", food[details_start:details_end])
-        self.assertIn("food-card__where", food)
+        self.assertIn('variant="highlight" title=include.where_title', food)
         self.assertIn("food-card__links", food)
 
     def test_dom_validator_accepts_info_section_heading_and_neutral_title_contract(self):
