@@ -433,6 +433,12 @@ O contrato visual deve manter alinhamento central, espaçamento interno consiste
 
 **Histórico:** **1.7 — 18/12/2026:** simplifica Chip para ícone decorativo opcional e texto principal obrigatório, removendo texto auxiliar e suporte a segunda linha.
 
+**Seleção de variante de InfoSection**
+- `default` é o padrão para conteúdo descritivo, factual e operacional.
+- `highlight` é ênfase informativa para orientação contextual (por exemplo, localização de oferta e integração de uma atração ao roteiro), não um estado de risco.
+- A seleção pertence ao componente de domínio; o componente visual não infere intenção pelo conteúdo.
+- Não usar `highlight` para substituir Alert nem para elevar visualmente todos os campos de um card. Preço, horários, contato, fontes e condições comparativas permanecem `default` salvo orientação explícita com propósito próprio.
+
 ### Alert e InfoSection — contratos visuais consolidados
 
 **Alert**
