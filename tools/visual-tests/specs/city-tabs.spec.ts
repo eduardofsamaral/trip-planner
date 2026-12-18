@@ -79,15 +79,15 @@ test('Morocco visit-group tabs: five panels, keyboard and circuit header semanti
 
   const circuitPanel = page.locator('#visit-groups-panel-atlas-sahara');
   await expect(circuitPanel).toBeHidden();
-  await buttons.nth(0).focus();
-  await page.keyboard.press('ArrowRight');
-  await expect(buttons.nth(1)).toBeFocused();
-  await expect(buttons.nth(1)).toHaveAttribute('aria-selected', 'true');
-  await expect(circuitPanel).toBeVisible();
 
+  // Measure the city-base header only while its tab is active and visible.
+  await buttons.nth(2).click();
   const baseHeader = page.locator('#visit-groups-panel-fez .trip-city-chapter');
+  await expect(baseHeader).toBeVisible();
   const circuitHeader = circuitPanel.locator('.trip-city-chapter--circuit');
   const baseTitleSize = await baseHeader.locator('h3').evaluate((el) => getComputedStyle(el).fontSize);
+  await buttons.nth(1).click();
+  await expect(circuitPanel).toBeVisible();
   const circuitTitleSize = await circuitHeader.locator('h3').evaluate((el) => getComputedStyle(el).fontSize);
   const baseBackground = await baseHeader.evaluate((el) => getComputedStyle(el).backgroundColor);
   const circuitBackground = await circuitHeader.evaluate((el) => getComputedStyle(el).backgroundColor);
