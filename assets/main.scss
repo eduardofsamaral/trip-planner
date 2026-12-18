@@ -2054,7 +2054,7 @@ img { border-radius: 12px; }
 .trip-visit-chapter__badge { flex: 0 0 auto; padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm); border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-strong); border-radius: var(--ds-semantic-radius-pill); color: var(--ds-semantic-color-text-primary); background: var(--ds-semantic-color-surface-card); font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-bold); line-height: var(--ds-semantic-line-height-compact); }
 .trip-visit-chapter__identity { min-width: 0; }
 .trip-visit-chapter__copy { min-width: 0; }
-.trip-visit-chapter h5 { margin: 0; color: var(--ds-semantic-color-text-primary); font-family: var(--ds-semantic-font-family-display); font-size: var(--ds-semantic-font-size-heading-card); font-weight: var(--ds-semantic-font-weight-semibold); line-height: var(--ds-semantic-line-height-tight); letter-spacing: var(--ds-semantic-letter-spacing-emphasis); text-transform: none; }
+.trip-visit-chapter h3 { margin: 0; color: var(--ds-semantic-color-text-primary); font-family: var(--ds-semantic-font-family-display); font-size: var(--ds-semantic-font-size-heading-card); font-weight: var(--ds-semantic-font-weight-semibold); line-height: var(--ds-semantic-line-height-tight); letter-spacing: var(--ds-semantic-letter-spacing-emphasis); text-transform: none; }
 .trip-visit-chapter__copy > p { margin: var(--ds-semantic-space-2xs) 0 0; color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-sm); line-height: var(--ds-semantic-line-height-compact); }
 .trip-visit-chapter__route { display: inline-flex; align-items: center; gap: var(--ds-semantic-space-xs); max-width: 100%; margin: var(--ds-semantic-space-sm) 0 0; padding: var(--ds-semantic-space-xs) var(--ds-semantic-space-sm); border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-neutral); border-radius: var(--ds-semantic-radius-sm); color: var(--ds-semantic-color-text-primary); background: var(--ds-semantic-color-surface-card); font-size: var(--ds-semantic-font-size-xs); line-height: var(--ds-semantic-line-height-compact); }
 .trip-visit-chapter__route img { display: block; width: 15px; height: 15px; margin: 0; border-radius: 0; }
@@ -2068,7 +2068,7 @@ img { border-radius: 12px; }
 .visit-card__details { display: grid; gap: var(--ds-semantic-space-sm); padding-top: var(--ds-semantic-space-sm); }
 @media (max-width: 600px) {
   .trip-visit-chapter { padding: var(--ds-semantic-space-md); }
-  .trip-visit-chapter h5 { font-size: var(--ds-semantic-font-size-heading-card); }
+  .trip-visit-chapter h3 { font-size: var(--ds-semantic-font-size-heading-card); }
   .visit-card__stats { padding-right: var(--ds-semantic-space-md); padding-left: var(--ds-semantic-space-md); }
   .visit-card__summary { margin-right: var(--ds-semantic-space-md); margin-left: var(--ds-semantic-space-md); }
   .visit-card__transport { margin-right: var(--ds-semantic-space-md); margin-left: var(--ds-semantic-space-md); }
