@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 1.9  
+**Versão:** 2.0  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -327,3 +327,19 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 **Validação:** testar os três consumidores em desktop e mobile, incluindo textos longos, notas em linha adicional, quebra sem truncamento, alinhamento do ícone e acessibilidade. O teste estrutural deve verificar a reutilização do include e a ausência de estilos locais conflitantes.
 
 **Histórico:** **1.9 — 18/12/2026:** registra o contrato visual unificado de Chip e sua distinção funcional de Indicator.
+
+## 1.8 Contrato definitivo de Chip: ícone e texto principal
+
+**Implementação:** `_includes/components/chip.html`.
+
+**Consumidores:** FoodCard, RestaurantCard e StayCard.
+
+**Conteúdo:** texto principal obrigatório e ícone decorativo opcional. Não há suporte a nota, descrição, legenda auxiliar, segundo valor ou segunda linha. A marcação não aceita parâmetro `note` e não renderiza `atlas-chip__note`.
+
+**Acessibilidade:** o ícone é decorativo (`alt=""`, `aria-hidden="true"`). O texto principal é a informação visível; rótulos de categoria podem integrar o nome acessível e o tooltip sem se tornarem conteúdo visual extra.
+
+**Responsabilidade do domínio:** explicações, ressalvas, condições e dados complementares permanecem nos conteúdos próprios de FoodCard, RestaurantCard e StayCard. Não condensar informação decisória em Chip.
+
+**Validação:** verificar ausência de parâmetros e seletores de nota, alinhamento vertical do ícone e texto, espaçamento consistente entre chips e comportamento responsivo. Indicator continua reservado a informação estruturada com rótulo, valor, nota e ícone contextual.
+
+**Histórico:** **2.0 — 18/12/2026:** elimina texto auxiliar do contrato de Chip e documenta sua composição exclusivamente com ícone e texto principal.
