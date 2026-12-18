@@ -451,6 +451,7 @@ O contrato visual deve manter alinhamento central, espaçamento interno consiste
 - Usar `trip/info-section.html` para subseções com título e conteúdo próprios.
 - Título e conteúdo são obrigatórios; tag aceita somente `p` ou headings `h2` a `h6`, com fallback seguro para `p`.
 - Layout aceita `stack` (padrão) ou `inline`; qualquer valor desconhecido retorna a `stack`.
-- `variant` aceita `default` (padrão) ou `highlight`; valores desconhecidos retornam a `default`. `highlight` enfatiza orientação/contexto informativo com superfície suave e borda lateral de acento, sem semântica de alerta.\n- Classe adicional serve somente à composição do domínio. O componente não decide conteúdo, ordem, quantidade, ícone ou hierarquia editorial.
+- `variant` aceita `default` (padrão) ou `highlight`; valores desconhecidos retornam a `default`. `highlight` enfatiza orientação/contexto informativo com superfície suave e borda lateral de acento, sem semântica de alerta.
+- Classe adicional serve somente à composição do domínio. O componente não decide conteúdo, ordem, quantidade, ícone ou hierarquia editorial.
 - Conteúdo HTML é slot confiável preparado pelo chamador; não passar texto não sanitizado de fontes externas.
 
