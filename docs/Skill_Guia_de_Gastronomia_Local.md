@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.24  
+**Versão:** 3.25  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -219,6 +219,16 @@ Ordem e conteúdo:
 
 A ficha deve permanecer compacta e visualmente subordinada às fichas de atrações. Não repetir no card do prato toda a ficha do restaurante.
 
+### 10.1.1 Contrato fixo de subseções de pratos e bebidas
+
+Todos os FoodCards do tipo prato/bebida usam os mesmos títulos, nesta ordem, omitindo somente o bloco sem conteúdo útil:
+
+1. **Composição** — ingredientes, preparo, variações e composição tradicional ou confirmada.
+2. **Consumo e experiência** — como pedir/consumir, ocasião, acompanhamentos, serviço e etiqueta cultural pertinente.
+3. **Onde encontrar** — estabelecimentos, mercados, regiões e pistas de busca, com o nível de evidência explícito.
+
+Não alternar “Composição” com “O que leva”, nem “Consumo e experiência” com “Como pedir” ou outros sinônimos. Fontes/canais e alertas continuam em estruturas próprias, não como substitutos dessas subseções. A omissão de um bloco não autoriza renomear o seguinte nem alterar sua posição.
+
 ### 10.2 Ficha própria de restaurante ou mercado
 
 Usar o include independente `trip/restaurant-card.html`. Não passar `type` nem reutilizar a lógica condicional de `trip/food-card.html`; cada componente possui estrutura e parâmetros próprios.
@@ -373,6 +383,7 @@ Alertas alimentares, alergênicos e restrições devem usar `components/alert.ht
 - **3.18 — 18/12/2026:** “Onde encontrar” dos pratos passa a compor `InfoSection` na variante `highlight`, mantendo a distinção entre pistas de procura e oferta confirmada.
 - **3.21 — 18/12/2026:** esclarece que `highlight` enfatiza orientação de busca, não disponibilidade confirmada; alertas alimentares continuam em Alert e fora de disclosures.
 - **3.24 — 18/12/2026:** consolida “Onde encontrar” como único título e termo editorial para a seção dos pratos; mantém separadas oferta confirmada, oferta indicada e pistas de busca.
+- **3.25 — 18/12/2026:** fixa o vocabulário e a ordem das subseções de FoodCard e RestaurantCard; variações de conteúdo não geram variações de título.
 
 
 - **3.18 — 16/12/2026:** tipografia unificada nos chips de restaurantes, comidas e hospedagem: fonte do corpo, 0,75rem, peso 650, line-height 1,35 e cor verde-escura de destaque. A diferença de função pode preservar estruturas, fundos e espaçamentos próprios, mas não tamanhos ou cores de texto divergentes.
