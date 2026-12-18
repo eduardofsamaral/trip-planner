@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 2.5  
+**Versão:** 2.6  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -58,7 +58,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Estados/interação:** conteúdo complementar pode usar disclosure; alergênicos, restrições e riscos alimentares devem ficar diretamente visíveis no fluxo principal.
 - **Responsividade/acessibilidade:** imagem e texto devem reorganizar-se sem perda de conteúdo; fallback deve preservar proporção; chips precisam de nome compreensível e quebra de linha.
 - **Relações:** usa `Chip`, `Alert` e, quando necessário, `Disclosure`; pode compor `InfoSection` para agrupar informações complementares que tenham título, ícone contextual e conteúdo próprio, sem converter metadados compactos ou alertas em subseções.
-- **Legado identificado: a implementação consultada coloca `caution` dentro de `details`; isso contraria o contrato e deve ser corrigido na migração de componentes, com teste estrutural de regressão.
+- **Implementação alinhada ao contrato:** `caution` é renderizado fora de `details`, por meio do componente visual `Alert`, mantendo alergênicos, restrições e riscos alimentares diretamente visíveis.
 
 #### RestaurantCard — restaurante
 - **Natureza:** componente de domínio.
@@ -90,12 +90,11 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Estrutura e hierarquia:** superfície, borda, raio, padding e composição externa. Não define cabeçalho, subseções, campos, estados de pesquisa ou conteúdo.
 - **Relações:** pode envolver componentes de domínio distintos, como `RestaurantCard` e `StayCard`, sem os unificar.
 
-#### EntityHeader — contrato visual de cabeçalho
-- **Natureza:** componente visual.
-- **Estado e referência:** padrão visual compartilhado documentado entre `RestaurantCard` e `StayCard`; extração independente não implementada.
-- **Finalidade/contexto:** manter consistentes a identificação e a entrada visual de estabelecimentos de domínios distintos.
-- **Estrutura:** imagem/fallback, nome, localização, canais pertinentes e metadados compactos (`Chip`) quando houver dados.
-- **Limites:** não compartilhar subseções, dados de domínio, estados, regras de pesquisa ou composição integral dos cards.
+#### EntityHeader — padrão visual de cabeçalho
+- **Natureza:** padrão de composição, não componente independente.
+- **Estado e referência:** padrão documentado e validado nos cabeçalhos de `RestaurantCard` e `StayCard`; extração em include próprio não aprovada nesta etapa.
+- **Decisão de arquitetura:** manter a consistência dos papéis visuais (mídia, identidade, localização, canais e metadados) sem forçar uma API única. Os dois domínios têm estruturas e condições próprias: restaurante pode apresentar canais de site/menu/reserva e tag contextual; hospedagem apresenta canais/fontes e prioridade de pesquisa. Uma abstração agora exigiria condicionais de domínio ou slots pouco estáveis, sem benefício funcional demonstrado.
+- **Regra de evolução:** compartilhar tokens e princípios de hierarquia; reavaliar extração somente quando surgir um terceiro consumidor real ou uma duplicação estrutural concreta que possa ser removida sem transferir regras de domínio.
 
 ### 1.3 Componentes informativos
 
@@ -240,6 +239,18 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 
 ### 1.5 Padrões transversais
 
+#### Tabs — navegação por painéis relacionados
+- **Natureza:** componente visual funcional; os rótulos, a coleção de painéis e seu conteúdo pertencem ao componente de domínio chamador.
+- **Estado e referência:** implementado em `_includes/components/tabs.html`, com comportamento em `assets/js/tabs.js`; aplicado por `CityNavigation` no roteiro do Egito.
+- **Contrato de entrada:** `id` estável para compor IDs; `label` acessível para o tablist; `items` no formato `panel-id:Label`. O chamador fornece exatamente um painel `data-tab-panel` para cada acionador `data-tab-trigger`, mantendo IDs únicos e correspondência biunívoca.
+- **Responsabilidades:** o componente visual cuida da apresentação e interação genérica. O domínio decide quais seções são abas, seus rótulos, ordem e conteúdo. Não converter conexões técnicas, avisos ou conteúdo que precise permanecer simultaneamente visível em abas.
+- **Semântica e acessibilidade:** `tablist`, `tab` e `tabpanel`; cada tab associa `aria-controls` ao painel, e cada painel referencia seu acionador por `aria-labelledby`. Seleção única, `aria-selected`, roving tabindex e foco visível.
+- **Teclado:** setas esquerda/direita percorrem e ativam as abas; Home/End ativam primeira/última. Clique também seleciona. Links internos e fragmentos de URL devem revelar o painel que contém o destino.
+- **Progressive enhancement:** a lista de abas inicia oculta e só é exibida quando o JavaScript valida que acionadores e painéis correspondem; sem JavaScript, todos os painéis permanecem visíveis. Na impressão, todos os painéis são expostos.
+- **Responsividade:** abas ocupam a largura disponível e preservam rótulos legíveis; painéis mantêm ordem e fluxo de leitura.
+- **Validação atual:** testes estruturais em `tests/test_tabs_component.py` e testes Playwright em `tools/visual-tests/specs/city-tabs.spec.ts` cobrem seleção, teclado, fragmentos, impressão, fallback sem JavaScript e separação da seção técnica final do Cairo.
+- **Limites:** não introduzir carregamento assíncrono, roteamento de página ou regras de viagem no componente visual.
+
 #### Alert — condição, restrição e risco
 - **Natureza:** componente visual compartilhado.
 - **Estado e referência:** implementado em `_includes/components/alert.html`, com estilos centralizados em `.atlas-alert`.
@@ -296,6 +307,7 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 
 ## Histórico
 
+- **2.6 — 18/12/2026:** documenta contrato funcional e validação de Tabs, formaliza EntityHeader como padrão sem extração independente e corrige o status de cautelas alimentares do FoodCard.
 - **2.5 — 18/12/2026:** restringe API de InfoSection a modifier único, slot HTML explícito e classes internas para título/conteúdo.
 - **1.8 — 17/12/2026:** extrai `TripFacts` como componente de domínio composto por seis instâncias do `Indicator` compartilhado, com chaves semânticas e grade responsiva.
 
