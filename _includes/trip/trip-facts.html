@@ -1,0 +1,22 @@
+{%- assign fact_order = "duration|accommodation|base-cities|period|origin-return|budget" | split: "|" -%}
+{%- assign fact_icons = "/assets/icons/clock.svg|/assets/icons/bed.svg|/assets/icons/map-pin.svg|/assets/icons/calendar-check.svg|/assets/icons/route.svg|/assets/icons/price-tag.svg" | split: "|" -%}
+<section class="trip-facts" aria-label="Informações essenciais da viagem">
+  <div class="trip-facts__grid">
+    {% for fact_key in fact_order %}
+      {% assign fact_icon_index = forloop.index0 %}
+      {% assign fact_icon = fact_icons[fact_icon_index] %}
+      {% assign current_fact = nil %}
+      {% for fact in include.facts %}
+        {% if fact.key == fact_key %}
+          {% assign current_fact = fact %}
+          {% break %}
+        {% endif %}
+      {% endfor %}
+      {% if current_fact and current_fact.label and current_fact.value %}
+        {% capture indicator_icon %}{{ fact_icon }}{% endcapture %}
+        {% include trip/indicator.html label=current_fact.label value=current_fact.value note=current_fact.note icon=indicator_icon %}
+      {% endif %}
+    {% endfor %}
+  </div>
+  {% if include.budget_note %}<p class="trip-facts__note">{{ include.budget_note | escape }}</p>{% endif %}
+</section>

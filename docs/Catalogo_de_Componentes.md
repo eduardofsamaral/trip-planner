@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 1.7  
+**Versão:** 1.8  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -179,15 +179,17 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Responsividade/acessibilidade:** preservar ordem e recorte; texto alternativo contextual; crédito e origem acessíveis; carregamento prioritário apenas para imagem principal quando justificado.
 - **Relações:** parte do `TripHero`; não confundir com galerias internas de `HighlightCard`.
 
-#### FactsGrid
-- **Estado e referência:** padrão inline em `_layouts/trip.html` (`trip-facts`); candidato à extração, não componente independente.
-- **Finalidade/contexto:** resumir fatos gerais da viagem, como duração, período, orçamento e quantidade de bases.
-- **Estrutura e hierarquia:** grade de fatos compactos, cada um com rótulo, valor e nota opcional; observação orçamentária pode vir após a grade.
-- **Dados/variações:** lista de fatos; quantidade flexível conforme relevância.
-- **Tokens:** tipografia de interface, texto, superfície, espaçamento e borda quando necessária.
-- **Estados/interação:** informativo e não interativo; estimativas devem ser identificadas como tais.
-- **Responsividade/acessibilidade:** grade adapta colunas sem inverter ordem de leitura nem truncar valores.
-- **Relações:** não é `Indicator`; resume a viagem, não uma atração.
+#### TripFacts — resumo estruturado da viagem
+- **Natureza:** componente de domínio.
+- **Estado e referência:** implementado em `_includes/trip/trip-facts.html`, composto pelo componente visual `Indicator` (`_includes/trip/indicator.html`).
+- **Finalidade/contexto:** resumir informações essenciais de qualquer roteiro, sem introduzir regras específicas de destino.
+- **Estrutura e hierarquia:** grade fixa de seis indicadores, na ordem duração total, hospedagem, cidades-base, período, origem e retorno e orçamento; observação orçamentária opcional após a grade.
+- **Dados/variações:** cada fato recebe chave semântica estável (`duration`, `accommodation`, `base-cities`, `period`, `origin-return`, `budget`), rótulo, valor e nota opcional. A chave determina o ícone, nunca o texto do rótulo ou a posição fornecida no front matter.
+- **Ícones:** duração `clock.svg`; hospedagem `bed.svg`; cidades-base `map-pin.svg`; período `calendar-check.svg`; origem/retorno `route.svg`; orçamento `price-tag.svg`.
+- **Tokens e apresentação:** cada item reutiliza integralmente o contrato de `Indicator`: rótulo, valor e nota à esquerda; ícone decorativo à direita; fundo, borda, raio, tipografia e espaçamento definidos pelo componente visual. `TripFacts` controla somente a grade de três colunas e sua adaptação responsiva.
+- **Estados/interação:** informativo e não interativo; estimativas e provisões devem manter suas ressalvas.
+- **Responsividade/acessibilidade:** ordem semântica fixa; grade reduz colunas sem inverter leitura nem truncar valores; ícones são decorativos e ocultos de leitores de tela.
+- **Relações:** compõe seis instâncias de `Indicator`; não redefine nem duplica seu contrato visual. A observação de orçamento permanece fora da grade.
 
 #### SectionHeader
 - **Estado e referência:** padrão documentado; títulos e introduções de seção aparecem em layouts e conteúdo.
@@ -284,6 +286,8 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 **Regra de manutenção do catálogo:** mudanças em estrutura, hierarquia, tokens, estados ou responsividade de um componente devem atualizar esta ficha e a implementação correspondente na mesma alteração. As Skills de domínio podem detalhar campos e regras de conteúdo, mas não redefinir contratos visuais aqui estabelecidos. A Skill Editorial pode explicar composição e uso em páginas, mas não criar uma segunda versão desses contratos.
 
 ## Histórico
+
+- **1.8 — 17/12/2026:** extrai `TripFacts` como componente de domínio composto por seis instâncias do `Indicator` compartilhado, com chaves semânticas e grade responsiva.
 
 - **1.7 — 17/12/2026:** adiciona disposição configurável em coluna ou linha ao conteúdo de `InfoSection` e migra contato e fontes de restaurantes para o contrato compartilhado.
 - **1.6 — 17/12/2026:** registra o contrato semântico configurável de títulos de `InfoSection` e a migração das subseções de atrações e gastronomia.

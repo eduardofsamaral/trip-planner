@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.53
+**Versão:** 5.54
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -54,6 +54,7 @@ O layout recebe três grupos de informação, que não devem ser confundidos:
 - `status_label` e `status`: estado explícito do planejamento. O rótulo visível deve corresponder ao estado real; nunca usar linguagem que sugira reserva sem confirmação.
 - `gallery`: lista de imagens com `src`, `alt`, `caption`, `credit` e `source`. A origem deve permitir conferir autoria e licença; imagem sem validação não entra na galeria publicada.
 - `facts`: indicadores curtos com `label`, `value` e, quando necessário, `note`. Cada valor deve ter correspondência identificável no planejamento e data/base de referência quando for variável.
+- O resumo é renderizado pelo include compartilhado `trip/trip-facts.html`, composto por seis indicadores semânticos na ordem fixa: `duration`, `accommodation`, `base-cities`, `period`, `origin-return`, `budget`. Cada fato deve declarar sua chave estável; o ícone é resolvido pela chave, nunca pelo rótulo nem pela posição. Cada item reutiliza `trip/indicator.html`, mantendo o mesmo contrato visual das atrações e visitas. A grade é responsabilidade de `TripFacts`; não criar estilos locais para os indicadores. A observação geral do orçamento permanece fora da grade.
 - `budget_note`: ressalva obrigatória quando o orçamento for estimado, histórico, incompleto ou ainda não reconciliado.
 - `map`: descrição, sequência e geometria da rota. A sequência deve refletir somente o percurso representado; extensões opcionais devem ser diferenciadas e não incorporadas silenciosamente à rota principal.
 - `bases`: cidades efetivamente usadas como base, com noites e função. Bate-voltas, paradas de passagem e excursões não são bases.
@@ -1108,6 +1109,12 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
   - Títulos e conteúdos continuam independentes dos ícones; reorganizar ou inserir subseções não pode alterar sua representação semântica.
   - `StayCard` mantém seus ícones diretamente associados aos campos fixos de preço e acomodação. `InfoSection` continua estritamente visual e apenas recebe o ícone resolvido pelo chamador.
   - Chips de pratos/bebidas, indicadores e demais ícones funcionais fora de subseções não são afetados.
+
+### 5.54 — 17/12/2026: TripFacts reutiliza Indicator
+
+- O resumo de cada roteiro usa o componente de domínio `TripFacts`, com seis indicadores e chaves semânticas estáveis.
+- Os seis itens reutilizam `trip/indicator.html`, o mesmo componente visual de atrações e visitas; não duplicar tipografia, fundo, borda, raio, ícone ou espaçamento.
+- A grade e a observação geral do orçamento permanecem responsabilidades de `TripFacts`; estimativas e ressalvas não podem ser alteradas na camada visual.
 
 ## 3.6 Consumo dos tokens semânticos nos componentes gerais
 
