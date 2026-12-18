@@ -496,6 +496,12 @@ Os três indicadores de hospedagem usam `trip/indicator.html` na variante `chip`
 - Preservar rótulos claros para canais oficiais e de terceiros, sem sugerir que links de terceiros sejam reservas oficiais.
 
 
+### Variante de InfoSection em hospedagem
+
+- “Preço e datas” e “Quarto e privacidade” permanecem em `variant="default"`: são fatos comparativos e condições da acomodação, não chamadas editoriais de orientação.
+- Condições, restrições e pendências que alterem elegibilidade, custo, segurança ou experiência usam Alert com severidade definida pelo domínio e permanecem visíveis fora do disclosure.
+- Não aplicar `highlight` apenas para dar maior contraste a um preço ou condição; usar somente quando houver uma orientação contextual autônoma que ajude a decidir como proceder.
+
 ### 2.9 — 17/12/2026: contratos visuais compartilhados
 
 - Alinha a composição da hospedagem aos contratos visuais `EntityCard`, `EntityHeader` e `InfoSection`, preservando a independência do domínio.
@@ -506,7 +512,7 @@ Os três indicadores de hospedagem usam `trip/indicator.html` na variante `chip`
 - Preço/datas e quarto/privacidade são apresentados em painéis informativos dentro de um disclosure único. Condições, restrições e pendências que afetem elegibilidade, custo, segurança ou experiência permanecem sempre visíveis fora dele.
 
 
-## Chips de comparação — atualização 18/12/2026
+### 2.10 — 18/12/2026: variantes de InfoSection\n\n- Define `default` para preço/datas e quarto/privacidade; Alert permanece reservado a condições e pendências decisórias.\n\n## Chips de comparação — atualização 18/12/2026
 
 Os três metadados de preço, localização e acomodação de `StayCard` são compostos por `components/chip.html`, com ícone à esquerda e categoria preservada no nome acessível e tooltip. Não usar `components/indicator.html` para esses metadados. O componente de domínio mantém ordem, valores, notas e ressalvas.
 
