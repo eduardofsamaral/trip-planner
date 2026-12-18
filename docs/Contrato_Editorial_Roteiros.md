@@ -168,6 +168,8 @@ Antes de alterar um roteiro, produzir inventário de:
 - mapas, imagens, links, pendências e histórico.
 
 Durante a migração:
+- Em roteiros com publicação seletiva, declarar `publication: "marked"` e delimitar blocos públicos separados e não aninhados para visão geral, agrupamentos, planejamento e preparação. Os títulos das seções pertencem ao bloco correspondente.
+- Manter auditorias editoriais, inventários de imagem, matrizes de triagem e notas de implementação fora dos blocos públicos, preservando-os na fonte quando ainda forem úteis ao controle do projeto.
 - preservar o texto válido, mesmo que sua posição mude;
 - remover duplicações somente quando a equivalência for comprovada;
 - não substituir fontes antigas por novas sem registrar a razão e a data;
@@ -200,4 +202,4 @@ O fluxo aprovado para esta rodada é:
 4. Após aprovação do piloto, migrar os roteiros complexos (China, Japão e Coreia) e depois os demais em ondas por maturidade.
 5. Manter roteiros apenas desejados ou em avaliação em formato proporcional ao estágio; não fabricar conteúdo para fazê-los parecer completos.
 
-**Registro de versão:** 1.2 — explicita a composição da galeria de abertura e o mapa integrado para rotas maduras, incluindo etapas de circuitos itinerantes sem confundi-las com cidades-base.
+**Registro de versão:** 1.3 — explicita a composição da galeria de abertura, o mapa integrado para rotas maduras e a separação entre conteúdo público e auditorias editoriais internas.
