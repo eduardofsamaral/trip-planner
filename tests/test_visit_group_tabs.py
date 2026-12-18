@@ -1,3 +1,4 @@
+import re
 import unittest
 from pathlib import Path
 
@@ -41,10 +42,14 @@ class VisitGroupTabsTests(unittest.TestCase):
 
     def test_city_and_circuit_share_chapter_pattern_but_keep_contextual_data(self):
         self.assertIn('variant="visit"', self.chapter)
+        self.assertIn('context="circuit"', self.chapter)
         self.assertIn('eyebrow=include.eyebrow', self.chapter)
         self.assertIn('include.eyebrow | default: default_chapter_eyebrow', self.city_chapter)
-        self.assertIn('<h3 id="{{ include.id | default: \'visit\' | escape }}-title">', self.header)
-        self.assertIn(".trip-visit-chapter h3", self.styles)
+        self.assertIn('trip-city-chapter--circuit', self.header)
+        self.assertIn('trip-city-chapter__route', self.header)
+        self.assertIn('font-size: var(--ds-semantic-font-size-heading-chapter)', self.styles)
+        self.assertIn('trip-visit-chapter', self.header)
+        self.assertNotIn('trip-visit-chapter--circuit', self.header)
 
     def test_city_specific_content_stays_in_its_panel(self):
         marrakech = self.panel("marrakech", "atlas-sahara")
@@ -58,6 +63,115 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn("Etapas e experiências", circuit)
         self.assertIn("Erg Chebbi", circuit)
         self.assertNotIn("Bairros e hospedagem por cidade-base", circuit)
+
+    def test_local_transport_is_consolidated_inside_each_city_base(self):
+        panels = {
+            "Marrakech": self.panel("marrakech", "atlas-sahara"),
+            "Fez": self.panel("fes", "rabat"),
+            "Rabat": self.panel("rabat", "casablanca"),
+        }
+        casa_start = self.trip.index('data-tab-panel="casablanca"')
+        casa_end = self.trip.index("### Créditos e licenças das atrações", casa_start)
+        panels["Casablanca"] = self.trip[casa_start:casa_end]
+        for city, panel in panels.items():
+            self.assertIn("#### Transporte local", panel, city)
+            self.assertIn('class="transport-card"', panel, city)
+        fes = panels["Fez"]
+        self.assertEqual(self.trip.count('class="transport-card"'), 6)
+        circuit = self.panel("atlas-sahara", "fes")
+        self.assertIn("#### Transporte do circuito", circuit)
+        self.assertIn('class="transport-card"', circuit)
+        self.assertIn('id="meknes-volubilis-visit"', fes)
+        self.assertIn("transport_content=meknes_volubilis_transport", fes)
+        self.assertIn("include trip/visit-card.html", fes)
+        self.assertNotIn("##### 2. Marrakech — aeroporto, medina e deslocamentos locais", self.trip)
+        self.assertNotIn("A medina de Fez el-Bali deve ser explorada a pé", self.trip)
+
+    def test_base_specific_lodging_and_food_are_inside_their_panels(self):
+        panels = {
+            "Marrakech": self.panel("marrakech", "atlas-sahara"),
+            "Fez": self.panel("fes", "rabat"),
+            "Rabat": self.panel("rabat", "casablanca"),
+        }
+        casa_start = self.trip.index('data-tab-panel="casablanca"')
+        casa_end = self.trip.index("### Créditos e licenças das atrações", casa_start)
+        panels["Casablanca"] = self.trip[casa_start:casa_end]
+        for city, panel in panels.items():
+            self.assertIn("#### Bairros e hospedagem", panel, city)
+            self.assertIn("include trip/region-card.html", panel, city)
+            food_heading = "#### Gastronomia e restaurantes" if city == "Marrakech" else "#### Gastronomia local"
+            self.assertIn(food_heading, panel, city)
+        circuit = self.panel("atlas-sahara", "fes")
+        self.assertIn("#### Alimentação durante o circuito", circuit)
+        self.assertNotIn("- **Marrakech:** tanjia marrakchia", self.trip)
+        self.assertNotIn("- **Fez:** pastilla, bissara", self.trip)
+        self.assertNotIn("</article>\n<!-- PUBLIC:END -->", self.trip)
+
+    def test_priority_attractions_use_contextual_cards_with_image_credits(self):
+        panels = {
+            "Marrakech": self.panel("marrakech", "atlas-sahara"),
+            "Fez": self.panel("fes", "rabat"),
+            "Rabat": self.panel("rabat", "casablanca"),
+        }
+        casa_start = self.trip.index('data-tab-panel="casablanca"')
+        casa_end = self.trip.index("### Créditos e licenças das atrações", casa_start)
+        panels["Casablanca"] = self.trip[casa_start:casa_end]
+        expected = {
+            "Marrakech": ("Palácio El Badi", "Túmulos Saadianos", "Madraça Ben Youssef", "Jardim Majorelle"),
+            "Fez": ("Museu Al Batha", "Madraça Bou Inania", "Curtumes Chouara"),
+            "Rabat": ("Torre Hassan", "Chellah"),
+            "Casablanca": ("Arquitetura Art Déco",),
+        }
+        for city, titles in expected.items():
+            for title in titles:
+                self.assertIn(title, panels[city], city)
+        cards = re.findall(r"{% include trip/experience-card\.html(.*?)%}", self.trip, re.S)
+        self.assertEqual(len(cards), 17)
+        for card in cards:
+            self.assertIn("image=", card)
+            self.assertIn("image_alt=", card)
+            self.assertIn("image_caption", card)
+        for credit in ("El_Badi_Palace.jpg", "La_Chouara_Tannery.jpg", "Hassan_Tower_Rabat.jpg", "Chellah,_Rabat.jpg", "Casablanca_Art_Deco"):
+            self.assertIn(credit, self.trip)
+
+    def test_markdown_comparison_tables_are_responsive(self):
+        tables = list(re.finditer(r"(?m)^\|.*\|\n\|[-:| ]+\|\n(?:^\|.*\|\n?)+", self.trip))
+        self.assertEqual(len(tables), 13)
+        for table in tables:
+            before = self.trip[:table.start()].rstrip().splitlines()[-1]
+            after = self.trip[table.end():].lstrip().splitlines()[0]
+            self.assertEqual(before, '<div class="table-scroll" tabindex="0" markdown="1">')
+            self.assertEqual(after, "</div>")
+
+    def test_daily_schedule_uses_structured_timeline_and_preserves_night_count(self):
+        self.assertIn("{% include trip/daily-timeline.html days=page.days %}", self.trip)
+        self.assertNotIn("| Dia | Base | Plano |", self.trip)
+        self.assertEqual(len(re.findall(r"(?m)^  - day: \d+$", self.trip)), 19)
+        for base, night in (("Marrakech", "3/3"), ("Circuito Atlas–Saara", "3/3"), ("Fez", "4/4"), ("Rabat", "3/3"), ("Casablanca", "2/2")):
+            self.assertIn(f'overnight: "{base}"', self.trip)
+            self.assertIn(f'night: "{night}"', self.trip)
+        self.assertIn("Chellah e tempo livre em Rabat", self.trip)
+        self.assertIn("Mesquita Hassan II e Casablanca", self.trip)
+        self.assertIn("Casablanca → Recife", self.trip)
+
+    def test_dashboard_sections_include_base_nights_and_iata_flights(self):
+        self.assertRegex(self.trip, r"(?m)^#### Cidades-base e noites$")
+        self.assertRegex(self.trip, r"(?m)^#### Voos internacionais, chegada e conexões$")
+        flight_start = self.trip.index("#### Voos internacionais, chegada e conexões")
+        next_section = self.trip.index("\n#### ", flight_start + 1)
+        flight_section = self.trip[flight_start:next_section]
+        for code in ("REC", "RAK", "CMN"):
+            self.assertIn(code, flight_section)
+
+    def test_day_trip_summary_follows_base_nights_table(self):
+        start = self.trip.index("#### Cidades-base e noites")
+        table_end = self.trip.index("</div>", start)
+        next_heading = self.trip.index("#### ", table_end)
+        self.assertTrue(self.trip[next_heading:].startswith("#### Bate-voltas por cidade-base"))
+        day_trip_section = self.trip[next_heading:self.trip.index("#### Critérios gerais de hospedagem", next_heading)]
+        self.assertIn("Meknes + Volubilis", day_trip_section)
+        self.assertIn("1h30–2h porta a porta", day_trip_section)
+        self.assertIn("Ver ficha detalhada no painel de Fez", day_trip_section)
 
     def test_national_food_content_remains_transversal(self):
         self.assertIn("### Gastronomia marroquina — referências transversais", self.trip)

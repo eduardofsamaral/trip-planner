@@ -3,6 +3,7 @@
   {% assign group_eyebrow = include.eyebrow | default: "Circuito itinerante" %}
   {% include components/chapter-header.html
     variant="visit"
+    context="circuit"
     id=include.id
     eyebrow=group_eyebrow
     badge=include.badge
