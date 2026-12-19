@@ -27,11 +27,12 @@ class VisitGroupTabsTests(unittest.TestCase):
         return self.trip[start:end]
 
     def test_route_has_four_city_bases_and_one_itinerary_circuit_tab(self):
-        self.assertIn('data-tabs="visit-groups"', self.trip)
+        self.assertIn('visit-group-navigation.html', self.trip)
         self.assertIn('items="marrakech:Marrakech|atlas-sahara:Atlas–Saara|fes:Fez|rabat:Rabat|casablanca:Casablanca"', self.trip)
         self.assertEqual(self.trip.count('data-tab-panel="'), 5)
-        self.assertIn('type="circuit"', self.trip)
-        self.assertIn('badge="5 dias · 4 noites"', self.trip)
+        self.assertIn('route_stages:', self.trip)
+        self.assertIn('type: "circuit"', self.trip)
+        self.assertIn('duration: "5 dias · 4 noites"', self.trip)
 
     def test_every_tab_has_a_matching_panel_and_accessible_label(self):
         for key in ("marrakech", "atlas-sahara", "fes", "rabat", "casablanca"):
@@ -222,8 +223,9 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertEqual(len(re.findall(r"(?m)^  - day: \d+$", self.trip)), 20)
         self.assertIn("16 noites no destino", self.trip)
         self.assertIn("18 dias-base", self.trip)
-        self.assertIn("dias 19–20 são margens opcionais", self.trip)
-        self.assertIn("Orçamento atual:** suspenso", self.trip)
+        self.assertIn("dias 19–20 são contingências opcionais", self.trip)
+        self.assertIn("Orçamento pendente de recálculo", self.trip)
+        self.assertIn("Orçamento anterior suspenso até cotação", self.trip)
         self.assertNotIn("Orçamento-base pendente de revisão", self.trip)
 
     def test_intercity_transport_gaps_are_explicitly_unresolved(self):
