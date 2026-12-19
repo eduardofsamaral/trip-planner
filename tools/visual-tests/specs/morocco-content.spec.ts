@@ -6,7 +6,12 @@ test('Morocco: rendered content matches the five visit-group contract', async ({
   await page.goto(moroccoPath, { waitUntil: 'networkidle' });
 
   await expect(page.locator('[role="tablist"][aria-label="Agrupamentos de visita"] [role="tab"]')).toHaveCount(5);
-  await expect(page.locator('[role="tabpanel"][id^="visit-groups-panel-"]')).toHaveCount(5);
+  const panels = page.locator('[data-tab-panel][id^="visit-groups-panel-"]');
+  await expect(panels).toHaveCount(5);
+  for (let index = 0; index < await panels.count(); index += 1) {
+    await expect(panels.nth(index)).toHaveAttribute('role', 'tabpanel');
+  }
+
   await expect(page.locator('.trip-city-chapter')).toHaveCount(5);
   await expect(page.locator('.trip-city-chapter--circuit')).toHaveCount(1);
   await expect(page.locator('.trip-visit-chapter--circuit')).toHaveCount(0);
@@ -58,20 +63,49 @@ test('Morocco: attraction images have meaningful alt text and visible credits', 
     for (let index = 0; index < await cards.count(); index += 1) {
       const card = cards.nth(index);
       const image = card.locator('img').first();
-      await expect(image).toHaveAttribute('alt', /\S+/);
+      await expect(image).toHaveAttribute('alt', /\\S+/);
       await expect(card.locator('figcaption').first()).toBeVisible();
     }
   }
 });
 
-test('Morocco: base nights and day-trip overview appear before lodging criteria', async ({ page }) => {
+test('Morocco: route presents base nights and circuit duration without duplicating overview blocks', async ({ page }) => {
   await page.goto(moroccoPath, { waitUntil: 'networkidle' });
-  const headings = page.locator('h4');
-  await expect(headings.filter({ hasText: 'Cidades-base e noites' })).toHaveCount(1);
-  await expect(headings.filter({ hasText: 'Bate-voltas por cidade-base' })).toHaveCount(1);
-  await expect(headings.filter({ hasText: 'Critérios gerais de hospedagem' })).toHaveCount(1);
 
-  const dayTrips = page.locator('h4').filter({ hasText: 'Bate-voltas por cidade-base' });
-  await expect(dayTrips).toBeVisible();
-  await expect(page.getByText('Meknes + Volubilis', { exact: false }).first()).toBeVisible();
+  const route = page.locator('.trip-route');
+  await expect(route).toBeVisible();
+  const stages = route.locator('.trip-bases--route .trip-base');
+  await expect(stages).toHaveCount(5);
+
+  const expected = [
+    { name: 'Marrakech', duration: '3 noites' },
+    { name: 'Atlas–Saara', duration: '5 dias · 4 noites' },
+    { name: 'Fez', duration: '4 noites' },
+    { name: 'Rabat', duration: '3 noites' },
+    { name: 'Casablanca', duration: '2 noites' },
+  ];
+  for (let index = 0; index < expected.length; index += 1) {
+    const stage = stages.nth(index);
+    await expect(stage.locator('h3')).toHaveText(expected[index].name);
+    await expect(stage.locator('.trip-base__nights')).toContainText(expected[index].duration);
+  }
+
+  // The route cards replace the retired duplicated nights table in the overview.
+  await expect(page.locator('h4').filter({ hasText: 'Cidades-base e noites' })).toHaveCount(0);
+  await expect(page.locator('h4').filter({ hasText: 'Critérios gerais de hospedagem' })).toHaveCount(0);
+  await expect(page.locator('h4').filter({ hasText: 'Orçamento resumido e custo-benefício' })).toHaveCount(0);
+  await expect(page.locator('h4').filter({ hasText: 'Rota detalhada e sequência geográfica' })).toHaveCount(0);
+
+  // Panoramic day-trip summaries remain in the route; operational detail stays under Fez.
+  const dayTripSummaries = route.locator('.day-trip-overview__card');
+  await expect(dayTripSummaries).toHaveCount(2);
+  await expect(dayTripSummaries.nth(0)).toContainText('Meknes');
+  await expect(dayTripSummaries.nth(1)).toContainText('Volubilis');
+  await expect(dayTripSummaries.nth(1)).toContainText('Extensão opcional');
+
+  const dayTrip = page.locator('#visit-groups-panel-fes #meknes-volubilis-visit');
+  await expect(dayTrip).toHaveCount(1);
+  await expect(dayTrip).toContainText('Meknes');
+  await expect(dayTrip).toContainText('Volubilis');
+  await expect(dayTrip).toContainText('opcional');
 });
