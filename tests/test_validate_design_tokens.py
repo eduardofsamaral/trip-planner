@@ -106,7 +106,7 @@ class DesignTokenEnforcementTests(unittest.TestCase):
             include = root / "_includes"
             include.mkdir()
             (include / "fixture.html").write_text(
-                '<div style="\\n  color: #222;\\n  padding: 1rem;\\n"></div>',
+                '<div style="\n  color: #222;\n  padding: 1rem;\n"></div>',
                 encoding="utf-8",
             )
             with patch("scripts.validate_design_tokens.ROOT", root):
