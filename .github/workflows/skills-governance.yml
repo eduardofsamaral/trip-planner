@@ -40,7 +40,7 @@ jobs:
                 errors.push("O corpo da PR está curto demais para registrar as evidências obrigatórias.");
               }
 
-              const sourceEntries = [...body.matchAll(/^- (?:docs\/[^\s]+\.md)[\s\S]*?(?=^- |^## |$)/gm)];
+              const sourceEntries = [...body.matchAll(/^- (?:docs\/[^\s]+\.md)[\s\S]*?(?=^- |^## )/gm)];
               if (sourceEntries.length === 0) {
                 errors.push("Informe as Skills/contratos consultados com caminhos em docs/.");
               }
