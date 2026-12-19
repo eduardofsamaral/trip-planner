@@ -1,0 +1,28 @@
+{% assign items = include.items %}
+{% if items and items.size > 0 %}
+  <section class="day-trip-overview" aria-labelledby="day-trip-overview-title">
+    <div class="day-trip-overview__heading">
+      <div>
+        <p class="section-eyebrow">Visão global</p>
+        <h3 id="day-trip-overview-title">Bate-voltas e extensões</h3>
+      </div>
+      <p>Resumo das visitas fora das cidades-base. As fichas completas e a logística ficam no painel da cidade de origem.</p>
+    </div>
+    <div class="day-trip-overview__grid">
+      {% for item in items %}
+        <article class="day-trip-overview__card{% if item.status == 'Sugestão' %} day-trip-overview__card--suggestion{% elsif item.status == 'Extensão opcional' %} day-trip-overview__card--optional{% endif %}">
+          <div class="day-trip-overview__topline">
+            <span class="day-trip-overview__route">{{ item.origin | escape }} → {{ item.destination | escape }} → {{ item.origin | escape }}</span>
+            <span class="day-trip-overview__period">{{ item.period | escape }}</span>
+          </div>
+          <h4>{{ item.title | default: item.destination | escape }}</h4>
+          <p>{{ item.summary | escape }}</p>
+          <div class="day-trip-overview__footer">
+            <span class="day-trip-overview__status">{{ item.status | escape }}</span>
+            {% if item.detail_url %}<a href="{{ item.detail_url | relative_url }}">Ver detalhes na base de origem</a>{% endif %}
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+{% endif %}
