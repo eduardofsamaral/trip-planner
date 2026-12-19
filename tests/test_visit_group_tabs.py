@@ -148,7 +148,11 @@ class VisitGroupTabsTests(unittest.TestCase):
     def test_morocco_visual_summaries_and_flight_comparison_are_present(self):
         self.assertIn('class="flight-comparison"', self.trip)
         self.assertIn('class="circuit-stages"', self.trip)
-        self.assertIn('class="trip-summary-grid trip-base-grid"', self.trip)
+        self.assertIn('route_stages:', self.trip)
+        self.assertIn('type: "circuit"', self.trip)
+        self.assertIn('name: "Atlas–Saara"', self.trip)
+        self.assertIn('day_trip_summaries:', self.trip)
+        self.assertNotIn("#### Cidades-base e noites", self.trip)
         self.assertIn('class="trip-price-grid"', self.trip)
         self.assertIn('class="trip-budget-panel"', self.trip)
         self.assertIn('class="emergency-grid"', self.trip)
@@ -170,7 +174,9 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn("Casablanca → Recife", self.trip)
 
     def test_dashboard_sections_include_base_nights_and_iata_flights(self):
-        self.assertRegex(self.trip, r"(?m)^#### Cidades-base e noites$")
+        self.assertIn('route_stages:', self.trip)
+        self.assertIn('name: "Marrakech"', self.trip)
+        self.assertIn('name: "Casablanca"', self.trip)
         self.assertRegex(self.trip, r"(?m)^#### Voos internacionais, chegada e conexões$")
         flight_start = self.trip.index("#### Voos internacionais, chegada e conexões")
         next_section = self.trip.index("\n#### ", flight_start + 1)
@@ -178,17 +184,17 @@ class VisitGroupTabsTests(unittest.TestCase):
         for code in ("REC", "RAK", "CMN"):
             self.assertIn(code, flight_section)
 
-    def test_day_trip_summary_follows_base_nights_table(self):
-        start = self.trip.index("#### Cidades-base e noites")
-        table_end = self.trip.index("</div>", start)
-        next_heading = self.trip.index("#### ", table_end)
-        self.assertTrue(self.trip[next_heading:].startswith("#### Bate-voltas por cidade-base"))
-        day_trip_section = self.trip[next_heading:self.trip.index("#### Critérios gerais de hospedagem", next_heading)]
-        self.assertIn("Meknes", day_trip_section)
-        self.assertIn("Volubilis é uma extensão opcional", day_trip_section)
-        self.assertIn("1h30–2h", day_trip_section)
-        self.assertIn("porta a porta", day_trip_section)
-        self.assertIn("Ver ficha detalhada no painel de Fez", day_trip_section)
+    def test_global_day_trip_summary_is_compact_and_details_remain_in_origin_panel(self):
+        self.assertIn('day_trip_summaries:', self.trip)
+        self.assertIn('origin: "Fez"', self.trip)
+        self.assertIn('destination: "Meknes"', self.trip)
+        self.assertIn('status: "Roteiro principal"', self.trip)
+        self.assertIn('status: "Extensão opcional"', self.trip)
+        self.assertIn('detail_url: "#meknes-volubilis-visit"', self.trip)
+        self.assertNotIn("#### Cidades-base e noites", self.trip)
+        self.assertIn('id="meknes-volubilis-visit"', self.trip)
+        self.assertIn("Bate-voltas e excursões", self.trip)
+
 
     def test_food_cards_follow_geographic_and_transversal_placement(self):
         marrakech_start = self.trip.index('id="visit-groups-panel-marrakech"')
@@ -350,3 +356,30 @@ class VisitGroupTabsTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class GlobalDayTripOverviewTests(unittest.TestCase):
+    def test_shared_component_is_summary_only_and_marks_status(self):
+        component = (ROOT / "_includes" / "trip" / "day-trip-overview.html").read_text(encoding="utf-8")
+        self.assertIn("item.origin", component)
+        self.assertIn("item.destination", component)
+        self.assertIn("item.period", component)
+        self.assertIn("item.status", component)
+        self.assertIn("Ver detalhes na base de origem", component)
+        self.assertIn("day-trip-overview__card--suggestion", component)
+        self.assertNotIn("transport-options", component)
+        self.assertNotIn("Acesso, ingressos e custo", component)
+
+    def test_egypt_global_summary_distinguishes_main_optional_and_suggestions(self):
+        egypt = (ROOT / "trips" / "egito.md").read_text(encoding="utf-8")
+        self.assertIn('destination: "Saqqara e Mênfis"', egypt)
+        self.assertIn('status: "Roteiro principal"', egypt)
+        self.assertIn('destination: "Abu Simbel"', egypt)
+        self.assertIn('destination: "Dendera"', egypt)
+        self.assertIn('destination: "Abydos"', egypt)
+
+    def test_route_layout_prefers_route_stages_and_keeps_legacy_fallback(self):
+        layout = (ROOT / "_layouts" / "trip.html").read_text(encoding="utf-8")
+        self.assertIn("page.route_stages", layout)
+        self.assertIn("page.day_trip_summaries", layout)
+        self.assertIn("trip/day-trip-overview.html", layout)
+        self.assertIn("page.bases", layout)
