@@ -6,7 +6,7 @@ permalink: /metodo/planejamento/
 
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.53  
+**Versão:** 1.54  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -537,6 +537,23 @@ Quando o usuário disser para continuar ou refinar uma viagem:
 6. Atualizar primeiro o arquivo individual e depois o Atlas, quando necessário, sempre na branch de trabalho.
 7. Verificar os arquivos na branch e registrar as alterações no Pull Request; não gravar diretamente na `main` nem mesclar sem autorização explícita.
 8. Se o GitHub estiver indisponível, interromper a tarefa documental; não substituir o repositório por cópias locais ou anexos.
+
+## 7.1 Protocolo obrigatório de execução das Skills
+
+Toda tarefa de análise, planejamento, edição, migração, correção ou implementação no repositório deve cumprir o [Protocolo Obrigatório de Execução das Skills](./Protocolo_Obrigatorio_de_Execucao_das_Skills.md). Esta etapa não é opcional e não pode ser substituída pela memória de conversas, por resumos, por testes existentes ou por uma leitura parcial de documentos antigos.
+
+Antes de alterar arquivos:
+1. Classificar o escopo e identificar todas as Skills, contratos, padrões e componentes responsáveis.
+2. Consultar na `main` as versões vigentes dos documentos aplicáveis; registrar caminho, versão e referência do commit consultado.
+3. Ler as regras relevantes integralmente no contexto necessário, incluindo precedência e dependências.
+4. Resolver conflitos pela matriz de autoridade. Se houver ambiguidade sem autoridade clara, interromper a implementação daquele ponto e propor a decisão documental necessária.
+5. Derivar critérios de aceitação verificáveis do contrato vigente e revisar os testes existentes para identificar expectativas obsoletas.
+6. Só então implementar, atualizar documentação e testes na mesma mudança quando o contrato for afetado.
+7. Validar a implementação contra as Skills e contratos, não apenas contra os testes que já existiam.
+
+Toda Pull Request deve registrar as Skills consultadas, suas versões e referência da `main`, conflitos e sua resolução, critérios de aceitação, testes executados/atualizados e limitações. O workflow de governança valida a presença e a completude mínima desse registro; a revisão humana continua responsável por verificar se a consulta e a interpretação foram corretas.
+
+É proibido declarar uma tarefa concluída quando uma Skill aplicável não foi consultada, quando um conflito permanece sem resolução, quando um teste conhecido está desalinhado com o contrato vigente ou quando uma validação obrigatória não foi executada. Registrar a limitação e manter a PR aberta até resolver ou obter decisão explícita do usuário.
 
 ## 8. Limites deste guia
 

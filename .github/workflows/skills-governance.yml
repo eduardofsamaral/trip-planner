@@ -1,0 +1,121 @@
+name: Skills governance
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited, ready_for_review]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  skills-governance:
+    name: Required Skills evidence
+    runs-on: ubuntu-latest
+    steps:
+      - name: Validate governance evidence
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const requiredSections = [
+              "Escopo e impacto",
+              "Skills consultadas (arquivo, versão e referência da main)",
+              "Autoridade e conflitos",
+              "Critérios de aceitação derivados",
+              "Testes e atualização do contrato",
+              "Validação final e limitações",
+            ];
+
+            function validate(body) {
+              const errors = [];
+              const normalized = body.toLocaleLowerCase("pt-BR");
+
+              for (const heading of requiredSections) {
+                if (!normalized.includes(`## ${heading.toLocaleLowerCase("pt-BR")}`)) {
+                  errors.push(`Seção obrigatória ausente: ${heading}`);
+                }
+              }
+
+              if (body.trim().length < 500) {
+                errors.push("O corpo da PR está curto demais para registrar as evidências obrigatórias.");
+              }
+
+              const sourceEntries = [...body.matchAll(/^- (?:docs\/[^\s]+\.md)[\s\S]*?(?=^- |^## )/gm)];
+              if (sourceEntries.length === 0) {
+                errors.push("Informe as Skills/contratos consultados com caminhos em docs/.");
+              }
+
+              for (const [index, match] of sourceEntries.entries()) {
+                const entry = match[0];
+                if (!/Vers[aã]o\s*:\s*\S+/i.test(entry)) {
+                  errors.push(`Fonte ${index + 1}: versão declarada ausente.`);
+                }
+                if (!/Commit SHA da main:\s*[0-9a-f]{40,64}\b/i.test(entry)) {
+                  errors.push(`Fonte ${index + 1}: SHA completo da main ausente ou inválido.`);
+                }
+                if (!/Regra\/seção aplicada:\s*\S+/i.test(entry)) {
+                  errors.push(`Fonte ${index + 1}: regra/seção aplicada ausente.`);
+                }
+              }
+
+              const requiredEvidence = [
+                [/Objetivo:\s*\S+/i, "Objetivo"],
+                [/Arquivos\/domínios afetados:\s*\S+/i, "Arquivos/domínios afetados"],
+                [/Matriz de autoridade aplicada:\s*\S+/i, "Matriz de autoridade"],
+                [/Conflitos identificados e resolução:\s*\S+/i, "Conflitos e resolução"],
+                [/Critério observável — fonte e seção:\s*\S+/i, "Critérios observáveis"],
+                [/Testes adicionados\/alterados:\s*\S+/i, "Testes adicionados/alterados"],
+                [/Testes existentes revisados:\s*\S+/i, "Testes existentes revisados"],
+                [/Comandos executados e resultados:\s*\S+/i, "Comandos e resultados"],
+              ];
+
+              for (const [pattern, label] of requiredEvidence) {
+                if (!pattern.test(body)) errors.push(`Campo obrigatório ausente: ${label}.`);
+              }
+
+              if (!/(?:pytest|unittest|playwright|build|validate_|teste|validaç|não aplicável)/i.test(body)) {
+                errors.push("Informe testes/validações executados ou justifique a não aplicabilidade.");
+              }
+
+              return errors;
+            }
+
+            // Smoke tests for the gate itself; no repository checkout is needed.
+            const validFixture = [
+              "## Escopo e impacto",
+              "Objetivo: ajuste editorial.",
+              "Arquivos/domínios afetados: docs e testes.",
+              "## Skills consultadas (arquivo, versão e referência da main)",
+              "- docs/Skill_A.md",
+              "  - Versão: 1.0",
+              "  - Commit SHA da main: 0123456789abcdef0123456789abcdef01234567",
+              "  - Regra/seção aplicada: seção 2.",
+              "## Autoridade e conflitos",
+              "Matriz de autoridade aplicada: Editorial governa composição.",
+              "Conflitos identificados e resolução: fontes compatíveis.",
+              "## Critérios de aceitação derivados",
+              "- Critério observável — fonte e seção: cumprir seção 2.",
+              "## Testes e atualização do contrato",
+              "Testes adicionados/alterados: unittest.",
+              "Testes existentes revisados: verificados.",
+              "## Validação final e limitações",
+              "Comandos executados e resultados: unittest executado.",
+              "Validação visual: não aplicável.",
+              "Evidências: diff e testes.",
+            ].join("\n");
+
+            if (validate(validFixture).length !== 0) {
+              core.setFailed("Autoteste do gate falhou: " + validate(validFixture).join(" | "));
+              return;
+            }
+            if (validate("## Escopo e impacto\nMudança pequena.").length === 0) {
+              core.setFailed("Autoteste do gate falhou: corpo incompleto foi aceito.");
+              return;
+            }
+
+            const errors = validate(context.payload.pull_request.body || "");
+            if (errors.length) {
+              core.setFailed("Falha no gate de governança das Skills:\n- " + errors.join("\n- "));
+            } else {
+              core.info("Gate de governança das Skills: evidências mínimas presentes.");
+            }
