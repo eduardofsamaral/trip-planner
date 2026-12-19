@@ -392,7 +392,7 @@ A Skill de Gastronomia mantém autoridade sobre pesquisa, campos, conteúdo e ev
 
 #### Bate-voltas, passagens e conteúdo transversal
 
-- **Bate-volta:** permanece no painel da cidade-base de origem, com tempos de ida e volta e comparação de transporte dentro da própria excursão. Não criar seção transversal de bate-voltas; quando o circuito itinerante originar uma visita sem pernoite, ela fica no próprio painel do circuito.
+- **Bate-volta:** a ficha completa permanece no painel da cidade-base de origem, com tempos de ida e volta e comparação de transporte dentro da própria excursão. É permitido um resumo panorâmico global em “O percurso”, sem repetir logística; quando o circuito itinerante originar uma visita sem pernoite, a ficha completa fica no painel do próprio circuito.
 - **Excursão longa:** permanece associada à base quando parte e retorna a ela; se for um circuito com pernoites e progressão para outra localidade, deve ser avaliada como circuito itinerante.
 - **Parada de passagem:** fica vinculada à etapa/trecho em que ocorre; não recebe tab própria.
 - **Conexão técnica:** permanece fora das tabs turísticas quando sua função é apenas proteger voo ou deslocamento.
