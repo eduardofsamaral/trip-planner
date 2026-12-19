@@ -1262,6 +1262,8 @@ img { border-radius: 12px; }
 .flight-option__time{margin:.15rem 0;color:var(--ds-semantic-color-accent-strong);font-size:1.12rem;font-weight:var(--ds-semantic-font-weight-extrabold);font-variant-numeric:tabular-nums}
 .flight-option p{margin:.3rem 0;color:var(--ds-semantic-color-text-secondary);font-size:.76rem;line-height:1.48}
 .flight-option__tag{display:inline-block;margin-top:.35rem;padding:.18rem .45rem;border-radius:var(--ds-semantic-radius-pill);background:var(--ds-semantic-color-surface-soft);color:var(--ds-semantic-color-text-secondary);font-size:.65rem;font-weight:var(--ds-semantic-font-weight-bold)}
+.flight-leg__subheading{margin:var(--ds-semantic-space-md) 0 var(--ds-semantic-space-xs);color:var(--ds-semantic-color-text-primary);font-size:var(--ds-semantic-font-size-sm);font-weight:var(--ds-semantic-font-weight-bold)}
+.flight-leg__details{margin:var(--ds-semantic-space-xs) 0 0;padding-left:var(--ds-semantic-space-lg);color:var(--ds-semantic-color-text-secondary);font-size:var(--ds-semantic-font-size-xs);line-height:var(--ds-semantic-line-height-body)}
 .trip-price-card>strong{display:block;margin:.35rem 0 .1rem;color:var(--ds-semantic-color-text-primary);font-size:1.45rem;font-variant-numeric:tabular-nums}
 .trip-price-card>span:not(.trip-price-card__city){color:var(--ds-semantic-color-text-secondary);font-size:.7rem}
 .trip-budget-panel{margin:1rem 0;padding:.9rem;border:1px solid var(--ds-semantic-color-border-subtle);border-radius:var(--ds-semantic-radius-lg);background:var(--ds-semantic-color-surface-soft)}
