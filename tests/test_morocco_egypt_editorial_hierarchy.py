@@ -106,6 +106,7 @@ def test_morocco_transport_section_uses_egypt_style_intercity_cards():
     )[0]
     assert "#### Deslocamentos entre cidades-base" in transport
     assert "#### Voos internacionais" in transport
+    assert transport.index("#### Voos internacionais") < transport.index("#### Deslocamentos entre cidades-base")
     assert "Comparação de modais por trecho" not in transport
     assert "| REC → RAK |" not in transport
     assert "Marrakech → Fez via Alto Atlas e Saara" in transport
