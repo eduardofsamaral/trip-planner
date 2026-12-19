@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.72
+**Versão:** 5.73
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -181,7 +181,13 @@ Os contratos de dados continuam específicos dos componentes de domínio. `InfoS
 ### 3.3 Seção transversal de transportes e títulos dos cards
 
 - O título da seção transversal deve ser apenas **“Transportes”** (H3), de forma padronizada entre todos os roteiros. Não usar títulos compostos como “Transportes internacionais e internos” nem criar uma subseção abrangente redundante como “Conexões internacionais e transporte intermunicipal”.
-- Dentro de “Transportes”, organizar o conteúdo diretamente em grupos H4, conforme existam informações relevantes: “Voos internacionais”, “Deslocamentos entre cidades-base” e “Excursões e deslocamentos especiais”. Não criar um heading intermediário apenas para repetir o escopo da seção.
+- Dentro de “Transportes”, organizar o conteúdo diretamente em grupos H4, conforme existam informações relevantes: “Voos internacionais”, “Deslocamentos entre cidades-base” e “Excursões e deslocamentos especiais”. O título do grupo de voos deve ser exatamente **“Voos internacionais”** em todos os roteiros; não acrescentar qualificadores como “chegada e conexões”, numeração ou subtítulos equivalentes. Não criar um heading intermediário apenas para repetir o escopo da seção.
+- O conteúdo de voos internacionais deve usar o componente compartilhado `_includes/trip/international-flights.html`, invocado por `{% include trip/international-flights.html data=page.international_flights %}`. Os dados ficam no objeto estruturado `international_flights` do front matter. Não duplicar a marcação dos cartões de ida/volta nos arquivos de roteiro.
+- O componente organiza ida e volta em colunas responsivas, cada uma com origem/destino, alternativas e informações disponíveis. Uma alternativa pode exibir rota por aeroportos, duração aérea somada, título, explicação, etiqueta de decisão e variante visual. Rota e duração são opcionais: quando não houver pesquisa suficiente, apresentar critérios e ressalvas sem inventar escalas, horários ou tempos.
+- Conteúdo específico de chegada (por exemplo, aeroportos alternativos, logística de chegada) deve ficar subordinado ao cartão de ida; margens e cuidados antes do embarque de retorno ficam subordinados ao cartão de volta. O componente aceita esses blocos como conteúdo opcional, sem mudar a estrutura principal.
+- Preservar as diferenças de evidência entre viagens: rotas pesquisadas podem trazer aeroportos de conexão, tempos publicados, fontes e data de consulta; viagens ainda sem pesquisa de malha devem apresentar apenas critérios de contratação e pontos a verificar. Nunca copiar estimativas ou alternativas de um destino para outro.
+- A comparação prática pode ser apresentada em destaque comum após as duas colunas. Fontes, regras de conexão, interpretação de tempos e tarifa permanecem junto à seção, fora do include quando forem conteúdo editorial extenso ou específico da viagem.
+- Validar que Egito e Marrocos invocam o mesmo include, mantêm `international_flights` no front matter, não contêm cartões de voo duplicados inline e usam o heading exato “Voos internacionais”.
 - A introdução, quando necessária, deve ser um único parágrafo curto que explique o escopo e as ressalvas operacionais pertinentes. Não repetir a mesma explicação em um rótulo “Escopo transversal” e em outro parágrafo. Informar que tempos, modalidades, horários e custos são referências ou pendências somente quando isso acrescentar contexto útil.
 - A mobilidade urbana deve ficar nas fichas das respectivas cidades-base. Não repetir na seção transversal tabelas ou cartões de transporte local já apresentados nesses painéis. Exceções pontuais, como o acesso da cidade-base ao aeroporto de saída, podem ser mencionadas no contexto local correspondente ou no grupo intermunicipal quando forem essenciais à logística.
 - Excursões de um dia e deslocamentos especiais devem permanecer no painel da cidade-base de origem quando forem parte da logística local dessa base; só devem ganhar grupo transversal quando conectarem bases ou exigirem planejamento independente.
@@ -1435,3 +1441,11 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - Define `transport_summary` no front matter como fonte dos dados específicos de cada viagem.
 - Proíbe manter a marcação HTML do resumo duplicada nos arquivos individuais; os roteiros devem apenas invocar o include com `page.transport_summary`.
 - Mantém estrutura, estados, acessibilidade e responsabilidades definidos na versão 5.71.
+
+
+### 5.73 — 19/12/2026: componente compartilhado de voos internacionais
+
+- Consolida a apresentação de ida e volta em `_includes/trip/international-flights.html`, alimentada por `international_flights` no front matter.
+- Padroniza o heading H4 como “Voos internacionais” em todos os roteiros.
+- Permite exibir rotas, escalas e tempos somente quando pesquisados; critérios de emissão, aeroportos alternativos e logística podem ser estruturados sem inventar dados.
+- Define ida e volta em colunas responsivas e valida a adoção comum por Egito e Marrocos.
