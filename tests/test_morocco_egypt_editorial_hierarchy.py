@@ -89,17 +89,27 @@ def test_morocco_transport_section_uses_egypt_style_intercity_cards():
     assert "Fez → Meknes" not in transport.split("#### Voos internacionais", 1)[0]
 
 
-def test_morocco_transport_section_has_route_summary_like_egypt():
-    content = Path("trips/marrocos.md").read_text(encoding="utf-8")
-    transport = content.split("### Transportes", 1)[1].split(
-        "## Comparativo sazonal", 1
-    )[0]
-    assert '<div class="transport-summary"' in transport
-    assert "Percurso principal · Recife e Marrocos" in transport
-    assert "<strong>Recife</strong><span>REC</span>" in transport
-    assert "<strong>Marrakech</strong><span>RAK</span>" in transport
-    assert "Marrakech → Fez · via Atlas e Saara" in transport
-    assert "Fez → Rabat" in transport
-    assert "Rabat → Casablanca" in transport
-    assert "<strong>Casablanca</strong><span>CMN</span>" in transport
-    assert "Essaouira e Chefchaouen permanecem extensões opcionais" in transport
+def test_transport_summary_uses_shared_include_and_trip_data():
+    include = Path("_includes/trip/transport-summary.html").read_text(encoding="utf-8")
+    assert '<div class="transport-summary"' in include
+    assert "summary.departure.name" in include
+    assert "summary.arrival.name" in include
+    assert "summary.legs" in include
+    assert "summary.return_origin.name" in include
+    assert "summary.return_destination.name" in include
+    assert "summary.note" in include
+
+    for trip_path, arrival, return_origin, route_leg in [
+        ("trips/egito.md", "Cairo", "Cairo", "Cairo → Aswan"),
+        ("trips/marrocos.md", "Marrakech", "Casablanca", "Marrakech → Fez · via Atlas e Saara"),
+    ]:
+        content = Path(trip_path).read_text(encoding="utf-8")
+        transport = content.split("### Transportes", 1)[1].split(
+            "## Comparativo sazonal", 1
+        )[0]
+        assert "{% include trip/transport-summary.html summary=page.transport_summary %}" in transport
+        assert "transport_summary:" in content
+        assert '<div class="transport-summary"' not in transport
+        assert f'name: "{arrival}"' in content
+        assert f'name: "{return_origin}"' in content
+        assert route_leg in content
