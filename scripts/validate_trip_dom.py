@@ -146,7 +146,7 @@ def validate(path):
         "Preparação e informações práticas",
         "Entrada e procedimento — brasileiros",
         "Contatos úteis e emergência",
-        "Prioridades para contratação e reconfirmação",
+        "Contratação e reconfirmação",
     ):
         count = heading_count(label)
         if count != 1:
