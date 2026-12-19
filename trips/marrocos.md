@@ -22,6 +22,36 @@ editorial_summary: >-
   Marrakech, a travessia de cinco dias pelo Alto Atlas e Saara, Fez, Rabat e Casablanca em uma rota contínua. Essaouira e Chefchaouen permanecem extensões opcionais, fora do percurso-base.
 status_label: "Roteiro principal definido · operador e reservas pendentes"
 budget_note: "Orçamento pendente de recálculo: R$ 28.700–38.300 era a estimativa do circuito anterior de 4 dias/3 noites e não representa a nova recomendação de 5 dias/4 noites. Cotar o operador e a noite em Midelt antes de atualizar o total."
+transport_summary:
+  eyebrow: "Percurso principal · Recife e Marrocos"
+  departure:
+    name: "Recife"
+    code: "REC"
+    icon: "✈"
+  arrival:
+    name: "Marrakech"
+    code: "RAK"
+    icon: "✈"
+  legs:
+    - icon: "🚙"
+      label: "Marrakech → Fez · via Atlas e Saara"
+      status: "Em avaliação"
+      status_variant: "review"
+    - icon: "🚆"
+      label: "Fez → Rabat"
+      status: "Modal-base"
+    - icon: "🚆"
+      label: "Rabat → Casablanca"
+      status: "Modal-base"
+  return_origin:
+    name: "Casablanca"
+    code: "CMN"
+    icon: "✈"
+  return_destination:
+    name: "Recife"
+    code: "REC"
+    icon: "✈"
+  note: "Essaouira e Chefchaouen permanecem extensões opcionais e não integram a sequência principal de cidades-base. O acesso ao aeroporto CMN é detalhado no transporte local de Casablanca."
 visa_status:
   requirement: "Brasileiros dispensados de visto para turismo"
   modality: "Turismo sem visto · permanência de até 90 dias"
@@ -1912,25 +1942,7 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 ### Transportes
 A logística ideal combina **transfer/operador com motorista no circuito Marrakech–Saara–Fez e trem ONCF entre Fez, Rabat e Casablanca**. Não vale alugar carro apenas para o circuito se a preferência for não dirigir em estradas montanhosas e longas; o operador deve fazer a travessia em sentido único e terminar em Fez.
 
-<div class="transport-summary" role="group" aria-label="Resumo dos deslocamentos principais">
-  <p class="transport-summary__eyebrow">Percurso principal · Recife e Marrocos</p>
-  <div class="transport-summary__route">
-    <div class="transport-summary__stop"><strong>Recife</strong><span>REC</span></div>
-    <span class="transport-summary__connector" aria-hidden="true">✈</span>
-    <div class="transport-summary__stop"><strong>Marrakech</strong><span>RAK</span></div>
-  </div>
-  <div class="transport-summary__legs">
-    <div><span class="transport-summary__mode" aria-hidden="true">🚙</span><strong>Marrakech → Fez · via Atlas e Saara</strong><span class="transport-summary__status transport-summary__status--review">Em avaliação</span></div>
-    <div><span class="transport-summary__mode" aria-hidden="true">🚆</span><strong>Fez → Rabat</strong><span class="transport-summary__status">Modal-base</span></div>
-    <div><span class="transport-summary__mode" aria-hidden="true">🚆</span><strong>Rabat → Casablanca</strong><span class="transport-summary__status">Modal-base</span></div>
-  </div>
-  <div class="transport-summary__route transport-summary__route--return">
-    <div class="transport-summary__stop"><strong>Casablanca</strong><span>CMN</span></div>
-    <span class="transport-summary__connector" aria-hidden="true">✈</span>
-    <div class="transport-summary__stop"><strong>Recife</strong><span>REC</span></div>
-  </div>
-  <p class="transport-summary__note">Essaouira e Chefchaouen permanecem extensões opcionais e não integram a sequência principal de cidades-base. O acesso ao aeroporto CMN é detalhado no transporte local de Casablanca.</p>
-</div>
+{% include trip/transport-summary.html summary=page.transport_summary %}
 
 #### Deslocamentos entre cidades-base
 
