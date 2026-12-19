@@ -210,6 +210,17 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Relações:** representa bases e percurso; não substitui análise logística de `TripTransfer`.
 - **Migração:** cores hardcoded em JavaScript são legado a eliminar; JS deve ler os valores publicados pelo tema em CSS custom properties, com fallback coerente.
 
+#### InternationalFlights
+- **Natureza:** componente visual compartilhado para comparar voos internacionais de ida e volta.
+- **Estado e referência:** implementado em `_includes/trip/international-flights.html`; invocado com `{% include trip/international-flights.html data=page.international_flights %}`.
+- **Finalidade/contexto:** organizar em colunas responsivas as opções de ida e retorno na subseção H4 “Voos internacionais”.
+- **Dados:** objeto `international_flights` no front matter, com introdução opcional, etapas IDA/VOLTA, título de cada trecho e alternativas. Cada alternativa aceita rota por aeroportos, duração aérea publicada, título, descrição, etiqueta e variante visual; rota e duração são opcionais. Também aceita subtítulos, opções de aeroporto, listas de logística e quadro de comparação prática.
+- **Estrutura e hierarquia:** não cria heading da seção; usa H5 para identificar cada sentido e seus subtítulos. Não duplicar cartões de voos inline nos roteiros.
+- **Evidência:** mostrar escalas, tempos e rotas apenas quando pesquisados para aquele roteiro; sem dados, mostrar critérios de emissão, aeroportos a comparar e pontos de atenção sem inferir operação.
+- **Tokens e apresentação:** utiliza os estilos compartilhados `.flight-comparison`, `.flight-leg` e `.flight-option`, que consomem tokens do Design System. Variantes indicam preferência preliminar ou condição, nunca reserva.
+- **Responsividade/acessibilidade:** duas colunas no desktop e uma no mobile; rótulos textuais identificam ida/volta, preferência e alternativa; sequência das opções é preservada.
+- **Relações:** integra a seção “Transportes”, complementando `TransportSummary` e os cartões de deslocamentos entre cidades-base.
+
 #### TransportSummary
 - **Natureza:** componente visual compartilhado de apresentação do percurso principal.
 - **Estado e referência:** implementado em `_includes/trip/transport-summary.html`; invocado nas páginas de viagem com `{% include trip/transport-summary.html summary=page.transport_summary %}`.
