@@ -1,7 +1,7 @@
 {% assign days = include.days %}
 <div class="trip-timeline" aria-label="Roteiro diário de referência">
   {% for day in days %}
-    <article class="trip-timeline__item">
+    <article class="trip-timeline__item{% if day.kind contains 'Circuito itinerante' %} trip-timeline__item--circuit{% endif %}">
       <div class="trip-timeline__marker" aria-hidden="true"><span>{{ day.day }}</span></div>
       <div class="trip-timeline__card">
         <header class="trip-timeline__header">
