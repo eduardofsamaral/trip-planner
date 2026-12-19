@@ -473,6 +473,7 @@ O contrato visual deve manter alinhamento central, espaçamento interno consiste
 - Warning usa tokens semânticos warning; critical usa tokens semânticos danger. Não usar cor como único indicador.
 
 - `VisaCard` (condições de entrada e visto) usa `InfoSection` para modalidade, custo, validade e documentos; o ícone é resolvido pelo domínio `visa`, sem repetição entre os quatro fatos do mesmo cartão.
+- O estado do visto é semântico e explícito nos dados (`status_state`): `success` para dispensa/isenção confirmada, `progress` para processo ainda não solicitado ou em andamento, `warning` apenas quando houver pendência ou condição que exija atenção e `neutral` como fallback. Não inferir severidade apenas pela presença de palavras como “visto” ou “solicitação”; não usar warning para uma informação positiva.
 **InfoSection**
 - API permitida: `title` e `content_html` obrigatórios; `icon_src` opcional e decorativo; `title_tag` limitado a `p` ou headings `h2`–`h6`; `content_layout` limitado a `stack` (padrão) ou `inline`; `variant` limitado a `default` (padrão) ou `highlight`; `modifier` opcional para classe de composição do domínio.
 - O componente não aceita classes independentes para título e conteúdo. Tipografia, espaçamento, cabeçalho e slot pertencem ao contrato visual compartilhado; os consumidores estilizam apenas o contexto por meio de `modifier`.
