@@ -6,7 +6,7 @@ permalink: /metodo/sistema-de-design/
 
 # Skill — Sistema de Design
 
-**Versão:** 2.0  
+**Versão:** 2.1  
 **Projeto:** Planejador de Viagens  
 **Escopo:** governança da linguagem visual, tokens, temas, componentes visuais e validação da interface publicada.
 
@@ -363,6 +363,23 @@ A validação deve combinar camadas complementares:
 
 A aprovação de uma migração deve registrar testes executados, resultados, limitações e evidências visuais. Não declarar validação visual se apenas testes estáticos foram executados.
 
+
+## 12.5 Fiscalização automatizada obrigatória de Design Tokens
+
+A política de tokens é normativa e sua aplicação deve ser verificada por código. Revisão humana e instruções desta Skill não substituem a fiscalização automatizada.
+
+- O validador oficial é `scripts/validate_design_tokens.py`; seus testes de regressão ficam em `tests/test_validate_design_tokens.py`.
+- Declarações visuais em CSS/SCSS e estilos inline devem consumir `--ds-semantic-*`, `--ds-component-*` ou `--theme-*`. Valores concretos ficam na definição central de tokens.
+- A análise ocorre por declaração/propriedade. A presença de um token em outra propriedade do mesmo seletor não torna o bloco conforme.
+- A CI verifica as linhas adicionadas em CSS/SCSS, includes e layouts contra a base da alteração. Novas violações bloqueiam a integração.
+- O modo `--report` inventaria o legado para orientar migração progressiva; relatório não equivale a aprovação nem permite novas ocorrências.
+- Geometria estritamente estrutural (por exemplo, dimensões particulares de grid e proporções de mídia) não é automaticamente tratada como token visual. Tipografia, cores, espaçamento, bordas, raios, sombras, foco e movimento são fiscalizados.
+- Exceções devem ser formalizadas com escopo estreito e justificativa verificável. Não usar comentários genéricos, allowlists por componente ou exclusões globais.
+- Ao adicionar uma propriedade visual legítima ainda não coberta, criar primeiro o token central e documentá-lo em `docs/Design_Tokens.md`; não enfraquecer o validador.
+- O relatório automatizado não substitui inspeção de CSS compilado, testes em navegador ou revisão visual desktop/mobile.
+
+A validação obrigatória executa os testes unitários e `python scripts/validate_design_tokens.py --changed-only <base-sha>` no contexto de PR. O inventário completo é executado com `--report`.
+
 ## 13. Processo de migração e governança
 
 A evolução da biblioteca interna pode ocorrer no mesmo repositório e não depende de um segundo consumidor. Distribuição externa não é consequência automática da extração interna.
@@ -463,3 +480,5 @@ O contrato visual deve manter alinhamento central, espaçamento interno consiste
 - O consumidor escolhe o nível semântico do título conforme a hierarquia real; não selecionar heading pela aparência. O ícone é decorativo e ignorado por tecnologia assistiva.
 - `content_html` é slot HTML confiável preparado pelo chamador. Nunca passar texto externo não sanitizado. InfoSection não decide conteúdo, ordem, quantidade, ícone ou hierarquia editorial.
 
+
+- **2.1 — 18/12/2026:** estabelece fiscalização automatizada por declaração, testes de regressão e bloqueio de novas violações na CI.
