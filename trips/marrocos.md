@@ -52,6 +52,54 @@ transport_summary:
     code: "REC"
     icon: "✈"
   note: "Essaouira e Chefchaouen permanecem extensões opcionais e não integram a sequência principal de cidades-base. O acesso ao aeroporto CMN é detalhado no transporte local de Casablanca."
+international_flights:
+  intro: "A rota mais coerente com o roteiro é um bilhete multi-city: ida REC → RAK e volta CMN → REC. Não há voos diretos em nenhum dos dois trechos; as opções abaixo são rotas de referência encontradas na malha consultada em 18/12/2026, não horários ou tarifas garantidos para o outono de 2027."
+  legs:
+    - direction: "IDA"
+      title: "Recife (REC) → Marrakech (RAK)"
+      options:
+        - route: ["REC", "LIS", "RAK"]
+          title: "TAP via Lisboa"
+          duration: "9h05 de voo somado"
+          description: "Uma conexão no mesmo hub; menor tempo aéreo publicado entre as rotas comparadas. Candidata preferencial se vendida em bilhete único e com espera razoável em Lisboa."
+          tag: "Preferência preliminar"
+          variant: "preferred"
+        - route: ["REC", "MAD", "RAK"]
+          title: "Iberia via Madri"
+          duration: "10h10 de voo somado"
+          description: "Alternativa de uma conexão. Comparar duração real da escala, terminal, bagagem e preço total com a opção via Lisboa."
+          tag: "Alternativa"
+      details_title: "Comparação de emissão"
+      details:
+        - "Priorizar bilhete único, conexão protegida e bagagem despachada até Marrakech."
+        - "Não usar bilhetes separados como equivalentes: self-transfer exige margem adicional e eleva o risco de perda da conexão."
+    - direction: "VOLTA"
+      title: "Casablanca (CMN) → Recife (REC)"
+      options:
+        - route: ["CMN", "LIS", "REC"]
+          title: "TAP via Lisboa"
+          duration: "9h25 de voo somado"
+          description: "Uma conexão no mesmo hub da ida, facilitando comparar um multi-city com a mesma companhia. Confirmar se os dois trechos são emitidos juntos e se a conexão é protegida."
+          tag: "Preferência preliminar"
+          variant: "preferred"
+        - route: ["CMN", "MAD", "REC"]
+          title: "Iberia via Madri"
+          duration: "10h20 de voo somado"
+          description: "Alternativa de uma conexão; verificar a disponibilidade de combinação com a ida via Madri e a tarifa multi-city final."
+          tag: "Alternativa"
+        - route: ["CMN", "RAI/SID", "REC"]
+          title: "Via Praia ou Sal · Cabo Verde"
+          duration: "7h55–8h00 de voo somado"
+          description: "Rota potencialmente mais curta no ar, mas a malha consultada indica operação sazonal e combinação de companhias. Só considerar se existir em outubro/2027, com bilhete protegido, bagagem transferida e tempo de conexão suficiente."
+          tag: "Condicional · não usar como base"
+          variant: "conditional"
+      details_title: "Critérios para emissão"
+      details:
+        - "Priorizar bilhete único multi-city, conexão protegida, bagagem despachada até o destino e no máximo uma escala."
+        - "Excluir configurações que exijam visto de trânsito ou entrada não compatível com passaporte brasileiro."
+  callout:
+    title: "Comparação prática"
+    text: "Lisboa aparece como a melhor primeira hipótese para comparar os dois sentidos: 9h05 na ida e 9h25 na volta, sem incluir o tempo de espera. Madri é a alternativa direta de comparação. Praia/Sal só entra na shortlist se a operação sazonal for confirmada para as datas exatas."
 visa_status:
   requirement: "Brasileiros dispensados de visto para turismo"
   modality: "Turismo sem visto · permanência de até 90 dias"
@@ -2010,20 +2058,10 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
   <p class="transport-card__note"><strong>Recomendação de planejamento:</strong> manter o trem como referência e comparar o tempo porta a porta com o ônibus apenas quando os horários e terminais estiverem definidos.</p>
 </div>
 
-#### Voos internacionais, chegada e conexões
+#### Voos internacionais
 
-A rota mais coerente com o roteiro é um bilhete **multi-city**: ida REC → RAK e volta CMN → REC. Não há voos diretos em nenhum dos dois trechos; as opções abaixo são rotas de referência encontradas na malha consultada em 18/12/2026, não horários ou tarifas garantidos para o outono de 2027.
+{% include trip/international-flights.html data=page.international_flights %}
 
-<div class="flight-comparison">
-<section class="flight-leg"><div class="flight-leg__heading"><span>IDA</span><h5>Recife (REC) → Marrakech (RAK)</h5></div>
-<article class="flight-option flight-option--preferred"><div class="flight-option__route"><strong>REC</strong><span>✈</span><strong>LIS</strong><span>✈</span><strong>RAK</strong></div><div class="flight-option__title">TAP via Lisboa</div><div class="flight-option__time">9h05 de voo somado</div><p>Uma conexão no mesmo hub; menor tempo aéreo publicado entre as rotas comparadas. Candidata preferencial se vendida em bilhete único e com espera razoável em Lisboa.</p><span class="flight-option__tag">Preferência preliminar</span></article>
-<article class="flight-option"><div class="flight-option__route"><strong>REC</strong><span>✈</span><strong>MAD</strong><span>✈</span><strong>RAK</strong></div><div class="flight-option__title">Iberia via Madri</div><div class="flight-option__time">10h10 de voo somado</div><p>Alternativa de uma conexão. Comparar duração real da escala, terminal, bagagem e preço total com a opção via Lisboa.</p><span class="flight-option__tag">Alternativa</span></article></section>
-<section class="flight-leg"><div class="flight-leg__heading"><span>VOLTA</span><h5>Casablanca (CMN) → Recife (REC)</h5></div>
-<article class="flight-option flight-option--preferred"><div class="flight-option__route"><strong>CMN</strong><span>✈</span><strong>LIS</strong><span>✈</span><strong>REC</strong></div><div class="flight-option__title">TAP via Lisboa</div><div class="flight-option__time">9h25 de voo somado</div><p>Uma conexão no mesmo hub da ida, facilitando comparar um multi-city com a mesma companhia. Confirmar se os dois trechos são emitidos juntos e se a conexão é protegida.</p><span class="flight-option__tag">Preferência preliminar</span></article>
-<article class="flight-option"><div class="flight-option__route"><strong>CMN</strong><span>✈</span><strong>MAD</strong><span>✈</span><strong>REC</strong></div><div class="flight-option__title">Iberia via Madri</div><div class="flight-option__time">10h20 de voo somado</div><p>Alternativa de uma conexão; verificar a disponibilidade de combinação com a ida via Madri e a tarifa multi-city final.</p><span class="flight-option__tag">Alternativa</span></article>
-<article class="flight-option flight-option--conditional"><div class="flight-option__route"><strong>CMN</strong><span>✈</span><strong>RAI/SID</strong><span>✈</span><strong>REC</strong></div><div class="flight-option__title">Via Praia ou Sal · Cabo Verde</div><div class="flight-option__time">7h55–8h00 de voo somado</div><p>Rota potencialmente mais curta no ar, mas a malha consultada indica operação sazonal e combinação de companhias. Só considerar se existir em outubro/2027, com bilhete protegido, bagagem transferida e tempo de conexão suficiente.</p><span class="flight-option__tag">Condicional · não usar como base</span></article></section>
-</div>
-<div class="trip-summary-callout"><strong>Comparação prática</strong><span>Lisboa aparece como a melhor primeira hipótese para comparar os dois sentidos: 9h05 na ida e 9h25 na volta, sem incluir o tempo de espera. Madri é a alternativa direta de comparação. Praia/Sal só entra na shortlist se a operação sazonal for confirmada para as datas exatas.</span></div>
 **Como interpretar os tempos:** são somas aproximadas dos segmentos aéreos publicadas por agregadores; não incluem espera da conexão, antecedência no aeroporto, imigração ou eventual troca de terminal. O tempo total porta a porta só poderá ser comparado com datas e voos concretos.
 **Tarifa:** não há preço multi-city comparável sem datas de ida e volta. A provisão existente de **R$ 13.000–17.000 para duas pessoas** permanece apenas como estimativa orçamentária e não deve ser confundida com cotação. Não usar preços de ida e volta de REC–RAK ou REC–CMN como se fossem o bilhete aberto REC–RAK / CMN–REC.
 **Regras de conexão para passaporte brasileiro:** excluir rotas que exijam visto de trânsito/entrada na configuração específica. Lisboa e Madri ficam no espaço Schengen; brasileiros não precisam de visto para estadias curtas, mas devem cumprir as regras de entrada e trânsito aplicáveis na data. Conferir requisitos oficiais antes de emitir. Priorizar bilhete único, conexão protegida, bagagem despachada até o destino e no máximo uma escala.
