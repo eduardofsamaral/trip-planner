@@ -121,7 +121,6 @@ layout: default
       {% if page.day_trip_summaries %}
         {% include trip/day-trip-overview.html items=page.day_trip_summaries %}
       {% endif %}
-      {% if page.map.note %}
       {% if page.map.note %}<p class="trip-route__note">{{ page.map.note | escape }}</p>{% endif %}
     </section>
   {% endif %}
