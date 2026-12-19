@@ -529,14 +529,37 @@ def validate(path):
         node for node in descendants(content, "div")
         if has_class(node, "transport-card")
     ]
-    # Há três cards locais, cinco comparações de trechos entre bases e quatro
-    # comparações específicas aninhadas nos VisitCards.
-    if len(transport_cards) != 12:
+    # O componente compartilhado de voos internacionais substitui os dois
+    # antigos transport-cards de ida/volta. Permanecem três cards locais,
+    # três deslocamentos transversais entre bases e quatro nos VisitCards.
+    if len(transport_cards) != 10:
         raise ValueError(
-            "esperados doze cards de transporte no total "
-            "(três locais + cinco transversais + quatro nos VisitCards); "
+            "esperados dez cards de transporte no total "
+            "(três locais + três intermunicipais + quatro nos VisitCards); "
             f"encontrados {len(transport_cards)}"
         )
+
+    flight_comparisons = [
+        node for node in descendants(content, "div")
+        if has_class(node, "flight-comparison")
+    ]
+    flight_legs = [
+        node for node in descendants(content, "section")
+        if has_class(node, "flight-leg")
+    ]
+    if len(flight_comparisons) != 1 or len(flight_legs) != 2:
+        raise ValueError(
+            "international-flights: esperado um comparativo com duas colunas (ida e volta)"
+        )
+    for leg in flight_legs:
+        headings = [
+            node for node in descendants(leg, "div")
+            if has_class(node, "flight-leg__heading")
+        ]
+        if len(headings) != 1 or len(descendants(headings[0], "h5")) != 1:
+            raise ValueError("international-flights: cada sentido deve ter exatamente um título H5")
+        if not any(has_class(node, "flight-option") for node in descendants(leg, "article")):
+            raise ValueError("international-flights: cada sentido deve conter ao menos uma alternativa")
     local_transport_titles = {"Cairo e Gizé", "Aswan", "Luxor"}
     local_count = 0
     for card in transport_cards:
