@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.74
+**Versão:** 5.75
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -1462,3 +1462,12 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - O heading das listas de ações posteriores à comparação de transporte deve ser padronizado como **“Contratação e reconfirmação”** em todos os roteiros. O conteúdo da lista continua específico do destino e reúne reservas, documentos, prazos, fontes oficiais e pontos que precisam ser reconfirmados; não duplicar o mesmo checklist em outras seções.
 - Omitir uma subseção transversal de excursões quando todas as excursões e comparações estiverem descritas nos VisitCards de origem e não houver decisão transversal adicional. Não manter uma seção apenas para explicar que o conteúdo está em outro lugar.
 - Validar em Egito e Marrocos o heading comum, a ausência de seção redundante de excursões no Egito e a preservação dos detalhes de excursão nos VisitCards.
+
+
+### 5.75 — 19/12/2026: ordem canônica da seção Transportes
+
+- Consolida a sequência visual obrigatória: TransportSummary (“Percurso principal”), H4 “Voos internacionais”, H4 “Deslocamentos entre cidades-base” e, quando pertinente, H4 “Excursões e deslocamentos especiais”.
+- Esclarece que TransportSummary é um componente de síntese sem heading próprio; não substitui os grupos detalhados.
+- Reforça que transporte local permanece nos painéis das cidades-base.
+- Remove ambiguidades com a Skill de Planejamento e alinha o Catálogo de Componentes à mesma sequência.
+- Acrescenta validação automatizada para impedir inversões futuras.
