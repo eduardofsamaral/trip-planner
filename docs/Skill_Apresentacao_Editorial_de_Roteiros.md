@@ -647,7 +647,8 @@ A tabela de inventário complementa os cards: conserva candidatos de triagem, fo
 | Layout trip | `_layouts/trip.html` concentra abertura, indicadores, mapa geral, cidades-base, conectores e conteúdo | Manter como composição da página; avaliar extração somente quando um bloco tiver contrato próprio e uso independente |
 | Card de atração | `_includes/trip/experience-card.html` | Preservar como família especializada; revisar nível semântico do título e slots HTML na etapa de atrações |
 | Card gastronômico | `_includes/trip/food-card.html` | Preservar como família especializada; revisar escaping, links e conteúdo rico na etapa de gastronomia |
-| Linha do tempo diária | `_includes/trip/daily-timeline.html` | Manter como componente de coleção para o calendário integral; não duplicar sua marcação |\n| Timeline de circuito | `_includes/trip/circuit-timeline.html` | Usar componente próprio para etapas de travessia itinerante; não criar variante de `DailyTimeline` quando a composição e os dados forem distintos |
+| Linha do tempo diária | `_includes/trip/daily-timeline.html` | Manter como componente de coleção para o calendário integral; não duplicar sua marcação |
+| Timeline de circuito | `_includes/trip/circuit-timeline.html` | Usar componente próprio para etapas de travessia itinerante; não criar variante de `DailyTimeline` quando a composição e os dados forem distintos |
 | Mapa | `_includes/trip/map.html` | Manter como componente espacial; avaliar posição e redundância no ciclo de mapas |
 | Regiões e bairros | `_includes/trip/region-card.html` | Usar para recomendação territorial e alternativas, com acesso, conveniência e compromissos; não confundir região com propriedade |
 | Hospedagem | `_includes/trip/stay-card.html` | Manter família especializada com prioridade editorial separada do estado de validação; não equivale a seleção ou reserva |
