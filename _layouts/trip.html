@@ -83,7 +83,7 @@ layout: default
             {% endif %}
           {% endfor %}
         </div>
-      {% elsif page.bases %}
+      {% else %}
       {% if page.bases %}
         <div class="trip-bases" aria-label="Sequência das cidades-base e meios de transporte">
           {% for base in page.bases %}
