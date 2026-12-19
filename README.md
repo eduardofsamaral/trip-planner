@@ -102,7 +102,7 @@ Roteiro planejado não significa passagem, hospedagem ou passeio reservado.
 5. Trabalhar em branch e Pull Request direcionado à `main`. Não editar diretamente a `main` nem mesclar sem autorização explícita.
 6. Informar arquivos alterados, verificações realizadas e pendências.
 
-A Skill contém o procedimento completo e prevalece como referência metodológica.
+A Skill contém o procedimento completo e prevalece como referência metodológica. Toda alteração por Pull Request deve cumprir o [Protocolo Obrigatório de Execução das Skills](./docs/Protocolo_Obrigatorio_de_Execucao_das_Skills.md); o workflow de governança bloqueia PRs sem evidências mínimas de consulta, precedência, critérios e validação.
 
 ## Preservação e conteúdo de terceiros
 
