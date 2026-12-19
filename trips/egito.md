@@ -13,6 +13,85 @@ editorial_summary: >-
   Das pirâmides de Gizé aos templos de Aswan e Luxor, uma jornada pela história do Egito Antigo. A rota segue Cairo/Gizé → Aswan → Luxor, com Abu Simbel como excursão opcional desde Aswan.
 status_label: "Em pesquisa · roteiro em revisão"
 budget_note: "Estimativa de R$ 37.200–54.000 para duas pessoas, com excursão compartilhada a Abu Simbel desde Aswan; provisão, não cotação."
+transport_summary:
+  eyebrow: "Percurso principal · Recife e Alto Egito"
+  departure:
+    name: "Recife"
+    code: "REC"
+    icon: "✈"
+  arrival:
+    name: "Cairo"
+    code: "CAI"
+    icon: "✈"
+  legs:
+    - icon: "✈"
+      label: "Cairo → Aswan"
+      status: "A confirmar"
+    - icon: "🚆"
+      label: "Aswan → Luxor"
+      status: "Em avaliação"
+      status_variant: "review"
+    - icon: "✈"
+      label: "Luxor → Cairo"
+      status: "A confirmar"
+  return_origin:
+    name: "Cairo"
+    code: "Conexão"
+    icon: "✈"
+  return_destination:
+    name: "Recife"
+    code: "REC"
+    icon: "✈"
+  note: "Abu Simbel é uma excursão opcional a partir de Aswan e não integra a sequência principal de cidades-base."
+international_flights:
+  intro: "Janela de referência do roteiro: saída de Recife em 23/02/2027 e retorno de Cairo em 09/03/2027. A pesquisa de malha indica Madri como eixo mais simples para comparar: uma escala em cada sentido, em princípio, com possibilidade de emissão protegida. Os tempos abaixo são amostras de datas próximas, não horários ou tarifas confirmados para as datas do roteiro."
+  legs:
+    - direction: "IDA"
+      title: "Recife (REC) → Cairo (CAI)"
+      options:
+        - route: ["REC", "MAD", "CAI"]
+          title: "Iberia / EgyptAir via Madri"
+          duration: "18h20 · amostra de referência"
+          description: "Uma escala em MAD. A amostra consultada para 05/02 indicava 18h20 totais; a rota REC–MAD–CAI aparece também no levantamento de malha como a conexão mais direta. Cotar 23/02/2027 e confirmar se os trechos são vendidos em uma única emissão, com conexão protegida e bagagem até CAI."
+          tag: "Preferência preliminar · 1 escala"
+          variant: "preferred"
+        - route: ["REC", "LIS", "BCN", "CAI"]
+          title: "Alternativa via Lisboa e Barcelona"
+          duration: "40h10 · amostra de referência"
+          description: "Duas escalas; a amostra publicada para 11/03 ultrapassava 40 horas. É uma alternativa de comparação, não recomendação: só considerar se a combinação estiver protegida em bilhete único e houver vantagem substancial de tarifa ou horário."
+          tag: "Baixa prioridade · 2 escalas"
+      subsection_title: "Aeroporto de chegada — comparar antes de emitir"
+      subsection_options:
+        - title: "Cairo International (CAI)"
+          description: "Aeroporto de referência para a rota internacional e para a conexão doméstica posterior. Avaliar horário de chegada, preço e traslado até a hospedagem em Cairo/Gizé."
+          tag: "Principal"
+        - title: "Sphinx International (SPX)"
+          description: "Não foi identificada rota internacional REC–SPX comparável. Manter apenas como alternativa se surgir voo efetivamente conveniente; considerar localização da hospedagem e acesso a Gizé e ao Grande Museu Egípcio."
+          tag: "Sem rota confirmada"
+      details_title: "Logística de chegada"
+      details:
+        - "Preferir uma única emissão REC–CAI, conexão protegida em Madri e bagagem etiquetada até o destino final. Confirmar operador de cada segmento e tempo mínimo de conexão."
+        - "Lisboa, Madri e Barcelona são escalas Schengen; brasileiros são isentos de visto para trânsito/estadia curta nas condições aplicáveis, mas devem cumprir controles e requisitos vigentes. Não usar Londres ou aeroportos dos Estados Unidos como alternativa sem verificação documental específica."
+        - "Combinar transfer identificado e confirmar ponto de encontro, valor, pagamento e tempo real até a hospedagem; o trânsito pode alongar o trajeto entre CAI, Gizé e o centro do Cairo."
+    - direction: "VOLTA"
+      title: "Cairo (CAI) → Recife (REC)"
+      options:
+        - route: ["CAI", "MAD", "REC"]
+          title: "Iberia via Madri"
+          duration: "22h30 · amostra de referência"
+          description: "Uma escala em MAD. A amostra consultada para datas próximas indicava cerca de 22h30; é a alternativa preferencial pela menor quantidade de conexões. Cotar especificamente 09/03/2027 e confirmar bilhete único, proteção da conexão, franquia e chegada a Recife."
+          tag: "Preferência preliminar · 1 escala"
+          variant: "preferred"
+        - route: ["CAI", "BCN", "LIS", "REC"]
+          title: "Alternativa via Barcelona e Lisboa"
+          duration: "22h30 · amostra de referência"
+          description: "Duas escalas; uma amostra de 11–18/03 apresentou duração semelhante à opção via Madri, mas inclui uma transferência adicional. Só comparar se a emissão for única e a conexão estiver protegida; não aceitar self-transfer."
+          tag: "Alternativa condicional · 2 escalas"
+      details_title: "Margem antes do retorno"
+      details:
+        - "Manter a última noite no Cairo. O deslocamento Luxor → Cairo deve ocorrer com antecedência; não depender de conexão internacional no mesmo dia após trem longo ou excursão."
+        - "Comparar duração porta a porta, espera em cada escala, terminais, bagagem, custo final e horário de chegada a Recife — não apenas o tempo de voo."
+        - "Não usar conexões em países que exijam visto de trânsito/entrada para a configuração escolhida. Confirmar regras oficiais e condições de trânsito antes da emissão."
 visa_status:
   requirement: "Visto exigido para brasileiros"
   modality: "e-Visa turístico · entrada única"
@@ -449,7 +528,7 @@ Com Cairo/Gizé e Luxor apenas, reservar aproximadamente 10–13 dias incluindo 
 
 **Recomendação territorial revisada: Downtown/Qasr el-Nil, no entorno caminhável de Tahrir e da estação Sadat.** Para os cinco dias iniciais, a concentração de alimentação, comércio, farmácias e transporte torna essa região o compromisso mais funcional para o conjunto do roteiro. Zamalek é a alternativa de conforto cotidiano; Garden City permanece condicional ao endereço e à oferta de serviços a pé.
 
-#### Atrações
+#### Atrações e experiências
 
 ##### Gizé e entorno
 
@@ -992,7 +1071,7 @@ A síntese destaca candidatos com ação definida: cotação prioritária ou ref
 
 **Recomendação territorial: centro de Aswan e Corniche, preferencialmente no trecho com acesso caminhável ao mercado/ruas comerciais e conexão simples com estação, embarques e transfers.** A prioridade é combinar conveniência diária com a logística da excursão a Abu Simbel e das visitas a Philae.
 
-#### Atrações
+#### Atrações e experiências
 
 {% capture attraction_8_caption %}
 Foto: Mmelouk, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Aswan_Philae_temple.jpg">origem</a>.
@@ -1440,7 +1519,7 @@ Fontes consultadas em 15/12/2026: [Holiday in Egypt — áreas de hospedagem em 
 
 **Recomendação territorial: margem leste central, no eixo entre a Corniche, o Templo de Luxor e a estação ferroviária.** Para uma permanência curta que combina os templos da margem leste, um dia inteiro na margem oeste e saída posterior, essa região oferece o melhor equilíbrio entre alimentação, comércio, serviços, estação e acesso ao transporte.
 
-#### Atrações
+#### Atrações e experiências
 
 ##### Margem leste
 
@@ -2078,84 +2157,16 @@ Os mapas representam os grupos efetivamente considerados. São referências visu
 
 ### 14. Transportes
 
-**Escopo transversal:** esta seção reúne voos internacionais, deslocamentos entre cidades-base, conexões e excursões/deslocamentos especiais. A mobilidade urbana de Cairo/Gizé, Aswan e Luxor está descrita dentro de cada cidade-base e não é repetida aqui.
+Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conexões e excursões especiais. A mobilidade urbana de Cairo/Gizé, Aswan e Luxor está detalhada nas respectivas cidades-base. Os tempos e as modalidades abaixo são referências de planejamento, não horários ou serviços confirmados; os custos por trecho ainda precisam ser cotados para as datas escolhidas.
 
-Esta seção reúne os voos internacionais, os deslocamentos entre cidades-base, as conexões e as excursões especiais. A mobilidade urbana está detalhada dentro de cada cidade-base. Os tempos e as modalidades abaixo são referências de planejamento, não horários ou serviços confirmados. Custos específicos por trecho ainda precisam ser cotados para as datas escolhidas.
+{% include trip/transport-summary.html summary=page.transport_summary %}
 
-<div class="transport-summary" role="group" aria-label="Resumo dos deslocamentos principais">
-  <p class="transport-summary__eyebrow">Percurso principal · Recife e Alto Egito</p>
-  <div class="transport-summary__route">
-    <div class="transport-summary__stop"><strong>Recife</strong><span>REC</span></div>
-    <span class="transport-summary__connector" aria-hidden="true">✈</span>
-    <div class="transport-summary__stop"><strong>Cairo</strong><span>CAI</span></div>
-  </div>
-  <div class="transport-summary__legs">
-    <div><span class="transport-summary__mode" aria-hidden="true">✈</span><strong>Cairo → Aswan</strong><span class="transport-summary__status">A confirmar</span></div>
-    <div><span class="transport-summary__mode" aria-hidden="true">🚆</span><strong>Aswan → Luxor</strong><span class="transport-summary__status transport-summary__status--review">Em avaliação</span></div>
-    <div><span class="transport-summary__mode" aria-hidden="true">✈</span><strong>Luxor → Cairo</strong><span class="transport-summary__status">A confirmar</span></div>
-  </div>
-  <div class="transport-summary__route transport-summary__route--return">
-    <div class="transport-summary__stop"><strong>Cairo</strong><span>Conexão</span></div>
-    <span class="transport-summary__connector" aria-hidden="true">✈</span>
-    <div class="transport-summary__stop"><strong>Recife</strong><span>REC</span></div>
-  </div>
-  <p class="transport-summary__note">Abu Simbel é uma excursão opcional a partir de Aswan e não integra a sequência principal de cidades-base.</p>
-</div>
+#### Voos internacionais
 
-#### 1. Voos internacionais
+{% include trip/international-flights.html data=page.international_flights %}
 
-<div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h5>Recife (REC) → Cairo (CAI)</h5><span class="transport-card__subtitle">Chegada internacional · início da viagem</span></div><span class="transport-card__status">A pesquisar</span></div>
+**Pesquisa de malha consultada em 19/12/2026 — referências, não cotação:** a momondo exibiu a opção Iberia REC–MAD–CAI com uma escala e cerca de 18h20 em amostra de fevereiro; para o retorno via MAD, cerca de 22h30 em amostra próxima. A alternativa TAP com LIS–BCN na ida apareceu com cerca de 40h10 e duas escalas; a alternativa de volta via BCN–LIS apareceu com cerca de 22h30 e duas escalas. As datas exibidas pelo agregador não coincidem integralmente com 23/02–09/03/2027. Reconsultar a combinação exata para dois passageiros, bagagem despachada e bilhete único antes de decidir. Fontes: [momondo — REC–CAI](https://www.momondo.com.br/passagem/recife/cairo), [FlightRoutes — REC–CAI via Madri](https://www.flightroutes.com/REC-CAI), [Trip.com — CAI–REC](https://br.trip.com/flights/cairo-to-recife/airfares-cai-rec/).
 
-  <div class="transport-options" aria-label="Critérios para escolher o voo de chegada">
-    <article class="transport-option transport-option--preferred">
-      <div class="transport-option__top"><strong>Bilhete único com conexões protegidas</strong><span class="transport-option__tag">Preferencial</span></div>
-      <p>Priorizar uma única emissão, com conexões protegidas e bagagem despachada até o destino final, conforme as regras da companhia.</p>
-    </article>
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Bilhetes separados / self-transfer</strong><span class="transport-option__tag">Evitar</span></div>
-      <p>Maior exposição a atrasos, retirada e novo despacho de bagagem, imigração e perda da conexão. Só considerar com margem ampla e avaliação explícita do risco.</p>
-    </article>
-  </div>
-
-  **Aeroporto de chegada — comparar antes de emitir**
-
-  <div class="transport-options" aria-label="Aeroportos possíveis de chegada na região do Cairo">
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Cairo International (CAI)</strong><span class="transport-option__tag">Opção principal a cotar</span></div>
-      <p>Usar como referência inicial da pesquisa. Avaliar horário de chegada, preço, conexões e tempo real de traslado até a hospedagem.</p>
-    </article>
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Sphinx International (SPX)</strong><span class="transport-option__tag">Alternativa a verificar</span></div>
-      <p>Comparar somente se houver voo conveniente. Considerar a localização da hospedagem e o acesso inicial a Gizé e ao Grande Museu Egípcio; não presumir que seja mais rápido ou barato.</p>
-    </article>
-  </div>
-
-  **Logística de chegada**
-  - Confirmar regras de trânsito nos países de conexão, franquia de bagagem, terminais e tempo total porta a porta.
-  - Combinar transfer oficial do hotel ou transporte por aplicativo/táxi identificado. Confirmar motorista, ponto de encontro, valor e forma de pagamento.
-  - Escolher a hospedagem considerando o acesso a Gizé, ao Grande Museu Egípcio e ao centro do Cairo; o trânsito pode tornar os deslocamentos rodoviários demorados.
-</div>
-
-<div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h5>Cairo (CAI) → Recife (REC)</h5><span class="transport-card__subtitle">Retorno internacional · encerramento da viagem</span></div><span class="transport-card__status">A pesquisar</span></div>
-
-  <div class="transport-options" aria-label="Estratégia para o voo internacional de retorno">
-    <article class="transport-option transport-option--preferred">
-      <div class="transport-option__top"><strong>Bilhete único com conexões protegidas</strong><span class="transport-option__tag">Preferencial</span></div>
-      <p>Priorizar uma única emissão desde Cairo até Recife, verificando a proteção das conexões, franquia de bagagem e aeroportos envolvidos.</p>
-    </article>
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Bilhetes separados</strong><span class="transport-option__tag">Maior risco</span></div>
-      <p>Evitar conexão curta entre companhias ou aeroportos diferentes. Se não houver alternativa, avaliar pernoite e margem suficiente para imprevistos.</p>
-    </article>
-  </div>
-
-  **Margem antes do retorno**
-  - Manter a última noite no Cairo. O deslocamento Luxor → Cairo deve ocorrer com antecedência suficiente; não depender de conexão internacional no mesmo dia após trem longo ou excursão.
-  - Comparar duração total porta a porta, quantidade e duração das conexões, aeroportos, horários, bagagem e custo final.
-  - Confirmar regras de trânsito e eventuais exigências de visto nos países de conexão antes da emissão.
-</div>
 
 #### 2. Deslocamentos entre cidades-base
 
@@ -2243,11 +2254,7 @@ Esta seção reúne os voos internacionais, os deslocamentos entre cidades-base,
   - Confirmar aeroportos, franquia de bagagem e tempo de deslocamento até a hospedagem ou terminal internacional.
 </div>
 
-#### 3. Excursões desde as cidades-base
-
-As comparações específicas de Abu Simbel, Saqqara/Mênfis e Dendera/Abydos estão dentro do respectivo VisitCard, junto à logística de cada excursão. As demais comparações transversais permanecem nesta seção.
-
-#### 4. Prioridades para contratação e reconfirmação
+#### Contratação e reconfirmação
 
 1. Definir os voos internacionais REC–CAI e CAI–REC (ou alternativa multi-city), em bilhete único sempre que possível e com conexões protegidas.
 2. Confirmar o trecho Luxor–Cairo, pois ele condiciona o retorno internacional; preservar a noite final de margem no Cairo.

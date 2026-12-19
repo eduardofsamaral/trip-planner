@@ -8,15 +8,15 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "_site"
 EXPECTED = {
     "cairo-gize-title": [
-        "Perfil e logística", "Atrações", "Bate-voltas e excursões desde Cairo/Gizé",
+        "Perfil e logística", "Atrações e experiências", "Bate-voltas e excursões desde Cairo/Gizé",
         "Gastronomia", "Bairros e hospedagem", "Transporte local",
     ],
     "aswan-title": [
-        "Perfil e logística", "Atrações", "Bate-voltas e excursões desde Aswan",
+        "Perfil e logística", "Atrações e experiências", "Bate-voltas e excursões desde Aswan",
         "Gastronomia", "Bairros e hospedagem", "Transporte local",
     ],
     "luxor-title": [
-        "Perfil e logística", "Atrações", "Bate-voltas e excursões desde Luxor",
+        "Perfil e logística", "Atrações e experiências", "Bate-voltas e excursões desde Luxor",
         "Gastronomia", "Bairros e hospedagem", "Transporte local",
     ],
     "cairo-connection-title": ["Função e logística", "Hospedagem"],
@@ -146,7 +146,7 @@ def validate(path):
         "Preparação e informações práticas",
         "Entrada e procedimento — brasileiros",
         "Contatos úteis e emergência",
-        "Prioridades para contratação e reconfirmação",
+        "Contratação e reconfirmação",
     ):
         count = heading_count(label)
         if count != 1:
@@ -529,14 +529,37 @@ def validate(path):
         node for node in descendants(content, "div")
         if has_class(node, "transport-card")
     ]
-    # Há três cards locais, cinco comparações de trechos entre bases e quatro
-    # comparações específicas aninhadas nos VisitCards.
-    if len(transport_cards) != 12:
+    # O componente compartilhado de voos internacionais substitui os dois
+    # antigos transport-cards de ida/volta. Permanecem três cards locais,
+    # três deslocamentos transversais entre bases e quatro nos VisitCards.
+    if len(transport_cards) != 10:
         raise ValueError(
-            "esperados doze cards de transporte no total "
-            "(três locais + cinco transversais + quatro nos VisitCards); "
+            "esperados dez cards de transporte no total "
+            "(três locais + três intermunicipais + quatro nos VisitCards); "
             f"encontrados {len(transport_cards)}"
         )
+
+    flight_comparisons = [
+        node for node in descendants(content, "div")
+        if has_class(node, "flight-comparison")
+    ]
+    flight_legs = [
+        node for node in descendants(content, "section")
+        if has_class(node, "flight-leg")
+    ]
+    if len(flight_comparisons) != 1 or len(flight_legs) != 2:
+        raise ValueError(
+            "international-flights: esperado um comparativo com duas colunas (ida e volta)"
+        )
+    for leg in flight_legs:
+        headings = [
+            node for node in descendants(leg, "div")
+            if has_class(node, "flight-leg__heading")
+        ]
+        if len(headings) != 1 or len(descendants(headings[0], "h5")) != 1:
+            raise ValueError("international-flights: cada sentido deve ter exatamente um título H5")
+        if not any(has_class(node, "flight-option") for node in descendants(leg, "article")):
+            raise ValueError("international-flights: cada sentido deve conter ao menos uma alternativa")
     local_transport_titles = {"Cairo e Gizé", "Aswan", "Luxor"}
     local_count = 0
     for card in transport_cards:

@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.67
+**Versão:** 5.74
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -178,12 +178,30 @@ Os contratos de dados continuam específicos dos componentes de domínio. `InfoS
 - Agrupamentos regionais só devem ser criados quando melhorarem a leitura geográfica. Não duplicar uma excursão como atração local e como bate-volta: a ficha completa deve ficar na seção correspondente à sua função no roteiro.
 
 
-### 3.3 Títulos dos cards de transporte
+### 3.3 Seção transversal de transportes e títulos dos cards
 
-- Na seção transversal “Transportes”, os grupos “Voos internacionais”, “Deslocamentos entre cidades-base” e “Excursão e deslocamento especial” são títulos H4.
+- O título da seção transversal deve ser apenas **“Transportes”** (H3), de forma padronizada entre todos os roteiros. Não usar títulos compostos como “Transportes internacionais e internos” nem criar uma subseção abrangente redundante como “Conexões internacionais e transporte intermunicipal”.
+- Dentro de “Transportes”, organizar o conteúdo diretamente em grupos H4, conforme existam informações relevantes: “Voos internacionais”, “Deslocamentos entre cidades-base” e “Excursões e deslocamentos especiais”. O título do grupo de voos deve ser exatamente **“Voos internacionais”** em todos os roteiros; não acrescentar qualificadores como “chegada e conexões”, numeração ou subtítulos equivalentes. Não criar um heading intermediário apenas para repetir o escopo da seção.
+- O conteúdo de voos internacionais deve usar o componente compartilhado `_includes/trip/international-flights.html`, invocado por `{% include trip/international-flights.html data=page.international_flights %}`. Os dados ficam no objeto estruturado `international_flights` do front matter. Não duplicar a marcação dos cartões de ida/volta nos arquivos de roteiro.
+- O componente organiza ida e volta em colunas responsivas, cada uma com origem/destino, alternativas e informações disponíveis. Uma alternativa pode exibir rota por aeroportos, duração aérea somada, título, explicação, etiqueta de decisão e variante visual. Rota e duração são opcionais: quando não houver pesquisa suficiente, apresentar critérios e ressalvas sem inventar escalas, horários ou tempos.
+- Conteúdo específico de chegada (por exemplo, aeroportos alternativos, logística de chegada) deve ficar subordinado ao cartão de ida; margens e cuidados antes do embarque de retorno ficam subordinados ao cartão de volta. O componente aceita esses blocos como conteúdo opcional, sem mudar a estrutura principal.
+- Preservar as diferenças de evidência entre viagens: rotas pesquisadas podem trazer aeroportos de conexão, tempos publicados, fontes e data de consulta; viagens ainda sem pesquisa de malha devem apresentar apenas critérios de contratação e pontos a verificar. Nunca copiar estimativas ou alternativas de um destino para outro.
+- A comparação prática pode ser apresentada em destaque comum após as duas colunas. Fontes, regras de conexão, interpretação de tempos e tarifa permanecem junto à seção, fora do include quando forem conteúdo editorial extenso ou específico da viagem.
+- Validar que Egito e Marrocos invocam o mesmo include, mantêm `international_flights` no front matter, não contêm cartões de voo duplicados inline e usam o heading exato “Voos internacionais”.
+- A introdução, quando necessária, deve ser um único parágrafo curto que explique o escopo e as ressalvas operacionais pertinentes. Não repetir a mesma explicação em um rótulo “Escopo transversal” e em outro parágrafo. Informar que tempos, modalidades, horários e custos são referências ou pendências somente quando isso acrescentar contexto útil.
+- A mobilidade urbana deve ficar nas fichas das respectivas cidades-base. Não repetir na seção transversal tabelas ou cartões de transporte local já apresentados nesses painéis. Exceções pontuais, como o acesso da cidade-base ao aeroporto de saída, podem ser mencionadas no contexto local correspondente ou no grupo intermunicipal quando forem essenciais à logística.
+- Excursões de um dia e deslocamentos especiais devem permanecer no painel da cidade-base de origem quando forem parte da logística local dessa base; só devem ganhar grupo transversal quando conectarem bases ou exigirem planejamento independente.
 - Cada card de trecho de transporte é subordinado ao respectivo grupo e, portanto, usa H5. Não usar H4 dentro desses cards.
-- A validação do DOM deve confirmar que cada card tem exatamente um título H5 e não introduz heading de nível superior ao grupo.
-- O resumo visual da rota, quando composto apenas por paradas e conectores, não deve criar headings artificiais.
+- A validação do DOM deve confirmar que cada card tem exatamente um título H5 e não introduz heading de nível superior ao grupo; também deve impedir títulos redundantes para a seção transversal.
+- Toda seção transversal “Transportes” deve começar, após eventual introdução curta, com o componente visual **TransportSummary** (“Percurso principal”). Ele é um componente de apresentação, não um título de seção nem um card de trecho; não recebe heading próprio.
+- `TransportSummary` deve ser um padrão único e reutilizável em todos os roteiros, implementado em `_includes/trip/transport-summary.html` e alimentado pelo objeto estruturado `transport_summary` no front matter de cada viagem. Não duplicar sua marcação HTML em cada arquivo de roteiro nem criar variações locais de estrutura ou CSS.
+- Estrutura obrigatória: identificação curta do percurso; trecho internacional de ida com cidade e código IATA de origem/destino; sequência ordenada dos deslocamentos entre cidades-base, com ícone de modal, origem/destino e estado textual quando informado; trecho internacional de retorno com cidade e código IATA; nota contextual opcional para excursões ou extensões que não integram a rota principal.
+- A origem e o retorno devem refletir a rota real da viagem. O padrão do projeto é Recife (REC), mas o componente deve consumir os dados do roteiro e não fixar aeroportos ou cidades de chegada/saída.
+- Exibir apenas etapas existentes no planejamento. Não inventar conexões, modais, códigos IATA, horários, reservas ou estados. Diferenciar claramente modal preferencial, em avaliação e a confirmar; o resumo não pode transformar uma sugestão em decisão ou reserva.
+- A sequência do resumo deve corresponder à ordem geográfica do roteiro e aos cartões detalhados abaixo. Excursões opcionais e extensões não devem ser inseridas na linha principal; podem ser mencionadas na nota contextual.
+- O componente oferece visão sintética e não substitui os cards detalhados de voos e deslocamentos, que continuam responsáveis por alternativas, duração porta a porta, custos, riscos e recomendações.
+- Usar os tokens do Design System para cores, tipografia, bordas, superfícies e espaçamento. Ícones são decorativos quando acompanhados de rótulos textuais; estados devem ser compreensíveis sem depender apenas de cor. Em mobile, preservar ordem, legibilidade e associação entre cada trecho e seu estado.
+- O resumo visual da rota não deve criar headings artificiais. A validação deve verificar a presença única do componente em cada seção “Transportes”, a sequência Recife/partida → etapas → retorno/Recife quando aplicável, os códigos e rótulos acessíveis, e a ausência de duplicação da marcação inline nos arquivos de roteiro.
 
 ## 2. Hierarquia editorial da página individual
 
@@ -347,7 +365,7 @@ Cidade-base e circuito itinerante compartilham a mesma identidade de capítulo: 
 
 A sequência local de referência é:
 1. **Perfil e logística:** função, permanência, chegada e localização.
-2. **Atrações:** maior destaque editorial, com fichas completas e prioridade.
+2. **Atrações e experiências:** maior destaque editorial, com fichas completas e prioridade. Usar exatamente esse título nos painéis de cidade-base, preservando a mesma nomenclatura entre roteiros. Dentro de cada grupo de atrações, ordenar os cards por grau de recomendação: **imperdível** primeiro (must-see), depois **recomendada** (recommended) e, por fim, **complementar** (complementary). Preservar a ordem atual entre cards da mesma classe. Não misturar atrações locais com bate-voltas, gastronomia ou hospedagem apenas para produzir uma ordenação global; cada conjunto mantém sua própria sequência editorial.
 3. **Bate-voltas e excursões:** destinos vinculados à base, com duração porta a porta, transporte, esforço, custos e impacto no calendário.
 4. **Gastronomia:** pratos e experiências culinárias em apresentação mais compacta; Restaurantes como subseção.
 5. **Bairros e hospedagem:** áreas, critérios e propriedades pesquisadas, distinguindo referências, opções, pendências, escolhas e reservas.
@@ -647,7 +665,8 @@ A tabela de inventário complementa os cards: conserva candidatos de triagem, fo
 | Layout trip | `_layouts/trip.html` concentra abertura, indicadores, mapa geral, cidades-base, conectores e conteúdo | Manter como composição da página; avaliar extração somente quando um bloco tiver contrato próprio e uso independente |
 | Card de atração | `_includes/trip/experience-card.html` | Preservar como família especializada; revisar nível semântico do título e slots HTML na etapa de atrações |
 | Card gastronômico | `_includes/trip/food-card.html` | Preservar como família especializada; revisar escaping, links e conteúdo rico na etapa de gastronomia |
-| Linha do tempo | `_includes/trip/daily-timeline.html` | Manter como componente de coleção; não duplicar calendário em outra marcação |
+| Linha do tempo diária | `_includes/trip/daily-timeline.html` | Manter como componente de coleção para o calendário integral; não duplicar sua marcação |
+| Timeline de circuito | `_includes/trip/circuit-timeline.html` | Usar componente próprio para etapas de travessia itinerante; não criar variante de `DailyTimeline` quando a composição e os dados forem distintos |
 | Mapa | `_includes/trip/map.html` | Manter como componente espacial; avaliar posição e redundância no ciclo de mapas |
 | Regiões e bairros | `_includes/trip/region-card.html` | Usar para recomendação territorial e alternativas, com acesso, conveniência e compromissos; não confundir região com propriedade |
 | Hospedagem | `_includes/trip/stay-card.html` | Manter família especializada com prioridade editorial separada do estado de validação; não equivale a seleção ou reserva |
@@ -1390,3 +1409,56 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - Classificar falhas como defeito do roteiro, defeito de implementação, teste obsoleto ou ambiguidade/contradição do contrato antes de agir.
 - Corrigir testes obsoletos em vez de alterar conteúdo editorial para satisfazer expectativas antigas. Resolver ambiguidades no contrato antes de criar novas exigências automatizadas.
 - Compatibilidade com estruturas antigas só é exigida quando houver requisito explícito de suporte legado.
+
+### 5.69 — 19/12/2026: componente próprio para circuitos itinerantes
+
+- Define `CircuitTimeline` como componente independente de `DailyTimeline`, com dados estruturados por etapa, duração/experiência, descrição operacional e pernoite.
+- Não criar variantes visuais de `DailyTimeline` para circuitos quando isso exigir condicionais ou contratos adicionais; a timeline diária permanece responsável pelo calendário integral.
+- Etapas do circuito usam sequência ordenada no DOM e apresentação própria, sem destaques arbitrários entre dias e sem depender apenas de cor.
+- Dados editoriais e logísticos da travessia permanecem no front matter do roteiro; o include apenas os apresenta.
+
+
+### 5.70 — 19/12/2026: padronização da seção transversal de transportes
+
+- Padroniza o título principal como “Transportes” (H3), sem títulos compostos ou subseção abrangente redundante.
+- Define grupos H4 para voos internacionais, deslocamentos entre cidades-base e excursões/deslocamentos especiais, conforme o conteúdo disponível.
+- Veda parágrafos introdutórios duplicados e repetição de mobilidade urbana já documentada nas cidades-base.
+- Mantém excursões locais no painel da cidade de origem e exige contexto específico para exceções de acesso a aeroportos.
+
+
+### 5.71 — 19/12/2026: componente visual de resumo do percurso principal
+
+- Formaliza `TransportSummary` como componente visual compartilhado e obrigatório em todas as seções transversais “Transportes”.
+- Define estrutura de ida, sequência intermunicipal, retorno e nota opcional para extensões, com dados específicos de cada roteiro.
+- Determina implementação por include reutilizável, sem marcação HTML/CSS duplicada em arquivos de viagem.
+- Esclarece que o resumo não é heading nem substitui os cartões detalhados de transporte; estados, modais e etapas não podem ser inferidos ou promovidos a reservas.
+- Estabelece requisitos de acessibilidade, responsividade, tokens do Design System e validação automatizada.
+
+
+### 5.72 — 19/12/2026: migração do TransportSummary para include compartilhado
+
+- Registra `_includes/trip/transport-summary.html` como implementação única do componente `TransportSummary`.
+- Define `transport_summary` no front matter como fonte dos dados específicos de cada viagem.
+- Proíbe manter a marcação HTML do resumo duplicada nos arquivos individuais; os roteiros devem apenas invocar o include com `page.transport_summary`.
+- Mantém estrutura, estados, acessibilidade e responsabilidades definidos na versão 5.71.
+
+
+### 5.73 — 19/12/2026: componente compartilhado de voos internacionais
+
+- Consolida a apresentação de ida e volta em `_includes/trip/international-flights.html`, alimentada por `international_flights` no front matter.
+- Padroniza o heading H4 como “Voos internacionais” em todos os roteiros.
+- Permite exibir rotas, escalas e tempos somente quando pesquisados; critérios de emissão, aeroportos alternativos e logística podem ser estruturados sem inventar dados.
+- Define ida e volta em colunas responsivas e valida a adoção comum por Egito e Marrocos.
+
+
+### 5.74 — 19/12/2026: opções de voo e consolidação da contratação
+
+- Nos cartões de voos internacionais, apresentar rotas por códigos IATA e número de escalas, distinguindo duração total publicada de tempo de voo somado. Registrar a data da amostra e não apresentar referência de data próxima como horário ou tarifa confirmados para a viagem.
+- Ordenar as opções pela combinação de menor número de escalas, duração porta a porta, proteção da conexão, bagagem e requisitos documentais. Uma rota com duas escalas não deve ser promovida apenas por apresentar menor duração aérea ou preço isolado.
+- Identificar separadamente bilhete único com conexão protegida e self-transfer. Não tratar itinerários de companhias distintas como protegidos sem evidência de emissão única, proteção da conexão e despacho de bagagem até o destino.
+- Excluir como recomendação rotas que exijam visto de trânsito/entrada incompatível com o passaporte brasileiro ou cuja regra não esteja confirmada para a configuração concreta. Reconfirmar requisitos oficiais antes da emissão.
+- Alternativas de aeroporto de chegada só devem aparecer quando houver rota efetivamente pesquisada; aeroportos sem voo internacional identificado ficam como possibilidade condicional, não como alternativa equivalente.
+- Quando a pesquisa não confirmar as datas exatas, indicar explicitamente que a rota é referência de malha e registrar as datas consultadas. Não converter horários de outra semana, tarifas de agregador ou duração de segmentos em cotação.
+- O heading das listas de ações posteriores à comparação de transporte deve ser padronizado como **“Contratação e reconfirmação”** em todos os roteiros. O conteúdo da lista continua específico do destino e reúne reservas, documentos, prazos, fontes oficiais e pontos que precisam ser reconfirmados; não duplicar o mesmo checklist em outras seções.
+- Omitir uma subseção transversal de excursões quando todas as excursões e comparações estiverem descritas nos VisitCards de origem e não houver decisão transversal adicional. Não manter uma seção apenas para explicar que o conteúdo está em outro lugar.
+- Validar em Egito e Marrocos o heading comum, a ausência de seção redundante de excursões no Egito e a preservação dos detalhes de excursão nos VisitCards.

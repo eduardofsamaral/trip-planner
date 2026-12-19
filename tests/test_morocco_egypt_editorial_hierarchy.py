@@ -1,0 +1,168 @@
+import re
+from pathlib import Path
+
+
+def test_morocco_city_base_panels_have_profile_and_standard_attractions_heading():
+    content = Path("trips/marrocos.md").read_text(encoding="utf-8")
+    for panel_id in ("marrakech", "fes", "rabat", "casablanca"):
+        match = re.search(
+            rf'(?s)<section[^>]*data-tab-panel="{panel_id}".*?</section>',
+            content,
+        )
+        assert match, f"Painel ausente: {panel_id}"
+        panel = match.group(0)
+        profile = panel.find("#### Perfil e logística")
+        attractions = panel.find("#### Atrações e experiências")
+        assert profile >= 0, f"{panel_id}: Perfil e logística ausente"
+        assert attractions > profile, f"{panel_id}: ordem editorial inválida"
+
+
+def test_morocco_seasonal_comparison_follows_city_base_panels():
+    content = Path("trips/marrocos.md").read_text(encoding="utf-8")
+    assert "## Cidades-base e circuito" in content
+    last_panel = content.index('data-tab-panel="casablanca"')
+    seasonal = content.index("## Comparativo sazonal — período principal x alternativo")
+    shared_culture = content.index("### Experiência cultural transversal — chá marroquino")
+    assert last_panel < seasonal < shared_culture
+
+
+def test_egypt_uses_standard_attractions_heading():
+    content = Path("trips/egito.md").read_text(encoding="utf-8")
+    assert content.count("#### Atrações e experiências") == 3
+    assert not re.search(r"(?m)^#### Atrações$", content)
+
+
+def _attraction_priority_order(content, path):
+    rank = {"must-see": 0, "recommended": 1, "complementary": 2}
+    sections = re.split(r"(?m)^#### Atrações e experiências\s*$", content)[1:]
+    for section in sections:
+        section = re.split(r"(?m)^#### ", section, maxsplit=1)[0]
+        groups = re.split(r"(?m)^##### ", section)[1:]
+        for group in groups:
+            priorities = re.findall(
+                r'priority="(must-see|recommended|complementary)"',
+                group,
+            )
+            values = [rank[value] for value in priorities]
+            assert values == sorted(values), (
+                f"{path}: cards fora da ordem de recomendação: {priorities}"
+            )
+
+
+def test_morocco_attraction_cards_follow_recommendation_order():
+    content = Path("trips/marrocos.md").read_text(encoding="utf-8")
+    _attraction_priority_order(content, "Marrocos")
+
+
+def test_egypt_attraction_cards_follow_recommendation_order():
+    content = Path("trips/egito.md").read_text(encoding="utf-8")
+    _attraction_priority_order(content, "Egito")
+
+
+def test_morocco_circuit_uses_its_own_ordered_timeline_component():
+    content = Path("trips/marrocos.md").read_text(encoding="utf-8")
+    component = Path("_includes/trip/circuit-timeline.html").read_text(encoding="utf-8")
+    assert "{% include trip/circuit-timeline.html stages=page.circuit_stages %}" in content
+    assert "circuit_stages:" in content
+    assert content.count('  - day: "DIA ') == 5
+    assert "DIA 1" in content and "DIA 5" in content
+    assert "Erg Chebbi" in content and "Midelt" in content
+    assert "<ol class=\"circuit-stages\"" in component
+    assert "stage.overnight" in component
+    assert "circuit-stage--highlight" not in content
+    assert "circuit-stage--highlight" not in component
+
+
+def test_international_flights_component_is_shared_by_egypt_and_morocco():
+    include = Path("_includes/trip/international-flights.html").read_text(encoding="utf-8")
+    for field in ("flight_data.legs", "leg.options", "option.route", "option.duration",
+                  "leg.subsection_options", "leg.details", "flight_data.callout"):
+        assert field in include
+
+    for path, arrival, return_route in [
+        ("trips/egito.md", "Cairo (CAI)", "Cairo (CAI) → Recife (REC)"),
+        ("trips/marrocos.md", "Marrakech (RAK)", "Casablanca (CMN) → Recife (REC)"),
+    ]:
+        content = Path(path).read_text(encoding="utf-8")
+        transport = content.split("Transportes", 1)[1]
+        assert "#### Voos internacionais" in transport
+        assert "{% include trip/international-flights.html data=page.international_flights %}" in transport
+        assert "international_flights:" in content
+        assert '<div class="flight-comparison">' not in transport
+        assert arrival in content
+        assert return_route in content
+
+    morocco = Path("trips/marrocos.md").read_text(encoding="utf-8")
+    egypt = Path("trips/egito.md").read_text(encoding="utf-8")
+    assert "9h05 de voo somado" in morocco
+    assert "9h25 de voo somado" in morocco
+    assert "9h05 de voo somado" not in egypt
+
+
+def test_morocco_transport_section_uses_egypt_style_intercity_cards():
+    content = Path("trips/marrocos.md").read_text(encoding="utf-8")
+    transport = content.split("### Transportes", 1)[1].split(
+        "## Comparativo sazonal", 1
+    )[0]
+    assert "#### Deslocamentos entre cidades-base" in transport
+    assert "#### Voos internacionais" in transport
+    assert "Comparação de modais por trecho" not in transport
+    assert "| REC → RAK |" not in transport
+    assert "Marrakech → Fez via Alto Atlas e Saara" in transport
+    assert "Fez → Rabat" in transport
+    assert "Rabat → Casablanca" in transport
+    assert "Casa Voyageurs–CMN" in content
+    assert "Fez → Meknes" not in transport.split("#### Voos internacionais", 1)[0]
+
+
+def test_transport_summary_uses_shared_include_and_trip_data():
+    include = Path("_includes/trip/transport-summary.html").read_text(encoding="utf-8")
+    assert '<div class="transport-summary"' in include
+    assert "summary.departure.name" in include
+    assert "summary.arrival.name" in include
+    assert "summary.legs" in include
+    assert "summary.return_origin.name" in include
+    assert "summary.return_destination.name" in include
+    assert "summary.note" in include
+
+    for trip_path, arrival, return_origin, route_leg in [
+        ("trips/egito.md", "Cairo", "Cairo", "Cairo → Aswan"),
+        ("trips/marrocos.md", "Marrakech", "Casablanca", "Marrakech → Fez · via Atlas e Saara"),
+    ]:
+        content = Path(trip_path).read_text(encoding="utf-8")
+        transport = content.split("### Transportes", 1)[1].split(
+            "## Comparativo sazonal", 1
+        )[0]
+        assert "{% include trip/transport-summary.html summary=page.transport_summary %}" in transport
+        assert "transport_summary:" in content
+        assert '<div class="transport-summary"' not in transport
+        assert f'name: "{arrival}"' in content
+        assert f'name: "{return_origin}"' in content
+        assert route_leg in content
+
+
+def test_egypt_and_morocco_share_contracting_heading_and_egypt_has_no_redundant_excursion_section():
+    egypt = Path("trips/egito.md").read_text(encoding="utf-8")
+    morocco = Path("trips/marrocos.md").read_text(encoding="utf-8")
+    for content in (egypt, morocco):
+        assert "#### Contratação e reconfirmação" in content
+        assert "#### Como reservar e o que confirmar" not in content
+        assert "#### Prioridades para contratação e reconfirmação" not in content
+    assert "#### 3. Excursões desde as cidades-base" not in egypt
+    assert "As demais comparações transversais permanecem nesta seção." not in egypt
+    for attraction in ("Abu Simbel", "Saqqara", "Dendera"):
+        assert attraction in egypt
+
+
+def test_egypt_flight_options_show_routes_stops_and_research_limits():
+    egypt = Path("trips/egito.md").read_text(encoding="utf-8")
+    for route in ('["REC", "MAD", "CAI"]', '["CAI", "MAD", "REC"]',
+                  '["REC", "LIS", "BCN", "CAI"]', '["CAI", "BCN", "LIS", "REC"]'):
+        assert route in egypt
+    for duration in ("18h20", "22h30", "40h10"):
+        assert duration in egypt
+    assert "23/02/2027" in egypt
+    assert "09/03/2027" in egypt
+    assert "não são horários ou tarifas confirmados" in egypt
+    assert "bilhete único" in egypt.lower()
+    assert "self-transfer" in egypt.lower()

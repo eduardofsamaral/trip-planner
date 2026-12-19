@@ -210,6 +210,28 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Relações:** representa bases e percurso; não substitui análise logística de `TripTransfer`.
 - **Migração:** cores hardcoded em JavaScript são legado a eliminar; JS deve ler os valores publicados pelo tema em CSS custom properties, com fallback coerente.
 
+#### InternationalFlights
+- **Natureza:** componente visual compartilhado para comparar voos internacionais de ida e volta.
+- **Estado e referência:** implementado em `_includes/trip/international-flights.html`; invocado com `{% include trip/international-flights.html data=page.international_flights %}`.
+- **Finalidade/contexto:** organizar em colunas responsivas as opções de ida e retorno na subseção H4 “Voos internacionais”.
+- **Dados:** objeto `international_flights` no front matter, com introdução opcional, etapas IDA/VOLTA, título de cada trecho e alternativas. Cada alternativa aceita rota por aeroportos, duração aérea publicada, título, descrição, etiqueta e variante visual; rota e duração são opcionais. Também aceita subtítulos, opções de aeroporto, listas de logística e quadro de comparação prática.
+- **Estrutura e hierarquia:** não cria heading da seção; usa H5 para identificar cada sentido e seus subtítulos. Não duplicar cartões de voos inline nos roteiros.
+- **Evidência:** mostrar escalas, tempos e rotas apenas quando pesquisados para aquele roteiro; sem dados, mostrar critérios de emissão, aeroportos a comparar e pontos de atenção sem inferir operação.
+- **Tokens e apresentação:** utiliza os estilos compartilhados `.flight-comparison`, `.flight-leg` e `.flight-option`, que consomem tokens do Design System. Variantes indicam preferência preliminar ou condição, nunca reserva.
+- **Responsividade/acessibilidade:** duas colunas no desktop e uma no mobile; rótulos textuais identificam ida/volta, preferência e alternativa; sequência das opções é preservada.
+- **Relações:** integra a seção “Transportes”, complementando `TransportSummary` e os cartões de deslocamentos entre cidades-base.
+
+#### TransportSummary
+- **Natureza:** componente visual compartilhado de apresentação do percurso principal.
+- **Estado e referência:** implementado em `_includes/trip/transport-summary.html`; invocado nas páginas de viagem com `{% include trip/transport-summary.html summary=page.transport_summary %}`.
+- **Finalidade/contexto:** sintetizar o deslocamento internacional de ida, a sequência entre cidades-base e o retorno internacional, no início da seção transversal “Transportes”.
+- **Dados:** objeto `transport_summary` no front matter, com eyebrow, origem e destino de ida, lista ordenada de etapas, origem e destino do retorno e nota opcional. Cada etapa pode informar ícone, rótulo, estado e variante de estado.
+- **Estrutura e hierarquia:** identificação do percurso; trecho de ida; etapas intermunicipais; trecho de retorno; nota contextual opcional. Não cria heading próprio nem substitui os cartões detalhados.
+- **Estados:** exibir somente modais e estados fornecidos no roteiro; não inferir reserva, horário, conexão ou confirmação. Extensões opcionais ficam fora da sequência principal.
+- **Tokens e apresentação:** consome os tokens semânticos do Design System; não definir estilos locais no front matter nem duplicar marcação no arquivo da viagem.
+- **Responsividade/acessibilidade:** grupo nomeado, sequência textual legível, ícones decorativos ocultos de leitores de tela, estados compreensíveis sem depender apenas de cor e ordem preservada em telas estreitas.
+- **Relações:** complementa os cartões de voos e deslocamentos; não substitui comparação de modais, duração porta a porta, custos ou pontos de atenção.
+ 
 #### TripBase e TripTransfer
 - **Estado e referência:** padrões inline/candidatos em `_layouts/trip.html`.
 - **Finalidade/contexto:** representar, respectivamente, cidades-base e ligações entre elas.
@@ -253,6 +275,17 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Estados/interação:** sequência informativa; não implica reserva ou confirmação de transporte.
 - **Responsividade/acessibilidade:** ordem cronológica no DOM; não depender apenas da linha ou dos marcadores visuais.
 - **Relações:** complementa `CityChapter`, `TripBase` e `TripTransfer`.
+
+#### CircuitTimeline — etapas de circuito itinerante
+- **Natureza:** componente visual especializado de sequência logística.
+- **Estado e referência:** implementado em `_includes/trip/circuit-timeline.html`.
+- **Finalidade/contexto:** apresentar travessias itinerantes de vários dias, com etapas consecutivas, deslocamentos relevantes e pernoites intermediários.
+- **Estrutura e hierarquia:** lista ordenada de etapas; identificação do dia; percurso; duração/indicador de experiência; descrição operacional; pernoite desejado.
+- **Dados/variações:** coleção ordenada `circuit_stages`, com dia, título, métrica, observação da métrica, descrição e pernoite. Não inferir confirmação de operador ou hospedagem.
+- **Tokens:** tipografia, texto, superfície, borda, espaçamento, raio e hierarquia de métricas do Design System.
+- **Estados/interação:** sequência informativa; não implica contratação, disponibilidade ou confirmação de hospedagem.
+- **Responsividade/acessibilidade:** lista ordenada no DOM, duas colunas em telas amplas e uma coluna em telas estreitas; não usar cor isolada para diferenciar etapas.
+- **Relações:** componente independente de `DailyTimeline`. Não é uma variante deste: possui contrato e composição próprios para circuitos, enquanto `DailyTimeline` apresenta o calendário integral do roteiro.
 
 ### 1.5 Padrões transversais
 

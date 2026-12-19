@@ -21,7 +21,7 @@ EDITORIAL_METADATA_FIELDS = {
     "layout", "editorial_title", "editorial_subtitle", "editorial_summary",
     "status_label", "budget_note", "facts", "gallery",
     "map", "bases", "transfers", "days", "experience_cards", "visa_status",
-    "route_stages", "day_trip_summaries",
+    "route_stages", "day_trip_summaries", "circuit_stages", "transport_summary", "international_flights",
 }
 OPTIONAL_METADATA_FIELDS = {
     "region", "countries", "status", "season", "duration_nights", "duration_days",
@@ -160,7 +160,9 @@ def parse_frontmatter(content):
 
 
 def flight_section_has_iata_code(markdown):
-    """Confirma que a seção de voos contém ao menos um código de aeroporto IATA."""
+    """Confirma voos por códigos IATA inline ou pelo componente estruturado compartilhado."""
+    if "{% include trip/international-flights.html data=page.international_flights %}" in markdown:
+        return True
     lines = markdown.splitlines()
     flight_heading = re.compile(
         r"^(#{1,4})\s+.*(?:voos|passagens|entrada e saída internacional|saída internacional|retorno internacional|entrada internacional)",

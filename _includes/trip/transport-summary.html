@@ -1,0 +1,26 @@
+{% assign summary = include.summary %}
+<div class="transport-summary" role="group" aria-label="Resumo dos deslocamentos principais">
+  <p class="transport-summary__eyebrow">{{ summary.eyebrow | escape }}</p>
+  <div class="transport-summary__route">
+    <div class="transport-summary__stop"><strong>{{ summary.departure.name | escape }}</strong><span>{{ summary.departure.code | escape }}</span></div>
+    <span class="transport-summary__connector" aria-hidden="true">{{ summary.departure.icon | default: "✈" | escape }}</span>
+    <div class="transport-summary__stop"><strong>{{ summary.arrival.name | escape }}</strong><span>{{ summary.arrival.code | escape }}</span></div>
+  </div>
+  <div class="transport-summary__legs">
+    {% for leg in summary.legs %}
+      <div>
+        <span class="transport-summary__mode" aria-hidden="true">{{ leg.icon | escape }}</span>
+        <strong>{{ leg.label | escape }}</strong>
+        {% if leg.status %}
+          <span class="transport-summary__status{% if leg.status_variant == 'review' %} transport-summary__status--review{% endif %}">{{ leg.status | escape }}</span>
+        {% endif %}
+      </div>
+    {% endfor %}
+  </div>
+  <div class="transport-summary__route transport-summary__route--return">
+    <div class="transport-summary__stop"><strong>{{ summary.return_origin.name | escape }}</strong><span>{{ summary.return_origin.code | escape }}</span></div>
+    <span class="transport-summary__connector" aria-hidden="true">{{ summary.return_origin.icon | default: "✈" | escape }}</span>
+    <div class="transport-summary__stop"><strong>{{ summary.return_destination.name | escape }}</strong><span>{{ summary.return_destination.code | escape }}</span></div>
+  </div>
+  {% if summary.note %}<p class="transport-summary__note">{{ summary.note | escape }}</p>{% endif %}
+</div>
