@@ -354,9 +354,6 @@ class VisitGroupTabsTests(unittest.TestCase):
 
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 class GlobalDayTripOverviewTests(unittest.TestCase):
     def test_shared_component_is_summary_only_and_marks_status(self):
         component = (ROOT / "_includes" / "trip" / "day-trip-overview.html").read_text(encoding="utf-8")
@@ -375,7 +372,8 @@ class GlobalDayTripOverviewTests(unittest.TestCase):
         self.assertIn('status: "Roteiro principal"', egypt)
         self.assertIn('destination: "Abu Simbel"', egypt)
         self.assertIn('destination: "Dendera"', egypt)
-        self.assertIn('destination: "Abydos"', egypt)
+        self.assertIn("Abydos + Dendera exigiria 10–11 h", egypt)
+        self.assertNotIn('destination: "Abydos"', egypt)
 
     def test_route_layout_prefers_route_stages_and_keeps_legacy_fallback(self):
         layout = (ROOT / "_layouts" / "trip.html").read_text(encoding="utf-8")
@@ -383,3 +381,7 @@ class GlobalDayTripOverviewTests(unittest.TestCase):
         self.assertIn("page.day_trip_summaries", layout)
         self.assertIn("trip/day-trip-overview.html", layout)
         self.assertIn("page.bases", layout)
+
+
+if __name__ == "__main__":
+    unittest.main()
