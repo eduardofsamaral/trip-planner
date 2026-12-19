@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.71
+**Versão:** 5.72
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -188,7 +188,7 @@ Os contratos de dados continuam específicos dos componentes de domínio. `InfoS
 - Cada card de trecho de transporte é subordinado ao respectivo grupo e, portanto, usa H5. Não usar H4 dentro desses cards.
 - A validação do DOM deve confirmar que cada card tem exatamente um título H5 e não introduz heading de nível superior ao grupo; também deve impedir títulos redundantes para a seção transversal.
 - Toda seção transversal “Transportes” deve começar, após eventual introdução curta, com o componente visual **TransportSummary** (“Percurso principal”). Ele é um componente de apresentação, não um título de seção nem um card de trecho; não recebe heading próprio.
-- `TransportSummary` deve ser um padrão único e reutilizável em todos os roteiros, implementado por include compartilhado e alimentado pelos dados específicos da viagem. Não duplicar sua marcação HTML em cada arquivo de roteiro nem criar variações locais de estrutura ou CSS.
+- `TransportSummary` deve ser um padrão único e reutilizável em todos os roteiros, implementado em `_includes/trip/transport-summary.html` e alimentado pelo objeto estruturado `transport_summary` no front matter de cada viagem. Não duplicar sua marcação HTML em cada arquivo de roteiro nem criar variações locais de estrutura ou CSS.
 - Estrutura obrigatória: identificação curta do percurso; trecho internacional de ida com cidade e código IATA de origem/destino; sequência ordenada dos deslocamentos entre cidades-base, com ícone de modal, origem/destino e estado textual quando informado; trecho internacional de retorno com cidade e código IATA; nota contextual opcional para excursões ou extensões que não integram a rota principal.
 - A origem e o retorno devem refletir a rota real da viagem. O padrão do projeto é Recife (REC), mas o componente deve consumir os dados do roteiro e não fixar aeroportos ou cidades de chegada/saída.
 - Exibir apenas etapas existentes no planejamento. Não inventar conexões, modais, códigos IATA, horários, reservas ou estados. Diferenciar claramente modal preferencial, em avaliação e a confirmar; o resumo não pode transformar uma sugestão em decisão ou reserva.
@@ -1427,3 +1427,11 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - Determina implementação por include reutilizável, sem marcação HTML/CSS duplicada em arquivos de viagem.
 - Esclarece que o resumo não é heading nem substitui os cartões detalhados de transporte; estados, modais e etapas não podem ser inferidos ou promovidos a reservas.
 - Estabelece requisitos de acessibilidade, responsividade, tokens do Design System e validação automatizada.
+
+
+### 5.72 — 19/12/2026: migração do TransportSummary para include compartilhado
+
+- Registra `_includes/trip/transport-summary.html` como implementação única do componente `TransportSummary`.
+- Define `transport_summary` no front matter como fonte dos dados específicos de cada viagem.
+- Proíbe manter a marcação HTML do resumo duplicada nos arquivos individuais; os roteiros devem apenas invocar o include com `page.transport_summary`.
+- Mantém estrutura, estados, acessibilidade e responsabilidades definidos na versão 5.71.
