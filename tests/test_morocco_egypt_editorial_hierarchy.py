@@ -71,3 +71,19 @@ def test_morocco_circuit_uses_its_own_ordered_timeline_component():
     assert "stage.overnight" in component
     assert "circuit-stage--highlight" not in content
     assert "circuit-stage--highlight" not in component
+
+
+def test_morocco_transport_section_uses_egypt_style_intercity_cards():
+    content = Path("trips/marrocos.md").read_text(encoding="utf-8")
+    transport = content.split("### Transportes", 1)[1].split(
+        "## Comparativo sazonal", 1
+    )[0]
+    assert "#### Deslocamentos entre cidades-base" in transport
+    assert "#### Voos internacionais, chegada e conexões" in transport
+    assert "Comparação de modais por trecho" not in transport
+    assert "| REC → RAK |" not in transport
+    assert "Marrakech → Fez via Alto Atlas e Saara" in transport
+    assert "Fez → Rabat" in transport
+    assert "Rabat → Casablanca" in transport
+    assert "Casa Voyageurs–CMN" in content
+    assert "Meknes" not in transport.split("#### Voos internacionais", 1)[0]
