@@ -44,46 +44,54 @@ transport_summary:
     icon: "✈"
   note: "Abu Simbel é uma excursão opcional a partir de Aswan e não integra a sequência principal de cidades-base."
 international_flights:
-  intro: "Priorizar bilhete único com conexões protegidas e bagagem despachada até o destino final. Comparar tempo total porta a porta, regras de trânsito, aeroportos e franquia de bagagem antes da emissão."
+  intro: "Janela de referência do roteiro: saída de Recife em 23/02/2027 e retorno de Cairo em 09/03/2027. A pesquisa de malha indica Madri como eixo mais simples para comparar: uma escala em cada sentido, em princípio, com possibilidade de emissão protegida. Os tempos abaixo são amostras de datas próximas, não horários ou tarifas confirmados para as datas do roteiro."
   legs:
     - direction: "IDA"
       title: "Recife (REC) → Cairo (CAI)"
       options:
-        - title: "Bilhete único com conexões protegidas"
-          description: "Priorizar uma única emissão, com conexões protegidas e bagagem despachada até o destino final, conforme as regras da companhia."
-          tag: "Preferencial"
+        - route: ["REC", "MAD", "CAI"]
+          title: "Iberia / EgyptAir via Madri"
+          duration: "18h20 · amostra de referência"
+          description: "Uma escala em MAD. A amostra consultada para 05/02 indicava 18h20 totais; a rota REC–MAD–CAI aparece também no levantamento de malha como a conexão mais direta. Cotar 23/02/2027 e confirmar se os trechos são vendidos em uma única emissão, com conexão protegida e bagagem até CAI."
+          tag: "Preferência preliminar · 1 escala"
           variant: "preferred"
-        - title: "Bilhetes separados / self-transfer"
-          description: "Maior exposição a atrasos, retirada e novo despacho de bagagem, imigração e perda da conexão. Só considerar com margem ampla e avaliação explícita do risco."
-          tag: "Evitar"
+        - route: ["REC", "LIS", "BCN", "CAI"]
+          title: "Alternativa via Lisboa e Barcelona"
+          duration: "40h10 · amostra de referência"
+          description: "Duas escalas; a amostra publicada para 11/03 ultrapassava 40 horas. É uma alternativa de comparação, não recomendação: só considerar se a combinação estiver protegida em bilhete único e houver vantagem substancial de tarifa ou horário."
+          tag: "Baixa prioridade · 2 escalas"
       subsection_title: "Aeroporto de chegada — comparar antes de emitir"
       subsection_options:
         - title: "Cairo International (CAI)"
-          description: "Usar como referência inicial da pesquisa. Avaliar horário de chegada, preço, conexões e tempo real de traslado até a hospedagem."
-          tag: "Opção principal a cotar"
+          description: "Aeroporto de referência para a rota internacional e para a conexão doméstica posterior. Avaliar horário de chegada, preço e traslado até a hospedagem em Cairo/Gizé."
+          tag: "Principal"
         - title: "Sphinx International (SPX)"
-          description: "Comparar somente se houver voo conveniente. Considerar a localização da hospedagem e o acesso inicial a Gizé e ao Grande Museu Egípcio; não presumir que seja mais rápido ou barato."
-          tag: "Alternativa a verificar"
+          description: "Não foi identificada rota internacional REC–SPX comparável. Manter apenas como alternativa se surgir voo efetivamente conveniente; considerar localização da hospedagem e acesso a Gizé e ao Grande Museu Egípcio."
+          tag: "Sem rota confirmada"
       details_title: "Logística de chegada"
       details:
-        - "Confirmar regras de trânsito nos países de conexão, franquia de bagagem, terminais e tempo total porta a porta."
-        - "Combinar transfer oficial do hotel ou transporte por aplicativo/táxi identificado. Confirmar motorista, ponto de encontro, valor e forma de pagamento."
-        - "Escolher a hospedagem considerando o acesso a Gizé, ao Grande Museu Egípcio e ao centro do Cairo; o trânsito pode tornar os deslocamentos rodoviários demorados."
+        - "Preferir uma única emissão REC–CAI, conexão protegida em Madri e bagagem etiquetada até o destino final. Confirmar operador de cada segmento e tempo mínimo de conexão."
+        - "Lisboa, Madri e Barcelona são escalas Schengen; brasileiros são isentos de visto para trânsito/estadia curta nas condições aplicáveis, mas devem cumprir controles e requisitos vigentes. Não usar Londres ou aeroportos dos Estados Unidos como alternativa sem verificação documental específica."
+        - "Combinar transfer identificado e confirmar ponto de encontro, valor, pagamento e tempo real até a hospedagem; o trânsito pode alongar o trajeto entre CAI, Gizé e o centro do Cairo."
     - direction: "VOLTA"
       title: "Cairo (CAI) → Recife (REC)"
       options:
-        - title: "Bilhete único com conexões protegidas"
-          description: "Priorizar uma única emissão desde Cairo até Recife, verificando a proteção das conexões, franquia de bagagem e aeroportos envolvidos."
-          tag: "Preferencial"
+        - route: ["CAI", "MAD", "REC"]
+          title: "Iberia via Madri"
+          duration: "22h30 · amostra de referência"
+          description: "Uma escala em MAD. A amostra consultada para datas próximas indicava cerca de 22h30; é a alternativa preferencial pela menor quantidade de conexões. Cotar especificamente 09/03/2027 e confirmar bilhete único, proteção da conexão, franquia e chegada a Recife."
+          tag: "Preferência preliminar · 1 escala"
           variant: "preferred"
-        - title: "Bilhetes separados"
-          description: "Evitar conexão curta entre companhias ou aeroportos diferentes. Se não houver alternativa, avaliar pernoite e margem suficiente para imprevistos."
-          tag: "Maior risco"
+        - route: ["CAI", "BCN", "LIS", "REC"]
+          title: "Alternativa via Barcelona e Lisboa"
+          duration: "22h30 · amostra de referência"
+          description: "Duas escalas; uma amostra de 11–18/03 apresentou duração semelhante à opção via Madri, mas inclui uma transferência adicional. Só comparar se a emissão for única e a conexão estiver protegida; não aceitar self-transfer."
+          tag: "Alternativa condicional · 2 escalas"
       details_title: "Margem antes do retorno"
       details:
-        - "Manter a última noite no Cairo. O deslocamento Luxor → Cairo deve ocorrer com antecedência suficiente; não depender de conexão internacional no mesmo dia após trem longo ou excursão."
-        - "Comparar duração total porta a porta, quantidade e duração das conexões, aeroportos, horários, bagagem e custo final."
-        - "Confirmar regras de trânsito e eventuais exigências de visto nos países de conexão antes da emissão."
+        - "Manter a última noite no Cairo. O deslocamento Luxor → Cairo deve ocorrer com antecedência; não depender de conexão internacional no mesmo dia após trem longo ou excursão."
+        - "Comparar duração porta a porta, espera em cada escala, terminais, bagagem, custo final e horário de chegada a Recife — não apenas o tempo de voo."
+        - "Não usar conexões em países que exijam visto de trânsito/entrada para a configuração escolhida. Confirmar regras oficiais e condições de trânsito antes da emissão."
 visa_status:
   requirement: "Visto exigido para brasileiros"
   modality: "e-Visa turístico · entrada única"
@@ -2156,6 +2164,8 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 
 {% include trip/international-flights.html data=page.international_flights %}
 
+**Pesquisa de malha consultada em 19/12/2026 — referências, não cotação:** a momondo exibiu a opção Iberia REC–MAD–CAI com uma escala e cerca de 18h20 em amostra de fevereiro; para o retorno via MAD, cerca de 22h30 em amostra próxima. A alternativa TAP com LIS–BCN na ida apareceu com cerca de 40h10 e duas escalas; a alternativa de volta via BCN–LIS apareceu com cerca de 22h30 e duas escalas. As datas exibidas pelo agregador não coincidem integralmente com 23/02–09/03/2027. Reconsultar a combinação exata para dois passageiros, bagagem despachada e bilhete único antes de decidir. Fontes: [momondo — REC–CAI](https://www.momondo.com.br/passagem/recife/cairo), [FlightRoutes — REC–CAI via Madri](https://www.flightroutes.com/REC-CAI), [Trip.com — CAI–REC](https://br.trip.com/flights/cairo-to-recife/airfares-cai-rec/).
+
 
 #### 2. Deslocamentos entre cidades-base
 
@@ -2243,11 +2253,7 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
   - Confirmar aeroportos, franquia de bagagem e tempo de deslocamento até a hospedagem ou terminal internacional.
 </div>
 
-#### 3. Excursões desde as cidades-base
-
-As comparações específicas de Abu Simbel, Saqqara/Mênfis e Dendera/Abydos estão dentro do respectivo VisitCard, junto à logística de cada excursão. As demais comparações transversais permanecem nesta seção.
-
-#### 4. Prioridades para contratação e reconfirmação
+#### Contratação e reconfirmação
 
 1. Definir os voos internacionais REC–CAI e CAI–REC (ou alternativa multi-city), em bilhete único sempre que possível e com conexões protegidas.
 2. Confirmar o trecho Luxor–Cairo, pois ele condiciona o retorno internacional; preservar a noite final de margem no Cairo.
