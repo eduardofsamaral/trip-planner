@@ -18,7 +18,21 @@ test('Morocco: rendered content matches the five visit-group contract', async ({
 
   await expect(page.locator('.experience-card')).toHaveCount(17);
   await expect(page.locator('.region-card')).toHaveCount(4);
-  await expect(page.locator('.transport-card')).toHaveCount(6);
+  // Six cards belong to the five visit groups (Fez has two: local mobility + Meknes/Volubilis).
+  // Three additional cards belong to the cross-base transport comparison: the Atlas–Saara circuit
+  // and the two ONCF legs. Keep these scopes separate so global totals do not conflate their roles.
+  const visitGroupTransportCards = page.locator('.trip-city-navigation .transport-card');
+  await expect(visitGroupTransportCards).toHaveCount(6);
+  const crossBaseTransportTitles = await page.locator('.transport-card').evaluateAll(cards =>
+    cards
+      .filter(card => !card.closest('.trip-city-navigation'))
+      .map(card => card.querySelector('.transport-card__heading h5')?.textContent?.trim())
+  );
+  expect(crossBaseTransportTitles).toEqual([
+    'Marrakech → Fez via Alto Atlas e Saara',
+    'Fez → Rabat',
+    'Rabat → Casablanca',
+  ]);
   await expect(page.locator('.visit-card')).toHaveCount(1);
   await expect(page.locator('.trip-timeline__item')).toHaveCount(20);
   const scrollRegions = page.locator('.table-scroll');
