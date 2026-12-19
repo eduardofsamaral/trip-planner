@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.70
+**Versão:** 5.71
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -187,7 +187,15 @@ Os contratos de dados continuam específicos dos componentes de domínio. `InfoS
 - Excursões de um dia e deslocamentos especiais devem permanecer no painel da cidade-base de origem quando forem parte da logística local dessa base; só devem ganhar grupo transversal quando conectarem bases ou exigirem planejamento independente.
 - Cada card de trecho de transporte é subordinado ao respectivo grupo e, portanto, usa H5. Não usar H4 dentro desses cards.
 - A validação do DOM deve confirmar que cada card tem exatamente um título H5 e não introduz heading de nível superior ao grupo; também deve impedir títulos redundantes para a seção transversal.
-- O resumo visual da rota, quando composto apenas por paradas e conectores, não deve criar headings artificiais.
+- Toda seção transversal “Transportes” deve começar, após eventual introdução curta, com o componente visual **TransportSummary** (“Percurso principal”). Ele é um componente de apresentação, não um título de seção nem um card de trecho; não recebe heading próprio.
+- `TransportSummary` deve ser um padrão único e reutilizável em todos os roteiros, implementado por include compartilhado e alimentado pelos dados específicos da viagem. Não duplicar sua marcação HTML em cada arquivo de roteiro nem criar variações locais de estrutura ou CSS.
+- Estrutura obrigatória: identificação curta do percurso; trecho internacional de ida com cidade e código IATA de origem/destino; sequência ordenada dos deslocamentos entre cidades-base, com ícone de modal, origem/destino e estado textual quando informado; trecho internacional de retorno com cidade e código IATA; nota contextual opcional para excursões ou extensões que não integram a rota principal.
+- A origem e o retorno devem refletir a rota real da viagem. O padrão do projeto é Recife (REC), mas o componente deve consumir os dados do roteiro e não fixar aeroportos ou cidades de chegada/saída.
+- Exibir apenas etapas existentes no planejamento. Não inventar conexões, modais, códigos IATA, horários, reservas ou estados. Diferenciar claramente modal preferencial, em avaliação e a confirmar; o resumo não pode transformar uma sugestão em decisão ou reserva.
+- A sequência do resumo deve corresponder à ordem geográfica do roteiro e aos cartões detalhados abaixo. Excursões opcionais e extensões não devem ser inseridas na linha principal; podem ser mencionadas na nota contextual.
+- O componente oferece visão sintética e não substitui os cards detalhados de voos e deslocamentos, que continuam responsáveis por alternativas, duração porta a porta, custos, riscos e recomendações.
+- Usar os tokens do Design System para cores, tipografia, bordas, superfícies e espaçamento. Ícones são decorativos quando acompanhados de rótulos textuais; estados devem ser compreensíveis sem depender apenas de cor. Em mobile, preservar ordem, legibilidade e associação entre cada trecho e seu estado.
+- O resumo visual da rota não deve criar headings artificiais. A validação deve verificar a presença única do componente em cada seção “Transportes”, a sequência Recife/partida → etapas → retorno/Recife quando aplicável, os códigos e rótulos acessíveis, e a ausência de duplicação da marcação inline nos arquivos de roteiro.
 
 ## 2. Hierarquia editorial da página individual
 
@@ -1410,3 +1418,12 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - Define grupos H4 para voos internacionais, deslocamentos entre cidades-base e excursões/deslocamentos especiais, conforme o conteúdo disponível.
 - Veda parágrafos introdutórios duplicados e repetição de mobilidade urbana já documentada nas cidades-base.
 - Mantém excursões locais no painel da cidade de origem e exige contexto específico para exceções de acesso a aeroportos.
+
+
+### 5.71 — 19/12/2026: componente visual de resumo do percurso principal
+
+- Formaliza `TransportSummary` como componente visual compartilhado e obrigatório em todas as seções transversais “Transportes”.
+- Define estrutura de ida, sequência intermunicipal, retorno e nota opcional para extensões, com dados específicos de cada roteiro.
+- Determina implementação por include reutilizável, sem marcação HTML/CSS duplicada em arquivos de viagem.
+- Esclarece que o resumo não é heading nem substitui os cartões detalhados de transporte; estados, modais e etapas não podem ser inferidos ou promovidos a reservas.
+- Estabelece requisitos de acessibilidade, responsividade, tokens do Design System e validação automatizada.
