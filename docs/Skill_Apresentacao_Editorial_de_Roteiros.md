@@ -1378,3 +1378,15 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - Cria componente panorâmico compartilhado para bate-voltas, extensões opcionais e sugestões, sem substituir fichas detalhadas nas cidades-base.
 - A sequência geográfica pode incluir um cartão próprio para circuito itinerante, com estrutura semelhante às cidades-base e identidade visual distinta.
 - Remove seção redundante de distribuição de noites quando a timeline já exibe a informação.
+
+
+### 5.68 — 18/12/2026: testes subordinados ao contrato editorial vigente
+
+- O contrato editorial vigente e as Skills de domínio são a fonte de verdade para os testes de migração.
+- Revisar testes estruturais e de conteúdo na mesma alteração que modificar contrato ou Skill.
+- Testes estruturais verificam arquitetura, componentes, campos, hierarquia, navegação, acessibilidade e comportamento atuais.
+- Testes de conteúdo verificam presença, integridade, relações, estados e coerência sem exigir redações literais ou seções superadas.
+- Testes de regressão preservam conteúdo válido e funcionalidades aprovadas, não soluções editoriais substituídas.
+- Classificar falhas como defeito do roteiro, defeito de implementação, teste obsoleto ou ambiguidade/contradição do contrato antes de agir.
+- Corrigir testes obsoletos em vez de alterar conteúdo editorial para satisfazer expectativas antigas. Resolver ambiguidades no contrato antes de criar novas exigências automatizadas.
+- Compatibilidade com estruturas antigas só é exigida quando houver requisito explícito de suporte legado.
