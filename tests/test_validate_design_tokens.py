@@ -69,6 +69,14 @@ class DesignTokenEnforcementTests(unittest.TestCase):
         self.assertIsNotNone(TOKEN_RE.search("var(--ds-semantic-space-md)"))
         self.assertIsNone(TOKEN_RE.search("var(--local-space-md)"))
 
+    def test_single_line_scss_rules_are_scanned(self):
+        findings = self.scan(".card { padding: 1rem; color: var(--ds-semantic-color-text-primary); }")
+        self.assertEqual(len(findings), 1)
+        self.assertEqual(findings[0].property, "padding")
+
+    def test_single_line_root_tokens_are_exempt(self):
+        self.assertEqual(self.scan(":root { --ds-semantic-space-md: .75rem; }"), [])
+
 
 if __name__ == "__main__":
     unittest.main()
