@@ -73,13 +73,39 @@ def test_morocco_circuit_uses_its_own_ordered_timeline_component():
     assert "circuit-stage--highlight" not in component
 
 
+def test_international_flights_component_is_shared_by_egypt_and_morocco():
+    include = Path("_includes/trip/international-flights.html").read_text(encoding="utf-8")
+    for field in ("flight_data.legs", "leg.options", "option.route", "option.duration",
+                  "leg.subsection_options", "leg.details", "flight_data.callout"):
+        assert field in include
+
+    for path, arrival, return_route in [
+        ("trips/egito.md", "Cairo (CAI)", "Cairo (CAI) → Recife (REC)"),
+        ("trips/marrocos.md", "Marrakech (RAK)", "Casablanca (CMN) → Recife (REC)"),
+    ]:
+        content = Path(path).read_text(encoding="utf-8")
+        transport = content.split("Transportes", 1)[1]
+        assert "#### Voos internacionais" in transport
+        assert "{% include trip/international-flights.html data=page.international_flights %}" in transport
+        assert "international_flights:" in content
+        assert '<div class="flight-comparison">' not in transport
+        assert arrival in content
+        assert return_route in content
+
+    morocco = Path("trips/marrocos.md").read_text(encoding="utf-8")
+    egypt = Path("trips/egito.md").read_text(encoding="utf-8")
+    assert "9h05 de voo somado" in morocco
+    assert "9h25 de voo somado" in morocco
+    assert "9h05 de voo somado" not in egypt
+
+
 def test_morocco_transport_section_uses_egypt_style_intercity_cards():
     content = Path("trips/marrocos.md").read_text(encoding="utf-8")
     transport = content.split("### Transportes", 1)[1].split(
         "## Comparativo sazonal", 1
     )[0]
     assert "#### Deslocamentos entre cidades-base" in transport
-    assert "#### Voos internacionais, chegada e conexões" in transport
+    assert "#### Voos internacionais" in transport
     assert "Comparação de modais por trecho" not in transport
     assert "| REC → RAK |" not in transport
     assert "Marrakech → Fez via Alto Atlas e Saara" in transport
