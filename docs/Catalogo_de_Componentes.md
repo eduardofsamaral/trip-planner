@@ -210,6 +210,17 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Relações:** representa bases e percurso; não substitui análise logística de `TripTransfer`.
 - **Migração:** cores hardcoded em JavaScript são legado a eliminar; JS deve ler os valores publicados pelo tema em CSS custom properties, com fallback coerente.
 
+#### TransportSummary
+- **Natureza:** componente visual compartilhado de apresentação do percurso principal.
+- **Estado e referência:** implementado em `_includes/trip/transport-summary.html`; invocado nas páginas de viagem com `{% include trip/transport-summary.html summary=page.transport_summary %}`.
+- **Finalidade/contexto:** sintetizar o deslocamento internacional de ida, a sequência entre cidades-base e o retorno internacional, no início da seção transversal “Transportes”.
+- **Dados:** objeto `transport_summary` no front matter, com eyebrow, origem e destino de ida, lista ordenada de etapas, origem e destino do retorno e nota opcional. Cada etapa pode informar ícone, rótulo, estado e variante de estado.
+- **Estrutura e hierarquia:** identificação do percurso; trecho de ida; etapas intermunicipais; trecho de retorno; nota contextual opcional. Não cria heading próprio nem substitui os cartões detalhados.
+- **Estados:** exibir somente modais e estados fornecidos no roteiro; não inferir reserva, horário, conexão ou confirmação. Extensões opcionais ficam fora da sequência principal.
+- **Tokens e apresentação:** consome os tokens semânticos do Design System; não definir estilos locais no front matter nem duplicar marcação no arquivo da viagem.
+- **Responsividade/acessibilidade:** grupo nomeado, sequência textual legível, ícones decorativos ocultos de leitores de tela, estados compreensíveis sem depender apenas de cor e ordem preservada em telas estreitas.
+- **Relações:** complementa os cartões de voos e deslocamentos; não substitui comparação de modais, duração porta a porta, custos ou pontos de atenção.
+ 
 #### TripBase e TripTransfer
 - **Estado e referência:** padrões inline/candidatos em `_layouts/trip.html`.
 - **Finalidade/contexto:** representar, respectivamente, cidades-base e ligações entre elas.
