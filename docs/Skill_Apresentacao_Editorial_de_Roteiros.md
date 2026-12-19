@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.69
+**Versão:** 5.70
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -178,11 +178,15 @@ Os contratos de dados continuam específicos dos componentes de domínio. `InfoS
 - Agrupamentos regionais só devem ser criados quando melhorarem a leitura geográfica. Não duplicar uma excursão como atração local e como bate-volta: a ficha completa deve ficar na seção correspondente à sua função no roteiro.
 
 
-### 3.3 Títulos dos cards de transporte
+### 3.3 Seção transversal de transportes e títulos dos cards
 
-- Na seção transversal “Transportes”, os grupos “Voos internacionais”, “Deslocamentos entre cidades-base” e “Excursão e deslocamento especial” são títulos H4.
+- O título da seção transversal deve ser apenas **“Transportes”** (H3), de forma padronizada entre todos os roteiros. Não usar títulos compostos como “Transportes internacionais e internos” nem criar uma subseção abrangente redundante como “Conexões internacionais e transporte intermunicipal”.
+- Dentro de “Transportes”, organizar o conteúdo diretamente em grupos H4, conforme existam informações relevantes: “Voos internacionais”, “Deslocamentos entre cidades-base” e “Excursões e deslocamentos especiais”. Não criar um heading intermediário apenas para repetir o escopo da seção.
+- A introdução, quando necessária, deve ser um único parágrafo curto que explique o escopo e as ressalvas operacionais pertinentes. Não repetir a mesma explicação em um rótulo “Escopo transversal” e em outro parágrafo. Informar que tempos, modalidades, horários e custos são referências ou pendências somente quando isso acrescentar contexto útil.
+- A mobilidade urbana deve ficar nas fichas das respectivas cidades-base. Não repetir na seção transversal tabelas ou cartões de transporte local já apresentados nesses painéis. Exceções pontuais, como o acesso da cidade-base ao aeroporto de saída, podem ser mencionadas no contexto local correspondente ou no grupo intermunicipal quando forem essenciais à logística.
+- Excursões de um dia e deslocamentos especiais devem permanecer no painel da cidade-base de origem quando forem parte da logística local dessa base; só devem ganhar grupo transversal quando conectarem bases ou exigirem planejamento independente.
 - Cada card de trecho de transporte é subordinado ao respectivo grupo e, portanto, usa H5. Não usar H4 dentro desses cards.
-- A validação do DOM deve confirmar que cada card tem exatamente um título H5 e não introduz heading de nível superior ao grupo.
+- A validação do DOM deve confirmar que cada card tem exatamente um título H5 e não introduz heading de nível superior ao grupo; também deve impedir títulos redundantes para a seção transversal.
 - O resumo visual da rota, quando composto apenas por paradas e conectores, não deve criar headings artificiais.
 
 ## 2. Hierarquia editorial da página individual
@@ -1398,3 +1402,11 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - Não criar variantes visuais de `DailyTimeline` para circuitos quando isso exigir condicionais ou contratos adicionais; a timeline diária permanece responsável pelo calendário integral.
 - Etapas do circuito usam sequência ordenada no DOM e apresentação própria, sem destaques arbitrários entre dias e sem depender apenas de cor.
 - Dados editoriais e logísticos da travessia permanecem no front matter do roteiro; o include apenas os apresenta.
+
+
+### 5.70 — 19/12/2026: padronização da seção transversal de transportes
+
+- Padroniza o título principal como “Transportes” (H3), sem títulos compostos ou subseção abrangente redundante.
+- Define grupos H4 para voos internacionais, deslocamentos entre cidades-base e excursões/deslocamentos especiais, conforme o conteúdo disponível.
+- Veda parágrafos introdutórios duplicados e repetição de mobilidade urbana já documentada nas cidades-base.
+- Mantém excursões locais no painel da cidade de origem e exige contexto específico para exceções de acesso a aeroportos.
