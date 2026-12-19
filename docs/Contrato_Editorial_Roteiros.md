@@ -149,7 +149,7 @@ Manter fora dos painéis locais o que se aplica ao percurso inteiro ou a mais de
 - apresentar a situação de entrada/visto em painel visual compartilhado quando houver requisitos ou isenções relevantes para a nacionalidade considerada; a seção de preparação mantém o checklist e as instruções complementares.
 - contatos de emergência gerais e fontes transversais.
 
-Uma comparação de transporte que pertença a um bate-volta ou a uma etapa específica do circuito deve permanecer junto dessa unidade, e não ser deslocada para a seção transversal. Bate-voltas não constituem seção transversal: cada bate-volta ou excursão é apresentado dentro da cidade-base ou do circuito que o origina.
+A ficha completa e a comparação de transporte de um bate-volta ou etapa específica permanecem junto à unidade de origem. A visão global pode conter apenas o resumo panorâmico compartilhado, sem substituir ou duplicar as fichas.
 
 ### 3.4 Preservação e exceções
 
