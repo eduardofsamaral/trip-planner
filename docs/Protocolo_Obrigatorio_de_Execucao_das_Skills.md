@@ -115,7 +115,7 @@ Toda PR deve preencher o template do repositório. O corpo deve conter:
 5. testes criados/atualizados e justificativa para os não aplicáveis;
 6. validações, resultados, evidências e limitações.
 
-O workflow `skills-governance.yml` verifica a presença e a completude mínima dos campos. O gate é obrigatório e deve passar antes da aprovação/mesclagem. A checagem automática não prova que a interpretação foi correta: revisores devem confrontar as declarações com as fontes e o diff.
+O workflow `skills-governance.yml` verifica a presença e a completude mínima dos campos. Para que o resultado bloqueie tecnicamente a mesclagem, a proteção da branch `main`/ruleset deve exigir o check **Required Skills evidence** como status obrigatório. Sem essa configuração, o workflow reporta falha, mas o GitHub pode permitir merge. A configuração de proteção é uma etapa administrativa necessária após a integração inicial e deve ser confirmada antes de considerar o mecanismo plenamente ativado. Como o GitHub só executa um workflow de `pull_request` que já exista na branch-base, esta PR de implantação é a exceção de bootstrap; o gate passa a executar nas PRs seguintes após a integração do arquivo de workflow. A checagem automática não prova que a interpretação foi correta: revisores devem confrontar as declarações com as fontes e o diff.
 
 ## 9. Condições para não concluir
 
