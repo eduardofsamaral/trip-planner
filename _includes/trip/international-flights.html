@@ -1,0 +1,49 @@
+{% assign flight_data = include.data %}
+{% if flight_data.intro %}<p>{{ flight_data.intro | escape }}</p>{% endif %}
+<div class="flight-comparison">
+  {% for leg in flight_data.legs %}
+    <section class="flight-leg">
+      <div class="flight-leg__heading">
+        <span>{{ leg.direction | escape }}</span>
+        <h5>{{ leg.title | escape }}</h5>
+      </div>
+      {% for option in leg.options %}
+        <article class="flight-option{% if option.variant %} flight-option--{{ option.variant | escape }}{% endif %}">
+          {% if option.route and option.route.size > 0 %}
+            <div class="flight-option__route">
+              {% for stop in option.route %}
+                {% if forloop.first %}<strong>{{ stop | escape }}</strong>{% else %}<span aria-hidden="true">✈</span><strong>{{ stop | escape }}</strong>{% endif %}
+              {% endfor %}
+            </div>
+          {% endif %}
+          <div class="flight-option__title">{{ option.title | escape }}</div>
+          {% if option.duration %}<div class="flight-option__time">{{ option.duration | escape }}</div>{% endif %}
+          <p>{{ option.description | escape }}</p>
+          {% if option.tag %}<span class="flight-option__tag">{{ option.tag | escape }}</span>{% endif %}
+        </article>
+      {% endfor %}
+      {% if leg.subsection_title %}
+        <h5 class="flight-leg__subheading">{{ leg.subsection_title | escape }}</h5>
+        {% for option in leg.subsection_options %}
+          <article class="flight-option{% if option.variant %} flight-option--{{ option.variant | escape }}{% endif %}">
+            <div class="flight-option__title">{{ option.title | escape }}</div>
+            <p>{{ option.description | escape }}</p>
+            {% if option.tag %}<span class="flight-option__tag">{{ option.tag | escape }}</span>{% endif %}
+          </article>
+        {% endfor %}
+      {% endif %}
+      {% if leg.details_title %}
+        <h5 class="flight-leg__subheading">{{ leg.details_title | escape }}</h5>
+        <ul class="flight-leg__details">
+          {% for detail in leg.details %}<li>{{ detail | escape }}</li>{% endfor %}
+        </ul>
+      {% endif %}
+    </section>
+  {% endfor %}
+</div>
+{% if flight_data.callout %}
+  <div class="trip-summary-callout">
+    <strong>{{ flight_data.callout.title | escape }}</strong>
+    <span>{{ flight_data.callout.text | escape }}</span>
+  </div>
+{% endif %}
