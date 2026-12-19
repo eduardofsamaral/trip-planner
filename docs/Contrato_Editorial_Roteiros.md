@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 1.4  
+**Versão:** 1.5  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -89,6 +89,12 @@ Esses padrões são critérios de decisão, não uma ordem para transformar todo
 **Entregável de pré-migração:** inventário semântico + mapa conteúdo → apresentação + lista de ambiguidades que exigem decisão. A migração só começa depois da revisão desse plano. Se a migração for feita em PR, anexar o mapa ao corpo da PR ou mantê-lo em artefato interno versionado; nunca publicá-lo como conteúdo turístico.
 
 ## 3. Estrutura editorial de referência
+
+A sequência visual dentro de “O percurso” deve representar a rota geográfica real, incluindo circuitos itinerantes como etapas próprias quando atravessarem regiões entre cidades-base. O circuito usa estrutura semelhante à carta de cidade-base (título, duração, função e percurso), mas identidade visual própria; não deve ser contado como cidade-base.
+
+A visão global pode incluir um **resumo de bate-voltas e extensões** logo após a sequência geográfica. Esse componente é exclusivamente panorâmico: identifica origem → destino → retorno, período em chip, síntese curta e estado (roteiro principal, extensão opcional ou sugestão). Não substitui nem duplica as fichas completas. Toda logística, alternativas de transporte, duração porta a porta, custos, cuidados e descrição detalhada permanecem na seção específica da cidade-base de origem. Sugestões devem ser rotuladas como “Sugestão” e não podem parecer parte aprovada do roteiro.
+
+Quando a timeline/rota já exibir as noites por base e as noites/duração do circuito, omitir uma seção adicional de “Cidades-base e noites”; não repetir a mesma distribuição em cards ou tabela.
 
 A página organiza o percurso por **agrupamentos de visita**. Cidade-base e circuito itinerante são tipos diferentes de agrupamento, mas compartilham o mesmo nível de navegação e a mesma experiência de tabs quando houver dois ou mais agrupamentos principais.
 
