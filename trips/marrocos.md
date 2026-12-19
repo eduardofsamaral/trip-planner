@@ -158,12 +158,6 @@ route_stages:
     duration: "5 dias · 4 noites"
     route: "Marrakech → Alto Atlas → Dades/Todra → Merzouga → Midelt → Fez"
     role: "Travessia itinerante; duas noites em Merzouga e chegada a Fez sem regressar a Marrakech."
-    transfer_after:
-      icon: "🚆"
-      label: "Trem ONCF"
-      from: "Fez"
-      to: "Rabat"
-      status: "Horários a confirmar"
   - type: "city"
     name: "Fez"
     nights: 4
