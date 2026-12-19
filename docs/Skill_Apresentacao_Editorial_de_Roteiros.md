@@ -355,6 +355,15 @@ A sequência local de referência é:
 
 A ordem pode variar quando a logística justificar, sem duplicar conteúdo em blocos globais.
 
+#### Resumo global de bate-voltas e extensões
+
+- O componente compartilhado `trip/day-trip-overview.html` aparece em “O percurso”, imediatamente depois da sequência geográfica das bases/circuitos, quando houver bate-voltas, extensões ou sugestões úteis à leitura global.
+- O componente é apenas um índice visual panorâmico. Cada item identifica origem → destino → retorno, período em chip à direita, título, síntese curta, estado e link para a ficha detalhada quando ela existir.
+- Estados obrigatórios: **Roteiro principal**, **Extensão opcional** e **Sugestão**. Sugestões não podem ser apresentadas como decisões aprovadas ou compromissos do calendário.
+- Não incluir no resumo global comparações de transporte, custos detalhados, cuidados, itinerários internos ou instruções operacionais. Esses dados pertencem à ficha completa dentro da cidade-base de origem.
+- Não duplicar o resumo dentro da cidade-base: a seção local mantém a ficha detalhada e pode ter sua própria subseção “Bate-voltas e excursões”.
+- Se não houver item relevante, omitir o componente inteiro. Não criar cards vazios ou sugestões genéricas apenas para preencher a seção.
+
 #### Conteúdo do circuito itinerante
 
 O painel de circuito deve refletir o encadeamento real da experiência. Pode incluir:
@@ -1362,3 +1371,10 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - Direciona atratividade, atrações e experiências às fichas das cidades-base, circuitos e etapas correspondentes.
 - Mantém o comparativo sazonal na visão geral quando houver alternativa real e análise útil que acrescente informação; não o torna obrigatório.
 - Recomenda omitir blocos de resumo, atratividade e viabilidade/duração quando forem apenas paráfrases de conteúdo já apresentado.
+
+
+### 5.67 — 18/12/2026: resumo global de bate-voltas e circuito na rota
+
+- Cria componente panorâmico compartilhado para bate-voltas, extensões opcionais e sugestões, sem substituir fichas detalhadas nas cidades-base.
+- A sequência geográfica pode incluir um cartão próprio para circuito itinerante, com estrutura semelhante às cidades-base e identidade visual distinta.
+- Remove seção redundante de distribuição de noites quando a timeline já exibe a informação.
