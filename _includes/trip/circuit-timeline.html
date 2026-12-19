@@ -1,0 +1,15 @@
+{% assign stages = include.stages %}
+<ol class="circuit-stages" aria-label="Etapas do circuito itinerante">
+  {% for stage in stages %}
+    <li class="circuit-stage">
+      <span class="circuit-stage__day">{{ stage.day | escape }}</span>
+      <h5>{{ stage.title | escape }}</h5>
+      <p class="circuit-stage__metric">
+        {{ stage.metric | escape }}
+        {% if stage.metric_note %}<small>{{ stage.metric_note | escape }}</small>{% endif %}
+      </p>
+      <p>{{ stage.description | escape }}</p>
+      <span class="circuit-stage__overnight">{{ stage.overnight | escape }}</span>
+    </li>
+  {% endfor %}
+</ol>
