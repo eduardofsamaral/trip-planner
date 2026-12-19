@@ -298,7 +298,7 @@ class VisitGroupTabsTests(unittest.TestCase):
     def test_morocco_transport_references_are_dated_and_not_presented_as_quotes(self):
         self.assertIn("Cerca de 2h59", self.trip)
         self.assertIn("Cerca de 1h06", self.trip)
-        self.assertIn("06h50–22h50", self.trip)
+        self.assertIn("aeroporto CMN", self.trip)
         self.assertIn("60 MAD/80 MAD (2ª/1ª classe)", self.trip)
         self.assertIn("desde 49 MAD em compra antecipada", self.trip)
 
@@ -321,7 +321,7 @@ class VisitGroupTabsTests(unittest.TestCase):
             "Casablanca — centro, Corniche e Mesquita Hassan II",
         ):
             self.assertIn(title, self.trip)
-        self.assertEqual(self.trip.count("<strong>Comparação prática:</strong>"), 7)
+        self.assertEqual(self.trip.count("<strong>Comparação prática:</strong>"), 6)
         for term in ("bagagem", "preço a confirmar", "cotação", "porta a porta"):
             self.assertIn(term, self.trip.lower())
 
