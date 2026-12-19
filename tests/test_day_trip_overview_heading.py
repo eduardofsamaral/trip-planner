@@ -11,3 +11,4 @@ def test_day_trip_overview_heading_stacks_description_below_title():
 
     description = scss.split(".day-trip-overview__heading > p {", 1)[1].split("}", 1)[0]
     assert "margin: 0" in description
+    assert "max-width" not in description
