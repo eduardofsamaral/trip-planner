@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.73
+**Versão:** 5.74
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -1449,3 +1449,16 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - Padroniza o heading H4 como “Voos internacionais” em todos os roteiros.
 - Permite exibir rotas, escalas e tempos somente quando pesquisados; critérios de emissão, aeroportos alternativos e logística podem ser estruturados sem inventar dados.
 - Define ida e volta em colunas responsivas e valida a adoção comum por Egito e Marrocos.
+
+
+### 5.74 — 19/12/2026: opções de voo e consolidação da contratação
+
+- Nos cartões de voos internacionais, apresentar rotas por códigos IATA e número de escalas, distinguindo duração total publicada de tempo de voo somado. Registrar a data da amostra e não apresentar referência de data próxima como horário ou tarifa confirmados para a viagem.
+- Ordenar as opções pela combinação de menor número de escalas, duração porta a porta, proteção da conexão, bagagem e requisitos documentais. Uma rota com duas escalas não deve ser promovida apenas por apresentar menor duração aérea ou preço isolado.
+- Identificar separadamente bilhete único com conexão protegida e self-transfer. Não tratar itinerários de companhias distintas como protegidos sem evidência de emissão única, proteção da conexão e despacho de bagagem até o destino.
+- Excluir como recomendação rotas que exijam visto de trânsito/entrada incompatível com o passaporte brasileiro ou cuja regra não esteja confirmada para a configuração concreta. Reconfirmar requisitos oficiais antes da emissão.
+- Alternativas de aeroporto de chegada só devem aparecer quando houver rota efetivamente pesquisada; aeroportos sem voo internacional identificado ficam como possibilidade condicional, não como alternativa equivalente.
+- Quando a pesquisa não confirmar as datas exatas, indicar explicitamente que a rota é referência de malha e registrar as datas consultadas. Não converter horários de outra semana, tarifas de agregador ou duração de segmentos em cotação.
+- O heading das listas de ações posteriores à comparação de transporte deve ser padronizado como **“Contratação e reconfirmação”** em todos os roteiros. O conteúdo da lista continua específico do destino e reúne reservas, documentos, prazos, fontes oficiais e pontos que precisam ser reconfirmados; não duplicar o mesmo checklist em outras seções.
+- Omitir uma subseção transversal de excursões quando todas as excursões e comparações estiverem descritas nos VisitCards de origem e não houver decisão transversal adicional. Não manter uma seção apenas para explicar que o conteúdo está em outro lugar.
+- Validar em Egito e Marrocos o heading comum, a ausência de seção redundante de excursões no Egito e a preservação dos detalhes de excursão nos VisitCards.
