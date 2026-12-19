@@ -781,6 +781,48 @@ img { border-radius: 12px; }
   line-height: 1.35;
 }
 .trip-transfer--pending { opacity: .8; }
+.trip-base--circuit {
+  border: 1px solid var(--ds-semantic-color-circuit);
+  background: var(--ds-semantic-color-surface-soft);
+}
+.trip-base--circuit .trip-base__nights { color: var(--ds-semantic-color-circuit); }
+.trip-base__route {
+  display: block; margin-top: .65rem; padding-top: .55rem;
+  border-top: 1px solid var(--ds-semantic-color-border-subtle);
+  color: var(--ds-semantic-color-circuit); font-size: .72rem; font-weight: 700; line-height: 1.45;
+}
+.day-trip-overview { margin: 1.25rem 0 .5rem; }
+.day-trip-overview__heading {
+  display: flex; align-items: end; justify-content: space-between; gap: 1rem; margin-bottom: .7rem;
+}
+.day-trip-overview__heading h3 { margin: .15rem 0 0; color: var(--ds-semantic-color-text-primary); font-family: var(--ds-semantic-font-family-display); font-size: 1.25rem; }
+.day-trip-overview__heading > p { max-width: 48ch; margin: 0; color: var(--ds-semantic-color-text-secondary); font-size: .78rem; line-height: 1.5; }
+.day-trip-overview__grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr)); gap: .65rem; }
+.day-trip-overview__card {
+  min-width: 0; padding: .85rem .95rem; border: 1px solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-lg); background: var(--ds-semantic-color-surface-card);
+}
+.day-trip-overview__card--optional { border-style: dashed; border-color: var(--ds-semantic-color-circuit); }
+.day-trip-overview__card--suggestion { border-style: dashed; }
+.day-trip-overview__topline { display: flex; align-items: flex-start; justify-content: space-between; gap: .65rem; }
+.day-trip-overview__route { min-width: 0; color: var(--ds-semantic-color-text-secondary); font-size: .68rem; font-weight: 750; letter-spacing: .035em; }
+.day-trip-overview__period {
+  flex: 0 0 auto; padding: .2rem .5rem; border: 1px solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-pill); color: var(--ds-semantic-color-text-primary);
+  background: var(--ds-semantic-color-surface-soft); font-size: .65rem; font-weight: 750; white-space: nowrap;
+}
+.day-trip-overview__card h4 { margin: .55rem 0 .25rem; color: var(--ds-semantic-color-text-primary); font-size: 1rem; }
+.day-trip-overview__card > p { margin: 0; color: var(--ds-semantic-color-text-secondary); font-size: .8rem; line-height: 1.5; }
+.day-trip-overview__footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .45rem; margin-top: .7rem; }
+.day-trip-overview__status { color: var(--ds-semantic-color-accent-strong); font-size: .67rem; font-weight: 750; }
+.day-trip-overview__card--optional .day-trip-overview__status { color: var(--ds-semantic-color-circuit); }
+.day-trip-overview__card--suggestion .day-trip-overview__status { color: var(--ds-semantic-color-text-secondary); }
+.day-trip-overview__footer a { font-size: .72rem; font-weight: 700; }
+@media(max-width:680px) {
+  .day-trip-overview__heading { display: block; }
+  .day-trip-overview__heading > p { margin-top: .4rem; }
+}
+
 .trip-transfer__icon { font-size: 1.35rem; line-height: 1; }
 .trip-transfer__label { color: var(--ds-semantic-color-text-primary); font-size: var(--ds-semantic-font-size-xs); font-weight: 750; }
 .trip-transfer__route { font-size: .65rem; }
