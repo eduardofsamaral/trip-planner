@@ -796,7 +796,7 @@ img { border-radius: 12px; }
   display: flex; flex-direction: column; align-items: flex-start; gap: var(--ds-semantic-space-xs); margin-bottom: var(--ds-semantic-space-md);
 }
 .day-trip-overview__heading h3 { margin: .15rem 0 0; color: var(--ds-semantic-color-text-primary); font-family: var(--ds-semantic-font-family-display); font-size: 1.25rem; }
-.day-trip-overview__heading > p { max-width: 48ch; margin: 0; color: var(--ds-semantic-color-text-secondary); font-size: .78rem; line-height: 1.5; }
+.day-trip-overview__heading > p { margin: 0; color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-sm); line-height: var(--ds-semantic-line-height-compact); }
 .day-trip-overview__grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr)); gap: .65rem; }
 .day-trip-overview__card {
   min-width: 0; padding: .85rem .95rem; border: 1px solid var(--ds-semantic-color-border-subtle);
