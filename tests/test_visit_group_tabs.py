@@ -148,7 +148,8 @@ class VisitGroupTabsTests(unittest.TestCase):
 
     def test_morocco_visual_summaries_and_flight_comparison_are_present(self):
         self.assertIn('class="flight-comparison"', self.trip)
-        self.assertIn('class="circuit-stages"', self.trip)
+        self.assertIn('{% include trip/circuit-timeline.html stages=page.circuit_stages %}', self.trip)
+        self.assertIn('circuit_stages:', self.trip)
         self.assertIn('route_stages:', self.trip)
         self.assertIn('type: "circuit"', self.trip)
         self.assertIn('name: "Atlas–Saara"', self.trip)
