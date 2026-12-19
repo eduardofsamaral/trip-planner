@@ -445,6 +445,8 @@ transfers:
 
 **Decisão sazonal:** manter o outono de 2027 como período principal; primavera de 2027 é alternativa válida, sem economia comprovada. Fontes, data de consulta e ressalvas permanecem registradas na seção de referências.
 
+{% include trip/visit-group-navigation.html items="marrakech:Marrakech|atlas-sahara:Atlas–Saara|fes:Fez|rabat:Rabat|casablanca:Casablanca" %}
+
 <section class="trip-city-section tabs__panel" id="visit-groups-panel-marrakech" data-tab-panel="marrakech" aria-labelledby="visit-groups-tab-marrakech" markdown="1">
 
 {% include trip/visit-group-chapter.html type="city" id="marrakech" eyebrow="Agrupamento 01 · Cidade-base" badge="3 noites" title="Marrakech" description="Base de entrada para explorar a medina, os palácios e os jardins antes da travessia do Alto Atlas e Saara." route="Marrakech · medina, palácios e jardins" %}
