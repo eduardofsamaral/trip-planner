@@ -19,7 +19,7 @@
           <p>{{ item.summary | escape }}</p>
           <div class="day-trip-overview__footer">
             <span class="day-trip-overview__status">{{ item.status | escape }}</span>
-            {% if item.detail_url %}<a href="{{ item.detail_url | relative_url }}">Ver detalhes na base de origem</a>{% endif %}
+            {% if item.detail_url %}<a href="{{ item.detail_url | escape }}">Ver detalhes na base de origem</a>{% endif %}
           </div>
         </article>
       {% endfor %}
