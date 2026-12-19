@@ -55,6 +55,13 @@ class Finding:
         return f"{self.path}:{self.line}: {self.selector} {{{self.property}: {self.value}}}"
 
 
+
+
+def _is_zero_spacing_reset(value: str) -> bool:
+    """Zero-only spacing resets are structural resets, not visual scale choices."""
+    return bool(re.fullmatch(r"(?:0(?:\\.0+)?(?:px|rem|em|%)?\\s*)+", value.strip(), re.I))
+
+
 def _strip_comment(line: str) -> str:
     return re.sub(r"/\*.*?\*/", "", line).split("//", 1)[0]
 
@@ -97,6 +104,7 @@ def scan_stylesheet(path: Path) -> list[Finding]:
                     in_token_root = any(root for _, root in stack)
                     if (prop in VISUAL_PROPERTIES and not in_token_root
                             and not TOKEN_RE.search(value)
+                            and not (prop.startswith(("margin", "padding", "gap")) and _is_zero_spacing_reset(value))
                             and value.strip().lower() not in {
                                 "inherit", "initial", "unset", "revert", "none",
                                 "normal", "transparent", "currentcolor",
@@ -152,7 +160,7 @@ def scan_inline_styles() -> list[Finding]:
                             continue
                         prop, value = item.groups()
                         if prop.lower() in VISUAL_PROPERTIES and not TOKEN_RE.search(value):
-                            if value.lower() not in {"inherit", "initial", "unset", "none", "normal", "transparent", "currentcolor"}:
+                            if not (prop.lower().startswith(("margin", "padding", "gap")) and _is_zero_spacing_reset(value)) and value.lower() not in {"inherit", "initial", "unset", "none", "normal", "transparent", "currentcolor"}:
                                 findings.append(Finding(path.relative_to(ROOT).as_posix(), number, prop.lower(), value, "[style inline]"))
     return findings
 
