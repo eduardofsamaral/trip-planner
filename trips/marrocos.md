@@ -451,6 +451,120 @@ transfers:
 - Palácio Bahia, Palácio El Badi, Túmulos Saadianos e Madraça Ben Youssef: fichas individuais abaixo.
 - Jardim Majorelle: ficha individual; Le Jardin Secret e Museu Yves Saint Laurent permanecem opcionais e dependem de interesse/tempo.
 
+##### Madraça Ben Youssef — Marrakech
+
+{% capture ben_caption %}
+Foto: Marco Almbauer, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Medersa_Ben_Youssef_Madrasa_Marrakesh.jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
+{% endcapture %}
+{% capture ben_observation %}
+Antiga escola corânica com pátio central, decoração geométrica, madeira entalhada, estuque e zellige. O conjunto preserva dormitórios e espaços de estudo que ajudam a compreender a vida estudantil da medina.
+{% endcapture %}
+{% capture ben_route %}
+Começar pelo pátio central e observar a composição arquitetônica; depois percorrer os níveis e antigas câmaras dos estudantes. Reservar tempo para detalhes decorativos e para a circulação nos espaços internos.
+{% endcapture %}
+{% capture ben_access %}
+O site oficial publica 50 MAD para adulto estrangeiro e funcionamento diário das 9h às 19h; durante o Ramadã, 9h–16h30. A bilheteria online informa manutenção e venda presencial na entrada. <a href="https://www.medersabenyoussef.ma/en/horaires-et-tarifs/" target="_blank" rel="noopener noreferrer">Horários e tarifas oficiais</a> · <a href="https://www.medersabenyoussef.ma/en/billeterie/" target="_blank" rel="noopener noreferrer">bilheteria</a>.
+{% endcapture %}
+{% capture ben_care %}
+A visita ocorre em espaços históricos com escadas e áreas de circulação estreitas. Confirmar acessibilidade, eventuais restrições e a operação durante o período de viagem.
+{% endcapture %}
+{% capture ben_fit %}
+Agrupar com os souks, o Museu de Marrakech e a área central da medina. Pode ser combinada com a visita a Jemaa el-Fna em outro período do mesmo dia.
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Madraça Ben Youssef — Marrakech"
+  priority="must-see"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Medersa_Ben_Youssef_Madrasa_Marrakesh.jpg?width=960"
+  image_alt="Pátio central da Madraça Ben Youssef em Marrakech"
+  image_caption=ben_caption
+  intro="Um dos conjuntos arquitetônicos mais importantes da medina, com pátio central e antigas câmaras de estudantes."
+  stat1_label="Ingresso"
+  stat1_icon="/assets/icons/ticket.svg"
+  stat1_value="50 MAD"
+  stat1_note="Adulto estrangeiro; compra presencial indicada no site oficial."
+  stat2_label="Funcionamento"
+  stat2_icon="/assets/icons/clock.svg"
+  stat2_value="09h–19h"
+  stat2_note="Durante o Ramadã: 09h–16h30."
+  stat3_label="Duração estimada"
+  stat3_icon="/assets/icons/timer.svg"
+  stat3_value="45–60 min"
+  detail1_title="O que observar"
+  detail1_content=ben_observation
+  detail2_title="Percurso e experiência"
+  detail2_content=ben_route
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=ben_access
+  detail4_title="Conforto e cuidados"
+  detail4_content=ben_care
+  detail5_title="Como encaixar no roteiro"
+  detail5_content=ben_fit
+%}
+
+##### Palácio Bahia — Marrakech
+
+{% capture mar_exp_1_caption %}
+Foto: Adam Harangozó, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Bahia_Palace_001.jpg'>origem e licença</a>.
+{% endcapture %}
+{% capture mar_exp_1_intro %}
+Conjunto palaciano de pátios e arquitetura marroquina, uma das visitas centrais da cidade; conferir horários e eventuais restrições.
+{% endcapture %}
+{% capture mar_exp_1_essential %}
+Imperdível — conjunto palaciano de grande relevância para compreender a arquitetura residencial marroquina do século XIX.
+{% endcapture %}
+{% capture mar_exp_1_observation %}
+Patrimônio histórico, arquitetura e jardins.
+{% endcapture %}
+{% capture mar_exp_1_route %}
+Riad Zitoun el Jdid, Medina de Marrakech. Percurso por pátios, salas e jardins, com caminhada leve e algumas áreas irregulares.
+{% endcapture %}
+{% capture mar_exp_1_access %}
+Tarifa oficial para adulto estrangeiro publicada em 100 MAD. Ingresso pelo portal oficial do Ministério da Cultura. <a href='https://e-services.minculture.gov.ma/en/tickets/palais-bahia'>Ministério da Cultura — Bahia Palace</a>; consulta em 13/12/2026.
+{% endcapture %}
+{% capture mar_exp_1_comfort %}
+O portal informa gratuidade para pessoas com mobilidade reduzida, mas não descreve o percurso; confirmar as condições diretamente.
+{% endcapture %}
+{% capture mar_exp_1_fit %}
+Visita durante a estadia de três noites em Marrakech, no dia reservado aos palácios e monumentos da medina.
+{% endcapture %}
+{% capture mar_exp_1_hours %}
+Funcionamento publicado: 09h–17h. Reconfirmar antes da visita.
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Palácio Bahia — Marrakech"
+  priority="must-see"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Bahia_Palace_001.jpg?width=960"
+  image_alt="Pátio e arquitetura do Palácio Bahia, em Marrakech"
+  image_caption=mar_exp_1_caption
+  intro=mar_exp_1_intro
+  essential=mar_exp_1_essential
+  stat1_label="Duração estimada"
+  stat1_icon="/assets/icons/timer.svg"
+  stat1_value="1–1h30"
+  stat2_label="Ingresso"
+  stat2_icon="/assets/icons/ticket.svg"
+  stat2_value="100 MAD"
+  stat2_note="Adulto estrangeiro; valor publicado, sujeito a alteração."
+  stat3_label="Funcionamento"
+  stat3_icon="/assets/icons/clock.svg"
+  stat3_value="09h–17h"
+  action_url="https://e-services.minculture.gov.ma/en/tickets/palais-bahia"
+  action_label="Ingressos oficiais"
+  detail1_title="O que observar"
+  detail1_content=mar_exp_1_observation
+  detail2_title="Percurso e experiências"
+  detail2_content=mar_exp_1_route
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=mar_exp_1_access
+  detail4_title="Horário de funcionamento"
+  detail4_content=mar_exp_1_hours
+  detail5_title="Conforto e cuidados"
+  detail5_content=mar_exp_1_comfort
+  detail6_title="Como encaixar no roteiro"
+  detail6_content=mar_exp_1_fit%}
+
 ##### Palácio El Badi — Marrakech
 
 {% capture elbadi_caption %}
@@ -553,57 +667,6 @@ Combinar com El Badi e a Kasbah em um mesmo bloco geográfico. Evitar encaixar a
   detail5_content=saad_fit
 %}
 
-##### Madraça Ben Youssef — Marrakech
-
-{% capture ben_caption %}
-Foto: Marco Almbauer, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Medersa_Ben_Youssef_Madrasa_Marrakesh.jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
-{% endcapture %}
-{% capture ben_observation %}
-Antiga escola corânica com pátio central, decoração geométrica, madeira entalhada, estuque e zellige. O conjunto preserva dormitórios e espaços de estudo que ajudam a compreender a vida estudantil da medina.
-{% endcapture %}
-{% capture ben_route %}
-Começar pelo pátio central e observar a composição arquitetônica; depois percorrer os níveis e antigas câmaras dos estudantes. Reservar tempo para detalhes decorativos e para a circulação nos espaços internos.
-{% endcapture %}
-{% capture ben_access %}
-O site oficial publica 50 MAD para adulto estrangeiro e funcionamento diário das 9h às 19h; durante o Ramadã, 9h–16h30. A bilheteria online informa manutenção e venda presencial na entrada. <a href="https://www.medersabenyoussef.ma/en/horaires-et-tarifs/" target="_blank" rel="noopener noreferrer">Horários e tarifas oficiais</a> · <a href="https://www.medersabenyoussef.ma/en/billeterie/" target="_blank" rel="noopener noreferrer">bilheteria</a>.
-{% endcapture %}
-{% capture ben_care %}
-A visita ocorre em espaços históricos com escadas e áreas de circulação estreitas. Confirmar acessibilidade, eventuais restrições e a operação durante o período de viagem.
-{% endcapture %}
-{% capture ben_fit %}
-Agrupar com os souks, o Museu de Marrakech e a área central da medina. Pode ser combinada com a visita a Jemaa el-Fna em outro período do mesmo dia.
-{% endcapture %}
-{% include trip/experience-card.html
-  heading_level="5"
-  title="Madraça Ben Youssef — Marrakech"
-  priority="must-see"
-  image="https://commons.wikimedia.org/wiki/Special:FilePath/Medersa_Ben_Youssef_Madrasa_Marrakesh.jpg?width=960"
-  image_alt="Pátio central da Madraça Ben Youssef em Marrakech"
-  image_caption=ben_caption
-  intro="Um dos conjuntos arquitetônicos mais importantes da medina, com pátio central e antigas câmaras de estudantes."
-  stat1_label="Ingresso"
-  stat1_icon="/assets/icons/ticket.svg"
-  stat1_value="50 MAD"
-  stat1_note="Adulto estrangeiro; compra presencial indicada no site oficial."
-  stat2_label="Funcionamento"
-  stat2_icon="/assets/icons/clock.svg"
-  stat2_value="09h–19h"
-  stat2_note="Durante o Ramadã: 09h–16h30."
-  stat3_label="Duração estimada"
-  stat3_icon="/assets/icons/timer.svg"
-  stat3_value="45–60 min"
-  detail1_title="O que observar"
-  detail1_content=ben_observation
-  detail2_title="Percurso e experiência"
-  detail2_content=ben_route
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=ben_access
-  detail4_title="Conforto e cuidados"
-  detail4_content=ben_care
-  detail5_title="Como encaixar no roteiro"
-  detail5_content=ben_fit
-%}
-
 ##### Jardim Majorelle — Marrakech
 
 {% capture maj_caption %}
@@ -654,69 +717,6 @@ Visita complementar fora da medina, preferencialmente em um período separado do
   detail5_title="Como encaixar no roteiro"
   detail5_content=maj_fit
 %}
-
-##### Palácio Bahia — Marrakech
-
-{% capture mar_exp_1_caption %}
-Foto: Adam Harangozó, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Bahia_Palace_001.jpg'>origem e licença</a>.
-{% endcapture %}
-{% capture mar_exp_1_intro %}
-Conjunto palaciano de pátios e arquitetura marroquina, uma das visitas centrais da cidade; conferir horários e eventuais restrições.
-{% endcapture %}
-{% capture mar_exp_1_essential %}
-Imperdível — conjunto palaciano de grande relevância para compreender a arquitetura residencial marroquina do século XIX.
-{% endcapture %}
-{% capture mar_exp_1_observation %}
-Patrimônio histórico, arquitetura e jardins.
-{% endcapture %}
-{% capture mar_exp_1_route %}
-Riad Zitoun el Jdid, Medina de Marrakech. Percurso por pátios, salas e jardins, com caminhada leve e algumas áreas irregulares.
-{% endcapture %}
-{% capture mar_exp_1_access %}
-Tarifa oficial para adulto estrangeiro publicada em 100 MAD. Ingresso pelo portal oficial do Ministério da Cultura. <a href='https://e-services.minculture.gov.ma/en/tickets/palais-bahia'>Ministério da Cultura — Bahia Palace</a>; consulta em 13/12/2026.
-{% endcapture %}
-{% capture mar_exp_1_comfort %}
-O portal informa gratuidade para pessoas com mobilidade reduzida, mas não descreve o percurso; confirmar as condições diretamente.
-{% endcapture %}
-{% capture mar_exp_1_fit %}
-Visita durante a estadia de três noites em Marrakech, no dia reservado aos palácios e monumentos da medina.
-{% endcapture %}
-{% capture mar_exp_1_hours %}
-Funcionamento publicado: 09h–17h. Reconfirmar antes da visita.
-{% endcapture %}
-{% include trip/experience-card.html
-  heading_level="5"
-  title="Palácio Bahia — Marrakech"
-  priority="must-see"
-  image="https://commons.wikimedia.org/wiki/Special:FilePath/Bahia_Palace_001.jpg?width=960"
-  image_alt="Pátio e arquitetura do Palácio Bahia, em Marrakech"
-  image_caption=mar_exp_1_caption
-  intro=mar_exp_1_intro
-  essential=mar_exp_1_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="1–1h30"
-  stat2_label="Ingresso"
-  stat2_icon="/assets/icons/ticket.svg"
-  stat2_value="100 MAD"
-  stat2_note="Adulto estrangeiro; valor publicado, sujeito a alteração."
-  stat3_label="Funcionamento"
-  stat3_icon="/assets/icons/clock.svg"
-  stat3_value="09h–17h"
-  action_url="https://e-services.minculture.gov.ma/en/tickets/palais-bahia"
-  action_label="Ingressos oficiais"
-  detail1_title="O que observar"
-  detail1_content=mar_exp_1_observation
-  detail2_title="Percurso e experiências"
-  detail2_content=mar_exp_1_route
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=mar_exp_1_access
-  detail4_title="Horário de funcionamento"
-  detail4_content=mar_exp_1_hours
-  detail5_title="Conforto e cuidados"
-  detail5_content=mar_exp_1_comfort
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=mar_exp_1_fit%}
 
 #### Gastronomia e restaurantes
 
@@ -1398,63 +1398,6 @@ Agrupar com a caminhada pela medina e com as madraças. A parada deve ser breve 
 
 - Kasbah dos Oudaias, Torre Hassan, Mausoléu de Mohammed V e Chellah têm fichas individuais.
 
-##### Kasbah dos Oudaias — Rabat
-
-{% capture mar_exp_6_caption %}
-Foto: P. Hughes, Wikimedia Commons, CC BY 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Morocco_-_Kasbah_of_the_Udayas.jpg'>origem e licença</a>.
-{% endcapture %}
-{% capture mar_exp_6_intro %}
-Bairro histórico fortificado com vistas para o Atlântico; visita de ritmo tranquilo integrada ao centro de Rabat.
-{% endcapture %}
-{% capture mar_exp_6_essential %}
-Recomendada — conjunto fortificado com ruas brancas e azuis, jardim andaluz e vistas para o estuário do Bouregreg.
-{% endcapture %}
-{% capture mar_exp_6_observation %}
-Patrimônio histórico, arquitetura defensiva e mirantes.
-{% endcapture %}
-{% capture mar_exp_6_route %}
-Margem esquerda do rio Bouregreg, Rabat; aproximadamente 15 min a pé do centro segundo o turismo local. Piso irregular e pequenas ladeiras, esforço baixo a moderado.
-{% endcapture %}
-{% capture mar_exp_6_access %}
-A circulação pela kasbah não tem tarifa geral identificada; o Museu Nacional da Joalheria no conjunto cobra 60 MAD para adulto estrangeiro. <a href='https://www.visitrabat.com/en/lieux/the-kasbah-of-the-oudaias/'>Visit Rabat</a>; <a href='https://www.fnm.ma/museums/39'>Fondation Nationale des Musées</a>; consulta em 13/12/2026.
-{% endcapture %}
-{% capture mar_exp_6_comfort %}
-Ruas estreitas e pavimento irregular; acessibilidade integral não confirmada. O museu fecha às terças, conforme a referência consultada.
-{% endcapture %}
-{% capture mar_exp_6_fit %}
-Durante as três noites de hospedagem em Rabat; agrupar com Torre Hassan e Mausoléu de Mohammed V, mantendo Chellah em dia próprio.
-{% endcapture %}
-{% capture mar_exp_6_hours %}
-Funcionamento publicado: 09h–20h. Reconfirmar antes da visita.
-{% endcapture %}
-{% include trip/experience-card.html
-  heading_level="5"
-  title="Kasbah dos Oudaias — Rabat"
-  priority="recommended"
-  image="https://commons.wikimedia.org/wiki/Special:FilePath/Morocco_-_Kasbah_of_the_Udayas.jpg?width=960"
-  image_alt="Kasbah dos Oudaias, em Rabat"
-  image_caption=mar_exp_6_caption
-  intro=mar_exp_6_intro
-  essential=mar_exp_6_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="1–1h30"
-  stat3_label="Funcionamento"
-  stat3_icon="/assets/icons/clock.svg"
-  stat3_value="09h–20h"
-  detail1_title="O que observar"
-  detail1_content=mar_exp_6_observation
-  detail2_title="Percurso e experiências"
-  detail2_content=mar_exp_6_route
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=mar_exp_6_access
-  detail4_title="Horário de funcionamento"
-  detail4_content=mar_exp_6_hours
-  detail5_title="Conforto e cuidados"
-  detail5_content=mar_exp_6_comfort
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=mar_exp_6_fit%}
-
 ##### Torre Hassan e Mausoléu de Mohammed V — Rabat
 
 {% capture hassan_caption %}
@@ -1554,6 +1497,63 @@ Dedicar um dia próprio durante as três noites em Rabat. Combinar com outros mo
   detail5_title="Como encaixar no roteiro"
   detail5_content=chellah_fit
 %}
+
+##### Kasbah dos Oudaias — Rabat
+
+{% capture mar_exp_6_caption %}
+Foto: P. Hughes, Wikimedia Commons, CC BY 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Morocco_-_Kasbah_of_the_Udayas.jpg'>origem e licença</a>.
+{% endcapture %}
+{% capture mar_exp_6_intro %}
+Bairro histórico fortificado com vistas para o Atlântico; visita de ritmo tranquilo integrada ao centro de Rabat.
+{% endcapture %}
+{% capture mar_exp_6_essential %}
+Recomendada — conjunto fortificado com ruas brancas e azuis, jardim andaluz e vistas para o estuário do Bouregreg.
+{% endcapture %}
+{% capture mar_exp_6_observation %}
+Patrimônio histórico, arquitetura defensiva e mirantes.
+{% endcapture %}
+{% capture mar_exp_6_route %}
+Margem esquerda do rio Bouregreg, Rabat; aproximadamente 15 min a pé do centro segundo o turismo local. Piso irregular e pequenas ladeiras, esforço baixo a moderado.
+{% endcapture %}
+{% capture mar_exp_6_access %}
+A circulação pela kasbah não tem tarifa geral identificada; o Museu Nacional da Joalheria no conjunto cobra 60 MAD para adulto estrangeiro. <a href='https://www.visitrabat.com/en/lieux/the-kasbah-of-the-oudaias/'>Visit Rabat</a>; <a href='https://www.fnm.ma/museums/39'>Fondation Nationale des Musées</a>; consulta em 13/12/2026.
+{% endcapture %}
+{% capture mar_exp_6_comfort %}
+Ruas estreitas e pavimento irregular; acessibilidade integral não confirmada. O museu fecha às terças, conforme a referência consultada.
+{% endcapture %}
+{% capture mar_exp_6_fit %}
+Durante as três noites de hospedagem em Rabat; agrupar com Torre Hassan e Mausoléu de Mohammed V, mantendo Chellah em dia próprio.
+{% endcapture %}
+{% capture mar_exp_6_hours %}
+Funcionamento publicado: 09h–20h. Reconfirmar antes da visita.
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Kasbah dos Oudaias — Rabat"
+  priority="recommended"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Morocco_-_Kasbah_of_the_Udayas.jpg?width=960"
+  image_alt="Kasbah dos Oudaias, em Rabat"
+  image_caption=mar_exp_6_caption
+  intro=mar_exp_6_intro
+  essential=mar_exp_6_essential
+  stat1_label="Duração estimada"
+  stat1_icon="/assets/icons/timer.svg"
+  stat1_value="1–1h30"
+  stat3_label="Funcionamento"
+  stat3_icon="/assets/icons/clock.svg"
+  stat3_value="09h–20h"
+  detail1_title="O que observar"
+  detail1_content=mar_exp_6_observation
+  detail2_title="Percurso e experiências"
+  detail2_content=mar_exp_6_route
+  detail3_title="Acesso, ingressos e custo"
+  detail3_content=mar_exp_6_access
+  detail4_title="Horário de funcionamento"
+  detail4_content=mar_exp_6_hours
+  detail5_title="Conforto e cuidados"
+  detail5_content=mar_exp_6_comfort
+  detail6_title="Como encaixar no roteiro"
+  detail6_content=mar_exp_6_fit%}
 
 #### Gastronomia local
 
