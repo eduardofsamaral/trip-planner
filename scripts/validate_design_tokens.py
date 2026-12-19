@@ -59,7 +59,7 @@ class Finding:
 
 def _is_zero_spacing_reset(value: str) -> bool:
     """Zero-only spacing resets are structural resets, not visual scale choices."""
-    return bool(re.fullmatch(r"(?:0(?:\\.0+)?(?:px|rem|em|%)?\\s*)+", value.strip(), re.I))
+    return bool(re.fullmatch(r"(?:0(?:\.0+)?(?:px|rem|em|%)?\s*)+", value.strip(), re.I))
 
 
 def _strip_comment(line: str) -> str:
