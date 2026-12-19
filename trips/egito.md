@@ -448,7 +448,7 @@ Com Cairo/Gizé e Luxor apenas, reservar aproximadamente 10–13 dias incluindo 
 
 **Recomendação territorial revisada: Downtown/Qasr el-Nil, no entorno caminhável de Tahrir e da estação Sadat.** Para os cinco dias iniciais, a concentração de alimentação, comércio, farmácias e transporte torna essa região o compromisso mais funcional para o conjunto do roteiro. Zamalek é a alternativa de conforto cotidiano; Garden City permanece condicional ao endereço e à oferta de serviços a pé.
 
-#### Atrações
+#### Atrações e experiências
 
 ##### Gizé e entorno
 
@@ -991,7 +991,7 @@ A síntese destaca candidatos com ação definida: cotação prioritária ou ref
 
 **Recomendação territorial: centro de Aswan e Corniche, preferencialmente no trecho com acesso caminhável ao mercado/ruas comerciais e conexão simples com estação, embarques e transfers.** A prioridade é combinar conveniência diária com a logística da excursão a Abu Simbel e das visitas a Philae.
 
-#### Atrações
+#### Atrações e experiências
 
 {% capture attraction_8_caption %}
 Foto: Mmelouk, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Aswan_Philae_temple.jpg">origem</a>.
@@ -1439,7 +1439,7 @@ Fontes consultadas em 15/12/2026: [Holiday in Egypt — áreas de hospedagem em 
 
 **Recomendação territorial: margem leste central, no eixo entre a Corniche, o Templo de Luxor e a estação ferroviária.** Para uma permanência curta que combina os templos da margem leste, um dia inteiro na margem oeste e saída posterior, essa região oferece o melhor equilíbrio entre alimentação, comércio, serviços, estação e acesso ao transporte.
 
-#### Atrações
+#### Atrações e experiências
 
 ##### Margem leste
 
