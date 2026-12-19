@@ -55,7 +55,7 @@ def validate(body: str) -> list[str]:
     if not re.search(r"(?i)vers[aã]o\s*[:=]\s*[^\n]+", body):
         errors.append("Informe a versão declarada de cada Skill/contrato aplicável.")
 
-    if not re.search(r"(?i)(?:sha|commit)[^\n]*\b[0-9a-f]{40}\b", body):
+    if not re.search(r"(?i)(?:sha|commit)[^\n]*\b(?:[0-9a-f]{40}|[0-9a-f]{64})\b", body):
         errors.append("Informe ao menos um SHA completo de commit da main.")
 
     if not re.search(r"(?i)(?:pytest|unittest|playwright|build|validate_|teste|validaç)", body):
