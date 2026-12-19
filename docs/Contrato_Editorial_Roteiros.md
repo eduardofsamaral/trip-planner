@@ -279,3 +279,18 @@ O fluxo aprovado para esta rodada é:
 5. Manter roteiros apenas desejados ou em avaliação em formato proporcional ao estágio; não fabricar conteúdo para fazê-los parecer completos.
 
 **Registro de versão:** 1.5 — acrescenta resumo global e panorâmico de bate-voltas após a sequência geográfica, sem substituir as fichas detalhadas nas cidades-base; permite cartão próprio de circuito na rota e remove duplicação da distribuição de noites.
+
+
+## Governança dos testes e precedência do contrato editorial
+
+O contrato editorial vigente e as Skills responsáveis por cada domínio são a fonte de verdade para os testes de migração. Testes automatizados devem acompanhar a arquitetura aprovada; não podem exigir que um roteiro retorne a estruturas, rótulos, campos ou redações superados.
+
+- Ao alterar o contrato ou uma Skill, revisar na mesma mudança os testes estruturais e de conteúdo afetados.
+- Testes estruturais verificam a arquitetura vigente: componentes, campos, hierarquia, navegação, acessibilidade e comportamento.
+- Testes de conteúdo verificam presença, integridade, relações, estados e coerência da informação, sem exigir redações literais ou seções que deixaram de fazer parte do contrato.
+- Testes de regressão preservam conteúdo válido e funcionalidades aprovadas; não congelam soluções editoriais substituídas.
+- Toda falha deve ser classificada antes da correção: defeito do roteiro, defeito de implementação, teste obsoleto ou ambiguidade/contradição do contrato.
+- Quando o teste estiver obsoleto, corrigir o teste e registrar a razão. Não alterar conteúdo editorial apenas para satisfazer uma expectativa antiga.
+- Quando houver ambiguidade no contrato, resolver a autoridade e atualizar a documentação antes de impor uma nova expectativa automatizada.
+
+A aprovação da migração exige que testes e roteiro estejam alinhados ao mesmo contrato vigente. Compatibilidade com estruturas antigas só deve ser mantida quando houver requisito explícito de suporte legado.
