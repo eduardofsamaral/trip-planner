@@ -13,6 +13,36 @@ editorial_summary: >-
   Das pirâmides de Gizé aos templos de Aswan e Luxor, uma jornada pela história do Egito Antigo. A rota segue Cairo/Gizé → Aswan → Luxor, com Abu Simbel como excursão opcional desde Aswan.
 status_label: "Em pesquisa · roteiro em revisão"
 budget_note: "Estimativa de R$ 37.200–54.000 para duas pessoas, com excursão compartilhada a Abu Simbel desde Aswan; provisão, não cotação."
+transport_summary:
+  eyebrow: "Percurso principal · Recife e Alto Egito"
+  departure:
+    name: "Recife"
+    code: "REC"
+    icon: "✈"
+  arrival:
+    name: "Cairo"
+    code: "CAI"
+    icon: "✈"
+  legs:
+    - icon: "✈"
+      label: "Cairo → Aswan"
+      status: "A confirmar"
+    - icon: "🚆"
+      label: "Aswan → Luxor"
+      status: "Em avaliação"
+      status_variant: "review"
+    - icon: "✈"
+      label: "Luxor → Cairo"
+      status: "A confirmar"
+  return_origin:
+    name: "Cairo"
+    code: "Conexão"
+    icon: "✈"
+  return_destination:
+    name: "Recife"
+    code: "REC"
+    icon: "✈"
+  note: "Abu Simbel é uma excursão opcional a partir de Aswan e não integra a sequência principal de cidades-base."
 visa_status:
   requirement: "Visto exigido para brasileiros"
   modality: "e-Visa turístico · entrada única"
@@ -2079,25 +2109,7 @@ Os mapas representam os grupos efetivamente considerados. São referências visu
 
 Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conexões e excursões especiais. A mobilidade urbana de Cairo/Gizé, Aswan e Luxor está detalhada nas respectivas cidades-base. Os tempos e as modalidades abaixo são referências de planejamento, não horários ou serviços confirmados; os custos por trecho ainda precisam ser cotados para as datas escolhidas.
 
-<div class="transport-summary" role="group" aria-label="Resumo dos deslocamentos principais">
-  <p class="transport-summary__eyebrow">Percurso principal · Recife e Alto Egito</p>
-  <div class="transport-summary__route">
-    <div class="transport-summary__stop"><strong>Recife</strong><span>REC</span></div>
-    <span class="transport-summary__connector" aria-hidden="true">✈</span>
-    <div class="transport-summary__stop"><strong>Cairo</strong><span>CAI</span></div>
-  </div>
-  <div class="transport-summary__legs">
-    <div><span class="transport-summary__mode" aria-hidden="true">✈</span><strong>Cairo → Aswan</strong><span class="transport-summary__status">A confirmar</span></div>
-    <div><span class="transport-summary__mode" aria-hidden="true">🚆</span><strong>Aswan → Luxor</strong><span class="transport-summary__status transport-summary__status--review">Em avaliação</span></div>
-    <div><span class="transport-summary__mode" aria-hidden="true">✈</span><strong>Luxor → Cairo</strong><span class="transport-summary__status">A confirmar</span></div>
-  </div>
-  <div class="transport-summary__route transport-summary__route--return">
-    <div class="transport-summary__stop"><strong>Cairo</strong><span>Conexão</span></div>
-    <span class="transport-summary__connector" aria-hidden="true">✈</span>
-    <div class="transport-summary__stop"><strong>Recife</strong><span>REC</span></div>
-  </div>
-  <p class="transport-summary__note">Abu Simbel é uma excursão opcional a partir de Aswan e não integra a sequência principal de cidades-base.</p>
-</div>
+{% include trip/transport-summary.html summary=page.transport_summary %}
 
 #### 1. Voos internacionais
 
