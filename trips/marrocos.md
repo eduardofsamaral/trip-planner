@@ -33,6 +33,37 @@ visa_status:
   source_url: "https://www.consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc"
   checked_at: "13/10/2026 · verificação secundária da lista oficial"
   reconfirmation: "A lista oficial pode ser atualizada. Reconfirmar a isenção, o limite de permanência, a validade do passaporte e os documentos exigidos antes de emitir os voos e novamente antes do embarque."
+circuit_stages:
+  - day: "DIA 1"
+    title: "Marrakech → Alto Atlas → Aït Ben Haddou → Dades/Ouarzazate"
+    metric: "6–7 h"
+    metric_note: "de direção estimada"
+    description: "Tizi n'Tichka, ksar de Aït Ben Haddou e travessia até a região de pernoite. Sair cedo; as paradas patrimoniais aumentam a jornada."
+    overnight: "Pernoite desejado: região de Dades/Ouarzazate"
+  - day: "DIA 2"
+    title: "Dades → Gargantas de Todra → Merzouga"
+    metric: "4–5 h"
+    metric_note: "de direção, sem as paradas"
+    description: "Mirantes, caminhada nas gargantas e chegada a Merzouga. Confirmar horário de acesso ao acampamento e transporte de bagagem."
+    overnight: "Pernoite desejado: Merzouga"
+  - day: "DIA 3"
+    title: "Merzouga e Erg Chebbi"
+    metric: "Dia de experiência"
+    metric_note: "menos estrada, mais tempo nas dunas"
+    description: "Pôr do sol, acampamento e tempo de deserto. Camelo é opcional; exigir alternativa a pé/4x4 e confirmar refeições, água e banheiro privativo."
+    overnight: "Pernoite desejado: Merzouga"
+  - day: "DIA 4"
+    title: "Merzouga → Vale do Ziz → Midelt"
+    metric: "4–5 h"
+    metric_note: "estimativa de estrada, sem paradas"
+    description: "Deslocamento até Midelt com paradas no Vale do Ziz. A duração depende da rota e das condições; preservar margem para chegada ainda de dia."
+    overnight: "Pernoite: Midelt · noite 4/4"
+  - day: "DIA 5"
+    title: "Midelt → Ifrane → Fez"
+    metric: "3–4 h"
+    metric_note: "estimativa de estrada, sem paradas"
+    description: "Trecho final mais curto, com parada em Ifrane apenas se o ritmo e as condições permitirem. Chegada a Fez para check-in e descanso."
+    overnight: "Chegada e hospedagem: Fez · noite 1/4"
 facts:
   - key: "duration"
     label: "Duração total"
@@ -835,8 +866,7 @@ Foto: Manuel Heinemann, 13/03/2010, Wikimedia Commons, CC BY-SA 3.0 (também pub
 
 **Travessia em cinco etapas — Marrakech → Fez**
 
-<div class="circuit-stages" aria-label="Etapas do circuito Atlas–Saara">
-<article class="circuit-stage"><span class="circuit-stage__day">DIA 1</span><h5>Marrakech → Alto Atlas → Aït Ben Haddou → Dades/Ouarzazate</h5><div class="circuit-stage__metric">6–7 h <small>de direção estimada</small></div><p>Tizi n'Tichka, ksar de Aït Ben Haddou e travessia até a região de pernoite. Sair cedo; as paradas patrimoniais aumentam a jornada.</p><span class="circuit-stage__overnight">Pernoite desejado: região de Dades/Ouarzazate</span></article>
+{% include trip/circuit-timeline.html stages=page.circuit_stages %}<p>Tizi n'Tichka, ksar de Aït Ben Haddou e travessia até a região de pernoite. Sair cedo; as paradas patrimoniais aumentam a jornada.</p><span class="circuit-stage__overnight">Pernoite desejado: região de Dades/Ouarzazate</span></article>
 <article class="circuit-stage"><span class="circuit-stage__day">DIA 2</span><h5>Dades → Gargantas de Todra → Merzouga</h5><div class="circuit-stage__metric">4–5 h <small>de direção, sem as paradas</small></div><p>Mirantes, caminhada nas gargantas e chegada a Merzouga. Confirmar horário de acesso ao acampamento e transporte de bagagem.</p><span class="circuit-stage__overnight">Pernoite desejado: Merzouga</span></article>
 <article class="circuit-stage circuit-stage--highlight"><span class="circuit-stage__day">DIA 3</span><h5>Merzouga e Erg Chebbi</h5><div class="circuit-stage__metric">Dia de experiência <small>menos estrada, mais tempo nas dunas</small></div><p>Pôr do sol, acampamento e tempo de deserto. Camelo é opcional; exigir alternativa a pé/4x4 e confirmar refeições, água e banheiro privativo.</p><span class="circuit-stage__overnight">Pernoite desejado: Merzouga</span></article>
 <article class="circuit-stage"><span class="circuit-stage__day">DIA 4</span><h5>Merzouga → Vale do Ziz → Midelt</h5><div class="circuit-stage__metric">4–5 h <small>estimativa de estrada, sem paradas</small></div><p>Deslocamento até Midelt com paradas no Vale do Ziz. A duração depende da rota e das condições; preservar margem para chegada ainda de dia.</p><span class="circuit-stage__overnight">Pernoite: Midelt · noite 4/4</span></article>
