@@ -33,6 +33,32 @@ Build/navegador/responsividade: não aplicável, sem alteração visual.
 """
         self.assertEqual(validate(body), [])
 
+    def test_accepts_64_character_commit_sha(self):
+        body = '''
+## Escopo e impacto
+Objetivo: ajuste.
+Arquivos/domínios afetados: docs.
+
+## Skills consultadas (arquivo, versão e referência da main)
+- docs/Skill_A.md
+  - Versão: 1.0
+  - Commit SHA da main: 0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef
+  - Regra/seção aplicada: regra.
+
+## Autoridade e conflitos
+Matriz de autoridade aplicada: sem conflito. Conflitos identificados e resolução: fontes compatíveis.
+
+## Critérios de aceitação derivados
+- Critério observável — fonte e seção: cumprir regra.
+
+## Testes e atualização do contrato
+Testes adicionados/alterados: unittest.
+Testes existentes revisados: verificado.
+
+## Validação final e limitações
+Comandos executados e resultados: unittest executado.
+'''
+        self.assertEqual(validate(body), [])
     def test_rejects_missing_evidence(self):
         self.assertTrue(validate("## Escopo e impacto\nMudança pequena."))
 
