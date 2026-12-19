@@ -347,7 +347,7 @@ Cidade-base e circuito itinerante compartilham a mesma identidade de capítulo: 
 
 A sequência local de referência é:
 1. **Perfil e logística:** função, permanência, chegada e localização.
-2. **Atrações e experiências:** maior destaque editorial, com fichas completas e prioridade. Usar exatamente esse título nos painéis de cidade-base, preservando a mesma nomenclatura entre roteiros.
+2. **Atrações e experiências:** maior destaque editorial, com fichas completas e prioridade. Usar exatamente esse título nos painéis de cidade-base, preservando a mesma nomenclatura entre roteiros. Dentro de cada grupo de atrações, ordenar os cards por grau de recomendação: **imperdível** primeiro (must-see), depois **recomendada** (recommended) e, por fim, **complementar** (complementary). Preservar a ordem atual entre cards da mesma classe. Não misturar atrações locais com bate-voltas, gastronomia ou hospedagem apenas para produzir uma ordenação global; cada conjunto mantém sua própria sequência editorial.
 3. **Bate-voltas e excursões:** destinos vinculados à base, com duração porta a porta, transporte, esforço, custos e impacto no calendário.
 4. **Gastronomia:** pratos e experiências culinárias em apresentação mais compacta; Restaurantes como subseção.
 5. **Bairros e hospedagem:** áreas, critérios e propriedades pesquisadas, distinguindo referências, opções, pendências, escolhas e reservas.
