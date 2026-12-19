@@ -327,7 +327,18 @@ class VisitGroupTabsTests(unittest.TestCase):
 
     def test_intercity_transport_cards_replace_the_retired_comparison_matrix(self):
         start = self.trip.index("#### Deslocamentos entre cidades-base")
-        end = self.trip.index("#### Voos internacionais", start)
+        # O grupo de voos agora antecede os deslocamentos entre bases.
+        # Delimitar o bloco pelo próximo H4, não por um heading que foi
+        # deliberadamente movido para antes dele.
+        next_heading = re.search(
+            r"(?m)^#### ",
+            self.trip[start + len("#### Deslocamentos entre cidades-base"):],
+        )
+        end = (
+            start + len("#### Deslocamentos entre cidades-base") + next_heading.start()
+            if next_heading
+            else len(self.trip)
+        )
         section = self.trip[start:end]
         for route in (
             "Marrakech → Fez via Alto Atlas e Saara",
