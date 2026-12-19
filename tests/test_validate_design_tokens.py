@@ -4,7 +4,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from scripts.validate_design_tokens import (
-    Finding, TOKEN_RE, VISUAL_PROPERTIES, scan_stylesheet,
+    Finding, TOKEN_RE, VISUAL_PROPERTIES, scan_inline_styles, scan_stylesheet,
 )
 
 
@@ -74,6 +74,47 @@ class DesignTokenEnforcementTests(unittest.TestCase):
 }
 """)
         self.assertEqual(findings, [])
+
+
+    def test_visual_declarations_inside_root_are_not_exempt(self):
+        findings = self.scan("""
+:root {
+  --ds-semantic-space-md: .75rem;
+  color: #222;
+  padding: 1rem;
+}
+""")
+        self.assertEqual([(f.property, f.value) for f in findings], [
+            ("color", "#222"),
+            ("padding", "1rem"),
+        ])
+
+    def test_visual_declarations_inside_theme_scope_are_not_exempt(self):
+        findings = self.scan("""
+[data-theme="atlas"] {
+  --theme-text: #222;
+  color: #222;
+}
+""")
+        self.assertEqual([(f.property, f.value) for f in findings], [
+            ("color", "#222"),
+        ])
+
+    def test_multiline_inline_style_is_scanned(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            include = root / "_includes"
+            include.mkdir()
+            (include / "fixture.html").write_text(
+                '<div style="\n  color: #222;\n  padding: 1rem;\n"></div>',
+                encoding="utf-8",
+            )
+            with patch("scripts.validate_design_tokens.ROOT", root):
+                findings = scan_inline_styles()
+        self.assertEqual([(f.property, f.value) for f in findings], [
+            ("color", "#222"),
+            ("padding", "1rem"),
+        ])
 
     def test_geometry_properties_are_not_misclassified_as_visual_tokens(self):
         self.assertNotIn("width", VISUAL_PROPERTIES)
