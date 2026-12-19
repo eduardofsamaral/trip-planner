@@ -423,7 +423,7 @@ transfers:
 
 ## Visão geral da viagem
 
-#### Época recomendada e comparativo sazonal
+### Época recomendada e comparativo sazonal
 
 **Período principal:** outono de 2027, preferencialmente outubro. **Alternativa:** abril–maio de 2027. Não há vantagem de preço comprovada.
 
@@ -445,9 +445,11 @@ transfers:
 
 **Decisão sazonal:** manter o outono de 2027 como período principal; primavera de 2027 é alternativa válida, sem economia comprovada. Fontes, data de consulta e ressalvas permanecem registradas na seção de referências.
 
+<div class="trip-city-navigation tabs" data-tabs="visit-groups" markdown="1">
+
 {% include trip/visit-group-navigation.html items="marrakech:Marrakech|atlas-sahara:Atlas–Saara|fes:Fez|rabat:Rabat|casablanca:Casablanca" %}
 
-<section class="trip-city-section tabs__panel" id="visit-groups-panel-marrakech" data-tab-panel="marrakech" aria-labelledby="visit-groups-tab-marrakech" markdown="1">
+<section class="trip-city-section tabs__panel" id="visit-groups-panel-marrakech" data-tab-panel="marrakech" role="tabpanel" aria-labelledby="visit-groups-tab-marrakech" tabindex="0" markdown="1">
 
 {% include trip/visit-group-chapter.html type="city" id="marrakech" eyebrow="Agrupamento 01 · Cidade-base" badge="3 noites" title="Marrakech" description="Base de entrada para explorar a medina, os palácios e os jardins antes da travessia do Alto Atlas e Saara." route="Marrakech · medina, palácios e jardins" %}
 
@@ -830,7 +832,7 @@ Foto: Manuel Heinemann, 13/03/2010, Wikimedia Commons, CC BY-SA 3.0 (também pub
 
 </section>
 
-<section class="trip-city-section tabs__panel" id="visit-groups-panel-atlas-sahara" data-tab-panel="atlas-sahara" aria-labelledby="visit-groups-tab-atlas-sahara" markdown="1">
+<section class="trip-city-section tabs__panel" id="visit-groups-panel-atlas-sahara" data-tab-panel="atlas-sahara" role="tabpanel" aria-labelledby="visit-groups-tab-atlas-sahara" tabindex="0" markdown="1">
 
 {% include trip/visit-group-chapter.html type="circuit" id="atlas-sahara" eyebrow="Agrupamento 02 · Circuito itinerante" badge="5 dias · 4 noites" title="Atlas–Saara" description="Travessia terrestre do Alto Atlas ao Saara, com chegada a Fez após pernoite intermediário em Midelt." route="Marrakech → Alto Atlas → Dades/Todra → Merzouga → Fez" %}
 
@@ -942,7 +944,7 @@ Tajines de cordeiro/frango e legumes, pão assado localmente, cuscuz e chá são
 
 </section>
 
-<section class="trip-city-section tabs__panel" id="visit-groups-panel-fes" data-tab-panel="fes" aria-labelledby="visit-groups-tab-fes" markdown="1">
+<section class="trip-city-section tabs__panel" id="visit-groups-panel-fes" data-tab-panel="fes" role="tabpanel" aria-labelledby="visit-groups-tab-fes" tabindex="0" markdown="1">
 
 {% include trip/visit-group-chapter.html type="city" name="Fez" id="fes" eyebrow="Agrupamento 03 · Cidade-base" %}
 
@@ -1380,7 +1382,7 @@ Agrupar com a caminhada pela medina e com as madraças. A parada deve ser breve 
 
 </section>
 
-<section class="trip-city-section tabs__panel" id="visit-groups-panel-rabat" data-tab-panel="rabat" aria-labelledby="visit-groups-tab-rabat" markdown="1">
+<section class="trip-city-section tabs__panel" id="visit-groups-panel-rabat" data-tab-panel="rabat" role="tabpanel" aria-labelledby="visit-groups-tab-rabat" tabindex="0" markdown="1">
 
 {% include trip/visit-group-chapter.html type="city" name="Rabat" id="rabat" eyebrow="Agrupamento 04 · Cidade-base" %}
 
@@ -1587,7 +1589,7 @@ Dedicar um dia próprio durante as três noites em Rabat. Combinar com outros mo
 
 </section>
 
-<section class="trip-city-section tabs__panel" id="visit-groups-panel-casablanca" data-tab-panel="casablanca" aria-labelledby="visit-groups-tab-casablanca" markdown="1">
+<section class="trip-city-section tabs__panel" id="visit-groups-panel-casablanca" data-tab-panel="casablanca" role="tabpanel" aria-labelledby="visit-groups-tab-casablanca" tabindex="0" markdown="1">
 
 {% include trip/visit-group-chapter.html type="city" name="Casablanca" id="casablanca" eyebrow="Agrupamento 05 · Cidade-base" %}
 
