@@ -793,7 +793,7 @@ img { border-radius: 12px; }
 }
 .day-trip-overview { margin: 1.25rem 0 .5rem; }
 .day-trip-overview__heading {
-  display: flex; flex-direction: column; align-items: flex-start; gap: .4rem; margin-bottom: .7rem;
+  display: flex; flex-direction: column; align-items: flex-start; gap: var(--ds-semantic-space-xs); margin-bottom: var(--ds-semantic-space-md);
 }
 .day-trip-overview__heading h3 { margin: .15rem 0 0; color: var(--ds-semantic-color-text-primary); font-family: var(--ds-semantic-font-family-display); font-size: 1.25rem; }
 .day-trip-overview__heading > p { max-width: 48ch; margin: 0; color: var(--ds-semantic-color-text-secondary); font-size: .78rem; line-height: 1.5; }
@@ -1612,7 +1612,7 @@ img { border-radius: 12px; }
 .visa-card__header { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: .6rem 1rem; }
 .visa-card__eyebrow { margin: 0 0 .2rem; color: var(--ds-semantic-color-text-secondary); font-size: .67rem; font-weight: var(--ds-semantic-font-weight-extrabold); letter-spacing: .09em; text-transform: uppercase; }
 .visa-card h2 { margin: 0; padding: 0; border: 0; font-size: 1.35rem; }
-.visa-card__state { padding: .25rem .6rem; border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-neutral); border-radius: var(--ds-semantic-radius-pill); color: var(--ds-semantic-color-text-neutral); background: var(--ds-semantic-color-surface-neutral); font-size: .7rem; font-weight: 750; }
+.visa-card__state { padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm); border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-neutral); border-radius: var(--ds-semantic-radius-pill); color: var(--ds-semantic-color-text-neutral); background: var(--ds-semantic-color-surface-neutral); font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-bold); }
 .visa-card__state--success { border-color: var(--ds-semantic-color-border-neutral); color: var(--ds-semantic-color-text-success); background: var(--ds-semantic-color-surface-success); }
 .visa-card__state--progress { border-color: var(--ds-semantic-color-border-progress); color: var(--ds-semantic-color-text-progress); background: var(--ds-semantic-color-surface-progress); }
 .visa-card__state--warning { border-color: var(--ds-semantic-color-border-warning); color: var(--ds-semantic-color-text-warning-strong); background: var(--ds-semantic-color-surface-warning); }
