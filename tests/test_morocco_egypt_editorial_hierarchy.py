@@ -69,6 +69,11 @@ def test_morocco_circuit_uses_its_own_ordered_timeline_component():
     assert "Erg Chebbi" in content and "Midelt" in content
     assert "<ol class=\"circuit-stages\"" in component
     assert "stage.overnight" in component
+    scss = Path("assets/main.scss").read_text(encoding="utf-8")
+    timeline = scss.split(".circuit-stages{", 1)[1].split("}", 1)[0]
+    assert "grid-template-columns:minmax(0,1fr)" in timeline
+    assert ".circuit-stages::before" in scss
+    assert ".circuit-stage::before" in scss
     assert "circuit-stage--highlight" not in content
     assert "circuit-stage--highlight" not in component
 
