@@ -278,4 +278,4 @@ O fluxo aprovado para esta rodada é:
 4. Após aprovação do piloto, migrar os roteiros complexos (China, Japão e Coreia) e depois os demais em ondas por maturidade.
 5. Manter roteiros apenas desejados ou em avaliação em formato proporcional ao estágio; não fabricar conteúdo para fazê-los parecer completos.
 
-**Registro de versão:** 1.4 — consolida a arquitetura global flexível, leitura rápida, decisão sazonal compacta, associação geográfica dos bate-voltas, atribuição junto às imagens e gastronomia contextualizada por agrupamento, com camada transversal excepcional.
+**Registro de versão:** 1.5 — acrescenta resumo global e panorâmico de bate-voltas após a sequência geográfica, sem substituir as fichas detalhadas nas cidades-base; permite cartão próprio de circuito na rota e remove duplicação da distribuição de noites.
