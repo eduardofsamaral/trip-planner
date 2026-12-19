@@ -1914,25 +1914,70 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 ### Conexões internacionais e transporte intermunicipal
 A logística ideal combina **transfer/operador com motorista no circuito Marrakech–Saara–Fez e trem ONCF entre Fez, Rabat e Casablanca**. Não vale alugar carro apenas para o circuito se a preferência for não dirigir em estradas montanhosas e longas; o operador deve fazer a travessia em sentido único e terminar em Fez.
 
-A comparação abaixo aplica a regra obrigatória da Skill: cada trecho relevante deve confrontar os modais realmente plausíveis usando a mesma origem e destino e duração porta a porta. Onde faltam cotações, horários ou tempos completos, a lacuna fica explícita e o trecho não deve ser considerado operacionalmente validado.
+### Deslocamentos entre cidades-base
 
-#### Comparação de modais por trecho
+A apresentação segue o modelo de cartões de transporte usado no Egito: cada ligação entre bases reúne modal principal, alternativas plausíveis, duração de referência e pontos de atenção. O transporte urbano permanece nas fichas de cada cidade-base; as excursões de um dia, como Meknes/Volubilis, permanecem no painel da cidade de origem.
 
-<div class="table-scroll" tabindex="0" markdown="1">
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚙</span><div><h5>Marrakech → Fez via Alto Atlas e Saara</h5><span class="transport-card__subtitle">Travessia itinerante de cinco dias e quatro noites</span></div><span class="transport-card__status">Em avaliação</span></div>
+  <div class="transport-options" aria-label="Alternativas para a travessia Marrakech–Fez">
+    <article class="transport-option transport-option--preferred">
+      <div class="transport-option__top"><strong>Excursão compartilhada com operador</strong><span class="transport-option__tag">Premissa econômica</span></div>
+      <div class="transport-option__duration">5 dias · 4 noites</div>
+      <p>É a hipótese-base do orçamento e permite concluir a travessia em sentido único, com chegada a Fez. Ainda falta selecionar operador e confirmar por escrito lotação, veículo, bagagem, quatro hospedagens, refeições, inclusões, banheiro privativo e política de cancelamento.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Veículo privado com motorista</strong><span class="transport-option__tag">Mais flexibilidade</span></div>
+      <div class="transport-option__duration">5 dias · 4 noites</div>
+      <p>Permite ajustar paradas e ritmo, mantendo o percurso até Fez. A referência de preço encontrada é significativamente superior à opção compartilhada; confirmar disponibilidade, categoria do veículo, inclusões e custo final para duas pessoas.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Carro alugado ou transporte público por trechos</strong><span class="transport-option__tag">Alternativas condicionais</span></div>
+      <p>Dirigir exige conforto com estradas montanhosas, longas distâncias e condução local. O transporte público não oferece uma ligação única que reproduza a sequência Atlas–Saara–Fez; combinar ônibus e táxis por trechos aumenta a complexidade e não deve ser tratado como equivalente ao circuito organizado.</p>
+    </article>
+  </div>
+  <p class="transport-card__note"><strong>Recomendação de planejamento:</strong> manter a excursão compartilhada como premissa econômica, sem tratá-la como reserva. Solicitar propostas comparáveis para cinco dias/quatro noites e confirmar que o operador termina em Fez, sem retorno a Marrakech.</p>
+</div>
 
-| Trecho | Modal-base | Alternativas | Síntese comparativa |
-|---|---|---|---|
-| REC → RAK | Avião | TAP via Lisboa; Iberia via Madri | 9h05/10h10 de voo somado, sem escala. Comparar bilhete único, espera, bagagem e preço multi-city quando houver datas. |
-| Marrakech — urbano/aeroporto | Caminhada e ônibus | Táxi oficial/transfer | Ônibus urbano 4 MAD; linha 19 aeroporto–centro 30 MAD, a cada 20 min (06h–21h30). Táxi aeroporto–centro 70/100 MAD dia/noite; melhor com malas, sujeito a trânsito. |
-| Marrakech → Fez via Atlas–Saara | Excursão compartilhada 5d/4n | Veículo privado; carro alugado; ônibus/táxis por trechos | Compartilhado é a premissa econômica, mas sem operador/cotação. Privado oferece espaço e pausas, por preço maior. Exigir lotação, ar-condicionado, franquia de malas, inclusões, quatro noites e cancelamento. Transporte público não cobre a sequência. |
-| Fez → Meknes → Fez (Volubilis opcional) | Trem ONCF + táxi local | CTM; motorista privado; excursão | Trem: 38 min, 22–45 MAD, aproximadamente horário. CTM: 1h25, a cada 4 h, 40–60 MAD; bagagem paga. Privado facilita Volubilis, mas falta cotação. Somar acesso às estações e transporte rural. |
-| Fez — urbano/medina | Caminhada e petit taxi | Ônibus urbano | Caminhada gratuita, mas exige esforço e não serve para malas; táxi facilita ligação entre portões e bairros. Ônibus pode ser econômico, mas linha/frequência/tarifa dependem do trajeto. |
-| Fez → Rabat | Trem ONCF direto | CTM; carro/táxi | Trem: cerca de 2h59, aproximadamente horário; referência ONCF 125 MAD normal / desde 49 MAD antecipado. CTM exige tarifa/horário para a data e cobra bagagem. Porta a porta depende dos hotéis e estações. |
-| Rabat — urbano/Rabat–Salé | Tramway | Caminhada; petit taxi | 7 MAD, transferência entre linhas por uma hora. Pequena mala permitida fora dos picos; bagagem volumosa proibida. Táxi complementa Chellah e bagagem. |
-| Rabat → Casablanca | Trem ONCF direto | CTM; carro/táxi | Trem: cerca de 1h06, aproximadamente horário. CTM: referência pontual de 1h–1h20, desde 35 MAD; bagagem paga. Confirmar estação, tarifa e horários; porta a porta depende dos hotéis. |
-| Casablanca — urbano | Casatramway/Casabusway | Caminhada; petit taxi | Bilhete avulso 8 MAD; cartão recarregável 6 MAD/viagem + 15 MAD pelo cartão. Rede integrada; busway a cada 5min30 no pico. Táxi é mais direto para Corniche/mesquita e malas. |
-| Centro de Casablanca → CMN | Trem ONCF desde Casa Voyageurs | Táxi/transfer | Trem: cerca de 30 min, 06h50–22h50, 60 MAD/80 MAD (2ª/1ª). Táxi é porta a porta, mas sujeito a trânsito. Trem exige acesso à estação, espera e margem para voo. |
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚆</span><div><h5>Fez → Rabat</h5><span class="transport-card__subtitle">Deslocamento ferroviário entre cidades-base</span></div></div>
+  <div class="transport-options" aria-label="Alternativas de transporte entre Fez e Rabat">
+    <article class="transport-option transport-option--preferred">
+      <div class="transport-option__top"><strong>Trem ONCF direto</strong><span class="transport-option__tag">Modal-base</span></div>
+      <div class="transport-option__duration">Cerca de 2h59</div>
+      <p>Serviço ferroviário direto, com frequência regular de referência. A tarifa consultada foi de 125 MAD na tarifa normal ou desde 49 MAD em compra antecipada; confirmar horários, classe, preço e estação na data efetiva.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Ônibus CTM</strong><span class="transport-option__tag">Alternativa rodoviária</span></div>
+      <p>Exige conferir duração, frequência, tarifa e franquia de bagagem para a data. Considerar também o acesso aos terminais e o tempo porta a porta até as hospedagens.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Carro ou táxi privado</strong></div>
+      <p>Pode oferecer flexibilidade, mas não há cotação comparável registrada. Trânsito, custo e necessidade de organizar estacionamento reduzem a vantagem frente ao trem.</p>
+    </article>
+  </div>
+  <p class="transport-card__note"><strong>Recomendação de planejamento:</strong> usar o trem ONCF como referência para o roteiro independente. Comparar o tempo porta a porta a partir dos endereços das hospedagens e comprar após confirmar o calendário ferroviário.</p>
+</div>
 
+<div class="transport-card" markdown="1">
+  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚆</span><div><h5>Rabat → Casablanca</h5><span class="transport-card__subtitle">Deslocamento ferroviário entre cidades-base</span></div></div>
+  <div class="transport-options" aria-label="Alternativas de transporte entre Rabat e Casablanca">
+    <article class="transport-option transport-option--preferred">
+      <div class="transport-option__top"><strong>Trem ONCF direto</strong><span class="transport-option__tag">Modal-base</span></div>
+      <div class="transport-option__duration">Cerca de 1h06</div>
+      <p>Ligação ferroviária direta, com serviço frequente de referência. Confirmar estação, horários, classe e tarifa vigente; o tempo total depende dos deslocamentos entre hotéis e estações.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Ônibus CTM</strong><span class="transport-option__tag">Alternativa rodoviária</span></div>
+      <div class="transport-option__duration">Referência de 1–1h20</div>
+      <p>Foi encontrada referência pontual de tarifas desde 35 MAD. Frequência, duração, terminal e preço precisam ser confirmados para a data; bagagem pode ter cobrança própria.</p>
+    </article>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Carro ou táxi privado</strong></div>
+      <p>Oferece deslocamento porta a porta, mas depende de trânsito e não há cotação comparável registrada. Não é a opção-base do planejamento.</p>
+    </article>
+  </div>
+  <p class="transport-card__note"><strong>Recomendação de planejamento:</strong> manter o trem como referência e comparar o tempo porta a porta com o ônibus apenas quando os horários e terminais estiverem definidos.</p>
 </div>
 
 #### Voos internacionais, chegada e conexões
