@@ -13,8 +13,12 @@ jobs:
     name: Required Skills evidence
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: Checkout pull request head
         uses: actions/checkout@v4
+        with:
+          # Validate the branch commit directly; the synthetic PR merge ref
+          # may be unavailable while GitHub recalculates the merge commit.
+          ref: ${{ github.event.pull_request.head.sha }}
       - name: Test governance validator
         run: python3 -m unittest discover -s tests -p 'test_validate_pr_governance.py' -v
       - name: Validate pull request evidence
