@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.74
+**Versão:** 5.75
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -181,7 +181,7 @@ Os contratos de dados continuam específicos dos componentes de domínio. `InfoS
 ### 3.3 Seção transversal de transportes e títulos dos cards
 
 - O título da seção transversal deve ser apenas **“Transportes”** (H3), de forma padronizada entre todos os roteiros. Não usar títulos compostos como “Transportes internacionais e internos” nem criar uma subseção abrangente redundante como “Conexões internacionais e transporte intermunicipal”.
-- Dentro de “Transportes”, organizar o conteúdo diretamente em grupos H4, conforme existam informações relevantes: “Voos internacionais”, “Deslocamentos entre cidades-base” e “Excursões e deslocamentos especiais”. O título do grupo de voos deve ser exatamente **“Voos internacionais”** em todos os roteiros; não acrescentar qualificadores como “chegada e conexões”, numeração ou subtítulos equivalentes. Não criar um heading intermediário apenas para repetir o escopo da seção.
+- A ordem visual é obrigatória e única em todos os roteiros: **(1) TransportSummary / Percurso principal; (2) H4 “Voos internacionais”; (3) H4 “Deslocamentos entre cidades-base”; (4) H4 “Excursões e deslocamentos especiais”, somente quando houver deslocamentos transversais que justifiquem esse grupo.** Não inverter os grupos nem inserir deslocamentos entre cidades-base antes dos voos internacionais. O título do grupo de voos deve ser exatamente **“Voos internacionais”**; não acrescentar qualificadores, numeração ou subtítulos equivalentes. Não criar heading intermediário para repetir o escopo.
 - O conteúdo de voos internacionais deve usar o componente compartilhado `_includes/trip/international-flights.html`, invocado por `{% include trip/international-flights.html data=page.international_flights %}`. Os dados ficam no objeto estruturado `international_flights` do front matter. Não duplicar a marcação dos cartões de ida/volta nos arquivos de roteiro.
 - O componente organiza ida e volta em colunas responsivas, cada uma com origem/destino, alternativas e informações disponíveis. Uma alternativa pode exibir rota por aeroportos, duração aérea somada, título, explicação, etiqueta de decisão e variante visual. Rota e duração são opcionais: quando não houver pesquisa suficiente, apresentar critérios e ressalvas sem inventar escalas, horários ou tempos.
 - Conteúdo específico de chegada (por exemplo, aeroportos alternativos, logística de chegada) deve ficar subordinado ao cartão de ida; margens e cuidados antes do embarque de retorno ficam subordinados ao cartão de volta. O componente aceita esses blocos como conteúdo opcional, sem mudar a estrutura principal.
@@ -193,7 +193,7 @@ Os contratos de dados continuam específicos dos componentes de domínio. `InfoS
 - Excursões de um dia e deslocamentos especiais devem permanecer no painel da cidade-base de origem quando forem parte da logística local dessa base; só devem ganhar grupo transversal quando conectarem bases ou exigirem planejamento independente.
 - Cada card de trecho de transporte é subordinado ao respectivo grupo e, portanto, usa H5. Não usar H4 dentro desses cards.
 - A validação do DOM deve confirmar que cada card tem exatamente um título H5 e não introduz heading de nível superior ao grupo; também deve impedir títulos redundantes para a seção transversal.
-- Toda seção transversal “Transportes” deve começar, após eventual introdução curta, com o componente visual **TransportSummary** (“Percurso principal”). Ele é um componente de apresentação, não um título de seção nem um card de trecho; não recebe heading próprio.
+- O primeiro elemento visual após eventual introdução curta é o componente **TransportSummary** (“Percurso principal”). Ele é a síntese visual da rota, não um heading H4 nem um card detalhado de trecho; não recebe heading próprio. Em seguida vêm os grupos detalhados na ordem acima.
 - `TransportSummary` deve ser um padrão único e reutilizável em todos os roteiros, implementado em `_includes/trip/transport-summary.html` e alimentado pelo objeto estruturado `transport_summary` no front matter de cada viagem. Não duplicar sua marcação HTML em cada arquivo de roteiro nem criar variações locais de estrutura ou CSS.
 - Estrutura obrigatória: identificação curta do percurso; trecho internacional de ida com cidade e código IATA de origem/destino; sequência ordenada dos deslocamentos entre cidades-base, com ícone de modal, origem/destino e estado textual quando informado; trecho internacional de retorno com cidade e código IATA; nota contextual opcional para excursões ou extensões que não integram a rota principal.
 - A origem e o retorno devem refletir a rota real da viagem. O padrão do projeto é Recife (REC), mas o componente deve consumir os dados do roteiro e não fixar aeroportos ou cidades de chegada/saída.
@@ -1462,3 +1462,12 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - O heading das listas de ações posteriores à comparação de transporte deve ser padronizado como **“Contratação e reconfirmação”** em todos os roteiros. O conteúdo da lista continua específico do destino e reúne reservas, documentos, prazos, fontes oficiais e pontos que precisam ser reconfirmados; não duplicar o mesmo checklist em outras seções.
 - Omitir uma subseção transversal de excursões quando todas as excursões e comparações estiverem descritas nos VisitCards de origem e não houver decisão transversal adicional. Não manter uma seção apenas para explicar que o conteúdo está em outro lugar.
 - Validar em Egito e Marrocos o heading comum, a ausência de seção redundante de excursões no Egito e a preservação dos detalhes de excursão nos VisitCards.
+
+
+### 5.75 — 19/12/2026: ordem canônica da seção Transportes
+
+- Consolida a sequência visual obrigatória: TransportSummary (“Percurso principal”), H4 “Voos internacionais”, H4 “Deslocamentos entre cidades-base” e, quando pertinente, H4 “Excursões e deslocamentos especiais”.
+- Esclarece que TransportSummary é um componente de síntese sem heading próprio; não substitui os grupos detalhados.
+- Reforça que transporte local permanece nos painéis das cidades-base.
+- Remove ambiguidades com a Skill de Planejamento e alinha o Catálogo de Componentes à mesma sequência.
+- Acrescenta validação automatizada para impedir inversões futuras.

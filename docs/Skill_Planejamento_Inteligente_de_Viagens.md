@@ -319,16 +319,13 @@ Não tratar excursão comercial como prova de que um trajeto é um bate-volta co
 
 #### 5.9. Entrega e consistência com o roteiro
 
-A seção de transportes do documento individual deve cobrir, conforme a viagem:
-1. Voos internacionais de entrada e retorno.
-2. Deslocamentos entre cidades-base.
-3. Transporte local por cidade-base.
-4. Excursões e deslocamentos especiais.
-5. Prioridades de contratação, verificação e reconfirmação.
+A seção de transportes do documento individual deve cobrir, conforme a viagem, os seguintes conteúdos: voos internacionais de entrada e retorno; deslocamentos entre cidades-base; transporte local por cidade-base; excursões e deslocamentos especiais; prioridades de contratação, verificação e reconfirmação. Esta lista define cobertura de pesquisa e não a ordem visual de publicação.
 
-A sequência deve corresponder ao roteiro e ao calendário aprovados. Conferir se horários e deslocamentos são compatíveis com as noites, atrações, dias de descanso e limite total da viagem. Atualizar o calendário e o orçamento quando uma decisão de transporte alterar noites, bases, datas ou custos.
+A sequência visual e a hierarquia da seção são definidas exclusivamente pela **Skill de Apresentação Editorial de Roteiros**: TransportSummary (“Percurso principal”), “Voos internacionais”, “Deslocamentos entre cidades-base” e, quando pertinente, “Excursões e deslocamentos especiais”. Não inverter essa ordem. Transporte local permanece nas fichas das cidades-base e não deve ser promovido à seção transversal sem justificativa.
 
-A apresentação visual — resumo compacto da rota, fichas, comparativos, hierarquia, tags e responsividade — é definida pela **Skill de Apresentação Editorial de Roteiros**. Não duplicar aqui regras de HTML, CSS ou desenho dos cards.
+A sequência dos deslocamentos deve corresponder ao roteiro e ao calendário aprovados. Conferir se horários e deslocamentos são compatíveis com as noites, atrações, dias de descanso e limite total da viagem. Atualizar o calendário e o orçamento quando uma decisão de transporte alterar noites, bases, datas ou custos.
+
+Não duplicar nesta Skill regras de HTML, CSS, hierarquia visual ou desenho dos cards.
 
 ### Etapa 6 — Montar o roteiro
 
