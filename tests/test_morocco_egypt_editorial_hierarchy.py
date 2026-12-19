@@ -30,3 +30,30 @@ def test_egypt_uses_standard_attractions_heading():
     content = Path("trips/egito.md").read_text(encoding="utf-8")
     assert content.count("#### Atrações e experiências") == 3
     assert not re.search(r"(?m)^#### Atrações$", content)
+
+
+def _attraction_priority_order(content, path):
+    rank = {"must-see": 0, "recommended": 1, "complementary": 2}
+    sections = re.split(r"(?m)^#### Atrações e experiências\\s*$", content)[1:]
+    for section in sections:
+        section = re.split(r"(?m)^#### ", section, maxsplit=1)[0]
+        groups = re.split(r"(?m)^##### ", section)[1:]
+        for group in groups:
+            priorities = re.findall(
+                r'priority="(must-see|recommended|complementary)"',
+                group,
+            )
+            values = [rank[value] for value in priorities]
+            assert values == sorted(values), (
+                f"{path}: cards fora da ordem de recomendação: {priorities}"
+            )
+
+
+def test_morocco_attraction_cards_follow_recommendation_order():
+    content = Path("trips/marrocos.md").read_text(encoding="utf-8")
+    _attraction_priority_order(content, "Marrocos")
+
+
+def test_egypt_attraction_cards_follow_recommendation_order():
+    content = Path("trips/egito.md").read_text(encoding="utf-8")
+    _attraction_priority_order(content, "Egito")
