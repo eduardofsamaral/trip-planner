@@ -26,6 +26,7 @@ jobs:
       - name: Obter código
         uses: actions/checkout@v4
         with:
+          fetch-depth: 0
           ref: ${{ github.head_ref || github.ref_name }}
 
       - name: Configurar Python
@@ -35,6 +36,17 @@ jobs:
 
       - name: Executar testes automatizados
         run: python -m unittest discover -s tests -v
+
+      - name: Fiscalizar Design Tokens nas alterações da PR
+        if: github.event_name == 'pull_request'
+        run: python scripts/validate_design_tokens.py --changed-only "${{ github.event.pull_request.base.sha }}"
+
+      - name: Fiscalizar Design Tokens no push
+        if: github.event_name == 'push'
+        run: python scripts/validate_design_tokens.py --changed-only "${{ github.event.before }}"
+
+      - name: Gerar inventário legado de declarações visuais locais
+        run: python scripts/validate_design_tokens.py --report
 
       - name: Validar os 16 roteiros e os metadados
         run: python scripts/generate_dashboard.py --check
