@@ -146,6 +146,69 @@ map:
       lon: -7.5898
       note: "Cidade-base de saída · 2 noites"
 
+route_stages:
+  - type: "city"
+    name: "Marrakech"
+    nights: 3
+    icon: "🕌"
+    icon_label: "Medina, palácios e jardins"
+    role: "Base de entrada · medina, palácios e preparação para a travessia."
+  - type: "circuit"
+    name: "Atlas–Saara"
+    duration: "5 dias · 4 noites"
+    route: "Marrakech → Alto Atlas → Dades/Todra → Merzouga → Midelt → Fez"
+    role: "Travessia itinerante; duas noites em Merzouga e chegada a Fez sem regressar a Marrakech."
+    transfer_after:
+      icon: "🚆"
+      label: "Trem ONCF"
+      from: "Fez"
+      to: "Rabat"
+      status: "Horários a confirmar"
+  - type: "city"
+    name: "Fez"
+    nights: 4
+    icon: "🏛️"
+    icon_label: "Medina e patrimônio histórico"
+    role: "Base cultural e origem do bate-volta principal a Meknes."
+    transfer_after:
+      icon: "🚆"
+      label: "Trem ONCF"
+      from: "Fez"
+      to: "Rabat"
+      status: "Horários a confirmar"
+  - type: "city"
+    name: "Rabat"
+    nights: 3
+    icon: "🏰"
+    icon_label: "Capital e patrimônio"
+    role: "Base própria para o centro histórico e Chellah em dias distintos."
+    transfer_after:
+      icon: "🚆"
+      label: "Trem ONCF"
+      from: "Rabat"
+      to: "Casablanca"
+      status: "Horários a confirmar"
+  - type: "city"
+    name: "Casablanca"
+    nights: 2
+    icon: "🕌"
+    icon_label: "Arquitetura e conexão internacional"
+    role: "Base de saída · Mesquita Hassan II e voo de retorno por CMN."
+day_trip_summaries:
+  - origin: "Fez"
+    destination: "Meknes"
+    title: "Meknes"
+    period: "Dia inteiro"
+    status: "Roteiro principal"
+    summary: "Cidade imperial e Bab Mansour; retorno à hospedagem em Fez."
+    detail_url: "#meknes-volubilis-visit"
+  - origin: "Fez"
+    destination: "Volubilis"
+    title: "Volubilis"
+    period: "Extensão do dia"
+    status: "Extensão opcional"
+    summary: "Pode ser combinada com Meknes se houver interesse e transporte rural de ida e volta previamente confirmado."
+    detail_url: "#meknes-volubilis-visit"
 bases:
   - name: "Marrakech"
     icon: "🕌"
@@ -387,29 +450,6 @@ transfers:
 </div>
 
 **Decisão sazonal:** manter o outono de 2027 como período principal; primavera de 2027 é alternativa válida, sem economia comprovada. Fontes, data de consulta e ressalvas permanecem registradas na seção de referências.
-
-### Bases e excursões
-
-#### Cidades-base e noites
-
-<div class="trip-summary-grid trip-base-grid" aria-label="Distribuição das 16 noites por etapa">
-  <article class="trip-summary-card"><span class="trip-summary-card__number">03</span><span class="trip-summary-card__unit">noites</span><h5>Marrakech</h5><p>Medina, palácios, jardins e adaptação após o voo.</p><span class="trip-summary-card__meta">Base de entrada</span></article>
-  <article class="trip-summary-card trip-base-card--circuit"><span class="trip-summary-card__number">04</span><span class="trip-summary-card__unit">noites</span><h5>Atlas–Saara</h5><p>Travessia itinerante em cinco dias, com chegada a Fez.</p><span class="trip-summary-card__meta">Circuito · não é cidade-base</span></article>
-  <article class="trip-summary-card"><span class="trip-summary-card__number">04</span><span class="trip-summary-card__unit">noites</span><h5>Fez</h5><p>Medina, patrimônio e bate-volta principal a Meknes.</p><span class="trip-summary-card__meta">Base cultural principal</span></article>
-  <article class="trip-summary-card"><span class="trip-summary-card__number">03</span><span class="trip-summary-card__unit">noites</span><h5>Rabat</h5><p>Centro histórico em um dia; Chellah em dia próprio.</p><span class="trip-summary-card__meta">Base com tempo ampliado</span></article>
-  <article class="trip-summary-card"><span class="trip-summary-card__number">02</span><span class="trip-summary-card__unit">noites</span><h5>Casablanca</h5><p>Chegada sem pressa, Mesquita Hassan II e saída por CMN.</p><span class="trip-summary-card__meta">Base de saída</span></article>
-</div>
-<div class="trip-summary-total"><strong>16 noites no destino</strong><span>12 noites em cidades-base + 4 noites no circuito · 18 dias-base, com até 2 dias opcionais de margem</span></div>
-
-#### Bate-voltas por cidade-base
-
-O roteiro-base tem um bate-volta prioritário a Meknes, organizado a partir da hospedagem em Fez. Volubilis pode ser acrescentada opcionalmente, desde que a logística permita retorno confortável:
-
-<div class="trip-summary-grid trip-excursion-grid"><article class="trip-summary-card">
-<span class="trip-summary-card__meta">FEZ · DIA INTEIRO</span><h5>Meknes</h5><p>Cidade imperial e Bab Mansour. Volubilis é uma extensão opcional, não necessária para cumprir o bate-volta.</p>
-<div class="trip-excursion-facts"><span><strong>35–45 min</strong> Fez–Meknes de trem</span><span><strong>1h30–2h</strong> até Volubilis, porta a porta</span></div>
-<p><strong>Modalidade preferida:</strong> trem ONCF para Meknes. Se decidir incluir Volubilis, contratar previamente motorista/transfer ou confirmar a ligação rural e o retorno.</p>
-<span class="trip-summary-card__meta">Recomendado · Ver ficha detalhada no painel de Fez</span></article></div>
 
 <section class="trip-city-section tabs__panel" id="visit-groups-panel-marrakech" data-tab-panel="marrakech" aria-labelledby="visit-groups-tab-marrakech" markdown="1">
 
