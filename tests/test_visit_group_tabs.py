@@ -78,7 +78,7 @@ class VisitGroupTabsTests(unittest.TestCase):
             self.assertIn("#### Transporte local", panel, city)
             self.assertIn('class="transport-card"', panel, city)
         fes = panels["Fez"]
-        self.assertEqual(self.trip.count('class="transport-card"'), 6)
+        self.assertEqual(self.trip.count('class="transport-card"'), 9)
         circuit = self.panel("atlas-sahara", "fes")
         self.assertIn("#### Transporte do circuito", circuit)
         self.assertIn('class="transport-card"', circuit)
@@ -138,8 +138,8 @@ class VisitGroupTabsTests(unittest.TestCase):
     def test_markdown_comparison_tables_are_responsive(self):
         tables = list(re.finditer(r"(?m)^\|.*\|\n\|[-:| ]+\|\n(?:^\|.*\|\n?)+", self.trip))
         # A matriz de comparação de modais acrescenta uma quarta tabela ao roteiro.
-        self.assertEqual(len(tables), 3)
-        self.assertIn("| Trecho | Modal-base | Alternativas | Síntese comparativa |", self.trip)
+        self.assertEqual(len(tables), 2)
+        self.assertNotIn("#### Comparação de modais por trecho", self.trip)
         for table in tables:
             before = self.trip[:table.start()].rstrip().splitlines()[-1]
             after = self.trip[table.end():].lstrip().splitlines()[0]
@@ -147,7 +147,8 @@ class VisitGroupTabsTests(unittest.TestCase):
             self.assertEqual(after, "</div>")
 
     def test_morocco_visual_summaries_and_flight_comparison_are_present(self):
-        self.assertIn('class="flight-comparison"', self.trip)
+        self.assertIn("{% include trip/international-flights.html data=page.international_flights %}", self.trip)
+        self.assertIn("international_flights:", self.trip)
         self.assertIn('{% include trip/circuit-timeline.html stages=page.circuit_stages %}', self.trip)
         self.assertIn('circuit_stages:', self.trip)
         self.assertIn('route_stages:', self.trip)
@@ -232,12 +233,13 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertNotIn("Orçamento-base pendente de revisão", self.trip)
 
     def test_intercity_transport_gaps_are_explicitly_unresolved(self):
-        for route in ("Fez → Rabat", "Rabat → Casablanca", "Centro de Casablanca → CMN"):
+        for route in ("Fez → Rabat", "Rabat → Casablanca"):
             self.assertIn(route, self.trip)
-        self.assertIn("porta a porta depende dos hotéis", self.trip)
+        self.assertIn("Casa Voyageurs", self.trip)
+        self.assertIn("aeroporto CMN", self.trip)
         self.assertIn("Sem endereço de hotel", self.trip)
-        self.assertIn("CTM exige tarifa/horário para a data", self.trip)
-        self.assertIn("falta cotação", self.trip)
+        self.assertIn("não há cotação comparável registrada", self.trip)
+        self.assertIn("tempo porta a porta", self.trip)
 
     def test_public_sections_do_not_contain_editorial_audit_notes(self):
         public_sections = re.findall(r"<!-- PUBLIC:START -->([\s\S]*?)<!-- PUBLIC:END -->", self.trip)
@@ -294,11 +296,11 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertNotIn("<strong>141</strong>", self.trip)
 
     def test_morocco_transport_references_are_dated_and_not_presented_as_quotes(self):
-        self.assertIn("2h59, aproximadamente horário", self.trip)
-        self.assertIn("cerca de 1h06, aproximadamente horário", self.trip)
+        self.assertIn("Cerca de 2h59", self.trip)
+        self.assertIn("Cerca de 1h06", self.trip)
         self.assertIn("06h50–22h50", self.trip)
-        self.assertIn("60 MAD/80 MAD (2ª/1ª)", self.trip)
-        self.assertIn("desde 49 MAD antecipado", self.trip)
+        self.assertIn("60 MAD/80 MAD (2ª/1ª classe)", self.trip)
+        self.assertIn("desde 49 MAD em compra antecipada", self.trip)
 
     def test_current_morocco_safety_sources_are_recorded(self):
         self.assertIn("12/12/2026", self.trip)
@@ -307,7 +309,7 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn("https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-contacts-utiles", self.trip)
 
 
-    def test_six_transport_cards_have_comparable_decision_fields(self):
+    def test_transport_cards_cover_local_circuit_and_intercity_decision_fields(self):
         cards = re.findall(r'<div class="transport-card"[\\s\\S]*?</div>\\s*</div>', self.trip)
         self.assertEqual(self.trip.count('class="transport-card"'), 6)
         for title in (
@@ -319,28 +321,24 @@ class VisitGroupTabsTests(unittest.TestCase):
             "Casablanca — centro, Corniche e Mesquita Hassan II",
         ):
             self.assertIn(title, self.trip)
-        self.assertEqual(self.trip.count("<strong>Comparação prática:</strong>"), 6)
+        self.assertEqual(self.trip.count("<strong>Comparação prática:</strong>"), 7)
         for term in ("bagagem", "preço a confirmar", "cotação", "porta a porta"):
             self.assertIn(term, self.trip.lower())
 
-    def test_transport_matrix_covers_all_six_cards_and_intercity_legs(self):
-        start = self.trip.index("#### Comparação de modais por trecho")
+    def test_intercity_transport_cards_replace_the_retired_comparison_matrix(self):
+        start = self.trip.index("#### Deslocamentos entre cidades-base")
         end = self.trip.index("#### Voos internacionais", start)
-        matrix = self.trip[start:end]
+        section = self.trip[start:end]
         for route in (
-            "Marrakech — urbano/aeroporto",
-            "Marrakech → Fez via Atlas–Saara",
-            "Fez → Meknes → Fez",
-            "Fez — urbano/medina",
+            "Marrakech → Fez via Alto Atlas e Saara",
             "Fez → Rabat",
-            "Rabat — urbano/Rabat–Salé",
             "Rabat → Casablanca",
-            "Casablanca — urbano",
-            "Centro de Casablanca → CMN",
         ):
-            self.assertIn(route, matrix)
-        rows = re.findall(r"(?m)^\| (?!Trecho\s*\|)(?![-:| ]+$)[^\n]+", matrix)
-        self.assertGreaterEqual(len(rows), 9)
+            self.assertIn(route, section)
+        self.assertEqual(section.count('class="transport-card"'), 3)
+        self.assertNotIn("| Trecho | Modal-base | Alternativas |", section)
+        self.assertIn("Trem ONCF direto", section)
+        self.assertIn("Ônibus CTM", section)
 
     def test_transport_hierarchy_and_public_copy_have_no_internal_audit_heading(self):
         self.assertNotIn("###### Casablanca", self.trip)
