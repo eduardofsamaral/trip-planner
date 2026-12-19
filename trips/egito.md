@@ -43,6 +43,47 @@ transport_summary:
     code: "REC"
     icon: "✈"
   note: "Abu Simbel é uma excursão opcional a partir de Aswan e não integra a sequência principal de cidades-base."
+international_flights:
+  intro: "Priorizar bilhete único com conexões protegidas e bagagem despachada até o destino final. Comparar tempo total porta a porta, regras de trânsito, aeroportos e franquia de bagagem antes da emissão."
+  legs:
+    - direction: "IDA"
+      title: "Recife (REC) → Cairo (CAI)"
+      options:
+        - title: "Bilhete único com conexões protegidas"
+          description: "Priorizar uma única emissão, com conexões protegidas e bagagem despachada até o destino final, conforme as regras da companhia."
+          tag: "Preferencial"
+          variant: "preferred"
+        - title: "Bilhetes separados / self-transfer"
+          description: "Maior exposição a atrasos, retirada e novo despacho de bagagem, imigração e perda da conexão. Só considerar com margem ampla e avaliação explícita do risco."
+          tag: "Evitar"
+      subsection_title: "Aeroporto de chegada — comparar antes de emitir"
+      subsection_options:
+        - title: "Cairo International (CAI)"
+          description: "Usar como referência inicial da pesquisa. Avaliar horário de chegada, preço, conexões e tempo real de traslado até a hospedagem."
+          tag: "Opção principal a cotar"
+        - title: "Sphinx International (SPX)"
+          description: "Comparar somente se houver voo conveniente. Considerar a localização da hospedagem e o acesso inicial a Gizé e ao Grande Museu Egípcio; não presumir que seja mais rápido ou barato."
+          tag: "Alternativa a verificar"
+      details_title: "Logística de chegada"
+      details:
+        - "Confirmar regras de trânsito nos países de conexão, franquia de bagagem, terminais e tempo total porta a porta."
+        - "Combinar transfer oficial do hotel ou transporte por aplicativo/táxi identificado. Confirmar motorista, ponto de encontro, valor e forma de pagamento."
+        - "Escolher a hospedagem considerando o acesso a Gizé, ao Grande Museu Egípcio e ao centro do Cairo; o trânsito pode tornar os deslocamentos rodoviários demorados."
+    - direction: "VOLTA"
+      title: "Cairo (CAI) → Recife (REC)"
+      options:
+        - title: "Bilhete único com conexões protegidas"
+          description: "Priorizar uma única emissão desde Cairo até Recife, verificando a proteção das conexões, franquia de bagagem e aeroportos envolvidos."
+          tag: "Preferencial"
+          variant: "preferred"
+        - title: "Bilhetes separados"
+          description: "Evitar conexão curta entre companhias ou aeroportos diferentes. Se não houver alternativa, avaliar pernoite e margem suficiente para imprevistos."
+          tag: "Maior risco"
+      details_title: "Margem antes do retorno"
+      details:
+        - "Manter a última noite no Cairo. O deslocamento Luxor → Cairo deve ocorrer com antecedência suficiente; não depender de conexão internacional no mesmo dia após trem longo ou excursão."
+        - "Comparar duração total porta a porta, quantidade e duração das conexões, aeroportos, horários, bagagem e custo final."
+        - "Confirmar regras de trânsito e eventuais exigências de visto nos países de conexão antes da emissão."
 visa_status:
   requirement: "Visto exigido para brasileiros"
   modality: "e-Visa turístico · entrada única"
@@ -2111,60 +2152,10 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 
 {% include trip/transport-summary.html summary=page.transport_summary %}
 
-#### 1. Voos internacionais
+#### Voos internacionais
 
-<div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h5>Recife (REC) → Cairo (CAI)</h5><span class="transport-card__subtitle">Chegada internacional · início da viagem</span></div><span class="transport-card__status">A pesquisar</span></div>
+{% include trip/international-flights.html data=page.international_flights %}
 
-  <div class="transport-options" aria-label="Critérios para escolher o voo de chegada">
-    <article class="transport-option transport-option--preferred">
-      <div class="transport-option__top"><strong>Bilhete único com conexões protegidas</strong><span class="transport-option__tag">Preferencial</span></div>
-      <p>Priorizar uma única emissão, com conexões protegidas e bagagem despachada até o destino final, conforme as regras da companhia.</p>
-    </article>
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Bilhetes separados / self-transfer</strong><span class="transport-option__tag">Evitar</span></div>
-      <p>Maior exposição a atrasos, retirada e novo despacho de bagagem, imigração e perda da conexão. Só considerar com margem ampla e avaliação explícita do risco.</p>
-    </article>
-  </div>
-
-  **Aeroporto de chegada — comparar antes de emitir**
-
-  <div class="transport-options" aria-label="Aeroportos possíveis de chegada na região do Cairo">
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Cairo International (CAI)</strong><span class="transport-option__tag">Opção principal a cotar</span></div>
-      <p>Usar como referência inicial da pesquisa. Avaliar horário de chegada, preço, conexões e tempo real de traslado até a hospedagem.</p>
-    </article>
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Sphinx International (SPX)</strong><span class="transport-option__tag">Alternativa a verificar</span></div>
-      <p>Comparar somente se houver voo conveniente. Considerar a localização da hospedagem e o acesso inicial a Gizé e ao Grande Museu Egípcio; não presumir que seja mais rápido ou barato.</p>
-    </article>
-  </div>
-
-  **Logística de chegada**
-  - Confirmar regras de trânsito nos países de conexão, franquia de bagagem, terminais e tempo total porta a porta.
-  - Combinar transfer oficial do hotel ou transporte por aplicativo/táxi identificado. Confirmar motorista, ponto de encontro, valor e forma de pagamento.
-  - Escolher a hospedagem considerando o acesso a Gizé, ao Grande Museu Egípcio e ao centro do Cairo; o trânsito pode tornar os deslocamentos rodoviários demorados.
-</div>
-
-<div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h5>Cairo (CAI) → Recife (REC)</h5><span class="transport-card__subtitle">Retorno internacional · encerramento da viagem</span></div><span class="transport-card__status">A pesquisar</span></div>
-
-  <div class="transport-options" aria-label="Estratégia para o voo internacional de retorno">
-    <article class="transport-option transport-option--preferred">
-      <div class="transport-option__top"><strong>Bilhete único com conexões protegidas</strong><span class="transport-option__tag">Preferencial</span></div>
-      <p>Priorizar uma única emissão desde Cairo até Recife, verificando a proteção das conexões, franquia de bagagem e aeroportos envolvidos.</p>
-    </article>
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Bilhetes separados</strong><span class="transport-option__tag">Maior risco</span></div>
-      <p>Evitar conexão curta entre companhias ou aeroportos diferentes. Se não houver alternativa, avaliar pernoite e margem suficiente para imprevistos.</p>
-    </article>
-  </div>
-
-  **Margem antes do retorno**
-  - Manter a última noite no Cairo. O deslocamento Luxor → Cairo deve ocorrer com antecedência suficiente; não depender de conexão internacional no mesmo dia após trem longo ou excursão.
-  - Comparar duração total porta a porta, quantidade e duração das conexões, aeroportos, horários, bagagem e custo final.
-  - Confirmar regras de trânsito e eventuais exigências de visto nos países de conexão antes da emissão.
-</div>
 
 #### 2. Deslocamentos entre cidades-base
 
