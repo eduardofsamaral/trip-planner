@@ -1934,7 +1934,7 @@ A logística ideal combina **transfer/operador com motorista no circuito Marrake
 
 #### Deslocamentos entre cidades-base
 
-A apresentação segue o modelo de cartões de transporte usado no Egito: cada ligação entre bases reúne modal principal, alternativas plausíveis, duração de referência e pontos de atenção. O transporte urbano permanece nas fichas de cada cidade-base; as excursões de um dia, como Meknes/Volubilis, permanecem no painel da cidade de origem.
+O transporte urbano permanece nas fichas de cada cidade-base; as excursões de um dia, como Meknes/Volubilis, permanecem no painel da cidade de origem.
 
 <div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚙</span><div><h5>Marrakech → Fez via Alto Atlas e Saara</h5><span class="transport-card__subtitle">Travessia itinerante de cinco dias e quatro noites</span></div><span class="transport-card__status">Em avaliação</span></div>
