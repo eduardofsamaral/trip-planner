@@ -427,7 +427,7 @@ transfers:
 
 **Período principal:** outono de 2027, preferencialmente outubro. **Alternativa:** abril–maio de 2027. Não há vantagem de preço comprovada.
 
-##### Comparativo sazonal — período principal x alternativo
+#### Comparativo sazonal — período principal x alternativo
 **Comparação qualitativa de 11/12/2026:** duas pessoas, hospedagem confortável e circuito de 5 dias/4 noites. Custos e disponibilidade ainda dependem de cotação.
 
 <div class="table-scroll" tabindex="0" markdown="1">
@@ -451,7 +451,7 @@ transfers:
 
 <section class="trip-city-section tabs__panel" id="visit-groups-panel-marrakech" data-tab-panel="marrakech" role="tabpanel" aria-labelledby="visit-groups-tab-marrakech" tabindex="0" markdown="1">
 
-{% include trip/visit-group-chapter.html type="city" id="marrakech" eyebrow="Agrupamento 01 · Cidade-base" badge="3 noites" title="Marrakech" description="Base de entrada para explorar a medina, os palácios e os jardins antes da travessia do Alto Atlas e Saara." route="Marrakech · medina, palácios e jardins" %}
+{% include trip/visit-group-chapter.html type="city" name="Marrakech" id="marrakech" eyebrow="Agrupamento 01 · Cidade-base" badge="3 noites" title="Marrakech" description="Base de entrada para explorar a medina, os palácios e os jardins antes da travessia do Alto Atlas e Saara." route="Marrakech · medina, palácios e jardins" %}
 
 #### Atrações e experiências
 
