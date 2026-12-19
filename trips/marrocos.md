@@ -26,6 +26,7 @@ visa_status:
   requirement: "Brasileiros dispensados de visto para turismo"
   modality: "Turismo sem visto · permanência de até 90 dias"
   status: "Isento de visto · não exige solicitação"
+  status_state: "success"
   cost: "Não se aplica · entrada isenta de visto"
   validity: "Validade mínima de 3 meses do passaporte comum, conforme orientação do MRE brasileiro"
   documents: "Passaporte comum; comprovantes de retorno, hospedagem e recursos financeiros acessíveis, caso solicitados"
