@@ -1767,8 +1767,6 @@ Usar como bloco urbano no Dia 16, após a chegada desde Rabat. O Dia 17 fica res
 
 ## Comparativo sazonal — período principal x alternativo
 
-**Período principal:** outono de 2027, preferencialmente outubro. **Alternativa:** abril–maio de 2027. Não há vantagem de preço comprovada.
-
 **Comparação qualitativa de 11/12/2026:** duas pessoas, hospedagem confortável e circuito de 5 dias/4 noites. Custos e disponibilidade ainda dependem de cotação.
 
 <div class="table-scroll" tabindex="0" markdown="1">
