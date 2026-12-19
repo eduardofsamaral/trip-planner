@@ -17,6 +17,7 @@ visa_status:
   requirement: "Visto exigido para brasileiros"
   modality: "e-Visa turístico · entrada única"
   status: "Disponível para solicitação · não solicitado"
+  status_state: "progress"
   cost: "US$ 30 por pessoa"
   validity: "Passaporte válido por pelo menos 6 meses a partir da chegada"
   documents: "Passaporte, e-Visa emitido e impresso, itinerário e dados da hospedagem"
