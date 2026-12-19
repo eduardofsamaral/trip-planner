@@ -60,50 +60,80 @@ def _strip_comment(line: str) -> str:
 
 
 def scan_stylesheet(path: Path) -> list[Finding]:
-    """Varre declarações linha a linha mantendo contexto de blocos/seletores SCSS."""
+    """Varre regras SCSS/CSS, inclusive declarações na mesma linha e aninhamento."""
     findings: list[Finding] = []
     stack: list[tuple[str, bool]] = []
-    in_block_comment = False
-    for number, original in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
-        line = original
-        if in_block_comment:
-            if "*/" not in line:
+    source = path.read_text(encoding="utf-8")
+    # Remove comentários preservando quebras para manter números de linha.
+    source = re.sub(r"/\*.*?\*/", lambda m: "\n" * m.group(0).count("\n"), source, flags=re.S)
+    source = re.sub(r"//[^\n]*", "", source)
+    for number, line in enumerate(source.splitlines(), 1):
+        buffer = ""
+        quote = None
+        escaped = False
+        for char in line:
+            if quote:
+                buffer += char
+                if escaped:
+                    escaped = False
+                elif char == "\\":
+                    escaped = True
+                elif char == quote:
+                    quote = None
                 continue
-            line = line.split("*/", 1)[1]
-            in_block_comment = False
-        while "/*" in line:
-            before, rest = line.split("/*", 1)
-            if "*/" not in rest:
-                line = before
-                in_block_comment = True
-                break
-            line = before + rest.split("*/", 1)[1]
-        clean = line.strip()
-        if not clean:
-            continue
-
-        match = DECLARATION_RE.match(_strip_comment(line))
-        if match:
-            prop, value = match.groups()
+            if char in ("'", '"'):
+                quote = char
+                buffer += char
+            elif char == "{":
+                selector = buffer.strip()
+                is_root = ":root" in selector or "[data-theme" in selector
+                stack.append((selector, is_root))
+                buffer = ""
+            elif char in (";", "}"):
+                declaration = DECLARATION_RE.match(buffer.strip())
+                if declaration:
+                    prop, value = declaration.groups()
+                    prop = prop.lower()
+                    in_token_root = any(root for _, root in stack)
+                    if (prop in VISUAL_PROPERTIES and not in_token_root
+                            and not TOKEN_RE.search(value)
+                            and value.strip().lower() not in {
+                                "inherit", "initial", "unset", "revert", "none",
+                                "normal", "transparent", "currentcolor",
+                            }):
+                        selector = next(
+                            (name for name, _ in reversed(stack)
+                             if name and not name.startswith("@")),
+                            "<seletor>",
+                        )
+                        findings.append(Finding(
+                            path.relative_to(ROOT).as_posix(), number,
+                            prop, value.strip(), selector,
+                        ))
+                buffer = ""
+                if char == "}":
+                    if stack:
+                        stack.pop()
+            else:
+                buffer += char
+        # CSS/SCSS permite declarações sem ponto e vírgula antes do fechamento
+        # da linha; só são aceitas se o buffer corresponder a uma declaração.
+        declaration = DECLARATION_RE.match(buffer.strip())
+        if declaration:
+            prop, value = declaration.groups()
             prop = prop.lower()
-            in_token_root = any(is_root for _, is_root in stack)
-            if prop in VISUAL_PROPERTIES and not in_token_root and not TOKEN_RE.search(value):
-                # Valores universais de reset/herança não constituem uma decisão visual.
-                if value.strip().lower() not in {"inherit", "initial", "unset", "revert", "none", "normal", "transparent", "currentcolor"}:
-                    selector = next((name for name, _ in reversed(stack) if name and not name.startswith("@")), "<seletor>")
-                    findings.append(Finding(path.relative_to(ROOT).as_posix(), number, prop, value.strip(), selector))
-
-        # Atualiza a pilha após ler declarações; suporta seletores aninhados e @media.
-        opens = clean.count("{")
-        closes = clean.count("}")
-        if opens:
-            prefix = clean.split("{", 1)[0].strip()
-            is_root = ":root" in prefix or "[data-theme" in prefix
-            for _ in range(opens):
-                stack.append((prefix, is_root))
-        for _ in range(closes):
-            if stack:
-                stack.pop()
+            if (prop in VISUAL_PROPERTIES and not any(root for _, root in stack)
+                    and not TOKEN_RE.search(value)
+                    and value.strip().lower() not in {
+                        "inherit", "initial", "unset", "revert", "none",
+                        "normal", "transparent", "currentcolor",
+                    }):
+                selector = next((name for name, _ in reversed(stack)
+                                 if name and not name.startswith("@")), "<seletor>")
+                findings.append(Finding(
+                    path.relative_to(ROOT).as_posix(), number,
+                    prop, value.strip(), selector,
+                ))
     return findings
 
 
