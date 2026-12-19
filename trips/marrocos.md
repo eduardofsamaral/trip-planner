@@ -423,27 +423,11 @@ transfers:
 
 ## Visão geral da viagem
 
-### Época recomendada e comparativo sazonal
+### Época recomendada
 
 **Período principal:** outono de 2027, preferencialmente outubro. **Alternativa:** abril–maio de 2027. Não há vantagem de preço comprovada.
 
-#### Comparativo sazonal — período principal x alternativo
-**Comparação qualitativa de 11/12/2026:** duas pessoas, hospedagem confortável e circuito de 5 dias/4 noites. Custos e disponibilidade ainda dependem de cotação.
-
-<div class="table-scroll" tabindex="0" markdown="1">
-
-| Critério | Outono/2027 · principal | Primavera/2027 · alternativa |
-|---|---|---|
-| Janela de referência | Setembro–outubro, com preferência por outubro | 08–25/04/2027 |
-| Cidades imperiais | Dias amenos a quentes e noites mais frescas; boa janela para medinas e visitas urbanas | Condições também favoráveis, com maior possibilidade de chuva variável |
-| Atlas e Saara | Outubro tende a oferecer calor diurno mais controlado e noites frias | Março–abril também é adequado; atenção a vento, areia e noites frias |
-| Lotação e custos | Demanda internacional; feriados e eventos podem elevar preços | Feriados e férias europeias podem pressionar voos e riads |
-| Orçamento do casal | **A recalcular** · orçamento suspenso até cotação do circuito de 5 dias/4 noites | **A recalcular** · não há cenário validado para 5 dias |
-| Principal incerteza | Tarifa multi-city REC–RAK / CMN–REC e excursão compartilhada | Os mesmos fatores; não há evidência de economia sazonal |
-
-</div>
-
-**Decisão sazonal:** manter o outono de 2027 como período principal; primavera de 2027 é alternativa válida, sem economia comprovada. Fontes, data de consulta e ressalvas permanecem registradas na seção de referências.
+## Cidades-base e circuito
 
 <div class="trip-city-navigation tabs" data-tabs="visit-groups" markdown="1">
 
@@ -452,6 +436,14 @@ transfers:
 <section class="trip-city-section tabs__panel" id="visit-groups-panel-marrakech" data-tab-panel="marrakech" role="tabpanel" aria-labelledby="visit-groups-tab-marrakech" tabindex="0" markdown="1">
 
 {% include trip/visit-group-chapter.html type="city" name="Marrakech" id="marrakech" eyebrow="Agrupamento 01 · Cidade-base" badge="3 noites" title="Marrakech" description="Base de entrada para explorar a medina, os palácios e os jardins antes da travessia do Alto Atlas e Saara." route="Marrakech · medina, palácios e jardins" %}
+
+
+#### Perfil e logística
+
+**Perfil:** três noites como base de entrada para a medina, os souks, Jemaa el-Fna, palácios e jardins. A estadia também prepara a transição para a travessia itinerante do Alto Atlas e do Saara.
+
+**Chegada e circulação:** a chegada internacional está planejada pelo aeroporto de Marrakech (RAK). No centro histórico, a circulação é principalmente a pé; veículos não alcançam muitas ruas internas da medina. Confirmar com a hospedagem o ponto de desembarque, a distância real com bagagem e eventual encontro/apoio para chegar ao riad.
+
 
 #### Atrações e experiências
 
@@ -948,6 +940,14 @@ Tajines de cordeiro/frango e legumes, pão assado localmente, cuscuz e chá são
 
 {% include trip/visit-group-chapter.html type="city" name="Fez" id="fes" eyebrow="Agrupamento 03 · Cidade-base" %}
 
+
+#### Perfil e logística
+
+**Perfil:** quatro noites como base cultural para explorar a medina histórica e organizar o bate-volta principal a Meknes. Volubilis permanece uma extensão opcional, condicionada ao interesse e à confirmação do transporte rural de ida e volta.
+
+**Chegada e circulação:** Fez é alcançada ao final do circuito Atlas–Saara; o dia de chegada deve permanecer dedicado ao check-in e descanso, sem atração ou trem programado. Na medina, priorizar deslocamentos a pé e hospedagem com acesso razoável por portão e ponto de táxi; verificar ladeiras, escadarias, piso irregular e apoio com bagagem.
+
+
 #### Atrações e experiências
 
 - Medina de Fez el-Bali, Museu Al Batha, Madraça Bou Inania e curtumes Chouara têm fichas individuais; Al-Attarine permanece complementar, com tarifa e horário a confirmar.
@@ -1386,6 +1386,14 @@ Agrupar com a caminhada pela medina e com as madraças. A parada deve ser breve 
 
 {% include trip/visit-group-chapter.html type="city" name="Rabat" id="rabat" eyebrow="Agrupamento 04 · Cidade-base" %}
 
+
+#### Perfil e logística
+
+**Perfil:** três noites como base própria para dividir o centro histórico, a Kasbah dos Oudaias e Chellah em dias distintos, sem concentrar visitas e deslocamento ferroviário no mesmo dia.
+
+**Chegada e circulação:** a ligação prevista desde Fez é ferroviária (ONCF), com horários a confirmar. A escolha entre Rabat Ville e Rabat Agdal deve acompanhar a estação indicada no bilhete e o endereço efetivo da hospedagem. O tramway Rabat–Salé complementa caminhadas e táxis; a continuação para Casablanca também está prevista por trem.
+
+
 #### Atrações e experiências
 
 - Kasbah dos Oudaias, Torre Hassan, Mausoléu de Mohammed V e Chellah têm fichas individuais.
@@ -1593,6 +1601,14 @@ Dedicar um dia próprio durante as três noites em Rabat. Combinar com outros mo
 
 {% include trip/visit-group-chapter.html type="city" name="Casablanca" id="casablanca" eyebrow="Agrupamento 05 · Cidade-base" %}
 
+
+#### Perfil e logística
+
+**Perfil:** duas noites como base final, com tempo para a Mesquita Hassan II e o passeio Art Déco/centro histórico, além de margem antes do voo internacional de retorno por Casablanca (CMN).
+
+**Chegada e circulação:** a chegada prevista é de trem desde Rabat. Tramway e busway atendem parte dos deslocamentos urbanos; petit taxi pode ser mais conveniente para a Mesquita Hassan II, a Corniche e trajetos com bagagem. O percurso Casa Voyageurs–aeroporto CMN deve ser planejado separadamente, com horários e margem de embarque reconfirmados.
+
+
 #### Atrações e experiências
 
 - Mesquita Hassan II e passeio Art Déco/centro têm fichas individuais; Habous e Corniche são extensões conforme o tempo disponível.
@@ -1748,6 +1764,28 @@ Usar como bloco urbano no Dia 16, após a chegada desde Rabat. O Dia 17 fica res
 </section>
 
 </div>
+
+## Comparativo sazonal — período principal x alternativo
+
+**Período principal:** outono de 2027, preferencialmente outubro. **Alternativa:** abril–maio de 2027. Não há vantagem de preço comprovada.
+
+**Comparação qualitativa de 11/12/2026:** duas pessoas, hospedagem confortável e circuito de 5 dias/4 noites. Custos e disponibilidade ainda dependem de cotação.
+
+<div class="table-scroll" tabindex="0" markdown="1">
+
+| Critério | Outono/2027 · principal | Primavera/2027 · alternativa |
+|---|---|---|
+| Janela de referência | Setembro–outubro, com preferência por outubro | 08–25/04/2027 |
+| Cidades imperiais | Dias amenos a quentes e noites mais frescas; boa janela para medinas e visitas urbanas | Condições também favoráveis, com maior possibilidade de chuva variável |
+| Atlas e Saara | Outubro tende a oferecer calor diurno mais controlado e noites frias | Março–abril também é adequado; atenção a vento, areia e noites frias |
+| Lotação e custos | Demanda internacional; feriados e eventos podem elevar preços | Feriados e férias europeias podem pressionar voos e riads |
+| Orçamento do casal | **A recalcular** · orçamento suspenso até cotação do circuito de 5 dias/4 noites | **A recalcular** · não há cenário validado para 5 dias |
+| Principal incerteza | Tarifa multi-city REC–RAK / CMN–REC e excursão compartilhada | Os mesmos fatores; não há evidência de economia sazonal |
+
+</div>
+
+**Decisão sazonal:** manter o outono de 2027 como período principal; primavera de 2027 é alternativa válida, sem economia comprovada. Fontes, data de consulta e ressalvas permanecem registradas na seção de referências.
+
 
 ### Experiência cultural transversal — chá marroquino
 
