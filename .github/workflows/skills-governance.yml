@@ -40,33 +40,33 @@ jobs:
                 errors.push("O corpo da PR está curto demais para registrar as evidências obrigatórias.");
               }
 
-              const sourceEntries = [...body.matchAll(/^- (?:docs\/[^\\s]+\\.md)[\\s\\S]*?(?=^- |^## |$)/gm)];
+              const sourceEntries = [...body.matchAll(/^- (?:docs\/[^\s]+\.md)[\s\S]*?(?=^- |^## |$)/gm)];
               if (sourceEntries.length === 0) {
                 errors.push("Informe as Skills/contratos consultados com caminhos em docs/.");
               }
 
               for (const [index, match] of sourceEntries.entries()) {
                 const entry = match[0];
-                if (!/Vers[aã]o\\s*:\\s*\\S+/i.test(entry)) {
+                if (!/Vers[aã]o\s*:\s*\S+/i.test(entry)) {
                   errors.push(`Fonte ${index + 1}: versão declarada ausente.`);
                 }
-                if (!/Commit SHA da main:\\s*[0-9a-f]{40,64}\\b/i.test(entry)) {
+                if (!/Commit SHA da main:\s*[0-9a-f]{40,64}\b/i.test(entry)) {
                   errors.push(`Fonte ${index + 1}: SHA completo da main ausente ou inválido.`);
                 }
-                if (!/Regra\\/seção aplicada:\\s*\\S+/i.test(entry)) {
+                if (!/Regra\/seção aplicada:\s*\S+/i.test(entry)) {
                   errors.push(`Fonte ${index + 1}: regra/seção aplicada ausente.`);
                 }
               }
 
               const requiredEvidence = [
-                [/Objetivo:\\s*\\S+/i, "Objetivo"],
-                [/Arquivos\\/domínios afetados:\\s*\\S+/i, "Arquivos/domínios afetados"],
-                [/Matriz de autoridade aplicada:\\s*\\S+/i, "Matriz de autoridade"],
-                [/Conflitos identificados e resolução:\\s*\\S+/i, "Conflitos e resolução"],
-                [/Critério observável — fonte e seção:\\s*\\S+/i, "Critérios observáveis"],
-                [/Testes adicionados\\/alterados:\\s*\\S+/i, "Testes adicionados/alterados"],
-                [/Testes existentes revisados:\\s*\\S+/i, "Testes existentes revisados"],
-                [/Comandos executados e resultados:\\s*\\S+/i, "Comandos e resultados"],
+                [/Objetivo:\s*\S+/i, "Objetivo"],
+                [/Arquivos\/domínios afetados:\s*\S+/i, "Arquivos/domínios afetados"],
+                [/Matriz de autoridade aplicada:\s*\S+/i, "Matriz de autoridade"],
+                [/Conflitos identificados e resolução:\s*\S+/i, "Conflitos e resolução"],
+                [/Critério observável — fonte e seção:\s*\S+/i, "Critérios observáveis"],
+                [/Testes adicionados\/alterados:\s*\S+/i, "Testes adicionados/alterados"],
+                [/Testes existentes revisados:\s*\S+/i, "Testes existentes revisados"],
+                [/Comandos executados e resultados:\s*\S+/i, "Comandos e resultados"],
               ];
 
               for (const [pattern, label] of requiredEvidence) {
@@ -102,20 +102,20 @@ jobs:
               "Comandos executados e resultados: unittest executado.",
               "Validação visual: não aplicável.",
               "Evidências: diff e testes.",
-            ].join("\\n");
+            ].join("\n");
 
             if (validate(validFixture).length !== 0) {
               core.setFailed("Autoteste do gate falhou: " + validate(validFixture).join(" | "));
               return;
             }
-            if (validate("## Escopo e impacto\\nMudança pequena.").length === 0) {
+            if (validate("## Escopo e impacto\nMudança pequena.").length === 0) {
               core.setFailed("Autoteste do gate falhou: corpo incompleto foi aceito.");
               return;
             }
 
             const errors = validate(context.payload.pull_request.body || "");
             if (errors.length) {
-              core.setFailed("Falha no gate de governança das Skills:\\n- " + errors.join("\\n- "));
+              core.setFailed("Falha no gate de governança das Skills:\n- " + errors.join("\n- "));
             } else {
               core.info("Gate de governança das Skills: evidências mínimas presentes.");
             }
