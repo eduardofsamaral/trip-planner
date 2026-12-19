@@ -1912,6 +1912,26 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 ### Transportes
 A logística ideal combina **transfer/operador com motorista no circuito Marrakech–Saara–Fez e trem ONCF entre Fez, Rabat e Casablanca**. Não vale alugar carro apenas para o circuito se a preferência for não dirigir em estradas montanhosas e longas; o operador deve fazer a travessia em sentido único e terminar em Fez.
 
+<div class="transport-summary" role="group" aria-label="Resumo dos deslocamentos principais">
+  <p class="transport-summary__eyebrow">Percurso principal · Recife e Marrocos</p>
+  <div class="transport-summary__route">
+    <div class="transport-summary__stop"><strong>Recife</strong><span>REC</span></div>
+    <span class="transport-summary__connector" aria-hidden="true">✈</span>
+    <div class="transport-summary__stop"><strong>Marrakech</strong><span>RAK</span></div>
+  </div>
+  <div class="transport-summary__legs">
+    <div><span class="transport-summary__mode" aria-hidden="true">🚙</span><strong>Marrakech → Fez · via Atlas e Saara</strong><span class="transport-summary__status transport-summary__status--review">Em avaliação</span></div>
+    <div><span class="transport-summary__mode" aria-hidden="true">🚆</span><strong>Fez → Rabat</strong><span class="transport-summary__status">Modal-base</span></div>
+    <div><span class="transport-summary__mode" aria-hidden="true">🚆</span><strong>Rabat → Casablanca</strong><span class="transport-summary__status">Modal-base</span></div>
+  </div>
+  <div class="transport-summary__route transport-summary__route--return">
+    <div class="transport-summary__stop"><strong>Casablanca</strong><span>CMN</span></div>
+    <span class="transport-summary__connector" aria-hidden="true">✈</span>
+    <div class="transport-summary__stop"><strong>Recife</strong><span>REC</span></div>
+  </div>
+  <p class="transport-summary__note">Essaouira e Chefchaouen permanecem extensões opcionais e não integram a sequência principal de cidades-base. O acesso ao aeroporto CMN é detalhado no transporte local de Casablanca.</p>
+</div>
+
 #### Deslocamentos entre cidades-base
 
 A apresentação segue o modelo de cartões de transporte usado no Egito: cada ligação entre bases reúne modal principal, alternativas plausíveis, duração de referência e pontos de atenção. O transporte urbano permanece nas fichas de cada cidade-base; as excursões de um dia, como Meknes/Volubilis, permanecem no painel da cidade de origem.
