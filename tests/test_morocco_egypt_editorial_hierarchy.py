@@ -116,6 +116,37 @@ def test_morocco_transport_section_uses_egypt_style_intercity_cards():
     assert "Fez → Meknes" not in transport.split("#### Voos internacionais", 1)[0]
 
 
+def test_morocco_transport_follows_canonical_visual_order():
+    content = Path("trips/marrocos.md").read_text(encoding="utf-8")
+    transport = content.split("### Transportes", 1)[1].split(
+        "## Comparativo sazonal", 1
+    )[0]
+
+    summary = "{% include trip/transport-summary.html summary=page.transport_summary %}"
+    flights = "#### Voos internacionais"
+    intercity = "#### Deslocamentos entre cidades-base"
+    excursions = "#### Excursões e deslocamentos especiais"
+
+    # A introdução curta pode anteceder o resumo; nenhum grupo H4 pode
+    # aparecer antes do TransportSummary.
+    assert summary in transport
+    summary_position = transport.index(summary)
+    assert not re.search(r"(?m)^#### ", transport[:summary_position]), (
+        "TransportSummary deve ser o primeiro bloco estrutural da seção"
+    )
+
+    # A ordem dos grupos é canônica. Excursões transversais são opcionais.
+    assert flights in transport
+    assert intercity in transport
+    assert summary_position < transport.index(flights) < transport.index(intercity)
+    if excursions in transport:
+        assert transport.index(intercity) < transport.index(excursions)
+
+    # O resumo não deve ganhar heading próprio nem ser duplicado.
+    assert transport.count(summary) == 1
+    assert not re.search(r"(?m)^#### .*Percurso principal", transport)
+
+
 def test_transport_summary_uses_shared_include_and_trip_data():
     include = Path("_includes/trip/transport-summary.html").read_text(encoding="utf-8")
     assert '<div class="transport-summary"' in include
