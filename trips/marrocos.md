@@ -1993,6 +1993,15 @@ A logística ideal combina **transfer/operador com motorista no circuito Marrake
 
 {% include trip/transport-summary.html summary=page.transport_summary %}
 
+#### Voos internacionais
+
+{% include trip/international-flights.html data=page.international_flights %}
+
+**Como interpretar os tempos:** são somas aproximadas dos segmentos aéreos publicadas por agregadores; não incluem espera da conexão, antecedência no aeroporto, imigração ou eventual troca de terminal. O tempo total porta a porta só poderá ser comparado com datas e voos concretos.
+**Tarifa:** não há preço multi-city comparável sem datas de ida e volta. A provisão existente de **R$ 13.000–17.000 para duas pessoas** permanece apenas como estimativa orçamentária e não deve ser confundida com cotação. Não usar preços de ida e volta de REC–RAK ou REC–CMN como se fossem o bilhete aberto REC–RAK / CMN–REC.
+**Regras de conexão para passaporte brasileiro:** excluir rotas que exijam visto de trânsito/entrada na configuração específica. Lisboa e Madri ficam no espaço Schengen; brasileiros não precisam de visto para estadias curtas, mas devem cumprir as regras de entrada e trânsito aplicáveis na data. Conferir requisitos oficiais antes de emitir. Priorizar bilhete único, conexão protegida, bagagem despachada até o destino e no máximo uma escala.
+**Fontes de malha consultadas em 18/12/2026:** [REC–RAK · FlightConnections](https://www.flightconnections.com/flights-from-rec-to-rak); [CMN–REC · FlightConnections](https://www.flightconnections.com/flights-from-cmn-to-rec); [REC–RAK · KAYAK](https://www.kayak.com.br/voos/Recife-Guararapes-Intl-REC/Marrakech-Menara-RAK). Reconfirmar frequência, companhia operadora, horários e preço quando as datas de outubro/2027 forem definidas.
+
 #### Deslocamentos entre cidades-base
 
 O transporte urbano permanece nas fichas de cada cidade-base; as excursões de um dia, como Meknes/Volubilis, permanecem no painel da cidade de origem.
@@ -2058,15 +2067,6 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
   </div>
   <p class="transport-card__note"><strong>Recomendação de planejamento:</strong> manter o trem como referência e comparar o tempo porta a porta com o ônibus apenas quando os horários e terminais estiverem definidos.</p>
 </div>
-
-#### Voos internacionais
-
-{% include trip/international-flights.html data=page.international_flights %}
-
-**Como interpretar os tempos:** são somas aproximadas dos segmentos aéreos publicadas por agregadores; não incluem espera da conexão, antecedência no aeroporto, imigração ou eventual troca de terminal. O tempo total porta a porta só poderá ser comparado com datas e voos concretos.
-**Tarifa:** não há preço multi-city comparável sem datas de ida e volta. A provisão existente de **R$ 13.000–17.000 para duas pessoas** permanece apenas como estimativa orçamentária e não deve ser confundida com cotação. Não usar preços de ida e volta de REC–RAK ou REC–CMN como se fossem o bilhete aberto REC–RAK / CMN–REC.
-**Regras de conexão para passaporte brasileiro:** excluir rotas que exijam visto de trânsito/entrada na configuração específica. Lisboa e Madri ficam no espaço Schengen; brasileiros não precisam de visto para estadias curtas, mas devem cumprir as regras de entrada e trânsito aplicáveis na data. Conferir requisitos oficiais antes de emitir. Priorizar bilhete único, conexão protegida, bagagem despachada até o destino e no máximo uma escala.
-**Fontes de malha consultadas em 18/12/2026:** [REC–RAK · FlightConnections](https://www.flightconnections.com/flights-from-rec-to-rak); [CMN–REC · FlightConnections](https://www.flightconnections.com/flights-from-cmn-to-rec); [REC–RAK · KAYAK](https://www.kayak.com.br/voos/Recife-Guararapes-Intl-REC/Marrakech-Menara-RAK). Reconfirmar frequência, companhia operadora, horários e preço quando as datas de outubro/2027 forem definidas.
 
 #### Contratação e reconfirmação
 1. Fechar primeiro o multi-city REC–RAK / CMN–REC e confirmar a margem em Casablanca antes do voo internacional.
