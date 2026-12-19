@@ -902,6 +902,15 @@ img { border-radius: 12px; }
   border-radius: 50%; background: var(--ds-semantic-color-surface-card); color: var(--ds-semantic-color-accent);
   font-size: .76rem; font-weight: 800; font-variant-numeric: tabular-nums;
 }
+.trip-timeline__item--circuit .trip-timeline__marker {
+  border-color: var(--ds-semantic-color-circuit);
+  color: var(--ds-semantic-color-circuit);
+  background: var(--ds-semantic-color-surface-soft);
+}
+.trip-timeline__item--circuit .trip-timeline__card {
+  border-color: var(--ds-semantic-color-circuit);
+  background: var(--ds-semantic-color-surface-soft);
+}
 .trip-timeline__card {
   min-width: 0; padding: 1rem 1.1rem; border: 1px solid var(--ds-semantic-color-border-subtle);
   border-radius: 14px; background: var(--ds-semantic-color-surface-card);
