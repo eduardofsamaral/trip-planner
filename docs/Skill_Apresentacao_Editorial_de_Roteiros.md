@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.67
+**Versão:** 5.69
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -647,7 +647,7 @@ A tabela de inventário complementa os cards: conserva candidatos de triagem, fo
 | Layout trip | `_layouts/trip.html` concentra abertura, indicadores, mapa geral, cidades-base, conectores e conteúdo | Manter como composição da página; avaliar extração somente quando um bloco tiver contrato próprio e uso independente |
 | Card de atração | `_includes/trip/experience-card.html` | Preservar como família especializada; revisar nível semântico do título e slots HTML na etapa de atrações |
 | Card gastronômico | `_includes/trip/food-card.html` | Preservar como família especializada; revisar escaping, links e conteúdo rico na etapa de gastronomia |
-| Linha do tempo | `_includes/trip/daily-timeline.html` | Manter como componente de coleção; não duplicar calendário em outra marcação |
+| Linha do tempo diária | `_includes/trip/daily-timeline.html` | Manter como componente de coleção para o calendário integral; não duplicar sua marcação |\n| Timeline de circuito | `_includes/trip/circuit-timeline.html` | Usar componente próprio para etapas de travessia itinerante; não criar variante de `DailyTimeline` quando a composição e os dados forem distintos |
 | Mapa | `_includes/trip/map.html` | Manter como componente espacial; avaliar posição e redundância no ciclo de mapas |
 | Regiões e bairros | `_includes/trip/region-card.html` | Usar para recomendação territorial e alternativas, com acesso, conveniência e compromissos; não confundir região com propriedade |
 | Hospedagem | `_includes/trip/stay-card.html` | Manter família especializada com prioridade editorial separada do estado de validação; não equivale a seleção ou reserva |
@@ -1390,3 +1390,10 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - Classificar falhas como defeito do roteiro, defeito de implementação, teste obsoleto ou ambiguidade/contradição do contrato antes de agir.
 - Corrigir testes obsoletos em vez de alterar conteúdo editorial para satisfazer expectativas antigas. Resolver ambiguidades no contrato antes de criar novas exigências automatizadas.
 - Compatibilidade com estruturas antigas só é exigida quando houver requisito explícito de suporte legado.
+
+### 5.69 — 19/12/2026: componente próprio para circuitos itinerantes
+
+- Define `CircuitTimeline` como componente independente de `DailyTimeline`, com dados estruturados por etapa, duração/experiência, descrição operacional e pernoite.
+- Não criar variantes visuais de `DailyTimeline` para circuitos quando isso exigir condicionais ou contratos adicionais; a timeline diária permanece responsável pelo calendário integral.
+- Etapas do circuito usam sequência ordenada no DOM e apresentação própria, sem destaques arbitrários entre dias e sem depender apenas de cor.
+- Dados editoriais e logísticos da travessia permanecem no front matter do roteiro; o include apenas os apresenta.
