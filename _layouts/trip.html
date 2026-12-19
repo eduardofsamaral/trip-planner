@@ -56,6 +56,34 @@ layout: default
         </div>
       </div>
       {% include trip/map.html %}
+      {% if page.route_stages %}
+        <div class="trip-bases trip-bases--route" aria-label="Sequência geográfica das cidades-base e circuitos">
+          {% for stage in page.route_stages %}
+            <article class="trip-base{% if stage.type == 'circuit' %} trip-base--circuit{% endif %}">
+              <div class="trip-base__topline">
+                {% if stage.type == 'circuit' %}
+                  <span class="trip-base__nights">{{ stage.duration | escape }}</span>
+                  <span class="trip-base__icon" role="img" aria-label="Circuito itinerante">🧭</span>
+                {% else %}
+                  <span class="trip-base__nights">{{ stage.nights }} {% if stage.nights == 1 %}noite{% else %}noites{% endif %}</span>
+                  {% if stage.icon %}<span class="trip-base__icon" role="img" aria-label="{{ stage.icon_label | default: 'Perfil da cidade-base' | escape }}">{{ stage.icon | escape }}</span>{% endif %}
+                {% endif %}
+              </div>
+              <h3>{{ stage.name | escape }}</h3>
+              <p>{{ stage.role | default: stage.route | escape }}</p>
+              {% if stage.type == 'circuit' and stage.route %}<span class="trip-base__route">{{ stage.route | escape }}</span>{% endif %}
+            </article>
+            {% if stage.transfer_after %}
+              <div class="trip-transfer" aria-label="Deslocamento de {{ stage.transfer_after.from | escape }} para {{ stage.transfer_after.to | escape }}">
+                {% if stage.transfer_after.icon %}<span class="trip-transfer__icon" aria-hidden="true">{{ stage.transfer_after.icon | escape }}</span>{% endif %}
+                <span class="trip-transfer__label">{{ stage.transfer_after.label | escape }}</span>
+                <span class="trip-transfer__route">{{ stage.transfer_after.from | escape }} → {{ stage.transfer_after.to | escape }}</span>
+                {% if stage.transfer_after.status %}<span class="trip-transfer__status">{{ stage.transfer_after.status | escape }}</span>{% endif %}
+              </div>
+            {% endif %}
+          {% endfor %}
+        </div>
+      {% elsif page.bases %}
       {% if page.bases %}
         <div class="trip-bases" aria-label="Sequência das cidades-base e meios de transporte">
           {% for base in page.bases %}
@@ -89,6 +117,11 @@ layout: default
           {% endfor %}
         </div>
       {% endif %}
+      {% endif %}
+      {% if page.day_trip_summaries %}
+        {% include trip/day-trip-overview.html items=page.day_trip_summaries %}
+      {% endif %}
+      {% if page.map.note %}
       {% if page.map.note %}<p class="trip-route__note">{{ page.map.note | escape }}</p>{% endif %}
     </section>
   {% endif %}
