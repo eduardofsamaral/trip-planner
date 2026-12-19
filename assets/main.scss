@@ -1618,6 +1618,7 @@ img { border-radius: 12px; }
 .visa-card__state { padding: .25rem .6rem; border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-neutral); border-radius: var(--ds-semantic-radius-pill); color: var(--ds-semantic-color-text-neutral); background: var(--ds-semantic-color-surface-neutral); font-size: .7rem; font-weight: 750; }
 .visa-card__state--success { border-color: var(--ds-semantic-color-border-neutral); color: var(--ds-semantic-color-text-success); background: var(--ds-semantic-color-surface-success); }
 .visa-card__state--progress { border-color: var(--ds-semantic-color-border-progress); color: var(--ds-semantic-color-text-progress); background: var(--ds-semantic-color-surface-progress); }
+.visa-card__state--warning { border-color: var(--ds-semantic-color-border-warning); color: var(--ds-semantic-color-text-warning-strong); background: var(--ds-semantic-color-surface-warning); }
 .visa-card__requirement { margin: .8rem 0; color: var(--ds-semantic-color-text-primary); font-weight: var(--ds-semantic-font-weight-bold); }
 .visa-card__facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; margin: .8rem 0; }
 .visa-card__fact { min-width: 0; }
