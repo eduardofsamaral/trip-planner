@@ -100,7 +100,7 @@ A Pull Request deve demonstrar, no próprio corpo:
 - testes novos, atualizados ou considerados não aplicáveis com justificativa;
 - validações executadas, resultados, evidências e limitações.
 
-O workflow valida a estrutura mínima desse registro e impede aprovação automatizada quando campos obrigatórios estão ausentes ou contêm apenas placeholders. Essa verificação é uma barreira documental, não prova semântica de que a Skill foi corretamente interpretada. A revisão deve confrontar o registro com o diff e com as fontes citadas.
+O workflow valida a estrutura mínima desse registro e falha quando campos obrigatórios estão ausentes ou contêm apenas placeholders. Para bloquear a mesclagem, o check `Required Skills evidence` deve ser exigido nas regras de proteção da `main`; sem essa configuração, a falha não impede tecnicamente o merge. O workflow passa a executar em PRs futuras depois de integrado à branch-base. Essa verificação é uma barreira documental, não prova semântica de que a Skill foi corretamente interpretada. A revisão deve confrontar o registro com o diff e com as fontes citadas.
 
 ## 3. Estrutura editorial de referência
 
