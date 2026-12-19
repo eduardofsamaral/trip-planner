@@ -306,7 +306,7 @@ Evitar listas longas em que todos os dados recebem o mesmo peso. Indicadores nã
 - Mostrar as cidades-base efetivas e a sequência geográfica da rota.
 - Diferenciar bases principais, retornos operacionais e extensões opcionais.
 - Não representar bate-voltas ou excursões como cidades-base.
-- Associar o mapa a uma apresentação textual das bases, incluindo noites e função de cada uma quando esses dados estiverem definidos.
+- Associar o mapa à sequência geográfica das etapas, com noites e função exibidas nas cartas da rota. O resumo de bate-voltas aparece depois dessa sequência quando houver conteúdo relevante; não repetir a distribuição de noites em uma seção independente.
 - Se o mapa interativo não carregar, manter uma alternativa textual legível com a sequência e as cidades.
 - Não desenhar uma rota como confirmada quando o transporte ou o trecho ainda estiver em avaliação.
 
