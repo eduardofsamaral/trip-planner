@@ -87,3 +87,19 @@ def test_morocco_transport_section_uses_egypt_style_intercity_cards():
     assert "Rabat → Casablanca" in transport
     assert "Casa Voyageurs–CMN" in content
     assert "Fez → Meknes" not in transport.split("#### Voos internacionais", 1)[0]
+
+
+def test_morocco_transport_section_has_route_summary_like_egypt():
+    content = Path("trips/marrocos.md").read_text(encoding="utf-8")
+    transport = content.split("### Transportes", 1)[1].split(
+        "## Comparativo sazonal", 1
+    )[0]
+    assert '<div class="transport-summary"' in transport
+    assert "Percurso principal · Recife e Marrocos" in transport
+    assert "<strong>Recife</strong><span>REC</span>" in transport
+    assert "<strong>Marrakech</strong><span>RAK</span>" in transport
+    assert "Marrakech → Fez · via Atlas e Saara" in transport
+    assert "Fez → Rabat" in transport
+    assert "Rabat → Casablanca" in transport
+    assert "<strong>Casablanca</strong><span>CMN</span>" in transport
+    assert "Essaouira e Chefchaouen permanecem extensões opcionais" in transport
