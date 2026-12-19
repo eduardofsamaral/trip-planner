@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 1.5  
+**Versão:** 1.6  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -87,6 +87,20 @@ Esses padrões são critérios de decisão, não uma ordem para transformar todo
 - Verificar a página renderizada em desktop e mobile; uma estrutura visualmente variada no Markdown não garante uma publicação legível.
 
 **Entregável de pré-migração:** inventário semântico + mapa conteúdo → apresentação + lista de ambiguidades que exigem decisão. A migração só começa depois da revisão desse plano. Se a migração for feita em PR, anexar o mapa ao corpo da PR ou mantê-lo em artefato interno versionado; nunca publicá-lo como conteúdo turístico.
+
+### 2.2 Execução obrigatória e evidência por Pull Request
+
+A consulta e aplicação das Skills responsáveis é uma etapa de entrada obrigatória para qualquer mudança que afete roteiros, componentes, estilos, dados, testes ou documentação metodológica. Aplicar o [Protocolo Obrigatório de Execução das Skills](./Protocolo_Obrigatorio_de_Execucao_das_Skills.md).
+
+A Pull Request deve demonstrar, no próprio corpo:
+- escopo e arquivos/domínios afetados;
+- Skills e contratos consultados, com caminho, versão e referência do commit da `main`;
+- conflitos identificados e resolução conforme a matriz de autoridade, ou declaração fundamentada de ausência de conflito;
+- critérios de aceitação derivados das fontes vigentes;
+- testes novos, atualizados ou considerados não aplicáveis com justificativa;
+- validações executadas, resultados, evidências e limitações.
+
+O workflow valida a estrutura mínima desse registro e impede aprovação automatizada quando campos obrigatórios estão ausentes ou contêm apenas placeholders. Essa verificação é uma barreira documental, não prova semântica de que a Skill foi corretamente interpretada. A revisão deve confrontar o registro com o diff e com as fontes citadas.
 
 ## 3. Estrutura editorial de referência
 
@@ -278,7 +292,7 @@ O fluxo aprovado para esta rodada é:
 4. Após aprovação do piloto, migrar os roteiros complexos (China, Japão e Coreia) e depois os demais em ondas por maturidade.
 5. Manter roteiros apenas desejados ou em avaliação em formato proporcional ao estágio; não fabricar conteúdo para fazê-los parecer completos.
 
-**Registro de versão:** 1.5 — acrescenta resumo global e panorâmico de bate-voltas após a sequência geográfica, sem substituir as fichas detalhadas nas cidades-base; permite cartão próprio de circuito na rota e remove duplicação da distribuição de noites.
+**Registro de versão:** 1.6 — formaliza a execução obrigatória das Skills e a evidência mínima exigida em Pull Requests, com gate automatizado de governança.
 
 
 ## Governança dos testes e precedência do contrato editorial
@@ -293,4 +307,4 @@ O contrato editorial vigente e as Skills responsáveis por cada domínio são a 
 - Quando o teste estiver obsoleto, corrigir o teste e registrar a razão. Não alterar conteúdo editorial apenas para satisfazer uma expectativa antiga.
 - Quando houver ambiguidade no contrato, resolver a autoridade e atualizar a documentação antes de impor uma nova expectativa automatizada.
 
-A aprovação da migração exige que testes e roteiro estejam alinhados ao mesmo contrato vigente. Compatibilidade com estruturas antigas só deve ser mantida quando houver requisito explícito de suporte legado.
+A aprovação da migração exige que testes e roteiro estejam alinhados ao mesmo contrato vigente. Compatibilidade com estruturas antigas só deve ser mantida quando houver requisito explícito de suporte legado. Toda PR de alteração deve cumprir o Protocolo Obrigatório de Execução das Skills e apresentar as evidências exigidas; o gate automatizado de governança é adicional aos testes técnicos e não os substitui.
