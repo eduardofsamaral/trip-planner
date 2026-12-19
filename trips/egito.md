@@ -2077,9 +2077,7 @@ Os mapas representam os grupos efetivamente considerados. São referências visu
 
 ### 14. Transportes
 
-**Escopo transversal:** esta seção reúne voos internacionais, deslocamentos entre cidades-base, conexões e excursões/deslocamentos especiais. A mobilidade urbana de Cairo/Gizé, Aswan e Luxor está descrita dentro de cada cidade-base e não é repetida aqui.
-
-Esta seção reúne os voos internacionais, os deslocamentos entre cidades-base, as conexões e as excursões especiais. A mobilidade urbana está detalhada dentro de cada cidade-base. Os tempos e as modalidades abaixo são referências de planejamento, não horários ou serviços confirmados. Custos específicos por trecho ainda precisam ser cotados para as datas escolhidas.
+Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conexões e excursões especiais. A mobilidade urbana de Cairo/Gizé, Aswan e Luxor está detalhada nas respectivas cidades-base. Os tempos e as modalidades abaixo são referências de planejamento, não horários ou serviços confirmados; os custos por trecho ainda precisam ser cotados para as datas escolhidas.
 
 <div class="transport-summary" role="group" aria-label="Resumo dos deslocamentos principais">
   <p class="transport-summary__eyebrow">Percurso principal · Recife e Alto Egito</p>
