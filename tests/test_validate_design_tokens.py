@@ -30,6 +30,20 @@ class DesignTokenEnforcementTests(unittest.TestCase):
             ("border", "1px solid #ddd"),
         ])
 
+
+    def test_zero_spacing_resets_are_allowed_but_positive_spacing_still_requires_tokens(self):
+        findings = self.scan("""
+.card {
+  margin: 0;
+  padding: 0 0 0 0;
+  gap: 0px;
+  margin-bottom: 0 1rem;
+}
+""")
+        self.assertEqual([(f.property, f.value) for f in findings], [
+            ("margin-bottom", "0 1rem"),
+        ])
+
     def test_token_in_another_property_does_not_mask_violation(self):
         findings = self.scan("""
 .card {
