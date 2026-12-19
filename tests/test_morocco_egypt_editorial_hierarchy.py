@@ -139,3 +139,30 @@ def test_transport_summary_uses_shared_include_and_trip_data():
         assert f'name: "{arrival}"' in content
         assert f'name: "{return_origin}"' in content
         assert route_leg in content
+
+
+def test_egypt_and_morocco_share_contracting_heading_and_egypt_has_no_redundant_excursion_section():
+    egypt = Path("trips/egito.md").read_text(encoding="utf-8")
+    morocco = Path("trips/marrocos.md").read_text(encoding="utf-8")
+    for content in (egypt, morocco):
+        assert "#### Contratação e reconfirmação" in content
+        assert "#### Como reservar e o que confirmar" not in content
+        assert "#### Prioridades para contratação e reconfirmação" not in content
+    assert "#### 3. Excursões desde as cidades-base" not in egypt
+    assert "As demais comparações transversais permanecem nesta seção." not in egypt
+    for attraction in ("Abu Simbel", "Saqqara", "Dendera"):
+        assert attraction in egypt
+
+
+def test_egypt_flight_options_show_routes_stops_and_research_limits():
+    egypt = Path("trips/egito.md").read_text(encoding="utf-8")
+    for route in ('["REC", "MAD", "CAI"]', '["CAI", "MAD", "REC"]',
+                  '["REC", "LIS", "BCN", "CAI"]', '["CAI", "BCN", "LIS", "REC"]'):
+        assert route in egypt
+    for duration in ("18h20", "22h30", "40h10"):
+        assert duration in egypt
+    assert "23/02/2027" in egypt
+    assert "09/03/2027" in egypt
+    assert "não são horários ou tarifas confirmados" in egypt
+    assert "bilhete único" in egypt.lower()
+    assert "self-transfer" in egypt.lower()
