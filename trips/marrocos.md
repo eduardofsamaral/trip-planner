@@ -1782,7 +1782,7 @@ Usar como bloco urbano no Dia 16, após a chegada desde Rabat. O Dia 17 fica res
       <p>Útil para a Mesquita Hassan II, Corniche, deslocamentos com bagagem e pontos afastados da rede. Confirmar taxímetro/preço e o local de retorno; prever trânsito nos horários de maior movimento.</p>
     </article>
   </div>
-  <p class="transport-card__note"><strong>Comparação prática:</strong> tramway/busway custa 8 MAD por viagem avulsa (ou 6 MAD com cartão recarregável, mais 15 MAD pelo cartão); há integração entre as quatro linhas de tram e duas de busway. É a alternativa econômica, com frequência variável por linha; o busway publica intervalo de 5min30 em pico. Caminhada atende setores próximos; petit taxi é mais confortável para Corniche, mesquita e malas, mas depende do trânsito e de preço confirmado. Malas volumosas devem ser avaliadas com o operador antes do embarque. O trem Casa Voyageurs–CMN é tratado separadamente.</p>
+  <p class="transport-card__note"><strong>Comparação prática:</strong> tramway/busway custa 8 MAD por viagem avulsa (ou 6 MAD com cartão recarregável, mais 15 MAD pelo cartão); há integração entre as quatro linhas de tram e duas de busway. É a alternativa econômica, com frequência variável por linha; o busway publica intervalo de 5min30 em pico. Caminhada atende setores próximos; petit taxi é mais confortável para Corniche, mesquita e malas, mas depende do trânsito e de preço confirmado. Malas volumosas devem ser avaliadas com o operador antes do embarque. Para o aeroporto CMN, o trem ONCF parte de Casa Voyageurs: cerca de 30 min de viagem, com serviço de referência entre 06h50 e 22h50 e tarifa consultada de 60 MAD/80 MAD (2ª/1ª classe). Somar acesso à estação, espera e margem para procedimentos; táxi/transfer é porta a porta, mas sujeito a trânsito. Reconfirmar horários e tarifas antes da viagem.</p>
   <p class="transport-card__sources"><strong>Fontes oficiais:</strong> <a href="https://www.casatramway.ma/" target="_blank" rel="noopener noreferrer">Casatramway &amp; Casabusway</a>; <a href="https://www.ratpdev.com/fr/casablanca/" target="_blank" rel="noopener noreferrer">RATP Dev Casablanca — rede</a>. Consultadas em 18/12/2026; reconfirmar mapa, horários e bilhetagem antes da viagem.</p>
 </div>
 
@@ -1909,12 +1909,10 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 - [Fez → Chefchaouen (opcional)](https://www.google.com/maps/dir/?api=1&origin=Fes%2C%20Morocco&destination=Chefchaouen%2C%20Morocco&travelmode=driving)
 - [Marrakech → Essaouira (opcional)](https://www.google.com/maps/dir/?api=1&origin=Marrakech%2C%20Morocco&destination=Essaouira%2C%20Morocco&travelmode=driving)
 
-### Transportes internacionais e internos
-
-### Conexões internacionais e transporte intermunicipal
+### Transportes
 A logística ideal combina **transfer/operador com motorista no circuito Marrakech–Saara–Fez e trem ONCF entre Fez, Rabat e Casablanca**. Não vale alugar carro apenas para o circuito se a preferência for não dirigir em estradas montanhosas e longas; o operador deve fazer a travessia em sentido único e terminar em Fez.
 
-### Deslocamentos entre cidades-base
+#### Deslocamentos entre cidades-base
 
 A apresentação segue o modelo de cartões de transporte usado no Egito: cada ligação entre bases reúne modal principal, alternativas plausíveis, duração de referência e pontos de atenção. O transporte urbano permanece nas fichas de cada cidade-base; as excursões de um dia, como Meknes/Volubilis, permanecem no painel da cidade de origem.
 
