@@ -254,6 +254,17 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Responsividade/acessibilidade:** ordem cronológica no DOM; não depender apenas da linha ou dos marcadores visuais.
 - **Relações:** complementa `CityChapter`, `TripBase` e `TripTransfer`.
 
+#### CircuitTimeline — etapas de circuito itinerante
+- **Natureza:** componente visual especializado de sequência logística.
+- **Estado e referência:** implementado em `_includes/trip/circuit-timeline.html`.
+- **Finalidade/contexto:** apresentar travessias itinerantes de vários dias, com etapas consecutivas, deslocamentos relevantes e pernoites intermediários.
+- **Estrutura e hierarquia:** lista ordenada de etapas; identificação do dia; percurso; duração/indicador de experiência; descrição operacional; pernoite desejado.
+- **Dados/variações:** coleção ordenada `circuit_stages`, com dia, título, métrica, observação da métrica, descrição e pernoite. Não inferir confirmação de operador ou hospedagem.
+- **Tokens:** tipografia, texto, superfície, borda, espaçamento, raio e hierarquia de métricas do Design System.
+- **Estados/interação:** sequência informativa; não implica contratação, disponibilidade ou confirmação de hospedagem.
+- **Responsividade/acessibilidade:** lista ordenada no DOM, duas colunas em telas amplas e uma coluna em telas estreitas; não usar cor isolada para diferenciar etapas.
+- **Relações:** componente independente de `DailyTimeline`. Não é uma variante deste: possui contrato e composição próprios para circuitos, enquanto `DailyTimeline` apresenta o calendário integral do roteiro.
+
 ### 1.5 Padrões transversais
 
 #### Tabs — navegação por painéis relacionados
