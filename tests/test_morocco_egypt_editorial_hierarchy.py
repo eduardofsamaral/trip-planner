@@ -57,3 +57,17 @@ def test_morocco_attraction_cards_follow_recommendation_order():
 def test_egypt_attraction_cards_follow_recommendation_order():
     content = Path("trips/egito.md").read_text(encoding="utf-8")
     _attraction_priority_order(content, "Egito")
+
+
+def test_morocco_circuit_uses_its_own_ordered_timeline_component():
+    content = Path("trips/marrocos.md").read_text(encoding="utf-8")
+    component = Path("_includes/trip/circuit-timeline.html").read_text(encoding="utf-8")
+    assert "{% include trip/circuit-timeline.html stages=page.circuit_stages %}" in content
+    assert "circuit_stages:" in content
+    assert content.count('  - day: "DIA ') == 5
+    assert "DIA 1" in content and "DIA 5" in content
+    assert "Erg Chebbi" in content and "Midelt" in content
+    assert "<ol class=\"circuit-stages\"" in component
+    assert "stage.overnight" in component
+    assert "circuit-stage--highlight" not in content
+    assert "circuit-stage--highlight" not in component
