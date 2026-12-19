@@ -34,7 +34,7 @@ def test_egypt_uses_standard_attractions_heading():
 
 def _attraction_priority_order(content, path):
     rank = {"must-see": 0, "recommended": 1, "complementary": 2}
-    sections = re.split(r"(?m)^#### Atrações e experiências\\s*$", content)[1:]
+    sections = re.split(r"(?m)^#### Atrações e experiências\s*$", content)[1:]
     for section in sections:
         section = re.split(r"(?m)^#### ", section, maxsplit=1)[0]
         groups = re.split(r"(?m)^##### ", section)[1:]
