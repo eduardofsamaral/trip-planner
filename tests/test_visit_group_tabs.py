@@ -179,12 +179,14 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn('route_stages:', self.trip)
         self.assertIn('name: "Marrakech"', self.trip)
         self.assertIn('name: "Casablanca"', self.trip)
-        self.assertRegex(self.trip, r"(?m)^#### Voos internacionais, chegada e conexões$")
-        flight_start = self.trip.index("#### Voos internacionais, chegada e conexões")
+        self.assertRegex(self.trip, r"(?m)^#### Voos internacionais$")
+        flight_start = self.trip.index("#### Voos internacionais")
         next_section = self.trip.index("\n#### ", flight_start + 1)
         flight_section = self.trip[flight_start:next_section]
+        self.assertIn("{% include trip/international-flights.html data=page.international_flights %}", flight_section)
+        self.assertIn("international_flights:", self.trip)
         for code in ("REC", "RAK", "CMN"):
-            self.assertIn(code, flight_section)
+            self.assertIn(code, flight_section + self.trip)
 
     def test_global_day_trip_summary_is_compact_and_details_remain_in_origin_panel(self):
         self.assertIn('day_trip_summaries:', self.trip)
