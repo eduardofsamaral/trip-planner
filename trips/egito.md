@@ -102,6 +102,28 @@ map:
       lon: 31.6258
       note: "Extensão opcional, logística ainda em avaliação"
       optional: true
+day_trip_summaries:
+  - origin: "Cairo/Gizé"
+    destination: "Saqqara e Mênfis"
+    title: "Saqqara e Mênfis"
+    period: "Dia inteiro"
+    status: "Roteiro principal"
+    summary: "Circuito arqueológico ao sul da capital, com retorno à mesma hospedagem."
+    detail_url: "#saqqara-memphis-visit"
+  - origin: "Aswan"
+    destination: "Abu Simbel"
+    title: "Abu Simbel"
+    period: "Dia inteiro"
+    status: "Extensão opcional"
+    summary: "Excursão rodoviária longa, considerada no planejamento com retorno a Aswan."
+    detail_url: "#abu-simbel-visit"
+  - origin: "Luxor"
+    destination: "Dendera"
+    title: "Dendera"
+    period: "Meio dia longo"
+    status: "Sugestão"
+    summary: "Bate-volta opcional de 5–6 h porta a porta. Abydos + Dendera exigiria 10–11 h e não é recomendado para o calendário atual."
+    detail_url: "#dendera-abydos-visit"
 bases:
   - name: "Cairo/Gizé"
     icon: "🏛️"

@@ -22,6 +22,17 @@ editorial_summary: >-
   Marrakech, a travessia de cinco dias pelo Alto Atlas e Saara, Fez, Rabat e Casablanca em uma rota contínua. Essaouira e Chefchaouen permanecem extensões opcionais, fora do percurso-base.
 status_label: "Roteiro principal definido · operador e reservas pendentes"
 budget_note: "Orçamento pendente de recálculo: R$ 28.700–38.300 era a estimativa do circuito anterior de 4 dias/3 noites e não representa a nova recomendação de 5 dias/4 noites. Cotar o operador e a noite em Midelt antes de atualizar o total."
+visa_status:
+  requirement: "Brasileiros dispensados de visto para turismo"
+  modality: "Turismo sem visto · permanência de até 90 dias"
+  status: "Isento de visto · não exige solicitação"
+  cost: "Não se aplica · entrada isenta de visto"
+  validity: "Validade mínima de 3 meses do passaporte comum, conforme orientação do MRE brasileiro"
+  documents: "Passaporte comum; comprovantes de retorno, hospedagem e recursos financeiros acessíveis, caso solicitados"
+  source_label: "Lista consular marroquina de isenção · verificação de 13/10/2026"
+  source_url: "https://www.consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc"
+  checked_at: "13/10/2026 · verificação secundária da lista oficial"
+  reconfirmation: "A lista oficial pode ser atualizada. Reconfirmar a isenção, o limite de permanência, a validade do passaporte e os documentos exigidos antes de emitir os voos e novamente antes do embarque."
 facts:
   - key: "duration"
     label: "Duração total"
@@ -135,6 +146,63 @@ map:
       lon: -7.5898
       note: "Cidade-base de saída · 2 noites"
 
+route_stages:
+  - type: "city"
+    name: "Marrakech"
+    nights: 3
+    icon: "🕌"
+    icon_label: "Medina, palácios e jardins"
+    role: "Base de entrada · medina, palácios e preparação para a travessia."
+  - type: "circuit"
+    name: "Atlas–Saara"
+    duration: "5 dias · 4 noites"
+    route: "Marrakech → Alto Atlas → Dades/Todra → Merzouga → Midelt → Fez"
+    role: "Travessia itinerante; duas noites em Merzouga e chegada a Fez sem regressar a Marrakech."
+  - type: "city"
+    name: "Fez"
+    nights: 4
+    icon: "🏛️"
+    icon_label: "Medina e patrimônio histórico"
+    role: "Base cultural e origem do bate-volta principal a Meknes."
+    transfer_after:
+      icon: "🚆"
+      label: "Trem ONCF"
+      from: "Fez"
+      to: "Rabat"
+      status: "Horários a confirmar"
+  - type: "city"
+    name: "Rabat"
+    nights: 3
+    icon: "🏰"
+    icon_label: "Capital e patrimônio"
+    role: "Base própria para o centro histórico e Chellah em dias distintos."
+    transfer_after:
+      icon: "🚆"
+      label: "Trem ONCF"
+      from: "Rabat"
+      to: "Casablanca"
+      status: "Horários a confirmar"
+  - type: "city"
+    name: "Casablanca"
+    nights: 2
+    icon: "🕌"
+    icon_label: "Arquitetura e conexão internacional"
+    role: "Base de saída · Mesquita Hassan II e voo de retorno por CMN."
+day_trip_summaries:
+  - origin: "Fez"
+    destination: "Meknes"
+    title: "Meknes"
+    period: "Dia inteiro"
+    status: "Roteiro principal"
+    summary: "Cidade imperial e Bab Mansour; retorno à hospedagem em Fez."
+    detail_url: "#meknes-volubilis-visit"
+  - origin: "Fez"
+    destination: "Volubilis"
+    title: "Volubilis"
+    period: "Extensão do dia"
+    status: "Extensão opcional"
+    summary: "Pode ser combinada com Meknes se houver interesse e transporte rural de ida e volta previamente confirmado."
+    detail_url: "#meknes-volubilis-visit"
 bases:
   - name: "Marrakech"
     icon: "🕌"
@@ -355,29 +423,11 @@ transfers:
 
 ## Visão geral da viagem
 
-### Decidir se vale a pena
-
-#### Resumo executivo e ficha de decisão
-
-**Premissas da viagem:** roteiro independente para duas pessoas, com hospedagem confortável e quarto e banheiro privativos. A viagem parte e retorna a Recife (REC), com chegada prevista por Marrakech (RAK) e saída por Casablanca (CMN). O planejamento permanece em pesquisa, sem datas exatas nem reservas; a estimativa porta a porta está abaixo do limite de 30 dias.
-
-#### Atratividade e experiências prioritárias
-
-A viagem combina cidades imperiais, arquitetura, medinas e uma travessia terrestre do Atlas ao Saara:
-
-- **Marrakech:** medina, palácios, jardins e ponto de partida do circuito.
-- **Atlas e Saara:** excursão compartilhada proposta de 5 dias/4 noites até Fez, com duas noites em Merzouga e uma em Midelt. Categoria superior e banheiro privativo são requisitos a cotar, não inclusões confirmadas.
-- **Fez:** medina histórica, artesanato e bate-volta principal a Meknes; Volubilis permanece como extensão opcional, conforme interesse e logística.
-- **Rabat:** capital, patrimônio e visita a Chellah.
-- **Casablanca:** Mesquita Hassan II e saída internacional.
-
-Essaouira e Chefchaouen permanecem extensões opcionais, fora do roteiro-base.
-
-#### Época recomendada e comparativo sazonal
+### Época recomendada e comparativo sazonal
 
 **Período principal:** outono de 2027, preferencialmente outubro. **Alternativa:** abril–maio de 2027. Não há vantagem de preço comprovada.
 
-##### Comparativo sazonal — período principal x alternativo
+#### Comparativo sazonal — período principal x alternativo
 **Comparação qualitativa de 11/12/2026:** duas pessoas, hospedagem confortável e circuito de 5 dias/4 noites. Custos e disponibilidade ainda dependem de cotação.
 
 <div class="table-scroll" tabindex="0" markdown="1">
@@ -395,76 +445,13 @@ Essaouira e Chefchaouen permanecem extensões opcionais, fora do roteiro-base.
 
 **Decisão sazonal:** manter o outono de 2027 como período principal; primavera de 2027 é alternativa válida, sem economia comprovada. Fontes, data de consulta e ressalvas permanecem registradas na seção de referências.
 
-#### Viabilidade, rota e duração
-
-**Viável em princípio:** 18 dias-base e 16 noites no destino; dias 19–20 são margens opcionais. A rota contínua REC–Marrakech–Atlas/Saara–Fez–Rabat–Casablanca–REC respeita o limite de 30 dias. A confirmação depende de voos protegidos, operador, hospedagens, grade ONCF e reconfirmação das regras de entrada.
-
-### Formato, noites e orçamento
-
-#### Orçamento resumido e custo-benefício
-
-**Orçamento atual:** suspenso até cotação do circuito de 5 dias/4 noites e revisão dos demais componentes. A faixa histórica de R$ 28.700–38.300, a meta de R$ 34.000 e o teto de R$ 39.000 não são valores vigentes nem devem ser usados para decisão de compra.
-
-#### Rota detalhada e sequência geográfica
-
-##### Sequência geográfica e duração
-
-A proposta é começar em Marrakech e terminar em Fez, atravessando o Alto Atlas e o Saara em vez de voltar pelo mesmo caminho. A rota terrestre Marrakech–Aït Ben Haddou–Dades/Todra–Merzouga–Vale do Ziz–Midelt–Ifrane–Fez ocupa **5 dias/4 noites**. A versão aprovada divide a condução, preserva duas noites em Merzouga e evita regressar a Marrakech; operador, veículo e hospedagens ainda precisam de proposta escrita.
-
-A viagem entra por Marrakech e sai por Casablanca (CMN), seguindo Fez → Rabat → Casablanca. O trem ONCF é a referência entre cidades; chegada por Casablanca só deve substituir Marrakech se o ganho tarifário compensar o deslocamento adicional. Horários e tarifas estão na matriz de transporte e devem ser reconfirmados antes da compra.
-
-#### Cidades-base e noites
-
-<div class="trip-summary-grid trip-base-grid" aria-label="Distribuição das 16 noites por etapa">
-  <article class="trip-summary-card"><span class="trip-summary-card__number">03</span><span class="trip-summary-card__unit">noites</span><h5>Marrakech</h5><p>Medina, palácios, jardins e adaptação após o voo.</p><span class="trip-summary-card__meta">Base de entrada</span></article>
-  <article class="trip-summary-card trip-base-card--circuit"><span class="trip-summary-card__number">04</span><span class="trip-summary-card__unit">noites</span><h5>Atlas–Saara</h5><p>Travessia itinerante em cinco dias, com chegada a Fez.</p><span class="trip-summary-card__meta">Circuito · não é cidade-base</span></article>
-  <article class="trip-summary-card"><span class="trip-summary-card__number">04</span><span class="trip-summary-card__unit">noites</span><h5>Fez</h5><p>Medina, patrimônio e bate-volta principal a Meknes.</p><span class="trip-summary-card__meta">Base cultural principal</span></article>
-  <article class="trip-summary-card"><span class="trip-summary-card__number">03</span><span class="trip-summary-card__unit">noites</span><h5>Rabat</h5><p>Centro histórico em um dia; Chellah em dia próprio.</p><span class="trip-summary-card__meta">Base com tempo ampliado</span></article>
-  <article class="trip-summary-card"><span class="trip-summary-card__number">02</span><span class="trip-summary-card__unit">noites</span><h5>Casablanca</h5><p>Chegada sem pressa, Mesquita Hassan II e saída por CMN.</p><span class="trip-summary-card__meta">Base de saída</span></article>
-</div>
-<div class="trip-summary-total"><strong>16 noites no destino</strong><span>12 noites em cidades-base + 4 noites no circuito · 18 dias-base, com até 2 dias opcionais de margem</span></div>
-
-#### Bate-voltas por cidade-base
-
-O roteiro-base tem um bate-volta prioritário a Meknes, organizado a partir da hospedagem em Fez. Volubilis pode ser acrescentada opcionalmente, desde que a logística permita retorno confortável:
-
-<div class="trip-summary-grid trip-excursion-grid"><article class="trip-summary-card">
-<span class="trip-summary-card__meta">FEZ · DIA INTEIRO</span><h5>Meknes</h5><p>Cidade imperial e Bab Mansour. Volubilis é uma extensão opcional, não necessária para cumprir o bate-volta.</p>
-<div class="trip-excursion-facts"><span><strong>35–45 min</strong> Fez–Meknes de trem</span><span><strong>1h30–2h</strong> até Volubilis, porta a porta</span></div>
-<p><strong>Modalidade preferida:</strong> trem ONCF para Meknes. Se decidir incluir Volubilis, contratar previamente motorista/transfer ou confirmar a ligação rural e o retorno.</p>
-<span class="trip-summary-card__meta">Recomendado · Ver ficha detalhada no painel de Fez</span></article></div>
-
-#### Critérios gerais de hospedagem
-
-A seleção deve priorizar localização prática e segura, conforto funcional e privacidade para duas pessoas. **Exigir quarto privativo e banheiro privativo dentro da própria unidade**, sem dormitórios ou banheiros compartilhados. Não reduzir esses requisitos para caber na estimativa; se as opções adequadas custarem mais, revisar o orçamento.
-
-**Checklist para cada opção antes de entrar na shortlist:**
-- Nome, endereço completo e bairro; tipo exato de unidade e confirmação escrita de quarto e banheiro privativos.
-- Configuração de camas para duas pessoas e capacidade real da unidade.
-- Nota, volume e recência das avaliações; atenção a comentários sobre limpeza, ruído, segurança e atendimento.
-- Caminho real a pé até transporte, pontos de interesse e local de embarque; avaliar com bagagem e após o anoitecer.
-- Preço total para todas as noites, incluindo impostos, taxas, limpeza e encargos obrigatórios; política de cancelamento e pagamento.
-- Ar-condicionado/ventilação para Marrakech e Casablanca; aquecimento/cobertores para noites frias no Atlas e deserto.
-- Horário de recepção/check-in, instruções de chegada, guarda-bagagem, escadas/elevador e apoio com malas.
-- Café da manhã e outras comodidades somente como diferenciais se compensarem no custo total e na logística.
-
-**Estado da pesquisa:** ainda não há shortlist de estabelecimentos individualmente verificados neste documento. As áreas acima são critérios de busca, não recomendações de hotéis ou reservas. Preços finais e configurações devem ser confirmados antes da compra.
-
-<!-- PUBLIC:END -->
-
-<!-- PUBLIC:START -->
-
-## Roteiro por agrupamento de visita
-
-O percurso turístico está organizado em painéis de primeiro nível: quatro cidades-base e um circuito itinerante. Cada painel compartilha o cabeçalho e a navegação, mas apresenta apenas o conteúdo pertinente à sua natureza. A prioridade das fichas é editorial e não equivale a reserva. Campos operacionais não presentes nas fontes atuais ficam identificados como pendentes.
-
 <div class="trip-city-navigation tabs" data-tabs="visit-groups" markdown="1">
 
 {% include trip/visit-group-navigation.html items="marrakech:Marrakech|atlas-sahara:Atlas–Saara|fes:Fez|rabat:Rabat|casablanca:Casablanca" %}
 
-<section class="trip-city-section tabs__panel" id="visit-groups-panel-marrakech" data-tab-panel="marrakech" aria-labelledby="visit-groups-tab-marrakech" markdown="1">
+<section class="trip-city-section tabs__panel" id="visit-groups-panel-marrakech" data-tab-panel="marrakech" role="tabpanel" aria-labelledby="visit-groups-tab-marrakech" tabindex="0" markdown="1">
 
-{% include trip/visit-group-chapter.html type="city" name="Marrakech" id="marrakech" eyebrow="Agrupamento 01 · Cidade-base" %}
+{% include trip/visit-group-chapter.html type="city" name="Marrakech" id="marrakech" eyebrow="Agrupamento 01 · Cidade-base" badge="3 noites" title="Marrakech" description="Base de entrada para explorar a medina, os palácios e os jardins antes da travessia do Alto Atlas e Saara." route="Marrakech · medina, palácios e jardins" %}
 
 #### Atrações e experiências
 
@@ -845,7 +832,7 @@ Foto: Manuel Heinemann, 13/03/2010, Wikimedia Commons, CC BY-SA 3.0 (também pub
 
 </section>
 
-<section class="trip-city-section tabs__panel" id="visit-groups-panel-atlas-sahara" data-tab-panel="atlas-sahara" aria-labelledby="visit-groups-tab-atlas-sahara" markdown="1">
+<section class="trip-city-section tabs__panel" id="visit-groups-panel-atlas-sahara" data-tab-panel="atlas-sahara" role="tabpanel" aria-labelledby="visit-groups-tab-atlas-sahara" tabindex="0" markdown="1">
 
 {% include trip/visit-group-chapter.html type="circuit" id="atlas-sahara" eyebrow="Agrupamento 02 · Circuito itinerante" badge="5 dias · 4 noites" title="Atlas–Saara" description="Travessia terrestre do Alto Atlas ao Saara, com chegada a Fez após pernoite intermediário em Midelt." route="Marrakech → Alto Atlas → Dades/Todra → Merzouga → Fez" %}
 
@@ -957,7 +944,7 @@ Tajines de cordeiro/frango e legumes, pão assado localmente, cuscuz e chá são
 
 </section>
 
-<section class="trip-city-section tabs__panel" id="visit-groups-panel-fes" data-tab-panel="fes" aria-labelledby="visit-groups-tab-fes" markdown="1">
+<section class="trip-city-section tabs__panel" id="visit-groups-panel-fes" data-tab-panel="fes" role="tabpanel" aria-labelledby="visit-groups-tab-fes" tabindex="0" markdown="1">
 
 {% include trip/visit-group-chapter.html type="city" name="Fez" id="fes" eyebrow="Agrupamento 03 · Cidade-base" %}
 
@@ -1395,7 +1382,7 @@ Agrupar com a caminhada pela medina e com as madraças. A parada deve ser breve 
 
 </section>
 
-<section class="trip-city-section tabs__panel" id="visit-groups-panel-rabat" data-tab-panel="rabat" aria-labelledby="visit-groups-tab-rabat" markdown="1">
+<section class="trip-city-section tabs__panel" id="visit-groups-panel-rabat" data-tab-panel="rabat" role="tabpanel" aria-labelledby="visit-groups-tab-rabat" tabindex="0" markdown="1">
 
 {% include trip/visit-group-chapter.html type="city" name="Rabat" id="rabat" eyebrow="Agrupamento 04 · Cidade-base" %}
 
@@ -1602,7 +1589,7 @@ Dedicar um dia próprio durante as três noites em Rabat. Combinar com outros mo
 
 </section>
 
-<section class="trip-city-section tabs__panel" id="visit-groups-panel-casablanca" data-tab-panel="casablanca" aria-labelledby="visit-groups-tab-casablanca" markdown="1">
+<section class="trip-city-section tabs__panel" id="visit-groups-panel-casablanca" data-tab-panel="casablanca" role="tabpanel" aria-labelledby="visit-groups-tab-casablanca" tabindex="0" markdown="1">
 
 {% include trip/visit-group-chapter.html type="city" name="Casablanca" id="casablanca" eyebrow="Agrupamento 05 · Cidade-base" %}
 
@@ -1985,7 +1972,7 @@ O roteiro principal aprovado contempla 3 noites em Marrakech, 4 noites durante a
 
 ### Documentos, vistos e regras de entrada
 
-**Visto de turismo:** cidadãos brasileiros estão dispensados de visto para viagens turísticas ao Marrocos de até **90 dias**, conforme publicação do Ministério das Relações Exteriores brasileiro. O portal oficial de turismo marroquino também informa permanência turística máxima de 90 dias. A publicação brasileira consultada foi concluída em julho de 2020; reconfirmar a dispensa e o limite aplicável ao passaporte brasileiro antes da emissão e novamente próximo da viagem.
+**Visto de turismo:** brasileiros estão dispensados de visto para turismo no Marrocos, com permanência de até **90 dias** conforme a orientação publicada pelo Ministério das Relações Exteriores brasileiro e a lista consular marroquina. O painel de preparação de entrada acima resume a situação; a isenção não garante admissão automática, que permanece sujeita ao controle de fronteira. Reconfirmar a regra oficial antes da emissão e novamente próximo da viagem.
 
 **Passaporte:** viajar com passaporte brasileiro em bom estado e com validade mínima de **3 meses**, conforme a orientação publicada pelo governo brasileiro. Como margem conservadora para evitar problemas de embarque ou interpretação de regras, é preferível que tenha **6 meses ou mais** de validade na data de entrada. A recomendação de seis meses é uma margem prudencial, não o prazo mínimo que a fonte brasileira consultada declara.
 

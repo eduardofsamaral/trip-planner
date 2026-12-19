@@ -131,10 +131,11 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Responsividade/acessibilidade:** manter os três fatos legíveis e equivalentes; imagem com texto alternativo; disclosure nativo.
 - **Relações:** pode compor uma comparação/lista; não é um card de estabelecimento.
 
-#### StatusCard — situação documental/operacional
-- **Estado e referência:** implementado em `_includes/trip/visa-status-card.html`.
-- **Finalidade/contexto:** comunicar preparação de entrada ou outra condição operacional que exige contexto e reconfirmação.
+#### VisaCard — condições de entrada e visto
+- **Estado e referência:** implementado em `_includes/trip/visa-card.html`.
+- **Finalidade/contexto:** comunicar condições de entrada (visto ou isenção) que exige contexto e reconfirmação.
 - **Estrutura e hierarquia:** título/contexto; estado textual; fatos estruturados; fonte e data de consulta; orientação de reconfirmação.
+- **Composição visual:** usar `InfoSection` para os fatos de modalidade, custo, validade e documentos, com ícones semânticos distintos dentro do mesmo cartão; estado, fonte, data e reconfirmação permanecem em seus blocos próprios.
 - **Dados e variações:** modalidade, custo, validade, documentos, fonte, data e reconfirmação, conforme disponibilidade.
 - **Tokens:** texto, superfície de estado, borda de estado, tipografia, espaçamento e foco.
 - **Estados/interação:** status deve ser textual; fonte e data devem acompanhar afirmações sujeitas a mudança. Não sugerir aprovação/garantia quando houver apenas pesquisa.
@@ -233,6 +234,15 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Estrutura e hierarquia:** identificação ordinal/tipo, título H3, descrição/função e metadado contextual; cidade-base apresenta noites/perfil/chegada, circuito apresenta duração/etapas/percurso.
 - **Dados/variações:** os campos dependem do tipo de agrupamento; não exigir atributos de cidade-base em circuito nem atributos de circuito em cidade-base.
 - **Relações:** usado dentro de um painel `Tabs`; não decide quais agrupamentos entram na navegação nem altera dados da rota.
+
+#### RouteStage e DayTripOverview
+- **Estado e referência:** RouteStage é renderizado pelo layout compartilhado _layouts/trip.html a partir de page.route_stages; resumo global de excursões em _includes/trip/day-trip-overview.html.
+- **Finalidade/contexto:** RouteStage apresenta a sequência geográfica de cidades-base e circuitos itinerantes em “O percurso”. DayTripOverview oferece visão panorâmica dos bate-voltas, extensões e sugestões após essa sequência.
+- **Estrutura:** RouteStage de cidade mostra nome, noites, perfil e função; RouteStage de circuito mostra nome, duração, percurso e função, com identidade visual distinta. DayTripOverview mostra origem → destino → retorno, período em chip, síntese, estado e link opcional à ficha detalhada.
+- **Dados/variações:** page.route_stages é opcional e substitui a sequência derivada de page.bases; sem ela, o layout mantém o padrão legado. page.day_trip_summaries é uma lista opcional; estados permitidos: Roteiro principal, Extensão opcional e Sugestão.
+- **Responsabilidades:** os componentes de visão global não contêm logística detalhada. Fichas, alternativas de transporte, custos, duração porta a porta e cuidados permanecem no painel da cidade-base de origem.
+- **Responsividade/acessibilidade:** cartões reorganizam em uma coluna em telas estreitas; o período e o estado são textuais, sem depender apenas da cor.
+- **Relações:** RouteStage complementa mapa e sequência da rota; DayTripOverview aponta para VisitCard ou seção detalhada dentro do painel de origem.
 
 #### Timeline
 - **Estado e referência:** implementado em `_includes/trip/daily-timeline.html`.

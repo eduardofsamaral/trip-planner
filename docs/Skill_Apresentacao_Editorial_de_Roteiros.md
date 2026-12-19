@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.66
+**Versão:** 5.67
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 
@@ -100,6 +100,7 @@ A consistência editorial é obrigatória **entre entidades do mesmo tipo**, nã
 | **ExperienceCard — atração/experiência** | O que observar → Percurso e experiências → Acesso, ingressos e custo → Horário de funcionamento → Conforto e cuidados → Como encaixar no roteiro |
 | **VisitCard — bate-volta/excursão** | Percurso, alternativas e condições |
 | **StayCard — hospedagem** | Preço e datas → Quarto e privacidade; condições e pendências usam Alert |
+| **VisaCard — entrada/visto** | Modalidade de entrada → Custo do visto → Validade do passaporte → Documentos de entrada |
 | **RegionCard — bairro/região** | Acesso e posição no roteiro → Limitações e deslocamentos → Conveniência cotidiana |
 
 Os contratos de dados continuam específicos dos componentes de domínio. `InfoSection` compartilha apenas a apresentação de título, ícone e conteúdo; não escolhe, traduz, infere ou altera os nomes das subseções. O Catálogo de Componentes registra o contrato visual, enquanto as Skills especializadas definem a semântica e os campos de cada tipo.
@@ -200,7 +201,14 @@ Não exibir o identificador numérico da viagem como parte do título ou da aber
 - Não fundir título e subtítulo em uma única frase ou campo visual. O título identifica o destino; o subtítulo apresenta o conceito da viagem. O resumo descritivo, quando houver, fica em terceiro nível, menor e mais discreto que o subtítulo.
 - O resumo descritivo, quando necessário, permanece como um terceiro nível, em corpo menor, explicando percurso e caráter da viagem sem repetir literalmente o subtítulo.
 - O resumo deve refletir a rota vigente e distinguir claramente extensões opcionais de etapas principais. Não inventar decisões, destinos, atrações ou experiências.
-- O texto de abertura e a ficha de decisão devem ser sintéticos e visuais. Não reproduzir a ficha como lista longa de premissas, riscos, vantagens e pendências.
+- Resumo executivo e ficha de decisão **não são componentes obrigatórios** da visão geral. Só devem existir quando houver uma necessidade decisória real que não seja atendida pelos indicadores, pelo mapa, pelo comparativo sazonal ou pelo conteúdo dos agrupamentos. Não criar nem replicar essa seção automaticamente entre roteiros.
+- Antes de incluir qualquer síntese, verificar se cada informação já está apresentada em outro componente. Duração, noites, cidades-base, período, origem/retorno e orçamento pertencem aos indicadores da viagem; sequência geográfica e relação entre destinos pertencem ao mapa da rota; experiências e atrações pertencem às fichas dos respectivos agrupamentos.
+- Não criar na visão geral blocos narrativos de “Resumo executivo”, “Atratividade e experiências prioritárias” ou “Viabilidade, rota e duração” quando eles apenas reescreverem informações já disponíveis nos indicadores, mapa ou cartas do percurso. Remover duplicações em vez de produzir uma segunda explicação.
+- Atrações e experiências devem ser apresentadas nas fichas de domínio correspondentes, associadas à cidade-base, circuito itinerante ou etapa geográfica correta. Não manter uma lista transversal na visão geral como substituto ou repetição dessas fichas.
+- O comparativo sazonal pode permanecer na visão geral quando houver duas janelas reais e relevantes para a decisão. Deve acrescentar uma comparação que não esteja contida nos indicadores, ser compacto e distinguir período principal, alternativa, vantagens, limitações e recomendação. Se não houver dados suficientes ou alternativa real, omitir.
+- Uma síntese decisória excepcional deve acrescentar somente o que não está registrado em outro lugar: trade-offs específicos, condições que podem alterar a escolha e ações necessárias antes de avançar. Não repetir premissas administrativas, indicadores, itinerário, lista de atrações ou orçamento detalhado.
+- Usar dados já sustentados no roteiro; não inventar orçamento, vantagem sazonal, reserva, disponibilidade ou confirmação. Se o orçamento estiver suspenso ou desatualizado, manter essa condição no indicador e nos detalhes operacionais pertinentes, sem criar uma seção redundante apenas para repeti-la.
+- A visão geral deve funcionar como orientação de leitura, não como relatório paralelo do roteiro. Na dúvida, priorizar os componentes específicos e omitir a síntese.
 - Região, países e estado podem aparecer como metadados discretos, sem competir com o título.
 - O estado deve ser explícito em um único selo independente. Aplicar ao próprio selo o tratamento visual destacado do antigo contêiner “Status do roteiro” (fundo azul-claro, borda fina, borda esquerda de destaque e cantos arredondados). O texto “Status do roteiro” e o valor devem ficar juntos no mesmo elemento; não aninhar uma tag em outro contêiner nem duplicar o rótulo. Pesquisa ou planejamento não pode parecer reserva confirmada.
 
@@ -293,11 +301,12 @@ Evitar listas longas em que todos os dados recebem o mesmo peso. Indicadores nã
 ### 2.4 Mapa e cidades-base
 
 - Incorporar o mapa diretamente na página quando a geografia ajudar a compreender a rota.
+- Usar o título comum **“Mapa da rota”** em todos os roteiros. Não criar títulos locais como “As cidades-base no mapa” ou “Rota e agrupamentos”; adaptar somente a descrição e os dados do mapa.
 - O mapa não deve ser apenas um link externo nem uma imagem estática quando houver suporte técnico para mapa interativo.
 - Mostrar as cidades-base efetivas e a sequência geográfica da rota.
 - Diferenciar bases principais, retornos operacionais e extensões opcionais.
 - Não representar bate-voltas ou excursões como cidades-base.
-- Associar o mapa a uma apresentação textual das bases, incluindo noites e função de cada uma quando esses dados estiverem definidos.
+- Associar o mapa à sequência geográfica das etapas, com noites e função exibidas nas cartas da rota. O resumo de bate-voltas aparece depois dessa sequência quando houver conteúdo relevante; não repetir a distribuição de noites em uma seção independente.
 - Se o mapa interativo não carregar, manter uma alternativa textual legível com a sequência e as cidades.
 - Não desenhar uma rota como confirmada quando o transporte ou o trecho ainda estiver em avaliação.
 
@@ -346,6 +355,15 @@ A sequência local de referência é:
 
 A ordem pode variar quando a logística justificar, sem duplicar conteúdo em blocos globais.
 
+#### Resumo global de bate-voltas e extensões
+
+- O componente compartilhado `trip/day-trip-overview.html` aparece em “O percurso”, imediatamente depois da sequência geográfica das bases/circuitos, quando houver bate-voltas, extensões ou sugestões úteis à leitura global.
+- O componente é apenas um índice visual panorâmico. Cada item identifica origem → destino → retorno, período em chip à direita, título, síntese curta, estado e link para a ficha detalhada quando ela existir.
+- Estados obrigatórios: **Roteiro principal**, **Extensão opcional** e **Sugestão**. Sugestões não podem ser apresentadas como decisões aprovadas ou compromissos do calendário.
+- Não incluir no resumo global comparações de transporte, custos detalhados, cuidados, itinerários internos ou instruções operacionais. Esses dados pertencem à ficha completa dentro da cidade-base de origem.
+- Não duplicar o resumo dentro da cidade-base: a seção local mantém a ficha detalhada e pode ter sua própria subseção “Bate-voltas e excursões”.
+- Se não houver item relevante, omitir o componente inteiro. Não criar cards vazios ou sugestões genéricas apenas para preencher a seção.
+
 #### Conteúdo do circuito itinerante
 
 O painel de circuito deve refletir o encadeamento real da experiência. Pode incluir:
@@ -374,7 +392,7 @@ A Skill de Gastronomia mantém autoridade sobre pesquisa, campos, conteúdo e ev
 
 #### Bate-voltas, passagens e conteúdo transversal
 
-- **Bate-volta:** permanece no painel da cidade-base de origem, com tempos de ida e volta e comparação de transporte dentro da própria excursão. Não criar seção transversal de bate-voltas; quando o circuito itinerante originar uma visita sem pernoite, ela fica no próprio painel do circuito.
+- **Bate-volta:** a ficha completa permanece no painel da cidade-base de origem, com tempos de ida e volta e comparação de transporte dentro da própria excursão. É permitido um resumo panorâmico global em “O percurso”, sem repetir logística; quando o circuito itinerante originar uma visita sem pernoite, a ficha completa fica no painel do próprio circuito.
 - **Excursão longa:** permanece associada à base quando parte e retorna a ela; se for um circuito com pernoites e progressão para outra localidade, deve ser avaliada como circuito itinerante.
 - **Parada de passagem:** fica vinculada à etapa/trecho em que ocorre; não recebe tab própria.
 - **Conexão técnica:** permanece fora das tabs turísticas quando sua função é apenas proteger voo ou deslocamento.
@@ -909,6 +927,7 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 
 - O painel de visto é um componente especializado de preparação, exibido após os indicadores essenciais da viagem e antes do mapa geral.
 - Deve distinguir requisito de entrada, modalidade aplicável à nacionalidade, estado da solicitação, custo, validade do passaporte, documentos exigidos, fonte oficial, data da consulta e ação de reconfirmação.
+- Aplicar o painel também quando houver isenção de visto: indicar explicitamente a dispensa e o limite de permanência, sem sugerir solicitação ou emissão. Para isenção, o campo de custo deve dizer “Não se aplica — entrada isenta de visto”, nunca “grátis” como se fosse uma tarifa de visto.
 - O estado “disponível para solicitação” não significa visto solicitado, emitido ou aprovação garantida. Não apresentar tarifa como custo pago ou reserva.
 - Usar fonte oficial do país de destino para elegibilidade, modalidade, tarifa e documentos. Registrar a data de consulta e orientar reconfirmação antes da solicitação e do embarque.
 - O painel resume a situação; a seção de preparação mantém instruções e checklist completos. Não remover nem duplicar desnecessariamente os detalhes.
@@ -1236,6 +1255,7 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
   - O mapeamento fica no include de domínio `trip/section-icon.html`, que recebe domínio e título e devolve o asset correspondente. Títulos não reconhecidos usam `info.svg` como fallback neutro.
   - Títulos e conteúdos continuam independentes dos ícones; reorganizar ou inserir subseções não pode alterar sua representação semântica.
   - `StayCard` mantém seus ícones diretamente associados aos campos fixos de preço e acomodação. `InfoSection` continua estritamente visual e apenas recebe o ícone resolvido pelo chamador.
+  - `VisaCard` usa `InfoSection` para os quatro fatos de entrada; o domínio `visa` resolve ícones por significado. Os quatro ícones são distintos dentro do cartão: `ticket.svg`, `price-tag.svg`, `calendar-check.svg` e `clipboard-check.svg`. Estado, fonte e reconfirmação permanecem fora dessas subseções.
   - Chips de pratos/bebidas, indicadores e demais ícones funcionais fora de subseções não são afetados.
 
 ### 5.54 — 17/12/2026: TripFacts reutiliza Indicator
@@ -1342,3 +1362,31 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - Usar exclusivamente “Onde encontrar” para a subseção de localização/oferta de pratos e bebidas em FoodCard.
 - Não alternar com “Onde procurar” ou “Onde experimentar”. O conteúdo pode incluir estabelecimentos, mercados, regiões e pistas de busca, sempre distinguindo evidência de oferta confirmada.
 
+
+
+### 5.67 — 18/12/2026: visão geral sem duplicação de indicadores, mapa e fichas
+
+- Torna resumo executivo/ficha de decisão opcionais e condicionados à existência de informação decisória não atendida pelos componentes existentes.
+- Veda repetir na visão geral dados já apresentados nos indicadores, mapa da rota ou fichas dos agrupamentos.
+- Direciona atratividade, atrações e experiências às fichas das cidades-base, circuitos e etapas correspondentes.
+- Mantém o comparativo sazonal na visão geral quando houver alternativa real e análise útil que acrescente informação; não o torna obrigatório.
+- Recomenda omitir blocos de resumo, atratividade e viabilidade/duração quando forem apenas paráfrases de conteúdo já apresentado.
+
+
+### 5.67 — 18/12/2026: resumo global de bate-voltas e circuito na rota
+
+- Cria componente panorâmico compartilhado para bate-voltas, extensões opcionais e sugestões, sem substituir fichas detalhadas nas cidades-base.
+- A sequência geográfica pode incluir um cartão próprio para circuito itinerante, com estrutura semelhante às cidades-base e identidade visual distinta.
+- Remove seção redundante de distribuição de noites quando a timeline já exibe a informação.
+
+
+### 5.68 — 18/12/2026: testes subordinados ao contrato editorial vigente
+
+- O contrato editorial vigente e as Skills de domínio são a fonte de verdade para os testes de migração.
+- Revisar testes estruturais e de conteúdo na mesma alteração que modificar contrato ou Skill.
+- Testes estruturais verificam arquitetura, componentes, campos, hierarquia, navegação, acessibilidade e comportamento atuais.
+- Testes de conteúdo verificam presença, integridade, relações, estados e coerência sem exigir redações literais ou seções superadas.
+- Testes de regressão preservam conteúdo válido e funcionalidades aprovadas, não soluções editoriais substituídas.
+- Classificar falhas como defeito do roteiro, defeito de implementação, teste obsoleto ou ambiguidade/contradição do contrato antes de agir.
+- Corrigir testes obsoletos em vez de alterar conteúdo editorial para satisfazer expectativas antigas. Resolver ambiguidades no contrato antes de criar novas exigências automatizadas.
+- Compatibilidade com estruturas antigas só é exigida quando houver requisito explícito de suporte legado.

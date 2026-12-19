@@ -2,6 +2,16 @@
 {%- assign section_domain = include.domain | default: "" -%}
 {%- assign section_icon = "info.svg" -%}
 {%- case section_domain -%}
+  {%- when "visa" -%}
+    {%- if section_title contains "modalidade" or section_title contains "tipo de visto" -%}
+      {%- assign section_icon = "ticket.svg" -%}
+    {%- elsif section_title contains "custo" or section_title contains "tarifa" -%}
+      {%- assign section_icon = "price-tag.svg" -%}
+    {%- elsif section_title contains "validade" or section_title contains "passaporte" -%}
+      {%- assign section_icon = "calendar-check.svg" -%}
+    {%- elsif section_title contains "documento" or section_title contains "requisito" -%}
+      {%- assign section_icon = "clipboard-check.svg" -%}
+    {%- endif -%}
   {%- when "visit" -%}
     {%- if section_title contains "deslocamento" or section_title contains "transporte" or section_title contains "percurso" or section_title contains "alternativas" or section_title contains "trajeto" -%}
       {%- assign section_icon = "route.svg" -%}

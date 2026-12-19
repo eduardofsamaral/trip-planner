@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 1.4  
+**Versão:** 1.5  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -79,11 +79,22 @@ Esses padrões são critérios de decisão, não uma ordem para transformar todo
 - Informações decisórias, custos, duração, alternativas, restrições e pendências devem ser localizáveis sem leitura integral de longos parágrafos.
 - O resumo de decisão sazonal deve ser visual e curto: comparar somente as duas janelas principais, com vantagens, desvantagens e recomendação explícita. Não publicar um inventário textual extenso de critérios repetidos.
 - A leitura inicial deve comunicar a proposta da viagem em poucos minutos. Como teste editorial, um leitor deve conseguir identificar destino, sequência, duração, experiências prioritárias, melhor janela e principais ressalvas sem percorrer todo o documento.
+- Quando existir um bloco de resumo executivo/ficha de decisão no roteiro, ele deve sintetizar o planejamento real, não listar apenas premissas administrativas (número de viajantes, origem, estado de pesquisa ou ausência de reservas).
+- O resumo executivo deve apresentar, em linguagem concisa, o percurso e sua lógica, distribuição de bases/noites, experiências que justificam a viagem, ritmo e duração porta a porta, janela sazonal recomendada, estratégia de transporte e situação orçamentária vigente. Incluir somente dados sustentados pelo roteiro; quando o orçamento estiver suspenso ou desatualizado, declarar isso e explicar o motivo.
+- A ficha de decisão deve separar escolhas já definidas, propostas ainda sujeitas a confirmação e pendências que podem alterar rota, custo ou viabilidade. Explicitar a consequência prática das pendências e o próximo passo necessário; não transformar sugestões em decisões confirmadas.
+- Resumo e ficha não devem duplicar as seções detalhadas. Funcionam como porta de entrada decisória, com links/referências internas quando o detalhe já estiver desenvolvido em outra parte do roteiro.
+- A existência desse bloco é opcional e específica do roteiro. Não criar a seção em documentos que não a possuem nem replicá-la automaticamente em todos os destinos.
 - Verificar a página renderizada em desktop e mobile; uma estrutura visualmente variada no Markdown não garante uma publicação legível.
 
 **Entregável de pré-migração:** inventário semântico + mapa conteúdo → apresentação + lista de ambiguidades que exigem decisão. A migração só começa depois da revisão desse plano. Se a migração for feita em PR, anexar o mapa ao corpo da PR ou mantê-lo em artefato interno versionado; nunca publicá-lo como conteúdo turístico.
 
 ## 3. Estrutura editorial de referência
+
+A sequência visual dentro de “O percurso” deve representar a rota geográfica real, incluindo circuitos itinerantes como etapas próprias quando atravessarem regiões entre cidades-base. O circuito usa estrutura semelhante à carta de cidade-base (título, duração, função e percurso), mas identidade visual própria; não deve ser contado como cidade-base.
+
+A visão global pode incluir um **resumo de bate-voltas e extensões** logo após a sequência geográfica. Esse componente é exclusivamente panorâmico: identifica origem → destino → retorno, período em chip, síntese curta e estado (roteiro principal, extensão opcional ou sugestão). Não substitui nem duplica as fichas completas. Toda logística, alternativas de transporte, duração porta a porta, custos, cuidados e descrição detalhada permanecem na seção específica da cidade-base de origem. Sugestões devem ser rotuladas como “Sugestão” e não podem parecer parte aprovada do roteiro.
+
+Quando a timeline/rota já exibir as noites por base e as noites/duração do circuito, omitir uma seção adicional de “Cidades-base e noites”; não repetir a mesma distribuição em cards ou tabela.
 
 A página organiza o percurso por **agrupamentos de visita**. Cidade-base e circuito itinerante são tipos diferentes de agrupamento, mas compartilham o mesmo nível de navegação e a mesma experiência de tabs quando houver dois ou mais agrupamentos principais.
 
@@ -135,9 +146,10 @@ Manter fora dos painéis locais o que se aplica ao percurso inteiro ou a mais de
 - calendário consolidado e orçamento geral;
 - comparação consolidada de ingressos quando os itens forem diretamente comparáveis;
 - vistos, documentos, seguro, saúde, segurança geral e preparação;
+- apresentar a situação de entrada/visto em painel visual compartilhado quando houver requisitos ou isenções relevantes para a nacionalidade considerada; a seção de preparação mantém o checklist e as instruções complementares.
 - contatos de emergência gerais e fontes transversais.
 
-Uma comparação de transporte que pertença a um bate-volta ou a uma etapa específica do circuito deve permanecer junto dessa unidade, e não ser deslocada para a seção transversal. Bate-voltas não constituem seção transversal: cada bate-volta ou excursão é apresentado dentro da cidade-base ou do circuito que o origina.
+A ficha completa e a comparação de transporte de um bate-volta ou etapa específica permanecem junto à unidade de origem. A visão global pode conter apenas o resumo panorâmico compartilhado, sem substituir ou duplicar as fichas.
 
 ### 3.4 Preservação e exceções
 
@@ -198,6 +210,7 @@ A Skill de Gastronomia governa pesquisa, campos, evidência e componentes; este 
 ### 4.6 Mapas
 
 - Incluir mapas quando ajudarem a compreender a geografia, as bases, os bate-voltas ou a sequência da viagem.
+- Quando houver mapa geral da rota, usar o título editorial comum **“Mapa da rota”** em todos os roteiros. O texto descritivo, os pontos e a representação geográfica variam conforme o destino; o título não.
 - Em roteiros maduros com rota geográfica definida, configurar o mapa integrado do layout por meio do front matter `map`, incluindo sequência, linha da rota e pontos nomeados com coordenadas. O mapa deve contemplar as etapas relevantes de circuitos itinerantes, sem convertê-las em cidades-base.
 - A galeria de abertura deve seguir a regra de cinco imagens da Skill Editorial quando houver cinco imagens relevantes e licenciadas; nunca sacrificar relevância ou licenciamento apenas para atingir a quantidade.
 - Relevância contextual é critério obrigatório para toda imagem publicada (capa, galeria e fichas): a fotografia deve corresponder de modo identificável e verificável ao destino/atração/experiência efetivamente incluído na rota-base. Imagens genéricas ou intercambiáveis, mesmo visualmente atraentes, não substituem imagens específicas; se não houver opção adequada e licenciada, usar fallback neutro e registrar a pendência.
@@ -265,4 +278,19 @@ O fluxo aprovado para esta rodada é:
 4. Após aprovação do piloto, migrar os roteiros complexos (China, Japão e Coreia) e depois os demais em ondas por maturidade.
 5. Manter roteiros apenas desejados ou em avaliação em formato proporcional ao estágio; não fabricar conteúdo para fazê-los parecer completos.
 
-**Registro de versão:** 1.4 — consolida a arquitetura global flexível, leitura rápida, decisão sazonal compacta, associação geográfica dos bate-voltas, atribuição junto às imagens e gastronomia contextualizada por agrupamento, com camada transversal excepcional.
+**Registro de versão:** 1.5 — acrescenta resumo global e panorâmico de bate-voltas após a sequência geográfica, sem substituir as fichas detalhadas nas cidades-base; permite cartão próprio de circuito na rota e remove duplicação da distribuição de noites.
+
+
+## Governança dos testes e precedência do contrato editorial
+
+O contrato editorial vigente e as Skills responsáveis por cada domínio são a fonte de verdade para os testes de migração. Testes automatizados devem acompanhar a arquitetura aprovada; não podem exigir que um roteiro retorne a estruturas, rótulos, campos ou redações superados.
+
+- Ao alterar o contrato ou uma Skill, revisar na mesma mudança os testes estruturais e de conteúdo afetados.
+- Testes estruturais verificam a arquitetura vigente: componentes, campos, hierarquia, navegação, acessibilidade e comportamento.
+- Testes de conteúdo verificam presença, integridade, relações, estados e coerência da informação, sem exigir redações literais ou seções que deixaram de fazer parte do contrato.
+- Testes de regressão preservam conteúdo válido e funcionalidades aprovadas; não congelam soluções editoriais substituídas.
+- Toda falha deve ser classificada antes da correção: defeito do roteiro, defeito de implementação, teste obsoleto ou ambiguidade/contradição do contrato.
+- Quando o teste estiver obsoleto, corrigir o teste e registrar a razão. Não alterar conteúdo editorial apenas para satisfazer uma expectativa antiga.
+- Quando houver ambiguidade no contrato, resolver a autoridade e atualizar a documentação antes de impor uma nova expectativa automatizada.
+
+A aprovação da migração exige que testes e roteiro estejam alinhados ao mesmo contrato vigente. Compatibilidade com estruturas antigas só deve ser mantida quando houver requisito explícito de suporte legado.
