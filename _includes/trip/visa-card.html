@@ -5,7 +5,10 @@
       <p class="visa-card__eyebrow">Preparação de entrada</p>
       <h2 id="visa-card-title">Visto para brasileiros</h2>
     </div>
-    <span class="visa-card__state">{{ visa.status | escape }}</span>
+    {% assign visa_state_class = "neutral" %}
+    {% if visa.status_state == "success" %}{% assign visa_state_class = "success" %}
+    {% elsif visa.status_state == "progress" %}{% assign visa_state_class = "progress" %}{% endif %}
+    <span class="visa-card__state visa-card__state--{{ visa_state_class }}">{{ visa.status | escape }}</span>
   </div>
   <div class="visa-card__facts">
     {% capture visa_modality_content %}<p>{{ visa.modality | escape }}</p>{% endcapture %}
