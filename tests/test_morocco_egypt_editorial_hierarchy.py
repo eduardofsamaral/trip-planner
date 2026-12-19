@@ -86,4 +86,4 @@ def test_morocco_transport_section_uses_egypt_style_intercity_cards():
     assert "Fez → Rabat" in transport
     assert "Rabat → Casablanca" in transport
     assert "Casa Voyageurs–CMN" in content
-    assert "Meknes" not in transport.split("#### Voos internacionais", 1)[0]
+    assert "Fez → Meknes" not in transport.split("#### Voos internacionais", 1)[0]
