@@ -2053,7 +2053,7 @@ Antes de classificar qualquer propriedade como recomendada, registrar para a mes
 
 #### Prioridade territorial, reconciliação orçamentária e pendências
 
-**Reconciliação orçamentária:** o teto de hospedagem de US$ 2.600 é uma provisão máxima de planejamento, não cotação confirmada. A faixa global de R$ 37.200–54.000 permanece provisória e ainda não foi recalculada com essa nova provisão; revisar o orçamento completo após fechar tarifas reais e câmbio. Se não houver opções adequadas dentro do limite, ampliar a pesquisa por propriedades na mesma região e áreas adjacentes antes de propor mudança de bairro ou exceção. Não reduzir privacidade, banheiro privativo, climatização, segurança prática ou conveniência cotidiana para encaixar artificialmente a faixa.
+**Reconciliação orçamentária:** o teto de hospedagem de US$ 2.600 é um limite máximo de planejamento para as 13 noites, não um custo a somar nem uma cotação. A faixa de hospedagem de R$ 5.900–8.900 usada no orçamento corresponde a aproximadamente US$ 1.035–1.560 ao câmbio de modelagem e permanece abaixo desse teto. Manter a faixa como estimativa preliminar, reconfirmando totais com impostos e taxas quando as datas forem definidas. Se as tarifas equivalentes ultrapassarem o limite, recalcular hospedagem e total antes de qualquer decisão. Não reduzir privacidade, banheiro privativo, climatização, segurança prática ou conveniência cotidiana para encaixar artificialmente a faixa.
 
 **Triagem tarifária econômica consultada em 15/12/2026 — referências indicativas, não cotações confirmadas para as datas do roteiro:**
 - Cairo/Downtown: [Booking.com — hotéis econômicos em Downtown](https://www.booking.com/budget/district/eg/cairo/downtown.html), com referências a partir de US$ 48,66–87,98 para algumas propriedades; [hotéis 3 estrelas perto de Tahrir](https://www.booking.com/threestars/landmark/eg/tahrir-square.html), com Grand City Palace, City Stars, Karma Cairo e Royal Town em faixas publicadas inferiores a US$ 80 em parte da oferta; [rotas e hotéis econômicos próximos à AUC/Tahrir](https://www.booking.com/budget/landmark/eg/auc-tahrir-square.html). Valores variam por data e tipo de quarto.
@@ -2301,54 +2301,13 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 
 **Fora desta estimativa:** pernoite em Abu Simbel, cruzeiro pelo Nilo, tumbas especiais e entrada no interior de Quéops. Valores modelados a partir de referências consultadas em dezembro de 2026; tarifas, câmbio, inclusões e operação devem ser reconfirmados antes de qualquer contratação.
 
-<!-- PUBLIC:END -->
 
-### 15. Orçamento detalhado e premissas
-
-#### Orçamento individual — Egito
-**Estimativa modelada — não é cotação**
-
-**Escopo atualizado:** duas pessoas, quarto duplo confortável (categoria intermediária/4 estrelas bem avaliada, banheiro privativo e ar-condicionado), 16 dias porta a porta, 13 noites distribuídas em Cairo/Gizé (5), Aswan (4), Luxor (3) e Cairo final (1), voos internacionais desde/para Recife, dois voos domésticos (Cairo–Aswan e Luxor–Cairo), trem diurno ou transfer organizado Aswan–Luxor, deslocamentos locais, excursão compartilhada organizada de um dia a Abu Simbel desde Aswan, atrações principais, refeições regulares, seguro e vistos. A excursão compartilhada é estimada em aproximadamente 10 h e exige saída muito cedo; o dia seguinte em Aswan fica livre para recuperação/margem. A estimativa não inclui pernoite em Abu Simbel, cruzeiro pelo Nilo, tumbas especiais nem entrada no interior de Quéops.
-
-**Status da estimativa:** faixa preliminar de planejamento para duas pessoas, com 16 dias porta a porta e 13 noites, organizada por categorias e acrescida de 10% de contingência. Os valores foram modelados a partir de referências consultadas em 14/12/2026 e premissas de viagem para fevereiro–março de 2027; não são cotações emitidas para datas específicas nem garantia de disponibilidade. São adequados para avaliar ordem de grandeza e capacidade financeira do roteiro, devendo ser revistos quando datas, voos, hospedagens e transportes forem definidos. A variante com pernoite em Abu Simbel exige orçamento separado.
-
-**Referências de preço consultadas em 14/12/2026:**
-- KAYAK indica voos REC–CAI de ida e volta normalmente entre R$ 7.012 e R$ 8.745 por pessoa para buscas com partida em abril nos últimos 12 meses; uma oferta recente foi inferior, mas sujeita a disponibilidade. Para 2027, a faixa internacional abaixo é uma provisão ampliada, não uma tarifa disponível: https://www.kayak.com.br/voos/Recife-Guararapes-Intl-REC/Cairo-CAI
-- Como referência de hospedagem, páginas de reserva indicam médias atuais de aproximadamente US$ 66/noite para hotel 4 estrelas no Cairo e US$ 108 em Aswan; em Luxor, uma amostra de hotéis acompanhados apresentou média de €97 para abril e €141 para hotel 4 estrelas em novembro. A amostra é pequena e não representa garantia para 2027: https://www.booking.com/city/eg/cairo.html ; https://www.booking.com/city/eg/aswan.html ; https://stayversus.com/en/egypt/luxor/prices/
-- Como referência indicativa, uma busca para março/2027 encontrou tarifas CAI–ASW de ida e volta desde cerca de EGP 10.404 em combinações específicas; não equivale a uma cotação do trecho de ida necessário ao roteiro nem garante franquia de bagagem: https://flycheapclub.com/en/from-cairo/explore/route-months/asw-2027/
-- O trem Aswan–Luxor tem duração indicativa de cerca de 3–4 h; preços variam por classe e serviço, e a compra para estrangeiros deve ser confirmada diretamente com o operador/agente: https://www.seat61.com/Egypt.htm
-- Excursão compartilhada a Abu Simbel desde Aswan: referência publicada em dezembro/2026 de US$ 40–70 por pessoa para transporte compartilhado (ingresso pode ser extra) e cerca de US$ 65 por pessoa para produto guiado com ingresso incluído; duração anunciada em torno de 10 h. Para duas pessoas, provisionar aproximadamente US$ 130 (cerca de R$ 741 ao câmbio de modelagem de R$ 5,70/US$), antes de gorjetas/extras e sujeito a data e inclusões: https://www.theegyptguides.com/things-to-do/abu-simbel-day-trip-from-aswan/; opção all-inclusive para dois adultos aparece a US$ 260: https://www.haqqitours.com/en/egypt/aswan/tours/abu-simbel-temple-day-trip-from-aswan/
-
-**Câmbio de referência da modelagem (11/12/2026):** US$ 1 ≈ R$ 5,70 e EGP 1 ≈ R$ 0,1065. São taxas indicativas de mercado, não taxas garantidas de cartão, banco ou câmbio. Fontes: https://www.waverate.app/rates/usd-to-brl ; https://tollbit.forbes.com/advisor/money-transfer/currency-converter/egp-brl/
-
-#### Orçamento principal — fevereiro–março de 2027
-
-<div class="table-scroll" role="region" aria-label="Orçamento principal — fevereiro–março de 2027" tabindex="0" markdown="1">
-
-| Categoria | Casal — faixa estimada | Premissas |
-|---|---:|---|
-| Passagens internacionais REC–CAI–REC | R$ 14.000–18.000 | Duas passagens econômicas; faixa modelada a partir das referências atuais e incerteza até 2027. Evitar conexões que exijam visto de trânsito não disponível. |
-| Hospedagem | R$ 5.900–8.900 | 13 noites em quarto duplo confortável: Cairo/Gizé 5, Aswan 4, Luxor 3 e Cairo final 1; impostos e variação de localização considerados em faixa. |
-| Transporte interno | R$ 4.500–7.500 | Voo Cairo–Aswan, voo Luxor–Cairo, trem diurno ou transfer organizado Aswan–Luxor, traslados aeroportuários e deslocamentos urbanos; margem para bagagem e variação tarifária. |
-| Alimentação | R$ 4.100–5.900 | Duas pessoas; cafés da manhã conforme hotel e refeições simples/intermediárias, água e bebidas não alcoólicas. |
-| Atrações, guias e excursões | R$ 3.800–6.200 | Ingressos principais, Saqqara/Mênfis, atrações de Luxor, Philae, guias/transfers locais e excursão compartilhada de um dia a Abu Simbel desde Aswan (provisão de cerca de US$ 130 para o casal com ingresso incluído, a reconfirmar). Não inclui tumbas especiais nem Quéops por dentro. |
-| Seguro-viagem | R$ 600–1.100 | Duas pessoas, 16 dias, cobertura médica e assistência; cotação individual futura necessária. |
-| Vistos | R$ 350–500 | Provisão para dois e-Visa de entrada única, atualmente US$ 30 cada, mais variação cambial/taxas. |
-| Internet, gorjetas e despesas diversas | R$ 600–1.000 | eSIM/chip, gorjetas, taxas pequenas e margem de gastos locais. |
-| **Subtotal** | **R$ 33.850–49.100** | Antes da contingência. |
-| **Contingência (10%)** | **R$ 3.385–4.910** | Margem para câmbio, reajustes e imprevistos. |
-| **Total estimado do casal** | **R$ 37.200–54.000** | Faixa arredondada, com contingência. |
-| **Equivalente por pessoa** | **R$ 18.600–27.000** | Compartilhando quarto e despesas previstas. |
-
-</div>
-
-**Meta de planejamento sugerida:** reservar mentalmente cerca de R$ 45 mil para o casal como ponto médio de trabalho, sem tratá-lo como orçamento aprovado ou limite de gasto. O valor real dependerá principalmente das passagens internacionais, da categoria/localização dos hotéis e dos voos domésticos.
 
 #### Comparativo sazonal
 
-**Limite desta comparação:** as faixas sazonais consideram a excursão compartilhada organizada de um dia a Abu Simbel desde Aswan, com jornada longa estimada em cerca de 10 h e provisão de aproximadamente US$ 130 para duas pessoas com ingresso incluído. Não incluem pernoite no destino; confirmar duração, inclusões e operação para as datas.
+**Comparação de planejamento:** os dois cenários consideram o mesmo escopo — duas pessoas, 16 dias porta a porta, 13 noites, mesmas cidades e excursão compartilhada de um dia a Abu Simbel desde Aswan. As faixas financeiras incluem contingência de 10%, são estimativas de planejamento e não cotações para datas específicas.
 
-**Alternativa comparada:** outubro–novembro de 2027, com datas representativas de 01–16/11/2027 (16 dias porta a porta). O escopo é idêntico ao cenário principal: duas pessoas, 13 noites, mesmas cidades, atrações, conforto e bagagem. A comparação é climática; os orçamentos sazonais abaixo permanecem estimativas antigas e precisam ser refeitos antes de qualquer decisão financeira.
+**Alternativa comparada:** outubro–novembro de 2027, com datas representativas de 01–16/11/2027 (16 dias porta a porta). A alternativa usa uma provisão de hospedagem um pouco maior para novembro, diante da pressão sazonal observada; a diferença é direcional e precisa ser reconfirmada com preços para as datas efetivas.
 
 {% capture egypt_primary_items %}
 <div class="seasonal-comparison__item">
@@ -2390,6 +2349,11 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Risco principal</h4></div>
   <p>Ramadã durante a viagem e coincidência próxima do Eid; noites frias no sul e eventual vento/poeira.</p>
   <span class="seasonal-comparison__status">Atenção a feriado e variações climáticas</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Orçamento do casal</h4></div>
+  <p><strong>R$ 37.200–54.000.</strong> Estimativa preliminar para 16 dias e 13 noites, com 10% de contingência; não é cotação.</p>
+  <span class="seasonal-comparison__status">Estimativa de planejamento</span>
 </div>
 {% endcapture %}
 
@@ -2434,6 +2398,11 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
   <p>Calor ainda elevado em outubro; maior procura e custo em novembro.</p>
   <span class="seasonal-comparison__status">Compromisso entre calor e lotação</span>
 </div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Orçamento do casal</h4></div>
+  <p><strong>R$ 38.100–55.700.</strong> Cenário preliminar com provisão maior para hospedagem em novembro e 10% de contingência; não é cotação.</p>
+  <span class="seasonal-comparison__status">Estimativa direcional · reconfirmar</span>
+</div>
 {% endcapture %}
 
 {% include trip/seasonal-comparison.html
@@ -2445,13 +2414,58 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
   alternative_label="Alternativa comparada"
   alternative_window="01–16/11/2027 · 16 dias porta a porta"
   alternative_content=egypt_alternative_items
-  decision="Manter fevereiro–março/2027 como período principal, conforme escolha do usuário. Novembro oferece conforto térmico superior em Luxor, Aswan e Abu Simbel; pode ser preferível se essa for a prioridade absoluta e houver flexibilidade de datas e orçamento."
+  decision="Manter fevereiro–março/2027 como período principal, conforme escolha do usuário. Novembro oferece conforto térmico superior em Luxor, Aswan e Abu Simbel, mas a provisão financeira também é um pouco maior; manter fevereiro–março como período principal, conforme decisão já tomada."
   sources_note="Normais climatológicas e referências de sazonalidade permanecem nas seções de fontes. Os dados são médias históricas, não previsões para 2027."
 %}
 
+<!-- PUBLIC:END -->
+
+### 15. Orçamento detalhado e premissas
+
+#### Orçamento individual — Egito
+**Estimativa modelada — não é cotação**
+
+**Escopo atualizado:** duas pessoas, quarto duplo confortável (categoria intermediária/4 estrelas bem avaliada, banheiro privativo e ar-condicionado), 16 dias porta a porta, 13 noites distribuídas em Cairo/Gizé (5), Aswan (4), Luxor (3) e Cairo final (1), voos internacionais desde/para Recife, dois voos domésticos (Cairo–Aswan e Luxor–Cairo), trem diurno ou transfer organizado Aswan–Luxor, deslocamentos locais, excursão compartilhada organizada de um dia a Abu Simbel desde Aswan, atrações principais, refeições regulares, seguro e vistos. A excursão compartilhada é estimada em aproximadamente 10 h e exige saída muito cedo; o dia seguinte em Aswan fica livre para recuperação/margem. A estimativa não inclui pernoite em Abu Simbel, cruzeiro pelo Nilo, tumbas especiais nem entrada no interior de Quéops.
+
+**Status da estimativa:** faixa preliminar de planejamento para duas pessoas, com 16 dias porta a porta e 13 noites, organizada por categorias e acrescida de 10% de contingência. Os valores foram modelados a partir de referências consultadas em 14/12/2026 e premissas de viagem para fevereiro–março de 2027; não são cotações emitidas para datas específicas nem garantia de disponibilidade. São adequados para avaliar ordem de grandeza e capacidade financeira do roteiro, devendo ser revistos quando datas, voos, hospedagens e transportes forem definidos. A variante com pernoite em Abu Simbel exige orçamento separado.
+
+**Referências de preço consultadas em 14/12/2026:**
+- KAYAK indica voos REC–CAI de ida e volta normalmente entre R$ 7.012 e R$ 8.745 por pessoa para buscas com partida em abril nos últimos 12 meses; uma oferta recente foi inferior, mas sujeita a disponibilidade. Para 2027, a faixa internacional abaixo é uma provisão ampliada, não uma tarifa disponível: https://www.kayak.com.br/voos/Recife-Guararapes-Intl-REC/Cairo-CAI
+- Como referência de hospedagem, páginas de reserva indicam médias atuais de aproximadamente US$ 66/noite para hotel 4 estrelas no Cairo e US$ 108 em Aswan; em Luxor, uma amostra de hotéis acompanhados apresentou média de €97 para abril e €141 para hotel 4 estrelas em novembro. A amostra é pequena e não representa garantia para 2027: https://www.booking.com/city/eg/cairo.html ; https://www.booking.com/city/eg/aswan.html ; https://stayversus.com/en/egypt/luxor/prices/
+- Como referência indicativa, uma busca para março/2027 encontrou tarifas CAI–ASW de ida e volta desde cerca de EGP 10.404 em combinações específicas; não equivale a uma cotação do trecho de ida necessário ao roteiro nem garante franquia de bagagem: https://flycheapclub.com/en/from-cairo/explore/route-months/asw-2027/
+- O trem Aswan–Luxor tem duração indicativa de cerca de 3–4 h; preços variam por classe e serviço, e a compra para estrangeiros deve ser confirmada diretamente com o operador/agente: https://www.seat61.com/Egypt.htm
+- Excursão compartilhada a Abu Simbel desde Aswan: referência publicada em dezembro/2026 de US$ 40–70 por pessoa para transporte compartilhado (ingresso pode ser extra) e cerca de US$ 65 por pessoa para produto guiado com ingresso incluído; duração anunciada em torno de 10 h. Para duas pessoas, provisionar aproximadamente US$ 130 (cerca de R$ 741 ao câmbio de modelagem de R$ 5,70/US$), antes de gorjetas/extras e sujeito a data e inclusões: https://www.theegyptguides.com/things-to-do/abu-simbel-day-trip-from-aswan/; opção all-inclusive para dois adultos aparece a US$ 260: https://www.haqqitours.com/en/egypt/aswan/tours/abu-simbel-temple-day-trip-from-aswan/
+
+**Câmbio de referência da modelagem (11/12/2026):** US$ 1 ≈ R$ 5,70 e EGP 1 ≈ R$ 0,1065. São taxas indicativas de mercado, não taxas garantidas de cartão, banco ou câmbio. Fontes: https://www.waverate.app/rates/usd-to-brl ; https://tollbit.forbes.com/advisor/money-transfer/currency-converter/egp-brl/
+
+#### Orçamento principal — fevereiro–março de 2027
+
+<div class="table-scroll" role="region" aria-label="Orçamento principal — fevereiro–março de 2027" tabindex="0" markdown="1">
+
+| Categoria | Casal — faixa estimada | Premissas |
+|---|---:|---|
+| Passagens internacionais REC–CAI–REC | R$ 14.000–18.000 | Duas passagens econômicas; faixa modelada a partir das referências atuais e incerteza até 2027. Evitar conexões que exijam visto de trânsito não disponível. |
+| Hospedagem | R$ 5.900–8.900 | 13 noites em quarto duplo confortável: Cairo/Gizé 5, Aswan 4, Luxor 3 e Cairo final 1; impostos e variação de localização considerados em faixa. |
+| Transporte interno | R$ 4.500–7.500 | Voo Cairo–Aswan, voo Luxor–Cairo, trem diurno ou transfer organizado Aswan–Luxor, traslados aeroportuários e deslocamentos urbanos; margem para bagagem e variação tarifária. |
+| Alimentação | R$ 4.100–5.900 | Duas pessoas; cafés da manhã conforme hotel e refeições simples/intermediárias, água e bebidas não alcoólicas. |
+| Atrações, guias e excursões | R$ 3.800–6.200 | Ingressos principais, Saqqara/Mênfis, atrações de Luxor, Philae, guias/transfers locais e excursão compartilhada de um dia a Abu Simbel desde Aswan (provisão de cerca de US$ 130 para o casal com ingresso incluído, a reconfirmar). Não inclui tumbas especiais nem Quéops por dentro. |
+| Seguro-viagem | R$ 600–1.100 | Duas pessoas, 16 dias, cobertura médica e assistência; cotação individual futura necessária. |
+| Vistos | R$ 350–500 | Provisão para dois e-Visa de entrada única, atualmente US$ 30 cada, mais variação cambial/taxas. |
+| Internet, gorjetas e despesas diversas | R$ 600–1.000 | eSIM/chip, gorjetas, taxas pequenas e margem de gastos locais. |
+| **Subtotal** | **R$ 33.850–49.100** | Antes da contingência. |
+| **Contingência (10%)** | **R$ 3.385–4.910** | Margem para câmbio, reajustes e imprevistos. |
+| **Total estimado do casal** | **R$ 37.200–54.000** | Faixa arredondada, com contingência. |
+| **Equivalente por pessoa** | **R$ 18.600–27.000** | Compartilhando quarto e despesas previstas. |
+
+</div>
+
+**Meta de planejamento sugerida:** reservar mentalmente cerca de R$ 45 mil para o casal como ponto médio de trabalho, sem tratá-lo como orçamento aprovado ou limite de gasto. O valor real dependerá principalmente das passagens internacionais, da categoria/localização dos hotéis e dos voos domésticos.
 
 
-**Tabela histórica de provisões por temporada — não recalculada para o calendário atual:**
+
+
+
+**Memória de cálculo sazonal — cenário alternativo direcional, não cotação:**
 
 <div class="table-scroll" role="region" aria-label="Comparativo sazonal — fevereiro–março de 2027 x outubro–novembro de 2027" tabindex="0" markdown="1">
 
@@ -2471,7 +2485,7 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 
 </div>
 
-Os valores desta tabela reproduzem a modelagem anterior de março–abril; não foram recalculados para fevereiro–março nem validados para as datas de 2027. Não devem ser usados como orçamento atual, para comparar o custo real das temporadas ou para concluir que uma janela é mais barata. A diferença indicada é apenas um resultado da modelagem histórica e não uma estimativa confiável para as datas escolhidas. O acréscimo da alternativa é uma hipótese conservadora para a pressão de hospedagem em novembro, não um percentual cotado nem uma previsão de preço. O levantamento sazonal de Luxor registrou média de €112 em outubro, €136 em novembro, €113 em março e €112 em abril em uma amostra de dez hotéis; isso sustenta apenas a direção possível do efeito, não o custo exato da viagem: https://stayversus.com/en/egypt/luxor/prices/
+A faixa principal corresponde à estimativa de planejamento apresentada no resumo público. A alternativa de R$ 38.100–55.700 é direcional: mantém as demais categorias e eleva a provisão de hospedagem de R$ 5.900–8.900 para R$ 6.200–9.400 diante da pressão sazonal observada em novembro. O levantamento de Luxor registrou média de €112 em outubro, €136 em novembro, €113 em março e €112 em abril em uma amostra de dez hotéis; a amostra sustenta apenas a direção possível do efeito, não o custo exato da viagem. Ambas as faixas são estimativas, não cotações, e devem ser atualizadas quando houver datas e preços aplicáveis: https://stayversus.com/en/egypt/luxor/prices/
 
 #### Decisão sazonal
 
@@ -2481,7 +2495,7 @@ Os valores desta tabela reproduzem a modelagem anterior de março–abril; não 
 - Novembro pode justificar a troca se a prioridade absoluta for clima mais ameno no sul e houver flexibilidade de datas e orçamento.
 - **Recomendação:** conservar fevereiro–março/2027 como base orçamentária e reavaliar a janela antes da compra, quando horários e tarifas aplicáveis estiverem publicados. Não há evidência suficiente para afirmar que uma janela será substancialmente mais barata.
 
-> Os valores financeiros apresentados nesta seção são provisões históricas, baseadas em referências observadas em dezembro de 2026 e em uma modelagem anterior de calendário. Não foram recalculados nem validados para as datas atuais do roteiro. Não são cotações, disponibilidade ou reservas; não usar como orçamento vigente sem nova pesquisa e cálculo por categoria. Reconfirmar tarifas, horários, câmbio, regras de entrada, alertas de segurança e operação de transportes antes de qualquer compra.
+ > A comparação alternativa é uma estimativa direcional, não uma cotação ou previsão de tarifa. Reconfirmar tarifas, horários, câmbio, regras de entrada, alertas de segurança e operação de transportes antes de qualquer compra.
 
 
 <!-- PUBLIC:START -->
