@@ -614,16 +614,15 @@ def ancestors(node):
 def main():
     if not SITE.exists():
         raise FileNotFoundError("_site não existe; execute após o build Jekyll.")
-    matches = [
-        path for path in SITE.rglob("*.html")
-        if "cairo-gize-title" in path.read_text(encoding="utf-8", errors="replace")
-    ]
-    if len(matches) != 1:
-        raise ValueError(
-            "esperada uma única página HTML do Egito com os capítulos; "
-            f"encontradas {len(matches)}"
+    # O Jekyll pode renderizar outras páginas/documentos que reproduzam
+    # exemplos de IDs do Egito. Validar o permalink canônico evita contar
+    # essas ocorrências documentais como páginas duplicadas do roteiro.
+    egypt_page = SITE / "trips" / "egito" / "index.html"
+    if not egypt_page.is_file():
+        raise FileNotFoundError(
+            "página canônica do Egito ausente: trips/egito/index.html"
         )
-    validate(matches[0])
+    validate(egypt_page)
 
     # Página temporária de fixture: força o Jekyll a renderizar um food-card
     # sem include.image, já que o roteiro do Egito não contém essa ocorrência.
