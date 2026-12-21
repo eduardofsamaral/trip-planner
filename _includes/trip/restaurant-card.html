@@ -76,7 +76,7 @@
             {% capture restaurant_sources_icon %}{% include trip/section-icon.html domain="restaurant" title="Fontes e canais" %}{% endcapture %}
             {% include trip/info-section.html modifier="restaurant-card__sources" title="Fontes e canais" title_tag=detail_title_tag icon_src=restaurant_sources_icon content_html=restaurant_sources_html content_layout=include.sources_layout %}
           {% endif %}
-        </div>        </div>
+        </div>
       </details>
     {% endif %}
     {% if include.caution %}{% assign caution_content = include.caution | escape %}{% include components/alert.html class="restaurant-card__caution" severity="warning" title=include.caution_label content=caution_content %}{% endif %}
