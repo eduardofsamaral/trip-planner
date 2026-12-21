@@ -1,0 +1,131 @@
+---
+layout: page
+title: "Contratos Semânticos dos Componentes de Domínio"
+permalink: /metodo/contratos-semanticos-componentes/
+---
+
+# Contratos Semânticos dos Componentes de Domínio
+
+**Versão:** 1.0  
+**Estado:** contrato-alvo aprovado; implementação e migração ainda pendentes.
+
+Este documento define as APIs semânticas dos componentes de domínio. A presença de um campo aqui não significa que o renderer já o consuma.
+
+## 1. Convenções de nomenclatura
+
+- Usar nomes que expressem finalidade, nunca posição (detail1, fact2, stat3).
+- Usar o sufixo _content quando o campo representar um bloco editorial ou formatado — normalmente Markdown — e isso ajudar a distingui-lo de um valor, estado, metadado ou objeto estruturado.
+- Não acrescentar _content automaticamente a todo campo textual.
+- Usar _state para estados categóricos; _note para observações explicativas curtas; nomes no plural para coleções; e _url para endereços web.
+- O chamador fornece dados e conteúdo. O componente de domínio controla títulos canônicos, ordem, hierarquia, apresentação, ícones e omissão de campos opcionais.
+- Componentes visuais não interpretam semântica de domínio.
+- Campos opcionais vazios são omitidos. Nenhum dado fornecido pode desaparecer silenciosamente.
+- Campos semanticamente distintos não podem ser fundidos nem usados como fallback uns dos outros sem regra explícita.
+- Evidência, cotação, elegibilidade, prioridade editorial, disponibilidade e alerta são dimensões independentes.
+
+## 2. StayCard — hospedagem
+
+| Campo | Função |
+|---|---|
+| priority | Prioridade na comparação: principal, alternativa, referência ou excluída; não representa evidência nem reserva. |
+| evidence_state | Estado da evidência: verificada, parcial, não verificada ou desatualizada. |
+| quote_state | Situação da cotação: disponível, parcial, indisponível ou não pesquisada. |
+| eligibility_state | Adequação: elegível, condicional, não elegível ou pendente. |
+| evidence_note | Explica qualidade, origem ou limitação da evidência. |
+| quote_note | Explica datas, categoria, composição ou lacunas do preço. |
+| eligibility_note | Explica condições que afetam a adequação. |
+| price_indicator | Síntese compacta do preço; não substitui preço detalhado ou estado da cotação. |
+| location_indicator | Síntese da localização/acesso. |
+| room_indicator | Síntese da categoria e configuração da acomodação. |
+| price | Conteúdo detalhado de preço, datas, taxas e premissas. |
+| privacy | Conteúdo detalhado de quarto, banheiro e privacidade. |
+| conditions | Condições e pendências operacionais. |
+| details | Contexto adicional da propriedade e comparação. |
+
+Apresentação: identidade e canais; prioridade; evidência e cotação; adequação; avaliação; indicadores; preço e privacidade; condições; detalhes. Prioridade, evidência, cotação e elegibilidade devem ter rótulos próprios. Condições não substituem estado da evidência ou cotação. A migração deve preservar integralmente o conteúdo atual de status, conditions, price, privacy, details e indicadores. Não converter texto livre em estado categórico sem classificação verificável.
+
+## 3. ExperienceCard — atração ou experiência
+
+Subseções editoriais opcionais, com títulos e ordem controlados pelo componente:
+
+| Campo | Título |
+|---|---|
+| observation_content | O que observar |
+| experience_content | Percurso e experiências |
+| access_cost_content | Acesso, ingressos e custo |
+| opening_hours_content | Horário de funcionamento |
+| comfort_safety_content | Conforto e cuidados |
+| itinerary_fit_content | Como encaixar no roteiro |
+
+Usar a coleção indicators com identificadores permitidos: duration, opening_hours, best_time, admission, physical_effort e access. Cada item pode conter value, note, icon e state, quando aplicável. O identificador determina rótulo, ícone e posição; não enviar títulos livres nem slots numéricos. A coleção é variável e não exige preenchimento artificial.
+
+Prioridade editorial (must-see, recommended, complementary), indicadores, estado operacional, evidência e alertas permanecem separados. Galeria, créditos, introdução, essencial e link oficial de ação continuam como campos próprios.
+
+## 4. VisitCard — excursão ou logística de visita
+
+| Campo | Função |
+|---|---|
+| origin, destination | Origem e destino. |
+| duration | Duração porta a porta. |
+| travel_mode | Modalidade de referência. |
+| summary | Síntese logística. |
+| route_content | Percurso e sequência. |
+| alternatives_content | Alternativas de deslocamento. |
+| operating_conditions_content | Frequência, horários e condições operacionais. |
+| precautions_content | Cuidados, riscos e limitações. |
+| itinerary_fit_content | Integração ao roteiro. |
+| transport_options | Coleção estruturada de alternativas de transporte. |
+
+Cada transport_option pode registrar modalidade, duração porta a porta, custo e moeda, conforto, frequência, risco de conexão, fonte, data e observações. Dados desconhecidos permanecem explicitamente não confirmados ou não encontrados. Comparação de transporte é estrutura própria, não HTML livre em transport_content. A logística da excursão não deve ser modelada como ficha de atração.
+
+## 5. FoodCard — prato ou bebida
+
+O componente representa exclusivamente prato ou bebida. O argumento type="dish" é redundante e não integra a API.
+
+| Campo | Título |
+|---|---|
+| composition_content | Composição |
+| experience_content | Consumo e experiência |
+| consumption_content | Momento e forma de consumo |
+| where_to_find_content | Onde encontrar |
+| sources_content | Fontes e canais |
+
+Os blocos são opcionais e a ordem é controlada pelo componente. Alergênicos, restrições e riscos alimentares permanecem em alerta visível no fluxo principal, fora de conteúdo recolhível. Metadados compactos migram para uma coleção sem posições fixas; o nome e esquema definitivos da coleção serão validados no desenho de implementação. Não usar fact1…factN. Onde encontrar e fontes/canais são blocos distintos.
+
+## 6. RestaurantCard — restaurante
+
+Campos semânticos aprovados:
+
+- menu_content — Oferta e menu
+- pricing_content — Preços
+- opening_hours_content — Funcionamento
+- payment_content — Pagamento
+- contact_content — Endereço e contato
+- sources_content — Fontes e canais
+
+São campos opcionais, não seis requisitos de preenchimento para todo estabelecimento. O componente define títulos, ícones, ordem, hierarquia e omissão. Canais oficiais no cabeçalho não devem ser repetidos desnecessariamente em fontes. Os fatos compactos ainda precisam de contrato semântico próprio; fact1…factN são dívida de migração, não modelo-alvo.
+
+## 7. RegionCard — região ou bairro
+
+Preservar a API existente: name, role, access, convenience, tradeoff e details. Valores válidos de role: primary, alternative, conditional, not_recommended e experience. Documentar se details aceita texto simples ou Markdown antes da migração. Acesso, conveniência e limitações são eixos distintos.
+
+## 8. VisaCard — condições de entrada
+
+Preservar os campos semânticos existentes: modalidade, custo, validade, documentos, estado, fonte, data de consulta e reconfirmação. Definir obrigatoriedade e omissão individual dos fatos. Seções sem informação útil não devem ser renderizadas vazias. Estado, fonte, data e reconfirmação permanecem distintos.
+
+## 9. Critérios de conformidade e migração
+
+- Rejeitar slots posicionais e campos desconhecidos.
+- Validar tipos, valores categóricos e obrigatoriedade.
+- Verificar títulos e ordem canônicos no renderer, não por nomes de destinos.
+- Testar coleções vazias, parciais, completas e com identificadores inválidos.
+- Verificar que omissões não alteram títulos, posição ou conteúdo dos demais campos.
+- Verificar que todos os dados fornecidos são consumidos ou geram erro explícito.
+- Distinguir prioridade, evidência, cotação, elegibilidade, disponibilidade e alerta.
+- Usar fixtures sintéticas e comparar fonte, HTML e DOM publicado.
+- Migrar chamadas somente após aprovação do contrato e dos testes.
+- Não alterar dados, decisões, custos, horários, reservas ou estados de viagem durante migração de API.
+
+## 10. Estado de implementação
+
+Este documento registra o contrato-alvo aprovado. Os contratos de StayCard, ExperienceCard, VisitCard e FoodCard ainda exigem implementação. Não declarar conformidade de renderer ou consumidores antes dos testes correspondentes.
