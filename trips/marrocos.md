@@ -1873,21 +1873,74 @@ Usar como bloco urbano no Dia 16, após a chegada desde Rabat. O Dia 17 fica res
 
 **Comparação qualitativa de 11/12/2026:** duas pessoas, hospedagem confortável e circuito de 5 dias/4 noites. Custos e disponibilidade ainda dependem de cotação.
 
-<div class="table-scroll" tabindex="0" markdown="1">
-
-| Critério | Outono/2027 · principal | Primavera/2027 · alternativa |
-|---|---|---|
-| Janela de referência | Setembro–outubro, com preferência por outubro | 08–25/04/2027 |
-| Cidades imperiais | Dias amenos a quentes e noites mais frescas; boa janela para medinas e visitas urbanas | Condições também favoráveis, com maior possibilidade de chuva variável |
-| Atlas e Saara | Outubro tende a oferecer calor diurno mais controlado e noites frias | Março–abril também é adequado; atenção a vento, areia e noites frias |
-| Lotação e custos | Demanda internacional; feriados e eventos podem elevar preços | Feriados e férias europeias podem pressionar voos e riads |
-| Orçamento do casal | **A recalcular** · orçamento suspenso até cotação do circuito de 5 dias/4 noites | **A recalcular** · não há cenário validado para 5 dias |
-| Principal incerteza | Tarifa multi-city REC–RAK / CMN–REC e excursão compartilhada | Os mesmos fatores; não há evidência de economia sazonal |
-
+{% capture primary_items %}
+<div class="seasonal-comparison__item seasonal-comparison__item--winner">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Cidades imperiais</h4></div>
+  <p>Dias amenos a quentes e noites mais frescas; boa janela para medinas e visitas urbanas.</p>
+  <span class="seasonal-comparison__advantage">Melhor neste critério</span>
 </div>
+<div class="seasonal-comparison__item seasonal-comparison__item--winner">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Atlas e Saara</h4></div>
+  <p>Outubro tende a oferecer calor diurno mais controlado e noites frias.</p>
+  <span class="seasonal-comparison__advantage">Melhor neste critério</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/calendar-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Lotação e custos</h4></div>
+  <p>Demanda internacional; feriados e eventos podem elevar preços.</p>
+  <span class="seasonal-comparison__status">Sem vantagem comprovada</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Orçamento do casal</h4></div>
+  <p><strong>A recalcular.</strong> Orçamento suspenso até cotação do circuito de 5 dias/4 noites.</p>
+  <span class="seasonal-comparison__status">Pendente de cotação</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Principal incerteza</h4></div>
+  <p>Tarifa multi-city REC–RAK / CMN–REC e excursão compartilhada.</p>
+  <span class="seasonal-comparison__status">Reconfirmar</span>
+</div>
+{% endcapture %}
 
-**Decisão sazonal:** manter o outono de 2027 como período principal; primavera de 2027 é alternativa válida, sem economia comprovada. Fontes, data de consulta e ressalvas permanecem registradas na seção de referências.
+{% capture alternative_items %}
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Cidades imperiais</h4></div>
+  <p>Condições também favoráveis, com maior possibilidade de chuva variável.</p>
+  <span class="seasonal-comparison__status">Alternativa viável</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Atlas e Saara</h4></div>
+  <p>Março–abril também é adequado; atenção a vento, areia e noites frias.</p>
+  <span class="seasonal-comparison__status">Alternativa viável</span>
+</div>
+<div class="seasonal-comparison__item seasonal-comparison__item--winner">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/calendar-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Lotação e custos</h4></div>
+  <p>Feriados e férias europeias podem pressionar voos e riads.</p>
+  <span class="seasonal-comparison__advantage">Sem vantagem demonstrada para o outono</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Orçamento do casal</h4></div>
+  <p><strong>A recalcular.</strong> Não há cenário validado para o circuito de 5 dias.</p>
+  <span class="seasonal-comparison__status">Pendente de cotação</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Principal incerteza</h4></div>
+  <p>Os mesmos fatores; não há evidência de economia sazonal.</p>
+  <span class="seasonal-comparison__status">Reconfirmar</span>
+</div>
+{% endcapture %}
 
+{% include trip/seasonal-comparison.html
+  primary_title="Outono/2027"
+  primary_label="Período principal"
+  primary_window="Setembro–outubro · preferência por outubro"
+  primary_content=primary_items
+  alternative_title="Primavera/2027"
+  alternative_label="Alternativa"
+  alternative_window="08–25/04/2027"
+  alternative_content=alternative_items
+  decision="Manter o outono de 2027 como período principal. A primavera de 2027 é alternativa válida, mas não há economia comprovada."
+  sources_note="Fontes, data de consulta e ressalvas permanecem registradas na seção de referências."
+%}
 
 ### Experiência cultural transversal — chá marroquino
 
