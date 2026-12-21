@@ -886,7 +886,7 @@ Foto: Manuel Heinemann, 13/03/2010, Wikimedia Commons, CC BY-SA 3.0 (também pub
   menu_content="Menu oficial consultado em 13/12/2026 lista tajines de frango, kefta, cordeiro e carne bovina, além de tanjia marrakchia. A oferta deve ser reconfirmada diretamente antes da visita."
   pricing_content="Preços publicados no menu online: tajines de 70 a 110 MAD conforme a versão; tanjia marrakchia 150 MAD. Valores sujeitos a alteração e confirmação presencial."
   opening_hours_content="Horário publicado: diariamente, 8h–23h. Reconfirmar antes da visita."
-  payment_content="Place Jamaa El Fna, Marrakech. Consultar os canais oficiais para contato e informações atualizadas."
+  contact_content="Place Jamaa El Fna, Marrakech. Consultar os canais oficiais para contato e informações atualizadas."
   payment_content="Meios de pagamento não identificados nas informações consultadas; confirmar diretamente com o estabelecimento."
   sources_content="Menu oficial e site institucional consultados em 13/12/2026. Os atalhos para os dois canais oficiais permanecem no cabeçalho desta ficha."
 %}
