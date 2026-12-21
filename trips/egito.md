@@ -2287,25 +2287,14 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 
 ## Orçamento
 
-<div class="trip-budget-panel" aria-label="Estado do orçamento do Egito">
-  <div class="trip-budget-total">
-    <span>ORÇAMENTO</span>
-    <strong>A recalcular</strong>
-    <small>A faixa histórica de R$ 37.200–54.000 não foi recalculada para o calendário e a logística atuais. Não utilizar como orçamento vigente.</small>
-  </div>
-  <div class="trip-budget-grid">
-    <div><strong>Voos</strong><span>Internacionais e domésticos</span></div>
-    <div><strong>Hospedagem</strong></div>
-    <div><strong>Transportes</strong><span>Entre cidades e deslocamentos locais</span></div>
-    <div><strong>Experiências</strong><span>Ingressos, guias e excursão a Abu Simbel</span></div>
-    <div><strong>Despesas diárias</strong><span>Alimentação e gastos diversos</span></div>
-    <div><strong>Proteção e documentos</strong><span>Seguro-viagem e vistos</span></div>
-  </div>
-</div>
+{% include components/indicator.html
+  label="Orçamento"
+  value="A recalcular"
+  note="A faixa histórica de R$ 37.200–54.000 não foi recalculada para o calendário e a logística atuais; não utilizar como orçamento vigente."
+  icon="/assets/icons/price-tag.svg"
+%}
 
-**Condições que afetam o custo:** a excursão compartilhada a Abu Simbel está prevista como visita de um dia desde Aswan, com jornada estimada em cerca de 10 horas. A provisão histórica não inclui pernoite em Abu Simbel, cruzeiro pelo Nilo, tumbas especiais nem entrada no interior de Quéops.
-
-**Próxima etapa:** recalcular cada categoria com cotações equivalentes para as datas do roteiro antes de apresentar um total ou comparar temporadas.
+**Condição relevante:** a excursão compartilhada a Abu Simbel está prevista como visita de um dia desde Aswan, com jornada estimada em cerca de 10 horas. A provisão histórica não inclui pernoite em Abu Simbel, cruzeiro pelo Nilo, tumbas especiais nem entrada no interior de Quéops.
 
 <!-- PUBLIC:END -->
 
