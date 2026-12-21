@@ -1214,7 +1214,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 .transport-card__heading { display: flex; align-items: center; gap: .65rem; margin: 0 0 .85rem; }
 .transport-card__icon { display: grid; flex: 0 0 2.1rem; width: 2.1rem; height: 2.1rem; place-items: center; border-radius: 10px; background: var(--ds-semantic-color-surface-soft, rgba(120,120,100,.07)); font-size: var(--ds-semantic-font-size-lg); }
 .transport-card__heading > div { flex: 1; min-width: 0; }
-.transport-card__heading h5 { margin: 0; color: var(--ds-semantic-color-text-primary); font-size: var(--ds-semantic-font-size-lg); line-height: 1.35; }
+.transport-card__heading h4 { margin: 0; color: var(--ds-semantic-color-text-primary); font-size: var(--ds-semantic-font-size-lg); line-height: var(--ds-semantic-line-height-compact); }
 .visit-card__transport-title { margin: 0 0 .65rem; color: var(--ds-semantic-color-text-primary); font-size: var(--ds-semantic-font-size-md); line-height: var(--ds-semantic-line-height-compact); }
 .transport-card__subtitle { display: block; margin-top: .12rem; color: var(--ds-semantic-color-text-secondary); font-size: .74rem; }
 .transport-card__status { flex: 0 0 auto; }

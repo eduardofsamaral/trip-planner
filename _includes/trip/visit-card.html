@@ -1,7 +1,9 @@
-{%- assign has_details = false -%}
-{%- for slot in (1..8) -%}
-  {%- assign title_key = "detail" | append: slot | append: "_title" -%}
-  {%- if include[title_key] -%}{%- assign has_details = true -%}{%- endif -%}
+{%- assign visit_detail_order = "route|alternatives|operating_conditions|precautions|itinerary_fit" | split: "|" -%}
+{%- assign visit_transport_records = include.transport_options | default: "" | split: "||" -%}
+{%- assign visit_has_details = false -%}
+{%- for visit_detail_id in visit_detail_order -%}
+  {%- assign visit_content_key = visit_detail_id | append: "_content" -%}
+  {%- if include[visit_content_key] -%}{%- assign visit_has_details = true -%}{%- endif -%}
 {%- endfor -%}
 <section class="visit-card" id="{{ include.id | escape }}" aria-label="Logística da visita">
   {% include components/chapter-header.html
@@ -14,40 +16,102 @@
     route=include.route
     route_icon="/assets/icons/route.svg"
   %}
-  <div class="visit-card__stats" aria-label="Indicadores da visita">
-    {% for slot in (1..5) %}
-      {% assign label_key = "stat" | append: slot | append: "_label" %}
-      {% assign value_key = "stat" | append: slot | append: "_value" %}
-      {% assign icon_key = "stat" | append: slot | append: "_icon" %}
-      {% assign note_key = "stat" | append: slot | append: "_note" %}
-      {% assign indicator_label = include[label_key] %}
-      {% assign indicator_value = include[value_key] %}
-      {% assign indicator_icon = include[icon_key] %}
-      {% assign indicator_note = include[note_key] %}
-      {% if indicator_label and indicator_value %}
-        {% include components/indicator.html label=indicator_label value=indicator_value icon=indicator_icon note=indicator_note %}
-      {% endif %}
-    {% endfor %}
+  <div class="visit-card__stats" aria-label="Resumo da logística">
+    {% if include.origin %}{% include components/indicator.html label="Origem" value=include.origin icon="/assets/icons/map-pin.svg" %}{% endif %}
+    {% if include.destination %}{% include components/indicator.html label="Destino" value=include.destination icon="/assets/icons/map-pin.svg" %}{% endif %}
+    {% if include.duration %}{% include components/indicator.html label=include.duration_label value=include.duration icon="/assets/icons/timer.svg" %}{% endif %}
+    {% if include.travel_mode %}{% include components/indicator.html label="Modalidade de referência" value=include.travel_mode icon="/assets/icons/route.svg" %}{% endif %}
   </div>
   {% if include.summary %}<div class="visit-card__summary">{{ include.summary | markdownify }}</div>{% endif %}
-  {% if include.transport_content %}
-    <div class="visit-card__transport" aria-label="Comparação de transporte da excursão">
-      <h4 class="visit-card__transport-title">Comparação de transporte</h4>
-      {{ include.transport_content }}
+  {% if include.transport_options != blank %}
+    <div class="visit-card__transport" aria-label="Alternativas estruturadas de transporte">
+      <div class="transport-card">
+        <div class="transport-card__heading">
+          {% if include.transport_icon %}<span class="transport-card__icon" aria-hidden="true">{{ include.transport_icon }}</span>{% endif %}
+          <div>
+            <h4>{{ include.route | default: include.title | escape }}</h4>
+            <span class="transport-card__subtitle">{{ include.transport_context | default: "Alternativas de transporte" | escape }}</span>
+          </div>
+          {% if include.operation_status %}<span class="transport-card__status transport-card__status--review">{{ include.operation_status | escape }}</span>{% endif %}
+        </div>
+        <div class="transport-options" aria-label="Opções comparadas">
+          {% for visit_transport_record in visit_transport_records %}
+            {% assign visit_transport_fields = visit_transport_record | strip | split: "|" %}
+            {% assign option_id = "" %}
+            {% assign option_mode = "" %}
+            {% assign option_title = "" %}
+            {% assign option_status = "alternative" %}
+            {% assign option_label = "" %}
+            {% assign option_duration = "" %}
+            {% assign option_cost = "" %}
+            {% assign option_currency = "" %}
+            {% assign option_comfort = "" %}
+            {% assign option_frequency = "" %}
+            {% assign option_connection_risk = "" %}
+            {% assign option_source = "" %}
+            {% assign option_date = "" %}
+            {% assign option_notes = "" %}
+            {% for visit_transport_field in visit_transport_fields %}
+              {% assign visit_field_name = visit_transport_field | split: "=" | first | strip %}
+              {% assign visit_field_value = visit_transport_field | remove_first: visit_field_name | remove_first: "=" | strip %}
+              {% case visit_field_name %}
+                {% when "id" %}{% assign option_id = visit_field_value %}
+                {% when "mode" %}{% assign option_mode = visit_field_value %}
+                {% when "title" %}{% assign option_title = visit_field_value %}
+                {% when "status" %}{% assign option_status = visit_field_value %}
+                {% when "label" %}{% assign option_label = visit_field_value %}
+                {% when "duration" %}{% assign option_duration = visit_field_value %}
+                {% when "cost" %}{% assign option_cost = visit_field_value %}
+                {% when "currency" %}{% assign option_currency = visit_field_value %}
+                {% when "comfort" %}{% assign option_comfort = visit_field_value %}
+                {% when "frequency" %}{% assign option_frequency = visit_field_value %}
+                {% when "connection_risk" %}{% assign option_connection_risk = visit_field_value %}
+                {% when "source" %}{% assign option_source = visit_field_value %}
+                {% when "date" %}{% assign option_date = visit_field_value %}
+                {% when "notes" %}{% assign option_notes = visit_field_value %}
+              {% endcase %}
+            {% endfor %}
+            {% if option_title != blank %}
+              <article id="{{ option_id | escape }}" data-mode="{{ option_mode | escape }}" class="transport-option{% if option_status == 'preferred' or option_status == 'reference' %} transport-option--preferred{% endif %}">
+                <div class="transport-option__top"><strong>{{ option_title | escape }}</strong>{% if option_label %}<span class="transport-option__tag">{{ option_label | escape }}</span>{% endif %}</div>
+                {% if option_duration %}<div class="transport-option__duration">{{ option_duration | escape }}</div>{% endif %}
+                {% if option_cost or option_comfort or option_frequency or option_connection_risk %}
+                  <dl class="transport-option__facts">
+                    {% if option_cost %}<div><dt>Custo</dt><dd>{{ option_cost | escape }}{% if option_currency %} {{ option_currency | escape }}{% endif %}</dd></div>{% endif %}
+                    {% if option_comfort %}<div><dt>Conforto</dt><dd>{{ option_comfort | escape }}</dd></div>{% endif %}
+                    {% if option_frequency %}<div><dt>Frequência</dt><dd>{{ option_frequency | escape }}</dd></div>{% endif %}
+                    {% if option_connection_risk %}<div><dt>Conexões e risco</dt><dd>{{ option_connection_risk | escape }}</dd></div>{% endif %}
+                  </dl>
+                {% endif %}
+                {% if option_notes %}<div class="transport-option__notes">{{ option_notes | markdownify }}</div>{% endif %}
+                {% if option_source %}<p class="transport-card__sources"><strong>Fontes:</strong> {{ option_source | markdownify }}</p>{% endif %}
+                {% if option_date %}<p class="transport-card__sources"><strong>Consulta:</strong> {{ option_date | escape }}</p>{% endif %}
+              </article>
+            {% endif %}
+          {% endfor %}
+        </div>
+      </div>
     </div>
   {% endif %}
-  {% if has_details %}
+  {% if visit_has_details %}
     <details class="visit-card__disclosure">
-      <summary class="visit-card__disclosure-summary">Deslocamento, alternativas e cuidados</summary>
+      <summary class="visit-card__disclosure-summary">Percurso, condições operacionais e cuidados</summary>
       <div class="visit-card__details">
-        {% for slot in (1..8) %}
-          {% assign title_key = "detail" | append: slot | append: "_title" %}
-          {% assign content_key = "detail" | append: slot | append: "_content" %}
-          {% if include[title_key] and include[content_key] %}
-            {% assign visit_detail_title = include[title_key] %}
-            {% capture visit_section_content %}{{ include[content_key] | markdownify }}{% endcapture %}
+        {% for visit_detail_id in visit_detail_order %}
+          {% assign visit_content_key = visit_detail_id | append: "_content" %}
+          {% assign visit_detail_content = include[visit_content_key] %}
+          {% if visit_detail_content %}
+            {% assign visit_detail_title = "" %}
+            {% case visit_detail_id %}
+              {% when "route" %}{% assign visit_detail_title = "Percurso e sequência" %}
+              {% when "alternatives" %}{% assign visit_detail_title = "Alternativas de deslocamento" %}
+              {% when "operating_conditions" %}{% assign visit_detail_title = "Condições operacionais" %}
+              {% when "precautions" %}{% assign visit_detail_title = "Cuidados, riscos e limitações" %}
+              {% when "itinerary_fit" %}{% assign visit_detail_title = "Integração ao roteiro" %}
+            {% endcase %}
+            {% capture visit_section_html %}{{ visit_detail_content | markdownify }}{% endcapture %}
             {% capture visit_detail_icon %}{% include trip/section-icon.html domain="visit" title=visit_detail_title %}{% endcapture %}
-            {% include trip/info-section.html modifier="visit-card__detail" title=visit_detail_title title_tag="p" icon_src=visit_detail_icon content_html=visit_section_content %}
+            {% include trip/info-section.html modifier="visit-card__detail" title=visit_detail_title title_tag="p" icon_src=visit_detail_icon content_html=visit_section_html %}
           {% endif %}
         {% endfor %}
       </div>
