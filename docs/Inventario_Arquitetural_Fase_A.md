@@ -772,6 +772,8 @@ Nenhuma decisão de viagem foi modificada. Nenhum conteúdo foi movido entre blo
 
 ## 19. Inventário de chamadas de cards e argumentos — rodada 1
 
+> **Nota de atualização:** esta seção e a seção 20 registram a fotografia anterior às migrações semânticas dos componentes. Os achados descrevem a implementação e o DOM daquele estado histórico; não devem ser lidos como diagnóstico atual da `main`. A situação pós-PRs #325, #327, #328, #330 e #331 está revalidada na seção 21. As evidências históricas foram preservadas para rastreabilidade.
+
 **Escopo verificado:** leitura das 16 fontes em `trips/*.md` na branch `issue-323-contrato-editorial-universal`, cruzada com os templates Liquid chamados. A varredura encontrou 53 chamadas das cinco famílias abaixo, concentradas em Egito e Marrocos. Os outros 14 arquivos não apresentaram chamadas dessas cinco famílias nesta varredura. Isso não significa ausência de conteúdo editorial ou de outros componentes nesses roteiros.
 
 ### 19.1 Contagem e localização das chamadas
@@ -999,3 +1001,53 @@ Para evitar repetição:
 - preservar evidência da fonte, transformação e DOM para cada afirmação.
 
 **Resultado:** três achados permanecem como problemas efetivos de apresentação (C-01 parcial, C-02 e C-05); um é dívida de contrato sem defeito atual (C-03); dois foram reclassificados como falsos positivos (C-04 e C-06). Nenhum template, CSS, script, workflow ou roteiro foi alterado. Nenhuma decisão de viagem foi modificada.
+
+---
+
+## 21. Revalidação após a migração das APIs semânticas dos cards
+
+**Referência:** `main`, consultada em 21/12/2026.  
+**Escopo:** revisão documental do contrato semântico e inspeção dos cinco renderers Liquid atualmente versionados. Esta rodada atualiza o estado dos achados das seções 19–20 após a integração das PRs #325, #327, #328, #330 e #331. Não substitui a auditoria de paridade de cada instância no DOM publicado.
+
+### 21.1 Estado atual dos cinco componentes
+
+| Componente | API/renderer observado na main | Resultado da revalidação |
+|---|---|---|
+| RestaurantCard | Consome `menu_content`, `pricing_content`, `opening_hours_content`, `payment_content`, `contact_content` e `sources_content`; a abertura do disclosure depende desses campos. | A lacuna histórica de `detail5/detail6` foi endereçada pela API nomeada. Confirmar por instância que pagamento e fontes foram migrados integralmente e aparecem no DOM. |
+| StayCard | Consome `evidence_state`, `quote_state`, `eligibility_state`, notas correspondentes e `research_note`, além dos indicadores e conteúdos detalhados. | A omissão histórica de `status` foi substituída por estados semanticamente separados. Verificar que nenhuma mensagem legada ficou sem classificação e que não houve inferência de estado. |
+| ExperienceCard | Consome seis campos `*_content` nomeados e a coleção serializada `indicators`, com IDs fechados: duration, opening_hours, best_time, admission, access e physical_effort. | O slot posicional histórico foi substituído por identificadores semânticos; o indicador “Acesso” possui ID próprio. Verificar todos os registros migrados, inclusive notas, estados e ícones. |
+| VisitCard | Consome origem, destino, duração, modalidade, resumo, coleção `transport_options` e cinco campos de conteúdo nomeados. | A estrutura posicional de estatísticas/detalhes e o HTML livre de transporte foram substituídos por campos e opções nomeados. Verificar completude dos dados de cada alternativa e preservação de fontes/datas. |
+| FoodCard | Consome cinco campos `*_content`, metadados nomeados e alerta visível fora do disclosure. | Os slots `factN/detailN` foram substituídos pela coleção `metadata` e conteúdo nomeado. O tipo permanece fixo como prato/bebida, conforme contrato. |
+
+### 21.2 Reclassificação dos achados históricos
+
+| Achado histórico | Situação após as migrações | Verificação que ainda falta |
+|---|---|---|
+| C-01 — indicador “Acesso” de Curtumes Chouara | Contrato atual prevê `id=access`; o renderer reconhece esse identificador. A omissão histórica por rótulo livre não descreve mais a API atual. | Confirmar a instância migrada e seu valor/nota no DOM publicado. |
+| C-02 — pagamento e fontes do Restaurant Argana | Existem campos semânticos próprios `payment_content` e `sources_content`; o renderer os consome e inclui ambos na condição de abertura. | Confirmar que os conteúdos originais foram transferidos integralmente e aparecem no DOM. |
+| C-03 — `type="dish"` redundante em FoodCard | A API atual mantém o componente exclusivamente para prato/bebida; o tipo é fixo no renderer e não integra o contrato. | Nenhuma correção de conteúdo necessária; manter a documentação explícita. |
+| C-04 — falsos positivos de links no RestaurantCard | Continua classificado como falso positivo da extração histórica. | Nenhuma ação, salvo nova evidência de perda de links. |
+| C-05 — `status` de StayCard não consumido | Substituído por `evidence_state`, `quote_state`, `eligibility_state` e notas; o renderer atual os apresenta separadamente. | Conferir classificação de cada mensagem antiga e paridade de cada instância. |
+| C-06 — falsos positivos de links no StayCard | Continua classificado como falso positivo da extração histórica. | Nenhuma ação, salvo nova evidência de perda de links. |
+
+### 21.3 Verificação direta dos renderers na main
+
+A inspeção dos arquivos atuais confirmou:
+
+- `_includes/trip/restaurant-card.html`: os seis campos nomeados do contrato são consumidos individualmente; `payment_content` e `sources_content` participam da condição de abertura do disclosure.
+- `_includes/trip/stay-card.html`: os três estados independentes e as quatro notas de pesquisa são consumidos; prioridade continua separada de evidência, cotação e adequação.
+- `_includes/trip/experience-card.html`: ordem de subseções e de indicadores é controlada pelo renderer; IDs desconhecidos não recebem rótulo/ícone e não devem ser tratados como extensíveis sem atualização do contrato.
+- `_includes/trip/visit-card.html`: alternativas de transporte são percorridas como registros nomeados; a serialização Liquid atual é uma representação de transporte do contrato, não autorização para usar HTML livre como modelo de domínio.
+- `_includes/trip/food-card.html`: metadados são ordenados por identificador; alertas são renderizados fora do disclosure; a classe de prato é fixa.
+
+### 21.4 Limites e próxima rodada do inventário
+
+Esta revalidação confirma consumo no código dos renderers, mas não prova sozinha a paridade de cada chamada, conteúdo original e DOM publicado. Permanecem pendentes:
+
+1. Cruzar todas as chamadas atuais dos cinco componentes com os campos de entrada dos renderers e registrar campos obrigatórios, opcionais, vazios e desconhecidos.
+2. Comparar, por instância, conteúdo antes/depois da migração e saída no DOM, priorizando Restaurant Argana, Curtumes Chouara e as dez hospedagens do Egito.
+3. Verificar que notas, fontes, URLs, datas, créditos, alertas, estados e ressalvas não foram perdidos ou reclassificados incorretamente.
+4. Mapear a implementação e as chamadas de RegionCard e VisaCard, sem migrá-los nesta rodada.
+5. Estender a auditoria além dos cards: dados estruturáveis no corpo Markdown, relações implícitas, campos de front matter e consumidores ainda sem rastreabilidade.
+
+**Conclusão:** a seção 10 do Contrato Semântico estava desatualizada e foi corrigida nesta revisão. As seções 19–20 permanecem como registro histórico, agora explicitamente identificadas como fotografia pré-migração. A Fase A do inventário continua aberta; esta atualização fecha apenas a revalidação documental inicial dos cinco renderers, não a auditoria completa de paridade nem o inventário dos 16 roteiros.
