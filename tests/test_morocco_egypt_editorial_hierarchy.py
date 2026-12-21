@@ -107,7 +107,7 @@ def test_international_flights_component_is_shared_by_egypt_and_morocco():
 def test_morocco_transport_section_uses_egypt_style_intercity_cards():
     content = Path("trips/marrocos.md").read_text(encoding="utf-8")
     transport = content.split("### Transportes", 1)[1].split(
-        "## Comparativo sazonal", 1
+        "### Experiência cultural transversal", 1
     )[0]
     assert "#### Deslocamentos entre cidades-base" in transport
     assert "#### Voos internacionais" in transport
@@ -124,7 +124,7 @@ def test_morocco_transport_section_uses_egypt_style_intercity_cards():
 def test_morocco_transport_follows_canonical_visual_order():
     content = Path("trips/marrocos.md").read_text(encoding="utf-8")
     transport = content.split("### Transportes", 1)[1].split(
-        "## Comparativo sazonal", 1
+        "### Experiência cultural transversal", 1
     )[0]
 
     summary = "{% include trip/transport-summary.html summary=page.transport_summary %}"
@@ -168,7 +168,7 @@ def test_transport_summary_uses_shared_include_and_trip_data():
     ]:
         content = Path(trip_path).read_text(encoding="utf-8")
         transport = content.split("### Transportes", 1)[1].split(
-            "## Comparativo sazonal", 1
+            "### Experiência cultural transversal", 1
         )[0]
         assert "{% include trip/transport-summary.html summary=page.transport_summary %}" in transport
         assert "transport_summary:" in content
@@ -221,6 +221,23 @@ def test_egypt_seasonal_comparison_uses_shared_visual_component_and_preserves_fi
     seasonal_end = content.index("<!-- PUBLIC:END -->", seasonal_start)
     assert seasonal_start < content.index("{% include trip/seasonal-comparison.html", seasonal_start) < seasonal_end
     assert "wind.svg" not in content
+    budget_heading = content.index("### 15. Orçamento detalhado e premissas")
+    public_start = content.rindex("<!-- PUBLIC:START -->", 0, budget_heading)
+    public_end = content.index("<!-- PUBLIC:END -->", budget_heading)
+    assert public_start < budget_heading < public_end
+    assert content.index("#### Comparativo sazonal", budget_heading) < public_end
+
+
+def test_morocco_seasonal_comparison_is_inside_budget_section_and_public_block():
+    content = Path("trips/marrocos.md").read_text(encoding="utf-8")
+    budget_heading = content.index("### Orçamento detalhado e premissas")
+    seasonal_heading = content.index("#### Comparativo sazonal — período principal x alternativo")
+    public_start = content.rindex("<!-- PUBLIC:START -->", 0, budget_heading)
+    public_end = content.index("<!-- PUBLIC:END -->", budget_heading)
+    assert budget_heading < seasonal_heading < public_end
+    assert public_start < budget_heading
+    assert "## Comparativo sazonal — período principal x alternativo" not in content
+    assert "{% include trip/seasonal-comparison.html" in content[seasonal_heading:public_end]
 
 
 def test_planning_skill_requires_shared_seasonal_cards_inside_eligible_itinerary():
