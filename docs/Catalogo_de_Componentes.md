@@ -54,7 +54,7 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Observação de migração:** API semântica implementada nos pilotos Egito e Marrocos; manter a ordem editorial e a distinção entre prioridade, estado operacional, evidência e alerta.
 
 #### CardListItem — item editorial de comida ou bebida
-- **Estado e referência:** contrato de componente documentado; sua implementação atual está em `_includes/trip/food-card.html`. `CardListItem` é o nome conceitual do item na taxonomia, não o nome do arquivo Liquid nem uma afirmação de que exista um include genérico `card-list-item`.
+- **Estado e referência:** implementação semântica em `_includes/trip/food-card.html`; `CardListItem` é o nome conceitual do item na taxonomia, não o nome do arquivo Liquid nem uma afirmação de que exista um include genérico `card-list-item`.
 - **Finalidade/contexto:** apresentar um prato ou bebida, sua identidade, características e contexto gastronômico.
 - **Estrutura e hierarquia:** imagem ou fallback; nome e identificação; descrição curta; metadados compactos; conteúdo complementar sobre ingredientes, experiência, onde encontrar e fontes.
 - **API semântica:** `composition_content`, `experience_content`, `consumption_content`, `where_to_find_content` e `sources_content`; o renderer controla títulos, ordem e omissão de blocos vazios. Metadados compactos usam a coleção nomeada `metadata`, com IDs `profile`, um entre `consumption_moment` e `experience_context`, e `destination_context`, nessa ordem. A coleção é serializada em captura Liquid no corpo do roteiro; não usar slots posicionais nem mover conteúdo editorial para front matter ou `_data`.
