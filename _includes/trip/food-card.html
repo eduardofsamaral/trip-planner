@@ -10,7 +10,7 @@
 {%- assign food_has_details = false -%}
 {%- for food_detail_id in food_detail_order -%}
   {%- assign food_content_key = food_detail_id | append: "_content" -%}
-  {%- if include[food_content_key] -%}{%- assign food_has_details = true -%}{%- endif -%}
+  {%- if include[food_content_key] != blank -%}{%- assign food_has_details = true -%}{%- endif -%}
 {%- endfor -%}
 <article class="food-card food-card--dish" aria-label="{{ include.title | escape }}">
   <div class="food-card__dish-row">
@@ -27,7 +27,7 @@
       <header class="food-card__header">
         <div>
           <h{{ heading_level }} class="food-card__title">{{ include.title | escape }}</h{{ heading_level }}>
-          {% if include.eyebrow %}<p class="food-card__eyebrow">{{ include.eyebrow | escape }}</p>{% endif %}
+          {% if include.eyebrow != blank %}<p class="food-card__eyebrow">{{ include.eyebrow | escape }}</p>{% endif %}
         </div>
         {% if include.tag != blank %}<span class="food-card__tag{% if include.tag_style == 'status' %} food-card__tag--status{% elsif include.tag_style == 'evidence' %} food-card__tag--evidence{% elsif include.tag_style == 'priority' %} food-card__tag--{{ include.priority | default: 'must-see' }}{% endif %}">{{ include.tag | escape }}</span>{% endif %}
       </header>
