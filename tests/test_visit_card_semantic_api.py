@@ -48,6 +48,8 @@ def test_visit_card_renderer_uses_named_semantic_sections_and_transport_collecti
     assert 'include.duration' in template
     assert 'include.travel_mode' in template
     assert 'include.transport_content' not in template
+    assert '<h4>{{ include.route | default: include.title | escape }}</h4>' in template
+    assert '<h5>{{ include.route | default: include.title | escape }}</h5>' not in template
     assert 'detail1_' not in template and 'stat1_' not in template
 
 
