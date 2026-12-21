@@ -2060,8 +2060,7 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
 
 ### Orçamento detalhado e premissas
 
-#### Comparativo sazonal — período principal x alternativo
-
+#### Comparativo sazonal
 **Comparação qualitativa de 11/12/2026:** duas pessoas, hospedagem confortável e circuito de 5 dias/4 noites. Custos e disponibilidade ainda dependem de cotação.
 
 {% capture primary_items %}

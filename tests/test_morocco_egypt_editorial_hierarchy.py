@@ -21,7 +21,7 @@ def test_morocco_seasonal_comparison_follows_city_base_panels():
     content = Path("trips/marrocos.md").read_text(encoding="utf-8")
     assert "## Cidades-base e circuito" in content
     last_panel = content.index('data-tab-panel="casablanca"')
-    seasonal = content.index("## Comparativo sazonal — período principal x alternativo")
+    seasonal = content.index("## Comparativo sazonal")
     shared_culture = content.index("### Experiência cultural transversal — chá marroquino")
     assert last_panel < seasonal < shared_culture
 
