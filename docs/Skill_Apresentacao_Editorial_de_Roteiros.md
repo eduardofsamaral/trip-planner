@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.83
+**Versão:** 5.84
 
 ## Princípio transversal: apresentação antes de extensão textual
 
@@ -75,6 +75,15 @@ Se o dado estiver desatualizado, histórico ou pendente, preservar o estado expl
 - “Orçamento” é seção transversal de primeiro nível e usa `h2` em todos os roteiros.
 - “Comparativo sazonal”, quando inserido dentro de Orçamento, usa `h3`; nunca usar `h4` em um roteiro e `h3` em outro para a mesma função.
 - A hierarquia semântica determina o estilo. Não compensar nível incorreto com CSS local, classe de tamanho ou texto em caixa alta. Validar a estrutura real de headings no HTML publicado, além da aparência lado a lado.
+
+## Contrato estrutural de “Planejamento da viagem”
+
+- Egito e Marrocos devem usar a mesma hierarquia e a mesma nomenclatura para as unidades editoriais equivalentes. A sequência-base é: H2 “Planejamento da viagem”; H3 “Roteiro diário de referência”; H4 “Linha do tempo diária”; H3 “Mapas”; H3 “Transportes”; H4 “Voos internacionais”; H4 “Deslocamentos entre cidades-base”; H4 “Excursões e deslocamentos especiais” somente quando houver conteúdo transversal pertinente; H4 “Contratação e reconfirmação”.
+- Os títulos acima são rótulos editoriais estáveis. Não acrescentar numeração, duração, contagem de dias, qualificadores ou descrições ao texto do heading. Duração e escopo permanecem nos indicadores, no conteúdo introdutório ou no próprio componente.
+- A seção “Planejamento da viagem” pode usar uma linha auxiliar com a classe `.trip-section-subtitle`; quando usada em roteiros comparáveis, manter o mesmo texto funcional e a mesma posição imediatamente após o H2. Não transformar a linha auxiliar em heading.
+- Em “Transportes”, preservar a sequência canônica: introdução curta quando necessária; TransportSummary; H4 “Voos internacionais”; H4 “Deslocamentos entre cidades-base”; H4 “Excursões e deslocamentos especiais” apenas se necessário; H4 “Contratação e reconfirmação”. Não inserir heading entre o resumo do percurso e o grupo de voos.
+- A numeração sequencial não deve ser embutida nos headings desta seção, nem depender de uma transformação posterior para desaparecer. A numeração dos dias pertence ao componente Linha do tempo diária, não ao título do componente.
+- Validar em teste estrutural os textos e níveis exatos dos headings nos arquivos-fonte de Egito e Marrocos e no DOM publicado. A comparação deve falhar quando houver prefixo numérico, duração no título, mudança de nível, duplicação ou inversão da ordem canônica.
 
 ### 4. Ordem dos indicadores por domínio
 
@@ -1579,3 +1588,10 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - BudgetCategory (_includes/trip/budget-category.html) permanece separado e apresenta cada categoria da decomposição financeira.
 - Indicator (_includes/components/indicator.html) continua responsável por informação estruturada nos cards de domínio, como atrações e visitas. Não criar variantes financeiras nele.
 - Os componentes compartilham tokens e princípios de acessibilidade, não uma estrutura visual única. Validar a separação no HTML renderizado e em desktop/mobile.
+
+
+### 5.84 — 21/12/2026: contrato estrutural comum para Planejamento da viagem
+
+- Define nomenclatura e níveis semânticos idênticos para a linha do tempo, mapas e grupos de transportes de Egito e Marrocos.
+- Proíbe numeração, duração e qualificadores nos headings canônicos; essas informações permanecem no conteúdo e nos componentes.
+- Exige teste estrutural da sequência e dos níveis no Markdown e no DOM publicado.
