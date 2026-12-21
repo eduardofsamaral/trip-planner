@@ -766,3 +766,143 @@ Para fechar a paridade:
 - criar fixtures sintéticas para ausência legítima de mapa, cidade-base, circuito, bate-volta, múltiplos grupos e conteúdo opcional.
 
 Nenhuma decisão de viagem foi modificada. Nenhum conteúdo foi movido entre blocos PUBLIC/privados. Nenhum componente, script, workflow ou schema foi alterado. Esta matriz subsidia a definição dos contratos e do Trip Data Model; não autoriza migração Astro.
+
+
+---
+
+## 19. Inventário de chamadas de cards e argumentos — rodada 1
+
+**Escopo verificado:** leitura das 16 fontes em `trips/*.md` na branch `issue-323-contrato-editorial-universal`, cruzada com os templates Liquid chamados. A varredura encontrou 53 chamadas das cinco famílias abaixo, concentradas em Egito e Marrocos. Os outros 14 arquivos não apresentaram chamadas dessas cinco famílias nesta varredura. Isso não significa ausência de conteúdo editorial ou de outros componentes nesses roteiros.
+
+### 19.1 Contagem e localização das chamadas
+
+| Componente | Egito | Marrocos | Total |
+|---|---:|---:|---:|
+| `experience-card` | 9 | 17 | 26 |
+| `visit-card` | 4 | 1 | 5 |
+| `food-card` | 6 | 2 | 8 |
+| `restaurant-card` | 3 | 1 | 4 |
+| `stay-card` | 10 | 0 | 10 |
+| **Total** | **32** | **21** | **53** |
+
+Localização por arquivo: Egito — `trips/egito.md`, chamadas entre as linhas 572–2001; Marrocos — `trips/marrocos.md`, chamadas entre as linhas 584–1876. As linhas são referências desta versão da branch e devem ser recalculadas após qualquer edição dos roteiros.
+
+### 19.2 Contratos observados por família
+
+#### ExperienceCard — 26 chamadas
+
+**Argumentos efetivamente encontrados:** `heading_level`, `title`, `priority`, `image`, `image_alt`, `image_caption`, `intro`, `essential`, `action_url`, `action_label`, `stat1…stat5` (label, icon, value e note) e `detail1…detail6` (title/content). O template também admite `gallery` e percorre até oito slots de detalhe.
+
+**Consumo observado:**
+- título e prioridade são renderizados; prioridades reconhecidas: `must-see`, `recommended`, demais valores caem no rótulo Complementar;
+- galeria tem precedência sobre imagem única; imagem única usa `image_alt` ou o título como fallback;
+- `image_caption` é renderizado como conteúdo HTML; não é tratado como texto Markdown;
+- `intro` e `essential` são convertidos por `markdownify`;
+- ação externa depende de `action_url`; `action_label` sozinho não gera link;
+- indicadores só aparecem quando o rótulo coincide exatamente com a lista fechada e o valor existe;
+- detalhes são renderizados em disclosure, por pares title/content, até o slot 8.
+
+**Lista fechada de rótulos de indicadores:** Duração estimada; Funcionamento; Quando visitar; Ingresso; Ingresso/custo; Esforço físico.
+
+**Achado concreto:** há uma chamada em Marrocos (`trips/marrocos.md:1417`) com `stat1_label="Acesso"` e valor preenchido. O template não reconhece esse rótulo: o valor não aparece como indicador. A contagem das chamadas mostrou 26 ocorrências de Duração estimada, 21 de Funcionamento, 15 de Ingresso, 9 de Esforço físico, 4 de Quando visitar e 1 de Acesso. Portanto, o campo não está vazio: é excluído pela taxonomia fechada do consumidor.
+
+**Risco adicional:** `has_stats` é ativado pela existência de qualquer `statN_value`, mas a saída depende de rótulo reconhecido. Um rótulo não reconhecido pode deixar o contêiner de indicadores sem indicador correspondente. Não converter automaticamente “Acesso” em outro rótulo sem decisão editorial: é necessário definir se será um indicador universal, conteúdo detalhado ou campo específico.
+
+#### VisitCard — 5 chamadas
+
+**Argumentos encontrados:** `id`, `eyebrow`, `badge`, `title`, `description`, `route`, `stat1…stat4` (label, icon, value e, quando fornecido, note), `summary`, `transport_content` e `detail1_title/detail1_content`.
+
+**Consumo observado:**
+- `id`, `eyebrow`, `badge`, `title`, `description` e `route` são encaminhados a `components/chapter-header.html` com `variant="visit"`;
+- o cabeçalho de visita apresenta eyebrow, badge, título, descrição e rota;
+- o template percorre cinco slots de indicadores e só renderiza quando label e value existem;
+- `summary` é convertido por `markdownify`;
+- `transport_content` é inserido como HTML, sem conversão Markdown;
+- os detalhes percorrem até oito slots, mas cada seção exige simultaneamente título e conteúdo.
+
+**Achado:** as cinco chamadas fornecem apenas o slot de detalhe 1. Não foi detectado par título/conteúdo incompleto nessas chamadas. A capacidade de oito slots é limite técnico do template, não recomendação para preencher todos.
+
+#### FoodCard — 8 chamadas
+
+**Argumentos encontrados:** `type`, `heading_level`, `title`, `eyebrow`, `tag`, `tag_style`, `priority`, `image`, `image_alt`, `image_caption_html`, `href`, `target`, `rel`, `lead`, `fact1…fact3` (icon, label e value), `detail1…detail2` (title/content), `where_title/where_content`, `links_html`, `caution_label` e `caution`.
+
+**Consumo observado:**
+- o template apresenta título, eyebrow, tag, lead, imagem/fallback e crédito;
+- os três pares fact são transformados em chips;
+- detalhes 1 e 2 e o bloco “onde encontrar” ficam dentro de disclosure;
+- `links_html` é inserido como HTML dentro do disclosure;
+- `caution` gera alerta warning, se houver conteúdo;
+- `heading_level` define o heading; apenas os níveis 4 e 5 ajustam o elemento dos títulos internos.
+
+**Argumentos fornecidos mas sem consumidor no template atual:** `type`, `href`, `target` e `rel`. A presença desses argumentos nas chamadas não produz, por si, link nem tipo visual. Não remover ainda: verificar se são legado, intenção não implementada ou informação que deveria ser encaminhada a outro campo. `image_caption_html` é consumido; não confundir com `image_caption` da família ExperienceCard.
+
+#### RestaurantCard — 4 chamadas
+
+**Argumentos encontrados:** `heading_level`, `title`, `eyebrow`, `tag`, `tag_style`, `image`, `image_alt`, `image_caption_html`, `lead`, `fact1…fact2` (as chamadas atuais usam dois pares; o template admite quatro), `official_url`, `menu_url`, `href`, `target`, `rel`, `detail1…detail6` (title/content), `where_title/where_content`, `contact_title/contact_content`, `sources_content`, `links_html`, `caution_label` e `caution`.
+
+**Consumo observado:**
+- título, eyebrow, imagem/fallback, crédito, tag e lead;
+- chips de fatos (o template admite quatro pares);
+- canais oficiais: `official_url`, `menu_url` e `booking_url`;
+- detalhes 1, 2 e 3; bloco de contato (com fallback de `contact_title/content` para `where_title/content`); detalhe 4; fontes; alerta de cautela;
+- disclosure abre se houver qualquer um dos campos previstos na condição de abertura.
+
+**Achados concretos:**
+1. A chamada de Marrocos em `trips/marrocos.md:868` fornece `detail5_title/content` e `detail6_title/content`. O template não renderiza esses slots e eles também não participam da condição que abre o disclosure. São argumentos sem consumidor: há risco de perda efetiva de conteúdo no DOM.
+2. `href`, `target` e `rel` aparecem em chamadas, mas não são lidos pelo template. O link externo de restaurante deve ser fornecido por `official_url`, `menu_url` ou `booking_url`; não presumir que `href` seja alias.
+3. `links_html` aparece na condição de abertura do disclosure, mas não existe bloco que o renderize no template atual. Quando fornecido, pode abrir um disclosure sem apresentar o conteúdo correspondente.
+4. O template admite `booking_url`, mas não houve ocorrência desse argumento nas quatro chamadas analisadas.
+
+**Correção não executada:** preservar e decidir o destino dos slots 5 e 6; não truncar nem reescrever os conteúdos para caber no template sem aprovação.
+
+#### StayCard — 10 chamadas
+
+**Argumentos encontrados:** `name`, `priority`, `image`, `image_alt`, `image_credit_html`, `href`, `target`, `rel`, `price_indicator`, `location_indicator`, `room_indicator`, `status`, `area`, `fit`, `price`, `privacy`, `conditions`, `url`, `official_url`, `source_label`, `caution_level`, `rating`, `review_count`, `rating_source` e `rating_date`.
+
+**Consumo observado:**
+- prioridade é convertida em rótulo (prioridade de pesquisa, alternativa, referência de mercado, não elegível ou candidato em avaliação);
+- imagem/fallback, crédito, nome, área, links oficiais/canal consultado, avaliação, adequação e chips de preço/localização/acomodação;
+- disclosure de preço/datas e quarto/privacidade;
+- alerta de condições e pendências;
+- disclosure adicional de `details`, se esse campo for fornecido.
+
+**Achados concretos:**
+1. `status` é fornecido nas dez chamadas, mas não é lido nem renderizado pelo template. A situação que as chamadas descrevem pode estar repetida parcialmente em outros campos, mas o argumento `status` em si não chega ao DOM. Não presumir equivalência com `priority` ou `conditions`.
+2. `href`, `target` e `rel` são argumentos sem consumidor. O template usa `url` com `source_label`, além de `official_url` e `booking_url`.
+3. `booking_url` e `details` são aceitos pelo template, mas não foram fornecidos nas dez chamadas.
+4. O campo `status` deve ser avaliado antes de qualquer mudança: ele pode conter estado de cotação/validação distinto da prioridade editorial.
+
+### 19.3 Componentes reutilizados e seus argumentos
+
+| Componente reutilizado | Chamado por | Argumentos encaminhados | Observação |
+|---|---|---|---|
+| `components/indicator.html` | VisitCard e ExperienceCard | label, value, icon, note | VisitCard percorre slots com label/value; ExperienceCard filtra por rótulo fechado. |
+| `components/chip.html` | FoodCard, RestaurantCard e StayCard | class, label, value, icon; StayCard também usa hide_label | Chip só exibe label como texto quando não há ícone e hide_label não está ativo; o nome permanece no aria-label/title. |
+| `components/alert.html` | FoodCard, RestaurantCard e StayCard | class, severity, title, content | Alerta só é emitido quando title e content existem; severidade aceita warning/critical, demais valores viram neutral. |
+| `components/chapter-header.html` | VisitCard | variant, id, eyebrow, badge, title, description, route, route_icon | `variant="visit"` seleciona o cabeçalho de logística de visita. |
+
+Os templates de componentes também chamam `trip/info-section.html` e `trip/section-icon.html` para detalhes. Esses includes são consumidores intermediários e deverão entrar na próxima rodada de rastreamento de slots, estrutura HTML e conteúdo renderizado.
+
+### 19.4 Lacunas e riscos consolidados desta rodada
+
+| ID | Localização/argumento | Estado observado | Consequência |
+|---|---|---|---|
+| C-01 | Marrocos, ExperienceCard linha 1417, `stat1_label="Acesso"` | Rótulo fora da lista fechada | Indicador omitido do DOM. |
+| C-02 | Marrocos, RestaurantCard linha 868, `detail5/6_title/content` | Slots não consumidos | Conteúdo fornecido não é renderizado. |
+| C-03 | FoodCard, `type/href/target/rel` | Sem leitura no template | Argumentos sem efeito visual/semântico atual. |
+| C-04 | RestaurantCard, `href/target/rel` | Sem leitura no template | Argumentos sem efeito; `links_html` também não é renderizado. |
+| C-05 | StayCard, `status` | Fornecido nas dez chamadas, não consumido | Estado de cotação/validação pode não aparecer no DOM. |
+| C-06 | StayCard, `href/target/rel` | Sem leitura no template | Argumentos sem efeito atual. |
+| C-07 | ExperienceCard, estatísticas | Vocabulário de seis rótulos fixos | Evolução editorial pode introduzir omissões silenciosas. |
+| C-08 | Slots de detalhes | Condição depende de pares title/content | Campo isolado não é exibido; nenhum par incompleto foi encontrado nas chamadas analisadas. |
+
+### 19.5 Limites desta rodada e continuidade
+
+- O inventário cobriu as 16 fontes de viagem para as cinco famílias de cards; 53 chamadas foram identificadas. A presença das chamadas concentra-se nos dois pilotos.
+- O cruzamento foi feito entre argumentos das chamadas e leitura dos templates. Não é ainda uma comparação integral entre cada argumento, conteúdo original, HTML final e DOM de cada instância.
+- Não foi feita alteração de código, template, CSS, skill, roteiro ou decisão de viagem.
+- A próxima etapa deve rastrear os argumentos sem consumidor até o conteúdo de origem e o DOM real, em especial C-01 a C-06; depois, mapear `info-section`, `section-icon`, chips, indicadores e alertas em cada instância.
+- Qualquer mudança nos templates deve ser proposta após classificar cada argumento como: contrato válido; legado sem uso; alias/documentação incorreta; campo omitido por erro; ou conteúdo que pertence a outro componente.
+- Os resultados não autorizam apagar argumentos, fundir componentes ou alterar a arquitetura aprovada.
+
+**Preservação:** nenhum roteiro, agrupamento, duração, custo, status de viagem, reserva ou conteúdo-fonte foi modificado nesta rodada.
