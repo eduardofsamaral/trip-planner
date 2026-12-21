@@ -2303,7 +2303,7 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 
 
 
-#### Comparativo sazonal
+### Comparativo sazonal
 
 **Comparação de planejamento:** os dois cenários consideram o mesmo escopo — duas pessoas, 16 dias porta a porta, 13 noites, mesmas cidades e excursão compartilhada de um dia a Abu Simbel desde Aswan. As faixas financeiras incluem contingência de 10%, são estimativas de planejamento e não cotações para datas específicas.
 
