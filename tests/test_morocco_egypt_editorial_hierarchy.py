@@ -409,3 +409,54 @@ def test_trip_fact_and_financial_indicator_have_distinct_tokenized_styles():
     assert "var(--ds-semantic-color-surface-soft)" in scss
     assert "var(--ds-semantic-font-size-heading-subsection)" in scss
     assert ".atlas-indicator {" in scss  # remains available to attraction/visit domain cards
+
+
+
+def test_egypt_and_morocco_share_the_canonical_travel_planning_heading_tree():
+    expected = [
+        ("##", "Planejamento da viagem"),
+        ("###", "Roteiro diário de referência"),
+        ("####", "Linha do tempo diária"),
+        ("###", "Mapas"),
+        ("###", "Transportes"),
+        ("####", "Voos internacionais"),
+        ("####", "Deslocamentos entre cidades-base"),
+        ("####", "Contratação e reconfirmação"),
+    ]
+    subtitle = '<p class="trip-section-subtitle">Calendário, mapas e transportes</p>'
+
+    for path in ("trips/egito.md", "trips/marrocos.md"):
+        content = Path(path).read_text(encoding="utf-8")
+        planning = content.split("## Planejamento da viagem", 1)[1].split(
+            "## Orçamento", 1
+        )[0]
+        headings = [
+            (match.group(1), match.group(2).strip())
+            for match in re.finditer(r"(?m)^(#{2,4})\s+(.+?)\s*$", planning)
+        ]
+        assert headings == expected[1:], f"{path}: hierarquia ou nomenclatura divergente"
+        assert subtitle in content.split("## Planejamento da viagem", 1)[1].split(
+            "## Orçamento", 1
+        )[0]
+        assert not re.search(r"(?m)^#{2,4}\s+\d+[.)]\s", planning), (
+            f"{path}: numeração não deve integrar os títulos canônicos"
+        )
+        assert not re.search(r"(?m)^#### Linha do tempo diária\s+[—–-]", planning), (
+            f"{path}: duração não deve ser anexada ao título da linha do tempo"
+        )
+
+
+def test_editorial_skill_declares_the_canonical_travel_planning_heading_contract():
+    skill = Path("docs/Skill_Apresentacao_Editorial_de_Roteiros.md").read_text(encoding="utf-8")
+    assert "**Versão:** 5.84" in skill
+    for heading in (
+        "Roteiro diário de referência",
+        "Linha do tempo diária",
+        "Mapas",
+        "Transportes",
+        "Voos internacionais",
+        "Deslocamentos entre cidades-base",
+        "Contratação e reconfirmação",
+    ):
+        assert heading in skill
+    assert "A numeração sequencial não deve ser embutida nos headings desta seção" in skill

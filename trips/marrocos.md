@@ -1949,9 +1949,11 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 
 ## Planejamento da viagem
 
+<p class="trip-section-subtitle">Calendário, mapas e transportes</p>
+
 ### Roteiro diário de referência
 
-#### Linha do tempo diária — 18 dias-base + 2 dias opcionais
+#### Linha do tempo diária
 
 {% include trip/daily-timeline.html days=page.days %}
 
