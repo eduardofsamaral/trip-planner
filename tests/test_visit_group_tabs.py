@@ -137,8 +137,8 @@ class VisitGroupTabsTests(unittest.TestCase):
 
     def test_markdown_comparison_tables_are_responsive(self):
         tables = list(re.finditer(r"(?m)^\|.*\|\n\|[-:| ]+\|\n(?:^\|.*\|\n?)+", self.trip))
-        # A matriz de comparação de modais acrescenta uma quarta tabela ao roteiro.
-        self.assertEqual(len(tables), 2)
+        # O comparativo sazonal foi migrado para cards; permanecem as tabelas editoriais do roteiro.
+        self.assertEqual(len(tables), 1)
         self.assertNotIn("#### Comparação de modais por trecho", self.trip)
         for table in tables:
             before = self.trip[:table.start()].rstrip().splitlines()[-1]
