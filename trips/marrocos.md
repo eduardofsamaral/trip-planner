@@ -21,7 +21,7 @@ editorial_subtitle: "Entre o Atlas, as medinas e as dunas do Saara"
 editorial_summary: >-
   Marrakech, a travessia de cinco dias pelo Alto Atlas e Saara, Fez, Rabat e Casablanca em uma rota contínua. Essaouira e Chefchaouen permanecem extensões opcionais, fora do percurso-base.
 status_label: "Roteiro principal definido · operador e reservas pendentes"
-budget_note: "Total pendente de cotação do circuito de 5 dias/4 noites."
+budget_note: "Estimativa preliminar de R$ 31.300–40.900 para duas pessoas, com contingência de 10%; padrão superior do circuito a confirmar."
 transport_summary:
   eyebrow: "Percurso principal · Recife e Marrocos"
   departure:
@@ -166,8 +166,8 @@ facts:
     note: "Chegada prevista por Marrakech (RAK) e retorno por Casablanca (CMN)"
   - key: "budget"
     label: "Orçamento · 2 pessoas"
-    value: "A recalcular"
-    note: "Total pendente de cotação do circuito de 5 dias/4 noites"
+    value: "R$ 31.300–40.900"
+    note: "Estimativa preliminar · inclui contingência de 10%"
 gallery:
   - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Koutoubia_Mosque_-_01.jpg?width=1200"
     alt: "Mesquita Koutoubia, marco arquitetônico de Marrakech"
@@ -2060,98 +2060,25 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
 
 ### Orçamento
 
-<div class="trip-budget-panel"><div class="trip-budget-total"><span>ORÇAMENTO · 2 PESSOAS</span><strong>A recalcular</strong><small>Estimativa anterior não aplicável ao circuito atual de 5 dias/4 noites.</small></div>
+<div class="trip-budget-panel"><div class="trip-budget-total"><span>ORÇAMENTO · 2 PESSOAS · ESTIMATIVA PRELIMINAR</span><strong>R$ 31.300–40.900</strong><small>16 noites no destino · inclui contingência de 10% · valores de planejamento, não cotações.</small></div>
 <div class="trip-budget-grid">
-<article><span>Voos multi-city</span><strong>R$ 13.000–17.000</strong><small>REC–RAK / CMN–REC</small></article>
-<article><span>Circuito compartilhado</span><strong>A cotar · pacote 5 dias/4 noites</strong><small>5 dias / 4 noites · categoria superior</small></article>
-<article><span>Hospedagem</span><strong>R$ 5.760–7.800</strong><small>12 noites fora do pacote · estimativa anterior, reconfirmar</small></article>
-<article><span>Alimentação</span><strong>A recalcular</strong><small>Depende das refeições incluídas no pacote de 5 dias</small></article>
+<article><span>Voos multi-city</span><strong>R$ 13.000–17.000</strong><small>REC–RAK / CMN–REC · provisão para duas pessoas</small></article>
+<article><span>Circuito compartilhado</span><strong>R$ 2.900–3.500</strong><small>5 dias / 4 noites · faixa-base publicada; padrão superior e banheiro privativo a confirmar</small></article>
+<article><span>Hospedagem</span><strong>R$ 5.760–7.800</strong><small>12 noites fora do circuito · estimativa anterior, reconfirmar</small></article>
+<article><span>Alimentação</span><strong>R$ 3.600–4.000</strong><small>Duas pessoas · 12 noites fora do pacote e almoços durante o circuito</small></article>
 <article><span>Trens e mobilidade</span><strong>R$ 900–1.500</strong><small>Fez–Rabat–Casablanca e transporte urbano</small></article>
 <article><span>Atrações</span><strong>R$ 1.100–1.300</strong><small>Ingressos principais e pequena margem</small></article>
-<article><span>Seguro viagem</span><strong>R$ 560–1.000</strong><small>Duas pessoas · cobertura a cotar</small></article>
-<article><span>Despesas e gorjetas</span><strong>R$ 600–1.100</strong><small>Água, lanches e pequenas despesas</small></article>
+<article><span>Seguro-viagem</span><strong>R$ 560–1.000</strong><small>Duas pessoas · provisão para cobertura confortável</small></article>
+<article><span>Despesas e gorjetas</span><strong>R$ 600–1.100</strong><small>Água, bebidas, lanches e pequenas despesas</small></article>
 </div></div>
 
-**Situação atual:** total do casal ainda não consolidado. O circuito compartilhado de 5 dias/4 noites não tem cotação para a configuração desejada, e a alimentação depende das refeições incluídas pelo operador. Os valores por categoria são provisões preliminares; não somar como orçamento fechado.
+**Como interpretar a faixa:** o total soma as provisões por categoria e acrescenta 10% de contingência. O circuito usa preços publicados para excursões compartilhadas de cinco dias como referência inicial; a tarifa da configuração superior com banheiro privativo ainda precisa ser confirmada. Se houver suplemento de conforto, o total poderá ultrapassar a faixa.
+
+**Alimentação:** estimada a partir de referências diárias por cidade para Marrakech, Fez, Rabat e Casablanca, mais almoços durante o circuito. A conta pressupõe que cafés da manhã e jantares incluídos no pacote sejam confirmados pelo operador; bebidas e extras têm margem própria.
+
+**Fontes de referência:** [Best Sahara Tours — circuito compartilhado de 5 dias, desde €235/pessoa](https://www.bestsaharatours.com/en/5-days-marrakech-to-fes-desert-tour/) · [El Wakili Berber Tours — circuito compartilhado de 5 dias, €280/pessoa](https://elwakiliberktours.com/5-days-tour-from-marrakech/) · [Do It in Morocco — orçamento diário de alimentação por cidade](https://doitinmorocco.com/where-to-eat/food-budget). Valores publicados sujeitos a alteração; confirmar inclusões, categoria de acampamento, refeições e disponibilidade antes de contratar.
 
 #### Comparativo sazonal
-**Comparação qualitativa de 11/12/2026:** duas pessoas, hospedagem confortável e circuito de 5 dias/4 noites. Custos e disponibilidade ainda dependem de cotação.
-
-{% capture primary_items %}
-<div class="seasonal-comparison__item seasonal-comparison__item--winner">
-  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Cidades imperiais</h4></div>
-  <p>Dias amenos a quentes e noites mais frescas; boa janela para medinas e visitas urbanas.</p>
-  <span class="seasonal-comparison__advantage">Melhor neste critério</span>
-</div>
-<div class="seasonal-comparison__item seasonal-comparison__item--winner">
-  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Atlas e Saara</h4></div>
-  <p>Outubro tende a oferecer calor diurno mais controlado e noites frias.</p>
-  <span class="seasonal-comparison__advantage">Melhor neste critério</span>
-</div>
-<div class="seasonal-comparison__item">
-  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/calendar-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Lotação e custos</h4></div>
-  <p>Demanda internacional; feriados e eventos podem elevar preços.</p>
-  <span class="seasonal-comparison__status">Sem vantagem comprovada</span>
-</div>
-<div class="seasonal-comparison__item">
-  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Orçamento do casal</h4></div>
-  <p><strong>A recalcular.</strong> Orçamento suspenso até cotação do circuito de 5 dias/4 noites.</p>
-  <span class="seasonal-comparison__status">Pendente de cotação</span>
-</div>
-<div class="seasonal-comparison__item">
-  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Principal incerteza</h4></div>
-  <p>Tarifa multi-city REC–RAK / CMN–REC e excursão compartilhada.</p>
-  <span class="seasonal-comparison__status">Reconfirmar</span>
-</div>
-{% endcapture %}
-
-{% capture alternative_items %}
-<div class="seasonal-comparison__item">
-  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Cidades imperiais</h4></div>
-  <p>Condições também favoráveis, com maior possibilidade de chuva variável.</p>
-  <span class="seasonal-comparison__status">Alternativa viável</span>
-</div>
-<div class="seasonal-comparison__item">
-  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Atlas e Saara</h4></div>
-  <p>Março–abril também é adequado; atenção a vento, areia e noites frias.</p>
-  <span class="seasonal-comparison__status">Alternativa viável</span>
-</div>
-<div class="seasonal-comparison__item">
-  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/calendar-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Lotação e custos</h4></div>
-  <p>Feriados e férias europeias podem pressionar voos e riads.</p>
-  <span class="seasonal-comparison__status">Sem vantagem comprovada</span>
-</div>
-<div class="seasonal-comparison__item">
-  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Orçamento do casal</h4></div>
-  <p><strong>A recalcular.</strong> Não há cenário validado para o circuito de 5 dias.</p>
-  <span class="seasonal-comparison__status">Pendente de cotação</span>
-</div>
-<div class="seasonal-comparison__item">
-  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Principal incerteza</h4></div>
-  <p>Os mesmos fatores; não há evidência de economia sazonal.</p>
-  <span class="seasonal-comparison__status">Reconfirmar</span>
-</div>
-{% endcapture %}
-
-{% include trip/seasonal-comparison.html
-  primary_title="Outono/2027"
-  primary_label="Período principal"
-  primary_window="Setembro–outubro · preferência por outubro"
-  primary_content=primary_items
-  alternative_title="Primavera/2027"
-  alternative_label="Alternativa"
-  alternative_window="08–25/04/2027"
-  alternative_content=alternative_items
-  decision="Manter o outono de 2027 como período principal. A primavera de 2027 é alternativa válida, mas não há economia comprovada."
-  sources_note="Fontes, data de consulta e ressalvas permanecem registradas na seção de referências."
-%}
-
-#### Pontos pendentes para fechar o orçamento
-- Cotar o bilhete único multi-city REC–RAK / CMN–REC para datas definidas; a faixa de R$ 13.000–17.000 é provisão, não tarifa emitida.
-- Solicitar proposta para o circuito superior de 5 dias/4 noites com banheiro privativo e discriminação de refeições, transporte, bagagem, gorjetas, ingressos e política de cancelamento.
-- Reconfirmar as 12 noites de hospedagem fora do pacote e a cobertura do seguro.
-- Recalcular alimentação, mobilidade e total após receber a proposta do operador.
-
 <!-- PUBLIC:END -->
 
 
