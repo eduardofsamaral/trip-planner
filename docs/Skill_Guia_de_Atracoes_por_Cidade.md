@@ -6,7 +6,7 @@ permalink: /metodo/atracoes/
 
 # Skill — Guia de Atrações por Cidade
 
-**Versão:** 2.13  
+**Versão:** 2.14  
 **Finalidade:** pesquisar, selecionar, classificar e documentar atrações culturais, históricas, arquitetônicas, naturais e de lazer de qualquer cidade, com informação prática verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma Skill de planejamento de viagens. Não pressupõe que exista uma viagem, roteiro ou reserva.
@@ -133,19 +133,20 @@ A ficha **“Planalto de Gizé e Esfinge”** é o modelo editorial e de profund
 
 As seções acima são um repertório editorial, não uma lista de campos obrigatórios. Cada card deve conter as seções aplicáveis, com títulos claros e conteúdo substancial. Não criar seções artificiais para atingir uma quantidade fixa. Quando houver informação insuficiente, pesquisar; se ainda assim não houver fonte, omitir o detalhe em vez de preencher com generalidades.
 
-**Componente reutilizável:**
+**Componente reutilizável e API semântica:**
 
-- O include `trip/experience-card.html` é a única fonte da estrutura HTML dos cards de atrações. Cada chamada no roteiro informa título, prioridade, imagem/crédito, descrição, síntese opcional, indicadores disponíveis e seções de detalhamento aplicáveis.
-- O componente aceita até cinco indicadores e até oito seções de detalhamento, sem exigir o preenchimento de todos os slots. Não renderizar contêineres vazios.
-- Textos longos podem ser preparados em variáveis `capture` no próprio documento da viagem e enviados como parâmetros; manter ali a autoria editorial e as fontes específicas da atração.
-- A galeria é um slot opcional de conteúdo estruturado; quando ausente, o componente apresenta a fotografia simples, se fornecida.
-- O componente deve continuar compatível com a classe `experience-card` e com o CSS aprovado; refatorar estrutura não é autorização para redesenhar o card.
+- O include `trip/experience-card.html` é a única fonte da estrutura HTML dos cards de atrações. Cada chamada no roteiro fornece título, prioridade, mídia/crédito, descrição, síntese opcional, indicadores e subseções semânticas.
+- Usar exclusivamente os campos de subseção definidos no contrato: `observation_content`, `experience_content`, `access_cost_content`, `opening_hours_content`, `comfort_safety_content` e `itinerary_fit_content`. O componente define os títulos canônicos e a ordem; não aceitar `detail1`–`detail8`, títulos livres ou sinônimos por atração.
+- Os indicadores formam a coleção `indicators`. Cada registro exige `id` e `value`, podendo conter `note`, `icon` e `state`. IDs permitidos: `duration`, `opening_hours`, `best_time`, `admission`, `physical_effort` e `access`. O ID determina o rótulo, o ícone padrão e a posição; o componente ordena a coleção, independentemente da ordem em que os registros são declarados.
+- No corpo do roteiro, declarar a coleção em um `capture` associado a `indicators`. Cada registro usa propriedades nomeadas (`id=`, `value=`, `note=`, `icon=`, `state=`), separadas por `|`; registros são separados por `||`. Os valores não devem conter esses delimitadores. Essa serialização mantém a coleção no documento da viagem e não transfere conteúdo para front matter ou `_data`.
+- Textos longos permanecem em variáveis `capture` no próprio documento da viagem e são associados ao campo semântico correspondente; manter ali a autoria editorial e as fontes específicas da atração.
+- A galeria é um campo opcional de conteúdo estruturado; quando ausente, o componente apresenta a fotografia simples, se fornecida. O componente deve continuar compatível com a classe `experience-card` e com o CSS aprovado; refatorar a API não autoriza redesenhar o card.
 
 **Variante de ênfase das subseções**
-- “Como encaixar no roteiro” (ou título equivalente de integração) usa `InfoSection variant="highlight"` porque apresenta uma orientação contextual para combinar a atração com outras visitas, avaliar proximidade, duração e esforço.
-- “O que observar”, “Percurso e experiências”, “Acesso, ingressos e custo”, “Conforto e cuidados” e “Horário de funcionamento” permanecem em `variant="default"` como conteúdo descritivo ou operacional.
+- `itinerary_fit_content`, apresentado com o título canônico “Como encaixar no roteiro”, usa `InfoSection variant="highlight"` porque orienta a integração da atração com outras visitas, proximidade, duração e esforço.
+- Os demais campos de subseção usam `variant="default"`: “O que observar”, “Percurso e experiências”, “Acesso, ingressos e custo”, “Horário de funcionamento” e “Conforto e cuidados”.
 - Riscos, restrições e condições que alterem a decisão devem usar Alert quando aplicável, nunca `highlight` como substituto de severidade.
-- A variante é definida pelo `ExperienceCard` a partir do título semântico da subseção; não codificar classes visuais no Markdown do roteiro.
+- A variante é definida pelo `ExperienceCard` a partir da chave semântica `itinerary_fit`, não pela análise de um título livre nem por classes visuais no Markdown.
 
 **Estrutura e ordem do card:**
 
@@ -158,16 +159,18 @@ As seções acima são um repertório editorial, não uma lista de campos obriga
 
 **Indicadores disponíveis**
 
-Os indicadores principais de referência são **Duração estimada**, **Funcionamento**, **Quando visitar** e **Ingresso/custo**. Eles não são campos compulsórios. Manter esta ordem relativa quando mais de um for exibido, independentemente da ordem em que os parâmetros `stat1`–`stat5` forem declarados na chamada Liquid. A ordenação da coleção é responsabilidade do componente de domínio `trip/experience-card.html`, que seleciona os indicadores pela chave semântica; `components/indicator.html` apenas renderiza cada indicador individual e não ordena coleções. Cada indicador presente deve reutilizar `components/indicator.html`: rótulo, valor e nota na coluna textual à esquerda; ícone contextual de 24 × 24 px à direita, alinhado ao topo. A caixa usa fundo `--ds-semantic-color-surface-card`, borda `--ds-semantic-color-border-subtle` e raio `--ds-semantic-radius-lg`; rótulos, valores e notas usam `--ds-semantic-font-family-body`. Não exibir indicador baseado em suposição, dado irrelevante ou informação sem utilidade para a decisão do visitante.
+A ordem semântica é **Duração estimada** (`duration`) → **Funcionamento** (`opening_hours`) → **Quando visitar** (`best_time`) → **Ingresso/custo** (`admission`) → **Acesso** (`access`) → **Esforço físico** (`physical_effort`). Os quatro primeiros são os indicadores principais; acesso e esforço físico são opcionais e só aparecem quando acrescentam informação útil. O componente de domínio ordena pela chave, sem depender da ordem de declaração no roteiro. Cada item usa `components/indicator.html`: rótulo, valor, nota/estado na coluna textual à esquerda; ícone contextual de 24 × 24 px à direita, alinhado ao topo. A caixa usa fundo `--ds-semantic-color-surface-card`, borda `--ds-semantic-color-border-subtle` e raio `--ds-semantic-radius-lg`; rótulo, valor, nota e estado usam `--ds-semantic-font-family-body`. Não exibir indicador baseado em suposição, dado irrelevante ou informação sem utilidade para a decisão do visitante.
 
-**Esforço físico é um quinto indicador opcional**, depois de duração, funcionamento, sazonalidade e ingresso/custo. Exibi-lo somente quando ajudar a avaliar a viabilidade ou o preparo da visita; usar `footsteps.svg` e o componente compartilhado `components/indicator.html`. Informar caminhada, escadas, inclinações, piso, exposição climática e acessibilidade no valor/nota ou nas informações complementares. Não duplicar no disclosure o que já estiver no indicador; manter detalhes adicionais quando trouxerem contexto útil.
+**Esforço físico (`physical_effort`) é um indicador opcional**, depois dos demais identificadores na ordem canônica. Exibi-lo somente quando ajudar a avaliar a viabilidade ou o preparo da visita; o ícone padrão é `footsteps.svg`. Informar caminhada, escadas, inclinações, piso, exposição climática e acessibilidade no valor/nota ou nas informações complementares. Não duplicar no disclosure o que já estiver no indicador; manter detalhes adicionais quando trouxerem contexto útil.
+
+**Acesso (`access`) é independente de ingresso/custo.** Usá-lo para explicar chegada, mobilidade ou condição de acesso ao local. Quando o conteúdo se refere a tarifa, ingresso, preço de terraço ou cobrança para entrar, classificar como `admission`, mesmo que o texto legado use a palavra “acesso”.
 
 
 ### 4.2.1 Verificação de consistência entre chamadas e renderização
 
 A ordenação da coleção é responsabilidade de `trip/experience-card.html`; `components/indicator.html` é somente o renderizador visual unitário. Ao migrar ou revisar um destino:
-- conferir todas as chamadas de `experience-card.html` no roteiro e comparar os rótulos e valores com a ordem renderizada;
-- não considerar a chamada correta apenas porque os parâmetros estão preenchidos: a ordem visual final deve obedecer ao contrato semântico;
+- conferir todas as chamadas de `experience-card.html` no roteiro e verificar que cada registro de `indicators` usa ID permitido, `value` não vazio e propriedades nomeadas;
+- rejeitar `stat1`–`stat5` e `detail1`–`detail8`; a ordem visual final deve obedecer às chaves semânticas, mesmo quando a coleção for declarada em outra sequência;
 - usar o mesmo include compartilhado para todos os indicadores; nunca inserir HTML de indicador diretamente no roteiro;
 - validar a apresentação em desktop e mobile, inclusive quando um indicador opcional estiver ausente;
 - manter a fonte completa e as ressalvas nos detalhes do card sem duplicar literalmente o indicador.
