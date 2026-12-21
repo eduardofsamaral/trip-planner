@@ -34,6 +34,7 @@ Este documento define as APIs semânticas dos componentes de domínio. A presen�
 | evidence_note | Explica qualidade, origem ou limitação da evidência. |
 | quote_note | Explica datas, categoria, composição ou lacunas do preço. |
 | eligibility_note | Explica condições que afetam a adequação. |
+| research_note | Preserva uma observação legada sobre o estado da pesquisa quando sua classificação em evidência/cotação/adequação ainda não é segura. Não substitui os três estados estruturados. |
 | price_indicator | Síntese compacta do preço; não substitui preço detalhado ou estado da cotação. |
 | location_indicator | Síntese da localização/acesso. |
 | room_indicator | Síntese da categoria e configuração da acomodação. |
@@ -42,7 +43,7 @@ Este documento define as APIs semânticas dos componentes de domínio. A presen�
 | conditions | Condições e pendências operacionais. |
 | details | Contexto adicional da propriedade e comparação. |
 
-Apresentação: identidade e canais; prioridade; evidência e cotação; adequação; avaliação; indicadores; preço e privacidade; condições; detalhes. Prioridade, evidência, cotação e elegibilidade devem ter rótulos próprios. Condições não substituem estado da evidência ou cotação. A migração deve preservar integralmente o conteúdo atual de status, conditions, price, privacy, details e indicadores. Não converter texto livre em estado categórico sem classificação verificável.
+Apresentação: identidade e canais; prioridade; evidência e cotação; adequação; avaliação; indicadores; preço e privacidade; condições; detalhes. Prioridade, evidência, cotação e elegibilidade devem ter rótulos próprios. Condições não substituem estado da evidência ou cotação. A migração deve preservar integralmente o conteúdo atual de status, conditions, price, privacy, details e indicadores. Mensagens legadas sem classificação segura migram para research_note, mantendo o texto literal; não inferir evidence_state, quote_state ou eligibility_state. Não converter texto livre em estado categórico sem classificação verificável.
 
 ## 3. ExperienceCard — atração ou experiência
 
