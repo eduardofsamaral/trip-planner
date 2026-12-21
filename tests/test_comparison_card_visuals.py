@@ -70,15 +70,16 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn("CairoSteigenbergerHotelElTahrir.jpg", (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
         self.assertIn("CC BY-SA 4.0", (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
 
-    def test_experience_card_supports_optional_physical_effort_as_fifth_indicator(self):
+    def test_experience_card_uses_semantic_indicator_collection_and_optional_effort(self):
         experience = (ROOT / "_includes" / "trip" / "experience-card.html").read_text(encoding="utf-8")
-        self.assertIn('"Duração estimada|Funcionamento|Quando visitar|Ingresso|Ingresso/custo|Esforço físico"', experience)
-        self.assertIn('include[label_key] == wanted_label and include[value_key]', experience)
-        self.assertNotIn("has_effort", experience)
-        self.assertNotIn("Atenção ao percurso:", experience)
+        self.assertIn('"duration|opening_hours|best_time|admission|access|physical_effort"', experience)
+        self.assertIn("include.indicators", experience)
+        self.assertIn("current_indicator_id == wanted_indicator_id", experience)
+        self.assertIn("include components/indicator.html", experience)
         self.assertIn("footsteps.svg", (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
         self.assertIn('domain="experience" title=experience_detail_title', experience)
-        self.assertNotIn('{% case slot %}', experience)
+        self.assertNotIn("stat1_", experience)
+        self.assertNotIn("detail1_", experience)
         info = (ROOT / "_includes" / "trip" / "info-section.html").read_text(encoding="utf-8")
         self.assertIn("include.icon_src | relative_url", info)
         self.assertNotIn("{{ detail_icon }}", experience)
@@ -350,14 +351,15 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertIn(".experience-card__detail {", SCSS)
         self.assertNotIn(".experience-card--feature .experience-card__detail {", SCSS)
 
-    def test_experience_card_highlights_only_itinerary_integration_guidance(self):
+    def test_experience_card_highlights_only_the_semantic_itinerary_fit_field(self):
         experience = (ROOT / "_includes" / "trip" / "experience-card.html").read_text(encoding="utf-8")
-        self.assertIn('experience_detail_title_normalized contains "encaixar no roteiro"', experience)
-        self.assertIn('experience_detail_title_normalized contains "integração ao roteiro"', experience)
+        self.assertIn('when "itinerary_fit"', experience)
         self.assertIn('experience_detail_variant = "highlight"', experience)
+        self.assertIn('title=experience_detail_title', experience)
         self.assertIn('variant=experience_detail_variant', experience)
         self.assertIn('assign experience_detail_variant = "default"', experience)
-        self.assertIn('Acesso, ingressos e custo', (ROOT / "trips" / "egito.md").read_text(encoding="utf-8"))
+        self.assertIn('assign experience_detail_title = "Como encaixar no roteiro"', experience)
+        self.assertNotIn("experience_detail_title_normalized", experience)
 
     def test_experience_card_uses_info_section_without_changing_detail_hierarchy(self):
         experience = (ROOT / "_includes" / "trip" / "experience-card.html").read_text(encoding="utf-8")
