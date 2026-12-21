@@ -5,7 +5,7 @@
     <span class="atlas-indicator__label">{{ indicator_label | escape }}</span>
     <strong class="atlas-indicator__value">{{ indicator_value | escape }}</strong>
     {% if include.note %}<small class="atlas-indicator__note">{{ include.note | escape }}</small>{% endif %}
-    {% if include.state %}<small class="atlas-indicator__state">Estado: {{ include.state | escape }}</small>{% endif %}
+    {% if include.state %}<small class="atlas-indicator__note">Estado: {{ include.state | escape }}</small>{% endif %}
   </div>
   {% if include.icon %}<img class="atlas-indicator__icon" src="{{ include.icon | relative_url }}" alt="" aria-hidden="true" loading="lazy">{% endif %}
 </div>
