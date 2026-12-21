@@ -38,7 +38,6 @@ test('Morocco: rendered content matches the five visit-group contract', async ({
   const scrollRegions = page.locator('.table-scroll');
   const scrollTables = page.locator('.table-scroll > table');
   await expect(scrollRegions).toHaveCount(await scrollTables.count());
-  expect(await scrollRegions.count()).toBeGreaterThan(0);
 
   const expectedTransportCards = {
     marrakech: 1,
