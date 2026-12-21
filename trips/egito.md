@@ -2267,6 +2267,8 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 
 <!-- PUBLIC:END -->
 
+<!-- PUBLIC:START -->
+
 ### 15. Orçamento detalhado e premissas
 
 #### Orçamento individual — Egito
@@ -2442,8 +2444,6 @@ Os valores desta tabela reproduzem a modelagem anterior de março–abril; não 
 > Os valores financeiros apresentados nesta seção são provisões históricas, baseadas em referências observadas em dezembro de 2026 e em uma modelagem anterior de calendário. Não foram recalculados nem validados para as datas atuais do roteiro. Não são cotações, disponibilidade ou reservas; não usar como orçamento vigente sem nova pesquisa e cálculo por categoria. Reconfirmar tarifas, horários, câmbio, regras de entrada, alertas de segurança e operação de transportes antes de qualquer compra.
 
 <!-- PUBLIC:END -->
-
-<!-- PUBLIC:START -->
 
 ## Preparação e informações práticas
 
