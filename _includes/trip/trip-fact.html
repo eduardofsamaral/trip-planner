@@ -1,0 +1,10 @@
+{%- assign fact_label = include.label | default: "Informação" -%}
+{%- assign fact_value = include.value | default: "Não informado" -%}
+<div class="trip-fact" role="group" aria-label="{{ fact_label | escape }}: {{ fact_value | escape }}{% if include.note %}. {{ include.note | escape }}{% endif %}">
+  <div class="trip-fact__content">
+    <span class="trip-fact__label">{{ fact_label | escape }}</span>
+    <strong class="trip-fact__value">{{ fact_value | escape }}</strong>
+    {% if include.note %}<small class="trip-fact__note">{{ include.note | escape }}</small>{% endif %}
+  </div>
+  {% if include.icon %}<img class="trip-fact__icon" src="{{ include.icon | relative_url }}" alt="" aria-hidden="true" loading="lazy">{% endif %}
+</div>
