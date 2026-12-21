@@ -104,6 +104,36 @@ A Pull Request deve demonstrar, no próprio corpo:
 
 O workflow valida a estrutura mínima desse registro e falha quando campos obrigatórios estão ausentes ou contêm apenas placeholders. Para bloquear a mesclagem, o check `Required Skills evidence` deve ser exigido nas regras de proteção da `main`; sem essa configuração, a falha não impede tecnicamente o merge. O workflow passa a executar em PRs futuras depois de integrado à branch-base. Essa verificação é uma barreira documental, não prova semântica de que a Skill foi corretamente interpretada. A revisão deve confrontar o registro com o diff e com as fontes citadas.
 
+### 2.3 Gate de consistência editorial antes da publicação
+
+A revisão de cada roteiro deve produzir dois controles verificáveis antes da implementação:
+
+**Matriz de ordem das seções:** registra a sequência publicada, a sequência de referência, os movimentos necessários e a justificativa para qualquer desvio. A ordem deve manter coerência entre roteiros comparáveis. Atrações e experiências aparecem antes de gastronomia dentro de cada agrupamento; o conteúdo transversal de orçamento não deve anteceder a apresentação da viagem nem duplicar o painel de informações essenciais.
+
+**Mapa de informação → apresentação:** atribui cada informação a um local principal. Deve detectar, no mínimo, duplicação de duração/noites/bases/origem-retorno, estado orçamentário, faixas históricas, comparativo sazonal, rota, atrações e condições operacionais. Repetição exige finalidade diferente documentada; mera conveniência de redação não justifica duplicação.
+
+#### Contrato de indicadores
+
+- Indicadores usam `_includes/components/indicator.html`; não se admite marcação manual equivalente no documento de viagem.
+- Rótulo, valor, nota e ícone devem ser nós separados, com hierarquia acessível e aparência definida pelo componente compartilhado e pelos tokens.
+- Informações gerais da viagem mantêm a ordem semântica: duração, hospedagem/noites, cidades-base, período, origem/retorno e orçamento.
+- Atrações mantêm a ordem relativa: duração estimada, funcionamento, quando visitar, ingresso/custo e esforço físico opcional por último.
+- Excursões seguem a ordem semântica do domínio, sem depender da ordem dos parâmetros declarados na chamada Liquid.
+- Categorias financeiras sem valores não devem ser apresentadas como indicadores. Estado “A recalcular” deve ter um local principal; outros contextos só o repetem se houver risco concreto de interpretação.
+- Chips, selos de prioridade e estados não são indicadores e devem continuar usando os componentes próprios do domínio.
+
+#### Evidências obrigatórias de aprovação
+
+A PR de migração deve demonstrar:
+1. sequência de seções no HTML gerado e justificativa para desvios;
+2. ordem de indicadores no DOM para cada tipo de card;
+3. ausência de indicadores montados com HTML manual;
+4. ausência de redundância sem função entre resumo, agrupamentos, comparativo, transportes, orçamento e preparação;
+5. preservação do conteúdo-fonte, inclusive pesquisa e referências não publicadas;
+6. inspeção visual em desktop, tablet e mobile estreito.
+
+Testes de compilação, presença de classes ou snapshots isolados não substituem as verificações acima. A aprovação exige evidência de estrutura, conteúdo e apresentação renderizada.
+
 ## 3. Estrutura editorial de referência
 
 A sequência visual dentro de “O percurso” deve representar a rota geográfica real, incluindo circuitos itinerantes como etapas próprias quando atravessarem regiões entre cidades-base. O circuito usa estrutura semelhante à carta de cidade-base (título, duração, função e percurso), mas identidade visual própria; não deve ser contado como cidade-base.
