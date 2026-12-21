@@ -101,8 +101,7 @@ def scan_stylesheet(path: Path) -> list[Finding]:
                 if declaration:
                     prop, value = declaration.groups()
                     prop = prop.lower()
-                    in_token_root = any(root for _, root in stack)
-                    if (prop in VISUAL_PROPERTIES and not in_token_root
+                    if (prop in VISUAL_PROPERTIES
                             and not TOKEN_RE.search(value)
                             and not (prop.startswith(("margin", "padding", "gap")) and _is_zero_spacing_reset(value))
                             and value.strip().lower() not in {
@@ -130,7 +129,7 @@ def scan_stylesheet(path: Path) -> list[Finding]:
         if declaration:
             prop, value = declaration.groups()
             prop = prop.lower()
-            if (prop in VISUAL_PROPERTIES and not any(root for _, root in stack)
+            if (prop in VISUAL_PROPERTIES
                     and not TOKEN_RE.search(value)
                     and value.strip().lower() not in {
                         "inherit", "initial", "unset", "revert", "none",
@@ -146,22 +145,36 @@ def scan_stylesheet(path: Path) -> list[Finding]:
 
 
 def scan_inline_styles() -> list[Finding]:
+    """Analisa atributos style completos, inclusive quando ocupam várias linhas."""
     findings: list[Finding] = []
+    style_attribute = re.compile(r"\bstyle\s*=\s*([\"'])(.*?)\1", re.I | re.S)
     for directory in INLINE_DIRS:
         root = ROOT / directory
         if not root.exists():
             continue
         for path in root.rglob("*.html"):
-            for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
-                for match in re.finditer(r"\bstyle\s*=\s*([\"'])(.*?)\1", line, re.I):
-                    for declaration in match.group(2).split(";"):
-                        item = re.match(r"\s*([a-z-]+)\s*:\s*(.*?)\s*$", declaration, re.I)
-                        if not item:
-                            continue
-                        prop, value = item.groups()
-                        if prop.lower() in VISUAL_PROPERTIES and not TOKEN_RE.search(value):
-                            if not (prop.lower().startswith(("margin", "padding", "gap")) and _is_zero_spacing_reset(value)) and value.lower() not in {"inherit", "initial", "unset", "none", "normal", "transparent", "currentcolor"}:
-                                findings.append(Finding(path.relative_to(ROOT).as_posix(), number, prop.lower(), value, "[style inline]"))
+            source = path.read_text(encoding="utf-8")
+            for match in style_attribute.finditer(source):
+                start_line = source.count("\n", 0, match.start()) + 1
+                body = match.group(2)
+                for declaration in body.split(";"):
+                    item = re.match(r"\s*([a-z-]+)\s*:\s*(.*?)\s*$", declaration, re.I | re.S)
+                    if not item:
+                        continue
+                    prop, value = item.groups()
+                    prop = prop.lower()
+                    normalized = value.strip().lower()
+                    if (prop in VISUAL_PROPERTIES and not TOKEN_RE.search(value)
+                            and not (prop.startswith(("margin", "padding", "gap")) and _is_zero_spacing_reset(value))
+                            and normalized not in {
+                                "inherit", "initial", "unset", "revert", "none",
+                                "normal", "transparent", "currentcolor",
+                            }):
+                        line = start_line + body.count("\n", 0, body.find(declaration))
+                        findings.append(Finding(
+                            path.relative_to(ROOT).as_posix(), line,
+                            prop, value.strip(), "[style inline]",
+                        ))
     return findings
 
 
