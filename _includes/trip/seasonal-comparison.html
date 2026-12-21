@@ -1,0 +1,25 @@
+{% assign primary = include %}
+<section class="seasonal-comparison" aria-label="Comparativo entre períodos de viagem">
+  <div class="seasonal-comparison__grid">
+    <article class="seasonal-comparison__period">
+      <header class="seasonal-comparison__header">
+        <span class="seasonal-comparison__label">{{ include.primary_label | escape }}</span>
+        <h3>{{ include.primary_title | escape }}</h3>
+        <p class="seasonal-comparison__window">{{ include.primary_window | escape }}</p>
+      </header>
+      <div class="seasonal-comparison__items">{{ include.primary_content }}</div>
+    </article>
+    <article class="seasonal-comparison__period">
+      <header class="seasonal-comparison__header">
+        <span class="seasonal-comparison__label">{{ include.alternative_label | escape }}</span>
+        <h3>{{ include.alternative_title | escape }}</h3>
+        <p class="seasonal-comparison__window">{{ include.alternative_window | escape }}</p>
+      </header>
+      <div class="seasonal-comparison__items">{{ include.alternative_content }}</div>
+    </article>
+  </div>
+  <div class="seasonal-comparison__decision">
+    <p><strong>Decisão sazonal:</strong> {{ include.decision | escape }}</p>
+    {% if include.sources_note %}<p class="seasonal-comparison__sources">{{ include.sources_note | escape }}</p>{% endif %}
+  </div>
+</section>
