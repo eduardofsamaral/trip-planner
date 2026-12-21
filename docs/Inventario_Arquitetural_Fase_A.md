@@ -145,3 +145,112 @@ Essas transformações significam que o Markdown de origem e o DOM publicado nã
 Este documento registra um primeiro levantamento estático da branch indicada. Não foram alterados arquivos de viagem, HTML/CSS/JS de produção, decisões de roteiro, dados, custos, datas, reservas ou a implementação Jekyll. As contagens são métricas de inventário, não indicadores de qualidade editorial.
 
 A etapa de inventário permanece aberta. O próximo entregável será a matriz completa de campos e consumidores, seguida da proposta do Trip Data Model e dos contratos independentes.
+
+
+## 8. Matriz de campos e distribuição entre roteiros
+
+A segunda varredura confirmou que o front matter tem um núcleo comum e extensões editoriais/operacionais concentradas em Egito e Marrocos. A matriz abaixo descreve presença observada, não obrigatoriedade futura.
+
+| Grupo | Campos | Distribuição observada | Observação arquitetural |
+|---|---|---|---|
+| Identidade | `number`, `title` | Presentes nos 16 | `number` é identificador ordinal; ainda não substitui um ID estável imutável |
+| Classificação | `region`, `countries`, `status` | Presentes nos 16 | Vocabulários e cardinalidade precisam ser formalizados |
+| Sazonalidade | `season` | Presente em parte dos roteiros; obrigatório apenas nos mais desenvolvidos | Precisa distinguir janela recomendada, alternativa, flexibilidade e ano |
+| Duração e percurso | `duration_nights`, `start_city`, `end_city` | Duração ausente em alguns; origem/retorno presentes nos 16, com assimetrias históricas de preenchimento | Duração em noites não equivale à duração porta a porta |
+| Capa e créditos | `cover_image`, `cover_alt`, `cover_credit`, `cover_source`, `cover_license` | Presentes na maioria; ausentes em São Petersburgo/Moscou | Imagem, acessibilidade, proveniência e licença são dimensões diferentes |
+| Resumo | `summary` | Presente em roteiros extensos anteriores e parte dos novos | Não é sinônimo automático de `editorial_summary` |
+| Apresentação | `layout`, `editorial_title`, `editorial_subtitle`, `editorial_summary`, `status_label`, `budget_note`, `transport_summary` | Concentrados em Egito e Marrocos | Misturam conteúdo, configuração de apresentação e texto derivado; separar responsabilidades |
+| Voos e entrada | `international_flights`, `visa_status` | Egito e Marrocos | Dados operacionais aninhados e com evidências próprias |
+| Indicadores e mídia | `facts`, `gallery`, `map` | Egito e Marrocos | Os objetos precisam de esquemas próprios; não tratar como campos genéricos sem semântica |
+| Estrutura da viagem | `bases`, `days`, `transfers` | Egito e Marrocos | Estruturas centrais para modelar etapas, programa e deslocamentos |
+| Agrupamentos | `route_stages`, `circuit_stages` | Marrocos; `route_stages` também é reconhecido pelo layout | Sobreposição semântica com `bases`; requer decisão sobre tipo de etapa e composição |
+| Bate-voltas | `day_trip_summaries` | Egito e Marrocos | Resumo de visão global e ficha detalhada devem ter referência explícita comum |
+| Publicação | `publication` | Egito e Marrocos | Controla seleção de conteúdo por marcadores; é configuração de publicação, não dado da viagem |
+
+### 8.1 Campos e estruturas aninhadas observados
+
+A leitura dos blocos YAML de Egito e Marrocos identificou subestruturas com vocabulários e propriedades como:
+
+- **Voos internacionais:** `eyebrow`, `departure`, `arrival`, `legs`, `return_origin`, `return_destination`, `note`, `intro`, `callout`; dentro dos trechos aparecem propriedades de rota e detalhes.
+- **Visto/entrada:** `requirement`, `modality`, `status`, `status_state`, `cost`, `validity`, `documents`, `source_label`, `source_url`, `checked_at`, `reconfirmation`.
+- **Fatos/indicadores:** propriedades de identificação, rótulo, valor, observação e chave de apresentação; o layout atual ainda encaminha fatos ao componente financeiro ou ao componente de fato conforme a chave.
+- **Bases e etapas:** `name`, `nights`, `icon`, `icon_label`, `role`, `description`, `sequence`, `route`, `transfer_after`; há variação de propriedades conforme o tipo de agrupamento.
+- **Mapa:** `description`, `note`, `points` e informações de rota/localização.
+- **Bate-voltas:** `status`, `origin`, `destination`, `period`, `title`, `summary`, `detail_url`.
+
+A lista é indicativa: os nomes internos encontrados não constituem ainda um contrato estável, e os blocos dos dois roteiros não são idênticos.
+
+## 9. Matriz de consumidores por campo e estrutura
+
+| Campo/estrutura | Consumidores confirmados | Transformação ou dependência |
+|---|---|---|
+| Identidade e classificação | `index.md`, dashboard, layout | Catálogo filtra páginas e exibe status/região/países; dashboard valida metadados |
+| `season`, `duration_nights`, `summary` | `index.md`, dashboard | Catálogo usa duração ou sazonalidade como metadado auxiliar; resumo alimenta cartão |
+| `editorial_title`, `editorial_subtitle`, `editorial_summary`, `status_label` | `_layouts/trip.html` | Alimentam hero e apresentação inicial |
+| `gallery`, `facts`, `budget_note` | `_layouts/trip.html`, `trip/trip-facts.html` | Fatos são roteados por chave para indicadores financeiros ou informativos |
+| `visa_status` | `_layouts/trip.html`, `trip/visa-card.html` | O componente consome evidência, modalidade, custo, validade, documentos e reconfirmação |
+| `international_flights` | Dashboard e include `trip/international-flights.html` | O dashboard reutiliza o include para validar/renderizar conteúdo de voo |
+| `map` | `_layouts/trip.html`, `trip/map.html` | Atualmente funciona também como condição externa para rota, bases e bate-voltas |
+| `route_stages`, `circuit_stages` | `_layouts/trip.html`, timeline/cabeçalhos e navegação de grupos | Estruturas são selecionadas por precedência e por strings de tipo |
+| `bases` | `_layouts/trip.html`, `trip/city-chapter.html`, navegação de cidade | Localização de base por igualdade do nome exibido |
+| `days`, `transfers` | Dados presentes nos roteiros e documentação de componentes; consumo direto no layout precisa ser completado no inventário | Não há evidência suficiente nesta varredura para declarar todos os consumidores ou o uso integral dos campos |
+| `day_trip_summaries` | `_layouts/trip.html`, `trip/day-trip-overview.html` | Cartão-resumo aponta para ficha detalhada por `detail_url` |
+| `publication` e marcadores PUBLIC | `prepare_public_content.py`, workflow de publicação | Filtro altera o conteúdo entregue ao Jekyll e renomeia headings |
+| Campos legados `trip_id`, `trip_name` | Dashboard e catálogo | Compatibilidade mantida no catálogo; precisa de plano de descontinuação |
+
+## 10. Inventário de componentes, scripts e automações
+
+### 10.1 Componentes de apresentação identificados
+
+**Página e navegação:** `_layouts/trip.html`, `trip/city-navigation.html`, `trip/visit-group-navigation.html`, `components/tabs.html`, `assets/js/tabs.js`.
+
+**Etapas, cidades e circuito:** `trip/circuit-timeline.html`, `trip/city-chapter.html`, `trip/visit-group-chapter.html`, `components/chapter-header.html`.
+
+**Resumo e informação operacional:** `trip/day-trip-overview.html`, `trip/international-flights.html`, `trip/visa-card.html`, `trip/trip-facts.html`, `trip/trip-fact.html`, `trip/financial-indicator.html`, `trip/map.html`.
+
+**Componentes compartilhados:** `components/chip.html`, `components/indicator.html`, `components/alert.html`; há ainda componentes de hospedagem, gastronomia, restaurantes, experiências, visitas, orçamento e transporte.
+
+O inventário de apresentação deverá registrar para cada componente: responsabilidade, contrato de entrada, variantes, estados vazios, acessibilidade, dependências de CSS/JS e tokens consumidos. A existência de um include não prova que seu contrato esteja desacoplado do formato atual do front matter.
+
+### 10.2 Scripts e responsabilidades
+
+- `prepare_public_content.py`: extrai front matter, identifica `publication: marked`, seleciona blocos delimitados e normaliza headings antes da publicação.
+- `generate_dashboard.py`: mantém parser próprio; exige `number` e `title`, reconhece campos opcionais/legados e exclui explicitamente metadados editoriais do parsing genérico. Também avalia critérios procurando headings no Markdown e gera SVG.
+- `validate_trip_dom.py`: valida DOM publicado, mas sua implementação está vinculada ao piloto Egito; precisa ser generalizada por fixtures e contratos, não simplesmente replicada por roteiro.
+- `validate_design_tokens.py`: valida regras do Design System e deve permanecer como verificação transversal independente do domínio de viagens.
+
+### 10.3 Workflows e cobertura de validação
+
+| Workflow | Responsabilidade observada | Lacuna/observação |
+|---|---|---|
+| `validar-roteiros.yml` | Executa `unittest discover` e dashboard em modo `--check` | Suíte combina contratos editoriais, componentes, scripts e tokens |
+| `publicar-pages.yml` | Build Jekyll e validação do DOM antes da publicação | Validação DOM atual é específica do Egito |
+| `validar-visual-playwright.yml` | Build Jekyll, servidor de preview e testes visuais/responsivos | Testa a saída visual, mas não substitui validação de schema e relações |
+| `atualizar-painel.yml` | Atualiza painel SVG a partir do dashboard | Painel é artefato separado do catálogo principal |
+| `skills-governance.yml` | Governança das skills | Não substitui testes automatizados dos contratos de dados |
+
+A pasta `tests/` contém testes de dashboard, filtragem de conteúdo público, componentes de abas, cards, indicadores, tokens, hierarquia editorial, semântica de visto, hospedagem, gastronomia e grupos de visita. A cobertura de DOM do Egito não demonstra, por si só, cobertura de todas as famílias de viagem.
+
+## 11. Implicações para o Trip Data Model
+
+A partir do inventário, a proposta de modelo deverá resolver explicitamente:
+
+1. **Identidade:** separar ID imutável de número editorial, slug, nome de exibição e URL.
+2. **Etapas:** modelar um tipo comum de etapa com variantes tipadas (cidade-base, circuito itinerante, parada, destino com pernoite), sem obrigar todo roteiro a possuir bases.
+3. **Relações:** usar IDs para ligar etapa, local, dia, deslocamento, visita, resumo e ficha detalhada; não usar nomes de exibição ou headings como chaves.
+4. **Conteúdo:** separar fatos estruturáveis, narrativa Markdown, configuração de apresentação e publicação.
+5. **Evidência:** associar fontes e estados a cada dado mutável (preço, horário, transporte, entrada, voo), sem concentrar toda a evidência em um único objeto genérico.
+6. **Ausência:** distinguir não aplicável, não pesquisado, não encontrado, opcional omitido e informação pendente.
+7. **Publicação:** selecionar conteúdo por referência explícita e política de visibilidade, não por posição implícita de headings no arquivo.
+8. **Testabilidade:** validar o modelo com fixtures de diferentes tipos de viagem, inclusive roteiros sem cidades-base, com circuito, com bate-volta e com múltiplas modalidades de etapa.
+
+## 12. Limites e pendências desta segunda varredura
+
+A varredura ampliou a leitura estática de front matter, includes, scripts, testes e workflows. Ainda não concluiu:
+- inspeção de todos os esquemas aninhados e tipos concretos campo a campo;
+- rastreamento de cada propriedade de `days` e `transfers` até seus consumidores;
+- inventário de dados estruturáveis atualmente escondidos no corpo Markdown;
+- comparação automatizada entre Markdown original, conteúdo após PUBLIC e DOM final;
+- matriz de tokens consumidos por cada componente.
+
+Esses itens permanecem no checklist da seção 6. Nenhuma migração, correção de roteiro ou alteração de apresentação foi realizada nesta etapa.
