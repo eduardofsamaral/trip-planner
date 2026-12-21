@@ -2326,7 +2326,7 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 
 **Meta de planejamento sugerida:** reservar mentalmente cerca de R$ 45 mil para o casal como ponto médio de trabalho, sem tratá-lo como orçamento aprovado ou limite de gasto. O valor real dependerá principalmente das passagens internacionais, da categoria/localização dos hotéis e dos voos domésticos.
 
-#### Comparativo sazonal — fevereiro–março de 2027 x outubro–novembro de 2027
+#### Comparativo sazonal
 
 **Limite desta comparação:** as faixas sazonais consideram a excursão compartilhada organizada de um dia a Abu Simbel desde Aswan, com jornada longa estimada em cerca de 10 h e provisão de aproximadamente US$ 130 para duas pessoas com ingresso incluído. Não incluem pernoite no destino; confirmar duração, inclusões e operação para as datas.
 
