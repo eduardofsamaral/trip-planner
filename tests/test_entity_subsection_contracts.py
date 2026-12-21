@@ -54,9 +54,9 @@ def test_restaurant_cards_use_semantic_fields_and_fixed_order():
         for legacy in ("detail1_title", "detail2_title", "detail3_title", "detail4_title",
                        "detail5_title", "detail6_title", "detail1_content", "detail2_content",
                        "detail3_content", "detail4_content", "detail5_content", "detail6_content",
-                       "where_title", "where_content"):
+                       "where_title", "where_content", "contact_title"):
             assert not re.search(rf"\\b{legacy}\\s*=", card), legacy
-        assert any(field_values(card, field) for field in semantic_fields)
+        assert any(re.search(rf"\\b{field}\\s*=", card) for field in semantic_fields)
     for field, title in (
         ("menu_content", "Oferta e menu"),
         ("pricing_content", "Preços"),
