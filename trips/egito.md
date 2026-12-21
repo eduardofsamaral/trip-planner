@@ -12,7 +12,7 @@ editorial_subtitle: "Entre as pirâmides e o Vale do Nilo"
 editorial_summary: >-
   Das pirâmides de Gizé aos templos de Aswan e Luxor, uma jornada pela história do Egito Antigo. A rota segue Cairo/Gizé → Aswan → Luxor, com Abu Simbel como excursão opcional desde Aswan.
 status_label: "Em pesquisa · roteiro em revisão"
-budget_note: "Estimativa de R$ 37.200–54.000 para duas pessoas, com excursão compartilhada a Abu Simbel desde Aswan; provisão, não cotação."
+budget_note: "Faixa de planejamento para duas pessoas, 16 dias e 13 noites; valores modelados, não cotações para datas específicas."
 transport_summary:
   eyebrow: "Percurso principal · Recife e Alto Egito"
   departure:
@@ -128,7 +128,7 @@ facts:
   - key: "budget"
     label: "Orçamento · 2 pessoas"
     value: "R$ 37.200–54.000"
-    note: "Provisão histórica · não é orçamento validado"
+    note: "Estimativa preliminar · inclui contingência de 10%"
 gallery:
   - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Giza-Pyramids.jpg?width=1200"
     alt: "Panorama das Pirâmides de Gizé no deserto"
@@ -2287,14 +2287,23 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 
 ## Orçamento
 
-{% include components/indicator.html
-  label="Orçamento"
-  value="A recalcular"
-  note="A faixa histórica de R$ 37.200–54.000 não foi recalculada para o calendário e a logística atuais; não utilizar como orçamento vigente."
-  icon="/assets/icons/price-tag.svg"
-%}
+<div class="trip-budget-panel"><div class="trip-budget-total"><span>ORÇAMENTO · 2 PESSOAS · ESTIMATIVA PRELIMINAR</span><strong>R$ 37.200–54.000</strong><small>Faixa de planejamento para 16 dias e 13 noites · inclui contingência de 10% · não é cotação.</small></div>
+<div class="trip-budget-grid">
+<article><span>Passagens internacionais</span><strong>R$ 14.000–18.000</strong><small>REC–CAI–REC · duas passagens econômicas</small></article>
+<article><span>Hospedagem</span><strong>R$ 5.900–8.900</strong><small>13 noites · quarto duplo confortável</small></article>
+<article><span>Transporte interno</span><strong>R$ 4.500–7.500</strong><small>Voos domésticos, Aswan–Luxor e mobilidade local</small></article>
+<article><span>Alimentação</span><strong>R$ 4.100–5.900</strong><small>Duas pessoas · refeições regulares e bebidas não alcoólicas</small></article>
+<article><span>Atrações e excursões</span><strong>R$ 3.800–6.200</strong><small>Ingressos principais, guias e Abu Simbel compartilhado</small></article>
+<article><span>Seguro-viagem</span><strong>R$ 600–1.100</strong><small>Duas pessoas · 16 dias</small></article>
+<article><span>Vistos</span><strong>R$ 350–500</strong><small>Dois e-Visas · provisão com variação cambial</small></article>
+<article><span>Internet, gorjetas e despesas</span><strong>R$ 600–1.000</strong><small>eSIM/chip, gorjetas e pequenas despesas locais</small></article>
+</div></div>
 
-**Condição relevante:** a excursão compartilhada a Abu Simbel está prevista como visita de um dia desde Aswan, com jornada estimada em cerca de 10 horas. A provisão histórica não inclui pernoite em Abu Simbel, cruzeiro pelo Nilo, tumbas especiais nem entrada no interior de Quéops.
+**Referência de planejamento:** cerca de R$ 45 mil para o casal, como ponto médio de trabalho — não como limite de gasto.
+
+**Escopo incluído:** duas pessoas, quarto duplo confortável, 16 dias porta a porta, 13 noites, transportes previstos e excursão compartilhada de um dia a Abu Simbel desde Aswan. A faixa incorpora 10% de contingência.
+
+**Fora desta estimativa:** pernoite em Abu Simbel, cruzeiro pelo Nilo, tumbas especiais e entrada no interior de Quéops. Valores modelados a partir de referências consultadas em dezembro de 2026; tarifas, câmbio, inclusões e operação devem ser reconfirmados antes de qualquer contratação.
 
 <!-- PUBLIC:END -->
 
@@ -2305,7 +2314,7 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 
 **Escopo atualizado:** duas pessoas, quarto duplo confortável (categoria intermediária/4 estrelas bem avaliada, banheiro privativo e ar-condicionado), 16 dias porta a porta, 13 noites distribuídas em Cairo/Gizé (5), Aswan (4), Luxor (3) e Cairo final (1), voos internacionais desde/para Recife, dois voos domésticos (Cairo–Aswan e Luxor–Cairo), trem diurno ou transfer organizado Aswan–Luxor, deslocamentos locais, excursão compartilhada organizada de um dia a Abu Simbel desde Aswan, atrações principais, refeições regulares, seguro e vistos. A excursão compartilhada é estimada em aproximadamente 10 h e exige saída muito cedo; o dia seguinte em Aswan fica livre para recuperação/margem. A estimativa não inclui pernoite em Abu Simbel, cruzeiro pelo Nilo, tumbas especiais nem entrada no interior de Quéops.
 
-**Status da estimativa:** a faixa de R$ 37.200–54.000 foi originalmente modelada para março–abril e não foi recalculada para fevereiro–março de 2027, para o calendário de 24/02–09/03 nem para os efeitos operacionais do Ramadã/Eid. Portanto, deve ser tratada exclusivamente como referência histórica de provisão, não como orçamento vigente, atualizado ou validado. O escopo atual — dois voos domésticos, deslocamento entre Aswan e Luxor e excursão compartilhada a Abu Simbel — descreve a logística pretendida, mas não atualiza os preços. Recalcular passagens, hospedagem, transportes, alimentação e atrações com cotações equivalentes antes de usar qualquer total para decisão financeira. A variante com pernoite em Abu Simbel exige orçamento separado.
+**Status da estimativa:** faixa preliminar de planejamento para duas pessoas, com 16 dias porta a porta e 13 noites, organizada por categorias e acrescida de 10% de contingência. Os valores foram modelados a partir de referências consultadas em 14/12/2026 e premissas de viagem para fevereiro–março de 2027; não são cotações emitidas para datas específicas nem garantia de disponibilidade. São adequados para avaliar ordem de grandeza e capacidade financeira do roteiro, devendo ser revistos quando datas, voos, hospedagens e transportes forem definidos. A variante com pernoite em Abu Simbel exige orçamento separado.
 
 **Referências de preço consultadas em 14/12/2026:**
 - KAYAK indica voos REC–CAI de ida e volta normalmente entre R$ 7.012 e R$ 8.745 por pessoa para buscas com partida em abril nos últimos 12 meses; uma oferta recente foi inferior, mas sujeita a disponibilidade. Para 2027, a faixa internacional abaixo é uma provisão ampliada, não uma tarifa disponível: https://www.kayak.com.br/voos/Recife-Guararapes-Intl-REC/Cairo-CAI
