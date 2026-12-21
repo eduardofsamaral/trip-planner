@@ -2285,6 +2285,30 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 
 <!-- PUBLIC:START -->
 
+## Orçamento
+
+<div class="trip-budget-panel" aria-label="Estado do orçamento do Egito">
+  <div class="trip-budget-total">
+    <span>ORÇAMENTO · CASAL</span>
+    <strong>A recalcular</strong>
+    <small>A faixa histórica de R$ 37.200–54.000 não foi recalculada para o calendário e a logística atuais. Não utilizar como orçamento vigente.</small>
+  </div>
+  <div class="trip-budget-grid">
+    <div><strong>Voos</strong><span>Internacionais e domésticos</span></div>
+    <div><strong>Hospedagem</strong><span>Padrão confortável</span></div>
+    <div><strong>Transportes</strong><span>Entre cidades e deslocamentos locais</span></div>
+    <div><strong>Experiências</strong><span>Ingressos, guias e excursão a Abu Simbel</span></div>
+    <div><strong>Despesas diárias</strong><span>Alimentação e gastos diversos</span></div>
+    <div><strong>Proteção e documentos</strong><span>Seguro-viagem e vistos</span></div>
+  </div>
+</div>
+
+**Condições que afetam o custo:** a excursão compartilhada a Abu Simbel está prevista como visita de um dia desde Aswan, com jornada estimada em cerca de 10 horas. A provisão histórica não inclui pernoite em Abu Simbel, cruzeiro pelo Nilo, tumbas especiais nem entrada no interior de Quéops.
+
+**Próxima etapa:** recalcular cada categoria com cotações equivalentes para as datas do roteiro antes de apresentar um total ou comparar temporadas.
+
+<!-- PUBLIC:END -->
+
 ### 15. Orçamento detalhado e premissas
 
 #### Orçamento individual — Egito
@@ -2465,7 +2489,6 @@ Os valores desta tabela reproduzem a modelagem anterior de março–abril; não 
 
 > Os valores financeiros apresentados nesta seção são provisões históricas, baseadas em referências observadas em dezembro de 2026 e em uma modelagem anterior de calendário. Não foram recalculados nem validados para as datas atuais do roteiro. Não são cotações, disponibilidade ou reservas; não usar como orçamento vigente sem nova pesquisa e cálculo por categoria. Reconfirmar tarifas, horários, câmbio, regras de entrada, alertas de segurança e operação de transportes antes de qualquer compra.
 
-<!-- PUBLIC:END -->
 
 <!-- PUBLIC:START -->
 
