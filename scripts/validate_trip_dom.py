@@ -567,8 +567,8 @@ def validate(path):
             node for node in descendants(card)
             if node.tag in {"h1", "h2", "h3", "h4", "h5", "h6"}
         ]
-        if len(headings) != 1 or headings[0].tag != "h5":
-            raise ValueError("transport-card: esperado exatamente um título H5")
+        if len(headings) != 1 or headings[0].tag != "h4":
+            raise ValueError("transport-card: esperado exatamente um título H4")
         title = " ".join(headings[0].text_content().split())
         if title in local_transport_titles:
             local_count += 1
