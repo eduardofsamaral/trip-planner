@@ -6,7 +6,7 @@ permalink: /metodo/sistema-de-design/
 
 # Skill — Sistema de Design
 
-**Versão:** 2.1  
+**Versão:** 2.2  
 **Projeto:** Planejador de Viagens  
 **Escopo:** governança da linguagem visual, tokens, temas, componentes visuais e validação da interface publicada.
 
@@ -432,9 +432,12 @@ Manter explicitamente distintos o estado operacional do roteiro, a prioridade ed
 A biblioteca interna mantém dois contratos distintos, sem variante híbrida:
 
 - **Chip** (_includes/components/chip.html): metadado compacto em cápsula, com ícone à esquerda quando aplicável, valor textual e nota opcional. Seu contrato visual compartilhado é definido uma única vez no componente e consumido por componentes de domínio. FoodCard, RestaurantCard e StayCard preservam conteúdo, rótulos, quantidade, ordem, notas e regras próprios; não devem criar sobrescritas locais de aparência.
-- **Indicator** (_includes/components/indicator.html): informação estruturada com rótulo, valor e nota à esquerda e ícone à direita, em caixa retangular. Não possui variante Chip. Atrações, visitas e TripFacts usam esse contrato quando o conteúdo for um indicador estruturado.
+- **Indicator** (_includes/components/indicator.html): informação estruturada nos cards de domínio, com rótulo, valor e nota à esquerda e ícone à direita, em caixa retangular. Não possui variante Chip nem variante financeira.
+- **TripFact** (_includes/trip/trip-fact.html): fato geral e não financeiro da síntese da viagem, como duração, noites, bases, período e origem/retorno.
+- **FinancialIndicator** (_includes/trip/financial-indicator.html): orçamento global da viagem, com hierarquia visual própria para valor, escopo e ressalva. Não é uma variante de Indicator.
+- **BudgetCategory** (_includes/trip/budget-category.html): item da decomposição do orçamento, com ícone semântico específico para a natureza do custo.
 
-A escolha depende da função da informação, não do domínio nem da semelhança superficial. Não converter um indicador em Chip apenas para compactá-lo, nem usar Indicator para metadados em cápsula. Componentes de domínio fornecem dados e contexto; componentes visuais controlam apresentação e acessibilidade.
+A escolha depende da função da informação, não da semelhança superficial. TripFacts é componente de domínio que compõe TripFact para fatos gerais e FinancialIndicator para orçamento. BudgetCategory apresenta a composição financeira; Indicator permanece nos cards de domínio. Não unificar esses contratos em variantes de um componente genérico. Componentes de domínio fornecem dados e contexto; componentes visuais controlam apresentação e acessibilidade.
 
 Na revisão de uma alteração, verificar todos os consumidores do contrato compartilhado, remover sobrescritas locais redundantes e validar quebra de texto, alinhamento, nomes acessíveis, tooltip complementar e comportamento em desktop/mobile. O padrão visual vigente de Chip usa os tokens semânticos documentados no catálogo; não copiar valores literais para as Skills.
 
@@ -484,3 +487,6 @@ O contrato visual deve manter alinhamento central, espaçamento interno consiste
 
 
 - **2.1 — 18/12/2026:** estabelece fiscalização automatizada por declaração, testes de regressão e bloqueio de novas violações na CI.
+
+
+**Histórico:** **2.2 — 21/12/2026:** separa TripFact, FinancialIndicator e BudgetCategory do contrato visual genérico Indicator; registra TripFacts como componente de domínio que compõe componentes visuais especializados.
