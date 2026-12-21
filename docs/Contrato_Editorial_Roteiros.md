@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 1.6  
+**Versão:** 1.7  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -17,6 +17,8 @@ permalink: /metodo/contrato-editorial-roteiros/
 Todos os roteiros devem oferecer uma experiência de leitura consistente com o Egito, preservando a profundidade e as particularidades de cada destino.
 
 A migração deve **reorganizar e apresentar melhor o conteúdo existente**, não reescrever silenciosamente o planejamento. Não remover fatos, atrações, fontes, custos, ressalvas, alternativas, decisões ou pendências válidas. Não transformar hipótese em decisão, sugestão em confirmação, nem criar dados ausentes.
+
+**Princípio de publicação:** priorizar apresentação e escaneabilidade sobre reprodução de texto extenso. A página pública deve começar por indicadores, componentes, sínteses e formatos comparáveis; explicações longas, inventários de pesquisa, histórico, premissas administrativas e memória de cotações permanecem no Markdown-fonte, fora dos blocos públicos, salvo quando forem necessários para uma decisão ou ação do viajante. Não ocultar custos/inclusões relevantes, duração, condições operacionais, limitações, documentos, alertas, riscos ou pendências que alterem a execução. Informação extensa indispensável deve ser resumida primeiro e organizada em estrutura progressiva acessível. A concisão nunca pode mudar fatos, precisão, fontes, incertezas ou grau de confiança.
 
 O Egito é a referência estrutural e visual. Seu conteúdo específico — cidades, noites, atrações, custos, datas e logística — nunca deve ser copiado para outros roteiros.
 
