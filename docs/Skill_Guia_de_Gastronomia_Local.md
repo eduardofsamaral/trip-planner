@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.26  
+**Versão:** 3.27  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -218,6 +218,10 @@ Ordem e conteúdo:
 - **Detalhamento expansível:** usar o resumo “Ingredientes, experiência e onde encontrar”. Organizar ingredientes/preparo e variações, modo de consumo/ocasião, onde encontrar, fontes e alertas. Não esconder no detalhamento alertas de alergênicos ou restrições que precisem ser vistos antes da escolha.
 
 A ficha deve permanecer compacta e visualmente subordinada às fichas de atrações. Não repetir no card do prato toda a ficha do restaurante.
+
+### API semântica do FoodCard
+
+A API-alvo e a convenção de nomenclatura estão definidas em [Contratos Semânticos dos Componentes de Domínio](./Contratos_Semanticos_Componentes.md#5-foodcard--prato-ou-bebida). Não usar slots detailN, factN ou o argumento redundante type="dish". Alergênicos, restrições e riscos alimentares continuam visíveis no fluxo principal. Esta é a especificação-alvo; a implementação deve ser migrada e testada antes de ser considerada conforme.
 
 ### 10.1.1 Contrato fixo de subseções de pratos e bebidas
 
