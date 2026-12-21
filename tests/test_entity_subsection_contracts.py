@@ -94,20 +94,21 @@ def test_experience_cards_use_canonical_titles_in_canonical_order():
         assert [rank[title] for title in titles] == sorted(rank[title] for title in titles)
 
 
-def test_visit_cards_share_the_same_logistics_subsection_title():
+def test_visit_cards_use_semantic_fields_and_transport_collections():
     cards = [
         block
         for _, source in all_trip_sources()
         for block in include_blocks(source, "visit-card")
     ]
-    assert cards, "Expected at least one VisitCard in trip sources"
+    assert len(cards) == 5
+    required = ("origin", "destination", "duration", "travel_mode", "summary", "transport_options")
+    semantic = ("route_content", "alternatives_content", "operating_conditions_content",
+                "precautions_content", "itinerary_fit_content")
     for card in cards:
-        titles = [
-            title
-            for slot in range(1, 9)
-            for title in field_values(card, f"detail{slot}_title")
-        ]
-        assert titles == ["Percurso, alternativas e condições"]
+        for field in required:
+            assert re.search(rf"\\b{field}\\s*=", card), field
+        assert not re.search(r"\\b(?:stat\\d+_|detail\\d+_|transport_content)\\s*=", card)
+        assert any(re.search(rf"\\b{field}\\s*=", card) for field in semantic)
 
 
 def test_region_and_stay_cards_enforce_their_fixed_subsection_titles():
