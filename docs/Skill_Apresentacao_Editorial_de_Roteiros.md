@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.76
+**Versão:** 5.77
 
 ## Comparativo sazonal — contrato de apresentação
 
