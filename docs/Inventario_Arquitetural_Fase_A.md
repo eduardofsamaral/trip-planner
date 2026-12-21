@@ -254,3 +254,48 @@ A varredura ampliou a leitura estática de front matter, includes, scripts, test
 - matriz de tokens consumidos por cada componente.
 
 Esses itens permanecem no checklist da seção 6. Nenhuma migração, correção de roteiro ou alteração de apresentação foi realizada nesta etapa.
+
+
+## 13. Apresentação de “Atrações e experiências”: texto introdutório redundante
+
+### 13.1 Ocorrência observada em Marrakech
+
+No painel público de Marrakech, imediatamente abaixo do título **“Atrações e experiências”**, existe uma lista introdutória de três itens:
+
+- Medina, souks, Jemaa el-Fna e exterior da Koutoubia: conjunto de orientação urbana e caminhadas pela área central.
+- Palácio Bahia, Palácio El Badi, Túmulos Saadianos e Madraça Ben Youssef: fichas individuais abaixo.
+- Jardim Majorelle: ficha individual; Le Jardin Secret e Museu Yves Saint Laurent permanecem opcionais e dependem de interesse/tempo.
+
+A lista antecede as fichas individuais. Duas linhas funcionam como índice textual das fichas que aparecem logo depois, sem acrescentar informação de visita. A terceira mistura referência à ficha de Majorelle com uma decisão de opcionalidade de outras atrações, que deveria ser comunicada na própria ficha, na priorização ou no planejamento diário — não em uma introdução genérica da seção.
+
+A primeira linha descreve uma experiência urbana real, mas de forma vaga. Ela não é equivalente às fichas individuais e deve ser avaliada separadamente: ou recebe tratamento editorial proporcional ao seu valor como experiência, ou permanece integrada à orientação/itinerário urbano sem ocupar uma lista redundante no topo da seção. Esta rodada não decide sua remoção nem cria uma nova ficha.
+
+### 13.2 Comparação com Egito
+
+Na seção equivalente de Egito, o título **“Atrações e experiências”** é seguido diretamente por agrupamentos e fichas (por exemplo, “Gizé e entorno” e o card do Planalto de Gizé). Não existe uma lista introdutória enumerando as fichas abaixo. A diferença indica uma divergência de composição editorial entre roteiros, embora ambos usem o mesmo include `trip/experience-card.html`.
+
+### 13.3 Causa e cobertura atual das regras
+
+A Skill de Atrações define a descrição e a síntese dentro de cada ExperienceCard, exige que as seções acrescentem informação útil e proíbe repetição entre descrição, “O essencial” e “O que observar”. A Skill Editorial também determina evitar redundância entre resumo, indicadores, comparativos, fichas e painéis, além de definir a ordem das subseções por tipo de entidade.
+
+Entretanto, os contratos consultados não proíbem de modo explícito uma lista-resumo imediatamente antes das fichas que ela apenas anuncia. Os testes `test_entity_subsection_contracts.py` verificam títulos e ordem interna dos cards, mas não verificam redundância ou conteúdo introdutório entre o título da seção e a primeira ficha. Portanto, a causa não está no HTML do ExperienceCard: está na ausência de uma regra editorial e de uma validação para a composição da seção.
+
+### 13.4 Regra candidata para o contrato editorial
+
+Registrar para avaliação na consolidação dos contratos:
+
+1. **Não inserir uma lista introdutória que enumere, resuma ou anuncie ExperienceCards apresentados logo abaixo.** A própria sequência de cards já cumpre a função de catálogo visual.
+2. **Iniciar a seção com os agrupamentos necessários** (cidade, bairro, região ou conjunto patrimonial), sem parágrafo ou lista que repita títulos, descrições ou prioridades dos cards.
+3. **Manter orientação urbana somente quando acrescentar valor próprio**, como explicar uma área sem ficha individual, um percurso livre, uma relação espacial ou uma experiência difusa que não se beneficie de um card. O texto deve ser conciso e não funcionar como legenda genérica.
+4. **Registrar opcionalidade no local responsável pela decisão:** prioridade do card, alternativa do roteiro ou programação diária. Não repetir “opcional” em uma lista de abertura e novamente na ficha.
+5. **Não eliminar informação útil por aplicação mecânica da regra.** Se um agrupamento não tiver card próprio, verificar se a orientação é necessária para compreender a cidade ou a experiência antes de removê-la.
+
+### 13.5 Consequências para dados, componentes e testes
+
+- O ExperienceCard não deve receber uma nova camada de descrição externa apenas para organizar cards; agrupamentos e relações devem ser responsabilidade da seção/painel.
+- O futuro modelo deve distinguir uma atração com ficha própria de uma experiência urbana difusa, de um agrupamento geográfico e de uma simples referência de roteiro.
+- Criar teste editorial que detecte listas introdutórias com expressões como “ficha individual abaixo” ou itens que repetem os títulos dos cards seguintes. O teste deve validar o padrão sem proibir texto contextual legítimo.
+- Incluir ao menos dois fixtures: seção composta somente por cards; seção com orientação urbana breve e cards. Ambos devem ser válidos.
+- Comparar Marrakech e Cairo/Gizé na matriz de publicação para garantir que a hierarquia seja consistente entre cidades, sem impor que todas tenham a mesma quantidade ou tipo de atração.
+
+O exemplo de Marrakech fica registrado como **inconsistência de apresentação a corrigir após aprovação do contrato**, não como autorização para editar o roteiro nesta etapa.
