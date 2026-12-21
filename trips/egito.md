@@ -2310,16 +2310,106 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 
 **Alternativa comparada:** outubro–novembro de 2027, com datas representativas de 01–16/11/2027 (16 dias porta a porta). O escopo é idêntico ao cenário principal: duas pessoas, 13 noites, mesmas cidades, atrações, conforto e bagagem. A comparação é climática; os orçamentos sazonais abaixo permanecem estimativas antigas e precisam ser refeitos antes de qualquer decisão financeira.
 
-| Fator | Principal — fevereiro–março/2027 | Alternativo — outubro–novembro/2027 |
-|---|---|---|
-| Cairo | Fevereiro em torno de 20/10 °C; março 23/12 °C. Dias amenos e noites frescas, bons para cidade, museus e Gizé. | Outubro 30/19 °C; novembro 25/15 °C. Novembro é mais ameno; outubro ainda quente. |
-| Luxor | Fevereiro perto de 25/8 °C; março 30/12 °C. Fevereiro é mais fresco; março continua favorável, com visitas externas cedo. | Outubro perto de 35/18 °C; novembro 29/12 °C. Novembro favorece os templos e a margem oeste; outubro continua quente. |
-| Aswan e Abu Simbel | Fevereiro perto de 25/11 °C; março 29/15 °C. Condições confortáveis; manhãs podem ser frias e as saídas devem ser cedo. | Outubro perto de 36/21 °C; novembro 29/16 °C. Novembro oferece condições mais confortáveis; outubro é a parte mais quente da alternativa. |
-| Chuva, poeira e vento | Chuva muito rara no sul; episódios de Khamsin/poeira podem ocorrer em fevereiro–março e afetar conforto/visibilidade. | Chuva também muito rara no sul; menor preocupação com Khamsin que na primavera, mas poeira e vento continuam possíveis. |
-| Luz do dia | Dias em crescimento; boa janela para visitas cedo e fim de tarde. | Dias encurtando, mas ainda há tempo adequado para visitas; organizar a margem oeste e Abu Simbel com saídas cedo. |
-| Lotação e preços | Temporada turística ativa. A estadia coincide majoritariamente com o Ramadã esperado (08/02–08/03) e o retorno em 09/03 pode coincidir com o Eid al-Fitr (09–11/03); horários e demanda de feriado exigem atenção. | A temporada turística de inverno começa a ganhar força. Novembro tende a ter maior procura e hospedagem mais cara do que outubro. |
-| Transportes e funcionamento | Voos domésticos, trens e excursões operam ao longo do ano, mas horários de 2027 ainda precisam ser confirmados. Durante o Ramadã, alguns horários comerciais e de serviços podem mudar; o Eid pode afetar a operação terrestre e a demanda. | Mesma estrutura de transportes; clima de novembro costuma favorecer passeios longos. Não há base para prometer maior frequência ou confiabilidade. |
-| Risco principal | Ramadã durante a viagem e coincidência próxima do Eid; noites frias no sul e eventual vento/poeira. | Calor ainda elevado em outubro; maior procura e custo em novembro. |
+{% capture egypt_primary_items %}
+<div class="seasonal-comparison__item seasonal-comparison__item--winner">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Cairo</h4></div>
+  <p>Fevereiro em torno de 20/10 °C; março 23/12 °C. Dias amenos e noites frescas, bons para cidade, museus e Gizé.</p>
+  <span class="seasonal-comparison__advantage">Mais confortável que outubro; fevereiro é especialmente ameno</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Luxor</h4></div>
+  <p>Fevereiro perto de 25/8 °C; março 30/12 °C. Fevereiro é mais fresco; março continua favorável, com visitas externas cedo.</p>
+  <span class="seasonal-comparison__status">Varia conforme o mês comparado</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Aswan e Abu Simbel</h4></div>
+  <p>Fevereiro perto de 25/11 °C; março 29/15 °C. Condições confortáveis; manhãs podem ser frias e as saídas devem ser cedo.</p>
+  <span class="seasonal-comparison__status">Confortável, com manhãs frias em fevereiro</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/wind.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Chuva, poeira e vento</h4></div>
+  <p>Chuva muito rara no sul; episódios de Khamsin/poeira podem ocorrer em fevereiro–março e afetar conforto e visibilidade.</p>
+  <span class="seasonal-comparison__status">Atenção a Khamsin e poeira</span>
+</div>
+<div class="seasonal-comparison__item seasonal-comparison__item--winner">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Luz do dia</h4></div>
+  <p>Dias em crescimento; boa janela para visitas cedo e no fim da tarde.</p>
+  <span class="seasonal-comparison__advantage">Dias em expansão ao longo da viagem</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/calendar-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Lotação e preços</h4></div>
+  <p>Temporada turística ativa. A estadia coincide majoritariamente com o Ramadã esperado (08/02–08/03) e o retorno em 09/03 pode coincidir com o Eid al-Fitr (09–11/03); horários e demanda de feriado exigem atenção.</p>
+  <span class="seasonal-comparison__status">Risco operacional ligado a Ramadã/Eid</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Transportes e funcionamento</h4></div>
+  <p>Voos domésticos, trens e excursões operam ao longo do ano, mas horários de 2027 ainda precisam ser confirmados. Durante o Ramadã, alguns horários comerciais e de serviços podem mudar; o Eid pode afetar a operação terrestre e a demanda.</p>
+  <span class="seasonal-comparison__status">Reconfirmar horários e operação</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Risco principal</h4></div>
+  <p>Ramadã durante a viagem e coincidência próxima do Eid; noites frias no sul e eventual vento/poeira.</p>
+  <span class="seasonal-comparison__status">Atenção a feriado e variações climáticas</span>
+</div>
+{% endcapture %}
+
+{% capture egypt_alternative_items %}
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Cairo</h4></div>
+  <p>Outubro 30/19 °C; novembro 25/15 °C. Novembro é mais ameno; outubro ainda quente.</p>
+  <span class="seasonal-comparison__status">Novembro é mais confortável que outubro</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Luxor</h4></div>
+  <p>Outubro perto de 35/18 °C; novembro 29/12 °C. Novembro favorece os templos e a margem oeste; outubro continua quente.</p>
+  <span class="seasonal-comparison__status">Novembro favorece visitas arqueológicas</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Aswan e Abu Simbel</h4></div>
+  <p>Outubro perto de 36/21 °C; novembro 29/16 °C. Novembro oferece condições mais confortáveis; outubro é a parte mais quente da alternativa.</p>
+  <span class="seasonal-comparison__status">Novembro é preferível; outubro ainda quente</span>
+</div>
+<div class="seasonal-comparison__item seasonal-comparison__item--winner">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/wind.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Chuva, poeira e vento</h4></div>
+  <p>Chuva também muito rara no sul; menor preocupação com Khamsin que na primavera, mas poeira e vento continuam possíveis.</p>
+  <span class="seasonal-comparison__advantage">Menor risco de Khamsin que em fevereiro–março</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Luz do dia</h4></div>
+  <p>Dias encurtando, mas ainda há tempo adequado para visitas; organizar a margem oeste e Abu Simbel com saídas cedo.</p>
+  <span class="seasonal-comparison__status">Dias mais curtos, ainda suficientes</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/calendar-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Lotação e preços</h4></div>
+  <p>A temporada turística de inverno começa a ganhar força. Novembro tende a ter maior procura e hospedagem mais cara do que outubro.</p>
+  <span class="seasonal-comparison__status">Maior pressão de procura em novembro</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Transportes e funcionamento</h4></div>
+  <p>Mesma estrutura de transportes; clima de novembro costuma favorecer passeios longos. Não há base para prometer maior frequência ou confiabilidade.</p>
+  <span class="seasonal-comparison__status">Operação de 2027 ainda não confirmada</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Risco principal</h4></div>
+  <p>Calor ainda elevado em outubro; maior procura e custo em novembro.</p>
+  <span class="seasonal-comparison__status">Compromisso entre calor e lotação</span>
+</div>
+{% endcapture %}
+
+{% include trip/seasonal-comparison.html
+  primary_title="Fevereiro–março/2027"
+  primary_label="Período principal"
+  primary_window="23/02–10/03/2027 · 16 dias porta a porta"
+  primary_content=egypt_primary_items
+  alternative_title="Outubro–novembro/2027"
+  alternative_label="Alternativa comparada"
+  alternative_window="01–16/11/2027 · 16 dias porta a porta"
+  alternative_content=egypt_alternative_items
+  decision="Manter fevereiro–março/2027 como período principal, conforme escolha do usuário. Novembro oferece conforto térmico superior em Luxor, Aswan e Abu Simbel; pode ser preferível se essa for a prioridade absoluta e houver flexibilidade de datas e orçamento."
+  sources_note="Normais climatológicas e referências de sazonalidade permanecem nas seções de fontes. Os dados são médias históricas, não previsões para 2027."
+%}
+
+
 
 **Tabela histórica de provisões por temporada — não recalculada para o calendário atual:**
 
