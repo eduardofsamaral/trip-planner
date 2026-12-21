@@ -6,8 +6,8 @@ permalink: /metodo/contratos-semanticos-componentes/
 
 # Contratos Semânticos dos Componentes de Domínio
 
-**Versão:** 1.2  
-**Estado:** APIs semânticas implementadas para RestaurantCard, StayCard, ExperienceCard, VisitCard e FoodCard; RegionCard e VisaCard preservam os contratos definidos neste documento.
+**Versão:** 1.3  
+**Estado:** APIs semânticas de RestaurantCard, StayCard, ExperienceCard, VisitCard e FoodCard implementadas e integradas na `main` (PRs #325, #327, #328, #330 e #331). RegionCard e VisaCard permanecem com os contratos preservados, sem migração semântica adicional nesta etapa.
 
 Este documento define as APIs semânticas dos componentes de domínio. A presença de um campo aqui não significa que o renderer já o consuma.
 
@@ -141,10 +141,18 @@ Preservar os campos semânticos existentes: modalidade, custo, validade, documen
 
 ## 10. Estado de implementação
 
-- **RestaurantCard:** implementação semântica concluída e migrada nos pilotos pela PR #325.
-- **StayCard:** implementação dos estados independentes, notas e migração das chamadas do Egito submetida na PR #327; considerar concluída somente após os testes do HEAD final e integração.
-- **ExperienceCard:** API semântica aprovada; renderer e consumidores ainda usam slots posicionais e aguardam migração.
-- **VisitCard:** API semântica aprovada; renderer e consumidores ainda usam slots posicionais/conteúdo de transporte legado e aguardam migração.
-- **FoodCard:** API semântica aprovada; renderer e consumidores ainda usam fatos e detalhes posicionais e aguardam migração.
+| Componente | Estado na `main` | Referência |
+|---|---|---|
+| RestaurantCard | API semântica implementada; chamadas dos pilotos migradas. | PR #325 |
+| StayCard | Estados independentes de evidência, cotação e adequação, notas e chamadas do piloto integrados. | PR #327 |
+| ExperienceCard | Subseções nomeadas e coleção de indicadores sem slots posicionais integradas. | PR #328 |
+| VisitCard | Campos logísticos semânticos e alternativas estruturadas de transporte integrados. | PR #330 |
+| FoodCard | Conteúdo editorial nomeado, metadados identificados e alertas alimentares preservados fora do disclosure. | PR #331 |
 
-Não declarar conformidade de renderer ou consumidores antes dos testes correspondentes. Cada migração deve permanecer isolada por componente, preservar os dados dos roteiros e seguir a ordem de campos, títulos e coleções definida neste contrato.
+A conclusão acima refere-se à integração das APIs e chamadas migradas nos escopos dessas PRs; não significa que todo o conteúdo de todos os roteiros já tenha sido migrado, nem que RegionCard e VisaCard tenham sido reestruturados. O inventário arquitetural deve continuar verificando dados não consumidos, estados vazios, acessibilidade, publicação e paridade do DOM.
+
+**RegionCard:** contrato existente preservado; detalhes sobre o formato de `details` e a relação com dados estruturados ainda precisam ser esclarecidos antes de qualquer migração.
+
+**VisaCard:** contrato existente preservado; obrigatoriedade e omissão individual dos campos ainda precisam ser formalizadas antes de qualquer migração.
+
+Não declarar conformidade além do escopo efetivamente integrado. Cada alteração futura deve preservar os dados dos roteiros e seguir a ordem, os campos e as coleções definidos neste contrato.
