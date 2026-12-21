@@ -438,7 +438,7 @@ def test_egypt_and_morocco_share_the_canonical_travel_planning_heading_tree():
         assert subtitle in content.split("## Planejamento da viagem", 1)[1].split(
             "## Orçamento", 1
         )[0]
-        assert not re.search(r"(?m)^#{2,4}\s+\\d+[.)]\s", planning), (
+        assert not re.search(r"(?m)^#{2,4}\s+\d+[.)]\s", planning), (
             f"{path}: numeração não deve integrar os títulos canônicos"
         )
         assert not re.search(r"(?m)^#### Linha do tempo diária\s+[—–-]", planning), (
