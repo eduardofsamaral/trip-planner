@@ -6,8 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.27  
-**Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
+**Versão:** 3.28  **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
 
@@ -207,31 +206,40 @@ Não impor limite artificial ao catálogo. Evitar listas extensas de restaurante
 
 ### 10.1 Ficha reutilizável de prato ou bebida
 
-Usar o include `trip/food-card.html` com `type="dish"`. O roteiro fornece os dados editoriais; a estrutura HTML e a apresentação ficam no componente reutilizável.
+Usar o include `trip/food-card.html` sem o argumento redundante `type="dish"`. O roteiro fornece os dados editoriais; a estrutura HTML, os títulos canônicos e a apresentação ficam no componente reutilizável.
 
 Ordem e conteúdo:
 - **Identificação:** nome local, tradução/transliteração quando útil e eyebrow curto com relação ao destino e momento/tipo de consumo.
 - **Prioridade editorial:** selo independente da classificação gastronômica, usando `tag_style="priority"` e uma das classes `must-see`, `recommended` ou `complementary`. A prioridade é avaliação editorial, não evidência de origem ou disponibilidade.
-- **Imagem:** uma fotografia representativa, com texto alternativo descritivo. Não usar imagem genérica como prova da receita ou da oferta comercial.
+- **Imagem e crédito:** uma fotografia representativa com texto alternativo descritivo. Manter atribuição/licença no campo `image_caption_html`, abaixo da composição principal; crédito não substitui fontes sobre receita ou oferta comercial.
 - **Descrição:** uma frase curta que comunique experiência sensorial e contexto cultural, sem repetir o conteúdo detalhado.
-- **Indicadores:** até três fatos, nesta ordem: perfil/tipo, momento de consumo e relação com cidade/região. Usar `fact1_label/value/icon`, `fact2_label/value/icon` e `fact3_label/value/icon` apenas quando houver informação sustentada.
-- **Detalhamento expansível:** usar o resumo “Ingredientes, experiência e onde encontrar”. Organizar ingredientes/preparo e variações, modo de consumo/ocasião, onde encontrar, fontes e alertas. Não esconder no detalhamento alertas de alergênicos ou restrições que precisem ser vistos antes da escolha.
+- **Metadados compactos:** usar uma coleção nomeada `metadata`; não usar `fact1`–`factN`. Cada registro tem `id` e `value`, com `icon` opcional. IDs permitidos: `profile`, `consumption_moment`, `experience_context` e `destination_context`. A ordem canônica é Perfil → Momento de consumo ou Experiência → Relação com o destino. O componente fornece os rótulos canônicos; não passar rótulos livres no registro. `experience_context` não é sinônimo de horário/refeição.
+- **Alertas:** alergênicos, restrições e riscos alimentares permanecem visíveis no fluxo principal, fora do disclosure. Não esconder alertas importantes em `sources_content` ou outro campo recolhível.
 
 A ficha deve permanecer compacta e visualmente subordinada às fichas de atrações. Não repetir no card do prato toda a ficha do restaurante.
 
 ### API semântica do FoodCard
 
-A API-alvo e a convenção de nomenclatura estão definidas em [Contratos Semânticos dos Componentes de Domínio](./Contratos_Semanticos_Componentes.md#5-foodcard--prato-ou-bebida). Não usar slots detailN, factN ou o argumento redundante type="dish". Alergênicos, restrições e riscos alimentares continuam visíveis no fluxo principal. Esta é a especificação-alvo; a implementação deve ser migrada e testada antes de ser considerada conforme.
+A API normativa está definida em [Contratos Semânticos dos Componentes de Domínio](./Contratos_Semanticos_Componentes.md#5-foodcard--prato-ou-bebida). A chamada usa os campos nomeados abaixo, sem títulos fornecidos pelo roteiro:
 
-### 10.1.1 Contrato fixo de subseções de pratos e bebidas
+- `composition_content` — **Composição**: ingredientes, preparo, variações e composição tradicional ou confirmada.
+- `experience_content` — **Consumo e experiência**: ocasião, serviço, etiqueta cultural e contexto de experiência que não seja apenas horário de refeição.
+- `consumption_content` — **Momento e forma de consumo**: quando e como consumir/pedir, acompanhamentos e ocasiões.
+- `where_to_find_content` — **Onde encontrar**: estabelecimentos, mercados, regiões e pistas de busca, com nível de evidência explícito.
+- `sources_content` — **Fontes e canais**: URLs, referências e canais que sustentam a informação. Não fundir esta subseção com “Onde encontrar”.
 
-Todos os FoodCards do tipo prato/bebida usam os mesmos títulos, nesta ordem, omitindo somente o bloco sem conteúdo útil:
+Os cinco blocos são opcionais e aparecem na ordem definida pelo componente; omitir um bloco não renomeia nem desloca semanticamente os demais. Cada campo deve conter Markdown em captura própria no corpo do roteiro, preservando parágrafos e listas reais. Não transferir dados editoriais para front matter ou `_data`.
 
-1. **Composição** — ingredientes, preparo, variações e composição tradicional ou confirmada.
-2. **Consumo e experiência** — como pedir/consumir, ocasião, acompanhamentos, serviço e etiqueta cultural pertinente.
-3. **Onde encontrar** — estabelecimentos, mercados, regiões e pistas de busca, com o nível de evidência explícito.
+### 10.1.1 Contrato fixo de metadados e subseções de pratos e bebidas
 
-Não alternar “Composição” com “O que leva”, nem “Consumo e experiência” com “Como pedir” ou outros sinônimos. Fontes/canais e alertas continuam em estruturas próprias, não como substitutos dessas subseções. A omissão de um bloco não autoriza renomear o seguinte nem alterar sua posição.
+- A coleção `metadata` fica no corpo do roteiro, em captura Liquid. Cada registro usa propriedades nomeadas separadas por `|` e os registros são separados por `||`: `id=profile|value=Prato principal|icon=/assets/icons/utensils.svg`. Os valores não podem conter os delimitadores reservados.
+- IDs aceitos, em ordem: `profile`; um entre `consumption_moment` e `experience_context`; e `destination_context`. Não criar dois registros para o mesmo ID nem inventar valores ausentes.
+- Usar `meal-time.svg` para `consumption_moment`, não `clock.svg` (reservado para funcionamento). `experience_context` pode não ter ícone; o rótulo semântico deve continuar acessível e visível.
+- O componente usa `components/chip.html` para cada registro. Não reutilizar Indicator para fatos compactos e não transformar os metadados em texto corrido ou slots posicionais.
+- “Onde encontrar” e “Fontes e canais” são blocos distintos: a primeira subseção explica a pista/local e seu nível de evidência; a segunda agrupa links e referências. Links extraídos de um texto de localização devem continuar com rótulo reconhecível e URL exata na lista de fontes.
+- A ordem de disclosure é **Composição → Consumo e experiência → Momento e forma de consumo → Onde encontrar → Fontes e canais**. Títulos, ícones, variantes e hierarquia pertencem ao componente.
+- “Onde encontrar” usa a variante de destaque já aprovada; os demais blocos usam a variante padrão. O destaque não substitui alertas nem representa prioridade editorial.
+- Manter o resumo “Ingredientes, experiência e onde encontrar”. Alertas de alergênicos, restrições e riscos ficam no fluxo principal, fora do disclosure.
 
 ### 10.2 Ficha própria de restaurante ou mercado
 
