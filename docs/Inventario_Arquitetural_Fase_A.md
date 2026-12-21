@@ -568,3 +568,86 @@ Não usar igualdade literal de texto como única prova: componentes podem conden
 - Identificar IDs fixos, âncoras, condições de renderização e dependências externas.
 - Mapear o conteúdo de cada componente até os tokens e variantes do Design System; não tratar classes CSS ou snapshots como prova suficiente do contrato visual.
 - Manter Jekyll/Liquid e os scripts atuais durante o inventário. Nenhum script, filtro, componente ou conteúdo deve ser removido nesta fase.
+
+
+## 17. Execução real do pipeline e inspeção do artefato Jekyll
+
+**Execução auditada:** GitHub Actions, commit `b0266ad161636a75d2d4e8cb1c9dc4a54d5dd35d090aaee4c7faf4d33d186f63`, branch `issue-323-contrato-editorial-universal`, em 21/12/2026.  
+**Escopo:** pipeline de publicação Jekyll, artefato `github-pages` e inspeção do HTML final de Egito e Marrocos. Nenhum arquivo do site ou roteiro foi alterado durante a auditoria.
+
+### 17.1 Resultado do pipeline real
+
+A execução `Publicar GitHub Pages` (run `50887705311`) concluiu com sucesso o job **Construir site Jekyll**. Os passos de preparação de conteúdo, build Jekyll, validação DOM do Egito e upload do artefato foram concluídos. O job **Publicar site** foi ignorado, conforme esperado para execução originada de pull request; portanto, não houve deploy em produção.
+
+O log confirma:
+- imagem `ghcr.io/actions/jekyll-build-pages:v1.0.13`;
+- GitHub Pages `github-pages v232`;
+- Jekyll `3.10.0`;
+- tema Minima `2.5.1`;
+- `prepare_public_content.py` selecionou Egito e Marrocos;
+- Egito: 6 blocos públicos; 238.416 caracteres na fonte processada e 194.516 no artefato pré-Jekyll;
+- Marrocos: 3 blocos públicos; 179.679 caracteres na fonte processada e 159.156 no artefato pré-Jekyll;
+- a validação DOM existente do Egito passou.
+
+As contagens diferem ligeiramente das métricas históricas da seção 2 porque esta auditoria usa o conteúdo efetivamente executado no commit indicado. As contagens do log são a referência desta execução.
+
+### 17.2 Artefato e inspeção do DOM final
+
+O artefato `github-pages` foi baixado e inspecionado localmente. Foram encontrados `trips/egito/index.html` e `trips/marrocos/index.html`.
+
+| Verificação | Egito | Marrocos |
+|---|---:|---:|
+| Página HTML gerada | Sim | Sim |
+| `main` | 1 | 1 |
+| `article.trip-page` | 1 | 1 |
+| `.trip-content` | 1 | 1 |
+| `.trip-timeline` | 1 | 1 |
+| `[data-tabs]` | 1 | 1 |
+| `[data-tab-panel]` | 3 | 5 |
+| `.day-trip-overview` | 1 | 1 |
+| `.trip-facts` | 1 | 1 |
+| `.financial-indicator` | 1 | 1 |
+| Marcadores PUBLIC no DOM | 0 | 0 |
+| IDs duplicados | 0 | 0 |
+
+A inspeção confirma que ambos os documentos geram página, linha do tempo, navegação por abas, visão geral de bate-voltas e indicadores no DOM final. O número de painéis é diferente e coerente com as estruturas renderizadas de cada piloto; não deve ser convertido em regra universal.
+
+### 17.3 Paridade dos títulos e conteúdo filtrado
+
+- **Egito:** o texto `Roteiro por cidade-base` não aparece no HTML final. A ausência é compatível com a evidência já registrada na seção 3.2: o heading está fora dos blocos PUBLIC e é descartado pelo filtro. O DOM, contudo, contém os capítulos Cairo/Gizé, Aswan, Luxor e Cairo — conexão final, além da visão geral de bate-voltas.
+- **Marrocos:** `Cidades-base e circuito` aparece no HTML final, com capítulos de Marrakech, Atlas–Saara, Fez, Meknes/Volubilis, Rabat e Casablanca.
+- Ambos os documentos apresentam `Planejamento da viagem`, `Orçamento` e `Preparação e informações práticas` no DOM.
+- Não há delimitadores PUBLIC residuais no HTML final.
+- Os IDs do HTML final inspecionado não apresentaram duplicidade.
+
+A inspeção confirma a divergência observada, mas não autoriza concluir que todo conteúdo necessário esteja preservado. A verificação semântica completa exige a matriz unidade a unidade (fonte integral → seleção PUBLIC → transformação → consumidor → DOM), incluindo texto, dados, evidências, créditos, estados, links, disclosures e elementos de mídia.
+
+### 17.4 Limites da validação automatizada existente
+
+O passo `Validar DOM e capítulos do Egito` passou, mas o código de `scripts/validate_trip_dom.py` procura explicitamente a página com `cairo-gize-title` e valida IDs, capítulos, ordem de headings, VisitCards, transporte, abas, cards e contatos do Egito. Portanto:
+- o sucesso demonstra conformidade com as expectativas codificadas para o piloto Egito;
+- não demonstra validação equivalente do DOM de Marrocos;
+- não demonstra cobertura universal dos 16 roteiros;
+- não substitui a matriz de paridade de fonte para DOM.
+
+A execução visual Playwright associada ao mesmo commit (run `50887705326`) também terminou com sucesso e publicou o artefato `playwright-visual-324`. Esse resultado é evidência de aprovação dos testes visuais automatizados configurados, não de revisão editorial ou semântica integral.
+
+### 17.5 Outros resultados de CI no mesmo commit
+
+- `Testes dos roteiros e do painel` (run `50887705325`): sucesso. Os passos de testes automatizados, fiscalização de Design Tokens nas alterações, inventário legado de declarações visuais e validação dos 16 roteiros concluíram.
+- `Skills governance` (run `50887705329`): falha. O gate exige seções e evidências específicas no corpo da PR (skills consultadas com versão e SHA da main, matriz de autoridade, critérios observáveis, testes e comandos). O corpo atual não satisfaz esse formato. A falha é de evidência documental do gate; não indica falha do build Jekyll ou dos testes dos roteiros.
+
+### 17.6 Conclusão e continuidade
+
+**Confirmado:** o pipeline real executa a filtragem dos dois pilotos, constrói o site, valida o DOM do Egito e produz artefato Pages; os dois HTMLs estão presentes e apresentam as estruturas principais observadas acima.
+
+**Ainda não demonstrado:** paridade semântica integral de cada unidade da fonte com o DOM, validação DOM equivalente de Marrocos, destino/publicação efetiva dos outros 14 roteiros e cobertura universal dos componentes e estados editoriais.
+
+**Próximas atividades, sem alteração de roteiros ou migração tecnológica:**
+1. Construir a matriz de paridade detalhada para Egito e Marrocos usando o artefato e as fontes do mesmo commit.
+2. Conferir headings e âncoras após as transformações, além de links internos, imagens, créditos, licenças, disclosures e conteúdo em abas.
+3. Verificar os 14 roteiros restantes no artefato Pages e documentar se são páginas geradas, excluídas ou acessíveis por navegação.
+4. Separar os critérios universais dos testes específicos do Egito e desenhar fixtures independentes dos dois pilotos.
+5. Tratar a falha do gate de Skills como pendência de evidência da PR, sem alterar contratos ou roteiros para satisfazer artificialmente o teste.
+
+Esta etapa não aprova schema, diretórios, formato de dados nem início da migração Astro. Jekyll/Liquid permanece o pipeline vigente até decisão posterior.
