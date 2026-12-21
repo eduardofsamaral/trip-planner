@@ -55,8 +55,8 @@ def test_restaurant_cards_use_semantic_fields_and_fixed_order():
                        "detail5_title", "detail6_title", "detail1_content", "detail2_content",
                        "detail3_content", "detail4_content", "detail5_content", "detail6_content",
                        "where_title", "where_content", "contact_title"):
-            assert not re.search(rf"\\b{legacy}\\s*=", card), legacy
-        assert any(re.search(rf"\\b{field}\\s*=", card) for field in semantic_fields)
+            assert not re.search(rf"\b{legacy}\s*=", card), legacy
+        assert any(re.search(rf"\b{field}\s*=", card) for field in semantic_fields)
     for field, title in (
         ("menu_content", "Oferta e menu"),
         ("pricing_content", "Preços"),
@@ -134,7 +134,7 @@ def test_egypt_restaurants_keep_semantic_operational_fields_separate():
         for legacy in ("detail1_title", "detail2_title", "detail3_title", "detail4_title",
                        "detail1_content", "detail2_content", "detail3_content", "detail4_content",
                        "where_title", "where_content"):
-            assert not re.search(rf"\\b{legacy}\\s*=", block), legacy
+            assert not re.search(rf"\b{legacy}\s*=", block), legacy
     renderer = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
     assert renderer.index('title="Preços"') < renderer.index('title="Funcionamento"')
     assert renderer.index('title="Funcionamento"') < renderer.index('title="Pagamento"')
