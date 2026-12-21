@@ -53,6 +53,12 @@ def test_visit_card_renderer_uses_named_semantic_sections_and_transport_collecti
     assert 'detail1_' not in template and 'stat1_' not in template
 
 
+def test_dom_validator_checks_transport_heading_level_by_component_context():
+    validator = (ROOT / "scripts" / "validate_trip_dom.py").read_text(encoding="utf-8")
+    assert 'inside_visit_card = any(has_class(parent, "visit-card") for parent in ancestors(card))' in validator
+    assert 'expected_level = "h4" if inside_visit_card else "h5"' in validator
+
+
 def test_all_visit_cards_use_semantic_arguments_and_preserve_structured_transport_options():
     expected = {"egito.md": 4, "marrocos.md": 1}
     total_options = 0
