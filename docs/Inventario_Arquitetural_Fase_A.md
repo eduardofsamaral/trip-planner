@@ -1059,6 +1059,20 @@ Esta revalidação confirma consumo no código dos renderers, mas não prova soz
 **Referência:** branch desta PR, com fontes e renderers já integrados na main pelas PRs #325, #327, #328, #330 e #331.  
 **Método:** extração dos blocos Liquid `include` e das capturas `capture/endcapture`, seguida de confronto dos nomes de argumentos e identificadores com os renderers. A leitura é estática: não prova presença no DOM nem equivalência semântica integral do conteúdo.
 
+**Rastreabilidade da extração:** snapshot da branch no commit `fd28152dba56ce63c31a3dfd8220e04ddcb00b97b8febde46a8dda2d026b60b4`. SHA dos arquivos-fonte e renderers lidos:
+
+| Arquivo | Blob SHA |
+|---|---|
+| `trips/egito.md` | `366138038c02892af40e6f96544f2add46b89ad583d241f0d3b503bf07208b58` |
+| `trips/marrocos.md` | `38676b9e8fb8dc127eea6305519b9a1e6fabf6bca2a5e61a1c9531194508d37e` |
+| `_includes/trip/experience-card.html` | `bb362bafa964f403bd8a51356c215bfb54ffac22bca7204d847d19d4844f9a18` |
+| `_includes/trip/visit-card.html` | `6d7bce4c2efc9cf35cb9d74f945978ecc3f6ece1e857df09014c548d441d06db` |
+| `_includes/trip/food-card.html` | `04064efb8ed76ccfa1281c650e3b9beadfb73e799cbca7a89f9c6ae8612a66b1` |
+| `_includes/trip/restaurant-card.html` | `d142e3461f2c96b27136208dbf3a47107bc53c77f5be833496ad641772865408` |
+| `_includes/trip/stay-card.html` | `800abd596a6919ab729f4f21071775ebd0cd632713c01cc6451f51345b5433c1` |
+| `_includes/trip/region-card.html` | `052177673ebc843b148c327b5e728d214518f56963cbd5db0d7e66eea11de0d8` |
+| `_includes/trip/visa-card.html` | `0f790d44aa4ff94c6a01a89ec6ab597984b1a6a0f21dd9899dd9db4f81d9a3b5` |
+
 ### 22.1 Cobertura das chamadas nos dois pilotos
 
 | Componente | Egito | Marrocos | Total |
