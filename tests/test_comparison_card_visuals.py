@@ -398,7 +398,7 @@ class SharedVisualContractTests(unittest.TestCase):
         food = (ROOT / "_includes" / "trip" / "food-card.html").read_text(encoding="utf-8")
         restaurant = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
         self.assertIn('title=include.where_title', food)
-        self.assertIn('title=restaurant_contact_title', restaurant)
+        self.assertIn('title="Endereço e contato"', restaurant)
         self.assertIn('title="Fontes e canais"', restaurant)
         self.assertNotIn('icon="/assets/icons/leaf.svg"', food)
         self.assertNotIn('icon="/assets/icons/cooking-pot.svg"', food)
