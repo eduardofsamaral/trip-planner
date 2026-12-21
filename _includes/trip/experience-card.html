@@ -5,15 +5,13 @@
   {%- when 4 or "4" -%}{%- assign detail_title_tag = "h5" -%}
   {%- when 5 or "5" -%}{%- assign detail_title_tag = "h6" -%}
 {%- endcase -%}
-{%- assign has_stats = false -%}
-{%- for slot in (1..5) -%}
-  {%- assign value_key = "stat" | append: slot | append: "_value" -%}
-  {%- if include[value_key] -%}{%- assign has_stats = true -%}{%- endif -%}
-{%- endfor -%}
+{%- assign experience_detail_order = "observation|experience|access_cost|opening_hours|comfort_safety|itinerary_fit" | split: "|" -%}
+{%- assign experience_indicator_order = "duration|opening_hours|best_time|admission|access|physical_effort" | split: "|" -%}
+{%- assign experience_indicator_records = include.indicators | default: "" | split: "||" -%}
 {%- assign has_details = false -%}
-{%- for slot in (1..8) -%}
-  {%- assign title_key = "detail" | append: slot | append: "_title" -%}
-  {%- if include[title_key] -%}{%- assign has_details = true -%}{%- endif -%}
+{%- for detail_id in experience_detail_order -%}
+  {%- assign content_key = detail_id | append: "_content" -%}
+  {%- if include[content_key] -%}{%- assign has_details = true -%}{%- endif -%}
 {%- endfor -%}
 <article class="experience-card experience-card--feature">
   <header class="experience-card__header">
@@ -26,7 +24,6 @@
       {%- endcase -%}
     </span>
   </header>
-
   {% if include.gallery %}
     <div class="experience-card__gallery">{{ include.gallery }}</div>
   {% elsif include.image %}
@@ -35,53 +32,74 @@
       {% if include.image_caption %}<figcaption>{{ include.image_caption }}</figcaption>{% endif %}
     </figure>
   {% endif %}
-
   {% if include.intro or include.essential %}
     <div class="experience-card__intro">
       {% if include.intro %}{{ include.intro | markdownify }}{% endif %}
       {% if include.essential %}<p class="experience-card__lead"><strong>O essencial:</strong> {{ include.essential | markdownify | remove: '<p>' | remove: '</p>' }}</p>{% endif %}
     </div>
   {% endif %}
-
   {% if include.action_url %}
     <p class="experience-card__official-action"><a href="{{ include.action_url | escape }}" target="_blank" rel="noopener noreferrer">{{ include.action_label | default: "Consultar canal oficial" | escape }}</a></p>
   {% endif %}
-
-  {% if has_stats %}
-    {% assign stat_order = "Duração estimada|Funcionamento|Quando visitar|Ingresso|Ingresso/custo|Esforço físico" | split: "|" %}
+  {% if include.indicators != blank %}
     <div class="experience-card__stats" aria-label="Resumo da visita">
-      {% for wanted_label in stat_order %}
-        {% for slot in (1..5) %}
-          {% assign label_key = "stat" | append: slot | append: "_label" %}
-          {% assign icon_key = "stat" | append: slot | append: "_icon" %}
-          {% assign value_key = "stat" | append: slot | append: "_value" %}
-          {% assign note_key = "stat" | append: slot | append: "_note" %}
-          {% if include[label_key] == wanted_label and include[value_key] %}
-            {% assign current_indicator_label = include[label_key] %}
-            {% assign current_indicator_value = include[value_key] %}
-            {% assign current_indicator_icon = include[icon_key] %}
-            {% assign current_indicator_note = include[note_key] %}
-            {% include components/indicator.html label=current_indicator_label value=current_indicator_value icon=current_indicator_icon note=current_indicator_note %}
+      {% for wanted_indicator_id in experience_indicator_order %}
+        {% for indicator_record in experience_indicator_records %}
+          {% assign indicator_fields = indicator_record | strip | split: "|" %}
+          {% assign current_indicator_id = "" %}
+          {% assign current_indicator_value = "" %}
+          {% assign current_indicator_note = "" %}
+          {% assign current_indicator_icon = "" %}
+          {% assign current_indicator_state = "" %}
+          {% for indicator_field in indicator_fields %}
+            {% assign indicator_field_name = indicator_field | split: "=" | first | strip %}
+            {% assign indicator_field_value = indicator_field | remove_first: indicator_field_name | remove_first: "=" | strip %}
+            {% case indicator_field_name %}
+              {% when "id" %}{% assign current_indicator_id = indicator_field_value %}
+              {% when "value" %}{% assign current_indicator_value = indicator_field_value %}
+              {% when "note" %}{% assign current_indicator_note = indicator_field_value %}
+              {% when "icon" %}{% assign current_indicator_icon = indicator_field_value %}
+              {% when "state" %}{% assign current_indicator_state = indicator_field_value %}
+            {% endcase %}
+          {% endfor %}
+          {% if current_indicator_id == wanted_indicator_id and current_indicator_value != blank %}
+            {% assign indicator_label = "" %}
+            {% assign indicator_default_icon = "" %}
+            {% case wanted_indicator_id %}
+              {% when "duration" %}{% assign indicator_label = "Duração estimada" %}{% assign indicator_default_icon = "/assets/icons/timer.svg" %}
+              {% when "opening_hours" %}{% assign indicator_label = "Funcionamento" %}{% assign indicator_default_icon = "/assets/icons/clock.svg" %}
+              {% when "best_time" %}{% assign indicator_label = "Quando visitar" %}{% assign indicator_default_icon = "/assets/icons/sunrise.svg" %}
+              {% when "admission" %}{% assign indicator_label = "Ingresso/custo" %}{% assign indicator_default_icon = "/assets/icons/ticket.svg" %}
+              {% when "access" %}{% assign indicator_label = "Acesso" %}{% assign indicator_default_icon = "/assets/icons/map-pin.svg" %}
+              {% when "physical_effort" %}{% assign indicator_label = "Esforço físico" %}{% assign indicator_default_icon = "/assets/icons/footsteps.svg" %}
+            {% endcase %}
+            {% assign current_indicator_icon = current_indicator_icon | default: indicator_default_icon %}
+            {% include components/indicator.html label=indicator_label value=current_indicator_value icon=current_indicator_icon note=current_indicator_note state=current_indicator_state %}
           {% endif %}
         {% endfor %}
       {% endfor %}
     </div>
   {% endif %}
-
   {% if has_details %}
     <details class="experience-card__disclosure">
       <summary class="experience-card__disclosure-summary">Detalhes da visita e contexto</summary>
       <div class="experience-card__details">
-        {% for slot in (1..8) %}
-          {% assign title_key = "detail" | append: slot | append: "_title" %}
-          {% assign content_key = "detail" | append: slot | append: "_content" %}
-
-          {% if include[title_key] and include[content_key] %}
-            {% assign experience_detail_title = include[title_key] %}
-            {% assign experience_detail_title_normalized = experience_detail_title | downcase %}
+        {% for detail_id in experience_detail_order %}
+          {% assign content_key = detail_id | append: "_content" %}
+          {% assign detail_content = include[content_key] %}
+          {% if detail_content %}
+            {% assign experience_detail_title = "" %}
+            {% case detail_id %}
+              {% when "observation" %}{% assign experience_detail_title = "O que observar" %}
+              {% when "experience" %}{% assign experience_detail_title = "Percurso e experiências" %}
+              {% when "access_cost" %}{% assign experience_detail_title = "Acesso, ingressos e custo" %}
+              {% when "opening_hours" %}{% assign experience_detail_title = "Horário de funcionamento" %}
+              {% when "comfort_safety" %}{% assign experience_detail_title = "Conforto e cuidados" %}
+              {% when "itinerary_fit" %}{% assign experience_detail_title = "Como encaixar no roteiro" %}
+            {% endcase %}
             {% assign experience_detail_variant = "default" %}
-            {% if experience_detail_title_normalized contains "encaixar no roteiro" or experience_detail_title_normalized contains "integração ao roteiro" or experience_detail_title_normalized contains "integrar ao roteiro" %}{% assign experience_detail_variant = "highlight" %}{% endif %}
-            {% capture experience_section_content %}{{ include[content_key] | markdownify }}{% endcapture %}
+            {% if detail_id == "itinerary_fit" %}{% assign experience_detail_variant = "highlight" %}{% endif %}
+            {% capture experience_section_content %}{{ detail_content | markdownify }}{% endcapture %}
             {% capture experience_detail_icon %}{% include trip/section-icon.html domain="experience" title=experience_detail_title %}{% endcapture %}
             {% include trip/info-section.html modifier="experience-card__detail" title=experience_detail_title title_tag=detail_title_tag icon_src=experience_detail_icon variant=experience_detail_variant content_html=experience_section_content %}
           {% endif %}
