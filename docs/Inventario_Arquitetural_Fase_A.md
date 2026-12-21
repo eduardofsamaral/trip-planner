@@ -824,7 +824,7 @@ Localização por arquivo: Egito — `trips/egito.md`, chamadas entre as linhas 
 
 #### FoodCard — 8 chamadas
 
-**Argumentos encontrados:** `type`, `heading_level`, `title`, `eyebrow`, `tag`, `tag_style`, `priority`, `image`, `image_alt`, `image_caption_html`, `href`, `target`, `rel`, `lead`, `fact1…fact3` (icon, label e value), `detail1…detail2` (title/content), `where_title/where_content`, `links_html`, `caution_label` e `caution`.
+**Argumentos encontrados nas chamadas:** `type`, `heading_level`, `title`, `eyebrow`, `tag`, `tag_style`, `priority`, `image`, `image_alt`, `image_caption_html`, `lead`, `fact1…fact3` (icon, label e value), `detail1…detail2` (title/content), `where_title/where_content`, `caution_label` e `caution`. A varredura inicial confundiu atributos HTML em strings de crédito/conteúdo com argumentos; `href`, `target`, `rel` e `links_html` não são argumentos das chamadas atuais.
 
 **Consumo observado:**
 - o template apresenta título, eyebrow, tag, lead, imagem/fallback e crédito;
@@ -834,11 +834,11 @@ Localização por arquivo: Egito — `trips/egito.md`, chamadas entre as linhas 
 - `caution` gera alerta warning, se houver conteúdo;
 - `heading_level` define o heading; apenas os níveis 4 e 5 ajustam o elemento dos títulos internos.
 
-**Argumentos fornecidos mas sem consumidor no template atual:** `type`, `href`, `target` e `rel`. A presença desses argumentos nas chamadas não produz, por si, link nem tipo visual. Não remover ainda: verificar se são legado, intenção não implementada ou informação que deveria ser encaminhada a outro campo. `image_caption_html` é consumido; não confundir com `image_caption` da família ExperienceCard.
+**Argumento efetivamente fornecido sem consumidor:** `type` (valor `dish` nas oito chamadas). O template ignora esse valor e fixa a classe `food-card food-card--dish`; portanto, o DOM atual continua correto para os oito usos, mas o argumento é redundante e não parametriza o componente. `image_caption_html` é consumido.
 
 #### RestaurantCard — 4 chamadas
 
-**Argumentos encontrados:** `heading_level`, `title`, `eyebrow`, `tag`, `tag_style`, `image`, `image_alt`, `image_caption_html`, `lead`, `fact1…fact2` (as chamadas atuais usam dois pares; o template admite quatro), `official_url`, `menu_url`, `href`, `target`, `rel`, `detail1…detail6` (title/content), `where_title/where_content`, `contact_title/contact_content`, `sources_content`, `links_html`, `caution_label` e `caution`.
+**Argumentos encontrados nas chamadas:** `heading_level`, `title`, `eyebrow`, `tag`, `tag_style`, `image`, `image_alt`, `image_caption_html`, `lead`, `fact1…fact2`, `official_url`, `menu_url`, `detail1…detail6`, `where_title/where_content`, `contact_title/contact_content`, `sources_content`, `caution_label` e `caution`. `href/target/rel` e `links_html` não são argumentos das chamadas atuais; foram falsos positivos da extração lexical.
 
 **Consumo observado:**
 - título, eyebrow, imagem/fallback, crédito, tag e lead;
@@ -849,15 +849,14 @@ Localização por arquivo: Egito — `trips/egito.md`, chamadas entre as linhas 
 
 **Achados concretos:**
 1. A chamada de Marrocos em `trips/marrocos.md:868` fornece `detail5_title/content` e `detail6_title/content`. O template não renderiza esses slots e eles também não participam da condição que abre o disclosure. São argumentos sem consumidor: há risco de perda efetiva de conteúdo no DOM.
-2. `href`, `target` e `rel` aparecem em chamadas, mas não são lidos pelo template. O link externo de restaurante deve ser fornecido por `official_url`, `menu_url` ou `booking_url`; não presumir que `href` seja alias.
-3. `links_html` aparece na condição de abertura do disclosure, mas não existe bloco que o renderize no template atual. Quando fornecido, pode abrir um disclosure sem apresentar o conteúdo correspondente.
-4. O template admite `booking_url`, mas não houve ocorrência desse argumento nas quatro chamadas analisadas.
+2. `official_url` e `menu_url` da chamada de Restaurant Argana são consumidos e aparecem como links no DOM. `booking_url` é aceito pelo template, mas não foi fornecido nas quatro chamadas.
+3. `links_html` é uma capacidade condicional do template, mas não é fornecido por nenhuma das quatro chamadas atuais; não há perda de conteúdo de `links_html` demonstrada nesta amostra.
 
 **Correção não executada:** preservar e decidir o destino dos slots 5 e 6; não truncar nem reescrever os conteúdos para caber no template sem aprovação.
 
 #### StayCard — 10 chamadas
 
-**Argumentos encontrados:** `name`, `priority`, `image`, `image_alt`, `image_credit_html`, `href`, `target`, `rel`, `price_indicator`, `location_indicator`, `room_indicator`, `status`, `area`, `fit`, `price`, `privacy`, `conditions`, `url`, `official_url`, `source_label`, `caution_level`, `rating`, `review_count`, `rating_source` e `rating_date`.
+**Argumentos encontrados nas chamadas:** `name`, `priority`, `image`, `image_alt`, `image_credit_html`, `price_indicator`, `location_indicator`, `room_indicator`, `status`, `area`, `fit`, `price`, `privacy`, `conditions`, `url`, `official_url`, `source_label`, `caution_level`, `rating`, `review_count`, `rating_source` e `rating_date`. `href/target/rel` não são argumentos dessas chamadas; foram falsos positivos por atributos HTML dentro de strings.
 
 **Consumo observado:**
 - prioridade é convertida em rótulo (prioridade de pesquisa, alternativa, referência de mercado, não elegível ou candidato em avaliação);
@@ -868,7 +867,7 @@ Localização por arquivo: Egito — `trips/egito.md`, chamadas entre as linhas 
 
 **Achados concretos:**
 1. `status` é fornecido nas dez chamadas, mas não é lido nem renderizado pelo template. A situação que as chamadas descrevem pode estar repetida parcialmente em outros campos, mas o argumento `status` em si não chega ao DOM. Não presumir equivalência com `priority` ou `conditions`.
-2. `href`, `target` e `rel` são argumentos sem consumidor. O template usa `url` com `source_label`, além de `official_url` e `booking_url`.
+2. Não há `href/target/rel` nas chamadas StayCard atuais. Os links do DOM são construídos com `url` + `source_label`, `official_url` e, se fornecido, `booking_url`.
 3. `booking_url` e `details` são aceitos pelo template, mas não foram fornecidos nas dez chamadas.
 4. O campo `status` deve ser avaliado antes de qualquer mudança: ele pode conter estado de cotação/validação distinto da prioridade editorial.
 
@@ -889,10 +888,10 @@ Os templates de componentes também chamam `trip/info-section.html` e `trip/sect
 |---|---|---|---|
 | C-01 | Marrocos, ExperienceCard linha 1417, `stat1_label="Acesso"` | Rótulo fora da lista fechada | Indicador omitido do DOM. |
 | C-02 | Marrocos, RestaurantCard linha 868, `detail5/6_title/content` | Slots não consumidos | Conteúdo fornecido não é renderizado. |
-| C-03 | FoodCard, `type/href/target/rel` | Sem leitura no template | Argumentos sem efeito visual/semântico atual. |
-| C-04 | RestaurantCard, `href/target/rel` | Sem leitura no template | Argumentos sem efeito; `links_html` também não é renderizado. |
+| C-03 | FoodCard, `type="dish"` | Argumento ignorado; classe `food-card--dish` é fixa | Redundância de API, sem diferença visual atual. |
+| C-04 | RestaurantCard, `href/target/rel/links_html` | Falso positivo da extração; não são argumentos nas chamadas atuais | Nenhuma perda de DOM demonstrada nesta amostra. |
 | C-05 | StayCard, `status` | Fornecido nas dez chamadas, não consumido | Estado de cotação/validação pode não aparecer no DOM. |
-| C-06 | StayCard, `href/target/rel` | Sem leitura no template | Argumentos sem efeito atual. |
+| C-06 | StayCard, `href/target/rel` | Falso positivo da extração; não são argumentos nas chamadas atuais | Links baseados em `url` e `official_url` aparecem corretamente. |
 | C-07 | ExperienceCard, estatísticas | Vocabulário de seis rótulos fixos | Evolução editorial pode introduzir omissões silenciosas. |
 | C-08 | Slots de detalhes | Condição depende de pares title/content | Campo isolado não é exibido; nenhum par incompleto foi encontrado nas chamadas analisadas. |
 
@@ -906,3 +905,97 @@ Os templates de componentes também chamam `trip/info-section.html` e `trip/sect
 - Os resultados não autorizam apagar argumentos, fundir componentes ou alterar a arquitetura aprovada.
 
 **Preservação:** nenhum roteiro, agrupamento, duração, custo, status de viagem, reserva ou conteúdo-fonte foi modificado nesta rodada.
+
+---
+
+## 20. Rastreamento dos seis achados até a fonte e o DOM
+
+### 20.1 Proveniência do DOM
+
+O HTML inspecionado veio do artefato do workflow Publicar GitHub Pages, run 50887705311, commit b0266ad161636a75d2d4e8cb1c9dc4a54d5dd35d090aaee4c7faf4d33d186f63. O commit atual desta rodada, 7e1643ac03ab6a95e529b5f34b7198655af5334b0b0182532cab74268906bcfe, alterou somente documentação em relação àquele artefato; fontes de viagem e templates permaneceram idênticos. Portanto, o artefato anterior é comparável às chamadas e templates atuais.
+
+O build da PR no commit atual concluiu Jekyll, mas a validação falhou antes do upload do artefato Pages: validate_trip_dom.py encontrou duas páginas HTML do Egito quando esperava uma. O workflow Playwright estava em execução durante a inspeção. Assim, o DOM abaixo é evidência direta do artefato anterior, com fontes e templates idênticos, e não de um novo artefato publicado pelo build mais recente.
+
+### 20.2 C-01 — indicador “Acesso” em Curtumes Chouara
+
+**Fonte:** trips/marrocos.md:1417, ExperienceCard “Curtumes Chouara — Fez”. A chamada fornece stat1_label “Acesso”, stat1_value “Sem tarifa oficial padronizada” e stat1_note “Confirmar eventual valor do terraço antes de subir”; também fornece funcionamento e duração nos slots seguintes.
+
+**Consumidor:** _includes/trip/experience-card.html_ só emite indicadores para seis rótulos literais: Duração estimada, Funcionamento, Quando visitar, Ingresso, Ingresso/custo e Esforço físico. “Acesso” não corresponde a nenhum deles.
+
+**DOM observado:** o card contém somente dois .atlas-indicator: “Duração estimada 30–45 min” e “Funcionamento Confirmar localmente…”. Não há indicador “Acesso”. O disclosure contém a seção “Acesso, ingressos e custo” com o texto sobre ausência de tarifa oficial padronizada e eventual contribuição nos terraços.
+
+**Diagnóstico:** omissão confirmada no resumo de indicadores, não perda total. A explicação longa permanece no DOM; o valor curto e a nota do slot 1 não aparecem como indicador. Não mapear automaticamente para “Ingresso”: o conteúdo diz expressamente que não há tarifa oficial padronizada.
+
+### 20.3 C-02 — detalhes 5 e 6 de Restaurant Argana
+
+**Fonte:** trips/marrocos.md:868, RestaurantCard “Restaurant Argana”. detail5 contém o título “Pagamento” e informa que os meios de pagamento não foram identificados e devem ser confirmados. detail6 contém “Fontes e canais”, registrando menu/site oficial e data da consulta.
+
+**Consumidor:** _includes/trip/restaurant-card.html_ renderiza os pares detail1, detail2 e detail3; contato/localização; detail4; e sources_content. Não percorre detail5 nem detail6.
+
+**DOM observado:** o disclosure “Menu e informações práticas” contém exatamente quatro seções: “Oferta e menu”, “Preços”, “Funcionamento” e “Endereço e contato”. “Pagamento” e “Fontes e canais” não aparecem. Os links “Site oficial” e “Menu oficial” aparecem no cabeçalho porque official_url e menu_url são consumidos; isso não substitui o conteúdo de pagamento nem o registro textual de fontes.
+
+**Diagnóstico:** perda confirmada na apresentação. O estado de pagamento não identificado e a seção de fontes com data/URLs não chegam ao DOM. O disclosure abre normalmente por causa dos detalhes 1–4.
+
+### 20.4 C-03 — argumento type de FoodCard
+
+**Fonte:** oito chamadas em Egito e Marrocos fornecem type="dish".
+
+**Consumidor:** _includes/trip/food-card.html_ não lê include.type; o elemento raiz fixa a classe food-card food-card--dish.
+
+**DOM observado:** os oito elementos têm as classes .food-card e .food-card--dish. A saída atual corresponde ao único valor fornecido, embora o argumento não controle o resultado.
+
+**Diagnóstico:** argumento inerte/redundante, não omissão de conteúdo ou defeito visual atual. Se outros tipos forem introduzidos, o parâmetro não terá efeito. A decisão contratual futura é manter o componente exclusivo para pratos e retirar o argumento redundante, ou implementar variantes reais caso o catálogo precise delas. Nenhuma alteração executada.
+
+### 20.5 C-04 — supostos href/target/rel/links_html em RestaurantCard
+
+**Rechecagem da fonte:** a extração inicial confundiu atributos HTML dentro de strings com argumentos do include. As quatro chamadas RestaurantCard não fornecem href, target, rel nem links_html. Restaurant Argana fornece official_url e menu_url.
+
+**Consumidor e DOM:** o template lê official_url, menu_url e booking_url. No DOM de Argana, os links “Site oficial” e “Menu oficial” estão presentes. links_html existe como capacidade condicional do template, mas nenhuma chamada atual a exercita.
+
+**Diagnóstico:** falso positivo da auditoria inicial; não há falha de link demonstrada nesta amostra. links_html é uma capacidade não exercitada, não conteúdo atualmente perdido.
+
+### 20.6 C-05 — campo status em StayCard
+
+**Fonte:** trips/egito.md, dez chamadas entre as linhas 1017 e 2001. Todas fornecem status com mensagens específicas sobre cotação, categoria, elegibilidade ou validação. Exemplos:
+- Steigenberger Hotel El Tahrir Cairo: “Cotações observadas — unidades por validar”;
+- Tahrir Plaza Suites: “Categoria dupla documentada — sem cotação para as datas”;
+- Aswan Plaza Corniche Hotel: “Preço parcial — sem total para quatro noites”;
+- Hapi Hotel: “Cotação observada — opção econômica, não elegível ainda”.
+
+**Consumidor:** _includes/trip/stay-card.html_ não lê stay.status. O cabeçalho apresenta prioridade derivada de priority; os chips usam preço/localização/acomodação; o disclosure apresenta price e privacy; o alerta usa conditions. Nenhum desses campos é substituto automático do status.
+
+**DOM observado:** nos dez cards de hospedagem do Egito, nenhum texto de status fornecido aparece dentro do respectivo .stay-card. A prioridade é apresentada, mas descreve prioridade editorial, não estado da evidência. Preço e condições aparecem em suas próprias áreas sem reproduzir necessariamente a síntese do status.
+
+**Diagnóstico:** omissão confirmada de um campo de estado. É semântica distinta da prioridade e dos alertas. A apresentação deve preservar o estado sem transformar candidato em seleção ou cotação observada em reserva.
+
+### 20.7 C-06 — supostos href/target/rel em StayCard
+
+**Rechecagem da fonte:** as dez chamadas StayCard não fornecem href, target ou rel. A detecção anterior contou atributos de links embutidos em image_credit_html e em conteúdo HTML como se fossem argumentos.
+
+**Consumidor e DOM:** os links efetivos do StayCard são construídos com url + source_label, official_url e, se houver, booking_url. No DOM, links de canal consultado e site oficial aparecem quando esses campos são fornecidos.
+
+**Diagnóstico:** falso positivo da varredura lexical inicial; não há argumento href/target/rel perdido nem ausência de link demonstrada por esse motivo.
+
+### 20.8 Quadro final
+
+| Código | Conteúdo de origem | Evidência no DOM | Diagnóstico |
+|---|---|---|---|
+| C-01 | Acesso de Chouara no slot de indicador e em detalhe | Indicador ausente; detalhe presente | Omissão do resumo, não perda total |
+| C-02 | Pagamento e fontes de Argana nos slots 5 e 6 | Ambos ausentes; disclosure contém só quatro seções | Perda confirmada na apresentação |
+| C-03 | type="dish" em FoodCard | Classe dish fixa em todos os cards | Argumento inerte, sem falha atual |
+| C-04 | Supostos argumentos de link em RestaurantCard | Links oficiais aparecem corretamente | Falso positivo da extração |
+| C-05 | status nas dez StayCards | Nenhum status aparece no card | Omissão confirmada de estado |
+| C-06 | Supostos argumentos de link em StayCard | Links baseados em url/official_url aparecem | Falso positivo da extração |
+
+### 20.9 Correção metodológica e próximos passos
+
+A primeira varredura identificou nomes de argumentos com uma expressão regular que também capturava atributos HTML dentro de valores textuais. A rechecagem das chamadas e o confronto com o DOM revelaram falsos positivos em href/target/rel e links_html. A seção 19 foi corrigida nesta atualização.
+
+Para evitar repetição:
+- extrair argumentos apenas de posições sintáticas válidas no bloco Liquid, respeitando aspas e blocos de captura;
+- validar cada argumento candidato com a leitura do template;
+- confirmar a saída no DOM por instância identificada pelo título;
+- distinguir argumento não consumido de conteúdo efetivamente omitido;
+- preservar evidência da fonte, transformação e DOM para cada afirmação.
+
+**Resultado:** três achados permanecem como problemas efetivos de apresentação (C-01 parcial, C-02 e C-05); um é dívida de contrato sem defeito atual (C-03); dois foram reclassificados como falsos positivos (C-04 e C-06). Nenhum template, CSS, script, workflow ou roteiro foi alterado. Nenhuma decisão de viagem foi modificada.
