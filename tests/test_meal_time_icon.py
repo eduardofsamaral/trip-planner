@@ -32,8 +32,10 @@ class MealTimeIconContractTests(unittest.TestCase):
 
     def test_egypt_food_cards_use_meal_time_icon(self):
         trip = TRIP.read_text(encoding="utf-8")
-        self.assertIn('fact2_icon="/assets/icons/meal-time.svg"', trip)
+        self.assertIn("id=consumption_moment|value=", trip)
+        self.assertIn("icon=/assets/icons/meal-time.svg", trip)
         self.assertNotIn('fact2_icon="/assets/icons/clock.svg"', trip)
+        self.assertNotIn("fact2_icon=", trip)
 
 
 if __name__ == "__main__":
