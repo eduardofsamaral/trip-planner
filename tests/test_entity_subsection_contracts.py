@@ -39,17 +39,26 @@ def test_restaurant_cards_keep_practical_sections_separate_and_ordered():
         for block in include_blocks(source, "restaurant-card")
     ]
     assert cards, "Expected at least one RestaurantCard in trip sources"
-    expected = {
-        "detail1_title": "Oferta e menu",
-        "detail2_title": "Preços",
-        "detail3_title": "Funcionamento",
-        "detail4_title": "Pagamento",
-    }
     for card in cards:
-        for field, title in expected.items():
-            assert field_values(card, field) == [title]
-        contact = field_values(card, "contact_title") or field_values(card, "where_title")
+        assert field_values(card, "detail1_title") == ["Oferta e menu"]
+        assert field_values(card, "detail2_title") == ["Preços"]
+        assert field_values(card, "detail3_title") == ["Funcionamento"]
+        contact = field_values(card, "contact_title") or field_values(card, "where_title") or (
+            ["Endereço e contato"] if field_values(card, "detail4_title") == ["Endereço e contato"] else []
+        )
         assert contact == ["Endereço e contato"]
+        payment = field_values(card, "detail5_title") or (
+            field_values(card, "detail4_title") if field_values(card, "detail4_title") == ["Pagamento"] else []
+        )
+        assert payment == ["Pagamento"]
+        assert (
+            field_values(card, "detail6_title") == ["Fontes e canais"]
+            or "sources_content=" in card
+        )
+    renderer = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
+    assert renderer.index("restaurant_contact_content") < renderer.index("include.detail4_title")
+    assert renderer.index("include.detail4_title") < renderer.index("include.detail5_title")
+    assert renderer.index("include.detail5_title") < renderer.index("include.detail6_title")
 
 
 def test_experience_cards_use_canonical_titles_in_canonical_order():
