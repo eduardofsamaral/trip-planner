@@ -488,6 +488,8 @@ Na branch analisada, a cobertura encontrada é:
 
 Os 14 roteiros sem publication: "marked" também não têm layout: trip no front matter observado. Por isso, não se deve concluir apenas com este levantamento que seus corpos são publicados como páginas completas: o script os deixa intactos, mas a inclusão efetiva no site depende das regras de descoberta, dos layouts/defaults e dos links/canais de navegação. Esse ponto permanece como verificação específica do build e do DOM. O inventário não recomenda marcar ou filtrar esses documentos automaticamente: seus estados incluem ideias, avaliações e roteiros em planejamento, e publicação não pode ser inferida do fato de o arquivo existir.
 
+**Atualização da verificação:** a execução de build descrita na seção 23 confirmou que os 14 arquivos geram páginas HTML e que seus corpos Markdown aparecem no DOM pelo layout geral, sem filtragem `PUBLIC`. Isso comprova a geração no artefato; não comprova que o deploy de produção correspondente ocorreu nem autoriza alterar o status editorial.
+
 ### 16.3 Transformações editoriais no artefato publicado
 
 Depois da seleção dos blocos, prepare_editorial_headings aplica três transformações:
@@ -563,7 +565,7 @@ Não usar igualdade literal de texto como única prova: componentes podem conden
 
 - Executar o pipeline real em ambiente controlado e capturar os artefatos intermediários e o DOM dos dois pilotos.
 - Construir a matriz de paridade de Egito e Marrocos, incluindo front matter, blocos públicos, headings, links, tabs, disclosures, indicadores, imagens, mapas e conteúdo de cartões.
-- Verificar a descoberta/publicação efetiva dos 14 documentos sem layout: trip e sem publication: marked, sem alterar seus status ou presumir que devam ser publicados.
+- Verificação do build dos 14 documentos sem layout: trip e sem publication: marked concluída; conferir a seção 23. A decisão editorial de manter, filtrar ou retirar essas páginas continua pendente e exige aprovação.
 - Expandir a validação DOM por contratos e fixtures sintéticas independentes dos nomes e headings dos pilotos.
 - Identificar IDs fixos, âncoras, condições de renderização e dependências externas.
 - Mapear o conteúdo de cada componente até os tokens e variantes do Design System; não tratar classes CSS ou snapshots como prova suficiente do contrato visual.
@@ -771,6 +773,8 @@ Nenhuma decisão de viagem foi modificada. Nenhum conteúdo foi movido entre blo
 ---
 
 ## 19. Inventário de chamadas de cards e argumentos — rodada 1
+
+> **Nota de atualização:** esta seção e a seção 20 registram a fotografia anterior às migrações semânticas dos componentes. Os achados descrevem a implementação e o DOM daquele estado histórico; não devem ser lidos como diagnóstico atual da `main`. A situação pós-PRs #325, #327, #328, #330 e #331 está revalidada na seção 21. As evidências históricas foram preservadas para rastreabilidade.
 
 **Escopo verificado:** leitura das 16 fontes em `trips/*.md` na branch `issue-323-contrato-editorial-universal`, cruzada com os templates Liquid chamados. A varredura encontrou 53 chamadas das cinco famílias abaixo, concentradas em Egito e Marrocos. Os outros 14 arquivos não apresentaram chamadas dessas cinco famílias nesta varredura. Isso não significa ausência de conteúdo editorial ou de outros componentes nesses roteiros.
 
@@ -999,3 +1003,240 @@ Para evitar repetição:
 - preservar evidência da fonte, transformação e DOM para cada afirmação.
 
 **Resultado:** três achados permanecem como problemas efetivos de apresentação (C-01 parcial, C-02 e C-05); um é dívida de contrato sem defeito atual (C-03); dois foram reclassificados como falsos positivos (C-04 e C-06). Nenhum template, CSS, script, workflow ou roteiro foi alterado. Nenhuma decisão de viagem foi modificada.
+
+---
+
+## 21. Revalidação após a migração das APIs semânticas dos cards
+
+**Referência:** `main`, consultada em 21/12/2026.  
+**Escopo:** revisão documental do contrato semântico e inspeção dos cinco renderers Liquid atualmente versionados. Esta rodada atualiza o estado dos achados das seções 19–20 após a integração das PRs #325, #327, #328, #330 e #331. Não substitui a auditoria de paridade de cada instância no DOM publicado.
+
+### 21.1 Estado atual dos cinco componentes
+
+| Componente | API/renderer observado na main | Resultado da revalidação |
+|---|---|---|
+| RestaurantCard | Consome `menu_content`, `pricing_content`, `opening_hours_content`, `payment_content`, `contact_content` e `sources_content`; a abertura do disclosure depende desses campos. | A lacuna histórica de `detail5/detail6` foi endereçada pela API nomeada. Confirmar por instância que pagamento e fontes foram migrados integralmente e aparecem no DOM. |
+| StayCard | Consome `evidence_state`, `quote_state`, `eligibility_state`, notas correspondentes e `research_note`, além dos indicadores e conteúdos detalhados. | A omissão histórica de `status` foi substituída por estados semanticamente separados. Verificar que nenhuma mensagem legada ficou sem classificação e que não houve inferência de estado. |
+| ExperienceCard | Consome seis campos `*_content` nomeados e a coleção serializada `indicators`, com IDs fechados: duration, opening_hours, best_time, admission, access e physical_effort. | O slot posicional histórico foi substituído por identificadores semânticos; o indicador “Acesso” possui ID próprio. Verificar todos os registros migrados, inclusive notas, estados e ícones. |
+| VisitCard | Consome origem, destino, duração, modalidade, resumo, coleção `transport_options` e cinco campos de conteúdo nomeados. | A estrutura posicional de estatísticas/detalhes e o HTML livre de transporte foram substituídos por campos e opções nomeados. Verificar completude dos dados de cada alternativa e preservação de fontes/datas. |
+| FoodCard | Consome cinco campos `*_content`, metadados nomeados e alerta visível fora do disclosure. | Os slots `factN/detailN` foram substituídos pela coleção `metadata` e conteúdo nomeado. O tipo permanece fixo como prato/bebida, conforme contrato. |
+
+### 21.2 Reclassificação dos achados históricos
+
+| Achado histórico | Situação após as migrações | Verificação que ainda falta |
+|---|---|---|
+| C-01 — indicador “Acesso” de Curtumes Chouara | Contrato atual prevê `id=access`; o renderer reconhece esse identificador. A omissão histórica por rótulo livre não descreve mais a API atual. | Confirmar a instância migrada e seu valor/nota no DOM publicado. |
+| C-02 — pagamento e fontes do Restaurant Argana | Existem campos semânticos próprios `payment_content` e `sources_content`; o renderer os consome e inclui ambos na condição de abertura. | Confirmar que os conteúdos originais foram transferidos integralmente e aparecem no DOM. |
+| C-03 — `type="dish"` redundante em FoodCard | A API atual mantém o componente exclusivamente para prato/bebida; o tipo é fixo no renderer e não integra o contrato. | Nenhuma correção de conteúdo necessária; manter a documentação explícita. |
+| C-04 — links no RestaurantCard | A rechecagem histórica havia classificado os argumentos como falso positivo; a varredura atual encontrou `links_html` em duas chamadas reais, sem consumidor no renderer. | Ver seção 22: conteúdo de links não chega ao DOM; decidir destino editorial sem descartar URLs. |
+| C-05 — `status` de StayCard não consumido | Substituído por `evidence_state`, `quote_state`, `eligibility_state` e notas; o renderer atual os apresenta separadamente. | Conferir classificação de cada mensagem antiga e paridade de cada instância. |
+| C-06 — falsos positivos de links no StayCard | Continua classificado como falso positivo da extração histórica. | Nenhuma ação, salvo nova evidência de perda de links. |
+
+### 21.3 Verificação direta dos renderers na main
+
+A inspeção dos arquivos atuais confirmou:
+
+- `_includes/trip/restaurant-card.html`: os seis campos nomeados do contrato são consumidos individualmente; `payment_content` e `sources_content` participam da condição de abertura do disclosure.
+- `_includes/trip/stay-card.html`: os três estados independentes e as quatro notas de pesquisa são consumidos; prioridade continua separada de evidência, cotação e adequação.
+- `_includes/trip/experience-card.html`: ordem de subseções e de indicadores é controlada pelo renderer; IDs desconhecidos não recebem rótulo/ícone e não devem ser tratados como extensíveis sem atualização do contrato.
+- `_includes/trip/visit-card.html`: alternativas de transporte são percorridas como registros nomeados; a serialização Liquid atual é uma representação de transporte do contrato, não autorização para usar HTML livre como modelo de domínio.
+- `_includes/trip/food-card.html`: metadados são ordenados por identificador; alertas são renderizados fora do disclosure; a classe de prato é fixa.
+
+### 21.4 Limites e próxima rodada do inventário
+
+Esta revalidação confirma consumo no código dos renderers, mas não prova sozinha a paridade de cada chamada, conteúdo original e DOM publicado. Permanecem pendentes:
+
+1. Cruzar chamadas e campos dos cinco componentes com os renderers. A cobertura estática inicial foi registrada na seção 22; falta comparar cada conteúdo com o DOM publicado.
+2. Comparar, por instância, conteúdo antes/depois da migração e saída no DOM, priorizando Restaurant Argana, Curtumes Chouara e as dez hospedagens do Egito.
+3. Verificar que notas, fontes, URLs, datas, créditos, alertas, estados e ressalvas não foram perdidos ou reclassificados incorretamente.
+4. O inventário estático inicial de RegionCard e VisaCard foi registrado na seção 22; faltam a decisão de contrato e a conferência da apresentação no DOM, sem migração.
+5. Estender a auditoria além dos cards: dados estruturáveis no corpo Markdown, relações implícitas, campos de front matter e consumidores ainda sem rastreabilidade.
+
+**Conclusão:** a seção 10 do Contrato Semântico estava desatualizada e foi corrigida nesta revisão. As seções 19–20 permanecem como registro histórico, agora explicitamente identificadas como fotografia pré-migração. A Fase A do inventário continua aberta; esta atualização fecha apenas a revalidação documental inicial dos cinco renderers, não a auditoria completa de paridade nem o inventário dos 16 roteiros.
+
+---
+
+## 22. Rastreabilidade estática das chamadas atuais — cinco cards, RegionCard e VisaCard
+
+**Referência:** branch desta PR, com fontes e renderers já integrados na main pelas PRs #325, #327, #328, #330 e #331.  
+**Método:** extração dos blocos Liquid `include` e das capturas `capture/endcapture`, seguida de confronto dos nomes de argumentos e identificadores com os renderers. A leitura é estática: não prova presença no DOM nem equivalência semântica integral do conteúdo.
+
+**Rastreabilidade da extração:** snapshot da branch no commit `fd28152dba56ce63c31a3dfd8220e04ddcb00b97b8febde46a8dda2d026b60b4`. SHA dos arquivos-fonte e renderers lidos:
+
+| Arquivo | Blob SHA |
+|---|---|
+| `trips/egito.md` | `366138038c02892af40e6f96544f2add46b89ad583d241f0d3b503bf07208b58` |
+| `trips/marrocos.md` | `38676b9e8fb8dc127eea6305519b9a1e6fabf6bca2a5e61a1c9531194508d37e` |
+| `_includes/trip/experience-card.html` | `bb362bafa964f403bd8a51356c215bfb54ffac22bca7204d847d19d4844f9a18` |
+| `_includes/trip/visit-card.html` | `6d7bce4c2efc9cf35cb9d74f945978ecc3f6ece1e857df09014c548d441d06db` |
+| `_includes/trip/food-card.html` | `04064efb8ed76ccfa1281c650e3b9beadfb73e799cbca7a89f9c6ae8612a66b1` |
+| `_includes/trip/restaurant-card.html` | `d142e3461f2c96b27136208dbf3a47107bc53c77f5be833496ad641772865408` |
+| `_includes/trip/stay-card.html` | `800abd596a6919ab729f4f21071775ebd0cd632713c01cc6451f51345b5433c1` |
+| `_includes/trip/region-card.html` | `052177673ebc843b148c327b5e728d214518f56963cbd5db0d7e66eea11de0d8` |
+| `_includes/trip/visa-card.html` | `0f790d44aa4ff94c6a01a89ec6ab597984b1a6a0f21dd9899dd9db4f81d9a3b5` |
+
+### 22.1 Cobertura das chamadas nos dois pilotos
+
+| Componente | Egito | Marrocos | Total |
+|---|---:|---:|---:|
+| ExperienceCard | 9 | 17 | 26 |
+| VisitCard | 4 | 1 | 5 |
+| FoodCard | 6 | 2 | 8 |
+| RestaurantCard | 3 | 1 | 4 |
+| StayCard | 10 | 0 | 10 |
+| **Cinco famílias semânticas** | **32** | **21** | **53** |
+| RegionCard | 13 | 4 | 17 |
+| **Total de chamadas verificadas** | **45** | **25** | **70** |
+
+As 70 chamadas encontradas estão concentradas nos dois pilotos. Não foram identificadas chamadas dessas famílias nos outros 14 arquivos nesta extração. Isso não significa ausência de informação equivalente: os demais roteiros podem apresentar conteúdo em Markdown, front matter ou outras estruturas.
+
+### 22.2 ExperienceCard — 26 chamadas e 76 indicadores
+
+- As 26 chamadas usam os campos semânticos reconhecidos pelo renderer: título, prioridade, imagem/crédito, introdução, essencial, ação oficial, subseções nomeadas e coleção `indicators`.
+- Foram encontrados 76 registros de indicadores: 35 no Egito e 41 em Marrocos.
+- Todos os IDs encontrados pertencem ao vocabulário do contrato: `duration`, `opening_hours`, `best_time`, `admission` e `physical_effort`. Não há IDs duplicados dentro das coleções analisadas.
+- O ID `access` está previsto no contrato e no renderer, mas não aparece nas 26 coleções.
+- Não foram encontrados campos de indicador `state` nas coleções atuais.
+- Curtumes Chouara usa hoje `id=admission`, com o valor “Sem tarifa oficial padronizada” e nota sobre eventual contribuição no terraço. A classificação é reconhecida tecnicamente, mas deve ser revisada editorialmente para confirmar se o dado representa ingresso/custo ou condição de acesso. Não reclassificar automaticamente para `access`.
+
+**Resultado:** nenhum argumento de ExperienceCard sem consumidor foi identificado nesta extração. A validação de conteúdo e DOM por instância continua pendente.
+
+### 22.3 VisitCard — cinco chamadas e 20 alternativas de transporte
+
+As cinco chamadas fornecem os campos logísticos reconhecidos pelo renderer e cinco coleções de alternativas, com 20 registros no total (17 no Egito e 3 em Marrocos).
+
+Todos os 20 registros possuem `id`, `mode`, `title`, `status`, `label` e `notes`. O campo `duration` aparece em apenas oito registros. Nenhum registro fornece atualmente os campos estruturados `cost`, `currency`, `comfort`, `frequency`, `connection_risk`, `source` ou `date`.
+
+A ausência desses campos não demonstra perda: parte das informações pode estar descrita em `notes` ou em outras seções do roteiro. Contudo, impede comparação uniforme por dados estruturados e dificulta verificar custo, conforto, frequência, risco e proveniência entre alternativas. A próxima auditoria deve confrontar as notas e as fontes com os campos estruturados, sem inferir valores ausentes.
+
+### 22.4 FoodCard — oito chamadas e 24 registros de metadados
+
+- As oito chamadas possuem uma captura `metadata` cada.
+- Cada captura contém exatamente três registros, totalizando 24.
+- Todas seguem a ordem contratual: `profile`; exatamente um entre `consumption_moment` e `experience_context`; `destination_context`.
+- Todos os registros têm `value`; o ícone permanece opcional.
+- Sete pratos/bebidas usam `consumption_moment`; a refeição núbia associada a uma visita usa `experience_context`.
+- `sources_content` aparece em seis das oito chamadas. A ausência nas outras duas precisa ser confrontada com o conteúdo e as referências existentes fora desse campo antes de qualquer conclusão sobre suficiência de fontes.
+
+**Resultado:** a estrutura de metadados estática atende ao contrato nas oito chamadas. A auditoria ainda deve verificar conteúdo, links e alertas no DOM.
+
+### 22.5 RestaurantCard — quatro chamadas e um argumento sem consumidor
+
+As quatro chamadas usam os campos de conteúdo nomeados reconhecidos pelo renderer. Todas ainda fornecem `fact1` e `fact2` como slots compactos, dívida já registrada no contrato e que não deve ser confundida com o modelo semântico final.
+
+**Achado R-01 — `links_html` sem consumidor:**
+- O campo aparece em duas chamadas do Egito: Koshary Abou Tarek (linha aproximada 927) e Nubian Dreams Restaurant & Café (linha aproximada 1368).
+- O renderer atual não lê `include.links_html`; portanto, o conteúdo desse argumento não é apresentado pelo RestaurantCard.
+- Em Koshary Abou Tarek, o campo reúne referências editoriais e um perfil comercial complementar, além de uma observação sobre fotografia não incorporada por licença não identificada. A chamada não fornece `sources_content`.
+- Em Nubian Dreams, o campo contém um link para galeria externa, com ressalva de que não foi incorporada por direitos de reutilização não identificados; a chamada também fornece `sources_content` separado.
+
+**Classificação:** o build DOM inspecionado confirma que o conteúdo de `links_html` não aparece dentro dos cards, não se tratando de falso positivo lexical. Em Koshary Abou Tarek, as referências de Egyptian Streets, Yellow Pages e a nota sobre fotografia não aparecem na ficha. Em Nubian Dreams, o rótulo “Consultar galeria externa” não aparece, embora a mesma URL do Tripadvisor esteja presente em `sources_content`; nesse caso há sobreposição de URL, mas não da finalidade/rotulagem. Não remover nem transferir automaticamente: avaliar cada link, finalidade, fonte, licença e duplicação antes de decidir seu destino. O contrato RestaurantCard não inclui `links_html`.
+
+### 22.6 StayCard — dez chamadas e estados de pesquisa
+
+As dez chamadas do Egito fornecem `research_note`, além de prioridade, indicadores compactos, preço, privacidade, condições e canais. Nenhuma das dez fornece `evidence_state`, `quote_state`, `eligibility_state` ou suas notas específicas.
+
+O renderer apresenta `research_note` como observação de pesquisa, separada de prioridade, condições e indicadores. Isso preserva as mensagens sem forçar uma classificação que talvez não seja segura. A ausência dos três estados categóricos não deve ser tratada automaticamente como defeito: cada nota precisa ser avaliada contra a regra do contrato antes de uma classificação. Nenhuma conversão automática é autorizada.
+
+### 22.7 RegionCard — 17 chamadas e campos adicionais
+
+Distribuição de `role` observada: 7 `primary`, 4 `alternative`, 1 `conditional`, 2 `not_recommended` e 3 `experience`. Todos os valores pertencem ao vocabulário documentado. As 17 chamadas fornecem `access`, `convenience` e `tradeoff`; quatro também fornecem `details`.
+
+**Achado R-02 — `tradeoff_level` sem consumidor:** uma chamada do Egito (Centro da margem leste de Luxor) fornece `tradeoff_level="caution"`. O renderer não lê esse campo e o contrato atual não o define. Não há evidência de que ele altere a apresentação. Manter o valor-fonte até decidir se deve ser removido ou formalizado; não criar variante visual por inferência.
+
+O renderer aplica `escape` a `details`, portanto esse campo é apresentado como texto simples, não como Markdown interpretado. As quatro ocorrências atuais são texto; a definição normativa do formato de `details` continua pendente no contrato. O DOM do build inspecionado também confirma que `tradeoff_level="caution"` não gera texto, classe ou indicador adicional na RegionCard de Luxor; somente o conteúdo de `tradeoff` é apresentado.
+
+### 22.8 VisaCard — dois objetos de front matter
+
+Egito e Marrocos fornecem `visa_status` com modalidade, estado, custo, validade, documentos, fonte, URL, data de consulta e reconfirmação. O layout encaminha o objeto inteiro ao VisaCard, e o renderer consome esses campos.
+
+**Achado R-03 — `requirement` sem consumidor:** os dois objetos também fornecem `requirement` (Egito: visto exigido; Marrocos: dispensa de visto), mas o renderer não lê esse campo. A informação pode ser parcialmente inferida de modalidade e estado, mas isso não comprova equivalência nem autoriza descartá-la. Definir se `requirement` é síntese canônica, redundância editorial ou dado que precisa de apresentação própria antes de alterar o contrato.
+
+O renderer atual não condiciona individualmente os quatro fatos nem a fonte/data/reconfirmação: ele constrói as seções diretamente. Os dois pilotos preenchem os campos, portanto não foi observada seção vazia nesta amostra. O DOM do build inspecionado confirma que os textos de `requirement` não aparecem no VisaCard. A regra universal de omissão continua pendente.
+
+### 22.9 Quadro de achados atuais
+
+| ID | Componente/campo | Estado | Consequência / encaminhamento |
+|---|---|---|---|
+| R-01 | RestaurantCard — `links_html` | Argumento fornecido em duas chamadas, ignorado pelo renderer e ausente dentro dos cards no DOM. | Em uma chamada há links únicos não apresentados; na outra, URL sobreposta a `sources_content` com rótulo/finalidade distintos. Revisar sem apagar URLs. |
+| R-02 | RegionCard — `tradeoff_level` | Campo fornecido uma vez, fora do contrato e ausente no DOM. | Não altera a saída atual; decidir formalização ou remoção em revisão própria. |
+| R-03 | VisaCard — `requirement` | Campo presente nos dois front matters, sem consumidor e ausente no DOM. | Preservar até definir sua relação com modalidade e estado. |
+| R-04 | VisitCard — campos comparativos | 20 opções sem custo, moeda, conforto, frequência, risco, fonte ou data estruturados. | Comparação permanece parcialmente narrativa; classificar dados existentes antes de estruturar. |
+| R-05 | ExperienceCard — Chouara | `admission` descreve ausência de tarifa padronizada e possível contribuição. | Revisão semântica editorial; não reclassificar automaticamente. |
+| R-06 | StayCard — estados categóricos | Dez chamadas usam `research_note`; nenhum dos três estados categóricos é preenchido. | Preservação conservadora; classificação individual depende de evidência. |
+| R-07 | RegionCard — `details` | Quatro ocorrências; renderer escapa o conteúdo como texto simples. | Contrato deve definir formato antes de qualquer migração. |
+| R-08 | RestaurantCard — fatos compactos | Quatro chamadas ainda usam `fact1` e `fact2`. | Dívida de contrato já reconhecida; não alterar nesta etapa. |
+
+### 22.10 Limites e próximos passos
+
+1. Confirmar R-01, R-02 e R-03 no DOM do build atual, identificando os elementos por instância e registrando a ausência/presença de cada conteúdo.
+2. Comparar os 20 registros de transporte com as notas e fontes das mesmas excursões para separar “não pesquisado”, “não encontrado”, “não aplicável” e informação narrativa existente.
+3. Revisar semanticamente o indicador de Chouara e a classificação dos estados de hospedagem, sem alterar valores ou estados sem evidência.
+4. Formalizar, em proposta separada, as decisões pendentes de RegionCard e VisaCard; não migrar os componentes nesta rodada.
+5. Prosseguir para o inventário de dados estruturáveis escondidos no corpo Markdown e dos consumidores nos outros 14 roteiros.
+
+**Preservação:** esta rodada não modifica conteúdo dos roteiros, chamadas Liquid, templates, CSS, scripts, workflows, custos, datas, rotas, reservas ou decisões de viagem. Os achados são inventário e propostas de validação, não autorização de correção funcional ou migração.
+
+### 22.11 Conferência no DOM publicado pelo build de validação
+
+O artefato `github-pages` da execução `50924569113` foi baixado e inspecionado. Ele foi produzido no commit `fd28152dba56ce63c31a3dfd8220e04ddcb00b97b8febde46a8dda2d026b60b4`; a comparação com o HEAD posterior `a49a37b636f4fee847fe2216e91ef299f35585f30f5f851e952fadc9c7ee3688` mostra que a única alteração intermediária foi neste próprio documento de inventário. Fontes de viagem, includes e renderers permaneceram idênticos.
+
+- Artifact ID: `17491930619`.
+- Digest: `sha256:552318a83d34e562780babf27a154623471fdb0321acca3018c8c1ac810e23cd`.
+- O passo de build Jekyll e a validação DOM do Egito concluíram com sucesso; o artefato foi enviado. A execução foi posteriormente cancelada e o passo de publicação do site não ocorreu. Portanto, isto comprova o artefato de build, não um deploy em produção.
+- A inspeção dos cards confirma R-01, R-02 e R-03: os conteúdos dos campos sem consumidor não aparecem dentro dos componentes correspondentes no DOM.
+- Em Nubian Dreams, o link do Tripadvisor está presente por `sources_content`; a ausência no DOM refere-se ao conteúdo adicional/rotulagem de `links_html`, não à ausência absoluta daquela URL na ficha.
+
+---
+
+## 23. Cobertura real de publicação dos 16 roteiros no artefato Jekyll
+
+**Execução:** workflow `Publicar GitHub Pages`, run `50924569113`, commit `fd28152dba56ce63c31a3dfd8220e04ddcb00b97b8febde46a8dda2d026b60b4`.  
+**Artefato:** `github-pages`, ID `17491930619`, digest `sha256:552318a83d34e562780babf27a154623471fdb0321acca3018c8c1ac810e23cd`.
+
+A inspeção do arquivo Pages confirma que os **16 roteiros geraram um `trips/<slug>/index.html`**. A distinção entre os dois pilotos e os outros 14 é de layout e filtragem, não de geração do arquivo:
+
+| Grupo | Arquivos HTML | Estrutura DOM | Tratamento do corpo |
+|---|---:|---|---|
+| Egito e Marrocos | 2 | `main`, `article.trip-page` e `.trip-content` | Layout `trip`; preparação seletiva por blocos `PUBLIC`. |
+| Outros 14 roteiros | 14 | `main`; sem `article.trip-page` e sem `.trip-content` | Layout geral de Markdown; corpo do arquivo renderizado sem filtragem seletiva. |
+
+### 23.1 Roteiros gerados pelo layout geral
+
+| Roteiro | Texto visível total aproximado no HTML |
+|---|---:|
+| Adriático e Bálcãs Ocidentais | 70.509 caracteres |
+| Aurora Boreal | 28.161 |
+| Canadá | 60.266 |
+| Chile | 2.095 |
+| China | 101.008 |
+| Coreia do Sul | 50.709 |
+| Dolomitas, Cinque Terre, Suíça e Floresta Negra | 84.161 |
+| França, Normandia e Monte Saint-Michel | 7.298 |
+| Japão | 86.821 |
+| México e Yucatán | 2.297 |
+| Patagônia | 1.966 |
+| Peru | 2.030 |
+| São Petersburgo e Moscou | 2.954 |
+| Turquia | 16.928 |
+
+A contagem é texto visível extraído do HTML completo, incluindo elementos gerais do site; não deve ser interpretada como contagem exata de caracteres do corpo Markdown.
+
+### 23.2 Consequência de publicação
+
+Nos 14 arquivos sem `publication: "marked"`, o script `prepare_public_content.py` não aplica a seleção `PUBLIC:START/END`. O artefato confirma que o conteúdo do corpo é renderizado pelo layout geral. Os 14 HTMLs inspecionados não contêm os delimitadores PUBLIC, mas isso não significa que foram filtrados: os documentos não estavam submetidos ao mecanismo seletivo.
+
+**Achado P-01 — publicação integral pelo layout geral:** o build gera páginas para todos os 14 roteiros e apresenta seus corpos Markdown no DOM, inclusive documentos em estágios de ideia, avaliação ou planejamento. O mecanismo de publicação seletiva está ativo somente para Egito e Marrocos.
+
+**Classificação:** comportamento técnico confirmado e risco editorial/de publicação a deliberar. A geração de HTML no artefato não comprova deploy em produção: nesta execução, o build e a validação DOM do Egito passaram e o artefato foi carregado, mas a execução foi cancelada antes do passo de publicação do site.
+
+**Encaminhamento obrigatório:** revisar individualmente o estado editorial e a intenção de publicação dos 14 roteiros antes de qualquer deploy que os inclua. Não aplicar `publication: "marked"`, inserir delimitadores, remover páginas, mover arquivos ou alterar navegação automaticamente. A decisão deve considerar o conteúdo efetivamente presente, o estágio de cada roteiro e a política pública aprovada.
+
+### 23.3 Limites e preservação
+
+- A inspeção confirma presença dos 16 arquivos HTML no artefato e a diferença de estrutura entre os dois pilotos e os outros 14.
+- Não foi realizada auditoria linha a linha de cada corpo dos 14 roteiros para classificar todo conteúdo como público ou interno.
+- Não foi verificado o estado atual do deploy de produção por esta evidência.
+- Nenhum arquivo de viagem, status, marcador PUBLIC, layout, workflow ou configuração de publicação foi alterado.
+
+**Conclusão:** a incerteza técnica sobre a geração dos 14 arquivos foi resolvida: todos são gerados e seus corpos são renderizados sem filtragem seletiva no build inspecionado. A decisão editorial de publicação permanece aberta e deve ser tratada antes de promover esse comportamento a produção.
