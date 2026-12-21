@@ -894,7 +894,7 @@ Foto: Manuel Heinemann, 13/03/2010, Wikimedia Commons, CC BY-SA 3.0 (também pub
   detail5_title="Pagamento"
   detail5_content="Meios de pagamento não identificados nas informações consultadas; confirmar diretamente com o estabelecimento."
   detail6_title="Fontes e canais"
-  detail6_content="Menu oficial e informações do restaurante, consultados em 13/12/2026: <a href='https://www.restaurantargana.com/menu.html'>menu</a> · <a href='https://www.restaurantargana.com/'>site oficial</a>."
+  detail6_content="Menu oficial e site institucional consultados em 13/12/2026. Os atalhos para os dois canais oficiais permanecem no cabeçalho desta ficha."
 %}
 
 #### Bairros e hospedagem
