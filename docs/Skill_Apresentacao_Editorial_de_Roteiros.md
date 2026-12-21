@@ -6,7 +6,25 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.84
+**Versão:** 5.85
+
+## Contrato universal — aplicação obrigatória em todos os roteiros
+
+O [Contrato Editorial dos Roteiros](./Contrato_Editorial_Roteiros.md) é a autoridade normativa para arquitetura da informação, semântica, nomenclatura, ordem e alocação do conteúdo. Esta Skill não cria uma estrutura concorrente: transforma o contrato em requisitos de publicação e apresentação. As regras se aplicam aos 16 roteiros existentes e a qualquer novo roteiro, independentemente de destino, maturidade ou complexidade.
+
+Antes de publicar, migrar ou revisar um roteiro:
+- classificar unidades editoriais como obrigatórias (função), condicionais, específicas do destino ou internas;
+- distinguir cidade-base, circuito itinerante, agrupamento regional, destino com pernoite independente, bate-volta e parada de passagem;
+- aplicar os títulos canônicos e a ordem funcional definidos no Contrato; não copiar integralmente a estrutura do Egito ou de Marrocos;
+- localizar conteúdo conforme seu alcance operacional: local, agrupamento ou transversal;
+- manter cada informação em um local primário e permitir apenas sínteses/referências cruzadas com função distinta;
+- omitir blocos condicionais sem conteúdo relevante, sem placeholders ou headings vazios;
+- preservar lacunas de evidência como pendências, sem inferir que ausência de informação significa ausência de risco;
+- separar conteúdo público de inventários, históricos e metadados editoriais internos.
+
+A arquitetura de primeiro nível e os contratos internos de cidade-base, circuito e agrupamento regional estão definidos na seção 3.5 do Contrato Editorial. Em divergência entre exemplo histórico desta Skill e regra normativa do Contrato, prevalece o Contrato. Toda exceção estrutural deve ser justificada no inventário conteúdo → apresentação e validada antes da migração.
+
+Os testes devem derivar do Contrato e cobrir fixtures sintéticas de diferentes tipos de agrupamento, conteúdo condicional ausente, pesquisa incompleta e comparações transversais. Não considerar suficiente validar apenas os headings atuais de Egito e Marrocos. Conferir também DOM publicado, semântica, componentes, tokens, acessibilidade e responsividade.
 
 ## Princípio transversal: apresentação antes de extensão textual
 
@@ -93,6 +111,8 @@ Se o dado estiver desatualizado, histórico ou pendente, preservar o estado expl
 - Chips de gastronomia, etiquetas de prioridade e estados não são indicadores. Não os converter para o include de indicador quando o contrato de domínio determinar chips ou selos.
 
 ### 5. Critérios de conclusão e evidência
+
+A validação deve incluir casos sintéticos que não reproduzam apenas os roteiros existentes: cidade-base sem circuito; cidade-base com bate-voltas; circuito itinerante; combinação de bases e circuito; agrupamento regional; ausência legítima de subseções condicionais; pesquisa incompleta; e comparação transversal. Os testes devem verificar regras do Contrato Editorial, headings e níveis no DOM, localização do conteúdo, ausência de seções vazias, componentes e tokens, acessibilidade e responsividade. Um teste que apenas confirma a estrutura atual dos pilotos não comprova generalização.
 
 Antes de considerar a página migrada:
 - conferir a ordem real das seções no HTML publicado, não apenas no Markdown;
@@ -884,6 +904,8 @@ A validação deve confirmar:
 - ausência de HTML de apresentação desnecessário no Markdown migrado.
 
 ## 6. Relação com as demais referências
+
+O [Contrato Editorial dos Roteiros](./Contrato_Editorial_Roteiros.md) é a autoridade normativa universal para estrutura, semântica, nomenclatura, ordem e alocação do conteúdo. Esta Skill determina como o conteúdo selecionado é transformado e apresentado na publicação. A Skill de Planejamento determina pesquisa, decisões e integridade factual; a Skill do Sistema de Design determina tokens e execução visual. Exemplos e registros históricos desta Skill não podem contrariar o Contrato Editorial.
 
 - A Skill de Planejamento Inteligente de Viagens é autoridade sobre decisões, logística, custos, duração, transporte, hospedagem e conteúdo operacional do roteiro.
 - A Skill de Atrações é autoridade sobre pesquisa, seleção e dados factuais das atrações.
