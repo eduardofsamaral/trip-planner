@@ -6,13 +6,27 @@ permalink: /metodo/planejamento/
 
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.57  
+**Versão:** 1.58  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
 > Este arquivo é um guia operacional de referência para uso no projeto. Ele não é uma skill nativa instalada automaticamente no ChatGPT. As regras permanentes do projeto continuam sendo a autoridade principal; este documento descreve como aplicá-las no trabalho cotidiano.
 
 ---
+
+## Contrato editorial universal e responsabilidade do planejamento
+
+O [Contrato Editorial dos Roteiros](./Contrato_Editorial_Roteiros.md) é a autoridade normativa para a arquitetura, a semântica, os títulos canônicos, a ordem e a alocação do conteúdo de todos os roteiros existentes e futuros. Esta Skill é responsável por produzir e manter o conteúdo factual, as decisões, a pesquisa e os estados necessários para alimentar essa apresentação; não deve criar uma estrutura editorial concorrente nem tratar exemplos de um destino como regra universal.
+
+Ao montar ou atualizar qualquer roteiro:
+- classificar o agrupamento como cidade-base, circuito itinerante, agrupamento regional, destino com pernoite independente, bate-volta ou parada de passagem, conforme a função real na rota;
+- alocar cada informação no seu local primário segundo seu alcance operacional; conteúdo de uma base permanece local, logística de circuito pertence ao circuito e comparações/requisitos que atravessam etapas podem ser transversais;
+- não criar seções vazias para simetria e não interpretar falta de pesquisa como ausência de risco ou requisito;
+- preservar estados confirmados, estimados, sugeridos, alternativos e pendentes; não promover sugestão a decisão nem converter pesquisa em reserva;
+- entregar à Skill Editorial um inventário semântico claro e conteúdo sem duplicações, com fontes, datas, ressalvas e relações entre blocos;
+- justificar exceções de estrutura no inventário conteúdo → apresentação, sem alterar o contrato por conveniência de um roteiro.
+
+A Skill Editorial define a transformação e a apresentação pública; o Contrato Editorial define a norma estrutural; esta Skill define planejamento e conteúdo. Em caso de divergência de estrutura, prevalece o Contrato Editorial. Em caso de divergência factual ou de decisão, preservar a fonte de verdade do roteiro e solicitar validação quando a mudança alterar decisão aprovada.
 
 ## 1. Papel e princípios de trabalho
 
@@ -890,6 +904,8 @@ A Skill de planejamento continua responsável pela decisão de incluir atraçõe
 ---
 
 ## Histórico de versões
+- **1.58 — 21/12/2026:** alinha a Skill ao Contrato Editorial universal; explicita responsabilidade do planejamento, classificação de agrupamentos, alocação local/transversal, omissão segura e preservação dos estados.
+
 - **1.53 — 18/12/2026:** integra a decisão de gastronomia contextualizada por cidade-base/circuito, com camada transversal excepcional, fichas de restaurantes vinculadas à localização e não duplicação de pratos.
 - **1.51 — 18/12/2026:** torna obrigatória a comparação explícita de modais na seção Transportes de todos os roteiros, por trecho relevante, com critérios porta a porta, alternativas plausíveis, justificativa de exclusões, recomendação e pendências; inclui a verificação no checklist final.
 - **1.50 — 18/12/2026:** estabelece disciplina de branches e PRs: uma entrega lógica por branch/PR, consulta de PRs existentes, criação a partir do HEAD atual da main, sincronização da branch existente, tratamento de histórico squash, substituição apenas excepcional e validação após a última sincronização.

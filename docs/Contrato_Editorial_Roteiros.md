@@ -6,11 +6,11 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 1.8  
+**Versão:** 1.9  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
-> Este contrato formaliza a estrutura editorial observada e aprovada no roteiro do Egito. Não substitui as Skills de Planejamento, Apresentação Editorial, Sistema de Design, Atrações, Gastronomia ou Hospedagem. Em caso de conflito, prevalece a Skill responsável pelo domínio.
+> Este contrato é a autoridade normativa para a estrutura semântica, a arquitetura da informação e as regras universais de apresentação editorial de **todos os roteiros do projeto**, atuais e futuros. Egito é o piloto de implementação e Marrocos o segundo caso de validação; nenhum dos dois define sozinho a estrutura universal. As Skills executam este contrato em seus respectivos domínios. Em caso de conflito, prevalece este contrato para arquitetura e semântica editorial; a Skill de Apresentação para a transformação/publicação; a Skill de Planejamento para pesquisa e conteúdo factual; e a Skill do Sistema de Design para implementação visual e tokens. Nenhuma Skill pode criar exceção ou regra estrutural concorrente sem atualizar este contrato.
 
 ## 1. Objetivo e regra central
 
@@ -20,7 +20,7 @@ A migração deve **reorganizar e apresentar melhor o conteúdo existente**, nã
 
 **Princípio de publicação:** priorizar apresentação e escaneabilidade sobre reprodução de texto extenso. A página pública deve começar por indicadores, componentes, sínteses e formatos comparáveis; explicações longas, inventários de pesquisa, histórico, premissas administrativas e memória de cotações permanecem no Markdown-fonte, fora dos blocos públicos, salvo quando forem necessários para uma decisão ou ação do viajante. Não ocultar custos/inclusões relevantes, duração, condições operacionais, limitações, documentos, alertas, riscos ou pendências que alterem a execução. Informação extensa indispensável deve ser resumida primeiro e organizada em estrutura progressiva acessível. A concisão nunca pode mudar fatos, precisão, fontes, incertezas ou grau de confiança.
 
-O Egito é a referência estrutural e visual. Seu conteúdo específico — cidades, noites, atrações, custos, datas e logística — nunca deve ser copiado para outros roteiros.
+O Egito é uma referência de implementação e conteúdo do piloto, não a autoridade estrutural exclusiva. Seu conteúdo específico — cidades, noites, atrações, custos, datas e logística — nunca deve ser copiado para outros roteiros. A estrutura normativa universal é definida na seção 3.5 deste contrato.
 
 ## 2. Hierarquia de fontes e responsabilidades
 
@@ -208,6 +208,102 @@ A ficha completa e a comparação de transporte de um bate-volta ou etapa espec�
 - Se o JavaScript não estiver disponível, todos os painéis devem continuar acessíveis em sequência no documento.
 - Preservar conteúdo, fontes, links, créditos, licenças, estimativas, alertas, alternativas e estados durante a migração. Mudanças de rota, noites, orçamento ou status continuam sujeitas às regras de decisão do projeto.
 
+
+### 3.5 Arquitetura normativa universal — regra aplicável a todos os roteiros
+
+A estrutura abaixo define funções editoriais e relações semânticas universais. Não exige que todos os roteiros tenham a mesma quantidade de seções, nem que cada função corresponda a um heading independente. A presença de conteúdo equivalente exige tratamento equivalente; diferenças legítimas de destino, logística, maturidade e evidência são preservadas.
+
+#### 3.5.1 Classificação das unidades editoriais
+
+Toda unidade relevante do inventário semântico deve ser classificada como:
+
+- **Obrigatória (função):** todo roteiro deve avaliar e atender à função. Isso não obriga a criar uma seção independente; a informação pode estar integrada a outro bloco quando continuar localizável.
+- **Condicional:** só é publicada quando houver conteúdo relevante, útil e suficientemente sustentado. Se ausente, omitir sem placeholder ou seção vazia.
+- **Específica:** decorre de geografia, cultura, logística, modalidade de viagem ou característica singular do destino. Deve ter justificativa explícita e não se torna precedente universal.
+- **Interna:** necessária à pesquisa, manutenção, auditoria ou publicação, mas não integra a experiência turística pública.
+
+A ausência de pesquisa não equivale à inexistência do assunto. Quando a lacuna afetar decisão, segurança, custo ou viabilidade, registrá-la como pendência ou estado não confirmado; não preencher com texto genérico.
+
+#### 3.5.2 Arquitetura funcional de primeiro nível
+
+A sequência de referência para a página pública é:
+
+1. **Visão geral da viagem** — identidade, síntese, decisão, sazonalidade e viabilidade, quando úteis.
+2. **Agrupamentos de visita** — cidades-base, circuitos itinerantes, agrupamentos regionais e etapas autônomas.
+3. **Planejamento transversal** — comparações e requisitos que efetivamente atravessam mais de uma base/etapa.
+4. **Planejamento da viagem** — calendário, mapas e transportes necessários à execução da rota.
+5. **Orçamento** — consolidação financeira e premissas úteis ao viajante.
+6. **Preparação e informações práticas** — documentos/entrada, segurança/cultura, saúde, acessibilidade, contatos e contingências.
+7. **Fontes e pendências** — rastreabilidade e assuntos ainda não resolvidos, quando existentes.
+
+Essa sequência é uma arquitetura funcional, não uma lista obrigatória de headings. Blocos podem ser integrados ou omitidos quando não houver conteúdo, desde que a função obrigatória continue atendida e a localização permaneça previsível. Desvios de ordem exigem justificativa no inventário conteúdo → apresentação. Histórico de alterações, inventários editoriais, memória de pesquisa e metadados de implementação permanecem internos.
+
+#### 3.5.3 Tipos de agrupamento e seus limites
+
+- **Cidade-base:** localidade com pernoite e função de apoio a visitas locais ou deslocamentos próximos.
+- **Circuito itinerante:** percurso contínuo com etapas sucessivas, deslocamentos e eventualmente pernoites, sem uma única cidade que funcione como base para todo o conjunto.
+- **Agrupamento regional:** conjunto coerente de localidades/experiências sem uma cidade-base dominante; não deve ser artificialmente convertido em circuito ou cidade-base.
+- **Destino com pernoite independente:** recebe agrupamento próprio quando constituir etapa turística autônoma e relevante; pernoite meramente técnico não basta.
+- **Bate-volta:** destino visitado sem pernoite; pertence ao agrupamento da cidade-base de origem.
+- **Parada de passagem:** visita vinculada a um trecho ou etapa de deslocamento; não recebe aba/agrupamento próprio sem autonomia turística justificada.
+- **Experiência transversal:** experiência realmente compartilhada por várias etapas ou sem vínculo operacional exclusivo com uma base; não duplicar fichas locais.
+
+Cidade-base, circuito e agrupamento regional ocupam o mesmo nível de navegação quando forem agrupamentos principais, mas não precisam compartilhar o mesmo modelo interno. Não impor a circuitos títulos próprios de cidade-base (por exemplo, bairros ou transporte urbano) nem omitir logística específica do circuito.
+
+#### 3.5.4 Contrato interno da cidade-base e do circuito
+
+Cidade-base: manter a sequência funcional Perfil e logística → Atrações e experiências → Bate-voltas e excursões → Gastronomia → Restaurantes (subseção condicional) → Bairros e hospedagem → Transporte local. Os blocos condicionais só aparecem quando houver conteúdo operacional relevante. Títulos equivalentes devem ser canônicos e não receber nomes de cidades, qualificadores ou duração.
+
+Circuito itinerante: organizar conforme a experiência real, contemplando quando aplicável função/logística, etapas e experiências, hospedagem durante o percurso, alimentação e transporte/condições operacionais. Não criar seções vazias para reproduzir a cidade-base.
+
+Agrupamento regional: definir a hierarquia a partir da geografia e da lógica da visita. Identificar claramente localidades, origem dos deslocamentos e pernoites, sem simular uma base inexistente.
+
+Atrações e experiências precedem Gastronomia. Pratos e experiências culinárias pertencem a Gastronomia; estabelecimentos pesquisados pertencem à subseção Restaurantes, quando houver seleção/informação operacional. “Bate-voltas e excursões” é o título canônico; a origem deve ser informada no conteúdo/dados, não no heading.
+
+#### 3.5.5 Regra de alocação: local, agrupamento ou transversal
+
+A localização é determinada pelo alcance operacional e pela decisão do viajante:
+
+- entidade/atração específica → ficha da atração;
+- bate-volta → cidade-base de origem;
+- rotina, serviços, bairros, hospedagem ou transporte urbano → cidade-base;
+- etapa, pernoite, alimentação ou transporte próprio de travessia → circuito itinerante;
+- conjunto de localidades sem base dominante → agrupamento regional;
+- comparação que atravessa bases/etapas ou requisito comum a toda a viagem → planejamento transversal;
+- sequência geográfica, calendário e execução porta a porta → Planejamento da viagem;
+- consolidação de custos → Orçamento;
+- entrada nacional e preparação do viajante → Preparação e informações práticas.
+
+Conteúdo transversal só existe quando comparar, orientar ou estabelecer uma condição que ultrapasse uma única base/etapa. Se a informação se aplica a uma única localidade, mantê-la local. Se a comparação global não acrescentar decisão, não criar seção transversal. Não duplicar conteúdo: cada informação tem um local primário; resumos podem sintetizar e apontar para esse local.
+
+#### 3.5.6 Visão geral e não duplicação
+
+A Visão geral responde por que, quando e em que configuração a viagem faz sentido. Pode conter resumo executivo, decisão/atratividade, época recomendada, comparativo sazonal, viabilidade e indicadores essenciais, conforme evidência e utilidade.
+
+Não reproduzir fichas de atrações/restaurantes/hospedagens, distribuição detalhada de noites, cronograma, logística completa ou orçamento discriminado quando esses conteúdos tiverem local próprio. Indicadores, mapas e componentes devem sintetizar, não replicar explicações. Cada repetição precisa ter finalidade diferente e agregar informação necessária.
+
+#### 3.5.7 Preparação: funções obrigatórias e subdivisões condicionais
+
+Todo roteiro deve avaliar documentos/regras de entrada, segurança/cultura, saúde, acessibilidade, contatos/emergências, fontes e pendências. Documentos/entrada, segurança/cultura, contatos e fontes devem ter localização previsível. Saúde e acessibilidade podem ser subseções independentes quando houver conteúdo específico suficiente; caso contrário, integrar com âncora clara. Não presumir acessibilidade nem ausência de risco. Pendências e alternativas só são publicadas quando existirem; histórico e metadados editoriais são internos.
+
+#### 3.5.8 Semântica, apresentação e componentes
+
+- Mesma função editorial implica título canônico e nível semântico iguais, salvo diferença de escopo comprovada.
+- A hierarquia HTML deve refletir relações pai-filho reais. Não corrigir heading semanticamente errado com CSS, caixa alta, classes de tamanho ou numeração.
+- Componente visual é escolhido pela função editorial e pelo contrato do domínio, nunca apenas por conveniência de implementação. Indicator, FinancialIndicator, Chip, Alert, cards de destaque e cards de lista não são intercambiáveis.
+- Atributos financeiros e informativos mantêm contratos próprios, definidos na seção de indicadores e nas Skills responsáveis.
+- A apresentação deve consumir tokens do Design System; valores visuais locais não podem substituir tokens existentes.
+- A ausência de conteúdo útil implica omissão, não placeholder. A falta de evidência decisória deve ser declarada como pendência/estado explícito.
+- A concisão não autoriza remover riscos, condições, custos, fontes, incertezas ou informação necessária à execução.
+
+#### 3.5.9 Testes independentes e critérios de generalização
+
+Os testes devem validar este contrato, não apenas reproduzir os headings presentes nos roteiros-piloto. A suíte deve incluir fixtures sintéticas independentes para: (a) somente cidades-base; (b) cidade-base com bate-voltas; (c) circuito itinerante; (d) bases combinadas com circuito; (e) agrupamento regional; (f) seções condicionais ausentes; (g) pesquisa incompleta; e (h) conteúdo transversal que compara várias etapas.
+
+Validar automaticamente, quando aplicável: títulos canônicos, níveis, relações pai-filho, ordem, classificação, localização do conteúdo, ausência de seções vazias, duplicações detectáveis, integridade de links/âncoras e uso dos componentes/tokens exigidos. Validar também o DOM publicado, acessibilidade e comportamento responsivo desktop/mobile. Testes de compilação, presença de classes ou snapshots isolados não bastam.
+
+O contrato só é generalizado quando um roteiro novo, com agrupamentos diferentes dos pilotos, puder ser estruturado sem criar regras ad hoc para compensar lacunas normativas. Egito e Marrocos são casos de validação, não modelos exclusivos.
+
 ## 4. Contratos de conteúdo e componentes
 
 ### 4.1 Atrações e experiências
@@ -323,6 +419,8 @@ Cada roteiro deve ser migrado em PR próprio ou em PRs pequenos de escopo inequ�
 
 ## 8. Aplicação progressiva
 
+A aplicação progressiva não limita o alcance normativo: as regras deste contrato valem para todos os roteiros e documentos novos desde sua aprovação. A migração dos documentos existentes ocorre por ondas, acompanhada pela matriz de migração. Egito e Marrocos são pilotos de validação, não exceções nem padrões exclusivos.
+
 O fluxo aprovado para esta rodada é:
 1. Formalizar este contrato e inventariar os 16 roteiros.
 2. Migrar Marrocos como piloto completo, preservando seu conteúdo e suas decisões.
@@ -334,6 +432,8 @@ O fluxo aprovado para esta rodada é:
 
 
 ## Governança dos testes e precedência do contrato editorial
+
+O Contrato Editorial é a fonte normativa única para arquitetura da informação, semântica, nomenclatura e alocação de conteúdo. A Skill Editorial traduz essas regras em requisitos de publicação; a Skill de Planejamento define a pesquisa e o conteúdo; a Skill do Sistema de Design implementa os contratos visuais. Testes devem derivar seus critérios deste contrato e incluir fixtures sintéticas, não apenas snapshots dos roteiros existentes.
 
 O contrato editorial vigente e as Skills responsáveis por cada domínio são a fonte de verdade para os testes de migração. Testes automatizados devem acompanhar a arquitetura aprovada; não podem exigir que um roteiro retorne a estruturas, rótulos, campos ou redações superados.
 
