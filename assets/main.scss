@@ -160,7 +160,7 @@ h1, h2, h3, h4, h5 { color: var(--ds-semantic-color-text-primary); letter-spacin
 h2 { margin-top: 2.7rem; padding-bottom: .55rem; border-bottom: 1px solid var(--ds-semantic-color-border-subtle); }
 a { color: var(--ds-semantic-color-accent-strong); text-decoration: underline; text-underline-offset: .18em; text-decoration-thickness: .08em; }
 a:hover { color: var(--ds-semantic-color-accent); }
-img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: 12px; }
+img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(--ds-semantic-radius-md); }
 
 .home-hero {
   display: grid;
