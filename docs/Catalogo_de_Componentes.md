@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 2.8  
+**Versão:** 2.9  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -97,6 +97,36 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 - **Regra de evolução:** compartilhar tokens e princípios de hierarquia; reavaliar extração somente quando surgir um terceiro consumidor real ou uma duplicação estrutural concreta que possa ser removida sem transferir regras de domínio.
 
 ### 1.3 Componentes informativos
+
+#### TripFact — fato geral da viagem
+- **Natureza:** componente visual específico do domínio TripFacts.
+- **Estado e referência:** implementado em _includes/trip/trip-fact.html.
+- **Finalidade/contexto:** apresentar duração, noites, cidades-base, período e origem/retorno na síntese de uma viagem.
+- **Estrutura e hierarquia:** rótulo, valor e nota opcional à esquerda; ícone semântico à direita; caixa informativa compacta.
+- **Dados e variações:** rótulo e valor obrigatórios; nota e ícone opcionais. Não recebe valores financeiros globais.
+- **Tokens:** texto, superfície, borda, raio, tipografia, espaçamento e ícone.
+- **Responsividade/acessibilidade:** quebra de texto sem clipping; nome acessível com rótulo e valor; ícone decorativo.
+- **Relações:** composto pelo TripFacts; não é variante de Indicator.
+
+#### FinancialIndicator — resumo financeiro da viagem
+- **Natureza:** componente visual específico do domínio TripFacts.
+- **Estado e referência:** implementado em _includes/trip/financial-indicator.html.
+- **Finalidade/contexto:** destacar orçamento global, faixa estimada ou estado financeiro principal da viagem.
+- **Estrutura e hierarquia:** rótulo de escopo, valor financeiro em destaque, nota de premissas e ícone contextual; superfície própria distinta dos fatos gerais.
+- **Dados e variações:** rótulo e valor obrigatórios; nota e ícone opcionais. Valores devem indicar moeda, escopo e incerteza; não implica cotação ou reserva.
+- **Tokens:** texto, superfície suave, borda de destaque, raio, tipografia display, espaçamento e ícone.
+- **Responsividade/acessibilidade:** valor com quebra segura e algarismos tabulares; rótulo e nota permanecem disponíveis; ícone decorativo.
+- **Relações:** usado apenas para o orçamento global no TripFacts; não substitui BudgetCategory nem Indicator.
+
+#### BudgetCategory — categoria da decomposição financeira
+- **Natureza:** componente visual.
+- **Estado e referência:** implementado em _includes/trip/budget-category.html.
+- **Finalidade/contexto:** detalhar uma categoria de custo com identificação semântica.
+- **Estrutura e hierarquia:** ícone e rótulo na linha superior, valor abaixo e nota complementar; card compacto dentro do painel de orçamento.
+- **Dados e variações:** rótulo e valor obrigatórios; nota e ícone opcionais. O ícone deve identificar a natureza do custo, não apenas indicar dinheiro.
+- **Tokens:** texto, superfície, borda, raio, tipografia, espaçamento e ícone.
+- **Responsividade/acessibilidade:** texto quebra sem clipping; ícone decorativo; rótulo sempre visível.
+- **Relações:** compõe o painel de orçamento; não é um indicador geral nem substitui FinancialIndicator.
 
 #### Indicator — informação estruturada
 - **Natureza:** componente visual.
