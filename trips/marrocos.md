@@ -2165,6 +2165,9 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
 
 #### Orçamento preliminar — duas pessoas, outono de 2027
 
+**Referência histórica preservada:** R$ 28.700–38.300 correspondia ao circuito anterior de 4 dias/3 noites e não deve ser usado como estimativa do roteiro atual de 5 dias/4 noites. A nova faixa de planejamento substitui essa referência para fins de comparação, sem reativar o antigo teto/meta de R$ 34.000/R$ 39.000.
+
+
 **Premissas:** saída e retorno por Recife (REC); chegada em Marrakech (RAK); retorno por Casablanca (CMN); classe econômica; excursão compartilhada superior no circuito Marrakech–Merzouga–Fez; hospedagem confortável em riads/hotéis com banheiro privativo. Janela sazonal de referência: setembro–outubro de 2027. Não há datas exatas definidas, portanto as passagens abaixo são provisões baseadas em tarifas observadas em dezembro de 2026, não uma cotação emitida para datas específicas.
 
 **Memória de cálculo da atualização de 21/12/2026:** a referência para o circuito compartilhado de cinco dias é €235–280 por pessoa, ou €470–560 para duas pessoas; ao câmbio de modelagem de R$ 6,17/€, resulta em aproximadamente R$ 2.900–3.500. Os preços publicados não comprovam o valor final da categoria superior com banheiro privativo; esse suplemento permanece pendente. Para alimentação, foram usados os valores diários equilibrados publicados por cidade (Marrakech 230 MAD/pessoa, Fez 190, Rabat 195 e Casablanca 245), ponderados pelas 12 noites fora do circuito, acrescidos de cinco almoços no circuito e margem de 10–15% para bebidas/extras. Com R$ 0,56/MAD, a faixa arredondada é R$ 3.400–3.900 para duas pessoas. As provisões das oito categorias somam R$ 28.220–37.100 antes da contingência; 10% resulta em R$ 31.042–40.810, arredondado para R$ 31.000–40.800. A faixa é uma estimativa-base de planejamento, não uma cotação, e pode subir com o upgrade de conforto.
