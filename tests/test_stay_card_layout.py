@@ -55,8 +55,8 @@ def test_stay_card_exposes_independent_semantic_research_states():
 
 def test_egypt_stay_cards_preserve_legacy_status_as_research_note():
     source = (Path("trips") / "egito.md").read_text(encoding="utf-8")
-    blocks = re.findall(r"\\{% include trip/stay-card\\.html\\b([\\s\\S]*?)%\\}", source)
+    blocks = [line for line in source.splitlines() if "{% include trip/stay-card.html" in line]
     assert len(blocks) == 10
     for block in blocks:
-        assert re.search(r'\\bresearch_note="[^"]+"', block)
-        assert not re.search(r'\\bstatus=', block)
+        assert "research_note=\"" in block
+        assert " status=" not in block
