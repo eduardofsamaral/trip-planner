@@ -18,9 +18,9 @@
   %}
   <div class="visit-card__stats" aria-label="Resumo da logística">
     {% if include.origin %}{% include components/indicator.html label="Origem" value=include.origin icon="/assets/icons/map-pin.svg" %}{% endif %}
-    {% if include.destination %}{% include components/indicator.html label="Destino" value=include.destination icon="/assets/icons/flag.svg" %}{% endif %}
-    {% if include.duration %}{% include components/indicator.html label="Duração porta a porta" value=include.duration icon="/assets/icons/timer.svg" %}{% endif %}
-    {% if include.travel_mode %}{% include components/indicator.html label="Modalidade de referência" value=include.travel_mode icon="/assets/icons/car.svg" %}{% endif %}
+    {% if include.destination %}{% include components/indicator.html label="Destino" value=include.destination icon="/assets/icons/map-pin.svg" %}{% endif %}
+    {% if include.duration %}{% include components/indicator.html label=include.duration_label value=include.duration icon="/assets/icons/timer.svg" %}{% endif %}
+    {% if include.travel_mode %}{% include components/indicator.html label="Modalidade de referência" value=include.travel_mode icon="/assets/icons/route.svg" %}{% endif %}
   </div>
   {% if include.summary %}<div class="visit-card__summary">{{ include.summary | markdownify }}</div>{% endif %}
   {% if include.transport_options != blank %}
@@ -37,6 +37,8 @@
         <div class="transport-options" aria-label="Opções comparadas">
           {% for visit_transport_record in visit_transport_records %}
             {% assign visit_transport_fields = visit_transport_record | strip | split: "|" %}
+            {% assign option_id = "" %}
+            {% assign option_mode = "" %}
             {% assign option_title = "" %}
             {% assign option_status = "alternative" %}
             {% assign option_label = "" %}
@@ -53,6 +55,8 @@
               {% assign visit_field_name = visit_transport_field | split: "=" | first | strip %}
               {% assign visit_field_value = visit_transport_field | remove_first: visit_field_name | remove_first: "=" | strip %}
               {% case visit_field_name %}
+                {% when "id" %}{% assign option_id = visit_field_value %}
+                {% when "mode" %}{% assign option_mode = visit_field_value %}
                 {% when "title" %}{% assign option_title = visit_field_value %}
                 {% when "status" %}{% assign option_status = visit_field_value %}
                 {% when "label" %}{% assign option_label = visit_field_value %}
@@ -68,7 +72,7 @@
               {% endcase %}
             {% endfor %}
             {% if option_title != blank %}
-              <article class="transport-option{% if option_status == 'preferred' or option_status == 'reference' %} transport-option--preferred{% endif %}">
+              <article id="{{ option_id | escape }}" data-mode="{{ option_mode | escape }}" class="transport-option{% if option_status == 'preferred' or option_status == 'reference' %} transport-option--preferred{% endif %}">
                 <div class="transport-option__top"><strong>{{ option_title | escape }}</strong>{% if option_label %}<span class="transport-option__tag">{{ option_label | escape }}</span>{% endif %}</div>
                 {% if option_duration %}<div class="transport-option__duration">{{ option_duration | escape }}</div>{% endif %}
                 {% if option_cost or option_comfort or option_frequency or option_connection_risk %}
