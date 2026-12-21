@@ -203,3 +203,24 @@ def test_egypt_flight_options_show_routes_stops_and_research_limits():
     assert "não são horários ou tarifas confirmados" in egypt
     assert "bilhete único" in egypt.lower()
     assert "self-transfer" in egypt.lower()
+
+
+def test_egypt_seasonal_comparison_uses_shared_visual_component_and_preserves_financial_detail():
+    content = Path("trips/egito.md").read_text(encoding="utf-8")
+    assert "#### Comparativo sazonal — fevereiro–março de 2027 x outubro–novembro de 2027" in content
+    assert "{% include trip/seasonal-comparison.html" in content
+    assert 'primary_title="Fevereiro–março/2027"' in content
+    assert 'alternative_title="Outubro–novembro/2027"' in content
+    assert "Ramadã esperado" in content
+    assert "Khamsin" in content
+    assert "Novembro oferece conforto térmico superior em Luxor, Aswan e Abu Simbel" in content
+    assert "Tabela histórica de provisões por temporada" in content
+    assert "R$ 37.200–54.000" in content
+    assert "R$ 38.100–55.700" in content
+
+
+def test_planning_skill_requires_shared_seasonal_cards_inside_eligible_itinerary():
+    content = Path("docs/Skill_Planejamento_Inteligente_de_Viagens.md").read_text(encoding="utf-8")
+    assert "trip/seasonal-comparison.html" in content
+    assert "dois cards paralelos" in content
+    assert "dentro de “Orçamento detalhado e premissas”" in content
