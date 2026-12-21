@@ -215,7 +215,7 @@ def test_egypt_seasonal_comparison_is_public_inside_budget_section_and_keeps_cal
     internal_budget = content[internal_heading:]
 
     assert public_start < budget_heading < public_end
-    assert "#### Comparativo sazonal" in public_budget
+    assert "### Comparativo sazonal" in public_budget
     assert "{% include trip/seasonal-comparison.html" in public_budget
     assert "R$ 37.200–54.000" in public_budget
     assert "R$ 38.100–55.700" in public_budget
@@ -236,9 +236,9 @@ def test_egypt_seasonal_comparison_is_public_inside_budget_section_and_keeps_cal
 
 def test_morocco_budget_is_a_concise_public_section_with_visual_summary_first():
     content = Path("trips/marrocos.md").read_text(encoding="utf-8")
-    budget_heading = content.index("### Orçamento")
+    budget_heading = content.index("## Orçamento")
     panel = content.index('<div class="trip-budget-panel">', budget_heading)
-    seasonal_heading = content.index("#### Comparativo sazonal", budget_heading)
+    seasonal_heading = content.index("### Comparativo sazonal", budget_heading)
     public_start = content.rindex("<!-- PUBLIC:START -->", 0, budget_heading)
     public_end = content.index("<!-- PUBLIC:END -->", budget_heading)
     public_budget = content[budget_heading:public_end]
@@ -330,3 +330,62 @@ def test_morocco_budget_uses_estimates_for_food_circuit_and_meknes_day_trip():
     assert "padrão superior e banheiro privativo a confirmar" in public_budget
     assert "Do It in Morocco" in public_budget
     assert "A recalcular" not in public_budget
+
+
+def test_egypt_and_morocco_share_semantic_heading_levels_for_contracting_and_budget():
+    egypt = Path("trips/egito.md").read_text(encoding="utf-8")
+    morocco = Path("trips/marrocos.md").read_text(encoding="utf-8")
+    for content in (egypt, morocco):
+        assert re.search(r"(?m)^#### Contratação e reconfirmação$", content)
+        assert re.search(r"(?m)^## Orçamento$", content)
+        assert re.search(r"(?m)^### Comparativo sazonal$", content)
+    assert not re.search(r"(?m)^#{3,4} Orçamento$", morocco)
+    assert not re.search(r"(?m)^#### Comparativo sazonal$", morocco)
+
+
+def test_budget_category_cards_use_shared_component_and_semantic_icons():
+    component = Path("_includes/trip/budget-category.html").read_text(encoding="utf-8")
+    assert 'class="trip-budget-category"' in component
+    assert 'class="trip-budget-category__heading"' in component
+    assert 'aria-hidden="true"' in component
+    assert 'include.icon' in component
+
+    expectations = {
+        "trips/egito.md": {
+            "Passagens internacionais": "route.svg",
+            "Hospedagem": "bed.svg",
+            "Transporte interno": "bus.svg",
+            "Alimentação": "utensils.svg",
+            "Atrações e excursões": "ticket.svg",
+            "Seguro-viagem": "shield-check.svg",
+            "Vistos": "book-open.svg",
+            "Internet, gorjetas e despesas": "phone.svg",
+        },
+        "trips/marrocos.md": {
+            "Voos multi-city": "route.svg",
+            "Circuito compartilhado": "route.svg",
+            "Hospedagem": "bed.svg",
+            "Alimentação": "utensils.svg",
+            "Trens e mobilidade": "train.svg",
+            "Meknes + Volubilis": "map-pin.svg",
+            "Atrações": "ticket.svg",
+            "Seguro-viagem": "shield-check.svg",
+            "Despesas e gorjetas": "credit-card.svg",
+        },
+    }
+    for path, categories in expectations.items():
+        content = Path(path).read_text(encoding="utf-8")
+        for label, icon in categories.items():
+            assert f'label="{label}"' in content
+            assert f'icon="{icon}"' in content
+        assert content.count("{% include trip/budget-category.html") == len(categories)
+
+
+def test_trip_fact_icons_are_keyed_and_rendered_by_the_shared_indicator():
+    facts = Path("_includes/trip/trip-facts.html").read_text(encoding="utf-8")
+    indicator = Path("_includes/components/indicator.html").read_text(encoding="utf-8")
+    assert 'fact_order = "duration|accommodation|base-cities|period|origin-return|budget"' in facts
+    assert "fact_icons =" in facts
+    assert "icon=indicator_icon" in facts
+    assert 'class="atlas-indicator__icon"' in indicator
+    assert 'aria-hidden="true"' in indicator
