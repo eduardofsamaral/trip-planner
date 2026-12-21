@@ -32,33 +32,40 @@ def test_food_cards_use_one_stable_subsection_vocabulary():
         assert field_values(card, "where_title") == ["Onde encontrar"]
 
 
-def test_restaurant_cards_keep_practical_sections_separate_and_ordered():
+def test_restaurant_cards_use_semantic_fields_and_fixed_order():
     cards = [
         block
         for _, source in all_trip_sources()
         for block in include_blocks(source, "restaurant-card")
     ]
     assert cards, "Expected at least one RestaurantCard in trip sources"
-    for card in cards:
-        assert field_values(card, "detail1_title") == ["Oferta e menu"]
-        assert field_values(card, "detail2_title") == ["Preços"]
-        assert field_values(card, "detail3_title") == ["Funcionamento"]
-        contact = field_values(card, "contact_title") or field_values(card, "where_title") or (
-            ["Endereço e contato"] if field_values(card, "detail4_title") == ["Endereço e contato"] else []
-        )
-        assert contact == ["Endereço e contato"]
-        payment = field_values(card, "detail5_title") or (
-            field_values(card, "detail4_title") if field_values(card, "detail4_title") == ["Pagamento"] else []
-        )
-        assert payment == ["Pagamento"]
-        assert (
-            field_values(card, "detail6_title") == ["Fontes e canais"]
-            or "sources_content=" in card
-        )
+    semantic_fields = (
+        "menu_content",
+        "pricing_content",
+        "opening_hours_content",
+        "payment_content",
+        "contact_content",
+        "sources_content",
+    )
     renderer = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
-    assert renderer.index("restaurant_contact_content") < renderer.index("include.detail4_title")
-    assert renderer.index("include.detail4_title") < renderer.index("include.detail5_title")
-    assert renderer.index("include.detail5_title") < renderer.index("include.detail6_title")
+    positions = [renderer.index(f"include.{field}") for field in semantic_fields]
+    assert positions == sorted(positions)
+    for card in cards:
+        for legacy in ("detail1_title", "detail2_title", "detail3_title", "detail4_title",
+                       "detail5_title", "detail6_title", "detail1_content", "detail2_content",
+                       "detail3_content", "detail4_content", "detail5_content", "detail6_content",
+                       "where_title", "where_content"):
+            assert not re.search(rf"\\b{legacy}\\s*=", card), legacy
+        assert any(field_values(card, field) for field in semantic_fields)
+    for field, title in (
+        ("menu_content", "Oferta e menu"),
+        ("pricing_content", "Preços"),
+        ("opening_hours_content", "Funcionamento"),
+        ("payment_content", "Pagamento"),
+        ("contact_content", "Endereço e contato"),
+        ("sources_content", "Fontes e canais"),
+    ):
+        assert f'title="{title}"' in renderer
 
 
 def test_experience_cards_use_canonical_titles_in_canonical_order():
