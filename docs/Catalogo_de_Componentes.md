@@ -392,6 +392,8 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 
 ## Histórico
 
+- **3.2 — 21/12/2026:** documenta a API semântica de VisitCard, incluindo campos de percurso, condições, precauções, integração e coleção estruturada de alternativas de transporte.
+
 - **2.8 — 18/12/2026:** registra VisitGroupChapter como padrão de cabeçalho para painéis de cidade-base e circuito itinerante, com hierarquia H3 e metadados contextuais.
 - **2.5 — 18/12/2026:** restringe API de InfoSection a modifier único, slot HTML explícito e classes internas para título/conteúdo.
 - **1.8 — 17/12/2026:** extrai `TripFacts` como componente de domínio composto por seis instâncias do `Indicator` compartilhado, com chaves semânticas e grade responsiva.
