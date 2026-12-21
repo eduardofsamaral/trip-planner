@@ -238,7 +238,7 @@ Quando houver duas janelas relevantes e dados suficientes para compará-las, apr
 
 O cabeçalho de cada card identifica período, classificação (principal ou alternativa) e janela de referência. Ao final, apresentar a decisão sazonal e a condição em que a alternativa faria sentido. Não repetir orçamento completo nem lista de atrações; fontes, datas de consulta e ressalvas permanecem nas seções próprias. Em telas estreitas, empilhar os cards sem alterar a ordem dos critérios. Não produzir comparativo quando os dados forem insuficientes ou a segunda janela não for uma alternativa real.
 
-A implementação usa o include compartilhado `trip/seasonal-comparison.html`; os critérios e textos continuam no documento da viagem, como fonte de verdade. Toda aparência consome tokens do Design System, sem valores visuais locais.
+A implementação usa o include compartilhado `trip/seasonal-comparison.html`; os critérios e textos continuam no documento da viagem, como fonte de verdade. Toda aparência consome tokens do Design System, sem valores visuais locais. Quando o comparativo sazonal completo for aplicável pelo limiar definido na Skill de Planejamento Inteligente, o comparativo visual integra o Bloco C, na seção de orçamento detalhado, acompanhado das premissas financeiras, fontes e ressalvas.
 
 ## 5. Front matter e indicadores
 
