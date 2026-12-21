@@ -569,6 +569,17 @@ observar como as três pirâmides, os templos e a Esfinge formam um mesmo territ
 {% capture attraction_1_detail_6 %}
 <p>O Ministério do Turismo e Antiguidades informa <strong>07h–17h, diariamente</strong>, horário também indicado na tabela oficial de ingressos. A última entrada não é informada separadamente de forma inequívoca; não planejar a chegada perto do fechamento. Reconfirmar o horário e eventuais regras de acesso antes da visita. <a href="https://egymonuments.gov.eg/archaeological-sites/giza-plateau/">Ministério — Planalto de Gizé</a> · <a href="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf">Tabela oficial de ingressos e horários (PDF)</a>.</p>
 {% endcapture %}
+{% capture experience_egypt_indicators_01 %}
+id=duration|value=3–5 h|note=Sem contar trânsito e transfer|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=Diariamente · 07h–17h|note=Última entrada não informada separadamente|icon=/assets/icons/clock.svg
+||
+id=best_time|value=Na abertura|note=Preferir manhã cedo; fevereiro–março tende a ser mais ameno que o verão|icon=/assets/icons/sunrise.svg
+||
+id=admission|value=EGP 700|note=Adulto estrangeiro; acesso geral ao planalto. Quéops: + EGP 1.000 (opcional)|icon=/assets/icons/ticket.svg
+||
+id=physical_effort|value=Exigente|note=Areia, desníveis, sol e caminhadas|icon=/assets/icons/footsteps.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="6"
   title="Planalto de Gizé e Esfinge"
@@ -578,41 +589,16 @@ observar como as três pirâmides, os templos e a Esfinge formam um mesmo territ
   image_caption=attraction_1_caption
   intro=attraction_1_intro
   essential=attraction_1_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="3–5 h"
-  stat1_note="Sem contar trânsito e transfer"
-  stat2_label="Esforço físico"
-  stat2_icon="/assets/icons/footsteps.svg"
-  stat2_value="Exigente"
-  stat2_note="Areia, desníveis, sol e caminhadas"
-  stat3_label="Quando visitar"
-  stat3_icon="/assets/icons/sunrise.svg"
-  stat3_value="Na abertura"
-  stat3_note="Preferir manhã cedo; fevereiro–março tende a ser mais ameno que o verão"
-  stat4_label="Ingresso"
-  stat4_icon="/assets/icons/ticket.svg"
-  stat4_value="EGP 700"
   action_url="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf"
   action_label="Consultar tabela oficial de ingressos"
-  stat4_note="Adulto estrangeiro; acesso geral ao planalto. Quéops: + EGP 1.000 (opcional)"
-  stat5_label="Funcionamento"
-  stat5_icon="/assets/icons/clock.svg"
-  stat5_value="Diariamente · 07h–17h"
-  stat5_note="Última entrada não informada separadamente"
-
-  detail1_title="O que observar"
-  detail1_content=attraction_1_detail_1
-  detail2_title="Percurso e experiências"
-  detail2_content=attraction_1_detail_2
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=attraction_1_detail_3
-  detail4_title="Horário de funcionamento"
-  detail4_content=attraction_1_detail_6
-  detail5_title="Conforto e cuidados"
-  detail5_content=attraction_1_detail_4
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=attraction_1_detail_5%}
+  observation_content=attraction_1_detail_1
+  experience_content=attraction_1_detail_2
+  access_cost_content=attraction_1_detail_3
+  opening_hours_content=attraction_1_detail_6
+  comfort_safety_content=attraction_1_detail_4
+  itinerary_fit_content=attraction_1_detail_5
+  indicators=experience_egypt_indicators_01
+%}
 
 {% capture attraction_2_caption %}
 Foto: Mohamed abdelzaher, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Hall_Grand_Egyptian_museum.jpg">origem</a>.
@@ -643,6 +629,15 @@ galerias principais, escadaria monumental, objetos de Tutancâmon conforme a con
 {% capture attraction_2_detail_6 %}
 <p><strong>Complexo:</strong> 08h30–19h aos domingos, segundas, terças, quintas e sextas; 08h30–22h às quartas e sábados. <strong>Galerias:</strong> 09h–18h nos mesmos cinco dias; 09h–21h às quartas e sábados. <strong>Última entrada nas galerias:</strong> uma hora antes do fechamento (17h ou 20h, conforme o dia). Horários locais do Cairo. Conferir a data e o horário selecionado na bilheteria oficial. <a href="https://tickets.gem.eg/">Bilheteria oficial do GEM — horários e compra</a>.</p>
 {% endcapture %}
+{% capture experience_egypt_indicators_02 %}
+id=duration|value=3–4 h|note=Visita ao museu; reservar meio dia ou mais|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=Varia por dia · 08h30–22h|note=Galerias fecham às 18h ou 21h; última entrada 1 h antes|icon=/assets/icons/clock.svg
+||
+id=admission|value=EGP 1.830|note=Referência registrada desde 01/11/2026; reconfirmar no checkout oficial|icon=/assets/icons/ticket.svg
+||
+id=physical_effort|value=Caminhada extensa|note=Galerias e escadaria monumental; pausas ajudam a dosar o percurso|icon=/assets/icons/footsteps.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="6"
   title="Grande Museu Egípcio (GEM)"
@@ -652,37 +647,16 @@ galerias principais, escadaria monumental, objetos de Tutancâmon conforme a con
   image_caption=attraction_2_caption
   intro=attraction_2_intro
   essential=attraction_2_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="3–4 h"
-  stat1_note="Visita ao museu; reservar meio dia ou mais"
-  stat2_label="Esforço físico"
-  stat2_icon="/assets/icons/footsteps.svg"
-  stat2_value="Caminhada extensa"
-  stat2_note="Galerias e escadaria monumental; pausas ajudam a dosar o percurso"
-  stat3_label="Ingresso"
-  stat3_icon="/assets/icons/ticket.svg"
-  stat3_value="EGP 1.830"
   action_url="https://tickets.gem.eg/"
   action_label="Ingressos e horários oficiais"
-  stat3_note="Referência registrada desde 01/11/2026; reconfirmar no checkout oficial"
-  stat4_label="Funcionamento"
-  stat4_icon="/assets/icons/clock.svg"
-  stat4_value="Varia por dia · 08h30–22h"
-  stat4_note="Galerias fecham às 18h ou 21h; última entrada 1 h antes"
-
-  detail1_title="O que observar"
-  detail1_content=attraction_2_detail_1
-  detail2_title="Percurso e experiências"
-  detail2_content=attraction_2_detail_2
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=attraction_2_detail_3
-  detail4_title="Horário de funcionamento"
-  detail4_content=attraction_2_detail_6
-  detail5_title="Conforto e cuidados"
-  detail5_content=attraction_2_detail_4
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=attraction_2_detail_5%}
+  observation_content=attraction_2_detail_1
+  experience_content=attraction_2_detail_2
+  access_cost_content=attraction_2_detail_3
+  opening_hours_content=attraction_2_detail_6
+  comfort_safety_content=attraction_2_detail_4
+  itinerary_fit_content=attraction_2_detail_5
+  indicators=experience_egypt_indicators_02
+%}
 
 ##### Cairo histórico
 
@@ -713,6 +687,15 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
 {% capture attraction_4_detail_6 %}
 <p><strong>Cidadela:</strong> 08h–17h, diariamente, conforme o Ministério do Turismo e Antiguidades. A última entrada não é informada separadamente. Mesquitas, museus e edifícios internos podem ter horários ou acessos próprios; confirmar quais estarão abertos no dia. “Cairo histórico” não é um único recinto com horário uniforme: verificar individualmente cada monumento incluído no passeio. <a href="https://egymonuments.gov.eg/archaeological-sites/cairo-citadel/">Ministério — Cidadela do Cairo</a>.</p>
 {% endcapture %}
+{% capture experience_egypt_indicators_03 %}
+id=duration|value=2–3 h|note=Tempo na Cidadela; deslocamento e passeio pelo Cairo histórico à parte|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=Cidadela · diariamente 08h–17h|note=Monumentos do Cairo histórico têm horários próprios|icon=/assets/icons/clock.svg
+||
+id=admission|value=EGP 550|note=Tarifa estrangeiro na tabela ministerial consultada; conferir inclusões|icon=/assets/icons/ticket.svg
+||
+id=physical_effort|value=Moderado (estimativa)|note=Pátios, edifícios e circulação a pé; confirmar acessos internos|icon=/assets/icons/footsteps.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="6"
   title="Cidadela de Saladino e Cairo histórico"
@@ -722,35 +705,14 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
   image_caption=attraction_4_caption
   intro=attraction_4_intro
   essential=attraction_4_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="2–3 h"
-  stat1_note="Tempo na Cidadela; deslocamento e passeio pelo Cairo histórico à parte"
-  stat2_label="Esforço físico"
-  stat2_icon="/assets/icons/footsteps.svg"
-  stat2_value="Moderado (estimativa)"
-  stat2_note="Pátios, edifícios e circulação a pé; confirmar acessos internos"
-  stat3_label="Ingresso"
-  stat3_icon="/assets/icons/ticket.svg"
-  stat3_value="EGP 550"
-  stat3_note="Tarifa estrangeiro na tabela ministerial consultada; conferir inclusões"
-  stat4_label="Funcionamento"
-  stat4_icon="/assets/icons/clock.svg"
-  stat4_value="Cidadela · diariamente 08h–17h"
-  stat4_note="Monumentos do Cairo histórico têm horários próprios"
-
-  detail1_title="O que observar"
-  detail1_content=attraction_4_detail_1
-  detail2_title="Percurso e experiências"
-  detail2_content=attraction_4_detail_2
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=attraction_4_detail_3
-  detail4_title="Horário de funcionamento"
-  detail4_content=attraction_4_detail_6
-  detail5_title="Conforto e cuidados"
-  detail5_content=attraction_4_detail_4
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=attraction_4_detail_5%}
+  observation_content=attraction_4_detail_1
+  experience_content=attraction_4_detail_2
+  access_cost_content=attraction_4_detail_3
+  opening_hours_content=attraction_4_detail_6
+  comfort_safety_content=attraction_4_detail_4
+  itinerary_fit_content=attraction_4_detail_5
+  indicators=experience_egypt_indicators_03
+%}
 
 #### Bate-voltas e excursões desde Cairo/Gizé
 
@@ -844,6 +806,15 @@ complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em M
 {% capture attraction_3_detail_6 %}
 <p>O horário publicado para Saqqara é 08h–16h, diariamente, conforme o Ministério do Turismo e Antiguidades. A última entrada e o horário de Mênfis devem ser confirmados com as autoridades locais ou operador antes da visita. <a href="https://egymonuments.gov.eg/archaeological-sites/saqqara">Ministério — Saqqara</a> · <a href="https://egymonuments.gov.eg/en/world-heritage/memphis-and-its-necropolis/">Ministério — Memphis e sua necrópole</a>.</p>
 {% endcapture %}
+{% capture experience_egypt_indicators_04 %}
+id=duration|value=Dia inteiro|note=Inclui deslocamentos desde Cairo e visitas aos dois sítios|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=Saqqara · diariamente 08h–16h|note=Mênfis: horário específico não confirmado|icon=/assets/icons/clock.svg
+||
+id=admission|value=EGP 1.400|note=Bilhete all-inclusive de Saqqara; Mênfis pode exigir bilhete separado|icon=/assets/icons/ticket.svg
+||
+id=physical_effort|value=Exigente|note=Sítios dispersos e exposição ao sol; motorista/guia facilita a sequência|icon=/assets/icons/footsteps.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
   title="Saqqara e Mênfis"
@@ -853,35 +824,14 @@ complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em M
   image_caption=attraction_3_caption
   intro=attraction_3_intro
   essential=attraction_3_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="Dia inteiro"
-  stat1_note="Inclui deslocamentos desde Cairo e visitas aos dois sítios"
-  stat2_label="Esforço físico"
-  stat2_icon="/assets/icons/footsteps.svg"
-  stat2_value="Exigente"
-  stat2_note="Sítios dispersos e exposição ao sol; motorista/guia facilita a sequência"
-  stat3_label="Ingresso"
-  stat3_icon="/assets/icons/ticket.svg"
-  stat3_value="EGP 1.400"
-  stat3_note="Bilhete all-inclusive de Saqqara; Mênfis pode exigir bilhete separado"
-  stat4_label="Funcionamento"
-  stat4_icon="/assets/icons/clock.svg"
-  stat4_value="Saqqara · diariamente 08h–16h"
-  stat4_note="Mênfis: horário específico não confirmado"
-
-  detail1_title="O que observar"
-  detail1_content=attraction_3_detail_1
-  detail2_title="Percurso e experiências"
-  detail2_content=attraction_3_detail_2
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=attraction_3_detail_3
-  detail4_title="Horário de funcionamento"
-  detail4_content=attraction_3_detail_6
-  detail5_title="Conforto e cuidados"
-  detail5_content=attraction_3_detail_4
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=attraction_3_detail_5%}
+  observation_content=attraction_3_detail_1
+  experience_content=attraction_3_detail_2
+  access_cost_content=attraction_3_detail_3
+  opening_hours_content=attraction_3_detail_6
+  comfort_safety_content=attraction_3_detail_4
+  itinerary_fit_content=attraction_3_detail_5
+  indicators=experience_egypt_indicators_04
+%}
 
 #### Gastronomia
 
@@ -1099,6 +1049,15 @@ pavilhões, colunatas, relevos e paisagem da ilha.
 {% capture attraction_8_detail_6 %}
 <p><strong>07h–16h, diariamente</strong>, conforme o Ministério do Turismo e Antiguidades. Esse é o horário do sítio; a travessia de barco até a ilha depende dos operadores e das condições locais. A última entrada não é publicada separadamente. Confirmar horário do barco de ida e, principalmente, o último retorno à margem antes de embarcar. <a href="https://egymonuments.gov.eg/en/archaeological-sites/philae">Ministério — Philae</a>.</p>
 {% endcapture %}
+{% capture experience_egypt_indicators_05 %}
+id=duration|value=2–3 h|note=Inclui embarque e visita; espera do barco pode variar|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=Diariamente · 07h–16h|note=Barco tem operação e retorno próprios|icon=/assets/icons/clock.svg
+||
+id=best_time|value=Outubro–março|note=Preferir manhã ou fim da tarde|icon=/assets/icons/sunrise.svg
+||
+id=physical_effort|value=Moderado|note=Barco obrigatório, escadas, embarcadouro e piso irregular|icon=/assets/icons/footsteps.svg
+{% endcapture %}
 {% include trip/experience-card.html
   title="Templo de Philae"
   priority="must-see"
@@ -1107,35 +1066,14 @@ pavilhões, colunatas, relevos e paisagem da ilha.
   image_caption=attraction_8_caption
   intro=attraction_8_intro
   essential=attraction_8_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="2–3 h"
-  stat1_note="Inclui embarque e visita; espera do barco pode variar"
-  stat2_label="Esforço físico"
-  stat2_icon="/assets/icons/footsteps.svg"
-  stat2_value="Moderado"
-  stat2_note="Barco obrigatório, escadas, embarcadouro e piso irregular"
-  stat3_label="Quando visitar"
-  stat3_icon="/assets/icons/sunrise.svg"
-  stat3_value="Outubro–março"
-  stat3_note="Preferir manhã ou fim da tarde"
-  stat4_label="Funcionamento"
-  stat4_icon="/assets/icons/clock.svg"
-  stat4_value="Diariamente · 07h–16h"
-  stat4_note="Barco tem operação e retorno próprios"
-
-  detail1_title="O que observar"
-  detail1_content=attraction_8_detail_1
-  detail2_title="Percurso e experiências"
-  detail2_content=attraction_8_detail_2
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=attraction_8_detail_3
-  detail4_title="Horário de funcionamento"
-  detail4_content=attraction_8_detail_6
-  detail5_title="Conforto e cuidados"
-  detail5_content=attraction_8_detail_4
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=attraction_8_detail_5%}
+  observation_content=attraction_8_detail_1
+  experience_content=attraction_8_detail_2
+  access_cost_content=attraction_8_detail_3
+  opening_hours_content=attraction_8_detail_6
+  comfort_safety_content=attraction_8_detail_4
+  itinerary_fit_content=attraction_8_detail_5
+  indicators=experience_egypt_indicators_05
+%}
 
 
 #### Bate-voltas e excursões desde Aswan
@@ -1230,6 +1168,13 @@ Fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
 {% capture abu_hours %}
 <p><strong>Horário publicado pelo Ministério: 06h–17h, diariamente.</strong> O portal oficial de venda informa última entrada às 16h no horário de inverno. Não tratar 17h como horário de última admissão: planejar chegada até 16h e reconfirmar a regra na data da visita. <a href="https://egymonuments.gov.eg/archaeological-sites/abu-simbel/">Ministério — Abu Simbel</a> · <a href="https://egymonuments.com/locations/details/AbuSimbel">Portal oficial — horário e última entrada</a>.</p>
 {% endcapture %}
+{% capture experience_egypt_indicators_06 %}
+id=duration|value=1 h 30 min–2 h|note=Tempo no sítio; deslocamento desde Aswan é apresentado acima|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=Diariamente · 06h–17h|note=Última entrada pode ocorrer antes do fechamento|icon=/assets/icons/clock.svg
+||
+id=physical_effort|value=Moderado (estimativa)|note=Percurso no complexo; estrada longa não incluída neste indicador|icon=/assets/icons/footsteps.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
   title="Abu Simbel — templos de Ramsés II e Nefertari"
@@ -1239,27 +1184,12 @@ Fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e
   image_caption=abu_caption
   intro=abu_intro
   essential=abu_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="1 h 30 min–2 h"
-  stat1_note="Tempo no sítio; deslocamento desde Aswan é apresentado acima"
-  stat2_label="Esforço físico"
-  stat2_icon="/assets/icons/footsteps.svg"
-  stat2_value="Moderado (estimativa)"
-  stat2_note="Percurso no complexo; estrada longa não incluída neste indicador"
-  stat3_label="Funcionamento"
-  stat3_icon="/assets/icons/clock.svg"
-  stat3_value="Diariamente · 06h–17h"
-  stat3_note="Última entrada pode ocorrer antes do fechamento"
-
-  detail1_title="O que observar"
-  detail1_content=abu_observation
-  detail2_title="Acesso, ingressos e custo"
-  detail2_content=abu_access
-  detail3_title="Horário de funcionamento"
-  detail3_content=abu_hours
-  detail4_title="Conforto e cuidados"
-  detail4_content=abu_care%}
+  observation_content=abu_observation
+  access_cost_content=abu_access
+  opening_hours_content=abu_hours
+  comfort_safety_content=abu_care
+  indicators=experience_egypt_indicators_06
+%}
 
 ##### Edfu e Kom Ombo
 
@@ -1546,6 +1476,15 @@ avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições.
 {% capture attraction_5_detail_6 %}
 <p><strong>06h–17h, diariamente</strong>, conforme o Ministério do Turismo e Antiguidades. A página não publica uma última entrada separada; não planejar chegada no horário de fechamento. Confirmar eventuais alterações sazonais e acessos a áreas específicas. <a href="https://egymonuments.gov.eg/en/archaeological-sites/karnak/">Ministério — Karnak</a>.</p>
 {% endcapture %}
+{% capture experience_egypt_indicators_07 %}
+id=duration|value=2–3 h|note=Visita ao complexo|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=Diariamente · 06h–17h|note=Última entrada não informada|icon=/assets/icons/clock.svg
+||
+id=best_time|value=Outubro–março|note=Preferir início da manhã; tardes de abril a setembro são menos favoráveis|icon=/assets/icons/sunrise.svg
+||
+id=physical_effort|value=Exigente|note=Caminhada extensa em área aberta e piso irregular|icon=/assets/icons/footsteps.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="6"
   title="Karnak"
@@ -1555,35 +1494,14 @@ avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições.
   image_caption=attraction_5_caption
   intro=attraction_5_intro
   essential=attraction_5_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="2–3 h"
-  stat1_note="Visita ao complexo"
-  stat2_label="Esforço físico"
-  stat2_icon="/assets/icons/footsteps.svg"
-  stat2_value="Exigente"
-  stat2_note="Caminhada extensa em área aberta e piso irregular"
-  stat3_label="Quando visitar"
-  stat3_icon="/assets/icons/sunrise.svg"
-  stat3_value="Outubro–março"
-  stat3_note="Preferir início da manhã; tardes de abril a setembro são menos favoráveis"
-  stat4_label="Funcionamento"
-  stat4_icon="/assets/icons/clock.svg"
-  stat4_value="Diariamente · 06h–17h"
-  stat4_note="Última entrada não informada"
-
-  detail1_title="O que observar"
-  detail1_content=attraction_5_detail_1
-  detail2_title="Percurso e experiências"
-  detail2_content=attraction_5_detail_2
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=attraction_5_detail_3
-  detail4_title="Horário de funcionamento"
-  detail4_content=attraction_5_detail_6
-  detail5_title="Conforto e cuidados"
-  detail5_content=attraction_5_detail_4
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=attraction_5_detail_5%}
+  observation_content=attraction_5_detail_1
+  experience_content=attraction_5_detail_2
+  access_cost_content=attraction_5_detail_3
+  opening_hours_content=attraction_5_detail_6
+  comfort_safety_content=attraction_5_detail_4
+  itinerary_fit_content=attraction_5_detail_5
+  indicators=experience_egypt_indicators_07
+%}
 
 {% capture attraction_6_caption %}
 Foto: Ghada abd Elmohsen, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Luxor-temple.jpg">origem</a>.
@@ -1614,6 +1532,13 @@ pátios, colunatas, relevos e iluminação noturna, quando disponível.
 {% capture attraction_6_detail_6 %}
 <p><strong>07h–20h, diariamente</strong>, conforme o Ministério do Turismo e Antiguidades. A última entrada não aparece separada do horário de fechamento. Confirmar no dia, sobretudo para visitas noturnas ou durante feriados e Ramadan. <a href="https://egymonuments.gov.eg/en/monuments/luxor-temple">Ministério — Templo de Luxor</a>.</p>
 {% endcapture %}
+{% capture experience_egypt_indicators_08 %}
+id=duration|value=1–2 h|note=Visita ao templo; operação noturna depende do dia|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=Diariamente · 07h–20h|note=Última entrada não informada|icon=/assets/icons/clock.svg
+||
+id=physical_effort|value=Moderado (estimativa)|note=Percurso a pé por pátios e colunatas|icon=/assets/icons/footsteps.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="6"
   title="Templo de Luxor"
@@ -1623,31 +1548,14 @@ pátios, colunatas, relevos e iluminação noturna, quando disponível.
   image_caption=attraction_6_caption
   intro=attraction_6_intro
   essential=attraction_6_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="1–2 h"
-  stat1_note="Visita ao templo; operação noturna depende do dia"
-  stat2_label="Esforço físico"
-  stat2_icon="/assets/icons/footsteps.svg"
-  stat2_value="Moderado (estimativa)"
-  stat2_note="Percurso a pé por pátios e colunatas"
-  stat3_label="Funcionamento"
-  stat3_icon="/assets/icons/clock.svg"
-  stat3_value="Diariamente · 07h–20h"
-  stat3_note="Última entrada não informada"
-
-  detail1_title="O que observar"
-  detail1_content=attraction_6_detail_1
-  detail2_title="Percurso e experiências"
-  detail2_content=attraction_6_detail_2
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=attraction_6_detail_3
-  detail4_title="Horário de funcionamento"
-  detail4_content=attraction_6_detail_6
-  detail5_title="Conforto e cuidados"
-  detail5_content=attraction_6_detail_4
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=attraction_6_detail_5%}
+  observation_content=attraction_6_detail_1
+  experience_content=attraction_6_detail_2
+  access_cost_content=attraction_6_detail_3
+  opening_hours_content=attraction_6_detail_6
+  comfort_safety_content=attraction_6_detail_4
+  itinerary_fit_content=attraction_6_detail_5
+  indicators=experience_egypt_indicators_08
+%}
 
 ##### Margem oeste
 
@@ -1678,6 +1586,15 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 {% capture attraction_7_detail_6 %}
 <p><strong>Vale dos Reis:</strong> 06h–17h, diariamente, conforme a página oficial consultada. <strong>Templo de Hatshepsut:</strong> 06h–17h, diariamente. A última entrada não é publicada separadamente nas páginas consultadas. Bilhetes especiais e tumbas individuais podem ter disponibilidade e regras próprias. <a href="https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings/">Ministério — Vale dos Reis</a> · <a href="https://egymonuments.gov.eg/monuments/hatshepsut-temple">Ministério — Templo de Hatshepsut</a>.</p>
 {% endcapture %}
+{% capture experience_egypt_indicators_09 %}
+id=duration|value=4–5 h|note=Visita aos sítios; transfers podem ampliar para dia inteiro|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=Diariamente · 06h–17h|note=Última entrada não informada|icon=/assets/icons/clock.svg
+||
+id=best_time|value=Outubro–março|note=Saída cedo; abril avançado e verão são menos confortáveis|icon=/assets/icons/sunrise.svg
+||
+id=physical_effort|value=Exigente|note=Terreno irregular, rampas, escadas e exposição solar|icon=/assets/icons/footsteps.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="6"
   title="Vale dos Reis e Templo de Hatshepsut"
@@ -1687,35 +1604,14 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
   image_caption=attraction_7_caption
   intro=attraction_7_intro
   essential=attraction_7_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="4–5 h"
-  stat1_note="Visita aos sítios; transfers podem ampliar para dia inteiro"
-  stat2_label="Esforço físico"
-  stat2_icon="/assets/icons/footsteps.svg"
-  stat2_value="Exigente"
-  stat2_note="Terreno irregular, rampas, escadas e exposição solar"
-  stat3_label="Quando visitar"
-  stat3_icon="/assets/icons/sunrise.svg"
-  stat3_value="Outubro–março"
-  stat3_note="Saída cedo; abril avançado e verão são menos confortáveis"
-  stat4_label="Funcionamento"
-  stat4_icon="/assets/icons/clock.svg"
-  stat4_value="Diariamente · 06h–17h"
-  stat4_note="Última entrada não informada"
-
-  detail1_title="O que observar"
-  detail1_content=attraction_7_detail_1
-  detail2_title="Percurso e experiências"
-  detail2_content=attraction_7_detail_2
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=attraction_7_detail_3
-  detail4_title="Horário de funcionamento"
-  detail4_content=attraction_7_detail_6
-  detail5_title="Conforto e cuidados"
-  detail5_content=attraction_7_detail_4
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=attraction_7_detail_5%}
+  observation_content=attraction_7_detail_1
+  experience_content=attraction_7_detail_2
+  access_cost_content=attraction_7_detail_3
+  opening_hours_content=attraction_7_detail_6
+  comfort_safety_content=attraction_7_detail_4
+  itinerary_fit_content=attraction_7_detail_5
+  indicators=experience_egypt_indicators_09
+%}
 
 
 
