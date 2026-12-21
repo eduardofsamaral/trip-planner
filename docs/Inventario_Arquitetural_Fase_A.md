@@ -488,6 +488,8 @@ Na branch analisada, a cobertura encontrada é:
 
 Os 14 roteiros sem publication: "marked" também não têm layout: trip no front matter observado. Por isso, não se deve concluir apenas com este levantamento que seus corpos são publicados como páginas completas: o script os deixa intactos, mas a inclusão efetiva no site depende das regras de descoberta, dos layouts/defaults e dos links/canais de navegação. Esse ponto permanece como verificação específica do build e do DOM. O inventário não recomenda marcar ou filtrar esses documentos automaticamente: seus estados incluem ideias, avaliações e roteiros em planejamento, e publicação não pode ser inferida do fato de o arquivo existir.
 
+**Atualização da verificação:** a execução de build descrita na seção 23 confirmou que os 14 arquivos geram páginas HTML e que seus corpos Markdown aparecem no DOM pelo layout geral, sem filtragem `PUBLIC`. Isso comprova a geração no artefato; não comprova que o deploy de produção correspondente ocorreu nem autoriza alterar o status editorial.
+
 ### 16.3 Transformações editoriais no artefato publicado
 
 Depois da seleção dos blocos, prepare_editorial_headings aplica três transformações:
@@ -563,7 +565,7 @@ Não usar igualdade literal de texto como única prova: componentes podem conden
 
 - Executar o pipeline real em ambiente controlado e capturar os artefatos intermediários e o DOM dos dois pilotos.
 - Construir a matriz de paridade de Egito e Marrocos, incluindo front matter, blocos públicos, headings, links, tabs, disclosures, indicadores, imagens, mapas e conteúdo de cartões.
-- Verificar a descoberta/publicação efetiva dos 14 documentos sem layout: trip e sem publication: marked, sem alterar seus status ou presumir que devam ser publicados.
+- Verificação do build dos 14 documentos sem layout: trip e sem publication: marked concluída; conferir a seção 23. A decisão editorial de manter, filtrar ou retirar essas páginas continua pendente e exige aprovação.
 - Expandir a validação DOM por contratos e fixtures sintéticas independentes dos nomes e headings dos pilotos.
 - Identificar IDs fixos, âncoras, condições de renderização e dependências externas.
 - Mapear o conteúdo de cada componente até os tokens e variantes do Design System; não tratar classes CSS ou snapshots como prova suficiente do contrato visual.
@@ -1128,7 +1130,7 @@ As quatro chamadas usam os campos de conteúdo nomeados reconhecidos pelo render
 - Em Koshary Abou Tarek, o campo reúne referências editoriais e um perfil comercial complementar, além de uma observação sobre fotografia não incorporada por licença não identificada. A chamada não fornece `sources_content`.
 - Em Nubian Dreams, o campo contém um link para galeria externa, com ressalva de que não foi incorporada por direitos de reutilização não identificados; a chamada também fornece `sources_content` separado.
 
-**Classificação:** omissão de apresentação confirmada para o conteúdo de `links_html`, não falso positivo lexical. Não remover nem transferir automaticamente: avaliar cada link, finalidade, fonte, licença e possível duplicação antes de decidir se pertence a `sources_content` ou a outro campo. O contrato RestaurantCard não inclui `links_html`.
+**Classificação:** o build DOM inspecionado confirma que o conteúdo de `links_html` não aparece dentro dos cards, não se tratando de falso positivo lexical. Em Koshary Abou Tarek, as referências de Egyptian Streets, Yellow Pages e a nota sobre fotografia não aparecem na ficha. Em Nubian Dreams, o rótulo “Consultar galeria externa” não aparece, embora a mesma URL do Tripadvisor esteja presente em `sources_content`; nesse caso há sobreposição de URL, mas não da finalidade/rotulagem. Não remover nem transferir automaticamente: avaliar cada link, finalidade, fonte, licença e duplicação antes de decidir seu destino. O contrato RestaurantCard não inclui `links_html`.
 
 ### 22.6 StayCard — dez chamadas e estados de pesquisa
 
@@ -1142,7 +1144,7 @@ Distribuição de `role` observada: 7 `primary`, 4 `alternative`, 1 `conditional
 
 **Achado R-02 — `tradeoff_level` sem consumidor:** uma chamada do Egito (Centro da margem leste de Luxor) fornece `tradeoff_level="caution"`. O renderer não lê esse campo e o contrato atual não o define. Não há evidência de que ele altere a apresentação. Manter o valor-fonte até decidir se deve ser removido ou formalizado; não criar variante visual por inferência.
 
-O renderer aplica `escape` a `details`, portanto esse campo é apresentado como texto simples, não como Markdown interpretado. As quatro ocorrências atuais são texto; a definição normativa do formato de `details` continua pendente no contrato.
+O renderer aplica `escape` a `details`, portanto esse campo é apresentado como texto simples, não como Markdown interpretado. As quatro ocorrências atuais são texto; a definição normativa do formato de `details` continua pendente no contrato. O DOM do build inspecionado também confirma que `tradeoff_level="caution"` não gera texto, classe ou indicador adicional na RegionCard de Luxor; somente o conteúdo de `tradeoff` é apresentado.
 
 ### 22.8 VisaCard — dois objetos de front matter
 
@@ -1150,15 +1152,15 @@ Egito e Marrocos fornecem `visa_status` com modalidade, estado, custo, validade,
 
 **Achado R-03 — `requirement` sem consumidor:** os dois objetos também fornecem `requirement` (Egito: visto exigido; Marrocos: dispensa de visto), mas o renderer não lê esse campo. A informação pode ser parcialmente inferida de modalidade e estado, mas isso não comprova equivalência nem autoriza descartá-la. Definir se `requirement` é síntese canônica, redundância editorial ou dado que precisa de apresentação própria antes de alterar o contrato.
 
-O renderer atual não condiciona individualmente os quatro fatos nem a fonte/data/reconfirmação: ele constrói as seções diretamente. Os dois pilotos preenchem os campos, portanto não foi observada seção vazia nesta amostra; a regra universal de omissão continua pendente.
+O renderer atual não condiciona individualmente os quatro fatos nem a fonte/data/reconfirmação: ele constrói as seções diretamente. Os dois pilotos preenchem os campos, portanto não foi observada seção vazia nesta amostra. O DOM do build inspecionado confirma que os textos de `requirement` não aparecem no VisaCard. A regra universal de omissão continua pendente.
 
 ### 22.9 Quadro de achados atuais
 
 | ID | Componente/campo | Estado | Consequência / encaminhamento |
 |---|---|---|---|
-| R-01 | RestaurantCard — `links_html` | Argumento fornecido em duas chamadas e ignorado pelo renderer. | O conteúdo não chega ao DOM; revisar links e destino editorial sem apagar URLs. |
-| R-02 | RegionCard — `tradeoff_level` | Campo fornecido uma vez, fora do contrato e sem consumidor. | Não altera a saída atual; decidir formalização ou remoção em revisão própria. |
-| R-03 | VisaCard — `requirement` | Campo presente nos dois front matters, sem consumidor. | Preservar até definir sua relação com modalidade e estado. |
+| R-01 | RestaurantCard — `links_html` | Argumento fornecido em duas chamadas, ignorado pelo renderer e ausente dentro dos cards no DOM. | Em uma chamada há links únicos não apresentados; na outra, URL sobreposta a `sources_content` com rótulo/finalidade distintos. Revisar sem apagar URLs. |
+| R-02 | RegionCard — `tradeoff_level` | Campo fornecido uma vez, fora do contrato e ausente no DOM. | Não altera a saída atual; decidir formalização ou remoção em revisão própria. |
+| R-03 | VisaCard — `requirement` | Campo presente nos dois front matters, sem consumidor e ausente no DOM. | Preservar até definir sua relação com modalidade e estado. |
 | R-04 | VisitCard — campos comparativos | 20 opções sem custo, moeda, conforto, frequência, risco, fonte ou data estruturados. | Comparação permanece parcialmente narrativa; classificar dados existentes antes de estruturar. |
 | R-05 | ExperienceCard — Chouara | `admission` descreve ausência de tarifa padronizada e possível contribuição. | Revisão semântica editorial; não reclassificar automaticamente. |
 | R-06 | StayCard — estados categóricos | Dez chamadas usam `research_note`; nenhum dos três estados categóricos é preenchido. | Preservação conservadora; classificação individual depende de evidência. |
@@ -1174,3 +1176,67 @@ O renderer atual não condiciona individualmente os quatro fatos nem a fonte/dat
 5. Prosseguir para o inventário de dados estruturáveis escondidos no corpo Markdown e dos consumidores nos outros 14 roteiros.
 
 **Preservação:** esta rodada não modifica conteúdo dos roteiros, chamadas Liquid, templates, CSS, scripts, workflows, custos, datas, rotas, reservas ou decisões de viagem. Os achados são inventário e propostas de validação, não autorização de correção funcional ou migração.
+
+### 22.11 Conferência no DOM publicado pelo build de validação
+
+O artefato `github-pages` da execução `50924569113` foi baixado e inspecionado. Ele foi produzido no commit `fd28152dba56ce63c31a3dfd8220e04ddcb00b97b8febde46a8dda2d026b60b4`; a comparação com o HEAD posterior `a49a37b636f4fee847fe2216e91ef299f35585f30f5f851e952fadc9c7ee3688` mostra que a única alteração intermediária foi neste próprio documento de inventário. Fontes de viagem, includes e renderers permaneceram idênticos.
+
+- Artifact ID: `17491930619`.
+- Digest: `sha256:552318a83d34e562780babf27a154623471fdb0321acca3018c8c1ac810e23cd`.
+- O passo de build Jekyll e a validação DOM do Egito concluíram com sucesso; o artefato foi enviado. A execução foi posteriormente cancelada e o passo de publicação do site não ocorreu. Portanto, isto comprova o artefato de build, não um deploy em produção.
+- A inspeção dos cards confirma R-01, R-02 e R-03: os conteúdos dos campos sem consumidor não aparecem dentro dos componentes correspondentes no DOM.
+- Em Nubian Dreams, o link do Tripadvisor está presente por `sources_content`; a ausência no DOM refere-se ao conteúdo adicional/rotulagem de `links_html`, não à ausência absoluta daquela URL na ficha.
+
+---
+
+## 23. Cobertura real de publicação dos 16 roteiros no artefato Jekyll
+
+**Execução:** workflow `Publicar GitHub Pages`, run `50924569113`, commit `fd28152dba56ce63c31a3dfd8220e04ddcb00b97b8febde46a8dda2d026b60b4`.  
+**Artefato:** `github-pages`, ID `17491930619`, digest `sha256:552318a83d34e562780babf27a154623471fdb0321acca3018c8c1ac810e23cd`.
+
+A inspeção do arquivo Pages confirma que os **16 roteiros geraram um `trips/<slug>/index.html`**. A distinção entre os dois pilotos e os outros 14 é de layout e filtragem, não de geração do arquivo:
+
+| Grupo | Arquivos HTML | Estrutura DOM | Tratamento do corpo |
+|---|---:|---|---|
+| Egito e Marrocos | 2 | `main`, `article.trip-page` e `.trip-content` | Layout `trip`; preparação seletiva por blocos `PUBLIC`. |
+| Outros 14 roteiros | 14 | `main`; sem `article.trip-page` e sem `.trip-content` | Layout geral de Markdown; corpo do arquivo renderizado sem filtragem seletiva. |
+
+### 23.1 Roteiros gerados pelo layout geral
+
+| Roteiro | Texto visível total aproximado no HTML |
+|---|---:|
+| Adriático e Bálcãs Ocidentais | 70.509 caracteres |
+| Aurora Boreal | 28.161 |
+| Canadá | 60.266 |
+| Chile | 2.095 |
+| China | 101.008 |
+| Coreia do Sul | 50.709 |
+| Dolomitas, Cinque Terre, Suíça e Floresta Negra | 84.161 |
+| França, Normandia e Monte Saint-Michel | 7.298 |
+| Japão | 86.821 |
+| México e Yucatán | 2.297 |
+| Patagônia | 1.966 |
+| Peru | 2.030 |
+| São Petersburgo e Moscou | 2.954 |
+| Turquia | 16.928 |
+
+A contagem é texto visível extraído do HTML completo, incluindo elementos gerais do site; não deve ser interpretada como contagem exata de caracteres do corpo Markdown.
+
+### 23.2 Consequência de publicação
+
+Nos 14 arquivos sem `publication: "marked"`, o script `prepare_public_content.py` não aplica a seleção `PUBLIC:START/END`. O artefato confirma que o conteúdo do corpo é renderizado pelo layout geral. Os 14 HTMLs inspecionados não contêm os delimitadores PUBLIC, mas isso não significa que foram filtrados: os documentos não estavam submetidos ao mecanismo seletivo.
+
+**Achado P-01 — publicação integral pelo layout geral:** o build gera páginas para todos os 14 roteiros e apresenta seus corpos Markdown no DOM, inclusive documentos em estágios de ideia, avaliação ou planejamento. O mecanismo de publicação seletiva está ativo somente para Egito e Marrocos.
+
+**Classificação:** comportamento técnico confirmado e risco editorial/de publicação a deliberar. A geração de HTML no artefato não comprova deploy em produção: nesta execução, o build e a validação DOM do Egito passaram e o artefato foi carregado, mas a execução foi cancelada antes do passo de publicação do site.
+
+**Encaminhamento obrigatório:** revisar individualmente o estado editorial e a intenção de publicação dos 14 roteiros antes de qualquer deploy que os inclua. Não aplicar `publication: "marked"`, inserir delimitadores, remover páginas, mover arquivos ou alterar navegação automaticamente. A decisão deve considerar o conteúdo efetivamente presente, o estágio de cada roteiro e a política pública aprovada.
+
+### 23.3 Limites e preservação
+
+- A inspeção confirma presença dos 16 arquivos HTML no artefato e a diferença de estrutura entre os dois pilotos e os outros 14.
+- Não foi realizada auditoria linha a linha de cada corpo dos 14 roteiros para classificar todo conteúdo como público ou interno.
+- Não foi verificado o estado atual do deploy de produção por esta evidência.
+- Nenhum arquivo de viagem, status, marcador PUBLIC, layout, workflow ou configuração de publicação foi alterado.
+
+**Conclusão:** a incerteza técnica sobre a geração dos 14 arquivos foi resolvida: todos são gerados e seus corpos são renderizados sem filtragem seletiva no build inspecionado. A decisão editorial de publicação permanece aberta e deve ser tratada antes de promover esse comportamento a produção.
