@@ -232,9 +232,13 @@ A Skill de Gastronomia governa pesquisa, campos, evidência e componentes; este 
 - Representar a rota-base separadamente de opções e extensões. Não incluir destinos opcionais como se fossem parte do percurso confirmado.
 - Um mapa pode agrupar cidades próximas; rotas complexas podem exigir mapas por região ou etapa.
 
-## 4.7 Resumo de decisão sazonal
+## 4.7 Comparativo sazonal
 
-Quando houver duas janelas relevantes para visitação, apresentar um comparativo visual compacto, preferencialmente lado a lado, com apenas: janela/período, vantagens principais, desvantagens principais e recomendação. A recomendação deve indicar qual janela é preferível e em que condição a alternativa faria sentido. Não repetir a análise climática, o orçamento completo ou a lista de atrações nessa ficha; detalhes e fontes permanecem nas seções próprias. Não há obrigação de produzir comparativo quando os dados forem insuficientes ou a segunda janela não for uma alternativa real.
+Quando houver duas janelas relevantes e dados suficientes para compará-las, apresentar dois cards paralelos, um por período, com os critérios na mesma ordem. Cada critério contém ícone semântico, cabeçalho e síntese factual. Destacar com superfície positiva somente a vantagem demonstrável naquele critério; empates, incertezas, custos não cotados e ausência de evidência permanecem neutros e recebem rótulo textual explícito. Não declarar vencedor geral quando os resultados forem mistos.
+
+O cabeçalho de cada card identifica período, classificação (principal ou alternativa) e janela de referência. Ao final, apresentar a decisão sazonal e a condição em que a alternativa faria sentido. Não repetir orçamento completo nem lista de atrações; fontes, datas de consulta e ressalvas permanecem nas seções próprias. Em telas estreitas, empilhar os cards sem alterar a ordem dos critérios. Não produzir comparativo quando os dados forem insuficientes ou a segunda janela não for uma alternativa real.
+
+A implementação usa o include compartilhado `trip/seasonal-comparison.html`; os critérios e textos continuam no documento da viagem, como fonte de verdade. Toda aparência consome tokens do Design System, sem valores visuais locais.
 
 ## 5. Front matter e indicadores
 
