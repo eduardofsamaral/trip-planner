@@ -2575,3 +2575,7 @@ blockquote, .site-footer, .site-footer p, .site-footer li, .site-footer .p-name 
 .stay-card__research-notes { display: grid; gap: var(--ds-semantic-space-2xs); margin: var(--ds-semantic-space-sm) 0; color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); }
 .stay-card__research-notes p { margin: 0; }
 .stay-card__research-notes strong { color: var(--ds-semantic-color-text-primary); }
+
+.stay-card__indicator-notes { display: grid; gap: var(--ds-semantic-space-2xs); margin: 0 0 var(--ds-semantic-space-sm); color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); }
+.stay-card__indicator-notes p { margin: 0; }
+.stay-card__indicator-notes strong { color: var(--ds-semantic-color-text-primary); }
