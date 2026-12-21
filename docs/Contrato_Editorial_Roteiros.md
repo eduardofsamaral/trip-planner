@@ -20,7 +20,7 @@ A migração deve **reorganizar e apresentar melhor o conteúdo existente**, nã
 
 **Princípio de publicação:** priorizar apresentação e escaneabilidade sobre reprodução de texto extenso. A página pública deve começar por indicadores, componentes, sínteses e formatos comparáveis; explicações longas, inventários de pesquisa, histórico, premissas administrativas e memória de cotações permanecem no Markdown-fonte, fora dos blocos públicos, salvo quando forem necessários para uma decisão ou ação do viajante. Não ocultar custos/inclusões relevantes, duração, condições operacionais, limitações, documentos, alertas, riscos ou pendências que alterem a execução. Informação extensa indispensável deve ser resumida primeiro e organizada em estrutura progressiva acessível. A concisão nunca pode mudar fatos, precisão, fontes, incertezas ou grau de confiança.
 
-O Egito é a referência estrutural e visual. Seu conteúdo específico — cidades, noites, atrações, custos, datas e logística — nunca deve ser copiado para outros roteiros.
+O Egito é uma referência de implementação e conteúdo do piloto, não a autoridade estrutural exclusiva. Seu conteúdo específico — cidades, noites, atrações, custos, datas e logística — nunca deve ser copiado para outros roteiros. A estrutura normativa universal é definida na seção 3.5 deste contrato.
 
 ## 2. Hierarquia de fontes e responsabilidades
 
