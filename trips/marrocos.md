@@ -791,32 +791,46 @@ id=admission|value=170 MAD|note=Tarifa geral publicada pelo canal oficial.|icon=
 
 #### Gastronomia e restaurantes
 
+{% capture food_morocco_tajine_metadata %}
+id=profile|value=Prato de preparo lento|icon=/assets/icons/utensils.svg
+||
+id=consumption_moment|value=Almoço ou jantar|icon=/assets/icons/meal-time.svg
+||
+id=destination_context|value=Culinária marroquina|icon=/assets/icons/map-pin.svg
+{% endcapture %}
+
+{% capture food_morocco_tajine_composition %}
+Tajine é o nome do recipiente de barro com tampa cônica e, por extensão, das preparações cozidas nele. Ingredientes tradicionais incluem cordeiro, frango ou peixe, vegetais, azeitonas, limão em conserva, ameixas ou damascos e especiarias, conforme a receita. O cozimento lento concentra os sucos e produz textura macia e molho aromático; não existe uma única receita.
+{% endcapture %}
+
+{% capture food_morocco_tajine_consumption %}
+É consumido no almoço ou jantar ao longo do ano; ingredientes acompanham a estação. Perguntar sobre a composição específica e os acompanhamentos, pois as receitas variam por casa e região.
+{% endcapture %}
+
+{% capture food_morocco_tajine_where %}
+Restaurantes marroquinos e casas tradicionais são pistas de busca; Restaurant Argana, em Marrakech, é um exemplo com tajines identificados no menu oficial; consultar sua ficha no painel de Marrakech. Preço e condições de outros estabelecimentos não foram pesquisados. Visit Morocco — Food & Drinks.
+{% endcapture %}
+
+{% capture food_morocco_tajine_sources %}
+<ul>
+<li><a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food & Drinks</a></li>
+</ul>
+{% endcapture %}
 {% include trip/food-card.html
   heading_level="5"
-  type="dish"
   title="Tajine"
   eyebrow="Culinária marroquina · prato tradicional"
   image="https://commons.wikimedia.org/wiki/Special:FilePath/Tajine.JPG?width=960"
   image_alt="Tajine marroquino servido em recipiente tradicional"
   image_caption_html="Foto: Anvar11, Wikimedia Commons, CC BY-SA 3.0 — <a href='https://commons.wikimedia.org/wiki/File:Tajine.JPG' target='_blank' rel='noopener noreferrer'>origem e licença</a>. Consulta: 12/12/2026."
   lead="Preparação cozida lentamente em recipiente tradicional; ingredientes e acompanhamentos variam por região e estabelecimento."
-  fact1_icon="/assets/icons/utensils.svg"
-  fact1_label="Perfil"
-  fact1_value="Prato de preparo lento"
-  fact2_icon="/assets/icons/meal-time.svg"
-  fact2_label="Quando consumir"
-  fact2_value="Almoço ou jantar"
-  fact3_icon="/assets/icons/map-pin.svg"
-  fact3_label="Relação com o destino"
-  fact3_value="Culinária marroquina"
-  detail1_title="Composição"
-  detail1_content="Tajine é o nome do recipiente de barro com tampa cônica e, por extensão, das preparações cozidas nele. Ingredientes tradicionais incluem cordeiro, frango ou peixe, vegetais, azeitonas, limão em conserva, ameixas ou damascos e especiarias, conforme a receita. O cozimento lento concentra os sucos e produz textura macia e molho aromático; não existe uma única receita."
-  detail2_title="Consumo e experiência"
-  detail2_content="É consumido no almoço ou jantar ao longo do ano; ingredientes acompanham a estação. Perguntar sobre a composição específica e os acompanhamentos, pois as receitas variam por casa e região."
-  where_title="Onde encontrar"
-  where_content="Restaurantes marroquinos e casas tradicionais são pistas de busca; Restaurant Argana, em Marrakech, é um exemplo com tajines identificados no menu oficial; consultar sua ficha no painel de Marrakech. Preço e condições de outros estabelecimentos não foram pesquisados. <a href='https://www.visitmorocco.com/en/travel-info/food-drinks'>Visit Morocco — Food & Drinks</a>."
   caution_label="Atenção alimentar"
   caution="Possíveis frutos secos, gergelim, laticínios ou glúten em acompanhamentos; confirmar composição e risco de contaminação cruzada diretamente com o estabelecimento."
+  metadata=food_morocco_tajine_metadata
+  composition_content=food_morocco_tajine_composition
+  consumption_content=food_morocco_tajine_consumption
+  where_to_find_content=food_morocco_tajine_where
+  sources_content=food_morocco_tajine_sources
 %}
 
 **Referências culinárias da cidade:** tanjia marrakchia (especialidade associada a Marrakech), tajine, pastilla, harira e chá de hortelã. O menu do Restaurant Argana identifica tajines e tanjia; a oferta deve ser confirmada diretamente antes da visita. <a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food &amp; Drinks</a>.
@@ -1756,32 +1770,46 @@ id=admission|value=Sem ingresso geral|note=Passeio exterior; interiores e tours 
 
 O chá de hortelã atravessa diferentes etapas da viagem como prática de hospitalidade e convívio. A ficha permanece aqui como contexto cultural compartilhado; a oferta em um estabelecimento específico não está confirmada.
 
+{% capture food_morocco_cha_marroquino_de_hortela_metadata %}
+id=profile|value=Chá verde com hortelã|icon=/assets/icons/utensils.svg
+||
+id=consumption_moment|value=Ao longo do dia|icon=/assets/icons/meal-time.svg
+||
+id=destination_context|value=Tradição marroquina|icon=/assets/icons/map-pin.svg
+{% endcapture %}
+
+{% capture food_morocco_cha_marroquino_de_hortela_composition %}
+Atay b’nana: chá verde (frequentemente gunpowder), folhas de hortelã, água e açúcar; proporções variam por casa e região. A infusão é servida quente, frequentemente vertida de certa altura para formar espuma; o sabor é herbal, adstringente e muitas vezes doce.
+{% endcapture %}
+
+{% capture food_morocco_cha_marroquino_de_hortela_consumption %}
+Consumido ao longo do dia e oferecido a visitantes; não depende de estação específica. Perguntar se é preparado com açúcar e se há misturas ou ervas adicionais.
+{% endcapture %}
+
+{% capture food_morocco_cha_marroquino_de_hortela_where %}
+Cafés, restaurantes, riads e casas de chá são pistas de busca; nenhum estabelecimento/menu específico foi confirmado nesta pesquisa. Preço, pagamento e reserva não foram pesquisados. Visit Morocco — Food & Drinks.
+{% endcapture %}
+
+{% capture food_morocco_cha_marroquino_de_hortela_sources %}
+<ul>
+<li><a href="https://www.visitmorocco.com/en/travel-info/food-drinks" target="_blank" rel="noopener noreferrer">Visit Morocco — Food & Drinks</a></li>
+</ul>
+{% endcapture %}
 {% include trip/food-card.html
   heading_level="4"
-  type="dish"
   title="Chá marroquino de hortelã"
   eyebrow="Bebida tradicional · hospitalidade e convívio"
   image="https://commons.wikimedia.org/wiki/Special:FilePath/Moroccan_Mint_Tea.jpg?width=960"
   image_alt="Chá marroquino de hortelã servido em copo"
   image_caption_html="Foto: Tola Akindipe, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Moroccan_Mint_Tea.jpg' target='_blank' rel='noopener noreferrer'>origem e licença</a>. Consulta: 12/12/2026."
   lead="Bebida associada à hospitalidade e ao convívio; a doçura e a forma de servir variam."
-  fact1_icon="/assets/icons/utensils.svg"
-  fact1_label="Perfil"
-  fact1_value="Chá verde com hortelã"
-  fact2_icon="/assets/icons/meal-time.svg"
-  fact2_label="Quando consumir"
-  fact2_value="Ao longo do dia"
-  fact3_icon="/assets/icons/map-pin.svg"
-  fact3_label="Relação com o destino"
-  fact3_value="Tradição marroquina"
-  detail1_title="Composição"
-  detail1_content="Atay b’nana: chá verde (frequentemente gunpowder), folhas de hortelã, água e açúcar; proporções variam por casa e região. A infusão é servida quente, frequentemente vertida de certa altura para formar espuma; o sabor é herbal, adstringente e muitas vezes doce."
-  detail2_title="Consumo e experiência"
-  detail2_content="Consumido ao longo do dia e oferecido a visitantes; não depende de estação específica. Perguntar se é preparado com açúcar e se há misturas ou ervas adicionais."
-  where_title="Onde encontrar"
-  where_content="Cafés, restaurantes, riads e casas de chá são pistas de busca; nenhum estabelecimento/menu específico foi confirmado nesta pesquisa. Preço, pagamento e reserva não foram pesquisados. <a href='https://www.visitmorocco.com/en/travel-info/food-drinks'>Visit Morocco — Food & Drinks</a>."
   caution_label="Atenção alimentar"
   caution="A receita simples não costuma incluir alergênicos prioritários, mas confirmar misturas, ervas adicionais e utensílios em caso de sensibilidade."
+  metadata=food_morocco_cha_marroquino_de_hortela_metadata
+  composition_content=food_morocco_cha_marroquino_de_hortela_composition
+  consumption_content=food_morocco_cha_marroquino_de_hortela_consumption
+  where_to_find_content=food_morocco_cha_marroquino_de_hortela_where
+  sources_content=food_morocco_cha_marroquino_de_hortela_sources
 %}
 
 - **Nota prática:** perguntar sobre amendoim, frutos secos, gergelim e laticínios em doces e molhos; confirmar água engarrafada e ingredientes com o operador do Saara. Cuscuz é tradicionalmente servido em muitas casas às sextas-feiras, mas a oferta diária varia.
