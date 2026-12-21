@@ -160,7 +160,7 @@ h1, h2, h3, h4, h5 { color: var(--ds-semantic-color-text-primary); letter-spacin
 h2 { margin-top: 2.7rem; padding-bottom: .55rem; border-bottom: 1px solid var(--ds-semantic-color-border-subtle); }
 a { color: var(--ds-semantic-color-accent-strong); text-decoration: underline; text-underline-offset: .18em; text-decoration-thickness: .08em; }
 a:hover { color: var(--ds-semantic-color-accent); }
-img { border-radius: 12px; }
+img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: 12px; }
 
 .home-hero {
   display: grid;
@@ -746,6 +746,74 @@ img { border-radius: 12px; }
   font-size: var(--ds-semantic-font-size-sm);
   line-height: var(--ds-semantic-line-height-body);
 }
+
+/* TripFact e FinancialIndicator têm contratos próprios; Indicator permanece para dados dos cards de domínio. */
+.trip-fact,
+.financial-indicator {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--ds-semantic-space-xl);
+  align-items: start;
+  column-gap: var(--ds-semantic-space-md);
+  min-width: 0;
+  padding: var(--ds-semantic-space-md) var(--ds-semantic-space-lg);
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-lg);
+  color: var(--ds-semantic-color-text-primary);
+}
+.trip-fact { background: var(--ds-semantic-color-surface-card); }
+.trip-fact__content,
+.financial-indicator__content { display: grid; align-content: start; gap: var(--ds-semantic-space-2xs); min-width: 0; }
+.trip-fact__label,
+.financial-indicator__label {
+  color: var(--ds-semantic-color-text-secondary);
+  font-family: var(--ds-semantic-font-family-body);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-extrabold);
+  letter-spacing: var(--ds-semantic-letter-spacing-label);
+  line-height: var(--ds-semantic-line-height-compact);
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+.trip-fact__value {
+  color: var(--ds-semantic-color-accent-strong);
+  font-family: var(--ds-semantic-font-family-body);
+  font-size: var(--ds-semantic-font-size-md);
+  font-weight: var(--ds-semantic-font-weight-bold);
+  line-height: var(--ds-semantic-line-height-compact);
+  overflow-wrap: anywhere;
+}
+.trip-fact__note,
+.financial-indicator__note {
+  color: var(--ds-semantic-color-text-secondary);
+  font-family: var(--ds-semantic-font-family-body);
+  font-size: var(--ds-semantic-font-size-xs);
+  line-height: var(--ds-semantic-line-height-compact);
+  overflow-wrap: anywhere;
+}
+.trip-fact__icon,
+.financial-indicator__icon {
+  display: block;
+  width: var(--ds-semantic-space-xl);
+  height: var(--ds-semantic-space-xl);
+  max-width: var(--ds-semantic-space-xl);
+  max-height: var(--ds-semantic-space-xl);
+  margin: var(--ds-semantic-space-2xs) 0 0;
+  object-fit: contain;
+}
+.financial-indicator {
+  border-color: var(--ds-semantic-color-border-strong);
+  background: var(--ds-semantic-color-surface-soft);
+}
+.financial-indicator__value {
+  color: var(--ds-semantic-color-text-primary);
+  font-family: var(--ds-semantic-font-family-display);
+  font-size: var(--ds-semantic-font-size-heading-subsection);
+  font-weight: var(--ds-semantic-font-weight-extrabold);
+  font-variant-numeric: tabular-nums;
+  line-height: var(--ds-semantic-line-height-tight);
+  overflow-wrap: anywhere;
+}
+.financial-indicator__icon { width: var(--ds-semantic-space-xl); height: var(--ds-semantic-space-xl); }
 .trip-route { margin: 3rem 0; }
 .trip-route__heading { display: flex; justify-content: space-between; align-items: end; gap: var(--ds-semantic-space-lg); margin-bottom: 1rem; }
 .trip-route__heading h2 { margin: 0 0 .45rem; border: 0; padding: 0; font-family: var(--ds-semantic-font-family-display); }
