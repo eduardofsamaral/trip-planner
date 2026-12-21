@@ -2058,7 +2058,21 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
 
 **Fontes para conferir antes de emitir:** [ONCF — horários e bilhetes](https://www.oncf-voyages.ma/), [ONCF — grade Marrakech–Fez vigente desde setembro de 2026](https://www.oncf-voyages.ma/media/static/fr/images/Marrakech-Fes.pdf), [Visit Morocco — informações oficiais](https://www.visitmorocco.com/en), [Best Sahara Tours — circuito de 5 dias Marrakech–Fez, opção privada ou compartilhada, rota via Midelt e preço anunciado desde €235/pessoa](https://www.bestsaharatours.com/en/5-days-marrakech-to-fes-desert-tour/), [Hallo Marokko — alternativa privada de 5 dias/4 noites, duas noites em Merzouga e pernoite em Midelt, desde €740/pessoa para duas pessoas](https://www.hallomarokko.com/en/tours/morocco-desert-tour-5-days/), [referência de rota e etapas pelo deserto](https://www.moroccotravel101.com/tours/5-day-desert-tour-from-marrakech/).
 
-### Orçamento detalhado e premissas
+### Orçamento
+
+<div class="trip-budget-panel"><div class="trip-budget-total"><span>ORÇAMENTO · 2 PESSOAS</span><strong>A recalcular</strong><small>Faixa anterior: R$ 28.700–38.300 para o circuito de 4 dias/3 noites; não aplicável à nova versão sem cotação.</small></div>
+<div class="trip-budget-grid">
+<article><span>Voos multi-city</span><strong>R$ 13.000–17.000</strong><small>REC–RAK / CMN–REC</small></article>
+<article><span>Circuito compartilhado</span><strong>A cotar · pacote 5 dias/4 noites</strong><small>5 dias / 4 noites · categoria superior</small></article>
+<article><span>Hospedagem</span><strong>R$ 5.760–7.800</strong><small>12 noites fora do pacote · estimativa anterior, reconfirmar</small></article>
+<article><span>Alimentação</span><strong>A recalcular</strong><small>Depende das refeições incluídas no pacote de 5 dias</small></article>
+<article><span>Trens e mobilidade</span><strong>R$ 900–1.500</strong><small>Fez–Rabat–Casablanca e transporte urbano</small></article>
+<article><span>Atrações</span><strong>R$ 1.100–1.300</strong><small>Ingressos principais e pequena margem</small></article>
+<article><span>Seguro viagem</span><strong>R$ 560–1.000</strong><small>Duas pessoas · cobertura a cotar</small></article>
+<article><span>Despesas e gorjetas</span><strong>R$ 600–1.100</strong><small>Água, lanches e pequenas despesas</small></article>
+</div></div>
+
+**Situação atual:** total do casal ainda não consolidado. O circuito compartilhado de 5 dias/4 noites não tem cotação para a configuração desejada, e a alimentação depende das refeições incluídas pelo operador. Os valores por categoria são provisões preliminares; não somar como orçamento fechado.
 
 #### Comparativo sazonal
 **Comparação qualitativa de 11/12/2026:** duas pessoas, hospedagem confortável e circuito de 5 dias/4 noites. Custos e disponibilidade ainda dependem de cotação.
@@ -2132,6 +2146,18 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
   sources_note="Fontes, data de consulta e ressalvas permanecem registradas na seção de referências."
 %}
 
+#### Pontos pendentes para fechar o orçamento
+- Cotar o bilhete único multi-city REC–RAK / CMN–REC para datas definidas; a faixa de R$ 13.000–17.000 é provisão, não tarifa emitida.
+- Solicitar proposta para o circuito superior de 5 dias/4 noites com banheiro privativo e discriminação de refeições, transporte, bagagem, gorjetas, ingressos e política de cancelamento.
+- Reconfirmar as 12 noites de hospedagem fora do pacote e a cobertura do seguro.
+- Recalcular alimentação, mobilidade e total após receber a proposta do operador.
+
+<!-- PUBLIC:END -->
+
+
+
+<!-- INTERNAL:START -->
+### Memória de cálculo do orçamento — conteúdo de trabalho não publicado
 
 #### Orçamento preliminar — duas pessoas, outono de 2027
 
@@ -2191,9 +2217,7 @@ O roteiro principal aprovado contempla 3 noites em Marrakech, 4 noites durante a
 **Atualização de 11/12/2026 — aplicação da Skill v1.6:** distribuição de noites reorganizada em tabela “Cidades-base e noites”, seguida imediatamente por “Bate-voltas por cidade-base”. Meknes + Volubilis desde Fez foi formalizado como bate-volta prioritário, com trem, transferência rural, tempo porta a porta e avaliação. Essaouira e Chefchaouen foram explicitamente mantidas como extensões com pernoite, não bate-voltas; Ouarzazate e Merzouga seguem como etapas do circuito itinerante. Incluída galeria fotográfica com atribuição e licenças. A ordem e as noites não foram alteradas.
 
 **Próxima etapa:** definir datas aproximadas de ida e volta (por exemplo, 1–17 de outubro de 2027) para cotar o multi-city em mecanismos de busca e ajustar hospedagens à disponibilidade real. Atualizar os ingressos novamente antes da compra, pois os preços de 2026 não são garantia para 2027.
-
-<!-- PUBLIC:END -->
-
+<!-- INTERNAL:END -->
 <!-- PUBLIC:START -->
 
 ## Preparação e informações práticas
