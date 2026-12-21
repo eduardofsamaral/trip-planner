@@ -2285,14 +2285,14 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 
 <div class="trip-budget-panel"><div class="trip-budget-total"><span>ORÇAMENTO · 2 PESSOAS · ESTIMATIVA PRELIMINAR</span><strong>R$ 37.200–54.000</strong><small>Faixa de planejamento para 16 dias e 13 noites · inclui contingência de 10% · não é cotação.</small></div>
 <div class="trip-budget-grid">
-<article><span>Passagens internacionais</span><strong>R$ 14.000–18.000</strong><small>REC–CAI–REC · duas passagens econômicas</small></article>
-<article><span>Hospedagem</span><strong>R$ 5.900–8.900</strong><small>13 noites · quarto duplo confortável</small></article>
-<article><span>Transporte interno</span><strong>R$ 4.500–7.500</strong><small>Voos domésticos, Aswan–Luxor e mobilidade local</small></article>
-<article><span>Alimentação</span><strong>R$ 4.100–5.900</strong><small>Duas pessoas · refeições regulares e bebidas não alcoólicas</small></article>
-<article><span>Atrações e excursões</span><strong>R$ 3.800–6.200</strong><small>Ingressos principais, guias e Abu Simbel compartilhado</small></article>
-<article><span>Seguro-viagem</span><strong>R$ 600–1.100</strong><small>Duas pessoas · 16 dias</small></article>
-<article><span>Vistos</span><strong>R$ 350–500</strong><small>Dois e-Visas · provisão com variação cambial</small></article>
-<article><span>Internet, gorjetas e despesas</span><strong>R$ 600–1.000</strong><small>eSIM/chip, gorjetas e pequenas despesas locais</small></article>
+{% include trip/budget-category.html label="Passagens internacionais" value="R$ 14.000–18.000" note="REC–CAI–REC · duas passagens econômicas" icon="route.svg" %}
+{% include trip/budget-category.html label="Hospedagem" value="R$ 5.900–8.900" note="13 noites · quarto duplo confortável" icon="bed.svg" %}
+{% include trip/budget-category.html label="Transporte interno" value="R$ 4.500–7.500" note="Voos domésticos, Aswan–Luxor e mobilidade local" icon="bus.svg" %}
+{% include trip/budget-category.html label="Alimentação" value="R$ 4.100–5.900" note="Duas pessoas · refeições regulares e bebidas não alcoólicas" icon="utensils.svg" %}
+{% include trip/budget-category.html label="Atrações e excursões" value="R$ 3.800–6.200" note="Ingressos principais, guias e Abu Simbel compartilhado" icon="ticket.svg" %}
+{% include trip/budget-category.html label="Seguro-viagem" value="R$ 600–1.100" note="Duas pessoas · 16 dias" icon="shield-check.svg" %}
+{% include trip/budget-category.html label="Vistos" value="R$ 350–500" note="Dois e-Visas · provisão com variação cambial" icon="book-open.svg" %}
+{% include trip/budget-category.html label="Internet, gorjetas e despesas" value="R$ 600–1.000" note="eSIM/chip, gorjetas e pequenas despesas locais" icon="phone.svg" %}
 </div></div>
 
 **Referência de planejamento:** cerca de R$ 45 mil para o casal, como ponto médio de trabalho — não como limite de gasto.
