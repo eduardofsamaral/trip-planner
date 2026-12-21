@@ -121,7 +121,9 @@ class ComparisonCardVisualTests(unittest.TestCase):
 
     def test_food_dish_facts_keep_their_original_decorative_chip_pattern(self):
         food = (ROOT / "_includes" / "trip" / "food-card.html").read_text(encoding="utf-8")
-        self.assertEqual(food.count("include components/chip.html"), 3)
+        self.assertEqual(food.count("include components/chip.html"), 1)
+        self.assertIn("for wanted_food_metadata_id in food_metadata_order", food)
+        self.assertIn("current_food_metadata_id == wanted_food_metadata_id", food)
         self.assertNotIn("include components/indicator.html", food)
         self.assertIn(".food-card--dish .food-card__facts { display: flex", SCSS)
         chip = SCSS.split(".atlas-chip {", 1)[1].split(".atlas-chip__icon", 1)[0]
@@ -282,7 +284,9 @@ class SharedVisualContractTests(unittest.TestCase):
         food = (ROOT / "_includes" / "trip" / "food-card.html").read_text(encoding="utf-8")
         self.assertIn('info-section--{{ info_variant }}', info)
         self.assertIn('info_variant == "highlight"', info)
-        self.assertIn('variant="highlight" title=include.where_title', food)
+        self.assertIn('food_detail_id == "where_to_find"', food)
+        self.assertIn('food_detail_variant = "highlight"', food)
+        self.assertIn("variant=food_detail_variant", food)
         self.assertNotIn('food-card__where', food)
         self.assertIn('.info-section.info-section--highlight {', SCSS)
         self.assertIn('border-left: 3px solid var(--ds-semantic-color-accent)', SCSS)
@@ -329,14 +333,14 @@ class SharedVisualContractTests(unittest.TestCase):
 
     def test_food_card_uses_info_section_and_keeps_food_alert_outside_disclosure(self):
         food = (ROOT / "_includes" / "trip" / "food-card.html").read_text(encoding="utf-8")
-        self.assertEqual(food.count("include trip/info-section.html"), 3)
+        self.assertEqual(food.count("include trip/info-section.html"), 1)
         details_start = food.index('<details class="food-card__more">')
         details_end = food.index("</details>", details_start)
         caution = food.index('class="food-card__caution" severity="warning"')
-        self.assertGreater(caution, details_end)
+        self.assertTrue(caution < details_start or caution > details_end)
         self.assertNotIn("include.caution", food[details_start:details_end])
-        self.assertIn('variant="highlight" title=include.where_title', food)
-        self.assertIn("food-card__links", food)
+        self.assertIn("variant=food_detail_variant", food)
+        self.assertNotIn("food-card__links", food)
 
     def test_dom_validator_accepts_info_section_heading_and_neutral_title_contract(self):
         validator = (ROOT / "scripts" / "validate_trip_dom.py").read_text(encoding="utf-8")
@@ -399,7 +403,8 @@ class SharedVisualContractTests(unittest.TestCase):
     def test_food_and_restaurant_subsection_titles_are_not_tied_to_detail_slots(self):
         food = (ROOT / "_includes" / "trip" / "food-card.html").read_text(encoding="utf-8")
         restaurant = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
-        self.assertIn('title=include.where_title', food)
+        self.assertIn('assign food_detail_title = "Onde encontrar"', food)
+        self.assertIn('when "where_to_find"', food)
         self.assertIn('title="Endereço e contato"', restaurant)
         self.assertIn('title="Fontes e canais"', restaurant)
         self.assertNotIn('icon="/assets/icons/leaf.svg"', food)
