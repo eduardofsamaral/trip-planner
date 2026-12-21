@@ -6,7 +6,7 @@ permalink: /metodo/planejamento/
 
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.56  
+**Versão:** 1.57  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -507,7 +507,7 @@ A ordem e os títulos específicos seguem a Skill Editorial. A ausência de uma 
 - Antes de atualizar ou publicar o orçamento, confirmar a rota-base, cidades-base, noites, circuito, bate-voltas/excursões incluídos, alternativas aprovadas, número de viajantes, padrão de hospedagem e janelas sazonais relevantes.
 - Se houver pendência sobre percurso, inclusão de cidade, bate-volta, excursão ou pernoite, interromper a consolidação do orçamento e solicitar a decisão necessária. Não atribuir custo a um escopo que ainda pode mudar.
 - Após confirmar o escopo, recalcular primeiro o orçamento detalhado por categoria e por trecho; só então derivar o resumo visual com totais coerentes, premissas e pendências. Não transportar estimativas antigas para um novo roteiro sem verificar se o escopo permanece idêntico.
-- Identificar custos cotados, preços observados, estimativas modeladas, provisões e itens pendentes. Se uma categoria depender de confirmação, manter “a cotar/recalcular” e não fabricar total fechado.
+- Identificar custos cotados, preços observados, estimativas modeladas, provisões e itens pendentes. O orçamento serve ao planejamento: quando houver base defensável, estimar por categoria e apresentar faixas preliminares, mesmo sem cotação para datas exatas. Identificar data das referências, premissas, contingência, exclusões e grau de incerteza; não apresentar a estimativa como tarifa disponível ou reserva. Se uma categoria não puder ser estimada com responsabilidade, mantê-la como “a cotar/a confirmar” sem invalidar as demais categorias estimáveis. Só deixar o total como “a recalcular” quando o escopo não estiver reconciliado ou não houver base defensável para uma faixa global.
 - A revisão do orçamento deve preceder a incorporação de uma nova seção de orçamento no documento. A nova apresentação não legitima números antigos nem substitui a reconciliação financeira.
 
 ## 6. Linguagem, clareza e integridade da informação
