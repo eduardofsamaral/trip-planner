@@ -113,3 +113,34 @@ test('Morocco: tabs script is included exactly once', async ({ page }) => {
   await page.goto(moroccoPath, { waitUntil: 'networkidle' });
   await expect(page.locator('script[src*="/assets/js/tabs.js"]')).toHaveCount(1);
 });
+
+
+test('Egypt: all six trip indicators and the public budget summary are rendered', async ({ page }) => {
+  await page.goto(egyptPath, { waitUntil: 'networkidle' });
+
+  const facts = page.locator('.trip-facts');
+  await expect(facts).toBeVisible();
+  const indicators = facts.locator('.atlas-indicator');
+  await expect(indicators).toHaveCount(6);
+  await expect(indicators.locator('.atlas-indicator__label')).toHaveText([
+    'Duração total',
+    'Hospedagem',
+    'Cidades-base',
+    'Período',
+    'Origem e retorno',
+    'Orçamento · 2 pessoas',
+  ]);
+  await expect(indicators.locator('.atlas-indicator__value')).toHaveText([
+    '16 dias',
+    '13 noites',
+    '3 principais',
+    'Fevereiro–março 2027',
+    'Recife (REC)',
+    'R$ 37.200–54.000',
+  ]);
+
+  const budget = page.locator('.trip-budget-panel');
+  await expect(budget).toBeVisible();
+  await expect(budget.locator('.trip-budget-total strong')).toHaveText('R$ 37.200–54.000');
+  await expect(budget.locator('.trip-budget-grid article')).toHaveCount(8);
+});
