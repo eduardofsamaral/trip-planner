@@ -162,6 +162,8 @@ test('Egypt and Morocco: all six trip indicators and public budget summaries are
     ]);
     await expect(indicators.locator('.atlas-indicator__value')).toHaveText(target.values);
 
+    await expect(page.locator('.seasonal-comparison')).toBeVisible();
+
     const budget = page.locator('.trip-budget-panel');
     await expect(budget).toBeVisible();
     await expect(budget.locator('.trip-budget-total strong')).toHaveText(target.budget);
