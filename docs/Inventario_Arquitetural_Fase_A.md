@@ -299,3 +299,138 @@ Registrar para avaliação na consolidação dos contratos:
 - Comparar Marrakech e Cairo/Gizé na matriz de publicação para garantir que a hierarquia seja consistente entre cidades, sem impor que todas tenham a mesma quantidade ou tipo de atração.
 
 O exemplo de Marrakech fica registrado como **inconsistência de apresentação a corrigir após aprovação do contrato**, não como autorização para editar o roteiro nesta etapa.
+
+## 14. Rastreabilidade de agrupamentos, dias e deslocamentos
+
+### 14.1 Autoridade normativa preservada nesta análise
+
+Esta seção é um inventário descritivo da implementação existente. Ela não substitui, flexibiliza nem reinterpreta as regras já aprovadas no Contrato Editorial, nas Skills e nas decisões do projeto.
+
+Permanecem como restrições obrigatórias para qualquer modelo ou migração:
+
+- Todas as viagens começam e terminam em Recife (REC), respeitando o limite de 30 dias porta a porta, incluindo voos, conexões e deslocamentos.
+- Cidade-base, circuito itinerante, agrupamento regional, bate-volta, parada de passagem e conexão são entidades/funções distintas. Não converter uma na outra por conveniência técnica.
+- Cidade-base pressupõe pernoite e função real de apoio a visitas; bate-volta pertence à base de origem; circuito é percurso sucessivo sem base única; agrupamento regional não deve simular uma base inexistente.
+- A rota deve ser contínua quando viável, sem repetição desnecessária de cidades; exceções precisam de justificativa operacional.
+- Deslocamentos e excursões devem ser avaliados por duração porta a porta, custo, conforto, frequência, conexão e risco; bate-voltas não devem exceder três horas por sentido sem avaliar pernoite.
+- Informação confirmada, estimada, sugerida, alternativa, pendente e histórica permanece distinguível. Nunca promover hipótese a decisão, sugestão a reserva ou status incerto a confirmação.
+- Preservar conteúdo, fontes, datas, valores, moeda, créditos, licenças, ressalvas, alertas, acessibilidade, segurança e condições operacionais. Concisão e normalização não autorizam perda de informação.
+- O Contrato Editorial é a autoridade normativa universal; Egito e Marrocos são pilotos de validação, não modelos exclusivos.
+- Testes devem validar o contrato vigente, incluindo fixtures sintéticas, e não congelar headings, estruturas ou redações superadas. Classificar falhas como defeito de conteúdo, implementação, teste obsoleto ou ambiguidade contratual antes de corrigir.
+- A fase atual é de definições arquiteturais. Jekyll/Liquid continua ativo; Astro só será implementado após aprovação da arquitetura. Não escolher agora diretórios ou formato final de armazenamento.
+
+### 14.2 days: estrutura e consumo
+
+Nos dois pilotos, days é uma lista ordenada e a principal fonte do cronograma diário apresentado pelo include trip/daily-timeline.html.
+
+Campos observados:
+- day: número sequencial.
+- date: data de calendário opcional; presente em Egito e ausente em Marrocos.
+- base: nome textual da cidade-base, circuito ou estado de trânsito.
+- kind: classificação textual do dia (chegada, visita, deslocamento, circuito etc.).
+- title e summary: título e síntese narrativa do dia.
+- periods[]: divisão intradiária opcional, com label e text.
+- transport e transport_icon: indicação resumida do meio/logística.
+- overnight e night: local e posição da noite, quando aplicáveis.
+- note: ressalva ou condição operacional.
+
+O renderer atual usa day, base, kind, title, summary, date, night, overnight, periods, transport, transport_icon e note. Não há referência estável para a atração, visita, deslocamento ou agrupamento relacionado ao dia: a relação é expressa no texto.
+
+Diferenças observadas:
+- Egito registra datas de calendário em todos os dias apresentados; Marrocos usa numeração e não preenche date nesta estrutura.
+- Ambos usam base como string, mas ela pode assumir “Em trânsito”, nome de cidade ou “Circuito Atlas–Saara”. O campo não é uma referência tipada a uma entidade.
+- kind é texto livre e mistura categoria operacional e descrição editorial.
+- periods aparece apenas quando há divisão útil de manhã/tarde; não é obrigatório.
+- night é texto formatado (por exemplo, “1/5”), não quantidade numérica nem relação com uma entidade de hospedagem.
+- Os textos de summary repetem parcialmente descrições e decisões que também aparecem em fichas, transfers ou seções locais; é necessário classificar cada repetição por sua função, não removê-la mecanicamente.
+
+### 14.3 bases: cidades-base
+
+Nos pilotos, bases[] contém:
+- name: nome de exibição e chave de associação atual.
+- icon e icon_label: identidade visual e texto alternativo.
+- nights: número de noites.
+- role: função da base no itinerário.
+- arrival e arrival_icon: informação de chegada, preenchida em alguns casos.
+
+O include trip/city-chapter.html procura a base por igualdade textual entre base.name e include.name; o número da base deriva da posição na lista. O mesmo nome também é usado em days[].base, no mapa e em outros campos de apresentação.
+
+Consequências:
+- Não há ID estável de base; renomear a forma de exibição pode quebrar associações.
+- A posição determina numeração e pode ser usada indiretamente como identidade.
+- nights e role estão duplicados, em parte, em facts, route_stages, days e cabeçalhos chamados manualmente.
+- Cairo/Gizé e Cairo aparecem como bases distintas no Egito por funções diferentes (estadia inicial e noite de conexão); o indicador resume três bases principais. O modelo futuro deve preservar essa distinção de função sem forçar a fusão nem contar incorretamente as bases principais.
+- Marrocos lista quatro bases; o circuito Atlas–Saara não é uma base e não deve entrar nessa coleção como cidade.
+
+### 14.4 route_stages e circuit_stages: sequência geográfica e conteúdo do circuito
+
+Marrocos mantém simultaneamente:
+- bases[]: quatro cidades-base.
+- route_stages[]: sequência pública de cinco etapas, alternando quatro cidades e o circuito itinerante.
+- circuit_stages[]: cinco etapas detalhadas do circuito.
+
+route_stages[] usa type (city ou circuit), name, nights ou duration, icon, icon_label, role, route e transfer_after (com icon, label, from, to, status).
+
+circuit_stages[] usa day, title, metric, metric_note, description e overnight. O include trip/circuit-timeline.html apresenta a sequência e as condições resumidas de cada etapa.
+
+O layout dá precedência a route_stages: quando existe, renderiza essa sequência e seus transfer_after; só usa bases[] com transfers[] no caminho alternativo. Portanto, em Marrocos, bases e parte de sua informação estão duplicadas em route_stages, e o array transfers não é a fonte dos conectores exibidos entre as etapas do circuito.
+
+A duplicação não deve ser removida antes de definir a fonte canônica, mapear os consumidores e validar equivalência de conteúdo. A decisão de arquitetura deve manter a diferença semântica entre cidade-base e circuito, ainda que a sequência de navegação seja composta por ambos.
+
+### 14.5 transfers: deslocamentos entre agrupamentos
+
+O contrato atual é posicional e frágil:
+- No modo sem route_stages, o layout usa transfers[i] para conectar bases[i] a bases[i+1].
+- A relação entre origem e destino é inferida pela posição dos arrays, não declarada no próprio objeto.
+- Em Egito, os objetos têm icon, icon_label, label, detail e status; o layout apresenta ícone, rótulo e status, mas não mostra detail.
+- Em Marrocos, os objetos de transfers têm somente icon, icon_label, label e status; os conectores publicados são definidos por route_stages[].transfer_after, com from e to explícitos.
+- A lista de transfers não é consumida como coleção independente em outros componentes encontrados nesta varredura; seu consumo direto ocorre no layout.
+
+A modelagem futura precisa associar cada deslocamento explicitamente a origem e destino identificáveis, preservar alternativas, modo, duração, custo, frequência, conforto, estado, conexão e riscos quando pesquisados, e permitir que a logística detalhada permaneça junto à excursão ou etapa de origem quando essa for a regra editorial. Não reduzir a logística a um conector decorativo.
+
+### 14.6 day_trip_summaries: resumo e ficha de detalhe
+
+Nos pilotos, cada item contém origin, destination, title, period, status, summary e detail_url. O resumo é apresentado pelo trip/day-trip-overview.html no bloco do mapa global; a ficha detalhada continua no painel da cidade-base e o vínculo é uma âncora textual.
+
+Isso já respeita o princípio editorial de uma camada panorâmica que não substitui a ficha logística da base. Porém, detail_url é uma relação frágil baseada em URL/âncora e não em ID de entidade. O modelo futuro deverá preservar a associação entre resumo e ficha, assim como a origem, a classificação (bate-volta, excursão longa, extensão opcional ou sugestão) e o estado da decisão.
+
+### 14.7 Mapa de dependências observado
+
+| Estrutura | Consumidor direto | Relação atual |
+|---|---|---|
+| days | trip/daily-timeline.html, chamado no corpo dos dois roteiros | Lista ordenada; relações internas em texto |
+| bases | _layouts/trip.html, trip/city-chapter.html, navegação/tabs | Nome textual e posição |
+| route_stages | _layouts/trip.html | Sequência tipada por string; precede bases no layout |
+| circuit_stages | trip/circuit-timeline.html, chamado no painel do circuito | Lista ordenada por dia |
+| transfers | _layouts/trip.html | Associação posicional entre bases adjacentes, apenas quando não há route_stages |
+| route_stages[].transfer_after | _layouts/trip.html | Associação explícita por nomes de origem/destino |
+| day_trip_summaries | _layouts/trip.html, trip/day-trip-overview.html | URL/âncora para ficha no painel de origem |
+| map | _layouts/trip.html, trip/map.html | Condição externa que envolve a apresentação global de mapa, sequência, bases e bate-voltas |
+
+### 14.8 Riscos e decisões em aberto para o modelo canônico
+
+1. **Identidade e rótulos:** criar IDs estáveis para viagem, agrupamento, cidade-base, circuito, etapa, dia, deslocamento, bate-volta e ficha; nome e título permanecem rótulos editáveis.
+2. **Sequência:** declarar ordem por relação/posição explícita, sem usar número de dia, índice de array ou heading como identidade.
+3. **Tipos:** tipar cidade-base, circuito, agrupamento regional, parada, trânsito/conexão e bate-volta, sem obrigar todos os roteiros a conter todas as entidades.
+4. **Pernoite:** representar noites e local de pernoite como dado estruturado relacionado ao agrupamento/etapa, sem tratar night: "1/5" como chave.
+5. **Datas:** permitir calendário conhecido, janela estimada ou ausência legítima de data, sem inferir data para Marrocos nem perder as datas de referência do Egito.
+6. **Deslocamentos:** explicitar origem/destino e preservar opções e estados. Não fundir transporte entre cidades com transporte local ou logística de excursão.
+7. **Conteúdo diário:** relacionar o dia a atrações, experiências e visitas por ID quando houver correspondência; manter narrativa e observações no Markdown enquanto não houver decisão de migração de conteúdo.
+8. **Resumo/detalhe:** relacionar panorama de bate-volta à ficha completa por ID, mantendo a apresentação global curta e a logística na base de origem.
+9. **Fonte única:** decidir quais campos são canônicos e quais são projeções derivadas (por exemplo, bases versus route_stages, facts, mapa e cabeçalhos). Não remover duplicações até haver paridade automatizada.
+10. **Ausência e estado:** distinguir não aplicável, não pesquisado, não encontrado, opcional, sugerido, em avaliação, pendente e confirmado.
+11. **Publicação independente:** mapa ausente não deve suprimir cidades-base, circuito ou bate-voltas; cada função editorial deve ter condição própria.
+12. **Testes:** criar fixtures sintéticas para roteiro só com bases, só circuito, bases+circuito, agrupamento regional, retorno a uma base, deslocamento não confirmado, datas ausentes, bate-volta opcional e ausência de mapa.
+
+Nenhuma dessas decisões de modelagem foi tomada nesta etapa. São requisitos e perguntas a resolver no desenho do Trip Data Model, subordinados às regras normativas já aprovadas.
+
+## 15. Próxima varredura e controle de não regressão
+
+Antes de avançar para uma proposta de schema:
+
+- Completar o mapa de conteúdo estruturável escondido no corpo Markdown, incluindo voos, orçamento, atrações, hospedagem, restaurantes, segurança, documentos, contatos e fontes.
+- Comparar automaticamente a fonte Markdown, o resultado de prepare_public_content.py e o DOM final, registrando o que é ocultado, transformado, duplicado ou perdido.
+- Mapear os componentes e seus contratos de entrada/saída, variantes, estados vazios, acessibilidade e tokens consumidos.
+- Cruzar cada achado com o Contrato Editorial e as Skills vigentes, marcando explicitamente “regra já aprovada”, “implementação divergente”, “lacuna de contrato” ou “decisão ainda aberta”.
+- Não alterar a estrutura, redação, dados, custos, datas, rotas, status ou decisões dos roteiros durante o inventário.
+- Não simplificar, apagar ou substituir regras normativas. Se for encontrada contradição, documentar os dois pontos de autoridade e propor resolução separada para aprovação.
