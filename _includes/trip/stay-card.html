@@ -36,6 +36,21 @@
           <span class="stay-card__priority">{{ priority_label }}</span>
         </div>
       </header>
+      {%- if stay.evidence_state or stay.quote_state or stay.eligibility_state or stay.research_note -%}
+        <dl class="stay-card__research" aria-label="Estado da pesquisa e validação">
+          {%- if stay.evidence_state -%}<div class="stay-card__research-item"><dt>Evidência</dt><dd>{{ stay.evidence_state | escape }}</dd></div>{%- endif -%}
+          {%- if stay.quote_state -%}<div class="stay-card__research-item"><dt>Cotação</dt><dd>{{ stay.quote_state | escape }}</dd></div>{%- endif -%}
+          {%- if stay.eligibility_state -%}<div class="stay-card__research-item"><dt>Adequação</dt><dd>{{ stay.eligibility_state | escape }}</dd></div>{%- endif -%}
+          {%- if stay.research_note -%}<div class="stay-card__research-note"><dt>Estado da pesquisa</dt><dd>{{ stay.research_note | escape }}</dd></div>{%- endif -%}
+        </dl>
+      {%- endif -%}
+      {%- if stay.evidence_note or stay.quote_note or stay.eligibility_note -%}
+        <div class="stay-card__research-notes">
+          {%- if stay.evidence_note -%}<p><strong>Evidência:</strong> {{ stay.evidence_note | escape }}</p>{%- endif -%}
+          {%- if stay.quote_note -%}<p><strong>Cotação:</strong> {{ stay.quote_note | escape }}</p>{%- endif -%}
+          {%- if stay.eligibility_note -%}<p><strong>Adequação:</strong> {{ stay.eligibility_note | escape }}</p>{%- endif -%}
+        </div>
+      {%- endif -%}
       {%- if stay.rating or stay.review_count -%}<p class="stay-card__rating"><strong>{% if stay.rating %}{{ stay.rating | escape }}{% else %}Avaliação não informada{% endif %}</strong>{% if stay.review_count %}<span>{{ stay.review_count | escape }} avaliações</span>{% endif %}{% if stay.rating_source %}<span>· {{ stay.rating_source | escape }}</span>{% endif %}{% if stay.rating_date %}<span>· consulta {{ stay.rating_date | escape }}</span>{% endif %}</p>{%- endif -%}
       {%- if stay.fit -%}<p class="stay-card__fit">{{ stay.fit | escape }}</p>{%- endif -%}
       <div class="stay-card__indicators" aria-label="Indicadores para comparação">
