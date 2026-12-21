@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 2.9  
+**Versão:** 3.0  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -34,6 +34,10 @@ O estado de implementação é registrado separadamente: implementado, padrão d
 - **Legado:** código existente que ainda não cumpre o contrato vigente. Legado não é uma variante autorizada.
 
 A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida entre contrato e código atual, ela é explicitada para orientar a migração, não para legitimar a divergência.
+
+### 1.1.1 Convenções das APIs semânticas
+
+As APIs dos componentes de domínio seguem o documento normativo [Contratos Semânticos dos Componentes de Domínio](./Contratos_Semanticos_Componentes.md). O sufixo _content é usado quando identifica um bloco editorial/formatado e ajuda a distingui-lo de valores, estados, metadados ou objetos estruturados; não é obrigatório para todo campo textual. Usar _state para estados categóricos, _note para observações curtas, plurais para coleções e _url para endereços web. Slots posicionais não são APIs válidas.
 
 ### 1.2 Componentes de conteúdo editorial
 
