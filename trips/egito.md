@@ -2372,7 +2372,7 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
   <span class="seasonal-comparison__status">Novembro é preferível; outubro ainda quente</span>
 </div>
 <div class="seasonal-comparison__item seasonal-comparison__item--winner">
-  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/wind.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Chuva, poeira e vento</h4></div>
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Chuva, poeira e vento</h4></div>
   <p>Chuva também muito rara no sul; menor preocupação com Khamsin que na primavera, mas poeira e vento continuam possíveis.</p>
   <span class="seasonal-comparison__advantage">Menor risco de Khamsin que em fevereiro–março</span>
 </div>
