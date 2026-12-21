@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 3.1  
+**Versão:** 3.2  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -301,6 +301,14 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Responsividade/acessibilidade:** cartões reorganizam em uma coluna em telas estreitas; o período e o estado são textuais, sem depender apenas da cor.
 - **Relações:** RouteStage complementa mapa e sequência da rota; DayTripOverview aponta para VisitCard ou seção detalhada dentro do painel de origem.
 
+#### VisitCard — logística de visita
+- **Estado e referência:** migração da API semântica e dos pilotos Egito/Marrocos nesta PR; renderer em `_includes/trip/visit-card.html`.
+- **Finalidade/contexto:** representar logística de excursões e deslocamentos associados a uma visita, sem confundir a ficha logística com um card de atração.
+- **Campos semânticos:** origem, destino, duração com rótulo da dimensão medida, modalidade de referência e resumo. Subseções: percurso, alternativas, condições operacionais, precauções e integração ao roteiro.
+- **Alternativas de transporte:** coleção nomeada com ID, modalidade, título, estado, etiqueta e notas; duração, custo/moeda, conforto, frequência, risco de conexão, fonte e data são opcionais e só aparecem quando houver dado. Não converter HTML livre em conteúdo opaco.
+- **Responsabilidades:** o componente ordena e apresenta alternativas, mas não infere custos, frequência, conforto ou confirmação. Valores desconhecidos permanecem explicitamente não confirmados ou não informados. A ficha pertence ao contexto de origem e não implica contratação.
+- **Responsividade/acessibilidade:** mantém os componentes visuais compartilhados e os detalhes agrupados por subseções; cada alternativa permanece compreensível sem depender apenas da cor.
+
 #### Timeline
 - **Estado e referência:** implementado em `_includes/trip/daily-timeline.html`.
 - **Finalidade/contexto:** apresentar a sequência diária de um roteiro.
@@ -391,6 +399,8 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 **Regra de manutenção do catálogo:** mudanças em estrutura, hierarquia, tokens, estados ou responsividade de um componente devem atualizar esta ficha e a implementação correspondente na mesma alteração. As Skills de domínio podem detalhar campos e regras de conteúdo, mas não redefinir contratos visuais aqui estabelecidos. A Skill Editorial pode explicar composição e uso em páginas, mas não criar uma segunda versão desses contratos.
 
 ## Histórico
+
+- **3.2 — 21/12/2026:** documenta a API semântica de VisitCard e sua coleção estruturada de alternativas de transporte.
 
 - **3.1 — 21/12/2026:** documenta a API semântica de ExperienceCard, os identificadores da coleção de indicadores e os campos nomeados de subseções.
 
