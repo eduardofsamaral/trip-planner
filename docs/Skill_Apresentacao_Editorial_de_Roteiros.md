@@ -6,7 +6,16 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.75
+**Versão:** 5.77
+
+## Comparativo sazonal — contrato de apresentação
+
+- Usar o include compartilhado `trip/seasonal-comparison.html` para apresentar dois períodos em cards paralelos, mantendo os mesmos critérios e a mesma ordem em ambos.
+- O documento de viagem continua sendo a fonte de verdade dos textos, critérios, datas e decisão. O include controla apenas a estrutura comum dos dois cards e a conclusão.
+- Cada critério deve ter ícone SVG local decorativo, cabeçalho, síntese e um estado textual. Destacar com superfície positiva somente quando houver vantagem demonstrável naquele critério; não destacar empate, incerteza ou ausência de cotação.
+- Não inferir um vencedor geral pela quantidade de critérios destacados. Preservar a decisão sazonal já aprovada e indicar condições e incertezas.
+- Em mobile, empilhar os cards mantendo a ordem dos critérios. Toda aparência deve consumir tokens do Design System; geometria responsiva pode permanecer no contrato do componente.
+
 **Projeto:** Planejador de Viagens  
 **Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
 

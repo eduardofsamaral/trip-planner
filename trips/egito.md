@@ -458,6 +458,8 @@ A escolha de fevereiro–início de março oferece condições climáticas mais 
 
 #### Janelas sazonais das atrações prioritárias
 
+<div class="table-scroll" role="region" aria-label="Janelas sazonais das atrações prioritárias" tabindex="0" markdown="1">
+
 | Região/atração | Janela geralmente mais confortável | Período menos favorável / cuidado |
 |---|---|---|
 | Cairo/Gizé e Saqqara | Outubro–março; visitas externas cedo | Abril avançado e verão, sobretudo ao meio-dia, por calor e poeira |
@@ -465,6 +467,8 @@ A escolha de fevereiro–início de março oferece condições climáticas mais 
 | Karnak, Luxor e margem oeste | Novembro–março; início da manhã | Abril avançado a setembro, pelo calor intenso em áreas abertas |
 | Philae, Aswan | Novembro–março; manhã ou fim da tarde | Abril avançado e verão, pela exposição solar |
 | Abu Simbel | Novembro–março; chegada cedo | Abril avançado a setembro, pelo calor e longa exposição no percurso |
+
+</div>
 
 As janelas são orientações climáticas baseadas em normais e não garantem condições no dia. Funcionamento, acessos e horários precisam ser confirmados para 2027. O comparativo completo entre fevereiro–março e outubro–novembro, incluindo orçamento de escopo idêntico, está na seção 15.
 
@@ -496,6 +500,8 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 
 #### Distribuição de noites e estratégia de permanência
 
+<div class="table-scroll" role="region" aria-label="Distribuição de noites e estratégia de permanência" tabindex="0" markdown="1">
+
 | Base / bloco | Datas de hospedagem | Noites | Estratégia |
 |---|---|---:|---|
 | Cairo/Gizé — estadia inicial | 24/02–01/03 | 5 | Uma única hospedagem para o conjunto de Gizé/GEM, Saqqara e Cairo histórico; escolher uma região de compromisso, não trocar de hotel entre polos. |
@@ -503,6 +509,8 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 | Luxor | 05–08/03 | 3 | Uma única hospedagem na margem leste central; visitar a margem oeste em excursão/transfer organizado, sem mudar de hotel. |
 | Cairo — noite final de conexão | 08–09/03 | 1 | Bloco independente. Preferir a mesma propriedade da estadia inicial se logística, preço e guarda-bagagem forem convenientes; caso contrário, escolher hospedagem compatível com o voo internacional. |
 | **Total do cenário de referência** | **24/02–09/03** | **13** | **16 dias porta a porta; duas pessoas.** |
+
+</div>
 
 **Variante com pernoite em Abu Simbel (não aprovada):** substituir uma das quatro noites de Aswan por uma noite em Abu Simbel, mantendo 13 noites. Essa variante exige pesquisa própria de unidade, transfer, alimentação, disponibilidade e custo, e não integra o roteiro nem o orçamento-base.
 
@@ -2008,6 +2016,8 @@ A noite de 08–09/03/2027 protege a conexão do voo internacional de retorno a 
 
 **Snapshot de cotações preliminares — 15/12/2026:** valores para 2 adultos e 1 quarto nas datas de referência; não constituem reserva nem shortlist elegível até confirmar unidade, banheiro privativo e condições finais.
 
+<div class="table-scroll" role="region" aria-label="Comparação global de hospedagem" tabindex="0" markdown="1">
+
 | Bloco | Propriedade | Total observado | Teto do bloco | Estado |
 |---|---|---:|---:|---|
 | Cairo inicial · 5 noites | Steigenberger El Tahrir | US$ 676 | US$ 1.000 | Abaixo do teto; tarifa reembolsável, categoria/banheiro e taxas finais por validar |
@@ -2016,6 +2026,8 @@ A noite de 08–09/03/2027 protege a conexão do voo internacional de retorno a 
 | Luxor · 3 noites | Aracan Eatabe | US$ 262 Axel (referência atual) · Booking anterior: US$ 297,08 base / US$ 335,57 reembolsável | US$ 600 | Abaixo do teto; cancelamento grátis até 23/02 na tarifa reembolsável; unidade por validar |
 | Luxor · 3 noites | Iberotel Luxor | US$ 393 reembolsável | US$ 600 | Total-base abaixo do teto; cancelamento grátis até 25/02; unidade, banheiro e taxas finais por validar |
 | Cairo final · 1 noite | Steigenberger El Tahrir | US$ 162 | US$ 200 | Abaixo do teto; categoria/banheiro da tarifa por validar |
+
+</div>
 
 Os totais de cada cidade não devem ser somados como se formassem uma única proposta de reserva: são referências de fornecedores/canais distintos, com políticas e condições ainda não uniformizadas. A tarifa do Cairo inicial (US$ 676) foi publicada com impostos e taxas incluídos; para as demais cotações, o valor total final com todos os encargos obrigatórios precisa ser reaberto e conferido antes de comparar com o teto. A soma ilustrativa de uma combinação (Steigenberger + Hapi + Aracan + Steigenberger) seria US$ 1.352,08 para 13 noites; usando Basma no lugar de Hapi, US$ 1.805,08. São referências de canais distintos, não orçamento contratável nem confirmação de disponibilidade simultânea. O teto global de hospedagem continua US$ 2.600.
 
@@ -2073,6 +2085,8 @@ Antes de classificar qualquer propriedade como recomendada, registrar para a mes
 
 <div class="ticket-reference__table-wrap" tabindex="0" role="region" aria-label="Tabela de referência de ingressos; use as setas para rolar horizontalmente" markdown="1">
 
+<div class="table-scroll" role="region" aria-label="Cesta-base do roteiro" tabindex="0" markdown="1">
+
 | Visita incluída no roteiro-base | Referência por adulto | Observações |
 |---|---:|---|
 | Necrópole de Gizé | <strong>EGP 700</strong><span class="ticket-status ticket-status--published">Publicado</span> | Entrada do planalto; não inclui entrada interna nas pirâmides |
@@ -2085,6 +2099,8 @@ Antes de classificar qualquer propriedade como recomendada, registrar para a mes
 | Templo de Hatshepsut | <strong>EGP 440</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro |
 | Templo de Philae | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | Barco até a ilha é custo separado |
 | Abu Simbel | <strong>EGP 822</strong><span class="ticket-status ticket-status--published">Portal oficial</span> | Valor atual no portal; PDF ministerial ainda mostra EGP 750 |
+
+</div>
 
 </div>
 
@@ -2267,6 +2283,8 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 
 <!-- PUBLIC:END -->
 
+<!-- PUBLIC:START -->
+
 ### 15. Orçamento detalhado e premissas
 
 #### Orçamento individual — Egito
@@ -2287,6 +2305,8 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 
 #### Orçamento principal — fevereiro–março de 2027
 
+<div class="table-scroll" role="region" aria-label="Orçamento principal — fevereiro–março de 2027" tabindex="0" markdown="1">
+
 | Categoria | Casal — faixa estimada | Premissas |
 |---|---:|---|
 | Passagens internacionais REC–CAI–REC | R$ 14.000–18.000 | Duas passagens econômicas; faixa modelada a partir das referências atuais e incerteza até 2027. Evitar conexões que exijam visto de trânsito não disponível. |
@@ -2302,6 +2322,8 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 | **Total estimado do casal** | **R$ 37.200–54.000** | Faixa arredondada, com contingência. |
 | **Equivalente por pessoa** | **R$ 18.600–27.000** | Compartilhando quarto e despesas previstas. |
 
+</div>
+
 **Meta de planejamento sugerida:** reservar mentalmente cerca de R$ 45 mil para o casal como ponto médio de trabalho, sem tratá-lo como orçamento aprovado ou limite de gasto. O valor real dependerá principalmente das passagens internacionais, da categoria/localização dos hotéis e dos voos domésticos.
 
 #### Comparativo sazonal — fevereiro–março de 2027 x outubro–novembro de 2027
@@ -2310,18 +2332,110 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 
 **Alternativa comparada:** outubro–novembro de 2027, com datas representativas de 01–16/11/2027 (16 dias porta a porta). O escopo é idêntico ao cenário principal: duas pessoas, 13 noites, mesmas cidades, atrações, conforto e bagagem. A comparação é climática; os orçamentos sazonais abaixo permanecem estimativas antigas e precisam ser refeitos antes de qualquer decisão financeira.
 
-| Fator | Principal — fevereiro–março/2027 | Alternativo — outubro–novembro/2027 |
-|---|---|---|
-| Cairo | Fevereiro em torno de 20/10 °C; março 23/12 °C. Dias amenos e noites frescas, bons para cidade, museus e Gizé. | Outubro 30/19 °C; novembro 25/15 °C. Novembro é mais ameno; outubro ainda quente. |
-| Luxor | Fevereiro perto de 25/8 °C; março 30/12 °C. Fevereiro é mais fresco; março continua favorável, com visitas externas cedo. | Outubro perto de 35/18 °C; novembro 29/12 °C. Novembro favorece os templos e a margem oeste; outubro continua quente. |
-| Aswan e Abu Simbel | Fevereiro perto de 25/11 °C; março 29/15 °C. Condições confortáveis; manhãs podem ser frias e as saídas devem ser cedo. | Outubro perto de 36/21 °C; novembro 29/16 °C. Novembro oferece condições mais confortáveis; outubro é a parte mais quente da alternativa. |
-| Chuva, poeira e vento | Chuva muito rara no sul; episódios de Khamsin/poeira podem ocorrer em fevereiro–março e afetar conforto/visibilidade. | Chuva também muito rara no sul; menor preocupação com Khamsin que na primavera, mas poeira e vento continuam possíveis. |
-| Luz do dia | Dias em crescimento; boa janela para visitas cedo e fim de tarde. | Dias encurtando, mas ainda há tempo adequado para visitas; organizar a margem oeste e Abu Simbel com saídas cedo. |
-| Lotação e preços | Temporada turística ativa. A estadia coincide majoritariamente com o Ramadã esperado (08/02–08/03) e o retorno em 09/03 pode coincidir com o Eid al-Fitr (09–11/03); horários e demanda de feriado exigem atenção. | A temporada turística de inverno começa a ganhar força. Novembro tende a ter maior procura e hospedagem mais cara do que outubro. |
-| Transportes e funcionamento | Voos domésticos, trens e excursões operam ao longo do ano, mas horários de 2027 ainda precisam ser confirmados. Durante o Ramadã, alguns horários comerciais e de serviços podem mudar; o Eid pode afetar a operação terrestre e a demanda. | Mesma estrutura de transportes; clima de novembro costuma favorecer passeios longos. Não há base para prometer maior frequência ou confiabilidade. |
-| Risco principal | Ramadã durante a viagem e coincidência próxima do Eid; noites frias no sul e eventual vento/poeira. | Calor ainda elevado em outubro; maior procura e custo em novembro. |
+{% capture egypt_primary_items %}
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Cairo</h4></div>
+  <p>Fevereiro em torno de 20/10 °C; março 23/12 °C. Dias amenos e noites frescas, bons para cidade, museus e Gizé.</p>
+  <span class="seasonal-comparison__status">Fevereiro é mais fresco; novembro é mais ameno que outubro</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Luxor</h4></div>
+  <p>Fevereiro perto de 25/8 °C; março 30/12 °C. Fevereiro é mais fresco; março continua favorável, com visitas externas cedo.</p>
+  <span class="seasonal-comparison__status">Varia conforme o mês comparado</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Aswan e Abu Simbel</h4></div>
+  <p>Fevereiro perto de 25/11 °C; março 29/15 °C. Condições confortáveis; manhãs podem ser frias e as saídas devem ser cedo.</p>
+  <span class="seasonal-comparison__status">Confortável, com manhãs frias em fevereiro</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Chuva, poeira e vento</h4></div>
+  <p>Chuva muito rara no sul; episódios de Khamsin/poeira podem ocorrer em fevereiro–março e afetar conforto e visibilidade.</p>
+  <span class="seasonal-comparison__status">Atenção a Khamsin e poeira</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Luz do dia</h4></div>
+  <p>Dias em crescimento; boa janela para visitas cedo e no fim da tarde.</p>
+  <span class="seasonal-comparison__status">Dias em crescimento; alternativa com dias encurtando</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/calendar-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Lotação e preços</h4></div>
+  <p>Temporada turística ativa. A estadia coincide majoritariamente com o Ramadã esperado (08/02–08/03) e o retorno em 09/03 pode coincidir com o Eid al-Fitr (09–11/03); horários e demanda de feriado exigem atenção.</p>
+  <span class="seasonal-comparison__status">Risco operacional ligado a Ramadã/Eid</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Transportes e funcionamento</h4></div>
+  <p>Voos domésticos, trens e excursões operam ao longo do ano, mas horários de 2027 ainda precisam ser confirmados. Durante o Ramadã, alguns horários comerciais e de serviços podem mudar; o Eid pode afetar a operação terrestre e a demanda.</p>
+  <span class="seasonal-comparison__status">Reconfirmar horários e operação</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Risco principal</h4></div>
+  <p>Ramadã durante a viagem e coincidência próxima do Eid; noites frias no sul e eventual vento/poeira.</p>
+  <span class="seasonal-comparison__status">Atenção a feriado e variações climáticas</span>
+</div>
+{% endcapture %}
+
+{% capture egypt_alternative_items %}
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Cairo</h4></div>
+  <p>Outubro 30/19 °C; novembro 25/15 °C. Novembro é mais ameno; outubro ainda quente.</p>
+  <span class="seasonal-comparison__status">Novembro é mais confortável que outubro</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Luxor</h4></div>
+  <p>Outubro perto de 35/18 °C; novembro 29/12 °C. Novembro favorece os templos e a margem oeste; outubro continua quente.</p>
+  <span class="seasonal-comparison__status">Novembro favorece visitas arqueológicas</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Aswan e Abu Simbel</h4></div>
+  <p>Outubro perto de 36/21 °C; novembro 29/16 °C. Novembro oferece condições mais confortáveis; outubro é a parte mais quente da alternativa.</p>
+  <span class="seasonal-comparison__status">Novembro é preferível; outubro ainda quente</span>
+</div>
+<div class="seasonal-comparison__item seasonal-comparison__item--winner">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Chuva, poeira e vento</h4></div>
+  <p>Chuva também muito rara no sul; menor preocupação com Khamsin que na primavera, mas poeira e vento continuam possíveis.</p>
+  <span class="seasonal-comparison__advantage">Menor risco de Khamsin que em fevereiro–março</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Luz do dia</h4></div>
+  <p>Dias encurtando, mas ainda há tempo adequado para visitas; organizar a margem oeste e Abu Simbel com saídas cedo.</p>
+  <span class="seasonal-comparison__status">Dias mais curtos, ainda suficientes</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/calendar-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Lotação e preços</h4></div>
+  <p>A temporada turística de inverno começa a ganhar força. Novembro tende a ter maior procura e hospedagem mais cara do que outubro.</p>
+  <span class="seasonal-comparison__status">Maior pressão de procura em novembro</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Transportes e funcionamento</h4></div>
+  <p>Mesma estrutura de transportes; clima de novembro costuma favorecer passeios longos. Não há base para prometer maior frequência ou confiabilidade.</p>
+  <span class="seasonal-comparison__status">Operação de 2027 ainda não confirmada</span>
+</div>
+<div class="seasonal-comparison__item">
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Risco principal</h4></div>
+  <p>Calor ainda elevado em outubro; maior procura e custo em novembro.</p>
+  <span class="seasonal-comparison__status">Compromisso entre calor e lotação</span>
+</div>
+{% endcapture %}
+
+{% include trip/seasonal-comparison.html
+  primary_title="Fevereiro–março/2027"
+  primary_label="Período principal"
+  primary_window="23/02–10/03/2027 · 16 dias porta a porta"
+  primary_content=egypt_primary_items
+  alternative_title="Outubro–novembro/2027"
+  alternative_label="Alternativa comparada"
+  alternative_window="01–16/11/2027 · 16 dias porta a porta"
+  alternative_content=egypt_alternative_items
+  decision="Manter fevereiro–março/2027 como período principal, conforme escolha do usuário. Novembro oferece conforto térmico superior em Luxor, Aswan e Abu Simbel; pode ser preferível se essa for a prioridade absoluta e houver flexibilidade de datas e orçamento."
+  sources_note="Normais climatológicas e referências de sazonalidade permanecem nas seções de fontes. Os dados são médias históricas, não previsões para 2027."
+%}
+
+
 
 **Tabela histórica de provisões por temporada — não recalculada para o calendário atual:**
+
+<div class="table-scroll" role="region" aria-label="Comparativo sazonal — fevereiro–março de 2027 x outubro–novembro de 2027" tabindex="0" markdown="1">
 
 | Categoria | Principal — fev/mar 2027 | Alternativo — out/nov 2027 |
 |---|---:|---:|
@@ -2337,6 +2451,8 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 | **Contingência (10%)** | **R$ 3.385–4.910** | **R$ 3.465–5.060** |
 | **Total do casal** | **R$ 37.200–54.000** | **R$ 38.100–55.700** |
 
+</div>
+
 Os valores desta tabela reproduzem a modelagem anterior de março–abril; não foram recalculados para fevereiro–março nem validados para as datas de 2027. Não devem ser usados como orçamento atual, para comparar o custo real das temporadas ou para concluir que uma janela é mais barata. A diferença indicada é apenas um resultado da modelagem histórica e não uma estimativa confiável para as datas escolhidas. O acréscimo da alternativa é uma hipótese conservadora para a pressão de hospedagem em novembro, não um percentual cotado nem uma previsão de preço. O levantamento sazonal de Luxor registrou média de €112 em outubro, €136 em novembro, €113 em março e €112 em abril em uma amostra de dez hotéis; isso sustenta apenas a direção possível do efeito, não o custo exato da viagem: https://stayversus.com/en/egypt/luxor/prices/
 
 #### Decisão sazonal
@@ -2348,6 +2464,8 @@ Os valores desta tabela reproduzem a modelagem anterior de março–abril; não 
 - **Recomendação:** conservar fevereiro–março/2027 como base orçamentária e reavaliar a janela antes da compra, quando horários e tarifas aplicáveis estiverem publicados. Não há evidência suficiente para afirmar que uma janela será substancialmente mais barata.
 
 > Os valores financeiros apresentados nesta seção são provisões históricas, baseadas em referências observadas em dezembro de 2026 e em uma modelagem anterior de calendário. Não foram recalculados nem validados para as datas atuais do roteiro. Não são cotações, disponibilidade ou reservas; não usar como orçamento vigente sem nova pesquisa e cálculo por categoria. Reconfirmar tarifas, horários, câmbio, regras de entrada, alertas de segurança e operação de transportes antes de qualquer compra.
+
+<!-- PUBLIC:END -->
 
 <!-- PUBLIC:START -->
 
@@ -2500,6 +2618,8 @@ Guardar os números offline e nos telefones dos dois viajantes. Em emergência, 
 
 Controle interno de cobertura fotográfica. “Imagem individual” significa que a ficha contém uma imagem própria; não basta a galeria de abertura. A validação considera correspondência temática, autoria, licença e crédito no próprio arquivo. Imagens de referência encontradas na pesquisa ainda não são consideradas aprovadas até conferência da página de origem e da licença.
 
+<div class="table-scroll" role="region" aria-label="Inventário editorial de imagens — Egito" tabindex="0" markdown="1">
+
 | Categoria | Item | Situação na ficha | Ação |
 |---|---|---|---|
 | Atração | Planalto de Gizé e Esfinge | Imagem individual; crédito e CC BY-SA 4.0 registrados | Manter; conferir se o arquivo continua acessível |
@@ -2520,6 +2640,8 @@ Controle interno de cobertura fotográfica. “Imagem individual” significa qu
 | Restaurante | Koshary Abou Tarek | Imagem individual de arquivo, 2007; CC BY 2.0 | Manter apenas como registro histórico, não como fachada atual |
 | Restaurante | Sofra Restaurant & Café | Sem imagem individual; encontrada foto da fachada em blog de viagem, sem licença de reutilização declarada | Não incorporar sem autorização; imagem serve apenas como referência de identificação |
 | Restaurante | Nubian Dreams Restaurant & Café | Sem imagem individual; encontrados registros de ambiente e mesa no Tripadvisor e em blog de viagem, sem licença de reutilização declarada | Não incorporar sem autorização; imagens servem apenas como referência de identificação |
+
+</div>
 
 **Pendências prioritárias:** nenhuma atração ou ficha gastronômica sem imagem individual nesta rodada; dois restaurantes continuam sem fotografia reutilizável validada. A fotografia de restaurante deve mostrar o próprio estabelecimento; imagem de comida ou de ambiente genérico não substitui essa evidência.
 
