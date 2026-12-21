@@ -21,7 +21,7 @@ editorial_subtitle: "Entre o Atlas, as medinas e as dunas do Saara"
 editorial_summary: >-
   Marrakech, a travessia de cinco dias pelo Alto Atlas e Saara, Fez, Rabat e Casablanca em uma rota contínua. Essaouira e Chefchaouen permanecem extensões opcionais, fora do percurso-base.
 status_label: "Roteiro principal definido · operador e reservas pendentes"
-budget_note: "Orçamento pendente de recálculo: R$ 28.700–38.300 era a estimativa do circuito anterior de 4 dias/3 noites e não representa a nova recomendação de 5 dias/4 noites. Cotar o operador e a noite em Midelt antes de atualizar o total."
+budget_note: "Total pendente de cotação do circuito de 5 dias/4 noites."
 transport_summary:
   eyebrow: "Percurso principal · Recife e Marrocos"
   departure:
@@ -2060,7 +2060,7 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
 
 ### Orçamento
 
-<div class="trip-budget-panel"><div class="trip-budget-total"><span>ORÇAMENTO · 2 PESSOAS</span><strong>A recalcular</strong><small>Faixa anterior: R$ 28.700–38.300 para o circuito de 4 dias/3 noites; não aplicável à nova versão sem cotação.</small></div>
+<div class="trip-budget-panel"><div class="trip-budget-total"><span>ORÇAMENTO · 2 PESSOAS</span><strong>A recalcular</strong><small>Estimativa anterior não aplicável ao circuito atual de 5 dias/4 noites.</small></div>
 <div class="trip-budget-grid">
 <article><span>Voos multi-city</span><strong>R$ 13.000–17.000</strong><small>REC–RAK / CMN–REC</small></article>
 <article><span>Circuito compartilhado</span><strong>A cotar · pacote 5 dias/4 noites</strong><small>5 dias / 4 noites · categoria superior</small></article>
