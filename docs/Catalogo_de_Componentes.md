@@ -69,7 +69,7 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Estado e referência:** implementação própria em `_includes/trip/restaurant-card.html`.
 - **Finalidade/contexto:** apresentar estabelecimento gastronômico e apoiar avaliação prática.
 - **Estrutura e hierarquia:** imagem/fallback e identidade; área; canais oficiais; resumo; chips de informação; detalhes complementares expansíveis.
-- **Dados e variações:** nome, localização, imagem, canais oficiais/menu/reserva, resumo, metadados, menu, horários, preço, contato, localização, fontes e informações complementares. Campos são específicos do domínio restaurante.
+- **Dados e variações:** nome, localização, imagem, canais oficiais/menu/reserva, resumo e metadados; subseções por campos semânticos obrigatórios no contrato: `menu_content`, `pricing_content`, `opening_hours_content`, `payment_content`, `contact_content` e `sources_content`. O chamador fornece conteúdo; o componente define títulos, ícones, ordem, hierarquia e omissão de blocos vazios. Campos posicionais (`detail1`…`detailN`) não fazem parte da API.
 - **Tokens:** tokens semânticos de tipografia, superfície, borda, raio, espaçamento, `Chip`, mídia e foco.
 - **Estados/interação:** links oficiais são links; conteúdo complementar pode ser expansível. Não apresentar disponibilidade ou reserva como confirmada sem evidência.
 - **Responsividade/acessibilidade:** preservar identidade e links em telas estreitas; links devem ter rótulos claros; fallback deve manter a mesma proporção da imagem.

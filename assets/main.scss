@@ -2557,7 +2557,7 @@ blockquote, .site-footer, .site-footer p, .site-footer li, .site-footer .p-name 
 @media (max-width: 680px) { .seasonal-comparison__grid { grid-template-columns: 1fr; } }
 
 
-/* StayCard — apresentação textual dos estados de pesquisa, sem confundir prioridade e elegibilidade. */
+/* StayCard: estados de pesquisa independentes e notas dos indicadores. */
 .stay-card__research {
   display: flex;
   flex-wrap: wrap;
@@ -2579,3 +2579,4 @@ blockquote, .site-footer, .site-footer p, .site-footer li, .site-footer .p-name 
 .stay-card__indicator-notes { display: grid; gap: var(--ds-semantic-space-2xs); margin: 0 0 var(--ds-semantic-space-sm); color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); }
 .stay-card__indicator-notes p { margin: 0; }
 .stay-card__indicator-notes strong { color: var(--ds-semantic-color-text-primary); }
+

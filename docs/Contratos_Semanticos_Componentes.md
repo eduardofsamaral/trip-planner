@@ -43,7 +43,7 @@ Este documento define as APIs semânticas dos componentes de domínio. A presen�
 | conditions | Condições e pendências operacionais. |
 | details | Contexto adicional da propriedade e comparação. |
 
-Apresentação: identidade e canais; prioridade; evidência e cotação; adequação; avaliação; indicadores; preço e privacidade; condições; detalhes. Prioridade, evidência, cotação e elegibilidade devem ter rótulos próprios. Condições não substituem estado da evidência ou cotação. A migração deve preservar integralmente o conteúdo atual de status, conditions, price, privacy, details e indicadores. Mensagens legadas sem classificação segura migram para research_note, mantendo o texto literal; não inferir evidence_state, quote_state ou eligibility_state. Não converter texto livre em estado categórico sem classificação verificável.
+Apresentação: identidade e canais; prioridade; evidência e cotação; adequação; avaliação; indicadores; preço e privacidade; condições; detalhes. Prioridade, evidência, cotação e elegibilidade devem ter rótulos próprios. Condições não substituem estado da evidência ou cotação. A migração deve preservar integralmente o conteúdo atual de status, conditions, price, privacy, details e indicadores. Mensagens legadas sem classificação segura migram literalmente para research_note; não inferir evidence_state, quote_state ou eligibility_state. Não converter texto livre em estado categórico sem classificação verificável.
 
 ## 3. ExperienceCard — atração ou experiência
 

@@ -968,16 +968,11 @@ Cartão aparece em uma listagem, mas não foi confirmado pelo restaurante. Confi
   fact2_label="Localização"
   fact2_value="Downtown Cairo · próximo à Champollion St."
   official_url="https://www.koshary-aboutarek.com/en/branches"
-  detail1_title="Oferta e menu"
-  detail1_content="O site oficial apresenta a marca como especializada em koshari e identifica a filial Shamblion/West El Balad. Não foi localizado menu oficial com preços."
-  detail2_title="Preços"
-  detail2_content=aboutarek_prices
-  detail3_title="Funcionamento"
-  detail3_content=aboutarek_hours
-  detail4_title="Pagamento"
-  detail4_content=aboutarek_payment
-  where_title="Endereço e contato"
-  where_content="**Endereço:** 16 Maarouf St., esquina com Champollion St., filial Shamblion/West El Balad, Downtown Cairo. **Telefones oficiais:** 16011 e +20 2 2577 5935. <a href='https://www.koshary-aboutarek.com/en/contact-us'>Contato oficial</a>."
+  menu_content="O site oficial apresenta a marca como especializada em koshari e identifica a filial Shamblion/West El Balad. Não foi localizado menu oficial com preços."
+  pricing_content=aboutarek_prices
+  opening_hours_content=aboutarek_hours
+  payment_content=aboutarek_payment
+  contact_content="**Endereço:** 16 Maarouf St., esquina com Champollion St., filial Shamblion/West El Balad, Downtown Cairo. **Telefones oficiais:** 16011 e +20 2 2577 5935. <a href='https://www.koshary-aboutarek.com/en/contact-us'>Contato oficial</a>."
   links_html="<a href='https://egyptianstreets.com/2022/08/31/how-a-cart-in-downtown-cairo-became-the-ultimate-egyptian-koshari-spot/'>História do restaurante</a> · <a href='https://www.yellowpages.com.eg/en/profile/%D9%83%D8%B4%D8%B1%D9%89-%D8%A7%D8%A8%D9%88-%D8%B7%D8%A7%D8%B1%D9%82/95304'>Perfil comercial complementar</a> · <a href='https://viajar.elperiodico.com/planes/mejores-restaurantes-egipto-vistas-guiza'>Fotografia editorial para consulta</a> — não incorporada por licença não identificada."
 %}
 
@@ -1423,16 +1418,11 @@ Um diretório informa cartões aceitos, mas essa informação não foi confirmad
   fact2_label="Localização"
   fact2_value="Ilha Elefantina · próximo à balsa pública"
   sources_content=nubian_sources
-  detail1_title="Oferta e menu"
-  detail1_content=nubian_menu
-  detail2_title="Preços"
-  detail2_content=nubian_prices
-  detail3_title="Funcionamento"
-  detail3_content=nubian_hours
-  detail4_title="Pagamento"
-  detail4_content=nubian_payment
-  where_title="Endereço e contato"
-  where_content="Telefone listado: +20 11 1554 3346. Confirmar diretamente antes da visita. A travessia depende da balsa pública."
+  menu_content=nubian_menu
+  pricing_content=nubian_prices
+  opening_hours_content=nubian_hours
+  payment_content=nubian_payment
+  contact_content="Telefone listado: +20 11 1554 3346. Confirmar diretamente antes da visita. A travessia depende da balsa pública."
   links_html="<a href='https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html'>Consultar galeria externa</a> — não incorporada por direitos de reutilização não identificados."
   caution_label="Atenção ao deslocamento"
   caution="A visita depende da balsa pública para a Ilha Elefantina. Verificar a última travessia antes de jantar e confirmar o funcionamento do restaurante no mesmo dia."
@@ -1892,15 +1882,10 @@ Fontes: <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — fai
   fact2_icon="/assets/icons/map-pin.svg"
   fact2_label="Localização"
   fact2_value="Centro de Luxor · El Manshiya"
-  detail1_title="Oferta e menu"
-  detail1_content=sofra_menu
-  detail2_title="Preços"
-  detail2_content=sofra_prices
-  detail3_title="Funcionamento"
-  detail3_content=sofra_hours
-  detail4_title="Pagamento"
-  detail4_content=sofra_payment
-  contact_title="Endereço e contato"
+  menu_content=sofra_menu
+  pricing_content=sofra_prices
+  opening_hours_content=sofra_hours
+  payment_content=sofra_payment
   contact_content=sofra_contact
   sources_content=sofra_sources
 %}

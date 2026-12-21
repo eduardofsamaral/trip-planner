@@ -32,24 +32,40 @@ def test_food_cards_use_one_stable_subsection_vocabulary():
         assert field_values(card, "where_title") == ["Onde encontrar"]
 
 
-def test_restaurant_cards_keep_practical_sections_separate_and_ordered():
+def test_restaurant_cards_use_semantic_fields_and_fixed_order():
     cards = [
         block
         for _, source in all_trip_sources()
         for block in include_blocks(source, "restaurant-card")
     ]
     assert cards, "Expected at least one RestaurantCard in trip sources"
-    expected = {
-        "detail1_title": "Oferta e menu",
-        "detail2_title": "Preços",
-        "detail3_title": "Funcionamento",
-        "detail4_title": "Pagamento",
-    }
+    semantic_fields = (
+        "menu_content",
+        "pricing_content",
+        "opening_hours_content",
+        "payment_content",
+        "contact_content",
+        "sources_content",
+    )
+    renderer = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
+    positions = [renderer.index(f"{{% if include.{field} %}}") for field in semantic_fields]
+    assert positions == sorted(positions)
     for card in cards:
-        for field, title in expected.items():
-            assert field_values(card, field) == [title]
-        contact = field_values(card, "contact_title") or field_values(card, "where_title")
-        assert contact == ["Endereço e contato"]
+        for legacy in ("detail1_title", "detail2_title", "detail3_title", "detail4_title",
+                       "detail5_title", "detail6_title", "detail1_content", "detail2_content",
+                       "detail3_content", "detail4_content", "detail5_content", "detail6_content",
+                       "where_title", "where_content", "contact_title"):
+            assert not re.search(rf"\b{legacy}\s*=", card), legacy
+        assert any(re.search(rf"\b{field}\s*=", card) for field in semantic_fields)
+    for field, title in (
+        ("menu_content", "Oferta e menu"),
+        ("pricing_content", "Preços"),
+        ("opening_hours_content", "Funcionamento"),
+        ("payment_content", "Pagamento"),
+        ("contact_content", "Endereço e contato"),
+        ("sources_content", "Fontes e canais"),
+    ):
+        assert f'title="{title}"' in renderer
 
 
 def test_experience_cards_use_canonical_titles_in_canonical_order():
@@ -106,17 +122,23 @@ def test_region_and_stay_cards_enforce_their_fixed_subsection_titles():
     assert "Quarto e privacidade" in stay
 
 
-def test_egypt_restaurants_do_not_merge_functioning_prices_and_payment():
+def test_egypt_restaurants_keep_semantic_operational_fields_separate():
     egypt = (TRIPS / "egito.md").read_text(encoding="utf-8")
     blocks = include_blocks(egypt, "restaurant-card")
     assert blocks
     for block in blocks:
-        assert field_values(block, "detail2_title") == ["Preços"]
-        assert field_values(block, "detail3_title") == ["Funcionamento"]
-        assert field_values(block, "detail4_title") == ["Pagamento"]
+        assert field_values(block, "pricing_content")
+        assert field_values(block, "opening_hours_content")
+        assert field_values(block, "payment_content")
+        assert field_values(block, "contact_content")
+        for legacy in ("detail1_title", "detail2_title", "detail3_title", "detail4_title",
+                       "detail1_content", "detail2_content", "detail3_content", "detail4_content",
+                       "where_title", "where_content"):
+            assert not re.search(rf"\b{legacy}\s*=", block), legacy
     renderer = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
-    assert renderer.index("include.detail3_title") < renderer.index("restaurant_contact_title") < renderer.index("include.detail4_title")
-    assert 'detail2_title="Funcionamento, preços e pagamento"' not in egypt
+    assert renderer.index('title="Preços"') < renderer.index('title="Funcionamento"')
+    assert renderer.index('title="Funcionamento"') < renderer.index('title="Pagamento"')
+    assert renderer.index('title="Pagamento"') < renderer.index('title="Endereço e contato"')
 
 
 def test_legacy_food_and_visit_subsection_names_are_not_used_as_titles():

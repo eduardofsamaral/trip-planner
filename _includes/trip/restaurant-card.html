@@ -40,39 +40,37 @@
     </div>
   </div>
   {% if include.image_caption_html %}<div class="restaurant-card__restaurant-credit">{{ include.image_caption_html }}</div>{% endif %}
-    {% if include.detail1_title or include.detail2_title or include.detail3_title or include.detail4_title or include.contact_title or include.contact_content or include.where_title or include.where_content or include.sources_content or include.links_html %}
+    {% if include.menu_content or include.pricing_content or include.opening_hours_content or include.payment_content or include.contact_content or include.sources_content %}
       <details class="restaurant-card__more">
         <summary>Menu e informações práticas</summary>
         <div class="restaurant-card__more-content">
           <div class="restaurant-card__details">
-            {% if include.detail1_title and include.detail1_content %}
-              {% capture restaurant_section_content %}{{ include.detail1_content | markdownify }}{% endcapture %}
-              {% capture restaurant_detail_icon %}{% include trip/section-icon.html domain="restaurant" title=include.detail1_title %}{% endcapture %}
-              {% include trip/info-section.html modifier="restaurant-card__detail" title=include.detail1_title title_tag=detail_title_tag icon_src=restaurant_detail_icon content_html=restaurant_section_content %}
+            {% if include.menu_content %}
+              {% capture restaurant_section_content %}{{ include.menu_content | markdownify }}{% endcapture %}
+              {% capture restaurant_detail_icon %}{% include trip/section-icon.html domain="restaurant" title="Oferta e menu" %}{% endcapture %}
+              {% include trip/info-section.html modifier="restaurant-card__detail" title="Oferta e menu" title_tag=detail_title_tag icon_src=restaurant_detail_icon content_html=restaurant_section_content %}
             {% endif %}
-            {% if include.detail2_title and include.detail2_content %}
-              {% capture restaurant_section_content %}{{ include.detail2_content | markdownify }}{% endcapture %}
-              {% capture restaurant_detail_icon %}{% include trip/section-icon.html domain="restaurant" title=include.detail2_title %}{% endcapture %}
-              {% include trip/info-section.html modifier="restaurant-card__detail" title=include.detail2_title title_tag=detail_title_tag icon_src=restaurant_detail_icon content_html=restaurant_section_content %}
+            {% if include.pricing_content %}
+              {% capture restaurant_section_content %}{{ include.pricing_content | markdownify }}{% endcapture %}
+              {% capture restaurant_detail_icon %}{% include trip/section-icon.html domain="restaurant" title="Preços" %}{% endcapture %}
+              {% include trip/info-section.html modifier="restaurant-card__detail" title="Preços" title_tag=detail_title_tag icon_src=restaurant_detail_icon content_html=restaurant_section_content %}
             {% endif %}
-            {% if include.detail3_title and include.detail3_content %}
-              {% capture restaurant_section_content %}{{ include.detail3_content | markdownify }}{% endcapture %}
-              {% capture restaurant_detail_icon %}{% include trip/section-icon.html domain="restaurant" title=include.detail3_title %}{% endcapture %}
-              {% include trip/info-section.html modifier="restaurant-card__detail" title=include.detail3_title title_tag=detail_title_tag icon_src=restaurant_detail_icon content_html=restaurant_section_content %}
+            {% if include.opening_hours_content %}
+              {% capture restaurant_section_content %}{{ include.opening_hours_content | markdownify }}{% endcapture %}
+              {% capture restaurant_detail_icon %}{% include trip/section-icon.html domain="restaurant" title="Funcionamento" %}{% endcapture %}
+              {% include trip/info-section.html modifier="restaurant-card__detail" title="Funcionamento" title_tag=detail_title_tag icon_src=restaurant_detail_icon content_html=restaurant_section_content %}
             {% endif %}
-          {% assign restaurant_contact_title = include.contact_title | default: include.where_title | default: "Endereço e contato" %}
-          {% assign restaurant_contact_content = include.contact_content | default: include.where_content %}
-          {% if restaurant_contact_content %}
-            {% capture restaurant_contact_html %}{{ restaurant_contact_content | markdownify }}{% endcapture %}
-            {% capture restaurant_contact_icon %}{% include trip/section-icon.html domain="restaurant" title=restaurant_contact_title %}{% endcapture %}
-            {% include trip/info-section.html modifier="restaurant-card__contact" title=restaurant_contact_title title_tag=detail_title_tag icon_src=restaurant_contact_icon content_html=restaurant_contact_html content_layout=include.contact_layout %}
-          {% endif %}
+            {% if include.payment_content %}
+              {% capture restaurant_section_content %}{{ include.payment_content | markdownify }}{% endcapture %}
+              {% capture restaurant_detail_icon %}{% include trip/section-icon.html domain="restaurant" title="Pagamento" %}{% endcapture %}
+              {% include trip/info-section.html modifier="restaurant-card__detail" title="Pagamento" title_tag=detail_title_tag icon_src=restaurant_detail_icon content_html=restaurant_section_content %}
+            {% endif %}
           </div>
-            {% if include.detail4_title and include.detail4_content %}
-              {% capture restaurant_section_content %}{{ include.detail4_content | markdownify }}{% endcapture %}
-              {% capture restaurant_detail_icon %}{% include trip/section-icon.html domain="restaurant" title=include.detail4_title %}{% endcapture %}
-              {% include trip/info-section.html modifier="restaurant-card__detail" title=include.detail4_title title_tag=detail_title_tag icon_src=restaurant_detail_icon content_html=restaurant_section_content %}
-            {% endif %}
+          {% if include.contact_content %}
+            {% capture restaurant_contact_html %}{{ include.contact_content | markdownify }}{% endcapture %}
+            {% capture restaurant_contact_icon %}{% include trip/section-icon.html domain="restaurant" title="Endereço e contato" %}{% endcapture %}
+            {% include trip/info-section.html modifier="restaurant-card__contact" title="Endereço e contato" title_tag=detail_title_tag icon_src=restaurant_contact_icon content_html=restaurant_contact_html content_layout=include.contact_layout %}
+          {% endif %}
           {% if include.sources_content %}
             {% capture restaurant_sources_html %}{{ include.sources_content | markdownify }}{% endcapture %}
             {% capture restaurant_sources_icon %}{% include trip/section-icon.html domain="restaurant" title="Fontes e canais" %}{% endcapture %}

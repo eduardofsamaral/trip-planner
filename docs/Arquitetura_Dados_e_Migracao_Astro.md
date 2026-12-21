@@ -1,0 +1,179 @@
+---
+layout: page
+title: "Arquitetura de Dados e Migração para Astro"
+permalink: /metodo/arquitetura-dados-astro/
+---
+
+# Arquitetura de Dados e Migração para Astro
+
+**Status:** decisão arquitetural aprovada; definições e migração ainda não iniciadas  
+**Escopo:** todos os roteiros atuais e futuros do Planejador de Viagens
+
+## 1. Decisão aprovada
+
+O projeto adotará **Astro como tecnologia-alvo para o site**. A adoção será feita em etapas independentes:
+
+1. **Definições arquiteturais:** estabelecer o modelo canônico de dados, os contratos, as relações, as validações, a separação entre dados e narrativa, e os requisitos da camada de apresentação. Esta etapa não substitui Jekyll nem altera o site em produção.
+2. **Migração de tecnologia:** somente depois de revisar e aprovar as definições arquiteturais, implementar Astro, migrar componentes e páginas, validar equivalência funcional e visual e realizar a troca controlada da publicação.
+
+Jekyll/Liquid continuará sendo a implementação de publicação durante a primeira etapa e durante a construção/testes da nova implementação. Não haverá duas fontes oficiais de dados: a migração deverá preservar uma única fonte canônica e evitar bifurcação de conteúdo.
+
+## 2. Princípios arquiteturais
+
+- **Dados estruturados são a fonte oficial dos fatos e decisões estruturáveis das viagens.** O Markdown não será mais tratado como banco de dados nem como contrato implícito para a renderização.
+- **Markdown permanece disponível para narrativa e conteúdo editorial contextual**, como explicações culturais, contexto histórico, justificativas, observações e textos cuja natureza seja genuinamente discursiva. Não duplicar nele dados que já tenham fonte canônica no modelo.
+- **A arquitetura do domínio não depende do gerador de site.** Entidades, identificadores, relações, estados, evidências, regras de planejamento e validações não podem depender de Liquid, Astro, HTML ou CSS.
+- **A apresentação consome dados; não os redefine.** Componentes recebem estruturas tipadas e não devem inferir fatos por busca de palavras em textos, convenções frágeis de headings ou parsing de HTML.
+- **Separar fato, avaliação e apresentação.** Um fato (ex.: duração, preço, horário) não é a mesma coisa que sua avaliação (ex.: estimado, confirmado, pendente) ou sua representação visual (ex.: indicador, chip, card).
+- **Preservar rastreabilidade.** Valores, fontes, URLs, autoria, licença, data de consulta, premissas, grau de confiança e histórico necessário devem permanecer associados à informação relevante.
+- **Não apagar durante a migração.** Dados só podem ser removidos de documentos antigos depois de mapeamento, migração, validação de paridade e confirmação de que todos os consumidores usam a fonte nova.
+
+## 3. Contratos que compõem a arquitetura
+
+A arquitetura será documentada por contratos complementares:
+
+1. **Contrato Universal de Dados:** entidades, campos, tipos, IDs estáveis, relações, cardinalidade, vocabulários controlados, unidades, estados de evidência, fontes, datas e regras de integridade.
+2. **Contrato Editorial Universal:** organização da informação, hierarquia semântica, nomenclatura, ordem funcional, alocação local/regional/transversal e regras de não duplicação.
+3. **Contrato de Componentes e Apresentação:** responsabilidade dos componentes de domínio, dados de entrada e saída, estados, acessibilidade, comportamento responsivo e consumo exclusivo dos tokens do Design System.
+4. **Contrato de Publicação:** como a aplicação monta páginas, navegação, rotas, metadados, imagens, mapas, conteúdo público e conteúdo interno. Deve ser implementável sem acoplar os contratos de dados ao gerador.
+
+Nenhum desses contratos deve usar CSS, classes, HTML ou sintaxe de template como representação do domínio.
+
+## 4. Escopo mínimo do Trip Data Model
+
+O inventário e o modelo deverão avaliar, sem presumir que toda viagem use todas as entidades:
+
+- **Viagem:** identidade estável, título, estado, região, países, período/janelas, duração, origem e retorno.
+- **Etapas e agrupamentos:** cidade-base, circuito itinerante, agrupamento regional, destino com pernoite independente, bate-volta e parada de passagem.
+- **Locais:** cidades, regiões, estações, aeroportos, atrações e outros pontos geográficos referenciados.
+- **Programa:** dias, visitas, atividades, atrações e experiências, com relações explícitas a etapas e locais.
+- **Transportes:** trechos, modalidades, origem/destino, duração, frequência, custos, conexões, condições e alternativas.
+- **Hospedagem e gastronomia:** opções e informações operacionais associadas à etapa/local correto.
+- **Orçamento:** categorias, valores/faixas, moeda, escopo, premissas, contingência, exclusões e estado de estimativa.
+- **Preparação:** documentos, entrada, segurança, saúde, acessibilidade, contatos e contingências.
+- **Evidências e fontes:** fonte, URL, data de consulta, validade/reconfirmação, autoria/licença quando aplicável, grau de confiança e informação sustentada.
+- **Narrativa editorial:** referências a blocos de Markdown ou conteúdo textual, com identificadores e localização explícitos, sem duplicar fatos estruturados.
+
+A lista é um inventário inicial de domínios, não uma decisão de que cada entidade será um arquivo ou tabela independente. O modelo deverá evitar tanto estruturas monolíticas quanto fragmentação excessiva.
+
+## 5. Requisitos de qualidade e integridade
+
+O Contrato Universal de Dados deverá definir e permitir validar:
+
+- identificadores estáveis, únicos e independentes do nome exibido;
+- referências válidas entre viagem, etapas, locais, visitas, transportes, custos e fontes;
+- tipos explícitos e unidades normalizadas para duração, distância, moeda, datas e horários;
+- distinção entre confirmado, estimado, sugerido, pendente, histórico e não encontrado;
+- origem/retorno obrigatórios em Recife (REC) e duração máxima de 30 dias corridos porta a porta, incluindo voos e deslocamentos;
+- regras de agrupamento e limite de até 3 horas por direção para bate-voltas, salvo exceção justificada;
+- integridade de fontes, datas de consulta, licenças e reconfirmação;
+- ausência de duplicação contraditória e tratamento explícito de dados ausentes;
+- validação de esquemas, vocabulários, referências, regras de domínio e consistência entre entidades;
+- fixtures sintéticas que cubram todos os tipos de agrupamento e casos condicionais, sem depender apenas de Egito e Marrocos.
+
+Os estados de evidência não podem ser inferidos a partir da aparência ou de texto livre. Um valor estimado nunca deve ser apresentado como tarifa disponível ou contratação confirmada.
+
+## 6. Decisões técnicas pendentes da etapa arquitetural
+
+Astro está escolhido como tecnologia-alvo, mas os detalhes de implementação serão definidos após o contrato do domínio. A etapa arquitetural deve decidir:
+
+- formato canônico de armazenamento (por exemplo, YAML ou JSON), considerando legibilidade, validação, relações e manutenção;
+- organização dos arquivos e fronteiras entre dados por viagem, entidades compartilhadas e conteúdo narrativo;
+- uso de esquemas e validação independente do framework;
+- política para conteúdo público e interno, considerando que o repositório é público e não oferece confidencialidade;
+- estratégia de imagens, mapas, fontes, links e conteúdo externo;
+- geração do catálogo e do Atlas diretamente do modelo;
+- estratégia de migração dos componentes existentes e preservação do Design System;
+- requisitos de build, testes, preview, acessibilidade, desempenho e publicação no GitHub Pages;
+- critérios de equivalência e plano de rollback.
+
+Não fixar caminhos como `_data/trips/` ou `src/content/` antes dessa avaliação. O formato e a localização devem servir ao modelo de domínio e permitir migração sem reescrever os dados.
+
+## 7. Fases de execução
+
+### Fase A — Inventário e diagnóstico (sem alterar o site)
+
+- [ ] Inventariar todos os campos e estruturas dos 16 roteiros.
+- [ ] Identificar dados duplicados, dados embutidos no Markdown, front matter, includes, scripts e transformações.
+- [ ] Mapear todos os consumidores atuais: Jekyll/Liquid, includes, layouts, scripts Python, testes, Actions, Atlas e catálogo.
+- [ ] Classificar cada informação como dado estruturável, narrativa, metadado editorial, dado derivado ou conteúdo interno.
+- [ ] Registrar origem, destino proposto, regras de transformação e riscos por campo.
+
+**Registro do levantamento:** consultar [Inventário Arquitetural — Fase A](Inventario_Arquitetural_Fase_A.md). O documento registra a primeira varredura dos 16 roteiros, os consumidores identificados e as divergências de publicação observadas em Egito e Marrocos. O inventário permanece em andamento; suas observações são diagnósticas e não autorizam alterações nos roteiros.
+
+### Fase B — Definição do modelo e dos contratos (entregável da primeira etapa)
+
+- [ ] Aprovar o Contrato Universal de Dados e seu dicionário de dados.
+- [ ] Definir IDs, relações, tipos, unidades, vocabulários e estados de evidência.
+- [ ] Definir a separação entre dados canônicos, narrativa Markdown e metadados editoriais.
+- [ ] Aprovar os contratos Editorial, Componentes/Apresentação e Publicação como camadas independentes.
+- [ ] Definir schemas e testes de integridade, com fixtures sintéticas.
+- [ ] Escolher formato e organização física dos dados, justificando a decisão.
+- [ ] Definir a política de conteúdo público/interno e a preservação do histórico.
+- [ ] Validar o modelo contra Egito e Marrocos sem migrar nem apagar conteúdo.
+- [ ] Apresentar os documentos e exemplos para revisão antes de iniciar a implementação tecnológica.
+
+**Gate de aprovação:** a etapa de definições só termina quando o modelo, os contratos, o mapeamento e os critérios de aceite forem revisados. A aprovação não autoriza automaticamente a migração de tecnologia.
+
+### Fase C — Preparação da migração tecnológica (Astro)
+
+- [ ] Criar uma implementação isolada de Astro, sem substituir o site publicado.
+- [ ] Conectar o modelo canônico aos schemas e validadores aprovados.
+- [ ] Implementar primeiro layout, navegação, catálogo e uma página de roteiro piloto.
+- [ ] Reimplementar componentes de domínio usando os contratos aprovados e os tokens do Design System.
+- [ ] Integrar conteúdo narrativo sem voltar a usar Markdown como banco de dados.
+- [ ] Configurar preview e build no GitHub Actions.
+
+### Fase D — Migração e validação progressiva
+
+- [ ] Migrar Egito como piloto e Marrocos como segundo caso, cobrindo cidade-base e circuito itinerante.
+- [ ] Comparar dados, conteúdo, rotas, navegação, DOM, acessibilidade, responsividade e apresentação com o site atual.
+- [ ] Executar testes de integridade, regressão visual e links/fontes.
+- [ ] Migrar os demais roteiros em lotes, sem alterar decisões de viagem.
+- [ ] Verificar paridade antes de remover conteúdo legado de cada roteiro.
+
+### Fase E — Corte e limpeza
+
+- [ ] Definir janela de corte e plano de rollback.
+- [ ] Publicar Astro somente após os critérios de aceite.
+- [ ] Retirar Jekyll/Liquid e dependências antigas apenas quando não houver consumidores.
+- [ ] Remover parsers e geradores redundantes, atualizar documentação e workflows.
+- [ ] Arquivar ou remover o SVG de painel e `generate_dashboard.py` somente após transferir suas validações úteis para validadores independentes e confirmar que nenhuma função necessária foi perdida.
+
+## 8. Tratamento de generate_dashboard.py
+
+O script atual mistura geração de SVG, leitura própria de front matter e avaliação de completude baseada parcialmente em headings e expressões do Markdown. Essa lógica não será transportada para Astro.
+
+- As verificações de integridade dos dados passam a ser responsabilidade do validador do Trip Data Model.
+- Os critérios editoriais passam a ser testes dos contratos Editorial e de Publicação.
+- O catálogo de viagens será produzido pelo site diretamente a partir do modelo canônico.
+- A classificação de maturidade documental e o SVG serão avaliados como funcionalidades separadas. Só serão mantidos se houver necessidade de produto demonstrada.
+- O script e seus workflows permanecem ativos até que as funções necessárias tenham substitutos testados. Não remover durante a Fase A ou B.
+
+## 9. Fora de escopo nesta primeira etapa
+
+- substituir o site Jekyll em produção;
+- migrar componentes para Astro;
+- alterar o Design System ou criar uma nova identidade visual;
+- reescrever os 16 roteiros;
+- apagar dados, histórico, fontes, imagens ou conteúdo editorial;
+- alterar rotas, custos, datas, destinos, reservas ou decisões de viagem;
+- mesclar PRs ou publicar uma nova implementação sem revisão e autorização.
+
+## 10. Critérios de aceite da etapa arquitetural
+
+- [ ] Existe um inventário completo e rastreável dos dados e consumidores.
+- [ ] Cada informação possui classificação e destino canônico definidos.
+- [ ] O modelo define IDs, tipos, relações, unidades, vocabulários e evidências.
+- [ ] As regras de planejamento do projeto são validáveis sem depender de Jekyll/Liquid.
+- [ ] Dados e narrativa estão separados sem perda de contexto.
+- [ ] Contratos Editorial, de Componentes e de Publicação não dependem de tecnologia específica.
+- [ ] Egito e Marrocos validam o modelo sem exigir exceções arbitrárias.
+- [ ] Testes sintéticos cobrem diferentes agrupamentos e ausência legítima de conteúdo.
+- [ ] O papel futuro do dashboard e de cada script está documentado.
+- [ ] A organização e o formato de armazenamento foram justificados e aprovados.
+- [ ] Nenhuma migração de tecnologia ou remoção de dados ocorreu antes da aprovação.
+
+---
+
+**Regra de governança:** primeiro aprovar a arquitetura; depois migrar a tecnologia. Astro é a direção escolhida, não uma autorização para antecipar a implementação.
