@@ -272,10 +272,18 @@ class VisitGroupTabsTests(unittest.TestCase):
         cards = re.findall(r"{% include trip/experience-card\.html([\s\S]*?)%}", self.trip)
         self.assertEqual(len(cards), 17)
         for card in cards:
-            self.assertRegex(card, r'stat\d+_label="Duração estimada"')
-            self.assertRegex(card, r'stat\d+_value="[^"]+"')
-            for section in ("Acesso, ingressos e custo", "Conforto e cuidados", "Como encaixar no roteiro"):
-                self.assertIn(section, card)
+            indicators_match = re.search(r'\bindicators=(\w+)', card)
+            self.assertIsNotNone(indicators_match)
+            capture_name = indicators_match.group(1)
+            capture = re.search(
+                r"{% capture " + re.escape(capture_name) + r" %}([\s\S]*?){% endcapture %}",
+                self.trip,
+            )
+            self.assertIsNotNone(capture)
+            self.assertRegex(capture.group(1), r'id=duration\|value=[^|]+')
+            for field in ("access_cost_content=", "comfort_safety_content=", "itinerary_fit_content="):
+                self.assertIn(field, card)
+            self.assertNotRegex(card, r'\b(?:stat\d+_|detail\d+_)')
 
     def test_circuit_transport_durations_match_five_day_stages(self):
         self.assertIn("Dia 4: 4–5 h até Midelt", self.trip)
