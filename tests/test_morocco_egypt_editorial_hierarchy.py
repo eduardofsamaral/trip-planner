@@ -252,6 +252,9 @@ def test_morocco_budget_is_a_concise_public_section_with_visual_summary_first():
     assert "R$ 13.000–17.000" in public_budget
     assert "A cotar · pacote 5 dias/4 noites" in public_budget
     assert "total do casal ainda não consolidado" in public_budget
+    assert "R$ 28.700–38.300" not in public_budget
+    assert "R$ 28.700–38.300" in internal_budget
+    assert "Total pendente de cotação do circuito de 5 dias/4 noites." in content
     assert "{% include trip/seasonal-comparison.html" in public_budget
 
 
