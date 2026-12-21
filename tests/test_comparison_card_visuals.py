@@ -222,7 +222,7 @@ class ComparisonCardVisualTests(unittest.TestCase):
         resolver = (ROOT / "_includes" / "trip" / "section-icon.html").read_text(encoding="utf-8")
         self.assertIn("credit-card.svg", resolver)
         self.assertIn('domain="restaurant"', restaurant)
-        self.assertIn('title=include.detail4_title', restaurant)
+        self.assertIn('title="Pagamento"', restaurant)
         self.assertTrue((ROOT / "assets" / "icons" / "credit-card.svg").exists())
 
     def test_stay_card_uses_restaurant_style_subsection_panels_without_domain_unification(self):
@@ -269,7 +269,7 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertEqual(STAY.count("include trip/info-section.html"), 2)
         self.assertIn('title="Preço e datas"', STAY)
         self.assertIn('title="Quarto e privacidade"', STAY)
-        self.assertIn('include.detail4_title', restaurant)
+        self.assertIn('title="Pagamento"', restaurant)
         resolver = (ROOT / "_includes" / "trip" / "section-icon.html").read_text(encoding="utf-8")
         self.assertIn("credit-card.svg", resolver)
         self.assertIn(".info-section {", SCSS)
@@ -301,7 +301,7 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertIn('.info-section--layout-inline .info-section__content', SCSS)
         self.assertIn('flex-wrap: wrap', SCSS)
         self.assertIn('flex-direction: column', SCSS)
-        self.assertIn('title=restaurant_contact_title', restaurant)
+        self.assertIn('title="Endereço e contato"', restaurant)
         self.assertIn('title="Fontes e canais"', restaurant)
         self.assertIn('content_layout=include.contact_layout', restaurant)
         self.assertIn('content_layout=include.sources_layout', restaurant)
