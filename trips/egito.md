@@ -569,6 +569,17 @@ observar como as três pirâmides, os templos e a Esfinge formam um mesmo territ
 {% capture attraction_1_detail_6 %}
 <p>O Ministério do Turismo e Antiguidades informa <strong>07h–17h, diariamente</strong>, horário também indicado na tabela oficial de ingressos. A última entrada não é informada separadamente de forma inequívoca; não planejar a chegada perto do fechamento. Reconfirmar o horário e eventuais regras de acesso antes da visita. <a href="https://egymonuments.gov.eg/archaeological-sites/giza-plateau/">Ministério — Planalto de Gizé</a> · <a href="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf">Tabela oficial de ingressos e horários (PDF)</a>.</p>
 {% endcapture %}
+{% capture experience_egypt_indicators_01 %}
+id=duration|value=3–5 h|note=Sem contar trânsito e transfer|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=Diariamente · 07h–17h|note=Última entrada não informada separadamente|icon=/assets/icons/clock.svg
+||
+id=best_time|value=Na abertura|note=Preferir manhã cedo; fevereiro–março tende a ser mais ameno que o verão|icon=/assets/icons/sunrise.svg
+||
+id=admission|value=EGP 700|note=Adulto estrangeiro; acesso geral ao planalto. Quéops: + EGP 1.000 (opcional)|icon=/assets/icons/ticket.svg
+||
+id=physical_effort|value=Exigente|note=Areia, desníveis, sol e caminhadas|icon=/assets/icons/footsteps.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="6"
   title="Planalto de Gizé e Esfinge"
@@ -578,41 +589,16 @@ observar como as três pirâmides, os templos e a Esfinge formam um mesmo territ
   image_caption=attraction_1_caption
   intro=attraction_1_intro
   essential=attraction_1_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="3–5 h"
-  stat1_note="Sem contar trânsito e transfer"
-  stat2_label="Esforço físico"
-  stat2_icon="/assets/icons/footsteps.svg"
-  stat2_value="Exigente"
-  stat2_note="Areia, desníveis, sol e caminhadas"
-  stat3_label="Quando visitar"
-  stat3_icon="/assets/icons/sunrise.svg"
-  stat3_value="Na abertura"
-  stat3_note="Preferir manhã cedo; fevereiro–março tende a ser mais ameno que o verão"
-  stat4_label="Ingresso"
-  stat4_icon="/assets/icons/ticket.svg"
-  stat4_value="EGP 700"
   action_url="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf"
   action_label="Consultar tabela oficial de ingressos"
-  stat4_note="Adulto estrangeiro; acesso geral ao planalto. Quéops: + EGP 1.000 (opcional)"
-  stat5_label="Funcionamento"
-  stat5_icon="/assets/icons/clock.svg"
-  stat5_value="Diariamente · 07h–17h"
-  stat5_note="Última entrada não informada separadamente"
-
-  detail1_title="O que observar"
-  detail1_content=attraction_1_detail_1
-  detail2_title="Percurso e experiências"
-  detail2_content=attraction_1_detail_2
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=attraction_1_detail_3
-  detail4_title="Horário de funcionamento"
-  detail4_content=attraction_1_detail_6
-  detail5_title="Conforto e cuidados"
-  detail5_content=attraction_1_detail_4
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=attraction_1_detail_5%}
+  observation_content=attraction_1_detail_1
+  experience_content=attraction_1_detail_2
+  access_cost_content=attraction_1_detail_3
+  opening_hours_content=attraction_1_detail_6
+  comfort_safety_content=attraction_1_detail_4
+  itinerary_fit_content=attraction_1_detail_5
+  indicators=experience_egypt_indicators_01
+%}
 
 {% capture attraction_2_caption %}
 Foto: Mohamed abdelzaher, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Hall_Grand_Egyptian_museum.jpg">origem</a>.
@@ -643,6 +629,15 @@ galerias principais, escadaria monumental, objetos de Tutancâmon conforme a con
 {% capture attraction_2_detail_6 %}
 <p><strong>Complexo:</strong> 08h30–19h aos domingos, segundas, terças, quintas e sextas; 08h30–22h às quartas e sábados. <strong>Galerias:</strong> 09h–18h nos mesmos cinco dias; 09h–21h às quartas e sábados. <strong>Última entrada nas galerias:</strong> uma hora antes do fechamento (17h ou 20h, conforme o dia). Horários locais do Cairo. Conferir a data e o horário selecionado na bilheteria oficial. <a href="https://tickets.gem.eg/">Bilheteria oficial do GEM — horários e compra</a>.</p>
 {% endcapture %}
+{% capture experience_egypt_indicators_02 %}
+id=duration|value=3–4 h|note=Visita ao museu; reservar meio dia ou mais|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=Varia por dia · 08h30–22h|note=Galerias fecham às 18h ou 21h; última entrada 1 h antes|icon=/assets/icons/clock.svg
+||
+id=admission|value=EGP 1.830|note=Referência registrada desde 01/11/2026; reconfirmar no checkout oficial|icon=/assets/icons/ticket.svg
+||
+id=physical_effort|value=Caminhada extensa|note=Galerias e escadaria monumental; pausas ajudam a dosar o percurso|icon=/assets/icons/footsteps.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="6"
   title="Grande Museu Egípcio (GEM)"
@@ -652,37 +647,16 @@ galerias principais, escadaria monumental, objetos de Tutancâmon conforme a con
   image_caption=attraction_2_caption
   intro=attraction_2_intro
   essential=attraction_2_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="3–4 h"
-  stat1_note="Visita ao museu; reservar meio dia ou mais"
-  stat2_label="Esforço físico"
-  stat2_icon="/assets/icons/footsteps.svg"
-  stat2_value="Caminhada extensa"
-  stat2_note="Galerias e escadaria monumental; pausas ajudam a dosar o percurso"
-  stat3_label="Ingresso"
-  stat3_icon="/assets/icons/ticket.svg"
-  stat3_value="EGP 1.830"
   action_url="https://tickets.gem.eg/"
   action_label="Ingressos e horários oficiais"
-  stat3_note="Referência registrada desde 01/11/2026; reconfirmar no checkout oficial"
-  stat4_label="Funcionamento"
-  stat4_icon="/assets/icons/clock.svg"
-  stat4_value="Varia por dia · 08h30–22h"
-  stat4_note="Galerias fecham às 18h ou 21h; última entrada 1 h antes"
-
-  detail1_title="O que observar"
-  detail1_content=attraction_2_detail_1
-  detail2_title="Percurso e experiências"
-  detail2_content=attraction_2_detail_2
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=attraction_2_detail_3
-  detail4_title="Horário de funcionamento"
-  detail4_content=attraction_2_detail_6
-  detail5_title="Conforto e cuidados"
-  detail5_content=attraction_2_detail_4
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=attraction_2_detail_5%}
+  observation_content=attraction_2_detail_1
+  experience_content=attraction_2_detail_2
+  access_cost_content=attraction_2_detail_3
+  opening_hours_content=attraction_2_detail_6
+  comfort_safety_content=attraction_2_detail_4
+  itinerary_fit_content=attraction_2_detail_5
+  indicators=experience_egypt_indicators_02
+%}
 
 ##### Cairo histórico
 
@@ -713,6 +687,15 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
 {% capture attraction_4_detail_6 %}
 <p><strong>Cidadela:</strong> 08h–17h, diariamente, conforme o Ministério do Turismo e Antiguidades. A última entrada não é informada separadamente. Mesquitas, museus e edifícios internos podem ter horários ou acessos próprios; confirmar quais estarão abertos no dia. “Cairo histórico” não é um único recinto com horário uniforme: verificar individualmente cada monumento incluído no passeio. <a href="https://egymonuments.gov.eg/archaeological-sites/cairo-citadel/">Ministério — Cidadela do Cairo</a>.</p>
 {% endcapture %}
+{% capture experience_egypt_indicators_03 %}
+id=duration|value=2–3 h|note=Tempo na Cidadela; deslocamento e passeio pelo Cairo histórico à parte|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=Cidadela · diariamente 08h–17h|note=Monumentos do Cairo histórico têm horários próprios|icon=/assets/icons/clock.svg
+||
+id=admission|value=EGP 550|note=Tarifa estrangeiro na tabela ministerial consultada; conferir inclusões|icon=/assets/icons/ticket.svg
+||
+id=physical_effort|value=Moderado (estimativa)|note=Pátios, edifícios e circulação a pé; confirmar acessos internos|icon=/assets/icons/footsteps.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="6"
   title="Cidadela de Saladino e Cairo histórico"
@@ -722,50 +705,29 @@ pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a
   image_caption=attraction_4_caption
   intro=attraction_4_intro
   essential=attraction_4_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="2–3 h"
-  stat1_note="Tempo na Cidadela; deslocamento e passeio pelo Cairo histórico à parte"
-  stat2_label="Esforço físico"
-  stat2_icon="/assets/icons/footsteps.svg"
-  stat2_value="Moderado (estimativa)"
-  stat2_note="Pátios, edifícios e circulação a pé; confirmar acessos internos"
-  stat3_label="Ingresso"
-  stat3_icon="/assets/icons/ticket.svg"
-  stat3_value="EGP 550"
-  stat3_note="Tarifa estrangeiro na tabela ministerial consultada; conferir inclusões"
-  stat4_label="Funcionamento"
-  stat4_icon="/assets/icons/clock.svg"
-  stat4_value="Cidadela · diariamente 08h–17h"
-  stat4_note="Monumentos do Cairo histórico têm horários próprios"
-
-  detail1_title="O que observar"
-  detail1_content=attraction_4_detail_1
-  detail2_title="Percurso e experiências"
-  detail2_content=attraction_4_detail_2
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=attraction_4_detail_3
-  detail4_title="Horário de funcionamento"
-  detail4_content=attraction_4_detail_6
-  detail5_title="Conforto e cuidados"
-  detail5_content=attraction_4_detail_4
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=attraction_4_detail_5%}
+  observation_content=attraction_4_detail_1
+  experience_content=attraction_4_detail_2
+  access_cost_content=attraction_4_detail_3
+  opening_hours_content=attraction_4_detail_6
+  comfort_safety_content=attraction_4_detail_4
+  itinerary_fit_content=attraction_4_detail_5
+  indicators=experience_egypt_indicators_03
+%}
 
 #### Bate-voltas e excursões desde Cairo/Gizé
 
 {% capture saqqara_transport %}
-id=egypt_saqqara_memphis_option_01|mode=private_driver|title=Motorista privado com espera|status=preferred|label=Preferencial|duration=Dia contratado, com roteiro fechado|notes=É a opção com melhor controle de sequência, tempo em cada sítio e retorno à hospedagem. Solicitar preço total com veículo, combustível, estacionamento, espera, guia e eventuais taxas discriminados.
+id=saqqara_transport_option_01|mode=private_driver|title=Motorista privado com espera|status=preferred|label=Preferencial|duration=Dia contratado, com roteiro fechado|notes=É a opção com melhor controle de sequência, tempo em cada sítio e retorno à hospedagem. Solicitar preço total com veículo, combustível, estacionamento, espera, guia e eventuais taxas discriminados.
 ||
-id=egypt_saqqara_memphis_option_02|mode=shared_excursion|title=Excursão organizada compartilhada|status=alternative|label=Alternativa de custo|notes=Pode reduzir o custo por pessoa, mas confirmar tamanho do grupo, ordem das paradas, duração efetiva em Saqqara, inclusão de Mênfis, ingressos, almoço, pickup e cancelamento.
+id=saqqara_transport_option_02|mode=shared_excursion|title=Excursão organizada compartilhada|status=alternative|label=Alternativa de custo|notes=Pode reduzir o custo por pessoa, mas confirmar tamanho do grupo, ordem das paradas, duração efetiva em Saqqara, inclusão de Mênfis, ingressos, almoço, pickup e cancelamento.
 ||
-id=egypt_saqqara_memphis_option_03|mode=taxi_or_app|title=Aplicativos/táxis por trecho|status=alternative|label=Flexibilidade com risco|notes=Podem atender aos deslocamentos, mas exigem sinal e coordenação de espera. Não presumir disponibilidade imediata em Mit Rahina; combinar retorno antes de iniciar a visita.
+id=saqqara_transport_option_03|mode=taxi_or_app|title=Aplicativos/táxis por trecho|status=alternative|label=Flexibilidade com risco|notes=Podem atender aos deslocamentos, mas exigem sinal e coordenação de espera. Não presumir disponibilidade imediata em Mit Rahina; combinar retorno antes de iniciar a visita.
 ||
-id=egypt_saqqara_memphis_option_04|mode=public_transport|title=Transporte público combinado|status=not_recommended|label=Não recomendado|notes=A sucessão de linhas, estações e táxis locais tende a consumir tempo e torna incerto o retorno no mesmo dia. Não usar como premissa para cumprir os dois sítios no mesmo roteiro.
+id=saqqara_transport_option_04|mode=public_transport|title=Transporte público combinado|status=not_recommended|label=Não recomendado|notes=A sucessão de linhas, estações e táxis locais tende a consumir tempo e torna incerto o retorno no mesmo dia. Não usar como premissa para cumprir os dois sítios no mesmo roteiro.
 {% endcapture %}
 
 {% capture saqqara_summary %}
-<p><strong>Dinâmica logística:</strong> Bate-volta · retorno à mesma hospedagem.</p>
+<p><strong>Dinâmica logística:</strong> Bate-volta · retorno à mesma hospedagem</p>
 A necrópole de Saqqara e o Museu a Céu Aberto de Mênfis ficam ao sul do Cairo e funcionam como um circuito de dia inteiro. Saqqara exige tempo para percorrer áreas dispersas; Mênfis é uma parada menor, mas acrescenta outro ingresso e deslocamento local.
 {% endcapture %}
 {% capture visit_saqqara_memphis_route %}
@@ -778,12 +740,18 @@ A necrópole de Saqqara e o Museu a Céu Aberto de Mênfis ficam ao sul do Cairo
 
 {% capture visit_saqqara_memphis_operating %}
 <p><strong>Ingressos:</strong> o bilhete inclusivo de Saqqara publicado pelo Ministério custa EGP 1.400 por adulto estrangeiro e inclui área, Museu Imhotep e tumbas especificadas na página oficial. Mênfis aparece a EGP 200 por adulto estrangeiro no portal oficial. Provisão-base: EGP 1.600 por pessoa (EGP 3.200 para duas), sem transporte, guia, alimentação ou estacionamento. Confirmar no checkout o escopo e tarifas vigentes; não presumir que o ingresso de Saqqara cubra Mênfis.</p>
+
 <p><strong>Funcionamento:</strong> Saqqara 08h–16h, diariamente, conforme o Ministério. O portal oficial de Mênfis indica entrada a partir de 08h e última entrada às 16h. Planejar chegada com antecedência e reconfirmar antes da viagem.</p>
+
+<p><strong>Observação sobre a modalidade:</strong> Confirmar roteiro, espera, ingressos e retorno</p>
+
+<p><strong>Observação sobre a duração:</strong> Estimativa com 3–4 h em Saqqara, parada em Mênfis e trânsito variável</p>
 {% endcapture %}
 
 {% capture visit_saqqara_memphis_precautions %}
 <p><strong>Cuidados e calendário:</strong> os sítios são expostos ao sol e Saqqara é extensa; levar água, proteção solar e calçado firme. Confirmar pickup, ordem, tempo de espera, inclusões, cancelamento e retorno ao hotel. </p>
-<p><strong>Antes de contratar:</strong> confirmar por escrito pickup, sequência, duração em cada sítio, ingressos incluídos, tempo de espera, retorno ao hotel, preço total e cancelamento. Não acrescentar Dahshur sem reavaliar o dia.</p>
+
+<strong>Antes de contratar:</strong> confirmar por escrito pickup, sequência, duração em cada sítio, ingressos incluídos, tempo de espera, retorno ao hotel, preço total e cancelamento. Não acrescentar Dahshur sem reavaliar o dia.
 {% endcapture %}
 
 {% capture visit_saqqara_memphis_itinerary %}
@@ -796,20 +764,11 @@ A necrópole de Saqqara e o Museu a Céu Aberto de Mênfis ficam ao sul do Cairo
   title="Saqqara e Mênfis"
   description="Necrópole de Djoser e vestígios da antiga capital egípcia, desde Cairo/Gizé."
   route="Cairo/Gizé → Saqqara → Mênfis → Cairo/Gizé"
-  stat1_label="Dinâmica logística"
-  stat1_icon="/assets/icons/route.svg"
-  stat1_value="Bate-volta · retorno à mesma hospedagem"
-  stat2_label="Du{% include trip/visit-card.html
-  id="saqqara-memphis-visit"
-  eyebrow="Bate-volta 02"
-  badge="Dia inteiro"
-  title="Saqqara e Mênfis"
-  description="Necrópole de Djoser e vestígios da antiga capital egípcia, desde Cairo/Gizé."
-  route="Cairo/Gizé → Saqqara → Mênfis → Cairo/Gizé"
   summary=saqqara_summary
   origin="Cairo/Gizé"
   destination="Saqqara e Mênfis"
-  duration="Dia inteiro · cerca de 7–9 h"
+  duration="Cerca de 7–9 h"
+  duration_label="Duração porta a porta"
   travel_mode="Motorista privado ou excursão organizada"
   transport_options=saqqara_transport
   transport_icon="🚐"
@@ -819,7 +778,13 @@ A necrópole de Saqqara e o Museu a Céu Aberto de Mênfis ficam ao sul do Cairo
   operating_conditions_content=visit_saqqara_memphis_operating
   precautions_content=visit_saqqara_memphis_precautions
   itinerary_fit_content=visit_saqqara_memphis_itinerary
-%}eríodos; Mênfis foi centro político e religioso fundamental.
+%}
+
+{% capture attraction_3_caption %}
+Foto: Richard Mortel, Wikimedia Commons, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Step_Pyramid_of_Djoser,_ca._2700_BCE;_Saqqara.jpg">origem</a>.
+{% endcapture %}
+{% capture attraction_3_intro %}
+A pirâmide escalonada de Djoser, associada ao arquiteto Imhotep, marca etapa decisiva na evolução das construções monumentais em pedra. A necrópole reúne túmulos de diferentes períodos; Mênfis foi centro político e religioso fundamental.
 {% endcapture %}
 {% capture attraction_3_essential %}
 complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.
@@ -842,6 +807,15 @@ complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em M
 {% capture attraction_3_detail_6 %}
 <p>O horário publicado para Saqqara é 08h–16h, diariamente, conforme o Ministério do Turismo e Antiguidades. A última entrada e o horário de Mênfis devem ser confirmados com as autoridades locais ou operador antes da visita. <a href="https://egymonuments.gov.eg/archaeological-sites/saqqara">Ministério — Saqqara</a> · <a href="https://egymonuments.gov.eg/en/world-heritage/memphis-and-its-necropolis/">Ministério — Memphis e sua necrópole</a>.</p>
 {% endcapture %}
+{% capture experience_egypt_indicators_04 %}
+id=duration|value=Dia inteiro|note=Inclui deslocamentos desde Cairo e visitas aos dois sítios|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=Saqqara · diariamente 08h–16h|note=Mênfis: horário específico não confirmado|icon=/assets/icons/clock.svg
+||
+id=admission|value=EGP 1.400|note=Bilhete all-inclusive de Saqqara; Mênfis pode exigir bilhete separado|icon=/assets/icons/ticket.svg
+||
+id=physical_effort|value=Exigente|note=Sítios dispersos e exposição ao sol; motorista/guia facilita a sequência|icon=/assets/icons/footsteps.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
   title="Saqqara e Mênfis"
@@ -851,35 +825,14 @@ complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em M
   image_caption=attraction_3_caption
   intro=attraction_3_intro
   essential=attraction_3_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="Dia inteiro"
-  stat1_note="Inclui deslocamentos desde Cairo e visitas aos dois sítios"
-  stat2_label="Esforço físico"
-  stat2_icon="/assets/icons/footsteps.svg"
-  stat2_value="Exigente"
-  stat2_note="Sítios dispersos e exposição ao sol; motorista/guia facilita a sequência"
-  stat3_label="Ingresso"
-  stat3_icon="/assets/icons/ticket.svg"
-  stat3_value="EGP 1.400"
-  stat3_note="Bilhete all-inclusive de Saqqara; Mênfis pode exigir bilhete separado"
-  stat4_label="Funcionamento"
-  stat4_icon="/assets/icons/clock.svg"
-  stat4_value="Saqqara · diariamente 08h–16h"
-  stat4_note="Mênfis: horário específico não confirmado"
-
-  detail1_title="O que observar"
-  detail1_content=attraction_3_detail_1
-  detail2_title="Percurso e experiências"
-  detail2_content=attraction_3_detail_2
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=attraction_3_detail_3
-  detail4_title="Horário de funcionamento"
-  detail4_content=attraction_3_detail_6
-  detail5_title="Conforto e cuidados"
-  detail5_content=attraction_3_detail_4
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=attraction_3_detail_5%}
+  observation_content=attraction_3_detail_1
+  experience_content=attraction_3_detail_2
+  access_cost_content=attraction_3_detail_3
+  opening_hours_content=attraction_3_detail_6
+  comfort_safety_content=attraction_3_detail_4
+  itinerary_fit_content=attraction_3_detail_5
+  indicators=experience_egypt_indicators_04
+%}
 
 #### Gastronomia
 
@@ -1007,11 +960,11 @@ Fontes consultadas em 15/12/2026: [Lonely Planet — bairros de Cairo](https://w
 
 A síntese destaca candidatos com ação definida: cotação prioritária ou referência direta de mercado. Novotel Cairo El Borg, Hilton Cairo Zamalek Residences e Kempinski Nile Hotel permanecem no inventário como comparadores territoriais, sem card individual nesta rodada.
 
-{% include trip/stay-card.html name="Steigenberger Hotel El Tahrir Cairo" priority="reference" image="https://commons.wikimedia.org/wiki/Special:FilePath/CairoSteigenbergerHotelElTahrir.jpg?width=900" image_alt="Fachada oeste do Steigenberger Hotel El Tahrir Cairo" image_credit_html="Foto: Roland Unger, Wikimedia Commons, <a href='https://commons.wikimedia.org/wiki/File:CairoSteigenbergerHotelElTahrir.jpg' target='_blank' rel='noopener noreferrer'>CC BY-SA 4.0</a>." price_indicator="US$ 676 + US$ 162 em blocos separados" location_indicator="Downtown · Tahrir" room_indicator="Duplo anunciado · tarifa não vinculada" status="Cotações observadas — unidades por validar" area="Downtown / Qasr el-Nil / Tahrir" fit="Referência de padrão em Downtown, na região territorial prioritária." price="Bloco inicial: US$ 676 total / 5 noites (24/02–01/03/2027), 2 adultos, somente hospedagem; impostos e taxas incluídos na tarifa publicada. Noite final: US$ 162 total / 1 noite (08–09/03/2027), na mesma propriedade. São blocos e tarifas independentes, não uma estadia contínua nem uma cotação combinada; revalidar ambos no checkout." privacy="O hotel anuncia quartos duplos com banheiro privativo e ar-condicionado; nenhuma das duas tarifas foi vinculada a uma categoria/unidade específica com esses requisitos." conditions="Para cada bloco, confirmar categoria e cama exatas, disponibilidade, banheiro privativo da unidade tarifada, cancelamento e política de pagamento. Referência de mercado, não seleção nem reserva." url="https://traveldeals.com/deals/steigenberger-hotel-el-tahrir-cairo-2027-02-24-7n-nr"  official_url="https://hrewards.com/en/steigenberger-hotel-el-tahrir-cairo" source_label="Canal de terceiros · TravelDeals" caution_level="neutral" %}
+{% include trip/stay-card.html name="Steigenberger Hotel El Tahrir Cairo" priority="reference" image="https://commons.wikimedia.org/wiki/Special:FilePath/CairoSteigenbergerHotelElTahrir.jpg?width=900" image_alt="Fachada oeste do Steigenberger Hotel El Tahrir Cairo" image_credit_html="Foto: Roland Unger, Wikimedia Commons, <a href='https://commons.wikimedia.org/wiki/File:CairoSteigenbergerHotelElTahrir.jpg' target='_blank' rel='noopener noreferrer'>CC BY-SA 4.0</a>." price_indicator="US$ 676 + US$ 162 em blocos separados" location_indicator="Downtown · Tahrir" room_indicator="Duplo anunciado · tarifa não vinculada" research_note="Cotações observadas — unidades por validar" area="Downtown / Qasr el-Nil / Tahrir" fit="Referência de padrão em Downtown, na região territorial prioritária." price="Bloco inicial: US$ 676 total / 5 noites (24/02–01/03/2027), 2 adultos, somente hospedagem; impostos e taxas incluídos na tarifa publicada. Noite final: US$ 162 total / 1 noite (08–09/03/2027), na mesma propriedade. São blocos e tarifas independentes, não uma estadia contínua nem uma cotação combinada; revalidar ambos no checkout." privacy="O hotel anuncia quartos duplos com banheiro privativo e ar-condicionado; nenhuma das duas tarifas foi vinculada a uma categoria/unidade específica com esses requisitos." conditions="Para cada bloco, confirmar categoria e cama exatas, disponibilidade, banheiro privativo da unidade tarifada, cancelamento e política de pagamento. Referência de mercado, não seleção nem reserva." url="https://traveldeals.com/deals/steigenberger-hotel-el-tahrir-cairo-2027-02-24-7n-nr"  official_url="https://hrewards.com/en/steigenberger-hotel-el-tahrir-cairo" source_label="Canal de terceiros · TravelDeals" caution_level="neutral" %}
 
 
-{% include trip/stay-card.html name="Tahrir Plaza Suites" priority="primary" price_indicator="Sem total confirmado" location_indicator="Tahrir · 19 Meret Basha" room_indicator="Duplo documentado · tarifa pendente" status="Categoria dupla documentada — sem cotação para as datas" area="Downtown / Tahrir — 19 Meret Basha Street" fit="Candidato bem localizado no eixo Tahrir e Museu Egípcio." price="Sem total confirmado para 24/02–01/03/2027 (5 noites), 2 adultos e 1 quarto. O calendário público consultado não apresentou essas datas." privacy="As categorias Hathor Deluxe Double (18 m²), Queen (20–22 m²) e King têm banheiro privativo e ar-condicionado descritos no canal de reservas." conditions="Escolher categoria dupla específica; confirmar disponibilidade, tarifa total com impostos/taxas, cancelamento, cama, ruído e condição atual da unidade. Nenhuma reserva." url="https://app.inn-connect.com/book/properties/Tahrir%20Plaza%20Suites"  official_url="https://tahrirplazasuitescairo.com/" source_label="Canal de reservas de terceiro · Inn-Connect (vínculo a reconfirmar)" caution_level="neutral" %}
-{% include trip/stay-card.html name="Grand City Palace Hotel" priority="alternative" price_indicator="Sem tarifa confirmada" location_indicator="Downtown · Al Amir Kedadar" room_indicator="Deluxe Double/Twin descrito" rating="8,3/10" review_count="160" rating_source="Booking.com" rating_date="15/12/2026" status="Categoria dupla documentada — sem cotação para as datas" area="Downtown / entorno de Tahrir — Al Amir Kedadar" fit="Alternativa central para cotação paralela ao candidato prioritário." price="Sem tarifa confirmada para 24/02–01/03/2027 (5 noites), 2 adultos e 1 quarto. Preços de outras datas não foram usados como cotação." privacy="Booking.com descreve quartos Deluxe Double ou Twin para 2 hóspedes, com banheiro privativo e ar-condicionado." conditions="Nota publicada 8,3/10 em 160 avaliações. Confirmar configuração de cama, manutenção, ruído, total com impostos/taxas, cancelamento e disponibilidade." url="https://www.booking.com/hotel/eg/grand-city-palace-abdeen.html"  source_label="Booking.com · terceiro" caution_level="neutral" %}
+{% include trip/stay-card.html name="Tahrir Plaza Suites" priority="primary" price_indicator="Sem total confirmado" location_indicator="Tahrir · 19 Meret Basha" room_indicator="Duplo documentado · tarifa pendente" research_note="Categoria dupla documentada — sem cotação para as datas" area="Downtown / Tahrir — 19 Meret Basha Street" fit="Candidato bem localizado no eixo Tahrir e Museu Egípcio." price="Sem total confirmado para 24/02–01/03/2027 (5 noites), 2 adultos e 1 quarto. O calendário público consultado não apresentou essas datas." privacy="As categorias Hathor Deluxe Double (18 m²), Queen (20–22 m²) e King têm banheiro privativo e ar-condicionado descritos no canal de reservas." conditions="Escolher categoria dupla específica; confirmar disponibilidade, tarifa total com impostos/taxas, cancelamento, cama, ruído e condição atual da unidade. Nenhuma reserva." url="https://app.inn-connect.com/book/properties/Tahrir%20Plaza%20Suites"  official_url="https://tahrirplazasuitescairo.com/" source_label="Canal de reservas de terceiro · Inn-Connect (vínculo a reconfirmar)" caution_level="neutral" %}
+{% include trip/stay-card.html name="Grand City Palace Hotel" priority="alternative" price_indicator="Sem tarifa confirmada" location_indicator="Downtown · Al Amir Kedadar" room_indicator="Deluxe Double/Twin descrito" rating="8,3/10" review_count="160" rating_source="Booking.com" rating_date="15/12/2026" research_note="Categoria dupla documentada — sem cotação para as datas" area="Downtown / entorno de Tahrir — Al Amir Kedadar" fit="Alternativa central para cotação paralela ao candidato prioritário." price="Sem tarifa confirmada para 24/02–01/03/2027 (5 noites), 2 adultos e 1 quarto. Preços de outras datas não foram usados como cotação." privacy="Booking.com descreve quartos Deluxe Double ou Twin para 2 hóspedes, com banheiro privativo e ar-condicionado." conditions="Nota publicada 8,3/10 em 160 avaliações. Confirmar configuração de cama, manutenção, ruído, total com impostos/taxas, cancelamento e disponibilidade." url="https://www.booking.com/hotel/eg/grand-city-palace-abdeen.html"  source_label="Booking.com · terceiro" caution_level="neutral" %}
 
 **Síntese comparativa:** priorizar cotação paralela de Tahrir Plaza Suites e Grand City Palace; manter Steigenberger como referência de padrão e preço. Zamalek e Garden City seguem como comparadores territoriais, não como opções validadas para o orçamento. As tarifas independentes do Steigenberger, as categorias duplas documentadas e todas as pendências permanecem detalhadas nos cards e no inventário abaixo.
 
@@ -1097,6 +1050,15 @@ pavilhões, colunatas, relevos e paisagem da ilha.
 {% capture attraction_8_detail_6 %}
 <p><strong>07h–16h, diariamente</strong>, conforme o Ministério do Turismo e Antiguidades. Esse é o horário do sítio; a travessia de barco até a ilha depende dos operadores e das condições locais. A última entrada não é publicada separadamente. Confirmar horário do barco de ida e, principalmente, o último retorno à margem antes de embarcar. <a href="https://egymonuments.gov.eg/en/archaeological-sites/philae">Ministério — Philae</a>.</p>
 {% endcapture %}
+{% capture experience_egypt_indicators_05 %}
+id=duration|value=2–3 h|note=Inclui embarque e visita; espera do barco pode variar|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=Diariamente · 07h–16h|note=Barco tem operação e retorno próprios|icon=/assets/icons/clock.svg
+||
+id=best_time|value=Outubro–março|note=Preferir manhã ou fim da tarde|icon=/assets/icons/sunrise.svg
+||
+id=physical_effort|value=Moderado|note=Barco obrigatório, escadas, embarcadouro e piso irregular|icon=/assets/icons/footsteps.svg
+{% endcapture %}
 {% include trip/experience-card.html
   title="Templo de Philae"
   priority="must-see"
@@ -1105,55 +1067,40 @@ pavilhões, colunatas, relevos e paisagem da ilha.
   image_caption=attraction_8_caption
   intro=attraction_8_intro
   essential=attraction_8_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="2–3 h"
-  stat1_note="Inclui embarque e visita; espera do barco pode variar"
-  stat2_label="Esforço físico"
-  stat2_icon="/assets/icons/footsteps.svg"
-  stat2_value="Moderado"
-  stat2_note="Barco obrigatório, escadas, embarcadouro e piso irregular"
-  stat3_label="Quando visitar"
-  stat3_icon="/assets/icons/sunrise.svg"
-  stat3_value="Outubro–março"
-  stat3_note="Preferir manhã ou fim da tarde"
-  stat4_label="Funcionamento"
-  stat4_icon="/assets/icons/clock.svg"
-  stat4_value="Diariamente · 07h–16h"
-  stat4_note="Barco tem operação e retorno próprios"
-
-  detail1_title="O que observar"
-  detail1_content=attraction_8_detail_1
-  detail2_title="Percurso e experiências"
-  detail2_content=attraction_8_detail_2
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=attraction_8_detail_3
-  detail4_title="Horário de funcionamento"
-  detail4_content=attraction_8_detail_6
-  detail5_title="Conforto e cuidados"
-  detail5_content=attraction_8_detail_4
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=attraction_8_detail_5%}
+  observation_content=attraction_8_detail_1
+  experience_content=attraction_8_detail_2
+  access_cost_content=attraction_8_detail_3
+  opening_hours_content=attraction_8_detail_6
+  comfort_safety_content=attraction_8_detail_4
+  itinerary_fit_content=attraction_8_detail_5
+  indicators=experience_egypt_indicators_05
+%}
 
 
 #### Bate-voltas e excursões desde Aswan
 
 {% capture abu_transport %}
-id=egypt_abu_simbel_option_01|mode=shared_excursion|title=Excursão rodoviária compartilhada|status=preferred|label=Referência do roteiro|duration=Cerca de 10 h no total|notes=É a premissa atual. Procurar operador com pickup no hotel, ida e volta, horários definidos e confirmação explícita sobre ingresso, guia, bagagem e cancelamento.
+id=abu_transport_option_01|mode=shared_excursion|title=Excursão rodoviária compartilhada|status=preferred|label=Referência do roteiro|duration=Cerca de 10 h no total|notes=É a premissa atual. Procurar operador com pickup no hotel, ida e volta, horários definidos e confirmação explícita sobre ingresso, guia, bagagem e cancelamento.
 ||
-id=egypt_abu_simbel_option_02|mode=other|title=Transfer rodoviário privado|status=alternative|label=Alternativa flexível|duration=3–3,5 h por trecho, mais visita|notes=Permite maior controle de horário e ritmo, mas exige cotação específica e confirmação de motorista, veículo, autorizações, espera no local e retorno a Aswan.
+id=abu_transport_option_02|mode=other|title=Transfer rodoviário privado|status=alternative|label=Alternativa flexível|duration=3–3,5 h por trecho, mais visita|notes=Permite maior controle de horário e ritmo, mas exige cotação específica e confirmação de motorista, veículo, autorizações, espera no local e retorno a Aswan.
 ||
-id=egypt_abu_simbel_option_03|mode=overnight|title=Pernoite em Abu Simbel|status=not_approved|label=Alternativa não aprovada|duration=1 noite adicional ou realocada|notes=Pode reduzir a pressão de uma excursão longa no mesmo dia. Exigiria estudar hospedagem e transporte de retorno, substituindo uma noite de Aswan; não alterar o calendário sem validar ambos.
+id=abu_transport_option_03|mode=overnight|title=Pernoite em Abu Simbel|status=not_approved|label=Alternativa não aprovada|duration=1 noite adicional ou realocada|notes=Pode reduzir a pressão de uma excursão longa no mesmo dia. Exigiria estudar hospedagem e transporte de retorno, substituindo uma noite de Aswan; não alterar o calendário sem validar ambos.
 ||
-id=egypt_abu_simbel_option_04|mode=air|title=Opção aérea|status=unconfirmed|label=Disponibilidade a verificar|notes=Não é premissa do roteiro. Só considerar se houver ida e volta compatíveis com a data, traslados entre aeroporto e templos e tempo útil suficiente no sítio. Não presumir voo direto Abu Simbel–Cairo; qualquer retorno deve ser planejado via Aswan.
+id=abu_transport_option_04|mode=air|title=Opção aérea|status=unconfirmed|label=Disponibilidade a verificar|notes=Não é premissa do roteiro. Só considerar se houver ida e volta compatíveis com a data, traslados entre aeroporto e templos e tempo útil suficiente no sítio. Não presumir voo direto Abu Simbel–Cairo; qualquer retorno deve ser planejado via Aswan.
 ||
-id=egypt_abu_simbel_option_05|mode=bus|title=Ônibus público|status=conditional|label=Somente após confirmação|notes=Antes de considerar, confirmar horários de ida e volta, política para visitantes estrangeiros, acesso à hospedagem e tempo disponível no sítio. Não presumir retorno flexível.
+id=abu_transport_option_05|mode=bus|title=Ônibus público|status=conditional|label=Somente após confirmação|notes=Antes de considerar, confirmar horários de ida e volta, política para visitantes estrangeiros, acesso à hospedagem e tempo disponível no sítio. Não presumir retorno flexível.
 {% endcapture %}
 
 {% capture abu_logistics_summary %}
-<p><strong>Dinâmica logística:</strong> Bate-volta · retorno à mesma hospedagem.</p>
+<p><strong>Dinâmica logística:</strong> Bate-volta · retorno à mesma hospedagem</p>
 Abu Simbel fica a aproximadamente **280–300 km de Aswan**. O percurso rodoviário leva cerca de **3–3,5 h por trecho**; a excursão compartilhada pesquisada anuncia aproximadamente **10 h no total**. É uma jornada longa, com saída muito cedo: reservar o dia inteiro e não combinar outra atração.
 {% endcapture %}
+{% capture visit_abu_simbel_operating %}
+<p><strong>Observação sobre a modalidade:</strong> Operação e disponibilidade a confirmar</p>
+
+<p><strong>Observação sobre a duração:</strong> Jornada estimada; confirmar com o operador</p>
+{% endcapture %}
+
 {% capture visit_abu_simbel_precautions %}
 <ul>
 <li>Confirmar por escrito pickup, ponto de embarque, duração real, ingresso, guia, bagagem, horário de retorno e política de cancelamento.</li>
@@ -1163,37 +1110,10 @@ Abu Simbel fica a aproximadamente **280–300 km de Aswan**. O percurso rodoviá
 
 {% capture visit_abu_simbel_itinerary %}
 <p><strong>Impacto no calendário:</strong> a excursão compartilhada permanece como referência de planejamento, ainda sujeita à confirmação do operador. O dia seguinte em Aswan continua reservado para recuperação e margem. Não combinar Abu Simbel, outro deslocamento longo e voo internacional no mesmo dia.</p>
-<p><strong>Impacto no calendário:</strong> excursão compartilhada permanece como referência, ainda sujeita à confirmação. O dia seguinte em Aswan continua reservado para recuperação e margem. Não combinar Abu Simbel, outro deslocamento longo e voo internacional no mesmo dia.</p>
+
+<strong>Impacto no calendário:</strong> excursão compartilhada permanece como referência, ainda sujeita à confirmação. O dia seguinte em Aswan continua reservado para recuperação e margem. Não combinar Abu Simbel, outro deslocamento longo e voo internacional no mesmo dia.
 {% endcapture %}
 {% include trip/visit-card.html
-  id="abu-simbel-visit"
-  eyebrow="Bate-volta 01"
-  badge="Dia inteiro"
-  title="Abu Simbel"
-  description="Templos de Ramsés II e Nefertari, a partir de Aswan."
-  route="Aswan → Abu Simbel → Aswan"
-  stat1_label="Dinâmica logística"
-  stat1_icon="/assets/icons/route.svg"
-  stat1_value="Bate-volta · retorno à mesma hospedagem"
-  stat2_label="Duração porta a porta"
-  stat2_icon="/assets/icons/timer.svg"
-  stat2_value="Cerca de 10 h"
-  stat2_note="Jornada estimada; confirmar com o operador"
-  stat3_label="Origem"
-  stat3_icon="/assets/icons/map-pin.svg"
-  stat3_value="Aswan"
-  stat4_label="Modalidade de referência"
-  stat4_icon="/assets/icons/bus.svg"
-  stat4_value="Excursão rodoviária compartilhada"
-  stat4_note="Operação e disponibilidade a confirmar"
-  summary=abu_logistics_summary
-  transport_content=abu_transport
-  detail1_title="Percurso, alternativas e condições"
-  detail1_content=abu_before_booking
-%}
-
-{% capture abu_caption %}
-Foto: David Mate{% include trip/visit-card.html
   id="abu-simbel-visit"
   eyebrow="Bate-volta 01"
   badge="Dia inteiro"
@@ -1203,21 +1123,45 @@ Foto: David Mate{% include trip/visit-card.html
   summary=abu_logistics_summary
   origin="Aswan"
   destination="Abu Simbel"
-  duration="Cerca de 10 h no total"
+  duration="Cerca de 10 h"
+  duration_label="Duração porta a porta"
   travel_mode="Excursão rodoviária compartilhada"
   transport_options=abu_transport
   transport_icon="🚌"
   transport_context="Comparação de transporte · excursão opcional de dia inteiro"
   operation_status="Operação a confirmar"
+  operating_conditions_content=visit_abu_simbel_operating
   precautions_content=visit_abu_simbel_precautions
   itinerary_fit_content=visit_abu_simbel_itinerary
-%}cial de venda consultado em 16/12/2026 apresenta <strong>EGP 822</strong> para adulto estrangeiro, enquanto a tabela PDF ministerial e a página do Ministério publicam <strong>EGP 750</strong>. A referência provisória é EGP 822, por ser o valor exibido no fluxo de venda; confirmar o preço final no checkout e se o ingresso cobre os dois templos. Transporte e serviços do operador são cobrados à parte. <a href="https://egymonuments.com/locations/details/AbuSimbel">Portal oficial de venda — Abu Simbel</a> · <a href="https://egymonuments.gov.eg/archaeological-sites/abu-simbel/">Página do Ministério — Abu Simbel</a> · <a href="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf">Tabela ministerial (PDF)</a>.</p>
+%}
+
+{% capture abu_caption %}
+Foto: David Mateos García, Wikimedia Commons, CC BY 2.0 — <a href="https://commons.wikimedia.org/wiki/File:Abu_Simbel.jpg">origem</a>.
+{% endcapture %}
+{% capture abu_intro %}
+Os templos foram construídos no reinado de Ramsés II e dedicados a divindades e à imagem régia. Foram desmontados e reconstruídos em terreno mais alto para evitar a inundação do reservatório de Aswan; a operação tornou-se símbolo da campanha internacional de salvamento da Núbia.
+{% endcapture %}
+{% capture abu_essential %}
+Fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor.
+{% endcapture %}
+{% capture abu_observation %}
+<p>Fachada monumental com colossos de Ramsés II, alinhamento interno, santuário e templo menor dedicado a Nefertari/Hathor. A iluminação interior e o alinhamento solar são temas de interpretação, não espetáculo garantido na visita comum.</p>
+{% endcapture %}
+{% capture abu_access %}
+<p>O portal oficial de venda consultado em 16/12/2026 apresenta <strong>EGP 822</strong> para adulto estrangeiro, enquanto a tabela PDF ministerial e a página do Ministério publicam <strong>EGP 750</strong>. A referência provisória é EGP 822, por ser o valor exibido no fluxo de venda; confirmar o preço final no checkout e se o ingresso cobre os dois templos. Transporte e serviços do operador são cobrados à parte. <a href="https://egymonuments.com/locations/details/AbuSimbel">Portal oficial de venda — Abu Simbel</a> · <a href="https://egymonuments.gov.eg/archaeological-sites/abu-simbel/">Página do Ministério — Abu Simbel</a> · <a href="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf">Tabela ministerial (PDF)</a>.</p>
 {% endcapture %}
 {% capture abu_care %}
 <p>Levar água, proteção solar e itens pessoais necessários para um dia extenso. Confirmar conforto do veículo, paradas, alimentação, checkpoints e retorno. Não programar outra atração exigente no mesmo dia.</p>
 {% endcapture %}
 {% capture abu_hours %}
 <p><strong>Horário publicado pelo Ministério: 06h–17h, diariamente.</strong> O portal oficial de venda informa última entrada às 16h no horário de inverno. Não tratar 17h como horário de última admissão: planejar chegada até 16h e reconfirmar a regra na data da visita. <a href="https://egymonuments.gov.eg/archaeological-sites/abu-simbel/">Ministério — Abu Simbel</a> · <a href="https://egymonuments.com/locations/details/AbuSimbel">Portal oficial — horário e última entrada</a>.</p>
+{% endcapture %}
+{% capture experience_egypt_indicators_06 %}
+id=duration|value=1 h 30 min–2 h|note=Tempo no sítio; deslocamento desde Aswan é apresentado acima|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=Diariamente · 06h–17h|note=Última entrada pode ocorrer antes do fechamento|icon=/assets/icons/clock.svg
+||
+id=physical_effort|value=Moderado (estimativa)|note=Percurso no complexo; estrada longa não incluída neste indicador|icon=/assets/icons/footsteps.svg
 {% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
@@ -1228,27 +1172,12 @@ Foto: David Mate{% include trip/visit-card.html
   image_caption=abu_caption
   intro=abu_intro
   essential=abu_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="1 h 30 min–2 h"
-  stat1_note="Tempo no sítio; deslocamento desde Aswan é apresentado acima"
-  stat2_label="Esforço físico"
-  stat2_icon="/assets/icons/footsteps.svg"
-  stat2_value="Moderado (estimativa)"
-  stat2_note="Percurso no complexo; estrada longa não incluída neste indicador"
-  stat3_label="Funcionamento"
-  stat3_icon="/assets/icons/clock.svg"
-  stat3_value="Diariamente · 06h–17h"
-  stat3_note="Última entrada pode ocorrer antes do fechamento"
-
-  detail1_title="O que observar"
-  detail1_content=abu_observation
-  detail2_title="Acesso, ingressos e custo"
-  detail2_content=abu_access
-  detail3_title="Horário de funcionamento"
-  detail3_content=abu_hours
-  detail4_title="Conforto e cuidados"
-  detail4_content=abu_care%}
+  observation_content=abu_observation
+  access_cost_content=abu_access
+  opening_hours_content=abu_hours
+  comfort_safety_content=abu_care
+  indicators=experience_egypt_indicators_06
+%}
 
 ##### Edfu e Kom Ombo
 
@@ -1257,34 +1186,44 @@ São mais lógicos como paradas de passagem no deslocamento Aswan–Luxor ou em 
 ##### Paradas opcionais no deslocamento entre bases
 
 {% capture edfu_komombo_transport %}
-id=egypt_edfu_kom_ombo_option_01|mode=private_transfer|title=Transfer privado com motorista e espera|status=preferred|label=Mais aderente à visita dos dois templos|duration=Estimativa de 7–9 h porta a porta|notes=Permite sair de Aswan com bagagem, visitar Kom Ombo primeiro e Edfu depois e terminar na hospedagem em Luxor. A estimativa considera cerca de 3,5 h de estrada sem paradas, aproximadamente 2,5–3 h de visitas e margens para embarque, alimentação e controles. Contratar como serviço unidirecional, com bagagem protegida e espera incluída.
+id=edfu_komombo_transport_option_01|mode=private_transfer|title=Transfer privado com motorista e espera|status=preferred|label=Mais aderente à visita dos dois templos|duration=Estimativa de 7–9 h porta a porta|notes=Permite sair de Aswan com bagagem, visitar Kom Ombo primeiro e Edfu depois e terminar na hospedagem em Luxor. A estimativa considera cerca de 3,5 h de estrada sem paradas, aproximadamente 2,5–3 h de visitas e margens para embarque, alimentação e controles. Contratar como serviço unidirecional, com bagagem protegida e espera incluída.
 ||
-id=egypt_edfu_kom_ombo_option_02|mode=organized_excursion|title=Excursão privada organizada com drop-off em Luxor|status=alternative|label=Alternativa estruturada|notes=Alguns operadores oferecem o percurso como passeio com traslado final em Luxor. Confirmar que não é um tour circular com retorno a Aswan, que as duas entradas estão incluídas ou discriminadas e que a hospedagem em Luxor é o ponto final contratado.
+id=edfu_komombo_transport_option_02|mode=organized_excursion|title=Excursão privada organizada com drop-off em Luxor|status=alternative|label=Alternativa estruturada|notes=Alguns operadores oferecem o percurso como passeio com traslado final em Luxor. Confirmar que não é um tour circular com retorno a Aswan, que as duas entradas estão incluídas ou discriminadas e que a hospedagem em Luxor é o ponto final contratado.
 ||
-id=egypt_edfu_kom_ombo_option_03|mode=train|title=Trem direto Aswan–Luxor|status=alternative|label=Melhor para deslocamento sem visitas|notes=É a alternativa a priorizar se o objetivo for chegar a Luxor com menor esforço e sem paradas turísticas. Não permite visitar os templos como parte do trajeto; não planejar desembarques improvisados em Edfu ou Kom Ombo sem bilhetes, bagagem e transporte local previamente organizados.
+id=edfu_komombo_transport_option_03|mode=train|title=Trem direto Aswan–Luxor|status=alternative|label=Melhor para deslocamento sem visitas|notes=É a alternativa a priorizar se o objetivo for chegar a Luxor com menor esforço e sem paradas turísticas. Não permite visitar os templos como parte do trajeto; não planejar desembarques improvisados em Edfu ou Kom Ombo sem bilhetes, bagagem e transporte local previamente organizados.
 ||
-id=egypt_edfu_kom_ombo_option_04|mode=cruise|title=Cruzeiro pelo Nilo|status=alternative|label=Experiência de vários dias · exige replanejamento|notes=Inclui navegação e escalas em templos conforme o itinerário do barco. Os programas usuais ocupam várias noites e têm dias/horários fixos; não é substituição simples do transfer de 05/03. Só considerar trocando noites e revendo toda a sequência, sem presumir disponibilidade ou paradas garantidas.
+id=edfu_komombo_transport_option_04|mode=cruise|title=Cruzeiro pelo Nilo|status=alternative|label=Experiência de vários dias · exige replanejamento|notes=Inclui navegação e escalas em templos conforme o itinerário do barco. Os programas usuais ocupam várias noites e têm dias/horários fixos; não é substituição simples do transfer de 05/03. Só considerar trocando noites e revendo toda a sequência, sem presumir disponibilidade ou paradas garantidas.
 {% endcapture %}
 
 {% capture edfu_komombo_summary %}
-<p><strong>Dinâmica logística:</strong> Transfer unidirecional com duas paradas.</p>
+<p><strong>Dinâmica logística:</strong> Transfer unidirecional com duas paradas</p>
 A transferência Aswan–Luxor pode ser transformada em um dia de patrimônio no caminho, visitando **Kom Ombo primeiro** e **Edfu depois**, sem regressar à cidade de origem. É uma alternativa opcional ao trem direto, não um bate-volta. A sequência preserva o sentido norte da viagem e termina na hospedagem em Luxor.
 {% endcapture %}
 
 {% capture visit_edfu_kom_ombo_route %}
 <p><strong>Kom Ombo:</strong> templo duplo dedicado a Sobek e Haroeris, junto ao Nilo; reservar aproximadamente 45–75 min para o conjunto e o Museu do Crocodilo, conforme interesse e acesso no dia. O ingresso oficial consultado indica EGP 450 por adulto estrangeiro e inclui o Museu do Crocodilo; confirmar escopo no checkout.</p>
+
 <p><strong>Edfu:</strong> Templo de Hórus, um dos conjuntos ptolomaicos mais bem preservados do Egito. Reservar cerca de 1–1,5 h para pátio, pilone, salas hipostilas e santuário, além do traslado local entre estacionamento/centro e entrada quando necessário.</p>
 {% endcapture %}
 
 {% capture visit_edfu_kom_ombo_operating %}
 <p><strong>Ingressos de referência:</strong> Edfu EGP 550 + Kom Ombo EGP 450 = <strong>EGP 1.000 por pessoa</strong> (EGP 2.000 para duas pessoas), sem transporte, guia ou serviços adicionais. Valores publicados nos portais oficiais consultados em 17/12/2026; reconfirmar no checkout antes da viagem.</p>
+
 <p><strong>Horários e ordem:</strong> Edfu tem divergência entre páginas oficiais: o portal de venda indica início às 07h e última entrada às 16h; a página do Ministério lista abertura às 06h em domingos e quartas e às 07h nos demais dias, com fechamento às 17h. Kom Ombo aparece com início às 07h e última entrada às 20h no portal de venda; tabela ministerial consultada informa fechamento às 21h. Planejar Edfu como a parada limitante e chegar com margem; confirmar os horários efetivos na semana da visita.</p>
+
 <p><strong>Fontes e reconfirmação:</strong> <a href="https://egymonuments.gov.eg/en/monuments/temple-of-edfu/">Ministério — Templo de Edfu</a> · <a href="https://egymonuments.com/details/Edfu">Portal oficial de ingressos — Edfu</a> · <a href="https://egymonuments.com/en/locations/details/KomOmboTemple">Portal oficial de ingressos — Kom Ombo</a> · <a href="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf">Tabela ministerial de ingressos e horários (PDF)</a> · <a href="https://www.haqqitours.com/en/egypt/aswan/tours/private-edfu-and-kom-ombo-day-trip-with-transfer-to-luxor-from-aswan/">Exemplo de operador para transferência com paradas e drop-off em Luxor</a>. Consulta: 17/12/2026. Tarifas, horários, operação e autorizações devem ser reconfirmados antes da contratação.</p>
+
+<p><strong>Observação sobre a modalidade:</strong> Cotação e autorização operacional pendentes</p>
+
+<p><strong>Observação sobre a duração:</strong> Estimativa com visitas; sem paradas, estrada leva cerca de 3,5 h</p>
+
+<p>Bagagem segue no veículo; chegada final em Luxor</p>
 {% endcapture %}
 
 {% capture visit_edfu_kom_ombo_precautions %}
 <p><strong>Cuidados:</strong> levar passaportes, água, proteção solar e calçado firme. A retirada de bagagem deve ser possível durante as visitas e o veículo deve permanecer disponível; confirmar procedimentos de checkpoint, autorização do operador e seguro. Não deixar bagagem desacompanhada nem depender de táxi espontâneo entre a estação/centro e os templos.</p>
-<p><strong>Antes de contratar:</strong> confirmar por escrito a ordem Kom Ombo → Edfu, duração e tempo de espera em cada templo, bagagem no veículo, água/almoço, ingressos, guia, permissões/controles, ponto de desembarque em Luxor, preço total e cancelamento. Não aceitar roteiro que termine com retorno a Aswan.</p>
+
+<strong>Antes de contratar:</strong> confirmar por escrito a ordem Kom Ombo → Edfu, duração e tempo de espera em cada templo, bagagem no veículo, água/almoço, ingressos, guia, permissões/controles, ponto de desembarque em Luxor, preço total e cancelamento. Não aceitar roteiro que termine com retorno a Aswan.
 {% endcapture %}
 
 {% capture visit_edfu_kom_ombo_itinerary %}
@@ -1298,26 +1237,11 @@ A transferência Aswan–Luxor pode ser transformada em um dia de patrimônio no
   title="Edfu e Kom Ombo"
   description="Dois templos no percurso entre Aswan e Luxor, sem retorno à base de origem."
   route="Aswan → Kom Ombo → Edfu → Luxor"
-  stat1_label="Dinâmica logística"
-  stat1_icon="/assets/icons/route.svg"
-  stat1_value="Transfer unidirecional com duas paradas"
-  stat1_note="Bagagem segue no veículo; chegada final em Luxor"
-  stat2_label="Duração porta a porta"
-  stat2_icon="/assets/icons/timer.svg"
-  stat2_value="Cerca de 7–9 h"
-  stat2_note="Estimativa com visitas; sem paradas, estrada leva cerca de 3,5 h"
-  stat3_label="Origem"
-  stat3_icon="/assets/i{% include trip/visit-card.html
-  id="edfu-kom-ombo-transit"
-  eyebrow="Deslocamento entre bases"
-  badge="Paradas opcionais"
-  title="Edfu e Kom Ombo"
-  description="Dois templos no percurso entre Aswan e Luxor, sem retorno à base de origem."
-  route="Aswan → Kom Ombo → Edfu → Luxor"
   summary=edfu_komombo_summary
   origin="Aswan"
   destination="Luxor (via Kom Ombo e Edfu)"
-  duration="Cerca de 7–9 h porta a porta"
+  duration="Cerca de 7–9 h"
+  duration_label="Duração porta a porta"
   travel_mode="Transfer privado com motorista e espera"
   transport_options=edfu_komombo_transport
   transport_icon="🚗"
@@ -1327,7 +1251,17 @@ A transferência Aswan–Luxor pode ser transformada em um dia de patrimônio no
   operating_conditions_content=visit_edfu_kom_ombo_operating
   precautions_content=visit_edfu_kom_ombo_precautions
   itinerary_fit_content=visit_edfu_kom_ombo_itinerary
-%}no Arti ka Hotel & Restaurant em 2021; não é fotografia do Nubian Dreams nem prova de seu menu."
+%}
+
+#### Gastronomia
+
+{% include trip/food-card.html
+  type="dish"
+  title="Culinária núbia, guisados e pão gourrasa"
+  eyebrow="Culinária regional · Aswan"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil%2C_Arti_ka_Hotel_%26_Restaurant%2C_Aswan_at_7_September_2021.jpg?width=960"
+  image_alt="Café da manhã servido em restaurante da vila núbia de Gharb Soheil"
+  image_caption_html="Foto: Same7.sabry, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil,_Arti_ka_Hotel_%26_Restaurant,_Aswan_at_7_September_2021.jpg'>origem e licença</a>. Registro feito no Arti ka Hotel & Restaurant em 2021; não é fotografia do Nubian Dreams nem prova de seu menu."
   lead="A culinária núbia reflete tradições comunitárias do sul do Egito e do vale do Nilo; não há um prato único que represente toda a região."
   fact1_icon="/assets/icons/utensils.svg"
   fact1_label="Perfil"
@@ -1439,11 +1373,11 @@ Fontes consultadas em 15/12/2026: [Holiday in Egypt — áreas de hospedagem em 
 
 **Prioridade de pesquisa e alternativas**
 
-{% include trip/stay-card.html name="Obelisk Nile Hotel" priority="primary" price_indicator="US$ 111,65–127,05/noite*" location_indicator="Corniche · margem leste" room_indicator="Banheiro não confirmado" status="Preço público por categoria — sem cotação para as datas" area="Corniche El Nile — margem leste central" fit="Candidato territorial prioritário para o centro/Corniche; comparar a caminhada até souk, estação e ponto de pickup." price="Site oficial lista Standard Garden View a US$ 111,65/noite e Obelisk Nile Shore Room a US$ 127,05/noite; não são tarifas vinculadas a 01–05/03/2027." privacy="Banheiro privativo e ar-condicionado são explicitamente descritos para quartos do Obelisk Nile Towers; não generalizar essa descrição para as categorias do Obelisk Nile Hotel sem confirmação." conditions="Confirmar se o quarto é no Obelisk Nile Hotel ou Towers, categoria dupla, banheiro, climatização, total de 4 noites, taxas, cancelamento e disponibilidade." url="https://obeliskhotels.com/room-list/"  official_url="https://obeliskhotels.com/" source_label="Site oficial · tarifas por categoria, não vinculadas às datas" caution_level="neutral" %}
-{% include trip/stay-card.html name="Aswan Plaza Corniche Hotel" priority="alternative" price_indicator="US$ 399 / 3 noites (parcial)" location_indicator="Corniche central" room_indicator="Categoria dupla pendente" status="Preço parcial — sem total para quatro noites" area="Corniche central — Kornish Al Nile" fit="Localização central e próxima a mercado/estação, mas não substitui automaticamente a preferência pelo trecho mais caminhável." price="Axel mostra US$ 399 para 01–04/03/2027 (3 noites); não apresenta total para o bloco completo 01–05/03. Não extrapolar a quarta noite." privacy="A categoria dupla específica e o banheiro privativo não foram confirmados na tarifa parcial; confirmar também climatização." conditions="Axel relata reformas em andamento, piscina rooftop fechada, ruído de tráfego e interiores datados. A listagem do fornecedor menciona exigência de certidão para casais; confirmar por escrito se aplicável a hóspedes estrangeiros. Revalidar taxas e cancelamento." url="https://helloaxel.com/en/hotels/aswan/aswan-plaza-corniche-hotel-1363689"  source_label="Canal de terceiros · Axel" caution_level="warning" %}
+{% include trip/stay-card.html name="Obelisk Nile Hotel" priority="primary" price_indicator="US$ 111,65–127,05/noite*" location_indicator="Corniche · margem leste" room_indicator="Banheiro não confirmado" research_note="Preço público por categoria — sem cotação para as datas" area="Corniche El Nile — margem leste central" fit="Candidato territorial prioritário para o centro/Corniche; comparar a caminhada até souk, estação e ponto de pickup." price="Site oficial lista Standard Garden View a US$ 111,65/noite e Obelisk Nile Shore Room a US$ 127,05/noite; não são tarifas vinculadas a 01–05/03/2027." privacy="Banheiro privativo e ar-condicionado são explicitamente descritos para quartos do Obelisk Nile Towers; não generalizar essa descrição para as categorias do Obelisk Nile Hotel sem confirmação." conditions="Confirmar se o quarto é no Obelisk Nile Hotel ou Towers, categoria dupla, banheiro, climatização, total de 4 noites, taxas, cancelamento e disponibilidade." url="https://obeliskhotels.com/room-list/"  official_url="https://obeliskhotels.com/" source_label="Site oficial · tarifas por categoria, não vinculadas às datas" caution_level="neutral" %}
+{% include trip/stay-card.html name="Aswan Plaza Corniche Hotel" priority="alternative" price_indicator="US$ 399 / 3 noites (parcial)" location_indicator="Corniche central" room_indicator="Categoria dupla pendente" research_note="Preço parcial — sem total para quatro noites" area="Corniche central — Kornish Al Nile" fit="Localização central e próxima a mercado/estação, mas não substitui automaticamente a preferência pelo trecho mais caminhável." price="Axel mostra US$ 399 para 01–04/03/2027 (3 noites); não apresenta total para o bloco completo 01–05/03. Não extrapolar a quarta noite." privacy="A categoria dupla específica e o banheiro privativo não foram confirmados na tarifa parcial; confirmar também climatização." conditions="Axel relata reformas em andamento, piscina rooftop fechada, ruído de tráfego e interiores datados. A listagem do fornecedor menciona exigência de certidão para casais; confirmar por escrito se aplicável a hóspedes estrangeiros. Revalidar taxas e cancelamento." url="https://helloaxel.com/en/hotels/aswan/aswan-plaza-corniche-hotel-1363689"  source_label="Canal de terceiros · Axel" caution_level="warning" %}
 
-{% include trip/stay-card.html name="Hapi Hotel" priority="alternative" price_indicator="US$ 223 / 4 noites" location_indicator="Centro · perto do souk" room_indicator="Privativo descrito · validar tarifa" status="Cotação observada — opção econômica, não elegível ainda" area="Centro de Aswan — 10 Abtal El Tahrir, próximo ao souk e à Corniche" fit="A micro-localização é conveniente para o centro e serviços cotidianos. É uma opção simples de padrão econômico, não equivalente em conforto ao Obelisk ou ao Basma." price="US$ 223 total exibido / 4 noites (01–05/03/2027), 2 adultos e 1 quarto; cerca de US$ 55,75/noite. Valor atualizado na consulta de 15/12/2026." privacy="A listagem da propriedade descreve quartos com banheiro privativo e ar-condicionado; confirmar a mesma configuração para a categoria vinculada à tarifa." conditions="Nota 7,4/10 em cerca de 1.000 avaliações. A listagem do fornecedor menciona política de certidão para casais; se os dois viajantes forem um casal, confirmar por escrito a aplicabilidade a hóspedes estrangeiros. É uma política informada pelo fornecedor, não uma conclusão sobre a lei egípcia. Revalidar impostos, cancelamento e disponibilidade." url="https://helloaxel.com/en/hotels/aswan/hapi-hotel-1068062"  source_label="Canal de terceiros · Axel" caution_level="warning" %}
-{% include trip/stay-card.html name="Basma Hotel Aswan" priority="alternative" price_indicator="US$ 680 / 4 noites" location_indicator="Sul do centro · área elevada" room_indicator="Categoria e banheiro a confirmar" status="Cotação observada — alternativa de conforto, unidade por validar" area="Sul do centro / entorno do Museu Núbio — área elevada" fit="Alternativa de conforto e paisagem; não substitui a recomendação do centro/Corniche, pois tende a exigir táxi para souk, estação e serviços." price="US$ 680 total exibido / 4 noites (01–05/03/2027), 2 adultos e 1 quarto; cerca de US$ 170/noite. Referência Axel consultada em 15/12/2026; encargos finais e categoria não identificados." privacy="Confirmar banheiro privativo, climatização e configuração de cama na categoria correspondente à tarifa." conditions="Dentro do teto de US$ 800 do bloco. Confirmar taxas finais, cancelamento, disponibilidade, quarto e custo/tempo dos táxis para a estação e pick-up de Abu Simbel." url="https://helloaxel.com/en/hotels/aswan/basma-hotel-aswan-1042380"  official_url="https://basmahotel.com/" source_label="Canal de terceiros · Axel" caution_level="neutral" %}
+{% include trip/stay-card.html name="Hapi Hotel" priority="alternative" price_indicator="US$ 223 / 4 noites" location_indicator="Centro · perto do souk" room_indicator="Privativo descrito · validar tarifa" research_note="Cotação observada — opção econômica, não elegível ainda" area="Centro de Aswan — 10 Abtal El Tahrir, próximo ao souk e à Corniche" fit="A micro-localização é conveniente para o centro e serviços cotidianos. É uma opção simples de padrão econômico, não equivalente em conforto ao Obelisk ou ao Basma." price="US$ 223 total exibido / 4 noites (01–05/03/2027), 2 adultos e 1 quarto; cerca de US$ 55,75/noite. Valor atualizado na consulta de 15/12/2026." privacy="A listagem da propriedade descreve quartos com banheiro privativo e ar-condicionado; confirmar a mesma configuração para a categoria vinculada à tarifa." conditions="Nota 7,4/10 em cerca de 1.000 avaliações. A listagem do fornecedor menciona política de certidão para casais; se os dois viajantes forem um casal, confirmar por escrito a aplicabilidade a hóspedes estrangeiros. É uma política informada pelo fornecedor, não uma conclusão sobre a lei egípcia. Revalidar impostos, cancelamento e disponibilidade." url="https://helloaxel.com/en/hotels/aswan/hapi-hotel-1068062"  source_label="Canal de terceiros · Axel" caution_level="warning" %}
+{% include trip/stay-card.html name="Basma Hotel Aswan" priority="alternative" price_indicator="US$ 680 / 4 noites" location_indicator="Sul do centro · área elevada" room_indicator="Categoria e banheiro a confirmar" research_note="Cotação observada — alternativa de conforto, unidade por validar" area="Sul do centro / entorno do Museu Núbio — área elevada" fit="Alternativa de conforto e paisagem; não substitui a recomendação do centro/Corniche, pois tende a exigir táxi para souk, estação e serviços." price="US$ 680 total exibido / 4 noites (01–05/03/2027), 2 adultos e 1 quarto; cerca de US$ 170/noite. Referência Axel consultada em 15/12/2026; encargos finais e categoria não identificados." privacy="Confirmar banheiro privativo, climatização e configuração de cama na categoria correspondente à tarifa." conditions="Dentro do teto de US$ 800 do bloco. Confirmar taxas finais, cancelamento, disponibilidade, quarto e custo/tempo dos táxis para a estação e pick-up de Abu Simbel." url="https://helloaxel.com/en/hotels/aswan/basma-hotel-aswan-1042380"  official_url="https://basmahotel.com/" source_label="Canal de terceiros · Axel" caution_level="neutral" %}
 
 **Leitura comparativa:** Obelisk e Aswan Plaza são os comparadores mais aderentes à base central; TOLIP amplia a comparação para hotel de maior porte na Corniche. Keylany só permanece após validação básica da unidade e do endereço. Basma é referência de conforto, não substituto automaticamente mais prático. Hapi apresenta o menor total observado (US$ 223 na consulta mais recente), mas é um hotel simples e requer validar a política documental e a categoria com banheiro privativo. Basma apresentou US$ 680 total exibido, cabe no teto e representa a alternativa de conforto, porém fica fora da micro-região mais caminhável. Obelisk continua sendo a primeira opção territorial a cotar diretamente; a página oficial exibe preços por categoria, mas não tarifa para as quatro noites. Aswan Plaza apresenta apenas US$ 399 para três noites (01–04/03), sem total do bloco completo. Nenhuma propriedade está elegível até a confirmação da unidade e das condições finais.
 
@@ -1530,6 +1464,15 @@ avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições.
 {% capture attraction_5_detail_6 %}
 <p><strong>06h–17h, diariamente</strong>, conforme o Ministério do Turismo e Antiguidades. A página não publica uma última entrada separada; não planejar chegada no horário de fechamento. Confirmar eventuais alterações sazonais e acessos a áreas específicas. <a href="https://egymonuments.gov.eg/en/archaeological-sites/karnak/">Ministério — Karnak</a>.</p>
 {% endcapture %}
+{% capture experience_egypt_indicators_07 %}
+id=duration|value=2–3 h|note=Visita ao complexo|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=Diariamente · 06h–17h|note=Última entrada não informada|icon=/assets/icons/clock.svg
+||
+id=best_time|value=Outubro–março|note=Preferir início da manhã; tardes de abril a setembro são menos favoráveis|icon=/assets/icons/sunrise.svg
+||
+id=physical_effort|value=Exigente|note=Caminhada extensa em área aberta e piso irregular|icon=/assets/icons/footsteps.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="6"
   title="Karnak"
@@ -1539,35 +1482,14 @@ avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições.
   image_caption=attraction_5_caption
   intro=attraction_5_intro
   essential=attraction_5_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="2–3 h"
-  stat1_note="Visita ao complexo"
-  stat2_label="Esforço físico"
-  stat2_icon="/assets/icons/footsteps.svg"
-  stat2_value="Exigente"
-  stat2_note="Caminhada extensa em área aberta e piso irregular"
-  stat3_label="Quando visitar"
-  stat3_icon="/assets/icons/sunrise.svg"
-  stat3_value="Outubro–março"
-  stat3_note="Preferir início da manhã; tardes de abril a setembro são menos favoráveis"
-  stat4_label="Funcionamento"
-  stat4_icon="/assets/icons/clock.svg"
-  stat4_value="Diariamente · 06h–17h"
-  stat4_note="Última entrada não informada"
-
-  detail1_title="O que observar"
-  detail1_content=attraction_5_detail_1
-  detail2_title="Percurso e experiências"
-  detail2_content=attraction_5_detail_2
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=attraction_5_detail_3
-  detail4_title="Horário de funcionamento"
-  detail4_content=attraction_5_detail_6
-  detail5_title="Conforto e cuidados"
-  detail5_content=attraction_5_detail_4
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=attraction_5_detail_5%}
+  observation_content=attraction_5_detail_1
+  experience_content=attraction_5_detail_2
+  access_cost_content=attraction_5_detail_3
+  opening_hours_content=attraction_5_detail_6
+  comfort_safety_content=attraction_5_detail_4
+  itinerary_fit_content=attraction_5_detail_5
+  indicators=experience_egypt_indicators_07
+%}
 
 {% capture attraction_6_caption %}
 Foto: Ghada abd Elmohsen, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Luxor-temple.jpg">origem</a>.
@@ -1598,6 +1520,13 @@ pátios, colunatas, relevos e iluminação noturna, quando disponível.
 {% capture attraction_6_detail_6 %}
 <p><strong>07h–20h, diariamente</strong>, conforme o Ministério do Turismo e Antiguidades. A última entrada não aparece separada do horário de fechamento. Confirmar no dia, sobretudo para visitas noturnas ou durante feriados e Ramadan. <a href="https://egymonuments.gov.eg/en/monuments/luxor-temple">Ministério — Templo de Luxor</a>.</p>
 {% endcapture %}
+{% capture experience_egypt_indicators_08 %}
+id=duration|value=1–2 h|note=Visita ao templo; operação noturna depende do dia|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=Diariamente · 07h–20h|note=Última entrada não informada|icon=/assets/icons/clock.svg
+||
+id=physical_effort|value=Moderado (estimativa)|note=Percurso a pé por pátios e colunatas|icon=/assets/icons/footsteps.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="6"
   title="Templo de Luxor"
@@ -1607,31 +1536,14 @@ pátios, colunatas, relevos e iluminação noturna, quando disponível.
   image_caption=attraction_6_caption
   intro=attraction_6_intro
   essential=attraction_6_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="1–2 h"
-  stat1_note="Visita ao templo; operação noturna depende do dia"
-  stat2_label="Esforço físico"
-  stat2_icon="/assets/icons/footsteps.svg"
-  stat2_value="Moderado (estimativa)"
-  stat2_note="Percurso a pé por pátios e colunatas"
-  stat3_label="Funcionamento"
-  stat3_icon="/assets/icons/clock.svg"
-  stat3_value="Diariamente · 07h–20h"
-  stat3_note="Última entrada não informada"
-
-  detail1_title="O que observar"
-  detail1_content=attraction_6_detail_1
-  detail2_title="Percurso e experiências"
-  detail2_content=attraction_6_detail_2
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=attraction_6_detail_3
-  detail4_title="Horário de funcionamento"
-  detail4_content=attraction_6_detail_6
-  detail5_title="Conforto e cuidados"
-  detail5_content=attraction_6_detail_4
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=attraction_6_detail_5%}
+  observation_content=attraction_6_detail_1
+  experience_content=attraction_6_detail_2
+  access_cost_content=attraction_6_detail_3
+  opening_hours_content=attraction_6_detail_6
+  comfort_safety_content=attraction_6_detail_4
+  itinerary_fit_content=attraction_6_detail_5
+  indicators=experience_egypt_indicators_08
+%}
 
 ##### Margem oeste
 
@@ -1662,6 +1574,15 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 {% capture attraction_7_detail_6 %}
 <p><strong>Vale dos Reis:</strong> 06h–17h, diariamente, conforme a página oficial consultada. <strong>Templo de Hatshepsut:</strong> 06h–17h, diariamente. A última entrada não é publicada separadamente nas páginas consultadas. Bilhetes especiais e tumbas individuais podem ter disponibilidade e regras próprias. <a href="https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings/">Ministério — Vale dos Reis</a> · <a href="https://egymonuments.gov.eg/monuments/hatshepsut-temple">Ministério — Templo de Hatshepsut</a>.</p>
 {% endcapture %}
+{% capture experience_egypt_indicators_09 %}
+id=duration|value=4–5 h|note=Visita aos sítios; transfers podem ampliar para dia inteiro|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=Diariamente · 06h–17h|note=Última entrada não informada|icon=/assets/icons/clock.svg
+||
+id=best_time|value=Outubro–março|note=Saída cedo; abril avançado e verão são menos confortáveis|icon=/assets/icons/sunrise.svg
+||
+id=physical_effort|value=Exigente|note=Terreno irregular, rampas, escadas e exposição solar|icon=/assets/icons/footsteps.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="6"
   title="Vale dos Reis e Templo de Hatshepsut"
@@ -1671,35 +1592,14 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
   image_caption=attraction_7_caption
   intro=attraction_7_intro
   essential=attraction_7_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="4–5 h"
-  stat1_note="Visita aos sítios; transfers podem ampliar para dia inteiro"
-  stat2_label="Esforço físico"
-  stat2_icon="/assets/icons/footsteps.svg"
-  stat2_value="Exigente"
-  stat2_note="Terreno irregular, rampas, escadas e exposição solar"
-  stat3_label="Quando visitar"
-  stat3_icon="/assets/icons/sunrise.svg"
-  stat3_value="Outubro–março"
-  stat3_note="Saída cedo; abril avançado e verão são menos confortáveis"
-  stat4_label="Funcionamento"
-  stat4_icon="/assets/icons/clock.svg"
-  stat4_value="Diariamente · 06h–17h"
-  stat4_note="Última entrada não informada"
-
-  detail1_title="O que observar"
-  detail1_content=attraction_7_detail_1
-  detail2_title="Percurso e experiências"
-  detail2_content=attraction_7_detail_2
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=attraction_7_detail_3
-  detail4_title="Horário de funcionamento"
-  detail4_content=attraction_7_detail_6
-  detail5_title="Conforto e cuidados"
-  detail5_content=attraction_7_detail_4
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=attraction_7_detail_5%}
+  observation_content=attraction_7_detail_1
+  experience_content=attraction_7_detail_2
+  access_cost_content=attraction_7_detail_3
+  opening_hours_content=attraction_7_detail_6
+  comfort_safety_content=attraction_7_detail_4
+  itinerary_fit_content=attraction_7_detail_5
+  indicators=experience_egypt_indicators_09
+%}
 
 
 
@@ -1708,17 +1608,17 @@ comparar plantas e decoração das tumbas abertas no dia, observar pigmentos e r
 #### Bate-voltas e excursões desde Luxor
 
 {% capture dendera_transport %}
-id=egypt_dendera_abydos_option_01|mode=private_driver|title=Carro privado com motorista|status=preferred|label=Preferencial para Dendera|duration=Dendera: 5–6 h porta a porta · circuito combinado: 10–11 h|notes=Para Dendera isolada, permite ida e retorno sem depender de conexões. Para Abydos + Dendera, só contratar operador experiente que confirme rota, permissões, checkpoints, veículo turístico autorizado, horários e retorno.
+id=dendera_transport_option_01|mode=private_driver|title=Carro privado com motorista|status=preferred|label=Preferencial para Dendera|duration=Dendera: 5–6 h porta a porta · circuito combinado: 10–11 h|notes=Para Dendera isolada, permite ida e retorno sem depender de conexões. Para Abydos + Dendera, só contratar operador experiente que confirme rota, permissões, checkpoints, veículo turístico autorizado, horários e retorno.
 ||
-id=egypt_dendera_abydos_option_02|mode=organized_excursion|title=Excursão organizada / guia egiptólogo|status=alternative|label=Alternativa estruturada|notes=Boa alternativa quando inclui pickup no hotel, entradas discriminadas, tempo de visita, guia, refeição, checkpoints e retorno. Para o circuito combinado, confirmar expressamente que ambas as visitas e a rota estão autorizadas.
+id=dendera_transport_option_02|mode=organized_excursion|title=Excursão organizada / guia egiptólogo|status=alternative|label=Alternativa estruturada|notes=Boa alternativa quando inclui pickup no hotel, entradas discriminadas, tempo de visita, guia, refeição, checkpoints e retorno. Para o circuito combinado, confirmar expressamente que ambas as visitas e a rota estão autorizadas.
 ||
-id=egypt_dendera_abydos_option_03|mode=train|title=Trem até Qena + táxi local (Dendera)|status=conditional|label=Condicional|notes=Pode ser estudado para Dendera isolada, mas exige sincronizar trem de ida e volta e táxi entre Qena e o templo. Não há garantia de conexão imediata nem de transporte local na saída; não usar sem horários e retorno confirmados.
+id=dendera_transport_option_03|mode=train|title=Trem até Qena + táxi local (Dendera)|status=conditional|label=Condicional|notes=Pode ser estudado para Dendera isolada, mas exige sincronizar trem de ida e volta e táxi entre Qena e o templo. Não há garantia de conexão imediata nem de transporte local na saída; não usar sem horários e retorno confirmados.
 ||
-id=egypt_dendera_abydos_option_04|mode=public_transport|title=Transporte público independente até Abydos|status=not_recommended|label=Não recomendado|notes=Conexões ferroviárias e táxis locais aumentam a incerteza em uma região com controles rodoviários. Não é alternativa adequada para combinar os dois templos e regressar a Luxor no mesmo dia.
+id=dendera_transport_option_04|mode=public_transport|title=Transporte público independente até Abydos|status=not_recommended|label=Não recomendado|notes=Conexões ferroviárias e táxis locais aumentam a incerteza em uma região com controles rodoviários. Não é alternativa adequada para combinar os dois templos e regressar a Luxor no mesmo dia.
 {% endcapture %}
 
 {% capture dendera_summary %}
-<p><strong>Dinâmica logística:</strong> Bate-volta · retorno à mesma hospedagem.</p>
+<p><strong>Dinâmica logística:</strong> Bate-volta · retorno à mesma hospedagem</p>
 Dendera é um bate-volta rodoviário desde Luxor, normalmente de meio dia longo. O Templo de Hathor merece tempo próprio para observar o salão hipostilo, os tetos astronômicos, capelas e áreas acessíveis no dia. O circuito combinado com Abydos é uma alternativa muito mais extensa, não uma extensão automática.
 {% endcapture %}
 {% capture visit_dendera_abydos_route %}
@@ -1727,17 +1627,24 @@ Dendera é um bate-volta rodoviário desde Luxor, normalmente de meio dia longo.
 
 {% capture visit_dendera_abydos_alternatives %}
 <p>As modalidades para Dendera isolada e para o circuito ampliado com Abydos estão comparadas no quadro de transporte desta ficha. A escolha deve ser condicionada à confirmação do veículo, das permissões aplicáveis e do retorno à hospedagem.</p>
+
 <p><strong>Alternativa ampliada — Abydos + Dendera:</strong> circuito de aproximadamente 350–360 km, com cerca de 6 h de estrada e 1,5–2 h em cada templo; estimativa porta a porta de 10–11 h. A sequência usual é Luxor → Abydos → Dendera → Luxor, visitando primeiro o sítio mais distante. Pode haver checkpoints e exigência de coordenação/veículo turístico autorizado; levar passaporte. É cansativo e não recomendado para o calendário atual de três noites em Luxor. Só considerar substituindo o dia de Dendera isolada e após confirmação formal do operador e das autoridades locais.</p>
 {% endcapture %}
 
 {% capture visit_dendera_abydos_operating %}
 <p><strong>Ingresso:</strong> o Ministério publica EGP 300 por adulto estrangeiro para o templo; panorama do templo e serdab aparecem como adicionais de EGP 100 cada. O total com ambos seria EGP 500 por adulto, mas são opcionais e devem ser escolhidos conforme interesse e acesso no dia. Transporte, guia e estacionamento não estão incluídos.</p>
+
 <p><strong>Horários oficiais:</strong> O Ministério publica 07h–17h para Dendera; a plataforma oficial informa última entrada às 16h. Chegar com margem e verificar horários do dia.</p>
+
+<p><strong>Observação sobre a modalidade:</strong> Para o circuito combinado, exigir operador experiente e autorização confirmada</p>
+
+<p><strong>Observação sobre a duração:</strong> Abydos + Dendera: estimativa de 10–11 h</p>
 {% endcapture %}
 
 {% capture visit_dendera_abydos_precautions %}
 <p><strong>Segurança e funcionamento:</strong> não improvisar condução independente em estrada rural. Usar operador licenciado e reconfirmar condições locais, controles e rota. </p>
-<p>Reconfirmar segurança e procedimentos de autorização com o operador e autoridades locais; levar passaportes e não improvisar desvios ou condução noturna. Abydos + Dendera não é recomendado no calendário atual.</p>
+
+Reconfirmar segurança e procedimentos de autorização com o operador e autoridades locais; levar passaportes e não improvisar desvios ou condução noturna. Abydos + Dendera não é recomendado no calendário atual.
 {% endcapture %}
 
 {% capture visit_dendera_abydos_itinerary %}
@@ -1750,22 +1657,11 @@ Dendera é um bate-volta rodoviário desde Luxor, normalmente de meio dia longo.
   title="Dendera e opção de Abydos"
   description="Templo de Hathor como visita principal; Abydos pode ser combinado apenas em uma jornada excepcionalmente longa."
   route="Luxor → Dendera → Luxor"
-  stat1_label="Dinâmica logística"
-  stat1_icon="/assets/icons/route.svg"
-  stat1_value="Bate-volta · retorno à mesma hospedagem"
-  stat2_label="Duração porta a porta"
-  stat2_icon="/assets/icons/timer.svg"
-  stat2_value="5–{% include trip/visit-card.html
-  id="dendera-abydos-visit"
-  eyebrow="Visita opcional desde Luxor"
-  badge="Meio dia longo"
-  title="Dendera e opção de Abydos"
-  description="Templo de Hathor como visita principal; Abydos pode ser combinado apenas em uma jornada excepcionalmente longa."
-  route="Luxor → Dendera → Luxor"
   summary=dendera_summary
   origin="Luxor"
   destination="Dendera (Abydos opcional)"
   duration="5–6 h · Dendera isolada"
+  duration_label="Duração porta a porta"
   travel_mode="Transfer privado ou excursão organizada"
   transport_options=dendera_transport
   transport_icon="🚗"
@@ -1776,7 +1672,18 @@ Dendera é um bate-volta rodoviário desde Luxor, normalmente de meio dia longo.
   operating_conditions_content=visit_dendera_abydos_operating
   precautions_content=visit_dendera_abydos_precautions
   itinerary_fit_content=visit_dendera_abydos_itinerary
-%}radicionais, com variações regionais."
+%}
+
+#### Gastronomia
+
+{% include trip/food-card.html
+  type="dish"
+  title="Molokhia e fatta"
+  eyebrow="Culinária egípcia · pratos tradicionais"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/EgyptianMolokheya.jpg?width=960"
+  image_alt="Molokhia egípcia"
+  image_caption_html="Foto: Rakkalrast, Wikimedia Commons, CC0 — <a href='https://commons.wikimedia.org/wiki/File:EgyptianMolokheya.jpg'>origem</a>. A imagem representa a molokhia, não a fatta."
+  lead="Preparações de cozinha doméstica presentes em ocasiões familiares e menus tradicionais, com variações regionais."
   fact1_icon="/assets/icons/utensils.svg"
   fact1_label="Perfil"
   fact1_value="Ensopado e prato de arroz/pão"
@@ -1895,8 +1802,8 @@ Fontes: <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — fai
 
 **Prioridade de pesquisa e alternativas**
 
-{% include trip/stay-card.html name="Aracan Eatabe Luxor Hotel" priority="primary" rating="3,9/5" review_count="1.010" price_indicator="US$ 262 total" location_indicator="Central · margem leste" room_indicator="Duplo · confirmar" rating_source="perfil local" rating_date="15/12/2026" status="Cotação observada — unidade por validar" area="Centro da margem leste / Corniche central" fit="Aderente à região principal: próximo ao Templo de Luxor, Museu, ferry e serviços centrais." price="Axel apresenta US$ 262 total / 3 noites (05–08/03/2027), 2 adultos e 1 quarto, na tabela de tarifas consultada em 15/12/2026. Referências anteriores de Booking.com: US$ 297,08 base e US$ 335,57 reembolsável; não misturar os canais como uma única tarifa." privacy="A Booking.com descreve quarto duplo com banheiro privativo e ar-condicionado; confirmar que a tarifa observada corresponde a essa categoria." conditions="Dentro do teto de US$ 600 pelo valor Axel observado, mas ainda não é cotação elegível: confirmar categoria/cama, banheiro privativo, climatização, taxas finais, disponibilidade e condições de cancelamento. As referências anteriores do Booking.com são de outro canal e não devem ser tratadas como a mesma oferta. A listagem do fornecedor menciona política documental para casais; confirmar por escrito somente se aplicável à composição/nacionalidade dos hóspedes." url="https://helloaxel.com/en/hotels/luxor/aracan-eatabe-luxor-hotel-1218706"  source_label="Canal de terceiros · Axel" caution_level="warning" %}
-{% include trip/stay-card.html name="Iberotel Luxor Hotel" priority="alternative" status="Cotação observada — candidato adicional" price_indicator="US$ 393 total" location_indicator="Margem leste · Corniche" room_indicator="Privativo · confirmar" area="Margem leste / Corniche do Nilo" fit="Alternativa de hotelaria central na margem leste; comparar a caminhada real ao Templo de Luxor, estação e restaurantes com o Aracan." price="US$ 393 total exibido / 3 noites (05–08/03/2027), reembolsável; cancelamento grátis até 25/02/2027, 2 adultos e 1 quarto; cerca de US$ 131/noite." privacy="Banheiro privativo, climatização e configuração de cama da unidade tarifada ainda precisam de confirmação." conditions="Dentro do teto de US$ 600. A tarifa de US$ 393 aparece reembolsável, com cancelamento grátis até 25/02/2027. A listagem do fornecedor menciona política de certidão para casais; se os dois viajantes forem um casal, confirmar por escrito a aplicabilidade a hóspedes estrangeiros. Confirmar banheiro privativo, configuração da cama, taxas finais e percurso porta a porta." url="https://helloaxel.com/en/hotels/luxor/iberotel-luxor-hotel-1044239"  official_url="https://www.jazhotels.com/hoteldetail/14-egypt-luxor-iberotel-luxor" source_label="Canal de terceiros · Axel" caution_level="warning" %}
+{% include trip/stay-card.html name="Aracan Eatabe Luxor Hotel" priority="primary" rating="3,9/5" review_count="1.010" price_indicator="US$ 262 total" location_indicator="Central · margem leste" room_indicator="Duplo · confirmar" rating_source="perfil local" rating_date="15/12/2026" research_note="Cotação observada — unidade por validar" area="Centro da margem leste / Corniche central" fit="Aderente à região principal: próximo ao Templo de Luxor, Museu, ferry e serviços centrais." price="Axel apresenta US$ 262 total / 3 noites (05–08/03/2027), 2 adultos e 1 quarto, na tabela de tarifas consultada em 15/12/2026. Referências anteriores de Booking.com: US$ 297,08 base e US$ 335,57 reembolsável; não misturar os canais como uma única tarifa." privacy="A Booking.com descreve quarto duplo com banheiro privativo e ar-condicionado; confirmar que a tarifa observada corresponde a essa categoria." conditions="Dentro do teto de US$ 600 pelo valor Axel observado, mas ainda não é cotação elegível: confirmar categoria/cama, banheiro privativo, climatização, taxas finais, disponibilidade e condições de cancelamento. As referências anteriores do Booking.com são de outro canal e não devem ser tratadas como a mesma oferta. A listagem do fornecedor menciona política documental para casais; confirmar por escrito somente se aplicável à composição/nacionalidade dos hóspedes." url="https://helloaxel.com/en/hotels/luxor/aracan-eatabe-luxor-hotel-1218706"  source_label="Canal de terceiros · Axel" caution_level="warning" %}
+{% include trip/stay-card.html name="Iberotel Luxor Hotel" priority="alternative" research_note="Cotação observada — candidato adicional" price_indicator="US$ 393 total" location_indicator="Margem leste · Corniche" room_indicator="Privativo · confirmar" area="Margem leste / Corniche do Nilo" fit="Alternativa de hotelaria central na margem leste; comparar a caminhada real ao Templo de Luxor, estação e restaurantes com o Aracan." price="US$ 393 total exibido / 3 noites (05–08/03/2027), reembolsável; cancelamento grátis até 25/02/2027, 2 adultos e 1 quarto; cerca de US$ 131/noite." privacy="Banheiro privativo, climatização e configuração de cama da unidade tarifada ainda precisam de confirmação." conditions="Dentro do teto de US$ 600. A tarifa de US$ 393 aparece reembolsável, com cancelamento grátis até 25/02/2027. A listagem do fornecedor menciona política de certidão para casais; se os dois viajantes forem um casal, confirmar por escrito a aplicabilidade a hóspedes estrangeiros. Confirmar banheiro privativo, configuração da cama, taxas finais e percurso porta a porta." url="https://helloaxel.com/en/hotels/luxor/iberotel-luxor-hotel-1044239"  official_url="https://www.jazhotels.com/hoteldetail/14-egypt-luxor-iberotel-luxor" source_label="Canal de terceiros · Axel" caution_level="warning" %}
 
 **Leitura comparativa:** Aracan é o candidato de localização mais central; Steigenberger Nile Palace compara maior conforto sem sair da margem leste, mas exige medir o custo de deslocamento. Lotus só permanece como candidato até confirmar a propriedade e a qualidade atual. Hilton Luxor é referência superior de conforto, mas não representa a base mais prática nem necessariamente cabe no teto. Aracan e Iberotel apresentam totais observados abaixo do teto do bloco. Aracan tem a vantagem territorial mais forte; a referência Axel mais recente é US$ 262 para três noites, enquanto as referências anteriores de Booking.com eram US$ 297,08 base e US$ 335,57 reembolsável. São canais e condições distintos; categoria, banheiro privativo e taxas finais continuam pendentes. Iberotel custa US$ 393 e também aparece como reembolsável. Em ambos, categoria tarifada, banheiro privativo e taxas finais precisam ser confirmados. Nenhuma propriedade está aprovada ou reservada.
 
@@ -1963,7 +1870,7 @@ A noite de 08–09/03/2027 protege a conexão do voo internacional de retorno a 
 
 **Propriedade de referência**
 
-{% include trip/stay-card.html name="Steigenberger Hotel El Tahrir Cairo — noite final" priority="primary" image="https://commons.wikimedia.org/wiki/Special:FilePath/CairoSteigenbergerHotelElTahrir.jpg?width=900" image_alt="Fachada oeste do Steigenberger Hotel El Tahrir Cairo" image_credit_html="Foto: Roland Unger, Wikimedia Commons, <a href='https://commons.wikimedia.org/wiki/File:CairoSteigenbergerHotelElTahrir.jpg' target='_blank' rel='noopener noreferrer'>CC BY-SA 4.0</a>." price_indicator="US$ 162 / 1 noite" location_indicator="Downtown · Tahrir" room_indicator="Duplo anunciado · tarifa a validar" status="Cotação observada — unidade por validar" area="Downtown / Qasr el-Nil / Tahrir" fit="Permite testar a repetição da mesma propriedade no retorno, evitando uma segunda mudança de hotel no Cairo." price="US$ 162 total / 1 noite (08–09/03/2027), 2 adultos; tarifa indicada como reembolsável na consulta." privacy="O hotel dispõe de quartos duplos com banheiro privativo; confirmar que a tarifa específica corresponde a essa categoria." conditions="Confirmar preço final com taxas, prazo de cancelamento, categoria/cama e operação de transfer no período próximo ao Eid al-Fitr." url="https://traveldeals.com/stays/cairo/steigenberger-hotel-el-tahrir-cairo"  official_url="https://hrewards.com/en/steigenberger-hotel-el-tahrir-cairo" source_label="Canal de terceiros · TravelDeals" caution_level="neutral" %}
+{% include trip/stay-card.html name="Steigenberger Hotel El Tahrir Cairo — noite final" priority="primary" image="https://commons.wikimedia.org/wiki/Special:FilePath/CairoSteigenbergerHotelElTahrir.jpg?width=900" image_alt="Fachada oeste do Steigenberger Hotel El Tahrir Cairo" image_credit_html="Foto: Roland Unger, Wikimedia Commons, <a href='https://commons.wikimedia.org/wiki/File:CairoSteigenbergerHotelElTahrir.jpg' target='_blank' rel='noopener noreferrer'>CC BY-SA 4.0</a>." price_indicator="US$ 162 / 1 noite" location_indicator="Downtown · Tahrir" room_indicator="Duplo anunciado · tarifa a validar" research_note="Cotação observada — unidade por validar" area="Downtown / Qasr el-Nil / Tahrir" fit="Permite testar a repetição da mesma propriedade no retorno, evitando uma segunda mudança de hotel no Cairo." price="US$ 162 total / 1 noite (08–09/03/2027), 2 adultos; tarifa indicada como reembolsável na consulta." privacy="O hotel dispõe de quartos duplos com banheiro privativo; confirmar que a tarifa específica corresponde a essa categoria." conditions="Confirmar preço final com taxas, prazo de cancelamento, categoria/cama e operação de transfer no período próximo ao Eid al-Fitr." url="https://traveldeals.com/stays/cairo/steigenberger-hotel-el-tahrir-cairo"  official_url="https://hrewards.com/en/steigenberger-hotel-el-tahrir-cairo" source_label="Canal de terceiros · TravelDeals" caution_level="neutral" %}
 
 </section>
 
