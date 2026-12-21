@@ -458,6 +458,8 @@ A escolha de fevereiro–início de março oferece condições climáticas mais 
 
 #### Janelas sazonais das atrações prioritárias
 
+<div class="table-scroll" role="region" aria-label="Janelas sazonais das atrações prioritárias" tabindex="0" markdown="1">
+
 | Região/atração | Janela geralmente mais confortável | Período menos favorável / cuidado |
 |---|---|---|
 | Cairo/Gizé e Saqqara | Outubro–março; visitas externas cedo | Abril avançado e verão, sobretudo ao meio-dia, por calor e poeira |
@@ -465,6 +467,8 @@ A escolha de fevereiro–início de março oferece condições climáticas mais 
 | Karnak, Luxor e margem oeste | Novembro–março; início da manhã | Abril avançado a setembro, pelo calor intenso em áreas abertas |
 | Philae, Aswan | Novembro–março; manhã ou fim da tarde | Abril avançado e verão, pela exposição solar |
 | Abu Simbel | Novembro–março; chegada cedo | Abril avançado a setembro, pelo calor e longa exposição no percurso |
+
+</div>
 
 As janelas são orientações climáticas baseadas em normais e não garantem condições no dia. Funcionamento, acessos e horários precisam ser confirmados para 2027. O comparativo completo entre fevereiro–março e outubro–novembro, incluindo orçamento de escopo idêntico, está na seção 15.
 
@@ -496,6 +500,8 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 
 #### Distribuição de noites e estratégia de permanência
 
+<div class="table-scroll" role="region" aria-label="Distribuição de noites e estratégia de permanência" tabindex="0" markdown="1">
+
 | Base / bloco | Datas de hospedagem | Noites | Estratégia |
 |---|---|---:|---|
 | Cairo/Gizé — estadia inicial | 24/02–01/03 | 5 | Uma única hospedagem para o conjunto de Gizé/GEM, Saqqara e Cairo histórico; escolher uma região de compromisso, não trocar de hotel entre polos. |
@@ -503,6 +509,8 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 | Luxor | 05–08/03 | 3 | Uma única hospedagem na margem leste central; visitar a margem oeste em excursão/transfer organizado, sem mudar de hotel. |
 | Cairo — noite final de conexão | 08–09/03 | 1 | Bloco independente. Preferir a mesma propriedade da estadia inicial se logística, preço e guarda-bagagem forem convenientes; caso contrário, escolher hospedagem compatível com o voo internacional. |
 | **Total do cenário de referência** | **24/02–09/03** | **13** | **16 dias porta a porta; duas pessoas.** |
+
+</div>
 
 **Variante com pernoite em Abu Simbel (não aprovada):** substituir uma das quatro noites de Aswan por uma noite em Abu Simbel, mantendo 13 noites. Essa variante exige pesquisa própria de unidade, transfer, alimentação, disponibilidade e custo, e não integra o roteiro nem o orçamento-base.
 
@@ -2008,6 +2016,8 @@ A noite de 08–09/03/2027 protege a conexão do voo internacional de retorno a 
 
 **Snapshot de cotações preliminares — 15/12/2026:** valores para 2 adultos e 1 quarto nas datas de referência; não constituem reserva nem shortlist elegível até confirmar unidade, banheiro privativo e condições finais.
 
+<div class="table-scroll" role="region" aria-label="Comparação global de hospedagem" tabindex="0" markdown="1">
+
 | Bloco | Propriedade | Total observado | Teto do bloco | Estado |
 |---|---|---:|---:|---|
 | Cairo inicial · 5 noites | Steigenberger El Tahrir | US$ 676 | US$ 1.000 | Abaixo do teto; tarifa reembolsável, categoria/banheiro e taxas finais por validar |
@@ -2016,6 +2026,8 @@ A noite de 08–09/03/2027 protege a conexão do voo internacional de retorno a 
 | Luxor · 3 noites | Aracan Eatabe | US$ 262 Axel (referência atual) · Booking anterior: US$ 297,08 base / US$ 335,57 reembolsável | US$ 600 | Abaixo do teto; cancelamento grátis até 23/02 na tarifa reembolsável; unidade por validar |
 | Luxor · 3 noites | Iberotel Luxor | US$ 393 reembolsável | US$ 600 | Total-base abaixo do teto; cancelamento grátis até 25/02; unidade, banheiro e taxas finais por validar |
 | Cairo final · 1 noite | Steigenberger El Tahrir | US$ 162 | US$ 200 | Abaixo do teto; categoria/banheiro da tarifa por validar |
+
+</div>
 
 Os totais de cada cidade não devem ser somados como se formassem uma única proposta de reserva: são referências de fornecedores/canais distintos, com políticas e condições ainda não uniformizadas. A tarifa do Cairo inicial (US$ 676) foi publicada com impostos e taxas incluídos; para as demais cotações, o valor total final com todos os encargos obrigatórios precisa ser reaberto e conferido antes de comparar com o teto. A soma ilustrativa de uma combinação (Steigenberger + Hapi + Aracan + Steigenberger) seria US$ 1.352,08 para 13 noites; usando Basma no lugar de Hapi, US$ 1.805,08. São referências de canais distintos, não orçamento contratável nem confirmação de disponibilidade simultânea. O teto global de hospedagem continua US$ 2.600.
 
@@ -2073,6 +2085,8 @@ Antes de classificar qualquer propriedade como recomendada, registrar para a mes
 
 <div class="ticket-reference__table-wrap" tabindex="0" role="region" aria-label="Tabela de referência de ingressos; use as setas para rolar horizontalmente" markdown="1">
 
+<div class="table-scroll" role="region" aria-label="Cesta-base do roteiro" tabindex="0" markdown="1">
+
 | Visita incluída no roteiro-base | Referência por adulto | Observações |
 |---|---:|---|
 | Necrópole de Gizé | <strong>EGP 700</strong><span class="ticket-status ticket-status--published">Publicado</span> | Entrada do planalto; não inclui entrada interna nas pirâmides |
@@ -2085,6 +2099,8 @@ Antes de classificar qualquer propriedade como recomendada, registrar para a mes
 | Templo de Hatshepsut | <strong>EGP 440</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro |
 | Templo de Philae | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | Barco até a ilha é custo separado |
 | Abu Simbel | <strong>EGP 822</strong><span class="ticket-status ticket-status--published">Portal oficial</span> | Valor atual no portal; PDF ministerial ainda mostra EGP 750 |
+
+</div>
 
 </div>
 
@@ -2289,6 +2305,8 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 
 #### Orçamento principal — fevereiro–março de 2027
 
+<div class="table-scroll" role="region" aria-label="Orçamento principal — fevereiro–março de 2027" tabindex="0" markdown="1">
+
 | Categoria | Casal — faixa estimada | Premissas |
 |---|---:|---|
 | Passagens internacionais REC–CAI–REC | R$ 14.000–18.000 | Duas passagens econômicas; faixa modelada a partir das referências atuais e incerteza até 2027. Evitar conexões que exijam visto de trânsito não disponível. |
@@ -2303,6 +2321,8 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 | **Contingência (10%)** | **R$ 3.385–4.910** | Margem para câmbio, reajustes e imprevistos. |
 | **Total estimado do casal** | **R$ 37.200–54.000** | Faixa arredondada, com contingência. |
 | **Equivalente por pessoa** | **R$ 18.600–27.000** | Compartilhando quarto e despesas previstas. |
+
+</div>
 
 **Meta de planejamento sugerida:** reservar mentalmente cerca de R$ 45 mil para o casal como ponto médio de trabalho, sem tratá-lo como orçamento aprovado ou limite de gasto. O valor real dependerá principalmente das passagens internacionais, da categoria/localização dos hotéis e dos voos domésticos.
 
@@ -2415,6 +2435,8 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 
 **Tabela histórica de provisões por temporada — não recalculada para o calendário atual:**
 
+<div class="table-scroll" role="region" aria-label="Comparativo sazonal — fevereiro–março de 2027 x outubro–novembro de 2027" tabindex="0" markdown="1">
+
 | Categoria | Principal — fev/mar 2027 | Alternativo — out/nov 2027 |
 |---|---:|---:|
 | Passagens internacionais | R$ 14.000–18.000 | R$ 14.500–19.000 |
@@ -2428,6 +2450,8 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 | **Subtotal** | **R$ 33.850–49.100** | **R$ 34.650–50.600** |
 | **Contingência (10%)** | **R$ 3.385–4.910** | **R$ 3.465–5.060** |
 | **Total do casal** | **R$ 37.200–54.000** | **R$ 38.100–55.700** |
+
+</div>
 
 Os valores desta tabela reproduzem a modelagem anterior de março–abril; não foram recalculados para fevereiro–março nem validados para as datas de 2027. Não devem ser usados como orçamento atual, para comparar o custo real das temporadas ou para concluir que uma janela é mais barata. A diferença indicada é apenas um resultado da modelagem histórica e não uma estimativa confiável para as datas escolhidas. O acréscimo da alternativa é uma hipótese conservadora para a pressão de hospedagem em novembro, não um percentual cotado nem uma previsão de preço. O levantamento sazonal de Luxor registrou média de €112 em outubro, €136 em novembro, €113 em março e €112 em abril em uma amostra de dez hotéis; isso sustenta apenas a direção possível do efeito, não o custo exato da viagem: https://stayversus.com/en/egypt/luxor/prices/
 
@@ -2594,6 +2618,8 @@ Guardar os números offline e nos telefones dos dois viajantes. Em emergência, 
 
 Controle interno de cobertura fotográfica. “Imagem individual” significa que a ficha contém uma imagem própria; não basta a galeria de abertura. A validação considera correspondência temática, autoria, licença e crédito no próprio arquivo. Imagens de referência encontradas na pesquisa ainda não são consideradas aprovadas até conferência da página de origem e da licença.
 
+<div class="table-scroll" role="region" aria-label="Inventário editorial de imagens — Egito" tabindex="0" markdown="1">
+
 | Categoria | Item | Situação na ficha | Ação |
 |---|---|---|---|
 | Atração | Planalto de Gizé e Esfinge | Imagem individual; crédito e CC BY-SA 4.0 registrados | Manter; conferir se o arquivo continua acessível |
@@ -2614,6 +2640,8 @@ Controle interno de cobertura fotográfica. “Imagem individual” significa qu
 | Restaurante | Koshary Abou Tarek | Imagem individual de arquivo, 2007; CC BY 2.0 | Manter apenas como registro histórico, não como fachada atual |
 | Restaurante | Sofra Restaurant & Café | Sem imagem individual; encontrada foto da fachada em blog de viagem, sem licença de reutilização declarada | Não incorporar sem autorização; imagem serve apenas como referência de identificação |
 | Restaurante | Nubian Dreams Restaurant & Café | Sem imagem individual; encontrados registros de ambiente e mesa no Tripadvisor e em blog de viagem, sem licença de reutilização declarada | Não incorporar sem autorização; imagens servem apenas como referência de identificação |
+
+</div>
 
 **Pendências prioritárias:** nenhuma atração ou ficha gastronômica sem imagem individual nesta rodada; dois restaurantes continuam sem fotografia reutilizável validada. A fotografia de restaurante deve mostrar o próprio estabelecimento; imagem de comida ou de ambiente genérico não substitui essa evidência.
 
