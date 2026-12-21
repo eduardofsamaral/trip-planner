@@ -58,6 +58,13 @@
         {% include components/chip.html class="stay-card__chip" label="Localização" value=stay_location_value icon="/assets/icons/map-pin.svg" hide_label=true %}
         {% include components/chip.html class="stay-card__chip" label="Acomodação" value=stay_room_value icon="/assets/icons/bed.svg" hide_label=true %}
       </div>
+      {%- if stay.price_note or stay.location_note or stay.room_note -%}
+        <div class="stay-card__indicator-notes">
+          {%- if stay.price_note -%}<p><strong>Preço:</strong> {{ stay.price_note | escape }}</p>{%- endif -%}
+          {%- if stay.location_note -%}<p><strong>Localização:</strong> {{ stay.location_note | escape }}</p>{%- endif -%}
+          {%- if stay.room_note -%}<p><strong>Acomodação:</strong> {{ stay.room_note | escape }}</p>{%- endif -%}
+        </div>
+      {%- endif -%}
     </div>
   </div>
   {%- if stay.price or stay.privacy -%}
