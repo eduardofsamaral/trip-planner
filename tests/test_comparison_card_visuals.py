@@ -417,8 +417,10 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertIn('assign section_icon = "info.svg"', resolver)
 
 
-    def test_trip_facts_reuses_shared_indicator_with_semantic_keys(self):
+    def test_trip_facts_uses_distinct_general_and_financial_components(self):
         trip_facts = (ROOT / "_includes" / "trip" / "trip-facts.html").read_text(encoding="utf-8")
+        trip_fact = (ROOT / "_includes" / "trip" / "trip-fact.html").read_text(encoding="utf-8")
+        financial = (ROOT / "_includes" / "trip" / "financial-indicator.html").read_text(encoding="utf-8")
         layout = (ROOT / "_layouts" / "trip.html").read_text(encoding="utf-8")
         egypt = (ROOT / "trips" / "egito.md").read_text(encoding="utf-8")
         for key, icon in (
@@ -432,9 +434,13 @@ class SharedVisualContractTests(unittest.TestCase):
             self.assertIn(key, trip_facts)
             self.assertIn(icon, trip_facts)
             self.assertIn(f'key: "{key}"', egypt)
-        self.assertIn('include components/indicator.html', trip_facts)
+        self.assertIn('include trip/trip-fact.html', trip_facts)
+        self.assertIn('include trip/financial-indicator.html', trip_facts)
+        self.assertIn('fact_key == "budget"', trip_facts)
+        self.assertNotIn('include components/indicator.html', trip_facts)
+        self.assertIn('class="trip-fact"', trip_fact)
+        self.assertIn('class="financial-indicator"', financial)
         self.assertIn('include trip/trip-facts.html facts=page.facts budget_note=page.budget_note', layout)
-        self.assertNotIn('class="trip-fact"', layout)
         self.assertIn('class="trip-facts__grid"', trip_facts)
 
 if __name__ == "__main__":
