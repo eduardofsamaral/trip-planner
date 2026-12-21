@@ -581,6 +581,13 @@ A visita ocorre em espaços históricos com escadas e áreas de circulação est
 {% capture ben_fit %}
 Agrupar com os souks, o Museu de Marrakech e a área central da medina. Pode ser combinada com a visita a Jemaa el-Fna em outro período do mesmo dia.
 {% endcapture %}
+{% capture experience_morocco_indicators_01 %}
+id=duration|value=45–60 min|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=09h–19h|note=Durante o Ramadã: 09h–16h30.|icon=/assets/icons/clock.svg
+||
+id=admission|value=50 MAD|note=Adulto estrangeiro; compra presencial indicada no site oficial.|icon=/assets/icons/ticket.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
   title="Madraça Ben Youssef — Marrakech"
@@ -589,27 +596,12 @@ Agrupar com os souks, o Museu de Marrakech e a área central da medina. Pode ser
   image_alt="Pátio central da Madraça Ben Youssef em Marrakech"
   image_caption=ben_caption
   intro="Um dos conjuntos arquitetônicos mais importantes da medina, com pátio central e antigas câmaras de estudantes."
-  stat1_label="Ingresso"
-  stat1_icon="/assets/icons/ticket.svg"
-  stat1_value="50 MAD"
-  stat1_note="Adulto estrangeiro; compra presencial indicada no site oficial."
-  stat2_label="Funcionamento"
-  stat2_icon="/assets/icons/clock.svg"
-  stat2_value="09h–19h"
-  stat2_note="Durante o Ramadã: 09h–16h30."
-  stat3_label="Duração estimada"
-  stat3_icon="/assets/icons/timer.svg"
-  stat3_value="45–60 min"
-  detail1_title="O que observar"
-  detail1_content=ben_observation
-  detail2_title="Percurso e experiência"
-  detail2_content=ben_route
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=ben_access
-  detail4_title="Conforto e cuidados"
-  detail4_content=ben_care
-  detail5_title="Como encaixar no roteiro"
-  detail5_content=ben_fit
+  observation_content=ben_observation
+  experience_content=ben_route
+  access_cost_content=ben_access
+  comfort_safety_content=ben_care
+  itinerary_fit_content=ben_fit
+  indicators=experience_morocco_indicators_01
 %}
 
 ##### Palácio Bahia — Marrakech
@@ -641,6 +633,13 @@ Visita durante a estadia de três noites em Marrakech, no dia reservado aos pal�
 {% capture mar_exp_1_hours %}
 Funcionamento publicado: 09h–17h. Reconfirmar antes da visita.
 {% endcapture %}
+{% capture experience_morocco_indicators_02 %}
+id=duration|value=1–1h30|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=09h–17h|icon=/assets/icons/clock.svg
+||
+id=admission|value=100 MAD|note=Adulto estrangeiro; valor publicado, sujeito a alteração.|icon=/assets/icons/ticket.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
   title="Palácio Bahia — Marrakech"
@@ -650,30 +649,16 @@ Funcionamento publicado: 09h–17h. Reconfirmar antes da visita.
   image_caption=mar_exp_1_caption
   intro=mar_exp_1_intro
   essential=mar_exp_1_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="1–1h30"
-  stat2_label="Ingresso"
-  stat2_icon="/assets/icons/ticket.svg"
-  stat2_value="100 MAD"
-  stat2_note="Adulto estrangeiro; valor publicado, sujeito a alteração."
-  stat3_label="Funcionamento"
-  stat3_icon="/assets/icons/clock.svg"
-  stat3_value="09h–17h"
   action_url="https://e-services.minculture.gov.ma/en/tickets/palais-bahia"
   action_label="Ingressos oficiais"
-  detail1_title="O que observar"
-  detail1_content=mar_exp_1_observation
-  detail2_title="Percurso e experiências"
-  detail2_content=mar_exp_1_route
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=mar_exp_1_access
-  detail4_title="Horário de funcionamento"
-  detail4_content=mar_exp_1_hours
-  detail5_title="Conforto e cuidados"
-  detail5_content=mar_exp_1_comfort
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=mar_exp_1_fit%}
+  observation_content=mar_exp_1_observation
+  experience_content=mar_exp_1_route
+  access_cost_content=mar_exp_1_access
+  opening_hours_content=mar_exp_1_hours
+  comfort_safety_content=mar_exp_1_comfort
+  itinerary_fit_content=mar_exp_1_fit
+  indicators=experience_morocco_indicators_02
+%}
 
 ##### Palácio El Badi — Marrakech
 
@@ -695,6 +680,13 @@ Há exposição ao sol e áreas abertas; levar água, proteção solar e calçad
 {% capture elbadi_fit %}
 Agrupar com os Túmulos Saadianos e a Kasbah no mesmo setor da cidade, sem sobrecarregar o dia reservado ao Palácio Bahia e à medina central.
 {% endcapture %}
+{% capture experience_morocco_indicators_03 %}
+id=duration|value=45–60 min|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=09h–17h|note=Horário publicado no portal oficial; reconfirmar.|icon=/assets/icons/clock.svg
+||
+id=admission|value=100 MAD|note=Adulto estrangeiro; tarifa oficial consultada em 18/12/2026.|icon=/assets/icons/ticket.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
   title="Palácio El Badi — Marrakech"
@@ -703,27 +695,12 @@ Agrupar com os Túmulos Saadianos e a Kasbah no mesmo setor da cidade, sem sobre
   image_alt="Pátio e ruínas do Palácio El Badi em Marrakech"
   image_caption=elbadi_caption
   intro="Grande complexo palaciano saadiano, hoje visitado como conjunto monumental de ruínas e pátios."
-  stat1_label="Ingresso"
-  stat1_icon="/assets/icons/ticket.svg"
-  stat1_value="100 MAD"
-  stat1_note="Adulto estrangeiro; tarifa oficial consultada em 18/12/2026."
-  stat2_label="Funcionamento"
-  stat2_icon="/assets/icons/clock.svg"
-  stat2_value="09h–17h"
-  stat2_note="Horário publicado no portal oficial; reconfirmar."
-  stat3_label="Duração estimada"
-  stat3_icon="/assets/icons/timer.svg"
-  stat3_value="45–60 min"
-  detail1_title="O que observar"
-  detail1_content=elbadi_observation
-  detail2_title="Percurso e experiência"
-  detail2_content=elbadi_route
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=elbadi_access
-  detail4_title="Conforto e cuidados"
-  detail4_content=elbadi_care
-  detail5_title="Como encaixar no roteiro"
-  detail5_content=elbadi_fit
+  observation_content=elbadi_observation
+  experience_content=elbadi_route
+  access_cost_content=elbadi_access
+  comfort_safety_content=elbadi_care
+  itinerary_fit_content=elbadi_fit
+  indicators=experience_morocco_indicators_03
 %}
 
 ##### Túmulos Saadianos — Marrakech
@@ -746,6 +723,13 @@ Espaços internos podem ficar congestionados. Respeitar o fluxo de visita, não 
 {% capture saad_fit %}
 Combinar com El Badi e a Kasbah em um mesmo bloco geográfico. Evitar encaixar antes de uma excursão longa ou de um deslocamento intermunicipal.
 {% endcapture %}
+{% capture experience_morocco_indicators_04 %}
+id=duration|value=30–45 min|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=09h–17h|note=Horário publicado no portal oficial; reconfirmar.|icon=/assets/icons/clock.svg
+||
+id=admission|value=100 MAD|note=Adulto estrangeiro; tarifa oficial consultada em 18/12/2026.|icon=/assets/icons/ticket.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
   title="Túmulos Saadianos — Marrakech"
@@ -754,27 +738,12 @@ Combinar com El Badi e a Kasbah em um mesmo bloco geográfico. Evitar encaixar a
   image_alt="Interior ornamentado dos Túmulos Saadianos em Marrakech"
   image_caption=saad_caption
   intro="Conjunto funerário da dinastia saadiana, reconhecido pela ornamentação das salas e dos túmulos."
-  stat1_label="Ingresso"
-  stat1_icon="/assets/icons/ticket.svg"
-  stat1_value="100 MAD"
-  stat1_note="Adulto estrangeiro; tarifa oficial consultada em 18/12/2026."
-  stat2_label="Funcionamento"
-  stat2_icon="/assets/icons/clock.svg"
-  stat2_value="09h–17h"
-  stat2_note="Horário publicado no portal oficial; reconfirmar."
-  stat3_label="Duração estimada"
-  stat3_icon="/assets/icons/timer.svg"
-  stat3_value="30–45 min"
-  detail1_title="O que observar"
-  detail1_content=saad_observation
-  detail2_title="Percurso e experiência"
-  detail2_content=saad_route
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=saad_access
-  detail4_title="Conforto e cuidados"
-  detail4_content=saad_care
-  detail5_title="Como encaixar no roteiro"
-  detail5_content=saad_fit
+  observation_content=saad_observation
+  experience_content=saad_route
+  access_cost_content=saad_access
+  comfort_safety_content=saad_care
+  itinerary_fit_content=saad_fit
+  indicators=experience_morocco_indicators_04
 %}
 
 ##### Jardim Majorelle — Marrakech
@@ -797,6 +766,13 @@ A visita é ao ar livre, com caminhos e áreas de água. Respeitar as regras do 
 {% capture maj_fit %}
 Visita complementar fora da medina, preferencialmente em um período separado do circuito dos palácios. Combinar com o Museu Yves Saint Laurent apenas se houver interesse específico e tempo suficiente.
 {% endcapture %}
+{% capture experience_morocco_indicators_05 %}
+id=duration|value=60–90 min|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=08h–18h30|note=Última entrada às 18h.|icon=/assets/icons/clock.svg
+||
+id=admission|value=170 MAD|note=Tarifa geral publicada pelo canal oficial.|icon=/assets/icons/ticket.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
   title="Jardim Majorelle — Marrakech"
@@ -805,27 +781,12 @@ Visita complementar fora da medina, preferencialmente em um período separado do
   image_alt="Caminhos e vegetação do Jardim Majorelle em Marrakech"
   image_caption=maj_caption
   intro="Jardim botânico de Jacques Majorelle, com vegetação exuberante, arquitetura colorida e caminhos de visita."
-  stat1_label="Ingresso"
-  stat1_icon="/assets/icons/ticket.svg"
-  stat1_value="170 MAD"
-  stat1_note="Tarifa geral publicada pelo canal oficial."
-  stat2_label="Funcionamento"
-  stat2_icon="/assets/icons/clock.svg"
-  stat2_value="08h–18h30"
-  stat2_note="Última entrada às 18h."
-  stat3_label="Duração estimada"
-  stat3_icon="/assets/icons/timer.svg"
-  stat3_value="60–90 min"
-  detail1_title="O que observar"
-  detail1_content=maj_observation
-  detail2_title="Percurso e experiência"
-  detail2_content=maj_route
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=maj_access
-  detail4_title="Conforto e cuidados"
-  detail4_content=maj_care
-  detail5_title="Como encaixar no roteiro"
-  detail5_content=maj_fit
+  observation_content=maj_observation
+  experience_content=maj_route
+  access_cost_content=maj_access
+  comfort_safety_content=maj_care
+  itinerary_fit_content=maj_fit
+  indicators=experience_morocco_indicators_05
 %}
 
 #### Gastronomia e restaurantes
@@ -976,6 +937,9 @@ Evitar calor extremo do verão; primavera e outono são janelas geralmente mais 
 {% capture mar_exp_2_fit %}
 Visita no circuito itinerante de cinco dias/4 noites Marrakech–Fez; não é bate-volta desde Marrakech ou Fez.
 {% endcapture %}
+{% capture experience_morocco_indicators_06 %}
+id=duration|value=Circuito de 5 dias|icon=/assets/icons/timer.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
   title="Dunas de Erg Chebbi — Saara"
@@ -985,19 +949,13 @@ Visita no circuito itinerante de cinco dias/4 noites Marrakech–Fez; não é ba
   image_caption=mar_exp_2_caption
   intro=mar_exp_2_intro
   essential=mar_exp_2_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="Circuito de 5 dias"
-  detail1_title="O que observar"
-  detail1_content=mar_exp_2_observation
-  detail2_title="Percurso e experiências"
-  detail2_content=mar_exp_2_route
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=mar_exp_2_access
-  detail5_title="Conforto e cuidados"
-  detail5_content=mar_exp_2_comfort
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=mar_exp_2_fit%}
+  observation_content=mar_exp_2_observation
+  experience_content=mar_exp_2_route
+  access_cost_content=mar_exp_2_access
+  comfort_safety_content=mar_exp_2_comfort
+  itinerary_fit_content=mar_exp_2_fit
+  indicators=experience_morocco_indicators_06
+%}
 
 #### Alimentação durante o circuito
 
@@ -1080,6 +1038,9 @@ A medina tem acesso limitado em trechos estreitos, escadarias e piso irregular; 
 {% capture mar_exp_3_fit %}
 Visita nos dias reservados à estadia de quatro noites em Fez; o bate-volta principal a Meknes ocupa um dia separado. Volubilis só entra como extensão opcional se a logística permitir.
 {% endcapture %}
+{% capture experience_morocco_indicators_07 %}
+id=duration|value=2–4h|icon=/assets/icons/timer.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
   title="Medina de Fez el-Bali"
@@ -1089,21 +1050,14 @@ Visita nos dias reservados à estadia de quatro noites em Fez; o bate-volta prin
   image_caption=mar_exp_3_caption
   intro=mar_exp_3_intro
   essential=mar_exp_3_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="2–4h"
-  detail1_title="O que observar"
-  detail1_content=mar_exp_3_observation
-  detail2_title="Percurso e experiências"
-  detail2_content=mar_exp_3_route
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=mar_exp_3_access
-  detail4_title="Horário de funcionamento"
-  detail4_content=mar_exp_3_hours
-  detail5_title="Conforto e cuidados"
-  detail5_content=mar_exp_3_comfort
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=mar_exp_3_fit%}
+  observation_content=mar_exp_3_observation
+  experience_content=mar_exp_3_route
+  access_cost_content=mar_exp_3_access
+  opening_hours_content=mar_exp_3_hours
+  comfort_safety_content=mar_exp_3_comfort
+  itinerary_fit_content=mar_exp_3_fit
+  indicators=experience_morocco_indicators_07
+%}
 
 {% capture mar_exp_4_caption %}
 Foto: Cesar.mx22, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Meknes_City.jpg'>origem e licença</a>.
@@ -1132,6 +1086,9 @@ Pavimentação histórica e áreas de pedestres podem ser irregulares; acessibil
 {% capture mar_exp_4_fit %}
 Integra o bate-volta principal a Meknes no Dia 12. Volubilis permanece opcional e só deve ser acrescentada se houver interesse e transporte rural previamente confirmado.
 {% endcapture %}
+{% capture experience_morocco_indicators_08 %}
+id=duration|value=1h30–2h30|icon=/assets/icons/timer.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
   title="Centro histórico de Meknes"
@@ -1141,21 +1098,14 @@ Integra o bate-volta principal a Meknes no Dia 12. Volubilis permanece opcional 
   image_caption=mar_exp_4_caption
   intro=mar_exp_4_intro
   essential=mar_exp_4_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="1h30–2h30"
-  detail1_title="O que observar"
-  detail1_content=mar_exp_4_observation
-  detail2_title="Percurso e experiências"
-  detail2_content=mar_exp_4_route
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=mar_exp_4_access
-  detail4_title="Horário de funcionamento"
-  detail4_content=mar_exp_4_hours
-  detail5_title="Conforto e cuidados"
-  detail5_content=mar_exp_4_comfort
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=mar_exp_4_fit%}
+  observation_content=mar_exp_4_observation
+  experience_content=mar_exp_4_route
+  access_cost_content=mar_exp_4_access
+  opening_hours_content=mar_exp_4_hours
+  comfort_safety_content=mar_exp_4_comfort
+  itinerary_fit_content=mar_exp_4_fit
+  indicators=experience_morocco_indicators_08
+%}
 
 {% capture mar_exp_5_caption %}
 Foto: High Contrast, Wikimedia Commons, CC BY 3.0 DE — <a href='https://commons.wikimedia.org/wiki/File:Archaeological_site_Volubilis_in_Morocco.jpg'>origem e licença</a>.
@@ -1184,6 +1134,13 @@ Pode ser acrescentada ao bate-volta principal a Meknes no Dia 12, somente se hou
 {% capture mar_exp_5_hours %}
 Funcionamento publicado: 09h–17h. Reconfirmar antes da visita.
 {% endcapture %}
+{% capture experience_morocco_indicators_09 %}
+id=duration|value=1h30–2h30|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=09h–17h|icon=/assets/icons/clock.svg
+||
+id=admission|value=100 MAD|note=Adulto estrangeiro; tarifa oficial publicada, sujeita a atualização.|icon=/assets/icons/ticket.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
   title="Sítio arqueológico de Volubilis"
@@ -1193,55 +1150,48 @@ Funcionamento publicado: 09h–17h. Reconfirmar antes da visita.
   image_caption=mar_exp_5_caption
   intro=mar_exp_5_intro
   essential=mar_exp_5_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="1h30–2h30"
-  stat2_label="Ingresso"
-  stat2_icon="/assets/icons/ticket.svg"
-  stat2_value="100 MAD"
-  stat2_note="Adulto estrangeiro; tarifa oficial publicada, sujeita a atualização."
-  stat3_label="Funcionamento"
-  stat3_icon="/assets/icons/clock.svg"
-  stat3_value="09h–17h"
   action_url="https://e-services.minculture.gov.ma/en/tickets/site-archeologique-de-volubilis"
   action_label="Ingressos oficiais"
-  detail1_title="O que observar"
-  detail1_content=mar_exp_5_observation
-  detail2_title="Percurso e experiências"
-  detail2_content=mar_exp_5_route
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=mar_exp_5_access
-  detail4_title="Horário de funcionamento"
-  detail4_content=mar_exp_5_hours
-  detail5_title="Conforto e cuidados"
-  detail5_content=mar_exp_5_comfort
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=mar_exp_5_fit%}
+  observation_content=mar_exp_5_observation
+  experience_content=mar_exp_5_route
+  access_cost_content=mar_exp_5_access
+  opening_hours_content=mar_exp_5_hours
+  comfort_safety_content=mar_exp_5_comfort
+  itinerary_fit_content=mar_exp_5_fit
+  indicators=experience_morocco_indicators_09
+%}
 
 #### Bate-voltas e excursões
 
 ##### Meknes (Volubilis opcional)
 
 {% capture meknes_volubilis_transport %}
-id=morocco_meknes_volubilis_option_01|mode=private_driver|title=Motorista privado com espera|status=preferred|label=Mais simples porta a porta|duration=Dia contratado, com roteiro e retorno definidos|notes=Permite acrescentar Volubilis ao dia de Meknes, se desejado, controlando o tempo de visita e o retorno à hospedagem em Fez. Solicitar preço total com veículo, combustível, estacionamento, espera e eventuais serviços discriminados.
+id=meknes_volubilis_transport_option_01|mode=private_driver|title=Motorista privado com espera|status=preferred|label=Mais simples porta a porta|duration=Dia contratado, com roteiro e retorno definidos|notes=Permite acrescentar Volubilis ao dia de Meknes, se desejado, controlando o tempo de visita e o retorno à hospedagem em Fez. Solicitar preço total com veículo, combustível, estacionamento, espera e eventuais serviços discriminados.
 ||
-id=morocco_meknes_volubilis_option_02|mode=train|title=Trem ONCF + táxi/transfer local|status=alternative|label=Alternativa independente|duration=Fez–Meknes: cerca de 35–45 min entre estações; até Volubilis: estimativa de 1h30–2h porta a porta|notes=O trem atende Fez–Meknes, mas não chega a Volubilis. Para incluir o sítio arqueológico, organizar previamente a ligação rural, a espera e o retorno à estação; confirmar a grade da ONCF e o último serviço compatível.
+id=meknes_volubilis_transport_option_02|mode=train|title=Trem ONCF + táxi/transfer local|status=alternative|label=Alternativa independente|duration=Fez–Meknes: cerca de 35–45 min entre estações; até Volubilis: estimativa de 1h30–2h porta a porta|notes=O trem atende Fez–Meknes, mas não chega a Volubilis. Para incluir o sítio arqueológico, organizar previamente a ligação rural, a espera e o retorno à estação; confirmar a grade da ONCF e o último serviço compatível.
 ||
-id=morocco_meknes_volubilis_option_03|mode=shared_excursion|title=Excursão compartilhada organizada|status=unconfirmed|label=Disponibilidade a confirmar|notes=Pode simplificar a logística, mas não há operador nem saída confirmados neste roteiro. Verificar tamanho do grupo, pickup, ordem das visitas, tempo em cada local, ingressos, guia, preço total e cancelamento.
+id=meknes_volubilis_transport_option_03|mode=shared_excursion|title=Excursão compartilhada organizada|status=unconfirmed|label=Disponibilidade a confirmar|notes=Pode simplificar a logística, mas não há operador nem saída confirmados neste roteiro. Verificar tamanho do grupo, pickup, ordem das visitas, tempo em cada local, ingressos, guia, preço total e cancelamento.
 {% endcapture %}
 {% capture meknes_volubilis_summary %}
-<p><strong>Dinâmica logística:</strong> Bate-volta · retorno a Fez.</p>
+<p><strong>Dinâmica logística:</strong> Bate-volta · retorno a Fez</p>
 Bate-volta prioritário desde Fez para conhecer a cidade imperial de Meknes. Volubilis é uma extensão opcional; o trecho ferroviário chega a Meknes, enquanto a ligação rural até o sítio exige táxi, transfer ou motorista contratado.
 {% endcapture %}
 {% capture visit_meknes_volubilis_route %}
 <p><strong>Sequência principal:</strong> sair de Fez, visitar Meknes (Bab Mansour, Place el-Hedim e centro histórico) e retornar à base. <strong>Extensão opcional:</strong> seguir até Volubilis somente se houver interesse e transporte rodoviário previamente confirmado, com tempo suficiente para retornar a Fez sem pressa.</p>
+
 <p><strong>Estimativa porta a porta:</strong> Fez–Meknes por trem leva cerca de 35–45 minutos entre estações. Com acesso urbano e transferência Meknes–Volubilis, estimar 1h30–2h por sentido até o sítio, sujeito a conexões e trânsito.</p>
 {% endcapture %}
 
 {% capture visit_meknes_volubilis_operating %}
 <p><strong>Ingressos:</strong> Meknes e Volubilis têm bilheterias e tarifas próprias; consultar os valores e horários nas fichas das atrações e reconfirmar nos canais oficiais antes da visita. Não presumir que um ingresso cubra os dois locais.</p>
-<p><strong>Comparação prática:</strong> trem ONCF é a melhor relação entre custo e previsibilidade para Fez–Meknes: cerca de 38 min, partidas aproximadamente horárias e 22–45 MAD por trecho; ônibus CTM leva cerca de 1h25, parte aproximadamente a cada 4 h e custa 40–60 MAD. Motorista privado é mais confortável e flexível, sobretudo com Volubilis, mas exige cotação fechada e espera incluída. Para o trem, somar acesso às estações e deslocamento urbano; Volubilis não tem estação. CTM cobra bagagem à parte: até duas malas de porão de 20 kg cada, conforme condições da empresa. Confirmar grade e último retorno.</p>
-<p><strong>Fontes:</strong> <a href="https://www.oncf-voyages.ma/" target="_blank" rel="noopener noreferrer">ONCF — horários e bilhetes</a>; <a href="https://visit-meknes.com/en/" target="_blank" rel="noopener noreferrer">Visit Meknes</a>; <a href="https://www.rome2rio.com/s/Fes/Mekn%C3%A8s" target="_blank" rel="noopener noreferrer">Rome2Rio — comparação indicativa trem/CTM</a>; <a href="https://ctm.ma/cgv/" target="_blank" rel="noopener noreferrer">CTM — condições e bagagem</a>. Durações e tarifas são referências de pesquisa, não cotação; reconfirmar na data.</p>
+
+<strong>Comparação prática:</strong> trem ONCF é a melhor relação entre custo e previsibilidade para Fez–Meknes: cerca de 38 min, partidas aproximadamente horárias e 22–45 MAD por trecho; ônibus CTM leva cerca de 1h25, parte aproximadamente a cada 4 h e custa 40–60 MAD. Motorista privado é mais confortável e flexível, sobretudo com Volubilis, mas exige cotação fechada e espera incluída. Para o trem, somar acesso às estações e deslocamento urbano; Volubilis não tem estação. CTM cobra bagagem à parte: até duas malas de porão de 20 kg cada, conforme condições da empresa. Confirmar grade e último retorno.
+
+<strong>Fontes:</strong> <a href="https://www.oncf-voyages.ma/" target="_blank" rel="noopener noreferrer">ONCF — horários e bilhetes</a>; <a href="https://visit-meknes.com/en/" target="_blank" rel="noopener noreferrer">Visit Meknes</a>; <a href="https://www.rome2rio.com/s/Fes/Mekn%C3%A8s" target="_blank" rel="noopener noreferrer">Rome2Rio — comparação indicativa trem/CTM</a>; <a href="https://ctm.ma/cgv/" target="_blank" rel="noopener noreferrer">CTM — condições e bagagem</a>. Durações e tarifas são referências de pesquisa, não cotação; reconfirmar na data.
+
+<p><strong>Observação sobre a modalidade:</strong> Escolha depende da confirmação da ligação rural</p>
+
+<p><strong>Observação sobre a duração:</strong> Tempo ferroviário aproximado entre estações; acesso urbano à parte</p>
 {% endcapture %}
 
 {% capture visit_meknes_volubilis_precautions %}
@@ -1258,22 +1208,11 @@ Bate-volta prioritário desde Fez para conhecer a cidade imperial de Meknes. Vol
   title="Meknes (Volubilis opcional)"
   description="Visita à cidade imperial de Meknes, com retorno à mesma hospedagem em Fez; Volubilis é uma extensão opcional."
   route="Fez → Meknes → Fez (Volubilis opcional)"
-  stat1_label="Dinâmica logística"
-  stat1_icon="/assets/icons/route.svg"
-  stat1_value="Bate-volta · retorno a Fez"
-  stat2_label="Tempo por sentido"
-  stat2_icon="/assets/icons/timer.svg"
-  st{% include trip/visit-card.html
-  id="meknes-volubilis-visit"
-  eyebrow="Bate-volta prioritário desde Fez"
-  badge="Dia inteiro"
-  title="Meknes (Volubilis opcional)"
-  description="Visita à cidade imperial de Meknes, com retorno à mesma hospedagem em Fez; Volubilis é uma extensão opcional."
-  route="Fez → Meknes → Fez (Volubilis opcional)"
   summary=meknes_volubilis_summary
   origin="Fez"
   destination="Meknes (Volubilis opcional)"
-  duration="35–45 min entre estações"
+  duration="35–45 min até Meknes"
+  duration_label="Tempo por sentido"
   travel_mode="Motorista privado ou trem + táxi/transfer"
   transport_options=meknes_volubilis_transport
   transport_icon="🚆"
@@ -1282,7 +1221,11 @@ Bate-volta prioritário desde Fez para conhecer a cidade imperial de Meknes. Vol
   operating_conditions_content=visit_meknes_volubilis_operating
   precautions_content=visit_meknes_volubilis_precautions
   itinerary_fit_content=visit_meknes_volubilis_itinerary
-%}.
+%}
+
+- **Essaouira desde Marrakech:** a estrada consome aproximadamente 2h30–3h por sentido; seria um dia muito longo e pouco tempo útil na cidade. Mantê-la como extensão com 2 noites, não como excursão de ida e volta.
+- **Chefchaouen desde Fez:** deslocamento rodoviário longo, em geral cerca de 4h por sentido; não é bate-volta confortável. Se for prioridade, planejar pernoite(s) e recalcular a rota.
+- **Ouarzazate / Aït Ben Haddou:** já integram o circuito de travessia do Atlas e Saara; não acrescentar uma ida e volta desde Marrakech.
 - **Merzouga / Erg Chebbi:** exige pernoite no deserto e faz parte do circuito itinerante; não é bate-volta desde Fez ou Marrakech.
 - **Rabat e Casablanca:** ambas têm hospedagem própria no roteiro; não as reclassificar como excursões a partir uma da outra.
 
@@ -1308,6 +1251,13 @@ Verificar quais coleções e salas estão abertas no dia. Respeitar as regras de
 {% capture batha_fit %}
 Agrupar com a medina e a Madraça Bou Inania, considerando a localização da hospedagem e o horário de fechamento às terças.
 {% endcapture %}
+{% capture experience_morocco_indicators_10 %}
+id=duration|value=45–75 min|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=10h–18h|note=Diariamente, exceto terça-feira.|icon=/assets/icons/clock.svg
+||
+id=admission|value=60 MAD|note=Adulto estrangeiro; tarifa oficial publicada.|icon=/assets/icons/ticket.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
   title="Museu Al Batha de Artes Islâmicas — Fez"
@@ -1316,27 +1266,12 @@ Agrupar com a medina e a Madraça Bou Inania, considerando a localização da ho
   image_alt="Pátio e jardim do Dar Batha, atual Museu Al Batha em Fez"
   image_caption=batha_caption
   intro="Museu de artes islâmicas com manuscritos, têxteis, cerâmicas, objetos de metal e jardim andaluz."
-  stat1_label="Ingresso"
-  stat1_icon="/assets/icons/ticket.svg"
-  stat1_value="60 MAD"
-  stat1_note="Adulto estrangeiro; tarifa oficial publicada."
-  stat2_label="Funcionamento"
-  stat2_icon="/assets/icons/clock.svg"
-  stat2_value="10h–18h"
-  stat2_note="Diariamente, exceto terça-feira."
-  stat3_label="Duração estimada"
-  stat3_icon="/assets/icons/timer.svg"
-  stat3_value="45–75 min"
-  detail1_title="O que observar"
-  detail1_content=batha_observation
-  detail2_title="Percurso e experiência"
-  detail2_content=batha_route
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=batha_access
-  detail4_title="Conforto e cuidados"
-  detail4_content=batha_care
-  detail5_title="Como encaixar no roteiro"
-  detail5_content=batha_fit
+  observation_content=batha_observation
+  experience_content=batha_route
+  access_cost_content=batha_access
+  comfort_safety_content=batha_care
+  itinerary_fit_content=batha_fit
+  indicators=experience_morocco_indicators_10
 %}
 
 ##### Madraça Bou Inania — Fez
@@ -1359,6 +1294,13 @@ Usar roupa discreta que cubra ombros e joelhos, manter silêncio e respeitar as 
 {% capture bou_fit %}
 Agrupar com a medina, os souks e o Museu Al Batha. Visitar cedo pode reduzir a concentração de grupos no pátio.
 {% endcapture %}
+{% capture experience_morocco_indicators_11 %}
+id=duration|value=30–45 min|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=Indicativo · 09h–18h|note=Pausas de oração e restrições de sexta-feira; reconfirmar.|icon=/assets/icons/clock.svg
+||
+id=admission|value=~20 MAD|note=Estimativa secundária; confirmar na entrada.|icon=/assets/icons/ticket.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
   title="Madraça Bou Inania — Fez"
@@ -1367,27 +1309,12 @@ Agrupar com a medina, os souks e o Museu Al Batha. Visitar cedo pode reduzir a c
   image_alt="Detalhe de estuque e decoração da Madraça Bou Inania em Fez"
   image_caption=bou_caption
   intro="Madraça merínida do século XIV, com pátio e decoração em zellige, madeira e estuque."
-  stat1_label="Ingresso"
-  stat1_icon="/assets/icons/ticket.svg"
-  stat1_value="~20 MAD"
-  stat1_note="Estimativa secundária; confirmar na entrada."
-  stat2_label="Funcionamento"
-  stat2_icon="/assets/icons/clock.svg"
-  stat2_value="Indicativo · 09h–18h"
-  stat2_note="Pausas de oração e restrições de sexta-feira; reconfirmar."
-  stat3_label="Duração estimada"
-  stat3_icon="/assets/icons/timer.svg"
-  stat3_value="30–45 min"
-  detail1_title="O que observar"
-  detail1_content=bou_observation
-  detail2_title="Percurso e experiência"
-  detail2_content=bou_route
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=bou_access
-  detail4_title="Conforto e cuidados"
-  detail4_content=bou_care
-  detail5_title="Como encaixar no roteiro"
-  detail5_content=bou_fit
+  observation_content=bou_observation
+  experience_content=bou_route
+  access_cost_content=bou_access
+  comfort_safety_content=bou_care
+  itinerary_fit_content=bou_fit
+  indicators=experience_morocco_indicators_11
 %}
 
 ##### Curtumes Chouara — Fez
@@ -1410,6 +1337,13 @@ O odor pode ser intenso; pessoas sensíveis devem avaliar a permanência. Há es
 {% capture chouara_fit %}
 Agrupar com a caminhada pela medina e com as madraças. A parada deve ser breve e flexível, conforme as condições do dia e a qualidade do acesso oferecido.
 {% endcapture %}
+{% capture experience_morocco_indicators_12 %}
+id=duration|value=30–45 min|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=Confirmar localmente|note=Atividade e acesso variam conforme o dia.|icon=/assets/icons/clock.svg
+||
+id=admission|value=Sem tarifa oficial padronizada|note=Confirmar eventual valor do terraço antes de subir.|icon=/assets/icons/ticket.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
   title="Curtumes Chouara — Fez"
@@ -1418,27 +1352,12 @@ Agrupar com a caminhada pela medina e com as madraças. A parada deve ser breve 
   image_alt="Tanques e estruturas do curtume Chouara na medina de Fez"
   image_caption=chouara_caption
   intro="Conjunto tradicional de curtumes da medina, com tanques de tingimento e secagem de peles."
-  stat1_label="Acesso"
-  stat1_icon="/assets/icons/ticket.svg"
-  stat1_value="Sem tarifa oficial padronizada"
-  stat1_note="Confirmar eventual valor do terraço antes de subir."
-  stat2_label="Funcionamento"
-  stat2_icon="/assets/icons/clock.svg"
-  stat2_value="Confirmar localmente"
-  stat2_note="Atividade e acesso variam conforme o dia."
-  stat3_label="Duração estimada"
-  stat3_icon="/assets/icons/timer.svg"
-  stat3_value="30–45 min"
-  detail1_title="O que observar"
-  detail1_content=chouara_observation
-  detail2_title="Percurso e experiência"
-  detail2_content=chouara_route
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=chouara_access
-  detail4_title="Conforto e cuidados"
-  detail4_content=chouara_care
-  detail5_title="Como encaixar no roteiro"
-  detail5_content=chouara_fit
+  observation_content=chouara_observation
+  experience_content=chouara_route
+  access_cost_content=chouara_access
+  comfort_safety_content=chouara_care
+  itinerary_fit_content=chouara_fit
+  indicators=experience_morocco_indicators_12
 %}
 
 #### Gastronomia local
@@ -1518,6 +1437,11 @@ Usar vestimenta respeitosa e seguir instruções dos guardas. O local pode ter c
 {% capture hassan_fit %}
 Agrupar com a Kasbah dos Oudaias no mesmo dia; Chellah deve receber um bloco separado para não reduzir o tempo de visita ao sítio arqueológico.
 {% endcapture %}
+{% capture experience_morocco_indicators_13 %}
+id=duration|value=45–90 min|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=Mausoléu: 08h–18h|note=Fim de semana: 08h15–17h45; confirmar.|icon=/assets/icons/clock.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
   title="Torre Hassan e Mausoléu de Mohammed V — Rabat"
@@ -1526,23 +1450,12 @@ Agrupar com a Kasbah dos Oudaias no mesmo dia; Chellah deve receber um bloco sep
   image_alt="Torre Hassan, marco histórico de Rabat"
   image_caption=hassan_caption
   intro="Conjunto monumental da esplanada Hassan, com a torre almóada e o mausoléu real."
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="45–90 min"
-  stat2_label="Funcionamento"
-  stat2_icon="/assets/icons/clock.svg"
-  stat2_value="Mausoléu: 08h–18h"
-  stat2_note="Fim de semana: 08h15–17h45; confirmar."
-  detail1_title="O que observar"
-  detail1_content=hassan_observation
-  detail2_title="Percurso e experiência"
-  detail2_content=hassan_route
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=hassan_access
-  detail4_title="Conforto e cuidados"
-  detail4_content=hassan_care
-  detail5_title="Como encaixar no roteiro"
-  detail5_content=hassan_fit
+  observation_content=hassan_observation
+  experience_content=hassan_route
+  access_cost_content=hassan_access
+  comfort_safety_content=hassan_care
+  itinerary_fit_content=hassan_fit
+  indicators=experience_morocco_indicators_13
 %}
 
 ##### Chellah — Rabat
@@ -1565,6 +1478,13 @@ O site oficial publica ingresso padrão de 70 MAD para adulto acima de 25 anos e
 {% capture chellah_fit %}
 Dedicar um dia próprio durante as três noites em Rabat. Combinar com outros monumentos apenas se houver tempo suficiente e transporte porta a porta.
 {% endcapture %}
+{% capture experience_morocco_indicators_14 %}
+id=duration|value=2–3 h|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=09h–18h / 20h|note=Inverno / verão; Ramadã com divergência na página oficial (09h–15h ou 09h–16h), confirmar.|icon=/assets/icons/clock.svg
+||
+id=admission|value=70 MAD|note=Adulto acima de 25 anos; audioguia 120 MAD.|icon=/assets/icons/ticket.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
   title="Chellah — sítio arqueológico de Rabat"
@@ -1573,29 +1493,14 @@ Dedicar um dia próprio durante as três noites em Rabat. Combinar com outros mo
   image_alt="Minarete e ruínas arqueológicas de Chellah em Rabat"
   image_caption=chellah_caption
   intro="Sítio arqueológico com ruínas antigas, necrópole merínida, muralhas e jardins."
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="2–3 h"
-  stat2_label="Ingresso"
-  stat2_icon="/assets/icons/ticket.svg"
-  stat2_value="70 MAD"
-  stat2_note="Adulto acima de 25 anos; audioguia 120 MAD."
-  stat3_label="Funcionamento"
-  stat3_icon="/assets/icons/clock.svg"
-  stat3_value="09h–18h / 20h"
-  stat3_note="Inverno / verão; Ramadã com divergência na página oficial (09h–15h ou 09h–16h), confirmar."
   action_url="https://www.chellah.site/en/practical-information/"
   action_label="Informações oficiais"
-  detail1_title="O que observar"
-  detail1_content=chellah_observation
-  detail2_title="Percurso e experiências"
-  detail2_content=chellah_route
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=chellah_access
-  detail4_title="Conforto e cuidados"
-  detail4_content=chellah_care
-  detail5_title="Como encaixar no roteiro"
-  detail5_content=chellah_fit
+  observation_content=chellah_observation
+  experience_content=chellah_route
+  access_cost_content=chellah_access
+  comfort_safety_content=chellah_care
+  itinerary_fit_content=chellah_fit
+  indicators=experience_morocco_indicators_14
 %}
 
 ##### Kasbah dos Oudaias — Rabat
@@ -1627,6 +1532,11 @@ Durante as três noites de hospedagem em Rabat; agrupar com Torre Hassan e Mauso
 {% capture mar_exp_6_hours %}
 Funcionamento publicado: 09h–20h. Reconfirmar antes da visita.
 {% endcapture %}
+{% capture experience_morocco_indicators_15 %}
+id=duration|value=1–1h30|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=09h–20h|icon=/assets/icons/clock.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
   title="Kasbah dos Oudaias — Rabat"
@@ -1636,24 +1546,14 @@ Funcionamento publicado: 09h–20h. Reconfirmar antes da visita.
   image_caption=mar_exp_6_caption
   intro=mar_exp_6_intro
   essential=mar_exp_6_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="1–1h30"
-  stat3_label="Funcionamento"
-  stat3_icon="/assets/icons/clock.svg"
-  stat3_value="09h–20h"
-  detail1_title="O que observar"
-  detail1_content=mar_exp_6_observation
-  detail2_title="Percurso e experiências"
-  detail2_content=mar_exp_6_route
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=mar_exp_6_access
-  detail4_title="Horário de funcionamento"
-  detail4_content=mar_exp_6_hours
-  detail5_title="Conforto e cuidados"
-  detail5_content=mar_exp_6_comfort
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=mar_exp_6_fit%}
+  observation_content=mar_exp_6_observation
+  experience_content=mar_exp_6_route
+  access_cost_content=mar_exp_6_access
+  opening_hours_content=mar_exp_6_hours
+  comfort_safety_content=mar_exp_6_comfort
+  itinerary_fit_content=mar_exp_6_fit
+  indicators=experience_morocco_indicators_15
+%}
 
 #### Gastronomia local
 
@@ -1742,6 +1642,11 @@ Usar roupa que cubra ombros, peito e joelhos; seguir as instruções da equipe e
 {% capture mar_exp_7_fit %}
 Visita no Dia 17, durante a segunda noite em Casablanca, sem conflito com a transferência desde Rabat ou com o voo do dia seguinte.
 {% endcapture %}
+{% capture experience_morocco_indicators_16 %}
+id=duration|value=1–1h30|icon=/assets/icons/timer.svg
+||
+id=admission|value=140 MAD|note=Visita guiada para adulto estrangeiro; tarifa publicada, sujeita a alteração.|icon=/assets/icons/ticket.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
   title="Mesquita Hassan II — Casablanca"
@@ -1751,27 +1656,16 @@ Visita no Dia 17, durante a segunda noite em Casablanca, sem conflito com a tran
   image_caption=mar_exp_7_caption
   intro=mar_exp_7_intro
   essential=mar_exp_7_essential
-  stat1_label="Duração estimada"
-  stat1_icon="/assets/icons/timer.svg"
-  stat1_value="1–1h30"
-  stat2_label="Ingresso"
-  stat2_icon="/assets/icons/ticket.svg"
-  stat2_value="140 MAD"
-  stat2_note="Visita guiada para adulto estrangeiro; tarifa publicada, sujeita a alteração."
   action_url="https://www.fmh2.ma/en/mosque/visits/paid-guided-tour"
   action_label="Visitação oficial"
-  detail1_title="O que observar"
-  detail1_content=mar_exp_7_observation
-  detail2_title="Percurso e experiências"
-  detail2_content=mar_exp_7_route
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=mar_exp_7_access
-  detail4_title="Horário de funcionamento"
-  detail4_content=mar_exp_7_hours
-  detail5_title="Conforto e cuidados"
-  detail5_content=mar_exp_7_comfort
-  detail6_title="Como encaixar no roteiro"
-  detail6_content=mar_exp_7_fit%}
+  observation_content=mar_exp_7_observation
+  experience_content=mar_exp_7_route
+  access_cost_content=mar_exp_7_access
+  opening_hours_content=mar_exp_7_hours
+  comfort_safety_content=mar_exp_7_comfort
+  itinerary_fit_content=mar_exp_7_fit
+  indicators=experience_morocco_indicators_16
+%}
 
 ##### Passeio Art Déco e centro histórico — Casablanca
 
@@ -1793,6 +1687,11 @@ O percurso ocorre em ruas urbanas com tráfego e travessias. Evitar fotografar p
 {% capture artdeco_fit %}
 Usar como bloco urbano no Dia 16, após a chegada desde Rabat. O Dia 17 fica reservado à Mesquita Hassan II, com tempo próprio para a visita guiada.
 {% endcapture %}
+{% capture experience_morocco_indicators_17 %}
+id=duration|value=1h30–2h|note=Estimativa para percurso central curto, sem Corniche.|icon=/assets/icons/timer.svg
+||
+id=admission|value=Sem ingresso geral|note=Passeio exterior; interiores e tours podem ter custo.|icon=/assets/icons/ticket.svg
+{% endcapture %}
 {% include trip/experience-card.html
   heading_level="5"
   title="Arquitetura Art Déco e centro histórico — Casablanca"
@@ -1801,24 +1700,12 @@ Usar como bloco urbano no Dia 16, após a chegada desde Rabat. O Dia 17 fica res
   image_alt="Fachadas de arquitetura Art Déco no centro de Casablanca"
   image_caption=artdeco_caption
   intro="Caminhada urbana por edifícios Art Déco e espaços públicos do centro de Casablanca."
-  stat1_label="Ingresso"
-  stat1_icon="/assets/icons/ticket.svg"
-  stat1_value="Sem ingresso geral"
-  stat1_note="Passeio exterior; interiores e tours podem ter custo."
-  stat2_label="Duração estimada"
-  stat2_icon="/assets/icons/timer.svg"
-  stat2_value="1h30–2h"
-  stat2_note="Estimativa para percurso central curto, sem Corniche."
-  detail1_title="O que observar"
-  detail1_content=artdeco_observation
-  detail2_title="Percurso e experiências"
-  detail2_content=artdeco_route
-  detail3_title="Acesso, ingressos e custo"
-  detail3_content=artdeco_access
-  detail4_title="Conforto e cuidados"
-  detail4_content=artdeco_care
-  detail5_title="Como encaixar no roteiro"
-  detail5_content=artdeco_fit
+  observation_content=artdeco_observation
+  experience_content=artdeco_route
+  access_cost_content=artdeco_access
+  comfort_safety_content=artdeco_care
+  itinerary_fit_content=artdeco_fit
+  indicators=experience_morocco_indicators_17
 %}
 
 #### Gastronomia local
