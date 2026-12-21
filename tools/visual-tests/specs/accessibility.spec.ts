@@ -120,6 +120,7 @@ test('Egypt and Morocco: all six trip indicators and public budget summaries are
     {
       path: egyptPath,
       budget: 'R$ 37.200–54.000',
+      categories: 8,
       values: [
         '16 dias',
         '13 noites',
@@ -131,14 +132,15 @@ test('Egypt and Morocco: all six trip indicators and public budget summaries are
     },
     {
       path: moroccoPath,
-      budget: 'R$ 31.000–40.800',
+      budget: 'R$ 31.600–41.500',
+      categories: 9,
       values: [
         '18 dias-base · até 20 com margens',
         '16 noites',
         '4 bases',
         'Outono de 2027',
         'Recife (REC)',
-        'R$ 31.000–40.800',
+        'R$ 31.600–41.500',
       ],
     },
   ];
@@ -163,6 +165,6 @@ test('Egypt and Morocco: all six trip indicators and public budget summaries are
     const budget = page.locator('.trip-budget-panel');
     await expect(budget).toBeVisible();
     await expect(budget.locator('.trip-budget-total strong')).toHaveText(target.budget);
-    await expect(budget.locator('.trip-budget-grid article')).toHaveCount(8);
+    await expect(budget.locator('.trip-budget-grid article')).toHaveCount(target.categories);
   }
 });
