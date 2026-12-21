@@ -64,6 +64,17 @@ def test_food_card_renderer_uses_only_semantic_metadata_and_subsections():
     assert caution < disclosure, "alertas alimentares devem vir antes do disclosure"
 
 
+def test_food_card_renderer_restricts_heading_levels_and_omits_blank_optional_content():
+    renderer = (ROOT / "_includes" / "trip" / "food-card.html").read_text(encoding="utf-8")
+    assert '{%- assign heading_level = 5 -%}' in renderer
+    assert '{%- case include.heading_level -%}' in renderer
+    assert '{%- when 4 or "4" -%}{%- assign heading_level = 4 -%}{%- assign detail_title_tag = "h5" -%}' in renderer
+    assert '{%- when 5 or "5" -%}{%- assign heading_level = 5 -%}{%- assign detail_title_tag = "h6" -%}' in renderer
+    assert 'if include[food_content_key] != blank' in renderer
+    assert 'if food_detail_content != blank' in renderer
+    assert 'if include.caution != blank' in renderer
+
+
 def test_eight_food_cards_use_named_fields_without_positional_arguments():
     expected = {"egito.md": 6, "marrocos.md": 2}
     for filename, expected_count in expected.items():
