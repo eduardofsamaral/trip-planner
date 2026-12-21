@@ -40,7 +40,7 @@
     </div>
   </div>
   {% if include.image_caption_html %}<div class="restaurant-card__restaurant-credit">{{ include.image_caption_html }}</div>{% endif %}
-    {% if include.detail1_title or include.detail2_title or include.detail3_title or include.detail4_title or include.contact_title or include.contact_content or include.where_title or include.where_content or include.sources_content or include.links_html %}
+    {% if include.detail1_title or include.detail2_title or include.detail3_title or include.detail4_title or include.detail5_title or include.detail6_title or include.contact_title or include.contact_content or include.where_title or include.where_content or include.sources_content or include.links_html %}
       <details class="restaurant-card__more">
         <summary>Menu e informações práticas</summary>
         <div class="restaurant-card__more-content">
@@ -73,7 +73,16 @@
               {% capture restaurant_detail_icon %}{% include trip/section-icon.html domain="restaurant" title=include.detail4_title %}{% endcapture %}
               {% include trip/info-section.html modifier="restaurant-card__detail" title=include.detail4_title title_tag=detail_title_tag icon_src=restaurant_detail_icon content_html=restaurant_section_content %}
             {% endif %}
-          {% if include.sources_content %}
+          {% if include.detail5_title and include.detail5_content %}
+            {% capture restaurant_section_content %}{{ include.detail5_content | markdownify }}{% endcapture %}
+            {% capture restaurant_detail_icon %}{% include trip/section-icon.html domain="restaurant" title=include.detail5_title %}{% endcapture %}
+            {% include trip/info-section.html modifier="restaurant-card__detail" title=include.detail5_title title_tag=detail_title_tag icon_src=restaurant_detail_icon content_html=restaurant_section_content %}
+          {% endif %}
+          {% if include.detail6_title and include.detail6_content %}
+            {% capture restaurant_sources_html %}{{ include.detail6_content | markdownify }}{% endcapture %}
+            {% capture restaurant_sources_icon %}{% include trip/section-icon.html domain="restaurant" title=include.detail6_title %}{% endcapture %}
+            {% include trip/info-section.html modifier="restaurant-card__sources" title=include.detail6_title title_tag=detail_title_tag icon_src=restaurant_sources_icon content_html=restaurant_sources_html content_layout=include.sources_layout %}
+          {% elsif include.sources_content %}
             {% capture restaurant_sources_html %}{{ include.sources_content | markdownify }}{% endcapture %}
             {% capture restaurant_sources_icon %}{% include trip/section-icon.html domain="restaurant" title="Fontes e canais" %}{% endcapture %}
             {% include trip/info-section.html modifier="restaurant-card__sources" title="Fontes e canais" title_tag=detail_title_tag icon_src=restaurant_sources_icon content_html=restaurant_sources_html content_layout=include.sources_layout %}
