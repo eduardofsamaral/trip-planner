@@ -83,7 +83,7 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn("#### Transporte do circuito", circuit)
         self.assertIn('class="transport-card"', circuit)
         self.assertIn('id="meknes-volubilis-visit"', fes)
-        self.assertIn("transport_content=meknes_volubilis_transport", fes)
+        self.assertIn("transport_options=meknes_volubilis_transport", fes)
         self.assertIn("include trip/visit-card.html", fes)
         self.assertNotIn("##### 2. Marrakech — aeroporto, medina e deslocamentos locais", self.trip)
         self.assertNotIn("A medina de Fez el-Bali deve ser explorada a pé", self.trip)
