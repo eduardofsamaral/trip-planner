@@ -177,3 +177,32 @@ test('Egypt and Morocco: all six trip indicators and public budget summaries are
     await expect(budget.locator('.trip-budget-grid article')).toHaveCount(target.categories);
   }
 });
+
+
+test('Egypt and Morocco: travel planning uses the same visible heading hierarchy', async ({ page }) => {
+  const expected = [
+    ['H2', 'Planejamento da viagem'],
+    ['H3', 'Roteiro diário de referência'],
+    ['H4', 'Linha do tempo diária'],
+    ['H3', 'Mapas'],
+    ['H3', 'Transportes'],
+    ['H4', 'Voos internacionais'],
+    ['H4', 'Deslocamentos entre cidades-base'],
+    ['H4', 'Contratação e reconfirmação'],
+  ];
+
+  for (const path of [egyptPath, moroccoPath]) {
+    await page.goto(path, { waitUntil: 'networkidle' });
+    const headings = await page.locator('.trip-content').first().locator('h2, h3, h4').evaluateAll((nodes) =>
+      nodes.map((node) => [node.tagName, node.textContent?.trim() || ''])
+    );
+    const start = headings.findIndex(([tag, text]) => tag === 'H2' && text === 'Planejamento da viagem');
+    const end = headings.findIndex(([tag, text], index) => index > start && tag === 'H2' && text === 'Orçamento');
+    expect(start, path + ': seção de planejamento ausente').toBeGreaterThanOrEqual(0);
+    expect(end, path + ': seção de orçamento ausente').toBeGreaterThan(start);
+    expect(headings.slice(start, end), path + ': hierarquia de títulos divergente').toEqual(expected);
+    await expect(page.locator('.trip-content .trip-section-subtitle').filter({
+      hasText: 'Calendário, mapas e transportes',
+    })).toHaveCount(1);
+  }
+});
