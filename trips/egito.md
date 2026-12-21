@@ -2152,14 +2152,14 @@ Classificação aplicada apenas às atrações deste roteiro: **A** — transpor
 
 <p class="trip-section-subtitle">Calendário, mapas e transportes</p>
 
-### 12. Roteiro diário de referência
+### Roteiro diário de referência
 
 
-#### Linha do tempo diária — 16 dias
+#### Linha do tempo diária
 
 {% include trip/daily-timeline.html days=page.days %}
 
-### 13. Mapas
+### Mapas
 
 Os mapas representam os grupos efetivamente considerados. São referências visuais; tempos, condições rodoviárias, pontos de controle e acessos devem ser confirmados antes de contratar transporte.
 
@@ -2167,7 +2167,7 @@ Os mapas representam os grupos efetivamente considerados. São referências visu
 - [Luxor — Karnak, Templo de Luxor e Vale dos Reis](https://www.google.com/maps/dir/?api=1&origin=Karnak%20Temple&destination=Valley%20of%20the%20Kings&waypoints=Luxor%20Temple&travelmode=driving)
 - [Aswan e Abu Simbel](https://www.google.com/maps/dir/?api=1&origin=Aswan%2C%20Egypt&destination=Abu%20Simbel%2C%20Egypt&travelmode=driving)
 
-### 14. Transportes
+### Transportes
 
 Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conexões e excursões especiais. A mobilidade urbana de Cairo/Gizé, Aswan e Luxor está detalhada nas respectivas cidades-base. Os tempos e as modalidades abaixo são referências de planejamento, não horários ou serviços confirmados; os custos por trecho ainda precisam ser cotados para as datas escolhidas.
 
@@ -2180,7 +2180,7 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 **Pesquisa de malha consultada em 19/12/2026 — referências, não cotação:** a momondo exibiu a opção Iberia REC–MAD–CAI com uma escala e cerca de 18h20 em amostra de fevereiro; para o retorno via MAD, cerca de 22h30 em amostra próxima. A alternativa TAP com LIS–BCN na ida apareceu com cerca de 40h10 e duas escalas; a alternativa de volta via BCN–LIS apareceu com cerca de 22h30 e duas escalas. As datas exibidas pelo agregador não coincidem integralmente com 23/02–09/03/2027. Reconsultar a combinação exata para dois passageiros, bagagem despachada e bilhete único antes de decidir. Fontes: [momondo — REC–CAI](https://www.momondo.com.br/passagem/recife/cairo), [FlightRoutes — REC–CAI via Madri](https://www.flightroutes.com/REC-CAI), [Trip.com — CAI–REC](https://br.trip.com/flights/cairo-to-recife/airfares-cai-rec/).
 
 
-#### 2. Deslocamentos entre cidades-base
+#### Deslocamentos entre cidades-base
 
 <div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h5>Cairo → Aswan</h5><span class="transport-card__subtitle">Deslocamento para o Alto Egito</span></div></div>
