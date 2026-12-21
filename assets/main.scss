@@ -2555,3 +2555,23 @@ blockquote, .site-footer, .site-footer p, .site-footer li, .site-footer .p-name 
 .seasonal-comparison__decision p { margin: 0; }
 .seasonal-comparison__sources { margin: var(--ds-semantic-space-xs) 0 0; color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); }
 @media (max-width: 680px) { .seasonal-comparison__grid { grid-template-columns: 1fr; } }
+
+
+/* StayCard — apresentação textual dos estados de pesquisa, sem confundir prioridade e elegibilidade. */
+.stay-card__research {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ds-semantic-space-xs) var(--ds-semantic-space-md);
+  margin: var(--ds-semantic-space-sm) 0;
+  padding: 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+}
+.stay-card__research-item { display: flex; flex-wrap: wrap; gap: var(--ds-semantic-space-2xs); }
+.stay-card__research dt { font-weight: var(--ds-semantic-font-weight-bold); }
+.stay-card__research dd { margin: 0; color: var(--ds-semantic-color-text-primary); }
+.stay-card__research-note { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: var(--ds-semantic-space-2xs); }
+.stay-card__research-note dd { margin: 0; color: var(--ds-semantic-color-text-primary); }
+.stay-card__research-notes { display: grid; gap: var(--ds-semantic-space-2xs); margin: var(--ds-semantic-space-sm) 0; color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); }
+.stay-card__research-notes p { margin: 0; }
+.stay-card__research-notes strong { color: var(--ds-semantic-color-text-primary); }
