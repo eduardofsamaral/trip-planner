@@ -1,8 +1,8 @@
-{%- assign heading_level = include.heading_level | default: 5 -%}
-{%- assign detail_title_tag = "p" -%}
-{%- case heading_level -%}
-  {%- when 4 or "4" -%}{%- assign detail_title_tag = "h5" -%}
-  {%- when 5 or "5" -%}{%- assign detail_title_tag = "h6" -%}
+{%- assign heading_level = 5 -%}
+{%- assign detail_title_tag = "h6" -%}
+{%- case include.heading_level -%}
+  {%- when 4 or "4" -%}{%- assign heading_level = 4 -%}{%- assign detail_title_tag = "h5" -%}
+  {%- when 5 or "5" -%}{%- assign heading_level = 5 -%}{%- assign detail_title_tag = "h6" -%}
 {%- endcase -%}
 {%- assign food_metadata_order = "profile|consumption_moment|experience_context|destination_context" | split: "|" -%}
 {%- assign food_metadata_records = include.metadata | default: "" | split: "||" -%}
@@ -14,7 +14,7 @@
 {%- endfor -%}
 <article class="food-card food-card--dish" aria-label="{{ include.title | escape }}">
   <div class="food-card__dish-row">
-    {% if include.image %}
+    {% if include.image != blank %}
       <figure class="food-card__photo">
         <img src="{{ include.image | escape }}" alt="{{ include.image_alt | default: include.title | escape }}" loading="lazy">
       </figure>
@@ -29,9 +29,9 @@
           <h{{ heading_level }} class="food-card__title">{{ include.title | escape }}</h{{ heading_level }}>
           {% if include.eyebrow %}<p class="food-card__eyebrow">{{ include.eyebrow | escape }}</p>{% endif %}
         </div>
-        {% if include.tag %}<span class="food-card__tag{% if include.tag_style == 'status' %} food-card__tag--status{% elsif include.tag_style == 'evidence' %} food-card__tag--evidence{% elsif include.tag_style == 'priority' %} food-card__tag--{{ include.priority | default: 'must-see' }}{% endif %}">{{ include.tag | escape }}</span>{% endif %}
+        {% if include.tag != blank %}<span class="food-card__tag{% if include.tag_style == 'status' %} food-card__tag--status{% elsif include.tag_style == 'evidence' %} food-card__tag--evidence{% elsif include.tag_style == 'priority' %} food-card__tag--{{ include.priority | default: 'must-see' }}{% endif %}">{{ include.tag | escape }}</span>{% endif %}
       </header>
-      {% if include.lead %}<p class="food-card__lead">{{ include.lead | escape }}</p>{% endif %}
+      {% if include.lead != blank %}<p class="food-card__lead">{{ include.lead | escape }}</p>{% endif %}
       {% if include.metadata != blank %}
         <div class="food-card__facts" aria-label="Metadados do prato ou bebida">
           {% for wanted_food_metadata_id in food_metadata_order %}
@@ -65,8 +65,8 @@
       {% endif %}
     </div>
   </div>
-  {% if include.image_caption_html %}<div class="food-card__dish-credit">{{ include.image_caption_html }}</div>{% endif %}
-  {% if include.caution %}
+  {% if include.image_caption_html != blank %}<div class="food-card__dish-credit">{{ include.image_caption_html }}</div>{% endif %}
+  {% if include.caution != blank %}
     {% assign caution_content = include.caution | escape %}
     {% include components/alert.html class="food-card__caution" severity="warning" title=include.caution_label content=caution_content %}
   {% endif %}
@@ -78,7 +78,7 @@
           {% for food_detail_id in food_detail_order %}
             {% assign food_content_key = food_detail_id | append: "_content" %}
             {% assign food_detail_content = include[food_content_key] %}
-            {% if food_detail_content %}
+            {% if food_detail_content != blank %}
               {% assign food_detail_title = "" %}
               {% case food_detail_id %}
                 {% when "composition" %}{% assign food_detail_title = "Composição" %}
