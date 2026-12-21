@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 3.2  
+**Versão:** 3.3  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -57,7 +57,7 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Estado e referência:** contrato de componente documentado; sua implementação atual está em `_includes/trip/food-card.html`. `CardListItem` é o nome conceitual do item na taxonomia, não o nome do arquivo Liquid nem uma afirmação de que exista um include genérico `card-list-item`.
 - **Finalidade/contexto:** apresentar um prato ou bebida, sua identidade, características e contexto gastronômico.
 - **Estrutura e hierarquia:** imagem ou fallback; nome e identificação; descrição curta; metadados compactos; conteúdo complementar sobre ingredientes, experiência, onde encontrar e fontes.
-- **Dados e variações:** título, imagem/alt, contexto, descrição, até os metadados relevantes, detalhes, localização, fontes e cautelas.
+- **API semântica:** `composition_content`, `experience_content`, `consumption_content`, `where_to_find_content` e `sources_content`; o renderer controla títulos, ordem e omissão de blocos vazios. Metadados compactos usam a coleção nomeada `metadata`, com IDs `profile`, um entre `consumption_moment` e `experience_context`, e `destination_context`, nessa ordem. A coleção é serializada em captura Liquid no corpo do roteiro; não usar slots posicionais nem mover conteúdo editorial para front matter ou `_data`.
 - **Tokens:** tipografia de conteúdo, superfície, borda, raio, espaçamento, `Chip`, alerta, mídia e foco.
 - **Estados/interação:** conteúdo complementar pode usar disclosure; alergênicos, restrições e riscos alimentares devem ficar diretamente visíveis no fluxo principal.
 - **Responsividade/acessibilidade:** imagem e texto devem reorganizar-se sem perda de conteúdo; fallback deve preservar proporção; chips precisam de nome compreensível e quebra de linha.
@@ -148,12 +148,12 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Natureza:** componente visual.
 - **Estado e referência:** implementado em `_includes/components/chip.html`; consumido por `FoodCard`, `RestaurantCard` e `StayCard`.
 - **Finalidade/contexto:** exibir metadado curto e escaneável em comida/bebida, restaurante e hospedagem.
-- **Estrutura e hierarquia:** cápsula compacta em linha; ícone à esquerda quando aplicável; valor textual e nota opcional com quebra legível. Rótulo pode ser visível em chips textuais ou permanecer no nome acessível quando o ícone identifica a categoria.
-- **Dados e variações:** texto curto e ícone opcional; variações semânticas só quando justificadas pelo tipo de informação, não por domínio.
+- **Estrutura e hierarquia:** cápsula compacta em linha; ícone decorativo opcional à esquerda e texto principal obrigatório.
+- **Dados e variações:** apenas texto principal e ícone; não aceita nota, descrição, legenda auxiliar, segundo valor ou segunda linha.
 - **Tokens:** texto, superfície suave, borda, raio pill, espaçamento, ícone e foco quando interativo.
 - **Estados/interação:** não interativo por padrão; se houver ação, deve usar semântica e foco de controle apropriados.
-- **Responsividade/acessibilidade:** quebrar em múltiplas linhas sem truncar informação; rótulos acessíveis não podem depender apenas de tooltip ou ícone.
-- **Relações:** usado por `CardListItem`, `RestaurantCard` e `StayCard`; nunca substituir `Indicator`. Os domínios fornecem rótulo, valor, ícone e eventual nota; o componente visual não interpreta os dados.
+- **Responsividade/acessibilidade:** quebrar o texto principal em múltiplas linhas sem truncar informação; o ícone é decorativo e não substitui o texto acessível.
+- **Relações:** usado por `CardListItem`, `RestaurantCard` e `StayCard`; nunca substituir `Indicator`. Explicações, ressalvas e dados complementares permanecem nos campos próprios dos componentes de domínio.
 
 #### RegionCard — comparação de regiões
 - **Estado e referência:** implementado em `_includes/trip/region-card.html`.
@@ -399,6 +399,8 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 **Regra de manutenção do catálogo:** mudanças em estrutura, hierarquia, tokens, estados ou responsividade de um componente devem atualizar esta ficha e a implementação correspondente na mesma alteração. As Skills de domínio podem detalhar campos e regras de conteúdo, mas não redefinir contratos visuais aqui estabelecidos. A Skill Editorial pode explicar composição e uso em páginas, mas não criar uma segunda versão desses contratos.
 
 ## Histórico
+
+- **3.3 — 21/12/2026:** documenta a API semântica do FoodCard, sua coleção de metadados e alinha a ficha do Chip ao contrato definitivo de ícone e texto principal.
 
 - **3.2 — 21/12/2026:** documenta a API semântica de VisitCard e sua coleção estruturada de alternativas de transporte.
 
