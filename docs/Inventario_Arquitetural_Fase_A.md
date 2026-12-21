@@ -434,3 +434,137 @@ Antes de avançar para uma proposta de schema:
 - Cruzar cada achado com o Contrato Editorial e as Skills vigentes, marcando explicitamente “regra já aprovada”, “implementação divergente”, “lacuna de contrato” ou “decisão ainda aberta”.
 - Não alterar a estrutura, redação, dados, custos, datas, rotas, status ou decisões dos roteiros durante o inventário.
 - Não simplificar, apagar ou substituir regras normativas. Se for encontrada contradição, documentar os dois pontos de autoridade e propor resolução separada para aprovação.
+
+## 16. Publicação: fonte Markdown, filtragem, Jekyll e DOM
+
+### 16.1 Pipeline efetivamente executado
+
+O workflow .github/workflows/publicar-pages.yml executa, nesta ordem:
+
+1. checkout da branch/commit;
+2. criação de _data/build.json com versão, SHA e metadados de build;
+3. execução de scripts/prepare_public_content.py;
+4. build do site por actions/jekyll-build-pages@v1;
+5. execução de scripts/validate_trip_dom.py;
+6. upload do artefato do GitHub Pages;
+7. deploy somente na branch main, fora de pull_request, e quando o repositório é público.
+
+O workflow .github/workflows/validar-visual-playwright.yml também executa a preparação seletiva e o build Jekyll antes dos testes responsivos. Portanto, o filtro de publicação é uma etapa real e compartilhada pelos fluxos de publicação e validação visual, não apenas uma ferramenta editorial manual.
+
+O script altera os arquivos trips/*.md no checkout efêmero do runner, antes do build. Não há commit dessas transformações: a fonte do repositório permanece inalterada. O HTML do site é construído a partir da versão filtrada naquele ambiente.
+
+### 16.2 Regra de filtragem e cobertura encontrada nos 16 roteiros
+
+O script:
+- percorre todos os arquivos .md em trips/;
+- identifica apenas os que têm publication: "marked" no front matter;
+- preserva integralmente o front matter;
+- mantém somente o conteúdo entre pares PUBLIC:START e PUBLIC:END;
+- remove os delimitadores;
+- exige ao menos um bloco completo para qualquer roteiro marcado;
+- rejeita blocos aninhados, fechamento sem abertura, abertura sem fechamento e delimitadores embutidos em linhas;
+- aplica transformações editoriais de headings somente ao artefato filtrado.
+
+Na branch analisada, a cobertura encontrada é:
+
+| Roteiro | publication | Blocos públicos | Caracteres na fonte | Caracteres retidos nos blocos (aprox.) |
+|---|---|---:|---:|---:|
+| Egito | marked | 6 | 238.452 | 176.160 |
+| Marrocos | marked | 3 | 179.724 | 134.159 |
+| Adriático | ausente | 0 | 83.974 | não filtrado |
+| Aurora boreal | ausente | 0 | 30.966 | não filtrado |
+| Canadá | ausente | 0 | 74.128 | não filtrado |
+| Chile | ausente | 0 | 2.918 | não filtrado |
+| China | ausente | 0 | 116.077 | não filtrado |
+| Coreia do Sul | ausente | 0 | 61.437 | não filtrado |
+| Dolomitas e regiões associadas | ausente | 0 | 98.988 | não filtrado |
+| França e Normandia | ausente | 0 | 8.246 | não filtrado |
+| Japão | ausente | 0 | 107.659 | não filtrado |
+| México e Yucatán | ausente | 0 | 3.176 | não filtrado |
+| Patagônia | ausente | 0 | 2.603 | não filtrado |
+| Peru | ausente | 0 | 2.531 | não filtrado |
+| São Petersburgo e Moscou | ausente | 0 | 3.339 | não filtrado |
+| Turquia | ausente | 0 | 20.304 | não filtrado |
+
+Os 14 roteiros sem publication: "marked" também não têm layout: trip no front matter observado. Por isso, não se deve concluir apenas com este levantamento que seus corpos são publicados como páginas completas: o script os deixa intactos, mas a inclusão efetiva no site depende das regras de descoberta, dos layouts/defaults e dos links/canais de navegação. Esse ponto permanece como verificação específica do build e do DOM. O inventário não recomenda marcar ou filtrar esses documentos automaticamente: seus estados incluem ideias, avaliações e roteiros em planejamento, e publicação não pode ser inferida do fato de o arquivo existir.
+
+### 16.3 Transformações editoriais no artefato publicado
+
+Depois da seleção dos blocos, prepare_editorial_headings aplica três transformações:
+- remove numeração inicial de headings (por exemplo, "### 9. Atrações" torna-se "### Atrações");
+- substitui o heading "Bloco C — Transformar em roteiro executável" por "Roteiro e logística";
+- substitui "Bloco D — Preparar e controlar" por "Preparação e informações práticas".
+
+As transformações não alteram o Markdown versionado. Ainda assim, criam duas representações da mesma fonte (original e artefato preparado), que precisam ser comparadas por conteúdo e semântica. A remoção de numeração pode produzir títulos repetidos ou âncoras diferentes; qualquer normalização de headings deve ser validada também contra links internos, navegação, sumário e referências cruzadas.
+
+### 16.4 Diferença entre conteúdo-fonte, conteúdo selecionado e conteúdo renderizado
+
+Há três camadas que não podem ser confundidas:
+
+1. **Fonte integral:** front matter e corpo Markdown completo, incluindo pesquisa, memória de decisões, fontes e conteúdo interno.
+2. **Artefato pré-Jekyll:** front matter mais blocos públicos selecionados e headings transformados; os blocos não públicos deixam de existir nesse artefato.
+3. **DOM final:** HTML produzido pelo Jekyll a partir do artefato, do layout trip, dos includes, dos componentes Liquid, CSS e JavaScript. Pode apresentar conteúdo do front matter fora do corpo, transformar Markdown em elementos HTML, omitir campos não consumidos, acrescentar textos fixos, gerar links/IDs e controlar conteúdo por tabs/disclosures.
+
+A preservação de texto na primeira camada não garante sua presença na terceira. Da mesma forma, um campo do front matter pode aparecer em um componente e não no corpo Markdown. A auditoria de paridade deve rastrear unidades semânticas, não comparar apenas contagens de caracteres.
+
+### 16.5 Consumidores e limites do DOM atual
+
+O layout _layouts/trip.html consome diretamente:
+- hero: região, países, título, subtítulo, resumo e status;
+- galeria: imagens, alt, legendas, créditos, fontes e licenças;
+- facts e budget_note;
+- visa_status;
+- map, route_stages, bases, transfers e day_trip_summaries;
+- content, produzido pelo Markdown filtrado;
+- tabs.js, quando existem bases.
+
+Os includes observados têm contratos distintos:
+- trip-facts.html percorre uma ordem fixa de seis chaves e encaminha o item budget a financial-indicator.html; os demais vão a trip-fact.html. Fatos com outras chaves ou sem label/value não aparecem nesse componente.
+- visa-card.html apresenta modalidade, custo, validade, documentos, estado, fonte, data de consulta e reconfirmação.
+- map.html serializa page.map em data-map, oferece uma sequência textual de fallback e carrega Leaflet, OpenStreetMap e trip-map.js.
+- day-trip-overview.html apresenta resumos e usa detail_url como link para a ficha completa.
+- daily-timeline.html apresenta campos selecionados de days; campos não referenciados pelo include não aparecem nesse componente.
+- circuit-timeline.html apresenta day, title, metric, metric_note, description e overnight.
+- city-chapter.html resolve uma cidade por igualdade textual de name e deriva a numeração da posição de bases.
+- visit-group-chapter.html encaminha circuito e cidade para o cabeçalho de capítulo, preservando apresentações distintas.
+- international-flights.html percorre legs/options e apresenta rotas, duração, descrição, tag, detalhes e callout.
+
+A presença de um campo em front matter não garante que ele seja renderizado. Cada propriedade precisa de um consumidor identificado ou de uma decisão editorial explícita para permanecer apenas como dado de fonte.
+
+### 16.6 Achados de paridade e riscos concretos
+
+1. **Condicionamento do mapa:** no layout atual, mapa, sequência de agrupamentos, conectores e resumo de bate-voltas estão dentro de if page.map. Se map estiver ausente, esses blocos também deixam de ser renderizados, mesmo que seus dados existam. É divergência da independência funcional exigida pelo Contrato Editorial.
+2. **Indicadores:** trip-facts.html só reconhece seis chaves fixas e usa a ordem definida no include. Uma nova chave pode existir na fonte e não ser exibida; ausência de label/value também resulta em omissão silenciosa.
+3. **Dados de transferência:** no caminho legado, o campo detail de transfers do Egito não é apresentado pelo layout; somente ícone, label e status são consumidos. A descrição operacional pode, portanto, precisar de outra unidade de conteúdo para chegar ao viajante.
+4. **Âncoras:** day_trip_summaries.detail_url depende de ID HTML escrito em outra parte do Markdown. A integridade do vínculo só é garantida se o DOM final contiver o destino.
+5. **Tabs e conteúdo oculto:** tabs.js oculta painéis não selecionados com hidden, mas permite ativação por hash e navegação por teclado. O teste precisa verificar que o conteúdo continua presente no DOM, acessível após ativação e com relações aria válidas; captura visual apenas do painel inicial não basta.
+6. **Mapa interativo:** o fallback textual é removido apenas quando Leaflet inicializa e pontos válidos existem. Falha de rede, biblioteca ausente ou dados inválidos mantém o fallback. A sequência textual precisa continuar suficiente para compreensão básica.
+7. **IDs globais:** componentes que geram IDs fixos (por exemplo, título do mapa, título do resumo de bate-voltas ou trip-map) podem colidir se houver mais de uma instância ou composição futura. IDs devem ser únicos por página e por instância.
+8. **Validação de DOM:** validate_trip_dom.py declara explicitamente validar o roteiro-piloto do Egito. Há expectativas fixas para IDs de Cairo/Gizé, Aswan, Luxor e Cairo-conexão, quatro seções de cidade e títulos específicos de seções práticas. É uma validação de regressão do piloto, não uma validação universal dos 16 roteiros nem do contrato de dados.
+9. **Cobertura dos workflows:** o workflow de publicação executa validate_trip_dom.py após o build; o workflow de validação documental executa testes Python e generate_dashboard.py --check, mas não executa o mesmo build/DOM. A suíte visual constrói o site e executa Playwright, porém seus cenários devem ser examinados separadamente para saber quais roteiros e estados cobrem.
+10. **Seleção editorial:** apenas Egito e Marrocos usam atualmente a publicação seletiva por blocos. A razão editorial e o estado de publicação dos outros 14 arquivos precisam ser inventariados antes de qualquer mudança; não aplicar marcadores em massa nem inferir autorização de publicação.
+
+### 16.7 Matriz obrigatória para auditoria de paridade
+
+Para cada unidade semântica, registrar uma linha com:
+- ID temporário do inventário e referência exata na fonte (arquivo, heading, âncora ou campo);
+- texto/dado original e estado da informação;
+- marcador PUBLIC que a contém, ou indicação de que está fora dos blocos públicos;
+- transformação aplicada antes do Jekyll;
+- campo/variável Liquid e include/componente consumidor;
+- destino no DOM (seletor, heading, ID, atributo ou texto);
+- estado final: renderizado, transformado, oculto em tab/disclosure, omitido por condição, sem consumidor ou ainda não verificado;
+- justificativa normativa para qualquer omissão;
+- teste automatizado que demonstra a preservação.
+
+Não usar igualdade literal de texto como única prova: componentes podem condensar, rotular ou organizar o conteúdo. A prova deve demonstrar que a função, a informação necessária, a precisão, a fonte e o estado decisório foram preservados.
+
+### 16.8 Próximas verificações antes de propor migração
+
+- Executar o pipeline real em ambiente controlado e capturar os artefatos intermediários e o DOM dos dois pilotos.
+- Construir a matriz de paridade de Egito e Marrocos, incluindo front matter, blocos públicos, headings, links, tabs, disclosures, indicadores, imagens, mapas e conteúdo de cartões.
+- Verificar a descoberta/publicação efetiva dos 14 documentos sem layout: trip e sem publication: marked, sem alterar seus status ou presumir que devam ser publicados.
+- Expandir a validação DOM por contratos e fixtures sintéticas independentes dos nomes e headings dos pilotos.
+- Identificar IDs fixos, âncoras, condições de renderização e dependências externas.
+- Mapear o conteúdo de cada componente até os tokens e variantes do Design System; não tratar classes CSS ou snapshots como prova suficiente do contrato visual.
+- Manter Jekyll/Liquid e os scripts atuais durante o inventário. Nenhum script, filtro, componente ou conteúdo deve ser removido nesta fase.
