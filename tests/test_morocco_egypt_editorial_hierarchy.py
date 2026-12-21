@@ -250,11 +250,15 @@ def test_morocco_budget_is_a_concise_public_section_with_visual_summary_first():
     assert "### Memória de cálculo do orçamento" in internal_budget
     assert "Referência publicada consultada anteriormente" in internal_budget
     assert "R$ 13.000–17.000" in public_budget
-    assert "A cotar · pacote 5 dias/4 noites" in public_budget
-    assert "total do casal ainda não consolidado" in public_budget
+    assert "R$ 2.900–3.500" in public_budget
+    assert "R$ 3.600–4.000" in public_budget
+    assert "R$ 31.300–40.900" in public_budget
+    assert "contingência de 10%" in public_budget
+    assert "padrão superior e banheiro privativo a confirmar" in public_budget
+    assert "total do casal ainda não consolidado" not in public_budget
     assert "R$ 28.700–38.300" not in public_budget
     assert "R$ 28.700–38.300" in internal_budget
-    assert "Total pendente de cotação do circuito de 5 dias/4 noites." in content
+    assert "Estimativa preliminar de R$ 31.300–40.900 para duas pessoas" in content
     assert "{% include trip/seasonal-comparison.html" in public_budget
 
 
@@ -304,3 +308,16 @@ def test_editorial_skill_allows_defensible_budget_estimates_without_quotes():
     assert "estimativas modeladas por categoria" in content
     assert "não bloquear as demais estimativas" in content
     assert "não apresentar estimativas como tarifas disponíveis" in content
+
+
+def test_morocco_budget_uses_planning_estimates_for_food_and_shared_circuit():
+    content = Path("trips/marrocos.md").read_text(encoding="utf-8")
+    public_start = content.rindex("<!-- PUBLIC:START -->", 0, content.index("### Orçamento"))
+    public_end = content.index("<!-- PUBLIC:END -->", content.index("### Orçamento"))
+    public_budget = content[content.index("### Orçamento", public_start):public_end]
+    assert "R$ 2.900–3.500" in public_budget
+    assert "R$ 3.600–4.000" in public_budget
+    assert "R$ 31.300–40.900" in public_budget
+    assert "padrão superior e banheiro privativo a confirmar" in public_budget
+    assert "Do It in Morocco" in public_budget
+    assert "A recalcular" not in public_budget
