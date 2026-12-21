@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 3.0  
+**Versão:** 3.1  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -46,12 +46,12 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Estado e referência:** implementado em `_includes/trip/experience-card.html`.
 - **Finalidade/contexto:** ficha editorial de monumentos, museus, parques, sítios históricos e experiências.
 - **Estrutura e hierarquia:** título e prioridade editorial; imagem ou galeria; introdução e essencial; indicadores; detalhes complementares expansíveis. A atração mantém maior destaque editorial que gastronomia, hospedagem e restaurantes.
-- **Dados e variações:** título, prioridade (imperdível, recomendada ou complementar), mídia, descrição, informação essencial, indicadores e detalhes opcionais. A quantidade de indicadores varia conforme o conteúdo; não criar slots sem valor.
+- **API semântica:** subseções nomeadas `observation_content`, `experience_content`, `access_cost_content`, `opening_hours_content`, `comfort_safety_content` e `itinerary_fit_content`; coleção `indicators` identificada por `duration`, `opening_hours`, `best_time`, `admission`, `access` e `physical_effort`. Não usar slots posicionais `detailN` ou `statN`.
 - **Tokens:** tipografia de destaque, superfície de card, texto, borda, raio, espaçamento, prioridade, foco e mídia.
 - **Estados/interação:** prioridade editorial não representa confirmação, disponibilidade ou evidência. Disclosure apenas para conteúdo complementar.
 - **Responsividade/acessibilidade:** preservar ordem de leitura, proporção/legibilidade da mídia, heading hierárquico e controles expansíveis acessíveis por teclado.
 - **Relações:** usa `Indicator`; pode conter `Disclosure`; pode compor `InfoSection` quando houver blocos informativos com cabeçalho, ícone contextual e conteúdo próprio. `InfoSection` não substitui os indicadores estruturados nem deve fragmentar a descrição principal; não deve usar `Chip` para substituir informação estruturada.
-- **Observação de migração:** manter a ordem editorial e a distinção entre prioridade, estado operacional e alerta.
+- **Observação de migração:** API semântica implementada nos pilotos Egito e Marrocos; manter a ordem editorial e a distinção entre prioridade, estado operacional, evidência e alerta.
 
 #### CardListItem — item editorial de comida ou bebida
 - **Estado e referência:** contrato de componente documentado; sua implementação atual está em `_includes/trip/food-card.html`. `CardListItem` é o nome conceitual do item na taxonomia, não o nome do arquivo Liquid nem uma afirmação de que exista um include genérico `card-list-item`.
@@ -391,6 +391,8 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 **Regra de manutenção do catálogo:** mudanças em estrutura, hierarquia, tokens, estados ou responsividade de um componente devem atualizar esta ficha e a implementação correspondente na mesma alteração. As Skills de domínio podem detalhar campos e regras de conteúdo, mas não redefinir contratos visuais aqui estabelecidos. A Skill Editorial pode explicar composição e uso em páginas, mas não criar uma segunda versão desses contratos.
 
 ## Histórico
+
+- **3.1 — 21/12/2026:** documenta a API semântica de ExperienceCard, os identificadores da coleção de indicadores e os campos nomeados de subseções.
 
 - **2.8 — 18/12/2026:** registra VisitGroupChapter como padrão de cabeçalho para painéis de cidade-base e circuito itinerante, com hierarquia H3 e metadados contextuais.
 - **2.5 — 18/12/2026:** restringe API de InfoSection a modifier único, slot HTML explícito e classes internas para título/conteúdo.
