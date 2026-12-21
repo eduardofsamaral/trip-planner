@@ -2058,6 +2058,8 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
 
 **Fontes para conferir antes de emitir:** [ONCF — horários e bilhetes](https://www.oncf-voyages.ma/), [ONCF — grade Marrakech–Fez vigente desde setembro de 2026](https://www.oncf-voyages.ma/media/static/fr/images/Marrakech-Fes.pdf), [Visit Morocco — informações oficiais](https://www.visitmorocco.com/en), [Best Sahara Tours — circuito de 5 dias Marrakech–Fez, opção privada ou compartilhada, rota via Midelt e preço anunciado desde €235/pessoa](https://www.bestsaharatours.com/en/5-days-marrakech-to-fes-desert-tour/), [Hallo Marokko — alternativa privada de 5 dias/4 noites, duas noites em Merzouga e pernoite em Midelt, desde €740/pessoa para duas pessoas](https://www.hallomarokko.com/en/tours/morocco-desert-tour-5-days/), [referência de rota e etapas pelo deserto](https://www.moroccotravel101.com/tours/5-day-desert-tour-from-marrakech/).
 
+### Orçamento detalhado e premissas
+
 #### Comparativo sazonal — período principal x alternativo
 
 **Comparação qualitativa de 11/12/2026:** duas pessoas, hospedagem confortável e circuito de 5 dias/4 noites. Custos e disponibilidade ainda dependem de cotação.
@@ -2131,7 +2133,6 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
   sources_note="Fontes, data de consulta e ressalvas permanecem registradas na seção de referências."
 %}
 
-### Orçamento detalhado e premissas
 
 #### Orçamento preliminar — duas pessoas, outono de 2027
 
