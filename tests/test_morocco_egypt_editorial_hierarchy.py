@@ -228,20 +228,36 @@ def test_egypt_seasonal_comparison_uses_shared_visual_component_and_preserves_fi
     assert content.index("#### Comparativo sazonal", budget_heading) < public_end
 
 
-def test_morocco_seasonal_comparison_is_inside_budget_section_and_public_block():
+def test_morocco_budget_is_a_concise_public_section_with_visual_summary_first():
     content = Path("trips/marrocos.md").read_text(encoding="utf-8")
-    budget_heading = content.index("### Orçamento detalhado e premissas")
-    seasonal_heading = content.index("#### Comparativo sazonal — período principal x alternativo")
+    budget_heading = content.index("### Orçamento")
+    panel = content.index('<div class="trip-budget-panel">', budget_heading)
+    seasonal_heading = content.index("#### Comparativo sazonal", budget_heading)
     public_start = content.rindex("<!-- PUBLIC:START -->", 0, budget_heading)
     public_end = content.index("<!-- PUBLIC:END -->", budget_heading)
-    assert budget_heading < seasonal_heading < public_end
+    public_budget = content[budget_heading:public_end]
+    internal_start = content.index("<!-- INTERNAL:START -->", public_end)
+    internal_end = content.index("<!-- INTERNAL:END -->", internal_start)
+    internal_budget = content[internal_start:internal_end]
+
+    assert budget_heading < panel < seasonal_heading < public_end
     assert public_start < budget_heading
-    assert "## Comparativo sazonal — período principal x alternativo" not in content
-    assert "{% include trip/seasonal-comparison.html" in content[seasonal_heading:public_end]
+    assert "### Orçamento detalhado e premissas" not in content
+    assert "**Premissas:**" not in public_budget
+    assert "Para converter os preços publicados" not in public_budget
+    assert "Referência publicada consultada anteriormente" not in public_budget
+    assert "trip-budget-panel" in public_budget
+    assert "### Memória de cálculo do orçamento" in internal_budget
+    assert "Referência publicada consultada anteriormente" in internal_budget
+    assert "R$ 13.000–17.000" in public_budget
+    assert "A cotar · pacote 5 dias/4 noites" in public_budget
+    assert "total do casal ainda não consolidado" in public_budget
+    assert "{% include trip/seasonal-comparison.html" in public_budget
 
 
 def test_planning_skill_requires_shared_seasonal_cards_inside_eligible_itinerary():
     content = Path("docs/Skill_Planejamento_Inteligente_de_Viagens.md").read_text(encoding="utf-8")
     assert "trip/seasonal-comparison.html" in content
     assert "dois cards paralelos" in content
-    assert "dentro de “Orçamento detalhado e premissas”" in content
+    assert "dentro da seção “Orçamento”" in content
+    assert "premissas extensas, histórico de cotações e memória de cálculo permanecem na fonte interna" in content
