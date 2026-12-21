@@ -33,11 +33,11 @@ class MealTimeIconContractTests(unittest.TestCase):
 
     def test_egypt_food_cards_use_meal_time_icon(self):
         trip = TRIP.read_text(encoding="utf-8")
-        food_cards = re.findall(r"{% include trip/food-card\\.html([\\s\\S]*?)%}", trip)
+        food_cards = re.findall(r"{% include trip/food-card\.html([\s\S]*?)%}", trip)
         self.assertEqual(len(food_cards), 6)
         self.assertIn("id=consumption_moment|value=", trip)
         self.assertIn("icon=/assets/icons/meal-time.svg", trip)
-        self.assertNotIn("fact2_icon=", "\\n".join(food_cards))
+        self.assertNotIn("fact2_icon=", "\n".join(food_cards))
 
 
 if __name__ == "__main__":
