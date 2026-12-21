@@ -378,6 +378,7 @@ def test_budget_category_cards_use_shared_component_and_semantic_icons():
         for label, icon in categories.items():
             assert f'label="{label}"' in content
             assert f'icon="{icon}"' in content
+            assert (Path("assets/icons") / icon).is_file(), f"{path}: ícone inexistente: {icon}"
         assert content.count("{% include trip/budget-category.html") == len(categories)
 
 
