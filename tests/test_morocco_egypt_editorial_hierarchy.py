@@ -311,7 +311,7 @@ def test_editorial_skill_allows_defensible_budget_estimates_without_quotes():
     assert "não apresentar estimativas como tarifas disponíveis" in content
 
 
-def test_morocco_budget_uses_planning_estimates_for_food_and_shared_circuit():
+def test_morocco_budget_uses_estimates_for_food_circuit_and_meknes_day_trip():
     content = Path("trips/marrocos.md").read_text(encoding="utf-8")
     public_start = content.rindex("<!-- PUBLIC:START -->", 0, content.index("### Orçamento"))
     public_end = content.index("<!-- PUBLIC:END -->", content.index("### Orçamento"))
@@ -320,6 +320,7 @@ def test_morocco_budget_uses_planning_estimates_for_food_and_shared_circuit():
     assert "R$ 3.400–3.900" in public_budget
     assert "R$ 31.600–41.500" in public_budget
     assert "R$ 500–650" in public_budget
+    assert public_budget.count("<article>") == 9
     assert "padrão superior e banheiro privativo a confirmar" in public_budget
     assert "Do It in Morocco" in public_budget
     assert "A recalcular" not in public_budget
