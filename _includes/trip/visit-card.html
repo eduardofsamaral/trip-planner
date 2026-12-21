@@ -29,7 +29,7 @@
         <div class="transport-card__heading">
           {% if include.transport_icon %}<span class="transport-card__icon" aria-hidden="true">{{ include.transport_icon }}</span>{% endif %}
           <div>
-            <h4>{{ include.route | default: include.title | escape }}</h4>
+            <h5>{{ include.route | default: include.title | escape }}</h5>
             <span class="transport-card__subtitle">{{ include.transport_context | default: "Alternativas de transporte" | escape }}</span>
           </div>
           {% if include.operation_status %}<span class="transport-card__status transport-card__status--review">{{ include.operation_status | escape }}</span>{% endif %}
