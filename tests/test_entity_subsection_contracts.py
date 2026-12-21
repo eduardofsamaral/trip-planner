@@ -106,11 +106,9 @@ def test_visit_cards_use_semantic_fields_and_transport_collections():
                 "precautions_content", "itinerary_fit_content")
     for card in cards:
         for field in required:
-            assert re.search(rf"\\b{field}\\s*=", card), field
-        assert not re.search(r"\\b(?:stat\\d+_|detail\\d+_|transport_content)\\s*=", card)
-        assert any(re.search(rf"\\b{field}\\s*=", card) for field in semantic)
-
-
+            assert re.search(rf"\b{field}\s*=", card), field
+        assert not re.search(r"\b(?:stat\d+_|detail\d+_|transport_content)\s*=", card)
+        assert any(re.search(rf"\b{field}\s*=", card) for field in semantic)
 def test_region_and_stay_cards_enforce_their_fixed_subsection_titles():
     region = (ROOT / "_includes" / "trip" / "region-card.html").read_text(encoding="utf-8")
     stay = (ROOT / "_includes" / "trip" / "stay-card.html").read_text(encoding="utf-8")
