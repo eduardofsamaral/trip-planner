@@ -294,3 +294,13 @@ def test_egypt_public_budget_uses_planning_estimates_and_category_summary():
     assert 'note: "Estimativa preliminar · inclui contingência de 10%"' in facts
     assert "Faixa de planejamento para duas pessoas, 16 dias e 13 noites" in content
     assert "Faixa preliminar de planejamento para duas pessoas" in content
+    assert "Estimativa preliminar de R$ 37.200–54.000 para duas pessoas" in content
+    assert "Provisão histórica de planejamento para duas pessoas" not in content
+    assert "### Formato, noites e orçamento" not in content
+
+
+def test_editorial_skill_allows_defensible_budget_estimates_without_quotes():
+    content = Path("docs/Skill_Apresentacao_Editorial_de_Roteiros.md").read_text(encoding="utf-8")
+    assert "estimativas modeladas por categoria" in content
+    assert "não bloquear as demais estimativas" in content
+    assert "não apresentar estimativas como tarifas disponíveis" in content
