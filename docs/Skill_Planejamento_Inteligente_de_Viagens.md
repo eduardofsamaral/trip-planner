@@ -6,7 +6,7 @@ permalink: /metodo/planejamento/
 
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.55  
+**Versão:** 1.57  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -401,7 +401,7 @@ Apresentar faixa baixa/alta quando os preços forem incertos. Explicitar moeda, 
 - A pesquisa da melhor época e dos períodos a evitar para cada atração prioritária aplica-se sempre que houver sazonalidade relevante, independentemente da pontuação 7/9. O limiar de 7/9 restringe apenas a comparação sazonal completa da viagem entre dois períodos, não os alertas ou janelas específicas de atrações.
 - Quando a comparação sazonal completa for aplicável (pelo menos 7/9 pontos nos critérios não sazonais), os dois cenários devem respeitar a duração máxima configurada na seção 9.2, ritmo confortável e as demais regras de transporte/vistos. Se a alternativa exigir mudar bases, noites ou rota, identificá-la como variante e não alterar o roteiro principal.
 - A comparação é planejamento, não reserva nem aprovação de mudança. Preservar a estação principal e as decisões existentes até manifestação explícita do usuário.
-- **Posicionamento no documento individual:** apresentar no Bloco A, seção “Época recomendada e comparativo sazonal”, a conclusão resumida e as janelas por atração prioritária. Quando a viagem tiver pelo menos 7/9 pontos nos critérios não sazonais, inserir no Bloco C, dentro de “Orçamento detalhado e premissas”, uma subseção “Comparativo sazonal” com os dois cards paralelos, orçamento de escopo idêntico, fontes e ressalvas. O include compartilhado `trip/seasonal-comparison.html` controla a estrutura visual; os critérios, sínteses e estados são mantidos no roteiro individual como fonte de verdade. Abaixo de 7/9 pontos não sazonais, manter apenas as janelas/alertas específicos e registrar a pendência de comparação completa.
+- **Posicionamento no documento individual:** apresentar no Bloco A, seção “Época recomendada e comparativo sazonal”, a conclusão resumida e as janelas por atração prioritária. Quando a viagem tiver pelo menos 7/9 pontos nos critérios não sazonais, inserir no Bloco C, dentro da seção “Orçamento”, uma subseção “Comparativo sazonal” com os dois cards paralelos, orçamento de escopo idêntico, fontes e ressalvas. O título da seção financeira deve ser simplesmente “Orçamento”; premissas extensas, histórico de cotações e memória de cálculo permanecem na fonte interna, fora dos blocos públicos. A apresentação pública começa pelo resumo visual do orçamento e pelas pendências que impedem consolidar o total. O include compartilhado `trip/seasonal-comparison.html` controla a estrutura visual; os critérios, sínteses e estados são mantidos no roteiro individual como fonte de verdade. Abaixo de 7/9 pontos não sazonais, manter apenas as janelas/alertas específicos e registrar a pendência de comparação completa.
 
 ### Etapa 9 — Preparação, segurança e contingência
 
@@ -507,7 +507,7 @@ A ordem e os títulos específicos seguem a Skill Editorial. A ausência de uma 
 - Antes de atualizar ou publicar o orçamento, confirmar a rota-base, cidades-base, noites, circuito, bate-voltas/excursões incluídos, alternativas aprovadas, número de viajantes, padrão de hospedagem e janelas sazonais relevantes.
 - Se houver pendência sobre percurso, inclusão de cidade, bate-volta, excursão ou pernoite, interromper a consolidação do orçamento e solicitar a decisão necessária. Não atribuir custo a um escopo que ainda pode mudar.
 - Após confirmar o escopo, recalcular primeiro o orçamento detalhado por categoria e por trecho; só então derivar o resumo visual com totais coerentes, premissas e pendências. Não transportar estimativas antigas para um novo roteiro sem verificar se o escopo permanece idêntico.
-- Identificar custos cotados, preços observados, estimativas modeladas, provisões e itens pendentes. Se uma categoria depender de confirmação, manter “a cotar/recalcular” e não fabricar total fechado.
+- Identificar custos cotados, preços observados, estimativas modeladas, provisões e itens pendentes. O orçamento serve ao planejamento: quando houver base defensável, estimar por categoria e apresentar faixas preliminares, mesmo sem cotação para datas exatas. Identificar data das referências, premissas, contingência, exclusões e grau de incerteza; não apresentar a estimativa como tarifa disponível ou reserva. Se uma categoria não puder ser estimada com responsabilidade, mantê-la como “a cotar/a confirmar” sem invalidar as demais categorias estimáveis. Só deixar o total como “a recalcular” quando o escopo não estiver reconciliado ou não houver base defensável para uma faixa global.
 - A revisão do orçamento deve preceder a incorporação de uma nova seção de orçamento no documento. A nova apresentação não legitima números antigos nem substitui a reconciliação financeira.
 
 ## 6. Linguagem, clareza e integridade da informação

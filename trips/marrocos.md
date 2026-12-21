@@ -21,7 +21,7 @@ editorial_subtitle: "Entre o Atlas, as medinas e as dunas do Saara"
 editorial_summary: >-
   Marrakech, a travessia de cinco dias pelo Alto Atlas e Saara, Fez, Rabat e Casablanca em uma rota contínua. Essaouira e Chefchaouen permanecem extensões opcionais, fora do percurso-base.
 status_label: "Roteiro principal definido · operador e reservas pendentes"
-budget_note: "Orçamento pendente de recálculo: R$ 28.700–38.300 era a estimativa do circuito anterior de 4 dias/3 noites e não representa a nova recomendação de 5 dias/4 noites. Cotar o operador e a noite em Midelt antes de atualizar o total."
+budget_note: "Estimativa preliminar de R$ 31.600–41.500 para duas pessoas, com contingência de 10%; padrão superior do circuito a confirmar."
 transport_summary:
   eyebrow: "Percurso principal · Recife e Marrocos"
   departure:
@@ -166,8 +166,8 @@ facts:
     note: "Chegada prevista por Marrakech (RAK) e retorno por Casablanca (CMN)"
   - key: "budget"
     label: "Orçamento · 2 pessoas"
-    value: "A recalcular"
-    note: "Estimativa anterior de R$ 28.700–38.300 não cobre o circuito de 5 dias"
+    value: "R$ 31.600–41.500"
+    note: "Estimativa preliminar · inclui contingência de 10%"
 gallery:
   - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Koutoubia_Mosque_-_01.jpg?width=1200"
     alt: "Mesquita Koutoubia, marco arquitetônico de Marrakech"
@@ -2058,10 +2058,29 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
 
 **Fontes para conferir antes de emitir:** [ONCF — horários e bilhetes](https://www.oncf-voyages.ma/), [ONCF — grade Marrakech–Fez vigente desde setembro de 2026](https://www.oncf-voyages.ma/media/static/fr/images/Marrakech-Fes.pdf), [Visit Morocco — informações oficiais](https://www.visitmorocco.com/en), [Best Sahara Tours — circuito de 5 dias Marrakech–Fez, opção privada ou compartilhada, rota via Midelt e preço anunciado desde €235/pessoa](https://www.bestsaharatours.com/en/5-days-marrakech-to-fes-desert-tour/), [Hallo Marokko — alternativa privada de 5 dias/4 noites, duas noites em Merzouga e pernoite em Midelt, desde €740/pessoa para duas pessoas](https://www.hallomarokko.com/en/tours/morocco-desert-tour-5-days/), [referência de rota e etapas pelo deserto](https://www.moroccotravel101.com/tours/5-day-desert-tour-from-marrakech/).
 
-### Orçamento detalhado e premissas
+### Orçamento
+
+<div class="trip-budget-panel"><div class="trip-budget-total"><span>ORÇAMENTO · 2 PESSOAS · ESTIMATIVA PRELIMINAR</span><strong>R$ 31.600–41.500</strong><small>16 noites no destino · inclui contingência de 10% · valores de planejamento, não cotações.</small></div>
+<div class="trip-budget-grid">
+<article><span>Voos multi-city</span><strong>R$ 13.000–17.000</strong><small>REC–RAK / CMN–REC · provisão para duas pessoas</small></article>
+<article><span>Circuito compartilhado</span><strong>R$ 2.900–3.500</strong><small>5 dias / 4 noites · faixa-base publicada; padrão superior e banheiro privativo a confirmar</small></article>
+<article><span>Hospedagem</span><strong>R$ 5.760–7.800</strong><small>12 noites fora do circuito · estimativa anterior, reconfirmar</small></article>
+<article><span>Alimentação</span><strong>R$ 3.400–3.900</strong><small>Duas pessoas · 12 noites fora do pacote e almoços durante o circuito</small></article>
+<article><span>Trens e mobilidade</span><strong>R$ 900–1.500</strong><small>Fez–Rabat–Casablanca e transporte urbano</small></article>
+<article><span>Meknes + Volubilis</span><strong>R$ 500–650</strong><small>Dia inteiro desde Fez · motorista privado; Volubilis opcional</small></article>
+<article><span>Atrações</span><strong>R$ 1.100–1.300</strong><small>Ingressos principais e pequena margem</small></article>
+<article><span>Seguro-viagem</span><strong>R$ 560–1.000</strong><small>Duas pessoas · provisão para cobertura confortável</small></article>
+<article><span>Despesas e gorjetas</span><strong>R$ 600–1.100</strong><small>Água, bebidas, lanches e pequenas despesas</small></article>
+</div></div>
+
+**Como interpretar a faixa:** o total soma as provisões por categoria e acrescenta 10% de contingência. O circuito usa preços publicados para excursões compartilhadas de cinco dias como referência inicial; a tarifa da configuração superior com banheiro privativo ainda precisa ser confirmada. Se houver suplemento de conforto, o total poderá ultrapassar a faixa.
+
+**Alimentação:** estimada a partir de referências diárias por cidade para Marrakech, Fez, Rabat e Casablanca, mais almoços durante o circuito. A conta considera as diárias de referência das quatro cidades-base, cinco almoços durante o circuito e margem de 10–15% para bebidas e extras. Nas cidades-base, pressupõe café da manhã comprado à parte; se estiver incluído na diária, o gasto real poderá ser menor. No circuito, pressupõe cafés da manhã e jantares incluídos, sujeitos à confirmação do operador.
+
+**Fontes de referência:** [Best Sahara Tours — circuito compartilhado de 5 dias, desde €235/pessoa](https://www.bestsaharatours.com/en/5-days-marrakech-to-fes-desert-tour/) · [El Wakili Berber Tours — circuito compartilhado de 5 dias, €280/pessoa](https://elwakiliberktours.com/5-days-tour-from-marrakech/) · [Do It in Morocco — orçamento diário de alimentação por cidade](https://doitinmorocco.com/where-to-eat/food-budget) · [Taxi Fes — motorista privado Fez–Meknes–Volubilis, desde 900 MAD/veículo](https://taxi-fes-airport.com/taxi-fes-meknes-volubilis) · [Karim Transport — excursão Fez–Meknes–Volubilis, 550 MAD/pessoa para duas pessoas](https://karimtransport.fesriad.site/service/daytripmeknes/). Valores publicados sujeitos a alteração; confirmar inclusões, categoria de acampamento, refeições e disponibilidade antes de contratar.
 
 #### Comparativo sazonal
-**Comparação qualitativa de 11/12/2026:** duas pessoas, hospedagem confortável e circuito de 5 dias/4 noites. Custos e disponibilidade ainda dependem de cotação.
+**Comparação qualitativa de 11/12/2026:** duas pessoas, hospedagem confortável e circuito de 5 dias/4 noites. As faixas são estimativas de planejamento; a categoria superior do circuito ainda depende de confirmação.
 
 {% capture primary_items %}
 <div class="seasonal-comparison__item seasonal-comparison__item--winner">
@@ -2081,8 +2100,8 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Orçamento do casal</h4></div>
-  <p><strong>A recalcular.</strong> Orçamento suspenso até cotação do circuito de 5 dias/4 noites.</p>
-  <span class="seasonal-comparison__status">Pendente de cotação</span>
+  <p><strong>R$ 31.600–41.500.</strong> Estimativa preliminar com contingência de 10%; suplemento da categoria superior do circuito ainda sujeito a confirmação.</p>
+  <span class="seasonal-comparison__status">Estimativa · reconfirmar</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Principal incerteza</h4></div>
@@ -2109,8 +2128,8 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Orçamento do casal</h4></div>
-  <p><strong>A recalcular.</strong> Não há cenário validado para o circuito de 5 dias.</p>
-  <span class="seasonal-comparison__status">Pendente de cotação</span>
+  <p><strong>R$ 31.600–41.500.</strong> Faixa-base de planejamento; o suplemento da categoria superior pode alterar o total.</p>
+  <span class="seasonal-comparison__status">Estimativa · reconfirmar</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Principal incerteza</h4></div>
@@ -2132,10 +2151,30 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
   sources_note="Fontes, data de consulta e ressalvas permanecem registradas na seção de referências."
 %}
 
+#### Pontos pendentes para fechar o orçamento
+- Cotar o bilhete único multi-city REC–RAK / CMN–REC para datas definidas; a faixa de R$ 13.000–17.000 é provisão, não tarifa emitida.
+- Solicitar proposta para o circuito compartilhado superior de 5 dias/4 noites com banheiro privativo; comparar com a referência-base de R$ 2.900–3.500 para duas pessoas.
+- Confirmar a contratação do motorista privado para Meknes + Volubilis (Volubilis opcional) ou atualizar a estimativa se for escolhida a alternativa trem + táxi/transfer.
+- Confirmar por escrito cafés da manhã, jantares, almoços, transporte, bagagem, gorjetas, ingressos e política de cancelamento do circuito.
+- Reconfirmar as 12 noites de hospedagem fora do pacote, alimentação, mobilidade e cobertura do seguro; recalcular se as cotações divergirem materialmente das provisões.
+
+<!-- PUBLIC:END -->
+
+
+
+<!-- INTERNAL:START -->
+### Memória de cálculo do orçamento — conteúdo de trabalho não publicado
 
 #### Orçamento preliminar — duas pessoas, outono de 2027
 
+**Referência histórica preservada:** R$ 28.700–38.300 correspondia ao circuito anterior de 4 dias/3 noites e não deve ser usado como estimativa do roteiro atual de 5 dias/4 noites. A nova faixa de planejamento substitui essa referência para fins de comparação, sem reativar o antigo teto/meta de R$ 34.000/R$ 39.000.
+
+
 **Premissas:** saída e retorno por Recife (REC); chegada em Marrakech (RAK); retorno por Casablanca (CMN); classe econômica; excursão compartilhada superior no circuito Marrakech–Merzouga–Fez; hospedagem confortável em riads/hotéis com banheiro privativo. Janela sazonal de referência: setembro–outubro de 2027. Não há datas exatas definidas, portanto as passagens abaixo são provisões baseadas em tarifas observadas em dezembro de 2026, não uma cotação emitida para datas específicas.
+
+**Memória de cálculo da atualização de 21/12/2026:** a referência para o circuito compartilhado de cinco dias é €235–280 por pessoa, ou €470–560 para duas pessoas; ao câmbio de modelagem de R$ 6,17/€, resulta em aproximadamente R$ 2.900–3.500. Os preços publicados não comprovam o valor final da categoria superior com banheiro privativo; esse suplemento permanece pendente. Para alimentação, foram usados os valores diários equilibrados publicados por cidade (Marrakech 230 MAD/pessoa, Fez 190, Rabat 195 e Casablanca 245), ponderados pelas 12 noites fora do circuito, acrescidos de cinco almoços no circuito e margem de 10–15% para bebidas/extras. Nas cidades-base, a estimativa assume café da manhã pago à parte; se os hotéis o incluírem, o custo real pode ser menor. Com R$ 0,56/MAD, a faixa arredondada é R$ 3.400–3.900 para duas pessoas. Para o bate-volta prioritário Meknes + Volubilis opcional, foram encontradas referências de 900 MAD por veículo para o dia completo desde Fez e 550 MAD por pessoa para duas pessoas. Ao câmbio de R$ 0,56/MAD, isso equivale a aproximadamente R$ 504–616; arredondado para R$ 500–650. A estimativa considera motorista privado com espera, inclui a extensão opcional a Volubilis e não deve ser somada novamente aos ingressos, já contabilizados em Atrações. Se Volubilis for omitida ou se for escolhida a alternativa trem + táxi/transfer, recalcular a logística e o custo.
+
+As provisões das nove categorias somam R$ 28.720–37.750 antes da contingência; 10% resulta em R$ 31.592–41.525, arredondado para R$ 31.600–41.500. A faixa é uma estimativa-base de planejamento, não uma cotação, e pode subir com o upgrade de conforto.
 
 Para converter os preços publicados em euros e dirhams, usar provisoriamente €1 ≈ R$ 6,17 e 1 MAD ≈ R$ 0,56 (referências consultadas em 10/12/2026). A cotação efetiva de cartão, banco ou casa de câmbio terá spread e pode mudar até a viagem.
 
@@ -2165,19 +2204,20 @@ Valores de referência para adultos estrangeiros, consultados em dezembro de 202
 
 O roteiro principal aprovado contempla 3 noites em Marrakech, 4 noites durante a excursão (incluídas no pacote), 4 noites em Fez, 3 noites em Rabat e 2 noites em Casablanca: 16 noites no destino, sendo 12 fora da excursão. A saída de Fez para Rabat ocorre no Dia 13; Chellah ocupa o Dia 15 inteiro e a transferência para Casablanca fica para o Dia 16.
 
-<div class="trip-budget-panel"><div class="trip-budget-total"><span>ORÇAMENTO · 2 PESSOAS</span><strong>A recalcular</strong><small>Faixa anterior: R$ 28.700–38.300 para o circuito de 4 dias/3 noites; não aplicável à nova versão sem cotação.</small></div>
+<div class="trip-budget-panel"><div class="trip-budget-total"><span>ORÇAMENTO · 2 PESSOAS · ESTIMATIVA PRELIMINAR</span><strong>R$ 31.600–41.500</strong><small>16 noites no destino · inclui contingência de 10% · valores de planejamento, não cotações.</small></div>
 <div class="trip-budget-grid">
-<article><span>Voos multi-city</span><strong>R$ 13.000–17.000</strong><small>REC–RAK / CMN–REC</small></article>
-<article><span>Circuito compartilhado</span><strong>A cotar · pacote 5 dias/4 noites</strong><small>5 dias / 4 noites · categoria superior</small></article>
-<article><span>Hospedagem</span><strong>R$ 5.760–7.800</strong><small>12 noites fora do pacote · estimativa anterior, reconfirmar</small></article>
-<article><span>Alimentação</span><strong>A recalcular</strong><small>Depende das refeições incluídas no pacote de 5 dias</small></article>
+<article><span>Voos multi-city</span><strong>R$ 13.000–17.000</strong><small>REC–RAK / CMN–REC · provisão para duas pessoas</small></article>
+<article><span>Circuito compartilhado</span><strong>R$ 2.900–3.500</strong><small>5 dias / 4 noites · faixa-base publicada; padrão superior e banheiro privativo a confirmar</small></article>
+<article><span>Hospedagem</span><strong>R$ 5.760–7.800</strong><small>12 noites fora do circuito · estimativa anterior, reconfirmar</small></article>
+<article><span>Alimentação</span><strong>R$ 3.400–3.900</strong><small>Duas pessoas · 12 noites fora do pacote e almoços durante o circuito</small></article>
 <article><span>Trens e mobilidade</span><strong>R$ 900–1.500</strong><small>Fez–Rabat–Casablanca e transporte urbano</small></article>
+<article><span>Meknes + Volubilis</span><strong>R$ 500–650</strong><small>Dia inteiro desde Fez · motorista privado; Volubilis opcional</small></article>
 <article><span>Atrações</span><strong>R$ 1.100–1.300</strong><small>Ingressos principais e pequena margem</small></article>
-<article><span>Seguro viagem</span><strong>R$ 560–1.000</strong><small>Duas pessoas · cobertura a cotar</small></article>
-<article><span>Despesas e gorjetas</span><strong>R$ 600–1.100</strong><small>Água, lanches e pequenas despesas</small></article>
+<article><span>Seguro-viagem</span><strong>R$ 560–1.000</strong><small>Duas pessoas · provisão para cobertura confortável</small></article>
+<article><span>Despesas e gorjetas</span><strong>R$ 600–1.100</strong><small>Água, bebidas, lanches e pequenas despesas</small></article>
 </div></div>
 
-**Meta de planejamento anterior (R$ 34.000) e teto de R$ 39.000 suspensos:** ambos foram calculados para a versão de 4 dias/3 noites. Reestabelecer somente após cotar o circuito de 5 dias/4 noites e atualizar hospedagem/refeições. Não inclui compras pessoais, upgrades de cabine, extensão para Essaouira/Chefchaouen nem excursões privadas adicionais.
+**Meta de planejamento anterior (R$ 34.000) e teto de R$ 39.000 permanecem suspensos:** ambos foram calculados para a versão de 4 dias/3 noites e não são decisões reativadas por esta estimativa. A faixa atual de R$ 31.600–41.500 é preliminar e inclui contingência de 10%; o suplemento da categoria superior do circuito com banheiro privativo pode elevá-la. Não inclui compras pessoais, upgrades de cabine, extensão para Essaouira/Chefchaouen nem excursões privadas adicionais.
 
 - KAYAK: referências de tarifas REC–RAK e REC–CMN; são dados de rota e não uma cotação multi-city para datas fixas.
 - Trip.com: referências recentes CMN–REC e alternativas de conexão.
@@ -2191,9 +2231,7 @@ O roteiro principal aprovado contempla 3 noites em Marrakech, 4 noites durante a
 **Atualização de 11/12/2026 — aplicação da Skill v1.6:** distribuição de noites reorganizada em tabela “Cidades-base e noites”, seguida imediatamente por “Bate-voltas por cidade-base”. Meknes + Volubilis desde Fez foi formalizado como bate-volta prioritário, com trem, transferência rural, tempo porta a porta e avaliação. Essaouira e Chefchaouen foram explicitamente mantidas como extensões com pernoite, não bate-voltas; Ouarzazate e Merzouga seguem como etapas do circuito itinerante. Incluída galeria fotográfica com atribuição e licenças. A ordem e as noites não foram alteradas.
 
 **Próxima etapa:** definir datas aproximadas de ida e volta (por exemplo, 1–17 de outubro de 2027) para cotar o multi-city em mecanismos de busca e ajustar hospedagens à disponibilidade real. Atualizar os ingressos novamente antes da compra, pois os preços de 2026 não são garantia para 2027.
-
-<!-- PUBLIC:END -->
-
+<!-- INTERNAL:END -->
 <!-- PUBLIC:START -->
 
 ## Preparação e informações práticas

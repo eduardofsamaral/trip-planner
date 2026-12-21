@@ -205,43 +205,128 @@ def test_egypt_flight_options_show_routes_stops_and_research_limits():
     assert "self-transfer" in egypt.lower()
 
 
-def test_egypt_seasonal_comparison_uses_shared_visual_component_and_preserves_financial_detail():
+def test_egypt_seasonal_comparison_is_public_inside_budget_section_and_keeps_calculation_internal():
     content = Path("trips/egito.md").read_text(encoding="utf-8")
-    assert "#### Comparativo sazonal — fevereiro–março de 2027 x outubro–novembro de 2027" in content
-    assert "{% include trip/seasonal-comparison.html" in content
-    assert 'primary_title="Fevereiro–março/2027"' in content
-    assert 'alternative_title="Outubro–novembro/2027"' in content
-    assert "Ramadã esperado" in content
-    assert "Khamsin" in content
-    assert "Novembro oferece conforto térmico superior em Luxor, Aswan e Abu Simbel" in content
-    assert "Tabela histórica de provisões por temporada" in content
-    assert "R$ 37.200–54.000" in content
-    assert "R$ 38.100–55.700" in content
-    seasonal_start = content.index("<!-- PUBLIC:START -->", content.index("#### Comparativo sazonal — fevereiro–março de 2027 x outubro–novembro de 2027") - 40)
-    seasonal_end = content.index("<!-- PUBLIC:END -->", seasonal_start)
-    assert seasonal_start < content.index("{% include trip/seasonal-comparison.html", seasonal_start) < seasonal_end
-    assert "wind.svg" not in content
-    budget_heading = content.index("### 15. Orçamento detalhado e premissas")
+    budget_heading = content.index("## Orçamento")
     public_start = content.rindex("<!-- PUBLIC:START -->", 0, budget_heading)
     public_end = content.index("<!-- PUBLIC:END -->", budget_heading)
+    public_budget = content[budget_heading:public_end]
+    internal_heading = content.index("### 15. Orçamento detalhado e premissas")
+    internal_budget = content[internal_heading:]
+
     assert public_start < budget_heading < public_end
-    assert content.index("#### Comparativo sazonal", budget_heading) < public_end
+    assert "#### Comparativo sazonal" in public_budget
+    assert "{% include trip/seasonal-comparison.html" in public_budget
+    assert "R$ 37.200–54.000" in public_budget
+    assert "R$ 38.100–55.700" in public_budget
+    assert "Orçamento do casal" in public_budget
+    assert "Ramadã esperado" in public_budget
+    assert "Khamsin" in public_budget
+    assert "Novembro oferece conforto térmico superior em Luxor, Aswan e Abu Simbel" in public_budget
+    assert "Orçamento individual — Egito" not in public_budget
+    assert "Orçamento principal — fevereiro–março de 2027" not in public_budget
+    assert internal_heading > public_end
+    assert "Orçamento principal — fevereiro–março de 2027" in internal_budget
+    assert "Memória de cálculo sazonal — cenário alternativo direcional, não cotação" in internal_budget
+    assert "R$ 37.200–54.000" in internal_budget
+    assert "R$ 38.100–55.700" in internal_budget
+    assert "A faixa principal corresponde à estimativa de planejamento apresentada no resumo público" in internal_budget
+    assert "wind.svg" not in content
 
 
-def test_morocco_seasonal_comparison_is_inside_budget_section_and_public_block():
+def test_morocco_budget_is_a_concise_public_section_with_visual_summary_first():
     content = Path("trips/marrocos.md").read_text(encoding="utf-8")
-    budget_heading = content.index("### Orçamento detalhado e premissas")
-    seasonal_heading = content.index("#### Comparativo sazonal — período principal x alternativo")
+    budget_heading = content.index("### Orçamento")
+    panel = content.index('<div class="trip-budget-panel">', budget_heading)
+    seasonal_heading = content.index("#### Comparativo sazonal", budget_heading)
     public_start = content.rindex("<!-- PUBLIC:START -->", 0, budget_heading)
     public_end = content.index("<!-- PUBLIC:END -->", budget_heading)
-    assert budget_heading < seasonal_heading < public_end
+    public_budget = content[budget_heading:public_end]
+    internal_start = content.index("<!-- INTERNAL:START -->", public_end)
+    internal_end = content.index("<!-- INTERNAL:END -->", internal_start)
+    internal_budget = content[internal_start:internal_end]
+
+    assert budget_heading < panel < seasonal_heading < public_end
     assert public_start < budget_heading
-    assert "## Comparativo sazonal — período principal x alternativo" not in content
-    assert "{% include trip/seasonal-comparison.html" in content[seasonal_heading:public_end]
+    assert "### Orçamento detalhado e premissas" not in content
+    assert "**Premissas:**" not in public_budget
+    assert "Para converter os preços publicados" not in public_budget
+    assert "Referência publicada consultada anteriormente" not in public_budget
+    assert "trip-budget-panel" in public_budget
+    assert "### Memória de cálculo do orçamento" in internal_budget
+    assert "Referência publicada consultada anteriormente" in internal_budget
+    assert "R$ 13.000–17.000" in public_budget
+    assert "R$ 2.900–3.500" in public_budget
+    assert "R$ 3.400–3.900" in public_budget
+    assert "R$ 31.600–41.500" in public_budget
+    assert "R$ 500–650" in public_budget
+    assert "contingência de 10%" in public_budget
+    assert "padrão superior e banheiro privativo a confirmar" in public_budget
+    assert "total do casal ainda não consolidado" not in public_budget
+    assert "R$ 28.700–38.300" not in public_budget
+    assert "R$ 28.700–38.300" in internal_budget
+    assert "Estimativa preliminar de R$ 31.600–41.500 para duas pessoas" in content
+    assert "{% include trip/seasonal-comparison.html" in public_budget
 
 
 def test_planning_skill_requires_shared_seasonal_cards_inside_eligible_itinerary():
     content = Path("docs/Skill_Planejamento_Inteligente_de_Viagens.md").read_text(encoding="utf-8")
     assert "trip/seasonal-comparison.html" in content
     assert "dois cards paralelos" in content
-    assert "dentro de “Orçamento detalhado e premissas”" in content
+    assert "dentro da seção “Orçamento”" in content
+    assert "premissas extensas, histórico de cotações e memória de cálculo permanecem na fonte interna" in content
+
+
+def test_egypt_public_budget_uses_planning_estimates_and_category_summary():
+    content = Path("trips/egito.md").read_text(encoding="utf-8")
+    budget_heading = content.index("## Orçamento", content.index("<!-- PUBLIC:START -->", content.index("## Orçamento") - 100))
+    public_start = content.rindex("<!-- PUBLIC:START -->", 0, budget_heading)
+    public_end = content.index("<!-- PUBLIC:END -->", budget_heading)
+    public_budget = content[budget_heading:public_end]
+    facts_start = content.index("facts:")
+    facts_end = content.index("gallery:", facts_start)
+    facts = content[facts_start:facts_end]
+
+    assert public_start < budget_heading < public_end
+    assert '<div class="trip-budget-panel">' in public_budget
+    assert "R$ 37.200–54.000" in public_budget
+    assert "R$ 14.000–18.000" in public_budget
+    assert "R$ 5.900–8.900" in public_budget
+    assert "R$ 4.500–7.500" in public_budget
+    assert "R$ 4.100–5.900" in public_budget
+    assert "R$ 3.800–6.200" in public_budget
+    assert "R$ 600–1.100" in public_budget
+    assert "R$ 350–500" in public_budget
+    assert "R$ 600–1.000" in public_budget
+    assert "contingência de 10%" in public_budget
+    assert "não é cotação" in public_budget
+    assert "A recalcular" not in public_budget
+    assert 'value: "R$ 37.200–54.000"' in facts
+    assert 'note: "Estimativa preliminar · inclui contingência de 10%"' in facts
+    assert "Faixa de planejamento para duas pessoas, 16 dias e 13 noites" in content
+    assert "Faixa preliminar de planejamento para duas pessoas" in content
+    assert "Estimativa preliminar de R$ 37.200–54.000 para duas pessoas" in content
+    assert "Provisão histórica de planejamento para duas pessoas" not in content
+    assert "### Formato, noites e orçamento" not in content
+
+
+def test_editorial_skill_allows_defensible_budget_estimates_without_quotes():
+    content = Path("docs/Skill_Apresentacao_Editorial_de_Roteiros.md").read_text(encoding="utf-8")
+    assert "estimativas modeladas por categoria" in content
+    assert "não bloquear as demais estimativas" in content
+    assert "não apresentar estimativas como tarifas disponíveis" in content
+
+
+def test_morocco_budget_uses_estimates_for_food_circuit_and_meknes_day_trip():
+    content = Path("trips/marrocos.md").read_text(encoding="utf-8")
+    public_start = content.rindex("<!-- PUBLIC:START -->", 0, content.index("### Orçamento"))
+    public_end = content.index("<!-- PUBLIC:END -->", content.index("### Orçamento"))
+    public_budget = content[content.index("### Orçamento", public_start):public_end]
+    assert "R$ 2.900–3.500" in public_budget
+    assert "R$ 3.400–3.900" in public_budget
+    assert "R$ 31.600–41.500" in public_budget
+    assert "R$ 500–650" in public_budget
+    assert public_budget.count("<article>") == 9
+    assert "padrão superior e banheiro privativo a confirmar" in public_budget
+    assert "Do It in Morocco" in public_budget
+    assert "A recalcular" not in public_budget

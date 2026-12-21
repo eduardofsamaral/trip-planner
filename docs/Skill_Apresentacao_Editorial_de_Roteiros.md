@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.80
+**Versão:** 5.81
 
 ## Princípio transversal: apresentação antes de extensão textual
 
@@ -62,7 +62,7 @@ Se o dado estiver desatualizado, histórico ou pendente, preservar o estado expl
 - Usar o include compartilhado `components/indicator.html` (arquivo `_includes/components/indicator.html`) para indicadores de viagem, atrações e excursões que pertençam a esse padrão. Não reconstruir indicadores com `div`, `strong`, `span`, tabelas ou classes locais.
 - O componente é responsável por separar visualmente rótulo, valor e nota, posicionar o ícone à direita e aplicar superfície, borda, raio, tipografia e espaçamento do Design System. Não inserir rótulo e valor em uma mesma string nem depender de espaços, entidades HTML ou quebras manuais.
 - Grade, quantidade de colunas e comportamento responsivo pertencem ao componente/contêiner compartilhado do domínio. Não improvisar uma grade de indicadores com marcação inline.
-- Não usar indicadores como cartões de categoria sem valor. Se não houver dado financeiro confiável, apresentar um único estado financeiro claro; não simular uma composição orçamentária com categorias que só dizem “a cotar” ou repetem o escopo.
+- Não usar indicadores como cartões de categoria sem valor. Quando houver base defensável, o orçamento de planejamento pode e deve apresentar **estimativas modeladas por categoria**, mesmo sem cotações emitidas para datas específicas. Exibir faixas, identificar explicitamente “estimativa preliminar/de planejamento”, registrar data e premissas de referência e informar contingência e exclusões relevantes. Não apresentar estimativas como tarifas disponíveis, preços confirmados ou reservas. Para categorias sem base suficiente, usar “A cotar” ou “A confirmar” somente naquela categoria; não bloquear as demais estimativas nem substituir um orçamento parcialmente estimável por “A recalcular”. Se não houver dados suficientes para uma faixa global defensável, apresentar os valores conhecidos e identificar o que permanece sem estimativa, sem fabricar total.
 - Não duplicar o mesmo estado em vários componentes. Escolher o local principal e deixar notas em outros lugares somente quando mudarem uma decisão ou ação.
 
 ### 4. Ordem dos indicadores por domínio

@@ -113,3 +113,60 @@ test('Morocco: tabs script is included exactly once', async ({ page }) => {
   await page.goto(moroccoPath, { waitUntil: 'networkidle' });
   await expect(page.locator('script[src*="/assets/js/tabs.js"]')).toHaveCount(1);
 });
+
+
+test('Egypt and Morocco: all six trip indicators and public budget summaries are rendered', async ({ page }) => {
+  const targets = [
+    {
+      path: egyptPath,
+      budget: 'R$ 37.200–54.000',
+      categories: 8,
+      values: [
+        '16 dias',
+        '13 noites',
+        '3 principais',
+        'Fevereiro–março 2027',
+        'Recife (REC)',
+        'R$ 37.200–54.000',
+      ],
+    },
+    {
+      path: moroccoPath,
+      budget: 'R$ 31.600–41.500',
+      categories: 9,
+      values: [
+        '18 dias-base · até 20 com margens',
+        '16 noites',
+        '4 bases',
+        'Outono de 2027',
+        'Recife (REC)',
+        'R$ 31.600–41.500',
+      ],
+    },
+  ];
+
+  for (const target of targets) {
+    await page.goto(target.path, { waitUntil: 'networkidle' });
+
+    const facts = page.locator('.trip-facts');
+    await expect(facts).toBeVisible();
+    const indicators = facts.locator('.atlas-indicator');
+    await expect(indicators).toHaveCount(6);
+    await expect(indicators.locator('.atlas-indicator__label')).toHaveText([
+      'Duração total',
+      'Hospedagem',
+      'Cidades-base',
+      'Período',
+      'Origem e retorno',
+      'Orçamento · 2 pessoas',
+    ]);
+    await expect(indicators.locator('.atlas-indicator__value')).toHaveText(target.values);
+
+    await expect(page.locator('.seasonal-comparison')).toBeVisible();
+
+    const budget = page.locator('.trip-budget-panel');
+    await expect(budget).toBeVisible();
+    await expect(budget.locator('.trip-budget-total strong')).toHaveText(target.budget);
+    await expect(budget.locator('.trip-budget-grid article')).toHaveCount(target.categories);
+  }
+});
