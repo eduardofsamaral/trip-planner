@@ -217,6 +217,10 @@ def test_egypt_seasonal_comparison_uses_shared_visual_component_and_preserves_fi
     assert "Tabela histórica de provisões por temporada" in content
     assert "R$ 37.200–54.000" in content
     assert "R$ 38.100–55.700" in content
+    seasonal_start = content.index("<!-- PUBLIC:START -->", content.index("#### Comparativo sazonal — fevereiro–março de 2027 x outubro–novembro de 2027") - 40)
+    seasonal_end = content.index("<!-- PUBLIC:END -->", seasonal_start)
+    assert seasonal_start < content.index("{% include trip/seasonal-comparison.html", seasonal_start) < seasonal_end
+    assert "wind.svg" not in content
 
 
 def test_planning_skill_requires_shared_seasonal_cards_inside_eligible_itinerary():
