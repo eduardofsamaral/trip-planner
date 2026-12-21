@@ -48,7 +48,7 @@ def test_restaurant_cards_use_semantic_fields_and_fixed_order():
         "sources_content",
     )
     renderer = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
-    positions = [renderer.index(f"include.{field}") for field in semantic_fields]
+    positions = [renderer.index(f"{{% if include.{field} %}}") for field in semantic_fields]
     assert positions == sorted(positions)
     for card in cards:
         for legacy in ("detail1_title", "detail2_title", "detail3_title", "detail4_title",
