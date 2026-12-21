@@ -99,6 +99,8 @@ Não fixar caminhos como `_data/trips/` ou `src/content/` antes dessa avaliaçã
 - [ ] Classificar cada informação como dado estruturável, narrativa, metadado editorial, dado derivado ou conteúdo interno.
 - [ ] Registrar origem, destino proposto, regras de transformação e riscos por campo.
 
+**Registro do levantamento:** consultar [Inventário Arquitetural — Fase A](Inventario_Arquitetural_Fase_A.md). O documento registra a primeira varredura dos 16 roteiros, os consumidores identificados e as divergências de publicação observadas em Egito e Marrocos. O inventário permanece em andamento; suas observações são diagnósticas e não autorizam alterações nos roteiros.
+
 ### Fase B — Definição do modelo e dos contratos (entregável da primeira etapa)
 
 - [ ] Aprovar o Contrato Universal de Dados e seu dicionário de dados.
