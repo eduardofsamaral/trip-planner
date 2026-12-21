@@ -1189,54 +1189,70 @@ O artefato `github-pages` da execução `50924569113` foi baixado e inspecionado
 
 ---
 
-## 23. Cobertura real de publicação dos 16 roteiros no artefato Jekyll
+## 23. Estado transitório dos layouts e cobertura do build Jekyll
 
-**Execução:** workflow `Publicar GitHub Pages`, run `50924569113`, commit `fd28152dba56ce63c31a3dfd8220e04ddcb00b97b8febde46a8dda2d026b60b4`.  
+**Execução de referência:** workflow `Publicar GitHub Pages`, run `50924569113`, commit `fd28152dba56ce63c31a3dfd8220e04ddcb00b97b8febde46a8dda2d026b60b4`.  
 **Artefato:** `github-pages`, ID `17491930619`, digest `sha256:552318a83d34e562780babf27a154623471fdb0321acca3018c8c1ac810e23cd`.
 
-A inspeção do arquivo Pages confirma que os **16 roteiros geraram um `trips/<slug>/index.html`**. A distinção entre os dois pilotos e os outros 14 é de layout e filtragem, não de geração do arquivo:
+A inspeção do artefato confirma que os **16 roteiros geraram páginas HTML**. Dois já usam o layout `trip` (Egito e Marrocos); os outros 14 permanecem no layout geral porque ainda estão pendentes de migração editorial e visual.
 
-| Grupo | Arquivos HTML | Estrutura DOM | Tratamento do corpo |
+**Interpretação correta:** essa diferença é o estado transitório esperado do projeto, não uma falha de publicação nem uma pendência para decidir individualmente se cada página deve existir. O inventário registra a linha de base técnica dos roteiros que ainda precisam migrar. A ausência de `article.trip-page`, `.trip-content` e delimitadores `PUBLIC` nesses 14 arquivos decorre de ainda não adotarem o fluxo do layout `trip`; não deve ser tratada como defeito isolado nem corrigida com aplicação mecânica de marcadores.
+
+| Grupo | Quantidade | Estrutura DOM observada | Estado da migração |
 |---|---:|---|---|
-| Egito e Marrocos | 2 | `main`, `article.trip-page` e `.trip-content` | Layout `trip`; preparação seletiva por blocos `PUBLIC`. |
-| Outros 14 roteiros | 14 | `main`; sem `article.trip-page` e sem `.trip-content` | Layout geral de Markdown; corpo do arquivo renderizado sem filtragem seletiva. |
+| Egito e Marrocos | 2 | `main`, `article.trip-page` e `.trip-content` | Pilotos no layout `trip`; Marrocos ainda tem revisões residuais a concluir. |
+| Demais roteiros | 14 | `main`, layout geral de Markdown | Migração editorial e visual pendente; comportamento atual esperado. |
 
-### 23.1 Roteiros gerados pelo layout geral
+### 23.1 Inventário dos 14 roteiros ainda não migrados
 
-| Roteiro | Texto visível total aproximado no HTML |
-|---|---:|
-| Adriático e Bálcãs Ocidentais | 70.509 caracteres |
-| Aurora Boreal | 28.161 |
-| Canadá | 60.266 |
-| Chile | 2.095 |
-| China | 101.008 |
-| Coreia do Sul | 50.709 |
-| Dolomitas, Cinque Terre, Suíça e Floresta Negra | 84.161 |
-| França, Normandia e Monte Saint-Michel | 7.298 |
-| Japão | 86.821 |
-| México e Yucatán | 2.297 |
-| Patagônia | 1.966 |
-| Peru | 2.030 |
-| São Petersburgo e Moscou | 2.954 |
-| Turquia | 16.928 |
+Os estados abaixo foram lidos do front matter na branch validada. São estados editoriais existentes e não foram alterados por esta inspeção.
 
-A contagem é texto visível extraído do HTML completo, incluindo elementos gerais do site; não deve ser interpretada como contagem exata de caracteres do corpo Markdown.
+| Roteiro | Estado registrado | Dimensão aproximada do arquivo (caracteres) |
+|---|---|---:|
+| Adriático e Bálcãs Ocidentais | `em_planejamento` | 83.974 |
+| Aurora Boreal | `em_avaliacao` | 30.966 |
+| Canadá | `planejada` | 74.128 |
+| Chile | `ideia` | 2.918 |
+| China | `em_planejamento` | 116.077 |
+| Coreia do Sul | `em_planejamento` | 61.437 |
+| Dolomitas, Cinque Terre, Suíça e Floresta Negra | `em_planejamento` | 98.988 |
+| França, Normandia e Monte Saint-Michel | `ideia` | 8.246 |
+| Japão | `em_planejamento` | 107.659 |
+| México e Yucatán | `em_avaliacao` | 3.176 |
+| Patagônia | `ideia` | 2.603 |
+| Peru | `ideia` | 2.531 |
+| São Petersburgo e Moscou | `ideia` | 3.339 |
+| Turquia | `em_planejamento` | 20.304 |
 
-### 23.2 Consequência de publicação
+A dimensão e a maturidade variam bastante. Portanto, migração não pode ser uma conversão uniforme de Markdown para cards: deve preservar estágio, identidade, decisões, conteúdo válido e particularidades de cada roteiro.
 
-Nos 14 arquivos sem `publication: "marked"`, o script `prepare_public_content.py` não aplica a seleção `PUBLIC:START/END`. O artefato confirma que o conteúdo do corpo é renderizado pelo layout geral. Os 14 HTMLs inspecionados não contêm os delimitadores PUBLIC, mas isso não significa que foram filtrados: os documentos não estavam submetidos ao mecanismo seletivo.
+### 23.2 O que o artefato comprova — e o que não é um achado
 
-**Achado P-01 — publicação integral pelo layout geral:** o build gera páginas para todos os 14 roteiros e apresenta seus corpos Markdown no DOM, inclusive documentos em estágios de ideia, avaliação ou planejamento. O mecanismo de publicação seletiva está ativo somente para Egito e Marrocos.
+- Os 16 arquivos geraram HTML no build inspecionado.
+- Egito e Marrocos passaram pelo layout específico; os outros 14 pelo layout geral.
+- Nos 14 ainda não migrados, o corpo Markdown foi renderizado pelo layout geral. Isso é consequência do fluxo atual, não evidência de que a migração falhou.
+- O build de referência não comprova, por si só, o estado do deploy de produção; nesta execução o artefato foi produzido, mas o passo de publicação não ocorreu.
+- A inspeção não avaliou se cada informação de cada roteiro já atende ao futuro contrato editorial; esse é precisamente o trabalho da auditoria e da migração.
 
-**Classificação:** comportamento técnico confirmado e risco editorial/de publicação a deliberar. A geração de HTML no artefato não comprova deploy em produção: nesta execução, o build e a validação DOM do Egito passaram e o artefato foi carregado, mas a execução foi cancelada antes do passo de publicação do site.
+**Classificação:** linha de base de migração. O antigo rótulo de “risco de publicação integral” e a recomendação de deliberar individualmente a existência das 14 páginas são retirados deste inventário: não decorrem da diferença entre layouts e não fazem parte do objetivo desta etapa.
 
-**Encaminhamento obrigatório:** revisar individualmente o estado editorial e a intenção de publicação dos 14 roteiros antes de qualquer deploy que os inclua. Não aplicar `publication: "marked"`, inserir delimitadores, remover páginas, mover arquivos ou alterar navegação automaticamente. A decisão deve considerar o conteúdo efetivamente presente, o estágio de cada roteiro e a política pública aprovada.
+### 23.3 Gate para a migração em escala
 
-### 23.3 Limites e preservação
+A sequência deve evitar repetir no conjunto dos roteiros o retrabalho observado no piloto Marrocos. A migração dos 14 não deve começar por conversão de arquivos; depende da consolidação prévia dos contratos e do layout.
 
-- A inspeção confirma presença dos 16 arquivos HTML no artefato e a diferença de estrutura entre os dois pilotos e os outros 14.
-- Não foi realizada auditoria linha a linha de cada corpo dos 14 roteiros para classificar todo conteúdo como público ou interno.
-- Não foi verificado o estado atual do deploy de produção por esta evidência.
-- Nenhum arquivo de viagem, status, marcador PUBLIC, layout, workflow ou configuração de publicação foi alterado.
+1. **Consolidar o padrão universal:** concluir a arquitetura editorial e os contratos de dados, apresentação/componentes e publicação, coordenando as Issues #284 e #323.
+2. **Consolidar o layout e os componentes:** definir hierarquia, composição, variantes, regras de conteúdo opcional, estados de pesquisa, responsividade, acessibilidade e comportamento de fallback. Não introduzir novas estruturas locais por roteiro.
+3. **Transformar o Marrocos em piloto realmente validado:** resolver e classificar a fila de revisões residuais, separar defeitos do padrão de particularidades legítimas do destino e atualizar Skills/testes a partir das decisões aprovadas.
+4. **Validar generalização antes da escala:** testar cenários sintéticos e estruturas distintas — cidade-base, circuito itinerante, agrupamento regional, bate-voltas, conteúdo transversal, pesquisa incompleta e ausência legítima de seções.
+5. **Migrar em ondas controladas:** auditar cada roteiro, mapear seu conteúdo ao contrato, migrar, comparar conteúdo e DOM, revisar desktop/mobile e fechar pendências antes de avançar para a onda seguinte.
 
-**Conclusão:** a incerteza técnica sobre a geração dos 14 arquivos foi resolvida: todos são gerados e seus corpos são renderizados sem filtragem seletiva no build inspecionado. A decisão editorial de publicação permanece aberta e deve ser tratada antes de promover esse comportamento a produção.
+**Critério de entrada para cada onda:** contrato e layout estabilizados; testes automatizados aprovados; roteiro inventariado; conteúdo e fontes preservados; validação visual e editorial concluída. Uma migração não é considerada concluída apenas porque o arquivo passou a usar `layout: trip`.
+
+### 23.4 Limites e preservação
+
+- Esta seção documenta a diferença entre os layouts como estado esperado da migração gradual.
+- Não determina se páginas devem ser públicas ou privadas; essa política é independente do fato de um roteiro já ter ou não sido migrado.
+- Não recomenda aplicar `publication: "marked"`, inserir delimitadores `PUBLIC`, remover páginas ou alterar navegação como correção para a ausência do layout `trip`.
+- Nenhum arquivo de viagem, status, conteúdo, layout, workflow ou configuração de publicação foi alterado nesta correção documental.
+
+**Conclusão:** os 14 roteiros permanecem deliberadamente no layout anterior enquanto o padrão universal é consolidado. O trabalho correto agora é fechar contratos, layout, componentes, testes e o piloto Marrocos; só então iniciar a migração progressiva, evitando propagar para os demais os problemas ainda em revisão.
