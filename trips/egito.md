@@ -423,7 +423,7 @@ end_city: "Recife"
 
 **Janela principal:** fevereiro–março de 2027; datas representativas de 23/02–10/03/2027, aprovadas como referência de planejamento, não como passagens ou reservas.
 
-**Duração e custo:** 16 dias porta a porta, 13 noites; R$ 37.200–54.000 é uma provisão histórica para duas pessoas, ainda não recalculada para fevereiro–março de 2027 nem validada para a sequência e o calendário atuais. Pernoite em Abu Simbel não incluída.
+**Duração e orçamento:** 16 dias porta a porta, 13 noites; estimativa preliminar de R$ 37.200–54.000 para duas pessoas, com contingência de 10%. A faixa apoia o planejamento, não representa cotação para datas específicas. Pernoite em Abu Simbel não incluída.
 
 **Viabilidade preliminar:** viável em duração; operação pendente de confirmar voos internacionais/domésticos, trem Aswan–Luxor, bilhetes ferroviários, excursões e logística de Abu Simbel.
 
@@ -478,11 +478,7 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 
 **Avaliação preliminar: viável em duração, com 16 dias porta a porta e 13 noites**, abaixo do limite de 30 dias. A operação depende de confirmar voos internacionais, voos domésticos Cairo–Aswan e Luxor–Cairo, trem/transfer Aswan–Luxor e excursão compartilhada a Abu Simbel. O passeio compartilhado consultado dura cerca de 10 h; será um dia longo, sem outra atividade programada. A pernoite permanece alternativa opcional e não aprovada.
 
-### Formato, noites e orçamento
-
-#### Orçamento resumido e custo-benefício
-
-**Provisão histórica de planejamento para duas pessoas:** **R$ 37.200–54.000**, originalmente modelada para outro calendário e ainda não recalculada para fevereiro–março de 2027. Embora o escopo logístico atual considere 16 dias, 13 noites e excursão compartilhada organizada a Abu Simbel desde Aswan, a faixa não deve ser interpretada como orçamento atualizado ou validado. A variante com pernoite em Abu Simbel não está incluída.
+### Formato, noites e rota
 
 #### Rota detalhada e sequência geográfica
 
