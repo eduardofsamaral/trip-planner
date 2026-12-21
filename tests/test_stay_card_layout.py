@@ -39,3 +39,27 @@ def test_stay_card_preserves_optional_evidence_and_source_fields():
         "stay.official_url", "stay.booking_url", "stay.url",
     ):
         assert field in template
+
+
+def test_stay_card_exposes_independent_semantic_research_states():
+    template = Path("_includes/trip/stay-card.html").read_text(encoding="utf-8")
+    for field in ("evidence_state", "quote_state", "eligibility_state", "evidence_note", "quote_note", "eligibility_note", "research_note"):
+        assert f"stay.{field}" in template
+    assert "dt>Evidência</dt>" in template
+    assert "dt>Cotação</dt>" in template
+    assert "dt>Adequação</dt>" in template
+    assert "dt>Observação de pesquisa</dt>" in template
+    assert "stay.status" not in template
+    assert "stay-card__research" in template
+    assert 'assign priority_label = "Excluída da comparação"' in template
+    assert 'assign priority_label = "Não elegível"' not in template
+
+
+def test_egypt_stay_cards_preserve_legacy_status_as_research_note():
+    source = (Path("trips") / "egito.md").read_text(encoding="utf-8")
+    blocks = [line for line in source.splitlines() if "{% include trip/stay-card.html" in line]
+    assert len(blocks) == 10
+    for block in blocks:
+        assert any(f'priority="{value}"' in block for value in ("primary", "alternative", "reference", "excluded"))
+        assert 'research_note="' in block
+        assert " status=" not in block

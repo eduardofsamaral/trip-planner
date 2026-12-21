@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 3.0  
+**Versão:** 3.1  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -80,7 +80,7 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Estado e referência:** implementação própria em `_includes/trip/stay-card.html`.
 - **Finalidade/contexto:** apresentar e comparar opções de hospedagem.
 - **Estrutura e hierarquia:** imagem/fallback; nome e área; canais oficiais; classificação de pesquisa; avaliação e adequação; chips de preço/localização/acomodação; fatos e condições; detalhes complementares.
-- **Dados e variações:** propriedade, área, fontes, links, avaliação, quantidade/data de avaliações, adequação, preço, localização, quarto, condições, privacidade e detalhes. Campos e regras permanecem específicos de hospedagem.
+- **Dados e variações:** propriedade, área, fontes, links, avaliação, quantidade/data de avaliações, adequação, prioridade, estados independentes de evidência/cotação/elegibilidade, notas de pesquisa e notas explicativas de preço/localização/acomodação, exibidas fora dos Chips, além de preço, localização, quarto, condições, privacidade e detalhes. A API semântica é definida em `docs/Contratos_Semanticos_Componentes.md`; campos posicionais ou status genérico não são válidos.
 - **Tokens:** tokens semânticos de tipografia, superfície, borda, raio, espaçamento, `Chip`, alerta, mídia e foco.
 - **Estados/interação:** prioridade de pesquisa não é reserva; condições e restrições permanecem visíveis; detalhes secundários podem ser expansíveis.
 - **Responsividade/acessibilidade:** manter nome, condições e informações comparativas legíveis; fallback com proporção equivalente à imagem.

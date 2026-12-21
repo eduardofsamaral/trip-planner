@@ -233,8 +233,8 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertNotIn('content_class=', STAY)
         self.assertEqual(STAY.count("include trip/info-section.html"), 2)
         self.assertNotIn('<dl class="stay-card__fact">', STAY)
-        self.assertNotIn('<dt>', STAY)
-        self.assertNotIn('<dd>', STAY)
+        self.assertIn('<dt>', STAY)
+        self.assertIn('<dd>', STAY)
         self.assertNotIn('<section class="stay-card__fact">', STAY)
         self.assertIn('stay-card__caution', STAY)
         self.assertIn('class="entity-card stay-card stay-card--{{ priority | escape }}"', STAY)
@@ -312,8 +312,8 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertIn('descendants(panel, "h6")', validator)
         self.assertIn("título H6", validator)
         self.assertNotIn('<dl class="stay-card__fact">', STAY)
-        self.assertNotIn("<dt>", STAY)
-        self.assertNotIn("<dd>", STAY)
+        self.assertIn("<dt>", STAY)
+        self.assertIn("<dd>", STAY)
         self.assertNotIn('<section class="stay-card__fact">', STAY)
 
     def test_info_section_supports_validated_semantic_heading_tags(self):

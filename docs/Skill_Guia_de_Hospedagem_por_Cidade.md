@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 3.4  
+**Versão:** 3.5  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -451,12 +451,12 @@ Para disponibilidade, usar exclusivamente os estados da seção 7.1; para preço
 
 ## 16. Contrato de leitura dos cards de propriedades
 
-Quando houver dados, organizar o card nesta ordem: **Nome e região → selo de prioridade editorial → avaliação → unidade/privacidade → preço total e datas → condições e pendências**. O estado de validação permanece como metadado no conteúdo-fonte e nas pendências, sem texto auxiliar, subtítulo, chip ou segundo selo no cabeçalho.
+Quando houver dados, organizar o card nesta ordem: **Nome e região → prioridade editorial → estado da pesquisa (evidência, cotação e adequação, em dimensões separadas) → avaliação → indicadores compactos → preço e privacidade → condições e pendências → detalhes**. O estado da pesquisa deve ser apresentado de forma textual e explícita, sem ser confundido com a prioridade editorial ou com uma reserva.
 
 - Avaliações devem apresentar nota, quantidade de avaliações, plataforma e data de consulta. Se algum elemento não estiver disponível, omitir ou marcar a lacuna; não exibir nota isolada como evidência completa.
 - Informar tipo de unidade, ocupação e banheiro privativo somente quando confirmados pela fonte.
 - Preço deve privilegiar o total da estadia para datas e hóspedes exatos, com taxas obrigatórias e condições conhecidas. Não comparar total de uma propriedade com diária de outra.
-- Manter prioridade de pesquisa, estado de validação, elegibilidade, seleção e reserva como dimensões independentes.
+- Manter prioridade de pesquisa, evidência, estado da cotação, elegibilidade, seleção e reserva como dimensões independentes. Não inferir estados categóricos a partir de observações livres; enquanto a classificação não for segura, preservar a mensagem original em research_note.
 - Separar links para “Site oficial” e “Reservas oficiais”. Plataformas de terceiros devem ser identificadas pelo nome ou como canal de terceiros, nunca apresentadas como página oficial da propriedade.
 - O card deve facilitar leitura rápida sem apagar compromissos, limitações, divergências ou pendências relevantes.
 
@@ -556,3 +556,8 @@ Rótulos de categoria podem permanecer no nome acessível e no tooltip, sem text
 
 Condições, restrições e pendências usam `components/alert.html`. O domínio fornece título, conteúdo escapado e severidade: neutra para compromissos rotineiros, warning para restrições ou condições materialmente relevantes, critical apenas para impedimento ou risco grave confirmado. Não usar critical para ausência de informação. O conteúdo permanece visível fora de disclosures.
 
+
+
+### API semântica do StayCard — implementação
+
+A API de referência está definida em [Contratos Semânticos dos Componentes de Domínio](./Contratos_Semanticos_Componentes.md#2-staycard--hospedagem). Usar priority, evidence_state, quote_state, eligibility_state, evidence_note, quote_note, eligibility_note e research_note, além dos campos de preço, privacidade, condições, detalhes e indicadores. O campo legado status não deve ser usado em novas chamadas. Mensagens existentes que ainda não possam ser classificadas com segurança devem migrar literalmente para research_note; não inventar estados categóricos. A implementação apresenta os estados separados e mantém condições decisórias fora de disclosures.
