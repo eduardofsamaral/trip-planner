@@ -382,11 +382,30 @@ def test_budget_category_cards_use_shared_component_and_semantic_icons():
         assert content.count("{% include trip/budget-category.html") == len(categories)
 
 
-def test_trip_fact_icons_are_keyed_and_rendered_by_the_shared_indicator():
+def test_trip_facts_route_general_and_financial_values_to_distinct_components():
     facts = Path("_includes/trip/trip-facts.html").read_text(encoding="utf-8")
-    indicator = Path("_includes/components/indicator.html").read_text(encoding="utf-8")
+    trip_fact = Path("_includes/trip/trip-fact.html").read_text(encoding="utf-8")
+    financial = Path("_includes/trip/financial-indicator.html").read_text(encoding="utf-8")
     assert 'fact_order = "duration|accommodation|base-cities|period|origin-return|budget"' in facts
     assert "fact_icons =" in facts
     assert "icon=indicator_icon" in facts
-    assert 'class="atlas-indicator__icon"' in indicator
-    assert 'aria-hidden="true"' in indicator
+    assert 'fact_key == "budget"' in facts
+    assert "include trip/financial-indicator.html" in facts
+    assert "include trip/trip-fact.html" in facts
+    assert "include components/indicator.html" not in facts
+    assert 'class="trip-fact"' in trip_fact
+    assert 'class="trip-fact__icon"' in trip_fact
+    assert 'class="financial-indicator"' in financial
+    assert 'class="financial-indicator__value"' in financial
+    assert 'aria-hidden="true"' in trip_fact
+    assert 'aria-hidden="true"' in financial
+
+
+def test_trip_fact_and_financial_indicator_have_distinct_tokenized_styles():
+    scss = Path("assets/main.scss").read_text(encoding="utf-8")
+    assert ".trip-fact {" in scss
+    assert ".financial-indicator {" in scss
+    assert ".financial-indicator__value {" in scss
+    assert "var(--ds-semantic-color-surface-soft)" in scss
+    assert "var(--ds-semantic-font-size-heading-subsection)" in scss
+    assert ".atlas-indicator {" in scss  # remains available to attraction/visit domain cards
