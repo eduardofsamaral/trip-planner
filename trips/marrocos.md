@@ -2079,7 +2079,7 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
 **Fontes de referência:** [Best Sahara Tours — circuito compartilhado de 5 dias, desde €235/pessoa](https://www.bestsaharatours.com/en/5-days-marrakech-to-fes-desert-tour/) · [El Wakili Berber Tours — circuito compartilhado de 5 dias, €280/pessoa](https://elwakiliberktours.com/5-days-tour-from-marrakech/) · [Do It in Morocco — orçamento diário de alimentação por cidade](https://doitinmorocco.com/where-to-eat/food-budget). Valores publicados sujeitos a alteração; confirmar inclusões, categoria de acampamento, refeições e disponibilidade antes de contratar.
 
 #### Comparativo sazonal
-**Comparação qualitativa de 11/12/2026:** duas pessoas, hospedagem confortável e circuito de 5 dias/4 noites. Custos e disponibilidade ainda dependem de cotação.
+**Comparação qualitativa de 11/12/2026:** duas pessoas, hospedagem confortável e circuito de 5 dias/4 noites. As faixas são estimativas de planejamento; a categoria superior do circuito ainda depende de confirmação.
 
 {% capture primary_items %}
 <div class="seasonal-comparison__item seasonal-comparison__item--winner">
@@ -2099,8 +2099,8 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Orçamento do casal</h4></div>
-  <p><strong>A recalcular.</strong> Orçamento suspenso até cotação do circuito de 5 dias/4 noites.</p>
-  <span class="seasonal-comparison__status">Pendente de cotação</span>
+  <p><strong>R$ 31.000–40.700.</strong> Estimativa preliminar com contingência de 10%; suplemento da categoria superior do circuito ainda sujeito a confirmação.</p>
+  <span class="seasonal-comparison__status">Estimativa · reconfirmar</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Principal incerteza</h4></div>
@@ -2127,8 +2127,8 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Orçamento do casal</h4></div>
-  <p><strong>A recalcular.</strong> Não há cenário validado para o circuito de 5 dias.</p>
-  <span class="seasonal-comparison__status">Pendente de cotação</span>
+  <p><strong>R$ 31.000–40.700.</strong> Faixa-base de planejamento; o suplemento da categoria superior pode alterar o total.</p>
+  <span class="seasonal-comparison__status">Estimativa · reconfirmar</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Principal incerteza</h4></div>
