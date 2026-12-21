@@ -6,7 +6,22 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.78
+**Versão:** 5.79
+
+## Princípio transversal: apresentação antes de extensão textual
+
+A página pública deve priorizar **compreensão rápida, hierarquia visual e informação acionável**. O documento-fonte continua completo; a publicação seleciona e organiza o que ajuda o viajante a entender, decidir e executar o roteiro.
+
+- Preferir indicadores, cards de domínio, comparativos, listas curtas, mapas e sínteses visuais quando esses formatos comunicarem melhor a informação do que parágrafos longos.
+- Cada bloco público deve responder a uma finalidade clara. Começar pelo dado ou conclusão útil; deixar explicações, justificativas e contexto complementar em notas breves, sem repetir informações já mostradas em indicadores, cards, mapas ou seções próximas.
+- Não publicar por padrão inventários de pesquisa, histórico de alterações, longas premissas administrativas, transcrições de fontes, memória de cotações, cálculos intermediários ou explicações metodológicas. Preservá-los integralmente no Markdown-fonte, fora dos blocos públicos, salvo quando um detalhe específico for necessário para uma decisão ou ação do viajante.
+- Manter na página pública os dados operacionais indispensáveis: valores e inclusões relevantes, duração, horários, condições, limitações, documentos, alertas de segurança/saúde/acessibilidade, restrições e pendências que possam alterar custo, viabilidade ou execução. Concisão não autoriza ocultar riscos, ressalvas ou condições decisórias.
+- Para informação extensa mas necessária, apresentar primeiro uma síntese escaneável e usar estrutura progressiva já suportada pelo projeto (seções temáticas, tabelas compactas, cards ou disclosures acessíveis). Não criar um bloco longo apenas para preservar a forma original do Markdown.
+- Não transformar cada frase em card nem fragmentar contexto que dependa de leitura contínua. Usar narrativa curta quando houver encadeamento, justificativa ou trade-off que não possa ser representado adequadamente por indicadores.
+- Evitar redundância entre resumo, indicadores, comparativos, fichas de atrações, painéis por cidade-base, orçamento e preparação. Escolher um local principal para cada informação e usar referência cruzada quando necessário.
+- Preservar fatos, fontes, datas de consulta, valores, moedas, incertezas e estados na fonte. A publicação pode resumir a apresentação, mas não alterar significado, precisão, escopo ou grau de confiança.
+- A ausência de dado não deve ser preenchida com texto genérico: omitir o componente sem utilidade ou exibir estado explícito como “A cotar”, “A confirmar” ou “Não encontrado”, conforme a evidência.
+- A revisão editorial deve avaliar densidade e escaneabilidade em desktop e mobile: localizar rapidamente custos, etapas, comparações, decisões e alertas; eliminar prosa extensa que apenas repita conteúdo; confirmar que a síntese não suprimiu informação necessária à viagem.
 
 ## Comparativo sazonal — contrato de apresentação
 
