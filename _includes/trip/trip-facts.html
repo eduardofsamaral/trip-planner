@@ -14,7 +14,7 @@
       {% endfor %}
       {% if current_fact and current_fact.label and current_fact.value %}
         {% capture indicator_icon %}{{ fact_icon }}{% endcapture %}
-        {% include components/indicator.html label=current_fact.label value=current_fact.value note=current_fact.note icon=indicator_icon %}
+        {% if fact_key == "budget" %}{% include trip/financial-indicator.html label=current_fact.label value=current_fact.value note=current_fact.note icon=indicator_icon %}{% else %}{% include trip/trip-fact.html label=current_fact.label value=current_fact.value note=current_fact.note icon=indicator_icon %}{% endif %}
       {% endif %}
     {% endfor %}
   </div>
