@@ -1166,36 +1166,40 @@ id=admission|value=100 MAD|note=Adulto estrangeiro; tarifa oficial publicada, su
 ##### Meknes (Volubilis opcional)
 
 {% capture meknes_volubilis_transport %}
-<div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚆</span><div><h5>Fez → Meknes → Fez (Volubilis opcional)</h5><span class="transport-card__subtitle">Comparação de transporte · bate-volta de dia inteiro</span></div></div>
-  <div class="transport-options" aria-label="Alternativas de transporte para Meknes e extensão opcional a Volubilis">
-    <article class="transport-option transport-option--preferred">
-      <div class="transport-option__top"><strong>Motorista privado com espera</strong><span class="transport-option__tag">Mais simples porta a porta</span></div>
-      <div class="transport-option__duration">Dia contratado, com roteiro e retorno definidos</div>
-      <p>Permite acrescentar Volubilis ao dia de Meknes, se desejado, controlando o tempo de visita e o retorno à hospedagem em Fez. Solicitar preço total com veículo, combustível, estacionamento, espera e eventuais serviços discriminados.</p>
-    </article>
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Trem ONCF + táxi/transfer local</strong><span class="transport-option__tag">Alternativa independente</span></div>
-      <div class="transport-option__duration">Fez–Meknes: cerca de 35–45 min entre estações; até Volubilis: estimativa de 1h30–2h porta a porta</div>
-      <p>O trem atende Fez–Meknes, mas não chega a Volubilis. Para incluir o sítio arqueológico, organizar previamente a ligação rural, a espera e o retorno à estação; confirmar a grade da ONCF e o último serviço compatível.</p>
-    </article>
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Excursão compartilhada organizada</strong><span class="transport-option__tag">Disponibilidade a confirmar</span></div>
-      <p>Pode simplificar a logística, mas não há operador nem saída confirmados neste roteiro. Verificar tamanho do grupo, pickup, ordem das visitas, tempo em cada local, ingressos, guia, preço total e cancelamento.</p>
-    </article>
-  </div>
-  <p class="transport-card__note"><strong>Comparação prática:</strong> trem ONCF é a melhor relação entre custo e previsibilidade para Fez–Meknes: cerca de 38 min, partidas aproximadamente horárias e 22–45 MAD por trecho; ônibus CTM leva cerca de 1h25, parte aproximadamente a cada 4 h e custa 40–60 MAD. Motorista privado é mais confortável e flexível, sobretudo com Volubilis, mas exige cotação fechada e espera incluída. Para o trem, somar acesso às estações e deslocamento urbano; Volubilis não tem estação. CTM cobra bagagem à parte: até duas malas de porão de 20 kg cada, conforme condições da empresa. Confirmar grade e último retorno.</p>
-  <p class="transport-card__sources"><strong>Fontes:</strong> <a href="https://www.oncf-voyages.ma/" target="_blank" rel="noopener noreferrer">ONCF — horários e bilhetes</a>; <a href="https://visit-meknes.com/en/" target="_blank" rel="noopener noreferrer">Visit Meknes</a>; <a href="https://www.rome2rio.com/s/Fes/Mekn%C3%A8s" target="_blank" rel="noopener noreferrer">Rome2Rio — comparação indicativa trem/CTM</a>; <a href="https://ctm.ma/cgv/" target="_blank" rel="noopener noreferrer">CTM — condições e bagagem</a>. Durações e tarifas são referências de pesquisa, não cotação; reconfirmar na data.</p>
-</div>
+id=meknes_volubilis_transport_option_01|mode=private_driver|title=Motorista privado com espera|status=preferred|label=Mais simples porta a porta|duration=Dia contratado, com roteiro e retorno definidos|notes=Permite acrescentar Volubilis ao dia de Meknes, se desejado, controlando o tempo de visita e o retorno à hospedagem em Fez. Solicitar preço total com veículo, combustível, estacionamento, espera e eventuais serviços discriminados.
+||
+id=meknes_volubilis_transport_option_02|mode=train|title=Trem ONCF + táxi/transfer local|status=alternative|label=Alternativa independente|duration=Fez–Meknes: cerca de 35–45 min entre estações; até Volubilis: estimativa de 1h30–2h porta a porta|notes=O trem atende Fez–Meknes, mas não chega a Volubilis. Para incluir o sítio arqueológico, organizar previamente a ligação rural, a espera e o retorno à estação; confirmar a grade da ONCF e o último serviço compatível.
+||
+id=meknes_volubilis_transport_option_03|mode=shared_excursion|title=Excursão compartilhada organizada|status=unconfirmed|label=Disponibilidade a confirmar|notes=Pode simplificar a logística, mas não há operador nem saída confirmados neste roteiro. Verificar tamanho do grupo, pickup, ordem das visitas, tempo em cada local, ingressos, guia, preço total e cancelamento.
 {% endcapture %}
 {% capture meknes_volubilis_summary %}
+<p><strong>Dinâmica logística:</strong> Bate-volta · retorno a Fez</p>
 Bate-volta prioritário desde Fez para conhecer a cidade imperial de Meknes. Volubilis é uma extensão opcional; o trecho ferroviário chega a Meknes, enquanto a ligação rural até o sítio exige táxi, transfer ou motorista contratado.
 {% endcapture %}
-{% capture meknes_volubilis_details %}
+{% capture visit_meknes_volubilis_route %}
 <p><strong>Sequência principal:</strong> sair de Fez, visitar Meknes (Bab Mansour, Place el-Hedim e centro histórico) e retornar à base. <strong>Extensão opcional:</strong> seguir até Volubilis somente se houver interesse e transporte rodoviário previamente confirmado, com tempo suficiente para retornar a Fez sem pressa.</p>
+
 <p><strong>Estimativa porta a porta:</strong> Fez–Meknes por trem leva cerca de 35–45 minutos entre estações. Com acesso urbano e transferência Meknes–Volubilis, estimar 1h30–2h por sentido até o sítio, sujeito a conexões e trânsito.</p>
+{% endcapture %}
+
+{% capture visit_meknes_volubilis_operating %}
 <p><strong>Ingressos:</strong> Meknes e Volubilis têm bilheterias e tarifas próprias; consultar os valores e horários nas fichas das atrações e reconfirmar nos canais oficiais antes da visita. Não presumir que um ingresso cubra os dois locais.</p>
-<p><strong>Conforto e calendário:</strong> Volubilis é um sítio amplo ao ar livre, com exposição ao sol e terreno irregular. Levar água, proteção solar e calçado firme. Não combinar o bate-volta com trem intermunicipal ou voo no mesmo dia.</p>
+
+<strong>Comparação prática:</strong> trem ONCF é a melhor relação entre custo e previsibilidade para Fez–Meknes: cerca de 38 min, partidas aproximadamente horárias e 22–45 MAD por trecho; ônibus CTM leva cerca de 1h25, parte aproximadamente a cada 4 h e custa 40–60 MAD. Motorista privado é mais confortável e flexível, sobretudo com Volubilis, mas exige cotação fechada e espera incluída. Para o trem, somar acesso às estações e deslocamento urbano; Volubilis não tem estação. CTM cobra bagagem à parte: até duas malas de porão de 20 kg cada, conforme condições da empresa. Confirmar grade e último retorno.
+
+<strong>Fontes:</strong> <a href="https://www.oncf-voyages.ma/" target="_blank" rel="noopener noreferrer">ONCF — horários e bilhetes</a>; <a href="https://visit-meknes.com/en/" target="_blank" rel="noopener noreferrer">Visit Meknes</a>; <a href="https://www.rome2rio.com/s/Fes/Mekn%C3%A8s" target="_blank" rel="noopener noreferrer">Rome2Rio — comparação indicativa trem/CTM</a>; <a href="https://ctm.ma/cgv/" target="_blank" rel="noopener noreferrer">CTM — condições e bagagem</a>. Durações e tarifas são referências de pesquisa, não cotação; reconfirmar na data.
+
+<p><strong>Observação sobre a modalidade:</strong> Escolha depende da confirmação da ligação rural</p>
+
+<p><strong>Observação sobre a duração:</strong> Tempo ferroviário aproximado entre estações; acesso urbano à parte</p>
+{% endcapture %}
+
+{% capture visit_meknes_volubilis_precautions %}
+<p><strong>Conforto e calendário:</strong> Volubilis é um sítio amplo ao ar livre, com exposição ao sol e terreno irregular. Levar água, proteção solar e calçado firme. </p>
+{% endcapture %}
+
+{% capture visit_meknes_volubilis_itinerary %}
+<p><strong>Integração ao roteiro:</strong> Não combinar o bate-volta com trem intermunicipal ou voo no mesmo dia.</p>
 {% endcapture %}
 {% include trip/visit-card.html
   id="meknes-volubilis-visit"
@@ -1204,21 +1208,19 @@ Bate-volta prioritário desde Fez para conhecer a cidade imperial de Meknes. Vol
   title="Meknes (Volubilis opcional)"
   description="Visita à cidade imperial de Meknes, com retorno à mesma hospedagem em Fez; Volubilis é uma extensão opcional."
   route="Fez → Meknes → Fez (Volubilis opcional)"
-  stat1_label="Dinâmica logística"
-  stat1_icon="/assets/icons/route.svg"
-  stat1_value="Bate-volta · retorno a Fez"
-  stat2_label="Tempo por sentido"
-  stat2_icon="/assets/icons/timer.svg"
-  stat2_value="35–45 min até Meknes"
-  stat2_note="Tempo ferroviário aproximado entre estações; acesso urbano à parte"
-  stat3_label="Modalidade de referência"
-  stat3_icon="/assets/icons/car.svg"
-  stat3_value="Motorista privado ou trem + táxi/transfer"
-  stat3_note="Escolha depende da confirmação da ligação rural"
   summary=meknes_volubilis_summary
-  transport_content=meknes_volubilis_transport
-  detail1_title="Sequência, duração e cuidados"
-  detail1_content=meknes_volubilis_details
+  origin="Fez"
+  destination="Meknes (Volubilis opcional)"
+  duration="35–45 min até Meknes"
+  duration_label="Tempo por sentido"
+  travel_mode="Motorista privado ou trem + táxi/transfer"
+  transport_options=meknes_volubilis_transport
+  transport_icon="🚆"
+  transport_context="Comparação de transporte · bate-volta de dia inteiro"
+  route_content=visit_meknes_volubilis_route
+  operating_conditions_content=visit_meknes_volubilis_operating
+  precautions_content=visit_meknes_volubilis_precautions
+  itinerary_fit_content=visit_meknes_volubilis_itinerary
 %}
 
 - **Essaouira desde Marrakech:** a estrada consome aproximadamente 2h30–3h por sentido; seria um dia muito longo e pouco tempo útil na cidade. Mantê-la como extensão com 2 noites, não como excursão de ida e volta.
