@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.81
+**Versão:** 5.82
 
 ## Princípio transversal: apresentação antes de extensão textual
 
@@ -64,6 +64,15 @@ Se o dado estiver desatualizado, histórico ou pendente, preservar o estado expl
 - Grade, quantidade de colunas e comportamento responsivo pertencem ao componente/contêiner compartilhado do domínio. Não improvisar uma grade de indicadores com marcação inline.
 - Não usar indicadores como cartões de categoria sem valor. Quando houver base defensável, o orçamento de planejamento pode e deve apresentar **estimativas modeladas por categoria**, mesmo sem cotações emitidas para datas específicas. Exibir faixas, identificar explicitamente “estimativa preliminar/de planejamento”, registrar data e premissas de referência e informar contingência e exclusões relevantes. Não apresentar estimativas como tarifas disponíveis, preços confirmados ou reservas. Para categorias sem base suficiente, usar “A cotar” ou “A confirmar” somente naquela categoria; não bloquear as demais estimativas nem substituir um orçamento parcialmente estimável por “A recalcular”. Se não houver dados suficientes para uma faixa global defensável, apresentar os valores conhecidos e identificar o que permanece sem estimativa, sem fabricar total.
 - Não duplicar o mesmo estado em vários componentes. Escolher o local principal e deixar notas em outros lugares somente quando mudarem uma decisão ou ação.
+- Os seis indicadores gerais da viagem devem manter os ícones semânticos mapeados por chave no include `trip/trip-facts.html`; validar no DOM e visualmente que cada imagem carrega, é visível e permanece alinhada ao conteúdo. Não remover os ícones para simplificar o card.
+- As categorias do painel de orçamento devem usar o include compartilhado `trip/budget-category.html`, com ícone SVG local coerente com a natureza do custo, rótulo, valor e nota separados. Usar ícone de circuito/rota para circuito itinerante, ícone de excursão/localização para bate-volta, trem para transporte ferroviário, cama para hospedagem, talheres para alimentação, ingresso para atrações, escudo para seguro, documento para visto e telefone para conectividade. Não usar o mesmo ícone genérico de preço em todas as categorias. Ícones são decorativos (`alt=""`, `aria-hidden="true"`); o rótulo textual continua obrigatório.
+
+## Hierarquia semântica dos títulos de seções transversais
+
+- “Contratação e reconfirmação” é subseção operacional e usa `h4` quando subordinada ao bloco de transportes; manter o mesmo nível e tratamento nos roteiros comparáveis.
+- “Orçamento” é seção transversal de primeiro nível e usa `h2` em todos os roteiros.
+- “Comparativo sazonal”, quando inserido dentro de Orçamento, usa `h3`; nunca usar `h4` em um roteiro e `h3` em outro para a mesma função.
+- A hierarquia semântica determina o estilo. Não compensar nível incorreto com CSS local, classe de tamanho ou texto em caixa alta. Validar a estrutura real de headings no HTML publicado, além da aparência lado a lado.
 
 ### 4. Ordem dos indicadores por domínio
 
