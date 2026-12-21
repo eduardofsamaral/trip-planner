@@ -158,14 +158,14 @@ As seções acima são um repertório editorial, não uma lista de campos obriga
 
 **Indicadores disponíveis**
 
-Os indicadores principais de referência são **Duração estimada**, **Funcionamento**, **Quando visitar** e **Ingresso/custo**. Eles não são campos compulsórios. Manter esta ordem relativa quando mais de um for exibido, independentemente da ordem em que os parâmetros `stat1`–`stat5` forem declarados na chamada Liquid. O include deve ordenar pela chave semântica, não pela posição casual do parâmetro. Cada indicador presente deve reutilizar `components/indicator.html`: rótulo, valor e nota na coluna textual à esquerda; ícone contextual de 24 × 24 px à direita, alinhado ao topo. A caixa usa fundo `--ds-semantic-color-surface-card`, borda `--ds-semantic-color-border-subtle` e raio `--ds-semantic-radius-lg`; rótulos, valores e notas usam `--ds-semantic-font-family-body`. Não exibir indicador baseado em suposição, dado irrelevante ou informação sem utilidade para a decisão do visitante.
+Os indicadores principais de referência são **Duração estimada**, **Funcionamento**, **Quando visitar** e **Ingresso/custo**. Eles não são campos compulsórios. Manter esta ordem relativa quando mais de um for exibido, independentemente da ordem em que os parâmetros `stat1`–`stat5` forem declarados na chamada Liquid. A ordenação da coleção é responsabilidade do componente de domínio `trip/experience-card.html`, que seleciona os indicadores pela chave semântica; `components/indicator.html` apenas renderiza cada indicador individual e não ordena coleções. Cada indicador presente deve reutilizar `components/indicator.html`: rótulo, valor e nota na coluna textual à esquerda; ícone contextual de 24 × 24 px à direita, alinhado ao topo. A caixa usa fundo `--ds-semantic-color-surface-card`, borda `--ds-semantic-color-border-subtle` e raio `--ds-semantic-radius-lg`; rótulos, valores e notas usam `--ds-semantic-font-family-body`. Não exibir indicador baseado em suposição, dado irrelevante ou informação sem utilidade para a decisão do visitante.
 
 **Esforço físico é um quinto indicador opcional**, depois de duração, funcionamento, sazonalidade e ingresso/custo. Exibi-lo somente quando ajudar a avaliar a viabilidade ou o preparo da visita; usar `footsteps.svg` e o componente compartilhado `components/indicator.html`. Informar caminhada, escadas, inclinações, piso, exposição climática e acessibilidade no valor/nota ou nas informações complementares. Não duplicar no disclosure o que já estiver no indicador; manter detalhes adicionais quando trouxerem contexto útil.
 
 
 ### 4.2.1 Verificação de consistência entre chamadas e renderização
 
-A ordem dos indicadores é responsabilidade do componente, não de cada autor de roteiro. Ao migrar ou revisar um destino:
+A ordenação da coleção é responsabilidade de `trip/experience-card.html`; `components/indicator.html` é somente o renderizador visual unitário. Ao migrar ou revisar um destino:
 - conferir todas as chamadas de `experience-card.html` no roteiro e comparar os rótulos e valores com a ordem renderizada;
 - não considerar a chamada correta apenas porque os parâmetros estão preenchidos: a ordem visual final deve obedecer ao contrato semântico;
 - usar o mesmo include compartilhado para todos os indicadores; nunca inserir HTML de indicador diretamente no roteiro;
