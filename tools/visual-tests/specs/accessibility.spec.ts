@@ -150,9 +150,11 @@ test('Egypt and Morocco: all six trip indicators and public budget summaries are
 
     const facts = page.locator('.trip-facts');
     await expect(facts).toBeVisible();
-    const indicators = facts.locator('.atlas-indicator');
-    await expect(indicators).toHaveCount(6);
-    await expect(indicators.locator('.atlas-indicator__label')).toHaveText([
+    const generalFacts = facts.locator('.trip-fact');
+    const financial = facts.locator('.financial-indicator');
+    await expect(generalFacts).toHaveCount(5);
+    await expect(financial).toHaveCount(1);
+    await expect(facts.locator('.trip-fact__label, .financial-indicator__label')).toHaveText([
       'Duração total',
       'Hospedagem',
       'Cidades-base',
@@ -160,7 +162,12 @@ test('Egypt and Morocco: all six trip indicators and public budget summaries are
       'Origem e retorno',
       'Orçamento · 2 pessoas',
     ]);
-    await expect(indicators.locator('.atlas-indicator__value')).toHaveText(target.values);
+    await expect(facts.locator('.trip-fact__value, .financial-indicator__value')).toHaveText(target.values);
+    const factIcons = facts.locator('.trip-fact__icon, .financial-indicator__icon');
+    await expect(factIcons).toHaveCount(6);
+    await expect.poll(async () => factIcons.evaluateAll((icons) =>
+      icons.every((icon) => icon instanceof HTMLImageElement && icon.complete && icon.naturalWidth > 0)
+    )).toBe(true);
 
     await expect(page.locator('.seasonal-comparison')).toBeVisible();
 
