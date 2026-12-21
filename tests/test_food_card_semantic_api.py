@@ -64,6 +64,14 @@ def test_food_card_renderer_uses_only_semantic_metadata_and_subsections():
     assert caution < disclosure, "alertas alimentares devem vir antes do disclosure"
 
 
+def test_normative_contract_defines_the_metadata_collection():
+    contract = (ROOT / "docs" / "Contratos_Semanticos_Componentes.md").read_text(encoding="utf-8")
+    assert "**Versão:** 1.2" in contract
+    assert "A coleção obrigatória `metadata` contém três registros nomeados" in contract
+    assert "Exatamente um entre `id=consumption_moment`" in contract
+    assert "`sources_content`" in contract
+
+
 def test_food_card_renderer_restricts_heading_levels_and_omits_blank_optional_content():
     renderer = (ROOT / "_includes" / "trip" / "food-card.html").read_text(encoding="utf-8")
     assert '{%- assign heading_level = 5 -%}' in renderer
