@@ -19,19 +19,6 @@ def all_trip_sources() -> list[tuple[Path, str]]:
     return [(path, path.read_text(encoding="utf-8")) for path in sorted(TRIPS.glob("*.md"))]
 
 
-def test_food_cards_use_one_stable_subsection_vocabulary():
-    cards = [
-        block
-        for _, source in all_trip_sources()
-        for block in include_blocks(source, "food-card")
-    ]
-    assert cards, "Expected at least one FoodCard in trip sources"
-    for card in cards:
-        assert field_values(card, "detail1_title") == ["Composição"]
-        assert field_values(card, "detail2_title") == ["Consumo e experiência"]
-        assert field_values(card, "where_title") == ["Onde encontrar"]
-
-
 def test_restaurant_cards_use_semantic_fields_and_fixed_order():
     cards = [
         block

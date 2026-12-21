@@ -16,7 +16,7 @@ class FoodCardFallbackContractTests(unittest.TestCase):
         cls.placeholder = PLACEHOLDER.read_text(encoding="utf-8")
 
     def test_missing_photo_renders_local_decorative_fallback(self):
-        self.assertIn("{% if include.image %}", self.template)
+        self.assertIn("{% if include.image != blank %}", self.template)
         self.assertIn(
             '<figure class="food-card__photo food-card__photo--fallback" aria-hidden="true">',
             self.template,

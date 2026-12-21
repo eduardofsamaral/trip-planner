@@ -6,8 +6,8 @@ permalink: /metodo/contratos-semanticos-componentes/
 
 # Contratos Semânticos dos Componentes de Domínio
 
-**Versão:** 1.1  
-**Estado:** contrato-alvo aprovado; RestaurantCard implementado; StayCard em validação de implementação; ExperienceCard, VisitCard e FoodCard aguardam migração semântica.
+**Versão:** 1.2  
+**Estado:** APIs semânticas implementadas para RestaurantCard, StayCard, ExperienceCard, VisitCard e FoodCard; RegionCard e VisaCard preservam os contratos definidos neste documento.
 
 Este documento define as APIs semânticas dos componentes de domínio. A presença de um campo aqui não significa que o renderer já o consuma.
 
@@ -94,7 +94,16 @@ O componente representa exclusivamente prato ou bebida. O argumento type="dish" 
 | where_to_find_content | Onde encontrar |
 | sources_content | Fontes e canais |
 
-Os blocos são opcionais e a ordem é controlada pelo componente. Alergênicos, restrições e riscos alimentares permanecem em alerta visível no fluxo principal, fora de conteúdo recolhível. Metadados compactos migram para uma coleção sem posições fixas; o nome e esquema definitivos da coleção serão validados no desenho de implementação. Não usar fact1…factN. Onde encontrar e fontes/canais são blocos distintos.
+Os blocos são opcionais e a ordem é controlada pelo componente. Alergênicos, restrições e riscos alimentares permanecem em alerta visível no fluxo principal, fora de conteúdo recolhível.
+
+A coleção obrigatória `metadata` contém três registros nomeados, nesta ordem:
+1. `id=profile` — perfil/tipo do prato ou bebida.
+2. Exatamente um entre `id=consumption_moment` — momento de consumo — e `id=experience_context` — contexto de experiência.
+3. `id=destination_context` — relação com cidade, região ou destino.
+
+Cada registro exige `id` e `value`; `icon` é opcional. Os rótulos são definidos pelo componente, não pelo chamador. `consumption_moment` usa o ícone semântico `meal-time.svg`; `experience_context` pode não ter ícone. A coleção é serializada em captura Liquid no corpo do roteiro, com propriedades nomeadas separadas por `|` e registros separados por `||`; os valores não podem conter esses delimitadores. Não usar `fact1…factN` nem transferir conteúdo editorial para front matter ou `_data`.
+
+Onde encontrar e fontes/canais são blocos distintos. Links e referências que sustentam a informação devem permanecer em `sources_content`, com rótulo reconhecível e URL original.
 
 ## 6. RestaurantCard — restaurante
 
