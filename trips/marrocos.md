@@ -1912,10 +1912,10 @@ Usar como bloco urbano no Dia 16, após a chegada desde Rabat. O Dia 17 fica res
   <p>Março–abril também é adequado; atenção a vento, areia e noites frias.</p>
   <span class="seasonal-comparison__status">Alternativa viável</span>
 </div>
-<div class="seasonal-comparison__item seasonal-comparison__item--winner">
+<div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/calendar-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Lotação e custos</h4></div>
   <p>Feriados e férias europeias podem pressionar voos e riads.</p>
-  <span class="seasonal-comparison__advantage">Sem vantagem demonstrada para o outono</span>
+  <span class="seasonal-comparison__status">Sem vantagem comprovada</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Orçamento do casal</h4></div>
