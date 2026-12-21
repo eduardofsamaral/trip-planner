@@ -205,27 +205,33 @@ def test_egypt_flight_options_show_routes_stops_and_research_limits():
     assert "self-transfer" in egypt.lower()
 
 
-def test_egypt_seasonal_comparison_uses_shared_visual_component_and_preserves_financial_detail():
+def test_egypt_seasonal_comparison_is_public_inside_budget_section_and_keeps_calculation_internal():
     content = Path("trips/egito.md").read_text(encoding="utf-8")
-    assert "#### Comparativo sazonal — fevereiro–março de 2027 x outubro–novembro de 2027" in content
-    assert "{% include trip/seasonal-comparison.html" in content
-    assert 'primary_title="Fevereiro–março/2027"' in content
-    assert 'alternative_title="Outubro–novembro/2027"' in content
-    assert "Ramadã esperado" in content
-    assert "Khamsin" in content
-    assert "Novembro oferece conforto térmico superior em Luxor, Aswan e Abu Simbel" in content
-    assert "Tabela histórica de provisões por temporada" in content
-    assert "R$ 37.200–54.000" in content
-    assert "R$ 38.100–55.700" in content
-    seasonal_start = content.index("<!-- PUBLIC:START -->", content.index("#### Comparativo sazonal — fevereiro–março de 2027 x outubro–novembro de 2027") - 40)
-    seasonal_end = content.index("<!-- PUBLIC:END -->", seasonal_start)
-    assert seasonal_start < content.index("{% include trip/seasonal-comparison.html", seasonal_start) < seasonal_end
-    assert "wind.svg" not in content
-    budget_heading = content.index("### 15. Orçamento detalhado e premissas")
+    budget_heading = content.index("## Orçamento")
     public_start = content.rindex("<!-- PUBLIC:START -->", 0, budget_heading)
     public_end = content.index("<!-- PUBLIC:END -->", budget_heading)
+    public_budget = content[budget_heading:public_end]
+    internal_heading = content.index("### 15. Orçamento detalhado e premissas")
+    internal_budget = content[internal_heading:]
+
     assert public_start < budget_heading < public_end
-    assert content.index("#### Comparativo sazonal", budget_heading) < public_end
+    assert "#### Comparativo sazonal" in public_budget
+    assert "{% include trip/seasonal-comparison.html" in public_budget
+    assert "R$ 37.200–54.000" in public_budget
+    assert "R$ 38.100–55.700" in public_budget
+    assert "Orçamento do casal" in public_budget
+    assert "Ramadã esperado" in public_budget
+    assert "Khamsin" in public_budget
+    assert "Novembro oferece conforto térmico superior em Luxor, Aswan e Abu Simbel" in public_budget
+    assert "Orçamento individual — Egito" not in public_budget
+    assert "Orçamento principal — fevereiro–março de 2027" not in public_budget
+    assert internal_heading > public_end
+    assert "Orçamento principal — fevereiro–março de 2027" in internal_budget
+    assert "Memória de cálculo sazonal — cenário alternativo direcional, não cotação" in internal_budget
+    assert "R$ 37.200–54.000" in internal_budget
+    assert "R$ 38.100–55.700" in internal_budget
+    assert "A faixa principal corresponde à estimativa de planejamento apresentada no resumo público" in internal_budget
+    assert "wind.svg" not in content
 
 
 def test_morocco_budget_is_a_concise_public_section_with_visual_summary_first():
