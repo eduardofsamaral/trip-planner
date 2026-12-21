@@ -228,7 +228,7 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn("16 noites no destino", self.trip)
         self.assertIn("18 dias-base", self.trip)
         self.assertIn("dias 19–20 são contingências opcionais", self.trip)
-        self.assertIn("Orçamento pendente de recálculo", self.trip)
+        self.assertIn("Total pendente de cotação do circuito de 5 dias/4 noites", self.trip)
         self.assertIn("Orçamento anterior suspenso até cotação", self.trip)
         self.assertNotIn("Orçamento-base pendente de revisão", self.trip)
 
