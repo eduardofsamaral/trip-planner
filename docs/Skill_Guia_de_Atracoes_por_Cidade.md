@@ -6,7 +6,7 @@ permalink: /metodo/atracoes/
 
 # Skill — Guia de Atrações por Cidade
 
-**Versão:** 2.12  
+**Versão:** 2.13  
 **Finalidade:** pesquisar, selecionar, classificar e documentar atrações culturais, históricas, arquitetônicas, naturais e de lazer de qualquer cidade, com informação prática verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma Skill de planejamento de viagens. Não pressupõe que exista uma viagem, roteiro ou reserva.
@@ -336,6 +336,10 @@ Descrever acessibilidade com precisão: acessibilidade do edifício não garante
 - **1.2 — 14/12/2026:** estabelecido padrão visual obrigatório dos cards de atração, com fotografia antes da descrição integral, quatro indicadores com ícones contextuais de 24 px e detalhamento em cards de largura total em coluna única; incluídos fallbacks explícitos para esforço, sazonalidade e tarifa não confirmados.
 
 **Uso:** informe a cidade e, se desejar, o país, o recorte geográfico ou os interesses prioritários. A Skill pode ser utilizada sem qualquer planejamento de viagem associado.
+
+### API semântica do ExperienceCard
+
+A chamada deve seguir [Contratos Semânticos dos Componentes de Domínio](./Contratos_Semanticos_Componentes.md#3-experiencecard--atração-ou-experiência). Não usar slots statN ou detailN. As subseções são campos de conteúdo opcionais; indicadores são uma coleção variável identificada semanticamente. O renderer define títulos, ícones e ordem. Prioridade, evidência, estado operacional e alertas não são intercambiáveis.
 
 ### Contrato fixo de subseções de atrações
 
