@@ -717,40 +717,45 @@ id=physical_effort|value=Moderado (estimativa)|note=Pátios, edifícios e circul
 #### Bate-voltas e excursões desde Cairo/Gizé
 
 {% capture saqqara_transport %}
-<div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚐</span><div><h5>Cairo/Gizé → Saqqara → Mênfis → Cairo/Gizé</h5><span class="transport-card__subtitle">Comparação de transporte · circuito de dia inteiro</span></div></div>
-  <div class="transport-options" aria-label="Alternativas de transporte para Saqqara e Mênfis">
-    <article class="transport-option transport-option--preferred">
-      <div class="transport-option__top"><strong>Motorista privado com espera</strong><span class="transport-option__tag">Preferencial</span></div>
-      <div class="transport-option__duration">Dia contratado, com roteiro fechado</div>
-      <p>É a opção com melhor controle de sequência, tempo em cada sítio e retorno à hospedagem. Solicitar preço total com veículo, combustível, estacionamento, espera, guia e eventuais taxas discriminados.</p>
-    </article>
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Excursão organizada compartilhada</strong><span class="transport-option__tag">Alternativa de custo</span></div>
-      <p>Pode reduzir o custo por pessoa, mas confirmar tamanho do grupo, ordem das paradas, duração efetiva em Saqqara, inclusão de Mênfis, ingressos, almoço, pickup e cancelamento.</p>
-    </article>
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Aplicativos/táxis por trecho</strong><span class="transport-option__tag">Flexibilidade com risco</span></div>
-      <p>Podem atender aos deslocamentos, mas exigem sinal e coordenação de espera. Não presumir disponibilidade imediata em Mit Rahina; combinar retorno antes de iniciar a visita.</p>
-    </article>
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Transporte público combinado</strong><span class="transport-option__tag">Não recomendado</span></div>
-      <p>A sucessão de linhas, estações e táxis locais tende a consumir tempo e torna incerto o retorno no mesmo dia. Não usar como premissa para cumprir os dois sítios no mesmo roteiro.</p>
-    </article>
-  </div>
-  <p class="transport-card__note"><strong>Antes de contratar:</strong> confirmar por escrito pickup, sequência, duração em cada sítio, ingressos incluídos, tempo de espera, retorno ao hotel, preço total e cancelamento. Não acrescentar Dahshur sem reavaliar o dia.</p>
-</div>
+id=saqqara_transport_option_01|mode=private_driver|title=Motorista privado com espera|status=preferred|label=Preferencial|duration=Dia contratado, com roteiro fechado|notes=É a opção com melhor controle de sequência, tempo em cada sítio e retorno à hospedagem. Solicitar preço total com veículo, combustível, estacionamento, espera, guia e eventuais taxas discriminados.
+||
+id=saqqara_transport_option_02|mode=shared_excursion|title=Excursão organizada compartilhada|status=alternative|label=Alternativa de custo|notes=Pode reduzir o custo por pessoa, mas confirmar tamanho do grupo, ordem das paradas, duração efetiva em Saqqara, inclusão de Mênfis, ingressos, almoço, pickup e cancelamento.
+||
+id=saqqara_transport_option_03|mode=taxi_or_app|title=Aplicativos/táxis por trecho|status=alternative|label=Flexibilidade com risco|notes=Podem atender aos deslocamentos, mas exigem sinal e coordenação de espera. Não presumir disponibilidade imediata em Mit Rahina; combinar retorno antes de iniciar a visita.
+||
+id=saqqara_transport_option_04|mode=public_transport|title=Transporte público combinado|status=not_recommended|label=Não recomendado|notes=A sucessão de linhas, estações e táxis locais tende a consumir tempo e torna incerto o retorno no mesmo dia. Não usar como premissa para cumprir os dois sítios no mesmo roteiro.
 {% endcapture %}
 
 {% capture saqqara_summary %}
+<p><strong>Dinâmica logística:</strong> Bate-volta · retorno à mesma hospedagem</p>
 A necrópole de Saqqara e o Museu a Céu Aberto de Mênfis ficam ao sul do Cairo e funcionam como um circuito de dia inteiro. Saqqara exige tempo para percorrer áreas dispersas; Mênfis é uma parada menor, mas acrescenta outro ingresso e deslocamento local.
 {% endcapture %}
-{% capture saqqara_details %}
+{% capture visit_saqqara_memphis_route %}
 <p><strong>Roteiro recomendado:</strong> saída cedo do hotel; Saqqara primeiro, com complexo de Djoser, áreas funerárias e Museu Imhotep; depois Mit Rahina/Mênfis; retorno à mesma hospedagem. Reservar aproximadamente 3–4 h em Saqqara e cerca de 45–75 min em Mênfis, além dos deslocamentos. A ordem pode mudar conforme horário, acesso e orientação local.</p>
+{% endcapture %}
+
+{% capture visit_saqqara_memphis_alternatives %}
 <p>As modalidades de transporte, suas diferenças de custo e flexibilidade e os riscos de retorno estão comparados no quadro de transporte desta ficha. Para o dia-base, privilegiar uma opção com sequência reservada e espera confirmada.</p>
+{% endcapture %}
+
+{% capture visit_saqqara_memphis_operating %}
 <p><strong>Ingressos:</strong> o bilhete inclusivo de Saqqara publicado pelo Ministério custa EGP 1.400 por adulto estrangeiro e inclui área, Museu Imhotep e tumbas especificadas na página oficial. Mênfis aparece a EGP 200 por adulto estrangeiro no portal oficial. Provisão-base: EGP 1.600 por pessoa (EGP 3.200 para duas), sem transporte, guia, alimentação ou estacionamento. Confirmar no checkout o escopo e tarifas vigentes; não presumir que o ingresso de Saqqara cubra Mênfis.</p>
-<p><strong>Cuidados e calendário:</strong> os sítios são expostos ao sol e Saqqara é extensa; levar água, proteção solar e calçado firme. Confirmar pickup, ordem, tempo de espera, inclusões, cancelamento e retorno ao hotel. A visita já ocupa um dia próprio no calendário-base; não acrescentar Dahshur automaticamente.</p>
+
 <p><strong>Funcionamento:</strong> Saqqara 08h–16h, diariamente, conforme o Ministério. O portal oficial de Mênfis indica entrada a partir de 08h e última entrada às 16h. Planejar chegada com antecedência e reconfirmar antes da viagem.</p>
+
+<p><strong>Observação sobre a modalidade:</strong> Confirmar roteiro, espera, ingressos e retorno</p>
+
+<p><strong>Observação sobre a duração:</strong> Estimativa com 3–4 h em Saqqara, parada em Mênfis e trânsito variável</p>
+{% endcapture %}
+
+{% capture visit_saqqara_memphis_precautions %}
+<p><strong>Cuidados e calendário:</strong> os sítios são expostos ao sol e Saqqara é extensa; levar água, proteção solar e calçado firme. Confirmar pickup, ordem, tempo de espera, inclusões, cancelamento e retorno ao hotel. </p>
+
+<strong>Antes de contratar:</strong> confirmar por escrito pickup, sequência, duração em cada sítio, ingressos incluídos, tempo de espera, retorno ao hotel, preço total e cancelamento. Não acrescentar Dahshur sem reavaliar o dia.
+{% endcapture %}
+
+{% capture visit_saqqara_memphis_itinerary %}
+<p><strong>Integração ao roteiro:</strong> A visita já ocupa um dia próprio no calendário-base; não acrescentar Dahshur automaticamente.</p>
 {% endcapture %}
 {% include trip/visit-card.html
   id="saqqara-memphis-visit"
@@ -759,24 +764,20 @@ A necrópole de Saqqara e o Museu a Céu Aberto de Mênfis ficam ao sul do Cairo
   title="Saqqara e Mênfis"
   description="Necrópole de Djoser e vestígios da antiga capital egípcia, desde Cairo/Gizé."
   route="Cairo/Gizé → Saqqara → Mênfis → Cairo/Gizé"
-  stat1_label="Dinâmica logística"
-  stat1_icon="/assets/icons/route.svg"
-  stat1_value="Bate-volta · retorno à mesma hospedagem"
-  stat2_label="Duração porta a porta"
-  stat2_icon="/assets/icons/timer.svg"
-  stat2_value="Cerca de 7–9 h"
-  stat2_note="Estimativa com 3–4 h em Saqqara, parada em Mênfis e trânsito variável"
-  stat3_label="Origem"
-  stat3_icon="/assets/icons/map-pin.svg"
-  stat3_value="Cairo/Gizé"
-  stat4_label="Modalidade de referência"
-  stat4_icon="/assets/icons/car.svg"
-  stat4_value="Motorista privado ou excursão organizada"
-  stat4_note="Confirmar roteiro, espera, ingressos e retorno"
   summary=saqqara_summary
-  transport_content=saqqara_transport
-  detail1_title="Percurso, alternativas e condições"
-  detail1_content=saqqara_details
+  origin="Cairo/Gizé"
+  destination="Saqqara e Mênfis"
+  duration="Cerca de 7–9 h"
+  duration_label="Duração porta a porta"
+  travel_mode="Motorista privado ou excursão organizada"
+  transport_options=saqqara_transport
+  transport_icon="🚐"
+  transport_context="Comparação de transporte · circuito de dia inteiro"
+  route_content=visit_saqqara_memphis_route
+  alternatives_content=visit_saqqara_memphis_alternatives
+  operating_conditions_content=visit_saqqara_memphis_operating
+  precautions_content=visit_saqqara_memphis_precautions
+  itinerary_fit_content=visit_saqqara_memphis_itinerary
 %}
 
 {% capture attraction_3_caption %}
@@ -1079,46 +1080,38 @@ id=physical_effort|value=Moderado|note=Barco obrigatório, escadas, embarcadouro
 #### Bate-voltas e excursões desde Aswan
 
 {% capture abu_transport %}
-<div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚌</span><div><h5>Aswan → Abu Simbel → Aswan</h5><span class="transport-card__subtitle">Comparação de transporte · excursão opcional de dia inteiro</span></div><span class="transport-card__status transport-card__status--review">Operação a confirmar</span></div>
-  <div class="transport-options" aria-label="Alternativas para visitar Abu Simbel desde Aswan">
-    <article class="transport-option transport-option--preferred">
-      <div class="transport-option__top"><strong>Excursão rodoviária compartilhada</strong><span class="transport-option__tag">Referência do roteiro</span></div>
-      <div class="transport-option__duration">Cerca de 10 h no total</div>
-      <p>É a premissa atual. Procurar operador com pickup no hotel, ida e volta, horários definidos e confirmação explícita sobre ingresso, guia, bagagem e cancelamento.</p>
-    </article>
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Transfer rodoviário privado</strong><span class="transport-option__tag">Alternativa flexível</span></div>
-      <div class="transport-option__duration">3–3,5 h por trecho, mais visita</div>
-      <p>Permite maior controle de horário e ritmo, mas exige cotação específica e confirmação de motorista, veículo, autorizações, espera no local e retorno a Aswan.</p>
-    </article>
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Pernoite em Abu Simbel</strong><span class="transport-option__tag">Alternativa não aprovada</span></div>
-      <div class="transport-option__duration">1 noite adicional ou realocada</div>
-      <p>Pode reduzir a pressão de uma excursão longa no mesmo dia. Exigiria estudar hospedagem e transporte de retorno, substituindo uma noite de Aswan; não alterar o calendário sem validar ambos.</p>
-    </article>
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Opção aérea</strong><span class="transport-option__tag">Disponibilidade a verificar</span></div>
-      <p>Não é premissa do roteiro. Só considerar se houver ida e volta compatíveis com a data, traslados entre aeroporto e templos e tempo útil suficiente no sítio. Não presumir voo direto Abu Simbel–Cairo; qualquer retorno deve ser planejado via Aswan.</p>
-    </article>
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Ônibus público</strong><span class="transport-option__tag">Somente após confirmação</span></div>
-      <p>Antes de considerar, confirmar horários de ida e volta, política para visitantes estrangeiros, acesso à hospedagem e tempo disponível no sítio. Não presumir retorno flexível.</p>
-    </article>
-  </div>
-  <p class="transport-card__note"><strong>Impacto no calendário:</strong> excursão compartilhada permanece como referência, ainda sujeita à confirmação. O dia seguinte em Aswan continua reservado para recuperação e margem. Não combinar Abu Simbel, outro deslocamento longo e voo internacional no mesmo dia.</p>
-</div>
+id=abu_transport_option_01|mode=shared_excursion|title=Excursão rodoviária compartilhada|status=preferred|label=Referência do roteiro|duration=Cerca de 10 h no total|notes=É a premissa atual. Procurar operador com pickup no hotel, ida e volta, horários definidos e confirmação explícita sobre ingresso, guia, bagagem e cancelamento.
+||
+id=abu_transport_option_02|mode=other|title=Transfer rodoviário privado|status=alternative|label=Alternativa flexível|duration=3–3,5 h por trecho, mais visita|notes=Permite maior controle de horário e ritmo, mas exige cotação específica e confirmação de motorista, veículo, autorizações, espera no local e retorno a Aswan.
+||
+id=abu_transport_option_03|mode=overnight|title=Pernoite em Abu Simbel|status=not_approved|label=Alternativa não aprovada|duration=1 noite adicional ou realocada|notes=Pode reduzir a pressão de uma excursão longa no mesmo dia. Exigiria estudar hospedagem e transporte de retorno, substituindo uma noite de Aswan; não alterar o calendário sem validar ambos.
+||
+id=abu_transport_option_04|mode=air|title=Opção aérea|status=unconfirmed|label=Disponibilidade a verificar|notes=Não é premissa do roteiro. Só considerar se houver ida e volta compatíveis com a data, traslados entre aeroporto e templos e tempo útil suficiente no sítio. Não presumir voo direto Abu Simbel–Cairo; qualquer retorno deve ser planejado via Aswan.
+||
+id=abu_transport_option_05|mode=bus|title=Ônibus público|status=conditional|label=Somente após confirmação|notes=Antes de considerar, confirmar horários de ida e volta, política para visitantes estrangeiros, acesso à hospedagem e tempo disponível no sítio. Não presumir retorno flexível.
 {% endcapture %}
 
 {% capture abu_logistics_summary %}
+<p><strong>Dinâmica logística:</strong> Bate-volta · retorno à mesma hospedagem</p>
 Abu Simbel fica a aproximadamente **280–300 km de Aswan**. O percurso rodoviário leva cerca de **3–3,5 h por trecho**; a excursão compartilhada pesquisada anuncia aproximadamente **10 h no total**. É uma jornada longa, com saída muito cedo: reservar o dia inteiro e não combinar outra atração.
 {% endcapture %}
-{% capture abu_before_booking %}
+{% capture visit_abu_simbel_operating %}
+<p><strong>Observação sobre a modalidade:</strong> Operação e disponibilidade a confirmar</p>
+
+<p><strong>Observação sobre a duração:</strong> Jornada estimada; confirmar com o operador</p>
+{% endcapture %}
+
+{% capture visit_abu_simbel_precautions %}
 <ul>
 <li>Confirmar por escrito pickup, ponto de embarque, duração real, ingresso, guia, bagagem, horário de retorno e política de cancelamento.</li>
 <li>Levar passaporte e reconfirmar checkpoints, instruções locais, regras de acesso, horários e condições de segurança pouco antes do deslocamento.</li>
 </ul>
+{% endcapture %}
+
+{% capture visit_abu_simbel_itinerary %}
 <p><strong>Impacto no calendário:</strong> a excursão compartilhada permanece como referência de planejamento, ainda sujeita à confirmação do operador. O dia seguinte em Aswan continua reservado para recuperação e margem. Não combinar Abu Simbel, outro deslocamento longo e voo internacional no mesmo dia.</p>
+
+<strong>Impacto no calendário:</strong> excursão compartilhada permanece como referência, ainda sujeita à confirmação. O dia seguinte em Aswan continua reservado para recuperação e margem. Não combinar Abu Simbel, outro deslocamento longo e voo internacional no mesmo dia.
 {% endcapture %}
 {% include trip/visit-card.html
   id="abu-simbel-visit"
@@ -1127,24 +1120,19 @@ Abu Simbel fica a aproximadamente **280–300 km de Aswan**. O percurso rodoviá
   title="Abu Simbel"
   description="Templos de Ramsés II e Nefertari, a partir de Aswan."
   route="Aswan → Abu Simbel → Aswan"
-  stat1_label="Dinâmica logística"
-  stat1_icon="/assets/icons/route.svg"
-  stat1_value="Bate-volta · retorno à mesma hospedagem"
-  stat2_label="Duração porta a porta"
-  stat2_icon="/assets/icons/timer.svg"
-  stat2_value="Cerca de 10 h"
-  stat2_note="Jornada estimada; confirmar com o operador"
-  stat3_label="Origem"
-  stat3_icon="/assets/icons/map-pin.svg"
-  stat3_value="Aswan"
-  stat4_label="Modalidade de referência"
-  stat4_icon="/assets/icons/bus.svg"
-  stat4_value="Excursão rodoviária compartilhada"
-  stat4_note="Operação e disponibilidade a confirmar"
   summary=abu_logistics_summary
-  transport_content=abu_transport
-  detail1_title="Percurso, alternativas e condições"
-  detail1_content=abu_before_booking
+  origin="Aswan"
+  destination="Abu Simbel"
+  duration="Cerca de 10 h"
+  duration_label="Duração porta a porta"
+  travel_mode="Excursão rodoviária compartilhada"
+  transport_options=abu_transport
+  transport_icon="🚌"
+  transport_context="Comparação de transporte · excursão opcional de dia inteiro"
+  operation_status="Operação a confirmar"
+  operating_conditions_content=visit_abu_simbel_operating
+  precautions_content=visit_abu_simbel_precautions
+  itinerary_fit_content=visit_abu_simbel_itinerary
 %}
 
 {% capture abu_caption %}
@@ -1198,43 +1186,48 @@ São mais lógicos como paradas de passagem no deslocamento Aswan–Luxor ou em 
 ##### Paradas opcionais no deslocamento entre bases
 
 {% capture edfu_komombo_transport %}
-<div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚗</span><div><h5>Aswan → Kom Ombo → Edfu → Luxor</h5><span class="transport-card__subtitle">Comparação de transporte · transferência entre bases com paradas</span></div><span class="transport-card__status transport-card__status--review">Operação e paradas a confirmar</span></div>
-  <div class="transport-options" aria-label="Alternativas para visitar Kom Ombo e Edfu no deslocamento de Aswan a Luxor">
-    <article class="transport-option transport-option--preferred">
-      <div class="transport-option__top"><strong>Transfer privado com motorista e espera</strong><span class="transport-option__tag">Mais aderente à visita dos dois templos</span></div>
-      <div class="transport-option__duration">Estimativa de 7–9 h porta a porta</div>
-      <p>Permite sair de Aswan com bagagem, visitar Kom Ombo primeiro e Edfu depois e terminar na hospedagem em Luxor. A estimativa considera cerca de 3,5 h de estrada sem paradas, aproximadamente 2,5–3 h de visitas e margens para embarque, alimentação e controles. Contratar como serviço unidirecional, com bagagem protegida e espera incluída.</p>
-    </article>
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Excursão privada organizada com drop-off em Luxor</strong><span class="transport-option__tag">Alternativa estruturada</span></div>
-      <p>Alguns operadores oferecem o percurso como passeio com traslado final em Luxor. Confirmar que não é um tour circular com retorno a Aswan, que as duas entradas estão incluídas ou discriminadas e que a hospedagem em Luxor é o ponto final contratado.</p>
-    </article>
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Trem direto Aswan–Luxor</strong><span class="transport-option__tag">Melhor para deslocamento sem visitas</span></div>
-      <p>É a alternativa a priorizar se o objetivo for chegar a Luxor com menor esforço e sem paradas turísticas. Não permite visitar os templos como parte do trajeto; não planejar desembarques improvisados em Edfu ou Kom Ombo sem bilhetes, bagagem e transporte local previamente organizados.</p>
-    </article>
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Cruzeiro pelo Nilo</strong><span class="transport-option__tag">Experiência de vários dias · exige replanejamento</span></div>
-      <p>Inclui navegação e escalas em templos conforme o itinerário do barco. Os programas usuais ocupam várias noites e têm dias/horários fixos; não é substituição simples do transfer de 05/03. Só considerar trocando noites e revendo toda a sequência, sem presumir disponibilidade ou paradas garantidas.</p>
-    </article>
-  </div>
-  <p class="transport-card__note"><strong>Antes de contratar:</strong> confirmar por escrito a ordem Kom Ombo → Edfu, duração e tempo de espera em cada templo, bagagem no veículo, água/almoço, ingressos, guia, permissões/controles, ponto de desembarque em Luxor, preço total e cancelamento. Não aceitar roteiro que termine com retorno a Aswan.</p>
-</div>
+id=edfu_komombo_transport_option_01|mode=private_transfer|title=Transfer privado com motorista e espera|status=preferred|label=Mais aderente à visita dos dois templos|duration=Estimativa de 7–9 h porta a porta|notes=Permite sair de Aswan com bagagem, visitar Kom Ombo primeiro e Edfu depois e terminar na hospedagem em Luxor. A estimativa considera cerca de 3,5 h de estrada sem paradas, aproximadamente 2,5–3 h de visitas e margens para embarque, alimentação e controles. Contratar como serviço unidirecional, com bagagem protegida e espera incluída.
+||
+id=edfu_komombo_transport_option_02|mode=organized_excursion|title=Excursão privada organizada com drop-off em Luxor|status=alternative|label=Alternativa estruturada|notes=Alguns operadores oferecem o percurso como passeio com traslado final em Luxor. Confirmar que não é um tour circular com retorno a Aswan, que as duas entradas estão incluídas ou discriminadas e que a hospedagem em Luxor é o ponto final contratado.
+||
+id=edfu_komombo_transport_option_03|mode=train|title=Trem direto Aswan–Luxor|status=alternative|label=Melhor para deslocamento sem visitas|notes=É a alternativa a priorizar se o objetivo for chegar a Luxor com menor esforço e sem paradas turísticas. Não permite visitar os templos como parte do trajeto; não planejar desembarques improvisados em Edfu ou Kom Ombo sem bilhetes, bagagem e transporte local previamente organizados.
+||
+id=edfu_komombo_transport_option_04|mode=cruise|title=Cruzeiro pelo Nilo|status=alternative|label=Experiência de vários dias · exige replanejamento|notes=Inclui navegação e escalas em templos conforme o itinerário do barco. Os programas usuais ocupam várias noites e têm dias/horários fixos; não é substituição simples do transfer de 05/03. Só considerar trocando noites e revendo toda a sequência, sem presumir disponibilidade ou paradas garantidas.
 {% endcapture %}
 
 {% capture edfu_komombo_summary %}
+<p><strong>Dinâmica logística:</strong> Transfer unidirecional com duas paradas</p>
 A transferência Aswan–Luxor pode ser transformada em um dia de patrimônio no caminho, visitando **Kom Ombo primeiro** e **Edfu depois**, sem regressar à cidade de origem. É uma alternativa opcional ao trem direto, não um bate-volta. A sequência preserva o sentido norte da viagem e termina na hospedagem em Luxor.
 {% endcapture %}
 
-{% capture edfu_komombo_details %}
+{% capture visit_edfu_kom_ombo_route %}
 <p><strong>Kom Ombo:</strong> templo duplo dedicado a Sobek e Haroeris, junto ao Nilo; reservar aproximadamente 45–75 min para o conjunto e o Museu do Crocodilo, conforme interesse e acesso no dia. O ingresso oficial consultado indica EGP 450 por adulto estrangeiro e inclui o Museu do Crocodilo; confirmar escopo no checkout.</p>
+
 <p><strong>Edfu:</strong> Templo de Hórus, um dos conjuntos ptolomaicos mais bem preservados do Egito. Reservar cerca de 1–1,5 h para pátio, pilone, salas hipostilas e santuário, além do traslado local entre estacionamento/centro e entrada quando necessário.</p>
+{% endcapture %}
+
+{% capture visit_edfu_kom_ombo_operating %}
 <p><strong>Ingressos de referência:</strong> Edfu EGP 550 + Kom Ombo EGP 450 = <strong>EGP 1.000 por pessoa</strong> (EGP 2.000 para duas pessoas), sem transporte, guia ou serviços adicionais. Valores publicados nos portais oficiais consultados em 17/12/2026; reconfirmar no checkout antes da viagem.</p>
+
 <p><strong>Horários e ordem:</strong> Edfu tem divergência entre páginas oficiais: o portal de venda indica início às 07h e última entrada às 16h; a página do Ministério lista abertura às 06h em domingos e quartas e às 07h nos demais dias, com fechamento às 17h. Kom Ombo aparece com início às 07h e última entrada às 20h no portal de venda; tabela ministerial consultada informa fechamento às 21h. Planejar Edfu como a parada limitante e chegar com margem; confirmar os horários efetivos na semana da visita.</p>
-<p><strong>Cuidados:</strong> levar passaportes, água, proteção solar e calçado firme. A retirada de bagagem deve ser possível durante as visitas e o veículo deve permanecer disponível; confirmar procedimentos de checkpoint, autorização do operador e seguro. Não deixar bagagem desacompanhada nem depender de táxi espontâneo entre a estação/centro e os templos.</p>
-<p><strong>Impacto no calendário:</strong> o dia 05/03/2027 já é a mudança de base Aswan–Luxor. A visita conjunta não acrescenta noite nem altera a sequência, mas transforma o deslocamento em dia longo. Se a cotação, horários ou operação não forem confirmados, manter o trem/transfer direto e visitar os templos em outra viagem; não comprimir a chegada nem as visitas de Luxor.</p>
+
 <p><strong>Fontes e reconfirmação:</strong> <a href="https://egymonuments.gov.eg/en/monuments/temple-of-edfu/">Ministério — Templo de Edfu</a> · <a href="https://egymonuments.com/details/Edfu">Portal oficial de ingressos — Edfu</a> · <a href="https://egymonuments.com/en/locations/details/KomOmboTemple">Portal oficial de ingressos — Kom Ombo</a> · <a href="https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf">Tabela ministerial de ingressos e horários (PDF)</a> · <a href="https://www.haqqitours.com/en/egypt/aswan/tours/private-edfu-and-kom-ombo-day-trip-with-transfer-to-luxor-from-aswan/">Exemplo de operador para transferência com paradas e drop-off em Luxor</a>. Consulta: 17/12/2026. Tarifas, horários, operação e autorizações devem ser reconfirmados antes da contratação.</p>
+
+<p><strong>Observação sobre a modalidade:</strong> Cotação e autorização operacional pendentes</p>
+
+<p><strong>Observação sobre a duração:</strong> Estimativa com visitas; sem paradas, estrada leva cerca de 3,5 h</p>
+
+<p>Bagagem segue no veículo; chegada final em Luxor</p>
+{% endcapture %}
+
+{% capture visit_edfu_kom_ombo_precautions %}
+<p><strong>Cuidados:</strong> levar passaportes, água, proteção solar e calçado firme. A retirada de bagagem deve ser possível durante as visitas e o veículo deve permanecer disponível; confirmar procedimentos de checkpoint, autorização do operador e seguro. Não deixar bagagem desacompanhada nem depender de táxi espontâneo entre a estação/centro e os templos.</p>
+
+<strong>Antes de contratar:</strong> confirmar por escrito a ordem Kom Ombo → Edfu, duração e tempo de espera em cada templo, bagagem no veículo, água/almoço, ingressos, guia, permissões/controles, ponto de desembarque em Luxor, preço total e cancelamento. Não aceitar roteiro que termine com retorno a Aswan.
+{% endcapture %}
+
+{% capture visit_edfu_kom_ombo_itinerary %}
+<p><strong>Impacto no calendário:</strong> o dia 05/03/2027 já é a mudança de base Aswan–Luxor. A visita conjunta não acrescenta noite nem altera a sequência, mas transforma o deslocamento em dia longo. Se a cotação, horários ou operação não forem confirmados, manter o trem/transfer direto e visitar os templos em outra viagem; não comprimir a chegada nem as visitas de Luxor.</p>
 {% endcapture %}
 
 {% include trip/visit-card.html
@@ -1244,25 +1237,20 @@ A transferência Aswan–Luxor pode ser transformada em um dia de patrimônio no
   title="Edfu e Kom Ombo"
   description="Dois templos no percurso entre Aswan e Luxor, sem retorno à base de origem."
   route="Aswan → Kom Ombo → Edfu → Luxor"
-  stat1_label="Dinâmica logística"
-  stat1_icon="/assets/icons/route.svg"
-  stat1_value="Transfer unidirecional com duas paradas"
-  stat1_note="Bagagem segue no veículo; chegada final em Luxor"
-  stat2_label="Duração porta a porta"
-  stat2_icon="/assets/icons/timer.svg"
-  stat2_value="Cerca de 7–9 h"
-  stat2_note="Estimativa com visitas; sem paradas, estrada leva cerca de 3,5 h"
-  stat3_label="Origem"
-  stat3_icon="/assets/icons/map-pin.svg"
-  stat3_value="Aswan"
-  stat4_label="Modalidade de referência"
-  stat4_icon="/assets/icons/car.svg"
-  stat4_value="Transfer privado com motorista e espera"
-  stat4_note="Cotação e autorização operacional pendentes"
   summary=edfu_komombo_summary
-  transport_content=edfu_komombo_transport
-  detail1_title="Percurso, alternativas e condições"
-  detail1_content=edfu_komombo_details
+  origin="Aswan"
+  destination="Luxor (via Kom Ombo e Edfu)"
+  duration="Cerca de 7–9 h"
+  duration_label="Duração porta a porta"
+  travel_mode="Transfer privado com motorista e espera"
+  transport_options=edfu_komombo_transport
+  transport_icon="🚗"
+  transport_context="Comparação de transporte · transferência entre bases com paradas"
+  operation_status="Operação e paradas a confirmar"
+  route_content=visit_edfu_kom_ombo_route
+  operating_conditions_content=visit_edfu_kom_ombo_operating
+  precautions_content=visit_edfu_kom_ombo_precautions
+  itinerary_fit_content=visit_edfu_kom_ombo_itinerary
 %}
 
 #### Gastronomia
@@ -1620,40 +1608,46 @@ id=physical_effort|value=Exigente|note=Terreno irregular, rampas, escadas e expo
 #### Bate-voltas e excursões desde Luxor
 
 {% capture dendera_transport %}
-<div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚗</span><div><h5>Luxor → Dendera / Abydos → Luxor</h5><span class="transport-card__subtitle">Comparação de transporte · visita isolada ou circuito combinado</span></div><span class="transport-card__status transport-card__status--review">Autorizações a confirmar</span></div>
-  <div class="transport-options" aria-label="Alternativas de transporte para Dendera e Abydos">
-    <article class="transport-option transport-option--preferred">
-      <div class="transport-option__top"><strong>Carro privado com motorista</strong><span class="transport-option__tag">Preferencial para Dendera</span></div>
-      <div class="transport-option__duration">Dendera: 5–6 h porta a porta · circuito combinado: 10–11 h</div>
-      <p>Para Dendera isolada, permite ida e retorno sem depender de conexões. Para Abydos + Dendera, só contratar operador experiente que confirme rota, permissões, checkpoints, veículo turístico autorizado, horários e retorno.</p>
-    </article>
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Excursão organizada / guia egiptólogo</strong><span class="transport-option__tag">Alternativa estruturada</span></div>
-      <p>Boa alternativa quando inclui pickup no hotel, entradas discriminadas, tempo de visita, guia, refeição, checkpoints e retorno. Para o circuito combinado, confirmar expressamente que ambas as visitas e a rota estão autorizadas.</p>
-    </article>
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Trem até Qena + táxi local (Dendera)</strong><span class="transport-option__tag">Condicional</span></div>
-      <p>Pode ser estudado para Dendera isolada, mas exige sincronizar trem de ida e volta e táxi entre Qena e o templo. Não há garantia de conexão imediata nem de transporte local na saída; não usar sem horários e retorno confirmados.</p>
-    </article>
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Transporte público independente até Abydos</strong><span class="transport-option__tag">Não recomendado</span></div>
-      <p>Conexões ferroviárias e táxis locais aumentam a incerteza em uma região com controles rodoviários. Não é alternativa adequada para combinar os dois templos e regressar a Luxor no mesmo dia.</p>
-    </article>
-  </div>
-  <p class="transport-card__note">Reconfirmar segurança e procedimentos de autorização com o operador e autoridades locais; levar passaportes e não improvisar desvios ou condução noturna. Abydos + Dendera não é recomendado no calendário atual.</p>
-</div>
+id=dendera_transport_option_01|mode=private_driver|title=Carro privado com motorista|status=preferred|label=Preferencial para Dendera|duration=Dendera: 5–6 h porta a porta · circuito combinado: 10–11 h|notes=Para Dendera isolada, permite ida e retorno sem depender de conexões. Para Abydos + Dendera, só contratar operador experiente que confirme rota, permissões, checkpoints, veículo turístico autorizado, horários e retorno.
+||
+id=dendera_transport_option_02|mode=organized_excursion|title=Excursão organizada / guia egiptólogo|status=alternative|label=Alternativa estruturada|notes=Boa alternativa quando inclui pickup no hotel, entradas discriminadas, tempo de visita, guia, refeição, checkpoints e retorno. Para o circuito combinado, confirmar expressamente que ambas as visitas e a rota estão autorizadas.
+||
+id=dendera_transport_option_03|mode=train|title=Trem até Qena + táxi local (Dendera)|status=conditional|label=Condicional|notes=Pode ser estudado para Dendera isolada, mas exige sincronizar trem de ida e volta e táxi entre Qena e o templo. Não há garantia de conexão imediata nem de transporte local na saída; não usar sem horários e retorno confirmados.
+||
+id=dendera_transport_option_04|mode=public_transport|title=Transporte público independente até Abydos|status=not_recommended|label=Não recomendado|notes=Conexões ferroviárias e táxis locais aumentam a incerteza em uma região com controles rodoviários. Não é alternativa adequada para combinar os dois templos e regressar a Luxor no mesmo dia.
 {% endcapture %}
 
 {% capture dendera_summary %}
+<p><strong>Dinâmica logística:</strong> Bate-volta · retorno à mesma hospedagem</p>
 Dendera é um bate-volta rodoviário desde Luxor, normalmente de meio dia longo. O Templo de Hathor merece tempo próprio para observar o salão hipostilo, os tetos astronômicos, capelas e áreas acessíveis no dia. O circuito combinado com Abydos é uma alternativa muito mais extensa, não uma extensão automática.
 {% endcapture %}
-{% capture dendera_details %}
+{% capture visit_dendera_abydos_route %}
 <p><strong>Dendera isoladamente:</strong> percurso aproximado de 60–75 km por sentido; reservar cerca de 1–1,5 h de estrada por trecho e 1,5–2 h no complexo. Provisão porta a porta: 5–6 h, variando conforme ponto de partida, trânsito, controles e tempo no local. É a configuração mais confortável e a única recomendável como excursão opcional na estadia atual.</p>
+{% endcapture %}
+
+{% capture visit_dendera_abydos_alternatives %}
 <p>As modalidades para Dendera isolada e para o circuito ampliado com Abydos estão comparadas no quadro de transporte desta ficha. A escolha deve ser condicionada à confirmação do veículo, das permissões aplicáveis e do retorno à hospedagem.</p>
-<p><strong>Ingresso:</strong> o Ministério publica EGP 300 por adulto estrangeiro para o templo; panorama do templo e serdab aparecem como adicionais de EGP 100 cada. O total com ambos seria EGP 500 por adulto, mas são opcionais e devem ser escolhidos conforme interesse e acesso no dia. Transporte, guia e estacionamento não estão incluídos.</p>
+
 <p><strong>Alternativa ampliada — Abydos + Dendera:</strong> circuito de aproximadamente 350–360 km, com cerca de 6 h de estrada e 1,5–2 h em cada templo; estimativa porta a porta de 10–11 h. A sequência usual é Luxor → Abydos → Dendera → Luxor, visitando primeiro o sítio mais distante. Pode haver checkpoints e exigência de coordenação/veículo turístico autorizado; levar passaporte. É cansativo e não recomendado para o calendário atual de três noites em Luxor. Só considerar substituindo o dia de Dendera isolada e após confirmação formal do operador e das autoridades locais.</p>
-<p><strong>Segurança e funcionamento:</strong> não improvisar condução independente em estrada rural. Usar operador licenciado e reconfirmar condições locais, controles e rota. O Ministério publica 07h–17h para Dendera; a plataforma oficial informa última entrada às 16h. Chegar com margem e verificar horários do dia.</p>
+{% endcapture %}
+
+{% capture visit_dendera_abydos_operating %}
+<p><strong>Ingresso:</strong> o Ministério publica EGP 300 por adulto estrangeiro para o templo; panorama do templo e serdab aparecem como adicionais de EGP 100 cada. O total com ambos seria EGP 500 por adulto, mas são opcionais e devem ser escolhidos conforme interesse e acesso no dia. Transporte, guia e estacionamento não estão incluídos.</p>
+
+<p><strong>Horários oficiais:</strong> O Ministério publica 07h–17h para Dendera; a plataforma oficial informa última entrada às 16h. Chegar com margem e verificar horários do dia.</p>
+
+<p><strong>Observação sobre a modalidade:</strong> Para o circuito combinado, exigir operador experiente e autorização confirmada</p>
+
+<p><strong>Observação sobre a duração:</strong> Abydos + Dendera: estimativa de 10–11 h</p>
+{% endcapture %}
+
+{% capture visit_dendera_abydos_precautions %}
+<p><strong>Segurança e funcionamento:</strong> não improvisar condução independente em estrada rural. Usar operador licenciado e reconfirmar condições locais, controles e rota. </p>
+
+Reconfirmar segurança e procedimentos de autorização com o operador e autoridades locais; levar passaportes e não improvisar desvios ou condução noturna. Abydos + Dendera não é recomendado no calendário atual.
+{% endcapture %}
+
+{% capture visit_dendera_abydos_itinerary %}
 <p><strong>Impacto no roteiro:</strong> Dendera não integra o calendário-base. Considerar apenas substituindo uma visita local ou acrescentando uma noite, sem comprimir Karnak, Templo de Luxor e margem oeste. O circuito Abydos + Dendera não deve ser adicionado ao roteiro atual sem reavaliar noites e recuperação.</p>
 {% endcapture %}
 {% include trip/visit-card.html
@@ -1663,24 +1657,21 @@ Dendera é um bate-volta rodoviário desde Luxor, normalmente de meio dia longo.
   title="Dendera e opção de Abydos"
   description="Templo de Hathor como visita principal; Abydos pode ser combinado apenas em uma jornada excepcionalmente longa."
   route="Luxor → Dendera → Luxor"
-  stat1_label="Dinâmica logística"
-  stat1_icon="/assets/icons/route.svg"
-  stat1_value="Bate-volta · retorno à mesma hospedagem"
-  stat2_label="Duração porta a porta"
-  stat2_icon="/assets/icons/timer.svg"
-  stat2_value="5–6 h · Dendera isolada"
-  stat2_note="Abydos + Dendera: estimativa de 10–11 h"
-  stat3_label="Origem"
-  stat3_icon="/assets/icons/map-pin.svg"
-  stat3_value="Luxor"
-  stat4_label="Modalidade de referência"
-  stat4_icon="/assets/icons/car.svg"
-  stat4_value="Transfer privado ou excursão organizada"
-  stat4_note="Para o circuito combinado, exigir operador experiente e autorização confirmada"
   summary=dendera_summary
-  transport_content=dendera_transport
-  detail1_title="Percurso, alternativas e condições"
-  detail1_content=dendera_details
+  origin="Luxor"
+  destination="Dendera (Abydos opcional)"
+  duration="5–6 h · Dendera isolada"
+  duration_label="Duração porta a porta"
+  travel_mode="Transfer privado ou excursão organizada"
+  transport_options=dendera_transport
+  transport_icon="🚗"
+  transport_context="Comparação de transporte · visita isolada ou circuito combinado"
+  operation_status="Autorizações a confirmar"
+  route_content=visit_dendera_abydos_route
+  alternatives_content=visit_dendera_abydos_alternatives
+  operating_conditions_content=visit_dendera_abydos_operating
+  precautions_content=visit_dendera_abydos_precautions
+  itinerary_fit_content=visit_dendera_abydos_itinerary
 %}
 
 #### Gastronomia
