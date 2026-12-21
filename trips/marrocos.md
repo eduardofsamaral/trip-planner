@@ -21,7 +21,7 @@ editorial_subtitle: "Entre o Atlas, as medinas e as dunas do Saara"
 editorial_summary: >-
   Marrakech, a travessia de cinco dias pelo Alto Atlas e Saara, Fez, Rabat e Casablanca em uma rota contínua. Essaouira e Chefchaouen permanecem extensões opcionais, fora do percurso-base.
 status_label: "Roteiro principal definido · operador e reservas pendentes"
-budget_note: "Estimativa preliminar de R$ 31.000–40.700 para duas pessoas, com contingência de 10%; padrão superior do circuito a confirmar."
+budget_note: "Estimativa preliminar de R$ 31.000–40.800 para duas pessoas, com contingência de 10%; padrão superior do circuito a confirmar."
 transport_summary:
   eyebrow: "Percurso principal · Recife e Marrocos"
   departure:
@@ -166,7 +166,7 @@ facts:
     note: "Chegada prevista por Marrakech (RAK) e retorno por Casablanca (CMN)"
   - key: "budget"
     label: "Orçamento · 2 pessoas"
-    value: "R$ 31.000–40.700"
+    value: "R$ 31.000–40.800"
     note: "Estimativa preliminar · inclui contingência de 10%"
 gallery:
   - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Koutoubia_Mosque_-_01.jpg?width=1200"
@@ -2060,12 +2060,12 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
 
 ### Orçamento
 
-<div class="trip-budget-panel"><div class="trip-budget-total"><span>ORÇAMENTO · 2 PESSOAS · ESTIMATIVA PRELIMINAR</span><strong>R$ 31.000–40.700</strong><small>16 noites no destino · inclui contingência de 10% · valores de planejamento, não cotações.</small></div>
+<div class="trip-budget-panel"><div class="trip-budget-total"><span>ORÇAMENTO · 2 PESSOAS · ESTIMATIVA PRELIMINAR</span><strong>R$ 31.000–40.800</strong><small>16 noites no destino · inclui contingência de 10% · valores de planejamento, não cotações.</small></div>
 <div class="trip-budget-grid">
 <article><span>Voos multi-city</span><strong>R$ 13.000–17.000</strong><small>REC–RAK / CMN–REC · provisão para duas pessoas</small></article>
 <article><span>Circuito compartilhado</span><strong>R$ 2.900–3.500</strong><small>5 dias / 4 noites · faixa-base publicada; padrão superior e banheiro privativo a confirmar</small></article>
 <article><span>Hospedagem</span><strong>R$ 5.760–7.800</strong><small>12 noites fora do circuito · estimativa anterior, reconfirmar</small></article>
-<article><span>Alimentação</span><strong>R$ 3.400–3.800</strong><small>Duas pessoas · 12 noites fora do pacote e almoços durante o circuito</small></article>
+<article><span>Alimentação</span><strong>R$ 3.400–3.900</strong><small>Duas pessoas · 12 noites fora do pacote e almoços durante o circuito</small></article>
 <article><span>Trens e mobilidade</span><strong>R$ 900–1.500</strong><small>Fez–Rabat–Casablanca e transporte urbano</small></article>
 <article><span>Atrações</span><strong>R$ 1.100–1.300</strong><small>Ingressos principais e pequena margem</small></article>
 <article><span>Seguro-viagem</span><strong>R$ 560–1.000</strong><small>Duas pessoas · provisão para cobertura confortável</small></article>
@@ -2074,7 +2074,7 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
 
 **Como interpretar a faixa:** o total soma as provisões por categoria e acrescenta 10% de contingência. O circuito usa preços publicados para excursões compartilhadas de cinco dias como referência inicial; a tarifa da configuração superior com banheiro privativo ainda precisa ser confirmada. Se houver suplemento de conforto, o total poderá ultrapassar a faixa.
 
-**Alimentação:** estimada a partir de referências diárias por cidade para Marrakech, Fez, Rabat e Casablanca, mais almoços durante o circuito. A conta considera as diárias de referência das quatro cidades-base, quatro almoços durante o circuito e margem de 10–15% para bebidas e extras. Pressupõe que cafés da manhã e jantares do pacote sejam confirmados pelo operador.
+**Alimentação:** estimada a partir de referências diárias por cidade para Marrakech, Fez, Rabat e Casablanca, mais almoços durante o circuito. A conta considera as diárias de referência das quatro cidades-base, cinco almoços durante o circuito e margem de 10–15% para bebidas e extras. Pressupõe que cafés da manhã e jantares do pacote sejam confirmados pelo operador.
 
 **Fontes de referência:** [Best Sahara Tours — circuito compartilhado de 5 dias, desde €235/pessoa](https://www.bestsaharatours.com/en/5-days-marrakech-to-fes-desert-tour/) · [El Wakili Berber Tours — circuito compartilhado de 5 dias, €280/pessoa](https://elwakiliberktours.com/5-days-tour-from-marrakech/) · [Do It in Morocco — orçamento diário de alimentação por cidade](https://doitinmorocco.com/where-to-eat/food-budget). Valores publicados sujeitos a alteração; confirmar inclusões, categoria de acampamento, refeições e disponibilidade antes de contratar.
 
@@ -2099,7 +2099,7 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Orçamento do casal</h4></div>
-  <p><strong>R$ 31.000–40.700.</strong> Estimativa preliminar com contingência de 10%; suplemento da categoria superior do circuito ainda sujeito a confirmação.</p>
+  <p><strong>R$ 31.000–40.800.</strong> Estimativa preliminar com contingência de 10%; suplemento da categoria superior do circuito ainda sujeito a confirmação.</p>
   <span class="seasonal-comparison__status">Estimativa · reconfirmar</span>
 </div>
 <div class="seasonal-comparison__item">
@@ -2127,7 +2127,7 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Orçamento do casal</h4></div>
-  <p><strong>R$ 31.000–40.700.</strong> Faixa-base de planejamento; o suplemento da categoria superior pode alterar o total.</p>
+  <p><strong>R$ 31.000–40.800.</strong> Faixa-base de planejamento; o suplemento da categoria superior pode alterar o total.</p>
   <span class="seasonal-comparison__status">Estimativa · reconfirmar</span>
 </div>
 <div class="seasonal-comparison__item">
@@ -2167,7 +2167,7 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
 
 **Premissas:** saída e retorno por Recife (REC); chegada em Marrakech (RAK); retorno por Casablanca (CMN); classe econômica; excursão compartilhada superior no circuito Marrakech–Merzouga–Fez; hospedagem confortável em riads/hotéis com banheiro privativo. Janela sazonal de referência: setembro–outubro de 2027. Não há datas exatas definidas, portanto as passagens abaixo são provisões baseadas em tarifas observadas em dezembro de 2026, não uma cotação emitida para datas específicas.
 
-**Memória de cálculo da atualização de 21/12/2026:** a referência para o circuito compartilhado de cinco dias é €235–280 por pessoa, ou €470–560 para duas pessoas; ao câmbio de modelagem de R$ 6,17/€, resulta em aproximadamente R$ 2.900–3.500. Os preços publicados não comprovam o valor final da categoria superior com banheiro privativo; esse suplemento permanece pendente. Para alimentação, foram usados os valores diários equilibrados publicados por cidade (Marrakech 230 MAD/pessoa, Fez 190, Rabat 195 e Casablanca 245), ponderados pelas 12 noites fora do circuito, acrescidos de quatro almoços no circuito e margem de 10–15% para bebidas/extras. Com R$ 0,56/MAD, a faixa arredondada é R$ 3.400–3.800 para duas pessoas. As provisões das oito categorias somam R$ 28.220–37.000 antes da contingência; 10% resulta em R$ 31.042–40.700, arredondado para R$ 31.000–40.700. A faixa é uma estimativa-base de planejamento, não uma cotação, e pode subir com o upgrade de conforto.
+**Memória de cálculo da atualização de 21/12/2026:** a referência para o circuito compartilhado de cinco dias é €235–280 por pessoa, ou €470–560 para duas pessoas; ao câmbio de modelagem de R$ 6,17/€, resulta em aproximadamente R$ 2.900–3.500. Os preços publicados não comprovam o valor final da categoria superior com banheiro privativo; esse suplemento permanece pendente. Para alimentação, foram usados os valores diários equilibrados publicados por cidade (Marrakech 230 MAD/pessoa, Fez 190, Rabat 195 e Casablanca 245), ponderados pelas 12 noites fora do circuito, acrescidos de cinco almoços no circuito e margem de 10–15% para bebidas/extras. Com R$ 0,56/MAD, a faixa arredondada é R$ 3.400–3.900 para duas pessoas. As provisões das oito categorias somam R$ 28.220–37.100 antes da contingência; 10% resulta em R$ 31.042–40.810, arredondado para R$ 31.000–40.800. A faixa é uma estimativa-base de planejamento, não uma cotação, e pode subir com o upgrade de conforto.
 
 Para converter os preços publicados em euros e dirhams, usar provisoriamente €1 ≈ R$ 6,17 e 1 MAD ≈ R$ 0,56 (referências consultadas em 10/12/2026). A cotação efetiva de cartão, banco ou casa de câmbio terá spread e pode mudar até a viagem.
 
@@ -2197,19 +2197,19 @@ Valores de referência para adultos estrangeiros, consultados em dezembro de 202
 
 O roteiro principal aprovado contempla 3 noites em Marrakech, 4 noites durante a excursão (incluídas no pacote), 4 noites em Fez, 3 noites em Rabat e 2 noites em Casablanca: 16 noites no destino, sendo 12 fora da excursão. A saída de Fez para Rabat ocorre no Dia 13; Chellah ocupa o Dia 15 inteiro e a transferência para Casablanca fica para o Dia 16.
 
-<div class="trip-budget-panel"><div class="trip-budget-total"><span>ORÇAMENTO · 2 PESSOAS · ESTIMATIVA PRELIMINAR</span><strong>R$ 31.000–40.700</strong><small>16 noites no destino · inclui contingência de 10% · valores de planejamento, não cotações.</small></div>
+<div class="trip-budget-panel"><div class="trip-budget-total"><span>ORÇAMENTO · 2 PESSOAS · ESTIMATIVA PRELIMINAR</span><strong>R$ 31.000–40.800</strong><small>16 noites no destino · inclui contingência de 10% · valores de planejamento, não cotações.</small></div>
 <div class="trip-budget-grid">
 <article><span>Voos multi-city</span><strong>R$ 13.000–17.000</strong><small>REC–RAK / CMN–REC · provisão para duas pessoas</small></article>
 <article><span>Circuito compartilhado</span><strong>R$ 2.900–3.500</strong><small>5 dias / 4 noites · faixa-base publicada; padrão superior e banheiro privativo a confirmar</small></article>
 <article><span>Hospedagem</span><strong>R$ 5.760–7.800</strong><small>12 noites fora do circuito · estimativa anterior, reconfirmar</small></article>
-<article><span>Alimentação</span><strong>R$ 3.400–3.800</strong><small>Duas pessoas · 12 noites fora do pacote e almoços durante o circuito</small></article>
+<article><span>Alimentação</span><strong>R$ 3.400–3.900</strong><small>Duas pessoas · 12 noites fora do pacote e almoços durante o circuito</small></article>
 <article><span>Trens e mobilidade</span><strong>R$ 900–1.500</strong><small>Fez–Rabat–Casablanca e transporte urbano</small></article>
 <article><span>Atrações</span><strong>R$ 1.100–1.300</strong><small>Ingressos principais e pequena margem</small></article>
 <article><span>Seguro-viagem</span><strong>R$ 560–1.000</strong><small>Duas pessoas · provisão para cobertura confortável</small></article>
 <article><span>Despesas e gorjetas</span><strong>R$ 600–1.100</strong><small>Água, bebidas, lanches e pequenas despesas</small></article>
 </div></div>
 
-**Meta de planejamento anterior (R$ 34.000) e teto de R$ 39.000 permanecem suspensos:** ambos foram calculados para a versão de 4 dias/3 noites e não são decisões reativadas por esta estimativa. A faixa atual de R$ 31.000–40.700 é preliminar e inclui contingência de 10%; o suplemento da categoria superior do circuito com banheiro privativo pode elevá-la. Não inclui compras pessoais, upgrades de cabine, extensão para Essaouira/Chefchaouen nem excursões privadas adicionais.
+**Meta de planejamento anterior (R$ 34.000) e teto de R$ 39.000 permanecem suspensos:** ambos foram calculados para a versão de 4 dias/3 noites e não são decisões reativadas por esta estimativa. A faixa atual de R$ 31.000–40.800 é preliminar e inclui contingência de 10%; o suplemento da categoria superior do circuito com banheiro privativo pode elevá-la. Não inclui compras pessoais, upgrades de cabine, extensão para Essaouira/Chefchaouen nem excursões privadas adicionais.
 
 - KAYAK: referências de tarifas REC–RAK e REC–CMN; são dados de rota e não uma cotação multi-city para datas fixas.
 - Trip.com: referências recentes CMN–REC e alternativas de conexão.
