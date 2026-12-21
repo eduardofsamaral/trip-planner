@@ -651,3 +651,118 @@ A execução visual Playwright associada ao mesmo commit (run `50887705326`) tam
 5. Tratar a falha do gate de Skills como pendência de evidência da PR, sem alterar contratos ou roteiros para satisfazer artificialmente o teste.
 
 Esta etapa não aprova schema, diretórios, formato de dados nem início da migração Astro. Jekyll/Liquid permanece o pipeline vigente até decisão posterior.
+
+
+## 18. Matriz de paridade semântica — Egito e Marrocos (versão 1)
+
+**Referência:** build do commit b0266ad161636a75d2d4e8cb1c9dc4a54d5dd35d090aaee4c7faf4d33d186f63. Fontes: trips/egito.md (SHA 12143b82bdb2e19b0f3a3deeee66188ba006f28c3e1a37fa44f84d470df331bb) e trips/marrocos.md (SHA d78d03926ec9ead496ecaec9aa4756560dd81ec29ce98bf2e1bf71c94d826b6d). Destino: HTML do artefato github-pages da execução 50887705311.
+
+### 18.1 Legenda de estado
+
+- **Preservado:** a informação chega ao DOM com a função esperada.
+- **Transformado:** chega por template, componente, normalização ou estrutura diferente da fonte.
+- **Oculto:** está no DOM, mas dentro de aba, disclosure ou painel não selecionado.
+- **Omitido intencionalmente:** está fora dos blocos PUBLIC e é excluído pelo filtro.
+- **Condicionado:** depende de campo ou condição específica.
+- **Não demonstrado:** a execução não prova correspondência ou preservação integral.
+
+### 18.2 Matriz de publicação e hierarquia editorial
+
+| Unidade semântica | Fonte Egito | DOM Egito | Fonte Marrocos | DOM Marrocos | Estado/evidência |
+|---|---|---|---|---|---|
+| Visão geral da viagem | H2 fora de PUBLIC | Ausente | H2 dentro de PUBLIC | H2 “Visão geral da viagem” | Egito: omitido pelo filtro. Marrocos: preservado. A diferença decorre da posição dos marcadores, não apenas do título. |
+| Época recomendada | Conteúdo sazonal na visão geral privada e metadado season | Sem seção pública equivalente | H3 dentro de PUBLIC | H3 “Época recomendada” | Egito: não demonstrado como seção pública. Marrocos: preservado. Metadado sazonal não substitui automaticamente conteúdo editorial. |
+| Agrupamentos geográficos | H2 “Roteiro por cidade-base” fora de PUBLIC | Heading ausente; sequência gerada pelo layout | H2 “Cidades-base e circuito” dentro de PUBLIC | Heading presente | Egito: heading omitido, dados estruturados aparecem. Marrocos: heading e dados aparecem. |
+| Capítulos de cidades-base | Subtítulos e conteúdo dentro de PUBLIC | Cairo/Gizé, Aswan, Luxor e Cairo — conexão final | Conteúdo dentro de PUBLIC | Marrakech, Fez, Rabat e Casablanca | Transformado em capítulos e cabeçalhos por includes. |
+| Circuito itinerante | Não integra o agrupamento principal | Sem circuito Atlas–Saara | Atlas–Saara em route_stages e conteúdo | Capítulo Atlas–Saara e etapa de circuito | Marrocos: transformado. Circuito não é cidade-base e deve manter tipo próprio. |
+| Bate-voltas | Resumos estruturados e fichas públicas | Saqqara/Mênfis, Abu Simbel e Dendera | Resumos estruturados e conteúdo de Meknes/Volubilis | Meknes e Volubilis no resumo e ficha no capítulo Fez | Transformado. Resumo e ficha são representações relacionadas, não duplicação automática. |
+| Planejamento da viagem | H2 dentro de PUBLIC | H2 correspondente | H2 dentro de PUBLIC | H2 correspondente | Preservado por Markdown e renderização Jekyll. |
+| Linha do tempo diária | H3/H4 PUBLIC e days[] | Timeline com dias, base, períodos, transporte e pernoite | H3/H4 PUBLIC e days[] | Timeline com dias e etapas | Transformado. daily-timeline seleciona campos; não prova consumo de todos os atributos de days[]. |
+| Mapas | H3 “Mapas” e map no front matter | Heading, mapa interativo e fallback | H3 “Mapas” e map no front matter | Heading, mapa interativo e fallback | Condicionado. O bloco externo inteiro depende de page.map. |
+| Transportes e voos | H3/H4 PUBLIC, international_flights e transfers | Comparação de voos e deslocamentos | Estrutura equivalente | Comparação de voos e conectores | Transformado. Nem todos os campos de transporte têm consumidor comprovado. |
+| Orçamento | H2 PUBLIC; orçamento detalhado/memória de cálculo privados | Orçamento e comparativo sazonal públicos | H2 PUBLIC; memória de cálculo privada | Orçamento, comparativo e pontos pendentes | Parte pública preservada; memória interna omitida intencionalmente. |
+| Preparação e informações práticas | H2 PUBLIC | H2 correspondente | H2 PUBLIC | H2 correspondente | Preservado. |
+| Segurança, contatos e fontes | Conteúdo PUBLIC | Seções, contatos, fontes e reconfirmações | Conteúdo PUBLIC | Seções, fontes e pendências | Preservado estruturalmente; fontes e contatos ainda exigem auditoria item a item. |
+| Histórico e decisões internas | Fora de PUBLIC | Ausente | Fora de PUBLIC | Ausente | Omitido intencionalmente; deve permanecer preservado na fonte integral. |
+
+### 18.3 Matriz de dados estruturados e consumidores
+
+| Dado/fonte | Consumidor observado | Representação no DOM | Estado | Limitação |
+|---|---|---|---|---|
+| editorial_title, editorial_subtitle, editorial_summary, status_label | _layouts/trip.html | Hero, título, subtítulo, resumo e status | Transformado/condicionado | Validar fallback para page.title e não confundir summary com editorial_summary. |
+| gallery[] | _layouts/trip.html | Figure com imagem, alt, legenda, crédito e link de origem/licença | Transformado | Cinco itens de galeria por piloto; cada URL, crédito e licença precisa de conferência individual. |
+| facts[] | trip-facts.html | Cinco .trip-fact e um .financial-indicator por piloto | Condicionado | Somente seis chaves fixas e ordem fixa; chaves adicionais ou itens sem label/value não aparecem. |
+| budget_note | trip-facts.html | Nota abaixo dos indicadores | Condicionado | Confirmar ausência de repetição com ressalvas da seção de orçamento. |
+| visa_status | visa-card.html | Estado, modalidade, custo, validade, documentos, fonte, consulta e reconfirmação | Transformado | Template usa rótulos fixos e propriedades específicas; verificar preenchimento e coerência entre status e status_state. |
+| map | layout, map.html e trip-map.js | Mapa, fallback e sequência | Condicionado/transformado | ID fixo trip-map e condição externa podem limitar instâncias e ocultar outros blocos quando map falta. |
+| route_stages[] | layout | Cartões de etapas e conectores | Condicionado/transformado | Tem precedência sobre bases[]; tipo circuit muda a apresentação. |
+| bases[] | layout e city-chapter.html | Sequência, noites, função e cabeçalho de capítulo | Transformado | Associação por igualdade textual de name e posição; identidade frágil. |
+| transfers[] | layout | Conectores entre bases no caminho baseado em bases[] | Parcial | label, icon e status aparecem; detail não é consumido. route_stages usa transfer_after com outro conjunto de campos. |
+| day_trip_summaries[] | day-trip-overview.html | Origem, destino, período, título, resumo, status e link | Transformado | detail_url depende de URL/âncora manual, não de relação tipada estável. |
+| days[] | daily-timeline.html | Dia, base, tipo, título, resumo, períodos, transporte, nota e pernoite | Transformado | Include não consome necessariamente todos os campos de cada dia. |
+| circuit_stages[] | circuit-timeline.html quando chamado no conteúdo | Etapas, métrica, descrição e pernoite | Não demonstrado como consumidor universal | Verificar chamadas e evitar duplicação semântica com route_stages[]. |
+| international_flights | international-flights.html | Legs, opções, rota, duração, descrição, tags, detalhes e callout | Transformado | Propriedades sem referência explícita no include não chegam ao DOM. |
+| Conteúdo de cards em Markdown/Liquid | visit-card, experience-card, food-card, restaurant-card e stay-card | Cards, indicadores, chips, imagens e disclosures | Transformado/oculto | Slots condicionais e limites de detalhes podem deixar propriedades sem saída; confrontar cada chamada com o contrato do componente. |
+
+### 18.4 Contagem observada de componentes no DOM
+
+Contagens do HTML deste commit; não são metas nem critérios universais.
+
+| Componente/seletor | Egito | Marrocos | Leitura |
+|---|---:|---:|---|
+| .visit-card | 4 | 1 | Fichas logísticas de visitas |
+| .experience-card | 9 | 17 | Fichas de experiências/atrações |
+| .food-card | 6 | 2 | Fichas gastronômicas |
+| .restaurant-card | 3 | 1 | Estabelecimentos |
+| .stay-card | 10 | 0 | Egito tem shortlist; Marrocos não gera cartões de hospedagem neste build |
+| .trip-fact | 5 | 5 | Indicadores informativos |
+| .financial-indicator | 1 | 1 | Indicador financeiro |
+| .trip-gallery__item | 5 | 5 | Galeria de abertura |
+| .trip-map | 1 | 1 | Mapa |
+| .trip-base | 4 | 5 | Sequência de bases/etapas; Marrocos inclui circuito |
+| .trip-transfer | 3 | 2 | Conectores |
+| .day-trip-overview | 1 | 1 | Visão global de bate-voltas |
+| [data-tab-panel] | 3 | 5 | Painéis por agrupamento |
+
+O seletor .day-trip-overview__item não existe no HTML; os cartões usam .day-trip-overview__card. Novos testes devem usar seletores verificados no DOM real.
+
+### 18.5 Âncoras, imagens, abas e disclosures
+
+| Verificação | Egito | Marrocos | Resultado |
+|---|---:|---:|---|
+| IDs HTML | 89 | 93 | Sem duplicidade observada |
+| Links locais com fragmento | 3 | 2 | Todos os fragmentos testados encontram ID correspondente |
+| details | 35 | 25 | Conteúdo pode iniciar recolhido |
+| Painéis de abas | 3 | 5 | Conteúdo está no DOM; visibilidade, ARIA e teclado exigem teste de interação |
+| Imagens na região principal | 329 | 220 | Incluem fotos, placeholders e ícones SVG |
+| Itens da galeria de abertura | 5 | 5 | Presente nos dois pilotos |
+
+A contagem bruta de imagens sem alt não é indicador válido de falha: foram identificados numerosos SVGs decorativos. Os templates de fotos de atrações, pratos, restaurantes, hospedagens e galeria definem texto alternativo ou alt vazio para placeholders decorativos. A auditoria de acessibilidade deve classificar imagem informativa versus decorativa.
+
+### 18.6 Lacunas concretas
+
+1. **Assimetria de publicação:** Egito exclui visão geral e heading de cidades-base; Marrocos publica ambos. O contrato deve declarar quais unidades são obrigatórias no site e onde são fornecidas.
+2. **Vocabulário fechado de indicadores:** trip-facts.html só renderiza seis chaves e em ordem fixa. Outras chaves podem ficar sem saída e sem alerta.
+3. **Campos de transferência não consumidos:** transfers.detail não aparece no conector de bases. Identificar se há informação necessária antes de decidir seu destino.
+4. **Resumo/ficha sem relação tipada:** link manual por âncora não garante identidade compartilhada.
+5. **Marrocos sem cartões de hospedagem:** fonte pública descreve critérios, bairros e pendências, mas não gera .stay-card. Isso pode refletir ausência legítima de shortlist, que deve permanecer explícita.
+6. **Conteúdo interno excluído:** memórias de cálculo, históricos e partes de análise ficam fora de PUBLIC. Ausência no DOM é esperada; preservação na fonte é requisito.
+7. **Abas/disclosures:** conteúdo recolhido permanece no DOM. Testar estado inicial, teclado, hash, ARIA e abertura.
+8. **Identidade:** ausência de IDs duplicados não resolve dependência de nomes, posições e âncoras manuais.
+9. **Slots opcionais:** templates têm limites e propriedades condicionais; é preciso cruzar cada chamada e argumento.
+10. **Mapa como condição externa:** ausência de map pode ocultar sequência, bases e resumos que têm semântica independente.
+
+### 18.7 Limites e trabalho restante
+
+Esta versão é uma matriz por unidades semânticas e famílias de componentes, não auditoria linha a linha de cada propriedade YAML, chamada Liquid ou parágrafo Markdown. Não afirma que todos os textos, valores, fontes, créditos, ressalvas, estados e links estejam integralmente preservados.
+
+Para fechar a paridade:
+- inventariar cada chamada de card e seus argumentos;
+- cruzar cada propriedade do front matter com todos os consumidores e identificar propriedades sem consumidor;
+- comparar links e imagens da fonte com destino final, status HTTP, crédito e licença;
+- testar cada aba/disclosure por interação e acessibilidade;
+- classificar cada trecho fora de PUBLIC como conteúdo interno, duplicação, pendência ou conteúdo que deveria ser público;
+- definir unidades obrigatórias da visão geral e do planejamento;
+- criar fixtures sintéticas para ausência legítima de mapa, cidade-base, circuito, bate-volta, múltiplos grupos e conteúdo opcional.
+
+Nenhuma decisão de viagem foi modificada. Nenhum conteúdo foi movido entre blocos PUBLIC/privados. Nenhum componente, script, workflow ou schema foi alterado. Esta matriz subsidia a definição dos contratos e do Trip Data Model; não autoriza migração Astro.
