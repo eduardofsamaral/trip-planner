@@ -264,3 +264,33 @@ def test_planning_skill_requires_shared_seasonal_cards_inside_eligible_itinerary
     assert "dois cards paralelos" in content
     assert "dentro da seção “Orçamento”" in content
     assert "premissas extensas, histórico de cotações e memória de cálculo permanecem na fonte interna" in content
+
+
+def test_egypt_public_budget_uses_planning_estimates_and_category_summary():
+    content = Path("trips/egito.md").read_text(encoding="utf-8")
+    budget_heading = content.index("## Orçamento", content.index("<!-- PUBLIC:START -->", content.index("## Orçamento") - 100))
+    public_start = content.rindex("<!-- PUBLIC:START -->", 0, budget_heading)
+    public_end = content.index("<!-- PUBLIC:END -->", budget_heading)
+    public_budget = content[budget_heading:public_end]
+    facts_start = content.index("facts:")
+    facts_end = content.index("gallery:", facts_start)
+    facts = content[facts_start:facts_end]
+
+    assert public_start < budget_heading < public_end
+    assert '<div class="trip-budget-panel">' in public_budget
+    assert "R$ 37.200–54.000" in public_budget
+    assert "R$ 14.000–18.000" in public_budget
+    assert "R$ 5.900–8.900" in public_budget
+    assert "R$ 4.500–7.500" in public_budget
+    assert "R$ 4.100–5.900" in public_budget
+    assert "R$ 3.800–6.200" in public_budget
+    assert "R$ 600–1.100" in public_budget
+    assert "R$ 350–500" in public_budget
+    assert "R$ 600–1.000" in public_budget
+    assert "contingência de 10%" in public_budget
+    assert "não é cotação" in public_budget
+    assert "A recalcular" not in public_budget
+    assert 'value: "R$ 37.200–54.000"' in facts
+    assert 'note: "Estimativa preliminar · inclui contingência de 10%"' in facts
+    assert "Faixa de planejamento para duas pessoas, 16 dias e 13 noites" in content
+    assert "Faixa preliminar de planejamento para duas pessoas" in content
