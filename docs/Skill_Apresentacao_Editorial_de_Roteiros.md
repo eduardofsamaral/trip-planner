@@ -6,11 +6,12 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.77
+**Versão:** 5.78
 
 ## Comparativo sazonal — contrato de apresentação
 
 - Usar o include compartilhado `trip/seasonal-comparison.html` para apresentar dois períodos em cards paralelos, mantendo os mesmos critérios e a mesma ordem em ambos.
+- Usar exatamente o título de seção **“Comparativo sazonal”**, sem acrescentar no título a descrição “período principal x alternativo” nem repetir datas/janelas. A distinção entre período principal e alternativa, assim como as respectivas datas, deve aparecer nos cabeçalhos e rótulos dos próprios cards.
 - O documento de viagem continua sendo a fonte de verdade dos textos, critérios, datas e decisão. O include controla apenas a estrutura comum dos dois cards e a conclusão.
 - Cada critério deve ter ícone SVG local decorativo, cabeçalho, síntese e um estado textual. Destacar com superfície positiva somente quando houver vantagem demonstrável naquele critério; não destacar empate, incerteza ou ausência de cotação.
 - Não inferir um vencedor geral pela quantidade de critérios destacados. Preservar a decisão sazonal já aprovada e indicar condições e incertezas.
