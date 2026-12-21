@@ -4,7 +4,7 @@
   {%- when "primary" -%}{%- assign priority_label = "Prioridade de pesquisa" -%}
   {%- when "alternative" -%}{%- assign priority_label = "Alternativa" -%}
   {%- when "reference" -%}{%- assign priority_label = "Referência de mercado" -%}
-  {%- when "excluded" -%}{%- assign priority_label = "Não elegível" -%}
+  {%- when "excluded" -%}{%- assign priority_label = "Excluída da comparação" -%}
   {%- else -%}{%- assign priority_label = "Candidato em avaliação" -%}
 {%- endcase -%}
 {%- assign stay_price_value = stay.price_indicator | default: "Sem total confirmado" -%}
@@ -41,7 +41,7 @@
           {%- if stay.evidence_state -%}<div class="stay-card__research-item"><dt>Evidência</dt><dd>{{ stay.evidence_state | escape }}</dd></div>{%- endif -%}
           {%- if stay.quote_state -%}<div class="stay-card__research-item"><dt>Cotação</dt><dd>{{ stay.quote_state | escape }}</dd></div>{%- endif -%}
           {%- if stay.eligibility_state -%}<div class="stay-card__research-item"><dt>Adequação</dt><dd>{{ stay.eligibility_state | escape }}</dd></div>{%- endif -%}
-          {%- if stay.research_note -%}<div class="stay-card__research-note"><dt>Estado da pesquisa</dt><dd>{{ stay.research_note | escape }}</dd></div>{%- endif -%}
+          {%- if stay.research_note -%}<div class="stay-card__research-note"><dt>Observação de pesquisa</dt><dd>{{ stay.research_note | escape }}</dd></div>{%- endif -%}
         </dl>
       {%- endif -%}
       {%- if stay.evidence_note or stay.quote_note or stay.eligibility_note -%}
