@@ -252,13 +252,14 @@ def test_morocco_budget_is_a_concise_public_section_with_visual_summary_first():
     assert "R$ 13.000–17.000" in public_budget
     assert "R$ 2.900–3.500" in public_budget
     assert "R$ 3.400–3.900" in public_budget
-    assert "R$ 31.000–40.800" in public_budget
+    assert "R$ 31.600–41.500" in public_budget
+    assert "R$ 500–650" in public_budget
     assert "contingência de 10%" in public_budget
     assert "padrão superior e banheiro privativo a confirmar" in public_budget
     assert "total do casal ainda não consolidado" not in public_budget
     assert "R$ 28.700–38.300" not in public_budget
     assert "R$ 28.700–38.300" in internal_budget
-    assert "Estimativa preliminar de R$ 31.000–40.800 para duas pessoas" in content
+    assert "Estimativa preliminar de R$ 31.600–41.500 para duas pessoas" in content
     assert "{% include trip/seasonal-comparison.html" in public_budget
 
 
@@ -317,7 +318,8 @@ def test_morocco_budget_uses_planning_estimates_for_food_and_shared_circuit():
     public_budget = content[content.index("### Orçamento", public_start):public_end]
     assert "R$ 2.900–3.500" in public_budget
     assert "R$ 3.400–3.900" in public_budget
-    assert "R$ 31.000–40.800" in public_budget
+    assert "R$ 31.600–41.500" in public_budget
+    assert "R$ 500–650" in public_budget
     assert "padrão superior e banheiro privativo a confirmar" in public_budget
     assert "Do It in Morocco" in public_budget
     assert "A recalcular" not in public_budget
