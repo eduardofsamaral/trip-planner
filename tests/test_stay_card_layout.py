@@ -48,9 +48,11 @@ def test_stay_card_exposes_independent_semantic_research_states():
     assert "dt>Evidência</dt>" in template
     assert "dt>Cotação</dt>" in template
     assert "dt>Adequação</dt>" in template
-    assert "dt>Estado da pesquisa</dt>" in template
+    assert "dt>Observação de pesquisa</dt>" in template
     assert "stay.status" not in template
     assert "stay-card__research" in template
+    assert 'assign priority_label = "Excluída da comparação"' in template
+    assert 'assign priority_label = "Não elegível"' not in template
 
 
 def test_egypt_stay_cards_preserve_legacy_status_as_research_note():
@@ -58,5 +60,6 @@ def test_egypt_stay_cards_preserve_legacy_status_as_research_note():
     blocks = [line for line in source.splitlines() if "{% include trip/stay-card.html" in line]
     assert len(blocks) == 10
     for block in blocks:
+        assert any(f'priority="{value}"' in block for value in ("primary", "alternative", "reference", "excluded"))
         assert 'research_note="' in block
         assert " status=" not in block
