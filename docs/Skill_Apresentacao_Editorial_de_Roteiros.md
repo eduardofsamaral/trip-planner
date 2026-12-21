@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.79
+**Versão:** 5.80
 
 ## Princípio transversal: apresentação antes de extensão textual
 
@@ -22,6 +22,68 @@ A página pública deve priorizar **compreensão rápida, hierarquia visual e in
 - Preservar fatos, fontes, datas de consulta, valores, moedas, incertezas e estados na fonte. A publicação pode resumir a apresentação, mas não alterar significado, precisão, escopo ou grau de confiança.
 - A ausência de dado não deve ser preenchida com texto genérico: omitir o componente sem utilidade ou exibir estado explícito como “A cotar”, “A confirmar” ou “Não encontrado”, conforme a evidência.
 - A revisão editorial deve avaliar densidade e escaneabilidade em desktop e mobile: localizar rapidamente custos, etapas, comparações, decisões e alertas; eliminar prosa extensa que apenas repita conteúdo; confirmar que a síntese não suprimiu informação necessária à viagem.
+
+
+## Pré-validação editorial obrigatória antes de publicar ou migrar
+
+Esta etapa é um gate de qualidade, não uma recomendação opcional. Deve ser concluída antes de abrir a PR de implementação. A existência de uma regra nesta Skill ou de um componente no repositório não prova que o roteiro os esteja utilizando corretamente.
+
+### 1. Ordem e arquitetura da informação
+
+Usar a progressão editorial comum como referência, adaptando-a apenas quando a função do conteúdo justificar:
+
+1. Abertura: título, subtítulo, resumo curto, estado e galeria.
+2. Visão geral: época recomendada e comparativo sazonal, quando realmente decisório; indicadores essenciais e mapa/rota, sem repetir dados em parágrafos.
+3. Agrupamentos de visita: cidades-base e circuitos itinerantes, com navegação e subseções locais consistentes.
+4. Planejamento operacional: calendário/linha do tempo, mapas complementares e transportes.
+5. Custos: orçamento global e condições financeiras, sem repetir o estado orçamentário em vários painéis.
+6. Preparação: documentos, entrada, segurança, saúde, contatos e contingências.
+7. Fontes e pendências: apenas o que ainda for útil ao viajante; inventário de pesquisa e histórico interno permanecem fora da publicação.
+
+A ordem pode variar quando a rota ou a tarefa do viajante exigir, mas qualquer desvio deve ter justificativa explícita no inventário conteúdo → apresentação e manter a mesma lógica entre roteiros comparáveis. Não deslocar atrações para depois de gastronomia: dentro de cada cidade-base, atrações e experiências vêm antes de gastronomia; hospedagem e transporte local vêm depois, salvo necessidade operacional documentada.
+
+Antes da edição, produzir uma matriz de ordem com: seção, posição atual, posição esperada, ação (manter/mover/condensar/retirar da publicação) e justificativa. A PR deve registrar a ordem final e os desvios aceitos.
+
+### 2. Fonte única e controle de redundância
+
+Manter um mapa de informação → local principal de apresentação. Cada fato deve ter um único local primário na página. Repetição só é permitida quando a segunda ocorrência tiver função diferente e agregar contexto indispensável; nesse caso, usar referência cruzada ou síntese, não reproduzir o mesmo texto.
+
+Verificar especialmente:
+- duração, dias, noites, número de viajantes, bases e origem/retorno: painel de informações essenciais; não repetir no orçamento ou em introduções locais sem necessidade operacional;
+- orçamento: estado resumido no indicador essencial e detalhamento financeiro em uma única seção; não repetir “A recalcular”, a faixa histórica ou a mesma ressalva em comparativo sazonal, texto introdutório e painel;
+- época: decisão e alternativa no comparativo sazonal; não duplicar a mesma análise em premissas ou resumo;
+- sequência geográfica: mapa/rota; não reescrever a sequência inteira em vários parágrafos, tabelas e cronogramas;
+- atrações, restaurantes e hospedagens: ficha principal no agrupamento correto; outras seções devem referenciar, não copiar a ficha.
+
+Se o dado estiver desatualizado, histórico ou pendente, preservar o estado explícito no local primário e acrescentar uma segunda ressalva apenas se houver risco real de interpretação equivocada.
+
+### 3. Contrato obrigatório dos indicadores
+
+- Usar o include compartilhado `components/indicator.html` (arquivo `_includes/components/indicator.html`) para indicadores de viagem, atrações e excursões que pertençam a esse padrão. Não reconstruir indicadores com `div`, `strong`, `span`, tabelas ou classes locais.
+- O componente é responsável por separar visualmente rótulo, valor e nota, posicionar o ícone à direita e aplicar superfície, borda, raio, tipografia e espaçamento do Design System. Não inserir rótulo e valor em uma mesma string nem depender de espaços, entidades HTML ou quebras manuais.
+- Grade, quantidade de colunas e comportamento responsivo pertencem ao componente/contêiner compartilhado do domínio. Não improvisar uma grade de indicadores com marcação inline.
+- Não usar indicadores como cartões de categoria sem valor. Se não houver dado financeiro confiável, apresentar um único estado financeiro claro; não simular uma composição orçamentária com categorias que só dizem “a cotar” ou repetem o escopo.
+- Não duplicar o mesmo estado em vários componentes. Escolher o local principal e deixar notas em outros lugares somente quando mudarem uma decisão ou ação.
+
+### 4. Ordem dos indicadores por domínio
+
+- Indicadores gerais da viagem seguem a sequência semântica fixa do include `trip/trip-facts.html`: duração, hospedagem/noites, cidades-base, período, origem/retorno e orçamento. Omitir campos sem dado útil sem reordenar os restantes.
+- Indicadores de atrações seguem a ordem relativa: **Duração estimada → Funcionamento → Quando visitar → Ingresso/custo → Esforço físico**. Os quatro primeiros são opcionais conforme evidência; esforço físico é opcional e fica por último. Nunca ordenar por conveniência da chamada Liquid nem pela ordem casual dos parâmetros no Markdown.
+- Indicadores de excursões/VisitCard devem seguir uma ordem estável por domínio: duração/tempo de deslocamento, funcionamento ou janela, custo/inclusões e esforço/condição relevante. Quando um campo não se aplicar, omiti-lo sem deslocar os demais para uma ordem semanticamente diferente.
+- Chips de gastronomia, etiquetas de prioridade e estados não são indicadores. Não os converter para o include de indicador quando o contrato de domínio determinar chips ou selos.
+
+### 5. Critérios de conclusão e evidência
+
+Antes de considerar a página migrada:
+- conferir a ordem real das seções no HTML publicado, não apenas no Markdown;
+- conferir a ordem e a estrutura de cada família de indicadores no DOM;
+- confirmar que rótulo, valor, nota e ícone são elementos separados e acessíveis;
+- procurar fatos repetidos entre visão geral, agrupamentos, comparativo, transportes, orçamento e preparação;
+- verificar que a síntese pública não expõe metodologia, histórico, referências em bloco ou notas administrativas;
+- confirmar que conteúdo, fontes, valores, incertezas, estados e decisões continuam preservados no Markdown-fonte;
+- inspecionar desktop, tablet e mobile estreito, incluindo quebra de rótulos e associação entre indicador e valor.
+
+A PR deve anexar a matriz de ordem e o mapa de redundância (podem estar no corpo da PR ou em artefato interno versionado, nunca na página turística), indicar quais verificações foram automatizadas e quais foram visuais e listar as exceções. Teste de presença de classes ou de compilação não substitui inspeção da apresentação renderizada.
 
 ## Comparativo sazonal — contrato de apresentação
 
