@@ -167,7 +167,7 @@ facts:
   - key: "budget"
     label: "Orçamento · 2 pessoas"
     value: "A recalcular"
-    note: "Estimativa anterior de R$ 28.700–38.300 não cobre o circuito de 5 dias"
+    note: "Total pendente de cotação do circuito de 5 dias/4 noites"
 gallery:
   - src: "https://commons.wikimedia.org/wiki/Special:FilePath/Koutoubia_Mosque_-_01.jpg?width=1200"
     alt: "Mesquita Koutoubia, marco arquitetônico de Marrakech"
