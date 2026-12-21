@@ -2311,10 +2311,10 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 **Alternativa comparada:** outubro–novembro de 2027, com datas representativas de 01–16/11/2027 (16 dias porta a porta). O escopo é idêntico ao cenário principal: duas pessoas, 13 noites, mesmas cidades, atrações, conforto e bagagem. A comparação é climática; os orçamentos sazonais abaixo permanecem estimativas antigas e precisam ser refeitos antes de qualquer decisão financeira.
 
 {% capture egypt_primary_items %}
-<div class="seasonal-comparison__item seasonal-comparison__item--winner">
+<div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Cairo</h4></div>
   <p>Fevereiro em torno de 20/10 °C; março 23/12 °C. Dias amenos e noites frescas, bons para cidade, museus e Gizé.</p>
-  <span class="seasonal-comparison__advantage">Mais confortável que outubro; fevereiro é especialmente ameno</span>
+  <span class="seasonal-comparison__status">Fevereiro é mais fresco; novembro é mais ameno que outubro</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Luxor</h4></div>
@@ -2327,14 +2327,14 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
   <span class="seasonal-comparison__status">Confortável, com manhãs frias em fevereiro</span>
 </div>
 <div class="seasonal-comparison__item">
-  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/wind.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Chuva, poeira e vento</h4></div>
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Chuva, poeira e vento</h4></div>
   <p>Chuva muito rara no sul; episódios de Khamsin/poeira podem ocorrer em fevereiro–março e afetar conforto e visibilidade.</p>
   <span class="seasonal-comparison__status">Atenção a Khamsin e poeira</span>
 </div>
-<div class="seasonal-comparison__item seasonal-comparison__item--winner">
+<div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Luz do dia</h4></div>
   <p>Dias em crescimento; boa janela para visitas cedo e no fim da tarde.</p>
-  <span class="seasonal-comparison__advantage">Dias em expansão ao longo da viagem</span>
+  <span class="seasonal-comparison__status">Dias em crescimento; alternativa com dias encurtando</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/calendar-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Lotação e preços</h4></div>
