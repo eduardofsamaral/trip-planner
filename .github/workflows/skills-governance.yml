@@ -40,13 +40,36 @@ jobs:
                 errors.push("O corpo da PR está curto demais para registrar as evidências obrigatórias.");
               }
 
-              const sourceEntries = [...body.matchAll(/^- (?:docs\/[^\s]+\.md)[\s\S]*?(?=^- |^## )/gm)];
+              // Only parse references inside the dedicated source section. Paths listed
+              // under "Arquivos/domínios afetados" are changed files, not consulted sources.
+              const sourceHeading = "## Skills consultadas (arquivo, versão e referência da main)";
+              const sourceStart = body.indexOf(sourceHeading);
+              const nextSection = sourceStart < 0
+                ? -1
+                : body.indexOf("\n## ", sourceStart + sourceHeading.length);
+              const sourceSection = sourceStart < 0
+                ? ""
+                : body.slice(
+                    sourceStart + sourceHeading.length,
+                    nextSection < 0 ? undefined : nextSection
+                  );
+              const sourceEntries = [];
+              let currentSource = [];
+              for (const line of sourceSection.split(/\r?\n/)) {
+                if (/^- docs\/[^\s]+\.md(?:\s|$)/.test(line)) {
+                  if (currentSource.length) sourceEntries.push(currentSource.join("\n"));
+                  currentSource = [line];
+                } else if (currentSource.length) {
+                  currentSource.push(line);
+                }
+              }
+              if (currentSource.length) sourceEntries.push(currentSource.join("\n"));
+
               if (sourceEntries.length === 0) {
-                errors.push("Informe as Skills/contratos consultados com caminhos em docs/.");
+                errors.push("Informe as Skills/contratos consultados com caminhos em docs/ na seção própria.");
               }
 
-              for (const [index, match] of sourceEntries.entries()) {
-                const entry = match[0];
+              for (const [index, entry] of sourceEntries.entries()) {
                 if (!/Vers[aã]o\s*:\s*\S+/i.test(entry)) {
                   errors.push(`Fonte ${index + 1}: versão declarada ausente.`);
                 }
@@ -84,7 +107,8 @@ jobs:
             const validFixture = [
               "## Escopo e impacto",
               "Objetivo: ajuste editorial.",
-              "Arquivos/domínios afetados: docs e testes.",
+              "Arquivos/domínios afetados:",
+              "- docs/Arquivo_alterado.md",
               "## Skills consultadas (arquivo, versão e referência da main)",
               "- docs/Skill_A.md",
               "  - Versão: 1.0",
