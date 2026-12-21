@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.81
+**Versão:** 5.83
 
 ## Princípio transversal: apresentação antes de extensão textual
 
@@ -59,15 +59,26 @@ Se o dado estiver desatualizado, histórico ou pendente, preservar o estado expl
 
 ### 3. Contrato obrigatório dos indicadores
 
-- Usar o include compartilhado `components/indicator.html` (arquivo `_includes/components/indicator.html`) para indicadores de viagem, atrações e excursões que pertençam a esse padrão. Não reconstruir indicadores com `div`, `strong`, `span`, tabelas ou classes locais.
-- O componente é responsável por separar visualmente rótulo, valor e nota, posicionar o ícone à direita e aplicar superfície, borda, raio, tipografia e espaçamento do Design System. Não inserir rótulo e valor em uma mesma string nem depender de espaços, entidades HTML ou quebras manuais.
+- Usar components/indicator.html exclusivamente para informação estruturada dos cards de domínio, como atrações, visitas e outros contextos que adotem explicitamente esse contrato. Não o usar como componente universal de toda informação numérica.
+- TripFacts é um componente de domínio e compõe dois componentes visuais distintos: trip/trip-fact.html para fatos gerais da viagem e trip/financial-indicator.html para o orçamento global. O orçamento não é apenas uma variante de Indicator: possui hierarquia financeira própria, com valor em destaque, escopo e ressalva.
+- BudgetCategory (trip/budget-category.html) é o componente visual para a decomposição de custos. Não reutilizar FinancialIndicator para categorias nem Indicator para o total financeiro.
+- Cada componente é responsável por separar rótulo, valor e nota, posicionar o ícone e aplicar seu contrato visual por tokens do Design System. Não inserir rótulo e valor em uma mesma string nem depender de espaços, entidades HTML ou quebras manuais.
 - Grade, quantidade de colunas e comportamento responsivo pertencem ao componente/contêiner compartilhado do domínio. Não improvisar uma grade de indicadores com marcação inline.
 - Não usar indicadores como cartões de categoria sem valor. Quando houver base defensável, o orçamento de planejamento pode e deve apresentar **estimativas modeladas por categoria**, mesmo sem cotações emitidas para datas específicas. Exibir faixas, identificar explicitamente “estimativa preliminar/de planejamento”, registrar data e premissas de referência e informar contingência e exclusões relevantes. Não apresentar estimativas como tarifas disponíveis, preços confirmados ou reservas. Para categorias sem base suficiente, usar “A cotar” ou “A confirmar” somente naquela categoria; não bloquear as demais estimativas nem substituir um orçamento parcialmente estimável por “A recalcular”. Se não houver dados suficientes para uma faixa global defensável, apresentar os valores conhecidos e identificar o que permanece sem estimativa, sem fabricar total.
 - Não duplicar o mesmo estado em vários componentes. Escolher o local principal e deixar notas em outros lugares somente quando mudarem uma decisão ou ação.
+- Os seis fatos gerais da viagem mantêm a ordem e os ícones semânticos mapeados por chave no include trip/trip-facts.html. As cinco chaves não financeiras usam TripFact; a chave budget usa FinancialIndicator. Validar no DOM e visualmente que cada imagem carrega, é visível e permanece alinhada ao conteúdo.
+- As categorias do painel de orçamento devem usar o include compartilhado `trip/budget-category.html`, com ícone SVG local coerente com a natureza do custo, rótulo, valor e nota separados. Usar ícone de circuito/rota para circuito itinerante, ícone de excursão/localização para bate-volta, trem para transporte ferroviário, cama para hospedagem, talheres para alimentação, ingresso para atrações, escudo para seguro, documento para visto e telefone para conectividade. Não usar o mesmo ícone genérico de preço em todas as categorias. Ícones são decorativos (`alt=""`, `aria-hidden="true"`); o rótulo textual continua obrigatório.
+
+## Hierarquia semântica dos títulos de seções transversais
+
+- “Contratação e reconfirmação” é subseção operacional e usa `h4` quando subordinada ao bloco de transportes; manter o mesmo nível e tratamento nos roteiros comparáveis.
+- “Orçamento” é seção transversal de primeiro nível e usa `h2` em todos os roteiros.
+- “Comparativo sazonal”, quando inserido dentro de Orçamento, usa `h3`; nunca usar `h4` em um roteiro e `h3` em outro para a mesma função.
+- A hierarquia semântica determina o estilo. Não compensar nível incorreto com CSS local, classe de tamanho ou texto em caixa alta. Validar a estrutura real de headings no HTML publicado, além da aparência lado a lado.
 
 ### 4. Ordem dos indicadores por domínio
 
-- Indicadores gerais da viagem seguem a sequência semântica fixa do include `trip/trip-facts.html`: duração, hospedagem/noites, cidades-base, período, origem/retorno e orçamento. Omitir campos sem dado útil sem reordenar os restantes.
+- Fatos gerais da viagem seguem a sequência semântica fixa do include trip/trip-facts.html: duração, hospedagem/noites, cidades-base, período, origem/retorno e orçamento. Os cinco primeiros são TripFact; orçamento é FinancialIndicator. Omitir campos sem dado útil sem reordenar os restantes.
 - Indicadores de atrações seguem a ordem relativa: **Duração estimada → Funcionamento → Quando visitar → Ingresso/custo → Esforço físico**. Os quatro primeiros são opcionais conforme evidência; esforço físico é opcional e fica por último. Nunca ordenar por conveniência da chamada Liquid nem pela ordem casual dos parâmetros no Markdown.
 - Indicadores de excursões/VisitCard devem seguir uma ordem estável por domínio: duração/tempo de deslocamento, funcionamento ou janela, custo/inclusões e esforço/condição relevante. Quando um campo não se aplicar, omiti-lo sem deslocar os demais para uma ordem semanticamente diferente.
 - Chips de gastronomia, etiquetas de prioridade e estados não são indicadores. Não os converter para o include de indicador quando o contrato de domínio determinar chips ou selos.
@@ -145,7 +156,7 @@ O layout recebe três grupos de informação, que não devem ser confundidos:
 - `status_label` e `status`: estado explícito do planejamento. O rótulo visível deve corresponder ao estado real; nunca usar linguagem que sugira reserva sem confirmação.
 - `gallery`: lista de imagens com `src`, `alt`, `caption`, `credit` e `source`. A origem deve permitir conferir autoria e licença; imagem sem validação não entra na galeria publicada.
 - `facts`: indicadores curtos com `label`, `value` e, quando necessário, `note`. Cada valor deve ter correspondência identificável no planejamento e data/base de referência quando for variável.
-- O resumo é renderizado pelo include compartilhado `trip/trip-facts.html`, composto por seis indicadores semânticos na ordem fixa: `duration`, `accommodation`, `base-cities`, `period`, `origin-return`, `budget`. Cada fato deve declarar sua chave estável; o ícone é resolvido pela chave, nunca pelo rótulo nem pela posição. Cada item reutiliza `components/indicator.html`, mantendo o mesmo contrato visual das atrações e visitas. A grade é responsabilidade de `TripFacts`; não criar estilos locais para os indicadores. A observação geral do orçamento permanece fora da grade.
+- O resumo é renderizado por trip/trip-facts.html, composto por seis fatos na ordem fixa: duration, accommodation, base-cities, period, origin-return, budget. Cada fato declara chave estável; o ícone é resolvido pela chave, nunca pelo rótulo nem pela posição. Os cinco fatos não financeiros usam trip/trip-fact.html; o fato budget usa trip/financial-indicator.html. A grade é responsabilidade de TripFacts; não criar estilos locais. A nota geral do orçamento permanece fora da grade.
 - `budget_note`: ressalva obrigatória quando o orçamento for estimado, histórico, incompleto ou ainda não reconciliado.
 - `map`: descrição, sequência e geometria da rota. A sequência deve refletir somente o percurso representado; extensões opcionais devem ser diferenciadas e não incorporadas silenciosamente à rota principal.
 - `bases`: cidades efetivamente usadas como base, com noites e função. Bate-voltas, paradas de passagem e excursões não são bases.
@@ -1558,3 +1569,13 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - Reforça que transporte local permanece nos painéis das cidades-base.
 - Remove ambiguidades com a Skill de Planejamento e alinha o Catálogo de Componentes à mesma sequência.
 - Acrescenta validação automatizada para impedir inversões futuras.
+
+
+### 5.83 — 21/12/2026: separação visual entre fatos da viagem e informação financeira
+
+- TripFacts permanece como componente de domínio, mas deixa de reutilizar components/indicator.html para todos os seis fatos.
+- Os cinco fatos não financeiros usam _includes/trip/trip-fact.html (TripFact), com apresentação informativa compacta.
+- O fato budget usa _includes/trip/financial-indicator.html (FinancialIndicator), com valor financeiro em maior destaque e superfície própria.
+- BudgetCategory (_includes/trip/budget-category.html) permanece separado e apresenta cada categoria da decomposição financeira.
+- Indicator (_includes/components/indicator.html) continua responsável por informação estruturada nos cards de domínio, como atrações e visitas. Não criar variantes financeiras nele.
+- Os componentes compartilham tokens e princípios de acessibilidade, não uma estrutura visual única. Validar a separação no HTML renderizado e em desktop/mobile.

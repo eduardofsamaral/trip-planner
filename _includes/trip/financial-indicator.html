@@ -1,0 +1,10 @@
+{%- assign financial_label = include.label | default: "Orçamento" -%}
+{%- assign financial_value = include.value | default: "A confirmar" -%}
+<div class="financial-indicator" role="group" aria-label="{{ financial_label | escape }}: {{ financial_value | escape }}{% if include.note %}. {{ include.note | escape }}{% endif %}">
+  <div class="financial-indicator__content">
+    <span class="financial-indicator__label">{{ financial_label | escape }}</span>
+    <strong class="financial-indicator__value">{{ financial_value | escape }}</strong>
+    {% if include.note %}<small class="financial-indicator__note">{{ include.note | escape }}</small>{% endif %}
+  </div>
+  {% if include.icon %}<img class="financial-indicator__icon" src="{{ include.icon | relative_url }}" alt="" aria-hidden="true" loading="lazy">{% endif %}
+</div>

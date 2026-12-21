@@ -1,0 +1,10 @@
+{%- assign label = include.label | default: "Categoria" -%}
+{%- assign value = include.value | default: "A confirmar" -%}
+<article class="trip-budget-category">
+  <div class="trip-budget-category__heading">
+    {% if include.icon %}<img src="{{ include.icon | prepend: '/assets/icons/' | relative_url }}" alt="" aria-hidden="true" loading="lazy">{% endif %}
+    <span>{{ label | escape }}</span>
+  </div>
+  <strong>{{ value | escape }}</strong>
+  {% if include.note %}<small>{{ include.note | escape }}</small>{% endif %}
+</article>

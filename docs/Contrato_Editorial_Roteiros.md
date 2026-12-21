@@ -114,9 +114,11 @@ A revisão de cada roteiro deve produzir dois controles verificáveis antes da i
 
 #### Contrato de indicadores
 
-- Indicadores usam `_includes/components/indicator.html`; não se admite marcação manual equivalente no documento de viagem.
-- Rótulo, valor, nota e ícone devem ser nós separados, com hierarquia acessível e aparência definida pelo componente compartilhado e pelos tokens.
-- Informações gerais da viagem mantêm a ordem semântica: duração, hospedagem/noites, cidades-base, período, origem/retorno e orçamento.
+- Indicator usa `_includes/components/indicator.html` para fatos estruturados de atrações, visitas e cards de domínio; não é componente universal para qualquer informação numérica.
+- TripFacts permanece componente de domínio e usa TripFact (`_includes/trip/trip-fact.html`) para os cinco fatos não financeiros e FinancialIndicator (`_includes/trip/financial-indicator.html`) para o orçamento global.
+- BudgetCategory (`_includes/trip/budget-category.html`) apresenta a decomposição por categoria. Não usar Indicator nem FinancialIndicator para substituir esse componente.
+- Rótulo, valor, nota e ícone devem ser nós separados, com hierarquia acessível e aparência definida pelo contrato específico do componente e pelos tokens.
+- Informações gerais da viagem mantêm a ordem semântica: duração, hospedagem/noites, cidades-base, período, origem/retorno e orçamento; os cinco primeiros usam TripFact e o último FinancialIndicator.
 - Atrações mantêm a ordem relativa: duração estimada, funcionamento, quando visitar, ingresso/custo e esforço físico opcional por último.
 - Excursões seguem a ordem semântica do domínio, sem depender da ordem dos parâmetros declarados na chamada Liquid.
 - Categorias financeiras sem valores não devem ser apresentadas como indicadores. Estado “A recalcular” deve ter um local principal; outros contextos só o repetem se houver risco concreto de interpretação.

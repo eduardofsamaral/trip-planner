@@ -34,7 +34,7 @@ A classificação abaixo considera a implementação e o catálogo atuais. “Ca
 | Grids | Padrões de composição | Regras SCSS locais em vários contextos | Geometria, breakpoints e quantidade de colunas dependem do conteúdo | **Padrão, não componente genérico por padrão**. Documentar composição; tokenizar apenas intenções recorrentes. |
 | Tabs | Primitiva visual/funcional | `_includes/components/tabs.html` + JavaScript | Liquid; convenção de IDs; atributos ARIA; script de ativação e painéis mantidos pelo chamador | **Candidato condicionado**. Exige contrato completo de teclado, foco, seleção, painel e fallback sem JS. |
 | ChapterHeader | Componente de domínio/composição | `_includes/components/chapter-header.html` | Variantes de capítulo de cidade e visita; vocabulário e hierarquia do roteiro | **Não extrair como genérico**. Separar uma primitiva de heading só se houver necessidade comprovada. |
-| TripFacts | Componente de domínio | `_includes/trip/trip-facts.html` | Seis fatos de viagem, ordem semântica e ícones específicos | **Excluir da biblioteca visual**. Deve continuar no domínio e compor Indicator. |
+| TripFacts | Componente de domínio | `_includes/trip/trip-facts.html` | Seis fatos de viagem, ordem semântica e ícones específicos | **Excluir da generalização visual genérica**. Permanece no domínio e compõe TripFact para fatos não financeiros e FinancialIndicator para orçamento. |
 | Cards de restaurante, hospedagem, região, visita, mapa e gastronomia | Componentes de domínio | `_includes/trip/*-card.html` | Regras, dados e semântica específicos de viagem | **Excluir da generalização nesta etapa**. Compartilhar apresentação não justifica compartilhar domínio. |
 
 ### 2.1 Priorização sugerida

@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 2.8  
+**Versão:** 2.9  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -98,6 +98,36 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 
 ### 1.3 Componentes informativos
 
+#### TripFact — fato geral da viagem
+- **Natureza:** componente visual específico do domínio TripFacts.
+- **Estado e referência:** implementado em _includes/trip/trip-fact.html.
+- **Finalidade/contexto:** apresentar duração, noites, cidades-base, período e origem/retorno na síntese de uma viagem.
+- **Estrutura e hierarquia:** rótulo, valor e nota opcional à esquerda; ícone semântico à direita; caixa informativa compacta.
+- **Dados e variações:** rótulo e valor obrigatórios; nota e ícone opcionais. Não recebe valores financeiros globais.
+- **Tokens:** texto, superfície, borda, raio, tipografia, espaçamento e ícone.
+- **Responsividade/acessibilidade:** quebra de texto sem clipping; nome acessível com rótulo e valor; ícone decorativo.
+- **Relações:** composto pelo TripFacts; não é variante de Indicator.
+
+#### FinancialIndicator — resumo financeiro da viagem
+- **Natureza:** componente visual específico do domínio TripFacts.
+- **Estado e referência:** implementado em _includes/trip/financial-indicator.html.
+- **Finalidade/contexto:** destacar orçamento global, faixa estimada ou estado financeiro principal da viagem.
+- **Estrutura e hierarquia:** rótulo de escopo, valor financeiro em destaque, nota de premissas e ícone contextual; superfície própria distinta dos fatos gerais.
+- **Dados e variações:** rótulo e valor obrigatórios; nota e ícone opcionais. Valores devem indicar moeda, escopo e incerteza; não implica cotação ou reserva.
+- **Tokens:** texto, superfície suave, borda de destaque, raio, tipografia display, espaçamento e ícone.
+- **Responsividade/acessibilidade:** valor com quebra segura e algarismos tabulares; rótulo e nota permanecem disponíveis; ícone decorativo.
+- **Relações:** usado apenas para o orçamento global no TripFacts; não substitui BudgetCategory nem Indicator.
+
+#### BudgetCategory — categoria da decomposição financeira
+- **Natureza:** componente visual.
+- **Estado e referência:** implementado em _includes/trip/budget-category.html.
+- **Finalidade/contexto:** detalhar uma categoria de custo com identificação semântica.
+- **Estrutura e hierarquia:** ícone e rótulo na linha superior, valor abaixo e nota complementar; card compacto dentro do painel de orçamento.
+- **Dados e variações:** rótulo e valor obrigatórios; nota e ícone opcionais. O ícone deve identificar a natureza do custo, não apenas indicar dinheiro.
+- **Tokens:** texto, superfície, borda, raio, tipografia, espaçamento e ícone.
+- **Responsividade/acessibilidade:** texto quebra sem clipping; ícone decorativo; rótulo sempre visível.
+- **Relações:** compõe o painel de orçamento; não é um indicador geral nem substitui FinancialIndicator.
+
 #### Indicator — informação estruturada
 - **Natureza:** componente visual.
 - **Estado e referência:** implementado em `_includes/components/indicator.html`; contrato exclusivo para informação estruturada. Não possui variante compacta do tipo Chip.
@@ -181,15 +211,15 @@ A estrutura descrita é o contrato-alvo. Quando houver divergência conhecida en
 
 #### TripFacts — resumo estruturado da viagem
 - **Natureza:** componente de domínio.
-- **Estado e referência:** implementado em `_includes/trip/trip-facts.html`, composto pelo componente visual `Indicator` (`_includes/components/indicator.html`).
+- **Estado e referência:** implementado em `_includes/trip/trip-facts.html`; componente de domínio que compõe `TripFact` (`_includes/trip/trip-fact.html`) e `FinancialIndicator` (`_includes/trip/financial-indicator.html`).
 - **Finalidade/contexto:** resumir informações essenciais de qualquer roteiro, sem introduzir regras específicas de destino.
-- **Estrutura e hierarquia:** grade fixa de seis indicadores, na ordem duração total, hospedagem, cidades-base, período, origem e retorno e orçamento; observação orçamentária opcional após a grade.
-- **Dados/variações:** cada fato recebe chave semântica estável (`duration`, `accommodation`, `base-cities`, `period`, `origin-return`, `budget`), rótulo, valor e nota opcional. A chave determina o ícone, nunca o texto do rótulo ou a posição fornecida no front matter.
+- **Estrutura e hierarquia:** grade fixa de seis fatos, na ordem duração total, hospedagem, cidades-base, período, origem e retorno e orçamento; observação orçamentária opcional após a grade.
+- **Dados/variações:** cada fato recebe chave semântica estável (`duration`, `accommodation`, `base-cities`, `period`, `origin-return`, `budget`), rótulo, valor e nota opcional. A chave determina o ícone e o componente visual, nunca o texto do rótulo ou a posição fornecida no front matter.
 - **Ícones:** duração `clock.svg`; hospedagem `bed.svg`; cidades-base `map-pin.svg`; período `calendar-check.svg`; origem/retorno `route.svg`; orçamento `price-tag.svg`.
-- **Tokens e apresentação:** cada item reutiliza integralmente o contrato de `Indicator`: rótulo, valor e nota à esquerda; ícone decorativo à direita; fundo, borda, raio, tipografia e espaçamento definidos pelo componente visual. `TripFacts` controla somente a grade de três colunas e sua adaptação responsiva.
+- **Tokens e apresentação:** os cinco fatos não financeiros usam `TripFact`, com apresentação informativa compacta; orçamento usa `FinancialIndicator`, com valor em destaque, escopo e ressalva. A grade permanece responsabilidade de `TripFacts`.
 - **Estados/interação:** informativo e não interativo; estimativas e provisões devem manter suas ressalvas.
 - **Responsividade/acessibilidade:** ordem semântica fixa; grade reduz colunas sem inverter leitura nem truncar valores; ícones são decorativos e ocultos de leitores de tela.
-- **Relações:** compõe seis instâncias de `Indicator`; não redefine nem duplica seu contrato visual. A observação de orçamento permanece fora da grade.
+- **Relações:** compõe cinco instâncias de `TripFact` e uma de `FinancialIndicator`; não reutiliza `Indicator` para o orçamento global. A observação de orçamento permanece fora da grade.
 
 #### SectionHeader
 - **Estado e referência:** padrão documentado; títulos e introduções de seção aparecem em layouts e conteúdo.
