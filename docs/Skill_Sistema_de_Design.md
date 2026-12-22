@@ -6,7 +6,7 @@ permalink: /metodo/sistema-de-design/
 
 # Skill — Sistema de Design
 
-**Versão:** 2.2  
+**Versão:** 2.3  
 **Projeto:** Planejador de Viagens  
 **Escopo:** governança da linguagem visual, tokens, temas, componentes visuais e validação da interface publicada.
 
@@ -495,3 +495,8 @@ O contrato visual deve manter alinhamento central, espaçamento interno consiste
 
 
 **Histórico:** **2.2 — 21/12/2026:** separa TripFact, FinancialIndicator e BudgetCategory do contrato visual genérico Indicator; registra TripFacts como componente de domínio que compõe componentes visuais especializados.
+
+
+### 2.3 — 21/12/2026: componentes de informações práticas e emergência
+
+- Registra os contratos visuais de PracticalInfoCard e EmergencyContact, com composição responsiva e uso de tokens existentes.
