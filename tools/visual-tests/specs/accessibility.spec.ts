@@ -154,6 +154,63 @@ test('Egypt and Morocco: all six trip indicators and public budget summaries are
     const financial = facts.locator('.financial-indicator');
     await expect(generalFacts).toHaveCount(5);
     await expect(financial).toHaveCount(1);
+
+    const visualProperties = [
+      'background-color',
+      'border-top-color',
+      'border-top-style',
+      'border-top-width',
+      'border-radius',
+      'padding-top',
+      'padding-right',
+      'padding-bottom',
+      'padding-left',
+      'font-family',
+      'font-size',
+      'font-weight',
+      'line-height',
+      'color',
+    ];
+    const generalSignatures = await generalFacts.evaluateAll((nodes, properties) =>
+      nodes.map((node) => {
+        const style = getComputedStyle(node);
+        return Object.fromEntries(properties.map((property) => [property, style.getPropertyValue(property)]));
+      }), visualProperties);
+    const financialSignature = await financial.evaluate((node, properties) => {
+      const style = getComputedStyle(node);
+      return Object.fromEntries(properties.map((property) => [property, style.getPropertyValue(property)]));
+    }, visualProperties);
+    for (const signature of generalSignatures) {
+      expect(financialSignature).toEqual(signature);
+    }
+
+    const generalValueSignatures = await generalFacts.locator('.trip-fact__value').evaluateAll((nodes) =>
+      nodes.map((node) => {
+        const style = getComputedStyle(node);
+        return {
+          color: style.color,
+          fontFamily: style.fontFamily,
+          fontSize: style.fontSize,
+          fontWeight: style.fontWeight,
+          lineHeight: style.lineHeight,
+          fontVariantNumeric: style.fontVariantNumeric,
+        };
+      })
+    );
+    const financialValueSignature = await financial.locator('.financial-indicator__value').evaluate((node) => {
+      const style = getComputedStyle(node);
+      return {
+        color: style.color,
+        fontFamily: style.fontFamily,
+        fontSize: style.fontSize,
+        fontWeight: style.fontWeight,
+        lineHeight: style.lineHeight,
+        fontVariantNumeric: style.fontVariantNumeric,
+      };
+    });
+    for (const signature of generalValueSignatures) {
+      expect(financialValueSignature).toEqual(signature);
+    }
     await expect(facts.locator('.trip-fact__label, .financial-indicator__label')).toHaveText([
       'Duração total',
       'Hospedagem',
