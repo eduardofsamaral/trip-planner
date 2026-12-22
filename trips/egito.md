@@ -2409,42 +2409,27 @@ Reconfirmar regras com autoridades e companhia aérea antes da viagem.
 {% capture egypt_travel_alert_html %}{{ egypt_travel_alert | markdownify }}{% endcapture %}
 {% include components/alert.html severity="warning" title="Aviso de viagem · alto grau de cautela" content=egypt_travel_alert_html %}
 
-<div class="practical-grid" role="group" aria-label="Orientações culturais e de segurança no Egito">
-  <article class="practical-card">
-    <div class="practical-card__header">
-      <div class="practical-card__icon" aria-hidden="true">🕌</div>
-      <h5>Vestimenta e locais religiosos</h5>
-    </div>
-    <p>Em mesquitas e bairros tradicionais, usar roupas discretas que cubram ombros e joelhos. Mulheres devem levar lenço para cobrir os cabelos quando exigido. Retirar os calçados quando indicado.</p>
-  </article>
-  <article class="practical-card">
-    <div class="practical-card__header">
-      <div class="practical-card__icon" aria-hidden="true">🌙</div>
-      <h5>Costumes e horários</h5>
-    </div>
-    <p>Manter discrição em demonstrações públicas de afeto e respeitar horários de oração. Durante o Ramadã, confirmar funcionamento de atrações, restaurantes, mercados e transportes, especialmente no iftar e no Eid al-Fitr.</p>
-  </article>
-  <article class="practical-card">
-    <div class="practical-card__header">
-      <div class="practical-card__icon" aria-hidden="true">🤝</div>
-      <h5>Negociação e gorjetas</h5>
-    </div>
-    <p>Combinar preços antes de aceitar transporte, passeio, fotografia ou ajuda; negociar com calma em bazares. Gorjetas (baksheesh) são comuns: ter notas pequenas, sem obrigação de pagar por abordagens não solicitadas.</p>
-  </article>
-  <article class="practical-card">
-    <div class="practical-card__header">
-      <div class="practical-card__icon" aria-hidden="true">📷</div>
-      <h5>Fotografia e restrições</h5>
-    </div>
-    <p>Pedir autorização antes de fotografar pessoas. O turismo oficial informa que não se deve fotografar crianças e que fotografar cidadãos egípcios exige consentimento por escrito. Não fotografar instalações militares, policiais, aeroportos ou estruturas de segurança. Fotografia pessoal não comercial é geralmente permitida em áreas públicas, sítios e museus, sem flash em ambientes internos; equipamentos profissionais, iluminação e uso comercial podem exigir autorização. Seguir sinalização e instruções locais.</p>
-  </article>
+<div class="practical-grid" role="group" aria-label="Orientações culturais no Egito">
+{% capture egypt_dress_content %}Em mesquitas e bairros tradicionais, usar roupas discretas que cubram ombros e joelhos. Mulheres devem levar lenço para cobrir os cabelos quando exigido. Retirar os calçados quando indicado.{% endcapture %}
+{% capture egypt_dress_html %}{{ egypt_dress_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="🕌" title="Vestimenta e locais religiosos" content_html=egypt_dress_html %}
+{% capture egypt_customs_content %}Manter discrição em demonstrações públicas de afeto e respeitar horários de oração. Durante o Ramadã, confirmar funcionamento de atrações, restaurantes, mercados e transportes, especialmente no iftar e no Eid al-Fitr.{% endcapture %}
+{% capture egypt_customs_html %}{{ egypt_customs_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="🌙" title="Costumes e horários" content_html=egypt_customs_html %}
+{% capture egypt_tipping_content %}Combinar preços antes de aceitar transporte, passeio, fotografia ou ajuda; negociar com calma em bazares. Gorjetas (baksheesh) são comuns: ter notas pequenas, sem obrigação de pagar por abordagens não solicitadas.{% endcapture %}
+{% capture egypt_tipping_html %}{{ egypt_tipping_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="🤝" title="Negociação e gorjetas" content_html=egypt_tipping_html %}
+{% capture egypt_photo_content %}Pedir autorização antes de fotografar pessoas. O turismo oficial informa que não se deve fotografar crianças e que fotografar cidadãos egípcios exige consentimento por escrito. Não fotografar instalações militares, policiais, aeroportos ou estruturas de segurança. Fotografia pessoal não comercial é geralmente permitida em áreas públicas, sítios e museus, sem flash em ambientes internos; equipamentos profissionais, iluminação e uso comercial podem exigir autorização. Seguir sinalização e instruções locais.{% endcapture %}
+{% capture egypt_photo_html %}{{ egypt_photo_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="📷" title="Fotografia e restrições" content_html=egypt_photo_html %}
 </div>
 
-<div class="practical-safety">
-  <h5>Cuidados de segurança por situação</h5>
-  <p><strong>Para mulheres:</strong> avisos oficiais relatam assédio verbal e físico, inclusive contra estrangeiras. Preferir aplicativos de transporte ou transfers confiáveis, evitar caminhar sozinha à noite e áreas arqueológicas isoladas. Se houver assédio, procurar funcionários do sítio ou polícia turística. Vestimenta discreta pode facilitar visitas religiosas, mas não transfere à viajante a responsabilidade por assédio.</p>
-  <p><strong>Para homens:</strong> evitar confrontos com vendedores insistentes, falsos guias e motoristas; esclarecer preços antes de aceitar serviços. Manter postura respeitosa em locais religiosos e evitar convites de desconhecidos para locais sem reputação ou preços claros.</p>
-  <p><strong>Para ambos:</strong> separar passaportes e dinheiro reserva; usar operadores com avaliações verificáveis; contratar seguro com cobertura médica, evacuação e repatriação; confirmar previamente documentos exigidos pelo hotel. Não levar drones sem autorização prévia; evitar manifestações e áreas com alertas oficiais.</p>
+<div class="practical-grid" role="group" aria-label="Segurança pessoal e cuidados operacionais no Egito">
+{% capture egypt_safety_content %}- **Para mulheres:** avisos oficiais relatam assédio verbal e físico, inclusive contra estrangeiras. Preferir aplicativos de transporte ou transfers confiáveis, evitar caminhar sozinha à noite e áreas arqueológicas isoladas. Se houver assédio, procurar funcionários do sítio ou polícia turística. Vestimenta discreta pode facilitar visitas religiosas, mas não transfere à viajante a responsabilidade por assédio.
+- **Para homens:** evitar confrontos com vendedores insistentes, falsos guias e motoristas; esclarecer preços antes de aceitar serviços. Manter postura respeitosa em locais religiosos e evitar convites de desconhecidos para locais sem reputação ou preços claros.
+- **Para ambos:** separar passaportes e dinheiro reserva; usar operadores com avaliações verificáveis; contratar seguro com cobertura médica, evacuação e repatriação; confirmar previamente documentos exigidos pelo hotel. Não levar drones sem autorização prévia; evitar manifestações e áreas com alertas oficiais.{% endcapture %}
+{% capture egypt_safety_html %}{{ egypt_safety_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="🛡️" title="Segurança pessoal e cuidados operacionais" content_html=egypt_safety_html %}
 </div>
 
 <div class="practical-grid" role="group" aria-label="Saúde e acessibilidade no Egito">
