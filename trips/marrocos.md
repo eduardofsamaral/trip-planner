@@ -547,13 +547,11 @@ transfers:
 
 {% include trip/visit-group-chapter.html type="city" name="Marrakech" id="marrakech" eyebrow="Agrupamento 01 · Cidade-base" badge="3 noites" title="Marrakech" description="Base de entrada para explorar a medina, os palácios e os jardins antes da travessia do Alto Atlas e Saara." route="Marrakech · medina, palácios e jardins" %}
 
-
 #### Perfil e logística
 
 **Perfil:** três noites como base de entrada para a medina, os souks, Jemaa el-Fna, palácios e jardins. A estadia também prepara a transição para a travessia itinerante do Alto Atlas e do Saara.
 
 **Chegada e circulação:** a chegada internacional está planejada pelo aeroporto de Marrakech (RAK). No centro histórico, a circulação é principalmente a pé; veículos não alcançam muitas ruas internas da medina. Confirmar com a hospedagem o ponto de desembarque, a distância real com bagagem e eventual encontro/apoio para chegar ao riad.
-
 
 #### Atrações e experiências
 
@@ -1010,13 +1008,11 @@ Tajines de cordeiro/frango e legumes, pão assado localmente, cuscuz e chá são
 
 {% include trip/visit-group-chapter.html type="city" name="Fez" id="fes" eyebrow="Agrupamento 03 · Cidade-base" %}
 
-
 #### Perfil e logística
 
 **Perfil:** quatro noites como base cultural para explorar a medina histórica e organizar o bate-volta principal a Meknes. Volubilis permanece uma extensão opcional, condicionada ao interesse e à confirmação do transporte rural de ida e volta.
 
 **Chegada e circulação:** Fez é alcançada ao final do circuito Atlas–Saara; o dia de chegada deve permanecer dedicado ao check-in e descanso, sem atração ou trem programado. Na medina, priorizar deslocamentos a pé e hospedagem com acesso razoável por portão e ponto de táxi; verificar ladeiras, escadarias, piso irregular e apoio com bagagem.
-
 
 #### Atrações e experiências
 
@@ -1419,13 +1415,11 @@ id=admission|value=Sem tarifa oficial padronizada|note=Confirmar eventual valor 
 
 {% include trip/visit-group-chapter.html type="city" name="Rabat" id="rabat" eyebrow="Agrupamento 04 · Cidade-base" %}
 
-
 #### Perfil e logística
 
 **Perfil:** três noites como base própria para dividir o centro histórico, a Kasbah dos Oudaias e Chellah em dias distintos, sem concentrar visitas e deslocamento ferroviário no mesmo dia.
 
 **Chegada e circulação:** a ligação prevista desde Fez é ferroviária (ONCF), com horários a confirmar. A escolha entre Rabat Ville e Rabat Agdal deve acompanhar a estação indicada no bilhete e o endereço efetivo da hospedagem. O tramway Rabat–Salé complementa caminhadas e táxis; a continuação para Casablanca também está prevista por trem.
-
 
 #### Atrações e experiências
 
@@ -1615,13 +1609,11 @@ id=opening_hours|value=09h–20h|icon=/assets/icons/clock.svg
 
 {% include trip/visit-group-chapter.html type="city" name="Casablanca" id="casablanca" eyebrow="Agrupamento 05 · Cidade-base" %}
 
-
 #### Perfil e logística
 
 **Perfil:** duas noites como base final, com tempo para a Mesquita Hassan II e o passeio Art Déco/centro histórico, além de margem antes do voo internacional de retorno por Casablanca (CMN).
 
 **Chegada e circulação:** a chegada prevista é de trem desde Rabat. Tramway e busway atendem parte dos deslocamentos urbanos; petit taxi pode ser mais conveniente para a Mesquita Hassan II, a Corniche e trajetos com bagagem. O percurso Casa Voyageurs–aeroporto CMN deve ser planejado separadamente, com horários e margem de embarque reconfirmados.
-
 
 #### Atrações e experiências
 
@@ -1986,14 +1978,11 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
 {% include trip/budget-category.html label="Despesas e gorjetas" value="R$ 600–1.100" note="Água, bebidas, lanches e pequenas despesas" icon="credit-card.svg" %}
 </div></div>
 
-**Como interpretar a faixa:** o total soma as provisões por categoria e acrescenta 10% de contingência. O circuito usa preços publicados para excursões compartilhadas de cinco dias como referência inicial; a tarifa da configuração superior com banheiro privativo ainda precisa ser confirmada. Se houver suplemento de conforto, o total poderá ultrapassar a faixa.
+**Principal incerteza:** o custo do circuito ainda depende de proposta para a categoria superior com banheiro privativo; eventual suplemento pode elevar o total.
 
-**Alimentação:** estimada a partir de referências diárias por cidade para Marrakech, Fez, Rabat e Casablanca, mais almoços durante o circuito. A conta considera as diárias de referência das quatro cidades-base, cinco almoços durante o circuito e margem de 10–15% para bebidas e extras. Nas cidades-base, pressupõe café da manhã comprado à parte; se estiver incluído na diária, o gasto real poderá ser menor. No circuito, pressupõe cafés da manhã e jantares incluídos, sujeitos à confirmação do operador.
-
-**Fontes de referência:** [Best Sahara Tours — circuito compartilhado de 5 dias, desde €235/pessoa](https://www.bestsaharatours.com/en/5-days-marrakech-to-fes-desert-tour/) · [El Wakili Berber Tours — circuito compartilhado de 5 dias, €280/pessoa](https://elwakiliberktours.com/5-days-tour-from-marrakech/) · [Do It in Morocco — orçamento diário de alimentação por cidade](https://doitinmorocco.com/where-to-eat/food-budget) · [Taxi Fes — motorista privado Fez–Meknes–Volubilis, desde 900 MAD/veículo](https://taxi-fes-airport.com/taxi-fes-meknes-volubilis) · [Karim Transport — excursão Fez–Meknes–Volubilis, 550 MAD/pessoa para duas pessoas](https://karimtransport.fesriad.site/service/daytripmeknes/). Valores publicados sujeitos a alteração; confirmar inclusões, categoria de acampamento, refeições e disponibilidade antes de contratar.
+**Alimentação:** a provisão considera cafés da manhã pagos à parte nas cidades-base; cafés da manhã e jantares do circuito dependem de confirmação do operador.
 
 ### Comparativo sazonal
-**Comparação qualitativa de 11/12/2026:** duas pessoas, hospedagem confortável e circuito de 5 dias/4 noites. As faixas são estimativas de planejamento; a categoria superior do circuito ainda depende de confirmação.
 
 {% capture primary_items %}
 <div class="seasonal-comparison__item seasonal-comparison__item--winner">
@@ -2073,15 +2062,22 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
 
 <!-- PUBLIC:END -->
 
-
-
 <!-- INTERNAL:START -->
+### Registro interno — metodologia do orçamento e comparativo sazonal
+
+#### Orçamento — Marrocos
+**Como interpretar a faixa:** o total soma as provisões por categoria e acrescenta 10% de contingência. O circuito usa preços publicados para excursões compartilhadas de cinco dias como referência inicial; a tarifa da configuração superior com banheiro privativo ainda precisa ser confirmada. Se houver suplemento de conforto, o total poderá ultrapassar a faixa.
+
+**Alimentação:** estimada a partir de referências diárias por cidade para Marrakech, Fez, Rabat e Casablanca, mais almoços durante o circuito. A conta considera as diárias de referência das quatro cidades-base, cinco almoços durante o circuito e margem de 10–15% para bebidas e extras. Nas cidades-base, pressupõe café da manhã comprado à parte; se estiver incluído na diária, o gasto real poderá ser menor. No circuito, pressupõe cafés da manhã e jantares incluídos, sujeitos à confirmação do operador.
+
+#### Comparativo sazonal — Marrocos
+**Comparação qualitativa de 11/12/2026:** duas pessoas, hospedagem confortável e circuito de 5 dias/4 noites. As faixas são estimativas de planejamento; a categoria superior do circuito ainda depende de confirmação.
+
 ### Memória de cálculo do orçamento — conteúdo de trabalho não publicado
 
 #### Orçamento preliminar — duas pessoas, outono de 2027
 
 **Referência histórica preservada:** R$ 28.700–38.300 correspondia ao circuito anterior de 4 dias/3 noites e não deve ser usado como estimativa do roteiro atual de 5 dias/4 noites. A nova faixa de planejamento substitui essa referência para fins de comparação, sem reativar o antigo teto/meta de R$ 34.000/R$ 39.000.
-
 
 **Premissas:** saída e retorno por Recife (REC); chegada em Marrakech (RAK); retorno por Casablanca (CMN); classe econômica; excursão compartilhada superior no circuito Marrakech–Merzouga–Fez; hospedagem confortável em riads/hotéis com banheiro privativo. Janela sazonal de referência: setembro–outubro de 2027. Não há datas exatas definidas, portanto as passagens abaixo são provisões baseadas em tarifas observadas em dezembro de 2026, não uma cotação emitida para datas específicas.
 
@@ -2298,8 +2294,15 @@ Em qualquer ocorrência, primeiro procurar segurança e acionar o serviço local
 - [U.S. Department of State — Morocco: números de emergência](https://travel.state.gov/en/international-travel/travel-advisories/destination.mar.html)
 - [Governo do Brasil — Embaixada em Rabat e plantão consular (documento oficial, seção de endereços)](https://www.gov.br/empresas-e-negocios/pt-br/invest-export-brasil/exportar/conheca-os-mercados/como_exportar_privado/como-exportar.pdf/marrocos.pdf#page=77)
 
+#### Orçamento, circuito e alimentação
+- [Best Sahara Tours — circuito compartilhado de 5 dias, desde €235/pessoa](https://www.bestsaharatours.com/en/5-days-marrakech-to-fes-desert-tour/)
+- [El Wakili Berber Tours — circuito compartilhado de 5 dias, €280/pessoa](https://elwakiliberktours.com/5-days-tour-from-marrakech/)
+- [Do It in Morocco — orçamento diário de alimentação por cidade](https://doitinmorocco.com/where-to-eat/food-budget)
+- [Taxi Fes — motorista privado Fez–Meknes–Volubilis, desde 900 MAD/veículo](https://taxi-fes-airport.com/taxi-fes-meknes-volubilis)
+- [Karim Transport — excursão Fez–Meknes–Volubilis, 550 MAD/pessoa para duas pessoas](https://karimtransport.fesriad.site/service/daytripmeknes/)
+Referências reunidas em dezembro de 2026; a data individual de consulta de cada link não está registrada no trecho original. Valores publicados sujeitos a alteração; confirmar inclusões, categoria de acampamento, refeições e disponibilidade antes de contratar.
+
 #### Fontes consultadas e ressalvas do orçamento
-As referências de passagens (KAYAK/Trip.com), excursão, ingressos e câmbio foram consultadas em dezembro de 2026, mas os links diretos e as datas exatas de consulta dessas cotações não estão registrados integralmente nesta versão. Até que sejam recuperados e reconferidos, tratar os valores do orçamento detalhado como estimativas preliminares, não como cotações verificáveis. Antes de atualizar o orçamento, registrar a fonte direta, a data da consulta, as condições tarifárias e se o preço é por pessoa ou pelo casal.
 
 ### Pendências, alternativas e decisões
 
