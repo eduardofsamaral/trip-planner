@@ -6,7 +6,7 @@ permalink: /metodo/planejamento/
 
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.58  
+**Versão:** 1.59  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -953,3 +953,4 @@ Os registros abaixo documentam decisões e instruções de versões anteriores. 
 
 
 .
+- **1.59 — 21/12/2026:** estabelece regras de confiabilidade para avisos de viagem e números de emergência, distingue fatos de entrada de ações de preparação e evita checklists de segurança redundantes.
