@@ -115,10 +115,10 @@ A revisão de cada roteiro deve produzir dois controles verificáveis antes da i
 #### Contrato de indicadores
 
 - Indicator usa `_includes/components/indicator.html` para fatos estruturados de atrações, visitas e cards de domínio; não é componente universal para qualquer informação numérica.
-- TripFacts permanece componente de domínio e usa TripFact (`_includes/trip/trip-fact.html`) para os cinco fatos não financeiros e FinancialIndicator (`_includes/trip/financial-indicator.html`) para o orçamento global.
+- TripFacts permanece componente de domínio e usa TripFact (`_includes/trip/trip-fact.html`) para os cinco fatos não financeiros e FinancialIndicator (`_includes/trip/financial-indicator.html`) para o orçamento global. Os contratos semânticos são distintos, mas os seis itens compartilham o mesmo tratamento visual: superfície, borda, tipografia, peso, espaçamento e alinhamento; não destacar o orçamento por tamanho ou fundo.
 - BudgetCategory (`_includes/trip/budget-category.html`) apresenta a decomposição por categoria. Não usar Indicator nem FinancialIndicator para substituir esse componente.
 - Rótulo, valor, nota e ícone devem ser nós separados, com hierarquia acessível e aparência definida pelo contrato específico do componente e pelos tokens.
-- Informações gerais da viagem mantêm a ordem semântica: duração, hospedagem/noites, cidades-base, período, origem/retorno e orçamento; os cinco primeiros usam TripFact e o último FinancialIndicator.
+- Informações gerais da viagem mantêm a ordem semântica: duração, hospedagem/noites, cidades-base, período, origem/retorno e orçamento; os cinco primeiros usam TripFact e o último FinancialIndicator. A distinção do orçamento é expressa pelo rótulo, valor e ressalva, não por uma hierarquia visual superior.
 - Atrações mantêm a ordem relativa: duração estimada, funcionamento, quando visitar, ingresso/custo e esforço físico opcional por último.
 - Excursões seguem a ordem semântica do domínio, sem depender da ordem dos parâmetros declarados na chamada Liquid.
 - Categorias financeiras sem valores não devem ser apresentadas como indicadores. Estado “A recalcular” deve ter um local principal; outros contextos só o repetem se houver risco concreto de interpretação.
