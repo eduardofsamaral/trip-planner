@@ -2462,10 +2462,12 @@ Reconfirmar regras com autoridades e companhia aérea antes da viagem.
 #### Contatos úteis e emergência
 
 <div class="emergency-contacts" aria-label="Contatos de emergência no Egito">
+  <h5 class="emergency-contacts__group">Emergência nacional</h5>
   {% include trip/emergency-contact.html icon="🚔" name="Polícia" number="122" coverage="Emergência policial local" %}
   {% include trip/emergency-contact.html icon="🚑" name="Ambulância" number="123" coverage="Emergência médica" %}
   {% include trip/emergency-contact.html icon="🛡️" name="Polícia turística" number="126" coverage="Ocorrências e apoio a visitantes" %}
   {% include trip/emergency-contact.html icon="ℹ️" name="Ministério do Turismo e Antiguidades" number="19654" coverage="Reclamações sobre serviços e locais turísticos" %}
+  <h5 class="emergency-contacts__group">Assistência consular brasileira</h5>
   {% include trip/emergency-contact.html kind="consular" icon="🇧🇷" name="Embaixada do Brasil no Cairo" number="Portal consular oficial" url="https://ec-cairo.itamaraty.gov.br/" coverage="Agendamento e orientações; confirmar contato de plantão antes da viagem" %}
 </div>
   </article>
