@@ -41,12 +41,15 @@
 }
 .transport-option__facts .transport-option__fact {
   max-width: 100%;
-  background: var(--ds-semantic-color-surface-neutral);
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
 }
 .transport-option__facts .atlas-chip__label {
-  color: var(--ds-semantic-color-text-secondary);
-  font-weight: var(--ds-semantic-font-weight-bold);
+  display: none;
 }
 .transport-option__facts .atlas-chip__value {
   color: var(--ds-semantic-color-text-primary);
+  font-weight: var(--ds-semantic-font-weight-semibold);
 }

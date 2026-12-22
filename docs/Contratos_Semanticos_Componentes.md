@@ -6,7 +6,7 @@ permalink: /metodo/contratos-semanticos-componentes/
 
 # Contratos Semânticos dos Componentes de Domínio
 
-**Versão:** 1.6  
+**Versão:** 1.7  
 **Estado:** APIs semânticas de RestaurantCard, StayCard, ExperienceCard, VisitCard e FoodCard implementadas e integradas na `main` (PRs #325, #327, #328, #330 e #331). RegionCard e VisaCard permanecem com os contratos preservados, sem migração semântica adicional nesta etapa.
 
 Este documento define as APIs semânticas dos componentes de domínio. A presença de um campo aqui não significa que o renderer já o consuma.
@@ -61,7 +61,7 @@ Subseções editoriais opcionais, com títulos e ordem controlados pelo componen
 | comfort_safety_content | Conforto e cuidados |
 | itinerary_fit_content | Como encaixar no roteiro |
 
-Usar a coleção indicators com identificadores permitidos: duration, opening_hours, best_time, admission, physical_effort e access. Cada item pode conter value, note, icon e state, quando aplicável. O identificador determina rótulo, ícone e posição; não enviar títulos livres nem slots numéricos. A coleção é variável e não exige preenchimento artificial.
+Usar a coleção indicators com identificadores permitidos: duration, opening_hours, best_time, admission, physical_effort e access. Cada item pode conter value, note e icon, quando aplicável. O campo state não integra a API dos indicadores de atrações. O identificador determina rótulo, ícone e posição; não enviar títulos livres nem slots numéricos. A coleção é variável e não exige preenchimento artificial.
 
 Prioridade editorial (must-see, recommended, complementary), indicadores, estado operacional, evidência e alertas permanecem separados. Galeria, créditos, introdução, essencial e link oficial de ação continuam como campos próprios.
 
@@ -86,7 +86,7 @@ O cabeçalho apresenta três chips nomeados: percurso, duração e modalidade de
 
 As subseções usam as chaves semânticas route, alternatives, operating_conditions, precautions e itinerary_fit. O include de ícones recebe a chave, não interpreta o título nem a posição. O mapeamento mantém ícones distintos dentro do VisitCard: footsteps.svg, bus.svg, clock.svg, shield-check.svg e calendar-check.svg, respectivamente.
 
-Cada transport_option pode registrar modalidade, duração porta a porta, custo e moeda, conforto, frequência, risco de conexão, fonte, data e observações. Os critérios de custo, conforto, frequência e risco são opcionais: renderizar somente os que tragam informação útil para a escolha, como chips compactos com rótulo visível, valor e ícone semântico específico (credit-card, armchair, calendar-check e shield-alert, respectivamente). Omitir campos sem dado relevante, sem placeholders. Avaliações qualitativas devem ser identificadas como relativas/preliminares e nunca apresentadas como cotação ou tarifa confirmada; não inventar valores, frequências ou garantias. Dados desconhecidos permanecem explicitamente não confirmados ou não encontrados quando essa condição altera a decisão. Comparação de transporte é estrutura própria, não HTML livre em transport_content. A logística da excursão não deve ser modelada como ficha de atração. A síntese não deve repetir “Dinâmica logística” nem descrever novamente a condição de bate-volta já identificada pelo componente.
+Cada transport_option pode registrar modalidade, duração porta a porta, custo e moeda, conforto, frequência, risco de conexão, fonte, data e observações. Os critérios de custo, conforto, frequência e risco são opcionais: renderizar somente os que tragam informação útil para a escolha, como chips transparentes, sem fundo ou borda de cápsula, com valor conciso e ícone semântico específico; o nome do critério permanece no nome acessível, não como rótulo visual. O valor deve ser autossuficiente e explícito (por exemplo, “Confortável”, “Razoável”, “Desconfortável” ou “Baixo risco”), evitando “Alto”, “Médio” ou “Baixo” isolados (credit-card, armchair, calendar-check e shield-alert, respectivamente). Omitir campos sem dado relevante, sem placeholders. Avaliações qualitativas devem ser identificadas como relativas/preliminares e nunca apresentadas como cotação ou tarifa confirmada; não inventar valores, frequências ou garantias. Dados desconhecidos permanecem explicitamente não confirmados ou não encontrados quando essa condição altera a decisão. Comparação de transporte é estrutura própria, não HTML livre em transport_content. A logística da excursão não deve ser modelada como ficha de atração. A síntese não deve repetir “Dinâmica logística” nem descrever novamente a condição de bate-volta já identificada pelo componente.
 
 ## 5. FoodCard — prato ou bebida
 

@@ -50,7 +50,6 @@
           {% assign current_indicator_value = "" %}
           {% assign current_indicator_note = "" %}
           {% assign current_indicator_icon = "" %}
-          {% assign current_indicator_state = "" %}
           {% for indicator_field in indicator_fields %}
             {% assign indicator_field_name = indicator_field | split: "=" | first | strip %}
             {% assign indicator_field_value = indicator_field | remove_first: indicator_field_name | remove_first: "=" | strip %}
@@ -59,7 +58,6 @@
               {% when "value" %}{% assign current_indicator_value = indicator_field_value %}
               {% when "note" %}{% assign current_indicator_note = indicator_field_value %}
               {% when "icon" %}{% assign current_indicator_icon = indicator_field_value %}
-              {% when "state" %}{% assign current_indicator_state = indicator_field_value %}
             {% endcase %}
           {% endfor %}
           {% if current_indicator_id == wanted_indicator_id and current_indicator_value != blank %}
@@ -74,7 +72,7 @@
               {% when "physical_effort" %}{% assign indicator_label = "Esforço físico" %}{% assign indicator_default_icon = "/assets/icons/footsteps.svg" %}
             {% endcase %}
             {% assign current_indicator_icon = current_indicator_icon | default: indicator_default_icon %}
-            {% include components/indicator.html label=indicator_label value=current_indicator_value icon=current_indicator_icon note=current_indicator_note state=current_indicator_state %}
+            {% include components/indicator.html label=indicator_label value=current_indicator_value icon=current_indicator_icon note=current_indicator_note %}
           {% endif %}
         {% endfor %}
       {% endfor %}
