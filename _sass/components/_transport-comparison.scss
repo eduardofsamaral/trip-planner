@@ -1,6 +1,7 @@
 /* Estados semânticos e composição da comparação de transporte */
 
-.trip-transfer__status { padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm); border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-neutral); border-radius: var(--ds-semantic-radius-pill); color: var(--ds-semantic-color-text-neutral); background: var(--ds-semantic-color-surface-neutral); font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-extrabold); }
+.trip-transfer__route { color: var(--ds-semantic-color-text-primary); }
+.trip-transfer__status { padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm); border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-neutral); border-radius: var(--ds-semantic-radius-pill); color: var(--ds-semantic-color-text-primary); background: var(--ds-semantic-color-surface-neutral); font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-extrabold); }
 .trip-transfer__status--preferred { border-color: var(--ds-semantic-color-border-strong); color: var(--ds-semantic-color-text-success); background: var(--ds-semantic-color-surface-success); }
 .trip-transfer__status--reference { border-color: var(--ds-semantic-color-border-progress); color: var(--ds-semantic-color-text-progress); background: var(--ds-semantic-color-surface-progress); }
 .trip-transfer__status--review { border-color: var(--ds-semantic-color-border-warning); color: var(--ds-semantic-color-text-warning-strong); background: var(--ds-semantic-color-surface-warning); }
