@@ -27,6 +27,15 @@ def test_visa_status_uses_explicit_semantic_state_and_matching_tokens():
     assert "color-warning" not in base
 
 
+def test_visa_card_optional_official_procedure_link_is_paired_and_nonduplicative():
+    component = Path("_includes/trip/visa-card.html").read_text(encoding="utf-8")
+    assert "visa.procedure_url and visa.procedure_label" in component
+    assert 'href="{{ visa.procedure_url | escape }}"' in component
+    assert "{{ visa.procedure_label | escape }}" in component
+    assert "visa.source_url" in component
+    assert "visa.reconfirmation" in component
+
+
 def test_all_current_visa_cards_declare_their_semantic_state():
     trip_files = sorted(Path("trips").glob("*.md"))
     visa_cards = {}
