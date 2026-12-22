@@ -1742,7 +1742,8 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 .practical-card p, .practical-safety p {
   margin: 0;
   color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-sm);
+  font-family: var(--ds-semantic-font-family-body);
+  font-size: var(--ds-semantic-font-size-body);
   line-height: 1.58;
 }
 .practical-safety {

@@ -87,5 +87,12 @@ class PracticalInfoComponentTests(unittest.TestCase):
         self.assertNotIn("Telefone geral da Embaixada:", morocco)
 
 
+    def test_practical_card_paragraphs_match_list_body_typography(self):
+        styles = read("assets/main.scss")
+        paragraph_rule = styles.split(".practical-card p, .practical-safety p {", 1)[1].split("}", 1)[0]
+        self.assertIn("font-family: var(--ds-semantic-font-family-body)", paragraph_rule)
+        self.assertIn("font-size: var(--ds-semantic-font-size-body)", paragraph_rule)
+        self.assertNotIn("font-size: var(--ds-semantic-font-size-sm)", paragraph_rule)
+
 if __name__ == "__main__":
     unittest.main()
