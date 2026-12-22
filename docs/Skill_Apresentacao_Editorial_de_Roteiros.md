@@ -1080,6 +1080,14 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - Usar fonte oficial do país de destino para elegibilidade, modalidade, tarifa e documentos. Registrar a data de consulta e orientar reconfirmação antes da solicitação e do embarque.
 - O painel resume a situação; a seção de preparação mantém instruções e checklist completos. Não remover nem duplicar desnecessariamente os detalhes.
 - O componente deve usar um aside nomeado, links descritivos, texto legível sem depender de cor/ícones e grade responsiva com uma coluna em telas estreitas.
+- O VisaCard pode exibir procedure_url + procedure_label como link de ação oficial opcional; não substituir fonte, data, estado ou reconfirmação e não repetir o procedimento em prosa quando o link e o painel já o comunicarem.
+
+### Informações práticas e contatos de emergência
+- Agrupar orientações em PracticalInfoCard por tema (cultura, segurança, saúde, acessibilidade, leis e contingências) quando isso melhorar a consulta. Não fragmentar cada parágrafo em card; manter listas longas separadas por assunto e preservar conteúdo específico.
+- Alertas de viagem que afetem o roteiro usam Alert com severidade, escopo geográfico, data de verificação e fonte. Cautela elevada deve ser warning, não critical, salvo evidência de risco imediato/impeditivo. Não exibir nota genérica como alerta.
+- Usar EmergencyContact nos dois pilotos e em roteiros futuros com contatos operacionais. Agrupar emergência nacional, contatos locais por cidade e assistência consular; associar cada número à cobertura e observações confirmadas.
+- Se fontes divergirem em números de emergência, registrar a divergência explicitamente. Não atribuir diferença a celular/fixo, rede ou telefone estrangeiro sem confirmação primária; orientar reconfirmação local e alternativa de acionamento pelo hotel/operador.
+- Não criar checklist de segurança universal. Manter checklist separado apenas quando cada item for ação verificável, não redundante e não tiver melhor localização junto ao documento, excursão, transporte ou contato correspondente.
 
 
 - **5.17 — 16/12/2026:** definido o cabeçalho horizontal dos cards de orientação prática: ícone à esquerda do título, alinhamento vertical, descrição abaixo e manutenção do padrão em telas estreitas. Regra aplicada aos cards de cultura, etiqueta e segurança do piloto Egito; não altera os contratos visuais de atrações, gastronomia ou hospedagem.
