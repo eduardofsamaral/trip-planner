@@ -53,6 +53,7 @@ class PracticalInfoComponentTests(unittest.TestCase):
         self.assertIn("GOV.UK e Smartraveller listam", morocco)
         self.assertIn("France Diplomatie lista", morocco)
         self.assertIn("não permitem afirmar que a diferença corresponda a telefone móvel versus fixo", morocco)
+        self.assertIn("não foi possível corroborar um número acionável", morocco)
         self.assertNotIn("190 (móvel) / 19 (fixo)", morocco)
         self.assertNotIn("150 (móvel) / 15 (fixo)", morocco)
 
