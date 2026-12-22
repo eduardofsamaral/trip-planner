@@ -1,7 +1,7 @@
 <article class="emergency-contact{% if include.kind == 'consular' %} emergency-contact--embassy{% endif %}">
   {% if include.icon %}<span class="emergency-contact__icon" aria-hidden="true">{{ include.icon | escape }}</span>{% endif %}
   <div>
-    <h5>{{ include.name | escape }}</h5>
+    <h6>{{ include.name | escape }}</h6>
     {% if include.url %}<strong><a href="{{ include.url | escape }}" target="_blank" rel="noopener noreferrer">{{ include.number | escape }}</a></strong>
     {% else %}<strong>{{ include.number | escape }}</strong>{% endif %}
     {% if include.coverage %}<p>{{ include.coverage | escape }}</p>{% endif %}
