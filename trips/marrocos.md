@@ -2193,7 +2193,7 @@ Referências: [ASIRT — Road Safety Review: Morocco (2025), seção sobre acess
 {% include trip/practical-info-card.html icon="♿" title="Acessibilidade e mobilidade" content_html=morocco_accessibility_html %}
 </div>
 
-Salvar os contatos no celular e também em uma cópia offline. As fontes consultadas divergem nos números curtos: GOV.UK e Smartraveller listam **190** para polícia e **150** para ambulância/bombeiros; France Diplomatie lista **19** e **15**, respectivamente. As fontes verificadas não permitem afirmar que a diferença corresponda a telefone móvel versus fixo. Antes da viagem, reconfirmar a discagem com a hospedagem ou autoridade local; se a chamada não completar, pedir ao hotel/operador que acione o serviço.
+#### Contatos úteis e emergência
 
 <div class="emergency-contacts" role="group" aria-label="Contatos de emergência no Marrocos">
   <h5 class="emergency-contacts__group">Emergência nacional</h5>
@@ -2209,8 +2209,6 @@ Salvar os contatos no celular e também em uma cópia offline. As fontes consult
   {% include trip/emergency-contact.html kind="consular" icon="🇧🇷" name="Embaixada do Brasil em Rabat · Setor Consular" number="+212 537 57 27 32" coverage="Setor Consular · consular.rabat@itamaraty.gov.br" note="Central: +212 537 57 27 30 · Plantão: +212 661 16 81 81 (somente emergências consulares graves e imediatas). Endereço: 38, rue Mohamed Bahraoui, Souissi, Rabat." %}
   {% include trip/emergency-contact.html kind="consular" icon="🇧🇷" name="Plantão Consular do Itamaraty · Brasil" number="+55 61 98260-0610" coverage="Emergências consulares fora do horário da repartição local" note="Não substitui polícia, ambulância ou bombeiros no Marrocos." %}
 </div>
-
-**Nota sobre os contatos locais:** polícia turística de Marrakech, brigada turística de Fez, polícia central de Rabat e Casablanca constam na página de contatos da France Diplomatie, atualizada em 18/11/2026. A mesma página também menciona SAMU/SMUP de Rabat, mas não foi possível corroborar um número acionável nas fontes consultadas; por isso, ele não é apresentado como contato telefônico. Os números curtos são confirmados também por orientações do GOV.UK e do Departamento de Estado dos EUA. Reconfirmar números, disponibilidade e códigos de discagem imediatamente antes da viagem; cobertura e tempo de resposta podem variar fora das cidades.
 
 Em qualquer ocorrência, primeiro procurar segurança e acionar o serviço local adequado. Depois, avisar a seguradora, o operador/hotel e a Embaixada quando a situação justificar assistência consular. Em caso de roubo, solicitar registro policial para o seguro. Confirmar todos os contatos novamente antes da viagem, pois números e escalas de atendimento podem mudar.
 

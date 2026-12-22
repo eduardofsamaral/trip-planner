@@ -50,12 +50,18 @@ class PracticalInfoComponentTests(unittest.TestCase):
 
     def test_morocco_emergency_dialing_disagreement_is_not_explained_as_mobile_vs_fixed(self):
         morocco = read("trips/marrocos.md")
-        self.assertIn("GOV.UK e Smartraveller listam", morocco)
-        self.assertIn("France Diplomatie lista", morocco)
-        self.assertIn("não permitem afirmar que a diferença corresponda a telefone móvel versus fixo", morocco)
-        self.assertIn("não foi possível corroborar um número acionável", morocco)
+        self.assertIn('name="Polícia · referência GOV.UK e Smartraveller"', morocco)
+        self.assertIn('name="Ambulância e bombeiros · GOV.UK e Smartraveller"', morocco)
+        self.assertIn('number="190"', morocco)
+        self.assertIn('number="150"', morocco)
+        self.assertIn("France Diplomatie lista 19", morocco)
+        self.assertIn("France Diplomatie lista 15", morocco)
+        self.assertIn("sem confirmação de regra móvel/fixo", morocco)
+        self.assertNotIn("GOV.UK e Smartraveller listam 190", morocco)
+        self.assertNotIn("não foi possível corroborar um número acionável", morocco)
         self.assertNotIn("190 (móvel) / 19 (fixo)", morocco)
         self.assertNotIn("150 (móvel) / 15 (fixo)", morocco)
+        self.assertNotIn("SAMU/SMUP", morocco)
 
     def test_redundant_morocco_safety_checklist_is_removed_but_document_checklist_remains(self):
         morocco = read("trips/marrocos.md")
