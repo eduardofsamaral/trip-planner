@@ -2267,15 +2267,6 @@ Salvar os contatos no celular e também em uma cópia offline. As fontes consult
 
 **Nota sobre os contatos locais:** polícia turística de Marrakech, brigada turística de Fez, polícia central de Casablanca e SAMU/SMUP de Rabat constam na página de contatos da France Diplomatie, atualizada em 18/11/2026. Os números curtos são confirmados também por orientações do GOV.UK e do Departamento de Estado dos EUA. Reconfirmar números, disponibilidade e códigos de discagem imediatamente antes da viagem; cobertura e tempo de resposta podem variar fora das cidades.
 
-**Embaixada do Brasil em Rabat — Setor Consular**
-- Telefone geral da Embaixada: **+212 537 57 27 30**.
-- Setor Consular: **+212 537 57 27 32**.
-- E-mail consular: **consular.rabat@itamaraty.gov.br**.
-- Plantão Consular no Marrocos: **+212 661 16 81 81** — usar somente em emergências consulares que exijam atuação imediata, como prisão, violência grave, acidente grave ou risco à vida/segurança de brasileiro.
-- Endereço: 38, rue Mohamed Bahraoui, Souissi, Rabat.
-
-**Plantão Consular do Itamaraty no Brasil:** **+55 61 98260-0610**, para emergências consulares fora do horário de atendimento da repartição local. Não substitui polícia, ambulância ou bombeiros no Marrocos.
-
 Em qualquer ocorrência, primeiro procurar segurança e acionar o serviço local adequado. Depois, avisar a seguradora, o operador/hotel e a Embaixada quando a situação justificar assistência consular. Em caso de roubo, solicitar registro policial para o seguro. Confirmar todos os contatos novamente antes da viagem, pois números e escalas de atendimento podem mudar.
 
 ### Fontes consultadas e itens a reconfirmar
