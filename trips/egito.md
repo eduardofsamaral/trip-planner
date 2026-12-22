@@ -2021,30 +2021,7 @@ Antes de classificar qualquer propriedade como recomendada, registrar para a mes
 
 <!-- PUBLIC:END -->
 
-<!-- PUBLIC:START -->
 
-### Matriz transversal de acesso e modalidades de visita
-Classificação aplicada apenas às atrações deste roteiro: **A** — transporte público e caminhada; **B** — transporte público com conexão ou último trecho local; **C** — excursão recomendada, mas não obrigatória; **D** — serviço especializado praticamente necessário; **E** — operação sazonal, clima, reserva ou horário condicionante. A classificação não substitui a validação de horários e segurança.
-
-<div class="table-scroll" role="region" aria-label="Matriz transversal de acesso e modalidades de visita" tabindex="0" markdown="1">
-
-| Base / atração | Classe | Acesso autônomo | Excursão ou serviço | Tempo útil e observações | Pendências |
-|---|---|---|---|---|---|
-| Cairo — Museu Egípcio/Tahrir, centro histórico e Khan el-Khalili | A/B | Metrô, caminhada em trechos curtos e transporte por aplicativo para ligações menos práticas | Guia opcional para contexto histórico | Meio dia a dia inteiro, conforme combinação; evitar atravessar a cidade repetidamente | Conferir dias/horários e acessos vigentes |
-| Gizé — Pirâmides e Esfinge; Grande Museu Egípcio | B | Transporte urbano até a área, com último trecho por táxi/aplicativo ou transfer | Guia opcional; transfer facilita agrupar os dois locais | Dia inteiro se combinados; trânsito entre Gizé e o museu pode alterar o tempo disponível | Confirmar portões, ingressos com horário e logística de retorno |
-| Saqqara e Mênfis | C | Possível com combinação de transporte, mas pouco eficiente para visitar os sítios no mesmo dia | Motorista/guia ou excursão com preço e inclusões definidos | Dia inteiro; já previsto como excursão desde Cairo | Confirmar roteiro, entradas, espera, preço e cancelamento |
-| Luxor — Karnak e Templo de Luxor | A/B | Táxi/aplicativo e caminhada apenas nos trechos próximos; transporte público local pode exigir adaptação | Guia opcional para interpretação | Meio dia a dia leve; visitar cedo ou no fim da tarde conforme calor e horários | Confirmar horários e bilhetes |
-| Luxor — Vale dos Reis, Hatshepsut e Colossos de Memnon | C | Ferry e táxis podem funcionar, mas exigem coordenação entre sítios na margem oeste | Motorista/guia por meio período ou dia inteiro é a opção prática | Dia inteiro ou manhã longa; começar cedo e agrupar por margem | Confirmar ingressos, tumbas especiais, travessia e preço do veículo |
-| Dendera desde Luxor | C | Transporte público não é a opção mais simples para uma visita com tempo útil | Carro/guia ou excursão com retorno definido | Meio dia longo; estimativa atual de até 1 h 30 min por sentido, sujeita a trânsito e controles | Confirmar permissões, operação, duração e segurança |
-| Abydos + Dendera desde Luxor | D | Não recomendado como deslocamento independente improvisado | Excursão privada/operador especializado | Dia inteiro muito longo; Abydos pode aproximar-se ou ultrapassar 3 h por sentido | Só reavaliar com interesse arqueológico prioritário e confirmação de rota/segurança |
-| Aswan — Philae | B | Transporte até a marina e barco local até a ilha | Barco/transfer local organizado; guia opcional | Meio dia, incluindo embarque e visita | Confirmar ponto de embarque, tarifa e horários |
-| Aswan — passeio pelo Nilo e vilarejos núbios | C | Algumas partes podem ser feitas independentemente, mas dependem de barco e acesso local | Barqueiro/operador local com preço e retorno combinados | Meio dia; evitar aceitar transporte informal sem preço claro | Confirmar operador, duração, inclusões e ponto de retorno |
-| Abu Simbel desde Aswan — voo | E | Não é acesso terrestre autônomo; depende de voo sazonal e transfer local | Bilhete aéreo e transfer aeroporto–templos, reservados separadamente ou em pacote | Pode viabilizar visita no mesmo dia; voos de cerca de 45 min por trecho e permanência de aproximadamente 1h30–2h no sítio | Confirmar operação na data, ida e volta, bagagem, transfer, cancelamento e margem |
-| Abu Simbel desde Aswan — excursão rodoviária compartilhada | D | Não é adequada como deslocamento independente; exige operador organizado | Excursão compartilhada de dia inteiro com pickup e retorno a Aswan | Produto consultado anuncia cerca de 10 h totais; estrada de aproximadamente 3–3 h 30 min por sentido | Confirmar se ingresso e guia estão incluídos, hora de saída/retorno, checkpoints, alimentação, conforto do veículo e cancelamento. Dia seguinte reservado para descanso/margem. |
-
-</div>
-
-<!-- PUBLIC:END -->
 
 <!-- PUBLIC:START -->
 
