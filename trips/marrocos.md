@@ -2184,6 +2184,19 @@ Para a excursão compartilhada, enviar ao operador os dados exigidos apenas por 
 {% capture morocco_culture_html %}{{ morocco_culture_content | markdownify }}{% endcapture %}
 <div class="practical-grid" aria-label="Cultura e etiqueta no Marrocos">
 {% include trip/practical-info-card.html icon="🧭" title="Cultura e etiqueta" content_html=morocco_culture_html %}
+{% capture morocco_accessibility_content %}A acessibilidade varia bastante entre edifícios, ruas e serviços; não considerar o roteiro integralmente acessível sem verificação específica.
+
+- **Fez:** a medina fica em terreno inclinado e inclui percursos irregulares; rotas com menos barreiras existem, mas dependem do trajeto escolhido e de apoio local.
+- **Marrakech:** praças e eixos mais amplos tendem a ser menos exigentes; trechos da medina podem ter piso irregular e pequenos degraus.
+- **Riads e hospedagens:** confirmar separadamente degraus na entrada, escadas internas, elevador, largura de portas, banheiro e acesso real ao quarto. Uma indicação genérica de “acessível” não comprova o percurso completo.
+- **Mesquita Hassan II:** uma operadora especializada descreve a área principal como em grande parte acessível, mas informa barreiras nas salas de ablução; confirmar diretamente com a administração antes da visita.
+- **Circuito Atlas–Saara:** confirmar com o operador embarque/desembarque, pausas, instalações sanitárias, terreno do acampamento, acesso ao quarto e possibilidade de participar das atividades opcionais.
+
+Antes de contratar hospedagem ou circuito, informar os requisitos concretos e solicitar fotos/vídeo recentes do percurso e das instalações. As fontes abaixo são referências de contexto, não certificação de acessibilidade de uma propriedade, atração ou operador específico.
+
+**Referências:** [ASIRT — Road Safety Review: Morocco (2025), seção sobre acessibilidade](https://asirt-rsr-updates.s3.us-east-1.amazonaws.com/ASIRT-Morocco-144-RSR.pdf#page=6) · [Morocco Accessible Travel — roteiros e notas de acessibilidade em Fez, Marrakech e Hassan II](https://www.moroccoaccessibletravel.com/tours/imperial-cities-tour/).{% endcapture %}
+{% capture morocco_accessibility_html %}{{ morocco_accessibility_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="♿" title="Acessibilidade e mobilidade" content_html=morocco_accessibility_html %}
 </div>
 
 {% capture morocco_travel_alert %}Os avisos oficiais consultados destacam furtos em áreas turísticas, assédio a mulheres, golpes com falsos guias, riscos rodoviários, manifestações e ameaça terrorista. Na atualização de 12/12/2026, o Smartraveller mantém recomendação de cautela elevada para Marrocos e desaconselha a faixa de 40 km ao norte/oeste do Berm e as regiões a sul/leste dessa linha por risco de conflito; o roteiro-base Marrakech–Atlas–Merzouga–Fez–Rabat–Casablanca não inclui essas zonas. Não acrescentar desvios ao Saara Ocidental ou áreas de fronteira sem nova avaliação oficial. A França atualizou sua orientação de segurança em 18/11/2026 e o GOV.UK mantinha seu aviso atualizado em 10/12/2026. As avaliações são recomendações de governos estrangeiros, não garantia de segurança nem avaliação específica para viajantes brasileiros.{% endcapture %}
