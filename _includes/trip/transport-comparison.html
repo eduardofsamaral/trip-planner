@@ -49,12 +49,13 @@
           </div>
           {% if option_duration != blank %}<div class="transport-option__duration">{{ option_duration | escape }}</div>{% endif %}
           {% if option_cost.size > 0 or option_comfort.size > 0 or option_frequency.size > 0 or option_connection_risk.size > 0 %}
-            <div class="transport-option__facts" aria-label="Comparação resumida">
-              {% if option_cost.size > 0 %}{% capture cost_chip_value %}{{ option_cost | escape }}{% if option_currency != blank %} {{ option_currency | escape }}{% endif %}{% endcapture %}{% include components/chip.html label="Custo" value=cost_chip_value icon="/assets/icons/credit-card.svg" hide_label=true class="transport-option__fact" %}{% endif %}
-              {% if option_comfort.size > 0 %}{% include components/chip.html label="Conforto" value=option_comfort icon="/assets/icons/armchair.svg" show_label=true class="transport-option__fact" %}{% endif %}
-              {% if option_frequency.size > 0 %}{% include components/chip.html label="Frequência" value=option_frequency icon="/assets/icons/calendar-check.svg" show_label=true class="transport-option__fact" %}{% endif %}
-              {% if option_connection_risk.size > 0 %}{% include components/chip.html label="Conexões e risco" value=option_connection_risk icon="/assets/icons/shield-alert.svg" show_label=true class="transport-option__fact" %}{% endif %}
-            </div>
+            <p class="transport-option__assessment">
+              {% assign assessment_separator = "" %}
+              {% if option_cost.size > 0 %}<span><strong>Custo:</strong> {{ option_cost | escape }}{% if option_currency != blank %} {{ option_currency | escape }}{% endif %}</span>{% assign assessment_separator = " · " %}{% endif %}
+              {% if option_comfort.size > 0 %}{{ assessment_separator }}<span><strong>Conforto:</strong> {{ option_comfort | escape }}</span>{% assign assessment_separator = " · " %}{% endif %}
+              {% if option_frequency.size > 0 %}{{ assessment_separator }}<span><strong>Frequência:</strong> {{ option_frequency | escape }}</span>{% assign assessment_separator = " · " %}{% endif %}
+              {% if option_connection_risk.size > 0 %}{{ assessment_separator }}<span><strong>Conexões e risco:</strong> {{ option_connection_risk | escape }}</span>{% endif %}
+            </p>
           {% endif %}
           {% if option_notes != blank %}<div class="transport-option__notes">{{ option_notes | markdownify }}</div>{% endif %}
         </article>
