@@ -112,6 +112,8 @@ visa_status:
   source_url: "https://www.consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc"
   checked_at: "13/10/2026 · verificação secundária da lista oficial"
   reconfirmation: "A lista oficial pode ser atualizada. Reconfirmar a isenção, o limite de permanência, a validade do passaporte e os documentos exigidos antes de emitir os voos e novamente antes do embarque."
+  procedure_label: "Consultar formalidades e elegibilidade no portal oficial"
+  procedure_url: "https://www.acces-maroc.ma/"
 circuit_stages:
   - day: "DIA 1"
     title: "Marrakech → Alto Atlas → Aït Ben Haddou → Dades/Ouarzazate"
@@ -2227,16 +2229,18 @@ Os avisos oficiais consultados destacam furtos em áreas turísticas, assédio a
 - Avisar familiares sobre o itinerário e combinar check-ins nos dias de deslocamento longo.
 - Em caso de roubo ou agressão, priorizar sair do local e buscar ajuda; solicitar registro policial para acionar seguro. Em caso de perda do passaporte, contatar a representação consular brasileira e a seguradora.
 
-Salvar estes números no celular e também em uma cópia offline. As fontes estrangeiras consultadas distinguem números para telefone móvel e fixo: polícia **190 (móvel) / 19 (fixo)**; ambulância/bombeiros **150 (móvel) / 15 (fixo)**; Gendarmerie **177**. Ao ligar de um telefone estrangeiro, confirmar a discagem internacional e pedir ao hotel/operador que acione o serviço local se a chamada não completar.
+Salvar os contatos no celular e também em uma cópia offline. As fontes consultadas divergem nos números curtos: GOV.UK e Smartraveller listam **190** para polícia e **150** para ambulância/bombeiros; France Diplomatie lista **19** e **15**, respectivamente. As fontes verificadas não permitem afirmar que a diferença corresponda a telefone móvel versus fixo. Antes da viagem, reconfirmar a discagem com a hospedagem ou autoridade local; se a chamada não completar, pedir ao hotel/operador que acione o serviço.
 
-<div class="emergency-grid" aria-label="Contatos de emergência no Marrocos">
-<article><span>POLÍCIA · CIDADES</span><strong>190 / 19</strong><small>190 em móvel; 19 em telefone fixo</small></article>
-<article><span>GENDARMERIE ROYALE</span><strong>177</strong><small>Estradas e áreas fora dos centros urbanos</small></article>
-<article><span>AMBULÂNCIA · BOMBEIROS</span><strong>150 / 15</strong><small>150 em móvel; 15 em telefone fixo</small></article>
-<article><span>POLÍCIA TURÍSTICA · MARRAKECH</span><strong>+212 524 38 46 01</strong><small>Alternativa: +212 524 88 86 80 · linha turística</small></article>
-<article><span>BRIGADA TURÍSTICA · FEZ</span><strong>+212 535 62 48 43</strong><small>Contato local publicado por France Diplomatie</small></article>
-<article><span>POLÍCIA CENTRAL · RABAT</span><strong>+212 537 72 02 31</strong><small>Alternativa: +212 537 72 02 32 · France Diplomatie</small></article>
-<article><span>POLÍCIA CENTRAL · CASABLANCA</span><strong>+212 522 98 98 65</strong><small>Contato local publicado por France Diplomatie</small></article>
+<div class="emergency-contacts" aria-label="Contatos de emergência no Marrocos">
+  {% include trip/emergency-contact.html icon="🚔" name="Polícia · referência GOV.UK e Smartraveller" number="190" coverage="Emergência policial nas cidades" note="France Diplomatie lista 19; divergência entre fontes, sem confirmação de regra móvel/fixo." %}
+  {% include trip/emergency-contact.html icon="🚑" name="Ambulância e bombeiros · GOV.UK e Smartraveller" number="150" coverage="Emergência médica e incêndio" note="France Diplomatie lista 15; divergência entre fontes, sem confirmação de regra móvel/fixo." %}
+  {% include trip/emergency-contact.html icon="🚓" name="Gendarmerie Royale" number="177" coverage="Estradas e áreas fora dos centros urbanos" %}
+  {% include trip/emergency-contact.html icon="🛡️" name="Polícia turística · Marrakech" number="+212 524 38 46 01" coverage="Contato local publicado por France Diplomatie" note="Alternativa publicada: +212 524 88 86 80." %}
+  {% include trip/emergency-contact.html icon="🛡️" name="Brigada turística · Fez" number="+212 535 62 48 43" coverage="Contato local publicado por France Diplomatie" %}
+  {% include trip/emergency-contact.html icon="🚔" name="Polícia central · Rabat" number="+212 537 72 02 31" coverage="Contato local publicado por France Diplomatie" note="Alternativa publicada: +212 537 72 02 32." %}
+  {% include trip/emergency-contact.html icon="🚔" name="Polícia central · Casablanca" number="+212 522 98 98 65" coverage="Contato local publicado por France Diplomatie" %}
+  {% include trip/emergency-contact.html kind="consular" icon="🇧🇷" name="Embaixada do Brasil em Rabat · Setor Consular" number="+212 537 57 27 32" coverage="Setor Consular · consular.rabat@itamaraty.gov.br" note="Central: +212 537 57 27 30 · Plantão: +212 661 16 81 81 (somente emergências consulares graves e imediatas). Endereço: 38, rue Mohamed Bahraoui, Souissi, Rabat." %}
+  {% include trip/emergency-contact.html kind="consular" icon="🇧🇷" name="Plantão Consular do Itamaraty · Brasil" number="+55 61 98260-0610" coverage="Emergências consulares fora do horário da repartição local" note="Não substitui polícia, ambulância ou bombeiros no Marrocos." %}
 </div>
 
 **Nota sobre os contatos locais:** polícia turística de Marrakech, brigada turística de Fez, polícia central de Casablanca e SAMU/SMUP de Rabat constam na página de contatos da France Diplomatie, atualizada em 18/11/2026. Os números curtos são confirmados também por orientações do GOV.UK e do Departamento de Estado dos EUA. Reconfirmar números, disponibilidade e códigos de discagem imediatamente antes da viagem; cobertura e tempo de resposta podem variar fora das cidades.
@@ -2251,13 +2255,6 @@ Salvar estes números no celular e também em uma cópia offline. As fontes estr
 **Plantão Consular do Itamaraty no Brasil:** **+55 61 98260-0610**, para emergências consulares fora do horário de atendimento da repartição local. Não substitui polícia, ambulância ou bombeiros no Marrocos.
 
 Em qualquer ocorrência, primeiro procurar segurança e acionar o serviço local adequado. Depois, avisar a seguradora, o operador/hotel e a Embaixada quando a situação justificar assistência consular. Em caso de roubo, solicitar registro policial para o seguro. Confirmar todos os contatos novamente antes da viagem, pois números e escalas de atendimento podem mudar.
-
-#### Checklist de segurança e preparação
-- [ ] Seguro viagem com cobertura médica e atividades do deserto.
-- [ ] Cópias digitais e impressas de passaportes, apólice, reservas e bilhetes.
-- [ ] Contatos da representação brasileira, seguradora, hotéis e operador salvos offline.
-- [ ] Confirmar credenciais, avaliações e inclusões da excursão compartilhada.
-- [ ] Verificar avisos de viagem, manifestações, clima do Atlas e condições das estradas pouco antes da saída.
 
 ### Fontes consultadas e itens a reconfirmar
 
