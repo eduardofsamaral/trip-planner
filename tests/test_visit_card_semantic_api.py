@@ -43,6 +43,8 @@ def test_visit_card_renderer_uses_named_semantic_sections_and_transport_collecti
     for field in DETAIL_FIELDS:
         assert field.removesuffix("_content") in template
     assert 'include.transport_options' in template
+    assert 'class="transport-comparison"' in template
+    assert 'class="transport-card"' not in template
     assert 'data-recommendation="{{ option_status | escape }}"' in template
     assert 'transport-option__tag--{{ option_status | escape }}' in template
     assert 'if option_cost != blank' in template
