@@ -116,10 +116,10 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Natureza:** componente visual específico do domínio TripFacts.
 - **Estado e referência:** implementado em _includes/trip/financial-indicator.html.
 - **Finalidade/contexto:** destacar orçamento global, faixa estimada ou estado financeiro principal da viagem.
-- **Estrutura e hierarquia:** rótulo de escopo, valor financeiro em destaque, nota de premissas e ícone contextual; superfície própria distinta dos fatos gerais.
+- **Estrutura e hierarquia:** rótulo de escopo, valor financeiro, nota de premissas e ícone contextual, com a mesma composição compacta e o mesmo peso visual dos fatos gerais; a semântica financeira permanece explícita no rótulo e no conteúdo.
 - **Dados e variações:** rótulo e valor obrigatórios; nota e ícone opcionais. Valores devem indicar moeda, escopo e incerteza; não implica cotação ou reserva.
-- **Tokens:** texto, superfície suave, borda de destaque, raio, tipografia display, espaçamento e ícone.
-- **Responsividade/acessibilidade:** valor com quebra segura e algarismos tabulares; rótulo e nota permanecem disponíveis; ícone decorativo.
+- **Tokens:** os mesmos papéis semânticos de superfície, borda, raio, tipografia, espaçamento e ícone usados por TripFact; não criar destaque visual exclusivo para o orçamento.
+- **Responsividade/acessibilidade:** valor com quebra segura e tipografia idêntica à de TripFact; rótulo e nota permanecem disponíveis; ícone decorativo.
 - **Relações:** usado apenas para o orçamento global no TripFacts; não substitui BudgetCategory nem Indicator.
 
 #### BudgetCategory — categoria da decomposição financeira
@@ -220,10 +220,10 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Estrutura e hierarquia:** grade fixa de seis fatos, na ordem duração total, hospedagem, cidades-base, período, origem e retorno e orçamento; observação orçamentária opcional após a grade.
 - **Dados/variações:** cada fato recebe chave semântica estável (`duration`, `accommodation`, `base-cities`, `period`, `origin-return`, `budget`), rótulo, valor e nota opcional. A chave determina o ícone e o componente visual, nunca o texto do rótulo ou a posição fornecida no front matter.
 - **Ícones:** duração `clock.svg`; hospedagem `bed.svg`; cidades-base `map-pin.svg`; período `calendar-check.svg`; origem/retorno `route.svg`; orçamento `price-tag.svg`.
-- **Tokens e apresentação:** os cinco fatos não financeiros usam `TripFact`, com apresentação informativa compacta; orçamento usa `FinancialIndicator`, com valor em destaque, escopo e ressalva. A grade permanece responsabilidade de `TripFacts`.
+- **Tokens e apresentação:** os cinco fatos não financeiros usam `TripFact` e o orçamento usa `FinancialIndicator`; ambos compartilham a mesma apresentação informativa compacta, superfície, borda, tipografia e espaçamento. A distinção financeira é semântica e permanece no rótulo, no valor e na ressalva, não em destaque visual. A grade permanece responsabilidade de `TripFacts`.
 - **Estados/interação:** informativo e não interativo; estimativas e provisões devem manter suas ressalvas.
 - **Responsividade/acessibilidade:** ordem semântica fixa; grade reduz colunas sem inverter leitura nem truncar valores; ícones são decorativos e ocultos de leitores de tela.
-- **Relações:** compõe cinco instâncias de `TripFact` e uma de `FinancialIndicator`; não reutiliza `Indicator` para o orçamento global. A observação de orçamento permanece fora da grade.
+- **Relações:** compõe cinco instâncias de `TripFact` e uma de `FinancialIndicator`; não reutiliza `Indicator` para o orçamento global. Os dois componentes mantêm contratos semânticos próprios, mas compartilham o mesmo tratamento visual. A observação de orçamento permanece fora da grade.
 
 #### SectionHeader
 - **Estado e referência:** padrão documentado; títulos e introduções de seção aparecem em layouts e conteúdo.
