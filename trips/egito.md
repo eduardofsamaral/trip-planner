@@ -968,22 +968,9 @@ A comparação foi refeita considerando os cinco dias de visitas, com um único 
   heading_level="6" name="Heliópolis / aeroporto" role="not_recommended" icon="✈️" access="Adequada para voo muito cedo ou conexão curta." convenience="Comércio e serviços próprios, fora do eixo turístico." tradeoff="Não é prática para o bloco principal de cinco noites." %}
 </div>
 
-**Síntese territorial:** priorizar Downtown/Qasr el-Nil, no entorno caminhável de Tahrir e Sadat. Zamalek é a alternativa quando tranquilidade e oferta de restaurantes compensarem os deslocamentos por pontes. Garden City depende da micro-localização e da conveniência a pé. A recomendação é territorial, não aprova qualquer propriedade específica.
-
-Fontes consultadas em 15/12/2026: [Lonely Planet — bairros de Cairo](https://www.lonelyplanet.com/articles/best-neighborhoods-in-cairo) · [EgyptTravel — Downtown, Garden City, Zamalek e Gizé](https://egypttravel.com/cairo/where-to-stay/) · [Holiday in Egypt — comparação de bairros](https://holidayinegypt.net/en/where-to-stay/where-to-stay-in-cairo) · [Booking.com — hotéis em Downtown Cairo](https://www.booking.com/district/eg/cairo/downtown.html). Fontes editoriais ajudam a comparar perfis; o percurso final depende do endereço e do trânsito no horário.
-
-
-
 ##### Comparação de hospedagens
 
-**Pesquisa de referência — sem seleção ou reserva.** Datas: 24/02–01/03/2027 (5 noites), 2 adultos e 1 quarto; teto de US$ 1.000 para o bloco. Os preços observados são preliminares e ainda precisam ser vinculados à categoria exata com banheiro privativo, disponibilidade, impostos/taxas e cancelamento.
-
-**Prioridade de pesquisa e alternativas**
-
-A síntese destaca candidatos com ação definida: cotação prioritária ou referência direta de mercado. Novotel Cairo El Borg, Hilton Cairo Zamalek Residences e Kempinski Nile Hotel permanecem no inventário como comparadores territoriais, sem card individual nesta rodada.
-
 {% include trip/stay-card.html name="Steigenberger Hotel El Tahrir Cairo" priority="reference" image="https://commons.wikimedia.org/wiki/Special:FilePath/CairoSteigenbergerHotelElTahrir.jpg?width=900" image_alt="Fachada oeste do Steigenberger Hotel El Tahrir Cairo" image_credit_html="Foto: Roland Unger, Wikimedia Commons, <a href='https://commons.wikimedia.org/wiki/File:CairoSteigenbergerHotelElTahrir.jpg' target='_blank' rel='noopener noreferrer'>CC BY-SA 4.0</a>." price_indicator="US$ 676 + US$ 162 em blocos separados" location_indicator="Downtown · Tahrir" room_indicator="Duplo anunciado · tarifa não vinculada" research_note="Cotações observadas — unidades por validar" area="Downtown / Qasr el-Nil / Tahrir" fit="Referência de padrão em Downtown, na região territorial prioritária." price="Bloco inicial: US$ 676 total / 5 noites (24/02–01/03/2027), 2 adultos, somente hospedagem; impostos e taxas incluídos na tarifa publicada. Noite final: US$ 162 total / 1 noite (08–09/03/2027), na mesma propriedade. São blocos e tarifas independentes, não uma estadia contínua nem uma cotação combinada; revalidar ambos no checkout." privacy="O hotel anuncia quartos duplos com banheiro privativo e ar-condicionado; nenhuma das duas tarifas foi vinculada a uma categoria/unidade específica com esses requisitos." conditions="Para cada bloco, confirmar categoria e cama exatas, disponibilidade, banheiro privativo da unidade tarifada, cancelamento e política de pagamento. Referência de mercado, não seleção nem reserva." url="https://traveldeals.com/deals/steigenberger-hotel-el-tahrir-cairo-2027-02-24-7n-nr"  official_url="https://hrewards.com/en/steigenberger-hotel-el-tahrir-cairo" source_label="Canal de terceiros · TravelDeals" caution_level="neutral" %}
-
 
 {% include trip/stay-card.html name="Tahrir Plaza Suites" priority="primary" price_indicator="Sem total confirmado" location_indicator="Tahrir · 19 Meret Basha" room_indicator="Duplo documentado · tarifa pendente" research_note="Categoria dupla documentada — sem cotação para as datas" area="Downtown / Tahrir — 19 Meret Basha Street" fit="Candidato bem localizado no eixo Tahrir e Museu Egípcio." price="Sem total confirmado para 24/02–01/03/2027 (5 noites), 2 adultos e 1 quarto. O calendário público consultado não apresentou essas datas." privacy="As categorias Hathor Deluxe Double (18 m²), Queen (20–22 m²) e King têm banheiro privativo e ar-condicionado descritos no canal de reservas." conditions="Escolher categoria dupla específica; confirmar disponibilidade, tarifa total com impostos/taxas, cancelamento, cama, ruído e condição atual da unidade. Nenhuma reserva." url="https://app.inn-connect.com/book/properties/Tahrir%20Plaza%20Suites"  official_url="https://tahrirplazasuitescairo.com/" source_label="Canal de reservas de terceiro · Inn-Connect (vínculo a reconfirmar)" caution_level="neutral" %}
 {% include trip/stay-card.html name="Grand City Palace Hotel" priority="alternative" price_indicator="Sem tarifa confirmada" location_indicator="Downtown · Al Amir Kedadar" room_indicator="Deluxe Double/Twin descrito" rating="8,3/10" review_count="160" rating_source="Booking.com" rating_date="15/12/2026" research_note="Categoria dupla documentada — sem cotação para as datas" area="Downtown / entorno de Tahrir — Al Amir Kedadar" fit="Alternativa central para cotação paralela ao candidato prioritário." price="Sem tarifa confirmada para 24/02–01/03/2027 (5 noites), 2 adultos e 1 quarto. Preços de outras datas não foram usados como cotação." privacy="Booking.com descreve quartos Deluxe Double ou Twin para 2 hóspedes, com banheiro privativo e ar-condicionado." conditions="Nota publicada 8,3/10 em 160 avaliações. Confirmar configuração de cama, manutenção, ruído, total com impostos/taxas, cancelamento e disponibilidade." url="https://www.booking.com/hotel/eg/grand-city-palace-abdeen.html"  source_label="Booking.com · terceiro" caution_level="neutral" %}
@@ -992,7 +979,6 @@ A síntese destaca candidatos com ação definida: cotação prioritária ou ref
 
 <details class="stay-card__details stay-evidence" markdown="1">
 <summary><span class="stay-evidence__title">Consultar inventário completo de evidências e pendências</span><span class="stay-evidence__hint">6 propriedades pesquisadas · fontes, categorias, tarifas e validações</span></summary>
-
 
 <div class="stay-evidence__table-wrap" role="region" aria-label="Inventário de evidências de hospedagem" tabindex="0">
 <table class="stay-evidence__table">
@@ -1097,7 +1083,6 @@ id=physical_effort|value=Moderado|note=Barco obrigatório, escadas, embarcadouro
   itinerary_fit_content=attraction_8_detail_5
   indicators=experience_egypt_indicators_05
 %}
-
 
 #### Bate-voltas e excursões desde Aswan
 
@@ -1404,17 +1389,7 @@ Um diretório informa cartões aceitos, mas essa informação não foi confirmad
   heading_level="6" name="Sul do centro / Museu Núbio e Old Cataract" role="alternative" icon="🌅" access="Área cênica com hotéis de padrão superior, adequada a uma estadia contemplativa." convenience="Serviços menos concentrados; pode exigir táxi até souk e estação." tradeoff="Compensa apenas se conforto e experiência justificarem custo e deslocamentos." %}
 </div>
 
-**Síntese territorial:** priorizar o trecho caminhável entre souk, estação e Corniche leste. Elefantina e Gharb Soheil funcionam melhor como visitas; não são bases práticas para quatro noites com saída de madrugada a Abu Simbel e deslocamento ferroviário.
-
-Fontes consultadas em 15/12/2026: [Holiday in Egypt — áreas de hospedagem em Aswan](https://holidayinegypt.net/en/where-to-stay/where-to-stay-in-aswan) · [Avygeo — quatro áreas de Aswan](https://www.avygeo.com/en/guide/africa/egypt/148-aswan/where-to-stay). A disponibilidade de barcos e a conveniência de cada rua devem ser reconfirmadas localmente.
-
-
-
 ##### Comparação de hospedagens
-
-**Pesquisa de referência — sem seleção ou reserva.** Datas: 01–05/03/2027 (4 noites), 2 adultos e 1 quarto; teto de US$ 800 para o bloco. Os totais observados para Hapi e Basma são preliminares; categoria, banheiro privativo, impostos/taxas, disponibilidade e cancelamento ainda precisam de validação.
-
-**Prioridade de pesquisa e alternativas**
 
 {% include trip/stay-card.html name="Obelisk Nile Hotel" priority="primary" price_indicator="US$ 111,65–127,05/noite*" location_indicator="Corniche · margem leste" room_indicator="Banheiro não confirmado" research_note="Preço público por categoria — sem cotação para as datas" area="Corniche El Nile — margem leste central" fit="Candidato territorial prioritário para o centro/Corniche; comparar a caminhada até souk, estação e ponto de pickup." price="Site oficial lista Standard Garden View a US$ 111,65/noite e Obelisk Nile Shore Room a US$ 127,05/noite; não são tarifas vinculadas a 01–05/03/2027." privacy="Banheiro privativo e ar-condicionado são explicitamente descritos para quartos do Obelisk Nile Towers; não generalizar essa descrição para as categorias do Obelisk Nile Hotel sem confirmação." conditions="Confirmar se o quarto é no Obelisk Nile Hotel ou Towers, categoria dupla, banheiro, climatização, total de 4 noites, taxas, cancelamento e disponibilidade." url="https://obeliskhotels.com/room-list/"  official_url="https://obeliskhotels.com/" source_label="Site oficial · tarifas por categoria, não vinculadas às datas" caution_level="neutral" %}
 {% include trip/stay-card.html name="Aswan Plaza Corniche Hotel" priority="alternative" price_indicator="US$ 399 / 3 noites (parcial)" location_indicator="Corniche central" room_indicator="Categoria dupla pendente" research_note="Preço parcial — sem total para quatro noites" area="Corniche central — Kornish Al Nile" fit="Localização central e próxima a mercado/estação, mas não substitui automaticamente a preferência pelo trecho mais caminhável." price="Axel mostra US$ 399 para 01–04/03/2027 (3 noites); não apresenta total para o bloco completo 01–05/03. Não extrapolar a quarta noite." privacy="A categoria dupla específica e o banheiro privativo não foram confirmados na tarifa parcial; confirmar também climatização." conditions="Axel relata reformas em andamento, piscina rooftop fechada, ruído de tráfego e interiores datados. A listagem do fornecedor menciona exigência de certidão para casais; confirmar por escrito se aplicável a hóspedes estrangeiros. Revalidar taxas e cancelamento." url="https://helloaxel.com/en/hotels/aswan/aswan-plaza-corniche-hotel-1363689"  source_label="Canal de terceiros · Axel" caution_level="warning" %}
@@ -1426,7 +1401,6 @@ Fontes consultadas em 15/12/2026: [Holiday in Egypt — áreas de hospedagem em 
 
 <details class="stay-card__details stay-evidence" markdown="1">
 <summary><span class="stay-evidence__title">Consultar inventário completo de evidências e pendências</span><span class="stay-evidence__hint">6 propriedades pesquisadas · fontes, cotações e pontos a confirmar</span></summary>
-
 
 <div class="stay-evidence__table-wrap" role="region" aria-label="Inventário de evidências de hospedagem" tabindex="0">
 <table class="stay-evidence__table">
@@ -1644,10 +1618,6 @@ id=physical_effort|value=Exigente|note=Terreno irregular, rampas, escadas e expo
   indicators=experience_egypt_indicators_09
 %}
 
-
-
-
-
 #### Bate-voltas e excursões desde Luxor
 
 {% capture dendera_transport %}
@@ -1863,15 +1833,7 @@ Fontes: <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — fai
   heading_level="6" name="Margem oeste / vilas de Gezira e Al-Bairat" role="experience" icon="⛵" access="Próxima ao Vale dos Reis, Hatshepsut e necrópole, útil para saídas cedo." convenience="Guesthouses e restaurantes locais, com serviços mais dispersos." tradeoff="Travessia do Nilo ou desvio rodoviário para atrações, estação e restaurantes da margem leste; pouco prática como base única." %}
 </div>
 
-**Síntese territorial:** priorizar o centro da margem leste, entre Templo de Luxor, souk e estação. A Corniche sul é alternativa de hotelaria, mas menos caminhável; a margem oeste funciona melhor como visita do que como base para três noites.
-
-<p class="stay-territory-sources"><strong>Fontes da análise territorial (consulta em 15/12/2026):</strong> <a href="https://egypttravel.com/luxor/where-to-stay/">EgyptTravel — East Bank e West Bank</a> · <a href="https://holidayinegypt.net/en/where-to-stay/where-to-stay-in-luxor">Holiday in Egypt — áreas de hospedagem em Luxor</a> · <a href="https://visitluxor.org/where-to-stay/">Visit Luxor — comparação entre margens</a>. Tempos dependem do endereço e do transporte disponível; confirmar ferry e horários antes da viagem.</p>
-
 ##### Comparação de hospedagens
-
-**Pesquisa de referência — sem seleção ou reserva.** Datas consultadas: 05–08/03/2027 (3 noites), 2 adultos e 1 quarto; teto de US$ 600 para o bloco. Foram encontrados totais publicados para Aracan Eatabe e Iberotel Luxor nas datas exatas. A categoria, a configuração de cama, os impostos/taxas finais e o cancelamento ainda precisam ser conferidos no checkout; banheiro privativo é requisito eliminatório.
-
-**Prioridade de pesquisa e alternativas**
 
 {% include trip/stay-card.html name="Aracan Eatabe Luxor Hotel" priority="primary" rating="3,9/5" review_count="1.010" price_indicator="US$ 262 total" location_indicator="Central · margem leste" room_indicator="Duplo · confirmar" rating_source="perfil local" rating_date="15/12/2026" research_note="Cotação observada — unidade por validar" area="Centro da margem leste / Corniche central" fit="Aderente à região principal: próximo ao Templo de Luxor, Museu, ferry e serviços centrais." price="Axel apresenta US$ 262 total / 3 noites (05–08/03/2027), 2 adultos e 1 quarto, na tabela de tarifas consultada em 15/12/2026. Referências anteriores de Booking.com: US$ 297,08 base e US$ 335,57 reembolsável; não misturar os canais como uma única tarifa." privacy="A Booking.com descreve quarto duplo com banheiro privativo e ar-condicionado; confirmar que a tarifa observada corresponde a essa categoria." conditions="Dentro do teto de US$ 600 pelo valor Axel observado, mas ainda não é cotação elegível: confirmar categoria/cama, banheiro privativo, climatização, taxas finais, disponibilidade e condições de cancelamento. As referências anteriores do Booking.com são de outro canal e não devem ser tratadas como a mesma oferta. A listagem do fornecedor menciona política documental para casais; confirmar por escrito somente se aplicável à composição/nacionalidade dos hóspedes." url="https://helloaxel.com/en/hotels/luxor/aracan-eatabe-luxor-hotel-1218706"  source_label="Canal de terceiros · Axel" caution_level="warning" %}
 {% include trip/stay-card.html name="Iberotel Luxor Hotel" priority="alternative" research_note="Cotação observada — candidato adicional" price_indicator="US$ 393 total" location_indicator="Margem leste · Corniche" room_indicator="Privativo · confirmar" area="Margem leste / Corniche do Nilo" fit="Alternativa de hotelaria central na margem leste; comparar a caminhada real ao Templo de Luxor, estação e restaurantes com o Aracan." price="US$ 393 total exibido / 3 noites (05–08/03/2027), reembolsável; cancelamento grátis até 25/02/2027, 2 adultos e 1 quarto; cerca de US$ 131/noite." privacy="Banheiro privativo, climatização e configuração de cama da unidade tarifada ainda precisam de confirmação." conditions="Dentro do teto de US$ 600. A tarifa de US$ 393 aparece reembolsável, com cancelamento grátis até 25/02/2027. A listagem do fornecedor menciona política de certidão para casais; se os dois viajantes forem um casal, confirmar por escrito a aplicabilidade a hóspedes estrangeiros. Confirmar banheiro privativo, configuração da cama, taxas finais e percurso porta a porta." url="https://helloaxel.com/en/hotels/luxor/iberotel-luxor-hotel-1044239"  official_url="https://www.jazhotels.com/hoteldetail/14-egypt-luxor-iberotel-luxor" source_label="Canal de terceiros · Axel" caution_level="warning" %}
@@ -1937,8 +1899,6 @@ A noite de 08–09/03/2027 protege a conexão do voo internacional de retorno a 
 
 ##### Comparação da hospedagem
 
-**Pesquisa de referência — sem seleção ou reserva.** Data: 08–09/03/2027 (1 noite), 2 adultos e 1 quarto; teto de US$ 200. A prioridade é proteger a conexão internacional e testar a repetição da propriedade do Cairo inicial, sem tratar a tarifa observada como reserva ou escolha confirmada.
-
 **Propriedade de referência**
 
 {% include trip/stay-card.html name="Steigenberger Hotel El Tahrir Cairo — noite final" priority="primary" image="https://commons.wikimedia.org/wiki/Special:FilePath/CairoSteigenbergerHotelElTahrir.jpg?width=900" image_alt="Fachada oeste do Steigenberger Hotel El Tahrir Cairo" image_credit_html="Foto: Roland Unger, Wikimedia Commons, <a href='https://commons.wikimedia.org/wiki/File:CairoSteigenbergerHotelElTahrir.jpg' target='_blank' rel='noopener noreferrer'>CC BY-SA 4.0</a>." price_indicator="US$ 162 / 1 noite" location_indicator="Downtown · Tahrir" room_indicator="Duplo anunciado · tarifa a validar" research_note="Cotação observada — unidade por validar" area="Downtown / Qasr el-Nil / Tahrir" fit="Permite testar a repetição da mesma propriedade no retorno, evitando uma segunda mudança de hotel no Cairo." price="US$ 162 total / 1 noite (08–09/03/2027), 2 adultos; tarifa indicada como reembolsável na consulta." privacy="O hotel dispõe de quartos duplos com banheiro privativo; confirmar que a tarifa específica corresponde a essa categoria." conditions="Confirmar preço final com taxas, prazo de cancelamento, categoria/cama e operação de transfer no período próximo ao Eid al-Fitr." url="https://traveldeals.com/stays/cairo/steigenberger-hotel-el-tahrir-cairo"  official_url="https://hrewards.com/en/steigenberger-hotel-el-tahrir-cairo" source_label="Canal de terceiros · TravelDeals" caution_level="neutral" %}
@@ -1946,8 +1906,6 @@ A noite de 08–09/03/2027 protege a conexão do voo internacional de retorno a 
 </section>
 
 <!-- PUBLIC:END -->
-
-
 
 ## Planejamento transversal — hospedagem e ingressos
 
@@ -1969,8 +1927,6 @@ A noite de 08–09/03/2027 protege a conexão do voo internacional de retorno a 
 </div>
 
 Os totais de cada cidade não devem ser somados como se formassem uma única proposta de reserva: são referências de fornecedores/canais distintos, com políticas e condições ainda não uniformizadas. A tarifa do Cairo inicial (US$ 676) foi publicada com impostos e taxas incluídos; para as demais cotações, o valor total final com todos os encargos obrigatórios precisa ser reaberto e conferido antes de comparar com o teto. A soma ilustrativa de uma combinação (Steigenberger + Hapi + Aracan + Steigenberger) seria US$ 1.352,08 para 13 noites; usando Basma no lugar de Hapi, US$ 1.805,08. São referências de canais distintos, não orçamento contratável nem confirmação de disponibilidade simultânea. O teto global de hospedagem continua US$ 2.600.
-
-
 
 #### Comparação global e distribuição do orçamento
 
@@ -2097,7 +2053,6 @@ Classificação aplicada apenas às atrações deste roteiro: **A** — transpor
 
 ### Roteiro diário de referência
 
-
 #### Linha do tempo diária
 
 {% include trip/daily-timeline.html days=page.days %}
@@ -2121,7 +2076,6 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 {% include trip/international-flights.html data=page.international_flights %}
 
 **Pesquisa de malha consultada em 19/12/2026 — referências, não cotação:** a momondo exibiu a opção Iberia REC–MAD–CAI com uma escala e cerca de 18h20 em amostra de fevereiro; para o retorno via MAD, cerca de 22h30 em amostra próxima. A alternativa TAP com LIS–BCN na ida apareceu com cerca de 40h10 e duas escalas; a alternativa de volta via BCN–LIS apareceu com cerca de 22h30 e duas escalas. As datas exibidas pelo agregador não coincidem integralmente com 23/02–09/03/2027. Reconsultar a combinação exata para dois passageiros, bagagem despachada e bilhete único antes de decidir. Fontes: [momondo — REC–CAI](https://www.momondo.com.br/passagem/recife/cairo), [FlightRoutes — REC–CAI via Madri](https://www.flightroutes.com/REC-CAI), [Trip.com — CAI–REC](https://br.trip.com/flights/cairo-to-recife/airfares-cai-rec/).
-
 
 #### Deslocamentos entre cidades-base
 
@@ -2238,19 +2192,9 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 {% include trip/budget-category.html label="Internet, gorjetas e despesas" value="R$ 600–1.000" note="eSIM/chip, gorjetas e pequenas despesas locais" icon="phone.svg" %}
 </div></div>
 
-**Referência de planejamento:** cerca de R$ 45 mil para o casal, como ponto médio de trabalho — não como limite de gasto.
-
-**Escopo incluído:** duas pessoas, quarto duplo confortável, 16 dias porta a porta, 13 noites, transportes previstos e excursão compartilhada de um dia a Abu Simbel desde Aswan. A faixa incorpora 10% de contingência.
-
-**Fora desta estimativa:** pernoite em Abu Simbel, cruzeiro pelo Nilo, tumbas especiais e entrada no interior de Quéops. Valores modelados a partir de referências consultadas em dezembro de 2026; tarifas, câmbio, inclusões e operação devem ser reconfirmados antes de qualquer contratação.
-
-
+**Inclui:** excursão compartilhada de um dia a Abu Simbel desde Aswan. **Não inclui:** pernoite em Abu Simbel, cruzeiro pelo Nilo, tumbas especiais ou entrada no interior de Quéops.
 
 ### Comparativo sazonal
-
-**Comparação de planejamento:** os dois cenários consideram o mesmo escopo — duas pessoas, 16 dias porta a porta, 13 noites, mesmas cidades e excursão compartilhada de um dia a Abu Simbel desde Aswan. As faixas financeiras incluem contingência de 10%, são estimativas de planejamento e não cotações para datas específicas.
-
-**Alternativa comparada:** outubro–novembro de 2027, com datas representativas de 01–16/11/2027 (16 dias porta a porta). A alternativa usa uma provisão de hospedagem um pouco maior para novembro, diante da pressão sazonal observada; a diferença é direcional e precisa ser reconfirmada com preços para as datas efetivas.
 
 {% capture egypt_primary_items %}
 <div class="seasonal-comparison__item">
@@ -2404,10 +2348,6 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
 
 **Meta de planejamento sugerida:** reservar mentalmente cerca de R$ 45 mil para o casal como ponto médio de trabalho, sem tratá-lo como orçamento aprovado ou limite de gasto. O valor real dependerá principalmente das passagens internacionais, da categoria/localização dos hotéis e dos voos domésticos.
 
-
-
-
-
 **Memória de cálculo sazonal — cenário alternativo direcional, não cotação:**
 
 <div class="table-scroll" role="region" aria-label="Comparativo sazonal — fevereiro–março de 2027 x outubro–novembro de 2027" tabindex="0" markdown="1">
@@ -2439,7 +2379,6 @@ A faixa principal corresponde à estimativa de planejamento apresentada no resum
 - **Recomendação:** conservar fevereiro–março/2027 como base orçamentária e reavaliar a janela antes da compra, quando horários e tarifas aplicáveis estiverem publicados. Não há evidência suficiente para afirmar que uma janela será substancialmente mais barata.
 
  > A comparação alternativa é uma estimativa direcional, não uma cotação ou previsão de tarifa. Reconfirmar tarifas, horários, câmbio, regras de entrada, alertas de segurança e operação de transportes antes de qualquer compra.
-
 
 <!-- PUBLIC:START -->
 
@@ -2544,6 +2483,11 @@ Guardar os números offline e nos telefones dos dois viajantes. Em emergência, 
 
 ### 18. Fontes consultadas e itens a reconfirmar
 
+#### Hospedagem e áreas
+- **Cairo/Gizé — consulta em 15/12/2026:** [Lonely Planet — bairros de Cairo](https://www.lonelyplanet.com/articles/best-neighborhoods-in-cairo) · [EgyptTravel — Downtown, Garden City, Zamalek e Gizé](https://egypttravel.com/cairo/where-to-stay/) · [Holiday in Egypt — comparação de bairros](https://holidayinegypt.net/en/where-to-stay/where-to-stay-in-cairo) · [Booking.com — hotéis em Downtown Cairo](https://www.booking.com/district/eg/cairo/downtown.html). Fontes editoriais ajudam a comparar perfis; o percurso final depende do endereço e do trânsito no horário.
+- **Aswan — consulta em 15/12/2026:** [Holiday in Egypt — áreas de hospedagem em Aswan](https://holidayinegypt.net/en/where-to-stay/where-to-stay-in-aswan) · [Avygeo — quatro áreas de Aswan](https://www.avygeo.com/en/guide/africa/egypt/148-aswan/where-to-stay). A disponibilidade de barcos e a conveniência de cada rua devem ser reconfirmadas localmente.
+- **Luxor — consulta em 15/12/2026:** [EgyptTravel — East Bank e West Bank](https://egypttravel.com/luxor/where-to-stay/) · [Holiday in Egypt — áreas de hospedagem em Luxor](https://holidayinegypt.net/en/where-to-stay/where-to-stay-in-luxor) · [Visit Luxor — comparação entre margens](https://visitluxor.org/where-to-stay/). Tempos dependem do endereço e do transporte disponível; confirmar ferry e horários antes da viagem.
+
 #### Vistos, entrada e ingressos
 - [Egito — portal oficial de e-Visa](https://visa2egypt.gov.eg/)
 - [FAQ oficial do e-Visa egípcio](https://www.visa2egypt.gov.eg/eVisa/FAQ): elegibilidade de brasileiros, taxas de US$30/US$65 e validade mínima de passaporte de seis meses; reconfirmar antes da viagem.
@@ -2585,6 +2529,44 @@ Guardar os números offline e nos telefones dos dois viajantes. Em emergência, 
 > Valores e regras são referências consultadas em dezembro de 2026, não garantias para a data futura. Reconfirmar preços, vistos, segurança e horários antes de reservar.
 
 <!-- PUBLIC:END -->
+
+<!-- INTERNAL:START -->
+### Registro interno — pesquisa de hospedagem, orçamento e sazonalidade
+
+#### Hospedagem — Cairo/Gizé
+**Síntese territorial:** priorizar Downtown/Qasr el-Nil, no entorno caminhável de Tahrir e Sadat. Zamalek é a alternativa quando tranquilidade e oferta de restaurantes compensarem os deslocamentos por pontes. Garden City depende da micro-localização e da conveniência a pé. A recomendação é territorial, não aprova qualquer propriedade específica.
+
+**Pesquisa de referência — sem seleção ou reserva.** Datas: 24/02–01/03/2027 (5 noites), 2 adultos e 1 quarto; teto de US$ 1.000 para o bloco. Os preços observados são preliminares e ainda precisam ser vinculados à categoria exata com banheiro privativo, disponibilidade, impostos/taxas e cancelamento.
+
+**Prioridade de pesquisa e alternativas**
+
+A síntese destaca candidatos com ação definida: cotação prioritária ou referência direta de mercado. Novotel Cairo El Borg, Hilton Cairo Zamalek Residences e Kempinski Nile Hotel permanecem no inventário como comparadores territoriais, sem card individual nesta rodada.
+
+#### Hospedagem — Aswan
+**Síntese territorial:** priorizar o trecho caminhável entre souk, estação e Corniche leste. Elefantina e Gharb Soheil funcionam melhor como visitas; não são bases práticas para quatro noites com saída de madrugada a Abu Simbel e deslocamento ferroviário.
+
+**Pesquisa de referência — sem seleção ou reserva.** Datas: 01–05/03/2027 (4 noites), 2 adultos e 1 quarto; teto de US$ 800 para o bloco. Os totais observados para Hapi e Basma são preliminares; categoria, banheiro privativo, impostos/taxas, disponibilidade e cancelamento ainda precisam de validação.
+
+#### Hospedagem — Luxor
+**Síntese territorial:** priorizar o centro da margem leste, entre Templo de Luxor, souk e estação. A Corniche sul é alternativa de hotelaria, mas menos caminhável; a margem oeste funciona melhor como visita do que como base para três noites.
+
+**Pesquisa de referência — sem seleção ou reserva.** Datas consultadas: 05–08/03/2027 (3 noites), 2 adultos e 1 quarto; teto de US$ 600 para o bloco. Foram encontrados totais publicados para Aracan Eatabe e Iberotel Luxor nas datas exatas. A categoria, a configuração de cama, os impostos/taxas finais e o cancelamento ainda precisam ser conferidos no checkout; banheiro privativo é requisito eliminatório.
+
+#### Hospedagem — Cairo, conexão final
+**Pesquisa de referência — sem seleção ou reserva.** Data: 08–09/03/2027 (1 noite), 2 adultos e 1 quarto; teto de US$ 200. A prioridade é proteger a conexão internacional e testar a repetição da propriedade do Cairo inicial, sem tratar a tarifa observada como reserva ou escolha confirmada.
+
+#### Orçamento — Egito
+**Referência de planejamento:** cerca de R$ 45 mil para o casal, como ponto médio de trabalho — não como limite de gasto.
+
+**Escopo incluído:** duas pessoas, quarto duplo confortável, 16 dias porta a porta, 13 noites, transportes previstos e excursão compartilhada de um dia a Abu Simbel desde Aswan. A faixa incorpora 10% de contingência.
+
+**Fora desta estimativa:** pernoite em Abu Simbel, cruzeiro pelo Nilo, tumbas especiais e entrada no interior de Quéops. Valores modelados a partir de referências consultadas em dezembro de 2026; tarifas, câmbio, inclusões e operação devem ser reconfirmados antes de qualquer contratação.
+
+#### Comparativo sazonal — Egito
+**Comparação de planejamento:** os dois cenários consideram o mesmo escopo — duas pessoas, 16 dias porta a porta, 13 noites, mesmas cidades e excursão compartilhada de um dia a Abu Simbel desde Aswan. As faixas financeiras incluem contingência de 10%, são estimativas de planejamento e não cotações para datas específicas.
+
+**Alternativa comparada:** outubro–novembro de 2027, com datas representativas de 01–16/11/2027 (16 dias porta a porta). A alternativa usa uma provisão de hospedagem um pouco maior para novembro, diante da pressão sazonal observada; a diferença é direcional e precisa ser reconfirmada com preços para as datas efetivas.
+<!-- INTERNAL:END -->
 
 ### 19. Pendências, alternativas e decisões
 
