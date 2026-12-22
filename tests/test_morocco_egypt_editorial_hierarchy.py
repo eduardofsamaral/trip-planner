@@ -19,7 +19,15 @@ def test_morocco_city_base_panels_have_profile_and_standard_attractions_heading(
 
 def test_morocco_seasonal_comparison_follows_city_base_panels():
     content = Path("trips/marrocos.md").read_text(encoding="utf-8")
-    assert "## Cidades-base e circuito" in content
+    assert "## Visão geral da viagem" not in content
+    assert "### Época recomendada" not in content
+    assert "## Cidades-base e circuito" not in content
+    assert "**Período principal:** outono de 2027" in content
+    assert "**Alternativa:** abril–maio de 2027" in content
+    assert "Não há vantagem de preço comprovada." in content
+    period = content.index("**Período principal:**")
+    navigation = content.index('<div class="trip-city-navigation tabs" data-tabs="visit-groups"')
+    assert period < navigation
     last_panel = content.index('data-tab-panel="casablanca"')
     seasonal = content.index("## Comparativo sazonal")
     shared_culture = content.index("### Experiência cultural transversal — chá marroquino")
@@ -449,7 +457,7 @@ def test_egypt_and_morocco_share_the_canonical_travel_planning_heading_tree():
 
 def test_editorial_skill_declares_the_canonical_travel_planning_heading_contract():
     skill = Path("docs/Skill_Apresentacao_Editorial_de_Roteiros.md").read_text(encoding="utf-8")
-    assert "**Versão:** 5.84" in skill
+    assert "**Versão:** 5.86" in skill
     for heading in (
         "Roteiro diário de referência",
         "Linha do tempo diária",
@@ -461,3 +469,5 @@ def test_editorial_skill_declares_the_canonical_travel_planning_heading_contract
     ):
         assert heading in skill
     assert "A numeração sequencial não deve ser embutida nos headings desta seção" in skill
+    assert "não renderizar “Visão geral da viagem”" in skill
+    assert "não inserir heading genérico antes delas" in skill
