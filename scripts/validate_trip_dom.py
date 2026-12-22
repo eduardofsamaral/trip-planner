@@ -527,7 +527,7 @@ def validate(path):
     # Os cards de transporte ficam subordinados aos subtítulos H4 da seção.
     transport_cards = [
         node for node in descendants(content, "div")
-        if has_class(node, "transport-comparison")
+        if has_class(node, "transport-card") or has_class(node, "transport-comparison")
     ]
     # O componente compartilhado de voos internacionais substitui os dois
     # antigos transport-cards de ida/volta. Permanecem três cards locais,
