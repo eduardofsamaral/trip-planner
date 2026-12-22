@@ -138,16 +138,23 @@ test('Egypt day-trip transport is integrated in the visit card with semantic tag
   // They must render as labelled chips, with a purpose-matched icon per criterion.
   const facts = comparison.locator('.transport-option__facts');
   await expect(facts).toHaveCount(4);
-  await expect(facts.locator('.atlas-chip')).toHaveCount(16);
-  for (const label of ['Custo', 'Conforto', 'Frequência', 'Conexões e risco']) {
+  await expect(facts.locator('.atlas-chip')).toHaveCount(13);
+  for (const label of ['Custo', 'Conforto', 'Conexões e risco']) {
     await expect(comparison.getByText(label, { exact: true })).toHaveCount(4);
   }
-  const expectedIcons = ['credit-card.svg', 'armchair.svg', 'calendar-check.svg', 'shield-alert.svg'];
+  // Frequency is only meaningful for the public-transport alternative here.
+  await expect(comparison.getByText('Frequência', { exact: true })).toHaveCount(1);
+  const expectedIcons = [
+    ['credit-card.svg', 'armchair.svg', 'shield-alert.svg'],
+    ['credit-card.svg', 'armchair.svg', 'shield-alert.svg'],
+    ['credit-card.svg', 'armchair.svg', 'shield-alert.svg'],
+    ['credit-card.svg', 'armchair.svg', 'calendar-check.svg', 'shield-alert.svg']
+  ];
   for (let i = 0; i < 4; i++) {
     const chips = facts.nth(i).locator('.atlas-chip');
-    await expect(chips).toHaveCount(4);
-    for (let j = 0; j < 4; j++) {
-      await expect(chips.nth(j).locator('img')).toHaveAttribute('src', new RegExp(expectedIcons[j]));
+    await expect(chips).toHaveCount(expectedIcons[i].length);
+    for (let j = 0; j < expectedIcons[i].length; j++) {
+      await expect(chips.nth(j).locator('img')).toHaveAttribute('src', new RegExp(expectedIcons[i][j]));
     }
   }
   const preferred = comparison.locator('.transport-option--preferred');
