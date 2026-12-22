@@ -1,0 +1,64 @@
+{%- assign transport_records = include.options | default: "" | split: "||" -%}
+<div class="visit-card__transport visit-transport-section" id="{{ include.id | escape }}" aria-label="Transporte para {{ include.route | escape }}">
+  <div class="transport-card__heading">
+    <span class="transport-card__icon" aria-hidden="true">{{ include.icon | default: "🚐" }}</span>
+    <div>
+      <h4>Transporte</h4>
+      <span class="transport-card__subtitle">{% if include.context %}{{ include.context | escape }}{% endif %}</span>
+    </div>
+    {% if include.operation_status %}<span class="transport-card__status transport-card__status--review">{{ include.operation_status | escape }}</span>{% endif %}
+  </div>
+  <div class="transport-options" aria-label="Alternativas de transporte">
+    {% for transport_record in transport_records %}
+      {% assign transport_fields = transport_record | strip | split: "|" %}
+      {% assign option_id = "" %}
+      {% assign option_mode = "" %}
+      {% assign option_title = "" %}
+      {% assign option_status = "alternative" %}
+      {% assign option_label = "" %}
+      {% assign option_duration = "" %}
+      {% assign option_cost = "" %}
+      {% assign option_currency = "" %}
+      {% assign option_comfort = "" %}
+      {% assign option_frequency = "" %}
+      {% assign option_connection_risk = "" %}
+      {% assign option_notes = "" %}
+      {% for transport_field in transport_fields %}
+        {% assign field_name = transport_field | split: "=" | first | strip %}
+        {% assign field_value = transport_field | remove_first: field_name | remove_first: "=" | strip %}
+        {% case field_name %}
+          {% when "id" %}{% assign option_id = field_value %}
+          {% when "mode" %}{% assign option_mode = field_value %}
+          {% when "title" %}{% assign option_title = field_value %}
+          {% when "status" %}{% assign option_status = field_value %}
+          {% when "label" %}{% assign option_label = field_value %}
+          {% when "duration" %}{% assign option_duration = field_value %}
+          {% when "cost" %}{% assign option_cost = field_value %}
+          {% when "currency" %}{% assign option_currency = field_value %}
+          {% when "comfort" %}{% assign option_comfort = field_value %}
+          {% when "frequency" %}{% assign option_frequency = field_value %}
+          {% when "connection_risk" %}{% assign option_connection_risk = field_value %}
+          {% when "notes" %}{% assign option_notes = field_value %}
+        {% endcase %}
+      {% endfor %}
+      {% if option_title != blank %}
+        <article id="{{ option_id | escape }}" data-mode="{{ option_mode | escape }}" data-recommendation="{{ option_status | escape }}" class="transport-option transport-option--{{ option_status | escape }}">
+          <div class="transport-option__top">
+            <strong>{{ option_title | escape }}</strong>
+            {% if option_label != blank %}<span class="transport-option__tag transport-option__tag--{{ option_status | escape }}">{{ option_label | escape }}</span>{% endif %}
+          </div>
+          {% if option_duration != blank %}<div class="transport-option__duration">{{ option_duration | escape }}</div>{% endif %}
+          {% if option_cost != blank or option_comfort != blank or option_frequency != blank or option_connection_risk != blank %}
+            <dl class="transport-option__facts">
+              {% if option_cost != blank %}<div><dt>Custo</dt><dd>{{ option_cost | escape }}{% if option_currency != blank %} {{ option_currency | escape }}{% endif %}</dd></div>{% endif %}
+              {% if option_comfort != blank %}<div><dt>Conforto</dt><dd>{{ option_comfort | escape }}</dd></div>{% endif %}
+              {% if option_frequency != blank %}<div><dt>Frequência</dt><dd>{{ option_frequency | escape }}</dd></div>{% endif %}
+              {% if option_connection_risk != blank %}<div><dt>Conexões e risco</dt><dd>{{ option_connection_risk | escape }}</dd></div>{% endif %}
+            </dl>
+          {% endif %}
+          {% if option_notes != blank %}<div class="transport-option__notes">{{ option_notes | markdownify }}</div>{% endif %}
+        </article>
+      {% endif %}
+    {% endfor %}
+  </div>
+</div>

@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.86
+**Versão:** 5.89
 
 ## Contrato universal — aplicação obrigatória em todos os roteiros
 
@@ -107,7 +107,7 @@ Se o dado estiver desatualizado, histórico ou pendente, preservar o estado expl
 
 - Fatos gerais da viagem seguem a sequência semântica fixa do include trip/trip-facts.html: duração, hospedagem/noites, cidades-base, período, origem/retorno e orçamento. Os cinco primeiros são TripFact; orçamento é FinancialIndicator. Os componentes são semanticamente distintos, mas visualmente uniformes. Omitir campos sem dado útil sem reordenar os restantes.
 - Indicadores de atrações seguem a ordem relativa: **Duração estimada → Funcionamento → Quando visitar → Ingresso/custo → Esforço físico**. Os quatro primeiros são opcionais conforme evidência; esforço físico é opcional e fica por último. Nunca ordenar por conveniência da chamada Liquid nem pela ordem casual dos parâmetros no Markdown.
-- Indicadores de excursões/VisitCard devem seguir uma ordem estável por domínio: duração/tempo de deslocamento, funcionamento ou janela, custo/inclusões e esforço/condição relevante. Quando um campo não se aplicar, omiti-lo sem deslocar os demais para uma ordem semanticamente diferente.
+- VisitCard não usa Indicator para duração ou modalidade. O cabeçalho apresenta chips nomeados de percurso, duração e modalidade de referência; o renderer controla sua ordem. Os campos são identificados por semântica, nunca por posição, e a modalidade recebe ícone próprio informado pelo domínio.
 - Chips de gastronomia, etiquetas de prioridade e estados não são indicadores. Não os converter para o include de indicador quando o contrato de domínio determinar chips ou selos.
 
 ### 5. Critérios de conclusão e evidência
@@ -1417,8 +1417,8 @@ Permanecem válidos os princípios de legibilidade, quebra de textos longos, uso
 - **5.52 — 17/12/2026:** formaliza a escolha semântica dos títulos internos de `InfoSection` conforme a hierarquia do componente chamador e alinha atrações, gastronomia, restaurantes e hospedagem ao mesmo contrato.
 
 - **5.53 — 17/12/2026: ícones de subseções determinados pelo significado**
-  - Em `VisitCard`, `ExperienceCard`, `FoodCard` e `RestaurantCard`, o ícone de cada subseção é resolvido pelo significado do título, nunca pela posição (`detail1`, `detail2` etc.).
-  - O mapeamento fica no include de domínio `trip/section-icon.html`, que recebe domínio e título e devolve o asset correspondente. Títulos não reconhecidos usam `info.svg` como fallback neutro.
+  - Em `VisitCard`, o ícone de cada subseção é resolvido por chave semântica estável (`route`, `alternatives`, `operating_conditions`, `precautions`, `itinerary_fit`), nunca pelo texto do título ou pela posição.
+  - Em `ExperienceCard`, `FoodCard` e `RestaurantCard`, o mapeamento continua baseado no significado do título, nunca em slots posicionais (`detail1`, `detail2` etc.). O include `trip/section-icon.html` recebe a chave semântica para VisitCard e domínio/título nos demais componentes. Títulos não reconhecidos usam `info.svg` como fallback neutro.
   - Títulos e conteúdos continuam independentes dos ícones; reorganizar ou inserir subseções não pode alterar sua representação semântica.
   - `StayCard` mantém seus ícones diretamente associados aos campos fixos de preço e acomodação. `InfoSection` continua estritamente visual e apenas recebe o ícone resolvido pelo chamador.
   - `VisaCard` usa `InfoSection` para os quatro fatos de entrada; o domínio `visa` resolve ícones por significado. Os quatro ícones são distintos dentro do cartão: `ticket.svg`, `price-tag.svg`, `calendar-check.svg` e `clipboard-check.svg`. Estado, fonte e reconfirmação permanecem fora dessas subseções.
@@ -1647,9 +1647,28 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 
 ### 5.87 — 22/12/2026: comparação de transporte e semântica das etiquetas
 
-- Alternativas de transporte em VisitCard são apresentadas em seção própria dentro da ficha de visita, sem uma moldura externa redundante.
+- Alternativas de transporte associadas a bate-voltas integram o próprio VisitCard, após a síntese logística e antes dos detalhes expansíveis, seguindo a composição visual de Transporte do circuito. O percurso do cabeçalho já informa origem e destino; não repetir esses dados em indicadores. Manter indicadores de duração e modalidade de referência.
 - Critérios de comparação só são renderizados quando possuem valor não vazio. Custo, conforto, frequência e risco são critérios, não indicadores obrigatórios nem linhas vazias.
 - Fontes e datas permanecem preservadas nos dados de origem; não são repetidas em cada alternativa como rodapé. A rastreabilidade pública deve ficar consolidada na seção de fontes do roteiro quando aplicável.
 - Etiquetas de recomendação recebem variantes visuais semanticamente distintas para preferencial, referência, alternativa, condicional e não recomendada. A cor nunca substitui o rótulo textual.
 - Estados operacionais de conectores entre bases/circuitos permanecem distintos da recomendação e usam variantes próprias (referência, em avaliação, pendente).
 - Validar as variantes no DOM, contraste, responsividade e ausência de campos vazios.
+
+
+### 5.89 — 22/12/2026: chips semânticos e ícones estáveis no VisitCard
+
+- Duração e modalidade de referência deixam de ser Indicator e passam a chips no cabeçalho, junto ao chip de percurso.
+- O contrato identifica duração, rótulo e ícone da modalidade por campos nomeados; nenhuma interpretação depende da posição dos elementos.
+- Os ícones das cinco InfoSections do VisitCard são resolvidos por chave semântica e devem ser distintos entre si e dos ícones do cabeçalho.
+- Remover a linha “Dinâmica logística” dos resumos: a função de bate-volta/excursão já está identificada pelo componente e a frase não acrescenta decisão operacional.
+- Validar a quantidade/ordem dos chips, a ausência de Indicator e de texto redundante, os ícones distintos no DOM e a responsividade.
+
+
+### 5.88 — 22/12/2026: transporte de bate-voltas e hierarquia cromática das recomendações
+
+- A comparação de transporte de bate-volta integra o próprio VisitCard após a síntese logística. O cabeçalho apresenta percurso, duração e modalidade de referência em chips semânticos; não há indicadores de origem/destino, duração ou modalidade.
+- Reutilizar a composição visual de Transporte do circuito: título próprio “Transporte”, contexto/rota e alternativas comparadas em sequência.
+- Não repetir indicadores genéricos ou rótulos sem valores. Critérios opcionais aparecem apenas quando há dado concreto.
+- A recomendação é expressa por tag com cor semântica própria e rótulo textual obrigatório: preferred (positivo), reference (informativo), alternative (neutro), conditional/unconfirmed (atenção), not_recommended/not_approved (restritivo).
+- A cor da tag não deve ser confundida com a superfície da alternativa: somente a opção preferred mantém fundo diferenciado; todas as demais usam superfície neutra. A cor nunca é o único sinal do estado.
+- Validar separação estrutural, cores das tags, superfície exclusiva da opção preferencial, contraste e responsividade.

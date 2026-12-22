@@ -374,28 +374,74 @@ def validate(path):
     if len(visit_cards) != 4:
         raise ValueError(f"esperados quatro VisitCards logísticos; encontrados {len(visit_cards)}")
     expected_visits = {
-        "abu-simbel-visit": ("Abu Simbel", "Cerca de 10 h", "Excursão rodoviária compartilhada"),
-        "saqqara-memphis-visit": ("Saqqara e Mênfis", "Cerca de 7–9 h", "Motorista privado ou excursão organizada"),
-        "dendera-abydos-visit": ("Dendera e opção de Abydos", "5–6 h", "Transfer privado ou excursão organizada"),
-        "edfu-kom-ombo-transit": ("Edfu e Kom Ombo", "Cerca de 7–9 h", "Transfer privado com motorista e espera"),
+        "abu-simbel-visit": ("Abu Simbel", "Cerca de 10 h"),
+        "saqqara-memphis-visit": ("Saqqara e Mênfis", "Cerca de 7–9 h"),
+        "dendera-abydos-visit": ("Dendera e opção de Abydos", "5–6 h"),
+        "edfu-kom-ombo-transit": ("Edfu e Kom Ombo", "Cerca de 7–9 h"),
     }
     for visit in visit_cards:
         visit_id = visit.attrs.get("id")
         if visit_id not in expected_visits:
             raise ValueError(f"VisitCard com id inesperado: {visit_id!r}")
         visit_text = " ".join(visit.text_content().split())
+        if "Dinâmica logística" in visit_text:
+            raise ValueError(f"VisitCard {visit_id}: resumo redundante de dinâmica logística")
+        visit_headers = [
+            node for node in descendants(visit, "header")
+            if has_class(node, "trip-visit-chapter")
+        ]
+        if len(visit_headers) != 1:
+            raise ValueError(f"VisitCard {visit_id}: esperado um cabeçalho de visita")
+        header_chips = [
+            node for node in descendants(visit_headers[0])
+            if has_class(node, "atlas-chip")
+        ]
+        if len(header_chips) != 3:
+            raise ValueError(f"VisitCard {visit_id}: esperado chip de percurso, duração e modalidade; encontrados {len(header_chips)}")
+        if any(has_class(node, "atlas-indicator") for node in descendants(visit)):
+            raise ValueError(f"VisitCard {visit_id}: Indicator não permitido no resumo do cabeçalho")
+        detail_sections = [
+            node for node in descendants(visit, "div")
+            if has_class(node, "visit-card__detail")
+        ]
+        detail_icons = []
+        for detail in detail_sections:
+            title_nodes = [
+                node for node in descendants(detail)
+                if has_class(node, "info-section__title")
+            ]
+            if len(title_nodes) != 1:
+                raise ValueError(f"VisitCard {visit_id}: subseção sem título único")
+            title_icons = [node for node in descendants(title_nodes[0], "img")]
+            if len(title_icons) != 1:
+                raise ValueError(f"VisitCard {visit_id}: subseção sem ícone contextual único")
+            detail_icons.append(title_icons[0].attrs.get("src", ""))
+        if len(detail_icons) != len(set(detail_icons)):
+            raise ValueError(f"VisitCard {visit_id}: ícones repetidos nas InfoSections")
         for expected in expected_visits[visit_id]:
             if expected not in visit_text:
                 raise ValueError(f"VisitCard {visit_id}: informação logística ausente: {expected!r}")
-        nested_transport = [
+        transport_blocks = [
             node for node in descendants(visit, "div")
-            if has_class(node, "transport-comparison")
+            if has_class(node, "visit-transport-section")
         ]
-        if len(nested_transport) != 1:
+        if len(transport_blocks) != 1:
             raise ValueError(
-                f"VisitCard {visit_id}: esperado um transport-comparison interno; "
-                f"encontrados {len(nested_transport)}"
+                f"VisitCard {visit_id}: esperado exatamente um comparativo interno; "
+                f"encontrados {len(transport_blocks)}"
             )
+        transport_heading = [
+            node for node in descendants(transport_blocks[0])
+            if node.tag == "h4" and " ".join(node.text_content().split()) == "Transporte"
+        ]
+        if len(transport_heading) != 1:
+            raise ValueError(f"VisitCard {visit_id}: comparativo interno deve ter um título H4 'Transporte'")
+        transport_options = [
+            node for node in descendants(transport_blocks[0], "article")
+            if has_class(node, "transport-option")
+        ]
+        if not transport_options:
+            raise ValueError(f"VisitCard {visit_id}: comparativo sem alternativas de transporte")
 
     # Saqqara/Mênfis e Abu Simbel são excursões subordinadas às respectivas
     # bases; cada experiência deve ter uma única ficha.
@@ -530,12 +576,13 @@ def validate(path):
         if has_class(node, "transport-card") or has_class(node, "transport-comparison")
     ]
     # O componente compartilhado de voos internacionais substitui os dois
-    # antigos transport-cards de ida/volta. Permanecem três cards locais,
-    # três deslocamentos transversais entre bases e quatro nos VisitCards.
-    if len(transport_cards) != 10:
+    # antigos transport-cards de ida/volta. Permanecem três cards locais e
+    # três deslocamentos transversais entre bases; as quatro comparações de
+    # bate-volta são verificadas dentro dos respectivos VisitCards.
+    if len(transport_cards) != 6:
         raise ValueError(
-            "esperados dez cards de transporte no total "
-            "(três locais + três intermunicipais + quatro nos VisitCards); "
+            "esperados seis cards de transporte fora dos VisitCards "
+            "(três locais + três intermunicipais); "
             f"encontrados {len(transport_cards)}"
         )
 

@@ -1,4 +1,6 @@
-/* Estados semânticos e composição da comparação de transporte */
+/* Estados semânticos da comparação de transporte.
+   A recomendação é comunicada pela tag; somente a opção preferencial recebe
+   superfície diferenciada. As demais opções permanecem sobre superfície neutra. */
 
 .trip-transfer .trip-transfer__route { color: var(--ds-semantic-color-text-primary); }
 .trip-transfer.trip-transfer--pending { opacity: 1; }
@@ -8,12 +10,22 @@
 .trip-transfer__status--review { border-color: var(--ds-semantic-color-border-warning); color: var(--ds-semantic-color-text-warning-strong); background: var(--ds-semantic-color-surface-warning); }
 .trip-transfer .trip-transfer__status--pending { border-color: var(--ds-semantic-color-border-neutral); color: var(--ds-semantic-color-text-primary); background: var(--ds-semantic-color-surface-neutral); }
 
+.transport-option { border-color: var(--ds-semantic-color-border-subtle); background: var(--ds-semantic-color-surface-card); }
 .transport-option--preferred { border-color: var(--ds-semantic-color-border-strong); background: var(--ds-semantic-color-surface-success); }
-.transport-option--reference { border-color: var(--ds-semantic-color-border-progress); background: var(--ds-semantic-color-surface-progress); }
-.transport-option--conditional, .transport-option--unconfirmed { border-color: var(--ds-semantic-color-border-warning); background: var(--ds-semantic-color-surface-warning); }
-.transport-option--not_recommended, .transport-option--not_approved { border-color: var(--ds-semantic-color-border-danger); background: var(--ds-semantic-color-surface-danger); }
-.transport-option--alternative { border-color: var(--ds-semantic-color-border-neutral); background: var(--ds-semantic-color-surface-card); }
+.transport-option--reference,
+.transport-option--alternative,
+.transport-option--conditional,
+.transport-option--unconfirmed,
+.transport-option--not_recommended,
+.transport-option--not_approved { border-color: var(--ds-semantic-color-border-subtle); background: var(--ds-semantic-color-surface-card); }
 
-.transport-comparison { min-width: 0; }
-.transport-comparison__heading { display: flex; align-items: center; gap: var(--ds-semantic-space-sm); margin: 0 0 var(--ds-semantic-space-sm); color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-sm); }
-.transport-comparison__heading h4 { margin: 0; color: var(--ds-semantic-color-text-primary); font-size: var(--ds-semantic-font-size-md); }
+.transport-option__tag--preferred { border-color: var(--ds-semantic-color-border-strong); color: var(--ds-semantic-color-text-success); background: var(--ds-semantic-color-surface-success); }
+.transport-option__tag--reference { border-color: var(--ds-semantic-color-border-progress); color: var(--ds-semantic-color-text-progress); background: var(--ds-semantic-color-surface-progress); }
+.transport-option__tag--alternative { border-color: var(--ds-semantic-color-border-neutral); color: var(--ds-semantic-color-text-secondary); background: var(--ds-semantic-color-surface-neutral); }
+.transport-option__tag--conditional,
+.transport-option__tag--unconfirmed { border-color: var(--ds-semantic-color-border-warning); color: var(--ds-semantic-color-text-warning-strong); background: var(--ds-semantic-color-surface-warning); }
+.transport-option__tag--not_recommended,
+.transport-option__tag--not_approved { border-color: var(--ds-semantic-color-border-danger); color: var(--ds-semantic-color-text-danger); background: var(--ds-semantic-color-surface-danger); }
+
+.transport-card__heading h5 { margin: 0; color: var(--ds-semantic-color-text-primary); font-size: var(--ds-semantic-font-size-lg); line-height: var(--ds-semantic-line-height-compact); }
+.transport-card__subtitle { display: block; margin-top: var(--ds-semantic-space-3xs); color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-sm); }

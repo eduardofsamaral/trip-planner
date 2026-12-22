@@ -24,9 +24,9 @@ test('Morocco: rendered content matches the five visit-group contract', async ({
   // Six cards belong to the five visit groups (Fez has two: local mobility + Meknes/Volubilis).
   // Three additional cards belong to the cross-base transport comparison: the Atlas–Saara circuit
   // and the two ONCF legs. Keep these scopes separate so global totals do not conflate their roles.
-  const visitGroupTransportCards = page.locator('.trip-city-navigation .transport-card, .trip-city-navigation .transport-comparison');
+  const visitGroupTransportCards = page.locator('.trip-city-navigation .transport-card, .trip-city-navigation .transport-comparison, .trip-city-navigation .visit-card__transport');
   await expect(visitGroupTransportCards).toHaveCount(6);
-  const crossBaseTransportTitles = await page.locator('.transport-card, .transport-comparison').evaluateAll(cards =>
+  const crossBaseTransportTitles = await page.locator('.transport-card, .transport-comparison, .visit-card__transport').evaluateAll(cards =>
     cards
       .filter(card => !card.closest('.trip-city-navigation'))
       .map(card => card.querySelector('.transport-card__heading h5, .transport-comparison__heading h4')?.textContent?.trim())
@@ -50,7 +50,7 @@ test('Morocco: rendered content matches the five visit-group contract', async ({
     casablanca: 1,
   };
   for (const [id, count] of Object.entries(expectedTransportCards)) {
-    await expect(page.locator('#visit-groups-panel-' + id + ' .transport-card, #visit-groups-panel-' + id + ' .transport-comparison')).toHaveCount(count);
+    await expect(page.locator('#visit-groups-panel-' + id + ' .transport-card, #visit-groups-panel-' + id + ' .transport-comparison, #visit-groups-panel-' + id + ' .visit-card__transport')).toHaveCount(count);
   }
 
   for (const id of ['marrakech', 'fes', 'rabat', 'casablanca']) {
@@ -60,7 +60,12 @@ test('Morocco: rendered content matches the five visit-group contract', async ({
 
   const dayTrip = page.locator('#visit-groups-panel-fes #meknes-volubilis-visit');
   await expect(dayTrip).toHaveCount(1);
-  await expect(dayTrip.locator('.transport-card, .transport-comparison')).toHaveCount(1);
+  await expect(dayTrip.locator('.visit-card__transport.visit-transport-section')).toHaveCount(1);
+  await expect(dayTrip.locator('.trip-visit-chapter__meta .atlas-chip')).toHaveCount(3);
+  await expect(dayTrip.locator('.atlas-indicator')).toHaveCount(0);
+  await expect(dayTrip.getByText('Dinâmica logística:', { exact: false })).toHaveCount(0);
+  const visitIcons = await dayTrip.locator('.visit-card__details .info-section__title img').evaluateAll(images => images.map(image => image.getAttribute('src')));
+  expect(new Set(visitIcons).size).toBe(visitIcons.length);
 });
 
 test('Morocco: attraction images have meaningful alt text and visible credits', async ({ page }) => {

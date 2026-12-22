@@ -84,10 +84,17 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn("include.icon_src | relative_url", info)
         self.assertNotIn("{{ detail_icon }}", experience)
 
-    def test_all_card_types_use_the_shared_indicator_include(self):
-        for filename in ("experience-card.html", "visit-card.html"):
-            content = (ROOT / "_includes" / "trip" / filename).read_text(encoding="utf-8")
-            self.assertIn("include components/indicator.html", content, filename)
+    def test_domain_cards_use_their_semantic_indicator_or_chip_contract(self):
+        experience = (ROOT / "_includes" / "trip" / "experience-card.html").read_text(encoding="utf-8")
+        visit = (ROOT / "_includes" / "trip" / "visit-card.html").read_text(encoding="utf-8")
+        chapter_header = (ROOT / "_includes" / "components" / "chapter-header.html").read_text(encoding="utf-8")
+        self.assertIn("include components/indicator.html", experience)
+        self.assertNotIn("include components/indicator.html", visit)
+        self.assertNotIn("visit-card__stats", visit)
+        self.assertIn("duration=include.duration", visit)
+        self.assertIn("travel_mode=include.travel_mode", visit)
+        self.assertIn("trip-visit-chapter__meta", chapter_header)
+        self.assertIn("components/chip.html", chapter_header)
         restaurant = (ROOT / "_includes" / "trip" / "restaurant-card.html").read_text(encoding="utf-8")
         self.assertIn("restaurant-card__chip", restaurant)
         self.assertIn("restaurant-card__identity", restaurant)
@@ -378,7 +385,6 @@ class SharedVisualContractTests(unittest.TestCase):
     def test_subsection_icons_are_resolved_from_semantic_titles_not_slot_positions(self):
         resolver = (ROOT / "_includes" / "trip" / "section-icon.html").read_text(encoding="utf-8")
         cases = {
-            "visit": ("alternativas", "route.svg", "contratar", "clipboard-check.svg"),
             "experience": ("observar", "eye.svg", "conforto", "shield-check.svg"),
             "food": ("ingrediente", "leaf.svg", "preparo", "cooking-pot.svg"),
             "restaurant": ("funcionamento", "clock.svg", "pagamento", "credit-card.svg"),
@@ -389,6 +395,18 @@ class SharedVisualContractTests(unittest.TestCase):
             self.assertIn(first_icon, resolver)
             self.assertIn(f'section_title contains "{second_title}"', resolver)
             self.assertIn(second_icon, resolver)
+        visit_icons = {
+            "route": "footsteps.svg",
+            "alternatives": "bus.svg",
+            "operating_conditions": "clock.svg",
+            "precautions": "shield-check.svg",
+            "itinerary_fit": "calendar-check.svg",
+        }
+        visit_component = (ROOT / "_includes" / "trip" / "visit-card.html").read_text(encoding="utf-8")
+        self.assertIn('key=visit_detail_id', visit_component)
+        for key, icon in visit_icons.items():
+            self.assertIn(f'when "{key}"', resolver)
+            self.assertIn(icon, resolver)
         for filename, domain in (
             ("visit-card.html", "visit"),
             ("experience-card.html", "experience"),
@@ -450,9 +468,7 @@ class SharedVisualContractTests(unittest.TestCase):
         self.assertIn('include trip/trip-facts.html facts=page.facts budget_note=page.budget_note', layout)
         self.assertIn('class="trip-facts__grid"', trip_facts)
 
-if __name__ == "__main__":
-    unittest.main()
-
+class AdditionalVisualContractTests(unittest.TestCase):
     def test_alert_component_has_safe_severity_and_accessible_roles(self):
         alert = (ROOT / "_includes" / "components" / "alert.html").read_text(encoding="utf-8")
         self.assertIn('assign alert_severity = include.severity | default: "neutral"', alert)
@@ -470,22 +486,34 @@ if __name__ == "__main__":
         self.assertIn('info_content_layout == "inline"', info)
         self.assertIn('if include.title and include.content_html', info)
 
-
-
     def test_transport_recommendation_tags_use_distinct_semantic_variants(self):
-        for variant in ("preferred", "reference", "alternative", "conditional", "not_recommended"):
+        for variant in ("preferred", "reference", "alternative", "conditional", "unconfirmed", "not_recommended", "not_approved"):
             self.assertIn(f".transport-option__tag--{variant}", SCSS)
-        self.assertIn(".transport-option--not_recommended", SCSS)
-        self.assertIn(".transport-option--conditional", SCSS)
+        self.assertIn(".transport-option--preferred", SCSS)
+        self.assertIn("background: var(--ds-semantic-color-surface-success)", SCSS)
+        self.assertIn(".transport-option--alternative", SCSS)
+        self.assertIn("background: var(--ds-semantic-color-surface-card)", SCSS)
 
     def test_transport_comparison_omits_empty_criteria_and_repeated_source_metadata(self):
         visit = (ROOT / "_includes" / "trip" / "visit-card.html").read_text(encoding="utf-8")
-        self.assertIn(".transport-comparison__heading", SCSS)
-        self.assertIn('class="transport-comparison"', visit)
-        self.assertNotIn('class="transport-card__sources"', visit)
+        transport = (ROOT / "_includes" / "trip" / "transport-comparison.html").read_text(encoding="utf-8")
+        self.assertIn(".transport-card__heading h4", SCSS)
+        self.assertIn('class="visit-card__transport visit-transport-section"', transport)
+        self.assertNotIn('class="transport-comparison"', visit)
+        self.assertIn("trip/transport-comparison.html", visit)
+        self.assertIn("include.transport_options", visit)
+        self.assertNotIn("include.origin", visit)
+        self.assertNotIn("include.destination", visit)
+        for field in ("option_cost", "option_comfort", "option_frequency", "option_connection_risk"):
+            self.assertIn(f"if {field} != blank", transport)
+        self.assertNotIn('class="transport-card__sources"', transport)
 
     def test_base_transfer_statuses_have_distinct_textual_variants(self):
         layout = (ROOT / "_layouts" / "trip.html").read_text(encoding="utf-8")
         self.assertIn('trip-transfer__status--{{ transfer_status_variant | escape }}', layout)
         for variant in ("preferred", "reference", "review", "pending"):
             self.assertIn(f".trip-transfer__status--{variant}", SCSS)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,5 +1,6 @@
 {%- assign section_title = include.title | default: "" | downcase -%}
 {%- assign section_domain = include.domain | default: "" -%}
+{%- assign section_key = include.key | default: "" -%}
 {%- assign section_icon = "info.svg" -%}
 {%- case section_domain -%}
   {%- when "visa" -%}
@@ -13,7 +14,16 @@
       {%- assign section_icon = "clipboard-check.svg" -%}
     {%- endif -%}
   {%- when "visit" -%}
-    {%- if section_title contains "deslocamento" or section_title contains "transporte" or section_title contains "percurso" or section_title contains "alternativas" or section_title contains "trajeto" -%}
+    {%- if section_key != blank -%}
+      {%- case section_key -%}
+        {%- when "route" -%}{%- assign section_icon = "footsteps.svg" -%}
+        {%- when "alternatives" -%}{%- assign section_icon = "bus.svg" -%}
+        {%- when "operating_conditions" -%}{%- assign section_icon = "clock.svg" -%}
+        {%- when "precautions" -%}{%- assign section_icon = "shield-check.svg" -%}
+        {%- when "itinerary_fit" -%}{%- assign section_icon = "calendar-check.svg" -%}
+        {%- else -%}{%- assign section_icon = "info.svg" -%}
+      {%- endcase -%}
+    {%- elsif section_title contains "deslocamento" or section_title contains "transporte" or section_title contains "percurso" or section_title contains "alternativas" or section_title contains "trajeto" -%}
       {%- assign section_icon = "route.svg" -%}
     {%- elsif section_title contains "contratar" or section_title contains "confirmar" or section_title contains "reserva" or section_title contains "checklist" -%}
       {%- assign section_icon = "clipboard-check.svg" -%}

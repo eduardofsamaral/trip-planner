@@ -43,23 +43,38 @@ def test_visit_card_renderer_uses_named_semantic_sections_and_transport_collecti
     for field in DETAIL_FIELDS:
         assert field.removesuffix("_content") in template
     assert 'include.transport_options' in template
-    assert 'class="transport-comparison"' in template
-    assert 'class="transport-card"' not in template
-    assert 'data-recommendation="{{ option_status | escape }}"' in template
-    assert 'transport-option__tag--{{ option_status | escape }}' in template
-    assert 'if option_cost != blank' in template
-    assert 'if option_comfort != blank' in template
-    assert 'if option_frequency != blank' in template
-    assert 'if option_connection_risk != blank' in template
-    assert 'transport-card__sources' not in template
-    assert 'include.origin' in template
-    assert 'include.destination' in template
+    assert 'trip/transport-comparison.html' in template
+    transport = (ROOT / "_includes" / "trip" / "transport-comparison.html").read_text(encoding="utf-8")
+    assert 'class="visit-card__transport visit-transport-section"' in transport
+    assert 'data-recommendation="{{ option_status | escape }}"' in transport
+    assert 'transport-option__tag--{{ option_status | escape }}' in transport
+    for field in ("option_cost", "option_comfort", "option_frequency", "option_connection_risk"):
+        assert f"if {field} != blank" in transport
+    assert 'transport-card__sources' not in transport
+    assert 'include.origin' not in template
+    assert 'include.destination' not in template
     assert 'include.duration' in template
     assert 'include.travel_mode' in template
+    assert 'components/indicator.html' not in template
+    assert 'visit-card__stats' not in template
+    assert 'duration_label=include.duration_label' in template
+    assert 'travel_mode_icon=include.travel_mode_icon' in template
+    assert 'key=visit_detail_id' in template
     assert 'include.transport_content' not in template
-    assert '<h4>{{ include.route | default: include.title | escape }}</h4>' in template
-    assert '<h5>{{ include.route | default: include.title | escape }}</h5>' not in template
     assert 'detail1_' not in template and 'stat1_' not in template
+
+
+def test_visit_card_header_uses_chips_and_semantic_icon_keys():
+    header = (ROOT / "_includes" / "components" / "chapter-header.html").read_text(encoding="utf-8")
+    icons = (ROOT / "_includes" / "trip" / "section-icon.html").read_text(encoding="utf-8")
+    for semantic_class in ("route-chip", "duration-chip", "mode-chip"):
+        assert f"trip-visit-chapter__{semantic_class}" in header
+    assert 'label=visit_duration_label' in header
+    assert 'label="Modalidade de referência"' in header
+    assert 'icon="/assets/icons/timer.svg"' in header
+    for key in ("route", "alternatives", "operating_conditions", "precautions", "itinerary_fit"):
+        assert f'when "{key}"' in icons
+    assert 'when "alternatives" -%}{%- assign section_icon = "bus.svg"' in icons
 
 
 def test_dom_validator_checks_transport_heading_level_by_component_context():
@@ -77,10 +92,14 @@ def test_all_visit_cards_use_semantic_arguments_and_preserve_structured_transpor
         assert len(cards) == count
         for card in cards:
             assert not re.search(r"\b(?:stat\d+_|detail\d+_|transport_content)\s*=", card)
-            required = ("origin", "destination", "duration", "travel_mode", "summary", "transport_options")
+            required = ("duration", "duration_label", "summary", "travel_mode", "travel_mode_icon", "transport_options")
             for field in required:
                 assert re.search(r"\b" + field + r"\s*=", card), field
-            variable = re.search(r"\btransport_options=(\w+)", card).group(1)
+            assert not re.search(r"\b(?:origin|destination)\s*=", card)
+        assert "Dinâmica logística:" not in source
+        transport_sections = [re.search(r"\btransport_options=(\w+)", card).group(1) for card in cards]
+        assert len(transport_sections) == (4 if filename == "egito.md" else 1)
+        for variable in transport_sections:
             records = capture_records(source, variable)
             assert records
             total_options += len(records)

@@ -6,7 +6,7 @@ permalink: /metodo/contratos-semanticos-componentes/
 
 # Contratos Semânticos dos Componentes de Domínio
 
-**Versão:** 1.4  
+**Versão:** 1.5  
 **Estado:** APIs semânticas de RestaurantCard, StayCard, ExperienceCard, VisitCard e FoodCard implementadas e integradas na `main` (PRs #325, #327, #328, #330 e #331). RegionCard e VisaCard permanecem com os contratos preservados, sem migração semântica adicional nesta etapa.
 
 Este documento define as APIs semânticas dos componentes de domínio. A presença de um campo aqui não significa que o renderer já o consuma.
@@ -69,9 +69,11 @@ Prioridade editorial (must-see, recommended, complementary), indicadores, estado
 
 | Campo | Função |
 |---|---|
-| origin, destination | Origem e destino. |
-| duration | Duração porta a porta. |
+| route | Percurso exibido no cabeçalho (origem → destinos → retorno, quando aplicável). |
+| duration | Duração porta a porta ou dimensão indicada pelo rótulo. |
+| duration_label | Dimensão da duração; rótulo acessível do chip. |
 | travel_mode | Modalidade de referência. |
+| travel_mode_icon | Ícone explícito da modalidade de referência; não inferir pelo texto nem reutilizar o ícone de percurso. |
 | summary | Síntese logística. |
 | route_content | Percurso e sequência. |
 | alternatives_content | Alternativas de deslocamento. |
@@ -80,7 +82,11 @@ Prioridade editorial (must-see, recommended, complementary), indicadores, estado
 | itinerary_fit_content | Integração ao roteiro. |
 | transport_options | Coleção estruturada de alternativas de transporte. |
 
-Cada transport_option pode registrar modalidade, duração porta a porta, custo e moeda, conforto, frequência, risco de conexão, fonte, data e observações. Dados desconhecidos permanecem explicitamente não confirmados ou não encontrados. Comparação de transporte é estrutura própria, não HTML livre em transport_content. A logística da excursão não deve ser modelada como ficha de atração.
+O cabeçalho apresenta três chips nomeados: percurso, duração e modalidade de referência. O renderer controla ordem e apresentação; não há indicadores de origem/destino nem slots posicionais. Os chips usam ícones distintos: percurso (route.svg), duração (timer.svg) e ícone de modalidade informado em travel_mode_icon. A ausência de um campo opcional omite somente seu chip.
+
+As subseções usam as chaves semânticas route, alternatives, operating_conditions, precautions e itinerary_fit. O include de ícones recebe a chave, não interpreta o título nem a posição. O mapeamento mantém ícones distintos dentro do VisitCard: footsteps.svg, bus.svg, clock.svg, shield-check.svg e calendar-check.svg, respectivamente.
+
+Cada transport_option pode registrar modalidade, duração porta a porta, custo e moeda, conforto, frequência, risco de conexão, fonte, data e observações. Dados desconhecidos permanecem explicitamente não confirmados ou não encontrados. Comparação de transporte é estrutura própria, não HTML livre em transport_content. A logística da excursão não deve ser modelada como ficha de atração. A síntese não deve repetir “Dinâmica logística” nem descrever novamente a condição de bate-volta já identificada pelo componente.
 
 ## 5. FoodCard — prato ou bebida
 
@@ -170,3 +176,12 @@ Não declarar conformidade além do escopo efetivamente integrado. Cada alteraç
 - Critérios opcionais: `duration`, `cost` + `currency`, `comfort`, `frequency` e `connection_risk`. Campos vazios são omitidos, nunca renderizados como rótulos sem valor.
 - `source` e `date` são metadados de rastreabilidade; não devem ser repetidos automaticamente em cada cartão. Preservar os dados e consolidar sua apresentação pública na seção de fontes quando aplicável.
 - Estado operacional de `transfers` e `route_stages.transfer_after` é dimensão independente, com texto e variante próprios. Não inferir que trecho recomendado esteja contratado ou confirmado.
+
+
+## 13. VisitCard e comparação de transporte integrada
+
+- `VisitCard` descreve a visita e mantém duração, modalidade de referência e resumo; origem e destino são comunicados pelo percurso do cabeçalho e não se repetem em indicadores.
+- `TransportComparison` é renderizado dentro da ficha de visita, após a síntese logística e antes dos detalhes expansíveis, com rota/contexto, opções e estado operacional opcional.
+- A coleção `transport_options` é obrigatória apenas quando houver comparação documentada; `transport_id`, `transport_icon`, `transport_context` e `operation_status` configuram apresentação/contexto e não substituem os dados das opções.
+- Cada opção mantém `status`, `label` e critérios opcionais; campos vazios são omitidos.
+- A tag recebe variante cromática por recomendação. A superfície do card é independente: `preferred` usa superfície positiva diferenciada; todas as outras variantes usam superfície neutra.
