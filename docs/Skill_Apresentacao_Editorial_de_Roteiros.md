@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.91
+**Versão:** 5.92
 
 ## Contrato universal — aplicação obrigatória em todos os roteiros
 
@@ -355,6 +355,9 @@ Não exibir o identificador numérico da viagem como parte do título ou da aber
 - Uma síntese decisória excepcional deve acrescentar somente o que não está registrado em outro lugar: trade-offs específicos, condições que podem alterar a escolha e ações necessárias antes de avançar. Não repetir premissas administrativas, indicadores, itinerário, lista de atrações ou orçamento detalhado.
 - Usar dados já sustentados no roteiro; não inventar orçamento, vantagem sazonal, reserva, disponibilidade ou confirmação. Se o orçamento estiver suspenso ou desatualizado, manter essa condição no indicador e nos detalhes operacionais pertinentes, sem criar uma seção redundante apenas para repeti-la.
 - A visão geral deve funcionar como orientação de leitura, não como relatório paralelo do roteiro. Na dúvida, priorizar os componentes específicos e omitir a síntese.
+- A visão geral não exige um H2 próprio em todos os roteiros. Manter esse heading somente quando houver um conjunto real de conteúdo de orientação/decisão; se houver apenas uma frase de período, integrá-la à abertura sem criar uma seção isolada.
+- Não criar o subtítulo “Decidir se vale a pena” como contêiner genérico. Quando houver conteúdo decisório válido, usar headings diretamente nomeados pela função (por exemplo, “Resumo executivo e ficha de decisão”, “Época recomendada e comparativo sazonal” e “Viabilidade, rota e duração”), todos no mesmo nível hierárquico abaixo da visão geral.
+- A navegação de agrupamentos deve ter um heading próprio quando necessário, mas seu rótulo deve refletir os tipos reais presentes: “Roteiro por cidade-base” para bases; “Cidades-base e circuito” quando combinar bases e circuito itinerante. Não impor igualdade literal entre destinos nem acrescentar heading apenas para simetria.
 - Região, países e estado podem aparecer como metadados discretos, sem competir com o título.
 - O estado deve ser explícito em um único selo independente. Aplicar ao próprio selo o tratamento visual destacado do antigo contêiner “Status do roteiro” (fundo azul-claro, borda fina, borda esquerda de destaque e cantos arredondados). O texto “Status do roteiro” e o valor devem ficar juntos no mesmo elemento; não aninhar uma tag em outro contêiner nem duplicar o rótulo. Pesquisa ou planejamento não pode parecer reserva confirmada.
 
