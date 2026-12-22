@@ -120,6 +120,15 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn('@media (max-width: 640px)', SCSS)
         self.assertIn("@media (max-width: 640px) {\n  .atlas-indicator:only-child {\n    max-width: 100%;", SCSS)
 
+    def test_two_indicators_are_limited_without_changing_three_item_grids(self):
+        selector = '.experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child) > .atlas-indicator'
+        self.assertIn(selector, SCSS)
+        self.assertIn('max-width: 25%', SCSS.split(selector, 1)[1].split('}', 1)[0])
+        self.assertIn('max-width: 50%', SCSS.split('@media (max-width: 900px)', 1)[1].split(selector, 1)[1].split('}', 1)[0])
+        self.assertIn('max-width: 100%', SCSS.split('@media (max-width: 640px)', 1)[1].split(selector, 1)[1].split('}', 1)[0])
+        self.assertIn(':nth-child(2):last-child', SCSS)
+        self.assertIn('Coleções de três ou mais', SCSS)
+
     def test_shared_indicator_surface_and_icon_alignment_are_consistent(self):
         self.assertRegex(SCSS, r"\.atlas-indicator\s*\{[^}]*background:\s*var\(--ds-semantic-color-surface-card\)")
         self.assertRegex(SCSS, r"\.atlas-indicator\s*\{[^}]*border:\s*var\(--ds-semantic-border-width\) solid var\(--ds-semantic-color-border-subtle\)")
