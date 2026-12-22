@@ -2409,7 +2409,7 @@ Reconfirmar regras com autoridades e companhia aérea antes da viagem.
 {% capture egypt_travel_alert_html %}{{ egypt_travel_alert | markdownify }}{% endcapture %}
 {% include components/alert.html severity="warning" title="Aviso de viagem · alto grau de cautela" content=egypt_travel_alert_html %}
 
-<div class="practical-grid" aria-label="Orientações culturais e de segurança no Egito">
+<div class="practical-grid" role="group" aria-label="Orientações culturais e de segurança no Egito">
   <article class="practical-card">
     <div class="practical-card__header">
       <div class="practical-card__icon" aria-hidden="true">🕌</div>
@@ -2447,7 +2447,7 @@ Reconfirmar regras com autoridades e companhia aérea antes da viagem.
   <p><strong>Para ambos:</strong> separar passaportes e dinheiro reserva; usar operadores com avaliações verificáveis; contratar seguro com cobertura médica, evacuação e repatriação; confirmar previamente documentos exigidos pelo hotel. Não levar drones sem autorização prévia; evitar manifestações e áreas com alertas oficiais.</p>
 </div>
 
-<div class="practical-grid" aria-label="Saúde e acessibilidade no Egito">
+<div class="practical-grid" role="group" aria-label="Saúde e acessibilidade no Egito">
 {% capture egypt_health_content %}- Consultar clínica de medicina do viajante antes da partida para avaliar vacinas de rotina, hepatite A, febre tifoide e outras recomendações conforme histórico e itinerário. Levar medicamentos regulares na embalagem original e receita, se possível.
 - Beber água engarrafada lacrada, evitar gelo de origem desconhecida e preferir alimentos preparados na hora e bem cozidos. Higienizar as mãos e levar sais de reidratação oral.
 - Usar protetor solar, chapéu, óculos, calçado confortável e roupas leves. Levar uma camada para ambientes com ar-condicionado e noites mais frescas.
@@ -2461,7 +2461,7 @@ Reconfirmar regras com autoridades e companhia aérea antes da viagem.
 
 #### Contatos úteis e emergência
 
-<div class="emergency-contacts" aria-label="Contatos de emergência no Egito">
+<div class="emergency-contacts" role="group" aria-label="Contatos de emergência no Egito">
   <h5 class="emergency-contacts__group">Emergência nacional</h5>
   {% include trip/emergency-contact.html icon="🚔" name="Polícia" number="122" coverage="Emergência policial local" %}
   {% include trip/emergency-contact.html icon="🚑" name="Ambulância" number="123" coverage="Emergência médica" %}
