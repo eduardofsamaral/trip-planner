@@ -35,6 +35,7 @@ def test_practical_info_card_is_a_named_thematic_component():
     assert 'class="practical-card"' in component
     assert "include.title" in component
     assert "include.content_html" in component
+    assert "<h4>{{ include.title | escape }}</h4>" in component
     assert 'aria-hidden="true"' in component
 
 
