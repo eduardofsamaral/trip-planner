@@ -158,7 +158,8 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertNotIn("#### Cidades-base e noites", self.trip)
         self.assertIn('class="trip-price-grid"', self.trip)
         self.assertIn('class="trip-budget-panel"', self.trip)
-        self.assertIn('class="emergency-grid"', self.trip)
+        self.assertIn('class="emergency-contacts"', self.trip)
+        self.assertIn('name="Embaixada do Brasil em Rabat · Setor Consular"', self.trip)
         self.assertIn("TAP via Lisboa", self.trip)
         self.assertIn("Iberia via Madri", self.trip)
         self.assertIn("Dia 4: 4–5 h até Midelt", self.trip)
@@ -291,15 +292,20 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertNotIn("Dia 4, cerca de 7–8 h de estrada efetiva até Fez", self.trip)
 
 
-    def test_morocco_emergency_numbers_distinguish_mobile_and_landline(self):
-        self.assertIn("190 / 19", self.trip)
-        self.assertIn("150 / 15", self.trip)
-        self.assertIn("177", self.trip)
+    def test_morocco_emergency_number_source_disagreement_is_explicit(self):
+        self.assertIn('number="190"', self.trip)
+        self.assertIn('number="150"', self.trip)
+        self.assertIn('number="177"', self.trip)
         self.assertIn("+212 524 38 46 01", self.trip)
         self.assertIn("+212 535 62 48 43", self.trip)
         self.assertIn("+212 537 72 02 31", self.trip)
         self.assertIn("+212 537 72 02 32", self.trip)
         self.assertIn("+212 522 98 98 65", self.trip)
+        self.assertIn("France Diplomatie lista 19", self.trip)
+        self.assertIn("France Diplomatie lista 15", self.trip)
+        self.assertIn("não permitem afirmar que a diferença corresponda a telefone móvel versus fixo", self.trip)
+        self.assertNotIn("190 em móvel; 19 em telefone fixo", self.trip)
+        self.assertNotIn("150 em móvel; 15 em telefone fixo", self.trip)
         self.assertNotIn("+212 537 73 73 73", self.trip)
         self.assertNotIn("<strong>141</strong>", self.trip)
 

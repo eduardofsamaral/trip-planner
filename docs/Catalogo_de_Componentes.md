@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 3.3  
+**Versão:** 3.4  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -168,7 +168,7 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 #### VisaCard — condições de entrada e visto
 - **Estado e referência:** implementado em `_includes/trip/visa-card.html`.
 - **Finalidade/contexto:** comunicar condições de entrada (visto ou isenção) que exige contexto e reconfirmação.
-- **Estrutura e hierarquia:** título/contexto; estado textual; fatos estruturados; fonte e data de consulta; orientação de reconfirmação.
+- **Estrutura e hierarquia:** título/contexto; estado textual; fatos estruturados; fonte e data de consulta; orientação de reconfirmação. Link oficial de procedimento opcional quando houver ação específica, separado da fonte de referência.
 - **Composição visual:** usar `InfoSection` para os fatos de modalidade, custo, validade e documentos, com ícones semânticos distintos dentro do mesmo cartão; estado, fonte, data e reconfirmação permanecem em seus blocos próprios.
 - **Dados e variações:** modalidade, custo, validade, documentos, fonte, data e reconfirmação, conforme disponibilidade.
 - **Tokens:** texto, superfície de estado, borda de estado, tipografia, espaçamento e foco.
@@ -354,6 +354,22 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Responsividade/acessibilidade:** conteúdo sempre visível, quebra textos longos, título acessível e nenhuma dependência de ícone/cor. Alertas decisórios não podem ficar dentro de disclosures.
 - **Consumidores atuais:** `FoodCard`, `RestaurantCard` e `StayCard`; cada domínio mantém a regra que decide quando emitir alerta, sua severidade e sua mensagem.
 
+#### PracticalInfoCard — orientação prática por tema
+- **Natureza:** componente de domínio reutilizável.
+- **Estado e referência:** implementado em _includes/trip/practical-info-card.html; classe-base .practical-card.
+- **Finalidade/contexto:** agrupar orientação prática acionável sobre cultura, segurança, saúde, acessibilidade, leis e contingências.
+- **API:** title e content_html obrigatórios; icon opcional e decorativo. O conteúdo é preparado pelo chamador; o componente controla moldura e hierarquia. O título usa heading H4 no nível de seção em que o componente é inserido.
+- **Composição:** usar em coleção/grade temática; não fragmentar cada parágrafo em card nem usar para conteúdo de alerta.
+- **Acessibilidade/responsividade:** título textual, ordem do DOM preservada, conteúdo visível e grade de uma coluna em telas estreitas.
+
+#### EmergencyContact — contato útil ou de emergência
+- **Natureza:** componente de domínio reutilizável.
+- **Estado e referência:** implementado em _includes/trip/emergency-contact.html; compõe a grade .emergency-contacts.
+- **API:** name, number, coverage, icon, note, url e kind; kind=consular identifica assistência consular.
+- **Responsabilidade:** apresentar nome, canal/número, cobertura e observação de discagem/restrição quando confirmada. Não interpreta nem inventa regras de discagem.
+- **Composição:** separar emergência nacional, contatos locais por cidade e assistência consular; o conteúdo pode variar por destino, mas a hierarquia visual é compartilhada.
+- **Acessibilidade/responsividade:** ícone decorativo, texto legível, links descritivos, ordem de leitura preservada e grade em uma coluna em telas estreitas.
+
 #### Disclosure
 - **Estado:** padrão documentado baseado em `details/summary` nativos; não requer include genérico por padrão.
 - **Finalidade/contexto:** recolher conteúdo complementar e não decisório.
@@ -491,3 +507,5 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - **Slots:** o conteúdo HTML deve ser preparado pelo chamador e não pode conter dados externos não sanitizados.
 - **Limites:** não decide ordem, quantidade, semântica de domínio ou conteúdo; não substitui descrição principal, Indicator, Chip ou Alert.
 
+
+**Histórico:** **3.4 — 21/12/2026:** formaliza PracticalInfoCard e EmergencyContact como componentes de domínio reutilizáveis, com APIs e hierarquia de composição compartilhadas.

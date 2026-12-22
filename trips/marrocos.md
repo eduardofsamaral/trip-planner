@@ -112,6 +112,8 @@ visa_status:
   source_url: "https://www.consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc"
   checked_at: "13/10/2026 · verificação secundária da lista oficial"
   reconfirmation: "A lista oficial pode ser atualizada. Reconfirmar a isenção, o limite de permanência, a validade do passaporte e os documentos exigidos antes de emitir os voos e novamente antes do embarque."
+  procedure_label: "Consultar formalidades e elegibilidade no portal oficial"
+  procedure_url: "https://www.acces-maroc.ma/"
 circuit_stages:
   - day: "DIA 1"
     title: "Marrakech → Alto Atlas → Aït Ben Haddou → Dades/Ouarzazate"
@@ -2147,28 +2149,19 @@ O roteiro principal aprovado contempla 3 noites em Marrakech, 4 noites durante a
 
 ### Documentos, vistos e regras de entrada
 
-**Visto de turismo:** brasileiros estão dispensados de visto para turismo no Marrocos, com permanência de até **90 dias** conforme a orientação publicada pelo Ministério das Relações Exteriores brasileiro e a lista consular marroquina. O painel de preparação de entrada acima resume a situação; a isenção não garante admissão automática, que permanece sujeita ao controle de fronteira. Reconfirmar a regra oficial antes da emissão e novamente próximo da viagem.
-
-**Passaporte:** viajar com passaporte brasileiro em bom estado e com validade mínima de **3 meses**, conforme a orientação publicada pelo governo brasileiro. Como margem conservadora para evitar problemas de embarque ou interpretação de regras, é preferível que tenha **6 meses ou mais** de validade na data de entrada. A recomendação de seis meses é uma margem prudencial, não o prazo mínimo que a fonte brasileira consultada declara.
-
-Levar acessíveis, em papel e no celular:
-- Passaporte e cópia digital guardada separadamente.
-- Passagem de retorno ou continuação da viagem.
-- Reservas de hospedagem e endereço do primeiro riad/hotel.
-- Roteiro resumido, incluindo a excursão Marrakech–Fez.
-- Comprovantes de recursos financeiros/cartões, caso sejam solicitados na imigração.
-- Apólice e telefone de assistência do seguro viagem.
-
-A dispensa de visto não garante entrada automática: a decisão final é da autoridade de fronteira. Para a excursão compartilhada, enviar ao operador os dados exigidos apenas por canal confiável e confirmar como serão protegidos.
+O VisaCard acima resume a isenção de visto, o limite de permanência, o prazo de validade do passaporte e os documentos de referência, além do link oficial para consultar as formalidades. A isenção não garante admissão automática; a decisão final cabe à autoridade de fronteira. A margem prudencial de seis meses de validade do passaporte é uma recomendação conservadora, não o requisito mínimo declarado pela fonte brasileira.
 
 #### Checklist de documentos e entrada
-- [ ] Reconfirmar dispensa de visto para brasileiro e limite de 90 dias no portal oficial marroquino.
-- [ ] Passaporte válido por pelo menos 3 meses na data de entrada; idealmente 6 meses de margem.
-- [ ] Passagem de volta, reservas e endereço da primeira hospedagem acessíveis.
+- [ ] Reconfirmar a elegibilidade e as formalidades no portal oficial antes de emitir os voos e novamente antes da partida.
+- [ ] Conferir a validade do passaporte segundo o requisito indicado no VisaCard; considerar a margem prudencial descrita acima.
+- [ ] Manter passagem de retorno, reservas, endereço da primeira hospedagem, roteiro e comprovantes de recursos acessíveis.
+- [ ] Guardar cópias digitais separadas dos documentos originais e os contatos do seguro viagem.
 
-### Segurança, saúde, cultura, contatos e contingências
+Para a excursão compartilhada, enviar ao operador os dados exigidos apenas por canal confiável e confirmar como serão protegidos.
 
-O Marrocos tem grande diversidade regional, mas os costumes tendem a ser mais conservadores em medinas, vilarejos, áreas rurais e locais religiosos. A regra prática é vestir-se de forma discreta e observar como moradores e visitantes locais se vestem; não é necessário adotar vestimenta religiosa.
+### Informações práticas e contingências
+
+{% capture morocco_culture_content %}O Marrocos tem grande diversidade regional, mas os costumes tendem a ser mais conservadores em medinas, vilarejos, áreas rurais e locais religiosos. A regra prática é vestir-se de forma discreta e observar como moradores e visitantes locais se vestem; não é necessário adotar vestimenta religiosa.
 
 **Para mulheres**
 - Em medinas e bairros tradicionais, preferir roupas leves e não muito justas, cobrindo ombros, colo e joelhos. Calças largas, saias midi/longas e blusas de manga curta ou longa são opções práticas para o calor.
@@ -2187,77 +2180,103 @@ O Marrocos tem grande diversidade regional, mas os costumes tendem a ser mais co
 - Em mesquitas, mausoléus, madraças em funcionamento e santuários, respeitar sinalização, vestimenta e áreas restritas. Tirar os sapatos quando solicitado.
 - Durante o Ramadã, evitar comer, beber ou fumar ostensivamente em público durante o dia, por respeito a quem está em jejum; confirmar horários de restaurantes, atrações e transportes.
 - Negociar preços nos souks com cordialidade. Se não houver interesse, agradecer e seguir sem se sentir obrigado a comprar.
-- Não discutir religião ou política de forma provocativa; evitar fotografar instalações militares, policiais, fronteiras, edifícios oficiais ou manifestações.
+- Não discutir religião ou política de forma provocativa; evitar fotografar instalações militares, policiais, fronteiras, edifícios oficiais ou manifestações.{% endcapture %}
+{% capture morocco_culture_html %}{{ morocco_culture_content | markdownify }}{% endcapture %}
+<div class="practical-grid" role="group" aria-label="Cultura e etiqueta no Marrocos">
+{% include trip/practical-info-card.html icon="🧭" title="Cultura e etiqueta" content_html=morocco_culture_html %}
+{% capture morocco_accessibility_content %}A acessibilidade varia bastante entre edifícios, ruas e serviços; não considerar o roteiro integralmente acessível sem verificação específica.
 
-Os avisos oficiais consultados destacam furtos em áreas turísticas, assédio a mulheres, golpes com falsos guias, riscos rodoviários, manifestações e ameaça terrorista. Na atualização de 12/12/2026, o Smartraveller mantém recomendação de cautela elevada para Marrocos e desaconselha a faixa de 40 km ao norte/oeste do Berm e as regiões a sul/leste dessa linha por risco de conflito; o roteiro-base Marrakech–Atlas–Merzouga–Fez–Rabat–Casablanca não inclui essas zonas. Não acrescentar desvios ao Saara Ocidental ou áreas de fronteira sem nova avaliação oficial. A França atualizou sua orientação de segurança em 18/11/2026 e o GOV.UK mantinha seu aviso atualizado em 10/12/2026. As avaliações são recomendações de governos estrangeiros, não garantia de segurança nem avaliação específica para viajantes brasileiros.
+- **Fez:** a medina fica em terreno inclinado e inclui percursos irregulares; rotas com menos barreiras existem, mas dependem do trajeto escolhido e de apoio local.
+- **Marrakech:** praças e eixos mais amplos tendem a ser menos exigentes; trechos da medina podem ter piso irregular e pequenos degraus.
+- **Riads e hospedagens:** confirmar separadamente degraus na entrada, escadas internas, elevador, largura de portas, banheiro e acesso real ao quarto. Uma indicação genérica de “acessível” não comprova o percurso completo.
+- **Mesquita Hassan II:** uma operadora especializada descreve a área principal como em grande parte acessível, mas informa barreiras nas salas de ablução; confirmar diretamente com a administração antes da visita.
+- **Circuito Atlas–Saara:** confirmar com o operador embarque/desembarque, pausas, instalações sanitárias, terreno do acampamento, acesso ao quarto e possibilidade de participar das atividades opcionais.
 
-**Medinas, ruas e pertences**
+Antes de contratar hospedagem ou circuito, informar os requisitos concretos e solicitar fotos/vídeo recentes do percurso e das instalações. As fontes abaixo são referências de contexto, não certificação de acessibilidade de uma propriedade, atração ou operador específico.
+
+**Referências:** [ASIRT — Road Safety Review: Morocco (2025), seção sobre acessibilidade](https://asirt-rsr-updates.s3.us-east-1.amazonaws.com/ASIRT-Morocco-144-RSR.pdf#page=6) · [Morocco Accessible Travel — roteiros e notas de acessibilidade em Fez, Marrakech e Hassan II](https://www.moroccoaccessibletravel.com/tours/imperial-cities-tour/).{% endcapture %}
+{% capture morocco_accessibility_html %}{{ morocco_accessibility_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="♿" title="Acessibilidade e mobilidade" content_html=morocco_accessibility_html %}
+</div>
+
+{% capture morocco_travel_alert %}Os avisos oficiais consultados destacam furtos em áreas turísticas, assédio a mulheres, golpes com falsos guias, riscos rodoviários, manifestações e ameaça terrorista. Na atualização de 12/12/2026, o Smartraveller mantém recomendação de cautela elevada para Marrocos e desaconselha a faixa de 40 km ao norte/oeste do Berm e as regiões a sul/leste dessa linha por risco de conflito; o roteiro-base Marrakech–Atlas–Merzouga–Fez–Rabat–Casablanca não inclui essas zonas. Não acrescentar desvios ao Saara Ocidental ou áreas de fronteira sem nova avaliação oficial. A França atualizou sua orientação de segurança em 18/11/2026 e o GOV.UK mantinha seu aviso atualizado em 10/12/2026. As avaliações são recomendações de governos estrangeiros, não garantia de segurança nem avaliação específica para viajantes brasileiros.{% endcapture %}
+{% capture morocco_travel_alert_html %}{{ morocco_travel_alert | markdownify }}{% endcapture %}
+{% include components/alert.html severity="warning" title="Aviso de viagem · cautela elevada" content=morocco_travel_alert_html %}
+
+
+
+{% capture morocco_medinas_content %}**Medinas, ruas e pertences**
 - Usar bolsa transversal fechada, à frente do corpo; não deixar celular, carteira ou câmera à mostra junto à rua, onde podem ser arrancados por motociclistas.
 - Dividir dinheiro e cartões em lugares diferentes. Levar apenas o necessário para o passeio e manter cópias dos documentos separadas dos originais.
 - Evitar ruas vazias, becos mal iluminados e caminhadas solitárias tarde da noite. Para voltar ao riad, pedir orientação ao alojamento ou usar táxi oficial.
 - Desconfiar de pessoas que se oferecem espontaneamente para “mostrar o caminho”, dizem que a rua está fechada ou que determinada atração está fechada. Se quiser guia, contratar guia oficial credenciado pelo alojamento ou posto de turismo.
-- Confirmar o preço de táxi antes de entrar ou pedir taxímetro; conferir se o veículo é autorizado. Evitar carros sem identificação e não aceitar caronas de desconhecidos.
+- Confirmar o preço de táxi antes de entrar ou pedir taxímetro; conferir se o veículo é autorizado. Evitar carros sem identificação e não aceitar caronas de desconhecidos.{% endcapture %}
+{% capture morocco_medinas_html %}{{ morocco_medinas_content | markdownify }}{% endcapture %}
+<div class="practical-grid" role="group" aria-label="Segurança, leis e deslocamentos no Marrocos">
+{% include trip/practical-info-card.html icon="🧳" title="Medinas, ruas e pertences" content_html=morocco_medinas_html %}
 
-**Compras, dinheiro e golpes**
+{% capture morocco_shopping_content %}**Compras, dinheiro e golpes**
 - Combinar o preço total e a moeda antes de aceitar serviços, passeios, fotos, henna, carregadores de bagagem ou transporte.
 - Conferir a mercadoria, qualidade e troco antes de sair da loja. Guardar comprovantes de cartão e conferir o valor antes de digitar a senha.
 - Usar caixas eletrônicos dentro de bancos ou locais movimentados; proteger o teclado e recusar ajuda de estranhos.
 - Não entregar passaporte como garantia de compra ou aluguel informal. Se um hotel/operador precisar dos dados, confirmar a legitimidade e não deixar o documento retido sem justificativa.
-- Não aceitar pacotes, bagagens ou encomendas de terceiros, nem transportar objetos de desconhecidos.
+- Não aceitar pacotes, bagagens ou encomendas de terceiros, nem transportar objetos de desconhecidos.{% endcapture %}
+{% capture morocco_shopping_html %}{{ morocco_shopping_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="🛍️" title="Compras, dinheiro e golpes" content_html=morocco_shopping_html %}
 
-**Deslocamentos e excursão do deserto**
+{% capture morocco_transport_content %}**Deslocamentos e excursão do deserto**
 - Preferir trem entre Fez, Rabat e Casablanca; manter bagagem sob observação e documentos/valores em bolsa junto ao corpo.
 - Evitar dirigir à noite, sobretudo em estradas secundárias, no Atlas e em trechos rurais. As estradas montanhosas podem ser sinuosas e as condições variam com o clima.
 - Escolher operador da excursão com avaliações recentes, identificação comercial, itinerário por escrito, seguro, veículo adequado e política clara de cancelamento. Confirmar o tamanho máximo do grupo, cintos de segurança, bagagem, refeições, condições do acampamento e contato de emergência.
 - Compartilhar com alguém de confiança o nome do operador, placa/identificação do veículo, roteiro e hospedagens. Não se afastar sozinho do acampamento ou das dunas à noite; seguir orientações do guia e combinar ponto/horário de retorno.
-- Usar cinto em todos os trajetos; não aceitar condução imprudente. Se o motorista estiver cansado ou dirigindo de forma insegura, pedir parada em local seguro e contatar o operador.
+- Usar cinto em todos os trajetos; não aceitar condução imprudente. Se o motorista estiver cansado ou dirigindo de forma insegura, pedir parada em local seguro e contatar o operador.{% endcapture %}
+{% capture morocco_transport_html %}{{ morocco_transport_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="🚆" title="Deslocamentos e excursão do deserto" content_html=morocco_transport_html %}
 
-**Leis e riscos específicos**
+{% capture morocco_laws_content %}**Leis e riscos específicos**
 - Drogas ilícitas, inclusive cannabis, podem resultar em consequências criminais sérias; não portar, comprar ou transportar.
 - Bebidas alcoólicas devem ser consumidas apenas em estabelecimentos licenciados. Evitar bebidas de origem duvidosa; há alertas oficiais sobre intoxicação por metanol.
 - Relações sexuais entre pessoas do mesmo sexo são criminalizadas no Marrocos. Viajantes LGBTQIA+ devem avaliar cuidadosamente os riscos legais e sociais e evitar demonstrações públicas de afeto; esta é uma informação legal relevante, não um julgamento sobre a identidade de ninguém.
 - Não levar drone sem autorização prévia da autoridade aeronáutica marroquina; pode haver apreensão e multa.
-- Evitar manifestações e aglomerações políticas; acompanhar notícias locais e seguir instruções das autoridades.
+- Evitar manifestações e aglomerações políticas; acompanhar notícias locais e seguir instruções das autoridades.{% endcapture %}
+{% capture morocco_laws_html %}{{ morocco_laws_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="⚖️" title="Leis e restrições" content_html=morocco_laws_html %}
+</div>
 
-- Contratar seguro viagem para ambos, com despesas médicas, hospitalização, evacuação/repatriação e cobertura explícita das atividades contratadas (por exemplo, passeio de camelo, 4x4 e caminhadas). Conferir franquias e exclusões.
+{% capture morocco_health_content %}- Contratar seguro viagem para ambos, com despesas médicas, hospitalização, evacuação/repatriação e cobertura explícita das atividades contratadas (por exemplo, passeio de camelo, 4x4 e caminhadas). Conferir franquias e exclusões.
 - A publicação brasileira consultada (concluída em julho de 2020) não indicava vacina específica de entrada; isso não confirma as exigências sanitárias para 2027. Manter vacinas de rotina atualizadas e reconfirmar exigências e recomendações com autoridades sanitárias brasileiras e marroquinas antes da partida.
 - Beber água engarrafada ou tratada, higienizar as mãos e ter cuidado com alimentos crus ou mal conservados. Levar medicação pessoal em embalagem original e receita quando aplicável.
 - No deserto, usar protetor solar, óculos escuros, chapéu/lenço, hidratar-se e levar camada quente: a temperatura pode cair bastante à noite.
 - Ter um plano de dados/eSIM, mapas offline e endereços dos hotéis salvos em árabe/francês. Guardar contatos do operador, alojamentos, seguradora e representação consular brasileira.
 - Avisar familiares sobre o itinerário e combinar check-ins nos dias de deslocamento longo.
-- Em caso de roubo ou agressão, priorizar sair do local e buscar ajuda; solicitar registro policial para acionar seguro. Em caso de perda do passaporte, contatar a representação consular brasileira e a seguradora.
-
-Salvar estes números no celular e também em uma cópia offline. As fontes estrangeiras consultadas distinguem números para telefone móvel e fixo: polícia **190 (móvel) / 19 (fixo)**; ambulância/bombeiros **150 (móvel) / 15 (fixo)**; Gendarmerie **177**. Ao ligar de um telefone estrangeiro, confirmar a discagem internacional e pedir ao hotel/operador que acione o serviço local se a chamada não completar.
-
-<div class="emergency-grid" aria-label="Contatos de emergência no Marrocos">
-<article><span>POLÍCIA · CIDADES</span><strong>190 / 19</strong><small>190 em móvel; 19 em telefone fixo</small></article>
-<article><span>GENDARMERIE ROYALE</span><strong>177</strong><small>Estradas e áreas fora dos centros urbanos</small></article>
-<article><span>AMBULÂNCIA · BOMBEIROS</span><strong>150 / 15</strong><small>150 em móvel; 15 em telefone fixo</small></article>
-<article><span>POLÍCIA TURÍSTICA · MARRAKECH</span><strong>+212 524 38 46 01</strong><small>Alternativa: +212 524 88 86 80 · linha turística</small></article>
-<article><span>BRIGADA TURÍSTICA · FEZ</span><strong>+212 535 62 48 43</strong><small>Contato local publicado por France Diplomatie</small></article>
-<article><span>POLÍCIA CENTRAL · RABAT</span><strong>+212 537 72 02 31</strong><small>Alternativa: +212 537 72 02 32 · France Diplomatie</small></article>
-<article><span>POLÍCIA CENTRAL · CASABLANCA</span><strong>+212 522 98 98 65</strong><small>Contato local publicado por France Diplomatie</small></article>
+- Em caso de roubo ou agressão, priorizar sair do local e buscar ajuda; solicitar registro policial para acionar seguro. Em caso de perda do passaporte, contatar a representação consular brasileira e a seguradora.{% endcapture %}
+{% capture morocco_health_html %}{{ morocco_health_content | markdownify }}{% endcapture %}
+<div class="practical-grid" role="group" aria-label="Saúde e contingências no Marrocos">
+{% include trip/practical-info-card.html icon="🩺" title="Saúde, prevenção e contingências" content_html=morocco_health_html %}
 </div>
 
-**Nota sobre os contatos locais:** polícia turística de Marrakech, brigada turística de Fez, polícia central de Casablanca e SAMU/SMUP de Rabat constam na página de contatos da France Diplomatie, atualizada em 18/11/2026. Os números curtos são confirmados também por orientações do GOV.UK e do Departamento de Estado dos EUA. Reconfirmar números, disponibilidade e códigos de discagem imediatamente antes da viagem; cobertura e tempo de resposta podem variar fora das cidades.
 
-**Embaixada do Brasil em Rabat — Setor Consular**
-- Telefone geral da Embaixada: **+212 537 57 27 30**.
-- Setor Consular: **+212 537 57 27 32**.
-- E-mail consular: **consular.rabat@itamaraty.gov.br**.
-- Plantão Consular no Marrocos: **+212 661 16 81 81** — usar somente em emergências consulares que exijam atuação imediata, como prisão, violência grave, acidente grave ou risco à vida/segurança de brasileiro.
-- Endereço: 38, rue Mohamed Bahraoui, Souissi, Rabat.
 
-**Plantão Consular do Itamaraty no Brasil:** **+55 61 98260-0610**, para emergências consulares fora do horário de atendimento da repartição local. Não substitui polícia, ambulância ou bombeiros no Marrocos.
+Salvar os contatos no celular e também em uma cópia offline. As fontes consultadas divergem nos números curtos: GOV.UK e Smartraveller listam **190** para polícia e **150** para ambulância/bombeiros; France Diplomatie lista **19** e **15**, respectivamente. As fontes verificadas não permitem afirmar que a diferença corresponda a telefone móvel versus fixo. Antes da viagem, reconfirmar a discagem com a hospedagem ou autoridade local; se a chamada não completar, pedir ao hotel/operador que acione o serviço.
+
+<div class="emergency-contacts" role="group" aria-label="Contatos de emergência no Marrocos">
+  <h5 class="emergency-contacts__group">Emergência nacional</h5>
+  {% include trip/emergency-contact.html icon="🚔" name="Polícia · referência GOV.UK e Smartraveller" number="190" coverage="Emergência policial nas cidades" note="France Diplomatie lista 19; divergência entre fontes, sem confirmação de regra móvel/fixo." %}
+  {% include trip/emergency-contact.html icon="🚑" name="Ambulância e bombeiros · GOV.UK e Smartraveller" number="150" coverage="Emergência médica e incêndio" note="France Diplomatie lista 15; divergência entre fontes, sem confirmação de regra móvel/fixo." %}
+  {% include trip/emergency-contact.html icon="🚓" name="Gendarmerie Royale" number="177" coverage="Estradas e áreas fora dos centros urbanos" %}
+  <h5 class="emergency-contacts__group">Contatos locais por cidade</h5>
+  {% include trip/emergency-contact.html icon="🛡️" name="Polícia turística · Marrakech" number="+212 524 38 46 01" coverage="Contato local publicado por France Diplomatie" note="Alternativa publicada: +212 524 88 86 80." %}
+  {% include trip/emergency-contact.html icon="🛡️" name="Brigada turística · Fez" number="+212 535 62 48 43" coverage="Contato local publicado por France Diplomatie" %}
+  {% include trip/emergency-contact.html icon="🚔" name="Polícia central · Rabat" number="+212 537 72 02 31" coverage="Contato local publicado por France Diplomatie" note="Alternativa publicada: +212 537 72 02 32." %}
+  {% include trip/emergency-contact.html icon="🚔" name="Polícia central · Casablanca" number="+212 522 98 98 65" coverage="Contato local publicado por France Diplomatie" %}
+  <h5 class="emergency-contacts__group">Assistência consular brasileira</h5>
+  {% include trip/emergency-contact.html kind="consular" icon="🇧🇷" name="Embaixada do Brasil em Rabat · Setor Consular" number="+212 537 57 27 32" coverage="Setor Consular · consular.rabat@itamaraty.gov.br" note="Central: +212 537 57 27 30 · Plantão: +212 661 16 81 81 (somente emergências consulares graves e imediatas). Endereço: 38, rue Mohamed Bahraoui, Souissi, Rabat." %}
+  {% include trip/emergency-contact.html kind="consular" icon="🇧🇷" name="Plantão Consular do Itamaraty · Brasil" number="+55 61 98260-0610" coverage="Emergências consulares fora do horário da repartição local" note="Não substitui polícia, ambulância ou bombeiros no Marrocos." %}
+</div>
+
+**Nota sobre os contatos locais:** polícia turística de Marrakech, brigada turística de Fez, polícia central de Rabat e Casablanca constam na página de contatos da France Diplomatie, atualizada em 18/11/2026. A mesma página também menciona SAMU/SMUP de Rabat, mas não foi possível corroborar um número acionável nas fontes consultadas; por isso, ele não é apresentado como contato telefônico. Os números curtos são confirmados também por orientações do GOV.UK e do Departamento de Estado dos EUA. Reconfirmar números, disponibilidade e códigos de discagem imediatamente antes da viagem; cobertura e tempo de resposta podem variar fora das cidades.
 
 Em qualquer ocorrência, primeiro procurar segurança e acionar o serviço local adequado. Depois, avisar a seguradora, o operador/hotel e a Embaixada quando a situação justificar assistência consular. Em caso de roubo, solicitar registro policial para o seguro. Confirmar todos os contatos novamente antes da viagem, pois números e escalas de atendimento podem mudar.
-
-#### Checklist de segurança e preparação
-- [ ] Seguro viagem com cobertura médica e atividades do deserto.
-- [ ] Cópias digitais e impressas de passaportes, apólice, reservas e bilhetes.
-- [ ] Contatos da representação brasileira, seguradora, hotéis e operador salvos offline.
-- [ ] Confirmar credenciais, avaliações e inclusões da excursão compartilhada.
-- [ ] Verificar avisos de viagem, manifestações, clima do Atlas e condições das estradas pouco antes da saída.
 
 ### Fontes consultadas e itens a reconfirmar
 
@@ -2279,6 +2298,8 @@ Em qualquer ocorrência, primeiro procurar segurança e acionar o serviço local
 - [France Diplomatie — Maroc: contacts utiles (atualização de 18/11/2026)](https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-contacts-utiles)
 - [Smartraveller — Morocco: travel advice and safety (atualização de 12/12/2026)](https://www.smartraveller.gov.au/destinations/africa/morocco)
 - [U.S. Department of State — Morocco Travel Advisory e números de emergência](https://travel.state.gov/en/international-travel/travel-advisories/morocco.html)
+- [ASIRT — Road Safety Review: Morocco (2025), seção sobre acessibilidade](https://asirt-rsr-updates.s3.us-east-1.amazonaws.com/ASIRT-Morocco-144-RSR.pdf#page=6)
+- [Morocco Accessible Travel — notas de acessibilidade em Fez, Marrakech e Hassan II](https://www.moroccoaccessibletravel.com/tours/imperial-cities-tour/)
 - [Aeroporto Mohammed V / ONDA — trem até Casa Voyageurs, horários e tarifas](https://www.aeroportcasablanca.ma/en/Our-Airports/Casablanca-Mohammed-V-Airport/Access-Facilitations/By-train)
 - [Visit Marrakech — transporte urbano e aeroporto](https://www.visitmarrakech.com/en/transport)
 - [CTM — condições de transporte e bagagem](https://ctm.ma/cgv/)

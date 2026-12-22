@@ -1,0 +1,7 @@
+<article class="practical-card">
+  <div class="practical-card__header">
+    {% if include.icon %}<span class="practical-card__icon" aria-hidden="true">{{ include.icon | escape }}</span>{% endif %}
+    <h4>{{ include.title | escape }}</h4>
+  </div>
+  <div class="practical-card__content">{{ include.content_html }}</div>
+</article>

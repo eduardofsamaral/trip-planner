@@ -104,6 +104,8 @@ visa_status:
   source_url: "https://www.visa2egypt.gov.eg/eVisa/FAQ"
   checked_at: "15/12/2026"
   reconfirmation: "Reconfirmar elegibilidade, tarifa, documentos e prazo no portal oficial antes de solicitar e antes do embarque."
+  procedure_label: "Solicitar e consultar o e-Visa no portal oficial"
+  procedure_url: "https://visa2egypt.gov.eg/"
 facts:
   - key: "duration"
     label: "Duração total"
@@ -2389,94 +2391,72 @@ A faixa principal corresponde à estimativa de planejamento apresentada no resum
 ### 16. Documentos, vistos e regras de entrada
 
 #### Entrada e procedimento — brasileiros
-O painel de visto acima concentra a modalidade, a tarifa publicada, a validade mínima do passaporte e os documentos de entrada. Esta seção complementa o resumo com o procedimento e o checklist. O e-Visa deve ser solicitado exclusivamente pelo [portal oficial do Egito](https://visa2egypt.gov.eg/); elegibilidade e tarifa devem ser reconfirmadas antes da solicitação. A emissão do e-Visa não garante admissão no país.
+O VisaCard acima concentra a modalidade, a tarifa publicada, a validade mínima do passaporte e os documentos de entrada, além do link oficial para solicitar o e-Visa. A elegibilidade e a tarifa devem ser reconfirmadas antes da solicitação. A emissão do e-Visa não garante admissão no país.
 
 #### Checklist de documentos
-- [ ] Passaporte com pelo menos seis meses de validade a partir da chegada.
-- [ ] e-Visa aprovado e impresso, se aplicável.
-- [ ] Passagens de saída.
-- [ ] Comprovantes/dados das hospedagens.
-- [ ] Seguro-viagem e contatos de assistência.
-- [ ] Cópias digitais e impressas dos documentos.
+- [ ] Conferir a validade do passaporte conforme o requisito indicado no VisaCard.
+- [ ] Solicitar o e-Visa pelo portal oficial e guardar a autorização aprovada/ impressa, quando exigida.
+- [ ] Separar passagem de saída, dados das hospedagens e seguro-viagem.
+- [ ] Guardar cópias digitais e impressas dos documentos e contatos de assistência.
 
 Reconfirmar regras com autoridades e companhia aérea antes da viagem.
 
-### 17. Segurança, saúde, cultura, contatos e contingências
+### 17. Informações práticas e contingências
 
 #### Cultura, etiqueta e segurança
 
-**Aviso de viagem — verificação em 16/12/2026:** o Smartraveller (Austrália) mantém recomendação de exercer alto grau de cautela no Egito como um todo, com níveis mais elevados em áreas específicas, e alerta que tensões regionais podem afetar a aviação. O FCDO britânico mantém restrições para áreas que não integram este roteiro, incluindo o norte do Sinai e zonas de fronteira/deserto; Cairo, Gizé, Luxor, Aswan e Abu Simbel aparecem entre as exceções indicadas para o deserto ocidental. Isso não equivale a uma garantia de segurança: consultar novamente os avisos oficiais e as condições regionais antes da partida e durante a viagem, sobretudo diante de alterações no espaço aéreo ou na operação dos voos. Evitar manifestações, aglomerações políticas e qualquer deslocamento para áreas sob alerta. [Smartraveller — Egito, atualizado em 05/12/2026](https://www.smartraveller.gov.au/destinations/africa/egypt) · [FCDO — aviso geral, atualizado em 04/12/2026](https://www.gov.uk/foreign-travel-advice/egypt) · [FCDO — riscos regionais](https://www.gov.uk/foreign-travel-advice/egypt/regional-risks).
+{% capture egypt_travel_alert %}**Aviso de viagem — verificação em 16/12/2026:** o Smartraveller (Austrália) mantém recomendação de exercer alto grau de cautela no Egito como um todo, com níveis mais elevados em áreas específicas, e alerta que tensões regionais podem afetar a aviação. O FCDO britânico mantém restrições para áreas que não integram este roteiro, incluindo o norte do Sinai e zonas de fronteira/deserto; Cairo, Gizé, Luxor, Aswan e Abu Simbel aparecem entre as exceções indicadas para o deserto ocidental. Isso não equivale a uma garantia de segurança: consultar novamente os avisos oficiais e as condições regionais antes da partida e durante a viagem, sobretudo diante de alterações no espaço aéreo ou na operação dos voos. Evitar manifestações, aglomerações políticas e qualquer deslocamento para áreas sob alerta. [Smartraveller — Egito, atualizado em 05/12/2026](https://www.smartraveller.gov.au/destinations/africa/egypt) · [FCDO — aviso geral, atualizado em 04/12/2026](https://www.gov.uk/foreign-travel-advice/egypt) · [FCDO — riscos regionais](https://www.gov.uk/foreign-travel-advice/egypt/regional-risks).{% endcapture %}
+{% capture egypt_travel_alert_html %}{{ egypt_travel_alert | markdownify }}{% endcapture %}
+{% include components/alert.html severity="warning" title="Aviso de viagem · alto grau de cautela" content=egypt_travel_alert_html %}
 
-<div class="practical-grid" aria-label="Orientações culturais e de segurança no Egito">
-  <article class="practical-card">
-    <div class="practical-card__header">
-      <div class="practical-card__icon" aria-hidden="true">🕌</div>
-      <h5>Vestimenta e locais religiosos</h5>
-    </div>
-    <p>Em mesquitas e bairros tradicionais, usar roupas discretas que cubram ombros e joelhos. Mulheres devem levar lenço para cobrir os cabelos quando exigido. Retirar os calçados quando indicado.</p>
-  </article>
-  <article class="practical-card">
-    <div class="practical-card__header">
-      <div class="practical-card__icon" aria-hidden="true">🌙</div>
-      <h5>Costumes e horários</h5>
-    </div>
-    <p>Manter discrição em demonstrações públicas de afeto e respeitar horários de oração. Durante o Ramadã, confirmar funcionamento de atrações, restaurantes, mercados e transportes, especialmente no iftar e no Eid al-Fitr.</p>
-  </article>
-  <article class="practical-card">
-    <div class="practical-card__header">
-      <div class="practical-card__icon" aria-hidden="true">🤝</div>
-      <h5>Negociação e gorjetas</h5>
-    </div>
-    <p>Combinar preços antes de aceitar transporte, passeio, fotografia ou ajuda; negociar com calma em bazares. Gorjetas (baksheesh) são comuns: ter notas pequenas, sem obrigação de pagar por abordagens não solicitadas.</p>
-  </article>
-  <article class="practical-card">
-    <div class="practical-card__header">
-      <div class="practical-card__icon" aria-hidden="true">📷</div>
-      <h5>Fotografia e restrições</h5>
-    </div>
-    <p>Pedir autorização antes de fotografar pessoas. O turismo oficial informa que não se deve fotografar crianças e que fotografar cidadãos egípcios exige consentimento por escrito. Não fotografar instalações militares, policiais, aeroportos ou estruturas de segurança. Fotografia pessoal não comercial é geralmente permitida em áreas públicas, sítios e museus, sem flash em ambientes internos; equipamentos profissionais, iluminação e uso comercial podem exigir autorização. Seguir sinalização e instruções locais.</p>
-  </article>
+<div class="practical-grid" role="group" aria-label="Orientações culturais no Egito">
+{% capture egypt_dress_content %}Em mesquitas e bairros tradicionais, usar roupas discretas que cubram ombros e joelhos. Mulheres devem levar lenço para cobrir os cabelos quando exigido. Retirar os calçados quando indicado.{% endcapture %}
+{% capture egypt_dress_html %}{{ egypt_dress_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="🕌" title="Vestimenta e locais religiosos" content_html=egypt_dress_html %}
+{% capture egypt_customs_content %}Manter discrição em demonstrações públicas de afeto e respeitar horários de oração. Durante o Ramadã, confirmar funcionamento de atrações, restaurantes, mercados e transportes, especialmente no iftar e no Eid al-Fitr.{% endcapture %}
+{% capture egypt_customs_html %}{{ egypt_customs_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="🌙" title="Costumes e horários" content_html=egypt_customs_html %}
+{% capture egypt_tipping_content %}Combinar preços antes de aceitar transporte, passeio, fotografia ou ajuda; negociar com calma em bazares. Gorjetas (baksheesh) são comuns: ter notas pequenas, sem obrigação de pagar por abordagens não solicitadas.{% endcapture %}
+{% capture egypt_tipping_html %}{{ egypt_tipping_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="🤝" title="Negociação e gorjetas" content_html=egypt_tipping_html %}
+{% capture egypt_photo_content %}Pedir autorização antes de fotografar pessoas. O turismo oficial informa que não se deve fotografar crianças e que fotografar cidadãos egípcios exige consentimento por escrito. Não fotografar instalações militares, policiais, aeroportos ou estruturas de segurança. Fotografia pessoal não comercial é geralmente permitida em áreas públicas, sítios e museus, sem flash em ambientes internos; equipamentos profissionais, iluminação e uso comercial podem exigir autorização. Seguir sinalização e instruções locais.{% endcapture %}
+{% capture egypt_photo_html %}{{ egypt_photo_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="📷" title="Fotografia e restrições" content_html=egypt_photo_html %}
 </div>
 
-<div class="practical-safety">
-  <h5>Cuidados de segurança por situação</h5>
-  <p><strong>Para mulheres:</strong> avisos oficiais relatam assédio verbal e físico, inclusive contra estrangeiras. Preferir aplicativos de transporte ou transfers confiáveis, evitar caminhar sozinha à noite e áreas arqueológicas isoladas. Se houver assédio, procurar funcionários do sítio ou polícia turística. Vestimenta discreta pode facilitar visitas religiosas, mas não transfere à viajante a responsabilidade por assédio.</p>
-  <p><strong>Para homens:</strong> evitar confrontos com vendedores insistentes, falsos guias e motoristas; esclarecer preços antes de aceitar serviços. Manter postura respeitosa em locais religiosos e evitar convites de desconhecidos para locais sem reputação ou preços claros.</p>
-  <p><strong>Para ambos:</strong> separar passaportes e dinheiro reserva; usar operadores com avaliações verificáveis; contratar seguro com cobertura médica, evacuação e repatriação; confirmar previamente documentos exigidos pelo hotel. Não levar drones sem autorização prévia; evitar manifestações e áreas com alertas oficiais.</p>
+<div class="practical-grid" role="group" aria-label="Segurança pessoal e cuidados operacionais no Egito">
+{% capture egypt_safety_content %}- **Para mulheres:** avisos oficiais relatam assédio verbal e físico, inclusive contra estrangeiras. Preferir aplicativos de transporte ou transfers confiáveis, evitar caminhar sozinha à noite e áreas arqueológicas isoladas. Se houver assédio, procurar funcionários do sítio ou polícia turística. Vestimenta discreta pode facilitar visitas religiosas, mas não transfere à viajante a responsabilidade por assédio.
+- **Para homens:** evitar confrontos com vendedores insistentes, falsos guias e motoristas; esclarecer preços antes de aceitar serviços. Manter postura respeitosa em locais religiosos e evitar convites de desconhecidos para locais sem reputação ou preços claros.
+- **Para ambos:** separar passaportes e dinheiro reserva; usar operadores com avaliações verificáveis; contratar seguro com cobertura médica, evacuação e repatriação; confirmar previamente documentos exigidos pelo hotel. Não levar drones sem autorização prévia; evitar manifestações e áreas com alertas oficiais.{% endcapture %}
+{% capture egypt_safety_html %}{{ egypt_safety_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="🛡️" title="Segurança pessoal e cuidados operacionais" content_html=egypt_safety_html %}
 </div>
 
-#### Saúde e prevenção
-- Consultar clínica de medicina do viajante antes da partida para avaliar vacinas de rotina, hepatite A, febre tifoide e outras recomendações conforme histórico e itinerário. Levar medicamentos regulares na embalagem original e receita, se possível.
+<div class="practical-grid" role="group" aria-label="Saúde e acessibilidade no Egito">
+{% capture egypt_health_content %}- Consultar clínica de medicina do viajante antes da partida para avaliar vacinas de rotina, hepatite A, febre tifoide e outras recomendações conforme histórico e itinerário. Levar medicamentos regulares na embalagem original e receita, se possível.
 - Beber água engarrafada lacrada, evitar gelo de origem desconhecida e preferir alimentos preparados na hora e bem cozidos. Higienizar as mãos e levar sais de reidratação oral.
 - Usar protetor solar, chapéu, óculos, calçado confortável e roupas leves. Levar uma camada para ambientes com ar-condicionado e noites mais frescas.
-- A assistência médica pode ser limitada fora dos grandes centros. O seguro deve cobrir atendimento, hospitalização, evacuação e repatriação; confirmar exclusões e contato 24 h.
-
-#### Acessibilidade
-- Sítios arqueológicos podem ter areia, pedra, degraus, rampas íngremes e pouca sombra. Consultar cada atração sobre acessibilidade antes de fechar o dia.
+- A assistência médica pode ser limitada fora dos grandes centros. O seguro deve cobrir atendimento, hospitalização, evacuação e repatriação; confirmar exclusões e contato 24 h.{% endcapture %}
+{% capture egypt_health_html %}{{ egypt_health_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="🩺" title="Saúde e prevenção" content_html=egypt_health_html %}
+{% capture egypt_access_content %}- Sítios arqueológicos podem ter areia, pedra, degraus, rampas íngremes e pouca sombra. Consultar cada atração sobre acessibilidade antes de fechar o dia.{% endcapture %}
+{% capture egypt_access_html %}{{ egypt_access_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="♿" title="Acessibilidade e mobilidade" content_html=egypt_access_html %}
+</div>
 
 #### Contatos úteis e emergência
 
-<div class="emergency-contacts" aria-label="Contatos de emergência no Egito">
-  <article class="emergency-contact">
-    <span class="emergency-contact__icon" aria-hidden="true">🚔</span>
-    <div><h5>Polícia</h5><strong>122</strong><p>Emergência policial local</p></div>
-  </article>
-  <article class="emergency-contact">
-    <span class="emergency-contact__icon" aria-hidden="true">🚑</span>
-    <div><h5>Ambulância</h5><strong>123</strong><p>Emergência médica</p></div>
-  </article>
-  <article class="emergency-contact">
-    <span class="emergency-contact__icon" aria-hidden="true">🛡️</span>
-    <div><h5>Polícia turística</h5><strong>126</strong><p>Ocorrências e apoio a visitantes</p></div>
-  </article>
-  <article class="emergency-contact">
-    <span class="emergency-contact__icon" aria-hidden="true">ℹ️</span>
-    <div><h5>Ministério do Turismo e Antiguidades</h5><strong>19654</strong><p>Reclamações sobre serviços e locais turísticos</p></div>
-  </article>
-  <article class="emergency-contact emergency-contact--embassy">
-    <span class="emergency-contact__icon" aria-hidden="true">🇧🇷</span>
-    <div><h5>Embaixada do Brasil no Cairo</h5><strong><a href="https://ec-cairo.itamaraty.gov.br/" target="_blank" rel="noopener noreferrer">Portal consular oficial</a></strong><p>Agendamento e orientações; confirmar contato de plantão antes da viagem</p></div>
-  </article>
+<div class="emergency-contacts" role="group" aria-label="Contatos de emergência no Egito">
+  <h5 class="emergency-contacts__group">Emergência nacional</h5>
+  {% include trip/emergency-contact.html icon="🚔" name="Polícia" number="122" coverage="Emergência policial local" %}
+  {% include trip/emergency-contact.html icon="🚑" name="Ambulância" number="123" coverage="Emergência médica" %}
+  {% include trip/emergency-contact.html icon="🚒" name="Bombeiros" number="180" coverage="Incêndio e resgate" %}
+  <h5 class="emergency-contacts__group">Apoio turístico e polícia turística</h5>
+  {% include trip/emergency-contact.html icon="🛡️" name="Polícia turística" number="126" coverage="Ocorrências e apoio a visitantes" %}
+  {% include trip/emergency-contact.html icon="ℹ️" name="Ministério do Turismo e Antiguidades" number="19654" coverage="Reclamações sobre serviços e locais turísticos" %}
+  <h5 class="emergency-contacts__group">Assistência consular brasileira</h5>
+  {% include trip/emergency-contact.html kind="consular" icon="🇧🇷" name="Embaixada do Brasil no Cairo" number="Portal consular oficial" url="https://ec-cairo.itamaraty.gov.br/" coverage="Agendamento e orientações; confirmar contato de plantão antes da viagem" %}
+  {% include trip/emergency-contact.html kind="consular" icon="🇧🇷" name="Plantão Consular do Itamaraty · Brasil" number="+55 61 98260-0610" coverage="Emergências consulares graves e imediatas, fora do horário comercial" note="Não substitui os serviços locais nem o atendimento da Embaixada no Cairo. DAC: dac@itamaraty.gov.br." %}
 </div>
 
 Guardar os números offline e nos telefones dos dois viajantes. Em emergência, acionar primeiro o serviço local adequado, depois o seguro e a Embaixada quando houver necessidade consular. Reconfirmar números e canais antes do embarque.
@@ -2503,6 +2483,9 @@ Guardar os números offline e nos telefones dos dois viajantes. Em emergência, 
 - [Aviso de segurança — Egito (Governo britânico)](https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security)
 - [Avisos de viagem — Egito (Governo australiano)](https://www.smartraveller.gov.au/destinations/africa/egypt)
 - [Governo dos Estados Unidos — aviso de viagem ao Egito](https://travel.state.gov/en/international-travel/travel-advisories/egypt.html): números locais 122 (polícia), 123 (ambulância), 126 (Polícia Turística) e 19654 (reclamações turísticas), além de riscos de assédio, golpes e limitações de atendimento médico em áreas remotas.
+- [GOV.UK — Egypt: emergency services](https://www.gov.uk/foreign-travel-advice/egypt/getting-help): confirma polícia 122, ambulância 123, bombeiros 180 e polícia turística 126.
+- [Experience Egypt — Useful Information](https://www.experienceegypt.eg/en/UsefulInfo): números de polícia turística 126, ambulância 123, bombeiros 180 e atendimento turístico 19654.
+- [Ministério da Justiça — orientações para brasileiros no exterior](https://www.gov.br/mj/pt-br/assuntos/sua-protecao/trafico-de-pessoas/publicacoes-1/OrientacaoTrabalhoExterior_preview_062.pdf#page=19): informa o plantão consular do Itamaraty (+55 61 98260-0610), restrito a emergências graves que exigem atuação imediata.
 - [Governo do Reino Unido — segurança no Egito](https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security): assédio, cautela com deslocamentos noturnos, golpes em áreas turísticas e restrições regionais.
 - [Embaixada do Brasil no Cairo — e-Consular](https://ec-cairo.itamaraty.gov.br/): canal oficial de serviços consulares; confirmar contatos de emergência antes da viagem.
 

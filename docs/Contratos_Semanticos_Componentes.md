@@ -6,7 +6,7 @@ permalink: /metodo/contratos-semanticos-componentes/
 
 # Contratos Semânticos dos Componentes de Domínio
 
-**Versão:** 1.3  
+**Versão:** 1.4  
 **Estado:** APIs semânticas de RestaurantCard, StayCard, ExperienceCard, VisitCard e FoodCard implementadas e integradas na `main` (PRs #325, #327, #328, #330 e #331). RegionCard e VisaCard permanecem com os contratos preservados, sem migração semântica adicional nesta etapa.
 
 Este documento define as APIs semânticas dos componentes de domínio. A presença de um campo aqui não significa que o renderer já o consuma.
@@ -124,9 +124,15 @@ Preservar a API existente: name, role, access, convenience, tradeoff e details. 
 
 ## 8. VisaCard — condições de entrada
 
-Preservar os campos semânticos existentes: modalidade, custo, validade, documentos, estado, fonte, data de consulta e reconfirmação. Definir obrigatoriedade e omissão individual dos fatos. Seções sem informação útil não devem ser renderizadas vazias. Estado, fonte, data e reconfirmação permanecem distintos.
+Preservar os campos semânticos existentes: modalidade, custo, validade, documentos, estado, fonte, data de consulta e reconfirmação. Definir obrigatoriedade e omissão individual dos fatos. Seções sem informação útil não devem ser renderizadas vazias. Estado, fonte, data e reconfirmação permanecem distintos. Os campos opcionais procedure_url e procedure_label formam um único link de ação oficial; só renderizar quando ambos forem válidos e não substituir source_url, fonte, data ou reconfirmação.
 
-## 9. Critérios de conformidade e migração
+## 9. PracticalInfoCard e EmergencyContact — informações práticas e contatos
+
+**PracticalInfoCard** agrupa orientação prática específica por tema. API: title e content_html obrigatórios; icon opcional e decorativo. O chamador fornece conteúdo HTML preparado/seguro; o include controla moldura, hierarquia e apresentação. Usar dentro de uma coleção temática responsiva; não converter cada parágrafo em card, não ocultar alertas e não usar o componente para substituir Alert.
+
+**EmergencyContact** apresenta um contato acionável. API: name, number e coverage (opcionais quando não houver informação confirmada), icon, note, url e kind opcionais. kind=consular identifica contato consular e pode ocupar a largura da grade. Contatos nacionais, locais e consulares devem ser agrupados e rotulados por cobertura. Divergências entre fontes permanecem explícitas; não inferir diferenças móvel/fixo ou códigos internacionais sem fonte primária suficiente.
+
+## 10. Critérios de conformidade e migração
 
 - Rejeitar slots posicionais e campos desconhecidos.
 - Validar tipos, valores categóricos e obrigatoriedade.
@@ -139,7 +145,7 @@ Preservar os campos semânticos existentes: modalidade, custo, validade, documen
 - Migrar chamadas somente após aprovação do contrato e dos testes.
 - Não alterar dados, decisões, custos, horários, reservas ou estados de viagem durante migração de API.
 
-## 10. Estado de implementação
+## 11. Estado de implementação
 
 | Componente | Estado na `main` | Referência |
 |---|---|---|
@@ -153,6 +159,6 @@ A conclusão acima refere-se à integração das APIs e chamadas migradas nos es
 
 **RegionCard:** contrato existente preservado; detalhes sobre o formato de `details` e a relação com dados estruturados ainda precisam ser esclarecidos antes de qualquer migração.
 
-**VisaCard:** contrato existente preservado; obrigatoriedade e omissão individual dos campos ainda precisam ser formalizadas antes de qualquer migração.
+**VisaCard:** contrato existente preservado; procedure_url e procedure_label são opcionais e só aparecem em par quando há procedimento oficial aplicável. Obrigatoriedade e omissão individual dos quatro fatos continuam sujeitas a formalização.
 
 Não declarar conformidade além do escopo efetivamente integrado. Cada alteração futura deve preservar os dados dos roteiros e seguir a ordem, os campos e as coleções definidos neste contrato.

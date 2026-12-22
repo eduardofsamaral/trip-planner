@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 1.9  
+**Versão:** 2.0  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -284,7 +284,7 @@ Não reproduzir fichas de atrações/restaurantes/hospedagens, distribuição de
 
 #### 3.5.7 Preparação: funções obrigatórias e subdivisões condicionais
 
-Todo roteiro deve avaliar documentos/regras de entrada, segurança/cultura, saúde, acessibilidade, contatos/emergências, fontes e pendências. Documentos/entrada, segurança/cultura, contatos e fontes devem ter localização previsível. Saúde e acessibilidade podem ser subseções independentes quando houver conteúdo específico suficiente; caso contrário, integrar com âncora clara. Não presumir acessibilidade nem ausência de risco. Pendências e alternativas só são publicadas quando existirem; histórico e metadados editoriais são internos.
+Todo roteiro deve avaliar documentos/regras de entrada, segurança/cultura, saúde, acessibilidade, contatos/emergências, fontes e pendências. Documentos/entrada, informações práticas, contatos e fontes devem ter localização previsível. Agrupar orientações em PracticalInfoCard por tema quando isso reduzir densidade e facilitar consulta; evitar cards excessivos e conteúdo repetido. Alertas acionáveis usam Alert com severidade, escopo geográfico, data e fonte; cautela elevada não equivale automaticamente a risco crítico. Saúde e acessibilidade podem ser cards temáticos ou subseções independentes quando houver conteúdo concreto suficiente; caso contrário, integrar com âncora clara ou omitir sem inventar generalidades. Contatos usam EmergencyContact, distinguindo emergência nacional, contatos locais e assistência consular. Divergências de discagem permanecem declaradas, sem explicações móveis/fixos inferidas. Não presumir acessibilidade nem ausência de risco. Pendências e alternativas só são publicadas quando existirem; histórico e metadados editoriais são internos.
 
 #### 3.5.8 Semântica, apresentação e componentes
 
@@ -303,6 +303,8 @@ Os testes devem validar este contrato, não apenas reproduzir os headings presen
 Validar automaticamente, quando aplicável: títulos canônicos, níveis, relações pai-filho, ordem, classificação, localização do conteúdo, ausência de seções vazias, duplicações detectáveis, integridade de links/âncoras e uso dos componentes/tokens exigidos. Validar também o DOM publicado, acessibilidade e comportamento responsivo desktop/mobile. Testes de compilação, presença de classes ou snapshots isolados não bastam.
 
 O contrato só é generalizado quando um roteiro novo, com agrupamentos diferentes dos pilotos, puder ser estruturado sem criar regras ad hoc para compensar lacunas normativas. Egito e Marrocos são casos de validação, não modelos exclusivos.
+
+**Registro de versão:** 2.0 — formaliza a apresentação temática de informações práticas, a separação entre alertas e orientações e o uso compartilhado de contatos de emergência, preservando a adaptação de conteúdo por destino.
 
 ## 4. Contratos de conteúdo e componentes
 
