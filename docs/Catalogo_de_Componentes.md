@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 3.3  
+**Versão:** 3.4  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -507,3 +507,5 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - **Slots:** o conteúdo HTML deve ser preparado pelo chamador e não pode conter dados externos não sanitizados.
 - **Limites:** não decide ordem, quantidade, semântica de domínio ou conteúdo; não substitui descrição principal, Indicator, Chip ou Alert.
 
+
+**Histórico:** **3.4 — 21/12/2026:** formaliza PracticalInfoCard e EmergencyContact como componentes de domínio reutilizáveis, com APIs e hierarquia de composição compartilhadas.
