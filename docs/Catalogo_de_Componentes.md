@@ -168,7 +168,7 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 #### VisaCard — condições de entrada e visto
 - **Estado e referência:** implementado em `_includes/trip/visa-card.html`.
 - **Finalidade/contexto:** comunicar condições de entrada (visto ou isenção) que exige contexto e reconfirmação.
-- **Estrutura e hierarquia:** título/contexto; estado textual; fatos estruturados; fonte e data de consulta; orientação de reconfirmação.
+- **Estrutura e hierarquia:** título/contexto; estado textual; fatos estruturados; fonte e data de consulta; orientação de reconfirmação. Link oficial de procedimento opcional quando houver ação específica, separado da fonte de referência.
 - **Composição visual:** usar `InfoSection` para os fatos de modalidade, custo, validade e documentos, com ícones semânticos distintos dentro do mesmo cartão; estado, fonte, data e reconfirmação permanecem em seus blocos próprios.
 - **Dados e variações:** modalidade, custo, validade, documentos, fonte, data e reconfirmação, conforme disponibilidade.
 - **Tokens:** texto, superfície de estado, borda de estado, tipografia, espaçamento e foco.
