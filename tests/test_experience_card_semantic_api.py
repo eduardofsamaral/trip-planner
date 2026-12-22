@@ -63,6 +63,9 @@ def test_experience_card_renderer_consumes_only_semantic_api():
     assert "include components/indicator.html" in component
     assert "current_indicator_state" not in component
     assert 'when "state"' not in component
+    indicator = (ROOT / "_includes" / "components" / "indicator.html").read_text(encoding="utf-8")
+    assert "include.state" not in indicator
+    assert "Estado:" not in indicator
     assert "include[content_key]" in component
     assert "stat1_" not in component and "detail1_" not in component
 
