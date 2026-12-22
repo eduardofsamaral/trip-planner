@@ -121,10 +121,21 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn("@media (max-width: 640px) {\n  .atlas-indicator:only-child {\n    max-width: 100%;", SCSS)
 
     def test_two_indicators_are_limited_without_changing_three_item_grids(self):
-        selector = re.escape('.experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child) > .atlas-indicator')
-        self.assertRegex(SCSS, re.compile(selector + r"\\s*\\{[^}]*max-width: 25%", re.S))
-        self.assertRegex(SCSS, re.compile(r"@media \\(max-width: 900px\\)\\s*\\{\\s*" + selector + r"\\s*\\{[^}]*max-width: 50%", re.S))
-        self.assertRegex(SCSS, re.compile(r"@media \\(max-width: 640px\\)\\s*\\{\\s*" + selector + r"\\s*\\{[^}]*max-width: 100%", re.S))
+        selector = '.experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child) > .atlas-indicator'
+
+        desktop_rule = SCSS.split(selector, 1)[1].split('}', 1)[0]
+        self.assertIn('max-width: 25%', desktop_rule)
+
+        tablet_css = SCSS.split('@media (max-width: 900px)', 1)[1].split('@media (max-width: 640px)', 1)[0]
+        self.assertIn(selector, tablet_css)
+        tablet_rule = tablet_css.split(selector, 1)[1].split('}', 1)[0]
+        self.assertIn('max-width: 50%', tablet_rule)
+
+        mobile_css = SCSS.split('@media (max-width: 640px)', 1)[1]
+        self.assertIn(selector, mobile_css)
+        mobile_rule = mobile_css.split(selector, 1)[1].split('}', 1)[0]
+        self.assertIn('max-width: 100%', mobile_rule)
+
         self.assertIn(':nth-child(2):last-child', SCSS)
         self.assertIn('Coleções de três ou mais', SCSS)
 
