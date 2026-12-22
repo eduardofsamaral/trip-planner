@@ -2161,101 +2161,37 @@ Para a excursão compartilhada, enviar ao operador os dados exigidos apenas por 
 
 ### Informações práticas e contingências
 
-{% capture morocco_culture_content %}O Marrocos tem grande diversidade regional, mas os costumes tendem a ser mais conservadores em medinas, vilarejos, áreas rurais e locais religiosos. A regra prática é vestir-se de forma discreta e observar como moradores e visitantes locais se vestem; não é necessário adotar vestimenta religiosa.
-
-**Para mulheres**
-- Em medinas e bairros tradicionais, preferir roupas leves e não muito justas, cobrindo ombros, colo e joelhos. Calças largas, saias midi/longas e blusas de manga curta ou longa são opções práticas para o calor.
-- Não é obrigatório usar véu ou cobrir o cabelo nas ruas. Para entrar em locais religiosos que aceitem visitantes, seguir as instruções específicas do local; muitas mesquitas não são abertas a visitantes não muçulmanos.
-- Pode ocorrer abordagem insistente, comentários ou assédio verbal, sobretudo quando se caminha sozinha em áreas turísticas. Caminhar acompanhada quando possível, especialmente à noite; ignorar abordagens indesejadas, manter postura firme e entrar em loja, hotel ou restaurante movimentado se alguém insistir ou seguir.
-- Se houver toque, ameaça ou perseguição, procurar imediatamente um estabelecimento ou autoridade, avisar o acompanhante/guia e registrar o ocorrido assim que estiver em segurança. Não é responsabilidade da viajante evitar o assédio; as medidas são precauções práticas.
-
-**Para homens**
-- Camisetas, camisas leves e calças ou bermudas na altura do joelho costumam ser escolhas adequadas em áreas urbanas e turísticas. Evitar circular sem camisa fora de praias, piscinas ou espaços apropriados.
-- Evitar comentários insistentes, fotografias sem consentimento e abordagens invasivas a mulheres locais. Não interpretar cordialidade comercial ou hospitalidade como interesse pessoal.
-- Em interações comerciais, manter educação e limites claros; não aceitar convites privados de desconhecidos para locais isolados.
-
-**Para o casal e para todos**
-- Demonstrações públicas de afeto devem ser discretas; beijos e carícias intensas podem causar constrangimento, especialmente em áreas tradicionais ou religiosas.
-- Não fotografar pessoas, especialmente mulheres e crianças, sem pedir autorização. Em mercados, pode haver cobrança por fotografias de artistas, animais ou vendedores; combinar o valor antes.
-- Em mesquitas, mausoléus, madraças em funcionamento e santuários, respeitar sinalização, vestimenta e áreas restritas. Tirar os sapatos quando solicitado.
-- Durante o Ramadã, evitar comer, beber ou fumar ostensivamente em público durante o dia, por respeito a quem está em jejum; confirmar horários de restaurantes, atrações e transportes.
-- Negociar preços nos souks com cordialidade. Se não houver interesse, agradecer e seguir sem se sentir obrigado a comprar.
-- Não discutir religião ou política de forma provocativa; evitar fotografar instalações militares, policiais, fronteiras, edifícios oficiais ou manifestações.{% endcapture %}
-{% capture morocco_culture_html %}{{ morocco_culture_content | markdownify }}{% endcapture %}
-<div class="practical-grid" role="group" aria-label="Cultura e etiqueta no Marrocos">
-{% include trip/practical-info-card.html icon="🧭" title="Cultura e etiqueta" content_html=morocco_culture_html %}
-{% capture morocco_accessibility_content %}A acessibilidade varia bastante entre edifícios, ruas e serviços; não considerar o roteiro integralmente acessível sem verificação específica.
-
-- **Fez:** a medina fica em terreno inclinado e inclui percursos irregulares; rotas com menos barreiras existem, mas dependem do trajeto escolhido e de apoio local.
-- **Marrakech:** praças e eixos mais amplos tendem a ser menos exigentes; trechos da medina podem ter piso irregular e pequenos degraus.
-- **Riads e hospedagens:** confirmar separadamente degraus na entrada, escadas internas, elevador, largura de portas, banheiro e acesso real ao quarto. Uma indicação genérica de “acessível” não comprova o percurso completo.
-- **Mesquita Hassan II:** uma operadora especializada descreve a área principal como em grande parte acessível, mas informa barreiras nas salas de ablução; confirmar diretamente com a administração antes da visita.
-- **Circuito Atlas–Saara:** confirmar com o operador embarque/desembarque, pausas, instalações sanitárias, terreno do acampamento, acesso ao quarto e possibilidade de participar das atividades opcionais.
-
-Antes de contratar hospedagem ou circuito, informar os requisitos concretos e solicitar fotos/vídeo recentes do percurso e das instalações. As fontes abaixo são referências de contexto, não certificação de acessibilidade de uma propriedade, atração ou operador específico.
-
-**Referências:** [ASIRT — Road Safety Review: Morocco (2025), seção sobre acessibilidade](https://asirt-rsr-updates.s3.us-east-1.amazonaws.com/ASIRT-Morocco-144-RSR.pdf#page=6) · [Morocco Accessible Travel — roteiros e notas de acessibilidade em Fez, Marrakech e Hassan II](https://www.moroccoaccessibletravel.com/tours/imperial-cities-tour/).{% endcapture %}
-{% capture morocco_accessibility_html %}{{ morocco_accessibility_content | markdownify }}{% endcapture %}
-{% include trip/practical-info-card.html icon="♿" title="Acessibilidade e mobilidade" content_html=morocco_accessibility_html %}
-</div>
+#### Cultura, etiqueta e segurança
 
 {% capture morocco_travel_alert %}Os avisos oficiais consultados destacam furtos em áreas turísticas, assédio a mulheres, golpes com falsos guias, riscos rodoviários, manifestações e ameaça terrorista. Na atualização de 12/12/2026, o Smartraveller mantém recomendação de cautela elevada para Marrocos e desaconselha a faixa de 40 km ao norte/oeste do Berm e as regiões a sul/leste dessa linha por risco de conflito; o roteiro-base Marrakech–Atlas–Merzouga–Fez–Rabat–Casablanca não inclui essas zonas. Não acrescentar desvios ao Saara Ocidental ou áreas de fronteira sem nova avaliação oficial. A França atualizou sua orientação de segurança em 18/11/2026 e o GOV.UK mantinha seu aviso atualizado em 10/12/2026. As avaliações são recomendações de governos estrangeiros, não garantia de segurança nem avaliação específica para viajantes brasileiros.{% endcapture %}
 {% capture morocco_travel_alert_html %}{{ morocco_travel_alert | markdownify }}{% endcapture %}
 {% include components/alert.html severity="warning" title="Aviso de viagem · cautela elevada" content=morocco_travel_alert_html %}
 
-
-
-{% capture morocco_medinas_content %}**Medinas, ruas e pertences**
-- Usar bolsa transversal fechada, à frente do corpo; não deixar celular, carteira ou câmera à mostra junto à rua, onde podem ser arrancados por motociclistas.
-- Dividir dinheiro e cartões em lugares diferentes. Levar apenas o necessário para o passeio e manter cópias dos documentos separadas dos originais.
-- Evitar ruas vazias, becos mal iluminados e caminhadas solitárias tarde da noite. Para voltar ao riad, pedir orientação ao alojamento ou usar táxi oficial.
-- Desconfiar de pessoas que se oferecem espontaneamente para “mostrar o caminho”, dizem que a rua está fechada ou que determinada atração está fechada. Se quiser guia, contratar guia oficial credenciado pelo alojamento ou posto de turismo.
-- Confirmar o preço de táxi antes de entrar ou pedir taxímetro; conferir se o veículo é autorizado. Evitar carros sem identificação e não aceitar caronas de desconhecidos.{% endcapture %}
-{% capture morocco_medinas_html %}{{ morocco_medinas_content | markdownify }}{% endcapture %}
-<div class="practical-grid" role="group" aria-label="Segurança, leis e deslocamentos no Marrocos">
-{% include trip/practical-info-card.html icon="🧳" title="Medinas, ruas e pertences" content_html=morocco_medinas_html %}
-
-{% capture morocco_shopping_content %}**Compras, dinheiro e golpes**
-- Combinar o preço total e a moeda antes de aceitar serviços, passeios, fotos, henna, carregadores de bagagem ou transporte.
-- Conferir a mercadoria, qualidade e troco antes de sair da loja. Guardar comprovantes de cartão e conferir o valor antes de digitar a senha.
-- Usar caixas eletrônicos dentro de bancos ou locais movimentados; proteger o teclado e recusar ajuda de estranhos.
-- Não entregar passaporte como garantia de compra ou aluguel informal. Se um hotel/operador precisar dos dados, confirmar a legitimidade e não deixar o documento retido sem justificativa.
-- Não aceitar pacotes, bagagens ou encomendas de terceiros, nem transportar objetos de desconhecidos.{% endcapture %}
-{% capture morocco_shopping_html %}{{ morocco_shopping_content | markdownify }}{% endcapture %}
-{% include trip/practical-info-card.html icon="🛍️" title="Compras, dinheiro e golpes" content_html=morocco_shopping_html %}
-
-{% capture morocco_transport_content %}**Deslocamentos e excursão do deserto**
-- Preferir trem entre Fez, Rabat e Casablanca; manter bagagem sob observação e documentos/valores em bolsa junto ao corpo.
-- Evitar dirigir à noite, sobretudo em estradas secundárias, no Atlas e em trechos rurais. As estradas montanhosas podem ser sinuosas e as condições variam com o clima.
-- Escolher operador da excursão com avaliações recentes, identificação comercial, itinerário por escrito, seguro, veículo adequado e política clara de cancelamento. Confirmar o tamanho máximo do grupo, cintos de segurança, bagagem, refeições, condições do acampamento e contato de emergência.
-- Compartilhar com alguém de confiança o nome do operador, placa/identificação do veículo, roteiro e hospedagens. Não se afastar sozinho do acampamento ou das dunas à noite; seguir orientações do guia e combinar ponto/horário de retorno.
-- Usar cinto em todos os trajetos; não aceitar condução imprudente. Se o motorista estiver cansado ou dirigindo de forma insegura, pedir parada em local seguro e contatar o operador.{% endcapture %}
-{% capture morocco_transport_html %}{{ morocco_transport_content | markdownify }}{% endcapture %}
-{% include trip/practical-info-card.html icon="🚆" title="Deslocamentos e excursão do deserto" content_html=morocco_transport_html %}
-
-{% capture morocco_laws_content %}**Leis e riscos específicos**
-- Drogas ilícitas, inclusive cannabis, podem resultar em consequências criminais sérias; não portar, comprar ou transportar.
-- Bebidas alcoólicas devem ser consumidas apenas em estabelecimentos licenciados. Evitar bebidas de origem duvidosa; há alertas oficiais sobre intoxicação por metanol.
-- Relações sexuais entre pessoas do mesmo sexo são criminalizadas no Marrocos. Viajantes LGBTQIA+ devem avaliar cuidadosamente os riscos legais e sociais e evitar demonstrações públicas de afeto; esta é uma informação legal relevante, não um julgamento sobre a identidade de ninguém.
-- Não levar drone sem autorização prévia da autoridade aeronáutica marroquina; pode haver apreensão e multa.
-- Evitar manifestações e aglomerações políticas; acompanhar notícias locais e seguir instruções das autoridades.{% endcapture %}
-{% capture morocco_laws_html %}{{ morocco_laws_content | markdownify }}{% endcapture %}
-{% include trip/practical-info-card.html icon="⚖️" title="Leis e restrições" content_html=morocco_laws_html %}
-</div>
-
-{% capture morocco_health_content %}- Contratar seguro viagem para ambos, com despesas médicas, hospitalização, evacuação/repatriação e cobertura explícita das atividades contratadas (por exemplo, passeio de camelo, 4x4 e caminhadas). Conferir franquias e exclusões.
-- A publicação brasileira consultada (concluída em julho de 2020) não indicava vacina específica de entrada; isso não confirma as exigências sanitárias para 2027. Manter vacinas de rotina atualizadas e reconfirmar exigências e recomendações com autoridades sanitárias brasileiras e marroquinas antes da partida.
-- Beber água engarrafada ou tratada, higienizar as mãos e ter cuidado com alimentos crus ou mal conservados. Levar medicação pessoal em embalagem original e receita quando aplicável.
-- No deserto, usar protetor solar, óculos escuros, chapéu/lenço, hidratar-se e levar camada quente: a temperatura pode cair bastante à noite.
-- Ter um plano de dados/eSIM, mapas offline e endereços dos hotéis salvos em árabe/francês. Guardar contatos do operador, alojamentos, seguradora e representação consular brasileira.
-- Avisar familiares sobre o itinerário e combinar check-ins nos dias de deslocamento longo.
-- Em caso de roubo ou agressão, priorizar sair do local e buscar ajuda; solicitar registro policial para acionar seguro. Em caso de perda do passaporte, contatar a representação consular brasileira e a seguradora.{% endcapture %}
+<div class="practical-grid" role="group" aria-label="Orientações práticas no Marrocos">
+{% capture morocco_culture_content %}- Em medinas e locais religiosos, prefira roupas leves e discretas que cubram ombros e joelhos; não é necessário usar véu nas ruas. Respeite as instruções de entrada e as áreas restritas de cada local.
+- Demonstrações públicas de afeto devem ser discretas. Durante o Ramadã, confirme horários de restaurantes, atrações e transportes.
+- Peça autorização antes de fotografar pessoas e combine previamente o valor de fotos de artistas ou vendedores. Nos souks, negocie com cordialidade e confirme o preço antes de aceitar um serviço.{% endcapture %}
+{% capture morocco_culture_html %}{{ morocco_culture_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="🧭" title="Cultura e etiqueta" content_html=morocco_culture_html %}
+{% capture morocco_safety_content %}- Use bolsa fechada junto ao corpo, evite ruas vazias à noite e desconfie de ofertas espontâneas de guias. Se quiser orientação, procure o alojamento ou um guia credenciado.
+- Combine o preço do táxi antes de entrar ou confirme o taxímetro; prefira veículos identificados. Em caso de abordagem insistente ou assédio, entre em um estabelecimento movimentado e peça ajuda. Mulheres podem receber assédio verbal em áreas turísticas; isso nunca é responsabilidade de quem sofre a abordagem.
+- Drogas ilícitas são criminalizadas; relações sexuais entre pessoas do mesmo sexo também são criminalizadas. Consuma álcool apenas em estabelecimentos licenciados e não leve drones sem autorização prévia. Evite manifestações e siga orientações oficiais.{% endcapture %}
+{% capture morocco_safety_html %}{{ morocco_safety_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="🛡️" title="Segurança pessoal e regras locais" content_html=morocco_safety_html %}
+{% capture morocco_health_content %}- Prefira água engarrafada ou tratada e alimentos bem cozidos; higienize as mãos.
+- No calor, use proteção solar e hidrate-se. No Saara, leve uma camada quente para a noite e confirme água, pausas e condições da hospedagem.
+- Leve medicamentos pessoais na embalagem original e contrate seguro que cubra atendimento, hospitalização, evacuação e as atividades efetivamente contratadas, como 4x4 ou passeio de camelo.{% endcapture %}
 {% capture morocco_health_html %}{{ morocco_health_content | markdownify }}{% endcapture %}
-<div class="practical-grid" role="group" aria-label="Saúde e contingências no Marrocos">
-{% include trip/practical-info-card.html icon="🩺" title="Saúde, prevenção e contingências" content_html=morocco_health_html %}
+{% include trip/practical-info-card.html icon="🩺" title="Saúde e prevenção" content_html=morocco_health_html %}
+{% capture morocco_accessibility_content %}- **Fez:** a medina tem ladeiras, pisos irregulares e percursos exigentes; combinar previamente rota e apoio local.
+- **Marrakech:** praças e eixos principais tendem a ser mais fáceis, mas trechos da medina têm desníveis e piso irregular.
+- **Hospedagens e circuito Atlas–Saara:** confirmar diretamente degraus, escadas, banheiro, acesso ao quarto, embarque/desembarque e instalações sanitárias; não confiar apenas no rótulo “acessível”.
+- **Mesquita Hassan II:** confirmar com a administração as áreas visitáveis e as barreiras específicas antes da visita.
+
+Referências: [ASIRT — Road Safety Review: Morocco (2025), seção sobre acessibilidade](https://asirt-rsr-updates.s3.us-east-1.amazonaws.com/ASIRT-Morocco-144-RSR.pdf#page=6) · [Morocco Accessible Travel — notas de acessibilidade em Fez, Marrakech e Hassan II](https://www.moroccoaccessibletravel.com/tours/imperial-cities-tour/).{% endcapture %}
+{% capture morocco_accessibility_html %}{{ morocco_accessibility_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="♿" title="Acessibilidade e mobilidade" content_html=morocco_accessibility_html %}
 </div>
-
-
 
 Salvar os contatos no celular e também em uma cópia offline. As fontes consultadas divergem nos números curtos: GOV.UK e Smartraveller listam **190** para polícia e **150** para ambulância/bombeiros; France Diplomatie lista **19** e **15**, respectivamente. As fontes verificadas não permitem afirmar que a diferença corresponda a telefone móvel versus fixo. Antes da viagem, reconfirmar a discagem com a hospedagem ou autoridade local; se a chamada não completar, pedir ao hotel/operador que acione o serviço.
 
