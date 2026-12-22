@@ -2465,28 +2465,12 @@ Reconfirmar regras com autoridades e companhia aérea antes da viagem.
   <h5 class="emergency-contacts__group">Emergência nacional</h5>
   {% include trip/emergency-contact.html icon="🚔" name="Polícia" number="122" coverage="Emergência policial local" %}
   {% include trip/emergency-contact.html icon="🚑" name="Ambulância" number="123" coverage="Emergência médica" %}
+  {% include trip/emergency-contact.html icon="🚒" name="Bombeiros" number="180" coverage="Incêndio e resgate" %}
+  <h5 class="emergency-contacts__group">Apoio turístico e polícia turística</h5>
   {% include trip/emergency-contact.html icon="🛡️" name="Polícia turística" number="126" coverage="Ocorrências e apoio a visitantes" %}
   {% include trip/emergency-contact.html icon="ℹ️" name="Ministério do Turismo e Antiguidades" number="19654" coverage="Reclamações sobre serviços e locais turísticos" %}
   <h5 class="emergency-contacts__group">Assistência consular brasileira</h5>
   {% include trip/emergency-contact.html kind="consular" icon="🇧🇷" name="Embaixada do Brasil no Cairo" number="Portal consular oficial" url="https://ec-cairo.itamaraty.gov.br/" coverage="Agendamento e orientações; confirmar contato de plantão antes da viagem" %}
-</div>
-  </article>
-  <article class="emergency-contact">
-    <span class="emergency-contact__icon" aria-hidden="true">🚑</span>
-    <div><h5>Ambulância</h5><strong>123</strong><p>Emergência médica</p></div>
-  </article>
-  <article class="emergency-contact">
-    <span class="emergency-contact__icon" aria-hidden="true">🛡️</span>
-    <div><h5>Polícia turística</h5><strong>126</strong><p>Ocorrências e apoio a visitantes</p></div>
-  </article>
-  <article class="emergency-contact">
-    <span class="emergency-contact__icon" aria-hidden="true">ℹ️</span>
-    <div><h5>Ministério do Turismo e Antiguidades</h5><strong>19654</strong><p>Reclamações sobre serviços e locais turísticos</p></div>
-  </article>
-  <article class="emergency-contact emergency-contact--embassy">
-    <span class="emergency-contact__icon" aria-hidden="true">🇧🇷</span>
-    <div><h5>Embaixada do Brasil no Cairo</h5><strong><a href="https://ec-cairo.itamaraty.gov.br/" target="_blank" rel="noopener noreferrer">Portal consular oficial</a></strong><p>Agendamento e orientações; confirmar contato de plantão antes da viagem</p></div>
-  </article>
 </div>
 
 Guardar os números offline e nos telefones dos dois viajantes. Em emergência, acionar primeiro o serviço local adequado, depois o seguro e a Embaixada quando houver necessidade consular. Reconfirmar números e canais antes do embarque.
