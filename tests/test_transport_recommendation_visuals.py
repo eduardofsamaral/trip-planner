@@ -17,7 +17,7 @@ def test_recommendation_labels_have_distinct_semantic_visual_variants():
 def test_empty_transport_criteria_are_omitted_including_their_container():
     for field in ("option_cost", "option_comfort", "option_frequency", "option_connection_risk"):
         assert f"if {field}.size > 0" in TRANSPORT
-    assert "if option_cost != blank or option_comfort != blank or option_frequency != blank or option_connection_risk != blank" in TRANSPORT
+    assert "if option_cost.size > 0 or option_comfort.size > 0 or option_frequency.size > 0 or option_connection_risk.size > 0" in TRANSPORT
     assert 'class="transport-option__facts" aria-label="Comparação resumida"' in TRANSPORT
     for label, icon in (("Custo", "credit-card.svg"), ("Conforto", "armchair.svg"), ("Frequência", "calendar-check.svg"), ("Conexões e risco", "shield-alert.svg")):
         assert f'label="{label}"' in TRANSPORT
