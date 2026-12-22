@@ -162,3 +162,11 @@ A conclusão acima refere-se à integração das APIs e chamadas migradas nos es
 **VisaCard:** contrato existente preservado; procedure_url e procedure_label são opcionais e só aparecem em par quando há procedimento oficial aplicável. Obrigatoriedade e omissão individual dos quatro fatos continuam sujeitas a formalização.
 
 Não declarar conformidade além do escopo efetivamente integrado. Cada alteração futura deve preservar os dados dos roteiros e seguir a ordem, os campos e as coleções definidos neste contrato.
+
+
+## 12. TransportOption e estado de deslocamento
+
+- `status` representa a recomendação da alternativa: `preferred`, `reference`, `alternative`, `conditional`, `unconfirmed`, `not_recommended` ou `not_approved`. O `label` textual correspondente permanece obrigatório e visível.
+- Critérios opcionais: `duration`, `cost` + `currency`, `comfort`, `frequency` e `connection_risk`. Campos vazios são omitidos, nunca renderizados como rótulos sem valor.
+- `source` e `date` são metadados de rastreabilidade; não devem ser repetidos automaticamente em cada cartão. Preservar os dados e consolidar sua apresentação pública na seção de fontes quando aplicável.
+- Estado operacional de `transfers` e `route_stages.transfer_after` é dimensão independente, com texto e variante próprios. Não inferir que trecho recomendado esteja contratado ou confirmado.
