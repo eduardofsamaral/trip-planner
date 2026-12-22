@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 1.9  
+**Versão:** 2.0  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -303,6 +303,8 @@ Os testes devem validar este contrato, não apenas reproduzir os headings presen
 Validar automaticamente, quando aplicável: títulos canônicos, níveis, relações pai-filho, ordem, classificação, localização do conteúdo, ausência de seções vazias, duplicações detectáveis, integridade de links/âncoras e uso dos componentes/tokens exigidos. Validar também o DOM publicado, acessibilidade e comportamento responsivo desktop/mobile. Testes de compilação, presença de classes ou snapshots isolados não bastam.
 
 O contrato só é generalizado quando um roteiro novo, com agrupamentos diferentes dos pilotos, puder ser estruturado sem criar regras ad hoc para compensar lacunas normativas. Egito e Marrocos são casos de validação, não modelos exclusivos.
+
+**Registro de versão:** 2.0 — formaliza a apresentação temática de informações práticas, a separação entre alertas e orientações e o uso compartilhado de contatos de emergência, preservando a adaptação de conteúdo por destino.
 
 ## 4. Contratos de conteúdo e componentes
 
