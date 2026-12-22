@@ -880,11 +880,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 .trip-transfer__icon { font-size: 1.35rem; line-height: 1; }
 .trip-transfer__label { color: var(--ds-semantic-color-text-primary); font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-extrabold); }
 .trip-transfer__route { font-size: .65rem; }
-.trip-transfer__status { padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm); border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-neutral); border-radius: var(--ds-semantic-radius-pill); color: var(--ds-semantic-color-text-neutral); background: var(--ds-semantic-color-surface-neutral); font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-extrabold); }
-.trip-transfer__status--preferred { border-color: var(--ds-semantic-color-border-strong); color: var(--ds-semantic-color-text-success); background: var(--ds-semantic-color-surface-success); }
-.trip-transfer__status--reference { border-color: var(--ds-semantic-color-border-progress); color: var(--ds-semantic-color-text-progress); background: var(--ds-semantic-color-surface-progress); }
-.trip-transfer__status--review { border-color: var(--ds-semantic-color-border-warning); color: var(--ds-semantic-color-text-warning-strong); background: var(--ds-semantic-color-surface-warning); }
-.trip-transfer__status--pending { border-color: var(--ds-semantic-color-border-neutral); color: var(--ds-semantic-color-text-neutral); background: var(--ds-semantic-color-surface-neutral); }
 .trip-transfer__detail { max-width: 20ch; font-size: .62rem; }
 .trip-base__topline { display: flex; align-items: center; justify-content: space-between; gap: .75rem; min-height: 2rem; }
 .trip-base__nights { color: var(--ds-semantic-color-accent); font-size: .73rem; font-weight: var(--ds-semantic-font-weight-extrabold); letter-spacing: .04em; text-transform: uppercase; }
@@ -1232,12 +1227,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   border-radius: 11px;
   background: #fffefa;
 }
- .transport-option--preferred { border-color: var(--ds-semantic-color-border-strong); background: var(--ds-semantic-color-surface-success); }
-.transport-option--reference { border-color: var(--ds-semantic-color-border-progress); background: var(--ds-semantic-color-surface-progress); }
-.transport-option--conditional, .transport-option--unconfirmed { border-color: var(--ds-semantic-color-border-warning); background: var(--ds-semantic-color-surface-warning); }
-.transport-option--not_recommended, .transport-option--not_approved { border-color: var(--ds-semantic-color-border-danger); background: var(--ds-semantic-color-surface-danger); }
-.transport-option--alternative { border-color: var(--ds-semantic-color-border-neutral); background: var(--ds-semantic-color-surface-card); }
-.transport-option__top {
+ .transport-option__top {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -1252,9 +1242,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 .transport-option__tag--alternative { border-color: var(--ds-semantic-color-border-neutral); color: var(--ds-semantic-color-text-neutral); background: var(--ds-semantic-color-surface-neutral); }
 .transport-option__tag--conditional, .transport-option__tag--unconfirmed { border-color: var(--ds-semantic-color-border-warning); color: var(--ds-semantic-color-text-warning-strong); background: var(--ds-semantic-color-surface-warning); }
 .transport-option__tag--not_recommended, .transport-option__tag--not_approved { border-color: var(--ds-semantic-color-border-danger); color: var(--ds-semantic-color-text-danger); background: var(--ds-semantic-color-surface-danger); }
-.transport-comparison { min-width: 0; }
-.transport-comparison__heading { display: flex; align-items: center; gap: var(--ds-semantic-space-sm); margin: 0 0 var(--ds-semantic-space-sm); color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-sm); }
-.transport-comparison__heading h4 { margin: 0; color: var(--ds-semantic-color-text-primary); font-size: var(--ds-semantic-font-size-md); }
 .transport-option__duration {
   margin-top: .2rem;
   color: var(--ds-semantic-color-accent-strong);
@@ -2571,3 +2558,6 @@ blockquote, .site-footer, .site-footer p, .site-footer li, .site-footer .p-name 
 .stay-card__indicator-notes p { margin: 0; }
 .stay-card__indicator-notes strong { color: var(--ds-semantic-color-text-primary); }
 
+
+
+@import "components/transport-comparison";
