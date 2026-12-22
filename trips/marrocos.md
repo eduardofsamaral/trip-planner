@@ -2182,7 +2182,7 @@ Para a excursão compartilhada, enviar ao operador os dados exigidos apenas por 
 - Negociar preços nos souks com cordialidade. Se não houver interesse, agradecer e seguir sem se sentir obrigado a comprar.
 - Não discutir religião ou política de forma provocativa; evitar fotografar instalações militares, policiais, fronteiras, edifícios oficiais ou manifestações.{% endcapture %}
 {% capture morocco_culture_html %}{{ morocco_culture_content | markdownify }}{% endcapture %}
-<div class="practical-grid" aria-label="Cultura e etiqueta no Marrocos">
+<div class="practical-grid" role="group" aria-label="Cultura e etiqueta no Marrocos">
 {% include trip/practical-info-card.html icon="🧭" title="Cultura e etiqueta" content_html=morocco_culture_html %}
 {% capture morocco_accessibility_content %}A acessibilidade varia bastante entre edifícios, ruas e serviços; não considerar o roteiro integralmente acessível sem verificação específica.
 
@@ -2212,7 +2212,7 @@ Antes de contratar hospedagem ou circuito, informar os requisitos concretos e so
 - Desconfiar de pessoas que se oferecem espontaneamente para “mostrar o caminho”, dizem que a rua está fechada ou que determinada atração está fechada. Se quiser guia, contratar guia oficial credenciado pelo alojamento ou posto de turismo.
 - Confirmar o preço de táxi antes de entrar ou pedir taxímetro; conferir se o veículo é autorizado. Evitar carros sem identificação e não aceitar caronas de desconhecidos.{% endcapture %}
 {% capture morocco_medinas_html %}{{ morocco_medinas_content | markdownify }}{% endcapture %}
-<div class="practical-grid" aria-label="Segurança, leis e deslocamentos no Marrocos">
+<div class="practical-grid" role="group" aria-label="Segurança, leis e deslocamentos no Marrocos">
 {% include trip/practical-info-card.html icon="🧳" title="Medinas, ruas e pertences" content_html=morocco_medinas_html %}
 
 {% capture morocco_shopping_content %}**Compras, dinheiro e golpes**
@@ -2251,7 +2251,7 @@ Antes de contratar hospedagem ou circuito, informar os requisitos concretos e so
 - Avisar familiares sobre o itinerário e combinar check-ins nos dias de deslocamento longo.
 - Em caso de roubo ou agressão, priorizar sair do local e buscar ajuda; solicitar registro policial para acionar seguro. Em caso de perda do passaporte, contatar a representação consular brasileira e a seguradora.{% endcapture %}
 {% capture morocco_health_html %}{{ morocco_health_content | markdownify }}{% endcapture %}
-<div class="practical-grid" aria-label="Saúde e contingências no Marrocos">
+<div class="practical-grid" role="group" aria-label="Saúde e contingências no Marrocos">
 {% include trip/practical-info-card.html icon="🩺" title="Saúde, prevenção e contingências" content_html=morocco_health_html %}
 </div>
 
@@ -2259,7 +2259,7 @@ Antes de contratar hospedagem ou circuito, informar os requisitos concretos e so
 
 Salvar os contatos no celular e também em uma cópia offline. As fontes consultadas divergem nos números curtos: GOV.UK e Smartraveller listam **190** para polícia e **150** para ambulância/bombeiros; France Diplomatie lista **19** e **15**, respectivamente. As fontes verificadas não permitem afirmar que a diferença corresponda a telefone móvel versus fixo. Antes da viagem, reconfirmar a discagem com a hospedagem ou autoridade local; se a chamada não completar, pedir ao hotel/operador que acione o serviço.
 
-<div class="emergency-contacts" aria-label="Contatos de emergência no Marrocos">
+<div class="emergency-contacts" role="group" aria-label="Contatos de emergência no Marrocos">
   <h5 class="emergency-contacts__group">Emergência nacional</h5>
   {% include trip/emergency-contact.html icon="🚔" name="Polícia · referência GOV.UK e Smartraveller" number="190" coverage="Emergência policial nas cidades" note="France Diplomatie lista 19; divergência entre fontes, sem confirmação de regra móvel/fixo." %}
   {% include trip/emergency-contact.html icon="🚑" name="Ambulância e bombeiros · GOV.UK e Smartraveller" number="150" coverage="Emergência médica e incêndio" note="France Diplomatie lista 15; divergência entre fontes, sem confirmação de regra móvel/fixo." %}
