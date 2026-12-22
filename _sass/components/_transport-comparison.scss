@@ -31,25 +31,13 @@
 .transport-card__subtitle { display: block; margin-top: var(--ds-semantic-space-3xs); color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-sm); }
 
 
-/* Critérios opcionais da comparação: chips compactos, com rótulo e ícone semântico. */
-.transport-option__facts {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--ds-semantic-space-xs);
-  margin-top: var(--ds-semantic-space-sm);
+/* Critérios de decisão integrados à leitura textual de cada alternativa. */
+.transport-option__assessment {
+  margin: var(--ds-semantic-space-sm) 0 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-sm);
 }
-.transport-option__facts .transport-option__fact {
-  max-width: 100%;
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-}
-.transport-option__facts .atlas-chip__label {
-  display: none;
-}
-.transport-option__facts .atlas-chip__value {
+.transport-option__assessment strong {
   color: var(--ds-semantic-color-text-primary);
   font-weight: var(--ds-semantic-font-weight-semibold);
 }

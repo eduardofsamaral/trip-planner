@@ -134,32 +134,14 @@ test('Egypt day-trip transport is integrated in the visit card with semantic tag
   await expect(comparison).toHaveCount(1);
   const options = comparison.locator('.transport-option');
   await expect(options).toHaveCount(4);
-  // Saqqara has relevant qualitative assessments for all four criteria.
-  // Criterion names stay in each chip's accessible name; the visual label is intentionally omitted.
-  const facts = comparison.locator('.transport-option__facts');
-  await expect(facts).toHaveCount(4);
-  await expect(facts.locator('.atlas-chip')).toHaveCount(13);
-  for (const criterion of ['Custo', 'Conforto', 'Conexões e risco']) {
-    await expect(comparison.locator(`.atlas-chip[aria-label^="${criterion}:"]`)).toHaveCount(4);
-  }
-  // Frequency is only meaningful for the public-transport alternative here.
-  await expect(comparison.locator('.atlas-chip[aria-label^="Frequência:"]')).toHaveCount(1);
-  const visualLabels = comparison.locator('.atlas-chip__label');
-  await expect(visualLabels).toHaveCount(9);
-  for (let i = 0; i < 9; i++) await expect(visualLabels.nth(i)).toBeHidden();
-  const expectedIcons = [
-    ['credit-card.svg', 'armchair.svg', 'shield-alert.svg'],
-    ['credit-card.svg', 'armchair.svg', 'shield-alert.svg'],
-    ['credit-card.svg', 'armchair.svg', 'shield-alert.svg'],
-    ['credit-card.svg', 'armchair.svg', 'calendar-check.svg', 'shield-alert.svg']
-  ];
-  for (let i = 0; i < 4; i++) {
-    const chips = facts.nth(i).locator('.atlas-chip');
-    await expect(chips).toHaveCount(expectedIcons[i].length);
-    for (let j = 0; j < expectedIcons[i].length; j++) {
-      await expect(chips.nth(j).locator('img')).toHaveAttribute('src', new RegExp(expectedIcons[i][j]));
-    }
-  }
+  // Decision criteria are integrated into prose, not rendered as chips.
+  await expect(comparison.locator('.transport-option__facts, .atlas-chip')).toHaveCount(0);
+  const assessments = comparison.locator('.transport-option__assessment');
+  await expect(assessments).toHaveCount(4);
+  await expect(assessments.nth(0)).toContainText('Custo: Maior custo total · a cotar');
+  await expect(assessments.nth(0)).toContainText('Conforto: Confortável');
+  await expect(assessments.nth(0)).toContainText('Conexões e risco: Baixo risco · percurso direto com espera contratada');
+  await expect(assessments.nth(3)).toContainText('Frequência: Horários dependem das conexões');
   const preferred = comparison.locator('.transport-option--preferred');
   await expect(preferred).toHaveCount(1);
   const preferredSurface = await preferred.evaluate(el => getComputedStyle(el).backgroundColor);
