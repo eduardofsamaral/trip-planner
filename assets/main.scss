@@ -1800,7 +1800,10 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   font-size: .76rem;
   line-height: 1.45;
 }
+.emergency-contact__note { color: var(--ds-semantic-color-text-secondary); }
 .emergency-contact--embassy { grid-column: 1 / -1; }
+.visa-card__procedure { margin: .7rem 0 0; font-size: var(--ds-semantic-font-size-sm); font-weight: var(--ds-semantic-font-weight-semibold); }
+.visa-card__procedure a { text-decoration: underline; text-underline-offset: .15em; }
 @media (max-width: 640px) {
   .practical-grid, .emergency-contacts { grid-template-columns: 1fr; }
   .practical-card { padding: .85rem; }
