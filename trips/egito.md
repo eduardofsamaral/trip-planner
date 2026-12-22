@@ -2497,6 +2497,8 @@ Guardar os números offline e nos telefones dos dois viajantes. Em emergência, 
 - [Aviso de segurança — Egito (Governo britânico)](https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security)
 - [Avisos de viagem — Egito (Governo australiano)](https://www.smartraveller.gov.au/destinations/africa/egypt)
 - [Governo dos Estados Unidos — aviso de viagem ao Egito](https://travel.state.gov/en/international-travel/travel-advisories/egypt.html): números locais 122 (polícia), 123 (ambulância), 126 (Polícia Turística) e 19654 (reclamações turísticas), além de riscos de assédio, golpes e limitações de atendimento médico em áreas remotas.
+- [GOV.UK — Egypt: emergency services](https://www.gov.uk/foreign-travel-advice/egypt/getting-help): confirma polícia 122, ambulância 123, bombeiros 180 e polícia turística 126.
+- [Experience Egypt — Useful Information](https://www.experienceegypt.eg/en/UsefulInfo): números de polícia turística 126, ambulância 123, bombeiros 180 e atendimento turístico 19654.
 - [Governo do Reino Unido — segurança no Egito](https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security): assédio, cautela com deslocamentos noturnos, golpes em áreas turísticas e restrições regionais.
 - [Embaixada do Brasil no Cairo — e-Consular](https://ec-cairo.itamaraty.gov.br/): canal oficial de serviços consulares; confirmar contatos de emergência antes da viagem.
 
