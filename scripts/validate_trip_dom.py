@@ -167,7 +167,7 @@ def validate(path):
     ]
     if len(emergency_cards) != 6:
         raise ValueError(
-            "esperados seis contatos de emergência (cinco serviços + Embaixada); "
+            "esperados seis contatos úteis (três serviços de emergência, dois de apoio turístico + Embaixada); "
             f"encontrados {len(emergency_cards)}"
         )
 
