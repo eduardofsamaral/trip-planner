@@ -401,13 +401,14 @@ def test_trip_facts_route_general_and_financial_values_to_distinct_components():
     assert 'aria-hidden="true"' in financial
 
 
-def test_trip_fact_and_financial_indicator_have_distinct_tokenized_styles():
+def test_trip_fact_and_financial_indicator_share_neutral_tokenized_styles():
     scss = Path("assets/main.scss").read_text(encoding="utf-8")
-    assert ".trip-fact {" in scss
-    assert ".financial-indicator {" in scss
-    assert ".financial-indicator__value {" in scss
-    assert "var(--ds-semantic-color-surface-soft)" in scss
-    assert "var(--ds-semantic-font-size-heading-subsection)" in scss
+    assert ".trip-fact,\n.financial-indicator { background: var(--ds-semantic-color-surface-card); }" in scss
+    assert ".trip-fact__value,\n.financial-indicator__value {" in scss
+    assert ".financial-indicator {\n  border-color:" not in scss
+    assert ".financial-indicator__value {\n  color:" not in scss
+    assert "var(--ds-semantic-color-surface-soft)" not in scss[scss.index("/* TripFact e FinancialIndicator"):scss.index(".trip-route {")]
+    assert "var(--ds-semantic-font-size-heading-subsection)" not in scss[scss.index("/* TripFact e FinancialIndicator"):scss.index(".trip-route {")]
     assert ".atlas-indicator {" in scss  # remains available to attraction/visit domain cards
 
 
