@@ -411,9 +411,7 @@ end_city: "Recife"
 
 ## Visão geral da viagem
 
-### Decidir se vale a pena
-
-#### Resumo executivo e ficha de decisão
+### Resumo executivo e ficha de decisão
 
 **Objetivo:** viagem cultural e arqueológica pelo Egito Antigo e pelo Vale do Nilo, com bases no Cairo/Gizé, Aswan e Luxor.
 
@@ -433,7 +431,7 @@ end_city: "Recife"
 
 **Decisões preservadas:** Egito independente da Turquia; Marrocos separado; fevereiro–março como janela principal; sequência Cairo/Gizé → Aswan → Luxor → Cairo; 16 dias e 13 noites. Abu Simbel será avaliado como excursão organizada desde Aswan; pernoite não aprovada.
 
-#### Atratividade e experiências prioritárias
+### Atratividade e experiências prioritárias
 
 A viagem concentra-se no patrimônio do Egito Antigo e no eixo do Nilo:
 
@@ -444,7 +442,7 @@ A viagem concentra-se no patrimônio do Egito Antigo e no eixo do Nilo:
 
 A escolha de fevereiro–março privilegia condições mais suportáveis no sul do país. O roteiro deve começar cedo nas atrações externas e manter margem para calor, vento e poeira.
 
-#### Época recomendada e comparativo sazonal
+### Época recomendada e comparativo sazonal
 
 #### Janela principal e ano-base do orçamento
 **Período principal escolhido pelo usuário:** fevereiro–março de 2027.
@@ -476,7 +474,7 @@ As janelas são orientações climáticas baseadas em normais e não garantem co
 
 Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2010, compiladas e atualizadas em 02/12/2026: https://egypttravel.com/weather/ ; comparação de normais 1991–2020: https://www.vaderetravel.com/journal/best-time-to-visit-egypt-cairo-luxor
 
-#### Viabilidade, rota e duração
+### Viabilidade, rota e duração
 
 **Avaliação preliminar: viável em duração, com 16 dias porta a porta e 13 noites**, abaixo do limite de 30 dias. A operação depende de confirmar voos internacionais, voos domésticos Cairo–Aswan e Luxor–Cairo, trem/transfer Aswan–Luxor e excursão compartilhada a Abu Simbel. O passeio compartilhado consultado dura cerca de 10 h; será um dia longo, sem outra atividade programada. A pernoite permanece alternativa opcional e não aprovada.
 
