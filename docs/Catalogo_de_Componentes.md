@@ -358,7 +358,7 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Natureza:** componente de domínio reutilizável.
 - **Estado e referência:** implementado em _includes/trip/practical-info-card.html; classe-base .practical-card.
 - **Finalidade/contexto:** agrupar orientação prática acionável sobre cultura, segurança, saúde, acessibilidade, leis e contingências.
-- **API:** title e content_html obrigatórios; icon opcional e decorativo. O conteúdo é preparado pelo chamador; o componente controla moldura e hierarquia.
+- **API:** title e content_html obrigatórios; icon opcional e decorativo. O conteúdo é preparado pelo chamador; o componente controla moldura e hierarquia. O título usa heading H4 no nível de seção em que o componente é inserido.
 - **Composição:** usar em coleção/grade temática; não fragmentar cada parágrafo em card nem usar para conteúdo de alerta.
 - **Acessibilidade/responsividade:** título textual, ordem do DOM preservada, conteúdo visível e grade de uma coluna em telas estreitas.
 
