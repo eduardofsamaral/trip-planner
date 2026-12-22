@@ -37,3 +37,10 @@ def test_transport_source_metadata_is_not_repeated_in_each_option_card():
     assert "option_source" in VISIT
     assert "option_date" in VISIT
     assert "transport-card__sources" not in VISIT
+
+
+def test_new_transport_styles_consume_semantic_design_tokens_only():
+    assert "--ds-primitive-color-" not in SCSS[SCSS.index("/* Comparação de alternativas de transporte */"):]
+    assert "var(--ds-semantic-border-width)" in SCSS
+    assert "var(--ds-semantic-font-size-xs)" in SCSS
+    assert "var(--ds-semantic-space-sm)" in SCSS
