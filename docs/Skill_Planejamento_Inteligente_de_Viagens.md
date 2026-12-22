@@ -852,6 +852,13 @@ Ao concluir cada alteração, informar:
 
 Uma alteração proposta em branch ou Pull Request não deve ser descrita como publicada na `main` antes da confirmação de mesclagem.
 
+### 14.5.1 Preparação, segurança e contatos operacionais
+
+- Distinguir regra oficial de entrada, margem prudencial e recomendação operacional. O VisaCard resume fatos de entrada; checklist documental contém ações verificáveis, sem repetir explicações ou tarifas.
+- Pesquisar e registrar avisos oficiais com data, escopo geográfico e relação explícita com as cidades/rotas do itinerário. Uma recomendação de cautela elevada não significa automaticamente risco crítico nem inviabilidade do roteiro.
+- Para contatos de emergência, priorizar autoridades e fontes oficiais atuais. Registrar fonte e data; quando houver divergência entre fontes, mostrar a divergência sem inventar explicação móvel/fixo, códigos de discagem ou compatibilidade de telefones estrangeiros. Reconfirmar os números perto da partida e orientar a pedir apoio à hospedagem/operador se a chamada não completar.
+- Checklist de segurança só deve existir como seção independente se reunir tarefas específicas, verificáveis e não redundantes. Ações sobre seguro, documentos, contatos, operadores, clima e estradas pertencem preferencialmente às respectivas seções operacionais quando já estiverem cobertas.
+
 ### 14.6 Aplicação contínua
 
 Estas regras são obrigatórias em todas as conversas e tarefas futuras deste projeto. A Skill e, especialmente, seus parâmetros configurados na seção 9.2 são a referência operacional que o projeto deve respeitar; alterações de parâmetros gerais ou exceções por viagem dependem de instrução explícita do usuário, conforme a hierarquia da seção 2. Não presumir que a Skill foi aplicada a uma tarefa se os arquivos e o fluxo não tiverem sido efetivamente consultados e seguidos.
