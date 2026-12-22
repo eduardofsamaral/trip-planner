@@ -1,7 +1,7 @@
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SCSS = (ROOT / "assets" / "main.scss").read_text(encoding="utf-8")
+SCSS = (ROOT / "assets" / "main.scss").read_text(encoding="utf-8") + (ROOT / "_sass" / "components" / "_transport-comparison.scss").read_text(encoding="utf-8")
 VISIT = (ROOT / "_includes" / "trip" / "visit-card.html").read_text(encoding="utf-8")
 LAYOUT = (ROOT / "_layouts" / "trip.html").read_text(encoding="utf-8")
 
@@ -40,7 +40,7 @@ def test_transport_source_metadata_is_not_repeated_in_each_option_card():
 
 
 def test_new_transport_styles_consume_semantic_design_tokens_only():
-    assert "--ds-primitive-color-" not in SCSS[SCSS.index("/* Comparação de alternativas de transporte */"):]
+    assert "--ds-primitive-color-" not in SCSS[SCSS.index("/* Estados semânticos e composição da comparação de transporte */"): ]
     assert "var(--ds-semantic-border-width)" in SCSS
     assert "var(--ds-semantic-font-size-xs)" in SCSS
     assert "var(--ds-semantic-space-sm)" in SCSS
