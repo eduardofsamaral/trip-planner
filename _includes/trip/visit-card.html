@@ -73,9 +73,9 @@
             {% endfor %}
             {% if option_title != blank %}
               <article id="{{ option_id | escape }}" data-mode="{{ option_mode | escape }}" class="transport-option transport-option--{{ option_status | escape }}" data-recommendation="{{ option_status | escape }}">
-                <div class="transport-option__top"><strong>{{ option_title | escape }}</strong>{% if option_label %}<span class="transport-option__tag transport-option__tag--{{ option_status | escape }}">{{ option_label | escape }}</span>{% endif %}</div>
+                <div class="transport-option__top"><strong>{{ option_title | escape }}</strong>{% if option_label != blank %}<span class="transport-option__tag transport-option__tag--{{ option_status | escape }}">{{ option_label | escape }}</span>{% endif %}</div>
                 {% if option_duration %}<div class="transport-option__duration">{{ option_duration | escape }}</div>{% endif %}
-                {% if option_cost or option_comfort or option_frequency or option_connection_risk %}
+                {% if option_cost != blank or option_comfort != blank or option_frequency != blank or option_connection_risk != blank %}
                   <dl class="transport-option__facts">
                     {% if option_cost != blank %}<div><dt>Custo</dt><dd>{{ option_cost | escape }}{% if option_currency %} {{ option_currency | escape }}{% endif %}</dd></div>{% endif %}
                     {% if option_comfort != blank %}<div><dt>Conforto</dt><dd>{{ option_comfort | escape }}</dd></div>{% endif %}
