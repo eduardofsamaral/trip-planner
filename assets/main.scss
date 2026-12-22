@@ -1768,7 +1768,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   border-radius: var(--ds-semantic-radius-md);
   background: var(--ds-semantic-color-surface-card);
 }
-.emergency-contacts__group { grid-column: 1 / -1; margin: .45rem 0 -.25rem; color: var(--ds-semantic-color-text-primary); font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-extrabold); }
+.emergency-contacts__group { grid-column: 1 / -1; margin: var(--ds-semantic-space-sm) 0 0; color: var(--ds-semantic-color-text-primary); font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-extrabold); }
 .emergency-contact__icon {
   display: grid;
   flex: 0 0 2.2rem;
@@ -1803,8 +1803,8 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 }
 .emergency-contact__note { color: var(--ds-semantic-color-text-secondary); }
 .emergency-contact--embassy { grid-column: 1 / -1; }
-.visa-card__procedure { margin: .7rem 0 0; font-size: var(--ds-semantic-font-size-sm); font-weight: var(--ds-semantic-font-weight-semibold); }
-.visa-card__procedure a { text-decoration: underline; text-underline-offset: .15em; }
+.visa-card__procedure { margin: var(--ds-semantic-space-sm) 0 0; font-size: var(--ds-semantic-font-size-sm); font-weight: var(--ds-semantic-font-weight-semibold); }
+.visa-card__procedure a { font-weight: var(--ds-semantic-font-weight-bold); }
 @media (max-width: 640px) {
   .practical-grid, .emergency-contacts { grid-template-columns: 1fr; }
   .practical-card { padding: .85rem; }
