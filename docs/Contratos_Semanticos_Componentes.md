@@ -61,7 +61,7 @@ Subseções editoriais opcionais, com títulos e ordem controlados pelo componen
 | comfort_safety_content | Conforto e cuidados |
 | itinerary_fit_content | Como encaixar no roteiro |
 
-Usar a coleção indicators com identificadores permitidos: duration, opening_hours, best_time, admission, physical_effort e access. Cada item pode conter value, note, icon e state, quando aplicável. O identificador determina rótulo, ícone e posição; não enviar títulos livres nem slots numéricos. A coleção é variável e não exige preenchimento artificial.
+Usar a coleção indicators com identificadores permitidos: duration, opening_hours, best_time, admission, physical_effort e access. Cada item pode conter value, note e icon, quando aplicável. O campo state não integra a API dos indicadores de atrações. O identificador determina rótulo, ícone e posição; não enviar títulos livres nem slots numéricos. A coleção é variável e não exige preenchimento artificial.
 
 Prioridade editorial (must-see, recommended, complementary), indicadores, estado operacional, evidência e alertas permanecem separados. Galeria, créditos, introdução, essencial e link oficial de ação continuam como campos próprios.
 
