@@ -123,17 +123,18 @@ class ComparisonCardVisualTests(unittest.TestCase):
     def test_two_indicators_are_limited_without_changing_three_item_grids(self):
         selector = '.experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child) > .atlas-indicator'
 
-        desktop_rule = SCSS.split(selector, 1)[1].split('}', 1)[0]
+        desktop_index = SCSS.index(selector)
+        desktop_rule = SCSS[desktop_index:].split('}', 1)[0]
         self.assertIn('max-width: 25%', desktop_rule)
 
-        tablet_css = SCSS.split('@media (max-width: 900px)', 1)[1].split('@media (max-width: 640px)', 1)[0]
-        self.assertIn(selector, tablet_css)
-        tablet_rule = tablet_css.split(selector, 1)[1].split('}', 1)[0]
+        tablet_media = SCSS.index('@media (max-width: 900px)', desktop_index)
+        tablet_index = SCSS.index(selector, tablet_media)
+        tablet_rule = SCSS[tablet_index:].split('}', 1)[0]
         self.assertIn('max-width: 50%', tablet_rule)
 
-        mobile_css = SCSS.split('@media (max-width: 640px)', 1)[1]
-        self.assertIn(selector, mobile_css)
-        mobile_rule = mobile_css.split(selector, 1)[1].split('}', 1)[0]
+        mobile_media = SCSS.index('@media (max-width: 640px)', tablet_index)
+        mobile_index = SCSS.index(selector, mobile_media)
+        mobile_rule = SCSS[mobile_index:].split('}', 1)[0]
         self.assertIn('max-width: 100%', mobile_rule)
 
         self.assertIn(':nth-child(2):last-child', SCSS)
