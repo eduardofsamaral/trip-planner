@@ -505,7 +505,7 @@ class AdditionalVisualContractTests(unittest.TestCase):
         self.assertNotIn("include.origin", visit)
         self.assertNotIn("include.destination", visit)
         for field in ("option_cost", "option_comfort", "option_frequency", "option_connection_risk"):
-            self.assertIn(f"if {field} != blank", transport)
+            self.assertIn(f"if {field}.size > 0", transport)
         self.assertNotIn('class="transport-card__sources"', transport)
 
     def test_base_transfer_statuses_have_distinct_textual_variants(self):
