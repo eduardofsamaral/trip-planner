@@ -134,6 +134,29 @@ test('Egypt day-trip transport is integrated in the visit card with semantic tag
   await expect(comparison).toHaveCount(1);
   const options = comparison.locator('.transport-option');
   await expect(options).toHaveCount(4);
+  // Saqqara has relevant qualitative assessments for all four criteria.
+  // They must render as labelled chips, with a purpose-matched icon per criterion.
+  const facts = comparison.locator('.transport-option__facts');
+  await expect(facts).toHaveCount(4);
+  await expect(facts.locator('.atlas-chip')).toHaveCount(13);
+  for (const label of ['Custo:', 'Conforto:', 'Conexões e risco:']) {
+    await expect(comparison.locator('.atlas-chip__label').getByText(label, { exact: true })).toHaveCount(4);
+  }
+  // Frequency is only meaningful for the public-transport alternative here.
+  await expect(comparison.locator('.atlas-chip__label').getByText('Frequência:', { exact: true })).toHaveCount(1);
+  const expectedIcons = [
+    ['credit-card.svg', 'armchair.svg', 'shield-alert.svg'],
+    ['credit-card.svg', 'armchair.svg', 'shield-alert.svg'],
+    ['credit-card.svg', 'armchair.svg', 'shield-alert.svg'],
+    ['credit-card.svg', 'armchair.svg', 'calendar-check.svg', 'shield-alert.svg']
+  ];
+  for (let i = 0; i < 4; i++) {
+    const chips = facts.nth(i).locator('.atlas-chip');
+    await expect(chips).toHaveCount(expectedIcons[i].length);
+    for (let j = 0; j < expectedIcons[i].length; j++) {
+      await expect(chips.nth(j).locator('img')).toHaveAttribute('src', new RegExp(expectedIcons[i][j]));
+    }
+  }
   const preferred = comparison.locator('.transport-option--preferred');
   await expect(preferred).toHaveCount(1);
   const preferredSurface = await preferred.evaluate(el => getComputedStyle(el).backgroundColor);

@@ -16,8 +16,13 @@ def test_recommendation_labels_have_distinct_semantic_visual_variants():
 
 def test_empty_transport_criteria_are_omitted_including_their_container():
     for field in ("option_cost", "option_comfort", "option_frequency", "option_connection_risk"):
-        assert f"if {field} != blank" in TRANSPORT
-    assert "if option_cost != blank or option_comfort != blank or option_frequency != blank or option_connection_risk != blank" in TRANSPORT
+        assert f"if {field}.size > 0" in TRANSPORT
+    assert "if option_cost.size > 0 or option_comfort.size > 0 or option_frequency.size > 0 or option_connection_risk.size > 0" in TRANSPORT
+    assert 'class="transport-option__facts" aria-label="Comparação resumida"' in TRANSPORT
+    for label, icon in (("Custo", "credit-card.svg"), ("Conforto", "armchair.svg"), ("Frequência", "calendar-check.svg"), ("Conexões e risco", "shield-alert.svg")):
+        assert f'label="{label}"' in TRANSPORT
+        assert f'/assets/icons/{icon}' in TRANSPORT
+    assert 'include.show_label == true' in (ROOT / "_includes" / "components" / "chip.html").read_text(encoding="utf-8")
 
 
 def test_visit_transport_comparison_is_nested_in_visit_card_without_duplicate_route_indicators():
@@ -45,6 +50,14 @@ def test_transport_source_metadata_is_not_repeated_in_each_option_card():
     assert "option_source" not in TRANSPORT
     assert "option_date" not in TRANSPORT
     assert "transport-card__sources" not in TRANSPORT
+
+
+def test_transport_criteria_use_semantic_chips_and_only_matching_icons():
+    assert ".transport-option__facts {" in SCSS
+    assert "display: flex" in SCSS[SCSS.index(".transport-option__facts {"):]
+    assert "var(--ds-semantic-space-xs)" in SCSS[SCSS.index(".transport-option__facts {"):]
+    assert "armchair.svg" in TRANSPORT
+    assert "shield-alert.svg" in TRANSPORT
 
 
 def test_new_transport_styles_consume_semantic_design_tokens_only():

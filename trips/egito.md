@@ -719,16 +719,14 @@ id=physical_effort|value=Moderado (estimativa)|note=Pátios, edifícios e circul
 #### Bate-voltas e excursões desde Cairo/Gizé
 
 {% capture saqqara_transport %}
-id=saqqara_transport_option_01|mode=private_driver|title=Motorista privado com espera|status=preferred|label=Preferencial|duration=Dia contratado, com roteiro fechado|notes=É a opção com melhor controle de sequência, tempo em cada sítio e retorno à hospedagem. Solicitar preço total com veículo, combustível, estacionamento, espera, guia e eventuais taxas discriminados.
+id=saqqara_transport_option_01|mode=private_driver|title=Motorista privado com espera|status=preferred|label=Preferencial|duration=Dia contratado, com roteiro fechado|cost=Maior desembolso total · a cotar|comfort=Alto|connection_risk=Baixo · percurso direto com espera contratada|notes=É a opção com melhor controle de sequência, tempo em cada sítio e retorno à hospedagem. Solicitar preço total com veículo, combustível, estacionamento, espera, guia e eventuais taxas discriminados.
 ||
-id=saqqara_transport_option_02|mode=shared_excursion|title=Excursão organizada compartilhada|status=alternative|label=Alternativa de custo|notes=Pode reduzir o custo por pessoa, mas confirmar tamanho do grupo, ordem das paradas, duração efetiva em Saqqara, inclusão de Mênfis, ingressos, almoço, pickup e cancelamento.
+id=saqqara_transport_option_02|mode=shared_excursion|title=Excursão organizada compartilhada|status=alternative|label=Alternativa de custo|cost=Tende a ser menor por pessoa|comfort=Médio|connection_risk=Médio · horários e ordem do grupo|notes=Pode reduzir o custo por pessoa, mas confirmar tamanho do grupo, ordem das paradas, duração efetiva em Saqqara, inclusão de Mênfis, ingressos, almoço, pickup e cancelamento.
 ||
-id=saqqara_transport_option_03|mode=taxi_or_app|title=Aplicativos/táxis por trecho|status=alternative|label=Flexibilidade com risco|notes=Podem atender aos deslocamentos, mas exigem sinal e coordenação de espera. Não presumir disponibilidade imediata em Mit Rahina; combinar retorno antes de iniciar a visita.
+id=saqqara_transport_option_03|mode=taxi_or_app|title=Aplicativos/táxis por trecho|status=alternative|label=Flexibilidade com risco|cost=Variável por trecho|comfort=Variável|connection_risk=Alto · retorno não garantido|notes=Podem atender aos deslocamentos, mas exigem sinal e coordenação de espera. Não presumir disponibilidade imediata em Mit Rahina; combinar retorno antes de iniciar a visita.
 ||
-id=saqqara_transport_option_04|mode=public_transport|title=Transporte público combinado|status=not_recommended|label=Não recomendado|notes=A sucessão de linhas, estações e táxis locais tende a consumir tempo e torna incerto o retorno no mesmo dia. Não usar como premissa para cumprir os dois sítios no mesmo roteiro.
-{% endcapture %}
-
-{% capture saqqara_summary %}
+id=saqqara_transport_option_04|mode=public_transport|title=Transporte público combinado|status=not_recommended|label=Não recomendado|cost=Menor tarifa · maior custo de tempo|comfort=Baixo|frequency=Horários a sincronizar com as conexões|connection_risk=Alto · várias conexões e táxi local|notes=A sucessão de linhas, estações e táxis locais tende a consumir tempo e torna incerto o retorno no mesmo dia. Não usar como premissa para cumprir os dois sítios no mesmo roteiro.
+{% endcapture %}{% capture saqqara_summary %}
 A necrópole de Saqqara e o Museu a Céu Aberto de Mênfis ficam ao sul do Cairo e funcionam como um circuito de dia inteiro. Saqqara exige tempo para percorrer áreas dispersas; Mênfis é uma parada menor, mas acrescenta outro ingresso e deslocamento local.
 {% endcapture %}
 {% capture visit_saqqara_memphis_route %}
@@ -779,7 +777,7 @@ A necrópole de Saqqara e o Museu a Céu Aberto de Mênfis ficam ao sul do Cairo
   travel_mode_icon="/assets/icons/car.svg"
   transport_options=saqqara_transport
   transport_icon="🚐"
-  transport_context="Comparação de transporte · circuito de dia inteiro"
+  transport_context="Avaliação qualitativa · circuito de dia inteiro; custos a cotar"
   operation_status=nil
 %}
 

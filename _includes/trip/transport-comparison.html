@@ -48,13 +48,13 @@
             {% if option_label != blank %}<span class="transport-option__tag transport-option__tag--{{ option_status | escape }}">{{ option_label | escape }}</span>{% endif %}
           </div>
           {% if option_duration != blank %}<div class="transport-option__duration">{{ option_duration | escape }}</div>{% endif %}
-          {% if option_cost != blank or option_comfort != blank or option_frequency != blank or option_connection_risk != blank %}
-            <dl class="transport-option__facts">
-              {% if option_cost != blank %}<div><dt>Custo</dt><dd>{{ option_cost | escape }}{% if option_currency != blank %} {{ option_currency | escape }}{% endif %}</dd></div>{% endif %}
-              {% if option_comfort != blank %}<div><dt>Conforto</dt><dd>{{ option_comfort | escape }}</dd></div>{% endif %}
-              {% if option_frequency != blank %}<div><dt>Frequência</dt><dd>{{ option_frequency | escape }}</dd></div>{% endif %}
-              {% if option_connection_risk != blank %}<div><dt>Conexões e risco</dt><dd>{{ option_connection_risk | escape }}</dd></div>{% endif %}
-            </dl>
+          {% if option_cost.size > 0 or option_comfort.size > 0 or option_frequency.size > 0 or option_connection_risk.size > 0 %}
+            <div class="transport-option__facts" aria-label="Comparação resumida">
+              {% if option_cost.size > 0 %}{% capture cost_chip_value %}{{ option_cost | escape }}{% if option_currency != blank %} {{ option_currency | escape }}{% endif %}{% endcapture %}{% include components/chip.html label="Custo" value=cost_chip_value icon="/assets/icons/credit-card.svg" show_label=true class="transport-option__fact" %}{% endif %}
+              {% if option_comfort.size > 0 %}{% include components/chip.html label="Conforto" value=option_comfort icon="/assets/icons/armchair.svg" show_label=true class="transport-option__fact" %}{% endif %}
+              {% if option_frequency.size > 0 %}{% include components/chip.html label="Frequência" value=option_frequency icon="/assets/icons/calendar-check.svg" show_label=true class="transport-option__fact" %}{% endif %}
+              {% if option_connection_risk.size > 0 %}{% include components/chip.html label="Conexões e risco" value=option_connection_risk icon="/assets/icons/shield-alert.svg" show_label=true class="transport-option__fact" %}{% endif %}
+            </div>
           {% endif %}
           {% if option_notes != blank %}<div class="transport-option__notes">{{ option_notes | markdownify }}</div>{% endif %}
         </article>
