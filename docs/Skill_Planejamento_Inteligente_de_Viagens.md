@@ -911,6 +911,8 @@ A Skill de planejamento continua responsável pela decisão de incluir atraçõe
 ---
 
 ## Histórico de versões
+- **1.59 — 21/12/2026:** estabelece regras de confiabilidade para avisos de viagem e números de emergência, distingue fatos de entrada de ações de preparação e evita checklists de segurança redundantes.
+
 - **1.58 — 21/12/2026:** alinha a Skill ao Contrato Editorial universal; explicita responsabilidade do planejamento, classificação de agrupamentos, alocação local/transversal, omissão segura e preservação dos estados.
 
 - **1.53 — 18/12/2026:** integra a decisão de gastronomia contextualizada por cidade-base/circuito, com camada transversal excepcional, fichas de restaurantes vinculadas à localização e não duplicação de pratos.
@@ -953,4 +955,3 @@ Os registros abaixo documentam decisões e instruções de versões anteriores. 
 
 
 .
-- **1.59 — 21/12/2026:** estabelece regras de confiabilidade para avisos de viagem e números de emergência, distingue fatos de entrada de ações de preparação e evita checklists de segurança redundantes.
