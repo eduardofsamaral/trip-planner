@@ -110,11 +110,15 @@ class ComparisonCardVisualTests(unittest.TestCase):
         self.assertIn("{% if include.icon %}", INDICATOR)
         self.assertIn('aria-hidden="true"', INDICATOR)
 
-    def test_single_indicator_is_limited_to_half_of_its_container(self):
+    def test_single_indicator_width_adapts_to_viewport(self):
         self.assertIn('.atlas-indicator:only-child {', SCSS)
         rule = SCSS.split('.atlas-indicator:only-child {', 1)[1].split('}', 1)[0]
-        self.assertIn('max-width: 50%', rule)
+        self.assertIn('max-width: 25%', rule)
         self.assertIn('justify-self: start', rule)
+        self.assertIn('@media (max-width: 900px)', SCSS)
+        self.assertRegex(SCSS, r'@media \\(max-width: 900px\\) \\{[^}]*max-width: 50%')
+        self.assertIn('@media (max-width: 640px)', SCSS)
+        self.assertRegex(SCSS, r'@media \\(max-width: 640px\\) \\{[^}]*max-width: 100%')
 
     def test_shared_indicator_surface_and_icon_alignment_are_consistent(self):
         self.assertRegex(SCSS, r"\.atlas-indicator\s*\{[^}]*background:\s*var\(--ds-semantic-color-surface-card\)")
