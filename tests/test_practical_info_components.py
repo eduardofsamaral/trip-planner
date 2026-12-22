@@ -24,6 +24,8 @@ class PracticalInfoComponentTests(unittest.TestCase):
         self.assertIn('number="180"', egypt)
         self.assertIn("Apoio turístico e polícia turística", egypt)
         self.assertIn("Assistência consular brasileira", egypt)
+        self.assertIn('+55 61 98260-0610', egypt)
+        self.assertIn("dac@itamaraty.gov.br", egypt)
         self.assertNotIn('<article class="emergency-contact"', egypt)
 
     def test_emergency_contact_component_has_named_fields_and_accessible_order(self):
