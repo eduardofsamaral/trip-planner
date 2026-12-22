@@ -2201,33 +2201,41 @@ A dispensa de visto não garante entrada automática: a decisão final é da aut
 
 
 
-**Medinas, ruas e pertences**
+{% capture morocco_medinas_content %}**Medinas, ruas e pertences**
 - Usar bolsa transversal fechada, à frente do corpo; não deixar celular, carteira ou câmera à mostra junto à rua, onde podem ser arrancados por motociclistas.
 - Dividir dinheiro e cartões em lugares diferentes. Levar apenas o necessário para o passeio e manter cópias dos documentos separadas dos originais.
 - Evitar ruas vazias, becos mal iluminados e caminhadas solitárias tarde da noite. Para voltar ao riad, pedir orientação ao alojamento ou usar táxi oficial.
 - Desconfiar de pessoas que se oferecem espontaneamente para “mostrar o caminho”, dizem que a rua está fechada ou que determinada atração está fechada. Se quiser guia, contratar guia oficial credenciado pelo alojamento ou posto de turismo.
-- Confirmar o preço de táxi antes de entrar ou pedir taxímetro; conferir se o veículo é autorizado. Evitar carros sem identificação e não aceitar caronas de desconhecidos.
+- Confirmar o preço de táxi antes de entrar ou pedir taxímetro; conferir se o veículo é autorizado. Evitar carros sem identificação e não aceitar caronas de desconhecidos.{% endcapture %}
+{% capture morocco_medinas_html %}{{ morocco_medinas_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="🧳" title="Medinas, ruas e pertences" content_html=morocco_medinas_html %}
 
-**Compras, dinheiro e golpes**
+{% capture morocco_shopping_content %}**Compras, dinheiro e golpes**
 - Combinar o preço total e a moeda antes de aceitar serviços, passeios, fotos, henna, carregadores de bagagem ou transporte.
 - Conferir a mercadoria, qualidade e troco antes de sair da loja. Guardar comprovantes de cartão e conferir o valor antes de digitar a senha.
 - Usar caixas eletrônicos dentro de bancos ou locais movimentados; proteger o teclado e recusar ajuda de estranhos.
 - Não entregar passaporte como garantia de compra ou aluguel informal. Se um hotel/operador precisar dos dados, confirmar a legitimidade e não deixar o documento retido sem justificativa.
-- Não aceitar pacotes, bagagens ou encomendas de terceiros, nem transportar objetos de desconhecidos.
+- Não aceitar pacotes, bagagens ou encomendas de terceiros, nem transportar objetos de desconhecidos.{% endcapture %}
+{% capture morocco_shopping_html %}{{ morocco_shopping_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="🛍️" title="Compras, dinheiro e golpes" content_html=morocco_shopping_html %}
 
-**Deslocamentos e excursão do deserto**
+{% capture morocco_transport_content %}**Deslocamentos e excursão do deserto**
 - Preferir trem entre Fez, Rabat e Casablanca; manter bagagem sob observação e documentos/valores em bolsa junto ao corpo.
 - Evitar dirigir à noite, sobretudo em estradas secundárias, no Atlas e em trechos rurais. As estradas montanhosas podem ser sinuosas e as condições variam com o clima.
 - Escolher operador da excursão com avaliações recentes, identificação comercial, itinerário por escrito, seguro, veículo adequado e política clara de cancelamento. Confirmar o tamanho máximo do grupo, cintos de segurança, bagagem, refeições, condições do acampamento e contato de emergência.
 - Compartilhar com alguém de confiança o nome do operador, placa/identificação do veículo, roteiro e hospedagens. Não se afastar sozinho do acampamento ou das dunas à noite; seguir orientações do guia e combinar ponto/horário de retorno.
-- Usar cinto em todos os trajetos; não aceitar condução imprudente. Se o motorista estiver cansado ou dirigindo de forma insegura, pedir parada em local seguro e contatar o operador.
+- Usar cinto em todos os trajetos; não aceitar condução imprudente. Se o motorista estiver cansado ou dirigindo de forma insegura, pedir parada em local seguro e contatar o operador.{% endcapture %}
+{% capture morocco_transport_html %}{{ morocco_transport_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="🚆" title="Deslocamentos e excursão do deserto" content_html=morocco_transport_html %}
 
-**Leis e riscos específicos**
+{% capture morocco_laws_content %}**Leis e riscos específicos**
 - Drogas ilícitas, inclusive cannabis, podem resultar em consequências criminais sérias; não portar, comprar ou transportar.
 - Bebidas alcoólicas devem ser consumidas apenas em estabelecimentos licenciados. Evitar bebidas de origem duvidosa; há alertas oficiais sobre intoxicação por metanol.
 - Relações sexuais entre pessoas do mesmo sexo são criminalizadas no Marrocos. Viajantes LGBTQIA+ devem avaliar cuidadosamente os riscos legais e sociais e evitar demonstrações públicas de afeto; esta é uma informação legal relevante, não um julgamento sobre a identidade de ninguém.
 - Não levar drone sem autorização prévia da autoridade aeronáutica marroquina; pode haver apreensão e multa.
-- Evitar manifestações e aglomerações políticas; acompanhar notícias locais e seguir instruções das autoridades.
+- Evitar manifestações e aglomerações políticas; acompanhar notícias locais e seguir instruções das autoridades.{% endcapture %}
+{% capture morocco_laws_html %}{{ morocco_laws_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="⚖️" title="Leis e restrições" content_html=morocco_laws_html %}
 
 {% capture morocco_health_content %}- Contratar seguro viagem para ambos, com despesas médicas, hospitalização, evacuação/repatriação e cobertura explícita das atividades contratadas (por exemplo, passeio de camelo, 4x4 e caminhadas). Conferir franquias e exclusões.
 - A publicação brasileira consultada (concluída em julho de 2020) não indicava vacina específica de entrada; isso não confirma as exigências sanitárias para 2027. Manter vacinas de rotina atualizadas e reconfirmar exigências e recomendações com autoridades sanitárias brasileiras e marroquinas antes da partida.
