@@ -389,11 +389,11 @@ def validate(path):
                 raise ValueError(f"VisitCard {visit_id}: informação logística ausente: {expected!r}")
         nested_transport = [
             node for node in descendants(visit, "div")
-            if has_class(node, "transport-card")
+            if has_class(node, "transport-comparison")
         ]
         if len(nested_transport) != 1:
             raise ValueError(
-                f"VisitCard {visit_id}: esperado um transport-card interno; "
+                f"VisitCard {visit_id}: esperado um transport-comparison interno; "
                 f"encontrados {len(nested_transport)}"
             )
 
@@ -527,7 +527,7 @@ def validate(path):
     # Os cards de transporte ficam subordinados aos subtítulos H4 da seção.
     transport_cards = [
         node for node in descendants(content, "div")
-        if has_class(node, "transport-card")
+        if has_class(node, "transport-comparison")
     ]
     # O componente compartilhado de voos internacionais substitui os dois
     # antigos transport-cards de ida/volta. Permanecem três cards locais,
