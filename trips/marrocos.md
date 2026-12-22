@@ -2149,24 +2149,15 @@ O roteiro principal aprovado contempla 3 noites em Marrakech, 4 noites durante a
 
 ### Documentos, vistos e regras de entrada
 
-**Visto de turismo:** brasileiros estão dispensados de visto para turismo no Marrocos, com permanência de até **90 dias** conforme a orientação publicada pelo Ministério das Relações Exteriores brasileiro e a lista consular marroquina. O painel de preparação de entrada acima resume a situação; a isenção não garante admissão automática, que permanece sujeita ao controle de fronteira. Reconfirmar a regra oficial antes da emissão e novamente próximo da viagem.
-
-**Passaporte:** viajar com passaporte brasileiro em bom estado e com validade mínima de **3 meses**, conforme a orientação publicada pelo governo brasileiro. Como margem conservadora para evitar problemas de embarque ou interpretação de regras, é preferível que tenha **6 meses ou mais** de validade na data de entrada. A recomendação de seis meses é uma margem prudencial, não o prazo mínimo que a fonte brasileira consultada declara.
-
-Levar acessíveis, em papel e no celular:
-- Passaporte e cópia digital guardada separadamente.
-- Passagem de retorno ou continuação da viagem.
-- Reservas de hospedagem e endereço do primeiro riad/hotel.
-- Roteiro resumido, incluindo a excursão Marrakech–Fez.
-- Comprovantes de recursos financeiros/cartões, caso sejam solicitados na imigração.
-- Apólice e telefone de assistência do seguro viagem.
-
-A dispensa de visto não garante entrada automática: a decisão final é da autoridade de fronteira. Para a excursão compartilhada, enviar ao operador os dados exigidos apenas por canal confiável e confirmar como serão protegidos.
+O VisaCard acima resume a isenção de visto, o limite de permanência, o prazo de validade do passaporte e os documentos de referência, além do link oficial para consultar as formalidades. A isenção não garante admissão automática; a decisão final cabe à autoridade de fronteira. A margem prudencial de seis meses de validade do passaporte é uma recomendação conservadora, não o requisito mínimo declarado pela fonte brasileira.
 
 #### Checklist de documentos e entrada
-- [ ] Reconfirmar dispensa de visto para brasileiro e limite de 90 dias no portal oficial marroquino.
-- [ ] Passaporte válido por pelo menos 3 meses na data de entrada; idealmente 6 meses de margem.
-- [ ] Passagem de volta, reservas e endereço da primeira hospedagem acessíveis.
+- [ ] Reconfirmar a elegibilidade e as formalidades no portal oficial antes de emitir os voos e novamente antes da partida.
+- [ ] Conferir a validade do passaporte segundo o requisito indicado no VisaCard; considerar a margem prudencial descrita acima.
+- [ ] Manter passagem de retorno, reservas, endereço da primeira hospedagem, roteiro e comprovantes de recursos acessíveis.
+- [ ] Guardar cópias digitais separadas dos documentos originais e os contatos do seguro viagem.
+
+Para a excursão compartilhada, enviar ao operador os dados exigidos apenas por canal confiável e confirmar como serão protegidos.
 
 ### Informações práticas e contingências
 
