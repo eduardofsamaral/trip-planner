@@ -2403,11 +2403,13 @@ O painel de visto acima concentra a modalidade, a tarifa publicada, a validade m
 
 Reconfirmar regras com autoridades e companhia aérea antes da viagem.
 
-### 17. Segurança, saúde, cultura, contatos e contingências
+### 17. Informações práticas e contingências
 
 #### Cultura, etiqueta e segurança
 
-**Aviso de viagem — verificação em 16/12/2026:** o Smartraveller (Austrália) mantém recomendação de exercer alto grau de cautela no Egito como um todo, com níveis mais elevados em áreas específicas, e alerta que tensões regionais podem afetar a aviação. O FCDO britânico mantém restrições para áreas que não integram este roteiro, incluindo o norte do Sinai e zonas de fronteira/deserto; Cairo, Gizé, Luxor, Aswan e Abu Simbel aparecem entre as exceções indicadas para o deserto ocidental. Isso não equivale a uma garantia de segurança: consultar novamente os avisos oficiais e as condições regionais antes da partida e durante a viagem, sobretudo diante de alterações no espaço aéreo ou na operação dos voos. Evitar manifestações, aglomerações políticas e qualquer deslocamento para áreas sob alerta. [Smartraveller — Egito, atualizado em 05/12/2026](https://www.smartraveller.gov.au/destinations/africa/egypt) · [FCDO — aviso geral, atualizado em 04/12/2026](https://www.gov.uk/foreign-travel-advice/egypt) · [FCDO — riscos regionais](https://www.gov.uk/foreign-travel-advice/egypt/regional-risks).
+{% capture egypt_travel_alert %}**Aviso de viagem — verificação em 16/12/2026:** o Smartraveller (Austrália) mantém recomendação de exercer alto grau de cautela no Egito como um todo, com níveis mais elevados em áreas específicas, e alerta que tensões regionais podem afetar a aviação. O FCDO britânico mantém restrições para áreas que não integram este roteiro, incluindo o norte do Sinai e zonas de fronteira/deserto; Cairo, Gizé, Luxor, Aswan e Abu Simbel aparecem entre as exceções indicadas para o deserto ocidental. Isso não equivale a uma garantia de segurança: consultar novamente os avisos oficiais e as condições regionais antes da partida e durante a viagem, sobretudo diante de alterações no espaço aéreo ou na operação dos voos. Evitar manifestações, aglomerações políticas e qualquer deslocamento para áreas sob alerta. [Smartraveller — Egito, atualizado em 05/12/2026](https://www.smartraveller.gov.au/destinations/africa/egypt) · [FCDO — aviso geral, atualizado em 04/12/2026](https://www.gov.uk/foreign-travel-advice/egypt) · [FCDO — riscos regionais](https://www.gov.uk/foreign-travel-advice/egypt/regional-risks).{% endcapture %}
+{% capture egypt_travel_alert_html %}{{ egypt_travel_alert | markdownify }}{% endcapture %}
+{% include components/alert.html severity="warning" title="Aviso de viagem · alto grau de cautela" content=egypt_travel_alert_html %}
 
 <div class="practical-grid" aria-label="Orientações culturais e de segurança no Egito">
   <article class="practical-card">
@@ -2447,14 +2449,17 @@ Reconfirmar regras com autoridades e companhia aérea antes da viagem.
   <p><strong>Para ambos:</strong> separar passaportes e dinheiro reserva; usar operadores com avaliações verificáveis; contratar seguro com cobertura médica, evacuação e repatriação; confirmar previamente documentos exigidos pelo hotel. Não levar drones sem autorização prévia; evitar manifestações e áreas com alertas oficiais.</p>
 </div>
 
-#### Saúde e prevenção
-- Consultar clínica de medicina do viajante antes da partida para avaliar vacinas de rotina, hepatite A, febre tifoide e outras recomendações conforme histórico e itinerário. Levar medicamentos regulares na embalagem original e receita, se possível.
+<div class="practical-grid" aria-label="Saúde e acessibilidade no Egito">
+{% capture egypt_health_content %}- Consultar clínica de medicina do viajante antes da partida para avaliar vacinas de rotina, hepatite A, febre tifoide e outras recomendações conforme histórico e itinerário. Levar medicamentos regulares na embalagem original e receita, se possível.
 - Beber água engarrafada lacrada, evitar gelo de origem desconhecida e preferir alimentos preparados na hora e bem cozidos. Higienizar as mãos e levar sais de reidratação oral.
 - Usar protetor solar, chapéu, óculos, calçado confortável e roupas leves. Levar uma camada para ambientes com ar-condicionado e noites mais frescas.
-- A assistência médica pode ser limitada fora dos grandes centros. O seguro deve cobrir atendimento, hospitalização, evacuação e repatriação; confirmar exclusões e contato 24 h.
-
-#### Acessibilidade
-- Sítios arqueológicos podem ter areia, pedra, degraus, rampas íngremes e pouca sombra. Consultar cada atração sobre acessibilidade antes de fechar o dia.
+- A assistência médica pode ser limitada fora dos grandes centros. O seguro deve cobrir atendimento, hospitalização, evacuação e repatriação; confirmar exclusões e contato 24 h.{% endcapture %}
+{% capture egypt_health_html %}{{ egypt_health_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="🩺" title="Saúde e prevenção" content_html=egypt_health_html %}
+{% capture egypt_access_content %}- Sítios arqueológicos podem ter areia, pedra, degraus, rampas íngremes e pouca sombra. Consultar cada atração sobre acessibilidade antes de fechar o dia.{% endcapture %}
+{% capture egypt_access_html %}{{ egypt_access_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="♿" title="Acessibilidade e mobilidade" content_html=egypt_access_html %}
+</div>
 
 #### Contatos úteis e emergência
 
