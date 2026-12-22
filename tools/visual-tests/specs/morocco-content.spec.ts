@@ -47,7 +47,7 @@ test('Morocco: rendered content matches the five visit-group contract', async ({
     casablanca: 1,
   };
   for (const [id, count] of Object.entries(expectedTransportCards)) {
-    await expect(page.locator('#visit-groups-panel-' + id + ' .transport-card')).toHaveCount(count);
+    await expect(page.locator('#visit-groups-panel-' + id + ' .transport-card, #visit-groups-panel-' + id + ' .transport-comparison')).toHaveCount(count);
   }
 
   for (const id of ['marrakech', 'fes', 'rabat', 'casablanca']) {
