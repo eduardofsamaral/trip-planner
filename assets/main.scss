@@ -1232,7 +1232,8 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   border-radius: 11px;
   background: #fffefa;
 }
-.transport-option--preferred, .transport-option--reference { border-color: var(--ds-primitive-color-border-strong); background: var(--ds-primitive-color-surface-success); }
+ .transport-option--preferred { border-color: var(--ds-primitive-color-border-strong); background: var(--ds-primitive-color-surface-success); }
+.transport-option--reference { border-color: var(--ds-primitive-color-border-progress); background: var(--ds-primitive-color-surface-progress); }
 .transport-option--conditional, .transport-option--unconfirmed { border-color: var(--ds-primitive-color-border-warning); background: var(--ds-primitive-color-surface-warning); }
 .transport-option--not_recommended, .transport-option--not_approved { border-color: var(--ds-primitive-color-border-danger); background: var(--ds-primitive-color-surface-danger); }
 .transport-option--alternative { border-color: var(--ds-primitive-color-border-neutral); background: var(--ds-semantic-color-surface-card); }
