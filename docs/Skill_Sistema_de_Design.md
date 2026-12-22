@@ -467,6 +467,11 @@ O contrato visual deve manter alinhamento central, espaçamento interno consiste
 
 **Histórico:** **1.8 — 18/12/2026:** define critérios semânticos para a seleção de `InfoSection` `default` e `highlight`.
 
+**PracticalInfoCard e EmergencyContact**
+- PracticalInfoCard usa a superfície e tipografia já definidas para cards práticos, sem criar tokens ou variantes locais. O ícone é decorativo; título e conteúdo são obrigatórios; a grade preserva uma coluna em telas estreitas.
+- EmergencyContact reutiliza a composição visual de contatos do piloto Egito, com nome, número/canal, cobertura e nota; contatos consulares recebem largura total. Não colorir por nível de urgência nem ocultar divergências de fonte.
+- Ambos devem manter tokens semânticos, quebra de texto, ordem de leitura e foco/links acessíveis.
+
 **Alert**
 - Usar `components/alert.html` para painéis de condição, restrição e risco.
 - A camada de domínio determina se a situação é neutra, warning ou critical e fornece título/conteúdo; Alert apenas apresenta esses dados.
