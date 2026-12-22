@@ -2456,6 +2456,7 @@ Reconfirmar regras com autoridades e companhia aérea antes da viagem.
   {% include trip/emergency-contact.html icon="ℹ️" name="Ministério do Turismo e Antiguidades" number="19654" coverage="Reclamações sobre serviços e locais turísticos" %}
   <h5 class="emergency-contacts__group">Assistência consular brasileira</h5>
   {% include trip/emergency-contact.html kind="consular" icon="🇧🇷" name="Embaixada do Brasil no Cairo" number="Portal consular oficial" url="https://ec-cairo.itamaraty.gov.br/" coverage="Agendamento e orientações; confirmar contato de plantão antes da viagem" %}
+  {% include trip/emergency-contact.html kind="consular" icon="🇧🇷" name="Plantão Consular do Itamaraty · Brasil" number="+55 61 98260-0610" coverage="Emergências consulares graves e imediatas, fora do horário comercial" note="Não substitui os serviços locais nem o atendimento da Embaixada no Cairo. DAC: dac@itamaraty.gov.br." %}
 </div>
 
 Guardar os números offline e nos telefones dos dois viajantes. Em emergência, acionar primeiro o serviço local adequado, depois o seguro e a Embaixada quando houver necessidade consular. Reconfirmar números e canais antes do embarque.
@@ -2484,6 +2485,7 @@ Guardar os números offline e nos telefones dos dois viajantes. Em emergência, 
 - [Governo dos Estados Unidos — aviso de viagem ao Egito](https://travel.state.gov/en/international-travel/travel-advisories/egypt.html): números locais 122 (polícia), 123 (ambulância), 126 (Polícia Turística) e 19654 (reclamações turísticas), além de riscos de assédio, golpes e limitações de atendimento médico em áreas remotas.
 - [GOV.UK — Egypt: emergency services](https://www.gov.uk/foreign-travel-advice/egypt/getting-help): confirma polícia 122, ambulância 123, bombeiros 180 e polícia turística 126.
 - [Experience Egypt — Useful Information](https://www.experienceegypt.eg/en/UsefulInfo): números de polícia turística 126, ambulância 123, bombeiros 180 e atendimento turístico 19654.
+- [Ministério da Justiça — orientações para brasileiros no exterior](https://www.gov.br/mj/pt-br/assuntos/sua-protecao/trafico-de-pessoas/publicacoes-1/OrientacaoTrabalhoExterior_preview_062.pdf#page=19): informa o plantão consular do Itamaraty (+55 61 98260-0610), restrito a emergências graves que exigem atuação imediata.
 - [Governo do Reino Unido — segurança no Egito](https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security): assédio, cautela com deslocamentos noturnos, golpes em áreas turísticas e restrições regionais.
 - [Embaixada do Brasil no Cairo — e-Consular](https://ec-cairo.itamaraty.gov.br/): canal oficial de serviços consulares; confirmar contatos de emergência antes da viagem.
 
