@@ -144,7 +144,9 @@ test('Egypt day-trip transport is integrated in the visit card with semantic tag
   }
   // Frequency is only meaningful for the public-transport alternative here.
   await expect(comparison.locator('.atlas-chip[aria-label^="Frequência:"]')).toHaveCount(1);
-  await expect(comparison.locator('.atlas-chip__label')).toBeHidden();
+  const visualLabels = comparison.locator('.atlas-chip__label');
+  await expect(visualLabels).toHaveCount(9);
+  for (let i = 0; i < 9; i++) await expect(visualLabels.nth(i)).toBeHidden();
   const expectedIcons = [
     ['credit-card.svg', 'armchair.svg', 'shield-alert.svg'],
     ['credit-card.svg', 'armchair.svg', 'shield-alert.svg'],
