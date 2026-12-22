@@ -139,11 +139,11 @@ test('Egypt day-trip transport is integrated in the visit card with semantic tag
   const facts = comparison.locator('.transport-option__facts');
   await expect(facts).toHaveCount(4);
   await expect(facts.locator('.atlas-chip')).toHaveCount(13);
-  for (const label of ['Custo', 'Conforto', 'Conexões e risco']) {
-    await expect(comparison.getByText(label, { exact: true })).toHaveCount(4);
+  for (const label of ['Custo:', 'Conforto:', 'Conexões e risco:']) {
+    await expect(comparison.locator('.atlas-chip__label').getByText(label, { exact: true })).toHaveCount(4);
   }
   // Frequency is only meaningful for the public-transport alternative here.
-  await expect(comparison.getByText('Frequência', { exact: true })).toHaveCount(1);
+  await expect(comparison.locator('.atlas-chip__label').getByText('Frequência:', { exact: true })).toHaveCount(1);
   const expectedIcons = [
     ['credit-card.svg', 'armchair.svg', 'shield-alert.svg'],
     ['credit-card.svg', 'armchair.svg', 'shield-alert.svg'],
