@@ -22,7 +22,10 @@ def test_empty_transport_criteria_are_omitted_including_their_container():
     for label, icon in (("Custo", "credit-card.svg"), ("Conforto", "armchair.svg"), ("Frequência", "calendar-check.svg"), ("Conexões e risco", "shield-alert.svg")):
         assert f'label="{label}"' in TRANSPORT
         assert f'/assets/icons/{icon}' in TRANSPORT
-    assert 'include.show_label == true' in (ROOT / "_includes" / "components" / "chip.html").read_text(encoding="utf-8")
+    assert "hide_label=true" in TRANSPORT
+    assert ".transport-option__facts .transport-option__fact" in SCSS
+    assert "background: transparent" in SCSS
+    assert ".transport-option__facts .atlas-chip__label { display: none; }" in SCSS
 
 
 def test_visit_transport_comparison_is_nested_in_visit_card_without_duplicate_route_indicators():
