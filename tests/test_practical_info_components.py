@@ -18,6 +18,14 @@ def test_both_pilots_use_shared_practical_and_emergency_components():
         assert 'include components/alert.html severity="warning"' in trip
 
 
+def test_egypt_contacts_include_fire_and_keep_only_shared_component_markup():
+    egypt = read("trips/egito.md")
+    assert 'number="180"' in egypt
+    assert "Apoio turístico e polícia turística" in egypt
+    assert "Assistência consular brasileira" in egypt
+    assert '<article class="emergency-contact"' not in egypt
+
+
 def test_emergency_contact_component_has_named_fields_and_accessible_order():
     component = read("_includes/trip/emergency-contact.html")
     assert 'class="emergency-contact' in component
