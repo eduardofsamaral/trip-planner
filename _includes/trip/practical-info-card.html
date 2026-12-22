@@ -1,8 +1,7 @@
-{%- assign card = include.card -%}
 <article class="practical-card">
   <div class="practical-card__header">
-    {% if card.icon %}<span class="practical-card__icon" aria-hidden="true">{{ card.icon | escape }}</span>{% endif %}
-    <h5>{{ card.title | escape }}</h5>
+    {% if include.icon %}<span class="practical-card__icon" aria-hidden="true">{{ include.icon | escape }}</span>{% endif %}
+    <h5>{{ include.title | escape }}</h5>
   </div>
-  <div class="practical-card__content">{{ card.content_html }}</div>
+  <div class="practical-card__content">{{ include.content_html }}</div>
 </article>
