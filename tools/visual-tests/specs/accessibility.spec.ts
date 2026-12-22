@@ -178,7 +178,7 @@ test('Egypt and Morocco: all six trip indicators and public budget summaries are
       }), visualProperties);
     const financialSignature = await financial.evaluate((node, properties) => {
       const style = getComputedStyle(node);
-      return Object.fromEntries(properties.map((property) => [property, style[property]]));
+      return Object.fromEntries(properties.map((property) => [property, style.getPropertyValue(property)]));
     }, visualProperties);
     for (const signature of generalSignatures) {
       expect(financialSignature).toEqual(signature);
