@@ -533,10 +533,6 @@ transfers:
 ---
 <!-- PUBLIC:START -->
 
-## Visão geral da viagem
-
-### Época recomendada
-
 **Período principal:** outono de 2027, preferencialmente outubro. **Alternativa:** abril–maio de 2027. Não há vantagem de preço comprovada.
 
 ## Cidades-base e circuito
