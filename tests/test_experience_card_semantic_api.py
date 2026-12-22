@@ -61,7 +61,8 @@ def test_experience_card_renderer_consumes_only_semantic_api():
     assert '"duration|opening_hours|best_time|admission|access|physical_effort"' in component
     assert "current_indicator_id == wanted_indicator_id" in component
     assert "include components/indicator.html" in component
-    assert "state=current_indicator_state" in component
+    assert "current_indicator_state" not in component
+    assert 'when "state"' not in component
     assert "include[content_key]" in component
     assert "stat1_" not in component and "detail1_" not in component
 
