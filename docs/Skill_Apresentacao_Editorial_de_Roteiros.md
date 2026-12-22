@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.85
+**Versão:** 5.86
 
 ## Contrato universal — aplicação obrigatória em todos os roteiros
 
@@ -51,8 +51,8 @@ Esta etapa é um gate de qualidade, não uma recomendação opcional. Deve ser c
 Usar a progressão editorial comum como referência, adaptando-a apenas quando a função do conteúdo justificar:
 
 1. Abertura: título, subtítulo, resumo curto, estado e galeria.
-2. Visão geral: época recomendada e comparativo sazonal, quando realmente decisório; indicadores essenciais e mapa/rota, sem repetir dados em parágrafos.
-3. Agrupamentos de visita: cidades-base e circuitos itinerantes, com navegação e subseções locais consistentes.
+2. Síntese inicial: decisão, época recomendada e comparativo sazonal, quando realmente decisórios; indicadores essenciais e mapa/rota, sem repetir dados em parágrafos. A visão geral é uma função editorial, não um heading obrigatório: não renderizar “Visão geral da viagem” apenas para nomear o início do conteúdo nem “Época recomendada” como subtítulo isolado de um resumo curto.
+3. Agrupamentos de visita: cidades-base e circuitos itinerantes, com navegação e subseções locais consistentes. Quando houver tabs, não inserir heading genérico antes delas; a navegação e os títulos dos painéis já identificam os agrupamentos, e o tipo (cidade-base ou circuito itinerante) deve aparecer no cabeçalho de cada painel.
 4. Planejamento operacional: calendário/linha do tempo, mapas complementares e transportes.
 5. Custos: orçamento global e condições financeiras, sem repetir o estado orçamentário em vários painéis.
 6. Preparação: documentos, entrada, segurança, saúde, contatos e contingências.
@@ -1617,3 +1617,9 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - Define nomenclatura e níveis semânticos idênticos para a linha do tempo, mapas e grupos de transportes de Egito e Marrocos.
 - Proíbe numeração, duração e qualificadores nos headings canônicos; essas informações permanecem no conteúdo e nos componentes.
 - Exige teste estrutural da sequência e dos níveis no Markdown e no DOM publicado.
+
+### 5.86 — 22/12/2026: abertura concisa e navegação de agrupamentos
+
+- Remove headings genéricos que apenas nomeiam o início da visão geral ou repetem o contexto das tabs.
+- Preserva o período principal, a alternativa sazonal e as ressalvas no conteúdo, sem subtítulo isolado para um resumo curto.
+- Define que tabs e cabeçalhos dos painéis identificam cidades-base e circuitos itinerantes, sem heading adicional antes da navegação.
