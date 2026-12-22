@@ -13,7 +13,7 @@ def test_both_pilots_use_shared_practical_and_emergency_components():
     for trip in (egypt, morocco):
         assert "trip/practical-info-card.html" in trip
         assert "trip/emergency-contact.html" in trip
-        assert 'class="emergency-contacts"' in trip
+        assert 'class="emergency-contacts" role="group"' in trip
         assert "Informações práticas e contingências" in trip
         assert 'include components/alert.html severity="warning"' in trip
 
