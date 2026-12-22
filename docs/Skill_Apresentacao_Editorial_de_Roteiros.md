@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.85
+**Versão:** 5.86
 
 ## Contrato universal — aplicação obrigatória em todos os roteiros
 
@@ -1625,3 +1625,11 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - Define nomenclatura e níveis semânticos idênticos para a linha do tempo, mapas e grupos de transportes de Egito e Marrocos.
 - Proíbe numeração, duração e qualificadores nos headings canônicos; essas informações permanecem no conteúdo e nos componentes.
 - Exige teste estrutural da sequência e dos níveis no Markdown e no DOM publicado.
+
+
+### 5.86 — 21/12/2026: informações práticas, VisaCard e contatos de emergência
+
+- Formaliza o link opcional de procedimento oficial no VisaCard, sem substituir fonte, data, estado ou reconfirmação.
+- Introduz PracticalInfoCard para orientações temáticas e EmergencyContact para contatos nacionais, locais e consulares.
+- Exige alertas com escopo, severidade, data e fonte; divergências de discagem não podem ser explicadas por inferência.
+- Evita checklist de segurança independente quando suas ações já pertencem a seções operacionais específicas.
