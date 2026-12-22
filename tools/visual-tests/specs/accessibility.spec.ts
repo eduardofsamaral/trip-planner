@@ -156,25 +156,25 @@ test('Egypt and Morocco: all six trip indicators and public budget summaries are
     await expect(financial).toHaveCount(1);
 
     const visualProperties = [
-      'backgroundColor',
-      'borderTopColor',
-      'borderTopStyle',
-      'borderTopWidth',
-      'borderRadius',
-      'paddingTop',
-      'paddingRight',
-      'paddingBottom',
-      'paddingLeft',
-      'fontFamily',
-      'fontSize',
-      'fontWeight',
-      'lineHeight',
+      'background-color',
+      'border-top-color',
+      'border-top-style',
+      'border-top-width',
+      'border-radius',
+      'padding-top',
+      'padding-right',
+      'padding-bottom',
+      'padding-left',
+      'font-family',
+      'font-size',
+      'font-weight',
+      'line-height',
       'color',
     ];
     const generalSignatures = await generalFacts.evaluateAll((nodes, properties) =>
       nodes.map((node) => {
         const style = getComputedStyle(node);
-        return Object.fromEntries(properties.map((property) => [property, style[property]]));
+        return Object.fromEntries(properties.map((property) => [property, style.getPropertyValue(property)]));
       }), visualProperties);
     const financialSignature = await financial.evaluate((node, properties) => {
       const style = getComputedStyle(node);
