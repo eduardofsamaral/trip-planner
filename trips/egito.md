@@ -104,6 +104,8 @@ visa_status:
   source_url: "https://www.visa2egypt.gov.eg/eVisa/FAQ"
   checked_at: "15/12/2026"
   reconfirmation: "Reconfirmar elegibilidade, tarifa, documentos e prazo no portal oficial antes de solicitar e antes do embarque."
+  procedure_label: "Solicitar e consultar o e-Visa no portal oficial"
+  procedure_url: "https://visa2egypt.gov.eg/"
 facts:
   - key: "duration"
     label: "Duração total"
@@ -2457,9 +2459,12 @@ Reconfirmar regras com autoridades e companhia aérea antes da viagem.
 #### Contatos úteis e emergência
 
 <div class="emergency-contacts" aria-label="Contatos de emergência no Egito">
-  <article class="emergency-contact">
-    <span class="emergency-contact__icon" aria-hidden="true">🚔</span>
-    <div><h5>Polícia</h5><strong>122</strong><p>Emergência policial local</p></div>
+  {% include trip/emergency-contact.html icon="🚔" name="Polícia" number="122" coverage="Emergência policial local" %}
+  {% include trip/emergency-contact.html icon="🚑" name="Ambulância" number="123" coverage="Emergência médica" %}
+  {% include trip/emergency-contact.html icon="🛡️" name="Polícia turística" number="126" coverage="Ocorrências e apoio a visitantes" %}
+  {% include trip/emergency-contact.html icon="ℹ️" name="Ministério do Turismo e Antiguidades" number="19654" coverage="Reclamações sobre serviços e locais turísticos" %}
+  {% include trip/emergency-contact.html kind="consular" icon="🇧🇷" name="Embaixada do Brasil no Cairo" number="Portal consular oficial" url="https://ec-cairo.itamaraty.gov.br/" coverage="Agendamento e orientações; confirmar contato de plantão antes da viagem" %}
+</div>
   </article>
   <article class="emergency-contact">
     <span class="emergency-contact__icon" aria-hidden="true">🚑</span>
