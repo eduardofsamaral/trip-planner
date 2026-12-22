@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.89
+**Versão:** 5.90
 
 ## Contrato universal — aplicação obrigatória em todos os roteiros
 
@@ -1648,12 +1648,18 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 ### 5.87 — 22/12/2026: comparação de transporte e semântica das etiquetas
 
 - Alternativas de transporte associadas a bate-voltas integram o próprio VisitCard, após a síntese logística e antes dos detalhes expansíveis, seguindo a composição visual de Transporte do circuito. O percurso do cabeçalho já informa origem e destino; não repetir esses dados em indicadores. Manter indicadores de duração e modalidade de referência.
-- Critérios de comparação só são renderizados quando possuem valor não vazio. Custo, conforto, frequência e risco são critérios, não indicadores obrigatórios nem linhas vazias.
+- Critérios de comparação são opcionais e só aparecem quando ajudam a decidir entre modalidades. Quando houver dado relevante, apresentá-lo como chip compacto com rótulo visível, valor e ícone semanticamente correspondente: custo (credit-card), conforto (armchair), frequência/agenda (calendar-check) e conexões/risco (shield-alert). Omitir qualquer critério sem dado útil; nunca criar chip vazio nem preencher lacunas com suposições. Diferenciar avaliação qualitativa de cotação/preço confirmado (por exemplo, “Maior desembolso · a cotar”); não inventar tarifas, frequências ou garantias. Não repetir a mesma informação nas notas.
 - Fontes e datas permanecem preservadas nos dados de origem; não são repetidas em cada alternativa como rodapé. A rastreabilidade pública deve ficar consolidada na seção de fontes do roteiro quando aplicável.
 - Etiquetas de recomendação recebem variantes visuais semanticamente distintas para preferencial, referência, alternativa, condicional e não recomendada. A cor nunca substitui o rótulo textual.
 - Estados operacionais de conectores entre bases/circuitos permanecem distintos da recomendação e usam variantes próprias (referência, em avaliação, pendente).
 - Validar as variantes no DOM, contraste, responsividade e ausência de campos vazios.
 
+
+### 5.90 — 22/12/2026: critérios de transporte em chips semânticos
+
+- Critérios de comparação relevantes passam a chips com rótulo visível, valor e ícone específico para custo, conforto, frequência e risco.
+- Critérios sem informação útil continuam omitidos; avaliações relativas são identificadas como qualitativas e não se confundem com cotações.
+- Validar a semântica dos ícones, a legibilidade dos rótulos e a omissão de campos irrelevantes.
 
 ### 5.89 — 22/12/2026: chips semânticos e ícones estáveis no VisitCard
 

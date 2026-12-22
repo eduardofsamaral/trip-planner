@@ -134,11 +134,21 @@ test('Egypt day-trip transport is integrated in the visit card with semantic tag
   await expect(comparison).toHaveCount(1);
   const options = comparison.locator('.transport-option');
   await expect(options).toHaveCount(4);
-  // Saqqara options have duration and notes, but no values for these four criteria.
-  // Their labels and the facts container must therefore be absent from rendered HTML.
-  await expect(comparison.locator('.transport-option__facts')).toHaveCount(0);
+  // Saqqara has relevant qualitative assessments for all four criteria.
+  // They must render as labelled chips, with a purpose-matched icon per criterion.
+  const facts = comparison.locator('.transport-option__facts');
+  await expect(facts).toHaveCount(4);
+  await expect(facts.locator('.atlas-chip')).toHaveCount(16);
   for (const label of ['Custo', 'Conforto', 'Frequência', 'Conexões e risco']) {
-    await expect(comparison.getByText(label, { exact: true })).toHaveCount(0);
+    await expect(comparison.getByText(label, { exact: true })).toHaveCount(4);
+  }
+  const expectedIcons = ['credit-card.svg', 'armchair.svg', 'calendar-check.svg', 'shield-alert.svg'];
+  for (let i = 0; i < 4; i++) {
+    const chips = facts.nth(i).locator('.atlas-chip');
+    await expect(chips).toHaveCount(4);
+    for (let j = 0; j < 4; j++) {
+      await expect(chips.nth(j).locator('img')).toHaveAttribute('src', new RegExp(expectedIcons[j]));
+    }
   }
   const preferred = comparison.locator('.transport-option--preferred');
   await expect(preferred).toHaveCount(1);

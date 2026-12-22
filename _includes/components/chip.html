@@ -2,6 +2,6 @@
 {%- assign chip_value = include.value | default: "" -%}
 <span class="atlas-chip {{ include.class | default: '' | escape }}" role="group" aria-label="{% if chip_label != blank %}{{ chip_label | escape }}: {% endif %}{{ chip_value | escape }}"{% if chip_label != blank %} title="{{ chip_label | escape }}"{% endif %}>
   {%- if include.icon -%}<img class="atlas-chip__icon" src="{{ include.icon | relative_url }}" alt="" aria-hidden="true" loading="lazy">{%- endif -%}
-  {%- if chip_label != blank and include.hide_label != true and include.icon == blank -%}<strong class="atlas-chip__label">{{ chip_label | escape }}:</strong>{%- endif -%}
+  {%- if chip_label != blank and include.hide_label != true -%}{%- if include.icon == blank or include.show_label == true -%}<strong class="atlas-chip__label">{{ chip_label | escape }}:</strong>{%- endif -%}{%- endif -%}
   <span class="atlas-chip__value">{{ chip_value | escape }}</span>
 </span>
