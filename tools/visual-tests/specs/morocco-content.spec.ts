@@ -21,12 +21,12 @@ test('Morocco: rendered content matches the five visit-group contract', async ({
   // Six cards belong to the five visit groups (Fez has two: local mobility + Meknes/Volubilis).
   // Three additional cards belong to the cross-base transport comparison: the Atlas–Saara circuit
   // and the two ONCF legs. Keep these scopes separate so global totals do not conflate their roles.
-  const visitGroupTransportCards = page.locator('.trip-city-navigation .transport-card');
+  const visitGroupTransportCards = page.locator('.trip-city-navigation .transport-card, .trip-city-navigation .transport-comparison');
   await expect(visitGroupTransportCards).toHaveCount(6);
-  const crossBaseTransportTitles = await page.locator('.transport-card').evaluateAll(cards =>
+  const crossBaseTransportTitles = await page.locator('.transport-card, .transport-comparison').evaluateAll(cards =>
     cards
       .filter(card => !card.closest('.trip-city-navigation'))
-      .map(card => card.querySelector('.transport-card__heading h5')?.textContent?.trim())
+      .map(card => card.querySelector('.transport-card__heading h5, .transport-comparison__heading h4')?.textContent?.trim())
   );
   expect(crossBaseTransportTitles).toEqual([
     'Marrakech → Fez via Alto Atlas e Saara',
@@ -57,7 +57,7 @@ test('Morocco: rendered content matches the five visit-group contract', async ({
 
   const dayTrip = page.locator('#visit-groups-panel-fes #meknes-volubilis-visit');
   await expect(dayTrip).toHaveCount(1);
-  await expect(dayTrip.locator('.transport-card')).toHaveCount(1);
+  await expect(dayTrip.locator('.transport-card, .transport-comparison')).toHaveCount(1);
 });
 
 test('Morocco: attraction images have meaningful alt text and visible credits', async ({ page }) => {
