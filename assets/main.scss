@@ -1804,7 +1804,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 .emergency-contact__note { color: var(--ds-semantic-color-text-secondary); }
 .emergency-contact--embassy { grid-column: 1 / -1; }
 .visa-card__procedure { margin: var(--ds-semantic-space-sm) 0 0; font-size: var(--ds-semantic-font-size-sm); font-weight: var(--ds-semantic-font-weight-semibold); }
-.visa-card__procedure a { font-weight: var(--ds-semantic-font-weight-bold); }
+.visa-card__procedure a { font-weight: var(--ds-semantic-font-weight-semibold); }
 @media (max-width: 640px) {
   .practical-grid, .emergency-contacts { grid-template-columns: 1fr; }
   .practical-card { padding: .85rem; }
