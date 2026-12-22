@@ -165,9 +165,9 @@ def validate(path):
         node for node in descendants(emergency_groups[0], "article")
         if has_class(node, "emergency-contact")
     ]
-    if len(emergency_cards) != 6:
+    if len(emergency_cards) != 7:
         raise ValueError(
-            "esperados seis contatos úteis (três serviços de emergência, dois de apoio turístico + Embaixada); "
+            "esperados sete contatos úteis (cinco serviços locais + dois canais consulares); "
             f"encontrados {len(emergency_cards)}"
         )
 
