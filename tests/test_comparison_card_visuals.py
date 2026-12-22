@@ -4,7 +4,7 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SCSS = (ROOT / "assets" / "main.scss").read_text(encoding="utf-8")
+SCSS = (ROOT / "assets" / "main.scss").read_text(encoding="utf-8") + (ROOT / "_sass" / "components" / "_transport-comparison.scss").read_text(encoding="utf-8")
 STAY = (ROOT / "_includes" / "trip" / "stay-card.html").read_text(encoding="utf-8")
 REGION = (ROOT / "_includes" / "trip" / "region-card.html").read_text(encoding="utf-8")
 INDICATOR = (ROOT / "_includes" / "components" / "indicator.html").read_text(encoding="utf-8")
