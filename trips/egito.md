@@ -2391,15 +2391,13 @@ A faixa principal corresponde à estimativa de planejamento apresentada no resum
 ### 16. Documentos, vistos e regras de entrada
 
 #### Entrada e procedimento — brasileiros
-O painel de visto acima concentra a modalidade, a tarifa publicada, a validade mínima do passaporte e os documentos de entrada. Esta seção complementa o resumo com o procedimento e o checklist. O e-Visa deve ser solicitado exclusivamente pelo [portal oficial do Egito](https://visa2egypt.gov.eg/); elegibilidade e tarifa devem ser reconfirmadas antes da solicitação. A emissão do e-Visa não garante admissão no país.
+O VisaCard acima concentra a modalidade, a tarifa publicada, a validade mínima do passaporte e os documentos de entrada, além do link oficial para solicitar o e-Visa. A elegibilidade e a tarifa devem ser reconfirmadas antes da solicitação. A emissão do e-Visa não garante admissão no país.
 
 #### Checklist de documentos
-- [ ] Passaporte com pelo menos seis meses de validade a partir da chegada.
-- [ ] e-Visa aprovado e impresso, se aplicável.
-- [ ] Passagens de saída.
-- [ ] Comprovantes/dados das hospedagens.
-- [ ] Seguro-viagem e contatos de assistência.
-- [ ] Cópias digitais e impressas dos documentos.
+- [ ] Conferir a validade do passaporte conforme o requisito indicado no VisaCard.
+- [ ] Solicitar o e-Visa pelo portal oficial e guardar a autorização aprovada/ impressa, quando exigida.
+- [ ] Separar passagem de saída, dados das hospedagens e seguro-viagem.
+- [ ] Guardar cópias digitais e impressas dos documentos e contatos de assistência.
 
 Reconfirmar regras com autoridades e companhia aérea antes da viagem.
 
