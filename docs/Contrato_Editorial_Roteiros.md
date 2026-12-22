@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 1.10  
+**Versão:** 1.9  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -159,7 +159,7 @@ A estrutura deve permitir compreender a proposta, a rota, as principais experiê
 - **Parada de passagem:** localidade visitada durante o deslocamento entre agrupamentos; permanece associada à etapa ou trecho correspondente, sem ganhar tab própria.
 - **Conteúdo transversal:** informações aplicáveis a várias bases/circuitos ou ao percurso inteiro permanecem fora dos painéis locais, em seção compartilhada.
 
-Quando a rota-base tiver dois ou mais agrupamentos principais, apresentá-los em **um único conjunto de tabs de primeiro nível**, na ordem real do percurso. Cidades-base e circuitos itinerantes podem coexistir nesse conjunto. Não criar tabs aninhadas para categorias de conteúdo nem incluir conexões técnicas apenas para completar a navegação. A própria navegação e os títulos dos painéis identificam os agrupamentos; não adicionar um heading genérico antes das tabs (por exemplo, “Cidades-base e circuito” ou “Roteiro por cidade-base”). O tipo de cada agrupamento é informado no cabeçalho do painel, sem forçar o rótulo de cidade-base sobre circuitos itinerantes.
+Quando a rota-base tiver dois ou mais agrupamentos principais, apresentá-los em **um único conjunto de tabs de primeiro nível**, na ordem real do percurso. Cidades-base e circuitos itinerantes podem coexistir nesse conjunto. Não criar tabs aninhadas para categorias de conteúdo nem incluir conexões técnicas apenas para completar a navegação.
 
 As tabs compartilham o mesmo contrato visual, interação, hierarquia e acessibilidade. O cabeçalho de cada painel mantém apresentação equivalente — identificação do agrupamento, título, descrição/função e metadado de permanência ou percurso — mas os metadados e o conteúdo são específicos do tipo. Não forçar uma cidade-base a exibir dados de circuito, nem um circuito a simular uma cidade-base.
 
@@ -278,7 +278,7 @@ Conteúdo transversal só existe quando comparar, orientar ou estabelecer uma co
 
 #### 3.5.6 Visão geral e não duplicação
 
-A visão geral responde por que, quando e em que configuração a viagem faz sentido. Pode conter resumo executivo, decisão/atratividade, época recomendada, comparativo sazonal, viabilidade e indicadores essenciais, conforme evidência e utilidade. É uma função editorial, não um heading obrigatório: não renderizar “Visão geral da viagem” apenas para nomear o início do conteúdo. Quando o período principal, a alternativa sazonal e a ressalva de preço couberem em um resumo curto, preservar o conteúdo sem criar um subtítulo isolado “Época recomendada”; headings sazonais só devem existir quando delimitarem uma subseção substantiva.
+A Visão geral responde por que, quando e em que configuração a viagem faz sentido. Pode conter resumo executivo, decisão/atratividade, época recomendada, comparativo sazonal, viabilidade e indicadores essenciais, conforme evidência e utilidade.
 
 Não reproduzir fichas de atrações/restaurantes/hospedagens, distribuição detalhada de noites, cronograma, logística completa ou orçamento discriminado quando esses conteúdos tiverem local próprio. Indicadores, mapas e componentes devem sintetizar, não replicar explicações. Cada repetição precisa ter finalidade diferente e agregar informação necessária.
 
@@ -427,8 +427,6 @@ O fluxo aprovado para esta rodada é:
 3. Comparar Marrocos com Egito e corrigir o contrato se a experiência revelar lacunas reais.
 4. Após aprovação do piloto, migrar os roteiros complexos (China, Japão e Coreia) e depois os demais em ondas por maturidade.
 5. Manter roteiros apenas desejados ou em avaliação em formato proporcional ao estágio; não fabricar conteúdo para fazê-los parecer completos.
-
-**Registro de versão:** 1.10 — elimina headings genéricos redundantes na abertura e antes das tabs de agrupamentos; define que o contexto das tabs e os cabeçalhos dos painéis identificam as bases e circuitos.
 
 **Registro de versão:** 1.6 — formaliza a execução obrigatória das Skills e a evidência mínima exigida em Pull Requests, com gate automatizado de governança.
 
