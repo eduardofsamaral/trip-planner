@@ -33,4 +33,7 @@
     <span> · Consulta: {{ visa.checked_at | escape }}</span>
   </p>
   <p class="visa-card__recheck">{{ visa.reconfirmation | escape }}</p>
+  {% if visa.procedure_url and visa.procedure_label %}
+    <p class="visa-card__procedure"><a href="{{ visa.procedure_url | escape }}" target="_blank" rel="noopener noreferrer">{{ visa.procedure_label | escape }}</a></p>
+  {% endif %}
 </aside>
