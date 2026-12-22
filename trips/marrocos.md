@@ -2168,9 +2168,9 @@ A dispensa de visto não garante entrada automática: a decisão final é da aut
 - [ ] Passaporte válido por pelo menos 3 meses na data de entrada; idealmente 6 meses de margem.
 - [ ] Passagem de volta, reservas e endereço da primeira hospedagem acessíveis.
 
-### Segurança, saúde, cultura, contatos e contingências
+### Informações práticas e contingências
 
-O Marrocos tem grande diversidade regional, mas os costumes tendem a ser mais conservadores em medinas, vilarejos, áreas rurais e locais religiosos. A regra prática é vestir-se de forma discreta e observar como moradores e visitantes locais se vestem; não é necessário adotar vestimenta religiosa.
+{% capture morocco_culture_content %}O Marrocos tem grande diversidade regional, mas os costumes tendem a ser mais conservadores em medinas, vilarejos, áreas rurais e locais religiosos. A regra prática é vestir-se de forma discreta e observar como moradores e visitantes locais se vestem; não é necessário adotar vestimenta religiosa.
 
 **Para mulheres**
 - Em medinas e bairros tradicionais, preferir roupas leves e não muito justas, cobrindo ombros, colo e joelhos. Calças largas, saias midi/longas e blusas de manga curta ou longa são opções práticas para o calor.
@@ -2189,9 +2189,17 @@ O Marrocos tem grande diversidade regional, mas os costumes tendem a ser mais co
 - Em mesquitas, mausoléus, madraças em funcionamento e santuários, respeitar sinalização, vestimenta e áreas restritas. Tirar os sapatos quando solicitado.
 - Durante o Ramadã, evitar comer, beber ou fumar ostensivamente em público durante o dia, por respeito a quem está em jejum; confirmar horários de restaurantes, atrações e transportes.
 - Negociar preços nos souks com cordialidade. Se não houver interesse, agradecer e seguir sem se sentir obrigado a comprar.
-- Não discutir religião ou política de forma provocativa; evitar fotografar instalações militares, policiais, fronteiras, edifícios oficiais ou manifestações.
+- Não discutir religião ou política de forma provocativa; evitar fotografar instalações militares, policiais, fronteiras, edifícios oficiais ou manifestações.{% endcapture %}
+{% capture morocco_culture_html %}{{ morocco_culture_content | markdownify }}{% endcapture %}
+<div class="practical-grid" aria-label="Cultura e etiqueta no Marrocos">
+{% include trip/practical-info-card.html icon="🧭" title="Cultura e etiqueta" content_html=morocco_culture_html %}
+</div>
 
-Os avisos oficiais consultados destacam furtos em áreas turísticas, assédio a mulheres, golpes com falsos guias, riscos rodoviários, manifestações e ameaça terrorista. Na atualização de 12/12/2026, o Smartraveller mantém recomendação de cautela elevada para Marrocos e desaconselha a faixa de 40 km ao norte/oeste do Berm e as regiões a sul/leste dessa linha por risco de conflito; o roteiro-base Marrakech–Atlas–Merzouga–Fez–Rabat–Casablanca não inclui essas zonas. Não acrescentar desvios ao Saara Ocidental ou áreas de fronteira sem nova avaliação oficial. A França atualizou sua orientação de segurança em 18/11/2026 e o GOV.UK mantinha seu aviso atualizado em 10/12/2026. As avaliações são recomendações de governos estrangeiros, não garantia de segurança nem avaliação específica para viajantes brasileiros.
+{% capture morocco_travel_alert %}Os avisos oficiais consultados destacam furtos em áreas turísticas, assédio a mulheres, golpes com falsos guias, riscos rodoviários, manifestações e ameaça terrorista. Na atualização de 12/12/2026, o Smartraveller mantém recomendação de cautela elevada para Marrocos e desaconselha a faixa de 40 km ao norte/oeste do Berm e as regiões a sul/leste dessa linha por risco de conflito; o roteiro-base Marrakech–Atlas–Merzouga–Fez–Rabat–Casablanca não inclui essas zonas. Não acrescentar desvios ao Saara Ocidental ou áreas de fronteira sem nova avaliação oficial. A França atualizou sua orientação de segurança em 18/11/2026 e o GOV.UK mantinha seu aviso atualizado em 10/12/2026. As avaliações são recomendações de governos estrangeiros, não garantia de segurança nem avaliação específica para viajantes brasileiros.{% endcapture %}
+{% capture morocco_travel_alert_html %}{{ morocco_travel_alert | markdownify }}{% endcapture %}
+{% include components/alert.html severity="warning" title="Aviso de viagem · cautela elevada" content=morocco_travel_alert_html %}
+
+
 
 **Medinas, ruas e pertences**
 - Usar bolsa transversal fechada, à frente do corpo; não deixar celular, carteira ou câmera à mostra junto à rua, onde podem ser arrancados por motociclistas.
@@ -2221,13 +2229,19 @@ Os avisos oficiais consultados destacam furtos em áreas turísticas, assédio a
 - Não levar drone sem autorização prévia da autoridade aeronáutica marroquina; pode haver apreensão e multa.
 - Evitar manifestações e aglomerações políticas; acompanhar notícias locais e seguir instruções das autoridades.
 
-- Contratar seguro viagem para ambos, com despesas médicas, hospitalização, evacuação/repatriação e cobertura explícita das atividades contratadas (por exemplo, passeio de camelo, 4x4 e caminhadas). Conferir franquias e exclusões.
+{% capture morocco_health_content %}- Contratar seguro viagem para ambos, com despesas médicas, hospitalização, evacuação/repatriação e cobertura explícita das atividades contratadas (por exemplo, passeio de camelo, 4x4 e caminhadas). Conferir franquias e exclusões.
 - A publicação brasileira consultada (concluída em julho de 2020) não indicava vacina específica de entrada; isso não confirma as exigências sanitárias para 2027. Manter vacinas de rotina atualizadas e reconfirmar exigências e recomendações com autoridades sanitárias brasileiras e marroquinas antes da partida.
 - Beber água engarrafada ou tratada, higienizar as mãos e ter cuidado com alimentos crus ou mal conservados. Levar medicação pessoal em embalagem original e receita quando aplicável.
 - No deserto, usar protetor solar, óculos escuros, chapéu/lenço, hidratar-se e levar camada quente: a temperatura pode cair bastante à noite.
 - Ter um plano de dados/eSIM, mapas offline e endereços dos hotéis salvos em árabe/francês. Guardar contatos do operador, alojamentos, seguradora e representação consular brasileira.
 - Avisar familiares sobre o itinerário e combinar check-ins nos dias de deslocamento longo.
-- Em caso de roubo ou agressão, priorizar sair do local e buscar ajuda; solicitar registro policial para acionar seguro. Em caso de perda do passaporte, contatar a representação consular brasileira e a seguradora.
+- Em caso de roubo ou agressão, priorizar sair do local e buscar ajuda; solicitar registro policial para acionar seguro. Em caso de perda do passaporte, contatar a representação consular brasileira e a seguradora.{% endcapture %}
+{% capture morocco_health_html %}{{ morocco_health_content | markdownify }}{% endcapture %}
+<div class="practical-grid" aria-label="Saúde e contingências no Marrocos">
+{% include trip/practical-info-card.html icon="🩺" title="Saúde, prevenção e contingências" content_html=morocco_health_html %}
+</div>
+
+
 
 Salvar os contatos no celular e também em uma cópia offline. As fontes consultadas divergem nos números curtos: GOV.UK e Smartraveller listam **190** para polícia e **150** para ambulância/bombeiros; France Diplomatie lista **19** e **15**, respectivamente. As fontes verificadas não permitem afirmar que a diferença corresponda a telefone móvel versus fixo. Antes da viagem, reconfirmar a discagem com a hospedagem ou autoridade local; se a chamada não completar, pedir ao hotel/operador que acione o serviço.
 
