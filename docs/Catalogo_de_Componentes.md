@@ -141,6 +141,7 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Tokens:** texto, superfície de card, borda discreta, raio, espaçamento, ícone e foco.
 - **Estados/interação:** informativo, não interativo por padrão; não usar cor isolada para comunicar significado.
 - **Responsividade/acessibilidade:** permitir quebra de textos; manter leitura rótulo–valor–nota e nome acessível; ícone decorativo oculto de leitores de tela.
+- **Largura em coleção:** quando for o único indicador do contêiner, limitar a largura a 50% do espaço disponível e alinhar ao início; em coleções com múltiplos indicadores, respeitar a grade responsiva do domínio.
 - **Relações:** usado por `HighlightCard`; não é `Chip`.
 - **Contrato:** rótulo, valor e nota opcional à esquerda; ícone decorativo à direita; superfície retangular arredondada. Não usar para metadados em cápsula.
 
