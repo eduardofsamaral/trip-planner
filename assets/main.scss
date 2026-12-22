@@ -1968,6 +1968,27 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
     max-width: 100%;
   }
 }
+
+/* Em coleções com exatamente dois indicadores, evitar que cada item
+   se expanda para preencher toda a coluna. Coleções de três ou mais
+   mantêm a distribuição responsiva padrão. */
+.experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child) > .atlas-indicator {
+  width: 100%;
+  max-width: 25%;
+  justify-self: start;
+}
+
+@media (max-width: 900px) {
+  .experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child) > .atlas-indicator {
+    max-width: 50%;
+  }
+}
+
+@media (max-width: 640px) {
+  .experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child) > .atlas-indicator {
+    max-width: 100%;
+  }
+}
 .atlas-indicator__content { grid-column: 1; grid-row: 1 / span 2; display: grid; align-content: start; gap: var(--ds-semantic-space-2xs); min-width: 0; }
 .atlas-indicator__label { color: var(--ds-semantic-color-text-secondary); font-family: var(--ds-semantic-font-family-body); font-size: .68rem; font-weight: var(--ds-semantic-font-weight-extrabold); letter-spacing: var(--ds-semantic-letter-spacing-label); line-height: var(--ds-semantic-line-height-compact); text-transform: uppercase; overflow-wrap: anywhere; }
 .atlas-indicator__value { color: var(--ds-semantic-color-accent-strong); font-family: var(--ds-semantic-font-family-body); font-size: .95rem; font-weight: var(--ds-semantic-font-weight-bold); line-height: var(--ds-semantic-line-height-compact); overflow-wrap: anywhere; }

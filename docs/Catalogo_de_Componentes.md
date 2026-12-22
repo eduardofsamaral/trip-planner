@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 3.8  
+**Versão:** 3.9  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -141,7 +141,7 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Tokens:** texto, superfície de card, borda discreta, raio, espaçamento, ícone e foco.
 - **Estados/interação:** informativo, não interativo por padrão; não usar cor isolada para comunicar significado.
 - **Responsividade/acessibilidade:** permitir quebra de textos; manter leitura rótulo–valor–nota e nome acessível; ícone decorativo oculto de leitores de tela.
-- **Largura em coleção:** quando for o único indicador do contêiner, limitar a largura a 25% em desktop, 50% em tablet (até 900px) e 100% em mobile (até 640px), alinhado ao início; em coleções com múltiplos indicadores, respeitar a grade responsiva do domínio.
+- **Largura em coleção:** quando ExperienceCard contiver um ou dois indicadores, limitar cada item a 25% em desktop, 50% em tablet (até 900px) e 100% em mobile (até 640px), alinhado ao início; coleções com três ou mais itens preservam a grade responsiva atual.
 - **Relações:** usado por `HighlightCard`; não é `Chip`.
 - **Contrato:** rótulo, valor e nota opcional à esquerda; ícone decorativo à direita; superfície retangular arredondada. Não usar para metadados em cápsula.
 
@@ -531,7 +531,7 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - A tag comunica a recomendação com variante cromática semântica; somente a alternativa preferencial recebe fundo de card destacado. Todas as demais superfícies são neutras.
 
 
-### 3.8 — 22/12/2026: largura responsiva de Indicator isolado
+### 3.9 — 22/12/2026: largura responsiva para um ou dois Indicators
 
-- Define largura máxima de 25% em desktop, 50% em tablet e 100% em mobile quando Indicator for o único item de sua coleção; alinhamento ao início.
-- Coleções com múltiplos indicadores preservam a distribuição responsiva atual.
+- Define largura máxima de 25% em desktop, 50% em tablet e 100% em mobile quando ExperienceCard contém um ou dois indicadores.
+- Coleções com três ou mais itens preservam a distribuição responsiva atual.
