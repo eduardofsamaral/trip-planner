@@ -64,6 +64,13 @@ class PracticalInfoComponentTests(unittest.TestCase):
         egypt = read("trips/egito.md")
         self.assertIn('title="Saúde e prevenção"', egypt)
         self.assertIn('title="Acessibilidade e mobilidade"', egypt)
+        self.assertIn('title="Vestimenta e locais religiosos"', egypt)
+        self.assertIn('title="Costumes e horários"', egypt)
+        self.assertIn('title="Negociação e gorjetas"', egypt)
+        self.assertIn('title="Fotografia e restrições"', egypt)
+        self.assertIn('title="Segurança pessoal e cuidados operacionais"', egypt)
+        self.assertEqual(egypt.count("include trip/practical-info-card.html"), 7)
+        self.assertNotIn('<article class="practical-card">', egypt)
         self.assertIn("areia, pedra, degraus, rampas íngremes e pouca sombra", egypt)
 
     def test_consular_contacts_are_not_duplicated_outside_morocco_contact_cards(self):
