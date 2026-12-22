@@ -747,7 +747,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   line-height: var(--ds-semantic-line-height-body);
 }
 
-/* TripFact e FinancialIndicator têm contratos próprios; Indicator permanece para dados dos cards de domínio. */
+/* TripFact e FinancialIndicator têm contratos semânticos próprios e apresentação uniforme; Indicator permanece nos cards de domínio. */
 .trip-fact,
 .financial-indicator {
   display: grid;
