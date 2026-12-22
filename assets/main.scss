@@ -1768,6 +1768,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   border-radius: var(--ds-semantic-radius-md);
   background: var(--ds-semantic-color-surface-card);
 }
+.emergency-contacts__group { grid-column: 1 / -1; margin: .45rem 0 -.25rem; color: var(--ds-semantic-color-text-primary); font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-extrabold); }
 .emergency-contact__icon {
   display: grid;
   flex: 0 0 2.2rem;
