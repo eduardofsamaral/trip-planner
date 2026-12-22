@@ -1,0 +1,11 @@
+{%- assign contact = include.contact -%}
+<article class="emergency-contact{% if contact.kind == 'consular' %} emergency-contact--embassy{% endif %}">
+  {% if contact.icon %}<span class="emergency-contact__icon" aria-hidden="true">{{ contact.icon | escape }}</span>{% endif %}
+  <div>
+    <h5>{{ contact.name | escape }}</h5>
+    {% if contact.url %}<strong><a href="{{ contact.url | escape }}" target="_blank" rel="noopener noreferrer">{{ contact.number | escape }}</a></strong>
+    {% else %}<strong>{{ contact.number | escape }}</strong>{% endif %}
+    {% if contact.coverage %}<p>{{ contact.coverage | escape }}</p>{% endif %}
+    {% if contact.note %}<p class="emergency-contact__note">{{ contact.note | escape }}</p>{% endif %}
+  </div>
+</article>
