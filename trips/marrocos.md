@@ -2212,6 +2212,7 @@ Antes de contratar hospedagem ou circuito, informar os requisitos concretos e so
 - Desconfiar de pessoas que se oferecem espontaneamente para “mostrar o caminho”, dizem que a rua está fechada ou que determinada atração está fechada. Se quiser guia, contratar guia oficial credenciado pelo alojamento ou posto de turismo.
 - Confirmar o preço de táxi antes de entrar ou pedir taxímetro; conferir se o veículo é autorizado. Evitar carros sem identificação e não aceitar caronas de desconhecidos.{% endcapture %}
 {% capture morocco_medinas_html %}{{ morocco_medinas_content | markdownify }}{% endcapture %}
+<div class="practical-grid" aria-label="Segurança, leis e deslocamentos no Marrocos">
 {% include trip/practical-info-card.html icon="🧳" title="Medinas, ruas e pertences" content_html=morocco_medinas_html %}
 
 {% capture morocco_shopping_content %}**Compras, dinheiro e golpes**
@@ -2240,6 +2241,7 @@ Antes de contratar hospedagem ou circuito, informar os requisitos concretos e so
 - Evitar manifestações e aglomerações políticas; acompanhar notícias locais e seguir instruções das autoridades.{% endcapture %}
 {% capture morocco_laws_html %}{{ morocco_laws_content | markdownify }}{% endcapture %}
 {% include trip/practical-info-card.html icon="⚖️" title="Leis e restrições" content_html=morocco_laws_html %}
+</div>
 
 {% capture morocco_health_content %}- Contratar seguro viagem para ambos, com despesas médicas, hospitalização, evacuação/repatriação e cobertura explícita das atividades contratadas (por exemplo, passeio de camelo, 4x4 e caminhadas). Conferir franquias e exclusões.
 - A publicação brasileira consultada (concluída em julho de 2020) não indicava vacina específica de entrada; isso não confirma as exigências sanitárias para 2027. Manter vacinas de rotina atualizadas e reconfirmar exigências e recomendações com autoridades sanitárias brasileiras e marroquinas antes da partida.
@@ -2258,13 +2260,16 @@ Antes de contratar hospedagem ou circuito, informar os requisitos concretos e so
 Salvar os contatos no celular e também em uma cópia offline. As fontes consultadas divergem nos números curtos: GOV.UK e Smartraveller listam **190** para polícia e **150** para ambulância/bombeiros; France Diplomatie lista **19** e **15**, respectivamente. As fontes verificadas não permitem afirmar que a diferença corresponda a telefone móvel versus fixo. Antes da viagem, reconfirmar a discagem com a hospedagem ou autoridade local; se a chamada não completar, pedir ao hotel/operador que acione o serviço.
 
 <div class="emergency-contacts" aria-label="Contatos de emergência no Marrocos">
+  <h5 class="emergency-contacts__group">Emergência nacional</h5>
   {% include trip/emergency-contact.html icon="🚔" name="Polícia · referência GOV.UK e Smartraveller" number="190" coverage="Emergência policial nas cidades" note="France Diplomatie lista 19; divergência entre fontes, sem confirmação de regra móvel/fixo." %}
   {% include trip/emergency-contact.html icon="🚑" name="Ambulância e bombeiros · GOV.UK e Smartraveller" number="150" coverage="Emergência médica e incêndio" note="France Diplomatie lista 15; divergência entre fontes, sem confirmação de regra móvel/fixo." %}
   {% include trip/emergency-contact.html icon="🚓" name="Gendarmerie Royale" number="177" coverage="Estradas e áreas fora dos centros urbanos" %}
+  <h5 class="emergency-contacts__group">Contatos locais por cidade</h5>
   {% include trip/emergency-contact.html icon="🛡️" name="Polícia turística · Marrakech" number="+212 524 38 46 01" coverage="Contato local publicado por France Diplomatie" note="Alternativa publicada: +212 524 88 86 80." %}
   {% include trip/emergency-contact.html icon="🛡️" name="Brigada turística · Fez" number="+212 535 62 48 43" coverage="Contato local publicado por France Diplomatie" %}
   {% include trip/emergency-contact.html icon="🚔" name="Polícia central · Rabat" number="+212 537 72 02 31" coverage="Contato local publicado por France Diplomatie" note="Alternativa publicada: +212 537 72 02 32." %}
   {% include trip/emergency-contact.html icon="🚔" name="Polícia central · Casablanca" number="+212 522 98 98 65" coverage="Contato local publicado por France Diplomatie" %}
+  <h5 class="emergency-contacts__group">Assistência consular brasileira</h5>
   {% include trip/emergency-contact.html kind="consular" icon="🇧🇷" name="Embaixada do Brasil em Rabat · Setor Consular" number="+212 537 57 27 32" coverage="Setor Consular · consular.rabat@itamaraty.gov.br" note="Central: +212 537 57 27 30 · Plantão: +212 661 16 81 81 (somente emergências consulares graves e imediatas). Endereço: 38, rue Mohamed Bahraoui, Souissi, Rabat." %}
   {% include trip/emergency-contact.html kind="consular" icon="🇧🇷" name="Plantão Consular do Itamaraty · Brasil" number="+55 61 98260-0610" coverage="Emergências consulares fora do horário da repartição local" note="Não substitui polícia, ambulância ou bombeiros no Marrocos." %}
 </div>
@@ -2293,6 +2298,8 @@ Em qualquer ocorrência, primeiro procurar segurança e acionar o serviço local
 - [France Diplomatie — Maroc: contacts utiles (atualização de 18/11/2026)](https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-contacts-utiles)
 - [Smartraveller — Morocco: travel advice and safety (atualização de 12/12/2026)](https://www.smartraveller.gov.au/destinations/africa/morocco)
 - [U.S. Department of State — Morocco Travel Advisory e números de emergência](https://travel.state.gov/en/international-travel/travel-advisories/morocco.html)
+- [ASIRT — Road Safety Review: Morocco (2025), seção sobre acessibilidade](https://asirt-rsr-updates.s3.us-east-1.amazonaws.com/ASIRT-Morocco-144-RSR.pdf#page=6)
+- [Morocco Accessible Travel — notas de acessibilidade em Fez, Marrakech e Hassan II](https://www.moroccoaccessibletravel.com/tours/imperial-cities-tour/)
 - [Aeroporto Mohammed V / ONDA — trem até Casa Voyageurs, horários e tarifas](https://www.aeroportcasablanca.ma/en/Our-Airports/Casablanca-Mohammed-V-Airport/Access-Facilitations/By-train)
 - [Visit Marrakech — transporte urbano e aeroporto](https://www.visitmarrakech.com/en/transport)
 - [CTM — condições de transporte e bagagem](https://ctm.ma/cgv/)
