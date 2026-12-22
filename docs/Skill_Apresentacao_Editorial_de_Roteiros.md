@@ -1643,3 +1643,13 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - Introduz PracticalInfoCard para orientações temáticas e EmergencyContact para contatos nacionais, locais e consulares.
 - Exige alertas com escopo, severidade, data e fonte; divergências de discagem não podem ser explicadas por inferência.
 - Evita checklist de segurança independente quando suas ações já pertencem a seções operacionais específicas.
+
+
+### 5.87 — 22/12/2026: comparação de transporte e semântica das etiquetas
+
+- Alternativas de transporte em VisitCard são apresentadas em seção própria dentro da ficha de visita, sem uma moldura externa redundante.
+- Critérios de comparação só são renderizados quando possuem valor não vazio. Custo, conforto, frequência e risco são critérios, não indicadores obrigatórios nem linhas vazias.
+- Fontes e datas permanecem preservadas nos dados de origem; não são repetidas em cada alternativa como rodapé. A rastreabilidade pública deve ficar consolidada na seção de fontes do roteiro quando aplicável.
+- Etiquetas de recomendação recebem variantes visuais semanticamente distintas para preferencial, referência, alternativa, condicional e não recomendada. A cor nunca substitui o rótulo textual.
+- Estados operacionais de conectores entre bases/circuitos permanecem distintos da recomendação e usam variantes próprias (referência, em avaliação, pendente).
+- Validar as variantes no DOM, contraste, responsividade e ausência de campos vazios.

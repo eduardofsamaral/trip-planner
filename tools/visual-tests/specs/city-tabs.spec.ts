@@ -100,7 +100,7 @@ test('Morocco visit-group tabs: five panels, keyboard and circuit header semanti
   await expect(dayTrip).toHaveCount(1);
   await expect(dayTrip.locator('.trip-visit-chapter')).toHaveCount(1);
   await expect(dayTrip.locator('.trip-city-chapter--circuit')).toHaveCount(0);
-  await expect(dayTrip.locator('.transport-card')).toHaveCount(1);
+  await expect(dayTrip.locator('.transport-card, .transport-comparison')).toHaveCount(1);
 });
 
 test('Morocco visit-group tabs: all panels are available in print', async ({ page }) => {

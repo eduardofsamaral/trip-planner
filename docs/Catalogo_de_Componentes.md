@@ -509,3 +509,13 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 
 
 **Histórico:** **3.4 — 21/12/2026:** formaliza PracticalInfoCard e EmergencyContact como componentes de domínio reutilizáveis, com APIs e hierarquia de composição compartilhadas.
+
+
+### Comparação de transporte — padrão de composição
+
+- **Natureza:** padrão de composição dentro de VisitCard, circuitos e conectores entre cidades-base.
+- **Estrutura:** título/contexto da comparação e opções avulsas; não envolver as opções em uma segunda moldura redundante.
+- **Critérios:** duração, custo, conforto, frequência e risco/conexões aparecem somente quando houver valor concreto. Não renderizar rótulos sem valor nem criar indicadores artificiais.
+- **Etiquetas de recomendação:** preferred (positivo), reference (informativo), alternative (neutro), conditional/unconfirmed (atenção) e not_recommended/not_approved (restritivo). O texto continua obrigatório e a cor não é sinal único.
+- **Estado operacional do trecho:** independente da recomendação; usar rótulos textuais e variantes próprias para referência, em avaliação ou pendente.
+- **Fontes e consulta:** preservar no Markdown e consolidar no local de fontes do roteiro; não repetir rodapés vazios ou a mesma data em cada alternativa.

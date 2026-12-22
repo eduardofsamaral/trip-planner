@@ -4,7 +4,7 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SCSS = (ROOT / "assets" / "main.scss").read_text(encoding="utf-8")
+SCSS = (ROOT / "assets" / "main.scss").read_text(encoding="utf-8") + (ROOT / "_sass" / "components" / "_transport-comparison.scss").read_text(encoding="utf-8")
 STAY = (ROOT / "_includes" / "trip" / "stay-card.html").read_text(encoding="utf-8")
 REGION = (ROOT / "_includes" / "trip" / "region-card.html").read_text(encoding="utf-8")
 INDICATOR = (ROOT / "_includes" / "components" / "indicator.html").read_text(encoding="utf-8")
@@ -470,3 +470,22 @@ if __name__ == "__main__":
         self.assertIn('info_content_layout == "inline"', info)
         self.assertIn('if include.title and include.content_html', info)
 
+
+
+    def test_transport_recommendation_tags_use_distinct_semantic_variants(self):
+        for variant in ("preferred", "reference", "alternative", "conditional", "not_recommended"):
+            self.assertIn(f".transport-option__tag--{variant}", SCSS)
+        self.assertIn(".transport-option--not_recommended", SCSS)
+        self.assertIn(".transport-option--conditional", SCSS)
+
+    def test_transport_comparison_omits_empty_criteria_and_repeated_source_metadata(self):
+        visit = (ROOT / "_includes" / "trip" / "visit-card.html").read_text(encoding="utf-8")
+        self.assertIn(".transport-comparison__heading", SCSS)
+        self.assertIn('class="transport-comparison"', visit)
+        self.assertNotIn('class="transport-card__sources"', visit)
+
+    def test_base_transfer_statuses_have_distinct_textual_variants(self):
+        layout = (ROOT / "_layouts" / "trip.html").read_text(encoding="utf-8")
+        self.assertIn('trip-transfer__status--{{ transfer_status_variant | escape }}', layout)
+        for variant in ("preferred", "reference", "review", "pending"):
+            self.assertIn(f".trip-transfer__status--{variant}", SCSS)
