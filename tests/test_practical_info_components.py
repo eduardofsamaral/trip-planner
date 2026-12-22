@@ -22,6 +22,7 @@ def test_emergency_contact_component_has_named_fields_and_accessible_order():
     component = read("_includes/trip/emergency-contact.html")
     assert 'class="emergency-contact' in component
     assert "include.name" in component
+    assert "<h6>{{ include.name | escape }}</h6>" in component
     assert "include.number" in component
     assert "include.coverage" in component
     assert "include.note" in component
