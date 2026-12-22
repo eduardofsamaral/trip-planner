@@ -2410,26 +2410,22 @@ Reconfirmar regras com autoridades e companhia aérea antes da viagem.
 {% include components/alert.html severity="warning" title="Aviso de viagem · alto grau de cautela" content=egypt_travel_alert_html %}
 
 <div class="practical-grid" role="group" aria-label="Orientações práticas no Egito">
-{% capture egypt_dress_content %}Em mesquitas e bairros tradicionais, usar roupas discretas que cubram ombros e joelhos. Mulheres devem levar lenço para cobrir os cabelos quando exigido. Retirar os calçados quando indicado e respeitar as áreas restritas.{% endcapture %}
-{% capture egypt_dress_html %}{{ egypt_dress_content | markdownify }}{% endcapture %}
-{% include trip/practical-info-card.html icon="🕌" title="Vestimenta e locais religiosos" content_html=egypt_dress_html %}
-{% capture egypt_customs_content %}Manter discrição em demonstrações públicas de afeto e respeitar horários de oração. Durante o Ramadã, confirmar o funcionamento de atrações, restaurantes e transportes. Pedir autorização antes de fotografar pessoas; o turismo oficial exige consentimento por escrito para fotografar cidadãos egípcios. Não fotografar instalações militares, policiais ou estruturas de segurança; seguir as regras específicas de museus e sítios.{% endcapture %}
-{% capture egypt_customs_html %}{{ egypt_customs_content | markdownify }}{% endcapture %}
-{% include trip/practical-info-card.html icon="🌙" title="Costumes, horários e fotografia" content_html=egypt_customs_html %}
-{% capture egypt_tipping_content %}Combinar o preço antes de aceitar transporte, passeio, fotografia ou ajuda. Gorjetas (baksheesh) são comuns: ter notas pequenas, mas não se sentir obrigado a pagar por abordagens não solicitadas.{% endcapture %}
-{% capture egypt_tipping_html %}{{ egypt_tipping_content | markdownify }}{% endcapture %}
-{% include trip/practical-info-card.html icon="🤝" title="Negociação e gorjetas" content_html=egypt_tipping_html %}
-{% capture egypt_safety_content %}- Assédio verbal ou físico pode ocorrer, inclusive contra estrangeiras. Preferir aplicativos ou transfers confiáveis e evitar caminhadas solitárias à noite ou em sítios isolados. Se houver assédio, procurar funcionários do local ou polícia turística; a responsabilidade é de quem assedia.
-- Desconfiar de guias não solicitados e convites de desconhecidos para locais isolados; esclarecer o preço antes de aceitar qualquer serviço.
-- Separar passaporte e dinheiro reserva, contratar seguro com cobertura médica e evacuação, usar operadores verificáveis e não levar drones sem autorização. Evitar manifestações e áreas com alertas oficiais.{% endcapture %}
+{% capture egypt_culture_content %}- Em mesquitas e bairros tradicionais, use roupas discretas que cubram ombros e joelhos; leve lenço para cobrir os cabelos quando exigido e retire os calçados quando indicado.
+- Mantenha discrição em demonstrações públicas de afeto e respeite horários de oração. Durante o Ramadã, confirme o funcionamento de atrações, restaurantes e transportes.
+- Peça autorização antes de fotografar pessoas; o turismo oficial exige consentimento por escrito para fotografar cidadãos egípcios. Combine preços antes de aceitar serviços e tenha notas pequenas para gorjetas (baksheesh).{% endcapture %}
+{% capture egypt_culture_html %}{{ egypt_culture_content | markdownify }}{% endcapture %}
+{% include trip/practical-info-card.html icon="🕌" title="Cultura e etiqueta" content_html=egypt_culture_html %}
+{% capture egypt_safety_content %}- Assédio verbal ou físico pode ocorrer, inclusive contra estrangeiras. Prefira aplicativos ou transfers confiáveis e evite caminhadas solitárias à noite ou em sítios isolados. Se houver assédio, procure funcionários do local ou polícia turística; a responsabilidade é de quem assedia.
+- Desconfie de guias não solicitados e convites de desconhecidos para locais isolados; esclareça o preço antes de aceitar qualquer serviço.
+- Separe passaporte e dinheiro reserva, contrate seguro com cobertura médica e evacuação, use operadores verificáveis e não leve drones sem autorização. Evite manifestações e áreas com alertas oficiais.{% endcapture %}
 {% capture egypt_safety_html %}{{ egypt_safety_content | markdownify }}{% endcapture %}
 {% include trip/practical-info-card.html icon="🛡️" title="Segurança pessoal e cuidados operacionais" content_html=egypt_safety_html %}
-{% capture egypt_health_content %}- Consultar medicina do viajante antes da partida e levar medicamentos regulares na embalagem original, com receita quando aplicável.
-- Preferir água engarrafada lacrada e alimentos bem cozidos; higienizar as mãos. Usar protetor solar, chapéu e calçado confortável.
-- O seguro deve cobrir atendimento, hospitalização, evacuação e repatriação; confirmar exclusões e canal de assistência 24 horas.{% endcapture %}
+{% capture egypt_health_content %}- Consulte medicina do viajante antes da partida e leve medicamentos regulares na embalagem original, com receita quando aplicável.
+- Prefira água engarrafada lacrada e alimentos bem cozidos; higienize as mãos. Use protetor solar, chapéu e calçado confortável.
+- O seguro deve cobrir atendimento, hospitalização, evacuação e repatriação; confirme exclusões e canal de assistência 24 horas.{% endcapture %}
 {% capture egypt_health_html %}{{ egypt_health_content | markdownify }}{% endcapture %}
 {% include trip/practical-info-card.html icon="🩺" title="Saúde e prevenção" content_html=egypt_health_html %}
-{% capture egypt_access_content %}Sítios arqueológicos podem ter areia, pedra, degraus, rampas íngremes e pouca sombra. Consultar cada atração sobre o percurso e as barreiras antes de fechar o dia.{% endcapture %}
+{% capture egypt_access_content %}Sítios arqueológicos podem ter areia, pedra, degraus, rampas íngremes e pouca sombra. Consulte cada atração sobre o percurso e as barreiras antes de fechar o dia.{% endcapture %}
 {% capture egypt_access_html %}{{ egypt_access_content | markdownify }}{% endcapture %}
 {% include trip/practical-info-card.html icon="♿" title="Acessibilidade e mobilidade" content_html=egypt_access_html %}
 </div>
