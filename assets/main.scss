@@ -1953,8 +1953,20 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 }
 .atlas-indicator:only-child {
   width: 100%;
-  max-width: 50%;
+  max-width: 25%;
   justify-self: start;
+}
+
+@media (max-width: 900px) {
+  .atlas-indicator:only-child {
+    max-width: 50%;
+  }
+}
+
+@media (max-width: 640px) {
+  .atlas-indicator:only-child {
+    max-width: 100%;
+  }
 }
 .atlas-indicator__content { grid-column: 1; grid-row: 1 / span 2; display: grid; align-content: start; gap: var(--ds-semantic-space-2xs); min-width: 0; }
 .atlas-indicator__label { color: var(--ds-semantic-color-text-secondary); font-family: var(--ds-semantic-font-family-body); font-size: .68rem; font-weight: var(--ds-semantic-font-weight-extrabold); letter-spacing: var(--ds-semantic-letter-spacing-label); line-height: var(--ds-semantic-line-height-compact); text-transform: uppercase; overflow-wrap: anywhere; }
