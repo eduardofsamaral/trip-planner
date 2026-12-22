@@ -134,6 +134,12 @@ test('Egypt day-trip transport is integrated in the visit card with semantic tag
   await expect(comparison).toHaveCount(1);
   const options = comparison.locator('.transport-option');
   await expect(options).toHaveCount(4);
+  // Saqqara options have duration and notes, but no values for these four criteria.
+  // Their labels and the facts container must therefore be absent from rendered HTML.
+  await expect(comparison.locator('.transport-option__facts')).toHaveCount(0);
+  for (const label of ['Custo', 'Conforto', 'Frequência', 'Conexões e risco']) {
+    await expect(comparison.getByText(label, { exact: true })).toHaveCount(0);
+  }
   const preferred = comparison.locator('.transport-option--preferred');
   await expect(preferred).toHaveCount(1);
   const preferredSurface = await preferred.evaluate(el => getComputedStyle(el).backgroundColor);
