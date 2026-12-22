@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 3.6  
+**Versão:** 3.7  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -529,3 +529,9 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - `_includes/trip/transport-comparison.html` renderiza o comparativo dentro do VisitCard, seguindo a composição visual de Transporte do circuito.
 - O cabeçalho do VisitCard já apresenta o percurso completo; não repetir indicadores de origem e destino. Manter duração e modalidade de referência nos indicadores.
 - A tag comunica a recomendação com variante cromática semântica; somente a alternativa preferencial recebe fundo de card destacado. Todas as demais superfícies são neutras.
+
+
+### 3.7 — 22/12/2026: largura de Indicator isolado
+
+- Define largura máxima de 50% do contêiner quando Indicator for o único item de sua coleção; alinhamento ao início.
+- Coleções com múltiplos indicadores preservam a distribuição responsiva atual.
