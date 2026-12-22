@@ -1185,7 +1185,6 @@ id=meknes_volubilis_transport_option_02|mode=train|title=Trem ONCF + táxi/trans
 id=meknes_volubilis_transport_option_03|mode=shared_excursion|title=Excursão compartilhada organizada|status=unconfirmed|label=Disponibilidade a confirmar|notes=Pode simplificar a logística, mas não há operador nem saída confirmados neste roteiro. Verificar tamanho do grupo, pickup, ordem das visitas, tempo em cada local, ingressos, guia, preço total e cancelamento.
 {% endcapture %}
 {% capture meknes_volubilis_summary %}
-<p><strong>Dinâmica logística:</strong> Bate-volta · retorno a Fez</p>
 Bate-volta prioritário desde Fez para conhecer a cidade imperial de Meknes. Volubilis é uma extensão opcional; o trecho ferroviário chega a Meknes, enquanto a ligação rural até o sítio exige táxi, transfer ou motorista contratado.
 {% endcapture %}
 {% capture visit_meknes_volubilis_route %}
@@ -1221,18 +1220,20 @@ Bate-volta prioritário desde Fez para conhecer a cidade imperial de Meknes. Vol
   description="Visita à cidade imperial de Meknes, com retorno à mesma hospedagem em Fez; Volubilis é uma extensão opcional."
   route="Fez → Meknes → Fez (Volubilis opcional)"
   summary=meknes_volubilis_summary
-  origin="Fez"
-  destination="Meknes (Volubilis opcional)"
   duration="35–45 min até Meknes"
   duration_label="Tempo por sentido"
-  travel_mode="Motorista privado ou trem + táxi/transfer"
-  transport_options=meknes_volubilis_transport
-  transport_icon="🚆"
-  transport_context="Comparação de transporte · bate-volta de dia inteiro"
   route_content=visit_meknes_volubilis_route
   operating_conditions_content=visit_meknes_volubilis_operating
   precautions_content=visit_meknes_volubilis_precautions
   itinerary_fit_content=visit_meknes_volubilis_itinerary
+
+  transport_id="meknes-volubilis-transport"
+  travel_mode="Motorista privado ou trem + táxi/transfer"
+  travel_mode_icon="/assets/icons/car.svg"
+  transport_options=meknes_volubilis_transport
+  transport_icon="🚆"
+  transport_context="Comparação de transporte · bate-volta de dia inteiro"
+  operation_status=nil
 %}
 
 - **Essaouira desde Marrakech:** a estrada consome aproximadamente 2h30–3h por sentido; seria um dia muito longo e pouco tempo útil na cidade. Mantê-la como extensão com 2 noites, não como excursão de ida e volta.

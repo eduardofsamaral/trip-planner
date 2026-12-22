@@ -729,7 +729,6 @@ id=saqqara_transport_option_04|mode=public_transport|title=Transporte público c
 {% endcapture %}
 
 {% capture saqqara_summary %}
-<p><strong>Dinâmica logística:</strong> Bate-volta · retorno à mesma hospedagem</p>
 A necrópole de Saqqara e o Museu a Céu Aberto de Mênfis ficam ao sul do Cairo e funcionam como um circuito de dia inteiro. Saqqara exige tempo para percorrer áreas dispersas; Mênfis é uma parada menor, mas acrescenta outro ingresso e deslocamento local.
 {% endcapture %}
 {% capture visit_saqqara_memphis_route %}
@@ -767,19 +766,21 @@ A necrópole de Saqqara e o Museu a Céu Aberto de Mênfis ficam ao sul do Cairo
   description="Necrópole de Djoser e vestígios da antiga capital egípcia, desde Cairo/Gizé."
   route="Cairo/Gizé → Saqqara → Mênfis → Cairo/Gizé"
   summary=saqqara_summary
-  origin="Cairo/Gizé"
-  destination="Saqqara e Mênfis"
   duration="Cerca de 7–9 h"
   duration_label="Duração porta a porta"
-  travel_mode="Motorista privado ou excursão organizada"
-  transport_options=saqqara_transport
-  transport_icon="🚐"
-  transport_context="Comparação de transporte · circuito de dia inteiro"
   route_content=visit_saqqara_memphis_route
   alternatives_content=visit_saqqara_memphis_alternatives
   operating_conditions_content=visit_saqqara_memphis_operating
   precautions_content=visit_saqqara_memphis_precautions
   itinerary_fit_content=visit_saqqara_memphis_itinerary
+
+  transport_id="saqqara-memphis-transport"
+  travel_mode="Motorista privado ou excursão organizada"
+  travel_mode_icon="/assets/icons/car.svg"
+  transport_options=saqqara_transport
+  transport_icon="🚐"
+  transport_context="Comparação de transporte · circuito de dia inteiro"
+  operation_status=nil
 %}
 
 {% capture attraction_3_caption %}
@@ -1101,7 +1102,6 @@ id=abu_transport_option_05|mode=bus|title=Ônibus público|status=conditional|la
 {% endcapture %}
 
 {% capture abu_logistics_summary %}
-<p><strong>Dinâmica logística:</strong> Bate-volta · retorno à mesma hospedagem</p>
 Abu Simbel fica a aproximadamente **280–300 km de Aswan**. O percurso rodoviário leva cerca de **3–3,5 h por trecho**; a excursão compartilhada pesquisada anuncia aproximadamente **10 h no total**. É uma jornada longa, com saída muito cedo: reservar o dia inteiro e não combinar outra atração.
 {% endcapture %}
 {% capture visit_abu_simbel_operating %}
@@ -1130,18 +1130,19 @@ Abu Simbel fica a aproximadamente **280–300 km de Aswan**. O percurso rodoviá
   description="Templos de Ramsés II e Nefertari, a partir de Aswan."
   route="Aswan → Abu Simbel → Aswan"
   summary=abu_logistics_summary
-  origin="Aswan"
-  destination="Abu Simbel"
   duration="Cerca de 10 h"
   duration_label="Duração porta a porta"
+  operating_conditions_content=visit_abu_simbel_operating
+  precautions_content=visit_abu_simbel_precautions
+  itinerary_fit_content=visit_abu_simbel_itinerary
+
+  transport_id="abu-simbel-transport"
   travel_mode="Excursão rodoviária compartilhada"
+  travel_mode_icon="/assets/icons/bus.svg"
   transport_options=abu_transport
   transport_icon="🚌"
   transport_context="Comparação de transporte · excursão opcional de dia inteiro"
   operation_status="Operação a confirmar"
-  operating_conditions_content=visit_abu_simbel_operating
-  precautions_content=visit_abu_simbel_precautions
-  itinerary_fit_content=visit_abu_simbel_itinerary
 %}
 
 {% capture abu_caption %}
@@ -1205,7 +1206,6 @@ id=edfu_komombo_transport_option_04|mode=cruise|title=Cruzeiro pelo Nilo|status=
 {% endcapture %}
 
 {% capture edfu_komombo_summary %}
-<p><strong>Dinâmica logística:</strong> Transfer unidirecional com duas paradas</p>
 A transferência Aswan–Luxor pode ser transformada em um dia de patrimônio no caminho, visitando **Kom Ombo primeiro** e **Edfu depois**, sem regressar à cidade de origem. É uma alternativa opcional ao trem direto, não um bate-volta. A sequência preserva o sentido norte da viagem e termina na hospedagem em Luxor.
 {% endcapture %}
 
@@ -1247,19 +1247,20 @@ A transferência Aswan–Luxor pode ser transformada em um dia de patrimônio no
   description="Dois templos no percurso entre Aswan e Luxor, sem retorno à base de origem."
   route="Aswan → Kom Ombo → Edfu → Luxor"
   summary=edfu_komombo_summary
-  origin="Aswan"
-  destination="Luxor (via Kom Ombo e Edfu)"
   duration="Cerca de 7–9 h"
   duration_label="Duração porta a porta"
-  travel_mode="Transfer privado com motorista e espera"
-  transport_options=edfu_komombo_transport
-  transport_icon="🚗"
-  transport_context="Comparação de transporte · transferência entre bases com paradas"
-  operation_status="Operação e paradas a confirmar"
   route_content=visit_edfu_kom_ombo_route
   operating_conditions_content=visit_edfu_kom_ombo_operating
   precautions_content=visit_edfu_kom_ombo_precautions
   itinerary_fit_content=visit_edfu_kom_ombo_itinerary
+
+  transport_id="edfu-kom-ombo-transport"
+  travel_mode="Transfer privado com motorista e espera"
+  travel_mode_icon="/assets/icons/car.svg"
+  transport_options=edfu_komombo_transport
+  transport_icon="🚗"
+  transport_context="Comparação de transporte · transferência entre bases com paradas"
+  operation_status="Operação e paradas a confirmar"
 %}
 
 #### Gastronomia
@@ -1633,7 +1634,6 @@ id=dendera_transport_option_04|mode=public_transport|title=Transporte público i
 {% endcapture %}
 
 {% capture dendera_summary %}
-<p><strong>Dinâmica logística:</strong> Bate-volta · retorno à mesma hospedagem</p>
 Dendera é um bate-volta rodoviário desde Luxor, normalmente de meio dia longo. O Templo de Hathor merece tempo próprio para observar o salão hipostilo, os tetos astronômicos, capelas e áreas acessíveis no dia. O circuito combinado com Abydos é uma alternativa muito mais extensa, não uma extensão automática.
 {% endcapture %}
 {% capture visit_dendera_abydos_route %}
@@ -1673,20 +1673,21 @@ Reconfirmar segurança e procedimentos de autorização com o operador e autorid
   description="Templo de Hathor como visita principal; Abydos pode ser combinado apenas em uma jornada excepcionalmente longa."
   route="Luxor → Dendera → Luxor"
   summary=dendera_summary
-  origin="Luxor"
-  destination="Dendera (Abydos opcional)"
   duration="5–6 h · Dendera isolada"
   duration_label="Duração porta a porta"
-  travel_mode="Transfer privado ou excursão organizada"
-  transport_options=dendera_transport
-  transport_icon="🚗"
-  transport_context="Comparação de transporte · visita isolada ou circuito combinado"
-  operation_status="Autorizações a confirmar"
   route_content=visit_dendera_abydos_route
   alternatives_content=visit_dendera_abydos_alternatives
   operating_conditions_content=visit_dendera_abydos_operating
   precautions_content=visit_dendera_abydos_precautions
   itinerary_fit_content=visit_dendera_abydos_itinerary
+
+  transport_id="dendera-abydos-transport"
+  travel_mode="Motorista privado ou excursão organizada"
+  travel_mode_icon="/assets/icons/car.svg"
+  transport_options=dendera_transport
+  transport_icon="🚗"
+  transport_context="Comparação de transporte · visita isolada ou circuito combinado"
+  operation_status="Autorizações a confirmar"
 %}
 
 #### Gastronomia

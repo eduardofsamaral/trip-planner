@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 3.4  
+**Versão:** 3.6  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -304,7 +304,8 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 #### VisitCard — logística de visita
 - **Estado e referência:** migração da API semântica e dos pilotos Egito/Marrocos nesta PR; renderer em `_includes/trip/visit-card.html`.
 - **Finalidade/contexto:** representar logística de excursões e deslocamentos associados a uma visita, sem confundir a ficha logística com um card de atração.
-- **Campos semânticos:** origem, destino, duração com rótulo da dimensão medida, modalidade de referência e resumo. Subseções: percurso, alternativas, condições operacionais, precauções e integração ao roteiro.
+- **Campos semânticos:** percurso, duração e modalidade de referência são chips nomeados no cabeçalho, junto ao chip de percurso. `duration_label` identifica a dimensão medida e `travel_mode_icon` fornece o ícone da modalidade, sem reutilizar o ícone de percurso. Origem/destino não são indicadores nem campos posicionais. O cabeçalho controla a ordem dos chips.
+- **Subseções e ícones:** route, alternatives, operating_conditions, precautions e itinerary_fit são chaves semânticas fixas. Seus ícones são mapeados por chave, nunca pelo texto do título ou posição, e permanecem distintos dentro do card.
 - **Alternativas de transporte:** coleção nomeada com ID, modalidade, título, estado, etiqueta e notas; duração, custo/moeda, conforto, frequência, risco de conexão, fonte e data são opcionais e só aparecem quando houver dado. Não converter HTML livre em conteúdo opaco.
 - **Responsabilidades:** o componente ordena e apresenta alternativas, mas não infere custos, frequência, conforto ou confirmação. Valores desconhecidos permanecem explicitamente não confirmados ou não informados. A ficha pertence ao contexto de origem e não implica contratação.
 - **Responsividade/acessibilidade:** mantém os componentes visuais compartilhados e os detalhes agrupados por subseções; cada alternativa permanece compreensível sem depender apenas da cor.
@@ -513,9 +514,17 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 
 ### Comparação de transporte — padrão de composição
 
-- **Natureza:** padrão de composição dentro de VisitCard, circuitos e conectores entre cidades-base.
-- **Estrutura:** título/contexto da comparação e opções avulsas; não envolver as opções em uma segunda moldura redundante.
+- **Natureza:** padrão reutilizável de comparação de alternativas para bate-voltas, circuitos e deslocamentos entre cidades-base; sua posição depende do contexto de domínio.
+- **Estrutura:** no bate-volta, renderizar o comparativo dentro do VisitCard, após a síntese logística e antes dos detalhes expansíveis. Reutilizar a composição visual de Transporte do circuito sem criar uma seção irmã.
 - **Critérios:** duração, custo, conforto, frequência e risco/conexões aparecem somente quando houver valor concreto. Não renderizar rótulos sem valor nem criar indicadores artificiais.
-- **Etiquetas de recomendação:** preferred (positivo), reference (informativo), alternative (neutro), conditional/unconfirmed (atenção) e not_recommended/not_approved (restritivo). O texto continua obrigatório e a cor não é sinal único.
+- **Etiquetas de recomendação:** preferred (positivo), reference (informativo), alternative (neutro), conditional/unconfirmed (atenção) e not_recommended/not_approved (restritivo). A tag recebe cor própria, texto obrigatório e contraste acessível. Apenas a opção preferred mantém superfície de card diferenciada; as demais permanecem neutras. Cor não é sinal único.
 - **Estado operacional do trecho:** independente da recomendação; usar rótulos textuais e variantes próprias para referência, em avaliação ou pendente.
 - **Fontes e consulta:** preservar no Markdown e consolidar no local de fontes do roteiro; não repetir rodapés vazios ou a mesma data em cada alternativa.
+
+
+### VisitCard e comparação de transporte integrada
+
+- VisitCard recebe a coleção `transport_options` e os metadados de contexto, modalidade de referência e estado operacional; delega a renderização das alternativas ao include `transport-comparison.html`.
+- `_includes/trip/transport-comparison.html` renderiza o comparativo dentro do VisitCard, seguindo a composição visual de Transporte do circuito.
+- O cabeçalho do VisitCard já apresenta o percurso completo; não repetir indicadores de origem e destino. Manter duração e modalidade de referência nos indicadores.
+- A tag comunica a recomendação com variante cromática semântica; somente a alternativa preferencial recebe fundo de card destacado. Todas as demais superfícies são neutras.

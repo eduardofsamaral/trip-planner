@@ -100,7 +100,7 @@ test('Morocco visit-group tabs: five panels, keyboard and circuit header semanti
   await expect(dayTrip).toHaveCount(1);
   await expect(dayTrip.locator('.trip-visit-chapter')).toHaveCount(1);
   await expect(dayTrip.locator('.trip-city-chapter--circuit')).toHaveCount(0);
-  await expect(dayTrip.locator('.transport-card, .transport-comparison')).toHaveCount(1);
+  await expect(dayTrip.locator('.visit-card__transport.visit-transport-section')).toHaveCount(1);
 });
 
 test('Morocco visit-group tabs: all panels are available in print', async ({ page }) => {
@@ -119,4 +119,27 @@ test('Morocco visit-group tabs: all panels remain visible without JavaScript', a
     await expect(page.locator('#visit-groups-panel-' + id)).toBeVisible();
   }
   await context.close();
+});
+
+
+test('Egypt day-trip transport is integrated in the visit card with semantic tag colors', async ({ page }) => {
+  await page.goto(egyptPath, { waitUntil: 'networkidle' });
+  const visit = page.locator('#saqqara-memphis-visit');
+  await expect(visit.locator('.trip-visit-chapter__meta .atlas-chip')).toHaveCount(3);
+  await expect(visit.locator('.atlas-indicator')).toHaveCount(0);
+  await expect(visit.getByText('Dinâmica logística:', { exact: false })).toHaveCount(0);
+  const detailIconSources = await visit.locator('.visit-card__details .info-section__title img').evaluateAll(images => images.map(image => image.getAttribute('src')));
+  expect(new Set(detailIconSources).size).toBe(detailIconSources.length);
+  const comparison = visit.locator('#saqqara-memphis-transport.visit-transport-section');
+  await expect(comparison).toHaveCount(1);
+  const options = comparison.locator('.transport-option');
+  await expect(options).toHaveCount(4);
+  const preferred = comparison.locator('.transport-option--preferred');
+  await expect(preferred).toHaveCount(1);
+  const preferredSurface = await preferred.evaluate(el => getComputedStyle(el).backgroundColor);
+  const otherSurfaces = await comparison.locator('.transport-option:not(.transport-option--preferred)').evaluateAll(els => els.map(el => getComputedStyle(el).backgroundColor));
+  expect(otherSurfaces.every(color => color === otherSurfaces[0])).toBeTruthy();
+  expect(preferredSurface).not.toBe(otherSurfaces[0]);
+  const tagColors = await comparison.locator('.transport-option__tag').evaluateAll(els => els.map(el => getComputedStyle(el).color));
+  expect(new Set(tagColors).size).toBe(3);
 });
