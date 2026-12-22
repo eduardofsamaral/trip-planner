@@ -14,6 +14,9 @@ test('Morocco: rendered content matches the five visit-group contract', async ({
 
   await expect(page.locator('.trip-city-chapter')).toHaveCount(5);
   await expect(page.locator('.trip-city-chapter--circuit')).toHaveCount(1);
+  await expect(page.getByRole('heading', { name: 'Contatos úteis e emergência', level: 4 })).toHaveCount(1);
+  await expect(page.getByText(/Salvar os contatos no celular e também em uma cópia offline/)).toHaveCount(0);
+  await expect(page.getByText(/Nota sobre os contatos locais:/)).toHaveCount(0);
   await expect(page.locator('.trip-visit-chapter--circuit')).toHaveCount(0);
 
   await expect(page.locator('.experience-card')).toHaveCount(17);
