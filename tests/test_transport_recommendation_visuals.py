@@ -38,7 +38,7 @@ def test_visit_transport_comparison_is_nested_in_visit_card_without_duplicate_ro
 
 
 def test_base_and_circuit_transfer_states_are_separate_from_recommendation():
-    assert 'trip-transfer__status--{{ transfer_status_variant | escape }}' in LAYOUT
+    assert 'trip-transfer__status--{{ transfer_status_state | escape }}' in LAYOUT
     for variant in ("preferred", "reference", "review", "pending"):
         assert f".trip-transfer__status--{variant}" in SCSS
     assert 'transfer.status_state' in LAYOUT
