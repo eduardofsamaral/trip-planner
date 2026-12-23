@@ -453,7 +453,7 @@ def test_transport_option_tags_have_semantic_variants_in_egypt_and_morocco():
     for path in ("trips/egito.md", "trips/marrocos.md"):
         content = Path(path).read_text(encoding="utf-8")
         options = re.findall(
-            r'<article class="([^"]*transport-option[^"]*)">([\s\\S]*?)</article>',
+            r'<article class="([^"]*transport-option[^"]*)">([\s\S]*?)</article>',
             content,
         )
         assert options, f"{path}: nenhum bloco de alternativa de transporte encontrado"
