@@ -488,7 +488,7 @@ def test_transport_option_tags_have_semantic_variants_in_egypt_and_morocco():
 
 def test_editorial_skill_declares_the_canonical_travel_planning_heading_contract():
     skill = Path("docs/Skill_Apresentacao_Editorial_de_Roteiros.md").read_text(encoding="utf-8")
-    assert "**Versão:** 5.93" in skill
+    assert "**Versão:** 5.94" in skill
     for heading in (
         "Roteiro diário de referência",
         "Linha do tempo diária",
