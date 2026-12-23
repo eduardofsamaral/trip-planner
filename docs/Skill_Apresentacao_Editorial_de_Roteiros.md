@@ -241,7 +241,7 @@ Os contratos de dados continuam específicos dos componentes de domínio. `InfoS
 - Não usar `highlight` para riscos, restrições, alertas alimentares, impedimentos ou condições decisórias. Esses conteúdos usam Alert e permanecem visíveis fora de disclosures.
 - Não destacar automaticamente contato, fontes, indicadores ou metadados compactos. Não aplicar a variante a VisitCard ou StayCard sem uma subseção de orientação contextual equivalente.
 
-### 1.2.2 Comparativo transversal de ingressos e custos de visita
+### 1.2.3 Comparativo transversal de ingressos e custos de visita
 
 - Quando o roteiro tiver múltiplas atrações pagas e dados comparáveis, apresentar uma única tabela consolidada, agrupada por cidade/região.
 - A tabela deve distinguir atração, valor por adulto, total para o grupo de viajantes, situação da tarifa (publicada, anunciada, estimada ou a confirmar) e observações relevantes.
