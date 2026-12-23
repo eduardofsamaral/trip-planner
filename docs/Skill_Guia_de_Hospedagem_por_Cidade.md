@@ -579,8 +579,8 @@ A API de referência está definida em [Contratos Semânticos dos Componentes de
 
 ## Governança de tags e estados de hospedagem
 
-Manter independentes as dimensões de prioridade de pesquisa, evidência, cotação e adequação definidas em [Contratos Semânticos dos Componentes de Domínio](./Contratos_Semanticos_Componentes.md#2-staycard--hospedagem) e na seção 14 desse contrato. A prioridade não comprova evidência, elegibilidade, disponibilidade, seleção ou reserva.
+Manter independentes as dimensões de prioridade, evidência, cotação e adequação definidas em [Contratos Semânticos dos Componentes de Domínio](./Contratos_Semanticos_Componentes.md#2-staycard--hospedagem) e na seção 14 desse contrato. A prioridade não comprova evidência, elegibilidade, disponibilidade, seleção ou reserva.
 
-Usar os rótulos canônicos correspondentes aos estados declarados. Mensagens legadas cuja classificação não seja segura permanecem literalmente em `research_note`; não inferir estados categóricos. O estado “Candidata em avaliação” não deve ser introduzido como novo valor até que sua distinção de “Adequação pendente” e “Prioridade de pesquisa” seja aprovada.
+Usar exclusivamente os estados e rótulos canônicos do vocabulário controlado desta Skill. Mensagens legadas cuja classificação não seja segura permanecem literalmente em `research_note`; não inferir estados categóricos. `candidate` e `primary` são valores legados, não devem ser usados em novas chamadas e não possuem fallback no renderer.
 
 Não repetir na tag a categoria “hospedagem”, o nome da propriedade ou outro dado que o cabeçalho do card já identifique. Complementos são opcionais e só devem acrescentar uma condição ou distinção relevante. Preço, localização e acomodação permanecem metadados compactos em Chips; evidência, cotação e adequação permanecem estados independentes.
