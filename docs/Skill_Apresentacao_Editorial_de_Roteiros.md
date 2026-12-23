@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.94
+**Versão:** 5.95
 
 ## Contrato universal — aplicação obrigatória em todos os roteiros
 
@@ -1696,3 +1696,18 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - A recomendação é expressa por tag com cor semântica própria e rótulo textual obrigatório: preferred (positivo), reference (informativo), alternative (neutro), conditional/unconfirmed (atenção), not_recommended/not_approved (restritivo).
 - A cor da tag não deve ser confundida com a superfície da alternativa: somente a opção preferred mantém fundo diferenciado; todas as demais usam superfície neutra. A cor nunca é o único sinal do estado.
 - Validar separação estrutural, cores das tags, superfície exclusiva da opção preferencial, contraste e responsividade.
+
+## Governança transversal de tags — aplicação editorial
+
+Aplicar a taxonomia de [Contratos Semânticos dos Componentes de Domínio](./Contratos_Semanticos_Componentes.md#14-governanca-transversal-de-tags) em todos os roteiros.
+
+- Identificar a família semântica antes de escolher ou revisar o rótulo.
+- Usar o estado explícito do dado como autoridade; nunca deduzir recomendação, status ou cor a partir do texto.
+- Preservar os vocabulários próprios de prioridade editorial, hospedagem, evidência, cotação, adequação, região, transporte, ciclo da viagem, bate-volta e transferência.
+- Não usar rótulos vagos como “Principal”, “Recomendado” ou “Alternativa” sem que o domínio esteja inequívoco no próprio card e sem que o rótulo corresponda ao estado controlado da família.
+- Não repetir na tag o objeto, modal, destino ou categoria que o título/conteúdo do card já identifica. Complementos são opcionais e só devem acrescentar condição ou distinção necessária.
+- Exemplo: em card cujo título já informa “Carro alugado”, a tag “Uso condicionado” é suficiente; não acrescentar “carro ou transporte por trechos”. A explicação operacional permanece na descrição.
+- Não converter Chip, Indicator, metadado descritivo ou Alert em tag. Não eliminar avisos e condições relevantes para obter rótulos mais curtos.
+- Em famílias sem vocabulário fechado, preservar o texto e registrar a lacuna; não inventar estado nem migrar texto livre automaticamente.
+
+A revisão editorial deve conferir título + tag + descrição como uma unidade. Remover redundância sem perder o estado, a condição ou a justificativa operacional. A concisão é obrigatória, mas não autoriza omitir informação que altere decisão, custo, segurança ou execução.
