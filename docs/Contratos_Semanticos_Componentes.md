@@ -6,7 +6,7 @@ permalink: /metodo/contratos-semanticos-componentes/
 
 # Contratos Semânticos dos Componentes de Domínio
 
-**Versão:** 1.7  
+**Versão:** 1.8  
 **Estado:** APIs semânticas de RestaurantCard, StayCard, ExperienceCard, VisitCard e FoodCard implementadas e integradas na `main` (PRs #325, #327, #328, #330 e #331). RegionCard e VisaCard permanecem com os contratos preservados, sem migração semântica adicional nesta etapa.
 
 Este documento define as APIs semânticas dos componentes de domínio. A presença de um campo aqui não significa que o renderer já o consuma.
@@ -185,3 +185,57 @@ Não declarar conformidade além do escopo efetivamente integrado. Cada alteraç
 - A coleção `transport_options` é obrigatória apenas quando houver comparação documentada; `transport_id`, `transport_icon`, `transport_context` e `operation_status` configuram apresentação/contexto e não substituem os dados das opções.
 - Cada opção mantém `status`, `label` e critérios opcionais; campos vazios são omitidos.
 - A tag recebe variante cromática por recomendação. A superfície do card é independente: `preferred` usa superfície positiva diferenciada; todas as outras variantes usam superfície neutra.
+
+## 14. Governança transversal de tags
+
+Este contrato define a semântica das tags de estado/recomendação nos componentes de domínio. Tags são rótulos compactos de estado, prioridade ou papel; não são um mecanismo genérico para qualquer metadado.
+
+### 14.1 Regras comuns
+
+- O domínio fornece um estado categórico explícito; o renderer mapeia esse estado para rótulo canônico e variante visual.
+- Nunca inferir estado, classe ou cor pela redação, por palavras-chave ou por posição do elemento.
+- O rótulo visível corresponde ao estado declarado. Não aceitar rótulos livres para estados que já tenham vocabulário controlado.
+- A tag não repete o objeto/modal/categoria que o título ou o próprio card já identifica. Complementos são opcionais e só aparecem quando acrescentam condição ou distinção não evidente no contexto.
+- A ausência de complemento é válida e preferível quando o estado, por si só, comunica o necessário.
+- Cor não é o único sinal: o rótulo textual permanece visível e acessível. A variante da tag e a superfície do card são decisões independentes.
+- Não usar tag para substituir Chip, Indicator ou Alert. Metadados de duração/noites/período continuam descritivos; fatos estruturados continuam Indicators; restrições e riscos que exigem atenção continuam Alerts.
+- Não fundir prioridade, evidência, cotação, adequação, disponibilidade, seleção e reserva.
+
+### 14.2 Vocabulários por família
+
+| Família | Estado/campo de domínio | Rótulo canônico | Limite semântico |
+|---|---|---|---|
+| Prioridade editorial | `must-see` | Imperdível | Relevância editorial da visita. |
+| Prioridade editorial | `recommended` | Recomendada | Relevância editorial; não indica disponibilidade. |
+| Prioridade editorial | `complementary` | Complementar | Interesse adicional, sem prioridade principal. |
+| Hospedagem — prioridade | `primary` | Prioridade de pesquisa | Posição na comparação; não é seleção ou reserva. |
+| Hospedagem — prioridade | `alternative` | Alternativa | Opção secundária de comparação. |
+| Hospedagem — prioridade | `reference` | Referência de mercado | Referência comparativa; não implica adequação. |
+| Hospedagem — prioridade | `excluded` | Excluída da comparação | Retirada da comparação; não significa inelegibilidade. |
+| Hospedagem — evidência | `verified`, `partial`, `unverified`, `stale` | Evidência verificada, Evidência parcial, Evidência não verificada, Evidência desatualizada | Qualidade/atualidade da evidência; não cotação ou disponibilidade. |
+| Hospedagem — cotação | `available`, `partial`, `unavailable`, `not_researched` | Cotação disponível, Cotação parcial, Cotação indisponível, Cotação não pesquisada | Situação da cotação; não preço final nem reserva. |
+| Hospedagem — adequação | `eligible`, `conditional`, `not_eligible`, `pending` | Adequada aos critérios, Adequação condicional, Não atende aos critérios, Adequação pendente | Relação com critérios definidos; independente da prioridade. |
+| Região/base | `primary`, `alternative`, `conditional`, `not_recommended`, `experience` | Região recomendada, Alternativa, Alternativa condicional, Não recomendada como base, Experiência/visita | Papel territorial como base ou visita; não avaliação geral da cidade. |
+| Transporte — recomendação | `preferred`, `alternative`, `conditional`, `informational` | Opção principal, Alternativa viável, Uso condicionado, Informativo | Estado/recomendação da alternativa; o card identifica o modal e o percurso. Complemento só quando não redundante. |
+| Transporte — estados adicionais do comparativo | `reference`, `unconfirmed`, `not_recommended`, `not_approved` | Referência, Não confirmada, Não recomendada, Não aprovada | Estados próprios do contrato TransportOption; não colapsar em alternativa ou informação genérica. |
+| Ciclo da viagem | `ideia`, `em_avaliacao`, `em_planejamento`, `planejada`, `reservada`, `em_andamento`, `concluida`, `cancelada` | Ideia de viagem, Em avaliação, Em planejamento, Planejada, Reservada, Em andamento, Concluída, Cancelada | Ciclo de vida da viagem; planejada não significa reservada. |
+| Bate-volta | Estado de papel da visita | Sugestão, Extensão opcional | Papel no roteiro; não avaliação do transporte. |
+| Transferência | Estado operacional explícito | Referência de deslocamento, Em avaliação, A confirmar | Situação do trecho; não inferir por palavras no texto. |
+
+Os estados de visto/entrada e os estados de voos mantêm os contratos específicos já existentes. Antes de fixar rótulos globais para essas famílias, a Skill responsável deve identificar os valores efetivamente aceitos e documentar a correspondência. Não substituir texto de status documental ou de voo por um estado aproximado.
+
+### 14.3 Famílias sem contrato fechado e compatibilidade
+
+FoodCard e RestaurantCard ainda possuem chamadas legadas com texto de tag e estilo. Até que os estados de domínio sejam inventariados e formalizados, preservar esses valores; não classificar automaticamente texto livre como prioridade, evidência ou status. Novas chamadas não devem introduzir novos rótulos genéricos sem declarar a família e o critério.
+
+Para hospedagem, o estado `candidate`/“Candidata em avaliação” não é incorporado ao vocabulário obrigatório nesta versão: só poderá ser usado após decisão explícita sobre sua diferença em relação a `pending` e `primary`.
+
+### 14.4 Critérios de conformidade
+
+- Testar todos os estados permitidos e rejeitar estados desconhecidos.
+- Testar a correspondência exata entre estado, rótulo acessível/visível e variante visual.
+- Testar que a tag não duplica informação identificada no título/contexto do card.
+- Testar que complementos podem ser omitidos e não são inseridos automaticamente.
+- Testar separadamente a variante da tag e a superfície do card; somente a alternativa definida como preferencial recebe a superfície diferenciada pelo contrato visual.
+- Preservar o conteúdo descritivo completo, inclusive condições que não cabem no rótulo curto.
+- Verificar DOM, acessibilidade e responsividade; não aceitar apenas snapshots de texto ou presença de classes.
