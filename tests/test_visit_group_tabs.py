@@ -418,6 +418,14 @@ class GlobalDayTripOverviewTests(unittest.TestCase):
         self.assertIn("Abydos + Dendera exigiria 10–11 h", egypt)
         self.assertNotIn('destination: "Abydos"', egypt)
 
+    def test_ticket_status_badges_always_break_below_the_price(self):
+        styles = (ROOT / "assets" / "main.scss").read_text(encoding="utf-8")
+        status_rule = styles.split(".ticket-status {", 1)[1].split("}", 1)[0]
+        price_rule = styles.split(".ticket-reference__table-wrap td:nth-child(2) strong {", 1)[1].split("}", 1)[0]
+        self.assertIn("display: block;", status_rule)
+        self.assertIn("width: fit-content;", status_rule)
+        self.assertIn("display: block;", price_rule)
+
     def test_route_layout_prefers_route_stages_and_keeps_legacy_fallback(self):
         layout = (ROOT / "_layouts" / "trip.html").read_text(encoding="utf-8")
         self.assertIn("page.route_stages", layout)
