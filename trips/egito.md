@@ -499,7 +499,7 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 <div class="table-scroll" role="region" aria-label="Distribuição de noites e estratégia de permanência" tabindex="0" markdown="1">
 
 | Base / bloco | Datas de hospedagem | Noites | Estratégia |
-|---|---|---:|---|
+|---|---|---|---:|---:|---|
 | Cairo/Gizé — estadia inicial | 24/02–01/03 | 5 | Uma única hospedagem para o conjunto de Gizé/GEM, Saqqara e Cairo histórico; escolher uma região de compromisso, não trocar de hotel entre polos. |
 | Aswan | 01–05/03 | 4 | Uma única hospedagem no centro/Corniche, prática para embarques, estação, serviços e excursão compartilhada a Abu Simbel. |
 | Luxor | 05–08/03 | 3 | Uma única hospedagem na margem leste central; visitar a margem oeste em excursão/transfer organizado, sem mudar de hotel. |
@@ -1975,24 +1975,24 @@ Antes de classificar qualquer propriedade como recomendada, registrar para a mes
 
 #### Cesta-base do roteiro
 
-<p class="ticket-reference__intro">Estimativa por adulto estrangeiro para as visitas previstas no calendário-base, usando as tarifas oficiais publicadas pelo Ministério e a tarifa anunciada para o GEM. Consulta: 16/12/2026. São referências de planejamento, não ingressos comprados nem garantia do preço disponível na data futura da viagem. Reconfirmar valores, categoria de visitante, inclusões e condições no canal oficial antes da visita.</p>
+<p class="ticket-reference__intro">Estimativa por adulto estrangeiro e total equivalente para duas pessoas, agrupada por cidade/região, para as visitas previstas no calendário-base. Usa as tarifas oficiais publicadas pelo Ministério e a tarifa anunciada para o GEM. Consulta: 16/12/2026. São referências de planejamento, não ingressos comprados nem garantia do preço disponível na data futura da viagem. Reconfirmar valores, categoria de visitante, inclusões e condições no canal oficial antes da visita.</p>
 
 <div class="ticket-reference__table-wrap" tabindex="0" role="region" aria-label="Tabela de referência de ingressos; use as setas para rolar horizontalmente" markdown="1">
 
 <div class="table-scroll" role="region" aria-label="Cesta-base do roteiro" tabindex="0" markdown="1">
 
-| Visita incluída no roteiro-base | Referência por adulto | Observações |
+| Cidade / região | Visita incluída no roteiro-base | Por adulto | Casal | Observações |
 |---|---:|---|
-| Necrópole de Gizé | <strong>EGP 700</strong><span class="ticket-status ticket-status--published">Publicado</span> | Entrada do planalto; não inclui entrada interna nas pirâmides |
-| Grande Museu Egípcio (GEM) | <strong>EGP 1.830</strong><span class="ticket-status ticket-status--published">Tarifa anunciada</span> | Valor anunciado pela autoridade desde 01/11/2026; conferir valor efetivamente apresentado no checkout oficial |
-| Cidadela de Saladino | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | Tarifa estrangeiro publicada |
-| Saqqara — bilhete all-inclusive | <strong>EGP 1.400</strong><span class="ticket-status ticket-status--published">Publicado</span> | Inclui complexo de Djoser, tumbas listadas e Museu Imhotep |
-| Karnak | <strong>EGP 600</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro |
-| Templo de Luxor | <strong>EGP 500</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro |
-| Vale dos Reis | <strong>EGP 750</strong><span class="ticket-status ticket-status--published">Publicado</span> | Bilhete-base; tumbas especiais são adicionais |
-| Templo de Hatshepsut | <strong>EGP 440</strong><span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro |
-| Templo de Philae | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | Barco até a ilha é custo separado |
-| Abu Simbel | <strong>EGP 822</strong><span class="ticket-status ticket-status--published">Portal oficial</span> | Valor atual no portal; PDF ministerial ainda mostra EGP 750 |
+| Cairo / Gizé | Necrópole de Gizé | <strong>EGP 700</strong><span class="ticket-status ticket-status--published">Publicado</span> | EGP 1.400<span class="ticket-status ticket-status--published">Publicado</span> | Entrada do planalto; não inclui entrada interna nas pirâmides |
+| Cairo / Gizé | Grande Museu Egípcio (GEM) | <strong>EGP 1.830</strong><span class="ticket-status ticket-status--published">Tarifa anunciada</span> | EGP 3.660<span class="ticket-status ticket-status--published">Tarifa anunciada</span> | Valor anunciado pela autoridade desde 01/11/2026; conferir valor efetivamente apresentado no checkout oficial |
+| Cairo | Cidadela de Saladino | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | EGP 1.100<span class="ticket-status ticket-status--published">Publicado</span> | Tarifa estrangeiro publicada |
+| Cairo / Gizé | Saqqara — bilhete all-inclusive | <strong>EGP 1.400</strong><span class="ticket-status ticket-status--published">Publicado</span> | EGP 2.800<span class="ticket-status ticket-status--published">Publicado</span> | Inclui complexo de Djoser, tumbas listadas e Museu Imhotep |
+| Luxor | Karnak | <strong>EGP 600</strong><span class="ticket-status ticket-status--published">Publicado</span> | EGP 1.200<span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro |
+| Luxor | Templo de Luxor | <strong>EGP 500</strong><span class="ticket-status ticket-status--published">Publicado</span> | EGP 1.000<span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro |
+| Luxor | Vale dos Reis | <strong>EGP 750</strong><span class="ticket-status ticket-status--published">Publicado</span> | EGP 1.500<span class="ticket-status ticket-status--published">Publicado</span> | Bilhete-base; tumbas especiais são adicionais |
+| Luxor | Templo de Hatshepsut | <strong>EGP 440</strong><span class="ticket-status ticket-status--published">Publicado</span> | EGP 880<span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro |
+| Aswan | Templo de Philae | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | EGP 1.100<span class="ticket-status ticket-status--published">Publicado</span> | Barco até a ilha é custo separado |
+| Aswan · excursão opcional | Abu Simbel | <strong>EGP 822</strong><span class="ticket-status ticket-status--published">Portal oficial</span> | EGP 1.644<span class="ticket-status ticket-status--published">Portal oficial</span> | Valor atual no portal; PDF ministerial ainda mostra EGP 750 |
 
 </div>
 
@@ -2000,7 +2000,7 @@ Antes de classificar qualquer propriedade como recomendada, registrar para a mes
 
 <aside class="ticket-reference__warning" aria-label="Resumo da cesta de ingressos">
   <p class="ticket-reference__warning-title">Total estimado da cesta-base</p>
-  <p><strong>EGP 8.142 por adulto</strong> · <strong>EGP 16.284 para duas pessoas</strong>. Soma apenas os dez ingressos listados acima, uma entrada por atração e por viajante. O total é uma estimativa de planejamento com base nas tarifas de referência consultadas em 16/12/2026; não representa compra, reserva ou preço garantido para fevereiro–março de 2027.</p>
+  <p><strong>EGP 8.142 por adulto</strong> · <strong>EGP 16.284 para duas pessoas</strong>. Soma os dez ingressos listados acima, uma entrada por atração e por viajante; os subtotais por cidade/região podem ser conferidos pela coluna Casal. O total é uma estimativa de planejamento com base nas tarifas de referência consultadas em 16/12/2026; não representa compra, reserva ou preço garantido para fevereiro–março de 2027.</p>
   <p><strong>Fora da cesta-base:</strong> NMEC (EGP 550 por adulto, se for acrescentado ao roteiro); interior da pirâmide de Quéops (EGP 1.000); tumbas especiais do Vale dos Reis — Tutancâmon (EGP 700), Ramesses V/VI (EGP 220), Seti I (EGP 2.000) e Aye (EGP 200); panorama de Philae (EGP 200). São opções adicionais e não estão somadas ao total. O NMEC não aparece como visita programada no calendário-base.</p>
   <p class="ticket-reference__warning-note">Também não inclui barco/lancha de Philae, guias, transporte, estacionamento, taxas de operador, excursão a Abu Simbel ou outros serviços. Esses itens devem ser orçados separadamente, sem confundir ingresso de atração com serviço de deslocamento ou visita guiada.</p>
 </aside>
