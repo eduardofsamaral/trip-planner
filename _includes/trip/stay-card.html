@@ -1,11 +1,11 @@
 {%- assign stay = include -%}
-{%- assign priority = stay.priority | default: "candidate" -%}
+{%- assign priority = stay.priority -%}
 {%- case priority -%}
-  {%- when "primary" -%}{%- assign priority_label = "Prioridade de pesquisa" -%}
+  {%- when "recommended" -%}{%- assign priority_label = "Recomendada" -%}
   {%- when "alternative" -%}{%- assign priority_label = "Alternativa" -%}
+  {%- when "less_suitable" -%}{%- assign priority_label = "Menos adequada" -%}
   {%- when "reference" -%}{%- assign priority_label = "Referência de mercado" -%}
   {%- when "excluded" -%}{%- assign priority_label = "Excluída da comparação" -%}
-  {%- else -%}{%- assign priority_label = "Candidato em avaliação" -%}
 {%- endcase -%}
 {%- assign stay_price_value = stay.price_indicator | default: "Sem total confirmado" -%}
 {%- assign stay_location_value = stay.location_indicator | default: stay.area | default: "Endereço a confirmar" -%}

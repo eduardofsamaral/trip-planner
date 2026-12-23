@@ -60,6 +60,26 @@ def test_egypt_stay_cards_preserve_legacy_status_as_research_note():
     blocks = [line for line in source.splitlines() if "{% include trip/stay-card.html" in line]
     assert len(blocks) == 10
     for block in blocks:
-        assert any(f'priority="{value}"' in block for value in ("primary", "alternative", "reference", "excluded"))
+        assert any(f'priority="{value}"' in block for value in ("recommended", "alternative", "reference", "excluded"))
         assert 'research_note="' in block
         assert " status=" not in block
+
+
+def test_stay_card_uses_explicit_priority_vocabulary_without_legacy_fallback():
+    template = Path("_includes/trip/stay-card.html").read_text(encoding="utf-8")
+
+    assert "stay.priority | default:" not in template
+    assert 'when "recommended"' in template and 'assign priority_label = "Recomendada"' in template
+    assert 'when "alternative"' in template and 'assign priority_label = "Alternativa"' in template
+    assert 'when "less_suitable"' in template and 'assign priority_label = "Menos adequada"' in template
+    assert 'when "reference"' in template and 'assign priority_label = "Referência de mercado"' in template
+    assert 'when "excluded"' in template and 'assign priority_label = "Excluída da comparação"' in template
+    assert "Candidato em avaliação" not in template
+    assert "Prioridade de pesquisa" not in template
+    assert 'stay-card--{{ priority | escape }}' in template
+
+
+def test_stay_card_priority_surface_is_limited_to_recommended_state():
+    styles = Path("assets/main.scss").read_text(encoding="utf-8")
+    assert ".stay-card--recommended {" in styles
+    assert ".stay-card--primary {" not in styles
