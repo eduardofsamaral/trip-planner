@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.93
+**Versão:** 5.94
 
 ## Contrato universal — aplicação obrigatória em todos os roteiros
 
@@ -1047,6 +1047,9 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - Alertas e recomendações devem ficar junto ao trecho a que se referem. Evitar repetir a mesma advertência em parágrafos consecutivos ou em blocos diferentes; preservar a informação mais completa uma única vez.
 - As tags das alternativas de transporte usam quatro categorias semânticas explícitas, definidas por classe no HTML e nunca inferidas pelo texto: `preferred` (preferencial/modal-base recomendada), `alternative` (alternativa viável), `conditional` (alternativa condicionada, não validada ou ainda em avaliação) e `informational` (característica operacional sem recomendação). Cada categoria tem tratamento visual próprio — verde, azul, âmbar e neutro, respectivamente — com contraste legível e rótulo textual sempre presente.
 - O card recebe `transport-option--preferred` somente quando a alternativa é efetivamente a recomendação principal; a tag correspondente recebe `transport-option__tag--preferred`. As demais categorias não recebem o fundo de card preferencial. Não classificar como preferencial uma descrição meramente factual, como “rede estruturante” ou “rede pública integrada”. Não sugerir compra, reserva ou operação confirmada sem evidência.
+- **Texto das tags — vocabulário controlado obrigatório:** toda tag começa por um prefixo fixo correspondente à classe semântica: “Opção principal” (`preferred`), “Alternativa viável” (`alternative`), “Uso condicionado” (`conditional`) ou “Informativo” (`informational`). Quando acrescentar valor, completar com “ · ” e uma função, vantagem ou condição factual curta.
+- Não usar rótulos vagos ou promocionais (“mais prático”, “essencial”, “boa opção”, “recomendado no centro histórico”, “premissa econômica”, “modal-base”) sem explicitar a função/condição. A justificativa completa permanece no texto do card; não criar justificativas que não estejam sustentadas no roteiro.
+- Se não houver complemento objetivo, publicar somente o prefixo fixo. A classe HTML define a categoria; o texto não a substitui. Manter o rótulo curto, com estrutura e vocabulário comparáveis entre Egito e Marrocos.
 - Fichas usam o sistema visual compartilhado: fundo de card, borda discreta, cantos arredondados, espaçamento consistente, ícones contidos e tags suaves. Não usar sombras, fundos saturados, botões falsos ou cards de altura fixa.
 - Em desktop e celular, fichas devem manter altura natural, leitura confortável e ausência de rolagem horizontal. Tabelas devem ser compactas; em telas estreitas, permitir leitura sem cortar conteúdo.
 - A seção deve preservar links e fontes operacionais, com indicação de que horários, preços, regras e disponibilidade precisam ser reconfirmados antes da reserva.
