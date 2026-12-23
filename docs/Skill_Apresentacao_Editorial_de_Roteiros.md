@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.96
+**Versão:** 5.97
 
 ## Contrato universal — aplicação obrigatória em todos os roteiros
 
@@ -1663,6 +1663,14 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - Evita checklist de segurança independente quando suas ações já pertencem a seções operacionais específicas.
 
 
+### 5.97 — 23/12/2026: estados semânticos das opções de voos internacionais
+
+- Formaliza `flight_state` nas opções de voos internacionais com os estados `recommended`, `alternative`, `low_priority` e `no_route`.
+- O renderer apresenta rótulos canônicos e variantes próprias; não infere estado pelo texto legado nem pela quantidade de escalas.
+- A superfície positiva diferenciada é exclusiva da opção recomendada; alternativas mantêm superfície neutra e tags cromaticamente distintas.
+- A comparação de aeroportos permanece separada da taxonomia de voos; não converter “Principal” ou “Sem rota confirmada” de aeroportos em estado de voo.
+- Preserva integralmente descrições, condições operacionais, amostras e ressalvas de emissão/conexão.
+
 ### 5.87 — 22/12/2026: comparação de transporte e semântica das etiquetas
 
 - Alternativas de transporte associadas a bate-voltas integram o próprio VisitCard, após a síntese logística e antes dos detalhes expansíveis, seguindo a composição visual de Transporte do circuito. O percurso do cabeçalho já informa origem e destino; não repetir esses dados em indicadores. Manter indicadores de duração e modalidade de referência.
@@ -1696,6 +1704,20 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - A recomendação é expressa por tag com cor semântica própria e rótulo textual obrigatório: preferred (positivo), reference (informativo), alternative (neutro), conditional/unconfirmed (atenção), not_recommended/not_approved (restritivo).
 - A cor da tag não deve ser confundida com a superfície da alternativa: somente a opção preferred mantém fundo diferenciado; todas as demais usam superfície neutra. A cor nunca é o único sinal do estado.
 - Validar separação estrutural, cores das tags, superfície exclusiva da opção preferencial, contraste e responsividade.
+
+## Estados semânticos das opções de voos internacionais
+
+Aplicar o contrato de `flight_state` definido no [Contrato Editorial](./Contrato_Editorial_Roteiros.md) e nos [Contratos Semânticos](./Contratos_Semanticos_Componentes.md#142-vocabularios-por-familia).
+
+- Declarar um estado por opção em `international_flights.legs[].options`: `recommended`, `alternative`, `low_priority` ou `no_route`.
+- O renderer controla o rótulo e a variante visual; não inferir a classificação a partir de `tag`, `variant`, número de escalas ou redação da descrição.
+- Rótulos canônicos: “Recomendado”, “Alternativa”, “Baixa prioridade” e “Sem rota identificada”. Não adicionar complementos que repitam duração, escalas ou rota já visíveis.
+- A opção recomendada é a única que recebe superfície positiva diferenciada; as demais permanecem em superfície neutra. A tag possui cor própria correspondente ao estado, com texto acessível.
+- `no_route` é reservado à ausência de rota comparável para o trecho pesquisado. Não o aplicar a aeroportos apresentados em subseções de comparação de terminal.
+- Preservar na descrição todos os critérios, condições, riscos, datas de amostra e ressalvas. “Recomendado” não significa voo disponível para a data, emissão, bilhete protegido ou reserva.
+- Dados legados sem `flight_state` permanecem visíveis sem inferência e devem ser migrados em etapa própria; não converter automaticamente texto livre.
+
+Na validação, conferir estado, rótulo e classe no DOM para cada opção dos dois sentidos, preservar o conteúdo das descrições e confirmar que as subseções de aeroportos continuam independentes.
 
 ## Estados semânticos das transferências do percurso
 
