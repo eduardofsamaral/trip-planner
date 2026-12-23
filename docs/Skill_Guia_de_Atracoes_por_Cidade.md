@@ -6,7 +6,7 @@ permalink: /metodo/atracoes/
 
 # Skill — Guia de Atrações por Cidade
 
-**Versão:** 2.14  
+**Versão:** 2.15  
 **Finalidade:** pesquisar, selecionar, classificar e documentar atrações culturais, históricas, arquitetônicas, naturais e de lazer de qualquer cidade, com informação prática verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma Skill de planejamento de viagens. Não pressupõe que exista uma viagem, roteiro ou reserva.
@@ -409,3 +409,9 @@ Chip não deve ser usado para apresentar explicações de atrações. Seu contra
 **Histórico:** **2.8 — 18/12/2026:** esclarece que Chip não comporta texto auxiliar e reforça o uso de Indicator para fatos estruturados.
 
 **2.9 — 18/12/2026:** define `InfoSection highlight` para a orientação de integração ao roteiro.
+
+## Governança de tags de prioridade editorial
+
+As tags de prioridade das atrações usam exclusivamente os estados do ExperienceCard: `must-see` → **Imperdível**; `recommended` → **Recomendada**; `complementary` → **Complementar**. A classificação expressa prioridade editorial da visita, não disponibilidade, funcionamento, confirmação de ingresso ou adequação operacional.
+
+O estado é declarado nos dados e não pode ser inferido pelo texto, pela cor ou pela ordem do card. Não criar sinônimos concorrentes nem acrescentar justificativas longas à tag. A descrição da atração contém o contexto e os critérios; a tag permanece curta. Não repetir na tag a categoria ou o nome da atração já evidentes no card. Indicadores de duração, funcionamento, quando visitar e custo continuam sendo Indicators, não tags.

@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.28  
+**Versão:** 3.29  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -449,3 +449,10 @@ Rótulos de categoria usados para acessibilidade podem permanecer no nome acess�
 
 Alertas alimentares, alergênicos e restrições usam `components/alert.html`, com severidade `warning`, título explícito e conteúdo escapado. Permanecem diretamente visíveis no fluxo principal, fora de `details`. A decisão sobre severidade e o texto são responsabilidade editorial do domínio; não converter avisos rotineiros em critical.
 
+## Governança de tags em FoodCard e RestaurantCard
+
+As tags legadas de FoodCard e RestaurantCard ainda aceitam textos e estilos de apresentação flexíveis. Não presumir que todo rótulo atual representa prioridade, evidência ou status: classificar cada ocorrência pelo significado real antes de qualquer migração.
+
+Até a formalização dos estados de cada família, preservar os textos existentes e não introduzir novos rótulos genéricos como “Recomendado”, “Principal” ou “Destaque” sem critério explícito. Quando o título ou o próprio card já identificar prato, bebida ou restaurante, não repetir essa categoria na tag. Complementos são opcionais e só devem acrescentar informação não evidente no contexto.
+
+Tags não substituem metadados de perfil, momento de consumo e contexto de destino; esses permanecem na coleção metadata/Chips conforme o contrato de FoodCard. Informações sobre alergênicos, restrições e riscos permanecem em Alerts visíveis. Não usar tag para substituir Chip, Indicator ou Alert.

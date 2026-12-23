@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 2.0  
+**Versão:** 2.1  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -452,3 +452,30 @@ O contrato editorial vigente e as Skills responsáveis por cada domínio são a 
 - Quando houver ambiguidade no contrato, resolver a autoridade e atualizar a documentação antes de impor uma nova expectativa automatizada.
 
 A aprovação da migração exige que testes e roteiro estejam alinhados ao mesmo contrato vigente. Compatibilidade com estruturas antigas só deve ser mantida quando houver requisito explícito de suporte legado. Toda PR de alteração deve cumprir o Protocolo Obrigatório de Execução das Skills e apresentar as evidências exigidas; o gate automatizado de governança é adicional aos testes técnicos e não os substitui.
+
+## Governança transversal de tags e rótulos semânticos
+
+Esta seção estabelece a regra editorial comum a todos os roteiros e componentes. A uniformidade é estrutural e semântica; não significa impor o mesmo vocabulário a conceitos diferentes.
+
+### Princípios obrigatórios
+
+1. Toda tag de estado ou recomendação pertence a uma família semântica identificável. Cada família define estados permitidos, rótulos canônicos, critérios de uso e apresentação.
+2. O estado declarado nos dados/contrato é a fonte de verdade. Não inferir estado, variante cromática ou recomendação a partir do texto visível.
+3. O texto da tag deve corresponder ao estado declarado e usar o rótulo canônico da família. Sinônimos concorrentes para o mesmo estado não são permitidos sem justificativa documentada.
+4. A tag comunica o estado semântico; o título e o conteúdo do card identificam o objeto, modalidade, destino ou categoria. Não repetir na tag informação já evidente no próprio card.
+5. Complementos após o rótulo são opcionais. Só devem ser usados quando acrescentarem uma condição, distinção ou informação necessária que não esteja clara no título, no contexto ou no conteúdo do card. Não exigir complemento em todas as tags.
+6. Preferência, prioridade editorial, evidência, cotação, adequação, disponibilidade, seleção, reserva, estado operacional e metadados descritivos são dimensões distintas. Não usar uma para representar outra.
+7. Tags, Chips, Indicators e Alerts têm funções diferentes. Metadados descritivos compactos permanecem metadados/Chips; fatos estruturados permanecem Indicators; condições que exigem atenção permanecem Alerts. Não converter tudo em tags.
+8. A concisão é parte da uniformidade. Remover palavras redundantes sem apagar condições, ressalvas ou diferenças relevantes.
+
+### Famílias e autoridade
+
+A taxonomia e os rótulos canônicos por domínio são definidos em [Contratos Semânticos dos Componentes de Domínio](./Contratos_Semanticos_Componentes.md#14-governanca-transversal-de-tags). As Skills especializadas aplicam esses contratos no seu domínio e não criam vocabulários concorrentes. Quando uma família ainda não tiver estado ou rótulo formalizado, preservar o texto e a informação existentes; não inventar uma classificação durante a migração.
+
+### Critério de revisão contextual
+
+Antes de aprovar uma tag, ler conjuntamente o título, a tag e o conteúdo do card. Se a tag apenas repetir o modal, objeto, destino, tipo de estabelecimento ou categoria já explícitos, remover o complemento. Exemplo: em um card cujo título identifica a alternativa como carro, usar **“Uso condicionado”**, e não “Uso condicionado · carro ou transporte por trechos”. Manter o detalhe operacional no texto descritivo do card.
+
+### Migração e testes
+
+Migrar por família em PRs pequenas. Cada mudança deve demonstrar: estado permitido; correspondência estado/rótulo/variante; ausência de inferência textual; ausência de redundância contextual; preservação de fatos, fontes, condições e exceções; e validação responsiva. Não alterar o significado de dados existentes para adequá-los a um novo rótulo.

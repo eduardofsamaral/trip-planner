@@ -6,7 +6,7 @@ permalink: /metodo/sistema-de-design/
 
 # Skill — Sistema de Design
 
-**Versão:** 2.6  
+**Versão:** 2.7  
 **Projeto:** Planejador de Viagens  
 **Escopo:** governança da linguagem visual, tokens, temas, componentes visuais e validação da interface publicada.
 
@@ -508,3 +508,16 @@ O contrato visual deve manter alinhamento central, espaçamento interno consiste
 - Limita cada Indicator a 25% em desktop, 50% em tablet e 100% em mobile quando o ExperienceCard contém um ou dois itens.
 - Coleções com três ou mais indicadores preservam a distribuição responsiva existente.
 - A regra de dois itens identifica exatamente dois filhos por `:nth-child(2):last-child`; não altera grids de três ou mais itens.
+
+## Governança visual das tags semânticas
+
+A apresentação visual das tags deve consumir estados semânticos explícitos definidos pelos contratos de domínio. O componente visual não interpreta palavras, não infere estados e não decide recomendações.
+
+- Cada variante cromática corresponde a um estado/família documentado e mantém texto visível e acessível; cor nunca é o único sinal.
+- A variante da tag e a superfície do card são independentes. O contrato pode destacar a superfície apenas da opção preferencial, mantendo as demais neutras.
+- Usar tokens semânticos existentes para texto, superfície, borda, foco e estados; não introduzir cores ou espaçamentos locais para resolver uma família isolada.
+- A tag deve manter dimensões compactas e permitir quebra/expansão sem sobrepor preço, título ou outros metadados.
+- Complementos textuais são opcionais e não devem ser inseridos pelo componente. A camada visual recebe o rótulo já resolvido pelo domínio.
+- Validar contraste, foco, leitura por tecnologia assistiva, conteúdo longo, ausência de rótulo, estados inválidos e responsividade em desktop e mobile.
+
+Não reutilizar o componente de tag para Chips, Indicators ou Alerts: cada um conserva sua semântica e seu contrato visual.
