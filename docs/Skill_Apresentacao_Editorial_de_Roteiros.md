@@ -241,6 +241,16 @@ Os contratos de dados continuam específicos dos componentes de domínio. `InfoS
 - Não usar `highlight` para riscos, restrições, alertas alimentares, impedimentos ou condições decisórias. Esses conteúdos usam Alert e permanecem visíveis fora de disclosures.
 - Não destacar automaticamente contato, fontes, indicadores ou metadados compactos. Não aplicar a variante a VisitCard ou StayCard sem uma subseção de orientação contextual equivalente.
 
+### 1.2.2 Comparativo transversal de ingressos e custos de visita
+
+- Quando o roteiro tiver múltiplas atrações pagas e dados comparáveis, apresentar uma única tabela consolidada, agrupada por cidade/região.
+- A tabela deve distinguir atração, valor por adulto, total para o grupo de viajantes, situação da tarifa (publicada, anunciada, estimada ou a confirmar) e observações relevantes.
+- Subtotais podem ser apresentados por cidade/região e o total geral deve explicitar quais visitas inclui. Opcionais ficam separados e não entram automaticamente na cesta-base.
+- Transporte, guia, barco, estacionamento, excursão e outros serviços devem permanecer separados dos ingressos, mesmo quando forem necessários para visitar a atração.
+- Não duplicar os preços em cards/resumos por cidade nem nas fichas individuais. As fichas individuais mantêm condições de acesso, inclusões, horários, cuidados e link oficial; a tabela serve à comparação e ao orçamento.
+- Aplicar a seção condicionalmente: não criar tabela vazia ou pouco útil quando houver poucas atrações pagas ou dados não comparáveis.
+- Informar moeda, público tarifário, data de consulta e necessidade de reconfirmação.
+
 ### 1.3 Fichas de atrações: conteúdo Markdown e estrutura HTML híbrida
 
 - A ficha completa permanece no corpo do arquivo `trips/*.md`, como fonte editorial legível. Não transferir descrições, prioridades, indicadores, créditos, detalhes ou fontes para front matter ou arquivos `_data`.
