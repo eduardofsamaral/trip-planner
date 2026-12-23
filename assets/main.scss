@@ -1253,7 +1253,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   display: inline-flex;
   align-items: center;
   max-width: 100%;
-  padding: .2rem .58rem;
+  padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm);
   border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-neutral);
   border-radius: var(--ds-semantic-radius-pill);
   color: var(--ds-semantic-color-text-secondary);
