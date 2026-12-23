@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 3.6  
+**Versão:** 3.7  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -325,7 +325,7 @@ Quando houver propriedades concretas suficientes para comparação, usar o compo
 
 Contrato do componente `trip/stay-card.html`:
 - **Nome da propriedade:** nome publicado, sem apelidos inventados.
-- **Prioridade editorial:** prioridade de pesquisa, alternativa, referência de mercado, não elegível ou candidato em avaliação.
+- **Prioridade na comparação:** Recomendada, Alternativa, Menos vantajosa, Referência de mercado ou Excluída da comparação. O estado é explícito e não representa evidência, adequação, disponibilidade, seleção ou reserva.
 - **Estado de validação (metadado da pesquisa):** cotação observada, unidade por validar, preço parcial, sem cotação para as datas, elegível, não selecionada ou reservada (somente após confirmação expressa). Preservar no conteúdo-fonte e nas pendências; não o renderizar como texto auxiliar ao lado do selo de prioridade.
 - **Região:** bairro/área e micro-localização; não usar apenas o nome amplo da cidade.
 - **Adequação ao roteiro:** razão objetiva para considerar a localização e principal compromisso logístico.
@@ -336,7 +336,22 @@ Contrato do componente `trip/stay-card.html`:
 - **Indicadores:** três chips compartilhados (`trip/indicator.html`) na ordem preço, localização e acomodação. Ícone à esquerda e valor em destaque; remover o título visível (“Preço”, “Localização”, “Acomodação”) para evitar redundância. Preservar a categoria em `aria-label` e `title`, e manter nota auxiliar abaixo do valor quando houver. Fundo `--atlas-card`, borda `--atlas-line`, raio `999px` e fonte `--atlas-font-body`. Valores não confirmados devem ser identificados no próprio indicador.
 - Texto auxiliar, quando houver, fica abaixo do valor e alinhado à coluna textual; o ícone fica à direita, alinhado ao topo.
 
-**Os dois eixos não podem ser confundidos:** prioridade de pesquisa não significa elegibilidade; cotação observada não significa tarifa final validada; elegível não significa selecionada; selecionada não significa reservada.
+**As dimensões não podem ser confundidas:** prioridade na comparação não significa elegibilidade; cotação observada não significa tarifa final validada; elegível não significa selecionada; selecionada não significa reservada.
+
+### Vocabulário controlado de prioridade do StayCard
+
+O campo `priority` aceita exclusivamente:
+
+| Estado | Rótulo visível | Critério de uso |
+|---|---|---|
+| `recommended` | Recomendada | Melhor opção identificada até o momento segundo os critérios territoriais, de conforto, privacidade, logística e custo. Não significa escolhida ou reservada. |
+| `alternative` | Alternativa | Opção viável que atende aos critérios essenciais, mas apresenta compromisso ou vantagem inferior à recomendada. |
+| `less_suitable` | Menos vantajosa | Opção comparável que apresenta desvantagens relevantes e concretas frente às demais, mas ainda pode ser considerada em circunstâncias específicas. A justificativa deve aparecer no conteúdo do card. Não usar como sinônimo de não elegível. |
+| `reference` | Referência de mercado | Referência útil para compreender localização, padrão ou faixa de preço; não integra necessariamente a shortlist elegível. |
+| `excluded` | Excluída da comparação | Propriedade retirada da comparação por decisão editorial fundamentada. Não equivale automaticamente a `eligibility_state=not_eligible`. |
+
+`candidate` e `primary` são valores legados e não integram mais o contrato. Toda chamada deve declarar `priority` explicitamente; não há fallback de classificação. Não classificar automaticamente propriedades existentes como `less_suitable`: revisar cada caso e preservar `reference` e `excluded` quando essas funções forem distintas da recomendação.
+
 
 Regras:
 1. Não criar card para preencher quantidade; incluir somente candidatos com alguma evidência útil.
