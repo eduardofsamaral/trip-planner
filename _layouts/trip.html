@@ -103,11 +103,11 @@ layout: default
             {% if next_base %}
               {% if transfer %}
                 {% assign transfer_status_state = transfer.status_state | default: "neutral" %}
-                <div class="trip-transfer trip-transfer--{{ transfer_status_variant | escape }}" aria-label="Deslocamento de {{ base.name | escape }} para {{ next_base.name | escape }}">
+                <div class="trip-transfer trip-transfer--{{ transfer_status_state | escape }}" aria-label="Deslocamento de {{ base.name | escape }} para {{ next_base.name | escape }}">
                   {% if transfer.icon %}<span class="trip-transfer__icon" role="img" aria-label="{{ transfer.icon_label | default: 'Meio de transporte' | escape }}">{{ transfer.icon | escape }}</span>{% endif %}
                   <span class="trip-transfer__label">{{ transfer.label | default: 'Deslocamento' | escape }}</span>
                   <span class="trip-transfer__route">{{ base.name | escape }} → {{ next_base.name | escape }}</span>
-                  {% if transfer.status %}<span class="trip-transfer__status trip-transfer__status--{{ transfer_status_variant | escape }}">{{ transfer.status | escape }}</span>{% endif %}
+                  {% if transfer.status %}<span class="trip-transfer__status trip-transfer__status--{{ transfer_status_state | escape }}">{{ transfer.status | escape }}</span>{% endif %}
                 </div>
               {% else %}
                 <div class="trip-transfer trip-transfer--pending" aria-label="Deslocamento entre {{ base.name | escape }} e {{ next_base.name | escape }} ainda não documentado">
