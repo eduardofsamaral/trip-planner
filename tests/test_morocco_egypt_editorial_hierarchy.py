@@ -462,7 +462,7 @@ def test_transport_option_tags_have_semantic_variants_in_egypt_and_morocco():
             assert tag, f"{path}: alternativa sem tag de categoria"
             category = tag.group(1)
             assert category in allowed, f"{path}: categoria inválida: {category}"
-            label = re.search(r'class="transport-option__tag transport-option__tag--\\w+">([^<]+)</span>', body)
+            label = re.search(r'class="transport-option__tag transport-option__tag--\w+">([^<]+)</span>', body)
             assert label, f"{path}: tag sem rótulo textual simples"
             prefixes = {
                 "preferred": "Opção principal",
