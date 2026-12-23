@@ -325,7 +325,7 @@ Quando houver propriedades concretas suficientes para comparação, usar o compo
 
 Contrato do componente `trip/stay-card.html`:
 - **Nome da propriedade:** nome publicado, sem apelidos inventados.
-- **Prioridade na comparação:** Recomendada, Alternativa, Menor adequação, Referência de mercado ou Excluída da comparação. O estado é explícito e não representa evidência, adequação, disponibilidade, seleção ou reserva.
+- **Prioridade na comparação:** Recomendada, Alternativa, Menos adequada, Referência de mercado ou Excluída da comparação. O estado é explícito e não representa evidência, adequação, disponibilidade, seleção ou reserva.
 - **Estado de validação (metadado da pesquisa):** cotação observada, unidade por validar, preço parcial, sem cotação para as datas, elegível, não selecionada ou reservada (somente após confirmação expressa). Preservar no conteúdo-fonte e nas pendências; não o renderizar como texto auxiliar ao lado do selo de prioridade.
 - **Região:** bairro/área e micro-localização; não usar apenas o nome amplo da cidade.
 - **Adequação ao roteiro:** razão objetiva para considerar a localização e principal compromisso logístico.
@@ -346,7 +346,7 @@ O campo `priority` aceita exclusivamente:
 |---|---|---|
 | `recommended` | Recomendada | Melhor opção identificada até o momento segundo os critérios territoriais, de conforto, privacidade, logística e custo. Não significa escolhida ou reservada. |
 | `alternative` | Alternativa | Opção viável que atende aos critérios essenciais, mas apresenta compromisso ou vantagem inferior à recomendada. |
-| `less_suitable` | Menor adequação | Opção comparável que apresenta desvantagens relevantes e concretas frente às demais, mas ainda pode ser considerada em circunstâncias específicas. A justificativa deve aparecer no conteúdo do card. Não usar como sinônimo de não elegível. |
+| `less_suitable` | Menos adequada | Opção comparável que apresenta desvantagens relevantes e concretas frente às demais, mas ainda pode ser considerada em circunstâncias específicas. A justificativa deve aparecer no conteúdo do card. Não usar como sinônimo de não elegível. |
 | `reference` | Referência de mercado | Referência útil para compreender localização, padrão ou faixa de preço; não integra necessariamente a shortlist elegível. |
 | `excluded` | Excluída da comparação | Propriedade retirada da comparação por decisão editorial fundamentada. Não equivale automaticamente a `eligibility_state=not_eligible`. |
 
