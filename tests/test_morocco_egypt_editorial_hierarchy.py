@@ -462,6 +462,18 @@ def test_transport_option_tags_have_semantic_variants_in_egypt_and_morocco():
             assert tag, f"{path}: alternativa sem tag de categoria"
             category = tag.group(1)
             assert category in allowed, f"{path}: categoria inválida: {category}"
+            label = re.search(r'class="transport-option__tag transport-option__tag--\w+">([^<]+)</span>', body)
+            assert label, f"{path}: tag sem rótulo textual simples"
+            prefixes = {
+                "preferred": "Opção principal",
+                "alternative": "Alternativa viável",
+                "conditional": "Uso condicionado",
+                "informational": "Informativo",
+            }
+            assert label.group(1).startswith(prefixes[category]), (
+                f"{path}: rótulo não segue o vocabulário controlado de {category}: {label.group(1)}"
+            )
+            assert len(label.group(1)) <= 64, f"{path}: tag excessivamente longa: {label.group(1)}"
             is_preferred = "transport-option--preferred" in card_class.split()
             assert is_preferred == (category == "preferred"), (
                 f"{path}: destaque do card não corresponde à categoria {category}"
@@ -476,7 +488,7 @@ def test_transport_option_tags_have_semantic_variants_in_egypt_and_morocco():
 
 def test_editorial_skill_declares_the_canonical_travel_planning_heading_contract():
     skill = Path("docs/Skill_Apresentacao_Editorial_de_Roteiros.md").read_text(encoding="utf-8")
-    assert "**Versão:** 5.93" in skill
+    assert "**Versão:** 5.94" in skill
     for heading in (
         "Roteiro diário de referência",
         "Linha do tempo diária",
