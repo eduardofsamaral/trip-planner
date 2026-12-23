@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.92
+**Versão:** 5.93
 
 ## Contrato universal — aplicação obrigatória em todos os roteiros
 
@@ -1045,7 +1045,8 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - Transporte local deve ser organizado dentro da cidade-base correspondente e indicar modalidades úteis, acesso às atrações, quando transfer/motorista/guia é mais prático e quais condições precisam ser confirmadas. Só criar a subseção quando houver conteúdo relevante; não manter uma lista global de transporte urbano nem cabeçalho sem conteúdo.
 - Excursões longas e deslocamentos especiais devem ter ficha própria quando afetarem o calendário, o descanso, a contratação ou a segurança. Explicitar duração, ponto de partida/retorno, inclusões e dependências operacionais.
 - Alertas e recomendações devem ficar junto ao trecho a que se referem. Evitar repetir a mesma advertência em parágrafos consecutivos ou em blocos diferentes; preservar a informação mais completa uma única vez.
-- Distinguir visualmente “Preferencial”, “Alternativa”, “Em avaliação” e “A confirmar” por rótulos textuais discretos. Não sugerir compra, reserva ou operação confirmada sem evidência.
+- As tags das alternativas de transporte usam quatro categorias semânticas explícitas, definidas por classe no HTML e nunca inferidas pelo texto: `preferred` (preferencial/modal-base recomendada), `alternative` (alternativa viável), `conditional` (alternativa condicionada, não validada ou ainda em avaliação) e `informational` (característica operacional sem recomendação). Cada categoria tem tratamento visual próprio — verde, azul, âmbar e neutro, respectivamente — com contraste legível e rótulo textual sempre presente.
+- O card recebe `transport-option--preferred` somente quando a alternativa é efetivamente a recomendação principal; a tag correspondente recebe `transport-option__tag--preferred`. As demais categorias não recebem o fundo de card preferencial. Não classificar como preferencial uma descrição meramente factual, como “rede estruturante” ou “rede pública integrada”. Não sugerir compra, reserva ou operação confirmada sem evidência.
 - Fichas usam o sistema visual compartilhado: fundo de card, borda discreta, cantos arredondados, espaçamento consistente, ícones contidos e tags suaves. Não usar sombras, fundos saturados, botões falsos ou cards de altura fixa.
 - Em desktop e celular, fichas devem manter altura natural, leitura confortável e ausência de rolagem horizontal. Tabelas devem ser compactas; em telas estreitas, permitir leitura sem cortar conteúdo.
 - A seção deve preservar links e fontes operacionais, com indicação de que horários, preços, regras e disponibilidade precisam ser reconfirmados antes da reserva.
