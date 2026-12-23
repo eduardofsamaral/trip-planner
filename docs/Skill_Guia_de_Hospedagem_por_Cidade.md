@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 3.5  
+**Versão:** 3.6  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -561,3 +561,11 @@ Condições, restrições e pendências usam `components/alert.html`. O domínio
 ### API semântica do StayCard — implementação
 
 A API de referência está definida em [Contratos Semânticos dos Componentes de Domínio](./Contratos_Semanticos_Componentes.md#2-staycard--hospedagem). Usar priority, evidence_state, quote_state, eligibility_state, evidence_note, quote_note, eligibility_note e research_note, além dos campos de preço, privacidade, condições, detalhes e indicadores. O campo legado status não deve ser usado em novas chamadas. Mensagens existentes que ainda não possam ser classificadas com segurança devem migrar literalmente para research_note; não inventar estados categóricos. A implementação apresenta os estados separados e mantém condições decisórias fora de disclosures.
+
+## Governança de tags e estados de hospedagem
+
+Manter independentes as dimensões de prioridade de pesquisa, evidência, cotação e adequação definidas em [Contratos Semânticos dos Componentes de Domínio](./Contratos_Semanticos_Componentes.md#2-staycard--hospedagem) e na seção 14 desse contrato. A prioridade não comprova evidência, elegibilidade, disponibilidade, seleção ou reserva.
+
+Usar os rótulos canônicos correspondentes aos estados declarados. Mensagens legadas cuja classificação não seja segura permanecem literalmente em `research_note`; não inferir estados categóricos. O estado “Candidata em avaliação” não deve ser introduzido como novo valor até que sua distinção de “Adequação pendente” e “Prioridade de pesquisa” seja aprovada.
+
+Não repetir na tag a categoria “hospedagem”, o nome da propriedade ou outro dado que o cabeçalho do card já identifique. Complementos são opcionais e só devem acrescentar uma condição ou distinção relevante. Preço, localização e acomodação permanecem metadados compactos em Chips; evidência, cotação e adequação permanecem estados independentes.
