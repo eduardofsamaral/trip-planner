@@ -390,7 +390,6 @@ transfers:
     detail: "Cairo → Aswan · previsto no planejamento; operação e horários a confirmar."
     status: "A confirmar"
     status_state: "pending"
-    status_state: "pending"
   - icon: "🚆"
     icon_label: "Trem ou transporte rodoviário"
     label: "Trem ou transfer"
@@ -402,6 +401,7 @@ transfers:
     label: "Voo doméstico"
     detail: "Luxor → Cairo · previsto no planejamento; operação e horários a confirmar."
     status: "A confirmar"
+    status_state: "pending"
 publication: "marked"
 region: "África"
 countries: ["Egito"]
