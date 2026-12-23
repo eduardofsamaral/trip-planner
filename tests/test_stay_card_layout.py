@@ -76,7 +76,7 @@ def test_stay_card_uses_explicit_priority_vocabulary_without_legacy_fallback():
     assert 'when "excluded"' in template and 'assign priority_label = "Excluída da comparação"' in template
     assert "Candidato em avaliação" not in template
     assert "Prioridade de pesquisa" not in template
-    assert 'stay-card--{{ priority | default: "unclassified" | escape }}' in template
+    assert 'stay-card--{{ priority | escape }}' in template
 
 
 def test_stay_card_priority_surface_is_limited_to_recommended_state():
