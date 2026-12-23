@@ -10,13 +10,21 @@
       {% for option in leg.options %}
         {% assign flight_state = option.flight_state | default: "" %}
         {% assign flight_state_label = "" %}
+        {% assign flight_state_class = "" %}
         {% case flight_state %}
-          {% when "recommended" %}{% assign flight_state_label = "Recomendado" %}
-          {% when "alternative" %}{% assign flight_state_label = "Alternativa" %}
-          {% when "low_priority" %}{% assign flight_state_label = "Baixa prioridade" %}
-          {% when "no_route" %}{% assign flight_state_label = "Sem rota identificada" %}
+          {% when "recommended" %}
+            {% assign flight_state_label = "Recomendado" %}
+            {% assign flight_state_class = "recommended" %}
+          {% when "alternative" %}
+            {% assign flight_state_label = "Alternativa" %}
+            {% assign flight_state_class = "alternative" %}
+          {% when "low_priority" %}
+            {% assign flight_state_label = "Baixa prioridade" %}
+            {% assign flight_state_class = "low-priority" %}
+          {% when "no_route" %}
+            {% assign flight_state_label = "Sem rota identificada" %}
+            {% assign flight_state_class = "no-route" %}
         {% endcase %}
-        {% assign flight_state_class = flight_state | replace: "_", "-" %}
         <article class="flight-option{% if flight_state != "" %} flight-option--{{ flight_state_class | escape }}{% endif %}">
           {% if option.route and option.route.size > 0 %}
             <div class="flight-option__route">
