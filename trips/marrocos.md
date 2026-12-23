@@ -2100,15 +2100,31 @@ Referência publicada consultada anteriormente para excursão compartilhada de 4
 - Solicitar proposta específica para quatro noites: Dades/Ouarzazate, duas noites em Merzouga e Midelt. Confirmar refeições, transporte até Fez, passeio de camelo ou alternativa, transfer 4x4, bagagem, gorjetas, paradas/ingressos e política de cancelamento. Almoços e bebidas podem não estar incluídos.
 - Reservar mais €30–60 para o casal em gorjetas, bebidas, lanches e despesas não cobertas, se necessário.
 
-Valores de referência para adultos estrangeiros, consultados em dezembro de 2026. Os cartões resumem o custo de entrada para duas pessoas; tarifas e horários devem ser reconfirmados em 2027.
-<div class="trip-price-grid">
-<article class="trip-price-card"><span class="trip-price-card__city">MARRAKECH</span><strong>1.040 MAD</strong><span>casal · atrações principais</span><p>Bahia 200 · El Badi 200 · Túmulos Saadianos 200 · Ben Youssef 100 · Majorelle 340 MAD.</p><small>Opcionais: Le Jardin Secret + Museu Yves Saint Laurent acrescentam 480 MAD para o casal.</small></article>
-<article class="trip-price-card"><span class="trip-price-card__city">FEZ + EXCURSÃO</span><strong>380 MAD</strong><span>casal · valores confirmados</span><p>Museu Batha 120 · Dar Jamai 60 · Volubilis 200 MAD.</p><small>Ben Inania e Al-Attarine: tarifas a confirmar. Curtumes Chouara: não tratar contribuição como ingresso obrigatório.</small></article>
-<article class="trip-price-card"><span class="trip-price-card__city">RABAT</span><strong>140 MAD</strong><span>casal · Chellah</span><p>Chellah 140 MAD para duas pessoas. Kasbah dos Oudaias, Torre Hassan e Mausoléu de Mohammed V: acesso público gratuito.</p><small>Audioguia de Chellah tem custo adicional.</small></article>
-<article class="trip-price-card"><span class="trip-price-card__city">CASABLANCA</span><strong>280 MAD</strong><span>casal · Mesquita Hassan II</span><p>Visita guiada publicada a 140 MAD por adulto. Centro Art Déco, Habous e Corniche: passeios exteriores sem ingresso geral.</p><small>Confirmar sessão, tarifa e condições diretamente com a Fundação.</small></article>
+Valores de referência para adultos estrangeiros, consultados em dezembro de 2026. A tabela consolida os ingressos por cidade/região; os valores para duas pessoas correspondem a duas entradas adultas. Tarifas e horários devem ser reconfirmados em 2027.
+
+<div class="ticket-reference__table-wrap" tabindex="0" role="region" aria-label="Tabela consolidada de ingressos por cidade; use as setas para rolar horizontalmente" markdown="1">
+
+| Cidade / região | Atração | Por adulto | Casal | Situação e observações |
+|---|---|---:|---:|---|
+| Marrakech | Palácio Bahia | 100 MAD | 200 MAD | Confirmado |
+| Marrakech | Palácio El Badi | 100 MAD | 200 MAD | Confirmado |
+| Marrakech | Túmulos Saadianos | 100 MAD | 200 MAD | Confirmado |
+| Marrakech | Madraça Ben Youssef | 50 MAD | 100 MAD | Confirmado |
+| Marrakech | Jardim Majorelle | 170 MAD | 340 MAD | Confirmado |
+| Fez | Museu Batha | 60 MAD | 120 MAD | Confirmado |
+| Fez | Dar Jamai | 30 MAD | 60 MAD | Confirmado |
+| Fez / Meknes | Volubilis | 100 MAD | 200 MAD | Confirmado; visita opcional no bate-volta |
+| Fez | Madraças Ben Inania e Al-Attarine | 50–100 MAD | 100–200 MAD | Provisão conjunta; confirmar tarifas no local |
+| Rabat | Chellah | 70 MAD | 140 MAD | Confirmado |
+| Casablanca | Mesquita Hassan II · visita guiada | 140 MAD | 280 MAD | Tarifa publicada; confirmar sessão e condições |
+
 </div>
 
-**Subtotal de ingressos com preços confirmados:** 1.840 MAD para o casal (aprox. R$ 1.030), incluindo as cinco atrações principais de Marrakech, Batha, Dar Jamai, Volubilis, Chellah e visita guiada à Mesquita Hassan II. Acrescentar uma provisão de 100–200 MAD para as duas madraças de Fez, sujeita à confirmação no local. O orçamento prudente de atrações fica em **R$ 1.100–1.300 para o casal**, sem guias privados.
+**Subtotais da cesta principal para duas pessoas:** Marrakech 1.040 MAD; Fez + Volubilis 380 MAD; Rabat 140 MAD; Casablanca 280 MAD. **Total confirmado: 1.840 MAD** (aprox. R$ 1.030), sem incluir a provisão das madraças de Fez. Com essa provisão, acrescentar 100–200 MAD ao casal. O orçamento prudente de atrações permanece em **R$ 1.100–1.300 para o casal**, sem guias privados.
+
+**Opcionais fora da cesta principal:** Le Jardin Secret e Museu Yves Saint Laurent acrescentam 480 MAD para o casal. Acesso à Kasbah dos Oudaias, Torre Hassan, Mausoléu de Mohammed V, Centro Art Déco, Habous e Corniche é público/gratuito nas áreas externas indicadas. Audioguia de Chellah, guias privados e serviços de transporte não integram os ingressos acima.
+
+**Observações de visita:** não tratar contribuições nos Curtumes Chouara como ingresso obrigatório. O motorista privado para Meknes + Volubilis é custo de deslocamento/excursão, não ingresso, e já possui provisão própria na categoria de mobilidade.
 
 O roteiro principal aprovado contempla 3 noites em Marrakech, 4 noites durante a excursão (incluídas no pacote), 4 noites em Fez, 3 noites em Rabat e 2 noites em Casablanca: 16 noites no destino, sendo 12 fora da excursão. A saída de Fez para Rabat ocorre no Dia 13; Chellah ocupa o Dia 15 inteiro e a transferência para Casablanca fica para o Dia 16.
 

@@ -192,7 +192,7 @@ Manter fora dos painéis locais o que se aplica ao percurso inteiro ou a mais de
 - visão geral da rota, mapa geral e sequência dos agrupamentos;
 - transportes internacionais e deslocamentos entre agrupamentos;
 - calendário consolidado e orçamento geral;
-- comparação consolidada de ingressos quando os itens forem diretamente comparáveis;
+- comparação consolidada de ingressos quando houver atrações pagas suficientes para uma leitura útil; organizar uma única tabela por cidade/região, com valor por adulto, total para o grupo, situação tarifária e observações; não repetir os mesmos valores em cards ou resumos paralelos. Manter opcionais fora do subtotal principal e separar ingressos de transporte, guias e excursões;
 - vistos, documentos, seguro, saúde, segurança geral e preparação;
 - apresentar a situação de entrada/visto em painel visual compartilhado quando houver requisitos ou isenções relevantes para a nacionalidade considerada; a seção de preparação mantém o checklist e as instruções complementares.
 - contatos de emergência gerais e fontes transversais.

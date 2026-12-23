@@ -141,14 +141,19 @@ class VisitGroupTabsTests(unittest.TestCase):
 
     def test_markdown_comparison_tables_are_responsive(self):
         tables = list(re.finditer(r"(?m)^\|.*\|\n\|[-:| ]+\|\n(?:^\|.*\|\n?)+", self.trip))
-        # O comparativo sazonal foi migrado para cards; permanecem as tabelas editoriais do roteiro.
-        self.assertEqual(len(tables), 1)
+        # A tabela editorial de classificação e o comparativo de ingressos
+        # usam contêineres próprios, ambos acessíveis e com rolagem horizontal.
+        self.assertEqual(len(tables), 2)
         self.assertNotIn("#### Comparação de modais por trecho", self.trip)
         for table in tables:
             before = self.trip[:table.start()].rstrip().splitlines()[-1]
             after = self.trip[table.end():].lstrip().splitlines()[0]
-            self.assertEqual(before, '<div class="table-scroll" tabindex="0" markdown="1">')
+            self.assertRegex(
+                before,
+                r'<div class="(?:table-scroll|ticket-reference__table-wrap)"[^>]*tabindex="0"[^>]*markdown="1">',
+            )
             self.assertEqual(after, "</div>")
+        self.assertIn("| Cidade / região | Atração | Por adulto | Casal | Situação e observações |", self.trip)
 
     def test_morocco_visual_summaries_and_flight_comparison_are_present(self):
         self.assertIn("{% include trip/international-flights.html data=page.international_flights %}", self.trip)
@@ -160,7 +165,9 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn('name: "Atlas–Saara"', self.trip)
         self.assertIn('day_trip_summaries:', self.trip)
         self.assertNotIn("#### Cidades-base e noites", self.trip)
-        self.assertIn('class="trip-price-grid"', self.trip)
+        self.assertIn("| Cidade / região | Atração | Por adulto | Casal | Situação e observações |", self.trip)
+        self.assertNotIn('class="trip-price-grid"', self.trip)
+        self.assertNotIn('class="trip-price-card"', self.trip)
         self.assertIn('class="trip-budget-panel"', self.trip)
         self.assertIn('class="emergency-contacts"', self.trip)
         self.assertIn('name="Embaixada do Brasil em Rabat · Setor Consular"', self.trip)
