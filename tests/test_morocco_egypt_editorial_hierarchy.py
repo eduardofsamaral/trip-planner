@@ -459,8 +459,7 @@ def test_transport_option_tags_have_semantic_variants_in_egypt_and_morocco():
         assert options, f"{path}: nenhum bloco de alternativa de transporte encontrado"
         for card_class, body in options:
             tag = re.search(r'class="transport-option__tag transport-option__tag--(\w+)"', body)
-            if not tag:
-                continue
+            assert tag, f"{path}: alternativa sem tag de categoria"
             category = tag.group(1)
             assert category in allowed, f"{path}: categoria inválida: {category}"
             is_preferred = "transport-option--preferred" in card_class.split()
