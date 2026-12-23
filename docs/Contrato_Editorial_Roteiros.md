@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 2.1  
+**Versão:** 2.2  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -353,6 +353,9 @@ A Skill de Gastronomia governa pesquisa, campos, evidência e componentes; este 
 - **Vocabulário controlado das tags:** o texto deve seguir a estrutura **categoria + complemento funcional opcional**. Usar exatamente os prefixos “Opção principal”, “Alternativa viável”, “Uso condicionado” e “Informativo”, correspondentes às classes `preferred`, `alternative`, `conditional` e `informational`. O complemento, após “ · ”, identifica a função, vantagem comparativa ou condição concreta. Exemplos: “Opção principal · caminhada na medina”, “Alternativa viável · econômica”, “Uso condicionado · voo direto conveniente” e “Informativo · rede integrada”. O prefixo é obrigatório e a classe HTML continua sendo a autoridade da categoria; nunca inferir a classe pelo texto.
 - Não usar adjetivos genéricos ou juízos sem critério, como “mais prático”, “essencial”, “boa opção”, “recomendado no centro histórico”, “premissa econômica”, “modal-base” ou “rede estruturante” como rótulos isolados. Converter a justificativa em complemento verificável, preservando-a no texto descritivo quando necessário.
 - O complemento é opcional quando o tipo de opção já estiver claro (por exemplo, “Opção principal”); não repetir a tag no título ou no parágrafo. Manter a tag curta, comparável entre destinos e fiel ao conteúdo operacional documentado. Se a justificativa não estiver sustentada, usar somente o prefixo da categoria e preservar a incerteza na descrição.
+- Para os componentes de transferência do percurso (incluindo `transfers` e `route_stages[].transfer_after`), declarar o campo `status_state` explicitamente. Estados aceitos: `pending` (pendente/a confirmar), `review` (em avaliação), `reference` (referência de deslocamento) e `neutral` (sem classificação adicional). O estado controla exclusivamente a variante visual; o campo `status` preserva o texto contextual já validado e não deve ser reescrito automaticamente.
+- O layout não pode inferir estado, cor ou variante a partir do texto de `status`, nem usar `status_variant` como contrato paralelo. Na ausência de `status_state`, aplicar `neutral`; não interpretar a redação para preencher o campo.
+- Não confundir o estado semântico da transferência com recomendação do modal, confirmação de reserva ou disponibilidade operacional. A classificação `reference` não significa que o deslocamento foi contratado; `pending` e `review` mantêm as pendências descritas no roteiro.
 - Comparações devem estar associadas ao trecho ou à excursão específica.
 - Separar dados observados, estimativas e itens a reconfirmar.
 - Incluir acesso ao aeroporto, tempo do centro ao aeroporto e antecedência recomendada quando aplicável.
