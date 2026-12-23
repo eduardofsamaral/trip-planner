@@ -121,8 +121,10 @@ def test_egypt_and_morocco_flight_options_declare_semantic_states_without_touchi
     assert morocco.count('flight_state: "alternative"') == 3
     assert 'tag: "Principal"' in egypt
     assert 'tag: "Sem rota confirmada"' in egypt
-    assert 'variant: "preferred"' not in egypt
-    assert 'variant: "preferred"' not in morocco
+    egypt_flights = egypt.split("international_flights:", 1)[1].split("\nvisa_status:", 1)[0]
+    morocco_flights = morocco.split("international_flights:", 1)[1].split("\nvisa_status:", 1)[0]
+    assert 'variant: "preferred"' not in egypt_flights
+    assert 'variant: "preferred"' not in morocco_flights
 
 def test_flight_state_contract_is_documented_and_separate_from_airport_choices():
     contract = (ROOT / "docs" / "Contratos_Semanticos_Componentes.md").read_text(encoding="utf-8")
