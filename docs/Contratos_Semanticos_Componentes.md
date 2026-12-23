@@ -210,7 +210,7 @@ Este contrato define a semântica das tags de estado/recomendação nos componen
 | Prioridade editorial | `complementary` | Complementar | Interesse adicional, sem prioridade principal. |
 | Hospedagem — prioridade | `recommended` | Recomendada | Melhor opção identificada segundo os critérios definidos; não é seleção ou reserva. |
 | Hospedagem — prioridade | `alternative` | Alternativa | Opção viável com compromisso ou vantagem inferior à recomendada. |
-| Hospedagem — prioridade | `less_suitable` | Menor adequação | Opção comparável com desvantagens concretas, ainda considerada em circunstâncias específicas; justificar no card. Não significa inelegível. |
+| Hospedagem — prioridade | `less_suitable` | Menos adequada | Opção comparável com desvantagens concretas, ainda considerada em circunstâncias específicas; justificar no card. Não significa inelegível. |
 | Hospedagem — prioridade | `reference` | Referência de mercado | Referência comparativa; não implica adequação. |
 | Hospedagem — prioridade | `excluded` | Excluída da comparação | Retirada da comparação; não significa inelegibilidade. |
 | Hospedagem — evidência | `evidence_state`: verificada, parcial, não verificada ou desatualizada | Evidência verificada, Evidência parcial, Evidência não verificada, Evidência desatualizada | Valores descritivos documentados na API atual; confirmar os literais efetivamente aceitos pelo renderer antes de migrar chamadas. Qualidade/atualidade da evidência; não cotação ou disponibilidade. |
