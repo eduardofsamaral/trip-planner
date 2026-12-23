@@ -295,6 +295,7 @@ route_stages:
       from: "Rabat"
       to: "Casablanca"
       status: "Horários a confirmar"
+      status_state: "pending"
   - type: "city"
     name: "Casablanca"
     nights: 2
@@ -533,6 +534,7 @@ transfers:
     icon_label: "Trem"
     label: "Trem ONCF"
     status: "Horários a confirmar"
+    status_state: "pending"
 ---
 <!-- PUBLIC:START -->
 
