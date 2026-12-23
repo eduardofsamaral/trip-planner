@@ -1923,9 +1923,10 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
       <div class="transport-option__top"><strong>Ônibus CTM</strong><span class="transport-option__tag transport-option__tag--alternative">Alternativa rodoviária</span></div>
       <p>Exige conferir duração, frequência, tarifa e franquia de bagagem para a data. Considerar também o acesso aos terminais e o tempo porta a porta até as hospedagens.</p>
     </article>
-    <article class="transport-option"><div class="transport-option__top"><strong>Carro ou táxi privado</strong><span class="transport-option__tag transport-option__tag--conditional">Sem cotação comparável</span></div>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Carro ou táxi privado</strong><span class="transport-option__tag transport-option__tag--conditional">Sem cotação comparável</span></div>
       <p>Pode oferecer flexibilidade, mas não há cotação comparável registrada. Trânsito, custo e necessidade de organizar estacionamento reduzem a vantagem frente ao trem.</p>
-    
+    </article>
   </div>
   <p class="transport-card__note"><strong>Recomendação de planejamento:</strong> usar o trem ONCF como referência para o roteiro independente. Comparar o tempo porta a porta a partir dos endereços das hospedagens e comprar após confirmar o calendário ferroviário.</p>
 </div>
@@ -1943,9 +1944,10 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
       <div class="transport-option__duration">Referência de 1–1h20</div>
       <p>Foi encontrada referência pontual de tarifas desde 35 MAD. Frequência, duração, terminal e preço precisam ser confirmados para a data; bagagem pode ter cobrança própria.</p>
     </article>
-    <article class="transport-option"><div class="transport-option__top"><strong>Carro ou táxi privado</strong><span class="transport-option__tag transport-option__tag--conditional">Sem cotação comparável</span></div>
+    <article class="transport-option">
+      <div class="transport-option__top"><strong>Carro ou táxi privado</strong><span class="transport-option__tag transport-option__tag--conditional">Sem cotação comparável</span></div>
       <p>Oferece deslocamento porta a porta, mas depende de trânsito e não há cotação comparável registrada. Não é a opção-base do planejamento.</p>
-    
+    </article>
   </div>
   <p class="transport-card__note"><strong>Recomendação de planejamento:</strong> manter o trem como referência e comparar o tempo porta a porta com o ônibus apenas quando os horários e terminais estiverem definidos.</p>
 </div>
