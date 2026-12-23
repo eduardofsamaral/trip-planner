@@ -447,9 +447,36 @@ def test_egypt_and_morocco_share_the_canonical_travel_planning_heading_tree():
         )
 
 
+def test_transport_option_tags_have_semantic_variants_in_egypt_and_morocco():
+    styles = Path("assets/main.scss").read_text(encoding="utf-8")
+    allowed = ("preferred", "alternative", "conditional", "informational")
+    for path in ("trips/egito.md", "trips/marrocos.md"):
+        content = Path(path).read_text(encoding="utf-8")
+        options = re.findall(
+            r'<article class="([^"]*transport-option[^"]*)">([\s\S]*?)</article>',
+            content,
+        )
+        assert options, f"{path}: nenhum bloco de alternativa de transporte encontrado"
+        for card_class, body in options:
+            tag = re.search(r'class="transport-option__tag transport-option__tag--(\w+)"', body)
+            assert tag, f"{path}: alternativa sem tag de categoria"
+            category = tag.group(1)
+            assert category in allowed, f"{path}: categoria inválida: {category}"
+            is_preferred = "transport-option--preferred" in card_class.split()
+            assert is_preferred == (category == "preferred"), (
+                f"{path}: destaque do card não corresponde à categoria {category}"
+            )
+    for category in allowed:
+        assert f".transport-option__tag--{category}" in styles
+    assert "var(--ds-semantic-color-surface-success)" in styles
+    assert "var(--ds-semantic-color-surface-info)" in styles
+    assert "var(--ds-semantic-color-surface-warning)" in styles
+    assert "var(--ds-semantic-color-surface-neutral)" in styles
+
+
 def test_editorial_skill_declares_the_canonical_travel_planning_heading_contract():
     skill = Path("docs/Skill_Apresentacao_Editorial_de_Roteiros.md").read_text(encoding="utf-8")
-    assert "**Versão:** 5.84" in skill
+    assert "**Versão:** 5.93" in skill
     for heading in (
         "Roteiro diário de referência",
         "Linha do tempo diária",

@@ -1001,15 +1001,15 @@ A comparação foi refeita considerando os cinco dias de visitas, com um único 
 
   <div class="transport-options" aria-label="Modalidades de transporte local no Cairo e em Gizé">
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Metrô e caminhada em trechos adequados</strong></div>
+      <div class="transport-option__top"><strong>Metrô e caminhada em trechos adequados</strong><span class="transport-option__tag transport-option__tag--informational">Rede urbana complementar</span></div>
       <p>Úteis em deslocamentos urbanos compatíveis com a rede, a localização da hospedagem e as condições do dia. Não depender de caminhar entre atrações distantes.</p>
     </article>
     <article class="transport-option transport-option--preferred">
-      <div class="transport-option__top"><strong>Aplicativo, táxi identificado ou transfer</strong><span class="transport-option__tag">Mais prático para atrações afastadas</span></div>
+      <div class="transport-option__top"><strong>Aplicativo, táxi identificado ou transfer</strong><span class="transport-option__tag transport-option__tag--preferred">Mais prático para atrações afastadas</span></div>
       <p>Usar para o Planalto de Gizé e o Grande Museu Egípcio. Confirmar portão de entrada, ponto de retorno, motorista e preço/forma de pagamento.</p>
     </article>
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Motorista/guia por período ou excursão</strong></div>
+    <article class="transport-option transport-option--preferred">
+      <div class="transport-option__top"><strong>Motorista/guia por período ou excursão</strong><span class="transport-option__tag transport-option__tag--preferred">Mais eficiente para visitas combinadas</span></div>
       <p>Mais adequado para combinar Saqqara e Mênfis no mesmo percurso. Definir roteiro, duração, inclusões, preço e retorno antes da contratação; o transporte público combinado pode consumir muito tempo.</p>
     </article>
   </div>
@@ -1421,15 +1421,15 @@ Um diretório informa cartões aceitos, mas essa informação não foi confirmad
 
   <div class="transport-options" aria-label="Modalidades de transporte local em Aswan">
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Táxi, aplicativo ou transfer</strong></div>
+      <div class="transport-option__top"><strong>Táxi, aplicativo ou transfer</strong><span class="transport-option__tag transport-option__tag--informational">Complemento porta a porta</span></div>
       <p>Para deslocamentos urbanos e ligações com a hospedagem. Confirmar previamente preço, ponto de embarque e retorno.</p>
     </article>
     <article class="transport-option transport-option--preferred">
-      <div class="transport-option__top"><strong>Carro até o embarcadouro + barco para Philae</strong><span class="transport-option__tag">Necessário para a visita à ilha</span></div>
+      <div class="transport-option__top"><strong>Carro até o embarcadouro + barco para Philae</strong><span class="transport-option__tag transport-option__tag--preferred">Necessário para a visita à ilha</span></div>
       <p>Planejar as duas etapas: transporte terrestre até o embarcadouro e barco até a ilha/complexo. Confirmar local de embarque, espera, ingresso e retorno.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Barco para passeios pelo Nilo</strong></div>
+      <div class="transport-option__top"><strong>Barco para passeios pelo Nilo</strong><span class="transport-option__tag transport-option__tag--alternative">Experiência complementar</span></div>
       <p>Combinar duração, percurso, preço e condições de retorno antes do embarque.</p>
     </article>
   </div>
@@ -1861,15 +1861,15 @@ Fontes: <a href='https://restaurantguru.com/Sofra-Luxor'>Restaurant Guru — fai
 
   <div class="transport-options" aria-label="Modalidades de transporte local em Luxor">
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Margem leste — táxi, aplicativo ou transfer</strong></div>
+      <div class="transport-option__top"><strong>Margem leste — táxi, aplicativo ou transfer</strong><span class="transport-option__tag transport-option__tag--informational">Acesso local complementar</span></div>
       <p>Karnak e Templo de Luxor podem ser combinados por transporte rodoviário. Caminhar apenas em trechos curtos e em horários amenos.</p>
     </article>
     <article class="transport-option transport-option--preferred">
-      <div class="transport-option__top"><strong>Margem oeste — motorista/guia contratado</strong><span class="transport-option__tag">Mais prático para múltiplos sítios</span></div>
+      <div class="transport-option__top"><strong>Margem oeste — motorista/guia contratado</strong><span class="transport-option__tag transport-option__tag--preferred">Mais prático para múltiplos sítios</span></div>
       <p>Vale dos Reis, Templo de Hatshepsut e Colossos de Memnon ficam em áreas separadas. Contratar por meio período ou dia inteiro, com paradas e retorno ao hotel definidos.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Ferry local — travessia do Nilo</strong></div>
+      <div class="transport-option__top"><strong>Ferry local — travessia do Nilo</strong><span class="transport-option__tag transport-option__tag--alternative">Alternativa para travessia pontual</span></div>
       <p>Pode servir para travessias pontuais, conforme disponibilidade e localização do embarque. Para visitar vários sítios no mesmo dia, transfer rodoviário tende a ser mais simples.</p>
     </article>
   </div>
@@ -2059,22 +2059,22 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h5>Cairo → Aswan</h5><span class="transport-card__subtitle">Deslocamento para o Alto Egito</span></div></div>
   <div class="transport-options" aria-label="Alternativas de transporte entre Cairo e Aswan">
     <article class="transport-option transport-option--preferred">
-      <div class="transport-option__top"><strong>Voo doméstico direto</strong><span class="transport-option__tag">Preferencial</span></div>
+      <div class="transport-option__top"><strong>Voo doméstico direto</strong><span class="transport-option__tag transport-option__tag--preferred">Preferencial</span></div>
       <div class="transport-option__duration">1h20–1h30 de voo</div>
       <p>Comparar horários, bagagem, aeroportos e tempo porta a porta, incluindo traslados e procedimentos.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Trem noturno / sleeper</strong></div>
+      <div class="transport-option__top"><strong>Trem noturno / sleeper</strong><span class="transport-option__tag transport-option__tag--alternative">Alternativa noturna</span></div>
       <div class="transport-option__duration">9,5–10,5 h</div>
       <p>Pode poupar uma noite de hotel; considerar cabine, conforto, estação e política de venda.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Trem diurno</strong></div>
+      <div class="transport-option__top"><strong>Trem diurno</strong><span class="transport-option__tag transport-option__tag--alternative">Alternativa diurna</span></div>
       <div class="transport-option__duration">9–11 h</div>
       <p>Alternativa para quem prefere viajar durante o dia; conferir serviço e classe.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Ônibus</strong></div>
+      <div class="transport-option__top"><strong>Ônibus</strong><span class="transport-option__tag transport-option__tag--alternative">Alternativa econômica</span></div>
       <div class="transport-option__duration">Em geral 9–10 h ou mais</div>
       <p>Pode ser econômico, mas tende a ser menos confortável e sujeito a variações.</p>
     </article>
@@ -2090,22 +2090,22 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚆</span><div><h5>Aswan → Luxor</h5><span class="transport-card__subtitle">Deslocamento entre bases do Alto Egito</span></div><span class="transport-card__status transport-card__status--review">Em avaliação</span></div>
   <div class="transport-options" aria-label="Alternativas de transporte entre Aswan e Luxor">
     <article class="transport-option transport-option--preferred">
-      <div class="transport-option__top"><strong>Trem diurno</strong><span class="transport-option__tag">Preferencial</span></div>
+      <div class="transport-option__top"><strong>Trem diurno</strong><span class="transport-option__tag transport-option__tag--preferred">Preferencial</span></div>
       <div class="transport-option__duration">3–4 h</div>
       <p>Boa opção independente; verificar horário, classe, estação e política de venda.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Transfer privado</strong></div>
+      <div class="transport-option__top"><strong>Transfer privado</strong><span class="transport-option__tag transport-option__tag--alternative">Alternativa flexível</span></div>
       <div class="transport-option__duration">3–4 h de estrada, sem paradas longas</div>
       <p>Flexível; pode incluir Edfu e Kom Ombo se contratados previamente.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Cruzeiro pelo Nilo</strong></div>
+      <div class="transport-option__top"><strong>Cruzeiro pelo Nilo</strong><span class="transport-option__tag transport-option__tag--informational">Experiência de transporte</span></div>
       <div class="transport-option__duration">Normalmente 3–4 noites</div>
       <p>Experiência de viagem, não apenas transporte; confirmar embarque, itinerário, noites, refeições, excursões e taxas.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Voo</strong></div>
+      <div class="transport-option__top"><strong>Voo</strong><span class="transport-option__tag transport-option__tag--conditional">Depende de voo direto conveniente</span></div>
       <div class="transport-option__duration">Disponibilidade limitada e variável</div>
       <p>Considerar apenas se houver voo direto conveniente; comparar tempo total porta a porta.</p>
     </article>
@@ -2118,17 +2118,17 @@ Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conex
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">✈️</span><div><h5>Luxor → Cairo</h5><span class="transport-card__subtitle">Retorno e conexão internacional</span></div></div>
   <div class="transport-options" aria-label="Alternativas de transporte entre Luxor e Cairo">
     <article class="transport-option transport-option--preferred">
-      <div class="transport-option__top"><strong>Voo doméstico direto</strong><span class="transport-option__tag">Preferencial</span></div>
+      <div class="transport-option__top"><strong>Voo doméstico direto</strong><span class="transport-option__tag transport-option__tag--preferred">Preferencial</span></div>
       <div class="transport-option__duration">1–1 h 45 min de voo</div>
       <p>Preferencial para retornar ao Cairo e preservar a margem antes do voo internacional; considerar também traslados e procedimentos.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Trem noturno / sleeper</strong></div>
+      <div class="transport-option__top"><strong>Trem noturno / sleeper</strong><span class="transport-option__tag transport-option__tag--alternative">Alternativa noturna</span></div>
       <div class="transport-option__duration">12–13 h</div>
       <p>Alternativa longa; considerar conforto e chegada após uma noite de viagem.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Trem diurno ou ônibus</strong></div>
+      <div class="transport-option__top"><strong>Trem diurno ou ônibus</strong><span class="transport-option__tag transport-option__tag--conditional">Depende do custo ou experiência</span></div>
       <div class="transport-option__duration">Muitas horas</div>
       <p>Considerar apenas se preço ou experiência justificar o tempo adicional.</p>
     </article>
