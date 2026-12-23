@@ -537,7 +537,8 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   white-space: nowrap;
 }
 .ticket-status {
-  display: inline-flex;
+  display: block;
+  width: fit-content;
   align-items: center;
   margin-top: .28rem;
   padding: .18rem .48rem;
