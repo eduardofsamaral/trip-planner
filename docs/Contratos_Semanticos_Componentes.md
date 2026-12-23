@@ -6,7 +6,7 @@ permalink: /metodo/contratos-semanticos-componentes/
 
 # Contratos Semânticos dos Componentes de Domínio
 
-**Versão:** 1.8  
+**Versão:** 1.9  
 **Estado:** APIs semânticas de RestaurantCard, StayCard, ExperienceCard, VisitCard e FoodCard implementadas e integradas na `main` (PRs #325, #327, #328, #330 e #331). RegionCard e VisaCard permanecem com os contratos preservados, sem migração semântica adicional nesta etapa.
 
 Este documento define as APIs semânticas dos componentes de domínio. A presença de um campo aqui não significa que o renderer já o consuma.
@@ -27,7 +27,7 @@ Este documento define as APIs semânticas dos componentes de domínio. A presen�
 
 | Campo | Função |
 |---|---|
-| priority | Prioridade na comparação: principal, alternativa, referência ou excluída; não representa evidência, elegibilidade nem reserva. `excluded` significa retirado da comparação, não “não elegível”. |
+| priority | Estado explícito de prioridade: `recommended`, `alternative`, `less_suitable`, `reference` ou `excluded`; não representa evidência, elegibilidade nem reserva. `reference` é referência de mercado e `excluded` significa retirado da comparação, não “não elegível”. Não há valor padrão. |
 | evidence_state | Estado da evidência: verificada, parcial, não verificada ou desatualizada. |
 | quote_state | Situação da cotação: disponível, parcial, indisponível ou não pesquisada. |
 | eligibility_state | Adequação: elegível, condicional, não elegível ou pendente. |
@@ -208,8 +208,9 @@ Este contrato define a semântica das tags de estado/recomendação nos componen
 | Prioridade editorial | `must-see` | Imperdível | Relevância editorial da visita. |
 | Prioridade editorial | `recommended` | Recomendada | Relevância editorial; não indica disponibilidade. |
 | Prioridade editorial | `complementary` | Complementar | Interesse adicional, sem prioridade principal. |
-| Hospedagem — prioridade | `primary` | Prioridade de pesquisa | Posição na comparação; não é seleção ou reserva. |
-| Hospedagem — prioridade | `alternative` | Alternativa | Opção secundária de comparação. |
+| Hospedagem — prioridade | `recommended` | Recomendada | Melhor opção identificada segundo os critérios definidos; não é seleção ou reserva. |
+| Hospedagem — prioridade | `alternative` | Alternativa | Opção viável com compromisso ou vantagem inferior à recomendada. |
+| Hospedagem — prioridade | `less_suitable` | Menos vantajosa | Opção comparável com desvantagens concretas, ainda considerada em circunstâncias específicas; justificar no card. Não significa inelegível. |
 | Hospedagem — prioridade | `reference` | Referência de mercado | Referência comparativa; não implica adequação. |
 | Hospedagem — prioridade | `excluded` | Excluída da comparação | Retirada da comparação; não significa inelegibilidade. |
 | Hospedagem — evidência | `evidence_state`: verificada, parcial, não verificada ou desatualizada | Evidência verificada, Evidência parcial, Evidência não verificada, Evidência desatualizada | Valores descritivos documentados na API atual; confirmar os literais efetivamente aceitos pelo renderer antes de migrar chamadas. Qualidade/atualidade da evidência; não cotação ou disponibilidade. |
@@ -228,7 +229,7 @@ Os estados de visto/entrada e os estados de voos mantêm os contratos específic
 
 FoodCard e RestaurantCard ainda possuem chamadas legadas com texto de tag e estilo. Até que os estados de domínio sejam inventariados e formalizados, preservar esses valores; não classificar automaticamente texto livre como prioridade, evidência ou status. Novas chamadas não devem introduzir novos rótulos genéricos sem declarar a família e o critério.
 
-Para hospedagem, o estado `candidate`/“Candidata em avaliação” não é incorporado ao vocabulário obrigatório nesta versão: só poderá ser usado após decisão explícita sobre sua diferença em relação a `pending` e `primary`.
+Para hospedagem, `candidate` e `primary` são valores legados e não são aceitos no contrato atual. `priority` deve ser declarado explicitamente como `recommended`, `alternative`, `less_suitable`, `reference` ou `excluded`; não há fallback. Não migrar automaticamente opções para `less_suitable`: preservar `reference` e `excluded` quando suas funções forem distintas da recomendação.
 
 ### 14.4 Critérios de conformidade
 
