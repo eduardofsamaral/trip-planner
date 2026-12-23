@@ -349,6 +349,7 @@ A Skill de Gastronomia governa pesquisa, campos, evidência e componentes; este 
 ### 4.5 Transportes
 
 - Organizar a análise por trecho: origem/destino, alternativas, duração porta a porta, custo, conforto, frequência, conexões e riscos.
+- Distinguir visualmente a opção preferencial, as alternativas viáveis, as alternativas condicionais/em avaliação e as etiquetas meramente informativas. A categoria deve ser explícita na marcação semântica, não inferida pelo texto; somente a opção efetivamente recomendada recebe o fundo de destaque do card.
 - Comparações devem estar associadas ao trecho ou à excursão específica.
 - Separar dados observados, estimativas e itens a reconfirmar.
 - Incluir acesso ao aeroporto, tempo do centro ao aeroporto e antecedência recomendada quando aplicável.
