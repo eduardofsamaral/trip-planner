@@ -71,7 +71,7 @@ def test_stay_card_uses_explicit_priority_vocabulary_without_legacy_fallback():
     assert "stay.priority | default:" not in template
     assert 'when "recommended"' in template and 'assign priority_label = "Recomendada"' in template
     assert 'when "alternative"' in template and 'assign priority_label = "Alternativa"' in template
-    assert 'when "less_suitable"' in template and 'assign priority_label = "Menos vantajosa"' in template
+    assert 'when "less_suitable"' in template and 'assign priority_label = "Menor adequação"' in template
     assert 'when "reference"' in template and 'assign priority_label = "Referência de mercado"' in template
     assert 'when "excluded"' in template and 'assign priority_label = "Excluída da comparação"' in template
     assert "Candidato em avaliação" not in template
