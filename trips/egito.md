@@ -1982,17 +1982,17 @@ Antes de classificar qualquer propriedade como recomendada, registrar para a mes
 <div class="table-scroll" role="region" aria-label="Cesta-base do roteiro" tabindex="0" markdown="1">
 
 | Cidade / região | Visita incluída no roteiro-base | Por adulto | Casal | Observações |
-|---|---:|---|
-| Cairo / Gizé | Necrópole de Gizé | <strong>EGP 700</strong><span class="ticket-status ticket-status--published">Publicado</span> | EGP 1.400<span class="ticket-status ticket-status--published">Publicado</span> | Entrada do planalto; não inclui entrada interna nas pirâmides |
-| Cairo / Gizé | Grande Museu Egípcio (GEM) | <strong>EGP 1.830</strong><span class="ticket-status ticket-status--published">Tarifa anunciada</span> | EGP 3.660<span class="ticket-status ticket-status--published">Tarifa anunciada</span> | Valor anunciado pela autoridade desde 01/11/2026; conferir valor efetivamente apresentado no checkout oficial |
-| Cairo | Cidadela de Saladino | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | EGP 1.100<span class="ticket-status ticket-status--published">Publicado</span> | Tarifa estrangeiro publicada |
-| Cairo / Gizé | Saqqara — bilhete all-inclusive | <strong>EGP 1.400</strong><span class="ticket-status ticket-status--published">Publicado</span> | EGP 2.800<span class="ticket-status ticket-status--published">Publicado</span> | Inclui complexo de Djoser, tumbas listadas e Museu Imhotep |
-| Luxor | Karnak | <strong>EGP 600</strong><span class="ticket-status ticket-status--published">Publicado</span> | EGP 1.200<span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro |
-| Luxor | Templo de Luxor | <strong>EGP 500</strong><span class="ticket-status ticket-status--published">Publicado</span> | EGP 1.000<span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro |
-| Luxor | Vale dos Reis | <strong>EGP 750</strong><span class="ticket-status ticket-status--published">Publicado</span> | EGP 1.500<span class="ticket-status ticket-status--published">Publicado</span> | Bilhete-base; tumbas especiais são adicionais |
-| Luxor | Templo de Hatshepsut | <strong>EGP 440</strong><span class="ticket-status ticket-status--published">Publicado</span> | EGP 880<span class="ticket-status ticket-status--published">Publicado</span> | Adulto estrangeiro |
-| Aswan | Templo de Philae | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | EGP 1.100<span class="ticket-status ticket-status--published">Publicado</span> | Barco até a ilha é custo separado |
-| Aswan · excursão opcional | Abu Simbel | <strong>EGP 822</strong><span class="ticket-status ticket-status--published">Portal oficial</span> | EGP 1.644<span class="ticket-status ticket-status--published">Portal oficial</span> | Valor atual no portal; PDF ministerial ainda mostra EGP 750 |
+|---|---|---:|---:|---|
+| Cairo / Gizé | Necrópole de Gizé | <strong>EGP 700</strong><span class="ticket-status ticket-status--published">Publicado</span> | EGP 1.400 | Entrada do planalto; não inclui entrada interna nas pirâmides |
+| Cairo / Gizé | Grande Museu Egípcio (GEM) | <strong>EGP 1.830</strong><span class="ticket-status ticket-status--published">Tarifa anunciada</span> | EGP 3.660 | Valor anunciado pela autoridade desde 01/11/2026; conferir valor efetivamente apresentado no checkout oficial |
+| Cairo | Cidadela de Saladino | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | EGP 1.100 | Tarifa estrangeiro publicada |
+| Cairo / Gizé | Saqqara — bilhete all-inclusive | <strong>EGP 1.400</strong><span class="ticket-status ticket-status--published">Publicado</span> | EGP 2.800 | Inclui complexo de Djoser, tumbas listadas e Museu Imhotep |
+| Luxor | Karnak | <strong>EGP 600</strong><span class="ticket-status ticket-status--published">Publicado</span> | EGP 1.200 | Adulto estrangeiro |
+| Luxor | Templo de Luxor | <strong>EGP 500</strong><span class="ticket-status ticket-status--published">Publicado</span> | EGP 1.000 | Adulto estrangeiro |
+| Luxor | Vale dos Reis | <strong>EGP 750</strong><span class="ticket-status ticket-status--published">Publicado</span> | EGP 1.500 | Bilhete-base; tumbas especiais são adicionais |
+| Luxor | Templo de Hatshepsut | <strong>EGP 440</strong><span class="ticket-status ticket-status--published">Publicado</span> | EGP 880 | Adulto estrangeiro |
+| Aswan | Templo de Philae | <strong>EGP 550</strong><span class="ticket-status ticket-status--published">Publicado</span> | EGP 1.100 | Barco até a ilha é custo separado |
+| Aswan · excursão opcional | Abu Simbel | <strong>EGP 822</strong><span class="ticket-status ticket-status--published">Portal oficial</span> | EGP 1.644 | Valor atual no portal; PDF ministerial ainda mostra EGP 750 |
 
 </div>
 
