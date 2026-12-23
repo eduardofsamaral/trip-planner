@@ -540,7 +540,14 @@ class AdditionalVisualContractTests(unittest.TestCase):
 
     def test_base_transfer_statuses_have_distinct_textual_variants(self):
         layout = (ROOT / "_layouts" / "trip.html").read_text(encoding="utf-8")
-        self.assertIn('trip-transfer__status--{{ transfer_status_variant | escape }}', layout)
+        self.assertIn('trip-transfer__status--{{ transfer_status_state | escape }}', layout)
+        self.assertIn('transfer.status_state', layout)
+        self.assertIn('stage.transfer_after.status_state', layout)
+        self.assertNotIn('transfer_status_variant', layout)
+        self.assertNotIn('status_text', layout)
+        self.assertNotIn('contains "avaliação"', layout)
+        self.assertNotIn('contains "confirmar"', layout)
+        self.assertNotIn('contains "modal-base"', layout)
         for variant in ("preferred", "reference", "review", "pending"):
             self.assertIn(f".trip-transfer__status--{variant}", SCSS)
 

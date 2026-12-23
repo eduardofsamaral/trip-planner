@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.95
+**Versão:** 5.96
 
 ## Contrato universal — aplicação obrigatória em todos os roteiros
 
@@ -1696,6 +1696,18 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - A recomendação é expressa por tag com cor semântica própria e rótulo textual obrigatório: preferred (positivo), reference (informativo), alternative (neutro), conditional/unconfirmed (atenção), not_recommended/not_approved (restritivo).
 - A cor da tag não deve ser confundida com a superfície da alternativa: somente a opção preferred mantém fundo diferenciado; todas as demais usam superfície neutra. A cor nunca é o único sinal do estado.
 - Validar separação estrutural, cores das tags, superfície exclusiva da opção preferencial, contraste e responsividade.
+
+## Estados semânticos das transferências do percurso
+
+O contrato de transferências da seção 4.5 do [Contrato Editorial dos Roteiros](./Contrato_Editorial_Roteiros.md) é obrigatório para os dois formatos de percurso renderizados pelo layout: `page.transfers` e `route_stages[].transfer_after`.
+
+- Declarar `status_state` em cada transferência que tenha classificação visual: `pending`, `review`, `reference` ou `neutral`.
+- `status_state` controla a classe visual; `status` continua contendo a redação contextual destinada ao leitor. Preservar textos existentes, como “Horários a confirmar”, sem substituí-los por um rótulo genérico.
+- O layout usa somente `status_state`; nunca deduz a classe por palavras como “avaliação”, “confirmar” ou “modal-base”.
+- Ausência de estado significa `neutral`, não autorização para interpretar o texto.
+- Não alterar a recomendação de transporte, a situação de contratação ou o conteúdo descritivo ao classificar visualmente a transferência.
+
+Na validação, verificar ambos os caminhos do layout, a ausência de inferência textual, os estados declarados nos dados e a preservação dos textos visíveis.
 
 ## Governança transversal de tags — aplicação editorial
 

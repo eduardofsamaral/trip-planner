@@ -74,16 +74,12 @@ layout: default
               {% if stage.type == 'circuit' and stage.route %}<span class="trip-base__route">{{ stage.route | escape }}</span>{% endif %}
             </article>
             {% if stage.transfer_after %}
-              {% assign transfer_status_variant = stage.transfer_after.status_variant | default: "neutral" %}
-              {% if transfer_status_variant == "neutral" %}
-                {% assign stage_status_text = stage.transfer_after.status | downcase %}
-                {% if stage_status_text contains "avaliação" %}{% assign transfer_status_variant = "review" %}{% elsif stage_status_text contains "confirmar" %}{% assign transfer_status_variant = "pending" %}{% elsif stage_status_text contains "modal-base" %}{% assign transfer_status_variant = "reference" %}{% endif %}
-              {% endif %}
-              <div class="trip-transfer trip-transfer--{{ transfer_status_variant | escape }}" aria-label="Deslocamento de {{ stage.transfer_after.from | escape }} para {{ stage.transfer_after.to | escape }}">
+              {% assign transfer_status_state = stage.transfer_after.status_state | default: "neutral" %}
+              <div class="trip-transfer trip-transfer--{{ transfer_status_state | escape }}" aria-label="Deslocamento de {{ stage.transfer_after.from | escape }} para {{ stage.transfer_after.to | escape }}">
                 {% if stage.transfer_after.icon %}<span class="trip-transfer__icon" aria-hidden="true">{{ stage.transfer_after.icon | escape }}</span>{% endif %}
                 <span class="trip-transfer__label">{{ stage.transfer_after.label | escape }}</span>
                 <span class="trip-transfer__route">{{ stage.transfer_after.from | escape }} → {{ stage.transfer_after.to | escape }}</span>
-                {% if stage.transfer_after.status %}<span class="trip-transfer__status trip-transfer__status--{{ transfer_status_variant | escape }}">{{ stage.transfer_after.status | escape }}</span>{% endif %}
+                {% if stage.transfer_after.status %}<span class="trip-transfer__status trip-transfer__status--{{ transfer_status_state | escape }}">{{ stage.transfer_after.status | escape }}</span>{% endif %}
               </div>
             {% endif %}
           {% endfor %}
@@ -106,16 +102,12 @@ layout: default
             {% assign transfer = page.transfers[transfer_index] %}
             {% if next_base %}
               {% if transfer %}
-                {% assign transfer_status_variant = transfer.status_variant | default: "neutral" %}
-                {% if transfer_status_variant == "neutral" %}
-                  {% assign transfer_status_text = transfer.status | downcase %}
-                  {% if transfer_status_text contains "avaliação" %}{% assign transfer_status_variant = "review" %}{% elsif transfer_status_text contains "confirmar" %}{% assign transfer_status_variant = "pending" %}{% elsif transfer_status_text contains "modal-base" %}{% assign transfer_status_variant = "reference" %}{% endif %}
-                {% endif %}
-                <div class="trip-transfer trip-transfer--{{ transfer_status_variant | escape }}" aria-label="Deslocamento de {{ base.name | escape }} para {{ next_base.name | escape }}">
+                {% assign transfer_status_state = transfer.status_state | default: "neutral" %}
+                <div class="trip-transfer trip-transfer--{{ transfer_status_state | escape }}" aria-label="Deslocamento de {{ base.name | escape }} para {{ next_base.name | escape }}">
                   {% if transfer.icon %}<span class="trip-transfer__icon" role="img" aria-label="{{ transfer.icon_label | default: 'Meio de transporte' | escape }}">{{ transfer.icon | escape }}</span>{% endif %}
                   <span class="trip-transfer__label">{{ transfer.label | default: 'Deslocamento' | escape }}</span>
                   <span class="trip-transfer__route">{{ base.name | escape }} → {{ next_base.name | escape }}</span>
-                  {% if transfer.status %}<span class="trip-transfer__status trip-transfer__status--{{ transfer_status_variant | escape }}">{{ transfer.status | escape }}</span>{% endif %}
+                  {% if transfer.status %}<span class="trip-transfer__status trip-transfer__status--{{ transfer_status_state | escape }}">{{ transfer.status | escape }}</span>{% endif %}
                 </div>
               {% else %}
                 <div class="trip-transfer trip-transfer--pending" aria-label="Deslocamento entre {{ base.name | escape }} e {{ next_base.name | escape }} ainda não documentado">

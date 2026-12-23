@@ -38,11 +38,17 @@ def test_visit_transport_comparison_is_nested_in_visit_card_without_duplicate_ro
 
 
 def test_base_and_circuit_transfer_states_are_separate_from_recommendation():
-    assert 'trip-transfer__status--{{ transfer_status_variant | escape }}' in LAYOUT
+    assert 'trip-transfer__status--{{ transfer_status_state | escape }}' in LAYOUT
     for variant in ("preferred", "reference", "review", "pending"):
         assert f".trip-transfer__status--{variant}" in SCSS
-    assert 'transfer.status_variant' in LAYOUT
-    assert 'stage.transfer_after.status_variant' in LAYOUT
+    assert 'transfer.status_state' in LAYOUT
+    assert 'stage.transfer_after.status_state' in LAYOUT
+    assert 'transfer_status_state' in LAYOUT
+    assert 'transfer_status_variant' not in LAYOUT
+    assert 'status_text' not in LAYOUT
+    assert 'contains "avaliação"' not in LAYOUT
+    assert 'contains "confirmar"' not in LAYOUT
+    assert 'contains "modal-base"' not in LAYOUT
 
 
 def test_transport_source_metadata_is_not_repeated_in_each_option_card():
@@ -62,3 +68,24 @@ def test_new_transport_styles_consume_semantic_design_tokens_only():
     assert "var(--ds-semantic-border-width)" in SCSS
     assert "var(--ds-semantic-font-size-xs)" in SCSS
     assert "var(--ds-semantic-space-sm)" in SCSS
+
+
+
+def test_transfer_states_are_explicit_in_egypt_and_morocco_pilots():
+    egypt = (ROOT / "trips" / "egito.md").read_text(encoding="utf-8")
+    morocco = (ROOT / "trips" / "marrocos.md").read_text(encoding="utf-8")
+    assert 'status_state: "pending"' in egypt
+    assert 'status_state: "review"' in egypt
+    assert morocco.count('status_state: "pending"') >= 4
+    assert 'status: "Horários a confirmar"' in morocco
+    assert 'status: "Em avaliação"' in egypt
+
+
+def test_transfer_state_contract_preserves_contextual_status_copy():
+    contract = (ROOT / "docs" / "Contrato_Editorial_Roteiros.md").read_text(encoding="utf-8")
+    skill = (ROOT / "docs" / "Skill_Apresentacao_Editorial_de_Roteiros.md").read_text(encoding="utf-8")
+    for state in ("pending", "review", "reference", "neutral"):
+        assert f"`{state}`" in contract
+        assert f"`{state}`" in skill
+    assert "status_state" in contract
+    assert "status_state" in skill
