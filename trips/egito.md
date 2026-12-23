@@ -499,7 +499,7 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 <div class="table-scroll" role="region" aria-label="Distribuição de noites e estratégia de permanência" tabindex="0" markdown="1">
 
 | Base / bloco | Datas de hospedagem | Noites | Estratégia |
-|---|---|---|---:|---:|---|
+|---|---|---:|---|
 | Cairo/Gizé — estadia inicial | 24/02–01/03 | 5 | Uma única hospedagem para o conjunto de Gizé/GEM, Saqqara e Cairo histórico; escolher uma região de compromisso, não trocar de hotel entre polos. |
 | Aswan | 01–05/03 | 4 | Uma única hospedagem no centro/Corniche, prática para embarques, estação, serviços e excursão compartilhada a Abu Simbel. |
 | Luxor | 05–08/03 | 3 | Uma única hospedagem na margem leste central; visitar a margem oeste em excursão/transfer organizado, sem mudar de hotel. |
