@@ -1112,8 +1112,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 .restaurant-card--compact .restaurant-card__tag--offer-associated { border-color: var(--ds-semantic-color-border-neutral); background: var(--ds-semantic-color-surface-soft); color: var(--ds-semantic-color-text-secondary); }
 .restaurant-card--compact .restaurant-card__tag--cuisine-indicated { border-color: var(--ds-semantic-color-border-strong); background: var(--ds-semantic-color-surface-info); color: var(--ds-semantic-color-text-info); }
 .restaurant-card--compact .restaurant-card__tag--official-menu-identified { border-color: var(--ds-semantic-color-border-strong); background: var(--ds-semantic-color-surface-success); color: var(--ds-semantic-color-text-success); }
-.restaurant-card--compact .restaurant-card__tag--evidence { border-color: var(--ds-semantic-color-border-neutral); background: var(--ds-semantic-color-surface-success); color: var(--ds-semantic-color-text-success); }
-.restaurant-card--compact .restaurant-card__tag--status { border-color: var(--ds-semantic-color-border-strong); background: var(--ds-semantic-color-surface-info); color: var(--ds-semantic-color-text-info); }
 .restaurant-card--compact .restaurant-card__restaurant-overview { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); align-items: start; gap: var(--ds-semantic-space-lg); margin: .25rem 0 0; }
 .restaurant-card--compact .restaurant-card__photo { width: 100%; max-width: 400px; aspect-ratio: 13 / 8; margin: 0; overflow: hidden; border-radius: var(--ds-semantic-radius-md); background: var(--ds-semantic-color-surface-soft); }
 .restaurant-card--compact .restaurant-card__photo img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 0; }
