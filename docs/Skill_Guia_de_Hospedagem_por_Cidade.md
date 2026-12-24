@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 3.7  
+**Versão:** 3.8  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -584,3 +584,8 @@ Manter independentes as dimensões de prioridade, evidência, cotação e adequa
 Usar exclusivamente os estados e rótulos canônicos do vocabulário controlado desta Skill. Mensagens legadas cuja classificação não seja segura permanecem literalmente em `research_note`; não inferir estados categóricos. `candidate` e `primary` são valores legados, não devem ser usados em novas chamadas e não possuem fallback no renderer.
 
 Não repetir na tag a categoria “hospedagem”, o nome da propriedade ou outro dado que o cabeçalho do card já identifique. Complementos são opcionais e só devem acrescentar uma condição ou distinção relevante. Preço, localização e acomodação permanecem metadados compactos em Chips; evidência, cotação e adequação permanecem estados independentes.
+
+
+### ClassificationBadge no StayCard
+
+O rótulo de prioridade do StayCard deve usar `components/classification-badge.html`. Mapeamento: recommended → positive; alternative → info; less_suitable → warning; reference → muted; excluded → neutral. Não reutilizar CSS local para tipografia, cápsula, borda ou superfície do badge. A superfície de card recomendada continua sendo uma regra independente, exclusiva de `recommended`; Referência de mercado e Alternativa devem ter tons distintos.
