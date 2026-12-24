@@ -98,14 +98,15 @@ class GastronomyTagSemanticTests(unittest.TestCase):
         self.assertEqual(len(restaurant_calls), 4)
         self.assertEqual(len(food_tagged), 1)
         self.assertEqual(len(restaurant_tagged), 4)
+        self.assertIn('priority="must-see"', "\n".join(food_tagged))
+        joined_restaurant_tags = "\n".join(restaurant_tagged)
+        self.assertIn('evidence_state="offer_associated"', joined_restaurant_tags)
+        self.assertIn('evidence_state="cuisine_indicated"\n  evidence_scope="nubian"', joined_restaurant_tags)
+        self.assertIn('evidence_state="cuisine_indicated"\n  evidence_scope="egyptian"', joined_restaurant_tags)
+        self.assertIn('evidence_state="official_menu_identified"', joined_restaurant_tags)
 
         egypt = (ROOT / "trips" / "egito.md").read_text(encoding="utf-8")
         morocco = (ROOT / "trips" / "marrocos.md").read_text(encoding="utf-8")
-        self.assertIn('priority: "must-see"', egypt)
-        self.assertIn('evidence_state: "offer_associated"', egypt)
-        self.assertIn('evidence_state: "cuisine_indicated"\n  evidence_scope: "nubian"', egypt)
-        self.assertIn('evidence_state: "cuisine_indicated"\n  evidence_scope: "egyptian"', egypt)
-        self.assertIn('evidence_state: "official_menu_identified"', morocco)
 
     def test_semantic_contract_and_gastronomy_skill_define_independent_dimensions(self):
         for state in ("must-see", "recommended", "complementary"):
