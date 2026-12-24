@@ -521,3 +521,13 @@ A apresentação visual das tags deve consumir estados semânticos explícitos d
 - Validar contraste, foco, leitura por tecnologia assistiva, conteúdo longo, ausência de rótulo, estados inválidos e responsividade em desktop e mobile.
 
 Não reutilizar o componente de tag para Chips, Indicators ou Alerts: cada um conserva sua semântica e seu contrato visual.
+
+
+### ClassificationBadge — rótulo de classificação
+
+- `ClassificationBadge` é um componente visual compartilhado para apresentar rótulos curtos de classificação já resolvidos pela camada de domínio.
+- A API recebe `label` e `tone`; tons permitidos: `neutral`, `positive`, `info`, `warning`, `emphasis` e `muted`. `class` é reservado à composição contextual.
+- O componente não interpreta prioridade, evidência, disponibilidade, recomendação ou estado operacional. Não transforma palavras em estados, não cria rótulos, não adiciona complementos e não controla a superfície do card.
+- O domínio escolhe o rótulo e o tom; o componente visual apenas apresenta. Variantes do badge e destaque do card são decisões independentes.
+- O rótulo é texto visível e acessível. Tom desconhecido ou ausente retorna a `neutral`; rótulo vazio não renderiza.
+- Não reutilizar para Chip, Indicator ou Alert. Usar tokens semânticos para tipografia, espaço, borda, raio, superfície e texto.
