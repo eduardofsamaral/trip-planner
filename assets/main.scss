@@ -1330,19 +1330,22 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 .circuit-stage__metric small{margin-left:var(--ds-semantic-space-2xs);color:var(--ds-semantic-color-text-secondary);font-size:var(--ds-semantic-font-size-xs);font-weight:var(--ds-semantic-font-weight-medium)}
 .circuit-stage p{color:var(--ds-semantic-color-text-secondary);font-size:var(--ds-semantic-font-size-sm);line-height:var(--ds-semantic-line-height-compact)}
 .circuit-stage__overnight{display:block;margin-top:var(--ds-semantic-space-md);padding-top:var(--ds-semantic-space-sm);border-top:var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);color:var(--ds-semantic-color-text-secondary);font-size:var(--ds-semantic-font-size-xs)}
-.flight-comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin:1rem 0}
-.flight-leg{min-width:0;padding:.85rem;border:1px solid var(--ds-semantic-color-border-subtle);border-radius:var(--ds-semantic-radius-lg);background:var(--ds-semantic-color-surface-soft)}
-.flight-leg__heading{margin-bottom:.65rem}
-.flight-leg__heading h5{margin:.2rem 0;color:var(--ds-semantic-color-text-primary);font-size:1rem}
-.flight-option{min-width:0;margin-top:.55rem;padding:.75rem;border:1px solid var(--ds-semantic-color-border-subtle);border-radius:var(--ds-semantic-radius-md);background:var(--ds-semantic-color-surface-card)}
-.flight-option--preferred{border-color:var(--ds-semantic-color-accent-strong)}
-.flight-option--conditional{border-style:dashed}
-.flight-option__route{display:flex;align-items:center;justify-content:space-between;gap:.35rem;color:var(--ds-semantic-color-text-secondary);font-size:.75rem}
-.flight-option__route strong{color:var(--ds-semantic-color-text-primary);font-size:.9rem}
-.flight-option__title{margin-top:.45rem;color:var(--ds-semantic-color-text-primary);font-weight:var(--ds-semantic-font-weight-bold);font-size:.85rem}
-.flight-option__time{margin:.15rem 0;color:var(--ds-semantic-color-accent-strong);font-size:1.12rem;font-weight:var(--ds-semantic-font-weight-extrabold);font-variant-numeric:tabular-nums}
-.flight-option p{margin:.3rem 0;color:var(--ds-semantic-color-text-secondary);font-size:.76rem;line-height:1.48}
-.flight-option__tag{display:inline-block;margin-top:.35rem;padding:.18rem .45rem;border-radius:var(--ds-semantic-radius-pill);background:var(--ds-semantic-color-surface-soft);color:var(--ds-semantic-color-text-secondary);font-size:.65rem;font-weight:var(--ds-semantic-font-weight-bold)}
+.flight-comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--ds-semantic-space-md);margin:var(--ds-semantic-space-lg) 0}
+.flight-leg{min-width:0;padding:var(--ds-semantic-space-md);border:var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);border-radius:var(--ds-semantic-radius-lg);background:var(--ds-semantic-color-surface-soft)}
+.flight-leg__heading{margin-bottom:var(--ds-semantic-space-sm)}
+.flight-leg__heading h5{margin:var(--ds-semantic-space-2xs) 0;color:var(--ds-semantic-color-text-primary);font-size:var(--ds-semantic-font-size-lg)}
+.flight-option{min-width:0;margin-top:var(--ds-semantic-space-sm);padding:var(--ds-semantic-space-md);border:var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);border-radius:var(--ds-semantic-radius-md);background:var(--ds-semantic-color-surface-card)}
+.flight-option--recommended{border-color:var(--ds-semantic-color-border-strong);background:var(--ds-semantic-color-surface-success)}
+.flight-option__route{display:flex;align-items:center;justify-content:space-between;gap:var(--ds-semantic-space-xs);color:var(--ds-semantic-color-text-secondary);font-size:var(--ds-semantic-font-size-xs)}
+.flight-option__route strong{color:var(--ds-semantic-color-text-primary);font-size:var(--ds-semantic-font-size-sm)}
+.flight-option__title{margin-top:var(--ds-semantic-space-sm);color:var(--ds-semantic-color-text-primary);font-weight:var(--ds-semantic-font-weight-bold);font-size:var(--ds-semantic-font-size-sm)}
+.flight-option__time{margin:var(--ds-semantic-space-2xs) 0;color:var(--ds-semantic-color-text-primary);font-size:var(--ds-semantic-font-size-xl);font-weight:var(--ds-semantic-font-weight-extrabold);font-variant-numeric:tabular-nums}
+.flight-option p{margin:var(--ds-semantic-space-xs) 0;color:var(--ds-semantic-color-text-secondary);font-size:var(--ds-semantic-font-size-sm);line-height:var(--ds-semantic-line-height-body)}
+.flight-option__tag{display:inline-block;margin-top:var(--ds-semantic-space-xs);padding:var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm);border:var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);border-radius:var(--ds-semantic-radius-pill);background:var(--ds-semantic-color-surface-soft);color:var(--ds-semantic-color-text-secondary);font-size:var(--ds-semantic-font-size-xs);font-weight:var(--ds-semantic-font-weight-bold)}
+.flight-option__tag--recommended{border-color:var(--ds-semantic-color-border-strong);background:var(--ds-semantic-color-surface-success);color:var(--ds-semantic-color-text-primary)}
+.flight-option__tag--alternative{border-color:var(--ds-semantic-color-border-info);background:var(--ds-semantic-color-surface-info);color:var(--ds-semantic-color-text-primary)}
+.flight-option__tag--low-priority{border-color:var(--ds-semantic-color-border-warning);background:var(--ds-semantic-color-surface-warning);color:var(--ds-semantic-color-text-primary)}
+.flight-option__tag--no-route{border-color:var(--ds-semantic-color-border-subtle);background:var(--ds-semantic-color-surface-soft);color:var(--ds-semantic-color-text-secondary)}
 .flight-leg__subheading{margin:var(--ds-semantic-space-md) 0 var(--ds-semantic-space-xs);color:var(--ds-semantic-color-text-primary);font-size:var(--ds-semantic-font-size-sm);font-weight:var(--ds-semantic-font-weight-bold)}
 .flight-leg__details{margin:var(--ds-semantic-space-xs) 0 0;padding-left:var(--ds-semantic-space-lg);color:var(--ds-semantic-color-text-secondary);font-size:var(--ds-semantic-font-size-xs);line-height:var(--ds-semantic-line-height-body)}
 .trip-price-card>strong{display:block;margin:.35rem 0 .1rem;color:var(--ds-semantic-color-text-primary);font-size:1.45rem;font-variant-numeric:tabular-nums}

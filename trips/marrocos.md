@@ -62,13 +62,12 @@ international_flights:
           title: "TAP via Lisboa"
           duration: "9h05 de voo somado"
           description: "Uma conexão no mesmo hub; menor tempo aéreo publicado entre as rotas comparadas. Candidata preferencial se vendida em bilhete único e com espera razoável em Lisboa."
-          tag: "Preferência preliminar"
-          variant: "preferred"
+          flight_state: "recommended"
         - route: ["REC", "MAD", "RAK"]
           title: "Iberia via Madri"
           duration: "10h10 de voo somado"
           description: "Alternativa de uma conexão. Comparar duração real da escala, terminal, bagagem e preço total com a opção via Lisboa."
-          tag: "Alternativa"
+          flight_state: "alternative"
       details_title: "Comparação de emissão"
       details:
         - "Priorizar bilhete único, conexão protegida e bagagem despachada até Marrakech."
@@ -91,8 +90,7 @@ international_flights:
           title: "Via Praia ou Sal · Cabo Verde"
           duration: "7h55–8h00 de voo somado"
           description: "Rota potencialmente mais curta no ar, mas a malha consultada indica operação sazonal e combinação de companhias. Só considerar se existir em outubro/2027, com bilhete protegido, bagagem transferida e tempo de conexão suficiente."
-          tag: "Condicional · não usar como base"
-          variant: "conditional"
+          flight_state: "alternative"
       details_title: "Critérios para emissão"
       details:
         - "Priorizar bilhete único multi-city, conexão protegida, bagagem despachada até o destino e no máximo uma escala."

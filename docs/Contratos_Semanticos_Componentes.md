@@ -6,7 +6,7 @@ permalink: /metodo/contratos-semanticos-componentes/
 
 # Contratos Semânticos dos Componentes de Domínio
 
-**Versão:** 1.9  
+**Versão:** 2.0  
 **Estado:** APIs semânticas de RestaurantCard, StayCard, ExperienceCard, VisitCard e FoodCard implementadas e integradas na `main` (PRs #325, #327, #328, #330 e #331). RegionCard e VisaCard permanecem com os contratos preservados, sem migração semântica adicional nesta etapa.
 
 Este documento define as APIs semânticas dos componentes de domínio. A presença de um campo aqui não significa que o renderer já o consuma.
@@ -222,8 +222,12 @@ Este contrato define a semântica das tags de estado/recomendação nos componen
 | Ciclo da viagem | `ideia`, `em_avaliacao`, `em_planejamento`, `planejada`, `reservada`, `em_andamento`, `concluida`, `cancelada` | Ideia de viagem, Em avaliação, Em planejamento, Planejada, Reservada, Em andamento, Concluída, Cancelada | Ciclo de vida da viagem; planejada não significa reservada. |
 | Bate-volta | Estado de papel da visita | Sugestão, Extensão opcional | Papel no roteiro; não avaliação do transporte. |
 | Transferência | Estado operacional explícito | Referência de deslocamento, Em avaliação, A confirmar | Situação do trecho; não inferir por palavras no texto. |
+| Voos internacionais | `flight_state: recommended` | Recomendado | Melhor hipótese comparativa atual; não significa emissão, reserva ou confirmação. |
+| Voos internacionais | `flight_state: alternative` | Alternativa | Rota pesquisada que permanece viável para comparação; condições ficam na descrição. |
+| Voos internacionais | `flight_state: low_priority` | Baixa prioridade | Rota de menor interesse comparativo; justificar no conteúdo. |
+| Voos internacionais | `flight_state: no_route` | Sem rota identificada | Nenhuma rota comparável encontrada para o trecho pesquisado; não prova impossibilidade permanente. |
 
-Os estados de visto/entrada e os estados de voos mantêm os contratos específicos já existentes. Antes de fixar rótulos globais para essas famílias, a Skill responsável deve identificar os valores efetivamente aceitos e documentar a correspondência. Não substituir texto de status documental ou de voo por um estado aproximado.
+O contrato aplica-se somente a `international_flights.legs[].options`. Comparações de aeroportos em `subsection_options` mantêm semântica própria e não recebem automaticamente `flight_state`. Não confundir recomendação de rota com disponibilidade, tarifa, emissão, proteção de conexão ou reserva.
 
 ### 14.3 Famílias sem contrato fechado e compatibilidade
 

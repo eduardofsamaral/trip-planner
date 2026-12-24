@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 2.2  
+**Versão:** 2.3  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -356,6 +356,9 @@ A Skill de Gastronomia governa pesquisa, campos, evidência e componentes; este 
 - Para os componentes de transferência do percurso (incluindo `transfers` e `route_stages[].transfer_after`), declarar o campo `status_state` explicitamente. Estados aceitos: `pending` (pendente/a confirmar), `review` (em avaliação), `reference` (referência de deslocamento) e `neutral` (sem classificação adicional). O estado controla exclusivamente a variante visual; o campo `status` preserva o texto contextual já validado e não deve ser reescrito automaticamente.
 - O layout não pode inferir estado, cor ou variante a partir do texto de `status`, nem usar `status_variant` como contrato paralelo. Na ausência de `status_state`, aplicar `neutral`; não interpretar a redação para preencher o campo.
 - Não confundir o estado semântico da transferência com recomendação do modal, confirmação de reserva ou disponibilidade operacional. A classificação `reference` não significa que o deslocamento foi contratado; `pending` e `review` mantêm as pendências descritas no roteiro.
+- Nas opções de voos internacionais (`international_flights.legs[].options`), declarar `flight_state` explicitamente: `recommended`, `alternative`, `low_priority` ou `no_route`. O renderer apresenta, respectivamente, “Recomendado”, “Alternativa”, “Baixa prioridade” e “Sem rota identificada”; não inferir estado pelo texto legado de `tag` nem pela classe antiga `variant`.
+- Aplicar `no_route` somente a uma opção/trecho de voo cuja pesquisa não identificou rota comparável; não usar para classificar aeroportos em listas separadas. A ausência de rota encontrada não prova impossibilidade permanente.
+- O estado de voo expressa avaliação comparativa da rota, não cotação, disponibilidade para datas exatas, emissão, proteção de conexão ou reserva. Condições operacionais e incertezas permanecem na descrição e nos detalhes.
 - Comparações devem estar associadas ao trecho ou à excursão específica.
 - Separar dados observados, estimativas e itens a reconfirmar.
 - Incluir acesso ao aeroporto, tempo do centro ao aeroporto e antecedência recomendada quando aplicável.

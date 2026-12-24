@@ -89,3 +89,50 @@ def test_transfer_state_contract_preserves_contextual_status_copy():
         assert f"`{state}`" in skill
     assert "status_state" in contract
     assert "status_state" in skill
+
+
+def test_international_flight_states_have_canonical_labels_and_distinct_styles():
+    flights = (ROOT / "_includes" / "trip" / "international-flights.html").read_text(encoding="utf-8")
+    for state, label in (("recommended", "Recomendado"), ("alternative", "Alternativa"), ("low_priority", "Baixa prioridade"), ("no_route", "Sem rota identificada")):
+        css_state = state.replace("_", "-")
+        assert f'when "{state}"' in flights
+        assert label in flights
+        assert f".flight-option__tag--{css_state}" in SCSS
+    assert "option.flight_state" in flights
+    assert "option.variant" not in flights
+    assert "option.tag" in flights
+
+def test_flight_recommendation_surface_is_exclusive_and_tokenized():
+    assert ".flight-option--recommended" in SCSS
+    assert "background:var(--ds-semantic-color-surface-success)" in SCSS
+    assert ".flight-option--alternative" not in SCSS
+    assert ".flight-option--low-priority" not in SCSS
+    assert ".flight-option--no-route" not in SCSS
+    flight_css = SCSS[SCSS.index(".flight-comparison{"):SCSS.index(".flight-leg__subheading{")]
+    assert "var(--ds-semantic-" in flight_css
+
+def test_egypt_and_morocco_flight_options_declare_semantic_states_without_touching_airports():
+    egypt = (ROOT / "trips" / "egito.md").read_text(encoding="utf-8")
+    morocco = (ROOT / "trips" / "marrocos.md").read_text(encoding="utf-8")
+    assert egypt.count('flight_state: "recommended"') == 2
+    assert 'flight_state: "low_priority"' in egypt
+    assert 'flight_state: "alternative"' in egypt
+    assert morocco.count('flight_state: "recommended"') == 2
+    assert morocco.count('flight_state: "alternative"') == 3
+    assert 'tag: "Principal"' in egypt
+    assert 'tag: "Sem rota confirmada"' in egypt
+    egypt_flights = egypt.split("international_flights:", 1)[1].split("\nvisa_status:", 1)[0]
+    morocco_flights = morocco.split("international_flights:", 1)[1].split("\nvisa_status:", 1)[0]
+    assert 'variant: "preferred"' not in egypt_flights
+    assert 'variant: "preferred"' not in morocco_flights
+
+def test_flight_state_contract_is_documented_and_separate_from_airport_choices():
+    contract = (ROOT / "docs" / "Contratos_Semanticos_Componentes.md").read_text(encoding="utf-8")
+    editorial = (ROOT / "docs" / "Contrato_Editorial_Roteiros.md").read_text(encoding="utf-8")
+    skill = (ROOT / "docs" / "Skill_Apresentacao_Editorial_de_Roteiros.md").read_text(encoding="utf-8")
+    for state in ("recommended", "alternative", "low_priority", "no_route"):
+        assert f'`{state}`' in contract
+        assert f'`{state}`' in editorial
+        assert f'`{state}`' in skill
+    assert "subsection_options" in contract
+    assert "aeroportos" in editorial

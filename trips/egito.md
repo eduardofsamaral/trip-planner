@@ -53,13 +53,12 @@ international_flights:
           title: "Iberia / EgyptAir via Madri"
           duration: "18h20 · amostra de referência"
           description: "Uma escala em MAD. A amostra consultada para 05/02 indicava 18h20 totais; a rota REC–MAD–CAI aparece também no levantamento de malha como a conexão mais direta. Cotar 23/02/2027 e confirmar se os trechos são vendidos em uma única emissão, com conexão protegida e bagagem até CAI."
-          tag: "Preferência preliminar · 1 escala"
-          variant: "preferred"
+          flight_state: "recommended"
         - route: ["REC", "LIS", "BCN", "CAI"]
           title: "Alternativa via Lisboa e Barcelona"
           duration: "40h10 · amostra de referência"
           description: "Duas escalas; a amostra publicada para 11/03 ultrapassava 40 horas. É uma alternativa de comparação, não recomendação: só considerar se a combinação estiver protegida em bilhete único e houver vantagem substancial de tarifa ou horário."
-          tag: "Baixa prioridade · 2 escalas"
+          flight_state: "low_priority"
       subsection_title: "Aeroporto de chegada — comparar antes de emitir"
       subsection_options:
         - title: "Cairo International (CAI)"
@@ -86,7 +85,7 @@ international_flights:
           title: "Alternativa via Barcelona e Lisboa"
           duration: "22h30 · amostra de referência"
           description: "Duas escalas; uma amostra de 11–18/03 apresentou duração semelhante à opção via Madri, mas inclui uma transferência adicional. Só comparar se a emissão for única e a conexão estiver protegida; não aceitar self-transfer."
-          tag: "Alternativa condicional · 2 escalas"
+          flight_state: "alternative"
       details_title: "Margem antes do retorno"
       details:
         - "Manter a última noite no Cairo. O deslocamento Luxor → Cairo deve ocorrer com antecedência; não depender de conexão internacional no mesmo dia após trem longo ou excursão."
