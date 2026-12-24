@@ -86,14 +86,14 @@ class GastronomyTagSemanticTests(unittest.TestCase):
         restaurant_calls = []
         for filename in TRIP_PATHS:
             content = (ROOT / "trips" / filename).read_text(encoding="utf-8")
-            food_calls.extend(re.findall(r"{% include trip/food-card\\.html(.*?)%}", content, re.S))
-            restaurant_calls.extend(re.findall(r"{% include trip/restaurant-card\\.html(.*?)%}", content, re.S))
+            food_calls.extend(re.findall(r"{% include trip/food-card\.html(.*?)%}", content, re.S))
+            restaurant_calls.extend(re.findall(r"{% include trip/restaurant-card\.html(.*?)%}", content, re.S))
 
         for call in food_calls + restaurant_calls:
-            self.assertNotRegex(call, r"(?m)^\\s*tag(?:_style)?\\s*=")
+            self.assertNotRegex(call, r"(?m)^\s*tag(?:_style)?\s*=")
 
-        food_tagged = [call for call in food_calls if re.search(r"(?m)^\\s*priority\\s*=", call)]
-        restaurant_tagged = [call for call in restaurant_calls if re.search(r"(?m)^\\s*evidence_state\\s*=", call)]
+        food_tagged = [call for call in food_calls if re.search(r"(?m)^\s*priority\\s*=", call)]
+        restaurant_tagged = [call for call in restaurant_calls if re.search(r"(?m)^\s*evidence_state\\s*=", call)]
         self.assertEqual(len(food_calls), 13)
         self.assertEqual(len(restaurant_calls), 4)
         self.assertEqual(len(food_tagged), 1)
