@@ -4,23 +4,7 @@
   {%- when 4 or "4" -%}{%- assign detail_title_tag = "h5" -%}
   {%- when 5 or "5" -%}{%- assign detail_title_tag = "h6" -%}
 {%- endcase -%}
-{%- assign restaurant_evidence_label = "" -%}
-{%- assign restaurant_evidence_class = "" -%}
-{%- case include.evidence_state -%}
-  {%- when "offer_associated" -%}
-    {%- assign restaurant_evidence_label = "Oferta associada" -%}
-    {%- assign restaurant_evidence_class = "offer-associated" -%}
-  {%- when "cuisine_indicated" -%}
-    {%- case include.evidence_scope -%}
-      {%- when "nubian" -%}{%- assign restaurant_evidence_label = "Culinária núbia indicada" -%}
-      {%- when "egyptian" -%}{%- assign restaurant_evidence_label = "Culinária egípcia indicada" -%}
-    {%- endcase -%}
-    {%- assign restaurant_evidence_class = "cuisine-indicated" -%}
-  {%- when "official_menu_identified" -%}
-    {%- assign restaurant_evidence_label = "Menu oficial identificado" -%}
-    {%- assign restaurant_evidence_class = "official-menu-identified" -%}
-{%- endcase -%}
-<article class="entity-card restaurant-card restaurant-card--compact" aria-label="{{ include.title | escape }}">
+ <article class="entity-card restaurant-card restaurant-card--compact" aria-label="{{ include.title | escape }}">
   <div class="restaurant-card__restaurant-overview">
     <figure class="restaurant-card__photo{% unless include.image %} restaurant-card__photo--fallback{% endunless %}">
       {% if include.image %}
@@ -44,7 +28,7 @@
             {% endif %}
           </div>
         </div>
-        {% if restaurant_evidence_label != blank %}<span class="restaurant-card__tag restaurant-card__tag--{{ restaurant_evidence_class }}">{{ restaurant_evidence_label }}</span>{% endif %}
+
       </header>
       {% if include.lead %}<p class="restaurant-card__lead">{{ include.lead | escape }}</p>{% endif %}
       <div class="restaurant-card__facts" aria-label="Informações do estabelecimento">
