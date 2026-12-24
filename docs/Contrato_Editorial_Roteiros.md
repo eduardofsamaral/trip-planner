@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 2.4  
+**Versão:** 2.5  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -350,7 +350,7 @@ A Skill de Gastronomia governa pesquisa, campos, evidência e componentes; este 
 
 - Organizar a análise por trecho: origem/destino, alternativas, duração porta a porta, custo, conforto, frequência, conexões e riscos.
 - Distinguir visualmente a opção preferencial, as alternativas viáveis, as alternativas condicionais/em avaliação e as etiquetas meramente informativas. A categoria deve ser explícita na marcação semântica, não inferida pelo texto; somente a opção efetivamente recomendada recebe o fundo de destaque do card.
-- **Vocabulário controlado das tags:** o texto deve seguir a estrutura **categoria + complemento funcional opcional**. Usar exatamente os prefixos “Opção principal”, “Alternativa viável”, “Uso condicionado” e “Informativo”, correspondentes às classes `preferred`, `alternative`, `conditional` e `informational`. O complemento, após “ · ”, identifica a função, vantagem comparativa ou condição concreta. Exemplos: “Opção principal · caminhada na medina”, “Alternativa viável · econômica”, “Uso condicionado · voo direto conveniente” e “Informativo · rede integrada”. O prefixo é obrigatório e a classe HTML continua sendo a autoridade da categoria; nunca inferir a classe pelo texto.
+- **Vocabulário controlado das classificações de transporte:** usar somente os rótulos canônicos “Opção principal”, “Alternativa viável”, “Uso condicionado” e “Informativo”, correspondentes às classes `preferred`, `alternative`, `conditional` e `informational`. Não acrescentar complemento após “ · ”: a função, vantagem e condição pertencem ao texto descritivo da opção. A classe HTML é a autoridade da categoria; nunca inferir a classe pelo texto.
 - Não usar adjetivos genéricos ou juízos sem critério, como “mais prático”, “essencial”, “boa opção”, “recomendado no centro histórico”, “premissa econômica”, “modal-base” ou “rede estruturante” como rótulos isolados. Converter a justificativa em complemento verificável, preservando-a no texto descritivo quando necessário.
 - O complemento é opcional quando o tipo de opção já estiver claro (por exemplo, “Opção principal”); não repetir a tag no título ou no parágrafo. Manter a tag curta, comparável entre destinos e fiel ao conteúdo operacional documentado. Se a justificativa não estiver sustentada, usar somente o prefixo da categoria e preservar a incerteza na descrição.
 - Para os componentes de transferência do percurso (incluindo `transfers` e `route_stages[].transfer_after`), declarar o campo `status_state` explicitamente. Estados aceitos: `pending` (pendente/a confirmar), `review` (em avaliação), `reference` (referência de deslocamento) e `neutral` (sem classificação adicional). O estado controla exclusivamente a variante visual; o campo `status` preserva o texto contextual já validado e não deve ser reescrito automaticamente.
