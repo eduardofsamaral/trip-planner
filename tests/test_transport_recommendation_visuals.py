@@ -8,8 +8,10 @@ LAYOUT = (ROOT / "_layouts" / "trip.html").read_text(encoding="utf-8")
 
 
 def test_recommendation_labels_have_distinct_semantic_visual_variants():
-    for variant in ("preferred", "reference", "alternative", "conditional", "unconfirmed", "not_recommended", "not_approved"):
-        assert f".transport-option__tag--{variant}" in SCSS
+    assert "components/classification-badge.html" in TRANSPORT
+    for label in ("Opção principal", "Alternativa viável", "Uso condicionado", "Informativo"):
+        assert label in TRANSPORT
+    assert "option_label | escape" not in TRANSPORT
     assert "data-recommendation=" in TRANSPORT
     assert "transport-option--{{ option_status | escape }}" in TRANSPORT
 
