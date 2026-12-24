@@ -1055,6 +1055,37 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 .food-card__photo figcaption { padding: var(--ds-semantic-space-sm) var(--ds-semantic-space-md); color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); line-height: var(--ds-semantic-line-height-compact); }
 .food-card__photo figcaption a { color: inherit; text-decoration: underline; }
 .food-card__lead { max-width: 78ch; margin: var(--ds-semantic-space-2xs) 0 var(--ds-semantic-space-lg); color: var(--ds-semantic-color-text-primary); font-size: var(--ds-semantic-font-size-body); line-height: var(--ds-semantic-line-height-body); }
+/* ClassificationBadge: apresentação compacta compartilhada para rótulos de classificação. */
+.atlas-classification-badge {
+  display: inline-flex;
+  flex: 0 1 auto;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  max-width: 100%;
+  padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm);
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-neutral);
+  border-radius: var(--ds-semantic-radius-pill);
+  background: var(--ds-semantic-color-surface-neutral);
+  color: var(--ds-semantic-color-text-neutral);
+  font-family: var(--ds-semantic-font-family-body);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-extrabold);
+  letter-spacing: var(--ds-semantic-letter-spacing-label);
+  line-height: var(--ds-semantic-line-height-compact);
+  text-align: center;
+  text-transform: uppercase;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  flex-wrap: wrap;
+}
+.atlas-classification-badge--neutral { border-color: var(--ds-semantic-color-border-neutral); background: var(--ds-semantic-color-surface-neutral); color: var(--ds-semantic-color-text-neutral); }
+.atlas-classification-badge--positive { border-color: var(--ds-semantic-color-border-strong); background: var(--ds-semantic-color-surface-success); color: var(--ds-semantic-color-text-success); }
+.atlas-classification-badge--info { border-color: var(--ds-semantic-color-border-info); background: var(--ds-semantic-color-surface-info); color: var(--ds-semantic-color-text-info); }
+.atlas-classification-badge--warning { border-color: var(--ds-semantic-color-border-warning); background: var(--ds-semantic-color-surface-warning); color: var(--ds-semantic-color-text-warning); }
+.atlas-classification-badge--emphasis { border-color: var(--ds-semantic-color-border-priority-must-see); background: var(--ds-semantic-color-surface-priority-must-see); color: var(--ds-semantic-color-text-priority-must-see); }
+.atlas-classification-badge--muted { border-color: var(--ds-semantic-color-border-subtle); background: var(--ds-semantic-color-surface-soft); color: var(--ds-semantic-color-text-secondary); }
+
 /* Chip: contrato visual compacto compartilhado; domínios controlam apenas contexto e composição. */
 .atlas-chip {
   display: inline-flex;
