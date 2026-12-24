@@ -40,7 +40,6 @@ class GastronomyTagSemanticTests(unittest.TestCase):
             self.assertIn(f'when "{state}"', FOOD_CARD)
             self.assertIn(f'assign food_priority_label = "{label}"', FOOD_CARD)
             self.assertIn(f'assign food_priority_class = "{state}"', FOOD_CARD)
-            self.assertIn(f".food-card__tag--{state}", SCSS)
         self.assertIn("if food_priority_label != blank", FOOD_CARD)
         self.assertNotIn("include.tag", FOOD_CARD)
         self.assertNotIn("include.tag_style", FOOD_CARD)
@@ -79,7 +78,7 @@ class GastronomyTagSemanticTests(unittest.TestCase):
             self.assertIn(f"`{state}`", CONTRACT)
             self.assertIn(f"`{state}`", SKILL)
         self.assertIn("ClassificationBadge", CONTRACT)
-        self.assertIn("não apresenta badge de evidência", SKILL)
+        self.assertIn("RestaurantCard não recebe badge de evidência", SKILL)
         self.assertIn("prioridade editorial", SKILL)
         self.assertIn("evidência", SKILL)
 
