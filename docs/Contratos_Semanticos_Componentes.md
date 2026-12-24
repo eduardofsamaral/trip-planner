@@ -6,7 +6,7 @@ permalink: /metodo/contratos-semanticos-componentes/
 
 # Contratos Semânticos dos Componentes de Domínio
 
-**Versão:** 2.0  
+**Versão:** 2.1  
 **Estado:** APIs semânticas de RestaurantCard, StayCard, ExperienceCard, VisitCard e FoodCard implementadas e integradas na `main` (PRs #325, #327, #328, #330 e #331). RegionCard e VisaCard permanecem com os contratos preservados, sem migração semântica adicional nesta etapa.
 
 Este documento define as APIs semânticas dos componentes de domínio. A presença de um campo aqui não significa que o renderer já o consuma.
@@ -208,6 +208,13 @@ Este contrato define a semântica das tags de estado/recomendação nos componen
 | Prioridade editorial | `must-see` | Imperdível | Relevância editorial da visita. |
 | Prioridade editorial | `recommended` | Recomendada | Relevância editorial; não indica disponibilidade. |
 | Prioridade editorial | `complementary` | Complementar | Interesse adicional, sem prioridade principal. |
+| FoodCard — prioridade editorial | `priority: must-see` | Imperdível | Prato/bebida de destaque editorial; não significa oferta confirmada em estabelecimento. |
+| FoodCard — prioridade editorial | `priority: recommended` | Recomendada | Prato/bebida recomendado para conhecer; não indica disponibilidade ou prioridade de reserva. |
+| FoodCard — prioridade editorial | `priority: complementary` | Complementar | Sugestão adicional, sem prioridade principal. |
+| RestaurantCard — evidência | `evidence_state: offer_associated` | Oferta associada | Estabelecimento associado à preparação/indicação; não confirma menu ou disponibilidade atual. |
+| RestaurantCard — evidência | `evidence_state: cuisine_indicated` + `evidence_scope: nubian` | Culinária núbia indicada | Evidência secundária de afinidade com a culinária; não confirma pratos específicos. |
+| RestaurantCard — evidência | `evidence_state: cuisine_indicated` + `evidence_scope: egyptian` | Culinária egípcia indicada | Evidência secundária de afinidade com a culinária; não confirma pratos específicos. |
+| RestaurantCard — evidência | `evidence_state: official_menu_identified` | Menu oficial identificado | Foi localizado um canal/menu oficial; não significa que todos os itens estejam disponíveis na visita. |
 | Hospedagem — prioridade | `recommended` | Recomendada | Melhor opção identificada segundo os critérios definidos; não é seleção ou reserva. |
 | Hospedagem — prioridade | `alternative` | Alternativa | Opção viável com compromisso ou vantagem inferior à recomendada. |
 | Hospedagem — prioridade | `less_suitable` | Menos adequada | Opção comparável com desvantagens concretas, ainda considerada em circunstâncias específicas; justificar no card. Não significa inelegível. |
@@ -229,9 +236,13 @@ Este contrato define a semântica das tags de estado/recomendação nos componen
 
 O contrato aplica-se somente a `international_flights.legs[].options`. Comparações de aeroportos em `subsection_options` mantêm semântica própria e não recebem automaticamente `flight_state`. Não confundir recomendação de rota com disponibilidade, tarifa, emissão, proteção de conexão ou reserva.
 
+Para FoodCard, `priority` é opcional e aceita somente `must-see`, `recommended` ou `complementary`; o componente gera o rótulo canônico. Ausência de prioridade omite a tag. Não passar `tag` ou `tag_style`.
+
+Para RestaurantCard, `evidence_state` é opcional e aceita `offer_associated`, `cuisine_indicated` ou `official_menu_identified`. Quando `cuisine_indicated`, exigir `evidence_scope` com `nubian` ou `egyptian`; nos demais estados, omitir esse campo. O componente gera o rótulo e a variante visual. Ausência de evidência omite a tag. Não passar `tag`, `tag_style` ou `priority`. A classificação da tag não substitui descrição, fontes, alertas nem a confirmação de disponibilidade do menu.
+
 ### 14.3 Famílias sem contrato fechado e compatibilidade
 
-FoodCard e RestaurantCard ainda possuem chamadas legadas com texto de tag e estilo. Até que os estados de domínio sejam inventariados e formalizados, preservar esses valores; não classificar automaticamente texto livre como prioridade, evidência ou status. Novas chamadas não devem introduzir novos rótulos genéricos sem declarar a família e o critério.
+As tags de FoodCard e RestaurantCard foram formalizadas nesta versão. Chamadas dos dois componentes devem usar somente os campos estruturados definidos acima; não manter fallback para texto livre. Dados de prioridade e evidência não são intercambiáveis.
 
 Para hospedagem, `candidate` e `primary` são valores legados e não são aceitos no contrato atual. `priority` deve ser declarado explicitamente como `recommended`, `alternative`, `less_suitable`, `reference` ou `excluded`; não há fallback. Não migrar automaticamente opções para `less_suitable`: preservar `reference` e `excluded` quando suas funções forem distintas da recomendação.
 

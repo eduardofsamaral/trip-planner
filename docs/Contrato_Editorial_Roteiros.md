@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 2.3  
+**Versão:** 2.4  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -333,7 +333,7 @@ A organização padrão é **contextualizada por cidade-base ou circuito**, com 
 - **Conteúdo transversal:** usar somente para panorama cultural ou experiência compartilhada por várias etapas, quando isso acrescentar contexto. Não criar catálogo nacional paralelo nem seção vazia para cumprir estrutura.
 - **Repetição de pratos:** manter uma ficha principal. Em outra cidade, usar referência curta; criar ficha local distinta apenas quando houver variação regional/local relevante, oferta pesquisada ou experiência diferente sustentada por fontes.
 - **Relação prato–restaurante:** FoodCard explica preparação, contexto, ingredientes e alergênicos; RestaurantCard registra endereço, menu, preço, funcionamento, pagamento e evidência. Referenciar o estabelecimento no FoodCard quando houver evidência específica, sem copiar sua ficha.
-- **Maturidade da evidência:** distinguir menu confirmado, oferta indicada não confirmada, especialista na culinária com prato não confirmado e não encontrado. Não converter popularidade ou reputação do restaurante em confirmação de oferta.
+- **Maturidade da evidência:** distinguir menu oficial identificado, oferta associada e culinária indicada por fontes, sem converter popularidade ou reputação em confirmação de prato específico. RestaurantCard usa `evidence_state` e, para culinária indicada, `evidence_scope`; FoodCard usa somente prioridade editorial opcional (`priority`). Os rótulos são gerados pelos componentes conforme os Contratos Semânticos. Não confundir prioridade do prato com evidência de oferta do restaurante.
 - **Ausência de dados:** não criar card vazio nem lista genérica para preencher seção. Uma indicação curta de pratos a procurar pode permanecer em texto se ainda não houver base suficiente para FoodCard; declarar a lacuna.
 - **Ordem editorial:** gastronomia permanece subordinada às atrações e excursões, sem perder alertas de alergênicos, restrições, fontes ou condições decisórias.
 
