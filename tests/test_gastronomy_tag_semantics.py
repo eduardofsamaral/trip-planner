@@ -40,46 +40,16 @@ class GastronomyTagSemanticTests(unittest.TestCase):
             self.assertIn(f'when "{state}"', FOOD_CARD)
             self.assertIn(f'assign food_priority_label = "{label}"', FOOD_CARD)
             self.assertIn(f'assign food_priority_class = "{state}"', FOOD_CARD)
-            self.assertIn(f".food-card__tag--{state}", SCSS)
         self.assertIn("if food_priority_label != blank", FOOD_CARD)
         self.assertNotIn("include.tag", FOOD_CARD)
         self.assertNotIn("include.tag_style", FOOD_CARD)
         self.assertNotIn("default: 'must-see'", FOOD_CARD)
 
-    def test_restaurant_card_generates_controlled_evidence_labels(self):
-        expected = {
-            "offer_associated": ("Oferta associada", "offer-associated"),
-            "cuisine_indicated": ("Culinária núbia indicada", "cuisine-indicated"),
-            "official_menu_identified": ("Menu oficial identificado", "official-menu-identified"),
-        }
-        for state, (label, css_class) in expected.items():
-            self.assertIn(f'when "{state}"', RESTAURANT_CARD)
-            self.assertIn(f'assign restaurant_evidence_class = "{css_class}"', RESTAURANT_CARD)
-            self.assertIn(f".restaurant-card__tag--{css_class}", SCSS)
-            self.assertIn(label, RESTAURANT_CARD)
-        self.assertIn('when "egyptian"', RESTAURANT_CARD)
-        self.assertIn("Culinária egípcia indicada", RESTAURANT_CARD)
-        self.assertIn('when "nubian"', RESTAURANT_CARD)
-        self.assertIn("if restaurant_evidence_label != blank", RESTAURANT_CARD)
-        self.assertNotIn("include.tag", RESTAURANT_CARD)
-        self.assertNotIn("include.tag_style", RESTAURANT_CARD)
-        self.assertNotIn("include.priority", RESTAURANT_CARD)
-
-    def test_gastronomy_tag_styles_are_distinct_and_use_design_tokens(self):
-        expected_classes = (
-            ".restaurant-card--compact .restaurant-card__tag--offer-associated",
-            ".restaurant-card--compact .restaurant-card__tag--cuisine-indicated",
-            ".restaurant-card--compact .restaurant-card__tag--official-menu-identified",
-        )
-        for css_class in expected_classes:
-            self.assertIn(css_class, SCSS)
-            start = SCSS.index(css_class)
-            rule = SCSS[start:SCSS.index("}", start)]
-            self.assertIn("var(--ds-semantic-", rule)
-        self.assertNotIn(".restaurant-card--compact .restaurant-card__tag--evidence", SCSS)
-        self.assertNotIn(".restaurant-card--compact .restaurant-card__tag--status", SCSS)
-        self.assertNotIn(".food-card__tag--evidence", SCSS)
-        self.assertNotIn(".food-card__tag--status", SCSS)
+    def test_restaurant_card_has_no_classification_badge_or_evidence_tag(self):
+        self.assertNotIn("restaurant_evidence_label", RESTAURANT_CARD)
+        self.assertNotIn("evidence_state", RESTAURANT_CARD)
+        self.assertNotIn("evidence_scope", RESTAURANT_CARD)
+        self.assertNotIn("restaurant-card__tag", RESTAURANT_CARD)
 
     def test_all_sixteen_routes_use_only_explicit_gastronomy_tag_fields(self):
         food_calls = []
@@ -97,13 +67,8 @@ class GastronomyTagSemanticTests(unittest.TestCase):
         self.assertEqual(len(food_calls), 8)
         self.assertEqual(len(restaurant_calls), 4)
         self.assertEqual(len(food_tagged), 1)
-        self.assertEqual(len(restaurant_tagged), 4)
+        self.assertEqual(len(restaurant_tagged), 0)
         self.assertIn('priority="must-see"', "\n".join(food_tagged))
-        joined_restaurant_tags = "\n".join(restaurant_tagged)
-        self.assertIn('evidence_state="offer_associated"', joined_restaurant_tags)
-        self.assertIn('evidence_state="cuisine_indicated"\n  evidence_scope="nubian"', joined_restaurant_tags)
-        self.assertIn('evidence_state="cuisine_indicated"\n  evidence_scope="egyptian"', joined_restaurant_tags)
-        self.assertIn('evidence_state="official_menu_identified"', joined_restaurant_tags)
 
         egypt = (ROOT / "trips" / "egito.md").read_text(encoding="utf-8")
         morocco = (ROOT / "trips" / "marrocos.md").read_text(encoding="utf-8")
@@ -112,11 +77,8 @@ class GastronomyTagSemanticTests(unittest.TestCase):
         for state in ("must-see", "recommended", "complementary"):
             self.assertIn(f"`{state}`", CONTRACT)
             self.assertIn(f"`{state}`", SKILL)
-        for state in ("offer_associated", "cuisine_indicated", "official_menu_identified"):
-            self.assertIn(f"`{state}`", CONTRACT)
-            self.assertIn(f"`{state}`", SKILL)
-        self.assertIn("evidence_scope", CONTRACT)
-        self.assertIn("evidence_scope", SKILL)
+        self.assertIn("ClassificationBadge", CONTRACT)
+        self.assertIn("RestaurantCard não recebe badge de evidência", SKILL)
         self.assertIn("prioridade editorial", SKILL)
         self.assertIn("evidência", SKILL)
 

@@ -843,7 +843,6 @@ Foto: Manuel Heinemann, 13/03/2010, Wikimedia Commons, CC BY-SA 3.0 (também pub
   heading_level="5"
   title="Restaurant Argana"
   eyebrow="Restaurante · Jemaa el-Fna, Marrakech"
-  evidence_state="official_menu_identified"
   image="https://commons.wikimedia.org/wiki/Special:FilePath/Marrakech_Restaurant_Argana.jpg?width=960"
   image_alt="Restaurante Argana na praça Jemaa el-Fna, Marrakech"
   image_caption_html=argana_caption
@@ -883,15 +882,15 @@ Foto: Manuel Heinemann, 13/03/2010, Wikimedia Commons, CC BY-SA 3.0 (também pub
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚶</span><div><h5>Marrakech — circulação urbana e chegada</h5><span class="transport-card__subtitle">Mobilidade dentro da cidade-base</span></div></div>
   <div class="transport-options" aria-label="Modalidades de transporte local em Marrakech">
     <article class="transport-option transport-option--preferred">
-      <div class="transport-option__top"><strong>Caminhada na medina</strong><span class="transport-option__tag transport-option__tag--preferred">Opção principal · caminhada na medina</span></div>
+      <div class="transport-option__top"><strong>Caminhada na medina</strong>{% include components/classification-badge.html label="Opção principal" tone="positive" class="transport-option__tag" %}</div>
       <p>Souks, Jemaa el-Fna e grande parte dos monumentos da medina devem ser organizados a pé. Ruas estreitas e áreas pedonais limitam a chegada de carros; confirmar com o riad o portão ou ponto de desembarque mais próximo e o apoio com bagagem.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Ônibus urbano</strong><span class="transport-option__tag transport-option__tag--alternative">Alternativa viável · econômica</span></div>
+      <div class="transport-option__top"><strong>Ônibus urbano</strong>{% include components/classification-badge.html label="Alternativa viável" tone="info" class="transport-option__tag" %}</div>
       <p>A rede Marrakech Mobilité atende deslocamentos urbanos: a tarifa publicada é 4 MAD por viagem. A linha 19 liga o aeroporto ao centro por 30 MAD, a cada 20 minutos, das 6h às 21h30. Reconfirmar horários e tarifas antes da viagem; não presumir que o ônibus deixe o viajante na porta da hospedagem.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Petit taxi autorizado ou transfer do alojamento</strong><span class="transport-option__tag transport-option__tag--alternative">Alternativa viável · bagagem</span></div>
+      <div class="transport-option__top"><strong>Petit taxi autorizado ou transfer do alojamento</strong>{% include components/classification-badge.html label="Alternativa viável" tone="info" class="transport-option__tag" %}</div>
       <p>Usar para aeroporto, estação ferroviária, Guéliz, Jardim Majorelle e outros pontos fora da medina. O portal turístico publica 70 MAD de dia e 100 MAD à noite para a ligação aeroporto–centro; confirmar tarifa aplicável, taxímetro e ponto de encontro no embarque.</p>
     </article>
   </div>
@@ -979,21 +978,21 @@ Tajines de cordeiro/frango e legumes, pão assado localmente, cuscuz e chá são
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚐</span><div><h5>Marrakech → Fez via Alto Atlas e Saara</h5><span class="transport-card__subtitle">Comparação de modalidades · travessia de cinco dias e quatro noites</span></div></div>
   <div class="transport-options" aria-label="Alternativas de transporte para o circuito Atlas–Saara">
     <article class="transport-option transport-option--preferred">
-      <div class="transport-option__top"><strong>Excursão compartilhada com operador e motorista</strong><span class="transport-option__tag transport-option__tag--preferred">Opção principal · circuito compartilhado</span></div>
+      <div class="transport-option__top"><strong>Excursão compartilhada com operador e motorista</strong>{% include components/classification-badge.html label="Opção principal" tone="positive" class="transport-option__tag" %}</div>
       <div class="transport-option__duration">5 dias / 4 noites · sentido único até Fez</div>
       <p>É a configuração usada no orçamento e permite combinar paradas patrimoniais, gargantas, dunas e pernoites sem retornar a Marrakech. Contratar somente após confirmar tamanho do grupo, veículo, roteiro, tempos de estrada, refeições, bagagem, ingressos, seguro, política de cancelamento e endereço de cada hospedagem.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Motorista e veículo privados</strong><span class="transport-option__tag transport-option__tag--alternative">Alternativa viável · conforto</span></div>
+      <div class="transport-option__top"><strong>Motorista e veículo privados</strong>{% include components/classification-badge.html label="Alternativa viável" tone="info" class="transport-option__tag" %}</div>
       <div class="transport-option__duration">Roteiro sob medida · cinco dias ou mais</div>
       <p>Oferece maior controle de paradas e ritmo, mas exige cotação específica e confirmação de motorista, veículo, combustível, hospedagens, refeições e serviços incluídos. Não está aprovado nem incluído no orçamento-base.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Carro alugado e direção própria</strong><span class="transport-option__tag transport-option__tag--conditional">Uso condicionado · carro alugado</span></div>
+      <div class="transport-option__top"><strong>Carro alugado e direção própria</strong>{% include components/classification-badge.html label="Uso condicionado" tone="warning" class="transport-option__tag" %}</div>
       <p>Exige condução em estradas montanhosas e longas, gestão de estacionamento e devolução em outra cidade. Não é a premissa do roteiro; só reavaliar se houver decisão expressa de dirigir e comparação real de custo total.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Ônibus e táxis por trecho</strong><span class="transport-option__tag transport-option__tag--conditional">Uso condicionado · transporte por trechos</span></div>
+      <div class="transport-option__top"><strong>Ônibus e táxis por trecho</strong>{% include components/classification-badge.html label="Uso condicionado" tone="warning" class="transport-option__tag" %}</div>
       <p>Não há uma sequência pública contínua confirmada que conecte, no calendário proposto, Aït Ben Haddou, Dades, Todra, Merzouga e Fez com as paradas e pernoites necessários. Não usar como base sem pesquisa operacional específica.</p>
     </article>
   </div>
@@ -1394,15 +1393,15 @@ id=admission|value=Sem tarifa oficial padronizada|note=Confirmar eventual valor 
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚶</span><div><h5>Fez — medina e deslocamentos entre bairros</h5><span class="transport-card__subtitle">Mobilidade dentro da cidade-base</span></div></div>
   <div class="transport-options" aria-label="Modalidades de transporte local em Fez">
     <article class="transport-option transport-option--preferred">
-      <div class="transport-option__top"><strong>Caminhada na medina de Fez el-Bali</strong><span class="transport-option__tag transport-option__tag--preferred">Opção principal · caminhada na medina</span></div>
+      <div class="transport-option__top"><strong>Caminhada na medina de Fez el-Bali</strong>{% include components/classification-badge.html label="Opção principal" tone="positive" class="transport-option__tag" %}</div>
       <p>A medina é predominantemente pedonal, com ruas estreitas, escadarias e piso irregular. Organizar atrações por setor e identificar o portão mais próximo da hospedagem; um guia credenciado pode facilitar a orientação, mas não é obrigatório para circular.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Petit taxi vermelho</strong><span class="transport-option__tag transport-option__tag--informational">Informativo · acesso entre bairros</span></div>
+      <div class="transport-option__top"><strong>Petit taxi vermelho</strong>{% include components/classification-badge.html label="Informativo" tone="neutral" class="transport-option__tag" %}</div>
       <p>Útil para ligar a medina/portões a Fez el-Jdid, Mellah, Ville Nouvelle, estação ferroviária e outros pontos urbanos. Confirmar taxímetro ou preço antes de embarcar; táxis não entram nas ruas internas da medina.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Ônibus urbano</strong><span class="transport-option__tag transport-option__tag--conditional">Uso condicionado · ônibus urbano</span></div>
+      <div class="transport-option__top"><strong>Ônibus urbano</strong>{% include components/classification-badge.html label="Uso condicionado" tone="warning" class="transport-option__tag" %}</div>
       <p>A rede atende a cidade, mas linhas, frequência e lotação precisam ser conferidas conforme o endereço e o horário. Não usar ônibus como premissa para cumprir visitas com horários rígidos sem verificar a ligação específica.</p>
     </article>
   </div>
@@ -1587,16 +1586,16 @@ id=opening_hours|value=09h–20h|icon=/assets/icons/clock.svg
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚊</span><div><h5>Rabat — centro, medina e eixo Rabat–Salé</h5><span class="transport-card__subtitle">Mobilidade dentro da cidade-base</span></div></div>
   <div class="transport-options" aria-label="Modalidades de transporte local em Rabat">
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Tramway Rabat–Salé</strong><span class="transport-option__tag transport-option__tag--informational">Informativo · tramway Rabat–Salé</span></div>
+      <div class="transport-option__top"><strong>Tramway Rabat–Salé</strong>{% include components/classification-badge.html label="Informativo" tone="neutral" class="transport-option__tag" %}</div>
       <div class="transport-option__duration">2 linhas · 43 estações · 27 km</div>
       <p>Conecta os centros de Rabat e Salé e atende polos importantes, incluindo áreas administrativas, estações e serviços. A tarifa unitária publicada é 7 MAD, com validade de uma hora e possibilidade de transferência entre linhas; validar o bilhete em cada embarque e reconfirmar preço e operação.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Caminhada no centro e na medina</strong><span class="transport-option__tag transport-option__tag--alternative">Alternativa viável · visitas agrupadas</span></div>
+      <div class="transport-option__top"><strong>Caminhada no centro e na medina</strong>{% include components/classification-badge.html label="Alternativa viável" tone="info" class="transport-option__tag" %}</div>
       <p>Kasbah dos Oudaias, Torre Hassan e Mausoléu de Mohammed V podem ser organizados por setores, conforme a localização do hotel e o ritmo do dia. Chellah fica fora do núcleo imediato; avaliar táxi ou transporte público para evitar caminhada longa sem necessidade.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Petit taxi</strong><span class="transport-option__tag transport-option__tag--informational">Informativo · apoio porta a porta</span></div>
+      <div class="transport-option__top"><strong>Petit taxi</strong>{% include components/classification-badge.html label="Informativo" tone="neutral" class="transport-option__tag" %}</div>
       <p>Útil para Chellah, deslocamentos com bagagem e pontos não próximos às estações do tram. Confirmar taxímetro/preço e o ponto exato de embarque e desembarque.</p>
     </article>
   </div>
@@ -1738,16 +1737,16 @@ id=admission|value=Sem ingresso geral|note=Passeio exterior; interiores e tours 
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚊</span><div><h5>Casablanca — centro, Corniche e Mesquita Hassan II</h5><span class="transport-card__subtitle">Mobilidade dentro da cidade-base</span></div></div>
   <div class="transport-options" aria-label="Modalidades de transporte local em Casablanca">
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Casatramway e Casabusway</strong><span class="transport-option__tag transport-option__tag--informational">Informativo · rede integrada</span></div>
+      <div class="transport-option__top"><strong>Casatramway e Casabusway</strong>{% include components/classification-badge.html label="Informativo" tone="neutral" class="transport-option__tag" %}</div>
       <div class="transport-option__duration">4 linhas de tramway · 2 linhas de busway · 151 estações</div>
       <p>O operador informa integração de tramway e busway com bilhete/rede comum e aplicativo para planejar trajetos, consultar horários e acompanhar o serviço. Conferir no mapa oficial quais estações atendem o hotel, o centro e os pontos de visita.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Caminhada por setores</strong><span class="transport-option__tag transport-option__tag--alternative">Alternativa viável · áreas próximas</span></div>
+      <div class="transport-option__top"><strong>Caminhada por setores</strong>{% include components/classification-badge.html label="Alternativa viável" tone="info" class="transport-option__tag" %}</div>
       <p>Centro Art Déco, Place Mohammed V, Marché Central e bairros centrais podem ser agrupados conforme a hospedagem. A Corniche e a Mesquita Hassan II devem ser avaliadas como outro setor, sem presumir que todo o trajeto seja confortável a pé.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Petit taxi</strong><span class="transport-option__tag transport-option__tag--informational">Informativo · apoio porta a porta</span></div>
+      <div class="transport-option__top"><strong>Petit taxi</strong>{% include components/classification-badge.html label="Informativo" tone="neutral" class="transport-option__tag" %}</div>
       <p>Útil para a Mesquita Hassan II, Corniche, deslocamentos com bagagem e pontos afastados da rede. Confirmar taxímetro/preço e o local de retorno; prever trânsito nos horários de maior movimento.</p>
     </article>
   </div>
@@ -1896,17 +1895,17 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚙</span><div><h5>Marrakech → Fez via Alto Atlas e Saara</h5><span class="transport-card__subtitle">Travessia itinerante de cinco dias e quatro noites</span></div><span class="transport-card__status">Em avaliação</span></div>
   <div class="transport-options" aria-label="Alternativas para a travessia Marrakech–Fez">
     <article class="transport-option transport-option--preferred">
-      <div class="transport-option__top"><strong>Excursão compartilhada com operador</strong><span class="transport-option__tag transport-option__tag--preferred">Opção principal · circuito compartilhado</span></div>
+      <div class="transport-option__top"><strong>Excursão compartilhada com operador</strong>{% include components/classification-badge.html label="Opção principal" tone="positive" class="transport-option__tag" %}</div>
       <div class="transport-option__duration">5 dias · 4 noites</div>
       <p>É a hipótese-base do orçamento e permite concluir a travessia em sentido único, com chegada a Fez. Ainda falta selecionar operador e confirmar por escrito lotação, veículo, bagagem, quatro hospedagens, refeições, inclusões, banheiro privativo e política de cancelamento.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Veículo privado com motorista</strong><span class="transport-option__tag transport-option__tag--alternative">Alternativa viável · flexibilidade</span></div>
+      <div class="transport-option__top"><strong>Veículo privado com motorista</strong>{% include components/classification-badge.html label="Alternativa viável" tone="info" class="transport-option__tag" %}</div>
       <div class="transport-option__duration">5 dias · 4 noites</div>
       <p>Permite ajustar paradas e ritmo, mantendo o percurso até Fez. A referência de preço encontrada é significativamente superior à opção compartilhada; confirmar disponibilidade, categoria do veículo, inclusões e custo final para duas pessoas.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Carro alugado ou transporte público por trechos</strong><span class="transport-option__tag transport-option__tag--conditional">Uso condicionado · carro ou transporte por trechos</span></div>
+      <div class="transport-option__top"><strong>Carro alugado ou transporte público por trechos</strong>{% include components/classification-badge.html label="Uso condicionado" tone="warning" class="transport-option__tag" %}</div>
       <p>Dirigir exige conforto com estradas montanhosas, longas distâncias e condução local. O transporte público não oferece uma ligação única que reproduza a sequência Atlas–Saara–Fez; combinar ônibus e táxis por trechos aumenta a complexidade e não deve ser tratado como equivalente ao circuito organizado.</p>
     </article>
   </div>
@@ -1917,16 +1916,16 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚆</span><div><h5>Fez → Rabat</h5><span class="transport-card__subtitle">Deslocamento ferroviário entre cidades-base</span></div></div>
   <div class="transport-options" aria-label="Alternativas de transporte entre Fez e Rabat">
     <article class="transport-option transport-option--preferred">
-      <div class="transport-option__top"><strong>Trem ONCF direto</strong><span class="transport-option__tag transport-option__tag--preferred">Opção principal · trem direto</span></div>
+      <div class="transport-option__top"><strong>Trem ONCF direto</strong>{% include components/classification-badge.html label="Opção principal" tone="positive" class="transport-option__tag" %}</div>
       <div class="transport-option__duration">Cerca de 2h59</div>
       <p>Serviço ferroviário direto, com frequência regular de referência. A tarifa consultada foi de 125 MAD na tarifa normal ou desde 49 MAD em compra antecipada; confirmar horários, classe, preço e estação na data efetiva.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Ônibus CTM</strong><span class="transport-option__tag transport-option__tag--alternative">Alternativa viável · rodoviária</span></div>
+      <div class="transport-option__top"><strong>Ônibus CTM</strong>{% include components/classification-badge.html label="Alternativa viável" tone="info" class="transport-option__tag" %}</div>
       <p>Exige conferir duração, frequência, tarifa e franquia de bagagem para a data. Considerar também o acesso aos terminais e o tempo porta a porta até as hospedagens.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Carro ou táxi privado</strong><span class="transport-option__tag transport-option__tag--conditional">Uso condicionado · sem cotação comparável</span></div>
+      <div class="transport-option__top"><strong>Carro ou táxi privado</strong>{% include components/classification-badge.html label="Uso condicionado" tone="warning" class="transport-option__tag" %}</div>
       <p>Pode oferecer flexibilidade, mas não há cotação comparável registrada. Trânsito, custo e necessidade de organizar estacionamento reduzem a vantagem frente ao trem.</p>
     </article>
   </div>
@@ -1937,17 +1936,17 @@ O transporte urbano permanece nas fichas de cada cidade-base; as excursões de u
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚆</span><div><h5>Rabat → Casablanca</h5><span class="transport-card__subtitle">Deslocamento ferroviário entre cidades-base</span></div></div>
   <div class="transport-options" aria-label="Alternativas de transporte entre Rabat e Casablanca">
     <article class="transport-option transport-option--preferred">
-      <div class="transport-option__top"><strong>Trem ONCF direto</strong><span class="transport-option__tag transport-option__tag--preferred">Opção principal · trem direto</span></div>
+      <div class="transport-option__top"><strong>Trem ONCF direto</strong>{% include components/classification-badge.html label="Opção principal" tone="positive" class="transport-option__tag" %}</div>
       <div class="transport-option__duration">Cerca de 1h06</div>
       <p>Ligação ferroviária direta, com serviço frequente de referência. Confirmar estação, horários, classe e tarifa vigente; o tempo total depende dos deslocamentos entre hotéis e estações.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Ônibus CTM</strong><span class="transport-option__tag transport-option__tag--alternative">Alternativa viável · rodoviária</span></div>
+      <div class="transport-option__top"><strong>Ônibus CTM</strong>{% include components/classification-badge.html label="Alternativa viável" tone="info" class="transport-option__tag" %}</div>
       <div class="transport-option__duration">Referência de 1–1h20</div>
       <p>Foi encontrada referência pontual de tarifas desde 35 MAD. Frequência, duração, terminal e preço precisam ser confirmados para a data; bagagem pode ter cobrança própria.</p>
     </article>
     <article class="transport-option">
-      <div class="transport-option__top"><strong>Carro ou táxi privado</strong><span class="transport-option__tag transport-option__tag--conditional">Uso condicionado · sem cotação comparável</span></div>
+      <div class="transport-option__top"><strong>Carro ou táxi privado</strong>{% include components/classification-badge.html label="Uso condicionado" tone="warning" class="transport-option__tag" %}</div>
       <p>Oferece deslocamento porta a porta, mas depende de trânsito e não há cotação comparável registrada. Não é a opção-base do planejamento.</p>
     </article>
   </div>

@@ -16,6 +16,8 @@
       {% assign option_title = "" %}
       {% assign option_status = "alternative" %}
       {% assign option_label = "" %}
+      {% assign option_badge_label = "" %}
+      {% assign option_badge_tone = "neutral" %}
       {% assign option_duration = "" %}
       {% assign option_cost = "" %}
       {% assign option_currency = "" %}
@@ -41,11 +43,21 @@
           {% when "notes" %}{% assign option_notes = field_value %}
         {% endcase %}
       {% endfor %}
+      {% case option_status %}
+        {% when "preferred" %}{% assign option_badge_label = "Opção principal" %}{% assign option_badge_tone = "positive" %}
+        {% when "alternative" %}{% assign option_badge_label = "Alternativa viável" %}{% assign option_badge_tone = "info" %}
+        {% when "conditional" %}{% assign option_badge_label = "Uso condicionado" %}{% assign option_badge_tone = "warning" %}
+        {% when "informational" %}{% assign option_badge_label = "Informativo" %}{% assign option_badge_tone = "neutral" %}
+        {% when "reference" %}{% assign option_badge_label = "Referência" %}{% assign option_badge_tone = "muted" %}
+        {% when "unconfirmed" %}{% assign option_badge_label = "Não confirmada" %}{% assign option_badge_tone = "warning" %}
+        {% when "not_recommended" %}{% assign option_badge_label = "Não recomendada" %}{% assign option_badge_tone = "warning" %}
+        {% when "not_approved" %}{% assign option_badge_label = "Não aprovada" %}{% assign option_badge_tone = "warning" %}
+      {% endcase %}
       {% if option_title != blank %}
         <article id="{{ option_id | escape }}" data-mode="{{ option_mode | escape }}" data-recommendation="{{ option_status | escape }}" class="transport-option transport-option--{{ option_status | escape }}">
           <div class="transport-option__top">
             <strong>{{ option_title | escape }}</strong>
-            {% if option_label != blank %}<span class="transport-option__tag transport-option__tag--{{ option_status | escape }}">{{ option_label | escape }}</span>{% endif %}
+            {% if option_badge_label != blank %}{% include components/classification-badge.html label=option_badge_label tone=option_badge_tone class="transport-option__tag" %}{% endif %}
           </div>
           {% if option_duration != blank %}<div class="transport-option__duration">{{ option_duration | escape }}</div>{% endif %}
           {% if option_cost.size > 0 or option_comfort.size > 0 or option_frequency.size > 0 or option_connection_risk.size > 0 %}

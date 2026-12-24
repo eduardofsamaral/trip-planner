@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.97
+**Versão:** 5.98
 
 ## Contrato universal — aplicação obrigatória em todos os roteiros
 
@@ -1745,3 +1745,8 @@ Aplicar a taxonomia de [Contratos Semânticos dos Componentes de Domínio](./Con
 - Em famílias sem vocabulário fechado, preservar o texto e registrar a lacuna; não inventar estado nem migrar texto livre automaticamente.
 
 A revisão editorial deve conferir título + tag + descrição como uma unidade. Remover redundância sem perder o estado, a condição ou a justificativa operacional. A concisão é obrigatória, mas não autoriza omitir informação que altere decisão, custo, segurança ou execução.
+
+
+### ClassificationBadge — migração dos consumidores
+
+FoodCard, StayCard e TransportOption usam o componente compartilhado para apresentar rótulos já resolvidos pelo domínio. RestaurantCard não apresenta badge de evidência. Em transporte, usar apenas o prefixo canônico da categoria (sem complemento após “ · ”); justificativa e condição ficam no texto descritivo. A categoria e o rótulo devem corresponder; somente preferred mantém superfície de card diferenciada.

@@ -7,6 +7,14 @@
   {%- when "reference" -%}{%- assign priority_label = "Referência de mercado" -%}
   {%- when "excluded" -%}{%- assign priority_label = "Excluída da comparação" -%}
 {%- endcase -%}
+{%- assign priority_tone = "neutral" -%}
+{%- case priority -%}
+  {%- when "recommended" -%}{%- assign priority_tone = "positive" -%}
+  {%- when "alternative" -%}{%- assign priority_tone = "info" -%}
+  {%- when "less_suitable" -%}{%- assign priority_tone = "warning" -%}
+  {%- when "reference" -%}{%- assign priority_tone = "muted" -%}
+  {%- when "excluded" -%}{%- assign priority_tone = "neutral" -%}
+{%- endcase -%}
 {%- assign stay_price_value = stay.price_indicator | default: "Sem total confirmado" -%}
 {%- assign stay_location_value = stay.location_indicator | default: stay.area | default: "Endereço a confirmar" -%}
 {%- assign stay_room_value = stay.room_indicator | default: "Categoria a confirmar" -%}
@@ -33,7 +41,7 @@
           </div>
         </div>
         <div class="stay-card__labels">
-          <span class="stay-card__priority">{{ priority_label }}</span>
+          {% include components/classification-badge.html label=priority_label tone=priority_tone class="stay-card__priority" %}
         </div>
       </header>
       {%- if stay.evidence_state or stay.quote_state or stay.eligibility_state or stay.research_note -%}
