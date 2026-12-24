@@ -92,8 +92,8 @@ class GastronomyTagSemanticTests(unittest.TestCase):
         for call in food_calls + restaurant_calls:
             self.assertNotRegex(call, r"(?m)^\s*tag(?:_style)?\s*=")
 
-        food_tagged = [call for call in food_calls if re.search(r"(?m)^\s*priority\\s*=", call)]
-        restaurant_tagged = [call for call in restaurant_calls if re.search(r"(?m)^\s*evidence_state\\s*=", call)]
+        food_tagged = [call for call in food_calls if re.search("priority" + r"\s*=", call)]
+        restaurant_tagged = [call for call in restaurant_calls if re.search("evidence_state" + r"\s*=", call)]
         self.assertEqual(len(food_calls), 8)
         self.assertEqual(len(restaurant_calls), 4)
         self.assertEqual(len(food_tagged), 1)
