@@ -1,0 +1,8 @@
+{%- assign badge_label = include.label | default: "" | strip -%}
+{%- assign badge_tone = include.tone | default: "neutral" -%}
+{%- unless badge_tone == "neutral" or badge_tone == "positive" or badge_tone == "info" or badge_tone == "warning" or badge_tone == "emphasis" or badge_tone == "muted" -%}
+  {%- assign badge_tone = "neutral" -%}
+{%- endunless -%}
+{%- if badge_label != blank -%}
+<span class="atlas-classification-badge atlas-classification-badge--{{ badge_tone }}{% if include.class %} {{ include.class | escape }}{% endif %}" aria-label="{{ badge_label | escape }}">{{ badge_label | escape }}</span>
+{%- endif -%}

@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 3.9  
+**Versão:** 4.0  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -144,6 +144,16 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Largura em coleção:** quando ExperienceCard contiver um ou dois indicadores, limitar cada item a 25% em desktop, 50% em tablet (até 900px) e 100% em mobile (até 640px), alinhado ao início; coleções com três ou mais itens preservam a grade responsiva atual.
 - **Relações:** usado por `HighlightCard`; não é `Chip`.
 - **Contrato:** rótulo, valor e nota opcional à esquerda; ícone decorativo à direita; superfície retangular arredondada. Não usar para metadados em cápsula.
+
+#### ClassificationBadge — rótulo de classificação
+
+- **Estado e referência:** implementado em `_includes/components/classification-badge.html`.
+- **Responsabilidade:** apresentar um rótulo curto cuja classificação já foi resolvida pelo componente de domínio. Não interpreta estados de domínio, não gera recomendações, não acrescenta complementos e não escolhe a semântica do texto.
+- **API:** `label` obrigatório; `tone` opcional (`neutral`, `positive`, `info`, `warning`, `emphasis`, `muted`); `class` opcional apenas para composição/alinhamento no contexto consumidor. Rótulo vazio é omitido; tom ausente ou inválido retorna a `neutral`.
+- **Apresentação:** cápsula compacta, tipografia e espaçamento controlados por tokens, texto em caixa alta, quebra de linha permitida e variantes cromáticas acessíveis. A cor não substitui o rótulo.
+- **Responsabilidades do domínio:** cada componente mapeia seus próprios estados para um rótulo e um tom visual. A superfície do card é independente da variante do ClassificationBadge.
+- **Limites:** não usar para metadados (Chip), informação estruturada (Indicator) ou condições/risco (Alert). Não passar texto explicativo ou complemento funcional; esses dados permanecem no conteúdo do card.
+- **Validação:** cobrir label vazio, cada tom, fallback neutro, texto longo, responsividade e uso exclusivo de tokens.
 
 #### Chip — metadado compacto
 - **Natureza:** componente visual.
