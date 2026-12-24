@@ -94,7 +94,7 @@ class GastronomyTagSemanticTests(unittest.TestCase):
 
         food_tagged = [call for call in food_calls if re.search(r"(?m)^\s*priority\\s*=", call)]
         restaurant_tagged = [call for call in restaurant_calls if re.search(r"(?m)^\s*evidence_state\\s*=", call)]
-        self.assertEqual(len(food_calls), 13)
+        self.assertEqual(len(food_calls), 8)
         self.assertEqual(len(restaurant_calls), 4)
         self.assertEqual(len(food_tagged), 1)
         self.assertEqual(len(restaurant_tagged), 4)
