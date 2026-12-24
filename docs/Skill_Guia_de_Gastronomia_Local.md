@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.29  
+**Versão:** 3.30  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -451,8 +451,33 @@ Alertas alimentares, alergênicos e restrições usam `components/alert.html`, c
 
 ## Governança de tags em FoodCard e RestaurantCard
 
-As tags legadas de FoodCard e RestaurantCard ainda aceitam textos e estilos de apresentação flexíveis. Não presumir que todo rótulo atual representa prioridade, evidência ou status: classificar cada ocorrência pelo significado real antes de qualquer migração.
+### FoodCard — prioridade editorial
 
-Até a formalização dos estados de cada família, preservar os textos existentes e não introduzir novos rótulos genéricos como “Recomendado”, “Principal” ou “Destaque” sem critério explícito. Quando o título ou o próprio card já identificar prato, bebida ou restaurante, não repetir essa categoria na tag. Complementos são opcionais e só devem acrescentar informação não evidente no contexto.
+- O único campo de estado da tag é `priority`, opcional, com os valores `must-see`, `recommended` e `complementary`.
+- O componente gera os rótulos canônicos “Imperdível”, “Recomendada” e “Complementar”, respectivamente, e aplica a classe visual correspondente.
+- Sem `priority`, não renderizar tag. Não usar fallback, não inferir prioridade pelo texto e não aceitar `tag` ou `tag_style`.
+- A prioridade editorial descreve o interesse em conhecer o prato/bebida; não afirma que um restaurante específico o oferece, que há disponibilidade ou que o item foi confirmado no menu.
+- A tag não repete a categoria culinária, o nome do prato ou a relação com o destino já descrita no título/eyebrow/metadados.
 
-Tags não substituem metadados de perfil, momento de consumo e contexto de destino; esses permanecem na coleção metadata/Chips conforme o contrato de FoodCard. Informações sobre alergênicos, restrições e riscos permanecem em Alerts visíveis. Não usar tag para substituir Chip, Indicator ou Alert.
+### RestaurantCard — evidência da oferta/afinidade culinária
+
+- O único campo de estado da tag é `evidence_state`, opcional:
+  - `offer_associated` → “Oferta associada”.
+  - `cuisine_indicated` → exige `evidence_scope`: `nubian` → “Culinária núbia indicada”; `egyptian` → “Culinária egípcia indicada”.
+  - `official_menu_identified` → “Menu oficial identificado”.
+- Sem `evidence_state`, não renderizar tag. Não usar fallback, texto livre, `tag`, `tag_style` ou `priority`.
+- `cuisine_indicated` comunica afinidade indicada por fontes, não confirmação de pratos específicos. O escopo nomeia a culinária e não pode ser inferido do título, da localização ou do texto do menu.
+- `official_menu_identified` significa que foi localizado um menu/canal oficial identificável; não garante atualização, funcionamento, disponibilidade de item ou reserva.
+- A tag descreve a natureza da evidência. Não substitui `menu_content`, `sources_content`, alertas de funcionamento ou ressalvas sobre confirmação direta.
+- Variantes visuais distinguem associação, indicação secundária e identificação de menu oficial; a cor nunca substitui o rótulo textual. Não alterar a superfície principal do RestaurantCard para comunicar evidência.
+
+### Regras compartilhadas
+
+- Prioridade editorial do FoodCard e evidência do RestaurantCard são dimensões diferentes e nunca podem ser transferidas de um componente para o outro.
+- Preservar integralmente as descrições, fontes, links, alertas e ressalvas existentes.
+- Não converter popularidade, reputação, especialidade ou proximidade geográfica em evidência de oferta.
+- Chips de perfil, momento de consumo e contexto de destino continuam na coleção `metadata`; alergênicos, restrições e riscos permanecem em Alerts visíveis. Não usar tag para substituir Chip, Indicator ou Alert.
+- O inventário atual encontrou tags em cinco chamadas: uma FoodCard (Koshari) e quatro RestaurantCards nos pilotos Egito e Marrocos. As demais chamadas não recebem tags por ausência de estado; não criar tags para preencher o padrão.
+
+
+**3.30 — 23/12/2026:** formaliza tags semânticas de FoodCard e RestaurantCard, com prioridade editorial e evidência da oferta como dimensões independentes, rótulos gerados pelo componente e omissão quando o estado não é declarado.
