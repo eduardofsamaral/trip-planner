@@ -843,8 +843,7 @@ Foto: Manuel Heinemann, 13/03/2010, Wikimedia Commons, CC BY-SA 3.0 (também pub
   heading_level="5"
   title="Restaurant Argana"
   eyebrow="Restaurante · Jemaa el-Fna, Marrakech"
-  tag="Menu oficial identificado"
-  tag_style="evidence"
+  evidence_state="official_menu_identified"
   image="https://commons.wikimedia.org/wiki/Special:FilePath/Marrakech_Restaurant_Argana.jpg?width=960"
   image_alt="Restaurante Argana na praça Jemaa el-Fna, Marrakech"
   image_caption_html=argana_caption
