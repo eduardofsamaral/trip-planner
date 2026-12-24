@@ -36,7 +36,15 @@
           <h{{ heading_level }} class="food-card__title">{{ include.title | escape }}</h{{ heading_level }}>
           {% if include.eyebrow != blank %}<p class="food-card__eyebrow">{{ include.eyebrow | escape }}</p>{% endif %}
         </div>
-        {% if food_priority_label != blank %}<span class="food-card__tag food-card__tag--{{ food_priority_class }}">{{ food_priority_label }}</span>{% endif %}
+        {% if food_priority_label != blank %}
+          {% assign food_badge_tone = "neutral" %}
+          {% case food_priority_class %}
+            {% when "must-see" %}{% assign food_badge_tone = "emphasis" %}
+            {% when "recommended" %}{% assign food_badge_tone = "positive" %}
+            {% when "complementary" %}{% assign food_badge_tone = "muted" %}
+          {% endcase %}
+          {% include components/classification-badge.html label=food_priority_label tone=food_badge_tone class="food-card__badge" %}
+        {% endif %}
       </header>
       {% if include.lead != blank %}<p class="food-card__lead">{{ include.lead | escape }}</p>{% endif %}
       {% if include.metadata != blank %}
