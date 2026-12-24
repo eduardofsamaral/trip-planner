@@ -103,8 +103,8 @@ class GastronomyTagSemanticTests(unittest.TestCase):
         morocco = (ROOT / "trips" / "marrocos.md").read_text(encoding="utf-8")
         self.assertIn('priority: "must-see"', egypt)
         self.assertIn('evidence_state: "offer_associated"', egypt)
-        self.assertIn('evidence_state: "cuisine_indicated"\\n  evidence_scope: "nubian"', egypt)
-        self.assertIn('evidence_state: "cuisine_indicated"\\n  evidence_scope: "egyptian"', egypt)
+        self.assertIn('evidence_state: "cuisine_indicated"\n  evidence_scope: "nubian"', egypt)
+        self.assertIn('evidence_state: "cuisine_indicated"\n  evidence_scope: "egyptian"', egypt)
         self.assertIn('evidence_state: "official_menu_identified"', morocco)
 
     def test_semantic_contract_and_gastronomy_skill_define_independent_dimensions(self):
