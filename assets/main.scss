@@ -1048,8 +1048,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 .food-card__tag--must-see { color: var(--ds-semantic-color-text-priority-must-see); background: var(--ds-semantic-color-surface-priority-must-see); border-color: var(--ds-semantic-color-border-priority-must-see); }
 .food-card__tag--recommended { color: var(--ds-semantic-color-text-info); background: var(--ds-semantic-color-surface-info); border-color: var(--ds-semantic-color-border-strong); }
 .food-card__tag--complementary { color: var(--ds-semantic-color-text-neutral); background: var(--ds-semantic-color-surface-neutral); border-color: var(--ds-semantic-color-border-neutral); }
-.food-card__tag--evidence { border-color: var(--ds-semantic-color-border-neutral); background: var(--ds-semantic-color-surface-success); color: var(--ds-semantic-color-text-success); box-shadow: none; }
-.food-card__tag--status { padding: var(--ds-semantic-space-xs) var(--ds-semantic-space-md); border-color: var(--ds-semantic-color-border-strong); background: var(--ds-semantic-color-surface-info); color: var(--ds-semantic-color-text-info); box-shadow: none; font-size: var(--ds-semantic-font-size-sm); }
 .food-card__photo { margin: 0 0 var(--ds-semantic-space-lg); overflow: hidden; border-radius: var(--ds-semantic-radius-md); background: var(--ds-semantic-color-surface-soft); }
 .food-card__photo img { display: block; width: 100%; max-height: 390px; object-fit: cover; border-radius: 0; }
 .food-card__photo figcaption { padding: var(--ds-semantic-space-sm) var(--ds-semantic-space-md); color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); line-height: var(--ds-semantic-line-height-compact); }
