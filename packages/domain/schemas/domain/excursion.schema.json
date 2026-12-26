@@ -134,7 +134,18 @@
         "required": [
           "exception_code",
           "exception_justification"
-        ]
+        ],
+        "properties": {
+          "exception_code": {
+            "enum": [
+              "F04"
+            ]
+          },
+          "exception_justification": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
       }
     }
   ],

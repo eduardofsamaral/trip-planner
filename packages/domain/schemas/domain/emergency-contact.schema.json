@@ -166,7 +166,35 @@
         ],
         "properties": {
           "source_refs": {
-            "minItems": 1
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "scope",
+                "type",
+                "id"
+              ],
+              "properties": {
+                "scope": {
+                  "enum": [
+                    "shared",
+                    "trip"
+                  ]
+                },
+                "type": {
+                  "const": "Evidence"
+                },
+                "id": {
+                  "$ref": "../common/id.schema.json"
+                }
+              }
+            }
+          },
+          "verification_date": {
+            "type": "string",
+            "format": "date"
           }
         }
       }
