@@ -261,7 +261,7 @@ route_stages:
     nights: 3
     icon: "🕌"
     icon_label: "Medina, palácios e jardins"
-    role: "Base de entrada · medina, palácios e preparação para a travessia."
+    role: "A cidade vermelha reúne uma medina vibrante, souks, palácios, jardins e pátios tradicionais, em uma experiência marcada pela arquitetura, cultura e gastronomia marroquinas."
   - type: "circuit"
     name: "Atlas–Saara"
     duration: "5 dias · 4 noites"
@@ -272,7 +272,7 @@ route_stages:
     nights: 4
     icon: "🏛️"
     icon_label: "Medina e patrimônio histórico"
-    role: "Base cultural e origem do bate-volta principal a Meknes."
+    role: "Entre os labirintos de Fez el-Bali, as madraças históricas, os ofícios artesanais e os aromas da cozinha tradicional, a cidade revela uma das expressões culturais mais marcantes do Marrocos. Meknes e Volubilis ampliam as possibilidades de exploração da região."
     transfer_after:
       icon: "🚆"
       label: "Trem ONCF"
