@@ -6,7 +6,7 @@ const schema = (name: string) => validators.get(`https://trip-planner.local/sche
 
 describe("JSON Schema validation with Ajv 2020-12", () => {
   it("loads and compiles every modular schema", () => {
-    expect(validators.size).toBeGreaterThanOrEqual(15);
+    expect(validators.size).toBeGreaterThanOrEqual(20);
   });
 
   it("validates namespaced IDs and typed references", () => {
@@ -52,7 +52,12 @@ describe("JSON Schema validation with Ajv 2020-12", () => {
       "domain/decision": { id: "egypt:decision:one", type: "Decision", subject: { scope: "trip", type: "VisitGroup", id: "egypt:visit-group:cairo" }, decision: "Base definida", decided_at: "2026-12-26T12:00:00Z" },
       "domain/budget-item": { id: "egypt:budget-item:one", type: "BudgetItem", label: "Ingresso", amount: 20, currency: "EGP", cost_scope: "per_person", certainty: "estimate" },
       "domain/media-asset": { id: "egypt:media-asset:one", type: "MediaAsset", uri: "images/cairo.jpg", media_type: "image" },
-      "domain/media-usage": { id: "egypt:media-usage:one", type: "MediaUsage", asset: { scope: "trip", type: "MediaAsset", id: "egypt:media-asset:one" }, role: "gallery" }
+      "domain/media-usage": { id: "egypt:media-usage:one", type: "MediaUsage", asset: { scope: "trip", type: "MediaAsset", id: "egypt:media-asset:one" }, role: "gallery" },
+      "domain/excursion": { id: "egypt:excursion:abu-simbel", type: "Excursion", title: "Abu Simbel", departure_base: { scope: "trip", type: "VisitGroup", id: "egypt:visit-group:aswan" }, destination: { scope: "shared", type: "Place", id: "place:site:abu-simbel" }, transport_mode: "bus" },
+      "domain/stay": { id: "egypt:stay:cairo", type: "Stay", name: "Hotel", place: { scope: "shared", type: "Place", id: "place:city:cairo" }, stay_type: "hotel" },
+      "domain/restaurant": { id: "egypt:restaurant:cairo", type: "Restaurant", name: "Restaurant", place: { scope: "shared", type: "Place", id: "place:city:cairo" } },
+      "domain/food-experience": { id: "egypt:food:koshari", type: "FoodExperience", name: "Koshari", ingredients: ["arroz", "lentilha"] },
+      "domain/transit-connection": { id: "egypt:transit:one", type: "TransitConnection", place: { scope: "shared", type: "Place", id: "place:airport:rec" }, arrival_leg: { scope: "trip", type: "TransportLeg", id: "egypt:transport-leg:in" }, departure_leg: { scope: "trip", type: "TransportLeg", id: "egypt:transport-leg:out" } }
     };
     for (const [name, example] of Object.entries(examples)) {
       expect(schema(name)?.(example), name).toBe(true);
