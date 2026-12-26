@@ -1,0 +1,38 @@
+name: Temporary PoC lockfile generation
+
+on:
+  push:
+    branches: [poc/egypt-architecture]
+
+permissions:
+  contents: write
+
+jobs:
+  generate-lockfile:
+    if: ${{ hashFiles('packages/domain/package-lock.json') == '' }}
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: packages/domain
+    steps:
+      - name: Configure Git object format
+        run: git config --global init.defaultObjectFormat sha256
+        working-directory: .
+      - name: Checkout PoC branch
+        uses: actions/checkout@v4
+        with:
+          ref: poc/egypt-architecture
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generate npm lockfile
+        run: npm install --package-lock-only --ignore-scripts --no-audit --no-fund
+      - name: Commit lockfile
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add package-lock.json
+          git commit -m "Add reproducible domain dependency lockfile"
+          git push origin HEAD:poc/egypt-architecture
