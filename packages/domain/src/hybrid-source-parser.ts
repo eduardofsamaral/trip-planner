@@ -103,11 +103,12 @@ function convertNode(
     }
   }
   const nextAncestors = type === "heading" ? [...ancestors, textContent(ast)] : ancestors;
+  if (type === "list-item") result.depth = depth;
   if (type !== "image" && type !== "code-block" && ast.children?.length) {
     result.children = ast.children.map((child, index) =>
       convertNode(source, child, bodyStart, `${path}.children[${index}]`, index, nextAncestors,
         type === "list" ? depth + 1 : depth));
-  } else if (type === "list-item") result.depth = depth;
+  }
   return result;
 }
 
