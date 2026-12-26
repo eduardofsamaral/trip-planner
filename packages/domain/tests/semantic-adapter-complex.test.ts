@@ -11,6 +11,12 @@ const origin = {
   sourceId: "fixture:semantic-adapter-complex-synthetic",
   logicalPath: "fixtures/migration/semantic-adapter-complex-synthetic.md",
 };
+const ref = (scope: "shared" | "trip", type: string, id: string) => ({ scope, type, id });
+const activity = ref("trip", "Activity", "synthetic-rich:activity:sample-beta");
+const excursion = ref("trip", "Excursion", "synthetic-rich:excursion:alpha-loop");
+const evidence = ref("trip", "Evidence", "synthetic-rich:evidence:site-source");
+const oldDecision = ref("trip", "Decision", "synthetic-rich:decision:old-base-plan");
+const newDecision = ref("trip", "Decision", "synthetic-rich:decision:current-base-plan");
 
 function flatten(nodes: SourceNode[]): SourceNode[] {
   return nodes.flatMap((node) => [node, ...flatten(node.children ?? [])]);
