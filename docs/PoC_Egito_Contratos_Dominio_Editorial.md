@@ -79,6 +79,8 @@ Campos comuns propostos:
 | `StayEditorial` | Stay e Place | Perfil; localização e entorno; quartos/serviços relevantes; vantagens; limitações; preço e condições observadas; classificação de adequação; fontes |
 | `CityEditorial` | Place e VisitGroup | Identidade cultural/geográfica; patrimônio; atmosfera; gastronomia; experiências; função na rota sem reduzir a cidade a mero ponto logístico |
 
+A cobertura acima é uma matriz inicial de responsabilidades, não uma substituição das fichas normativas. Na formalização dos campos de cada família, `AttractionEditorial` deve ser conferida com a Skill de Atrações; `FoodEditorial` e `RestaurantEditorial` com a Skill de Gastronomia (mantendo prato e estabelecimento como fichas distintas); `StayEditorial` com a Skill de Hospedagem; e a composição/publicação de todas as famílias com a Skill de Apresentação e o Contrato Editorial. Campos obrigatórios, nomenclaturas e componentes devem ser fechados contra essas fontes antes dos schemas, sem generalizar estruturas específicas nem perder campos existentes.
+
 A ficha de atração não deve ser modelada como descrição longa de `Place`. Uma mesma atração pode ter mais de uma Activity (por exemplo, visita diurna e visita guiada), mas a identidade física do local permanece única. Uma ficha pode referenciar ambas se isso representar uma única narrativa editorial; caso contrário, fichas distintas devem explicitar o foco.
 
 ### 4.3 Exemplo — Templo de Philae
