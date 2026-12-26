@@ -164,6 +164,7 @@ function splitTableRow(line: string): string[] {
 }
 
 export function parseHybridSource(source: string, origin: SourceOrigin): ParsedHybridSource {
+  const sha256 = createHash("sha256").update(source, "utf8").digest("hex");
   const issues: SourceIssue[] = [];
   const nodes: SourceNode[] = [];
   let bodyStart = 0;
@@ -174,7 +175,7 @@ export function parseHybridSource(source: string, origin: SourceOrigin): ParsedH
     const closingMatch = /^(?:---|\.\.\.)\s*$/m.exec(source.slice(firstEnd));
     if (!closingMatch) {
       issues.push({ code: "frontmatter-unclosed", severity: "blocking", message: "Front matter iniciado, mas sem delimitador de fechamento.", location: location(source, 0, firstEnd) });
-      return { origin, sha256: "", raw: source, bodyRaw: "", nodes, issues };
+      return { origin, sha256, raw: source, bodyRaw: "", nodes, issues };
     }
     const closeStart = firstEnd + closingMatch.index;
     const closeEnd = closeStart + closingMatch[0].length;
@@ -272,6 +273,5 @@ export function parseHybridSource(source: string, origin: SourceOrigin): ParsedH
     i = last + 1;
   }
 
-  const sha256 = createHash("sha256").update(source, "utf8").digest("hex");
   return { origin, sha256, raw: source, ...(frontMatter ? { frontMatter } : {}), bodyRaw, nodes, issues };
 }
