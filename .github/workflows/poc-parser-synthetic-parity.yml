@@ -1,0 +1,29 @@
+name: Synthetic parser parity
+on:
+  push:
+    branches:
+      - feat/poc-parser-synthetic-parity
+    paths:
+      - "packages/domain/**"
+      - ".github/workflows/poc-parser-synthetic-parity.yml"
+permissions:
+  contents: read
+jobs:
+  synthetic-parser-validation:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: packages/domain
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: packages/domain/package-lock.json
+      - name: Install locked dependencies
+        run: npm ci --no-audit --no-fund
+      - name: TypeScript
+        run: npm run typecheck
+      - name: Synthetic and domain tests
+        run: npm test
