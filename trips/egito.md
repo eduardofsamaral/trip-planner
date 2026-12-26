@@ -2197,7 +2197,7 @@ Os mapas representam os grupos efetivamente considerados. São referências visu
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Transportes e funcionamento</h4></div>
   <p>Voos domésticos, trens e excursões operam ao longo do ano, mas horários de 2027 ainda precisam ser confirmados. Durante o Ramadã, alguns horários comerciais e de serviços podem mudar; o Eid pode afetar a operação terrestre e a demanda.</p>
-  <span class="seasonal-comparison__tag seasonal-comparison__tag--neutral">Reconfirmar horários e operação</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--warning">Reconfirmar</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Risco principal</h4></div>
@@ -2207,7 +2207,6 @@ Os mapas representam os grupos efetivamente considerados. São referências visu
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Previsão de orçamento</h4></div>
   <p><strong>R$ 37.200–54.000.</strong> Estimativa preliminar para 16 dias e 13 noites, com 10% de contingência; não é cotação.</p>
-  
 </div>
 {% endcapture %}
 
@@ -2230,7 +2229,7 @@ Os mapas representam os grupos efetivamente considerados. São referências visu
 <div class="seasonal-comparison__item seasonal-comparison__item--winner">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Chuva, poeira e vento</h4></div>
   <p>Chuva também muito rara no sul; menor preocupação com Khamsin que na primavera, mas poeira e vento continuam possíveis.</p>
-  <span class="seasonal-comparison__advantage">Menor risco de Khamsin que em fevereiro–março</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--positive">Menor risco de Khamsin</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Luz do dia</h4></div>
@@ -2245,7 +2244,7 @@ Os mapas representam os grupos efetivamente considerados. São referências visu
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Transportes e funcionamento</h4></div>
   <p>Mesma estrutura de transportes; clima de novembro costuma favorecer passeios longos. Não há base para prometer maior frequência ou confiabilidade.</p>
-  <span class="seasonal-comparison__tag seasonal-comparison__tag--neutral">Operação de 2027 ainda não confirmada</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--warning">Reconfirmar</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Risco principal</h4></div>
