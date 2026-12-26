@@ -1,0 +1,45 @@
+import { describe, expect, it } from "vitest";
+import { validateReferences } from "../src/references.js";
+
+describe("validateReferences", () => {
+  const records = [
+    { scope: "shared" as const, type: "Place", id: "place:city:cairo" },
+    { scope: "trip" as const, type: "VisitGroup", id: "egypt:visit-group:cairo-base" },
+  ];
+
+  it("accepts a unique reference with matching scope and type", () => {
+    expect(
+      validateReferences(
+        [{ scope: "shared", type: "Place", id: "place:city:cairo" }],
+        records,
+      ),
+    ).toEqual([]);
+  });
+
+  it("reports a missing reference", () => {
+    expect(
+      validateReferences(
+        [{ scope: "shared", type: "Place", id: "place:city:aswan" }],
+        records,
+      )[0]?.code,
+    ).toBe("missing-reference");
+  });
+
+  it("reports a type mismatch", () => {
+    expect(
+      validateReferences(
+        [{ scope: "shared", type: "Region", id: "place:city:cairo" }],
+        records,
+      )[0]?.code,
+    ).toBe("type-mismatch");
+  });
+
+  it("reports ambiguous identifiers in the same scope", () => {
+    expect(
+      validateReferences(
+        [{ scope: "trip", type: "VisitGroup", id: "egypt:visit-group:cairo-base" }],
+        [...records, records[1]],
+      )[0]?.code,
+    ).toBe("ambiguous-reference");
+  });
+});
