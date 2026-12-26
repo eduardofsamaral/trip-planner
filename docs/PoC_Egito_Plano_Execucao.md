@@ -85,3 +85,16 @@ A branch é isolada e parte de `main`. Este arquivo registra plano e baseline; n
 - Não houve migração de dados; `trips/egito.md` permanece somente leitura.
 - Não houve merge, deploy ou corte tecnológico.
 - Próximo incremento técnico, após o fechamento autorizado desta PR: schemas completos e validação semântica independente de framework, em PR separada.
+
+
+## Checkpoint — carregamento de datasets e inventário de impacto
+
+- PR #394 foi integrada à main em `ea71943b59ecafc4d5b2f5df8b909cffffe50442830706408354f9d8a76ae697`.
+- Nova branch isolada: `feat/egypt-yaml-dataset-impact`.
+- Baseline `trips/egito.md` conferida novamente: SHA `f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d`, sem alteração.
+- Implementado `packages/domain/src/dataset-loader.ts`: parse YAML, validação de manifesto e envelopes, consistência de trip_id, normalização de escopo e execução da validação semântica.
+- Criados testes sintéticos para dataset válido, YAML malformado, trip_id divergente, envelope inválido e escopo conflitante.
+- Criado `docs/PoC_Egito_Relatorio_Impacto.md` com inventário estrutural da fonte e mapa preliminar de áreas semânticas.
+- Nenhum registro do Egito foi convertido; a matriz origem → destino por ocorrência ainda precisa ser detalhada.
+- Próximo gate: CI de domínio, regressão de roteiros, build/DOM e Playwright no contexto da PR; depois revisão do relatório e da matriz detalhada.
+- Sem merge, migração de dados, alteração de produção ou limpeza do legado nesta etapa.
