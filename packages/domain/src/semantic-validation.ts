@@ -98,6 +98,7 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
     if (groupType === "base" && places.length !== 1)
       add("base-place-cardinality", "blocking", `${path}.places`, "Uma cidade-base deve apontar para exatamente um Place.");
     if (groupType === "day_trip") {
+      if (places.length !== 1) add("day-trip-destination-cardinality", "blocking", `${path}.places`, "Bate-volta deve identificar exatamente um destino, separado da cidade-base de origem.");
       const parent = asReference(group.parent_group);
       if (!parent) add("day-trip-parent-required", "blocking", `${path}.parent_group`, "Bate-volta precisa identificar sua cidade-base.");
       else if (groupById.get(parent.id)?.group_type !== "base")
@@ -105,8 +106,10 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
     }
     if (groupType === "itinerary_circuit" && places.length < 2)
       add("circuit-needs-multiple-places", "blocking", `${path}.places`, "Circuito itinerante precisa abranger ao menos dois lugares.");
-    if (["regional_group", "independent_overnight"].includes(String(groupType)) && places.length < 1)
-      add("group-place-required", "blocking", `${path}.places`, "Agrupamento regional ou pernoite independente precisa identificar ao menos um lugar.");
+    if (groupType === "regional_group" && places.length < 1)
+      add("group-place-required", "blocking", `${path}.places`, "Agrupamento regional precisa identificar ao menos um lugar.");
+    if (["independent_overnight", "passage_stop", "transit_connection"].includes(String(groupType)) && places.length !== 1)
+      add("single-place-group-cardinality", "blocking", `${path}.places`, "Pernoite independente, parada de passagem e conexão devem identificar exatamente um lugar.");
     if (groupType === "passage_stop" && group.overnight_count !== undefined && group.overnight_count !== 0)
       add("passage-stop-overnight", "blocking", `${path}.overnight_count`, "Parada de passagem não deve criar pernoite implícito.");
     if (groupType === "transit_connection" && group.parent_group)
