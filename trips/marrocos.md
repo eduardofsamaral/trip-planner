@@ -1875,7 +1875,6 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 
 ### Transportes
 
-
 {% include trip/transport-summary.html summary=page.transport_summary %}
 
 #### Voos internacionais
