@@ -6,7 +6,7 @@ permalink: /metodo/contratos-semanticos-componentes/
 
 # Contratos Semânticos dos Componentes de Domínio
 
-**Versão:** 2.4  
+**Versão:** 2.5  
 **Estado:** APIs semânticas de RestaurantCard, StayCard, ExperienceCard, VisitCard e FoodCard implementadas e integradas na `main` (PRs #325, #327, #328, #330 e #331). RegionCard e VisaCard possuem contratos semânticos explícitos e integrados ao ClassificationBadge.
 
 Este documento define as APIs semânticas dos componentes de domínio. A presença de um campo aqui não significa que o renderer já o consuma.
@@ -165,7 +165,7 @@ A conclusão acima refere-se à integração das APIs e chamadas migradas nos es
 
 **RegionCard:** contrato existente preservado; detalhes sobre o formato de `details` e a relação com dados estruturados ainda precisam ser esclarecidos antes de qualquer migração.
 
-**VisaCard:** contrato existente preservado; procedure_url e procedure_label são opcionais e só aparecem em par quando há procedimento oficial aplicável. Obrigatoriedade e omissão individual dos quatro fatos continuam sujeitas a formalização.
+**VisaCard:** o contrato usa `requirement_state` para comunicar a exigência de entrada para brasileiros (`required`, `exempt`, `conditional`, `unconfirmed`). Não acompanha solicitação ou emissão individual. `procedure_url` e `procedure_label` são opcionais e só aparecem em par quando há procedimento oficial aplicável.
 
 Não declarar conformidade além do escopo efetivamente integrado. Cada alteração futura deve preservar os dados dos roteiros e seguir a ordem, os campos e as coleções definidos neste contrato.
 
