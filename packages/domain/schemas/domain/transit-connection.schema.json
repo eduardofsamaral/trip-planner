@@ -1,0 +1,16 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"https://trip-planner.local/schemas/domain/transit-connection.schema.json",
+  "title":"TransitConnection",
+  "type":"object","additionalProperties":false,
+  "required":["id","type","place","arrival_leg","departure_leg"],
+  "properties":{
+    "id":{"$ref":"../common/id.schema.json"},"type":{"const":"TransitConnection"},
+    "place":{"$ref":"../common/reference.schema.json"},
+    "arrival_leg":{"$ref":"../common/reference.schema.json"},
+    "departure_leg":{"$ref":"../common/reference.schema.json"},
+    "overnight":{"type":"boolean"},
+    "connection_minutes":{"type":"integer","minimum":0},
+    "notes":{"type":"string"}
+  }
+}
