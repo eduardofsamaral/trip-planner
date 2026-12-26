@@ -2,7 +2,7 @@
   "fixture_version": "1.0.0",
   "fixture_id": "egypt-synthetic-migration",
   "source_kind": "synthetic-surrogate",
-  "purpose": "Exercitar rastreabilidade de origem e validação do formato de destino sem reproduzir ou extrair conteúdo de trips/egito.md.",
+  "purpose": "Exercitar rastreabilidade de origem e validação do formato de destino usando exclusivamente dados artificiais.",
   "source_snapshot": {
     "base_name": "Cidade Alfa",
     "attraction": {
