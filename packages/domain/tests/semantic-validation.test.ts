@@ -237,6 +237,13 @@ describe("validateDomain — negative semantic cases", () => {
     expect(validateDomain(valid([item])).map(x => x.code)).toContain("budget-confirmation-without-booking");
   });
 
+
+  it("marks borderline F04 cases for contextual human review without a numeric cap", () => {
+    const parent = base("egypt:visit-group:base", "base");
+    const trip = { ...base("egypt:visit-group:remote", "day_trip"), parent_group: { scope: "trip" as const, type: "VisitGroup", id: parent.id }, travel_hours_each_way: 4.5, exception_justification: "F04", effective_visit_hours: 4, access_difficulty: "Acesso singular e difícil", exception_review_required: true };
+    expect(validateDomain(valid([parent, trip])).map(x => x.code)).toContain("day-trip-f04-contextual-review");
+  });
+
   it("blocks F04 without access rationale", () => {
     const parent = base("egypt:visit-group:base", "base");
     const trip = { ...base("egypt:visit-group:remote", "day_trip"), parent_group: { scope: "trip" as const, type: "VisitGroup", id: parent.id }, travel_hours_each_way: 3.5, exception_justification: "F04", effective_visit_hours: 4 };
