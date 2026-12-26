@@ -78,10 +78,15 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
     if (record.scope === "shared" && !/^[a-z][a-z0-9-]*:[a-z][a-z0-9-]*:[a-z0-9-]+(?:-[a-z0-9-]+)*$/.test(record.id))
       add("shared-id-namespace", "blocking", `records[${record.id}].id`, "ID compartilhado deve usar namespace global tipado.");
   }
-  const recordReferences = records.flatMap((record, index) =>
-    Object.entries(record).filter(([key]) => !["scope", "type", "id"].includes(key))
-      .flatMap(([key, value]) => collectReferences(value, `records[${index}].${key}`)),
-  );
+  const referencesInRecords = (items: readonly DomainRecord[], collection: string) =>
+    items.flatMap((record, index) =>
+      Object.entries(record).filter(([key]) => !["scope", "type", "id"].includes(key))
+        .flatMap(([key, value]) => collectReferences(value, `${collection}[${index}].${key}`)),
+    );
+  const recordReferences = [
+    ...referencesInRecords(sharedRecords, "sharedRecords"),
+    ...referencesInRecords(records, "records"),
+  ];
   const references = [...collectReferences(manifest, "manifest"), ...recordReferences];
   for (const item of references) {
     const [issue] = validateReferences([item.reference], allRecords);
