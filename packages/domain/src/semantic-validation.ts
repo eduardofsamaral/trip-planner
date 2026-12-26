@@ -428,13 +428,17 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
     if (contact.verification_date > asOf) {
       add("emergency-verification-date-future", "blocking", `${path}.verification_date`, "A data de verificação não pode estar no futuro.");
     }
-    for (const sourceRef of sourceRefs) {
-      const evidence = resolveRecord(sourceRef);
-      if (!evidence || evidence.type !== "Evidence") continue;
-      const expired = evidence.status !== "current" ||
-        (typeof evidence.valid_until === "string" && evidence.valid_until < asOf) ||
-        (typeof evidence.reconfirm_before === "string" && evidence.reconfirm_before < asOf);
-      if (expired) add("emergency-expired-source", "blocking", `${path}.source_refs`, "Contato oficial depende de evidência vencida, substituída ou pendente de reconfirmação.");
+    const resolvedSources = sourceRefs
+      .map(resolveRecord)
+      .filter((evidence): evidence is DomainRecord => Boolean(evidence && evidence.type === "Evidence"));
+    const hasCurrentSource = resolvedSources.some((evidence) =>
+      evidence.status === "current" &&
+      !(typeof evidence.valid_until === "string" && evidence.valid_until < asOf) &&
+      !(typeof evidence.reconfirm_before === "string" && evidence.reconfirm_before < asOf),
+    );
+    if (!hasCurrentSource) {
+      const code = resolvedSources.length > 0 ? "emergency-expired-source" : "emergency-source-required";
+      add(code, "blocking", `${path}.source_refs`, "Contato oficial exige ao menos uma Evidence resolvida e vigente.");
     }
   }
 
@@ -517,6 +521,8 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
   // the manifest. Public use requires explicit provenance, credit and license.
   const manifestMedia = asArray(manifest.media_refs).map(asReference).filter((value): value is TypedReference => Boolean(value));
   const manifestMediaKeys = new Set(manifestMedia.map((reference) => `${reference.scope}:${reference.id}`));
+  const hasConcreteValue = (value: unknown): value is string =>
+    typeof value === "string" && value.trim().length > 0 && !/^\\s*\\[.*\\]\\s*$/.test(value);
   for (const usage of records.filter((record) => record.type === "MediaUsage")) {
     const path = `records[${usage.id}]`;
     const key = `${usage.scope}:${usage.id}`;
@@ -529,9 +535,9 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
     }
     if (manifest.site_visibility === "public" && usage.visibility === "public") {
       const asset = resolveRecord(usage.asset);
-      if (!asset || typeof asset.license !== "string" || !asset.license.trim() ||
-          typeof asset.credit !== "string" || !asset.credit.trim() ||
-          typeof asset.source_uri !== "string" || !asset.source_uri.trim()) {
+      if (!asset || !hasConcreteValue(asset.license) ||
+          !hasConcreteValue(asset.credit) ||
+          !hasConcreteValue(asset.source_uri)) {
         add("media-license-publication", "blocking", `${path}.asset`, "Mídia pública exige licença, crédito e origem explicitamente verificados.");
       }
     }

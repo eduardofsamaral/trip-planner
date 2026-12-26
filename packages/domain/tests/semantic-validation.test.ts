@@ -460,4 +460,13 @@ describe("validateDomain — approved Egypt cross-record contracts", () => {
     expect(validateDomain(data).map(x => x.code)).toContain("trip-media-subject");
   });
 
+  it("does not treat bracketed media placeholders as verified publication metadata", () => {
+    const asset = { scope: "trip" as const, type: "MediaAsset", id: "egypt:media-asset:placeholder", uri: "/placeholder.webp", media_type: "image", license: "[licença verificada]", credit: "[crédito]", source_uri: "[origem]" };
+    const usage = { scope: "trip" as const, type: "MediaUsage", id: "egypt:media-usage:placeholder", asset: typed("MediaAsset", asset.id), role: "hero", visibility: "public" };
+    const data = valid([asset, usage]);
+    data.manifest.site_visibility = "public";
+    data.manifest.media_refs = [typed("MediaUsage", usage.id)];
+    expect(validateDomain(data).map(x => x.code)).toContain("media-license-publication");
+  });
+
 });
