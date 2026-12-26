@@ -1,0 +1,388 @@
+{
+  "fixture_version": "1.0.0",
+  "fixture_id": "egypt-synthetic-migration",
+  "source_kind": "synthetic-surrogate",
+  "purpose": "Exercitar rastreabilidade de origem e validação do formato de destino sem reproduzir ou extrair conteúdo de trips/egito.md.",
+  "source_snapshot": {
+    "base_name": "Cidade Alfa",
+    "attraction": {
+      "title": "Sítio Beta",
+      "summary": "Local fictício usado apenas para teste estrutural."
+    },
+    "budget": {
+      "label": "Entrada de demonstração",
+      "amount": 12,
+      "currency": "EGP",
+      "scope": "per_person"
+    },
+    "contact": {
+      "name": "Serviço de emergência de demonstração",
+      "channel": "phone"
+    },
+    "day": {
+      "entries": [
+        {
+          "kind": "activity",
+          "label": "Visita demonstrativa"
+        },
+        {
+          "kind": "excursion",
+          "label": "Passeio demonstrativo"
+        }
+      ]
+    },
+    "media": {
+      "path": "fixtures/synthetic-hero.webp",
+      "alt": "Imagem fictícia de demonstração"
+    }
+  },
+  "mapping": [
+    {
+      "source_pointer": "/source_snapshot/base_name",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "VisitGroup",
+          "id": "egypt-synthetic:visit-group:base"
+        }
+      ],
+      "rule": "Nome da base identifica o agrupamento; a identidade geográfica permanece em Place."
+    },
+    {
+      "source_pointer": "/source_snapshot/attraction/title",
+      "target_refs": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:site:sample-beta"
+        },
+        {
+          "scope": "trip",
+          "type": "Activity",
+          "id": "egypt-synthetic:activity:sample-beta"
+        },
+        {
+          "scope": "trip",
+          "type": "AttractionEditorial",
+          "id": "egypt-synthetic:editorial:sample-beta"
+        }
+      ],
+      "rule": "Separar lugar físico, atividade de visita e narrativa editorial referenciada."
+    },
+    {
+      "source_pointer": "/source_snapshot/budget/amount",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "BudgetItem",
+          "id": "egypt-synthetic:budget-item:ticket"
+        }
+      ],
+      "rule": "Valor sintético exato representado por amount_min igual a amount_max, mantendo moeda e escopo."
+    },
+    {
+      "source_pointer": "/source_snapshot/contact/name",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "EmergencyContact",
+          "id": "egypt-synthetic:emergency-contact:demo"
+        }
+      ],
+      "rule": "Contato oficial exige Evidence e data de verificação no destino."
+    },
+    {
+      "source_pointer": "/source_snapshot/day/entries/0",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "Activity",
+          "id": "egypt-synthetic:activity:sample-beta"
+        }
+      ],
+      "rule": "Atividade é referenciada por DayPlan; não é copiada como bloco textual independente."
+    },
+    {
+      "source_pointer": "/source_snapshot/day/entries/1",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "Excursion",
+          "id": "egypt-synthetic:excursion:sample"
+        },
+        {
+          "scope": "trip",
+          "type": "DayPlan",
+          "id": "egypt-synthetic:day:one"
+        }
+      ],
+      "rule": "Excursão mantém identidade própria e aparece na sequência cronológica do dia."
+    },
+    {
+      "source_pointer": "/source_snapshot/media/path",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "MediaAsset",
+          "id": "egypt-synthetic:media-asset:hero"
+        },
+        {
+          "scope": "trip",
+          "type": "MediaUsage",
+          "id": "egypt-synthetic:media-usage:hero"
+        }
+      ],
+      "rule": "Separar arquivo/ativo de mídia e seu uso no contexto da viagem."
+    }
+  ],
+  "expected_domain": {
+    "manifest": {
+      "schema_version": "0.1.0",
+      "trip_id": "egypt-synthetic",
+      "title": "Fixture sintética — Egito",
+      "planning_status": "research",
+      "site_visibility": "public",
+      "origin": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:airport:rec"
+      },
+      "destination": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:country:egypt"
+      },
+      "return": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:airport:rec"
+      },
+      "media_refs": [
+        {
+          "scope": "trip",
+          "type": "MediaUsage",
+          "id": "egypt-synthetic:media-usage:hero"
+        }
+      ]
+    },
+    "sharedRecords": [
+      {
+        "scope": "shared",
+        "id": "place:airport:rec",
+        "type": "Place",
+        "name": "Aeroporto de origem de teste",
+        "place_type": "airport",
+        "country_code": "BR"
+      },
+      {
+        "scope": "shared",
+        "id": "place:country:egypt",
+        "type": "Place",
+        "name": "País de demonstração",
+        "place_type": "country",
+        "country_code": "EG"
+      },
+      {
+        "scope": "shared",
+        "id": "place:city:sample-alpha",
+        "type": "Place",
+        "name": "Cidade Alfa",
+        "place_type": "city",
+        "country_code": "EG",
+        "parent": {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:country:egypt"
+        }
+      },
+      {
+        "scope": "shared",
+        "id": "place:site:sample-beta",
+        "type": "Place",
+        "name": "Sítio Beta",
+        "place_type": "attraction",
+        "country_code": "EG",
+        "parent": {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:sample-alpha"
+        }
+      }
+    ],
+    "records": [
+      {
+        "scope": "trip",
+        "id": "egypt-synthetic:visit-group:base",
+        "type": "VisitGroup",
+        "group_type": "base",
+        "title": "Cidade Alfa",
+        "places": [
+          {
+            "scope": "shared",
+            "type": "Place",
+            "id": "place:city:sample-alpha"
+          }
+        ]
+      },
+      {
+        "scope": "trip",
+        "id": "egypt-synthetic:activity:sample-beta",
+        "type": "Activity",
+        "title": "Visita ao Sítio Beta",
+        "activity_type": "attraction",
+        "place": {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:site:sample-beta"
+        },
+        "certainty": "suggestion"
+      },
+      {
+        "scope": "trip",
+        "id": "egypt-synthetic:excursion:sample",
+        "type": "Excursion",
+        "title": "Passeio demonstrativo",
+        "departure_base": {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:sample-alpha"
+        },
+        "destinations": [
+          {
+            "scope": "shared",
+            "type": "Place",
+            "id": "place:site:sample-beta"
+          }
+        ],
+        "transport_mode": "bus",
+        "travel_hours_each_way": 2,
+        "effective_visit_hours": 3,
+        "overnight_count": 0,
+        "certainty": "estimate"
+      },
+      {
+        "scope": "trip",
+        "id": "egypt-synthetic:day:one",
+        "type": "DayPlan",
+        "day_number": 1,
+        "local_date": "2027-10-01",
+        "base_ref": {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:sample-alpha"
+        },
+        "entries": [
+          {
+            "sequence": 1,
+            "item_ref": {
+              "scope": "trip",
+              "type": "Activity",
+              "id": "egypt-synthetic:activity:sample-beta"
+            }
+          },
+          {
+            "sequence": 2,
+            "item_ref": {
+              "scope": "trip",
+              "type": "Excursion",
+              "id": "egypt-synthetic:excursion:sample"
+            }
+          }
+        ]
+      },
+      {
+        "scope": "trip",
+        "id": "egypt-synthetic:editorial:sample-beta",
+        "type": "AttractionEditorial",
+        "title": "Sítio Beta",
+        "subject_refs": [
+          {
+            "scope": "shared",
+            "type": "Place",
+            "id": "place:site:sample-beta"
+          },
+          {
+            "scope": "trip",
+            "type": "Activity",
+            "id": "egypt-synthetic:activity:sample-beta"
+          }
+        ],
+        "classification": "recommended",
+        "sections": {
+          "observation": "Conteúdo inteiramente fictício.",
+          "experience": [
+            "Percurso demonstrativo."
+          ]
+        }
+      },
+      {
+        "scope": "trip",
+        "id": "egypt-synthetic:budget-item:ticket",
+        "type": "BudgetItem",
+        "label": "Entrada de demonstração",
+        "amount_min": 12,
+        "amount_max": 12,
+        "currency": "EGP",
+        "cost_scope": "per_person",
+        "certainty": "estimate"
+      },
+      {
+        "scope": "trip",
+        "id": "egypt-synthetic:evidence:contact",
+        "type": "Evidence",
+        "claim": "Contato oficial fictício para teste",
+        "status": "current",
+        "sources": [
+          "https://example.invalid/contact"
+        ]
+      },
+      {
+        "scope": "trip",
+        "id": "egypt-synthetic:emergency-contact:demo",
+        "type": "EmergencyContact",
+        "service_type": "assistance",
+        "name": "Serviço de emergência de demonstração",
+        "contact_kind": "official",
+        "channels": [
+          {
+            "type": "phone",
+            "purpose": "emergency"
+          }
+        ],
+        "jurisdiction": "Ambiente sintético",
+        "source_refs": [
+          {
+            "scope": "trip",
+            "type": "Evidence",
+            "id": "egypt-synthetic:evidence:contact"
+          }
+        ],
+        "verification_date": "2026-12-26"
+      },
+      {
+        "scope": "trip",
+        "id": "egypt-synthetic:media-asset:hero",
+        "type": "MediaAsset",
+        "uri": "fixtures/synthetic-hero.webp",
+        "media_type": "image",
+        "license": "Synthetic test asset",
+        "credit": "Generated fixture",
+        "source_uri": "https://example.invalid/synthetic-hero.webp",
+        "alt_default": "Imagem fictícia de demonstração"
+      },
+      {
+        "scope": "trip",
+        "id": "egypt-synthetic:media-usage:hero",
+        "type": "MediaUsage",
+        "asset": {
+          "scope": "trip",
+          "type": "MediaAsset",
+          "id": "egypt-synthetic:media-asset:hero"
+        },
+        "role": "hero",
+        "visibility": "public",
+        "alt": "Imagem fictícia de demonstração"
+      }
+    ]
+  }
+}
