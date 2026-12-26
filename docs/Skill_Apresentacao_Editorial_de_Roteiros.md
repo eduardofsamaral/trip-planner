@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.00
+**Versão:** 6.01
 
 ## Contrato universal — aplicação obrigatória em todos os roteiros
 
@@ -94,6 +94,10 @@ Se o dado estiver desatualizado, histórico ou pendente, preservar o estado expl
 - “Orçamento” é seção transversal de primeiro nível e usa `h2` em todos os roteiros.
 - “Comparativo sazonal”, quando inserido dentro de Orçamento, usa `h3`; nunca usar `h4` em um roteiro e `h3` em outro para a mesma função.
 - A hierarquia semântica determina o estilo. Não compensar nível incorreto com CSS local, classe de tamanho ou texto em caixa alta. Validar a estrutura real de headings no HTML publicado, além da aparência lado a lado.
+- A tipografia dos headings equivalentes deve ser compartilhada entre roteiros: H4 de seção usa `--ds-semantic-font-size-heading-section`; H5 de subseção usa `--ds-semantic-font-size-heading-subsection`; títulos H3 de cidade-base/circuito usam `--ds-semantic-font-size-heading-chapter`. Família, peso e entrelinha também devem vir dos tokens correspondentes.
+- Não criar exceções `.trip-page--destino` para tamanho, família, peso ou entrelinha de H2–H5. Os mesmos papéis tipográficos permanecem iguais em desktop e mobile; alterações responsivas só podem ocorrer por tokens semânticos responsivos, nunca por valores locais no seletor do roteiro.
+- Títulos de FoodCard, RestaurantCard, StayCard e RegionCard seguem o estilo compartilhado de seus componentes. Diferenças entre domínios devem decorrer de contratos de componente e tokens próprios, não de sobrescritas condicionadas ao destino.
+- A validação automatizada deve comparar os estilos computados de headings equivalentes e títulos de componentes compartilhados entre os pilotos, em desktop e mobile, além de conferir o consumo dos tokens no CSS.
 
 ## Contrato estrutural de “Planejamento da viagem”
 
@@ -1766,3 +1770,11 @@ FoodCard, StayCard e TransportOption usam o componente compartilhado para aprese
 ### Hierarquia tipográfica do ClassificationBadge
 
 O ClassificationBadge deve usar capitalização de título (Title Case/Camel Case visual), sem caixa alta integral. A tipografia deve ser semibold, sem espaçamento artificial entre letras. O badge comunica uma classificação secundária ao título e à descrição do card; cor, borda e fundo indicam a família semântica, sem competir com o conteúdo principal. Não aumentar tamanho, peso ou tracking para reforçar a classificação.
+
+
+### 6.01 — 25/12/2026: tipografia compartilhada dos headings dos pilotos
+
+- H4 de seção, H5 de subseção e H3 de cidade-base/circuito passam a usar os tokens semânticos compartilhados, sem exceções de tamanho por roteiro.
+- Removidas sobrescritas tipográficas específicas do Egito para headings e títulos de FoodCard, RestaurantCard, StayCard e RegionCard; os componentes passam a determinar sua apresentação comum.
+- A regra inclui desktop e mobile: breakpoints ajustam espaçamento e composição, não recriam tamanhos locais para o mesmo papel editorial.
+- A validação compara estilos computados entre Egito e Marrocos em dois viewports e verifica a ausência de sobrescritas por destino.
