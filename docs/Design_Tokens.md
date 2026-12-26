@@ -103,7 +103,7 @@ O mapeamento abaixo resume os consumidores identificados na folha de estilos atu
 | Família funcional | `body`, `.trip-hero__subtitle`, valores de `TripFact` e `FinancialIndicator`, métricas de ExperienceCard, Chip e ClassificationBadge, títulos compactos de hospedagem e restaurante. |
 | Títulos de capítulo/seção/card | `.home-hero h1`, `.trip-city-chapter h3`, `.experience-card__title`, `.experience-region`, `.food-card__title`, `.restaurant-card__title`, `.region-card__title` e `.trip-visit-chapter h3`. |
 | Texto de leitura e apoio | Corpo global, introduções, descrições de cards, conteúdo de InfoSection, notas e textos auxiliares. |
-| Metadados e rótulos | `Chip`, `Indicator`, `ClassificationBadge`, rótulos de indicadores financeiros, eybrows, labels de formulários e notas de fontes. |
+| Metadados e rótulos | `Chip`, `Indicator`, `ClassificationBadge`, rótulos de indicadores financeiros, eyebrows, labels de formulários e notas de fontes. |
 
 #### Valores locais e lacunas identificadas
 
