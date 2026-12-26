@@ -15,7 +15,6 @@ travel_window: { start: "2027-10-01", end: "2027-10-16", flexible: false }
 
 const shared = `
 schema_version: 0.1.0
-trip_id: egypt
 records:
   - id: place:airport:rec
     type: Place
@@ -40,8 +39,8 @@ records:
     activity_type: free_time
 `;
 
-describe("loadTripDataset — YAML envelopes and domain integration", () => {
-  it("loads manifest and envelopes, normalizes scopes and validates the dataset", () => {
+describe("loadTripDataset — global shared and trip-scoped YAML envelopes", () => {
+  it("loads a global catalog without trip_id and validates the trip dataset", () => {
     const result = loadTripDataset({
       manifestYaml: manifest,
       sharedAggregateYamls: [shared],
@@ -53,6 +52,22 @@ describe("loadTripDataset — YAML envelopes and domain integration", () => {
     expect(result.dataset?.records.map((record) => record.scope)).toEqual(["trip"]);
   });
 
+  it("allows the same global catalog to be used with a different trip manifest", () => {
+    const moroccoManifest = manifest
+      .replace("trip_id: egypt", "trip_id: morocco")
+      .replace("title: Egito", "title: Marrocos")
+      .replace("place:country:egypt", "place:country:morocco");
+    const moroccoShared = shared.replace("name: Egito", "name: Marrocos").replace("place:country:egypt", "place:country:morocco").replace("country_code: EG", "country_code: MA");
+    const moroccoAggregate = aggregate.replaceAll("egypt:", "morocco:").replace("trip_id: egypt", "trip_id: morocco");
+    const result = loadTripDataset({
+      manifestYaml: moroccoManifest,
+      sharedAggregateYamls: [moroccoShared],
+      aggregateYamls: [moroccoAggregate],
+    }, undefined, "2026-12-26");
+    expect(result.issues).toEqual([]);
+    expect(result.dataset?.manifest.trip_id).toBe("morocco");
+  });
+
   it("reports malformed YAML with a stable code and source path", () => {
     const result = loadTripDataset({
       manifestYaml: "schema_version: [unterminated",
@@ -62,7 +77,7 @@ describe("loadTripDataset — YAML envelopes and domain integration", () => {
     expect(result.issues[0]).toMatchObject({ code: "yaml-parse-error", path: "manifest", severity: "blocking" });
   });
 
-  it("blocks an aggregate whose trip_id differs from the manifest", () => {
+  it("blocks a trip aggregate whose trip_id differs from the manifest", () => {
     const wrongTrip = aggregate.replace("trip_id: egypt", "trip_id: morocco");
     const result = loadTripDataset({
       manifestYaml: manifest,
@@ -77,7 +92,18 @@ describe("loadTripDataset — YAML envelopes and domain integration", () => {
     }));
   });
 
-  it("blocks structural errors in aggregate records before semantic validation", () => {
+  it("blocks a shared envelope that still declares trip_id", () => {
+    const legacyShared = shared.replace("schema_version: 0.1.0", "schema_version: 0.1.0\ntrip_id: egypt");
+    const result = loadTripDataset({
+      manifestYaml: manifest,
+      sharedAggregateYamls: [legacyShared],
+      aggregateYamls: [aggregate],
+    }, undefined, "2026-12-26");
+    expect(result.dataset).toBeUndefined();
+    expect(result.issues.some((item) => item.code === "schema-validation-error" && item.path.startsWith("sharedAggregates[0]"))).toBe(true);
+  });
+
+  it("blocks structural errors in trip aggregate records before semantic validation", () => {
     const invalid = `
 schema_version: 0.1.0
 trip_id: egypt
