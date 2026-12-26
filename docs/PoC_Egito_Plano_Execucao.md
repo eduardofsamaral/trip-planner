@@ -66,18 +66,21 @@ A branch é isolada e parte de `main`. Este arquivo registra plano e baseline; n
 - Compilação Draft 2020-12 com Ajv 8 validada.
 - TypeScript: `npm run typecheck` aprovado no CI.
 - Vitest: `npm test` aprovado no CI.
-- Workflow isolado da PoC aprovado nas execuções PR #390 e push do commit `7cd52b671153f9fd13e3b86853cd18a98730b48cbee44ae7facd0face0bd2ac6`.
+- `packages/domain/package-lock.json` gerado pelo npm e versionado (lockfile v3).
+- Workflow isolado atualizado para `npm ci --no-audit --no-fund`, com cache vinculado ao lockfile.
+- Run [51986141376](https://github.com/eduardofsamaral/trip-planner/actions/runs/51986141376) concluído com sucesso: instalação via `npm ci`, typecheck e testes.
+- Workflow temporário de geração do lockfile removido; não permanece permissão `contents: write` adicional.
+- Skills governance passou após a descrição da PR conter as evidências exigidas.
 
 ### Validações complementares
 
 - Testes dos roteiros e painel no contexto da PR: sucesso.
 - Build de publicação Jekyll no contexto da PR: sucesso; isso não representa deploy nem alteração de produção.
-- Playwright responsivo: execução ainda pendente de conclusão no momento deste registro.
-- Skills governance: falhou porque a descrição da PR não continha as evidências exigidas. A descrição foi atualizada; é necessária nova execução após sincronização da branch.
+- Playwright responsivo: ainda precisa de conclusão bem-sucedida e inspeção do resultado; execuções anteriores foram canceladas.
+- A validação de domínio com lockfile e `npm ci` está aprovada no run acima.
 
 ### Limitações e próximos incrementos
 
-- Não há lockfile versionado; o workflow ainda usa `npm install`. Gerar e revisar `package-lock.json`, depois adotar `npm ci`, antes do aceite final da fundação.
 - Os schemas são deliberadamente iniciais e não representam ainda o conjunto completo de entidades/invariantes da V13.
 - Não houve migração de dados; `trips/egito.md` permanece somente leitura.
 - Não houve merge, deploy ou corte tecnológico.
