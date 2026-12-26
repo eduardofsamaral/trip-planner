@@ -120,3 +120,16 @@ A branch é isolada e parte de `main`. Este arquivo registra plano e baseline; n
 - Origem de `page.days` localizada no front matter YAML de `trips/egito.md`, campo `days:`; `daily-timeline` é consumidor.
 - Nenhum schema ou registro de produção foi alterado. `trips/egito.md` permanece somente leitura e os demais roteiros permanecem fora do escopo.
 - Próximo gate: apresentar contratos detalhados com exemplos de dados, relações e testes de aceitação; somente após validação poderá ser proposta a migração experimental. Sem merge, deploy, alteração de produção ou limpeza do legado.
+
+
+## Checkpoint — proposta de contratos de domínio e conteúdo editorial (26/12/2026)
+
+- PR #396 foi integrada à `main` em 26/12/2026. A matriz v0.2 e o checkpoint das decisões aprovadas já fazem parte da base.
+- A proposta v0.1 está documentada em `docs/PoC_Egito_Contratos_Dominio_Editorial.md`; ela detalha EditorialContent tipado, BudgetItem com faixa min/max, EmergencyContact, Excursion com destinos ordenados, mídia vinculada à viagem e DayPlan com entries cronológicas.
+- Inclui exemplos de Philae e Abu Simbel, regras de validação cruzada, 24 fixtures/casos de aceitação propostos e sete decisões técnicas para revisão.
+- A proposta foi confrontada com os schemas atuais de BudgetItem, DayPlan, Excursion, MediaAsset, MediaUsage e TripManifest, o validador semântico e o Contrato Editorial vigente. Nenhum schema, validador ou componente foi alterado.
+- Compatibilidades ainda por resolver estão registradas: enum atual de certeza não contém `planned`; Excursion atual tem destino singular; DayPlan atual separa activity_refs/transport_refs; TripManifest ainda não declara media_refs; BudgetItem usa amount escalar.
+- Os 24 casos são critérios propostos, não testes automatizados executados.
+- PR #397 foi inicialmente criada sobre a branch da PR #396 antes do merge desta última. Após o merge da #396, sua branch foi reconstruída sobre a `main` atual para remover a dependência histórica e preservar somente o escopo documental próprio.
+- `trips/egito.md` permanece somente leitura, sem alteração; nenhum registro do Egito foi criado ou convertido. Marrocos e demais roteiros permanecem fora do escopo.
+- Próximo gate: revisão e aprovação dos sete pontos da seção 12 da proposta, conferência de cobertura das Skills especializadas e revisão das fixtures. Só depois será aberta uma PR técnica para schemas e testes sintéticos. Sem merge, deploy, alteração de produção ou limpeza do legado.
