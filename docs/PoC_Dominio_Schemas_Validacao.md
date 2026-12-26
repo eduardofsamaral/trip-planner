@@ -143,3 +143,27 @@ Este catálogo é normativo para a suíte. Cada fixture deve declarar entrada, r
 - Uma execução de CI do commit 47e2513 passou em npm ci, TypeScript, Ajv e Vitest (23 testes no total, antes da inclusão dos cinco schemas adicionais de operação/alimentação).
 - Cinco schemas adicionais (Excursion, Stay, Restaurant, FoodExperience e TransitConnection) e exemplos estruturais foram adicionados depois; a nova execução correspondente ainda está em andamento.
 - A cobertura executável integral F01–F16 e os negativos complementares ainda não estão concluídos. Não declarar os schemas/validadores completos nem iniciar migração de conteúdo.
+
+
+## Checkpoint — fechamento da primeira camada semântica
+
+A implementação atual foi ampliada para executar os cenários F01–F16:
+
+- F01–F08: agrupamentos regionais e pernoites independentes, bate-volta regular e F04, parada de passagem, conexão de trânsito, trecho compartilhado e continuidade de circuito.
+- F09–F10: dia vazio e atividade sem horário permanecem válidos.
+- F11–F12: transporte noturno com timestamps com offset e fusos IANA.
+- F13: identidade compartilhada referenciada por registros de planejamento locais independentes.
+- F14: evidência marcada atual após a validade bloqueia.
+- F15: decisão nova referencia a anterior; a anterior permanece com estado superseded.
+- F16: pesquisa incompleta é aceita como tal, com aviso de janela ainda não verificável.
+
+Negativos adicionais agora cobrem noites duplicadas, fuso inválido, chegada anterior à partida, histórico decisório ausente, referências com tipo incompatível e referências ambíguas. A validação também verifica continuidade/sequência das etapas, total de pernoites do circuito, local das pernas de conexão e escopos shared/trip.
+
+### Ajustes de aderência aos contratos
+
+- F04 não recebeu teto numérico arbitrário. O excesso deve ser pequeno e justificado conforme a decisão aprovada; casos limítrofes recebem sinalização para revisão contextual humana. A regra exige justificativa concreta e pelo menos quatro horas efetivas de visita.
+- Certeza de preço e estado de reserva permanecem dimensões independentes; preço confirmado não é interpretado automaticamente como reserva.
+- A supersessão segue a direção aprovada: a decisão nova aponta para a decisão anterior, preservada no histórico.
+- Schemas foram ampliados para aceitar os campos de agrupamento, etapa, transporte, pernoite e revisão contextual usados pelos validadores.
+
+A CI do commit `1e23a845` foi disparada após esses ajustes; resultados ainda pendentes neste checkpoint. Não declarar fechamento até a suíte completa passar e os resultados serem inspecionados.
