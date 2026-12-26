@@ -1,0 +1,128 @@
+import { readFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+import { parseHybridSource, type SourceNode } from "../src/hybrid-source-parser.js";
+import { adaptHybridSourceToDomain, type SemanticAdapterPlan } from "../src/semantic-adapter.js";
+
+const source = readFileSync(new URL("../fixtures/migration/semantic-adapter-complex-synthetic.md", import.meta.url), "utf8");
+const plan = JSON.parse(
+  readFileSync(new URL("../fixtures/migration/semantic-adapter-complex-synthetic.json", import.meta.url), "utf8"),
+) as SemanticAdapterPlan;
+const origin = {
+  sourceId: "fixture:semantic-adapter-complex-synthetic",
+  logicalPath: "fixtures/migration/semantic-adapter-complex-synthetic.md",
+};
+
+function flatten(nodes: SourceNode[]): SourceNode[] {
+  return nodes.flatMap((node) => [node, ...flatten(node.children ?? [])]);
+}
+
+function resolvedPlan() {
+  const parsed = parseHybridSource(source, origin);
+  const nodes = flatten(parsed.nodes);
+  const mapping = structuredClone(plan);
+  const link = nodes.find((node) => node.type === "link" && node.value === "https://example.test/attraction");
+  const image = nodes.find((node) => node.type === "image" && node.value === "/assets/synthetic-site.jpg");
+  const oldDecision = nodes.find((node) => node.type === "paragraph" && nodeText(node) === "Decisão anterior sintética.");
+  const currentDecision = nodes.find((node) => node.type === "paragraph" && nodeText(node) === "Decisão vigente sintética.");
+  if (!link || !image || !oldDecision || !currentDecision) throw new Error("Complex fixture selectors did not resolve.");
+  mapping.rules.find((rule) => rule.id === "evidence-link")!.selector.value = link.path;
+  mapping.rules.find((rule) => rule.id === "media-image")!.selector.value = image.path;
+  mapping.rules.find((rule) => rule.id === "decision-old")!.selector.value = oldDecision.path;
+  mapping.rules.find((rule) => rule.id === "decision-current")!.selector.value = currentDecision.path;
+  return { parsed, mapping };
+}
+
+function nodeText(node: SourceNode): string {
+  if (node.type === "text" || node.type === "html-comment") return node.value ?? "";
+  if (node.type === "image") return String(node.attributes?.find((item) => item.name === "alt")?.value ?? "");
+  return (node.children ?? []).map(nodeText).join("");
+}
+
+function run() {
+  const { parsed, mapping } = resolvedPlan();
+  return adaptHybridSourceToDomain(parsed, mapping);
+}
+
+describe("semantic adapter — complex synthetic coverage and field provenance", () => {
+  it("extracts nested front matter and maps it to manifest and typed domain fields", () => {
+    const result = run();
+    expect(result.blocking, JSON.stringify(result.issues)).toBe(false);
+    expect(result.dataset.manifest).toMatchObject({
+      travel_window: { start: "2027-04-01", end: "2027-04-03" },
+    });
+    expect(result.dataset.records.find((item) => item.type === "BudgetItem")).toMatchObject({
+      amount_min: 120, amount_max: 180, currency: "BRL",
+    });
+    expect(result.dataset.records.find((item) => item.type === "Excursion")?.title).toBe("Circuito sintético de Cidade Alfa");
+    expect(result.dataset.records.find((item) => item.type === "DayPlan")?.title).toBe("Dia sintético de visitas");
+    expect(result.coverage.provenance_percent).toBe(100);
+  });
+
+  it("preserves tables, nested lists, links, images and their original locations", () => {
+    const { parsed } = resolvedPlan();
+    const result = run();
+    const units = result.units;
+    const table = units.find((unit) => unit.source_kind === "table");
+    const nestedListItem = units.find((unit) => unit.source_kind === "list-item" && unit.text === "Subitem aninhado da lista");
+    const link = units.find((unit) => unit.source_kind === "link" && unit.value === "https://example.test/attraction");
+    const image = units.find((unit) => unit.source_kind === "image" && unit.value === "/assets/synthetic-site.jpg");
+    expect(table?.table_rows).toEqual([
+      ["Campo", "Valor"],
+      ["Acesso", "Entrada sintética"],
+      ["Duração", "4 horas"],
+    ]);
+    expect(nestedListItem?.depth).toBeGreaterThan(0);
+    expect(link?.location.start.line).toBeGreaterThan(0);
+    expect(image?.attributes?.some((attribute) => attribute.name === "alt" && attribute.value === "Imagem sintética do sítio")).toBe(true);
+    expect(parsed.sha256).toHaveLength(64);
+  });
+
+  it("records one provenance entry for every mapped field, including array items", () => {
+    const result = run();
+    expect(result.field_provenance).toHaveLength(result.coverage.field_mappings_total);
+    expect(result.coverage.field_mappings_with_provenance).toBe(result.coverage.field_mappings_total);
+    expect(result.field_provenance.some((item) => item.target.kind === "record" && item.target.path === "/sources/0")).toBe(true);
+    expect(result.field_provenance.every((item) => item.source_sha256 === result.source.sha256 && item.source_location.start.line > 0)).toBe(true);
+  });
+
+  it("maps links to Evidence and image metadata to MediaAsset/MediaUsage without publishing unverified assets", () => {
+    const result = run();
+    expect(result.dataset.records.find((item) => item.type === "Evidence")).toMatchObject({
+      claim: "Fonte oficial sintética", sources: ["https://example.test/attraction"],
+    });
+    expect(result.dataset.sharedRecords?.find((item) => item.type === "MediaAsset")).toMatchObject({
+      uri: "/assets/synthetic-site.jpg", license: "CC0 — fixture sintética", credit: "Crédito sintético",
+    });
+    expect(result.dataset.records.find((item) => item.type === "MediaUsage")).toMatchObject({
+      alt: "Imagem sintética do sítio", visibility: "public",
+    });
+  });
+
+  it("preserves ordered excursion destinations, a single DayPlan timeline and superseded decision history", () => {
+    const result = run();
+    expect(result.dataset.records.find((item) => item.type === "Excursion")?.destinations).toEqual([
+      { scope: "shared", type: "Place", id: "place:site:sample-beta" },
+      { scope: "shared", type: "Place", id: "place:site:sample-gamma" },
+    ]);
+    expect(result.dataset.records.find((item) => item.type === "DayPlan")?.entries).toEqual([
+      { sequence: 1, item_ref: activity },
+      { sequence: 2, item_ref: excursion },
+    ]);
+    const decisions = result.dataset.records.filter((item) => item.type === "Decision");
+    expect(decisions.find((item) => item.id === oldDecision.id)?.status).toBe("superseded");
+    expect(decisions.find((item) => item.id === newDecision.id)?.supersedes_decision).toEqual(oldDecision);
+  });
+
+  it("rejects writes to non-existent array positions rather than silently appending", () => {
+    const { parsed, mapping } = resolvedPlan();
+    const rule = mapping.rules.find((item) => item.id === "evidence-link")!;
+    rule.field_mappings!.push({
+      target: { kind: "record", reference: evidence, path: "/sources/5" },
+      extract: { kind: "text" },
+    });
+    const result = adaptHybridSourceToDomain(parsed, mapping);
+    expect(result.blocking).toBe(true);
+    expect(result.issues.some((issue) => issue.code === "mapping-field-write")).toBe(true);
+    expect(result.envelopes).toBeUndefined();
+  });
+});
