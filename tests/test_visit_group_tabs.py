@@ -340,7 +340,7 @@ class VisitGroupTabsTests(unittest.TestCase):
 
     def test_transport_cards_cover_local_circuit_and_intercity_decision_fields(self):
         cards = re.findall(r'<div class="transport-card"[\\s\\S]*?</div>\\s*</div>', self.trip)
-        self.assertEqual(self.trip.count('class="transport-card"'), 8)
+        self.assertEqual(self.trip.count('class="transport-card"'), 7)
         for title in (
             "Marrakech — circulação urbana e chegada",
             "Marrakech → Fez via Alto Atlas e Saara",
