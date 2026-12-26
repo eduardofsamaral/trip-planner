@@ -535,8 +535,6 @@ transfers:
 ---
 <!-- PUBLIC:START -->
 
-## Cidades-base e circuito
-
 <div class="trip-city-navigation tabs" data-tabs="visit-groups" markdown="1">
 
 {% include trip/visit-group-navigation.html items="marrakech:Marrakech|atlas-sahara:Atlas–Saara|fes:Fez|rabat:Rabat|casablanca:Casablanca" %}
