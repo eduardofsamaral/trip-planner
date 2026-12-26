@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.99
+**Versão:** 6.00
 
 ## Contrato universal — aplicação obrigatória em todos os roteiros
 
@@ -1761,3 +1761,8 @@ FoodCard, StayCard e TransportOption usam o componente compartilhado para aprese
 - O detalhamento de transporte/operador de um circuito itinerante permanece no painel do circuito, mesmo quando liga duas cidades-base; o resumo da rota pode sintetizar a travessia sem duplicar a ficha.
 - “Deslocamentos entre cidades-base” reúne somente ligações interurbanas entre bases. Transporte urbano e bate-voltas permanecem nos painéis de origem.
 - “Contratação e reconfirmação” mantém título e nível canônicos, com checklist específico ao destino e sem repetir comparações de transporte.
+
+
+### Hierarquia tipográfica do ClassificationBadge
+
+O ClassificationBadge deve usar capitalização de título (Title Case/Camel Case visual), sem caixa alta integral. A tipografia deve ser semibold, sem espaçamento artificial entre letras. O badge comunica uma classificação secundária ao título e à descrição do card; cor, borda e fundo indicam a família semântica, sem competir com o conteúdo principal. Não aumentar tamanho, peso ou tracking para reforçar a classificação.
