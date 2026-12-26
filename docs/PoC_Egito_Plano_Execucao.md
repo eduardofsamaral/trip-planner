@@ -98,3 +98,14 @@ A branch é isolada e parte de `main`. Este arquivo registra plano e baseline; n
 - Nenhum registro do Egito foi convertido; a matriz origem → destino por ocorrência ainda precisa ser detalhada.
 - Próximo gate: CI de domínio, regressão de roteiros, build/DOM e Playwright no contexto da PR; depois revisão do relatório e da matriz detalhada.
 - Sem merge, migração de dados, alteração de produção ou limpeza do legado nesta etapa.
+
+
+## Checkpoint — matriz detalhada de rastreabilidade (26/12/2026)
+
+- PR #395 integrada à main; merge commit: `091ec2c4101397e5f80630defa8df8b0b24a4f76786c1f082b1c74f867847076`.
+- Fonte `trips/egito.md` relida na main; SHA confirmado: `f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d` (2.567 linhas; sem alteração).
+- Criada a matriz v0.1 `docs/PoC_Egito_Matriz_Rastreabilidade.md`, com ocorrências, linhas de origem, campos canônicos candidatos, transformações, consumidores, testes propostos e estados.
+- Registradas lacunas de contrato: visibilidade por unidade, contatos de emergência, orçamento em faixa, excursões com destinos compostos, F04/Abu Simbel, mídia de capa e origem de `page.days`.
+- Nenhum dado canônico foi criado ou convertido; a matriz não autoriza inferência nem migração.
+- Próximo gate: revisão das ambiguidades e decisões explícitas antes de qualquer migração experimental.
+- `trips/egito.md` permanece somente leitura; demais roteiros, publicação, deploy e limpeza do legado permanecem fora do escopo.
