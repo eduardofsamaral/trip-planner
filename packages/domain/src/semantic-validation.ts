@@ -42,7 +42,7 @@ function dayCount(start: string, end: string): number {
   return Math.floor((b - a) / 86_400_000) + 1;
 }
 
-export function validateDomain(dataset: DomainDataset): DomainIssue[] {
+export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOString().slice(0, 10)): DomainIssue[] {
   const issues: DomainIssue[] = [];
   const { manifest, records } = dataset;
   const allRecords = [...(dataset.sharedRecords ?? []), ...records];
@@ -62,14 +62,9 @@ export function validateDomain(dataset: DomainDataset): DomainIssue[] {
     ...collectReferences(manifest, "manifest"),
     ...records.flatMap((record, index) => collectReferences(record, `records[${index}]`)),
   ];
-  const refIssues = validateReferences(
-    references.map((item) => item.reference),
-    allRecords,
-  );
-  for (let i = 0; i < refIssues.length; i++) {
-    const issue = refIssues[i]!;
-    const item = references[i]!;
-    add(issue.code, "blocking", item.path, issue.message);
+  for (const item of references) {
+    const [issue] = validateReferences([item.reference], allRecords);
+    if (issue) add(issue.code, "blocking", item.path, issue.message);
   }
 
   const groups = records.filter((record) => record.type === "VisitGroup");
@@ -129,7 +124,7 @@ export function validateDomain(dataset: DomainDataset): DomainIssue[] {
   for (const record of records.filter((item) => item.type === "Evidence")) {
     if (record.status === "expired" || record.status === "superseded")
       add("evidence-not-current", "warning", `records[${record.id}].status`, "Evidência expirada ou substituída não deve sustentar informação apresentada como atual.");
-    if (record.status === "current" && typeof record.valid_until === "string" && record.valid_until < new Date().toISOString().slice(0, 10))
+    if (record.status === "current" && typeof record.valid_until === "string" && record.valid_until < asOf)
       add("evidence-validity-expired", "blocking", `records[${record.id}].valid_until`, "Evidência marcada atual já ultrapassou sua validade.");
   }
 
