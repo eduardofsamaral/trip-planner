@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.03
+**Versão:** 6.04
 
 ## Contrato universal — aplicação obrigatória em todos os roteiros
 
@@ -1784,3 +1784,13 @@ O ClassificationBadge deve usar sentence case (capitalização normal), preserva
 - VisaCard comunica a exigência de visto aplicável ao planejamento, sem representar a situação pessoal de solicitação ou emissão do viajante.
 - ClassificationBadge adota sentence case, preservando nomes próprios, siglas e grafias oficiais.
 \n\n### 6.03 — 26/12/2026: estados explícitos de DayTripOverview e fechamento dos contratos RegionCard/VisaCard\n\n- DayTripOverview passa a usar `status_state` com os valores `primary`, `optional` e `suggestion`; rótulo e variante deixam de depender do texto livre.\n- RegionCard mantém `role` obrigatório e vocabulário fechado; valores ausentes ou inválidos não recebem badge nem classe de variante.\n- VisaCard usa `requirement_state` no renderer e nos pilotos; a Skill não representa andamento de solicitação individual.\n- StayCard: não foram encontradas ocorrências de `evidence_state`, `quote_state` ou `eligibility_state` nos 16 roteiros; não criar enums ou migrações sem literais reais.\n
+
+### 6.04 — 26/12/2026: apresentação editorial das cidades-base
+
+- A descrição do cabeçalho de cidade-base deve apresentar a cidade como destino, não reduzi-la à função logística que exerce no roteiro.
+- Priorizar identidade urbana, patrimônio, cultura, gastronomia, paisagem, atmosfera e experiências que justifiquem a estadia. Selecionar apenas atributos relevantes e sustentados pelo conteúdo do roteiro.
+- Bate-voltas, conexões e travessias podem ser mencionados como complemento, nunca como definição principal da cidade.
+- Evitar fórmulas que subordinem a cidade à logística, como “ponto de partida”, “base de entrada”, “base de apoio” ou “preparação para”, salvo quando a função for indispensável e não substituir a identidade do destino.
+- Não existe obrigação de mencionar bate-voltas na descrição. Quando a cidade tiver conteúdo próprio suficiente, priorizar sua experiência urbana e cultural.
+- A descrição deve ser concisa, específica e coerente com as atrações, gastronomia e experiências documentadas no roteiro. Não usar adjetivos promocionais genéricos nem prometer experiências não cobertas pelo itinerário.
+- Validar os textos dos cabeçalhos em conjunto com o conteúdo dos agrupamentos, evitando redundância com títulos, cards e seções subsequentes.

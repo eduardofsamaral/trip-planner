@@ -313,3 +313,8 @@ A auditoria dos 16 roteiros da `main` não encontrou ocorrências de `evidence_s
 - A padronização é editorial e semântica: não autoriza alterar valores, faixas, premissas, contingência, escopo, fontes, notas de incerteza ou inclusão/exclusão de serviços. A ausência de cotação deve continuar explícita.
 - Validar em cada roteiro a sequência, os rótulos, os ícones e a preservação dos valores/notas no Markdown e no DOM publicado.
 
+
+
+## 18. ChapterHeader — apresentação editorial da cidade-base
+
+O campo `role` utilizado pelo `trip/city-chapter.html` no cabeçalho de cidade-base funciona como descrição editorial do destino, não como função logística da cidade na rota. O texto deve priorizar identidade, patrimônio, cultura, gastronomia, paisagem, atmosfera e experiências efetivamente contempladas no roteiro. Bate-voltas, conexões e travessias são informações complementares e não devem definir a cidade. Sua menção é opcional. Evitar reduzir o destino a “ponto de partida”, “base de entrada”, “base de apoio” ou “preparação para” outro trecho. A descrição deve ser concisa, específica, factual e não redundante com o conteúdo detalhado do agrupamento. O contrato visual do ChapterHeader permanece inalterado.
