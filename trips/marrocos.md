@@ -1874,7 +1874,7 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 - [Marrakech → Essaouira (opcional)](https://www.google.com/maps/dir/?api=1&origin=Marrakech%2C%20Morocco&destination=Essaouira%2C%20Morocco&travelmode=driving)
 
 ### Transportes
-Esta seção apresenta o resumo da rota, os voos internacionais e os deslocamentos entre cidades-base. O transporte local e os bate-voltas vinculados a uma cidade-base permanecem no painel dessa base; a logística e as alternativas próprias de um circuito itinerante ficam no painel do circuito. O resumo sintetiza a sequência principal; as fichas abaixo detalham os deslocamentos interurbanos entre bases. Tempos e modalidades são referências de planejamento, não horários ou serviços confirmados; custos e condições devem ser reconfirmados antes da contratação.
+
 
 {% include trip/transport-summary.html summary=page.transport_summary %}
 
