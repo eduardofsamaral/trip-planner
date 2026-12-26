@@ -1,3 +1,4 @@
+import os
 import unittest
 from pathlib import Path
 
@@ -9,6 +10,10 @@ def read(path):
 
 
 class PracticalInfoComponentTests(unittest.TestCase):
+    @unittest.skipUnless(
+        os.environ.get("VALIDATE_TRIPS") == "1",
+        "Validação de conteúdo real só roda quando trips/** é alterado.",
+    )
     def test_both_pilots_use_shared_practical_and_emergency_components(self):
         egypt = read("trips/egito.md")
         morocco = read("trips/marrocos.md")
@@ -19,6 +24,10 @@ class PracticalInfoComponentTests(unittest.TestCase):
             self.assertIn("Informações práticas e contingências", trip)
             self.assertIn('include components/alert.html severity="warning"', trip)
 
+    @unittest.skipUnless(
+        os.environ.get("VALIDATE_TRIPS") == "1",
+        "Validação de conteúdo real só roda quando trips/** é alterado.",
+    )
     def test_egypt_contacts_include_fire_and_keep_only_shared_component_markup(self):
         egypt = read("trips/egito.md")
         self.assertIn('number="180"', egypt)
@@ -48,6 +57,10 @@ class PracticalInfoComponentTests(unittest.TestCase):
         self.assertIn("<h4>{{ include.title | escape }}</h4>", component)
         self.assertIn('aria-hidden="true"', component)
 
+    @unittest.skipUnless(
+        os.environ.get("VALIDATE_TRIPS") == "1",
+        "Validação de conteúdo real só roda quando trips/** é alterado.",
+    )
     def test_morocco_emergency_dialing_disagreement_is_not_explained_as_mobile_vs_fixed(self):
         morocco = read("trips/marrocos.md")
         self.assertIn('name="Polícia · referência GOV.UK e Smartraveller"', morocco)
@@ -63,12 +76,20 @@ class PracticalInfoComponentTests(unittest.TestCase):
         self.assertNotIn("150 (móvel) / 15 (fixo)", morocco)
         self.assertNotIn("SAMU/SMUP", morocco)
 
+    @unittest.skipUnless(
+        os.environ.get("VALIDATE_TRIPS") == "1",
+        "Validação de conteúdo real só roda quando trips/** é alterado.",
+    )
     def test_redundant_morocco_safety_checklist_is_removed_but_document_checklist_remains(self):
         morocco = read("trips/marrocos.md")
         self.assertNotIn("Checklist de segurança e preparação", morocco)
         self.assertIn("Checklist de documentos e entrada", morocco)
         self.assertNotIn("Confirmar credenciais, avaliações e inclusões da excursão compartilhada", morocco)
 
+    @unittest.skipUnless(
+        os.environ.get("VALIDATE_TRIPS") == "1",
+        "Validação de conteúdo real só roda quando trips/** é alterado.",
+    )
     def test_practical_cards_keep_health_and_accessibility_information_in_egypt(self):
         egypt = read("trips/egito.md")
         self.assertIn('title="Saúde e prevenção"', egypt)
@@ -80,6 +101,10 @@ class PracticalInfoComponentTests(unittest.TestCase):
         self.assertNotIn('<article class="practical-card">', egypt)
         self.assertIn("areia, pedra, degraus, rampas íngremes e pouca sombra", egypt)
 
+    @unittest.skipUnless(
+        os.environ.get("VALIDATE_TRIPS") == "1",
+        "Validação de conteúdo real só roda quando trips/** é alterado.",
+    )
     def test_consular_contacts_are_not_duplicated_outside_morocco_contact_cards(self):
         morocco = read("trips/marrocos.md")
         self.assertIn('name="Embaixada do Brasil em Rabat · Setor Consular"', morocco)
