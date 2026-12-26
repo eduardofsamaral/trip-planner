@@ -37,9 +37,11 @@ class TripOverviewHeadingTests(unittest.TestCase):
         self.assertNotIn(period, self.morocco)
         self.assertIn("## Cidades-base e circuito", self.morocco)
 
-    def test_grouping_heading_reflects_real_route_types(self):
-        self.assertIn("## Roteiro por cidade-base", self.egypt)
-        self.assertIn("## Cidades-base e circuito", self.morocco)
+    def test_grouping_heading_is_consistent_across_egypt_and_morocco(self):
+        heading = "## Cidades-base e circuito"
+        self.assertIn(heading, self.egypt)
+        self.assertIn(heading, self.morocco)
+        self.assertNotIn("## Roteiro por cidade-base", self.egypt)
 
     def test_editorial_skill_defines_functional_not_literal_heading_parity(self):
         self.assertIn("A visão geral não exige um H2 próprio em todos os roteiros.", self.skill)
