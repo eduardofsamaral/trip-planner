@@ -1,3 +1,4 @@
+import os
 import sys
 import tempfile
 import unittest
@@ -206,6 +207,10 @@ class RepositoryValidationTests(unittest.TestCase):
                 dashboard.load_trips(Path(temp))
 
 
+@unittest.skipUnless(
+    os.environ.get("VALIDATE_TRIPS") == "1",
+    "Integração com os 16 roteiros reais só roda quando trips/** é alterado.",
+)
 class RealRepositoryIntegrationTests(unittest.TestCase):
     def test_all_real_documents_are_loaded_and_each_criterion_is_reported(self):
         trips = dashboard.load_trips(dashboard.ROOT)
