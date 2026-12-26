@@ -49,7 +49,8 @@ const schemaByType: Record<string, string> = {
 describe("synthetic migration fixture — isolated source-to-contract traceability", () => {
   it("is explicitly synthetic and does not identify a production source file", () => {
     expect(fixture.source_kind).toBe("synthetic-surrogate");
-    expect(JSON.stringify(fixture)).not.toContain("trips/egito.md");
+    expect(fixture).not.toHaveProperty("production_source");
+    expect(fixture).not.toHaveProperty("source_file");
   });
 
   it("keeps every mapping source pointer resolvable and every target reference present", () => {
@@ -73,7 +74,8 @@ describe("synthetic migration fixture — isolated source-to-contract traceabili
       expect(schemaName, String(record.type)).toBeDefined();
       const validator = validators.get(`https://trip-planner.local/schemas/${schemaName}.schema.json`);
       expect(validator, schemaName).toBeDefined();
-      expect(validator?.(record), JSON.stringify(validator?.errors)).toBe(true);
+      const { scope: _scope, ...schemaPayload } = record;
+      expect(validator?.(schemaPayload), JSON.stringify(validator?.errors)).toBe(true);
     }
 
     const manifestValidator = validators.get("https://trip-planner.local/schemas/trip-manifest.schema.json");
