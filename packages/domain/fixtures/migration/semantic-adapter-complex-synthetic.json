@@ -1,0 +1,923 @@
+{
+  "manifest": {
+    "schema_version": "0.1.0",
+    "trip_id": "synthetic-rich",
+    "title": "",
+    "planning_status": "research",
+    "site_visibility": "public",
+    "origin": {
+      "scope": "shared",
+      "type": "Place",
+      "id": "place:airport:rec"
+    },
+    "destination": {
+      "scope": "shared",
+      "type": "Place",
+      "id": "place:country:sample"
+    },
+    "return": {
+      "scope": "shared",
+      "type": "Place",
+      "id": "place:airport:rec"
+    },
+    "travel_window": {},
+    "media_refs": []
+  },
+  "shared_records": [
+    {
+      "scope": "shared",
+      "id": "place:airport:rec",
+      "type": "Place",
+      "name": "Aeroporto de Recife (fixture)",
+      "place_type": "airport",
+      "country_code": "BR"
+    },
+    {
+      "scope": "shared",
+      "id": "place:country:sample",
+      "type": "Place",
+      "name": "País sintético Alfa",
+      "place_type": "country",
+      "country_code": "EG"
+    },
+    {
+      "scope": "shared",
+      "id": "place:city:sample-alpha",
+      "type": "Place",
+      "name": "Cidade Alfa",
+      "place_type": "city",
+      "country_code": "EG",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:country:sample"
+      }
+    },
+    {
+      "scope": "shared",
+      "id": "place:site:sample-beta",
+      "type": "Place",
+      "name": "",
+      "place_type": "attraction",
+      "country_code": "EG",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:sample-alpha"
+      }
+    },
+    {
+      "scope": "shared",
+      "id": "place:site:sample-gamma",
+      "type": "Place",
+      "name": "Anexo Gama",
+      "place_type": "attraction",
+      "country_code": "EG",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:sample-alpha"
+      }
+    },
+    {
+      "scope": "shared",
+      "id": "media:asset:synthetic-site",
+      "type": "MediaAsset",
+      "uri": "",
+      "media_type": "image",
+      "credit": "Crédito sintético",
+      "license": "CC0 — fixture sintética",
+      "source_uri": "https://example.test/media/synthetic-site.jpg",
+      "alt_default": "Imagem sintética"
+    }
+  ],
+  "trip_records": [
+    {
+      "scope": "trip",
+      "id": "synthetic-rich:visit-group:base-alpha",
+      "type": "VisitGroup",
+      "group_type": "base",
+      "title": "Cidade Alfa",
+      "places": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:sample-alpha"
+        }
+      ],
+      "overnight_count": 2
+    },
+    {
+      "scope": "trip",
+      "id": "synthetic-rich:activity:sample-beta",
+      "type": "Activity",
+      "title": "",
+      "activity_type": "attraction",
+      "place": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:site:sample-beta"
+      },
+      "certainty": "suggestion",
+      "duration_minutes": 240,
+      "timezone": "Africa/Cairo"
+    },
+    {
+      "scope": "trip",
+      "id": "synthetic-rich:editorial:sample-beta",
+      "type": "AttractionEditorial",
+      "title": "",
+      "subject_refs": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:site:sample-beta"
+        },
+        {
+          "scope": "trip",
+          "type": "Activity",
+          "id": "synthetic-rich:activity:sample-beta"
+        }
+      ],
+      "classification": "recommended",
+      "sections": {
+        "observation": ""
+      },
+      "evidence_refs": [
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "synthetic-rich:evidence:site-source"
+        }
+      ],
+      "media_refs": [
+        {
+          "scope": "trip",
+          "type": "MediaUsage",
+          "id": "synthetic-rich:media-usage:site-gallery"
+        }
+      ]
+    },
+    {
+      "scope": "trip",
+      "id": "synthetic-rich:evidence:site-source",
+      "type": "Evidence",
+      "claim": "",
+      "subject": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:site:sample-beta"
+      },
+      "status": "current",
+      "certainty": "fact",
+      "sources": [
+        ""
+      ]
+    },
+    {
+      "scope": "trip",
+      "id": "synthetic-rich:budget:site-entry",
+      "type": "BudgetItem",
+      "label": "Entrada sintética",
+      "amount_min": 0,
+      "amount_max": 0,
+      "currency": "BRL",
+      "cost_scope": "per_person",
+      "certainty": "estimate",
+      "related_entity": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:site:sample-beta"
+      },
+      "evidence_refs": [
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "synthetic-rich:evidence:site-source"
+        }
+      ]
+    },
+    {
+      "scope": "trip",
+      "id": "synthetic-rich:excursion:alpha-loop",
+      "type": "Excursion",
+      "title": "",
+      "departure_base": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:sample-alpha"
+      },
+      "destinations": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:site:sample-beta"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:site:sample-gamma"
+        }
+      ],
+      "transport_mode": "bus",
+      "travel_hours_each_way": 2.5,
+      "effective_visit_hours": 4,
+      "overnight_count": 0,
+      "certainty": "suggestion"
+    },
+    {
+      "scope": "trip",
+      "id": "synthetic-rich:day-plan:day-1",
+      "type": "DayPlan",
+      "day_number": 1,
+      "local_date": "2027-04-02",
+      "timezone": "Africa/Cairo",
+      "base_ref": {
+        "scope": "trip",
+        "type": "VisitGroup",
+        "id": "synthetic-rich:visit-group:base-alpha"
+      },
+      "kind": "excursion",
+      "title": "",
+      "entries": [
+        {
+          "sequence": 1,
+          "item_ref": {
+            "scope": "trip",
+            "type": "Activity",
+            "id": "synthetic-rich:activity:sample-beta"
+          }
+        },
+        {
+          "sequence": 2,
+          "item_ref": {
+            "scope": "trip",
+            "type": "Excursion",
+            "id": "synthetic-rich:excursion:alpha-loop"
+          }
+        }
+      ],
+      "overnight_place": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:sample-alpha"
+      }
+    },
+    {
+      "scope": "trip",
+      "id": "synthetic-rich:decision:old-base-plan",
+      "type": "Decision",
+      "subject": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:sample-alpha"
+      },
+      "decision": "",
+      "rationale": "Registro histórico sintético.",
+      "decided_at": "2026-01-01T12:00:00Z",
+      "status": "superseded"
+    },
+    {
+      "scope": "trip",
+      "id": "synthetic-rich:decision:current-base-plan",
+      "type": "Decision",
+      "subject": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:sample-alpha"
+      },
+      "decision": "",
+      "rationale": "Decisão vigente sintética.",
+      "decided_at": "2026-02-01T12:00:00Z",
+      "supersedes_decision": {
+        "scope": "trip",
+        "type": "Decision",
+        "id": "synthetic-rich:decision:old-base-plan"
+      },
+      "status": "active"
+    },
+    {
+      "scope": "trip",
+      "id": "synthetic-rich:media-usage:site-gallery",
+      "type": "MediaUsage",
+      "asset": {
+        "scope": "shared",
+        "type": "MediaAsset",
+        "id": "media:asset:synthetic-site"
+      },
+      "subject": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:site:sample-beta"
+      },
+      "role": "gallery",
+      "position": 0,
+      "alt": "",
+      "visibility": "public"
+    }
+  ],
+  "rules": [
+    {
+      "id": "fm-title",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/title"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "approved-manually",
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "manifest",
+            "path": "/title"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fm-status",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/planning_status"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "manifest",
+            "path": "/planning_status"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fm-visibility",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/site_visibility"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "approved-manually",
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "manifest",
+            "path": "/site_visibility"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fm-publication",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/publication"
+      },
+      "classification": "publication-control",
+      "review_state": "automatic"
+    },
+    {
+      "id": "fm-trip-window",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/trip_window"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "fm-trip-window-start",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/trip_window/start"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "manifest",
+            "path": "/travel_window/start"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fm-trip-window-end",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/trip_window/end"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "manifest",
+            "path": "/travel_window/end"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fm-budget",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/budget"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "fm-budget-min",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/budget/minimum"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "BudgetItem",
+          "id": "synthetic-rich:budget:site-entry"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "BudgetItem",
+              "id": "synthetic-rich:budget:site-entry"
+            },
+            "path": "/amount_min"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fm-budget-max",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/budget/maximum"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "BudgetItem",
+          "id": "synthetic-rich:budget:site-entry"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "BudgetItem",
+              "id": "synthetic-rich:budget:site-entry"
+            },
+            "path": "/amount_max"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fm-budget-currency",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/budget/currency"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "BudgetItem",
+          "id": "synthetic-rich:budget:site-entry"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "BudgetItem",
+              "id": "synthetic-rich:budget:site-entry"
+            },
+            "path": "/currency"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fm-excursion",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/excursion"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "fm-excursion-title",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/excursion/title"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "Excursion",
+          "id": "synthetic-rich:excursion:alpha-loop"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "Excursion",
+              "id": "synthetic-rich:excursion:alpha-loop"
+            },
+            "path": "/title"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fm-day-plan",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/day_plan"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "fm-day-plan-title",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/day_plan/title"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "DayPlan",
+          "id": "synthetic-rich:day-plan:day-1"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "DayPlan",
+              "id": "synthetic-rich:day-plan:day-1"
+            },
+            "path": "/title"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "attraction-container",
+      "version": "1.0",
+      "selector": {
+        "kind": "node",
+        "value": "body[4]"
+      },
+      "classification": "presentation-markup",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "attraction-title",
+      "version": "1.0",
+      "selector": {
+        "kind": "node",
+        "value": "body[4].children[0]"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:site:sample-beta"
+        },
+        {
+          "scope": "trip",
+          "type": "Activity",
+          "id": "synthetic-rich:activity:sample-beta"
+        },
+        {
+          "scope": "trip",
+          "type": "AttractionEditorial",
+          "id": "synthetic-rich:editorial:sample-beta"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "shared",
+              "type": "Place",
+              "id": "place:site:sample-beta"
+            },
+            "path": "/name"
+          },
+          "extract": {
+            "kind": "text"
+          }
+        },
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "Activity",
+              "id": "synthetic-rich:activity:sample-beta"
+            },
+            "path": "/title"
+          },
+          "extract": {
+            "kind": "text"
+          }
+        },
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "AttractionEditorial",
+              "id": "synthetic-rich:editorial:sample-beta"
+            },
+            "path": "/title"
+          },
+          "extract": {
+            "kind": "text"
+          }
+        }
+      ]
+    },
+    {
+      "id": "attraction-observation",
+      "version": "1.0",
+      "selector": {
+        "kind": "node",
+        "value": "body[4].children[1]"
+      },
+      "classification": "editorial-narrative",
+      "review_state": "preserved-editorial",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "AttractionEditorial",
+          "id": "synthetic-rich:editorial:sample-beta"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "AttractionEditorial",
+              "id": "synthetic-rich:editorial:sample-beta"
+            },
+            "path": "/sections/observation"
+          },
+          "extract": {
+            "kind": "text"
+          }
+        }
+      ]
+    },
+    {
+      "id": "evidence-link",
+      "version": "1.0",
+      "selector": {
+        "kind": "node",
+        "value": "$link:https://example.test/attraction"
+      },
+      "classification": "evidence-source",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "synthetic-rich:evidence:site-source"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "Evidence",
+              "id": "synthetic-rich:evidence:site-source"
+            },
+            "path": "/claim"
+          },
+          "extract": {
+            "kind": "text"
+          }
+        },
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "Evidence",
+              "id": "synthetic-rich:evidence:site-source"
+            },
+            "path": "/sources/0"
+          },
+          "extract": {
+            "kind": "attribute",
+            "name": "href"
+          }
+        }
+      ]
+    },
+    {
+      "id": "media-image",
+      "version": "1.0",
+      "selector": {
+        "kind": "node",
+        "value": "$image:/assets/synthetic-site.jpg"
+      },
+      "classification": "media-reference",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "shared",
+          "type": "MediaAsset",
+          "id": "media:asset:synthetic-site"
+        },
+        {
+          "scope": "trip",
+          "type": "MediaUsage",
+          "id": "synthetic-rich:media-usage:site-gallery"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "shared",
+              "type": "MediaAsset",
+              "id": "media:asset:synthetic-site"
+            },
+            "path": "/uri"
+          },
+          "extract": {
+            "kind": "attribute",
+            "name": "src"
+          }
+        },
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "MediaUsage",
+              "id": "synthetic-rich:media-usage:site-gallery"
+            },
+            "path": "/alt"
+          },
+          "extract": {
+            "kind": "attribute",
+            "name": "alt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "decision-old",
+      "version": "1.0",
+      "selector": {
+        "kind": "node",
+        "value": "$text:Decisão anterior sintética."
+      },
+      "classification": "historical-decision",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "Decision",
+          "id": "synthetic-rich:decision:old-base-plan"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "Decision",
+              "id": "synthetic-rich:decision:old-base-plan"
+            },
+            "path": "/decision"
+          },
+          "extract": {
+            "kind": "text"
+          }
+        }
+      ]
+    },
+    {
+      "id": "decision-current",
+      "version": "1.0",
+      "selector": {
+        "kind": "node",
+        "value": "$text:Decisão vigente sintética."
+      },
+      "classification": "historical-decision",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "Decision",
+          "id": "synthetic-rich:decision:current-base-plan"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "Decision",
+              "id": "synthetic-rich:decision:current-base-plan"
+            },
+            "path": "/decision"
+          },
+          "extract": {
+            "kind": "text"
+          }
+        }
+      ]
+    }
+  ]
+}
