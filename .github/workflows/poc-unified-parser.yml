@@ -1,0 +1,44 @@
+name: PoC — Unified parser
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "packages/domain/**"
+      - "docs/PoC_Egito_Parser_Hibrido.md"
+      - ".github/workflows/poc-unified-parser.yml"
+permissions:
+  contents: write
+jobs:
+  domain-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref }}
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: packages/domain/package-lock.json
+      - name: Generate reproducible lockfile
+        working-directory: packages/domain
+        run: npm install --package-lock-only --ignore-scripts
+      - name: Commit generated lockfile when changed
+        run: |
+          if ! git diff --quiet -- packages/domain/package-lock.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add packages/domain/package-lock.json
+            git commit -m "chore(domain): generate Unified parser lockfile"
+            git push
+          fi
+      - name: Install from lockfile
+        working-directory: packages/domain
+        run: npm ci
+      - name: TypeScript
+        working-directory: packages/domain
+        run: npm run typecheck
+      - name: Tests
+        working-directory: packages/domain
+        run: npm test
