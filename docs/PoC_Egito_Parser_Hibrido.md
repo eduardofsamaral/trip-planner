@@ -1,30 +1,30 @@
 # Implementação do parser híbrido — PoC
 
-**Versão:** 0.2 — implementação inicial sobre fixture sintética  
-**Base:** merge da PR #406, commit `0cb1d7b38935782987a326f2b26c73c1554dab7469f5b2a1f3b0b612cf4a6861`
+**Versão:** 0.3 — substituição do scanner artesanal por Unified/remark/rehype  
+**Base:** PR #407 (parser artesanal, mantido apenas como histórico nesta branch).
 
-## Escopo deste incremento
+## Pipeline adotada
 
-Implementar uma primeira IR sintática sem dependências novas, usando o parser YAML já existente e scanners isolados para blocos Markdown e HTML. A decisão evita introduzir neste incremento uma cadeia de dependências de parser sem lockfile e sem evidência de preservação na fixture.
+- `remark-parse`: parsing CommonMark.
+- `remark-gfm`: tabelas, listas de tarefas, autolinks e demais extensões GFM.
+- `remark-frontmatter`: identificação estrutural do front matter YAML.
+- `remark-rehype`: conversão da árvore MDAST para HAST.
+- `rehype-raw`: interpretação de HTML embutido por parser HTML5.
+- `yaml`: interpretação do conteúdo YAML, com rejeição de chaves duplicadas.
 
-O módulo `packages/domain/src/hybrid-source-parser.ts` recebe somente uma string e metadados lógicos de origem. Não acessa filesystem, rede, Liquid, DOM, scripts ou renderer; não cria IDs, entidades, registros canônicos ou envelopes.
+## Contrato preservado
 
-## Contrato entregue
+A API continua recebendo uma string e metadados lógicos de origem. O resultado preserva o texto integral, hash SHA-256, front matter bruto/parseado, nós com ordem e localizadores de origem, ancestrais de heading, atributos HTML e issues bloqueantes de front matter. O parser não acessa filesystem, rede, Liquid, scripts ou renderer e não cria entidades, IDs ou envelopes de domínio.
 
-- Front matter bruto e objeto YAML parseado com chaves únicas.
-- Unidades de primeiro nível com ordem, trecho bruto, linha/coluna, offset UTF-8 e caminho estrutural.
-- Headings e ancestrais, parágrafos, links, imagens, tabelas, listas, citações e fenced code.
-- HTML embutido em árvore de elementos, atributos como pares nome/valor e comentários explícitos.
-- SHA-256 do texto-fonte calculado sobre a string recebida.
-- Issues rastreáveis para front matter inválido/incompleto, fence não fechado e tags HTML não correspondentes.
-- Conteúdo original completo mantido em `raw` e `bodyRaw`.
-
-## Limitações conhecidas
-
-Esta é uma implementação inicial delimitada pela fixture, não um parser Markdown/HTML completo compatível com CommonMark/GFM/HTML5. A estrutura de listas registra profundidade, mas não materializa ainda todas as relações de sublistas; tabelas preservam células como texto; a gramática de HTML é um scanner conservador, não uma implementação completa de parsing HTML5; marcadores PUBLIC/INTERNAL permanecem comentários individuais, sem atribuição de visibilidade. Nós Markdown não contemplados pelas regras atuais podem permanecer como parágrafo; essa limitação deve ser tratada antes de qualquer uso em fontes reais.
-
-Essas limitações são intencionais e devem ser avaliadas antes de usar o parser em qualquer fonte real. Se a fixture não puder ser preservada sem ambiguidade, a etapa deve ser interrompida e o parser substituído por uma pipeline padronizada.
+A árvore sintática agora deriva de MDAST/HAST. Tabelas expõem linhas/células e listas materializam itens e sublistas. HTML embutido passa pela normalização HTML5 do rehype-raw; a string original permanece disponível em `raw` e cada nó mantém seu trecho de origem quando o parser fornece posições.
 
 ## Validação
 
-Testes exercitam somente `hybrid-source-synthetic.md` e strings inválidas construídas no teste. Nenhum roteiro real é carregado. `trips/egito.md` permanece fora do escopo e somente leitura.
+O workflow desta PR instala as dependências no GitHub Actions, gera e versiona o lockfile npm, executa `npm ci`, TypeScript e Vitest. Os testes usam somente a fixture sintética e strings criadas em memória. Nenhum roteiro real é carregado. `trips/egito.md` permanece fora do escopo e somente leitura.
+
+## Limitações a verificar
+
+- A normalização HTML5 pode reparar HTML malformado; isso não deve ser confundido com preservação byte a byte da árvore interpretada. A fonte original e os offsets continuam sendo a referência.
+- Extensões específicas do renderer do site que não façam parte de CommonMark/GFM/HTML precisam ser inventariadas antes de qualquer fonte real.
+- Marcadores de publicação continuam sendo conteúdo/comentários; classificação PUBLIC/INTERNAL não é inferida nesta etapa.
+- Nenhum uso em fonte real é autorizado por esta PR. A validação de gramática real continua condicionada à autorização explícita para leitura de `trips/egito.md`.
