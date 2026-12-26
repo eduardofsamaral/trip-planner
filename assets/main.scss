@@ -120,6 +120,7 @@
   --ds-semantic-space-md: .75rem;
   --ds-semantic-space-lg: 1rem;
   --ds-semantic-space-xl: 1.25rem;
+  --ds-semantic-space-2xl: 1.9rem;
 
   --ds-semantic-radius-sm: var(--ds-primitive-radius-sm);
   --ds-semantic-radius-md: var(--ds-primitive-radius-md);
@@ -1456,10 +1457,10 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 @media (max-width: 640px) {
   .trip-content > h4,
   .trip-content > .trip-city-section > h4,
-  .trip-content > .trip-city-navigation > .trip-city-section > h4 { margin-top: 1.9rem; }
+  .trip-content > .trip-city-navigation > .trip-city-section > h4 { margin-top: var(--ds-semantic-space-2xl); }
   .trip-content > h5,
   .trip-content > .trip-city-section > h5,
-  .trip-content > .trip-city-navigation > .trip-city-section > h5 { margin-top: 1.35rem; }
+  .trip-content > .trip-city-navigation > .trip-city-section > h5 { margin-top: var(--ds-semantic-space-xl); }
 }
 
 /* Accommodation comparison cards — Cycle 3 */
