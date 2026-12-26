@@ -92,10 +92,9 @@ international_flights:
         - "Comparar duração porta a porta, espera em cada escala, terminais, bagagem, custo final e horário de chegada a Recife — não apenas o tempo de voo."
         - "Não usar conexões em países que exijam visto de trânsito/entrada para a configuração escolhida. Confirmar regras oficiais e condições de trânsito antes da emissão."
 visa_status:
-  requirement: "Visto exigido para brasileiros"
+  requirement: "Visto obrigatório para brasileiros"
+  requirement_state: "required"
   modality: "e-Visa turístico · entrada única"
-  status: "Disponível para solicitação · não solicitado"
-  status_state: "progress"
   cost: "US$ 30 por pessoa"
   validity: "Passaporte válido por pelo menos 6 meses a partir da chegada"
   documents: "Passaporte, e-Visa emitido e impresso, itinerário e dados da hospedagem"
