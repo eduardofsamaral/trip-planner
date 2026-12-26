@@ -47,7 +47,9 @@ class TripOverviewHeadingTests(unittest.TestCase):
         self.assertIn("<h2>Cidades-base</h2>", self.city_nav)
         self.assertEqual(self.city_nav.count("<h2>"), 1)
         self.assertNotIn("## Cidades-base e circuito", self.egypt)
-        self.assertIn("## Cidades-base e circuito", self.morocco)
+        self.assertIn("<h2>Cidades-base e circuito</h2>", self.group_nav)
+        self.assertEqual(self.group_nav.count("<h2>"), 1)
+        self.assertNotIn("## Cidades-base e circuito", self.morocco)
 
     def test_editorial_skill_defines_functional_not_literal_heading_parity(self):
         self.assertIn("A visão geral não exige um H2 próprio em todos os roteiros.", self.skill)
