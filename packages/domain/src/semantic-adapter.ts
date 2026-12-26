@@ -606,7 +606,7 @@ export function adaptHybridSourceToDomain(
         targetKey = mapping.target.reference.scope + ":" + mapping.target.reference.id + ":" + mapping.target.path;
       }
 
-      const serializedValue = JSON.stringify(value);
+      const serializedValue = JSON.stringify(value) ?? "undefined";
       const previous = assignedFields.get(targetKey);
       if (previous !== undefined && previous !== serializedValue) {
         issues.push({
