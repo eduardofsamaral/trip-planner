@@ -1517,7 +1517,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   border-left: 4px solid var(--ds-semantic-color-accent-strong, var(--ds-semantic-color-accent));
   background: var(--ds-semantic-color-surface-soft);
 }
-.region-card__header { display: flex; align-items: flex-start; gap: var(--ds-semantic-space-md); margin-bottom: .65rem; }
+.region-card__header { display: flex; align-items: flex-start; gap: var(--ds-semantic-space-md); margin-bottom: var(--ds-semantic-space-md); }
 .region-card__identity { flex: 1 1 auto; min-width: 0; }
 .region-card__role { flex: 0 0 auto; width: fit-content; max-width: min(45%, 16rem); }
 .region-card__icon {
