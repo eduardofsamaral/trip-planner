@@ -515,7 +515,7 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 
 Com Cairo/Gizé e Luxor apenas, reservar aproximadamente 10–13 dias incluindo voos, conforme a malha aérea. Aswan e Abu Simbel são a extensão prioritária caso se queira aprofundar a experiência egípcia.
 
-## Roteiro por cidade-base
+## Cidades-base e circuito
 
 <!-- PUBLIC:START -->
 
