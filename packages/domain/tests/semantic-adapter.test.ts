@@ -21,7 +21,7 @@ describe("semantic adapter — explicit synthetic mappings", () => {
   it("maps reviewed source fields to typed domain records and builds envelopes in memory", () => {
     const result = run();
 
-    expect(result.blocking).toBe(false);
+    expect(result.blocking, JSON.stringify(result.issues)).toBe(false);
     expect(result.envelopes?.shared.records).toHaveLength(4);
     expect(result.envelopes?.trip.trip_id).toBe("synthetic-adapter");
     expect(result.envelopes?.trip.records).toHaveLength(2);
@@ -98,6 +98,6 @@ describe("semantic adapter — explicit synthetic mappings", () => {
     });
     const result = run(source, mapping);
     expect(result.blocking).toBe(true);
-    expect(result.issues.some((issue) => issue.code === "mapping-field-conflict")).toBe(true);
+    expect(result.issues.some((issue) => issue.code === "mapping-field-conflict"), JSON.stringify(result.issues)).toBe(true);
   });
 });
