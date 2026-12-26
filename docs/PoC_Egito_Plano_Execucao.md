@@ -98,3 +98,25 @@ A branch é isolada e parte de `main`. Este arquivo registra plano e baseline; n
 - Nenhum registro do Egito foi convertido; a matriz origem → destino por ocorrência ainda precisa ser detalhada.
 - Próximo gate: CI de domínio, regressão de roteiros, build/DOM e Playwright no contexto da PR; depois revisão do relatório e da matriz detalhada.
 - Sem merge, migração de dados, alteração de produção ou limpeza do legado nesta etapa.
+
+
+## Checkpoint — matriz detalhada de rastreabilidade (26/12/2026)
+
+- PR #395 integrada à main; merge commit: `091ec2c4101397e5f80630defa8df8b0b24a4f76786c1f082b1c74f867847076`.
+- Fonte `trips/egito.md` relida na main; SHA confirmado: `f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d` (2.567 linhas; sem alteração).
+- Criada a matriz v0.1 `docs/PoC_Egito_Matriz_Rastreabilidade.md`, com ocorrências, linhas de origem, campos canônicos candidatos, transformações, consumidores, testes propostos e estados.
+- Registradas lacunas de contrato: visibilidade por unidade, contatos de emergência, orçamento em faixa, excursões com destinos compostos, F04/Abu Simbel, mídia de capa e origem de `page.days`.
+- Nenhum dado canônico foi criado ou convertido; a matriz não autoriza inferência nem migração.
+- Próximo gate: revisão das ambiguidades e decisões explícitas antes de qualquer migração experimental.
+- `trips/egito.md` permanece somente leitura; demais roteiros, publicação, deploy e limpeza do legado permanecem fora do escopo.
+
+## Checkpoint — decisões da matriz e contrato editorial (26/12/2026)
+
+- Revisão da matriz v0.1 concluída com decisões explícitas para as nove ambiguidades levantadas.
+- Aprovada a separação entre domínio canônico e conteúdo editorial rico: Place/Activity mantêm identidade e fatos únicos; fichas editoriais tipadas e independentes do gerador mantêm a apresentação completa e referenciam os registros por IDs estáveis.
+- Visibilidade dos roteiros-piloto: manter `site_visibility: public` e os blocos `PUBLIC`/`INTERNAL` existentes; não introduzir agora visibilidade genérica por registro.
+- Contratos a desenhar: `EditorialContent` (nome provisório), `BudgetItem` com min/max e moeda, `EmergencyContact` próprio, `Excursion` com destinos ordenados, mídia geral vinculada à viagem e `DayPlan` referenciando atividades/transportes sem duplicá-los.
+- Decisões de roteiro preservadas: Cairo é a única base para Cairo/Gizé; Gizé é bate-volta. Abu Simbel permanece como excursão compartilhada aprovada desde Aswan, com exceção de duração longa documentada; não converter em pernoite.
+- Origem de `page.days` localizada no front matter YAML de `trips/egito.md`, campo `days:`; `daily-timeline` é consumidor.
+- Nenhum schema ou registro de produção foi alterado. `trips/egito.md` permanece somente leitura e os demais roteiros permanecem fora do escopo.
+- Próximo gate: apresentar contratos detalhados com exemplos de dados, relações e testes de aceitação; somente após validação poderá ser proposta a migração experimental. Sem merge, deploy, alteração de produção ou limpeza do legado.
