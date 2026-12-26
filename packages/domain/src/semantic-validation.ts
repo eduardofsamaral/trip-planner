@@ -15,6 +15,8 @@ export interface TripManifest {
   origin?: TypedReference;
   return?: TypedReference;
   travel_window?: { start?: string; end?: string; flexible?: boolean };
+  site_visibility?: "public" | "withheld";
+  media_refs?: readonly TypedReference[];
 }
 export interface DomainDataset {
   manifest: TripManifest;
@@ -313,6 +315,231 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
         add("day-trip-f04-insufficient-visit", "blocking", `records[${item.id}]`, "F04 exige ao menos quatro horas efetivas de visita.");
       if (typeof item.access_difficulty !== "string" || !item.access_difficulty.trim())
         add("day-trip-f04-access-justification", "blocking", `records[${item.id}].access_difficulty`, "F04 exige justificativa concreta de singularidade ou dificuldade de acesso.");
+    }
+  }
+
+
+  // Approved Egypt PoC cross-record contracts.
+  const recordByKey = new Map(allRecords.map((record) => [`${record.scope}:${record.id}`, record]));
+  const resolveRecord = (value: unknown): DomainRecord | undefined => {
+    const reference = asReference(value);
+    return reference ? recordByKey.get(`${reference.scope}:${reference.id}`) : undefined;
+  };
+  const sameText = (left: unknown, right: unknown): boolean =>
+    typeof left === "string" && typeof right === "string" &&
+    left.trim().toLocaleLowerCase() === right.trim().toLocaleLowerCase();
+  const sameStringList = (left: unknown, right: unknown): boolean => {
+    if (!Array.isArray(left) || !Array.isArray(right)) return false;
+    const normalize = (items: unknown[]) => items
+      .filter((item): item is string => typeof item === "string")
+      .map((item) => item.trim().toLocaleLowerCase()).sort();
+    const a = normalize(left);
+    const b = normalize(right);
+    return a.length === left.length && b.length === right.length &&
+      a.length === b.length && a.every((item, index) => item === b[index]);
+  };
+
+  // Editorial subjects and duplicated canonical facts.
+  const editorialSubjects: Record<string, readonly string[]> = {
+    AttractionEditorial: ["Place", "Activity"],
+    FoodEditorial: ["FoodExperience"],
+    RestaurantEditorial: ["Restaurant", "Place"],
+    StayEditorial: ["Stay", "Place"],
+    CityEditorial: ["Place", "VisitGroup"],
+  };
+  const editorialClassifications: Record<string, readonly string[]> = {
+    AttractionEditorial: ["must_see", "recommended", "complementary"],
+    RestaurantEditorial: ["recommended", "alternative", "less_suitable"],
+    StayEditorial: ["recommended", "alternative", "less_suitable", "reference", "excluded"],
+  };
+  for (const editorial of records.filter((record) => Object.hasOwn(editorialSubjects, record.type))) {
+    const path = `records[${editorial.id}]`;
+    const subjects = asArray(editorial.subject_refs);
+    if (subjects.length === 0) {
+      add("editorial-subject-required", "blocking", `${path}.subject_refs`, "Ficha editorial deve apontar para ao menos um sujeito canônico.");
+    }
+    for (const [index, rawReference] of subjects.entries()) {
+      const reference = asReference(rawReference);
+      if (!reference || !editorialSubjects[editorial.type]?.includes(reference.type)) {
+        add("editorial-subject-type", "blocking", `${path}.subject_refs[${index}]`, "Tipo de sujeito incompatível com a família editorial.");
+      }
+    }
+    const allowedClassifications = editorialClassifications[editorial.type];
+    if (editorial.classification !== undefined &&
+        (!allowedClassifications || typeof editorial.classification !== "string" || !allowedClassifications.includes(editorial.classification))) {
+      add("editorial-classification-valid", "blocking", `${path}.classification`, "Classificação não pertence ao vocabulário da família editorial.");
+    }
+
+    const sections = typeof editorial.sections === "object" && editorial.sections !== null
+      ? editorial.sections as Record<string, unknown> : {};
+    for (const rawReference of subjects) {
+      const reference = asReference(rawReference);
+      const subject = resolveRecord(rawReference);
+      if (!reference || !subject) continue;
+      const conflict = (field: string, canonicalValue: unknown, editorialValue: unknown) => {
+        if (canonicalValue === undefined || editorialValue === undefined) return;
+        const equal = Array.isArray(canonicalValue) || Array.isArray(editorialValue)
+          ? sameStringList(canonicalValue, editorialValue)
+          : sameText(canonicalValue, editorialValue);
+        if (!equal) add("editorial-duplicate-facts", "blocking", `${path}.sections.${field}`, `O campo editorial ${field} diverge do fato canônico em ${reference.type}.`);
+      };
+      if (editorial.type === "FoodEditorial" && reference.type === "FoodExperience") {
+        conflict("ingredients", subject.ingredients, sections.ingredients);
+        conflict("allergens", subject.allergens, sections.allergens);
+        conflict("meal_period", subject.meal_period, sections.meal_period);
+      }
+      if (editorial.type === "RestaurantEditorial" && reference.type === "Restaurant") {
+        conflict("opening_hours", subject.opening_hours_note, sections.opening_hours);
+        conflict("payment_methods", subject.payment_methods, sections.payment_methods);
+      }
+    }
+  }
+
+  // Budget range and ISO 4217 currency validation. Totals are intentionally not
+  // calculated here: no aggregate-total contract exists in this schema version.
+  const intlWithCurrencyList = Intl as unknown as { supportedValuesOf?: (key: "currency") => string[] };
+  const isoCurrencies = new Set(intlWithCurrencyList.supportedValuesOf?.("currency") ?? [
+    "AED", "ARS", "AUD", "BRL", "CAD", "CHF", "CNY", "CZK", "DKK", "EGP", "EUR",
+    "GBP", "HKD", "HUF", "IDR", "ILS", "INR", "ISK", "JPY", "KRW", "MAD", "MXN",
+    "MYR", "NOK", "NZD", "PHP", "PLN", "SEK", "SGD", "THB", "TRY", "TWD", "USD",
+    "VND", "ZAR",
+  ]);
+  for (const item of records.filter((record) => record.type === "BudgetItem")) {
+    const path = `records[${item.id}]`;
+    if (typeof item.amount_min === "number" && typeof item.amount_max === "number" && item.amount_min > item.amount_max) {
+      add("budget-range-order", "blocking", `${path}.amount_min`, "amount_min não pode ser maior que amount_max.");
+    }
+    if (typeof item.currency !== "string" || !isoCurrencies.has(item.currency)) {
+      add("budget-currency-valid", "blocking", `${path}.currency`, "Moeda deve ser um código ISO 4217 reconhecido.");
+    }
+    if (item.quantity !== undefined && !["per_person", "per_group", "per_night", "per_day", "per_item"].includes(String(item.cost_scope))) {
+      add("budget-quantity-scope", "blocking", `${path}.cost_scope`, "Quantidade só pode multiplicar uma unidade de custo explicitamente reconhecida.");
+    }
+  }
+
+  // Official emergency contacts must be supported by currently valid evidence.
+  for (const contact of records.filter((record) => record.type === "EmergencyContact" && record.contact_kind === "official")) {
+    const path = `records[${contact.id}]`;
+    const sourceRefs = asArray(contact.source_refs).map(asReference).filter((value): value is TypedReference => Boolean(value));
+    if (sourceRefs.length === 0 || typeof contact.verification_date !== "string") {
+      add("emergency-source-required", "blocking", path, "Contato oficial exige Evidence e data de verificação.");
+      continue;
+    }
+    if (contact.verification_date > asOf) {
+      add("emergency-verification-date-future", "blocking", `${path}.verification_date`, "A data de verificação não pode estar no futuro.");
+    }
+    const resolvedSources = sourceRefs
+      .map(resolveRecord)
+      .filter((evidence): evidence is DomainRecord => Boolean(evidence && evidence.type === "Evidence"));
+    const hasCurrentSource = resolvedSources.some((evidence) =>
+      evidence.status === "current" &&
+      !(typeof evidence.valid_until === "string" && evidence.valid_until < asOf) &&
+      !(typeof evidence.reconfirm_before === "string" && evidence.reconfirm_before < asOf),
+    );
+    if (!hasCurrentSource) {
+      const code = resolvedSources.length > 0 ? "emergency-expired-source" : "emergency-source-required";
+      add(code, "blocking", `${path}.source_refs`, "Contato oficial exige ao menos uma Evidence resolvida e vigente.");
+    }
+  }
+
+  // Excursion base membership, ordered unique destinations and approved F04 case.
+  const basePlaceIds = new Set<string>();
+  for (const group of groups.filter((record) => record.group_type === "base")) {
+    for (const place of asArray(group.places)) {
+      const reference = asReference(place);
+      if (reference?.type === "Place") basePlaceIds.add(reference.id);
+    }
+  }
+  for (const excursion of records.filter((record) => record.type === "Excursion")) {
+    const path = `records[${excursion.id}]`;
+    const departure = asReference(excursion.departure_base);
+    if (departure && !basePlaceIds.has(departure.id)) {
+      add("excursion-base-membership", "blocking", `${path}.departure_base`, "A base de partida da excursão deve pertencer a uma cidade-base declarada na viagem.");
+    }
+    const destinations = asArray(excursion.destinations).map(asReference).filter((value): value is TypedReference => Boolean(value));
+    const destinationIds = new Set<string>();
+    for (const destination of destinations) {
+      if (destinationIds.has(destination.id)) add("excursion-destination-duplicate", "blocking", `${path}.destinations`, "A lista de destinos contém Place duplicado.");
+      destinationIds.add(destination.id);
+    }
+    if (typeof excursion.travel_hours_each_way === "number" && excursion.travel_hours_each_way > 3) {
+      if (excursion.exception_code !== "F04" || typeof excursion.exception_justification !== "string" || !excursion.exception_justification.trim()) {
+        add("excursion-long-duration-exception", "blocking", path, "Excursão acima de três horas por sentido exige F04 e justificativa.");
+      }
+      if (excursion.exception_code === "F04" &&
+          (typeof excursion.effective_visit_hours !== "number" || excursion.effective_visit_hours < 4)) {
+        add("excursion-f04-insufficient-visit", "blocking", `${path}.effective_visit_hours`, "F04 exige ao menos quatro horas efetivas de visita.");
+      }
+    }
+    const abuSimbel = /abu[-_ ]?simbel/i.test(String(excursion.id) + " " + String(excursion.title)) ||
+      destinations.some((destination) => /abu[-_ ]?simbel/i.test(destination.id));
+    if (abuSimbel && (departure?.id.toLowerCase().includes("aswan") !== true ||
+        excursion.overnight_count !== 0 || excursion.exception_code !== "F04")) {
+      add("excursion-abu-simbel-preservation", "blocking", path, "A excursão aprovada a Abu Simbel deve partir de Aswan, manter zero pernoites e preservar F04.");
+    }
+  }
+
+  // DayPlan's entries array is the single ordered timeline.
+  for (const day of days) {
+    const path = `records[${day.id}]`;
+    const entries = asArray(day.entries);
+    let previousSequence = 0;
+    const seenSequences = new Set<number>();
+    for (const [index, rawEntry] of entries.entries()) {
+      if (typeof rawEntry !== "object" || rawEntry === null) continue;
+      const entry = rawEntry as Record<string, unknown>;
+      const sequence = entry.sequence;
+      if (typeof sequence !== "number" || !Number.isInteger(sequence) || sequence <= 0) continue;
+      if (seenSequences.has(sequence)) {
+        add("day-entry-order", "blocking", `${path}.entries[${index}].sequence`, "A sequência do dia não pode conter números duplicados.");
+      } else if (sequence <= previousSequence) {
+        add("day-entry-order", "blocking", `${path}.entries[${index}].sequence`, "As entradas devem estar em ordem crescente estrita.");
+      }
+      seenSequences.add(sequence);
+      previousSequence = sequence;
+    }
+    if ((day.activity_refs !== undefined || day.transport_refs !== undefined) && entries.length > 0) {
+      add("day-plan-no-duplicate-details", "warning", path, "DayPlan contém listas legadas além de entries; não mantenha duas fontes para a cronologia.");
+    }
+    const overnightPlace = asReference(day.overnight_place);
+    if (typeof day.local_date === "string" && overnightPlace) {
+      for (const owner of records) {
+        for (const allocation of asArray(owner.overnight_allocations)) {
+          if (typeof allocation !== "object" || allocation === null || !("date" in allocation)) continue;
+          const item = allocation as Record<string, unknown>;
+          if (item.date !== day.local_date) continue;
+          const allocatedPlace = asReference(item.place ?? item.place_ref ?? item.overnight_place);
+          if (allocatedPlace && allocatedPlace.id !== overnightPlace.id) {
+            add("day-plan-overnight-consistency", "blocking", `${path}.overnight_place`, "O Place do pernoite diverge da alocação explícita para a mesma data.");
+          }
+        }
+      }
+    }
+  }
+
+  // Trip-level media is identified by an absent subject and must be listed by
+  // the manifest. Public use requires explicit provenance, credit and license.
+  const manifestMedia = asArray(manifest.media_refs).map(asReference).filter((value): value is TypedReference => Boolean(value));
+  const manifestMediaKeys = new Set(manifestMedia.map((reference) => `${reference.scope}:${reference.id}`));
+  const hasConcreteValue = (value: unknown): value is string =>
+    typeof value === "string" && value.trim().length > 0 && !/^\s*\[.*\]\s*$/.test(value);
+  for (const usage of records.filter((record) => record.type === "MediaUsage")) {
+    const path = `records[${usage.id}]`;
+    const key = `${usage.scope}:${usage.id}`;
+    const subject = asReference(usage.subject);
+    if (!subject && !manifestMediaKeys.has(key)) {
+      add("trip-media-subject", "blocking", path, "MediaUsage sem subject deve ser referenciado pelo TripManifest como mídia da viagem.");
+    }
+    if (subject && manifestMediaKeys.has(key)) {
+      add("trip-media-subject", "blocking", path, "MediaUsage com subject é específico de entidade e não deve integrar media_refs da viagem.");
+    }
+    if (manifest.site_visibility === "public" && usage.visibility === "public") {
+      const asset = resolveRecord(usage.asset);
+      if (!asset || !hasConcreteValue(asset.license) ||
+          !hasConcreteValue(asset.credit) ||
+          !hasConcreteValue(asset.source_uri)) {
+        add("media-license-publication", "blocking", `${path}.asset`, "Mídia pública exige licença, crédito e origem explicitamente verificados.");
+      }
     }
   }
 
