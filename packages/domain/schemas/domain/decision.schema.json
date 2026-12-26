@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trip-planner.local/schemas/domain/decision.schema.json",
+  "title": "Decision",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "subject", "decision", "decided_at"],
+  "properties": {
+    "id": { "$ref": "../common/id.schema.json" },
+    "type": { "const": "Decision" },
+    "subject": { "$ref": "../common/reference.schema.json" },
+    "decision": { "type": "string", "minLength": 1 },
+    "rationale": { "type": "string" },
+    "decided_at": { "type": "string", "format": "date-time" },
+    "supersedes_decision": { "$ref": "../common/reference.schema.json" },
+    "status": { "enum": ["active", "superseded", "withdrawn"] }
+  }
+}
