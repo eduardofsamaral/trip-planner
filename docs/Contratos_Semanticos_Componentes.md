@@ -6,7 +6,7 @@ permalink: /metodo/contratos-semanticos-componentes/
 
 # Contratos Semânticos dos Componentes de Domínio
 
-**Versão:** 2.5  
+**Versão:** 2.6  
 **Estado:** APIs semânticas de RestaurantCard, StayCard, ExperienceCard, VisitCard e FoodCard implementadas e integradas na `main` (PRs #325, #327, #328, #330 e #331). RegionCard e VisaCard possuem contratos semânticos explícitos e integrados ao ClassificationBadge.
 
 Este documento define as APIs semânticas dos componentes de domínio. A presença de um campo aqui não significa que o renderer já o consuma.
@@ -28,9 +28,9 @@ Este documento define as APIs semânticas dos componentes de domínio. A presen�
 | Campo | Função |
 |---|---|
 | priority | Estado explícito de prioridade: `recommended`, `alternative`, `less_suitable`, `reference` ou `excluded`; não representa evidência, elegibilidade nem reserva. `reference` é referência de mercado e `excluded` significa retirado da comparação, não “não elegível”. Não há valor padrão. |
-| evidence_state | Estado da evidência: verificada, parcial, não verificada ou desatualizada. |
-| quote_state | Situação da cotação: disponível, parcial, indisponível ou não pesquisada. |
-| eligibility_state | Adequação: elegível, condicional, não elegível ou pendente. |
+| evidence_state | Texto de estado da evidência, exibido literalmente como informação de pesquisa; ainda sem enum canônico validado. |
+| quote_state | Texto de situação da cotação, exibido literalmente como informação de pesquisa; ainda sem enum canônico validado. |
+| eligibility_state | Texto de adequação, exibido literalmente como informação de pesquisa; ainda sem enum canônico validado. |
 | evidence_note | Explica qualidade, origem ou limitação da evidência. |
 | quote_note | Explica datas, categoria, composição ou lacunas do preço. |
 | eligibility_note | Explica condições que afetam a adequação. |
@@ -163,9 +163,9 @@ Preservar os campos semânticos existentes: modalidade, custo, validade, documen
 
 A conclusão acima refere-se à integração das APIs e chamadas migradas nos escopos dessas PRs; não significa que todo o conteúdo de todos os roteiros já tenha sido migrado, nem que RegionCard e VisaCard tenham sido reestruturados. O inventário arquitetural deve continuar verificando dados não consumidos, estados vazios, acessibilidade, publicação e paridade do DOM.
 
-**RegionCard:** contrato existente preservado; detalhes sobre o formato de `details` e a relação com dados estruturados ainda precisam ser esclarecidos antes de qualquer migração.
+**RegionCard:** `role` é obrigatório e aceita somente `primary`, `alternative`, `conditional`, `not_recommended` ou `experience`. Cada valor mapeia para rótulo e tom canônicos descritos na seção 14. Estado ausente ou inválido não recebe badge nem classe de variante; não há fallback. `details` permanece texto simples até contrato específico em contrário.
 
-**VisaCard:** o contrato usa `requirement_state` para comunicar a exigência de entrada para brasileiros (`required`, `exempt`, `conditional`, `unconfirmed`). Não acompanha solicitação ou emissão individual. `procedure_url` e `procedure_label` são opcionais e só aparecem em par quando há procedimento oficial aplicável.
+**VisaCard:** o contrato usa `requirement_state` para comunicar a exigência de entrada para brasileiros (`required`, `exempt`, `conditional`, `unconfirmed`). O renderer e os dois pilotos consomem esse contrato. Não acompanha solicitação ou emissão individual. `procedure_url` e `procedure_label` são opcionais e só aparecem em par quando há procedimento oficial aplicável.
 
 Não declarar conformidade além do escopo efetivamente integrado. Cada alteração futura deve preservar os dados dos roteiros e seguir a ordem, os campos e as coleções definidos neste contrato.
 
@@ -220,7 +220,7 @@ Este contrato define a semântica das tags de estado/recomendação nos componen
 | Hospedagem — prioridade | `less_suitable` | Menos adequada | Opção comparável com desvantagens concretas, ainda considerada em circunstâncias específicas; justificar no card. Não significa inelegível. |
 | Hospedagem — prioridade | `reference` | Referência de mercado | Referência comparativa; não implica adequação. |
 | Hospedagem — prioridade | `excluded` | Excluída da comparação | Retirada da comparação; não significa inelegibilidade. |
-| Hospedagem — evidência | `evidence_state`: verificada, parcial, não verificada ou desatualizada | Evidência verificada, Evidência parcial, Evidência não verificada, Evidência desatualizada | Valores descritivos documentados na API atual; confirmar os literais efetivamente aceitos pelo renderer antes de migrar chamadas. Qualidade/atualidade da evidência; não cotação ou disponibilidade. |
+| Hospedagem — evidência | `evidence_state`: verificada, parcial, não verificada ou desatualizada | Evidência verificada, Evidência parcial, Evidência não verificada, Evidência desatualizada | Sem enum ou rótulo visual canônico neste momento. O renderer apresenta o texto fornecido literalmente; não inferir variante, tom ou classificação a partir dele. Qualidade/atualidade da evidência; não cotação ou disponibilidade. |
 | Hospedagem — cotação | `quote_state`: disponível, parcial, indisponível ou não pesquisada | Cotação disponível, Cotação parcial, Cotação indisponível, Cotação não pesquisada | Valores descritivos documentados na API atual; confirmar os literais efetivamente aceitos pelo renderer antes de migrar chamadas. Situação da cotação; não preço final nem reserva. |
 | Hospedagem — adequação | `eligibility_state`: elegível, condicional, não elegível ou pendente | Adequação confirmada, Adequação condicional, Não atende aos critérios, Adequação pendente | Valores descritivos documentados na API atual; confirmar os literais efetivamente aceitos pelo renderer antes de migrar chamadas. Relação com critérios definidos; independente da prioridade. |
 | Região/base | `primary`, `alternative`, `conditional`, `not_recommended`, `experience` | Região recomendada, Alternativa, Alternativa condicional, Não recomendada como base, Experiência/visita | Papel territorial como base ou visita; não avaliação geral da cidade. |
@@ -285,3 +285,20 @@ Mapeamento canônico: `primary` → “Região recomendada” (positive); `alter
 | requirement_state | Estado obrigatório da exigência para brasileiros: `required`, `exempt`, `conditional` ou `unconfirmed`. |
 
 Mapeamento canônico: `required` → “Visto obrigatório” (warning); `exempt` → “Dispensa de visto” (positive); `conditional` → “Verificar condições de visto” (warning); `unconfirmed` → “Exigência não confirmada” (neutral). O badge comunica somente a exigência de entrada aplicável ao planejamento. Não representa solicitação, emissão, aprovação ou posse de visto pelo viajante. Não criar estados como “não solicitado” ou “em solicitação”. Estado ausente ou inválido não recebe badge. Modalidade, custo, validade do passaporte, documentos, fontes, data de consulta, reconfirmação e link de procedimento permanecem independentes.
+
+
+## 15. DayTripOverview — classificação de bate-voltas e extensões
+
+| Campo | Valores aceitos | Rótulo apresentado | Variante |
+|---|---|---|---|
+| `status_state` | `primary` | Roteiro principal | padrão |
+| `status_state` | `suggestion` | Sugestão | `day-trip-overview__card--suggestion` |
+| `status_state` | `optional` | Extensão opcional | `day-trip-overview__card--optional` |
+
+`status_state` é obrigatório para os resumos globais. O estado determina rótulo e variante; o renderer não lê texto livre para decidir apresentação. Estado ausente ou inválido não recebe rótulo nem variante, sem fallback. O texto descritivo permanece em `summary`; a origem, o destino, o período e o link para a ficha detalhada são campos independentes. Não confundir o papel da visita com a recomendação ou disponibilidade do transporte.
+
+Na migração dos pilotos, os valores legados foram convertidos sem alterar seu significado: “Roteiro principal” → `primary`; “Sugestão” → `suggestion`; “Extensão opcional” → `optional`.
+
+## 16. StayCard — limite atual dos estados de pesquisa
+
+A auditoria dos 16 roteiros da `main` não encontrou ocorrências de `evidence_state`, `quote_state` ou `eligibility_state` nos dados dos roteiros. Portanto, ainda não há literais reais para inventariar ou normalizar nesses campos. O renderer os exibe como texto de pesquisa, não como ClassificationBadge. Os termos descritivos anteriormente listados são exemplos conceituais, não enums aprovados. Não migrar nem criar valores categóricos até que existam ocorrências reais e critérios de domínio verificáveis. `evidence_note`, `quote_note`, `eligibility_note` e `research_note` permanecem independentes.
