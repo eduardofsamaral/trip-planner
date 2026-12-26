@@ -434,7 +434,7 @@ days:
     base: "Fez"
     kind: "Museus e cidade histórica"
     title: "Museu Al Batha e bairros históricos"
-    summary: "Visitar o Museu Al Batha e completar a exploração urbana conforme horário de funcionamento, descanso e interesse. Al-Attarine permanece complementar, com horário e tarifa a reconfirmar."
+    summary: "Visitar o Museu Al Batha e completar a exploração urbana conforme horário de funcionamento, descanso e interesse."
     transport: "Caminhada e petit taxi"
     transport_icon: "🚕"
     overnight: "Fez"
