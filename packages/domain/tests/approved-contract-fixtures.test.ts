@@ -41,7 +41,7 @@ describe("24 synthetic contract fixtures — schema layer and explicit semantic 
   it("14 Abu Simbel F04 from Aswan without overnight",()=>{const value=excursion([ref("Place","place:site:abu-simbel","shared")],3.5,true);expect(domain("excursion")?.(value)).toBe(true);expect(value.departure_base.id).toBe("place:city:aswan");expect(value.overnight_count).toBe(0);});
   it("15 trip-level media usage may omit subject",()=>expect(domain("media-usage")?.(media())).toBe(true));
   it("16 attraction media may point to a Place",()=>expect(domain("media-usage")?.(media(ref("Place","place:site:philae","shared")))).toBe(true));
-  it("17 publication license checks remain in publication validation",()=>expect(domain("media-usage")?.(media())).toBe(true));
+  it("17 publication license checks remain outside the MediaAsset structural schema",()=>expect(domain("media-asset")?.({id:"egypt:media-asset:unlicensed",type:"MediaAsset",uri:"images/hero.webp",media_type:"image"})).toBe(true));
   it("18 DayPlan interleaves Activity and TransportLeg entries",()=>expect(domain("day-plan")?.(day([entry(1,"Activity","egypt:activity:a"),entry(2,"TransportLeg","egypt:transport:a")]))).toBe(true));
   it("19 duplicate entry sequence is deferred to semantic validation",()=>expect(domain("day-plan")?.(day([entry(1,"Activity","egypt:activity:a"),entry(1,"TransportLeg","egypt:transport:a")]))).toBe(true));
   it("20 DayPlan rejects unsupported reference type",()=>expect(domain("day-plan")?.(day([entry(1,"Place","place:city:cairo")]))).toBe(false));
