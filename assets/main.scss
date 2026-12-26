@@ -120,6 +120,7 @@
   --ds-semantic-space-md: .75rem;
   --ds-semantic-space-lg: 1rem;
   --ds-semantic-space-xl: 1.25rem;
+  --ds-semantic-space-2xl: 1.9rem;
 
   --ds-semantic-radius-sm: var(--ds-primitive-radius-sm);
   --ds-semantic-radius-md: var(--ds-primitive-radius-md);
@@ -1432,8 +1433,8 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   border-bottom: 1px solid var(--ds-semantic-color-border-subtle);
   color: var(--ds-semantic-color-text-primary);
   font-family: var(--ds-semantic-font-family-display);
-  font-size: clamp(1.45rem, 2.6vw, 1.85rem);
-  font-weight: 600;
+  font-size: var(--ds-semantic-font-size-heading-section);
+  font-weight: var(--ds-semantic-font-weight-semibold);
   line-height: var(--ds-semantic-line-height-tight);
   letter-spacing: -.025em;
   text-transform: none;
@@ -1447,19 +1448,19 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   margin: 1.65rem 0 .65rem;
   color: var(--ds-semantic-color-accent-strong);
   font-family: var(--ds-semantic-font-family-display);
-  font-size: 1.18rem;
-  font-weight: 650;
-  line-height: var(--ds-semantic-line-height-compact);
+  font-size: var(--ds-semantic-font-size-heading-subsection);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+  line-height: var(--ds-semantic-line-height-tight);
   letter-spacing: -.015em;
   text-transform: none;
 }
 @media (max-width: 640px) {
   .trip-content > h4,
   .trip-content > .trip-city-section > h4,
-  .trip-content > .trip-city-navigation > .trip-city-section > h4 { margin-top: 1.9rem; font-size: 1.4rem; }
+  .trip-content > .trip-city-navigation > .trip-city-section > h4 { margin-top: var(--ds-semantic-space-2xl); }
   .trip-content > h5,
   .trip-content > .trip-city-section > h5,
-  .trip-content > .trip-city-navigation > .trip-city-section > h5 { margin-top: 1.35rem; font-size: 1.08rem; }
+  .trip-content > .trip-city-navigation > .trip-city-section > h5 { margin-top: var(--ds-semantic-space-xl); }
 }
 
 /* Accommodation comparison cards — Cycle 3 */
@@ -1906,51 +1907,8 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 }
 
 
-/* Hierarquia tipográfica piloto — Egito.
-   Os tokens definem papéis editoriais; a exceção é restrita ao roteiro-piloto. */
-.trip-page--egypt .trip-content {
-  font-size: var(--ds-semantic-font-size-body);
-}
-.trip-page--egypt .trip-content > h4,
-.trip-page--egypt .trip-content > .trip-city-section > h4,
-.trip-page--egypt .trip-content > .trip-city-navigation > .trip-city-section > h4 {
-  font-size: var(--ds-semantic-font-size-heading-section);
-  line-height: var(--ds-semantic-line-height-tight);
-}
-.trip-page--egypt .trip-content > h5,
-.trip-page--egypt .trip-content > .trip-city-section > h5,
-.trip-page--egypt .trip-content > .trip-city-navigation > .trip-city-section > h5 {
-  font-size: var(--ds-semantic-font-size-heading-subsection);
-  line-height: var(--ds-semantic-line-height-tight);
-}
-.trip-page--egypt .trip-city-chapter h3 {
-  font-size: var(--ds-semantic-font-size-heading-chapter);
-  line-height: var(--ds-semantic-line-height-tight);
-}
-.trip-page--egypt .food-card__header .food-card__title {
-  font-size: var(--ds-semantic-font-size-heading-card);
-  line-height: var(--ds-semantic-line-height-tight);
-}
-.trip-page--egypt .restaurant-card--compact .restaurant-card__title {
-  font-size: var(--ds-semantic-font-size-heading-card);
-  line-height: var(--ds-semantic-line-height-tight);
-}
-.trip-page--egypt .stay-card__title,
-.trip-page--egypt .region-card__title {
-  font-size: var(--ds-semantic-font-size-heading-subsection);
-  line-height: var(--ds-semantic-line-height-tight);
-}
-@media (max-width: 640px) {
-  .trip-page--egypt .trip-content > h4,
-  .trip-page--egypt .trip-content > .trip-city-section > h4,
-.trip-page--egypt .trip-content > .trip-city-navigation > .trip-city-section > h4 {
-    font-size: 1.4rem;
-  }
-  .trip-page--egypt .trip-city-chapter h3 {
-    font-size: clamp(1.8rem, 8vw, 2.2rem);
-  }
-}
-
+/* O conteúdo do Egito mantém apenas o tamanho-base de leitura. */
+.trip-page--egypt .trip-content { font-size: var(--ds-semantic-font-size-body); }
 
 /* Base única de indicadores: texto à esquerda, ícone à direita e nota sob o valor. */
 .atlas-indicator {
