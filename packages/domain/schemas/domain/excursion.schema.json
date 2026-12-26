@@ -1,0 +1,19 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"https://trip-planner.local/schemas/domain/excursion.schema.json",
+  "title":"Excursion",
+  "type":"object","additionalProperties":false,
+  "required":["id","type","title","departure_base","destination","transport_mode"],
+  "properties":{
+    "id":{"$ref":"../common/id.schema.json"},"type":{"const":"Excursion"},
+    "title":{"type":"string","minLength":1},
+    "departure_base":{"$ref":"../common/reference.schema.json"},
+    "destination":{"$ref":"../common/reference.schema.json"},
+    "transport_mode":{"enum":["flight","train","bus","car","ferry","boat","walk","transfer","other"]},
+    "travel_hours_each_way":{"type":"number","minimum":0},
+    "effective_visit_hours":{"type":"number","minimum":0},
+    "exception_justification":{"enum":["F04"]},
+    "overnight_count":{"type":"integer","minimum":0},
+    "certainty":{"enum":["fact","estimate","suggestion","confirmed"]}
+  }
+}
