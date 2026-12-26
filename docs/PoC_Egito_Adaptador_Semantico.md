@@ -121,6 +121,8 @@ A fixture `semantic-adapter-synthetic.md` e o plano `semantic-adapter-synthetic.
 
 Os testes não usam dados de roteiro real e não comprovam ainda a cobertura de todas as famílias do domínio.
 
+**Validação automatizada da implementação sintética:** TypeScript aprovado; Vitest aprovado com 9 arquivos e 134 testes; suíte Python geral aprovada com 169 testes, dos quais 17 integrações com fontes reais foram ignoradas pelo gate de `trips/**`; fiscalização de Design Tokens e governança de Skills aprovadas. Pages, DOM de roteiro e Playwright não foram executados porque a PR não altera fontes de viagem nem apresentação.
+
 ## 8. Limitações conhecidas
 
 - Front matter é inventariado por chave de primeiro nível; decomposição de estruturas aninhadas como `days` ainda exige regras e localizadores mais granulares.
