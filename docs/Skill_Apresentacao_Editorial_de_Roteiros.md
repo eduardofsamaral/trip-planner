@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.04
+**Versão:** 6.05
 
 ## Contrato universal — aplicação obrigatória em todos os roteiros
 
@@ -1794,3 +1794,15 @@ O ClassificationBadge deve usar sentence case (capitalização normal), preserva
 - Não existe obrigação de mencionar bate-voltas na descrição. Quando a cidade tiver conteúdo próprio suficiente, priorizar sua experiência urbana e cultural.
 - A descrição deve ser concisa, específica e coerente com as atrações, gastronomia e experiências documentadas no roteiro. Não usar adjetivos promocionais genéricos nem prometer experiências não cobertas pelo itinerário.
 - Validar os textos dos cabeçalhos em conjunto com o conteúdo dos agrupamentos, evitando redundância com títulos, cards e seções subsequentes.
+
+
+### 6.05 — 26/12/2026: padrão universal dos cabeçalhos de cidades-base e circuitos
+
+- A regra aplica-se a todas as cidades-base e circuitos itinerantes dos 16 roteiros existentes e de qualquer novo roteiro. Não é uma correção localizada em Marrakech ou em um piloto.
+- Para cidades-base, o campo efetivamente consumido pelo cabeçalho compartilhado (`bases[].role`, passado como `description` por `trip/city-chapter.html`) deve apresentar a cidade como destino: identidade, patrimônio, cultura, gastronomia, paisagem, atmosfera e experiências documentadas.
+- Não basta alterar parâmetros `description` em chamadas `visit-group-chapter.html type="city"` quando o renderer delega para `city-chapter.html` e usa `bases[].role`. Antes de editar, identificar o campo realmente consumido pelo renderer.
+- Para circuitos, o campo `description` efetivamente passado ao cabeçalho deve comunicar a experiência da travessia: paisagens, sequência geográfica, patrimônio, atividades e caráter do percurso. Não reduzir o circuito a transferência entre cidades ou chegada à próxima base.
+- Logística, origem/destino, conexão, bate-volta e função no roteiro são informações secundárias. Não devem substituir a identidade do destino ou a experiência do circuito.
+- Exceção: conexão técnica sem visita ou pernoite turístico não é cidade-base e pode ser descrita funcionalmente, desde que identificada como conexão.
+- Cada descrição deve ser específica e factual, sustentada pelas atrações e experiências do roteiro; não usar frases promocionais genéricas nem prometer experiências não incluídas.
+- A revisão deve auditar todos os cabeçalhos publicados, não apenas os metadados: conferir a cadeia chamada → include → campo de dados efetivamente renderizado.
