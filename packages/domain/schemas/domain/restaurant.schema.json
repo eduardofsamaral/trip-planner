@@ -1,0 +1,14 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"https://trip-planner.local/schemas/domain/restaurant.schema.json",
+  "title":"Restaurant",
+  "type":"object","additionalProperties":false,
+  "required":["id","type","name","place"],
+  "properties":{
+    "id":{"$ref":"../common/id.schema.json"},"type":{"const":"Restaurant"},
+    "name":{"type":"string","minLength":1},"place":{"$ref":"../common/reference.schema.json"},
+    "price_level":{"enum":["budget","moderate","expensive","luxury","unknown"]},
+    "opening_hours_note":{"type":"string"},"payment_methods":{"type":"array","items":{"type":"string"}},
+    "certainty":{"enum":["fact","estimate","suggestion","confirmed"]}
+  }
+}
