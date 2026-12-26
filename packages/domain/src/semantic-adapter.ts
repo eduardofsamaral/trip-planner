@@ -57,6 +57,7 @@ export interface SemanticSourceUnit {
   classification: SourceClassification;
   review_state: ReviewState;
   target_refs: TypedReference[];
+  attributes?: Array<{ name: string; value: string | true }>;
   rule_id?: string;
 }
 
@@ -316,6 +317,7 @@ function nodeUnits(
       classification: defaults.classification,
       review_state: defaults.reviewState,
       target_refs: [],
+      ...(node.attributes ? { attributes: structuredClone(node.attributes) } : {}),
     });
     for (const child of node.children ?? []) addTree(child, visibility);
   };
