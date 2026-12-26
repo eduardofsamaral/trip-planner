@@ -551,10 +551,6 @@ transfers:
 
 #### Atrações e experiências
 
-- Medina, souks, Jemaa el-Fna e exterior da Koutoubia: conjunto de orientação urbana e caminhadas pela área central.
-- Palácio Bahia, Palácio El Badi, Túmulos Saadianos e Madraça Ben Youssef: fichas individuais abaixo.
-- Jardim Majorelle: ficha individual; Le Jardin Secret e Museu Yves Saint Laurent permanecem opcionais e dependem de interesse/tempo.
-
 ##### Madraça Ben Youssef — Marrakech
 
 {% capture ben_caption %}
