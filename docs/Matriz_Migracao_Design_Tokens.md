@@ -41,9 +41,9 @@
 
 | Propriedade | Situação | Destino/decisão |
 |---|---|---|
-| `gap` | Escala semântica existente, mas consumidores ainda usam literais | Mapear por função: micro, compacto, padrão e seção; ampliar tokens apenas para valores recorrentes comprovados |
+| `gap` | Escala semântica existente (`2xs` a `2xl`), mas consumidores ainda usam literais | Mapear por função: micro, compacto, padrão, seção e seção ampla; ampliar tokens apenas para valores recorrentes comprovados |
 | `padding` | Predominantemente decisões compostas de cada card/painel | Manter local quando parte do contrato de composição; criar token somente para padding compartilhado entre componentes |
-| `margin` | Mistura de ritmo editorial, separação entre seções e resets | Não tokenizar resets; mapear ritmo compartilhado para tokens de espaço |
+| `margin` | Mistura de ritmo editorial, separação entre seções e resets | Não tokenizar resets; mapear ritmo compartilhado para tokens de espaço, incluindo `2xl` para separação ampla de seção |
 | Raios | Tokens `sm/md/lg/pill` existentes e muitos literais | Substituir apenas equivalências intencionais; não equiparar automaticamente 9–18px |
 | Borda | `--ds-semantic-border-width` existente | Aplicar a espessuras compartilhadas; borda zero/none permanece regra estrutural |
 | Sombra | `--ds-semantic-shadow-card` existente | Reutilizar em elevação equivalente; `none` não é token |
