@@ -53,7 +53,7 @@ describe("loadTripDataset — global shared and trip-scoped YAML envelopes", () 
     }, undefined, "2026-12-26");
 
     expect(result.issues).toEqual([]);
-    expect(result.dataset?.sharedRecords?.map((record) => record.scope)).toEqual(["shared", "shared"]);
+    expect(result.dataset?.sharedRecords?.map((record) => record.scope)).toEqual(["shared", "shared", "shared"]);
     expect(result.dataset?.records.map((record) => record.scope)).toEqual(["trip"]);
   });
 
