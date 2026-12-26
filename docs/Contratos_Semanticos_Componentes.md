@@ -6,7 +6,7 @@ permalink: /metodo/contratos-semanticos-componentes/
 
 # Contratos Semânticos dos Componentes de Domínio
 
-**Versão:** 2.2  
+**Versão:** 2.3  
 **Estado:** APIs semânticas de RestaurantCard, StayCard, ExperienceCard, VisitCard e FoodCard implementadas e integradas na `main` (PRs #325, #327, #328, #330 e #331). RegionCard e VisaCard permanecem com os contratos preservados, sem migração semântica adicional nesta etapa.
 
 Este documento define as APIs semânticas dos componentes de domínio. A presença de um campo aqui não significa que o renderer já o consuma.
@@ -259,3 +259,11 @@ Para hospedagem, `candidate` e `primary` são valores legados e não são aceito
 - Testar separadamente a variante da tag e a superfície do card; somente a alternativa definida como preferencial recebe a superfície diferenciada pelo contrato visual.
 - Preservar o conteúdo descritivo completo, inclusive condições que não cabem no rótulo curto.
 - Verificar DOM, acessibilidade e responsividade; não aceitar apenas snapshots de texto ou presença de classes.
+
+
+### 14.5 Hierarquia tipográfica do ClassificationBadge
+
+- Usar capitalização de título (Title Case/Camel Case visual), nunca caixa alta integral.
+- Usar peso semibold e espaçamento natural entre letras; evitar extrabold e tracking de rótulo.
+- O badge é informação secundária em relação ao título e à descrição do card. A diferenciação semântica deve vir prioritariamente do tom visual, sem ampliar o peso tipográfico.
+- A capitalização visual não altera o valor semântico nem os rótulos armazenados pelo domínio.
