@@ -6,7 +6,7 @@ permalink: /metodo/sistema-de-design/
 
 # Skill — Sistema de Design
 
-**Versão:** 2.7  
+**Versão:** 2.8  
 **Projeto:** Planejador de Viagens  
 **Escopo:** governança da linguagem visual, tokens, temas, componentes visuais e validação da interface publicada.
 
@@ -531,3 +531,12 @@ Não reutilizar o componente de tag para Chips, Indicators ou Alerts: cada um co
 - O domínio escolhe o rótulo e o tom; o componente visual apenas apresenta. Variantes do badge e destaque do card são decisões independentes.
 - O rótulo é texto visível e acessível. Tom desconhecido ou ausente retorna a `neutral`; rótulo vazio não renderiza.
 - Não reutilizar para Chip, Indicator ou Alert. Usar tokens semânticos para tipografia, espaço, borda, raio, superfície e texto.
+
+
+### Letter-spacing e hierarquia tipográfica
+
+- Componentes editoriais (títulos globais, títulos de capítulo, seção, subseção, cards, regiões e heros de roteiro/catálogo) devem usar `letter-spacing: normal`. Não aplicar tracking negativo para compensar fonte, escala, peso, largura ou diferenças entre roteiros.
+- Resolver hierarquia tipográfica pela família, escala, peso e line-height definidos no sistema de tokens. Valores locais de tracking não substituem decisões tipográficas estruturais.
+- Tracking negativo não é permitido em componentes editoriais. Sua introdução exige justificativa visual documentada, escopo estritamente local e revisão explícita.
+- Exceções legadas atualmente preservadas após revisão: `.site-title` (wordmark/nome do Atlas, identidade do cabeçalho) e `.overview-stat strong` (dígitos de destaque; requer validação visual específica antes de eventual remoção). Não propagar essas exceções a outros componentes nem convertê-las em tokens globais.
+- Mudanças de tipografia devem ser validadas em desktop, tablet, mobile e mobile estreito, verificando quebras, colisões, legibilidade e paridade entre roteiros-piloto.
