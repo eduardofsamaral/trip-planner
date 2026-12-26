@@ -6,11 +6,6 @@ on:
     paths:
       - "packages/domain/**"
       - ".github/workflows/poc-domain-validation.yml"
-  push:
-    branches: [poc/egypt-architecture]
-    paths:
-      - "packages/domain/**"
-      - ".github/workflows/poc-domain-validation.yml"
 
 permissions:
   contents: read
@@ -27,10 +22,8 @@ jobs:
         run: git config --global init.defaultObjectFormat sha256
         working-directory: .
 
-      - name: Checkout
+      - name: Checkout pull request revision
         uses: actions/checkout@v4
-        with:
-          ref: poc/egypt-architecture
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
