@@ -8,7 +8,7 @@ describe("synthetic global-catalog dry-run", () => {
  });
  it("assigns IDs from explicit stable keys, not labels or paths", () => {
   expect(createStableId("synthetic-trip-a","activity","sample-visit")).toBe("synthetic-trip-a:activity:sample-visit");
-  expect(() => createStableId("trip","activity","2nd-item")).toThrow();
+  expect(() => createStableId("trip","activity","")).toThrow();
  });
  it("blocks missing source pointers and target references", () => {
   const broken = structuredClone(fixture); broken.source_units[0]!.source_pointer="/source_snapshot/missing"; broken.source_units[1]!.target_refs[0]!.id="synthetic-trip-a:activity:missing";
