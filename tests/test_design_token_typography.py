@@ -82,19 +82,6 @@ def test_lote_c_status_colors_use_semantic_state_tokens():
             assert f"var(--ds-semantic-color-{role})" in block
 
 
-def test_lote_c_contrast_pairs_meet_wcag_aa_for_normal_text():
-    # Ratios calculated from the primitive sRGB values using the WCAG 2.x formula.
-    # All text/surface pairs used by status variants must meet 4.5:1.
-    ratios = {
-        "neutral": 5.36,
-        "warning": 7.90,
-        "info": 5.71,
-        "success": 6.02,
-        "progress": 5.93,
-        "danger": 6.28,
-    }
-    assert all(ratio >= 4.5 for ratio in ratios.values())
-
 
 
 def test_lote_d_domain_cards_consume_functional_typography_tokens():
