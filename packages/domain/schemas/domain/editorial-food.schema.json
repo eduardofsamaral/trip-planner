@@ -1,0 +1,176 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trip-planner.local/schemas/domain/editorial-food.schema.json",
+  "title": "FoodEditorial",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "type",
+    "title",
+    "subject_refs"
+  ],
+  "properties": {
+    "id": {
+      "$ref": "../common/id.schema.json"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string"
+    },
+    "media_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "scope",
+          "type",
+          "id"
+        ],
+        "properties": {
+          "scope": {
+            "enum": [
+              "shared",
+              "trip"
+            ]
+          },
+          "type": {
+            "const": "MediaUsage"
+          },
+          "id": {
+            "$ref": "../common/id.schema.json"
+          }
+        }
+      }
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "scope",
+          "type",
+          "id"
+        ],
+        "properties": {
+          "scope": {
+            "enum": [
+              "shared",
+              "trip"
+            ]
+          },
+          "type": {
+            "const": "Evidence"
+          },
+          "id": {
+            "$ref": "../common/id.schema.json"
+          }
+        }
+      }
+    },
+    "type": {
+      "const": "FoodEditorial"
+    },
+    "subject_refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "scope",
+              "type",
+              "id"
+            ],
+            "properties": {
+              "scope": {
+                "enum": [
+                  "shared",
+                  "trip"
+                ]
+              },
+              "type": {
+                "const": "FoodExperience"
+              },
+              "id": {
+                "$ref": "../common/id.schema.json"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "sections": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "context": {
+          "type": "string"
+        },
+        "ingredients": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "allergens": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "consumption": {
+          "type": "string"
+        },
+        "where_to_find": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "scope",
+              "type",
+              "id"
+            ],
+            "properties": {
+              "scope": {
+                "enum": [
+                  "shared",
+                  "trip"
+                ]
+              },
+              "type": {
+                "const": "Restaurant"
+              },
+              "id": {
+                "$ref": "../common/id.schema.json"
+              }
+            }
+          }
+        },
+        "meal_period": {
+          "enum": [
+            "breakfast",
+            "lunch",
+            "dinner",
+            "snack",
+            "any"
+          ]
+        },
+        "caveats": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

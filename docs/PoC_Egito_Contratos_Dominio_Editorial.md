@@ -1,12 +1,14 @@
 # Proposta de contratos — domínio e conteúdo editorial da PoC do Egito
 
-**Versão:** 0.1 — proposta para validação, sem implementação  
+**Versão:** 1.0 — decisões aprovadas; contratos em implementação  
 **Data:** 26/12/2026  
 **Base documental:** matriz v0.2 integrada à `main` pela PR #396; SHA da `main` após o merge: `0ae7c0cb27dadf0cfed241b5c0c1782e3eee42e8dcae18a74a1432e450e66c4e`  
 **Matriz de origem:** `docs/PoC_Egito_Matriz_Rastreabilidade.md` v0.2  
 **Fonte legada protegida:** `trips/egito.md`, SHA `f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d`
 
 ## 1. Objetivo e status desta proposta
+
+**Status atualizado em 26/12/2026:** os sete pontos da seção 12 foram aprovados pelo responsável pelo projeto. Esta versão formaliza as decisões e especifica a PR de schemas e testes sintéticos. Validadores semânticos e migração de dados permanecem em etapas posteriores.
 
 Definir contratos conceituais e exemplos para as lacunas identificadas na matriz de rastreabilidade. O objetivo é permitir revisão semântica antes de alterar schemas, validadores, componentes ou dados.
 
@@ -463,28 +465,23 @@ Antes de converter qualquer dado do Egito, preparar fixtures sintéticas indepen
 23. Manifesto com media_ref inexistente (deve falhar).
 24. Serialização e leitura round-trip sem perda de ordem, faixa, referências ou conteúdo editorial.
 
-## 12. Decisões técnicas que precisam ser fechadas antes dos schemas
+## 12. Decisões técnicas aprovadas
 
-Estas decisões são de desenho de contrato e não alteram decisões de viagem:
+As sete decisões abaixo foram aprovadas em 26/12/2026. São decisões de desenho de contrato e não alteram decisões de viagem:
 
-1. **EditorialContent:** aprovar a união discriminada de fichas tipadas e fechar os campos obrigatórios de cada família, consultando as Skills especializadas. A proposta não cria um bloco genérico arbitrário.
-2. **BudgetItem:** aprovar a semântica de faixa por unidade de `cost_scope` e a regra de multiplicação por `quantity`.
-3. **EmergencyContact:** aprovar enum de serviços/canais e a exigência de evidência/data para contatos oficiais.
-4. **Excursion:** decidir se `departure_base` referencia Place ou VisitGroup; recomendação atual: Place para origem física, com validação semântica de que pertence a uma base.
-5. **Media:** aprovar `TripManifest.media_refs` para MediaUsage de nível da viagem e a semântica de `subject` ausente como trip-level.
-6. **DayPlan:** aprovar `entries` ordenadas como fonte de cronologia, em substituição às listas independentes como fonte primária; definir compatibilidade transitória se necessária.
-7. **Vocabulários:** harmonizar os enums com os contratos existentes de certeza, decisão, prioridade e status, sem introduzir valores não reconhecidos silenciosamente.
+1. **EditorialContent — aprovado:** união discriminada de `AttractionEditorial`, `FoodEditorial`, `RestaurantEditorial`, `StayEditorial` e `CityEditorial`. Prato e restaurante permanecem distintos; cada família tem schema próprio e referências de sujeito tipadas.
+2. **BudgetItem — aprovado:** `amount_min`/`amount_max` representam faixa por unidade de `cost_scope`; valor exato usa min=max; `quantity` é multiplicador explícito. A ordem da faixa e compatibilidade de totais são validações semânticas.
+3. **EmergencyContact — aprovado:** entidade própria, tipos de serviço/canal controlados, jurisdição e disponibilidade explícitas. Contato `official` exige referência a Evidence e `verification_date`.
+4. **Excursion — aprovado:** `departure_base` referencia `Place`; `destinations` é lista ordenada, não vazia, de `Place`. A pertença à cidade-base e a ausência de duplicação são validações semânticas.
+5. **Media — aprovado:** `TripManifest.media_refs` referencia `MediaUsage`; ausência de `subject` identifica mídia da própria viagem, sem Place fictício.
+6. **DayPlan — aprovado:** `entries` é a única sequência cronológica, intercalando referências tipadas a `Activity`, `TransportLeg` e `Excursion`. As listas separadas deixam de integrar o contrato canônico.
+7. **Vocabulários — aprovado:** manter `certainty` como `fact`, `estimate`, `suggestion` e `confirmed`; `planned` pertence a `planning_status`. Prioridades são específicas por família; hospedagem preserva `recommended`, `alternative`, `less_suitable`, `reference` e `excluded`.
 
 ## 13. Gate de aceite
 
-Esta proposta só pode avançar para implementação depois de:
-- revisão e aprovação dos sete pontos da seção 12;
-- confirmação de que os campos editoriais cobrem as Skills de atrações, gastronomia, restaurantes e hospedagem;
-- fixtures e regras de validação revisadas;
-- verificação de que os contratos não conflitam com schemas já existentes;
-- definição do plano de compatibilidade/migração sem tocar na fonte original.
+O aceite dos sete pontos foi concedido. Para esta etapa, o gate exige schemas JSON Schema draft 2020-12, testes sintéticos cobrindo os 24 cenários, compatibilidade com os schemas existentes e preservação da fonte original. Os cenários entre registros (resolução de referências, faixas monetárias, cronologia, pernoites e vigência de evidências) ficam reservados à PR posterior de validadores semânticos; os testes estruturais não alegam validá-los.
 
-Após o aceite, a implementação deverá ser dividida em PRs pequenos: primeiro contratos/schemas e testes sintéticos; depois validadores semânticos; só então fixtures de migração isoladas. Nenhuma PR será mesclada sem autorização explícita.
+A execução aprovada está dividida em PRs pequenas: primeiro contratos/schemas e testes sintéticos; depois validadores semânticos; só então fixtures de migração isoladas. Nenhuma fixture extraída do roteiro real será criada nesta PR. Nenhuma PR será mesclada sem autorização explícita.
 
 ## 14. Referências internas consultadas
 

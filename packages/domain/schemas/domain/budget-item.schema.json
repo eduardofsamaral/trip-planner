@@ -8,7 +8,8 @@
     "id",
     "type",
     "label",
-    "amount",
+    "amount_min",
+    "amount_max",
     "currency",
     "cost_scope",
     "certainty"
@@ -24,7 +25,11 @@
       "type": "string",
       "minLength": 1
     },
-    "amount": {
+    "amount_min": {
+      "type": "number",
+      "minimum": 0
+    },
+    "amount_max": {
       "type": "number",
       "minimum": 0
     },
@@ -68,6 +73,13 @@
         "paid",
         "cancelled"
       ]
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "../common/reference.schema.json"
+      }
     }
-  }
+  },
+  "description": "amount_min e amount_max são valores por unidade de cost_scope; quantity é multiplicador explícito. A ordem da faixa é validada semanticamente."
 }

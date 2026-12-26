@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trip-planner.local/schemas/domain/editorial-content.schema.json",
+  "title": "EditorialContent",
+  "oneOf": [
+    {
+      "$ref": "editorial-attraction.schema.json"
+    },
+    {
+      "$ref": "editorial-food.schema.json"
+    },
+    {
+      "$ref": "editorial-restaurant.schema.json"
+    },
+    {
+      "$ref": "editorial-stay.schema.json"
+    },
+    {
+      "$ref": "editorial-city.schema.json"
+    }
+  ]
+}

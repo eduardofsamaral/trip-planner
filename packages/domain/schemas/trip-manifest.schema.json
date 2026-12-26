@@ -4,25 +4,102 @@
   "title": "Trip manifest",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schema_version", "trip_id", "title", "planning_status", "site_visibility", "origin", "destination", "return"],
+  "required": [
+    "schema_version",
+    "trip_id",
+    "title",
+    "planning_status",
+    "site_visibility",
+    "origin",
+    "destination",
+    "return"
+  ],
   "properties": {
-    "schema_version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
-    "trip_id": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
-    "title": { "type": "string", "minLength": 1 },
-    "planning_status": { "enum": ["wishlist", "research", "planned", "confirmed", "completed", "cancelled"] },
-    "site_visibility": { "enum": ["public", "withheld"] },
-    "origin": { "$ref": "common/reference.schema.json" },
-    "destination": { "$ref": "common/reference.schema.json" },
-    "return": { "$ref": "common/reference.schema.json" },
+    "schema_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "trip_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "planning_status": {
+      "enum": [
+        "wishlist",
+        "research",
+        "planned",
+        "confirmed",
+        "completed",
+        "cancelled"
+      ]
+    },
+    "site_visibility": {
+      "enum": [
+        "public",
+        "withheld"
+      ]
+    },
+    "origin": {
+      "$ref": "common/reference.schema.json"
+    },
+    "destination": {
+      "$ref": "common/reference.schema.json"
+    },
+    "return": {
+      "$ref": "common/reference.schema.json"
+    },
+    "media_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "scope",
+          "type",
+          "id"
+        ],
+        "properties": {
+          "scope": {
+            "enum": [
+              "shared",
+              "trip"
+            ]
+          },
+          "type": {
+            "const": "MediaUsage"
+          },
+          "id": {
+            "$ref": "common/id.schema.json"
+          }
+        }
+      }
+    },
     "travel_window": {
       "type": "object",
       "additionalProperties": false,
       "properties": {
-        "start": { "type": "string", "format": "date" },
-        "end": { "type": "string", "format": "date" },
-        "flexible": { "type": "boolean" }
+        "start": {
+          "type": "string",
+          "format": "date"
+        },
+        "end": {
+          "type": "string",
+          "format": "date"
+        },
+        "flexible": {
+          "type": "boolean"
+        }
       }
     },
-    "aggregates": { "type": "object", "additionalProperties": { "$ref": "common/reference.schema.json" } }
+    "aggregates": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "common/reference.schema.json"
+      }
+    }
   }
 }

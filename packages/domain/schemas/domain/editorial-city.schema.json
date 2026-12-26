@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trip-planner.local/schemas/domain/editorial-city.schema.json",
+  "title": "CityEditorial",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "type",
+    "title",
+    "subject_refs"
+  ],
+  "properties": {
+    "id": {
+      "$ref": "../common/id.schema.json"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string"
+    },
+    "media_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "scope",
+          "type",
+          "id"
+        ],
+        "properties": {
+          "scope": {
+            "enum": [
+              "shared",
+              "trip"
+            ]
+          },
+          "type": {
+            "const": "MediaUsage"
+          },
+          "id": {
+            "$ref": "../common/id.schema.json"
+          }
+        }
+      }
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "scope",
+          "type",
+          "id"
+        ],
+        "properties": {
+          "scope": {
+            "enum": [
+              "shared",
+              "trip"
+            ]
+          },
+          "type": {
+            "const": "Evidence"
+          },
+          "id": {
+            "$ref": "../common/id.schema.json"
+          }
+        }
+      }
+    },
+    "type": {
+      "const": "CityEditorial"
+    },
+    "subject_refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "scope",
+              "type",
+              "id"
+            ],
+            "properties": {
+              "scope": {
+                "enum": [
+                  "shared",
+                  "trip"
+                ]
+              },
+              "type": {
+                "const": "Place"
+              },
+              "id": {
+                "$ref": "../common/id.schema.json"
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "scope",
+              "type",
+              "id"
+            ],
+            "properties": {
+              "scope": {
+                "enum": [
+                  "shared",
+                  "trip"
+                ]
+              },
+              "type": {
+                "const": "VisitGroup"
+              },
+              "id": {
+                "$ref": "../common/id.schema.json"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "sections": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "cultural_identity": {
+          "type": "string"
+        },
+        "heritage": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "atmosphere": {
+          "type": "string"
+        },
+        "gastronomy": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "experiences": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "route_role": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

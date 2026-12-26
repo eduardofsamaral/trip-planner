@@ -1,0 +1,174 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trip-planner.local/schemas/domain/editorial-restaurant.schema.json",
+  "title": "RestaurantEditorial",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "type",
+    "title",
+    "subject_refs"
+  ],
+  "properties": {
+    "id": {
+      "$ref": "../common/id.schema.json"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string"
+    },
+    "media_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "scope",
+          "type",
+          "id"
+        ],
+        "properties": {
+          "scope": {
+            "enum": [
+              "shared",
+              "trip"
+            ]
+          },
+          "type": {
+            "const": "MediaUsage"
+          },
+          "id": {
+            "$ref": "../common/id.schema.json"
+          }
+        }
+      }
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "scope",
+          "type",
+          "id"
+        ],
+        "properties": {
+          "scope": {
+            "enum": [
+              "shared",
+              "trip"
+            ]
+          },
+          "type": {
+            "const": "Evidence"
+          },
+          "id": {
+            "$ref": "../common/id.schema.json"
+          }
+        }
+      }
+    },
+    "type": {
+      "const": "RestaurantEditorial"
+    },
+    "subject_refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "scope",
+              "type",
+              "id"
+            ],
+            "properties": {
+              "scope": {
+                "enum": [
+                  "shared",
+                  "trip"
+                ]
+              },
+              "type": {
+                "const": "Restaurant"
+              },
+              "id": {
+                "$ref": "../common/id.schema.json"
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "scope",
+              "type",
+              "id"
+            ],
+            "properties": {
+              "scope": {
+                "enum": [
+                  "shared",
+                  "trip"
+                ]
+              },
+              "type": {
+                "const": "Place"
+              },
+              "id": {
+                "$ref": "../common/id.schema.json"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "sections": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "context": {
+          "type": "string"
+        },
+        "specialties": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "price_range": {
+          "type": "string"
+        },
+        "opening_hours": {
+          "type": "string"
+        },
+        "payment_methods": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "location_access": {
+          "type": "string"
+        },
+        "suitability": {
+          "type": "string"
+        }
+      }
+    },
+    "classification": {
+      "enum": [
+        "recommended",
+        "alternative",
+        "less_suitable"
+      ]
+    }
+  }
+}

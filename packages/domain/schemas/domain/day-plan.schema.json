@@ -7,7 +7,8 @@
   "required": [
     "id",
     "type",
-    "day_number"
+    "day_number",
+    "entries"
   ],
   "properties": {
     "id": {
@@ -28,17 +29,125 @@
       "type": "string",
       "minLength": 1
     },
-    "activity_refs": {
+    "base_ref": {
+      "$ref": "../common/reference.schema.json"
+    },
+    "kind": {
+      "enum": [
+        "base",
+        "transit",
+        "excursion",
+        "rest",
+        "other"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string"
+    },
+    "entries": {
       "type": "array",
       "items": {
-        "$ref": "../common/reference.schema.json"
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "sequence",
+          "item_ref"
+        ],
+        "properties": {
+          "sequence": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "item_ref": {
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "scope",
+                  "type",
+                  "id"
+                ],
+                "properties": {
+                  "scope": {
+                    "enum": [
+                      "shared",
+                      "trip"
+                    ]
+                  },
+                  "type": {
+                    "const": "Activity"
+                  },
+                  "id": {
+                    "$ref": "../common/id.schema.json"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "scope",
+                  "type",
+                  "id"
+                ],
+                "properties": {
+                  "scope": {
+                    "enum": [
+                      "shared",
+                      "trip"
+                    ]
+                  },
+                  "type": {
+                    "const": "TransportLeg"
+                  },
+                  "id": {
+                    "$ref": "../common/id.schema.json"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "scope",
+                  "type",
+                  "id"
+                ],
+                "properties": {
+                  "scope": {
+                    "enum": [
+                      "shared",
+                      "trip"
+                    ]
+                  },
+                  "type": {
+                    "const": "Excursion"
+                  },
+                  "id": {
+                    "$ref": "../common/id.schema.json"
+                  }
+                }
+              }
+            ]
+          },
+          "window_start_local": {
+            "type": "string",
+            "format": "time"
+          },
+          "window_end_local": {
+            "type": "string",
+            "format": "time"
+          }
+        }
       }
     },
-    "transport_refs": {
-      "type": "array",
-      "items": {
-        "$ref": "../common/reference.schema.json"
-      }
+    "overnight_place": {
+      "$ref": "../common/reference.schema.json"
     },
     "is_rest_day": {
       "type": "boolean"
@@ -49,5 +158,6 @@
     "crosses_midnight": {
       "type": "boolean"
     }
-  }
+  },
+  "description": "entries é a única sequência cronológica do dia; sequência crescente e resolução de referências são verificadas semanticamente."
 }
