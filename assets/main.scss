@@ -1064,11 +1064,11 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   color: var(--ds-semantic-color-text-neutral);
   font-family: var(--ds-semantic-font-family-body);
   font-size: var(--ds-semantic-font-size-xs);
-  font-weight: var(--ds-semantic-font-weight-extrabold);
-  letter-spacing: var(--ds-semantic-letter-spacing-label);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+  letter-spacing: normal;
   line-height: var(--ds-semantic-line-height-compact);
   text-align: center;
-  text-transform: uppercase;
+  text-transform: capitalize;
   white-space: normal;
   overflow-wrap: anywhere;
   flex-wrap: wrap;
