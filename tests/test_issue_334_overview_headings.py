@@ -5,6 +5,8 @@ ROOT = Path(__file__).resolve().parents[1]
 EGYPT = ROOT / "trips" / "egito.md"
 MOROCCO = ROOT / "trips" / "marrocos.md"
 SKILL = ROOT / "docs" / "Skill_Apresentacao_Editorial_de_Roteiros.md"
+CITY_NAV = ROOT / "_includes" / "trip" / "city-navigation.html"
+GROUP_NAV = ROOT / "_includes" / "trip" / "visit-group-navigation.html"
 
 
 class TripOverviewHeadingTests(unittest.TestCase):
@@ -13,6 +15,8 @@ class TripOverviewHeadingTests(unittest.TestCase):
         cls.egypt = EGYPT.read_text(encoding="utf-8")
         cls.morocco = MOROCCO.read_text(encoding="utf-8")
         cls.skill = SKILL.read_text(encoding="utf-8")
+        cls.city_nav = CITY_NAV.read_text(encoding="utf-8")
+        cls.group_nav = GROUP_NAV.read_text(encoding="utf-8")
 
     def test_egypt_keeps_real_overview_content_without_generic_decision_wrapper(self):
         self.assertIn("## Visão geral da viagem", self.egypt)
@@ -35,12 +39,17 @@ class TripOverviewHeadingTests(unittest.TestCase):
         self.assertNotIn("## Visão geral da viagem", self.morocco)
         self.assertNotIn("### Época recomendada", self.morocco)
         self.assertNotIn(period, self.morocco)
-        self.assertIn("## Cidades-base e circuito", self.morocco)
+        self.assertIn("<h2>Cidades-base e circuito</h2>", self.group_nav)
+        self.assertEqual(self.group_nav.count("<h2>"), 1)
+        self.assertNotIn("## Cidades-base e circuito", self.morocco)
 
     def test_grouping_headings_reflect_route_types_with_consistent_naming(self):
-        self.assertIn("## Cidades-base", self.egypt)
+        self.assertIn("<h2>Cidades-base</h2>", self.city_nav)
+        self.assertEqual(self.city_nav.count("<h2>"), 1)
         self.assertNotIn("## Cidades-base e circuito", self.egypt)
-        self.assertIn("## Cidades-base e circuito", self.morocco)
+        self.assertIn("<h2>Cidades-base e circuito</h2>", self.group_nav)
+        self.assertEqual(self.group_nav.count("<h2>"), 1)
+        self.assertNotIn("## Cidades-base e circuito", self.morocco)
 
     def test_editorial_skill_defines_functional_not_literal_heading_parity(self):
         self.assertIn("A visão geral não exige um H2 próprio em todos os roteiros.", self.skill)

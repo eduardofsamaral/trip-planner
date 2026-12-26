@@ -40,6 +40,9 @@ class VisitGroupTabsTests(unittest.TestCase):
             self.assertIn(f'aria-labelledby="visit-groups-tab-{key}"', self.trip)
         self.assertIn('id="visit-groups"', self.nav)
         self.assertIn('label="Agrupamentos de visita"', self.nav)
+        self.assertIn("<h2>Cidades-base e circuito</h2>", self.nav)
+        self.assertEqual(self.nav.count("<h2>"), 1)
+        self.assertNotIn("## Cidades-base e circuito", self.trip)
 
     def test_city_and_circuit_share_chapter_pattern_but_keep_contextual_data(self):
         self.assertIn('variant="visit"', self.chapter)

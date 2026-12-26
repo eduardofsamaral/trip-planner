@@ -26,6 +26,9 @@ class TabsComponentContractTests(unittest.TestCase):
         self.assertIn("role=\"tablist\"", self.tabs)
         self.assertIn("components/tabs.html", self.city_nav)
         self.assertIn("Cidades-base turísticas", self.city_nav)
+        self.assertIn("<h2>Cidades-base</h2>", self.city_nav)
+        self.assertEqual(self.city_nav.count("<h2>"), 1)
+        self.assertNotIn("<h2>", self.tabs)
 
     def test_only_three_tourist_bases_are_tabs(self):
         self.assertEqual(self.trip.count('data-tab-panel='), 3)
