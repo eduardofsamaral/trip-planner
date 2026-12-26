@@ -183,3 +183,46 @@ def test_contrast_pairs_resolve_through_semantic_tokens_to_primitive_values():
     )
     for token in required:
         assert _resolve_token(token, tokens)
+
+def _selector_block(scss, selector):
+    match = re.search(
+        re.escape(selector) + r"\\s*\\{(?P<body>[^{}]*)\\}", scss
+    )
+    assert match, f"Missing component rule: {selector}"
+    return match.group("body")
+
+
+def test_chip_indicator_and_auxiliary_component_pairs_are_currently_consumed():
+    scss = SCSS_PATH.read_text(encoding="utf-8")
+    chip = _selector_block(scss, ".atlas-chip")
+    indicator = _selector_block(scss, ".atlas-indicator")
+    badge = _selector_block(scss, ".atlas-classification-badge")
+    alert = _selector_block(scss, ".atlas-alert")
+    highlight = _selector_block(scss, ".info-section--highlight")
+
+    assert "var(--ds-semantic-color-text-secondary)" in chip
+    assert "var(--ds-semantic-color-surface-card)" in chip
+    assert "var(--ds-semantic-color-text-primary)" in indicator
+    assert "var(--ds-semantic-color-surface-card)" in indicator
+    assert "var(--ds-semantic-color-text-neutral)" in badge
+    assert "var(--ds-semantic-color-surface-neutral)" in badge
+    assert "var(--ds-semantic-color-text-primary)" in alert
+    assert "var(--ds-semantic-color-surface-neutral)" in alert
+    assert "var(--ds-semantic-color-text-secondary)" in scss.split(
+        ".info-section--highlight .info-section__title", 1
+    )[1].split("}", 1)[0]
+    assert "var(--ds-semantic-color-surface-soft)" in highlight
+
+
+def test_focus_contrast_tokens_remain_in_visible_focus_rules():
+    scss = SCSS_PATH.read_text(encoding="utf-8")
+    focus_rules = [
+        body
+        for selector, body in re.findall(r"([^{}]+)\\{([^{}]*)\\}", scss)
+        if ":focus-visible" in selector
+    ]
+    combined = "\\n".join(focus_rules)
+    assert focus_rules, "Visible keyboard focus rules must remain present"
+    assert "var(--ds-semantic-color-accent)" in combined
+    assert "var(--ds-semantic-color-accent-strong)" in combined
+
