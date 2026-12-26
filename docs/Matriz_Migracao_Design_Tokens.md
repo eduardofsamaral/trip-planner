@@ -1,90 +1,101 @@
 # Matriz de migração — Design Tokens
 
- > **Estado:** matriz aprovada e em execução. A sequência foi aprovada antes da PR #238; os Lotes A–D foram concluídos nas PRs #238–#241, e o Lote E está em revisão nesta branch. A matriz não declara inventário exaustivo de cada declaração SCSS; registra decisões por papel visual e consumidor para orientar a migração sem substituições mecânicas.
+> **Estado: concluída.** Esta matriz registra as decisões e os resultados da migração de Design Tokens aprovada na issue #228. Os Lotes A–E foram integrados pelas PRs #238–#242. A validação visual responsiva foi concluída separadamente na issue #243; a PR #249 consolidou e validou o consumo de tokens em componentes de viagem. Este documento é registro técnico e referência de governança, não uma lista de tarefas ainda em execução.
 
-## 1. Regras de decisão
+A matriz orientou decisões por papel visual e consumidor. Não representa inventário exaustivo de cada declaração SCSS e não deve ser usada como autorização para substituições mecânicas.
+
+## 1. Princípios consolidados
 
 1. Componentes consomem tokens semânticos; valores-base ficam restritos à definição central de tokens.
-2. Reutilizar token existente quando a semântica coincidir. Não criar aliases redundantes.
-3. Criar token semântico novo somente quando houver papel recorrente e identificável em mais de um consumidor.
-4. Manter local a geometria que define uma composição específica (proporção de galeria, largura de mídia, grid, breakpoint e dimensões intrínsecas), sem transformar cada medida em token.
-5. Uma diferença de domínio não justifica, por si só, uma diferença visual. Os contratos aprovados de `Card`, `ListItemCard`, `HighlightCard`, `Chip` e `Indicator` prevalecem.
-6. Migrar em lotes pequenos e testar cada lote; não misturar mudança de semântica, conteúdo e aparência.
+2. Reutilizar token existente quando a intenção coincidir. Não criar aliases redundantes.
+3. Criar token semântico novo somente quando houver papel recorrente, identificável e consumidores que justifiquem sua existência.
+4. Manter local a geometria que define uma composição específica, como proporção de galeria, largura de mídia, grid, breakpoint e dimensões intrínsecas.
+5. Diferença de domínio não justifica, por si só, diferença visual. Os contratos de `Card`, `ListItemCard`, `HighlightCard`, `Chip` e `Indicator` permanecem distintos conforme suas funções.
+6. Migrar e validar em lotes pequenos, sem misturar mudança de semântica, conteúdo e aparência.
 
-## 2. Matriz tipográfica
+## 2. Matriz tipográfica — decisão implementada
 
-| Papel/consumidor | Situação observada na base | Destino | Ação |
-|---|---|---|---|
-| Família editorial/títulos | Manrope já definida em `--ds-semantic-font-family-display` | Token existente | Preservar; remover famílias locais apenas se não forem `inherit` nem fallback intencional |
-| Corpo/interface | `--ds-semantic-font-family-body` | Token existente | Aplicar aos componentes que ainda declaram família diretamente |
-| Título de capítulo | `--ds-semantic-font-size-heading-chapter` | Token existente | Aplicar fora do piloto do Egito após conferir hierarquia |
-| Título de seção | `--ds-semantic-font-size-heading-section` | Token existente | Aplicar aos headings equivalentes |
-| Sub-seção | `--ds-semantic-font-size-heading-subsection` | Token existente | Aplicar aos títulos de subseção equivalentes |
-| Título de card | `--ds-semantic-font-size-heading-card` | Token existente | Aplicar em `Card`, `ListItemCard` e `HighlightCard` conforme seus contratos |
-| Corpo e texto auxiliar | `--ds-semantic-font-size-body`, `-sm`, `-xs` | Tokens existentes, semântica a confirmar | Mapear por legibilidade e função, não pelo tamanho numérico isolado |
-| Peso | Literais recorrentes 500–800 | Propor `font-weight-regular/medium/semibold/bold/extrabold` semânticos, após validar consumidores | Criar tokens e migrar em lote |
-| Entrelinha | `--ds-semantic-line-height-tight/body` cobre apenas parte dos usos | Manter tight/body e propor `line-height-compact/relaxed` somente se os consumidores justificarem | Mapear títulos, corpo, notas e rótulos |
-| Tracking | Literais positivos/negativos associados a caixa alta e títulos | Tokens por papel tipográfico, não uma escala genérica | Propor `letter-spacing-label` e `letter-spacing-heading` apenas se a auditoria confirmar recorrência |
-
-## 3. Matriz de cor e estados
-
-| Papel/consumidor | Destino preferencial | Tratamento |
+| Papel | Token/decisão vigente | Regra de consumo |
 |---|---|---|
-| Texto primário/secundário | `--ds-semantic-color-text-primary/secondary` | Substituir literais equivalentes |
-| Superfície de página/card/suave | `--ds-semantic-color-surface-page/card/soft` | Substituir fundos equivalentes |
-| Borda sutil/forte/neutra | `--ds-semantic-color-border-subtle/strong/neutral` | Substituir bordas equivalentes |
-| Acento | `--ds-semantic-color-accent/accent-strong` | Aplicar conforme hierarquia de ação e destaque |
-| Estados informativos | Tokens semanticamente nomeados de neutral/info/success/warning | Completar pares de texto, superfície e borda; verificar estados críticos e cancelados antes de criar token |
-| Hero, placeholders e overlays de imagem | Tokens de superfície/overlay a definir se compartilhados | Não manter cores locais recorrentes sem papel; gradientes de composição podem continuar locais se exclusivos |
+| Família editorial e destaques | `--ds-semantic-font-family-display` (Manrope) | Títulos editoriais e destaques tipográficos. |
+| Corpo e interface | `--ds-semantic-font-family-body` | Texto funcional, interface e informação operacional; mantém fallback sem serifa nativo. |
+| Títulos por hierarquia | `--ds-semantic-font-size-heading-chapter/section/subsection/card` | Usar conforme a função semântica do título, sem escolher heading pela aparência. |
+| Escala compacta | `--ds-semantic-font-size-xs/sm/md/lg` | Usar quando o tamanho corresponder à escala; valores fluidos e dimensões intrínsecas justificadas podem permanecer explícitos. |
+| Pesos | `--ds-semantic-font-weight-regular/medium/semibold/bold/extrabold` | Usar os papéis funcionais existentes; não recriar pesos como literais recorrentes. |
+| Entrelinha | `--ds-semantic-line-height-tight/body/compact` | Títulos, leitura e rótulos/valores compactos, respectivamente. |
+| Tracking | `--ds-semantic-letter-spacing-label/emphasis` | Papéis documentados de rótulos e ênfase. Não aplicar tracking negativo a títulos editoriais. |
 
-## 4. Matriz de espaçamento, forma e efeitos
+Não há, nesta matriz, proposta pendente para criar tokens de peso, entrelinha ou tracking: esses papéis foram incluídos na implementação dos lotes. A consolidação da escala tipográfica por função e a conferência de seus consumidores reais permanecem uma atividade documental da issue #385, não uma migração de tokens presumida.
 
-| Propriedade | Situação | Destino/decisão |
+## 3. Matriz de cor e estados — decisão implementada
+
+| Papel | Destino vigente | Regra de consumo |
 |---|---|---|
-| `gap` | Escala semântica existente (`2xs` a `2xl`), mas consumidores ainda usam literais | Mapear por função: micro, compacto, padrão, seção e seção ampla; ampliar tokens apenas para valores recorrentes comprovados |
-| `padding` | Predominantemente decisões compostas de cada card/painel | Manter local quando parte do contrato de composição; criar token somente para padding compartilhado entre componentes |
-| `margin` | Mistura de ritmo editorial, separação entre seções e resets | Não tokenizar resets; mapear ritmo compartilhado para tokens de espaço, incluindo `2xl` para separação ampla de seção |
-| Raios | Tokens `sm/md/lg/pill` existentes e muitos literais | Substituir apenas equivalências intencionais; não equiparar automaticamente 9–18px |
-| Borda | `--ds-semantic-border-width` existente | Aplicar a espessuras compartilhadas; borda zero/none permanece regra estrutural |
-| Sombra | `--ds-semantic-shadow-card` existente | Reutilizar em elevação equivalente; `none` não é token |
-| Foco | Tokens de largura e offset existentes | Aplicar a todos os controles/disclosures; verificar contraste e foco visível |
-| Movimento | `--ds-semantic-motion-fast` existe, com transições ainda literais | Definir duração/easing semântico apenas após inventariar transições; respeitar `prefers-reduced-motion` |
-| Dimensões e breakpoints | Medidas de imagem, grid, ícones e breakpoints variam por composição | Permanecem no contrato/componente quando intrínsecas; padronizar somente dimensões realmente compartilhadas |
+| Texto principal/secundário | `--ds-semantic-color-text-primary/secondary` | Aplicar conforme hierarquia e legibilidade. |
+| Superfícies | `--ds-semantic-color-surface-page/card/soft` e papéis de estado | Não manter paletas locais equivalentes. |
+| Bordas | `--ds-semantic-color-border-subtle/strong/neutral` e papéis de estado | Distinguir borda decorativa de limite funcional. |
+| Acento | `--ds-semantic-color-accent/accent-strong` | Usar conforme identidade, ação e ênfase aprovadas. |
+| Estados | Pares semânticos neutral, info, success, warning, progress e danger | Texto, superfície e borda devem corresponder ao estado; cor não é o único sinal. |
+| Overlay e ênfase | Papéis semânticos específicos já catalogados | Não reintroduzir valores locais recorrentes nem criar aliases redundantes. |
 
-## 5. Contratos e consumidores prioritários
+A existência dos pares semânticos e de verificações de contraste não significa que toda combinação efetivamente usada esteja hoje coberta por cálculo automatizado sobre os valores CSS. Essa limitação está explicitada na seção 6 e será tratada na etapa de acessibilidade da issue #385.
 
-| Ordem | Consumidores | Resultado esperado |
-|---:|---|---|
-| 1 | `Chip` em comida, restaurante e hospedagem | Uma única linguagem visual e tokens tipográficos/geométricos comuns |
-| 2 | `Indicator` em atrações | Preservar formato estruturado distinto de Chip, usando tokens semânticos |
-| 3 | `Card` de restaurante e hospedagem | Mesmo contrato visual-base, com diferenças de conteúdo sem duplicar valores |
-| 4 | `ListItemCard` e `HighlightCard` | Hierarquia tipográfica e superfícies coerentes, preservando suas funções distintas |
-| 5 | `InfoSection` | Tokenizar título, texto, borda, superfície e ritmo sem alterar os layouts `stack/inline` |
-| 6 | Componentes gerais (hero, catálogo, timeline, transporte, região, alertas, visto e preparação prática) | Consumir papéis semânticos sem confundir status, prioridade, fato e severidade |
+## 4. Matriz de espaçamento, forma e efeitos — decisão implementada
 
-## 6. Validação obrigatória por lote
+| Propriedade | Decisão vigente | Limite |
+|---|---|---|
+| Espaçamento | Escala semântica de `2xs` a `xl` | Mapear por intenção; não pressupor um token `2xl` nem criar escala paralela. |
+| Padding e margin | Usar tokens quando expressarem ritmo compartilhado | Manter composição, resets e espaçamentos intrínsecos locais quando justificados. |
+| Raios | `--ds-semantic-radius-sm/md/lg/pill` | Escolher pela intenção do contorno; não equiparar valores apenas por proximidade numérica. |
+| Borda | `--ds-semantic-border-width` | Borda zero/ausência de borda continua sendo decisão estrutural. |
+| Sombra | `--ds-semantic-shadow-card` | Reutilizar somente em elevação equivalente. |
+| Foco | `--ds-semantic-focus-width/offset` e cor semântica de foco | Foco visível, sem clipping e com contraste adequado. |
+| Movimento | `--ds-semantic-motion-fast` e regra global de `prefers-reduced-motion` | Novos papéis só quando houver recorrência demonstrada. |
+| Dimensões e breakpoints | Contratos locais de composição e breakpoints documentados | Proporções de mídia, grids e dimensões particulares não são tokenizadas automaticamente. |
 
-- Testes estruturais: componentes não reintroduzem valores locais quando existe token semântico correspondente.
-- Testes de contrato: variantes, conteúdo opcional, hierarquia de headings e estados permanecem válidos.
-- Contraste: medir pares reais de texto/fundo, incluindo chips, indicadores, estados, bordas e foco; registrar razão e critério WCAG.
-- Responsividade: conferir desktop e larguras representativas de tablet/mobile, além de textos longos e ausência de clipping.
-- Tipografia: conferir Manrope carregada e fallback do sistema.
-- Movimento: verificar `prefers-reduced-motion`.
-- Inspeção visual em navegador deve ser registrada separadamente; CI não substitui essa inspeção.
+## 5. Consumidores migrados
 
-## 7. Sequência fechada de execução
+| Grupo | Resultado registrado |
+|---|---|
+| `Chip` | Contrato visual compartilhado e tokens semânticos; conteúdo e regras de domínio permanecem nos consumidores. |
+| `Indicator` | Contrato distinto de Chip, com estrutura informativa própria e tokens semânticos. |
+| `InfoSection` | Tipografia, superfície, borda e ritmo alinhados aos tokens, preservando variantes e composição. |
+| Cards de domínio | `Card`, `ListItemCard` e `HighlightCard` migrados conforme responsabilidades distintas. |
+| Componentes gerais | Padrões gerais e componentes de viagem migrados nos lotes A–E; a PR #249 fez consolidação adicional de consumidores. |
 
-1. **Lote A — tokens tipográficos funcionais:** completar papéis de peso/entrelinha/tracking aprovados e migrar primeiro Chip, Indicator e InfoSection.
-2. **Lote B — forma e ritmo:** aplicar escala semântica de raios e gaps aos mesmos componentes; preservar composição local justificada.
-3. **Lote C — cores/estados e contraste:** completar pares semânticos e medir contraste antes de migrar estados gerais.
-4. **Lote D — cards de domínio:** migrar Card, ListItemCard e HighlightCard conforme a taxonomia aprovada.
-5. **Lote E — componentes gerais e documentação/Skills:** migrar padrões restantes e reconciliar toda a documentação.
-6. **Fechamento:** testes de regressão, inspeção visual desktop/mobile e registro de evidências.
+A migração não autoriza unificar estruturas HTML, conteúdo ou regras de domínio apenas porque componentes compartilham valores visuais.
 
-Cada lote deve terminar com PR verificável. Não reabrir a auditoria geral a cada lote: só retornar à matriz se surgir conflito concreto, registrando o conflito e sua resolução.
+## 6. Validação e evidências
 
-## 8. Limites conhecidos
+- **Migração por lotes:** PRs #238–#242 integraram os Lotes A–E. O Lote E não está em revisão; está concluído.
+- **Validação visual responsiva:** issue #243 encerrada após infraestrutura Playwright na PR #244, com oito cenários em desktop, tablet, mobile e mobile estreito, sem falhas reportadas, e revisão visual humana aprovada.
+- **Consolidação posterior:** PR #249 registrou 24 testes aprovados e nenhuma falha nos viewports cobertos (desktop, tablet, mobile e mobile estreito), além de evidências visuais.
+- **Fiscalização de tokens:** `scripts/validate_design_tokens.py` e seus testes verificam novas declarações e consumo de tokens no escopo coberto pela CI. O inventário em modo `--report` é diagnóstico do legado, não aprovação automática.
+- **Contraste:** há testes e razões de contraste registradas, mas o teste `test_lote_c_contrast_pairs_meet_wcag_aa_for_normal_text` ainda compara valores numéricos fixos; não calcula a razão diretamente dos valores efetivos dos tokens CSS. Portanto, não comprova por si só que alterações futuras nos tokens preservem o contraste. Fortalecer essa medição é trabalho remanescente da issue #385.
+- **Regressões futuras:** qualquer alteração posterior de tokens ou componentes deve ser validada no escopo afetado, incluindo navegador e revisão visual quando houver impacto perceptível. Isso não reabre a validação inicial concluída na #243.
 
-A triagem sintática feita em `assets/main.scss` encontrou declarações locais relevantes de tamanho/peso/entrelinha, espaçamento, raios, sombras e transições. Como a contagem simples não captura propriedades agrupadas na mesma linha nem todas as regras aninhadas, ela não deve ser apresentada como inventário exaustivo. A migração deve usar busca por propriedade e revisão dos consumidores em cada lote.
+## 7. Sequência executada
 
-**Estado de aprovação:** matriz e sequência aprovadas; alterações estruturais são executadas por lote, em PRs verificáveis. A inspeção visual em navegador e o fechamento dos critérios de validação permanecem etapas obrigatórias.
+| Lote | Escopo | Registro |
+|---|---|---|
+| A | Papéis tipográficos funcionais | PR #238 |
+| B | Forma e ritmo | PR #239 |
+| C | Cores, estados e verificações de contraste existentes | PR #240 |
+| D | Cards de domínio | PR #241 |
+| E | Componentes gerais, documentação e Skills | PR #242 |
+| Validação responsiva | Cenários Playwright e revisão visual humana | PR #244 / issue #243 |
+| Consolidação de consumidores | Auditoria e validação adicional de componentes | PR #249 |
+
+**Estado da sequência: concluída.** Não reabrir a migração geral da #228 nem repetir lotes sem conflito concreto ou regressão demonstrada.
+
+## 8. Limites e uso futuro desta matriz
+
+A triagem sintática original de `assets/main.scss` não foi um inventário exaustivo: contagens simples não capturam todas as propriedades agrupadas na mesma linha nem todas as regras aninhadas. A matriz registra decisões e resultados da migração, não certifica ausência absoluta de valores locais no repositório.
+
+Para novas mudanças, usar esta matriz como referência histórica e consultar o catálogo vigente em [Design Tokens — Sistema Visual](./Design_Tokens.md), a [Skill — Sistema de Design](./Skill_Sistema_de_Design.md) e os contratos dos componentes. Uma ocorrência residual deve ser avaliada no seu contexto; não presumir que toda geometria local é uma violação nem que a existência de uma referência antiga exige uma nova migração geral.
+
+---
+
+**Histórico**
+- **Conclusão — 26/12/2026:** reconciliado o estado da matriz com os Lotes A–E integrados, a validação responsiva concluída na #243 e a consolidação da PR #249. Registrada como pendência separada a medição automatizada de contraste a partir dos valores CSS efetivos (#385).
+- **Versão inicial:** matriz de decisão aprovada para orientar a migração de tokens executada nas PRs #238–#242.
