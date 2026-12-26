@@ -6,7 +6,7 @@ permalink: /metodo/sistema-de-design/
 
 # Skill — Sistema de Design
 
-**Versão:** 2.8  
+**Versão:** 2.9  
 **Projeto:** Planejador de Viagens  
 **Escopo:** governança da linguagem visual, tokens, temas, componentes visuais e validação da interface publicada.
 
@@ -482,7 +482,7 @@ O contrato visual deve manter alinhamento central, espaçamento interno consiste
 - Warning usa tokens semânticos warning; critical usa tokens semânticos danger. Não usar cor como único indicador.
 
 - `VisaCard` (condições de entrada e visto) usa `InfoSection` para modalidade, custo, validade e documentos; o ícone é resolvido pelo domínio `visa`, sem repetição entre os quatro fatos do mesmo cartão.
-- O estado do visto é semântico e explícito nos dados (`status_state`): `success` para dispensa/isenção confirmada, `progress` para processo ainda não solicitado ou em andamento, `warning` apenas quando houver pendência ou condição que exija atenção e `neutral` como fallback. Não inferir severidade apenas pela presença de palavras como “visto” ou “solicitação”; não usar warning para uma informação positiva.
+- A exigência de entrada é semântica e explícita nos dados (`requirement_state`): `required`, `exempt`, `conditional` ou `unconfirmed`. O VisaCard comunica a regra aplicável ao viajante brasileiro, não o andamento de solicitação ou emissão individual. O componente mapeia `required` para “Visto obrigatório” (warning), `exempt` para “Dispensa de visto” (positive), `conditional` para “Verificar condições de visto” (warning) e `unconfirmed` para “Exigência não confirmada” (neutral). Não usar `status_state`, `success/progress/warning/neutral` como API de domínio do visto, nem inferir a exigência pela redação livre.
 **InfoSection**
 - API permitida: `title` e `content_html` obrigatórios; `icon_src` opcional e decorativo; `title_tag` limitado a `p` ou headings `h2`–`h6`; `content_layout` limitado a `stack` (padrão) ou `inline`; `variant` limitado a `default` (padrão) ou `highlight`; `modifier` opcional para classe de composição do domínio.
 - O componente não aceita classes independentes para título e conteúdo. Tipografia, espaçamento, cabeçalho e slot pertencem ao contrato visual compartilhado; os consumidores estilizam apenas o contexto por meio de `modifier`.
