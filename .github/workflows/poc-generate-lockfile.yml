@@ -3,13 +3,14 @@ name: Temporary PoC lockfile generation
 on:
   push:
     branches: [poc/egypt-architecture]
+    paths:
+      - ".github/workflows/poc-generate-lockfile.yml"
 
 permissions:
   contents: write
 
 jobs:
   generate-lockfile:
-    if: ${{ hashFiles('packages/domain/package-lock.json') == '' }}
     runs-on: ubuntu-latest
     defaults:
       run:
