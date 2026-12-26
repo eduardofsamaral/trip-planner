@@ -181,7 +181,7 @@
       "version": "1.0",
       "selector": {
         "kind": "node",
-        "value": "body[2]"
+        "value": "body[4]"
       },
       "classification": "presentation-markup",
       "review_state": "preserved-editorial"
@@ -191,7 +191,7 @@
       "version": "1.0",
       "selector": {
         "kind": "node",
-        "value": "body[2].children[0]"
+        "value": "body[4].children[0]"
       },
       "classification": "structured-data",
       "review_state": "approved-manually",
@@ -262,7 +262,7 @@
       "version": "1.0",
       "selector": {
         "kind": "node",
-        "value": "body[2].children[1]"
+        "value": "body[4].children[1]"
       },
       "classification": "editorial-narrative",
       "review_state": "preserved-editorial",
