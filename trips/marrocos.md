@@ -1009,7 +1009,7 @@ Tajines de cordeiro/frango e legumes, pão assado localmente, cuscuz e chá são
 ##### Madraça Al-Attarine — Fez
 
 {% capture mar_exp_10_caption %}
-Foto: autor identificado na página do Wikimedia Commons — <a href="https://commons.wikimedia.org/wiki/File:Al-Attarine_Madrasa,_Fez.jpg" target="_blank" rel="noopener noreferrer">origem, autoria e licença</a>.
+Foto: Aminkael, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Al-Attarine_Madrasa,_Fez.jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
 {% endcapture %}
 {% capture mar_exp_10_intro %}
 Construída entre 1323 e 1325 durante o período merínida, a madraça fica junto ao souk Attarine e ao complexo de Al Quaraouiyine. É uma visita de arquitetura e história da educação, marcada pela composição compacta do pátio e pela riqueza dos trabalhos artesanais.
