@@ -1874,7 +1874,7 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 - [Marrakech → Essaouira (opcional)](https://www.google.com/maps/dir/?api=1&origin=Marrakech%2C%20Morocco&destination=Essaouira%2C%20Morocco&travelmode=driving)
 
 ### Transportes
-A logística ideal combina **transfer/operador com motorista no circuito Marrakech–Saara–Fez e trem ONCF entre Fez, Rabat e Casablanca**. Não vale alugar carro apenas para o circuito se a preferência for não dirigir em estradas montanhosas e longas; o operador deve fazer a travessia em sentido único e terminar em Fez.
+Esta seção apresenta o resumo da rota, os voos internacionais e os deslocamentos entre cidades-base. O transporte local e os bate-voltas vinculados a uma cidade-base permanecem no painel dessa base; a logística e as alternativas próprias de um circuito itinerante ficam no painel do circuito. O resumo sintetiza a sequência principal; as fichas abaixo detalham os deslocamentos interurbanos entre bases. Tempos e modalidades são referências de planejamento, não horários ou serviços confirmados; custos e condições devem ser reconfirmados antes da contratação.
 
 {% include trip/transport-summary.html summary=page.transport_summary %}
 
@@ -1888,29 +1888,6 @@ A logística ideal combina **transfer/operador com motorista no circuito Marrake
 **Fontes de malha consultadas em 18/12/2026:** [REC–RAK · FlightConnections](https://www.flightconnections.com/flights-from-rec-to-rak); [CMN–REC · FlightConnections](https://www.flightconnections.com/flights-from-cmn-to-rec); [REC–RAK · KAYAK](https://www.kayak.com.br/voos/Recife-Guararapes-Intl-REC/Marrakech-Menara-RAK). Reconfirmar frequência, companhia operadora, horários e preço quando as datas de outubro/2027 forem definidas.
 
 #### Deslocamentos entre cidades-base
-
-O transporte urbano permanece nas fichas de cada cidade-base; as excursões de um dia, como Meknes/Volubilis, permanecem no painel da cidade de origem.
-
-<div class="transport-card" markdown="1">
-  <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚙</span><div><h5>Marrakech → Fez via Alto Atlas e Saara</h5><span class="transport-card__subtitle">Travessia itinerante de cinco dias e quatro noites</span></div><span class="transport-card__status">Em avaliação</span></div>
-  <div class="transport-options" aria-label="Alternativas para a travessia Marrakech–Fez">
-    <article class="transport-option transport-option--preferred">
-      <div class="transport-option__top"><strong>Excursão compartilhada com operador</strong>{% include components/classification-badge.html label="Opção principal" tone="positive" class="transport-option__tag" %}</div>
-      <div class="transport-option__duration">5 dias · 4 noites</div>
-      <p>É a hipótese-base do orçamento e permite concluir a travessia em sentido único, com chegada a Fez. Ainda falta selecionar operador e confirmar por escrito lotação, veículo, bagagem, quatro hospedagens, refeições, inclusões, banheiro privativo e política de cancelamento.</p>
-    </article>
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Veículo privado com motorista</strong>{% include components/classification-badge.html label="Alternativa viável" tone="info" class="transport-option__tag" %}</div>
-      <div class="transport-option__duration">5 dias · 4 noites</div>
-      <p>Permite ajustar paradas e ritmo, mantendo o percurso até Fez. A referência de preço encontrada é significativamente superior à opção compartilhada; confirmar disponibilidade, categoria do veículo, inclusões e custo final para duas pessoas.</p>
-    </article>
-    <article class="transport-option">
-      <div class="transport-option__top"><strong>Carro alugado ou transporte público por trechos</strong>{% include components/classification-badge.html label="Uso condicionado" tone="warning" class="transport-option__tag" %}</div>
-      <p>Dirigir exige conforto com estradas montanhosas, longas distâncias e condução local. O transporte público não oferece uma ligação única que reproduza a sequência Atlas–Saara–Fez; combinar ônibus e táxis por trechos aumenta a complexidade e não deve ser tratado como equivalente ao circuito organizado.</p>
-    </article>
-  </div>
-  <p class="transport-card__note"><strong>Recomendação de planejamento:</strong> manter a excursão compartilhada como premissa econômica, sem tratá-la como reserva. Solicitar propostas comparáveis para cinco dias/quatro noites e confirmar que o operador termina em Fez, sem retorno a Marrakech.</p>
-</div>
 
 <div class="transport-card" markdown="1">
   <div class="transport-card__heading"><span class="transport-card__icon" aria-hidden="true">🚆</span><div><h5>Fez → Rabat</h5><span class="transport-card__subtitle">Deslocamento ferroviário entre cidades-base</span></div></div>

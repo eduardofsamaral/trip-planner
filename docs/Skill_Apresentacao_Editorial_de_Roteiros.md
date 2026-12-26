@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 5.98
+**Versão:** 5.99
 
 ## Contrato universal — aplicação obrigatória em todos os roteiros
 
@@ -1036,6 +1036,10 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - Abrir a seção com um **resumo compacto do percurso**, antes das fichas. O resumo deve mostrar apenas a sequência principal de deslocamentos entre origem, cidades-base e retorno, com ícones de modalidade, origem/destino e situação curta. Excursões opcionais não entram na linha principal; podem ser identificadas à parte.
 - O resumo é uma síntese de leitura rápida, não substitui os conectores entre cidades-base nem as informações detalhadas. Evitar repetir descrições, tempos e alertas no resumo.
 - Em seguida, apresentar **fichas de transporte** agrupadas por função: voos internacionais; deslocamentos entre bases; excursões e deslocamentos especiais; prioridades de contratação/reconfirmação. Não repetir transporte local nesta seção transversal: ele pertence à cidade-base correspondente.
+- Quando houver circuito itinerante entre cidades-base, manter a comparação de operador, veículo, etapas, pernoites e condições no painel do próprio circuito, sob o heading funcional “Transporte do circuito”. O `TransportSummary` pode sintetizar essa travessia na sequência principal.
+- A subseção transversal “Deslocamentos entre cidades-base” deve conter apenas ligações interurbanas entre bases. Não duplicar nela a ficha de transporte do circuito, mesmo quando o circuito conecte a cidade de saída à cidade de chegada.
+- Transporte urbano e bate-voltas de uma base permanecem nos painéis da cidade de origem. Não criar parágrafo transversal apenas para explicar essa alocação; a introdução de “Transportes” deve ser concisa e comum aos pilotos.
+- “Contratação e reconfirmação” mantém o mesmo título e nível nos roteiros. O checklist é específico ao destino e consolida ações pendentes de voos, transportes interurbanos, circuitos, operadores e serviços locais; não repete a comparação de modais nem transforma hipóteses em reservas.
 - Cada ficha deve identificar claramente o trecho ou área, modalidade, situação e recomendação quando sustentada. Incluir duração e custo somente quando pesquisados; distinguir tempo embarcado de tempo porta a porta.
 - Comparar alternativas em tabela compacta apenas quando houver opções reais e relevantes. Usar critérios pertinentes ao trecho: duração total, custo, conforto, frequência, bagagem, terminais, flexibilidade e risco de conexão. Não criar comparações artificiais.
 - Para trechos com várias modalidades, usar blocos comparativos empilhados: modalidade em destaque, duração em evidência tipográfica, avaliação curta e tag discreta apenas na alternativa preferencial. A recomendação deve ser justificada no próprio bloco ou em nota imediatamente abaixo.
@@ -1750,3 +1754,10 @@ A revisão editorial deve conferir título + tag + descrição como uma unidade.
 ### ClassificationBadge — migração dos consumidores
 
 FoodCard, StayCard e TransportOption usam o componente compartilhado para apresentar rótulos já resolvidos pelo domínio. RestaurantCard não apresenta badge de evidência. Em transporte, usar apenas o prefixo canônico da categoria (sem complemento após “ · ”); justificativa e condição ficam no texto descritivo. A categoria e o rótulo devem corresponder; somente preferred mantém superfície de card diferenciada.
+
+
+### 5.99 — 25/12/2026: separação entre circuito itinerante e deslocamentos entre bases
+
+- O detalhamento de transporte/operador de um circuito itinerante permanece no painel do circuito, mesmo quando liga duas cidades-base; o resumo da rota pode sintetizar a travessia sem duplicar a ficha.
+- “Deslocamentos entre cidades-base” reúne somente ligações interurbanas entre bases. Transporte urbano e bate-voltas permanecem nos painéis de origem.
+- “Contratação e reconfirmação” mantém título e nível canônicos, com checklist específico ao destino e sem repetir comparações de transporte.

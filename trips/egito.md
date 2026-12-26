@@ -2037,7 +2037,7 @@ Os mapas representam os grupos efetivamente considerados. São referências visu
 
 ### Transportes
 
-Esta seção reúne voos internacionais, deslocamentos entre cidades-base, conexões e excursões especiais. A mobilidade urbana de Cairo/Gizé, Aswan e Luxor está detalhada nas respectivas cidades-base. Os tempos e as modalidades abaixo são referências de planejamento, não horários ou serviços confirmados; os custos por trecho ainda precisam ser cotados para as datas escolhidas.
+Esta seção apresenta o resumo da rota, os voos internacionais e os deslocamentos entre cidades-base. O transporte local e os bate-voltas vinculados a uma cidade-base permanecem no painel dessa base; a logística e as alternativas próprias de um circuito itinerante ficam no painel do circuito. O resumo sintetiza a sequência principal; as fichas abaixo detalham os deslocamentos interurbanos entre bases. Tempos e modalidades são referências de planejamento, não horários ou serviços confirmados; custos e condições devem ser reconfirmados antes da contratação.
 
 {% include trip/transport-summary.html summary=page.transport_summary %}
 

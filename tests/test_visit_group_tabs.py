@@ -78,7 +78,7 @@ class VisitGroupTabsTests(unittest.TestCase):
             self.assertIn("#### Transporte local", panel, city)
             self.assertIn('class="transport-card"', panel, city)
         fes = panels["Fez"]
-        self.assertEqual(self.trip.count('class="transport-card"'), 8)
+        self.assertEqual(self.trip.count('class="transport-card"'), 7)
         circuit = self.panel("atlas-sahara", "fes")
         self.assertIn("#### Transporte do circuito", circuit)
         self.assertIn('class="transport-card"', circuit)
@@ -340,7 +340,7 @@ class VisitGroupTabsTests(unittest.TestCase):
 
     def test_transport_cards_cover_local_circuit_and_intercity_decision_fields(self):
         cards = re.findall(r'<div class="transport-card"[\\s\\S]*?</div>\\s*</div>', self.trip)
-        self.assertEqual(self.trip.count('class="transport-card"'), 8)
+        self.assertEqual(self.trip.count('class="transport-card"'), 7)
         for title in (
             "Marrakech — circulação urbana e chegada",
             "Marrakech → Fez via Alto Atlas e Saara",
@@ -369,13 +369,10 @@ class VisitGroupTabsTests(unittest.TestCase):
             else len(self.trip)
         )
         section = self.trip[start:end]
-        for route in (
-            "Marrakech → Fez via Alto Atlas e Saara",
-            "Fez → Rabat",
-            "Rabat → Casablanca",
-        ):
+        for route in ("Fez → Rabat", "Rabat → Casablanca"):
             self.assertIn(route, section)
-        self.assertEqual(section.count('class="transport-card"'), 3)
+        self.assertNotIn("Marrakech → Fez via Alto Atlas e Saara", section)
+        self.assertEqual(section.count('class="transport-card"'), 2)
         self.assertNotIn("| Trecho | Modal-base | Alternativas |", section)
         self.assertIn("Trem ONCF direto", section)
         self.assertIn("Ônibus CTM", section)

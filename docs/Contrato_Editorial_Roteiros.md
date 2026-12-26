@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 2.5  
+**Versão:** 2.6  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -269,6 +269,8 @@ A localização é determinada pelo alcance operacional e pela decisão do viaja
 - rotina, serviços, bairros, hospedagem ou transporte urbano → cidade-base;
 - etapa, pernoite, alimentação ou transporte próprio de travessia → circuito itinerante;
 - conjunto de localidades sem base dominante → agrupamento regional;
+
+Quando um circuito itinerante conecta duas cidades-base, sua travessia não deve ser reclassificada como deslocamento interurbano simples. A comparação de operador, veículo, etapas, pernoites e condições operacionais permanece no painel do circuito. O `TransportSummary` pode sintetizar a travessia na sequência principal, mas a ficha detalhada não deve ser duplicada em “Deslocamentos entre cidades-base”, que reúne somente ligações interurbanas entre bases.
 - comparação que atravessa bases/etapas ou requisito comum a toda a viagem → planejamento transversal;
 - sequência geográfica, calendário e execução porta a porta → Planejamento da viagem;
 - consolidação de custos → Orçamento;
@@ -348,6 +350,8 @@ A Skill de Gastronomia governa pesquisa, campos, evidência e componentes; este 
 
 ### 4.5 Transportes
 
+- Na seção transversal “Transportes”, a subseção “Deslocamentos entre cidades-base” reúne somente ligações interurbanas entre bases. Transporte urbano e bate-voltas vinculados a uma base permanecem no painel de origem; a logística e a comparação de operador/veículo de um circuito itinerante permanecem no painel do circuito. O `TransportSummary` pode resumir a travessia na rota principal, sem duplicar a ficha detalhada.
+- “Contratação e reconfirmação” é o título canônico do checklist transversal de ações pendentes. Seu conteúdo varia conforme o destino e pode reunir emissão de voos, contratação de circuito/operador, compra de bilhetes e reconfirmação de serviços. Deve consolidar ações e dependências sem repetir a comparação completa das alternativas nem sugerir reserva confirmada.
 - Organizar a análise por trecho: origem/destino, alternativas, duração porta a porta, custo, conforto, frequência, conexões e riscos.
 - Distinguir visualmente a opção preferencial, as alternativas viáveis, as alternativas condicionais/em avaliação e as etiquetas meramente informativas. A categoria deve ser explícita na marcação semântica, não inferida pelo texto; somente a opção efetivamente recomendada recebe o fundo de destaque do card.
 - **Vocabulário controlado das classificações de transporte:** usar somente os rótulos canônicos “Opção principal”, “Alternativa viável”, “Uso condicionado” e “Informativo”, correspondentes às classes `preferred`, `alternative`, `conditional` e `informational`. Não acrescentar complemento após “ · ”: a função, vantagem e condição pertencem ao texto descritivo da opção. A classe HTML é a autoridade da categoria; nunca inferir a classe pelo texto.
