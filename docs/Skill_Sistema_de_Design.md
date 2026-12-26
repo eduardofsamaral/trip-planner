@@ -122,16 +122,23 @@ Não codificar nomes de temas nos tokens semânticos. Não criar token cujo nome
 
 ## 5. Tipografia
 
-A tipografia deve ser definida por função e hierarquia, não por ajustes arbitrários em cada seletor.
+A tipografia é definida por função e hierarquia, não por ajustes arbitrários em cada seletor.
 
-- Na implementação atual, `--ds-semantic-font-family-display` representa Manrope para títulos editoriais e destaques, e `--ds-semantic-font-family-body` representa a família funcional sem serifa para corpo, interface e informação operacional.
-- Os prefixos `--atlas-*` pertencem à nomenclatura histórica da implementação, não à nomenclatura-alvo. A migração geral de tokens aprovada na Issue #228 foi concluída nos Lotes A–E (#238–#242). Não tratar a issue encerrada como tarefa de migração ainda pendente; referências históricas ou residuais devem ser avaliadas no escopo concreto em que forem encontradas, sem renomeação automática nem aliases redundantes.
-- Escalas de tamanho, pesos e entrelinhas devem ser centralizados quando houver intenção recorrente.
-- Tamanhos fluidos e dimensões tipográficas intrínsecas de um componente podem permanecer locais quando justificadas.
-- Não criar tokens para cada combinação isolada de peso e tamanho.
+- A fonte normativa dos valores implementados é a seção **Tipografia** de `docs/Design_Tokens.md`; a implementação efetiva permanece em `assets/main.scss`, bloco `:root`.
+- A especificação distingue famílias, escala de tamanhos, entrelinhas, pesos, tracking, consumidores reais e valores locais. Não inferir cobertura integral a partir da existência dos tokens.
+- `--ds-semantic-font-family-display` representa Manrope para títulos editoriais e destaques; `--ds-semantic-font-family-body` representa a pilha sem serifa funcional para corpo, interface e informação operacional.
+- Escalas de tamanho, pesos, entrelinhas e tracking devem ser centralizados quando houver intenção recorrente e consumidores identificáveis.
+- Tamanhos fluidos, métricas, tabelas, controles e dimensões tipográficas intrínsecas de componentes podem permanecer locais quando sua função e comportamento justificarem a exceção.
+- Valores locais existentes não devem ser convertidos automaticamente para o token numericamente mais próximo. Pesos intermediários, tamanhos e entrelinhas exigem avaliação de hierarquia, densidade, legibilidade e cascata.
+- Não criar tokens para cada combinação isolada de peso e tamanho, nem manter tokens sem consumidor apenas por antecipação. Baixa frequência de uso deve ser registrada e avaliada no contexto.
 - Não alterar a hierarquia semântica dos headings apenas para obter aparência visual.
-- O padrão do Egito é a referência vigente; não manter exceções antigas de outros roteiros como requisito permanente.
+- A regra vigente para títulos editoriais é `letter-spacing: normal`; exceções documentadas e tracking positivo de rótulos permanecem restritos às funções descritas no catálogo.
+- O padrão do Egito é a referência visual vigente; não manter exceções antigas de outros roteiros como requisito permanente.
 
+A revisão tipográfica deve consultar consumidores reais e distinguir três estados: token implementado, valor local justificado e lacuna/inconsistência a avaliar. Testes de presença/consumo de tokens não demonstram, isoladamente, que todo o legado esteja tokenizado ou visualmente equivalente.
+
+Qualquer alteração tipográfica deve ser validada em desktop, tablet, mobile e mobile estreito, verificando quebras, colisões, legibilidade e paridade entre roteiros-piloto. A atualização da especificação, por si só, não autoriza migração visual em massa.
+ 
 ## 6. Documentação de componentes e padrões
 
 O sistema deve documentar componentes e padrões de interface por meio de contratos claros, sem tornar esta Skill dependente de um produto, domínio ou biblioteca específica.
