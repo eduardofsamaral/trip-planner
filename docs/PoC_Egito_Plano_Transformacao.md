@@ -68,9 +68,10 @@ O localizador deve combinar o que estiver disponível: JSON Pointer para front m
 - Analisar o corpo como documento híbrido Markdown/HTML.
 - Preservar tabelas, listas, links, imagens, atributos relevantes, `details/summary`, blocos editoriais e marcadores de publicação.
 - Não usar headings, regex ou texto visível como única fonte para inferir entidades e relações.
-- Não escolher nesta etapa uma biblioteca/parser definitivo: essa escolha depende do inventário completo dos consumidores e dos requisitos de preservação.
+- A pipeline padronizada foi escolhida e implementada na PoC: `remark-parse`, `remark-gfm`, `remark-frontmatter`, `remark-rehype`, `rehype-raw` e `yaml`. A especificação e as limitações estão em `docs/PoC_Egito_Parser_Hibrido.md`.
+- A IR é convertida pelo adaptador semântico somente por seletores e regras explícitas, documentados em `docs/PoC_Egito_Adaptador_Semantico.md`. Headings, classes HTML e texto visível não determinam automaticamente identidade ou tipo de entidade.
 
-A rotina deve produzir uma representação intermediária de unidades de origem com proveniência. Ela não deve produzir diretamente arquivos canônicos.
+A rotina produz uma representação intermediária de unidades de origem com proveniência e, quando todas as regras e validações passam, envelopes em memória. Ela não grava arquivos canônicos nem altera a fonte.
 
 ### Etapa 2 — classificar cada unidade
 
@@ -256,10 +257,15 @@ Os testes de round-trip referem-se à serialização do dataset canônico, não 
 | Contratos de domínio/editorial | Schemas e decisões aprovadas | Integrado (#397/#398) |
 | Validação semântica | Regras entre registros e testes | Integrado (#399) |
 | Fixture sintética de migração | Origem/destino artificiais e rastreabilidade | Integrado (#400) |
-| Especificação do processo | Este documento, para revisão | Em revisão |
-| Revisão da matriz por ocorrência | Atualizar destino, transformação, evidência, consumidor, teste e pendência por ocorrência | Pendente |
-| Estratégia de IDs e armazenamento | Proposta independente de tecnologia | Pendente |
-| Conversor e dry-run sintético ampliado | Só após revisão dos gates anteriores | Não iniciado |
-| Conversão de registros reais | Requer revisão, aceite e autorização explícita | Não autorizada |
+| Revisão da matriz por ocorrência | Atualização da matriz à luz dos contratos e validadores | Integrado (#402, matriz v0.3) |
+| Estratégia de IDs e armazenamento | Namespaces, escopos, envelopes e regras de identidade | Integrado (#403, v0.2) |
+| Dry-run sintético ampliado | Catálogo shared, múltiplas viagens, referências, round-trip | Integrado (#404/#405) |
+| Parser híbrido padronizado | Unified/remark/rehype sobre fixture sintética | Integrado (#406/#407; refinamentos v0.4) |
+| Isolamento de validações reais | CI só percorre fontes reais quando `trips/**` muda | Integrado (#409) |
+| Adaptador semântico | Regras explícitas, classificação, referências, validação e envelopes em memória | Em implementação sintética |
+| Paridade integral e proveniência por campo | Cobertura de tabelas, listas, links, imagens, dados aninhados, evidências e histórico | Pendente |
+| Revisão da fonte real | Comparação da gramática e matriz contra o roteiro | Bloqueada por autorização explícita |
+| Conversão de registros reais | Dataset canônico de produção e dry-run rastreável | Não autorizada |
+| Integração editorial/publicação | Equivalência funcional e visual com a implementação atual | Não iniciada |
 
-**Conclusão:** o próximo incremento deve revisar e completar a matriz de rastreabilidade por ocorrência, à luz dos contratos já implementados. Não deve iniciar conversão de dados reais nem alterar `trips/egito.md`.
+**Conclusão:** a fundação de contratos, identidade, armazenamento, parser e isolamento de CI está integrada. O adaptador semântico está sendo exercitado exclusivamente em fixtures sintéticas. O próximo gate é ampliar a cobertura sintética e a proveniência por campo; só depois será possível propor uma revisão controlada da fonte real, ainda dependente de autorização explícita. Nenhum arquivo real será convertido ou alterado nesta etapa.
