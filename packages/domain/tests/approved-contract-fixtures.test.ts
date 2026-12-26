@@ -35,7 +35,7 @@ describe("24 synthetic contract fixtures — schema layer and explicit semantic 
   it("08 different currencies remain distinct; no total is calculated by schema",()=>expect([budget(10,12),{...budget(20,24),currency:"USD"}].map(x=>x.currency)).toEqual(["EGP","USD"]));
   it("09 official emergency contact with Evidence and verification date",()=>expect(domain("emergency-contact")?.(contact)).toBe(true));
   it("10 official emergency contact without Evidence or verification date",()=>expect(domain("emergency-contact")?.({...contact,source_refs:undefined,verification_date:undefined})).toBe(false));
-  it("11 excursion with one destination",()=>expect(domain("excursion")?.(excursion([ref("Place","place:site:abu-simbel","shared")])).toBe(true));
+  it("11 excursion with one destination",()=>expect(domain("excursion")?.(excursion([ref("Place","place:site:abu-simbel","shared")]))).toBe(true));
   it("12 excursion preserves ordered multiple destinations",()=>{const value=excursion([ref("Place","place:site:a","shared"),ref("Place","place:site:b","shared")]);expect(domain("excursion")?.(value)).toBe(true);expect(value.destinations.map((x:any)=>x.id)).toEqual(["place:site:a","place:site:b"]);});
   it("13 long excursion without documented exception",()=>expect(domain("excursion")?.(excursion([ref("Place","place:site:x","shared")],3.5,false))).toBe(false));
   it("14 Abu Simbel F04 from Aswan without overnight",()=>{const value=excursion([ref("Place","place:site:abu-simbel","shared")],3.5,true);expect(domain("excursion")?.(value)).toBe(true);expect(value.departure_base.id).toBe("place:city:aswan");expect(value.overnight_count).toBe(0);});
