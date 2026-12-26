@@ -237,11 +237,13 @@ function defaultClassification(sourceKind: string, frontmatter: boolean): {
 function frontmatterUnits(parsed: ParsedHybridSource, issues: SemanticAdapterIssue[]): SemanticSourceUnit[] {
   if (!parsed.frontMatter) return [];
   const rawFrontMatter = parsed.frontMatter.raw;
-  const openingLineEnd = rawFrontMatter.indexOf("\\n");
+  const newline = String.fromCharCode(10);
+  const carriageReturn = String.fromCharCode(13);
+  const openingLineEnd = rawFrontMatter.indexOf(newline);
   const yamlStart = openingLineEnd + 1;
   const closingIndex = rawFrontMatter.lastIndexOf("---");
   if (!rawFrontMatter.startsWith("---") || openingLineEnd < 0 ||
-      closingIndex <= yamlStart || rawFrontMatter[closingIndex - 1] !== "\\n") {
+      closingIndex <= yamlStart || rawFrontMatter[closingIndex - 1] !== newline) {
     issues.push({
       code: "semantic-frontmatter-delimiters",
       severity: "blocking",
@@ -250,7 +252,8 @@ function frontmatterUnits(parsed: ParsedHybridSource, issues: SemanticAdapterIss
     });
     return [];
   }
-  const yamlSource = rawFrontMatter.slice(yamlStart, closingIndex).replace(/\\r$/, "");
+  const rawYaml = rawFrontMatter.slice(yamlStart, closingIndex);
+  const yamlSource = rawYaml.endsWith(carriageReturn) ? rawYaml.slice(0, -1) : rawYaml;
   const document = parseDocument(yamlSource, { uniqueKeys: true, prettyErrors: true });
   if (document.errors.length > 0) {
     for (const error of document.errors) {
