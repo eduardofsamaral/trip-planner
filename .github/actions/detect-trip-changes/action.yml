@@ -1,0 +1,54 @@
+name: Detect trip source changes
+description: Detect changes to individual trip source files for conditional route validation.
+outputs:
+  trips_changed:
+    description: Whether any file under trips/ changed.
+    value: ${{ steps.detect.outputs.trips_changed }}
+runs:
+  using: composite
+  steps:
+    - name: Detect changed trip files
+      id: detect
+      uses: actions/github-script@v7
+      with:
+        script: |
+          const { owner, repo } = context.repo;
+          let files = [];
+
+          if (context.eventName === "pull_request") {
+            files = await github.paginate(github.rest.pulls.listFiles, {
+              owner,
+              repo,
+              pull_number: context.issue.number,
+              per_page: 100,
+            });
+          } else if (context.eventName === "push") {
+            const before = context.payload.before;
+            const after = context.sha;
+            if (!before || /^0+$/.test(before)) {
+              core.setOutput("trips_changed", "true");
+              core.info("Initial push: treating trip sources as changed.");
+              return;
+            }
+            const comparison = await github.rest.repos.compareCommits({
+              owner,
+              repo,
+              base: before,
+              head: after,
+              per_page: 100,
+            });
+            files = comparison.data.files ?? [];
+          } else if (context.eventName === "workflow_dispatch") {
+            core.setOutput("trips_changed", "true");
+            core.info("Manual dispatch: running the full trip validation.");
+            return;
+          }
+
+          const changed = files.some((file) => {
+            const paths = [file.filename, file.previous_filename].filter(Boolean);
+            return paths.some((path) => path.startsWith("trips/"));
+          });
+          core.setOutput("trips_changed", String(changed));
+          core.info(changed
+            ? "Trip source changes detected; route validations will run."
+            : "No trip source changes; route validations will be skipped.");
