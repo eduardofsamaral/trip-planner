@@ -237,8 +237,10 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
     if (typeof hours === "number" && hours > 3 && item.exception_justification !== "F04")
       add("day-trip-duration-exceeded", "blocking", `records[${item.id}].travel_hours_each_way`, "Bate-volta acima de 3h por direção exige justificativa excepcional F04.");
     if (item.exception_justification === "F04") {
-      if (typeof hours !== "number" || hours <= 3 || hours > 4)
-        add("day-trip-f04-excess-not-small", "blocking", `records[${item.id}].travel_hours_each_way`, "F04 exige excesso pequeno sobre 3h por direção; casos limítrofes precisam de revisão contextual.");
+      if (typeof hours !== "number" || hours <= 3)
+        add("day-trip-f04-invalid-duration", "blocking", `records[${item.id}].travel_hours_each_way`, "F04 só se aplica quando o deslocamento excede o limite regular de 3h por direção.");
+      if (item.exception_review_required === true)
+        add("day-trip-f04-contextual-review", "warning", `records[${item.id}]`, "Caso limítrofe F04 requer revisão contextual humana antes de ser recomendado.");
       if (typeof item.effective_visit_hours !== "number" || item.effective_visit_hours < 4)
         add("day-trip-f04-insufficient-visit", "blocking", `records[${item.id}]`, "F04 exige ao menos quatro horas efetivas de visita.");
       if (typeof item.access_difficulty !== "string" || !item.access_difficulty.trim())
