@@ -306,4 +306,32 @@ describe("validateDomain — negative semantic cases", () => {
     const trip = { ...base("egypt:visit-group:remote", "day_trip"), parent_group: { scope: "trip" as const, type: "VisitGroup", id: parent.id }, travel_hours_each_way: 3.5, exception_justification: "F04", effective_visit_hours: 4 };
     expect(validateDomain(valid([parent, trip])).map(x => x.code)).toContain("day-trip-f04-access-justification");
   });
+  it("blocks unresolved references declared by shared records", () => {
+    const data = valid();
+    data.sharedRecords = [
+      ...(data.sharedRecords ?? []),
+      {
+        scope: "shared" as const,
+        type: "Place",
+        id: "place:city:giza",
+        parent: { scope: "shared" as const, type: "Place", id: "place:city:missing" },
+      },
+    ];
+    expect(validateDomain(data).map(x => x.code)).toContain("missing-reference");
+  });
+
+  it("blocks type-incompatible references declared by shared records", () => {
+    const data = valid();
+    data.sharedRecords = [
+      ...(data.sharedRecords ?? []),
+      {
+        scope: "shared" as const,
+        type: "Place",
+        id: "place:region:giza",
+        parent: { scope: "shared" as const, type: "Region", id: "place:city:cairo" },
+      },
+    ];
+    expect(validateDomain(data).map(x => x.code)).toContain("type-mismatch");
+  });
+
 });
