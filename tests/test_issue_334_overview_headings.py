@@ -45,7 +45,10 @@ class TripOverviewHeadingTests(unittest.TestCase):
     def test_editorial_skill_defines_functional_not_literal_heading_parity(self):
         self.assertIn("A visão geral não exige um H2 próprio em todos os roteiros.", self.skill)
         self.assertIn("Não criar o subtítulo “Decidir se vale a pena” como contêiner genérico.", self.skill)
-        self.assertIn("Não impor igualdade literal entre destinos", self.skill)
+        self.assertIn("“Cidades-base” quando a rota principal tiver apenas cidades-base", self.skill)
+        self.assertIn("“Cidades-base e circuito” quando combinar cidades-base e circuito itinerante", self.skill)
+        self.assertIn("Não impor a expressão “e circuito” quando não houver circuito", self.skill)
+        self.assertNotIn("Não impor igualdade literal entre destinos", self.skill)
 
 
 if __name__ == "__main__":
