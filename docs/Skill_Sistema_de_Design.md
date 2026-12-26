@@ -6,7 +6,7 @@ permalink: /metodo/sistema-de-design/
 
 # Skill — Sistema de Design
 
-**Versão:** 3.1  
+**Versão:** 3.2  
 **Projeto:** Planejador de Viagens  
 **Escopo:** governança da linguagem visual, tokens, temas, componentes visuais e validação da interface publicada.
 
@@ -550,7 +550,48 @@ Não reutilizar o componente de tag para Chips, Indicators ou Alerts: cada um co
 - Mudanças de tipografia devem ser validadas em desktop, tablet, mobile e mobile estreito, verificando quebras, colisões, legibilidade e paridade entre roteiros-piloto.
 
 
+
+
+## 12. Governança de implementação e manutenção
+
+### 12.1 Estado real versus arquitetura-alvo
+
+A arquitetura distingue tokens primitivos, tokens semânticos, papéis de tema e componentes. A implementação atual possui uma configuração de tokens em `:root`; os papéis `--theme-*` existentes atendem principalmente à configuração do mapa Atlas. Não há evidência, apenas pela existência desse namespace, de um sistema completo com múltiplos temas intercambiáveis. Documentação e decisões devem nomear separadamente o que está implementado e o que é capacidade arquitetural desejada.
+
+### 12.2 Regra para valores locais
+
+Não tratar toda declaração literal como violação. Classificar antes de migrar:
+- **Estrutura/geométrica:** grids, breakpoints, proporções e dimensões de mídia, posicionamento, recorte, overflow, largura/altura intrínseca e alinhamentos próprios podem permanecer no componente.
+- **Composição contextual:** espaçamentos e dimensões pontuais podem permanecer locais quando definem uma composição única; recorrência com a mesma intenção exige avaliar tokens existentes.
+- **Linguagem visual compartilhada:** cores, papéis tipográficos, raios, bordas, sombras, foco e movimento recorrentes devem consumir tokens semânticos. Novos valores literais exigem justificativa documentada.
+- **Exceção visual localizada:** gradientes, overlays e efeitos específicos podem permanecer locais quando não houver papel semântico adequado, desde que seletor, finalidade, consumidor e motivo sejam registrados.
+
+A regra é por intenção, não por igualdade numérica. Dois valores iguais podem ter funções distintas; valores próximos não devem ser unificados automaticamente.
+
+### 12.3 Fiscalização e limites dos testes
+
+`scripts/validate_design_tokens.py` fiscaliza propriedades visuais reconhecidas no escopo de `assets`, `_includes` e `_layouts`. O modo `--changed-only` avalia linhas adicionadas no diff; o modo `--report` inventaria ocorrências existentes sem tratá-las como aprovação ou falha automática. A fiscalização não certifica todos os arquivos, propriedades, valores de JavaScript ou combinações visuais do produto. Mudanças fora do escopo automatizado exigem revisão explícita.
+
+Os testes de contraste verificam os pares documentados e os seletores/componentes que o teste identifica. Eles não demonstram que toda combinação de cor presente no site foi inventariada, nem substituem revisão visual e avaliação de acessibilidade em contexto real.
+
+### 12.4 Processo para exceções e novos tokens
+
+Toda exceção ou proposta deve registrar:
+1. intenção visual e consumidores atuais;
+2. token semântico existente considerado e razão para não reutilizá-lo;
+3. justificativa de recorrência ou singularidade;
+4. impacto em temas, estados, contraste e responsividade;
+5. testes e validação pertinentes;
+6. documentação de manutenção e critério para revisão/remoção.
+
+Criar token semântico apenas para papel reutilizável identificável. Criar token `--ds-component-*` somente quando o valor pertencer ao contrato estável do componente e não for um papel transversal. Não criar token preventivo para geometria, nem generalizar componente por semelhança visual.
+
+### 12.5 Independência da publicação
+
+O Design System governa valores, contratos visuais, acessibilidade e comportamento de componentes; não depende de Markdown, Liquid, Jekyll, Astro ou de uma estratégia de autoria/publicação. A camada de publicação pode mudar sem redefinir a semântica visual. Decisões sobre fonte de conteúdo, renderer e composição editorial pertencem às frentes próprias de arquitetura editorial/publicação.
+
 ## Histórico de revisão
 
+- **3.2 — 26/12/2026:** consolida governança de valores locais, limites da fiscalização, distinção entre arquitetura de temas e implementação atual e independência da publicação.
 - **3.1 — 26/12/2026:** estabelece cálculo automatizado de contraste sobre os valores efetivos dos tokens CSS e explicita os limites aplicáveis a texto e foco.
 - **3.0 — 26/12/2026:** atualiza a referência à migração de tokens para refletir a conclusão dos Lotes A–E e elimina a orientação em tempo futuro que mantinha a Issue #228 artificialmente aberta.
