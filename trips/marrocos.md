@@ -1942,15 +1942,15 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 
 <div class="trip-budget-panel"><div class="trip-budget-total"><span>ORÇAMENTO · 2 PESSOAS · ESTIMATIVA PRELIMINAR</span><strong>R$ 31.600–41.500</strong><small>16 noites no destino · inclui contingência de 10% · valores de planejamento, não cotações.</small></div>
 <div class="trip-budget-grid">
-{% include trip/budget-category.html label="Voos multi-city" value="R$ 13.000–17.000" note="REC–RAK / CMN–REC · provisão para duas pessoas" icon="route.svg" %}
-{% include trip/budget-category.html label="Circuito compartilhado" value="R$ 2.900–3.500" note="5 dias / 4 noites · faixa-base publicada; padrão superior e banheiro privativo a confirmar" icon="route.svg" %}
+{% include trip/budget-category.html label="Voos internacionais" value="R$ 13.000–17.000" note="REC–RAK / CMN–REC · provisão para duas pessoas" icon="route.svg" %}
 {% include trip/budget-category.html label="Hospedagem" value="R$ 5.760–7.800" note="12 noites fora do circuito · estimativa anterior, reconfirmar" icon="bed.svg" %}
+{% include trip/budget-category.html label="Transporte interno" value="R$ 900–1.500" note="Fez–Rabat–Casablanca e transporte urbano" icon="train.svg" %}
+{% include trip/budget-category.html label="Circuito compartilhado" value="R$ 2.900–3.500" note="5 dias / 4 noites · faixa-base publicada; padrão superior e banheiro privativo a confirmar" icon="car.svg" %}
 {% include trip/budget-category.html label="Alimentação" value="R$ 3.400–3.900" note="Duas pessoas · 12 noites fora do pacote e almoços durante o circuito" icon="utensils.svg" %}
-{% include trip/budget-category.html label="Trens e mobilidade" value="R$ 900–1.500" note="Fez–Rabat–Casablanca e transporte urbano" icon="train.svg" %}
-{% include trip/budget-category.html label="Meknes + Volubilis" value="R$ 500–650" note="Dia inteiro desde Fez · motorista privado; Volubilis opcional" icon="map-pin.svg" %}
-{% include trip/budget-category.html label="Atrações" value="R$ 1.100–1.300" note="Ingressos principais e pequena margem" icon="ticket.svg" %}
+{% include trip/budget-category.html label="Atrações e excursões" value="R$ 1.100–1.300" note="Ingressos principais e pequena margem" icon="ticket.svg" %}
+{% include trip/budget-category.html label="Bate-volta Meknes + Volubilis" value="R$ 500–650" note="Dia inteiro desde Fez · motorista privado; Volubilis opcional" icon="map-pin.svg" %}
 {% include trip/budget-category.html label="Seguro-viagem" value="R$ 560–1.000" note="Duas pessoas · provisão para cobertura confortável" icon="shield-check.svg" %}
-{% include trip/budget-category.html label="Despesas e gorjetas" value="R$ 600–1.100" note="Água, bebidas, lanches e pequenas despesas" icon="credit-card.svg" %}
+{% include trip/budget-category.html label="Despesas diversas" value="R$ 600–1.100" note="Água, bebidas, lanches e pequenas despesas" icon="credit-card.svg" %}
 </div></div>
 
 **Principal incerteza:** o custo do circuito ainda depende de proposta para a categoria superior com banheiro privativo; eventual suplemento pode elevar o total.
