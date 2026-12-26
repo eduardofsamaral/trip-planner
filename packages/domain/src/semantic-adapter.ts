@@ -397,8 +397,7 @@ function readValue(unit: SemanticSourceUnit, extractor: SourceValueExtractor): u
       const nodeAttribute = unit.source_kind === "image" || unit.source_kind === "link" || unit.source_kind === "html-element"
         ? unit.value
         : undefined;
-      const attributes = (unit as SemanticSourceUnit & { attributes?: Array<{ name: string; value: string | true }> }).attributes;
-      const match = attributes?.find((item) => item.name === extractor.name);
+      const match = unit.attributes?.find((item) => item.name === extractor.name);
       return match?.value ?? (nodeAttribute && typeof nodeAttribute === "object"
         ? (nodeAttribute as Record<string, unknown>)[extractor.name]
         : undefined);
@@ -511,7 +510,18 @@ export function adaptHybridSourceToDomain(
   const appliedSelectors = new Set<string>();
   const assignedFields = new Map<string, string>();
 
+  const seenRuleIds = new Set<string>();
   for (const rule of plan.rules) {
+    if (!rule.id.trim() || seenRuleIds.has(rule.id)) {
+      issues.push({
+        code: "mapping-rule-id-duplicate",
+        severity: "blocking",
+        path: rule.id || "mapping-rules",
+        message: "Cada regra precisa de um ID não vazio e único.",
+      });
+      continue;
+    }
+    seenRuleIds.add(rule.id);
     const key = selectorKey(rule.selector);
     const unit = unitBySelector.get(key);
     if (!unit) {
@@ -556,6 +566,19 @@ export function adaptHybridSourceToDomain(
         target = manifest;
         targetKey = "manifest:" + mapping.target.path;
       } else {
+        if (!unit.target_refs.some((reference) =>
+          reference.scope === mapping.target.reference.scope &&
+          reference.type === mapping.target.reference.type &&
+          reference.id === mapping.target.reference.id
+        )) {
+          issues.push({
+            code: "mapping-target-not-declared",
+            severity: "blocking",
+            path: rule.id,
+            message: "O registro de destino do campo precisa constar em target_refs da unidade de origem.",
+          });
+          continue;
+        }
         const record = allRecords.find((item) =>
           item.scope === mapping.target.reference.scope &&
           item.type === mapping.target.reference.type &&
