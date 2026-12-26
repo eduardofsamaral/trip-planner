@@ -10,7 +10,7 @@
 
 Definir uma política estável para identificar registros, separar entidades compartilhadas das específicas de uma viagem, organizar os agregados e preservar proveniência e reversibilidade.
 
-Esta proposta é independente de Jekyll, Astro e do mecanismo de publicação. Ela não cria registros do Egito, não altera schemas ou código, não escolhe dados reais, não escreve em `trips/egito.md` e não autoriza conversão, deploy, corte tecnológico ou limpeza do legado.
+Esta estratégia é independente de Jekyll, Astro e do mecanismo de publicação. A PR #405 implementa somente a separação estrutural dos envelopes e a adaptação do loader; não cria registros do Egito, não escolhe dados reais, não escreve em `trips/egito.md` e não autoriza conversão, deploy, corte tecnológico ou limpeza do legado.
 
 ## 2. Diagnóstico do contrato atual
 
