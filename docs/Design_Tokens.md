@@ -6,7 +6,7 @@ permalink: /metodo/design-tokens/
 
 # Design Tokens — Sistema Visual do Site
 
-**Versão:** 3.4  
+**Versão:** 3.5  
 **Fonte de implementação:** `assets/main.scss`, bloco `:root`. A nomenclatura vigente usa camadas `--ds-primitive-*`, `--ds-semantic-*` e papéis de tema `--theme-*`.  
 **Escopo:** tokens semânticos para a interface publicada. Não define a estrutura HTML nem o layout de componentes.
 
@@ -24,6 +24,8 @@ permalink: /metodo/design-tokens/
 - `--ds-primitive-*` concentra valores-base sem intenção de componente.
 - `--ds-semantic-*` define papéis consumidos pelos componentes; é a API visual pública do sistema.
 - `--theme-*` fornece valores configuráveis do tema para contextos que precisam refletir a identidade ativa, inclusive elementos consumidos por JavaScript.
+
+**Estado implementado:** a folha atual declara uma única configuração em `:root`. Os papéis `--theme-*` existentes estão concentrados na configuração cromática do mapa Atlas; isso não constitui, por si só, um mecanismo completo de múltiplos temas intercambiáveis. A arquitetura admite temas, mas qualquer segundo tema exige definição explícita de escopo, valores, fallback, integração CSS/JavaScript e testes. Não documentar capacidade futura como recurso já implementado.
 - `--ds-component-*` só deve ser criado quando um valor específico de componente for justificado, documentado e reutilizável.
 - Valores literais ficam nas definições centrais dos tokens. Componentes e scripts consomem papéis semânticos ou de tema; não mantêm paletas próprias.
 - Os nomes `--atlas-*` pertencem à nomenclatura histórica e não devem ser reintroduzidos em novos consumidores. A sequência de migração de tokens aprovada na Issue #228 foi concluída nos Lotes A–E (#238–#242). Referências históricas ou residuais em documentação devem ser tratadas como inconsistências documentais localizadas; não representam, por si só, uma etapa geral ainda aberta da #228.
@@ -381,3 +383,30 @@ Os chips de metadados de FoodCard, RestaurantCard e StayCard usam a mesma aprese
 
 - **3.3 — 26/12/2026:** reconcilia o estado da migração com os Lotes A–E concluídos e esclarece que a Issue #228 não permanece aberta para uma migração geral de referências históricas.
 - **3.4 — 26/12/2026:** documenta a verificação automatizada de contraste calculada a partir dos tokens CSS efetivos, cobrindo texto normal/grande, estados semânticos, componentes informativos e foco.
+- **3.5 — 26/12/2026:** consolida a governança de valores locais, diferencia a arquitetura de temas do estado efetivamente implementado e registra os limites da fiscalização automatizada.
+
+
+## 9. Governança de valores locais e evolução
+
+A existência de tokens não significa que toda declaração visual do repositório esteja centralizada. A folha `assets/main.scss` contém regras locais legadas e decisões específicas de composição. A fiscalização automatizada protege novas alterações no escopo configurado; o inventário completo em modo `--report` é diagnóstico, não certificação de conformidade nem autorização para migrar todo o legado.
+
+Classificar cada valor local antes de alterá-lo:
+
+| Classe | Tratamento | Exemplos e critério |
+|---|---|---|
+| Estrutura e geometria | Pode permanecer local | Grid, proporção de imagem, largura/altura intrínseca, recorte, posicionamento, overflow, breakpoint, dimensão de toque e alinhamento específico. Não criar token sem intenção compartilhada. |
+| Composição contextual | Pode permanecer local com justificativa | Padding, margin, gap, offset ou dimensão que define uma composição única. Se o mesmo papel visual se repetir em contextos independentes, avaliar token semântico existente antes de criar outro. |
+| Linguagem visual compartilhada | Deve consumir token | Cor de texto/superfície/estado, tipografia recorrente, raio, borda, foco, sombra e movimento com intenção compartilhada. Valor literal novo exige justificativa explícita e revisão de escopo. |
+| Exceção visual localizada | Exige registro | Gradiente, overlay, cor de imagem/legenda, efeito ou valor específico que não corresponda a papel semântico existente. Registrar seletor, finalidade, consumidores e motivo para não tokenizar. |
+
+A fiscalização de tokens não substitui revisão de arquitetura: verifica declarações visuais no escopo de arquivos e propriedades que o script reconhece, e o modo `--changed-only` limita a avaliação às linhas adicionadas no diff. Mudanças em scripts, dados de tema, seletores não cobertos ou propriedades fora da lista fiscalizada exigem revisão própria. O modo `--report` deve ser usado para triagem do legado, agrupando ocorrências por intenção e consumidor; contagem sintática isolada não determina violação.
+
+Critérios obrigatórios para uma exceção nova:
+1. Identificar seletor, consumidor e intenção visual.
+2. Demonstrar por que nenhum token semântico existente representa corretamente essa intenção.
+3. Explicar por que a diferença não é apenas duplicação de um papel compartilhado.
+4. Registrar a exceção na documentação ou no catálogo do componente quando for parte de seu contrato.
+5. Definir como validar contraste, estados e responsividade quando aplicável.
+6. Reavaliar a exceção quando surgir um segundo consumidor com a mesma intenção.
+
+A arquitetura de tokens é independente do formato de autoria e do mecanismo de publicação. HTML, Liquid, Markdown, Astro ou outro renderer não são fonte normativa dos valores visuais: a implementação visual e os contratos do Design System devem poder ser preservados quando a camada de publicação mudar.
