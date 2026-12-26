@@ -82,6 +82,56 @@ class PublicBudgetAndResearchNotesTests(unittest.TestCase):
             self.assertNotIn(phrase, morocco_budget)
             self.assertIn(phrase, internal_content(morocco_source))
 
+
+    def test_budget_category_taxonomy_order_and_icons_match_between_pilots(self):
+        expected = {
+            "egito": [
+                ("Voos internacionais", "route.svg"),
+                ("Hospedagem", "bed.svg"),
+                ("Transporte interno", "bus.svg"),
+                ("Alimentação", "utensils.svg"),
+                ("Atrações e excursões", "ticket.svg"),
+                ("Seguro-viagem", "shield-check.svg"),
+                ("Vistos", "book-open.svg"),
+                ("Despesas diversas", "credit-card.svg"),
+            ],
+            "marrocos": [
+                ("Voos internacionais", "route.svg"),
+                ("Hospedagem", "bed.svg"),
+                ("Transporte interno", "train.svg"),
+                ("Circuito compartilhado", "car.svg"),
+                ("Alimentação", "utensils.svg"),
+                ("Atrações e excursões", "ticket.svg"),
+                ("Bate-volta Meknes + Volubilis", "map-pin.svg"),
+                ("Seguro-viagem", "shield-check.svg"),
+                ("Despesas diversas", "credit-card.svg"),
+            ],
+        }
+
+        for destination, categories in expected.items():
+            _, public = source_and_public(ROOT / f"trips/{destination}.md")
+            budget = section_between(public, "## Orçamento", "### Comparativo sazonal")
+            actual = re.findall(
+                r'{% include trip/budget-category.html label="([^"]+)" '
+                r'value="[^"]+" note="[^"]*" icon="([^"]+)" %}',
+                budget,
+            )
+            self.assertEqual(actual, categories, destination)
+
+        common_order = [
+            "Voos internacionais",
+            "Hospedagem",
+            "Transporte interno",
+            "Alimentação",
+            "Atrações e excursões",
+            "Seguro-viagem",
+            "Despesas diversas",
+        ]
+        for destination in expected:
+            labels = [label for label, _ in expected[destination]]
+            positions = [labels.index(label) for label in common_order]
+            self.assertEqual(positions, sorted(positions), destination)
+
     def test_seasonal_comparisons_keep_conclusions_but_not_methodology(self):
         egypt_source, egypt_public = source_and_public(ROOT / "trips/egito.md")
         morocco_source, morocco_public = source_and_public(ROOT / "trips/marrocos.md")
