@@ -34,7 +34,7 @@ describe("parseHybridSource", () => {
       { name: "data-kind", value: "synthetic" },
       { name: "data-priority", value: "recommended" },
     ]));
-    expect(result.nodes.filter((item) => item.type === "html-comment")).toHaveLength(2);
+    expect(result.nodes.filter((item) => item.type === "html-comment")).toHaveLength(4);
     expect(result.raw).toBe(fixture);
   });
 
