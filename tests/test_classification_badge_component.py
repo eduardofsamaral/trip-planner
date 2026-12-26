@@ -39,6 +39,11 @@ class ClassificationBadgeComponentTests(unittest.TestCase):
         self.assertIn("overflow-wrap", rule)
         self.assertIn("flex-wrap", rule)
         self.assertIn("border-radius", rule)
+        self.assertIn("font-weight: var(--ds-semantic-font-weight-semibold)", rule)
+        self.assertIn("letter-spacing: normal", rule)
+        self.assertIn("text-transform: capitalize", rule)
+        self.assertNotIn("text-transform: uppercase", rule)
+        self.assertNotIn("font-weight: var(--ds-semantic-font-weight-extrabold)", rule)
         self.assertNotIn("#", rule)
         self.assertNotIn("rgb(", rule)
 
