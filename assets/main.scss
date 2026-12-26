@@ -1517,7 +1517,9 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   border-left: 4px solid var(--ds-semantic-color-accent-strong, var(--ds-semantic-color-accent));
   background: var(--ds-semantic-color-surface-soft);
 }
-.region-card__header { display: flex; align-items: flex-start; gap: .7rem; margin-bottom: .65rem; }
+.region-card__header { display: flex; align-items: flex-start; gap: var(--ds-semantic-space-md); margin-bottom: var(--ds-semantic-space-md); }
+.region-card__identity { flex: 1 1 auto; min-width: 0; }
+.region-card__role { flex: 0 0 auto; width: fit-content; max-width: min(45%, 16rem); }
 .region-card__icon {
   display: grid; flex: 0 0 2.15rem; width: 2.15rem; height: 2.15rem;
   place-items: center; border-radius: 10px; background: var(--ds-semantic-color-surface-soft, rgba(120,120,100,.07)); font-size: var(--ds-semantic-font-size-lg);
@@ -1528,7 +1530,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 .region-card__photo { margin: 0 0 .7rem; overflow: hidden; border-radius: 9px; background: var(--ds-semantic-color-surface-soft, rgba(120,120,100,.07)); }
 .region-card__photo img { display: block; width: 100%; aspect-ratio: 16 / 6; max-height: 230px; object-fit: cover; }
 .region-card__photo figcaption { padding: .35rem .5rem 0; color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); line-height: 1.4; }
-.region-card__identity { display: grid; gap: .12rem; min-width: 0; }
+.region-card__identity { display: grid; justify-items: start; gap: var(--ds-semantic-space-2xs); min-width: 0; }
 .region-card__title { margin: 0; color: var(--ds-semantic-color-accent-strong); font-size: var(--ds-semantic-font-size-heading-card); line-height: var(--ds-semantic-line-height-tight); letter-spacing: normal; }
 
 .region-card__fact { display: grid; grid-template-columns: 1.25rem minmax(0,1fr); gap: .5rem; margin-top: .55rem; }

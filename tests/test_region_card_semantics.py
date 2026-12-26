@@ -35,3 +35,21 @@ def test_all_current_region_cards_use_the_controlled_role_vocabulary():
             assert role.group(1) in allowed, f"{path}: role inválido {role.group(1)}"
             found.append((path.name, role.group(1)))
     assert found, "Nenhum RegionCard encontrado"
+
+
+def test_region_card_badges_do_not_stretch_to_the_identity_column_width():
+    styles = Path("assets/main.scss").read_text(encoding="utf-8")
+    assert ".region-card__identity { display: grid; justify-items: start; gap: var(--ds-semantic-space-2xs);" in styles
+    assert "gap: .12rem" not in styles
+    assert ".region-card__role { width: fit-content; max-width: 100%; }" in styles
+
+
+def test_region_card_badge_is_a_header_sibling_aligned_to_the_top_right():
+    template = Path("_includes/trip/region-card.html").read_text(encoding="utf-8")
+    header = template.split('<header class="region-card__header">', 1)[1].split("</header>", 1)[0]
+    assert header.index('class="region-card__identity"') < header.index('class="region-card__role"')
+    assert header.index("</div>") < header.index('class="region-card__role"')
+    styles = Path("assets/main.scss").read_text(encoding="utf-8")
+    assert ".region-card__header { display: flex; align-items: flex-start;" in styles
+    assert ".region-card__identity { flex: 1 1 auto; min-width: 0; }" in styles
+    assert ".region-card__role { flex: 0 0 auto; width: fit-content;" in styles
