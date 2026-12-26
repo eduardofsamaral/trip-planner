@@ -1959,27 +1959,26 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 <div class="seasonal-comparison__item seasonal-comparison__item--winner">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Cidades imperiais</h4></div>
   <p>Dias amenos a quentes e noites mais frescas; boa janela para medinas e visitas urbanas.</p>
-  <span class="seasonal-comparison__advantage">Melhor neste critério</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--positive">Melhor</span>
 </div>
 <div class="seasonal-comparison__item seasonal-comparison__item--winner">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Atlas e Saara</h4></div>
   <p>Outubro tende a oferecer calor diurno mais controlado e noites frias.</p>
-  <span class="seasonal-comparison__advantage">Melhor neste critério</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--positive">Melhor</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/calendar-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Lotação e custos</h4></div>
-  <p>Demanda internacional; feriados e eventos podem elevar preços.</p>
-  <span class="seasonal-comparison__status">Sem vantagem comprovada</span>
+  <p>Demanda internacional; feriados e eventos podem elevar preços. Não há vantagem sazonal de custo comprovada entre os períodos.</p>
 </div>
 <div class="seasonal-comparison__item">
-  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Orçamento do casal</h4></div>
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Previsão de orçamento</h4></div>
   <p><strong>R$ 31.600–41.500.</strong> Estimativa preliminar com contingência de 10%; suplemento da categoria superior do circuito ainda sujeito a confirmação.</p>
-  <span class="seasonal-comparison__status">Estimativa · reconfirmar</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--warning">Reconfirmar</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Principal incerteza</h4></div>
   <p>Tarifa multi-city REC–RAK / CMN–REC e excursão compartilhada.</p>
-  <span class="seasonal-comparison__status">Reconfirmar</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--warning">Reconfirmar</span>
 </div>
 {% endcapture %}
 
@@ -1987,27 +1986,26 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Cidades imperiais</h4></div>
   <p>Condições também favoráveis, com maior possibilidade de chuva variável.</p>
-  <span class="seasonal-comparison__status">Alternativa viável</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--alternative">Alternativa viável</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Atlas e Saara</h4></div>
   <p>Março–abril também é adequado; atenção a vento, areia e noites frias.</p>
-  <span class="seasonal-comparison__status">Alternativa viável</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--alternative">Alternativa viável</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/calendar-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Lotação e custos</h4></div>
-  <p>Feriados e férias europeias podem pressionar voos e riads.</p>
-  <span class="seasonal-comparison__status">Sem vantagem comprovada</span>
+  <p>Feriados e férias europeias podem pressionar voos e riads; não há economia sazonal comprovada.</p>
 </div>
 <div class="seasonal-comparison__item">
-  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Orçamento do casal</h4></div>
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Previsão de orçamento</h4></div>
   <p><strong>R$ 31.600–41.500.</strong> Faixa-base de planejamento; o suplemento da categoria superior pode alterar o total.</p>
-  <span class="seasonal-comparison__status">Estimativa · reconfirmar</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--warning">Reconfirmar</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Principal incerteza</h4></div>
   <p>Os mesmos fatores; não há evidência de economia sazonal.</p>
-  <span class="seasonal-comparison__status">Reconfirmar</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--warning">Reconfirmar</span>
 </div>
 {% endcapture %}
 

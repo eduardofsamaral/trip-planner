@@ -259,7 +259,7 @@ def test_egypt_seasonal_comparison_is_public_inside_budget_section_and_keeps_cal
     assert "{% include trip/seasonal-comparison.html" in public_budget
     assert "R$ 37.200–54.000" in public_budget
     assert "R$ 38.100–55.700" in public_budget
-    assert "Orçamento do casal" in public_budget
+    assert "Previsão de orçamento" in public_budget
     assert "Ramadã esperado" in public_budget
     assert "Khamsin" in public_budget
     assert "Novembro oferece conforto térmico superior em Luxor, Aswan e Abu Simbel" in public_budget
@@ -560,3 +560,29 @@ def test_egypt_and_morocco_share_tokenized_heading_styles_without_route_override
         assert selector not in scss
 
     assert ".region-card__title { margin: 0; color: var(--ds-semantic-color-accent-strong); font-size: var(--ds-semantic-font-size-lg); line-height: var(--ds-semantic-line-height-compact); }" in scss
+
+
+
+def test_egypt_and_morocco_seasonal_comparisons_use_neutral_budget_and_explicit_status_tags():
+    for path in ("trips/egito.md", "trips/marrocos.md"):
+        content = Path(path).read_text(encoding="utf-8")
+        public = content.split("### Comparativo sazonal", 1)[1].split("<!-- PUBLIC:END -->", 1)[0]
+        assert "Orçamento do casal" not in public
+        assert "Previsão de orçamento" in public
+        assert "Melhor neste critério" not in public
+        assert "Sem vantagem comprovada</span>" not in public
+        assert 'seasonal-comparison__tag--warning">Reconfirmar</span>' in public
+        assert "Estimativa · reconfirmar" not in public
+        assert "seasonal-comparison__status" not in public
+        assert "seasonal-comparison__tag--positive" in public
+
+    scss = Path("assets/main.scss").read_text(encoding="utf-8")
+    assert ".seasonal-comparison__tag--positive" in scss
+    assert ".seasonal-comparison__tag--alternative" in scss
+    assert ".seasonal-comparison__tag--warning" in scss
+    assert "var(--ds-semantic-color-text-warning)" in scss
+    assert "var(--ds-semantic-color-surface-warning)" in scss
+
+    skill = Path("docs/Skill_Apresentacao_Editorial_de_Roteiros.md").read_text(encoding="utf-8")
+    assert "Previsão de orçamento" in skill
+    assert "“Reconfirmar” é o único texto da tag de atenção" in skill

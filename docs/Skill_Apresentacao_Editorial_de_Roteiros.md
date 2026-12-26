@@ -131,16 +131,14 @@ A PR deve anexar a matriz de ordem e o mapa de redundância (podem estar no corp
 - Usar o include compartilhado `trip/seasonal-comparison.html` para apresentar dois períodos em cards paralelos, mantendo os mesmos critérios e a mesma ordem em ambos.
 - Usar exatamente o título de seção **“Comparativo sazonal”**, sem acrescentar no título a descrição “período principal x alternativo” nem repetir datas/janelas. A distinção entre período principal e alternativa, assim como as respectivas datas, deve aparecer nos cabeçalhos e rótulos dos próprios cards.
 - O documento de viagem continua sendo a fonte de verdade dos textos, critérios, datas e decisão. O include controla apenas a estrutura comum dos dois cards e a conclusão.
-- Cada critério deve ter ícone SVG local decorativo, cabeçalho, síntese e um estado textual. Destacar com superfície positiva somente quando houver vantagem demonstrável naquele critério; não destacar empate, incerteza ou ausência de cotação.
+- Cada critério deve ter ícone SVG local decorativo, cabeçalho, síntese e, quando acrescentar informação, um estado textual curto em tag acessível. Não repetir a conclusão da descrição em uma tag.
+- Vocabulário visual das tags: `positive` para “Melhor” quando houver vantagem demonstrável; `alternative` para alternativa viável; `warning` com o texto exato “Reconfirmar” quando existir pendência operacional ou de cotação; `neutral` para estados informativos sem vantagem comparativa.
+- Não exibir “Sem vantagem comprovada” como tag repetitiva. Quando essa ausência for relevante para a decisão (por exemplo, custo), registrá-la uma única vez na descrição ou na conclusão.
+- O rótulo de orçamento deve ser neutro quanto ao tamanho/composição do grupo: usar **“Previsão de orçamento”**. O escopo (quantidade de pessoas, duração, noites e contingência) permanece na descrição; a natureza estimada não deve ser repetida na tag.
+- “Reconfirmar” é o único texto da tag de atenção; não combinar com “estimativa”, “pendente” ou outra explicação. A descrição preserva o que precisa ser reconfirmado.
+- Destacar com superfície positiva somente quando houver vantagem demonstrável naquele critério; não destacar empate, incerteza ou ausência de cotação. A cor nunca substitui o rótulo textual.
 - Não inferir um vencedor geral pela quantidade de critérios destacados. Preservar a decisão sazonal já aprovada e indicar condições e incertezas.
 - Em mobile, empilhar os cards mantendo a ordem dos critérios. Toda aparência deve consumir tokens do Design System; geometria responsiva pode permanecer no contrato do componente.
-
-**Projeto:** Planejador de Viagens  
-**Escopo:** experiência de leitura e apresentação das páginas públicas dos roteiros individuais no GitHub Pages.
-
-> Esta Skill rege a publicação visual. Ela não define a estrutura documental do planejamento nem substitui as Skills de pesquisa. Em caso de conflito entre a organização do Markdown-fonte e a apresentação publicada, prevalecem as regras desta Skill para o site.
-
-**Governança da migração dos roteiros:** a estrutura editorial de referência e o processo de migração estão documentados no [Contrato Editorial dos Roteiros](./Contrato_Editorial_Roteiros.md); o andamento dos 16 documentos está na [Matriz de Migração](./Matriz_Migracao_Roteiros.md). Esta Skill continua sendo a autoridade para os contratos de publicação, front matter e componentes visuais.
 
 ## 1. Princípio arquitetural: conteúdo e apresentação separados
 

@@ -2167,47 +2167,46 @@ Os mapas representam os grupos efetivamente considerados. São referências visu
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Cairo</h4></div>
   <p>Fevereiro em torno de 20/10 °C; março 23/12 °C. Dias amenos e noites frescas, bons para cidade, museus e Gizé.</p>
-  <span class="seasonal-comparison__status">Fevereiro é mais fresco; novembro é mais ameno que outubro</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--neutral">Fevereiro é mais fresco; novembro é mais ameno que outubro</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Luxor</h4></div>
   <p>Fevereiro perto de 25/8 °C; março 30/12 °C. Fevereiro é mais fresco; março continua favorável, com visitas externas cedo.</p>
-  <span class="seasonal-comparison__status">Varia conforme o mês comparado</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--neutral">Varia conforme o mês comparado</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Aswan e Abu Simbel</h4></div>
   <p>Fevereiro perto de 25/11 °C; março 29/15 °C. Condições confortáveis; manhãs podem ser frias e as saídas devem ser cedo.</p>
-  <span class="seasonal-comparison__status">Confortável, com manhãs frias em fevereiro</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--neutral">Confortável, com manhãs frias em fevereiro</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Chuva, poeira e vento</h4></div>
   <p>Chuva muito rara no sul; episódios de Khamsin/poeira podem ocorrer em fevereiro–março e afetar conforto e visibilidade.</p>
-  <span class="seasonal-comparison__status">Atenção a Khamsin e poeira</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--neutral">Atenção a Khamsin e poeira</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Luz do dia</h4></div>
   <p>Dias em crescimento; boa janela para visitas cedo e no fim da tarde.</p>
-  <span class="seasonal-comparison__status">Dias em crescimento; alternativa com dias encurtando</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--neutral">Dias em crescimento; alternativa com dias encurtando</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/calendar-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Lotação e preços</h4></div>
   <p>Temporada turística ativa. A estadia coincide majoritariamente com o Ramadã esperado (08/02–08/03) e o retorno em 09/03 pode coincidir com o Eid al-Fitr (09–11/03); horários e demanda de feriado exigem atenção.</p>
-  <span class="seasonal-comparison__status">Risco operacional ligado a Ramadã/Eid</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--neutral">Risco operacional ligado a Ramadã/Eid</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Transportes e funcionamento</h4></div>
   <p>Voos domésticos, trens e excursões operam ao longo do ano, mas horários de 2027 ainda precisam ser confirmados. Durante o Ramadã, alguns horários comerciais e de serviços podem mudar; o Eid pode afetar a operação terrestre e a demanda.</p>
-  <span class="seasonal-comparison__status">Reconfirmar horários e operação</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--warning">Reconfirmar</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Risco principal</h4></div>
   <p>Ramadã durante a viagem e coincidência próxima do Eid; noites frias no sul e eventual vento/poeira.</p>
-  <span class="seasonal-comparison__status">Atenção a feriado e variações climáticas</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--neutral">Atenção a feriado e variações climáticas</span>
 </div>
 <div class="seasonal-comparison__item">
-  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Orçamento do casal</h4></div>
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Previsão de orçamento</h4></div>
   <p><strong>R$ 37.200–54.000.</strong> Estimativa preliminar para 16 dias e 13 noites, com 10% de contingência; não é cotação.</p>
-  <span class="seasonal-comparison__status">Estimativa de planejamento</span>
 </div>
 {% endcapture %}
 
@@ -2215,47 +2214,47 @@ Os mapas representam os grupos efetivamente considerados. São referências visu
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Cairo</h4></div>
   <p>Outubro 30/19 °C; novembro 25/15 °C. Novembro é mais ameno; outubro ainda quente.</p>
-  <span class="seasonal-comparison__status">Novembro é mais confortável que outubro</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--neutral">Novembro é mais confortável que outubro</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Luxor</h4></div>
   <p>Outubro perto de 35/18 °C; novembro 29/12 °C. Novembro favorece os templos e a margem oeste; outubro continua quente.</p>
-  <span class="seasonal-comparison__status">Novembro favorece visitas arqueológicas</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--neutral">Novembro favorece visitas arqueológicas</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Aswan e Abu Simbel</h4></div>
   <p>Outubro perto de 36/21 °C; novembro 29/16 °C. Novembro oferece condições mais confortáveis; outubro é a parte mais quente da alternativa.</p>
-  <span class="seasonal-comparison__status">Novembro é preferível; outubro ainda quente</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--neutral">Novembro é preferível; outubro ainda quente</span>
 </div>
 <div class="seasonal-comparison__item seasonal-comparison__item--winner">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Chuva, poeira e vento</h4></div>
   <p>Chuva também muito rara no sul; menor preocupação com Khamsin que na primavera, mas poeira e vento continuam possíveis.</p>
-  <span class="seasonal-comparison__advantage">Menor risco de Khamsin que em fevereiro–março</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--positive">Menor risco de Khamsin</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/sunrise.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Luz do dia</h4></div>
   <p>Dias encurtando, mas ainda há tempo adequado para visitas; organizar a margem oeste e Abu Simbel com saídas cedo.</p>
-  <span class="seasonal-comparison__status">Dias mais curtos, ainda suficientes</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--neutral">Dias mais curtos, ainda suficientes</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/calendar-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Lotação e preços</h4></div>
   <p>A temporada turística de inverno começa a ganhar força. Novembro tende a ter maior procura e hospedagem mais cara do que outubro.</p>
-  <span class="seasonal-comparison__status">Maior pressão de procura em novembro</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--neutral">Maior pressão de procura em novembro</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Transportes e funcionamento</h4></div>
   <p>Mesma estrutura de transportes; clima de novembro costuma favorecer passeios longos. Não há base para prometer maior frequência ou confiabilidade.</p>
-  <span class="seasonal-comparison__status">Operação de 2027 ainda não confirmada</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--warning">Reconfirmar</span>
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/clipboard-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Risco principal</h4></div>
   <p>Calor ainda elevado em outubro; maior procura e custo em novembro.</p>
-  <span class="seasonal-comparison__status">Compromisso entre calor e lotação</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--neutral">Compromisso entre calor e lotação</span>
 </div>
 <div class="seasonal-comparison__item">
-  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Orçamento do casal</h4></div>
+  <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Previsão de orçamento</h4></div>
   <p><strong>R$ 38.100–55.700.</strong> Cenário preliminar com provisão maior para hospedagem em novembro e 10% de contingência; não é cotação.</p>
-  <span class="seasonal-comparison__status">Estimativa direcional · reconfirmar</span>
+  <span class="seasonal-comparison__tag seasonal-comparison__tag--warning">Reconfirmar</span>
 </div>
 {% endcapture %}
 
