@@ -1,6 +1,6 @@
 # Proposta de contratos — domínio e conteúdo editorial da PoC do Egito
 
-**Versão:** 1.1 — contratos e validadores implementados; fixture sintética de migração isolada  
+**Versão:** 1.2 — contratos, validadores, fixture sintética e plano de transformação especificado  
 **Data:** 26/12/2026  
 **Base documental:** matriz v0.2 integrada à `main` pela PR #396; SHA da `main` após o merge: `0ae7c0cb27dadf0cfed241b5c0c1782e3eee42e8dcae18a74a1432e450e66c4e`  
 **Matriz de origem:** `docs/PoC_Egito_Matriz_Rastreabilidade.md` v0.2  
@@ -8,7 +8,7 @@
 
 ## 1. Objetivo e status desta proposta
 
-**Status atualizado em 26/12/2026:** os sete pontos da seção 12 foram aprovados; schemas/fixtures contratuais foram integrados pela PR #398 e validadores semânticos pela PR #399. A PR #400 acrescenta uma fixture sintética isolada de migração e testes de rastreabilidade/validação. Nenhum dado real foi convertido.
+**Status atualizado em 26/12/2026:** os sete pontos da seção 12 foram aprovados; schemas/fixtures contratuais foram integrados pela PR #398 e validadores semânticos pela PR #399. A PR #400 integrou a fixture sintética isolada de migração e seus testes de rastreabilidade/validação. Nenhum dado real foi convertido.
 
 Definir contratos conceituais e exemplos para as lacunas identificadas na matriz de rastreabilidade. O objetivo é permitir revisão semântica antes de alterar schemas, validadores, componentes ou dados.
 
@@ -499,7 +499,7 @@ As sete decisões abaixo foram aprovadas em 26/12/2026. São decisões de desenh
 
 O aceite dos sete pontos foi concedido. Para esta etapa, o gate exige schemas JSON Schema draft 2020-12, testes sintéticos cobrindo os 24 cenários, compatibilidade com os schemas existentes e preservação da fonte original. Os cenários entre registros foram implementados na PR #399, com testes sintéticos. Os limites ainda não cobertos estão discriminados na seção 10; em particular, totais orçamentários agregados e avaliação jurídica/contextual de licenças não são inferidos.
 
-A execução aprovada está dividida em PRs pequenas: contratos/schemas e testes sintéticos (PR #398, mesclada); validadores semânticos (PR #399, mesclada); fixture sintética isolada de migração (PR #400, em revisão). Nenhuma fixture extraída do roteiro real foi criada. Nenhuma conversão de registros reais, alteração do roteiro, publicação ou limpeza do legado está autorizada nesta etapa. Nenhuma PR será mesclada sem autorização explícita.
+A execução aprovada está dividida em PRs pequenas: contratos/schemas e testes sintéticos (PR #398, mesclada); validadores semânticos (PR #399, mesclada); fixture sintética isolada de migração (PR #400, mesclada). A especificação do processo de transformação está documentada em `docs/PoC_Egito_Plano_Transformacao.md`; a revisão da matriz por ocorrência é o próximo gate. Nenhuma fixture extraída do roteiro real foi criada. Nenhuma conversão de registros reais, alteração do roteiro, publicação ou limpeza do legado está autorizada nesta etapa. Nenhuma PR será mesclada sem autorização explícita.
 
 ## 14. Referências internas consultadas
 
@@ -515,7 +515,7 @@ A execução aprovada está dividida em PRs pequenas: contratos/schemas e testes
 Os schemas atuais foram consultados como baseline e permanecem inalterados nesta proposta.
 
 
-## 15. Fixtures sintéticas de migração isoladas — PR #400
+## 15. Fixtures sintéticas de migração isoladas — PR #400 (mesclada)
 
 A fixture `packages/domain/fixtures/migration/egypt-synthetic.json` é um cenário artificial de origem e destino, criado exclusivamente para testar o contrato de migração. Os nomes, descrições, contatos, valores e ativos são dados fictícios; não foram extraídos de `trips/egito.md` nem de outro roteiro.
 
@@ -533,3 +533,12 @@ Os testes `packages/domain/tests/migration-fixtures.test.ts` verificam:
 5. preservação da ordem cronológica, semântica de valor exato/faixa e propriedade de mídia da viagem.
 
 **Limite importante:** esta etapa não implementa um conversor, não afirma que o mapeamento sintético seja suficiente para o roteiro real e não autoriza inferência de dados ausentes. A fixture serve como contrato executável para uma etapa posterior de desenho/revisão do processo de transformação. `trips/egito.md` permanece somente leitura e fora do diff.
+
+
+## 16. Plano de transformação — especificação de processo
+
+A PR #400 foi mesclada com CI completo: 109 testes aprovados; Playwright responsivo aprovou 88 verificações em quatro viewports (desktop, tablet, mobile e mobile estreito), sem falhas ou itens ignorados. O build Jekyll e as validações de DOM também passaram. A publicação foi ignorada.
+
+A especificação do processo de transformação foi iniciada em `docs/PoC_Egito_Plano_Transformacao.md`. O documento define proveniência por unidade, classificação de conteúdo, pipeline em memória, regras de transformação, tratamento de ambiguidades, validação, dry-run, paridade e gates de autorização.
+
+**Limite desta etapa:** o plano não implementa conversor e não autoriza a conversão real. O próximo gate é a revisão da matriz origem → destino por ocorrência, atualizando os estados à luz dos schemas e validadores já integrados. `trips/egito.md` continua somente leitura, sem alterações.
