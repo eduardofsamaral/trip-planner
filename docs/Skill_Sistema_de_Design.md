@@ -552,4 +552,5 @@ Não reutilizar o componente de tag para Chips, Indicators ou Alerts: cada um co
 
 ## Histórico de revisão
 
+- **3.1 — 26/12/2026:** estabelece cálculo automatizado de contraste sobre os valores efetivos dos tokens CSS e explicita os limites aplicáveis a texto e foco.
 - **3.0 — 26/12/2026:** atualiza a referência à migração de tokens para refletir a conclusão dos Lotes A–E e elimina a orientação em tempo futuro que mantinha a Issue #228 artificialmente aberta.
