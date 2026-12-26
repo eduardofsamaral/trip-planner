@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.04
+**Versão:** 6.05
 
 ## Contrato universal — aplicação obrigatória em todos os roteiros
 
@@ -250,6 +250,19 @@ Os contratos de dados continuam específicos dos componentes de domínio. `InfoS
 - Informar moeda, público tarifário, data de consulta e necessidade de reconfirmação.
 
 ### 1.3 Fichas de atrações: conteúdo Markdown e estrutura HTML híbrida
+
+#### Síntese local e não duplicação de atrações
+
+- Manter o heading canônico **“Atrações e experiências”** em cada cidade-base, circuito ou agrupamento em que essa seção faça parte da estrutura editorial, mesmo quando não houver texto introdutório ou lista-resumo. A ausência de síntese não autoriza remover, renomear ou rebaixar o heading.
+- Não criar listas, inventários ou parágrafos introdutórios que apenas antecipem atrações já apresentadas em fichas individuais no mesmo agrupamento. Quando a ficha detalhada existe, ela é o local principal da informação; a síntese repetitiva deve ser removida da apresentação.
+- A regra vale para todos os destinos e agrupamentos, não apenas para os roteiros-piloto. Antes de editar, comparar o conteúdo introdutório com todas as fichas da respectiva cidade/região e confirmar a equivalência semântica; não remover por simples semelhança de palavras.
+- Não manter atrações ou experiências relevantes sem ficha própria como frases soltas, listas ou observações introdutórias. Desenvolver cada item que permaneça no roteiro — inclusive opções complementares, como uma visita adicional considerada para a cidade — em ficha própria, proporcional à sua prioridade e à evidência disponível, seguindo o contrato de atrações. A ficha deve concentrar descrição, experiência, acesso, custo, funcionamento, cuidados, integração ao roteiro e fontes, conforme aplicável.
+- Quando faltarem dados para completar uma ficha, pesquisar e preencher o que tiver suporte; identificar explicitamente tarifas, horários ou condições ainda não confirmados, sem inventar informações. Se ainda não houver evidência suficiente para sustentar a inclusão, manter o item como pendência interna de pesquisa, fora da apresentação pública, em vez de preservá-lo como texto introdutório genérico.
+- Não citar nem resumir bate-voltas em “Atrações e experiências”: eles possuem fichas próprias e já são apresentados na seção da respectiva cidade-base. Também não repetir ali logística de acesso ou condições que já estejam registradas na ficha do bate-volta ou na apresentação da cidade-base.
+- Manter em texto corrido nessa seção apenas contexto de orientação que não represente uma atração/experiência individual e que não esteja coberto por outra unidade editorial; qualquer informação operacional deve permanecer no local primário correspondente.
+- Não remover fichas individuais, seus detalhes, fontes, preços, horários, cuidados, prioridades ou condições de visita como consequência da limpeza da síntese. A alteração deve atingir somente o conteúdo redundante.
+- Se uma atração for mencionada na síntese e também tiver ficha, manter a ficha como fonte principal. Se a menção introdutória acrescentar uma condição decisória ou operacional não presente na ficha, transferir apenas essa informação única para o local editorial apropriado antes de retirar a repetição.
+- Validar no Markdown e no HTML publicado: heading canônico preservado; fichas individuais presentes; nenhuma lista-resumo duplicando as fichas; conteúdo complementar e operacional preservado. Registrar no inventário conteúdo → apresentação quais menções foram removidas, mantidas ou realocadas e por quê.
 
 - A ficha completa permanece no corpo do arquivo `trips/*.md`, como fonte editorial legível. Não transferir descrições, prioridades, indicadores, créditos, detalhes ou fontes para front matter ou arquivos `_data`.
 - Usar Markdown para texto corrido, listas, tabelas simples e ênfases sempre que isso não comprometer a composição visual.
