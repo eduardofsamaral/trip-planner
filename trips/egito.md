@@ -2037,8 +2037,6 @@ Os mapas representam os grupos efetivamente considerados. São referências visu
 
 ### Transportes
 
-
-
 {% include trip/transport-summary.html summary=page.transport_summary %}
 
 #### Voos internacionais
