@@ -57,3 +57,28 @@ Interromper e reportar antes de ampliar escopo se:
 ## Estado inicial
 
 A branch é isolada e parte de `main`. Este arquivo registra plano e baseline; não contém dados migrados nem implementa os contratos. Jekyll permanece a publicação oficial.
+
+## Checkpoint de execução — 26/12/2026
+
+### Fundação técnica inicial
+
+- Schemas iniciais de ID, referência, envelope e manifesto implementados.
+- Compilação Draft 2020-12 com Ajv 8 validada.
+- TypeScript: `npm run typecheck` aprovado no CI.
+- Vitest: `npm test` aprovado no CI.
+- Workflow isolado da PoC aprovado nas execuções PR #390 e push do commit `7cd52b671153f9fd13e3b86853cd18a98730b48cbee44ae7facd0face0bd2ac6`.
+
+### Validações complementares
+
+- Testes dos roteiros e painel no contexto da PR: sucesso.
+- Build de publicação Jekyll no contexto da PR: sucesso; isso não representa deploy nem alteração de produção.
+- Playwright responsivo: execução ainda pendente de conclusão no momento deste registro.
+- Skills governance: falhou porque a descrição da PR não continha as evidências exigidas. A descrição foi atualizada; é necessária nova execução após sincronização da branch.
+
+### Limitações e próximos incrementos
+
+- Não há lockfile versionado; o workflow ainda usa `npm install`. Gerar e revisar `package-lock.json`, depois adotar `npm ci`, antes do aceite final da fundação.
+- Os schemas são deliberadamente iniciais e não representam ainda o conjunto completo de entidades/invariantes da V13.
+- Não houve migração de dados; `trips/egito.md` permanece somente leitura.
+- Não houve merge, deploy ou corte tecnológico.
+- Próximo incremento técnico, após o fechamento autorizado desta PR: schemas completos e validação semântica independente de framework, em PR separada.
