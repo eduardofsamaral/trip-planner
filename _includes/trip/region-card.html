@@ -1,19 +1,21 @@
 {%- assign region = include -%}
-{%- assign role = region.role | default: "alternative" -%}
+{%- assign role = region.role | default: "" -%}
 {%- assign heading_level = region.heading_level | default: 5 -%}
+{%- assign role_label = "" -%}
+{%- assign role_tone = "neutral" -%}
 {%- case role -%}
-  {%- when "primary" -%}{%- assign role_label = "Região recomendada" -%}
-  {%- when "conditional" -%}{%- assign role_label = "Alternativa condicional" -%}
-  {%- when "not_recommended" -%}{%- assign role_label = "Não recomendada como base" -%}
-  {%- when "experience" -%}{%- assign role_label = "Experiência / visita" -%}
-  {%- else -%}{%- assign role_label = "Alternativa" -%}
+  {%- when "primary" -%}{%- assign role_label = "Região recomendada" -%}{%- assign role_tone = "positive" -%}
+  {%- when "alternative" -%}{%- assign role_label = "Alternativa" -%}{%- assign role_tone = "neutral" -%}
+  {%- when "conditional" -%}{%- assign role_label = "Alternativa condicional" -%}{%- assign role_tone = "warning" -%}
+  {%- when "not_recommended" -%}{%- assign role_label = "Não recomendada como base" -%}{%- assign role_tone = "warning" -%}
+  {%- when "experience" -%}{%- assign role_label = "Experiência / visita" -%}{%- assign role_tone = "info" -%}
 {%- endcase -%}
 <article class="region-card region-card--{{ role | escape }}">
   <header class="region-card__header">
     <span class="region-card__icon" aria-hidden="true">{{ region.icon | default: "📍" | escape }}</span>
     <div class="region-card__identity">
       <h{{ heading_level }} class="region-card__title">{{ region.name | escape }}</h{{ heading_level }}>
-      <span class="region-card__role">{{ role_label }}</span>
+      {% if role_label != blank %}{% include components/classification-badge.html label=role_label tone=role_tone class="region-card__role" %}{% endif %}
     </div>
   </header>
   {%- if region.image -%}
