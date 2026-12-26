@@ -58,9 +58,14 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
     if (count > 1) add("duplicate-id", "blocking", `records[${record.id}]`, `ID duplicado no escopo ${record.scope}.`);
   }
 
+  const recordReferences = records.flatMap((record, index) =>
+    Object.entries(record)
+      .filter(([key]) => !["scope", "type", "id"].includes(key))
+      .flatMap(([key, value]) => collectReferences(value, `records[${index}].${key}`)),
+  );
   const references = [
     ...collectReferences(manifest, "manifest"),
-    ...records.flatMap((record, index) => collectReferences(record, `records[${index}]`)),
+    ...recordReferences,
   ];
   for (const item of references) {
     const [issue] = validateReferences([item.reference], allRecords);
