@@ -4,17 +4,97 @@
   "title": "VisitGroup",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "type", "group_type", "title", "places"],
+  "required": [
+    "id",
+    "type",
+    "group_type",
+    "title",
+    "places"
+  ],
   "properties": {
-    "id": { "$ref": "../common/id.schema.json" },
-    "type": { "const": "VisitGroup" },
-    "group_type": { "enum": ["base", "itinerary_circuit", "regional_group", "independent_overnight", "day_trip", "passage_stop", "transit_connection"] },
-    "title": { "type": "string", "minLength": 1 },
-    "places": { "type": "array", "items": { "$ref": "../common/reference.schema.json" } },
-    "start_date": { "type": "string", "format": "date" },
-    "end_date": { "type": "string", "format": "date" },
-    "overnight_count": { "type": "integer", "minimum": 0 },
-    "parent_group": { "$ref": "../common/reference.schema.json" },
-    "notes": { "type": "string" }
+    "id": {
+      "$ref": "../common/id.schema.json"
+    },
+    "type": {
+      "const": "VisitGroup"
+    },
+    "group_type": {
+      "enum": [
+        "base",
+        "itinerary_circuit",
+        "regional_group",
+        "independent_overnight",
+        "day_trip",
+        "passage_stop",
+        "transit_connection"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "places": {
+      "type": "array",
+      "items": {
+        "$ref": "../common/reference.schema.json"
+      }
+    },
+    "start_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "end_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "overnight_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "parent_group": {
+      "$ref": "../common/reference.schema.json"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "stage_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "../common/reference.schema.json"
+      }
+    },
+    "travel_hours_each_way": {
+      "type": "number",
+      "minimum": 0
+    },
+    "effective_visit_hours": {
+      "type": "number",
+      "minimum": 0
+    },
+    "exception_justification": {
+      "enum": [
+        "F04"
+      ]
+    },
+    "access_difficulty": {
+      "type": "string",
+      "minLength": 1
+    },
+    "overnight_allocations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "date"
+        ],
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          }
+        }
+      }
+    }
   }
 }
