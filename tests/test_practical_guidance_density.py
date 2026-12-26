@@ -1,3 +1,4 @@
+import os
 import unittest
 from pathlib import Path
 
@@ -8,6 +9,10 @@ def read(path):
     return (ROOT / path).read_text(encoding="utf-8")
 
 
+@unittest.skipUnless(
+    os.environ.get("VALIDATE_TRIPS") == "1",
+    "Validação de conteúdo real só roda quando trips/** é alterado.",
+)
 class PracticalGuidanceDensityTests(unittest.TestCase):
     def test_morocco_has_named_culture_safety_subsection(self):
         morocco = read("trips/marrocos.md")

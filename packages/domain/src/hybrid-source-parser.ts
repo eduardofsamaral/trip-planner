@@ -49,6 +49,14 @@ function attributes(properties: Record<string, unknown> | undefined): SourceAttr
     value: value === true ? true : Array.isArray(value) ? value.join(" ") : value == null ? "" : String(value),
   }));
 }
+function sourceNodeText(node: SourceNode): string {
+  if (node.type === "text" || node.type === "html-comment") return node.value ?? "";
+  if (node.type === "image") {
+    const alt = node.attributes?.find((attribute) => attribute.name === "alt")?.value;
+    return typeof alt === "string" ? alt : "";
+  }
+  return (node.children ?? []).map(sourceNodeText).join("");
+}
 function nodeType(node: AstNode): string {
   if (node.type === "text") return "text";
   if (node.type === "comment") return "html-comment";
@@ -149,12 +157,14 @@ export function parseHybridSource(source: string, origin: SourceOrigin): ParsedH
   const headings: string[] = [];
   const nodes: SourceNode[] = [];
   for (const [index, child] of (hast.children ?? []).entries()) {
-    const converted = convertNode(source, child, bodyStart, `body[${index}]`, index, headings);
+    const converted = convertNode(source, child, bodyStart, `body[${index}]`, index, headings.filter(Boolean));
     if (converted.type === "heading") {
       const level = converted.level ?? 1;
-      headings.splice(level - 1);
-      headings[level - 1] = converted.children?.map((item) => item.value ?? "").join("") ?? textContent(child);
-      converted.headingAncestors = [...headings];
+      converted.headingAncestors = headings.slice(0, level - 1).filter((heading): heading is string => Boolean(heading));
+      headings.length = level - 1;
+      headings[level - 1] = sourceNodeText(converted);
+    } else {
+      converted.headingAncestors = headings.filter(Boolean);
     }
     nodes.push(converted);
   }

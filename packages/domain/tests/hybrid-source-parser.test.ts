@@ -62,6 +62,76 @@ describe("parseHybridSource — pipeline Unified/remark/rehype", () => {
     expect(unclosed.issues.some((item) => item.code === "frontmatter-unclosed")).toBe(true);
   });
 
+  it("preserves Unicode byte offsets and exact source slices", () => {
+    const source = [
+      "# Cidade 🌍",
+      "",
+      "## Contexto **histórico**",
+      "",
+      "Texto com café e 🚆.",
+      "",
+    ].join("\n");
+    const result = parseHybridSource(source, origin);
+    const paragraph = result.nodes.find((item) => item.type === "paragraph");
+    const expectedText = "Texto com café e 🚆.";
+    const expectedOffset = Buffer.byteLength(source.slice(0, source.indexOf(expectedText)), "utf8");
+    expect(paragraph?.raw).toBe(expectedText);
+    expect(paragraph?.location.start.byteOffset).toBe(expectedOffset);
+    expect(paragraph?.location.start.line).toBe(5);
+    expect(paragraph?.location.start.column).toBe(1);
+  });
+
+  it("tracks formatted heading text and only its actual ancestors", () => {
+    const source = [
+      "# Cidade 🌍",
+      "",
+      "## Contexto **histórico**",
+      "",
+      "Texto introdutório.",
+      "",
+      "### Subtítulo",
+      "",
+      "Corpo.",
+      "",
+      "## Outra seção",
+      "",
+      "Fim.",
+    ].join("\n");
+    const result = parseHybridSource(source, origin);
+    const headings = result.nodes.filter((item) => item.type === "heading");
+    const paragraphs = result.nodes.filter((item) => item.type === "paragraph");
+    expect(headings[0]?.headingAncestors).toEqual([]);
+    expect(headings[1]?.headingAncestors).toEqual(["Cidade 🌍"]);
+    expect(paragraphs[0]?.headingAncestors).toEqual(["Cidade 🌍", "Contexto histórico"]);
+    expect(headings[2]?.headingAncestors).toEqual(["Cidade 🌍", "Contexto histórico"]);
+    expect(paragraphs[1]?.headingAncestors).toEqual(["Cidade 🌍", "Contexto histórico", "Subtítulo"]);
+    expect(headings[3]?.headingAncestors).toEqual(["Cidade 🌍"]);
+    expect(paragraphs[2]?.headingAncestors).toEqual(["Cidade 🌍", "Outra seção"]);
+  });
+
+  it("supports GFM task lists, autolinks, strikethrough and reference links", () => {
+    const source = [
+      "- [x] concluído",
+      "- [ ] pendente",
+      "",
+      "Autolink https://example.org e ~~riscado~~.",
+      "",
+      "[Referência][fonte]",
+      "",
+      "[fonte]: https://example.org/referencia",
+    ].join("\n");
+    const result = parseHybridSource(source, origin);
+    const list = result.nodes.find((item) => item.type === "list");
+    expect(list?.children?.filter((item) => item.type === "list-item")).toHaveLength(2);
+    const links = result.nodes.flatMap((item) => item.children ?? []).flatMap((item) =>
+      item.type === "link" ? [item] : item.children?.filter((child) => child.type === "link") ?? []);
+    expect(links.map((item) => item.value)).toEqual(expect.arrayContaining([
+      "https://example.org",
+      "https://example.org/referencia",
+    ]));
+    expect(result.nodes.some((item) => item.children?.some((child) => child.type === "html-element" && child.value === "del"))).toBe(true);
+  });
+
   it("keeps malformed source available even when HTML is normalized by the parser", () => {
     const malformed = "<div>unclosed\n";
     const result = parseHybridSource(malformed, origin);
