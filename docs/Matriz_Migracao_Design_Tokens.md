@@ -100,8 +100,7 @@ Para novas mudanças, usar esta matriz como referência histórica e consultar o
 ---
 
 **Histórico**
-- **Conclusão — 26/12/2026:** reconciliado o estado da matriz com os Lotes A–E integrados, a validação responsiva concluída na #243 e a consolidação da PR #249. Registrada como pendência separada a medição automatizada de contraste a partir dos valores CSS efetivos (#385).
+- **Conclusão — 26/12/2026:** reconciliado o estado da matriz com os Lotes A–E integrados, a validação responsiva concluída na #243 e a consolidação da PR #249. Naquele registro, a medição automatizada de contraste a partir dos valores CSS efetivos permanecia pendente; foi concluída posteriormente pela PR #388.
 - **Versão inicial:** matriz de decisão aprovada para orientar a migração de tokens executada nas PRs #238–#242.
-
 
 - **Governança — 26/12/2026:** a PR #388 concluiu o cálculo dinâmico de contraste. A revisão da issue #385 documenta limites da fiscalização, tratamento de exceções locais e distinção entre arquitetura de temas e estado implementado.
