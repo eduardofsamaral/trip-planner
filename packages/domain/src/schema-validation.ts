@@ -1,4 +1,4 @@
-import Ajv2020, { type ValidateFunction } from "ajv/dist/2020";
+import Ajv2020Module, { type ValidateFunction } from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -27,6 +27,7 @@ export function createDomainSchemaValidators(): Record<
   DomainSchemaName,
   ValidateFunction
 > {
+  const Ajv2020 = Ajv2020Module.default;
   const ajv = new Ajv2020({ allErrors: true, strict: true });
   addFormats.default(ajv);
 
