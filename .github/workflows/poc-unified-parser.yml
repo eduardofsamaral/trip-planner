@@ -18,6 +18,8 @@ jobs:
   domain-validation:
     runs-on: ubuntu-latest
     steps:
+      - name: Configure Git SHA-256 object format
+        run: git config --global init.defaultObjectFormat sha256
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.head_ref || github.ref_name }}
