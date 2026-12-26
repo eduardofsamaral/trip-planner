@@ -64,7 +64,7 @@ describe("validateDomain — universal invariants", () => {
   });
 
   it("warns when evidence is expired or superseded", () => {
-    const evidence = { scope: "trip", type: "Evidence", id: "egypt:evidence:visa", status: "expired" };
+    const evidence = { scope: "trip" as const, type: "Evidence", id: "egypt:evidence:visa", status: "expired" };
     expect(validateDomain(valid([evidence])).map(x => x.code)).toContain("evidence-not-current");
   });
 
