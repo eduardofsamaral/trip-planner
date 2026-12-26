@@ -6,7 +6,7 @@ permalink: /metodo/sistema-de-design/
 
 # Skill — Sistema de Design
 
-**Versão:** 3.0  
+**Versão:** 3.1  
 **Projeto:** Planejador de Viagens  
 **Escopo:** governança da linguagem visual, tokens, temas, componentes visuais e validação da interface publicada.
 
@@ -266,6 +266,7 @@ Não tokenizar automaticamente todos os valores literais. Não substituir cores 
 
 **Contraste e percepção**
 - Texto normal deve atender ao contraste WCAG AA (4,5:1); texto grande, 3:1.
+- Os pares de texto e foco com consumidores identificados devem ser verificados por cálculo sobre os valores efetivos dos tokens CSS, resolvendo aliases semânticos até os valores primitivos; não usar razões hardcoded.
 - Componentes gráficos e limites de controles necessários à compreensão devem atender aos critérios aplicáveis de contraste não textual.
 - Bordas decorativas não devem ser classificadas automaticamente como controles funcionais; avaliar sua função.
 - Prioridade, estado, preço, segurança e confirmação não podem depender exclusivamente de cor ou ícone.
@@ -274,7 +275,7 @@ Não tokenizar automaticamente todos os valores literais. Não substituir cores 
 
 **Foco e operação**
 - Links, botões, disclosures e controles devem ser operáveis por teclado e ter foco visível.
-- O foco deve manter contraste e não ser cortado por contêineres, `overflow` ou camadas.
+- O foco deve manter contraste e não ser cortado por contêineres, `overflow` ou camadas. Os indicadores de foco devem atender a 3:1 contra as superfícies adjacentes aplicáveis.
 - Áreas clicáveis devem ter dimensão e espaçamento suficientes para uso por toque.
 - Não usar hover como única forma de revelar informação ou ação.
 - Interações devem manter comportamento previsível com teclado, toque e leitor de tela.
@@ -551,4 +552,5 @@ Não reutilizar o componente de tag para Chips, Indicators ou Alerts: cada um co
 
 ## Histórico de revisão
 
+- **3.1 — 26/12/2026:** estabelece cálculo automatizado de contraste sobre os valores efetivos dos tokens CSS e explicita os limites aplicáveis a texto e foco.
 - **3.0 — 26/12/2026:** atualiza a referência à migração de tokens para refletir a conclusão dos Lotes A–E e elimina a orientação em tempo futuro que mantinha a Issue #228 artificialmente aberta.
