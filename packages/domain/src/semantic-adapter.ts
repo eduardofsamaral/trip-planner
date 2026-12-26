@@ -237,13 +237,11 @@ function defaultClassification(sourceKind: string, frontmatter: boolean): {
 function frontmatterUnits(parsed: ParsedHybridSource, issues: SemanticAdapterIssue[]): SemanticSourceUnit[] {
   if (!parsed.frontMatter) return [];
   const rawFrontMatter = parsed.frontMatter.raw;
-  const openingLength = rawFrontMatter.startsWith("---\\r\\n")
-    ? 5
-    : rawFrontMatter.startsWith("---\\n")
-      ? 4
-      : -1;
-  const closingIndex = rawFrontMatter.lastIndexOf("\\n---");
-  if (openingLength < 0 || closingIndex < openingLength) {
+  const openingLineEnd = rawFrontMatter.indexOf("\\n");
+  const yamlStart = openingLineEnd + 1;
+  const closingIndex = rawFrontMatter.lastIndexOf("---");
+  if (!rawFrontMatter.startsWith("---") || openingLineEnd < 0 ||
+      closingIndex <= yamlStart || rawFrontMatter[closingIndex - 1] !== "\\n") {
     issues.push({
       code: "semantic-frontmatter-delimiters",
       severity: "blocking",
@@ -252,8 +250,7 @@ function frontmatterUnits(parsed: ParsedHybridSource, issues: SemanticAdapterIss
     });
     return [];
   }
-  const yamlStart = openingLength;
-  const yamlSource = rawFrontMatter.slice(yamlStart, closingIndex);
+  const yamlSource = rawFrontMatter.slice(yamlStart, closingIndex).replace(/\\r$/, "");
   const document = parseDocument(yamlSource, { uniqueKeys: true, prettyErrors: true });
   if (document.errors.length > 0) {
     for (const error of document.errors) {
