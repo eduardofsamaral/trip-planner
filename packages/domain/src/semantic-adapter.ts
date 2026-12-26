@@ -236,7 +236,22 @@ function defaultClassification(sourceKind: string, frontmatter: boolean): {
 
 function frontmatterUnits(parsed: ParsedHybridSource, issues: SemanticAdapterIssue[]): SemanticSourceUnit[] {
   if (!parsed.frontMatter) return [];
-  const document = parseDocument(parsed.frontMatter.raw, { uniqueKeys: true, prettyErrors: true });
+  const rawFrontMatter = parsed.frontMatter.raw;
+  const opening = rawFrontMatter.match(/^---[ \\t]*\\r?\\n/);
+  const closingMatches = [...rawFrontMatter.matchAll(/\\r?\\n---[ \\t]*(?:\\r?\\n|$)/g)];
+  const closing = closingMatches.at(-1);
+  if (!opening || !closing || closing.index === undefined) {
+    issues.push({
+      code: "semantic-frontmatter-delimiters",
+      severity: "blocking",
+      path: "frontmatter",
+      message: "Não foi possível isolar o conteúdo YAML entre os delimitadores do front matter.",
+    });
+    return [];
+  }
+  const yamlStart = opening[0].length;
+  const yamlSource = rawFrontMatter.slice(yamlStart, closing.index);
+  const document = parseDocument(yamlSource, { uniqueKeys: true, prettyErrors: true });
   if (document.errors.length > 0) {
     for (const error of document.errors) {
       issues.push({
@@ -264,8 +279,8 @@ function frontmatterUnits(parsed: ParsedHybridSource, issues: SemanticAdapterIss
       });
       return [];
     }
-    const start = pair.key?.range?.[0] ?? pair.range?.[0] ?? 0;
-    const end = pair.value?.range?.[2] ?? pair.value?.range?.[1] ?? pair.range?.[2] ?? pair.range?.[1] ?? start;
+    const start = yamlStart + (pair.key?.range?.[0] ?? pair.range?.[0] ?? 0);
+    const end = yamlStart + (pair.value?.range?.[2] ?? pair.value?.range?.[1] ?? pair.range?.[2] ?? pair.range?.[1] ?? 0);
     const selector: SourceSelector = { kind: "frontmatter", value: "/" + escapePointerToken(key) };
     const value = values[key];
     const defaults = defaultClassification("frontmatter-field", true);
@@ -273,7 +288,7 @@ function frontmatterUnits(parsed: ParsedHybridSource, issues: SemanticAdapterIss
       id: parsed.origin.sourceId + "@" + parsed.sha256.slice(0, 12) + ":" + selectorKey(selector),
       selector,
       source_kind: "frontmatter-field",
-      raw: parsed.frontMatter!.raw.slice(start, end),
+      raw: rawFrontMatter.slice(start, end),
       value,
       text: typeof value === "string" ? value : JSON.stringify(value ?? null),
       location: locationAt(parsed.raw, start, end),
