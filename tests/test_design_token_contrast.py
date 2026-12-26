@@ -10,12 +10,12 @@ SCSS_PATH = Path("assets/main.scss")
 
 def _root_tokens():
     scss = SCSS_PATH.read_text(encoding="utf-8")
-    root = re.search(r":root\\s*\\{(?P<body>.*?)\\n\\}", scss, re.DOTALL)
+    root = re.search(r":root\s*\{(?P<body>.*?)\n\}", scss, re.DOTALL)
     assert root, "The :root token block must exist in assets/main.scss"
     return dict(
         (name, value.strip())
         for name, value in re.findall(
-            r"(--[a-zA-Z0-9_-]+)\\s*:\\s*([^;]+);", root.group("body")
+            r"(--[a-zA-Z0-9_-]+)\s*:\s*([^;]+);", root.group("body")
         )
     )
 
@@ -24,7 +24,7 @@ def _resolve_token(token, tokens, seen=()):
     assert token in tokens, f"Missing required CSS token: {token}"
     assert token not in seen, f"Cyclic CSS token reference: {' -> '.join((*seen, token))}"
     value = tokens[token]
-    reference = re.fullmatch(r"var\\(\\s*(--[a-zA-Z0-9_-]+)\\s*\\)", value)
+    reference = re.fullmatch(r"var\(\s*(--[a-zA-Z0-9_-]+)\s*\)", value)
     if reference:
         return _resolve_token(reference.group(1), tokens, (*seen, token))
     return _parse_opaque_srgb(value, token)
@@ -42,9 +42,9 @@ def _parse_opaque_srgb(value, token):
         return tuple(int(raw[index:index + 2], 16) / 255 for index in (0, 2, 4))
 
     rgb = re.fullmatch(
-        r"rgba?\\(\\s*(\\d+(?:\\.\\d+)?)\\s*,\\s*"
-        r"(\\d+(?:\\.\\d+)?)\\s*,\\s*(\\d+(?:\\.\\d+)?)"
-        r"(?:\\s*,\\s*(\\d+(?:\\.\\d+)?))?\\s*\\)",
+        r"rgba?\(\s*(\d+(?:\.\d+)?)\s*,\s*"
+        r"(\d+(?:\.\d+)?)\s*,\s*(\d+(?:\.\d+)?)"
+        r"(?:\s*,\s*(\d+(?:\.\d+)?))?\s*\)",
         value,
     )
     if rgb:
@@ -93,22 +93,17 @@ def _assert_pairs_meet_threshold(pairs, threshold, tokens):
                 f"{label}: {foreground} on {background} = {ratio:.2f}:1 "
                 f"(required {threshold:.1f}:1)"
             )
-    assert not failures, "WCAG contrast regressions:\\n- " + "\\n- ".join(failures)
+    assert not failures, "WCAG contrast regressions:\n- " + "\n- ".join(failures)
 
 
 def test_wcag_contrast_formula_matches_reference_values():
     black = (0.0, 0.0, 0.0)
     white = (1.0, 1.0, 1.0)
-    gray_777 = tuple(0x77 / 255 for _ in range(3))
+    tokens = {"black": "#000000", "white": "#ffffff", "gray": "#777777"}
     assert _relative_luminance(black) == 0
     assert _relative_luminance(white) == 1
-    assert _contrast_ratio("#000000", "#ffffff", {
-        "black": "#000000", "white": "#ffffff"
-    }) == 21
-    assert _contrast_ratio("#777777", "#ffffff", {
-        "gray": "#777777", "white": "#ffffff"
-    }) < 4.5
-    assert len(gray_777) == 3  # Keep the reference sRGB tuple explicit.
+    assert _contrast_ratio("black", "white", tokens) == 21
+    assert _contrast_ratio("gray", "white", tokens) < 4.5
 
 
 def test_normal_text_pairs_meet_wcag_aa_from_effective_css_tokens():
