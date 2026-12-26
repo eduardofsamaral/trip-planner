@@ -1,8 +1,8 @@
 # Estratégia de identidade e armazenamento — PoC de migração do Egito
 
-**Versão:** 0.1 — proposta para revisão; nenhuma implementação ou migração executada  
+**Versão:** 0.2 — envelopes separados integrados ao loader; sem migração de dados  
 **Data:** 26/12/2026  
-**Base:** `main` em `3bf8278112e80cedb8ed279f3b3672061554f3abef81bca3194b83788dc1c598`  
+**Base:** merge da PR #404 `a8a8a62b95711fe1c3ded356da0dcdf04bbb1e2d53cf1e534b17230181545e77`  
 **Fonte legada protegida:** `trips/egito.md`  
 **SHA de referência:** `f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d`
 
@@ -20,10 +20,10 @@ A implementação integrada já estabelece:
 - Referências tipadas com `scope` (`shared` ou `trip`), `type` e `id`, conforme `common/reference.schema.json`.
 - `trip_id` próprio no manifesto, distinto dos IDs dos registros.
 - Registros compartilhados e registros da viagem em coleções separadas no `DomainDataset`.
-- Envelopes YAML com `schema_version`, `trip_id` e `records`.
-- Carregamento sem I/O em `loadTripDataset`, que recebe manifesto, envelopes compartilhados e envelopes da viagem.
+- Envelopes YAML distintos: `SharedAggregateEnvelope` (`schema_version` + `records`) e `TripAggregateEnvelope` (`schema_version` + `trip_id` + `records`).
+- Carregamento sem I/O em `loadTripDataset`, que recebe manifesto, catálogo shared global e envelopes da viagem.
 
-Há, porém, uma tensão que precisa ser resolvida antes do conversor: hoje o loader exige que todo envelope compartilhado também declare o mesmo `trip_id` do manifesto. Isso faz o agregado compartilhado funcionar como uma coleção compartilhada carregada no contexto de uma viagem, não como catálogo global independente. O contrato de referência permite escopo `shared`, mas o envelope/loader ainda não expressa plenamente um repositório compartilhado global.
+A PR #405 resolveu a incompatibilidade estrutural: o loader não exige mais `trip_id` no catálogo shared e valida os agregados da viagem contra o `trip_id` do manifesto. O mesmo catálogo global pode ser fornecido a manifests diferentes sem copiar ou reescrever seus envelopes. O loader continua sendo uma função por viagem: a reutilização física/cache do catálogo entre várias chamadas é responsabilidade do chamador e não é implementada nesta etapa.
 
 O resolvedor atual identifica unicidade por `scope + id` e depois confere o tipo. Portanto, IDs duplicados dentro do mesmo escopo são inválidos mesmo que os tipos sejam diferentes. O mesmo texto de ID pode existir em escopos distintos, mas isso deve ser evitado salvo necessidade explícita.
 
@@ -152,22 +152,21 @@ Regras:
 - a divisão de agregados deve seguir coesão e dependências, não a ordem visual das seções;
 - artefatos de proveniência/dry-run podem ser temporários ou versionados conforme decisão posterior; não publicar conteúdo interno por incluí-los no diretório de dados públicos.
 
-### 5.4 Ajustes necessários no contrato de envelope
+### 5.4 Contratos de envelope integrados na PR #405
 
-A separação física entre catálogo global e dados da viagem exige rever o envelope atual. Recomenda-se distinguir:
+A separação foi implementada com dois schemas explícitos:
 
 - **SharedAggregateEnvelope:** `schema_version` + `records` + metadados opcionais; sem `trip_id`.
 - **TripAggregateEnvelope:** `schema_version` + `trip_id` + `records` + metadados opcionais.
 
-O loader deverá:
-- carregar o catálogo compartilhado uma vez, independentemente da viagem;
-- carregar os agregados da viagem somente no contexto do `trip_id` declarado no manifesto;
-- rejeitar registro shared dentro de envelope trip e vice-versa;
-- validar unicidade de IDs por escopo em todo o dataset carregado;
-- validar referências por `scope + id` e conferir o tipo declarado;
-- não depender de nomes/caminhos de arquivos para resolver referências.
+O loader agora:
+- aceita catálogo shared sem vínculo a manifesto;
+- valida `trip_id` somente nos envelopes trip;
+- rejeita `trip_id` indevido no envelope shared;
+- rejeita registro com escopo declarado incompatível com o envelope;
+- normaliza o escopo de cada registro a partir do envelope.
 
-Essa mudança é proposta, não implementada nesta etapa. A compatibilidade com os envelopes atuais deve ser coberta por testes antes de qualquer alteração de schema.
+O schema genérico anterior permanece registrado durante a transição, mas não é mais usado por `loadTripDataset`. A API continua carregando um manifesto por chamada; cache ou carregamento único do catálogo para várias viagens fica fora deste incremento.
 
 ## 6. Versionamento, alterações e exclusões
 
@@ -221,18 +220,18 @@ A relação deve ser bidirecionalmente auditável: da ocorrência original aos r
 
 ## 10. Critérios de aceite desta estratégia
 
-- [ ] Formato de ID compatível com o schema atual e com unicidade por escopo.
-- [ ] Política explícita de imutabilidade, atribuição, aposentadoria e não reutilização.
-- [ ] Critérios verificáveis para classificar registros como shared ou trip.
-- [ ] Formato YAML justificado e separado da narrativa.
-- [ ] Organização física candidata sem acoplamento ao gerador de site.
-- [ ] Diferença entre envelope compartilhado global e envelope de viagem identificada e especificada.
-- [ ] Proveniência separada dos fatos canônicos e ligada por referências tipadas.
-- [ ] Riscos convertidos em casos de teste do dry-run ampliado.
-- [ ] Nenhuma fonte real ou roteiro alterado.
+- [x] Formato de ID compatível com o schema atual e com unicidade por escopo.
+- [x] Política explícita de imutabilidade, atribuição, aposentadoria e não reutilização.
+- [x] Critérios verificáveis para classificar registros como shared ou trip.
+- [x] Formato YAML justificado e separado da narrativa.
+- [x] Organização física candidata sem acoplamento ao gerador de site.
+- [x] Diferença entre envelope compartilhado global e envelope de viagem implementada e testada na PR #405.
+- [x] Proveniência separada dos fatos canônicos e ligada por referências tipadas.
+- [x] Riscos de envelope convertidos em testes de schema e loader.
+- [x] Nenhuma fonte real ou roteiro alterado.
 
 ## 11. Próximo gate
 
-Após revisão desta proposta, o próximo incremento será ampliar exclusivamente a fixture sintética e o dry-run para provar identidade estável, catálogo shared global, armazenamento por agregados, referências, proveniência, determinismo, round-trip e relatório de paridade. Essa implementação deverá permanecer isolada e não ler nem converter `trips/egito.md`.
+O próximo incremento deve validar um parser híbrido Markdown/HTML sobre uma cópia sintética representativa da estrutura do roteiro, sem abrir `trips/egito.md`. Deve cobrir front matter, Markdown, HTML embutido, tabelas, listas, imagens, links, atributos, blocos editoriais e marcadores de publicação, gerando uma representação intermediária com localizadores e proveniência. A escolha da biblioteca/parser deve ser justificada por testes de preservação e não pode gerar nem gravar registros canônicos reais.
 
-A migração real continuará não autorizada até revisão do dry-run, resolução das ambiguidades e autorização explícita.
+A migração real continuará não autorizada até revisão do parser, cobertura de proveniência, paridade, ambiguidades e autorização explícita.
