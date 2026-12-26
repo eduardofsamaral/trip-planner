@@ -122,7 +122,8 @@
         "type": "object",
         "properties": {
           "travel_hours_each_way": {
-            "exclusiveMinimum": 3
+            "exclusiveMinimum": 3,
+            "type": "number"
           }
         },
         "required": [
