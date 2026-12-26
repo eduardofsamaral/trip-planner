@@ -128,6 +128,9 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
     if (sequences.has(key)) add("duplicate-stage-sequence", "blocking", `records[${stage.id}].sequence`, "Número de sequência de etapa duplicado no mesmo agrupamento.");
     sequences.add(key);
   }
+  for (const circuit of groups.filter((group) => group.group_type === "itinerary_circuit" && !stagesByGroup.has(group.id))) {
+    add("circuit-without-stages", "blocking", `records[${circuit.id}].stage_refs`, "Circuito itinerante deve possuir etapas explícitas.");
+  }
   for (const [groupId, groupStages] of stagesByGroup) {
     const group = groupById.get(groupId);
     if (group?.group_type !== "itinerary_circuit") continue;
