@@ -302,3 +302,13 @@ Na migração dos pilotos, os valores legados foram convertidos sem alterar seu 
 ## 16. StayCard — limite atual dos estados de pesquisa
 
 A auditoria dos 16 roteiros da `main` não encontrou ocorrências de `evidence_state`, `quote_state` ou `eligibility_state` nos dados dos roteiros. Portanto, ainda não há literais reais para inventariar ou normalizar nesses campos. O renderer os exibe como texto de pesquisa, não como ClassificationBadge. Os termos descritivos anteriormente listados são exemplos conceituais, não enums aprovados. Não migrar nem criar valores categóricos até que existam ocorrências reais e critérios de domínio verificáveis. `evidence_note`, `quote_note`, `eligibility_note` e `research_note` permanecem independentes.
+
+## 17. BudgetCategory — taxonomia, ordem e iconografia do orçamento
+
+- Os painéis dos roteiros usam uma taxonomia compartilhada para categorias equivalentes. Rótulos canônicos: **Voos internacionais**, **Hospedagem**, **Transporte interno**, **Alimentação**, **Atrações e excursões**, **Seguro-viagem** e **Despesas diversas**.
+- Manter essa ordem relativa nos dois roteiros. Categorias específicas podem ser inseridas junto ao grupo semântico correspondente, sem deslocar a ordem relativa das categorias comuns.
+- Categorias específicas permanecem quando representam custos reais do destino: **Circuito compartilhado** e **Bate-volta Meknes + Volubilis** em Marrocos; **Vistos** no Egito. Não criar categorias vazias no outro roteiro apenas para obter simetria.
+- O rótulo deve identificar a natureza do custo, enquanto a nota registra escopo, quantidade, percurso e condições. Não usar nomes de modalidades como substitutos de categorias comuns: por exemplo, “Voos multi-city” continua sendo **Voos internacionais**; “Trens e mobilidade” integra **Transporte interno**.
+- Ícones locais são decorativos e devem distinguir a natureza do custo: route.svg para voos internacionais; bed.svg para hospedagem; bus.svg ou train.svg para transporte interno conforme a modalidade predominante documentada; car.svg para circuito rodoviário contratado; utensils.svg para alimentação; ticket.svg para atrações/ingressos; map-pin.svg para bate-volta; shield-check.svg para seguro; book-open.svg para vistos; credit-card.svg para despesas diversas. Não reutilizar o mesmo ícone para categorias distintas quando houver ícone específico disponível.
+- A padronização é editorial e semântica: não autoriza alterar valores, faixas, premissas, contingência, escopo, fontes, notas de incerteza ou inclusão/exclusão de serviços. A ausência de cotação deve continuar explícita.
+- Validar em cada roteiro a sequência, os rótulos, os ícones e a preservação dos valores/notas no Markdown e no DOM publicado.
