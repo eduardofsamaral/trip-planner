@@ -83,5 +83,21 @@ class GastronomyTagSemanticTests(unittest.TestCase):
         self.assertIn("evidência", SKILL)
 
 
+    def test_food_card_dish_row_and_badge_keep_two_column_layout(self):
+        self.assertIn(
+            ".food-card--dish .food-card__dish-row { display: grid;",
+            SCSS,
+        )
+        self.assertNotIn(
+            ".food-card--dish .food-card--dish .food-card__dish-row",
+            SCSS,
+        )
+        self.assertIn(
+            ".food-card--dish .food-card__badge { flex: 0 0 auto;",
+            SCSS,
+        )
+        self.assertIn("width: max-content", SCSS)
+
+
 if __name__ == "__main__":
     unittest.main()
