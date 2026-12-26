@@ -2571,9 +2571,10 @@ blockquote, .site-footer, .site-footer p, .site-footer li, .site-footer .p-name 
 .seasonal-comparison__item-heading img { flex: 0 0 auto; width: var(--ds-semantic-space-lg); height: var(--ds-semantic-space-lg); }
 .seasonal-comparison__item-heading h4 { margin: 0; color: var(--ds-semantic-color-text-primary); font-size: var(--ds-semantic-font-size-sm); }
 .seasonal-comparison__item p { margin: var(--ds-semantic-space-xs) 0 0; font-size: var(--ds-semantic-font-size-sm); line-height: var(--ds-semantic-line-height-body); }
-.seasonal-comparison__advantage, .seasonal-comparison__status { display: inline-block; margin-top: var(--ds-semantic-space-sm); font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-semibold); }
-.seasonal-comparison__advantage { color: var(--ds-semantic-color-text-success); }
-.seasonal-comparison__status { color: var(--ds-semantic-color-text-secondary); }
+.seasonal-comparison__tag { display: inline-flex; align-items: center; width: fit-content; margin-top: var(--ds-semantic-space-sm); padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm); border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-pill); color: var(--ds-semantic-color-text-secondary); background: var(--ds-semantic-color-surface-card); font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-semibold); line-height: var(--ds-semantic-line-height-compact); }
+.seasonal-comparison__tag--positive { color: var(--ds-semantic-color-text-success); border-color: var(--ds-semantic-color-text-success); background: var(--ds-semantic-color-surface-success); }
+.seasonal-comparison__tag--alternative { color: var(--ds-semantic-color-text-secondary); background: var(--ds-semantic-color-surface-soft); }
+.seasonal-comparison__tag--warning { color: var(--ds-semantic-color-text-warning); border-color: var(--ds-semantic-color-text-warning); background: var(--ds-semantic-color-surface-warning); }
 .seasonal-comparison__decision { margin-top: var(--ds-semantic-space-md); padding: var(--ds-semantic-space-md); border-left: var(--ds-semantic-border-width) solid var(--ds-semantic-color-accent); border-radius: var(--ds-semantic-radius-md); background: var(--ds-semantic-color-surface-soft); }
 .seasonal-comparison__decision p { margin: 0; }
 .seasonal-comparison__sources { margin: var(--ds-semantic-space-xs) 0 0; color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); }
