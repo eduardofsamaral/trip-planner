@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trip-planner.local/schemas/domain/media-usage.schema.json",
+  "title": "MediaUsage",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "asset", "role"],
+  "properties": {
+    "id": { "$ref": "../common/id.schema.json" },
+    "type": { "const": "MediaUsage" },
+    "asset": { "$ref": "../common/reference.schema.json" },
+    "subject": { "$ref": "../common/reference.schema.json" },
+    "role": { "enum": ["hero", "gallery", "thumbnail", "map", "illustration", "decorative"] },
+    "position": { "type": "integer", "minimum": 0 },
+    "caption": { "type": "string" },
+    "alt": { "type": "string" },
+    "visibility": { "enum": ["public", "internal", "withheld"] }
+  }
+}
