@@ -37,7 +37,7 @@ describe("validateDomain — universal invariants", () => {
 
   it("blocks duplicate IDs in the same scope", () => {
     const data = valid([base("egypt:visit-group:cairo", "base")]);
-    data.records.push(base("egypt:visit-group:cairo", "base"));
+    data.records = [...data.records, base("egypt:visit-group:cairo", "base")];
     expect(validateDomain(data).map(x => x.code)).toContain("duplicate-id");
   });
 
@@ -69,12 +69,12 @@ describe("validateDomain — universal invariants", () => {
   });
 
   it("warns when an activity has no clock time, but keeps the record valid", () => {
-    const activity = { scope: "trip", type: "Activity", id: "egypt:activity:free-time", activity_type: "free_time" };
+    const activity = { scope: "trip" as const, type: "Activity", id: "egypt:activity:free-time", activity_type: "free_time" };
     expect(validateDomain(valid([activity]))).toEqual([]);
   });
 
   it("keeps a day without activities valid", () => {
-    const day = { scope: "trip", type: "DayPlan", id: "egypt:day:rest", day_number: 1, activity_refs: [] };
+    const day = { scope: "trip" as const, type: "DayPlan", id: "egypt:day:rest", day_number: 1, activity_refs: [] };
     expect(validateDomain(valid([day]))).toEqual([]);
   });
 
