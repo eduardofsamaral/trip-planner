@@ -4,7 +4,7 @@ import { validateDomain, type DomainDataset, type DomainRecord } from "../src/se
 const rec = { scope: "shared" as const, type: "Place", id: "place:airport:rec" };
 const cairo = { scope: "shared" as const, type: "Place", id: "place:city:cairo" };
 const base = (id: string, group_type: string, places: unknown[] = [cairo]): DomainRecord =>
-  ({ scope: "trip", type: "VisitGroup", id, group_type, places } as DomainRecord);
+  ({ scope: "trip" as const, type: "VisitGroup", id, group_type, places } as DomainRecord);
 const valid = (records: DomainRecord[] = []): DomainDataset => ({
   manifest: {
     trip_id: "egypt",
@@ -52,14 +52,14 @@ describe("validateDomain — universal invariants", () => {
   });
 
   it("blocks day trips beyond three hours each way without F04", () => {
-    const group = { ...base("egypt:visit-group:remote", "day_trip"), parent_group: { scope: "trip", type: "VisitGroup", id: "egypt:visit-group:base" }, travel_hours_each_way: 4 };
+    const group = { ...base("egypt:visit-group:remote", "day_trip"), parent_group: { scope: "trip" as const, type: "VisitGroup", id: "egypt:visit-group:base" }, travel_hours_each_way: 4 };
     const data = valid([base("egypt:visit-group:base", "base"), group]);
     expect(validateDomain(data).map(x => x.code)).toContain("day-trip-duration-exceeded");
   });
 
   it("accepts F04 only with four effective visit hours", () => {
     const parent = base("egypt:visit-group:base", "base");
-    const excursion = { ...base("egypt:visit-group:remote", "day_trip"), parent_group: { scope: "trip", type: "VisitGroup", id: parent.id }, travel_hours_each_way: 3.5, exception_justification: "F04", effective_visit_hours: 4, access_difficulty: "Acesso remoto e logística singular" };
+    const excursion = { ...base("egypt:visit-group:remote", "day_trip"), parent_group: { scope: "trip" as const, type: "VisitGroup", id: parent.id }, travel_hours_each_way: 3.5, exception_justification: "F04", effective_visit_hours: 4, access_difficulty: "Acesso remoto e logística singular" };
     expect(validateDomain(valid([parent, excursion]))).toEqual([]);
   });
 
@@ -80,17 +80,17 @@ describe("validateDomain — universal invariants", () => {
 
   it("blocks duplicate day numbers and stage sequence numbers", () => {
     const data = valid([
-      { scope: "trip", type: "DayPlan", id: "egypt:day:a", day_number: 1 },
-      { scope: "trip", type: "DayPlan", id: "egypt:day:b", day_number: 1 },
-      { scope: "trip", type: "RouteStage", id: "egypt:route-stage:a", sequence: 1 },
-      { scope: "trip", type: "RouteStage", id: "egypt:route-stage:b", sequence: 1 },
+      { scope: "trip" as const, type: "DayPlan", id: "egypt:day:a", day_number: 1 },
+      { scope: "trip" as const, type: "DayPlan", id: "egypt:day:b", day_number: 1 },
+      { scope: "trip" as const, type: "RouteStage", id: "egypt:route-stage:a", sequence: 1 },
+      { scope: "trip" as const, type: "RouteStage", id: "egypt:route-stage:b", sequence: 1 },
     ]);
     expect(validateDomain(data).map(x => x.code)).toEqual(expect.arrayContaining(["duplicate-day-number", "duplicate-stage-sequence"]));
   });
 
   it("blocks an unresolved typed reference", () => {
     const data = valid([{
-      scope: "trip", type: "Activity", id: "egypt:activity:pyramids",
+      scope: "trip" as const, type: "Activity", id: "egypt:activity:pyramids",
       place: { scope: "shared", type: "Place", id: "place:city:giza" },
     }]);
     expect(validateDomain(data).map(x => x.code)).toContain("missing-reference");
@@ -98,7 +98,7 @@ describe("validateDomain — universal invariants", () => {
 
   it("blocks F04 without the minimum effective visit", () => {
     const parent = base("egypt:visit-group:base", "base");
-    const excursion = { ...base("egypt:visit-group:remote", "day_trip"), parent_group: { scope: "trip", type: "VisitGroup", id: parent.id }, travel_hours_each_way: 3.5, exception_justification: "F04", effective_visit_hours: 2 };
+    const excursion = { ...base("egypt:visit-group:remote", "day_trip"), parent_group: { scope: "trip" as const, type: "VisitGroup", id: parent.id }, travel_hours_each_way: 3.5, exception_justification: "F04", effective_visit_hours: 2 };
     expect(validateDomain(valid([parent, excursion])).map(x => x.code)).toContain("day-trip-f04-insufficient-visit");
   });
 });
@@ -116,13 +116,13 @@ describe("validateDomain — fixtures F01–F16", () => {
 
   it("F03 accepts a regular day trip up to three hours each way", () => {
     const parent = base("egypt:visit-group:base", "base");
-    const trip = { ...base("egypt:visit-group:nearby", "day_trip"), parent_group: { scope: "trip", type: "VisitGroup", id: parent.id }, travel_hours_each_way: 3 };
+    const trip = { ...base("egypt:visit-group:nearby", "day_trip"), parent_group: { scope: "trip" as const, type: "VisitGroup", id: parent.id }, travel_hours_each_way: 3 };
     expect(validateDomain(valid([parent, trip]))).toEqual([]);
   });
 
   it("F04 requires small excess, concrete access rationale and four effective visit hours", () => {
     const parent = base("egypt:visit-group:base", "base");
-    const trip = { ...base("egypt:visit-group:remote", "day_trip"), parent_group: { scope: "trip", type: "VisitGroup", id: parent.id }, travel_hours_each_way: 3.5, exception_justification: "F04", effective_visit_hours: 4, access_difficulty: "Acesso singular por estrada remota" };
+    const trip = { ...base("egypt:visit-group:remote", "day_trip"), parent_group: { scope: "trip" as const, type: "VisitGroup", id: parent.id }, travel_hours_each_way: 3.5, exception_justification: "F04", effective_visit_hours: 4, access_difficulty: "Acesso singular por estrada remota" };
     expect(validateDomain(valid([parent, trip]))).toEqual([]);
   });
 
@@ -133,20 +133,20 @@ describe("validateDomain — fixtures F01–F16", () => {
 
   it("F06 requires distinct arrival and departure legs at a transit connection", () => {
     const place = { scope: "shared", type: "Place", id: "place:airport:rec" };
-    const incoming = { scope: "trip", type: "TransportLeg", id: "egypt:transport-leg:in" };
-    const outgoing = { scope: "trip", type: "TransportLeg", id: "egypt:transport-leg:out" };
+    const incoming = { scope: "trip" as const, type: "TransportLeg", id: "egypt:transport-leg:in" };
+    const outgoing = { scope: "trip" as const, type: "TransportLeg", id: "egypt:transport-leg:out" };
     const records = [
       { ...incoming, mode: "flight", from: place, to: place },
       { ...outgoing, mode: "flight", from: place, to: place },
-      { scope: "trip", type: "TransitConnection", id: "egypt:transit:rec", place, arrival_leg: incoming, departure_leg: outgoing },
+      { scope: "trip" as const, type: "TransitConnection", id: "egypt:transit:rec", place, arrival_leg: incoming, departure_leg: outgoing },
     ] as DomainRecord[];
     expect(validateDomain(valid(records))).toEqual([]);
   });
 
   it("F07 represents shared transport once and links multiple consumers", () => {
-    const leg = { scope: "trip", type: "TransportLeg", id: "egypt:transport-leg:shared", mode: "train", from: rec, to: cairo, shared_by: [
-      { scope: "trip", type: "VisitGroup", id: "egypt:visit-group:a" },
-      { scope: "trip", type: "VisitGroup", id: "egypt:visit-group:b" },
+    const leg = { scope: "trip" as const, type: "TransportLeg", id: "egypt:transport-leg:shared", mode: "train", from: rec, to: cairo, shared_by: [
+      { scope: "trip" as const, type: "VisitGroup", id: "egypt:visit-group:a" },
+      { scope: "trip" as const, type: "VisitGroup", id: "egypt:visit-group:b" },
     ] };
     const a = base("egypt:visit-group:a", "base");
     const b = base("egypt:visit-group:b", "base");
@@ -155,11 +155,11 @@ describe("validateDomain — fixtures F01–F16", () => {
 
   it("F08 blocks a discontinuous itinerary circuit", () => {
     const circuit = { ...base("egypt:visit-group:circuit", "itinerary_circuit", [cairo, { scope: "shared", type: "Place", id: "place:city:aswan" }]), stage_refs: [
-      { scope: "trip", type: "RouteStage", id: "egypt:route-stage:a" },
-      { scope: "trip", type: "RouteStage", id: "egypt:route-stage:b" },
+      { scope: "trip" as const, type: "RouteStage", id: "egypt:route-stage:a" },
+      { scope: "trip" as const, type: "RouteStage", id: "egypt:route-stage:b" },
     ] };
-    const a = { scope: "trip", type: "RouteStage", id: "egypt:route-stage:a", sequence: 1, group: { scope: "trip", type: "VisitGroup", id: circuit.id }, from: cairo, to: rec };
-    const b = { scope: "trip", type: "RouteStage", id: "egypt:route-stage:b", sequence: 2, group: { scope: "trip", type: "VisitGroup", id: circuit.id }, from: cairo, to: rec };
+    const a = { scope: "trip" as const, type: "RouteStage", id: "egypt:route-stage:a", sequence: 1, group: { scope: "trip" as const, type: "VisitGroup", id: circuit.id }, from: cairo, to: rec };
+    const b = { scope: "trip" as const, type: "RouteStage", id: "egypt:route-stage:b", sequence: 2, group: { scope: "trip" as const, type: "VisitGroup", id: circuit.id }, from: cairo, to: rec };
     expect(validateDomain(valid([circuit, a, b] as DomainRecord[])).map(x => x.code)).toContain("circuit-stage-discontinuity");
   });
 
@@ -174,30 +174,30 @@ describe("validateDomain — fixtures F01–F16", () => {
   });
 
   it("F11 accepts an overnight transport leg with explicit offsets", () => {
-    const leg = { scope: "trip", type: "TransportLeg", id: "egypt:transport-leg:night", mode: "train", from: rec, to: cairo, departure_local: "2027-10-02T22:00:00+02:00", arrival_local: "2027-10-03T06:00:00+02:00", overnight: true };
+    const leg = { scope: "trip" as const, type: "TransportLeg", id: "egypt:transport-leg:night", mode: "train", from: rec, to: cairo, departure_local: "2027-10-02T22:00:00+02:00", arrival_local: "2027-10-03T06:00:00+02:00", overnight: true };
     expect(validateDomain(valid([leg]))).toEqual([]);
   });
 
   it("F12 accepts a valid IANA timezone change across places", () => {
-    const dayA = { scope: "trip", type: "DayPlan", id: "egypt:day:cairo", day_number: 1, local_date: "2027-10-01", timezone: "Africa/Cairo" };
-    const dayB = { scope: "trip", type: "DayPlan", id: "egypt:day:recife", day_number: 2, local_date: "2027-10-02", timezone: "America/Recife" };
+    const dayA = { scope: "trip" as const, type: "DayPlan", id: "egypt:day:cairo", day_number: 1, local_date: "2027-10-01", timezone: "Africa/Cairo" };
+    const dayB = { scope: "trip" as const, type: "DayPlan", id: "egypt:day:recife", day_number: 2, local_date: "2027-10-02", timezone: "America/Recife" };
     expect(validateDomain(valid([dayA, dayB]))).toEqual([]);
   });
 
   it("F13 reuses shared place identity while keeping trip records scoped locally", () => {
-    const stayA = { scope: "trip", type: "Stay", id: "egypt:stay:a", place: cairo, name: "Stay A" };
-    const stayB = { scope: "trip", type: "Stay", id: "egypt:stay:b", place: cairo, name: "Stay B" };
+    const stayA = { scope: "trip" as const, type: "Stay", id: "egypt:stay:a", place: cairo, name: "Stay A" };
+    const stayB = { scope: "trip" as const, type: "Stay", id: "egypt:stay:b", place: cairo, name: "Stay B" };
     expect(validateDomain(valid([stayA, stayB]))).toEqual([]);
   });
 
   it("F14 blocks an expired evidence item marked current", () => {
-    const evidence = { scope: "trip", type: "Evidence", id: "egypt:evidence:expired", status: "current", valid_until: "2020-01-01" };
+    const evidence = { scope: "trip" as const, type: "Evidence", id: "egypt:evidence:expired", status: "current", valid_until: "2020-01-01" };
     expect(validateDomain(valid([evidence]), "2026-12-26").map(x => x.code)).toContain("evidence-validity-expired");
   });
 
   it("F15 preserves the previous decision when a decision is superseded", () => {
-    const previous = { scope: "trip", type: "Decision", id: "egypt:decision:old", subject: { scope: "trip", type: "VisitGroup", id: "egypt:visit-group:cairo" }, decision: "Base anterior", decided_at: "2026-01-01T10:00:00Z", status: "superseded", supersedes_decision: { scope: "trip", type: "Decision", id: "egypt:decision:older" } };
-    const older = { scope: "trip", type: "Decision", id: "egypt:decision:older", subject: { scope: "trip", type: "VisitGroup", id: "egypt:visit-group:cairo" }, decision: "Decisão original", decided_at: "2025-01-01T10:00:00Z", status: "withdrawn" };
+    const previous = { scope: "trip" as const, type: "Decision", id: "egypt:decision:old", subject: { scope: "trip" as const, type: "VisitGroup", id: "egypt:visit-group:cairo" }, decision: "Base anterior", decided_at: "2026-01-01T10:00:00Z", status: "superseded", supersedes_decision: { scope: "trip" as const, type: "Decision", id: "egypt:decision:older" } };
+    const older = { scope: "trip" as const, type: "Decision", id: "egypt:decision:older", subject: { scope: "trip" as const, type: "VisitGroup", id: "egypt:visit-group:cairo" }, decision: "Decisão original", decided_at: "2025-01-01T10:00:00Z", status: "withdrawn" };
     expect(validateDomain(valid([previous, older] as DomainRecord[]))).toEqual([]);
   });
 
@@ -210,34 +210,34 @@ describe("validateDomain — fixtures F01–F16", () => {
 
 describe("validateDomain — negative semantic cases", () => {
   it("blocks duplicate overnight allocation", () => {
-    const a = { scope: "trip", type: "VisitGroup", id: "egypt:visit-group:a", group_type: "base", places: [cairo], overnight_allocations: [{ date: "2027-10-01" }] };
-    const b = { scope: "trip", type: "VisitGroup", id: "egypt:visit-group:b", group_type: "base", places: [cairo], overnight_allocations: [{ date: "2027-10-01" }] };
+    const a = { scope: "trip" as const, type: "VisitGroup", id: "egypt:visit-group:a", group_type: "base", places: [cairo], overnight_allocations: [{ date: "2027-10-01" }] };
+    const b = { scope: "trip" as const, type: "VisitGroup", id: "egypt:visit-group:b", group_type: "base", places: [cairo], overnight_allocations: [{ date: "2027-10-01" }] };
     expect(validateDomain(valid([a, b] as DomainRecord[])).map(x => x.code)).toContain("duplicate-overnight-allocation");
   });
 
   it("blocks invalid timezone identifiers", () => {
-    const day = { scope: "trip", type: "DayPlan", id: "egypt:day:bad-zone", day_number: 1, timezone: "Mars/Olympus" };
+    const day = { scope: "trip" as const, type: "DayPlan", id: "egypt:day:bad-zone", day_number: 1, timezone: "Mars/Olympus" };
     expect(validateDomain(valid([day])).map(x => x.code)).toContain("invalid-timezone");
   });
 
   it("blocks a transport leg arriving before it departs", () => {
-    const leg = { scope: "trip", type: "TransportLeg", id: "egypt:transport-leg:invalid", mode: "train", from: rec, to: cairo, departure_local: "2027-10-02T22:00:00+02:00", arrival_local: "2027-10-02T20:00:00+02:00" };
+    const leg = { scope: "trip" as const, type: "TransportLeg", id: "egypt:transport-leg:invalid", mode: "train", from: rec, to: cairo, departure_local: "2027-10-02T22:00:00+02:00", arrival_local: "2027-10-02T20:00:00+02:00" };
     expect(validateDomain(valid([leg])).map(x => x.code)).toContain("transport-time-order");
   });
 
   it("blocks a superseded decision whose history was removed", () => {
-    const decision = { scope: "trip", type: "Decision", id: "egypt:decision:new", subject: { scope: "trip", type: "VisitGroup", id: "egypt:visit-group:cairo" }, decision: "Nova", decided_at: "2026-01-01T10:00:00Z", status: "superseded", supersedes_decision: { scope: "trip", type: "Decision", id: "egypt:decision:missing" } };
+    const decision = { scope: "trip" as const, type: "Decision", id: "egypt:decision:new", subject: { scope: "trip" as const, type: "VisitGroup", id: "egypt:visit-group:cairo" }, decision: "Nova", decided_at: "2026-01-01T10:00:00Z", status: "superseded", supersedes_decision: { scope: "trip" as const, type: "Decision", id: "egypt:decision:missing" } };
     expect(validateDomain(valid([decision])).map(x => x.code)).toContain("decision-history-missing");
   });
 
   it("warns when an estimate is incorrectly marked confirmed without a booking state", () => {
-    const item = { scope: "trip", type: "BudgetItem", id: "egypt:budget-item:hotel", label: "Hotel", amount: 100, currency: "EGP", cost_scope: "per_night", certainty: "confirmed" };
+    const item = { scope: "trip" as const, type: "BudgetItem", id: "egypt:budget-item:hotel", label: "Hotel", amount: 100, currency: "EGP", cost_scope: "per_night", certainty: "confirmed" };
     expect(validateDomain(valid([item])).map(x => x.code)).toContain("budget-confirmation-without-booking");
   });
 
   it("blocks F04 without access rationale", () => {
     const parent = base("egypt:visit-group:base", "base");
-    const trip = { ...base("egypt:visit-group:remote", "day_trip"), parent_group: { scope: "trip", type: "VisitGroup", id: parent.id }, travel_hours_each_way: 3.5, exception_justification: "F04", effective_visit_hours: 4 };
+    const trip = { ...base("egypt:visit-group:remote", "day_trip"), parent_group: { scope: "trip" as const, type: "VisitGroup", id: parent.id }, travel_hours_each_way: 3.5, exception_justification: "F04", effective_visit_hours: 4 };
     expect(validateDomain(valid([parent, trip])).map(x => x.code)).toContain("day-trip-f04-access-justification");
   });
 });
