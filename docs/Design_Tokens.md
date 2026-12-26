@@ -47,19 +47,88 @@ permalink: /metodo/design-tokens/
 
 ### Tipografia
 
-| Token | Intenção |
-|---|---|
-| `--ds-semantic-font-family-body` | Família sem serifa para texto e interface |
-| `--ds-semantic-font-family-display` | Manrope, sem serifa, para títulos editoriais e destaques tipográficos |
-| `--ds-semantic-font-size-xs/sm/md/lg` | Escala compacta de texto |
-| `--ds-semantic-line-height-tight` | Entrelinha de títulos |
-| `--ds-semantic-line-height-body` (`1.68`) | Entrelinha de leitura |
-| `--ds-semantic-line-height-compact` (`1.35`) | Entrelinha compacta de rótulos e valores funcionais |
-| `--ds-semantic-font-weight-regular/medium/semibold/bold/extrabold` | Pesos tipográficos funcionais |
-| `--ds-semantic-letter-spacing-label` (`.055em`) | Tracking de rótulos compactos |
-| `--ds-semantic-letter-spacing-emphasis` (`.06em`) | Tracking de títulos de subseção em caixa alta |
+A especificação abaixo registra os valores efetivamente declarados em `assets/main.scss`. Esta tabela é a referência documental única para a escala tipográfica compartilhada; não implica que todos os seletores existentes já consumam tokens.
 
-Famílias tipográficas: `--ds-semantic-font-family-body` mantém a pilha sem serifa nativa do sistema para corpo, interface e informação funcional; `--ds-semantic-font-family-display` usa Manrope para títulos editoriais e destaques tipográficos. Manrope é carregada pelo Google Fonts com `display=swap`; a pilha local sem serifa funciona como fallback quando a rede ou o serviço externo não estiver disponível. Os consumidores devem usar os tokens, não repetir as pilhas diretamente. Quando o tamanho corresponde exatamente à escala compacta, usar `--ds-semantic-font-size-xs/sm/md/lg`; valores fluidos (`clamp`) e tamanhos específicos de componentes permanecem explícitos. Títulos com entrelinha de `1.2` usam `--ds-semantic-line-height-tight`. Rótulos e valores compactos usam `--ds-semantic-line-height-compact`; pesos funcionais devem usar os tokens de `font-weight`, e tracking de rótulos/subseções deve usar os papéis `letter-spacing` documentados. A distinção tipográfica é intencional: fichas editoriais de atrações, pratos e restaurantes usam Manrope nos títulos; cards comparativos e operacionais de regiões, hospedagem, transporte e orientações práticas (incluindo segurança, costumes e logística) mantêm a sem serifa em todos os elementos, inclusive títulos internos, valores e métricas, para leitura compacta.
+#### Famílias tipográficas
+
+| Papel | Token | Valor efetivo | Aplicação observada |
+|---|---|---|---|
+| Corpo e interface | `--ds-semantic-font-family-body` | `-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif` | Texto corrido, interface, métricas e informação operacional. |
+| Display editorial | `--ds-semantic-font-family-display` | `"Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif` | Títulos editoriais e destaques de atrações, pratos, capítulos e páginas. |
+
+Manrope é carregada pelo Google Fonts nos pesos 400, 500, 600, 700 e 800, com `display=swap`. A pilha local sem serifa é o fallback quando a fonte externa não está disponível. O fallback não é uma terceira família semântica: ele integra a definição do papel correspondente.
+
+A distinção de família é intencional. Fichas editoriais de atrações e gastronomia usam display nos títulos; cards comparativos e operacionais — regiões, hospedagem, transporte e orientações práticas — mantêm a família body inclusive nos títulos internos, valores e métricas.
+
+#### Escala de tamanhos implementada
+
+| Função semântica | Token | Valor efetivo | Consumidores identificados |
+|---|---|---:|---|
+| Auxiliar mínimo / metadado compacto | `--ds-semantic-font-size-xs` | `.68rem` | Rótulos, chips, badges, notas, créditos, legendas e metadados compactos. |
+| Texto secundário compacto | `--ds-semantic-font-size-sm` | `.8rem` | Contextos, descrições curtas, links operacionais e conteúdo auxiliar. |
+| Texto funcional intermediário | `--ds-semantic-font-size-md` | `.9rem` | Valores de indicadores, avaliações, campos e conteúdo de apoio. |
+| Texto funcional padrão | `--ds-semantic-font-size-lg` | `1rem` | Valores de destaque funcional, títulos operacionais compactos e texto padrão de componentes. |
+| Corpo de leitura | `--ds-semantic-font-size-body` | `1rem` | Corpo de leitura em introduções, conteúdo gastronômico e conteúdo prático. |
+| Título de capítulo | `--ds-semantic-font-size-heading-chapter` | `clamp(2rem, 3.2vw, 2.35rem)` | Hero da home e capítulo de cidade. |
+| Título de seção | `--ds-semantic-font-size-heading-section` | `1.5rem` | Cabeçalho de ExperienceCard, região e perfil de capítulo. |
+| Título de subseção | `--ds-semantic-font-size-heading-subsection` | `1.125rem` | Métrica de etapa e headings locais de quinto nível. |
+| Título de card | `--ds-semantic-font-size-heading-card` | `1.35rem` | Títulos de ExperienceCard, FoodCard, RestaurantCard, RegionCard e capítulo de visita. |
+
+Os tamanhos são valores CSS em `rem`; a conversão em pixels depende do tamanho-base configurado pelo navegador. A escala compacta não deve ser interpretada como uma escala obrigatória para cada elemento: tamanhos fluidos e dimensões intrínsecas de componentes podem permanecer locais quando sua função e seu contexto justificarem.
+
+#### Entrelinha, peso e espaçamento entre letras
+
+| Papel | Token | Valor efetivo | Uso observado |
+|---|---|---:|---|
+| Títulos compactos | `--ds-semantic-line-height-tight` | `1.2` | Headings e títulos editoriais. |
+| Leitura | `--ds-semantic-line-height-body` | `1.68` | Corpo de texto e conteúdo descritivo. |
+| Informação compacta | `--ds-semantic-line-height-compact` | `1.35` | Chips, rótulos, valores e notas funcionais. |
+| Regular | `--ds-semantic-font-weight-regular` | `400` | Peso base; uso explícito localizado. |
+| Medium | `--ds-semantic-font-weight-medium` | `500` | Ênfase moderada e títulos operacionais. |
+| Semibold | `--ds-semantic-font-weight-semibold` | `600` | Ênfase intermediária, títulos e controles. |
+| Bold | `--ds-semantic-font-weight-bold` | `700` | Valores, ações e títulos funcionais. |
+| Extrabold | `--ds-semantic-font-weight-extrabold` | `800` | Rótulos e metadados de alta ênfase. |
+| Rótulo | `--ds-semantic-letter-spacing-label` | `.055em` | Rótulos compactos, frequentemente em caixa alta. |
+| Ênfase | `--ds-semantic-letter-spacing-emphasis` | `.06em` | Títulos de subseção e cabeçalhos com intenção de ênfase. |
+
+Os pesos correspondem aos arquivos de fonte carregados para Manrope. A família body depende das famílias disponíveis no sistema operacional; o navegador seleciona o peso correspondente disponível na pilha.
+
+#### Mapa de consumidores por função
+
+O mapeamento abaixo resume os consumidores identificados na folha de estilos atual. Não substitui a inspeção do seletor e da cascata quando uma alteração for proposta.
+
+| Função | Consumidores representativos |
+|---|---|
+| Display editorial | `.home-hero h1`, `.experience-card h4/h5`, `.experience-region`, `.trip-hero h1`, `.trip-route__heading h2`, `.day-trip-overview__heading h3`, `.trip-visit-chapter h3`, títulos de galeria e de cards de catálogo. |
+| Família funcional | `body`, `.trip-hero__subtitle`, valores de `TripFact` e `FinancialIndicator`, métricas de ExperienceCard, Chip e ClassificationBadge, títulos compactos de hospedagem e restaurante. |
+| Títulos de capítulo/seção/card | `.home-hero h1`, `.trip-city-chapter h3`, `.experience-card__title`, `.experience-region`, `.food-card__title`, `.restaurant-card__title`, `.region-card__title` e `.trip-visit-chapter h3`. |
+| Texto de leitura e apoio | Corpo global, introduções, descrições de cards, conteúdo de InfoSection, notas e textos auxiliares. |
+| Metadados e rótulos | `Chip`, `Indicator`, `ClassificationBadge`, rótulos de indicadores financeiros, eybrows, labels de formulários e notas de fontes. |
+
+#### Valores locais e lacunas identificadas
+
+A auditoria da folha de estilos encontrou declarações tipográficas locais em vários contextos, inclusive valores de tamanho, peso, entrelinha e tracking que não referenciam tokens semânticos. Isso não significa que todas sejam violações: parte delas atende a funções específicas (por exemplo, títulos fluidos do hero, números de destaque, legendas, tabelas, controles e métricas compactas). A existência dessas declarações, porém, impede afirmar que toda a tipografia atual esteja centralizada.
+
+As exceções e os pontos de revisão mais relevantes são:
+
+- **Escalas fluidas e de composição:** títulos do hero da viagem, títulos do catálogo, chamadas e métricas usam `clamp()` ou tamanhos locais. Devem ser avaliados por função e comportamento responsivo, não substituídos automaticamente por um token de tamanho fixo.
+- **Elementos de interface e dados densos:** tabelas, abas, estados, rotas, indicadores e controles possuem escalas locais compactas. Confirmar se representam um papel recorrente antes de propor centralização.
+- **Pesos locais intermediários:** há valores como `650`, `750` e `750/800` em componentes existentes, enquanto a escala compartilhada oferece 400/500/600/700/800. Não arredondar esses valores sem avaliar a hierarquia e a aparência resultante.
+- **Tracking:** a regra vigente para títulos editoriais é `letter-spacing: normal`. As exceções documentadas permanecem restritas ao wordmark `.site-title` e aos dígitos de destaque `.overview-stat strong`; não propagar tracking negativo. Eyebrows e rótulos têm papéis próprios e usam tracking positivo.
+- **Tokens de uso mais restrito:** `font-size-heading-subsection` e `font-weight-regular` têm poucos consumidores explícitos. Sua baixa frequência deve ser registrada, não tomada isoladamente como motivo para remoção ou expansão.
+
+O teste `tests/test_design_token_typography.py` verifica a presença e o consumo de parte dos tokens funcionais e contratos específicos. Ele não prova que todas as declarações tipográficas da folha de estilos usem tokens, nem valida por si só a paridade visual de todos os componentes. A fiscalização de novas declarações e a inspeção do legado têm escopos distintos.
+
+#### Regras de evolução
+
+1. Usar esta tabela como referência dos valores compartilhados efetivamente implementados.
+2. Mapear consumidores reais antes de propor novo token ou alterar um valor.
+3. Distinguir token implementado, recomendação e exceção local; não apresentar propostas como estado vigente.
+4. Preservar tamanhos fluidos e decisões locais legítimas quando sua função não for compartilhada.
+5. Não criar token para cada combinação de tamanho/peso nem para um único ajuste sem recorrência.
+6. Não alterar a hierarquia semântica dos headings para obter aparência visual.
+7. Qualquer mudança tipográfica deve revisar quebras, colisões, legibilidade e comportamento em desktop, tablet, mobile e mobile estreito.
+8. A consolidação documental não autoriza migração visual em massa. Ajustes de consumidores devem ter justificativa, escopo e validação próprios.
 
 ### Cor semântica e estados
 
