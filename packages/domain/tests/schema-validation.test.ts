@@ -2,80 +2,60 @@ import { describe, expect, it } from "vitest";
 import { createDomainSchemaValidators } from "../src/schema-validation.js";
 
 const validators = createDomainSchemaValidators();
+const schema = (name: string) => validators.get(`https://trip-planner.local/schemas/${name}.schema.json`);
 
 describe("JSON Schema validation with Ajv 2020-12", () => {
-  it("accepts a namespaced identifier and rejects an invalid one", () => {
-    expect(validators.id("place:city:cairo")).toBe(true);
-    expect(validators.id("Cairo")).toBe(false);
+  it("loads and compiles every modular schema", () => {
+    expect(validators.size).toBeGreaterThanOrEqual(15);
   });
 
-  it("validates typed references and rejects missing fields", () => {
-    expect(
-      validators.reference({
-        scope: "shared",
-        type: "Place",
-        id: "place:city:cairo",
-      }),
-    ).toBe(true);
-    expect(validators.reference({ scope: "shared", id: "place:city:cairo" })).toBe(
-      false,
-    );
+  it("validates namespaced IDs and typed references", () => {
+    expect(schema("common/id")?.("place:city:cairo")).toBe(true);
+    expect(schema("common/id")?.("Cairo")).toBe(false);
+    expect(schema("common/reference")?.({ scope: "shared", type: "Place", id: "place:city:cairo" })).toBe(true);
+    expect(schema("common/reference")?.({ scope: "shared", id: "place:city:cairo" })).toBe(false);
   });
 
-  it("validates aggregate envelopes and rejects malformed records", () => {
-    expect(
-      validators["aggregate-envelope"]({
-        schema_version: "0.1.0",
-        trip_id: "egypt",
-        records: [{ id: "egypt:visit-group:cairo-base", type: "VisitGroup" }],
-      }),
-    ).toBe(true);
-    expect(
-      validators["aggregate-envelope"]({
-        schema_version: "0.1.0",
-        trip_id: "egypt",
-        records: [{ id: "not-an-id" }],
-      }),
-    ).toBe(false);
+  it("validates aggregate envelopes", () => {
+    expect(schema("common/aggregate-envelope")?.({
+      schema_version: "0.1.0", trip_id: "egypt",
+      records: [{ id: "egypt:visit-group:cairo-base", type: "VisitGroup" }]
+    })).toBe(true);
+    expect(schema("common/aggregate-envelope")?.({
+      schema_version: "0.1.0", trip_id: "egypt", records: [{ id: "bad" }]
+    })).toBe(false);
   });
 
-  it("validates the trip manifest, including date formats and nested references", () => {
-    expect(
-      validators["trip-manifest"]({
-        schema_version: "0.1.0",
-        trip_id: "egypt",
-        title: "Egito",
-        planning_status: "research",
-        site_visibility: "public",
-        origin: { scope: "shared", type: "Place", id: "place:airport:rec" },
-        destination: {
-          scope: "shared",
-          type: "Place",
-          id: "place:country:egypt",
-        },
-        travel_window: {
-          start: "2027-10-01",
-          end: "2027-10-16",
-          flexible: false,
-        },
-      }),
-    ).toBe(true);
+  it("requires explicit origin, destination and return references in the trip manifest", () => {
+    const valid = {
+      schema_version: "0.1.0", trip_id: "egypt", title: "Egito",
+      planning_status: "research", site_visibility: "public",
+      origin: { scope: "shared", type: "Place", id: "place:airport:rec" },
+      destination: { scope: "shared", type: "Place", id: "place:country:egypt" },
+      return: { scope: "shared", type: "Place", id: "place:airport:rec" },
+      travel_window: { start: "2027-10-01", end: "2027-10-16", flexible: false }
+    };
+    expect(schema("trip-manifest")?.(valid)).toBe(true);
+    expect(schema("trip-manifest")?.({ ...valid, return: undefined })).toBe(false);
+    expect(schema("trip-manifest")?.({ ...valid, travel_window: { start: "01-10-2027" } })).toBe(false);
+  });
 
-    expect(
-      validators["trip-manifest"]({
-        schema_version: "0.1.0",
-        trip_id: "egypt",
-        title: "Egito",
-        planning_status: "research",
-        site_visibility: "public",
-        origin: { scope: "shared", type: "Place", id: "place:airport:rec" },
-        destination: {
-          scope: "shared",
-          type: "Place",
-          id: "place:country:egypt",
-        },
-        travel_window: { start: "01-10-2027" },
-      }),
-    ).toBe(false);
+  it("validates each domain entity schema", () => {
+    const examples: Record<string, object> = {
+      "domain/place": { id: "place:city:cairo", type: "Place", name: "Cairo", place_type: "city" },
+      "domain/visit-group": { id: "egypt:visit-group:cairo", type: "VisitGroup", group_type: "base", title: "Cairo", places: [{ scope: "shared", type: "Place", id: "place:city:cairo" }] },
+      "domain/route-stage": { id: "egypt:route-stage:one", type: "RouteStage", sequence: 1, from: { scope: "shared", type: "Place", id: "place:city:cairo" }, to: { scope: "shared", type: "Place", id: "place:city:aswan" } },
+      "domain/day-plan": { id: "egypt:day:one", type: "DayPlan", day_number: 1, activity_refs: [] },
+      "domain/activity": { id: "egypt:activity:free", type: "Activity", title: "Tempo livre", activity_type: "free_time" },
+      "domain/transport-leg": { id: "egypt:transport-leg:one", type: "TransportLeg", mode: "train", from: { scope: "shared", type: "Place", id: "place:city:cairo" }, to: { scope: "shared", type: "Place", id: "place:city:aswan" } },
+      "domain/evidence": { id: "egypt:evidence:one", type: "Evidence", claim: "Informação de teste", status: "current", sources: ["https://example.org"] },
+      "domain/decision": { id: "egypt:decision:one", type: "Decision", subject: { scope: "trip", type: "VisitGroup", id: "egypt:visit-group:cairo" }, decision: "Base definida", decided_at: "2026-12-26T12:00:00Z" },
+      "domain/budget-item": { id: "egypt:budget-item:one", type: "BudgetItem", label: "Ingresso", amount: 20, currency: "EGP", cost_scope: "per_person", certainty: "estimate" },
+      "domain/media-asset": { id: "egypt:media-asset:one", type: "MediaAsset", uri: "images/cairo.jpg", media_type: "image" },
+      "domain/media-usage": { id: "egypt:media-usage:one", type: "MediaUsage", asset: { scope: "trip", type: "MediaAsset", id: "egypt:media-asset:one" }, role: "gallery" }
+    };
+    for (const [name, example] of Object.entries(examples)) {
+      expect(schema(name)?.(example), name).toBe(true);
+    }
   });
 });
