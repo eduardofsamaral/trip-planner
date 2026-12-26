@@ -196,8 +196,8 @@ describe("validateDomain — fixtures F01–F16", () => {
   });
 
   it("F15 preserves the previous decision when a decision is superseded", () => {
-    const previous = { scope: "trip" as const, type: "Decision", id: "egypt:decision:old", subject: { scope: "trip" as const, type: "VisitGroup", id: "egypt:visit-group:cairo" }, decision: "Base anterior", decided_at: "2026-01-01T10:00:00Z", status: "superseded", supersedes_decision: { scope: "trip" as const, type: "Decision", id: "egypt:decision:older" } };
-    const older = { scope: "trip" as const, type: "Decision", id: "egypt:decision:older", subject: { scope: "trip" as const, type: "VisitGroup", id: "egypt:visit-group:cairo" }, decision: "Decisão original", decided_at: "2025-01-01T10:00:00Z", status: "withdrawn" };
+    const previous = { scope: "trip" as const, type: "Decision", id: "egypt:decision:new", subject: { scope: "trip" as const, type: "VisitGroup", id: "egypt:visit-group:cairo" }, decision: "Base atual", decided_at: "2026-01-01T10:00:00Z", status: "active", supersedes_decision: { scope: "trip" as const, type: "Decision", id: "egypt:decision:old" } };
+    const older = { scope: "trip" as const, type: "Decision", id: "egypt:decision:old", subject: { scope: "trip" as const, type: "VisitGroup", id: "egypt:visit-group:cairo" }, decision: "Decisão original", decided_at: "2025-01-01T10:00:00Z", status: "superseded" };
     const subjectGroup = base("egypt:visit-group:cairo", "base");
     expect(validateDomain(valid([subjectGroup, previous, older] as DomainRecord[]))).toEqual([]);
   });
@@ -228,13 +228,13 @@ describe("validateDomain — negative semantic cases", () => {
 
   it("blocks a superseded decision whose history was removed", () => {
     const subjectGroup = base("egypt:visit-group:cairo", "base");
-    const decision = { scope: "trip" as const, type: "Decision", id: "egypt:decision:new", subject: { scope: "trip" as const, type: "VisitGroup", id: subjectGroup.id }, decision: "Nova", decided_at: "2026-01-01T10:00:00Z", status: "superseded", supersedes_decision: { scope: "trip" as const, type: "Decision", id: "egypt:decision:missing" } };
+    const decision = { scope: "trip" as const, type: "Decision", id: "egypt:decision:new", subject: { scope: "trip" as const, type: "VisitGroup", id: subjectGroup.id }, decision: "Nova", decided_at: "2026-01-01T10:00:00Z", status: "active", supersedes_decision: { scope: "trip" as const, type: "Decision", id: "egypt:decision:missing" } };
     expect(validateDomain(valid([subjectGroup, decision])).map(x => x.code)).toContain("decision-history-missing");
   });
 
-  it("warns when an estimate is incorrectly marked confirmed without a booking state", () => {
+  it("keeps cost certainty independent from reservation state", () => {
     const item = { scope: "trip" as const, type: "BudgetItem", id: "egypt:budget-item:hotel", label: "Hotel", amount: 100, currency: "EGP", cost_scope: "per_night", certainty: "confirmed" };
-    expect(validateDomain(valid([item])).map(x => x.code)).toContain("budget-confirmation-without-booking");
+    expect(validateDomain(valid([item]))).toEqual([]);
   });
 
 
@@ -242,6 +242,21 @@ describe("validateDomain — negative semantic cases", () => {
     const parent = base("egypt:visit-group:base", "base");
     const trip = { ...base("egypt:visit-group:remote", "day_trip"), parent_group: { scope: "trip" as const, type: "VisitGroup", id: parent.id }, travel_hours_each_way: 4.5, exception_justification: "F04", effective_visit_hours: 4, access_difficulty: "Acesso singular e difícil", exception_review_required: true };
     expect(validateDomain(valid([parent, trip])).map(x => x.code)).toContain("day-trip-f04-contextual-review");
+  });
+
+
+  it("blocks references whose target exists with an incompatible type", () => {
+    const activity = { scope: "trip" as const, type: "Activity", id: "egypt:activity:wrong-type", place: { scope: "shared" as const, type: "City", id: "place:city:cairo" } };
+    expect(validateDomain(valid([activity])).map(x => x.code)).toContain("type-mismatch");
+  });
+
+  it("blocks ambiguous duplicate shared references", () => {
+    const duplicate = { ...cairo, scope: "shared" as const };
+    const data = valid();
+    data.sharedRecords = [...(data.sharedRecords ?? []), duplicate];
+    const activity = { scope: "trip" as const, type: "Activity", id: "egypt:activity:ambiguous", place: cairo };
+    data.records = [activity];
+    expect(validateDomain(data).map(x => x.code)).toContain("ambiguous-reference");
   });
 
   it("blocks F04 without access rationale", () => {
