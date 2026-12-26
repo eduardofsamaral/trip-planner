@@ -96,3 +96,50 @@ Os casos Egito/Marrocos serão usados apenas como referências semânticas docum
 - Preview Astro e comparação visual com Jekyll.
 - Migração de Marrocos e demais roteiros.
 - Limpeza/desativação da arquitetura antiga, que permanece gate obrigatório de encerramento após migração validada e autorização explícita.
+
+## Catálogo de fixtures sintéticas F01–F16
+
+Este catálogo é normativo para a suíte. Cada fixture deve declarar entrada, resultado esperado e regra exercitada; os casos abaixo não dependem dos dados reais dos pilotos.
+
+| Fixture | Cenário | Resultado esperado |
+|---|---|---|
+| F01 | Agrupamento regional independente com múltiplos lugares | Válido |
+| F02 | Pernoite independente sem cidade-base implícita | Válido |
+| F03 | Bate-volta regular até 3h por direção | Válido |
+| F04 | Bate-volta excepcional com excesso pequeno justificado, acesso singular/difícil e ao menos 4h efetivas de visita | Válido com justificativa explícita; limítrofes exigem revisão contextual |
+| F05 | Parada de passagem, sem conversão automática em base | Válido |
+| F06 | Conexão de trânsito com trechos de chegada e saída distintos | Válido |
+| F07 | Transporte compartilhado por múltiplas etapas | Válido, com relações sem duplicar o trecho |
+| F08 | Circuito itinerante incompleto ou com etapas sem continuidade | Bloqueio |
+| F09 | Dia planejado sem atividades | Válido |
+| F10 | Atividade sem horário definido | Válido |
+| F11 | Deslocamento noturno atravessando datas locais | Válido, com datas e fusos explícitos |
+| F12 | Mudança de fuso entre origem e destino | Válido, preservando horário local de cada lugar |
+| F13 | Reutilização de entidade global em viagens distintas, mantendo contexto de planejamento local independente | Válido |
+| F14 | Evidência expirada apresentada como atual | Bloqueio |
+| F15 | Decisão substituída com vínculo para a decisão anterior e histórico preservado | Válido |
+| F16 | Pesquisa incompleta, com lacunas explicitamente representadas | Válido como estado de pesquisa; não pode ser apresentado como confirmado |
+
+### Negativos complementares obrigatórios
+
+- Referência inexistente, ambígua ou com tipo incompatível.
+- ID duplicado no mesmo escopo ou ID local usado como global.
+- Cardinalidade inválida de VisitGroup.
+- Noite alocada mais de uma vez entre base/circuito.
+- Bate-volta acima de 3h por direção sem F04 ou com justificativa incompleta.
+- Ausência de REC como origem/retorno.
+- Viagem acima de 30 dias porta a porta.
+- Evidência expirada sustentando afirmação atual.
+- Histórico/decisão anterior removido em vez de supersedido.
+- Estimativa ou sugestão apresentada como reserva/confirmação.
+- Classificação de visibilidade ausente ou inválida em unidade publicável.
+
+## Checkpoint de implementação — segundo incremento
+
+- PR #394 aberta em Draft.
+- 21 schemas JSON modulares estão sendo construídos/registrados; a primeira leitura dos arquivos já confirmou sintaxe JSON.
+- Registro Ajv passou a descobrir schemas recursivamente e compilá-los por ID.
+- Validação semântica inicial cobre referências, unicidade, agrupamentos, calendário, regras REC/30 dias, bate-volta/F04, evidências e supersessão de decisões.
+- Uma execução de CI do commit 47e2513 passou em npm ci, TypeScript, Ajv e Vitest (23 testes no total, antes da inclusão dos cinco schemas adicionais de operação/alimentação).
+- Cinco schemas adicionais (Excursion, Stay, Restaurant, FoodExperience e TransitConnection) e exemplos estruturais foram adicionados depois; a nova execução correspondente ainda está em andamento.
+- A cobertura executável integral F01–F16 e os negativos complementares ainda não estão concluídos. Não declarar os schemas/validadores completos nem iniciar migração de conteúdo.
