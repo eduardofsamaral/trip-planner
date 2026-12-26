@@ -1,0 +1,16 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"https://trip-planner.local/schemas/domain/stay.schema.json",
+  "title":"Stay",
+  "type":"object","additionalProperties":false,
+  "required":["id","type","name","place","stay_type"],
+  "properties":{
+    "id":{"$ref":"../common/id.schema.json"},"type":{"const":"Stay"},
+    "name":{"type":"string","minLength":1},"place":{"$ref":"../common/reference.schema.json"},
+    "stay_type":{"enum":["hotel","hostel","guesthouse","apartment","camp","other"]},
+    "check_in":{"type":"string","format":"date"},"check_out":{"type":"string","format":"date"},
+    "price":{"type":"number","minimum":0},"currency":{"type":"string","pattern":"^[A-Z]{3}$"},
+    "certainty":{"enum":["fact","estimate","suggestion","confirmed"]},
+    "priority":{"enum":["recommended","alternative","lower_fit","excluded"]}
+  }
+}

@@ -4,27 +4,25 @@
   "title": "Trip manifest",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schema_version", "trip_id", "title", "planning_status", "site_visibility", "origin", "destination"],
+  "required": ["schema_version", "trip_id", "title", "planning_status", "site_visibility", "origin", "destination", "return"],
   "properties": {
     "schema_version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
     "trip_id": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
     "title": { "type": "string", "minLength": 1 },
-    "planning_status": { "type": "string", "minLength": 1 },
+    "planning_status": { "enum": ["wishlist", "research", "planned", "confirmed", "completed", "cancelled"] },
     "site_visibility": { "enum": ["public", "withheld"] },
     "origin": { "$ref": "common/reference.schema.json" },
     "destination": { "$ref": "common/reference.schema.json" },
+    "return": { "$ref": "common/reference.schema.json" },
     "travel_window": {
       "type": "object",
+      "additionalProperties": false,
       "properties": {
         "start": { "type": "string", "format": "date" },
         "end": { "type": "string", "format": "date" },
         "flexible": { "type": "boolean" }
-      },
-      "additionalProperties": false
+      }
     },
-    "aggregates": {
-      "type": "object",
-      "additionalProperties": { "type": "string" }
-    }
+    "aggregates": { "type": "object", "additionalProperties": { "$ref": "common/reference.schema.json" } }
   }
 }

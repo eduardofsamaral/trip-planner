@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trip-planner.local/schemas/common/status.schema.json",
+  "title": "Domain vocabularies",
+  "$defs": {
+    "planningStatus": { "enum": ["wishlist", "research", "planned", "confirmed", "completed", "cancelled"] },
+    "evidenceStatus": { "enum": ["current", "needs_reconfirmation", "expired", "superseded", "unavailable"] },
+    "certainty": { "enum": ["fact", "estimate", "suggestion", "confirmed"] },
+    "visibility": { "enum": ["public", "internal", "withheld"] },
+    "visitGroupType": { "enum": ["base", "itinerary_circuit", "regional_group", "independent_overnight", "day_trip", "passage_stop", "transit_connection"] },
+    "transportMode": { "enum": ["flight", "train", "bus", "car", "ferry", "boat", "walk", "transfer", "other"] },
+    "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
+    "nonNegative": { "type": "number", "minimum": 0 },
+    "positive": { "type": "number", "exclusiveMinimum": 0 },
+    "dateOrNull": { "anyOf": [{ "type": "string", "format": "date" }, { "type": "null" }] }
+  }
+}

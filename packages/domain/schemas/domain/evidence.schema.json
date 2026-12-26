@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trip-planner.local/schemas/domain/evidence.schema.json",
+  "title": "Evidence",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "claim", "status", "sources"],
+  "properties": {
+    "id": { "$ref": "../common/id.schema.json" },
+    "type": { "const": "Evidence" },
+    "claim": { "type": "string", "minLength": 1 },
+    "subject": { "$ref": "../common/reference.schema.json" },
+    "status": { "enum": ["current", "needs_reconfirmation", "expired", "superseded", "unavailable"] },
+    "certainty": { "enum": ["fact", "estimate", "suggestion", "confirmed"] },
+    "observed_at": { "type": "string", "format": "date-time" },
+    "valid_until": { "type": "string", "format": "date" },
+    "reconfirm_before": { "type": "string", "format": "date" },
+    "sources": { "type": "array", "items": { "type": "string", "format": "uri-reference" }, "minItems": 1 },
+    "notes": { "type": "string" }
+  }
+}

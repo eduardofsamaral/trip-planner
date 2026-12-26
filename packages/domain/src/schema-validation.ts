@@ -1,58 +1,46 @@
 import Ajv2020Module, { type ValidateFunction } from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
+import { dirname, join } from "node:path";
 
-const schemaFiles = [
-  "../schemas/common/id.schema.json",
-  "../schemas/common/reference.schema.json",
-  "../schemas/common/aggregate-envelope.schema.json",
-  "../schemas/trip-manifest.schema.json",
-] as const;
+const schemaDirectory = fileURLToPath(new URL("../schemas/", import.meta.url));
 
-export type DomainSchemaName =
-  | "id"
-  | "reference"
-  | "aggregate-envelope"
-  | "trip-manifest";
+function collectSchemaFiles(directory: string): string[] {
+  return readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
+    const path = join(directory, entry.name);
+    return entry.isDirectory()
+      ? collectSchemaFiles(path)
+      : entry.name.endsWith(".schema.json")
+        ? [path]
+        : [];
+  });
+}
 
-const schemaNames: readonly DomainSchemaName[] = [
-  "id",
-  "reference",
-  "aggregate-envelope",
-  "trip-manifest",
-];
-
-export function createDomainSchemaValidators(): Record<
-  DomainSchemaName,
-  ValidateFunction
-> {
+export function createDomainSchemaValidators(): Map<string, ValidateFunction> {
   const Ajv2020 = Ajv2020Module.default;
   const ajv = new Ajv2020({ allErrors: true, strict: true });
   addFormats.default(ajv);
 
-  const schemas = schemaFiles.map((relativePath) =>
-    JSON.parse(
-      readFileSync(new URL(relativePath, import.meta.url), "utf8"),
-    ) as object,
+  const schemas = collectSchemaFiles(schemaDirectory).map((path) =>
+    JSON.parse(readFileSync(path, "utf8")) as { $id: string },
   );
 
-  for (const schema of schemas) {
-    ajv.addSchema(schema);
-  }
+  for (const schema of schemas) ajv.addSchema(schema);
 
-  return Object.fromEntries(
-    schemaNames.map((name) => {
-      const schema = schemas[schemaNames.indexOf(name)] as { $id: string };
-      const validator = ajv.getSchema(schema.$id);
-      if (!validator) {
-        throw new Error(`Schema was not compiled: ${schema.$id}`);
-      }
-      return [name, validator];
-    }),
-  ) as Record<DomainSchemaName, ValidateFunction>;
+  const validators = new Map<string, ValidateFunction>();
+  for (const schema of schemas) {
+    const validator = ajv.getSchema(schema.$id);
+    if (!validator) throw new Error(`Schema was not compiled: ${schema.$id}`);
+    validators.set(schema.$id, validator);
+  }
+  return validators;
 }
 
 export function schemaFilePath(relativePath: string): string {
   return fileURLToPath(new URL(relativePath, import.meta.url));
+}
+
+export function schemaDirectoryPath(): string {
+  return dirname(schemaDirectory);
 }

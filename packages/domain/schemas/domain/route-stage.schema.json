@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trip-planner.local/schemas/domain/route-stage.schema.json",
+  "title": "RouteStage",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "type",
+    "sequence",
+    "from",
+    "to"
+  ],
+  "properties": {
+    "id": {
+      "$ref": "../common/id.schema.json"
+    },
+    "type": {
+      "const": "RouteStage"
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "from": {
+      "$ref": "../common/reference.schema.json"
+    },
+    "to": {
+      "$ref": "../common/reference.schema.json"
+    },
+    "transport": {
+      "$ref": "../common/reference.schema.json"
+    },
+    "overnights": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "notes": {
+      "type": "string"
+    },
+    "group": {
+      "$ref": "../common/reference.schema.json"
+    },
+    "overnight_allocations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "date"
+        ],
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          }
+        }
+      }
+    }
+  }
+}

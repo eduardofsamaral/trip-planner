@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trip-planner.local/schemas/domain/place.schema.json",
+  "title": "Place",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "name", "place_type"],
+  "properties": {
+    "id": { "$ref": "../common/id.schema.json" },
+    "type": { "const": "Place" },
+    "name": { "type": "string", "minLength": 1 },
+    "place_type": { "enum": ["country", "region", "city", "airport", "station", "terminal", "attraction", "other"] },
+    "parent": { "$ref": "../common/reference.schema.json" },
+    "country_code": { "type": "string", "pattern": "^[A-Z]{2}$" },
+    "timezone": { "type": "string", "minLength": 1 },
+    "coordinates": {
+      "type": "object", "additionalProperties": false,
+      "required": ["latitude", "longitude"],
+      "properties": {
+        "latitude": { "type": "number", "minimum": -90, "maximum": 90 },
+        "longitude": { "type": "number", "minimum": -180, "maximum": 180 }
+      }
+    }
+  }
+}

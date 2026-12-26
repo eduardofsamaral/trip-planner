@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trip-planner.local/schemas/domain/media-asset.schema.json",
+  "title": "MediaAsset",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "uri", "media_type"],
+  "properties": {
+    "id": { "$ref": "../common/id.schema.json" },
+    "type": { "const": "MediaAsset" },
+    "uri": { "type": "string", "format": "uri-reference" },
+    "media_type": { "enum": ["image", "video", "map", "illustration", "document", "other"] },
+    "mime_type": { "type": "string" },
+    "credit": { "type": "string" },
+    "license": { "type": "string" },
+    "source_uri": { "type": "string", "format": "uri-reference" },
+    "alt_default": { "type": "string" }
+  }
+}
