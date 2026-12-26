@@ -549,6 +549,8 @@ transfers:
 
 **Chegada e circulação:** a chegada internacional está planejada pelo aeroporto de Marrakech (RAK). No centro histórico, a circulação é principalmente a pé; veículos não alcançam muitas ruas internas da medina. Confirmar com a hospedagem o ponto de desembarque, a distância real com bagagem e eventual encontro/apoio para chegar ao riad.
 
+#### Atrações e experiências
+
 ##### Madraça Ben Youssef — Marrakech
 
 {% capture ben_caption %}
