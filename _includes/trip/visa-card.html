@@ -5,15 +5,24 @@
       <p class="visa-card__eyebrow">Preparação de entrada</p>
       <h2 id="visa-card-title">Visto para brasileiros</h2>
     </div>
-    {% assign visa_badge_tone = "" %}
-    {% case visa.status_state %}
-      {% when "success" %}{% assign visa_badge_tone = "positive" %}
-      {% when "progress" %}{% assign visa_badge_tone = "info" %}
-      {% when "warning" %}{% assign visa_badge_tone = "warning" %}
-      {% when "neutral" %}{% assign visa_badge_tone = "neutral" %}
+    {% assign visa_badge_label = "" %}
+    {% assign visa_badge_tone = "neutral" %}
+    {% case visa.requirement_state %}
+      {% when "required" %}
+        {% assign visa_badge_label = "Visto obrigatório" %}
+        {% assign visa_badge_tone = "warning" %}
+      {% when "exempt" %}
+        {% assign visa_badge_label = "Dispensa de visto" %}
+        {% assign visa_badge_tone = "positive" %}
+      {% when "conditional" %}
+        {% assign visa_badge_label = "Verificar condições de visto" %}
+        {% assign visa_badge_tone = "warning" %}
+      {% when "unconfirmed" %}
+        {% assign visa_badge_label = "Exigência não confirmada" %}
+        {% assign visa_badge_tone = "neutral" %}
     {% endcase %}
-    {% if visa_badge_tone != blank and visa.status != blank %}
-      {% include components/classification-badge.html label=visa.status tone=visa_badge_tone class="visa-card__state" %}
+    {% if visa_badge_label != blank %}
+      {% include components/classification-badge.html label=visa_badge_label tone=visa_badge_tone class="visa-card__state" %}
     {% endif %}
   </div>
   <div class="visa-card__facts">

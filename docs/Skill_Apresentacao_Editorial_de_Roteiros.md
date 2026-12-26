@@ -1765,13 +1765,13 @@ FoodCard, StayCard e TransportOption usam o componente compartilhado para aprese
 
 ### Hierarquia tipográfica do ClassificationBadge
 
-O ClassificationBadge deve usar capitalização de título (Title Case/Camel Case visual), sem caixa alta integral. A tipografia deve ser semibold, sem espaçamento artificial entre letras. O badge comunica uma classificação secundária ao título e à descrição do card; cor, borda e fundo indicam a família semântica, sem competir com o conteúdo principal. Não aumentar tamanho, peso ou tracking para reforçar a classificação.
+O ClassificationBadge deve usar sentence case (capitalização normal), preservando nomes próprios, siglas e grafias oficiais; não usar Title Case/Camel Case visual nem caixa alta integral. O domínio fornece o rótulo já redigido, e o componente não altera sua capitalização. A tipografia deve ser semibold, sem espaçamento artificial entre letras. O badge comunica uma classificação secundária ao título e à descrição do card; cor, borda e fundo indicam a família semântica, sem competir com o conteúdo principal. Não aumentar tamanho, peso ou tracking para reforçar a classificação.
 
 
 ### RegionCard e VisaCard — estados semânticos
 
 - RegionCard exige `role` explícito entre `primary`, `alternative`, `conditional`, `not_recommended` e `experience`; não usar alternativa como fallback. Rótulo e tom são resolvidos pelo componente e apresentados via ClassificationBadge.
-- VisaCard exige `status_state` explícito entre `success`, `progress`, `warning` e `neutral`. O texto contextual `status` não determina a variante visual. O badge usa ClassificationBadge; estado ausente/inválido não deve ser apresentado como sucesso ou progresso.
+- VisaCard exige `requirement_state` explícito entre `required`, `exempt`, `conditional` e `unconfirmed`. O badge comunica a exigência de entrada, não a situação pessoal de solicitação/emissão do viajante. Usar “Visto obrigatório” em warning e “Dispensa de visto” em positive; não incluir “não solicitado” ou “em solicitação” nos roteiros.
 - Não alterar dados existentes dos roteiros sem justificativa factual/editorial. Preservar conteúdo e particularidades.
 
 ### 6.01 — 25/12/2026: tipografia compartilhada dos headings dos pilotos

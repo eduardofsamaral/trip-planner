@@ -6,7 +6,7 @@ permalink: /metodo/contratos-semanticos-componentes/
 
 # Contratos Semânticos dos Componentes de Domínio
 
-**Versão:** 2.4  
+**Versão:** 2.5  
 **Estado:** APIs semânticas de RestaurantCard, StayCard, ExperienceCard, VisitCard e FoodCard implementadas e integradas na `main` (PRs #325, #327, #328, #330 e #331). RegionCard e VisaCard possuem contratos semânticos explícitos e integrados ao ClassificationBadge.
 
 Este documento define as APIs semânticas dos componentes de domínio. A presença de um campo aqui não significa que o renderer já o consuma.
@@ -165,7 +165,7 @@ A conclusão acima refere-se à integração das APIs e chamadas migradas nos es
 
 **RegionCard:** contrato existente preservado; detalhes sobre o formato de `details` e a relação com dados estruturados ainda precisam ser esclarecidos antes de qualquer migração.
 
-**VisaCard:** contrato existente preservado; procedure_url e procedure_label são opcionais e só aparecem em par quando há procedimento oficial aplicável. Obrigatoriedade e omissão individual dos quatro fatos continuam sujeitas a formalização.
+**VisaCard:** o contrato usa `requirement_state` para comunicar a exigência de entrada para brasileiros (`required`, `exempt`, `conditional`, `unconfirmed`). Não acompanha solicitação ou emissão individual. `procedure_url` e `procedure_label` são opcionais e só aparecem em par quando há procedimento oficial aplicável.
 
 Não declarar conformidade além do escopo efetivamente integrado. Cada alteração futura deve preservar os dados dos roteiros e seguir a ordem, os campos e as coleções definidos neste contrato.
 
@@ -261,12 +261,13 @@ Para hospedagem, `candidate` e `primary` são valores legados e não são aceito
 - Verificar DOM, acessibilidade e responsividade; não aceitar apenas snapshots de texto ou presença de classes.
 
 
-### 14.5 Hierarquia tipográfica do ClassificationBadge
+### 14.5 Apresentação textual e tipográfica do ClassificationBadge
 
-- Usar capitalização de título (Title Case/Camel Case visual), nunca caixa alta integral.
+- Usar sentence case (capitalização normal): somente a primeira palavra começa com maiúscula, preservando nomes próprios, siglas e grafias oficiais. Exemplo: “Dispensa de visto”, não “Dispensa De Visto”.
+- Não aplicar Title Case, Camel Case visual ou caixa alta integral aos rótulos.
 - Usar peso semibold e espaçamento natural entre letras; evitar extrabold e tracking de rótulo.
-- O badge é informação secundária em relação ao título e à descrição do card. A diferenciação semântica deve vir prioritariamente do tom visual, sem ampliar o peso tipográfico.
-- A capitalização visual não altera o valor semântico nem os rótulos armazenados pelo domínio.
+- O badge é informação secundária em relação ao título e à descrição do card. A diferenciação semântica deve vir prioritariamente do tom visual, sem competir com o conteúdo principal.
+- O componente não deve alterar automaticamente a capitalização: o domínio fornece o rótulo já redigido em sentence case.
 
 
 ## RegionCard — comparação de regiões e bairros
@@ -277,11 +278,10 @@ Para hospedagem, `candidate` e `primary` são valores legados e não são aceito
 
 Mapeamento canônico: `primary` → “Região recomendada” (positive); `alternative` → “Alternativa” (neutral); `conditional` → “Alternativa condicional” (warning); `not_recommended` → “Não recomendada como base” (warning); `experience` → “Experiência / visita” (info). O renderer só apresenta badge para esses estados. Não inferir o papel pelo texto nem converter a descrição em recomendação. O papel controla a classe estrutural do card; ClassificationBadge controla apenas o rótulo visual. Nome, acesso, conveniência, limitações, detalhes e imagens permanecem independentes.
 
-## VisaCard — situação de entrada
+## VisaCard — exigência de visto e condições de entrada
 
 | Campo | Função |
 |---|---|
-| status | Texto contextual da situação de entrada, obrigatório para exibir badge. |
-| status_state | Estado obrigatório: `success`, `progress`, `warning` ou `neutral`. |
+| requirement_state | Estado obrigatório da exigência para brasileiros: `required`, `exempt`, `conditional` ou `unconfirmed`. |
 
-Mapeamento: `success` → positive; `progress` → info; `warning` → warning; `neutral` → neutral. Estado inválido ou ausente não recebe badge; não inferir pela redação de status. Requisito, modalidade, custo, validade, documentos, fontes, data de consulta, reconfirmação e link de procedimento permanecem independentes.
+Mapeamento canônico: `required` → “Visto obrigatório” (warning); `exempt` → “Dispensa de visto” (positive); `conditional` → “Verificar condições de visto” (warning); `unconfirmed` → “Exigência não confirmada” (neutral). O badge comunica somente a exigência de entrada aplicável ao planejamento. Não representa solicitação, emissão, aprovação ou posse de visto pelo viajante. Não criar estados como “não solicitado” ou “em solicitação”. Estado ausente ou inválido não recebe badge. Modalidade, custo, validade do passaporte, documentos, fontes, data de consulta, reconfirmação e link de procedimento permanecem independentes.
