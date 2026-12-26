@@ -109,3 +109,14 @@ A branch é isolada e parte de `main`. Este arquivo registra plano e baseline; n
 - Nenhum dado canônico foi criado ou convertido; a matriz não autoriza inferência nem migração.
 - Próximo gate: revisão das ambiguidades e decisões explícitas antes de qualquer migração experimental.
 - `trips/egito.md` permanece somente leitura; demais roteiros, publicação, deploy e limpeza do legado permanecem fora do escopo.
+
+## Checkpoint — decisões da matriz e contrato editorial (26/12/2026)
+
+- Revisão da matriz v0.1 concluída com decisões explícitas para as nove ambiguidades levantadas.
+- Aprovada a separação entre domínio canônico e conteúdo editorial rico: Place/Activity mantêm identidade e fatos únicos; fichas editoriais tipadas e independentes do gerador mantêm a apresentação completa e referenciam os registros por IDs estáveis.
+- Visibilidade dos roteiros-piloto: manter `site_visibility: public` e os blocos `PUBLIC`/`INTERNAL` existentes; não introduzir agora visibilidade genérica por registro.
+- Contratos a desenhar: `EditorialContent` (nome provisório), `BudgetItem` com min/max e moeda, `EmergencyContact` próprio, `Excursion` com destinos ordenados, mídia geral vinculada à viagem e `DayPlan` referenciando atividades/transportes sem duplicá-los.
+- Decisões de roteiro preservadas: Cairo é a única base para Cairo/Gizé; Gizé é bate-volta. Abu Simbel permanece como excursão compartilhada aprovada desde Aswan, com exceção de duração longa documentada; não converter em pernoite.
+- Origem de `page.days` localizada no front matter YAML de `trips/egito.md`, campo `days:`; `daily-timeline` é consumidor.
+- Nenhum schema ou registro de produção foi alterado. `trips/egito.md` permanece somente leitura e os demais roteiros permanecem fora do escopo.
+- Próximo gate: apresentar contratos detalhados com exemplos de dados, relações e testes de aceitação; somente após validação poderá ser proposta a migração experimental. Sem merge, deploy, alteração de produção ou limpeza do legado.
