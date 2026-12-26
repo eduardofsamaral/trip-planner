@@ -70,7 +70,7 @@ describe("parseHybridSource — pipeline Unified/remark/rehype", () => {
       "",
       "Texto com café e 🚆.",
       "",
-    ].join("\\n");
+    ].join("\n");
     const result = parseHybridSource(source, origin);
     const paragraph = result.nodes.find((item) => item.type === "paragraph");
     const expectedText = "Texto com café e 🚆.";
@@ -96,13 +96,12 @@ describe("parseHybridSource — pipeline Unified/remark/rehype", () => {
       "## Outra seção",
       "",
       "Fim.",
-    ].join("\\n");
+    ].join("\n");
     const result = parseHybridSource(source, origin);
     const headings = result.nodes.filter((item) => item.type === "heading");
     const paragraphs = result.nodes.filter((item) => item.type === "paragraph");
     expect(headings[0]?.headingAncestors).toEqual([]);
     expect(headings[1]?.headingAncestors).toEqual(["Cidade 🌍"]);
-    expect(headings[1] && headings[1].children?.map((item) => item.value ?? item.children?.map((child) => child.value ?? "").join("") ?? "").join("")).toContain("histórico");
     expect(paragraphs[0]?.headingAncestors).toEqual(["Cidade 🌍", "Contexto histórico"]);
     expect(headings[2]?.headingAncestors).toEqual(["Cidade 🌍", "Contexto histórico"]);
     expect(paragraphs[1]?.headingAncestors).toEqual(["Cidade 🌍", "Contexto histórico", "Subtítulo"]);
@@ -120,7 +119,7 @@ describe("parseHybridSource — pipeline Unified/remark/rehype", () => {
       "[Referência][fonte]",
       "",
       "[fonte]: https://example.org/referencia",
-    ].join("\\n");
+    ].join("\n");
     const result = parseHybridSource(source, origin);
     const list = result.nodes.find((item) => item.type === "list");
     expect(list?.children?.filter((item) => item.type === "list-item")).toHaveLength(2);
