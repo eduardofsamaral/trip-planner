@@ -6,7 +6,7 @@ permalink: /metodo/design-tokens/
 
 # Design Tokens — Sistema Visual do Site
 
-**Versão:** 3.2  
+**Versão:** 3.3  
 **Fonte de implementação:** `assets/main.scss`, bloco `:root`. A nomenclatura vigente usa camadas `--ds-primitive-*`, `--ds-semantic-*` e papéis de tema `--theme-*`.  
 **Escopo:** tokens semânticos para a interface publicada. Não define a estrutura HTML nem o layout de componentes.
 
@@ -26,7 +26,7 @@ permalink: /metodo/design-tokens/
 - `--theme-*` fornece valores configuráveis do tema para contextos que precisam refletir a identidade ativa, inclusive elementos consumidos por JavaScript.
 - `--ds-component-*` só deve ser criado quando um valor específico de componente for justificado, documentado e reutilizável.
 - Valores literais ficam nas definições centrais dos tokens. Componentes e scripts consomem papéis semânticos ou de tema; não mantêm paletas próprias.
-- Os nomes `--atlas-*` eram a nomenclatura anterior e não devem ser reintroduzidos em novos consumidores. A migração de referências remanescentes em Skills e componentes especializados será concluída nas etapas correspondentes da Issue #228.
+- Os nomes `--atlas-*` pertencem à nomenclatura histórica e não devem ser reintroduzidos em novos consumidores. A sequência de migração de tokens aprovada na Issue #228 foi concluída nos Lotes A–E (#238–#242). Referências históricas ou residuais em documentação devem ser tratadas como inconsistências documentais localizadas; não representam, por si só, uma etapa geral ainda aberta da #228.
 
 ## 3. Catálogo de tokens
 
@@ -299,3 +299,6 @@ Os chips de metadados de FoodCard, RestaurantCard e StayCard usam a mesma aprese
 - Consumidores podem acrescentar classe de composição, mas não sobrescrever cores, tipografia, borda ou geometria do contrato compartilhado.
 - Não depender apenas de cor para comunicar severidade. O título e o texto devem explicar a condição.
 
+
+
+- **3.3 — 26/12/2026:** reconcilia o estado da migração com os Lotes A–E concluídos e esclarece que a Issue #228 não permanece aberta para uma migração geral de referências históricas.
