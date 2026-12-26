@@ -7,18 +7,15 @@ export interface DomainIssue {
   path: string;
   message: string;
 }
-
 export interface DomainRecord extends IndexedRecord {
   [key: string]: unknown;
 }
-
 export interface TripManifest {
   trip_id: string;
   origin?: TypedReference;
   return?: TypedReference;
   travel_window?: { start?: string; end?: string; flexible?: boolean };
 }
-
 export interface DomainDataset {
   manifest: TripManifest;
   sharedRecords?: readonly DomainRecord[];
@@ -35,116 +32,218 @@ function collectReferences(value: unknown, path: string): { reference: TypedRefe
   if (refLike(value)) return [{ reference: value, path }];
   return Object.entries(value).flatMap(([key, child]) => collectReferences(child, `${path}.${key}`));
 }
-
 function dayCount(start: string, end: string): number {
   const a = Date.parse(`${start}T00:00:00Z`);
   const b = Date.parse(`${end}T00:00:00Z`);
   return Math.floor((b - a) / 86_400_000) + 1;
 }
+function isIanaTimezone(value: unknown): value is string {
+  if (typeof value !== "string" || !value) return false;
+  try { new Intl.DateTimeFormat("en", { timeZone: value }); return true; } catch { return false; }
+}
+function isOffsetDateTime(value: unknown): value is string {
+  return typeof value === "string" && /(?:Z|[+-](?:0\d|1\d|2[0-3]):[0-5]\d)$/.test(value) && Number.isFinite(Date.parse(value));
+}
+function asReference(value: unknown): TypedReference | undefined {
+  return refLike(value) ? value : undefined;
+}
+function asArray(value: unknown): unknown[] {
+  return Array.isArray(value) ? value : [];
+}
+function idOf(value: unknown): string | undefined {
+  return asReference(value)?.id;
+}
 
 export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOString().slice(0, 10)): DomainIssue[] {
   const issues: DomainIssue[] = [];
   const { manifest, records } = dataset;
-  const allRecords = [...(dataset.sharedRecords ?? []), ...records];
-
+  const sharedRecords = [...(dataset.sharedRecords ?? [])];
+  const allRecords = [...sharedRecords, ...records];
   const add = (code: string, severity: ValidationSeverity, path: string, message: string) =>
     issues.push({ code, severity, path, message });
 
+  // Identity and typed references.
   const seen = new Map<string, number>();
   for (const record of allRecords) {
     const key = `${record.scope}:${record.id}`;
     const count = (seen.get(key) ?? 0) + 1;
     seen.set(key, count);
     if (count > 1) add("duplicate-id", "blocking", `records[${record.id}]`, `ID duplicado no escopo ${record.scope}.`);
+    if (record.scope === "shared" && !/^[a-z][a-z0-9-]*:[a-z][a-z0-9-]*:[a-z0-9-]+(?:-[a-z0-9-]+)*$/.test(record.id))
+      add("shared-id-namespace", "blocking", `records[${record.id}].id`, "ID compartilhado deve usar namespace global tipado.");
   }
-
   const recordReferences = records.flatMap((record, index) =>
-    Object.entries(record)
-      .filter(([key]) => !["scope", "type", "id"].includes(key))
+    Object.entries(record).filter(([key]) => !["scope", "type", "id"].includes(key))
       .flatMap(([key, value]) => collectReferences(value, `records[${index}].${key}`)),
   );
-  const references = [
-    ...collectReferences(manifest, "manifest"),
-    ...recordReferences,
-  ];
+  const references = [...collectReferences(manifest, "manifest"), ...recordReferences];
   for (const item of references) {
     const [issue] = validateReferences([item.reference], allRecords);
     if (issue) add(issue.code, "blocking", item.path, issue.message);
   }
 
+  // Visit groups, circuit continuity and typed grouping rules.
   const groups = records.filter((record) => record.type === "VisitGroup");
+  const groupById = new Map(groups.map((group) => [group.id, group]));
   for (const group of groups) {
+    const path = `records[${group.id}]`;
     const groupType = group.group_type;
-    const places = Array.isArray(group.places) ? group.places.length : 0;
-    if (groupType === "base" && places !== 1)
-      add("base-place-cardinality", "blocking", `records[${group.id}].places`, "Uma cidade-base deve apontar para exatamente um Place.");
-    if (groupType === "day_trip" && !group.parent_group)
-      add("day-trip-parent-required", "blocking", `records[${group.id}].parent_group`, "Bate-volta precisa identificar sua cidade-base.");
-    if (groupType === "itinerary_circuit" && places < 2)
-      add("circuit-needs-multiple-places", "blocking", `records[${group.id}].places`, "Circuito itinerante precisa abranger ao menos dois lugares.");
+    const places = asArray(group.places);
+    if (groupType === "base" && places.length !== 1)
+      add("base-place-cardinality", "blocking", `${path}.places`, "Uma cidade-base deve apontar para exatamente um Place.");
+    if (groupType === "day_trip") {
+      const parent = asReference(group.parent_group);
+      if (!parent) add("day-trip-parent-required", "blocking", `${path}.parent_group`, "Bate-volta precisa identificar sua cidade-base.");
+      else if (groupById.get(parent.id)?.group_type !== "base")
+        add("day-trip-parent-not-base", "blocking", `${path}.parent_group`, "O agrupamento-pai de um bate-volta deve ser uma cidade-base.");
+    }
+    if (groupType === "itinerary_circuit" && places.length < 2)
+      add("circuit-needs-multiple-places", "blocking", `${path}.places`, "Circuito itinerante precisa abranger ao menos dois lugares.");
+    if (["regional_group", "independent_overnight"].includes(String(groupType)) && places.length < 1)
+      add("group-place-required", "blocking", `${path}.places`, "Agrupamento regional ou pernoite independente precisa identificar ao menos um lugar.");
+    if (groupType === "passage_stop" && group.overnight_count !== undefined && group.overnight_count !== 0)
+      add("passage-stop-overnight", "blocking", `${path}.overnight_count`, "Parada de passagem não deve criar pernoite implícito.");
+    if (groupType === "transit_connection" && group.parent_group)
+      add("transit-connection-not-base", "warning", `${path}.parent_group`, "Conexão de trânsito não deve ser tratada como cidade-base.");
     if (typeof group.start_date === "string" && typeof group.end_date === "string" && group.end_date < group.start_date)
-      add("visit-group-date-order", "blocking", `records[${group.id}]`, "A data final do agrupamento antecede a inicial.");
+      add("visit-group-date-order", "blocking", path, "A data final do agrupamento antecede a inicial.");
   }
 
   const stages = records.filter((record) => record.type === "RouteStage");
-  const stageSequences = new Set<number>();
+  const sequences = new Set<string>();
+  const stagesByGroup = new Map<string, DomainRecord[]>();
   for (const stage of stages) {
-    if (typeof stage.sequence === "number") {
-      if (stageSequences.has(stage.sequence))
-        add("duplicate-stage-sequence", "blocking", `records[${stage.id}].sequence`, "Número de sequência de etapa duplicado.");
-      stageSequences.add(stage.sequence);
+    const groupId = idOf(stage.group);
+    if (groupId) stagesByGroup.set(groupId, [...(stagesByGroup.get(groupId) ?? []), stage]);
+    const key = `${groupId ?? "unassigned"}:${String(stage.sequence)}`;
+    if (sequences.has(key)) add("duplicate-stage-sequence", "blocking", `records[${stage.id}].sequence`, "Número de sequência de etapa duplicado no mesmo agrupamento.");
+    sequences.add(key);
+  }
+  for (const [groupId, groupStages] of stagesByGroup) {
+    const group = groupById.get(groupId);
+    if (group?.group_type !== "itinerary_circuit") continue;
+    const ordered = [...groupStages].sort((a, b) => Number(a.sequence) - Number(b.sequence));
+    for (let i = 1; i < ordered.length; i++) {
+      if (idOf(ordered[i - 1]!.to) !== idOf(ordered[i]!.from))
+        add("circuit-stage-discontinuity", "blocking", `records[${ordered[i]!.id}]`, "A etapa não parte do destino da etapa anterior do circuito.");
+    }
+    const expected = asArray(group.stage_refs).map(idOf).filter(Boolean);
+    if (expected.length && (expected.length !== ordered.length || expected.some((id, i) => id !== ordered[i]?.id)))
+      add("circuit-stage-membership", "blocking", `records[${group.id}].stage_refs`, "A lista de etapas do circuito não corresponde às etapas ordenadas associadas.");
+    if (group.overnight_count !== undefined) {
+      const allocated = ordered.reduce((sum, stage) => sum + (typeof stage.overnights === "number" ? stage.overnights : 0), 0);
+      if (allocated !== group.overnight_count)
+        add("circuit-overnight-total", "blocking", `records[${group.id}].overnight_count`, "A soma de pernoites das etapas deve corresponder ao total do circuito.");
     }
   }
 
+  // Each physical overnight allocation must have one owner across the trip.
+  const overnightOwners = new Map<string, string>();
+  for (const record of records) {
+    for (const allocation of asArray(record.overnight_allocations)) {
+      if (typeof allocation !== "object" || allocation === null || !("date" in allocation)) continue;
+      const date = String(allocation.date);
+      const previous = overnightOwners.get(date);
+      if (previous) add("duplicate-overnight-allocation", "blocking", `records[${record.id}].overnight_allocations`, `A noite de ${date} já está atribuída a ${previous}.`);
+      else overnightOwners.set(date, record.id);
+    }
+  }
+
+  // Day plans, local times and IANA time zones.
   const days = records.filter((record) => record.type === "DayPlan");
   const dayNumbers = new Set<number>();
+  const dayDates = new Set<string>();
   for (const day of days) {
     if (typeof day.day_number === "number") {
-      if (dayNumbers.has(day.day_number))
-        add("duplicate-day-number", "blocking", `records[${day.id}].day_number`, "Número de dia duplicado.");
+      if (dayNumbers.has(day.day_number)) add("duplicate-day-number", "blocking", `records[${day.id}].day_number`, "Número de dia duplicado.");
       dayNumbers.add(day.day_number);
     }
+    if (typeof day.local_date === "string") {
+      if (dayDates.has(day.local_date)) add("duplicate-local-day", "blocking", `records[${day.id}].local_date`, "Data local duplicada em mais de um DayPlan.");
+      dayDates.add(day.local_date);
+    }
+    if (day.timezone !== undefined && !isIanaTimezone(day.timezone))
+      add("invalid-timezone", "blocking", `records[${day.id}].timezone`, "Fuso deve ser um identificador IANA válido.");
+  }
+  for (const activity of records.filter((record) => record.type === "Activity")) {
+    if (activity.timezone !== undefined && !isIanaTimezone(activity.timezone))
+      add("invalid-timezone", "blocking", `records[${activity.id}].timezone`, "Fuso da atividade deve ser um identificador IANA válido.");
+    if (typeof activity.start_local === "string" && typeof activity.end_local === "string" && activity.end_local < activity.start_local && activity.crosses_midnight !== true)
+      add("activity-time-order", "blocking", `records[${activity.id}]`, "Horário final anterior ao inicial exige indicação explícita de travessia de meia-noite.");
   }
 
-  const activities = records.filter((record) => record.type === "Activity");
-  for (const activity of activities) {
-    if (typeof activity.start_local === "string" && typeof activity.end_local === "string" && activity.end_local < activity.start_local)
-      add("activity-time-order", "warning", `records[${activity.id}]`, "O horário final é anterior ao inicial; verificar mudança de dia/fuso ou corrigir.");
+  // Transport chronology and shared-leg identity.
+  const transportLegs = records.filter((record) => record.type === "TransportLeg");
+  for (const leg of transportLegs) {
+    if (leg.departure_local !== undefined && !isOffsetDateTime(leg.departure_local))
+      add("transport-departure-offset-required", "blocking", `records[${leg.id}].departure_local`, "Partida deve incluir offset ou Z para preservar o instante.");
+    if (leg.arrival_local !== undefined && !isOffsetDateTime(leg.arrival_local))
+      add("transport-arrival-offset-required", "blocking", `records[${leg.id}].arrival_local`, "Chegada deve incluir offset ou Z para preservar o instante.");
+    if (isOffsetDateTime(leg.departure_local) && isOffsetDateTime(leg.arrival_local) && Date.parse(leg.arrival_local) < Date.parse(leg.departure_local))
+      add("transport-time-order", "blocking", `records[${leg.id}]`, "Chegada ocorre antes da partida no tempo absoluto.");
+    if (Array.isArray(leg.shared_by) && leg.shared_by.length < 2)
+      add("shared-transport-minimum-users", "warning", `records[${leg.id}].shared_by`, "Trecho compartilhado deve identificar ao menos dois consumidores.");
+  }
+  for (const connection of records.filter((record) => record.type === "TransitConnection")) {
+    if (idOf(connection.arrival_leg) === idOf(connection.departure_leg))
+      add("transit-connection-distinct-legs", "blocking", `records[${connection.id}]`, "Conexão deve relacionar trechos de chegada e saída distintos.");
   }
 
+  // Global trip rules: REC and 30 calendar days door-to-door.
   const start = manifest.travel_window?.start;
   const end = manifest.travel_window?.end;
   if (start && end) {
     if (end < start) add("trip-date-order", "blocking", "manifest.travel_window", "O retorno antecede a partida.");
     else if (dayCount(start, end) > 30) add("trip-duration-exceeded", "blocking", "manifest.travel_window", "A viagem excede o limite de 30 dias corridos, incluindo ida e retorno.");
-  } else {
-    add("trip-window-incomplete", "warning", "manifest.travel_window", "Janela da viagem incompleta; duração porta a porta ainda não pode ser verificada.");
-  }
-
-  const origin = manifest.origin;
-  const returnRef = manifest.return;
-  if (!origin || origin.id !== "place:airport:rec" || !returnRef || returnRef.id !== "place:airport:rec")
+  } else add("trip-window-incomplete", "warning", "manifest.travel_window", "Janela incompleta; duração porta a porta ainda não pode ser verificada.");
+  if (manifest.origin?.id !== "place:airport:rec" || manifest.return?.id !== "place:airport:rec")
     add("rec-origin-return-required", "blocking", "manifest", "A viagem deve começar e terminar no aeroporto de Recife (REC).");
 
-  for (const record of records.filter((item) => item.type === "Evidence")) {
-    if (record.status === "expired" || record.status === "superseded")
-      add("evidence-not-current", "warning", `records[${record.id}].status`, "Evidência expirada ou substituída não deve sustentar informação apresentada como atual.");
-    if (record.status === "current" && typeof record.valid_until === "string" && record.valid_until < asOf)
-      add("evidence-validity-expired", "blocking", `records[${record.id}].valid_until`, "Evidência marcada atual já ultrapassou sua validade.");
+  // Evidence validity and decision history.
+  const evidenceRecords = records.filter((item) => item.type === "Evidence");
+  for (const evidence of evidenceRecords) {
+    if (evidence.status === "expired" || evidence.status === "superseded" || evidence.status === "unavailable")
+      add("evidence-not-current", "warning", `records[${evidence.id}].status`, "Evidência não atual não pode sustentar informação apresentada como vigente.");
+    if (evidence.status === "needs_reconfirmation")
+      add("evidence-reconfirmation-required", "warning", `records[${evidence.id}].status`, "Evidência exige reconfirmação antes de uso como informação atual.");
+    if (evidence.status === "current" && typeof evidence.valid_until === "string" && evidence.valid_until < asOf)
+      add("evidence-validity-expired", "blocking", `records[${evidence.id}].valid_until`, "Evidência marcada atual já ultrapassou sua validade.");
   }
-
   const decisions = records.filter((item) => item.type === "Decision");
+  const decisionById = new Map(decisions.map((decision) => [decision.id, decision]));
   for (const decision of decisions) {
-    if (decision.status === "superseded" && !decision.supersedes_decision)
-      add("decision-supersession-missing", "warning", `records[${decision.id}]`, "Decisão substituída deve apontar para a decisão que substitui.");
+    if (decision.status === "superseded") {
+      const target = asReference(decision.supersedes_decision);
+      if (!target) add("decision-supersession-missing", "blocking", `records[${decision.id}]`, "Decisão substituída deve apontar para a decisão anterior.");
+      else if (!decisionById.has(target.id)) add("decision-history-missing", "blocking", `records[${decision.id}].supersedes_decision`, "Decisão anterior deve permanecer no histórico.");
+    }
   }
 
-  for (const item of records.filter((record) => record.type === "VisitGroup" && record.group_type === "day_trip")) {
+  // Budget consistency and certainty semantics.
+  for (const item of records.filter((record) => record.type === "BudgetItem")) {
+    if (typeof item.amount === "number" && item.amount < 0)
+      add("negative-budget-amount", "blocking", `records[${item.id}].amount`, "Valor orçamentário não pode ser negativo.");
+    if (typeof item.currency === "string" && !/^[A-Z]{3}$/.test(item.currency))
+      add("invalid-currency", "blocking", `records[${item.id}].currency`, "Moeda deve usar código ISO 4217 de três letras maiúsculas.");
+    if (item.quantity !== undefined && (typeof item.quantity !== "number" || item.quantity <= 0))
+      add("invalid-budget-quantity", "blocking", `records[${item.id}].quantity`, "Quantidade deve ser positiva.");
+    if (item.certainty === "confirmed" && item.booking_status !== "confirmed" && item.booking_status !== "paid")
+      add("budget-confirmation-without-booking", "warning", `records[${item.id}].certainty`, "Valor confirmado não equivale a reserva; informe o estado de reserva ou use o grau de certeza adequado.");
+  }
+
+  // F04: the exception is narrow, evidence-backed and contextually justified.
+  for (const item of groups.filter((record) => record.group_type === "day_trip")) {
     const hours = item.travel_hours_each_way;
     if (typeof hours === "number" && hours > 3 && item.exception_justification !== "F04")
       add("day-trip-duration-exceeded", "blocking", `records[${item.id}].travel_hours_each_way`, "Bate-volta acima de 3h por direção exige justificativa excepcional F04.");
-    if (item.exception_justification === "F04" && (typeof item.effective_visit_hours !== "number" || item.effective_visit_hours < 4))
-      add("day-trip-f04-insufficient-visit", "blocking", `records[${item.id}]`, "Exceção F04 exige pelo menos quatro horas efetivas de visita.");
+    if (item.exception_justification === "F04") {
+      if (typeof hours !== "number" || hours <= 3 || hours > 4)
+        add("day-trip-f04-excess-not-small", "blocking", `records[${item.id}].travel_hours_each_way`, "F04 exige excesso pequeno sobre 3h por direção; casos limítrofes precisam de revisão contextual.");
+      if (typeof item.effective_visit_hours !== "number" || item.effective_visit_hours < 4)
+        add("day-trip-f04-insufficient-visit", "blocking", `records[${item.id}]`, "F04 exige ao menos quatro horas efetivas de visita.");
+      if (typeof item.access_difficulty !== "string" || !item.access_difficulty.trim())
+        add("day-trip-f04-access-justification", "blocking", `records[${item.id}].access_difficulty`, "F04 exige justificativa concreta de singularidade ou dificuldade de acesso.");
+    }
   }
 
   return issues;
