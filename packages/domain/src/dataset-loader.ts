@@ -5,7 +5,9 @@ import { validateDomain, type DomainDataset, type DomainIssue, type DomainRecord
 
 export interface TripDatasetInput {
   manifestYaml: string;
+  /** Global catalog envelopes. They are independent of any trip_id. */
   sharedAggregateYamls?: readonly string[];
+  /** Aggregates owned by the trip declared in manifestYaml. */
   aggregateYamls: readonly string[];
 }
 
@@ -74,8 +76,11 @@ function normalizeRecords(value: unknown, scope: "shared" | "trip", path: string
 }
 
 /**
- * Parses YAML manifests and aggregate envelopes, validates their structural
- * contracts, normalizes envelope scope, and runs cross-record domain invariants.
+ * Loads one trip against global shared catalogs. Shared envelopes have no
+ * trip_id; trip envelopes must match the manifest. The caller supplies catalog
+ * documents independently of the trip, so the same catalog can be reused by
+ * separate trip loads without rewriting its ownership metadata.
+ *
  * This loader is framework-independent and performs no file or network I/O.
  */
 export function loadTripDataset(
@@ -90,7 +95,8 @@ export function loadTripDataset(
     return { issues };
   }
 
-  const aggregateValidator = validators.get("https://trip-planner.local/schemas/common/aggregate-envelope.schema.json");
+  const sharedValidator = validators.get("https://trip-planner.local/schemas/common/shared-aggregate-envelope.schema.json");
+  const tripValidator = validators.get("https://trip-planner.local/schemas/common/trip-aggregate-envelope.schema.json");
   const sharedRecords: DomainRecord[] = [];
   const records: DomainRecord[] = [];
   const tripId = manifest.trip_id;
@@ -98,18 +104,14 @@ export function loadTripDataset(
   for (const [index, source] of (input.sharedAggregateYamls ?? []).entries()) {
     const path = `sharedAggregates[${index}]`;
     const envelope = parseYamlDocument(source, path, issues);
-    if (!validateWithSchema(envelope, aggregateValidator, path, issues) || !isObject(envelope)) continue;
-    if (envelope.trip_id !== tripId) {
-      issues.push(issue("aggregate-trip-id-mismatch", "blocking", `${path}.trip_id`, "Envelope compartilhado declara trip_id diferente do manifesto."));
-      continue;
-    }
+    if (!validateWithSchema(envelope, sharedValidator, path, issues) || !isObject(envelope)) continue;
     sharedRecords.push(...normalizeRecords(envelope, "shared", path, issues));
   }
 
   for (const [index, source] of input.aggregateYamls.entries()) {
     const path = `aggregates[${index}]`;
     const envelope = parseYamlDocument(source, path, issues);
-    if (!validateWithSchema(envelope, aggregateValidator, path, issues) || !isObject(envelope)) continue;
+    if (!validateWithSchema(envelope, tripValidator, path, issues) || !isObject(envelope)) continue;
     if (envelope.trip_id !== tripId) {
       issues.push(issue("aggregate-trip-id-mismatch", "blocking", `${path}.trip_id`, "Envelope declara trip_id diferente do manifesto."));
       continue;
