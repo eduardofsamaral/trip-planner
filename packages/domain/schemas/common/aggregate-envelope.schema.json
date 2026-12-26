@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trip-planner.local/schemas/common/aggregate-envelope.schema.json",
+  "title": "Trip aggregate envelope",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "trip_id", "records"],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "trip_id": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type"],
+        "properties": {
+          "id": { "$ref": "id.schema.json" },
+          "type": { "type": "string", "minLength": 1 }
+        },
+        "additionalProperties": true
+      }
+    },
+    "metadata": { "type": "object" }
+  }
+}

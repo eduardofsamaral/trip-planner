@@ -1,0 +1,49 @@
+name: PoC domain validation
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "packages/domain/**"
+      - ".github/workflows/poc-domain-validation.yml"
+  push:
+    branches: [poc/egypt-architecture]
+    paths:
+      - "packages/domain/**"
+      - ".github/workflows/poc-domain-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-domain:
+    name: Ajv, TypeScript and Vitest
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: packages/domain
+    steps:
+      - name: Configure Git object format
+        run: git config --global init.defaultObjectFormat sha256
+        working-directory: .
+
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: poc/egypt-architecture
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: packages/domain/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: TypeScript typecheck
+        run: npm run typecheck
+
+      - name: Validate schemas and run tests
+        run: npm test

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trip-planner.local/schemas/common/reference.schema.json",
+  "title": "Typed reference",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["scope", "type", "id"],
+  "properties": {
+    "scope": { "enum": ["shared", "trip"] },
+    "type": { "type": "string", "minLength": 1 },
+    "id": { "$ref": "id.schema.json" }
+  }
+}

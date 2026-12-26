@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trip-planner.local/schemas/trip-manifest.schema.json",
+  "title": "Trip manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "trip_id", "title", "planning_status", "site_visibility", "origin", "destination"],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "trip_id": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
+    "title": { "type": "string", "minLength": 1 },
+    "planning_status": { "type": "string", "minLength": 1 },
+    "site_visibility": { "enum": ["public", "withheld"] },
+    "origin": { "$ref": "common/reference.schema.json" },
+    "destination": { "$ref": "common/reference.schema.json" },
+    "travel_window": {
+      "type": "object",
+      "properties": {
+        "start": { "type": "string", "format": "date" },
+        "end": { "type": "string", "format": "date" },
+        "flexible": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "aggregates": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    }
+  }
+}
