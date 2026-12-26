@@ -5,11 +5,16 @@
       <p class="visa-card__eyebrow">Preparação de entrada</p>
       <h2 id="visa-card-title">Visto para brasileiros</h2>
     </div>
-    {% assign visa_state_class = "neutral" %}
-    {% if visa.status_state == "success" %}{% assign visa_state_class = "success" %}
-    {% elsif visa.status_state == "progress" %}{% assign visa_state_class = "progress" %}
-    {% elsif visa.status_state == "warning" %}{% assign visa_state_class = "warning" %}{% endif %}
-    <span class="visa-card__state visa-card__state--{{ visa_state_class }}">{{ visa.status | escape }}</span>
+    {% assign visa_badge_tone = "" %}
+    {% case visa.status_state %}
+      {% when "success" %}{% assign visa_badge_tone = "positive" %}
+      {% when "progress" %}{% assign visa_badge_tone = "info" %}
+      {% when "warning" %}{% assign visa_badge_tone = "warning" %}
+      {% when "neutral" %}{% assign visa_badge_tone = "neutral" %}
+    {% endcase %}
+    {% if visa_badge_tone != blank and visa.status != blank %}
+      {% include components/classification-badge.html label=visa.status tone=visa_badge_tone class="visa-card__state" %}
+    {% endif %}
   </div>
   <div class="visa-card__facts">
     {% capture visa_modality_content %}<p>{{ visa.modality | escape }}</p>{% endcapture %}
