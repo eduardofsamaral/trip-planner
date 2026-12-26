@@ -1,0 +1,175 @@
+{
+  "fixture_version": "2.0.0",
+  "fixture_id": "synthetic-global-catalog-dry-run",
+  "source_kind": "synthetic-surrogate",
+  "purpose": "Exercitar IDs estáveis, catálogo global compartilhado, agregados por viagem, proveniência e round-trip com dados inteiramente artificiais.",
+  "source_snapshot": {
+    "city_label": "Cidade Alfa",
+    "visit_label": "Visita de demonstração",
+    "note": "Texto narrativo sintético preservado como narrativa."
+  },
+  "source_units": [
+    {
+      "source_pointer": "/source_snapshot/city_label",
+      "classification": "structured",
+      "target_refs": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:sample-alpha"
+        },
+        {
+          "scope": "trip",
+          "type": "VisitGroup",
+          "id": "synthetic-trip-a:visit-group:base"
+        }
+      ],
+      "rule": "Separar identidade geográfica compartilhada do agrupamento pertencente à viagem."
+    },
+    {
+      "source_pointer": "/source_snapshot/visit_label",
+      "classification": "structured",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "Activity",
+          "id": "synthetic-trip-a:activity:sample-visit"
+        }
+      ],
+      "rule": "Atividade planejada recebe identidade própria da viagem."
+    },
+    {
+      "source_pointer": "/source_snapshot/note",
+      "classification": "narrative",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "NarrativeBlock",
+          "id": "synthetic-trip-a:narrative:context"
+        }
+      ],
+      "rule": "Narrativa permanece em bloco contextual, sem promoção a fato estruturado."
+    }
+  ],
+  "shared_records": [
+    {
+      "scope": "shared",
+      "id": "place:city:sample-alpha",
+      "type": "Place",
+      "name": "Cidade Alfa",
+      "place_type": "city",
+      "country_code": "ZZ"
+    }
+  ],
+  "trips": [
+    {
+      "manifest": {
+        "schema_version": "0.1.0",
+        "trip_id": "synthetic-trip-a",
+        "title": "Viagem sintética A",
+        "planning_status": "research",
+        "site_visibility": "withheld",
+        "origin": {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:sample-alpha"
+        },
+        "destination": {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:sample-alpha"
+        },
+        "return": {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:sample-alpha"
+        }
+      },
+      "aggregates": [
+        {
+          "trip_id": "synthetic-trip-a",
+          "records": [
+            {
+              "scope": "trip",
+              "id": "synthetic-trip-a:visit-group:base",
+              "type": "VisitGroup",
+              "group_type": "base",
+              "title": "Cidade Alfa",
+              "places": [
+                {
+                  "scope": "shared",
+                  "type": "Place",
+                  "id": "place:city:sample-alpha"
+                }
+              ]
+            },
+            {
+              "scope": "trip",
+              "id": "synthetic-trip-a:activity:sample-visit",
+              "type": "Activity",
+              "title": "Visita de demonstração",
+              "activity_type": "attraction",
+              "place": {
+                "scope": "shared",
+                "type": "Place",
+                "id": "place:city:sample-alpha"
+              },
+              "certainty": "suggestion"
+            },
+            {
+              "scope": "trip",
+              "id": "synthetic-trip-a:narrative:context",
+              "type": "NarrativeBlock",
+              "content": "Texto narrativo sintético preservado como narrativa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "manifest": {
+        "schema_version": "0.1.0",
+        "trip_id": "synthetic-trip-b",
+        "title": "Viagem sintética B",
+        "planning_status": "research",
+        "site_visibility": "withheld",
+        "origin": {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:sample-alpha"
+        },
+        "destination": {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:sample-alpha"
+        },
+        "return": {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:sample-alpha"
+        }
+      },
+      "aggregates": [
+        {
+          "trip_id": "synthetic-trip-b",
+          "records": [
+            {
+              "scope": "trip",
+              "id": "synthetic-trip-b:visit-group:base",
+              "type": "VisitGroup",
+              "group_type": "base",
+              "title": "Outra base",
+              "places": [
+                {
+                  "scope": "shared",
+                  "type": "Place",
+                  "id": "place:city:sample-alpha"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
