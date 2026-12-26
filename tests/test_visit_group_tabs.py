@@ -401,7 +401,7 @@ class GlobalDayTripOverviewTests(unittest.TestCase):
         self.assertIn("item.destination", component)
         self.assertIn("item.period", component)
         self.assertIn("item.status_state", component)
-        self.assertNotIn("item.status", component)
+        self.assertNotRegex(component, r"item\\.status(?!_state)")
         self.assertIn('when "primary"', component)
         self.assertIn('when "suggestion"', component)
         self.assertIn('when "optional"', component)
