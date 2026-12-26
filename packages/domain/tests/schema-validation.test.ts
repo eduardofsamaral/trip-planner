@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { createDomainSchemaValidators } from "../src/schema-validation.js";
 
 const validators = createDomainSchemaValidators();
-const schema = (name: string) => validators.get(`https://trip-planner.local/schemas/${name}.schema.json`);
+const schema = (name: string) => validators.get("https://trip-planner.local/schemas/" + name + ".schema.json");
 
 describe("JSON Schema validation with Ajv 2020-12", () => {
   it("loads and compiles every modular schema", () => {
@@ -33,34 +33,34 @@ describe("JSON Schema validation with Ajv 2020-12", () => {
       origin: { scope: "shared", type: "Place", id: "place:airport:rec" },
       destination: { scope: "shared", type: "Place", id: "place:country:egypt" },
       return: { scope: "shared", type: "Place", id: "place:airport:rec" },
-      travel_window: { start: "2027-10-01", end: "2027-10-16", flexible: false }
+      travel_window: { start: "2027-10-01", end: "2027-10-16", flexible: false },
+      media_refs: [{ scope: "trip", type: "MediaUsage", id: "egypt:media-usage:hero" }]
     };
     expect(schema("trip-manifest")?.(valid)).toBe(true);
     expect(schema("trip-manifest")?.({ ...valid, return: undefined })).toBe(false);
+    expect(schema("trip-manifest")?.({ ...valid, media_refs: [{ scope: "shared", type: "Place", id: "place:city:cairo" }] })).toBe(false);
     expect(schema("trip-manifest")?.({ ...valid, travel_window: { start: "01-10-2027" } })).toBe(false);
   });
 
-  it("validates each domain entity schema", () => {
+  it("validates each existing domain entity schema against its current contract", () => {
     const examples: Record<string, object> = {
       "domain/place": { id: "place:city:cairo", type: "Place", name: "Cairo", place_type: "city" },
       "domain/visit-group": { id: "egypt:visit-group:cairo", type: "VisitGroup", group_type: "base", title: "Cairo", places: [{ scope: "shared", type: "Place", id: "place:city:cairo" }] },
       "domain/route-stage": { id: "egypt:route-stage:one", type: "RouteStage", sequence: 1, from: { scope: "shared", type: "Place", id: "place:city:cairo" }, to: { scope: "shared", type: "Place", id: "place:city:aswan" } },
-      "domain/day-plan": { id: "egypt:day:one", type: "DayPlan", day_number: 1, activity_refs: [] },
+      "domain/day-plan": { id: "egypt:day:one", type: "DayPlan", day_number: 1, entries: [] },
       "domain/activity": { id: "egypt:activity:free", type: "Activity", title: "Tempo livre", activity_type: "free_time" },
       "domain/transport-leg": { id: "egypt:transport-leg:one", type: "TransportLeg", mode: "train", from: { scope: "shared", type: "Place", id: "place:city:cairo" }, to: { scope: "shared", type: "Place", id: "place:city:aswan" } },
       "domain/evidence": { id: "egypt:evidence:one", type: "Evidence", claim: "Informação de teste", status: "current", sources: ["https://example.org"] },
       "domain/decision": { id: "egypt:decision:one", type: "Decision", subject: { scope: "trip", type: "VisitGroup", id: "egypt:visit-group:cairo" }, decision: "Base definida", decided_at: "2026-12-26T12:00:00Z" },
-      "domain/budget-item": { id: "egypt:budget-item:one", type: "BudgetItem", label: "Ingresso", amount: 20, currency: "EGP", cost_scope: "per_person", certainty: "estimate" },
+      "domain/budget-item": { id: "egypt:budget-item:one", type: "BudgetItem", label: "Ingresso", amount_min: 20, amount_max: 20, currency: "EGP", cost_scope: "per_person", certainty: "estimate" },
       "domain/media-asset": { id: "egypt:media-asset:one", type: "MediaAsset", uri: "images/cairo.jpg", media_type: "image" },
       "domain/media-usage": { id: "egypt:media-usage:one", type: "MediaUsage", asset: { scope: "trip", type: "MediaAsset", id: "egypt:media-asset:one" }, role: "gallery" },
-      "domain/excursion": { id: "egypt:excursion:abu-simbel", type: "Excursion", title: "Abu Simbel", departure_base: { scope: "trip", type: "VisitGroup", id: "egypt:visit-group:aswan" }, destination: { scope: "shared", type: "Place", id: "place:site:abu-simbel" }, transport_mode: "bus" },
+      "domain/excursion": { id: "egypt:excursion:abu-simbel", type: "Excursion", title: "Abu Simbel", departure_base: { scope: "shared", type: "Place", id: "place:city:aswan" }, destinations: [{ scope: "shared", type: "Place", id: "place:site:abu-simbel" }], transport_mode: "bus" },
       "domain/stay": { id: "egypt:stay:cairo", type: "Stay", name: "Hotel", place: { scope: "shared", type: "Place", id: "place:city:cairo" }, stay_type: "hotel" },
       "domain/restaurant": { id: "egypt:restaurant:cairo", type: "Restaurant", name: "Restaurant", place: { scope: "shared", type: "Place", id: "place:city:cairo" } },
       "domain/food-experience": { id: "egypt:food:koshari", type: "FoodExperience", name: "Koshari", ingredients: ["arroz", "lentilha"] },
       "domain/transit-connection": { id: "egypt:transit:one", type: "TransitConnection", place: { scope: "shared", type: "Place", id: "place:airport:rec" }, arrival_leg: { scope: "trip", type: "TransportLeg", id: "egypt:transport-leg:in" }, departure_leg: { scope: "trip", type: "TransportLeg", id: "egypt:transport-leg:out" } }
     };
-    for (const [name, example] of Object.entries(examples)) {
-      expect(schema(name)?.(example), name).toBe(true);
-    }
+    for (const [name, example] of Object.entries(examples)) expect(schema(name)?.(example), name).toBe(true);
   });
 });

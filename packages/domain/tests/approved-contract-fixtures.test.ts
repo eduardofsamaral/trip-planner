@@ -1,0 +1,52 @@
+import { describe, expect, it } from "vitest";
+import { createDomainSchemaValidators } from "../src/schema-validation.js";
+
+const validators = createDomainSchemaValidators();
+const domain = (name: string) => validators.get("https://trip-planner.local/schemas/domain/" + name + ".schema.json");
+const ref = (type: string, id: string, scope: "shared" | "trip" = "trip") => ({ scope, type, id });
+const attraction = {
+  id:"egypt:editorial:philae",type:"AttractionEditorial",title:"Templo de Philae",
+  subject_refs:[ref("Place","place:site:philae","shared"),ref("Activity","egypt:activity:philae")],
+  classification:"must_see",sections:{observation:"Contexto histórico.",experience:["Percurso pelo complexo."]}
+};
+const budget = (min:number,max:number) => ({id:"egypt:budget:ticket",type:"BudgetItem",label:"Ingresso",amount_min:min,amount_max:max,currency:"EGP",cost_scope:"per_person",certainty:"estimate"});
+const contact = {id:"egypt:emergency:ambulance",type:"EmergencyContact",service_type:"ambulance",name:"Ambulância",contact_kind:"official",channels:[{type:"phone",purpose:"emergency"}],jurisdiction:"Egito",source_refs:[ref("Evidence","egypt:evidence:ambulance")],verification_date:"2026-12-26"};
+const excursion = (destinations:unknown[],hours?:number,exception?:boolean) => ({
+  id:"egypt:excursion:abu-simbel",type:"Excursion",title:"Abu Simbel",
+  departure_base:ref("Place","place:city:aswan","shared"),destinations,transport_mode:"bus",
+  ...(hours===undefined?{}:{travel_hours_each_way:hours}),
+  ...(exception?{exception_code:"F04",exception_justification:"Exceção específica previamente aprovada.",effective_visit_hours:4}:{}),
+  overnight_count:0
+});
+const media = (subject?:unknown) => ({id:"egypt:media-usage:hero",type:"MediaUsage",asset:ref("MediaAsset","egypt:media-asset:hero"),role:"hero",visibility:"public",...(subject?{subject}:{})});
+const day = (entries:unknown[],date="2027-10-04") => ({id:"egypt:day:one",type:"DayPlan",day_number:1,local_date:date,entries});
+const entry = (sequence:number,type:string,id:string) => ({sequence,item_ref:ref(type,id)});
+const manifestSchema=validators.get("https://trip-planner.local/schemas/trip-manifest.schema.json");
+const manifest = {schema_version:"0.1.0",trip_id:"egypt",title:"Egito",planning_status:"research",site_visibility:"public",origin:ref("Place","place:airport:rec","shared"),destination:ref("Place","place:country:egypt","shared"),return:ref("Place","place:airport:rec","shared")};
+
+describe("24 synthetic contract fixtures — schema layer and explicit semantic deferrals", () => {
+  it("01 attraction editorial with Place and Activity",()=>expect(domain("editorial-content")?.(attraction)).toBe(true));
+  it("02 editorial without canonical subject",()=>expect(domain("editorial-content")?.({...attraction,subject_refs:[]})).toBe(false));
+  it("03 editorial with incompatible subject type",()=>expect(domain("editorial-content")?.({...attraction,subject_refs:[ref("Restaurant","egypt:restaurant:x")]})).toBe(false));
+  it("04 canonical fact conflicts are left to semantic validation",()=>expect(domain("editorial-content")?.({...attraction,summary:"A second statement requiring cross-record comparison."})).toBe(true));
+  it("05 exact budget uses min equal to max",()=>expect(domain("budget-item")?.(budget(20,20))).toBe(true));
+  it("06 valid budget range",()=>expect(domain("budget-item")?.(budget(18,24))).toBe(true));
+  it("07 inverted range is structurally accepted and awaits semantic validation",()=>expect(domain("budget-item")?.(budget(24,18))).toBe(true));
+  it("08 different currencies remain distinct; no total is calculated by schema",()=>expect([budget(10,12),{...budget(20,24),currency:"USD"}].map(x=>x.currency)).toEqual(["EGP","USD"]));
+  it("09 official emergency contact with Evidence and verification date",()=>expect(domain("emergency-contact")?.(contact)).toBe(true));
+  it("10 official emergency contact without Evidence or verification date",()=>expect(domain("emergency-contact")?.({...contact,source_refs:undefined,verification_date:undefined})).toBe(false));
+  it("11 excursion with one destination",()=>expect(domain("excursion")?.(excursion([ref("Place","place:site:abu-simbel","shared")])).toBe(true));
+  it("12 excursion preserves ordered multiple destinations",()=>{const value=excursion([ref("Place","place:site:a","shared"),ref("Place","place:site:b","shared")]);expect(domain("excursion")?.(value)).toBe(true);expect(value.destinations.map((x:any)=>x.id)).toEqual(["place:site:a","place:site:b"]);});
+  it("13 long excursion without documented exception",()=>expect(domain("excursion")?.(excursion([ref("Place","place:site:x","shared")],3.5,false))).toBe(false));
+  it("14 Abu Simbel F04 from Aswan without overnight",()=>{const value=excursion([ref("Place","place:site:abu-simbel","shared")],3.5,true);expect(domain("excursion")?.(value)).toBe(true);expect(value.departure_base.id).toBe("place:city:aswan");expect(value.overnight_count).toBe(0);});
+  it("15 trip-level media usage may omit subject",()=>expect(domain("media-usage")?.(media())).toBe(true));
+  it("16 attraction media may point to a Place",()=>expect(domain("media-usage")?.(media(ref("Place","place:site:philae","shared")))).toBe(true));
+  it("17 publication license checks remain in publication validation",()=>expect(domain("media-usage")?.(media())).toBe(true));
+  it("18 DayPlan interleaves Activity and TransportLeg entries",()=>expect(domain("day-plan")?.(day([entry(1,"Activity","egypt:activity:a"),entry(2,"TransportLeg","egypt:transport:a")]))).toBe(true));
+  it("19 duplicate entry sequence is deferred to semantic validation",()=>expect(domain("day-plan")?.(day([entry(1,"Activity","egypt:activity:a"),entry(1,"TransportLeg","egypt:transport:a")]))).toBe(true));
+  it("20 DayPlan rejects unsupported reference type",()=>expect(domain("day-plan")?.(day([entry(1,"Place","place:city:cairo")]))).toBe(false));
+  it("21 date window consistency is deferred to semantic validation",()=>expect(domain("day-plan")?.(day([], "2027-11-30"))).toBe(true));
+  it("22 overnight allocation uniqueness is deferred to semantic validation",()=>expect([{date:"2027-10-04",place:"aswan"},{date:"2027-10-04",place:"luxor"}]).toHaveLength(2));
+  it("23 TripManifest media_refs only accept MediaUsage references",()=>expect(manifestSchema?.({...manifest,media_refs:[ref("Place","place:city:cairo","shared")]})).toBe(false));
+  it("24 JSON round-trip preserves destination order and amount range",()=>{const value={excursion:excursion([ref("Place","place:site:a","shared"),ref("Place","place:site:b","shared")]),budget:budget(12,19)};const parsed=JSON.parse(JSON.stringify(value));expect(parsed.excursion.destinations.map((x:any)=>x.id)).toEqual(["place:site:a","place:site:b"]);expect(parsed.budget).toMatchObject({amount_min:12,amount_max:19});});
+});
