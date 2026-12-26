@@ -64,6 +64,12 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
 
   // Identity and typed references.
   const seen = new Map<string, number>();
+  for (const record of sharedRecords) {
+    if (record.scope !== "shared") add("shared-record-scope", "blocking", `records[${record.id}].scope`, "Catálogo compartilhado só pode conter registros de escopo shared.");
+  }
+  for (const record of records) {
+    if (record.scope !== "trip") add("trip-record-scope", "blocking", `records[${record.id}].scope`, "Agregado de viagem só pode conter registros de escopo trip.");
+  }
   for (const record of allRecords) {
     const key = `${record.scope}:${record.id}`;
     const count = (seen.get(key) ?? 0) + 1;
@@ -122,9 +128,15 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
   for (const [groupId, groupStages] of stagesByGroup) {
     const group = groupById.get(groupId);
     if (group?.group_type !== "itinerary_circuit") continue;
+    if (groupStages.length === 0) {
+      add("circuit-without-stages", "blocking", `records[${group.id}].stage_refs`, "Circuito itinerante deve possuir etapas explícitas.");
+      continue;
+    }
     const ordered = [...groupStages].sort((a, b) => Number(a.sequence) - Number(b.sequence));
-    for (let i = 1; i < ordered.length; i++) {
-      if (idOf(ordered[i - 1]!.to) !== idOf(ordered[i]!.from))
+    for (let i = 0; i < ordered.length; i++) {
+      if (Number(ordered[i]!.sequence) !== i + 1)
+        add("circuit-stage-sequence-gap", "blocking", `records[${ordered[i]!.id}].sequence`, "As etapas do circuito devem ter sequência contínua iniciada em 1.");
+      if (i > 0 && idOf(ordered[i - 1]!.to) !== idOf(ordered[i]!.from))
         add("circuit-stage-discontinuity", "blocking", `records[${ordered[i]!.id}]`, "A etapa não parte do destino da etapa anterior do circuito.");
     }
     const expected = asArray(group.stage_refs).map(idOf).filter(Boolean);
@@ -184,9 +196,17 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
     if (Array.isArray(leg.shared_by) && leg.shared_by.length < 2)
       add("shared-transport-minimum-users", "warning", `records[${leg.id}].shared_by`, "Trecho compartilhado deve identificar ao menos dois consumidores.");
   }
+  const legById = new Map(transportLegs.map((leg) => [leg.id, leg]));
   for (const connection of records.filter((record) => record.type === "TransitConnection")) {
     if (idOf(connection.arrival_leg) === idOf(connection.departure_leg))
       add("transit-connection-distinct-legs", "blocking", `records[${connection.id}]`, "Conexão deve relacionar trechos de chegada e saída distintos.");
+    const arrival = legById.get(idOf(connection.arrival_leg) ?? "");
+    const departure = legById.get(idOf(connection.departure_leg) ?? "");
+    const placeId = idOf(connection.place);
+    if (arrival && idOf(arrival.to) !== placeId)
+      add("transit-arrival-place-mismatch", "blocking", `records[${connection.id}].arrival_leg`, "O trecho de chegada deve terminar no local da conexão.");
+    if (departure && idOf(departure.from) !== placeId)
+      add("transit-departure-place-mismatch", "blocking", `records[${connection.id}].departure_leg`, "O trecho de saída deve partir do local da conexão.");
   }
 
   // Global trip rules: REC and 30 calendar days door-to-door.
@@ -211,12 +231,22 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
   }
   const decisions = records.filter((item) => item.type === "Decision");
   const decisionById = new Map(decisions.map((decision) => [decision.id, decision]));
+  const supersededTargets = new Set<string>();
   for (const decision of decisions) {
-    if (decision.status === "superseded") {
-      const target = asReference(decision.supersedes_decision);
-      if (!target) add("decision-supersession-missing", "blocking", `records[${decision.id}]`, "Decisão substituída deve apontar para a decisão anterior.");
-      else if (!decisionById.has(target.id)) add("decision-history-missing", "blocking", `records[${decision.id}].supersedes_decision`, "Decisão anterior deve permanecer no histórico.");
+    const previous = asReference(decision.supersedes_decision);
+    if (previous) {
+      supersededTargets.add(previous.id);
+      const target = decisionById.get(previous.id);
+      if (!target) add("decision-history-missing", "blocking", `records[${decision.id}].supersedes_decision`, "A decisão anterior deve permanecer no histórico.");
+      else if (target.status !== "superseded")
+        add("decision-history-status", "blocking", `records[${target.id}].status`, "A decisão substituída deve permanecer registrada com estado superseded.");
+      if (previous.id === decision.id)
+        add("decision-self-supersession", "blocking", `records[${decision.id}].supersedes_decision`, "Uma decisão não pode substituir a si própria.");
     }
+  }
+  for (const decision of decisions) {
+    if (decision.status === "superseded" && !supersededTargets.has(decision.id))
+      add("decision-superseded-unlinked", "warning", `records[${decision.id}]`, "Decisão marcada superseded deve ser referenciada pela decisão que a substituiu.");
   }
 
   // Budget consistency and certainty semantics.
@@ -227,8 +257,6 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
       add("invalid-currency", "blocking", `records[${item.id}].currency`, "Moeda deve usar código ISO 4217 de três letras maiúsculas.");
     if (item.quantity !== undefined && (typeof item.quantity !== "number" || item.quantity <= 0))
       add("invalid-budget-quantity", "blocking", `records[${item.id}].quantity`, "Quantidade deve ser positiva.");
-    if (item.certainty === "confirmed" && item.booking_status !== "confirmed" && item.booking_status !== "paid")
-      add("budget-confirmation-without-booking", "warning", `records[${item.id}].certainty`, "Valor confirmado não equivale a reserva; informe o estado de reserva ou use o grau de certeza adequado.");
   }
 
   // F04: the exception is narrow, evidence-backed and contextually justified.
