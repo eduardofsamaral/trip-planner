@@ -167,3 +167,37 @@ Negativos adicionais agora cobrem noites duplicadas, fuso inválido, chegada ant
 - Schemas foram ampliados para aceitar os campos de agrupamento, etapa, transporte, pernoite e revisão contextual usados pelos validadores.
 
 A CI do commit `1e23a845` foi disparada após esses ajustes; resultados ainda pendentes neste checkpoint. Não declarar fechamento até a suíte completa passar e os resultados serem inspecionados.
+
+
+## Checkpoint atualizado — semântica F01–F16 executável
+
+No commit `7cb17e0` a suíte de domínio passou novamente no CI:
+
+- `npm ci --no-audit --no-fund`: aprovado.
+- `npm run typecheck`: aprovado.
+- Ajv 8 / Draft 2020-12: todos os schemas compilados.
+- Vitest: 3 arquivos de teste aprovados; 46 testes semânticos passaram, além dos testes de referência e schema.
+- Run: https://github.com/eduardofsamaral/trip-planner/actions/runs/51989004219
+- Skills governance: aprovado no mesmo commit.
+
+### Cobertura semântica efetivamente testada
+
+F01–F16 agora têm casos executáveis. A suíte negativa inclui IDs/referências ausentes, ambíguas e incompatíveis; cardinalidades; circuito sem etapas, descontinuidade, sequência e pernoites inconsistentes; alocação duplicada de noite; conexão com topologia incorreta; fuso inválido; transporte com cronologia inválida; validade/reconfirmação vencida; histórico decisório removido ou cíclico; e F04 sem justificativa.
+
+Ajustes importantes de aderência:
+- F04 não recebe teto numérico artificial: excesso pequeno é avaliado contextualmente; a exceção exige justificativa concreta e quatro horas efetivas de visita. Casos marcados como limítrofes geram aviso de revisão humana.
+- A decisão nova aponta para a decisão anterior, que permanece no histórico com estado `superseded`.
+- Certeza de preço e estado de reserva são dimensões independentes.
+- Circuitos exigem etapas explicitamente referenciadas, sequenciais, contínuas, restritas aos lugares do circuito e com soma de pernoites coerente.
+- A conexão exige trechos distintos, com chegada e partida no local da conexão.
+- Datas planejadas e prazos de reconfirmação são confrontados com a janela/ data de validação.
+
+### Limites restantes antes do aceite arquitetural global
+
+A camada semântica coberta nesta PR está executável, mas isso não equivale ao aceite de toda a PoC ou à migração:
+- A validação editorial/publicação de visibilidade por unidade permanece em incremento próprio, conforme V12/V13.
+- A integração do parser YAML/envelopes, validação em dataset carregado e relatório de impacto ainda deve ser implementada antes de migrar conteúdo real.
+- A revisão humana dos casos F04 limítrofes permanece deliberada; o software não substitui essa decisão.
+- O Playwright e os gates gerais da PR devem concluir sem cancelamento antes de retirar Draft.
+
+Nenhum conteúdo do Egito foi migrado; `trips/egito.md` permanece somente leitura. Marrocos e os outros 14 roteiros permanecem fora do escopo. Jekyll/Pages e produção não foram alterados.
