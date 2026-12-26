@@ -82,19 +82,22 @@ describe("semantic adapter — explicit synthetic mappings", () => {
 
   it("blocks conflicting assignments to the same target field", () => {
     const mapping = structuredClone(plan);
-    mapping.rules.push({
-      id: "conflicting-title",
-      version: "1.0",
-      selector: { kind: "frontmatter", value: "/title" },
-      classification: "editorial-metadata",
-      review_state: "approved-manually",
-      field_mappings: [{
-        target: { kind: "record", reference: { scope: "trip", type: "Activity", id: "synthetic-adapter:activity:sample-beta" }, path: "/title" },
-        extract: { kind: "value" },
-      }],
+    const statusRule = mapping.rules.find((rule) => rule.id === "fm-status")!;
+    statusRule.target_refs = [{
+      scope: "trip",
+      type: "Activity",
+      id: "synthetic-adapter:activity:sample-beta",
+    }];
+    statusRule.field_mappings!.push({
+      target: {
+        kind: "record",
+        reference: { scope: "trip", type: "Activity", id: "synthetic-adapter:activity:sample-beta" },
+        path: "/title",
+      },
+      extract: { kind: "value" },
     });
     const result = run(source, mapping);
     expect(result.blocking).toBe(true);
-    expect(result.issues.some((issue) => issue.code === "mapping-source-ambiguous")).toBe(true);
+    expect(result.issues.some((issue) => issue.code === "mapping-field-conflict")).toBe(true);
   });
 });
