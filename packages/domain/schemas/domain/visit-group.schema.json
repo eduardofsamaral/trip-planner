@@ -95,6 +95,9 @@
           }
         }
       }
+    },
+    "exception_review_required": {
+      "type": "boolean"
     }
   }
 }
