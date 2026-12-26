@@ -4,26 +4,96 @@
   "title": "TransportLeg",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "type", "mode", "from", "to"],
+  "required": [
+    "id",
+    "type",
+    "mode",
+    "from",
+    "to"
+  ],
   "properties": {
-    "id": { "$ref": "../common/id.schema.json" },
-    "type": { "const": "TransportLeg" },
-    "mode": { "enum": ["flight", "train", "bus", "car", "ferry", "boat", "walk", "transfer", "other"] },
-    "from": { "$ref": "../common/reference.schema.json" },
-    "to": { "$ref": "../common/reference.schema.json" },
-    "departure_local": { "type": "string", "format": "date-time" },
-    "arrival_local": { "type": "string", "format": "date-time" },
-    "duration_minutes": { "type": "integer", "minimum": 0 },
+    "id": {
+      "$ref": "../common/id.schema.json"
+    },
+    "type": {
+      "const": "TransportLeg"
+    },
+    "mode": {
+      "enum": [
+        "flight",
+        "train",
+        "bus",
+        "car",
+        "ferry",
+        "boat",
+        "walk",
+        "transfer",
+        "other"
+      ]
+    },
+    "from": {
+      "$ref": "../common/reference.schema.json"
+    },
+    "to": {
+      "$ref": "../common/reference.schema.json"
+    },
+    "departure_local": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "arrival_local": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "duration_minutes": {
+      "type": "integer",
+      "minimum": 0
+    },
     "cost": {
-      "type": "object", "additionalProperties": false,
-      "required": ["amount", "currency"],
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "amount",
+        "currency"
+      ],
       "properties": {
-        "amount": { "type": "number", "minimum": 0 },
-        "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
-        "scope": { "enum": ["per_person", "per_group", "per_vehicle"] }
+        "amount": {
+          "type": "number",
+          "minimum": 0
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "scope": {
+          "enum": [
+            "per_person",
+            "per_group",
+            "per_vehicle"
+          ]
+        }
       }
     },
-    "certainty": { "enum": ["fact", "estimate", "suggestion", "confirmed"] },
-    "notes": { "type": "string" }
+    "certainty": {
+      "enum": [
+        "fact",
+        "estimate",
+        "suggestion",
+        "confirmed"
+      ]
+    },
+    "notes": {
+      "type": "string"
+    },
+    "overnight": {
+      "type": "boolean"
+    },
+    "shared_by": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "$ref": "../common/reference.schema.json"
+      }
+    }
   }
 }
