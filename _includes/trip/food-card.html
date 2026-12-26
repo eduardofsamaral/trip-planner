@@ -36,7 +36,7 @@
           <h{{ heading_level }} class="food-card__title">{{ include.title | escape }}</h{{ heading_level }}>
           {% if include.eyebrow != blank %}<p class="food-card__eyebrow">{{ include.eyebrow | escape }}</p>{% endif %}
         </div>
-        {% if food_priority_label != blank %}
+        {% if include.priority == "must-see" or include.priority == "recommended" or include.priority == "complementary" %}
           {% assign food_badge_tone = "neutral" %}
           {% case food_priority_class %}
             {% when "must-see" %}{% assign food_badge_tone = "emphasis" %}

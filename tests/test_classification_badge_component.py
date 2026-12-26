@@ -8,8 +8,11 @@ SCSS = (ROOT / "assets" / "main.scss").read_text(encoding="utf-8")
 
 class ClassificationBadgeComponentTests(unittest.TestCase):
     def test_component_requires_label_and_omits_empty_content(self):
-        self.assertIn('include.label | default: "" | strip', COMPONENT)
-        self.assertIn("if badge_label != blank", COMPONENT)
+        self.assertIn('include.label | default: "" | strip_html', COMPONENT)
+        self.assertIn('replace: "&nbsp;", ""', COMPONENT)
+        self.assertIn("assign badge_label_length = badge_label | size", COMPONENT)
+        self.assertIn("if badge_label_length > 0", COMPONENT)
+        self.assertNotIn("if badge_label != blank", COMPONENT)
 
     def test_component_accepts_only_visual_tones_and_falls_back_to_neutral(self):
         for tone in ("neutral", "positive", "info", "warning", "emphasis", "muted"):

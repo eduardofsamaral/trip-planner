@@ -6,7 +6,7 @@ permalink: /metodo/gastronomia/
 
 # Skill — Guia de Gastronomia Local
 
-**Versão:** 3.31  
+**Versão:** 3.32  
 **Finalidade:** pesquisar e explicar a culinária de uma cidade, identificar pratos e bebidas representativos e localizar estabelecimentos que comprovadamente os oferecem.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte para planejamento de viagens. Não pressupõe que exista roteiro, reserva ou preferência alimentar específica.
@@ -458,3 +458,8 @@ Alertas alimentares, alergênicos e restrições usam `components/alert.html`, c
 - Preservar integralmente descrições, fontes, links, alertas e ressalvas existentes. Chips continuam metadados; alergênicos e riscos permanecem em Alerts.
 
 **3.31 — 24/12/2026:** migra FoodCard para ClassificationBadge e remove badges de evidência do RestaurantCard; características culinárias permanecem específicas no conteúdo.
+
+
+### Omissão de ClassificationBadge sem prioridade
+
+FoodCard só deve invocar ClassificationBadge quando `include.priority` corresponder explicitamente a `must-see`, `recommended` ou `complementary`. Pratos e bebidas sem prioridade editorial não exibem cápsula, espaço reservado ou badge neutro. O componente compartilhado também deve normalizar o rótulo removendo HTML e espaços não significativos e omitir conteúdo sem caracteres visíveis.

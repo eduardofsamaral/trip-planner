@@ -40,7 +40,8 @@ class GastronomyTagSemanticTests(unittest.TestCase):
             self.assertIn(f'when "{state}"', FOOD_CARD)
             self.assertIn(f'assign food_priority_label = "{label}"', FOOD_CARD)
             self.assertIn(f'assign food_priority_class = "{state}"', FOOD_CARD)
-        self.assertIn("if food_priority_label != blank", FOOD_CARD)
+        self.assertIn('if include.priority == "must-see" or include.priority == "recommended" or include.priority == "complementary"', FOOD_CARD)
+        self.assertNotIn("if food_priority_label != blank", FOOD_CARD)
         self.assertNotIn("include.tag", FOOD_CARD)
         self.assertNotIn("include.tag_style", FOOD_CARD)
         self.assertNotIn("default: 'must-see'", FOOD_CARD)
@@ -97,6 +98,13 @@ class GastronomyTagSemanticTests(unittest.TestCase):
             SCSS,
         )
         self.assertIn("width: max-content", SCSS)
+
+    def test_food_card_without_priority_does_not_invoke_classification_badge(self):
+        badge_section = FOOD_CARD.split("<header class=\"food-card__header\">", 1)[1].split("</header>", 1)[0]
+        self.assertIn("if include.priority == ", badge_section)
+        self.assertIn("include components/classification-badge.html", badge_section)
+        self.assertNotIn("else", badge_section)
+
 
 
 if __name__ == "__main__":
