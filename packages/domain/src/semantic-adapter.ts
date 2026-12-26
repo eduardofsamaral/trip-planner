@@ -566,10 +566,11 @@ export function adaptHybridSourceToDomain(
         target = manifest;
         targetKey = "manifest:" + mapping.target.path;
       } else {
+        const targetReference = mapping.target.reference;
         if (!unit.target_refs.some((reference) =>
-          reference.scope === mapping.target.reference.scope &&
-          reference.type === mapping.target.reference.type &&
-          reference.id === mapping.target.reference.id
+          reference.scope === targetReference.scope &&
+          reference.type === targetReference.type &&
+          reference.id === targetReference.id
         )) {
           issues.push({
             code: "mapping-target-not-declared",
@@ -580,16 +581,16 @@ export function adaptHybridSourceToDomain(
           continue;
         }
         const record = allRecords.find((item) =>
-          item.scope === mapping.target.reference.scope &&
-          item.type === mapping.target.reference.type &&
-          item.id === mapping.target.reference.id,
+          item.scope === targetReference.scope &&
+          item.type === targetReference.type &&
+          item.id === targetReference.id,
         );
         if (!record) {
           issues.push({
             code: "mapping-target-not-found",
             severity: "blocking",
             path: rule.id,
-            message: "Registro de destino não encontrado: " + mapping.target.reference.scope + ":" + mapping.target.reference.type + ":" + mapping.target.reference.id,
+            message: "Registro de destino não encontrado: " + targetReference.scope + ":" + targetReference.type + ":" + targetReference.id,
           });
           continue;
         }
@@ -603,7 +604,7 @@ export function adaptHybridSourceToDomain(
           continue;
         }
         target = record;
-        targetKey = mapping.target.reference.scope + ":" + mapping.target.reference.id + ":" + mapping.target.path;
+        targetKey = targetReference.scope + ":" + targetReference.id + ":" + mapping.target.path;
       }
 
       const serializedValue = JSON.stringify(value) ?? "undefined";
