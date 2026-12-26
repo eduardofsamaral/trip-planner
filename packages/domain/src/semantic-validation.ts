@@ -176,6 +176,10 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
     if (typeof day.local_date === "string") {
       if (dayDates.has(day.local_date)) add("duplicate-local-day", "blocking", `records[${day.id}].local_date`, "Data local duplicada em mais de um DayPlan.");
       dayDates.add(day.local_date);
+      if (manifest.travel_window?.start && day.local_date < manifest.travel_window.start)
+        add("day-before-trip-window", "blocking", `records[${day.id}].local_date`, "Dia planejado antecede o início da viagem.");
+      if (manifest.travel_window?.end && day.local_date > manifest.travel_window.end)
+        add("day-after-trip-window", "blocking", `records[${day.id}].local_date`, "Dia planejado ultrapassa o retorno da viagem.");
     }
     if (day.timezone !== undefined && !isIanaTimezone(day.timezone))
       add("invalid-timezone", "blocking", `records[${day.id}].timezone`, "Fuso deve ser um identificador IANA válido.");
@@ -194,8 +198,12 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
       add("transport-departure-offset-required", "blocking", `records[${leg.id}].departure_local`, "Partida deve incluir offset ou Z para preservar o instante.");
     if (leg.arrival_local !== undefined && !isOffsetDateTime(leg.arrival_local))
       add("transport-arrival-offset-required", "blocking", `records[${leg.id}].arrival_local`, "Chegada deve incluir offset ou Z para preservar o instante.");
-    if (isOffsetDateTime(leg.departure_local) && isOffsetDateTime(leg.arrival_local) && Date.parse(leg.arrival_local) < Date.parse(leg.departure_local))
-      add("transport-time-order", "blocking", `records[${leg.id}]`, "Chegada ocorre antes da partida no tempo absoluto.");
+    if (isOffsetDateTime(leg.departure_local) && isOffsetDateTime(leg.arrival_local)) {
+      if (Date.parse(leg.arrival_local) < Date.parse(leg.departure_local))
+        add("transport-time-order", "blocking", `records[${leg.id}]`, "Chegada ocorre antes da partida no tempo absoluto.");
+      if (leg.departure_local.slice(0, 10) !== leg.arrival_local.slice(0, 10) && leg.overnight !== true)
+        add("transport-crosses-date", "warning", `records[${leg.id}].overnight`, "Trecho atravessa datas locais; confirme se deve ser identificado como deslocamento noturno.");
+    }
     if (Array.isArray(leg.shared_by) && leg.shared_by.length < 2)
       add("shared-transport-minimum-users", "warning", `records[${leg.id}].shared_by`, "Trecho compartilhado deve identificar ao menos dois consumidores.");
   }
@@ -231,6 +239,8 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
       add("evidence-reconfirmation-required", "warning", `records[${evidence.id}].status`, "Evidência exige reconfirmação antes de uso como informação atual.");
     if (evidence.status === "current" && typeof evidence.valid_until === "string" && evidence.valid_until < asOf)
       add("evidence-validity-expired", "blocking", `records[${evidence.id}].valid_until`, "Evidência marcada atual já ultrapassou sua validade.");
+    if (evidence.status === "current" && typeof evidence.reconfirm_before === "string" && evidence.reconfirm_before < asOf)
+      add("evidence-reconfirmation-overdue", "blocking", `records[${evidence.id}].reconfirm_before`, "Prazo de reconfirmação já venceu; a evidência não pode ser apresentada como atual.");
   }
   const decisions = records.filter((item) => item.type === "Decision");
   const decisionById = new Map(decisions.map((decision) => [decision.id, decision]));
@@ -250,6 +260,18 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
   for (const decision of decisions) {
     if (decision.status === "superseded" && !supersededTargets.has(decision.id))
       add("decision-superseded-unlinked", "warning", `records[${decision.id}]`, "Decisão marcada superseded deve ser referenciada pela decisão que a substituiu.");
+  }
+  for (const decision of decisions) {
+    const visited = new Set<string>([decision.id]);
+    let cursor = asReference(decision.supersedes_decision)?.id;
+    while (cursor) {
+      if (visited.has(cursor)) {
+        add("decision-supersession-cycle", "blocking", `records[${decision.id}].supersedes_decision`, "Histórico de decisões contém ciclo de supersessão.");
+        break;
+      }
+      visited.add(cursor);
+      cursor = asReference(decisionById.get(cursor)?.supersedes_decision)?.id;
+    }
   }
 
   // Budget consistency and certainty semantics.
