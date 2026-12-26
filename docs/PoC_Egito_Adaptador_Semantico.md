@@ -1,6 +1,6 @@
 # Adaptador semântico — PoC de migração
 
-**Versão:** 0.1 — adaptação explícita de fixtures sintéticas; sem conversão de fonte real  
+**Versão:** 0.2 — proveniência por campo e cobertura sintética ampliada; sem conversão de fonte real  
 **Data:** 26/12/2026  
 **Parser de entrada:** `packages/domain/src/hybrid-source-parser.ts`  
 **Implementação:** `packages/domain/src/semantic-adapter.ts`
@@ -26,11 +26,13 @@ A entrada contém:
 3. seletores exatos de origem e mapeamentos explícitos de campos.
 
 A saída contém:
-- unidades de origem para campos de primeiro nível do front matter e nós da árvore (incluindo descendentes);
+- unidades de origem para campos aninhados do front matter (JSON Pointer, incluindo itens de sequências) e nós da árvore (incluindo descendentes);
 - classificação, estado de revisão, visibilidade e referências de destino por unidade;
 - dataset em memória com manifesto e registros;
 - envelopes compartilhado e da viagem, sem o campo interno `scope`, somente se a validação completa passar;
-- cobertura de classificação, revisão e vínculo com registros;
+- proveniência individual de cada campo mapeado, com regra/versão, extrator, seletor, SHA e localização de origem;
+- metadados estruturais de tabelas, listas, níveis de heading, atributos e blocos de código;
+- cobertura de classificação, revisão, vínculo com registros e proveniência de campos;
 - issues com severidade, caminho e mensagem.
 
 Unidades hierárquicas podem ter localizadores sobrepostos: o elemento HTML pai preserva o bloco estrutural, enquanto seus descendentes podem ter mapeamentos semânticos próprios. Isso não autoriza duplicar o mesmo fato em registros diferentes.
@@ -65,7 +67,7 @@ O classificador padrão só preserva como editorial estruturas inequivocamente n
 
 Cada regra declara:
 - `id` e `version`;
-- seletor exato: JSON Pointer de primeiro nível do front matter ou caminho estrutural do nó, como `body[2].children[0]`;
+- seletor exato: JSON Pointer do front matter, inclusive caminhos aninhados/índices de sequência, ou caminho estrutural do nó, como `body[2].children[0]`;
 - classificação e estado de revisão;
 - referências tipadas de destino, quando houver;
 - mapeamentos de campo opcionais.
@@ -75,6 +77,8 @@ Extratores aceitos:
 - `text`: texto recursivo de um nó;
 - `raw`: trecho original do nó;
 - `attribute`: atributo explícito do nó.
+
+Os destinos aceitam JSON Pointer em objetos e índices de arrays já existentes. O adaptador não cria posições novas em arrays nem faz append implícito. Cada escrita bem-sucedida gera um item em `field_provenance`; o item identifica o destino, a unidade e o seletor de origem, SHA, localização, regra/versão e extrator. A cobertura informa quantos mapeamentos foram realizados e quantos têm proveniência correspondente.
 
 Cada destino de registro usa uma referência completa (`scope`, `type`, `id`) e um JSON Pointer de campo. O registro deve constar em `target_refs` da unidade. Campos de identidade (`id`, `type`, `scope`, `trip_id` e `schema_version`) não podem ser alterados por mapeamento.
 
@@ -119,13 +123,23 @@ A fixture `semantic-adapter-synthetic.md` e o plano `semantic-adapter-synthetic.
 - bloqueio quando falta política de publicação;
 - bloqueio para seletor inexistente, referência não resolvida, marcadores incompatíveis e atribuições conflitantes.
 
+Uma segunda fixture complexa amplia a cobertura para:
+- front matter aninhado com datas e faixa de orçamento;
+- tabelas GFM com linhas/células preservadas e listas aninhadas com profundidade;
+- links convertidos em Evidence e imagens convertidas em MediaAsset/MediaUsage por atributos explícitos;
+- excursão com base de partida e destinos ordenados;
+- DayPlan com sequência única e referências tipadas;
+- BudgetItem com `amount_min`, `amount_max`, moeda e unidade de custo;
+- histórico de decisões com supersessão;
+- proveniência por campo, inclusive escrita em índice de array já existente e bloqueio de índices inexistentes.
+
 Os testes não usam dados de roteiro real e não comprovam ainda a cobertura de todas as famílias do domínio.
 
-**Validação automatizada da implementação sintética:** TypeScript aprovado; Vitest aprovado com 9 arquivos e 134 testes; suíte Python geral aprovada com 169 testes, dos quais 17 integrações com fontes reais foram ignoradas pelo gate de `trips/**`; fiscalização de Design Tokens e governança de Skills aprovadas. Pages, DOM de roteiro e Playwright não foram executados porque a PR não altera fontes de viagem nem apresentação.
+**Validação automatizada da versão anterior:** TypeScript aprovado; Vitest aprovado com 9 arquivos e 134 testes; suíte Python geral aprovada com 169 testes, dos quais 17 integrações com fontes reais foram ignoradas pelo gate de `trips/**`; fiscalização de Design Tokens e governança de Skills aprovadas. A validação da versão 0.2 será registrada após a execução dos workflows desta PR. Pages, DOM de roteiro e Playwright não são aplicáveis enquanto não houver alteração de fontes de viagem ou apresentação.
 
 ## 8. Limitações conhecidas
 
-- Front matter é inventariado por chave de primeiro nível; decomposição de estruturas aninhadas como `days` ainda exige regras e localizadores mais granulares.
+- Front matter agora é inventariado recursivamente com seletores JSON Pointer; a fixture cobre estruturas aninhadas simples, mas ainda não prova todas as formas de YAML, aliases, merges, datas e sequências complexas.
 - Seletores de corpo são caminhos exatos da árvore; não há busca heurística por heading, classe, título ou conteúdo.
 - O mapeamento de campos aceita valores diretos e não implementa conversões arbitrárias, cálculos, parsing de datas livres ou deduplicação.
 - O plano contém registros-base explicitamente preparados; ainda não há geração automática de entidades a partir de padrões genéricos.
