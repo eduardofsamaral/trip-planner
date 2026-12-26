@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 2.6  
+**Versão:** 2.7  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -489,3 +489,14 @@ Antes de aprovar uma tag, ler conjuntamente o título, a tag e o conteúdo do ca
 ### Migração e testes
 
 Migrar por família em PRs pequenas. Cada mudança deve demonstrar: estado permitido; correspondência estado/rótulo/variante; ausência de inferência textual; ausência de redundância contextual; preservação de fatos, fontes, condições e exceções; e validação responsiva. Não alterar o significado de dados existentes para adequá-los a um novo rótulo.
+
+
+## 3.6. Descrição editorial universal de cidades-base e circuitos
+
+A descrição apresentada no cabeçalho de toda cidade-base deve valorizar a cidade como destino independente, destacando identidade, patrimônio, cultura, gastronomia, paisagem, atmosfera e experiências documentadas. A função logística (base de entrada/saída, ponto de partida, conexão ou apoio a bate-volta) não substitui a apresentação do destino.
+
+Para circuitos itinerantes, a descrição deve apresentar a experiência da travessia e suas características geográficas, culturais e paisagísticas. Não reduzir o circuito a um deslocamento entre bases ou a uma transferência.
+
+A autoridade do dado é o campo efetivamente consumido pelo renderer. No fluxo `trip/visit-group-chapter.html type="city"` → `trip/city-chapter.html` → `components/chapter-header.html`, o texto exibido é obtido de `page.bases[].role`, repassado como `description`. Um parâmetro `description` enviado à chamada externa de cidade não altera o cabeçalho se o include intermediário não o encaminhar. Em circuitos, usar o `description` encaminhado ao `chapter-header.html`.
+
+A regra abrange todos os 16 roteiros existentes e novos roteiros. Conexões técnicas sem visita ou pernoite turístico são exceção e podem ser descritas pela função operacional, sem serem apresentadas como destinos.
