@@ -15,8 +15,8 @@ describe("synthetic global-catalog dry-run", () => {
   const result=runSyntheticDryRun(broken); expect(result.blocking).toBe(true); expect(result.covered_units).toBe(1); expect(result.unresolved_references).toHaveLength(2);
  });
  it("blocks duplicate IDs in the same scope, even across types", () => {
-  const broken=structuredClone(fixture); broken.trips[1]!.aggregates[0]!.records[0]!.id="place:city:sample-alpha";
-  expect(runSyntheticDryRun(broken).duplicate_ids).toContain("trip:place:city:sample-alpha");
+  const broken=structuredClone(fixture); broken.trips[1]!.aggregates[0]!.records[0]!.id="synthetic-trip-a:visit-group:base";
+  expect(runSyntheticDryRun(broken).duplicate_ids).toContain("trip:synthetic-trip-a:visit-group:base");
  });
  it("blocks wrong scopes and trip envelope ownership", () => {
   const broken=structuredClone(fixture); broken.trips[0]!.aggregates[0]!.records[0]!.scope="shared"; broken.trips[1]!.aggregates[0]!.trip_id="synthetic-trip-a";
