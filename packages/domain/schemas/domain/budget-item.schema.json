@@ -4,17 +4,70 @@
   "title": "BudgetItem",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "type", "label", "amount", "currency", "cost_scope", "certainty"],
+  "required": [
+    "id",
+    "type",
+    "label",
+    "amount",
+    "currency",
+    "cost_scope",
+    "certainty"
+  ],
   "properties": {
-    "id": { "$ref": "../common/id.schema.json" },
-    "type": { "const": "BudgetItem" },
-    "label": { "type": "string", "minLength": 1 },
-    "amount": { "type": "number", "minimum": 0 },
-    "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
-    "cost_scope": { "enum": ["per_person", "per_group", "per_night", "per_day", "per_item"] },
-    "quantity": { "type": "number", "exclusiveMinimum": 0 },
-    "certainty": { "enum": ["fact", "estimate", "suggestion", "confirmed"] },
-    "category": { "type": "string", "minLength": 1 },
-    "related_entity": { "$ref": "../common/reference.schema.json" }
+    "id": {
+      "$ref": "../common/id.schema.json"
+    },
+    "type": {
+      "const": "BudgetItem"
+    },
+    "label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "amount": {
+      "type": "number",
+      "minimum": 0
+    },
+    "currency": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    },
+    "cost_scope": {
+      "enum": [
+        "per_person",
+        "per_group",
+        "per_night",
+        "per_day",
+        "per_item"
+      ]
+    },
+    "quantity": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "certainty": {
+      "enum": [
+        "fact",
+        "estimate",
+        "suggestion",
+        "confirmed"
+      ]
+    },
+    "category": {
+      "type": "string",
+      "minLength": 1
+    },
+    "related_entity": {
+      "$ref": "../common/reference.schema.json"
+    },
+    "booking_status": {
+      "enum": [
+        "not_booked",
+        "reserved",
+        "confirmed",
+        "paid",
+        "cancelled"
+      ]
+    }
   }
 }
