@@ -3,14 +3,15 @@
 {%- assign heading_level = region.heading_level | default: 5 -%}
 {%- assign role_label = "" -%}
 {%- assign role_tone = "neutral" -%}
+{%- assign role_class = "" -%}
 {%- case role -%}
-  {%- when "primary" -%}{%- assign role_label = "Região recomendada" -%}{%- assign role_tone = "positive" -%}
-  {%- when "alternative" -%}{%- assign role_label = "Alternativa" -%}{%- assign role_tone = "neutral" -%}
-  {%- when "conditional" -%}{%- assign role_label = "Alternativa condicional" -%}{%- assign role_tone = "warning" -%}
-  {%- when "not_recommended" -%}{%- assign role_label = "Não recomendada como base" -%}{%- assign role_tone = "warning" -%}
-  {%- when "experience" -%}{%- assign role_label = "Experiência / visita" -%}{%- assign role_tone = "info" -%}
+  {%- when "primary" -%}{%- assign role_label = "Região recomendada" -%}{%- assign role_tone = "positive" -%}{%- assign role_class = "region-card--primary" -%}
+  {%- when "alternative" -%}{%- assign role_label = "Alternativa" -%}{%- assign role_tone = "neutral" -%}{%- assign role_class = "region-card--alternative" -%}
+  {%- when "conditional" -%}{%- assign role_label = "Alternativa condicional" -%}{%- assign role_tone = "warning" -%}{%- assign role_class = "region-card--conditional" -%}
+  {%- when "not_recommended" -%}{%- assign role_label = "Não recomendada como base" -%}{%- assign role_tone = "warning" -%}{%- assign role_class = "region-card--not_recommended" -%}
+  {%- when "experience" -%}{%- assign role_label = "Experiência / visita" -%}{%- assign role_tone = "info" -%}{%- assign role_class = "region-card--experience" -%}
 {%- endcase -%}
-<article class="region-card region-card--{{ role | escape }}">
+<article class="region-card{% if role_class != blank %} {{ role_class }}{% endif %}">
   <header class="region-card__header">
     <span class="region-card__icon" aria-hidden="true">{{ region.icon | default: "📍" | escape }}</span>
     <div class="region-card__identity">
