@@ -10,25 +10,13 @@ on:
 
 permissions:
   contents: read
-  pull-requests: read
 
 concurrency:
   group: validar-roteiros-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
-  detect-trip-changes:
-    name: Detectar alterações nos roteiros
-    runs-on: ubuntu-latest
-    outputs:
-      trips_changed: ${{ steps.detect.outputs.trips_changed }}
-    steps:
-      - name: Detectar fontes de viagem alteradas
-        id: detect
-        uses: ./.github/actions/detect-trip-changes
-
   validar:
-    needs: detect-trip-changes
     name: Testes e validação documental
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -46,16 +34,8 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Executar testes automatizados sem integração com roteiros reais
+      - name: Executar testes automatizados
         run: python -m unittest discover -s tests -v
-
-      - name: Validar roteiros e integração do painel
-        if: needs.detect-trip-changes.outputs.trips_changed == 'true'
-        env:
-          VALIDATE_TRIPS: "1"
-        run: |
-          python -m unittest discover -s tests -p 'test_generate_dashboard.py' -v
-          python scripts/generate_dashboard.py --check
 
       - name: Fiscalizar Design Tokens nas alterações da PR
         if: github.event_name == 'pull_request'
@@ -68,3 +48,5 @@ jobs:
       - name: Gerar inventário legado de declarações visuais locais
         run: python scripts/validate_design_tokens.py --report
 
+      - name: Validar os 16 roteiros e os metadados
+        run: python scripts/generate_dashboard.py --check
