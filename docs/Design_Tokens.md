@@ -6,7 +6,7 @@ permalink: /metodo/design-tokens/
 
 # Design Tokens — Sistema Visual do Site
 
-**Versão:** 3.3  
+**Versão:** 3.4  
 **Fonte de implementação:** `assets/main.scss`, bloco `:root`. A nomenclatura vigente usa camadas `--ds-primitive-*`, `--ds-semantic-*` e papéis de tema `--theme-*`.  
 **Escopo:** tokens semânticos para a interface publicada. Não define a estrutura HTML nem o layout de componentes.
 
@@ -202,9 +202,18 @@ Usar o breakpoint mais próximo da necessidade real do componente. Não criar me
 - Se duas bases visuais precisarem ser idênticas, declarar os estilos em cada componente e compartilhar apenas os valores via tokens.
 - Alterar o layout de um componente não pode modificar outro componente incidentalmente.
 
+### Verificação automatizada de contraste
+
+O teste `tests/test_design_token_contrast.py` lê as custom properties de `:root` em `assets/main.scss`, resolve cadeias `var(--...)` entre tokens semânticos e primitivos e calcula a luminância relativa e a razão de contraste pela fórmula WCAG 2.x para sRGB. Não usa razões previamente registradas nem valores de cor duplicados no teste. Uma mudança em qualquer cor envolvida altera o resultado calculado e pode reprovar a verificação.
+
+A matriz cobre pares realmente usados por texto principal e auxiliar, links, chips, indicadores, classificações, prioridades e estados semânticos. Texto normal exige 4,5:1; texto grande exige 3:1. Indicadores de foco são verificados contra superfícies comuns com o critério não textual de 3:1. Bordas decorativas não são tratadas automaticamente como controles. Papéis `text-on-accent` e `text-on-circuit` sem consumidor identificado não entram na matriz até que exista uso real e seu fundo correspondente seja confirmado.
+
+O parser falha explicitamente diante de token ausente, referência circular, cor não suportada ou transparência sem composição conhecida; não ignora silenciosamente pares sem cálculo confiável.
+
 ## 7. Acessibilidade e responsividade
 
 - Foco visível e contraste adequado são requisitos, não decoração opcional.
+- Os pares de texto e foco efetivamente cobertos, os limites e o método de cálculo estão documentados na seção **Verificação automatizada de contraste**; o teste resolve as referências semânticas até os valores primitivos de `:root`.
 - Estado, prioridade e confirmação devem ter rótulos textuais; cor e ícone são complementares.
 - Disclosure deve manter semântica nativa, foco visível e indicador compreensível de aberto/fechado.
 - Em telas estreitas, conteúdo deve reordenar sem perda de hierarquia ou rolagem horizontal do documento.
