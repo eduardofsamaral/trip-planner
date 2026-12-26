@@ -39,5 +39,6 @@ def test_all_current_region_cards_use_the_controlled_role_vocabulary():
 
 def test_region_card_badges_do_not_stretch_to_the_identity_column_width():
     styles = Path("assets/main.scss").read_text(encoding="utf-8")
-    assert ".region-card__identity { display: grid; justify-items: start;" in styles
+    assert ".region-card__identity { display: grid; justify-items: start; gap: var(--ds-semantic-space-2xs);" in styles
+    assert "gap: .12rem" not in styles
     assert ".region-card__role { width: fit-content; max-width: 100%; }" in styles
