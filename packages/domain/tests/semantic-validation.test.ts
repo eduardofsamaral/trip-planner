@@ -259,6 +259,25 @@ describe("validateDomain — negative semantic cases", () => {
     expect(validateDomain(data).map(x => x.code)).toContain("ambiguous-reference");
   });
 
+
+  it("blocks a circuit whose stage overnights do not equal its declared total", () => {
+    const circuit = { ...base("egypt:visit-group:circuit", "itinerary_circuit", [cairo, rec]), overnight_count: 2, stage_refs: [{ scope: "trip" as const, type: "RouteStage", id: "egypt:route-stage:a" }] };
+    const stage = { scope: "trip" as const, type: "RouteStage", id: "egypt:route-stage:a", sequence: 1, group: { scope: "trip" as const, type: "VisitGroup", id: circuit.id }, from: cairo, to: rec, overnights: 1 };
+    expect(validateDomain(valid([circuit, stage])).map(x => x.code)).toContain("circuit-overnight-total");
+  });
+
+  it("blocks a transit connection whose arrival leg ends elsewhere", () => {
+    const incoming = { scope: "trip" as const, type: "TransportLeg", id: "egypt:transport-leg:in", mode: "flight", from: rec, to: cairo };
+    const outgoing = { scope: "trip" as const, type: "TransportLeg", id: "egypt:transport-leg:out", mode: "flight", from: rec, to: cairo };
+    const connection = { scope: "trip" as const, type: "TransitConnection", id: "egypt:transit:bad", place: rec, arrival_leg: { scope: "trip" as const, type: "TransportLeg", id: incoming.id }, departure_leg: { scope: "trip" as const, type: "TransportLeg", id: outgoing.id } };
+    expect(validateDomain(valid([incoming, outgoing, connection])).map(x => x.code)).toContain("transit-arrival-place-mismatch");
+  });
+
+  it("blocks an itinerary circuit without explicit stages", () => {
+    const circuit = base("egypt:visit-group:empty-circuit", "itinerary_circuit", [cairo, rec]);
+    expect(validateDomain(valid([circuit])).map(x => x.code)).toContain("circuit-without-stages");
+  });
+
   it("blocks F04 without access rationale", () => {
     const parent = base("egypt:visit-group:base", "base");
     const trip = { ...base("egypt:visit-group:remote", "day_trip"), parent_group: { scope: "trip" as const, type: "VisitGroup", id: parent.id }, travel_hours_each_way: 3.5, exception_justification: "F04", effective_visit_hours: 4 };
