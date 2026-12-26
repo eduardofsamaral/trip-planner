@@ -1,3 +1,4 @@
+import os
 import re
 import sys
 import unittest
@@ -27,6 +28,10 @@ def section_between(text, start, end):
     return text.split(start, 1)[1].split(end, 1)[0]
 
 
+@unittest.skipUnless(
+    os.environ.get("VALIDATE_TRIPS") == "1",
+    "Validação de conteúdo real só roda quando trips/** é alterado.",
+)
 class PublicBudgetAndResearchNotesTests(unittest.TestCase):
     def test_egypt_lodging_research_is_internal_and_sources_are_public(self):
         source, public = source_and_public(ROOT / "trips/egito.md")
