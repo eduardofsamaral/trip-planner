@@ -2149,14 +2149,14 @@ Os mapas representam os grupos efetivamente considerados. São referências visu
 
 <div class="trip-budget-panel"><div class="trip-budget-total"><span>ORÇAMENTO · 2 PESSOAS · ESTIMATIVA PRELIMINAR</span><strong>R$ 37.200–54.000</strong><small>Faixa de planejamento para 16 dias e 13 noites · inclui contingência de 10% · não é cotação.</small></div>
 <div class="trip-budget-grid">
-{% include trip/budget-category.html label="Passagens internacionais" value="R$ 14.000–18.000" note="REC–CAI–REC · duas passagens econômicas" icon="route.svg" %}
+{% include trip/budget-category.html label="Voos internacionais" value="R$ 14.000–18.000" note="REC–CAI–REC · duas passagens econômicas" icon="route.svg" %}
 {% include trip/budget-category.html label="Hospedagem" value="R$ 5.900–8.900" note="13 noites · quarto duplo confortável" icon="bed.svg" %}
 {% include trip/budget-category.html label="Transporte interno" value="R$ 4.500–7.500" note="Voos domésticos, Aswan–Luxor e mobilidade local" icon="bus.svg" %}
 {% include trip/budget-category.html label="Alimentação" value="R$ 4.100–5.900" note="Duas pessoas · refeições regulares e bebidas não alcoólicas" icon="utensils.svg" %}
 {% include trip/budget-category.html label="Atrações e excursões" value="R$ 3.800–6.200" note="Ingressos principais, guias e Abu Simbel compartilhado" icon="ticket.svg" %}
 {% include trip/budget-category.html label="Seguro-viagem" value="R$ 600–1.100" note="Duas pessoas · 16 dias" icon="shield-check.svg" %}
 {% include trip/budget-category.html label="Vistos" value="R$ 350–500" note="Dois e-Visas · provisão com variação cambial" icon="book-open.svg" %}
-{% include trip/budget-category.html label="Internet, gorjetas e despesas" value="R$ 600–1.000" note="eSIM/chip, gorjetas e pequenas despesas locais" icon="phone.svg" %}
+{% include trip/budget-category.html label="Despesas diversas" value="R$ 600–1.000" note="eSIM/chip, gorjetas e pequenas despesas locais" icon="credit-card.svg" %}
 </div></div>
 
 **Inclui:** excursão compartilhada de um dia a Abu Simbel desde Aswan. **Não inclui:** pernoite em Abu Simbel, cruzeiro pelo Nilo, tumbas especiais ou entrada no interior de Quéops.
