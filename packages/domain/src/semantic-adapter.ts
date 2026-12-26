@@ -226,7 +226,7 @@ function nodeText(node: SourceNode): string {
   return (node.children ?? []).map(nodeText).join("");
 }
 
-function defaultClassification(sourceKind: string, frontmatter: boolean): {
+function defaultClassification(sourceKind: string, frontmatter: boolean, sourceTag?: string): {
   classification: SourceClassification;
   reviewState: ReviewState;
 } {
@@ -243,6 +243,9 @@ function defaultClassification(sourceKind: string, frontmatter: boolean): {
     case "thematic-break":
       return { classification: "editorial-narrative", reviewState: "preserved-editorial" };
     case "html-element":
+      if (["thead", "tbody", "tr", "th", "td", "caption", "colgroup", "col"].includes(sourceTag ?? "")) {
+        return { classification: "editorial-narrative", reviewState: "preserved-editorial" };
+      }
       return { classification: "presentation-markup", reviewState: "needs-review" };
     case "link":
       return { classification: "evidence-source", reviewState: "needs-review" };
@@ -394,7 +397,7 @@ function nodeUnits(
 
   const addTree = (node: SourceNode, visibility: SourceVisibility) => {
     const selector: SourceSelector = { kind: "node", value: node.path };
-    const defaults = defaultClassification(node.type, false);
+    const defaults = defaultClassification(node.type, false, node.value);
     units.push({
       id: parsed.origin.sourceId + "@" + parsed.sha256.slice(0, 12) + ":" + selectorKey(selector),
       selector,
