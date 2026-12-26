@@ -335,3 +335,129 @@ describe("validateDomain — negative semantic cases", () => {
   });
 
 });
+
+
+describe("validateDomain — approved Egypt cross-record contracts", () => {
+  const typed = (type: string, id: string, scope: "shared" | "trip" = "trip") => ({ scope, type, id });
+
+  it("blocks editorial content whose subject type is incompatible with its family", () => {
+    const editorial = { scope: "trip" as const, type: "FoodEditorial", id: "egypt:editorial:food", subject_refs: [typed("Restaurant", "egypt:restaurant:koshari")] };
+    expect(validateDomain(valid([editorial])).map(x => x.code)).toContain("editorial-subject-type");
+  });
+
+  it("blocks editorial facts that diverge from the canonical food record", () => {
+    const food = { scope: "trip" as const, type: "FoodExperience", id: "egypt:food:koshari", name: "Koshari", ingredients: ["arroz", "lentilha"], allergens: ["glúten"], meal_period: "lunch" };
+    const editorial = { scope: "trip" as const, type: "FoodEditorial", id: "egypt:editorial:koshari", subject_refs: [typed("FoodExperience", food.id)], sections: { ingredients: ["arroz", "macarrão"], allergens: ["glúten"], meal_period: "lunch" } };
+    expect(validateDomain(valid([food, editorial])).map(x => x.code)).toContain("editorial-duplicate-facts");
+  });
+
+  it("blocks editorial classifications outside the family vocabulary", () => {
+    const editorial = { scope: "trip" as const, type: "StayEditorial", id: "egypt:editorial:stay", subject_refs: [typed("Stay", "egypt:stay:cairo")], classification: "must_see" };
+    const stay = { scope: "trip" as const, type: "Stay", id: "egypt:stay:cairo", name: "Hotel", place: cairo, stay_type: "hotel" };
+    expect(validateDomain(valid([stay, editorial])).map(x => x.code)).toContain("editorial-classification-valid");
+  });
+
+  it("blocks inverted budget ranges and non-ISO currency codes", () => {
+    const item = { scope: "trip" as const, type: "BudgetItem", id: "egypt:budget:invalid", label: "Ingresso", amount_min: 30, amount_max: 20, currency: "XXX", cost_scope: "per_person", certainty: "estimate" };
+    const codes = validateDomain(valid([item])).map(x => x.code);
+    expect(codes).toEqual(expect.arrayContaining(["budget-range-order", "budget-currency-valid"]));
+  });
+
+  it("accepts a valid ISO currency and exact amount range", () => {
+    const item = { scope: "trip" as const, type: "BudgetItem", id: "egypt:budget:valid", label: "Ingresso", amount_min: 20, amount_max: 20, currency: "EGP", cost_scope: "per_person", certainty: "estimate" };
+    expect(validateDomain(valid([item]))).toEqual([]);
+  });
+
+
+  it("blocks a quantity without a recognized cost scope", () => {
+    const item = { scope: "trip" as const, type: "BudgetItem", id: "egypt:budget:scope", label: "Ingresso", amount_min: 20, amount_max: 20, currency: "EGP", cost_scope: "unknown", quantity: 2, certainty: "estimate" };
+    expect(validateDomain(valid([item])).map(x => x.code)).toContain("budget-quantity-scope");
+  });
+
+  it("blocks official emergency contacts supported by expired evidence", () => {
+    const evidence = { scope: "trip" as const, type: "Evidence", id: "egypt:evidence:ambulance", claim: "Contato oficial", status: "expired", sources: ["https://example.org"] };
+    const contact = { scope: "trip" as const, type: "EmergencyContact", id: "egypt:emergency:ambulance", contact_kind: "official", source_refs: [typed("Evidence", evidence.id)], verification_date: "2026-12-20" };
+    expect(validateDomain(valid([evidence, contact]), "2026-12-26").map(x => x.code)).toContain("emergency-expired-source");
+  });
+
+  it("requires an excursion departure Place to belong to a declared base", () => {
+    const excursion = { scope: "trip" as const, type: "Excursion", id: "egypt:excursion:giza", departure_base: cairo, destinations: [cairo], transport_mode: "bus" };
+    expect(validateDomain(valid([excursion])).map(x => x.code)).toContain("excursion-base-membership");
+  });
+
+  it("blocks duplicate destinations in an excursion", () => {
+    const baseGroup = base("egypt:visit-group:cairo-base", "base");
+    const excursion = { scope: "trip" as const, type: "Excursion", id: "egypt:excursion:repeat", departure_base: cairo, destinations: [cairo, cairo], transport_mode: "bus" };
+    expect(validateDomain(valid([baseGroup, excursion])).map(x => x.code)).toContain("excursion-destination-duplicate");
+  });
+
+  it("preserves the approved Abu Simbel excursion from Aswan with F04 and no overnight", () => {
+    const aswan = { scope: "shared" as const, type: "Place", id: "place:city:aswan" };
+    const abuSimbel = { scope: "shared" as const, type: "Place", id: "place:site:abu-simbel" };
+    const data = valid([base("egypt:visit-group:aswan-base", "base", [aswan]), {
+      scope: "trip", type: "Excursion", id: "egypt:excursion:abu-simbel", title: "Abu Simbel",
+      departure_base: aswan, destinations: [abuSimbel], transport_mode: "bus",
+      travel_hours_each_way: 3.5, effective_visit_hours: 4, exception_code: "F04",
+      exception_justification: "Exceção previamente aprovada.", overnight_count: 0,
+    } as DomainRecord]);
+    data.sharedRecords = [...(data.sharedRecords ?? []), aswan, abuSimbel];
+    expect(validateDomain(data)).toEqual([]);
+  });
+
+  it("blocks duplicate or descending DayPlan entry sequences", () => {
+    const activity = { scope: "trip" as const, type: "Activity", id: "egypt:activity:one" };
+    const transport = { scope: "trip" as const, type: "TransportLeg", id: "egypt:transport:one" };
+    const day = { scope: "trip" as const, type: "DayPlan", id: "egypt:day:ordered", day_number: 1, entries: [
+      { sequence: 2, item_ref: typed("Activity", activity.id) },
+      { sequence: 1, item_ref: typed("TransportLeg", transport.id) },
+    ] };
+    const codes = validateDomain(valid([activity, transport, day])).map(x => x.code);
+    expect(codes).toContain("day-entry-order");
+  });
+
+  it("blocks a DayPlan overnight Place that conflicts with an explicit allocation", () => {
+    const owner = { ...base("egypt:visit-group:overnight", "base"), overnight_allocations: [{ date: "2027-10-04", place: cairo }] };
+    const day = { scope: "trip" as const, type: "DayPlan", id: "egypt:day:overnight", day_number: 1, local_date: "2027-10-04", overnight_place: rec };
+    expect(validateDomain(valid([owner, day])).map(x => x.code)).toContain("day-plan-overnight-consistency");
+  });
+
+  it("requires trip-level MediaUsage without subject to be referenced by the manifest", () => {
+    const asset = { scope: "trip" as const, type: "MediaAsset", id: "egypt:media-asset:hero", uri: "/hero.webp", media_type: "image" };
+    const usage = { scope: "trip" as const, type: "MediaUsage", id: "egypt:media-usage:hero", asset: typed("MediaAsset", asset.id), role: "hero" };
+    expect(validateDomain(valid([asset, usage])).map(x => x.code)).toContain("trip-media-subject");
+  });
+
+  it("blocks public media without verified license, credit and source", () => {
+    const asset = { scope: "trip" as const, type: "MediaAsset", id: "egypt:media-asset:public", uri: "/public.webp", media_type: "image" };
+    const usage = { scope: "trip" as const, type: "MediaUsage", id: "egypt:media-usage:public", asset: typed("MediaAsset", asset.id), role: "hero", visibility: "public" };
+    const data = valid([asset, usage]);
+    data.manifest.site_visibility = "public";
+    data.manifest.media_refs = [typed("MediaUsage", usage.id)];
+    expect(validateDomain(data).map(x => x.code)).toContain("media-license-publication");
+  });
+
+  it("accepts public trip media when manifest, license, credit and source are explicit", () => {
+    const asset = { scope: "trip" as const, type: "MediaAsset", id: "egypt:media-asset:public", uri: "/public.webp", media_type: "image", license: "CC BY 4.0", credit: "Fotógrafo", source_uri: "https://example.org/photo" };
+    const usage = { scope: "trip" as const, type: "MediaUsage", id: "egypt:media-usage:public", asset: typed("MediaAsset", asset.id), role: "hero", visibility: "public" };
+    const data = valid([asset, usage]);
+    data.manifest.site_visibility = "public";
+    data.manifest.media_refs = [typed("MediaUsage", usage.id)];
+    expect(validateDomain(data)).toEqual([]);
+  });
+  it("blocks long excursions without F04 and four effective visit hours", () => {
+    const baseGroup = base("egypt:visit-group:cairo-base", "base");
+    const excursion = { scope: "trip" as const, type: "Excursion", id: "egypt:excursion:long", departure_base: cairo, destinations: [cairo], transport_mode: "bus", travel_hours_each_way: 3.5, exception_justification: "Justificativa", effective_visit_hours: 2 };
+    const codes = validateDomain(valid([baseGroup, excursion])).map(x => x.code);
+    expect(codes).toContain("excursion-long-duration-exception");
+    expect(codes).toContain("excursion-f04-insufficient-visit");
+  });
+
+  it("rejects entity-specific MediaUsage from the trip-level manifest", () => {
+    const asset = { scope: "trip" as const, type: "MediaAsset", id: "egypt:media-asset:subject", uri: "/subject.webp", media_type: "image" };
+    const usage = { scope: "trip" as const, type: "MediaUsage", id: "egypt:media-usage:subject", asset: typed("MediaAsset", asset.id), subject: cairo, role: "gallery" };
+    const data = valid([asset, usage]);
+    data.manifest.media_refs = [typed("MediaUsage", usage.id)];
+    expect(validateDomain(data).map(x => x.code)).toContain("trip-media-subject");
+  });
+
+});

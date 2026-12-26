@@ -434,7 +434,25 @@ Além da validação JSON Schema, o domínio deve validar relações e invariant
 | `day-plan-no-duplicate-details` | DayPlan não duplica campos de entidades referenciadas | Aviso/bloqueante conforme campo |
 | `trip-manifest-media-ref` | Cada media_ref resolve para MediaUsage do escopo correto | Bloqueante |
 
-A lista é proposta de testes de aceitação e regras semânticas; ainda não representa testes automatizados implementados.
+**Status após a PR #399 — validadores semânticos:**
+
+Implementado em `validateDomain`:
+- `editorial-subject-required`, `editorial-subject-type` e `editorial-classification-valid`; as referências são resolvidas pelo validador geral.
+- `editorial-duplicate-facts` para ingredientes, alérgenos e período de refeição de `FoodExperience`, e horários/pagamentos de `Restaurant`, quando os mesmos fatos aparecem na ficha editorial.
+- `budget-range-order`, `budget-currency-valid` (códigos ISO 4217 reconhecidos pelo runtime) e `budget-quantity-scope` (escopo de custo reconhecido).
+- `emergency-source-required` e `emergency-expired-source` para contatos oficiais.
+- `excursion-base-membership`, `excursion-destination-duplicate`, `excursion-long-duration-exception`, `excursion-f04-insufficient-visit` e `excursion-abu-simbel-preservation`.
+- `day-entry-order` e `day-plan-overnight-consistency`; a resolução dos `item_ref` é feita pelo validador geral. A presença de listas legadas junto de `entries` gera aviso `day-plan-no-duplicate-details`.
+- `trip-media-subject` e `media-license-publication`; as referências do manifesto e dos ativos são resolvidas pelo validador geral.
+- As regras preexistentes de janela de viagem, limite de 30 dias, evidências, IDs, referências e alocação única de pernoites permanecem ativas.
+
+**Limites explícitos desta implementação:**
+- `editorial-duplicate-facts` compara apenas campos que têm correspondência canônica inequívoca nas estruturas atuais; não infere equivalência entre textos editoriais e campos semanticamente diferentes.
+- `budget-quantity-scope` confirma que `cost_scope` é um dos escopos reconhecidos. Não existe `quantity_unit` no contrato atual para validar uma dimensão de quantidade independente.
+- `budget-total-safe` permanece adiado: ainda não existe contrato canônico de total agregado que defina escopo, moeda e tratamento de quantidades. Nenhum total é calculado ou inferido.
+- A consistência de pernoite compara apenas local e data quando a alocação declara explicitamente um Place; não inventa alocação ausente.
+- A validação de mídia pública verifica presença de licença, crédito e origem; a avaliação jurídica/contextual da licença continua sendo revisão editorial, não uma inferência automática.
+
 
 ## 11. Fixtures mínimas para validar os contratos
 
@@ -479,9 +497,9 @@ As sete decisões abaixo foram aprovadas em 26/12/2026. São decisões de desenh
 
 ## 13. Gate de aceite
 
-O aceite dos sete pontos foi concedido. Para esta etapa, o gate exige schemas JSON Schema draft 2020-12, testes sintéticos cobrindo os 24 cenários, compatibilidade com os schemas existentes e preservação da fonte original. Os cenários entre registros (resolução de referências, faixas monetárias, cronologia, pernoites e vigência de evidências) ficam reservados à PR posterior de validadores semânticos; os testes estruturais não alegam validá-los.
+O aceite dos sete pontos foi concedido. Para esta etapa, o gate exige schemas JSON Schema draft 2020-12, testes sintéticos cobrindo os 24 cenários, compatibilidade com os schemas existentes e preservação da fonte original. Os cenários entre registros foram implementados na PR #399, com testes sintéticos. Os limites ainda não cobertos estão discriminados na seção 10; em particular, totais orçamentários agregados e avaliação jurídica/contextual de licenças não são inferidos.
 
-A execução aprovada está dividida em PRs pequenas: primeiro contratos/schemas e testes sintéticos; depois validadores semânticos; só então fixtures de migração isoladas. Nenhuma fixture extraída do roteiro real será criada nesta PR. Nenhuma PR será mesclada sem autorização explícita.
+A execução aprovada está dividida em PRs pequenas: contratos/schemas e testes sintéticos (PR #398, mesclada); validadores semânticos (PR #399); só então fixtures de migração isoladas, após revisão e autorização. Nenhuma fixture extraída do roteiro real será criada nesta etapa. Nenhuma PR será mesclada sem autorização explícita.
 
 ## 14. Referências internas consultadas
 
