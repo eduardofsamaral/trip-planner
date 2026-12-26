@@ -146,8 +146,15 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
         add("circuit-stage-discontinuity", "blocking", `records[${ordered[i]!.id}]`, "A etapa não parte do destino da etapa anterior do circuito.");
     }
     const expected = asArray(group.stage_refs).map(idOf).filter(Boolean);
-    if (expected.length && (expected.length !== ordered.length || expected.some((id, i) => id !== ordered[i]?.id)))
+    if (expected.length === 0)
+      add("circuit-stage-refs-required", "blocking", `records[${group.id}].stage_refs`, "Circuito deve declarar explicitamente suas etapas por referência.");
+    else if (expected.length !== ordered.length || expected.some((id, i) => id !== ordered[i]?.id))
       add("circuit-stage-membership", "blocking", `records[${group.id}].stage_refs`, "A lista de etapas do circuito não corresponde às etapas ordenadas associadas.");
+    const placeIds = new Set(asArray(group.places).map(idOf).filter(Boolean));
+    for (const stage of ordered) {
+      if (!placeIds.has(idOf(stage.from)) || !placeIds.has(idOf(stage.to)))
+        add("circuit-stage-place-membership", "blocking", `records[${stage.id}]`, "Origem e destino de cada etapa devem pertencer aos lugares declarados no circuito.");
+    }
     if (group.overnight_count !== undefined) {
       const allocated = ordered.reduce((sum, stage) => sum + (typeof stage.overnights === "number" ? stage.overnights : 0), 0);
       if (allocated !== group.overnight_count)
