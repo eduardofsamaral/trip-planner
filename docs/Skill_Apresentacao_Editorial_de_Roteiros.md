@@ -518,7 +518,7 @@ A ordem pode variar quando a logística justificar, sem duplicar conteúdo em bl
 
 - O componente compartilhado `trip/day-trip-overview.html` aparece em “O percurso”, imediatamente depois da sequência geográfica das bases/circuitos, quando houver bate-voltas, extensões ou sugestões úteis à leitura global.
 - O componente é apenas um índice visual panorâmico. Cada item identifica origem → destino → retorno, período em chip à direita, título, síntese curta, estado e link para a ficha detalhada quando ela existir.
-- Estados obrigatórios: **Roteiro principal**, **Extensão opcional** e **Sugestão**. Sugestões não podem ser apresentadas como decisões aprovadas ou compromissos do calendário.
+- Estados obrigatórios via `status_state`: `primary` → “Roteiro principal”; `optional` → “Extensão opcional”; `suggestion` → “Sugestão”. O estado determina rótulo e variante; nunca inferir apresentação pelo texto. Sugestões não podem ser apresentadas como decisões aprovadas ou compromissos do calendário.
 - Não incluir no resumo global comparações de transporte, custos detalhados, cuidados, itinerários internos ou instruções operacionais. Esses dados pertencem à ficha completa dentro da cidade-base de origem.
 - Não duplicar o resumo dentro da cidade-base: a seção local mantém a ficha detalhada e pode ter sua própria subseção “Bate-voltas e excursões”.
 - Se não houver item relevante, omitir o componente inteiro. Não criar cards vazios ou sugestões genéricas apenas para preencher a seção.
@@ -1768,10 +1768,10 @@ FoodCard, StayCard e TransportOption usam o componente compartilhado para aprese
 O ClassificationBadge deve usar sentence case (capitalização normal), preservando nomes próprios, siglas e grafias oficiais; não usar Title Case/Camel Case visual nem caixa alta integral. O domínio fornece o rótulo já redigido, e o componente não altera sua capitalização. A tipografia deve ser semibold, sem espaçamento artificial entre letras. O badge comunica uma classificação secundária ao título e à descrição do card; cor, borda e fundo indicam a família semântica, sem competir com o conteúdo principal. Não aumentar tamanho, peso ou tracking para reforçar a classificação.
 
 
-### RegionCard e VisaCard — estados semânticos
+### RegionCard, VisaCard e DayTripOverview — estados semânticos
 
 - RegionCard exige `role` explícito entre `primary`, `alternative`, `conditional`, `not_recommended` e `experience`; não usar alternativa como fallback. Rótulo e tom são resolvidos pelo componente e apresentados via ClassificationBadge.
-- VisaCard exige `requirement_state` explícito entre `required`, `exempt`, `conditional` e `unconfirmed`. O badge comunica a exigência de entrada, não a situação pessoal de solicitação/emissão do viajante. Usar “Visto obrigatório” em warning e “Dispensa de visto” em positive; não incluir “não solicitado” ou “em solicitação” nos roteiros.
+- VisaCard exige `requirement_state` explícito entre `required`, `exempt`, `conditional` e `unconfirmed`. O badge comunica a exigência de entrada, não a situação pessoal de solicitação/emissão do viajante. Usar “Visto obrigatório” em warning e “Dispensa de visto” em positive; não incluir “não solicitado” ou “em solicitação” nos roteiros.\n- DayTripOverview exige `status_state` (`primary`, `optional` ou `suggestion`). O renderer deriva rótulo e variante exclusivamente desse estado; não lê `status` textual. Estado ausente ou inválido não recebe rótulo nem variante.
 - Não alterar dados existentes dos roteiros sem justificativa factual/editorial. Preservar conteúdo e particularidades.
 
 ### 6.01 — 25/12/2026: tipografia compartilhada dos headings dos pilotos
@@ -1785,3 +1785,4 @@ O ClassificationBadge deve usar sentence case (capitalização normal), preserva
 
 - VisaCard comunica a exigência de visto aplicável ao planejamento, sem representar a situação pessoal de solicitação ou emissão do viajante.
 - ClassificationBadge adota sentence case, preservando nomes próprios, siglas e grafias oficiais.
+\n\n### 6.03 — 26/12/2026: estados explícitos de DayTripOverview e fechamento dos contratos RegionCard/VisaCard\n\n- DayTripOverview passa a usar `status_state` com os valores `primary`, `optional` e `suggestion`; rótulo e variante deixam de depender do texto livre.\n- RegionCard mantém `role` obrigatório e vocabulário fechado; valores ausentes ou inválidos não recebem badge nem classe de variante.\n- VisaCard usa `requirement_state` no renderer e nos pilotos; a Skill não representa andamento de solicitação individual.\n- StayCard: não foram encontradas ocorrências de `evidence_state`, `quote_state` ou `eligibility_state` nos 16 roteiros; não criar enums ou migrações sem literais reais.\n
