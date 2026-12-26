@@ -15,6 +15,9 @@ jobs:
       run:
         working-directory: packages/domain
     steps:
+      - name: Configure Git object format
+        run: git config --global init.defaultObjectFormat sha256
+        working-directory: .
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
