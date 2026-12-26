@@ -1,0 +1,294 @@
+{
+  "manifest": {
+    "schema_version": "0.1.0",
+    "trip_id": "synthetic-adapter",
+    "title": "",
+    "planning_status": "research",
+    "site_visibility": "public",
+    "origin": {
+      "scope": "shared",
+      "type": "Place",
+      "id": "place:airport:rec"
+    },
+    "destination": {
+      "scope": "shared",
+      "type": "Place",
+      "id": "place:country:egypt"
+    },
+    "return": {
+      "scope": "shared",
+      "type": "Place",
+      "id": "place:airport:rec"
+    }
+  },
+  "shared_records": [
+    {
+      "scope": "shared",
+      "id": "place:airport:rec",
+      "type": "Place",
+      "name": "Aeroporto de Recife (fixture)",
+      "place_type": "airport",
+      "country_code": "BR"
+    },
+    {
+      "scope": "shared",
+      "id": "place:country:egypt",
+      "type": "Place",
+      "name": "País sintético Alfa",
+      "place_type": "country",
+      "country_code": "EG"
+    },
+    {
+      "scope": "shared",
+      "id": "place:city:sample-alpha",
+      "type": "Place",
+      "name": "Cidade Alfa",
+      "place_type": "city",
+      "country_code": "EG",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:country:egypt"
+      }
+    },
+    {
+      "scope": "shared",
+      "id": "place:site:sample-beta",
+      "type": "Place",
+      "name": "",
+      "place_type": "attraction",
+      "country_code": "EG",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:sample-alpha"
+      }
+    }
+  ],
+  "trip_records": [
+    {
+      "scope": "trip",
+      "id": "synthetic-adapter:activity:sample-beta",
+      "type": "Activity",
+      "title": "",
+      "activity_type": "attraction",
+      "place": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:site:sample-beta"
+      },
+      "certainty": "suggestion"
+    },
+    {
+      "scope": "trip",
+      "id": "synthetic-adapter:editorial:sample-beta",
+      "type": "AttractionEditorial",
+      "title": "",
+      "subject_refs": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:site:sample-beta"
+        },
+        {
+          "scope": "trip",
+          "type": "Activity",
+          "id": "synthetic-adapter:activity:sample-beta"
+        }
+      ],
+      "classification": "recommended",
+      "sections": {
+        "observation": ""
+      }
+    }
+  ],
+  "rules": [
+    {
+      "id": "fm-title",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/title"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "approved-manually",
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "manifest",
+            "path": "/title"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fm-status",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/planning_status"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "manifest",
+            "path": "/planning_status"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fm-visibility",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/site_visibility"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "approved-manually",
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "manifest",
+            "path": "/site_visibility"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fm-publication",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/publication"
+      },
+      "classification": "publication-control",
+      "review_state": "automatic"
+    },
+    {
+      "id": "attraction-container",
+      "version": "1.0",
+      "selector": {
+        "kind": "node",
+        "value": "body[2]"
+      },
+      "classification": "presentation-markup",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "attraction-title",
+      "version": "1.0",
+      "selector": {
+        "kind": "node",
+        "value": "body[2].children[0]"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:site:sample-beta"
+        },
+        {
+          "scope": "trip",
+          "type": "Activity",
+          "id": "synthetic-adapter:activity:sample-beta"
+        },
+        {
+          "scope": "trip",
+          "type": "AttractionEditorial",
+          "id": "synthetic-adapter:editorial:sample-beta"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "shared",
+              "type": "Place",
+              "id": "place:site:sample-beta"
+            },
+            "path": "/name"
+          },
+          "extract": {
+            "kind": "text"
+          }
+        },
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "Activity",
+              "id": "synthetic-adapter:activity:sample-beta"
+            },
+            "path": "/title"
+          },
+          "extract": {
+            "kind": "text"
+          }
+        },
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "AttractionEditorial",
+              "id": "synthetic-adapter:editorial:sample-beta"
+            },
+            "path": "/title"
+          },
+          "extract": {
+            "kind": "text"
+          }
+        }
+      ]
+    },
+    {
+      "id": "attraction-observation",
+      "version": "1.0",
+      "selector": {
+        "kind": "node",
+        "value": "body[2].children[1]"
+      },
+      "classification": "editorial-narrative",
+      "review_state": "preserved-editorial",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "AttractionEditorial",
+          "id": "synthetic-adapter:editorial:sample-beta"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "AttractionEditorial",
+              "id": "synthetic-adapter:editorial:sample-beta"
+            },
+            "path": "/sections/observation"
+          },
+          "extract": {
+            "kind": "text"
+          }
+        }
+      ]
+    }
+  ]
+}
