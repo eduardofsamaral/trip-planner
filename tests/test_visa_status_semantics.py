@@ -8,10 +8,13 @@ class VisaStatusSemanticTests(unittest.TestCase):
         scss = Path("assets/main.scss").read_text(encoding="utf-8")
         component = Path("_includes/trip/visa-card.html").read_text(encoding="utf-8")
 
-        self.assertIn('visa.status_state == "success"', component)
-        self.assertIn('visa.status_state == "progress"', component)
-        self.assertIn('visa.status_state == "warning"', component)
-        self.assertIn("visa-card__state--{{ visa_state_class }}", component)
+        self.assertIn('when "success"', component)
+        self.assertIn('when "progress"', component)
+        self.assertIn('when "warning"', component)
+        self.assertIn('when "neutral"', component)
+        self.assertIn("components/classification-badge.html", component)
+        self.assertIn("visa_badge_tone != blank and visa.status != blank", component)
+        self.assertNotIn("visa_state_class", component)
 
         success = scss.split(".visa-card__state--success {", 1)[1].split("}", 1)[0]
         progress = scss.split(".visa-card__state--progress {", 1)[1].split("}", 1)[0]

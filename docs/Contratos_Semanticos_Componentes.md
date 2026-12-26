@@ -6,8 +6,8 @@ permalink: /metodo/contratos-semanticos-componentes/
 
 # Contratos Semânticos dos Componentes de Domínio
 
-**Versão:** 2.3  
-**Estado:** APIs semânticas de RestaurantCard, StayCard, ExperienceCard, VisitCard e FoodCard implementadas e integradas na `main` (PRs #325, #327, #328, #330 e #331). RegionCard e VisaCard permanecem com os contratos preservados, sem migração semântica adicional nesta etapa.
+**Versão:** 2.4  
+**Estado:** APIs semânticas de RestaurantCard, StayCard, ExperienceCard, VisitCard e FoodCard implementadas e integradas na `main` (PRs #325, #327, #328, #330 e #331). RegionCard e VisaCard possuem contratos semânticos explícitos e integrados ao ClassificationBadge.
 
 Este documento define as APIs semânticas dos componentes de domínio. A presença de um campo aqui não significa que o renderer já o consuma.
 
@@ -267,3 +267,21 @@ Para hospedagem, `candidate` e `primary` são valores legados e não são aceito
 - Usar peso semibold e espaçamento natural entre letras; evitar extrabold e tracking de rótulo.
 - O badge é informação secundária em relação ao título e à descrição do card. A diferenciação semântica deve vir prioritariamente do tom visual, sem ampliar o peso tipográfico.
 - A capitalização visual não altera o valor semântico nem os rótulos armazenados pelo domínio.
+
+
+## RegionCard — comparação de regiões e bairros
+
+| Campo | Função |
+|---|---|
+| role | Estado obrigatório: `primary`, `alternative`, `conditional`, `not_recommended` ou `experience`. Não há fallback. |
+
+Mapeamento canônico: `primary` → “Região recomendada” (positive); `alternative` → “Alternativa” (neutral); `conditional` → “Alternativa condicional” (warning); `not_recommended` → “Não recomendada como base” (warning); `experience` → “Experiência / visita” (info). O renderer só apresenta badge para esses estados. Não inferir o papel pelo texto nem converter a descrição em recomendação. O papel controla a classe estrutural do card; ClassificationBadge controla apenas o rótulo visual. Nome, acesso, conveniência, limitações, detalhes e imagens permanecem independentes.
+
+## VisaCard — situação de entrada
+
+| Campo | Função |
+|---|---|
+| status | Texto contextual da situação de entrada, obrigatório para exibir badge. |
+| status_state | Estado obrigatório: `success`, `progress`, `warning` ou `neutral`. |
+
+Mapeamento: `success` → positive; `progress` → info; `warning` → warning; `neutral` → neutral. Estado inválido ou ausente não recebe badge; não inferir pela redação de status. Requisito, modalidade, custo, validade, documentos, fontes, data de consulta, reconfirmação e link de procedimento permanecem independentes.

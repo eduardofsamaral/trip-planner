@@ -1507,7 +1507,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 .region-card__photo figcaption { padding: .35rem .5rem 0; color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); line-height: 1.4; }
 .region-card__identity { display: grid; gap: .12rem; min-width: 0; }
 .region-card__title { margin: 0; color: var(--ds-semantic-color-accent-strong); font-size: .98rem; line-height: 1.35; }
-.region-card__role { color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-extrabold); letter-spacing: .045em; text-transform: uppercase; }
+
 .region-card__fact { display: grid; grid-template-columns: 1.25rem minmax(0,1fr); gap: .5rem; margin-top: .55rem; }
 .region-card__fact-icon { display: block; width: 1.1rem; height: 1.1rem; margin-top: .08rem; object-fit: contain; }
 .region-card__fact strong { display: block; color: var(--ds-semantic-color-text-primary); font-size: .77rem; }
