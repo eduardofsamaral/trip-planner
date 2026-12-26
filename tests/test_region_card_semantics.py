@@ -35,3 +35,9 @@ def test_all_current_region_cards_use_the_controlled_role_vocabulary():
             assert role.group(1) in allowed, f"{path}: role inválido {role.group(1)}"
             found.append((path.name, role.group(1)))
     assert found, "Nenhum RegionCard encontrado"
+
+
+def test_region_card_badges_do_not_stretch_to_the_identity_column_width():
+    styles = Path("assets/main.scss").read_text(encoding="utf-8")
+    assert ".region-card__identity { display: grid; justify-items: start;" in styles
+    assert ".region-card__role { width: fit-content; max-width: 100%; }" in styles
