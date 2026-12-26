@@ -1969,7 +1969,6 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/calendar-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Lotação e custos</h4></div>
   <p>Demanda internacional; feriados e eventos podem elevar preços. Não há vantagem sazonal de custo comprovada entre os períodos.</p>
-  
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Previsão de orçamento</h4></div>
@@ -1997,7 +1996,6 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/calendar-check.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Lotação e custos</h4></div>
   <p>Feriados e férias europeias podem pressionar voos e riads; não há economia sazonal comprovada.</p>
-  
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Previsão de orçamento</h4></div>
