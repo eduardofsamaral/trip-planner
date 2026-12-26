@@ -114,12 +114,52 @@ def test_morocco_transport_section_uses_egypt_style_intercity_cards():
     assert transport.index("#### Voos internacionais") < transport.index("#### Deslocamentos entre cidades-base")
     assert "Comparação de modais por trecho" not in transport
     assert "| REC → RAK |" not in transport
-    assert "Marrakech → Fez via Alto Atlas e Saara" in transport
+    assert "Marrakech → Fez via Alto Atlas e Saara" not in transport
+    assert "Marrakech → Fez · via Atlas e Saara" in transport  # apenas a síntese da rota
     assert "Fez → Rabat" in transport
     assert "Rabat → Casablanca" in transport
+    assert transport.count('class="transport-card"') == 2
+    assert "O transporte urbano permanece nas fichas" not in transport
+    assert "#### Transporte do circuito" in content
+    assert content.count('<h5>Marrakech → Fez via Alto Atlas e Saara</h5>') == 1
     assert "Casa Voyageurs–CMN" in content
     assert "Fez → Meknes" not in transport.split("#### Voos internacionais", 1)[0]
 
+
+
+def test_morocco_circuit_transport_is_scoped_to_its_circuit_panel():
+    content = Path("trips/marrocos.md").read_text(encoding="utf-8")
+    transport = content.split("### Transportes", 1)[1].split(
+        "### Experiência cultural transversal", 1
+    )[0]
+    circuit_start = content.index('data-tab-panel="atlas-sahara"')
+    circuit_end = content.index('data-tab-panel="fes"', circuit_start)
+    circuit = content[circuit_start:circuit_end]
+
+    assert "#### Transporte do circuito" in circuit
+    assert '<h5>Marrakech → Fez via Alto Atlas e Saara</h5>' in circuit
+    assert '<h5>Marrakech → Fez via Alto Atlas e Saara</h5>' not in transport
+    assert content.count('<h5>Marrakech → Fez via Alto Atlas e Saara</h5>') == 1
+    assert transport.count('class="transport-card"') == 2
+    assert "Marrakech → Fez · via Atlas e Saara" in transport  # resumo, não ficha duplicada
+
+
+def test_egypt_and_morocco_share_the_same_transport_section_scope():
+    expected = (
+        "Esta seção apresenta o resumo da rota, os voos internacionais e os deslocamentos "
+        "entre cidades-base. O transporte local e os bate-voltas vinculados a uma cidade-base "
+        "permanecem no painel dessa base; a logística e as alternativas próprias de um circuito "
+        "itinerante ficam no painel do circuito. O resumo sintetiza a sequência principal; as "
+        "fichas abaixo detalham os deslocamentos interurbanos entre bases. Tempos e modalidades "
+        "são referências de planejamento, não horários ou serviços confirmados; custos e "
+        "condições devem ser reconfirmados antes da contratação."
+    )
+    for path in ("trips/egito.md", "trips/marrocos.md"):
+        content = Path(path).read_text(encoding="utf-8")
+        transport = content.split("### Transportes", 1)[1].split(
+            "## Orçamento", 1
+        )[0]
+        assert expected in transport
 
 def test_morocco_transport_follows_canonical_visual_order():
     content = Path("trips/marrocos.md").read_text(encoding="utf-8")
@@ -477,7 +517,7 @@ def test_transport_option_tags_use_shared_badge_without_auxiliary_suffixes():
 
 def test_editorial_skill_declares_the_canonical_travel_planning_heading_contract():
     skill = Path("docs/Skill_Apresentacao_Editorial_de_Roteiros.md").read_text(encoding="utf-8")
-    assert "**Versão:** 5.94" in skill
+    assert "**Versão:** 5.99" in skill
     for heading in (
         "Roteiro diário de referência",
         "Linha do tempo diária",
