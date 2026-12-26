@@ -319,24 +319,24 @@ bases:
     icon: "🕌"
     icon_label: "Medina, palácios e jardins"
     nights: 3
-    role: "Base de entrada e preparação para a travessia do Atlas e Saara."
+    role: "Entre os souks, os pátios dos palácios, os jardins e a energia da medina, Marrakech revela uma das faces mais vibrantes do Marrocos, marcada pela arquitetura, pela cultura e pela gastronomia."
     arrival: "Voo internacional · Recife → Marrakech (RAK)"
     arrival_icon: "✈️"
   - name: "Fez"
     icon: "🏛️"
     icon_label: "Medina e patrimônio histórico"
     nights: 4
-    role: "Base cultural e ponto de partida do bate-volta a Meknes; Volubilis é opcional."
+    role: "Entre os labirintos de Fez el-Bali, as madraças históricas, os ofícios artesanais e os aromas da cozinha tradicional, Fez revela uma das expressões culturais mais marcantes do Marrocos."
   - name: "Rabat"
     icon: "🏰"
     icon_label: "Capital e patrimônio"
     nights: 3
-    role: "Base própria com três noites para dividir o centro histórico e Chellah em dias distintos, sem transfer no fim da visita."
+    role: "Capital marroquina de amplas avenidas e jardins, Rabat combina patrimônio histórico, muralhas, kasbahs e uma relação singular com o Atlântico, em um ritmo distinto das antigas cidades imperiais."
   - name: "Casablanca"
     icon: "🕌"
     icon_label: "Arquitetura e conexão internacional"
     nights: 2
-    role: "Base de saída com duas noites: chegada sem pressa desde Rabat, visita à Mesquita Hassan II e margem antes do voo por CMN."
+    role: "Entre a arquitetura art déco, a vida portuária e a monumental Mesquita Hassan II à beira do Atlântico, Casablanca apresenta a face mais cosmopolita e contemporânea do Marrocos."
 days:
   - day: 1
     base: "Em trânsito"
@@ -893,7 +893,7 @@ Foto: Manuel Heinemann, 13/03/2010, Wikimedia Commons, CC BY-SA 3.0 (também pub
 
 <section class="trip-city-section tabs__panel" id="visit-groups-panel-atlas-sahara" data-tab-panel="atlas-sahara" role="tabpanel" aria-labelledby="visit-groups-tab-atlas-sahara" tabindex="0" markdown="1">
 
-{% include trip/visit-group-chapter.html type="circuit" id="atlas-sahara" eyebrow="Agrupamento 02 · Circuito itinerante" badge="5 dias · 4 noites" title="Atlas–Saara" description="Travessia terrestre do Alto Atlas ao Saara, com chegada a Fez após pernoite intermediário em Midelt." route="Marrakech → Alto Atlas → Dades/Todra → Merzouga → Fez" %}
+{% include trip/visit-group-chapter.html type="circuit" id="atlas-sahara" eyebrow="Agrupamento 02 · Circuito itinerante" badge="5 dias · 4 noites" title="Atlas–Saara" description="Uma jornada por paisagens em transformação: passagens do Alto Atlas, kasbahs de terra, vales e gargantas do sul, oásis e dunas do Saara, seguindo pelo Médio Atlas até Fez." route="Marrakech → Alto Atlas → Dades/Todra → Merzouga → Fez" %}
 
 #### Etapas e experiências
 
