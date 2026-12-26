@@ -543,6 +543,9 @@ def test_egypt_and_morocco_share_tokenized_heading_styles_without_route_override
     assert "line-height: var(--ds-semantic-line-height-tight)" in hierarchy
     assert "font-size: 1.4rem" not in hierarchy
     assert "font-size: 1.08rem" not in hierarchy
+    assert "--ds-semantic-space-2xl: 1.9rem;" in scss
+    assert "margin-top: var(--ds-semantic-space-2xl)" in hierarchy
+    assert "margin-top: var(--ds-semantic-space-xl)" in hierarchy
 
     # Pilot pages must not override shared heading or entity-title typography.
     for selector in (
