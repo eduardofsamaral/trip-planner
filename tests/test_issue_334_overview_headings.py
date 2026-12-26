@@ -30,12 +30,12 @@ class TripOverviewHeadingTests(unittest.TestCase):
         self.assertNotIn("#### Época recomendada e comparativo sazonal", self.egypt)
         self.assertNotIn("#### Viabilidade, rota e duração", self.egypt)
 
-    def test_morocco_period_is_preserved_without_an_empty_overview_section(self):
+    def test_morocco_has_no_loose_period_note_before_its_route_overview(self):
         period = "**Período principal:** outono de 2027, preferencialmente outubro. **Alternativa:** abril–maio de 2027. Não há vantagem de preço comprovada."
         self.assertNotIn("## Visão geral da viagem", self.morocco)
         self.assertNotIn("### Época recomendada", self.morocco)
-        self.assertIn(period, self.morocco)
-        self.assertLess(self.morocco.index(period), self.morocco.index("## Cidades-base e circuito"))
+        self.assertNotIn(period, self.morocco)
+        self.assertTrue(self.morocco.index("## Cidades-base e circuito") < self.morocco.index("## "))
 
     def test_grouping_heading_reflects_real_route_types(self):
         self.assertIn("## Roteiro por cidade-base", self.egypt)
