@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.01
+**Versão:** 6.02
 
 ## Contrato universal — aplicação obrigatória em todos os roteiros
 
@@ -1780,3 +1780,8 @@ O ClassificationBadge deve usar capitalização de título (Title Case/Camel Cas
 - Removidas sobrescritas tipográficas específicas do Egito para headings e títulos de FoodCard, RestaurantCard, StayCard e RegionCard; os componentes passam a determinar sua apresentação comum.
 - A regra inclui desktop e mobile: breakpoints ajustam espaçamento e composição, não recriam tamanhos locais para o mesmo papel editorial.
 - A validação compara estilos computados entre Egito e Marrocos em dois viewports e verifica a ausência de sobrescritas por destino.
+
+### 6.02 — 26/12/2026: exigência de visto e sentence case
+
+- VisaCard comunica a exigência de visto aplicável ao planejamento, sem representar a situação pessoal de solicitação ou emissão do viajante.
+- ClassificationBadge adota sentence case, preservando nomes próprios, siglas e grafias oficiais.
