@@ -19,6 +19,12 @@ describe("parseHybridSource — pipeline Unified/remark/rehype", () => {
     expect(result.nodes.map((item) => item.type)).toEqual(expect.arrayContaining(["table", "list", "blockquote", "code-block"]));
     const table = result.nodes.find((item) => item.type === "table");
     expect(table?.tableRows?.length).toBeGreaterThan(1);
+    const list = result.nodes.find((item) => item.type === "list");
+    const topItem = list?.children?.find((item) => item.type === "list-item");
+    const nestedList = topItem?.children?.find((item) => item.type === "list");
+    const nestedItem = nestedList?.children?.find((item) => item.type === "list-item");
+    expect(topItem?.depth).toBe(1);
+    expect(nestedItem?.depth).toBe(2);
     const code = result.nodes.find((item) => item.type === "code-block");
     expect(code?.value).toContain("<section data-code-example");
   });
