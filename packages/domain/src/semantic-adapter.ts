@@ -502,20 +502,42 @@ function readValue(unit: SemanticSourceUnit, extractor: SourceValueExtractor): u
 
 function setJsonPointer(target: Record<string, unknown>, pointer: string, value: unknown): boolean {
   if (!pointer.startsWith("/") || pointer === "/") return false;
-  const parts = pointer.slice(1).split("/").map((part) => part.replace(/~1/g, "/").replace(/~0/g, "~"));
-  if (parts.some((part) => ["__proto__", "prototype", "constructor"].includes(part))) return false;
-  let current: Record<string, unknown> = target;
+  const parts = pointerParts(pointer);
+  if (parts.length === 0 || parts.some((part) => ["__proto__", "prototype", "constructor"].includes(part))) return false;
+
+  let current: unknown = target;
   for (const part of parts.slice(0, -1)) {
-    const existing = current[part];
-    if (existing === undefined || existing === null) current[part] = {};
-    if (typeof current[part] !== "object" || Array.isArray(current[part])) return false;
-    current = current[part] as Record<string, unknown>;
+    if (Array.isArray(current)) {
+      if (!/^(0|[1-9]\\d*)$/.test(part)) return false;
+      const index = Number(part);
+      if (index >= current.length) return false;
+      current = current[index];
+      continue;
+    }
+    if (typeof current !== "object" || current === null) return false;
+    const object = current as Record<string, unknown>;
+    if (object[part] === undefined || object[part] === null) object[part] = {};
+    current = object[part];
   }
+
   const finalKey = parts.at(-1)!;
   if (["id", "type", "scope", "trip_id", "schema_version"].includes(finalKey)) return false;
-  const existing = current[finalKey];
-  if (existing !== undefined && existing !== null && existing !== "" && JSON.stringify(existing) !== JSON.stringify(value)) return false;
-  current[finalKey] = value;
+  if (Array.isArray(current)) {
+    if (!/^(0|[1-9]\\d*)$/.test(finalKey)) return false;
+    const index = Number(finalKey);
+    if (index >= current.length) return false;
+    const existing = current[index];
+    if (existing !== undefined && existing !== null && existing !== "" &&
+        JSON.stringify(existing) !== JSON.stringify(value)) return false;
+    current[index] = value;
+    return true;
+  }
+  if (typeof current !== "object" || current === null) return false;
+  const object = current as Record<string, unknown>;
+  const existing = object[finalKey];
+  if (existing !== undefined && existing !== null && existing !== "" &&
+      JSON.stringify(existing) !== JSON.stringify(value)) return false;
+  object[finalKey] = value;
   return true;
 }
 
@@ -604,6 +626,8 @@ export function adaptHybridSourceToDomain(
   const allRecords = [...sharedRecords, ...tripRecords];
   const appliedSelectors = new Set<string>();
   const assignedFields = new Map<string, string>();
+  const fieldProvenance: SemanticFieldProvenance[] = [];
+  let fieldMappingsTotal = 0;
 
   const seenRuleIds = new Set<string>();
   for (const rule of plan.rules) {
@@ -644,6 +668,7 @@ export function adaptHybridSourceToDomain(
     unit.rule_id = rule.id;
 
     for (const mapping of rule.field_mappings ?? []) {
+      fieldMappingsTotal += 1;
       const value = readValue(unit, mapping.extract);
       if (value === undefined) {
         issues.push({
@@ -723,6 +748,17 @@ export function adaptHybridSourceToDomain(
         continue;
       }
       assignedFields.set(targetKey, serializedValue);
+      fieldProvenance.push({
+        target: structuredClone(mapping.target),
+        source_unit_id: unit.id,
+        source_selector: structuredClone(unit.selector),
+        source_kind: unit.source_kind,
+        source_sha256: parsed.sha256,
+        source_location: structuredClone(unit.location),
+        rule_id: rule.id,
+        rule_version: rule.version,
+        extractor: structuredClone(mapping.extract),
+      });
     }
   }
 
@@ -792,7 +828,9 @@ export function adaptHybridSourceToDomain(
 
   const classifiedUnits = units.filter((unit) => unit.classification !== "pending").length;
   const reviewedUnits = units.filter((unit) => unit.review_state !== "needs-review").length;
-  const mappedUnits = units.filter((unit) => unit.target_refs.length > 0).length;
+  const mappedUnitIds = new Set(fieldProvenance.map((item) => item.source_unit_id));
+  const mappedUnits = units.filter((unit) => unit.target_refs.length > 0 || mappedUnitIds.has(unit.id)).length;
+  const mappedFields = fieldProvenance.length;
   const blocking = issues.some((item) => item.severity === "blocking");
   return {
     source: {
@@ -801,6 +839,7 @@ export function adaptHybridSourceToDomain(
       sha256: parsed.sha256,
     },
     units,
+    field_provenance: fieldProvenance,
     dataset,
     ...(blocking ? {} : { envelopes: { shared: sharedEnvelope, trip: tripEnvelope } }),
     coverage: {
@@ -808,8 +847,12 @@ export function adaptHybridSourceToDomain(
       classified_units: classifiedUnits,
       reviewed_units: reviewedUnits,
       mapped_units: mappedUnits,
+      mapped_fields: mappedFields,
+      field_mappings_total: fieldMappingsTotal,
+      field_mappings_with_provenance: mappedFields,
       classification_percent: units.length ? Math.round(classifiedUnits / units.length * 10000) / 100 : 100,
       review_percent: units.length ? Math.round(reviewedUnits / units.length * 10000) / 100 : 100,
+      provenance_percent: fieldMappingsTotal ? Math.round(mappedFields / fieldMappingsTotal * 10000) / 100 : 100,
     },
     issues,
     blocking,
