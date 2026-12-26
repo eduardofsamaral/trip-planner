@@ -1,6 +1,6 @@
 # Dry-run sintético ampliado — PoC de migração do Egito
 
-**Versão:** 0.1 — prova técnica isolada  
+**Versão:** 0.2 — prova sintética e integração dos envelopes  
 **Data:** 26/12/2026  
 **Fonte legada protegida:** `trips/egito.md` — não lida nem processada
 
@@ -20,7 +20,7 @@ O incremento exercita somente `synthetic-global-catalog-dry-run.json`. O módulo
 
 ## Limitações
 
-Esta prova não substitui `loadTripDataset`, não altera schemas ou contratos de produção e ainda não valida todas as entidades contra seus JSON Schemas. Ela isola e prova o comportamento da organização shared/trip antes da alteração do loader. O fixture é inteiramente artificial e não contém dados extraídos do roteiro real.
+Esta prova não é parser Markdown/HTML nem conversor. A PR #405 adicionou schemas separados para envelopes shared globais e envelopes trip e atualizou `loadTripDataset` para consumi-los. A prova permanece inteiramente artificial e não contém dados extraídos do roteiro real; também não valida todas as entidades do fixture contra seus JSON Schemas.
 
 ## Critérios de aceite cobertos
 
@@ -35,4 +35,4 @@ Esta prova não substitui `loadTripDataset`, não altera schemas ou contratos de
 
 ## Próximo gate
 
-Revisar esta prova e, se aprovada, decidir a atualização dos schemas e do loader para envelopes shared globais e envelopes trip separados. Isso ainda não autoriza conversão de registros reais.
+Construir um parser híbrido isolado sobre fixture sintética representativa de Markdown/HTML, sem ler `trips/egito.md`. O parser deve preservar a estrutura e emitir unidades de origem com localizadores e proveniência; ainda não deve gerar ou gravar registros reais.

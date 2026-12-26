@@ -6,7 +6,7 @@ const schema = (name: string) => validators.get("https://trip-planner.local/sche
 
 describe("JSON Schema validation with Ajv 2020-12", () => {
   it("loads and compiles every modular schema", () => {
-    expect(validators.size).toBeGreaterThanOrEqual(20);
+    expect(validators.size).toBeGreaterThanOrEqual(22);
   });
 
   it("validates namespaced IDs and typed references", () => {
@@ -16,14 +16,21 @@ describe("JSON Schema validation with Ajv 2020-12", () => {
     expect(schema("common/reference")?.({ scope: "shared", id: "place:city:cairo" })).toBe(false);
   });
 
-  it("validates aggregate envelopes", () => {
+  it("validates distinct global shared and trip-scoped envelopes", () => {
+    const sharedEnvelope = { schema_version: "0.1.0", records: [{ id: "place:city:cairo", type: "Place" }] };
+    const tripEnvelope = { schema_version: "0.1.0", trip_id: "egypt", records: [{ id: "egypt:visit-group:cairo-base", type: "VisitGroup" }] };
+    expect(schema("common/shared-aggregate-envelope")?.(sharedEnvelope)).toBe(true);
+    expect(schema("common/shared-aggregate-envelope")?.({ ...sharedEnvelope, trip_id: "egypt" })).toBe(false);
+    expect(schema("common/trip-aggregate-envelope")?.(tripEnvelope)).toBe(true);
+    expect(schema("common/trip-aggregate-envelope")?.({ ...tripEnvelope, trip_id: undefined })).toBe(false);
+    expect(schema("common/trip-aggregate-envelope")?.({ ...tripEnvelope, records: [{ id: "bad" }] })).toBe(false);
+  });
+
+  it("retains validation coverage for the legacy envelope schema during transition", () => {
     expect(schema("common/aggregate-envelope")?.({
       schema_version: "0.1.0", trip_id: "egypt",
       records: [{ id: "egypt:visit-group:cairo-base", type: "VisitGroup" }]
     })).toBe(true);
-    expect(schema("common/aggregate-envelope")?.({
-      schema_version: "0.1.0", trip_id: "egypt", records: [{ id: "bad" }]
-    })).toBe(false);
   });
 
   it("requires explicit origin, destination and return references in the trip manifest", () => {
