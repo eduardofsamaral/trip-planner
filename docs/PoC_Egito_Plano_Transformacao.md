@@ -262,7 +262,7 @@ Os testes de round-trip referem-se à serialização do dataset canônico, não 
 | Dry-run sintético ampliado | Catálogo shared, múltiplas viagens, referências, round-trip | Integrado (#404/#405) |
 | Parser híbrido padronizado | Unified/remark/rehype sobre fixture sintética | Integrado (#406/#407; refinamentos v0.4) |
 | Isolamento de validações reais | CI só percorre fontes reais quando `trips/**` muda | Integrado (#409) |
-| Adaptador semântico | Regras explícitas, classificação, referências, validação e envelopes em memória | Em implementação sintética |
+| Adaptador semântico | Regras explícitas, classificação, referências, validação e envelopes em memória | Implementado em fixture sintética; PR #410 em revisão, checks aprovados |
 | Paridade integral e proveniência por campo | Cobertura de tabelas, listas, links, imagens, dados aninhados, evidências e histórico | Pendente |
 | Revisão da fonte real | Comparação da gramática e matriz contra o roteiro | Bloqueada por autorização explícita |
 | Conversão de registros reais | Dataset canônico de produção e dry-run rastreável | Não autorizada |
