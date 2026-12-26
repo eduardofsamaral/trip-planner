@@ -27,6 +27,11 @@ records:
     name: Egito
     place_type: country
     country_code: EG
+  - id: place:country:morocco
+    type: Place
+    name: Marrocos
+    place_type: country
+    country_code: MA
 `;
 
 const aggregate = `
@@ -57,11 +62,10 @@ describe("loadTripDataset — global shared and trip-scoped YAML envelopes", () 
       .replace("trip_id: egypt", "trip_id: morocco")
       .replace("title: Egito", "title: Marrocos")
       .replace("place:country:egypt", "place:country:morocco");
-    const moroccoShared = shared.replace("name: Egito", "name: Marrocos").replace("place:country:egypt", "place:country:morocco").replace("country_code: EG", "country_code: MA");
     const moroccoAggregate = aggregate.replaceAll("egypt:", "morocco:").replace("trip_id: egypt", "trip_id: morocco");
     const result = loadTripDataset({
       manifestYaml: moroccoManifest,
-      sharedAggregateYamls: [moroccoShared],
+      sharedAggregateYamls: [shared],
       aggregateYamls: [moroccoAggregate],
     }, undefined, "2026-12-26");
     expect(result.issues).toEqual([]);
