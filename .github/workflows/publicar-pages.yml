@@ -5,40 +5,13 @@ on:
     branches:
       - main
       - 'feature/**'
-    paths:
-      - 'trips/**'
-      - '_includes/**'
-      - '_layouts/**'
-      - '_sass/**'
-      - '_data/**'
-      - 'assets/**'
-      - '_config.yml'
-      - 'index.md'
-      - 'roteiros.md'
-      - 'scripts/prepare_public_content.py'
-      - 'scripts/validate_trip_dom.py'
-      - 'VERSION'
   pull_request:
     branches:
       - main
-    paths:
-      - 'trips/**'
-      - '_includes/**'
-      - '_layouts/**'
-      - '_sass/**'
-      - '_data/**'
-      - 'assets/**'
-      - '_config.yml'
-      - 'index.md'
-      - 'roteiros.md'
-      - 'scripts/prepare_public_content.py'
-      - 'scripts/validate_trip_dom.py'
-      - 'VERSION'
   workflow_dispatch:
 
 permissions:
   contents: read
-  pull-requests: read
 
 env:
   GIT_DEFAULT_HASH: sha256
@@ -48,18 +21,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  detect-trip-changes:
-    name: Detectar alterações nos roteiros
-    runs-on: ubuntu-latest
-    outputs:
-      trips_changed: ${{ steps.detect.outputs.trips_changed }}
-    steps:
-      - name: Detectar fontes de viagem alteradas
-        id: detect
-        uses: ./.github/actions/detect-trip-changes
-
   build:
-    needs: detect-trip-changes
     name: Construir site Jekyll
     runs-on: ubuntu-latest
     steps:
@@ -104,7 +66,6 @@ jobs:
           destination: ./_site
 
       - name: Validar DOM e capítulos do Egito
-        if: needs.detect-trip-changes.outputs.trips_changed == 'true'
         run: python3 scripts/validate_trip_dom.py
 
       - name: Preparar artefato do Pages
