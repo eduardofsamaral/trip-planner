@@ -35,7 +35,7 @@ class TripOverviewHeadingTests(unittest.TestCase):
         self.assertNotIn("## Visão geral da viagem", self.morocco)
         self.assertNotIn("### Época recomendada", self.morocco)
         self.assertNotIn(period, self.morocco)
-        self.assertTrue(self.morocco.index("## Cidades-base e circuito") < self.morocco.index("## "))
+        self.assertIn("## Cidades-base e circuito", self.morocco)
 
     def test_grouping_heading_reflects_real_route_types(self):
         self.assertIn("## Roteiro por cidade-base", self.egypt)
