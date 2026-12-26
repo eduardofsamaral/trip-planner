@@ -529,3 +529,34 @@ def test_editorial_skill_declares_the_canonical_travel_planning_heading_contract
     ):
         assert heading in skill
     assert "A numeração sequencial não deve ser embutida nos headings desta seção" in skill
+
+
+def test_egypt_and_morocco_share_tokenized_heading_styles_without_route_overrides():
+    scss = Path("assets/main.scss").read_text(encoding="utf-8")
+    hierarchy_start = scss.index("/* Hierarquia visual das seções locais")
+    hierarchy_end = scss.index("/* Accommodation comparison cards", hierarchy_start)
+    hierarchy = scss[hierarchy_start:hierarchy_end]
+
+    assert "font-size: var(--ds-semantic-font-size-heading-section)" in hierarchy
+    assert "font-size: var(--ds-semantic-font-size-heading-subsection)" in hierarchy
+    assert "font-weight: var(--ds-semantic-font-weight-semibold)" in hierarchy
+    assert "line-height: var(--ds-semantic-line-height-tight)" in hierarchy
+    assert "font-size: 1.4rem" not in hierarchy
+    assert "font-size: 1.08rem" not in hierarchy
+    assert "--ds-semantic-space-2xl: 1.9rem;" in scss
+    assert "margin-top: var(--ds-semantic-space-2xl)" in hierarchy
+    assert "margin-top: var(--ds-semantic-space-xl)" in hierarchy
+
+    # Pilot pages must not override shared heading or entity-title typography.
+    for selector in (
+        ".trip-page--egypt .trip-content > h4",
+        ".trip-page--egypt .trip-content > h5",
+        ".trip-page--egypt .trip-city-chapter h3",
+        ".trip-page--egypt .food-card__header .food-card__title",
+        ".trip-page--egypt .restaurant-card--compact .restaurant-card__title",
+        ".trip-page--egypt .stay-card__title",
+        ".trip-page--egypt .region-card__title",
+    ):
+        assert selector not in scss
+
+    assert ".region-card__title { margin: 0; color: var(--ds-semantic-color-accent-strong); font-size: var(--ds-semantic-font-size-lg); line-height: var(--ds-semantic-line-height-compact); }" in scss

@@ -1774,6 +1774,12 @@ O ClassificationBadge deve usar sentence case (capitalização normal), preserva
 - VisaCard exige `requirement_state` explícito entre `required`, `exempt`, `conditional` e `unconfirmed`. O badge comunica a exigência de entrada, não a situação pessoal de solicitação/emissão do viajante. Usar “Visto obrigatório” em warning e “Dispensa de visto” em positive; não incluir “não solicitado” ou “em solicitação” nos roteiros.
 - Não alterar dados existentes dos roteiros sem justificativa factual/editorial. Preservar conteúdo e particularidades.
 
+### 6.01 — 25/12/2026: tipografia compartilhada dos headings dos pilotos
+
+- H4 de seção, H5 de subseção e H3 de cidade-base/circuito passam a usar os tokens semânticos compartilhados, sem exceções de tamanho por roteiro.
+- Removidas sobrescritas tipográficas específicas do Egito para headings e títulos de FoodCard, RestaurantCard, StayCard e RegionCard; os componentes passam a determinar sua apresentação comum.
+- A regra inclui desktop e mobile: breakpoints ajustam espaçamento e composição, não recriam tamanhos locais para o mesmo papel editorial.
+- A validação compara estilos computados entre Egito e Marrocos em dois viewports e verifica a ausência de sobrescritas por destino.
 
 ### 6.02 — 26/12/2026: exigência de visto e sentence case
 

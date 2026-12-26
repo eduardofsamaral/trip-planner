@@ -131,3 +131,63 @@ test('Morocco: route presents base nights and circuit duration without duplicati
   await expect(dayTrip).toContainText('Volubilis');
   await expect(dayTrip).toContainText('opcional');
 });
+
+
+test('Egypt and Morocco: equivalent editorial headings share tokenized typography on desktop and mobile', async ({ page }) => {
+  const routes = [
+    { name: 'Egypt', path: '/trip-planner/trips/egito/' },
+    { name: 'Morocco', path: moroccoPath },
+  ];
+  const headingRoles = [
+    {
+      name: 'H4 section headings',
+      selector: '.trip-content > h4, .trip-content > .trip-city-section > h4, .trip-content > .trip-city-navigation > .trip-city-section > h4',
+    },
+    {
+      name: 'H5 subsection headings',
+      selector: '.trip-content > h5, .trip-content > .trip-city-section > h5, .trip-content > .trip-city-navigation > .trip-city-section > h5',
+    },
+    { name: 'city chapter titles', selector: '.trip-city-chapter h3' },
+    { name: 'FoodCard titles', selector: '.food-card__title' },
+    { name: 'RestaurantCard titles', selector: '.restaurant-card--compact .restaurant-card__title' },
+    { name: 'RegionCard titles', selector: '.region-card__title' },
+  ];
+  const viewports = [
+    { name: 'desktop', width: 1280, height: 900 },
+    { name: 'mobile', width: 390, height: 844 },
+  ];
+
+  for (const viewport of viewports) {
+    await page.setViewportSize({ width: viewport.width, height: viewport.height });
+    const snapshots = {};
+
+    for (const route of routes) {
+      await page.goto(route.path, { waitUntil: 'networkidle' });
+      snapshots[route.name] = {};
+
+      for (const role of headingRoles) {
+        const signatures = await page.locator(role.selector).evaluateAll(nodes =>
+          nodes.map(node => {
+            const style = getComputedStyle(node);
+            return {
+              fontFamily: style.fontFamily,
+              fontSize: style.fontSize,
+              fontWeight: style.fontWeight,
+              lineHeight: style.lineHeight,
+              letterSpacing: style.letterSpacing,
+            };
+          })
+        );
+        expect(signatures.length, route.name + ': ' + role.name + ' must be rendered').toBeGreaterThan(0);
+        snapshots[route.name][role.name] = [...new Set(signatures.map(signature => JSON.stringify(signature)))].sort();
+      }
+    }
+
+    for (const role of headingRoles) {
+      expect(
+        snapshots.Morocco[role.name],
+        viewport.name + ': ' + role.name + ' typography must match between pilots'
+      ).toEqual(snapshots.Egypt[role.name]);
+    }
+  }
+});

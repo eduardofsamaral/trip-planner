@@ -120,6 +120,7 @@
   --ds-semantic-space-md: .75rem;
   --ds-semantic-space-lg: 1rem;
   --ds-semantic-space-xl: 1.25rem;
+  --ds-semantic-space-2xl: 1.9rem;
 
   --ds-semantic-radius-sm: var(--ds-primitive-radius-sm);
   --ds-semantic-radius-md: var(--ds-primitive-radius-md);
@@ -156,7 +157,11 @@ body {
 .site-title, .site-title:visited { color: var(--ds-semantic-color-text-primary); font-weight: 700; letter-spacing: -.035em; }
 .site-nav .page-link { color: var(--ds-semantic-color-text-secondary); }
 .page-content { padding-top: 2.5rem; padding-bottom: 4rem; }
-h1, h2, h3, h4, h5 { color: var(--ds-semantic-color-text-primary); letter-spacing: -.025em; line-height: 1.22; }
+h1, h2, h3, h4, h5 {
+  color: var(--ds-semantic-color-text-primary);
+  letter-spacing: normal;
+  line-height: var(--ds-semantic-line-height-tight);
+}
 h2 { margin-top: 2.7rem; padding-bottom: .55rem; border-bottom: 1px solid var(--ds-semantic-color-border-subtle); }
 a { color: var(--ds-semantic-color-accent-strong); text-decoration: underline; text-underline-offset: .18em; text-decoration-thickness: .08em; }
 a:hover { color: var(--ds-semantic-color-accent); }
@@ -180,7 +185,15 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   letter-spacing: .13em;
   text-transform: uppercase;
 }
-.home-hero h1 { max-width: 13ch; margin: 0 0 1.1rem; font-family: var(--ds-semantic-font-family-display); font-size: clamp(2.75rem, 4.8vw, 4.6rem); font-weight: 750; letter-spacing: -.045em; line-height: 1.04; }
+.home-hero h1 {
+  max-width: 13ch;
+  margin: 0 0 var(--ds-semantic-space-lg);
+  font-family: var(--ds-semantic-font-family-display);
+  font-size: var(--ds-semantic-font-size-heading-chapter);
+  font-weight: var(--ds-semantic-font-weight-extrabold);
+  letter-spacing: normal;
+  line-height: var(--ds-semantic-line-height-tight);
+}
 .home-hero__lead { max-width: 49ch; margin-bottom: 0; color: var(--ds-semantic-color-text-secondary); font-size: 1.08rem; line-height: 1.7; }
 .home-hero__actions { display: flex; flex-wrap: wrap; gap: .8rem 1.2rem; align-items: center; margin-top: 1.6rem; }
 .atlas-button {
@@ -618,7 +631,17 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 .trip-gallery__item figcaption strong { font-family: var(--ds-semantic-font-family-display); font-size: 1.05rem; }
 .trip-gallery__item figcaption small { font-size: var(--ds-semantic-font-size-xs); opacity: .92; }
 .trip-gallery__item figcaption a { color: white; text-decoration: underline; }
-.experience-region { margin: 2.6rem 0 1.15rem; padding: .25rem 0 .55rem .9rem; border-left: 4px solid var(--ds-semantic-color-accent); border-bottom: 1px solid var(--ds-semantic-color-border-subtle); font-family: var(--ds-semantic-font-family-display); font-size: clamp(1.55rem, 2.8vw, 2rem); font-weight: 650; letter-spacing: -.025em; line-height: var(--ds-semantic-line-height-tight); }
+.experience-region {
+  margin: var(--ds-semantic-space-2xl) 0 var(--ds-semantic-space-xl);
+  padding: var(--ds-semantic-space-2xs) 0 var(--ds-semantic-space-sm) var(--ds-semantic-space-md);
+  border-left: var(--ds-semantic-border-width-accent) solid var(--ds-semantic-color-accent);
+  border-bottom: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  font-family: var(--ds-semantic-font-family-display);
+  font-size: var(--ds-semantic-font-size-heading-section);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+  letter-spacing: normal;
+  line-height: var(--ds-semantic-line-height-tight);
+}
 
 @media (max-width: 640px) {
   .trip-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(125px, 1fr)); min-height: 0; gap: .45rem; }
@@ -692,7 +715,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   font-size: clamp(3rem, 6vw, 5.1rem);
   font-weight: var(--ds-semantic-font-weight-medium);
   line-height: 1.02;
-  letter-spacing: -.045em;
+  letter-spacing: normal;
 }
 .trip-hero__subtitle {
   max-width: 68ch;
@@ -702,7 +725,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   font-size: clamp(1.15rem, 2vw, 1.55rem);
   font-weight: var(--ds-semantic-font-weight-medium);
   line-height: 1.4;
-  letter-spacing: -.015em;
+  letter-spacing: normal;
 }
 .trip-hero__summary { max-width: 68ch; margin: 0; color: #52615c; font-size: clamp(1.05rem, 1.6vw, 1.25rem); line-height: 1.65; }
 .trip-hero__status { margin: 1rem 0 0; }
@@ -1133,7 +1156,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 /* Restaurantes: estrutura e estilos próprios; apenas tokens semânticos são compartilhados. */
 .restaurant-card--compact { margin: .8rem 0 1rem; }
 .restaurant-card--compact .restaurant-card__header { display: flex; align-items: center; justify-content: space-between; gap: var(--ds-semantic-space-lg); margin-bottom: .65rem; padding-bottom: .6rem; border-bottom: 1px solid var(--ds-semantic-color-border-subtle); }
-.restaurant-card--compact .restaurant-card__title { margin: 0; color: var(--ds-semantic-color-accent-strong); font-family: var(--ds-semantic-font-family-display); font-size: clamp(1.2rem, 1.9vw, 1.55rem); line-height: var(--ds-semantic-line-height-tight); }
+.restaurant-card--compact .restaurant-card__title { margin: 0; color: var(--ds-semantic-color-accent-strong); font-family: var(--ds-semantic-font-family-display); font-size: var(--ds-semantic-font-size-heading-card); line-height: var(--ds-semantic-line-height-tight); letter-spacing: normal; }
 .restaurant-card--compact .restaurant-card__eyebrow { margin: 0 0 .35rem; color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-extrabold); letter-spacing: .09em; text-transform: uppercase; }
 .restaurant-card--compact .restaurant-card__restaurant-overview { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); align-items: start; gap: var(--ds-semantic-space-lg); margin: .25rem 0 0; }
 .restaurant-card--compact .restaurant-card__photo { width: 100%; max-width: 400px; aspect-ratio: 13 / 8; margin: 0; overflow: hidden; border-radius: var(--ds-semantic-radius-md); background: var(--ds-semantic-color-surface-soft); }
@@ -1432,10 +1455,10 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   border-bottom: 1px solid var(--ds-semantic-color-border-subtle);
   color: var(--ds-semantic-color-text-primary);
   font-family: var(--ds-semantic-font-family-display);
-  font-size: clamp(1.45rem, 2.6vw, 1.85rem);
-  font-weight: 600;
+  font-size: var(--ds-semantic-font-size-heading-section);
+  font-weight: var(--ds-semantic-font-weight-semibold);
   line-height: var(--ds-semantic-line-height-tight);
-  letter-spacing: -.025em;
+  letter-spacing: normal;
   text-transform: none;
 }
 .trip-content > h4 + p,
@@ -1447,19 +1470,19 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   margin: 1.65rem 0 .65rem;
   color: var(--ds-semantic-color-accent-strong);
   font-family: var(--ds-semantic-font-family-display);
-  font-size: 1.18rem;
-  font-weight: 650;
-  line-height: var(--ds-semantic-line-height-compact);
-  letter-spacing: -.015em;
+  font-size: var(--ds-semantic-font-size-heading-subsection);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+  line-height: var(--ds-semantic-line-height-tight);
+  letter-spacing: normal;
   text-transform: none;
 }
 @media (max-width: 640px) {
   .trip-content > h4,
   .trip-content > .trip-city-section > h4,
-  .trip-content > .trip-city-navigation > .trip-city-section > h4 { margin-top: 1.9rem; font-size: 1.4rem; }
+  .trip-content > .trip-city-navigation > .trip-city-section > h4 { margin-top: var(--ds-semantic-space-2xl); }
   .trip-content > h5,
   .trip-content > .trip-city-section > h5,
-  .trip-content > .trip-city-navigation > .trip-city-section > h5 { margin-top: 1.35rem; font-size: 1.08rem; }
+  .trip-content > .trip-city-navigation > .trip-city-section > h5 { margin-top: var(--ds-semantic-space-xl); }
 }
 
 /* Accommodation comparison cards — Cycle 3 */
@@ -1506,7 +1529,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 .region-card__photo img { display: block; width: 100%; aspect-ratio: 16 / 6; max-height: 230px; object-fit: cover; }
 .region-card__photo figcaption { padding: .35rem .5rem 0; color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); line-height: 1.4; }
 .region-card__identity { display: grid; gap: .12rem; min-width: 0; }
-.region-card__title { margin: 0; color: var(--ds-semantic-color-accent-strong); font-size: .98rem; line-height: 1.35; }
+.region-card__title { margin: 0; color: var(--ds-semantic-color-accent-strong); font-size: var(--ds-semantic-font-size-heading-card); line-height: var(--ds-semantic-line-height-tight); letter-spacing: normal; }
 
 .region-card__fact { display: grid; grid-template-columns: 1.25rem minmax(0,1fr); gap: .5rem; margin-top: .55rem; }
 .region-card__fact-icon { display: block; width: 1.1rem; height: 1.1rem; margin-top: .08rem; object-fit: contain; }
@@ -1903,51 +1926,8 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 }
 
 
-/* Hierarquia tipográfica piloto — Egito.
-   Os tokens definem papéis editoriais; a exceção é restrita ao roteiro-piloto. */
-.trip-page--egypt .trip-content {
-  font-size: var(--ds-semantic-font-size-body);
-}
-.trip-page--egypt .trip-content > h4,
-.trip-page--egypt .trip-content > .trip-city-section > h4,
-.trip-page--egypt .trip-content > .trip-city-navigation > .trip-city-section > h4 {
-  font-size: var(--ds-semantic-font-size-heading-section);
-  line-height: var(--ds-semantic-line-height-tight);
-}
-.trip-page--egypt .trip-content > h5,
-.trip-page--egypt .trip-content > .trip-city-section > h5,
-.trip-page--egypt .trip-content > .trip-city-navigation > .trip-city-section > h5 {
-  font-size: var(--ds-semantic-font-size-heading-subsection);
-  line-height: var(--ds-semantic-line-height-tight);
-}
-.trip-page--egypt .trip-city-chapter h3 {
-  font-size: var(--ds-semantic-font-size-heading-chapter);
-  line-height: var(--ds-semantic-line-height-tight);
-}
-.trip-page--egypt .food-card__header .food-card__title {
-  font-size: var(--ds-semantic-font-size-heading-card);
-  line-height: var(--ds-semantic-line-height-tight);
-}
-.trip-page--egypt .restaurant-card--compact .restaurant-card__title {
-  font-size: var(--ds-semantic-font-size-heading-card);
-  line-height: var(--ds-semantic-line-height-tight);
-}
-.trip-page--egypt .stay-card__title,
-.trip-page--egypt .region-card__title {
-  font-size: var(--ds-semantic-font-size-heading-subsection);
-  line-height: var(--ds-semantic-line-height-tight);
-}
-@media (max-width: 640px) {
-  .trip-page--egypt .trip-content > h4,
-  .trip-page--egypt .trip-content > .trip-city-section > h4,
-.trip-page--egypt .trip-content > .trip-city-navigation > .trip-city-section > h4 {
-    font-size: 1.4rem;
-  }
-  .trip-page--egypt .trip-city-chapter h3 {
-    font-size: clamp(1.8rem, 8vw, 2.2rem);
-  }
-}
-
+/* O conteúdo do Egito mantém apenas o tamanho-base de leitura. */
+.trip-page--egypt .trip-content { font-size: var(--ds-semantic-font-size-body); }
 
 /* Base única de indicadores: texto à esquerda, ícone à direita e nota sob o valor. */
 .atlas-indicator {
@@ -2432,7 +2412,7 @@ blockquote, .site-footer, .site-footer p, .site-footer li, .site-footer .p-name 
   font-family: var(--ds-semantic-font-family-display);
   font-size: clamp(1.8rem, 3vw, 2.35rem);
   font-weight: var(--ds-semantic-font-weight-bold);
-  letter-spacing: -.035em;
+  letter-spacing: normal;
   line-height: var(--ds-semantic-line-height-tight);
 }
 .catalog-heading p:not(.section-eyebrow) {
@@ -2528,7 +2508,7 @@ blockquote, .site-footer, .site-footer p, .site-footer li, .site-footer .p-name 
 .trip-card__body h3 {
   margin: var(--ds-semantic-space-xs) 0 var(--ds-semantic-space-sm);
   font-size: 1.35rem;
-  letter-spacing: -.025em;
+  letter-spacing: normal;
 }
 .trip-card__context {
   margin: 0 0 var(--ds-semantic-space-sm);
