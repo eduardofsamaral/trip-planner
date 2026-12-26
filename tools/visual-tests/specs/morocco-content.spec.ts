@@ -19,7 +19,7 @@ test('Morocco: rendered content matches the five visit-group contract', async ({
   await expect(page.getByText(/Nota sobre os contatos locais:/)).toHaveCount(0);
   await expect(page.locator('.trip-visit-chapter--circuit')).toHaveCount(0);
 
-  await expect(page.locator('.experience-card')).toHaveCount(17);
+  await expect(page.locator('.experience-card')).toHaveCount(16);
   await expect(page.locator('.region-card')).toHaveCount(4);
   // Six cards belong to the five visit groups (Fez has two: local mobility + Meknes/Volubilis).
   // Two additional cards belong to direct intercity transport between bases.

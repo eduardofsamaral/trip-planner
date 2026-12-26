@@ -134,7 +134,7 @@ class VisitGroupTabsTests(unittest.TestCase):
             for title in titles:
                 self.assertIn(title, panels[city], city)
         cards = re.findall(r"{% include trip/experience-card\.html(.*?)%}", self.trip, re.S)
-        self.assertEqual(len(cards), 17)
+        self.assertEqual(len(cards), 16)
         for card in cards:
             self.assertIn("image=", card)
             self.assertIn("image_alt=", card)
@@ -231,11 +231,15 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertIn('heading_level="4"', transversal_section)
         self.assertNotIn('title="Tajine"', transversal_section)
 
-    def test_volubilis_remains_optional_on_meknes_day_12(self):
+    def test_volubilis_remains_optional_inside_meknes_day_trip_not_as_city_attraction(self):
         self.assertIn('title: "Meknes (Volubilis opcional)"', self.trip)
-        self.assertIn('title="Sítio arqueológico de Volubilis"', self.trip)
-        self.assertIn('priority="complementary"', self.trip)
-        self.assertIn("Pode ser acrescentada ao bate-volta principal a Meknes no Dia 12", self.trip)
+        self.assertIn('title="Meknes (Volubilis opcional)"', self.trip)
+        self.assertIn('id="meknes-volubilis-visit"', self.trip)
+        self.assertIn('destination: "Volubilis"', self.trip)
+        self.assertIn('status_state: "optional"', self.trip)
+        self.assertIn('detail_url: "#meknes-volubilis-visit"', self.trip)
+        self.assertIn("Volubilis é uma extensão opcional", self.trip)
+        self.assertNotIn('title="Sítio arqueológico de Volubilis"', self.trip)
         self.assertNotIn("Volubilis no Dia 11", self.trip)
 
     def test_pilot_scope_preserves_route_nights_and_budget_suspension(self):
@@ -265,7 +269,7 @@ class VisitGroupTabsTests(unittest.TestCase):
 
     def test_every_experience_card_has_specific_attributed_image(self):
         cards = re.findall(r"{% include trip/experience-card\.html([\s\S]*?)%}", self.trip)
-        self.assertEqual(len(cards), 17)
+        self.assertEqual(len(cards), 16)
         for card in cards:
             self.assertRegex(card, r'\bimage="https://')
             self.assertRegex(card, r'\bimage_alt="[^"]+')
@@ -285,7 +289,7 @@ class VisitGroupTabsTests(unittest.TestCase):
 
     def test_every_experience_card_has_estimated_duration_and_required_sections(self):
         cards = re.findall(r"{% include trip/experience-card\.html([\s\S]*?)%}", self.trip)
-        self.assertEqual(len(cards), 17)
+        self.assertEqual(len(cards), 16)
         for card in cards:
             indicators_match = re.search(r'\bindicators=(\w+)', card)
             self.assertIsNotNone(indicators_match)

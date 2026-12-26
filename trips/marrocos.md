@@ -434,7 +434,7 @@ days:
     base: "Fez"
     kind: "Museus e cidade histórica"
     title: "Museu Al Batha e bairros históricos"
-    summary: "Visitar o Museu Al Batha e completar a exploração urbana conforme horário de funcionamento, descanso e interesse. Al-Attarine permanece complementar, com horário e tarifa a reconfirmar."
+    summary: "Visitar o Museu Al Batha e completar a exploração urbana conforme horário de funcionamento, descanso e interesse."
     transport: "Caminhada e petit taxi"
     transport_icon: "🚕"
     overnight: "Fez"
@@ -1006,8 +1006,59 @@ Tajines de cordeiro/frango e legumes, pão assado localmente, cuscuz e chá são
 
 #### Atrações e experiências
 
-- Medina de Fez el-Bali, Museu Al Batha, Madraça Bou Inania e curtumes Chouara têm fichas individuais; Al-Attarine permanece complementar, com tarifa e horário a confirmar.
-- Meknes como bate-volta de dia inteiro; Volubilis como extensão opcional.
+##### Madraça Al-Attarine — Fez
+
+{% capture mar_exp_10_caption %}
+Foto: Aminkael, Wikimedia Commons, CC BY-SA 4.0 — <a href="https://commons.wikimedia.org/wiki/File:Al-Attarine_Madrasa,_Fez.jpg" target="_blank" rel="noopener noreferrer">origem e licença</a>.
+{% endcapture %}
+{% capture mar_exp_10_intro %}
+Construída entre 1323 e 1325 durante o período merínida, a madraça fica junto ao souk Attarine e ao complexo de Al Quaraouiyine. É uma visita de arquitetura e história da educação, marcada pela composição compacta do pátio e pela riqueza dos trabalhos artesanais.
+{% endcapture %}
+{% capture mar_exp_10_essential %}
+Complementar — visita curta e especializada, adequada para aprofundar a leitura da arquitetura merínida; deve ser combinada com o percurso pela medina sem competir com as atrações principais.
+{% endcapture %}
+{% capture mar_exp_10_observation %}
+O pátio central reúne fonte, piso e paredes revestidos de zellige, painéis de estuque esculpido, inscrições caligráficas e elementos de madeira de cedro. A madraça também preserva espaços associados ao estudo e à antiga acomodação dos alunos.
+{% endcapture %}
+{% capture mar_exp_10_route %}
+Entrar pelo acesso estreito a partir do souk e percorrer o pátio em ritmo lento, observando primeiro a composição geral e depois os detalhes de mosaico, estuque, madeira e caligrafia. Verificar no local quais áreas internas e pavimentos estão abertos ao público.
+{% endcapture %}
+{% capture mar_exp_10_access %}
+Localizada em Fez el-Bali, junto ao souk Attarine e próxima a Al Quaraouiyine. O acesso é feito a pé pela medina; não há chegada de carro à porta. A visita é paga. As fontes consultadas divergem entre 20 e 50 MAD, sem confirmação oficial atual localizada; considerar a tarifa não confirmada e verificar na bilheteria antes de entrar. <a href="https://www.tourismefes.com/" target="_blank" rel="noopener noreferrer">Conselho Regional de Turismo de Fez</a> · <a href="https://experiumorocco.com/en/al-attarine-madrasa-fez/" target="_blank" rel="noopener noreferrer">informação prática e horários indicativos</a>.
+{% endcapture %}
+{% capture mar_exp_10_hours %}
+O Conselho Regional de Turismo é citado por fontes recentes com janelas indicativas de 08h30–12h e 14h30–18h30. Há divergência entre publicações e possíveis alterações em períodos religiosos; confirmar o horário diretamente no local antes de organizar o dia.
+{% endcapture %}
+{% capture mar_exp_10_comfort %}
+A visita envolve circulação em espaço histórico compacto, com degraus e escadas para os níveis superiores. Não presumir acessibilidade integral. Usar vestimenta respeitosa, manter voz baixa e não tocar nos elementos decorativos frágeis.
+{% endcapture %}
+{% capture mar_exp_10_fit %}
+Pode ser integrada ao percurso a pé por Fez el-Bali, próxima ao souk Attarine e a Al Quaraouiyine. Reservar cerca de 30–45 minutos, ajustando o tempo conforme a abertura dos pavimentos superiores. Não tratar como bate-volta nem repetir aqui a logística geral da medina.
+{% endcapture %}
+{% capture experience_morocco_indicators_10 %}
+id=duration|value=30–45 min|icon=/assets/icons/timer.svg
+||
+id=opening_hours|value=08h30–12h / 14h30–18h30|note=Horário indicativo; confirmar localmente.|icon=/assets/icons/clock.svg
+||
+id=admission|value=20–50 MAD|note=Fontes divergem; tarifa não confirmada.|icon=/assets/icons/ticket.svg
+{% endcapture %}
+{% include trip/experience-card.html
+  heading_level="5"
+  title="Madraça Al-Attarine — Fez"
+  priority="complementary"
+  image="https://commons.wikimedia.org/wiki/Special:FilePath/Al-Attarine%20Madrasa%2C%20Fez.jpg?width=960"
+  image_alt="Pátio da Madraça Al-Attarine em Fez, com decoração merínida"
+  image_caption=mar_exp_10_caption
+  intro=mar_exp_10_intro
+  essential=mar_exp_10_essential
+  observation_content=mar_exp_10_observation
+  experience_content=mar_exp_10_route
+  access_cost_content=mar_exp_10_access
+  opening_hours_content=mar_exp_10_hours
+  comfort_safety_content=mar_exp_10_comfort
+  itinerary_fit_content=mar_exp_10_fit
+  indicators=experience_morocco_indicators_10
+%}
 
 ##### Atrações de Fez
 
@@ -1057,108 +1108,6 @@ id=duration|value=2–4h|icon=/assets/icons/timer.svg
   comfort_safety_content=mar_exp_3_comfort
   itinerary_fit_content=mar_exp_3_fit
   indicators=experience_morocco_indicators_07
-%}
-
-{% capture mar_exp_4_caption %}
-Foto: Cesar.mx22, Wikimedia Commons, CC BY-SA 4.0 — <a href='https://commons.wikimedia.org/wiki/File:Meknes_City.jpg'>origem e licença</a>.
-{% endcapture %}
-{% capture mar_exp_4_intro %}
-Etapa patrimonial que pode complementar a visita a Fez, conforme o tempo e o transporte disponível.
-{% endcapture %}
-{% capture mar_exp_4_essential %}
-Recomendada — complemento relevante à visita de Fez, com Bab Mansour, Place el-Hedim e legado imperial.
-{% endcapture %}
-{% capture mar_exp_4_observation %}
-Patrimônio urbano e arquitetura histórica.
-{% endcapture %}
-{% capture mar_exp_4_route %}
-Centro histórico de Meknes, em torno da Place el-Hedim e da Bab Mansour. Caminhada urbana leve a moderada.
-{% endcapture %}
-{% capture mar_exp_4_access %}
-Circulação no centro histórico e na praça sem ingresso geral; monumentos e museus específicos podem ter tarifa própria. <a href='https://visit-meknes.com/en/'>Visit Meknes</a>; consulta em 13/12/2026.
-{% endcapture %}
-{% capture mar_exp_4_hours %}
-A área urbana e a praça são abertas; confirmar individualmente os horários dos monumentos e eventuais obras.
-{% endcapture %}
-{% capture mar_exp_4_comfort %}
-Pavimentação histórica e áreas de pedestres podem ser irregulares; acessibilidade detalhada não confirmada.
-{% endcapture %}
-{% capture mar_exp_4_fit %}
-Integra o bate-volta principal a Meknes no Dia 12. Volubilis permanece opcional e só deve ser acrescentada se houver interesse e transporte rural previamente confirmado.
-{% endcapture %}
-{% capture experience_morocco_indicators_08 %}
-id=duration|value=1h30–2h30|icon=/assets/icons/timer.svg
-{% endcapture %}
-{% include trip/experience-card.html
-  heading_level="5"
-  title="Centro histórico de Meknes"
-  priority="recommended"
-  image="https://commons.wikimedia.org/wiki/Special:FilePath/Meknes_City.jpg?width=960"
-  image_alt="Paisagem urbana de Meknes"
-  image_caption=mar_exp_4_caption
-  intro=mar_exp_4_intro
-  essential=mar_exp_4_essential
-  observation_content=mar_exp_4_observation
-  experience_content=mar_exp_4_route
-  access_cost_content=mar_exp_4_access
-  opening_hours_content=mar_exp_4_hours
-  comfort_safety_content=mar_exp_4_comfort
-  itinerary_fit_content=mar_exp_4_fit
-  indicators=experience_morocco_indicators_08
-%}
-
-{% capture mar_exp_5_caption %}
-Foto: High Contrast, Wikimedia Commons, CC BY 3.0 DE — <a href='https://commons.wikimedia.org/wiki/File:Archaeological_site_Volubilis_in_Morocco.jpg'>origem e licença</a>.
-{% endcapture %}
-{% capture mar_exp_5_intro %}
-Ruínas romanas que podem ser acrescentadas como extensão opcional ao bate-volta principal a Meknes desde Fez; confirmar transporte, tempo de visita e condições de exposição ao sol.
-{% endcapture %}
-{% capture mar_exp_5_essential %}
-Complementar — extensão opcional de interesse arqueológico, condicionada à logística rural e ao tempo disponível no bate-volta a Meknes.
-{% endcapture %}
-{% capture mar_exp_5_observation %}
-Patrimônio arqueológico romano e sítio UNESCO.
-{% endcapture %}
-{% capture mar_exp_5_route %}
-Próximo a Moulay Idriss Zerhoun, cerca de 28 km de Meknes; acesso rodoviário, sem estação ferroviária junto à entrada. Área ampla ao ar livre, com pouca sombra e terreno irregular.
-{% endcapture %}
-{% capture mar_exp_5_access %}
-Tarifa oficial para adulto estrangeiro publicada em 100 MAD. Bilhete pelo canal oficial; reconfirmar regras e horário. <a href='https://e-services.minculture.gov.ma/en/tickets/site-archeologique-de-volubilis'>Ministério da Cultura — Volubilis</a>; <a href='https://www.moroccomuseum.com/en/guides-inspirations/volubilis-acces-horaires-tarifs'>MoroccoMuseum — informação prática</a>; consulta em 13/12/2026.
-{% endcapture %}
-{% capture mar_exp_5_comfort %}
-A informação oficial não detalha o percurso; fontes operacionais indicam acessibilidade parcial. Não presumir acesso a todas as ruínas.
-{% endcapture %}
-{% capture mar_exp_5_fit %}
-Pode ser acrescentada ao bate-volta principal a Meknes no Dia 12, somente se houver interesse, tempo e transporte rural com retorno previamente confirmado.
-{% endcapture %}
-{% capture mar_exp_5_hours %}
-Funcionamento publicado: 09h–17h. Reconfirmar antes da visita.
-{% endcapture %}
-{% capture experience_morocco_indicators_09 %}
-id=duration|value=1h30–2h30|icon=/assets/icons/timer.svg
-||
-id=opening_hours|value=09h–17h|icon=/assets/icons/clock.svg
-||
-id=admission|value=100 MAD|note=Adulto estrangeiro; tarifa oficial publicada, sujeita a atualização.|icon=/assets/icons/ticket.svg
-{% endcapture %}
-{% include trip/experience-card.html
-  heading_level="5"
-  title="Sítio arqueológico de Volubilis"
-  priority="complementary"
-  image="https://commons.wikimedia.org/wiki/Special:FilePath/Archaeological_site_Volubilis_in_Morocco.jpg?width=960"
-  image_alt="Ruínas romanas de Volubilis, destino do bate-volta desde Fez"
-  image_caption=mar_exp_5_caption
-  intro=mar_exp_5_intro
-  essential=mar_exp_5_essential
-  action_url="https://e-services.minculture.gov.ma/en/tickets/site-archeologique-de-volubilis"
-  action_label="Ingressos oficiais"
-  observation_content=mar_exp_5_observation
-  experience_content=mar_exp_5_route
-  access_cost_content=mar_exp_5_access
-  opening_hours_content=mar_exp_5_hours
-  comfort_safety_content=mar_exp_5_comfort
-  itinerary_fit_content=mar_exp_5_fit
-  indicators=experience_morocco_indicators_09
 %}
 
 #### Bate-voltas e excursões
@@ -1414,7 +1363,6 @@ id=admission|value=Sem tarifa oficial padronizada|note=Confirmar eventual valor 
 
 #### Atrações e experiências
 
-- Kasbah dos Oudaias, Torre Hassan, Mausoléu de Mohammed V e Chellah têm fichas individuais.
 
 ##### Torre Hassan e Mausoléu de Mohammed V — Rabat
 
@@ -1608,7 +1556,6 @@ id=opening_hours|value=09h–20h|icon=/assets/icons/clock.svg
 
 #### Atrações e experiências
 
-- Mesquita Hassan II e passeio Art Déco/centro têm fichas individuais; Habous e Corniche são extensões conforme o tempo disponível.
 
 ##### Mesquita Hassan II — Casablanca
 
