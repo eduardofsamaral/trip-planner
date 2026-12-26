@@ -551,9 +551,6 @@ transfers:
 
 #### Atrações e experiências
 
-- Medina, souks, Jemaa el-Fna e exterior da Koutoubia: conjunto de orientação urbana e caminhadas pela área central.
-- Palácio Bahia, Palácio El Badi, Túmulos Saadianos e Madraça Ben Youssef: fichas individuais abaixo.
-- Jardim Majorelle: ficha individual; Le Jardin Secret e Museu Yves Saint Laurent permanecem opcionais e dependem de interesse/tempo.
 
 ##### Madraça Ben Youssef — Marrakech
 
@@ -1010,7 +1007,7 @@ Tajines de cordeiro/frango e legumes, pão assado localmente, cuscuz e chá são
 
 #### Atrações e experiências
 
-- Medina de Fez el-Bali, Museu Al Batha, Madraça Bou Inania e curtumes Chouara têm fichas individuais; Al-Attarine permanece complementar, com tarifa e horário a confirmar.
+- Al-Attarine permanece uma visita complementar; tarifa e horário precisam ser confirmados antes da inclusão.
 - Meknes como bate-volta de dia inteiro; Volubilis como extensão opcional.
 
 ##### Atrações de Fez
@@ -1418,7 +1415,6 @@ id=admission|value=Sem tarifa oficial padronizada|note=Confirmar eventual valor 
 
 #### Atrações e experiências
 
-- Kasbah dos Oudaias, Torre Hassan, Mausoléu de Mohammed V e Chellah têm fichas individuais.
 
 ##### Torre Hassan e Mausoléu de Mohammed V — Rabat
 
@@ -1612,7 +1608,6 @@ id=opening_hours|value=09h–20h|icon=/assets/icons/clock.svg
 
 #### Atrações e experiências
 
-- Mesquita Hassan II e passeio Art Déco/centro têm fichas individuais; Habous e Corniche são extensões conforme o tempo disponível.
 
 ##### Mesquita Hassan II — Casablanca
 
