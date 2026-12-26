@@ -19,6 +19,9 @@ def test_region_card_maps_only_explicit_roles_to_classification_badges():
         assert f'assign role_label = "{label}"' in template
         assert f'assign role_tone = "{tone}"' in template
     assert 'components/classification-badge.html label=role_label tone=role_tone' in template
+    assert 'assign role_class = "region-card--primary"' in template
+    assert '{% if role_class != blank %} {{ role_class }}{% endif %}' in template
+    assert 'region-card--{{ role | escape }}' not in template
 
 
 def test_all_current_region_cards_use_the_controlled_role_vocabulary():

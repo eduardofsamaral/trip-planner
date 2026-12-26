@@ -10,7 +10,19 @@
     </div>
     <div class="day-trip-overview__grid">
       {% for item in items %}
-        <article class="day-trip-overview__card{% if item.status == 'Sugestão' %} day-trip-overview__card--suggestion{% elsif item.status == 'Extensão opcional' %} day-trip-overview__card--optional{% endif %}">
+        {% assign status_label = "" %}
+        {% assign status_modifier = "" %}
+        {% case item.status_state %}
+          {% when "primary" %}
+            {% assign status_label = "Roteiro principal" %}
+          {% when "suggestion" %}
+            {% assign status_label = "Sugestão" %}
+            {% assign status_modifier = " day-trip-overview__card--suggestion" %}
+          {% when "optional" %}
+            {% assign status_label = "Extensão opcional" %}
+            {% assign status_modifier = " day-trip-overview__card--optional" %}
+        {% endcase %}
+        <article class="day-trip-overview__card{{ status_modifier }}">
           <div class="day-trip-overview__topline">
             <span class="day-trip-overview__route">{{ item.origin | escape }} → {{ item.destination | escape }} → {{ item.origin | escape }}</span>
             <span class="day-trip-overview__period">{{ item.period | escape }}</span>
@@ -18,7 +30,7 @@
           <h4>{{ item.title | default: item.destination | escape }}</h4>
           <p>{{ item.summary | escape }}</p>
           <div class="day-trip-overview__footer">
-            <span class="day-trip-overview__status">{{ item.status | escape }}</span>
+            {% if status_label != blank %}<span class="day-trip-overview__status">{{ status_label | escape }}</span>{% endif %}
             {% if item.detail_url %}<a href="{{ item.detail_url | escape }}">Ver detalhes na base de origem</a>{% endif %}
           </div>
         </article>
