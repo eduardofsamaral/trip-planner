@@ -154,7 +154,7 @@ describe("validateDomain — fixtures F01–F16", () => {
   });
 
   it("F08 blocks a discontinuous itinerary circuit", () => {
-    const circuit = { ...base("egypt:visit-group:circuit", "itinerary_circuit", [cairo, { scope: "shared", type: "Place", id: "place:city:aswan" }]), stage_refs: [
+    const circuit = { ...base("egypt:visit-group:circuit", "itinerary_circuit", [cairo, rec]), stage_refs: [
       { scope: "trip" as const, type: "RouteStage", id: "egypt:route-stage:a" },
       { scope: "trip" as const, type: "RouteStage", id: "egypt:route-stage:b" },
     ] };
@@ -198,7 +198,8 @@ describe("validateDomain — fixtures F01–F16", () => {
   it("F15 preserves the previous decision when a decision is superseded", () => {
     const previous = { scope: "trip" as const, type: "Decision", id: "egypt:decision:old", subject: { scope: "trip" as const, type: "VisitGroup", id: "egypt:visit-group:cairo" }, decision: "Base anterior", decided_at: "2026-01-01T10:00:00Z", status: "superseded", supersedes_decision: { scope: "trip" as const, type: "Decision", id: "egypt:decision:older" } };
     const older = { scope: "trip" as const, type: "Decision", id: "egypt:decision:older", subject: { scope: "trip" as const, type: "VisitGroup", id: "egypt:visit-group:cairo" }, decision: "Decisão original", decided_at: "2025-01-01T10:00:00Z", status: "withdrawn" };
-    expect(validateDomain(valid([previous, older] as DomainRecord[]))).toEqual([]);
+    const subjectGroup = base("egypt:visit-group:cairo", "base");
+    expect(validateDomain(valid([subjectGroup, previous, older] as DomainRecord[]))).toEqual([]);
   });
 
   it("F16 treats incomplete research as legitimate when uncertainty is explicit", () => {
@@ -226,8 +227,9 @@ describe("validateDomain — negative semantic cases", () => {
   });
 
   it("blocks a superseded decision whose history was removed", () => {
-    const decision = { scope: "trip" as const, type: "Decision", id: "egypt:decision:new", subject: { scope: "trip" as const, type: "VisitGroup", id: "egypt:visit-group:cairo" }, decision: "Nova", decided_at: "2026-01-01T10:00:00Z", status: "superseded", supersedes_decision: { scope: "trip" as const, type: "Decision", id: "egypt:decision:missing" } };
-    expect(validateDomain(valid([decision])).map(x => x.code)).toContain("decision-history-missing");
+    const subjectGroup = base("egypt:visit-group:cairo", "base");
+    const decision = { scope: "trip" as const, type: "Decision", id: "egypt:decision:new", subject: { scope: "trip" as const, type: "VisitGroup", id: subjectGroup.id }, decision: "Nova", decided_at: "2026-01-01T10:00:00Z", status: "superseded", supersedes_decision: { scope: "trip" as const, type: "Decision", id: "egypt:decision:missing" } };
+    expect(validateDomain(valid([subjectGroup, decision])).map(x => x.code)).toContain("decision-history-missing");
   });
 
   it("warns when an estimate is incorrectly marked confirmed without a booking state", () => {
