@@ -99,10 +99,9 @@ international_flights:
     title: "Comparação prática"
     text: "Lisboa aparece como a melhor primeira hipótese para comparar os dois sentidos: 9h05 na ida e 9h25 na volta, sem incluir o tempo de espera. Madri é a alternativa direta de comparação. Praia/Sal só entra na shortlist se a operação sazonal for confirmada para as datas exatas."
 visa_status:
-  requirement: "Brasileiros dispensados de visto para turismo"
+  requirement: "Dispensa de visto para brasileiros em viagens de turismo"
+  requirement_state: "exempt"
   modality: "Turismo sem visto · permanência de até 90 dias"
-  status: "Isento de visto · não exige solicitação"
-  status_state: "success"
   cost: "Não se aplica · entrada isenta de visto"
   validity: "Validade mínima de 3 meses do passaporte comum, conforme orientação do MRE brasileiro"
   documents: "Passaporte comum; comprovantes de retorno, hospedagem e recursos financeiros acessíveis, caso solicitados"
