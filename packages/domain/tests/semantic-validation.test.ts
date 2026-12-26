@@ -444,10 +444,11 @@ describe("validateDomain — approved Egypt cross-record contracts", () => {
     data.manifest.media_refs = [typed("MediaUsage", usage.id)];
     expect(validateDomain(data)).toEqual([]);
   });
-  it("blocks long excursions without F04 and four effective visit hours", () => {
+  it("blocks a long excursion without F04 and an F04 excursion with insufficient visit time", () => {
     const baseGroup = base("egypt:visit-group:cairo-base", "base");
-    const excursion = { scope: "trip" as const, type: "Excursion", id: "egypt:excursion:long", departure_base: cairo, destinations: [cairo], transport_mode: "bus", travel_hours_each_way: 3.5, exception_justification: "Justificativa", effective_visit_hours: 2 };
-    const codes = validateDomain(valid([baseGroup, excursion])).map(x => x.code);
+    const withoutF04 = { scope: "trip" as const, type: "Excursion", id: "egypt:excursion:long", departure_base: cairo, destinations: [cairo], transport_mode: "bus", travel_hours_each_way: 3.5, exception_justification: "Justificativa", effective_visit_hours: 4 };
+    const shortVisit = { scope: "trip" as const, type: "Excursion", id: "egypt:excursion:short-visit", departure_base: cairo, destinations: [cairo], transport_mode: "bus", travel_hours_each_way: 3.5, exception_code: "F04", exception_justification: "Justificativa", effective_visit_hours: 2 };
+    const codes = validateDomain(valid([baseGroup, withoutF04, shortVisit])).map(x => x.code);
     expect(codes).toContain("excursion-long-duration-exception");
     expect(codes).toContain("excursion-f04-insufficient-visit");
   });

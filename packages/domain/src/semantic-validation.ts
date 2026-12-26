@@ -522,7 +522,7 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
   const manifestMedia = asArray(manifest.media_refs).map(asReference).filter((value): value is TypedReference => Boolean(value));
   const manifestMediaKeys = new Set(manifestMedia.map((reference) => `${reference.scope}:${reference.id}`));
   const hasConcreteValue = (value: unknown): value is string =>
-    typeof value === "string" && value.trim().length > 0 && !/^\\s*\\[.*\\]\\s*$/.test(value);
+    typeof value === "string" && value.trim().length > 0 && !/^\s*\[.*\]\s*$/.test(value);
   for (const usage of records.filter((record) => record.type === "MediaUsage")) {
     const path = `records[${usage.id}]`;
     const key = `${usage.scope}:${usage.id}`;
