@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trip-planner.local/schemas/domain/visit-group.schema.json",
+  "title": "VisitGroup",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "group_type", "title", "places"],
+  "properties": {
+    "id": { "$ref": "../common/id.schema.json" },
+    "type": { "const": "VisitGroup" },
+    "group_type": { "enum": ["base", "itinerary_circuit", "regional_group", "independent_overnight", "day_trip", "passage_stop", "transit_connection"] },
+    "title": { "type": "string", "minLength": 1 },
+    "places": { "type": "array", "items": { "$ref": "../common/reference.schema.json" } },
+    "start_date": { "type": "string", "format": "date" },
+    "end_date": { "type": "string", "format": "date" },
+    "overnight_count": { "type": "integer", "minimum": 0 },
+    "parent_group": { "$ref": "../common/reference.schema.json" },
+    "notes": { "type": "string" }
+  }
+}
