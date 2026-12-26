@@ -157,7 +157,7 @@ body {
 .site-title, .site-title:visited { color: var(--ds-semantic-color-text-primary); font-weight: 700; letter-spacing: -.035em; }
 .site-nav .page-link { color: var(--ds-semantic-color-text-secondary); }
 .page-content { padding-top: 2.5rem; padding-bottom: 4rem; }
-h1, h2, h3, h4, h5 { color: var(--ds-semantic-color-text-primary); letter-spacing: -.025em; line-height: 1.22; }
+h1, h2, h3, h4, h5 { color: var(--ds-semantic-color-text-primary); letter-spacing: normal; line-height: 1.22; }
 h2 { margin-top: 2.7rem; padding-bottom: .55rem; border-bottom: 1px solid var(--ds-semantic-color-border-subtle); }
 a { color: var(--ds-semantic-color-accent-strong); text-decoration: underline; text-underline-offset: .18em; text-decoration-thickness: .08em; }
 a:hover { color: var(--ds-semantic-color-accent); }
@@ -181,7 +181,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   letter-spacing: .13em;
   text-transform: uppercase;
 }
-.home-hero h1 { max-width: 13ch; margin: 0 0 1.1rem; font-family: var(--ds-semantic-font-family-display); font-size: clamp(2.75rem, 4.8vw, 4.6rem); font-weight: 750; letter-spacing: -.045em; line-height: 1.04; }
+.home-hero h1 { max-width: 13ch; margin: 0 0 1.1rem; font-family: var(--ds-semantic-font-family-display); font-size: clamp(2.75rem, 4.8vw, 4.6rem); font-weight: 750; letter-spacing: normal; line-height: 1.04; }
 .home-hero__lead { max-width: 49ch; margin-bottom: 0; color: var(--ds-semantic-color-text-secondary); font-size: 1.08rem; line-height: 1.7; }
 .home-hero__actions { display: flex; flex-wrap: wrap; gap: .8rem 1.2rem; align-items: center; margin-top: 1.6rem; }
 .atlas-button {
@@ -619,7 +619,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 .trip-gallery__item figcaption strong { font-family: var(--ds-semantic-font-family-display); font-size: 1.05rem; }
 .trip-gallery__item figcaption small { font-size: var(--ds-semantic-font-size-xs); opacity: .92; }
 .trip-gallery__item figcaption a { color: white; text-decoration: underline; }
-.experience-region { margin: 2.6rem 0 1.15rem; padding: .25rem 0 .55rem .9rem; border-left: 4px solid var(--ds-semantic-color-accent); border-bottom: 1px solid var(--ds-semantic-color-border-subtle); font-family: var(--ds-semantic-font-family-display); font-size: clamp(1.55rem, 2.8vw, 2rem); font-weight: 650; letter-spacing: -.025em; line-height: var(--ds-semantic-line-height-tight); }
+.experience-region { margin: 2.6rem 0 1.15rem; padding: .25rem 0 .55rem .9rem; border-left: 4px solid var(--ds-semantic-color-accent); border-bottom: 1px solid var(--ds-semantic-color-border-subtle); font-family: var(--ds-semantic-font-family-display); font-size: clamp(1.55rem, 2.8vw, 2rem); font-weight: 650; letter-spacing: normal; line-height: var(--ds-semantic-line-height-tight); }
 
 @media (max-width: 640px) {
   .trip-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(125px, 1fr)); min-height: 0; gap: .45rem; }
@@ -693,7 +693,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   font-size: clamp(3rem, 6vw, 5.1rem);
   font-weight: var(--ds-semantic-font-weight-medium);
   line-height: 1.02;
-  letter-spacing: -.045em;
+  letter-spacing: normal;
 }
 .trip-hero__subtitle {
   max-width: 68ch;
@@ -703,7 +703,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   font-size: clamp(1.15rem, 2vw, 1.55rem);
   font-weight: var(--ds-semantic-font-weight-medium);
   line-height: 1.4;
-  letter-spacing: -.015em;
+  letter-spacing: normal;
 }
 .trip-hero__summary { max-width: 68ch; margin: 0; color: #52615c; font-size: clamp(1.05rem, 1.6vw, 1.25rem); line-height: 1.65; }
 .trip-hero__status { margin: 1rem 0 0; }
@@ -1436,7 +1436,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   font-size: var(--ds-semantic-font-size-heading-section);
   font-weight: var(--ds-semantic-font-weight-semibold);
   line-height: var(--ds-semantic-line-height-tight);
-  letter-spacing: -.025em;
+  letter-spacing: normal;
   text-transform: none;
 }
 .trip-content > h4 + p,
@@ -1451,7 +1451,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   font-size: var(--ds-semantic-font-size-heading-subsection);
   font-weight: var(--ds-semantic-font-weight-semibold);
   line-height: var(--ds-semantic-line-height-tight);
-  letter-spacing: -.015em;
+  letter-spacing: normal;
   text-transform: none;
 }
 @media (max-width: 640px) {
@@ -2393,7 +2393,7 @@ blockquote, .site-footer, .site-footer p, .site-footer li, .site-footer .p-name 
   font-family: var(--ds-semantic-font-family-display);
   font-size: clamp(1.8rem, 3vw, 2.35rem);
   font-weight: var(--ds-semantic-font-weight-bold);
-  letter-spacing: -.035em;
+  letter-spacing: normal;
   line-height: var(--ds-semantic-line-height-tight);
 }
 .catalog-heading p:not(.section-eyebrow) {
@@ -2489,7 +2489,7 @@ blockquote, .site-footer, .site-footer p, .site-footer li, .site-footer .p-name 
 .trip-card__body h3 {
   margin: var(--ds-semantic-space-xs) 0 var(--ds-semantic-space-sm);
   font-size: 1.35rem;
-  letter-spacing: -.025em;
+  letter-spacing: normal;
 }
 .trip-card__context {
   margin: 0 0 var(--ds-semantic-space-sm);
