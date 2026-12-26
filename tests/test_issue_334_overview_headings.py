@@ -30,21 +30,25 @@ class TripOverviewHeadingTests(unittest.TestCase):
         self.assertNotIn("#### Época recomendada e comparativo sazonal", self.egypt)
         self.assertNotIn("#### Viabilidade, rota e duração", self.egypt)
 
-    def test_morocco_period_is_preserved_without_an_empty_overview_section(self):
+    def test_morocco_has_no_loose_period_note_before_its_route_overview(self):
         period = "**Período principal:** outono de 2027, preferencialmente outubro. **Alternativa:** abril–maio de 2027. Não há vantagem de preço comprovada."
         self.assertNotIn("## Visão geral da viagem", self.morocco)
         self.assertNotIn("### Época recomendada", self.morocco)
-        self.assertIn(period, self.morocco)
-        self.assertLess(self.morocco.index(period), self.morocco.index("## Cidades-base e circuito"))
+        self.assertNotIn(period, self.morocco)
+        self.assertIn("## Cidades-base e circuito", self.morocco)
 
-    def test_grouping_heading_reflects_real_route_types(self):
-        self.assertIn("## Roteiro por cidade-base", self.egypt)
+    def test_grouping_headings_reflect_route_types_with_consistent_naming(self):
+        self.assertIn("## Cidades-base", self.egypt)
+        self.assertNotIn("## Cidades-base e circuito", self.egypt)
         self.assertIn("## Cidades-base e circuito", self.morocco)
 
     def test_editorial_skill_defines_functional_not_literal_heading_parity(self):
         self.assertIn("A visão geral não exige um H2 próprio em todos os roteiros.", self.skill)
         self.assertIn("Não criar o subtítulo “Decidir se vale a pena” como contêiner genérico.", self.skill)
-        self.assertIn("Não impor igualdade literal entre destinos", self.skill)
+        self.assertIn("“Cidades-base” quando a rota principal tiver apenas cidades-base", self.skill)
+        self.assertIn("“Cidades-base e circuito” quando combinar cidades-base e circuito itinerante", self.skill)
+        self.assertIn("Não impor a expressão “e circuito” quando não houver circuito", self.skill)
+        self.assertNotIn("Não impor igualdade literal entre destinos", self.skill)
 
 
 if __name__ == "__main__":
