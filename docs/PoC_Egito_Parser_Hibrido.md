@@ -1,6 +1,6 @@
 # Implementação do parser híbrido — PoC
 
-**Versão:** 0.3 — substituição do scanner artesanal por Unified/remark/rehype  
+**Versão:** 0.4 — regressões sintéticas ampliadas e hierarquia de headings corrigida  
 **Base:** PR #407 (parser artesanal, mantido apenas como histórico nesta branch).
 
 ## Pipeline adotada
@@ -21,6 +21,18 @@ A árvore sintática agora deriva de MDAST/HAST. Tabelas expõem linhas/células
 ## Validação
 
 O workflow desta PR instala as dependências no GitHub Actions, gera e versiona o lockfile npm, executa `npm ci`, TypeScript e Vitest. Os testes usam somente a fixture sintética e strings criadas em memória. Nenhum roteiro real é carregado. `trips/egito.md` permanece fora do escopo e somente leitura.
+
+## Regressões sintéticas adicionais — v0.4
+
+A bateria sintética foi ampliada para validar:
+- offsets UTF-8 em conteúdo com acentos e emoji, além de recortes brutos de parágrafos;
+- texto de headings com formatação inline, como ênfase;
+- hierarquia de headings, incluindo headings de níveis diferentes e a distinção entre ancestrais e o próprio heading;
+- recursos GFM adicionais: task lists, autolinks, strikethrough e links por referência.
+
+A IR agora deriva o texto dos headings recursivamente da árvore HAST. O campo `headingAncestors` contém apenas os headings ancestrais; o heading corrente não é incluído no próprio campo. A hierarquia é truncada corretamente quando um novo heading sobe de nível.
+
+**Evidência no runner isolado:** `npm ci`, `npm run typecheck` e `npm test` aprovados; 8 arquivos de teste e 127 testes aprovados. O workflow temporário de validação sintética foi removido depois da execução. Nenhuma PR foi aberta nesta etapa, pois os workflows de PR atualmente configurados no repositório também executam validações gerais que percorrem os roteiros reais; a abertura requer uma decisão sobre essa automação para não repetir processamento incidental da fonte protegida.
 
 ## Limitações a verificar
 
