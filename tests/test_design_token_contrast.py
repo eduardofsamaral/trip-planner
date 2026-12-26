@@ -186,7 +186,7 @@ def test_contrast_pairs_resolve_through_semantic_tokens_to_primitive_values():
 
 def _selector_block(scss, selector):
     match = re.search(
-        re.escape(selector) + r"\\s*\\{(?P<body>[^{}]*)\\}", scss
+        re.escape(selector) + r"\s*\{(?P<body>[^{}]*)\}", scss
     )
     assert match, f"Missing component rule: {selector}"
     return match.group("body")
@@ -218,10 +218,10 @@ def test_focus_contrast_tokens_remain_in_visible_focus_rules():
     scss = SCSS_PATH.read_text(encoding="utf-8")
     focus_rules = [
         body
-        for selector, body in re.findall(r"([^{}]+)\\{([^{}]*)\\}", scss)
+        for selector, body in re.findall(r"([^{}]+)\{([^{}]*)\}", scss)
         if ":focus-visible" in selector
     ]
-    combined = "\\n".join(focus_rules)
+    combined = "\n".join(focus_rules)
     assert focus_rules, "Visible keyboard focus rules must remain present"
     assert "var(--ds-semantic-color-accent)" in combined
     assert "var(--ds-semantic-color-accent-strong)" in combined
