@@ -278,6 +278,29 @@ describe("validateDomain — negative semantic cases", () => {
     expect(validateDomain(valid([circuit])).map(x => x.code)).toContain("circuit-without-stages");
   });
 
+
+  it("blocks planned days outside the trip window", () => {
+    const day = { scope: "trip" as const, type: "DayPlan", id: "egypt:day:outside", day_number: 17, local_date: "2027-10-17" };
+    expect(validateDomain(valid([day])).map(x => x.code)).toContain("day-after-trip-window");
+  });
+
+  it("blocks current evidence whose reconfirmation deadline has passed", () => {
+    const evidence = { scope: "trip" as const, type: "Evidence", id: "egypt:evidence:reconfirm", status: "current", reconfirm_before: "2026-01-01" };
+    expect(validateDomain(valid([evidence]), "2026-12-26").map(x => x.code)).toContain("evidence-reconfirmation-overdue");
+  });
+
+  it("blocks cycles in decision supersession history", () => {
+    const subject = base("egypt:visit-group:cairo", "base");
+    const a = { scope: "trip" as const, type: "Decision", id: "egypt:decision:a", subject: { scope: "trip" as const, type: "VisitGroup", id: subject.id }, decision: "A", decided_at: "2026-01-01T00:00:00Z", status: "active", supersedes_decision: { scope: "trip" as const, type: "Decision", id: "egypt:decision:b" } };
+    const b = { scope: "trip" as const, type: "Decision", id: "egypt:decision:b", subject: { scope: "trip" as const, type: "VisitGroup", id: subject.id }, decision: "B", decided_at: "2025-01-01T00:00:00Z", status: "superseded", supersedes_decision: { scope: "trip" as const, type: "Decision", id: "egypt:decision:a" } };
+    expect(validateDomain(valid([subject, a, b])).map(x => x.code)).toContain("decision-supersession-cycle");
+  });
+
+  it("warns when a transport crosses local dates without overnight classification", () => {
+    const leg = { scope: "trip" as const, type: "TransportLeg", id: "egypt:transport-leg:cross-date", mode: "train", from: rec, to: cairo, departure_local: "2027-10-02T22:00:00+02:00", arrival_local: "2027-10-03T06:00:00+02:00" };
+    expect(validateDomain(valid([leg])).map(x => x.code)).toContain("transport-crosses-date");
+  });
+
   it("blocks F04 without access rationale", () => {
     const parent = base("egypt:visit-group:base", "base");
     const trip = { ...base("egypt:visit-group:remote", "day_trip"), parent_group: { scope: "trip" as const, type: "VisitGroup", id: parent.id }, travel_hours_each_way: 3.5, exception_justification: "F04", effective_visit_hours: 4 };
