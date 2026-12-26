@@ -6,7 +6,7 @@ permalink: /metodo/sistema-de-design/
 
 # Skill — Sistema de Design
 
-**Versão:** 2.9  
+**Versão:** 3.0  
 **Projeto:** Planejador de Viagens  
 **Escopo:** governança da linguagem visual, tokens, temas, componentes visuais e validação da interface publicada.
 
@@ -125,7 +125,7 @@ Não codificar nomes de temas nos tokens semânticos. Não criar token cujo nome
 A tipografia deve ser definida por função e hierarquia, não por ajustes arbitrários em cada seletor.
 
 - Na implementação atual, `--ds-semantic-font-family-display` representa Manrope para títulos editoriais e destaques, e `--ds-semantic-font-family-body` representa a família funcional sem serifa para corpo, interface e informação operacional.
-- Os prefixos `--atlas-*` são nomes existentes da implementação, não a nomenclatura-alvo da arquitetura. A migração deverá mapear esses valores para tokens `--ds-*` conforme sua função, sem renomeação automática nem aliases redundantes.
+- Os prefixos `--atlas-*` pertencem à nomenclatura histórica da implementação, não à nomenclatura-alvo. A migração geral de tokens aprovada na Issue #228 foi concluída nos Lotes A–E (#238–#242). Não tratar a issue encerrada como tarefa de migração ainda pendente; referências históricas ou residuais devem ser avaliadas no escopo concreto em que forem encontradas, sem renomeação automática nem aliases redundantes.
 - Escalas de tamanho, pesos e entrelinhas devem ser centralizados quando houver intenção recorrente.
 - Tamanhos fluidos e dimensões tipográficas intrínsecas de um componente podem permanecer locais quando justificadas.
 - Não criar tokens para cada combinação isolada de peso e tamanho.
@@ -540,3 +540,8 @@ Não reutilizar o componente de tag para Chips, Indicators ou Alerts: cada um co
 - Tracking negativo não é permitido em componentes editoriais. Sua introdução exige justificativa visual documentada, escopo estritamente local e revisão explícita.
 - Exceções legadas atualmente preservadas após revisão: `.site-title` (wordmark/nome do Atlas, identidade do cabeçalho) e `.overview-stat strong` (dígitos de destaque; requer validação visual específica antes de eventual remoção). Não propagar essas exceções a outros componentes nem convertê-las em tokens globais.
 - Mudanças de tipografia devem ser validadas em desktop, tablet, mobile e mobile estreito, verificando quebras, colisões, legibilidade e paridade entre roteiros-piloto.
+
+
+## Histórico de revisão
+
+- **3.0 — 26/12/2026:** atualiza a referência à migração de tokens para refletir a conclusão dos Lotes A–E e elimina a orientação em tempo futuro que mantinha a Issue #228 artificialmente aberta.
