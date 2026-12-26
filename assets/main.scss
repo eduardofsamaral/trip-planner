@@ -1134,7 +1134,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 /* Restaurantes: estrutura e estilos próprios; apenas tokens semânticos são compartilhados. */
 .restaurant-card--compact { margin: .8rem 0 1rem; }
 .restaurant-card--compact .restaurant-card__header { display: flex; align-items: center; justify-content: space-between; gap: var(--ds-semantic-space-lg); margin-bottom: .65rem; padding-bottom: .6rem; border-bottom: 1px solid var(--ds-semantic-color-border-subtle); }
-.restaurant-card--compact .restaurant-card__title { margin: 0; color: var(--ds-semantic-color-accent-strong); font-family: var(--ds-semantic-font-family-display); font-size: clamp(1.2rem, 1.9vw, 1.55rem); line-height: var(--ds-semantic-line-height-tight); }
+.restaurant-card--compact .restaurant-card__title { margin: 0; color: var(--ds-semantic-color-accent-strong); font-family: var(--ds-semantic-font-family-display); font-size: clamp(1.2rem, 1.9vw, 1.55rem); line-height: var(--ds-semantic-line-height-tight); letter-spacing: normal; }
 .restaurant-card--compact .restaurant-card__eyebrow { margin: 0 0 .35rem; color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-extrabold); letter-spacing: .09em; text-transform: uppercase; }
 .restaurant-card--compact .restaurant-card__restaurant-overview { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); align-items: start; gap: var(--ds-semantic-space-lg); margin: .25rem 0 0; }
 .restaurant-card--compact .restaurant-card__photo { width: 100%; max-width: 400px; aspect-ratio: 13 / 8; margin: 0; overflow: hidden; border-radius: var(--ds-semantic-radius-md); background: var(--ds-semantic-color-surface-soft); }
