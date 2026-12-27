@@ -36,7 +36,10 @@ describe("Egypt committed canonical artifacts", () => {
 
     const loaded = loadTripDataset({
       manifestYaml: readFileSync(canonicalPath("manifest.yaml"), "utf8"),
-      sharedAggregateYamls: [readFileSync(canonicalPath("shared.yaml"), "utf8")],
+      sharedAggregateYamls: [
+        readFileSync(canonicalPath("shared.yaml"), "utf8"),
+        readFileSync(canonicalPath("shared-editorial.yaml"), "utf8"),
+      ],
       aggregateYamls: [readFileSync(canonicalPath("trip.yaml"), "utf8"), readFileSync(canonicalPath("domain.yaml"), "utf8")],
     });
     const blocking = loaded.issues.filter((issue) => issue.severity === "blocking");
@@ -45,7 +48,7 @@ describe("Egypt committed canonical artifacts", () => {
     expect(loaded.dataset?.records.filter((record) => record.type === "DayPlan")).toHaveLength(16);
     expect(loaded.dataset?.records.filter((record) => record.type === "TransportLeg")).toHaveLength(2);
     const budgetItems = loaded.dataset?.records.filter((record) => record.type === "BudgetItem") ?? [];
-    expect(budgetItems.filter((record) => record.category === "trip_total")).toHaveLength(1);
+    expect(budgetItems.filter((record) => record.id === "egypt-2027:budget:trip-total")).toHaveLength(1);
     const publishedBudgetIds = [
       "egypt-2027:budget:trip-total",
       "egypt-2027:budget:giza-plateau-admission",
