@@ -35,6 +35,10 @@ operations:
     description: Preparação tradicional fictícia para teste.
     ingredients: [grão sintético, ervas]
     allergens: [gluten]
+    where_to_find:
+      - scope: trip
+        type: Restaurant
+        id: synthetic-rich:restaurant:beta
     meal_period: dinner
   transport:
     first_leg:
