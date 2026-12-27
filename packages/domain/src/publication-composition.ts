@@ -71,7 +71,7 @@ export interface PublicationDayPlan {
   kind: string;
   base?: PublicationPlace;
   overnightPlace?: PublicationPlace;
-  entries: PublicationActivity[];
+  entries: PublicationDayEntry[];
   notes?: string;
 }
 
