@@ -3,7 +3,7 @@
   "trip_id": "morocco-2027",
   "scope": "editorial",
   "inventory_status": "incomplete",
-  "inventory_note": "As 4 fichas CityEditorial, 16 AttractionEditorial, 2 FoodEditorial e 1 RestaurantEditorial foram migradas com referências tipadas, mídias e proveniência. Permanecem pendentes a ficha estruturada do bate-volta Meknes/Volubilis e as quatro fichas de orientação territorial de hospedagem. Narrativas transversais, voos, vistos, orçamento detalhado, transportes locais, contatos e preparação ainda exigem conciliação operacional; o inventário global não está completo.",
+  "inventory_note": "As 4 fichas CityEditorial, 16 AttractionEditorial, 2 FoodEditorial e 1 RestaurantEditorial foram migradas com referências tipadas, mídias e proveniência. Permanecem pendentes a ficha estruturada do bate-volta Meknes/Volubilis e as quatro fichas de orientação territorial de hospedagem. Voos, vistos, orçamento detalhado, transportes do circuito e confirmação de conexões ferroviárias, contatos e preparação ainda exigem conciliação operacional; o inventário global não está completo.",
   "sections": [
     {
       "id": "city-context",
@@ -19,7 +19,7 @@
           "reference": {
             "scope": "trip",
             "type": "CityEditorial",
-            "id": "morocco-2027:editorial:city:marrakech"
+            "id": "morocco-2027:editorial:city-marrakech"
           },
           "source": {
             "path": "trips/marrocos.md",
@@ -35,7 +35,7 @@
           "reference": {
             "scope": "trip",
             "type": "CityEditorial",
-            "id": "morocco-2027:editorial:city:fez"
+            "id": "morocco-2027:editorial:city-fez"
           },
           "source": {
             "path": "trips/marrocos.md",
@@ -51,7 +51,7 @@
           "reference": {
             "scope": "trip",
             "type": "CityEditorial",
-            "id": "morocco-2027:editorial:city:rabat"
+            "id": "morocco-2027:editorial:city-rabat"
           },
           "source": {
             "path": "trips/marrocos.md",
@@ -67,7 +67,7 @@
           "reference": {
             "scope": "trip",
             "type": "CityEditorial",
-            "id": "morocco-2027:editorial:city:casablanca"
+            "id": "morocco-2027:editorial:city-casablanca"
           },
           "source": {
             "path": "trips/marrocos.md",
@@ -91,7 +91,7 @@
           "reference": {
             "scope": "trip",
             "type": "AttractionEditorial",
-            "id": "morocco-2027:editorial:attraction:madraca-ben-youssef"
+            "id": "morocco-2027:editorial:attraction-madraca-ben-youssef"
           },
           "source": {
             "path": "trips/marrocos.md",
@@ -107,7 +107,7 @@
           "reference": {
             "scope": "trip",
             "type": "AttractionEditorial",
-            "id": "morocco-2027:editorial:attraction:palacio-bahia"
+            "id": "morocco-2027:editorial:attraction-palacio-bahia"
           },
           "source": {
             "path": "trips/marrocos.md",
@@ -123,7 +123,7 @@
           "reference": {
             "scope": "trip",
             "type": "AttractionEditorial",
-            "id": "morocco-2027:editorial:attraction:palacio-el-badi"
+            "id": "morocco-2027:editorial:attraction-palacio-el-badi"
           },
           "source": {
             "path": "trips/marrocos.md",
@@ -139,7 +139,7 @@
           "reference": {
             "scope": "trip",
             "type": "AttractionEditorial",
-            "id": "morocco-2027:editorial:attraction:tumulos-saadianos"
+            "id": "morocco-2027:editorial:attraction-tumulos-saadianos"
           },
           "source": {
             "path": "trips/marrocos.md",
@@ -155,7 +155,7 @@
           "reference": {
             "scope": "trip",
             "type": "AttractionEditorial",
-            "id": "morocco-2027:editorial:attraction:jardim-majorelle"
+            "id": "morocco-2027:editorial:attraction-jardim-majorelle"
           },
           "source": {
             "path": "trips/marrocos.md",
@@ -171,7 +171,7 @@
           "reference": {
             "scope": "trip",
             "type": "AttractionEditorial",
-            "id": "morocco-2027:editorial:attraction:dunas-de-erg-chebbi"
+            "id": "morocco-2027:editorial:attraction-dunas-de-erg-chebbi"
           },
           "source": {
             "path": "trips/marrocos.md",
@@ -187,7 +187,7 @@
           "reference": {
             "scope": "trip",
             "type": "AttractionEditorial",
-            "id": "morocco-2027:editorial:attraction:madraca-al-attarine"
+            "id": "morocco-2027:editorial:attraction-madraca-al-attarine"
           },
           "source": {
             "path": "trips/marrocos.md",
@@ -203,7 +203,7 @@
           "reference": {
             "scope": "trip",
             "type": "AttractionEditorial",
-            "id": "morocco-2027:editorial:attraction:medina-de-fez-el-bali"
+            "id": "morocco-2027:editorial:attraction-medina-de-fez-el-bali"
           },
           "source": {
             "path": "trips/marrocos.md",
@@ -219,7 +219,7 @@
           "reference": {
             "scope": "trip",
             "type": "AttractionEditorial",
-            "id": "morocco-2027:editorial:attraction:museu-al-batha-de-artes-islamicas"
+            "id": "morocco-2027:editorial:attraction-museu-al-batha-de-artes-islamicas"
           },
           "source": {
             "path": "trips/marrocos.md",
@@ -235,7 +235,7 @@
           "reference": {
             "scope": "trip",
             "type": "AttractionEditorial",
-            "id": "morocco-2027:editorial:attraction:madraca-bou-inania"
+            "id": "morocco-2027:editorial:attraction-madraca-bou-inania"
           },
           "source": {
             "path": "trips/marrocos.md",
@@ -251,7 +251,7 @@
           "reference": {
             "scope": "trip",
             "type": "AttractionEditorial",
-            "id": "morocco-2027:editorial:attraction:curtumes-chouara"
+            "id": "morocco-2027:editorial:attraction-curtumes-chouara"
           },
           "source": {
             "path": "trips/marrocos.md",
@@ -267,7 +267,7 @@
           "reference": {
             "scope": "trip",
             "type": "AttractionEditorial",
-            "id": "morocco-2027:editorial:attraction:torre-hassan-e-mausoleu-de-mohammed-v"
+            "id": "morocco-2027:editorial:attraction-torre-hassan-e-mausoleu-de-mohammed-v"
           },
           "source": {
             "path": "trips/marrocos.md",
@@ -283,7 +283,7 @@
           "reference": {
             "scope": "trip",
             "type": "AttractionEditorial",
-            "id": "morocco-2027:editorial:attraction:chellah-sitio-arqueologico-de-rabat"
+            "id": "morocco-2027:editorial:attraction-chellah-sitio-arqueologico-de-rabat"
           },
           "source": {
             "path": "trips/marrocos.md",
@@ -299,7 +299,7 @@
           "reference": {
             "scope": "trip",
             "type": "AttractionEditorial",
-            "id": "morocco-2027:editorial:attraction:kasbah-dos-oudaias"
+            "id": "morocco-2027:editorial:attraction-kasbah-dos-oudaias"
           },
           "source": {
             "path": "trips/marrocos.md",
@@ -315,7 +315,7 @@
           "reference": {
             "scope": "trip",
             "type": "AttractionEditorial",
-            "id": "morocco-2027:editorial:attraction:mesquita-hassan-ii"
+            "id": "morocco-2027:editorial:attraction-mesquita-hassan-ii"
           },
           "source": {
             "path": "trips/marrocos.md",
@@ -331,7 +331,7 @@
           "reference": {
             "scope": "trip",
             "type": "AttractionEditorial",
-            "id": "morocco-2027:editorial:attraction:arquitetura-art-deco-e-centro-historico"
+            "id": "morocco-2027:editorial:attraction-arquitetura-art-deco-e-centro-historico"
           },
           "source": {
             "path": "trips/marrocos.md",
@@ -366,7 +366,7 @@
           "reference": {
             "scope": "trip",
             "type": "FoodEditorial",
-            "id": "morocco-2027:editorial:food:tajine"
+            "id": "morocco-2027:editorial:food-tajine"
           },
           "source": {
             "path": "trips/marrocos.md",
@@ -382,7 +382,7 @@
           "reference": {
             "scope": "trip",
             "type": "FoodEditorial",
-            "id": "morocco-2027:editorial:food:cha-marroquino-de-hortela"
+            "id": "morocco-2027:editorial:food-cha-marroquino-de-hortela"
           },
           "source": {
             "path": "trips/marrocos.md",
@@ -406,7 +406,7 @@
           "reference": {
             "scope": "trip",
             "type": "RestaurantEditorial",
-            "id": "morocco-2027:editorial:restaurant:restaurant-argana"
+            "id": "morocco-2027:editorial:restaurant-restaurant-argana"
           },
           "source": {
             "path": "trips/marrocos.md",

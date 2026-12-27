@@ -3,7 +3,7 @@
   "trip_id": "morocco-2027",
   "records": [
     {
-      "id": "morocco-2027:editorial:city:marrakech",
+      "id": "morocco-2027:editorial:city-marrakech",
       "type": "CityEditorial",
       "title": "Marrakech",
       "summary": "Entre os souks, os pátios dos palácios, os jardins e a energia da medina, Marrakech revela uma das faces mais vibrantes do Marrocos, marcada pela arquitetura, pela cultura e pela gastronomia.",
@@ -20,11 +20,32 @@
         }
       ],
       "sections": {
-        "route_role": "Entre os souks, os pátios dos palácios, os jardins e a energia da medina, Marrakech revela uma das faces mais vibrantes do Marrocos, marcada pela arquitetura, pela cultura e pela gastronomia. Base turística de 3 noites."
-      }
+        "route_role": "Entre os souks, os pátios dos palácios, os jardins e a energia da medina, Marrakech revela uma das faces mais vibrantes do Marrocos, marcada pela arquitetura, pela cultura e pela gastronomia. Base turística de 3 noites.",
+        "profile": "três noites como base de entrada para a medina, os souks, Jemaa el-Fna, palácios e jardins. A estadia também prepara a transição para a travessia itinerante do Alto Atlas e do Saara.",
+        "arrival_and_mobility": "a chegada internacional está planejada pelo aeroporto de Marrakech (RAK). No centro histórico, a circulação é principalmente a pé; veículos não alcançam muitas ruas internas da medina. Confirmar com a hospedagem o ponto de desembarque, a distância real com bagagem e eventual encontro/apoio para chegar ao riad.",
+        "local_transport": [
+          "🚶Marrakech — circulação urbana e chegada",
+          "Mobilidade dentro da cidade-base",
+          "Caminhada na medina",
+          "Souks, Jemaa el-Fna e grande parte dos monumentos da medina devem ser organizados a pé. Ruas estreitas e áreas pedonais limitam a chegada de carros; confirmar com o riad o portão ou ponto de desembarque mais próximo e o apoio com bagagem.",
+          "Ônibus urbano",
+          "A rede Marrakech Mobilité atende deslocamentos urbanos: a tarifa publicada é 4 MAD por viagem. A linha 19 liga o aeroporto ao centro por 30 MAD, a cada 20 minutos, das 6h às 21h30. Reconfirmar horários e tarifas antes da viagem; não presumir que o ônibus deixe o viajante na porta da hospedagem.",
+          "Petit taxi autorizado ou transfer do alojamento",
+          "Usar para aeroporto, estação ferroviária, Guéliz, Jardim Majorelle e outros pontos fora da medina. O portal turístico publica 70 MAD de dia e 100 MAD à noite para a ligação aeroporto–centro; confirmar tarifa aplicável, taxímetro e ponto de encontro no embarque.",
+          "Comparação prática: medina a pé = menor custo e melhor acesso às atrações, mas esforço maior e sem acesso para malas; ônibus = 4 MAD por viagem e linha 19 do aeroporto a cada 20 min (06h–21h30; 30 MAD), econômico, porém com caminhada final; táxi = 70 MAD de dia/100 MAD à noite entre aeroporto e centro, mais confortável com bagagem, sujeito a trânsito e confirmação do ponto. Para chegada com malas, priorizar transfer combinado com o riad ou táxi oficial.",
+          "Fontes: Visit Marrakech — Transport (https://www.visitmarrakech.com/en/transport) (rede urbana e ligação do aeroporto); consultar novamente antes da viagem."
+        ]
+      },
+      "evidence_refs": [
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "morocco-2027:evidence:transport-marrakech"
+        }
+      ]
     },
     {
-      "id": "morocco-2027:editorial:city:fez",
+      "id": "morocco-2027:editorial:city-fez",
       "type": "CityEditorial",
       "title": "Fez",
       "summary": "Entre os labirintos de Fez el-Bali, as madraças históricas, os ofícios artesanais e os aromas da cozinha tradicional, Fez revela uma das expressões culturais mais marcantes do Marrocos.",
@@ -41,11 +62,32 @@
         }
       ],
       "sections": {
-        "route_role": "Entre os labirintos de Fez el-Bali, as madraças históricas, os ofícios artesanais e os aromas da cozinha tradicional, Fez revela uma das expressões culturais mais marcantes do Marrocos. Base turística de 4 noites."
-      }
+        "route_role": "Entre os labirintos de Fez el-Bali, as madraças históricas, os ofícios artesanais e os aromas da cozinha tradicional, Fez revela uma das expressões culturais mais marcantes do Marrocos. Base turística de 4 noites.",
+        "profile": "quatro noites como base cultural para explorar a medina histórica e organizar o bate-volta principal a Meknes. Volubilis permanece uma extensão opcional, condicionada ao interesse e à confirmação do transporte rural de ida e volta.",
+        "arrival_and_mobility": "Fez é alcançada ao final do circuito Atlas–Saara; o dia de chegada deve permanecer dedicado ao check-in e descanso, sem atração ou trem programado. Na medina, priorizar deslocamentos a pé e hospedagem com acesso razoável por portão e ponto de táxi; verificar ladeiras, escadarias, piso irregular e apoio com bagagem.",
+        "local_transport": [
+          "🚶Fez — medina e deslocamentos entre bairros",
+          "Mobilidade dentro da cidade-base",
+          "Caminhada na medina de Fez el-Bali",
+          "A medina é predominantemente pedonal, com ruas estreitas, escadarias e piso irregular. Organizar atrações por setor e identificar o portão mais próximo da hospedagem; um guia credenciado pode facilitar a orientação, mas não é obrigatório para circular.",
+          "Petit taxi vermelho",
+          "Útil para ligar a medina/portões a Fez el-Jdid, Mellah, Ville Nouvelle, estação ferroviária e outros pontos urbanos. Confirmar taxímetro ou preço antes de embarcar; táxis não entram nas ruas internas da medina.",
+          "Ônibus urbano",
+          "A rede atende a cidade, mas linhas, frequência e lotação precisam ser conferidas conforme o endereço e o horário. Não usar ônibus como premissa para cumprir visitas com horários rígidos sem verificar a ligação específica.",
+          "Comparação prática: caminhar é gratuito e adequado à medina, mas exige preparo físico, calçado firme e não funciona com malas; petit taxi é a alternativa mais prática entre bairros/portões, com preço a confirmar ou taxímetro; ônibus pode ser econômico, mas tarifa, linha e frequência precisam ser verificadas para cada trajeto. Com bagagem, combinar desembarque no portão e carregador oficial com o riad. Não há cotação porta a porta sem o endereço da hospedagem.",
+          "Fontes: Riad Jamai — Getting around Fez (https://www.riadjamai.com/en/organizing-your-trip/getting-around-fez/); MoroccoMuseum — Getting to and around Fez (https://www.moroccomuseum.com/en/guides-inspirations/fes-comment-venir-se-deplacer). Reconfirmar rotas e condições localmente."
+        ]
+      },
+      "evidence_refs": [
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "morocco-2027:evidence:transport-fez"
+        }
+      ]
     },
     {
-      "id": "morocco-2027:editorial:city:rabat",
+      "id": "morocco-2027:editorial:city-rabat",
       "type": "CityEditorial",
       "title": "Rabat",
       "summary": "Capital marroquina de amplas avenidas e jardins, Rabat combina patrimônio histórico, muralhas, kasbahs e uma relação singular com o Atlântico, em um ritmo distinto das antigas cidades imperiais.",
@@ -62,11 +104,33 @@
         }
       ],
       "sections": {
-        "route_role": "Capital marroquina de amplas avenidas e jardins, Rabat combina patrimônio histórico, muralhas, kasbahs e uma relação singular com o Atlântico, em um ritmo distinto das antigas cidades imperiais. Base turística de 3 noites."
-      }
+        "route_role": "Capital marroquina de amplas avenidas e jardins, Rabat combina patrimônio histórico, muralhas, kasbahs e uma relação singular com o Atlântico, em um ritmo distinto das antigas cidades imperiais. Base turística de 3 noites.",
+        "profile": "três noites como base própria para dividir o centro histórico, a Kasbah dos Oudaias e Chellah em dias distintos, sem concentrar visitas e deslocamento ferroviário no mesmo dia.",
+        "arrival_and_mobility": "a ligação prevista desde Fez é ferroviária (ONCF), com horários a confirmar. A escolha entre Rabat Ville e Rabat Agdal deve acompanhar a estação indicada no bilhete e o endereço efetivo da hospedagem. O tramway Rabat–Salé complementa caminhadas e táxis; a continuação para Casablanca também está prevista por trem.",
+        "local_transport": [
+          "🚊Rabat — centro, medina e eixo Rabat–Salé",
+          "Mobilidade dentro da cidade-base",
+          "Tramway Rabat–Salé",
+          "2 linhas · 43 estações · 27 km",
+          "Conecta os centros de Rabat e Salé e atende polos importantes, incluindo áreas administrativas, estações e serviços. A tarifa unitária publicada é 7 MAD, com validade de uma hora e possibilidade de transferência entre linhas; validar o bilhete em cada embarque e reconfirmar preço e operação.",
+          "Caminhada no centro e na medina",
+          "Kasbah dos Oudaias, Torre Hassan e Mausoléu de Mohammed V podem ser organizados por setores, conforme a localização do hotel e o ritmo do dia. Chellah fica fora do núcleo imediato; avaliar táxi ou transporte público para evitar caminhada longa sem necessidade.",
+          "Petit taxi",
+          "Útil para Chellah, deslocamentos com bagagem e pontos não próximos às estações do tram. Confirmar taxímetro/preço e o ponto exato de embarque e desembarque.",
+          "Comparação prática: tramway custa 7 MAD por viagem e permite transferência entre linhas por uma hora; é a opção previsível e econômica no eixo Rabat–Salé. Caminhada funciona para visitas agrupadas, mas Chellah e bagagem justificam táxi, cujo preço deve ser combinado/confirmado. Malas pequenas são permitidas no tram fora dos picos (07h–09h e 17h–19h), sem bloquear corredores; bagagem volumosa é proibida. Validar o bilhete em cada embarque. Sem endereço de hotel, não é possível calcular o porta a porta.",
+          "Fontes oficiais: Tramway Rabat–Salé — rede (https://www.tram-way.ma/en/who-we-are/); tarifas e validade (https://www.tram-way.ma/en/ticket-and-fines/); guia do usuário (https://www.tram-way.ma/en/tram-user-guide/). Consultadas em 18/12/2026; reconfirmar antes da viagem."
+        ]
+      },
+      "evidence_refs": [
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "morocco-2027:evidence:transport-rabat"
+        }
+      ]
     },
     {
-      "id": "morocco-2027:editorial:city:casablanca",
+      "id": "morocco-2027:editorial:city-casablanca",
       "type": "CityEditorial",
       "title": "Casablanca",
       "summary": "Entre a arquitetura art déco, a vida portuária e a monumental Mesquita Hassan II à beira do Atlântico, Casablanca apresenta a face mais cosmopolita e contemporânea do Marrocos.",
@@ -83,11 +147,33 @@
         }
       ],
       "sections": {
-        "route_role": "Entre a arquitetura art déco, a vida portuária e a monumental Mesquita Hassan II à beira do Atlântico, Casablanca apresenta a face mais cosmopolita e contemporânea do Marrocos. Base turística de 2 noites."
-      }
+        "route_role": "Entre a arquitetura art déco, a vida portuária e a monumental Mesquita Hassan II à beira do Atlântico, Casablanca apresenta a face mais cosmopolita e contemporânea do Marrocos. Base turística de 2 noites.",
+        "profile": "duas noites como base final, com tempo para a Mesquita Hassan II e o passeio Art Déco/centro histórico, além de margem antes do voo internacional de retorno por Casablanca (CMN).",
+        "arrival_and_mobility": "a chegada prevista é de trem desde Rabat. Tramway e busway atendem parte dos deslocamentos urbanos; petit taxi pode ser mais conveniente para a Mesquita Hassan II, a Corniche e trajetos com bagagem. O percurso Casa Voyageurs–aeroporto CMN deve ser planejado separadamente, com horários e margem de embarque reconfirmados.",
+        "local_transport": [
+          "🚊Casablanca — centro, Corniche e Mesquita Hassan II",
+          "Mobilidade dentro da cidade-base",
+          "Casatramway e Casabusway",
+          "4 linhas de tramway · 2 linhas de busway · 151 estações",
+          "O operador informa integração de tramway e busway com bilhete/rede comum e aplicativo para planejar trajetos, consultar horários e acompanhar o serviço. Conferir no mapa oficial quais estações atendem o hotel, o centro e os pontos de visita.",
+          "Caminhada por setores",
+          "Centro Art Déco, Place Mohammed V, Marché Central e bairros centrais podem ser agrupados conforme a hospedagem. A Corniche e a Mesquita Hassan II devem ser avaliadas como outro setor, sem presumir que todo o trajeto seja confortável a pé.",
+          "Petit taxi",
+          "Útil para a Mesquita Hassan II, Corniche, deslocamentos com bagagem e pontos afastados da rede. Confirmar taxímetro/preço e o local de retorno; prever trânsito nos horários de maior movimento.",
+          "Comparação prática: tramway/busway custa 8 MAD por viagem avulsa (ou 6 MAD com cartão recarregável, mais 15 MAD pelo cartão); há integração entre as quatro linhas de tram e duas de busway. É a alternativa econômica, com frequência variável por linha; o busway publica intervalo de 5min30 em pico. Caminhada atende setores próximos; petit taxi é mais confortável para Corniche, mesquita e malas, mas depende do trânsito e de preço confirmado. Malas volumosas devem ser avaliadas com o operador antes do embarque. Para o aeroporto CMN, o trem ONCF parte de Casa Voyageurs: cerca de 30 min de viagem, com serviço de referência entre 06h50 e 22h50 e tarifa consultada de 60 MAD/80 MAD (2ª/1ª classe). Somar acesso à estação, espera e margem para procedimentos; táxi/transfer é porta a porta, mas sujeito a trânsito. Reconfirmar horários e tarifas antes da viagem.",
+          "Fontes oficiais: Casatramway & Casabusway (https://www.casatramway.ma/); RATP Dev Casablanca — rede (https://www.ratpdev.com/fr/casablanca/). Consultadas em 18/12/2026; reconfirmar mapa, horários e bilhetagem antes da viagem."
+        ]
+      },
+      "evidence_refs": [
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "morocco-2027:evidence:transport-casablanca"
+        }
+      ]
     },
     {
-      "id": "morocco-2027:editorial:attraction:madraca-ben-youssef",
+      "id": "morocco-2027:editorial:attraction-madraca-ben-youssef",
       "type": "AttractionEditorial",
       "title": "Madraça Ben Youssef — Marrakech",
       "summary": "Um dos conjuntos arquitetônicos mais importantes da medina, com pátio central e antigas câmaras de estudantes.",
@@ -102,14 +188,14 @@
         {
           "scope": "trip",
           "type": "MediaUsage",
-          "id": "morocco-2027:media-usage:attraction:madraca-ben-youssef"
+          "id": "morocco-2027:media-usage:attraction-madraca-ben-youssef"
         }
       ],
       "evidence_refs": [
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:attraction:madraca-ben-youssef"
+          "id": "morocco-2027:evidence:attraction-madraca-ben-youssef"
         }
       ],
       "sections": {
@@ -131,7 +217,7 @@
       "classification": "must_see"
     },
     {
-      "id": "morocco-2027:editorial:attraction:palacio-bahia",
+      "id": "morocco-2027:editorial:attraction-palacio-bahia",
       "type": "AttractionEditorial",
       "title": "Palácio Bahia — Marrakech",
       "summary": "Conjunto palaciano de pátios e arquitetura marroquina, uma das visitas centrais da cidade; conferir horários e eventuais restrições.",
@@ -146,14 +232,14 @@
         {
           "scope": "trip",
           "type": "MediaUsage",
-          "id": "morocco-2027:media-usage:attraction:palacio-bahia"
+          "id": "morocco-2027:media-usage:attraction-palacio-bahia"
         }
       ],
       "evidence_refs": [
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:attraction:palacio-bahia"
+          "id": "morocco-2027:evidence:attraction-palacio-bahia"
         }
       ],
       "sections": {
@@ -175,7 +261,7 @@
       "classification": "must_see"
     },
     {
-      "id": "morocco-2027:editorial:attraction:palacio-el-badi",
+      "id": "morocco-2027:editorial:attraction-palacio-el-badi",
       "type": "AttractionEditorial",
       "title": "Palácio El Badi — Marrakech",
       "summary": "Grande complexo palaciano saadiano, hoje visitado como conjunto monumental de ruínas e pátios.",
@@ -190,14 +276,14 @@
         {
           "scope": "trip",
           "type": "MediaUsage",
-          "id": "morocco-2027:media-usage:attraction:palacio-el-badi"
+          "id": "morocco-2027:media-usage:attraction-palacio-el-badi"
         }
       ],
       "evidence_refs": [
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:attraction:palacio-el-badi"
+          "id": "morocco-2027:evidence:attraction-palacio-el-badi"
         }
       ],
       "sections": {
@@ -219,7 +305,7 @@
       "classification": "recommended"
     },
     {
-      "id": "morocco-2027:editorial:attraction:tumulos-saadianos",
+      "id": "morocco-2027:editorial:attraction-tumulos-saadianos",
       "type": "AttractionEditorial",
       "title": "Túmulos Saadianos — Marrakech",
       "summary": "Conjunto funerário da dinastia saadiana, reconhecido pela ornamentação das salas e dos túmulos.",
@@ -234,14 +320,14 @@
         {
           "scope": "trip",
           "type": "MediaUsage",
-          "id": "morocco-2027:media-usage:attraction:tumulos-saadianos"
+          "id": "morocco-2027:media-usage:attraction-tumulos-saadianos"
         }
       ],
       "evidence_refs": [
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:attraction:tumulos-saadianos"
+          "id": "morocco-2027:evidence:attraction-tumulos-saadianos"
         }
       ],
       "sections": {
@@ -263,7 +349,7 @@
       "classification": "recommended"
     },
     {
-      "id": "morocco-2027:editorial:attraction:jardim-majorelle",
+      "id": "morocco-2027:editorial:attraction-jardim-majorelle",
       "type": "AttractionEditorial",
       "title": "Jardim Majorelle — Marrakech",
       "summary": "Jardim botânico de Jacques Majorelle, com vegetação exuberante, arquitetura colorida e caminhos de visita.",
@@ -278,14 +364,14 @@
         {
           "scope": "trip",
           "type": "MediaUsage",
-          "id": "morocco-2027:media-usage:attraction:jardim-majorelle"
+          "id": "morocco-2027:media-usage:attraction-jardim-majorelle"
         }
       ],
       "evidence_refs": [
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:attraction:jardim-majorelle"
+          "id": "morocco-2027:evidence:attraction-jardim-majorelle"
         }
       ],
       "sections": {
@@ -307,7 +393,7 @@
       "classification": "recommended"
     },
     {
-      "id": "morocco-2027:editorial:attraction:dunas-de-erg-chebbi",
+      "id": "morocco-2027:editorial:attraction-dunas-de-erg-chebbi",
       "type": "AttractionEditorial",
       "title": "Dunas de Erg Chebbi — Saara",
       "summary": "Paisagem desértica da etapa compartilhada do Saara; a experiência depende do operador, do clima e do itinerário final do circuito.",
@@ -322,7 +408,7 @@
         {
           "scope": "trip",
           "type": "MediaUsage",
-          "id": "morocco-2027:media-usage:attraction:dunas-de-erg-chebbi"
+          "id": "morocco-2027:media-usage:attraction-dunas-de-erg-chebbi"
         }
       ],
       "sections": {
@@ -343,7 +429,7 @@
       "classification": "must_see"
     },
     {
-      "id": "morocco-2027:editorial:attraction:madraca-al-attarine",
+      "id": "morocco-2027:editorial:attraction-madraca-al-attarine",
       "type": "AttractionEditorial",
       "title": "Madraça Al-Attarine — Fez",
       "summary": "Construída entre 1323 e 1325 durante o período merínida, a madraça fica junto ao souk Attarine e ao complexo de Al Quaraouiyine. É uma visita de arquitetura e história da educação, marcada pela composição compacta do pátio e pela riqueza dos trabalhos artesanais.",
@@ -358,14 +444,14 @@
         {
           "scope": "trip",
           "type": "MediaUsage",
-          "id": "morocco-2027:media-usage:attraction:madraca-al-attarine"
+          "id": "morocco-2027:media-usage:attraction-madraca-al-attarine"
         }
       ],
       "evidence_refs": [
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:attraction:madraca-al-attarine"
+          "id": "morocco-2027:evidence:attraction-madraca-al-attarine"
         }
       ],
       "sections": {
@@ -387,7 +473,7 @@
       "classification": "complementary"
     },
     {
-      "id": "morocco-2027:editorial:attraction:medina-de-fez-el-bali",
+      "id": "morocco-2027:editorial:attraction-medina-de-fez-el-bali",
       "type": "AttractionEditorial",
       "title": "Medina de Fez el-Bali",
       "summary": "Centro histórico de grande densidade cultural e artesanal; explorar com orientação e atenção à navegação pelas ruas estreitas.",
@@ -402,14 +488,14 @@
         {
           "scope": "trip",
           "type": "MediaUsage",
-          "id": "morocco-2027:media-usage:attraction:medina-de-fez-el-bali"
+          "id": "morocco-2027:media-usage:attraction-medina-de-fez-el-bali"
         }
       ],
       "evidence_refs": [
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:attraction:medina-de-fez-el-bali"
+          "id": "morocco-2027:evidence:attraction-medina-de-fez-el-bali"
         }
       ],
       "sections": {
@@ -431,7 +517,7 @@
       "classification": "must_see"
     },
     {
-      "id": "morocco-2027:editorial:attraction:museu-al-batha-de-artes-islamicas",
+      "id": "morocco-2027:editorial:attraction-museu-al-batha-de-artes-islamicas",
       "type": "AttractionEditorial",
       "title": "Museu Al Batha de Artes Islâmicas — Fez",
       "summary": "Museu de artes islâmicas com manuscritos, têxteis, cerâmicas, objetos de metal e jardim andaluz.",
@@ -446,14 +532,14 @@
         {
           "scope": "trip",
           "type": "MediaUsage",
-          "id": "morocco-2027:media-usage:attraction:museu-al-batha-de-artes-islamicas"
+          "id": "morocco-2027:media-usage:attraction-museu-al-batha-de-artes-islamicas"
         }
       ],
       "evidence_refs": [
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:attraction:museu-al-batha-de-artes-islamicas"
+          "id": "morocco-2027:evidence:attraction-museu-al-batha-de-artes-islamicas"
         }
       ],
       "sections": {
@@ -475,7 +561,7 @@
       "classification": "recommended"
     },
     {
-      "id": "morocco-2027:editorial:attraction:madraca-bou-inania",
+      "id": "morocco-2027:editorial:attraction-madraca-bou-inania",
       "type": "AttractionEditorial",
       "title": "Madraça Bou Inania — Fez",
       "summary": "Madraça merínida do século XIV, com pátio e decoração em zellige, madeira e estuque.",
@@ -490,14 +576,14 @@
         {
           "scope": "trip",
           "type": "MediaUsage",
-          "id": "morocco-2027:media-usage:attraction:madraca-bou-inania"
+          "id": "morocco-2027:media-usage:attraction-madraca-bou-inania"
         }
       ],
       "evidence_refs": [
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:attraction:madraca-bou-inania"
+          "id": "morocco-2027:evidence:attraction-madraca-bou-inania"
         }
       ],
       "sections": {
@@ -519,7 +605,7 @@
       "classification": "recommended"
     },
     {
-      "id": "morocco-2027:editorial:attraction:curtumes-chouara",
+      "id": "morocco-2027:editorial:attraction-curtumes-chouara",
       "type": "AttractionEditorial",
       "title": "Curtumes Chouara — Fez",
       "summary": "Conjunto tradicional de curtumes da medina, com tanques de tingimento e secagem de peles.",
@@ -534,14 +620,14 @@
         {
           "scope": "trip",
           "type": "MediaUsage",
-          "id": "morocco-2027:media-usage:attraction:curtumes-chouara"
+          "id": "morocco-2027:media-usage:attraction-curtumes-chouara"
         }
       ],
       "evidence_refs": [
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:attraction:curtumes-chouara"
+          "id": "morocco-2027:evidence:attraction-curtumes-chouara"
         }
       ],
       "sections": {
@@ -563,7 +649,7 @@
       "classification": "recommended"
     },
     {
-      "id": "morocco-2027:editorial:attraction:torre-hassan-e-mausoleu-de-mohammed-v",
+      "id": "morocco-2027:editorial:attraction-torre-hassan-e-mausoleu-de-mohammed-v",
       "type": "AttractionEditorial",
       "title": "Torre Hassan e Mausoléu de Mohammed V — Rabat",
       "summary": "Conjunto monumental da esplanada Hassan, com a torre almóada e o mausoléu real.",
@@ -578,14 +664,14 @@
         {
           "scope": "trip",
           "type": "MediaUsage",
-          "id": "morocco-2027:media-usage:attraction:torre-hassan-e-mausoleu-de-mohammed-v"
+          "id": "morocco-2027:media-usage:attraction-torre-hassan-e-mausoleu-de-mohammed-v"
         }
       ],
       "evidence_refs": [
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:attraction:torre-hassan-e-mausoleu-de-mohammed-v"
+          "id": "morocco-2027:evidence:attraction-torre-hassan-e-mausoleu-de-mohammed-v"
         }
       ],
       "sections": {
@@ -607,7 +693,7 @@
       "classification": "must_see"
     },
     {
-      "id": "morocco-2027:editorial:attraction:chellah-sitio-arqueologico-de-rabat",
+      "id": "morocco-2027:editorial:attraction-chellah-sitio-arqueologico-de-rabat",
       "type": "AttractionEditorial",
       "title": "Chellah — sítio arqueológico de Rabat",
       "summary": "Sítio arqueológico com ruínas antigas, necrópole merínida, muralhas e jardins.",
@@ -622,14 +708,14 @@
         {
           "scope": "trip",
           "type": "MediaUsage",
-          "id": "morocco-2027:media-usage:attraction:chellah-sitio-arqueologico-de-rabat"
+          "id": "morocco-2027:media-usage:attraction-chellah-sitio-arqueologico-de-rabat"
         }
       ],
       "evidence_refs": [
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:attraction:chellah-sitio-arqueologico-de-rabat"
+          "id": "morocco-2027:evidence:attraction-chellah-sitio-arqueologico-de-rabat"
         }
       ],
       "sections": {
@@ -651,7 +737,7 @@
       "classification": "must_see"
     },
     {
-      "id": "morocco-2027:editorial:attraction:kasbah-dos-oudaias",
+      "id": "morocco-2027:editorial:attraction-kasbah-dos-oudaias",
       "type": "AttractionEditorial",
       "title": "Kasbah dos Oudaias — Rabat",
       "summary": "Bairro histórico fortificado com vistas para o Atlântico; visita de ritmo tranquilo integrada ao centro de Rabat.",
@@ -666,14 +752,14 @@
         {
           "scope": "trip",
           "type": "MediaUsage",
-          "id": "morocco-2027:media-usage:attraction:kasbah-dos-oudaias"
+          "id": "morocco-2027:media-usage:attraction-kasbah-dos-oudaias"
         }
       ],
       "evidence_refs": [
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:attraction:kasbah-dos-oudaias"
+          "id": "morocco-2027:evidence:attraction-kasbah-dos-oudaias"
         }
       ],
       "sections": {
@@ -695,7 +781,7 @@
       "classification": "recommended"
     },
     {
-      "id": "morocco-2027:editorial:attraction:mesquita-hassan-ii",
+      "id": "morocco-2027:editorial:attraction-mesquita-hassan-ii",
       "type": "AttractionEditorial",
       "title": "Mesquita Hassan II — Casablanca",
       "summary": "Principal visita monumental de Casablanca; verificar antecipadamente horários e condições para visitas guiadas ao interior.",
@@ -710,14 +796,14 @@
         {
           "scope": "trip",
           "type": "MediaUsage",
-          "id": "morocco-2027:media-usage:attraction:mesquita-hassan-ii"
+          "id": "morocco-2027:media-usage:attraction-mesquita-hassan-ii"
         }
       ],
       "evidence_refs": [
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:attraction:mesquita-hassan-ii"
+          "id": "morocco-2027:evidence:attraction-mesquita-hassan-ii"
         }
       ],
       "sections": {
@@ -739,7 +825,7 @@
       "classification": "must_see"
     },
     {
-      "id": "morocco-2027:editorial:attraction:arquitetura-art-deco-e-centro-historico",
+      "id": "morocco-2027:editorial:attraction-arquitetura-art-deco-e-centro-historico",
       "type": "AttractionEditorial",
       "title": "Arquitetura Art Déco e centro histórico — Casablanca",
       "summary": "Caminhada urbana por edifícios Art Déco e espaços públicos do centro de Casablanca.",
@@ -754,7 +840,7 @@
         {
           "scope": "trip",
           "type": "MediaUsage",
-          "id": "morocco-2027:media-usage:attraction:arquitetura-art-deco-e-centro-historico"
+          "id": "morocco-2027:media-usage:attraction-arquitetura-art-deco-e-centro-historico"
         }
       ],
       "sections": {
@@ -775,7 +861,7 @@
       "classification": "recommended"
     },
     {
-      "id": "morocco-2027:editorial:food:tajine",
+      "id": "morocco-2027:editorial:food-tajine",
       "type": "FoodEditorial",
       "title": "Tajine",
       "summary": "Preparação cozida lentamente em recipiente tradicional; ingredientes e acompanhamentos variam por região e estabelecimento.",
@@ -790,14 +876,14 @@
         {
           "scope": "trip",
           "type": "MediaUsage",
-          "id": "morocco-2027:media-usage:food:tajine"
+          "id": "morocco-2027:media-usage:food-tajine"
         }
       ],
       "evidence_refs": [
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:food:tajine"
+          "id": "morocco-2027:evidence:food-tajine"
         }
       ],
       "sections": {
@@ -809,7 +895,7 @@
       }
     },
     {
-      "id": "morocco-2027:editorial:food:cha-marroquino-de-hortela",
+      "id": "morocco-2027:editorial:food-cha-marroquino-de-hortela",
       "type": "FoodEditorial",
       "title": "Chá marroquino de hortelã",
       "summary": "Bebida associada à hospitalidade e ao convívio; a doçura e a forma de servir variam.",
@@ -824,14 +910,14 @@
         {
           "scope": "trip",
           "type": "MediaUsage",
-          "id": "morocco-2027:media-usage:food:cha-marroquino-de-hortela"
+          "id": "morocco-2027:media-usage:food-cha-marroquino-de-hortela"
         }
       ],
       "evidence_refs": [
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:food:cha-marroquino-de-hortela"
+          "id": "morocco-2027:evidence:food-cha-marroquino-de-hortela"
         }
       ],
       "sections": {
@@ -843,7 +929,7 @@
       }
     },
     {
-      "id": "morocco-2027:editorial:restaurant:restaurant-argana",
+      "id": "morocco-2027:editorial:restaurant-restaurant-argana",
       "type": "RestaurantEditorial",
       "title": "Restaurant Argana",
       "summary": "Estabelecimento na praça Jemaa el-Fna, com menu online que identifica tajines e tanjia marrakchia.",
@@ -858,14 +944,14 @@
         {
           "scope": "trip",
           "type": "MediaUsage",
-          "id": "morocco-2027:media-usage:restaurant:argana"
+          "id": "morocco-2027:media-usage:restaurant-argana"
         }
       ],
       "evidence_refs": [
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:restaurant:argana"
+          "id": "morocco-2027:evidence:restaurant-argana"
         }
       ],
       "classification": "recommended",

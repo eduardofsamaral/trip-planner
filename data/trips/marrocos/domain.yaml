@@ -192,7 +192,7 @@
       "place": {
         "scope": "shared",
         "type": "Place",
-        "id": "place:attraction:chellah-sitio-arqueologico"
+        "id": "place:attraction:chellah-sitio-arqueologico-de-rabat"
       },
       "certainty": "suggestion",
       "notes": "Transporte: Táxi/tramway e caminhada local. Não combinar com a transferência para Casablanca. Confirmar horário sazonal e eventual ajuste durante o Ramadã antes de organizar a visita."
@@ -287,7 +287,7 @@
       "certainty": "fact"
     },
     {
-      "id": "morocco-2027:media-asset:attraction:madraca-ben-youssef",
+      "id": "morocco-2027:media-asset:attraction-madraca-ben-youssef",
       "type": "MediaAsset",
       "uri": "https://commons.wikimedia.org/wiki/Special:FilePath/Medersa_Ben_Youssef_Madrasa_Marrakesh.jpg?width=960",
       "media_type": "image",
@@ -297,7 +297,7 @@
       "alt_default": "Pátio central da Madraça Ben Youssef em Marrakech"
     },
     {
-      "id": "morocco-2027:media-asset:attraction:palacio-bahia",
+      "id": "morocco-2027:media-asset:attraction-palacio-bahia",
       "type": "MediaAsset",
       "uri": "https://commons.wikimedia.org/wiki/Special:FilePath/Bahia_Palace_001.jpg?width=960",
       "media_type": "image",
@@ -307,7 +307,7 @@
       "alt_default": "Pátio e arquitetura do Palácio Bahia, em Marrakech"
     },
     {
-      "id": "morocco-2027:media-asset:attraction:palacio-el-badi",
+      "id": "morocco-2027:media-asset:attraction-palacio-el-badi",
       "type": "MediaAsset",
       "uri": "https://commons.wikimedia.org/wiki/Special:FilePath/El_Badi_Palace.jpg?width=960",
       "media_type": "image",
@@ -317,7 +317,7 @@
       "alt_default": "Pátio e ruínas do Palácio El Badi em Marrakech"
     },
     {
-      "id": "morocco-2027:media-asset:attraction:tumulos-saadianos",
+      "id": "morocco-2027:media-asset:attraction-tumulos-saadianos",
       "type": "MediaAsset",
       "uri": "https://commons.wikimedia.org/wiki/Special:FilePath/Marrakech,_Saadian_tombs.JPG?width=960",
       "media_type": "image",
@@ -327,7 +327,7 @@
       "alt_default": "Interior ornamentado dos Túmulos Saadianos em Marrakech"
     },
     {
-      "id": "morocco-2027:media-asset:attraction:jardim-majorelle",
+      "id": "morocco-2027:media-asset:attraction-jardim-majorelle",
       "type": "MediaAsset",
       "uri": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Jardin_Majorelle_marrakech.jpg?width=960",
       "media_type": "image",
@@ -337,7 +337,7 @@
       "alt_default": "Caminhos e vegetação do Jardim Majorelle em Marrakech"
     },
     {
-      "id": "morocco-2027:media-asset:attraction:dunas-de-erg-chebbi",
+      "id": "morocco-2027:media-asset:attraction-dunas-de-erg-chebbi",
       "type": "MediaAsset",
       "uri": "https://commons.wikimedia.org/wiki/Special:FilePath/Erg_Chebbi.jpg?width=960",
       "media_type": "image",
@@ -347,7 +347,7 @@
       "alt_default": "Dunas de Erg Chebbi, próximas a Merzouga"
     },
     {
-      "id": "morocco-2027:media-asset:attraction:madraca-al-attarine",
+      "id": "morocco-2027:media-asset:attraction-madraca-al-attarine",
       "type": "MediaAsset",
       "uri": "https://commons.wikimedia.org/wiki/Special:FilePath/Al-Attarine%20Madrasa%2C%20Fez.jpg?width=960",
       "media_type": "image",
@@ -357,7 +357,7 @@
       "alt_default": "Pátio da Madraça Al-Attarine em Fez, com decoração merínida"
     },
     {
-      "id": "morocco-2027:media-asset:attraction:medina-de-fez-el-bali",
+      "id": "morocco-2027:media-asset:attraction-medina-de-fez-el-bali",
       "type": "MediaAsset",
       "uri": "https://commons.wikimedia.org/wiki/Special:FilePath/Medina_of_Fez.jpg?width=960",
       "media_type": "image",
@@ -367,7 +367,7 @@
       "alt_default": "Vista da medina histórica de Fez"
     },
     {
-      "id": "morocco-2027:media-asset:attraction:museu-al-batha-de-artes-islamicas",
+      "id": "morocco-2027:media-asset:attraction-museu-al-batha-de-artes-islamicas",
       "type": "MediaAsset",
       "uri": "https://commons.wikimedia.org/wiki/Special:FilePath/Dar_Batha_DSCF2788.jpg?width=960",
       "media_type": "image",
@@ -377,7 +377,7 @@
       "alt_default": "Pátio e jardim do Dar Batha, atual Museu Al Batha em Fez"
     },
     {
-      "id": "morocco-2027:media-asset:attraction:madraca-bou-inania",
+      "id": "morocco-2027:media-asset:attraction-madraca-bou-inania",
       "type": "MediaAsset",
       "uri": "https://commons.wikimedia.org/wiki/Special:FilePath/Bou_Inania_Madrasa_Fes.jpg?width=960",
       "media_type": "image",
@@ -387,7 +387,7 @@
       "alt_default": "Detalhe de estuque e decoração da Madraça Bou Inania em Fez"
     },
     {
-      "id": "morocco-2027:media-asset:attraction:curtumes-chouara",
+      "id": "morocco-2027:media-asset:attraction-curtumes-chouara",
       "type": "MediaAsset",
       "uri": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Chouara_Tannery.jpg?width=960",
       "media_type": "image",
@@ -397,7 +397,7 @@
       "alt_default": "Tanques e estruturas do curtume Chouara na medina de Fez"
     },
     {
-      "id": "morocco-2027:media-asset:attraction:torre-hassan-e-mausoleu-de-mohammed-v",
+      "id": "morocco-2027:media-asset:attraction-torre-hassan-e-mausoleu-de-mohammed-v",
       "type": "MediaAsset",
       "uri": "https://commons.wikimedia.org/wiki/Special:FilePath/Hassan_Tower_Rabat.jpg?width=960",
       "media_type": "image",
@@ -407,7 +407,7 @@
       "alt_default": "Torre Hassan, marco histórico de Rabat"
     },
     {
-      "id": "morocco-2027:media-asset:attraction:chellah-sitio-arqueologico-de-rabat",
+      "id": "morocco-2027:media-asset:attraction-chellah-sitio-arqueologico-de-rabat",
       "type": "MediaAsset",
       "uri": "https://commons.wikimedia.org/wiki/Special:FilePath/Chellah,_Rabat.jpg?width=960",
       "media_type": "image",
@@ -417,7 +417,7 @@
       "alt_default": "Minarete e ruínas arqueológicas de Chellah em Rabat"
     },
     {
-      "id": "morocco-2027:media-asset:attraction:kasbah-dos-oudaias",
+      "id": "morocco-2027:media-asset:attraction-kasbah-dos-oudaias",
       "type": "MediaAsset",
       "uri": "https://commons.wikimedia.org/wiki/Special:FilePath/Morocco_-_Kasbah_of_the_Udayas.jpg?width=960",
       "media_type": "image",
@@ -427,7 +427,7 @@
       "alt_default": "Kasbah dos Oudaias, em Rabat"
     },
     {
-      "id": "morocco-2027:media-asset:attraction:mesquita-hassan-ii",
+      "id": "morocco-2027:media-asset:attraction-mesquita-hassan-ii",
       "type": "MediaAsset",
       "uri": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg?width=960",
       "media_type": "image",
@@ -437,7 +437,7 @@
       "alt_default": "Área externa da Mesquita Hassan II, em Casablanca"
     },
     {
-      "id": "morocco-2027:media-asset:attraction:arquitetura-art-deco-e-centro-historico",
+      "id": "morocco-2027:media-asset:attraction-arquitetura-art-deco-e-centro-historico",
       "type": "MediaAsset",
       "uri": "https://commons.wikimedia.org/wiki/Special:FilePath/Casablanca_Art_Deco_(5540363947).jpg?width=960",
       "media_type": "image",
@@ -447,7 +447,7 @@
       "alt_default": "Fachadas de arquitetura Art Déco no centro de Casablanca"
     },
     {
-      "id": "morocco-2027:media-asset:food:tajine",
+      "id": "morocco-2027:media-asset:food-tajine",
       "type": "MediaAsset",
       "uri": "https://commons.wikimedia.org/wiki/Special:FilePath/Tajine.JPG?width=960",
       "media_type": "image",
@@ -457,7 +457,7 @@
       "alt_default": "Tajine marroquino servido em recipiente tradicional"
     },
     {
-      "id": "morocco-2027:media-asset:food:cha-marroquino-de-hortela",
+      "id": "morocco-2027:media-asset:food-cha-marroquino-de-hortela",
       "type": "MediaAsset",
       "uri": "https://commons.wikimedia.org/wiki/Special:FilePath/Moroccan_Mint_Tea.jpg?width=960",
       "media_type": "image",
@@ -467,7 +467,7 @@
       "alt_default": "Chá marroquino de hortelã servido em copo"
     },
     {
-      "id": "morocco-2027:media-asset:restaurant:argana",
+      "id": "morocco-2027:media-asset:restaurant-argana",
       "type": "MediaAsset",
       "uri": "https://commons.wikimedia.org/wiki/Special:FilePath/Marrakech_Restaurant_Argana.jpg?width=960",
       "media_type": "image",
@@ -537,17 +537,17 @@
       "alt_default": "Esplanada e arquitetura da Mesquita Hassan II à beira-mar em Casablanca"
     },
     {
-      "id": "morocco-2027:media-usage:attraction:madraca-ben-youssef",
+      "id": "morocco-2027:media-usage:attraction-madraca-ben-youssef",
       "type": "MediaUsage",
       "asset": {
         "scope": "trip",
         "type": "MediaAsset",
-        "id": "morocco-2027:media-asset:attraction:madraca-ben-youssef"
+        "id": "morocco-2027:media-asset:attraction-madraca-ben-youssef"
       },
       "subject": {
         "scope": "trip",
         "type": "AttractionEditorial",
-        "id": "morocco-2027:editorial:attraction:madraca-ben-youssef"
+        "id": "morocco-2027:editorial:attraction-madraca-ben-youssef"
       },
       "role": "hero",
       "position": 10,
@@ -555,17 +555,17 @@
       "visibility": "public"
     },
     {
-      "id": "morocco-2027:media-usage:attraction:palacio-bahia",
+      "id": "morocco-2027:media-usage:attraction-palacio-bahia",
       "type": "MediaUsage",
       "asset": {
         "scope": "trip",
         "type": "MediaAsset",
-        "id": "morocco-2027:media-asset:attraction:palacio-bahia"
+        "id": "morocco-2027:media-asset:attraction-palacio-bahia"
       },
       "subject": {
         "scope": "trip",
         "type": "AttractionEditorial",
-        "id": "morocco-2027:editorial:attraction:palacio-bahia"
+        "id": "morocco-2027:editorial:attraction-palacio-bahia"
       },
       "role": "hero",
       "position": 11,
@@ -573,17 +573,17 @@
       "visibility": "public"
     },
     {
-      "id": "morocco-2027:media-usage:attraction:palacio-el-badi",
+      "id": "morocco-2027:media-usage:attraction-palacio-el-badi",
       "type": "MediaUsage",
       "asset": {
         "scope": "trip",
         "type": "MediaAsset",
-        "id": "morocco-2027:media-asset:attraction:palacio-el-badi"
+        "id": "morocco-2027:media-asset:attraction-palacio-el-badi"
       },
       "subject": {
         "scope": "trip",
         "type": "AttractionEditorial",
-        "id": "morocco-2027:editorial:attraction:palacio-el-badi"
+        "id": "morocco-2027:editorial:attraction-palacio-el-badi"
       },
       "role": "hero",
       "position": 12,
@@ -591,17 +591,17 @@
       "visibility": "public"
     },
     {
-      "id": "morocco-2027:media-usage:attraction:tumulos-saadianos",
+      "id": "morocco-2027:media-usage:attraction-tumulos-saadianos",
       "type": "MediaUsage",
       "asset": {
         "scope": "trip",
         "type": "MediaAsset",
-        "id": "morocco-2027:media-asset:attraction:tumulos-saadianos"
+        "id": "morocco-2027:media-asset:attraction-tumulos-saadianos"
       },
       "subject": {
         "scope": "trip",
         "type": "AttractionEditorial",
-        "id": "morocco-2027:editorial:attraction:tumulos-saadianos"
+        "id": "morocco-2027:editorial:attraction-tumulos-saadianos"
       },
       "role": "hero",
       "position": 13,
@@ -609,17 +609,17 @@
       "visibility": "public"
     },
     {
-      "id": "morocco-2027:media-usage:attraction:jardim-majorelle",
+      "id": "morocco-2027:media-usage:attraction-jardim-majorelle",
       "type": "MediaUsage",
       "asset": {
         "scope": "trip",
         "type": "MediaAsset",
-        "id": "morocco-2027:media-asset:attraction:jardim-majorelle"
+        "id": "morocco-2027:media-asset:attraction-jardim-majorelle"
       },
       "subject": {
         "scope": "trip",
         "type": "AttractionEditorial",
-        "id": "morocco-2027:editorial:attraction:jardim-majorelle"
+        "id": "morocco-2027:editorial:attraction-jardim-majorelle"
       },
       "role": "hero",
       "position": 14,
@@ -627,17 +627,17 @@
       "visibility": "public"
     },
     {
-      "id": "morocco-2027:media-usage:attraction:dunas-de-erg-chebbi",
+      "id": "morocco-2027:media-usage:attraction-dunas-de-erg-chebbi",
       "type": "MediaUsage",
       "asset": {
         "scope": "trip",
         "type": "MediaAsset",
-        "id": "morocco-2027:media-asset:attraction:dunas-de-erg-chebbi"
+        "id": "morocco-2027:media-asset:attraction-dunas-de-erg-chebbi"
       },
       "subject": {
         "scope": "trip",
         "type": "AttractionEditorial",
-        "id": "morocco-2027:editorial:attraction:dunas-de-erg-chebbi"
+        "id": "morocco-2027:editorial:attraction-dunas-de-erg-chebbi"
       },
       "role": "hero",
       "position": 15,
@@ -645,17 +645,17 @@
       "visibility": "public"
     },
     {
-      "id": "morocco-2027:media-usage:attraction:madraca-al-attarine",
+      "id": "morocco-2027:media-usage:attraction-madraca-al-attarine",
       "type": "MediaUsage",
       "asset": {
         "scope": "trip",
         "type": "MediaAsset",
-        "id": "morocco-2027:media-asset:attraction:madraca-al-attarine"
+        "id": "morocco-2027:media-asset:attraction-madraca-al-attarine"
       },
       "subject": {
         "scope": "trip",
         "type": "AttractionEditorial",
-        "id": "morocco-2027:editorial:attraction:madraca-al-attarine"
+        "id": "morocco-2027:editorial:attraction-madraca-al-attarine"
       },
       "role": "hero",
       "position": 16,
@@ -663,17 +663,17 @@
       "visibility": "public"
     },
     {
-      "id": "morocco-2027:media-usage:attraction:medina-de-fez-el-bali",
+      "id": "morocco-2027:media-usage:attraction-medina-de-fez-el-bali",
       "type": "MediaUsage",
       "asset": {
         "scope": "trip",
         "type": "MediaAsset",
-        "id": "morocco-2027:media-asset:attraction:medina-de-fez-el-bali"
+        "id": "morocco-2027:media-asset:attraction-medina-de-fez-el-bali"
       },
       "subject": {
         "scope": "trip",
         "type": "AttractionEditorial",
-        "id": "morocco-2027:editorial:attraction:medina-de-fez-el-bali"
+        "id": "morocco-2027:editorial:attraction-medina-de-fez-el-bali"
       },
       "role": "hero",
       "position": 17,
@@ -681,17 +681,17 @@
       "visibility": "public"
     },
     {
-      "id": "morocco-2027:media-usage:attraction:museu-al-batha-de-artes-islamicas",
+      "id": "morocco-2027:media-usage:attraction-museu-al-batha-de-artes-islamicas",
       "type": "MediaUsage",
       "asset": {
         "scope": "trip",
         "type": "MediaAsset",
-        "id": "morocco-2027:media-asset:attraction:museu-al-batha-de-artes-islamicas"
+        "id": "morocco-2027:media-asset:attraction-museu-al-batha-de-artes-islamicas"
       },
       "subject": {
         "scope": "trip",
         "type": "AttractionEditorial",
-        "id": "morocco-2027:editorial:attraction:museu-al-batha-de-artes-islamicas"
+        "id": "morocco-2027:editorial:attraction-museu-al-batha-de-artes-islamicas"
       },
       "role": "hero",
       "position": 18,
@@ -699,17 +699,17 @@
       "visibility": "public"
     },
     {
-      "id": "morocco-2027:media-usage:attraction:madraca-bou-inania",
+      "id": "morocco-2027:media-usage:attraction-madraca-bou-inania",
       "type": "MediaUsage",
       "asset": {
         "scope": "trip",
         "type": "MediaAsset",
-        "id": "morocco-2027:media-asset:attraction:madraca-bou-inania"
+        "id": "morocco-2027:media-asset:attraction-madraca-bou-inania"
       },
       "subject": {
         "scope": "trip",
         "type": "AttractionEditorial",
-        "id": "morocco-2027:editorial:attraction:madraca-bou-inania"
+        "id": "morocco-2027:editorial:attraction-madraca-bou-inania"
       },
       "role": "hero",
       "position": 19,
@@ -717,17 +717,17 @@
       "visibility": "public"
     },
     {
-      "id": "morocco-2027:media-usage:attraction:curtumes-chouara",
+      "id": "morocco-2027:media-usage:attraction-curtumes-chouara",
       "type": "MediaUsage",
       "asset": {
         "scope": "trip",
         "type": "MediaAsset",
-        "id": "morocco-2027:media-asset:attraction:curtumes-chouara"
+        "id": "morocco-2027:media-asset:attraction-curtumes-chouara"
       },
       "subject": {
         "scope": "trip",
         "type": "AttractionEditorial",
-        "id": "morocco-2027:editorial:attraction:curtumes-chouara"
+        "id": "morocco-2027:editorial:attraction-curtumes-chouara"
       },
       "role": "hero",
       "position": 20,
@@ -735,17 +735,17 @@
       "visibility": "public"
     },
     {
-      "id": "morocco-2027:media-usage:attraction:torre-hassan-e-mausoleu-de-mohammed-v",
+      "id": "morocco-2027:media-usage:attraction-torre-hassan-e-mausoleu-de-mohammed-v",
       "type": "MediaUsage",
       "asset": {
         "scope": "trip",
         "type": "MediaAsset",
-        "id": "morocco-2027:media-asset:attraction:torre-hassan-e-mausoleu-de-mohammed-v"
+        "id": "morocco-2027:media-asset:attraction-torre-hassan-e-mausoleu-de-mohammed-v"
       },
       "subject": {
         "scope": "trip",
         "type": "AttractionEditorial",
-        "id": "morocco-2027:editorial:attraction:torre-hassan-e-mausoleu-de-mohammed-v"
+        "id": "morocco-2027:editorial:attraction-torre-hassan-e-mausoleu-de-mohammed-v"
       },
       "role": "hero",
       "position": 21,
@@ -753,17 +753,17 @@
       "visibility": "public"
     },
     {
-      "id": "morocco-2027:media-usage:attraction:chellah-sitio-arqueologico-de-rabat",
+      "id": "morocco-2027:media-usage:attraction-chellah-sitio-arqueologico-de-rabat",
       "type": "MediaUsage",
       "asset": {
         "scope": "trip",
         "type": "MediaAsset",
-        "id": "morocco-2027:media-asset:attraction:chellah-sitio-arqueologico-de-rabat"
+        "id": "morocco-2027:media-asset:attraction-chellah-sitio-arqueologico-de-rabat"
       },
       "subject": {
         "scope": "trip",
         "type": "AttractionEditorial",
-        "id": "morocco-2027:editorial:attraction:chellah-sitio-arqueologico-de-rabat"
+        "id": "morocco-2027:editorial:attraction-chellah-sitio-arqueologico-de-rabat"
       },
       "role": "hero",
       "position": 22,
@@ -771,17 +771,17 @@
       "visibility": "public"
     },
     {
-      "id": "morocco-2027:media-usage:attraction:kasbah-dos-oudaias",
+      "id": "morocco-2027:media-usage:attraction-kasbah-dos-oudaias",
       "type": "MediaUsage",
       "asset": {
         "scope": "trip",
         "type": "MediaAsset",
-        "id": "morocco-2027:media-asset:attraction:kasbah-dos-oudaias"
+        "id": "morocco-2027:media-asset:attraction-kasbah-dos-oudaias"
       },
       "subject": {
         "scope": "trip",
         "type": "AttractionEditorial",
-        "id": "morocco-2027:editorial:attraction:kasbah-dos-oudaias"
+        "id": "morocco-2027:editorial:attraction-kasbah-dos-oudaias"
       },
       "role": "hero",
       "position": 23,
@@ -789,17 +789,17 @@
       "visibility": "public"
     },
     {
-      "id": "morocco-2027:media-usage:attraction:mesquita-hassan-ii",
+      "id": "morocco-2027:media-usage:attraction-mesquita-hassan-ii",
       "type": "MediaUsage",
       "asset": {
         "scope": "trip",
         "type": "MediaAsset",
-        "id": "morocco-2027:media-asset:attraction:mesquita-hassan-ii"
+        "id": "morocco-2027:media-asset:attraction-mesquita-hassan-ii"
       },
       "subject": {
         "scope": "trip",
         "type": "AttractionEditorial",
-        "id": "morocco-2027:editorial:attraction:mesquita-hassan-ii"
+        "id": "morocco-2027:editorial:attraction-mesquita-hassan-ii"
       },
       "role": "hero",
       "position": 24,
@@ -807,17 +807,17 @@
       "visibility": "public"
     },
     {
-      "id": "morocco-2027:media-usage:attraction:arquitetura-art-deco-e-centro-historico",
+      "id": "morocco-2027:media-usage:attraction-arquitetura-art-deco-e-centro-historico",
       "type": "MediaUsage",
       "asset": {
         "scope": "trip",
         "type": "MediaAsset",
-        "id": "morocco-2027:media-asset:attraction:arquitetura-art-deco-e-centro-historico"
+        "id": "morocco-2027:media-asset:attraction-arquitetura-art-deco-e-centro-historico"
       },
       "subject": {
         "scope": "trip",
         "type": "AttractionEditorial",
-        "id": "morocco-2027:editorial:attraction:arquitetura-art-deco-e-centro-historico"
+        "id": "morocco-2027:editorial:attraction-arquitetura-art-deco-e-centro-historico"
       },
       "role": "hero",
       "position": 25,
@@ -825,17 +825,17 @@
       "visibility": "public"
     },
     {
-      "id": "morocco-2027:media-usage:food:tajine",
+      "id": "morocco-2027:media-usage:food-tajine",
       "type": "MediaUsage",
       "asset": {
         "scope": "trip",
         "type": "MediaAsset",
-        "id": "morocco-2027:media-asset:food:tajine"
+        "id": "morocco-2027:media-asset:food-tajine"
       },
       "subject": {
         "scope": "trip",
         "type": "FoodEditorial",
-        "id": "morocco-2027:editorial:food:tajine"
+        "id": "morocco-2027:editorial:food-tajine"
       },
       "role": "hero",
       "position": 26,
@@ -843,17 +843,17 @@
       "visibility": "public"
     },
     {
-      "id": "morocco-2027:media-usage:food:cha-marroquino-de-hortela",
+      "id": "morocco-2027:media-usage:food-cha-marroquino-de-hortela",
       "type": "MediaUsage",
       "asset": {
         "scope": "trip",
         "type": "MediaAsset",
-        "id": "morocco-2027:media-asset:food:cha-marroquino-de-hortela"
+        "id": "morocco-2027:media-asset:food-cha-marroquino-de-hortela"
       },
       "subject": {
         "scope": "trip",
         "type": "FoodEditorial",
-        "id": "morocco-2027:editorial:food:cha-marroquino-de-hortela"
+        "id": "morocco-2027:editorial:food-cha-marroquino-de-hortela"
       },
       "role": "hero",
       "position": 27,
@@ -861,17 +861,17 @@
       "visibility": "public"
     },
     {
-      "id": "morocco-2027:media-usage:restaurant:argana",
+      "id": "morocco-2027:media-usage:restaurant-argana",
       "type": "MediaUsage",
       "asset": {
         "scope": "trip",
         "type": "MediaAsset",
-        "id": "morocco-2027:media-asset:restaurant:argana"
+        "id": "morocco-2027:media-asset:restaurant-argana"
       },
       "subject": {
         "scope": "trip",
         "type": "RestaurantEditorial",
-        "id": "morocco-2027:editorial:restaurant:restaurant-argana"
+        "id": "morocco-2027:editorial:restaurant-restaurant-argana"
       },
       "role": "hero",
       "position": 28,
@@ -993,7 +993,7 @@
       "visibility": "public"
     },
     {
-      "id": "morocco-2027:evidence:attraction:madraca-ben-youssef",
+      "id": "morocco-2027:evidence:attraction-madraca-ben-youssef",
       "type": "Evidence",
       "claim": "A ficha de Madraça Ben Youssef — Marrakech registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.",
       "subject": {
@@ -1010,7 +1010,7 @@
       "notes": "A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita."
     },
     {
-      "id": "morocco-2027:evidence:attraction:palacio-bahia",
+      "id": "morocco-2027:evidence:attraction-palacio-bahia",
       "type": "Evidence",
       "claim": "A ficha de Palácio Bahia — Marrakech registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.",
       "subject": {
@@ -1026,7 +1026,7 @@
       "notes": "A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita."
     },
     {
-      "id": "morocco-2027:evidence:attraction:palacio-el-badi",
+      "id": "morocco-2027:evidence:attraction-palacio-el-badi",
       "type": "Evidence",
       "claim": "A ficha de Palácio El Badi — Marrakech registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.",
       "subject": {
@@ -1042,7 +1042,7 @@
       "notes": "A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita."
     },
     {
-      "id": "morocco-2027:evidence:attraction:tumulos-saadianos",
+      "id": "morocco-2027:evidence:attraction-tumulos-saadianos",
       "type": "Evidence",
       "claim": "A ficha de Túmulos Saadianos — Marrakech registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.",
       "subject": {
@@ -1058,7 +1058,7 @@
       "notes": "A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita."
     },
     {
-      "id": "morocco-2027:evidence:attraction:jardim-majorelle",
+      "id": "morocco-2027:evidence:attraction-jardim-majorelle",
       "type": "Evidence",
       "claim": "A ficha de Jardim Majorelle — Marrakech registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.",
       "subject": {
@@ -1075,7 +1075,7 @@
       "notes": "A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita."
     },
     {
-      "id": "morocco-2027:evidence:attraction:madraca-al-attarine",
+      "id": "morocco-2027:evidence:attraction-madraca-al-attarine",
       "type": "Evidence",
       "claim": "A ficha de Madraça Al-Attarine — Fez registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.",
       "subject": {
@@ -1092,7 +1092,7 @@
       "notes": "A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita."
     },
     {
-      "id": "morocco-2027:evidence:attraction:medina-de-fez-el-bali",
+      "id": "morocco-2027:evidence:attraction-medina-de-fez-el-bali",
       "type": "Evidence",
       "claim": "A ficha de Medina de Fez el-Bali registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.",
       "subject": {
@@ -1108,7 +1108,7 @@
       "notes": "A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita."
     },
     {
-      "id": "morocco-2027:evidence:attraction:museu-al-batha-de-artes-islamicas",
+      "id": "morocco-2027:evidence:attraction-museu-al-batha-de-artes-islamicas",
       "type": "Evidence",
       "claim": "A ficha de Museu Al Batha de Artes Islâmicas — Fez registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.",
       "subject": {
@@ -1124,7 +1124,7 @@
       "notes": "A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita."
     },
     {
-      "id": "morocco-2027:evidence:attraction:madraca-bou-inania",
+      "id": "morocco-2027:evidence:attraction-madraca-bou-inania",
       "type": "Evidence",
       "claim": "A ficha de Madraça Bou Inania — Fez registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.",
       "subject": {
@@ -1140,7 +1140,7 @@
       "notes": "A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita."
     },
     {
-      "id": "morocco-2027:evidence:attraction:curtumes-chouara",
+      "id": "morocco-2027:evidence:attraction-curtumes-chouara",
       "type": "Evidence",
       "claim": "A ficha de Curtumes Chouara — Fez registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.",
       "subject": {
@@ -1156,7 +1156,7 @@
       "notes": "A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita."
     },
     {
-      "id": "morocco-2027:evidence:attraction:torre-hassan-e-mausoleu-de-mohammed-v",
+      "id": "morocco-2027:evidence:attraction-torre-hassan-e-mausoleu-de-mohammed-v",
       "type": "Evidence",
       "claim": "A ficha de Torre Hassan e Mausoléu de Mohammed V — Rabat registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.",
       "subject": {
@@ -1172,7 +1172,7 @@
       "notes": "A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita."
     },
     {
-      "id": "morocco-2027:evidence:attraction:chellah-sitio-arqueologico-de-rabat",
+      "id": "morocco-2027:evidence:attraction-chellah-sitio-arqueologico-de-rabat",
       "type": "Evidence",
       "claim": "A ficha de Chellah — sítio arqueológico de Rabat registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.",
       "subject": {
@@ -1188,7 +1188,7 @@
       "notes": "A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita."
     },
     {
-      "id": "morocco-2027:evidence:attraction:kasbah-dos-oudaias",
+      "id": "morocco-2027:evidence:attraction-kasbah-dos-oudaias",
       "type": "Evidence",
       "claim": "A ficha de Kasbah dos Oudaias — Rabat registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.",
       "subject": {
@@ -1205,7 +1205,7 @@
       "notes": "A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita."
     },
     {
-      "id": "morocco-2027:evidence:attraction:mesquita-hassan-ii",
+      "id": "morocco-2027:evidence:attraction-mesquita-hassan-ii",
       "type": "Evidence",
       "claim": "A ficha de Mesquita Hassan II — Casablanca registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.",
       "subject": {
@@ -1221,7 +1221,7 @@
       "notes": "A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita."
     },
     {
-      "id": "morocco-2027:evidence:food:tajine",
+      "id": "morocco-2027:evidence:food-tajine",
       "type": "Evidence",
       "claim": "Fontes de referência e contexto culinário registrados para Tajine.",
       "subject": {
@@ -1237,7 +1237,7 @@
       "notes": "A descrição apresenta variantes regionais; confirmar ingredientes e oferta com o estabelecimento."
     },
     {
-      "id": "morocco-2027:evidence:food:cha-marroquino-de-hortela",
+      "id": "morocco-2027:evidence:food-cha-marroquino-de-hortela",
       "type": "Evidence",
       "claim": "Fontes de referência e contexto culinário registrados para Chá marroquino de hortelã.",
       "subject": {
@@ -1253,7 +1253,7 @@
       "notes": "A descrição apresenta variantes regionais; confirmar ingredientes e oferta com o estabelecimento."
     },
     {
-      "id": "morocco-2027:evidence:restaurant:argana",
+      "id": "morocco-2027:evidence:restaurant-argana",
       "type": "Evidence",
       "claim": "O site e o menu oficiais do Restaurant Argana identificam especialidades, preços publicados e horário de funcionamento.",
       "subject": {
@@ -1271,7 +1271,7 @@
       "notes": "Oferta, preços, horário e meios de pagamento devem ser reconfirmados diretamente antes da visita."
     },
     {
-      "id": "morocco-2027:budget:admission:madraca-ben-youssef",
+      "id": "morocco-2027:budget:admission-madraca-ben-youssef",
       "type": "BudgetItem",
       "label": "Ingresso · Madraça Ben Youssef — Marrakech",
       "amount_min": 50,
@@ -1289,13 +1289,13 @@
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:attraction:madraca-ben-youssef"
+          "id": "morocco-2027:evidence:attraction-madraca-ben-youssef"
         }
       ],
       "booking_status": "not_booked"
     },
     {
-      "id": "morocco-2027:budget:admission:palacio-bahia",
+      "id": "morocco-2027:budget:admission-palacio-bahia",
       "type": "BudgetItem",
       "label": "Ingresso · Palácio Bahia — Marrakech",
       "amount_min": 100,
@@ -1313,13 +1313,13 @@
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:attraction:palacio-bahia"
+          "id": "morocco-2027:evidence:attraction-palacio-bahia"
         }
       ],
       "booking_status": "not_booked"
     },
     {
-      "id": "morocco-2027:budget:admission:palacio-el-badi",
+      "id": "morocco-2027:budget:admission-palacio-el-badi",
       "type": "BudgetItem",
       "label": "Ingresso · Palácio El Badi — Marrakech",
       "amount_min": 100,
@@ -1337,13 +1337,13 @@
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:attraction:palacio-el-badi"
+          "id": "morocco-2027:evidence:attraction-palacio-el-badi"
         }
       ],
       "booking_status": "not_booked"
     },
     {
-      "id": "morocco-2027:budget:admission:tumulos-saadianos",
+      "id": "morocco-2027:budget:admission-tumulos-saadianos",
       "type": "BudgetItem",
       "label": "Ingresso · Túmulos Saadianos — Marrakech",
       "amount_min": 100,
@@ -1361,13 +1361,13 @@
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:attraction:tumulos-saadianos"
+          "id": "morocco-2027:evidence:attraction-tumulos-saadianos"
         }
       ],
       "booking_status": "not_booked"
     },
     {
-      "id": "morocco-2027:budget:admission:jardim-majorelle",
+      "id": "morocco-2027:budget:admission-jardim-majorelle",
       "type": "BudgetItem",
       "label": "Ingresso · Jardim Majorelle — Marrakech",
       "amount_min": 170,
@@ -1385,13 +1385,13 @@
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:attraction:jardim-majorelle"
+          "id": "morocco-2027:evidence:attraction-jardim-majorelle"
         }
       ],
       "booking_status": "not_booked"
     },
     {
-      "id": "morocco-2027:budget:admission:madraca-al-attarine",
+      "id": "morocco-2027:budget:admission-madraca-al-attarine",
       "type": "BudgetItem",
       "label": "Ingresso · Madraça Al-Attarine — Fez",
       "amount_min": 60,
@@ -1409,13 +1409,13 @@
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:attraction:madraca-al-attarine"
+          "id": "morocco-2027:evidence:attraction-madraca-al-attarine"
         }
       ],
       "booking_status": "not_booked"
     },
     {
-      "id": "morocco-2027:budget:admission:museu-al-batha-de-artes-islamicas",
+      "id": "morocco-2027:budget:admission-museu-al-batha-de-artes-islamicas",
       "type": "BudgetItem",
       "label": "Ingresso · Museu Al Batha de Artes Islâmicas — Fez",
       "amount_min": 60,
@@ -1433,13 +1433,13 @@
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:attraction:museu-al-batha-de-artes-islamicas"
+          "id": "morocco-2027:evidence:attraction-museu-al-batha-de-artes-islamicas"
         }
       ],
       "booking_status": "not_booked"
     },
     {
-      "id": "morocco-2027:budget:admission:madraca-bou-inania",
+      "id": "morocco-2027:budget:admission-madraca-bou-inania",
       "type": "BudgetItem",
       "label": "Ingresso · Madraça Bou Inania — Fez",
       "amount_min": 20,
@@ -1457,13 +1457,13 @@
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:attraction:madraca-bou-inania"
+          "id": "morocco-2027:evidence:attraction-madraca-bou-inania"
         }
       ],
       "booking_status": "not_booked"
     },
     {
-      "id": "morocco-2027:budget:admission:chellah-sitio-arqueologico-de-rabat",
+      "id": "morocco-2027:budget:admission-chellah-sitio-arqueologico-de-rabat",
       "type": "BudgetItem",
       "label": "Ingresso · Chellah — sítio arqueológico de Rabat",
       "amount_min": 70,
@@ -1481,13 +1481,13 @@
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:attraction:chellah-sitio-arqueologico-de-rabat"
+          "id": "morocco-2027:evidence:attraction-chellah-sitio-arqueologico-de-rabat"
         }
       ],
       "booking_status": "not_booked"
     },
     {
-      "id": "morocco-2027:budget:admission:mesquita-hassan-ii",
+      "id": "morocco-2027:budget:admission-mesquita-hassan-ii",
       "type": "BudgetItem",
       "label": "Ingresso · Mesquita Hassan II — Casablanca",
       "amount_min": 140,
@@ -1505,7 +1505,7 @@
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:attraction:mesquita-hassan-ii"
+          "id": "morocco-2027:evidence:attraction-mesquita-hassan-ii"
         }
       ],
       "booking_status": "not_booked"
@@ -1529,7 +1529,7 @@
         {
           "scope": "trip",
           "type": "Evidence",
-          "id": "morocco-2027:evidence:restaurant:argana"
+          "id": "morocco-2027:evidence:restaurant-argana"
         }
       ],
       "booking_status": "not_booked"
@@ -1544,6 +1544,98 @@
       "cost_scope": "per_group",
       "certainty": "estimate",
       "category": "trip_total",
+      "booking_status": "not_booked"
+    },
+    {
+      "id": "morocco-2027:evidence:transport-marrakech",
+      "type": "Evidence",
+      "claim": "Fontes consultadas para o transporte local e as modalidades de circulação em marrakech.",
+      "subject": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:marrakech"
+      },
+      "status": "needs_reconfirmation",
+      "certainty": "fact",
+      "sources": [
+        "https://www.visitmarrakech.com/en/transport"
+      ],
+      "notes": "Tarifas, frequências, linhas e condições operacionais devem ser reconfirmadas antes da viagem."
+    },
+    {
+      "id": "morocco-2027:evidence:transport-fez",
+      "type": "Evidence",
+      "claim": "Fontes consultadas para o transporte local e as modalidades de circulação em fez.",
+      "subject": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:fez"
+      },
+      "status": "needs_reconfirmation",
+      "certainty": "fact",
+      "sources": [
+        "https://www.riadjamai.com/en/organizing-your-trip/getting-around-fez/",
+        "https://www.moroccomuseum.com/en/guides-inspirations/fes-comment-venir-se-deplacer"
+      ],
+      "notes": "Tarifas, frequências, linhas e condições operacionais devem ser reconfirmadas antes da viagem."
+    },
+    {
+      "id": "morocco-2027:evidence:transport-rabat",
+      "type": "Evidence",
+      "claim": "Fontes consultadas para o transporte local e as modalidades de circulação em rabat.",
+      "subject": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:rabat"
+      },
+      "status": "needs_reconfirmation",
+      "certainty": "fact",
+      "sources": [
+        "https://www.tram-way.ma/en/who-we-are/",
+        "https://www.tram-way.ma/en/ticket-and-fines/",
+        "https://www.tram-way.ma/en/tram-user-guide/"
+      ],
+      "notes": "Tarifas, frequências, linhas e condições operacionais devem ser reconfirmadas antes da viagem."
+    },
+    {
+      "id": "morocco-2027:evidence:transport-casablanca",
+      "type": "Evidence",
+      "claim": "Fontes consultadas para o transporte local e as modalidades de circulação em casablanca.",
+      "subject": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:casablanca"
+      },
+      "status": "needs_reconfirmation",
+      "certainty": "fact",
+      "sources": [
+        "https://www.casatramway.ma/",
+        "https://www.ratpdev.com/fr/casablanca/"
+      ],
+      "notes": "Tarifas, frequências, linhas e condições operacionais devem ser reconfirmadas antes da viagem."
+    },
+    {
+      "id": "morocco-2027:budget:restaurant-argana-tanjia",
+      "type": "BudgetItem",
+      "label": "Tanjia marrakchia · Restaurant Argana",
+      "amount_min": 150,
+      "amount_max": 150,
+      "currency": "MAD",
+      "cost_scope": "per_item",
+      "certainty": "fact",
+      "category": "dining",
+      "related_entity": {
+        "scope": "trip",
+        "type": "Restaurant",
+        "id": "morocco-2027:restaurant:restaurant-argana"
+      },
+      "evidence_refs": [
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "morocco-2027:evidence:restaurant-argana"
+        }
+      ],
       "booking_status": "not_booked"
     }
   ]

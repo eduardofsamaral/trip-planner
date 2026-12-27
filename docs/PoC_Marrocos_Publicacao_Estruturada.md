@@ -18,9 +18,9 @@ permalink: /metodo/poc-marrocos-publicacao-estruturada/
 - 6 grupos de visita: quatro bases, um circuito itinerante e um bate-volta.
 - 3 etapas de rota e 20 planos diários; 18 dias-base e dois dias opcionais de contingência.
 - 20 atividades tipadas, ligadas aos dias por referências estáveis.
-- 23 fichas editoriais migradas: 4 cidades, 16 atrações, 2 experiências gastronômicas e 1 restaurante.
+- 23 fichas editoriais migradas: 4 cidades (incluindo perfil, chegada/circulação e transporte local), 16 atrações, 2 experiências gastronômicas e 1 restaurante.
 - 25 ativos e usos de mídia com texto alternativo, créditos e licenças quando presentes na fonte.
-- Evidências de visitação e preços e 12 itens de orçamento, incluindo o total preliminar de R$ 31.600–41.500 para duas pessoas.
+- 21 evidências de visitação e preços e 13 itens de orçamento, incluindo o total preliminar de R$ 31.600–41.500 para duas pessoas.
 
 ## Publication Plan
 
@@ -32,7 +32,7 @@ O inventário permanece `incomplete` e a publicação `partial`.
 
 ## Lacunas mantidas explícitas
 
-A estrutura editorial ainda não cobre integralmente voos internacionais, visto e entrada, orçamento detalhado e sazonalidade, transportes locais, contatos de emergência, preparação e informações práticas. Esses conteúdos permanecem na fonte legada e no inventário de migração; não foram considerados concluídos nem descartados.
+A estrutura editorial ainda não cobre integralmente voos internacionais, visto e entrada, orçamento detalhado e sazonalidade, transporte do circuito e conexões ferroviárias, contatos de emergência, preparação e informações práticas. Esses conteúdos permanecem na fonte legada e no inventário de migração; não foram considerados concluídos nem descartados.
 
 O circuito Atlas–Saara mantém quatro pernoites, com a primeira região de pernoite ainda não individualizada, duas noites previstas em Merzouga e uma em Midelt. Operador, padrão do acampamento, transporte de bagagem e horários continuam pendentes. Meknes é o bate-volta prioritário; Volubilis permanece opcional.
 

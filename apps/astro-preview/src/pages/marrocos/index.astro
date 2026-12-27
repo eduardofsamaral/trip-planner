@@ -139,7 +139,7 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
     <section class="trip-route" aria-labelledby="pending-title" data-testid="pending-migration">
       <div class="catalog-heading"><div><h2 id="pending-title">Conteúdo ainda em estruturação</h2><p>Unidades identificadas na fonte, mas ainda sem ficha tipada publicável.</p></div></div>
       <ul>{pendingUnits.map((unit) => <li><strong>{pendingLabel(unit.id)}</strong><span> · {unit.section}</span></li>)}</ul>
-      <p>Voos, visto, orçamento detalhado, contatos, preparação, transportes locais e a reconciliação integral das fontes continuam no inventário de migração; não foram omitidos nem considerados concluídos.</p>
+      <p>Voos, visto, orçamento detalhado, contatos, preparação, transporte do circuito e confirmação de conexões ferroviárias continuam no inventário de migração; não foram omitidos nem considerados concluídos.</p>
     </section>
   </main>
 </BaseLayout>
