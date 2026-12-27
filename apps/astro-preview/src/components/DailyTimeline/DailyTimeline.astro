@@ -1,7 +1,7 @@
 ---
 import "./DailyTimeline.css";
 interface Props {
-  days: Array<Record<string, any>>;
+  days: Array<{ dayNumber: number; kind: string; title: string; localDate?: string; summary?: string; entries: Array<Record<string, any>>; base?: { name: string }; overnightPlace?: { name: string } }>;
   formatDate: (value?: string) => string;
   activityTypeLabel: (value?: string) => string;
   certaintyLabel: (value?: string) => string;
@@ -23,7 +23,7 @@ const { days, formatDate, activityTypeLabel, certaintyLabel, transportModeLabel 
         </header>
         {day.summary && <p class="daily-timeline__summary">{day.summary}</p>}
         {day.entries.length > 0 && <div class="daily-timeline__entries">
-          {day.entries.map((entry) => (
+          {day.entries.map((entry: Record<string, any>) => (
             <div class="daily-timeline__entry">
               <span class="daily-timeline__entry-label">
                 {entry.kind === "activity" && entry.activityType ? activityTypeLabel(entry.activityType) : entry.kind === "transport" ? `Transporte · ${transportModeLabel(entry.mode)}` : entry.kind === "excursion" ? `Excursão · ${transportModeLabel(entry.transportMode)}` : "Atividade"}
