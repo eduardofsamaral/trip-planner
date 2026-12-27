@@ -22,7 +22,7 @@ Princípios obrigatórios:
 - Componentes consomem preferencialmente tokens semânticos, não valores primitivos nem cores literais.
 - O tema fornece os valores dos papéis semânticos; não é uma camada paralela de estilos.
 - Semelhança visual não implica compartilhamento de conteúdo, dados, regras de domínio ou árvore DOM.
-- Geometria e layout específicos permanecem locais quando não representam uma intenção reutilizável.
+- Geometria e layout podem ser específicos de um componente, mas sua declaração CSS permanece exclusivamente na folha centralizada; nunca dentro do arquivo do componente Astro.
 - Tokens específicos de componente são permitidos quando uma necessidade recorrente e comprovada os justificar.
 - Acessibilidade, legibilidade e comportamento responsivo são requisitos funcionais.
 - Não preservar regras visuais obsoletas apenas para manter roteiros ainda não migrados. O Egito é a referência visual vigente; outros roteiros serão migrados posteriormente.
@@ -310,7 +310,7 @@ A responsividade deve ser validada nos componentes e páginas reais, não apenas
 - Preservar proporções e conteúdo essencial das imagens.
 - Reorganizar grids conforme o espaço disponível.
 - Não introduzir breakpoints quase coincidentes sem evidência.
-- Manter geometria local quando ela expressar uma necessidade específica do componente.
+- Manter a geometria específica do componente na folha de estilos centralizada, nunca em blocos de estilo locais.
 
 Os breakpoints são decisões de implementação documentadas no catálogo técnico. Custom properties não devem ser usadas como valores de breakpoint em media queries.
 
@@ -577,7 +577,7 @@ A arquitetura distingue tokens primitivos, tokens semânticos, papéis de tema e
 ### 12.2 Regra para valores locais
 
 Não tratar toda declaração literal como violação. Classificar antes de migrar:
-- **Estrutura/geométrica:** grids, breakpoints, proporções e dimensões de mídia, posicionamento, recorte, overflow, largura/altura intrínseca e alinhamentos próprios podem permanecer no componente.
+- **Estrutura/geométrica:** grids, breakpoints, proporções e dimensões de mídia, posicionamento, recorte, overflow, largura/altura intrínseca e alinhamentos próprios podem ser específicos do componente, mas devem ser declarados na folha centralizada; em Astro, nunca no próprio arquivo `.astro`.
 - **Composição contextual:** espaçamentos e dimensões pontuais podem permanecer locais quando definem uma composição única; recorrência com a mesma intenção exige avaliar tokens existentes.
 - **Linguagem visual compartilhada:** cores, papéis tipográficos, raios, bordas, sombras, foco e movimento recorrentes devem consumir tokens semânticos. Novos valores literais exigem justificativa documentada.
 - **Exceção visual localizada:** gradientes, overlays e efeitos específicos podem permanecer locais quando não houver papel semântico adequado, desde que seletor, finalidade, consumidor e motivo sejam registrados.
