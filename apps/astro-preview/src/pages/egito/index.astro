@@ -191,8 +191,9 @@ const transportModeLabel = (value?: string) => ({
                     <div class="trip-city-chapter__topline"><p class="trip-city-chapter__eyebrow">Cidade-base · {String(index + 1).padStart(2, "0")}</p><span class="trip-city-chapter__nights">{base.overnightCount ?? 0} pernoites</span></div>
                     <div class="trip-city-chapter__identity"><div class="trip-city-chapter__copy"><h3>{base.title}</h3><p>{base.notes}</p></div></div>
                   </header>
-                  {base.editorialItems.length > 0 && <div data-testid="editorial-content"><EditorialSections items={base.editorialItems} media={media as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => ["city-context", "attractions", "gastronomy", "restaurants", "accommodation"].includes(section.id))} compactCityHeader={true} /></div>}
+                  {base.editorialItems.length > 0 && <div data-testid="editorial-content"><EditorialSections items={base.editorialItems} media={media as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => ["city-context", "attractions"].includes(section.id))} compactCityHeader={true} /></div>}
                   {base.dayTrips.length > 0 && <section class="day-trip-overview" aria-label={`Bate-voltas a partir de ${base.title}`}><h4>Bate-voltas e excursões</h4><div class="day-trip-overview__grid">{base.dayTrips.map((tripGroup) => <article class="day-trip-overview__card" data-testid="day-trip-card"><h5>{tripGroup.title}</h5><p>{tripGroup.notes}</p><span class="day-trip-overview__route">{tripGroup.places.map((place) => place.name).join(" · ")}</span></article>)}</div></section>}
+                  {base.editorialItems.length > 0 && <EditorialSections items={base.editorialItems} media={media as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => ["gastronomy", "restaurants", "accommodation"].includes(section.id))} compactCityHeader={true} />}
                 </section>
               );
             })}
