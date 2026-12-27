@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 3.1  
+**Versão:** 3.2  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -169,7 +169,7 @@ As tabs compartilham o mesmo contrato visual, interação, hierarquia e acessibi
 
 ### 3.2 Conteúdo de cada tipo de agrupamento
 
-**Cidade-base** — `CityEditorial.sections.context` é obrigatório e deve conter um único parágrafo objetivo sobre a cidade: sua importância histórica, cultural, geográfica ou seu papel no percurso. Esse contexto deve tratar da cidade como um todo, sem repetir a descrição de monumentos ou experiências detalhadas em fichas de atrações. O parágrafo deve explicar a importância histórica, cultural, geográfica ou o papel urbano da cidade. Não repetir a descrição de monumentos ou experiências detalhadas em fichas de atrações. O cabeçalho da cidade já informa sua função e quantidade de noites; não criar texto de perfil que repita a logística, a permanência ou a justificativa do agrupamento. Apresentar o contexto diretamente, sem subseção histórica, listas de experiências ou subtítulos.
+**Cidade-base** — `CityEditorial.about` é obrigatório e deve conter um único parágrafo objetivo sobre a cidade: sua importância histórica, cultural, geográfica ou seu papel no percurso. O campo `about` é um descritivo, não uma seção editorial: deve conter um único parágrafo objetivo sobre a cidade como um todo, explicando sua importância histórica, cultural, geográfica ou urbana. O cabeçalho da cidade já informa sua função e quantidade de noites; não criar texto de perfil que repita a logística, a permanência ou a justificativa do agrupamento. Não criar `sections.context` nem subdivisões para esse conteúdo. O renderer apresenta `about` diretamente sob o título “Sobre a cidade”.
 
 No modelo editorial estruturado, `CityEditorial` pode registrar `profile`, `arrival_and_mobility` e `local_transport`; `FoodEditorial` declara `category_label`; `RestaurantEditorial` e `StayEditorial` declaram `area_label` quando houver localização pesquisada. Esses rótulos são dados editoriais, não texto fixo do renderer. Os campos são condicionais: preservar o conteúdo efetivamente pesquisado sem criar blocos vazios nem misturar transporte local com o circuito interurbano.
 1. Contexto objetivo da cidade; logística de chegada/permanência somente quando acrescentar informação que não esteja no cabeçalho.
@@ -538,3 +538,6 @@ Para circuitos itinerantes, a descrição deve apresentar a experiência da trav
 A autoridade do dado é o campo efetivamente consumido pelo renderer. No fluxo `trip/visit-group-chapter.html type="city"` → `trip/city-chapter.html` → `components/chapter-header.html`, o texto exibido é obtido de `page.bases[].role`, repassado como `description`. Um parâmetro `description` enviado à chamada externa de cidade não altera o cabeçalho se o include intermediário não o encaminhar. Em circuitos, usar o `description` encaminhado ao `chapter-header.html`.
 
 A regra abrange todos os 16 roteiros existentes e novos roteiros. Conexões técnicas sem visita ou noite turístico são exceção e podem ser descritas pela função operacional, sem serem apresentadas como destinos.
+
+
+**Vocabulário de hospedagem:** usar “noite/noites” para quantidades e indicadores (por exemplo, “5 noites em Cairo”); preservar “pernoite” quando designar o ato ou a necessidade de passar a noite em um local (por exemplo, “pernoite em Midelt”, “exige pernoite no deserto” ou “pernoite logístico”). Não substituir termos de domínio como `overnightCount` e `overnightPlace`.
