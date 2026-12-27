@@ -168,4 +168,59 @@ describe("Egypt typed editorial aggregate", () => {
       expect(find(id), id).toBeTruthy();
     }
   });
+
+  it("loads the Giza and Sphinx attraction as one editorial fiche over distinct Places and the planned Activity", () => {
+    const loaded = loadTripDataset({
+      manifestYaml: read("data/trips/egito/manifest.yaml"),
+      sharedAggregateYamls: [read("data/trips/egito/shared.yaml")],
+      aggregateYamls: [
+        read("data/trips/egito/trip.yaml"),
+        read("data/trips/egito/domain.yaml"),
+        read("data/trips/egito/editorial.yaml"),
+      ],
+    });
+    const blocking = loaded.issues.filter((issue) => issue.severity === "blocking");
+    expect(blocking, JSON.stringify(blocking, null, 2)).toEqual([]);
+    const records = loaded.dataset!.records;
+    const find = (id: string) => records.find((record) => record.id === id);
+    const editorial = find("egypt-2027:editorial:giza-plateau-and-sphinx");
+
+    expect(editorial).toMatchObject({
+      type: "AttractionEditorial",
+      title: "Planalto de Gizé e Esfinge",
+      classification: "must_see",
+      subject_refs: [
+        { scope: "shared", type: "Place", id: "place:attraction:pyramids-giza" },
+        { scope: "shared", type: "Place", id: "place:attraction:giza-plateau" },
+        { scope: "shared", type: "Place", id: "place:attraction:great-sphinx" },
+        { scope: "trip", type: "Activity", id: "egypt-2027:activity:day-03" },
+      ],
+      sections: {
+        estimated_duration: "3–5 h, sem contar trânsito e transfer.",
+        when_to_visit: expect.stringContaining("Na abertura"),
+      },
+    });
+    expect(find("egypt-2027:evidence:giza-plateau-admission")).toBeTruthy();
+    expect(find("egypt-2027:evidence:giza-plateau-hours")).toBeTruthy();
+    expect(find("egypt-2027:budget:giza-general-admission")).toMatchObject({
+      type: "BudgetItem", amount_min: 700, amount_max: 700, currency: "EGP", cost_scope: "per_person",
+      related_entity: { scope: "shared", type: "Place", id: "place:attraction:giza-plateau" },
+    });
+    expect(find("egypt-2027:budget:great-pyramid-khufu-interior")).toMatchObject({
+      type: "BudgetItem", amount_min: 1000, amount_max: 1000, currency: "EGP", cost_scope: "per_person",
+      related_entity: { scope: "shared", type: "Place", id: "place:attraction:pyramids-giza" },
+    });
+    expect(find("egypt-2027:media-asset:giza-plateau-experience")).toMatchObject({
+      type: "MediaAsset",
+      credit: "Abhishek Vijay · CC BY-SA 4.0",
+      license: "CC BY-SA 4.0",
+    });
+    expect(find("egypt-2027:media-usage:giza-plateau-experience")).toMatchObject({
+      type: "MediaUsage",
+      role: "hero",
+      visibility: "public",
+      subject: { scope: "shared", type: "Place", id: "place:attraction:giza-plateau" },
+    });
+  });
+
 });
