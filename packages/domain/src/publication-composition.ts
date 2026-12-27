@@ -161,7 +161,7 @@ export function composePublicationDocument(
   const issues: PublicationCompositionIssue[] = [];
   const manifest = dataset.manifest as DomainDataset["manifest"] & Record<string, unknown>;
   const siteVisibility = manifest.site_visibility === "withheld" ? "withheld" : "public";
-  const empty = {
+  const empty: Omit<PublicationDocument, "status" | "issues"> = {
     trip: {
       id: manifest.trip_id,
       title: asString(manifest.title) ?? manifest.trip_id,
@@ -188,9 +188,6 @@ export function composePublicationDocument(
   }
   if (stage.status === "withheld" || siteVisibility === "withheld") {
     return { ...empty, status: "withheld", issues: [] };
-  }
-  if (stage.status !== "ready") {
-    return { ...empty, status: "blocked", issues: [{ code: "publication-stage-not-ready", message: "O staging editorial não está pronto para composição." }] };
   }
   if (manifest.site_visibility !== "public") {
     issues.push({ code: "publication-visibility-mismatch", message: "O manifesto precisa declarar site_visibility: public para compor uma página pública.", path: "manifest.site_visibility" });
