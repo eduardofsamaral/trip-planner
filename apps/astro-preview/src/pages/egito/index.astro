@@ -182,12 +182,6 @@ const formatBudgetItem = (item: Record<string, unknown>) => {
   return quantity > 1 ? unit + " " + scope + " × " + quantity + " = " + total : unit + " " + scope;
 };
 const statusLabel = document.status === "partial" ? "Preview parcial" : document.status;
-const certaintyLabel = (value?: string) => ({
-  suggestion: "Sugestão",
-  planned: "Planejada",
-  confirmed: "Confirmada",
-  estimate: "Estimativa",
-}[value ?? ""] ?? value ?? "");
 const transportModeLabel = (value?: string) => ({
   flight: "Aéreo",
   bus: "Ônibus",
@@ -301,7 +295,7 @@ const transportModeLabel = (value?: string) => ({
           <div class="catalog-heading">
             <div><h2 id="calendar-title">Execução detalhada</h2><p>Calendário da viagem: sequência diária organizada por base, deslocamentos e excursões.</p></div>
           </div>
-          <DailyTimeline days={dayPlans} formatDate={formatDate} certaintyLabel={certaintyLabel} transportModeLabel={transportModeLabel} />
+          <DailyTimeline days={dayPlans} formatDate={formatDate} transportModeLabel={transportModeLabel} />
         </section>
 
 
