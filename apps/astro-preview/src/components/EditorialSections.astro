@@ -210,6 +210,49 @@ const editorialComponents = {
         });
       }
 
+      if (group.type === "FoodEditorial") {
+        return (
+          <section
+            class="trip-route"
+            aria-label={group.title}
+            data-testid="editorial-group-FoodEditorial"
+          >
+            <div class="catalog-heading">
+              <div>
+                <h2>{group.title}</h2>
+              </div>
+            </div>
+            <div
+              class="food-carousel"
+              role="region"
+              aria-label={group.title}
+              aria-roledescription="carrossel"
+              tabindex="0"
+              data-testid="food-carousel"
+            >
+              <div class="food-carousel__track">
+                {entries.map((item) => {
+                  const props = {
+                    item,
+                    images: mediaFor(item),
+                    priority: classification(item.classification),
+                    summary:
+                      typeof item.summary === "string" ? item.summary : "",
+                    details: detailEntries(asRecord(item.sections)),
+                    titleFor,
+                    plainLines,
+                    detailEntries,
+                    classification,
+                  };
+
+                  return <Food {...props} />;
+                })}
+              </div>
+            </div>
+          </section>
+        );
+      }
+
       return (
         <section
           class="trip-route"
