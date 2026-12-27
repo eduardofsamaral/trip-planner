@@ -217,7 +217,7 @@ function resolveDayEntry(
       kind: "transport",
       id: record.id,
       sequence,
-      title,
+      title: asString(record.title) ?? (from.name + " → " + to.name),
       mode: asString(record.mode),
       from,
       to,
