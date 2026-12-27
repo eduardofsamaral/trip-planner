@@ -151,20 +151,6 @@ const formatBudgetRange = (min: unknown, max: unknown) => {
   return `${currencySymbol} ${amount.format(min)}–${amount.format(max)}`;
 };
 const statusLabel = document.status === "partial" ? "Preview parcial" : document.status;
-const activityTypeLabel = (value?: string) => ({
-  attraction: "Atração",
-  excursion: "Excursão",
-  transfer: "Transfer",
-  transport: "Transporte",
-  experience: "Experiência",
-  rest: "Pausa",
-}[value ?? ""] ?? value ?? "");
-const certaintyLabel = (value?: string) => ({
-  suggestion: "Sugestão",
-  planned: "Planejada",
-  confirmed: "Confirmada",
-  estimate: "Estimativa",
-}[value ?? ""] ?? value ?? "");
 const transportModeLabel = (value?: string) => ({
   flight: "Aéreo",
   bus: "Ônibus",
@@ -278,7 +264,7 @@ const transportModeLabel = (value?: string) => ({
           <div class="catalog-heading">
             <div><h2 id="calendar-title">Execução detalhada</h2><p>Calendário da viagem: sequência diária organizada por base, deslocamentos e excursões.</p></div>
           </div>
-          <DailyTimeline days={dayPlans} formatDate={formatDate} activityTypeLabel={activityTypeLabel} certaintyLabel={certaintyLabel} transportModeLabel={transportModeLabel} />
+          <DailyTimeline days={dayPlans} formatDate={formatDate} transportModeLabel={transportModeLabel} />
         </section>
 
 
