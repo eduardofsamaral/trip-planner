@@ -191,11 +191,13 @@ const editorialComponents = {
           aria-label={group.title}
           data-testid={`editorial-group-${group.type}`}
         >
-          <div class="catalog-heading">
-            <div>
-              <h2>{group.title}</h2>
+          {group.type !== "CityEditorial" && (
+            <div class="catalog-heading">
+              <div>
+                <h2>{group.title}</h2>
+              </div>
             </div>
-          </div>
+          )}
 
           {entries.map((item) => {
             const props = {
