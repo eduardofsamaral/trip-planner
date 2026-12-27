@@ -14,15 +14,49 @@
       "source_block": 1,
       "source_heading": "Cidades-base > Cairo/Gizé",
       "field_provenance": {
-        "sections.route_role": {"source_range": {"start_line": 532, "end_line": 532}, "method": "exact-text", "review_state": "mapped"},
-        "sections.heritage[0]": {"source_range": {"start_line": 544, "end_line": 544}, "method": "exact-text", "review_state": "mapped"},
-        "sections.experiences[0]": {"source_range": {"start_line": 547, "end_line": 547}, "method": "exact-text", "review_state": "mapped"}
+        "sections.route_role": {
+          "source_range": {
+            "start_line": 532,
+            "end_line": 532
+          },
+          "method": "exact-text",
+          "review_state": "mapped"
+        },
+        "sections.heritage[0]": {
+          "source_range": {
+            "start_line": 544,
+            "end_line": 544
+          },
+          "method": "exact-text",
+          "review_state": "mapped"
+        },
+        "sections.experiences[0]": {
+          "source_range": {
+            "start_line": 547,
+            "end_line": 547
+          },
+          "method": "exact-text",
+          "review_state": "mapped"
+        }
       },
       "relations": [
-        {"scope": "shared", "type": "Place", "id": "place:city:cairo-giza"},
-        {"scope": "trip", "type": "VisitGroup", "id": "egypt-2027:visit-group:cairo-gize"}
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:cairo-giza"
+        },
+        {
+          "scope": "trip",
+          "type": "VisitGroup",
+          "id": "egypt-2027:visit-group:cairo-gize"
+        }
       ],
-      "publication": {"source_visibility": "PUBLIC", "record_status": "structured", "block_composition": "incomplete", "eligible": false}
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "incomplete",
+        "eligible": false
+      }
     },
     {
       "id": "egypt-2027:editorial:aswan",
@@ -30,15 +64,49 @@
       "source_block": 1,
       "source_heading": "Cidades-base > Aswan",
       "field_provenance": {
-        "sections.route_role": {"source_range": {"start_line": 1024, "end_line": 1024}, "method": "exact-text", "review_state": "mapped"},
-        "sections.heritage[0]": {"source_range": {"start_line": 1034, "end_line": 1034}, "method": "exact-text", "review_state": "mapped"},
-        "sections.experiences[0]": {"source_range": {"start_line": 1036, "end_line": 1036}, "method": "exact-text", "review_state": "mapped"}
+        "sections.route_role": {
+          "source_range": {
+            "start_line": 1024,
+            "end_line": 1024
+          },
+          "method": "exact-text",
+          "review_state": "mapped"
+        },
+        "sections.heritage[0]": {
+          "source_range": {
+            "start_line": 1034,
+            "end_line": 1034
+          },
+          "method": "exact-text",
+          "review_state": "mapped"
+        },
+        "sections.experiences[0]": {
+          "source_range": {
+            "start_line": 1036,
+            "end_line": 1036
+          },
+          "method": "exact-text",
+          "review_state": "mapped"
+        }
       },
       "relations": [
-        {"scope": "shared", "type": "Place", "id": "place:city:aswan"},
-        {"scope": "trip", "type": "VisitGroup", "id": "egypt-2027:visit-group:aswan"}
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:aswan"
+        },
+        {
+          "scope": "trip",
+          "type": "VisitGroup",
+          "id": "egypt-2027:visit-group:aswan"
+        }
       ],
-      "publication": {"source_visibility": "PUBLIC", "record_status": "structured", "block_composition": "incomplete", "eligible": false}
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "incomplete",
+        "eligible": false
+      }
     },
     {
       "id": "egypt-2027:editorial:luxor",
@@ -46,30 +114,382 @@
       "source_block": 1,
       "source_heading": "Cidades-base > Luxor",
       "field_provenance": {
-        "sections.route_role": {"source_range": {"start_line": 1440, "end_line": 1440}, "method": "exact-text", "review_state": "mapped"},
-        "sections.heritage[0]": {"source_range": {"start_line": 1452, "end_line": 1452}, "method": "exact-text", "review_state": "mapped"},
-        "sections.experiences[0]": {"source_range": {"start_line": 1455, "end_line": 1455}, "method": "exact-text", "review_state": "mapped"}
+        "sections.route_role": {
+          "source_range": {
+            "start_line": 1440,
+            "end_line": 1440
+          },
+          "method": "exact-text",
+          "review_state": "mapped"
+        },
+        "sections.heritage[0]": {
+          "source_range": {
+            "start_line": 1452,
+            "end_line": 1452
+          },
+          "method": "exact-text",
+          "review_state": "mapped"
+        },
+        "sections.experiences[0]": {
+          "source_range": {
+            "start_line": 1455,
+            "end_line": 1455
+          },
+          "method": "exact-text",
+          "review_state": "mapped"
+        }
       },
       "relations": [
-        {"scope": "shared", "type": "Place", "id": "place:city:luxor"},
-        {"scope": "trip", "type": "VisitGroup", "id": "egypt-2027:visit-group:luxor"}
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:luxor"
+        },
+        {
+          "scope": "trip",
+          "type": "VisitGroup",
+          "id": "egypt-2027:visit-group:luxor"
+        }
       ],
-      "publication": {"source_visibility": "PUBLIC", "record_status": "structured", "block_composition": "incomplete", "eligible": false}
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "incomplete",
+        "eligible": false
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:koshari",
+      "type": "FoodEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Cairo/Gizé > Gastronomia > Koshari",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 858,
+            "end_line": 871
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 866,
+            "end_line": 866
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections.context": {
+          "source_range": {
+            "start_line": 840,
+            "end_line": 845
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.consumption": {
+          "source_range": {
+            "start_line": 851,
+            "end_line": 853
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.where_to_find": {
+          "source_range": {
+            "start_line": 855,
+            "end_line": 857
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.caveats": {
+          "source_range": {
+            "start_line": 867,
+            "end_line": 868
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "FoodExperience.ingredients": {
+          "source_range": {
+            "start_line": 847,
+            "end_line": 849
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "FoodExperience.allergens": {
+          "source_range": {
+            "start_line": 867,
+            "end_line": 868
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "media": {
+          "source_range": {
+            "start_line": 861,
+            "end_line": 863
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "trip",
+          "type": "FoodExperience",
+          "id": "egypt-2027:food-experience:koshari"
+        },
+        {
+          "scope": "trip",
+          "type": "Restaurant",
+          "id": "egypt-2027:restaurant:koshary-abou-tarek"
+        },
+        {
+          "scope": "trip",
+          "type": "MediaUsage",
+          "id": "egypt-2027:media-usage:koshari"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "incomplete",
+        "eligible": false
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:koshary-abou-tarek",
+      "type": "RestaurantEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Cairo/Gizé > Restaurantes > Koshary Abou Tarek",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 925,
+            "end_line": 947
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections.specialties": {
+          "source_range": {
+            "start_line": 939,
+            "end_line": 941
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections.opening_hours": {
+          "source_range": {
+            "start_line": 916,
+            "end_line": 918
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.price_range": {
+          "source_range": {
+            "start_line": 919,
+            "end_line": 921
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.payment_methods": {
+          "source_range": {
+            "start_line": 922,
+            "end_line": 924
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.location_access": {
+          "source_range": {
+            "start_line": 944,
+            "end_line": 945
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "Evidence.official": {
+          "source_range": {
+            "start_line": 942,
+            "end_line": 945
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "Evidence.prices": {
+          "source_range": {
+            "start_line": 919,
+            "end_line": 921
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "media": {
+          "source_range": {
+            "start_line": 930,
+            "end_line": 932
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "trip",
+          "type": "Restaurant",
+          "id": "egypt-2027:restaurant:koshary-abou-tarek"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:cairo-giza"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:koshary-aboutarek-official"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:koshary-aboutarek-prices"
+        },
+        {
+          "scope": "trip",
+          "type": "MediaUsage",
+          "id": "egypt-2027:media-usage:koshary-abou-tarek"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "incomplete",
+        "eligible": false
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:obelisk-nile-hotel",
+      "type": "StayEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Aswan > Bairros e hospedagem > Comparação de hospedagens",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 1388,
+            "end_line": 1388
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections.profile": {
+          "source_range": {
+            "start_line": 1388,
+            "end_line": 1388
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections.location_and_surroundings": {
+          "source_range": {
+            "start_line": 1388,
+            "end_line": 1388
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections.rooms_and_services": {
+          "source_range": {
+            "start_line": 1388,
+            "end_line": 1388
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections.limitations": {
+          "source_range": {
+            "start_line": 1388,
+            "end_line": 1388
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections.price_and_conditions": {
+          "source_range": {
+            "start_line": 1388,
+            "end_line": 1388
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "Stay": {
+          "source_range": {
+            "start_line": 1388,
+            "end_line": 1388
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "Evidence": {
+          "source_range": {
+            "start_line": 1388,
+            "end_line": 1388
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "trip",
+          "type": "Stay",
+          "id": "egypt-2027:stay:obelisk-nile-hotel"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:aswan"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:obelisk-official-category-prices"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "incomplete",
+        "eligible": false
+      }
     }
   ],
   "coverage": {
     "selected_public_blocks": 5,
     "fully_structured_public_blocks": [],
-    "partially_structured_public_blocks": [1],
-    "unstructured_public_blocks": [2, 3, 4, 5],
-    "structured_editorial_record_count": 3,
+    "partially_structured_public_blocks": [
+      1
+    ],
+    "unstructured_public_blocks": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "structured_editorial_record_count": 6,
     "internal_content_included": false,
     "publication_status": "partial",
     "publication_eligible": false
   },
   "limitations": [
-    "Esta entrega estrutura parcialmente o PUBLIC-01: somente três fichas CityEditorial estão persistidas. Atrações, gastronomia, restaurantes, hospedagem e demais unidades do bloco continuam sem conversão.",
-    "A recomendação territorial de hospedagem permanece na fonte e não foi reinterpretada como CityEditorial porque seu contrato atual não possui campo próprio para recomendação de bairro.",
+    "Esta entrega amplia parcialmente o PUBLIC-01: três fichas CityEditorial e as fichas de Koshari, Koshary Abou Tarek e Obelisk Nile Hotel estão persistidas. Atrações e demais unidades do bloco continuam sem conversão.",
+    "A recomendação territorial Centro/Corniche permanece distinta da propriedade Obelisk Nile Hotel; a StayEditorial registra a adequação territorial sem promover a propriedade a seleção, disponibilidade ou reserva.",
     "Os registros não possuem visibilidade genérica individual: a elegibilidade continua subordinada à seleção PUBLIC, à composição integral dos blocos e à validação da publicação.",
     "Atributos canônicos de Place e VisitGroup não foram copiados para as fichas editoriais."
   ]
