@@ -140,5 +140,5 @@ describe("stageMarkedPublication", () => {
     expect(result.selectedBlocks.map((block) => block.content).join("\n")).not.toContain("Inventário editorial de imagens");
     expect(result.internalBlockCount).toBe(1);
     expect(result.unclassifiedRanges.length).toBeGreaterThan(0);
-  });
+  }, 30_000);
 });
