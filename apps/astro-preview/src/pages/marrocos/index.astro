@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import EditorialSections from "../../components/EditorialSections.astro";
+import IntercityRoute from "../../components/IntercityRoute.astro";
 import { loadMoroccoPreview } from "../../lib/morocco.js";
 
 const { document, publicationPlan } = loadMoroccoPreview();
@@ -11,6 +12,28 @@ const circuit = visitGroups.find((item) => item.groupType === "itinerary_circuit
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
 const circuitStages = routeStages.filter((stage) => stage.sequence <= 4);
 const intercityStages = routeStages.filter((stage) => stage.sequence > 4);
+const intercityRouteItems = routeGroups.flatMap((group) => {
+  const isCircuit = group.groupType === "itinerary_circuit";
+  const card = {
+    kind: isCircuit ? "circuit" as const : "base" as const,
+    id: group.id,
+    title: group.title,
+    meta: isCircuit ? "5 dias · 4 noites" : `${group.overnightCount ?? 0} noites`,
+    description: group.notes,
+    icon: isCircuit ? "🧭" : ({ Marrakech: "🕌", Fez: "🏛️", Rabat: "🏰", Casablanca: "🕌" }[group.title] ?? "📍"),
+  };
+  const transfer = intercityStages.find((stage) => stage.from.name === group.title);
+  return transfer ? [card, {
+    kind: "transfer" as const,
+    id: transfer.id,
+    title: `${transfer.from.name} → ${transfer.to.name}`,
+    route: `${transfer.from.name} → ${transfer.to.name}`,
+    label: "Trem ONCF",
+    icon: "🚆",
+    detail: transfer.notes,
+    status: "Horários a confirmar",
+  }] : [card];
+});
 const routeOrder = ["marrakech", "atlas-sahara", "fez", "rabat", "casablanca"];
 const routeGroups = routeOrder.flatMap((id) => { const group = visitGroups.find((item) => item.id.endsWith(":" + id)); return group ? [group] : []; });
 const gallery = media.filter((item) => item.role === "gallery");
@@ -70,24 +93,7 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
 
     <section class="trip-route" aria-labelledby="route-title">
       <div class="trip-route__heading"><div><p class="section-eyebrow">Deslocamento contínuo</p><h2 id="route-title">O percurso</h2><p>Marrakech → Alto Atlas e Saara → Fez → Rabat → Casablanca, sem retorno à cidade de entrada.</p></div></div>
-      <div class="trip-bases" aria-label="Sequência de bases e circuito">
-        {routeGroups.map((group, index) => (
-          <article class:list={["trip-base", group.groupType === "itinerary_circuit" && "trip-base--circuit"]}>
-            <div class="trip-base__topline">
-              <span class="trip-base__route">{group.groupType === "itinerary_circuit" ? "Circuito itinerante" : "Etapa " + String(index + 1).padStart(2, "0")}</span>
-              <span class="trip-base__nights">{group.overnightCount ?? 0} noites</span>
-            </div>
-            <h3>{group.title}</h3>
-            <p>{group.notes}</p>
-            {group.groupType === "itinerary_circuit" && <ol class="trip-circuit-stages">{circuitStages.map((stage) => <li><strong>{stage.from.name} → {stage.to.name}</strong><span> — {stage.notes}</span></li>)}</ol>}
-          </article>
-        ))}
-      </div>
-      <div class="trip-route__stages">
-        {intercityStages.map((stage) => (
-          <p class="trip-transfer"><strong>{stage.from.name} → {stage.to.name}</strong><span>{stage.notes}</span></p>
-        ))}
-      </div>
+      <IntercityRoute items={intercityRouteItems} label="Sequência geográfica de cidades-base e deslocamentos em Marrocos" />
     </section>
 
     <section class="day-trip-overview" aria-labelledby="day-trips-title">
