@@ -19,6 +19,19 @@ const formatMoney = (value: unknown) => typeof value === "number"
   ? new Intl.NumberFormat("pt-BR", { style: "currency", currency: String(budget?.currency ?? "BRL"), maximumFractionDigits: 0 }).format(value)
   : "Não informado";
 const statusLabel = document.status === "partial" ? "Preview parcial" : document.status;
+const activityTypeLabel = (value?: string) => ({
+  attraction: "Atração",
+  excursion: "Excursão",
+  transfer: "Transfer",
+  transport: "Transporte",
+  experience: "Experiência",
+  rest: "Pausa",
+}[value ?? ""] ?? value ?? "");
+const certaintyLabel = (value?: string) => ({
+  suggestion: "Sugestão",
+  planned: "Planejada",
+  confirmed: "Confirmada",
+}[value ?? ""] ?? value ?? "");
 const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
   index: block.index,
   start: block.sourceRange.startLine,
@@ -152,6 +165,16 @@ const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
                     {day.localDate && <time datetime={day.localDate}>{formatDate(day.localDate)}</time>}
                   </div>
                   {day.summary && <p>{day.summary}</p>}
+                  {day.entries.map((entry) => (
+                    <div class="activity-detail">
+                      {entry.title !== day.title && <strong>{entry.title}</strong>}
+                      <div class="activity-tags">
+                        {entry.activityType && <span>{activityTypeLabel(entry.activityType)}</span>}
+                        {entry.certainty && <span>{certaintyLabel(entry.certainty)}</span>}
+                      </div>
+                      {entry.notes && entry.notes !== day.summary && <p>{entry.notes}</p>}
+                    </div>
+                  ))}
                   <div class="day-meta">
                     {day.base && <span>Base: {day.base.name}</span>}
                     {day.overnightPlace && <span>Pernoite: {day.overnightPlace.name}</span>}
@@ -256,6 +279,11 @@ const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
   .day-heading h3 { margin: 0; font-size: var(--ds-semantic-font-size-heading-subsection); }
   .day-heading time { color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); }
   .day-content > p { margin: .5rem 0; color: var(--ds-semantic-color-text-secondary); }
+  .activity-detail { display: grid; gap: .35rem; margin-block: .65rem; padding-left: .7rem; border-left: 2px solid var(--ds-semantic-color-border-strong); }
+  .activity-detail > strong { font-size: var(--ds-semantic-font-size-sm); }
+  .activity-detail > p { margin: 0; color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-sm); }
+  .activity-tags { display: flex; flex-wrap: wrap; gap: .35rem; }
+  .activity-tags span { padding: .2rem .5rem; border-radius: var(--ds-semantic-radius-pill); background: var(--ds-semantic-color-surface-soft); color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); }
   .day-meta { display: flex; flex-wrap: wrap; gap: .4rem; }
   .budget-card { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 1.4rem; border: 1px solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-lg); background: var(--ds-semantic-color-surface-card); }
   .budget-card p { margin-bottom: .2rem; font-weight: var(--ds-semantic-font-weight-semibold); }
