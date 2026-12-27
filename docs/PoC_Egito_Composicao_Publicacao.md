@@ -1,0 +1,74 @@
+# Composição editorial de publicação — PoC do Egito
+
+**Versão:** 0.1  
+**Status:** adaptador estrutural implementado em PR; preview Astro ainda não iniciado.  
+**Base de referência:** `main` em `8749a3255b6caff0ed325b5d679120d84268f37a7cc0ffe1f268613be1780f78`.
+
+## Objetivo
+
+Definir a fronteira entre o staging de conteúdo público e a futura apresentação. O adaptador consome exclusivamente o dataset canônico validado e o resultado explícito de `stageMarkedPublication`, produzindo um modelo de página independente de Astro, HTML, CSS e Liquid.
+
+## Autoridades
+
+- Contrato Editorial dos Roteiros v2.7: estrutura semântica e hierarquia editorial.
+- Skill — Apresentação Editorial de Roteiros v6.05: seleção e organização do conteúdo público.
+- Arquitetura de Dados e Migração para Astro: dados canônicos como fonte dos fatos e apresentação como consumidora.
+- Skill — Sistema de Design v3.2, Design Tokens v3.5 e Catálogo de Componentes v4.0: autoridade da futura implementação visual.
+- Staging de publicação v0.1: única fronteira para blocos PUBLIC/INTERNAL.
+
+## Modelo de composição
+
+O adaptador organiza dados já tipados em coleções de apresentação:
+- identidade e janela da viagem;
+- locais;
+- cidades-base, bate-voltas e demais VisitGroups;
+- etapas de rota ordenadas por `sequence`;
+- DayPlans ordenados por `day_number`;
+- itens de orçamento;
+- fichas editoriais tipadas;
+- mídia cuja visibilidade é explicitamente `public`, resolvida por MediaUsage → MediaAsset.
+
+A composição não cria identidades, não deduz tipos a partir de headings/classes/texto, não altera valores, não reinterpreta estimativas e não executa código de apresentação.
+
+## Tratamento do legado
+
+Os blocos selecionados pelo staging são representados somente por índice e faixa de origem enquanto não houver uma migração tipada correspondente. O conteúdo original não é copiado para o modelo de publicação.
+
+Construções Liquid, HTML legado, capturas e includes não são executados nem interpretados como templates. Um bloco público ainda não representado por conteúdo editorial tipado mantém a composição em estado `partial`. Isso impede que uma página incompleta seja confundida com publicação equivalente.
+
+## Estados
+
+| Estado | Significado |
+|---|---|
+| `ready` | Todos os blocos públicos estão representados em dados editoriais tipados; referências necessárias foram resolvidas. |
+| `partial` | Há blocos públicos selecionados ainda sem representação editorial tipada. O modelo é útil para preview técnico, não para aceite/publicação. |
+| `withheld` | O manifesto ou staging retira a viagem da publicação; nenhuma seção é disponibilizada. |
+| `blocked` | Staging inválido, manifesto incompatível ou referências essenciais não resolvidas. |
+
+## Evidência da fonte real — Egito
+
+O dataset persistido contém:
+- 7 VisitGroups (4 bases e 3 bate-voltas);
+- 3 RouteStages;
+- 16 DayPlans;
+- 2 TransportLegs;
+- 1 Excursion;
+- 1 BudgetItem;
+- 6 MediaAssets e 6 MediaUsage.
+
+Não contém ainda registros AttractionEditorial, FoodEditorial, RestaurantEditorial, StayEditorial ou CityEditorial. O corpo editorial legado tem cinco blocos PUBLIC selecionados. A inspeção do corpo completo identificou 94 chamadas Liquid `include` em 17 famílias de componentes e 167 blocos `capture`. Portanto, a composição atual deve permanecer `partial`; não há equivalência editorial nem autorização para reutilizar essas chamadas como template.
+
+## Critérios de aceite desta fronteira
+
+1. A função é independente do renderer e não importa Astro, Liquid, HTML, CSS ou filesystem.
+2. Apenas dados do dataset e blocos explicitamente selecionados pelo staging podem participar da composição.
+3. Ordenação de rota e calendário usa campos tipados (`sequence`, `day_number`).
+4. Referências de Place e ativos de mídia não resolvidas bloqueiam a composição.
+5. Mídia interna/retida não é incluída.
+6. Blocos PUBLIC sem representação tipada aparecem na cobertura e mantêm estado `partial`; o conteúdo legado não é copiado.
+7. `withheld` não expõe dados de página.
+8. Testes sintéticos cobrem ordenação, referências, visibilidade e ausência de cópia do legado; teste de integração valida o dataset real do Egito.
+
+## Próximo gate
+
+Criar um preview Astro isolado que consuma este modelo e apresente claramente o estado parcial, sem deploy, sem tocar Jekyll/GitHub Pages e sem executar Liquid. Em paralelo, planejar a migração explícita das cinco áreas editoriais do Egito para os schemas tipados, com rastreabilidade por ocorrência. O preview parcial é ferramenta de inspeção técnica, não evidência de paridade nem autorização para migrar Marrocos/outros roteiros.
