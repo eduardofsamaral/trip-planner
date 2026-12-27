@@ -196,3 +196,72 @@ records:
     caption: Pirâmides de Gizé vistas do planalto
     alt: As pirâmides de Quéops, Quéfren e Miquerinos no planalto de Gizé
     visibility: public
+
+  - id: egypt-2027:evidence:gem-admission
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:grand-egyptian-museum
+    claim: A fonte legada registra EGP 1.830 para adulto estrangeiro desde 01/11/2026; notícia publicada em 29/10/2026 informa tarifa padrão de US$ 35 para visitantes estrangeiros a partir da mesma data. O portal oficial é a referência para preço final por nacionalidade, categoria e data.
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: "2026-12-27T00:00:00Z"
+    sources:
+      - https://tickets.gem.eg/
+      - https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=581222
+    notes: O valor em EGP é preservado como referência registrada na fonte legada, não como tarifa oficial numericamente confirmada pelo snapshot do portal. Reconfirmar a categoria e o total no checkout oficial para a data da visita.
+  - id: egypt-2027:evidence:gem-hours
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:grand-egyptian-museum
+    claim: O portal oficial informa horário do complexo de 08h30–19h aos domingos, segundas, terças, quintas e sextas, e 08h30–22h às quartas e sábados; galerias funcionam 09h–18h e 09h–21h, respectivamente, com última entrada uma hora antes do fechamento das galerias.
+    status: needs_reconfirmation
+    certainty: fact
+    observed_at: "2026-12-27T00:00:00Z"
+    sources:
+      - https://tickets.gem.eg/
+      - https://gem.eg/faqs
+    notes: Horários confirmados nas páginas oficiais consultadas em 27/12/2026; verificar novamente o slot de entrada e eventuais alterações antes da visita.
+  - id: egypt-2027:budget:gem-admission
+    type: BudgetItem
+    label: Grande Museu Egípcio · adulto estrangeiro (referência)
+    amount_min: 1830
+    amount_max: 1830
+    currency: EGP
+    cost_scope: per_person
+    certainty: estimate
+    category: attraction_admission
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:attraction:grand-egyptian-museum
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:gem-admission
+  - id: egypt-2027:media-asset:gem-interior
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Hall_Grand_Egyptian_museum.jpg?width=960
+    media_type: image
+    credit: Mohamed abdelzaher · CC BY-SA 4.0
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Hall_Grand_Egyptian_museum.jpg
+    alt_default: Salão do Grande Museu Egípcio
+  - id: egypt-2027:media-usage:gem-interior
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: egypt-2027:media-asset:gem-interior
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:grand-egyptian-museum
+    role: hero
+    position: 0
+    caption: Salão do Grande Museu Egípcio
+    alt: Salão do Grande Museu Egípcio
+    visibility: public

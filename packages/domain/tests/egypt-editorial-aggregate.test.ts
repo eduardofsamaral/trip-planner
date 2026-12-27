@@ -63,7 +63,7 @@ describe("Egypt typed editorial aggregate", () => {
     expect(stage.selectedBlocks).toHaveLength(5);
     expect(publication.status).toBe("partial");
     expect(publication.coverage.uncomposedEditorialBlocks).toHaveLength(5);
-    expect(publication.coverage.editorialRecordCount).toBe(7);
+    expect(publication.coverage.editorialRecordCount).toBe(8);
   }, 20000);
   it("reports PUBLIC-01 as partially structured, not fully structured", () => {
     const traceability = JSON.parse(read("data/trips/egito/editorial-traceability.json")) as {
@@ -87,12 +87,12 @@ describe("Egypt typed editorial aggregate", () => {
       fully_structured_public_blocks: [],
       partially_structured_public_blocks: [1],
       unstructured_public_blocks: [2, 3, 4, 5],
-      structured_editorial_record_count: 7,
+      structured_editorial_record_count: 8,
       internal_content_included: false,
       publication_status: "partial",
       publication_eligible: false,
     });
-    expect(traceability.records).toHaveLength(7);
+    expect(traceability.records).toHaveLength(8);
     expect(traceability.records.every((record) => record.source_block === 1 && record.publication.eligible === false)).toBe(true);
   });
 
@@ -228,6 +228,77 @@ describe("Egypt typed editorial aggregate", () => {
       role: "hero",
       visibility: "public",
       subject: { scope: "shared", type: "Place", id: "place:attraction:giza-plateau" },
+    });
+  });
+
+
+  it("loads the Grand Egyptian Museum attraction with its existing Place, planned Activity, evidence and media", () => {
+    const loaded = loadTripDataset({
+      manifestYaml: read("data/trips/egito/manifest.yaml"),
+      sharedAggregateYamls: [read("data/trips/egito/shared.yaml")],
+      aggregateYamls: [
+        read("data/trips/egito/trip.yaml"),
+        read("data/trips/egito/domain.yaml"),
+        read("data/trips/egito/editorial.yaml"),
+      ],
+    });
+    const blocking = loaded.issues.filter((issue) => issue.severity === "blocking");
+    expect(blocking, JSON.stringify(blocking, null, 2)).toEqual([]);
+    const records = loaded.dataset!.records;
+    const find = (id: string) => records.find((record) => record.id === id);
+    const editorial = find("egypt-2027:editorial:grand-egyptian-museum");
+
+    expect(editorial).toMatchObject({
+      type: "AttractionEditorial",
+      title: "Grande Museu Egípcio (GEM)",
+      classification: "must_see",
+      subject_refs: [
+        { scope: "shared", type: "Place", id: "place:attraction:grand-egyptian-museum" },
+        { scope: "trip", type: "Activity", id: "egypt-2027:activity:day-04" },
+      ],
+      sections: {
+        estimated_duration: expect.stringContaining("3–4 h"),
+        opening_hours: expect.stringContaining("08h30–19h"),
+        itinerary_integration: expect.stringContaining("visitas separadas"),
+      },
+    });
+    expect(find("egypt-2027:evidence:gem-admission")).toMatchObject({
+      type: "Evidence",
+      status: "needs_reconfirmation",
+      certainty: "estimate",
+    });
+    expect(find("egypt-2027:evidence:gem-hours")).toMatchObject({
+      type: "Evidence",
+      status: "needs_reconfirmation",
+      certainty: "fact",
+    });
+    expect(find("egypt-2027:evidence:gem-hours")?.sources).toEqual([
+      "https://tickets.gem.eg/",
+      "https://gem.eg/faqs",
+    ]);
+    expect(find("egypt-2027:evidence:gem-admission")?.sources).toEqual([
+      "https://tickets.gem.eg/",
+      "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=581222",
+    ]);
+    expect(find("egypt-2027:budget:gem-admission")).toMatchObject({
+      type: "BudgetItem",
+      amount_min: 1830,
+      amount_max: 1830,
+      currency: "EGP",
+      cost_scope: "per_person",
+      certainty: "estimate",
+      related_entity: { scope: "shared", type: "Place", id: "place:attraction:grand-egyptian-museum" },
+    });
+    expect(find("egypt-2027:media-asset:gem-interior")).toMatchObject({
+      type: "MediaAsset",
+      credit: "Mohamed abdelzaher · CC BY-SA 4.0",
+      license: "CC BY-SA 4.0",
+    });
+    expect(find("egypt-2027:media-usage:gem-interior")).toMatchObject({
+      type: "MediaUsage",
+      role: "hero",
+      visibility: "public",
+      subject: { scope: "shared", type: "Place", id: "place:attraction:grand-egyptian-museum" },
     });
   });
 

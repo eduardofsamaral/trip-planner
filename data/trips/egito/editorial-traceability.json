@@ -641,6 +641,140 @@
         "block_composition": "incomplete",
         "eligible": false
       }
+    },
+    {
+      "id": "egypt-2027:editorial:grand-egyptian-museum",
+      "type": "AttractionEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Cairo/Gizé > Atrações e experiências > Grande Museu Egípcio",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 641,
+            "end_line": 660
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 607,
+            "end_line": 609
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.observation": {
+          "source_range": {
+            "start_line": 613,
+            "end_line": 615
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.experience[0]": {
+          "source_range": {
+            "start_line": 616,
+            "end_line": 620
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.access_and_cost": {
+          "source_range": {
+            "start_line": 621,
+            "end_line": 623
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.precautions": {
+          "source_range": {
+            "start_line": 624,
+            "end_line": 626
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.itinerary_integration": {
+          "source_range": {
+            "start_line": 627,
+            "end_line": 629
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.opening_hours": {
+          "source_range": {
+            "start_line": 630,
+            "end_line": 632
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.estimated_duration": {
+          "source_range": {
+            "start_line": 616,
+            "end_line": 620
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "media": {
+          "source_range": {
+            "start_line": 604,
+            "end_line": 606
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "classification": {
+          "source_range": {
+            "start_line": 641,
+            "end_line": 660
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:attraction:grand-egyptian-museum"
+        },
+        {
+          "scope": "trip",
+          "type": "Activity",
+          "id": "egypt-2027:activity:day-04"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:gem-admission"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:gem-hours"
+        },
+        {
+          "scope": "trip",
+          "type": "BudgetItem",
+          "id": "egypt-2027:budget:gem-admission"
+        },
+        {
+          "scope": "trip",
+          "type": "MediaUsage",
+          "id": "egypt-2027:media-usage:gem-interior"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "incomplete",
+        "eligible": false
+      }
     }
   ],
   "coverage": {
@@ -655,13 +789,13 @@
       4,
       5
     ],
-    "structured_editorial_record_count": 7,
+    "structured_editorial_record_count": 8,
     "internal_content_included": false,
     "publication_status": "partial",
     "publication_eligible": false
   },
   "limitations": [
-    "Esta entrega amplia parcialmente o PUBLIC-01: três fichas CityEditorial, FoodEditorial, RestaurantEditorial, StayEditorial e AttractionEditorial do Planalto de Gizé/Esfinge estão persistidas. Outras unidades do bloco continuam sem conversão.",
+    "Esta entrega amplia parcialmente o PUBLIC-01: três fichas CityEditorial, FoodEditorial, RestaurantEditorial, StayEditorial e duas AttractionEditorial (Planalto de Gizé/Esfinge e Grande Museu Egípcio) estão persistidas. Outras unidades do bloco continuam sem conversão.",
     "A recomendação territorial Centro/Corniche permanece distinta da propriedade Obelisk Nile Hotel; a StayEditorial registra a adequação territorial sem promover a propriedade a seleção, disponibilidade ou reserva.",
     "Os registros não possuem visibilidade genérica individual: a elegibilidade continua subordinada à seleção PUBLIC, à composição integral dos blocos e à validação da publicação.",
     "Atributos canônicos de Place e VisitGroup não foram copiados para as fichas editoriais."
