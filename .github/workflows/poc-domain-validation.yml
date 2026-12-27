@@ -8,7 +8,7 @@ on:
       - ".github/workflows/poc-domain-validation.yml"
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   validate-domain:
@@ -47,6 +47,19 @@ jobs:
           name: egypt-canonical-artifacts
           path: data/trips/egito/
           if-no-files-found: error
+
+      - name: Persist generated artifacts to the dedicated branch
+        working-directory: .
+        run: |
+          mkdir -p /tmp/egypt-artifacts
+          cp -a data/trips/egito/. /tmp/egypt-artifacts/
+          git fetch origin main
+          git checkout -B feat/egypt-canonical-artifacts origin/main
+          mkdir -p data/trips/egito
+          cp -a /tmp/egypt-artifacts/. data/trips/egito/
+          git add data/trips/egito/
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Add generated canonical Egypt dataset'
+          git push origin HEAD:feat/egypt-canonical-artifacts
 
       - name: Validate schemas and run tests
         run: npm test
