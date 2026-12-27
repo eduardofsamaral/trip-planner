@@ -1,0 +1,19 @@
+---
+interface Props {
+  pageClass?: string;
+  testId?: string;
+}
+const { pageClass = "", testId = "shared-trip-template" } = Astro.props;
+---
+<main class:list={["trip-page", pageClass]} data-testid={testId}>
+  <slot name="opening" />
+  <slot name="route" />
+  <slot name="groups" />
+  <slot name="seasonality" />
+  <slot name="transversal" />
+  <slot name="execution" />
+  <slot name="budget" />
+  <slot name="preparation" />
+  <slot name="sources" />
+  <slot name="diagnostics" />
+</main>
