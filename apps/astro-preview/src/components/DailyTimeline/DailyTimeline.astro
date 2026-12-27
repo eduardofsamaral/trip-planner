@@ -11,11 +11,13 @@ const mobilityLegend = (day: Props["days"][number]) => day.entries
   .map((entry) => entry.notes.replace(/^Modalidade indicada:\s*/, ""));
 const mobilityIcon = (label: string) => /voo|aéreo/i.test(label) ? "✈️" : /barco|barca|philae/i.test(label) ? "⛵" : /ônibus|excursão/i.test(label) ? "🚌" : /motorista|carro|transfer/i.test(label) ? "🚐" : "🚶";
 const overnightProgress = (day: Props["days"][number]) => {
-  const baseName = day.base?.name;
-  if (!baseName) return undefined;
-  const nights = days.filter((candidate) => candidate.base?.name === baseName);
-  const currentNight = nights.findIndex((candidate) => candidate === day) + 1;
-  return currentNight > 0 ? { place: baseName, current: currentNight, total: nights.length } : undefined;
+  const place = day.overnightPlace;
+  if (!place) return undefined;
+  const nights = days.filter((candidate) =>
+    candidate.overnightPlace?.id === place.id && candidate.overnightPlace?.name === place.name
+  );
+  const current = nights.findIndex((candidate) => candidate.id === day.id) + 1;
+  return current > 0 ? { place: day.base?.name ?? place.name, current, total: nights.length } : undefined;
 };
 ---
 <ol class="daily-timeline" data-testid="day-list" aria-label="Calendário diário da viagem">
