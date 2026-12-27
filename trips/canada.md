@@ -240,7 +240,7 @@ Os tempos são estimativas preliminares por sentido, desde hospedagem central; r
 
 - **Ottawa:** possível como viagem independente, mas acrescentaria deslocamento e reduziria o tempo das duas cidades prioritárias.
 - **Mont-Tremblant:** manter como extensão futura; não é necessário na primeira viagem a Quebec.
-- **Charlevoix / Baie-Saint-Paul:** região interessante, mas merece pernoite ou excursão específica; não comprimir no roteiro atual.
+- **Charlevoix / Baie-Saint-Paul:** região interessante, mas merece noite ou excursão específica; não comprimir no roteiro atual.
 
 ### 9. Atrações por cidade ou região
 
@@ -738,7 +738,7 @@ Ottawa é a capital federal e acrescenta museus nacionais, Parliament Hill, ByWa
 | Kingston | Parada intermediária entre Ottawa e Toronto ou excursão própria | Cidade histórica às margens do Lago Ontário; pode quebrar o deslocamento, mas exige bagagem e nova hospedagem. | Opcional; não incluir no roteiro-base nesta fase. |
 | Niagara-on-the-Lake | Extensão do dia de Niagara Falls | Shuttle local sazonal, em geral até outubro; fora da temporada exige transporte alternativo. | Só incluir se a operação coincidir com as datas e houver tempo útil. |
 | Mont-Tremblant | Natureza e vilarejo de montanha | Desvio para noroeste de Montreal; acrescenta deslocamento e hospedagem ou excursão específica. | Não recomendado junto com Quebec, Ottawa e Toronto nesta viagem. |
-| Charlevoix / Baie-Saint-Paul | Paisagens, vilarejos e folhagem | Região a nordeste de Quebec City; melhor com carro ou excursão e pode exigir pernoite. | Manter como alternativa a Île d’Orléans, não somar automaticamente. |
+| Charlevoix / Baie-Saint-Paul | Paisagens, vilarejos e folhagem | Região a nordeste de Quebec City; melhor com carro ou excursão e pode exigir noite. | Manter como alternativa a Île d’Orléans, não somar automaticamente. |
 | Parc national de la Jacques-Cartier | Natureza e trilhas perto de Quebec City | Requer planejamento de acesso e transporte; não é passeio urbano. | Alternativa de natureza a avaliar conforme clima e mobilidade. |
 
 #### 17E. Comparação ferroviária e sequência geográfica
