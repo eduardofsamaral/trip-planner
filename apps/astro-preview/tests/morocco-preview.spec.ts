@@ -1,0 +1,62 @@
+import AxeBuilder from "@axe-core/playwright";
+import { expect, test } from "@playwright/test";
+
+test("renders Morocco from structured aggregates with bases, circuit and editorial fiches", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 1000 });
+  await page.goto("marrocos/");
+
+  await expect(page).toHaveTitle(/Marrocos — Preview Astro/);
+  await expect(page.getByRole("heading", { name: "Marrocos", level: 1 })).toBeVisible();
+  await expect(page.getByTestId("preview-status")).toContainText("Preview parcial");
+  await expect(page.getByTestId("preview-status")).toContainText("23 fichas editoriais migradas");
+  await expect(page.getByTestId("preview-status")).toContainText("5 unidades permanecem pendentes");
+  await expect(page.getByTestId("editorial-content")).toBeVisible();
+
+  await expect(page.locator(".trip-bases .trip-base")).toHaveCount(5);
+  await expect(page.locator(".trip-timeline__item")).toHaveCount(20);
+  await expect(page.getByTestId("day-trip-card")).toHaveCount(1);
+  await expect(page.locator(".experience-card")).toHaveCount(16);
+  await expect(page.locator(".food-card")).toHaveCount(2);
+  await expect(page.locator(".restaurant-card")).toHaveCount(1);
+  await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(16);
+  await expect(page.getByTestId("editorial-card-FoodEditorial")).toHaveCount(2);
+  await expect(page.getByTestId("editorial-card-RestaurantEditorial")).toHaveCount(1);
+  await expect(page.locator(".trip-city-chapter")).toHaveCount(4);
+  await expect(page.getByTestId("morocco-gallery").locator("img")).toHaveCount(5);
+  await expect(page.getByTestId("pending-migration").locator("li")).toHaveCount(5);
+
+  await expect(page.getByRole("heading", { name: "O percurso", exact: true })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Calendário da viagem" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Atrações e experiências" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Gastronomia local" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Orçamento e ingressos estruturados" })).toBeVisible();
+
+  const bodyText = await page.locator("body").innerText();
+  expect(bodyText).not.toContain("PUBLIC:START");
+  expect(bodyText).not.toContain("INTERNAL:START");
+  expect(bodyText).not.toContain("{% include");
+  expect(bodyText).not.toContain("{% capture");
+
+  await page.screenshot({ path: "test-results/morocco-desktop.png", fullPage: true });
+});
+
+test("remains usable on mobile without horizontal overflow", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("marrocos/");
+  await expect(page.getByRole("heading", { name: "Marrocos", level: 1 })).toBeVisible();
+  await expect(page.getByTestId("day-card")).toHaveCount(20);
+  const dimensions = await page.evaluate(() => ({
+    viewport: document.documentElement.clientWidth,
+    content: document.documentElement.scrollWidth,
+  }));
+  await page.screenshot({ path: "test-results/morocco-mobile.png", fullPage: true });
+  expect(dimensions.content).toBeLessThanOrEqual(dimensions.viewport);
+});
+
+test("has no WCAG 2.1 A/AA accessibility violations", async ({ page }) => {
+  await page.goto("marrocos/");
+  const results = await new AxeBuilder({ page: page as never })
+    .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
+    .analyze();
+  expect(results.violations).toEqual([]);
+});

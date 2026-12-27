@@ -1,0 +1,489 @@
+{
+  "schema_version": "0.1.0",
+  "records": [
+    {
+      "id": "place:country:brazil",
+      "type": "Place",
+      "name": "Brasil",
+      "place_type": "country",
+      "country_code": "BR"
+    },
+    {
+      "id": "place:country:morocco",
+      "type": "Place",
+      "name": "Marrocos",
+      "place_type": "country",
+      "country_code": "MA"
+    },
+    {
+      "id": "place:city:recife",
+      "type": "Place",
+      "name": "Recife",
+      "place_type": "city",
+      "country_code": "BR",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:country:brazil"
+      },
+      "timezone": "America/Recife"
+    },
+    {
+      "id": "place:airport:rec",
+      "type": "Place",
+      "name": "Aeroporto Internacional do Recife/Guararapes (REC)",
+      "place_type": "airport",
+      "country_code": "BR",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:recife"
+      }
+    },
+    {
+      "id": "place:city:marrakech",
+      "type": "Place",
+      "name": "Marrakech",
+      "place_type": "city",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:country:morocco"
+      },
+      "coordinates": {
+        "latitude": 31.6295,
+        "longitude": -7.9811
+      },
+      "timezone": "Africa/Casablanca"
+    },
+    {
+      "id": "place:city:fez",
+      "type": "Place",
+      "name": "Fez",
+      "place_type": "city",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:country:morocco"
+      },
+      "coordinates": {
+        "latitude": 34.0331,
+        "longitude": -5.0003
+      },
+      "timezone": "Africa/Casablanca"
+    },
+    {
+      "id": "place:city:rabat",
+      "type": "Place",
+      "name": "Rabat",
+      "place_type": "city",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:country:morocco"
+      },
+      "coordinates": {
+        "latitude": 34.0209,
+        "longitude": -6.8416
+      },
+      "timezone": "Africa/Casablanca"
+    },
+    {
+      "id": "place:city:casablanca",
+      "type": "Place",
+      "name": "Casablanca",
+      "place_type": "city",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:country:morocco"
+      },
+      "coordinates": {
+        "latitude": 33.5731,
+        "longitude": -7.5898
+      },
+      "timezone": "Africa/Casablanca"
+    },
+    {
+      "id": "place:city:merzouga",
+      "type": "Place",
+      "name": "Merzouga",
+      "place_type": "city",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:country:morocco"
+      },
+      "coordinates": {
+        "latitude": 31.0802,
+        "longitude": -4.0134
+      },
+      "timezone": "Africa/Casablanca"
+    },
+    {
+      "id": "place:airport:marrakech-menara",
+      "type": "Place",
+      "name": "Aeroporto Marrakech-Menara (RAK)",
+      "place_type": "airport",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:marrakech"
+      }
+    },
+    {
+      "id": "place:airport:casablanca-mohammed-v",
+      "type": "Place",
+      "name": "Aeroporto Mohammed V (CMN)",
+      "place_type": "airport",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:casablanca"
+      }
+    },
+    {
+      "id": "place:region:atlas-sahara",
+      "type": "Place",
+      "name": "Circuito itinerante Atlas–Saara",
+      "place_type": "region",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:country:morocco"
+      }
+    },
+    {
+      "id": "place:region:dades-ouarzazate",
+      "type": "Place",
+      "name": "Região de Dades/Ouarzazate",
+      "place_type": "region",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:country:morocco"
+      }
+    },
+    {
+      "id": "place:other:ait-ben-haddou",
+      "type": "Place",
+      "name": "Aït Ben Haddou",
+      "place_type": "other",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:country:morocco"
+      },
+      "coordinates": {
+        "latitude": 31.0472,
+        "longitude": -7.1292
+      }
+    },
+    {
+      "id": "place:other:dades-valley",
+      "type": "Place",
+      "name": "Vale do Dades",
+      "place_type": "other",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:country:morocco"
+      },
+      "coordinates": {
+        "latitude": 31.3748,
+        "longitude": -5.9995
+      }
+    },
+    {
+      "id": "place:other:todra-gorges",
+      "type": "Place",
+      "name": "Gargantas de Todra",
+      "place_type": "other",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:country:morocco"
+      },
+      "coordinates": {
+        "latitude": 31.545,
+        "longitude": -5.594
+      }
+    },
+    {
+      "id": "place:other:ziz-valley-errachidia",
+      "type": "Place",
+      "name": "Vale do Ziz / Errachidia",
+      "place_type": "other",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:country:morocco"
+      },
+      "coordinates": {
+        "latitude": 31.9314,
+        "longitude": -4.4244
+      }
+    },
+    {
+      "id": "place:city:midelt",
+      "type": "Place",
+      "name": "Midelt",
+      "place_type": "city",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:country:morocco"
+      },
+      "coordinates": {
+        "latitude": 32.6852,
+        "longitude": -4.7389
+      }
+    },
+    {
+      "id": "place:city:ifrane",
+      "type": "Place",
+      "name": "Ifrane",
+      "place_type": "city",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:country:morocco"
+      },
+      "coordinates": {
+        "latitude": 33.5228,
+        "longitude": -5.1107
+      }
+    },
+    {
+      "id": "place:city:meknes",
+      "type": "Place",
+      "name": "Meknes",
+      "place_type": "city",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:country:morocco"
+      }
+    },
+    {
+      "id": "place:other:volubilis",
+      "type": "Place",
+      "name": "Volubilis",
+      "place_type": "other",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:country:morocco"
+      }
+    },
+    {
+      "id": "place:attraction:madraca-ben-youssef",
+      "type": "Place",
+      "name": "Madraça Ben Youssef",
+      "place_type": "attraction",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:marrakech"
+      }
+    },
+    {
+      "id": "place:attraction:palacio-bahia",
+      "type": "Place",
+      "name": "Palácio Bahia",
+      "place_type": "attraction",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:marrakech"
+      }
+    },
+    {
+      "id": "place:attraction:palacio-el-badi",
+      "type": "Place",
+      "name": "Palácio El Badi",
+      "place_type": "attraction",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:marrakech"
+      }
+    },
+    {
+      "id": "place:attraction:tumulos-saadianos",
+      "type": "Place",
+      "name": "Túmulos Saadianos",
+      "place_type": "attraction",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:marrakech"
+      }
+    },
+    {
+      "id": "place:attraction:jardim-majorelle",
+      "type": "Place",
+      "name": "Jardim Majorelle",
+      "place_type": "attraction",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:marrakech"
+      }
+    },
+    {
+      "id": "place:attraction:dunas-de-erg-chebbi",
+      "type": "Place",
+      "name": "Dunas de Erg Chebbi",
+      "place_type": "attraction",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:merzouga"
+      }
+    },
+    {
+      "id": "place:attraction:madraca-al-attarine",
+      "type": "Place",
+      "name": "Madraça Al-Attarine",
+      "place_type": "attraction",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:fez"
+      }
+    },
+    {
+      "id": "place:attraction:medina-de-fez-el-bali",
+      "type": "Place",
+      "name": "Medina de Fez el-Bali",
+      "place_type": "attraction",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:fez"
+      }
+    },
+    {
+      "id": "place:attraction:museu-al-batha-de-artes-islamicas",
+      "type": "Place",
+      "name": "Museu Al Batha de Artes Islâmicas",
+      "place_type": "attraction",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:fez"
+      }
+    },
+    {
+      "id": "place:attraction:madraca-bou-inania",
+      "type": "Place",
+      "name": "Madraça Bou Inania",
+      "place_type": "attraction",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:fez"
+      }
+    },
+    {
+      "id": "place:attraction:curtumes-chouara",
+      "type": "Place",
+      "name": "Curtumes Chouara",
+      "place_type": "attraction",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:fez"
+      }
+    },
+    {
+      "id": "place:attraction:torre-hassan-e-mausoleu-de-mohammed-v",
+      "type": "Place",
+      "name": "Torre Hassan e Mausoléu de Mohammed V",
+      "place_type": "attraction",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:rabat"
+      }
+    },
+    {
+      "id": "place:attraction:chellah-sitio-arqueologico-de-rabat",
+      "type": "Place",
+      "name": "Chellah — sítio arqueológico de Rabat",
+      "place_type": "attraction",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:rabat"
+      }
+    },
+    {
+      "id": "place:attraction:kasbah-dos-oudaias",
+      "type": "Place",
+      "name": "Kasbah dos Oudaias",
+      "place_type": "attraction",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:rabat"
+      }
+    },
+    {
+      "id": "place:attraction:mesquita-hassan-ii",
+      "type": "Place",
+      "name": "Mesquita Hassan II",
+      "place_type": "attraction",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:casablanca"
+      }
+    },
+    {
+      "id": "place:attraction:arquitetura-art-deco-e-centro-historico",
+      "type": "Place",
+      "name": "Arquitetura Art Déco e centro histórico",
+      "place_type": "attraction",
+      "country_code": "MA",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:casablanca"
+      }
+    }
+  ]
+}

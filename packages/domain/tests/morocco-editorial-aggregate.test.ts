@@ -1,0 +1,92 @@
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import { describe, expect, it } from "vitest";
+import { loadTripDataset } from "../src/dataset-loader.js";
+import { composePublicationDocument } from "../src/publication-composition.js";
+import { createDomainSchemaValidators } from "../src/schema-validation.js";
+import { parsePublicationPlan } from "../src/publication-plan.js";
+
+const root = new URL("../../../", import.meta.url);
+const read = (path: string) => readFileSync(fileURLToPath(new URL(path, root)), "utf8");
+
+describe("Morocco structured publication aggregate", () => {
+  const load = () => loadTripDataset({
+    manifestYaml: read("data/trips/marrocos/manifest.yaml"),
+    sharedAggregateYamls: [read("data/trips/marrocos/shared.yaml")],
+    aggregateYamls: [
+      read("data/trips/marrocos/trip.yaml"),
+      read("data/trips/marrocos/domain.yaml"),
+      read("data/trips/marrocos/editorial.yaml"),
+    ],
+  });
+
+  it("loads the canonical route, circuit, bases, day trips and editorial records without blocking issues", () => {
+    const loaded = load();
+    const blocking = loaded.issues.filter((issue) => issue.severity === "blocking");
+    expect(blocking, JSON.stringify(blocking, null, 2)).toEqual([]);
+    expect(loaded.dataset).toBeTruthy();
+
+    const records = loaded.dataset!.records;
+    expect(records.filter((record) => record.type === "CityEditorial")).toHaveLength(4);
+    expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(16);
+    expect(records.filter((record) => record.type === "FoodEditorial")).toHaveLength(2);
+    expect(records.filter((record) => record.type === "RestaurantEditorial")).toHaveLength(1);
+    expect(records.filter((record) => record.type === "Activity")).toHaveLength(20);
+
+    const groups = records.filter((record) => record.type === "VisitGroup");
+    expect(groups.filter((record) => record.group_type === "base")).toHaveLength(4);
+    expect(groups.filter((record) => record.group_type === "itinerary_circuit")).toHaveLength(1);
+    expect(groups.filter((record) => record.group_type === "day_trip")).toHaveLength(1);
+    expect(groups.filter((record) => ["base", "itinerary_circuit"].includes(String(record.group_type)))
+      .reduce((sum, record) => sum + Number(record.overnight_count ?? 0), 0)).toBe(16);
+
+    const source = read("trips/marrocos.md");
+    const sourceSha = createHash("sha256").update(source, "utf8").digest("hex");
+    const plan = JSON.parse(read("data/trips/marrocos/publication.yaml")) as {
+      sections: Array<{ units: Array<{ source?: { sha256?: string } }> }>;
+    };
+    const provenance = plan.sections.flatMap((section) => section.units).map((unit) => unit.source?.sha256);
+    expect(provenance.every((sha) => sha === sourceSha)).toBe(true);
+  });
+
+  it("publishes 23 typed fiches, preserves five pending units and composes all 20 days and media", () => {
+    const loaded = load();
+    expect(loaded.dataset).toBeTruthy();
+    const validators = createDomainSchemaValidators();
+    const parsed = parsePublicationPlan(
+      read("data/trips/marrocos/publication.yaml"),
+      validators.get("https://trip-planner.local/schemas/publication-plan.schema.json"),
+    );
+    expect(parsed.issues).toEqual([]);
+    expect(parsed.plan).toBeTruthy();
+
+    const publication = composePublicationDocument(loaded.dataset!, parsed.plan!);
+    expect(publication.status).toBe("partial");
+    expect(publication.coverage).toMatchObject({
+      inventoryStatus: "incomplete",
+      publicEditorialUnitCount: 28,
+      migratedEditorialUnitCount: 23,
+      pendingEditorialUnitCount: 5,
+      excludedEditorialUnitCount: 0,
+      internalEditorialUnitCount: 0,
+      editorialRecordCount: 23,
+    });
+    expect(publication.editorialItems).toHaveLength(23);
+    expect(publication.editorialPreviewItems).toHaveLength(0);
+    expect(publication.dayPlans).toHaveLength(20);
+    expect(publication.dayPlans.map((day) => day.dayNumber)).toEqual(Array.from({ length: 20 }, (_, index) => index + 1));
+    expect(publication.dayPlans.filter((day) => day.dayNumber > 18).every((day) => !day.overnightPlace)).toBe(true);
+    expect(publication.routeStages.map((stage) => stage.sequence)).toEqual([1, 2, 3]);
+    expect(publication.media).toHaveLength(25);
+    expect(publication.budgetItems.some((item) => item.id.endsWith(":trip-total"))).toBe(true);
+  });
+
+  it("keeps the Astro loader independent from Markdown and legacy Liquid markers", () => {
+    const loader = read("apps/astro-preview/src/lib/morocco.ts");
+    expect(loader).not.toContain("trips/marrocos.md");
+    expect(loader).not.toContain("parseHybridSource");
+    expect(loader).not.toContain("stageMarkedPublication");
+    expect(loader).toContain("data/trips/marrocos/publication.yaml");
+  });
+});

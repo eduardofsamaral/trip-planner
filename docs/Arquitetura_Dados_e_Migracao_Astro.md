@@ -119,15 +119,15 @@ Não fixar caminhos como `_data/trips/` ou `src/content/` antes dessa avaliaçã
 
 ### Fase B — Definição do modelo e dos contratos (entregável da primeira etapa)
 
-**Estado atualizado:** os contratos de domínio e as primeiras famílias editoriais já estão implementados na PoC. O foco remanescente desta fase é fechar o Publication Plan estruturado e retirar a dependência de staging Markdown do caminho Astro. Não reiniciar o inventário global já realizado.
+**Estado atualizado:** os contratos de domínio, as famílias editoriais e o Publication Plan estruturado já estão implementados e integrados. O foco remanescente é concluir a migração dos conteúdos dos pilotos e validar a cobertura operacional. Não reiniciar o inventário global já realizado.
 
-**Implementação em andamento na PR #434:** schema `PublicationPlan`, parser/validador semântico, composição `DomainDataset + PublicationPlan`, plano editorial inicial do Egito e loader Astro sem dependência de Markdown. A versão v1 cobre as unidades editoriais; rota, calendário, orçamento e mídia ainda são compostos dos registros canônicos e precisam entrar na validação completa antes do corte público. O plano do Egito declara 15 fichas conhecidas como pendentes e inventário incompleto; não representa paridade.
+**Estado após as PRs #434 e #435 integradas:** o Publication Plan e a composição independente do Markdown estão implementados. As 15 fichas editoriais tipadas do Egito foram promovidas a `migrated` e são exibidas no preview, mantendo o inventário parcial. O segundo piloto, Marrocos, está sendo estruturado sobre os mesmos contratos, com quatro cidades-base, circuito itinerante Atlas–Saara, calendário, fichas editoriais, mídia, evidências e orçamento de referência. Nenhuma dessas etapas autoriza remover o Markdown nem substituir o Jekyll publicado.
 
 - [ ] Aprovar o Contrato Universal de Dados e seu dicionário de dados.
 - [ ] Definir IDs, relações, tipos, unidades, vocabulários e estados de evidência.
 - [ ] Definir a separação entre dados canônicos, narrativa Markdown e metadados editoriais.
 - [x] Aprovar os contratos Editorial, Componentes/Apresentação e Publicação como camadas independentes.
-- [ ] Implementar o Publication Plan estruturado como autoridade de seleção, visibilidade, ordem e cobertura; ver ADR.
+- [x] Implementar o Publication Plan estruturado como autoridade de seleção, visibilidade, ordem e cobertura; ver ADR.
 - [ ] Definir schemas e testes de integridade, com fixtures sintéticas.
 - [ ] Escolher formato e organização física dos dados, justificando a decisão.
 - [ ] Definir a política de conteúdo público/interno e a preservação do histórico.
@@ -148,7 +148,7 @@ Não fixar caminhos como `_data/trips/` ou `src/content/` antes dessa avaliaçã
 ### Fase D — Migração e validação progressiva
 
 - [ ] Concluir a migração editorial do Egito sob o Publication Plan estruturado.
-- [ ] Validar Marrocos como segundo caso, cobrindo cidade-base e circuito itinerante, sem exceções ad hoc.
+- [ ] Concluir a validação de Marrocos como segundo caso, cobrindo cidade-base e circuito itinerante, paridade editorial e cobertura operacional, sem exceções ad hoc.
 - [ ] Comparar dados, conteúdo, rotas, navegação, DOM, acessibilidade, responsividade e apresentação com o site atual.
 - [ ] Executar testes de integridade, regressão visual e links/fontes.
 - [ ] Migrar os demais roteiros em lotes, sem alterar decisões de viagem.

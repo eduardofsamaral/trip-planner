@@ -1,0 +1,29 @@
+{
+  "schema_version": "0.1.0",
+  "trip_id": "morocco-2027",
+  "title": "Marrocos",
+  "planning_status": "research",
+  "site_visibility": "public",
+  "origin": {
+    "scope": "shared",
+    "type": "Place",
+    "id": "place:airport:rec"
+  },
+  "destination": {
+    "scope": "shared",
+    "type": "Place",
+    "id": "place:country:morocco"
+  },
+  "return": {
+    "scope": "shared",
+    "type": "Place",
+    "id": "place:airport:rec"
+  },
+  "media_refs": [
+    {
+      "scope": "trip",
+      "type": "MediaUsage",
+      "id": "morocco-2027:media-usage:cover"
+    }
+  ]
+}
