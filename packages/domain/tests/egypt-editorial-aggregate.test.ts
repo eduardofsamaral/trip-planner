@@ -38,7 +38,7 @@ describe("Egypt typed editorial aggregate", () => {
     ]);
     for (const record of cityEditorial) {
       expect(record.subject_refs).toHaveLength(2);
-      expect(record.sections).toBeTruthy();
+      expect(typeof record.about).toBe("string");
     }
   });
 
