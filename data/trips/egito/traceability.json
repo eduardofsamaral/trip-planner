@@ -2,7 +2,7 @@
   "report_version": "1.0.0",
   "trip_id": "egypt-2027",
   "source_file": "trips/egito.md",
-  "source_sha256": "be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750",
+  "source_sha256": "77304417bac62c6eab48fdb57730a89c61fd69d20cb91177155a4e28e16b0619",
   "source_preserved": true,
   "summary": {
     "frontmatter_units": 401,
