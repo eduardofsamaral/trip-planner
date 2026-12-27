@@ -11,6 +11,14 @@ permalink: /metodo/contratos-semanticos-componentes/
 
 Este documento define as APIs semânticas dos componentes de domínio. A presença de um campo aqui não significa que o renderer já o consuma.
 
+## Responsabilidade dos textos da execução diária
+
+- `DayPlan.summary` contém a síntese do dia e é apresentada uma única vez na linha do tempo.
+- `DayPlan.notes` contém ressalvas e orientações de âmbito diário, aplicáveis ao conjunto do dia.
+- `Activity.notes` contém somente informação específica daquela atividade, como modalidade, condição operacional ou instrução própria.
+- Não copiar `DayPlan.summary` para `Activity.notes`, mesmo que se pretenda acrescentar uma frase ao final. Manter apenas o complemento em `Activity.notes`.
+- O renderer apresenta os campos sem comparar, recortar ou reescrever frases. A validação semântica emite aviso quando `Activity.notes` começa repetindo `DayPlan.summary`.
+
 ## 1. Convenções de nomenclatura
 
 - Usar nomes que expressem finalidade, nunca posição (detail1, fact2, stat3).
