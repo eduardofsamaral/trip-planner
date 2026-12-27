@@ -142,7 +142,8 @@
             "minimum": 0
           },
           "missing_categories": {
-            "maxItems": 0
+            "maxItems": 0,
+            "type": "array"
           }
         }
       }
