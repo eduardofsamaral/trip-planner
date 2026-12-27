@@ -2751,7 +2751,7 @@ blockquote, .site-footer, .site-footer p, .site-footer li, .site-footer .p-name 
   border-radius: var(--ds-semantic-radius-pill);
   background: var(--ds-semantic-color-surface-soft);
   font-size: var(--ds-semantic-font-size-lg);
-  line-height: 1;
+  line-height: var(--ds-semantic-line-height-tight);
 }
 .trip-bases--route .trip-base h3 {
   margin: var(--ds-semantic-space-2xs) 0 var(--ds-semantic-space-xs);
@@ -2773,7 +2773,7 @@ blockquote, .site-footer, .site-footer p, .site-footer li, .site-footer .p-name 
 .trip-bases--route .trip-base--connection {
   border: var(--ds-semantic-border-width) dashed var(--ds-semantic-color-border-subtle);
 }
-.trip-bases--route .trip-transfer__icon { font-size: var(--ds-semantic-font-size-heading-subsection); line-height: 1; }
+.trip-bases--route .trip-transfer__icon { font-size: var(--ds-semantic-font-size-heading-subsection); line-height: var(--ds-semantic-line-height-tight); }
 .trip-bases--route .trip-transfer__label {
   color: var(--ds-semantic-color-text-primary);
   font-size: var(--ds-semantic-font-size-sm);
