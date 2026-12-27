@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 import { parseHybridSource, type SourceNode } from "../src/hybrid-source-parser.js";
 
 const source = readFileSync(new URL("../../../trips/egito.md", import.meta.url), "utf8");
-const expectedSha = "421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e";
+const expectedSha = "ea57eac0b0019be029f10a1e5dbc07f75751b6873fc1fca8bd345412e8e1f90c";
 const origin = {
   sourceId: "trip:egito",
   logicalPath: "trips/egito.md",
