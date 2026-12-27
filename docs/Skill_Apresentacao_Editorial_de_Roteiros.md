@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.07
+**Versão:** 6.08
 
 ## Diretriz de migração para a publicação estruturada
 
@@ -537,7 +537,7 @@ Cidade-base e circuito itinerante compartilham a mesma identidade de capítulo: 
 #### Conteúdo da cidade-base
 
 A sequência local de referência é:
-1. **Perfil e logística:** função, permanência, chegada e localização.
+1. **Contexto da cidade:** parágrafo obrigatório, objetivo e conciso sobre a importância histórica, cultural, geográfica ou urbana da cidade. Não repetir monumentos/experiências descritos nas fichas de atrações. O cabeçalho já informa função e quantidade de noites; não duplicar isso em um texto de perfil. Logística de chegada/localização só aparece quando acrescentar informação prática relevante.
 2. **Atrações e experiências:** maior destaque editorial, com fichas completas e prioridade. Usar exatamente esse título nos painéis de cidade-base, preservando a mesma nomenclatura entre roteiros. Dentro de cada grupo de atrações, ordenar os cards por grau de recomendação: **imperdível** primeiro (must-see), depois **recomendada** (recommended) e, por fim, **complementar** (complementary). Preservar a ordem atual entre cards da mesma classe. Não misturar atrações locais com bate-voltas, gastronomia ou hospedagem apenas para produzir uma ordenação global; cada conjunto mantém sua própria sequência editorial.
 3. **Bate-voltas e excursões:** destinos vinculados à base, com duração porta a porta, transporte, esforço, custos e impacto no calendário.
 4. **Gastronomia:** pratos e experiências culinárias em apresentação mais compacta; Restaurantes como subseção.
