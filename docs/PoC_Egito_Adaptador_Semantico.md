@@ -1,6 +1,6 @@
 # Adaptador semântico — PoC de migração
 
-**Versão:** 0.2 — proveniência por campo e cobertura sintética ampliada; sem conversão de fonte real  
+**Versão:** 0.3 — limites explícitos de YAML e regressões sintéticas; sem conversão de fonte real  
 **Data:** 26/12/2026  
 **Parser de entrada:** `packages/domain/src/hybrid-source-parser.ts`  
 **Implementação:** `packages/domain/src/semantic-adapter.ts`
@@ -125,6 +125,9 @@ A fixture `semantic-adapter-synthetic.md` e o plano `semantic-adapter-synthetic.
 
 Uma segunda fixture complexa amplia a cobertura para:
 - front matter aninhado com datas e faixa de orçamento;
+- sequências de mapas e listas aninhadas com índices estáveis;
+- escalares textuais, booleanos, numéricos, nulos, datas simples entre aspas/sem aspas e blocos literais/dobrados preservados sem coerção de domínio;
+- chaves JSON Pointer com `/` e `~` escapados;
 - tabelas GFM com linhas/células preservadas e listas aninhadas com profundidade;
 - links convertidos em Evidence e imagens convertidas em MediaAsset/MediaUsage por atributos explícitos;
 - excursão com base de partida e destinos ordenados;
@@ -139,9 +142,9 @@ Os testes não usam dados de roteiro real e não comprovam ainda a cobertura de 
 
 ## 8. Limitações conhecidas
 
-- Front matter agora é inventariado recursivamente com seletores JSON Pointer; a fixture cobre estruturas aninhadas simples, mas ainda não prova todas as formas de YAML, aliases, merges, datas e sequências complexas.
+- Front matter é inventariado recursivamente por JSON Pointer, incluindo sequências e estruturas aninhadas. Escalares e blocos multilinha são preservados como valores YAML, sem conversão semântica automática. Aliases e merge keys são bloqueados porque a proveniência precisaria apontar também para a âncora/definição efetiva; não são expandidos silenciosamente. Chaves duplicadas, não textuais e raízes que não sejam mapas também bloqueiam. Ainda não há suporte para tags customizadas, aliases com proveniência composta, merge keys, nem garantia de cobertura de todas as extensões YAML.
 - Seletores de corpo são caminhos exatos da árvore; não há busca heurística por heading, classe, título ou conteúdo.
-- O mapeamento de campos aceita valores diretos e não implementa conversões arbitrárias, cálculos, parsing de datas livres ou deduplicação.
+- O mapeamento de campos aceita valores diretos e não implementa conversões arbitrárias, cálculos, parsing de datas livres ou deduplicação. Datas YAML permanecem valores escalares; sua interpretação como datas de domínio exige regra explícita.
 - O plano contém registros-base explicitamente preparados; ainda não há geração automática de entidades a partir de padrões genéricos.
 - A proveniência é registrada por unidade e referência de destino; a expansão para proveniência individual de cada campo e regra de transformação será aprofundada antes de qualquer conversão real.
 - O relatório de cobertura não equivale à paridade integral do documento: conteúdo editorial, links, imagens, tabelas, listas e HTML precisam de auditoria específica.
