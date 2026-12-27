@@ -97,7 +97,7 @@ const allItems = [
   <div class="trip-budget-panel">
     <div class="trip-budget-total" data-testid="budget-summary" data-budget-status={String(summary.status ?? "missing")}>
       <span>Orçamento · {summary.party_size ?? "Grupo não definido"} {typeof summary.party_size === "number" ? "pessoas" : ""} · {isComplete ? "estimativa consolidada" : "estimativa parcial"}</span>
-      <strong>{isComplete ? `${formatMoney(summary.amount_min, summary.base_currency)}–${formatMoney(summary.amount_max, summary.base_currency)}` : "Total ainda não consolidado"}</strong>
+      <strong>{isComplete ? `${formatMoney(summary.amount_min, summary.base_currency)}–${formatMoney(summary.amount_max, summary.base_currency)}` : `Total em ${summary.base_currency ?? "moeda-base"} ainda não consolidado`}</strong>
       <small>{summary.duration_days ?? "—"} dias e {summary.duration_nights ?? "—"} noites · contingência prevista de {summary.contingency_percent ?? 0}% · valores não são cotações nem reservas.</small>
       {subtotals.length > 0 && (
         <div class="trip-budget-currency-totals">
