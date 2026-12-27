@@ -16,6 +16,8 @@ jobs:
     if: github.event.pull_request.number == 422
     runs-on: ubuntu-24.04
     steps:
+      - name: Configure Git object format
+        run: git config --global init.defaultObjectFormat sha256
       - name: Checkout PR head branch
         uses: actions/checkout@v4
         with:
