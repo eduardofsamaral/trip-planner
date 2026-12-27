@@ -72,7 +72,7 @@ records:
     from: *a3
     to: *a4
     overnights: 1
-    notes: Voo doméstico previsto; pernoite logístico antes do retorno internacional.
+    notes: Voo doméstico previsto; noite logístico antes do retorno internacional.
   - id: egypt-2027:activity:day-01
     type: Activity
     title: Recife → Cairo
@@ -259,7 +259,7 @@ records:
     certainty: estimate
     exception_code: F04
     exception_justification: "Exceção F04 aprovada: excursão compartilhada desde
-      Aswan, com retorno à mesma base e sem pernoite. A fonte informa cerca de
+      Aswan, com retorno à mesma base e sem hospedagem. A fonte informa cerca de
       10 horas totais, sem decomposição confiável por sentido."
   - id: egypt-2027:day:09
     type: DayPlan
@@ -386,7 +386,7 @@ records:
     overnight_place: *a4
     kind: transit
     title: Luxor → Cairo
-    summary: Voo doméstico, transfer e pernoite de proteção antes do voo
+    summary: Voo doméstico, transfer e noite de proteção antes do voo
       internacional. Preservar esta margem.
     entries:
       - sequence: 1
