@@ -1,0 +1,25 @@
+schema_version: 0.1.0
+trip_id: egypt-2027
+title: Egito
+planning_status: research
+site_visibility: public
+origin:
+  scope: shared
+  type: Place
+  id: place:airport:rec
+destination:
+  scope: shared
+  type: Place
+  id: place:country:egypt
+return:
+  scope: shared
+  type: Place
+  id: place:airport:rec
+travel_window:
+  start: 2027-02-23
+  end: 2027-03-10
+  flexible: true
+media_refs:
+  - scope: trip
+    type: MediaUsage
+    id: egypt-2027:media-usage:cover

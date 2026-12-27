@@ -150,3 +150,16 @@ A branch é isolada e parte de `main`. Este arquivo registra plano e baseline; n
 2. Executar e versionar os artefatos canônicos gerados em `data/trips/egito/`, com teste de paridade entre conversor e arquivos comprometidos.
 3. Implementar o adaptador de composição editorial e preview Astro isolado, consumindo dados canônicos e seleção editorial sem reutilizar HTML/Liquid como template.
 4. Validar paridade funcional, editorial, DOM, acessibilidade e responsividade antes de considerar a PoC aceita.
+
+
+## Checkpoint — artefatos canônicos persistidos e paridade automatizada (27/12/2026)
+
+- PR [#418](https://github.com/eduardofsamaral/trip-planner/pull/418) integrada à main em `821b6b1b2e1d05e7770b1109f353fe758131e51ad3ba992e71c7fe0d045dc5ab`; o staging fail-closed está disponível em `packages/domain/src/publication-staging.ts`.
+- O conversor #417 foi executado no GitHub Actions sobre a fonte aprovada. SHA-256 confirmado: `421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e`.
+- Os cinco arquivos reais gerados foram persistidos em `data/trips/egito/`: `manifest.yaml`, `shared.yaml`, `trip.yaml`, `editorial-source.md` e `traceability.json`. Não houve reconstrução manual nem alteração de `trips/egito.md`.
+- A geração foi executada em Actions; o commit de automação escreveu os artefatos em uma branch limpa baseada na main, sem carregar a alteração temporária do workflow.
+- Novo teste `packages/domain/tests/egypt-canonical-artifacts.test.ts` compara byte a byte os cinco arquivos versionados com a saída `--check` do conversor e carrega os arquivos persistidos pelo `loadTripDataset`, validando ausência de erros bloqueantes e os 16 DayPlans, dois TransportLegs e um BudgetItem esperados.
+- A PR de persistência não deve incluir a automação temporária de exportação; o workflow definitivo não precisa gerar artefatos em cada execução. A paridade fica garantida pelo teste dedicado.
+- `editorial-source.md` mantém o corpo legado integral como fonte editorial, não como template do site. O staging continua responsável apenas pela seleção explícita; o renderer futuro continua independente de Liquid/Jekyll.
+- Próximo gate: validar a PR de persistência e paridade; após merge, iniciar o adaptador de composição editorial e preview Astro isolado.
+
