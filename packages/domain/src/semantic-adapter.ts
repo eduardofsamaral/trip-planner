@@ -285,7 +285,7 @@ function isYamlPair(item: YamlNodeLike | YamlPairLike): item is YamlPairLike {
 }
 
 function isYamlAlias(node: YamlNodeLike): boolean {
-  return Object.hasOwn(node, "source");
+  return Object.getPrototypeOf(node)?.constructor?.name === "Alias";
 }
 
 function frontmatterUnits(parsed: ParsedHybridSource, issues: SemanticAdapterIssue[]): SemanticSourceUnit[] {
