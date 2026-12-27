@@ -44,6 +44,7 @@ export interface PublicationSection {
 export interface PublicationPlan {
   schema_version: string;
   trip_id: string;
+  scope: "editorial";
   inventory_status: "complete" | "incomplete";
   inventory_note?: string;
   sections: PublicationSection[];
@@ -61,11 +62,11 @@ export interface PublicationPlanValidation {
   previewItems: DomainRecord[];
   coverage: {
     inventoryStatus: PublicationPlan["inventory_status"];
-    publicUnitCount: number;
-    migratedUnitCount: number;
-    pendingUnitCount: number;
-    excludedUnitCount: number;
-    internalUnitCount: number;
+    publicEditorialUnitCount: number;
+    migratedEditorialUnitCount: number;
+    pendingEditorialUnitCount: number;
+    excludedEditorialUnitCount: number;
+    internalEditorialUnitCount: number;
   };
   sections: PublicationSection[];
 }
@@ -98,11 +99,11 @@ export function validatePublicationPlan(
   const previewItems: DomainRecord[] = [];
   const coverage = {
     inventoryStatus: plan.inventory_status,
-    publicUnitCount: 0,
-    migratedUnitCount: 0,
-    pendingUnitCount: 0,
-    excludedUnitCount: 0,
-    internalUnitCount: 0,
+    publicEditorialUnitCount: 0,
+    migratedEditorialUnitCount: 0,
+    pendingEditorialUnitCount: 0,
+    excludedEditorialUnitCount: 0,
+    internalEditorialUnitCount: 0,
   };
 
   if (plan.trip_id !== dataset.manifest.trip_id) {
@@ -147,23 +148,23 @@ export function validatePublicationPlan(
       }
 
       if (unit.visibility === "internal") {
-        coverage.internalUnitCount += 1;
+        coverage.internalEditorialUnitCount += 1;
         if (unit.status === "migrated" && !unit.reference) {
           issues.push({ code: "publication-reference-required", message: "Unidade interna migrada precisa de referência tipada.", path: unitPath });
         }
         continue;
       }
 
-      coverage.publicUnitCount += 1;
+      coverage.publicEditorialUnitCount += 1;
       if (unit.status === "excluded") {
-        coverage.excludedUnitCount += 1;
+        coverage.excludedEditorialUnitCount += 1;
         if (!unit.exclusion_reason?.trim()) {
           issues.push({ code: "publication-exclusion-reason-required", message: "Unidade excluída precisa de justificativa.", path: unitPath });
         }
         continue;
       }
-      if (unit.status === "pending") coverage.pendingUnitCount += 1;
-      if (unit.status === "migrated") coverage.migratedUnitCount += 1;
+      if (unit.status === "pending") coverage.pendingEditorialUnitCount += 1;
+      if (unit.status === "migrated") coverage.migratedEditorialUnitCount += 1;
 
       if (unit.status === "migrated" && !unit.reference) {
         issues.push({ code: "publication-reference-required", message: "Unidade migrada precisa de referência tipada.", path: unitPath });
@@ -175,7 +176,7 @@ export function validatePublicationPlan(
     }
   }
 
-  if (coverage.inventoryStatus === "complete" && coverage.pendingUnitCount > 0) {
+  if (coverage.inventoryStatus === "complete" && coverage.pendingEditorialUnitCount > 0) {
     issues.push({ code: "publication-inventory-incomplete", message: "O inventário não pode ser completo enquanto houver unidades públicas pendentes.", path: "inventory_status" });
   }
 
