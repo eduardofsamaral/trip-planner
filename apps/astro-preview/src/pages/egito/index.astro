@@ -48,8 +48,7 @@ const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
 }));
 ---
 <BaseLayout title="Egito — Preview Astro | Atlas Pessoal de Viagens" description="Preview técnico do roteiro do Egito usando dados canônicos e composição editorial isolada.">
-  <div class="trip-page trip-page--egypt">
-
+  <div>
     {document.status === "withheld" ? (
       <main class="trip-page trip-page--egypt withheld">
         <p class="trip-hero__eyebrow">Publicação suspensa</p>
@@ -162,7 +161,7 @@ const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
           <ol class="trip-timeline" data-testid="day-list">
             {dayPlans.map((day) => (
               <li class:list={["trip-timeline__item", day.kind === "circuit" && "trip-timeline__item--circuit"]} data-testid="day-card">
-                <span class="trip-timeline__marker" aria-label={\`Dia \${day.dayNumber}\`}>{String(day.dayNumber).padStart(2, "0")}</span>
+                <span class="trip-timeline__marker" aria-label={`Dia ${day.dayNumber}`}>{String(day.dayNumber).padStart(2, "0")}</span>
                 <div class="trip-timeline__card">
                   <div class="trip-timeline__header">
                     <div>
@@ -177,8 +176,8 @@ const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
                       {day.entries.map((entry) => (
                         <div class="trip-timeline__period">
                           <span class="trip-timeline__period-label">
-                            {entry.kind === "activity" && entry.activityType ? activityTypeLabel(entry.activityType) : entry.kind === "transport" ? \`Transporte · \${transportModeLabel(entry.mode)}\` : entry.kind === "excursion" ? \`Excursão · \${transportModeLabel(entry.transportMode)}\` : "Atividade"}
-                            {entry.certainty ? \` · \${certaintyLabel(entry.certainty)}\` : ""}
+                            {entry.kind === "activity" && entry.activityType ? activityTypeLabel(entry.activityType) : entry.kind === "transport" ? `Transporte · ${transportModeLabel(entry.mode)}` : entry.kind === "excursion" ? `Excursão · ${transportModeLabel(entry.transportMode)}` : "Atividade"}
+                            {entry.certainty ? ` · ${certaintyLabel(entry.certainty)}` : ""}
                           </span>
                           {entry.title !== day.title && <p><strong>{entry.title}</strong></p>}
                           {entry.kind === "excursion" && <p>Saída de {entry.departureBase.name}{entry.destinations.length ? " · " + entry.destinations.map((place) => place.name).join(", ") : ""}{entry.overnightCount !== undefined ? " · " + entry.overnightCount + " pernoites" : ""}</p>}
@@ -221,11 +220,9 @@ const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
 
         <section class="trip-route editorial-coverage" aria-labelledby="editorial-coverage-title">
           <div class="catalog-heading"><div><h2 id="editorial-coverage-title">Conciliação editorial pendente</h2><p>As fichas estruturadas são exibidas, mas os blocos de origem ainda precisam de conciliação integral antes de a composição ser considerada pronta para publicação.</p></div></div>
-          <ol class="coverage-list">
-            {editorialLines.map((item) => (
-              <li><strong>Bloco público {item.index}</strong><span>Linhas {item.start}–{item.end} da fonte editorial</span></li>
-            ))}
-          </ol>
+          <div class="trip-route__note">
+            {editorialLines.map((item) => <p><strong>Bloco público {item.index}</strong> · Linhas {item.start}–{item.end} da fonte editorial</p>)}
+          </div>
         </section>
       </main>
     )}
