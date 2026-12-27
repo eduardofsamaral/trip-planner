@@ -22,6 +22,19 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(pageBackground).toBe("rgb(247, 246, 242)");
 
   await expect(page.locator(".experience-card")).toHaveCount(9);
+  const firstAttraction = page.getByTestId("editorial-card-AttractionEditorial").first();
+  await expect(firstAttraction.locator(":scope > .experience-card__photo")).toHaveCount(1);
+  await expect(firstAttraction.locator(":scope > .experience-card__header")).toHaveCount(1);
+  const attractionOrder = await firstAttraction.evaluate((card) =>
+    Array.from(card.children).slice(0, 2).map((child) =>
+      child.classList.contains("experience-card__photo") ? "image" :
+      child.classList.contains("experience-card__header") ? "heading" : child.tagName.toLowerCase()
+    )
+  );
+  expect(attractionOrder).toEqual(["image", "heading"]);
+  const leadImage = firstAttraction.locator(".experience-card__photo img");
+  await expect(leadImage).toBeVisible();
+  await expect(firstAttraction.locator(".experience-card__photo figcaption")).toBeVisible();
   await expect(page.locator("[data-tab-panel]")).toHaveCount(3);
   await expect(page.locator(".trip-city-section > .trip-city-chapter")).toHaveCount(3);
   await expect(page.locator(".trip-gallery__item")).toHaveCount(5);

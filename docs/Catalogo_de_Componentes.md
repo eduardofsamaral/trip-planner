@@ -45,7 +45,7 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Natureza:** componente visual.
 - **Estado e referência:** implementado em `_includes/trip/experience-card.html`.
 - **Finalidade/contexto:** ficha editorial de monumentos, museus, parques, sítios históricos e experiências.
-- **Estrutura e hierarquia:** título e prioridade editorial; imagem ou galeria; introdução e essencial; indicadores; detalhes complementares expansíveis. A atração mantém maior destaque editorial que gastronomia, hospedagem e restaurantes.
+- **Estrutura e hierarquia:** imagem ou galeria protagonista em largura total, com legenda/crédito; título e prioridade editorial logo abaixo; introdução e essencial; indicadores; detalhes complementares expansíveis. A atração mantém maior destaque editorial que gastronomia, hospedagem e restaurantes.
 - **API semântica:** subseções nomeadas `observation_content`, `experience_content`, `access_cost_content`, `opening_hours_content`, `comfort_safety_content` e `itinerary_fit_content`; coleção `indicators` identificada por `duration`, `opening_hours`, `best_time`, `admission`, `access` e `physical_effort`. Não usar slots posicionais `detailN` ou `statN`.
 - **Tokens:** tipografia de destaque, superfície de card, texto, borda, raio, espaçamento, prioridade, foco e mídia.
 - **Estados/interação:** prioridade editorial não representa confirmação, disponibilidade ou evidência. Disclosure apenas para conteúdo complementar.

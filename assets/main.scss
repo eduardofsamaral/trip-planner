@@ -363,6 +363,39 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 
 .experience-card__photo { min-width: 0; margin: var(--ds-semantic-space-lg) 0 0; }
 .experience-card__photo--wide img { max-height: 430px; }
+
+/* Atrações: fotografia protagonista em largura total, antes do título. */
+.experience-card--image-first > .experience-card__photo--wide {
+  margin: calc(-1 * clamp(var(--ds-semantic-space-lg), 2.5vw, var(--ds-semantic-space-xl)))
+    calc(-1 * clamp(var(--ds-semantic-space-lg), 2.5vw, var(--ds-semantic-space-xl)))
+    var(--ds-semantic-space-lg);
+  overflow: hidden;
+  border-radius: var(--ds-semantic-radius-lg) var(--ds-semantic-radius-lg) 0 0;
+  background: var(--ds-semantic-color-surface-neutral);
+}
+.experience-card--image-first > .experience-card__photo--wide img {
+  width: 100%;
+  height: clamp(220px, 30vw, 560px);
+  max-height: none;
+  object-fit: cover;
+  border-radius: 0;
+}
+.experience-card--image-first > .experience-card__photo--wide figcaption {
+  margin: 0;
+  padding: var(--ds-semantic-space-sm) clamp(var(--ds-semantic-space-lg), 2.5vw, var(--ds-semantic-space-xl));
+  color: var(--ds-semantic-color-text-secondary);
+  background: var(--ds-semantic-color-surface-neutral);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-compact);
+}
+.experience-card--image-first > .experience-card__header {
+  margin-top: var(--ds-semantic-space-md);
+}
+@media (max-width: 720px) {
+  .experience-card--image-first > .experience-card__photo--wide img {
+    height: clamp(220px, 58vw, 320px);
+  }
+}
 .experience-card__photo figcaption { margin-top: var(--ds-semantic-space-sm); color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-sm); line-height: var(--ds-semantic-line-height-compact); }
 .experience-card__photo figcaption a { color: inherit; text-decoration: underline; }
 .experience-card--feature > .experience-card__intro,

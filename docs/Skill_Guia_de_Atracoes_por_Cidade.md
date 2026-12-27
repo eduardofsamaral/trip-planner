@@ -6,7 +6,7 @@ permalink: /metodo/atracoes/
 
 # Skill — Guia de Atrações por Cidade
 
-**Versão:** 2.15  
+**Versão:** 2.16  
 **Finalidade:** pesquisar, selecionar, classificar e documentar atrações culturais, históricas, arquitetônicas, naturais e de lazer de qualquer cidade, com informação prática verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma Skill de planejamento de viagens. Não pressupõe que exista uma viagem, roteiro ou reserva.
@@ -151,8 +151,8 @@ As seções acima são um repertório editorial, não uma lista de campos obriga
 **Estrutura e ordem do card:**
 
 1. `article.experience-card.experience-card--feature`: contêiner da atração.
-2. `header.experience-card__header`: título e selo de prioridade curto.
-3. Fotografia protagonista com texto alternativo, crédito, licença e link de origem; se houver duas ou mais imagens realmente úteis, usar `experience-card__gallery` com protagonista e miniaturas creditadas.
+2. Fotografia protagonista em largura total, com texto alternativo, crédito, licença e link de origem; se houver duas ou mais imagens realmente úteis, usar `experience-card__gallery` com protagonista e miniaturas creditadas. A imagem e sua legenda vêm antes do título.
+3. `header.experience-card__header`: título e selo de prioridade curto, posicionados imediatamente após a imagem.
 4. `div.experience-card__intro`: descrição concisa e, quando houver uma síntese realmente útil, chamada `experience-card__lead` com o rótulo **O essencial**.
 5. `div.experience-card__stats`: indicadores disponíveis e relevantes. Usar somente os indicadores que tenham informação útil; não preencher lacunas com “A confirmar”, “A reconfirmar”, “Não encontrado”, traços ou texto genérico apenas para completar o layout. Se nenhum indicador acrescentar informação, omitir todo o bloco `experience-card__stats`.
 6. `div.experience-card__details`: subseções explicativas pertinentes compostas por `InfoSection`, com título `h6` quando o título do card for `h5`. Se o card for contextualizado com título `h6`, usar título visual neutro (`p`) nos detalhes para não criar um nível concorrente. Exibir somente subseções com conteúdo substancial e não redundante; omitir as vazias.
