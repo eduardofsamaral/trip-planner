@@ -44,8 +44,17 @@ function nodeText(node: SourceNode): string {
   return (node.children ?? []).map(nodeText).join("");
 }
 
-function run(input = source) {
+function run(input = source, reviewedFrontmatterPaths: string[] = []) {
   const { parsed, mapping } = resolvedPlan(input);
+  for (const [index, path] of reviewedFrontmatterPaths.entries()) {
+    mapping.rules.push({
+      id: "yaml-edge-review-" + index,
+      version: "1.0",
+      selector: { kind: "frontmatter", value: path },
+      classification: "editorial-metadata",
+      review_state: "preserved-editorial",
+    });
+  }
   return adaptHybridSourceToDomain(parsed, mapping);
 }
 
@@ -146,7 +155,14 @@ describe("semantic adapter — complex synthetic coverage and field provenance",
         "",
       ].join("\n"),
     );
-    const result = run(input);
+    const reviewedPaths = [
+      "/metadata", "/metadata/key~1with~0chars", "/metadata/enabled", "/metadata/count",
+      "/metadata/ratio", "/metadata/absent", "/metadata/quoted_date", "/metadata/plain_date",
+      "/metadata/literal", "/metadata/folded", "/schedule", "/schedule/0",
+      "/schedule/0/label", "/schedule/0/tags", "/schedule/0/tags/0", "/schedule/0/tags/1",
+      "/schedule/1", "/schedule/1/label",
+    ];
+    const result = run(input, reviewedPaths);
     expect(result.blocking, JSON.stringify(result.issues)).toBe(false);
     const byPath = new Map(result.units.filter((unit) => unit.selector.kind === "frontmatter").map((unit) => [unit.selector.value, unit]));
     expect(byPath.get("/metadata/key~1with~0chars")?.value, JSON.stringify([...byPath.entries()].map(([key, unit]) => [key, unit.value]))).toBe("valor literal");
