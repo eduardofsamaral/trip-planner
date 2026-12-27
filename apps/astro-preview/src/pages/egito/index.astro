@@ -41,7 +41,12 @@ const cityBasePanels = bases.map((base) => {
     }
     return false;
   });
-  return { ...base, cityEditorial: city, editorialItems: [...(city ? [city] : []), ...attractions, ...localDomainItems], dayTrips: dayTrips.filter((group) => group.parentGroupId === base.id) };
+  return {
+    ...base,
+    cityEditorial: city,
+    editorialItems: [...(city ? [city] : []), ...attractions, ...localDomainItems],
+    dayTrips: dayTrips.filter((group) => group.parentGroupId === base.id),
+  };
 });
 const routeSequenceGroups = [...bases, ...transitConnections];
 const routeMapPoints = routeSequenceGroups.flatMap((group) => {
@@ -110,104 +115,7 @@ const transportModeLabel = (value?: string) => ({
   car: "Carro",
   ferry: "Barco",
 }[value ?? ""] ?? value ?? "");
-------
-import BaseLayout from "../../layouts/BaseLayout.astro";
-import { loadEgyptPreview } from "../../lib/egypt.js";
-import EditorialSections from "../../components/EditorialSections.astro";
-
-const { document, publicationPlan } = loadEgyptPreview();
-const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, editorialPreviewItems, media, coverage, places } = document;
-const bases = visitGroups.filter((item) => item.groupType === "base");
-const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
-const transitConnections = visitGroups.filter((item) => item.groupType === "transit_connection");
-const hero = media.find((item) => item.id === "egypt-2027:media-usage:cover");
-const gallery = media.filter((item) => item.role === "gallery" && (item.position ?? 0) > 1).sort((a, b) => (a.position ?? 0) - (b.position ?? 0));
-const cityEditorialItems = editorialItems.filter((item) => item.type === "CityEditorial");
-const attractionItems = editorialItems.filter((item) => item.type === "AttractionEditorial");
-const transversalItems = editorialItems.filter((item) => ["FoodEditorial", "RestaurantEditorial", "StayEditorial"].includes(String(item.type)));
-const cityBasePanels = bases.map((base) => {
-  const city = cityEditorialItems.find((item) => Array.isArray(item.subject_refs) && item.subject_refs.some((ref) => ref.type === "VisitGroup" && ref.id === base.id));
-  const basePlaceId = base.places[0]?.id;
-  const attractions = attractionItems.filter((item) => {
-    const refs = Array.isArray(item.subject_refs) ? item.subject_refs : [];
-    const activityIds = refs.filter((ref) => ref.type === "Activity").map((ref) => ref.id);
-    const dayBaseMatch = dayPlans.some((day) => day.base?.id === basePlaceId && day.entries.some((entry) => activityIds.includes(entry.id)));
-    const placeIds = refs.filter((ref) => ref.type === "Place").map((ref) => ref.id);
-    const parentMatch = places.some((place) => placeIds.includes(place.id) && place.parentId === basePlaceId);
-    const excursionMatch = dayTrips.some((group) => group.parentGroupId === base.id && group.places.some((place) => placeIds.includes(place.id)));
-    return dayBaseMatch || parentMatch || excursionMatch;
-  });
-  return { ...base, cityEditorial: city, editorialItems: [...(city ? [city] : []), ...attractions] };
-});
-const routeSequenceGroups = [...bases, ...transitConnections];
-const routeMapPoints = routeSequenceGroups.flatMap((group) => {
-  const place = places.find((candidate) => candidate.id === group.places[0]?.id);
-  if (!place?.coordinates) return [];
-  return [{ name: group.title, lat: place.coordinates.latitude, lon: place.coordinates.longitude, note: group.notes ?? "" }];
-});
-const optionalMapPlace = places.find((place) => place.id === "place:attraction:abu-simbel");
-const routeMap = {
-  description: "Rota principal: Cairo/Gizé → Aswan → Luxor → Cairo. Abu Simbel é uma excursão opcional a partir de Aswan.",
-  sequence: routeSequenceGroups.map((group) => group.title),
-  route: routeMapPoints.map((point) => [point.lat, point.lon]),
-  points: [
-    ...routeMapPoints,
-    ...(optionalMapPlace?.coordinates ? [{ name: optionalMapPlace.name, lat: optionalMapPlace.coordinates.latitude, lon: optionalMapPlace.coordinates.longitude, note: "Extensão opcional desde Aswan; não integra a rota principal.", optional: true }] : [])
-  ]
-};
-const budget = budgetItems.find((item) => item.category === "trip_total") as Record<string, unknown> | undefined;
-const plannedStayGroups = visitGroups.filter((group) => ["base", "transit_connection", "independent_overnight"].includes(group.groupType) && (group.overnightCount ?? 0) > 0);
-const totalNights = plannedStayGroups.reduce((sum, group) => sum + (group.overnightCount ?? 0), 0);
-const formatDate = (value?: string) => {
-  if (!value) return "Data flexível";
-  const [year, month, day] = value.split("-").map(Number);
-  return new Intl.DateTimeFormat("pt-BR", { day: "2-digit", month: "short", year: "numeric", timeZone: "UTC" })
-    .format(new Date(Date.UTC(year, month - 1, day)));
-};
-const formatPeriod = (start?: string, end?: string) => {
-  if (!start || !end) return "Datas flexíveis";
-  const format = (value: string) => {
-    const [year, month, day] = value.split("-").map(Number);
-    return new Intl.DateTimeFormat("pt-BR", { day: "2-digit", month: "short", timeZone: "UTC" })
-      .format(new Date(Date.UTC(year, month - 1, day))).replace(" de ", " ");
-  };
-  return `${format(start)} – ${format(end)} ${end.slice(0, 4)}`;
-};
-const formatBudgetRange = (min: unknown, max: unknown) => {
-  if (typeof min !== "number" || typeof max !== "number") return "Não consolidado";
-  const currency = String(budget?.currency ?? "BRL");
-  const currencySymbol = new Intl.NumberFormat("pt-BR", { style: "currency", currency })
-    .formatToParts(0).filter((part) => part.type === "currency").map((part) => part.value).join("");
-  const amount = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 0 });
-  return `${currencySymbol} ${amount.format(min)}–${amount.format(max)}`;
-};
-const formatMoney = (value: unknown) => typeof value === "number"
-  ? new Intl.NumberFormat("pt-BR", { style: "currency", currency: String(budget?.currency ?? "BRL"), maximumFractionDigits: 0 }).format(value)
-  : "Não informado";
-const statusLabel = document.status === "partial" ? "Preview parcial" : document.status;
-const activityTypeLabel = (value?: string) => ({
-  attraction: "Atração",
-  excursion: "Excursão",
-  transfer: "Transfer",
-  transport: "Transporte",
-  experience: "Experiência",
-  rest: "Pausa",
-}[value ?? ""] ?? value ?? "");
-const certaintyLabel = (value?: string) => ({
-  suggestion: "Sugestão",
-  planned: "Planejada",
-  confirmed: "Confirmada",
-  estimate: "Estimativa",
-}[value ?? ""] ?? value ?? "");
-const transportModeLabel = (value?: string) => ({
-  flight: "Aéreo",
-  bus: "Ônibus",
-  train: "Trem",
-  car: "Carro",
-  ferry: "Barco",
-}[value ?? ""] ?? value ?? "");
----
-<BaseLayout title="Egito — Preview Astro | Atlas Pessoal de Viagens" description="Preview técnico do roteiro do Egito usando dados canônicos e composição editorial isolada.">
+---<BaseLayout title="Egito — Preview Astro | Atlas Pessoal de Viagens" description="Preview técnico do roteiro do Egito usando dados canônicos e composição editorial isolada.">
   <div>
     {document.status === "withheld" ? (
       <main class="trip-page trip-page--egypt withheld">
@@ -215,6 +123,7 @@ const transportModeLabel = (value?: string) => ({
         <h1>Este roteiro não está disponível para publicação.</h1>
         <p>O manifesto não autoriza a exposição pública do conteúdo.</p>
       </main>
+    ) : (
     ) : (
       <TripPageTemplate pageClass="trip-page--egypt" testId="egypt-preview">
         <Fragment slot="opening">
@@ -254,50 +163,8 @@ const transportModeLabel = (value?: string) => ({
         </aside>
 
 
-
-
-
         </Fragment>
         <Fragment slot="route">
-        <section class="trip-route" aria-labelledby="route-title">
-          <div class="trip-route__heading">
-            <div>
-              <p class="section-eyebrow">Deslocamento contínuo</p>
-              <h2 id="route-title">O percurso</h2>
-              <p>Etapas ordenadas pelos dados canônicos; a conexão final está identificada separadamente das bases turísticas.</p>
-            </div>
-          </div>
-          <div class="trip-bases" aria-label="Sequência de cidades-base e deslocamentos">
-            {bases.map((base, index) => (
-              <>
-                <article class="trip-base">
-                  <div class="trip-base__topline">
-                    <span class="trip-base__route">Base {String(index + 1).padStart(2, "0")}</span>
-                    <span class="trip-base__nights">{base.overnightCount ?? 0} pernoites</span>
-                  </div>
-                  <h3>{base.title}</h3>
-                </article>
-                {routeStages[index] && (
-                  <div class="trip-transfer">
-                    <span class="trip-transfer__label">Deslocamento</span>
-                    <span class="trip-transfer__route">{routeStages[index].from.name} → {routeStages[index].to.name}</span>
-                    <span class="trip-transfer__detail">{routeStages[index].notes}</span>
-                  </div>
-                )}
-              </>
-            ))}
-            {transitConnections.map((connection) => (
-              <div class="trip-transfer trip-transfer--pending">
-                <span class="trip-transfer__label">Conexão de trânsito</span>
-                <span class="trip-transfer__route">{connection.title}</span>
-                <span class="trip-transfer__detail">{connection.notes}</span>
-                <small>{connection.overnightCount ?? 0} pernoite logístico; não contabilizado como cidade-base turística.</small>
-              </div>
-            ))}
-          </div>
-        </section>
-
-
         <section class="trip-route" aria-labelledby="map-title">
           <div class="catalog-heading"><div><h2 id="map-title">Mapa do percurso</h2><p>{routeMap.description}</p></div></div>
           <div class="trip-map" id="trip-map" data-map={JSON.stringify(routeMap)} role="region" aria-label="Mapa interativo da rota e das cidades-base">
@@ -334,10 +201,118 @@ const transportModeLabel = (value?: string) => ({
         </section>
 
 
+        </Fragment>
+        <Fragment slot="transversal">
+        <section class="trip-route" aria-labelledby="intercity-title">
+          <div class="trip-route__heading">
+            <div>
+              <p class="section-eyebrow">Deslocamento contínuo</p>
+              <h2 id="intercity-title">Deslocamentos entre agrupamentos</h2>
+              <p>Conexões entre as cidades-base e a etapa logística de retorno, conforme os dados canônicos.</p>
+            </div>
+          </div>
+          <div class="trip-bases" aria-label="Sequência de cidades-base e deslocamentos">
+            {bases.map((base, index) => (
+              <>
+                <article class="trip-base">
+                  <div class="trip-base__topline">
+                    <span class="trip-base__route">Base {String(index + 1).padStart(2, "0")}</span>
+                    <span class="trip-base__nights">{base.overnightCount ?? 0} pernoites</span>
+                  </div>
+                  <h3>{base.title}</h3>
+                </article>
+                {routeStages[index] && (
+                  <div class="trip-transfer">
+                    <span class="trip-transfer__label">Deslocamento</span>
+                    <span class="trip-transfer__route">{routeStages[index].from.name} → {routeStages[index].to.name}</span>
+                    <span class="trip-transfer__detail">{routeStages[index].notes}</span>
+                  </div>
+                )}
+              </>
+            ))}
+            {transitConnections.map((connection) => (
+              <div class="trip-transfer trip-transfer--pending">
+                <span class="trip-transfer__label">Conexão de trânsito</span>
+                <span class="trip-transfer__route">{connection.title}</span>
+                <span class="trip-transfer__detail">{connection.notes}</span>
+                <small>{connection.overnightCount ?? 0} pernoite logístico; não contabilizado como cidade-base turística.</small>
+              </div>
+            ))}
+          </div>
+        </section>
 
 
+        </Fragment>
+        <Fragment slot="execution">
+        <section class="trip-route" aria-labelledby="calendar-title">
+          <div class="catalog-heading">
+            <div><h2 id="calendar-title">Calendário da viagem</h2><p>Sequência diária organizada por base, deslocamentos e excursões.</p></div>
+          </div>
+          <ol class="trip-timeline" data-testid="day-list">
+            {dayPlans.map((day) => (
+              <li class:list={["trip-timeline__item", day.kind === "circuit" && "trip-timeline__item--circuit"]} data-testid="day-card">
+                <span class="trip-timeline__marker" aria-label={`Dia ${day.dayNumber}`}>{String(day.dayNumber).padStart(2, "0")}</span>
+                <div class="trip-timeline__card">
+                  <div class="trip-timeline__header">
+                    <div>
+                      <p class="trip-timeline__eyebrow">{day.kind === "transit" ? "Deslocamento" : day.kind === "excursion" ? "Excursão" : "Dia de visita"}</p>
+                      <h5>{day.title}</h5>
+                    </div>
+                    {day.localDate && <time class="trip-timeline__day-label" datetime={day.localDate}>{formatDate(day.localDate)}</time>}
+                  </div>
+                  {day.summary && <p class="trip-timeline__summary">{day.summary}</p>}
+                  {day.entries.length > 0 && (
+                    <div class="trip-timeline__periods">
+                      {day.entries.map((entry) => (
+                        <div class="trip-timeline__period">
+                          <span class="trip-timeline__period-label">
+                            {entry.kind === "activity" && entry.activityType ? activityTypeLabel(entry.activityType) : entry.kind === "transport" ? `Transporte · ${transportModeLabel(entry.mode)}` : entry.kind === "excursion" ? `Excursão · ${transportModeLabel(entry.transportMode)}` : "Atividade"}
+                            {entry.certainty ? ` · ${certaintyLabel(entry.certainty)}` : ""}
+                          </span>
+                          {entry.title !== day.title && <p><strong>{entry.title}</strong></p>}
+                          {entry.kind === "excursion" && <p>Saída de {entry.departureBase.name}{entry.destinations.length ? " · " + entry.destinations.map((place) => place.name).join(", ") : ""}{entry.overnightCount !== undefined ? " · " + entry.overnightCount + " pernoites" : ""}</p>}
+                          {entry.kind === "excursion" && entry.exceptionCode && <p>{entry.exceptionCode}: {entry.exceptionJustification}</p>}
+                          {entry.notes && entry.notes !== day.summary && <p>{entry.notes}</p>}
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                  <div class="trip-timeline__transport">
+                    {day.base && <span>Base: {day.base.name}</span>}
+                    {day.overnightPlace && <span> · Pernoite: {day.overnightPlace.name}</span>}
+                  </div>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
 
+
+        </Fragment>
+        <Fragment slot="budget">
+        {budget && (
+          <section class="trip-route" aria-labelledby="budget-title">
+            <div class="catalog-heading"><div><h2 id="budget-title">Orçamento</h2><p>Estimativa global de planejamento, sem caráter de cotação ou reserva.</p></div></div>
+            <div class="trip-facts">
+              <div class="trip-facts__grid">
+                <div class="financial-indicator">
+                  <div class="financial-indicator__content">
+                    <span class="financial-indicator__label">{String(budget.label ?? "Orçamento total")}</span>
+                    <strong class="financial-indicator__value">{formatMoney(budget.amount_min)} — {formatMoney(budget.amount_max)}</strong>
+                    <small class="financial-indicator__note">Estimativa para o grupo · não representa cotação ou reserva.</small>
+                  </div>
+                  <img class="financial-indicator__icon" src="/trip-planner/assets/icons/price-tag.svg" alt="" aria-hidden="true" />
+                </div>
+              </div>
+            </div>
+          </section>
+        )}
+
+
+        </Fragment>
+        <Fragment slot="diagnostics">
         {editorialPreviewItems.length > 0 && (
+          <p class="trip-facts__note" data-testid="visa-migration-gap">A sinalização de visto na abertura aguarda a migração dos requisitos documentais para dados estruturados; a informação legada não é lida pelo renderer Astro.</p>
           <section class="trip-route editorial-coverage" aria-labelledby="editorial-preview-title" data-testid="editorial-validation-preview">
             <div class="catalog-heading"><div><h2 id="editorial-preview-title">Fichas em validação — não publicáveis</h2><p>As fichas abaixo são exibidas somente neste ambiente técnico para inspeção. Continuam pendentes no Publication Plan e não integram o conteúdo público.</p></div></div>
             <EditorialSections items={editorialPreviewItems as Array<Record<string, any>>} media={media as Array<Record<string, any>>} sections={publicationPlan.sections} />
@@ -347,7 +322,5 @@ const transportModeLabel = (value?: string) => ({
         </Fragment>
       </TripPageTemplate>
     )}
-
   </div>
 </BaseLayout>
-
