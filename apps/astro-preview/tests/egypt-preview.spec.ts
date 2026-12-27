@@ -144,21 +144,17 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(new Set(cityNames.map((name) => name.trim())).size).toBe(3);
   expect(cityNames.every((name) => name.trim().length > 0)).toBe(true);
   await expect(page.locator(".city-editorial-context p")).toHaveCount(3);
-  const budgetItems = page.getByTestId("budget-item");
-  await expect(budgetItems).toHaveCount(13);
-  await expect(page.getByTestId("budget-summary")).toHaveAttribute("data-budget-status", "incomplete");
-  await expect(page.getByTestId("budget-summary")).toContainText("Total em BRL ainda não consolidado");
-  await expect(page.getByTestId("budget-summary")).toContainText("US$");
-  await expect(page.getByTestId("budget-summary")).toContainText("15.040");
-  await expect(page.getByTestId("budget-summary")).toContainText("60");
-  await expect(page.getByTestId("budget-summary")).toContainText("Orçamento · 2 pessoas · estimativa parcial");
-  await expect(budgetItems.filter({ hasText: "Ingresso de visitante estrangeiro adulto — Necrópole de Gizé" })).toContainText("EGP");
-  await expect(budgetItems.filter({ hasText: "Adicional de visitante estrangeiro adulto — interior da Pirâmide de Quéops" })).toContainText("EGP");
-  await expect(budgetItems.filter({ hasText: "Ingresso abrangente de visitante estrangeiro adulto — Saqqara e Museu Imhotep" })).toContainText("EGP");
-  await expect(budgetItems.filter({ hasText: "Ingresso de visitante estrangeiro adulto — Vale dos Reis" })).toContainText("EGP");
-  await expect(budgetItems.filter({ hasText: "e-Visa turístico" })).toContainText("US$");
-  await expect(page.locator('[data-budget-kind="optional"]')).toHaveCount(2);
-  await expect(page.locator('[data-budget-category="trip_total"]')).toHaveCount(0);
+  const budgetSummary = page.getByTestId("trip-budget-summary");
+  await expect(budgetSummary).toHaveAttribute("data-budget-status", "incomplete");
+  await expect(page.getByTestId("trip-budget-summary-total")).toHaveText("Não consolidado");
+  await expect(budgetSummary).toContainText("Orçamento · 2 pessoas · estimativa preliminar");
+  await expect(page.getByTestId("budget-category-summary")).toHaveCount(9);
+  await expect(page.locator('[data-budget-category="attractions"]')).toContainText("15.040");
+  await expect(page.locator('[data-budget-category="visas"]')).toContainText("60");
+  await expect(page.locator('[data-budget-category="international_airfare"]')).toContainText("A cotar");
+  await expect(page.locator('[data-budget-category="accommodation"]')).toContainText("A cotar");
+  await expect(page.locator('[data-budget-category="internal_transport"]')).toContainText("A cotar");
+
 
   await expect(page.getByRole("heading", { name: "Atrações e experiências" }).first()).toBeVisible();
   await expect(page.locator(".editorial-card, .site-shell, .topbar")).toHaveCount(0);
