@@ -2,6 +2,7 @@
   width: 100%;
   display: flex;
   flex-direction: row;
+  flex-wrap: nowrap;
   align-items: stretch;
   justify-content: flex-start;
   gap: var(--ds-semantic-space-md);
