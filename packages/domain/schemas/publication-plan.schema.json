@@ -4,10 +4,11 @@
   "title": "Trip publication plan",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schema_version", "trip_id", "inventory_status", "sections"],
+  "required": ["schema_version", "trip_id", "scope", "inventory_status", "sections"],
   "properties": {
     "schema_version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
     "trip_id": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
+    "scope": { "const": "editorial" },
     "inventory_status": { "enum": ["complete", "incomplete"] },
     "inventory_note": { "type": "string", "minLength": 1 },
     "sections": {
