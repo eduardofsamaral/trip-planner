@@ -8,7 +8,7 @@ import Budget from "../../components/Budget/Budget.astro";
 import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 
 const { document, publicationPlan } = loadEgyptPreview();
-const { trip, visitGroups, routeStages, dayPlans, editorialItems, editorialPreviewItems, media, coverage, places } = document;
+const { trip, visitGroups, routeStages, dayPlans, editorialItems, editorialPreviewItems, media, coverage, places, budgetItems } = document;
 const bases = visitGroups.filter((item) => item.groupType === "base");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
 const transitConnections = visitGroups.filter((item) => item.groupType === "transit_connection");
