@@ -2,16 +2,13 @@
 interface Props {
   items: Array<Record<string, any>>;
   media: Array<Record<string, any>>;
+  sections: Array<{ id: string; title: string; sequence: number; content_type: string }>;
 }
-const { items, media } = Astro.props;
+const { items, media, sections } = Astro.props;
 
-const groups = [
-  { type: "CityEditorial", title: "Contexto das cidades" },
-  { type: "AttractionEditorial", title: "Atrações e experiências" },
-  { type: "FoodEditorial", title: "Gastronomia" },
-  { type: "RestaurantEditorial", title: "Restaurantes" },
-  { type: "StayEditorial", title: "Hospedagem" },
-];
+const groups = [...sections]
+  .sort((a, b) => a.sequence - b.sequence)
+  .map((section) => ({ id: section.id, type: section.content_type, title: section.title }));
 
 const asRecord = (value: unknown): Record<string, any> =>
   typeof value === "object" && value !== null && !Array.isArray(value)
