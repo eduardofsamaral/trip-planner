@@ -30,6 +30,18 @@
   gap: var(--ds-semantic-space-md); margin-bottom: var(--ds-semantic-space-xs);
 }
 .daily-timeline__heading { min-width: 0; }
+.daily-timeline__meta {
+  display: flex; flex: 0 0 auto; flex-wrap: wrap; align-items: center;
+  justify-content: flex-end; gap: var(--ds-semantic-space-xs);
+}
+.daily-timeline__overnight {
+  display: inline-flex; align-items: center; gap: var(--ds-semantic-space-2xs);
+  padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm);
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-pill); background: var(--ds-semantic-color-surface-soft);
+  color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-semibold); white-space: nowrap;
+}
 .daily-timeline__eyebrow {
   margin: 0 0 var(--ds-semantic-space-2xs); color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-bold);
