@@ -17,6 +17,7 @@ describe("Egypt typed editorial aggregate", () => {
       sharedAggregateYamls: [read("data/trips/egito/shared.yaml")],
       aggregateYamls: [
         read("data/trips/egito/trip.yaml"),
+        read("data/trips/egito/domain.yaml"),
         read("data/trips/egito/editorial.yaml"),
       ],
     });
@@ -47,6 +48,7 @@ describe("Egypt typed editorial aggregate", () => {
       sharedAggregateYamls: [read("data/trips/egito/shared.yaml")],
       aggregateYamls: [
         read("data/trips/egito/trip.yaml"),
+        read("data/trips/egito/domain.yaml"),
         read("data/trips/egito/editorial.yaml"),
       ],
     });
@@ -101,6 +103,7 @@ describe("Egypt typed editorial aggregate", () => {
       sharedAggregateYamls: [read("data/trips/egito/shared.yaml")],
       aggregateYamls: [
         read("data/trips/egito/trip.yaml"),
+        read("data/trips/egito/domain.yaml"),
         read("data/trips/egito/editorial.yaml"),
       ],
     });
