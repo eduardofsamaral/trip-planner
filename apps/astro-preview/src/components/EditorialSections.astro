@@ -152,7 +152,7 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
                   <details class="experience-card__disclosure">
                     <summary class="experience-card__disclosure-summary">Detalhes da visita e contexto</summary>
                     <div class="experience-card__details">
-                      {details.map(([key, value]) => (
+                      {foodDetails.map(([key, value]) => (
                         <section class="info-section experience-card__detail">
                           <h5 class="info-section__title">{titleFor(key)}</h5>
                           <div class="info-section__content">
@@ -180,6 +180,7 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
           }
 
           if (group.type === "FoodEditorial") {
+            const foodDetails = detailEntries(sections, ["context"]);
             return (
               <article class="food-card food-card--dish" aria-label={item.title} data-testid="editorial-card-FoodEditorial">
                 <div class="food-card__dish-row">
@@ -200,12 +201,12 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
                     {sections.context && <div class="food-card__facts"><span class="atlas-chip"><span class="atlas-chip__label">Contexto</span><strong class="atlas-chip__value">{plainLines(sections.context).join(" ")}</strong></span></div>}
                   </div>
                 </div>
-                {details.length > 0 && (
+                {foodDetails.length > 0 && (
                   <details class="food-card__more">
                     <summary>Ingredientes, experiência e onde encontrar</summary>
                     <div class="food-card__more-content">
                       <div class="food-card__details">
-                        {details.map(([key, value]) => (
+                        {restaurantDetails.map(([key, value]) => (
                           <section class="info-section food-card__detail">
                             <h6 class="info-section__title">{titleFor(key)}</h6>
                             <div class="info-section__content">
@@ -225,6 +226,7 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
           }
 
           if (group.type === "RestaurantEditorial") {
+            const restaurantDetails = detailEntries(sections, ["specialties"]);
             return (
               <article class="entity-card restaurant-card restaurant-card--compact" aria-label={item.title} data-testid="editorial-card-RestaurantEditorial">
                 <div class="restaurant-card__restaurant-overview">
@@ -247,7 +249,7 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
                     {sections.specialties && <div class="restaurant-card__facts"><span class="atlas-chip"><span class="atlas-chip__label">Especialidade</span><strong class="atlas-chip__value">{plainLines(sections.specialties).join(" · ")}</strong></span></div>}
                   </div>
                 </div>
-                {details.length > 0 && (
+                {restaurantDetails.length > 0 && (
                   <details class="restaurant-card__more">
                     <summary>Menu e informações práticas</summary>
                     <div class="restaurant-card__more-content">
