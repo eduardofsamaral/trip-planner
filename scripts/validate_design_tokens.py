@@ -187,14 +187,14 @@ def scan_astro_local_styles() -> list[Finding]:
     if not root.exists():
         return findings
     patterns = (
-        (re.compile(r"<style\\b[^>]*>", re.I), "astro-style-block"),
-        (re.compile(r"\\bstyle\\s*=", re.I), "astro-inline-style"),
+        (re.compile(r"<style\b[^>]*>", re.I), "astro-style-block"),
+        (re.compile(r"\bstyle\s*=", re.I), "astro-inline-style"),
     )
     for path in root.rglob("*.astro"):
         source = path.read_text(encoding="utf-8")
         for pattern, violation in patterns:
             for match in pattern.finditer(source):
-                line = source.count("\\n", 0, match.start()) + 1
+                line = source.count("\n", 0, match.start()) + 1
                 findings.append(Finding(
                     path.relative_to(ROOT).as_posix(), line,
                     violation, match.group(0), "[Astro: CSS local proibido]",
