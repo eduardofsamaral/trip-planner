@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 2.7  
+**Versão:** 2.8  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -308,6 +308,18 @@ O contrato só é generalizado quando um roteiro novo, com agrupamentos diferent
 
 **Registro de versão:** 2.0 — formaliza a apresentação temática de informações práticas, a separação entre alertas e orientações e o uso compartilhado de contatos de emergência, preservando a adaptação de conteúdo por destino.
 
+#### 3.5.10 Publicação estruturada e independência da fonte Markdown
+
+- A composição da página é governada pelo Publication Plan validado junto ao dataset da viagem, não pela posição ou sintaxe do conteúdo no Markdown.
+- O plano declara seções semânticas, ordem, unidades de conteúdo, visibilidade, estado de migração, referências tipadas e justificativas de exclusão.
+- Cada unidade pública deve estar migrada para um registro canônico/editorial ou bloco narrativo estruturado, ou permanecer explicitamente pendente. Unidade pendente mantém a publicação em estado parcial; não pode ser silenciosamente omitida nem renderizada como placeholder.
+- Conteúdo interno não é publicado. Exclusão editorial exige justificativa e rastreabilidade.
+- A publicação só está pronta quando todas as unidades públicas previstas estiverem resolvidas e validadas.
+- Localizadores da fonte Markdown servem à proveniência e à verificação de paridade; não selecionam conteúdo, não determinam visibilidade e não são interpretados pelo renderer.
+- Narrativa contextual pode permanecer discursiva, mas deve ser migrada para estrutura narrativa própria. Fichas de domínio continuam tipadas e específicas; não achatar atração, prato, restaurante, hospedagem ou cidade em texto genérico.
+- O Publication Plan não contém HTML, Liquid, classes CSS ou nomes de componentes. O renderer escolhe componentes conforme os tipos semânticos e os contratos de domínio.
+- Os marcadores legados permanecem somente enquanto o Jekyll atual depender deles. Sua remoção exige corte autorizado e não faz parte da migração de conteúdo em andamento.
+
 ## 4. Contratos de conteúdo e componentes
 
 ### 4.1 Atrações e experiências
@@ -406,7 +418,7 @@ Antes de alterar um roteiro, produzir inventário de:
 - mapas, imagens, links, pendências e histórico.
 
 Durante a migração:
-- Em roteiros com publicação seletiva, declarar `publication: "marked"` e delimitar blocos públicos separados e não aninhados para visão geral, agrupamentos, planejamento e preparação. Os títulos das seções pertencem ao bloco correspondente.
+- Na arquitetura-alvo, declarar unidades e seções no Publication Plan estruturado, com visibilidade e estado explícitos. Marcadores PUBLIC/INTERNAL do Markdown são apenas mecanismo legado do site atual e não podem controlar o build Astro, a composição ou a cobertura da nova publicação. Preservar a fonte legada até a paridade e o corte autorizados.
 - Manter auditorias editoriais, inventários de imagem, matrizes de triagem e notas de implementação fora dos blocos públicos, preservando-os na fonte quando ainda forem úteis ao controle do projeto.
 - preservar o texto válido, mesmo que sua posição mude;
 - remover duplicações somente quando a equivalência for comprovada;
