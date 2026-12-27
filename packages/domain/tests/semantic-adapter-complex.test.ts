@@ -129,6 +129,66 @@ describe("semantic adapter — complex synthetic coverage and field provenance",
   });
 
 
+
+  it("maps hospitality, gastronomy, transport connections and official emergency contacts with field provenance", () => {
+    const result = run();
+    expect(result.blocking, JSON.stringify(result.issues)).toBe(false);
+    const stay = result.dataset.records.find((record) => record.type === "Stay");
+    const stayEditorial = result.dataset.records.find((record) => record.type === "StayEditorial");
+    const restaurant = result.dataset.records.find((record) => record.type === "Restaurant");
+    const restaurantEditorial = result.dataset.records.find((record) => record.type === "RestaurantEditorial");
+    const food = result.dataset.records.find((record) => record.type === "FoodExperience");
+    const foodEditorial = result.dataset.records.find((record) => record.type === "FoodEditorial");
+    const contact = result.dataset.records.find((record) => record.type === "EmergencyContact");
+    const legs = result.dataset.records.filter((record) => record.type === "TransportLeg");
+    const connection = result.dataset.records.find((record) => record.type === "TransitConnection");
+
+    expect(stay).toMatchObject({ name: "Hospedaria Sintética Alfa", stay_type: "hotel", certainty: "estimate", priority: "recommended" });
+    expect(stayEditorial).toMatchObject({ title: "Hospedaria Sintética Alfa", subject_refs: [ref("trip", "Stay", "synthetic-rich:stay:inn-alpha")] });
+    expect(restaurant).toMatchObject({ name: "Restaurante Sintético Beta", price_level: "moderate", payment_methods: ["cash", "card"] });
+    expect(restaurantEditorial).toMatchObject({ title: "Restaurante Sintético Beta", sections: { opening_hours: "Todos os dias, 12h–22h (fixture)", payment_methods: ["cash", "card"] } });
+    expect(food).toMatchObject({ name: "Prato Sintético Gama", ingredients: ["grão sintético", "ervas"], allergens: ["gluten"], meal_period: "dinner" });
+    expect(foodEditorial).toMatchObject({ title: "Prato Sintético Gama", sections: { ingredients: ["grão sintético", "ervas"], allergens: ["gluten"], meal_period: "dinner" } });
+    expect(contact).toMatchObject({
+      contact_kind: "official",
+      source_refs: [ref("trip", "Evidence", "synthetic-rich:evidence:consular-contact")],
+      verification_date: "2026-12-20",
+      availability: { status: "requires_verification" },
+      channels: [{ type: "phone", value: "+00 000 000 000", purpose: "emergência" }, { type: "email", value: "emergency@example.test" }],
+    });
+    expect(legs).toHaveLength(2);
+    expect(legs.map((leg) => leg.mode)).toEqual(["train", "bus"]);
+    expect(connection).toMatchObject({
+      place: ref("shared", "Place", "place:station:sample-alpha"),
+      arrival_leg: ref("trip", "TransportLeg", "synthetic-rich:transport:alpha-station"),
+      departure_leg: ref("trip", "TransportLeg", "synthetic-rich:transport:station-delta"),
+      connection_minutes: 90,
+    });
+    expect(result.field_provenance.some((item) => item.target.kind === "record" && item.target.reference.type === "EmergencyContact" && item.target.path === "/channels")).toBe(true);
+    expect(result.field_provenance.some((item) => item.target.kind === "record" && item.target.reference.type === "TransportLeg" && item.target.path === "/departure_local")).toBe(true);
+  });
+
+  it("blocks an official emergency contact without its evidence reference and verification date", () => {
+    const { parsed, mapping } = resolvedPlan();
+    const contact = mapping.trip_records.find((record) => record.type === "EmergencyContact")!;
+    delete contact.source_refs;
+    delete contact.verification_date;
+    const result = adaptHybridSourceToDomain(parsed, mapping);
+    expect(result.blocking).toBe(true);
+    expect(result.envelopes).toBeUndefined();
+    expect(result.issues.some((issue) => issue.severity === "blocking" && issue.path.includes(contact.id))).toBe(true);
+  });
+
+  it("blocks a transit connection whose departure leg does not start at the connection place", () => {
+    const { parsed, mapping } = resolvedPlan();
+    const connection = mapping.trip_records.find((record) => record.type === "TransitConnection")!;
+    connection.place = ref("shared", "Place", "place:city:sample-delta");
+    const result = adaptHybridSourceToDomain(parsed, mapping);
+    expect(result.blocking).toBe(true);
+    expect(result.issues.some((issue) => issue.code === "transit-departure-place-mismatch")).toBe(true);
+    expect(result.envelopes).toBeUndefined();
+  });
+
   it("indexes nested sequences and preserves YAML scalar types, block strings and escaped keys", () => {
     const input = source.replace(
       "publication: marked\n",
