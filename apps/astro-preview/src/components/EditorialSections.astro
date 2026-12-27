@@ -6,7 +6,7 @@ interface Props {
 const { items, media } = Astro.props;
 
 const groups = [
-  { type: "CityEditorial", title: "Cidades-base" },
+  { type: "CityEditorial", title: "Contexto das cidades" },
   { type: "AttractionEditorial", title: "Atrações e experiências" },
   { type: "FoodEditorial", title: "Gastronomia" },
   { type: "RestaurantEditorial", title: "Restaurantes" },
@@ -88,6 +88,9 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
     if (group.type === "CityEditorial") {
       return (
         <section class="trip-route" aria-label={group.title} data-testid="editorial-group-CityEditorial">
+          <div class="catalog-heading">
+            <div><h2>{group.title}</h2><p>Contexto histórico e papel de cada cidade no percurso.</p></div>
+          </div>
           {entries.map((item) => {
             const sections = asRecord(item.sections);
             return (
