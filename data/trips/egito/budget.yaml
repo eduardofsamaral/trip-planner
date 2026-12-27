@@ -1,24 +1,66 @@
 schema_version: 0.1.0
 trip_id: egypt-2027
 records:
-  - id: egypt-2027:budget-item:trip-total
-    type: BudgetItem
-    label: Orçamento total estimado para duas pessoas (inclui contingência de 10%)
-    amount_min: 37200
-    amount_max: 54000
-    currency: BRL
-    cost_scope: per_group
-    certainty: estimate
-    category: trip_total
-  - id: egypt-2027:budget:trip-total
-    type: BudgetItem
-    label: Orçamento total estimado para duas pessoas (inclui contingência de 10%)
-    amount_min: 37200
-    amount_max: 54000
-    currency: BRL
-    cost_scope: per_group
-    certainty: estimate
-    category: trip_total
+  - id: egypt-2027:budget-summary:main
+    type: TripBudgetSummary
+    party_size: 2
+    duration_days: 16
+    duration_nights: 13
+    base_currency: BRL
+    status: incomplete
+    contingency_percent: 10
+    included_item_refs:
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:giza-plateau-admission
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:gem-admission
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:cairo-citadel-admission
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:saqqara-combined-admission
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:memphis-admission
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:philae-admission
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:abu-simbel-admission
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:karnak-admission
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:luxor-temple-admission
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:valley-of-kings-admission
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:hatshepsut-temple-admission
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:egypt-evisa-single-entry
+    optional_item_refs:
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:khufu-pyramid-admission
+    missing_categories:
+      - international_airfare
+      - domestic_transport
+      - intercity_transport
+      - accommodation
+      - meals
+      - local_transport
+      - excursions
+      - travel_insurance
+      - connectivity
+      - currency_conversion
   - id: egypt-2027:budget:giza-general-admission
     type: BudgetItem
     label: Entrada geral no Planalto de Gizé · adulto estrangeiro
@@ -60,6 +102,7 @@ records:
     amount_max: 1830
     currency: EGP
     cost_scope: per_person
+    quantity: 2
     certainty: estimate
     category: attraction_admission
     related_entity:
@@ -77,6 +120,7 @@ records:
     amount_max: 550
     currency: EGP
     cost_scope: per_person
+    quantity: 2
     certainty: fact
     category: attraction_admission
     related_entity:
@@ -128,6 +172,7 @@ records:
     amount_max: 200
     currency: EGP
     cost_scope: per_person
+    quantity: 2
     certainty: fact
     category: attraction_admission
     related_entity:
@@ -145,6 +190,7 @@ records:
     amount_max: 550
     currency: EGP
     cost_scope: per_person
+    quantity: 2
     certainty: fact
     category: attraction_admission
     related_entity:
@@ -162,6 +208,7 @@ records:
     amount_max: 822
     currency: EGP
     cost_scope: per_person
+    quantity: 2
     certainty: fact
     category: attraction_admission
     related_entity:
@@ -179,6 +226,7 @@ records:
     amount_max: 600
     currency: EGP
     cost_scope: per_person
+    quantity: 2
     certainty: fact
     category: attraction_admission
     related_entity:
@@ -196,6 +244,7 @@ records:
     amount_max: 500
     currency: EGP
     cost_scope: per_person
+    quantity: 2
     certainty: fact
     category: attraction_admission
     related_entity:
@@ -230,6 +279,7 @@ records:
     amount_max: 440
     currency: EGP
     cost_scope: per_person
+    quantity: 2
     certainty: fact
     category: attraction_admission
     related_entity:
@@ -296,3 +346,17 @@ records:
       - scope: trip
         type: Evidence
         id: egypt-2027:evidence:official-monuments-ticket-tariffs-2026
+  - id: egypt-2027:budget:egypt-evisa-single-entry
+    type: BudgetItem
+    label: e-Visa turístico de entrada única · visitante brasileiro
+    amount_min: 30
+    amount_max: 30
+    currency: USD
+    cost_scope: per_person
+    quantity: 2
+    certainty: fact
+    category: visa
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:egypt-evisa-brazilian-tourism
