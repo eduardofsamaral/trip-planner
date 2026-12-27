@@ -26,5 +26,6 @@ exclude:
   - .git
   - .github
   - apps/astro-preview
+  - docs/PoC_Egito_Composicao_Publicacao.md
 
 show_excerpts: true
