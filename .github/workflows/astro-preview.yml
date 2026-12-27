@@ -60,10 +60,9 @@ jobs:
 
       - name: Assemble the preview under the real Pages base path
         run: |
-          sudo chown -R "$(id -u):$(id -g)" _site
-          mkdir -p _site/preview
+          mkdir -p _site/preview _site/trip-planner
           cp -R apps/astro-preview/dist/. _site/preview/
-          mkdir -p _site/trip-planner
+          ln -sfn "$GITHUB_WORKSPACE/assets" _site/assets
           ln -sfn ../preview _site/trip-planner/preview
           ln -sfn ../assets _site/trip-planner/assets
 
