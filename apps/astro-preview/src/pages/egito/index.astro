@@ -61,6 +61,14 @@ const formatPeriod = (start?: string, end?: string) => {
   };
   return `${format(start)} – ${format(end)} ${end.slice(0, 4)}`;
 };
+const formatBudgetRange = (min: unknown, max: unknown) => {
+  if (typeof min !== "number" || typeof max !== "number") return "Não consolidado";
+  const currency = String(budget?.currency ?? "BRL");
+  const currencySymbol = new Intl.NumberFormat("pt-BR", { style: "currency", currency })
+    .formatToParts(0).filter((part) => part.type === "currency").map((part) => part.value).join("");
+  const amount = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 0 });
+  return `${currencySymbol} ${amount.format(min)}–${amount.format(max)}`;
+};
 const formatMoney = (value: unknown) => typeof value === "number"
   ? new Intl.NumberFormat("pt-BR", { style: "currency", currency: String(budget?.currency ?? "BRL"), maximumFractionDigits: 0 }).format(value)
   : "Não informado";
@@ -107,7 +115,7 @@ const transportModeLabel = (value?: string) => ({
               <span class="atlas-chip" data-summary-chip="period"><span class="atlas-chip__label">Período</span><strong class="atlas-chip__value">{formatPeriod(trip.travelWindow?.start, trip.travelWindow?.end)}</strong></span>
               <span class="atlas-chip" data-summary-chip="nights"><strong class="atlas-chip__value">{totalNights} noites</strong></span>
               <span class="atlas-chip" data-summary-chip="stays"><strong class="atlas-chip__value">{plannedStayGroups.length} hospedagens</strong></span>
-              <span class="atlas-chip" data-summary-chip="budget"><strong class="atlas-chip__value">{budget ? `${formatMoney(budget.amount_min)}–${formatMoney(budget.amount_max)} · casal` : "Orçamento não consolidado"}</strong></span>
+              <span class="atlas-chip" data-summary-chip="budget"><span class="atlas-chip__label">Orçamento</span><strong class="atlas-chip__value">{budget ? `${formatBudgetRange(budget.amount_min, budget.amount_max)} · casal` : "Não consolidado"}</strong></span>
             </div>
           </div>
           {hero && (
