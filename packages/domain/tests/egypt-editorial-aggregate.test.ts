@@ -63,7 +63,7 @@ describe("Egypt typed editorial aggregate", () => {
     expect(stage.selectedBlocks).toHaveLength(5);
     expect(publication.status).toBe("partial");
     expect(publication.coverage.uncomposedEditorialBlocks).toHaveLength(5);
-    expect(publication.coverage.editorialRecordCount).toBe(8);
+    expect(publication.coverage.editorialRecordCount).toBe(15);
   }, 20000);
   it("reports PUBLIC-01 as partially structured, not fully structured", () => {
     const traceability = JSON.parse(read("data/trips/egito/editorial-traceability.json")) as {
@@ -87,12 +87,12 @@ describe("Egypt typed editorial aggregate", () => {
       fully_structured_public_blocks: [],
       partially_structured_public_blocks: [1],
       unstructured_public_blocks: [2, 3, 4, 5],
-      structured_editorial_record_count: 8,
+      structured_editorial_record_count: 15,
       internal_content_included: false,
       publication_status: "partial",
       publication_eligible: false,
     });
-    expect(traceability.records).toHaveLength(8);
+    expect(traceability.records).toHaveLength(15);
     expect(traceability.records.every((record) => record.source_block === 1 && record.publication.eligible === false)).toBe(true);
   });
 
@@ -300,6 +300,108 @@ describe("Egypt typed editorial aggregate", () => {
       visibility: "public",
       subject: { scope: "shared", type: "Place", id: "place:attraction:grand-egyptian-museum" },
     });
+  });
+
+
+  it("loads every remaining PUBLIC-01 attraction fiche with distinct canonical Places, existing Activities, evidence, budgets and licensed media", () => {
+    const loaded = loadTripDataset({
+      manifestYaml: read("data/trips/egito/manifest.yaml"),
+      sharedAggregateYamls: [read("data/trips/egito/shared.yaml")],
+      aggregateYamls: [
+        read("data/trips/egito/trip.yaml"),
+        read("data/trips/egito/domain.yaml"),
+        read("data/trips/egito/editorial.yaml"),
+      ],
+    });
+    const blocking = loaded.issues.filter((issue) => issue.severity === "blocking");
+    expect(blocking, JSON.stringify(blocking, null, 2)).toEqual([]);
+    const records = loaded.dataset!.records;
+    const shared = loaded.dataset!.sharedRecords ?? [];
+    const find = (id: string) => records.find((record) => record.id === id);
+    const findShared = (id: string) => shared.find((record) => record.id === id);
+
+    const expected = [
+      ["egypt-2027:editorial:cairo-citadel-and-historic-cairo", "recommended"],
+      ["egypt-2027:editorial:saqqara-and-memphis", "recommended"],
+      ["egypt-2027:editorial:philae-temple", "must_see"],
+      ["egypt-2027:editorial:abu-simbel", "complementary"],
+      ["egypt-2027:editorial:karnak", "must_see"],
+      ["egypt-2027:editorial:luxor-temple", "must_see"],
+      ["egypt-2027:editorial:valley-of-the-kings-and-hatshepsut", "must_see"],
+    ] as const;
+    for (const [id, classification] of expected) {
+      expect(find(id), id).toMatchObject({ type: "AttractionEditorial", classification });
+    }
+    expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(9);
+
+    for (const id of [
+      "place:attraction:cairo-citadel",
+      "place:attraction:muhammad-ali-mosque",
+      "place:attraction:saqqara-necropolis",
+      "place:attraction:memphis-mit-rahina",
+      "place:attraction:luxor-temple",
+      "place:attraction:valley-of-the-kings",
+      "place:attraction:hatshepsut-temple",
+    ]) {
+      expect(findShared(id), id).toMatchObject({ type: "Place", place_type: "attraction", country_code: "EG" });
+    }
+
+    expect(find("egypt-2027:editorial:cairo-citadel-and-historic-cairo")?.subject_refs).toEqual([
+      { scope: "shared", type: "Place", id: "place:attraction:cairo-citadel" },
+      { scope: "shared", type: "Place", id: "place:attraction:muhammad-ali-mosque" },
+      { scope: "trip", type: "Activity", id: "egypt-2027:activity:day-06" },
+    ]);
+    expect(find("egypt-2027:editorial:saqqara-and-memphis")?.subject_refs).toEqual([
+      { scope: "shared", type: "Place", id: "place:attraction:saqqara-necropolis" },
+      { scope: "shared", type: "Place", id: "place:attraction:memphis-mit-rahina" },
+      { scope: "trip", type: "Activity", id: "egypt-2027:activity:day-05" },
+    ]);
+    expect(find("egypt-2027:editorial:philae-temple")?.subject_refs).toContainEqual({
+      scope: "trip", type: "Activity", id: "egypt-2027:activity:day-08",
+    });
+    expect(find("egypt-2027:editorial:karnak")?.subject_refs).toContainEqual({
+      scope: "trip", type: "Activity", id: "egypt-2027:activity:day-12",
+    });
+    expect(find("egypt-2027:editorial:luxor-temple")?.subject_refs).toContainEqual({
+      scope: "trip", type: "Activity", id: "egypt-2027:activity:day-12",
+    });
+    expect(find("egypt-2027:editorial:valley-of-the-kings-and-hatshepsut")?.subject_refs).toContainEqual({
+      scope: "trip", type: "Activity", id: "egypt-2027:activity:day-13",
+    });
+    expect(find("egypt-2027:editorial:abu-simbel")?.subject_refs).toEqual([
+      { scope: "shared", type: "Place", id: "place:attraction:abu-simbel" },
+    ]);
+
+    expect(find("egypt-2027:budget:saqqara-general-admission")).toMatchObject({ amount_min: 600, currency: "EGP", certainty: "fact" });
+    expect(find("egypt-2027:budget:saqqara-inclusive-admission")).toMatchObject({ amount_min: 1400, currency: "EGP", certainty: "fact" });
+    expect(find("egypt-2027:budget:memphis-admission")).toMatchObject({ amount_min: 200, currency: "EGP", certainty: "fact" });
+    expect(find("egypt-2027:budget:abu-simbel-admission")).toMatchObject({ amount_min: 822, currency: "EGP", certainty: "fact" });
+    expect(find("egypt-2027:budget:hatshepsut-temple-admission")).toMatchObject({ amount_min: 440, currency: "EGP", certainty: "fact" });
+    expect(find("egypt-2027:evidence:abu-simbel-admission")?.notes).toContain("EGP 750");
+    expect(find("egypt-2027:evidence:hatshepsut-admission-hours")?.claim).toContain("EGP 360");
+
+    for (const id of [
+      "egypt-2027:media-asset:cairo-citadel",
+      "egypt-2027:media-asset:saqqara",
+      "egypt-2027:media-asset:philae",
+      "egypt-2027:media-asset:abu-simbel",
+      "egypt-2027:media-asset:karnak",
+      "egypt-2027:media-asset:luxor-temple",
+      "egypt-2027:media-asset:valley-of-the-kings",
+    ]) {
+      expect(find(id), id).toMatchObject({ type: "MediaAsset", media_type: "image" });
+    }
+    for (const id of [
+      "egypt-2027:media-usage:cairo-citadel",
+      "egypt-2027:media-usage:saqqara",
+      "egypt-2027:media-usage:philae",
+      "egypt-2027:media-usage:abu-simbel",
+      "egypt-2027:media-usage:karnak",
+      "egypt-2027:media-usage:luxor-temple",
+      "egypt-2027:media-usage:valley-of-the-kings",
+    ]) {
+      expect(find(id), id).toMatchObject({ type: "MediaUsage", role: "hero", visibility: "public" });
+    }
   });
 
 });
