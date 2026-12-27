@@ -58,33 +58,47 @@ const cityBasePanels = bases.map((base) => {
 });
 const routeSequenceGroups = [...bases, ...transitConnections];
 const routeIconByCity: Record<string, string> = { "Cairo/Gizé": "🏛️", Aswan: "⛵", Luxor: "🏛️" };
-const intercityRouteItems = bases.flatMap((base, index) => {
-  const card = {
-    kind: "base" as const,
-    id: base.id,
-    title: base.title,
-    meta: `${base.overnightCount ?? 0} noites`,
-    description: base.notes,
-    icon: routeIconByCity[base.title] ?? "📍",
-  };
-  const stage = routeStages[index];
-  return stage ? [card, {
-    kind: "transfer" as const,
-    id: stage.id,
-    title: `${stage.from.name} → ${stage.to.name}`,
-    route: `${stage.from.name} → ${stage.to.name}`,
-    label: "Deslocamento",
-    icon: stage.notes.toLowerCase().includes("trem") ? "🚆" : "✈️",
-    detail: stage.notes,
-  }] : [card];
-}).concat(transitConnections.map((connection) => ({
-  kind: "connection" as const,
-  id: connection.id,
-  title: connection.title,
-  meta: `${connection.overnightCount ?? 0} noite logística`,
-  description: connection.notes,
-  icon: "✈️",
-})));
+type IntercityRouteItem = {
+  kind: "base" | "transfer" | "connection";
+  id: string;
+  title: string;
+  meta?: string;
+  description?: string;
+  icon?: string;
+  route?: string;
+  label?: string;
+  detail?: string;
+};
+const intercityRouteItems: IntercityRouteItem[] = [
+  ...bases.flatMap((base, index): IntercityRouteItem[] => {
+    const card: IntercityRouteItem = {
+      kind: "base",
+      id: base.id,
+      title: base.title,
+      meta: `${base.overnightCount ?? 0} noites`,
+      description: base.notes,
+      icon: routeIconByCity[base.title] ?? "📍",
+    };
+    const stage = routeStages[index];
+    return stage ? [card, {
+      kind: "transfer",
+      id: stage.id,
+      title: `${stage.from.name} → ${stage.to.name}`,
+      route: `${stage.from.name} → ${stage.to.name}`,
+      label: "Deslocamento",
+      icon: stage.notes?.toLowerCase().includes("trem") ? "🚆" : "✈️",
+      detail: stage.notes,
+    }] : [card];
+  }),
+  ...transitConnections.map((connection): IntercityRouteItem => ({
+    kind: "connection",
+    id: connection.id,
+    title: connection.title,
+    meta: `${connection.overnightCount ?? 0} noite logística`,
+    description: connection.notes,
+    icon: "✈️",
+  })),
+];
 const routeMapPoints = routeSequenceGroups.flatMap((group) => {
   const place = places.find((candidate) => candidate.id === group.places[0]?.id);
   if (!place?.coordinates) return [];
