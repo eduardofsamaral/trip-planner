@@ -77,7 +77,7 @@ const isRecord = (value: unknown): value is Record<string, unknown> =>
 const keyOf = (reference: PublicationReference) =>
   `${reference.scope}:${reference.type}:${reference.id}`;
 
-const keyOfRecord = (record: DomainRecord) =>
+const keyOfRecord = (record: { scope: string; type: string; id: string }) =>
   `${String(record.scope)}:${String(record.type)}:${String(record.id)}`;
 
 /**
@@ -90,7 +90,7 @@ export function validatePublicationPlan(
 ): PublicationPlanValidation {
   const issues: PublicationPlanIssue[] = [];
   const allRecords = [...(dataset.sharedRecords ?? []), ...dataset.records];
-  const recordIndex = new Map(allRecords.map((record) => [keyOfRecord(record as unknown as PublicationReference), record]));
+  const recordIndex = new Map(allRecords.map((record) => [keyOfRecord(record), record]));
   const sectionIds = new Set<string>();
   const sectionSequences = new Set<number>();
   const unitIds = new Set<string>();
