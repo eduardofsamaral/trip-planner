@@ -1,9 +1,10 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { loadEgyptPreview } from "../../lib/egypt.js";
+import EditorialSections from "../../components/EditorialSections.astro";
 
 const { document, stageSummary } = loadEgyptPreview();
-const { trip, visitGroups, routeStages, dayPlans, budgetItems, media, coverage } = document;
+const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, media, coverage } = document;
 const hero = media.find((item) => item.role === "hero");
 const bases = visitGroups.filter((item) => item.groupType === "base");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
@@ -86,7 +87,7 @@ const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
             <span class="status-dot" aria-hidden="true"></span>
             <h2 id="preview-status-title">{statusLabel}</h2>
           </div>
-          <p>Este é um ambiente de inspeção técnica, não uma publicação. Os dados estruturados já podem ser compostos; {coverage.selectedEditorialBlockCount} blocos editoriais públicos ainda não possuem representação tipada. Nenhum bloco HTML/Liquid legado é executado ou copiado para esta página.</p>
+          <p>Este é um ambiente de inspeção técnica, não uma publicação. As fichas tipadas já estão sendo apresentadas abaixo. {coverage.selectedEditorialBlockCount} blocos da fonte ainda aguardam conciliação explícita com as fichas e validação de cobertura integral. Nenhum bloco HTML/Liquid legado é executado ou copiado para esta página.</p>
           <dl class="coverage-stats">
             <div><dt>Blocos públicos selecionados</dt><dd>{coverage.selectedEditorialBlockCount}</dd></div>
             <div><dt>Fichas editoriais tipadas</dt><dd>{coverage.editorialRecordCount}</dd></div>
@@ -214,11 +215,15 @@ const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
           </section>
         )}
 
-        <section class="content-section editorial-coverage" aria-labelledby="editorial-title">
+        <section class="content-section" aria-label="Conteúdo editorial estruturado" data-testid="editorial-content">
+          <EditorialSections items={editorialItems as Array<Record<string, any>>} media={media as Array<Record<string, any>>} />
+        </section>
+
+        <section class="content-section editorial-coverage" aria-labelledby="editorial-coverage-title">
           <div class="section-heading">
-            <p class="eyebrow">Migração editorial</p>
-            <h2 id="editorial-title">Conteúdo ainda não composto</h2>
-            <p>As ocorrências abaixo são referências de rastreabilidade. Seus conteúdos não são exibidos até que tenham representação tipada e revisão editorial.</p>
+            <p class="eyebrow">Rastreabilidade da fonte</p>
+            <h2 id="editorial-coverage-title">Conciliação editorial pendente</h2>
+            <p>As fichas estruturadas são exibidas, mas os blocos de origem ainda precisam de conciliação integral antes de a composição ser considerada pronta para publicação.</p>
           </div>
           <ol class="coverage-list">
             {editorialLines.map((item) => (
