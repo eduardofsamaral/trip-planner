@@ -119,7 +119,7 @@ const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
           ))}
         </section>
 
-        <section class="trip-city-section" aria-labelledby="bases-title">
+        <section class="trip-route" aria-labelledby="bases-title">
           <div class="catalog-heading">
             <div><h2 id="bases-title">Cidades-base</h2><p>Os pontos de apoio da viagem e a duração prevista em cada cidade.</p></div>
           </div>
@@ -155,7 +155,7 @@ const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
           </div>
         </section>
 
-        <section class="trip-city-section" aria-labelledby="calendar-title">
+        <section class="trip-route" aria-labelledby="calendar-title">
           <div class="catalog-heading">
             <div><h2 id="calendar-title">Calendário da viagem</h2><p>Sequência diária organizada por base, deslocamentos e excursões.</p></div>
           </div>
@@ -199,7 +199,7 @@ const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
         </section>
 
         {budget && (
-          <section class="trip-city-section" aria-labelledby="budget-title">
+          <section class="trip-route" aria-labelledby="budget-title">
             <div class="catalog-heading"><div><h2 id="budget-title">Orçamento</h2><p>Estimativa global de planejamento, sem caráter de cotação ou reserva.</p></div></div>
             <div class="trip-facts">
               <div class="trip-facts__grid">
@@ -215,11 +215,11 @@ const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
           </section>
         )}
 
-        <section class="trip-city-section" aria-label="Conteúdo editorial estruturado" data-testid="editorial-content">
+        <section class="trip-route" aria-label="Conteúdo editorial estruturado" data-testid="editorial-content">
           <EditorialSections items={editorialItems as Array<Record<string, any>>} media={media as Array<Record<string, any>>} />
         </section>
 
-        <section class="trip-city-section editorial-coverage" aria-labelledby="editorial-coverage-title">
+        <section class="trip-route editorial-coverage" aria-labelledby="editorial-coverage-title">
           <div class="catalog-heading"><div><h2 id="editorial-coverage-title">Conciliação editorial pendente</h2><p>As fichas estruturadas são exibidas, mas os blocos de origem ainda precisam de conciliação integral antes de a composição ser considerada pronta para publicação.</p></div></div>
           <ol class="coverage-list">
             {editorialLines.map((item) => (
