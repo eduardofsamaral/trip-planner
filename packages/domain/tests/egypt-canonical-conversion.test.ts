@@ -25,7 +25,7 @@ describe("Egypt canonical source conversion", () => {
       sourceSha: string;
     };
 
-    expect(artifacts.sourceSha).toBe("ea57eac0b0019be029f10a1e5dbc07f75751b6873fc1fca8bd345412e8e1f90c");
+    expect(artifacts.sourceSha).toBe("be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750");
     expect(artifacts.editorialMarkdown).toContain("## Visão geral da viagem");
     expect(artifacts.editorialMarkdown).toContain("PUBLIC:START");
     expect(artifacts.editorialMarkdown).toContain("INTERNAL:START");
