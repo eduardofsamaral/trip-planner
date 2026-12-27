@@ -18,19 +18,19 @@ sections:
         visibility: public
         status: migrated
         reference: { scope: trip, type: CityEditorial, id: egypt-2027:editorial:cairo-gize }
-        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
       - id: aswan-context
         kind: editorial_record
         visibility: public
         status: migrated
         reference: { scope: trip, type: CityEditorial, id: egypt-2027:editorial:aswan }
-        source: { path: trips/egito.md, heading: "Cidades-base > Aswan", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+        source: { path: trips/egito.md, heading: "Cidades-base > Aswan", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
       - id: luxor-context
         kind: editorial_record
         visibility: public
         status: migrated
         reference: { scope: trip, type: CityEditorial, id: egypt-2027:editorial:luxor }
-        source: { path: trips/egito.md, heading: "Cidades-base > Luxor", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+        source: { path: trips/egito.md, heading: "Cidades-base > Luxor", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
   - id: attractions
     title: Atrações e experiências
     sequence: 2
@@ -41,55 +41,55 @@ sections:
         visibility: public
         status: migrated
         reference: { scope: trip, type: AttractionEditorial, id: egypt-2027:editorial:giza-plateau-and-sphinx }
-        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Atrações e experiências > Gizé e entorno", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Atrações e experiências > Gizé e entorno", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
       - id: grand-egyptian-museum
         kind: editorial_record
         visibility: public
         status: migrated
         reference: { scope: trip, type: AttractionEditorial, id: egypt-2027:editorial:grand-egyptian-museum }
-        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Atrações e experiências > Grande Museu Egípcio", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Atrações e experiências > Grande Museu Egípcio", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
       - id: cairo-citadel-and-historic-cairo
         kind: editorial_record
         visibility: public
         status: migrated
         reference: { scope: trip, type: AttractionEditorial, id: egypt-2027:editorial:cairo-citadel-and-historic-cairo }
-        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Atrações e experiências > Cairo histórico > Cidadela de Saladino e Cairo histórico", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Atrações e experiências > Cairo histórico > Cidadela de Saladino e Cairo histórico", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
       - id: saqqara-and-memphis
         kind: editorial_record
         visibility: public
         status: migrated
         reference: { scope: trip, type: AttractionEditorial, id: egypt-2027:editorial:saqqara-and-memphis }
-        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Bate-voltas e excursões > Saqqara e Mênfis", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Bate-voltas e excursões > Saqqara e Mênfis", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
       - id: philae-temple
         kind: editorial_record
         visibility: public
         status: migrated
         reference: { scope: trip, type: AttractionEditorial, id: egypt-2027:editorial:philae-temple }
-        source: { path: trips/egito.md, heading: "Cidades-base > Aswan > Atrações e experiências > Templo de Philae", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+        source: { path: trips/egito.md, heading: "Cidades-base > Aswan > Atrações e experiências > Templo de Philae", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
       - id: abu-simbel
         kind: editorial_record
         visibility: public
         status: migrated
         reference: { scope: trip, type: AttractionEditorial, id: egypt-2027:editorial:abu-simbel }
-        source: { path: trips/egito.md, heading: "Cidades-base > Aswan > Bate-voltas e excursões > Abu Simbel", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+        source: { path: trips/egito.md, heading: "Cidades-base > Aswan > Bate-voltas e excursões > Abu Simbel", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
       - id: karnak
         kind: editorial_record
         visibility: public
         status: migrated
         reference: { scope: trip, type: AttractionEditorial, id: egypt-2027:editorial:karnak }
-        source: { path: trips/egito.md, heading: "Cidades-base > Luxor > Atrações e experiências > Margem leste > Karnak", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+        source: { path: trips/egito.md, heading: "Cidades-base > Luxor > Atrações e experiências > Margem leste > Karnak", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
       - id: luxor-temple
         kind: editorial_record
         visibility: public
         status: migrated
         reference: { scope: trip, type: AttractionEditorial, id: egypt-2027:editorial:luxor-temple }
-        source: { path: trips/egito.md, heading: "Cidades-base > Luxor > Atrações e experiências > Margem leste > Templo de Luxor", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+        source: { path: trips/egito.md, heading: "Cidades-base > Luxor > Atrações e experiências > Margem leste > Templo de Luxor", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
       - id: valley-of-the-kings-and-hatshepsut
         kind: editorial_record
         visibility: public
         status: migrated
         reference: { scope: trip, type: AttractionEditorial, id: egypt-2027:editorial:valley-of-the-kings-and-hatshepsut }
-        source: { path: trips/egito.md, heading: "Cidades-base > Luxor > Atrações e experiências > Margem oeste > Vale dos Reis e Templo de Hatshepsut", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+        source: { path: trips/egito.md, heading: "Cidades-base > Luxor > Atrações e experiências > Margem oeste > Vale dos Reis e Templo de Hatshepsut", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
   - id: gastronomy
     title: Gastronomia
     sequence: 3
@@ -100,7 +100,7 @@ sections:
         visibility: public
         status: migrated
         reference: { scope: trip, type: FoodEditorial, id: egypt-2027:editorial:koshari }
-        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Gastronomia > Koshari", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Gastronomia > Koshari", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
   - id: restaurants
     title: Restaurantes
     sequence: 4
@@ -111,7 +111,7 @@ sections:
         visibility: public
         status: migrated
         reference: { scope: trip, type: RestaurantEditorial, id: egypt-2027:editorial:koshary-abou-tarek }
-        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Restaurantes > Koshary Abou Tarek", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Restaurantes > Koshary Abou Tarek", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
   - id: accommodation
     title: Hospedagem
     sequence: 5
@@ -122,4 +122,4 @@ sections:
         visibility: public
         status: migrated
         reference: { scope: trip, type: StayEditorial, id: egypt-2027:editorial:obelisk-nile-hotel }
-        source: { path: trips/egito.md, heading: "Cidades-base > Aswan > Bairros e hospedagem > Comparação de hospedagens", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+        source: { path: trips/egito.md, heading: "Cidades-base > Aswan > Bairros e hospedagem > Comparação de hospedagens", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
