@@ -14,6 +14,8 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 ## 1. Objetivo e regra central
 
+**Template compartilhado:** a sequência visual completa da página e a fronteira de implementação Astro estão formalizadas no [Contrato do Template Editorial Compartilhado — Astro](./Contrato_Template_Editorial_Astro.md). Esse documento detalha e prevalece sobre progressões funcionais genéricas deste contrato exclusivamente quanto à composição visual global e à implementação independente de Liquid.
+
 Todos os roteiros devem oferecer uma experiência de leitura consistente com o Egito, preservando a profundidade e as particularidades de cada destino.
 
 A migração deve **reorganizar e apresentar melhor o conteúdo existente**, não reescrever silenciosamente o planejamento. Não remover fatos, atrações, fontes, custos, ressalvas, alternativas, decisões ou pendências válidas. Não transformar hipótese em decisão, sugestão em confirmação, nem criar dados ausentes.

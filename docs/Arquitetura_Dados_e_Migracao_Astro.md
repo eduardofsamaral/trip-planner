@@ -30,6 +30,8 @@ Jekyll/Liquid continuará sendo a implementação de publicação durante a prim
 
 ## 3. Contratos que compõem a arquitetura
 
+A composição global da página Astro, a ordem das seções e a implementação de componentes próprios — sem reutilização de Liquid — são normatizadas pelo [Contrato do Template Editorial Compartilhado — Astro](./Contrato_Template_Editorial_Astro.md). A Fase C deve seguir esse contrato; a implementação legada serve apenas como referência visual e funcional transitória.
+
 A arquitetura será documentada por contratos complementares:
 
 1. **Contrato Universal de Dados:** entidades, campos, tipos, IDs estáveis, relações, cardinalidade, vocabulários controlados, unidades, estados de evidência, fontes, datas e regras de integridade.

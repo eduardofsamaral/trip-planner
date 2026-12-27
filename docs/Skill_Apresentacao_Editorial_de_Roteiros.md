@@ -25,6 +25,8 @@ As seções desta Skill que descrevem includes, Liquid, HTML híbrido e marcador
 
 ## Contrato universal — aplicação obrigatória em todos os roteiros
 
+A sequência visual de referência e a fronteira de implementação da nova aplicação estão consolidadas no [Contrato do Template Editorial Compartilhado — Astro](./Contrato_Template_Editorial_Astro.md). As instruções históricas desta Skill que descrevem includes e componentes Liquid aplicam-se exclusivamente à manutenção do site legado; não autorizam sua reutilização, adaptação ou encapsulamento no Astro.
+
 O [Contrato Editorial dos Roteiros](./Contrato_Editorial_Roteiros.md) é a autoridade normativa para arquitetura da informação, semântica, nomenclatura, ordem e alocação do conteúdo. Esta Skill não cria uma estrutura concorrente: transforma o contrato em requisitos de publicação e apresentação. As regras se aplicam aos 16 roteiros existentes e a qualquer novo roteiro, independentemente de destino, maturidade ou complexidade.
 
 Antes de publicar, migrar ou revisar um roteiro:
