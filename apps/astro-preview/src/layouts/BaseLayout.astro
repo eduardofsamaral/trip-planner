@@ -1,12 +1,10 @@
 ---
-import "../styles/global.css";
-
 interface Props {
   title: string;
   description?: string;
 }
 
-const { title, description = "Preview técnico isolado da nova composição editorial." } = Astro.props;
+const { title, description = "Preview de migração do Planejador de Viagens." } = Astro.props;
 ---
 <!doctype html>
 <html lang="pt-BR">
@@ -15,9 +13,37 @@ const { title, description = "Preview técnico isolado da nova composição edit
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
     <meta name="robots" content="noindex,nofollow" />
+    <link rel="stylesheet" href="/trip-planner/preview/assets/main.css" />
     <title>{title}</title>
   </head>
   <body>
+    <header class="site-header" role="banner">
+      <div class="wrapper">
+        <a class="site-title" rel="author" href="/trip-planner/">Atlas Pessoal de Viagens</a>
+        <nav class="site-nav__links" aria-label="Navegação principal">
+          <a href="/trip-planner/">Início</a>
+          <a href="/trip-planner/#explorar-roteiros">Roteiros</a>
+          <a href="/trip-planner/atlas/">Atlas</a>
+          <a href="/trip-planner/metodo/planejamento/">Método</a>
+        </nav>
+      </div>
+    </header>
     <slot />
+    <footer class="site-footer h-card">
+      <div class="wrapper">
+        <h2 class="footer-heading">Atlas Pessoal de Viagens</h2>
+        <div class="footer-col-wrapper">
+          <div class="footer-col footer-col-1">
+            <p>Planejamento de viagens, roteiros independentes e decisões de viagem.</p>
+          </div>
+          <div class="footer-col footer-col-3">
+            <p class="site-version">
+              <strong>Preview de migração</strong>
+              <span>Ambiente isolado para validação editorial e visual.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

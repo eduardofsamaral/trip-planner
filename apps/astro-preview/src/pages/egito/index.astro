@@ -48,150 +48,153 @@ const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
 }));
 ---
 <BaseLayout title="Egito — Preview Astro | Atlas Pessoal de Viagens" description="Preview técnico do roteiro do Egito usando dados canônicos e composição editorial isolada.">
-  <div class="site-shell">
-    <header class="topbar">
-      <a class="brand" href="/" aria-label="Voltar ao início do preview">Atlas <span>·</span> Preview</a>
-      <span class="environment">Ambiente de validação</span>
-    </header>
-
+  <div>
     {document.status === "withheld" ? (
-      <main class="withheld">
-        <p class="eyebrow">Publicação suspensa</p>
+      <main class="trip-page trip-page--egypt withheld">
+        <p class="trip-hero__eyebrow">Publicação suspensa</p>
         <h1>Este roteiro não está disponível para publicação.</h1>
         <p>O manifesto ou o staging editorial não autoriza a exposição pública do conteúdo.</p>
       </main>
     ) : (
-      <main>
-        <section class="hero" aria-labelledby="trip-title">
-          <div class="hero-copy">
-            <p class="eyebrow">Atlas pessoal de viagens · Norte da África</p>
+      <main class="trip-page trip-page--egypt">
+        <section class="trip-hero" aria-labelledby="trip-title">
+          <div class="trip-hero__copy">
+            <p class="trip-hero__eyebrow">Atlas pessoal de viagens · Norte da África</p>
             <h1 id="trip-title">{trip.title}</h1>
-            <p class="hero-subtitle">Entre as pirâmides e o Vale do Nilo</p>
-            <p class="hero-description">Uma rota pelo Cairo, Aswan e Luxor, com o Nilo como eixo e visitas organizadas a partir de bases definidas.</p>
-            <div class="hero-meta" aria-label="Resumo da viagem">
-              <span>{formatDate(trip.travelWindow?.start)} — {formatDate(trip.travelWindow?.end)}</span>
-              <span>{dayPlans.length} dias no calendário</span>
-              <span>{bases.length} cidades-base</span>
+            <p class="trip-hero__subtitle">Entre as pirâmides e o Vale do Nilo</p>
+            <p class="trip-hero__summary">Uma rota pelo Cairo, Aswan e Luxor, com o Nilo como eixo e visitas organizadas a partir de bases definidas.</p>
+            <div class="trip-facts" aria-label="Informações essenciais da viagem">
+              <div class="trip-facts__grid">
+                <div class="trip-fact"><div class="trip-fact__content"><span class="trip-fact__label">Período de referência</span><strong class="trip-fact__value">{formatDate(trip.travelWindow?.start)} — {formatDate(trip.travelWindow?.end)}</strong></div><img class="trip-fact__icon" src="/trip-planner/assets/icons/calendar-check.svg" alt="" aria-hidden="true" /></div>
+                <div class="trip-fact"><div class="trip-fact__content"><span class="trip-fact__label">Duração</span><strong class="trip-fact__value">{dayPlans.length} dias</strong></div><img class="trip-fact__icon" src="/trip-planner/assets/icons/clock.svg" alt="" aria-hidden="true" /></div>
+                <div class="trip-fact"><div class="trip-fact__content"><span class="trip-fact__label">Cidades-base</span><strong class="trip-fact__value">{bases.length} bases</strong></div><img class="trip-fact__icon" src="/trip-planner/assets/icons/map-pin.svg" alt="" aria-hidden="true" /></div>
+              </div>
             </div>
           </div>
           {hero && (
-            <figure class="hero-media">
+            <div class="trip-gallery trip-gallery--single"><figure class="trip-gallery__item trip-gallery__item--lead">
               <img src={hero.uri} alt={hero.alt} loading="eager" />
               {hero.caption && <figcaption>{hero.caption}{hero.credit ? " · " + hero.credit : ""}{hero.license ? " · " + hero.license : ""}</figcaption>}
-            </figure>
+            </figure></div>
           )}
         </section>
 
-        <section class="preview-notice" aria-labelledby="preview-status-title" data-testid="preview-status">
-          <div class="notice-heading">
-            <span class="status-dot" aria-hidden="true"></span>
-            <h2 id="preview-status-title">{statusLabel}</h2>
+        <aside class="trip-hero__status" aria-labelledby="preview-status-title" data-testid="preview-status">
+          <p class="trip-status-tag" id="preview-status-title">{statusLabel} · Ambiente de validação</p>
+          <p>As fichas tipadas estão em revisão de composição. {coverage.selectedEditorialBlockCount} blocos da fonte ainda aguardam conciliação explícita com as fichas e validação de cobertura integral. Nenhum bloco HTML/Liquid legado é executado ou copiado para esta página.</p>
+          <p class="trip-facts__note">{coverage.selectedEditorialBlockCount} blocos públicos selecionados · {coverage.editorialRecordCount} fichas tipadas · {stageSummary.internalBlockCount} blocos internos isolados.</p>
+        </aside>
+
+        <section class="trip-route" aria-labelledby="route-title">
+          <div class="trip-route__heading">
+            <div>
+              <p class="section-eyebrow">Deslocamento contínuo</p>
+              <h2 id="route-title">O percurso</h2>
+              <p>Etapas ordenadas pelos dados canônicos; a conexão final está identificada separadamente das bases turísticas.</p>
+            </div>
           </div>
-          <p>Este é um ambiente de inspeção técnica, não uma publicação. As fichas tipadas já estão sendo apresentadas abaixo. {coverage.selectedEditorialBlockCount} blocos da fonte ainda aguardam conciliação explícita com as fichas e validação de cobertura integral. Nenhum bloco HTML/Liquid legado é executado ou copiado para esta página.</p>
-          <dl class="coverage-stats">
-            <div><dt>Blocos públicos selecionados</dt><dd>{coverage.selectedEditorialBlockCount}</dd></div>
-            <div><dt>Fichas editoriais tipadas</dt><dd>{coverage.editorialRecordCount}</dd></div>
-            <div><dt>Blocos internos isolados</dt><dd>{stageSummary.internalBlockCount}</dd></div>
-          </dl>
+          <div class="trip-bases" aria-label="Sequência de cidades-base e deslocamentos">
+            {bases.map((base, index) => (
+              <>
+                <article class="trip-base">
+                  <div class="trip-base__topline">
+                    <span class="trip-base__route">Base {String(index + 1).padStart(2, "0")}</span>
+                    <span class="trip-base__nights">{base.overnightCount ?? 0} pernoites</span>
+                  </div>
+                  <h3>{base.title}</h3>
+                </article>
+                {routeStages[index] && (
+                  <div class="trip-transfer">
+                    <span class="trip-transfer__label">Deslocamento</span>
+                    <span class="trip-transfer__route">{routeStages[index].from.name} → {routeStages[index].to.name}</span>
+                    <span class="trip-transfer__detail">{routeStages[index].notes}</span>
+                  </div>
+                )}
+              </>
+            ))}
+            {transitConnections.map((connection) => (
+              <div class="trip-transfer trip-transfer--pending">
+                <span class="trip-transfer__label">Conexão de trânsito</span>
+                <span class="trip-transfer__route">{connection.title}</span>
+                <span class="trip-transfer__detail">{connection.notes}</span>
+                <small>{connection.overnightCount ?? 0} pernoite logístico; não contabilizado como cidade-base turística.</small>
+              </div>
+            ))}
+          </div>
         </section>
 
-        <section class="content-section" aria-labelledby="route-title">
-          <div class="section-heading">
-            <p class="eyebrow">Deslocamento contínuo</p>
-            <h2 id="route-title">O percurso</h2>
-            <p>Etapas ordenadas pelos dados canônicos; a conexão final está identificada separadamente das bases turísticas.</p>
+        <section class="trip-route" aria-labelledby="bases-title">
+          <div class="catalog-heading">
+            <div><h2 id="bases-title">Cidades-base</h2><p>Os pontos de apoio da viagem e a duração prevista em cada cidade.</p></div>
           </div>
-          <ol class="route-list">
-            {routeStages.map((stage, index) => (
-              <li class="route-item">
-                <span class="route-number">{String(index + 1).padStart(2, "0")}</span>
-                <div class="route-copy">
-                  <strong>{stage.from.name} <span aria-hidden="true">→</span> {stage.to.name}</strong>
-                  <span>{stage.overnights ?? 0} pernoites previstos</span>
-                  {stage.notes && <p>{stage.notes}</p>}
+          {bases.map((base, index) => (
+            <header class="trip-city-chapter">
+              <div class="trip-city-chapter__topline">
+                <p class="trip-city-chapter__eyebrow">Cidade-base · {String(index + 1).padStart(2, "0")}</p>
+                <span class="trip-city-chapter__nights">{base.overnightCount ?? 0} pernoites</span>
+              </div>
+              <div class="trip-city-chapter__identity">
+                <div class="trip-city-chapter__copy">
+                  <h3>{base.title}</h3>
+                  <p>{base.notes}</p>
                 </div>
-              </li>
-            ))}
-          </ol>
-          {transitConnections.map((connection) => (
-            <aside class="connection-note">
-              <strong>Conexão de trânsito · {connection.title}</strong>
-              <p>{connection.notes}</p>
-              <span>{connection.overnightCount ?? 0} pernoite logístico; não contabilizado como cidade-base turística.</span>
-            </aside>
+              </div>
+            </header>
           ))}
         </section>
 
-        <section class="content-section" aria-labelledby="bases-title">
-          <div class="section-heading">
-            <p class="eyebrow">Organização da estadia</p>
-            <h2 id="bases-title">Cidades-base</h2>
+        <section class="day-trip-overview" aria-labelledby="day-trips-title">
+          <div class="day-trip-overview__heading">
+            <p class="section-eyebrow">Visitas a partir das bases</p>
+            <h3 id="day-trips-title">Bate-voltas</h3>
           </div>
-          <div class="base-grid" data-testid="base-list">
-            {bases.map((base, index) => (
-              <article class="base-card" data-testid="base-card">
-                <span class="card-index">0{index + 1}</span>
-                <h3>{base.title}</h3>
-                <p>{base.notes}</p>
-                <span class="stay-length">{base.overnightCount ?? 0} pernoites</span>
-              </article>
-            ))}
-          </div>
-        </section>
-
-        <section class="content-section" aria-labelledby="day-trips-title">
-          <div class="section-heading">
-            <p class="eyebrow">Visitas a partir das bases</p>
-            <h2 id="day-trips-title">Bate-voltas</h2>
-          </div>
-          <div class="day-trip-grid" data-testid="day-trip-list">
+          <div class="day-trip-overview__grid" data-testid="day-trip-list">
             {dayTrips.map((tripGroup) => (
-              <article class="day-trip-card" data-testid="day-trip-card">
-                <h3>{tripGroup.title}</h3>
+              <article class="day-trip-overview__card" data-testid="day-trip-card">
+                <div class="day-trip-overview__topline"><h4>{tripGroup.title}</h4></div>
                 <p>{tripGroup.notes}</p>
-                <span>{tripGroup.places.map((place) => place.name).join(" · ")}</span>
+                <span class="day-trip-overview__route">{tripGroup.places.map((place) => place.name).join(" · ")}</span>
               </article>
             ))}
           </div>
         </section>
 
-        <section class="content-section" aria-labelledby="calendar-title">
-          <div class="section-heading">
-            <p class="eyebrow">Programa diário</p>
-            <h2 id="calendar-title">Calendário da viagem</h2>
-            <p>Os dias são apresentados na ordem explícita do modelo; não há inferência por headings ou HTML do roteiro antigo.</p>
+        <section class="trip-route" aria-labelledby="calendar-title">
+          <div class="catalog-heading">
+            <div><h2 id="calendar-title">Calendário da viagem</h2><p>Sequência diária organizada por base, deslocamentos e excursões.</p></div>
           </div>
-          <ol class="day-list" data-testid="day-list">
+          <ol class="trip-timeline" data-testid="day-list">
             {dayPlans.map((day) => (
-              <li class="day-card" data-testid="day-card">
-                <div class="day-marker">
-                  <span>Dia</span>
-                  <strong>{String(day.dayNumber).padStart(2, "0")}</strong>
-                </div>
-                <div class="day-content">
-                  <div class="day-heading">
-                    <h3>{day.title}</h3>
-                    {day.localDate && <time datetime={day.localDate}>{formatDate(day.localDate)}</time>}
-                  </div>
-                  {day.summary && <p>{day.summary}</p>}
-                  {day.entries.map((entry) => (
-                    <div class="activity-detail">
-                      {entry.title !== day.title && <strong>{entry.title}</strong>}
-                      <div class="activity-tags">
-                        {entry.kind === "activity" && entry.activityType && <span>{activityTypeLabel(entry.activityType)}</span>}
-                        {entry.kind === "transport" && <span>Transporte · {transportModeLabel(entry.mode)}</span>}
-                        {entry.kind === "excursion" && <span>Excursão · {transportModeLabel(entry.transportMode)}</span>}
-                        {entry.certainty && <span>{certaintyLabel(entry.certainty)}</span>}
-                      </div>
-                      {entry.kind === "excursion" && <p>Saída de {entry.departureBase.name}{entry.destinations.length ? " · " + entry.destinations.map((place) => place.name).join(", ") : ""}{entry.overnightCount !== undefined ? " · " + entry.overnightCount + " pernoites" : ""}</p>}
-                      {entry.kind === "excursion" && entry.exceptionCode && <p>{entry.exceptionCode}: {entry.exceptionJustification}</p>}
-                      {entry.notes && entry.notes !== day.summary && <p>{entry.notes}</p>}
+              <li class:list={["trip-timeline__item", day.kind === "circuit" && "trip-timeline__item--circuit"]} data-testid="day-card">
+                <span class="trip-timeline__marker" aria-label={`Dia ${day.dayNumber}`}>{String(day.dayNumber).padStart(2, "0")}</span>
+                <div class="trip-timeline__card">
+                  <div class="trip-timeline__header">
+                    <div>
+                      <p class="trip-timeline__eyebrow">{day.kind === "transit" ? "Deslocamento" : day.kind === "excursion" ? "Excursão" : "Dia de visita"}</p>
+                      <h5>{day.title}</h5>
                     </div>
-                  ))}
-                  <div class="day-meta">
+                    {day.localDate && <time class="trip-timeline__day-label" datetime={day.localDate}>{formatDate(day.localDate)}</time>}
+                  </div>
+                  {day.summary && <p class="trip-timeline__summary">{day.summary}</p>}
+                  {day.entries.length > 0 && (
+                    <div class="trip-timeline__periods">
+                      {day.entries.map((entry) => (
+                        <div class="trip-timeline__period">
+                          <span class="trip-timeline__period-label">
+                            {entry.kind === "activity" && entry.activityType ? activityTypeLabel(entry.activityType) : entry.kind === "transport" ? `Transporte · ${transportModeLabel(entry.mode)}` : entry.kind === "excursion" ? `Excursão · ${transportModeLabel(entry.transportMode)}` : "Atividade"}
+                            {entry.certainty ? ` · ${certaintyLabel(entry.certainty)}` : ""}
+                          </span>
+                          {entry.title !== day.title && <p><strong>{entry.title}</strong></p>}
+                          {entry.kind === "excursion" && <p>Saída de {entry.departureBase.name}{entry.destinations.length ? " · " + entry.destinations.map((place) => place.name).join(", ") : ""}{entry.overnightCount !== undefined ? " · " + entry.overnightCount + " pernoites" : ""}</p>}
+                          {entry.kind === "excursion" && entry.exceptionCode && <p>{entry.exceptionCode}: {entry.exceptionJustification}</p>}
+                          {entry.notes && entry.notes !== day.summary && <p>{entry.notes}</p>}
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                  <div class="trip-timeline__transport">
                     {day.base && <span>Base: {day.base.name}</span>}
-                    {day.overnightPlace && <span>Pernoite: {day.overnightPlace.name}</span>}
-                    <span>{day.kind}</span>
+                    {day.overnightPlace && <span> · Pernoite: {day.overnightPlace.name}</span>}
                   </div>
                 </div>
               </li>
@@ -200,129 +203,36 @@ const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
         </section>
 
         {budget && (
-          <section class="content-section" aria-labelledby="budget-title">
-            <div class="section-heading">
-              <p class="eyebrow">Estimativa financeira</p>
-              <h2 id="budget-title">Orçamento</h2>
-            </div>
-            <article class="budget-card">
-              <div>
-                <p>{String(budget.label ?? "Orçamento total")}</p>
-                <small>Estimativa para o grupo · não representa cotação ou reserva.</small>
+          <section class="trip-route" aria-labelledby="budget-title">
+            <div class="catalog-heading"><div><h2 id="budget-title">Orçamento</h2><p>Estimativa global de planejamento, sem caráter de cotação ou reserva.</p></div></div>
+            <div class="trip-facts">
+              <div class="trip-facts__grid">
+                <div class="financial-indicator">
+                  <div class="financial-indicator__content">
+                    <span class="financial-indicator__label">{String(budget.label ?? "Orçamento total")}</span>
+                    <strong class="financial-indicator__value">{formatMoney(budget.amount_min)} — {formatMoney(budget.amount_max)}</strong>
+                    <small class="financial-indicator__note">Estimativa para o grupo · não representa cotação ou reserva.</small>
+                  </div>
+                  <img class="financial-indicator__icon" src="/trip-planner/assets/icons/price-tag.svg" alt="" aria-hidden="true" />
+                </div>
               </div>
-              <strong>{formatMoney(budget.amount_min)} — {formatMoney(budget.amount_max)}</strong>
-            </article>
+            </div>
           </section>
         )}
 
-        <section class="content-section" aria-label="Conteúdo editorial estruturado" data-testid="editorial-content">
+        <section class="trip-route" aria-label="Conteúdo editorial estruturado" data-testid="editorial-content">
           <EditorialSections items={editorialItems as Array<Record<string, any>>} media={media as Array<Record<string, any>>} />
         </section>
 
-        <section class="content-section editorial-coverage" aria-labelledby="editorial-coverage-title">
-          <div class="section-heading">
-            <p class="eyebrow">Rastreabilidade da fonte</p>
-            <h2 id="editorial-coverage-title">Conciliação editorial pendente</h2>
-            <p>As fichas estruturadas são exibidas, mas os blocos de origem ainda precisam de conciliação integral antes de a composição ser considerada pronta para publicação.</p>
+        <section class="trip-route editorial-coverage" aria-labelledby="editorial-coverage-title">
+          <div class="catalog-heading"><div><h2 id="editorial-coverage-title">Conciliação editorial pendente</h2><p>As fichas estruturadas são exibidas, mas os blocos de origem ainda precisam de conciliação integral antes de a composição ser considerada pronta para publicação.</p></div></div>
+          <div class="trip-route__note">
+            {editorialLines.map((item) => <p><strong>Bloco público {item.index}</strong> · Linhas {item.start}–{item.end} da fonte editorial</p>)}
           </div>
-          <ol class="coverage-list">
-            {editorialLines.map((item) => (
-              <li><strong>Bloco público {item.index}</strong><span>Linhas {item.start}–{item.end} da fonte editorial</span></li>
-            ))}
-          </ol>
         </section>
       </main>
     )}
 
-    <footer class="footer">
-      <span>PoC de composição editorial · {trip.id}</span>
-      <span>Visibilidade: {trip.siteVisibility} · Estado: {document.status}</span>
-    </footer>
   </div>
 </BaseLayout>
 
-<style>
-  .site-shell { width: min(100% - 2rem, 1180px); margin-inline: auto; }
-  .topbar { min-height: 4.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; border-bottom: 1px solid var(--ds-semantic-color-border-subtle); }
-  .brand { color: var(--ds-semantic-color-text-primary); font-family: var(--ds-semantic-font-family-display); font-weight: var(--ds-semantic-font-weight-extrabold); text-decoration: none; }
-  .brand span { color: var(--ds-semantic-color-accent); }
-  .environment { color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); }
-  main { padding-block: clamp(2rem, 5vw, 4rem); }
-  .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, .9fr); gap: clamp(2rem, 5vw, 4rem); align-items: center; padding-block: clamp(1rem, 3vw, 2.5rem) clamp(2.5rem, 5vw, 4rem); }
-  .eyebrow { margin-bottom: .7rem; color: var(--ds-semantic-color-accent); font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-bold); letter-spacing: var(--ds-semantic-letter-spacing-label); text-transform: uppercase; }
-  h1 { max-width: 10ch; margin-bottom: .5rem; font-size: clamp(3.2rem, 8vw, 6.5rem); }
-  .hero-subtitle { margin-bottom: 1rem; color: var(--ds-semantic-color-text-secondary); font-family: var(--ds-semantic-font-family-display); font-size: clamp(1.1rem, 2vw, 1.5rem); font-weight: var(--ds-semantic-font-weight-medium); }
-  .hero-description { max-width: 52ch; color: var(--ds-semantic-color-text-secondary); }
-  .hero-meta { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: 1.5rem; }
-  .hero-meta span, .day-meta span { padding: .35rem .7rem; border: 1px solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-pill); background: var(--ds-semantic-color-surface-card); color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); }
-  .hero-media { margin: 0; }
-  .hero-media img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--ds-semantic-radius-lg); background: var(--ds-semantic-color-surface-soft); }
-  figcaption { margin-top: .5rem; color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); }
-  .preview-notice { margin-block: 0 clamp(3rem, 6vw, 5rem); padding: 1.4rem; border: 1px solid var(--ds-semantic-color-border-warning); border-left: 4px solid var(--ds-semantic-color-text-warning-strong); border-radius: var(--ds-semantic-radius-md); background: var(--ds-semantic-color-surface-warning); }
-  .notice-heading { display: flex; align-items: center; gap: .65rem; }
-  .notice-heading h2 { margin: 0; font-size: var(--ds-semantic-font-size-heading-subsection); }
-  .status-dot { width: .65rem; height: .65rem; flex: 0 0 auto; border-radius: 50%; background: var(--ds-semantic-color-text-warning-strong); }
-  .preview-notice > p { max-width: 85ch; margin-block: .8rem 1rem; }
-  .coverage-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; margin: 0; }
-  .coverage-stats div { padding: .75rem; border-radius: var(--ds-semantic-radius-sm); background: rgba(255,255,255,.55); }
-  .coverage-stats dt { color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); }
-  .coverage-stats dd { margin: .2rem 0 0; font-family: var(--ds-semantic-font-family-display); font-size: 1.5rem; font-weight: var(--ds-semantic-font-weight-bold); }
-  .content-section { margin-block: clamp(3rem, 6vw, 5rem); }
-  .section-heading { max-width: 70ch; margin-bottom: 1.5rem; }
-  .section-heading .eyebrow { margin-bottom: .45rem; }
-  .section-heading h2 { margin-bottom: .6rem; font-size: var(--ds-semantic-font-size-heading-section); }
-  .section-heading > p:last-child { color: var(--ds-semantic-color-text-secondary); }
-  .route-list { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
-  .route-item { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); gap: .9rem; padding: 1rem 0; border-bottom: 1px solid var(--ds-semantic-color-border-subtle); }
-  .route-number, .card-index { color: var(--ds-semantic-color-accent); font-family: var(--ds-semantic-font-family-display); font-size: var(--ds-semantic-font-size-sm); font-weight: var(--ds-semantic-font-weight-bold); }
-  .route-copy { display: grid; gap: .2rem; }
-  .route-copy > strong { font-family: var(--ds-semantic-font-family-display); font-size: 1.1rem; }
-  .route-copy > span, .route-copy p { color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-sm); }
-  .route-copy p { margin: .25rem 0 0; }
-  .connection-note { margin-top: 1rem; padding: 1rem 1.2rem; border: 1px solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-md); background: var(--ds-semantic-color-surface-soft); }
-  .connection-note p { margin: .35rem 0; }
-  .connection-note span { color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-sm); }
-  .base-grid, .day-trip-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
-  .base-card, .day-trip-card { min-width: 0; padding: 1.2rem; border: 1px solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-lg); background: var(--ds-semantic-color-surface-card); box-shadow: var(--ds-semantic-shadow-card); }
-  .base-card h3, .day-trip-card h3 { margin: .35rem 0 .6rem; font-size: var(--ds-semantic-font-size-heading-card); }
-  .base-card p, .day-trip-card p { color: var(--ds-semantic-color-text-secondary); }
-  .stay-length, .day-trip-card > span { color: var(--ds-semantic-color-accent-strong); font-size: var(--ds-semantic-font-size-sm); font-weight: var(--ds-semantic-font-weight-semibold); }
-  .day-list { display: grid; gap: .75rem; margin: 0; padding: 0; list-style: none; }
-  .day-card { display: grid; grid-template-columns: 4rem minmax(0, 1fr); gap: 1rem; padding: 1rem; border: 1px solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-md); background: var(--ds-semantic-color-surface-card); }
-  .day-marker { display: grid; align-content: start; justify-items: center; gap: .1rem; padding: .45rem .2rem; border-radius: var(--ds-semantic-radius-sm); background: var(--ds-semantic-color-surface-soft); color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); }
-  .day-marker strong { color: var(--ds-semantic-color-text-primary); font-family: var(--ds-semantic-font-family-display); font-size: 1.35rem; }
-  .day-content { min-width: 0; }
-  .day-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .35rem 1rem; }
-  .day-heading h3 { margin: 0; font-size: var(--ds-semantic-font-size-heading-subsection); }
-  .day-heading time { color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); }
-  .day-content > p { margin: .5rem 0; color: var(--ds-semantic-color-text-secondary); }
-  .activity-detail { display: grid; gap: .35rem; margin-block: .65rem; padding-left: .7rem; border-left: 2px solid var(--ds-semantic-color-border-strong); }
-  .activity-detail > strong { font-size: var(--ds-semantic-font-size-sm); }
-  .activity-detail > p { margin: 0; color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-sm); }
-  .activity-tags { display: flex; flex-wrap: wrap; gap: .35rem; }
-  .activity-tags span { padding: .2rem .5rem; border-radius: var(--ds-semantic-radius-pill); background: var(--ds-semantic-color-surface-soft); color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); }
-  .day-meta { display: flex; flex-wrap: wrap; gap: .4rem; }
-  .budget-card { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 1.4rem; border: 1px solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-lg); background: var(--ds-semantic-color-surface-card); }
-  .budget-card p { margin-bottom: .2rem; font-weight: var(--ds-semantic-font-weight-semibold); }
-  .budget-card small { color: var(--ds-semantic-color-text-secondary); }
-  .budget-card > strong { font-family: var(--ds-semantic-font-family-display); font-size: clamp(1rem, 2.4vw, 1.4rem); text-align: right; }
-  .coverage-list { display: grid; gap: .55rem; margin: 0; padding: 0; list-style: none; }
-  .coverage-list li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding: .75rem 0; border-bottom: 1px solid var(--ds-semantic-color-border-subtle); }
-  .coverage-list span { color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-sm); }
-  .footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding-block: 1.2rem 2rem; border-top: 1px solid var(--ds-semantic-color-border-subtle); color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); }
-  .withheld { max-width: 700px; margin: 5rem auto; }
-  .withheld h1 { max-width: 18ch; font-size: clamp(2rem, 5vw, 3rem); }
-  @media (max-width: 760px) {
-    .hero { grid-template-columns: 1fr; }
-    .hero-media { grid-row: 1; }
-    h1 { font-size: clamp(3rem, 14vw, 5rem); }
-    .base-grid, .day-trip-grid { grid-template-columns: 1fr; }
-    .coverage-stats { grid-template-columns: 1fr; }
-    .budget-card { align-items: flex-start; flex-direction: column; }
-    .budget-card > strong { text-align: left; }
-    .day-card { grid-template-columns: 3.2rem minmax(0, 1fr); gap: .7rem; padding: .75rem; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after { scroll-behavior: auto !important; }
-  }
-</style>
