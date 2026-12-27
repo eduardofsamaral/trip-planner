@@ -1,6 +1,118 @@
 ---
 import "./AttractionEditorial.css";
-interface Props { item: Record<string, any>; images: Record<string, any>[]; priority?: Record<string, any>; summary: string; details: [string, unknown][]; titleFor: (key: string) => string; plainLines: (value: unknown) => string[]; }
-const { item, images, priority, summary, details, titleFor, plainLines } = Astro.props;
+
+interface Props {
+  item: Record<string, any>;
+  images: Record<string, any>[];
+  priority?: Record<string, any>;
+  summary: string;
+  details: [string, unknown][];
+  titleFor: (key: string) => string;
+  plainLines: (value: unknown) => string[];
+}
+
+const {
+  item,
+  images,
+  priority,
+  summary,
+  details,
+  titleFor,
+  plainLines,
+} = Astro.props;
 ---
-<article class="experience-card experience-card--feature experience-card--image-first" data-testid="editorial-card-AttractionEditorial">{images[0] && <figure class="experience-card__photo experience-card__photo--wide"><img src={images[0].uri} alt={images[0].alt ?? item.title} loading="lazy" />{(images[0].caption || images[0].credit) && <figcaption>{images[0].caption}{images[0].credit ? ` · ${images[0].credit}` : ""}</figcaption>}</figure>}<header class="experience-card__header"><h4 class="experience-card__title">{item.title}</h4>{priority && <span class:list={["experience-card__priority", `experience-card__priority--${priority.className}`]}>{priority.label}</span>}</header>{summary && <div class="experience-card__intro"><p>{summary}</p></div>}{details.length > 0 && <details class="experience-card__disclosure"><summary class="experience-card__disclosure-summary">Detalhes da visita e contexto</summary><div class="experience-card__details">{details.map(([key, value]) => <section class="info-section experience-card__detail"><h5 class="info-section__title">{titleFor(key)}</h5><div class="info-section__content">{Array.isArray(value) ? <ul>{plainLines(value).map((line) => <li>{line}</li>)}</ul> : plainLines(value).map((line) => <p>{line}</p>)}</div></section>)}</div></details>}{images.length > 1 && <div class="experience-card__gallery">{images.slice(1).map((asset) => <figure class="experience-card__photo"><img src={asset.uri} alt={asset.alt ?? item.title} loading="lazy" />{asset.caption && <figcaption>{asset.caption}{asset.credit ? ` · ${asset.credit}` : ""}</figcaption>}</figure>)}</div>}</article>
+
+<article
+  class="experience-card experience-card--feature experience-card--image-first"
+  data-testid="editorial-card-AttractionEditorial"
+>
+  {
+    images[0] && (
+      <figure class="experience-card__photo experience-card__photo--wide">
+        <img
+          src={images[0].uri}
+          alt={images[0].alt ?? item.title}
+          loading="lazy"
+        />
+        {(images[0].caption || images[0].credit) && (
+          <figcaption>
+            {images[0].caption}
+            {images[0].credit ? ` · ${images[0].credit}` : ""}
+          </figcaption>
+        )}
+      </figure>
+    )
+  }
+
+  <header class="experience-card__header">
+    <h4 class="experience-card__title">{item.title}</h4>
+    {
+      priority && (
+        <span
+          class:list={[
+            "experience-card__priority",
+            `experience-card__priority--${priority.className}`,
+          ]}
+        >
+          {priority.label}
+        </span>
+      )
+    }
+  </header>
+
+  {summary && (
+    <div class="experience-card__intro">
+      <p>{summary}</p>
+    </div>
+  )}
+
+  {
+    details.length > 0 && (
+      <details class="experience-card__disclosure">
+        <summary class="experience-card__disclosure-summary">
+          Detalhes da visita e contexto
+        </summary>
+        <div class="experience-card__details">
+          {details.map(([key, value]) => (
+            <section class="info-section experience-card__detail">
+              <h5 class="info-section__title">{titleFor(key)}</h5>
+              <div class="info-section__content">
+                {Array.isArray(value) ? (
+                  <ul>
+                    {plainLines(value).map((line) => (
+                      <li>{line}</li>
+                    ))}
+                  </ul>
+                ) : (
+                  plainLines(value).map((line) => <p>{line}</p>)
+                )}
+              </div>
+            </section>
+          ))}
+        </div>
+      </details>
+    )
+  }
+
+  {
+    images.length > 1 && (
+      <div class="experience-card__gallery">
+        {images.slice(1).map((asset) => (
+          <figure class="experience-card__photo">
+            <img
+              src={asset.uri}
+              alt={asset.alt ?? item.title}
+              loading="lazy"
+            />
+            {asset.caption && (
+              <figcaption>
+                {asset.caption}
+                {asset.credit ? ` · ${asset.credit}` : ""}
+              </figcaption>
+            )}
+          </figure>
+        ))}
+      </div>
+    )
+  }
+</article>
