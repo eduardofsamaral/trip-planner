@@ -76,7 +76,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".trip-timeline__period-label").filter({ hasText: "Ônibus" }).first()).toBeVisible();
 
   await expect(page.getByRole("heading", { name: "Deslocamentos entre agrupamentos", exact: true })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Agrupamentos", exact: true })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Cidades-base", exact: true })).toBeVisible();
   await expect(page.getByTestId("visa-migration-gap")).toContainText("aguarda a migração dos requisitos documentais");
   const templateOrder = await page.locator("[data-template-section]").evaluateAll((nodes) => nodes.map((node) => node.getAttribute("data-template-section")));
   expect(templateOrder).toEqual(["opening", "route", "groups", "seasonality", "transversal", "execution", "budget", "preparation", "sources", "diagnostics"]);
