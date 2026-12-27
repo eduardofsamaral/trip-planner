@@ -6,6 +6,7 @@ import { parseHybridSource } from "../src/hybrid-source-parser.js";
 import { composePublicationDocument } from "../src/publication-composition.js";
 import { stageMarkedPublication } from "../src/publication-staging.js";
 import { loadTripDataset } from "../src/dataset-loader.js";
+import type { DomainDataset } from "../src/semantic-validation.js";
 
 const origin = { sourceId: "fixture:publication-composition", logicalPath: "fixture.md" };
 
@@ -26,7 +27,7 @@ function readyStage(blocks: number[] = []) {
 
 describe("composePublicationDocument", () => {
   it("composes typed route and itinerary data without executing or copying editorial source", () => {
-    const dataset = {
+    const dataset: DomainDataset = {
       manifest: { trip_id: "trip-test", title: "Teste", site_visibility: "public" as const },
       sharedRecords: [
         { scope: "shared", id: "place:country:test", type: "Place", name: "País", place_type: "country" },
@@ -56,7 +57,7 @@ describe("composePublicationDocument", () => {
   });
 
   it("is ready only when every selected source block has been represented outside the legacy source", () => {
-    const dataset = {
+    const dataset: DomainDataset = {
       manifest: { trip_id: "trip-test", title: "Teste", site_visibility: "public" as const },
       sharedRecords: [],
       records: [],
