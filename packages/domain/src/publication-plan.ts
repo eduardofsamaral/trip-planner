@@ -129,8 +129,28 @@ export function validatePublicationPlan(
       }
       unitIds.add(unit.id);
 
+      let resolvedRecord: DomainRecord | undefined;
+      if (unit.reference) {
+        const referenceKey = keyOf(unit.reference);
+        if (usedReferences.has(referenceKey)) {
+          issues.push({ code: "publication-reference-duplicate", message: "Um mesmo registro não pode ser declarado por mais de uma unidade.", path: unitPath });
+        } else {
+          usedReferences.add(referenceKey);
+        }
+        resolvedRecord = recordIndex.get(referenceKey);
+        if (!resolvedRecord) {
+          issues.push({ code: "publication-reference-unresolved", message: "A referência tipada não foi encontrada no dataset.", path: unitPath });
+        } else if (resolvedRecord.type !== section.content_type || unit.reference.type !== section.content_type) {
+          issues.push({ code: "publication-section-type-mismatch", message: "O tipo da referência não corresponde à família editorial da seção.", path: unitPath });
+          resolvedRecord = undefined;
+        }
+      }
+
       if (unit.visibility === "internal") {
         coverage.internalUnitCount += 1;
+        if (unit.status === "migrated" && !unit.reference) {
+          issues.push({ code: "publication-reference-required", message: "Unidade interna migrada precisa de referência tipada.", path: unitPath });
+        }
         continue;
       }
 
@@ -149,31 +169,28 @@ export function validatePublicationPlan(
         issues.push({ code: "publication-reference-required", message: "Unidade migrada precisa de referência tipada.", path: unitPath });
         continue;
       }
-      if (!unit.reference) continue;
-
-      const referenceKey = keyOf(unit.reference);
-      if (usedReferences.has(referenceKey)) {
-        issues.push({ code: "publication-reference-duplicate", message: "Um mesmo registro não pode ser publicado por mais de uma unidade.", path: unitPath });
-        continue;
-      }
-      usedReferences.add(referenceKey);
-
-      const record = recordIndex.get(referenceKey);
-      if (!record) {
-        issues.push({ code: "publication-reference-unresolved", message: "A referência tipada não foi encontrada no dataset.", path: unitPath });
-        continue;
-      }
-      if (record.type !== section.content_type || unit.reference.type !== section.content_type) {
-        issues.push({ code: "publication-section-type-mismatch", message: "O tipo da referência não corresponde à família editorial da seção.", path: unitPath });
-        continue;
-      }
-      if (unit.status === "migrated") editorialItems.push(record);
-      if (unit.status === "pending") previewItems.push(record);
+      if (!resolvedRecord) continue;
+      if (unit.status === "migrated") editorialItems.push(resolvedRecord);
+      if (unit.status === "pending") previewItems.push(resolvedRecord);
     }
-  }
-
   if (coverage.inventoryStatus === "complete" && coverage.pendingUnitCount > 0) {
     issues.push({ code: "publication-inventory-incomplete", message: "O inventário não pode ser completo enquanto houver unidades públicas pendentes.", path: "inventory_status" });
+  }
+
+  if (coverage.inventoryStatus === "complete") {
+    const editorialRecords = dataset.records.filter((record) =>
+      ["CityEditorial", "AttractionEditorial", "FoodEditorial", "RestaurantEditorial", "StayEditorial"].includes(String(record.type)),
+    );
+    for (const record of editorialRecords) {
+      const referenceKey = keyOfRecord(record as unknown as PublicationReference);
+      if (!usedReferences.has(referenceKey)) {
+        issues.push({
+          code: "publication-record-unlisted",
+          message: "O inventário declarado como completo não inclui este registro editorial.",
+          path: `records[${record.id}]`,
+        });
+      }
+    }
   }
 
   return { issues, editorialItems, previewItems, coverage, sections: orderedSections };
