@@ -22,8 +22,8 @@ function flatten(nodes: SourceNode[]): SourceNode[] {
   return nodes.flatMap((node) => [node, ...flatten(node.children ?? [])]);
 }
 
-function resolvedPlan() {
-  const parsed = parseHybridSource(source, origin);
+function resolvedPlan(input = source) {
+  const parsed = parseHybridSource(input, origin);
   const nodes = flatten(parsed.nodes);
   const mapping = structuredClone(plan);
   const link = nodes.find((node) => node.type === "link" && node.value === "https://example.test/attraction");
@@ -44,8 +44,17 @@ function nodeText(node: SourceNode): string {
   return (node.children ?? []).map(nodeText).join("");
 }
 
-function run() {
-  const { parsed, mapping } = resolvedPlan();
+function run(input = source, reviewedFrontmatterPaths: string[] = []) {
+  const { parsed, mapping } = resolvedPlan(input);
+  for (const [index, path] of reviewedFrontmatterPaths.entries()) {
+    mapping.rules.push({
+      id: "yaml-edge-review-" + index,
+      version: "1.0",
+      selector: { kind: "frontmatter", value: path },
+      classification: "editorial-metadata",
+      review_state: "preserved-editorial",
+    });
+  }
   return adaptHybridSourceToDomain(parsed, mapping);
 }
 
@@ -117,6 +126,91 @@ describe("semantic adapter — complex synthetic coverage and field provenance",
     const decisions = result.dataset.records.filter((item) => item.type === "Decision");
     expect(decisions.find((item) => item.id === oldDecision.id)?.status).toBe("superseded");
     expect(decisions.find((item) => item.id === newDecision.id)?.supersedes_decision).toEqual(oldDecision);
+  });
+
+
+  it("indexes nested sequences and preserves YAML scalar types, block strings and escaped keys", () => {
+    const input = source.replace(
+      "publication: marked\n",
+      [
+        "publication: marked",
+        "metadata:",
+        "  key/with~chars: valor literal",
+        "  enabled: true",
+        "  count: 42",
+        "  ratio: 3.14",
+        "  absent: null",
+        "  quoted_date: \"2027-04-01\"",
+        "  plain_date: 2027-04-01",
+        "  literal: |",
+        "    primeira linha",
+        "    segunda linha",
+        "  folded: >",
+        "    frase",
+        "    contínua",
+        "schedule:",
+        "  - label: primeira etapa",
+        "    tags: [a, b]",
+        "  - label: segunda etapa",
+        "",
+      ].join("\n"),
+    );
+    const reviewedPaths = [
+      "/metadata", "/metadata/key~1with~0chars", "/metadata/enabled", "/metadata/count",
+      "/metadata/ratio", "/metadata/absent", "/metadata/quoted_date", "/metadata/plain_date",
+      "/metadata/literal", "/metadata/folded", "/schedule", "/schedule/0",
+      "/schedule/0/label", "/schedule/0/tags", "/schedule/0/tags/0", "/schedule/0/tags/1",
+      "/schedule/1", "/schedule/1/label",
+    ];
+    const result = run(input, reviewedPaths);
+    expect(result.blocking, JSON.stringify(result.issues)).toBe(false);
+    const byPath = new Map(result.units.filter((unit) => unit.selector.kind === "frontmatter").map((unit) => [unit.selector.value, unit]));
+    expect(byPath.get("/metadata/key~1with~0chars")?.value, JSON.stringify([...byPath.entries()].map(([key, unit]) => [key, unit.value]))).toBe("valor literal");
+    expect(byPath.get("/metadata/enabled")?.value).toBe(true);
+    expect(byPath.get("/metadata/count")?.value).toBe(42);
+    expect(byPath.get("/metadata/ratio")?.value).toBe(3.14);
+    expect(byPath.get("/metadata/absent")?.value).toBeNull();
+    expect(byPath.get("/metadata/quoted_date")?.value).toBe("2027-04-01");
+    expect(byPath.get("/metadata/plain_date")?.value).toBe("2027-04-01");
+    expect(byPath.get("/metadata/literal")?.value).toBe("primeira linha\nsegunda linha\n");
+    expect(byPath.get("/metadata/folded")?.value).toBe("frase contínua\n");
+    expect(byPath.get("/schedule/0/label")?.value).toBe("primeira etapa");
+    expect(byPath.get("/schedule/0/tags/1")?.value, JSON.stringify([...byPath.entries()].filter(([key]) => key.includes("schedule")).map(([key, unit]) => [key, unit.value]))).toBe("b");
+    expect(byPath.get("/schedule/1/label")?.value).toBe("segunda etapa");
+  });
+
+  it("blocks YAML aliases until provenance can be traced to the anchor definition", () => {
+    const input = source.replace(
+      "publication: marked\n",
+      "publication: marked\ndefaults: &defaults {locale: pt-BR, enabled: true}\ncopy: *defaults\n",
+    );
+    const result = run(input);
+    expect(result.blocking, JSON.stringify({ issues: result.issues, frontmatter: result.units.filter((unit) => unit.selector.kind === "frontmatter").map((unit) => [unit.selector.value, unit.value]) })).toBe(true);
+    expect(result.issues.some((issue) => issue.code === "semantic-frontmatter-alias" && issue.path === "/copy"), JSON.stringify(result.issues)).toBe(true);
+    expect(result.envelopes).toBeUndefined();
+  });
+
+  it("blocks YAML merge keys instead of silently resolving inherited fields", () => {
+    const input = source.replace(
+      "publication: marked\n",
+      "publication: marked\ndefaults: &defaults {locale: pt-BR}\nsettings:\n  <<: *defaults\n  enabled: true\n",
+    );
+    const result = run(input);
+    expect(result.blocking, JSON.stringify({ issues: result.issues, frontmatter: result.units.filter((unit) => unit.selector.kind === "frontmatter").map((unit) => [unit.selector.value, unit.value]) })).toBe(true);
+    expect(result.issues.some((issue) => issue.code === "semantic-frontmatter-merge-key" && issue.path === "/settings/<<"), JSON.stringify(result.issues)).toBe(true);
+    expect(result.envelopes).toBeUndefined();
+  });
+
+  it("blocks duplicate YAML keys and retains the parser issue", () => {
+    const input = source.replace(
+      "publication: marked\n",
+      "publication: marked\nrepeated: first\nrepeated: second\n",
+    );
+    const parsed = parseHybridSource(input, origin);
+    const result = run(input);
+    expect(parsed.issues.some((issue) => issue.code === "frontmatter-yaml-invalid" && issue.severity === "blocking"), JSON.stringify({ issues: parsed.issues, frontmatter: parsed.frontMatter })).toBe(true);
+    expect(result.blocking).toBe(true);
+    expect(result.envelopes).toBeUndefined();
   });
 
   it("rejects writes to non-existent array positions rather than silently appending", () => {
