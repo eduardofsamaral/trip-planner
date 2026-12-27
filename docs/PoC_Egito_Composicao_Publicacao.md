@@ -48,7 +48,7 @@ Construções Liquid, HTML legado, capturas e includes não são executados nem 
 ## Evidência da fonte real — Egito
 
 O dataset persistido contém:
-- 7 VisitGroups (4 bases e 3 bate-voltas);
+- 7 VisitGroups (3 cidades-base turísticas, 1 conexão de trânsito no Cairo e 3 bate-voltas);
 - 3 RouteStages;
 - 16 DayPlans;
 - 2 TransportLegs;
