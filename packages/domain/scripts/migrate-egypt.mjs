@@ -6,7 +6,7 @@ import { parse, stringify } from 'yaml';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '../../..');
 const sourcePath = resolve(root, 'trips/egito.md');
-const outputDir = resolve(root, 'data/trips/egito');
+const outputDir = resolve(process.env.EGYPT_MIGRATION_OUTPUT_DIR || resolve(root, 'data/trips/egito'));
 const expectedSha = '421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e';
 const tripId = 'egypt-2027';
 const ref = (scope, type, id) => ({ scope, type, id });
