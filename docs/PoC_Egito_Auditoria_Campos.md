@@ -91,3 +91,13 @@ As lacunas pertencem a categorias diferentes:
 **Ainda bloqueado:** leitura de `trips/egito.md`, comparação da gramática real e conversão de registros reais. Exige autorização explícita.
 
 **Ainda não iniciado:** integração editorial no site, equivalência funcional/visual, corte tecnológico, publicação e limpeza de legado.
+
+## 7. Metodologia e limites de contagem
+
+A contagem de propriedades usa a lista `properties` de cada schema de domínio e compara a presença das chaves de primeiro nível nos registros da fixture daquela família. Para famílias com vários registros, “presentes” é a união das chaves entre esses registros. Os campos `id` e `type` entram na contagem; `scope` não entra porque é metadado do envelope/fixture, não propriedade do schema de domínio.
+
+“Mapeadas” conta caminhos de destino de regras com `target.kind = record`, deduplicados por família e JSON Pointer. Um mesmo valor de origem pode alimentar mais de um destino (por exemplo, nome e título editorial), e um campo aninhado conta como caminho próprio. A contagem não é uma taxa de cobertura nem mede qualidade semântica.
+
+As propriedades de `sections` são contabilizadas na seção 3, fora do total de propriedades de primeiro nível. Campos derivados, referências, identidade e valores pré-preenchidos devem ser distinguidos da extração textual em relatórios de migração futuros.
+
+A auditoria foi realizada sobre a fixture complexa sintética e os schemas presentes no commit de referência indicado no cabeçalho. Ela não inspeciona ocorrências, frequência, gramática ou conteúdo de qualquer roteiro real.
