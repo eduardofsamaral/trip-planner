@@ -172,10 +172,15 @@ const editorialComponents = {
 <div class="editorial-sections">
   {
     groups.map((group) => {
-      const entries = group.units.flatMap((unit) => {
+      // A section may contain repeated references to the same canonical record.
+      // Resolve each identity once so a repeated unit cannot duplicate an editorial card.
+      const entriesByIdentity = new Map<string, Record<string, any>>();
+      for (const unit of group.units) {
         const reference = unit.reference;
+        if (!reference) continue;
 
-        if (!reference) return [];
+        const identity = [reference.scope, reference.type, reference.id].join(":");
+        if (entriesByIdentity.has(identity)) continue;
 
         const item = items.find(
           (candidate) =>
@@ -184,8 +189,9 @@ const editorialComponents = {
             candidate.id === reference.id,
         );
 
-        return item ? [item] : [];
-      });
+        if (item) entriesByIdentity.set(identity, item);
+      }
+      const entries = [...entriesByIdentity.values()];
 
       if (!entries.length) return null;
 
