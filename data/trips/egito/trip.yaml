@@ -78,9 +78,7 @@ records:
     title: Recife → Cairo
     activity_type: transfer
     certainty: suggestion
-    notes: "Saída de Recife (REC), com conexão(ões) internacional(is). Data
-      operacional de referência: 23/02/2027. Transporte descrito na fonte: Voo
-      internacional."
+    notes: "Modalidade indicada: voo internacional."
   - id: egypt-2027:day:01
     type: DayPlan
     day_number: 1
@@ -100,10 +98,7 @@ records:
     title: Chegada ao Egito
     activity_type: transfer
     certainty: suggestion
-    notes: "Imigração, retirada de bagagem, transfer para a hospedagem e descanso.
-      Manter o restante do dia livre. Durante o Ramadã, confirmar horário de
-      funcionamento e opções de refeição após a chegada. Transporte descrito na
-      fonte: Aeroporto → hospedagem."
+    notes: "Modalidade indicada: aeroporto → hospedagem."
   - id: egypt-2027:day:02
     type: DayPlan
     day_number: 2
@@ -126,7 +121,6 @@ records:
     title: Planalto de Gizé e Esfinge
     activity_type: attraction
     certainty: suggestion
-    notes: Visita às pirâmides, à Esfinge e aos mirantes do planalto.
   - id: egypt-2027:day:03
     type: DayPlan
     day_number: 3
@@ -147,8 +141,6 @@ records:
     title: Grande Museu Egípcio
     activity_type: attraction
     certainty: suggestion
-    notes: Dedicar o dia ao museu, respeitando o tempo necessário para as coleções e
-      pausas. Evitar acrescentar outra atração distante.
   - id: egypt-2027:day:04
     type: DayPlan
     day_number: 4
@@ -170,9 +162,7 @@ records:
     title: Saqqara e Mênfis
     activity_type: excursion
     certainty: suggestion
-    notes: "Excursão de dia inteiro com transporte organizado entre os sítios. Não
-      acrescentar Dahshur automaticamente. Transporte descrito na fonte:
-      Motorista/guia ou excursão."
+    notes: "Modalidade indicada: motorista/guia ou excursão."
   - id: egypt-2027:day:05
     type: DayPlan
     day_number: 5
@@ -194,8 +184,6 @@ records:
     title: Cidadela, Mesquita de Muhammad Ali e Khan el-Khalili
     activity_type: attraction
     certainty: suggestion
-    notes: Combinar a Cidadela e a mesquita com um trecho delimitado do Cairo
-      histórico e Khan el-Khalili, conforme ritmo, trânsito e condições locais.
   - id: egypt-2027:day:06
     type: DayPlan
     day_number: 6
@@ -241,9 +229,7 @@ records:
     title: Philae, Nilo e centro de Aswan
     activity_type: attraction
     certainty: suggestion
-    notes: "Visita ao Templo de Philae, passeio pelo Nilo e tempo no centro de
-      Aswan. Ajustar a ordem aos barcos e à disponibilidade local. Transporte
-      descrito na fonte: Transfer local e barco para Philae."
+    notes: "Modalidade indicada: transfer local e barco para philae."
   - id: egypt-2027:day:08
     type: DayPlan
     day_number: 8
@@ -299,8 +285,6 @@ records:
     title: Dia flexível em Aswan
     activity_type: free_time
     certainty: suggestion
-    notes: Dia de recuperação após Abu Simbel e margem para alterações da excursão
-      ou descanso. Visitas locais apenas se houver disposição.
   - id: egypt-2027:day:10
     type: DayPlan
     day_number: 10
@@ -323,11 +307,7 @@ records:
     title: Aswan → Luxor
     activity_type: transfer
     certainty: suggestion
-    notes: "Trem diurno direto ou transfer rodoviário organizado. A alternativa
-      opcional de transfer com paradas segue Aswan → Kom Ombo → Edfu → Luxor,
-      com chegada à hospedagem em Luxor; não programar atração com horário
-      rígido na chegada. Alternativas de transporte ainda em avaliação.
-      Transporte descrito na fonte: Trem ou transfer."
+    notes: "Modalidade indicada: trem ou transfer."
   - id: egypt-2027:day:11
     type: DayPlan
     day_number: 11
@@ -352,8 +332,6 @@ records:
     title: "Margem leste: Karnak e Templo de Luxor"
     activity_type: attraction
     certainty: suggestion
-    notes: Dedicar o dia aos dois grandes complexos da margem leste, ajustando a
-      ordem ao calor, aos horários e ao ritmo da visita.
   - id: egypt-2027:day:12
     type: DayPlan
     day_number: 12
@@ -375,9 +353,7 @@ records:
     title: "Margem oeste: Vale dos Reis e Hatshepsut"
     activity_type: attraction
     certainty: suggestion
-    notes: "Visitar o Vale dos Reis, o Templo de Hatshepsut e os Colossos de Memnon
-      com transporte coordenado entre os sítios. Começar cedo. Transporte
-      descrito na fonte: Motorista/guia recomendado."
+    notes: "Modalidade indicada: motorista/guia recomendado."
   - id: egypt-2027:day:13
     type: DayPlan
     day_number: 13
@@ -423,11 +399,7 @@ records:
     title: Cairo → Recife
     activity_type: transfer
     certainty: suggestion
-    notes: "Voo internacional de retorno, conforme bilhete e conexões. A data de
-      referência (09/03) pode coincidir com o Eid al-Fitr esperado entre 09 e
-      11/03; confirmar calendário oficial, operação aeroportuária, transfer e
-      horários com antecedência. Transporte descrito na fonte: Voo
-      internacional."
+    notes: "Modalidade indicada: voo internacional."
   - id: egypt-2027:day:15
     type: DayPlan
     day_number: 15
@@ -449,7 +421,6 @@ records:
     title: Chegada a Recife
     activity_type: transfer
     certainty: suggestion
-    notes: Chegada a Recife (REC). Fim da viagem.
   - id: egypt-2027:day:16
     type: DayPlan
     day_number: 16
@@ -652,63 +623,3 @@ records:
       scope: shared
       type: Place
       id: place:attraction:philae-temple
-
-  - id: egypt-2027:budget:giza-plateau-admission
-    type: BudgetItem
-    label: Ingresso de visitante estrangeiro adulto — Necrópole de Gizé
-    amount_min: 700
-    amount_max: 700
-    currency: EGP
-    cost_scope: per_person
-    quantity: 2
-    certainty: estimate
-    category: attraction_admission
-    evidence_refs:
-      - scope: trip
-        type: Evidence
-        id: egypt-2027:evidence:official-monuments-ticket-tariffs-2026
-
-  - id: egypt-2027:budget:khufu-pyramid-admission
-    type: BudgetItem
-    label: Adicional de visitante estrangeiro adulto — interior da Pirâmide de Quéops
-    amount_min: 1000
-    amount_max: 1000
-    currency: EGP
-    cost_scope: per_person
-    quantity: 2
-    certainty: estimate
-    category: optional_attraction_admission
-    evidence_refs:
-      - scope: trip
-        type: Evidence
-        id: egypt-2027:evidence:official-monuments-ticket-tariffs-2026
-
-  - id: egypt-2027:budget:saqqara-combined-admission
-    type: BudgetItem
-    label: Ingresso abrangente de visitante estrangeiro adulto — Saqqara e Museu Imhotep
-    amount_min: 1400
-    amount_max: 1400
-    currency: EGP
-    cost_scope: per_person
-    quantity: 2
-    certainty: estimate
-    category: attraction_admission
-    evidence_refs:
-      - scope: trip
-        type: Evidence
-        id: egypt-2027:evidence:official-monuments-ticket-tariffs-2026
-
-  - id: egypt-2027:budget:valley-of-kings-admission
-    type: BudgetItem
-    label: Ingresso de visitante estrangeiro adulto — Vale dos Reis
-    amount_min: 750
-    amount_max: 750
-    currency: EGP
-    cost_scope: per_person
-    quantity: 2
-    certainty: estimate
-    category: attraction_admission
-    evidence_refs:
-      - scope: trip
-        type: Evidence
-        id: egypt-2027:evidence:official-monuments-ticket-tariffs-2026

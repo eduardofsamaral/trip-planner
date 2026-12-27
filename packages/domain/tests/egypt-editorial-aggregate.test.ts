@@ -42,7 +42,7 @@ describe("Egypt typed editorial aggregate", () => {
     }
   });
 
-  it("publishes the 15 individually migrated Egypt fiches while keeping the wider inventory partial", () => {
+  it("publishes the 21 migrated Egypt fiches while keeping the wider inventory partial", () => {
     const loaded = loadTripDataset({
       manifestYaml: read("data/trips/egito/manifest.yaml"),
       sharedAggregateYamls: [read("data/trips/egito/shared.yaml"), read("data/trips/egito/shared-editorial.yaml")],
@@ -65,21 +65,21 @@ describe("Egypt typed editorial aggregate", () => {
     expect(publication.status).toBe("partial");
     expect(publication.coverage).toMatchObject({
       inventoryStatus: "incomplete",
-      publicEditorialUnitCount: 15,
-      migratedEditorialUnitCount: 15,
+      publicEditorialUnitCount: 21,
+      migratedEditorialUnitCount: 21,
       pendingEditorialUnitCount: 0,
       excludedEditorialUnitCount: 0,
       internalEditorialUnitCount: 0,
-      editorialRecordCount: 15,
+      editorialRecordCount: 21,
     });
-    expect(publication.editorialItems).toHaveLength(15);
+    expect(publication.editorialItems).toHaveLength(21);
     expect(publication.editorialItems.every((record) => record.type.endsWith("Editorial"))).toBe(true);
     expect(Object.fromEntries(["CityEditorial", "AttractionEditorial", "FoodEditorial", "RestaurantEditorial", "StayEditorial"].map((type) => [type, publication.editorialItems.filter((record) => record.type === type).length]))).toEqual({
       CityEditorial: 3,
       AttractionEditorial: 9,
       FoodEditorial: 1,
       RestaurantEditorial: 1,
-      StayEditorial: 1,
+      StayEditorial: 7,
     });
     expect(publication.editorialPreviewItems).toHaveLength(0);
     expect(publication.trip.id).toBe("egypt-2027");

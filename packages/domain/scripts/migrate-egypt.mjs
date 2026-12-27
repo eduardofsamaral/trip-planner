@@ -137,7 +137,7 @@ function convert(raw) {
         id: activityId, type: 'Activity', title: must(day.title, 'days.' + key + '.title'),
         activity_type: kind,
         certainty: 'suggestion',
-        notes: [day.summary, day.note, day.transport ? 'Transporte descrito na fonte: ' + day.transport + '.' : undefined].filter(Boolean).join(' '),
+        ...(day.transport ? { notes: 'Modalidade indicada: ' + day.transport.toLocaleLowerCase('pt-BR') + '.' } : {}),
       });
       itemRef = trip('Activity', activityId);
     }

@@ -58,7 +58,8 @@
       ]
     },
     "notes": {
-      "type": "string"
+      "type": "string",
+      "description": "Informação específica da atividade; não repetir DayPlan.summary nem observações gerais do dia."
     },
     "crosses_midnight": {
       "type": "boolean"

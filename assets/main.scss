@@ -2473,10 +2473,12 @@ blockquote, .site-footer, .site-footer p, .site-footer li, .site-footer .p-name 
   line-height: var(--ds-semantic-line-height-tight);
 }
 .catalog-heading p:not(.section-eyebrow) {
-  max-width: 62ch;
+  width: 100%;
+  max-width: none;
   margin-top: var(--ds-semantic-space-sm);
   font-size: var(--ds-semantic-font-size-md);
   line-height: var(--ds-semantic-line-height-body);
+  text-wrap: pretty;
 }
 
 .catalog-controls {

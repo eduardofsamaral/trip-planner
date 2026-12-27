@@ -205,6 +205,21 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
     if (day.timezone !== undefined && !isIanaTimezone(day.timezone))
       add("invalid-timezone", "blocking", `records[${day.id}].timezone`, "Fuso deve ser um identificador IANA válido.");
   }
+  const activityById = new Map(records.filter((record) => record.type === "Activity").map((activity) => [activity.id, activity]));
+  for (const day of days) {
+    const summary = typeof day.summary === "string" ? day.summary.replace(/\s+/g, " ").trim() : "";
+    if (!summary) continue;
+    for (const entry of asArray(day.entries)) {
+      if (typeof entry !== "object" || entry === null || !("item_ref" in entry)) continue;
+      const reference = asReference(entry.item_ref);
+      if (reference?.type !== "Activity") continue;
+      const activity = activityById.get(reference.id);
+      const notes = typeof activity?.notes === "string" ? activity.notes.replace(/\s+/g, " ").trim() : "";
+      if (notes && notes.startsWith(summary)) {
+        add("activity-notes-repeat-day-summary", "warning", "records[" + reference.id + "].notes", "A observação da atividade repete o resumo do dia; mantenha em Activity.notes apenas informação específica da atividade.");
+      }
+    }
+  }
   for (const activity of records.filter((record) => record.type === "Activity")) {
     if (activity.timezone !== undefined && !isIanaTimezone(activity.timezone))
       add("invalid-timezone", "blocking", `records[${activity.id}].timezone`, "Fuso da atividade deve ser um identificador IANA válido.");
