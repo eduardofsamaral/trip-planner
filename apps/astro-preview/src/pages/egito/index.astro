@@ -117,7 +117,7 @@ const routeMap = {
   route: routeMapPoints.map((point) => [point.lat, point.lon]),
   points: [
     ...routeMapPoints,
-    ...(optionalMapPlace?.coordinates ? [{ name: optionalMapPlace.name, lat: optionalMapPlace.coordinates.latitude, lon: optionalMapPlace.coordinates.longitude, note: "Excursão incluída no roteiro desde Aswan; transporte contratado em separado.", optional: true }] : [])
+    ...(optionalMapPlace?.coordinates ? [{ name: optionalMapPlace.name, lat: optionalMapPlace.coordinates.latitude, lon: optionalMapPlace.coordinates.longitude, note: "Excursão incluída no roteiro desde Aswan; transporte contratado em separado." }] : [])
   ]
 };
 const budgetSummary = document.budgetSummary as Record<string, any> | undefined;
