@@ -114,64 +114,14 @@
         "context": {
           "type": "string"
         },
-        "ingredients": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        },
-        "allergens": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        },
         "consumption": {
           "type": "string"
-        },
-        "where_to_find": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "additionalProperties": false,
-            "required": [
-              "scope",
-              "type",
-              "id"
-            ],
-            "properties": {
-              "scope": {
-                "enum": [
-                  "shared",
-                  "trip"
-                ]
-              },
-              "type": {
-                "const": "Restaurant"
-              },
-              "id": {
-                "$ref": "../common/id.schema.json"
-              }
-            }
-          }
-        },
-        "meal_period": {
-          "enum": [
-            "breakfast",
-            "lunch",
-            "dinner",
-            "snack",
-            "any"
-          ]
         },
         "caveats": {
           "type": "array",
           "items": {
             "type": "string"
           }
-        },
-        "category_label": {
-          "type": "string"
         }
       }
     }
