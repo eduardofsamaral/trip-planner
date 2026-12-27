@@ -56,7 +56,7 @@ A hipótese inicial é organizar a viagem em sequência geográfica, evitando re
 
 **Recife → Paris → Normandia (base a definir) → Monte Saint-Michel → aeroporto de retorno a definir → Recife.**
 
-Paris pode funcionar como porta de entrada e visita urbana; a Normandia merece avaliação como bloco regional, com base escolhida conforme os pontos de interesse e a rede ferroviária/rodoviária. Monte Saint-Michel deve ser tratado como destino de destaque, com estudo de pernoite nas proximidades versus visita em excursão a partir de uma base normanda. Não classificar automaticamente como bate-volta de Paris: o tempo porta a porta e o tempo útil precisam ser medidos.
+Paris pode funcionar como porta de entrada e visita urbana; a Normandia merece avaliação como bloco regional, com base escolhida conforme os pontos de interesse e a rede ferroviária/rodoviária. Monte Saint-Michel deve ser tratado como destino de destaque, com avaliação de hospedagem nas proximidades versus visita em excursão a partir de uma base normanda. Não classificar automaticamente como bate-volta de Paris: o tempo porta a porta e o tempo útil precisam ser medidos.
 
 ## Cidades-base, noites e bate-voltas
 

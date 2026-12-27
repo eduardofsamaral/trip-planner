@@ -6,6 +6,7 @@
       "id": "morocco-2027:editorial:city-marrakech",
       "type": "CityEditorial",
       "title": "Marrakech",
+      "about": "Entre os souks, os pátios dos palácios, os jardins e a energia da medina, Marrakech revela uma das faces mais vibrantes do Marrocos, marcada pela arquitetura, pela cultura e pela gastronomia.",
       "summary": "Entre os souks, os pátios dos palácios, os jardins e a energia da medina, Marrakech revela uma das faces mais vibrantes do Marrocos, marcada pela arquitetura, pela cultura e pela gastronomia.",
       "subject_refs": [
         {
@@ -48,6 +49,7 @@
       "id": "morocco-2027:editorial:city-fez",
       "type": "CityEditorial",
       "title": "Fez",
+      "about": "Entre os labirintos de Fez el-Bali, as madraças históricas, os ofícios artesanais e os aromas da cozinha tradicional, Fez revela uma das expressões culturais mais marcantes do Marrocos.",
       "summary": "Entre os labirintos de Fez el-Bali, as madraças históricas, os ofícios artesanais e os aromas da cozinha tradicional, Fez revela uma das expressões culturais mais marcantes do Marrocos.",
       "subject_refs": [
         {
@@ -90,6 +92,7 @@
       "id": "morocco-2027:editorial:city-rabat",
       "type": "CityEditorial",
       "title": "Rabat",
+      "about": "Capital marroquina de amplas avenidas e jardins, Rabat combina patrimônio histórico, muralhas, kasbahs e uma relação singular com o Atlântico, em um ritmo distinto das antigas cidades imperiais.",
       "summary": "Capital marroquina de amplas avenidas e jardins, Rabat combina patrimônio histórico, muralhas, kasbahs e uma relação singular com o Atlântico, em um ritmo distinto das antigas cidades imperiais.",
       "subject_refs": [
         {
@@ -133,6 +136,7 @@
       "id": "morocco-2027:editorial:city-casablanca",
       "type": "CityEditorial",
       "title": "Casablanca",
+      "about": "Entre a arquitetura art déco, a vida portuária e a monumental Mesquita Hassan II à beira do Atlântico, Casablanca apresenta a face mais cosmopolita e contemporânea do Marrocos.",
       "summary": "Entre a arquitetura art déco, a vida portuária e a monumental Mesquita Hassan II à beira do Atlântico, Casablanca apresenta a face mais cosmopolita e contemporânea do Marrocos.",
       "subject_refs": [
         {

@@ -529,7 +529,7 @@ Distribuição de referência compatível com as 18 noites-base atuais. É um es
 | Deslocamento + dias locais | Zurique — 3 noites | La Spezia → Zurique pelo EuroCity direto previsto no horário 2027; passeios urbanos e Vaduz apenas se confirmado como bate-volta dentro do limite. |
 | Deslocamento + dias locais | Lucerna — 2 noites | Zurique → Lucerna de trem; cidade e entorno lacustre/montanhoso, conforme operação e clima. |
 | Deslocamento + dias locais | Freiburg — 3 noites | Lucerna → Freiburg por trem com conexão; Freiburg e pontos escolhidos da Floresta Negra. |
-| Retorno internacional | Em trânsito | Freiburg → BSL, FRA ou ZRH; voo para Recife. Considerar pernoite técnica próxima ao aeroporto se o horário exigir. |
+| Retorno internacional | Em trânsito | Freiburg → BSL, FRA ou ZRH; voo para Recife. Considerar pernoite técnico próximo ao aeroporto se o horário exigir. |
 
 **Contagem:** as seis bases somam 18 noites. A estimativa é de 22–26 dias porta a porta sem noites técnicas e 24–28 dias com até duas noites técnicas, sujeita à simulação real. O calendário definitivo deverá indicar manhã/tarde/noite, deslocamentos, base e atrações com horário marcado.
 
@@ -654,7 +654,7 @@ As rotas publicadas por FlightConnections são um retrato de dezembro de 2026, e
 
 **Controle de duração:** com duas noites em Florença, o roteiro passa a 18 noites-base e estimativa porta a porta de 22–26 dias. Uma noite técnica acrescentaria aproximadamente um dia; duas noites técnicas, mais dois. O cenário com duas noites técnicas ficaria em cerca de **24–28 dias**, ainda dentro do limite de 30 dias, mas com margem reduzida para atrasos, alterações de voo ou deslocamentos adicionais. O cálculo definitivo será refeito com datas e voos concretos, contando todos os dias desde a saída de REC até o retorno a REC.
 
-**Recomendação provisória:** manter Freiburg como última base; usar FRA como primeira opção de pesquisa, BSL como alternativa de conveniência terrestre e ZRH como terceira comparação. Não adicionar pernoite técnica ao roteiro-base antes de conhecer os horários dos voos.
+**Recomendação provisória:** manter Freiburg como última base; usar FRA como primeira opção de pesquisa, BSL como alternativa de conveniência terrestre e ZRH como terceira comparação. Não adicionar pernoite técnico ao roteiro-base antes de conhecer os horários dos voos.
 
 ### 15. Orçamento detalhado e premissas
 

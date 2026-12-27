@@ -4,7 +4,7 @@
   "source": {
     "path": "trips/egito.md",
     "git_blob_sha": "f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d",
-    "sha256": "421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e"
+    "sha256": "be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750"
   },
   "aggregate": "data/trips/egito/editorial.yaml",
   "records": [

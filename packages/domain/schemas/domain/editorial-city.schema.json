@@ -8,7 +8,8 @@
     "id",
     "type",
     "title",
-    "subject_refs"
+    "subject_refs",
+    "about"
   ],
   "properties": {
     "id": {
@@ -129,6 +130,10 @@
           }
         ]
       }
+    },
+    "about": {
+      "type": "string",
+      "minLength": 1
     },
     "sections": {
       "type": "object",

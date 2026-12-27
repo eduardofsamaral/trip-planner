@@ -211,9 +211,9 @@ Setembro permanece a janela principal por maior probabilidade de operação cost
 - **Entrada prioritária:** Tirana (TIA), com voo desde Recife e conexão internacional a pesquisar; não há voo direto REC–TIA.
 - **Saída internacional:** VCE é o aeroporto de referência por coerência com as duas noites turísticas em Veneza. Comparar LJU, ZAG e MXP somente se a vantagem total de voo compensar o deslocamento adicional desde Veneza; considerar o percurso completo até Recife.
 - **Bases centrais:** 17 noites em sete bases: Tirana (2), Shkodër (2), Kotor (3), Dubrovnik (3), Split (2), Zadar (3) e Ljubljana (2).
-- **Veneza:** duas noites turísticas definidas pelo usuário, com um dia completo para a cidade; não são apenas pernoite técnica. VCE é o aeroporto de saída de referência, sujeito à comparação final de voos.
+- **Veneza:** duas noites turísticas definidas pelo usuário, com um dia completo para a cidade; não são apenas pernoites técnicos. VCE é o aeroporto de saída de referência, sujeito à comparação final de voos.
 - **Total de hospedagem em estudo:** 19 noites planejadas — 17 noites nas sete bases centrais e duas noites turísticas em Veneza. A duração porta a porta depende dos voos reais e não pode ultrapassar 30 dias.
-- **Zagreb:** retirada da sequência e sem visita/pernoite planejados. Só poderá reaparecer como aeroporto alternativo se a comparação de voos justificar.
+- **Zagreb:** retirada da sequência e sem visita ou pernoite planejados. Só poderá reaparecer como aeroporto alternativo se a comparação de voos justificar.
 - **Duração porta a porta:** precisa ser recalculada depois de escolher aeroporto de saída e combinar os voos reais. O calendário anterior de 22–24 dias correspondia à sequência oposta e está supersedido. O teto absoluto de 30 dias permanece.
 - **Ritmo:** oito bases e sete mudanças de hospedagem, incluindo Veneza ao final. A distribuição deve ser reavaliada após a confirmação do ônibus Zadar–Ljubljana e da solução aérea final.
 
@@ -395,7 +395,7 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 - Centro histórico, canais e bairros de Cannaregio, San Polo e Dorsoduro.
 - Praça e Basílica de São Marcos e Palácio Ducal, conforme interesse e disponibilidade.
 - Grande Canal e pontes; vaporetto como transporte e experiência urbana.
-- Duas noites foram definidas como duração turística ideal pelo usuário, com um dia inteiro de visita; não são apenas pernoite técnica.
+- Duas noites foram definidas como duração turística ideal pelo usuário, com um dia inteiro de visita; não são apenas pernoites técnicos.
 - A inclusão no roteiro-base está decidida; hospedagem e voo por VCE ainda dependem de cotação e validação logística.
 
 ### 10. Gastronomia e culinária local
@@ -523,7 +523,7 @@ A Arriva publica ligações entre Zadar e Plitvice e indica duração média em 
 
 | Dia | Base/noite | Manhã | Tarde | Noite / deslocamento |
 |---:|---|---|---|---|
-| 1 | Em trânsito | Saída de Recife (REC) | Conexão internacional, preferencialmente em bilhete protegido | Pernoite em voo/conexão |
+| 1 | Em trânsito | Saída de Recife (REC) | Conexão internacional, preferencialmente em bilhete protegido | Noite em voo/conexão |
 | 2 | Tirana | Chegada a TIA e traslado público | Check-in e passeio leve | Tirana — noite 1 |
 | 3 | Tirana | Centro e atrações selecionadas | Krujë opcional ou tempo livre | Tirana — noite 2 |
 | 4 | Shkodër | Ônibus/van Tirana–Shkodër | Check-in e centro | Shkodër — noite 1 |
@@ -815,7 +815,7 @@ O número **112** é indicado para emergências na Itália, Eslovênia, Croácia
 - [x] Inversão priorizada: entrada por Tirana e sequência norte até Ljubljana.
 - [x] Transporte público como primeira escolha; ônibus/trem/ferry antes de transfer privado.
 - [x] Zagreb retirada da rota-base e da visita planejada.
-- [x] Plitvice como bate-volta desde Zadar, sem pernoite na região.
+- [x] Plitvice como bate-volta desde Zadar, sem hospedagem na região.
 - [x] Zadar com três noites para acomodar o parque e a cidade.
 - [x] Ljubljana com duas noites centrais.
 - [x] Setembro/2027 mantido como janela principal de pesquisa; maio–junho/2027 como alternativa.
@@ -851,7 +851,7 @@ O número **112** é indicado para emergências na Itália, Eslovênia, Croácia
 #### Histórico de alterações e link de retorno ao Atlas mestre
 - **12/12/2026 — aplicação editorial da Skill 1.33:** separadas as seções de atrações por cidade/região e gastronomia; movida a classificação de acesso/excursões para depois delas; renumeradas as seções seguintes e atualizados os links principais. Rotas, bases, noites e decisões preservadas. Galerias de abertura e imagens de atrações e culinária foram atualizadas; créditos e licenças foram registrados.
 
-- **11/12/2026 — criação como viagem independente:** desmembrada da antiga viagem Europa. Preservadas Kotor, Shkodër e Tirana como bases, a pernoite em Plitvice e a sequência preliminar de 19 noites. Entrada por Veneza e saída por Tirana/DBV em estudo.
+- **11/12/2026 — criação como viagem independente:** desmembrada da antiga viagem Europa. Preservadas Kotor, Shkodër e Tirana como bases, a noite em Plitvice e a sequência preliminar de 19 noites. Entrada por Veneza e saída por Tirana/DBV em estudo.
 - **11/12/2026 — alternativa Ljubljana e conexão técnica em Zagreb:** incluídas duas noites em Ljubljana no lugar das duas noites antes previstas em Zagreb; Bled passa a ser avaliada como bate-volta. Zagreb permanece apenas como transferência para Plitvice.
 - **11/12/2026 — orçamento preliminar:** incluída estimativa para duas pessoas, comparando setembro/2027 e maio–junho/2027, com provisões para voos, hospedagem, transporte, atrações, seguro, despesas diversas e contingência de 10%.
 - **11/12/2026 — refinamento sazonal e logístico:** recomendada a primeira quinzena de setembro/2027, com referência de pesquisa 7–20/09; detalhada a visita a Plitvice com uma noite na região e guarda de bagagem a confirmar; Theth incluído como excursão opcional de dia inteiro desde Shkodër, sem pernoite adicional.

@@ -131,7 +131,7 @@ describe("stageMarkedPublication", () => {
 
     const result = stageMarkedPublication(parsed, manifest.site_visibility);
     expect(result.status).toBe("ready");
-    expect(result.sourceSha256).toBe("421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e");
+    expect(result.sourceSha256).toBe("be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750");
     expect(result.selectedBlocks).toHaveLength(5);
     expect(result.selectedBlocks[0]?.content).toContain("data-tabs=\"city-navigation\"");
     expect(result.selectedBlocks.map((block) => block.content).join("\n")).not.toContain("## Cidades-base");

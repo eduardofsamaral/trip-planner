@@ -257,7 +257,7 @@ const transportModeLabel = (value?: string) => ({
               return (
                 <section class="trip-city-section tabs__panel" id={`city-base-panel-${tabId}`} data-tab-panel={tabId} aria-labelledby={`city-base-tab-${tabId}`}>
                   <header class="trip-city-chapter">
-                    <div class="trip-city-chapter__topline"><p class="trip-city-chapter__eyebrow">Cidade-base · {String(index + 1).padStart(2, "0")}</p><span class="trip-city-chapter__nights">{base.overnightCount ?? 0} pernoites</span></div>
+                    <div class="trip-city-chapter__topline"><p class="trip-city-chapter__eyebrow">Cidade-base · {String(index + 1).padStart(2, "0")}</p><span class="trip-city-chapter__nights">{base.overnightCount ?? 0} noites</span></div>
                     <div class="trip-city-chapter__identity"><div class="trip-city-chapter__copy"><h3>{base.title}</h3><p>{base.notes}</p></div></div>
                   </header>
                   {base.editorialItems.length > 0 && <div data-testid="editorial-content"><EditorialSections items={base.editorialItems} media={media as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => ["city-context", "attractions"].includes(section.id))} compactCityHeader={true} /></div>}
@@ -312,7 +312,7 @@ const transportModeLabel = (value?: string) => ({
                             {entry.certainty ? ` · ${certaintyLabel(entry.certainty)}` : ""}
                           </span>
                           {entry.title !== day.title && <p><strong>{entry.title}</strong></p>}
-                          {entry.kind === "excursion" && <p>Saída de {entry.departureBase.name}{entry.destinations.length ? " · " + entry.destinations.map((place) => place.name).join(", ") : ""}{entry.overnightCount !== undefined ? " · " + entry.overnightCount + " pernoites" : ""}</p>}
+                          {entry.kind === "excursion" && <p>Saída de {entry.departureBase.name}{entry.destinations.length ? " · " + entry.destinations.map((place) => place.name).join(", ") : ""}{entry.overnightCount !== undefined ? " · " + entry.overnightCount + " noites" : ""}</p>}
                           {entry.kind === "excursion" && entry.exceptionCode && <p>{entry.exceptionCode}: {entry.exceptionJustification}</p>}
                           {entry.notes && <p>{entry.notes}</p>}
                         </div>
@@ -321,7 +321,7 @@ const transportModeLabel = (value?: string) => ({
                   )}
                   <div class="trip-timeline__transport">
                     {day.base && <span>Base: {day.base.name}</span>}
-                    {day.overnightPlace && <span> · Pernoite: {day.overnightPlace.name}</span>}
+                    {day.overnightPlace && <span> · Noite em: {day.overnightPlace.name}</span>}
                   </div>
                 </div>
               </li>
@@ -335,29 +335,29 @@ const transportModeLabel = (value?: string) => ({
         {publishedBudgetItems.length === 5 && budget && (
           <section class="trip-route" aria-labelledby="budget-title" data-testid="budget-section">
             <div class="catalog-heading"><div><h2 id="budget-title">Orçamento detalhado</h2><p>Estimativa global e ingressos selecionados. Valores preservam suas moedas e escopos; não representam cotação ou reserva.</p></div></div>
-            <div class="trip-facts">
-              <div class="trip-facts__grid">
-                {publishedBudgetItems.map((item) => {
-                  const isTotal = item.category === "trip_total";
-                  return (
-                    <article class="financial-indicator" data-testid="budget-item" data-budget-id={item.id} data-budget-category={String(item.category ?? "")}>
-                      <div class="financial-indicator__content">
-                        <span class="financial-indicator__label">{String(item.label ?? budgetCategoryLabel(item.category))}</span>
-                        <strong class="financial-indicator__value">{isTotal
-                          ? formatMoney(item.amount_min, item.currency) + " — " + formatMoney(item.amount_max, item.currency)
-                          : formatBudgetItem(item as Record<string, unknown>)}</strong>
-                        <small class="financial-indicator__note">{budgetCategoryLabel(item.category)} · {item.certainty === "estimate" ? "Estimativa" : "Referência registrada"}{isTotal ? " · valor para o grupo" : ""}</small>
-                      </div>
-                      <img class="financial-indicator__icon" src="/trip-planner/assets/icons/price-tag.svg" alt="" aria-hidden="true" />
-                    </article>
-                  );
-                })}
-              </div>
+            <div class="trip-budget-panel">
+              {publishedBudgetItems.map((item) => {
+                const isTotal = item.category === "trip_total";
+                return isTotal ? (
+                  <div class="trip-budget-total" data-testid="budget-item" data-budget-id={item.id} data-budget-category={String(item.category ?? "")}>
+                    <span>Orçamento · 2 pessoas · estimativa preliminar</span>
+                    <strong>{formatMoney(item.amount_min, item.currency)}–{formatMoney(item.amount_max, item.currency)}</strong>
+                    <small>Faixa de planejamento para 16 dias e 13 noites · inclui contingência de 10% · não é cotação.</small>
+                  </div>
+                ) : (
+                  <article class="trip-budget-category" data-testid="budget-item" data-budget-id={item.id} data-budget-category={String(item.category ?? "")}>
+                    <div class="trip-budget-category__heading">
+                      <img src="/trip-planner/assets/icons/ticket.svg" alt="" aria-hidden="true" />
+                      <span>{String(item.label ?? budgetCategoryLabel(item.category))}</span>
+                    </div>
+                    <strong>{formatBudgetItem(item as Record<string, unknown>)}</strong>
+                    <small>{budgetCategoryLabel(item.category)} · {item.certainty === "estimate" ? "Estimativa" : "Referência registrada"}</small>
+                  </article>
+                );
+              })}
             </div>
           </section>
         )}
-
-
         </Fragment>
         <Fragment slot="diagnostics">
           <p class="trip-facts__note" data-testid="visa-migration-gap">A sinalização de visto na abertura aguarda a migração dos requisitos documentais para dados estruturados; a informação legada não é lida pelo renderer Astro.</p>
@@ -373,3 +373,5 @@ const transportModeLabel = (value?: string) => ({
     )}
   </div>
 </BaseLayout>
+
+

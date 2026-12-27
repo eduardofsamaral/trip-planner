@@ -74,7 +74,7 @@ class PublicBudgetAndResearchNotesTests(unittest.TestCase):
         self.assertIn("R$ 37.200–54.000", egypt_budget)
         self.assertIn("contingência de 10%", egypt_budget)
         self.assertIn("Não inclui:", egypt_budget)
-        self.assertIn("pernoite em Abu Simbel", egypt_budget)
+        self.assertIn("noite em Abu Simbel", egypt_budget)
         for phrase in ("Referência de planejamento:", "Escopo incluído:", "Fora desta estimativa:"):
             self.assertNotIn(phrase, egypt_budget)
             self.assertIn(phrase, internal_content(egypt_source))

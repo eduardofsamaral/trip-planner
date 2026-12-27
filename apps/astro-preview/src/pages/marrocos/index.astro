@@ -117,7 +117,7 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
               <div class="trip-timeline__header"><div><p class="trip-timeline__eyebrow">{day.kind === "transit" ? "Deslocamento" : day.kind === "excursion" ? "Excursão" : day.kind === "rest" ? "Margem / adaptação" : "Dia em base"}</p><h3>{day.title}</h3></div></div>
               {day.summary && <p>{day.summary}</p>}
               {day.entries.map((entry) => <p class="trip-timeline__period"><strong>{entry.title}</strong>{entry.notes ? " · " + entry.notes : ""}</p>)}
-              {day.overnightPlace && <p class="trip-timeline__period-label">Pernoite: {day.overnightPlace.name}</p>}
+              {day.overnightPlace && <p class="trip-timeline__period-label">Noite em: {day.overnightPlace.name}</p>}
             </div>
           </li>
         ))}
