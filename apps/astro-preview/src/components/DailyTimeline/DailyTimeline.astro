@@ -13,8 +13,8 @@ const mobilityLegend = (day: Props["days"][number]) => day.entries
 const mobilityIcon = (label: string) => /voo|aéreo/i.test(label) ? "✈️" : /barco|barca|philae/i.test(label) ? "⛵" : /ônibus|excursão/i.test(label) ? "🚌" : /motorista|carro|transfer/i.test(label) ? "🚐" : "🚶";
 const overnightProgress = (day: Props["days"][number]) => {
   if (!day.overnightPlace) return undefined;
-  const nights = days.filter((candidate) => candidate.overnightPlace?.id === day.overnightPlace?.id);
-  const currentNight = nights.findIndex((candidate) => candidate.id === day.id) + 1;
+  const nights = days.filter((candidate) => candidate.overnightPlace?.name === day.overnightPlace?.name);
+  const currentNight = nights.findIndex((candidate) => candidate === day) + 1;
   return currentNight > 0 ? { place: day.overnightPlace.name, current: currentNight, total: nights.length } : undefined;
 };
 ---
