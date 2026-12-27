@@ -33,7 +33,7 @@ describe("Morocco structured publication aggregate", () => {
     expect(cityEditorial.every((record) => typeof (record.sections as Record<string, unknown>)?.profile === "string")).toBe(true);
     expect(cityEditorial.every((record) => typeof (record.sections as Record<string, unknown>)?.arrival_and_mobility === "string")).toBe(true);
     expect(cityEditorial.every((record) => Array.isArray((record.sections as Record<string, unknown>)?.local_transport) && ((record.sections as Record<string, unknown>).local_transport as unknown[]).length > 0)).toBe(true);
-    expect(records.filter((record) => record.type === "Evidence")).toHaveLength(21);
+    expect(records.filter((record) => record.type === "Evidence")).toHaveLength(19);
     expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(16);
     expect(records.filter((record) => record.type === "FoodEditorial")).toHaveLength(2);
     expect(records.filter((record) => record.type === "RestaurantEditorial")).toHaveLength(1);

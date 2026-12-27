@@ -8,7 +8,7 @@ permalink: /metodo/poc-marrocos-publicacao-estruturada/
 
 **Estado:** primeiro lote estruturado; validação de CI e paridade ainda pendentes  
 **Roteiro-fonte:** `trips/marrocos.md`  
-**SHA-256 da fonte:** `806f31f9297084c5a0d428afdaa4b86628f50f0fcc9804bc5f1afb59e3836833`  
+**SHA-256 da fonte:** `646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710`  
 **Main de referência:** `c038bd4b84e7e38732cf2c4fcf429a67f4181713aae40a165a757170cb125d7a`
 
 ## Conteúdo estruturado
@@ -20,7 +20,7 @@ permalink: /metodo/poc-marrocos-publicacao-estruturada/
 - 20 atividades tipadas, ligadas aos dias por referências estáveis.
 - 23 fichas editoriais migradas: 4 cidades (incluindo perfil, chegada/circulação e transporte local), 16 atrações, 2 experiências gastronômicas e 1 restaurante.
 - 25 ativos e usos de mídia com texto alternativo, créditos e licenças quando presentes na fonte.
-- 21 evidências de visitação e preços e 13 itens de orçamento, incluindo o total preliminar de R$ 31.600–41.500 para duas pessoas.
+- 19 evidências de visitação e preços e 13 itens de orçamento, incluindo o total preliminar de R$ 31.600–41.500 para duas pessoas.
 
 ## Publication Plan
 
