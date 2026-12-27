@@ -139,6 +139,15 @@ records:
       - https://egymonuments.gov.eg/archaeological-sites/giza-plateau/
       - https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf
     notes: A última entrada não está informada separadamente de forma inequívoca; não planejar chegada perto do fechamento e reconfirmar horários e regras antes da visita.
+  - id: egypt-2027:budget:trip-total
+    type: BudgetItem
+    label: Orçamento total estimado para duas pessoas (inclui contingência de 10%)
+    amount_min: 37200
+    amount_max: 54000
+    currency: BRL
+    cost_scope: per_group
+    certainty: estimate
+    category: trip_total
   - id: egypt-2027:budget:giza-general-admission
     type: BudgetItem
     label: Entrada geral no Planalto de Gizé · adulto estrangeiro

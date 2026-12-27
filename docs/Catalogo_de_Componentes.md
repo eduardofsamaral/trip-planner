@@ -102,12 +102,13 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 
 ### 1.3 Componentes informativos
 
-#### TripFact — fato geral da viagem
-- **Natureza:** componente visual específico do domínio TripFacts.
-- **Estado e referência:** implementado em _includes/trip/trip-fact.html.
-- **Finalidade/contexto:** apresentar duração, noites, cidades-base, período e origem/retorno na síntese de uma viagem.
-- **Estrutura e hierarquia:** rótulo, valor e nota opcional à esquerda; ícone semântico à direita; caixa informativa compacta.
-- **Dados e variações:** rótulo e valor obrigatórios; nota e ícone opcionais. Não recebe valores financeiros globais.
+#### SummaryChips — síntese da viagem
+- **Natureza:** composição compacta de quatro chips simples na abertura do roteiro.
+- **Finalidade/contexto:** apresentar, imediatamente após a descrição, período, noites efetivamente planejadas, quantidade de estadias e orçamento total estimado.
+- **Estrutura e hierarquia:** chips em fluxo horizontal com quebra responsiva; não há card, painel ou superfície envolvendo o conjunto. Cada chip contém apenas o dado e, quando útil, seu rótulo.
+- **Ordem fixa:** Período → Noites → Hospedagens → Orçamento.
+- **Dados:** período usa início e término; noites somam pernoites dos grupos de estadia; hospedagens conta os grupos de pernoite planejados; orçamento usa o registro canônico de total, com moeda explícita e escopo do grupo.
+- **Apresentação:** textos curtos, por exemplo “13 noites”, “4 hospedagens” e “R$ 37.200–54.000 · casal”. Não duplicar TripFact, FinancialIndicator, duração em dias, cidades-base ou origem/retorno nessa faixa.
 - **Tokens:** texto, superfície, borda, raio, tipografia, espaçamento e ícone.
 - **Responsividade/acessibilidade:** quebra de texto sem clipping; nome acessível com rótulo e valor; ícone decorativo.
 - **Relações:** composto pelo TripFacts; não é variante de Indicator.
