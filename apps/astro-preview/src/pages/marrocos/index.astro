@@ -79,7 +79,7 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
             </div>
             <h3>{group.title}</h3>
             <p>{group.notes}</p>
-            {group.groupType === "itinerary_circuit" && <ol class="trip-circuit-stages">{circuitStages.map((stage) => <li><strong>{stage.from.name} → {stage.to.name}</strong><span>{stage.notes}</span></li>)}</ol>}
+            {group.groupType === "itinerary_circuit" && <ol class="trip-circuit-stages">{circuitStages.map((stage) => <li><strong>{stage.from.name} → {stage.to.name}</strong><span> — {stage.notes}</span></li>)}</ol>}
           </article>
         ))}
       </div>
