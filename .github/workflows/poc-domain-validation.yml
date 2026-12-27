@@ -40,3 +40,13 @@ jobs:
 
       - name: Validate schemas and run tests
         run: npm test
+
+      - name: Generate Egypt canonical artifacts
+        run: npm run migrate:egypt
+
+      - name: Upload generated Egypt artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: egypt-canonical-artifacts
+          path: ../../data/trips/egito/
+          if-no-files-found: error
