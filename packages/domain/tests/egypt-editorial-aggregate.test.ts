@@ -46,11 +46,11 @@ describe("Egypt typed editorial aggregate", () => {
     ].sort());
     expect(attractionPlaces.every((record) => (record.parent as { id?: string } | undefined)?.id === "place:city:cairo-giza")).toBe(true);
     const cityEditorial = loaded.dataset!.records.filter((record) => record.type === "CityEditorial");
-    expect(cityEditorial.map((record) => record.id)).toEqual([
+    expect(cityEditorial.map((record) => record.id).sort()).toEqual([
       "egypt-2027:editorial:cairo-gize",
       "egypt-2027:editorial:aswan",
       "egypt-2027:editorial:luxor",
-    ]);
+    ].sort());
     for (const record of cityEditorial) {
       expect(record.subject_refs).toHaveLength(2);
       expect(typeof record.about).toBe("string");

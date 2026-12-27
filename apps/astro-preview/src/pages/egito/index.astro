@@ -21,7 +21,7 @@ const cityBasePanels = bases.map((base) => {
     Array.isArray(item.subject_refs) && item.subject_refs.some((ref) => ref.type === "VisitGroup" && ref.id === base.id)
   ) ?? cityEditorialItems.find((item) =>
     Array.isArray(item.subject_refs) && item.subject_refs.some((ref) => ref.type === "Place" && ref.id === basePlaceId)
-  );
+  ) ?? cityEditorialItems.find((item) => item.title === base.title);
   const attractions = attractionItems.filter((item) => {
     const refs = Array.isArray(item.subject_refs) ? item.subject_refs : [];
     const activityIds = refs.filter((ref) => ref.type === "Activity").map((ref) => ref.id);
