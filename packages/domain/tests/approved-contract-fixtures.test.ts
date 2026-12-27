@@ -24,7 +24,7 @@ const entry = (sequence:number,type:string,id:string) => ({sequence,item_ref:ref
 const manifestSchema=validators.get("https://trip-planner.local/schemas/trip-manifest.schema.json");
 const manifest = {schema_version:"0.1.0",trip_id:"egypt",title:"Egito",planning_status:"research",site_visibility:"public",origin:ref("Place","place:airport:rec","shared"),destination:ref("Place","place:country:egypt","shared"),return:ref("Place","place:airport:rec","shared")};
 
-describe("24 synthetic contract fixtures — schema layer and explicit semantic deferrals", () => {
+describe("25 synthetic contract fixtures — schema layer and explicit semantic deferrals", () => {
   it("01 attraction editorial with Place and Activity",()=>expect(domain("editorial-content")?.(attraction)).toBe(true));
   it("02 editorial without canonical subject",()=>expect(domain("editorial-content")?.({...attraction,subject_refs:[]})).toBe(false));
   it("03 editorial with incompatible subject type",()=>expect(domain("editorial-content")?.({...attraction,subject_refs:[ref("Restaurant","egypt:restaurant:x")]})).toBe(false));
@@ -33,6 +33,11 @@ describe("24 synthetic contract fixtures — schema layer and explicit semantic 
   it("06 valid budget range",()=>expect(domain("budget-item")?.(budget(18,24))).toBe(true));
   it("07 inverted range is structurally accepted and awaits semantic validation",()=>expect(domain("budget-item")?.(budget(24,18))).toBe(true));
   it("08 different currencies remain distinct; no total is calculated by schema",()=>expect([budget(10,12),{...budget(20,24),currency:"USD"}].map(x=>x.currency)).toEqual(["EGP","USD"]));
+  it("accepts a TripBudgetSummary with typed included and optional BudgetItem references", () => {
+    const summary = { id:"egypt:budget-summary:main", type:"TripBudgetSummary", party_size:2, duration_days:16, duration_nights:13, base_currency:"BRL", status:"incomplete", contingency_percent:10, included_item_refs:[ref("BudgetItem","egypt:budget:ticket")], optional_item_refs:[], missing_categories:["international_airfare"] };
+    expect(domain("trip-budget-summary")?.(summary)).toBe(true);
+    expect(domain("trip-budget-summary")?.({...summary,status:"complete"})).toBe(false);
+  });
   it("09 official emergency contact with Evidence and verification date",()=>expect(domain("emergency-contact")?.(contact)).toBe(true));
   it("10 official emergency contact without Evidence or verification date",()=>expect(domain("emergency-contact")?.({...contact,source_refs:undefined,verification_date:undefined})).toBe(false));
   it("11 excursion with one destination",()=>expect(domain("excursion")?.(excursion([ref("Place","place:site:abu-simbel","shared")]))).toBe(true));

@@ -1,5 +1,5 @@
-/* Budget panel — component presentation. Semantic values come from the shared DS. */
-.trip-page--egypt [data-template-section="budget"] .trip-budget-panel {
+/* Budget component — all presentation is scoped to this component. */
+.budget .trip-budget-panel {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
   gap: var(--ds-semantic-space-md);
@@ -10,7 +10,7 @@
   background: var(--ds-semantic-color-surface-soft);
 }
 
-.trip-page--egypt [data-template-section="budget"] .trip-budget-total {
+.budget .trip-budget-total {
   grid-column: 1 / -1;
   display: grid;
   gap: var(--ds-semantic-space-xs);
@@ -18,7 +18,7 @@
   border-bottom: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
 }
 
-.trip-page--egypt [data-template-section="budget"] .trip-budget-total > span {
+.budget .trip-budget-total > span {
   color: var(--ds-semantic-color-accent-strong);
   font-size: var(--ds-semantic-font-size-sm);
   font-weight: var(--ds-semantic-font-weight-extrabold);
@@ -26,21 +26,29 @@
   line-height: var(--ds-semantic-line-height-compact);
 }
 
-.trip-page--egypt [data-template-section="budget"] .trip-budget-total > strong {
+.budget .trip-budget-total > strong {
   color: var(--ds-semantic-color-text-primary);
   font-size: var(--ds-semantic-font-size-heading-chapter);
   line-height: var(--ds-semantic-line-height-tight);
   font-variant-numeric: tabular-nums;
 }
 
-.trip-page--egypt [data-template-section="budget"] .trip-budget-total > small,
-.trip-page--egypt [data-template-section="budget"] .trip-budget-category > small {
+.budget .trip-budget-total > small,
+.budget .trip-budget-category > small {
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-sm);
   line-height: var(--ds-semantic-line-height-body);
 }
 
-.trip-page--egypt [data-template-section="budget"] .trip-budget-category {
+.budget .trip-budget-currency-totals {
+  display: grid;
+  gap: var(--ds-semantic-space-2xs);
+  margin-top: var(--ds-semantic-space-sm);
+}
+
+.budget .trip-budget-currency-totals p { margin: 0; }
+
+.budget .trip-budget-category {
   display: grid;
   align-content: start;
   gap: var(--ds-semantic-space-sm);
@@ -52,14 +60,14 @@
   background: var(--ds-semantic-color-surface-card);
 }
 
-.trip-page--egypt [data-template-section="budget"] .trip-budget-category__heading {
+.budget .trip-budget-category__heading {
   display: flex;
   align-items: flex-start;
   gap: var(--ds-semantic-space-sm);
   min-width: 0;
 }
 
-.trip-page--egypt [data-template-section="budget"] .trip-budget-category__heading img {
+.budget .trip-budget-category__heading img {
   flex: 0 0 var(--ds-semantic-space-xl);
   width: var(--ds-semantic-space-xl);
   height: var(--ds-semantic-space-xl);
@@ -67,7 +75,7 @@
   object-fit: contain;
 }
 
-.trip-page--egypt [data-template-section="budget"] .trip-budget-category__heading span {
+.budget .trip-budget-category__heading span {
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-md);
   font-weight: var(--ds-semantic-font-weight-semibold);
@@ -75,7 +83,7 @@
   overflow-wrap: anywhere;
 }
 
-.trip-page--egypt [data-template-section="budget"] .trip-budget-category > strong {
+.budget .trip-budget-category > strong {
   color: var(--ds-semantic-color-text-primary);
   font-size: var(--ds-semantic-font-size-lg);
   font-weight: var(--ds-semantic-font-weight-bold);
@@ -85,12 +93,10 @@
 }
 
 @media (max-width: 680px) {
-  .trip-page--egypt [data-template-section="budget"] .trip-budget-panel {
+  .budget .trip-budget-panel {
     grid-template-columns: minmax(0, 1fr);
     padding: var(--ds-semantic-space-md);
   }
 
-  .trip-page--egypt [data-template-section="budget"] .trip-budget-total {
-    grid-column: auto;
-  }
+  .budget .trip-budget-total { grid-column: auto; }
 }
