@@ -8,9 +8,9 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page).toHaveTitle(/Egito — Preview Astro/);
   await expect(page.getByRole("heading", { name: "Egito", level: 1 })).toBeVisible();
   await expect(page.getByTestId("preview-status")).toContainText("Preview parcial");
-  await expect(page.getByTestId("preview-status")).toContainText("15 unidades editoriais públicas aguardam");
-  await expect(page.getByTestId("editorial-content")).toHaveCount(0);
-  await expect(page.getByTestId("editorial-validation-preview")).toBeVisible();
+  await expect(page.getByTestId("preview-status")).toContainText("15 fichas editoriais migradas são exibidas");
+  await expect(page.getByTestId("editorial-content")).toBeVisible();
+  await expect(page.getByTestId("editorial-validation-preview")).toHaveCount(0);
 
   await expect(page.locator(".site-header")).toBeVisible();
   await expect(page.locator(".site-title")).toHaveText("Atlas Pessoal de Viagens");
@@ -41,7 +41,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.getByRole("heading", { name: "Orçamento" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Contexto das cidades" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Atrações e experiências" })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Fichas em validação — não publicáveis" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Atrações e experiências" })).toBeVisible();
   await expect(page.locator(".editorial-card, .site-shell, .topbar")).toHaveCount(0);
 
   const bodyText = await page.locator("body").innerText();
