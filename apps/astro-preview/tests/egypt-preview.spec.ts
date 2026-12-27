@@ -57,6 +57,8 @@ test("renders canonical Egypt data using the existing site design system", async
   await page.getByRole("tab", { name: "Aswan" }).click();
   await expect(page.locator("#city-base-panel-aswan")).toBeVisible();
   await expect(page.locator("#city-base-panel-aswan .city-editorial-context")).toContainText("Núbia");
+  await expect(page.getByTestId("editorial-group-CityEditorial")).toHaveCount(3);
+  await expect(page.locator(".editorial-group-CityEditorial .editorial-group-CityEditorial")).toHaveCount(0);
   await expect(page.locator("#city-base-panel-aswan .city-editorial-context")).toHaveCount(1);
   await expect(page.locator("#city-base-panel-aswan").getByRole("heading", { name: "Sobre a cidade", exact: true })).toHaveCount(1);
   await expect(page.locator("#city-base-panel-aswan .city-editorial-context").locator("p")).toHaveCount(1);
