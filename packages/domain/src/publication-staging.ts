@@ -112,25 +112,29 @@ export function stageMarkedPublication(
   const source = parsed.raw;
   const byteLength = new TextEncoder().encode(source).length;
   const bodyStart = parsed.frontMatter?.location.end.byteOffset ?? 0;
+  const targetOffsets = new Set<number>([
+    bodyStart,
+    byteLength,
+    ...markers.flatMap((marker) => [marker.startByteOffset, marker.endByteOffset]),
+  ]);
+  const offsetLocations = new Map<number, { index: number; line: number }>();
+  const encoder = new TextEncoder();
+  let byteOffset = 0;
+  let charIndex = 0;
+  let line = 1;
+  for (const character of source) {
+    if (targetOffsets.has(byteOffset)) offsetLocations.set(byteOffset, { index: charIndex, line });
+    byteOffset += encoder.encode(character).length;
+    charIndex += character.length;
+    if (character === "\n") line += 1;
+  }
+  if (targetOffsets.has(byteOffset)) offsetLocations.set(byteOffset, { index: charIndex, line });
 
-  const charIndexAtByteOffset = (target: number): number | undefined => {
-    let bytes = 0;
-    let index = 0;
-    for (const character of source) {
-      if (bytes === target) return index;
-      const nextBytes = new TextEncoder().encode(character).length;
-      if (bytes + nextBytes > target) return undefined;
-      bytes += nextBytes;
-      index += character.length;
-    }
-    return bytes === target ? index : undefined;
-  };
+  const charIndexAtByteOffset = (offset: number): number | undefined =>
+    offsetLocations.get(offset)?.index;
 
-  const lineAtByteOffset = (offset: number): number => {
-    const index = charIndexAtByteOffset(offset);
-    if (index === undefined) return 1;
-    return source.slice(0, index).split("\n").length;
-  };
+  const lineAtByteOffset = (offset: number): number =>
+    offsetLocations.get(offset)?.line ?? 1;
 
   const makeRange = (start: number, end: number): PublicationSourceRange => ({
     startByteOffset: start,
