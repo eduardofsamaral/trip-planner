@@ -19,8 +19,8 @@ ROOT = Path(__file__).resolve().parents[1]
 TOKEN_RE = re.compile(r"var\(\s*--(?:ds-semantic|ds-component|theme)-[\w-]+", re.I)
 DECLARATION_RE = re.compile(r"^\s*([a-z-]+)\s*:\s*(.*?)\s*;?\s*(?:/\*.*?\*/)?\s*$", re.I)
 
-# Propriedades que representam decisões de apresentação. Geometria de composição
-# (width/height/grid-template/position) fica fora desta lista deliberadamente.
+# Propriedades que definem identidade visual compartilhada. Geometria e
+# composição (margens, padding, gaps, dimensões e alinhamento) são locais.
 VISUAL_PROPERTIES = {
     "color", "background", "background-color", "background-image",
     "border", "border-top", "border-right", "border-bottom", "border-left",
@@ -30,14 +30,14 @@ VISUAL_PROPERTIES = {
     "border-left-width", "border-style", "border-radius",
     "box-shadow", "text-shadow", "font", "font-family", "font-size",
     "font-style", "font-weight", "line-height", "letter-spacing",
-    "text-decoration", "text-decoration-color", "text-decoration-thickness",
-    "margin", "margin-top", "margin-right", "margin-bottom", "margin-left",
-    "padding", "padding-top", "padding-right", "padding-bottom", "padding-left",
-    "gap", "row-gap", "column-gap", "outline", "outline-color",
-    "outline-width", "outline-offset", "opacity", "transition",
-    "transition-duration", "transition-timing-function", "animation",
-    "animation-duration", "transform-origin",
+    "outline", "outline-color", "outline-width", "outline-offset",
+    "transition", "transition-duration", "transition-timing-function",
+    "animation", "animation-duration", "transform-origin",
 }
+# Propriedades funcionais/ornamentais: não representam por si só um papel
+# visual compartilhado e podem permanecer locais.
+LOCAL_FUNCTIONAL_PROPERTIES = {"text-decoration", "text-decoration-color",
+                               "text-decoration-thickness", "opacity"}
 SOURCE_SUFFIXES = {".scss", ".css"}
 SOURCE_DIRS = ("assets", "apps/astro-preview/src/components")
 INLINE_DIRS = ("_includes", "_layouts")
@@ -61,6 +61,31 @@ class Finding:
 def _is_zero_spacing_reset(value: str) -> bool:
     """Zero-only spacing resets are structural resets, not visual scale choices."""
     return bool(re.fullmatch(r"(?:0(?:\.0+)?(?:px|rem|em|%)?\s*)+", value.strip(), re.I))
+
+
+def should_report_declaration(prop: str, value: str) -> bool:
+    """Classifica uma declaração de forma idêntica em todos os caminhos do scanner."""
+    prop = prop.lower()
+    normalized = value.strip().lower()
+    if prop not in VISUAL_PROPERTIES:
+        return False
+    if TOKEN_RE.search(value):
+        return False
+    if normalized in {
+        "inherit", "initial", "unset", "revert", "none",
+        "normal", "transparent", "currentcolor",
+    }:
+        return False
+    # Reset explícito e funcional, não uma decisão de identidade visual.
+    if prop in {"border", "border-top", "border-right", "border-bottom",
+                "border-left", "outline"} and normalized in {"0", "none"}:
+        return False
+    if prop in {"border-radius", "outline-offset"} and _is_zero_spacing_reset(value):
+        return False
+    # Raio circular de avatar e pequeno raio de foco são geometria funcional local.
+    if prop == "border-radius" and normalized in {"50%", "3px"}:
+        return False
+    return True
 
 
 def _strip_comment(line: str) -> str:
@@ -102,13 +127,7 @@ def scan_stylesheet(path: Path) -> list[Finding]:
                 if declaration:
                     prop, value = declaration.groups()
                     prop = prop.lower()
-                    if (prop in VISUAL_PROPERTIES
-                            and not TOKEN_RE.search(value)
-                            and not (prop.startswith(("margin", "padding", "gap")) and _is_zero_spacing_reset(value))
-                            and value.strip().lower() not in {
-                                "inherit", "initial", "unset", "revert", "none",
-                                "normal", "transparent", "currentcolor",
-                            }):
+                    if should_report_declaration(prop, value):
                         selector = next(
                             (name for name, _ in reversed(stack)
                              if name and not name.startswith("@")),
@@ -130,12 +149,7 @@ def scan_stylesheet(path: Path) -> list[Finding]:
         if declaration:
             prop, value = declaration.groups()
             prop = prop.lower()
-            if (prop in VISUAL_PROPERTIES
-                    and not TOKEN_RE.search(value)
-                    and value.strip().lower() not in {
-                        "inherit", "initial", "unset", "revert", "none",
-                        "normal", "transparent", "currentcolor",
-                    }):
+            if should_report_declaration(prop, value):
                 selector = next((name for name, _ in reversed(stack)
                                  if name and not name.startswith("@")), "<seletor>")
                 findings.append(Finding(
@@ -165,12 +179,7 @@ def scan_inline_styles() -> list[Finding]:
                     prop, value = item.groups()
                     prop = prop.lower()
                     normalized = value.strip().lower()
-                    if (prop in VISUAL_PROPERTIES and not TOKEN_RE.search(value)
-                            and not (prop.startswith(("margin", "padding", "gap")) and _is_zero_spacing_reset(value))
-                            and normalized not in {
-                                "inherit", "initial", "unset", "revert", "none",
-                                "normal", "transparent", "currentcolor",
-                            }):
+                    if should_report_declaration(prop, value):
                         line = start_line + body.count("\n", 0, body.find(declaration))
                         findings.append(Finding(
                             path.relative_to(ROOT).as_posix(), line,

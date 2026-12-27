@@ -409,4 +409,17 @@ Critérios obrigatórios para uma exceção nova:
 5. Definir como validar contraste, estados e responsividade quando aplicável.
 6. Reavaliar a exceção quando surgir um segundo consumidor com a mesma intenção.
 
+
+### 9.1 Critério operacional da fiscalização CSS
+
+A fiscalização automatizada distingue identidade visual de composição local:
+
+- **Exigir tokens:** cores e superfícies, tipografia recorrente, bordas e raios compartilhados, sombras, foco e movimento.
+- **Permitir valores locais:** margens, paddings, gaps e demais dimensões/alinhamentos de composição. A repetição de uma mesma intenção em componentes independentes deve motivar avaliação de token, não tokenização automática.
+- **Permitir propriedades funcionais/ornamentais locais:** decoração textual e opacidade pontual, desde que não estejam implementando um papel visual compartilhado.
+- **Permitir resets neutros:** por exemplo, borda/contorno removidos e valores geométricos zero. Esses resets não definem uma linguagem visual.
+- **Manter bloqueio para valores visuais literais:** uma cor, família/tamanho/peso tipográfico, borda colorida, raio, sombra ou estado visual novo sem token continua sendo ocorrência a corrigir ou justificar formalmente.
+
+O script de validação deve aplicar a mesma função de classificação a declarações terminadas por ponto e vírgula e a declarações sem ponto e vírgula. Testes devem cobrir resultados positivos e negativos para cada classe. A classificação automatizada não substitui a revisão humana da intenção visual nem autoriza exceções genéricas para propriedades de identidade visual.
+
 A arquitetura de tokens é independente do formato de autoria e do mecanismo de publicação. HTML, Liquid, Markdown, Astro ou outro renderer não são fonte normativa dos valores visuais: a implementação visual e os contratos do Design System devem poder ser preservados quando a camada de publicação mudar.
