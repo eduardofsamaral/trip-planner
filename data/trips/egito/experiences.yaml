@@ -1,0 +1,23 @@
+schema_version: 0.1.0
+trip_id: egypt-2027
+records:
+  - id: egypt-2027:food-experience:koshari
+    type: FoodExperience
+    name: Koshari (كشري)
+    description: Prato egípcio substancial que combina arroz, lentilhas, massa, grão-de-bico, molho de tomate, cebola frita e tempero de alho e vinagre.
+    ingredients:
+      - Arroz
+      - Lentilhas
+      - Massa
+      - Grão-de-bico
+      - Molho de tomate
+      - Cebola frita
+      - Alho
+      - Vinagre
+    allergens:
+      - Trigo/glúten (massa)
+    where_to_find:
+      - scope: trip
+        type: Restaurant
+        id: egypt-2027:restaurant:koshary-abou-tarek
+    meal_period: any

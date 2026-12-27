@@ -1,0 +1,17 @@
+schema_version: 0.1.0
+records:
+  - id: place:country:brazil
+    type: Place
+    name: Brasil
+    place_type: country
+    country_code: BR
+  - id: place:country:egypt
+    type: Place
+    name: Egito
+    place_type: country
+    country_code: EG
+  - id: place:country:morocco
+    type: Place
+    name: Marrocos
+    place_type: country
+    country_code: MA
