@@ -1,0 +1,178 @@
+import type { DomainDataset, DomainRecord } from "./semantic-validation.js";
+
+export type PublicationUnitStatus = "migrated" | "pending" | "excluded";
+export type PublicationVisibility = "public" | "internal";
+export type EditorialRecordType =
+  | "CityEditorial"
+  | "AttractionEditorial"
+  | "FoodEditorial"
+  | "RestaurantEditorial"
+  | "StayEditorial";
+
+export interface PublicationReference {
+  scope: "shared" | "trip";
+  type: string;
+  id: string;
+}
+
+export interface PublicationSourceLocator {
+  path: string;
+  heading: string;
+  sha256?: string;
+}
+
+export interface PublicationUnit {
+  id: string;
+  kind: "editorial_record";
+  visibility: PublicationVisibility;
+  status: PublicationUnitStatus;
+  reference?: PublicationReference;
+  source?: PublicationSourceLocator;
+  exclusion_reason?: string;
+}
+
+export interface PublicationSection {
+  id: string;
+  title: string;
+  sequence: number;
+  content_type: EditorialRecordType;
+  units: PublicationUnit[];
+}
+
+export interface PublicationPlan {
+  schema_version: string;
+  trip_id: string;
+  inventory_status: "complete" | "incomplete";
+  inventory_note?: string;
+  sections: PublicationSection[];
+}
+
+export interface PublicationPlanIssue {
+  code: string;
+  message: string;
+  path: string;
+}
+
+export interface PublicationPlanValidation {
+  issues: PublicationPlanIssue[];
+  editorialItems: DomainRecord[];
+  previewItems: DomainRecord[];
+  coverage: {
+    inventoryStatus: PublicationPlan["inventory_status"];
+    publicUnitCount: number;
+    migratedUnitCount: number;
+    pendingUnitCount: number;
+    excludedUnitCount: number;
+    internalUnitCount: number;
+  };
+  sections: PublicationSection[];
+}
+
+const isRecord = (value: unknown): value is Record<string, unknown> =>
+  typeof value === "object" && value !== null && !Array.isArray(value);
+
+const keyOf = (reference: PublicationReference) =>
+  `${reference.scope}:${reference.type}:${reference.id}`;
+
+const keyOfRecord = (record: DomainRecord) =>
+  `${String(record.scope)}:${String(record.type)}:${String(record.id)}`;
+
+/**
+ * Resolves a publication plan against the canonical dataset. Markdown
+ * provenance is retained as a locator only; no source text is read here.
+ */
+export function validatePublicationPlan(
+  plan: PublicationPlan,
+  dataset: DomainDataset,
+): PublicationPlanValidation {
+  const issues: PublicationPlanIssue[] = [];
+  const allRecords = [...(dataset.sharedRecords ?? []), ...dataset.records];
+  const recordIndex = new Map(allRecords.map((record) => [keyOfRecord(record as unknown as PublicationReference), record]));
+  const sectionIds = new Set<string>();
+  const sectionSequences = new Set<number>();
+  const unitIds = new Set<string>();
+  const usedReferences = new Set<string>();
+  const editorialItems: DomainRecord[] = [];
+  const previewItems: DomainRecord[] = [];
+  const coverage = {
+    inventoryStatus: plan.inventory_status,
+    publicUnitCount: 0,
+    migratedUnitCount: 0,
+    pendingUnitCount: 0,
+    excludedUnitCount: 0,
+    internalUnitCount: 0,
+  };
+
+  if (plan.trip_id !== dataset.manifest.trip_id) {
+    issues.push({ code: "publication-plan-trip-mismatch", message: "O plano de publicação pertence a outra viagem.", path: "trip_id" });
+  }
+
+  const orderedSections = [...plan.sections].sort((a, b) => a.sequence - b.sequence);
+  for (let index = 0; index < orderedSections.length; index += 1) {
+    const section = orderedSections[index]!;
+    const sectionPath = `sections[${section.id}]`;
+    if (sectionIds.has(section.id)) {
+      issues.push({ code: "publication-section-id-duplicate", message: "ID de seção duplicado.", path: sectionPath });
+    }
+    sectionIds.add(section.id);
+    if (sectionSequences.has(section.sequence)) {
+      issues.push({ code: "publication-section-sequence-duplicate", message: "Sequência de seção duplicada.", path: sectionPath });
+    }
+    sectionSequences.add(section.sequence);
+
+    for (const unit of section.units) {
+      const unitPath = `${sectionPath}.units[${unit.id}]`;
+      if (unitIds.has(unit.id)) {
+        issues.push({ code: "publication-unit-id-duplicate", message: "ID de unidade duplicado no plano.", path: unitPath });
+      }
+      unitIds.add(unit.id);
+
+      if (unit.visibility === "internal") {
+        coverage.internalUnitCount += 1;
+        continue;
+      }
+
+      coverage.publicUnitCount += 1;
+      if (unit.status === "excluded") {
+        coverage.excludedUnitCount += 1;
+        if (!unit.exclusion_reason?.trim()) {
+          issues.push({ code: "publication-exclusion-reason-required", message: "Unidade excluída precisa de justificativa.", path: unitPath });
+        }
+        continue;
+      }
+      if (unit.status === "pending") coverage.pendingUnitCount += 1;
+      if (unit.status === "migrated") coverage.migratedUnitCount += 1;
+
+      if (unit.status === "migrated" && !unit.reference) {
+        issues.push({ code: "publication-reference-required", message: "Unidade migrada precisa de referência tipada.", path: unitPath });
+        continue;
+      }
+      if (!unit.reference) continue;
+
+      const referenceKey = keyOf(unit.reference);
+      if (usedReferences.has(referenceKey)) {
+        issues.push({ code: "publication-reference-duplicate", message: "Um mesmo registro não pode ser publicado por mais de uma unidade.", path: unitPath });
+        continue;
+      }
+      usedReferences.add(referenceKey);
+
+      const record = recordIndex.get(referenceKey);
+      if (!record) {
+        issues.push({ code: "publication-reference-unresolved", message: "A referência tipada não foi encontrada no dataset.", path: unitPath });
+        continue;
+      }
+      if (record.type !== section.content_type || unit.reference.type !== section.content_type) {
+        issues.push({ code: "publication-section-type-mismatch", message: "O tipo da referência não corresponde à família editorial da seção.", path: unitPath });
+        continue;
+      }
+      if (unit.status === "migrated") editorialItems.push(record);
+      if (unit.status === "pending") previewItems.push(record);
+    }
+  }
+
+  if (coverage.inventoryStatus === "complete" && coverage.pendingUnitCount > 0) {
+    issues.push({ code: "publication-inventory-incomplete", message: "O inventário não pode ser completo enquanto houver unidades públicas pendentes.", path: "inventory_status" });
+  }
+
+  return { issues, editorialItems, previewItems, coverage, sections: orderedSections };
+}
