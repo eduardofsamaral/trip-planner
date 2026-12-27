@@ -112,3 +112,87 @@ records:
     caption: Fachada histórica do Koshary Abou Tarek · registro de 2007
     alt: Fachada histórica do Koshary Abou Tarek, registro de 2007
     visibility: public
+
+  - id: egypt-2027:evidence:giza-plateau-admission
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:giza-plateau
+    claim: A tabela oficial de ingressos consultada lista EGP 700 por adulto estrangeiro para entrada geral no Planalto de Gizé e EGP 1.000 adicionais para entrada no interior da Pirâmide de Quéops; o bilhete geral não inclui o interior das pirâmides.
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf
+      - https://egymonuments.gov.eg/archaeological-sites/giza-plateau/
+    notes: Valores reproduzidos da referência oficial registrada na fonte legada. Não representam cotação para a data da viagem; reconfirmar no portal oficial antes da visita. O adicional de Quéops é opcional e separado da entrada geral.
+  - id: egypt-2027:evidence:giza-plateau-hours
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:giza-plateau
+    claim: O Ministério do Turismo e Antiguidades e a tabela oficial consultada indicam funcionamento diário das 07h às 17h.
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://egymonuments.gov.eg/archaeological-sites/giza-plateau/
+      - https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf
+    notes: A última entrada não está informada separadamente de forma inequívoca; não planejar chegada perto do fechamento e reconfirmar horários e regras antes da visita.
+  - id: egypt-2027:budget:giza-general-admission
+    type: BudgetItem
+    label: Entrada geral no Planalto de Gizé · adulto estrangeiro
+    amount_min: 700
+    amount_max: 700
+    currency: EGP
+    cost_scope: per_person
+    certainty: fact
+    category: attraction_admission
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:attraction:giza-plateau
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:giza-plateau-admission
+  - id: egypt-2027:budget:great-pyramid-khufu-interior
+    type: BudgetItem
+    label: Adicional opcional · interior da Pirâmide de Quéops
+    amount_min: 1000
+    amount_max: 1000
+    currency: EGP
+    cost_scope: per_person
+    certainty: fact
+    category: optional_attraction_admission
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:attraction:pyramids-giza
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:giza-plateau-admission
+  - id: egypt-2027:media-asset:giza-plateau-experience
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/GizaPyramids.jpg?width=1600
+    media_type: image
+    credit: Abhishek Vijay · CC BY-SA 4.0
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:GizaPyramids.jpg
+    alt_default: As pirâmides de Quéops, Quéfren e Miquerinos no planalto de Gizé
+  - id: egypt-2027:media-usage:giza-plateau-experience
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: egypt-2027:media-asset:giza-plateau-experience
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:giza-plateau
+    role: hero
+    position: 0
+    caption: Pirâmides de Gizé vistas do planalto
+    alt: As pirâmides de Quéops, Quéfren e Miquerinos no planalto de Gizé
+    visibility: public
