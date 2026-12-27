@@ -117,6 +117,42 @@ sections:
     sequence: 5
     content_type: StayEditorial
     units:
+      - id: steigenberger-cairo-initial
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: StayEditorial, id: egypt-2027:editorial:steigenberger-el-tahrir-initial }
+        source: { path: trips/egito.md, heading: "Planejamento transversal > Hospedagem > Cairo inicial", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
+      - id: hapi-aswan
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: StayEditorial, id: egypt-2027:editorial:hapi-hotel }
+        source: { path: trips/egito.md, heading: "Planejamento transversal > Hospedagem > Aswan > Hapi Hotel", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
+      - id: basma-aswan
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: StayEditorial, id: egypt-2027:editorial:basma-hotel-aswan }
+        source: { path: trips/egito.md, heading: "Planejamento transversal > Hospedagem > Aswan > Basma Hotel", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
+      - id: aracan-luxor
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: StayEditorial, id: egypt-2027:editorial:aracan-eatabe-luxor }
+        source: { path: trips/egito.md, heading: "Planejamento transversal > Hospedagem > Luxor > Aracan Eatabe", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
+      - id: iberotel-luxor
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: StayEditorial, id: egypt-2027:editorial:iberotel-luxor }
+        source: { path: trips/egito.md, heading: "Planejamento transversal > Hospedagem > Luxor > Iberotel Luxor", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
+      - id: steigenberger-cairo-final
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: StayEditorial, id: egypt-2027:editorial:steigenberger-el-tahrir-final }
+        source: { path: trips/egito.md, heading: "Planejamento transversal > Hospedagem > Cairo final", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
       - id: obelisk-nile-hotel
         kind: editorial_record
         visibility: public
