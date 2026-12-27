@@ -124,7 +124,6 @@ const transportModeLabel = (value?: string) => ({
         <p>O manifesto não autoriza a exposição pública do conteúdo.</p>
       </main>
     ) : (
-    ) : (
       <TripPageTemplate pageClass="trip-page--egypt" testId="egypt-preview">
         <Fragment slot="opening">
         <section class="trip-hero" aria-labelledby="trip-title">
@@ -192,7 +191,7 @@ const transportModeLabel = (value?: string) => ({
                     <div class="trip-city-chapter__topline"><p class="trip-city-chapter__eyebrow">Cidade-base · {String(index + 1).padStart(2, "0")}</p><span class="trip-city-chapter__nights">{base.overnightCount ?? 0} pernoites</span></div>
                     <div class="trip-city-chapter__identity"><div class="trip-city-chapter__copy"><h3>{base.title}</h3><p>{base.notes}</p></div></div>
                   </header>
-                  {base.editorialItems.length > 0 && <EditorialSections items={base.editorialItems} media={media as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => ["city-context", "attractions", "gastronomy", "restaurants", "accommodation"].includes(section.id))} compactCityHeader={true} />}
+                  {base.editorialItems.length > 0 && <div data-testid="editorial-content"><EditorialSections items={base.editorialItems} media={media as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => ["city-context", "attractions", "gastronomy", "restaurants", "accommodation"].includes(section.id))} compactCityHeader={true} /></div>}
                   {base.dayTrips.length > 0 && <section class="day-trip-overview" aria-label={`Bate-voltas a partir de ${base.title}`}><h4>Bate-voltas e excursões</h4><div class="day-trip-overview__grid">{base.dayTrips.map((tripGroup) => <article class="day-trip-overview__card" data-testid="day-trip-card"><h5>{tripGroup.title}</h5><p>{tripGroup.notes}</p><span class="day-trip-overview__route">{tripGroup.places.map((place) => place.name).join(" · ")}</span></article>)}</div></section>}
                 </section>
               );
@@ -311,8 +310,8 @@ const transportModeLabel = (value?: string) => ({
 
         </Fragment>
         <Fragment slot="diagnostics">
-        {editorialPreviewItems.length > 0 && (
           <p class="trip-facts__note" data-testid="visa-migration-gap">A sinalização de visto na abertura aguarda a migração dos requisitos documentais para dados estruturados; a informação legada não é lida pelo renderer Astro.</p>
+        {editorialPreviewItems.length > 0 && (
           <section class="trip-route editorial-coverage" aria-labelledby="editorial-preview-title" data-testid="editorial-validation-preview">
             <div class="catalog-heading"><div><h2 id="editorial-preview-title">Fichas em validação — não publicáveis</h2><p>As fichas abaixo são exibidas somente neste ambiente técnico para inspeção. Continuam pendentes no Publication Plan e não integram o conteúdo público.</p></div></div>
             <EditorialSections items={editorialPreviewItems as Array<Record<string, any>>} media={media as Array<Record<string, any>>} sections={publicationPlan.sections} />
