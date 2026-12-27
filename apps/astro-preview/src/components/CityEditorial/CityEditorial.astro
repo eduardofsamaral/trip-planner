@@ -1,0 +1,6 @@
+---
+interface Props { item: Record<string, any>; compact?: boolean; title: string; titleFor: (key: string) => string; plainLines: (value: unknown) => string[]; detailEntries: (value: Record<string, unknown>, excluded?: string[]) => [string, unknown][]; }
+const { item, compact = false, title, titleFor, plainLines, detailEntries } = Astro.props;
+const citySections = detailEntries(item.sections ?? {}, ["context"]);
+---
+<section class="trip-route" aria-label={title} data-testid="editorial-group-CityEditorial"><div class="catalog-heading"><div><h2>{title}</h2></div></div><article>{!compact && <header class="trip-city-chapter"><div class="trip-city-chapter__topline"><p class="trip-city-chapter__eyebrow">Cidade-base</p></div><div class="trip-city-chapter__identity"><div class="trip-city-chapter__copy"><h3>{item.title}</h3></div></div></header>}<div class="trip-city-section__editorial city-editorial-context">{item.about && <p>{item.about}</p>}{citySections.map(([key, value]) => <section class="info-section"><h5 class="info-section__title">{titleFor(key)}</h5><div class="info-section__content">{Array.isArray(value) ? <ul>{plainLines(value).map((line) => <li>{line}</li>)}</ul> : plainLines(value).map((line) => <p>{line}</p>)}</div></section>)}</div></article></section>

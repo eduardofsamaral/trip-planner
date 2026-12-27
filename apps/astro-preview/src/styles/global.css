@@ -39,4 +39,3 @@ h1, h2, h3 {
   line-height: var(--ds-semantic-line-height-tight);
 }
 ::selection { color: var(--ds-semantic-color-text-on-accent); background: var(--ds-semantic-color-accent); }
-@import "./preview-components.css";
