@@ -83,6 +83,14 @@ describe("Egypt typed editorial aggregate", () => {
     expect(publication.dayPlans).toHaveLength(16);
     expect(publication.dayPlans.map((item) => item.dayNumber)).toEqual(Array.from({ length: 16 }, (_, index) => index + 1));
   }, 20000);
+  it("keeps the Astro loader independent from Markdown parsing and legacy publication markers", () => {
+    const loader = read("apps/astro-preview/src/lib/egypt.ts");
+    expect(loader).not.toContain("trips/egito.md");
+    expect(loader).not.toContain("parseHybridSource");
+    expect(loader).not.toContain("stageMarkedPublication");
+    expect(loader).toContain("data/trips/egito/publication.yaml");
+  });
+
   it("reports PUBLIC-01 as partially structured, not fully structured", () => {
     const traceability = JSON.parse(read("data/trips/egito/editorial-traceability.json")) as {
       source: { sha256: string };
