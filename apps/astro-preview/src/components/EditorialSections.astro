@@ -24,7 +24,7 @@ const classificationLabel = (value: unknown) => ({
   must_see: "Imperdível",
   recommended: "Recomendada",
   complementary: "Complementar",
-}[String(value)] ?? "");
+} as Record<string, string>)[String(value)] ?? "";
 const titleForSection = (key: string) => ({
   heritage: "Contexto histórico",
   experiences: "Experiência",
@@ -52,7 +52,7 @@ const titleForSection = (key: string) => ({
   advantages: "Vantagens",
   limitations: "Limitações",
   price_and_conditions: "Preço e condições",
-}[key] ?? key.replaceAll("_", " "));
+} as Record<string, string>)[key] ?? key.replaceAll("_", " "));
 const renderValue = (value: unknown) => {
   if (typeof value === "string") return value;
   if (Array.isArray(value)) return value.filter((item) => typeof item === "string").join(" ");
