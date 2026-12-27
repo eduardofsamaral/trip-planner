@@ -1,7 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 
-test("renders canonical Egypt data and makes partial publication explicit", async ({ page }) => {
+test("renders canonical Egypt data using the existing site design system", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 1000 });
   await page.goto("egito/");
 
@@ -10,24 +10,35 @@ test("renders canonical Egypt data and makes partial publication explicit", asyn
   await expect(page.getByTestId("preview-status")).toContainText("Preview parcial");
   await expect(page.getByTestId("preview-status")).toContainText("5 blocos da fonte");
   await expect(page.getByTestId("editorial-content")).toBeVisible();
+
+  await expect(page.locator(".site-header")).toBeVisible();
+  await expect(page.locator(".site-title")).toHaveText("Atlas Pessoal de Viagens");
+  await expect(page.locator('link[href="/trip-planner/preview/assets/main.css"]')).toHaveCount(1);
+  const pageBackground = await page.locator("body").evaluate((element) => getComputedStyle(element).backgroundColor);
+  expect(pageBackground).toBe("rgb(247, 246, 242)");
+
+  await expect(page.locator(".experience-card")).toHaveCount(9);
+  await expect(page.locator(".trip-city-chapter")).toHaveCount(6);
+  await expect(page.locator(".food-card")).toHaveCount(1);
+  await expect(page.locator(".restaurant-card")).toHaveCount(1);
+  await expect(page.locator(".stay-card")).toHaveCount(1);
   await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(9);
-  await expect(page.getByTestId("editorial-card-CityEditorial")).toHaveCount(3);
   await expect(page.getByTestId("editorial-card-FoodEditorial")).toHaveCount(1);
   await expect(page.getByTestId("editorial-card-RestaurantEditorial")).toHaveCount(1);
   await expect(page.getByTestId("editorial-card-StayEditorial")).toHaveCount(1);
-  await expect(page.getByTestId("base-card")).toHaveCount(3);
   await expect(page.getByTestId("day-trip-card")).toHaveCount(3);
   await expect(page.getByTestId("day-card")).toHaveCount(16);
-  await expect(page.locator(".activity-detail")).toHaveCount(16);
-  await expect(page.getByText("Atração", { exact: true }).first()).toBeVisible();
-  await expect(page.locator(".activity-tags").filter({ hasText: "Transporte" }).first()).toContainText("Aéreo");
-  await expect(page.locator(".activity-tags").filter({ hasText: "Ônibus" }).first()).toBeVisible();
+  await expect(page.locator(".trip-timeline__period")).toHaveCount(16);
+  await expect(page.locator(".trip-timeline__period-label").filter({ hasText: "Aéreo" }).first()).toBeVisible();
+  await expect(page.locator(".trip-timeline__period-label").filter({ hasText: "Ônibus" }).first()).toBeVisible();
+
   await expect(page.getByRole("heading", { name: "O percurso", exact: true })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Cidades-base" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Calendário da viagem" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Orçamento" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Atrações e experiências" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Conciliação editorial pendente" })).toBeVisible();
+  await expect(page.locator(".editorial-card, .site-shell, .topbar")).toHaveCount(0);
 
   const bodyText = await page.locator("body").innerText();
   expect(bodyText).not.toContain("PUBLIC:START");
