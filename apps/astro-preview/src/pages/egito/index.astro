@@ -361,7 +361,7 @@ const transportModeLabel = (value?: string) => ({
 
         </Fragment>
         <Fragment slot="budget">
-        {publishedBudgetItems.length === 5 && budget && (
+        {publishedBudgetItems.length > 0 && budgetSummary && (
           <section class="trip-route" aria-labelledby="budget-title" data-testid="budget-section">
             <div class="catalog-heading"><div><h2 id="budget-title">Orçamento detalhado</h2><p>Resumo calculado a partir dos itens canônicos incluídos no escopo. Valores preservam moedas, quantidades e evidências; itens opcionais ficam separados.</p></div></div>
             <div class="trip-budget-panel">
