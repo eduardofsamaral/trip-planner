@@ -8,7 +8,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page).toHaveTitle(/Egito — Preview Astro/);
   await expect(page.getByRole("heading", { name: "Egito", level: 1 })).toBeVisible();
   await expect(page.getByTestId("preview-status")).toContainText("Preview parcial");
-  await expect(page.getByTestId("preview-status")).toContainText("15 fichas editoriais migradas são exibidas");
+  await expect(page.getByTestId("preview-status")).toContainText("21 fichas editoriais migradas são exibidas");
   await expect(page.getByRole("tabpanel", { name: "Cairo/Gizé" }).getByTestId("editorial-content")).toBeVisible();
   await expect(page.getByText("Gastronomia egípcia").first()).toBeVisible();
   await expect(page.getByText("Downtown Cairo · Cairo, Egito").first()).toBeVisible();
@@ -64,11 +64,11 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".trip-bases .trip-transfer")).toHaveCount(4);
   await expect(page.locator(".food-card")).toHaveCount(1);
   await expect(page.locator(".restaurant-card")).toHaveCount(1);
-  await expect(page.locator(".stay-card")).toHaveCount(1);
+  await expect(page.locator(".stay-card")).toHaveCount(7);
   await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(9);
   await expect(page.getByTestId("editorial-card-FoodEditorial")).toHaveCount(1);
   await expect(page.getByTestId("editorial-card-RestaurantEditorial")).toHaveCount(1);
-  await expect(page.getByTestId("editorial-card-StayEditorial")).toHaveCount(1);
+  await expect(page.getByTestId("editorial-card-StayEditorial")).toHaveCount(7);
   await expect(page.getByTestId("day-trip-card")).toHaveCount(3);
   await expect(page.getByTestId("day-card")).toHaveCount(16);
   await expect(page.locator(".trip-timeline__period")).toHaveCount(16);

@@ -84,6 +84,20 @@ Uma exigência documental publicada por uma plataforma ou propriedade não deve 
 - A pendência documental de uma propriedade não invalida a análise territorial. Prosseguir com bairros, micro-localização, serviços, caminhabilidade e logística sem alterar a região recomendada por causa de um hotel específico.
 - Se a informação disponível se referir apenas a residentes ou cidadãos egípcios, registrar esse escopo e não transportar a restrição para hóspedes estrangeiros.
 
+
+### Dados mínimos de planejamento — propriedades candidatas
+
+A entrega deve permitir comparar e recomendar hospedagens mesmo quando nenhuma propriedade esteja reservada ou com disponibilidade confirmada. Para cada candidata relevante, registrar:
+- nome e identidade da propriedade, cidade-base e bairro/região;
+- endereço/localização ou referência territorial verificável e tempos reais de acesso aos polos do roteiro;
+- vantagens concretas, limitações, adequação aos requisitos eliminatórios e eventuais riscos;
+- modalidade, tipo de unidade, configuração de camas e condição de banheiro privativo, quando verificáveis;
+- preço observado ou faixa de referência, datas e ocupação da amostra, moeda, total de noites, impostos/taxas, política de pagamento e cancelamento quando disponíveis;
+- evidência, fonte, data de consulta e estado da informação;
+- classificação comparativa e recomendação fundamentada, mantendo alternativas úteis e explicando exclusões.
+
+Distinguir orientação territorial, propriedade candidata, preço observado, disponibilidade apresentada e confirmação direta. A falta de disponibilidade para as datas ou de cotação exata não apaga uma candidata territorialmente relevante; registrar a limitação e manter a referência com o grau de confiança correto. Não declarar shortlist final se requisitos eliminatórios não estiverem verificados. Não exigir disponibilidade nem reserva para concluir a análise territorial ou a migração.
+
 ## 4. Análise de bairros e regiões
 
 Considerar, conforme a cidade:
