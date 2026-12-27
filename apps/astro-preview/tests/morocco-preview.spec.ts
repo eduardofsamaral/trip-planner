@@ -35,6 +35,30 @@ test("renders Morocco from structured aggregates with bases, circuit and editori
   await expect(page.locator(".restaurant-card")).toHaveCount(1);
   await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(16);
   await expect(page.getByTestId("editorial-card-FoodEditorial")).toHaveCount(2);
+  const foodCarousel = page.getByTestId("food-carousel");
+  await expect(foodCarousel).toHaveAttribute("role", "region");
+  await expect(foodCarousel).toHaveAttribute("aria-roledescription", "carrossel");
+  const foodCarouselLayout = await foodCarousel.evaluate((element) => {
+    const cards = Array.from(element.querySelectorAll(".food-card")) as HTMLElement[];
+    const first = cards[0];
+    const second = cards[1];
+    const viewport = element.getBoundingClientRect();
+    const next = second.getBoundingClientRect();
+    return {
+      overflow: element.scrollWidth > element.clientWidth,
+      scrollbar: getComputedStyle(element).scrollbarWidth,
+      firstWidth: first.getBoundingClientRect().width,
+      imageFirst: first.firstElementChild?.classList.contains("food-card__photo"),
+      titleAfterImage: first.querySelector(".food-card__body")?.firstElementChild?.classList.contains("food-card__header"),
+      nextItemPeeks: next.left < viewport.right && next.right > viewport.right,
+    };
+  });
+  expect(foodCarouselLayout.overflow).toBe(true);
+  expect(foodCarouselLayout.scrollbar).toBe("none");
+  expect(foodCarouselLayout.firstWidth).toBeLessThan(400);
+  expect(foodCarouselLayout.imageFirst).toBe(true);
+  expect(foodCarouselLayout.titleAfterImage).toBe(true);
+  expect(foodCarouselLayout.nextItemPeeks).toBe(true);
   await expect(page.getByText("Gastronomia marroquina").first()).toBeVisible();
   await expect(page.getByText("Jemaa el-Fna · Marrakech, Marrocos").first()).toBeVisible();
   await expect(page.getByTestId("editorial-card-RestaurantEditorial")).toHaveCount(1);
