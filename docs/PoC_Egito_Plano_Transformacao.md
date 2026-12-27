@@ -273,3 +273,19 @@ Os testes de round-trip referem-se à serialização do dataset canônico, não 
 | Integração editorial/publicação | Equivalência funcional e visual com a implementação atual | Não iniciada |
 
 **Conclusão:** a fundação de contratos, identidade, armazenamento, parser e isolamento de CI está integrada. O adaptador semântico e a proveniência por campo estão integrados (#410/#411). A robustez do front matter YAML está integrada (#412); a cobertura sintética das 22 famílias está integrada (#413/#414). A auditoria inicial de campos está documentada na PR #415: 228 propriedades de primeiro nível, 180 presentes, 48 opcionais ausentes e 68 caminhos de destino mapeados. Esses números não equivalem a paridade com a fonte; ainda faltam cenários condicionais, separação automatizada entre extraído/pré-preenchido/derivado/ausente e round-trip/dry-run. A revisão da fonte real permanece um gate separado, dependente de autorização explícita. Nenhum arquivo real será convertido ou alterado nesta etapa.
+
+
+## 8. Checkpoint — mapa dos cinco blocos PUBLIC após o preview isolado (27/12/2026)
+
+- PR #422 foi integrada à `main` em `1d641830505dd6aae8dfe871049500cd5df6b6b2e53648298f51007c21dff145`. O preview Astro isolado consome dataset canônico, parser, staging e adaptador de composição; não altera Jekyll/GitHub Pages nem executa HTML/Liquid legado.
+- Os workflows da PR #422 passaram: Astro isolated preview (Astro Check sem erros/avisos, build e Playwright 3/3), PoC domain validation, testes gerais e Skills governance. O workflow pós-merge da main concluiu com sucesso.
+- O corpo de `data/trips/egito/editorial-source.md` foi comparado byte a byte com o corpo de `trips/egito.md` após o front matter (215.571 caracteres). A fonte original continua protegida e inalterada.
+- Os cinco blocos PUBLIC estão localizados nas linhas 520–1900, 1963–2013, 2017–2144, 2146–2274 e 2349–2464 de `trips/egito.md`; o bloco INTERNAL permanece fora da publicação.
+- Novo documento `docs/PoC_Egito_Mapa_Publicacao_Editorial.md` v0.1 associa os cinco blocos aos grupos EG-001–EG-037 e classifica o destino de cada família como dado canônico, ficha editorial tipada, narrativa, evidência ou metadado de publicação.
+- PUBLIC-01 concentra as famílias City, Attraction, Food, Restaurant e Stay. PUBLIC-02 contém a tabela de ingressos; PUBLIC-03 o calendário, mapas e transportes; PUBLIC-04 orçamento e comparativo sazonal; PUBLIC-05 preparação, segurança, contatos e fontes.
+- A presença de um bloco PUBLIC não implica que todo o seu conteúdo deva virar entidade. Narrativas contextuais permanecem editoriais; links de mapas não criam entidade Map; visto não cria entidade Visa; alternativas não viram trechos ou reservas; totais agregados não são calculados sem contrato.
+- Nenhum registro real foi convertido ou persistido nesta etapa. Nenhum schema, componente, roteiro, site ou deploy foi alterado.
+
+### Próximo gate
+
+Iniciar a transformação controlada de PUBLIC-01 por um recorte pequeno e representativo, com matriz por ocorrência e proveniência para CityEditorial, AttractionEditorial, FoodEditorial, RestaurantEditorial e StayEditorial. Primeiro executar em memória/dry-run e validar referências, schemas e conteúdo; só propor persistência após revisão de paridade. Não migrar os cinco blocos de uma só vez e não alterar a fonte legada.
