@@ -139,6 +139,9 @@ jobs:
 
       - name: Incorporar preview ao site em rota isolada
         run: |
+          # A action do Jekyll gera _site dentro de um container e pode deixar
+          # o diretório pertencendo a root. Retome a propriedade antes da cópia.
+          sudo chown -R "$(id -u):$(id -g)" _site
           mkdir -p _site/preview
           cp -R apps/astro-preview/dist/. _site/preview/
 
