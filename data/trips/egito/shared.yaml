@@ -32,7 +32,9 @@ records:
     type: Place
     name: Cairo/Gizé
     place_type: city
-    coordinates: { latitude: 29.9792, longitude: 31.1342 }
+    coordinates:
+      latitude: 29.9792
+      longitude: 31.1342
     country_code: EG
     parent:
       scope: shared
@@ -42,7 +44,9 @@ records:
     type: Place
     name: Aswan
     place_type: city
-    coordinates: { latitude: 24.0889, longitude: 32.8998 }
+    coordinates:
+      latitude: 24.0889
+      longitude: 32.8998
     country_code: EG
     parent:
       scope: shared
@@ -52,7 +56,9 @@ records:
     type: Place
     name: Luxor
     place_type: city
-    coordinates: { latitude: 25.6872, longitude: 32.6396 }
+    coordinates:
+      latitude: 25.6872
+      longitude: 32.6396
     country_code: EG
     parent:
       scope: shared
@@ -108,7 +114,9 @@ records:
     name: Abu Simbel
     place_type: attraction
     country_code: EG
-    coordinates: { latitude: 22.3372, longitude: 31.6258 }
+    coordinates:
+      latitude: 22.3372
+      longitude: 31.6258
     parent:
       scope: shared
       type: Place

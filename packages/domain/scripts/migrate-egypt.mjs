@@ -18,8 +18,9 @@ const dateIso = (value) => {
   const match = typeof value === 'string' && value.match(/^(\d{2})\/(\d{2})\/(\d{4})$/);
   return match ? match[3] + '-' + match[2] + '-' + match[1] : undefined;
 };
-const place = (id, name, placeType, countryCode, parent) => ({
+const place = (id, name, placeType, countryCode, parent, coordinates) => ({
   scope: 'shared', id, type: 'Place', name, place_type: placeType,
+  ...(coordinates ? { coordinates } : {}),
   ...(countryCode ? { country_code: countryCode } : {}),
   ...(parent ? { parent } : {}),
 });
@@ -45,21 +46,26 @@ function convert(raw) {
   const transfers = must(fm.transfers, 'transfers');
   const gallery = must(fm.gallery, 'gallery');
   if (![bases, days, transfers, gallery].every(Array.isArray)) throw new Error('Estrutura do front matter incompatível.');
+  const coordinatesFor = (name) => {
+    const point = (Array.isArray(fm.map?.points) ? fm.map.points : []).find((item) => item.name === name);
+    if (!point || !Number.isFinite(point.lat) || !Number.isFinite(point.lon)) return undefined;
+    return { latitude: point.lat, longitude: point.lon };
+  };
 
   const sharedRecords = [
     place('place:country:brazil', 'Brasil', 'country', 'BR'),
     place('place:country:egypt', 'Egito', 'country', 'EG'),
     place('place:city:recife', 'Recife', 'city', 'BR', shared('Place', 'place:country:brazil')),
     place('place:airport:rec', 'Aeroporto Internacional do Recife/Guararapes (REC)', 'airport', 'BR', shared('Place', 'place:city:recife')),
-    place('place:city:cairo-giza', 'Cairo/Gizé', 'city', 'EG', shared('Place', 'place:country:egypt')),
-    place('place:city:aswan', 'Aswan', 'city', 'EG', shared('Place', 'place:country:egypt')),
-    place('place:city:luxor', 'Luxor', 'city', 'EG', shared('Place', 'place:country:egypt')),
+    place('place:city:cairo-giza', 'Cairo/Gizé', 'city', 'EG', shared('Place', 'place:country:egypt'), coordinatesFor('Cairo/Gizé')),
+    place('place:city:aswan', 'Aswan', 'city', 'EG', shared('Place', 'place:country:egypt'), coordinatesFor('Aswan')),
+    place('place:city:luxor', 'Luxor', 'city', 'EG', shared('Place', 'place:country:egypt'), coordinatesFor('Luxor')),
     place('place:attraction:pyramids-giza', 'Pirâmides de Gizé', 'attraction', 'EG', shared('Place', 'place:city:cairo-giza')),
     place('place:attraction:giza-plateau', 'Planalto de Gizé', 'attraction', 'EG', shared('Place', 'place:city:cairo-giza')),
     place('place:attraction:great-sphinx', 'Grande Esfinge de Gizé', 'attraction', 'EG', shared('Place', 'place:city:cairo-giza')),
     place('place:attraction:grand-egyptian-museum', 'Grande Museu Egípcio', 'attraction', 'EG', shared('Place', 'place:city:cairo-giza')),
     place('place:attraction:karnak-temple', 'Templo de Karnak', 'attraction', 'EG', shared('Place', 'place:city:luxor')),
-    place('place:attraction:abu-simbel', 'Abu Simbel', 'attraction', 'EG', shared('Place', 'place:country:egypt')),
+    place('place:attraction:abu-simbel', 'Abu Simbel', 'attraction', 'EG', shared('Place', 'place:country:egypt'), coordinatesFor('Abu Simbel')),
     place('place:attraction:philae-temple', 'Templo de Philae', 'attraction', 'EG', shared('Place', 'place:city:aswan')),
   ];
   const cities = {
