@@ -841,6 +841,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 .trip-map { min-height: 390px; overflow: hidden; border: 1px solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-lg); background: #e9e7df; z-index: 0; }
 .trip-map__fallback { padding: 1.25rem; color: var(--ds-semantic-color-text-secondary); }
 .trip-bases {
+  width: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -848,7 +849,8 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   margin-top: .85rem;
 }
 .trip-base {
-  width: min(100%, 480px);
+  width: 100%;
+  max-width: 480px;
   min-width: 0;
   padding: 1rem;
   border: 1px solid var(--ds-semantic-color-border-subtle);
@@ -857,7 +859,8 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 }
 .trip-transfer {
   display: flex;
-  width: min(100%, 480px);
+  width: 100%;
+  max-width: 480px;
   min-width: 0;
   flex-direction: column;
   align-items: center;
@@ -948,7 +951,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   .trip-gallery__item { min-height: 150px; }
   .trip-facts__grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
   .trip-bases { gap: .35rem; }
-  .trip-base, .trip-transfer { width: min(100%, 480px); }
+  .trip-base, .trip-transfer { width: 100%; max-width: 480px; }
   .trip-transfer__detail { max-width: 20ch; }
 }
 @media (max-width: 520px) {
