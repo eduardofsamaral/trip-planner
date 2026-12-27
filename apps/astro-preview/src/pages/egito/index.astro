@@ -3,7 +3,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import { loadEgyptPreview } from "../../lib/egypt.js";
 import EditorialSections from "../../components/EditorialSections.astro";
 import TripPageTemplate from "../../components/TripPageTemplate.astro";
-import IntercityRoute from "../../components/IntercityRoute.astro";
+import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro";
 
 const { document, publicationPlan } = loadEgyptPreview();
 const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, editorialPreviewItems, media, coverage, places } = document;
