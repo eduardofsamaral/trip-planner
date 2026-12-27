@@ -61,19 +61,30 @@ describe("Egypt committed canonical artifacts", () => {
     expect(loaded.dataset?.records.filter((record) => record.type === "DayPlan")).toHaveLength(16);
     expect(loaded.dataset?.records.filter((record) => record.type === "TransportLeg")).toHaveLength(2);
     const budgetItems = loaded.dataset?.records.filter((record) => record.type === "BudgetItem") ?? [];
-    expect(budgetItems.filter((record) => record.id === "egypt-2027:budget:trip-total")).toHaveLength(1);
+    const summaries = loaded.dataset?.records.filter((record) => record.type === "TripBudgetSummary") ?? [];
+    expect(summaries).toHaveLength(1);
+    const summary = summaries[0]!;
+    expect(summary.status).toBe("complete");
+    expect(summary.amount_min).toBe(37222);
+    expect(summary.amount_max).toBe(53832);
+    expect(summary.party_size).toBe(2);
     const publishedBudgetIds = [
-      "egypt-2027:budget:trip-total",
-      "egypt-2027:budget:giza-plateau-admission",
-      "egypt-2027:budget:khufu-pyramid-admission",
-      "egypt-2027:budget:saqqara-combined-admission",
-      "egypt-2027:budget:valley-of-kings-admission",
+      ...((summary.included_item_refs as Array<{ id: string }>).map((reference) => reference.id)),
+      ...((summary.optional_item_refs as Array<{ id: string }>).map((reference) => reference.id)),
     ];
-    expect(budgetItems.filter((record) => publishedBudgetIds.includes(record.id))).toHaveLength(5);
-    expect(budgetItems.filter((record) => publishedBudgetIds.includes(record.id)).map((record) => record.id).sort()).toEqual([...publishedBudgetIds].sort());
-    for (const item of budgetItems.filter((record) => publishedBudgetIds.includes(record.id) && record.category !== "trip_total")) {
-      expect(item.currency).toBe("EGP");
-      expect(item.cost_scope).toBe("per_person");
+    expect(publishedBudgetIds).toHaveLength(20);
+    expect(new Set(publishedBudgetIds).size).toBe(20);
+    expect(budgetItems.filter((record) => publishedBudgetIds.includes(record.id))).toHaveLength(20);
+    expect(budgetItems.some((record) => record.category === "trip_total")).toBe(false);
+    const includedItems = budgetItems.filter((record) =>
+      (summary.included_item_refs as Array<{ id: string }>).some((reference) => reference.id === record.id),
+    );
+    expect(includedItems.map((item) => item.category)).toEqual(expect.arrayContaining([
+      "international_airfare", "accommodation", "meals", "domestic_transport",
+      "excursions", "attraction_admission", "visa", "travel_insurance", "other_expenses",
+    ]));
+    for (const item of budgetItems.filter((record) => publishedBudgetIds.includes(record.id))) {
+      expect(item.quantity).toBe(item.cost_scope === "per_person" ? 2 : 1);
       expect(item.evidence_refs).toEqual(expect.arrayContaining([expect.objectContaining({ scope: "trip", type: "Evidence" })]));
     }
   });

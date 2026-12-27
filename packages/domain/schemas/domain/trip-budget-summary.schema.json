@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trip-planner.local/schemas/domain/trip-budget-summary.schema.json",
+  "title": "TripBudgetSummary",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "type",
+    "party_size",
+    "duration_days",
+    "duration_nights",
+    "base_currency",
+    "status",
+    "contingency_percent",
+    "included_item_refs",
+    "optional_item_refs",
+    "missing_categories"
+  ],
+  "properties": {
+    "id": {
+      "$ref": "../common/id.schema.json"
+    },
+    "type": {
+      "const": "TripBudgetSummary"
+    },
+    "party_size": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "duration_days": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "duration_nights": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "base_currency": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    },
+    "status": {
+      "enum": [
+        "incomplete",
+        "complete"
+      ]
+    },
+    "contingency_percent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "amount_min": {
+      "type": "number",
+      "minimum": 0
+    },
+    "amount_max": {
+      "type": "number",
+      "minimum": 0
+    },
+    "included_item_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "../common/reference.schema.json"
+      },
+      "minItems": 1
+    },
+    "optional_item_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "../common/reference.schema.json"
+      }
+    },
+    "missing_categories": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "exchange_rates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "from_currency",
+          "to_currency",
+          "rate",
+          "observed_at",
+          "evidence_ref"
+        ],
+        "properties": {
+          "from_currency": {
+            "type": "string",
+            "pattern": "^[A-Z]{3}$"
+          },
+          "to_currency": {
+            "type": "string",
+            "pattern": "^[A-Z]{3}$"
+          },
+          "rate": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "observed_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "evidence_ref": {
+            "$ref": "../common/reference.schema.json"
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "complete"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "required": [
+          "amount_min",
+          "amount_max"
+        ],
+        "properties": {
+          "amount_min": {
+            "type": "number",
+            "minimum": 0
+          },
+          "amount_max": {
+            "type": "number",
+            "minimum": 0
+          },
+          "missing_categories": {
+            "maxItems": 0,
+            "type": "array"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 import type { DomainDataset, DomainRecord } from "./semantic-validation.js";
+import type { TypedReference } from "./references.js";
 import { validatePublicationPlan, type PublicationPlan } from "./publication-plan.js";
 
 export interface PublicationPlace {
@@ -88,6 +89,14 @@ export interface PublicationMedia {
   license?: string;
 }
 
+export interface PublicationBudgetCategoryTotal {
+  category: string;
+  currency: string;
+  amountMin: number;
+  amountMax: number;
+  itemCount: number;
+}
+
 export interface PublicationCompositionIssue {
   code: string;
   message: string;
@@ -108,6 +117,11 @@ export interface PublicationDocument {
   routeStages: PublicationRouteStage[];
   dayPlans: PublicationDayPlan[];
   budgetItems: DomainRecord[];
+  budgetSummary?: DomainRecord;
+  includedBudgetItems: DomainRecord[];
+  optionalBudgetItems: DomainRecord[];
+  budgetSubtotals: { currency: string; amountMin: number; amountMax: number; itemCount: number }[];
+  budgetCategoryTotals: PublicationBudgetCategoryTotal[];
   editorialItems: DomainRecord[];
   editorialPreviewItems: DomainRecord[];
   media: PublicationMedia[];
@@ -280,6 +294,11 @@ export function composePublicationDocument(
     routeStages: [] as PublicationRouteStage[],
     dayPlans: [] as PublicationDayPlan[],
     budgetItems: [] as DomainRecord[],
+    budgetSummary: undefined,
+    includedBudgetItems: [] as DomainRecord[],
+    optionalBudgetItems: [] as DomainRecord[],
+    budgetSubtotals: [] as { currency: string; amountMin: number; amountMax: number; itemCount: number }[],
+    budgetCategoryTotals: [] as PublicationBudgetCategoryTotal[],
     editorialItems: [] as DomainRecord[],
     editorialPreviewItems: [] as DomainRecord[],
     media: [] as PublicationMedia[],
@@ -358,6 +377,89 @@ export function composePublicationDocument(
   }).sort((a, b) => a.dayNumber - b.dayNumber);
 
   const budgetItems = recordsOf("BudgetItem");
+  const budgetSummary = recordsOf("TripBudgetSummary")[0];
+  const budgetItemById = new Map(budgetItems.map((item) => [item.id, item]));
+  const budgetReferences = (value: unknown) => Array.isArray(value)
+    ? value.map(asReference).filter((reference): reference is TypedReference => Boolean(reference && reference.type === "BudgetItem"))
+    : [];
+  const includedBudgetItems = budgetReferences(budgetSummary?.included_item_refs)
+    .map((reference) => budgetItemById.get(reference.id)).filter((item): item is DomainRecord => Boolean(item));
+  const optionalBudgetItems = budgetReferences(budgetSummary?.optional_item_refs)
+    .map((reference) => budgetItemById.get(reference.id)).filter((item): item is DomainRecord => Boolean(item));
+  const subtotalMap = new Map<string, { amountMin: number; amountMax: number; itemCount: number }>();
+  for (const item of includedBudgetItems) {
+    const currency = asString(item.currency);
+    const quantity = asNumber(item.quantity);
+    const amountMin = asNumber(item.amount_min);
+    const amountMax = asNumber(item.amount_max);
+    if (!currency || quantity === undefined || amountMin === undefined || amountMax === undefined) continue;
+    const current = subtotalMap.get(currency) ?? { amountMin: 0, amountMax: 0, itemCount: 0 };
+    current.amountMin += amountMin * quantity;
+    current.amountMax += amountMax * quantity;
+    current.itemCount += 1;
+    subtotalMap.set(currency, current);
+  }
+  const budgetSubtotals = [...subtotalMap.entries()]
+    .map(([currency, values]) => ({ currency, ...values }))
+    .sort((left, right) => left.currency.localeCompare(right.currency));
+
+  // The summary groups included costs into the nine editorial categories.
+  // Category values are converted to the declared base currency only when the
+  // summary supplies a dated exchange rate backed by current Evidence.
+  const baseCurrency = asString(budgetSummary?.base_currency);
+  const exchangeRates = new Map<string, number>();
+  for (const rawRate of Array.isArray(budgetSummary?.exchange_rates) ? budgetSummary.exchange_rates : []) {
+    if (!isObject(rawRate)) continue;
+    const from = asString(rawRate.from_currency);
+    const to = asString(rawRate.to_currency);
+    const rate = asNumber(rawRate.rate);
+    if (from && to && rate !== undefined && rate > 0) exchangeRates.set(from + ":" + to, rate);
+  }
+  const summaryCategoryBySource: Record<string, string> = {
+    international_airfare: "international_airfare",
+    accommodation: "accommodation",
+    meals: "meals",
+    domestic_transport: "internal_transport",
+    intercity_transport: "internal_transport",
+    local_transport: "internal_transport",
+    internal_transport: "internal_transport",
+    excursions: "excursions",
+    attraction_admission: "attractions",
+    optional_attraction_admission: "attractions",
+    attractions: "attractions",
+    visa: "visas",
+    visas: "visas",
+    travel_insurance: "travel_insurance",
+    connectivity: "other_expenses",
+    currency_conversion: "other_expenses",
+    miscellaneous: "other_expenses",
+    other_expenses: "other_expenses",
+  };
+  const categorySubtotalMap = new Map<string, { category: string; currency: string; amountMin: number; amountMax: number; itemCount: number }>();
+  for (const item of includedBudgetItems) {
+    const category = typeof item.category === "string" ? summaryCategoryBySource[item.category] : undefined;
+    const currency = asString(item.currency);
+    const quantity = asNumber(item.quantity);
+    const amountMin = asNumber(item.amount_min);
+    const amountMax = asNumber(item.amount_max);
+    if (!category || !currency || quantity === undefined || amountMin === undefined || amountMax === undefined) continue;
+    const conversionRate = currency === baseCurrency ? 1 : (baseCurrency ? exchangeRates.get(currency + ":" + baseCurrency) : undefined);
+    if (conversionRate === undefined) continue;
+    const key = category + ":" + (baseCurrency ?? currency);
+    const current = categorySubtotalMap.get(key) ?? { category, currency: baseCurrency ?? currency, amountMin: 0, amountMax: 0, itemCount: 0 };
+    current.amountMin += amountMin * quantity * conversionRate;
+    current.amountMax += amountMax * quantity * conversionRate;
+    current.itemCount += 1;
+    categorySubtotalMap.set(key, current);
+  }
+  const categoryOrder = [
+    "international_airfare", "accommodation", "meals", "internal_transport",
+    "excursions", "attractions", "visas", "travel_insurance", "other_expenses",
+  ];
+  const budgetCategoryTotals = [...categorySubtotalMap.values()].sort((left, right) =>
+    categoryOrder.indexOf(left.category) - categoryOrder.indexOf(right.category) ||
+    left.currency.localeCompare(right.currency),
+  );
   const editorialItems = planResult.editorialItems;
   const editorialPreviewItems = planResult.previewItems;
   const mediaAssets = new Map(allRecords.filter((record) => record.type === "MediaAsset").map((record) => [recordKey(record), record]));
@@ -394,6 +496,11 @@ export function composePublicationDocument(
     routeStages,
     dayPlans,
     budgetItems,
+    ...(budgetSummary ? { budgetSummary } : {}),
+    includedBudgetItems,
+    optionalBudgetItems,
+    budgetSubtotals,
+    budgetCategoryTotals,
     editorialItems,
     editorialPreviewItems,
     media,

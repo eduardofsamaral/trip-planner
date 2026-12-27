@@ -442,6 +442,82 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
     }
   }
 
+  // TripBudgetSummary defines the scope of aggregation; BudgetItem values remain unit-level.
+  const budgetSummaries = records.filter((record) => record.type === "TripBudgetSummary");
+  if (budgetSummaries.length > 1) {
+    add("budget-summary-cardinality", "blocking", "records", "A viagem pode declarar no máximo um TripBudgetSummary.");
+  }
+  for (const summary of budgetSummaries) {
+    const path = `records[${summary.id}]`;
+    const included = asArray(summary.included_item_refs);
+    const optional = asArray(summary.optional_item_refs);
+    const includedIds = included.map(asReference).filter((ref): ref is TypedReference => Boolean(ref));
+    const optionalIds = optional.map(asReference).filter((ref): ref is TypedReference => Boolean(ref));
+    if (includedIds.some((ref) => ref.type !== "BudgetItem") || optionalIds.some((ref) => ref.type !== "BudgetItem")) {
+      add("budget-summary-reference-type", "blocking", path, "TripBudgetSummary só pode referenciar BudgetItem.");
+    }
+    const includedKeys = includedIds.map((ref) => `${ref.scope}:${ref.id}`);
+    const optionalKeys = optionalIds.map((ref) => `${ref.scope}:${ref.id}`);
+    if (new Set(includedKeys).size !== includedKeys.length || new Set(optionalKeys).size !== optionalKeys.length) {
+      add("budget-summary-duplicate-reference", "blocking", path, "Uma referência de custo não pode aparecer repetida no mesmo conjunto.");
+    }
+    if (includedKeys.some((key) => optionalKeys.includes(key))) {
+      add("budget-summary-overlapping-reference", "blocking", path, "Um custo não pode ser simultaneamente incluído e opcional.");
+    }
+    for (const reference of includedIds) {
+      const item = resolveRecord(reference);
+      if (!item || item.type !== "BudgetItem") continue;
+      if (item.quantity === undefined) {
+        add("budget-summary-quantity-required", "blocking", `${path}.included_item_refs`, "Todo custo incluído no resumo precisa declarar quantity explicitamente.");
+      }
+      if (item.cost_scope === "per_person" && item.quantity !== summary.party_size) {
+        add("budget-summary-party-size-mismatch", "blocking", `${path}.included_item_refs`, "Custos por pessoa devem usar quantity igual a party_size.");
+      }
+    }
+    for (const reference of optionalIds) {
+      const item = resolveRecord(reference);
+      if (!item || item.type !== "BudgetItem") continue;
+      if (item.quantity === undefined) {
+        add("budget-summary-optional-quantity-required", "blocking", `${path}.optional_item_refs`, "Todo custo opcional precisa declarar quantity explicitamente.");
+      }
+      if (item.cost_scope === "per_person" && item.quantity !== summary.party_size) {
+        add("budget-summary-optional-party-size-mismatch", "blocking", `${path}.optional_item_refs`, "Custos opcionais por pessoa devem usar quantity igual a party_size.");
+      }
+    }
+    if (summary.status === "complete" && asArray(summary.missing_categories).length > 0) {
+      add("budget-summary-incomplete-categories", "blocking", `${path}.missing_categories`, "Resumo completo não pode declarar categorias pendentes.");
+    }
+    if (summary.status === "incomplete" && (summary.amount_min !== undefined || summary.amount_max !== undefined)) {
+      add("budget-summary-premature-total", "blocking", path, "Resumo incompleto não pode publicar um total consolidado.");
+    }
+    const exchangeRates = asArray(summary.exchange_rates).filter((rate): rate is Record<string, unknown> => typeof rate === "object" && rate !== null);
+    for (const rate of exchangeRates) {
+      const evidenceRef = asReference(rate.evidence_ref);
+      if (!evidenceRef || evidenceRef.type !== "Evidence") {
+        add("budget-summary-fx-evidence", "blocking", path, "Cada taxa cambial precisa referenciar Evidence.");
+      } else {
+        const evidence = resolveRecord(evidenceRef);
+        if (!evidence || evidence.type !== "Evidence" || evidence.status !== "current") {
+          add("budget-summary-fx-evidence-current", "blocking", path, "A taxa cambial precisa de Evidence vigente.");
+        }
+      }
+      if (rate.from_currency === rate.to_currency) {
+        add("budget-summary-fx-currency-pair", "blocking", path, "A origem e o destino da taxa cambial devem ser moedas diferentes.");
+      }
+    }
+    if (summary.status === "complete") {
+      const currencies = new Set(includedIds.map((ref) => resolveRecord(ref)?.currency).filter((value): value is string => typeof value === "string"));
+      for (const currency of currencies) {
+        if (currency !== summary.base_currency && !exchangeRates.some((rate) => rate.from_currency === currency && rate.to_currency === summary.base_currency)) {
+          add("budget-summary-fx-rate-missing", "blocking", path, `Falta taxa cambial sustentada para ${currency} → ${String(summary.base_currency)}.`);
+        }
+      }
+    }
+    if (typeof summary.amount_min === "number" && typeof summary.amount_max === "number" && summary.amount_min > summary.amount_max) {
+      add("budget-summary-range-order", "blocking", `${path}.amount_min`, "amount_min não pode ser maior que amount_max.");
+    }
+  }
+
   // Official emergency contacts must be supported by currently valid evidence.
   for (const contact of records.filter((record) => record.type === "EmergencyContact" && record.contact_kind === "official")) {
     const path = `records[${contact.id}]`;
