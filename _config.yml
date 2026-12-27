@@ -25,5 +25,8 @@ exclude:
   - node_modules
   - .git
   - .github
+  - apps/astro-preview
+  - docs/PoC_Egito_Composicao_Publicacao.md
+  - docs/PoC_Egito_Public01_Recorte.md
 
 show_excerpts: true

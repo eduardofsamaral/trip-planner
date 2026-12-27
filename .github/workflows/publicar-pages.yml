@@ -18,6 +18,9 @@ on:
       - 'scripts/prepare_public_content.py'
       - 'scripts/validate_trip_dom.py'
       - 'VERSION'
+      - 'apps/astro-preview/**'
+      - 'packages/domain/**'
+      - 'data/trips/egito/**'
   pull_request:
     branches:
       - main
@@ -34,6 +37,9 @@ on:
       - 'scripts/prepare_public_content.py'
       - 'scripts/validate_trip_dom.py'
       - 'VERSION'
+      - 'apps/astro-preview/**'
+      - 'packages/domain/**'
+      - 'data/trips/egito/**'
   workflow_dispatch:
 
 permissions:
@@ -99,6 +105,29 @@ jobs:
           Path("_data/build.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
           PY
 
+      # O preview consome os marcadores PUBLIC da fonte original. Gere-o antes
+      # do filtro de publicação, que transforma trips/*.md no workspace do CI.
+      - name: Configurar Node.js para o preview Astro
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22.23.4
+          cache: npm
+          cache-dependency-path: |
+            packages/domain/package-lock.json
+            apps/astro-preview/package-lock.json
+
+      - name: Instalar dependências do domínio
+        run: npm ci --no-audit --no-fund
+        working-directory: packages/domain
+
+      - name: Instalar dependências do preview Astro
+        run: npm ci --no-audit --no-fund
+        working-directory: apps/astro-preview
+
+      - name: Construir preview editorial do Egito
+        run: npm run build
+        working-directory: apps/astro-preview
+
       - name: Preparar conteúdo destinado à publicação
         run: python3 scripts/prepare_public_content.py
 
@@ -107,6 +136,14 @@ jobs:
         with:
           source: ./
           destination: ./_site
+
+      - name: Incorporar preview ao site em rota isolada
+        run: |
+          # A action do Jekyll gera _site dentro de um container e pode deixar
+          # o diretório pertencendo a root. Retome a propriedade antes da cópia.
+          sudo chown -R "$(id -u):$(id -g)" _site
+          mkdir -p _site/preview
+          cp -R apps/astro-preview/dist/. _site/preview/
 
       - name: Validar DOM e capítulos do Egito
         if: needs.detect-trip-changes.outputs.trips_changed == 'true'
