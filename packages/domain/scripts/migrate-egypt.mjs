@@ -216,15 +216,52 @@ function convert(raw) {
   const sharedEnvelope = { schema_version: '0.1.0', records: sharedRecords.map(({ scope, ...record }) => record) };
   const tripEnvelope = { schema_version: '0.1.0', trip_id: tripId, records: records.map(({ scope, ...record }) => record) };
 
-  const frontmatterUnits = flatten(fm).map((unit) => ({
-    ...unit, source_kind: 'frontmatter',
-    classification: /^(\/days|\/bases|\/transfers)/.test(unit.source_pointer) ? 'structured-data'
-      : /gallery|cover_/.test(unit.source_pointer) ? 'media-reference'
-      : /international_flights|visa_status/.test(unit.source_pointer) ? 'evidence-or-editorial'
-      : /facts|editorial_|budget_note|status_label/.test(unit.source_pointer) ? 'editorial-metadata'
-      : 'structured-data',
-    review_state: 'mapped-or-preserved',
-  }));
+  const targetRefsFor = (path) => {
+    let match = path.match(/^\/bases\/(\d+)/);
+    if (match) {
+      const base = bases[Number(match[1])];
+      const transit = base?.name === 'Cairo' && base?.nights === 1;
+      return base ? [trip('VisitGroup', recordId('visit-group', slug(base.name) + (transit ? '-connection' : '')))] : [];
+    }
+    match = path.match(/^\/days\/(\d+)/);
+    if (match) {
+      const day = days[Number(match[1])];
+      const number = Number(day?.day);
+      const refs = [trip('DayPlan', recordId('day', String(number).padStart(2, '0')))];
+      if (number === 7) refs.push(trip('TransportLeg', recordId('transport-leg', 'cairo-aswan')));
+      else if (number === 14) refs.push(trip('TransportLeg', recordId('transport-leg', 'luxor-cairo')));
+      else if (number === 9) refs.push(trip('Excursion', recordId('excursion', 'abu-simbel')));
+      else refs.push(trip('Activity', recordId('activity', 'day-' + String(number).padStart(2, '0'))));
+      return refs;
+    }
+    match = path.match(/^\/day_trip_summaries\/(\d+)/);
+    if (match) return [trip('VisitGroup', recordId('visit-group', 'day-trip-' + (Number(match[1]) + 1)))];
+    match = path.match(/^\/gallery\/(\d+)/);
+    if (match) {
+      const key = 'gallery-' + (Number(match[1]) + 1);
+      return [trip('MediaAsset', recordId('media-asset', key)), trip('MediaUsage', recordId('media-usage', key))];
+    }
+    if (/^\/cover_/.test(path) || path === '/cover_image') {
+      return [trip('MediaAsset', recordId('media-asset', 'cover')), trip('MediaUsage', recordId('media-usage', 'cover'))];
+    }
+    if (/^\/facts\/\d+/.test(path) && /budget/.test(path)) return [trip('BudgetItem', recordId('budget-item', 'trip-total'))];
+    if (/^\/transport_summary\/legs\/0/.test(path)) return [trip('TransportLeg', recordId('transport-leg', 'cairo-aswan'))];
+    if (/^\/transport_summary\/legs\/2/.test(path)) return [trip('TransportLeg', recordId('transport-leg', 'luxor-cairo'))];
+    if (path === '/countries/0') return [shared('Place', 'place:country:egypt')];
+    return [];
+  };
+  const frontmatterUnits = flatten(fm).map((unit) => {
+    const target_refs = targetRefsFor(unit.source_pointer);
+    return {
+      ...unit, source_kind: 'frontmatter', target_refs,
+      classification: /^(\/days|\/bases|\/transfers)/.test(unit.source_pointer) ? 'structured-data'
+        : /gallery|cover_/.test(unit.source_pointer) ? 'media-reference'
+        : /international_flights|visa_status/.test(unit.source_pointer) ? 'evidence-or-editorial'
+        : /facts|editorial_|budget_note|status_label/.test(unit.source_pointer) ? 'editorial-metadata'
+        : 'structured-data',
+      review_state: target_refs.length ? 'mapped' : 'preserved-or-pending',
+    };
+  });
   const markers = [...body.matchAll(/<!--\s*(PUBLIC|INTERNAL):(START|END)\s*-->/g)];
   const stack = [];
   for (const marker of markers) {
@@ -259,6 +296,10 @@ function convert(raw) {
       'A duração total de Abu Simbel não foi dividida em horas por sentido.',
       'Coordenadas e metadados do mapa permanecem na origem rastreada; não foram atribuídos a centroides urbanos.',
     ],
+    field_provenance: frontmatterUnits.filter((u) => u.target_refs.length > 0).map((u) => ({
+      source_pointer: u.source_pointer, target_refs: u.target_refs,
+      transform_rule: 'egypt-frontmatter-explicit-map-v1',
+    })),
     pending: frontmatterUnits.filter((u) => u.classification === 'evidence-or-editorial').map((u) => u.source_pointer),
   };
   return {
