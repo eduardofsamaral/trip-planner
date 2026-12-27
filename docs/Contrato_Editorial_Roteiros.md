@@ -154,10 +154,10 @@ A estrutura deve permitir compreender a proposta, a rota, as principais experiê
 
 ### 3.1 Agrupamentos de visita e navegação por tabs
 
-- **Cidade-base:** localidade com pernoite e função de apoio a visitas locais ou deslocamentos próximos. Cada cidade-base turística da rota-base recebe um painel próprio.
-- **Circuito itinerante:** percurso contínuo de várias etapas, normalmente com deslocamentos e pernoites sucessivos, sem uma única cidade que funcione como base para todo o conjunto. Recebe um painel próprio, no mesmo nível das cidades-base.
-- **Destino com pernoite independente:** pode receber painel próprio quando constituir uma etapa turística autônoma e relevante; uma noite técnica de conexão não vira agrupamento turístico automaticamente.
-- **Bate-volta:** destino visitado sem pernoite, apresentado no painel da cidade-base de origem.
+- **Cidade-base:** localidade com noites de hospedagem e função de apoio a visitas locais ou deslocamentos próximos. Cada cidade-base turística da rota-base recebe um painel próprio.
+- **Circuito itinerante:** percurso contínuo de várias etapas, normalmente com deslocamentos e noites sucessivas, sem uma única cidade que funcione como base para todo o conjunto. Recebe um painel próprio, no mesmo nível das cidades-base.
+- **Destino com noites independentes:** pode receber painel próprio quando constituir uma etapa turística autônoma e relevante; uma noite técnica de conexão não vira agrupamento turístico automaticamente.
+- **Bate-volta:** destino visitado sem hospedagem, apresentado no painel da cidade-base de origem.
 - **Parada de passagem:** localidade visitada durante o deslocamento entre agrupamentos; permanece associada à etapa ou trecho correspondente, sem ganhar tab própria.
 - **Conteúdo transversal:** informações aplicáveis a várias bases/circuitos ou ao percurso inteiro permanecem fora dos painéis locais, em seção compartilhada.
 
@@ -169,10 +169,10 @@ As tabs compartilham o mesmo contrato visual, interação, hierarquia e acessibi
 
 ### 3.2 Conteúdo de cada tipo de agrupamento
 
-**Cidade-base** — apresentar, conforme a pesquisa disponível e a utilidade local:
+**Cidade-base** — apresentar, conforme a pesquisa disponível e a utilidade local, um parágrafo obrigatório e objetivo sobre a cidade: sua importância histórica, cultural, geográfica ou seu papel no percurso. Esse contexto deve tratar da cidade como um todo, sem repetir a descrição de monumentos ou experiências detalhadas em fichas de atrações. O cabeçalho da cidade já informa sua função e permanência; não repetir em um texto de perfil a mesma logística, quantidade de noites ou justificativa do agrupamento. O contexto é apresentado diretamente como parágrafo, sem subseção histórica ou lista de experiências.
 
 No modelo editorial estruturado, `CityEditorial` pode registrar `profile`, `arrival_and_mobility` e `local_transport`; `FoodEditorial` declara `category_label`; `RestaurantEditorial` e `StayEditorial` declaram `area_label` quando houver localização pesquisada. Esses rótulos são dados editoriais, não texto fixo do renderer. Os campos são condicionais: preservar o conteúdo efetivamente pesquisado sem criar blocos vazios nem misturar transporte local com o circuito interurbano.
-1. Perfil e logística de chegada/permanência.
+1. Contexto objetivo da cidade; logística de chegada/permanência somente quando acrescentar informação que não esteja no cabeçalho.
 2. Atrações e experiências locais.
 3. Bate-voltas e excursões vinculados à base, com duração porta a porta e comparação de transporte junto à excursão específica.
 4. Gastronomia e restaurantes locais.
@@ -183,7 +183,7 @@ No modelo editorial estruturado, `CityEditorial` pode registrar `profile`, `arri
 1. Perfil, função no percurso e duração total do circuito.
 2. Sequência de etapas e deslocamentos, com tempos e condições operacionais.
 3. Atrações e experiências ao longo do percurso, vinculadas à etapa geográfica correta.
-4. Pernoites sucessivos e características das hospedagens incluídas ou a contratar.
+4. Noites sucessivas e características das hospedagens incluídas ou a contratar.
 5. Alimentação e serviços incluídos, quando relevantes.
 6. Transporte, operador, veículo, bagagem, segurança, condições de estrada/clima e contingências.
 7. Integração do circuito com a cidade-base de entrada e a de saída.
