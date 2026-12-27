@@ -152,7 +152,7 @@
 
 
 /* StayCard: painéis práticos alinhados à linguagem das subseções de RestaurantCard. */
-.stay-card__more { margin: .8rem 0; border-top: 1px solid var(--ds-semantic-color-border-subtle); }
+.stay-card__more { margin: 0; border-top: 1px solid var(--ds-semantic-color-border-subtle); }
 
 .stay-card__more > summary { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: .75rem 0; color: var(--ds-semantic-color-text-secondary); cursor: pointer; font-size: var(--ds-semantic-font-size-sm); font-weight: var(--ds-semantic-font-weight-extrabold); list-style: none; }
 
