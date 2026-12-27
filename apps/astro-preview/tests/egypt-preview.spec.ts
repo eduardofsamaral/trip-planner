@@ -119,10 +119,10 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".daily-timeline__card")).toHaveCount(16);
   await expect(page.locator(".daily-timeline__logistics").first()).not.toContainText("Base:");
   await expect(page.locator(".daily-timeline__logistics").first()).not.toContainText("Noite em:");
-  await expect(page.locator(".daily-timeline__overnight").filter({ hasText: "Cairo/Gizé · 1/5" })).toBeVisible();
-  await expect(page.locator(".daily-timeline__overnight").filter({ hasText: "Cairo/Gizé · 5/5" })).toBeVisible();
-  await expect(page.locator(".daily-timeline__overnight").filter({ hasText: "Aswan · 1/4" })).toBeVisible();
-  await expect(page.locator(".daily-timeline__overnight").filter({ hasText: "Aswan · 4/4" })).toBeVisible();
+  await expect(page.locator(".daily-timeline__overnight").filter({ hasText: "Cairo/Gizé" }).first()).toBeVisible();
+  await expect(page.locator(".daily-timeline__overnight").filter({ hasText: "Aswan" }).first()).toBeVisible();
+  await expect(page.locator(".daily-timeline__overnight").filter({ hasText: "Luxor" }).first()).toBeVisible();
+  await expect(page.locator(".daily-timeline__overnight").filter({ hasText: /\\d+\\/\\d+/ })).toHaveCount(0);
   await expect(page.locator(".daily-timeline__entry").first()).not.toHaveCSS("background-color", "rgb(245, 243, 237)");
 
   await expect(page.getByRole("heading", { name: "Deslocamentos entre agrupamentos", exact: true })).toBeVisible();
