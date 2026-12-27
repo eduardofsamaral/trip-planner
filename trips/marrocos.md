@@ -116,26 +116,26 @@ circuit_stages:
     title: "Marrakech → Alto Atlas → Aït Ben Haddou → Dades/Ouarzazate"
     metric: "6–7 h"
     metric_note: "de direção estimada"
-    description: "Tizi n'Tichka, ksar de Aït Ben Haddou e travessia até a região de pernoite. Sair cedo; as paradas patrimoniais aumentam a jornada."
-    overnight: "Pernoite desejado: região de Dades/Ouarzazate"
+    description: "Tizi n'Tichka, ksar de Aït Ben Haddou e travessia até a região de noite. Sair cedo; as paradas patrimoniais aumentam a jornada."
+    overnight: "Noite desejado: região de Dades/Ouarzazate"
   - day: "DIA 2"
     title: "Dades → Gargantas de Todra → Merzouga"
     metric: "4–5 h"
     metric_note: "de direção, sem as paradas"
     description: "Mirantes, caminhada nas gargantas e chegada a Merzouga. Confirmar horário de acesso ao acampamento e transporte de bagagem."
-    overnight: "Pernoite desejado: Merzouga"
+    overnight: "Noite desejado: Merzouga"
   - day: "DIA 3"
     title: "Merzouga e Erg Chebbi"
     metric: "Dia de experiência"
     metric_note: "menos estrada, mais tempo nas dunas"
     description: "Pôr do sol, acampamento e tempo de deserto. Camelo é opcional; exigir alternativa a pé/4x4 e confirmar refeições, água e banheiro privativo."
-    overnight: "Pernoite desejado: Merzouga"
+    overnight: "Noite desejado: Merzouga"
   - day: "DIA 4"
     title: "Merzouga → Vale do Ziz → Midelt"
     metric: "4–5 h"
     metric_note: "estimativa de estrada, sem paradas"
     description: "Deslocamento até Midelt com paradas no Vale do Ziz. A duração depende da rota e das condições; preservar margem para chegada ainda de dia."
-    overnight: "Pernoite: Midelt · noite 4/4"
+    overnight: "Noite: Midelt · noite 4/4"
   - day: "DIA 5"
     title: "Midelt → Ifrane → Fez"
     metric: "3–4 h"
@@ -221,7 +221,7 @@ map:
     - name: "Vale do Dades"
       lat: 31.3748
       lon: -5.9995
-      note: "Etapa de travessia e pernoite conforme operador"
+      note: "Etapa de travessia e noite conforme operador"
     - name: "Gargantas de Todra"
       lat: 31.5450
       lon: -5.5940
@@ -229,7 +229,7 @@ map:
     - name: "Merzouga / Erg Chebbi"
       lat: 31.0802
       lon: -4.0134
-      note: "Etapa do Saara · pernoite no circuito"
+      note: "Etapa do Saara · noite no circuito"
     - name: "Vale do Ziz / Errachidia"
       lat: 31.9314
       lon: -4.4244
@@ -376,12 +376,12 @@ days:
     base: "Circuito Atlas–Saara"
     kind: "Circuito itinerante · dia 1/5"
     title: "Marrakech → Alto Atlas → Aït Ben Haddou → Dades"
-    summary: "Saída cedo, travessia do Tizi n'Tichka e visita a Aït Ben Haddou. Continuação para a região de pernoite definida pelo operador; confirmar endereço e horário de chegada."
+    summary: "Saída cedo, travessia do Tizi n'Tichka e visita a Aït Ben Haddou. Continuação para a região de noite definida pelo operador; confirmar endereço e horário de chegada."
     transport: "Excursão compartilhada com motorista"
     transport_icon: "🚐"
     overnight: "Circuito Atlas–Saara"
     night: "1/4"
-    note: "Dia longo, com 6–7 h potenciais de direção somadas às paradas. Pernoite exato ainda não identificado."
+    note: "Dia longo, com 6–7 h potenciais de direção somadas às paradas. Noite exato ainda não identificado."
   - day: 6
     base: "Circuito Atlas–Saara"
     kind: "Circuito itinerante · dia 2/5"
@@ -405,12 +405,12 @@ days:
     base: "Circuito Atlas–Saara"
     kind: "Circuito itinerante · dia 4/5"
     title: "Merzouga → Vale do Ziz → Midelt"
-    summary: "Saída de Merzouga após o café da manhã, com paradas no Vale do Ziz e deslocamento até Midelt. A chegada ao alojamento deve ocorrer ainda com margem para descanso; confirmar tempo real, refeições e localização do pernoite."
+    summary: "Saída de Merzouga após o café da manhã, com paradas no Vale do Ziz e deslocamento até Midelt. A chegada ao alojamento deve ocorrer ainda com margem para descanso; confirmar tempo real, refeições e localização do noite."
     transport: "Veículo do operador"
     transport_icon: "🚐"
     overnight: "Circuito Atlas–Saara"
     night: "4/4"
-    note: "Pernoite em Midelt é requisito da proposta de cinco dias, ainda não contratado."
+    note: "Noite em Midelt é requisito da proposta de cinco dias, ainda não contratado."
   - day: 9
     base: "Fez"
     kind: "Circuito itinerante · dia 5/5 e chegada à base"
@@ -903,8 +903,8 @@ Foto: Manuel Heinemann, 13/03/2010, Wikimedia Commons, CC BY-SA 3.0 (também pub
 **Travessia em cinco etapas — Marrakech → Fez**
 
 {% include trip/circuit-timeline.html stages=page.circuit_stages %}
-<div class="trip-summary-callout"><strong>Pernoites a exigir na proposta do operador</strong><span>1 noite na região de Dades/Ouarzazate + 2 noites em Merzouga + 1 noite em Midelt. O pacote deve identificar as quatro hospedagens, endereços e configuração de quarto/tenda. A noite em Midelt é a principal mudança logística e ainda não está contratada.</span></div>
-<div class="trip-summary-callout trip-summary-callout--warning"><strong>Recomendação de ritmo</strong><span>A versão de 5 dias está aprovada como parte do roteiro principal: divide o retorno em Merzouga–Midelt e Midelt–Fez, reduzindo a concentração de estrada no último dia. Há oferta pública de circuito de 5 dias Marrakech–Fez em formato privado ou compartilhado, com rota via Midelt e preço anunciado desde €235/pessoa; outra oferta descreve duas noites em Merzouga e Midelt, mas em formato privado. Portanto, a configuração de quatro pernoites (Dades/Ouarzazate + duas em Merzouga + Midelt) é a preferência a solicitar, não um pacote compartilhado já confirmado. Confirmar por escrito disponibilidade, tamanho do grupo, distribuição das noites, banheiro privativo e preço final; a alternativa de 4 dias fica como opção mais curta, menos confortável.</span></div>
+<div class="trip-summary-callout"><strong>Noites a exigir na proposta do operador</strong><span>1 noite na região de Dades/Ouarzazate + 2 noites em Merzouga + 1 noite em Midelt. O pacote deve identificar as quatro hospedagens, endereços e configuração de quarto/tenda. A noite em Midelt é a principal mudança logística e ainda não está contratada.</span></div>
+<div class="trip-summary-callout trip-summary-callout--warning"><strong>Recomendação de ritmo</strong><span>A versão de 5 dias está aprovada como parte do roteiro principal: divide o retorno em Merzouga–Midelt e Midelt–Fez, reduzindo a concentração de estrada no último dia. Há oferta pública de circuito de 5 dias Marrakech–Fez em formato privado ou compartilhado, com rota via Midelt e preço anunciado desde €235/pessoa; outra oferta descreve duas noites em Merzouga e Midelt, mas em formato privado. Portanto, a configuração de quatro noites (Dades/Ouarzazate + duas em Merzouga + Midelt) é a preferência a solicitar, não um pacote compartilhado já confirmado. Confirmar por escrito disponibilidade, tamanho do grupo, distribuição das noites, banheiro privativo e preço final; a alternativa de 4 dias fica como opção mais curta, menos confortável.</span></div>
 
 Valores e pendências de ingressos estão no planejamento transversal e no orçamento detalhado.
 
@@ -971,7 +971,7 @@ Tajines de cordeiro/frango e legumes, pão assado localmente, cuscuz e chá são
     <article class="transport-option transport-option--preferred">
       <div class="transport-option__top"><strong>Excursão compartilhada com operador e motorista</strong>{% include components/classification-badge.html label="Opção principal" tone="positive" class="transport-option__tag" %}</div>
       <div class="transport-option__duration">5 dias / 4 noites · sentido único até Fez</div>
-      <p>É a configuração usada no orçamento e permite combinar paradas patrimoniais, gargantas, dunas e pernoites sem retornar a Marrakech. Contratar somente após confirmar tamanho do grupo, veículo, roteiro, tempos de estrada, refeições, bagagem, ingressos, seguro, política de cancelamento e endereço de cada hospedagem.</p>
+      <p>É a configuração usada no orçamento e permite combinar paradas patrimoniais, gargantas, dunas e noites sem retornar a Marrakech. Contratar somente após confirmar tamanho do grupo, veículo, roteiro, tempos de estrada, refeições, bagagem, ingressos, seguro, política de cancelamento e endereço de cada hospedagem.</p>
     </article>
     <article class="transport-option">
       <div class="transport-option__top"><strong>Motorista e veículo privados</strong>{% include components/classification-badge.html label="Alternativa viável" tone="info" class="transport-option__tag" %}</div>
@@ -984,11 +984,11 @@ Tajines de cordeiro/frango e legumes, pão assado localmente, cuscuz e chá são
     </article>
     <article class="transport-option">
       <div class="transport-option__top"><strong>Ônibus e táxis por trecho</strong>{% include components/classification-badge.html label="Uso condicionado" tone="warning" class="transport-option__tag" %}</div>
-      <p>Não há uma sequência pública contínua confirmada que conecte, no calendário proposto, Aït Ben Haddou, Dades, Todra, Merzouga e Fez com as paradas e pernoites necessários. Não usar como base sem pesquisa operacional específica.</p>
+      <p>Não há uma sequência pública contínua confirmada que conecte, no calendário proposto, Aït Ben Haddou, Dades, Todra, Merzouga e Fez com as paradas e noites necessários. Não usar como base sem pesquisa operacional específica.</p>
     </article>
   </div>
-  <p class="transport-card__note"><strong>Comparação prática:</strong> compartilhado é a referência de custo, mas tarifa, lotação, espaço para malas, padrão do veículo e inclusões ainda não foram cotados; exigir limite de bagagem por pessoa e paradas para conforto por escrito. Privado oferece mais flexibilidade, espaço e controle de ritmo, com preço superior a cotar. Carro alugado transfere direção, navegação, estacionamento e fadiga ao viajante; não é a opção preferida. Ônibus/táxis por trechos não garantem a sequência de paradas e pernoites.</p>
-  <p class="transport-card__note"><strong>Tempos e pernoites:</strong> Dia 1: 6–7 h; Dia 2: 4–5 h; Dia 4: 4–5 h até Midelt; Dia 5: 3–4 h até Fez, sem paradas. Exigir as quatro hospedagens identificadas (Dades/Ouarzazate, duas em Merzouga e Midelt), banheiro privativo, refeições, água, bagagem e plano para mau tempo. Nenhuma proposta está contratada.</p>
+  <p class="transport-card__note"><strong>Comparação prática:</strong> compartilhado é a referência de custo, mas tarifa, lotação, espaço para malas, padrão do veículo e inclusões ainda não foram cotados; exigir limite de bagagem por pessoa e paradas para conforto por escrito. Privado oferece mais flexibilidade, espaço e controle de ritmo, com preço superior a cotar. Carro alugado transfere direção, navegação, estacionamento e fadiga ao viajante; não é a opção preferida. Ônibus/táxis por trechos não garantem a sequência de paradas e noites.</p>
+  <p class="transport-card__note"><strong>Tempos e noites:</strong> Dia 1: 6–7 h; Dia 2: 4–5 h; Dia 4: 4–5 h até Midelt; Dia 5: 3–4 h até Fez, sem paradas. Exigir as quatro hospedagens identificadas (Dades/Ouarzazate, duas em Merzouga e Midelt), banheiro privativo, refeições, água, bagagem e plano para mau tempo. Nenhuma proposta está contratada.</p>
   <p class="transport-card__sources"><strong>Referências de operação:</strong> <a href="https://www.escortedmoroccotours.com/tours/4-days-tour-from-marrakech-to-fes-via-merzouga-morocco" target="_blank" rel="noopener noreferrer">referência de circuito compartilhado Marrakech–Fez</a>; <a href="https://www.moroccotravel101.com/tours/5-day-desert-tour-from-marrakech/" target="_blank" rel="noopener noreferrer">referência de rota e etapas do deserto</a>. São referências de produto/rota, não reserva, endosso ou confirmação de disponibilidade.</p>
 </div>
 
@@ -1174,9 +1174,9 @@ Bate-volta prioritário desde Fez para conhecer a cidade imperial de Meknes. Vol
 %}
 
 - **Essaouira desde Marrakech:** a estrada consome aproximadamente 2h30–3h por sentido; seria um dia muito longo e pouco tempo útil na cidade. Mantê-la como extensão com 2 noites, não como excursão de ida e volta.
-- **Chefchaouen desde Fez:** deslocamento rodoviário longo, em geral cerca de 4h por sentido; não é bate-volta confortável. Se for prioridade, planejar pernoite(s) e recalcular a rota.
+- **Chefchaouen desde Fez:** deslocamento rodoviário longo, em geral cerca de 4h por sentido; não é bate-volta confortável. Se for prioridade, planejar noite(s) e recalcular a rota.
 - **Ouarzazate / Aït Ben Haddou:** já integram o circuito de travessia do Atlas e Saara; não acrescentar uma ida e volta desde Marrakech.
-- **Merzouga / Erg Chebbi:** exige pernoite no deserto e faz parte do circuito itinerante; não é bate-volta desde Fez ou Marrakech.
+- **Merzouga / Erg Chebbi:** exige noite no deserto e faz parte do circuito itinerante; não é bate-volta desde Fez ou Marrakech.
 - **Rabat e Casablanca:** ambas têm hospedagem própria no roteiro; não as reclassificar como excursões a partir uma da outra.
 
 - **Dias 13–16 — Rabat e Casablanca:** preservar os dias próprios para o centro histórico, Chellah e Mesquita Hassan II, com deslocamento ferroviário entre as bases.
@@ -1769,9 +1769,9 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 | Marrakech — medina, souks, Jemaa el-Fna e exterior da Koutoubia | A | Caminhada a partir de hospedagem bem localizada na medina | Guia local pode ajudar na orientação inicial, mas não é obrigatório | Agrupar por zonas | Praças e áreas públicas sem ingresso; confirmar horários de monumentos. |
 | Marrakech — Palácio Bahia, El Badi, Túmulos Saadianos e Madraça Ben Youssef | A | Caminhada entre monumentos da medina | Guia opcional | Meio dia a um dia | valores do orçamento detalhado; reconfirmar horários e tarifas. |
 | Marrakech — Jardim Majorelle | B/E | Deslocamento urbano desde a medina, com trecho local | Táxi/transfer pode simplificar | Reservar janela própria | Compra online com horário indicada na referência atual; reconfirmar disponibilidade e tarifa. |
-| Alto Atlas — Tizi n'Tichka e Aït Ben Haddou/Ouarzazate | C/D/E | Transporte coletivo pode não servir ao itinerário com paradas e pernoites | Operador/motorista em circuito de sentido único recomendado; serviço contratado praticamente necessário nesta configuração | Parte de circuito de 5 dias/4 noites; estrada sinuosa e paradas | Confirmar clima, obras, veículo, motorista, pernoite e inclusões. |
+| Alto Atlas — Tizi n'Tichka e Aït Ben Haddou/Ouarzazate | C/D/E | Transporte coletivo pode não servir ao itinerário com paradas e noites | Operador/motorista em circuito de sentido único recomendado; serviço contratado praticamente necessário nesta configuração | Parte de circuito de 5 dias/4 noites; estrada sinuosa e paradas | Confirmar clima, obras, veículo, motorista, noite e inclusões. |
 | Vale do Dades e Gargantas de Todra | C/D/E | Acesso independente depende de transporte interurbano e ligação local | Excursão/motorista do circuito recomendado e praticamente necessário | Visita integrada ao percurso rumo a Merzouga | Confirmar estrada, tempo real, paradas e acesso local. |
-| Merzouga / Erg Chebbi e acampamento no Saara | C/D/E | Requer deslocamento à região e acesso às dunas/acampamento | Circuito com operador e transfer 4x4 ou camelo conforme pacote | Exige pernoite; circuito de 5 dias/4 noites | Confirmar banheiro privativo, água, roupa de cama, refeições, transfer, bagagem, clima/vento e alternativa ao camelo. |
+| Merzouga / Erg Chebbi e acampamento no Saara | C/D/E | Requer deslocamento à região e acesso às dunas/acampamento | Circuito com operador e transfer 4x4 ou camelo conforme pacote | Exige noite; circuito de 5 dias/4 noites | Confirmar banheiro privativo, água, roupa de cama, refeições, transfer, bagagem, clima/vento e alternativa ao camelo. |
 | Fez — medina, curtumes, Museu Batha e madraças | A/C | Caminhada na medina; acesso independente possível | Guia oficial recomendado para orientação, não obrigatório | Agrupar por setor; ruas estreitas e orientação complexa | ingressos no orçamento detalhado; verificar dias/horários. |
 | Fez → Meknes | B | Trem ONCF e deslocamento local entre estação e centro | Táxi local pode completar o trecho | Meio dia; bate-volta principal a Meknes | Consultar grade, estação e tarifa ONCF na data. |
 | Meknes → Volubilis | C/D/E | Não há estação ferroviária no sítio; exige trecho rodoviário local | Táxi/transfer previamente combinado ou motorista para o dia | Reservar tempo de ida/volta e visita; não depender de táxi espontâneo para retorno | Confirmar preço fechado, espera, retorno, horário e clima. |
@@ -1875,7 +1875,7 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 5. Não usar o mapa rodoviário Fez–Rabat–Casablanca como recomendação de carro: o trem é preferível nesse eixo.
 6. Não agendar conexão aérea apertada no dia de chegada do circuito do Saara nem no mesmo dia de deslocamento longo entre cidades.
 
-**Fontes para conferir antes de emitir:** [ONCF — horários e bilhetes](https://www.oncf-voyages.ma/), [ONCF — grade Marrakech–Fez vigente desde setembro de 2026](https://www.oncf-voyages.ma/media/static/fr/images/Marrakech-Fes.pdf), [Visit Morocco — informações oficiais](https://www.visitmorocco.com/en), [Best Sahara Tours — circuito de 5 dias Marrakech–Fez, opção privada ou compartilhada, rota via Midelt e preço anunciado desde €235/pessoa](https://www.bestsaharatours.com/en/5-days-marrakech-to-fes-desert-tour/), [Hallo Marokko — alternativa privada de 5 dias/4 noites, duas noites em Merzouga e pernoite em Midelt, desde €740/pessoa para duas pessoas](https://www.hallomarokko.com/en/tours/morocco-desert-tour-5-days/), [referência de rota e etapas pelo deserto](https://www.moroccotravel101.com/tours/5-day-desert-tour-from-marrakech/).
+**Fontes para conferir antes de emitir:** [ONCF — horários e bilhetes](https://www.oncf-voyages.ma/), [ONCF — grade Marrakech–Fez vigente desde setembro de 2026](https://www.oncf-voyages.ma/media/static/fr/images/Marrakech-Fes.pdf), [Visit Morocco — informações oficiais](https://www.visitmorocco.com/en), [Best Sahara Tours — circuito de 5 dias Marrakech–Fez, opção privada ou compartilhada, rota via Midelt e preço anunciado desde €235/pessoa](https://www.bestsaharatours.com/en/5-days-marrakech-to-fes-desert-tour/), [Hallo Marokko — alternativa privada de 5 dias/4 noites, duas noites em Merzouga e noite em Midelt, desde €740/pessoa para duas pessoas](https://www.hallomarokko.com/en/tours/morocco-desert-tour-5-days/), [referência de rota e etapas pelo deserto](https://www.moroccotravel101.com/tours/5-day-desert-tour-from-marrakech/).
 
 ## Orçamento
 
@@ -2065,7 +2065,7 @@ O roteiro principal aprovado contempla 3 noites em Marrakech, 4 noites durante a
 - Chellah: página de informações práticas com tarifa adulta de 70 MAD.
 - Referência cambial de 10/12/2026: aproximadamente €1 = R$6,17 e 1 MAD = R$0,56.
 
-**Atualização de 11/12/2026 — aplicação da Skill v1.6:** distribuição de noites reorganizada em tabela “Cidades-base e noites”, seguida imediatamente por “Bate-voltas por cidade-base”. Meknes + Volubilis desde Fez foi formalizado como bate-volta prioritário, com trem, transferência rural, tempo porta a porta e avaliação. Essaouira e Chefchaouen foram explicitamente mantidas como extensões com pernoite, não bate-voltas; Ouarzazate e Merzouga seguem como etapas do circuito itinerante. Incluída galeria fotográfica com atribuição e licenças. A ordem e as noites não foram alteradas.
+**Atualização de 11/12/2026 — aplicação da Skill v1.6:** distribuição de noites reorganizada em tabela “Cidades-base e noites”, seguida imediatamente por “Bate-voltas por cidade-base”. Meknes + Volubilis desde Fez foi formalizado como bate-volta prioritário, com trem, transferência rural, tempo porta a porta e avaliação. Essaouira e Chefchaouen foram explicitamente mantidas como extensões com noite, não bate-voltas; Ouarzazate e Merzouga seguem como etapas do circuito itinerante. Incluída galeria fotográfica com atribuição e licenças. A ordem e as noites não foram alteradas.
 
 **Próxima etapa:** definir datas aproximadas de ida e volta (por exemplo, 1–17 de outubro de 2027) para cotar o multi-city em mecanismos de busca e ajustar hospedagens à disponibilidade real. Atualizar os ingressos novamente antes da compra, pois os preços de 2026 não são garantia para 2027.
 <!-- INTERNAL:END -->
@@ -2210,9 +2210,9 @@ Referências reunidas em dezembro de 2026; a data individual de consulta de cada
 
 **18/12/2026 — decisão revisada:** Meknes permanece como bate-volta de dia inteiro no roteiro principal, a partir de Fez. Volubilis passa a ser extensão opcional, condicionada ao interesse e à confirmação de transporte rural e retorno. Mantidas as quatro noites em Fez e o calendário-base de 18 dias.
 
-**18/12/2026 — consolidação editorial concluída nesta rodada:** referências gastronômicas locais preservadas por cidade sem adicionar restaurantes não verificados; chá mantido como contexto transversal. Revisadas as 17 fichas de experiência (imagem contextual, alt, autoria/licença/fonte e duração estimada), a sequência e os pernoites do circuito Atlas–Saara e a coerência do cartão de transporte com o dia de chegada a Fez. Visão geral e orçamento foram consolidados sem reativar os valores antigos. Pendências de transporte porta a porta, operador, tarifas futuras, hospedagens e reconfirmações de segurança permanecem explicitamente abertas.
+**18/12/2026 — consolidação editorial concluída nesta rodada:** referências gastronômicas locais preservadas por cidade sem adicionar restaurantes não verificados; chá mantido como contexto transversal. Revisadas as 17 fichas de experiência (imagem contextual, alt, autoria/licença/fonte e duração estimada), a sequência e os noites do circuito Atlas–Saara e a coerência do cartão de transporte com o dia de chegada a Fez. Visão geral e orçamento foram consolidados sem reativar os valores antigos. Pendências de transporte porta a porta, operador, tarifas futuras, hospedagens e reconfirmações de segurança permanecem explicitamente abertas.
 
-**18/12/2026 — aprovação do circuito principal:** aprovada a travessia Atlas–Saara de 5 dias/4 noites, incluindo pernoite em Midelt, como parte do roteiro principal de Marrocos. A configuração consolidada soma 16 noites no destino (3 Marrakech + 4 circuito + 4 Fez + 3 Rabat + 2 Casablanca) e 18 dias no calendário-base, incluindo os voos internacionais. Os dias 19–20 são contingências opcionais, não visitas programadas. A estimativa anterior de 19–21 dias foi superada pela reconciliação da linha do tempo. A decisão define o itinerário, não uma reserva: operador compartilhado, distribuição exata das quatro hospedagens, inclusões e preço ainda precisam ser confirmados. Orçamento anterior suspenso até cotação.
+**18/12/2026 — aprovação do circuito principal:** aprovada a travessia Atlas–Saara de 5 dias/4 noites, incluindo noite em Midelt, como parte do roteiro principal de Marrocos. A configuração consolidada soma 16 noites no destino (3 Marrakech + 4 circuito + 4 Fez + 3 Rabat + 2 Casablanca) e 18 dias no calendário-base, incluindo os voos internacionais. Os dias 19–20 são contingências opcionais, não visitas programadas. A estimativa anterior de 19–21 dias foi superada pela reconciliação da linha do tempo. A decisão define o itinerário, não uma reserva: operador compartilhado, distribuição exata das quatro hospedagens, inclusões e preço ainda precisam ser confirmados. Orçamento anterior suspenso até cotação.
 
 - **13/12/2026 — padronização visual das seções 9 e 10:** acrescentadas fichas editoriais às atrações ilustradas, fichas gastronômicas para os pratos fotografados e auditoria das imagens de estabelecimentos. Fotos de pratos foram explicitamente separadas de fotos de restaurantes; a imagem de tourtière foi retirada por não representar de forma comprovada o prato tradicional. Dados operacionais e menus não confirmados foram marcados como pendentes. Rotas, bases, noites e decisões preservadas.
 - **12/12/2026 — aplicação editorial da Skill 1.33:** separadas as seções de atrações por cidade/região e gastronomia; movida a classificação de acesso/excursões para depois delas; renumeradas as seções seguintes e atualizados os links principais. Rotas, bases, noites e decisões preservadas. Galerias de abertura e imagens de atrações e culinária foram atualizadas; créditos e licenças foram registrados.
