@@ -20,7 +20,7 @@ permalink: /metodo/poc-marrocos-publicacao-estruturada/
 - 20 atividades tipadas, ligadas aos dias por referências estáveis.
 - 23 fichas editoriais migradas: 4 cidades (incluindo perfil, chegada/circulação e transporte local), 16 atrações, 2 experiências gastronômicas e 1 restaurante.
 - 25 ativos e usos de mídia com texto alternativo, créditos e licenças quando presentes na fonte.
-- 19 evidências de visitação e preços e 13 itens de orçamento, incluindo o total preliminar de R$ 31.600–41.500 para duas pessoas.
+- 21 evidências de visitação e preços e 13 itens de orçamento, incluindo o total preliminar de R$ 31.600–41.500 para duas pessoas.
 
 ## Publication Plan
 
