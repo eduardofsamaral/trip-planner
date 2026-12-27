@@ -61,11 +61,11 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".trip-bases .trip-transfer")).toHaveCount(4);
   await expect(page.locator(".food-card")).toHaveCount(1);
   await expect(page.locator(".restaurant-card")).toHaveCount(1);
-  await expect(page.locator(".stay-card")).toHaveCount(1);
+  await expect(page.locator(".stay-card")).toHaveCount(7);
   await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(9);
   await expect(page.getByTestId("editorial-card-FoodEditorial")).toHaveCount(1);
   await expect(page.getByTestId("editorial-card-RestaurantEditorial")).toHaveCount(1);
-  await expect(page.getByTestId("editorial-card-StayEditorial")).toHaveCount(1);
+  await expect(page.getByTestId("editorial-card-StayEditorial")).toHaveCount(7);
   await expect(page.getByTestId("day-trip-card")).toHaveCount(3);
   await expect(page.getByTestId("day-card")).toHaveCount(16);
   await expect(page.locator(".trip-timeline__period")).toHaveCount(16);
