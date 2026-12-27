@@ -87,6 +87,7 @@ export interface PublicationMedia {
   caption?: string;
   credit?: string;
   license?: string;
+  source_uri?: string;
 }
 
 export interface PublicationBudgetCategoryTotal {
@@ -481,6 +482,7 @@ export function composePublicationDocument(
         ...(asString(usage.caption) ? { caption: asString(usage.caption) } : {}),
         ...(asString(asset.credit) ? { credit: asString(asset.credit) } : {}),
         ...(asString(asset.license) ? { license: asString(asset.license) } : {}),
+        ...(asString(asset.source_uri) ? { source_uri: asString(asset.source_uri) } : {}),
       }];
     }).sort((a, b) => (a.position ?? Number.MAX_SAFE_INTEGER) - (b.position ?? Number.MAX_SAFE_INTEGER));
 
