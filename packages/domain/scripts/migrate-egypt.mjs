@@ -244,7 +244,8 @@ function convert(raw) {
     if (/^\/cover_/.test(path) || path === '/cover_image') {
       return [trip('MediaAsset', recordId('media-asset', 'cover')), trip('MediaUsage', recordId('media-usage', 'cover'))];
     }
-    if (/^\/facts\/\d+/.test(path) && /budget/.test(path)) return [trip('BudgetItem', recordId('budget-item', 'trip-total'))];
+    const budgetIndex = (fm.facts || []).findIndex((fact) => fact.key === 'budget');
+    if (budgetIndex >= 0 && path.startsWith('/facts/' + budgetIndex + '/')) return [trip('BudgetItem', recordId('budget-item', 'trip-total'))];
     if (/^\/transport_summary\/legs\/0/.test(path)) return [trip('TransportLeg', recordId('transport-leg', 'cairo-aswan'))];
     if (/^\/transport_summary\/legs\/2/.test(path)) return [trip('TransportLeg', recordId('transport-leg', 'luxor-cairo'))];
     if (path === '/countries/0') return [shared('Place', 'place:country:egypt')];
