@@ -115,7 +115,7 @@ test('Morocco: route presents base nights and circuit duration without duplicati
     };
   });
   expect(trackLayout).toMatchObject({ display: 'flex', direction: 'row', alignment: 'stretch', overflows: true });
-  expect(trackLayout.minCardWidth).toBeGreaterThanOrEqual(280);
+  expect(trackLayout.minCardWidth).toBeGreaterThanOrEqual(320);
 
   const expected = [
     { name: 'Marrakech', duration: '3 noites' },
