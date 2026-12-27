@@ -107,6 +107,7 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
           </div>
           {entries.map((item) => {
             const about = typeof item.about === "string" ? item.about.trim() : "";
+            const citySections = detailEntries(asRecord(item.sections), ["context"]);
             return (
               <article>
                 {!compactCityHeader && (
@@ -121,6 +122,16 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
                 )}
                 <div class="trip-city-section__editorial city-editorial-context">
                   {about && <p>{about}</p>}
+                  {citySections.map(([key, value]) => (
+                    <section class="info-section">
+                      <h5 class="info-section__title">{titleFor(key)}</h5>
+                      <div class="info-section__content">
+                        {Array.isArray(value)
+                          ? <ul>{plainLines(value).map((line) => <li>{line}</li>)}</ul>
+                          : plainLines(value).map((line) => <p>{line}</p>)}
+                      </div>
+                    </section>
+                  ))}
                 </div>
               </article>
             );
