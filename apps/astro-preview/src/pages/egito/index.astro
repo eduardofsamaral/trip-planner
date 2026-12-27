@@ -82,12 +82,12 @@ const plannedStayGroups = visitGroups.filter((group) => ["base", "transit_connec
 const totalNights = plannedStayGroups.reduce((sum, group) => sum + (group.overnightCount ?? 0), 0);
 const distinctEntryNote = (note?: string, summary?: string) => {
   if (!note?.trim()) return "";
-  let detail = note.replace(/\\s+/g, " ").trim();
-  const normalizedSummary = summary?.replace(/\\s+/g, " ").trim();
+  let detail = note.replace(/\s+/g, " ").trim();
+  const normalizedSummary = summary?.replace(/\s+/g, " ").trim();
   if (normalizedSummary && detail.startsWith(normalizedSummary)) {
-    detail = detail.slice(normalizedSummary.length).replace(/^[\\s.;·—-]+/, "");
+    detail = detail.slice(normalizedSummary.length).replace(/^[\s.;·—-]+/, "");
   }
-  detail = detail.replace(/^Transporte descrito na fonte:\\s*/i, "Modalidade indicada: ");
+  detail = detail.replace(/^Transporte descrito na fonte:\s*/i, "Modalidade indicada: ");
   return detail.trim();
 };
 const formatDate = (value?: string) => {
