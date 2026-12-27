@@ -1,7 +1,7 @@
 ---
 import "./DailyTimeline.css";
 interface Props {
-  days: Array<{ dayNumber: number; kind: string; title: string; localDate?: string; summary?: string; entries: Array<Record<string, any>>; base?: { id?: string; name: string }; }>;
+  days: Array<{ dayNumber: number; kind: string; title: string; localDate?: string; summary?: string; entries: Array<Record<string, any>>; base?: { id?: string; name: string }; overnightPlace?: { id?: string; name: string }; }>;
   formatDate: (value?: string) => string;
   transportModeLabel: (value?: string) => string;
 }
@@ -11,10 +11,12 @@ const mobilityLegend = (day: Props["days"][number]) => day.entries
   .map((entry) => entry.notes.replace(/^Modalidade indicada:\s*/, ""));
 const mobilityIcon = (label: string) => /voo|aéreo/i.test(label) ? "✈️" : /barco|barca|philae/i.test(label) ? "⛵" : /ônibus|excursão/i.test(label) ? "🚌" : /motorista|carro|transfer/i.test(label) ? "🚐" : "🚶";
 const overnightProgress = (day: Props["days"][number]) => {
-  if (!day.base) return undefined;
-  const nights = days.filter((candidate) => candidate.base?.name === day.base?.name);
+  const overnightPlace = day.overnightPlace;
+  if (!overnightPlace) return undefined;
+  const nights = days.filter((candidate) => candidate.overnightPlace?.id === overnightPlace.id);
   const currentNight = nights.findIndex((candidate) => candidate === day) + 1;
-  return currentNight > 0 ? { place: day.base.name, current: currentNight, total: nights.length } : undefined;
+  const place = day.base?.name ?? overnightPlace.name;
+  return currentNight > 0 ? { place, current: currentNight, total: nights.length } : undefined;
 };
 ---
 <ol class="daily-timeline" data-testid="day-list" aria-label="Calendário diário da viagem">
