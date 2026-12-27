@@ -61,10 +61,15 @@ jobs:
           source: ./
           destination: ./_site
 
-      - name: Inject the stylesheet compiled from the current site into the preview
+      - name: Assemble the preview under the real Pages base path
         run: |
-          mkdir -p apps/astro-preview/dist/assets
-          cp _site/assets/main.css apps/astro-preview/dist/assets/main.css
+          mkdir -p _site/preview
+          cp -R apps/astro-preview/dist/. _site/preview/
+          mkdir -p _site/preview/assets
+          cp _site/assets/main.css _site/preview/assets/main.css
+          mkdir -p _site/trip-planner
+          ln -sfn ../preview _site/trip-planner/preview
+          ln -sfn ../assets _site/trip-planner/assets
 
       - name: Accessibility and responsive tests against the built preview
         run: npm run test:e2e
