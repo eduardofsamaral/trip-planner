@@ -1,7 +1,3 @@
----
-render_with_liquid: false
----
-
 # Composição editorial de publicação — PoC do Egito
 
 **Versão:** 0.3  
