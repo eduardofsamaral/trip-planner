@@ -26,18 +26,25 @@ const cityBasePanels = bases.map((base) => {
     const excursionMatch = dayTrips.some((group) => group.parentGroupId === base.id && group.places.some((place) => placeIds.includes(place.id)));
     return dayBaseMatch || parentMatch || excursionMatch;
   });
+  const refsOf = (candidate: Record<string, any>): Array<{ type: string; id: string }> =>
+    Array.isArray(candidate.subject_refs) ? candidate.subject_refs : [];
   const localDomainItems = transversalItems.filter((item) => {
-    const refs = Array.isArray(item.subject_refs) ? item.subject_refs : [];
+    const refs = refsOf(item);
     if (refs.some((ref) => ref.type === "Place" && ref.id === basePlaceId)) return true;
     if (item.type === "FoodEditorial") {
-      const restaurantIds = Array.isArray(item.sections?.where_to_find)
-        ? item.sections.where_to_find.filter((ref) => ref?.type === "Restaurant").map((ref) => ref.id)
+      const itemSections = item.sections as Record<string, unknown> | undefined;
+      const whereToFind = itemSections?.where_to_find;
+      const restaurantIds = Array.isArray(whereToFind)
+        ? (whereToFind as Array<Record<string, unknown>>)
+            .filter((ref) => ref.type === "Restaurant")
+            .map((ref) => String(ref.id))
         : [];
-      return editorialItems.some((candidate) =>
-        candidate.type === "RestaurantEditorial" &&
-        (candidate.subject_refs ?? []).some((ref) => restaurantIds.includes(ref.id)) &&
-        (candidate.subject_refs ?? []).some((ref) => ref.type === "Place" && ref.id === basePlaceId)
-      );
+      return editorialItems.some((candidate) => {
+        const candidateRefs = refsOf(candidate);
+        return candidate.type === "RestaurantEditorial" &&
+          candidateRefs.some((ref) => restaurantIds.includes(ref.id)) &&
+          candidateRefs.some((ref) => ref.type === "Place" && ref.id === basePlaceId);
+      });
     }
     return false;
   });
