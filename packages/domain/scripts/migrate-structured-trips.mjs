@@ -138,13 +138,17 @@ const outputFiles = [
 ];
 
 const migrationAlreadyComplete = trips.every((trip) =>
-  outputFiles.every((name) => existsSync(join(root, "data/trips", trip.folder, name))) &&
-  !existsSync(join(root, "data/trips", trip.folder, "domain.yaml")) &&
-  !existsSync(join(root, "data/trips", trip.folder, "editorial.yaml")) &&
-  !existsSync(join(root, "data/trips", trip.folder, "shared.yaml"))
+  outputFiles.every((name) => existsSync(join(root, "data/trips", trip.folder, name)))
 );
 if (migrationAlreadyComplete) {
-  console.log("Egito e Marrocos já estão na estrutura por responsabilidade; nenhuma alteração necessária.");
+  for (const trip of trips) {
+    const tripDir = join(root, "data/trips", trip.folder);
+    for (const legacy of ["domain.yaml", "editorial.yaml", "shared.yaml", "shared-editorial.yaml"]) {
+      const path = join(tripDir, legacy);
+      if (existsSync(path)) rmSync(path);
+    }
+  }
+  console.log("Estrutura por responsabilidade já gerada; agregados legados removidos.");
   process.exit(0);
 }
 
