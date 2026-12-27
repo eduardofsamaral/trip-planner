@@ -474,6 +474,16 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
         add("budget-summary-party-size-mismatch", "blocking", `${path}.included_item_refs`, "Custos por pessoa devem usar quantity igual a party_size.");
       }
     }
+    for (const reference of optionalIds) {
+      const item = resolveRecord(reference);
+      if (!item || item.type !== "BudgetItem") continue;
+      if (item.quantity === undefined) {
+        add("budget-summary-optional-quantity-required", "blocking", `${path}.optional_item_refs`, "Todo custo opcional precisa declarar quantity explicitamente.");
+      }
+      if (item.cost_scope === "per_person" && item.quantity !== summary.party_size) {
+        add("budget-summary-optional-party-size-mismatch", "blocking", `${path}.optional_item_refs`, "Custos opcionais por pessoa devem usar quantity igual a party_size.");
+      }
+    }
     if (summary.status === "complete" && asArray(summary.missing_categories).length > 0) {
       add("budget-summary-incomplete-categories", "blocking", `${path}.missing_categories`, "Resumo completo não pode declarar categorias pendentes.");
     }
