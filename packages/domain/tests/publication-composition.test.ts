@@ -142,10 +142,12 @@ describe("composePublicationDocument", () => {
         title: "Contexto das cidades",
         sequence: 1,
         content_type: "CityEditorial",
-        units: [{ id: "wrong", kind: "editorial_record", visibility: "public", status: "migrated", reference: { scope: "trip", type: "FoodEditorial", id: "editorial:city" } }],
+        units: [{ id: "wrong", kind: "editorial_record", visibility: "public", status: "migrated", reference: { scope: "trip", type: "FoodEditorial", id: "editorial:food" } }],
       }],
     });
-    const mismatched = composePublicationDocument(fixtureDataset(), wrongFamily);
+    const mismatchDataset = fixtureDataset();
+    mismatchDataset.records.push({ scope: "trip", id: "editorial:food", type: "FoodEditorial", title: "Prato" });
+    const mismatched = composePublicationDocument(mismatchDataset, wrongFamily);
     expect(mismatched.status).toBe("blocked");
     expect(mismatched.issues.map((item) => item.code)).toContain("publication-section-type-mismatch");
   });
