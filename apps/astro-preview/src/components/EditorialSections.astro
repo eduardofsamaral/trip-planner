@@ -87,7 +87,7 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
 
     if (group.type === "CityEditorial") {
       return (
-        <section class="trip-city-section" aria-label={group.title} data-testid="editorial-group-CityEditorial">
+        <section class="trip-route" aria-label={group.title} data-testid="editorial-group-CityEditorial">
           {entries.map((item) => {
             const sections = asRecord(item.sections);
             return (
@@ -123,7 +123,7 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
     }
 
     return (
-      <section class="trip-city-section" aria-label={group.title} data-testid={`editorial-group-${group.type}`}>
+      <section class="trip-route" aria-label={group.title} data-testid={`editorial-group-${group.type}`}>
         <div class="catalog-heading">
           <div><h2>{group.title}</h2></div>
         </div>
@@ -291,16 +291,6 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
                       </div>
                     </header>
                     {summary && <p class="stay-card__fit">{summary}</p>}
-                    <div class="stay-card__indicators" aria-label="Informações para comparação">
-                      {[
-                        ["Preço", "price_and_conditions"],
-                        ["Localização", "location_and_surroundings"],
-                        ["Acomodação", "rooms_and_services"],
-                      ].map(([label, key]) => (
-                        <div class="stay-card__indicator">
-                          <span>{label}</span>
-                          <strong>{plainLines(sections[key]).length ? "Detalhes disponíveis" : "A confirmar"}</strong>
-                        </div>
                       ))}
                     </div>
                   </div>
