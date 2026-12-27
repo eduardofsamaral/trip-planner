@@ -4,7 +4,7 @@ import { loadEgyptPreview } from "../../lib/egypt.js";
 import EditorialSections from "../../components/EditorialSections.astro";
 import TripPageTemplate from "../../components/TripPageTemplate.astro";
 import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro";
-import Budget from "../../components/Budget/Budget.astro";
+import TripBudgetSummary from "../../components/TripBudgetSummary/TripBudgetSummary.astro";
 import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 
 const { document, publicationPlan } = loadEgyptPreview();
@@ -124,6 +124,7 @@ const budgetSummary = document.budgetSummary as Record<string, any> | undefined;
 const includedBudgetItems = document.includedBudgetItems;
 const optionalBudgetItems = document.optionalBudgetItems;
 const budgetCurrencyTotals = document.budgetSubtotals;
+const budgetCategoryTotals = document.budgetCategoryTotals;
 const budget = budgetSummary;
 const budgetPartySize = typeof budgetSummary?.party_size === "number" ? `${budgetSummary.party_size} pessoas` : undefined;
 const plannedStayGroups = visitGroups.filter((group) => ["base", "transit_connection", "independent_overnight"].includes(group.groupType) && (group.overnightCount ?? 0) > 0);
@@ -286,8 +287,8 @@ const transportModeLabel = (value?: string) => ({
 
         </Fragment>
         <Fragment slot="budget">
-        {budgetSummary && (includedBudgetItems.length > 0 || optionalBudgetItems.length > 0) && (
-          <Budget summary={budgetSummary} includedItems={includedBudgetItems} optionalItems={optionalBudgetItems} subtotals={budgetCurrencyTotals} />
+        {budgetSummary && (
+          <TripBudgetSummary summary={budgetSummary as any} categoryTotals={budgetCategoryTotals} />
         )}
         </Fragment>
         <Fragment slot="diagnostics">
