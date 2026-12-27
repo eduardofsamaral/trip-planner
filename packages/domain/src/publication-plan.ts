@@ -173,6 +173,8 @@ export function validatePublicationPlan(
       if (unit.status === "migrated") editorialItems.push(resolvedRecord);
       if (unit.status === "pending") previewItems.push(resolvedRecord);
     }
+  }
+
   if (coverage.inventoryStatus === "complete" && coverage.pendingUnitCount > 0) {
     issues.push({ code: "publication-inventory-incomplete", message: "O inventário não pode ser completo enquanto houver unidades públicas pendentes.", path: "inventory_status" });
   }
