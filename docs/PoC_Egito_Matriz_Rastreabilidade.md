@@ -1,6 +1,6 @@
 # Matriz de rastreabilidade — PoC de migração do Egito
 
-**Versão:** 0.4 — revisão dos 37 grupos e crosswalk dos cinco blocos PUBLIC, sem migração  
+**Versão:** 0.5 — contrato agregado de orçamento e crosswalk atualizado  
 **Base analisada:** `main` em `8ce082ca9c7d98e1c9c0b7bae87f2c13bc42eeb2442e60a688482d375cc6c5b1`  
 **Fonte:** `trips/egito.md`  
 **SHA da fonte:** `f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d` (idêntico ao baseline)  
@@ -42,13 +42,13 @@ Campos observáveis relevantes nos schemas:
 - `Stay`: `name`, `place`, `stay_type`, datas, preço/moeda, `certainty`, `priority`.
 - `FoodExperience`: nome, descrição, ingredientes, alérgenos, onde encontrar e período de refeição.
 - `Restaurant`: nome, `place`, nível de preço, observação de horário, meios de pagamento e `certainty`.
-- `BudgetItem`: valor numérico, moeda, escopo de custo, quantidade, certeza e estado de reserva.
+- `BudgetItem`: valor numérico, moeda, escopo de custo, quantidade, certeza e estado de reserva. `TripBudgetSummary`: escopo de viajantes/duração, moeda-base, contingência, referências incluídas/opcionais, categorias pendentes e taxas cambiais com Evidence.
 - `Evidence`: afirmação, estado, certeza, datas de observação/validade/reconfirmação e fontes.
 - `EmergencyContact`: serviço, tipo de contato, jurisdição, canais, disponibilidade, idiomas, fontes e data de verificação.
 - `AttractionEditorial`, `FoodEditorial`, `RestaurantEditorial`, `StayEditorial` e `CityEditorial`, reunidos por `EditorialContent`: fichas tipadas com `subject_refs` e seções editoriais específicas.
 - `MediaAsset` / `MediaUsage`: URI, tipo, crédito, licença, origem, alt, vínculo, papel, legenda e visibilidade; `TripManifest.media_refs` identifica mídia geral da viagem.
 
-Limites que permanecem: não há entidade `Visa`, objeto de domínio `Map`, endereço completo obrigatório para `Stay`, nem contrato universal para totais agregados de orçamento. A descrição rica de atração não pertence a `Place`: usa ficha `AttractionEditorial` ligada a `Place`/`Activity`. `BudgetItem` já suporta `amount_min`/`amount_max`; `EmergencyContact` e as famílias editoriais já têm schemas.
+Limites que permanecem: não há entidade `Visa`, objeto de domínio `Map`, endereço completo obrigatório para `Stay`, ; o agregado de custos passa a usar `TripBudgetSummary`, separado de `BudgetItem`. A descrição rica de atração não pertence a `Place`: usa ficha `AttractionEditorial` ligada a `Place`/`Activity`. `BudgetItem` já suporta `amount_min`/`amount_max`; `EmergencyContact` e as famílias editoriais já têm schemas.
 
 ## 3. Matriz de ocorrências — identidade, rota e bases
 
