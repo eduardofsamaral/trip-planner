@@ -94,4 +94,75 @@ describe("Egypt typed editorial aggregate", () => {
     expect(traceability.records.every((record) => record.source_block === 1 && record.publication.eligible === false)).toBe(true);
   });
 
+  
+  it("loads the first migrated PUBLIC-01 food, restaurant and stay records with canonical links", () => {
+    const loaded = loadTripDataset({
+      manifestYaml: read("data/trips/egito/manifest.yaml"),
+      sharedAggregateYamls: [read("data/trips/egito/shared.yaml")],
+      aggregateYamls: [
+        read("data/trips/egito/trip.yaml"),
+        read("data/trips/egito/editorial.yaml"),
+      ],
+    });
+    const blocking = loaded.issues.filter((issue) => issue.severity === "blocking");
+    expect(blocking, JSON.stringify(blocking, null, 2)).toEqual([]);
+    const records = loaded.dataset!.records;
+    const find = (id: string) => records.find((record) => record.id === id);
+
+    const food = find("egypt-2027:food-experience:koshari");
+    const foodEditorial = find("egypt-2027:editorial:koshari");
+    const restaurant = find("egypt-2027:restaurant:koshary-abou-tarek");
+    const restaurantEditorial = find("egypt-2027:editorial:koshary-abou-tarek");
+    const stay = find("egypt-2027:stay:obelisk-nile-hotel");
+    const stayEditorial = find("egypt-2027:editorial:obelisk-nile-hotel");
+
+    expect(food).toMatchObject({
+      type: "FoodExperience",
+      ingredients: ["Arroz", "Lentilhas", "Massa", "Grão-de-bico", "Molho de tomate", "Cebola frita", "Alho", "Vinagre"],
+      allergens: ["Trigo/glúten (massa)"],
+      meal_period: "any",
+    });
+    expect(food?.where_to_find).toContainEqual({
+      scope: "trip", type: "Restaurant", id: "egypt-2027:restaurant:koshary-abou-tarek",
+    });
+    expect(foodEditorial).toMatchObject({
+      type: "FoodEditorial",
+      subject_refs: [{ scope: "trip", type: "FoodExperience", id: "egypt-2027:food-experience:koshari" }],
+    });
+    expect(restaurant).toMatchObject({
+      type: "Restaurant",
+      name: "Koshary Abou Tarek",
+      price_level: "unknown",
+      certainty: "fact",
+      place: { scope: "shared", type: "Place", id: "place:city:cairo-giza" },
+    });
+    expect(restaurantEditorial).toMatchObject({
+      type: "RestaurantEditorial",
+      classification: "recommended",
+    });
+    expect(stay).toMatchObject({
+      type: "Stay",
+      name: "Obelisk Nile Hotel",
+      stay_type: "hotel",
+      certainty: "suggestion",
+      priority: "recommended",
+      place: { scope: "shared", type: "Place", id: "place:city:aswan" },
+    });
+    expect(stayEditorial).toMatchObject({
+      type: "StayEditorial",
+      classification: "recommended",
+    });
+
+    for (const id of [
+      "egypt-2027:evidence:koshary-aboutarek-official",
+      "egypt-2027:evidence:koshary-aboutarek-prices",
+      "egypt-2027:evidence:obelisk-official-category-prices",
+      "egypt-2027:media-asset:koshari",
+      "egypt-2027:media-usage:koshari",
+      "egypt-2027:media-asset:koshary-abou-tarek",
+      "egypt-2027:media-usage:koshary-abou-tarek",
+    ]) {
+      expect(find(id), id).toBeTruthy();
+    }
+  });
 });
