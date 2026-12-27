@@ -736,7 +736,11 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 }
 
 /* Editorial layout for individual trip publications */
-.trip-page { max-width: 1180px; margin: 0 auto; }
+.trip-page { width: 100%; max-width: 1180px; min-width: 0; box-sizing: border-box; margin-inline: auto; }
+.trip-page > * { min-width: 0; }
+.trip-hero { grid-template-columns: minmax(0, 1fr); }
+.trip-hero > * { min-width: 0; }
+.trip-gallery--single { width: 100%; min-width: 0; box-sizing: border-box; }
 .trip-breadcrumb { margin: 0 0 1.4rem; font-size: .88rem; }
 .trip-breadcrumb a { color: var(--ds-semantic-color-text-secondary); text-decoration: none; }
 .trip-hero { display: grid; gap: 1.5rem; margin-bottom: 2.2rem; }

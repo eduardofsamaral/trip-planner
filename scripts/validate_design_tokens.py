@@ -39,8 +39,9 @@ VISUAL_PROPERTIES = {
     "animation-duration", "transform-origin",
 }
 SOURCE_SUFFIXES = {".scss", ".css"}
-SOURCE_DIRS = ("assets",)
+SOURCE_DIRS = ("assets", "apps/astro-preview/src/components")
 INLINE_DIRS = ("_includes", "_layouts")
+ASTRO_DIR = "apps/astro-preview"
 
 
 @dataclass(frozen=True)
@@ -178,6 +179,29 @@ def scan_inline_styles() -> list[Finding]:
     return findings
 
 
+
+def scan_astro_local_styles() -> list[Finding]:
+    """Proíbe qualquer CSS local ou atributo style em arquivos Astro."""
+    findings: list[Finding] = []
+    root = ROOT / ASTRO_DIR
+    if not root.exists():
+        return findings
+    patterns = (
+        (re.compile(r"<style\b[^>]*>", re.I), "astro-style-block"),
+        (re.compile(r"\bstyle\s*=", re.I), "astro-inline-style"),
+    )
+    for path in root.rglob("*.astro"):
+        source = path.read_text(encoding="utf-8")
+        for pattern, violation in patterns:
+            for match in pattern.finditer(source):
+                line = source.count("\n", 0, match.start()) + 1
+                findings.append(Finding(
+                    path.relative_to(ROOT).as_posix(), line,
+                    violation, match.group(0), "[Astro: CSS local proibido]",
+                ))
+    return findings
+
+
 def source_files() -> list[Path]:
     files: list[Path] = []
     for directory in SOURCE_DIRS:
@@ -189,7 +213,7 @@ def source_files() -> list[Path]:
 
 def added_line_numbers(base: str) -> dict[str, set[int]]:
     result = subprocess.run(
-        ["git", "diff", "--unified=0", f"{base}...HEAD", "--", "assets", "_includes", "_layouts"],
+        ["git", "diff", "--unified=0", f"{base}...HEAD", "--", "assets", "_includes", "_layouts", ASTRO_DIR],
         cwd=ROOT, text=True, capture_output=True, check=True,
     )
     changed: dict[str, set[int]] = {}
@@ -218,6 +242,7 @@ def main() -> int:
 
     findings = [finding for path in source_files() for finding in scan_stylesheet(path)]
     findings.extend(scan_inline_styles())
+    findings.extend(scan_astro_local_styles())
     if args.changed_only:
         changed = added_line_numbers(args.changed_only)
         findings = [f for f in findings if f.line in changed.get(f.path, set())]

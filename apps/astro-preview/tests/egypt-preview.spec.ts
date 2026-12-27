@@ -17,7 +17,8 @@ test("renders canonical Egypt data using the existing site design system", async
 
   await expect(page.locator(".site-header")).toBeVisible();
   await expect(page.locator(".site-title")).toHaveText("Atlas Pessoal de Viagens");
-  await expect(page.locator('link[rel="stylesheet"][href*="/_astro/"]')).toHaveCount(1);
+  await expect(page.locator('link[rel="stylesheet"][href*="/_astro/BaseLayout."]')).toHaveCount(1);
+  await expect(page.locator('link[rel="stylesheet"][href*="/_astro/IntercityRoute."]')).toHaveCount(1);
   await expect(page.locator('link[href*="main.css"]')).toHaveCount(0);
   const pageBackground = await page.locator("body").evaluate((element) => getComputedStyle(element).backgroundColor);
   expect(pageBackground).toBe("rgb(247, 246, 242)");
@@ -67,8 +68,16 @@ test("renders canonical Egypt data using the existing site design system", async
   await page.getByRole("tab", { name: "Cairo/Gizé" }).click();
   await expect(page.locator(".trip-map")).toBeVisible();
   await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Abu Simbel" })).toHaveCount(1);
-  await expect(page.locator(".trip-bases .trip-base")).toHaveCount(3);
-  await expect(page.locator(".trip-bases .trip-transfer")).toHaveCount(4);
+  const routeTrack = page.getByTestId("intercity-route");
+  await expect(routeTrack.locator(".trip-base")).toHaveCount(4);
+  await expect(routeTrack.locator(".trip-transfer")).toHaveCount(3);
+  await expect(routeTrack).toHaveAttribute("aria-roledescription", "carrossel");
+  const routeLayout = await routeTrack.evaluate((element) => ({
+    direction: getComputedStyle(element).flexDirection,
+    alignment: getComputedStyle(element).alignItems,
+    order: Array.from(element.children).map((item) => item.getAttribute("data-route-item")),
+  }));
+  expect(routeLayout).toEqual({ direction: "row", alignment: "stretch", order: ["base", "transfer", "base", "transfer", "base", "transfer", "connection"] });
   await expect(page.locator(".food-card")).toHaveCount(1);
   await expect(page.locator(".restaurant-card")).toHaveCount(1);
   await expect(page.locator(".stay-card")).toHaveCount(7);

@@ -6,7 +6,7 @@ permalink: /metodo/sistema-de-design/
 
 # Skill — Sistema de Design
 
-**Versão:** 3.2  
+**Versão:** 3.4  
 **Projeto:** Planejador de Viagens  
 **Escopo:** governança da linguagem visual, tokens, temas, componentes visuais e validação da interface publicada.
 
@@ -22,7 +22,7 @@ Princípios obrigatórios:
 - Componentes consomem preferencialmente tokens semânticos, não valores primitivos nem cores literais.
 - O tema fornece os valores dos papéis semânticos; não é uma camada paralela de estilos.
 - Semelhança visual não implica compartilhamento de conteúdo, dados, regras de domínio ou árvore DOM.
-- Geometria e layout específicos permanecem locais quando não representam uma intenção reutilizável.
+- Geometria e layout podem ser específicos de um componente; sua declaração CSS fica no arquivo `.css` correspondente, separado do markup `.astro`.
 - Tokens específicos de componente são permitidos quando uma necessidade recorrente e comprovada os justificar.
 - Acessibilidade, legibilidade e comportamento responsivo são requisitos funcionais.
 - Não preservar regras visuais obsoletas apenas para manter roteiros ainda não migrados. O Egito é a referência visual vigente; outros roteiros serão migrados posteriormente.
@@ -310,7 +310,7 @@ A responsividade deve ser validada nos componentes e páginas reais, não apenas
 - Preservar proporções e conteúdo essencial das imagens.
 - Reorganizar grids conforme o espaço disponível.
 - Não introduzir breakpoints quase coincidentes sem evidência.
-- Manter geometria local quando ela expressar uma necessidade específica do componente.
+- Manter a geometria específica do componente no arquivo CSS próprio, separado do arquivo `.astro`.
 
 Os breakpoints são decisões de implementação documentadas no catálogo técnico. Custom properties não devem ser usadas como valores de breakpoint em media queries.
 
@@ -387,6 +387,30 @@ A política de tokens é normativa e sua aplicação deve ser verificada por có
 - O relatório automatizado não substitui inspeção de CSS compilado, testes em navegador ou revisão visual desktop/mobile.
 
 A validação obrigatória executa os testes unitários e `python scripts/validate_design_tokens.py --changed-only <base-sha>` no contexto de PR. O inventário completo é executado com `--report`.
+
+
+### 12.6 Organização de componentes Astro e CSS
+
+No Astro Preview, cada componente reutilizável deve manter sua implementação em uma pasta própria, com arquivos separados para estrutura e apresentação:
+
+```text
+components/
+  ComponentName/
+    ComponentName.astro
+    ComponentName.css
+```
+
+- O arquivo `.astro` contém estrutura, semântica, composição, props e lógica necessária à renderização; não contém definições CSS.
+- O arquivo `.css` contém a apresentação do componente: layout, geometria, responsividade, estados, animações e ajustes tipográficos.
+- O componente importa explicitamente seu CSS, por exemplo `import "./ComponentName.css";`, para que a cadeia de build do Astro processe e associe os estilos.
+- Cada componente mantém seu próprio CSS junto ao respectivo arquivo Astro. Não criar um arquivo CSS único por página nem concentrar os estilos específicos de todos os componentes em `assets/main.scss`.
+- Tokens, temas, resets, estilos globais e regras genuinamente compartilhadas permanecem na camada global da aplicação, atualmente `assets/main.scss`.
+- Componentes não devem importar arquivos internos de outros componentes nem depender de seletores que atravessem seus limites. Compartilhamento visual deve usar tokens, padrões ou abstrações justificadas.
+- É proibido declarar blocos `<style>` — inclusive variantes global/scoped — em arquivos `.astro`, usar atributos `style=""`, CSS-in-JS ou injetar regras CSS por scripts/HTML gerado.
+- A política de tokens desta Skill aplica-se igualmente aos arquivos CSS dos componentes. Geometria estrutural exclusiva pode usar valores próprios justificados; cores, tipografia, espaçamento, bordas, raios, foco e movimento devem consumir tokens quando houver papel semântico adequado.
+- Valores dinâmicos devem ser representados por classes ou atributos semânticos e resolvidos no CSS do componente ou na camada global, nunca por estilos inline.
+
+A CI deve bloquear blocos `<style>` e atributos `style` em arquivos `.astro`, além de fiscalizar declarações visuais sem tokens nos arquivos CSS dos componentes. A revisão visual não substitui essas verificações estruturais.
 
 ## 13. Processo de migração e governança
 
@@ -561,7 +585,7 @@ A arquitetura distingue tokens primitivos, tokens semânticos, papéis de tema e
 ### 12.2 Regra para valores locais
 
 Não tratar toda declaração literal como violação. Classificar antes de migrar:
-- **Estrutura/geométrica:** grids, breakpoints, proporções e dimensões de mídia, posicionamento, recorte, overflow, largura/altura intrínseca e alinhamentos próprios podem permanecer no componente.
+- **Estrutura/geométrica:** grids, breakpoints, proporções e dimensões de mídia, posicionamento, recorte, overflow, largura/altura intrínseca e alinhamentos próprios podem ser específicos do componente e devem ser declarados no arquivo `.css` próprio, separado do `.astro`.
 - **Composição contextual:** espaçamentos e dimensões pontuais podem permanecer locais quando definem uma composição única; recorrência com a mesma intenção exige avaliar tokens existentes.
 - **Linguagem visual compartilhada:** cores, papéis tipográficos, raios, bordas, sombras, foco e movimento recorrentes devem consumir tokens semânticos. Novos valores literais exigem justificativa documentada.
 - **Exceção visual localizada:** gradientes, overlays e efeitos específicos podem permanecer locais quando não houver papel semântico adequado, desde que seletor, finalidade, consumidor e motivo sejam registrados.
@@ -591,6 +615,8 @@ Criar token semântico apenas para papel reutilizável identificável. Criar tok
 O Design System governa valores, contratos visuais, acessibilidade e comportamento de componentes; não depende de Markdown, Liquid, Jekyll, Astro ou de uma estratégia de autoria/publicação. A camada de publicação pode mudar sem redefinir a semântica visual. Decisões sobre fonte de conteúdo, renderer e composição editorial pertencem às frentes próprias de arquitetura editorial/publicação.
 
 ## Histórico de revisão
+- **3.4 — 27/12/2026:** define organização por pasta de componente com arquivos `.astro` e `.css` separados; mantém tokens e estilos globais na camada global e exige validação automatizada.
+
 
 - **3.2 — 26/12/2026:** consolida governança de valores locais, limites da fiscalização, distinção entre arquitetura de temas e implementação atual e independência da publicação.
 - **3.1 — 26/12/2026:** estabelece cálculo automatizado de contraste sobre os valores efetivos dos tokens CSS e explicita os limites aplicáveis a texto e foco.
