@@ -85,11 +85,11 @@ const classification = (value: unknown) => {
 const detailEntries = (sections: Record<string, unknown>, excluded: string[] = []) =>
   Object.entries(sections).filter(([key, value]) => !excluded.includes(key) && plainLines(value).length > 0);
 
-import CityEditorial from "./CityEditorial/CityEditorial.astro";
-import AttractionEditorial from "./AttractionEditorial/AttractionEditorial.astro";
-import FoodEditorial from "./FoodEditorial/FoodEditorial.astro";
-import RestaurantEditorial from "./RestaurantEditorial/RestaurantEditorial.astro";
-import StayEditorial from "./StayEditorial/StayEditorial.astro";
+import City from "./City/City.astro";
+import Attraction from "./Attraction/Attraction.astro";
+import Food from "./Food/Food.astro";
+import Restaurant from "./Restaurant/Restaurant.astro";
+import Stay from "./Stay/Stay.astro";
 const groups = [...sections].sort((a,b)=>a.sequence-b.sequence).map((section)=>({id:section.id,type:section.content_type,title:section.title,units:section.units}));
 const asRecord=(value:unknown):Record<string,any>=>typeof value==="object"&&value!==null&&!Array.isArray(value)?value as Record<string,any>:{};
 const mediaFor=(item:Record<string,any>)=>(Array.isArray(item.media_refs)?item.media_refs:[]).map((reference:Record<string,any>)=>media.find((asset)=>asset.id===reference.id)).filter((asset):asset is Record<string,any>=>Boolean(asset));
@@ -161,4 +161,4 @@ const classification = (value: unknown) => {
 const detailEntries = (sections: Record<string, unknown>, excluded: string[] = []) =>
   Object.entries(sections).filter(([key, value]) => !excluded.includes(key) && plainLines(value).length > 0);
 ---
-<div class="editorial-sections">{groups.map((group)=>{const entries=group.units.flatMap((unit)=>{const reference=unit.reference;if(!reference)return[];const item=items.find((candidate)=>candidate.scope===reference.scope&&candidate.type===reference.type&&candidate.id===reference.id);return item?[item]:[];});if(!entries.length)return null;return <section class="trip-route" aria-label={group.title} data-testid={`editorial-group-${group.type}`}><div class="catalog-heading"><div><h2>{group.title}</h2></div></div>{entries.map((item)=>{const props={item,images:mediaFor(item),priority:classification(item.classification),summary:typeof item.summary==="string"?item.summary:"",details:detailEntries(asRecord(item.sections)) ,titleFor,plainLines,detailEntries,classification};if(group.type==="CityEditorial")return <CityEditorial {...props} title={group.title} compact={compactCityHeader}/>;const Component=editorialComponents[group.type as keyof typeof editorialComponents];return Component?<Component {...props}/>:null;})}</section>;})}</div>
+<div class="editorial-sections">{groups.map((group)=>{const entries=group.units.flatMap((unit)=>{const reference=unit.reference;if(!reference)return[];const item=items.find((candidate)=>candidate.scope===reference.scope&&candidate.type===reference.type&&candidate.id===reference.id);return item?[item]:[];});if(!entries.length)return null;return <section class="trip-route" aria-label={group.title} data-testid={`editorial-group-${group.type}`}><div class="catalog-heading"><div><h2>{group.title}</h2></div></div>{entries.map((item)=>{const props={item,images:mediaFor(item),priority:classification(item.classification),summary:typeof item.summary==="string"?item.summary:"",details:detailEntries(asRecord(item.sections)) ,titleFor,plainLines,detailEntries,classification};if(group.type==="CityEditorial")return <City {...props} title={group.title} compact={compactCityHeader}/>;const Component=editorialComponents[group.type as keyof typeof editorialComponents];return Component?<Component {...props}/>:null;})}</section>;})}</div>
