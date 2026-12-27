@@ -16,6 +16,9 @@ jobs:
   migrate:
     runs-on: ubuntu-latest
     steps:
+      - name: Configurar formato de objetos Git SHA-256
+        run: git config --global init.defaultObjectFormat sha256
+
       - name: Checkout da branch de migração
         uses: actions/checkout@v4
         with:
