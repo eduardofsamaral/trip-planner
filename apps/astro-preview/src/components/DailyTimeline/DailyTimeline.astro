@@ -1,7 +1,7 @@
 ---
 import "./DailyTimeline.css";
 interface Props {
-  days: Array<{ dayNumber: number; kind: string; title: string; localDate?: string; summary?: string; entries: Array<Record<string, any>>; base?: { id?: string; name: string }; overnightPlace?: { id?: string; name: string }; }>;
+  days: Array<{ dayNumber: number; kind: string; title: string; localDate?: string; summary?: string; entries: Array<Record<string, any>>; base?: { name: string }; }>;
   formatDate: (value?: string) => string;
   transportModeLabel: (value?: string) => string;
 }
@@ -10,16 +10,7 @@ const mobilityLegend = (day: Props["days"][number]) => day.entries
   .filter((entry) => typeof entry.notes === "string" && entry.notes.startsWith("Modalidade indicada:"))
   .map((entry) => entry.notes.replace(/^Modalidade indicada:\s*/, ""));
 const mobilityIcon = (label: string) => /voo|aéreo/i.test(label) ? "✈️" : /barco|barca|philae/i.test(label) ? "⛵" : /ônibus|excursão/i.test(label) ? "🚌" : /motorista|carro|transfer/i.test(label) ? "🚐" : "🚶";
-const overnightProgress = (day: Props["days"][number]) => {
-  const place = day.overnightPlace ?? day.base;
-  if (!place) return undefined;
-  const nights = days.filter((candidate) => {
-    const candidatePlace = candidate.overnightPlace ?? candidate.base;
-    return candidatePlace?.id === place.id;
-  });
-  const current = nights.findIndex((candidate) => candidate.dayNumber === day.dayNumber) + 1;
-  return current > 0 ? { place: day.base?.name ?? place.name, current, total: nights.length } : undefined;
-};
+const baseLabel = (day: Props["days"][number]) => day.base?.name;
 ---
 <ol class="daily-timeline" data-testid="day-list" aria-label="Calendário diário da viagem">
   {days.map((day) => (
@@ -32,8 +23,8 @@ const overnightProgress = (day: Props["days"][number]) => {
             <h3>{day.title}</h3>
           </div>
           <div class="daily-timeline__meta">
-            {overnightProgress(day) && <span class="daily-timeline__overnight" aria-label={`Noite ${overnightProgress(day)?.current} de ${overnightProgress(day)?.total} em ${overnightProgress(day)?.place}`}>
-              <span aria-hidden="true">☾</span> {overnightProgress(day)?.place} · {overnightProgress(day)?.current}/{overnightProgress(day)?.total}
+            {baseLabel(day) && <span class="daily-timeline__overnight" aria-label={`Cidade-base: ${baseLabel(day)}`}>
+              <span aria-hidden="true">☾</span> {baseLabel(day)}
             </span>}
             {day.localDate && <time class="daily-timeline__date" datetime={day.localDate}>{formatDate(day.localDate)}</time>}
           </div>
