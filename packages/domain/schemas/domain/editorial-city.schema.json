@@ -8,7 +8,8 @@
     "id",
     "type",
     "title",
-    "subject_refs"
+    "subject_refs",
+    "sections"
   ],
   "properties": {
     "id": {
@@ -133,15 +134,14 @@
     "sections": {
       "type": "object",
       "additionalProperties": false,
+      "required": ["context"],
       "properties": {
+        "context": {
+          "type": "string",
+          "minLength": 1
+        },
         "cultural_identity": {
           "type": "string"
-        },
-        "heritage": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
         },
         "atmosphere": {
           "type": "string"
