@@ -145,7 +145,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(budgetItems.filter({ hasText: "Adicional de visitante estrangeiro adulto — interior da Pirâmide de Quéops" })).toContainText("EGP");
   await expect(budgetItems.filter({ hasText: "Ingresso abrangente de visitante estrangeiro adulto — Saqqara e Museu Imhotep" })).toContainText("EGP");
   await expect(budgetItems.filter({ hasText: "Ingresso de visitante estrangeiro adulto — Vale dos Reis" })).toContainText("EGP");
-  await expect(budgetItems.filter({ hasText: "e-Visa turístico" })).toContainText("USD");
+  await expect(budgetItems.filter({ hasText: "e-Visa turístico" })).toContainText("US$");
   await expect(page.locator('[data-budget-kind="optional"]')).toHaveCount(1);
   await expect(page.locator('[data-budget-category="trip_total"]')).toHaveCount(0);
 
