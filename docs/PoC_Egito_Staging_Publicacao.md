@@ -46,3 +46,8 @@ Converter a seleção editorial legada em uma fronteira explícita de publicaç�
 - Não substitui os contratos editoriais universais.
 - Não valida equivalência visual com Jekyll.
 - Não autoriza migrar Marrocos ou os outros roteiros.
+
+
+## Observação encontrada na fonte real
+
+O heading `## Cidades-base` aparece imediatamente antes do primeiro bloco PUBLIC, portanto permanece na faixa não classificada e não é selecionado. O staging não o promove por proximidade. A camada de apresentação futura deverá produzir a hierarquia estrutural a partir do contrato/layout; qualquer alteração no roteiro legado depende de decisão própria e não faz parte desta etapa.
