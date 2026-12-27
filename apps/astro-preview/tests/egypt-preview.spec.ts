@@ -8,7 +8,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page).toHaveTitle(/Egito — Preview Astro/);
   await expect(page.getByRole("heading", { name: "Egito", level: 1 })).toBeVisible();
   await expect(page.getByTestId("preview-status")).toContainText("Preview parcial");
-  await expect(page.getByTestId("preview-status")).toContainText("15 fichas editoriais migradas são exibidas");
+  await expect(page.getByTestId("preview-status")).toContainText("21 fichas editoriais migradas são exibidas");
   await expect(page.getByRole("tabpanel", { name: "Cairo/Gizé" }).getByTestId("editorial-content")).toBeVisible();
   await expect(page.getByText("Gastronomia egípcia").first()).toBeVisible();
   await expect(page.getByText("Downtown Cairo · Cairo, Egito").first()).toBeVisible();
