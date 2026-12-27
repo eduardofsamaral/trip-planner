@@ -1,15 +1,6 @@
 schema_version: 0.1.0
 trip_id: egypt-2027
 records:
-  - id: egypt-2027:budget-item:trip-total
-    type: BudgetItem
-    label: Orçamento total estimado para duas pessoas (inclui contingência de 10%)
-    amount_min: 37200
-    amount_max: 54000
-    currency: BRL
-    cost_scope: per_group
-    certainty: estimate
-    category: trip_total
   - id: egypt-2027:budget:abu-simbel-admission
     type: BudgetItem
     label: Abu Simbel · ingresso padrão · adulto estrangeiro

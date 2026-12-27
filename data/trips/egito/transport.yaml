@@ -1,29 +1,3 @@
 schema_version: 0.1.0
 trip_id: egypt-2027
-records:
-  - id: egypt-2027:transport-leg:cairo-aswan
-    type: TransportLeg
-    mode: flight
-    from:
-      scope: shared
-      type: Place
-      id: place:city:cairo-giza
-    to:
-      scope: shared
-      type: Place
-      id: place:city:aswan
-    certainty: suggestion
-    notes: "Cairo → Aswan · previsto no planejamento; operação e horários a confirmar. Estado: pending. Não representa reserva ou horário confirmado."
-  - id: egypt-2027:transport-leg:luxor-cairo
-    type: TransportLeg
-    mode: flight
-    from:
-      scope: shared
-      type: Place
-      id: place:city:luxor
-    to:
-      scope: shared
-      type: Place
-      id: place:city:cairo-giza
-    certainty: suggestion
-    notes: "Luxor → Cairo · previsto no planejamento; operação e horários a confirmar. Estado: pending. Não representa reserva ou horário confirmado."
+records: []
