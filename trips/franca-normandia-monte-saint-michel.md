@@ -66,7 +66,7 @@ Ainda não há distribuição de noites aprovada. A próxima rodada de pesquisa 
 |---|---|---|
 | Paris | Museus, patrimônio, bairros e chegada/saída internacional | Quantas noites são justificadas; aeroporto de chegada/saída; deslocamentos para Normandia. |
 | Bayeux ou Caen | Base regional para patrimônio e Normandia | Comparar trem, ônibus, excursões, atrações prioritárias e tempo porta a porta. |
-| Pontorson / região do Monte Saint-Michel | Noite para visitar o Monte em horários mais tranquilos | Comparar hospedagem próxima, shuttle, marés, horários e alternativa de excursão organizada. |
+| Pontorson / região do Monte Saint-Michel | Pernoite para visitar o Monte em horários mais tranquilos | Comparar hospedagem próxima, shuttle, marés, horários e alternativa de excursão organizada. |
 
 ## Transporte e acesso — pesquisa necessária
 
@@ -98,7 +98,7 @@ Incluir no detalhamento posterior contatos de emergência franceses, consulado b
 
 - [ ] Recuperar/confirmar quais cidades e atrações da Normandia o usuário quer priorizar; não inferir uma lista definitiva.
 - [ ] Comparar Bayeux e Caen como bases, incluindo conexões e tempo porta a porta.
-- [ ] Comparar noite próximo ao Monte Saint-Michel com excursão de dia inteiro.
+- [ ] Comparar pernoite próximo ao Monte Saint-Michel com excursão de dia inteiro.
 - [ ] Recomendar estação do ano com base em marés, clima, lotação e funcionamento de atrações.
 - [ ] Cotar REC–Paris e retorno a Recife, verificando escalas compatíveis com as regras de visto de trânsito do projeto.
 - [ ] Montar calendário de até 30 dias porta a porta e orçamento modelado quando houver escopo suficiente.
