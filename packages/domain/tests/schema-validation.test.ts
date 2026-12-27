@@ -53,6 +53,7 @@ describe("JSON Schema validation with Ajv 2020-12", () => {
   it("validates each existing domain entity schema against its current contract", () => {
     const examples: Record<string, object> = {
       "domain/place": { id: "place:city:cairo", type: "Place", name: "Cairo", place_type: "city" },
+      "domain/editorial-city": { id: "egypt:editorial:cairo", type: "CityEditorial", title: "Cairo", subject_refs: [{ scope: "shared", type: "Place", id: "place:city:cairo" }], about: "Cairo é a capital do Egito." },
       "domain/visit-group": { id: "egypt:visit-group:cairo", type: "VisitGroup", group_type: "base", title: "Cairo", places: [{ scope: "shared", type: "Place", id: "place:city:cairo" }] },
       "domain/route-stage": { id: "egypt:route-stage:one", type: "RouteStage", sequence: 1, from: { scope: "shared", type: "Place", id: "place:city:cairo" }, to: { scope: "shared", type: "Place", id: "place:city:aswan" } },
       "domain/day-plan": { id: "egypt:day:one", type: "DayPlan", day_number: 1, entries: [] },
