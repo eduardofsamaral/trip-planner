@@ -121,9 +121,6 @@ const routeMap = {
   ]
 };
 const budgetSummary = document.budgetSummary as Record<string, any> | undefined;
-const includedBudgetItems = document.includedBudgetItems;
-const optionalBudgetItems = document.optionalBudgetItems;
-const budgetCurrencyTotals = document.budgetSubtotals;
 const budgetCategoryTotals = document.budgetCategoryTotals;
 const budget = budgetSummary;
 const budgetPartySize = typeof budgetSummary?.party_size === "number" ? `${budgetSummary.party_size} pessoas` : undefined;
