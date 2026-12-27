@@ -1,0 +1,46 @@
+---
+import "./DailyTimeline.css";
+interface Props {
+  days: Array<{ dayNumber: number; kind: string; title: string; localDate?: string; summary?: string; entries: Array<Record<string, any>>; base?: { name: string }; overnightPlace?: { name: string } }>;
+  formatDate: (value?: string) => string;
+  activityTypeLabel: (value?: string) => string;
+  certaintyLabel: (value?: string) => string;
+  transportModeLabel: (value?: string) => string;
+}
+const { days, formatDate, activityTypeLabel, certaintyLabel, transportModeLabel } = Astro.props;
+---
+<ol class="daily-timeline" data-testid="day-list" aria-label="Calendário diário da viagem">
+  {days.map((day) => (
+    <li class:list={["daily-timeline__item", day.kind === "circuit" && "daily-timeline__item--circuit"]} data-testid="day-card">
+      <span class="daily-timeline__marker" aria-label={`Dia ${day.dayNumber}`}>{String(day.dayNumber).padStart(2, "0")}</span>
+      <article class="daily-timeline__card">
+        <header class="daily-timeline__header">
+          <div class="daily-timeline__heading">
+            <p class="daily-timeline__eyebrow">{day.kind === "transit" ? "Deslocamento" : day.kind === "excursion" ? "Excursão" : "Dia de visita"}</p>
+            <h3>{day.title}</h3>
+          </div>
+          {day.localDate && <time class="daily-timeline__date" datetime={day.localDate}>{formatDate(day.localDate)}</time>}
+        </header>
+        {day.summary && <p class="daily-timeline__summary">{day.summary}</p>}
+        {day.entries.length > 0 && <div class="daily-timeline__entries">
+          {day.entries.map((entry: Record<string, any>) => (
+            <div class="daily-timeline__entry">
+              <span class="daily-timeline__entry-label">
+                {entry.kind === "activity" && entry.activityType ? activityTypeLabel(entry.activityType) : entry.kind === "transport" ? `Transporte · ${transportModeLabel(entry.mode)}` : entry.kind === "excursion" ? `Excursão · ${transportModeLabel(entry.transportMode)}` : "Atividade"}
+                {entry.certainty ? ` · ${certaintyLabel(entry.certainty)}` : ""}
+              </span>
+              {entry.title !== day.title && <p class="daily-timeline__entry-title">{entry.title}</p>}
+              {entry.kind === "excursion" && <p>Saída de {entry.departureBase.name}{entry.destinations.length ? " · " + entry.destinations.map((place: Record<string, any>) => place.name).join(", ") : ""}{entry.overnightCount !== undefined ? " · " + entry.overnightCount + " noites" : ""}</p>}
+              {entry.kind === "excursion" && entry.exceptionCode && <p>{entry.exceptionCode}: {entry.exceptionJustification}</p>}
+              {entry.notes && <p>{entry.notes}</p>}
+            </div>
+          ))}
+        </div>}
+        {(day.base || day.overnightPlace) && <footer class="daily-timeline__logistics">
+          {day.base && <span><strong>Base:</strong> {day.base.name}</span>}
+          {day.overnightPlace && <span><strong>Noite em:</strong> {day.overnightPlace.name}</span>}
+        </footer>}
+      </article>
+    </li>
+  ))}
+</ol>

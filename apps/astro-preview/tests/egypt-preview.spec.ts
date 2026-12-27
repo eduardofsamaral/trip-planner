@@ -101,9 +101,20 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.getByTestId("editorial-card-StayEditorial")).toHaveCount(7);
   await expect(page.getByTestId("day-trip-card")).toHaveCount(3);
   await expect(page.getByTestId("day-card")).toHaveCount(16);
-  await expect(page.locator(".trip-timeline__period")).toHaveCount(16);
-  await expect(page.locator(".trip-timeline__period-label").filter({ hasText: "Aéreo" }).first()).toBeVisible();
-  await expect(page.locator(".trip-timeline__period-label").filter({ hasText: "Ônibus" }).first()).toBeVisible();
+  await expect(page.locator(".daily-timeline__entry")).toHaveCount(16);
+  await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: "Aéreo" }).first()).toBeVisible();
+  await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: "Ônibus" }).first()).toBeVisible();
+  const timeline = page.locator(".daily-timeline");
+  await expect(timeline).toHaveAttribute("aria-label", "Calendário diário da viagem");
+  const timelineWidth = await timeline.evaluate((element) => ({
+    width: element.getBoundingClientRect().width,
+    maxWidth: getComputedStyle(element).maxWidth,
+  }));
+  expect(timelineWidth.maxWidth).toBe("none");
+  expect(timelineWidth.width).toBeGreaterThan(900);
+  await expect(page.locator(".daily-timeline__card")).toHaveCount(16);
+  await expect(page.locator(".daily-timeline__logistics").first()).toContainText("Base:");
+  await expect(page.locator(".daily-timeline__entry").first()).not.toHaveCSS("background-color", "rgb(245, 243, 237)");
 
   await expect(page.getByRole("heading", { name: "Deslocamentos entre agrupamentos", exact: true })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Cidades-base", exact: true })).toBeVisible();
@@ -124,9 +135,9 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(executionSubtitle).toHaveCSS("max-width", "none");
   await expect(executionSubtitle).toHaveCSS("text-wrap", "pretty");
   const firstDay = page.getByTestId("day-card").first();
-  await expect(firstDay.locator(".trip-timeline__summary")).toContainText("Saída de Recife (REC)");
-  await expect(firstDay.locator(".trip-timeline__period p")).toContainText("Modalidade indicada: voo internacional.");
-  await expect(firstDay.locator(".trip-timeline__period p")).not.toContainText("Saída de Recife (REC)");
+  await expect(firstDay.locator(".daily-timeline__summary")).toContainText("Saída de Recife (REC)");
+  await expect(firstDay.locator(".daily-timeline__entry p")).toContainText("Modalidade indicada: voo internacional.");
+  await expect(firstDay.locator(".daily-timeline__entry p")).not.toContainText("Saída de Recife (REC)");
   await expect(page.getByRole("heading", { name: "Orçamento detalhado" })).toBeVisible();
   const cityNames = await page.locator(".trip-city-chapter h3").allTextContents();
   expect(cityNames).toHaveLength(3);
