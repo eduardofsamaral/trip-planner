@@ -6,6 +6,7 @@ import remarkGfm from "remark-gfm";
 import remarkFrontmatter from "remark-frontmatter";
 import remarkRehype from "remark-rehype";
 import rehypeRaw from "rehype-raw";
+import { scanLiquidSource, type LiquidSourceIssue, type LiquidSourceNode } from "./liquid-source-scanner.js";
 
 export interface SourceOrigin { sourceId: string; logicalPath: string; }
 export interface SourcePosition { byteOffset: number; line: number; column: number; }
@@ -24,6 +25,7 @@ export interface ParsedHybridSource {
   origin: SourceOrigin; sha256: string; raw: string;
   frontMatter?: { raw: string; value?: unknown; location: SourceLocation };
   bodyRaw: string; nodes: SourceNode[]; issues: SourceIssue[];
+  liquidNodes: LiquidSourceNode[]; liquidIssues: LiquidSourceIssue[];
 }
 
 type Position = { start?: { offset?: number; line?: number; column?: number }; end?: { offset?: number; line?: number; column?: number } };
@@ -123,6 +125,7 @@ function convertNode(
 export function parseHybridSource(source: string, origin: SourceOrigin): ParsedHybridSource {
   const sha256 = createHash("sha256").update(source, "utf8").digest("hex");
   const issues: SourceIssue[] = [];
+  const liquid = scanLiquidSource(source);
   const frontMatterTree = unified().use(remarkParse).use(remarkFrontmatter, ["yaml"]).parse(source) as unknown as AstNode;
   const first = frontMatterTree.children?.[0];
   let bodyStart = 0;
@@ -149,7 +152,7 @@ export function parseHybridSource(source: string, origin: SourceOrigin): ParsedH
     }
   } else if (/^(?:---|\\+\\+\\+)\s*\r?\n/.test(source) && !/\r?\n(?:---|\\+\\+)\s*(?:\r?\n|$)/.test(source)) {
     issues.push({ code: "frontmatter-unclosed", severity: "blocking", message: "Front matter iniciado, mas sem delimitador de fechamento.", location: sourceLocation(source, 0, source.indexOf("\n") + 1) });
-    return { origin, sha256, raw: source, bodyRaw: "", nodes: [], issues };
+    return { origin, sha256, raw: source, bodyRaw: "", nodes: [], issues, liquidNodes: liquid.nodes, liquidIssues: liquid.issues };
   }
   const bodyRaw = source.slice(bodyStart);
   const mdast = unified().use(remarkParse).use(remarkGfm).parse(bodyRaw) as unknown as AstNode;
@@ -168,5 +171,5 @@ export function parseHybridSource(source: string, origin: SourceOrigin): ParsedH
     }
     nodes.push(converted);
   }
-  return { origin, sha256, raw: source, ...(frontMatter ? { frontMatter } : {}), bodyRaw, nodes, issues };
+  return { origin, sha256, raw: source, ...(frontMatter ? { frontMatter } : {}), bodyRaw, nodes, issues, liquidNodes: liquid.nodes, liquidIssues: liquid.issues };
 }

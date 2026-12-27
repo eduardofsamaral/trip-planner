@@ -49,3 +49,89 @@ records:
       experiences:
         - "avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições."
       route_role: "Perfil: três noites em uma única base, com visitas distribuídas entre as margens leste e oeste e deslocamento posterior para a próxima etapa. A margem oeste deve ser tratada como excursão/transfer, não como extensão caminhável da margem leste."
+  - id: egypt-2027:editorial:koshari
+    type: FoodEditorial
+    title: Koshari (كشري)
+    summary: Uma refeição urbana substancial que combina grãos, massa, molho de tomate e cebola crocante — um dos pratos mais reconhecíveis do Egito moderno.
+    subject_refs:
+      - scope: trip
+        type: FoodExperience
+        id: egypt-2027:food-experience:koshari
+    media_refs:
+      - scope: trip
+        type: MediaUsage
+        id: egypt-2027:media-usage:koshari
+    sections:
+      context: Culinária nacional · comida urbana.
+      consumption: Pergunte o tamanho da porção e se o molho picante é servido separadamente. É uma refeição substancial.
+      where_to_find:
+        - scope: trip
+          type: Restaurant
+          id: egypt-2027:restaurant:koshary-abou-tarek
+      caveats:
+        - As receitas variam; o molho picante pode vir à parte.
+        - Contém trigo/glúten na massa. Confirmar composição, molhos e risco de contaminação cruzada diretamente com o estabelecimento.
+  - id: egypt-2027:editorial:koshary-abou-tarek
+    type: RestaurantEditorial
+    title: Koshary Abou Tarek
+    summary: Casa conhecida pelo koshari, no centro do Cairo. A imagem é histórica e serve apenas como referência documental do estabelecimento.
+    subject_refs:
+      - scope: trip
+        type: Restaurant
+        id: egypt-2027:restaurant:koshary-abou-tarek
+      - scope: shared
+        type: Place
+        id: place:city:cairo-giza
+    media_refs:
+      - scope: trip
+        type: MediaUsage
+        id: egypt-2027:media-usage:koshary-abou-tarek
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:koshary-aboutarek-official
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:koshary-aboutarek-prices
+    sections:
+      context: Restaurante especializado em koshari; o site oficial identifica a filial Shamblion/West El Balad.
+      specialties:
+        - Koshari · especialidade da casa
+      price_range: Como referência secundária, quatro tamanhos de koshari aparecem listados por EGP 55–110. Não é faixa geral oficial do estabelecimento.
+      opening_hours: Diretórios divergem entre 07h–01h e 09h–00h; o site oficial consultado não confirma horário. Confirmar antes da visita.
+      payment_methods:
+        - Cartão aparece em uma listagem, mas não foi confirmado pelo restaurante.
+      location_access: "16 Maarouf St., esquina com Champollion St., filial Shamblion/West El Balad, Downtown Cairo. Telefones oficiais: 16011 e +20 2 2577 5935. Site: https://www.koshary-aboutarek.com/en/branches"
+      suitability: Casa conhecida pelo prato associado à ficha gastronômica. Confirmar horário, preço vigente e meios de pagamento diretamente antes da visita.
+    classification: recommended
+  - id: egypt-2027:editorial:obelisk-nile-hotel
+    type: StayEditorial
+    title: Obelisk Nile Hotel
+    summary: Candidato territorial prioritário para o centro/Corniche de Aswan; a unidade e as condições do quarto ainda precisam ser confirmadas.
+    subject_refs:
+      - scope: trip
+        type: Stay
+        id: egypt-2027:stay:obelisk-nile-hotel
+      - scope: shared
+        type: Place
+        id: place:city:aswan
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:obelisk-official-category-prices
+    sections:
+      profile: Hotel indicado como candidato para a base de Aswan; recomendação editorial não significa seleção, disponibilidade ou reserva.
+      location_and_surroundings: Corniche El Nile, margem leste central. Comparar a caminhada real até souk, estação e ponto de pickup.
+      rooms_and_services:
+        - O site oficial lista Standard Garden View e Obelisk Nile Shore Room.
+        - Banheiro privativo e ar-condicionado são descritos para quartos do Obelisk Nile Towers; não transferir essas comodidades ao Obelisk Nile Hotel.
+      advantages:
+        - Candidato territorial prioritário para a região central/Corniche.
+        - O site oficial apresenta tarifas públicas por categoria.
+      limitations:
+        - Não há cotação vinculada a 01–05/03/2027.
+        - A identidade da unidade deve ser confirmada para evitar confusão com Obelisk Nile Towers.
+        - Banheiro privativo e climatização não estão confirmados para a categoria do Obelisk Nile Hotel.
+      price_and_conditions: "Site oficial lista Standard Garden View a US$ 111,65/noite e Obelisk Nile Shore Room a US$ 127,05/noite; não são tarifas vinculadas a 01–05/03/2027. Confirmar propriedade exata, categoria dupla, banheiro, climatização, total de quatro noites, taxas, cancelamento e disponibilidade."
+      suitability: Prioridade territorial recomendada para cotação, ainda sem elegibilidade da unidade nem seleção.
+    classification: recommended

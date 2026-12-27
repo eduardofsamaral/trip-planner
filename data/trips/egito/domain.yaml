@@ -1,0 +1,114 @@
+schema_version: 0.1.0
+trip_id: egypt-2027
+records:
+  - id: egypt-2027:food-experience:koshari
+    type: FoodExperience
+    name: Koshari (كشري)
+    description: Prato egípcio substancial que combina arroz, lentilhas, massa, grão-de-bico, molho de tomate, cebola frita e tempero de alho e vinagre.
+    ingredients:
+      - Arroz
+      - Lentilhas
+      - Massa
+      - Grão-de-bico
+      - Molho de tomate
+      - Cebola frita
+      - Alho
+      - Vinagre
+    allergens:
+      - Trigo/glúten (massa)
+    where_to_find:
+      - scope: trip
+        type: Restaurant
+        id: egypt-2027:restaurant:koshary-abou-tarek
+    meal_period: any
+  - id: egypt-2027:restaurant:koshary-abou-tarek
+    type: Restaurant
+    name: Koshary Abou Tarek
+    place:
+      scope: shared
+      type: Place
+      id: place:city:cairo-giza
+    price_level: unknown
+    certainty: fact
+  - id: egypt-2027:stay:obelisk-nile-hotel
+    type: Stay
+    name: Obelisk Nile Hotel
+    place:
+      scope: shared
+      type: Place
+      id: place:city:aswan
+    stay_type: hotel
+    certainty: suggestion
+    priority: recommended
+  - id: egypt-2027:evidence:koshary-aboutarek-official
+    type: Evidence
+    claim: O site oficial identifica a filial Shamblion/West El Balad como especializada em koshari e publica os canais oficiais de contato e endereço da unidade.
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.koshary-aboutarek.com/en/branches
+      - https://www.koshary-aboutarek.com/en/contact-us
+    notes: Dados de identidade, endereço e telefones reproduzidos na ficha editorial; reconfirmar antes da visita.
+  - id: egypt-2027:evidence:koshary-aboutarek-prices
+    type: Evidence
+    claim: Agregador de terceiros lista quatro tamanhos de koshari por EGP 55–110; valores não oficiais e não equivalem à faixa geral do restaurante.
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: "2026-12-07T00:00:00Z"
+    sources:
+      - https://menuwy.com/en/eg/cairo/koshary-abou-tarek
+    notes: Não converter os preços por tamanho em price_level ou faixa geral oficial.
+  - id: egypt-2027:evidence:obelisk-official-category-prices
+    type: Evidence
+    claim: O site oficial lista tarifas públicas por categoria para Standard Garden View (US$ 111,65/noite) e Obelisk Nile Shore Room (US$ 127,05/noite), sem vinculação às datas de 01–05/03/2027.
+    status: needs_reconfirmation
+    certainty: estimate
+    sources:
+      - https://obeliskhotels.com/room-list/
+    notes: A identidade Obelisk Nile Hotel deve permanecer distinta de Obelisk Nile Towers; não transferir comodidades entre as propriedades nem tratar estas tarifas como cotação para as datas.
+  - id: egypt-2027:media-asset:koshari
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Egyptian_Koshari.jpg?width=1200
+    media_type: image
+    credit: Basma · CC BY-SA 4.0
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg
+    alt_default: Koshari egípcio
+  - id: egypt-2027:media-usage:koshari
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: egypt-2027:media-asset:koshari
+    subject:
+      scope: trip
+      type: FoodExperience
+      id: egypt-2027:food-experience:koshari
+    role: hero
+    position: 0
+    caption: Koshari egípcio
+    alt: Koshari egípcio
+    visibility: public
+  - id: egypt-2027:media-asset:koshary-abou-tarek
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_Gaspa_-_Cairo%2C_Abou_Tarek_restourant.jpg?width=1200
+    media_type: image
+    credit: Francesco Gasparetti · CC BY 2.0
+    license: CC BY 2.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Cairo,_Abou_Tarek_restourant.jpg
+    alt_default: Fachada histórica do Koshary Abou Tarek, registro de 2007
+  - id: egypt-2027:media-usage:koshary-abou-tarek
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: egypt-2027:media-asset:koshary-abou-tarek
+    subject:
+      scope: trip
+      type: Restaurant
+      id: egypt-2027:restaurant:koshary-abou-tarek
+    role: hero
+    position: 0
+    caption: Fachada histórica do Koshary Abou Tarek · registro de 2007
+    alt: Fachada histórica do Koshary Abou Tarek, registro de 2007
+    visibility: public

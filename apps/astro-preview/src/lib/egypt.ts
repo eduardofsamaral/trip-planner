@@ -19,7 +19,11 @@ export function loadEgyptPreview() {
   const loaded = loadTripDataset({
     manifestYaml: readRepositoryFile("data/trips/egito/manifest.yaml"),
     sharedAggregateYamls: [readRepositoryFile("data/trips/egito/shared.yaml")],
-    aggregateYamls: [readRepositoryFile("data/trips/egito/trip.yaml")],
+    aggregateYamls: [
+      readRepositoryFile("data/trips/egito/trip.yaml"),
+      readRepositoryFile("data/trips/egito/domain.yaml"),
+      readRepositoryFile("data/trips/egito/editorial.yaml"),
+    ],
   }, validators);
 
   const blockingIssues = loaded.issues.filter((issue) => issue.severity === "blocking");
