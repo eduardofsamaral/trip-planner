@@ -91,6 +91,7 @@ describe("Egypt typed editorial aggregate", () => {
     expect(publication.editorialPreviewItems).toHaveLength(0);
     expect(publication.trip.id).toBe("egypt-2027");
     expect(publication.visitGroups.filter((item) => item.groupType === "base")).toHaveLength(3);
+    expect(publication.visitGroups.filter((item) => item.groupType === "base").map((item) => item.title)).toEqual(["Cairo/Gizé", "Aswan", "Luxor"]);
     expect(publication.visitGroups.filter((item) => item.groupType === "transit_connection")).toHaveLength(1);
     expect(publication.visitGroups.filter((item) => item.groupType === "day_trip")).toHaveLength(3);
     expect(publication.routeStages.map((item) => item.sequence)).toEqual([1, 2, 3]);
