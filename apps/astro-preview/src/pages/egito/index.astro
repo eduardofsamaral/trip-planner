@@ -182,7 +182,6 @@ const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
                         {entry.kind === "excursion" && <span>Excursão · {transportModeLabel(entry.transportMode)}</span>}
                         {entry.certainty && <span>{certaintyLabel(entry.certainty)}</span>}
                       </div>
-                      {entry.kind === "transport" && <p>{entry.from.name} → {entry.to.name}</p>}
                       {entry.kind === "excursion" && <p>Saída de {entry.departureBase.name}{entry.destinations.length ? " · " + entry.destinations.map((place) => place.name).join(", ") : ""}{entry.overnightCount !== undefined ? " · " + entry.overnightCount + " pernoites" : ""}</p>}
                       {entry.kind === "excursion" && entry.exceptionCode && <p>{entry.exceptionCode}: {entry.exceptionJustification}</p>}
                       {entry.notes && entry.notes !== day.summary && <p>{entry.notes}</p>}
