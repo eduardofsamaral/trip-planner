@@ -13,6 +13,21 @@ test("renders Morocco from structured aggregates with bases, circuit and editori
   await expect(page.getByTestId("editorial-content")).toBeVisible();
 
   await expect(page.locator(".trip-bases .trip-base")).toHaveCount(5);
+  const routeTrack = page.getByTestId("intercity-route");
+  await expect(routeTrack).toHaveAttribute("role", "region");
+  await expect(routeTrack).toHaveAttribute("aria-roledescription", "carrossel");
+  await expect(routeTrack.locator(".trip-base")).toHaveCount(5);
+  await expect(routeTrack.locator(".trip-transfer")).toHaveCount(2);
+  const routeLayout = await routeTrack.evaluate((element) => {
+    const style = getComputedStyle(element);
+    const items = Array.from(element.children) as HTMLElement[];
+    return { direction: style.flexDirection, alignment: style.alignItems, overflow: element.scrollWidth > element.clientWidth, widths: items.map((item) => Math.round(item.getBoundingClientRect().width)), order: items.map((item) => item.getAttribute("data-route-item")) };
+  });
+  expect(routeLayout.direction).toBe("row");
+  expect(routeLayout.alignment).toBe("stretch");
+  expect(routeLayout.overflow).toBe(true);
+  expect(routeLayout.widths.filter((_, index) => routeLayout.order[index] !== "transfer").every((width) => width >= 360)).toBe(true);
+  expect(routeLayout.order).toEqual(["base", "circuit", "base", "transfer", "base", "transfer", "base"]);
   await expect(page.locator(".trip-timeline__item")).toHaveCount(20);
   await expect(page.getByTestId("day-trip-card")).toHaveCount(2);
   await expect(page.locator(".experience-card")).toHaveCount(16);
