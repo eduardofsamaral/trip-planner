@@ -24,7 +24,7 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(pageBackground).toBe("rgb(247, 246, 242)");
 
   await expect(page.locator(".experience-card")).toHaveCount(9);
-  const gemAttraction = page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Grande Museu Egípcio" });
+  const gemAttraction = page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Grande Museu Egípcio" }).first();
   await expect(gemAttraction.locator('[data-indicator="duration"]')).toContainText("Duração estimada");
   await expect(gemAttraction.locator('[data-indicator="hours"]')).toContainText("Horários");
   await expect(gemAttraction.getByTestId("attraction-indicator").filter({ hasText: "EGP" })).toHaveCount(1);
