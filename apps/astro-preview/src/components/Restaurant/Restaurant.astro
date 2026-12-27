@@ -1,0 +1,125 @@
+---
+import "./Restaurant.css";
+
+interface Props {
+  item: Record<string, any>;
+  images: Record<string, any>[];
+  priority?: Record<string, any>;
+  summary: string;
+  details: [string, unknown][];
+  titleFor: (key: string) => string;
+  plainLines: (value: unknown) => string[];
+}
+
+const {
+  item,
+  images,
+  priority,
+  summary,
+  details,
+  titleFor,
+  plainLines,
+} = Astro.props;
+
+const sections = item.sections ?? {};
+---
+
+<article
+  class="entity-card restaurant-card restaurant-card--compact"
+  aria-label={item.title}
+  data-testid="editorial-card-RestaurantEditorial"
+>
+  <div class="restaurant-card__restaurant-overview">
+    <figure
+      class:list={[
+        "restaurant-card__photo",
+        !images[0] && "restaurant-card__photo--fallback",
+      ]}
+    >
+      {
+        images[0] ? (
+          <img
+            src={images[0].uri}
+            alt={images[0].alt ?? item.title}
+            loading="lazy"
+          />
+        ) : (
+          <img
+            src="/trip-planner/assets/images/restaurant-placeholder.webp"
+            alt=""
+            aria-hidden="true"
+            loading="lazy"
+          />
+        )
+      }
+    </figure>
+
+    <div class="restaurant-card__top-content">
+      <header class="restaurant-card__header">
+        <div class="restaurant-card__identity">
+          <div class="restaurant-card__identity-copy">
+            <h4 class="restaurant-card__title">{item.title}</h4>
+            <p class="restaurant-card__area">
+              {sections.area_label ?? "Localização não informada"}
+            </p>
+          </div>
+        </div>
+        {
+          priority && (
+            <span
+              class:list={[
+                "atlas-classification-badge",
+                `atlas-classification-badge--${priority.tone}`,
+              ]}
+            >
+              {priority.label}
+            </span>
+          )
+        }
+      </header>
+
+      {summary && <p class="restaurant-card__lead">{summary}</p>}
+
+      {
+        sections.specialties && (
+          <div class="restaurant-card__facts">
+            <span class="atlas-chip">
+              <span class="atlas-chip__label">Especialidade</span>
+              <strong class="atlas-chip__value">
+                {plainLines(sections.specialties).join(" · ")}
+              </strong>
+            </span>
+          </div>
+        )
+      }
+    </div>
+  </div>
+
+  {
+    details.length > 0 && (
+      <details class="restaurant-card__more">
+        <summary>Menu e informações práticas</summary>
+        <div class="restaurant-card__more-content">
+          <div class="restaurant-card__details">
+            {details.map(([key, value]) => (
+              <section class="info-section restaurant-card__detail">
+                <h6 class="info-section__title">{titleFor(key)}</h6>
+                <div class="info-section__content">
+                  {Array.isArray(value) ? (
+                    <ul>
+                      {plainLines(value).map((line) => (
+                        <li>{line}</li>
+                      ))}
+                    </ul>
+                  ) : (
+                    plainLines(value).map((line) => <p>{line}</p>)
+                  )}
+                </div>
+              </section>
+            ))}
+          </div>
+        </div>
+      </details>
+    )
+  }
+</article>

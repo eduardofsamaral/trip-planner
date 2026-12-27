@@ -1,4 +1,10 @@
 ---
+import City from "./City/City.astro";
+import Attraction from "./Attraction/Attraction.astro";
+import Food from "./Food/Food.astro";
+import Restaurant from "./Restaurant/Restaurant.astro";
+import Stay from "./Stay/Stay.astro";
+
 interface Props {
   items: Array<Record<string, any>>;
   media: Array<Record<string, any>>;
@@ -8,14 +14,31 @@ interface Props {
     title: string;
     sequence: number;
     content_type: string;
-    units: Array<{ reference?: { scope: string; type: string; id: string } }>;
+    units: Array<{
+      reference?: {
+        scope: string;
+        type: string;
+        id: string;
+      };
+    }>;
   }>;
 }
-const { items, media, sections, compactCityHeader = false } = Astro.props;
+
+const {
+  items,
+  media,
+  sections,
+  compactCityHeader = false,
+} = Astro.props;
 
 const groups = [...sections]
   .sort((a, b) => a.sequence - b.sequence)
-  .map((section) => ({ id: section.id, type: section.content_type, title: section.title, units: section.units }));
+  .map((section) => ({
+    id: section.id,
+    type: section.content_type,
+    title: section.title,
+    units: section.units,
+  }));
 
 const asRecord = (value: unknown): Record<string, any> =>
   typeof value === "object" && value !== null && !Array.isArray(value)
@@ -24,7 +47,9 @@ const asRecord = (value: unknown): Record<string, any> =>
 
 const mediaFor = (item: Record<string, any>) =>
   (Array.isArray(item.media_refs) ? item.media_refs : [])
-    .map((reference: Record<string, any>) => media.find((asset) => asset.id === reference.id))
+    .map((reference: Record<string, any>) =>
+      media.find((asset) => asset.id === reference.id),
+    )
     .filter((asset): asset is Record<string, any> => Boolean(asset));
 
 const sectionTitles: Record<string, string> = {
@@ -60,285 +85,151 @@ const titleFor = (key: string) =>
 
 const plainLines = (value: unknown): string[] => {
   if (typeof value === "string" && value.trim()) return [value];
-  if (Array.isArray(value)) return value.filter((entry): entry is string => typeof entry === "string" && Boolean(entry.trim()));
+
+  if (Array.isArray(value)) {
+    return value.filter(
+      (entry): entry is string =>
+        typeof entry === "string" && Boolean(entry.trim()),
+    );
+  }
+
   if (value && typeof value === "object") {
     return Object.entries(value as Record<string, unknown>)
-      .filter(([key, entry]) => !key.endsWith("_refs") && typeof entry === "string" && Boolean(entry.trim()))
+      .filter(
+        ([key, entry]) =>
+          !key.endsWith("_refs") &&
+          typeof entry === "string" &&
+          Boolean(entry.trim()),
+      )
       .map(([key, entry]) => `${titleFor(key)}: ${entry}`);
   }
+
   return [];
 };
 
 const classification = (value: unknown) => {
   const key = String(value ?? "");
-  const map: Record<string, { label: string; className: string; tone: string }> = {
-    must_see: { label: "Imperdível", className: "must-see", tone: "emphasis" },
-    recommended: { label: "Recomendada", className: "recommended", tone: "positive" },
-    complementary: { label: "Complementar", className: "complementary", tone: "muted" },
-    alternative: { label: "Alternativa", className: "alternative", tone: "info" },
-    less_suitable: { label: "Menor adequação", className: "less-suitable", tone: "warning" },
-    excluded: { label: "Excluída da comparação", className: "excluded", tone: "neutral" },
+  const map: Record<
+    string,
+    { label: string; className: string; tone: string }
+  > = {
+    must_see: {
+      label: "Imperdível",
+      className: "must-see",
+      tone: "emphasis",
+    },
+    recommended: {
+      label: "Recomendada",
+      className: "recommended",
+      tone: "positive",
+    },
+    complementary: {
+      label: "Complementar",
+      className: "complementary",
+      tone: "muted",
+    },
+    alternative: {
+      label: "Alternativa",
+      className: "alternative",
+      tone: "info",
+    },
+    less_suitable: {
+      label: "Menor adequação",
+      className: "less-suitable",
+      tone: "warning",
+    },
+    excluded: {
+      label: "Excluída da comparação",
+      className: "excluded",
+      tone: "neutral",
+    },
   };
+
   return map[key];
 };
 
-const detailEntries = (sections: Record<string, unknown>, excluded: string[] = []) =>
-  Object.entries(sections).filter(([key, value]) => !excluded.includes(key) && plainLines(value).length > 0);
----
-<div class="editorial-sections">
-  {groups.map((group) => {
-    const entries = group.units.flatMap((unit) => {
-      const reference = unit.reference;
-      if (!reference) return [];
-      const item = items.find((candidate) =>
-        candidate.scope === reference.scope &&
-        candidate.type === reference.type &&
-        candidate.id === reference.id,
-      );
-      return item ? [item] : [];
-    });
-    if (!entries.length) return null;
+const detailEntries = (
+  sections: Record<string, unknown>,
+  excluded: string[] = [],
+) =>
+  Object.entries(sections).filter(
+    ([key, value]) =>
+      !excluded.includes(key) && plainLines(value).length > 0,
+  );
 
-    if (group.type === "CityEditorial") {
+const editorialComponents = {
+  AttractionEditorial: Attraction,
+  FoodEditorial: Food,
+  RestaurantEditorial: Restaurant,
+  StayEditorial: Stay,
+};
+---
+
+<div class="editorial-sections">
+  {
+    groups.map((group) => {
+      const entries = group.units.flatMap((unit) => {
+        const reference = unit.reference;
+
+        if (!reference) return [];
+
+        const item = items.find(
+          (candidate) =>
+            candidate.scope === reference.scope &&
+            candidate.type === reference.type &&
+            candidate.id === reference.id,
+        );
+
+        return item ? [item] : [];
+      });
+
+      if (!entries.length) return null;
+
       return (
-        <section class="trip-route" aria-label={group.title} data-testid="editorial-group-CityEditorial">
+        <section
+          class="trip-route"
+          aria-label={group.title}
+          data-testid={`editorial-group-${group.type}`}
+        >
           <div class="catalog-heading">
-            <div><h2>{group.title}</h2></div>
+            <div>
+              <h2>{group.title}</h2>
+            </div>
           </div>
+
           {entries.map((item) => {
-            const about = typeof item.about === "string" ? item.about.trim() : "";
-            const citySections = detailEntries(asRecord(item.sections), ["context"]);
-            return (
-              <article>
-                {!compactCityHeader && (
-                  <header class="trip-city-chapter">
-                    <div class="trip-city-chapter__topline"><p class="trip-city-chapter__eyebrow">Cidade-base</p></div>
-                    <div class="trip-city-chapter__identity">
-                      <div class="trip-city-chapter__copy">
-                        <h3>{item.title}</h3>
-                      </div>
-                    </div>
-                  </header>
-                )}
-                <div class="trip-city-section__editorial city-editorial-context">
-                  {about && <p>{about}</p>}
-                  {citySections.map(([key, value]) => (
-                    <section class="info-section">
-                      <h5 class="info-section__title">{titleFor(key)}</h5>
-                      <div class="info-section__content">
-                        {Array.isArray(value)
-                          ? <ul>{plainLines(value).map((line) => <li>{line}</li>)}</ul>
-                          : plainLines(value).map((line) => <p>{line}</p>)}
-                      </div>
-                    </section>
-                  ))}
-                </div>
-              </article>
-            );
+            const props = {
+              item,
+              images: mediaFor(item),
+              priority: classification(item.classification),
+              summary:
+                typeof item.summary === "string" ? item.summary : "",
+              details: detailEntries(asRecord(item.sections)),
+              titleFor,
+              plainLines,
+              detailEntries,
+              classification,
+            };
+
+            if (group.type === "CityEditorial") {
+              return (
+                <City
+                  {...props}
+                  title={group.title}
+                  compact={compactCityHeader}
+                />
+              );
+            }
+
+            const Component =
+              editorialComponents[
+                group.type as keyof typeof editorialComponents
+              ];
+
+            return Component ? <Component {...props} /> : null;
           })}
         </section>
       );
-    }
-
-    return (
-      <section class="trip-route" aria-label={group.title} data-testid={`editorial-group-${group.type}`}>
-        <div class="catalog-heading">
-          <div><h2>{group.title}</h2></div>
-        </div>
-        {entries.map((item) => {
-          const sections = asRecord(item.sections);
-          const images = mediaFor(item);
-          const priority = classification(item.classification);
-          const summary = typeof item.summary === "string" ? item.summary : "";
-          const details = detailEntries(sections);
-
-          if (group.type === "AttractionEditorial") {
-            return (
-              <article class="experience-card experience-card--feature experience-card--image-first" data-testid="editorial-card-AttractionEditorial">
-                {images[0] && (
-                  <figure class="experience-card__photo experience-card__photo--wide">
-                    <img src={images[0].uri} alt={images[0].alt ?? item.title} loading="lazy" />
-                    {(images[0].caption || images[0].credit) && <figcaption>{images[0].caption}{images[0].credit ? ` · ${images[0].credit}` : ""}</figcaption>}
-                  </figure>
-                )}
-                <header class="experience-card__header">
-                  <h4 class="experience-card__title">{item.title}</h4>
-                  {priority && <span class:list={["experience-card__priority", `experience-card__priority--${priority.className}`]}>{priority.label}</span>}
-                </header>
-                {summary && <div class="experience-card__intro"><p>{summary}</p></div>}
-                {details.length > 0 && (
-                  <details class="experience-card__disclosure">
-                    <summary class="experience-card__disclosure-summary">Detalhes da visita e contexto</summary>
-                    <div class="experience-card__details">
-                      {details.map(([key, value]) => (
-                        <section class="info-section experience-card__detail">
-                          <h5 class="info-section__title">{titleFor(key)}</h5>
-                          <div class="info-section__content">
-                            {Array.isArray(value)
-                              ? <ul>{plainLines(value).map((line) => <li>{line}</li>)}</ul>
-                              : plainLines(value).map((line) => <p>{line}</p>)}
-                          </div>
-                        </section>
-                      ))}
-                    </div>
-                  </details>
-                )}
-                {images.length > 1 && (
-                  <div class="experience-card__gallery">
-                    {images.slice(1).map((asset) => (
-                      <figure class="experience-card__photo">
-                        <img src={asset.uri} alt={asset.alt ?? item.title} loading="lazy" />
-                        {asset.caption && <figcaption>{asset.caption}{asset.credit ? ` · ${asset.credit}` : ""}</figcaption>}
-                      </figure>
-                    ))}
-                  </div>
-                )}
-              </article>
-            );
-          }
-
-          if (group.type === "FoodEditorial") {
-            const foodDetails = detailEntries(sections, ["context"]);
-            return (
-              <article class="food-card food-card--dish" aria-label={item.title} data-testid="editorial-card-FoodEditorial">
-                <div class="food-card__dish-row">
-                  <figure class:list={["food-card__photo", !images[0] && "food-card__photo--fallback"]}>
-                    {images[0]
-                      ? <img src={images[0].uri} alt={images[0].alt ?? item.title} loading="lazy" />
-                      : <img src="/trip-planner/assets/images/food-placeholder.svg" alt="" aria-hidden="true" loading="lazy" />}
-                  </figure>
-                  <div class="food-card__dish-summary">
-                    <header class="food-card__header">
-                      <div>
-                        <h4 class="food-card__title">{item.title}</h4>
-                        <p class="food-card__eyebrow">{sections.category_label ?? "Gastronomia local"}</p>
-                      </div>
-                      {priority && <span class:list={["atlas-classification-badge", `atlas-classification-badge--${priority.tone}`, "food-card__badge"]}>{priority.label}</span>}
-                    </header>
-                    {summary && <p class="food-card__lead">{summary}</p>}
-                    {sections.context && <div class="food-card__facts"><span class="atlas-chip"><span class="atlas-chip__label">Contexto</span><strong class="atlas-chip__value">{plainLines(sections.context).join(" ")}</strong></span></div>}
-                  </div>
-                </div>
-                {foodDetails.length > 0 && (
-                  <details class="food-card__more">
-                    <summary>Ingredientes, experiência e onde encontrar</summary>
-                    <div class="food-card__more-content">
-                      <div class="food-card__details">
-                        {foodDetails.map(([key, value]) => (
-                          <section class="info-section food-card__detail">
-                            <h6 class="info-section__title">{titleFor(key)}</h6>
-                            <div class="info-section__content">
-                              {Array.isArray(value)
-                                ? <ul>{plainLines(value).map((line) => <li>{line}</li>)}</ul>
-                                : plainLines(value).map((line) => <p>{line}</p>)}
-                            </div>
-                          </section>
-                        ))}
-                      </div>
-                    </div>
-                  </details>
-                )}
-                {images[0]?.caption && <div class="food-card__dish-credit">{images[0].caption}{images[0].credit ? ` · ${images[0].credit}` : ""}</div>}
-              </article>
-            );
-          }
-
-          if (group.type === "RestaurantEditorial") {
-            const restaurantDetails = detailEntries(sections, ["specialties"]);
-            return (
-              <article class="entity-card restaurant-card restaurant-card--compact" aria-label={item.title} data-testid="editorial-card-RestaurantEditorial">
-                <div class="restaurant-card__restaurant-overview">
-                  <figure class:list={["restaurant-card__photo", !images[0] && "restaurant-card__photo--fallback"]}>
-                    {images[0]
-                      ? <img src={images[0].uri} alt={images[0].alt ?? item.title} loading="lazy" />
-                      : <img src="/trip-planner/assets/images/restaurant-placeholder.webp" alt="" aria-hidden="true" loading="lazy" />}
-                  </figure>
-                  <div class="restaurant-card__top-content">
-                    <header class="restaurant-card__header">
-                      <div class="restaurant-card__identity">
-                        <div class="restaurant-card__identity-copy">
-                          <h4 class="restaurant-card__title">{item.title}</h4>
-                          <p class="restaurant-card__area">{sections.area_label ?? "Localização não informada"}</p>
-                        </div>
-                      </div>
-                      {priority && <span class:list={["atlas-classification-badge", `atlas-classification-badge--${priority.tone}`]}>{priority.label}</span>}
-                    </header>
-                    {summary && <p class="restaurant-card__lead">{summary}</p>}
-                    {sections.specialties && <div class="restaurant-card__facts"><span class="atlas-chip"><span class="atlas-chip__label">Especialidade</span><strong class="atlas-chip__value">{plainLines(sections.specialties).join(" · ")}</strong></span></div>}
-                  </div>
-                </div>
-                {restaurantDetails.length > 0 && (
-                  <details class="restaurant-card__more">
-                    <summary>Menu e informações práticas</summary>
-                    <div class="restaurant-card__more-content">
-                      <div class="restaurant-card__details">
-                        {restaurantDetails.map(([key, value]) => (
-                          <section class="info-section restaurant-card__detail">
-                            <h6 class="info-section__title">{titleFor(key)}</h6>
-                            <div class="info-section__content">
-                              {Array.isArray(value)
-                                ? <ul>{plainLines(value).map((line) => <li>{line}</li>)}</ul>
-                                : plainLines(value).map((line) => <p>{line}</p>)}
-                            </div>
-                          </section>
-                        ))}
-                      </div>
-                    </div>
-                  </details>
-                )}
-              </article>
-            );
-          }
-
-          if (group.type === "StayEditorial") {
-            const stayPriority = priority ?? classification("recommended");
-            return (
-              <article class="entity-card stay-card stay-card--recommended" aria-label={item.title} data-testid="editorial-card-StayEditorial">
-                <div class="stay-card__top">
-                  <figure class:list={["stay-card__photo", !images[0] && "stay-card__photo--fallback"]}>
-                    {images[0]
-                      ? <img src={images[0].uri} alt={images[0].alt ?? item.title} loading="lazy" />
-                      : <img src="/trip-planner/assets/images/hotel-placeholder.webp" alt="" aria-hidden="true" loading="lazy" />}
-                  </figure>
-                  <div class="stay-card__top-content">
-                    <header class="stay-card__header">
-                      <div class="stay-card__identity">
-                        <h4 class="stay-card__title">{item.title}</h4>
-                        <p class="stay-card__area">{sections.area_label ?? "Localização não informada"}</p>
-                      </div>
-                      <div class="stay-card__labels">
-                        {stayPriority && <span class:list={["atlas-classification-badge", `atlas-classification-badge--${stayPriority.tone}`]}>{stayPriority.label}</span>}
-                      </div>
-                    </header>
-                    {summary && <p class="stay-card__fit">{summary}</p>}
-                  </div>
-                </div>
-                {details.length > 0 && (
-                  <details class="stay-card__more">
-                    <summary>Preço, condições e detalhes da propriedade</summary>
-                    <div class="stay-card__more-content">
-                      <div class="stay-card__facts">
-                        {details.map(([key, value]) => (
-                          <section class="info-section stay-card__fact">
-                            <h6 class="info-section__title">{titleFor(key)}</h6>
-                            <div class="info-section__content">
-                              {Array.isArray(value)
-                                ? <ul>{plainLines(value).map((line) => <li>{line}</li>)}</ul>
-                                : plainLines(value).map((line) => <p>{line}</p>)}
-                            </div>
-                          </section>
-                        ))}
-                      </div>
-                    </div>
-                  </details>
-                )}
-              </article>
-            );
-          }
-
-          return null;
-        })}
-      </section>
-    );
-  })}
+    })
+  }
 </div>
