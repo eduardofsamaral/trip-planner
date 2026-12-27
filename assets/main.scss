@@ -868,7 +868,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   text-align: center;
   line-height: 1.35;
 }
-.trip-transfer--pending { opacity: .8; }
+.trip-transfer--pending { color: var(--ds-semantic-color-text-secondary); }
 .trip-base--circuit {
   border: 1px solid var(--ds-semantic-color-circuit);
   background: var(--ds-semantic-color-surface-soft);
