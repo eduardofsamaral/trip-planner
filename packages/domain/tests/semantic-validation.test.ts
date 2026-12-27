@@ -468,6 +468,8 @@ describe("validateDomain — approved Egypt cross-record contracts", () => {
     expect(validateDomain(valid([item,invalid])).map(issue=>issue.code)).toContain("budget-summary-overlapping-reference");
     const missingQuantity = {...item,quantity:undefined};
     expect(validateDomain(valid([missingQuantity,summary])).map(issue=>issue.code)).toContain("budget-summary-quantity-required");
+    const optionalMissingQuantity = {...summary, included_item_refs:[], optional_item_refs:[typed("BudgetItem",item.id)]};
+    expect(validateDomain(valid([missingQuantity,optionalMissingQuantity])).map(issue=>issue.code)).toContain("budget-summary-optional-quantity-required");
   });
 
   it("blocks a long excursion without F04 and an F04 excursion with insufficient visit time", () => {
