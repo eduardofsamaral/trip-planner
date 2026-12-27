@@ -1,5 +1,5 @@
 import type { DomainDataset, DomainRecord } from "./semantic-validation.js";
-import type { PublicationStage, SelectedEditorialBlock, SiteVisibility } from "./publication-staging.js";
+import { validatePublicationPlan, type PublicationPlan } from "./publication-plan.js";
 
 export interface PublicationPlace {
   id: string;
@@ -86,11 +86,6 @@ export interface PublicationMedia {
   license?: string;
 }
 
-export interface UncomposedEditorialBlock {
-  index: number;
-  sourceRange: SelectedEditorialBlock["sourceRange"];
-}
-
 export interface PublicationCompositionIssue {
   code: string;
   message: string;
@@ -103,7 +98,7 @@ export interface PublicationDocument {
     id: string;
     title: string;
     planningStatus?: string;
-    siteVisibility: SiteVisibility;
+    siteVisibility: "public" | "withheld";
     travelWindow?: { start?: string; end?: string; flexible?: boolean };
   };
   places: PublicationPlace[];
@@ -112,10 +107,15 @@ export interface PublicationDocument {
   dayPlans: PublicationDayPlan[];
   budgetItems: DomainRecord[];
   editorialItems: DomainRecord[];
+  editorialPreviewItems: DomainRecord[];
   media: PublicationMedia[];
   coverage: {
-    selectedEditorialBlockCount: number;
-    uncomposedEditorialBlocks: UncomposedEditorialBlock[];
+    inventoryStatus: "complete" | "incomplete";
+    publicUnitCount: number;
+    migratedUnitCount: number;
+    pendingUnitCount: number;
+    excludedUnitCount: number;
+    internalUnitCount: number;
     editorialRecordCount: number;
   };
   issues: PublicationCompositionIssue[];
@@ -247,30 +247,20 @@ function resolveDayEntry(
   };
 }
 
-const editorialTypes = new Set([
-  "AttractionEditorial",
-  "FoodEditorial",
-  "RestaurantEditorial",
-  "StayEditorial",
-  "CityEditorial",
-]);
-
 /**
- * Builds a renderer-neutral publication document from validated domain data
- * and explicitly staged public source blocks.
- *
- * This adapter never evaluates Liquid, renders HTML, parses presentation
- * classes, or copies legacy source into the publication model. Until a
- * selected source block has an explicit typed editorial representation, the
- * document remains partial and cannot be treated as publishable.
+ * Builds a renderer-neutral publication document from canonical domain data
+ * and a validated, source-independent Publication Plan. Source locators are
+ * retained for traceability only; no Markdown is read or interpreted here.
  */
 export function composePublicationDocument(
   dataset: DomainDataset,
-  stage: PublicationStage,
+  plan: PublicationPlan,
 ): PublicationDocument {
   const issues: PublicationCompositionIssue[] = [];
   const manifest = dataset.manifest;
   const siteVisibility = manifest.site_visibility === "withheld" ? "withheld" : "public";
+  const planResult = validatePublicationPlan(plan, dataset);
+  issues.push(...planResult.issues.map((item) => ({ code: item.code, message: item.message, path: item.path })));
   const empty: Omit<PublicationDocument, "status" | "issues"> = {
     trip: {
       id: manifest.trip_id,
@@ -285,18 +275,15 @@ export function composePublicationDocument(
     dayPlans: [] as PublicationDayPlan[],
     budgetItems: [] as DomainRecord[],
     editorialItems: [] as DomainRecord[],
+    editorialPreviewItems: [] as DomainRecord[],
     media: [] as PublicationMedia[],
     coverage: {
-      selectedEditorialBlockCount: stage.selectedBlocks.length,
-      uncomposedEditorialBlocks: stage.selectedBlocks.map(({ index, sourceRange }) => ({ index, sourceRange })),
-      editorialRecordCount: 0,
+      ...planResult.coverage,
+      editorialRecordCount: planResult.editorialItems.length,
     },
   };
 
-  if (stage.status === "blocked") {
-    return { ...empty, status: "blocked", issues: stage.issues.map((item) => ({ code: item.code, message: item.message, ...(item.sourceLine ? { path: `line:${item.sourceLine}` } : {}) })) };
-  }
-  if (stage.status === "withheld" || siteVisibility === "withheld") {
+  if (siteVisibility === "withheld") {
     return { ...empty, status: "withheld", issues: [] };
   }
   if (manifest.site_visibility !== "public") {
@@ -365,7 +352,8 @@ export function composePublicationDocument(
   }).sort((a, b) => a.dayNumber - b.dayNumber);
 
   const budgetItems = recordsOf("BudgetItem");
-  const editorialItems = dataset.records.filter((record) => editorialTypes.has(String(record.type)));
+  const editorialItems = planResult.editorialItems;
+  const editorialPreviewItems = planResult.previewItems;
   const mediaAssets = new Map(allRecords.filter((record) => record.type === "MediaAsset").map((record) => [recordKey(record), record]));
   const media: PublicationMedia[] = recordsOf("MediaUsage")
     .filter((usage) => usage.visibility === "public")
@@ -388,9 +376,9 @@ export function composePublicationDocument(
       }];
     }).sort((a, b) => (a.position ?? Number.MAX_SAFE_INTEGER) - (b.position ?? Number.MAX_SAFE_INTEGER));
 
-  const uncomposedEditorialBlocks = stage.selectedBlocks.map(({ index, sourceRange }) => ({ index, sourceRange }));
-  const hasUncomposedSource = uncomposedEditorialBlocks.length > 0;
-  const status = issues.length > 0 ? "blocked" : hasUncomposedSource ? "partial" : "ready";
+  const hasPendingPublication = planResult.coverage.pendingUnitCount > 0 ||
+    planResult.coverage.inventoryStatus === "incomplete";
+  const status = issues.length > 0 ? "blocked" : hasPendingPublication ? "partial" : "ready";
 
   return {
     ...empty,
@@ -401,10 +389,10 @@ export function composePublicationDocument(
     dayPlans,
     budgetItems,
     editorialItems,
+    editorialPreviewItems,
     media,
     coverage: {
-      selectedEditorialBlockCount: stage.selectedBlocks.length,
-      uncomposedEditorialBlocks,
+      ...planResult.coverage,
       editorialRecordCount: editorialItems.length,
     },
     issues,
