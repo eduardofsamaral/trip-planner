@@ -50,6 +50,19 @@ describe("JSON Schema validation with Ajv 2020-12", () => {
     expect(schema("trip-manifest")?.({ ...valid, travel_window: { start: "01-10-2027" } })).toBe(false);
   });
 
+  it("requires CityEditorial.about while keeping optional detail sections independent", () => {
+    const city = {
+      id: "egypt:editorial:cairo", type: "CityEditorial", title: "Cairo",
+      subject_refs: [{ scope: "shared", type: "Place", id: "place:city:cairo" }],
+      about: "Cairo é a capital do Egito."
+    };
+    const validate = schema("domain/editorial-city");
+    expect(validate?.(city)).toBe(true);
+    expect(validate?.({ ...city, about: undefined })).toBe(false);
+    expect(validate?.({ ...city, sections: { context: "Texto antigo" }, about: undefined })).toBe(false);
+    expect(validate?.({ ...city, sections: { heritage: ["Patrimônio histórico"] } })).toBe(true);
+  });
+
   it("validates each existing domain entity schema against its current contract", () => {
     const examples: Record<string, object> = {
       "domain/place": { id: "place:city:cairo", type: "Place", name: "Cairo", place_type: "city" },
