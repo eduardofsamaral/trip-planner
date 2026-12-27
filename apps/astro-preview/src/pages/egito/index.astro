@@ -112,12 +112,12 @@ const routeMapPoints = routeSequenceGroups.flatMap((group) => {
 });
 const optionalMapPlace = places.find((place) => place.id === "place:attraction:abu-simbel");
 const routeMap = {
-  description: "Rota principal: Cairo/Gizé → Aswan → Luxor → Cairo. Abu Simbel é uma excursão opcional a partir de Aswan.",
+  description: "Rota principal: Cairo/Gizé → Aswan → Luxor → Cairo. Abu Simbel é uma excursão incluída no roteiro, com retorno à base de Aswan.",
   sequence: routeSequenceGroups.map((group) => group.title),
   route: routeMapPoints.map((point) => [point.lat, point.lon]),
   points: [
     ...routeMapPoints,
-    ...(optionalMapPlace?.coordinates ? [{ name: optionalMapPlace.name, lat: optionalMapPlace.coordinates.latitude, lon: optionalMapPlace.coordinates.longitude, note: "Extensão opcional desde Aswan; não integra a rota principal.", optional: true }] : [])
+    ...(optionalMapPlace?.coordinates ? [{ name: optionalMapPlace.name, lat: optionalMapPlace.coordinates.latitude, lon: optionalMapPlace.coordinates.longitude, note: "Excursão incluída no roteiro desde Aswan; transporte contratado em separado.", optional: true }] : [])
   ]
 };
 const budgetSummary = document.budgetSummary as Record<string, any> | undefined;
