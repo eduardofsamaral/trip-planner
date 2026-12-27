@@ -67,13 +67,15 @@ Esta etapa é um gate de qualidade, não uma recomendação opcional. Deve ser c
 
 Usar a progressão editorial comum como referência, adaptando-a apenas quando a função do conteúdo justificar:
 
-1. Abertura: título, subtítulo, resumo curto, estado e galeria.
-2. Visão geral: época recomendada e comparativo sazonal, quando realmente decisório; indicadores essenciais e mapa/rota, sem repetir dados em parágrafos.
-3. Agrupamentos de visita: cidades-base e circuitos itinerantes, com navegação e subseções locais consistentes.
-4. Planejamento operacional: calendário/linha do tempo, mapas complementares e transportes.
-5. Custos: orçamento global e condições financeiras, sem repetir o estado orçamentário em vários painéis.
-6. Preparação: documentos, entrada, segurança, saúde, contatos e contingências.
-7. Fontes e pendências: apenas o que ainda for útil ao viajante; inventário de pesquisa e histórico interno permanecem fora da publicação.
+1. Abertura: galeria, título, descrição, quatro chips e sinalização compacta de visto quando houver dado estruturado confiável.
+2. Percurso e mapa: visão geográfica panorâmica e sequência dos destinos.
+3. Agrupamentos: cidades-base, circuitos e regiões, na ordem real do percurso.
+4. Decisão sazonal: comparação e justificativa quando houver análise relevante.
+5. Informações transversais: voos, conexões e requisitos que atravessam agrupamentos.
+6. Execução detalhada: calendário e logística operacional integrada.
+7. Orçamento detalhado.
+8. Preparação e informações práticas.
+9. Fontes e pendências.
 
 A ordem pode variar quando a rota ou a tarefa do viajante exigir, mas qualquer desvio deve ter justificativa explícita no inventário conteúdo → apresentação e manter a mesma lógica entre roteiros comparáveis. Não deslocar atrações para depois de gastronomia: dentro de cada cidade-base, atrações e experiências vêm antes de gastronomia; hospedagem e transporte local vêm depois, salvo necessidade operacional documentada.
 
