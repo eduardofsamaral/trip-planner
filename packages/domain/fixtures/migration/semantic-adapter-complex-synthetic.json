@@ -627,7 +627,7 @@
         }
       ],
       "summary": "",
-      "sections": { "context": "Cidade sintética usada para validar o contrato de contexto editorial." }
+      "about": "Cidade sintética usada para validar a descrição editorial da cidade."
     }
   ],
   "rules": [
