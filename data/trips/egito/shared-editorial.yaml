@@ -1,0 +1,65 @@
+schema_version: 0.1.0
+records:
+  - id: place:attraction:cairo-citadel
+    type: Place
+    name: Cidadela do Cairo (Salah al-Din)
+    place_type: attraction
+    country_code: EG
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:cairo-giza
+  - id: place:attraction:muhammad-ali-mosque
+    type: Place
+    name: Mesquita de Muhammad Ali
+    place_type: attraction
+    country_code: EG
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:cairo-giza
+  - id: place:attraction:saqqara-necropolis
+    type: Place
+    name: Necrópole de Saqqara
+    place_type: attraction
+    country_code: EG
+    parent:
+      scope: shared
+      type: Place
+      id: place:country:egypt
+  - id: place:attraction:memphis-mit-rahina
+    type: Place
+    name: Mênfis (Mit Rahina)
+    place_type: attraction
+    country_code: EG
+    parent:
+      scope: shared
+      type: Place
+      id: place:country:egypt
+  - id: place:attraction:luxor-temple
+    type: Place
+    name: Templo de Luxor
+    place_type: attraction
+    country_code: EG
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:luxor
+  - id: place:attraction:valley-of-the-kings
+    type: Place
+    name: Vale dos Reis
+    place_type: attraction
+    country_code: EG
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:luxor
+  - id: place:attraction:hatshepsut-temple
+    type: Place
+    name: Templo de Hatshepsut
+    place_type: attraction
+    country_code: EG
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:luxor

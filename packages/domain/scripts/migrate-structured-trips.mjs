@@ -137,12 +137,14 @@ const outputFiles = [
   "evidence.yaml", "decisions.yaml", "media.yaml",
 ];
 
-const migrationAlreadyComplete = trips.every((trip) =>
-  outputFiles.every((name) => existsSync(join(root, "data/trips", trip.folder, name))) &&
-  !["domain.yaml", "editorial.yaml", "shared.yaml", "shared-editorial.yaml"].some((name) =>
-    existsSync(join(root, "data/trips", trip.folder, name))
-  )
-);
+const migrationAlreadyComplete = trips.every((trip) => {
+  const tripDir = join(root, "data/trips", trip.folder);
+  if (!outputFiles.every((name) => existsSync(join(tripDir, name)))) return false;
+  if (["domain.yaml", "editorial.yaml", "shared.yaml", "shared-editorial.yaml"].some((name) => existsSync(join(tripDir, name)))) return false;
+  const tripEnvelope = readYaml(join(tripDir, "trip.yaml"));
+  return Array.isArray(tripEnvelope.records) &&
+    tripEnvelope.records.every((record) => fileByType[record.type] === "trip.yaml");
+});
 if (migrationAlreadyComplete) {
   for (const trip of trips) {
     const tripDir = join(root, "data/trips", trip.folder);
