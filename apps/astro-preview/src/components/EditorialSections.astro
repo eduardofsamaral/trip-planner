@@ -1,0 +1,150 @@
+---
+interface Props {
+  items: Array<Record<string, any>>;
+  media: Array<Record<string, any>>;
+}
+const { items, media } = Astro.props;
+const groups = [
+  { type: "CityEditorial", title: "Cidades" },
+  { type: "AttractionEditorial", title: "Atrações e experiências" },
+  { type: "FoodEditorial", title: "Gastronomia" },
+  { type: "RestaurantEditorial", title: "Restaurantes" },
+  { type: "StayEditorial", title: "Hospedagem" },
+];
+const asRecord = (value: unknown): Record<string, any> =>
+  typeof value === "object" && value !== null && !Array.isArray(value) ? value as Record<string, any> : {};
+const asList = (value: unknown): string[] =>
+  Array.isArray(value) ? value.filter((item): item is string => typeof item === "string") :
+  typeof value === "string" && value.length ? [value] : [];
+const mediaFor = (item: Record<string, any>) =>
+  (Array.isArray(item.media_refs) ? item.media_refs : [])
+    .map((reference: Record<string, any>) => media.find((asset) => asset.id === reference.id))
+    .filter((asset): asset is Record<string, any> => Boolean(asset));
+const classificationLabel = (value: unknown) => ({
+  must_see: "Imperdível",
+  recommended: "Recomendada",
+  complementary: "Complementar",
+}[String(value)] ?? "");
+const titleForSection = (key: string) => ({
+  heritage: "Contexto histórico",
+  experiences: "Experiência",
+  route_role: "Papel no percurso",
+  observation: "O que observar",
+  experience: "Percurso e experiência",
+  access_and_cost: "Acesso e custo",
+  opening_hours: "Horários",
+  precautions: "Cuidados",
+  itinerary_integration: "Integração ao roteiro",
+  estimated_duration: "Duração estimada",
+  when_to_visit: "Quando visitar",
+  context: "Contexto",
+  consumption: "Como consumir",
+  where_to_find: "Onde encontrar",
+  caveats: "Ressalvas",
+  specialties: "Especialidades",
+  price_range: "Preços",
+  payment_methods: "Meios de pagamento",
+  location_access: "Localização e contato",
+  suitability: "Adequação",
+  profile: "Perfil",
+  location_and_surroundings: "Localização e entorno",
+  rooms_and_services: "Quartos e serviços",
+  advantages: "Vantagens",
+  limitations: "Limitações",
+  price_and_conditions: "Preço e condições",
+}[key] ?? key.replaceAll("_", " "));
+const renderValue = (value: unknown) => {
+  if (typeof value === "string") return value;
+  if (Array.isArray(value)) return value.filter((item) => typeof item === "string").join(" ");
+  return "";
+};
+---
+<div class="editorial-sections">
+  {groups.map((group) => {
+    const entries = items.filter((item) => item.type === group.type);
+    return entries.length ? (
+      <section class="editorial-group" aria-label={group.title} data-testid={`editorial-group-${group.type}`}>
+        <header class="editorial-heading">
+          <p class="eyebrow">Conteúdo editorial</p>
+          <h2>{group.title}</h2>
+        </header>
+        <div class:list={["editorial-grid", group.type === "AttractionEditorial" ? "attraction-grid" : ""]}>
+          {entries.map((item) => {
+            const sections = asRecord(item.sections);
+            const images = mediaFor(item);
+            return (
+              <article class:list={["editorial-card", group.type === "AttractionEditorial" ? "attraction-card" : ""]} data-testid={`editorial-card-${group.type}`}>
+                {images[0] && (
+                  <figure class="editorial-media">
+                    <img src={images[0].uri} alt={images[0].alt ?? item.title} loading="lazy" />
+                    {(images[0].caption || images[0].credit) && <figcaption>{images[0].caption}{images[0].credit ? " · " + images[0].credit : ""}</figcaption>}
+                  </figure>
+                )}
+                <div class="editorial-card-body">
+                  <div class="editorial-card-heading">
+                    <h3>{item.title}</h3>
+                    {item.classification && <span class:list={["priority-chip", item.classification]}>{classificationLabel(item.classification)}</span>}
+                  </div>
+                  {item.summary && <p class="editorial-summary">{item.summary}</p>}
+                  <div class="editorial-fields">
+                    {Object.entries(sections).map(([key, value]) => {
+                      const text = renderValue(value);
+                      const nested = asRecord(value);
+                      const nestedText = Object.entries(nested).map(([nestedKey, nestedValue]) => `${titleForSection(nestedKey)}: ${renderValue(nestedValue)}`).filter((line) => !line.endsWith(": ")).join(" ");
+                      const content = text || nestedText;
+                      return content ? (
+                        <section class="editorial-field">
+                          <h4>{titleForSection(key)}</h4>
+                          {Array.isArray(value) ? <ul>{asList(value).map((line) => <li>{line}</li>)}</ul> : <p>{content}</p>}
+                        </section>
+                      ) : null;
+                    })}
+                  </div>
+                  {images.length > 1 && (
+                    <div class="editorial-gallery" aria-label={`Imagens de ${item.title}`}>
+                      {images.slice(1).map((asset) => <figure><img src={asset.uri} alt={asset.alt ?? item.title} loading="lazy" />{asset.credit && <figcaption>{asset.credit}</figcaption>}</figure>)}
+                    </div>
+                  )}
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </section>
+    ) : null;
+  })}
+</div>
+
+<style>
+  .editorial-sections { display: grid; gap: clamp(3rem, 6vw, 5rem); }
+  .editorial-heading { max-width: 70ch; margin-bottom: 1.5rem; }
+  .editorial-heading .eyebrow { margin-bottom: .45rem; }
+  .editorial-heading h2 { margin: 0; font-size: var(--ds-semantic-font-size-heading-section); }
+  .editorial-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; align-items: start; }
+  .attraction-grid { grid-template-columns: 1fr; }
+  .editorial-card { min-width: 0; overflow: hidden; border: 1px solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-lg); background: var(--ds-semantic-color-surface-card); box-shadow: var(--ds-semantic-shadow-card); }
+  .editorial-media { margin: 0; background: var(--ds-semantic-color-surface-soft); }
+  .editorial-media img { width: 100%; max-height: 360px; aspect-ratio: 16 / 9; object-fit: cover; }
+  .editorial-media figcaption, .editorial-gallery figcaption { padding: .45rem 1rem; color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); }
+  .editorial-card-body { padding: clamp(1rem, 2.5vw, 1.5rem); }
+  .editorial-card-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: .5rem 1rem; }
+  .editorial-card-heading h3 { margin: 0; font-size: var(--ds-semantic-font-size-heading-card); }
+  .priority-chip { flex: 0 0 auto; padding: .25rem .65rem; border-radius: var(--ds-semantic-radius-pill); font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-semibold); }
+  .priority-chip.must_see { color: var(--ds-semantic-color-text-on-accent); background: var(--ds-semantic-color-accent); }
+  .priority-chip.recommended { color: var(--ds-semantic-color-text-primary); background: var(--ds-semantic-color-surface-soft); border: 1px solid var(--ds-semantic-color-border-strong); }
+  .priority-chip.complementary { color: var(--ds-semantic-color-text-secondary); background: var(--ds-semantic-color-surface-page); border: 1px solid var(--ds-semantic-color-border-subtle); }
+  .editorial-summary { margin: .8rem 0 1rem; color: var(--ds-semantic-color-text-secondary); }
+  .editorial-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 1.4rem; }
+  .editorial-field { min-width: 0; }
+  .editorial-field h4 { margin: 0 0 .35rem; font-size: var(--ds-semantic-font-size-sm); }
+  .editorial-field p, .editorial-field ul { margin: 0; color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-sm); }
+  .editorial-field ul { padding-left: 1.15rem; }
+  .editorial-field li + li { margin-top: .35rem; }
+  .editorial-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; margin-top: 1rem; }
+  .editorial-gallery figure { min-width: 0; margin: 0; }
+  .editorial-gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--ds-semantic-radius-sm); }
+  @media (max-width: 760px) {
+    .editorial-grid, .editorial-fields { grid-template-columns: 1fr; }
+    .editorial-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+</style>
