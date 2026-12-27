@@ -111,7 +111,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(firstDay.locator(".trip-timeline__period p")).toContainText("Modalidade indicada: voo internacional.");
   await expect(firstDay.locator(".trip-timeline__period p")).not.toContainText("Saída de Recife (REC)");
   await expect(page.getByRole("heading", { name: "Orçamento detalhado" })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Contexto das cidades" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Sobre a cidade" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Atrações e experiências" }).first()).toBeVisible();
   await expect(page.locator(".editorial-card, .site-shell, .topbar")).toHaveCount(0);
 
