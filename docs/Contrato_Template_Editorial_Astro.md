@@ -211,7 +211,8 @@ Não compartilhar implementação Liquid. Não duplicar regras de domínio no co
 
 - O layout Astro controla a sequência global da página.
 - Componentes de seção organizam conteúdo e navegação de uma função editorial.
-- `TripBudgetSummary/TripBudgetSummary.astro` e `TripBudgetSummary.css` formam o componente do resumo financeiro. Recebe `TripBudgetSummary` e somatórias por categoria já compostas; não consulta dados, resolve referências nem recalcula agregados.\n- `Budget/Budget.astro` e `Budget.css` formam outro componente, destinado ao detalhamento dos itens individuais em seções específicas. Não repete o resumo nem recalcula somatórias. Nenhuma página de destino mantém markup ou formatação financeira desses componentes.
+- `TripBudgetSummary/TripBudgetSummary.astro` e `TripBudgetSummary.css` formam o componente do resumo financeiro. Recebe `TripBudgetSummary` e somatórias por categoria já compostas; não consulta dados, resolve referências nem recalcula agregados.
+- `Budget/Budget.astro` e `Budget.css` formam outro componente, destinado ao detalhamento dos itens individuais em seções específicas. Não repete o resumo nem recalcula somatórias. Nenhuma página de destino mantém markup ou formatação financeira desses componentes.
 - Componentes de domínio apresentam fichas específicas sem apagar seus campos próprios.
 - Componentes primitivos implementam padrões visuais compartilhados quando houver contrato e reutilização real.
 - Componentes não inventam dados, não alteram estados de evidência e não inferem semântica pelo texto.
