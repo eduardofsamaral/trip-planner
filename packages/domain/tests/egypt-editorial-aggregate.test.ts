@@ -65,11 +65,11 @@ describe("Egypt typed editorial aggregate", () => {
     expect(publication.status).toBe("partial");
     expect(publication.coverage).toMatchObject({
       inventoryStatus: "incomplete",
-      publicUnitCount: 15,
-      migratedUnitCount: 0,
-      pendingUnitCount: 15,
-      excludedUnitCount: 0,
-      internalUnitCount: 0,
+      publicEditorialUnitCount: 15,
+      migratedEditorialUnitCount: 0,
+      pendingEditorialUnitCount: 15,
+      excludedEditorialUnitCount: 0,
+      internalEditorialUnitCount: 0,
       editorialRecordCount: 0,
     });
     expect(publication.editorialItems).toHaveLength(0);
