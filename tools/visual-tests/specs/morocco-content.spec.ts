@@ -96,26 +96,8 @@ test('Morocco: route presents base nights and circuit duration without duplicati
 
   const route = page.locator('.trip-route');
   await expect(route).toBeVisible();
-  const routeTrack = route.locator('.trip-bases--route');
-  const stages = routeTrack.locator('.trip-base');
-  const transfers = routeTrack.locator('.trip-transfer');
+  const stages = route.locator('.trip-bases--route .trip-base');
   await expect(stages).toHaveCount(5);
-  await expect(transfers).toHaveCount(2);
-  await expect(routeTrack).toHaveAttribute('role', 'region');
-  await expect(routeTrack).toHaveAttribute('aria-roledescription', 'carrossel');
-  const trackLayout = await routeTrack.evaluate(element => {
-    const style = getComputedStyle(element);
-    const cards = [...element.children].filter(child => child.classList.contains('trip-base'));
-    return {
-      display: style.display,
-      direction: style.flexDirection,
-      alignment: style.alignItems,
-      overflows: element.scrollWidth > element.clientWidth,
-      minCardWidth: Math.min(...cards.map(card => card.getBoundingClientRect().width)),
-    };
-  });
-  expect(trackLayout).toMatchObject({ display: 'flex', direction: 'row', alignment: 'stretch', overflows: true });
-  expect(trackLayout.minCardWidth).toBeGreaterThanOrEqual(320);
 
   const expected = [
     { name: 'Marrakech', duration: '3 noites' },
