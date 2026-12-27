@@ -54,9 +54,13 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator("[data-tab-trigger]")).toHaveCount(3);
   await page.getByRole("tab", { name: "Aswan" }).click();
   await expect(page.locator("#city-base-panel-aswan")).toBeVisible();
+  await expect(page.locator("#city-base-panel-aswan .city-editorial-context")).toContainText("Núbia");
+  await expect(page.locator("#city-base-panel-aswan .city-editorial-context").locator("p")).toHaveCount(1);
   await expect(page.locator("#city-base-panel-cairo-gize")).toBeHidden();
   await page.getByRole("tab", { name: "Luxor" }).click();
   await expect(page.locator("#city-base-panel-luxor")).toBeVisible();
+  await expect(page.locator("#city-base-panel-luxor .city-editorial-context")).toContainText("antiga Tebas");
+  await expect(page.locator("#city-base-panel-luxor .city-editorial-context").locator("p")).toHaveCount(1);
   await page.getByRole("tab", { name: "Cairo/Gizé" }).click();
   await expect(page.locator(".trip-map")).toBeVisible();
   await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Abu Simbel" })).toHaveCount(1);
