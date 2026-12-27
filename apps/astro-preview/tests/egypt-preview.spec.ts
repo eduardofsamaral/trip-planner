@@ -88,6 +88,15 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(renderedSectionOrder.indexOf("transversal")).toBeLessThan(renderedSectionOrder.indexOf("execution"));
   expect(renderedSectionOrder.indexOf("execution")).toBeLessThan(renderedSectionOrder.indexOf("budget"));
   await expect(page.getByRole("heading", { name: "Execução detalhada" })).toBeVisible();
+  const executionHeading = page.getByRole("heading", { name: "Execução detalhada" });
+  const executionSection = executionHeading.locator("xpath=ancestor::section[1]");
+  const executionSubtitle = executionSection.locator(".catalog-heading p");
+  await expect(executionSubtitle).toHaveCSS("max-width", "none");
+  await expect(executionSubtitle).toHaveCSS("text-wrap", "pretty");
+  const firstDay = page.getByTestId("day-card").first();
+  await expect(firstDay.locator(".trip-timeline__summary")).toContainText("Saída de Recife (REC)");
+  await expect(firstDay.locator(".trip-timeline__period p")).toContainText("Modalidade indicada: Voo internacional.");
+  await expect(firstDay.locator(".trip-timeline__period p")).not.toContainText("Saída de Recife (REC)");
   await expect(page.getByRole("heading", { name: "Orçamento detalhado" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Contexto das cidades" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Atrações e experiências" }).first()).toBeVisible();
