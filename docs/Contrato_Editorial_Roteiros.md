@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 3.0  
+**Versão:** 3.2  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -117,7 +117,7 @@ A revisão de cada roteiro deve produzir dois controles verificáveis antes da i
 #### Contrato de indicadores
 
 - Indicator usa `_includes/components/indicator.html` para fatos estruturados de atrações, visitas e cards de domínio; não é componente universal para qualquer informação numérica.
-- A abertura usa exatamente quatro chips simples, sem card ou painel envolvendo o conjunto, na ordem Período → Noites → Hospedagens → Orçamento. Os valores são curtos (por exemplo, “13 noites”, “4 hospedagens” e “R$ 37.200–54.000 · casal”); o período mostra início e término. Os dados derivam da janela da viagem, dos grupos com pernoite e do registro canônico `trip_total`. Não repetir duração em dias, cidades-base ou origem/retorno nessa faixa. TripFact e FinancialIndicator não compõem a abertura; implementações legadas de TripFacts não devem ser renderizadas em paralelo ao novo resumo.
+- A abertura usa exatamente quatro chips simples, sem card ou painel envolvendo o conjunto, na ordem Período → Noites → Hospedagens → Orçamento. Os valores são curtos (por exemplo, “13 noites”, “4 hospedagens” e “R$ 37.200–54.000 · casal”); o período mostra início e término. Os dados derivam da janela da viagem, dos grupos com noite e do registro canônico `trip_total`. Não repetir duração em dias, cidades-base ou origem/retorno nessa faixa. TripFact e FinancialIndicator não compõem a abertura; implementações legadas de TripFacts não devem ser renderizadas em paralelo ao novo resumo.
 - BudgetCategory (`_includes/trip/budget-category.html`) apresenta a decomposição por categoria. Não usar Indicator nem FinancialIndicator para substituir esse componente.
 - Rótulo, valor, nota e ícone devem ser nós separados, com hierarquia acessível e aparência definida pelo contrato específico do componente e pelos tokens.
 - A síntese da abertura mantém somente os quatro chips definidos acima. Informações adicionais de percurso e orçamento detalhado permanecem nas seções próprias, sem duplicação na abertura.
@@ -154,10 +154,10 @@ A estrutura deve permitir compreender a proposta, a rota, as principais experiê
 
 ### 3.1 Agrupamentos de visita e navegação por tabs
 
-- **Cidade-base:** localidade com pernoite e função de apoio a visitas locais ou deslocamentos próximos. Cada cidade-base turística da rota-base recebe um painel próprio.
-- **Circuito itinerante:** percurso contínuo de várias etapas, normalmente com deslocamentos e pernoites sucessivos, sem uma única cidade que funcione como base para todo o conjunto. Recebe um painel próprio, no mesmo nível das cidades-base.
-- **Destino com pernoite independente:** pode receber painel próprio quando constituir uma etapa turística autônoma e relevante; uma noite técnica de conexão não vira agrupamento turístico automaticamente.
-- **Bate-volta:** destino visitado sem pernoite, apresentado no painel da cidade-base de origem.
+- **Cidade-base:** localidade com noites de hospedagem e função de apoio a visitas locais ou deslocamentos próximos. Cada cidade-base turística da rota-base recebe um painel próprio.
+- **Circuito itinerante:** percurso contínuo de várias etapas, normalmente com deslocamentos e noites sucessivas, sem uma única cidade que funcione como base para todo o conjunto. Recebe um painel próprio, no mesmo nível das cidades-base.
+- **Destino com noites independentes:** pode receber painel próprio quando constituir uma etapa turística autônoma e relevante; uma noite técnica de conexão não vira agrupamento turístico automaticamente.
+- **Bate-volta:** destino visitado sem hospedagem, apresentado no painel da cidade-base de origem.
 - **Parada de passagem:** localidade visitada durante o deslocamento entre agrupamentos; permanece associada à etapa ou trecho correspondente, sem ganhar tab própria.
 - **Conteúdo transversal:** informações aplicáveis a várias bases/circuitos ou ao percurso inteiro permanecem fora dos painéis locais, em seção compartilhada.
 
@@ -169,10 +169,10 @@ As tabs compartilham o mesmo contrato visual, interação, hierarquia e acessibi
 
 ### 3.2 Conteúdo de cada tipo de agrupamento
 
-**Cidade-base** — apresentar, conforme a pesquisa disponível e a utilidade local:
+**Cidade-base** — `CityEditorial.about` é obrigatório e deve conter um único parágrafo objetivo sobre a cidade: sua importância histórica, cultural, geográfica ou seu papel no percurso. O campo `about` é um descritivo, não uma seção editorial: deve conter um único parágrafo objetivo sobre a cidade como um todo, explicando sua importância histórica, cultural, geográfica ou urbana. O cabeçalho da cidade já informa sua função e quantidade de noites; não criar texto de perfil que repita a logística, a permanência ou a justificativa do agrupamento. Não criar `sections.context` nem subdivisões para esse conteúdo. O renderer apresenta `about` diretamente sob o título “Sobre a cidade”.
 
 No modelo editorial estruturado, `CityEditorial` pode registrar `profile`, `arrival_and_mobility` e `local_transport`; `FoodEditorial` declara `category_label`; `RestaurantEditorial` e `StayEditorial` declaram `area_label` quando houver localização pesquisada. Esses rótulos são dados editoriais, não texto fixo do renderer. Os campos são condicionais: preservar o conteúdo efetivamente pesquisado sem criar blocos vazios nem misturar transporte local com o circuito interurbano.
-1. Perfil e logística de chegada/permanência.
+1. Contexto objetivo da cidade; logística de chegada/permanência somente quando acrescentar informação que não esteja no cabeçalho.
 2. Atrações e experiências locais.
 3. Bate-voltas e excursões vinculados à base, com duração porta a porta e comparação de transporte junto à excursão específica.
 4. Gastronomia e restaurantes locais.
@@ -183,12 +183,12 @@ No modelo editorial estruturado, `CityEditorial` pode registrar `profile`, `arri
 1. Perfil, função no percurso e duração total do circuito.
 2. Sequência de etapas e deslocamentos, com tempos e condições operacionais.
 3. Atrações e experiências ao longo do percurso, vinculadas à etapa geográfica correta.
-4. Pernoites sucessivos e características das hospedagens incluídas ou a contratar.
+4. Noites sucessivas e características das hospedagens incluídas ou a contratar.
 5. Alimentação e serviços incluídos, quando relevantes.
 6. Transporte, operador, veículo, bagagem, segurança, condições de estrada/clima e contingências.
 7. Integração do circuito com a cidade-base de entrada e a de saída.
 
-A sequência não é uma lista obrigatória de seções vazias. Um circuito pode ter atrações, pernoites e transporte sem possuir bairros ou transporte local; uma cidade-base pode não precisar de excursões ou de uma seção própria de transporte local. O conteúdo deve refletir a natureza da visita e a maturidade da pesquisa.
+A sequência não é uma lista obrigatória de seções vazias. Um circuito pode ter atrações, noites e transporte sem possuir bairros ou transporte local; uma cidade-base pode não precisar de excursões ou de uma seção própria de transporte local. O conteúdo deve refletir a natureza da visita e a maturidade da pesquisa.
 
 ### 3.3 Conteúdo transversal
 
@@ -248,11 +248,11 @@ Este contrato continua governando semântica, alocação e conteúdo dos agrupam
 
 #### 3.5.3 Tipos de agrupamento e seus limites
 
-- **Cidade-base:** localidade com pernoite e função de apoio a visitas locais ou deslocamentos próximos.
-- **Circuito itinerante:** percurso contínuo com etapas sucessivas, deslocamentos e eventualmente pernoites, sem uma única cidade que funcione como base para todo o conjunto.
+- **Cidade-base:** localidade com noite e função de apoio a visitas locais ou deslocamentos próximos.
+- **Circuito itinerante:** percurso contínuo com etapas sucessivas, deslocamentos e eventualmente noites, sem uma única cidade que funcione como base para todo o conjunto.
 - **Agrupamento regional:** conjunto coerente de localidades/experiências sem uma cidade-base dominante; não deve ser artificialmente convertido em circuito ou cidade-base.
-- **Destino com pernoite independente:** recebe agrupamento próprio quando constituir etapa turística autônoma e relevante; pernoite meramente técnico não basta.
-- **Bate-volta:** destino visitado sem pernoite; pertence ao agrupamento da cidade-base de origem.
+- **Destino com noite independente:** recebe agrupamento próprio quando constituir etapa turística autônoma e relevante; noite meramente técnico não basta.
+- **Bate-volta:** destino visitado sem hospedagem; pertence ao agrupamento da cidade-base de origem.
 - **Parada de passagem:** visita vinculada a um trecho ou etapa de deslocamento; não recebe aba/agrupamento próprio sem autonomia turística justificada.
 - **Experiência transversal:** experiência realmente compartilhada por várias etapas ou sem vínculo operacional exclusivo com uma base; não duplicar fichas locais.
 
@@ -264,7 +264,7 @@ Cidade-base: manter a sequência funcional Perfil e logística → Atrações e 
 
 Circuito itinerante: organizar conforme a experiência real, contemplando quando aplicável função/logística, etapas e experiências, hospedagem durante o percurso, alimentação e transporte/condições operacionais. Não criar seções vazias para reproduzir a cidade-base.
 
-Agrupamento regional: definir a hierarquia a partir da geografia e da lógica da visita. Identificar claramente localidades, origem dos deslocamentos e pernoites, sem simular uma base inexistente.
+Agrupamento regional: definir a hierarquia a partir da geografia e da lógica da visita. Identificar claramente localidades, origem dos deslocamentos e noites, sem simular uma base inexistente.
 
 Atrações e experiências precedem Gastronomia. Pratos e experiências culinárias pertencem a Gastronomia; estabelecimentos pesquisados pertencem à subseção Restaurantes, quando houver seleção/informação operacional. “Bate-voltas e excursões” é o título canônico; a origem deve ser informada no conteúdo/dados, não no heading.
 
@@ -275,10 +275,10 @@ A localização é determinada pelo alcance operacional e pela decisão do viaja
 - entidade/atração específica → ficha da atração;
 - bate-volta → cidade-base de origem;
 - rotina, serviços, bairros, hospedagem ou transporte urbano → cidade-base;
-- etapa, pernoite, alimentação ou transporte próprio de travessia → circuito itinerante;
+- etapa, noite, alimentação ou transporte próprio de travessia → circuito itinerante;
 - conjunto de localidades sem base dominante → agrupamento regional;
 
-Quando um circuito itinerante conecta duas cidades-base, sua travessia não deve ser reclassificada como deslocamento interurbano simples. A comparação de operador, veículo, etapas, pernoites e condições operacionais permanece no painel do circuito. O `TransportSummary` pode sintetizar a travessia na sequência principal, mas a ficha detalhada não deve ser duplicada em “Deslocamentos entre cidades-base”, que reúne somente ligações interurbanas entre bases.
+Quando um circuito itinerante conecta duas cidades-base, sua travessia não deve ser reclassificada como deslocamento interurbano simples. A comparação de operador, veículo, etapas, noites e condições operacionais permanece no painel do circuito. O `TransportSummary` pode sintetizar a travessia na sequência principal, mas a ficha detalhada não deve ser duplicada em “Deslocamentos entre cidades-base”, que reúne somente ligações interurbanas entre bases.
 - comparação que atravessa bases/etapas ou requisito comum a toda a viagem → planejamento transversal;
 - sequência geográfica, calendário e execução porta a porta → Planejamento da viagem;
 - consolidação de custos → Orçamento;
@@ -341,7 +341,7 @@ O contrato só é generalizado quando um roteiro novo, com agrupamentos diferent
 ### 4.2 Bate-voltas e excursões
 
 - Manter a análise junto à cidade-base de origem.
-- Apresentar duração porta a porta, frequência, conexões, custo, esforço, tempo útil no destino e alternativa com pernoite quando pertinente.
+- Apresentar duração porta a porta, frequência, conexões, custo, esforço, tempo útil no destino e alternativa com noite quando pertinente.
 - Comparações de transporte devem estar dentro da excursão ou do trecho ao qual pertencem. Não deslocar uma comparação para uma seção global desconectada do contexto.
 - Distinguir bate-volta, excursão longa, parada de passagem e extensão opcional.
 
@@ -537,4 +537,7 @@ Para circuitos itinerantes, a descrição deve apresentar a experiência da trav
 
 A autoridade do dado é o campo efetivamente consumido pelo renderer. No fluxo `trip/visit-group-chapter.html type="city"` → `trip/city-chapter.html` → `components/chapter-header.html`, o texto exibido é obtido de `page.bases[].role`, repassado como `description`. Um parâmetro `description` enviado à chamada externa de cidade não altera o cabeçalho se o include intermediário não o encaminhar. Em circuitos, usar o `description` encaminhado ao `chapter-header.html`.
 
-A regra abrange todos os 16 roteiros existentes e novos roteiros. Conexões técnicas sem visita ou pernoite turístico são exceção e podem ser descritas pela função operacional, sem serem apresentadas como destinos.
+A regra abrange todos os 16 roteiros existentes e novos roteiros. Conexões técnicas sem visita ou noite turístico são exceção e podem ser descritas pela função operacional, sem serem apresentadas como destinos.
+
+
+**Vocabulário de hospedagem:** usar “noite/noites” para quantidades e indicadores (por exemplo, “5 noites em Cairo”); preservar “pernoite” quando designar o ato ou a necessidade de passar a noite em um local (por exemplo, “pernoite em Midelt”, “exige pernoite no deserto” ou “pernoite logístico”). Não substituir termos de domínio como `overnightCount` e `overnightPlace`.

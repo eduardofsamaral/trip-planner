@@ -30,6 +30,7 @@ describe("Morocco structured publication aggregate", () => {
     const records = loaded.dataset!.records;
     expect(records.filter((record) => record.type === "CityEditorial")).toHaveLength(4);
     const cityEditorial = records.filter((record) => record.type === "CityEditorial");
+    expect(cityEditorial.every((record) => typeof record.about === "string" && record.about.length > 0)).toBe(true);
     expect(cityEditorial.every((record) => typeof (record.sections as Record<string, unknown>)?.profile === "string")).toBe(true);
     expect(cityEditorial.every((record) => typeof (record.sections as Record<string, unknown>)?.arrival_and_mobility === "string")).toBe(true);
     expect(cityEditorial.every((record) => Array.isArray((record.sections as Record<string, unknown>)?.local_transport) && ((record.sections as Record<string, unknown>).local_transport as unknown[]).length > 0)).toBe(true);

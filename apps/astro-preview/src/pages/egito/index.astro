@@ -228,7 +228,7 @@ const transportModeLabel = (value?: string) => ({
               return (
                 <section class="trip-city-section tabs__panel" id={`city-base-panel-${tabId}`} data-tab-panel={tabId} aria-labelledby={`city-base-tab-${tabId}`}>
                   <header class="trip-city-chapter">
-                    <div class="trip-city-chapter__topline"><p class="trip-city-chapter__eyebrow">Cidade-base · {String(index + 1).padStart(2, "0")}</p><span class="trip-city-chapter__nights">{base.overnightCount ?? 0} pernoites</span></div>
+                    <div class="trip-city-chapter__topline"><p class="trip-city-chapter__eyebrow">Cidade-base · {String(index + 1).padStart(2, "0")}</p><span class="trip-city-chapter__nights">{base.overnightCount ?? 0} noites</span></div>
                     <div class="trip-city-chapter__identity"><div class="trip-city-chapter__copy"><h3>{base.title}</h3><p>{base.notes}</p></div></div>
                   </header>
                   {base.editorialItems.length > 0 && <div data-testid="editorial-content"><EditorialSections items={base.editorialItems} media={media as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => ["city-context", "attractions"].includes(section.id))} compactCityHeader={true} /></div>}
@@ -257,7 +257,7 @@ const transportModeLabel = (value?: string) => ({
                 <article class="trip-base">
                   <div class="trip-base__topline">
                     <span class="trip-base__route">Base {String(index + 1).padStart(2, "0")}</span>
-                    <span class="trip-base__nights">{base.overnightCount ?? 0} pernoites</span>
+                    <span class="trip-base__nights">{base.overnightCount ?? 0} noites</span>
                   </div>
                   <h3>{base.title}</h3>
                 </article>
@@ -275,7 +275,7 @@ const transportModeLabel = (value?: string) => ({
                 <span class="trip-transfer__label">Conexão de trânsito</span>
                 <span class="trip-transfer__route">{connection.title}</span>
                 <span class="trip-transfer__detail">{connection.notes}</span>
-                <small>{connection.overnightCount ?? 0} pernoite logístico; não contabilizado como cidade-base turística.</small>
+                <small>{connection.overnightCount ?? 0} noite logística; não contabilizado como cidade-base turística.</small>
               </div>
             ))}
           </div>
@@ -310,7 +310,7 @@ const transportModeLabel = (value?: string) => ({
                             {entry.certainty ? ` · ${certaintyLabel(entry.certainty)}` : ""}
                           </span>
                           {entry.title !== day.title && <p><strong>{entry.title}</strong></p>}
-                          {entry.kind === "excursion" && <p>Saída de {entry.departureBase.name}{entry.destinations.length ? " · " + entry.destinations.map((place) => place.name).join(", ") : ""}{entry.overnightCount !== undefined ? " · " + entry.overnightCount + " pernoites" : ""}</p>}
+                          {entry.kind === "excursion" && <p>Saída de {entry.departureBase.name}{entry.destinations.length ? " · " + entry.destinations.map((place) => place.name).join(", ") : ""}{entry.overnightCount !== undefined ? " · " + entry.overnightCount + " noites" : ""}</p>}
                           {entry.kind === "excursion" && entry.exceptionCode && <p>{entry.exceptionCode}: {entry.exceptionJustification}</p>}
                           {entry.notes && <p>{entry.notes}</p>}
                         </div>
@@ -319,7 +319,7 @@ const transportModeLabel = (value?: string) => ({
                   )}
                   <div class="trip-timeline__transport">
                     {day.base && <span>Base: {day.base.name}</span>}
-                    {day.overnightPlace && <span> · Pernoite: {day.overnightPlace.name}</span>}
+                    {day.overnightPlace && <span> · Noite em: {day.overnightPlace.name}</span>}
                   </div>
                 </div>
               </li>

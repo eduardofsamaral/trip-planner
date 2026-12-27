@@ -54,9 +54,15 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator("[data-tab-trigger]")).toHaveCount(3);
   await page.getByRole("tab", { name: "Aswan" }).click();
   await expect(page.locator("#city-base-panel-aswan")).toBeVisible();
+  await expect(page.locator("#city-base-panel-aswan .city-editorial-context")).toContainText("Núbia");
+  await expect(page.locator("#city-base-panel-aswan .city-editorial-context")).toHaveCount(1);
+  await expect(page.locator("#city-base-panel-aswan .city-editorial-context").locator("p")).toHaveCount(1);
   await expect(page.locator("#city-base-panel-cairo-gize")).toBeHidden();
   await page.getByRole("tab", { name: "Luxor" }).click();
   await expect(page.locator("#city-base-panel-luxor")).toBeVisible();
+  await expect(page.locator("#city-base-panel-luxor .city-editorial-context")).toContainText("antiga Tebas");
+  await expect(page.locator("#city-base-panel-luxor .city-editorial-context")).toHaveCount(1);
+  await expect(page.locator("#city-base-panel-luxor .city-editorial-context").locator("p")).toHaveCount(1);
   await page.getByRole("tab", { name: "Cairo/Gizé" }).click();
   await expect(page.locator(".trip-map")).toBeVisible();
   await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Abu Simbel" })).toHaveCount(1);
@@ -111,6 +117,8 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(firstDay.locator(".trip-timeline__period p")).toContainText("Modalidade indicada: voo internacional.");
   await expect(firstDay.locator(".trip-timeline__period p")).not.toContainText("Saída de Recife (REC)");
   await expect(page.getByRole("heading", { name: "Orçamento detalhado" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Sobre a cidade" })).toBeVisible();
+  await expect(page.locator(".city-editorial-context p")).toHaveCount(3);
   const budgetItems = page.getByTestId("budget-item");
   await expect(budgetItems).toHaveCount(5);
   await expect(budgetItems.filter({ hasText: "Orçamento · 2 pessoas · estimativa preliminar" })).toHaveCount(1);
@@ -119,7 +127,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(budgetItems.filter({ hasText: "Ingresso abrangente de visitante estrangeiro adulto — Saqqara e Museu Imhotep" })).toContainText("EGP");
   await expect(budgetItems.filter({ hasText: "Ingresso de visitante estrangeiro adulto — Vale dos Reis" })).toContainText("EGP");
   await expect(page.locator('[data-budget-category="trip_total"]')).toHaveCount(1);
-  await expect(page.getByRole("heading", { name: "Contexto das cidades" })).toBeVisible();
+
   await expect(page.getByRole("heading", { name: "Atrações e experiências" }).first()).toBeVisible();
   await expect(page.locator(".editorial-card, .site-shell, .topbar")).toHaveCount(0);
 

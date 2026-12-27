@@ -201,7 +201,7 @@ A intenção é consolidar os destinos prioritários em uma única viagem, respe
 |---:|---|---:|---|
 | 1 | Beijing | 4 | Cidade Proibida, Templo do Céu, Palácio de Verão e Grande Muralha (Mutianyu como opção inicial) |
 | 2 | Xi’an | 3 | Exército de Terracota, muralhas, bairro muçulmano e patrimônio histórico |
-| 3 | Chengdu — primeira estadia | 1 | Pernoite de conexão após o trem de Xi’an; sem agenda turística obrigatória |
+| 3 | Chengdu — primeira estadia | 1 | Noite de conexão após o trem de Xi’an; sem agenda turística obrigatória |
 | 4 | Pengfeng (Jiuzhaigou) | 3 | Uma única hospedagem em Pengfeng; um dia inteiro em Jiuzhaigou e bate-volta privativo a Huanglong |
 | 5 | Chengdu — segunda estadia | 2 | Retorno dos parques, pandas, cultura e gastronomia de Sichuan |
 | 6 | Zhangjiajie | 5 | Zhangjiajie National Forest Park e Tianmen Mountain; Furong em bate-volta, sem troca de hotel |
@@ -750,7 +750,7 @@ Classificação preliminar para orientar a pesquisa; não substitui a confirmaç
 
 Calendário indicativo de 25 dias porta a porta, compatível em princípio com as 20 noites no destino. A distribuição não é uma reserva nem um calendário fechado; voos e horários ferroviários podem exigir redistribuição.
 
-| Dia | Base/pernoite de referência | Plano principal |
+| Dia | Base/noite de referência | Plano principal |
 |---:|---|---|
 | 1–2 | Em trânsito | Saída de Recife e voos/conexões para Beijing; duração depende da malha escolhida. |
 | 3 | Beijing | Chegada, imigração, traslado e passeio leve conforme horário. |
@@ -825,7 +825,7 @@ Os tempos são referências de horários publicados em 2026, não horários gara
 - Se os trechos CKG–MAD e MAD–REC forem emitidos em bilhetes separados, considerar pernoite em Madrid. Não presumir que uma conexão no mesmo dia seja segura: verificar terminais, retirada/re-despacho de bagagem, necessidade de imigração e proteção em caso de atraso.
 - A rota por Madrid é a preferência atual para comparação, não uma passagem comprada. Guangzhou e Chengdu permanecem alternativas de contingência, a comparar somente com rotas que respeitem a regra de trânsito sem visto.
 
-**Regra de trânsito aplicável a este roteiro:** não selecionar conexão em país que exija visto de trânsito ou visto de entrada de brasileiros para a operação planejada, mesmo que o passageiro pretenda permanecer na área internacional do aeroporto. Só considerar exceção se uma fonte oficial confirmar expressamente a dispensa para o passaporte brasileiro, aeroporto, duração e configuração exatos da conexão. Verificar também conexões em bilhetes separados, troca de aeroporto, retirada de bagagem e pernoite.
+**Regra de trânsito aplicável a este roteiro:** não selecionar conexão em país que exija visto de trânsito ou visto de entrada de brasileiros para a operação planejada, mesmo que o passageiro pretenda permanecer na área internacional do aeroporto. Só considerar exceção se uma fonte oficial confirmar expressamente a dispensa para o passaporte brasileiro, aeroporto, duração e configuração exatos da conexão. Verificar também conexões em bilhetes separados, troca de aeroporto, retirada de bagagem e noite.
 
 ### 15. Orçamento detalhado e premissas
 
@@ -849,7 +849,7 @@ Os tempos são referências de horários publicados em 2026, não horários gara
 | Chongqing | 2 | 450–700 | 900–1.400 |
 | **Total estimado** | **20** |  | **9.050–14.250** |
 
-A faixa considera hotéis confortáveis e não luxo. Para os três pernoites na região, a base de busca passa a ser Pengfeng, com a mesma hospedagem nas três noites. Confirmar tarifa, disponibilidade, localização exata e transfer do hotel para Jiuzhaigou e Huanglong.
+A faixa considera hotéis confortáveis e não luxo. Para as três noites na região, a base de busca passa a ser Pengfeng, com a mesma hospedagem nas três noites. Confirmar tarifa, disponibilidade, localização exata e transfer do hotel para Jiuzhaigou e Huanglong.
 
 ### Custos terrestres e atividades — duas pessoas
 
