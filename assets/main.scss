@@ -891,6 +891,25 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   gap: .35rem;
   margin-top: .85rem;
 }
+.trip-bases--route {
+  flex-direction: row;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: var(--ds-semantic-space-md);
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0 0 var(--ds-semantic-space-md);
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--ds-semantic-space-xs);
+  overscroll-behavior-inline: contain;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}
+.trip-bases--route:focus-visible {
+  outline: var(--ds-semantic-focus-width) solid var(--ds-semantic-color-accent);
+  outline-offset: var(--ds-semantic-focus-offset);
+  border-radius: var(--ds-semantic-radius-md);
+}
 .trip-base {
   box-sizing: border-box;
   width: 100%;
@@ -900,6 +919,13 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   border: 1px solid var(--ds-semantic-color-border-subtle);
   border-radius: 13px;
   background: var(--ds-semantic-color-surface-card);
+}
+.trip-bases--route > .trip-base {
+  flex: 0 0 300px;
+  width: 300px;
+  max-width: none;
+  min-width: 300px;
+  scroll-snap-align: start;
 }
 .trip-transfer {
   box-sizing: border-box;
@@ -915,6 +941,13 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   color: var(--ds-semantic-color-text-secondary);
   text-align: center;
   line-height: 1.35;
+}
+.trip-bases--route > .trip-transfer {
+  flex: 0 0 200px;
+  width: 200px;
+  max-width: none;
+  min-width: 200px;
+  scroll-snap-align: center;
 }
 .trip-transfer--pending { color: var(--ds-semantic-color-text-secondary); }
 .trip-base--circuit {
@@ -996,7 +1029,10 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   .trip-gallery__item { min-height: 150px; }
   .trip-facts__grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
   .trip-bases { gap: .35rem; }
-  .trip-base, .trip-transfer { width: 100%; max-width: 480px; }
+  .trip-bases--route { gap: var(--ds-semantic-space-sm); }
+  .trip-bases--route > .trip-base { flex-basis: 280px; width: 280px; min-width: 280px; }
+  .trip-bases--route > .trip-transfer { flex-basis: 180px; width: 180px; min-width: 180px; }
+  .trip-base:not(.trip-bases--route > .trip-base), .trip-transfer:not(.trip-bases--route > .trip-transfer) { width: 100%; max-width: 480px; }
   .trip-transfer__detail { max-width: 20ch; }
 }
 @media (max-width: 520px) {
