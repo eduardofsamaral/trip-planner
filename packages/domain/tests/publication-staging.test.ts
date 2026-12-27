@@ -43,7 +43,7 @@ describe("stageMarkedPublication", () => {
     expect(result.selectedBlocks[0]?.content).not.toContain("Unclassified introduction");
     expect(result.selectedBlocks[0]?.content).not.toContain("Unclassified tail");
     expect(result.internalBlockCount).toBe(1);
-    expect(result.unclassifiedRanges).toHaveLength(2);
+    expect(result.unclassifiedRanges).toHaveLength(3);
     expect(result.issues).toEqual([]);
   });
 
@@ -133,7 +133,8 @@ describe("stageMarkedPublication", () => {
     expect(result.status).toBe("ready");
     expect(result.sourceSha256).toBe("421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e");
     expect(result.selectedBlocks).toHaveLength(5);
-    expect(result.selectedBlocks.map((block) => block.content).join("\n")).toContain("## Cidades-base");
+    expect(result.selectedBlocks[0]?.content).toContain("data-tabs=\"city-navigation\"");
+    expect(result.selectedBlocks.map((block) => block.content).join("\n")).not.toContain("## Cidades-base");
     expect(result.selectedBlocks.map((block) => block.content).join("\n")).toContain("## Orçamento");
     expect(result.selectedBlocks.map((block) => block.content).join("\n")).not.toContain("Registro interno — pesquisa de hospedagem");
     expect(result.selectedBlocks.map((block) => block.content).join("\n")).not.toContain("Inventário editorial de imagens");
