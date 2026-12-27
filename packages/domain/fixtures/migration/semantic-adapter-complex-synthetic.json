@@ -627,14 +627,7 @@
         }
       ],
       "summary": "",
-      "sections": {
-        "cultural_identity": "",
-        "heritage": [],
-        "atmosphere": "",
-        "gastronomy": [],
-        "experiences": [],
-        "route_role": ""
-      }
+      "sections": {}
     }
   ],
   "rules": [
@@ -2940,16 +2933,6 @@
           }
         }
       ]
-    },
-    {
-      "id": "route-city-operations",
-      "version": "1.0",
-      "selector": {
-        "kind": "frontmatter",
-        "value": "/operations"
-      },
-      "classification": "editorial-metadata",
-      "review_state": "preserved-editorial"
     },
     {
       "id": "route-city-operations-route_stage",
