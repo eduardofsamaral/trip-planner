@@ -6,7 +6,7 @@ permalink: /metodo/template-editorial-astro/
 
 # Contrato do Template Editorial Compartilhado — Astro
 
-**Versão:** 1.0  
+**Versão:** 1.1  
 **Status:** normativo para a implementação Astro  
 **Escopo:** todos os roteiros atuais e futuros do Planejador de Viagens.
 
@@ -78,10 +78,10 @@ Cada agrupamento mantém conteúdo e composição próprios, conforme seu tipo. 
 
 O cabeçalho apresenta perfil, função no roteiro, permanência e logística de chegada/permanência. Os blocos seguem esta ordem:
 1. **Atrações e experiências.**
-2. **Gastronomia.**
-3. **Restaurantes**, como subseção própria e condicional.
-4. **Bairros e hospedagem.**
-5. **Bate-voltas e excursões**, vinculados à base de origem.
+2. **Bate-voltas e excursões**, vinculados à base de origem.
+3. **Gastronomia.**
+4. **Restaurantes**, como subseção própria e condicional.
+5. **Bairros e hospedagem.**
 6. **Transporte local**, quando houver informação operacional relevante.
 
 Pratos e experiências culinárias pertencem a Gastronomia; estabelecimentos pesquisados pertencem a Restaurantes. Blocos sem conteúdo útil são omitidos sem alterar a ordem relativa dos demais.
@@ -267,4 +267,5 @@ Cada incremento deve ter escopo fechado, critérios observáveis e testes execut
 
 ## Histórico
 
+- **1.1 — 27/12/2026:** alinha a ordem global à decisão registrada na [issue #441](https://github.com/eduardofsamaral/trip-planner/issues/441) e preserva a ordem interna de cidade-base definida no Contrato Editorial.
 - **1.0 — 27/12/2026:** consolida a ordem global da página, a ordem interna dos agrupamentos e a proibição de reutilização de componentes Liquid na implementação Astro.
