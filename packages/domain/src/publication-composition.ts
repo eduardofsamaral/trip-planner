@@ -27,6 +27,15 @@ export interface PublicationRouteStage {
   notes?: string;
 }
 
+export interface PublicationActivity {
+  id: string;
+  sequence: number;
+  title: string;
+  activityType?: string;
+  certainty?: string;
+  notes?: string;
+}
+
 export interface PublicationDayPlan {
   id: string;
   dayNumber: number;
@@ -36,7 +45,7 @@ export interface PublicationDayPlan {
   kind: string;
   base?: PublicationPlace;
   overnightPlace?: PublicationPlace;
-  entries: unknown[];
+  entries: PublicationActivity[];
   notes?: string;
 }
 
@@ -135,6 +144,36 @@ function resolvePlace(
     return undefined;
   }
   return toPlace(record);
+}
+
+function resolveActivityEntry(
+  value: unknown,
+  index: Map<string, DomainRecord>,
+  path: string,
+  issues: PublicationCompositionIssue[],
+): PublicationActivity | undefined {
+  if (!isObject(value)) {
+    issues.push({ code: "publication-activity-entry-invalid", message: "A entrada do dia precisa conter uma referência tipada a Activity.", path });
+    return undefined;
+  }
+  const reference = asReference(value.item_ref);
+  if (!reference || reference.type !== "Activity") {
+    issues.push({ code: "publication-activity-reference-invalid", message: "A entrada do dia exige uma referência tipada a Activity.", path });
+    return undefined;
+  }
+  const record = index.get(referenceKey(reference));
+  if (!record || record.type !== "Activity") {
+    issues.push({ code: "publication-activity-reference-unresolved", message: "A atividade referenciada não foi encontrada no dataset.", path });
+    return undefined;
+  }
+  return {
+    id: record.id,
+    sequence: asNumber(value.sequence) ?? 0,
+    title: asString(record.title) ?? record.id,
+    ...(asString(record.activity_type) ? { activityType: asString(record.activity_type) } : {}),
+    ...(asString(record.certainty) ? { certainty: asString(record.certainty) } : {}),
+    ...(asString(record.notes) ? { notes: asString(record.notes) } : {}),
+  };
 }
 
 const editorialTypes = new Set([
@@ -246,7 +285,10 @@ export function composePublicationDocument(
       ...(asString(record.summary) ? { summary: asString(record.summary) } : {}),
       ...(base ? { base } : {}),
       ...(overnightPlace ? { overnightPlace } : {}),
-      entries: Array.isArray(record.entries) ? record.entries : [],
+      entries: (Array.isArray(record.entries) ? record.entries : [])
+        .map((entry, position) => resolveActivityEntry(entry, index, `DayPlan[${record.id}].entries[${position}]`, issues))
+        .filter((entry): entry is PublicationActivity => entry !== undefined)
+        .sort((a, b) => a.sequence - b.sequence),
       ...(asString(record.notes) ? { notes: asString(record.notes) } : {}),
     };
   }).sort((a, b) => a.dayNumber - b.dayNumber);
