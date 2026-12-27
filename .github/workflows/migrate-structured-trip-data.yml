@@ -4,6 +4,9 @@ on:
   push:
     branches:
       - refactor/structured-trip-data-egypt-morocco
+    paths:
+      - packages/domain/scripts/migrate-structured-trips.mjs
+      - .github/workflows/migrate-structured-trip-data.yml
 
 permissions:
   contents: write

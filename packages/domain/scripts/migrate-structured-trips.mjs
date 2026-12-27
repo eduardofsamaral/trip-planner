@@ -207,10 +207,11 @@ for (const trip of trips) {
   write(join(editorialDir, "overview.md"),
     "---\n" + overviewFrontmatter + "\n---\n\n# " + manifest.title + "\n\n" +
     "Visão geral editorial da viagem. As fichas vinculadas a destinos estão organizadas em destinos/.\n");
+  const emptyEditorialFrontmatter = yaml({ schema_version: "0.1.0", trip_id: trip.id, records: [] }).trimEnd();
   write(join(editorialDir, "transport.md"),
-    "# Transporte\n\nOs registros estruturados de deslocamento estão em data/trips/" + trip.folder + "/transport.yaml e as etapas de rota em trip.yaml.\n");
+    "---\n" + emptyEditorialFrontmatter + "\n---\n\n# Transporte\n\nOs registros estruturados de deslocamento estão em data/trips/" + trip.folder + "/transport.yaml e as etapas de rota em trip.yaml.\n");
   write(join(editorialDir, "preparation.md"),
-    "# Preparação\n\nDocumentos, contatos e requisitos estruturados estão em data/trips/" + trip.folder + "/preparation.yaml.\n");
+    "---\n" + emptyEditorialFrontmatter + "\n---\n\n# Preparação\n\nDocumentos, contatos e requisitos estruturados estão em data/trips/" + trip.folder + "/preparation.yaml.\n");
   for (const [placeId, records] of byDestination) {
     const place = index.get("Place:" + placeId);
     const name = place?.name ?? placeId;

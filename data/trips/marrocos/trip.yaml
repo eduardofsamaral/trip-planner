@@ -1,616 +1,863 @@
-schema_version: 0.1.0
-trip_id: morocco-2027
-records:
-  - id: morocco-2027:day:01
-    type: DayPlan
-    day_number: 1
-    timezone: Africa/Casablanca
-    kind: transit
-    title: Recife → Marrakech
-    summary: Saída de Recife (REC) em voo internacional com conexão protegida. Países de escala e exigências de visto devem ser verificados para o passaporte brasileiro.
-    entries:
-      - sequence: 1
-        item_ref:
-          scope: trip
-          type: Activity
-          id: morocco-2027:activity:day-01
-  - id: morocco-2027:day:02
-    type: DayPlan
-    day_number: 2
-    timezone: Africa/Casablanca
-    kind: rest
-    title: Chegada a Marrakech
-    summary: Imigração, bagagem, transfer previamente combinado e check-in. Manter o restante do dia livre para adaptação e passeio leve apenas se houver disposição.
-    base_ref:
-      scope: shared
-      type: Place
-      id: place:city:marrakech
-    entries:
-      - sequence: 1
-        item_ref:
-          scope: trip
-          type: Activity
-          id: morocco-2027:activity:day-02
-    overnight_place:
-      scope: shared
-      type: Place
-      id: place:city:marrakech
-    is_rest_day: true
-  - id: morocco-2027:day:03
-    type: DayPlan
-    day_number: 3
-    timezone: Africa/Casablanca
-    kind: base
-    title: Medina, souks e Jemaa el-Fna
-    summary: Explorar a medina a pé, com orientação inicial opcional, agrupando souks, praças e monumentos próximos. Confirmar horários de visita e ponto de encontro do riad.
-    base_ref:
-      scope: shared
-      type: Place
-      id: place:city:marrakech
-    entries:
-      - sequence: 1
-        item_ref:
-          scope: trip
-          type: Activity
-          id: morocco-2027:activity:day-03
-    overnight_place:
-      scope: shared
-      type: Place
-      id: place:city:marrakech
-  - id: morocco-2027:day:04
-    type: DayPlan
-    day_number: 4
-    timezone: Africa/Casablanca
-    kind: base
-    title: Palácio Bahia, El Badi e monumentos
-    summary: Visitar Palácio Bahia e Palácio El Badi, com Túmulos Saadianos ou Koutoubia exterior conforme ritmo e horários. Jardim Majorelle pode ser alternativa em bloco separado, fora da medina.
-    base_ref:
-      scope: shared
-      type: Place
-      id: place:city:marrakech
-    entries:
-      - sequence: 1
-        item_ref:
-          scope: trip
-          type: Activity
-          id: morocco-2027:activity:day-04
-    overnight_place:
-      scope: shared
-      type: Place
-      id: place:city:marrakech
-  - id: morocco-2027:day:05
-    type: DayPlan
-    day_number: 5
-    timezone: Africa/Casablanca
-    kind: transit
-    title: Marrakech → Alto Atlas → Aït Ben Haddou → Dades
-    summary: Saída cedo, travessia do Tizi n'Tichka e visita a Aït Ben Haddou. Continuação para a região de pernoite definida pelo operador; confirmar endereço e horário de chegada.
-    base_ref:
-      scope: shared
-      type: Place
-      id: place:region:atlas-sahara
-    entries:
-      - sequence: 1
-        item_ref:
-          scope: trip
-          type: Activity
-          id: morocco-2027:activity:day-05
-    overnight_place:
-      scope: shared
-      type: Place
-      id: place:region:dades-ouarzazate
-    notes: Dia longo, com 6–7 h potenciais de direção somadas às paradas. Local exato do pernoite ainda não identificado.
-  - id: morocco-2027:day:06
-    type: DayPlan
-    day_number: 6
-    timezone: Africa/Casablanca
-    kind: transit
-    title: Vale do Dades → Gargantas de Todra → Merzouga
-    summary: Percurso por vales e gargantas, com paradas de paisagem e continuação até Merzouga. Confirmar horário de chegada, transferência ao acampamento e transporte da bagagem.
-    base_ref:
-      scope: shared
-      type: Place
-      id: place:region:atlas-sahara
-    entries:
-      - sequence: 1
-        item_ref:
-          scope: trip
-          type: Activity
-          id: morocco-2027:activity:day-06
-    overnight_place:
-      scope: shared
-      type: Place
-      id: place:city:merzouga
-    notes: Confirmar banheiro privativo/compartilhado, água quente, eletricidade, roupa de cama e refeições no acampamento.
-  - id: morocco-2027:day:07
-    type: DayPlan
-    day_number: 7
-    timezone: Africa/Casablanca
-    kind: transit
-    title: Merzouga e Erg Chebbi
-    summary: Experiência no deserto e nas dunas, incluindo pôr do sol e atividades previstas no pacote. O tempo livre depende do operador, clima e deslocamento ao acampamento.
-    base_ref:
-      scope: shared
-      type: Place
-      id: place:region:atlas-sahara
-    entries:
-      - sequence: 1
-        item_ref:
-          scope: trip
-          type: Activity
-          id: morocco-2027:activity:day-07
-    overnight_place:
-      scope: shared
-      type: Place
-      id: place:city:merzouga
-  - id: morocco-2027:day:08
-    type: DayPlan
-    day_number: 8
-    timezone: Africa/Casablanca
-    kind: transit
-    title: Merzouga → Vale do Ziz → Midelt
-    summary: Saída de Merzouga após o café da manhã, com paradas no Vale do Ziz e deslocamento até Midelt. A chegada ao alojamento deve ocorrer ainda com margem para descanso; confirmar tempo real, refeições e localização do pernoite.
-    base_ref:
-      scope: shared
-      type: Place
-      id: place:region:atlas-sahara
-    entries:
-      - sequence: 1
-        item_ref:
-          scope: trip
-          type: Activity
-          id: morocco-2027:activity:day-08
-    overnight_place:
-      scope: shared
-      type: Place
-      id: place:city:midelt
-    notes: Pernoite em Midelt é requisito da proposta de cinco dias, ainda não contratado.
-  - id: morocco-2027:day:09
-    type: DayPlan
-    day_number: 9
-    timezone: Africa/Casablanca
-    kind: transit
-    title: Midelt → Ifrane → Fez
-    summary: Continuação pelo Médio Atlas, com possível parada em Ifrane conforme condições e tempo disponível, até Fez. Não programar atração ou trem no mesmo dia; chegada destinada ao check-in e descanso.
-    base_ref:
-      scope: shared
-      type: Place
-      id: place:city:fez
-    entries:
-      - sequence: 1
-        item_ref:
-          scope: trip
-          type: Activity
-          id: morocco-2027:activity:day-09
-    overnight_place:
-      scope: shared
-      type: Place
-      id: place:city:fez
-    notes: Confirmar duração efetiva, paradas e ponto final em Fez; chegada sem condução excessiva ou noturna.
-  - id: morocco-2027:day:10
-    type: DayPlan
-    day_number: 10
-    timezone: Africa/Casablanca
-    kind: base
-    title: Fez el-Bali e principais monumentos
-    summary: Explorar a medina por setores, com madraças, souks, curtumes e pausas. Priorizar as atrações com horário e acesso confirmados.
-    base_ref:
-      scope: shared
-      type: Place
-      id: place:city:fez
-    entries:
-      - sequence: 1
-        item_ref:
-          scope: trip
-          type: Activity
-          id: morocco-2027:activity:day-10
-    overnight_place:
-      scope: shared
-      type: Place
-      id: place:city:fez
-  - id: morocco-2027:day:11
-    type: DayPlan
-    day_number: 11
-    timezone: Africa/Casablanca
-    kind: base
-    title: Museu Al Batha e bairros históricos
-    summary: Visitar o Museu Al Batha e completar a exploração urbana conforme horário de funcionamento, descanso e interesse.
-    base_ref:
-      scope: shared
-      type: Place
-      id: place:city:fez
-    entries:
-      - sequence: 1
-        item_ref:
-          scope: trip
-          type: Activity
-          id: morocco-2027:activity:day-11
-    overnight_place:
-      scope: shared
-      type: Place
-      id: place:city:fez
-  - id: morocco-2027:day:12
-    type: DayPlan
-    day_number: 12
-    timezone: Africa/Casablanca
-    kind: excursion
-    title: Meknes (Volubilis opcional)
-    summary: Bate-volta prioritário a Meknes, com visita à cidade imperial. Volubilis pode ser acrescentada como extensão opcional se houver interesse e transporte rural previamente confirmado.
-    base_ref:
-      scope: shared
-      type: Place
-      id: place:city:fez
-    entries:
-      - sequence: 1
-        item_ref:
-          scope: trip
-          type: Activity
-          id: morocco-2027:activity:day-12
-    overnight_place:
-      scope: shared
-      type: Place
-      id: place:city:fez
-    notes: Não marcar trem intermunicipal ou voo no mesmo dia. Meknes é a visita principal; Volubilis é opcional e só deve ser incluída se houver tempo, interesse e transporte rural com retorno previamente acordado.
-  - id: morocco-2027:day:13
-    type: DayPlan
-    day_number: 13
-    timezone: Africa/Casablanca
-    kind: transit
-    title: Fez → Rabat
-    summary: Trem ONCF, chegada à estação indicada no bilhete, transfer/check-in e passeio leve pelo centro conforme horário e disposição.
-    base_ref:
-      scope: shared
-      type: Place
-      id: place:city:rabat
-    entries:
-      - sequence: 1
-        item_ref:
-          scope: trip
-          type: Activity
-          id: morocco-2027:activity:day-13
-    overnight_place:
-      scope: shared
-      type: Place
-      id: place:city:rabat
-  - id: morocco-2027:day:14
-    type: DayPlan
-    day_number: 14
-    timezone: Africa/Casablanca
-    kind: base
-    title: Kasbah dos Oudaias, Torre Hassan e Mausoléu
-    summary: Agrupar os monumentos do centro e a Kasbah por proximidade. Deixar Chellah para um dia próprio, sem reduzir o tempo de visita.
-    base_ref:
-      scope: shared
-      type: Place
-      id: place:city:rabat
-    entries:
-      - sequence: 1
-        item_ref:
-          scope: trip
-          type: Activity
-          id: morocco-2027:activity:day-14
-    overnight_place:
-      scope: shared
-      type: Place
-      id: place:city:rabat
-  - id: morocco-2027:day:15
-    type: DayPlan
-    day_number: 15
-    timezone: Africa/Casablanca
-    kind: base
-    title: Chellah e tempo livre em Rabat
-    summary: Reservar o dia para Chellah, com deslocamento de táxi ou tramway conforme a hospedagem. Manter o restante do período flexível para descanso, jardins, orla ou revisitar a medina.
-    base_ref:
-      scope: shared
-      type: Place
-      id: place:city:rabat
-    entries:
-      - sequence: 1
-        item_ref:
-          scope: trip
-          type: Activity
-          id: morocco-2027:activity:day-15
-    overnight_place:
-      scope: shared
-      type: Place
-      id: place:city:rabat
-    notes: Não combinar com a transferência para Casablanca. Confirmar horário sazonal e eventual ajuste durante o Ramadã antes de organizar a visita.
-  - id: morocco-2027:day:16
-    type: DayPlan
-    day_number: 16
-    timezone: Africa/Casablanca
-    kind: transit
-    title: Rabat → Casablanca e passeio leve
-    summary: Após o café da manhã, seguir de trem ONCF para Casablanca, deixar a bagagem na hospedagem e fazer um passeio leve pelo centro Art Déco, Place Mohammed V ou bairro Habous, conforme localização e disposição.
-    base_ref:
-      scope: shared
-      type: Place
-      id: place:city:casablanca
-    entries:
-      - sequence: 1
-        item_ref:
-          scope: trip
-          type: Activity
-          id: morocco-2027:activity:day-16
-    overnight_place:
-      scope: shared
-      type: Place
-      id: place:city:casablanca
-    notes: A transferência ocorre depois do dia completo em Rabat; não há necessidade de encaixar Chellah e trem no mesmo dia.
-  - id: morocco-2027:day:17
-    type: DayPlan
-    day_number: 17
-    timezone: Africa/Casablanca
-    kind: base
-    title: Mesquita Hassan II e Casablanca
-    summary: Reservar a visita guiada à Mesquita Hassan II na sessão disponível e completar o dia com Corniche ou outro setor da cidade, sem depender do horário do voo internacional.
-    base_ref:
-      scope: shared
-      type: Place
-      id: place:city:casablanca
-    entries:
-      - sequence: 1
-        item_ref:
-          scope: trip
-          type: Activity
-          id: morocco-2027:activity:day-17
-    overnight_place:
-      scope: shared
-      type: Place
-      id: place:city:casablanca
-    notes: Manter o transfer para CMN no dia seguinte; confirmar antecedência recomendada pelo voo e condições de trânsito.
-  - id: morocco-2027:day:18
-    type: DayPlan
-    day_number: 18
-    timezone: Africa/Casablanca
-    kind: transit
-    title: Casablanca → Recife
-    summary: Voo internacional de retorno, com conexão protegida, e chegada a Recife conforme a rota e os fusos do bilhete.
-    entries:
-      - sequence: 1
-        item_ref:
-          scope: trip
-          type: Activity
-          id: morocco-2027:activity:day-18
-  - id: morocco-2027:day:19
-    type: DayPlan
-    day_number: 19
-    timezone: Africa/Casablanca
-    kind: rest
-    title: Margem para conexões ou atrasos
-    summary: Dia não programado. Usar apenas se a malha aérea, conexão protegida ou alteração operacional exigir; não é uma noite adicional aprovada.
-    entries:
-      - sequence: 1
-        item_ref:
-          scope: trip
-          type: Activity
-          id: morocco-2027:activity:day-19
-    notes: Não incluir no calendário-base nem no orçamento sem necessidade real.
-    is_rest_day: true
-  - id: morocco-2027:day:20
-    type: DayPlan
-    day_number: 20
-    timezone: Africa/Casablanca
-    kind: rest
-    title: Margem adicional de segurança
-    summary: Segundo dia de contingência opcional para conexão longa, atraso ou descanso. A viagem-base permanece estimada em 18 dias porta a porta.
-    entries:
-      - sequence: 1
-        item_ref:
-          scope: trip
-          type: Activity
-          id: morocco-2027:activity:day-20
-    notes: Usar somente se a combinação de voos exigir; reconfirmar duração total abaixo do limite de 30 dias.
-    is_rest_day: true
-  - id: morocco-2027:route-stage:atlas-dades
-    type: RouteStage
-    sequence: 1
-    from:
-      scope: shared
-      type: Place
-      id: place:city:marrakech
-    to:
-      scope: shared
-      type: Place
-      id: place:region:dades-ouarzazate
-    overnights: 1
-    group:
-      scope: trip
-      type: VisitGroup
-      id: morocco-2027:visit-group:atlas-sahara
-    notes: Pelo Alto Atlas, com visita a Aït Ben Haddou e Ouarzazate; primeira noite na região de Dades. Propriedade ainda não selecionada.
-  - id: morocco-2027:route-stage:dades-merzouga
-    type: RouteStage
-    sequence: 2
-    from:
-      scope: shared
-      type: Place
-      id: place:region:dades-ouarzazate
-    to:
-      scope: shared
-      type: Place
-      id: place:city:merzouga
-    overnights: 2
-    group:
-      scope: trip
-      type: VisitGroup
-      id: morocco-2027:visit-group:atlas-sahara
-    notes: Via Gargantas de Todra; duas noites previstas em Merzouga, incluindo a experiência nas dunas de Erg Chebbi.
-  - id: morocco-2027:route-stage:fez-rabat
-    type: RouteStage
-    sequence: 5
-    from:
-      scope: shared
-      type: Place
-      id: place:city:fez
-    to:
-      scope: shared
-      type: Place
-      id: place:city:rabat
-    overnights: 0
-    notes: Trem ONCF preferencial; estação, horário, duração e tarifa devem ser confirmados no bilhete.
-  - id: morocco-2027:route-stage:merzouga-midelt
-    type: RouteStage
-    sequence: 3
-    from:
-      scope: shared
-      type: Place
-      id: place:city:merzouga
-    to:
-      scope: shared
-      type: Place
-      id: place:city:midelt
-    overnights: 1
-    group:
-      scope: trip
-      type: VisitGroup
-      id: morocco-2027:visit-group:atlas-sahara
-    notes: Pelo Vale do Ziz/Errachidia; uma noite prevista em Midelt.
-  - id: morocco-2027:route-stage:midelt-fez
-    type: RouteStage
-    sequence: 4
-    from:
-      scope: shared
-      type: Place
-      id: place:city:midelt
-    to:
-      scope: shared
-      type: Place
-      id: place:city:fez
-    overnights: 0
-    group:
-      scope: trip
-      type: VisitGroup
-      id: morocco-2027:visit-group:atlas-sahara
-    notes: Parada em Ifrane antes da chegada a Fez; conclusão do circuito no quinto dia, sem retorno a Marrakech.
-  - id: morocco-2027:route-stage:rabat-casablanca
-    type: RouteStage
-    sequence: 6
-    from:
-      scope: shared
-      type: Place
-      id: place:city:rabat
-    to:
-      scope: shared
-      type: Place
-      id: place:city:casablanca
-    overnights: 0
-    notes: Trem ONCF preferencial; confirmar estação de chegada, horário e ligação à hospedagem.
-  - id: morocco-2027:visit-group:atlas-sahara
-    type: VisitGroup
-    group_type: itinerary_circuit
-    title: Atlas–Saara
-    places:
-      - scope: shared
-        type: Place
-        id: place:city:marrakech
-      - scope: shared
-        type: Place
-        id: place:other:ait-ben-haddou
-      - scope: shared
-        type: Place
-        id: place:region:dades-ouarzazate
-      - scope: shared
-        type: Place
-        id: place:other:dades-valley
-      - scope: shared
-        type: Place
-        id: place:other:todra-gorges
-      - scope: shared
-        type: Place
-        id: place:city:merzouga
-      - scope: shared
-        type: Place
-        id: place:other:ziz-valley-errachidia
-      - scope: shared
-        type: Place
-        id: place:city:midelt
-      - scope: shared
-        type: Place
-        id: place:city:ifrane
-      - scope: shared
-        type: Place
-        id: place:city:fez
-    overnight_count: 4
-    notes: Travessia itinerante de cinco dias e quatro noites entre Marrakech e Fez. A noite do primeiro dia permanece na região de Dades/Ouarzazate, ainda sem propriedade identificada; duas noites são previstas em Merzouga e uma em Midelt. Operador, padrão do acampamento, transporte de bagagem e horários permanecem pendentes.
-    stage_refs:
-      - scope: trip
-        type: RouteStage
-        id: morocco-2027:route-stage:atlas-dades
-      - scope: trip
-        type: RouteStage
-        id: morocco-2027:route-stage:dades-merzouga
-      - scope: trip
-        type: RouteStage
-        id: morocco-2027:route-stage:merzouga-midelt
-      - scope: trip
-        type: RouteStage
-        id: morocco-2027:route-stage:midelt-fez
-  - id: morocco-2027:visit-group:casablanca
-    type: VisitGroup
-    group_type: base
-    title: Casablanca
-    places:
-      - scope: shared
-        type: Place
-        id: place:city:casablanca
-    overnight_count: 2
-    notes: Entre a arquitetura art déco, a vida portuária e a monumental Mesquita Hassan II à beira do Atlântico, Casablanca apresenta a face mais cosmopolita e contemporânea do Marrocos.
-  - id: morocco-2027:visit-group:fez
-    type: VisitGroup
-    group_type: base
-    title: Fez
-    places:
-      - scope: shared
-        type: Place
-        id: place:city:fez
-    overnight_count: 4
-    notes: Entre os labirintos de Fez el-Bali, as madraças históricas, os ofícios artesanais e os aromas da cozinha tradicional, Fez revela uma das expressões culturais mais marcantes do Marrocos.
-  - id: morocco-2027:visit-group:marrakech
-    type: VisitGroup
-    group_type: base
-    title: Marrakech
-    places:
-      - scope: shared
-        type: Place
-        id: place:city:marrakech
-    overnight_count: 3
-    notes: Entre os souks, os pátios dos palácios, os jardins e a energia da medina, Marrakech revela uma das faces mais vibrantes do Marrocos, marcada pela arquitetura, pela cultura e pela gastronomia.
-  - id: morocco-2027:visit-group:meknes
-    type: VisitGroup
-    group_type: day_trip
-    title: Meknes
-    places:
-      - scope: shared
-        type: Place
-        id: place:city:meknes
-    overnight_count: 0
-    parent_group:
-      scope: trip
-      type: VisitGroup
-      id: morocco-2027:visit-group:fez
-    notes: Bate-volta prioritário a partir de Fez. Volubilis é uma extensão opcional separada e só deve ser incluída se houver interesse e transporte rural de ida e volta previamente confirmado.
-  - id: morocco-2027:visit-group:rabat
-    type: VisitGroup
-    group_type: base
-    title: Rabat
-    places:
-      - scope: shared
-        type: Place
-        id: place:city:rabat
-    overnight_count: 3
-    notes: Capital marroquina de amplas avenidas e jardins, Rabat combina patrimônio histórico, muralhas, kasbahs e uma relação singular com o Atlântico, em um ritmo distinto das antigas cidades imperiais.
-  - id: morocco-2027:visit-group:volubilis
-    type: VisitGroup
-    group_type: day_trip
-    title: Volubilis (extensão opcional)
-    places:
-      - scope: shared
-        type: Place
-        id: place:other:volubilis
-    overnight_count: 0
-    parent_group:
-      scope: trip
-      type: VisitGroup
-      id: morocco-2027:visit-group:fez
-    notes: Extensão rural opcional do bate-volta de Meknes. Não integra o percurso-base; incluir apenas após confirmar transporte de ida e volta, duração e acesso ao sítio arqueológico.
+{
+  "schema_version": "0.1.0",
+  "trip_id": "morocco-2027",
+  "records": [
+    {
+      "id": "morocco-2027:visit-group:marrakech",
+      "type": "VisitGroup",
+      "group_type": "base",
+      "title": "Marrakech",
+      "places": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:marrakech"
+        }
+      ],
+      "overnight_count": 3,
+      "notes": "Entre os souks, os pátios dos palácios, os jardins e a energia da medina, Marrakech revela uma das faces mais vibrantes do Marrocos, marcada pela arquitetura, pela cultura e pela gastronomia."
+    },
+    {
+      "id": "morocco-2027:visit-group:fez",
+      "type": "VisitGroup",
+      "group_type": "base",
+      "title": "Fez",
+      "places": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:fez"
+        }
+      ],
+      "overnight_count": 4,
+      "notes": "Entre os labirintos de Fez el-Bali, as madraças históricas, os ofícios artesanais e os aromas da cozinha tradicional, Fez revela uma das expressões culturais mais marcantes do Marrocos."
+    },
+    {
+      "id": "morocco-2027:visit-group:rabat",
+      "type": "VisitGroup",
+      "group_type": "base",
+      "title": "Rabat",
+      "places": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:rabat"
+        }
+      ],
+      "overnight_count": 3,
+      "notes": "Capital marroquina de amplas avenidas e jardins, Rabat combina patrimônio histórico, muralhas, kasbahs e uma relação singular com o Atlântico, em um ritmo distinto das antigas cidades imperiais."
+    },
+    {
+      "id": "morocco-2027:visit-group:casablanca",
+      "type": "VisitGroup",
+      "group_type": "base",
+      "title": "Casablanca",
+      "places": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:casablanca"
+        }
+      ],
+      "overnight_count": 2,
+      "notes": "Entre a arquitetura art déco, a vida portuária e a monumental Mesquita Hassan II à beira do Atlântico, Casablanca apresenta a face mais cosmopolita e contemporânea do Marrocos."
+    },
+    {
+      "id": "morocco-2027:visit-group:atlas-sahara",
+      "type": "VisitGroup",
+      "group_type": "itinerary_circuit",
+      "title": "Atlas–Saara",
+      "places": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:marrakech"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:other:ait-ben-haddou"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:region:dades-ouarzazate"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:other:dades-valley"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:other:todra-gorges"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:merzouga"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:other:ziz-valley-errachidia"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:midelt"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:ifrane"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:fez"
+        }
+      ],
+      "overnight_count": 4,
+      "notes": "Travessia itinerante de cinco dias e quatro noites entre Marrakech e Fez. A noite do primeiro dia permanece na região de Dades/Ouarzazate, ainda sem propriedade identificada; duas noites são previstas em Merzouga e uma em Midelt. Operador, padrão do acampamento, transporte de bagagem e horários permanecem pendentes.",
+      "stage_refs": [
+        {
+          "scope": "trip",
+          "type": "RouteStage",
+          "id": "morocco-2027:route-stage:atlas-dades"
+        },
+        {
+          "scope": "trip",
+          "type": "RouteStage",
+          "id": "morocco-2027:route-stage:dades-merzouga"
+        },
+        {
+          "scope": "trip",
+          "type": "RouteStage",
+          "id": "morocco-2027:route-stage:merzouga-midelt"
+        },
+        {
+          "scope": "trip",
+          "type": "RouteStage",
+          "id": "morocco-2027:route-stage:midelt-fez"
+        }
+      ]
+    },
+    {
+      "id": "morocco-2027:visit-group:meknes",
+      "type": "VisitGroup",
+      "group_type": "day_trip",
+      "title": "Meknes",
+      "places": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:meknes"
+        }
+      ],
+      "overnight_count": 0,
+      "parent_group": {
+        "scope": "trip",
+        "type": "VisitGroup",
+        "id": "morocco-2027:visit-group:fez"
+      },
+      "notes": "Bate-volta prioritário a partir de Fez. Volubilis é uma extensão opcional separada e só deve ser incluída se houver interesse e transporte rural de ida e volta previamente confirmado."
+    },
+    {
+      "id": "morocco-2027:day:01",
+      "type": "DayPlan",
+      "day_number": 1,
+      "timezone": "Africa/Casablanca",
+      "kind": "transit",
+      "title": "Recife → Marrakech",
+      "summary": "Saída de Recife (REC) em voo internacional com conexão protegida. Países de escala e exigências de visto devem ser verificados para o passaporte brasileiro.",
+      "entries": [
+        {
+          "sequence": 1,
+          "item_ref": {
+            "scope": "trip",
+            "type": "Activity",
+            "id": "morocco-2027:activity:day-01"
+          }
+        }
+      ]
+    },
+    {
+      "id": "morocco-2027:day:02",
+      "type": "DayPlan",
+      "day_number": 2,
+      "timezone": "Africa/Casablanca",
+      "kind": "rest",
+      "title": "Chegada a Marrakech",
+      "summary": "Imigração, bagagem, transfer previamente combinado e check-in. Manter o restante do dia livre para adaptação e passeio leve apenas se houver disposição.",
+      "base_ref": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:marrakech"
+      },
+      "entries": [
+        {
+          "sequence": 1,
+          "item_ref": {
+            "scope": "trip",
+            "type": "Activity",
+            "id": "morocco-2027:activity:day-02"
+          }
+        }
+      ],
+      "overnight_place": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:marrakech"
+      },
+      "is_rest_day": true
+    },
+    {
+      "id": "morocco-2027:day:03",
+      "type": "DayPlan",
+      "day_number": 3,
+      "timezone": "Africa/Casablanca",
+      "kind": "base",
+      "title": "Medina, souks e Jemaa el-Fna",
+      "summary": "Explorar a medina a pé, com orientação inicial opcional, agrupando souks, praças e monumentos próximos. Confirmar horários de visita e ponto de encontro do riad.",
+      "base_ref": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:marrakech"
+      },
+      "entries": [
+        {
+          "sequence": 1,
+          "item_ref": {
+            "scope": "trip",
+            "type": "Activity",
+            "id": "morocco-2027:activity:day-03"
+          }
+        }
+      ],
+      "overnight_place": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:marrakech"
+      }
+    },
+    {
+      "id": "morocco-2027:day:04",
+      "type": "DayPlan",
+      "day_number": 4,
+      "timezone": "Africa/Casablanca",
+      "kind": "base",
+      "title": "Palácio Bahia, El Badi e monumentos",
+      "summary": "Visitar Palácio Bahia e Palácio El Badi, com Túmulos Saadianos ou Koutoubia exterior conforme ritmo e horários. Jardim Majorelle pode ser alternativa em bloco separado, fora da medina.",
+      "base_ref": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:marrakech"
+      },
+      "entries": [
+        {
+          "sequence": 1,
+          "item_ref": {
+            "scope": "trip",
+            "type": "Activity",
+            "id": "morocco-2027:activity:day-04"
+          }
+        }
+      ],
+      "overnight_place": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:marrakech"
+      }
+    },
+    {
+      "id": "morocco-2027:day:05",
+      "type": "DayPlan",
+      "day_number": 5,
+      "timezone": "Africa/Casablanca",
+      "kind": "transit",
+      "title": "Marrakech → Alto Atlas → Aït Ben Haddou → Dades",
+      "summary": "Saída cedo, travessia do Tizi n'Tichka e visita a Aït Ben Haddou. Continuação para a região de pernoite definida pelo operador; confirmar endereço e horário de chegada.",
+      "base_ref": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:region:atlas-sahara"
+      },
+      "entries": [
+        {
+          "sequence": 1,
+          "item_ref": {
+            "scope": "trip",
+            "type": "Activity",
+            "id": "morocco-2027:activity:day-05"
+          }
+        }
+      ],
+      "overnight_place": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:region:dades-ouarzazate"
+      },
+      "notes": "Dia longo, com 6–7 h potenciais de direção somadas às paradas. Local exato do pernoite ainda não identificado."
+    },
+    {
+      "id": "morocco-2027:day:06",
+      "type": "DayPlan",
+      "day_number": 6,
+      "timezone": "Africa/Casablanca",
+      "kind": "transit",
+      "title": "Vale do Dades → Gargantas de Todra → Merzouga",
+      "summary": "Percurso por vales e gargantas, com paradas de paisagem e continuação até Merzouga. Confirmar horário de chegada, transferência ao acampamento e transporte da bagagem.",
+      "base_ref": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:region:atlas-sahara"
+      },
+      "entries": [
+        {
+          "sequence": 1,
+          "item_ref": {
+            "scope": "trip",
+            "type": "Activity",
+            "id": "morocco-2027:activity:day-06"
+          }
+        }
+      ],
+      "overnight_place": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:merzouga"
+      },
+      "notes": "Confirmar banheiro privativo/compartilhado, água quente, eletricidade, roupa de cama e refeições no acampamento."
+    },
+    {
+      "id": "morocco-2027:day:07",
+      "type": "DayPlan",
+      "day_number": 7,
+      "timezone": "Africa/Casablanca",
+      "kind": "transit",
+      "title": "Merzouga e Erg Chebbi",
+      "summary": "Experiência no deserto e nas dunas, incluindo pôr do sol e atividades previstas no pacote. O tempo livre depende do operador, clima e deslocamento ao acampamento.",
+      "base_ref": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:region:atlas-sahara"
+      },
+      "entries": [
+        {
+          "sequence": 1,
+          "item_ref": {
+            "scope": "trip",
+            "type": "Activity",
+            "id": "morocco-2027:activity:day-07"
+          }
+        }
+      ],
+      "overnight_place": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:merzouga"
+      }
+    },
+    {
+      "id": "morocco-2027:day:08",
+      "type": "DayPlan",
+      "day_number": 8,
+      "timezone": "Africa/Casablanca",
+      "kind": "transit",
+      "title": "Merzouga → Vale do Ziz → Midelt",
+      "summary": "Saída de Merzouga após o café da manhã, com paradas no Vale do Ziz e deslocamento até Midelt. A chegada ao alojamento deve ocorrer ainda com margem para descanso; confirmar tempo real, refeições e localização do pernoite.",
+      "base_ref": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:region:atlas-sahara"
+      },
+      "entries": [
+        {
+          "sequence": 1,
+          "item_ref": {
+            "scope": "trip",
+            "type": "Activity",
+            "id": "morocco-2027:activity:day-08"
+          }
+        }
+      ],
+      "overnight_place": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:midelt"
+      },
+      "notes": "Pernoite em Midelt é requisito da proposta de cinco dias, ainda não contratado."
+    },
+    {
+      "id": "morocco-2027:day:09",
+      "type": "DayPlan",
+      "day_number": 9,
+      "timezone": "Africa/Casablanca",
+      "kind": "transit",
+      "title": "Midelt → Ifrane → Fez",
+      "summary": "Continuação pelo Médio Atlas, com possível parada em Ifrane conforme condições e tempo disponível, até Fez. Não programar atração ou trem no mesmo dia; chegada destinada ao check-in e descanso.",
+      "base_ref": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:fez"
+      },
+      "entries": [
+        {
+          "sequence": 1,
+          "item_ref": {
+            "scope": "trip",
+            "type": "Activity",
+            "id": "morocco-2027:activity:day-09"
+          }
+        }
+      ],
+      "overnight_place": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:fez"
+      },
+      "notes": "Confirmar duração efetiva, paradas e ponto final em Fez; chegada sem condução excessiva ou noturna."
+    },
+    {
+      "id": "morocco-2027:day:10",
+      "type": "DayPlan",
+      "day_number": 10,
+      "timezone": "Africa/Casablanca",
+      "kind": "base",
+      "title": "Fez el-Bali e principais monumentos",
+      "summary": "Explorar a medina por setores, com madraças, souks, curtumes e pausas. Priorizar as atrações com horário e acesso confirmados.",
+      "base_ref": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:fez"
+      },
+      "entries": [
+        {
+          "sequence": 1,
+          "item_ref": {
+            "scope": "trip",
+            "type": "Activity",
+            "id": "morocco-2027:activity:day-10"
+          }
+        }
+      ],
+      "overnight_place": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:fez"
+      }
+    },
+    {
+      "id": "morocco-2027:day:11",
+      "type": "DayPlan",
+      "day_number": 11,
+      "timezone": "Africa/Casablanca",
+      "kind": "base",
+      "title": "Museu Al Batha e bairros históricos",
+      "summary": "Visitar o Museu Al Batha e completar a exploração urbana conforme horário de funcionamento, descanso e interesse.",
+      "base_ref": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:fez"
+      },
+      "entries": [
+        {
+          "sequence": 1,
+          "item_ref": {
+            "scope": "trip",
+            "type": "Activity",
+            "id": "morocco-2027:activity:day-11"
+          }
+        }
+      ],
+      "overnight_place": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:fez"
+      }
+    },
+    {
+      "id": "morocco-2027:day:12",
+      "type": "DayPlan",
+      "day_number": 12,
+      "timezone": "Africa/Casablanca",
+      "kind": "excursion",
+      "title": "Meknes (Volubilis opcional)",
+      "summary": "Bate-volta prioritário a Meknes, com visita à cidade imperial. Volubilis pode ser acrescentada como extensão opcional se houver interesse e transporte rural previamente confirmado.",
+      "base_ref": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:fez"
+      },
+      "entries": [
+        {
+          "sequence": 1,
+          "item_ref": {
+            "scope": "trip",
+            "type": "Activity",
+            "id": "morocco-2027:activity:day-12"
+          }
+        }
+      ],
+      "overnight_place": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:fez"
+      },
+      "notes": "Não marcar trem intermunicipal ou voo no mesmo dia. Meknes é a visita principal; Volubilis é opcional e só deve ser incluída se houver tempo, interesse e transporte rural com retorno previamente acordado."
+    },
+    {
+      "id": "morocco-2027:day:13",
+      "type": "DayPlan",
+      "day_number": 13,
+      "timezone": "Africa/Casablanca",
+      "kind": "transit",
+      "title": "Fez → Rabat",
+      "summary": "Trem ONCF, chegada à estação indicada no bilhete, transfer/check-in e passeio leve pelo centro conforme horário e disposição.",
+      "base_ref": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:rabat"
+      },
+      "entries": [
+        {
+          "sequence": 1,
+          "item_ref": {
+            "scope": "trip",
+            "type": "Activity",
+            "id": "morocco-2027:activity:day-13"
+          }
+        }
+      ],
+      "overnight_place": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:rabat"
+      }
+    },
+    {
+      "id": "morocco-2027:day:14",
+      "type": "DayPlan",
+      "day_number": 14,
+      "timezone": "Africa/Casablanca",
+      "kind": "base",
+      "title": "Kasbah dos Oudaias, Torre Hassan e Mausoléu",
+      "summary": "Agrupar os monumentos do centro e a Kasbah por proximidade. Deixar Chellah para um dia próprio, sem reduzir o tempo de visita.",
+      "base_ref": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:rabat"
+      },
+      "entries": [
+        {
+          "sequence": 1,
+          "item_ref": {
+            "scope": "trip",
+            "type": "Activity",
+            "id": "morocco-2027:activity:day-14"
+          }
+        }
+      ],
+      "overnight_place": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:rabat"
+      }
+    },
+    {
+      "id": "morocco-2027:day:15",
+      "type": "DayPlan",
+      "day_number": 15,
+      "timezone": "Africa/Casablanca",
+      "kind": "base",
+      "title": "Chellah e tempo livre em Rabat",
+      "summary": "Reservar o dia para Chellah, com deslocamento de táxi ou tramway conforme a hospedagem. Manter o restante do período flexível para descanso, jardins, orla ou revisitar a medina.",
+      "base_ref": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:rabat"
+      },
+      "entries": [
+        {
+          "sequence": 1,
+          "item_ref": {
+            "scope": "trip",
+            "type": "Activity",
+            "id": "morocco-2027:activity:day-15"
+          }
+        }
+      ],
+      "overnight_place": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:rabat"
+      },
+      "notes": "Não combinar com a transferência para Casablanca. Confirmar horário sazonal e eventual ajuste durante o Ramadã antes de organizar a visita."
+    },
+    {
+      "id": "morocco-2027:day:16",
+      "type": "DayPlan",
+      "day_number": 16,
+      "timezone": "Africa/Casablanca",
+      "kind": "transit",
+      "title": "Rabat → Casablanca e passeio leve",
+      "summary": "Após o café da manhã, seguir de trem ONCF para Casablanca, deixar a bagagem na hospedagem e fazer um passeio leve pelo centro Art Déco, Place Mohammed V ou bairro Habous, conforme localização e disposição.",
+      "base_ref": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:casablanca"
+      },
+      "entries": [
+        {
+          "sequence": 1,
+          "item_ref": {
+            "scope": "trip",
+            "type": "Activity",
+            "id": "morocco-2027:activity:day-16"
+          }
+        }
+      ],
+      "overnight_place": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:casablanca"
+      },
+      "notes": "A transferência ocorre depois do dia completo em Rabat; não há necessidade de encaixar Chellah e trem no mesmo dia."
+    },
+    {
+      "id": "morocco-2027:day:17",
+      "type": "DayPlan",
+      "day_number": 17,
+      "timezone": "Africa/Casablanca",
+      "kind": "base",
+      "title": "Mesquita Hassan II e Casablanca",
+      "summary": "Reservar a visita guiada à Mesquita Hassan II na sessão disponível e completar o dia com Corniche ou outro setor da cidade, sem depender do horário do voo internacional.",
+      "base_ref": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:casablanca"
+      },
+      "entries": [
+        {
+          "sequence": 1,
+          "item_ref": {
+            "scope": "trip",
+            "type": "Activity",
+            "id": "morocco-2027:activity:day-17"
+          }
+        }
+      ],
+      "overnight_place": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:casablanca"
+      },
+      "notes": "Manter o transfer para CMN no dia seguinte; confirmar antecedência recomendada pelo voo e condições de trânsito."
+    },
+    {
+      "id": "morocco-2027:day:18",
+      "type": "DayPlan",
+      "day_number": 18,
+      "timezone": "Africa/Casablanca",
+      "kind": "transit",
+      "title": "Casablanca → Recife",
+      "summary": "Voo internacional de retorno, com conexão protegida, e chegada a Recife conforme a rota e os fusos do bilhete.",
+      "entries": [
+        {
+          "sequence": 1,
+          "item_ref": {
+            "scope": "trip",
+            "type": "Activity",
+            "id": "morocco-2027:activity:day-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "morocco-2027:day:19",
+      "type": "DayPlan",
+      "day_number": 19,
+      "timezone": "Africa/Casablanca",
+      "kind": "rest",
+      "title": "Margem para conexões ou atrasos",
+      "summary": "Dia não programado. Usar apenas se a malha aérea, conexão protegida ou alteração operacional exigir; não é uma noite adicional aprovada.",
+      "entries": [
+        {
+          "sequence": 1,
+          "item_ref": {
+            "scope": "trip",
+            "type": "Activity",
+            "id": "morocco-2027:activity:day-19"
+          }
+        }
+      ],
+      "notes": "Não incluir no calendário-base nem no orçamento sem necessidade real.",
+      "is_rest_day": true
+    },
+    {
+      "id": "morocco-2027:day:20",
+      "type": "DayPlan",
+      "day_number": 20,
+      "timezone": "Africa/Casablanca",
+      "kind": "rest",
+      "title": "Margem adicional de segurança",
+      "summary": "Segundo dia de contingência opcional para conexão longa, atraso ou descanso. A viagem-base permanece estimada em 18 dias porta a porta.",
+      "entries": [
+        {
+          "sequence": 1,
+          "item_ref": {
+            "scope": "trip",
+            "type": "Activity",
+            "id": "morocco-2027:activity:day-20"
+          }
+        }
+      ],
+      "notes": "Usar somente se a combinação de voos exigir; reconfirmar duração total abaixo do limite de 30 dias.",
+      "is_rest_day": true
+    },
+    {
+      "id": "morocco-2027:visit-group:volubilis",
+      "type": "VisitGroup",
+      "group_type": "day_trip",
+      "title": "Volubilis (extensão opcional)",
+      "places": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:other:volubilis"
+        }
+      ],
+      "overnight_count": 0,
+      "parent_group": {
+        "scope": "trip",
+        "type": "VisitGroup",
+        "id": "morocco-2027:visit-group:fez"
+      },
+      "notes": "Extensão rural opcional do bate-volta de Meknes. Não integra o percurso-base; incluir apenas após confirmar transporte de ida e volta, duração e acesso ao sítio arqueológico."
+    },
+    {
+      "id": "morocco-2027:route-stage:atlas-dades",
+      "type": "RouteStage",
+      "sequence": 1,
+      "from": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:marrakech"
+      },
+      "to": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:region:dades-ouarzazate"
+      },
+      "overnights": 1,
+      "group": {
+        "scope": "trip",
+        "type": "VisitGroup",
+        "id": "morocco-2027:visit-group:atlas-sahara"
+      },
+      "notes": "Pelo Alto Atlas, com visita a Aït Ben Haddou e Ouarzazate; primeira noite na região de Dades. Propriedade ainda não selecionada."
+    },
+    {
+      "id": "morocco-2027:route-stage:dades-merzouga",
+      "type": "RouteStage",
+      "sequence": 2,
+      "from": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:region:dades-ouarzazate"
+      },
+      "to": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:merzouga"
+      },
+      "overnights": 2,
+      "group": {
+        "scope": "trip",
+        "type": "VisitGroup",
+        "id": "morocco-2027:visit-group:atlas-sahara"
+      },
+      "notes": "Via Gargantas de Todra; duas noites previstas em Merzouga, incluindo a experiência nas dunas de Erg Chebbi."
+    },
+    {
+      "id": "morocco-2027:route-stage:merzouga-midelt",
+      "type": "RouteStage",
+      "sequence": 3,
+      "from": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:merzouga"
+      },
+      "to": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:midelt"
+      },
+      "overnights": 1,
+      "group": {
+        "scope": "trip",
+        "type": "VisitGroup",
+        "id": "morocco-2027:visit-group:atlas-sahara"
+      },
+      "notes": "Pelo Vale do Ziz/Errachidia; uma noite prevista em Midelt."
+    },
+    {
+      "id": "morocco-2027:route-stage:midelt-fez",
+      "type": "RouteStage",
+      "sequence": 4,
+      "from": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:midelt"
+      },
+      "to": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:fez"
+      },
+      "overnights": 0,
+      "group": {
+        "scope": "trip",
+        "type": "VisitGroup",
+        "id": "morocco-2027:visit-group:atlas-sahara"
+      },
+      "notes": "Parada em Ifrane antes da chegada a Fez; conclusão do circuito no quinto dia, sem retorno a Marrakech."
+    },
+    {
+      "id": "morocco-2027:route-stage:fez-rabat",
+      "type": "RouteStage",
+      "sequence": 5,
+      "from": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:fez"
+      },
+      "to": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:rabat"
+      },
+      "overnights": 0,
+      "notes": "Trem ONCF preferencial; estação, horário, duração e tarifa devem ser confirmados no bilhete."
+    },
+    {
+      "id": "morocco-2027:route-stage:rabat-casablanca",
+      "type": "RouteStage",
+      "sequence": 6,
+      "from": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:rabat"
+      },
+      "to": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:casablanca"
+      },
+      "overnights": 0,
+      "notes": "Trem ONCF preferencial; confirmar estação de chegada, horário e ligação à hospedagem."
+    }
+  ]
+}
