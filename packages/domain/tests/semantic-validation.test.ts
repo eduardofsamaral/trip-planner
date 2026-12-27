@@ -415,6 +415,22 @@ describe("validateDomain — approved Egypt cross-record contracts", () => {
     expect(codes).toContain("day-entry-order");
   });
 
+  it("warns when Activity.notes repeats its DayPlan summary", () => {
+    const activity = { scope: "trip" as const, type: "Activity", id: "egypt:activity:summary-copy", notes: "Resumo do dia. Informação repetida." };
+    const day = { scope: "trip" as const, type: "DayPlan", id: "egypt:day:summary-copy", day_number: 1, summary: "Resumo do dia.", entries: [
+      { sequence: 1, item_ref: typed("Activity", activity.id) },
+    ] };
+    expect(validateDomain(valid([activity, day])).map(issue => issue.code)).toContain("activity-notes-repeat-day-summary");
+  });
+
+  it("allows Activity.notes to contain only information specific to the activity", () => {
+    const activity = { scope: "trip" as const, type: "Activity", id: "egypt:activity:specific-note", notes: "Modalidade indicada: voo internacional." };
+    const day = { scope: "trip" as const, type: "DayPlan", id: "egypt:day:specific-note", day_number: 1, summary: "Saída de Recife (REC).", entries: [
+      { sequence: 1, item_ref: typed("Activity", activity.id) },
+    ] };
+    expect(validateDomain(valid([activity, day])).map(issue => issue.code)).not.toContain("activity-notes-repeat-day-summary");
+  });
+
   it("blocks a DayPlan overnight Place that conflicts with an explicit allocation", () => {
     const owner = { ...base("egypt:visit-group:overnight", "base"), overnight_allocations: [{ date: "2027-10-04", place: cairo }] };
     const day = { scope: "trip" as const, type: "DayPlan", id: "egypt:day:overnight", day_number: 1, local_date: "2027-10-04", overnight_place: rec };
