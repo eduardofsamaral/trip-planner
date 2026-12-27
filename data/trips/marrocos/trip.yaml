@@ -757,7 +757,7 @@
         "type": "VisitGroup",
         "id": "morocco-2027:visit-group:atlas-sahara"
       },
-      "notes": "Marrakech → Alto Atlas → Aït Ben Haddou → Ouarzazate → região de Dades. Primeira noite do circuito; propriedade ainda não selecionada."
+      "notes": "Pelo Alto Atlas, com visita a Aït Ben Haddou e Ouarzazate; primeira noite na região de Dades. Propriedade ainda não selecionada."
     },
     {
       "id": "morocco-2027:route-stage:dades-merzouga",
@@ -779,7 +779,7 @@
         "type": "VisitGroup",
         "id": "morocco-2027:visit-group:atlas-sahara"
       },
-      "notes": "Dades → Gargantas de Todra → Merzouga. Duas noites previstas em Merzouga, incluindo a experiência nas dunas de Erg Chebbi."
+      "notes": "Via Gargantas de Todra; duas noites previstas em Merzouga, incluindo a experiência nas dunas de Erg Chebbi."
     },
     {
       "id": "morocco-2027:route-stage:merzouga-midelt",
@@ -801,7 +801,7 @@
         "type": "VisitGroup",
         "id": "morocco-2027:visit-group:atlas-sahara"
       },
-      "notes": "Merzouga → Vale do Ziz / Errachidia → Midelt. Uma noite prevista em Midelt."
+      "notes": "Pelo Vale do Ziz/Errachidia; uma noite prevista em Midelt."
     },
     {
       "id": "morocco-2027:route-stage:midelt-fez",
@@ -823,7 +823,7 @@
         "type": "VisitGroup",
         "id": "morocco-2027:visit-group:atlas-sahara"
       },
-      "notes": "Midelt → Ifrane → Fez. Conclusão do circuito no quinto dia, sem retorno a Marrakech."
+      "notes": "Parada em Ifrane antes da chegada a Fez; conclusão do circuito no quinto dia, sem retorno a Marrakech."
     },
     {
       "id": "morocco-2027:route-stage:fez-rabat",

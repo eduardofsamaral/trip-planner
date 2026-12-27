@@ -72,7 +72,7 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
       <div class="trip-route__heading"><div><p class="section-eyebrow">Deslocamento contínuo</p><h2 id="route-title">O percurso</h2><p>Marrakech → Alto Atlas e Saara → Fez → Rabat → Casablanca, sem retorno à cidade de entrada.</p></div></div>
       <div class="trip-bases" aria-label="Sequência de bases e circuito">
         {routeGroups.map((group, index) => (
-          <article class="trip-base">
+          <article class:list={["trip-base", group.groupType === "itinerary_circuit" && "trip-base--circuit"]}>
             <div class="trip-base__topline">
               <span class="trip-base__route">{group.groupType === "itinerary_circuit" ? "Circuito itinerante" : "Etapa " + String(index + 1).padStart(2, "0")}</span>
               <span class="trip-base__nights">{group.overnightCount ?? 0} noites</span>
