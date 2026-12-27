@@ -143,6 +143,10 @@
         "cultural_identity": {
           "type": "string"
         },
+        "heritage": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
         "atmosphere": {
           "type": "string"
         },
