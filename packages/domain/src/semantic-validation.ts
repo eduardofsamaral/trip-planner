@@ -216,7 +216,7 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
       const activity = activityById.get(reference.id);
       const notes = typeof activity?.notes === "string" ? activity.notes.replace(/\s+/g, " ").trim() : "";
       if (notes && notes.startsWith(summary)) {
-        add("activity-notes-repeat-day-summary", "warning", "records[" + activity.id + "].notes", "A observação da atividade repete o resumo do dia; mantenha em Activity.notes apenas informação específica da atividade.");
+        add("activity-notes-repeat-day-summary", "warning", "records[" + reference.id + "].notes", "A observação da atividade repete o resumo do dia; mantenha em Activity.notes apenas informação específica da atividade.");
       }
     }
   }
