@@ -55,12 +55,33 @@ test("remains usable on a narrow mobile viewport without horizontal overflow", a
 
   await expect(page.getByRole("heading", { name: "Egito", level: 1 })).toBeVisible();
   await expect(page.getByTestId("day-card")).toHaveCount(16);
+  await expect(page.locator(".trip-fact__icon")).toHaveCount(3);
   const dimensions = await page.evaluate(() => ({
     viewport: document.documentElement.clientWidth,
     content: document.documentElement.scrollWidth,
   }));
-  expect(dimensions.content).toBeLessThanOrEqual(dimensions.viewport);
+  const overflowElements = await page.evaluate(() => {
+    const viewport = document.documentElement.clientWidth;
+    return Array.from(document.querySelectorAll("body *"))
+      .map((element) => {
+        const rect = element.getBoundingClientRect();
+        return {
+          tag: element.tagName.toLowerCase(),
+          className: typeof element.className === "string" ? element.className : "",
+          left: Math.round(rect.left),
+          right: Math.round(rect.right),
+          width: Math.round(rect.width),
+          scrollWidth: element.scrollWidth,
+          clientWidth: element.clientWidth,
+          text: (element.textContent ?? "").trim().slice(0, 90),
+        };
+      })
+      .filter((element) => element.right > viewport + 1 || element.left < -1)
+      .sort((a, b) => b.right - a.right)
+      .slice(0, 20);
+  });
   await page.screenshot({ path: "test-results/egypt-mobile.png", fullPage: true });
+  expect(dimensions.content, JSON.stringify({ dimensions, overflowElements })).toBeLessThanOrEqual(dimensions.viewport);
 });
 
 test("has no WCAG 2.1 A/AA accessibility violations", async ({ page }) => {
