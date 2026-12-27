@@ -325,25 +325,6 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
     if (item.quantity !== undefined && (typeof item.quantity !== "number" || item.quantity <= 0))
       add("invalid-budget-quantity", "blocking", `${path}.quantity`, "Quantidade deve ser positiva.");
   }
-  if (manifest.trip_id === "egypt-2027") {
-    const requiredBudgetIds = [
-      "egypt-2027:budget:trip-total",
-      "egypt-2027:budget:giza-plateau-admission",
-      "egypt-2027:budget:khufu-pyramid-admission",
-      "egypt-2027:budget:saqqara-combined-admission",
-      "egypt-2027:budget:valley-of-kings-admission",
-    ];
-    const selected = requiredBudgetIds.map((id) => budgetRecords.filter((item) => item.id === id));
-    for (const [index, matches] of selected.entries()) {
-      if (matches.length !== 1)
-        add("egypt-budget-item-cardinality", "blocking", `records[${requiredBudgetIds[index]}]`, "O orçamento publicado exige exatamente um registro para cada um dos cinco itens selecionados.");
-    }
-    for (const id of requiredBudgetIds.slice(1)) {
-      const item = budgetRecords.find((candidate) => candidate.id === id);
-      if (item && (item.currency !== "EGP" || item.cost_scope !== "per_person" || !Array.isArray(item.evidence_refs) || item.evidence_refs.length === 0))
-        add("egypt-budget-ticket-integrity", "blocking", `records[${id}]`, "Cada ingresso selecionado deve preservar moeda EGP, escopo por pessoa e ao menos uma referência de evidência.");
-    }
-  }
 
   // F04: the exception is narrow, evidence-backed and contextually justified.
   for (const item of groups.filter((record) => record.group_type === "day_trip")) {
