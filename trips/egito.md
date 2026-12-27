@@ -428,7 +428,7 @@ end_city: "Recife"
 
 **Viabilidade preliminar:** viável em duração; operação pendente de confirmar voos internacionais/domésticos, trem Aswan–Luxor, bilhetes ferroviários, excursões e logística de Abu Simbel.
 
-**Riscos principais:** calor e poeira no sul; deslocamentos rodoviários longos; mudanças de horários; assédio e golpes turísticos; diferença entre orçamento-base e variante de noite em Abu Simbel.
+**Riscos principais:** calor e poeira no sul; deslocamentos rodoviários longos; mudanças de horários; assédio e golpes turísticos; diferença entre orçamento-base e variante com hospedagem em Abu Simbel.
 
 **Decisões preservadas:** Egito independente da Turquia; Marrocos separado; fevereiro–março como janela principal; sequência Cairo/Gizé → Aswan → Luxor → Cairo; 16 dias e 13 noites. Abu Simbel será avaliado como excursão organizada desde Aswan; noite não aprovada.
 
@@ -2440,7 +2440,7 @@ Guardar os números offline e nos telefones dos dois viajantes. Em emergência, 
 - [Embaixada do Brasil no Cairo — e-Consular](https://ec-cairo.itamaraty.gov.br/): canal oficial de serviços consulares; confirmar contatos de emergência antes da viagem.
 
 #### Transporte e excursões
-- Abu Simbel desde Aswan — distância, estrada, voo sazonal, transfers e alternativa com noite; guia independente atualizado em 02/12/2026: https://egypttravel.com/abu-simbel/getting-there/
+- Abu Simbel desde Aswan — distância, estrada, voo sazonal, transfers e alternativa com hospedagem; guia independente atualizado em 02/12/2026: https://egypttravel.com/abu-simbel/getting-there/
 - Abu Simbel — comparação de ônibus, carro e avião; atualização de 19/11/2026: https://thisis-egypt.com/guides/abu-simbel-from-aswan-bus-or-plane
 - Horários publicados de voos Abu Simbel–Aswan e disponibilidade de ligação via Aswan; consultar novamente para as datas escolhidas: https://www.flightsfrom.com/ABS-ASW ; não há voo direto Abu Simbel–Cairo listado na consulta atual: https://www.directflights.com/ABS-CAI
 - Operador de transfers que descreve opção com retorno no dia seguinte e possibilidade de transfer até o aeroporto de Aswan, sujeito a confirmação: https://www.a2brides.com/aswan-transfers-private-transport
