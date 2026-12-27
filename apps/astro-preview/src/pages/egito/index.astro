@@ -7,7 +7,7 @@ import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro
 import Budget from "../../components/Budget/Budget.astro";
 
 const { document, publicationPlan } = loadEgyptPreview();
-const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, editorialPreviewItems, media, coverage, places } = document;
+const { trip, visitGroups, routeStages, dayPlans, editorialItems, editorialPreviewItems, media, coverage, places } = document;
 const bases = visitGroups.filter((item) => item.groupType === "base");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
 const transitConnections = visitGroups.filter((item) => item.groupType === "transit_connection");
