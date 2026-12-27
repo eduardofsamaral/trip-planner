@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.06
+**Versão:** 6.07
 
 ## Diretriz de migração para a publicação estruturada
 
@@ -39,7 +39,7 @@ Antes de publicar, migrar ou revisar um roteiro:
 - preservar lacunas de evidência como pendências, sem inferir que ausência de informação significa ausência de risco;
 - separar conteúdo público de inventários, históricos e metadados editoriais internos.
 
-A arquitetura de primeiro nível e os contratos internos de cidade-base, circuito e agrupamento regional estão definidos na seção 3.5 do Contrato Editorial. Em divergência entre exemplo histórico desta Skill e regra normativa do Contrato, prevalece o Contrato. Toda exceção estrutural deve ser justificada no inventário conteúdo → apresentação e validada antes da migração.
+A arquitetura de primeiro nível está definida no Contrato do Template Editorial Compartilhado — Astro e registrada na issue #441. Os contratos internos de cidade-base, circuito e agrupamento regional continuam definidos na seção 3.5 do Contrato Editorial. Em divergência entre exemplo histórico desta Skill e regra normativa dos contratos, prevalece a fonte responsável por cada camada. Toda exceção estrutural deve ser justificada no inventário conteúdo → apresentação e validada antes da migração.
 
 Os testes devem derivar do Contrato e cobrir fixtures sintéticas de diferentes tipos de agrupamento, conteúdo condicional ausente, pesquisa incompleta e comparações transversais. Não considerar suficiente validar apenas os headings atuais de Egito e Marrocos. Conferir também DOM publicado, semântica, componentes, tokens, acessibilidade e responsividade.
 
