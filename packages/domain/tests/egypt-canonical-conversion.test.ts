@@ -1,4 +1,7 @@
 import { spawnSync } from "node:child_process";
+import { mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 import { loadTripDataset } from "../src/dataset-loader.js";
@@ -38,6 +41,25 @@ describe("Egypt canonical source conversion", () => {
     expect(loaded.dataset?.records.filter((record) => record.type === "DayPlan")).toHaveLength(16);
     expect(loaded.dataset?.records.filter((record) => record.type === "TransportLeg")).toHaveLength(2);
     expect(loaded.dataset?.records.filter((record) => record.type === "BudgetItem")).toHaveLength(1);
+
+    const outputDir = mkdtempSync(join(tmpdir(), "egypt-canonical-"));
+    try {
+      const written = spawnSync(process.execPath, [scriptPath], {
+        cwd: fileURLToPath(new URL("..", import.meta.url)),
+        encoding: "utf8",
+        env: { ...process.env, EGYPT_MIGRATION_OUTPUT_DIR: outputDir },
+      });
+      expect(written.status, written.stderr).toBe(0);
+      expect(readFileSync(join(outputDir, "manifest.yaml"), "utf8")).toBe(artifacts.manifestYaml);
+      expect(readFileSync(join(outputDir, "shared.yaml"), "utf8")).toBe(artifacts.sharedYaml);
+      expect(readFileSync(join(outputDir, "trip.yaml"), "utf8")).toBe(artifacts.tripYaml);
+      expect(readFileSync(join(outputDir, "editorial-source.md"), "utf8")).toBe(artifacts.editorialMarkdown);
+      const writtenReport = JSON.parse(readFileSync(join(outputDir, "traceability.json"), "utf8"));
+      expect(writtenReport.source_sha256).toBe(artifacts.sourceSha);
+      expect(writtenReport.field_provenance.length).toBeGreaterThan(0);
+    } finally {
+      rmSync(outputDir, { recursive: true, force: true });
+    }
 
     const report = JSON.parse(artifacts.traceabilityJson);
     expect(report.source_sha256).toBe(artifacts.sourceSha);
