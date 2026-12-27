@@ -802,6 +802,9 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 .trip-summary-chips .atlas-chip {
   flex: 0 1 auto;
 }
+.trip-summary-chips .atlas-chip__value {
+  font-size: var(--ds-semantic-font-size-sm);
+}
 .trip-facts {
   margin-block: var(--ds-semantic-space-xl);
   padding: var(--ds-semantic-space-lg);
