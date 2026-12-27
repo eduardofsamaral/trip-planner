@@ -180,6 +180,44 @@ describe("composePublicationDocument", () => {
     expect(mismatched.issues.map((item) => item.code)).toContain("publication-section-type-mismatch");
   });
 
+  it("preserves media source URI in the public publication document", () => {
+    const dataset = fixtureDataset();
+    const withMedia: DomainDataset = {
+      ...dataset,
+      records: [
+        ...dataset.records,
+        {
+          scope: "trip",
+          id: "media:asset:koshari",
+          type: "MediaAsset",
+          uri: "https://commons.wikimedia.org/wiki/Special:FilePath/Egyptian_Koshari.jpg",
+          media_type: "image",
+          credit: "Basma",
+          license: "CC BY-SA 4.0",
+          source_uri: "https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg",
+        },
+        {
+          scope: "trip",
+          id: "media:usage:koshari",
+          type: "MediaUsage",
+          asset: { scope: "trip", type: "MediaAsset", id: "media:asset:koshari" },
+          subject: { scope: "trip", type: "FoodExperience", id: "food:koshari" },
+          role: "hero",
+          visibility: "public",
+        },
+      ],
+    };
+
+    const document = composePublicationDocument(withMedia, plan({ sections: [] }));
+
+    expect(document.media).toContainEqual(expect.objectContaining({
+      uri: "https://commons.wikimedia.org/wiki/Special:FilePath/Egyptian_Koshari.jpg",
+      credit: "Basma",
+      license: "CC BY-SA 4.0",
+      source_uri: "https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg",
+    }));
+  });
+
   it("withholds a non-public trip and blocks invalid canonical references", () => {
     const withheld = composePublicationDocument(
       { manifest: { trip_id: "trip-test", site_visibility: "withheld" }, records: [] },
