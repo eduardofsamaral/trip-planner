@@ -311,13 +311,41 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
   }
 
   // Budget consistency and certainty semantics.
-  for (const item of records.filter((record) => record.type === "BudgetItem")) {
+  const budgetRecords = records.filter((record) => record.type === "BudgetItem");
+  for (const item of budgetRecords) {
+    const path = `records[${item.id}]`;
     if (typeof item.amount === "number" && item.amount < 0)
-      add("negative-budget-amount", "blocking", `records[${item.id}].amount`, "Valor orçamentário não pode ser negativo.");
+      add("negative-budget-amount", "blocking", `${path}.amount`, "Valor orçamentário não pode ser negativo.");
+    if (typeof item.amount_min === "number" && item.amount_min < 0 || typeof item.amount_max === "number" && item.amount_max < 0)
+      add("negative-budget-amount", "blocking", path, "Faixa orçamentária não pode conter valores negativos.");
+    if (typeof item.amount_min === "number" && typeof item.amount_max === "number" && item.amount_min > item.amount_max)
+      add("budget-range-order", "blocking", path, "O valor mínimo do orçamento não pode superar o máximo.");
     if (typeof item.currency === "string" && !/^[A-Z]{3}$/.test(item.currency))
-      add("invalid-currency", "blocking", `records[${item.id}].currency`, "Moeda deve usar código ISO 4217 de três letras maiúsculas.");
+      add("invalid-currency", "blocking", `${path}.currency`, "Moeda deve usar código ISO 4217 de três letras maiúsculas.");
     if (item.quantity !== undefined && (typeof item.quantity !== "number" || item.quantity <= 0))
-      add("invalid-budget-quantity", "blocking", `records[${item.id}].quantity`, "Quantidade deve ser positiva.");
+      add("invalid-budget-quantity", "blocking", `${path}.quantity`, "Quantidade deve ser positiva.");
+  }
+  if (manifest.trip_id === "egypt-2027") {
+    const requiredBudgetIds = [
+      "egypt-2027:budget:trip-total",
+      "egypt-2027:budget:giza-plateau-admission",
+      "egypt-2027:budget:khufu-pyramid-admission",
+      "egypt-2027:budget:saqqara-combined-admission",
+      "egypt-2027:budget:valley-of-kings-admission",
+    ];
+    const selected = requiredBudgetIds.map((id) => budgetRecords.filter((item) => item.id === id));
+    for (const [index, matches] of selected.entries()) {
+      if (matches.length !== 1)
+        add("egypt-budget-item-cardinality", "blocking", `records[${requiredBudgetIds[index]}]`, "O orçamento publicado exige exatamente um registro para cada um dos cinco itens selecionados.");
+    }
+    const totals = budgetRecords.filter((item) => item.category === "trip_total");
+    if (totals.length !== 1)
+      add("egypt-budget-total-cardinality", "blocking", "records[BudgetItem:trip_total]", "O orçamento do Egito deve conter exatamente um item de total para evitar duplicação.");
+    for (const id of requiredBudgetIds.slice(1)) {
+      const item = budgetRecords.find((candidate) => candidate.id === id);
+      if (item && (item.currency !== "EGP" || item.cost_scope !== "per_person" || !Array.isArray(item.evidence_refs) || item.evidence_refs.length === 0))
+        add("egypt-budget-ticket-integrity", "blocking", `records[${id}]`, "Cada ingresso selecionado deve preservar moeda EGP, escopo por pessoa e ao menos uma referência de evidência.");
+    }
   }
 
   // F04: the exception is narrow, evidence-backed and contextually justified.
