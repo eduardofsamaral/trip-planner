@@ -71,7 +71,15 @@ const routeMap = {
     ...(optionalMapPlace?.coordinates ? [{ name: optionalMapPlace.name, lat: optionalMapPlace.coordinates.latitude, lon: optionalMapPlace.coordinates.longitude, note: "Extensão opcional desde Aswan; não integra a rota principal.", optional: true }] : [])
   ]
 };
-const budget = budgetItems.find((item) => item.category === "trip_total") as Record<string, unknown> | undefined;
+const publishedBudgetIds = new Set([
+  "egypt-2027:budget:trip-total",
+  "egypt-2027:budget:giza-plateau-admission",
+  "egypt-2027:budget:khufu-pyramid-admission",
+  "egypt-2027:budget:saqqara-combined-admission",
+  "egypt-2027:budget:valley-of-kings-admission",
+]);
+const publishedBudgetItems = budgetItems.filter((item) => publishedBudgetIds.has(item.id));
+const budget = publishedBudgetItems.find((item) => item.category === "trip_total") as Record<string, unknown> | undefined;
 const budgetPartySize = (() => {
   const match = String(budget?.label ?? "").match(/para\s+(uma|duas|três|quatro|cinco|seis|sete|oito|nove|dez|\d+)\s+pessoas/i);
   if (!match) return undefined;
@@ -103,9 +111,28 @@ const formatBudgetRange = (min: unknown, max: unknown) => {
   const amount = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 0 });
   return `${currencySymbol} ${amount.format(min)}–${amount.format(max)}`;
 };
-const formatMoney = (value: unknown) => typeof value === "number"
-  ? new Intl.NumberFormat("pt-BR", { style: "currency", currency: String(budget?.currency ?? "BRL"), maximumFractionDigits: 0 }).format(value)
+const formatMoney = (value: unknown, currency: unknown = "BRL") => typeof value === "number"
+  ? new Intl.NumberFormat("pt-BR", { style: "currency", currency: String(currency), maximumFractionDigits: 0 }).format(value)
   : "Não informado";
+const budgetCategoryLabel = (category: unknown) => ({
+  trip_total: "Orçamento total",
+  attraction_admission: "Ingresso de atração",
+  optional_attraction_admission: "Ingresso opcional",
+}[String(category ?? "")] ?? "Outro custo");
+const budgetScopeLabel = (scope: unknown) => ({
+  per_person: "por pessoa", per_group: "por grupo", per_night: "por noite", per_day: "por dia", per_item: "por unidade",
+}[String(scope ?? "")] ?? "por unidade");
+const formatBudgetItem = (item: Record<string, unknown>) => {
+  const min = item.amount_min;
+  const max = item.amount_max;
+  const currency = item.currency;
+  if (typeof min !== "number" || typeof max !== "number") return "Valor não informado";
+  const unit = min === max ? formatMoney(min, currency) : formatMoney(min, currency) + "–" + formatMoney(max, currency);
+  const quantity = typeof item.quantity === "number" ? item.quantity : 1;
+  const scope = budgetScopeLabel(item.cost_scope);
+  const total = min === max ? formatMoney(min * quantity, currency) : formatMoney(min * quantity, currency) + "–" + formatMoney(max * quantity, currency);
+  return quantity > 1 ? unit + " " + scope + " × " + quantity + " = " + total : unit + " " + scope;
+};
 const statusLabel = document.status === "partial" ? "Preview parcial" : document.status;
 const activityTypeLabel = (value?: string) => ({
   attraction: "Atração",
@@ -303,19 +330,26 @@ const transportModeLabel = (value?: string) => ({
 
         </Fragment>
         <Fragment slot="budget">
-        {budget && (
-          <section class="trip-route" aria-labelledby="budget-title">
-            <div class="catalog-heading"><div><h2 id="budget-title">Orçamento detalhado</h2><p>Estimativa global de planejamento, sem caráter de cotação ou reserva.</p></div></div>
+        {publishedBudgetItems.length === 5 && budget && (
+          <section class="trip-route" aria-labelledby="budget-title" data-testid="budget-section">
+            <div class="catalog-heading"><div><h2 id="budget-title">Orçamento detalhado</h2><p>Estimativa global e ingressos selecionados. Valores preservam suas moedas e escopos; não representam cotação ou reserva.</p></div></div>
             <div class="trip-facts">
               <div class="trip-facts__grid">
-                <div class="financial-indicator">
-                  <div class="financial-indicator__content">
-                    <span class="financial-indicator__label">{String(budget.label ?? "Orçamento total")}</span>
-                    <strong class="financial-indicator__value">{formatMoney(budget.amount_min)} — {formatMoney(budget.amount_max)}</strong>
-                    <small class="financial-indicator__note">Estimativa para o grupo · não representa cotação ou reserva.</small>
-                  </div>
-                  <img class="financial-indicator__icon" src="/trip-planner/assets/icons/price-tag.svg" alt="" aria-hidden="true" />
-                </div>
+                {publishedBudgetItems.map((item) => {
+                  const isTotal = item.category === "trip_total";
+                  return (
+                    <article class="financial-indicator" data-testid="budget-item" data-budget-id={item.id} data-budget-category={String(item.category ?? "")}>
+                      <div class="financial-indicator__content">
+                        <span class="financial-indicator__label">{String(item.label ?? budgetCategoryLabel(item.category))}</span>
+                        <strong class="financial-indicator__value">{isTotal
+                          ? formatMoney(item.amount_min, item.currency) + " — " + formatMoney(item.amount_max, item.currency)
+                          : formatBudgetItem(item as Record<string, unknown>)}</strong>
+                        <small class="financial-indicator__note">{budgetCategoryLabel(item.category)} · {item.certainty === "estimate" ? "Estimativa" : "Referência registrada"}{isTotal ? " · valor para o grupo" : ""}</small>
+                      </div>
+                      <img class="financial-indicator__icon" src="/trip-planner/assets/icons/price-tag.svg" alt="" aria-hidden="true" />
+                    </article>
+                  );
+                })}
               </div>
             </div>
           </section>
