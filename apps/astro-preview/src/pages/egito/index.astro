@@ -140,7 +140,7 @@ const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
           <div class="day-trip-overview__grid" data-testid="day-trip-list">
             {dayTrips.map((tripGroup) => (
               <article class="day-trip-overview__card" data-testid="day-trip-card">
-                <div class="day-trip-overview__topline"><strong>{tripGroup.title}</strong></div>
+                <div class="day-trip-overview__topline"><h4>{tripGroup.title}</h4></div>
                 <p>{tripGroup.notes}</p>
                 <span class="day-trip-overview__route">{tripGroup.places.map((place) => place.name).join(" · ")}</span>
               </article>
