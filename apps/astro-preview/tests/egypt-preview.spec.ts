@@ -31,7 +31,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(summaryChips.nth(0)).toContainText("23 fev. – 10 mar. 2027");
   await expect(summaryChips.nth(1)).toHaveText("13 noites");
   await expect(summaryChips.nth(2)).toHaveText("4 hospedagens");
-  await expect(summaryChips.nth(3)).toContainText("R$ 37.200–R$ 54.000 · casal");
+  await expect(summaryChips.nth(3)).toContainText("Orçamento: R$ 37.200–R$ 54.000 · casal");
   await expect(page.locator(".trip-hero .trip-fact, .trip-hero .financial-indicator, .trip-hero .trip-facts")).toHaveCount(0);
   await expect(page.locator(".trip-summary-chips").locator("xpath=..")).not.toHaveClass(/trip-facts/);
   await expect(page.locator("[data-tab-trigger]")).toHaveCount(3);
