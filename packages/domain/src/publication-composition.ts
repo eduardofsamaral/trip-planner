@@ -404,8 +404,17 @@ export function composePublicationDocument(
     .sort((left, right) => left.currency.localeCompare(right.currency));
 
   // The summary groups included costs into the nine editorial categories.
-  // Different source categories may roll up into one display category, but
-  // currencies remain separate until an evidenced exchange rate is available.
+  // Category values are converted to the declared base currency only when the
+  // summary supplies a dated exchange rate backed by current Evidence.
+  const baseCurrency = asString(budgetSummary?.base_currency);
+  const exchangeRates = new Map<string, number>();
+  for (const rawRate of Array.isArray(budgetSummary?.exchange_rates) ? budgetSummary.exchange_rates : []) {
+    if (!isObject(rawRate)) continue;
+    const from = asString(rawRate.from_currency);
+    const to = asString(rawRate.to_currency);
+    const rate = asNumber(rawRate.rate);
+    if (from && to && rate !== undefined && rate > 0) exchangeRates.set(from + ":" + to, rate);
+  }
   const summaryCategoryBySource: Record<string, string> = {
     international_airfare: "international_airfare",
     accommodation: "accommodation",
@@ -434,10 +443,12 @@ export function composePublicationDocument(
     const amountMin = asNumber(item.amount_min);
     const amountMax = asNumber(item.amount_max);
     if (!category || !currency || quantity === undefined || amountMin === undefined || amountMax === undefined) continue;
-    const key = category + ":" + currency;
-    const current = categorySubtotalMap.get(key) ?? { category, currency, amountMin: 0, amountMax: 0, itemCount: 0 };
-    current.amountMin += amountMin * quantity;
-    current.amountMax += amountMax * quantity;
+    const conversionRate = currency === baseCurrency ? 1 : (baseCurrency ? exchangeRates.get(currency + ":" + baseCurrency) : undefined);
+    if (conversionRate === undefined) continue;
+    const key = category + ":" + (baseCurrency ?? currency);
+    const current = categorySubtotalMap.get(key) ?? { category, currency: baseCurrency ?? currency, amountMin: 0, amountMax: 0, itemCount: 0 };
+    current.amountMin += amountMin * quantity * conversionRate;
+    current.amountMax += amountMax * quantity * conversionRate;
     current.itemCount += 1;
     categorySubtotalMap.set(key, current);
   }
