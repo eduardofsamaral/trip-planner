@@ -272,6 +272,14 @@ describe("Egypt typed editorial aggregate", () => {
       status: "needs_reconfirmation",
       certainty: "fact",
     });
+    expect(find("egypt-2027:evidence:gem-hours")?.sources).toEqual([
+      "https://tickets.gem.eg/",
+      "https://gem.eg/faqs",
+    ]);
+    expect(find("egypt-2027:evidence:gem-admission")?.sources).toEqual([
+      "https://tickets.gem.eg/",
+      "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=581222",
+    ]);
     expect(find("egypt-2027:budget:gem-admission")).toMatchObject({
       type: "BudgetItem",
       amount_min: 1830,
