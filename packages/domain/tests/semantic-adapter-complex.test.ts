@@ -168,6 +168,35 @@ describe("semantic adapter — complex synthetic coverage and field provenance",
     expect(result.field_provenance.some((item) => item.target.kind === "record" && item.target.reference.type === "TransportLeg" && item.target.path === "/departure_local")).toBe(true);
   });
 
+
+  it("maps RouteStage and CityEditorial as the final two uncovered domain record families", () => {
+    const result = run();
+    expect(result.blocking, JSON.stringify(result.issues)).toBe(false);
+    const stage = result.dataset.records.find((record) => record.type === "RouteStage");
+    const cityEditorial = result.dataset.records.find((record) => record.type === "CityEditorial");
+    expect(stage).toMatchObject({
+      sequence: 1,
+      from: ref("shared", "Place", "place:city:sample-alpha"),
+      to: ref("shared", "Place", "place:city:sample-delta"),
+      notes: "Trecho sintético contínuo entre duas cidades-base.",
+    });
+    expect(cityEditorial).toMatchObject({
+      title: "Cidade Alfa",
+      subject_refs: [ref("shared", "Place", "place:city:sample-alpha")],
+      summary: "Cidade fictícia usada para validar conteúdo editorial de cidade.",
+      sections: {
+        cultural_identity: "Identidade cultural inteiramente sintética.",
+        heritage: ["Centro histórico fictício"],
+        atmosphere: "Atmosfera urbana inventada para teste.",
+        gastronomy: ["Prato Sintético Gama"],
+        experiences: ["Caminhada pelo centro fictício"],
+        route_role: "Cidade-base inicial da rota sintética.",
+      },
+    });
+    expect(result.field_provenance.some((item) => item.target.kind === "record" && item.target.reference.type === "RouteStage" && item.target.path === "/from")).toBe(true);
+    expect(result.field_provenance.some((item) => item.target.kind === "record" && item.target.reference.type === "CityEditorial" && item.target.path === "/sections/heritage")).toBe(true);
+  });
+
   it("blocks an official emergency contact without its evidence reference and verification date", () => {
     const { parsed, mapping } = resolvedPlan();
     const contact = mapping.trip_records.find((record) => record.type === "EmergencyContact")!;
