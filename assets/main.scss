@@ -2616,3 +2616,13 @@ blockquote, .site-footer, .site-footer p, .site-footer li, .site-footer .p-name 
 .stay-card__indicator-notes p { margin: 0; }
 .stay-card__indicator-notes strong { color: var(--ds-semantic-color-text-primary); }
 
+/* Variante de galeria com uma única imagem: não reserva células vazias em mobile. */
+@media (max-width: 640px) {
+  .trip-gallery--single {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(220px, clamp(220px, 62vw, 300px));
+    min-height: 0;
+    margin-bottom: 1.2rem;
+  }
+  .trip-gallery--single .trip-gallery__item--lead { grid-row: auto; }
+}
