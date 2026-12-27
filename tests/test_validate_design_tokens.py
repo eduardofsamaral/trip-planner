@@ -4,7 +4,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from scripts.validate_design_tokens import (
-    Finding, TOKEN_RE, VISUAL_PROPERTIES, scan_astro_local_styles, scan_inline_styles, scan_stylesheet,
+    Finding, TOKEN_RE, VISUAL_PROPERTIES, scan_astro_local_styles, scan_inline_styles, scan_stylesheet, source_files,
 )
 
 
@@ -144,6 +144,17 @@ class DesignTokenEnforcementTests(unittest.TestCase):
             )
             with patch("scripts.validate_design_tokens.ROOT", root):
                 self.assertEqual(scan_astro_local_styles(), [])
+
+
+    def test_component_css_files_are_included_in_design_token_scan(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            component = root / "apps" / "astro-preview" / "src" / "components" / "Example"
+            component.mkdir(parents=True)
+            css = component / "Example.css"
+            css.write_text(".example { color: var(--ds-semantic-color-text-primary); }", encoding="utf-8")
+            with patch("scripts.validate_design_tokens.ROOT", root):
+                self.assertEqual(source_files(), [css])
 
     def test_geometry_properties_are_not_misclassified_as_visual_tokens(self):
         self.assertNotIn("width", VISUAL_PROPERTIES)
