@@ -61,7 +61,7 @@ function fixtureDataset(): DomainDataset {
         { scope: "trip", type: "BudgetItem", id: "budget:transport" },
         { scope: "trip", type: "BudgetItem", id: "budget:local" },
         { scope: "trip", type: "BudgetItem", id: "budget:visa" },
-      ], optional_item_refs: [{ scope: "trip", type: "BudgetItem", id: "budget:optional-ticket" }], missing_categories: ["international_airfare"] },
+      ], optional_item_refs: [{ scope: "trip", type: "BudgetItem", id: "budget:optional-ticket" }], missing_categories: ["international_airfare"], exchange_rates: [{ from_currency: "USD", to_currency: "BRL", rate: 5.65, observed_at: "2026-12-27T00:00:00Z", evidence_ref: { scope: "trip", type: "Evidence", id: "fx:usd-brl" } }] },
       { scope: "trip", id: "editorial:city", type: "CityEditorial", title: "Destino", subject_refs: [{ scope: "shared", type: "Place", id: "place:city:destination" }] },
     ],
   };
@@ -91,7 +91,7 @@ describe("composePublicationDocument", () => {
     expect(document.budgetCategoryTotals).toEqual([
       { category: "international_airfare", currency: "BRL", amountMin: 100, amountMax: 200, itemCount: 1 },
       { category: "internal_transport", currency: "BRL", amountMin: 70, amountMax: 70, itemCount: 2 },
-      { category: "visas", currency: "USD", amountMin: 60, amountMax: 60, itemCount: 1 },
+      { category: "visas", currency: "BRL", amountMin: 339, amountMax: 339, itemCount: 1 },
     ]);
     expect(document.editorialItems.map((item) => item.id)).toEqual(["editorial:city"]);
     expect(document.editorialPreviewItems).toEqual([]);
