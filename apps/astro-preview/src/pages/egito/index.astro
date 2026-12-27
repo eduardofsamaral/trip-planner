@@ -93,23 +93,34 @@ const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
               <p>Etapas ordenadas pelos dados canônicos; a conexão final está identificada separadamente das bases turísticas.</p>
             </div>
           </div>
-          <div class="trip-bases" aria-label="Etapas do percurso">
-            {routeStages.map((stage, index) => (
-              <article class="trip-base">
-                <span class="trip-base__route">Etapa {String(index + 1).padStart(2, "0")}</span>
-                <strong>{stage.from.name} <span aria-hidden="true">→</span> {stage.to.name}</strong>
-                <span class="trip-base__nights">{stage.overnights ?? 0} pernoites previstos</span>
-                {stage.notes && <p>{stage.notes}</p>}
-              </article>
+          <div class="trip-bases" aria-label="Sequência de cidades-base e deslocamentos">
+            {bases.map((base, index) => (
+              <>
+                <article class="trip-base">
+                  <div class="trip-base__topline">
+                    <span class="trip-base__route">Base {String(index + 1).padStart(2, "0")}</span>
+                    <span class="trip-base__nights">{base.overnightCount ?? 0} pernoites</span>
+                  </div>
+                  <h3>{base.title}</h3>
+                </article>
+                {routeStages[index] && (
+                  <div class="trip-transfer">
+                    <span class="trip-transfer__label">Deslocamento</span>
+                    <span class="trip-transfer__route">{routeStages[index].from.name} → {routeStages[index].to.name}</span>
+                    <span class="trip-transfer__detail">{routeStages[index].notes}</span>
+                  </div>
+                )}
+              </>
+            ))}
+            {transitConnections.map((connection) => (
+              <div class="trip-transfer trip-transfer--pending">
+                <span class="trip-transfer__label">Conexão de trânsito</span>
+                <span class="trip-transfer__route">{connection.title}</span>
+                <span class="trip-transfer__detail">{connection.notes}</span>
+                <small>{connection.overnightCount ?? 0} pernoite logístico; não contabilizado como cidade-base turística.</small>
+              </div>
             ))}
           </div>
-          {transitConnections.map((connection) => (
-            <aside class="trip-transfer trip-transfer--pending">
-              <strong>Conexão de trânsito · {connection.title}</strong>
-              <span>{connection.notes}</span>
-              <small>{connection.overnightCount ?? 0} pernoite logístico; não contabilizado como cidade-base turística.</small>
-            </aside>
-          ))}
         </section>
 
         <section class="trip-route" aria-labelledby="bases-title">
