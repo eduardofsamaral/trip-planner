@@ -87,6 +87,25 @@ describe("composePublicationDocument", () => {
     );
     expect(invalid.status).toBe("blocked");
     expect(invalid.issues.map((item) => item.code)).toContain("publication-place-reference-unresolved");
+
+    const invalidActivity = composePublicationDocument(
+      {
+        manifest: { trip_id: "trip-test", site_visibility: "public" },
+        sharedRecords: [],
+        records: [{
+          scope: "trip",
+          id: "day:bad",
+          type: "DayPlan",
+          day_number: 1,
+          kind: "base",
+          title: "Dia com atividade ausente",
+          entries: [{ sequence: 1, item_ref: { scope: "trip", type: "Activity", id: "missing-activity" } }],
+        }],
+      },
+      readyStage() as never,
+    );
+    expect(invalidActivity.status).toBe("blocked");
+    expect(invalidActivity.issues.map((item) => item.code)).toContain("publication-activity-reference-unresolved");
   });
 
   it("composes the persisted Egypt dataset while explicitly reporting legacy editorial blocks as unmigrated", () => {
