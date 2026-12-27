@@ -38,6 +38,11 @@ describe("Egypt canonical source conversion", () => {
     const blocking = loaded.issues.filter((issue) => issue.severity === "blocking");
     expect(blocking, JSON.stringify(blocking, null, 2)).toEqual([]);
     expect(loaded.dataset?.manifest.trip_id).toBe("egypt-2027");
+    const sharedRecords = loaded.dataset?.sharedRecords ?? [];
+    expect(sharedRecords.find((record) => record.id === "place:city:cairo-giza")?.coordinates)
+      .toEqual({ latitude: 29.9792, longitude: 31.1342 });
+    expect(sharedRecords.find((record) => record.id === "place:attraction:abu-simbel")?.coordinates)
+      .toEqual({ latitude: 22.3372, longitude: 31.6258 });
     expect(loaded.dataset?.records.filter((record) => record.type === "DayPlan")).toHaveLength(16);
     expect(loaded.dataset?.records.filter((record) => record.type === "TransportLeg")).toHaveLength(2);
     expect(loaded.dataset?.records.filter((record) => record.type === "BudgetItem")).toHaveLength(1);

@@ -22,7 +22,18 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(pageBackground).toBe("rgb(247, 246, 242)");
 
   await expect(page.locator(".experience-card")).toHaveCount(9);
-  await expect(page.locator(".trip-city-chapter")).toHaveCount(6);
+  await expect(page.locator("[data-tab-panel]")).toHaveCount(3);
+  await expect(page.locator(".trip-city-section > .trip-city-chapter")).toHaveCount(3);
+  await expect(page.locator(".trip-gallery__item")).toHaveCount(5);
+  await expect(page.locator("[data-tab-trigger]")).toHaveCount(3);
+  await page.getByRole("tab", { name: "Aswan" }).click();
+  await expect(page.locator("#city-base-panel-aswan")).toBeVisible();
+  await expect(page.locator("#city-base-panel-cairo-gize")).toBeHidden();
+  await page.getByRole("tab", { name: "Luxor" }).click();
+  await expect(page.locator("#city-base-panel-luxor")).toBeVisible();
+  await page.getByRole("tab", { name: "Cairo/Gizé" }).click();
+  await expect(page.locator(".trip-map")).toBeVisible();
+  await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Abu Simbel" })).toHaveCount(1);
   await expect(page.locator(".trip-bases .trip-base")).toHaveCount(3);
   await expect(page.locator(".trip-bases .trip-transfer")).toHaveCount(4);
   await expect(page.locator(".food-card")).toHaveCount(1);
@@ -43,8 +54,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.getByRole("heading", { name: "Calendário da viagem" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Orçamento" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Contexto das cidades" })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Atrações e experiências" })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Atrações e experiências" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Atrações e experiências" }).first()).toBeVisible();
   await expect(page.locator(".editorial-card, .site-shell, .topbar")).toHaveCount(0);
 
   const bodyText = await page.locator("body").innerText();
@@ -62,7 +72,7 @@ test("remains usable on a narrow mobile viewport without horizontal overflow", a
 
   await expect(page.getByRole("heading", { name: "Egito", level: 1 })).toBeVisible();
   await expect(page.getByTestId("day-card")).toHaveCount(16);
-  await expect(page.locator(".trip-fact__icon")).toHaveCount(3);
+  await expect(page.locator(".trip-facts--chips .atlas-chip")).toHaveCount(4);
   const dimensions = await page.evaluate(() => ({
     viewport: document.documentElement.clientWidth,
     content: document.documentElement.scrollWidth,

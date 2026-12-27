@@ -6,6 +6,8 @@ export interface PublicationPlace {
   name: string;
   placeType?: string;
   countryCode?: string;
+  parentId?: string;
+  coordinates?: { latitude: number; longitude: number };
 }
 
 export interface PublicationVisitGroup {
@@ -150,6 +152,10 @@ function toPlace(record: DomainRecord): PublicationPlace {
     name: asString(record.name) ?? record.id,
     ...(asString(record.place_type) ? { placeType: asString(record.place_type) } : {}),
     ...(asString(record.country_code) ? { countryCode: asString(record.country_code) } : {}),
+    ...(asReference(record.parent)?.id ? { parentId: asReference(record.parent)?.id } : {}),
+    ...(isObject(record.coordinates) && asNumber(record.coordinates.latitude) !== undefined && asNumber(record.coordinates.longitude) !== undefined
+      ? { coordinates: { latitude: asNumber(record.coordinates.latitude)!, longitude: asNumber(record.coordinates.longitude)! } }
+      : {}),
   };
 }
 
