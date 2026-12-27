@@ -76,8 +76,8 @@ const transportModeLabel = (value?: string) => ({
 
         <aside class="trip-hero__status" aria-labelledby="preview-status-title" data-testid="preview-status">
           <p class="trip-status-tag" id="preview-status-title">{statusLabel} · Ambiente de validação</p>
-          <p>Este preview é composto pelo Publication Plan estruturado. {coverage.pendingUnitCount} unidades públicas aguardam conciliação editorial e não são elegíveis para publicação. O inventário está {coverage.inventoryStatus === "complete" ? "completo" : "incompleto"}; nenhuma fonte Markdown é lida pelo build Astro.</p>
-          <p class="trip-facts__note">{coverage.publicUnitCount} unidades públicas previstas · {coverage.migratedUnitCount} migradas · {coverage.pendingUnitCount} pendentes · {coverage.excludedUnitCount} excluídas com justificativa.</p>
+          <p>Este preview é composto pelo Publication Plan estruturado. {coverage.pendingEditorialUnitCount} unidades editoriais públicas aguardam conciliação editorial e não são elegíveis para publicação. O inventário está {coverage.inventoryStatus === "complete" ? "completo" : "incompleto"}; nenhuma fonte Markdown é lida pelo build Astro.</p>
+          <p class="trip-facts__note">{coverage.publicEditorialUnitCount} unidades editoriais públicas previstas · {coverage.migratedEditorialUnitCount} migradas · {coverage.pendingEditorialUnitCount} pendentes · {coverage.excludedEditorialUnitCount} excluídas com justificativa.</p>
         </aside>
 
         <section class="trip-route" aria-labelledby="route-title">
