@@ -92,7 +92,7 @@ A soma sugerida é de 21 noites. Com dias de transferência e os voos internacio
 | 9 | Selçuk | 3 | Trem/ônibus conforme horário; Éfeso, casas em terraço, Şirince |
 | 10 | Izmir | 1 | Centro e Kordon; preparar retorno |
 | 11 | Em trânsito | — | Izmir → Recife, possivelmente com conexão em Istambul ou outro hub |
-| 12 | Margem | — | Dia de contingência caso a malha aérea exija noite ou conexão longa |
+| 12 | Margem | — | Dia de contingência caso a malha aérea exija pernoite ou conexão longa |
 
 A tabela é uma sequência geográfica de planejamento, não uma confirmação de horários ou de voos diretos. Bursa pode ser movida para depois de Istambul, mas conferir o retorno ao aeroporto. Se o trecho Bursa–Capadócia exigir uma volta muito longa, retirar Bursa é melhor do que sacrificar um dia inteiro em deslocamento.
 
@@ -187,7 +187,7 @@ Reservar traslado aeroporto–hotel com antecedência, sobretudo para voos notur
 
 - Trem regional ou serviço suburbano/İZBAN, conforme a estação e o horário; contar aproximadamente 1–1,5 h até a área urbana de Izmir, com eventual troca em Tepeköy.
 - Para o aeroporto Adnan Menderes (ADB), verificar a ligação ferroviária e o horário da última composição; táxi/transfer é alternativa se houver voo cedo ou bagagem volumosa.
-- Se o voo internacional sair de Izmir, comprar um bilhete único com conexão protegida sempre que possível. Se a rota exigir conexão em Istambul ou outro hub em bilhetes separados, considerar noite antes do retorno a Recife.
+- Se o voo internacional sair de Izmir, comprar um bilhete único com conexão protegida sempre que possível. Se a rota exigir conexão em Istambul ou outro hub em bilhetes separados, considerar pernoite antes do retorno a Recife.
 
 ### Estratégia de reservas e decisão sobre Bursa
 
