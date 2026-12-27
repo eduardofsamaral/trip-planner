@@ -165,3 +165,16 @@
   .experience-card { padding:var(--ds-semantic-space-lg); }
   .trip-city-chapter { padding:var(--ds-semantic-space-lg); }
 }
+
+/* Interactive map dimensions belong to the Astro map component. */
+.trip-map {
+  display: block;
+  width: 100%;
+  min-height: 390px;
+  overflow: hidden;
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-lg);
+  background: var(--ds-semantic-color-surface-soft);
+  z-index: 0;
+}
+@media (max-width: 640px) { .trip-map { min-height: 330px; } }
