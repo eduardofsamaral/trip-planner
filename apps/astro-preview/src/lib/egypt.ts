@@ -18,7 +18,7 @@ export function loadEgyptPreview() {
   const validators = createDomainSchemaValidators(resolve(repositoryRoot, "packages/domain/schemas"));
   const loaded = loadTripDataset({
     manifestYaml: readRepositoryFile("data/trips/egito/manifest.yaml"),
-    sharedAggregateYamls: [readRepositoryFile("data/trips/egito/shared.yaml")],
+    sharedAggregateYamls: [readRepositoryFile("data/trips/egito/shared.yaml"), readRepositoryFile("data/trips/egito/shared-editorial.yaml")],
     aggregateYamls: [
       readRepositoryFile("data/trips/egito/trip.yaml"),
       readRepositoryFile("data/trips/egito/domain.yaml"),

@@ -775,6 +775,978 @@
         "block_composition": "incomplete",
         "eligible": false
       }
+    },
+    {
+      "id": "egypt-2027:editorial:cairo-citadel-and-historic-cairo",
+      "type": "AttractionEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Cairo/Gizé > Atrações e experiências > Cairo histórico > Cidadela de Saladino e Cairo histórico",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 700,
+            "end_line": 715
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 667,
+            "end_line": 669
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.observation": {
+          "source_range": {
+            "start_line": 673,
+            "end_line": 675
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.experience[0]": {
+          "source_range": {
+            "start_line": 676,
+            "end_line": 678
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.access_and_cost": {
+          "source_range": {
+            "start_line": 679,
+            "end_line": 681
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.opening_hours": {
+          "source_range": {
+            "start_line": 688,
+            "end_line": 690
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.precautions": {
+          "source_range": {
+            "start_line": 682,
+            "end_line": 684
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.itinerary_integration": {
+          "source_range": {
+            "start_line": 685,
+            "end_line": 687
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.estimated_duration": {
+          "source_range": {
+            "start_line": 692,
+            "end_line": 698
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "media": {
+          "source_range": {
+            "start_line": 664,
+            "end_line": 666
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "classification": {
+          "source_range": {
+            "start_line": 700,
+            "end_line": 715
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:attraction:cairo-citadel"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:attraction:muhammad-ali-mosque"
+        },
+        {
+          "scope": "trip",
+          "type": "Activity",
+          "id": "egypt-2027:activity:day-06"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:cairo-citadel-admission-hours"
+        },
+        {
+          "scope": "trip",
+          "type": "BudgetItem",
+          "id": "egypt-2027:budget:cairo-citadel-admission"
+        },
+        {
+          "scope": "trip",
+          "type": "MediaUsage",
+          "id": "egypt-2027:media-usage:cairo-citadel"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "incomplete",
+        "eligible": false
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:saqqara-and-memphis",
+      "type": "AttractionEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Cairo/Gizé > Bate-voltas e excursões > Saqqara e Mênfis",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 819,
+            "end_line": 835
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 786,
+            "end_line": 788
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.observation": {
+          "source_range": {
+            "start_line": 792,
+            "end_line": 794
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.experience[0]": {
+          "source_range": {
+            "start_line": 795,
+            "end_line": 797
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.access_and_cost": {
+          "source_range": {
+            "start_line": 798,
+            "end_line": 800
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.opening_hours": {
+          "source_range": {
+            "start_line": 807,
+            "end_line": 809
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.precautions": {
+          "source_range": {
+            "start_line": 801,
+            "end_line": 803
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.itinerary_integration": {
+          "source_range": {
+            "start_line": 804,
+            "end_line": 806
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.estimated_duration": {
+          "source_range": {
+            "start_line": 810,
+            "end_line": 817
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "media": {
+          "source_range": {
+            "start_line": 783,
+            "end_line": 785
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "classification": {
+          "source_range": {
+            "start_line": 819,
+            "end_line": 835
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:attraction:saqqara-necropolis"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:attraction:memphis-mit-rahina"
+        },
+        {
+          "scope": "trip",
+          "type": "Activity",
+          "id": "egypt-2027:activity:day-05"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:saqqara-admission"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:saqqara-hours"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:memphis-admission-hours"
+        },
+        {
+          "scope": "trip",
+          "type": "BudgetItem",
+          "id": "egypt-2027:budget:saqqara-general-admission"
+        },
+        {
+          "scope": "trip",
+          "type": "BudgetItem",
+          "id": "egypt-2027:budget:saqqara-inclusive-admission"
+        },
+        {
+          "scope": "trip",
+          "type": "BudgetItem",
+          "id": "egypt-2027:budget:memphis-admission"
+        },
+        {
+          "scope": "trip",
+          "type": "MediaUsage",
+          "id": "egypt-2027:media-usage:saqqara"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "incomplete",
+        "eligible": false
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:philae-temple",
+      "type": "AttractionEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Aswan > Atrações e experiências > Templo de Philae",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 1066,
+            "end_line": 1081
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 1033,
+            "end_line": 1035
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.observation": {
+          "source_range": {
+            "start_line": 1039,
+            "end_line": 1041
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.experience[0]": {
+          "source_range": {
+            "start_line": 1042,
+            "end_line": 1044
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.access_and_cost": {
+          "source_range": {
+            "start_line": 1045,
+            "end_line": 1047
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.opening_hours": {
+          "source_range": {
+            "start_line": 1054,
+            "end_line": 1056
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.precautions": {
+          "source_range": {
+            "start_line": 1048,
+            "end_line": 1050
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.itinerary_integration": {
+          "source_range": {
+            "start_line": 1051,
+            "end_line": 1053
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.estimated_duration": {
+          "source_range": {
+            "start_line": 1058,
+            "end_line": 1064
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "media": {
+          "source_range": {
+            "start_line": 1030,
+            "end_line": 1032
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "classification": {
+          "source_range": {
+            "start_line": 1066,
+            "end_line": 1081
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections.when_to_visit": {
+          "source_range": {
+            "start_line": 1042,
+            "end_line": 1044
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:attraction:philae-temple"
+        },
+        {
+          "scope": "trip",
+          "type": "Activity",
+          "id": "egypt-2027:activity:day-08"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:philae-admission-hours"
+        },
+        {
+          "scope": "trip",
+          "type": "BudgetItem",
+          "id": "egypt-2027:budget:philae-admission"
+        },
+        {
+          "scope": "trip",
+          "type": "MediaUsage",
+          "id": "egypt-2027:media-usage:philae"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "incomplete",
+        "eligible": false
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:abu-simbel",
+      "type": "AttractionEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Aswan > Bate-voltas e excursões > Abu Simbel",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 1169,
+            "end_line": 1183
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 1144,
+            "end_line": 1146
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.observation": {
+          "source_range": {
+            "start_line": 1150,
+            "end_line": 1152
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.experience[0]": {
+          "source_range": {
+            "start_line": 1097,
+            "end_line": 1099
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.access_and_cost": {
+          "source_range": {
+            "start_line": 1153,
+            "end_line": 1155
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.opening_hours": {
+          "source_range": {
+            "start_line": 1159,
+            "end_line": 1161
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.precautions": {
+          "source_range": {
+            "start_line": 1156,
+            "end_line": 1158
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.itinerary_integration": {
+          "source_range": {
+            "start_line": 1113,
+            "end_line": 1118
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.estimated_duration": {
+          "source_range": {
+            "start_line": 1162,
+            "end_line": 1167
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "media": {
+          "source_range": {
+            "start_line": 1141,
+            "end_line": 1143
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "classification": {
+          "source_range": {
+            "start_line": 1169,
+            "end_line": 1183
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:attraction:abu-simbel"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:abu-simbel-admission"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:abu-simbel-hours"
+        },
+        {
+          "scope": "trip",
+          "type": "BudgetItem",
+          "id": "egypt-2027:budget:abu-simbel-admission"
+        },
+        {
+          "scope": "trip",
+          "type": "MediaUsage",
+          "id": "egypt-2027:media-usage:abu-simbel"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "incomplete",
+        "eligible": false
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:karnak",
+      "type": "AttractionEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Luxor > Atrações e experiências > Margem leste > Karnak",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 1487,
+            "end_line": 1503
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 1452,
+            "end_line": 1454
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.observation": {
+          "source_range": {
+            "start_line": 1458,
+            "end_line": 1460
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.experience[0]": {
+          "source_range": {
+            "start_line": 1461,
+            "end_line": 1465
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.access_and_cost": {
+          "source_range": {
+            "start_line": 1466,
+            "end_line": 1468
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.opening_hours": {
+          "source_range": {
+            "start_line": 1475,
+            "end_line": 1477
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.precautions": {
+          "source_range": {
+            "start_line": 1469,
+            "end_line": 1471
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.itinerary_integration": {
+          "source_range": {
+            "start_line": 1472,
+            "end_line": 1474
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.estimated_duration": {
+          "source_range": {
+            "start_line": 1478,
+            "end_line": 1485
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "media": {
+          "source_range": {
+            "start_line": 1449,
+            "end_line": 1451
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "classification": {
+          "source_range": {
+            "start_line": 1487,
+            "end_line": 1503
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections.when_to_visit": {
+          "source_range": {
+            "start_line": 1461,
+            "end_line": 1465
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:attraction:karnak-temple"
+        },
+        {
+          "scope": "trip",
+          "type": "Activity",
+          "id": "egypt-2027:activity:day-12"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:karnak-admission-hours"
+        },
+        {
+          "scope": "trip",
+          "type": "BudgetItem",
+          "id": "egypt-2027:budget:karnak-admission"
+        },
+        {
+          "scope": "trip",
+          "type": "MediaUsage",
+          "id": "egypt-2027:media-usage:karnak"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "incomplete",
+        "eligible": false
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:luxor-temple",
+      "type": "AttractionEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Luxor > Atrações e experiências > Margem leste > Templo de Luxor",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 1541,
+            "end_line": 1557
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 1508,
+            "end_line": 1510
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.observation": {
+          "source_range": {
+            "start_line": 1514,
+            "end_line": 1516
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.experience[0]": {
+          "source_range": {
+            "start_line": 1517,
+            "end_line": 1521
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.access_and_cost": {
+          "source_range": {
+            "start_line": 1522,
+            "end_line": 1524
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.opening_hours": {
+          "source_range": {
+            "start_line": 1531,
+            "end_line": 1533
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.precautions": {
+          "source_range": {
+            "start_line": 1525,
+            "end_line": 1527
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.itinerary_integration": {
+          "source_range": {
+            "start_line": 1528,
+            "end_line": 1530
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.estimated_duration": {
+          "source_range": {
+            "start_line": 1534,
+            "end_line": 1539
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "media": {
+          "source_range": {
+            "start_line": 1505,
+            "end_line": 1507
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "classification": {
+          "source_range": {
+            "start_line": 1541,
+            "end_line": 1557
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:attraction:luxor-temple"
+        },
+        {
+          "scope": "trip",
+          "type": "Activity",
+          "id": "egypt-2027:activity:day-12"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:luxor-temple-admission-hours"
+        },
+        {
+          "scope": "trip",
+          "type": "BudgetItem",
+          "id": "egypt-2027:budget:luxor-temple-admission"
+        },
+        {
+          "scope": "trip",
+          "type": "MediaUsage",
+          "id": "egypt-2027:media-usage:luxor-temple"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "incomplete",
+        "eligible": false
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:valley-of-the-kings-and-hatshepsut",
+      "type": "AttractionEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Luxor > Atrações e experiências > Margem oeste > Vale dos Reis e Templo de Hatshepsut",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 1597,
+            "end_line": 1613
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 1564,
+            "end_line": 1566
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.observation": {
+          "source_range": {
+            "start_line": 1570,
+            "end_line": 1572
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.experience[0]": {
+          "source_range": {
+            "start_line": 1573,
+            "end_line": 1575
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.access_and_cost": {
+          "source_range": {
+            "start_line": 1576,
+            "end_line": 1578
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.opening_hours": {
+          "source_range": {
+            "start_line": 1585,
+            "end_line": 1587
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.precautions": {
+          "source_range": {
+            "start_line": 1579,
+            "end_line": 1581
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.itinerary_integration": {
+          "source_range": {
+            "start_line": 1582,
+            "end_line": 1584
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.estimated_duration": {
+          "source_range": {
+            "start_line": 1588,
+            "end_line": 1595
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "media": {
+          "source_range": {
+            "start_line": 1561,
+            "end_line": 1563
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "classification": {
+          "source_range": {
+            "start_line": 1597,
+            "end_line": 1613
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections.when_to_visit": {
+          "source_range": {
+            "start_line": 1573,
+            "end_line": 1575
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:attraction:valley-of-the-kings"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:attraction:hatshepsut-temple"
+        },
+        {
+          "scope": "trip",
+          "type": "Activity",
+          "id": "egypt-2027:activity:day-13"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:valley-of-the-kings-admission-hours"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:hatshepsut-admission-hours"
+        },
+        {
+          "scope": "trip",
+          "type": "BudgetItem",
+          "id": "egypt-2027:budget:valley-of-the-kings-admission"
+        },
+        {
+          "scope": "trip",
+          "type": "BudgetItem",
+          "id": "egypt-2027:budget:hatshepsut-temple-admission"
+        },
+        {
+          "scope": "trip",
+          "type": "MediaUsage",
+          "id": "egypt-2027:media-usage:valley-of-the-kings"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "incomplete",
+        "eligible": false
+      }
     }
   ],
   "coverage": {
@@ -789,13 +1761,13 @@
       4,
       5
     ],
-    "structured_editorial_record_count": 8,
+    "structured_editorial_record_count": 15,
     "internal_content_included": false,
     "publication_status": "partial",
     "publication_eligible": false
   },
   "limitations": [
-    "Esta entrega amplia parcialmente o PUBLIC-01: três fichas CityEditorial, FoodEditorial, RestaurantEditorial, StayEditorial e duas AttractionEditorial (Planalto de Gizé/Esfinge e Grande Museu Egípcio) estão persistidas. Outras unidades do bloco continuam sem conversão.",
+    "Esta etapa estrutura todas as nove fichas AttractionEditorial correspondentes aos cards de atrações do PUBLIC-01. As fichas de cidade, gastronomia, restaurante e hospedagem já existentes foram preservadas; outros blocos públicos e a composição integral do documento continuam pendentes.",
     "A recomendação territorial Centro/Corniche permanece distinta da propriedade Obelisk Nile Hotel; a StayEditorial registra a adequação territorial sem promover a propriedade a seleção, disponibilidade ou reserva.",
     "Os registros não possuem visibilidade genérica individual: a elegibilidade continua subordinada à seleção PUBLIC, à composição integral dos blocos e à validação da publicação.",
     "Atributos canônicos de Place e VisitGroup não foram copiados para as fichas editoriais."
