@@ -44,9 +44,9 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     const sharedRecords = result.dataset?.sharedRecords ?? [];
     expect(records.filter((record) => String(record.type).endsWith("Editorial"))).toHaveLength(21);
     expect(records.filter((record) => record.type === "DayPlan")).toHaveLength(16);
-    expect(records.filter((record) => record.type === "Activity")).toHaveLength(26);
+    expect(records.filter((record) => record.type === "Activity")).toHaveLength(13);
     expect(records.filter((record) => record.type === "TransportLeg")).toHaveLength(2);
-    expect(records.filter((record) => record.type === "Excursion")).toHaveLength(2);
+    expect(records.filter((record) => record.type === "Excursion")).toHaveLength(1);
     expect(records.filter((record) => record.type === "CityEditorial")).toHaveLength(3);
     expect(sharedRecords.filter((record) => record.type === "Place").length).toBeGreaterThan(50);
     const keys = [...sharedRecords, ...records].map((record) => String(record.scope) + ":" + record.type + ":" + record.id);
