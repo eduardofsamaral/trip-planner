@@ -108,6 +108,7 @@ export interface PublicationDocument {
   routeStages: PublicationRouteStage[];
   dayPlans: PublicationDayPlan[];
   budgetItems: DomainRecord[];
+  budgetSummary?: DomainRecord;
   editorialItems: DomainRecord[];
   editorialPreviewItems: DomainRecord[];
   media: PublicationMedia[];
@@ -280,6 +281,7 @@ export function composePublicationDocument(
     routeStages: [] as PublicationRouteStage[],
     dayPlans: [] as PublicationDayPlan[],
     budgetItems: [] as DomainRecord[],
+    budgetSummary: undefined,
     editorialItems: [] as DomainRecord[],
     editorialPreviewItems: [] as DomainRecord[],
     media: [] as PublicationMedia[],
@@ -358,6 +360,7 @@ export function composePublicationDocument(
   }).sort((a, b) => a.dayNumber - b.dayNumber);
 
   const budgetItems = recordsOf("BudgetItem");
+  const budgetSummary = recordsOf("TripBudgetSummary")[0];
   const editorialItems = planResult.editorialItems;
   const editorialPreviewItems = planResult.previewItems;
   const mediaAssets = new Map(allRecords.filter((record) => record.type === "MediaAsset").map((record) => [recordKey(record), record]));
@@ -394,6 +397,7 @@ export function composePublicationDocument(
     routeStages,
     dayPlans,
     budgetItems,
+    ...(budgetSummary ? { budgetSummary } : {}),
     editorialItems,
     editorialPreviewItems,
     media,
