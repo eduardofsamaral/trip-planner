@@ -1,10 +1,10 @@
 # PoC isolada — migração do Egito
 
-**Status:** iniciada em branch isolada; não publicada.  
-**Branch:** `poc/egypt-architecture`  
+**Status:** conversor determinístico do Egito integrado; staging de seleção editorial em implementação; não publicado.  
+**Branch de trabalho atual:** `feat/egypt-publication-staging`  
 **Base:** `main`  
 **Roteiro-fonte:** `trips/egito.md`  
-**SHA da fonte na base:** `f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d`
+**SHA atual da fonte:** `421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e`
 
 ## Objetivo
 
@@ -133,3 +133,20 @@ A branch é isolada e parte de `main`. Este arquivo registra plano e baseline; n
 - PR #397 foi inicialmente criada sobre a branch da PR #396 antes do merge desta última. Após o merge da #396, sua branch foi reconstruída sobre a `main` atual para remover a dependência histórica e preservar somente o escopo documental próprio.
 - `trips/egito.md` permanece somente leitura, sem alteração; nenhum registro do Egito foi criado ou convertido. Marrocos e demais roteiros permanecem fora do escopo.
 - Próximo gate: revisão e aprovação dos sete pontos da seção 12 da proposta, conferência de cobertura das Skills especializadas e revisão das fixtures. Só depois será aberta uma PR técnica para schemas e testes sintéticos. Sem merge, deploy, alteração de produção ou limpeza do legado.
+
+
+## Checkpoint — conversor real integrado e staging editorial (27/12/2026)
+
+- PR [#417](https://github.com/eduardofsamaral/trip-planner/pull/417) foi integrada à `main` em `cd4b11873a6c5685bba82e7dd307431209a1db8532ca3600f9200ff81b8e8df7`.
+- O conversor determinístico lê `trips/egito.md` somente após conferir SHA-256 `421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e`; os testes executam `--check`, validam os envelopes pelo loader e exercitam a gravação em diretório temporário.
+- O merge não persistiu os arquivos gerados em `data/trips/egito/`: o diff da PR #417 contém somente o comando, o conversor e o teste de integração. Portanto, a geração validada existe, mas os artefatos canônicos ainda não estão versionados na `main`. Esta distinção é um gate explícito antes do preview Astro.
+- O workflow pós-merge [52035639952](https://github.com/eduardofsamaral/trip-planner/actions/runs/52035639952) concluiu com sucesso; o job de detecção de roteiros passou e o job de testes/documentação passou. Etapas dependentes de alterações em roteiros foram corretamente ignoradas.
+- O próximo incremento implementa a fronteira de staging editorial: somente blocos `PUBLIC` válidos podem ser selecionados; blocos `INTERNAL` e trechos sem classificação ficam fora da seleção; falhas de parser/marcação bloqueiam tudo. O staging não executa Liquid, não renderiza HTML e não constitui publicação.
+- A fonte legada permanece intacta. Não houve alteração de Jekyll/Pages, Astro, deploy, Marrocos ou demais roteiros.
+
+### Próximos gates
+
+1. Aprovar os testes e o contrato de staging editorial.
+2. Executar e versionar os artefatos canônicos gerados em `data/trips/egito/`, com teste de paridade entre conversor e arquivos comprometidos.
+3. Implementar o adaptador de composição editorial e preview Astro isolado, consumindo dados canônicos e seleção editorial sem reutilizar HTML/Liquid como template.
+4. Validar paridade funcional, editorial, DOM, acessibilidade e responsividade antes de considerar a PoC aceita.
