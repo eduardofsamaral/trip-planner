@@ -16,7 +16,7 @@ const overnightProgress = (day: Props["days"][number]) => {
   const nights = days.filter((candidate) =>
     candidate.overnightPlace?.id === place.id && candidate.overnightPlace?.name === place.name
   );
-  const current = nights.findIndex((candidate) => candidate.id === day.id) + 1;
+  const current = nights.findIndex((candidate) => candidate.dayNumber === day.dayNumber) + 1;
   return current > 0 ? { place: day.base?.name ?? place.name, current, total: nights.length } : undefined;
 };
 ---
