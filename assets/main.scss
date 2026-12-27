@@ -340,7 +340,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   height: 100%;
   max-height: none;
   object-fit: cover;
-  border-radius: 0;
+  border-radius: inherit;
   transition: transform .25s ease;
 }
 .experience-card__gallery a:hover img { transform: scale(1.025); }
