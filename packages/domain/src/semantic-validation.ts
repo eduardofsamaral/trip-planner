@@ -11,7 +11,11 @@ export interface DomainRecord extends IndexedRecord {
   [key: string]: unknown;
 }
 export interface TripManifest {
+  schema_version?: string;
   trip_id: string;
+  title?: string;
+  planning_status?: "wishlist" | "research" | "planned" | "confirmed" | "completed" | "cancelled";
+  destination?: TypedReference;
   origin?: TypedReference;
   return?: TypedReference;
   travel_window?: { start?: string; end?: string; flexible?: boolean };
