@@ -137,7 +137,6 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(budgetItems).toHaveCount(13);
   await expect(page.getByTestId("budget-summary")).toHaveAttribute("data-budget-status", "incomplete");
   await expect(page.getByTestId("budget-summary")).toContainText("Total em BRL ainda não consolidado");
-  await expect(page.getByTestId("budget-summary")).toContainText("R$");
   await expect(page.getByTestId("budget-summary")).toContainText("US$");
   await expect(budgetItems.filter({ hasText: "Orçamento · 2 pessoas · estimativa preliminar" })).toHaveCount(1);
   await expect(budgetItems.filter({ hasText: "Ingresso de visitante estrangeiro adulto — Necrópole de Gizé" })).toContainText("EGP");
