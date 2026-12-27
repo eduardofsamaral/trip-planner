@@ -2,6 +2,118 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { loadEgyptPreview } from "../../lib/egypt.js";
 import EditorialSections from "../../components/EditorialSections.astro";
+import TripPageTemplate from "../../components/TripPageTemplate.astro";
+
+const { document, publicationPlan } = loadEgyptPreview();
+const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, editorialPreviewItems, media, coverage, places } = document;
+const bases = visitGroups.filter((item) => item.groupType === "base");
+const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
+const transitConnections = visitGroups.filter((item) => item.groupType === "transit_connection");
+const hero = media.find((item) => item.id === "egypt-2027:media-usage:cover");
+const gallery = media.filter((item) => item.role === "gallery" && (item.position ?? 0) > 1).sort((a, b) => (a.position ?? 0) - (b.position ?? 0));
+const cityEditorialItems = editorialItems.filter((item) => item.type === "CityEditorial");
+const attractionItems = editorialItems.filter((item) => item.type === "AttractionEditorial");
+const transversalItems = editorialItems.filter((item) => ["FoodEditorial", "RestaurantEditorial", "StayEditorial"].includes(String(item.type)));
+const cityBasePanels = bases.map((base) => {
+  const city = cityEditorialItems.find((item) => Array.isArray(item.subject_refs) && item.subject_refs.some((ref) => ref.type === "VisitGroup" && ref.id === base.id));
+  const basePlaceId = base.places[0]?.id;
+  const attractions = attractionItems.filter((item) => {
+    const refs = Array.isArray(item.subject_refs) ? item.subject_refs : [];
+    const activityIds = refs.filter((ref) => ref.type === "Activity").map((ref) => ref.id);
+    const dayBaseMatch = dayPlans.some((day) => day.base?.id === basePlaceId && day.entries.some((entry) => activityIds.includes(entry.id)));
+    const placeIds = refs.filter((ref) => ref.type === "Place").map((ref) => ref.id);
+    const parentMatch = places.some((place) => placeIds.includes(place.id) && place.parentId === basePlaceId);
+    const excursionMatch = dayTrips.some((group) => group.parentGroupId === base.id && group.places.some((place) => placeIds.includes(place.id)));
+    return dayBaseMatch || parentMatch || excursionMatch;
+  });
+  const localDomainItems = transversalItems.filter((item) => {
+    const refs = Array.isArray(item.subject_refs) ? item.subject_refs : [];
+    if (refs.some((ref) => ref.type === "Place" && ref.id === basePlaceId)) return true;
+    if (item.type === "FoodEditorial") {
+      const restaurantIds = Array.isArray(item.sections?.where_to_find)
+        ? item.sections.where_to_find.filter((ref) => ref?.type === "Restaurant").map((ref) => ref.id)
+        : [];
+      return editorialItems.some((candidate) =>
+        candidate.type === "RestaurantEditorial" &&
+        (candidate.subject_refs ?? []).some((ref) => restaurantIds.includes(ref.id)) &&
+        (candidate.subject_refs ?? []).some((ref) => ref.type === "Place" && ref.id === basePlaceId)
+      );
+    }
+    return false;
+  });
+  return { ...base, cityEditorial: city, editorialItems: [...(city ? [city] : []), ...attractions, ...localDomainItems], dayTrips: dayTrips.filter((group) => group.parentGroupId === base.id) };
+});
+const routeSequenceGroups = [...bases, ...transitConnections];
+const routeMapPoints = routeSequenceGroups.flatMap((group) => {
+  const place = places.find((candidate) => candidate.id === group.places[0]?.id);
+  if (!place?.coordinates) return [];
+  return [{ name: group.title, lat: place.coordinates.latitude, lon: place.coordinates.longitude, note: group.notes ?? "" }];
+});
+const optionalMapPlace = places.find((place) => place.id === "place:attraction:abu-simbel");
+const routeMap = {
+  description: "Rota principal: Cairo/Gizé → Aswan → Luxor → Cairo. Abu Simbel é uma excursão opcional a partir de Aswan.",
+  sequence: routeSequenceGroups.map((group) => group.title),
+  route: routeMapPoints.map((point) => [point.lat, point.lon]),
+  points: [
+    ...routeMapPoints,
+    ...(optionalMapPlace?.coordinates ? [{ name: optionalMapPlace.name, lat: optionalMapPlace.coordinates.latitude, lon: optionalMapPlace.coordinates.longitude, note: "Extensão opcional desde Aswan; não integra a rota principal.", optional: true }] : [])
+  ]
+};
+const budget = budgetItems.find((item) => item.category === "trip_total") as Record<string, unknown> | undefined;
+const plannedStayGroups = visitGroups.filter((group) => ["base", "transit_connection", "independent_overnight"].includes(group.groupType) && (group.overnightCount ?? 0) > 0);
+const totalNights = plannedStayGroups.reduce((sum, group) => sum + (group.overnightCount ?? 0), 0);
+const formatDate = (value?: string) => {
+  if (!value) return "Data flexível";
+  const [year, month, day] = value.split("-").map(Number);
+  return new Intl.DateTimeFormat("pt-BR", { day: "2-digit", month: "short", year: "numeric", timeZone: "UTC" })
+    .format(new Date(Date.UTC(year, month - 1, day)));
+};
+const formatPeriod = (start?: string, end?: string) => {
+  if (!start || !end) return "Datas flexíveis";
+  const format = (value: string) => {
+    const [year, month, day] = value.split("-").map(Number);
+    return new Intl.DateTimeFormat("pt-BR", { day: "2-digit", month: "short", timeZone: "UTC" })
+      .format(new Date(Date.UTC(year, month - 1, day))).replace(" de ", " ");
+  };
+  return `${format(start)} – ${format(end)} ${end.slice(0, 4)}`;
+};
+const formatBudgetRange = (min: unknown, max: unknown) => {
+  if (typeof min !== "number" || typeof max !== "number") return "Não consolidado";
+  const currency = String(budget?.currency ?? "BRL");
+  const currencySymbol = new Intl.NumberFormat("pt-BR", { style: "currency", currency })
+    .formatToParts(0).filter((part) => part.type === "currency").map((part) => part.value).join("");
+  const amount = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 0 });
+  return `${currencySymbol} ${amount.format(min)}–${amount.format(max)}`;
+};
+const formatMoney = (value: unknown) => typeof value === "number"
+  ? new Intl.NumberFormat("pt-BR", { style: "currency", currency: String(budget?.currency ?? "BRL"), maximumFractionDigits: 0 }).format(value)
+  : "Não informado";
+const statusLabel = document.status === "partial" ? "Preview parcial" : document.status;
+const activityTypeLabel = (value?: string) => ({
+  attraction: "Atração",
+  excursion: "Excursão",
+  transfer: "Transfer",
+  transport: "Transporte",
+  experience: "Experiência",
+  rest: "Pausa",
+}[value ?? ""] ?? value ?? "");
+const certaintyLabel = (value?: string) => ({
+  suggestion: "Sugestão",
+  planned: "Planejada",
+  confirmed: "Confirmada",
+  estimate: "Estimativa",
+}[value ?? ""] ?? value ?? "");
+const transportModeLabel = (value?: string) => ({
+  flight: "Aéreo",
+  bus: "Ônibus",
+  train: "Trem",
+  car: "Carro",
+  ferry: "Barco",
+}[value ?? ""] ?? value ?? "");
+------
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { loadEgyptPreview } from "../../lib/egypt.js";
+import EditorialSections from "../../components/EditorialSections.astro";
 
 const { document, publicationPlan } = loadEgyptPreview();
 const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, editorialPreviewItems, media, coverage, places } = document;
@@ -105,6 +217,8 @@ const transportModeLabel = (value?: string) => ({
       </main>
     ) : (
       <main class="trip-page trip-page--egypt">
+      <TripPageTemplate pageClass="trip-page--egypt" testId="egypt-preview">
+        <Fragment slot="opening">
         <section class="trip-hero" aria-labelledby="trip-title">
           <div class="trip-hero__copy">
             <p class="trip-hero__eyebrow">Atlas pessoal de viagens · Norte da África</p>
@@ -140,6 +254,16 @@ const transportModeLabel = (value?: string) => ({
           <p class="trip-facts__note">{coverage.publicEditorialUnitCount} unidades editoriais públicas previstas · {coverage.migratedEditorialUnitCount} migradas · {coverage.pendingEditorialUnitCount} pendentes · {coverage.excludedEditorialUnitCount} excluídas com justificativa.</p>
         </aside>
 
+
+        <aside class="trip-hero__status" aria-labelledby="preview-status-title" data-testid="preview-status">
+          <p class="trip-status-tag" id="preview-status-title">{statusLabel} · Ambiente de validação</p>
+          <p>Este preview é composto pelo Publication Plan estruturado. {coverage.migratedEditorialUnitCount} fichas editoriais migradas são exibidas; {coverage.pendingEditorialUnitCount} unidades declaradas permanecem pendentes. O inventário editorial continua {coverage.inventoryStatus === "complete" ? "completo" : "incompleto"}; conteúdo ainda não mapeado não é tratado como concluído nem publicado.</p>
+          <p class="trip-facts__note">{coverage.publicEditorialUnitCount} unidades editoriais públicas previstas · {coverage.migratedEditorialUnitCount} migradas · {coverage.pendingEditorialUnitCount} pendentes · {coverage.excludedEditorialUnitCount} excluídas com justificativa.</p>
+        </aside>
+
+
+        </Fragment>
+        <Fragment slot="route">
         <section class="trip-route" aria-labelledby="route-title">
           <div class="trip-route__heading">
             <div>
@@ -178,6 +302,17 @@ const transportModeLabel = (value?: string) => ({
           </div>
         </section>
 
+
+        <section class="trip-route" aria-labelledby="map-title">
+          <div class="catalog-heading"><div><h2 id="map-title">Mapa do percurso</h2><p>{routeMap.description}</p></div></div>
+          <div class="trip-map" id="trip-map" data-map={JSON.stringify(routeMap)} role="region" aria-label="Mapa interativo da rota e das cidades-base">
+            <div class="trip-map__fallback"><p><strong>Sequência geográfica:</strong> {routeMap.sequence.join(" → ")}</p><p>Abu Simbel aparece separadamente como excursão opcional desde Aswan.</p><p>O mapa interativo requer JavaScript e conexão para carregar a cartografia.</p></div>
+          </div>
+        </section>
+
+
+        </Fragment>
+        <Fragment slot="groups">
         <section class="trip-route" aria-labelledby="bases-title">
           <div class="catalog-heading"><div><h2 id="bases-title">Cidades-base</h2><p>Selecione uma base para consultar seu contexto, atrações e experiências relacionadas.</p></div></div>
           <div data-tabs="city-navigation">
@@ -195,19 +330,14 @@ const transportModeLabel = (value?: string) => ({
                     <div class="trip-city-chapter__topline"><p class="trip-city-chapter__eyebrow">Cidade-base · {String(index + 1).padStart(2, "0")}</p><span class="trip-city-chapter__nights">{base.overnightCount ?? 0} pernoites</span></div>
                     <div class="trip-city-chapter__identity"><div class="trip-city-chapter__copy"><h3>{base.title}</h3><p>{base.notes}</p></div></div>
                   </header>
-                  {base.editorialItems.length > 0 && <EditorialSections items={base.editorialItems} media={media as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => ["city-context", "attractions"].includes(section.id))} compactCityHeader={true} />}
+                  {base.editorialItems.length > 0 && <EditorialSections items={base.editorialItems} media={media as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => ["city-context", "attractions", "gastronomy", "restaurants", "accommodation"].includes(section.id))} compactCityHeader={true} />}
+                  {base.dayTrips.length > 0 && <section class="day-trip-overview" aria-label={`Bate-voltas a partir de ${base.title}`}><h4>Bate-voltas e excursões</h4><div class="day-trip-overview__grid">{base.dayTrips.map((tripGroup) => <article class="day-trip-overview__card" data-testid="day-trip-card"><h5>{tripGroup.title}</h5><p>{tripGroup.notes}</p><span class="day-trip-overview__route">{tripGroup.places.map((place) => place.name).join(" · ")}</span></article>)}</div></section>}
                 </section>
               );
             })}
           </div>
         </section>
 
-        <section class="trip-route" aria-labelledby="map-title">
-          <div class="catalog-heading"><div><h2 id="map-title">Mapa do percurso</h2><p>{routeMap.description}</p></div></div>
-          <div class="trip-map" id="trip-map" data-map={JSON.stringify(routeMap)} role="region" aria-label="Mapa interativo da rota e das cidades-base">
-            <div class="trip-map__fallback"><p><strong>Sequência geográfica:</strong> {routeMap.sequence.join(" → ")}</p><p>Abu Simbel aparece separadamente como excursão opcional desde Aswan.</p><p>O mapa interativo requer JavaScript e conexão para carregar a cartografia.</p></div>
-          </div>
-        </section>
 
         <section class="day-trip-overview" aria-labelledby="day-trips-title">
           <div class="day-trip-overview__heading">
@@ -225,6 +355,16 @@ const transportModeLabel = (value?: string) => ({
           </div>
         </section>
 
+
+        {transversalItems.length > 0 && (
+          <section class="trip-route" aria-label="Conteúdo editorial transversal" data-testid="editorial-content">
+            <EditorialSections items={transversalItems as Array<Record<string, any>>} media={media as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => ["gastronomy", "restaurants", "accommodation"].includes(section.id))} />
+          </section>
+        )}
+
+
+        </Fragment>
+        <Fragment slot="execution">
         <section class="trip-route" aria-labelledby="calendar-title">
           <div class="catalog-heading">
             <div><h2 id="calendar-title">Calendário da viagem</h2><p>Sequência diária organizada por base, deslocamentos e excursões.</p></div>
@@ -268,6 +408,9 @@ const transportModeLabel = (value?: string) => ({
           </ol>
         </section>
 
+
+        </Fragment>
+        <Fragment slot="budget">
         {budget && (
           <section class="trip-route" aria-labelledby="budget-title">
             <div class="catalog-heading"><div><h2 id="budget-title">Orçamento</h2><p>Estimativa global de planejamento, sem caráter de cotação ou reserva.</p></div></div>
@@ -286,19 +429,18 @@ const transportModeLabel = (value?: string) => ({
           </section>
         )}
 
-        {transversalItems.length > 0 && (
-          <section class="trip-route" aria-label="Conteúdo editorial transversal" data-testid="editorial-content">
-            <EditorialSections items={transversalItems as Array<Record<string, any>>} media={media as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => ["gastronomy", "restaurants", "accommodation"].includes(section.id))} />
-          </section>
-        )}
 
+        </Fragment>
+        <Fragment slot="diagnostics">
         {editorialPreviewItems.length > 0 && (
           <section class="trip-route editorial-coverage" aria-labelledby="editorial-preview-title" data-testid="editorial-validation-preview">
             <div class="catalog-heading"><div><h2 id="editorial-preview-title">Fichas em validação — não publicáveis</h2><p>As fichas abaixo são exibidas somente neste ambiente técnico para inspeção. Continuam pendentes no Publication Plan e não integram o conteúdo público.</p></div></div>
             <EditorialSections items={editorialPreviewItems as Array<Record<string, any>>} media={media as Array<Record<string, any>>} sections={publicationPlan.sections} />
           </section>
         )}
-      </main>
+
+        </Fragment>
+      </TripPageTemplate>
     )}
 
   </div>
