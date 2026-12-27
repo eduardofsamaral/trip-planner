@@ -37,8 +37,9 @@ describe("composePublicationDocument", () => {
       records: [
         { scope: "trip", id: "group:base", type: "VisitGroup", group_type: "base", title: "Destino", places: [{ scope: "shared", type: "Place", id: "place:city:destination" }], overnight_count: 2 },
         { scope: "trip", id: "route:01", type: "RouteStage", sequence: 1, from: { scope: "shared", type: "Place", id: "place:city:origin" }, to: { scope: "shared", type: "Place", id: "place:city:destination" }, overnights: 2 },
+        { scope: "trip", id: "activity:01", type: "Activity", title: "Atividade de chegada", activity_type: "transfer", certainty: "suggestion", notes: "Detalhe de transporte." },
         { scope: "trip", id: "day:02", type: "DayPlan", day_number: 2, kind: "base", title: "Segundo dia", entries: [] },
-        { scope: "trip", id: "day:01", type: "DayPlan", day_number: 1, kind: "transit", title: "Primeiro dia", entries: [] },
+        { scope: "trip", id: "day:01", type: "DayPlan", day_number: 1, kind: "transit", title: "Primeiro dia", entries: [{ sequence: 1, item_ref: { scope: "trip", type: "Activity", id: "activity:01" } }] },
         { scope: "trip", id: "budget:total", type: "BudgetItem", label: "Total", amount_min: 100, amount_max: 200, currency: "BRL" },
         { scope: "trip", id: "editorial:city", type: "CityEditorial", title: "Destino", subject_refs: [{ scope: "shared", type: "Place", id: "place:city:destination" }] },
       ],
@@ -50,6 +51,7 @@ describe("composePublicationDocument", () => {
     expect(document.routeStages.map((item) => item.sequence)).toEqual([1]);
     expect(document.visitGroups[0]?.places[0]?.name).toBe("Destino");
     expect(document.dayPlans.map((item) => item.dayNumber)).toEqual([1, 2]);
+    expect(document.dayPlans[0]?.entries).toMatchObject([{ title: "Atividade de chegada", activityType: "transfer", certainty: "suggestion", notes: "Detalhe de transporte." }]);
     expect(document.budgetItems).toHaveLength(1);
     expect(document.editorialItems).toHaveLength(1);
     expect(document.coverage.uncomposedEditorialBlocks.map((item) => item.index)).toEqual([1, 2]);
@@ -113,6 +115,8 @@ describe("composePublicationDocument", () => {
     expect(document.routeStages.map((item) => item.sequence)).toEqual([1, 2, 3]);
     expect(document.dayPlans).toHaveLength(16);
     expect(document.dayPlans.map((item) => item.dayNumber)).toEqual(Array.from({ length: 16 }, (_, index) => index + 1));
+    expect(document.dayPlans.every((item) => item.entries.length === 1)).toBe(true);
+    expect(document.dayPlans[2]?.entries[0]?.title).toBe("Planalto de Gizé e Esfinge");
     expect(document.budgetItems).toHaveLength(1);
     expect(document.editorialItems).toHaveLength(0);
     expect(document.coverage.selectedEditorialBlockCount).toBe(5);
