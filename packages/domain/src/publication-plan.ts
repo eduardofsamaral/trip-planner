@@ -1,3 +1,5 @@
+import { parse as parseYaml } from "yaml";
+import type { ValidateFunction } from "ajv";
 import type { DomainDataset, DomainRecord } from "./semantic-validation.js";
 
 export type PublicationUnitStatus = "migrated" | "pending" | "excluded";
@@ -175,4 +177,47 @@ export function validatePublicationPlan(
   }
 
   return { issues, editorialItems, previewItems, coverage, sections: orderedSections };
+}
+
+export interface ParsedPublicationPlan {
+  plan?: PublicationPlan;
+  issues: PublicationPlanIssue[];
+}
+
+/** Parses YAML and applies the registered JSON Schema before semantic checks. */
+export function parsePublicationPlan(
+  source: string,
+  validator: ValidateFunction | undefined,
+): ParsedPublicationPlan {
+  let value: unknown;
+  try {
+    value = parseYaml(source, { uniqueKeys: true, prettyErrors: true });
+  } catch (error) {
+    return {
+      issues: [{
+        code: "publication-plan-yaml-invalid",
+        message: error instanceof Error ? error.message : "YAML do plano de publicação inválido.",
+        path: "publication-plan",
+      }],
+    };
+  }
+  if (!validator) {
+    return {
+      issues: [{
+        code: "publication-plan-schema-missing",
+        message: "Schema obrigatório do Publication Plan não foi registrado.",
+        path: "publication-plan",
+      }],
+    };
+  }
+  if (!validator(value)) {
+    return {
+      issues: (validator.errors ?? []).map((error) => ({
+        code: "publication-plan-schema-invalid",
+        message: `${error.keyword}: ${error.message ?? "valor inválido"}`,
+        path: `publication-plan${error.instancePath || ""}`,
+      })),
+    };
+  }
+  return { plan: value as PublicationPlan, issues: [] };
 }
