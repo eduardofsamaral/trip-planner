@@ -218,7 +218,7 @@
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-heading-subsection);
   font-weight: var(--ds-semantic-font-weight-medium);
-  transition: transform .18s ease;
+  transition: transform var(--ds-semantic-motion-fast) ease;
 }
 
 .experience-card__disclosure[open] > .experience-card__disclosure-summary::after {
