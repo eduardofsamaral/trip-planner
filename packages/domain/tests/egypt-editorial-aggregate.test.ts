@@ -3,9 +3,9 @@ import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 import { loadTripDataset } from "../src/dataset-loader.js";
-import { parseHybridSource } from "../src/hybrid-source-parser.js";
-import { stageMarkedPublication } from "../src/publication-staging.js";
 import { composePublicationDocument } from "../src/publication-composition.js";
+import { createDomainSchemaValidators } from "../src/schema-validation.js";
+import { parsePublicationPlan } from "../src/publication-plan.js";
 
 const root = new URL("../../../", import.meta.url);
 const read = (path: string) => readFileSync(fileURLToPath(new URL(path, root)), "utf8");
@@ -42,7 +42,7 @@ describe("Egypt typed editorial aggregate", () => {
     }
   });
 
-  it("keeps the trip partial until every selected public block is composed", () => {
+  it("composes the explicit Egypt Publication Plan without reading Markdown or using marker counts", () => {
     const loaded = loadTripDataset({
       manifestYaml: read("data/trips/egito/manifest.yaml"),
       sharedAggregateYamls: [read("data/trips/egito/shared.yaml"), read("data/trips/egito/shared-editorial.yaml")],
@@ -53,17 +53,35 @@ describe("Egypt typed editorial aggregate", () => {
       ],
     });
     expect(loaded.dataset).toBeTruthy();
-    const source = read("trips/egito.md");
-    const parsed = parseHybridSource(source, {
-      sourceId: "trip:egypt-2027",
-      logicalPath: "trips/egito.md",
-    });
-    const stage = stageMarkedPublication(parsed, loaded.dataset!.manifest.site_visibility ?? "withheld");
-    const publication = composePublicationDocument(loaded.dataset!, stage);
-    expect(stage.selectedBlocks).toHaveLength(5);
+    const validators = createDomainSchemaValidators();
+    const parsedPlan = parsePublicationPlan(
+      read("data/trips/egito/publication.yaml"),
+      validators.get("https://trip-planner.local/schemas/publication-plan.schema.json"),
+    );
+    expect(parsedPlan.issues).toEqual([]);
+    expect(parsedPlan.plan).toBeTruthy();
+    const publication = composePublicationDocument(loaded.dataset!, parsedPlan.plan!);
+
     expect(publication.status).toBe("partial");
-    expect(publication.coverage.uncomposedEditorialBlocks).toHaveLength(5);
-    expect(publication.coverage.editorialRecordCount).toBe(15);
+    expect(publication.coverage).toMatchObject({
+      inventoryStatus: "incomplete",
+      publicUnitCount: 15,
+      migratedUnitCount: 0,
+      pendingUnitCount: 15,
+      excludedUnitCount: 0,
+      internalUnitCount: 0,
+      editorialRecordCount: 0,
+    });
+    expect(publication.editorialItems).toHaveLength(0);
+    expect(publication.editorialPreviewItems).toHaveLength(15);
+    expect(publication.editorialPreviewItems.every((record) => record.type.endsWith("Editorial"))).toBe(true);
+    expect(publication.trip.id).toBe("egypt-2027");
+    expect(publication.visitGroups.filter((item) => item.groupType === "base")).toHaveLength(3);
+    expect(publication.visitGroups.filter((item) => item.groupType === "transit_connection")).toHaveLength(1);
+    expect(publication.visitGroups.filter((item) => item.groupType === "day_trip")).toHaveLength(3);
+    expect(publication.routeStages.map((item) => item.sequence)).toEqual([1, 2, 3]);
+    expect(publication.dayPlans).toHaveLength(16);
+    expect(publication.dayPlans.map((item) => item.dayNumber)).toEqual(Array.from({ length: 16 }, (_, index) => index + 1));
   }, 20000);
   it("reports PUBLIC-01 as partially structured, not fully structured", () => {
     const traceability = JSON.parse(read("data/trips/egito/editorial-traceability.json")) as {
