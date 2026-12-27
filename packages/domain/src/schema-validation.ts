@@ -17,12 +17,12 @@ function collectSchemaFiles(directory: string): string[] {
   });
 }
 
-export function createDomainSchemaValidators(): Map<string, ValidateFunction> {
+export function createDomainSchemaValidators(directory: string = schemaDirectory): Map<string, ValidateFunction> {
   const Ajv2020 = Ajv2020Module.default;
   const ajv = new Ajv2020({ allErrors: true, strict: true });
   addFormats.default(ajv);
 
-  const schemas = collectSchemaFiles(schemaDirectory).map((path) =>
+  const schemas = collectSchemaFiles(directory).map((path) =>
     JSON.parse(readFileSync(path, "utf8")) as { $id: string },
   );
 
