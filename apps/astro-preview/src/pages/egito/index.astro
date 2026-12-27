@@ -57,6 +57,7 @@ const cityBasePanels = bases.map((base) => {
   };
 });
 const routeSequenceGroups = [...bases, ...transitConnections];
+const routeIconByCity: Record<string, string> = { "Cairo/Gizé": "🏛️", Aswan: "⛵", Luxor: "🏛️" };
 const intercityRouteItems = bases.flatMap((base, index) => {
   const card = {
     kind: "base" as const,
@@ -64,7 +65,7 @@ const intercityRouteItems = bases.flatMap((base, index) => {
     title: base.title,
     meta: `${base.overnightCount ?? 0} noites`,
     description: base.notes,
-    icon: ({ "Cairo/Gizé": "🏛️", Aswan: "⛵", Luxor: "🏛️" }[base.title] ?? "📍"),
+    icon: routeIconByCity[base.title] ?? "📍",
   };
   const stage = routeStages[index];
   return stage ? [card, {
