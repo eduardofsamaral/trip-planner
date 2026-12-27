@@ -284,6 +284,10 @@ function isYamlPair(item: YamlNodeLike | YamlPairLike): item is YamlPairLike {
   return Object.hasOwn(item, "key");
 }
 
+function isYamlAlias(node: YamlNodeLike): boolean {
+  return Object.hasOwn(node, "source");
+}
+
 function frontmatterUnits(parsed: ParsedHybridSource, issues: SemanticAdapterIssue[]): SemanticSourceUnit[] {
   if (!parsed.frontMatter) return [];
   const rawFrontMatter = parsed.frontMatter.raw;
@@ -318,8 +322,27 @@ function frontmatterUnits(parsed: ParsedHybridSource, issues: SemanticAdapterIss
   }
 
   const root = document.contents as unknown as YamlNodeLike | null;
-  const values = document.toJS() as Record<string, unknown> | null;
-  if (!root || !Array.isArray(root.items) || !values || typeof values !== "object") return [];
+  let values: Record<string, unknown> | null;
+  try {
+    values = document.toJS() as Record<string, unknown> | null;
+  } catch (error) {
+    issues.push({
+      code: "semantic-frontmatter-materialization",
+      severity: "blocking",
+      path: "frontmatter",
+      message: error instanceof Error ? error.message : "Não foi possível materializar os valores YAML.",
+    });
+    return [];
+  }
+  if (!root || !Array.isArray(root.items) || !values || typeof values !== "object") {
+    issues.push({
+      code: "semantic-frontmatter-root",
+      severity: "blocking",
+      path: "frontmatter",
+      message: "O front matter precisa ter um mapeamento YAML raiz para permitir localizadores estáveis.",
+    });
+    return [];
+  }
 
   const units: SemanticSourceUnit[] = [];
   const addUnit = (pointer: string, node: YamlNodeLike, start: number, end: number) => {
@@ -359,6 +382,24 @@ function frontmatterUnits(parsed: ParsedHybridSource, issues: SemanticAdapterIss
           continue;
         }
         const childPointer = pointer + "/" + escapePointerToken(key);
+        if (key === "<<") {
+          issues.push({
+            code: "semantic-frontmatter-merge-key",
+            severity: "blocking",
+            path: childPointer,
+            message: "Chaves YAML de merge não são expandidas implicitamente; defina os campos explicitamente antes do mapeamento.",
+          });
+          continue;
+        }
+        if (isYamlAlias(rawPair.value)) {
+          issues.push({
+            code: "semantic-frontmatter-alias",
+            severity: "blocking",
+            path: childPointer,
+            message: "Aliases YAML exigem resolução de proveniência até a âncora de origem e não podem ser mapeados nesta versão.",
+          });
+          continue;
+        }
         const start = rawPair.range?.[0] ?? rawPair.key?.range?.[0] ?? 0;
         const end = rawPair.range?.[2] ?? rawPair.range?.[1] ?? rawPair.value.range?.[2] ?? rawPair.value.range?.[1] ?? start;
         addUnit(childPointer, rawPair.value, start, end);
@@ -369,6 +410,15 @@ function frontmatterUnits(parsed: ParsedHybridSource, issues: SemanticAdapterIss
 
     for (const [index, child] of node.items.entries()) {
       const childPointer = pointer + "/" + index;
+      if (isYamlAlias(child)) {
+        issues.push({
+          code: "semantic-frontmatter-alias",
+          severity: "blocking",
+          path: childPointer,
+          message: "Aliases YAML exigem resolução de proveniência até a âncora de origem e não podem ser mapeados nesta versão.",
+        });
+        continue;
+      }
       const start = child.range?.[0] ?? 0;
       const end = child.range?.[2] ?? child.range?.[1] ?? start;
       addUnit(childPointer, child, start, end);
