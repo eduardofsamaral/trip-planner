@@ -54,11 +54,14 @@ function fixtureDataset(): DomainDataset {
       { scope: "trip", id: "budget:total", type: "BudgetItem", label: "Passagens", amount_min: 100, amount_max: 200, currency: "BRL", cost_scope: "per_group", quantity: 1, category: "international_airfare" },
       { scope: "trip", id: "budget:transport", type: "BudgetItem", label: "Transporte entre cidades", amount_min: 50, amount_max: 50, currency: "BRL", cost_scope: "per_group", quantity: 1, category: "intercity_transport" },
       { scope: "trip", id: "budget:local", type: "BudgetItem", label: "Transporte local", amount_min: 20, amount_max: 20, currency: "BRL", cost_scope: "per_group", quantity: 1, category: "local_transport" },
+      { scope: "trip", id: "budget:visa", type: "BudgetItem", label: "Visto", amount_min: 30, amount_max: 30, currency: "USD", cost_scope: "per_person", quantity: 2, category: "visa" },
+      { scope: "trip", id: "budget:optional-ticket", type: "BudgetItem", label: "Ingresso opcional", amount_min: 100, amount_max: 100, currency: "EGP", cost_scope: "per_person", quantity: 2, category: "optional_attraction_admission" },
       { scope: "trip", id: "budget:summary", type: "TripBudgetSummary", party_size: 2, duration_days: 16, duration_nights: 13, base_currency: "BRL", status: "incomplete", contingency_percent: 10, included_item_refs: [
         { scope: "trip", type: "BudgetItem", id: "budget:total" },
         { scope: "trip", type: "BudgetItem", id: "budget:transport" },
         { scope: "trip", type: "BudgetItem", id: "budget:local" },
-      ], optional_item_refs: [], missing_categories: ["international_airfare"] },
+        { scope: "trip", type: "BudgetItem", id: "budget:visa" },
+      ], optional_item_refs: [{ scope: "trip", type: "BudgetItem", id: "budget:optional-ticket" }], missing_categories: ["international_airfare"] },
       { scope: "trip", id: "editorial:city", type: "CityEditorial", title: "Destino", subject_refs: [{ scope: "shared", type: "Place", id: "place:city:destination" }] },
     ],
   };
@@ -77,14 +80,18 @@ describe("composePublicationDocument", () => {
     expect(document.dayPlans[1]?.entries.map((entry) => entry.kind)).toEqual(["transport", "excursion"]);
     expect(document.dayPlans[1]?.entries[0]).toMatchObject({ title: "Origem → Destino", from: { name: "Origem" }, to: { name: "Destino" }, mode: "flight" });
     expect(document.dayPlans[1]?.entries[1]).toMatchObject({ departureBase: { name: "Origem" }, destinations: [{ name: "Destino" }], transportMode: "bus", exceptionCode: "F04" });
-    expect(document.budgetItems).toHaveLength(3);
+    expect(document.budgetItems).toHaveLength(5);
     expect(document.budgetSummary).toMatchObject({ id: "budget:summary", status: "incomplete", party_size: 2 });
-    expect(document.includedBudgetItems.map((item) => item.id)).toEqual(["budget:total", "budget:transport", "budget:local"]);
-    expect(document.optionalBudgetItems).toEqual([]);
-    expect(document.budgetSubtotals).toEqual([{ currency: "BRL", amountMin: 170, amountMax: 270, itemCount: 3 }]);
+    expect(document.includedBudgetItems.map((item) => item.id)).toEqual(["budget:total", "budget:transport", "budget:local", "budget:visa"]);
+    expect(document.optionalBudgetItems.map((item) => item.id)).toEqual(["budget:optional-ticket"]);
+    expect(document.budgetSubtotals).toEqual([
+      { currency: "BRL", amountMin: 170, amountMax: 270, itemCount: 3 },
+      { currency: "USD", amountMin: 60, amountMax: 60, itemCount: 1 },
+    ]);
     expect(document.budgetCategoryTotals).toEqual([
       { category: "international_airfare", currency: "BRL", amountMin: 100, amountMax: 200, itemCount: 1 },
       { category: "internal_transport", currency: "BRL", amountMin: 70, amountMax: 70, itemCount: 2 },
+      { category: "visas", currency: "USD", amountMin: 60, amountMax: 60, itemCount: 1 },
     ]);
     expect(document.editorialItems.map((item) => item.id)).toEqual(["editorial:city"]);
     expect(document.editorialPreviewItems).toEqual([]);
