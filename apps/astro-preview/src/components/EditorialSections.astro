@@ -28,7 +28,6 @@ const mediaFor = (item: Record<string, any>) =>
     .filter((asset): asset is Record<string, any> => Boolean(asset));
 
 const sectionTitles: Record<string, string> = {
-  heritage: "Contexto histórico",
   experiences: "Experiências",
   route_role: "Papel no percurso",
   arrival_and_mobility: "Chegada e circulação",
@@ -104,10 +103,11 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
       return (
         <section class="trip-route" aria-label={group.title} data-testid="editorial-group-CityEditorial">
           <div class="catalog-heading">
-            <div><h2>{group.title}</h2><p>Contexto histórico e papel de cada cidade no percurso.</p></div>
+            <div><h2>{group.title}</h2></div>
           </div>
           {entries.map((item) => {
             const sections = asRecord(item.sections);
+            const context = plainLines(sections.heritage);
             return (
               <article>
                 {!compactCityHeader && (
@@ -116,23 +116,12 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
                     <div class="trip-city-chapter__identity">
                       <div class="trip-city-chapter__copy">
                         <h3>{item.title}</h3>
-                        {sections.route_role && <p>{plainLines(sections.route_role).join(" ")}</p>}
                       </div>
                     </div>
                   </header>
                 )}
-                <div class="trip-city-section__editorial">
-                  {compactCityHeader && sections.route_role && <p class="city-editorial-context__route-role">{plainLines(sections.route_role).join(" ")}</p>}
-                  {detailEntries(sections, ["route_role"]).map(([key, value]) => (
-                    <section class="info-section">
-                      <h5 class="info-section__title">{titleFor(key)}</h5>
-                      <div class="info-section__content">
-                        {Array.isArray(value)
-                          ? <ul>{plainLines(value).map((line) => <li>{line}</li>)}</ul>
-                          : plainLines(value).map((line) => <p>{line}</p>)}
-                      </div>
-                    </section>
-                  ))}
+                <div class="trip-city-section__editorial city-editorial-context">
+                  {context.map((paragraph) => <p>{paragraph}</p>)}
                 </div>
               </article>
             );
