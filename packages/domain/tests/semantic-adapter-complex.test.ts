@@ -175,7 +175,7 @@ describe("semantic adapter — complex synthetic coverage and field provenance",
     expect(byPath.get("/metadata/literal")?.value).toBe("primeira linha\nsegunda linha\n");
     expect(byPath.get("/metadata/folded")?.value).toBe("frase contínua\n");
     expect(byPath.get("/schedule/0/label")?.value).toBe("primeira etapa");
-    expect(byPath.get("/schedule/0/tags/1")?.value).toBe("b");
+    expect(byPath.get("/schedule/0/tags/1")?.value, JSON.stringify([...byPath.entries()].filter(([key]) => key.includes("schedule")).map(([key, unit]) => [key, unit.value]))).toBe("b");
     expect(byPath.get("/schedule/1/label")?.value).toBe("segunda etapa");
   });
 
