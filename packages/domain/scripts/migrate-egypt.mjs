@@ -50,6 +50,7 @@ function convert(raw) {
     place('place:country:brazil', 'Brasil', 'country', 'BR'),
     place('place:country:egypt', 'Egito', 'country', 'EG'),
     place('place:city:recife', 'Recife', 'city', 'BR', shared('Place', 'place:country:brazil')),
+    place('place:airport:rec', 'Aeroporto Internacional do Recife/Guararapes (REC)', 'airport', 'BR', shared('Place', 'place:city:recife')),
     place('place:city:cairo-giza', 'Cairo/Gizé', 'city', 'EG', shared('Place', 'place:country:egypt')),
     place('place:city:aswan', 'Aswan', 'city', 'EG', shared('Place', 'place:country:egypt')),
     place('place:city:luxor', 'Luxor', 'city', 'EG', shared('Place', 'place:country:egypt')),
@@ -155,7 +156,7 @@ function convert(raw) {
       id: recordId('visit-group', 'day-trip-' + (index + 1)), type: 'VisitGroup', group_type: 'day_trip',
       title: item.title, places: [shared('Place', placeId)],
       notes: [item.summary, item.period].filter(Boolean).join(' · '),
-      ...(item.destination === 'Abu Simbel' ? { parent_group: groupByName.get('Aswan') } : {}),
+      parent_group: groupByName.get(item.origin),
     });
   }
 
@@ -190,7 +191,7 @@ function convert(raw) {
     add({
       id: assetId, type: 'MediaAsset', uri: item.src, media_type: 'image',
       ...(item.credit ? { credit: item.credit } : {}),
-      ...(item.license ? { license: item.license } : {}),
+      ...((item.license || (item.credit && item.credit.match(/CC BY(?:-SA)? [0-9.]+/)?.[0])) ? { license: item.license || item.credit.match(/CC BY(?:-SA)? [0-9.]+/)[0] } : {}),
       ...(item.source ? { source_uri: item.source } : {}),
       ...(item.alt ? { alt_default: item.alt } : {}),
     });
@@ -208,7 +209,7 @@ function convert(raw) {
   const manifest = {
     schema_version: '0.1.0', trip_id: tripId, title: must(fm.title, 'title'),
     planning_status: 'research', site_visibility: 'public',
-    origin: cities.Recife, destination: shared('Place', 'place:country:egypt'), return: cities.Recife,
+    origin: shared('Place', 'place:airport:rec'), destination: shared('Place', 'place:country:egypt'), return: shared('Place', 'place:airport:rec'),
     travel_window: { start: '2027-02-23', end: '2027-03-10', flexible: true },
     media_refs: mediaRefs,
   };
