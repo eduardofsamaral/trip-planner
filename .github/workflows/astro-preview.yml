@@ -1,0 +1,64 @@
+name: Astro isolated preview
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "apps/astro-preview/**"
+      - "packages/domain/src/**"
+      - "packages/domain/schemas/**"
+      - "packages/domain/package-lock.json"
+      - "data/trips/egito/**"
+      - "trips/egito.md"
+      - "assets/main.scss"
+      - ".github/workflows/astro-preview.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-verify-preview:
+    name: Build, accessibility and responsive checks
+    runs-on: ubuntu-latest
+    steps:
+      - name: Configure Git object format
+        run: git config --global init.defaultObjectFormat sha256
+
+      - name: Checkout pull request revision
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22.23.4
+          cache: npm
+          cache-dependency-path: packages/domain/package-lock.json
+
+      - name: Install domain dependencies
+        run: npm ci --no-audit --no-fund
+        working-directory: packages/domain
+
+      - name: Install isolated Astro preview dependencies
+        run: npm install --no-audit --no-fund
+        working-directory: apps/astro-preview
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+        working-directory: apps/astro-preview
+
+      - name: Typecheck, build, accessibility and responsive tests
+        run: npm test
+        working-directory: apps/astro-preview
+
+      - name: Upload isolated preview and test evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: egypt-astro-preview
+          path: |
+            apps/astro-preview/dist/
+            apps/astro-preview/package-lock.json
+            apps/astro-preview/playwright-report/
+            apps/astro-preview/test-results/
+          if-no-files-found: warn
+          retention-days: 7
