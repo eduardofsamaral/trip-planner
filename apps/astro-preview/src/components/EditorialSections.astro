@@ -108,19 +108,9 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
           {entries.map((item) => {
             const sections = asRecord(item.sections);
             return (
-              <article>
-                <header class="trip-city-chapter">
-                  <div class="trip-city-chapter__topline">
-                    <p class="trip-city-chapter__eyebrow">Cidade-base</p>
-                  </div>
-                  <div class="trip-city-chapter__identity">
-                    <div class="trip-city-chapter__copy">
-                      <h3>{item.title}</h3>
-                      {sections.route_role && <p>{plainLines(sections.route_role).join(" ")}</p>}
-                    </div>
-                  </div>
-                </header>
+              <article class="city-editorial-context">
                 <div class="trip-city-section__editorial">
+                  {sections.route_role && <p class="city-editorial-context__route-role">{plainLines(sections.route_role).join(" ")}</p>}
                   {detailEntries(sections, ["route_role"]).map(([key, value]) => (
                     <section class="info-section">
                       <h5 class="info-section__title">{titleFor(key)}</h5>
