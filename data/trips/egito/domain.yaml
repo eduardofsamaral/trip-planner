@@ -759,3 +759,162 @@ records:
     caption: "Panorama do Vale dos Reis"
     alt: "Panorama do Vale dos Reis, em Luxor"
     visibility: public
+
+  - id: egypt-2027:evidence:egypt-evisa-brazilian-tourism
+    type: Evidence
+    claim: >-
+      O portal oficial de e-Visa lista o Brasil entre as nacionalidades elegíveis
+      para solicitação eletrônica; a tarifa publicada é US$ 30 para turismo de
+      entrada única e US$ 65 para múltiplas entradas. O portal exige passaporte
+      válido por pelo menos seis meses na chegada, impressão do e-Visa,
+      itinerário e dados da hospedagem.
+    status: current
+    certainty: fact
+    sources:
+      - https://www.visa2egypt.gov.eg/eVisa/FAQ
+      - https://visa2egypt.gov.eg/
+    notes: >-
+      Informação oficial consultada em 27/12/2026. A elegibilidade e as
+      condições devem ser reconfirmadas antes da solicitação e do embarque;
+      emissão do e-Visa não garante admissão na fronteira.
+
+  - id: egypt-2027:evidence:official-monuments-ticket-tariffs-2026
+    type: Evidence
+    claim: >-
+      A tabela oficial do Ministério do Turismo e Antiguidades publica, para
+      visitantes estrangeiros adultos, as seguintes tarifas de referência:
+      Necrópole de Gizé EGP 700; pirâmide de Quéops EGP 1.000 adicionais;
+      ingresso abrangente de Saqqara EGP 1.400; Cidadela de Saladino EGP 550;
+      Karnak EGP 600; Templo de Luxor EGP 500; Vale dos Reis EGP 750;
+      Templo de Hatshepsut EGP 440; Philae EGP 550; Abu Simbel EGP 750.
+      A mesma tabela apresenta horários de visita, sujeitos a calendário e
+      alterações operacionais.
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf
+    notes: >-
+      Tabela oficial consultada em 27/12/2026. As tarifas são valores publicados
+      de referência, não promessa de manutenção até fevereiro/março de 2027.
+      A tabela consultada não esclarece de forma uniforme todas as regras de
+      compra, categorias especiais e eventuais exigências de horário marcado;
+      confirmar no portal oficial do sítio antes da visita.
+
+  - id: egypt-2027:evidence:enr-foreign-nationality-booking
+    type: Evidence
+    claim: >-
+      O portal oficial da Egyptian National Railways informa que a reserva
+      online está disponível apenas para cidadãos egípcios e que a reserva
+      para outras nacionalidades está em desenvolvimento.
+    status: current
+    certainty: fact
+    sources:
+      - https://enr.gov.eg/o-city/obs/enr/railway/en/booktickets
+    notes: >-
+      Consultado em 27/12/2026. Isso limita o canal de compra online direto,
+      mas não invalida o trem como alternativa de planejamento para viajantes
+      estrangeiros; pesquisar agente autorizado e confirmar condições antes
+      da viagem.
+
+  - id: egypt-2027:evidence:rec-cai-flight-network-dec-2026
+    type: Evidence
+    claim: >-
+      A malha consultada não apresenta voo direto Recife (REC)–Cairo (CAI);
+      identifica rota com uma escala em Madri (MAD), com segmentos operados
+      por Azul/Iberia e Iberia/EgyptAir conforme a combinação publicada.
+      Agregadores exibem amostras próximas com duração total aproximada de
+      18–23 horas, mas não confirmam a combinação exata de 23/02/2027.
+    status: needs_reconfirmation
+    certainty: estimate
+    sources:
+      - https://www.flightconnections.com/flights-from-rec-to-cai
+      - https://www.flightroutes.com/REC-CAI
+      - https://br.trip.com/flights/recife-to-cairo/airfares-rec-cai/
+    notes: >-
+      Pesquisa consultada em 27/12/2026. As amostras de tarifas e horários
+      disponíveis nas páginas não correspondem de forma comprovada ao par
+      exato 23/02/2027–09/03/2027, nem demonstram proteção de conexão,
+      bagagem despachada ou emissão única. Não tratar como cotação ou voo
+      disponível para as datas do roteiro.
+  - id: egypt-2027:evidence:hotel-price-snapshot-dec-15-2026
+    type: Evidence
+    claim: >-
+      O inventário editorial legado preserva um snapshot de tarifas para dois
+      adultos e um quarto: Steigenberger El Tahrir US$ 676/5 noites no Cairo
+      inicial e US$ 162/1 noite no Cairo final; Hapi Hotel US$ 223/4 noites;
+      Basma Hotel US$ 680/4 noites; Aracan Eatabe US$ 262/3 noites; Iberotel
+      Luxor US$ 393/3 noites. São valores observados em canais diferentes,
+      com condições, categorias e inclusão de taxas não uniformes.
+    status: needs_reconfirmation
+    certainty: estimate
+    sources:
+      - https://helloaxel.com/en/hotels/aswan/hapi-hotel-1068062
+      - https://helloaxel.com/en/hotels/aswan/basma-hotel-aswan-1042380
+      - https://helloaxel.com/en/hotels/luxor/aracan-eatabe-luxor-hotel-1218706
+      - https://helloaxel.com/en/hotels/luxor/iberotel-luxor-hotel-1044239
+    notes: >-
+      Snapshot legado consultado em 15/12/2026. A fonte direta recuperável das
+      tarifas do Cairo não está identificada no inventário. Não somar canais
+      como uma proposta única nem tratar valores como disponibilidade atual.
+      Reabrir preços, categoria, banheiro privativo, impostos, cancelamento
+      e condições para as datas finais antes de recomendar elegibilidade.
+
+  - id: egypt-2027:stay:steigenberger-el-tahrir-initial
+    type: Stay
+    name: Steigenberger El Tahrir
+    place: { scope: shared, type: Place, id: place:city:cairo-giza }
+    stay_type: hotel
+    price: 676
+    currency: USD
+    certainty: estimate
+    priority: alternative
+
+  - id: egypt-2027:stay:hapi-hotel
+    type: Stay
+    name: Hapi Hotel
+    place: { scope: shared, type: Place, id: place:city:aswan }
+    stay_type: hotel
+    price: 223
+    currency: USD
+    certainty: estimate
+    priority: alternative
+
+  - id: egypt-2027:stay:basma-hotel-aswan
+    type: Stay
+    name: Basma Hotel Aswan
+    place: { scope: shared, type: Place, id: place:city:aswan }
+    stay_type: hotel
+    price: 680
+    currency: USD
+    certainty: estimate
+    priority: lower_fit
+
+  - id: egypt-2027:stay:aracan-eatabe-luxor
+    type: Stay
+    name: Aracan Eatabe Luxor Hotel
+    place: { scope: shared, type: Place, id: place:city:luxor }
+    stay_type: hotel
+    price: 262
+    currency: USD
+    certainty: estimate
+    priority: recommended
+
+  - id: egypt-2027:stay:iberotel-luxor
+    type: Stay
+    name: Iberotel Luxor Hotel
+    place: { scope: shared, type: Place, id: place:city:luxor }
+    stay_type: hotel
+    price: 393
+    currency: USD
+    certainty: estimate
+    priority: alternative
+
+  - id: egypt-2027:stay:steigenberger-el-tahrir-final
+    type: Stay
+    name: Steigenberger El Tahrir
+    place: { scope: shared, type: Place, id: place:city:cairo-giza }
+    stay_type: hotel
+    price: 162
+    currency: USD
+    certainty: estimate
+    priority: alternative

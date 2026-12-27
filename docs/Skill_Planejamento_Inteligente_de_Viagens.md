@@ -6,7 +6,7 @@ permalink: /metodo/planejamento/
 
 # Skill — Planejamento Inteligente de Viagens
 
-**Versão:** 1.59  
+**Versão:** 1.60  
 **Projeto:** Planejador de Viagens  
 **Finalidade:** método reutilizável para pesquisar, estruturar, comparar, documentar e revisar viagens de forma consistente, realista e verificável.
 
@@ -222,6 +222,36 @@ Para cada informação relevante, registrar fonte, data de consulta e o que prec
 - A avaliação é obrigatória mesmo quando a viagem ainda estiver em pesquisa ou não atingir a completude necessária para a análise sazonal. Não aplicar o limiar 7/9 da sazonalidade a esta avaliação. Atualizar a análise quando houver mudança relevante em avisos oficiais, contexto regional ou configuração do roteiro.
 
 Não inventar preço, horário, disponibilidade, rota, link, contato ou regra. Quando não for possível validar, escrever **“a confirmar”** e explicar o próximo passo.
+
+
+### Etapa 4.1 — Estruturar alternativas e decisões sem exigir contratação
+
+O produto é um **planejador de viagens**, não uma plataforma de reservas. A completude do planejamento é medida pela qualidade e rastreabilidade das informações, alternativas, estimativas e decisões necessárias para avaliar a viagem. **Não exigir compra, reserva, pagamento, emissão ou contratação** para considerar qualquer bloco pesquisado ou migrado como completo. Uma reserva externa declarada pelo usuário é apenas um dado adicional e nunca substitui a comparação de alternativas.
+
+Para cada domínio, registrar conteúdo suficiente para comparar opções e tomar uma decisão informada:
+
+- **Voos internacionais e domésticos:** rotas possíveis; aeroportos de origem, conexão e destino; companhias/operadores por segmento quando identificáveis; número e duração das conexões; duração total e, quando possível, duração porta a porta; faixas de preço por pessoa/grupo, moeda, bagagem e condições relevantes; alternativas viáveis e não recomendadas; riscos de bilhetes separados, self-transfer e proteção de conexão; requisitos de trânsito para brasileiros. A opção recomendada deve ter justificativa comparativa. Não converter a recomendação em voo contratado nem apresentar amostra de datas próximas como cotação para a data do roteiro.
+- **Hospedagem:** bairros/regiões e propriedades candidatas; localização e acesso real às bases, atrações, estações e serviços; vantagens, limitações e adequação aos requisitos eliminatórios; tipo de quarto e banheiro quando conhecidos; preços de referência ou faixas para datas/ocupação explicitadas, incluindo moeda, impostos/taxas e política tarifária quando disponíveis; comparação e recomendação. Diferenciar orientação territorial, propriedade candidata, preço observado, disponibilidade exibida e confirmação direta. Não exigir shortlist final, disponibilidade ou reserva para concluir o planejamento territorial.
+- **Transportes entre bases e locais:** modalidades plausíveis para cada trecho; origem/destino e terminais; operadores quando identificados; duração embarcada e porta a porta; frequência/horários e sazonalidade; custo estimado/faixa, moeda e escopo; bagagem, conexões, conforto, acessibilidade e riscos; impacto no calendário e nas noites; opção recomendada e condições em que outra modalidade seria preferível. Não transformar alternativas comparadas em `TransportLeg` operacional selecionado ou confirmado.
+- **Ingressos, atrações e excursões:** atrações e locais abrangidos; tarifas publicadas por categoria de visitante; moeda, validade/data da tarifa e fonte oficial; modalidades de visita e acesso; inclusões/exclusões, permissões, horários, dias de fechamento, limites, operadores e condições relevantes; alternativas autônomas/organizadas quando existirem; custo estimado do conjunto. Não exigir compra de ingresso, reserva de horário, contratação de guia ou confirmação de operador.
+- **Orçamento:** estimativas e faixas por categoria, moeda, quantidade/escopo (pessoa, grupo, noite, dia ou item), premissas, inclusões/exclusões, fontes e data-base; subtotais, total, cenários comparáveis e contingência explicitada. Separar preço publicado, preço observado em plataforma, estimativa modelada e custo ainda desconhecido. Não apresentar estimativas como cotações nem condicionar o orçamento à existência de reservas.
+- **Decisões:** registrar as opções avaliadas, critérios comparáveis, escolha/recomendação atual, justificativa, evidências que a sustentam, trade-offs, condições que poderiam alterar a recomendação e o que ainda precisa ser decidido. Preservar alternativas não escolhidas quando continuarem úteis. Não promover sugestão a decisão aprovada pelo usuário nem inferir decisão a partir de uma reserva inexistente.
+
+#### Separação obrigatória dos estados
+
+Não usar um único campo de estado para representar coisas diferentes. Manter, conforme os contratos disponíveis, três dimensões independentes:
+
+1. **Estado da pesquisa/evidência:** não pesquisado, pesquisado, atual, precisa reconfirmação, expirado, indisponível ou não confirmado. Usar os enums existentes quando aplicáveis; não inventar valores incompatíveis com schemas.
+2. **Estado da avaliação/decisão:** em avaliação, recomendado, alternativa, baixa prioridade, selecionado pelo usuário ou descartado, respeitando o vocabulário próprio de cada domínio. Recomendação editorial não equivale a decisão aprovada.
+3. **Estado de contratação externa:** normalmente não contratado/não reservado; somente registrar reservado, emitido, pago ou cancelado quando o usuário declarar explicitamente a ocorrência externa ou quando houver evidência documental fornecida por ele. O Planejador não executa nem verifica transações.
+
+A ausência de reserva **não é lacuna de migração**. Uma lacuna existe quando falta conteúdo necessário para comparar, avaliar, recomendar ou explicar uma condição relevante. Se a pesquisa não encontrar dado confiável, preservar a lacuna com seu escopo, impacto, fonte consultada e próximo passo; não preencher com inferência. Para cada preço, horário, rota, disponibilidade ou regra sensível ao tempo, registrar a data da consulta e a data/condição de reconfirmação.
+
+#### Critério de completude e migração
+
+Considerar um bloco migrado quando todo o conteúdo útil ao planejamento presente na fonte tiver destino tipado/editorial apropriado, relações e localização preservadas, evidências rastreáveis e lacunas explicitamente classificadas. O conteúdo pode permanecer em estado estimado, alternativo, recomendado ou pendente de pesquisa. A migração não pode ser marcada como incompleta apenas porque não há reserva; também não pode ser marcada como completa se comparações, fontes, premissas, alternativas ou decisões relevantes tiverem desaparecido.
+
+Ao revisar dados legados, distinguir: (a) conteúdo de planejamento migrável; (b) evidência que precisa de atualização ou reconfirmação; (c) decisão ainda em aberto; (d) dado realmente não pesquisado; e (e) informação transacional externa que só pode ser registrada se declarada pelo usuário. Preservar a proveniência por campo/unidade e nunca converter alternativas de voo/hospedagem/transporte em trechos operacionais confirmados por conveniência do schema.
 
 ### Etapa 5 — Pesquisar, comparar e planejar transportes
 
@@ -911,6 +941,7 @@ A Skill de planejamento continua responsável pela decisão de incluir atraçõe
 ---
 
 ## Histórico de versões
+- **1.60 — 27/12/2026:** formaliza os dados mínimos de planejamento para voos, hospedagem, transportes, ingressos/excursões, orçamento e decisões; separa estado da pesquisa, avaliação/decisão e contratação externa; esclarece que reservas não são requisito de completude nem de migração.
 - **1.59 — 21/12/2026:** estabelece regras de confiabilidade para avisos de viagem e números de emergência, distingue fatos de entrada de ações de preparação e evita checklists de segurança redundantes.
 
 - **1.58 — 21/12/2026:** alinha a Skill ao Contrato Editorial universal; explicita responsabilidade do planejamento, classificação de agrupamentos, alocação local/transversal, omissão segura e preservação dos estados.

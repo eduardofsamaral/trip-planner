@@ -282,6 +282,19 @@ Pesquisar especificamente as formas aceitas pela atração, sem inferir a partir
 
 Classificar cada forma como **confirmada**, **não confirmada** ou **não encontrada**. Se a fonte apenas disser “cartões aceitos”, não presumir bandeiras, débito/crédito ou contactless. Registrar data e fonte. Destacar quando a compra antecipada é obrigatória ou quando dinheiro pode ser necessário.
 
+
+### Dados mínimos de planejamento — ingressos e modalidades de visita
+
+Para cada atração incluída no roteiro, pesquisar e registrar, quando publicados:
+- tarifa vigente para visitante estrangeiro adulto e demais categorias pertinentes (estudante, criança, residente), com moeda e condições de elegibilidade;
+- fonte oficial, data da consulta, validade/data de atualização e eventual divergência entre portais oficiais;
+- horário de funcionamento, dias de fechamento, última entrada, sessões com horário marcado e restrições sazonais;
+- o que o ingresso inclui e o que exige tarifa adicional (tumbas especiais, interior de monumentos, áreas extras, transporte interno, fotografia ou serviços);
+- modalidade de acesso e visita (autônoma, guia, visita privada, excursão, shuttle, barco ou outro operador), com condições e limitações;
+- alternativas de compra/canais oficiais quando existirem, sem transformar isso em requisito de contratação.
+
+Diferenciar tarifa oficial publicada, preço observado em intermediário e estimativa. Se houver divergência ou ausência de tarifa oficial, registrar o valor de referência, a fonte, a divergência e a confiabilidade; não apresentar estimativa como tarifa oficial confirmada. A ficha e o orçamento devem permitir planejar a visita sem que ingresso, guia ou excursão tenham sido comprados ou reservados.
+
 ## 7. Fontes e confiabilidade
 
 Hierarquia preferida:

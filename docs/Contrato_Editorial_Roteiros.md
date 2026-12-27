@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 2.9  
+**Versão:** 3.0  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -431,9 +431,27 @@ Durante a migração:
 - preservar o texto válido, mesmo que sua posição mude;
 - remover duplicações somente quando a equivalência for comprovada;
 - não substituir fontes antigas por novas sem registrar a razão e a data;
-- não atualizar preços, horários, vistos ou segurança como parte automática da migração visual;
+- não atualizar preços, horários, vistos ou segurança como parte automática de uma migração exclusivamente visual; quando o escopo autorizado incluir pesquisa e atualização factual, consultar fontes atuais, registrar evidência, data e divergências, preservando a versão anterior no histórico;
 - não resolver contradições por inferência; registrar para revisão;
 - não alterar rota, agrupamento, datas, noites, orçamento ou estado sem autorização.
+
+
+### 6.1 Completude de planejamento não depende de reservas
+
+A migração deve preservar o conteúdo necessário para planejar, comparar e decidir. **Não exigir reserva, compra, emissão, pagamento ou contratação** de voos, hospedagens, transportes, ingressos, guias ou excursões para declarar uma unidade migrada ou um roteiro editorialmente completo.
+
+Para fins de migração e publicação, a unidade deve preservar, conforme aplicável:
+- voos: rotas, aeroportos, conexões, companhias/operadores, duração, faixas de preço, condições e alternativas;
+- hospedagem: regiões e propriedades candidatas, localização, vantagens, limitações, preços de referência e recomendação;
+- transportes: modalidades possíveis, duração porta a porta, custos estimados, condições e opção recomendada;
+- ingressos e excursões: atrações, tarifas publicadas, categorias de visitante, modalidades, operadores, inclusões/exclusões e condições;
+- orçamento: estimativas, faixas, premissas, escopo, moeda, inclusões/exclusões e contingência;
+- decisões: opções avaliadas, recomendação ou escolha aprovada, justificativa, evidências, trade-offs e decisões ainda em aberto.
+
+Separar três dimensões: (1) estado da pesquisa/evidência e sua atualidade; (2) estado da avaliação/recomendação/decisão; (3) eventual contratação externa, que só pode ser registrada quando declarada pelo usuário. Não inferir uma dimensão a partir de outra. “Recomendado” não significa “selecionado”; “selecionado” não significa “reservado”; ausência de reserva não significa ausência de pesquisa.
+
+O Publication Plan deve refletir a cobertura do conteúdo de planejamento, não a contratação de serviços. Uma unidade pode estar migrada com valores estimados, alternativas em avaliação ou reconfirmação futura, desde que essas condições estejam explícitas e rastreáveis. Uma lacuna só permanece pendente quando faltar conteúdo relevante, evidência necessária ou uma decisão que altere a interpretação — nunca apenas porque não existe reserva.
+
 
 ## 7. Validação obrigatória por roteiro
 
@@ -464,7 +482,7 @@ O fluxo aprovado para esta rodada é:
 4. Após aprovação do piloto, migrar os roteiros complexos (China, Japão e Coreia) e depois os demais em ondas por maturidade.
 5. Manter roteiros apenas desejados ou em avaliação em formato proporcional ao estágio; não fabricar conteúdo para fazê-los parecer completos.
 
-**Registro de versão:** 1.6 — formaliza a execução obrigatória das Skills e a evidência mínima exigida em Pull Requests, com gate automatizado de governança.
+**Registro de versão:** 1.7 — explicita que completude editorial e migração correspondem à paridade do conteúdo de planejamento, sem exigir reservas ou contratações.
 
 
 ## Governança dos testes e precedência do contrato editorial

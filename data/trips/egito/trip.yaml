@@ -623,6 +623,7 @@ records:
       scope: shared
       type: Place
       id: place:attraction:philae-temple
+
   - id: egypt-2027:budget:giza-plateau-admission
     type: BudgetItem
     label: Ingresso de visitante estrangeiro adulto — Necrópole de Gizé
