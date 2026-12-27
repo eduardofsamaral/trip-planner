@@ -117,7 +117,7 @@ A revisão de cada roteiro deve produzir dois controles verificáveis antes da i
 #### Contrato de indicadores
 
 - Indicator usa `_includes/components/indicator.html` para fatos estruturados de atrações, visitas e cards de domínio; não é componente universal para qualquer informação numérica.
-- A abertura usa exatamente quatro chips simples, sem card ou painel envolvendo o conjunto, na ordem Período → Noites → Hospedagens → Orçamento. Os valores são curtos (por exemplo, “13 noites”, “4 hospedagens” e “R$ 37.200–54.000 · casal”); o período mostra início e término. Os dados derivam da janela da viagem, dos grupos com pernoite e do registro canônico `trip_total`. Não repetir duração em dias, cidades-base ou origem/retorno nessa faixa. TripFact e FinancialIndicator não compõem a abertura; implementações legadas de TripFacts não devem ser renderizadas em paralelo ao novo resumo.
+- A abertura usa exatamente quatro chips simples, sem card ou painel envolvendo o conjunto, na ordem Período → Noites → Hospedagens → Orçamento. Os valores são curtos (por exemplo, “13 noites”, “4 hospedagens” e “R$ 37.200–54.000 · casal”); o período mostra início e término. Os dados derivam da janela da viagem, dos grupos com noite e do registro canônico `trip_total`. Não repetir duração em dias, cidades-base ou origem/retorno nessa faixa. TripFact e FinancialIndicator não compõem a abertura; implementações legadas de TripFacts não devem ser renderizadas em paralelo ao novo resumo.
 - BudgetCategory (`_includes/trip/budget-category.html`) apresenta a decomposição por categoria. Não usar Indicator nem FinancialIndicator para substituir esse componente.
 - Rótulo, valor, nota e ícone devem ser nós separados, com hierarquia acessível e aparência definida pelo contrato específico do componente e pelos tokens.
 - A síntese da abertura mantém somente os quatro chips definidos acima. Informações adicionais de percurso e orçamento detalhado permanecem nas seções próprias, sem duplicação na abertura.
@@ -188,7 +188,7 @@ No modelo editorial estruturado, `CityEditorial` pode registrar `profile`, `arri
 6. Transporte, operador, veículo, bagagem, segurança, condições de estrada/clima e contingências.
 7. Integração do circuito com a cidade-base de entrada e a de saída.
 
-A sequência não é uma lista obrigatória de seções vazias. Um circuito pode ter atrações, pernoites e transporte sem possuir bairros ou transporte local; uma cidade-base pode não precisar de excursões ou de uma seção própria de transporte local. O conteúdo deve refletir a natureza da visita e a maturidade da pesquisa.
+A sequência não é uma lista obrigatória de seções vazias. Um circuito pode ter atrações, noites e transporte sem possuir bairros ou transporte local; uma cidade-base pode não precisar de excursões ou de uma seção própria de transporte local. O conteúdo deve refletir a natureza da visita e a maturidade da pesquisa.
 
 ### 3.3 Conteúdo transversal
 
@@ -248,11 +248,11 @@ Este contrato continua governando semântica, alocação e conteúdo dos agrupam
 
 #### 3.5.3 Tipos de agrupamento e seus limites
 
-- **Cidade-base:** localidade com pernoite e função de apoio a visitas locais ou deslocamentos próximos.
-- **Circuito itinerante:** percurso contínuo com etapas sucessivas, deslocamentos e eventualmente pernoites, sem uma única cidade que funcione como base para todo o conjunto.
+- **Cidade-base:** localidade com noite e função de apoio a visitas locais ou deslocamentos próximos.
+- **Circuito itinerante:** percurso contínuo com etapas sucessivas, deslocamentos e eventualmente noites, sem uma única cidade que funcione como base para todo o conjunto.
 - **Agrupamento regional:** conjunto coerente de localidades/experiências sem uma cidade-base dominante; não deve ser artificialmente convertido em circuito ou cidade-base.
-- **Destino com pernoite independente:** recebe agrupamento próprio quando constituir etapa turística autônoma e relevante; pernoite meramente técnico não basta.
-- **Bate-volta:** destino visitado sem pernoite; pertence ao agrupamento da cidade-base de origem.
+- **Destino com noite independente:** recebe agrupamento próprio quando constituir etapa turística autônoma e relevante; noite meramente técnico não basta.
+- **Bate-volta:** destino visitado sem hospedagem; pertence ao agrupamento da cidade-base de origem.
 - **Parada de passagem:** visita vinculada a um trecho ou etapa de deslocamento; não recebe aba/agrupamento próprio sem autonomia turística justificada.
 - **Experiência transversal:** experiência realmente compartilhada por várias etapas ou sem vínculo operacional exclusivo com uma base; não duplicar fichas locais.
 
@@ -264,7 +264,7 @@ Cidade-base: manter a sequência funcional Perfil e logística → Atrações e 
 
 Circuito itinerante: organizar conforme a experiência real, contemplando quando aplicável função/logística, etapas e experiências, hospedagem durante o percurso, alimentação e transporte/condições operacionais. Não criar seções vazias para reproduzir a cidade-base.
 
-Agrupamento regional: definir a hierarquia a partir da geografia e da lógica da visita. Identificar claramente localidades, origem dos deslocamentos e pernoites, sem simular uma base inexistente.
+Agrupamento regional: definir a hierarquia a partir da geografia e da lógica da visita. Identificar claramente localidades, origem dos deslocamentos e noites, sem simular uma base inexistente.
 
 Atrações e experiências precedem Gastronomia. Pratos e experiências culinárias pertencem a Gastronomia; estabelecimentos pesquisados pertencem à subseção Restaurantes, quando houver seleção/informação operacional. “Bate-voltas e excursões” é o título canônico; a origem deve ser informada no conteúdo/dados, não no heading.
 
@@ -275,10 +275,10 @@ A localização é determinada pelo alcance operacional e pela decisão do viaja
 - entidade/atração específica → ficha da atração;
 - bate-volta → cidade-base de origem;
 - rotina, serviços, bairros, hospedagem ou transporte urbano → cidade-base;
-- etapa, pernoite, alimentação ou transporte próprio de travessia → circuito itinerante;
+- etapa, noite, alimentação ou transporte próprio de travessia → circuito itinerante;
 - conjunto de localidades sem base dominante → agrupamento regional;
 
-Quando um circuito itinerante conecta duas cidades-base, sua travessia não deve ser reclassificada como deslocamento interurbano simples. A comparação de operador, veículo, etapas, pernoites e condições operacionais permanece no painel do circuito. O `TransportSummary` pode sintetizar a travessia na sequência principal, mas a ficha detalhada não deve ser duplicada em “Deslocamentos entre cidades-base”, que reúne somente ligações interurbanas entre bases.
+Quando um circuito itinerante conecta duas cidades-base, sua travessia não deve ser reclassificada como deslocamento interurbano simples. A comparação de operador, veículo, etapas, noites e condições operacionais permanece no painel do circuito. O `TransportSummary` pode sintetizar a travessia na sequência principal, mas a ficha detalhada não deve ser duplicada em “Deslocamentos entre cidades-base”, que reúne somente ligações interurbanas entre bases.
 - comparação que atravessa bases/etapas ou requisito comum a toda a viagem → planejamento transversal;
 - sequência geográfica, calendário e execução porta a porta → Planejamento da viagem;
 - consolidação de custos → Orçamento;
@@ -341,7 +341,7 @@ O contrato só é generalizado quando um roteiro novo, com agrupamentos diferent
 ### 4.2 Bate-voltas e excursões
 
 - Manter a análise junto à cidade-base de origem.
-- Apresentar duração porta a porta, frequência, conexões, custo, esforço, tempo útil no destino e alternativa com pernoite quando pertinente.
+- Apresentar duração porta a porta, frequência, conexões, custo, esforço, tempo útil no destino e alternativa com noite quando pertinente.
 - Comparações de transporte devem estar dentro da excursão ou do trecho ao qual pertencem. Não deslocar uma comparação para uma seção global desconectada do contexto.
 - Distinguir bate-volta, excursão longa, parada de passagem e extensão opcional.
 
@@ -537,4 +537,4 @@ Para circuitos itinerantes, a descrição deve apresentar a experiência da trav
 
 A autoridade do dado é o campo efetivamente consumido pelo renderer. No fluxo `trip/visit-group-chapter.html type="city"` → `trip/city-chapter.html` → `components/chapter-header.html`, o texto exibido é obtido de `page.bases[].role`, repassado como `description`. Um parâmetro `description` enviado à chamada externa de cidade não altera o cabeçalho se o include intermediário não o encaminhar. Em circuitos, usar o `description` encaminhado ao `chapter-header.html`.
 
-A regra abrange todos os 16 roteiros existentes e novos roteiros. Conexões técnicas sem visita ou pernoite turístico são exceção e podem ser descritas pela função operacional, sem serem apresentadas como destinos.
+A regra abrange todos os 16 roteiros existentes e novos roteiros. Conexões técnicas sem visita ou noite turístico são exceção e podem ser descritas pela função operacional, sem serem apresentadas como destinos.
