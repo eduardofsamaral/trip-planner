@@ -65,6 +65,19 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".food-card")).toHaveCount(1);
   await expect(page.locator(".restaurant-card")).toHaveCount(1);
   await expect(page.locator(".stay-card")).toHaveCount(7);
+  for (const candidate of [
+    "Steigenberger El Tahrir — Cairo inicial",
+    "Hapi Hotel — Aswan",
+    "Basma Hotel Aswan",
+    "Aracan Eatabe Luxor Hotel",
+    "Iberotel Luxor Hotel",
+    "Steigenberger El Tahrir — Cairo final",
+  ]) {
+    await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: candidate })).toHaveCount(1);
+  }
+  await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Hapi Hotel — Aswan" })).toContainText("Alternativa econômica e central");
+  await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Basma Hotel Aswan" })).toContainText("Alternativa de conforto e paisagem");
+  await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Aracan Eatabe Luxor Hotel" })).toContainText("forte adequação territorial");
   await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(9);
   await expect(page.getByTestId("editorial-card-FoodEditorial")).toHaveCount(1);
   await expect(page.getByTestId("editorial-card-RestaurantEditorial")).toHaveCount(1);
