@@ -378,7 +378,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   height: clamp(220px, 30vw, 560px);
   max-height: none;
   object-fit: cover;
-  border-radius: 0;
+  border-radius: inherit;
 }
 .experience-card--image-first > .experience-card__photo--wide figcaption {
   margin: 0;
