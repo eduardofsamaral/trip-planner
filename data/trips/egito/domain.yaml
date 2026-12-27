@@ -836,4 +836,85 @@ records:
       exato 23/02/2027–09/03/2027, nem demonstram proteção de conexão,
       bagagem despachada ou emissão única. Não tratar como cotação ou voo
       disponível para as datas do roteiro.
+  - id: egypt-2027:evidence:hotel-price-snapshot-dec-15-2026
+    type: Evidence
+    claim: >-
+      O inventário editorial legado preserva um snapshot de tarifas para dois
+      adultos e um quarto: Steigenberger El Tahrir US$ 676/5 noites no Cairo
+      inicial e US$ 162/1 noite no Cairo final; Hapi Hotel US$ 223/4 noites;
+      Basma Hotel US$ 680/4 noites; Aracan Eatabe US$ 262/3 noites; Iberotel
+      Luxor US$ 393/3 noites. São valores observados em canais diferentes,
+      com condições, categorias e inclusão de taxas não uniformes.
+    status: needs_reconfirmation
+    certainty: estimate
+    sources:
+      - https://helloaxel.com/en/hotels/aswan/hapi-hotel-1068062
+      - https://helloaxel.com/en/hotels/aswan/basma-hotel-aswan-1042380
+      - https://helloaxel.com/en/hotels/luxor/aracan-eatabe-luxor-hotel-1218706
+      - https://helloaxel.com/en/hotels/luxor/iberotel-luxor-hotel-1044239
+    notes: >-
+      Snapshot legado consultado em 15/12/2026. A fonte direta recuperável das
+      tarifas do Cairo não está identificada no inventário. Não somar canais
+      como uma proposta única nem tratar valores como disponibilidade atual.
+      Reabrir preços, categoria, banheiro privativo, impostos, cancelamento
+      e condições para as datas finais antes de recomendar elegibilidade.
 
+  - id: egypt-2027:stay:steigenberger-el-tahrir-initial
+    type: Stay
+    name: Steigenberger El Tahrir
+    place: { scope: shared, type: Place, id: place:city:cairo-giza }
+    stay_type: hotel
+    price: 676
+    currency: USD
+    certainty: estimate
+    priority: alternative
+
+  - id: egypt-2027:stay:hapi-hotel
+    type: Stay
+    name: Hapi Hotel
+    place: { scope: shared, type: Place, id: place:city:aswan }
+    stay_type: hotel
+    price: 223
+    currency: USD
+    certainty: estimate
+    priority: alternative
+
+  - id: egypt-2027:stay:basma-hotel-aswan
+    type: Stay
+    name: Basma Hotel Aswan
+    place: { scope: shared, type: Place, id: place:city:aswan }
+    stay_type: hotel
+    price: 680
+    currency: USD
+    certainty: estimate
+    priority: lower_fit
+
+  - id: egypt-2027:stay:aracan-eatabe-luxor
+    type: Stay
+    name: Aracan Eatabe Luxor Hotel
+    place: { scope: shared, type: Place, id: place:city:luxor }
+    stay_type: hotel
+    price: 262
+    currency: USD
+    certainty: estimate
+    priority: recommended
+
+  - id: egypt-2027:stay:iberotel-luxor
+    type: Stay
+    name: Iberotel Luxor Hotel
+    place: { scope: shared, type: Place, id: place:city:luxor }
+    stay_type: hotel
+    price: 393
+    currency: USD
+    certainty: estimate
+    priority: alternative
+
+  - id: egypt-2027:stay:steigenberger-el-tahrir-final
+    type: Stay
+    name: Steigenberger El Tahrir
+    place: { scope: shared, type: Place, id: place:city:cairo-giza }
+    stay_type: hotel
+    price: 162
+    currency: USD
+    certainty: estimate
+    priority: alternative
