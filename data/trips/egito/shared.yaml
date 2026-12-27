@@ -64,6 +64,24 @@ records:
       scope: shared
       type: Place
       id: place:city:cairo-giza
+  - id: place:attraction:giza-plateau
+    type: Place
+    name: Planalto de Gizé
+    place_type: attraction
+    country_code: EG
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:cairo-giza
+  - id: place:attraction:great-sphinx
+    type: Place
+    name: Grande Esfinge de Gizé
+    place_type: attraction
+    country_code: EG
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:cairo-giza
   - id: place:attraction:grand-egyptian-museum
     type: Place
     name: Grande Museu Egípcio
