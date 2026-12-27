@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
@@ -55,4 +56,35 @@ describe("Egypt typed editorial aggregate", () => {
     expect(publication.coverage.uncomposedEditorialBlocks).toHaveLength(5);
     expect(publication.coverage.editorialRecordCount).toBe(3);
   });
+  it("reports PUBLIC-01 as partially structured, not fully structured", () => {
+    const traceability = JSON.parse(read("data/trips/egito/editorial-traceability.json")) as {
+      source: { sha256: string };
+      records: Array<{ source_block: number; publication: { eligible: boolean } }>;
+      coverage: {
+        selected_public_blocks: number;
+        fully_structured_public_blocks: number[];
+        partially_structured_public_blocks: number[];
+        unstructured_public_blocks: number[];
+        structured_editorial_record_count: number;
+        internal_content_included: boolean;
+        publication_status: string;
+        publication_eligible: boolean;
+      };
+    };
+    const source = read("trips/egito.md");
+    expect(traceability.source.sha256).toBe(createHash("sha256").update(source, "utf8").digest("hex"));
+    expect(traceability.coverage).toMatchObject({
+      selected_public_blocks: 5,
+      fully_structured_public_blocks: [],
+      partially_structured_public_blocks: [1],
+      unstructured_public_blocks: [2, 3, 4, 5],
+      structured_editorial_record_count: 3,
+      internal_content_included: false,
+      publication_status: "partial",
+      publication_eligible: false,
+    });
+    expect(traceability.records).toHaveLength(3);
+    expect(traceability.records.every((record) => record.source_block === 1 && record.publication.eligible === false)).toBe(true);
+  });
+
 });
