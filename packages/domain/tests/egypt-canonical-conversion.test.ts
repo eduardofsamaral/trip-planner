@@ -43,5 +43,8 @@ describe("Egypt canonical source conversion", () => {
     expect(report.source_sha256).toBe(artifacts.sourceSha);
     expect(report.editorial_body.output_file).toBe("editorial-source.md");
     expect(report.summary.publication_markers).toBeGreaterThan(0);
+    expect(report.field_provenance.length).toBeGreaterThan(0);
+    expect(report.field_provenance.some((item: { source_pointer: string }) => item.source_pointer.startsWith("/days/"))).toBe(true);
+    expect(report.field_provenance.some((item: { source_pointer: string }) => item.source_pointer.startsWith("/facts/"))).toBe(true);
   });
 });
