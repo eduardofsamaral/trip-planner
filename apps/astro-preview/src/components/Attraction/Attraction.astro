@@ -30,7 +30,8 @@ const referencedCosts = Array.isArray(accessAndCost.cost_refs)
   : [];
 const formatPrice = (budget: Record<string, any>) => {
   if (typeof budget.amount_min !== "number" || typeof budget.amount_max !== "number") return "Valor não informado";
-  const currency = budget.currency ?? "EGP";
+  if (typeof budget.currency !== "string" || !budget.currency) return "Valor não informado";
+  const currency = budget.currency;
   const format = (amount: number) => new Intl.NumberFormat("pt-BR", { style: "currency", currency, maximumFractionDigits: 0 }).format(amount);
   const amount = budget.amount_min === budget.amount_max ? format(budget.amount_min) : `${format(budget.amount_min)}–${format(budget.amount_max)}`;
   const scope = budget.cost_scope === "per_person" ? "por pessoa" : budget.cost_scope === "per_group" ? "por grupo" : "";
