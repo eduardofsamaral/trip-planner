@@ -159,7 +159,7 @@ export function composePublicationDocument(
   stage: PublicationStage,
 ): PublicationDocument {
   const issues: PublicationCompositionIssue[] = [];
-  const manifest = dataset.manifest as DomainDataset["manifest"] & Record<string, unknown>;
+  const manifest = dataset.manifest;
   const siteVisibility = manifest.site_visibility === "withheld" ? "withheld" : "public";
   const empty: Omit<PublicationDocument, "status" | "issues"> = {
     trip: {
