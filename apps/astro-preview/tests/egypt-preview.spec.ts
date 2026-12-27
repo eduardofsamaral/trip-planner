@@ -48,7 +48,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(summaryChips.nth(1).locator(".atlas-chip__icon")).toHaveAttribute("src", /moon\.svg$/);
   await expect(summaryChips.nth(2)).toHaveText("4 hospedagens");
   await expect(summaryChips.nth(2).locator(".atlas-chip__icon")).toHaveAttribute("src", /bed\.svg$/);
-  await expect(summaryChips.nth(3)).toContainText("Não consolidado · 2 pessoas");
+  await expect(summaryChips.nth(3)).toContainText("R$ 37.222–53.832 · 2 pessoas");
   await expect(summaryChips.nth(3).locator(".atlas-chip__icon")).toHaveAttribute("src", /price-tag\.svg$/);
   await expect(page.locator(".trip-summary-chips .atlas-chip__label")).toHaveCount(0);
   await expect(page.locator(".trip-hero .trip-fact, .trip-hero .financial-indicator, .trip-hero .trip-facts")).toHaveCount(0);
@@ -145,15 +145,15 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(cityNames.every((name) => name.trim().length > 0)).toBe(true);
   await expect(page.locator(".city-editorial-context p")).toHaveCount(3);
   const budgetSummary = page.getByTestId("trip-budget-summary");
-  await expect(budgetSummary).toHaveAttribute("data-budget-status", "incomplete");
-  await expect(page.getByTestId("trip-budget-summary-total")).toHaveText("Não consolidado");
-  await expect(budgetSummary).toContainText("Orçamento · 2 pessoas · estimativa preliminar");
+  await expect(budgetSummary).toHaveAttribute("data-budget-status", "complete");
+  await expect(page.getByTestId("trip-budget-summary-total")).toContainText("37.222");
+  await expect(budgetSummary).toContainText("Orçamento · 2 pessoas · estimativa consolidada");
   await expect(page.getByTestId("budget-category-summary")).toHaveCount(9);
   await expect(page.locator('[data-budget-category="attractions"]')).toContainText("1.749");
   await expect(page.locator('[data-budget-category="visas"]')).toContainText("339");
-  await expect(page.locator('[data-budget-category="international_airfare"]')).toContainText("A cotar");
-  await expect(page.locator('[data-budget-category="accommodation"]')).toContainText("A cotar");
-  await expect(page.locator('[data-budget-category="internal_transport"]')).toContainText("A cotar");
+  await expect(page.locator('[data-budget-category="international_airfare"]')).toContainText("14.000");
+  await expect(page.locator('[data-budget-category="accommodation"]')).toContainText("5.900");
+  await expect(page.locator('[data-budget-category="internal_transport"]')).toContainText("4.500");
 
 
   await expect(page.getByRole("heading", { name: "Atrações e experiências" }).first()).toBeVisible();
