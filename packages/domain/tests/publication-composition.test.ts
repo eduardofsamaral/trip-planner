@@ -121,7 +121,7 @@ describe("composePublicationDocument", () => {
     const read = (name: string) => readFileSync(fileURLToPath(new URL(`data/trips/egito/${name}`, root)), "utf8");
     const loaded = loadTripDataset({
       manifestYaml: read("manifest.yaml"),
-      sharedAggregateYamls: [read("shared.yaml")],
+      sharedAggregateYamls: [read("shared.yaml"), read("shared-editorial.yaml")],
       aggregateYamls: [read("trip.yaml")],
     });
     expect(loaded.issues.filter((issue) => issue.severity === "blocking")).toEqual([]);
