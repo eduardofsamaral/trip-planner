@@ -1,11 +1,6 @@
 schema_version: 0.1.0
 trip_id: morocco-2027
 records:
-  - id: morocco-2027:food-experience:cha-marroquino-de-hortela
-    type: FoodExperience
-    name: Chá marroquino de hortelã
-    description: "Bebida associada à hospitalidade e ao convívio; a doçura e a forma de servir variam. Atay b’nana: chá verde (frequentemente gunpowder), folhas de hortelã, água e açúcar; proporções variam por casa e região. A infusão é servida quente, frequentemente vertida de certa altura para formar espuma; o sabor é herbal, adstringente e muitas vezes doce."
-    meal_period: any
   - id: morocco-2027:food-experience:tajine
     type: FoodExperience
     name: Tajine
@@ -14,4 +9,9 @@ records:
       - scope: trip
         type: Restaurant
         id: morocco-2027:restaurant:restaurant-argana
+    meal_period: any
+  - id: morocco-2027:food-experience:cha-marroquino-de-hortela
+    type: FoodExperience
+    name: Chá marroquino de hortelã
+    description: "Bebida associada à hospitalidade e ao convívio; a doçura e a forma de servir variam. Atay b’nana: chá verde (frequentemente gunpowder), folhas de hortelã, água e açúcar; proporções variam por casa e região. A infusão é servida quente, frequentemente vertida de certa altura para formar espuma; o sabor é herbal, adstringente e muitas vezes doce."
     meal_period: any

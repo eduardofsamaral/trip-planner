@@ -40,6 +40,22 @@ records:
     activity_type: attraction
     certainty: suggestion
     notes: "Modalidade indicada: transfer local e barco para philae."
+  - id: egypt-2027:excursion:abu-simbel
+    type: Excursion
+    title: Abu Simbel
+    departure_base:
+      scope: shared
+      type: Place
+      id: place:city:aswan
+    destinations:
+      - scope: shared
+        type: Place
+        id: place:attraction:abu-simbel
+    transport_mode: bus
+    overnight_count: 0
+    certainty: estimate
+    exception_code: F04
+    exception_justification: "Exceção F04 aprovada: excursão compartilhada desde Aswan, com retorno à mesma base e sem pernoite. A fonte informa cerca de 10 horas totais, sem decomposição confiável por sentido."
   - id: egypt-2027:activity:day-10
     type: Activity
     title: Dia flexível em Aswan
@@ -73,19 +89,3 @@ records:
     title: Chegada a Recife
     activity_type: transfer
     certainty: suggestion
-  - id: egypt-2027:excursion:abu-simbel
-    type: Excursion
-    title: Abu Simbel
-    departure_base:
-      scope: shared
-      type: Place
-      id: place:city:aswan
-    destinations:
-      - scope: shared
-        type: Place
-        id: place:attraction:abu-simbel
-    transport_mode: bus
-    overnight_count: 0
-    certainty: estimate
-    exception_code: F04
-    exception_justification: "Exceção F04 aprovada: excursão compartilhada desde Aswan, com retorno à mesma base e sem pernoite. A fonte informa cerca de 10 horas totais, sem decomposição confiável por sentido."

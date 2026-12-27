@@ -10,57 +10,15 @@ records:
     cost_scope: per_group
     certainty: estimate
     category: trip_total
-  - id: egypt-2027:budget:abu-simbel-admission
+  - id: egypt-2027:budget:trip-total
     type: BudgetItem
-    label: Abu Simbel · ingresso padrão · adulto estrangeiro
-    amount_min: 822
-    amount_max: 822
-    currency: EGP
-    cost_scope: per_person
-    certainty: fact
-    category: attraction_admission
-    related_entity:
-      scope: shared
-      type: Place
-      id: place:attraction:abu-simbel
-    evidence_refs:
-      - scope: trip
-        type: Evidence
-        id: egypt-2027:evidence:abu-simbel-admission
-  - id: egypt-2027:budget:cairo-citadel-admission
-    type: BudgetItem
-    label: Cidadela do Cairo · entrada de área · adulto estrangeiro
-    amount_min: 550
-    amount_max: 550
-    currency: EGP
-    cost_scope: per_person
-    certainty: fact
-    category: attraction_admission
-    related_entity:
-      scope: shared
-      type: Place
-      id: place:attraction:cairo-citadel
-    evidence_refs:
-      - scope: trip
-        type: Evidence
-        id: egypt-2027:evidence:cairo-citadel-admission-hours
-  - id: egypt-2027:budget:gem-admission
-    type: BudgetItem
-    label: Grande Museu Egípcio · adulto estrangeiro (referência)
-    amount_min: 1830
-    amount_max: 1830
-    currency: EGP
-    cost_scope: per_person
+    label: Orçamento total estimado para duas pessoas (inclui contingência de 10%)
+    amount_min: 37200
+    amount_max: 54000
+    currency: BRL
+    cost_scope: per_group
     certainty: estimate
-    category: attraction_admission
-    related_entity:
-      scope: shared
-      type: Place
-      id: place:attraction:grand-egyptian-museum
-    evidence_refs:
-      - scope: trip
-        type: Evidence
-        id: egypt-2027:evidence:gem-admission
+    category: trip_total
   - id: egypt-2027:budget:giza-general-admission
     type: BudgetItem
     label: Entrada geral no Planalto de Gizé · adulto estrangeiro
@@ -78,20 +36,6 @@ records:
       - scope: trip
         type: Evidence
         id: egypt-2027:evidence:giza-plateau-admission
-  - id: egypt-2027:budget:giza-plateau-admission
-    type: BudgetItem
-    label: Ingresso de visitante estrangeiro adulto — Necrópole de Gizé
-    amount_min: 700
-    amount_max: 700
-    currency: EGP
-    cost_scope: per_person
-    quantity: 2
-    certainty: estimate
-    category: attraction_admission
-    evidence_refs:
-      - scope: trip
-        type: Evidence
-        id: egypt-2027:evidence:official-monuments-ticket-tariffs-2026
   - id: egypt-2027:budget:great-pyramid-khufu-interior
     type: BudgetItem
     label: Adicional opcional · interior da Pirâmide de Quéops
@@ -109,91 +53,26 @@ records:
       - scope: trip
         type: Evidence
         id: egypt-2027:evidence:giza-plateau-admission
-  - id: egypt-2027:budget:hatshepsut-temple-admission
+  - id: egypt-2027:budget:gem-admission
     type: BudgetItem
-    label: Templo de Hatshepsut · adulto estrangeiro (checkout oficial)
-    amount_min: 440
-    amount_max: 440
+    label: Grande Museu Egípcio · adulto estrangeiro (referência)
+    amount_min: 1830
+    amount_max: 1830
     currency: EGP
     cost_scope: per_person
-    certainty: fact
-    category: attraction_admission
-    related_entity:
-      scope: shared
-      type: Place
-      id: place:attraction:hatshepsut-temple
-    evidence_refs:
-      - scope: trip
-        type: Evidence
-        id: egypt-2027:evidence:hatshepsut-admission-hours
-  - id: egypt-2027:budget:karnak-admission
-    type: BudgetItem
-    label: Templo de Karnak · ingresso geral · adulto estrangeiro
-    amount_min: 600
-    amount_max: 600
-    currency: EGP
-    cost_scope: per_person
-    certainty: fact
-    category: attraction_admission
-    related_entity:
-      scope: shared
-      type: Place
-      id: place:attraction:karnak-temple
-    evidence_refs:
-      - scope: trip
-        type: Evidence
-        id: egypt-2027:evidence:karnak-admission-hours
-  - id: egypt-2027:budget:khufu-pyramid-admission
-    type: BudgetItem
-    label: Adicional de visitante estrangeiro adulto — interior da Pirâmide de Quéops
-    amount_min: 1000
-    amount_max: 1000
-    currency: EGP
-    cost_scope: per_person
-    quantity: 2
     certainty: estimate
-    category: optional_attraction_admission
-    evidence_refs:
-      - scope: trip
-        type: Evidence
-        id: egypt-2027:evidence:official-monuments-ticket-tariffs-2026
-  - id: egypt-2027:budget:luxor-temple-admission
-    type: BudgetItem
-    label: Templo de Luxor · adulto estrangeiro
-    amount_min: 500
-    amount_max: 500
-    currency: EGP
-    cost_scope: per_person
-    certainty: fact
     category: attraction_admission
     related_entity:
       scope: shared
       type: Place
-      id: place:attraction:luxor-temple
+      id: place:attraction:grand-egyptian-museum
     evidence_refs:
       - scope: trip
         type: Evidence
-        id: egypt-2027:evidence:luxor-temple-admission-hours
-  - id: egypt-2027:budget:memphis-admission
+        id: egypt-2027:evidence:gem-admission
+  - id: egypt-2027:budget:cairo-citadel-admission
     type: BudgetItem
-    label: Mênfis · adulto estrangeiro
-    amount_min: 200
-    amount_max: 200
-    currency: EGP
-    cost_scope: per_person
-    certainty: fact
-    category: attraction_admission
-    related_entity:
-      scope: shared
-      type: Place
-      id: place:attraction:memphis-mit-rahina
-    evidence_refs:
-      - scope: trip
-        type: Evidence
-        id: egypt-2027:evidence:memphis-admission-hours
-  - id: egypt-2027:budget:philae-admission
-    type: BudgetItem
-    label: Templo de Philae · adulto estrangeiro
+    label: Cidadela do Cairo · entrada de área · adulto estrangeiro
     amount_min: 550
     amount_max: 550
     currency: EGP
@@ -203,25 +82,11 @@ records:
     related_entity:
       scope: shared
       type: Place
-      id: place:attraction:philae-temple
+      id: place:attraction:cairo-citadel
     evidence_refs:
       - scope: trip
         type: Evidence
-        id: egypt-2027:evidence:philae-admission-hours
-  - id: egypt-2027:budget:saqqara-combined-admission
-    type: BudgetItem
-    label: Ingresso abrangente de visitante estrangeiro adulto — Saqqara e Museu Imhotep
-    amount_min: 1400
-    amount_max: 1400
-    currency: EGP
-    cost_scope: per_person
-    quantity: 2
-    certainty: estimate
-    category: attraction_admission
-    evidence_refs:
-      - scope: trip
-        type: Evidence
-        id: egypt-2027:evidence:official-monuments-ticket-tariffs-2026
+        id: egypt-2027:evidence:cairo-citadel-admission-hours
   - id: egypt-2027:budget:saqqara-general-admission
     type: BudgetItem
     label: Saqqara · entrada geral · adulto estrangeiro
@@ -256,29 +121,91 @@ records:
       - scope: trip
         type: Evidence
         id: egypt-2027:evidence:saqqara-admission
-  - id: egypt-2027:budget:trip-total
+  - id: egypt-2027:budget:memphis-admission
     type: BudgetItem
-    label: Orçamento total estimado para duas pessoas (inclui contingência de 10%)
-    amount_min: 37200
-    amount_max: 54000
-    currency: BRL
-    cost_scope: per_group
-    certainty: estimate
-    category: trip_total
-  - id: egypt-2027:budget:valley-of-kings-admission
-    type: BudgetItem
-    label: Ingresso de visitante estrangeiro adulto — Vale dos Reis
-    amount_min: 750
-    amount_max: 750
+    label: Mênfis · adulto estrangeiro
+    amount_min: 200
+    amount_max: 200
     currency: EGP
     cost_scope: per_person
-    quantity: 2
-    certainty: estimate
+    certainty: fact
     category: attraction_admission
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:attraction:memphis-mit-rahina
     evidence_refs:
       - scope: trip
         type: Evidence
-        id: egypt-2027:evidence:official-monuments-ticket-tariffs-2026
+        id: egypt-2027:evidence:memphis-admission-hours
+  - id: egypt-2027:budget:philae-admission
+    type: BudgetItem
+    label: Templo de Philae · adulto estrangeiro
+    amount_min: 550
+    amount_max: 550
+    currency: EGP
+    cost_scope: per_person
+    certainty: fact
+    category: attraction_admission
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:attraction:philae-temple
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:philae-admission-hours
+  - id: egypt-2027:budget:abu-simbel-admission
+    type: BudgetItem
+    label: Abu Simbel · ingresso padrão · adulto estrangeiro
+    amount_min: 822
+    amount_max: 822
+    currency: EGP
+    cost_scope: per_person
+    certainty: fact
+    category: attraction_admission
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:attraction:abu-simbel
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:abu-simbel-admission
+  - id: egypt-2027:budget:karnak-admission
+    type: BudgetItem
+    label: Templo de Karnak · ingresso geral · adulto estrangeiro
+    amount_min: 600
+    amount_max: 600
+    currency: EGP
+    cost_scope: per_person
+    certainty: fact
+    category: attraction_admission
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:attraction:karnak-temple
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:karnak-admission-hours
+  - id: egypt-2027:budget:luxor-temple-admission
+    type: BudgetItem
+    label: Templo de Luxor · adulto estrangeiro
+    amount_min: 500
+    amount_max: 500
+    currency: EGP
+    cost_scope: per_person
+    certainty: fact
+    category: attraction_admission
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:attraction:luxor-temple
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:luxor-temple-admission-hours
   - id: egypt-2027:budget:valley-of-the-kings-admission
     type: BudgetItem
     label: Vale dos Reis · ingresso geral (três tumbas) · adulto estrangeiro
@@ -296,3 +223,76 @@ records:
       - scope: trip
         type: Evidence
         id: egypt-2027:evidence:valley-of-the-kings-admission-hours
+  - id: egypt-2027:budget:hatshepsut-temple-admission
+    type: BudgetItem
+    label: Templo de Hatshepsut · adulto estrangeiro (checkout oficial)
+    amount_min: 440
+    amount_max: 440
+    currency: EGP
+    cost_scope: per_person
+    certainty: fact
+    category: attraction_admission
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:attraction:hatshepsut-temple
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:hatshepsut-admission-hours
+  - id: egypt-2027:budget:giza-plateau-admission
+    type: BudgetItem
+    label: Ingresso de visitante estrangeiro adulto — Necrópole de Gizé
+    amount_min: 700
+    amount_max: 700
+    currency: EGP
+    cost_scope: per_person
+    quantity: 2
+    certainty: estimate
+    category: attraction_admission
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:official-monuments-ticket-tariffs-2026
+  - id: egypt-2027:budget:khufu-pyramid-admission
+    type: BudgetItem
+    label: Adicional de visitante estrangeiro adulto — interior da Pirâmide de Quéops
+    amount_min: 1000
+    amount_max: 1000
+    currency: EGP
+    cost_scope: per_person
+    quantity: 2
+    certainty: estimate
+    category: optional_attraction_admission
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:official-monuments-ticket-tariffs-2026
+  - id: egypt-2027:budget:saqqara-combined-admission
+    type: BudgetItem
+    label: Ingresso abrangente de visitante estrangeiro adulto — Saqqara e Museu Imhotep
+    amount_min: 1400
+    amount_max: 1400
+    currency: EGP
+    cost_scope: per_person
+    quantity: 2
+    certainty: estimate
+    category: attraction_admission
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:official-monuments-ticket-tariffs-2026
+  - id: egypt-2027:budget:valley-of-kings-admission
+    type: BudgetItem
+    label: Ingresso de visitante estrangeiro adulto — Vale dos Reis
+    amount_min: 750
+    amount_max: 750
+    currency: EGP
+    cost_scope: per_person
+    quantity: 2
+    certainty: estimate
+    category: attraction_admission
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:official-monuments-ticket-tariffs-2026

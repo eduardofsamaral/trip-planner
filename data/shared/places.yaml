@@ -1,23 +1,14 @@
 schema_version: 0.1.0
 records:
-  - id: place:airport:casablanca-mohammed-v
+  - id: place:city:recife
     type: Place
-    name: Aeroporto Mohammed V (CMN)
-    place_type: airport
-    country_code: MA
+    name: Recife
+    place_type: city
+    country_code: BR
     parent:
       scope: shared
       type: Place
-      id: place:city:casablanca
-  - id: place:airport:marrakech-menara
-    type: Place
-    name: Aeroporto Marrakech-Menara (RAK)
-    place_type: airport
-    country_code: MA
-    parent:
-      scope: shared
-      type: Place
-      id: place:city:marrakech
+      id: place:country:brazil
   - id: place:airport:rec
     type: Place
     name: Aeroporto Internacional do Recife/Guararapes (REC)
@@ -27,75 +18,54 @@ records:
       scope: shared
       type: Place
       id: place:city:recife
-  - id: place:attraction:abu-simbel
+  - id: place:city:cairo-giza
     type: Place
-    name: Abu Simbel
-    place_type: attraction
+    name: Cairo/Gizé
+    place_type: city
     coordinates:
-      latitude: 22.3372
-      longitude: 31.6258
+      latitude: 29.9792
+      longitude: 31.1342
     country_code: EG
     parent:
       scope: shared
       type: Place
       id: place:country:egypt
-  - id: place:attraction:arquitetura-art-deco-e-centro-historico
+  - id: place:city:aswan
     type: Place
-    name: Arquitetura Art Déco e centro histórico
-    place_type: attraction
-    country_code: MA
+    name: Aswan
+    place_type: city
+    coordinates:
+      latitude: 24.0889
+      longitude: 32.8998
+    country_code: EG
     parent:
       scope: shared
       type: Place
-      id: place:city:casablanca
-  - id: place:attraction:cairo-citadel
+      id: place:country:egypt
+  - id: place:city:luxor
     type: Place
-    name: Cidadela do Cairo (Salah al-Din)
+    name: Luxor
+    place_type: city
+    coordinates:
+      latitude: 25.6872
+      longitude: 32.6396
+    country_code: EG
+    parent:
+      scope: shared
+      type: Place
+      id: place:country:egypt
+  - id: place:attraction:pyramids-giza
+    type: Place
+    name: Pirâmides de Gizé
     place_type: attraction
     country_code: EG
     parent:
       scope: shared
       type: Place
       id: place:city:cairo-giza
-  - id: place:attraction:chellah-sitio-arqueologico-de-rabat
-    type: Place
-    name: Chellah — sítio arqueológico de Rabat
-    place_type: attraction
-    country_code: MA
-    parent:
-      scope: shared
-      type: Place
-      id: place:city:rabat
-  - id: place:attraction:curtumes-chouara
-    type: Place
-    name: Curtumes Chouara
-    place_type: attraction
-    country_code: MA
-    parent:
-      scope: shared
-      type: Place
-      id: place:city:fez
-  - id: place:attraction:dunas-de-erg-chebbi
-    type: Place
-    name: Dunas de Erg Chebbi
-    place_type: attraction
-    country_code: MA
-    parent:
-      scope: shared
-      type: Place
-      id: place:city:merzouga
   - id: place:attraction:giza-plateau
     type: Place
     name: Planalto de Gizé
-    place_type: attraction
-    country_code: EG
-    parent:
-      scope: shared
-      type: Place
-      id: place:city:cairo-giza
-  - id: place:attraction:grand-egyptian-museum
-    type: Place
-    name: Grande Museu Egípcio
     place_type: attraction
     country_code: EG
     parent:
@@ -111,24 +81,15 @@ records:
       scope: shared
       type: Place
       id: place:city:cairo-giza
-  - id: place:attraction:hatshepsut-temple
+  - id: place:attraction:grand-egyptian-museum
     type: Place
-    name: Templo de Hatshepsut
+    name: Grande Museu Egípcio
     place_type: attraction
     country_code: EG
     parent:
       scope: shared
       type: Place
-      id: place:city:luxor
-  - id: place:attraction:jardim-majorelle
-    type: Place
-    name: Jardim Majorelle
-    place_type: attraction
-    country_code: MA
-    parent:
-      scope: shared
-      type: Place
-      id: place:city:marrakech
+      id: place:city:cairo-giza
   - id: place:attraction:karnak-temple
     type: Place
     name: Templo de Karnak
@@ -138,114 +99,18 @@ records:
       scope: shared
       type: Place
       id: place:city:luxor
-  - id: place:attraction:kasbah-dos-oudaias
+  - id: place:attraction:abu-simbel
     type: Place
-    name: Kasbah dos Oudaias
+    name: Abu Simbel
     place_type: attraction
-    country_code: MA
-    parent:
-      scope: shared
-      type: Place
-      id: place:city:rabat
-  - id: place:attraction:luxor-temple
-    type: Place
-    name: Templo de Luxor
-    place_type: attraction
-    country_code: EG
-    parent:
-      scope: shared
-      type: Place
-      id: place:city:luxor
-  - id: place:attraction:madraca-al-attarine
-    type: Place
-    name: Madraça Al-Attarine
-    place_type: attraction
-    country_code: MA
-    parent:
-      scope: shared
-      type: Place
-      id: place:city:fez
-  - id: place:attraction:madraca-ben-youssef
-    type: Place
-    name: Madraça Ben Youssef
-    place_type: attraction
-    country_code: MA
-    parent:
-      scope: shared
-      type: Place
-      id: place:city:marrakech
-  - id: place:attraction:madraca-bou-inania
-    type: Place
-    name: Madraça Bou Inania
-    place_type: attraction
-    country_code: MA
-    parent:
-      scope: shared
-      type: Place
-      id: place:city:fez
-  - id: place:attraction:medina-de-fez-el-bali
-    type: Place
-    name: Medina de Fez el-Bali
-    place_type: attraction
-    country_code: MA
-    parent:
-      scope: shared
-      type: Place
-      id: place:city:fez
-  - id: place:attraction:memphis-mit-rahina
-    type: Place
-    name: Mênfis (Mit Rahina)
-    place_type: attraction
+    coordinates:
+      latitude: 22.3372
+      longitude: 31.6258
     country_code: EG
     parent:
       scope: shared
       type: Place
       id: place:country:egypt
-  - id: place:attraction:mesquita-hassan-ii
-    type: Place
-    name: Mesquita Hassan II
-    place_type: attraction
-    country_code: MA
-    parent:
-      scope: shared
-      type: Place
-      id: place:city:casablanca
-  - id: place:attraction:muhammad-ali-mosque
-    type: Place
-    name: Mesquita de Muhammad Ali
-    place_type: attraction
-    country_code: EG
-    parent:
-      scope: shared
-      type: Place
-      id: place:city:cairo-giza
-  - id: place:attraction:museu-al-batha-de-artes-islamicas
-    type: Place
-    name: Museu Al Batha de Artes Islâmicas
-    place_type: attraction
-    country_code: MA
-    parent:
-      scope: shared
-      type: Place
-      id: place:city:fez
-  - id: place:attraction:palacio-bahia
-    type: Place
-    name: Palácio Bahia
-    place_type: attraction
-    country_code: MA
-    parent:
-      scope: shared
-      type: Place
-      id: place:city:marrakech
-  - id: place:attraction:palacio-el-badi
-    type: Place
-    name: Palácio El Badi
-    place_type: attraction
-    country_code: MA
-    parent:
-      scope: shared
-      type: Place
-      id: place:city:marrakech
   - id: place:attraction:philae-temple
     type: Place
     name: Templo de Philae
@@ -255,9 +120,36 @@ records:
       scope: shared
       type: Place
       id: place:city:aswan
-  - id: place:attraction:pyramids-giza
+  - id: place:other:saqqara-e-menfis
     type: Place
-    name: Pirâmides de Gizé
+    name: Saqqara e Mênfis
+    place_type: other
+    country_code: EG
+    parent:
+      scope: shared
+      type: Place
+      id: place:country:egypt
+  - id: place:other:dendera
+    type: Place
+    name: Dendera
+    place_type: other
+    country_code: EG
+    parent:
+      scope: shared
+      type: Place
+      id: place:country:egypt
+  - id: place:attraction:cairo-citadel
+    type: Place
+    name: Cidadela do Cairo (Salah al-Din)
+    place_type: attraction
+    country_code: EG
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:cairo-giza
+  - id: place:attraction:muhammad-ali-mosque
+    type: Place
+    name: Mesquita de Muhammad Ali
     place_type: attraction
     country_code: EG
     parent:
@@ -273,24 +165,24 @@ records:
       scope: shared
       type: Place
       id: place:country:egypt
-  - id: place:attraction:torre-hassan-e-mausoleu-de-mohammed-v
+  - id: place:attraction:memphis-mit-rahina
     type: Place
-    name: Torre Hassan e Mausoléu de Mohammed V
+    name: Mênfis (Mit Rahina)
     place_type: attraction
-    country_code: MA
+    country_code: EG
     parent:
       scope: shared
       type: Place
-      id: place:city:rabat
-  - id: place:attraction:tumulos-saadianos
+      id: place:country:egypt
+  - id: place:attraction:luxor-temple
     type: Place
-    name: Túmulos Saadianos
+    name: Templo de Luxor
     place_type: attraction
-    country_code: MA
+    country_code: EG
     parent:
       scope: shared
       type: Place
-      id: place:city:marrakech
+      id: place:city:luxor
   - id: place:attraction:valley-of-the-kings
     type: Place
     name: Vale dos Reis
@@ -300,33 +192,18 @@ records:
       scope: shared
       type: Place
       id: place:city:luxor
-  - id: place:city:aswan
+  - id: place:attraction:hatshepsut-temple
     type: Place
-    name: Aswan
-    place_type: city
-    coordinates:
-      latitude: 24.0889
-      longitude: 32.8998
+    name: Templo de Hatshepsut
+    place_type: attraction
     country_code: EG
     parent:
       scope: shared
       type: Place
-      id: place:country:egypt
-  - id: place:city:cairo-giza
+      id: place:city:luxor
+  - id: place:city:marrakech
     type: Place
-    name: Cairo/Gizé
-    place_type: city
-    coordinates:
-      latitude: 29.9792
-      longitude: 31.1342
-    country_code: EG
-    parent:
-      scope: shared
-      type: Place
-      id: place:country:egypt
-  - id: place:city:casablanca
-    type: Place
-    name: Casablanca
+    name: Marrakech
     place_type: city
     country_code: MA
     parent:
@@ -342,39 +219,18 @@ records:
       scope: shared
       type: Place
       id: place:country:morocco
-  - id: place:city:ifrane
+  - id: place:city:rabat
     type: Place
-    name: Ifrane
+    name: Rabat
     place_type: city
     country_code: MA
     parent:
       scope: shared
       type: Place
       id: place:country:morocco
-  - id: place:city:luxor
+  - id: place:city:casablanca
     type: Place
-    name: Luxor
-    place_type: city
-    coordinates:
-      latitude: 25.6872
-      longitude: 32.6396
-    country_code: EG
-    parent:
-      scope: shared
-      type: Place
-      id: place:country:egypt
-  - id: place:city:marrakech
-    type: Place
-    name: Marrakech
-    place_type: city
-    country_code: MA
-    parent:
-      scope: shared
-      type: Place
-      id: place:country:morocco
-  - id: place:city:meknes
-    type: Place
-    name: Meknes
+    name: Casablanca
     place_type: city
     country_code: MA
     parent:
@@ -390,96 +246,24 @@ records:
       scope: shared
       type: Place
       id: place:country:morocco
-  - id: place:city:midelt
+  - id: place:airport:marrakech-menara
     type: Place
-    name: Midelt
-    place_type: city
+    name: Aeroporto Marrakech-Menara (RAK)
+    place_type: airport
     country_code: MA
     parent:
       scope: shared
       type: Place
-      id: place:country:morocco
-  - id: place:city:rabat
+      id: place:city:marrakech
+  - id: place:airport:casablanca-mohammed-v
     type: Place
-    name: Rabat
-    place_type: city
+    name: Aeroporto Mohammed V (CMN)
+    place_type: airport
     country_code: MA
     parent:
       scope: shared
       type: Place
-      id: place:country:morocco
-  - id: place:city:recife
-    type: Place
-    name: Recife
-    place_type: city
-    country_code: BR
-    parent:
-      scope: shared
-      type: Place
-      id: place:country:brazil
-  - id: place:other:ait-ben-haddou
-    type: Place
-    name: Aït Ben Haddou
-    place_type: other
-    country_code: MA
-    parent:
-      scope: shared
-      type: Place
-      id: place:country:morocco
-  - id: place:other:dades-valley
-    type: Place
-    name: Vale do Dades
-    place_type: other
-    country_code: MA
-    parent:
-      scope: shared
-      type: Place
-      id: place:country:morocco
-  - id: place:other:dendera
-    type: Place
-    name: Dendera
-    place_type: other
-    country_code: EG
-    parent:
-      scope: shared
-      type: Place
-      id: place:country:egypt
-  - id: place:other:saqqara-e-menfis
-    type: Place
-    name: Saqqara e Mênfis
-    place_type: other
-    country_code: EG
-    parent:
-      scope: shared
-      type: Place
-      id: place:country:egypt
-  - id: place:other:todra-gorges
-    type: Place
-    name: Gargantas de Todra
-    place_type: other
-    country_code: MA
-    parent:
-      scope: shared
-      type: Place
-      id: place:country:morocco
-  - id: place:other:volubilis
-    type: Place
-    name: Volubilis
-    place_type: other
-    country_code: MA
-    parent:
-      scope: shared
-      type: Place
-      id: place:country:morocco
-  - id: place:other:ziz-valley-errachidia
-    type: Place
-    name: Vale do Ziz / Errachidia
-    place_type: other
-    country_code: MA
-    parent:
-      scope: shared
-      type: Place
-      id: place:country:morocco
+      id: place:city:casablanca
   - id: place:region:atlas-sahara
     type: Place
     name: Circuito itinerante Atlas–Saara
@@ -498,3 +282,219 @@ records:
       scope: shared
       type: Place
       id: place:country:morocco
+  - id: place:other:ait-ben-haddou
+    type: Place
+    name: Aït Ben Haddou
+    place_type: other
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:country:morocco
+  - id: place:other:dades-valley
+    type: Place
+    name: Vale do Dades
+    place_type: other
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:country:morocco
+  - id: place:other:todra-gorges
+    type: Place
+    name: Gargantas de Todra
+    place_type: other
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:country:morocco
+  - id: place:other:ziz-valley-errachidia
+    type: Place
+    name: Vale do Ziz / Errachidia
+    place_type: other
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:country:morocco
+  - id: place:city:midelt
+    type: Place
+    name: Midelt
+    place_type: city
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:country:morocco
+  - id: place:city:ifrane
+    type: Place
+    name: Ifrane
+    place_type: city
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:country:morocco
+  - id: place:city:meknes
+    type: Place
+    name: Meknes
+    place_type: city
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:country:morocco
+  - id: place:other:volubilis
+    type: Place
+    name: Volubilis
+    place_type: other
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:country:morocco
+  - id: place:attraction:madraca-ben-youssef
+    type: Place
+    name: Madraça Ben Youssef
+    place_type: attraction
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:marrakech
+  - id: place:attraction:palacio-bahia
+    type: Place
+    name: Palácio Bahia
+    place_type: attraction
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:marrakech
+  - id: place:attraction:palacio-el-badi
+    type: Place
+    name: Palácio El Badi
+    place_type: attraction
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:marrakech
+  - id: place:attraction:tumulos-saadianos
+    type: Place
+    name: Túmulos Saadianos
+    place_type: attraction
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:marrakech
+  - id: place:attraction:jardim-majorelle
+    type: Place
+    name: Jardim Majorelle
+    place_type: attraction
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:marrakech
+  - id: place:attraction:dunas-de-erg-chebbi
+    type: Place
+    name: Dunas de Erg Chebbi
+    place_type: attraction
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:merzouga
+  - id: place:attraction:madraca-al-attarine
+    type: Place
+    name: Madraça Al-Attarine
+    place_type: attraction
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:fez
+  - id: place:attraction:medina-de-fez-el-bali
+    type: Place
+    name: Medina de Fez el-Bali
+    place_type: attraction
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:fez
+  - id: place:attraction:museu-al-batha-de-artes-islamicas
+    type: Place
+    name: Museu Al Batha de Artes Islâmicas
+    place_type: attraction
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:fez
+  - id: place:attraction:madraca-bou-inania
+    type: Place
+    name: Madraça Bou Inania
+    place_type: attraction
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:fez
+  - id: place:attraction:curtumes-chouara
+    type: Place
+    name: Curtumes Chouara
+    place_type: attraction
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:fez
+  - id: place:attraction:torre-hassan-e-mausoleu-de-mohammed-v
+    type: Place
+    name: Torre Hassan e Mausoléu de Mohammed V
+    place_type: attraction
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:rabat
+  - id: place:attraction:chellah-sitio-arqueologico-de-rabat
+    type: Place
+    name: Chellah — sítio arqueológico de Rabat
+    place_type: attraction
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:rabat
+  - id: place:attraction:kasbah-dos-oudaias
+    type: Place
+    name: Kasbah dos Oudaias
+    place_type: attraction
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:rabat
+  - id: place:attraction:mesquita-hassan-ii
+    type: Place
+    name: Mesquita Hassan II
+    place_type: attraction
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:casablanca
+  - id: place:attraction:arquitetura-art-deco-e-centro-historico
+    type: Place
+    name: Arquitetura Art Déco e centro histórico
+    place_type: attraction
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:casablanca
