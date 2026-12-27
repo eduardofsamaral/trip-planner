@@ -60,11 +60,11 @@
               "allOf": [
                 {
                   "if": { "properties": { "status": { "const": "migrated" } }, "required": ["status"] },
-                  "then": { "required": ["reference"] }
+                  "then": { "properties": { "reference": {} }, "required": ["reference"] }
                 },
                 {
                   "if": { "properties": { "status": { "const": "excluded" } }, "required": ["status"] },
-                  "then": { "required": ["exclusion_reason"] }
+                  "then": { "properties": { "exclusion_reason": {} }, "required": ["exclusion_reason"] }
                 }
               ]
             }
