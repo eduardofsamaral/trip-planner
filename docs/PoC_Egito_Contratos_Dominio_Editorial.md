@@ -222,7 +222,7 @@ Campos:
 Regras semânticas:
 1. No máximo um resumo por viagem.
 2. Referências incluídas/opcionais devem apontar para `BudgetItem`, sem duplicidade nem sobreposição.
-3. Custos incluídos exigem `quantity` explícita; para `per_person`, a quantidade deve corresponder a `party_size`.
+3. Custos incluídos e opcionais exigem `quantity` explícita; para `per_person`, a quantidade deve corresponder a `party_size`.
 4. Moedas distintas não podem ser somadas sem taxa explícita, data e Evidence.
 5. Resumo incompleto não publica total consolidado; pode apresentar subtotais separados por moeda.
 6. A contingência não transforma estimativas em cotações nem itens opcionais em custos do cenário-base.
