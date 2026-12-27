@@ -313,13 +313,13 @@ A auditoria dos 16 roteiros da `main` não encontrou ocorrências de `evidence_s
 
 ## 17. BudgetCategory — taxonomia, ordem e iconografia do orçamento
 
-- Os painéis dos roteiros usam uma taxonomia compartilhada para categorias equivalentes. Rótulos canônicos: **Voos internacionais**, **Hospedagem**, **Transporte interno**, **Alimentação**, **Atrações e excursões**, **Seguro-viagem** e **Despesas diversas**.
-- Manter essa ordem relativa nos dois roteiros. Categorias específicas podem ser inseridas junto ao grupo semântico correspondente, sem deslocar a ordem relativa das categorias comuns.
-- Categorias específicas permanecem quando representam custos reais do destino: **Circuito compartilhado** e **Bate-volta Meknes + Volubilis** em Marrocos; **Vistos** no Egito. Não criar categorias vazias no outro roteiro apenas para obter simetria.
-- O rótulo deve identificar a natureza do custo, enquanto a nota registra escopo, quantidade, percurso e condições. Não usar nomes de modalidades como substitutos de categorias comuns: por exemplo, “Voos multi-city” continua sendo **Voos internacionais**; “Trens e mobilidade” integra **Transporte interno**.
-- Ícones locais são decorativos e devem distinguir a natureza do custo: route.svg para voos internacionais; bed.svg para hospedagem; bus.svg ou train.svg para transporte interno conforme a modalidade predominante documentada; car.svg para circuito rodoviário contratado; utensils.svg para alimentação; ticket.svg para atrações/ingressos; map-pin.svg para bate-volta; shield-check.svg para seguro; book-open.svg para vistos; credit-card.svg para despesas diversas. Não reutilizar o mesmo ícone para categorias distintas quando houver ícone específico disponível.
+- O resumo financeiro usa exatamente nove categorias canônicas, nesta ordem: **Voos internacionais**, **Hospedagem**, **Alimentação**, **Transporte interno**, **Excursões**, **Ingressos e atrações**, **Vistos**, **Seguro viagem** e **Outras despesas**.
+- Categorias equivalentes devem ser somadas no grupo canônico correspondente. Voos domésticos, transporte intermunicipal e mobilidade local integram **Transporte interno**. Custos de conectividade, câmbio, tarifas e pequenas despesas não enquadradas integram **Outras despesas**.
+- O rótulo identifica a natureza do custo; notas complementares registram escopo, quantidade, percurso e condições. Não usar nomes de modalidades como substitutos de categorias comuns: “Voos multi-city” continua sendo **Voos internacionais**; “Trens e mobilidade” integra **Transporte interno**.
+- Ícones locais são decorativos e distinguem as categorias: route.svg para voos internacionais; bed.svg para hospedagem; utensils.svg para alimentação; bus.svg ou train.svg para transporte interno; map-pin.svg para excursões; ticket.svg para ingressos e atrações; book-open.svg para vistos; shield-check.svg para seguro viagem; credit-card.svg para outras despesas.
+- Somatórias do cenário-base consideram apenas itens incluídos. Opcionais permanecem fora delas. Valores em moedas diferentes não são somados sem taxa de câmbio datada e Evidence válida; devem ser exibidos em linhas separadas.
 - A padronização é editorial e semântica: não autoriza alterar valores, faixas, premissas, contingência, escopo, fontes, notas de incerteza ou inclusão/exclusão de serviços. A ausência de cotação deve continuar explícita.
-- Validar em cada roteiro a sequência, os rótulos, os ícones e a preservação dos valores/notas no Markdown e no DOM publicado.
+- Validar em cada roteiro a sequência, os rótulos, os ícones e a preservação dos valores/notas no DOM publicado.
 
 
 
