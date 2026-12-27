@@ -32,14 +32,16 @@ jobs:
         with:
           node-version: 22.23.4
           cache: npm
-          cache-dependency-path: packages/domain/package-lock.json
+          cache-dependency-path: |
+            packages/domain/package-lock.json
+            apps/astro-preview/package-lock.json
 
       - name: Install domain dependencies
         run: npm ci --no-audit --no-fund
         working-directory: packages/domain
 
       - name: Install isolated Astro preview dependencies
-        run: npm install --no-audit --no-fund
+        run: npm ci --no-audit --no-fund
         working-directory: apps/astro-preview
 
       - name: Install Chromium
