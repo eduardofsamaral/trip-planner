@@ -89,6 +89,32 @@
       "license": "CC0 — fixture sintética",
       "source_uri": "https://example.test/media/synthetic-site.jpg",
       "alt_default": "Imagem sintética"
+    },
+    {
+      "scope": "shared",
+      "id": "place:station:sample-alpha",
+      "type": "Place",
+      "name": "Estação Sintética Alfa",
+      "place_type": "station",
+      "country_code": "EG",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:sample-alpha"
+      }
+    },
+    {
+      "scope": "shared",
+      "id": "place:city:sample-delta",
+      "type": "Place",
+      "name": "Cidade Delta",
+      "place_type": "city",
+      "country_code": "EG",
+      "parent": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:country:sample"
+      }
     }
   ],
   "trip_records": [
@@ -314,6 +340,262 @@
       "position": 0,
       "alt": "",
       "visibility": "public"
+    },
+    {
+      "scope": "trip",
+      "id": "synthetic-rich:stay:inn-alpha",
+      "type": "Stay",
+      "name": "Hospedaria Sintética Alfa",
+      "place": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:sample-alpha"
+      },
+      "stay_type": "hotel",
+      "check_in": "2027-04-01",
+      "check_out": "2027-04-03",
+      "price": 280,
+      "currency": "BRL",
+      "certainty": "estimate",
+      "priority": "recommended"
+    },
+    {
+      "scope": "trip",
+      "id": "synthetic-rich:editorial:inn-alpha",
+      "type": "StayEditorial",
+      "title": "Hospedaria Sintética Alfa",
+      "subject_refs": [
+        {
+          "scope": "trip",
+          "type": "Stay",
+          "id": "synthetic-rich:stay:inn-alpha"
+        }
+      ],
+      "summary": "Hospedagem de fixture.",
+      "classification": "recommended",
+      "sections": {
+        "profile": "Hotel fictício.",
+        "advantages": [
+          "Localização central"
+        ],
+        "limitations": [
+          "Sem avaliação real"
+        ]
+      }
+    },
+    {
+      "scope": "trip",
+      "id": "synthetic-rich:restaurant:beta",
+      "type": "Restaurant",
+      "name": "Restaurante Sintético Beta",
+      "place": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:sample-alpha"
+      },
+      "price_level": "moderate",
+      "opening_hours_note": "Todos os dias, 12h–22h (fixture)",
+      "payment_methods": [
+        "cash",
+        "card"
+      ],
+      "certainty": "fact"
+    },
+    {
+      "scope": "trip",
+      "id": "synthetic-rich:editorial:restaurant-beta",
+      "type": "RestaurantEditorial",
+      "title": "Restaurante Sintético Beta",
+      "subject_refs": [
+        {
+          "scope": "trip",
+          "type": "Restaurant",
+          "id": "synthetic-rich:restaurant:beta"
+        }
+      ],
+      "summary": "Restaurante fictício.",
+      "classification": "recommended",
+      "sections": {
+        "context": "Experiência culinária de teste.",
+        "specialties": [
+          "Prato Gama"
+        ],
+        "opening_hours": "Todos os dias, 12h–22h (fixture)",
+        "payment_methods": [
+          "cash",
+          "card"
+        ]
+      }
+    },
+    {
+      "scope": "trip",
+      "id": "synthetic-rich:food:gamma",
+      "type": "FoodExperience",
+      "name": "Prato Sintético Gama",
+      "description": "Preparação tradicional fictícia para teste.",
+      "ingredients": [
+        "grão sintético",
+        "ervas"
+      ],
+      "allergens": [
+        "gluten"
+      ],
+      "where_to_find": [
+        {
+          "scope": "trip",
+          "type": "Restaurant",
+          "id": "synthetic-rich:restaurant:beta"
+        }
+      ],
+      "meal_period": "dinner"
+    },
+    {
+      "scope": "trip",
+      "id": "synthetic-rich:editorial:food-gamma",
+      "type": "FoodEditorial",
+      "title": "Prato Sintético Gama",
+      "subject_refs": [
+        {
+          "scope": "trip",
+          "type": "FoodExperience",
+          "id": "synthetic-rich:food:gamma"
+        }
+      ],
+      "summary": "",
+      "sections": {
+        "context": "Especialidade inventada para fixture.",
+        "ingredients": [
+          "grão sintético",
+          "ervas"
+        ],
+        "allergens": [
+          "gluten"
+        ],
+        "where_to_find": [
+          {
+            "scope": "trip",
+            "type": "Restaurant",
+            "id": "synthetic-rich:restaurant:beta"
+          }
+        ],
+        "meal_period": "dinner"
+      }
+    },
+    {
+      "scope": "trip",
+      "id": "synthetic-rich:evidence:consular-contact",
+      "type": "Evidence",
+      "claim": "Contato consular sintético validado para testar a estrutura.",
+      "status": "current",
+      "certainty": "fact",
+      "sources": [
+        "https://example.test/consular-contact"
+      ]
+    },
+    {
+      "scope": "trip",
+      "id": "synthetic-rich:emergency-contact:consular",
+      "type": "EmergencyContact",
+      "service_type": "consulate",
+      "name": "Atendimento Consular Sintético",
+      "contact_kind": "official",
+      "channels": [
+        {
+          "type": "phone",
+          "value": "+00 000 000 000",
+          "purpose": "emergência"
+        },
+        {
+          "type": "email",
+          "value": "emergency@example.test"
+        }
+      ],
+      "jurisdiction": "País Sintético Alfa",
+      "availability": {
+        "status": "requires_verification",
+        "hours_note": "Horário não confirmado.",
+        "timezone": "Europe/Paris"
+      },
+      "languages": [
+        "pt",
+        "en"
+      ],
+      "source_refs": [
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "synthetic-rich:evidence:consular-contact"
+        }
+      ],
+      "verification_date": "2026-12-20"
+    },
+    {
+      "scope": "trip",
+      "id": "synthetic-rich:transport:alpha-station",
+      "type": "TransportLeg",
+      "mode": "train",
+      "from": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:sample-alpha"
+      },
+      "to": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:station:sample-alpha"
+      },
+      "departure_local": "2027-04-02T08:00:00+02:00",
+      "arrival_local": "2027-04-02T09:10:00+02:00",
+      "duration_minutes": 70,
+      "cost": {
+        "amount": 35,
+        "currency": "EUR",
+        "scope": "per_person"
+      },
+      "certainty": "suggestion"
+    },
+    {
+      "scope": "trip",
+      "id": "synthetic-rich:transport:station-delta",
+      "type": "TransportLeg",
+      "mode": "bus",
+      "from": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:station:sample-alpha"
+      },
+      "to": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:sample-delta"
+      },
+      "departure_local": "2027-04-02T10:40:00+02:00",
+      "arrival_local": "2027-04-02T11:25:00+02:00",
+      "duration_minutes": 45,
+      "certainty": "estimate"
+    },
+    {
+      "scope": "trip",
+      "id": "synthetic-rich:transit-connection:station-alpha",
+      "type": "TransitConnection",
+      "place": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:station:sample-alpha"
+      },
+      "arrival_leg": {
+        "scope": "trip",
+        "type": "TransportLeg",
+        "id": "synthetic-rich:transport:alpha-station"
+      },
+      "departure_leg": {
+        "scope": "trip",
+        "type": "TransportLeg",
+        "id": "synthetic-rich:transport:station-delta"
+      },
+      "overnight": false,
+      "connection_minutes": 90,
+      "notes": "Conexão sintética; duração acima do mínimo."
     }
   ],
   "rules": [
@@ -915,6 +1197,1707 @@
           },
           "extract": {
             "kind": "text"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-lodging",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/lodging"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-lodging-name",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/lodging/name"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "Stay",
+          "id": "synthetic-rich:stay:inn-alpha"
+        },
+        {
+          "scope": "trip",
+          "type": "StayEditorial",
+          "id": "synthetic-rich:editorial:inn-alpha"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "Stay",
+              "id": "synthetic-rich:stay:inn-alpha"
+            },
+            "path": "/name"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        },
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "StayEditorial",
+              "id": "synthetic-rich:editorial:inn-alpha"
+            },
+            "path": "/title"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-lodging-stay_type",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/lodging/stay_type"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "Stay",
+          "id": "synthetic-rich:stay:inn-alpha"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "Stay",
+              "id": "synthetic-rich:stay:inn-alpha"
+            },
+            "path": "/stay_type"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-lodging-certainty",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/lodging/certainty"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "Stay",
+          "id": "synthetic-rich:stay:inn-alpha"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "Stay",
+              "id": "synthetic-rich:stay:inn-alpha"
+            },
+            "path": "/certainty"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-lodging-priority",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/lodging/priority"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "Stay",
+          "id": "synthetic-rich:stay:inn-alpha"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "Stay",
+              "id": "synthetic-rich:stay:inn-alpha"
+            },
+            "path": "/priority"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-lodging-check_in",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/lodging/check_in"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "Stay",
+          "id": "synthetic-rich:stay:inn-alpha"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "Stay",
+              "id": "synthetic-rich:stay:inn-alpha"
+            },
+            "path": "/check_in"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-lodging-check_out",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/lodging/check_out"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "Stay",
+          "id": "synthetic-rich:stay:inn-alpha"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "Stay",
+              "id": "synthetic-rich:stay:inn-alpha"
+            },
+            "path": "/check_out"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-lodging-price",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/lodging/price"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "Stay",
+          "id": "synthetic-rich:stay:inn-alpha"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "Stay",
+              "id": "synthetic-rich:stay:inn-alpha"
+            },
+            "path": "/price"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-lodging-currency",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/lodging/currency"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "Stay",
+          "id": "synthetic-rich:stay:inn-alpha"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "Stay",
+              "id": "synthetic-rich:stay:inn-alpha"
+            },
+            "path": "/currency"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-restaurant",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/restaurant"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-restaurant-name",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/restaurant/name"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "Restaurant",
+          "id": "synthetic-rich:restaurant:beta"
+        },
+        {
+          "scope": "trip",
+          "type": "RestaurantEditorial",
+          "id": "synthetic-rich:editorial:restaurant-beta"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "Restaurant",
+              "id": "synthetic-rich:restaurant:beta"
+            },
+            "path": "/name"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        },
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "RestaurantEditorial",
+              "id": "synthetic-rich:editorial:restaurant-beta"
+            },
+            "path": "/title"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-restaurant-price_level",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/restaurant/price_level"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "Restaurant",
+          "id": "synthetic-rich:restaurant:beta"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "Restaurant",
+              "id": "synthetic-rich:restaurant:beta"
+            },
+            "path": "/price_level"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-restaurant-opening_hours_note",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/restaurant/opening_hours_note"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "Restaurant",
+          "id": "synthetic-rich:restaurant:beta"
+        },
+        {
+          "scope": "trip",
+          "type": "RestaurantEditorial",
+          "id": "synthetic-rich:editorial:restaurant-beta"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "Restaurant",
+              "id": "synthetic-rich:restaurant:beta"
+            },
+            "path": "/opening_hours_note"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        },
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "RestaurantEditorial",
+              "id": "synthetic-rich:editorial:restaurant-beta"
+            },
+            "path": "/sections/opening_hours"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-restaurant-payment_methods",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/restaurant/payment_methods"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "Restaurant",
+          "id": "synthetic-rich:restaurant:beta"
+        },
+        {
+          "scope": "trip",
+          "type": "RestaurantEditorial",
+          "id": "synthetic-rich:editorial:restaurant-beta"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "Restaurant",
+              "id": "synthetic-rich:restaurant:beta"
+            },
+            "path": "/payment_methods"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        },
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "RestaurantEditorial",
+              "id": "synthetic-rich:editorial:restaurant-beta"
+            },
+            "path": "/sections/payment_methods"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-restaurant-payment_methods-0",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/restaurant/payment_methods/0"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-restaurant-payment_methods-1",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/restaurant/payment_methods/1"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-restaurant-certainty",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/restaurant/certainty"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "Restaurant",
+          "id": "synthetic-rich:restaurant:beta"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "Restaurant",
+              "id": "synthetic-rich:restaurant:beta"
+            },
+            "path": "/certainty"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-food",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/food"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-food-name",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/food/name"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "FoodExperience",
+          "id": "synthetic-rich:food:gamma"
+        },
+        {
+          "scope": "trip",
+          "type": "FoodEditorial",
+          "id": "synthetic-rich:editorial:food-gamma"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "FoodExperience",
+              "id": "synthetic-rich:food:gamma"
+            },
+            "path": "/name"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        },
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "FoodEditorial",
+              "id": "synthetic-rich:editorial:food-gamma"
+            },
+            "path": "/title"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-food-description",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/food/description"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "FoodExperience",
+          "id": "synthetic-rich:food:gamma"
+        },
+        {
+          "scope": "trip",
+          "type": "FoodEditorial",
+          "id": "synthetic-rich:editorial:food-gamma"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "FoodExperience",
+              "id": "synthetic-rich:food:gamma"
+            },
+            "path": "/description"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        },
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "FoodEditorial",
+              "id": "synthetic-rich:editorial:food-gamma"
+            },
+            "path": "/summary"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-food-ingredients",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/food/ingredients"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "FoodExperience",
+          "id": "synthetic-rich:food:gamma"
+        },
+        {
+          "scope": "trip",
+          "type": "FoodEditorial",
+          "id": "synthetic-rich:editorial:food-gamma"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "FoodExperience",
+              "id": "synthetic-rich:food:gamma"
+            },
+            "path": "/ingredients"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        },
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "FoodEditorial",
+              "id": "synthetic-rich:editorial:food-gamma"
+            },
+            "path": "/sections/ingredients"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-food-ingredients-0",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/food/ingredients/0"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-food-ingredients-1",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/food/ingredients/1"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-food-allergens",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/food/allergens"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "FoodExperience",
+          "id": "synthetic-rich:food:gamma"
+        },
+        {
+          "scope": "trip",
+          "type": "FoodEditorial",
+          "id": "synthetic-rich:editorial:food-gamma"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "FoodExperience",
+              "id": "synthetic-rich:food:gamma"
+            },
+            "path": "/allergens"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        },
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "FoodEditorial",
+              "id": "synthetic-rich:editorial:food-gamma"
+            },
+            "path": "/sections/allergens"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-food-allergens-0",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/food/allergens/0"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-food-where_to_find",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/food/where_to_find"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "FoodExperience",
+          "id": "synthetic-rich:food:gamma"
+        },
+        {
+          "scope": "trip",
+          "type": "FoodEditorial",
+          "id": "synthetic-rich:editorial:food-gamma"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "FoodExperience",
+              "id": "synthetic-rich:food:gamma"
+            },
+            "path": "/where_to_find"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        },
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "FoodEditorial",
+              "id": "synthetic-rich:editorial:food-gamma"
+            },
+            "path": "/sections/where_to_find"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-food-where_to_find-0",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/food/where_to_find/0"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-food-where_to_find-0-scope",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/food/where_to_find/0/scope"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-food-where_to_find-0-type",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/food/where_to_find/0/type"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-food-where_to_find-0-id",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/food/where_to_find/0/id"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-food-meal_period",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/food/meal_period"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "FoodExperience",
+          "id": "synthetic-rich:food:gamma"
+        },
+        {
+          "scope": "trip",
+          "type": "FoodEditorial",
+          "id": "synthetic-rich:editorial:food-gamma"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "FoodExperience",
+              "id": "synthetic-rich:food:gamma"
+            },
+            "path": "/meal_period"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        },
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "FoodEditorial",
+              "id": "synthetic-rich:editorial:food-gamma"
+            },
+            "path": "/sections/meal_period"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-transport",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/transport"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-transport-first_leg",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/transport/first_leg"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-transport-first_leg-mode",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/transport/first_leg/mode"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "TransportLeg",
+          "id": "synthetic-rich:transport:alpha-station"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "TransportLeg",
+              "id": "synthetic-rich:transport:alpha-station"
+            },
+            "path": "/mode"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-transport-first_leg-departure_local",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/transport/first_leg/departure_local"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "TransportLeg",
+          "id": "synthetic-rich:transport:alpha-station"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "TransportLeg",
+              "id": "synthetic-rich:transport:alpha-station"
+            },
+            "path": "/departure_local"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-transport-first_leg-arrival_local",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/transport/first_leg/arrival_local"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "TransportLeg",
+          "id": "synthetic-rich:transport:alpha-station"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "TransportLeg",
+              "id": "synthetic-rich:transport:alpha-station"
+            },
+            "path": "/arrival_local"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-transport-first_leg-duration_minutes",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/transport/first_leg/duration_minutes"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "TransportLeg",
+          "id": "synthetic-rich:transport:alpha-station"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "TransportLeg",
+              "id": "synthetic-rich:transport:alpha-station"
+            },
+            "path": "/duration_minutes"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-transport-first_leg-certainty",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/transport/first_leg/certainty"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "TransportLeg",
+          "id": "synthetic-rich:transport:alpha-station"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "TransportLeg",
+              "id": "synthetic-rich:transport:alpha-station"
+            },
+            "path": "/certainty"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-transport-second_leg",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/transport/second_leg"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-transport-second_leg-mode",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/transport/second_leg/mode"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "TransportLeg",
+          "id": "synthetic-rich:transport:station-delta"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "TransportLeg",
+              "id": "synthetic-rich:transport:station-delta"
+            },
+            "path": "/mode"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-transport-second_leg-departure_local",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/transport/second_leg/departure_local"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "TransportLeg",
+          "id": "synthetic-rich:transport:station-delta"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "TransportLeg",
+              "id": "synthetic-rich:transport:station-delta"
+            },
+            "path": "/departure_local"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-transport-second_leg-arrival_local",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/transport/second_leg/arrival_local"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "TransportLeg",
+          "id": "synthetic-rich:transport:station-delta"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "TransportLeg",
+              "id": "synthetic-rich:transport:station-delta"
+            },
+            "path": "/arrival_local"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-transport-second_leg-duration_minutes",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/transport/second_leg/duration_minutes"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "TransportLeg",
+          "id": "synthetic-rich:transport:station-delta"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "TransportLeg",
+              "id": "synthetic-rich:transport:station-delta"
+            },
+            "path": "/duration_minutes"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-transport-second_leg-certainty",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/transport/second_leg/certainty"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "TransportLeg",
+          "id": "synthetic-rich:transport:station-delta"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "TransportLeg",
+              "id": "synthetic-rich:transport:station-delta"
+            },
+            "path": "/certainty"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-emergency",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/emergency"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-emergency-service_type",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/emergency/service_type"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "EmergencyContact",
+          "id": "synthetic-rich:emergency-contact:consular"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "EmergencyContact",
+              "id": "synthetic-rich:emergency-contact:consular"
+            },
+            "path": "/service_type"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-emergency-name",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/emergency/name"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "EmergencyContact",
+          "id": "synthetic-rich:emergency-contact:consular"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "EmergencyContact",
+              "id": "synthetic-rich:emergency-contact:consular"
+            },
+            "path": "/name"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-emergency-contact_kind",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/emergency/contact_kind"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "EmergencyContact",
+          "id": "synthetic-rich:emergency-contact:consular"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "EmergencyContact",
+              "id": "synthetic-rich:emergency-contact:consular"
+            },
+            "path": "/contact_kind"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-emergency-channels",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/emergency/channels"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "EmergencyContact",
+          "id": "synthetic-rich:emergency-contact:consular"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "EmergencyContact",
+              "id": "synthetic-rich:emergency-contact:consular"
+            },
+            "path": "/channels"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-emergency-channels-0",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/emergency/channels/0"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-emergency-channels-0-type",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/emergency/channels/0/type"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-emergency-channels-0-value",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/emergency/channels/0/value"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-emergency-channels-0-purpose",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/emergency/channels/0/purpose"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-emergency-channels-1",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/emergency/channels/1"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-emergency-channels-1-type",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/emergency/channels/1/type"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-emergency-channels-1-value",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/emergency/channels/1/value"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-emergency-jurisdiction",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/emergency/jurisdiction"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "EmergencyContact",
+          "id": "synthetic-rich:emergency-contact:consular"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "EmergencyContact",
+              "id": "synthetic-rich:emergency-contact:consular"
+            },
+            "path": "/jurisdiction"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-emergency-availability",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/emergency/availability"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "EmergencyContact",
+          "id": "synthetic-rich:emergency-contact:consular"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "EmergencyContact",
+              "id": "synthetic-rich:emergency-contact:consular"
+            },
+            "path": "/availability"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-emergency-availability-status",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/emergency/availability/status"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-emergency-availability-hours_note",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/emergency/availability/hours_note"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-emergency-availability-timezone",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/emergency/availability/timezone"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-emergency-languages",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/emergency/languages"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "EmergencyContact",
+          "id": "synthetic-rich:emergency-contact:consular"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "EmergencyContact",
+              "id": "synthetic-rich:emergency-contact:consular"
+            },
+            "path": "/languages"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ops-operations-emergency-languages-0",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/emergency/languages/0"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-emergency-languages-1",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/emergency/languages/1"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "ops-operations-emergency-verification_date",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/emergency/verification_date"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "EmergencyContact",
+          "id": "synthetic-rich:emergency-contact:consular"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "EmergencyContact",
+              "id": "synthetic-rich:emergency-contact:consular"
+            },
+            "path": "/verification_date"
+          },
+          "extract": {
+            "kind": "value"
           }
         }
       ]

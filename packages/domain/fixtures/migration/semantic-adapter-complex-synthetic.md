@@ -14,6 +14,62 @@ excursion:
   title: "Circuito sintético de Cidade Alfa"
 day_plan:
   title: "Dia sintético de visitas"
+operations:
+  lodging:
+    name: Hospedaria Sintética Alfa
+    stay_type: hotel
+    certainty: estimate
+    priority: recommended
+    check_in: '2027-04-01'
+    check_out: '2027-04-03'
+    price: 280
+    currency: BRL
+  restaurant:
+    name: Restaurante Sintético Beta
+    price_level: moderate
+    opening_hours_note: 'Todos os dias, 12h–22h (fixture)'
+    payment_methods: [cash, card]
+    certainty: fact
+  food:
+    name: Prato Sintético Gama
+    description: Preparação tradicional fictícia para teste.
+    ingredients: [grão sintético, ervas]
+    allergens: [gluten]
+    where_to_find:
+      - scope: trip
+        type: Restaurant
+        id: synthetic-rich:restaurant:beta
+    meal_period: dinner
+  transport:
+    first_leg:
+      mode: train
+      departure_local: '2027-04-02T08:00:00+02:00'
+      arrival_local: '2027-04-02T09:10:00+02:00'
+      duration_minutes: 70
+      certainty: suggestion
+    second_leg:
+      mode: bus
+      departure_local: '2027-04-02T10:40:00+02:00'
+      arrival_local: '2027-04-02T11:25:00+02:00'
+      duration_minutes: 45
+      certainty: estimate
+  emergency:
+    service_type: consulate
+    name: Atendimento Consular Sintético
+    contact_kind: official
+    channels:
+      - type: phone
+        value: '+00 000 000 000'
+        purpose: emergência
+      - type: email
+        value: 'emergency@example.test'
+    jurisdiction: País Sintético Alfa
+    availability:
+      status: requires_verification
+      hours_note: Horário não confirmado.
+      timezone: Europe/Paris
+    languages: [pt, en]
+    verification_date: '2026-12-20'
 ---
 
 <!-- PUBLIC:START -->

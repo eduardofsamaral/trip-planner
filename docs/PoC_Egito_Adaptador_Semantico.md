@@ -1,6 +1,6 @@
 # Adaptador semântico — PoC de migração
 
-**Versão:** 0.3 — limites explícitos de YAML e regressões sintéticas; sem conversão de fonte real  
+**Versão:** 0.4 — cobertura sintética de hospedagem, gastronomia, transporte e contatos de emergência; sem conversão de fonte real  
 **Data:** 26/12/2026  
 **Parser de entrada:** `packages/domain/src/hybrid-source-parser.ts`  
 **Implementação:** `packages/domain/src/semantic-adapter.ts`
@@ -136,9 +136,9 @@ Uma segunda fixture complexa amplia a cobertura para:
 - histórico de decisões com supersessão;
 - proveniência por campo, inclusive escrita em índice de array já existente e bloqueio de índices inexistentes.
 
-Os testes não usam dados de roteiro real e não comprovam ainda a cobertura de todas as famílias do domínio.
+A fixture complexa agora inclui Stay/StayEditorial, Restaurant/RestaurantEditorial, FoodExperience/FoodEditorial, dois TransportLeg ligados por TransitConnection e EmergencyContact oficial sustentado por Evidence. Os testes verificam proveniência dos campos mapeados, preservação de certeza e prioridades, canais/horários e integridade das referências. Casos negativos bloqueiam contato oficial sem Evidence/data de verificação e conexão com trecho incompatível. Os testes continuam exclusivamente sintéticos; não comprovam ainda cobertura de todas as famílias do domínio.
 
-**Validação automatizada da versão 0.3 (PR #412, head `7cce3e9f36f0282dcb7a188b60a78ac6e275029efddd8347a0e62a9e140de776`):** `npm ci --no-audit --no-fund` aprovado; `npm run typecheck` aprovado; Vitest aprovado com 10 arquivos e 144 testes; suíte Python geral aprovada com 169 testes, dos quais 17 integrações com roteiros reais foram ignoradas pelo gate de `trips/**`; fiscalização de Design Tokens e Required Skills evidence aprovadas. A detecção confirmou que `trips/**` não mudou. A PR permanece aberta para revisão; esta validação não equivale à autorização para processar fontes reais.
+**Validação automatizada da versão 0.3 (PR #412, integrada em `8f95d3271cbe67f761197ca9d9ef5e8726f28e6e5ef7543450420add5c8761e5`):** `npm ci --no-audit --no-fund` e `npm run typecheck` aprovados; Vitest aprovado com 10 arquivos e 144 testes; suíte Python geral aprovada com 169 testes, dos quais 17 integrações com roteiros reais foram ignoradas pelo gate de `trips/**`; fiscalização de Design Tokens e Required Skills evidence aprovadas. A detecção confirmou que `trips/**` não mudou. Esta validação não equivale à autorização para processar fontes reais.
 
 **Validação automatizada da versão 0.2:** `npm ci --no-audit --no-fund` aprovado; `npm run typecheck` aprovado; Vitest aprovado com 10 arquivos e 140 testes; suíte Python geral aprovada com 169 testes, dos quais 17 integrações com fontes reais foram ignoradas pelo gate de `trips/**`; fiscalização de Design Tokens aprovada; Required Skills evidence aprovada. A detecção confirmou `trips_changed=false`. Pages, DOM de roteiro e Playwright não são aplicáveis enquanto não houver alteração de fontes de viagem ou apresentação.
 
@@ -154,6 +154,6 @@ Os testes não usam dados de roteiro real e não comprovam ainda a cobertura de 
 
 ## 9. Próximo gate
 
-Ampliar as fixtures sintéticas para testar campos aninhados, tabelas, listas, links, imagens, evidências, orçamento em faixa, excursões compostas, DayPlan, histórico e mídia, com proveniência por campo. Em seguida, revisar a matriz de rastreabilidade por ocorrência e identificar quais regras exigem decisão humana.
+Revisar a matriz de rastreabilidade por ocorrência à luz da cobertura sintética ampliada, identificar campos sem mapeamento e regras que exigem decisão humana. Depois, completar cobertura de famílias restantes e testes de round-trip/dry-run antes de solicitar autorização para leitura da fonte real.
 
 A leitura de `trips/egito.md` continua sendo um gate separado e não está autorizada por esta implementação. Nenhum dado real será processado antes de autorização explícita.

@@ -264,9 +264,10 @@ Os testes de round-trip referem-se à serialização do dataset canônico, não 
 | Isolamento de validações reais | CI só percorre fontes reais quando `trips/**` muda | Integrado (#409) |
 | Adaptador semântico | Regras explícitas, classificação, referências, validação e envelopes em memória | Integrado (#410) |
 | Proveniência por campo e cobertura sintética ampliada | Front matter aninhado, tabelas, listas, links, imagens, Evidence, BudgetItem, Excursion, DayPlan, decisões e mídia | Integrado (#411) |
-| Robustez do front matter YAML | Sequências, escalares, blocos multilinha, chaves escapadas, aliases, merges e falhas bloqueantes | Implementado em fixture sintética; PR #412 em revisão |
+| Robustez do front matter YAML | Sequências, escalares, blocos multilinha, chaves escapadas, aliases, merges e falhas bloqueantes | Integrado (#412) |
+| Cobertura semântica operacional | Stay, Restaurant, FoodExperience, TransportLeg, TransitConnection e EmergencyContact; proveniência e regras negativas | Em implementação sintética nesta PR |
 | Revisão da fonte real | Comparação da gramática e matriz contra o roteiro | Bloqueada por autorização explícita |
 | Conversão de registros reais | Dataset canônico de produção e dry-run rastreável | Não autorizada |
 | Integração editorial/publicação | Equivalência funcional e visual com a implementação atual | Não iniciada |
 
-**Conclusão:** a fundação de contratos, identidade, armazenamento, parser e isolamento de CI está integrada. O adaptador semântico e a proveniência por campo estão integrados (#410/#411). A robustez do front matter YAML segue em validação sintética. A revisão da fonte real permanece um gate separado, dependente de autorização explícita. Nenhum arquivo real será convertido ou alterado nesta etapa.
+**Conclusão:** a fundação de contratos, identidade, armazenamento, parser e isolamento de CI está integrada. O adaptador semântico e a proveniência por campo estão integrados (#410/#411). A robustez do front matter YAML está integrada (#412); a cobertura semântica operacional está em validação sintética. A revisão da fonte real permanece um gate separado, dependente de autorização explícita. Nenhum arquivo real será convertido ou alterado nesta etapa.
