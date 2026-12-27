@@ -27,7 +27,7 @@ describe("Egypt committed canonical artifacts", () => {
       sourceSha: string;
     };
 
-    expect(generated.sourceSha).toBe("421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e");
+    expect(generated.sourceSha).toBe("ea57eac0b0019be029f10a1e5dbc07f75751b6873fc1fca8bd345412e8e1f90c");
     expect(readFileSync(canonicalPath("manifest.yaml"), "utf8")).toBe(generated.manifestYaml);
     expect(readFileSync(canonicalPath("shared.yaml"), "utf8")).toBe(generated.sharedYaml);
     expect(readFileSync(canonicalPath("trip.yaml"), "utf8")).toBe(generated.tripYaml);
