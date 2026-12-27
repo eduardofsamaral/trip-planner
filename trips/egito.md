@@ -439,7 +439,7 @@ A viagem concentra-se no patrimônio do Egito Antigo e no eixo do Nilo:
 - **Cairo/Gizé:** pirâmides, Esfinge, museus e sítios históricos próximos.
 - **Luxor:** templos de Karnak e Luxor, Vale dos Reis e margem oeste.
 - **Aswan:** Philae, paisagem do Nilo e cultura núbia.
-- **Abu Simbel:** experiência prioritária em avaliação; o orçamento vigente considera excursão compartilhada no mesmo dia, enquanto o noite aparece como alternativa no calendário e exige recalcular custos.
+- **Abu Simbel:** experiência prioritária em avaliação; o orçamento vigente considera excursão compartilhada no mesmo dia, enquanto o pernoite aparece como alternativa no calendário e exige recalcular custos.
 
 A escolha de fevereiro–março privilegia condições mais suportáveis no sul do país. O roteiro deve começar cedo nas atrações externas e manter margem para calor, vento e poeira.
 
@@ -477,7 +477,7 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 
 ### Viabilidade, rota e duração
 
-**Avaliação preliminar: viável em duração, com 16 dias porta a porta e 13 noites**, abaixo do limite de 30 dias. A operação depende de confirmar voos internacionais, voos domésticos Cairo–Aswan e Luxor–Cairo, trem/transfer Aswan–Luxor e excursão compartilhada a Abu Simbel. O passeio compartilhado consultado dura cerca de 10 h; será um dia longo, sem outra atividade programada. A noite permanece alternativa opcional e não aprovada.
+**Avaliação preliminar: viável em duração, com 16 dias porta a porta e 13 noites**, abaixo do limite de 30 dias. A operação depende de confirmar voos internacionais, voos domésticos Cairo–Aswan e Luxor–Cairo, trem/transfer Aswan–Luxor e excursão compartilhada a Abu Simbel. O passeio compartilhado consultado dura cerca de 10 h; será um dia longo, sem outra atividade programada. O pernoite permanece como alternativa opcional e não aprovada.
 
 ### Formato, noites e rota
 
@@ -487,7 +487,7 @@ Fonte climática: Egyptian Meteorological Authority/WMO climate normals 1981–2
 
 - A rota começa no Cairo, segue diretamente a Aswan para a etapa sul e retorna pelo Vale do Nilo até Luxor; o voo Luxor–Cairo encerra o circuito doméstico. A ordem posiciona Aswan e a excursão compartilhada a Abu Simbel antes da etapa arqueológica de Luxor. O retorno a Cairo continua justificado pela conectividade internacional.
 - Evitar idas e vindas intermediárias; concentrar Cairo na estadia inicial e na noite final de conexão.
-- **Abu Simbel:** não é parada obrigatória da rota-base. A excursão compartilhada organizada desde Aswan é o formato de referência; a chegada a Aswan em 01/03 ocorre após o Festival Solar de Abu Simbel (22/02), evitando concentrar a estadia na data do evento; a noite terrestre é alternativa opcional e a opção aérea depende de operação e custo comprovados.
+- **Abu Simbel:** não é parada obrigatória da rota-base. A excursão compartilhada organizada desde Aswan é o formato de referência; a chegada a Aswan em 01/03 ocorre após o Festival Solar de Abu Simbel (22/02), evitando concentrar a estadia na data do evento; o pernoite terrestre é alternativa opcional e a opção aérea depende de operação e custo comprovados.
 - Alexandria, Mar Vermelho, Sinai e outros destinos não fazem parte desta versão e não devem ser acrescentados sem reavaliar duração e escopo.
 
 ##### Configuração de duração
@@ -529,7 +529,7 @@ Com Cairo/Gizé e Luxor apenas, reservar aproximadamente 10–13 dias incluindo 
 
 #### Perfil e logística
 
-**Perfil:** cinco noites em uma única hospedagem para combinar Cairo central, museus, Gizé e Saqqara. Esta é a base turística principal do roteiro; a noite final no Cairo é tratada separadamente como conexão internacional, sem programação turística.
+**Perfil:** cinco noites em uma única hospedagem para combinar Cairo central, museus, Gizé e Saqqara. Esta é a base turística principal do roteiro; o pernoite final no Cairo é tratada separadamente como conexão internacional, sem programação turística.
 
 **Recomendação territorial revisada: Downtown/Qasr el-Nil, no entorno caminhável de Tahrir e da estação Sadat.** Para os cinco dias iniciais, a concentração de alimentação, comércio, farmácias e transporte torna essa região o compromisso mais funcional para o conjunto do roteiro. Zamalek é a alternativa de conforto cotidiano; Garden City permanece condicional ao endereço e à oferta de serviços a pé.
 
@@ -2126,7 +2126,7 @@ Os mapas representam os grupos efetivamente considerados. São referências visu
   </div>
 
   - Priorizar voo com margem confortável antes do voo internacional.
-  - Se os bilhetes forem separados, preservar a noite final no Cairo; não depender de conexão curta após excursão ou trem longo.
+  - Se os bilhetes forem separados, preservar o pernoite final no Cairo; não depender de conexão curta após excursão ou trem longo.
   - Confirmar aeroportos, franquia de bagagem e tempo de deslocamento até a hospedagem ou terminal internacional.
 </div>
 
@@ -2561,6 +2561,6 @@ Pendências e decisões: a consolidar. Sugestões e alternativas não constituem
 - **11/12/2026 — atualização da Skill v1.10 (regra dos três meses):** o período principal fevereiro–março foi reancorado em 2027, com datas representativas de 23/02–10/03/2027; outubro–novembro/2027 passou a ser a alternativa comparável. As faixas de R$ 37,2–54,0 mil e R$ 38,1–55,7 mil foram mantidas como estimativas modeladas de planejamento, sem ajuste automático por ano, pois não há base tarifária futura suficiente para quantificar uma diferença confiável. Roteiro, 13 noites, categorias e contingência de 10% permanecem idênticos. Nenhuma reserva foi feita.
 
 - **11/12/2026 — adequação inicial à Skill v1.20:** incluída classificação A–E das atrações com acesso e serviços específicos do Egito; corrigida a classificação de Abu Simbel, retirando a excursão rodoviária de 3–3 h 30 min por sentido da categoria de bate-volta. Mantida como possibilidade condicional a visita aérea sazonal no mesmo dia, sujeita a confirmação de horários, transfers e tempo útil; acrescentada a alternativa terrestre com noite. Incluída seção de hospedagem com áreas candidatas e critérios práticos de privacidade, segurança, localização, bagagem, preço total e clima. Nenhuma noite, base, orçamento ou decisão principal foi alterada; a escolha entre voo e noite permanece pendente de aprovação. Fontes de transporte consultadas em 11/12/2026.
-- **12/12/2026 — ajuste de fluxo de Abu Simbel:** a noite terrestre passou a ser a alternativa preferencial para estudo, mas não obrigatória. O calendário foi organizado como Aswan → Abu Simbel (uma noite) → Aswan, substituindo uma noite de Aswan em vez de acrescentar automaticamente uma noite ou dia. O dia de retorno fica sem excursões adicionais e preserva margem antes do voo Aswan–Cairo. A alternativa aérea no mesmo dia permanece condicional; se a logística terrestre não encaixar sem prejudicar o retorno, Abu Simbel continua opcional fora do calendário-base. Orçamento de referência não recalculado.
+- **12/12/2026 — ajuste de fluxo de Abu Simbel:** o pernoite terrestre passou a ser a alternativa preferencial para estudo, mas não obrigatória. O calendário foi organizado como Aswan → Abu Simbel (uma noite) → Aswan, substituindo uma noite de Aswan em vez de acrescentar automaticamente uma noite ou dia. O dia de retorno fica sem excursões adicionais e preserva margem antes do voo Aswan–Cairo. A alternativa aérea no mesmo dia permanece condicional; se a logística terrestre não encaixar sem prejudicar o retorno, Abu Simbel continua opcional fora do calendário-base. Orçamento de referência não recalculado.
 
 [← Voltar ao Atlas mestre](../docs/Atlas_Pessoal_de_Viagens_mestre.md)
