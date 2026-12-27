@@ -122,7 +122,7 @@ describe("semantic adapter — complex synthetic coverage and field provenance",
 
   it("indexes nested sequences and preserves YAML scalar types, block strings and escaped keys", () => {
     const input = source.replace(
-      "publication: marked\\n",
+      "publication: marked\n",
       [
         "publication: marked",
         "metadata:",
@@ -144,7 +144,7 @@ describe("semantic adapter — complex synthetic coverage and field provenance",
         "    tags: [a, b]",
         "  - label: segunda etapa",
         "",
-      ].join("\\n"),
+      ].join("\n"),
     );
     const result = run(input);
     expect(result.blocking, JSON.stringify(result.issues)).toBe(false);
@@ -156,8 +156,8 @@ describe("semantic adapter — complex synthetic coverage and field provenance",
     expect(byPath.get("/metadata/absent")?.value).toBeNull();
     expect(byPath.get("/metadata/quoted_date")?.value).toBe("2027-04-01");
     expect(byPath.get("/metadata/plain_date")?.value).toBe("2027-04-01");
-    expect(byPath.get("/metadata/literal")?.value).toBe("primeira linha\\nsegunda linha\\n");
-    expect(byPath.get("/metadata/folded")?.value).toBe("frase contínua\\n");
+    expect(byPath.get("/metadata/literal")?.value).toBe("primeira linha\nsegunda linha\n");
+    expect(byPath.get("/metadata/folded")?.value).toBe("frase contínua\n");
     expect(byPath.get("/schedule/0/label")?.value).toBe("primeira etapa");
     expect(byPath.get("/schedule/0/tags/1")?.value).toBe("b");
     expect(byPath.get("/schedule/1/label")?.value).toBe("segunda etapa");
@@ -165,8 +165,8 @@ describe("semantic adapter — complex synthetic coverage and field provenance",
 
   it("blocks YAML aliases until provenance can be traced to the anchor definition", () => {
     const input = source.replace(
-      "publication: marked\\n",
-      "publication: marked\\ndefaults: &defaults {locale: pt-BR, enabled: true}\\ncopy: *defaults\\n",
+      "publication: marked\n",
+      "publication: marked\ndefaults: &defaults {locale: pt-BR, enabled: true}\ncopy: *defaults\n",
     );
     const result = run(input);
     expect(result.blocking, JSON.stringify({ issues: result.issues, frontmatter: result.units.filter((unit) => unit.selector.kind === "frontmatter").map((unit) => [unit.selector.value, unit.value]) })).toBe(true);
@@ -176,8 +176,8 @@ describe("semantic adapter — complex synthetic coverage and field provenance",
 
   it("blocks YAML merge keys instead of silently resolving inherited fields", () => {
     const input = source.replace(
-      "publication: marked\\n",
-      "publication: marked\\ndefaults: &defaults {locale: pt-BR}\\nsettings:\\n  <<: *defaults\\n  enabled: true\\n",
+      "publication: marked\n",
+      "publication: marked\ndefaults: &defaults {locale: pt-BR}\nsettings:\n  <<: *defaults\n  enabled: true\n",
     );
     const result = run(input);
     expect(result.blocking, JSON.stringify({ issues: result.issues, frontmatter: result.units.filter((unit) => unit.selector.kind === "frontmatter").map((unit) => [unit.selector.value, unit.value]) })).toBe(true);
@@ -187,8 +187,8 @@ describe("semantic adapter — complex synthetic coverage and field provenance",
 
   it("blocks duplicate YAML keys and retains the parser issue", () => {
     const input = source.replace(
-      "publication: marked\\n",
-      "publication: marked\\nrepeated: first\\nrepeated: second\\n",
+      "publication: marked\n",
+      "publication: marked\nrepeated: first\nrepeated: second\n",
     );
     const parsed = parseHybridSource(input, origin);
     const result = run(input);
