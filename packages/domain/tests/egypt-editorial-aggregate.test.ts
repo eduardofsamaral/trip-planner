@@ -200,8 +200,16 @@ describe("Egypt typed editorial aggregate", () => {
         when_to_visit: expect.stringContaining("Na abertura"),
       },
     });
-    expect(find("egypt-2027:evidence:giza-plateau-admission")).toBeTruthy();
-    expect(find("egypt-2027:evidence:giza-plateau-hours")).toBeTruthy();
+    expect(find("egypt-2027:evidence:giza-plateau-admission")).toMatchObject({
+      type: "Evidence",
+      status: "needs_reconfirmation",
+      certainty: "fact",
+    });
+    expect(find("egypt-2027:evidence:giza-plateau-hours")).toMatchObject({
+      type: "Evidence",
+      status: "needs_reconfirmation",
+      certainty: "fact",
+    });
     expect(find("egypt-2027:budget:giza-general-admission")).toMatchObject({
       type: "BudgetItem", amount_min: 700, amount_max: 700, currency: "EGP", cost_scope: "per_person",
       related_entity: { scope: "shared", type: "Place", id: "place:attraction:giza-plateau" },
