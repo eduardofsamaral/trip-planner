@@ -48,7 +48,7 @@ Campos observáveis relevantes nos schemas:
 - `AttractionEditorial`, `FoodEditorial`, `RestaurantEditorial`, `StayEditorial` e `CityEditorial`, reunidos por `EditorialContent`: fichas tipadas com `subject_refs` e seções editoriais específicas.
 - `MediaAsset` / `MediaUsage`: URI, tipo, crédito, licença, origem, alt, vínculo, papel, legenda e visibilidade; `TripManifest.media_refs` identifica mídia geral da viagem.
 
-Limites que permanecem: não há entidade `Visa`, objeto de domínio `Map`, endereço completo obrigatório para `Stay`, ; o agregado de custos passa a usar `TripBudgetSummary`, separado de `BudgetItem`. A descrição rica de atração não pertence a `Place`: usa ficha `AttractionEditorial` ligada a `Place`/`Activity`. `BudgetItem` já suporta `amount_min`/`amount_max`; `EmergencyContact` e as famílias editoriais já têm schemas.
+Limites que permanecem: não há entidade `Visa`, objeto de domínio `Map`, endereço completo obrigatório para `Stay`; o agregado de custos passa a usar `TripBudgetSummary`, separado de `BudgetItem`. A descrição rica de atração não pertence a `Place`: usa ficha `AttractionEditorial` ligada a `Place`/`Activity`. `BudgetItem` já suporta `amount_min`/`amount_max`; `EmergencyContact` e as famílias editoriais já têm schemas.
 
 ## 3. Matriz de ocorrências — identidade, rota e bases
 
