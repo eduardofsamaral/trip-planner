@@ -8,8 +8,8 @@ const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, e
 const bases = visitGroups.filter((item) => item.groupType === "base");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
 const transitConnections = visitGroups.filter((item) => item.groupType === "transit_connection");
-const hero = media.find((item) => item.id === "egypt-2027:media-usage:trip-cover");
-const gallery = media.filter((item) => item.role === "gallery").sort((a, b) => (a.position ?? 0) - (b.position ?? 0));
+const hero = media.find((item) => item.id === "egypt-2027:media-usage:cover");
+const gallery = media.filter((item) => item.role === "gallery" && (item.position ?? 0) > 1).sort((a, b) => (a.position ?? 0) - (b.position ?? 0));
 const cityEditorialItems = editorialItems.filter((item) => item.type === "CityEditorial");
 const attractionItems = editorialItems.filter((item) => item.type === "AttractionEditorial");
 const transversalItems = editorialItems.filter((item) => ["FoodEditorial", "RestaurantEditorial", "StayEditorial"].includes(String(item.type)));
