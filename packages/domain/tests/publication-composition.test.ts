@@ -13,6 +13,7 @@ function plan(overrides: Partial<PublicationPlan> = {}): PublicationPlan {
   return {
     schema_version: "1.0.0",
     trip_id: "trip-test",
+    scope: "editorial",
     inventory_status: "complete",
     sections: [{
       id: "city-context",
@@ -72,7 +73,7 @@ describe("composePublicationDocument", () => {
     expect(document.budgetItems).toHaveLength(1);
     expect(document.editorialItems.map((item) => item.id)).toEqual(["editorial:city"]);
     expect(document.editorialPreviewItems).toEqual([]);
-    expect(document.coverage).toMatchObject({ inventoryStatus: "complete", publicUnitCount: 1, migratedUnitCount: 1, pendingUnitCount: 0 });
+    expect(document.coverage).toMatchObject({ inventoryStatus: "complete", publicEditorialUnitCount: 1, migratedEditorialUnitCount: 1, pendingEditorialUnitCount: 0 });
   });
 
   it("keeps pending public units out of publishable records and preserves them for technical preview", () => {
@@ -92,7 +93,7 @@ describe("composePublicationDocument", () => {
     expect(document.status).toBe("partial");
     expect(document.editorialItems).toEqual([]);
     expect(document.editorialPreviewItems.map((item) => item.id)).toEqual(["editorial:city"]);
-    expect(document.coverage).toMatchObject({ inventoryStatus: "incomplete", publicUnitCount: 1, migratedUnitCount: 0, pendingUnitCount: 1 });
+    expect(document.coverage).toMatchObject({ inventoryStatus: "incomplete", publicEditorialUnitCount: 1, migratedEditorialUnitCount: 0, pendingEditorialUnitCount: 1 });
   });
 
   it("does not expose internal or explicitly excluded units", () => {
@@ -117,7 +118,7 @@ describe("composePublicationDocument", () => {
     expect(document.status).toBe("ready");
     expect(document.editorialItems.map((item) => item.id)).toEqual(["editorial:city"]);
     expect(document.editorialPreviewItems).toEqual([]);
-    expect(document.coverage).toMatchObject({ publicUnitCount: 2, migratedUnitCount: 1, excludedUnitCount: 1, internalUnitCount: 1 });
+    expect(document.coverage).toMatchObject({ publicEditorialUnitCount: 2, migratedEditorialUnitCount: 1, excludedEditorialUnitCount: 1, internalEditorialUnitCount: 1 });
     expect(JSON.stringify(document)).not.toContain("Interno");
   });
 
