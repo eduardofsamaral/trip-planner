@@ -460,6 +460,16 @@ describe("validateDomain — approved Egypt cross-record contracts", () => {
     data.manifest.media_refs = [typed("MediaUsage", usage.id)];
     expect(validateDomain(data)).toEqual([]);
   });
+  it("validates TripBudgetSummary scope and explicit quantities without inventing an aggregate", () => {
+    const item = { scope:"trip" as const, type:"BudgetItem", id:"egypt:budget:ticket", label:"Ingresso", amount_min:100, amount_max:120, currency:"EGP", cost_scope:"per_person", quantity:2, certainty:"estimate" };
+    const summary = { scope:"trip" as const, type:"TripBudgetSummary", id:"egypt:budget-summary:main", party_size:2, duration_days:16, duration_nights:13, base_currency:"BRL", status:"incomplete", contingency_percent:10, included_item_refs:[typed("BudgetItem",item.id)], optional_item_refs:[], missing_categories:["international_airfare"] };
+    expect(validateDomain(valid([item,summary]))).toEqual([]);
+    const invalid = {...summary, optional_item_refs:[typed("BudgetItem",item.id)]};
+    expect(validateDomain(valid([item,invalid])).map(issue=>issue.code)).toContain("budget-summary-overlapping-reference");
+    const missingQuantity = {...item,quantity:undefined};
+    expect(validateDomain(valid([missingQuantity,summary])).map(issue=>issue.code)).toContain("budget-summary-quantity-required");
+  });
+
   it("blocks a long excursion without F04 and an F04 excursion with insufficient visit time", () => {
     const baseGroup = base("egypt:visit-group:cairo-base", "base");
     const withoutF04 = { scope: "trip" as const, type: "Excursion", id: "egypt:excursion:long", departure_base: cairo, destinations: [cairo], transport_mode: "bus", travel_hours_each_way: 3.5, exception_justification: "Justificativa", effective_visit_hours: 4 };
