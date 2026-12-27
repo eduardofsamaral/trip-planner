@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.06
+**Versão:** 6.07
 
 ## Diretriz de migração para a publicação estruturada
 
@@ -25,6 +25,8 @@ As seções desta Skill que descrevem includes, Liquid, HTML híbrido e marcador
 
 ## Contrato universal — aplicação obrigatória em todos os roteiros
 
+A sequência visual de referência e a fronteira de implementação da nova aplicação estão consolidadas no [Contrato do Template Editorial Compartilhado — Astro](./Contrato_Template_Editorial_Astro.md). As instruções históricas desta Skill que descrevem includes e componentes Liquid aplicam-se exclusivamente à manutenção do site legado; não autorizam sua reutilização, adaptação ou encapsulamento no Astro.
+
 O [Contrato Editorial dos Roteiros](./Contrato_Editorial_Roteiros.md) é a autoridade normativa para arquitetura da informação, semântica, nomenclatura, ordem e alocação do conteúdo. Esta Skill não cria uma estrutura concorrente: transforma o contrato em requisitos de publicação e apresentação. As regras se aplicam aos 16 roteiros existentes e a qualquer novo roteiro, independentemente de destino, maturidade ou complexidade.
 
 Antes de publicar, migrar ou revisar um roteiro:
@@ -37,7 +39,7 @@ Antes de publicar, migrar ou revisar um roteiro:
 - preservar lacunas de evidência como pendências, sem inferir que ausência de informação significa ausência de risco;
 - separar conteúdo público de inventários, históricos e metadados editoriais internos.
 
-A arquitetura de primeiro nível e os contratos internos de cidade-base, circuito e agrupamento regional estão definidos na seção 3.5 do Contrato Editorial. Em divergência entre exemplo histórico desta Skill e regra normativa do Contrato, prevalece o Contrato. Toda exceção estrutural deve ser justificada no inventário conteúdo → apresentação e validada antes da migração.
+A arquitetura de primeiro nível está definida no Contrato do Template Editorial Compartilhado — Astro e registrada na issue #441. Os contratos internos de cidade-base, circuito e agrupamento regional continuam definidos na seção 3.5 do Contrato Editorial. Em divergência entre exemplo histórico desta Skill e regra normativa dos contratos, prevalece a fonte responsável por cada camada. Toda exceção estrutural deve ser justificada no inventário conteúdo → apresentação e validada antes da migração.
 
 Os testes devem derivar do Contrato e cobrir fixtures sintéticas de diferentes tipos de agrupamento, conteúdo condicional ausente, pesquisa incompleta e comparações transversais. Não considerar suficiente validar apenas os headings atuais de Egito e Marrocos. Conferir também DOM publicado, semântica, componentes, tokens, acessibilidade e responsividade.
 
@@ -65,13 +67,15 @@ Esta etapa é um gate de qualidade, não uma recomendação opcional. Deve ser c
 
 Usar a progressão editorial comum como referência, adaptando-a apenas quando a função do conteúdo justificar:
 
-1. Abertura: título, subtítulo, resumo curto, estado e galeria.
-2. Visão geral: época recomendada e comparativo sazonal, quando realmente decisório; indicadores essenciais e mapa/rota, sem repetir dados em parágrafos.
-3. Agrupamentos de visita: cidades-base e circuitos itinerantes, com navegação e subseções locais consistentes.
-4. Planejamento operacional: calendário/linha do tempo, mapas complementares e transportes.
-5. Custos: orçamento global e condições financeiras, sem repetir o estado orçamentário em vários painéis.
-6. Preparação: documentos, entrada, segurança, saúde, contatos e contingências.
-7. Fontes e pendências: apenas o que ainda for útil ao viajante; inventário de pesquisa e histórico interno permanecem fora da publicação.
+1. Abertura: galeria, título, descrição, quatro chips e sinalização compacta de visto quando houver dado estruturado confiável.
+2. Percurso e mapa: visão geográfica panorâmica e sequência dos destinos.
+3. Agrupamentos: cidades-base, circuitos e regiões, na ordem real do percurso.
+4. Decisão sazonal: comparação e justificativa quando houver análise relevante.
+5. Informações transversais: voos, conexões e requisitos que atravessam agrupamentos.
+6. Execução detalhada: calendário e logística operacional integrada.
+7. Orçamento detalhado.
+8. Preparação e informações práticas.
+9. Fontes e pendências.
 
 A ordem pode variar quando a rota ou a tarefa do viajante exigir, mas qualquer desvio deve ter justificativa explícita no inventário conteúdo → apresentação e manter a mesma lógica entre roteiros comparáveis. Não deslocar atrações para depois de gastronomia: dentro de cada cidade-base, atrações e experiências vêm antes de gastronomia; hospedagem e transporte local vêm depois, salvo necessidade operacional documentada.
 

@@ -6,13 +6,15 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 2.8  
+**Versão:** 2.9  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
 > Este contrato é a autoridade normativa para a estrutura semântica, a arquitetura da informação e as regras universais de apresentação editorial de **todos os roteiros do projeto**, atuais e futuros. Egito é o piloto de implementação e Marrocos o segundo caso de validação; nenhum dos dois define sozinho a estrutura universal. As Skills executam este contrato em seus respectivos domínios. Em caso de conflito, prevalece este contrato para arquitetura e semântica editorial; a Skill de Apresentação para a transformação/publicação; a Skill de Planejamento para pesquisa e conteúdo factual; e a Skill do Sistema de Design para implementação visual e tokens. Nenhuma Skill pode criar exceção ou regra estrutural concorrente sem atualizar este contrato.
 
 ## 1. Objetivo e regra central
+
+**Template compartilhado:** a sequência visual global aprovada está formalizada no [Contrato do Template Editorial Compartilhado — Astro](./Contrato_Template_Editorial_Astro.md): Abertura → Percurso e mapa → Agrupamentos → Decisão sazonal (quando aplicável) → Informações transversais → Execução detalhada → Orçamento detalhado → Preparação e informações práticas → Fontes e pendências. O contrato do template governa a ordem visual global; este Contrato Editorial continua governando semântica, alocação e conteúdo dos agrupamentos.
 
 Todos os roteiros devem oferecer uma experiência de leitura consistente com o Egito, preservando a profundidade e as particularidades de cada destino.
 
@@ -228,17 +230,21 @@ A ausência de pesquisa não equivale à inexistência do assunto. Quando a lacu
 
 #### 3.5.2 Arquitetura funcional de primeiro nível
 
-A sequência de referência para a página pública é:
+A ordem visual global da página é definida pelo [Contrato do Template Editorial Compartilhado — Astro](./Contrato_Template_Editorial_Astro.md) e pela decisão registrada na [issue #441](https://github.com/eduardofsamaral/trip-planner/issues/441):
 
-1. **Visão geral da viagem** — identidade, síntese, decisão, sazonalidade e viabilidade, quando úteis.
-2. **Agrupamentos de visita** — cidades-base, circuitos itinerantes, agrupamentos regionais e etapas autônomas.
-3. **Planejamento transversal** — comparações e requisitos que efetivamente atravessam mais de uma base/etapa.
-4. **Planejamento da viagem** — calendário, mapas e transportes necessários à execução da rota.
-5. **Orçamento** — consolidação financeira e premissas úteis ao viajante.
-6. **Preparação e informações práticas** — documentos/entrada, segurança/cultura, saúde, acessibilidade, contatos e contingências.
-7. **Fontes e pendências** — rastreabilidade e assuntos ainda não resolvidos, quando existentes.
+1. **Abertura** — galeria, título, descrição, quatro chips e sinalização compacta de visto quando houver dado estruturado confiável.
+2. **Percurso e mapa** — visão geográfica panorâmica e sequência dos destinos.
+3. **Agrupamentos** — cidades-base, circuitos e regiões, na ordem real do percurso.
+4. **Decisão sazonal** — quando houver comparação relevante.
+5. **Informações transversais** — conexões, voos e requisitos que atravessam agrupamentos.
+6. **Execução detalhada** — calendário e logística operacional.
+7. **Orçamento detalhado**.
+8. **Preparação e informações práticas**.
+9. **Fontes e pendências**.
 
-Essa sequência é uma arquitetura funcional, não uma lista obrigatória de headings. Blocos podem ser integrados ou omitidos quando não houver conteúdo, desde que a função obrigatória continue atendida e a localização permaneça previsível. Desvios de ordem exigem justificativa no inventário conteúdo → apresentação. Histórico de alterações, inventários editoriais, memória de pesquisa e metadados de implementação permanecem internos.
+Esta ordem é normativa para a composição visual global. Blocos condicionais podem ser omitidos quando não houver conteúdo útil e suficientemente sustentado, sem placeholder nem alteração da ordem relativa dos demais. O template controla a apresentação; o Publication Plan declara presença, ordem e visibilidade das unidades. O renderer não deduz essas propriedades a partir de headings ou marcação do Markdown.
+
+Este contrato continua governando semântica, alocação e conteúdo dos agrupamentos. A ordem interna de cidade-base, circuito e região permanece definida na seção 3.5.4 e não é alterada pela sequência global. Histórico de alterações, inventários editoriais e metadados de implementação permanecem internos.
 
 #### 3.5.3 Tipos de agrupamento e seus limites
 

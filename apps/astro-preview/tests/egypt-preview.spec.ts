@@ -9,10 +9,10 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.getByRole("heading", { name: "Egito", level: 1 })).toBeVisible();
   await expect(page.getByTestId("preview-status")).toContainText("Preview parcial");
   await expect(page.getByTestId("preview-status")).toContainText("15 fichas editoriais migradas são exibidas");
-  await expect(page.getByTestId("editorial-content")).toBeVisible();
+  await expect(page.getByRole("tabpanel", { name: "Cairo/Gizé" }).getByTestId("editorial-content")).toBeVisible();
   await expect(page.getByText("Gastronomia egípcia").first()).toBeVisible();
   await expect(page.getByText("Downtown Cairo · Cairo, Egito").first()).toBeVisible();
-  await expect(page.getByText("Corniche El Nile · Aswan, Egito").first()).toBeVisible();
+  await expect(page.getByText("Corniche El Nile · Aswan, Egito").first()).toHaveCount(1);
   await expect(page.getByTestId("editorial-validation-preview")).toHaveCount(0);
 
   await expect(page.locator(".site-header")).toBeVisible();
@@ -72,10 +72,20 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".trip-timeline__period-label").filter({ hasText: "Aéreo" }).first()).toBeVisible();
   await expect(page.locator(".trip-timeline__period-label").filter({ hasText: "Ônibus" }).first()).toBeVisible();
 
-  await expect(page.getByRole("heading", { name: "O percurso", exact: true })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Cidades-base" })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Calendário da viagem" })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Orçamento" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Deslocamentos entre agrupamentos", exact: true })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Agrupamentos", exact: true })).toBeVisible();
+  await expect(page.getByTestId("visa-migration-gap")).toContainText("aguarda a migração dos requisitos documentais");
+  const templateOrder = await page.locator("[data-template-section]").evaluateAll((nodes) => nodes.map((node) => node.getAttribute("data-template-section")));
+  expect(templateOrder).toEqual(["opening", "route", "groups", "seasonality", "transversal", "execution", "budget", "preparation", "sources", "diagnostics"]);
+  const renderedSectionOrder = await page.locator("main[data-testid='egypt-preview'] > [data-template-section]").evaluateAll((nodes) =>
+    nodes.filter((node) => node.children.length > 0).map((node) => node.getAttribute("data-template-section"))
+  );
+  expect(renderedSectionOrder.indexOf("route")).toBeLessThan(renderedSectionOrder.indexOf("groups"));
+  expect(renderedSectionOrder.indexOf("groups")).toBeLessThan(renderedSectionOrder.indexOf("transversal"));
+  expect(renderedSectionOrder.indexOf("transversal")).toBeLessThan(renderedSectionOrder.indexOf("execution"));
+  expect(renderedSectionOrder.indexOf("execution")).toBeLessThan(renderedSectionOrder.indexOf("budget"));
+  await expect(page.getByRole("heading", { name: "Execução detalhada" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Orçamento detalhado" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Contexto das cidades" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Atrações e experiências" }).first()).toBeVisible();
   await expect(page.locator(".editorial-card, .site-shell, .topbar")).toHaveCount(0);
