@@ -6,7 +6,7 @@ permalink: /metodo/sistema-de-design/
 
 # Skill — Sistema de Design
 
-**Versão:** 3.2  
+**Versão:** 3.3  
 **Projeto:** Planejador de Viagens  
 **Escopo:** governança da linguagem visual, tokens, temas, componentes visuais e validação da interface publicada.
 
@@ -388,6 +388,22 @@ A política de tokens é normativa e sua aplicação deve ser verificada por có
 
 A validação obrigatória executa os testes unitários e `python scripts/validate_design_tokens.py --changed-only <base-sha>` no contexto de PR. O inventário completo é executado com `--report`.
 
+
+### 12.6 Proibição de estilos locais em Astro
+
+A proibição é absoluta para páginas e componentes Astro: arquivos `.astro` contêm estrutura, semântica, composição e lógica de apresentação baseada em classes, nunca definições CSS.
+
+- É proibido declarar qualquer bloco `<style>`, inclusive `<style is:global>`, `<style is:scoped>` ou variantes equivalentes, em páginas, layouts e componentes `.astro`.
+- É proibido usar atributos `style=""`, estilos inline, CSS-in-JS ou injetar regras CSS por scripts/HTML gerado.
+- A proibição inclui regras de layout e geometria, media queries, breakpoints, estados, animações e ajustes tipográficos. O fato de uma regra ser específica de um componente não autoriza colocá-la no arquivo do componente.
+- Todo CSS do Astro Preview deve ser declarado na folha central `assets/main.scss`, que é a fonte de estilos carregada pela aplicação publicada/preview. Usar classes e modificadores semânticos no markup Astro e seletores centralizados nessa folha.
+- Componentes Astro podem definir nomes de classes e variantes estruturais no markup, mas não podem conter a implementação visual dessas classes.
+- Toda declaração centralizada deve seguir a política de tokens desta Skill. Geometria específica pode usar valores estruturais próprios na folha central; cores, tipografia, espaçamento, bordas, raios, foco e movimento devem consumir tokens.
+- Valores dinâmicos não justificam `style` inline: representar estados por classes/atributos semânticos e resolver sua apresentação na folha central.
+- Uma necessidade de outra folha CSS exige decisão arquitetural e integração explícita na cadeia de build; não autoriza criar folhas isoladas por componente.
+
+A revisão de qualquer PR que altere arquivos `.astro` deve verificar ausência de blocos `<style>` e de atributos `style`. A CI deve bloquear essas ocorrências; revisão visual não substitui essa verificação estrutural.
+
 ## 13. Processo de migração e governança
 
 A evolução da biblioteca interna pode ocorrer no mesmo repositório e não depende de um segundo consumidor. Distribuição externa não é consequência automática da extração interna.
@@ -591,6 +607,8 @@ Criar token semântico apenas para papel reutilizável identificável. Criar tok
 O Design System governa valores, contratos visuais, acessibilidade e comportamento de componentes; não depende de Markdown, Liquid, Jekyll, Astro ou de uma estratégia de autoria/publicação. A camada de publicação pode mudar sem redefinir a semântica visual. Decisões sobre fonte de conteúdo, renderer e composição editorial pertencem às frentes próprias de arquitetura editorial/publicação.
 
 ## Histórico de revisão
+- **3.3 — 27/12/2026:** proíbe CSS local e estilos inline em páginas, layouts e componentes Astro; centraliza a implementação visual em `assets/main.scss` e exige bloqueio automatizado.
+
 
 - **3.2 — 26/12/2026:** consolida governança de valores locais, limites da fiscalização, distinção entre arquitetura de temas e implementação atual e independência da publicação.
 - **3.1 — 26/12/2026:** estabelece cálculo automatizado de contraste sobre os valores efetivos dos tokens CSS e explicita os limites aplicáveis a texto e foco.
